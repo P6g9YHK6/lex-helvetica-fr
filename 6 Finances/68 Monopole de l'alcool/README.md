@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [681.41](681.41%20Ordonnance%20concernant%20la%20prise%20en%20charge%20des%20eaux-de-vie%20et%20alcools%20par%20la%20R%C3%A9gie%20des%20alcools.md) | Ordonnance concernant la prise en charge des eaux-de-vie et alcools par la Régie des alcools |  | 1989-07-01 | 1997-02-01 ([RO 1997 412](https://fedlex.data.admin.ch/eli/oc/1997/412_412_412)) |
+| [689.7](689.7%20Ordonnance%20concernant%20la%20gestion%20financi%C3%A8re%20et%20le%20compte%20de%20la%20R%C3%A9gie%20f%C3%A9d%C3%A9rale%20des%20alcools.md) | Ordonnance du 9 septembre 1998 concernant la gestion financière et le compte de la Régie fédérale des alcools |  | 1998-06-30 | 1998-06-30 ([RO 1999 1631](https://fedlex.data.admin.ch/eli/oc/1999/246)) |
