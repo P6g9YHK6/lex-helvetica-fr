@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -22,4 +22,3 @@
 | [412.104.7](412.104.7%20Ordonnance%20concernant%20l%27Institut%20suisse%20de%20p%C3%A9dagogie%20pour%20la%20formation%20professionnelle.md) | Ordonnance du 7 septembre 1983 concernant l'Institut suisse de pédagogie pour la formation professionnelle |  | 1983-10-01 | 2001-04-01 ([RO 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.106.0](412.106.0%20Ordonnance%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20%C3%A9coles%20sup%C3%A9rieures%20techniques.md) | Ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures techniques |  | 2001-04-01 | 2001-04-01 ([RO 2001 1167](https://fedlex.data.admin.ch/eli/oc/2001/171)) |
 | [412.111.0](412.111.0%20Ordonnance%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20%C3%A9coles%20sup%C3%A9rieures%20d%27%C3%A9conomie%E2%80%A6.md) | Ordonnance du 10 juillet 1998 concernant les conditions minimales de reconnaissance des écoles supérieures d'économie familiale |  | 1998-07-10 | 1998-07-10 ([RO 1998 2283](https://fedlex.data.admin.ch/eli/oc/1998/2283_2283_2283)) |
-| [412.191.04](412.191.04%20Concordat%20concernant%20la%20haute%20%C3%A9cole%20et%20le%20centre%20de%20formation%20professionnelle%20de%20W%C3%A4denswil.md) | Concordat du 5 février 1999 concernant la haute école et le centre de formation professionnelle de Wädenswil |  | 2002-12-24 | 2002-12-24 ([RO 2002 4176](https://fedlex.data.admin.ch/eli/oc/2002/675)) |
