@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [L 5 05.24](L%205%2005.24%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99installation%20et%20%C3%A0%20l%E2%80%99utilisation%20d%E2%80%99appareils%20employant%20comme%20dissolvant%E2%80%A6%20%28RAHC%29.md) | Règlement relatif à l’installation et à l’utilisation d’appareils employant comme dissolvant des hydrocarbures chlorés | RAHC | 1994-01-01 | 1994-01-01 |
 | [L 5 07](L%205%2007%20Accord%20intercantonal%20sur%20l%27%C3%A9limination%20des%20entraves%20techniques%20au%20commerce%20%28AIETC%29.md) | Accord intercantonal sur l'élimination des entraves techniques au commerce | AIETC | 2003-02-04 | 2003-02-04 |
 | [L 5 07.0](L%205%2007.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27%C3%A9limination%E2%80%A6%20%28L-AIETC%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur l'élimination des entraves techniques au commerce | L-AIETC | 2001-07-07 | 2001-07-07 |
+| [L 5 10.03](L%205%2010.03%20R%C3%A8glement%20concernant%20l%27installation%20et%20l%27exploitation%20des%20g%C3%A9n%C3%A9rateurs%20de%20vapeur%E2%80%A6%20%28RIGV%29.md) | Règlement concernant l'installation et l'exploitation des générateurs de vapeur et des récipients de vapeur et autres récipients sous pression | RIGV | 2005-03-03 | 2005-03-03 |
 | [L 5 11](L%205%2011%20Loi%20sur%20l%27emploi%20du%20plomb%20et%20de%20ses%20compos%C3%A9s%20dans%20les%20travaux%20publics%20et%20dans%20les%20travaux%E2%80%A6%20%28LPlomb%29.md) | Loi sur l'emploi du plomb et de ses composés dans les travaux publics et dans les travaux privés du bâtiment | LPlomb | 1907-12-04 | 1907-12-04 |
 | [L 5 15](L%205%2015%20Loi%20sur%20les%20obligations%20des%20entrepreneurs%20de%20chantiers%20en%20cas%20d%E2%80%99accidents%20%28LOECA%29.md) | Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents | LOECA | 1994-06-25 | 1994-06-25 |
 | [L 5 20](L%205%2020%20Loi%20sur%20les%20d%C3%A9molitions%2C%20transformations%20et%20r%C3%A9novations%20de%20maisons%20d%E2%80%99habitation%20%28mesures%E2%80%A6%20%28LDTR%29.md) | Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi) | LDTR | 2003-11-29 | 2003-11-29 |
