@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [414.3](414.3%20Accord%20intercantonal%20universitaire.md) | Accord intercantonal universitaire |  | 1999-03-01 | 1999-03-01 |
 | [414.72](414.72%20Loi%20d%27adh%C3%A9sion%20au%20concordat%20intercantonal%20cr%C3%A9ant%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale.md) | Loi d'adhésion au concordat intercantonal créant la Haute Ecole Spécialisée de Suisse occidentale |  | 1998-10-01 | 1998-10-01 |
 | [414.734](414.734%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20d%27%C3%A9tudes%20per%C3%A7ues%20aupr%C3%A8s%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20bachelor%20HES-SO%E2%80%A6.md) | Arrêté concernant les taxes d'études perçues auprès des étudiants des filières bachelor HES-SO valaisannes |  | 1998-08-01 | 1998-08-01 |
+| [414.735](414.735%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20postgrades%20%C2%ABQuality%20manager%C2%BB.md) | Règlement concernant les études postgrades «Quality manager» |  | 2000-01-01 | 2000-01-01 |
