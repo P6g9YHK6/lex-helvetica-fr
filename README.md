@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 76 | 1828 | 77 |
+| 77 | 1828 | 78 |
 
 ## Licence et responsabilité
 
@@ -109,6 +109,6 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 | [0](0%20Droit%20international/) | Droit international | <details><summary>57 actes, voir le contenu</summary>📂 <a href="0%20Droit%20international/0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/">0.1</a> Droit international public général (13)<br>📂 <a href="0%20Droit%20international/0.2%20Droit%20priv%C3%A9/">0.2</a> Droit privé - Procédure civile - Exécution (6)<br>📂 <a href="0%20Droit%20international/0.3%20Droit%20p%C3%A9nal/">0.3</a> Droit pénal - Entraide (4)<br>📂 <a href="0%20Droit%20international/0.4%20%C3%89cole/">0.4</a> École - Science - Culture (1)<br>📂 <a href="0%20Droit%20international/0.6%20Finances/">0.6</a> Finances (2)<br>📂 <a href="0%20Droit%20international/0.7%20Travaux%20publics/">0.7</a> Travaux publics - Énergie - Transports et communications (16)<br>📂 <a href="0%20Droit%20international/0.8%20Sant%C3%A9/">0.8</a> Santé - Travail - Sécurité sociale (10)<br>📂 <a href="0%20Droit%20international/0.9%20%C3%89conomie/">0.9</a> Économie - Coopération technique (5)</details> |
 | [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>2 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Armoiries/">11</a> Armoiries. Siège de la Confédération. Fête nationale (2)</details> |
 | [2](2%20Droit%20priv%C3%A9/) | Droit privé - Procédure civile - Exécution | <details><summary>1 actes, voir le contenu</summary>📂 <a href="2%20Droit%20priv%C3%A9/23%20Propri%C3%A9t%C3%A9%20intellectuelle%20et%20protection%20des%20donn%C3%A9es/">23</a> Propriété intellectuelle et protection des données (1)</details> |
-| [4](4%20%C3%89cole/) | École - Science - Culture | <details><summary>1 actes, voir le contenu</summary>📂 <a href="4%20%C3%89cole/41%20%C3%89cole/">41</a> École (1)</details> |
+| [4](4%20%C3%89cole/) | École - Science - Culture | <details><summary>2 actes, voir le contenu</summary>📂 <a href="4%20%C3%89cole/41%20%C3%89cole/">41</a> École (2)</details> |
 | [7](7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>1 actes, voir le contenu</summary>📂 <a href="7%20Travaux%20publics/72%20Travaux%20publics/">72</a> Travaux publics (1)</details> |
 | [Cantons](Cantons/) | Cantons | <details><summary>14 actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a> Berne (14)</details> |
