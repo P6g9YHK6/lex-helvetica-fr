@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [B 6 10](B%206%2010%20Loi%20sur%20le%20fonds%20d%27%C3%A9quipement%20communal%20%28LFEC%29.md) | Loi sur le fonds d'équipement communal | LFEC | 1961-04-01 | 1961-04-01 |
 | [B 6 15](B%206%2015%20Loi%20sur%20l%27encouragement%20aux%20sports%20%28LESports%29.md) | Loi sur l'encouragement aux sports | LESports | 1985-01-26 | 1985-01-26 |
 | [B 6 15.01](B%206%2015.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27encouragement%20aux%20sports%20%28RESports%29.md) | Règlement d'application de la loi sur l'encouragement aux sports | RESports | 1994-01-01 | 1994-01-01 |
+| [B 6 15.04](B%206%2015.04%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20en%20faveur%20de%20la%20formation%20sportive%20des%20jeunes%20%28ROSFS%29.md) | Règlement concernant l'octroi de subventions en faveur de la formation sportive des jeunes | ROSFS | 1994-07-01 | 1994-07-01 |
