@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [842.1.12](842.1.12%20Convention%20d%27application%20de%20la%20loi%20sur%20l%27assurance-maladie.md) | Convention d'application de la loi sur l'assurance-maladie |  | 1984-01-01 | 1984-01-01 |
 | [842.1.121](842.1.121%20Avenant%20I%20%C3%A0%20la%20convention%20sur%20l%27assurance-maladie%20%28affili%C3%A9s%20d%27office%29.md) | Avenant I à la convention sur l'assurance-maladie (affiliés d'office) |  | 1985-11-01 | 1985-11-01 |
+| [842.1.4](842.1.4%20Loi%20relative%20%C3%A0%20la%20dissolution%20de%20la%20Mutualit%C3%A9%20scolaire%20du%20canton%20de%20Fribourg.md) | Loi relative à la dissolution de la Mutualité scolaire du canton de Fribourg |  | 1994-01-01 | 1994-01-01 ([FR BL/AGS 1993 f 429 / d 432](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9943/pdf_file)) |
