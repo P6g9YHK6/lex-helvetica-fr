@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -21,5 +21,6 @@
 | [0.975.271.2](0.975.271.2%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20socialiste%20de%20Sri%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord du 23 septembre 1981 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République démocratique socialiste de Sri Lanka concernant l'encouragement et la protection réciproque des investissements (avec échange de lettres) |  | 1982-02-12 | 1982-02-12 ([RO 1982 929](https://fedlex.data.admin.ch/eli/oc/1982/929_929_929)) |
 | [0.975.274.1](0.975.274.1%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rative%20tch%C3%A8que%20et%20slovaque%20concernant%20la%20promotion%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 5 octobre 1990 entre la Confédération suisse et la République fédérative tchèque et slovaque concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1991-08-07 | 1991-08-07 ([RO 1991 2079](https://fedlex.data.admin.ch/eli/oc/1991/2079_2079_2079)) |
 | [0.975.276.3](0.975.276.3%20Accord%20avec%20la%20R%C3%A9publique%20de%20Turquie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%281988%29.md) | Accord du 3 mars 1988 entre la Confédération suisse et la République de Turquie concernant la promotion et la protection réciproques des investissements |  | 1990-02-21 | 1990-02-21 ([RO 1990 551](https://fedlex.data.admin.ch/eli/oc/1990/551_551_551)) |
+| [0.975.277.2](0.975.277.2%20Accord%20avec%20le%20Gouvernement%20de%20l%27Union%20des%20R%C3%A9publiques%20socialistes%20sovi%C3%A9tiques%20concernant%E2%80%A6%20%281990%29.md) | Accord du 1<sup>er</sup> décembre 1990 entre le Conseil fédéral suisse et le Gouvernement de l'Union des Républiques socialistes soviétiques concernant la promotion et la protection réciproque des investissements |  | 1991-08-26 | 1991-08-26 ([RO 1991 2196](https://fedlex.data.admin.ch/eli/oc/1991/2196_2196_2196)) |
 | [0.975.277.6](0.975.277.6%20Accord%20avec%20la%20R%C3%A9publique%20orientale%20de%20l%27Uruguay%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 7 octobre 1988 entre la Confédération suisse et la République orientale de l'Uruguay concernant la promotion et la protection réciproques des investissements (avec prot.) |  | 1991-04-22 | 1991-04-22 ([RO 1992 1810](https://fedlex.data.admin.ch/eli/oc/1992/1810_1810_1810)) |
 | [0.975.282.1](0.975.282.1%20Accord%20avec%20la%20R%C3%A9publique%20du%20Za%C3%AFre%20relatif%20%C3%A0%20la%20protection%20et%20%C3%A0%20l%27encouragement%E2%80%A6%20%281972%29.md) | Accord du 10 mars 1972 entre la Confédération suisse et la République du Zaïre relatif à la protection et à l'encouragement des investissements |  | 1973-05-10 | 1973-05-10 ([RO 1973 983](https://fedlex.data.admin.ch/eli/oc/1973/982_983_983)) |
