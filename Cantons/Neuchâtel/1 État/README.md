@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
+![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
 
 ## Domaines
 
@@ -12,5 +12,5 @@
 | [13](13%20Droit%20de%20cit%C3%A9/) | Droit de cité – Établissement – Séjour | <details><summary>7 actes, voir le contenu</summary>📂 <a href="13%20Droit%20de%20cit%C3%A9/132%20%C3%89tablissement%20et%20s%C3%A9jour/">132</a> Établissement et séjour (7)</details> |
 | [14](14%20Droits%20politiques/) | Droits politiques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="14%20Droits%20politiques/141.02%20Arr%C3%AAt%C3%A9%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20droits%20politiques.md">141.02</a> Arrêté d&#x27;application de la loi fédérale sur les droits politiques</details> |
 | [15](15%20Autorit%C3%A9s/) | Autorités | <details><summary>35 actes, voir le contenu</summary>📂 <a href="15%20Autorit%C3%A9s/150%20Dispositions%20g%C3%A9n%C3%A9rales/">150</a> Dispositions générales (5)<br>📂 <a href="15%20Autorit%C3%A9s/152%20Conseil%20d%27%C3%89tat%20et%20administration%20cantonale/">152</a> Conseil d&#x27;État et administration cantonale (30)</details> |
-| [16](16%20Organisation%20judiciaire/) | Organisation judiciaire – Avocats et notaires | <details><summary>14 actes, voir le contenu</summary>📂 <a href="16%20Organisation%20judiciaire/161%20Organisation%20judiciaire/">161</a> Organisation judiciaire (3)<br>📂 <a href="16%20Organisation%20judiciaire/162%20Autorit%C3%A9s%20judiciaires/">162</a> Autorités judiciaires (6)<br>📂 <a href="16%20Organisation%20judiciaire/164%20Frais%20de%20justice/">164</a> Frais de justice (1)<br>📂 <a href="16%20Organisation%20judiciaire/165%20Avocats/">165</a> Avocats (1)<br>📂 <a href="16%20Organisation%20judiciaire/166%20Notaires/">166</a> Notaires (3)</details> |
+| [16](16%20Organisation%20judiciaire/) | Organisation judiciaire – Avocats et notaires | <details><summary>15 actes, voir le contenu</summary>📂 <a href="16%20Organisation%20judiciaire/161%20Organisation%20judiciaire/">161</a> Organisation judiciaire (3)<br>📂 <a href="16%20Organisation%20judiciaire/162%20Autorit%C3%A9s%20judiciaires/">162</a> Autorités judiciaires (6)<br>📂 <a href="16%20Organisation%20judiciaire/164%20Frais%20de%20justice/">164</a> Frais de justice (1)<br>📂 <a href="16%20Organisation%20judiciaire/165%20Avocats/">165</a> Avocats (1)<br>📂 <a href="16%20Organisation%20judiciaire/166%20Notaires/">166</a> Notaires (4)</details> |
 | [17](17%20Communes/) | Communes | <details><summary>3 actes, voir le contenu</summary>📂 <a href="17%20Communes/171%20Dispositions%20g%C3%A9n%C3%A9rales%20Voir%20sous%20101%20Voir%20sous%20141/">171</a> Dispositions générales Voir sous 101 Voir sous 141 (1)<br>📂 <a href="17%20Communes/172%20Finances/">172</a> Finances (1)<br>📂 <a href="17%20Communes/176%20Prestations%20en%20faveur%20des%20%C3%89glises/">176</a> Prestations en faveur des Églises (1)</details> |
