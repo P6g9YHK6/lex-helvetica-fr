@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [900.01](900.01%20Loi%20sur%20l%27organisation%20professionnelle%20%28LOPr%29.md) | Loi sur l'organisation professionnelle | LOPr | 1944-12-22 | 1944-12-22 |
 | [900.01.1](900.01.1%20Arr%C3%AAt%C3%A9%20appliquant%20la%20loi%20sur%20l%27organisation%20professionnelle%20%28ALOPr%29.md) | Arrêté appliquant la loi du 12 décembre 1944 sur l'organisation professionnelle | ALOPr | 1955-07-05 | 1955-07-05 |
+| [900.03](900.03%20Loi%20sur%20le%20d%C3%A9veloppement%20r%C3%A9gional%20%28LDER%29.md) | Loi sur le développement régional | LDER | 1994-06-07 | 1994-06-07 |
 | [900.03.1](900.03.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20d%C3%A9veloppement%20%C3%A9conomique%20r%C3%A9gional%20%28RLDER%29.md) | Règlement d'application de la loi du 20 mai 1985 sur le développement économique régional | RLDER | 1986-07-02 | 1986-07-02 |
