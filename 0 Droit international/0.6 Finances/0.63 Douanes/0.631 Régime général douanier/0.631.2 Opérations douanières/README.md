@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.631.252.945.43](0.631.252.945.43%20Convention%20avec%20l%27Italie%20concernant%20le%20service%20des%20p%C3%A9ages%20dans%20les%20gares%20internationales%E2%80%A6%20%281882%29.md) | Convention du 15 décembre 1882 entre la Suisse et l'Italie concernant le service des péages dans les gares internationales de Chiasso et Luino |  | 1883-07-09 | 1925-03-18 ([RO 41 219](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
 | [0.631.252.945.44](0.631.252.945.44%20Convention%20avec%20l%27Italie%20r%C3%A9glant%20le%20service%20des%20douanes%20sur%20la%20ligne%20du%20chemin%20de%20fer%20du%20Simplon%E2%80%A6%20%281906%29.md) | Convention du 24 mars 1906 entre la Suisse et l'Italie réglant le service des douanes sur la ligne du chemin de fer du Simplon entre Brigue et Domodossola |  | 1906-05-25 | 1927-09-14 ([RO 43 369](https://fedlex.data.admin.ch/eli/oc/43/353_369_363)) |
 | [0.631.252.945.460](0.631.252.945.460%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20relative%20aux%20bureaux%20%C3%A0%20contr%C3%B4les%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention du 11 mars 1961 entre la Confédération suisse et la République italienne relative aux bureaux à contrôles nationaux juxtaposés et au contrôle en cours de route (avec protocole final) |  | 1963-07-10 | 1963-07-10 ([RO 1961 573](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
+| [0.631.252.945.462.5](0.631.252.945.462.5%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20de%20bureaux%20%C3%A0%20contr%C3%B4les%20nationaux%20juxtapos%C3%A9s%E2%80%A6%20%281963%29.md) | Accord du 31 mai 1963 entre la Suisse et l'Italie relatif à la création de bureaux à contrôles nationaux juxtaposés, au tunnel routier du Grand-Saint-Bernard |  | 1963-11-30 | 1963-11-30 ([RO 1964 88](https://fedlex.data.admin.ch/eli/oc/1964/92_88_88)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convention%20avec%20l%27Autriche%20relative%20au%20trafic%20fronti%C3%A8re%20%281947%29.md) | Convention du 30 avril 1947 entre la Suisse et l'Autriche relative au trafic frontière |  | 1948-02-25 | 1948-02-25 ([RO 1948 181](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.934.91](0.631.256.934.91%20Accord%20avec%20la%20France%20relatif%20%C3%A0%20la%20circulation%20frontali%C3%A8re%20%281946%29.md) | Accord du 1<sup>er</sup> août 1946 entre la Suisse et la France relatif à la circulation frontalière |  | 1946-09-01 | 1946-09-01 ([RO 63 448](https://fedlex.data.admin.ch/eli/oc/63/446_448_450)) |
 | [0.631.256.934.95](0.631.256.934.95%20Compromis%20d%27arbitrage%20avec%20la%20France%20au%20sujet%20des%20zones%20franches%20de%20la%20Haute-Savoie%20et%20du%20Pays%E2%80%A6%20%281924%29.md) | Compromis d'arbitrage du 30 octobre 1924 entre la Suisse et la France au sujet des zones franches de la Haute-Savoie et du Pays de Gex |  | 1928-03-21 | 1928-03-21 ([RO 44 37](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
