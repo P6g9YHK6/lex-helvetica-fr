@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [E 4 10.08](E%204%2010.08%20R%C3%A8glement%20d%C3%A9signant%20les%20autorit%C3%A9s%20comp%C3%A9tentes%20en%20mati%C3%A8re%20d%27application%20du%20code%20p%C3%A9nal%20%28RACP%29.md) | Règlement désignant les autorités compétentes en matière d'application du code pénal | RACP | 1994-01-01 | 1994-01-01 |
 | [E 4 10.12](E%204%2010.12%20R%C3%A8glement%20de%20l%27office%20cantonal%20du%20casier%20judiciaire%20%28ROCCJ%29.md) | Règlement de l'office cantonal du casier judiciaire | ROCCJ | 1994-01-01 | 1994-01-01 |
+| [E 4 20.03](E%204%2020.03%20R%C3%A8glement%20fixant%20le%20tarif%20des%20frais%20et%20d%C3%A9pens%20en%20mati%C3%A8re%20p%C3%A9nale%20%28RTFDP%29.md) | Règlement fixant le tarif des frais et dépens en matière pénale | RTFDP | 2001-05-03 | 2001-05-03 |
 | [E 4 20.09](E%204%2020.09%20R%C3%A8glement%20sur%20le%20sort%20des%20pi%C3%A8ces%20%C3%A0%20conviction%20de%20peu%20de%20valeur%20%28RPCPV%29.md) | Règlement sur le sort des pièces à conviction de peu de valeur | RPCPV | 1994-01-01 | 1994-01-01 |
 | [E 4 25](E%204%2025%20Concordat%20sur%20l%27entraide%20judiciaire%20et%20la%20coop%C3%A9ration%20intercantonale%20en%20mati%C3%A8re%20p%C3%A9nale%20%28CEJP%29.md) | Concordat sur l'entraide judiciaire et la coopération intercantonale en matière pénale | CEJP | 1993-11-02 | 1993-11-02 |
 | [E 4 25.0](E%204%2025.0%20Loi%20relative%20au%20concordat%20sur%20l%27entraide%20judiciaire%20et%20la%20coop%C3%A9ration%20intercantonale%E2%80%A6%20%28L-CEJP%29.md) | Loi relative au concordat sur l'entraide judiciaire et la coopération intercantonale en matière pénale | L-CEJP | 1993-07-31 | 1993-07-31 |
