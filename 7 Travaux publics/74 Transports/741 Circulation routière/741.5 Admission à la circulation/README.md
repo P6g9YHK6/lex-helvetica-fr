@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [741.51](741.51%20Ordonnance%20r%C3%A9glant%20l%27admission%20des%20personnes%20et%20des%20v%C3%A9hicules%20%C3%A0%20la%20circulation%20routi%C3%A8re%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 27 octobre 1976 réglant l'admission des personnes et des véhicules à la circulation routière (Ordonnance réglant l'admission à la circulation routière, OAC) | OAC | 1977-01-01 | 1998-10-01 ([RO 1998 2352](https://fedlex.data.admin.ch/eli/oc/1998/2352_2352_2352)) |
+| [741.511](741.511%20Ordonnance%20sur%20la%20r%C3%A9ception%20par%20type%20des%20v%C3%A9hicules%20routiers%20%28ORT%29.md) | Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT) | ORT | 1995-10-01 | 1998-10-01 ([RO 1998 2501](https://fedlex.data.admin.ch/eli/oc/1998/2501_2501_2501)) |
