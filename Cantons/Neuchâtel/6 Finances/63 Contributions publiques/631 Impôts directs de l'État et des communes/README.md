@@ -2,10 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [631.010.1](631.010.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20lieu%20du%20si%C3%A8ge%20du%20Tribunal%20fiscal.md) | Arrêté fixant le lieu du siège du Tribunal fiscal |  | 2001-01-01 | 2001-01-01 |
+| [631.011](631.011%20R%C3%A8glement%20concernant%20le%20traitement%20des%20demandes%20en%20remise%20des%20imp%C3%B4ts%20directs%20cantonal%20et%20communal.md) | Règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal |  | 2001-01-01 | 2001-01-01 |
+| [631.022](631.022%20R%C3%A8glement%20concernant%20la%20d%C3%A9termination%20de%20l%27estimation%E2%80%A6%20%28b%C3%A2timents%20et%20terrains%20non%20agricoles%2C%20REI%29.md) | Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiments et terrains non agricoles) | REI | 2001-01-01 | 2001-01-01 |
+| [631.023](631.023%20R%C3%A8glement%20concernant%20la%20d%C3%A9termination%20de%20l%27estimation%20cadastrale%20des%20immeubles%20%28b%C3%A2timent%E2%80%A6%20%28REIAgr%29.md) | Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiment et terrains affectés à l'économie rurale) | REIAgr | 2001-01-01 | 2001-01-01 |
+| [631.1](631.1%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%E2%80%A6.md) | Loi d'introduction de la loi fédérale sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 2001-01-01 | 2001-01-01 |
 | [631.10](631.10%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20constitution%20de%20r%C3%A9serves%E2%80%A6.md) | Arrêté d'exécution de la loi d'introduction de la loi fédérale sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 1988-10-01 | 1988-10-01 |
+| [631.31](631.31%20R%C3%A8glement%20concernant%20l%27imp%C3%B4t%20%C3%A0%20la%20source.md) | Règlement concernant l'impôt à la source |  | 2001-01-01 | 2001-01-01 |
