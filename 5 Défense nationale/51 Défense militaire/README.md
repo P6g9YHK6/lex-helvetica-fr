@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Domaines
 
@@ -15,4 +15,3 @@
 | [514](514%20%C3%89quipement%20militaire/) | Équipement militaire | <details><summary>12 actes, voir le contenu</summary>📂 <a href="514%20%C3%89quipement%20militaire/514.1%20Armement/">514.1</a> Armement. Équipement personnel. Inspection (2)<br>📂 <a href="514%20%C3%89quipement%20militaire/514.2%20Mat%C3%A9riel%20d%27arm%C3%A9e/">514.2</a> Matériel d&#x27;armée (1)<br>📂 <a href="514%20%C3%89quipement%20militaire/514.4%20Animaux/">514.4</a> Animaux (2)<br>📂 <a href="514%20%C3%89quipement%20militaire/514.5%20Mat%C3%A9riel%20de%20guerre%2C%20armes%20et%20munitions/">514.5</a> Matériel de guerre, armes et munitions (7)</details> |
 | [515](515%20Interdiction%20de%20certaines%20armes/) | Interdiction de certaines armes | <details><summary>1 actes, voir le contenu</summary>📄 <a href="515%20Interdiction%20de%20certaines%20armes/515.08%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20soutien%20%C3%A0%20l%27%C3%A9limination%20et%20%C3%A0%20la%20non-prolif%C3%A9ration%20des%20armes%20chimiques.md">515.08</a> Loi fédérale du 21 mars 2003 sur le soutien à l&#x27;élimination et à la non-prolifération des armes chimiques</details> |
 | [518](518%20Protection%20des%20victimes%20de%20la%20guerre/) | Protection des victimes de la guerre | <details><summary>2 actes, voir le contenu</summary>📄 <a href="518%20Protection%20des%20victimes%20de%20la%20guerre/518.0%20Arr%C3%AAt%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral%20concernant%20l%27application%20des%20conventions%20de%20Gen%C3%A8ve%20dans%20l%27arm%C3%A9e.md">518.0</a> Arrêté du Conseil fédéral du 29 août 1952 concernant l&#x27;application des conventions de Genève dans l&#x27;armée<br>📄 <a href="518%20Protection%20des%20victimes%20de%20la%20guerre/518.52%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20les%20Protocoles%20additionnels%20aux%20conventions%20de%20Gen%C3%A8ve.md">518.52</a> Arrêté fédéral du 9 octobre 1981 concernant les Protocoles additionnels aux conventions de Genève</details> |
-| [519](519%20Engagement%20de%20l%27arm%C3%A9e/) | Engagement de l'armée | <details><summary>1 actes, voir le contenu</summary>📄 <a href="519%20Engagement%20de%20l%27arm%C3%A9e/519.2%20Ordonnance%20sur%20la%20dispense%20et%20la%20mise%20en%20cong%C3%A9%20du%20service%20d%27appui%20et%20du%20service%20actif%20%28ODCA%29%20%281995%29.md">519.2</a> Ordonnance du 18 octobre 1995 sur la dispense et la mise en congé du service d&#x27;appui et du service actif (ODCA)</details> |
