@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [822.103](822.103%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20du%20Tribunal%20du%20travail.md) | Arrêté fixant les indemnités dues aux membres du Tribunal du travail |  | 1997-01-01 | 1997-01-01 |
 | [822.106](822.106%20R%C3%A8glement%20sur%20l%E2%80%99octroi%20de%20permis%20professionnels%20pour%20les%20conducteurs%E2%80%A6%20%28permis%20machinistes%2C%20RPM%29.md) | Règlement sur l’octroi de permis professionnels pour les conducteurs de machines de travail (permis machinistes) | RPM | 2001-10-01 | 2001-10-01 |
 | [822.2](822.2%20Loi%20sur%20le%20repos%20du%20dimanche%20et%20des%20jours%20de%20f%C3%AAte.md) | Loi sur le repos du dimanche et des jours de fête |  | 1996-05-01 | 1996-05-01 |
+| [822.20](822.20%20Loi%20concernant%20l%27ouverture%20des%20magasins.md) | Loi concernant l'ouverture des magasins |  | 2002-11-01 | 2002-11-01 |
 | [822.200](822.200%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20repos%20du%20dimanche%20et%20des%20jours%20de%20f%C3%AAte.md) | Règlement d'exécution de la loi sur le repos du dimanche et des jours de fête |  | 1966-12-02 | 1966-12-02 |
 | [822.3](822.3%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20travail%20%C3%A0%20domicile.md) | Loi d'application de la loi fédérale sur le travail à domicile |  | 1996-05-01 | 1996-05-01 |
 | [823.210](823.210%20Arr%C3%AAt%C3%A9%20concernant%20l%27attribution%20de%20la%20main-d%27oeuvre%20%C3%A9trang%C3%A8re.md) | Arrêté concernant l'attribution de la main-d'oeuvre étrangère |  | 1982-11-01 | 1982-11-01 |
