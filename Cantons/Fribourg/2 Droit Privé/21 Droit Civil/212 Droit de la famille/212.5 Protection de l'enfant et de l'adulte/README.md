@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [212.5.1](212.5.1%20Loi%20d%E2%80%99organisation%20tut%C3%A9laire%20%28LOT%29.md) | Loi d’organisation tutélaire | LOT | 1950-09-15 | 1987-01-01 |
+| [212.5.1](212.5.1%20Loi%20d%E2%80%99organisation%20tut%C3%A9laire%20%28LOT%29.md) | Loi d’organisation tutélaire | LOT | 1950-09-15 | 1998-12-01 |
