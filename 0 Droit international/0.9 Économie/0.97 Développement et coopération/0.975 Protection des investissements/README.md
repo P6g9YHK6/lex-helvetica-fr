@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.975.241.8](0.975.241.8%20Accord%20avec%20la%20R%C3%A9publique%20Populaire%20Hongroise%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 5 octobre 1988 entre la Confédération suisse et la République Populaire Hongroise concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1989-05-16 | 1989-05-16 ([RO 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
+| [0.975.245.8](0.975.245.8%20Accord%20avec%20le%20Gouvernement%20de%20la%20Jama%C3%AFque%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%281990%29.md) | Accord du 11 décembre 1990 entre la Confédération suisse et le Gouvernement de la Jamaïque concernant la promotion et la protection réciproques des investissements |  | 1991-11-21 | 1991-11-21 ([RO 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
 | [0.975.252.31](0.975.252.31%20Protocole%20d%27application%20de%20l%27accord%20de%20commerce%2C%20de%20protection%20des%20investissements%E2%80%A6%20%281968%29.md) | Protocole d'application de l'accord de commerce, de protection des investissements et de coopération technique entre la Confédération Suisse et la République Malgache du 17 mars 1964, en ce qui concerne la coopération technique, du 11 décembre 1968 |  | 1971-06-30 | 1971-06-30 ([RO 1971 1197](https://fedlex.data.admin.ch/eli/oc/1971/1197_1197_1197)) |
 | [0.975.252.7](0.975.252.7%20Convention%20avec%20le%20Gouvernement%20de%20Malaisie%20concernant%20l%27encouragement%E2%80%A6%20%28avec%20%C3%A9changes%20de%20lettres%29.md) | Convention du 1<sup>er</sup> mars 1978 entre le Gouvernement de la Confédération suisse et le Gouvernement de Malaisie concernant l'encouragement et la protection réciproque des investissements (avec échanges de lettres) |  | 1978-06-09 | 1978-06-09 ([RO 1978 1183](https://fedlex.data.admin.ch/eli/oc/1978/1183_1183_1183)) |
 | [0.975.254.1](0.975.254.1%20Accord%20avec%20la%20R%C3%A9publique%20du%20Mali%20concernant%20l%27encouragement%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281978%29.md) | Accord du 8 mars 1978 entre la Confédération suisse et la République du Mali concernant l'encouragement et la protection réciproque des investissements |  | 1978-12-08 | 1978-12-08 ([RO 1979 222](https://fedlex.data.admin.ch/eli/oc/1979/222_222_222)) |
