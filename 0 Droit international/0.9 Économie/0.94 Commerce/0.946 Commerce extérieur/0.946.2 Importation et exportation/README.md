@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [0.946.297.631](0.946.297.631%20Convention%20de%20commerce%20avec%20la%20Turquie%20%28avec%20protocole%20de%20signature%29.md) | Convention de commerce du 13 décembre 1930 entre la Suisse et la Turquie (avec protocole de signature) |  | 1932-05-12 | 1932-05-12 ([RO 48 202](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
 | [0.946.297.725](0.946.297.725%20Convention%20commerciale%20avec%20l%27Estonie%20%28avec%20protocole%20final%29.md) | Convention commerciale du 14 octobre 1925 entre la Suisse et l'Estonie (avec protocole final) |  | 1926-05-31 | 1926-05-31 ([RO 42 276](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Convention%20commerciale%20avec%20la%20Lettonie%20%28avec%20protocole%20final%29.md) | Convention commerciale du 4 décembre 1924 entre la Suisse et la Lettonie (avec protocole final) |  | 1925-05-02 | 1925-05-02 ([RO 41 315](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
+| [0.946.297.761](0.946.297.761%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20orientale%20de%20l%27Uruguay%20%28avec%20protocole%20add.%29.md) | Accord commercial du 4 mars 1938 entre la Confédération suisse et la République orientale de l'Uruguay (avec protocole add.) |  | 1941-10-21 | 1941-10-21 ([RO 57 1171](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
