@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.111](173.111%20D%C3%A9cret%20portant%20application%20de%20la%20loi%20sur%20le%20statut%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%E2%80%A6%20%28OPer%29.md) | Décret portant application de la loi sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura | OPer | 1996-01-01 | 1996-01-01 |
+| [173.111.21](173.111.21%20Directive%20relative%20aux%20cong%C3%A9s%20pay%C3%A9s%20octroy%C3%A9s%20aux%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20assumant%20une%E2%80%A6.md) | Directive relative aux congés payés octroyés aux magistrats, fonctionnaires et employés assumant une charge publique autre que celle de parlementaire fédéral ou cantonal |  | 1999-02-09 | 1999-02-09 |
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
 | [173.111.4](173.111.4%20Ordonnance%20sur%20les%20mutations%20d%E2%80%99agents%20de%20l%E2%80%99administration%20jurassienne.md) | Ordonnance sur les mutations d’agents de l’administration jurassienne |  | 1994-03-01 | 1994-03-01 |
 | [173.111.51](173.111.51%20Directives%20concernant%20l%E2%80%99octroi%20de%20cong%C3%A9s%20extraordinaires%20pour%20les%20besoins%20du%20perfectionnement%E2%80%A6.md) | Directives concernant l’octroi de congés extraordinaires pour les besoins du perfectionnement professionnel, de l’acquisition d’une formation professionnelle ou pour l’exercice d’une activité sportive |  | 1982-05-04 | 1982-05-04 |
