@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [L 5 15](L%205%2015%20Loi%20sur%20les%20obligations%20des%20entrepreneurs%20de%20chantiers%20en%20cas%20d%27accidents%20%28LOECA%29.md) | Loi sur les obligations des entrepreneurs de chantiers en cas d'accidents | LOECA | 1994-06-25 | 1994-06-25 |
 | [L 5 20.01](L%205%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20d%C3%A9molitions%2C%20transformations%20et%20r%C3%A9novations%20de%20maisons%E2%80%A6%20%28RDTR%29.md) | Règlement d'application de la loi sur les démolitions, transformations et rénovations de maisons d'habitation | RDTR | 2000-04-27 | 2000-04-27 |
 | [L 5 25](L%205%2025%20Loi%20sur%20le%20ramonage%20et%20les%20contr%C3%B4les%20sp%C3%A9cifiques%20des%20%C3%A9manations%20de%20fum%C3%A9es%20%28LRam%29.md) | Loi sur le ramonage et les contrôles spécifiques des émanations de fumées | LRam | 2000-01-01 | 2000-01-01 |
+| [L 5 25.01](L%205%2025.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20ramonage%20et%20les%20contr%C3%B4les%20sp%C3%A9cifiques%20des%20%C3%A9manations%E2%80%A6%20%28RRam%29.md) | Règlement d'application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée | RRam | 2002-03-01 | 2002-03-01 |
 | [L 5 30.02](L%205%2030.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20substances%20explosibles%20%28mati%C3%A8res%E2%80%A6%20%28RaLExpl%29.md) | Règlement d'application de la loi fédérale sur les substances explosibles (matières explosives, engins pyrotechniques et substances facilement inflammables à risque d'explosion) | RaLExpl | 2001-03-01 | 2001-03-01 |
 | [L 5 40](L%205%2040%20Loi%20sur%20l%27exercice%20des%20professions%20d%27architecte%20et%20d%27ing%C3%A9nieur%20%28LPAI%29.md) | Loi sur l'exercice des professions d'architecte et d'ingénieur | LPAI | 2000-01-01 | 2000-01-01 |
 | [L 5 40.01](L%205%2040.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27exercice%20des%20professions%20d%27architecte%20et%20d%27ing%C3%A9nieur%20%28RPAI%29.md) | Règlement d'application de la loi sur l'exercice des professions d'architecte et d'ingénieur | RPAI | 1994-01-01 | 1994-01-01 |
