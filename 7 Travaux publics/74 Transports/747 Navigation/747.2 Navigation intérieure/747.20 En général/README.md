@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [747.201](747.201%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20navigation%20int%C3%A9rieure%20%28LNI%29.md) | Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI) | LNI | 1976-04-01 | 2000-01-01 ([RO 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
+| [747.201](747.201%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20navigation%20int%C3%A9rieure%20%28LNI%29.md) | Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI) | LNI | 1976-04-01 | 2003-02-01 ([RO 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
 | [747.201.1](747.201.1%20Ordonnance%20sur%20la%20navigation%20dans%20les%20eaux%20suisses%20%28Ordonnance%20sur%20la%20navigation%20int%C3%A9rieure%2C%20ONI%29.md) | Ordonnance du 8 novembre 1978 sur la navigation dans les eaux suisses (Ordonnance sur la navigation intérieure, ONI) | ONI | 1979-04-01 | 2001-05-01 ([RO 2001 1089](https://fedlex.data.admin.ch/eli/oc/2001/167)) |
 | [747.201.5](747.201.5%20Ordonnance%20sur%20l%27expertise%20des%20types%20de%20bateaux.md) | Ordonnance du 23 janvier 1985 sur l'expertise des types de bateaux |  | 1985-04-01 | 2001-05-01 ([RO 2001 1128](https://fedlex.data.admin.ch/eli/oc/2001/168)) |
 | [747.201.55](747.201.55%20Ordonnance%20sur%20la%20perception%20d%E2%80%99%C3%A9moluments%20de%20l%E2%80%99organe%20d%E2%80%99homologation%20de%20bateaux.md) | Ordonnance sur la perception d’émoluments de l’organe d’homologation de bateaux |  | 2001-07-16 | 2001-07-16 ([RO 2001 1900](https://fedlex.data.admin.ch/eli/oc/2001/290)) |
