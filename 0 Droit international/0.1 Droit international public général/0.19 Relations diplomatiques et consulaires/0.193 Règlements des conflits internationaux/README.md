@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [0.193.413.36](0.193.413.36%20Trait%C3%A9%20d%27arbitrage%20et%20de%20conciliation%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281931%29.md) | Traité d'arbitrage et de conciliation du 16 février 1931 entre la Suisse et les États-Unis d'Amérique |  | 1932-05-23 | 1932-05-23 ([RO 48 298](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
 | [0.193.413.45](0.193.413.45%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Finlande%20%281927%29.md) | Traité de conciliation et de règlement judiciaire du 16 novembre 1927 entre la Suisse et la Finlande |  | 1928-06-11 | 1928-06-11 ([RO 44 418](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
 | [0.193.413.49](0.193.413.49%20Trait%C3%A9%20de%20conciliation%20et%20d%27arbitrage%20obligatoire%20avec%20la%20France%20%281925%29.md) | Traité de conciliation et d'arbitrage obligatoire du 6 avril 1925 entre la Suisse et la France |  | 1934-03-23 | 1934-03-23 ([RO 50 275](https://fedlex.data.admin.ch/eli/oc/50/266_275_314)) |
+| [0.193.413.67](0.193.413.67%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20le%20Royaume-Uni%E2%80%A6%20%281965%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 7 juillet 1965 entre la Confédération Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexes et échange de lettres) |  | 1967-02-09 | 1967-02-09 ([RO 1966 1591](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.413.72](0.193.413.72%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Gr%C3%A8ce%20%281925%29.md) | Traité de conciliation et de règlement judiciaire du 21 septembre 1925 entre la Suisse et la Grèce |  | 1929-02-28 | 1929-02-28 ([RO 45 60](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.49](0.193.414.49%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20Isra%C3%ABl%20%281965%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 2 août 1965 entre la Suisse et Israël |  | 1966-12-14 | 1966-12-14 ([RO 1966 1591](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.414.54](0.193.414.54%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Italie%20%281924%29.md) | Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie |  | 1925-01-29 | 1925-01-29 ([RO 41 183](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
