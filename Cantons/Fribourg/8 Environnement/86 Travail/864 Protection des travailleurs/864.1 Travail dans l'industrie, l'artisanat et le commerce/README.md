@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [864.1.16](864.1.16%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20administratifs%20pour%20les%20autorisations%20et%20approbations%20donn%C3%A9es%E2%80%A6.md) | Arrêté fixant les émoluments administratifs pour les autorisations et approbations données en application de la législation sur le travail dans l’industrie, l’artisanat et le commerce |  | 1975-03-03 | 2002-01-01 ([FR 2002_005](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1371/pdf_file)) |
+| [864.1.16](864.1.16%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20administratifs%20pour%20les%20autorisations%20et%20approbations%20donn%C3%A9es%E2%80%A6.md) | Arrêté fixant les émoluments administratifs pour les autorisations et approbations données en application de la législation sur le travail dans l’industrie, l’artisanat et le commerce |  | 1975-03-03 | 2002-03-01 ([FR 2002_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1439/pdf_file)) |
