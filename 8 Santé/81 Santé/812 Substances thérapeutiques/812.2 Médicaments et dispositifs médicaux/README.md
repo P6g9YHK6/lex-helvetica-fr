@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [812.211](812.211%20Ordonnance%20sur%20la%20publication%20de%20la%20pharmacop%C3%A9e%20%28Ordonnance%20sur%20la%20pharmacop%C3%A9e%2C%20OPha%29.md) | Ordonnance du 20 août 1997 sur la publication de la pharmacopée (Ordonnance sur la pharmacopée, OPha) | OPha | 1997-10-01 | 2001-01-01 ([RO 2001 134](https://fedlex.data.admin.ch/eli/oc/2001/29)) |
+| [812.211](812.211%20Ordonnance%20sur%20la%20publication%20de%20la%20pharmacop%C3%A9e%20%28Ordonnance%20sur%20la%20pharmacop%C3%A9e%2C%20OPha%29.md) | Ordonnance du 20 août 1997 sur la publication de la pharmacopée (Ordonnance sur la pharmacopée, OPha) | OPha | 1997-10-01 | 2001-11-01 ([RO 2001 2729](https://fedlex.data.admin.ch/eli/oc/2001/409)) |
