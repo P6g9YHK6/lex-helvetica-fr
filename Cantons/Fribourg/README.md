@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 88](https://img.shields.io/badge/Actes-88-A3261F)
+![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>16 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Peuple%20et%20Territoire/">11</a> Peuple et Territoire (2)<br>📂 <a href="1%20%C3%89tat/12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/">12</a> Autorités Cantonales et Administration (11)<br>📂 <a href="1%20%C3%89tat/13%20Justice/">13</a> Justice (1)<br>📂 <a href="1%20%C3%89tat/19%20Rapports%20%C3%89GLISES-%C3%89TAT/">19</a> Rapports ÉGLISES-ÉTAT (2)</details> |
+| [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>17 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Peuple%20et%20Territoire/">11</a> Peuple et Territoire (2)<br>📂 <a href="1%20%C3%89tat/12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/">12</a> Autorités Cantonales et Administration (12)<br>📂 <a href="1%20%C3%89tat/13%20Justice/">13</a> Justice (1)<br>📂 <a href="1%20%C3%89tat/19%20Rapports%20%C3%89GLISES-%C3%89TAT/">19</a> Rapports ÉGLISES-ÉTAT (2)</details> |
 | [2](2%20Droit%20Priv%C3%A9/) | Droit Privé - Procédure Civile - Exécution Forcée | <details><summary>11 actes, voir le contenu</summary>📂 <a href="2%20Droit%20Priv%C3%A9/21%20Droit%20Civil/">21</a> Droit Civil (4)<br>📂 <a href="2%20Droit%20Priv%C3%A9/26%20Notariat/">26</a> Notariat - Légalisations (1)<br>📂 <a href="2%20Droit%20Priv%C3%A9/28%20Poursuite%20Pour%20Dettes%20et%20Faillite/">28</a> Poursuite Pour Dettes et Faillite (6)</details> |
 | [3](3%20Droit%20P%C3%A9nal/) | Droit Pénal - Procédure Pénale - Exécution | <details><summary>1 actes, voir le contenu</summary>📂 <a href="3%20Droit%20P%C3%A9nal/34%20Ex%C3%A9cution%20des%20Peines%20et%20Mesures/">34</a> Exécution des Peines et Mesures (1)</details> |
 | [4](4%20Formation/) | Formation - Culture - Sport | <details><summary>6 actes, voir le contenu</summary>📂 <a href="4%20Formation/41%20%C3%89cole/">41</a> École (4)<br>📂 <a href="4%20Formation/43%20Hautes%20Ecoles/">43</a> Hautes Ecoles (2)</details> |
