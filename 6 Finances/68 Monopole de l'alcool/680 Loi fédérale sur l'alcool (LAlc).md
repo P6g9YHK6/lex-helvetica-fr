@@ -3,19 +3,19 @@ sr: "680"
 title: "Loi fédérale du 21 juin 1932 sur l'alcool (LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/19990101/fr"
-version_date: "1999-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/19990701/fr"
+version_date: "1999-07-01"
 type: "Loi fédérale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
 source_format: "docx"
 ---
 
-(Etat le 24 décembre 1998)up6[^preface-1]¶680
+(Etat le 6 juillet 1999)up6 680
 
 # Loi fédérale sur l'alcool
 
-du 21 juin 1932 (Etat le 24 décembre 1998)
+du 21 juin 1932 (Etat le 6 juillet 1999)
 
 L'Assemblée fédérale de la Confédération suisse,
 
@@ -23,7 +23,6 @@ vu l'article 32bis de la constitution fédérale[^preamble-1]; vu le message du 
 
 arrête:
 
-[^preface-1]: RO 48 437 et RS 6 853
 [^preamble-1]: RS 101
 [^preamble-2]: FF 1931 I 729
 
@@ -41,11 +40,13 @@ La fabrication, la rectification, l'importation, l'exportation, le transit, la v
 
 <sup>1</sup> Est réputé «boisson distillée» aux termes de la présente loi l'alcool éthylique sous toutes ses formes, quel qu'en soit le mode de fabrication.
 
-<sup>2</sup> Sous réserve de la restriction prévue à l'alinéa 3, les produits alcooliques obtenus uniquement par fermentation ne sont pas soumis aux dispositions de la présente loi.
+<sup>2</sup> Sous réserve de la restriction prévue au 3e alinéa, les produits alcooliques obtenus uniquement par fermentation dont la teneur en alcool ne dépasse pas 15 pour cent du volume ne sont pas soumis aux dispositions de la présente loi.[^art_2-1]
 
 <sup>3</sup> Les produits additionnés d'alcool tombent sous le coup de la présente loi.
 
 <sup>4</sup> Une ordonnance du Conseil fédéral soumettra à la présente loi tout autre alcool susceptible de servir de boisson et de remplacer l'alcool éthylique.
+
+[^art_2-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
 ## Chapitre II. Production indigène
 
@@ -212,11 +213,12 @@ La fabrication, la rectification, l'importation, l'exportation, le transit, la v
 
 <sup>4</sup> …[^art_12-3]
 
-<sup>5</sup> La fabrication des eaux-de-vie de spécialités au moyen de matières premières importées ou de déchets de ces matières est soumise à un droit de monopole calculé sur la quantité d'eau-de-vie officiellement constatée ou sur la quantité de matières premières et leur rendement présumé en alcool. Si ce droit n'a pas été acquitté à la frontière, la distillation n'est permise que moyennant autorisation spéciale de la Régie et paiement du droit. L'autorisation doit être demandée au plus tard au moment où la marchandise est remise au distillateur.
+<sup>5</sup> …[^art_12-4]
 
 [^art_12-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 [^art_12-2]: Nouvelle expression selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341). Il a été tenu compte de cette modification dans tout le présent texte.
 [^art_12-3]: Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+[^art_12-4]: Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 ##### b. Distilleries à façon
 
@@ -345,9 +347,15 @@ Le bouilleur de cru n'est autorisé à garder en franchise d'impôt que l'eau-de
 
 #### 3. Taux de l'impôt
 
-##### Art. 22 <a id="art-22"></a>
+##### Art. 22[^art_22-1] <a id="art-22"></a>
 
-Le Conseil fédéral fixe le taux de l'impôt pour chaque sorte d'eau-de-vie, les intéressés entendus. Ce taux sera fixé de telle manière que le producteur ou le récoltant puissent tirer un prix équitable de leurs matières premières. Le montant de l'impôt ne pourra dépasser en aucun cas la différence entre le prix d'achat et le prix de vente de l'eau-de-vie de fruits à pépins pratiqués par la Régie.
+<sup>1</sup> Le Conseil fédéral, après avoir entendu les intéressés, fixe le taux de l'impôt. Il tient compte en particulier des taux d'imposition appliqués dans les pays voisins.
+
+<sup>2</sup> Il favorise les petits producteurs pour une quantité déterminée de production, à la condition que les matières premières distillées, au sens de l'article 14, 1er alinéa, proviennent exclusivement de leur propre production ou aient été récoltées par leur soin à l'état sauvage dans le pays.
+
+<sup>3</sup> L'impôt est fixé par hectolitre d'alcool pur à la température de 20 C.
+
+[^art_22-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
 #### 4. Procédure. Exigibilité
 
@@ -360,6 +368,26 @@ Le Conseil fédéral fixe le taux de l'impôt pour chaque sorte d'eau-de-vie, le
 <sup>3</sup> Les agents chargés de la taxation ont le droit de se faire montrer les appareils et les provisions. L'exploitant est tenu de leur fournir tous renseignements nécessaires. Ils peuvent consulter la comptabilité des distilleries concessionnaires.
 
 <sup>4</sup> La Régie fixe la date à laquelle l'impôt est exigible.
+
+#### V*a*. Imposition des produits alcooliques destinés à la consommation
+
+##### Art. 23bis[^art_23bis-1] <a id="art-23bis"></a>
+
+<sup>1</sup> Sont imposés de la même manière que les eaux-de-vie de spécialités:
+
+- a. Les produits additionnés de boissons distillées;
+- b. Les vins naturels, les vins de fruits et de baies et les vins faits à partir d'autres matières premières, dont la teneur en alcool dépasse 15 pour cent du volume, les spécialités de vin, les vins doux et les mistelles;
+- c. Les vermouths et autres vins de raisins frais préparés avec des plantes ou des substances aromatiques.
+
+<sup>2</sup> L'impôt est réduit de 50 pour cent pour:
+
+- a. Les vins naturels, les vins de fruits et de baies et les vins faits à partir d'autres matières premières, dont la teneur en alcool est de plus de 15 pour cent mais au plus de 22 pour cent du volume;
+- b. Les spécialités de vin, les vins doux et les mistelles, dont la teneur en alcool est au plus de 22 pour cent du volume;
+- c. Les vermouths et autres vins de raisins frais préparés avec des plantes ou des substances aromatiques, dont la teneur en alcool est au plus de 22 pour cent du volume.
+
+<sup>3</sup> Le Conseil fédéral règle l'assujettissement à l'impôt ainsi que le remboursement ou l'imputation de la charge fiscale perçue, conformément à la présente loi, sur les matières employées.
+
+[^art_23bis-1]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
 ### VI. ...
 
@@ -383,41 +411,37 @@ La Régie fédérale des alcools peut ordonner que les appareils à distiller qu
 
 ### I. Monopole d'importation de la Confédération
 
-#### Art. 27 <a id="art-27"></a>
+#### Art. 27[^art_27-1] <a id="art-27"></a>
 
-Le droit d'importer les boissons distillées appartient exclusivement à la Confédération.
+<sup>1</sup> Le droit d'importer des boissons distillées dont la teneur en alcool est au moins de 80 pour cent du volume appartient exclusivement à la Confédération.
+
+<sup>2</sup> La Régie fédérale des alcools peut autoriser des tiers à importer des alcools qu'elle ne commercialise pas elle-même.
+
+[^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
 ### II. Importation par les particuliers
 
 #### 1. Objet
 
-##### a. Eaux-de-vie, liqueurs, etc.
+##### a. Boissons distillées destinées à la consommation,
 
-###### Art. 28 <a id="art-28"></a>
+###### Art. 28[^art_28-1] <a id="art-28"></a>
 
-<sup>1</sup> Les boissons distillées n'entrant pas dans la catégorie des trois-six et alcools et ne contenant pas plus de 75 pour cent d'alcool pur peuvent être importées par des particuliers aux conditions que détermine le Conseil fédéral et moyennant paiement d'un droit de monopole fixé sans égard à leur richesse en alcool.
+Les boissons distillées destinées à la consommation peuvent être importées moyennant le paiement d'un droit de monopole égal à l'impôt grevant les eaux-de-vie de spécialités.
 
-<sup>2</sup> L'importation des spécialités de trois-six ou d'alcools, ainsi que des boissons distillées contenant plus de 75 pour cent d'alcool pur, n'est permise qu'au vu d'une autorisation spéciale de la Régie fédérale des alcools. Une taxe supplémentaire peut être perçue pour chaque degré en sus.
+[^art_28-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
-<sup>3</sup> Le droit de monopole peut être augmenté d'un quart pour les importations d'un poids brut inférieur à 50 kg. Ces importations ne sont dans ce cas pas soumises aux dispositions de l'article 41 concernant l'imposition du commerce de détail des boissons distillées.
+##### b. Produits alcooliques
 
-<sup>4</sup> Le droit de monopole peut être augmenté à concurrence de la moitié pour certaines sortes d'eaux-de-vie qui seront désignées dans une ordonnance d'exécution.
+###### Art. 29[^art_29-1] <a id="art-29"></a>
 
-<sup>5</sup> Le droit de monopole peut être abaissé jusqu'au cinquième pour les produits contenant moins de 20 pour cent d'alcool pur.
+Les produits alimentaires solides contenant de l'alcool sont imposés au taux du produit alcoolique qu'ils contiennent. Au surplus, les droits de monopole perçus à l'importation de produits alcooliques destinés à la consommation sont réglés conformément à l'article 23bis.
 
-##### b. Vins riches en alcool
+[^art_29-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
-###### Art. 29 <a id="art-29"></a>
+###### Art. 30[^art_30-1] <a id="art-30"></a>
 
-Les vins contenant plus de 12 pour cent d'alcool pur peuvent être soumis à un droit de monopole pour l'excédent.
-
-##### c. Matières premières
-
-###### Art. 30 <a id="art-30"></a>
-
-<sup>1</sup> L'importation des matières destinées à la distillation est soumise à un droit de monopole proportionné à leur rendement présumé en alcool. Le droit sera remboursé s'il est prouvé que les matières imposées ont été utilisées de manière à en rendre toute distillation impossible.
-
-<sup>2</sup> L'article 12, 5e alinéa, est applicable aux matières importées qui n'ont pas payé le droit de monopole à la frontière.
+[^art_30-1]: Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 ##### d. Produits alcooliques impropres à la boisson
 
@@ -437,13 +461,14 @@ Les alcools et les produits contenant de l'alcool qui sont impropres à la conso
 
 ##### Art. 34 <a id="art-34"></a>
 
-<sup>1</sup> Les droits de monopole et de compensation et taxes supplémentaires payables à la frontière sont perçus par les agents de la douane pour le compte de la Régie fédérale des alcools.
+<sup>1</sup> Les droits de monopole payables à la frontière sont perçus par les organes douaniers pour le compte de la Régie fédérale des alcools.[^art_34-1]
 
 <sup>2</sup> Le calcul, la perception et la garantie de ces droits et taxes sont régis par la législation douanière.
 
-<sup>3</sup> …[^art_34-1]
+<sup>3</sup> Le Conseil fédéral peut autoriser les entreprises qui offrent les garanties nécessaires à exercer leurs activités touchant les boissons distillées en suspension de droit dans un entrepôt fiscal. La taxation incombe à la Régie fédérale des alcools.[^art_34-2]
 
-[^art_34-1]: Abrogé par le ch. I de la LF du 19 déc. 1969 (RO 1970 529; FF 1969 I 1006).
+[^art_34-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
+[^art_34-2]: Abrogé par le ch. I de la LF du 19 déc. 1969 (RO 1970 529; FF 1969 I 1006). Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
 ### III. Droits de douane
 
@@ -467,7 +492,9 @@ Les alcools et les produits contenant de l'alcool qui sont impropres à la conso
 
 <sup>4</sup> Aucun remboursement ne sera opéré sur les exportations de quantités inférieures à 5 kg poids brut.
 
-<sup>5</sup> Le transit de l'alcool, des produits contenant de l'alcool et des matières distillables est exonéré de toute taxe fiscale. Les dispositions de la législation douanière sont applicables à la garantie des droits prévus par la présente loi.
+<sup>5</sup> Le transit de l'alcool et des produits contenant de l'alcool est exonéré de toute taxe fiscale prévue par la présente loi. Les prescriptions de la législation douanière sont applicables à la garantie des droits prévus par la présente loi.[^art_36-1]
+
+[^art_36-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
 ## Chapitre IV. Vente par la Régie
 
@@ -1037,7 +1064,7 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 [^art_71-2]: RS 172.221.10
 [^art_71-3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 [^art_71-4]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
-[^art_71-5]: Abrogé par le ch. III al. 2 let. a de la LF du 21 déc. 1966 modifiant la loi sur le Service des postes (RS 783.0 in fine, disp. fin. mod. 21 déc. 1966).
+[^art_71-5]: Abrogé par le ch. III al. 2 let. a de la LF du 21 déc. 1966 modifiant la loi sur le Service des postes (RO 1967 1533).
 [^art_71-6]: Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 ##### Art. 72[^art_72-1] <a id="art-72"></a>
@@ -1110,7 +1137,5 @@ Sont abrogées, dès l'entrée en vigueur de la présente loi, la loi fédérale
 Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi. Il édicte les prescriptions nécessaires à son exécution.
 
 Date de l'entrée en vigueur: 1er janvier 1933[^art_78-1]
-
-<br>
 
 [^art_78-1]: Art. 160 du R d'ex. du 19 déc. 1932 [RS 6 881]
