@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Domaines
 
@@ -12,3 +12,9 @@
 | [0.231](0.231%20Droit%20d%27auteur/) | Droit d'auteur | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.231%20Droit%20d%27auteur/0.231.172%20Convention%20pour%20la%20protection%20des%20producteurs%20de%20phonogrammes%20contre%20la%20reproduction%20non%E2%80%A6%20%281971%29.md">0.231.172</a> Convention du 29 octobre 1971 pour la protection des producteurs de phonogrammes contre la reproduction non autorisée de leurs phonogrammes</details> |
 | [0.232](0.232%20Propri%C3%A9t%C3%A9%20industrielle/) | Propriété industrielle | <details><summary>34 actes, voir le contenu</summary>📂 <a href="0.232%20Propri%C3%A9t%C3%A9%20industrielle/0.232.0%20En%20g%C3%A9n%C3%A9ral/">0.232.0</a> En général (1)<br>📂 <a href="0.232%20Propri%C3%A9t%C3%A9%20industrielle/0.232.1%20Indications%20de%20provenance%2C%20marques%2C%20mod%C3%A8les%2C%20dessins%E2%80%A6/">0.232.1</a> Indications de provenance, marques, modèles, dessins, brevets d&#x27;invention, protection des obtentions végétales (33)</details> |
 | [0.235](0.235%20Protection%20des%20donn%C3%A9es/) | Protection des données | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.235%20Protection%20des%20donn%C3%A9es/0.235.1%20Convention%20pour%20la%20protection%20des%20personnes%20%C3%A0%20l%27%C3%A9gard%20du%20traitement%20automatis%C3%A9%20des%20donn%C3%A9es%E2%80%A6%20%281981%29.md">0.235.1</a> Convention du 28 janvier 1981 pour la protection des personnes à l&#x27;égard du traitement automatisé des données à caractère personnel</details> |
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [0.230](0.230%20Convention%20instituant%20l%27Organisation%20Mondiale%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%281967%29.md) | Convention du 14 juillet 1967 instituant l'Organisation Mondiale de la Propriété Intellectuelle |  | 1970-04-26 | 2003-08-25 ([RO 2003 4051](https://fedlex.data.admin.ch/eli/oc/2003/593)) |
