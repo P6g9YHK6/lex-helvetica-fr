@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [917.1](917.1%20Loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res%20%28LAF%29.md) | Loi sur les améliorations foncières | LAF | 1991-01-01 | 1994-01-01 ([FR BL/AGS 1993 f 449 / d 452](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10117/pdf_file)) |
+| [917.11](917.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res.md) | Règlement d’exécution de la loi sur les améliorations foncières |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1992 f 294 / d 294](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10353/pdf_file)) |
