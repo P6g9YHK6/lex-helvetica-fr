@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [935.51](935.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels%20%28LLP%29.md) | Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels | LLP | 1924-07-01 | 2004-04-01 ([RO 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
 | [935.52](935.52%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20de%20hasard%20et%20les%20maisons%20de%20jeu%20%28Loi%20sur%20les%20maisons%20de%20jeu%2C%20LMJ%29.md) | Loi fédérale du 18 décembre 1998 sur les jeux de hasard et les maisons de jeu (Loi sur les maisons de jeu, LMJ) | LMJ | 2000-04-01 | 2000-04-01 ([RO 2000 677](https://fedlex.data.admin.ch/eli/oc/2000/118)) |
 | [935.521](935.521%20Ordonnance%20sur%20les%20jeux%20de%20hasard%20et%20les%20maisons%20de%20jeu%20%28Ordonnance%20sur%20les%20maisons%20de%20jeu%2C%20OLMJ%29%20%282000%29.md) | Ordonnance du 23 février 2000 sur les jeux de hasard et les maisons de jeu (Ordonnance sur les maisons de jeu, OLMJ) | OLMJ | 2000-04-01 | - |
 | [935.521](935.521%20Ordonnance%20sur%20les%20jeux%20de%20hasard%20et%20les%20maisons%20de%20jeu%20%28Ordonnance%20sur%20les%20maisons%20de%20jeu%2C%20OLMJ%29.md) | Ordonnance du 24 septembre 2004 sur les jeux de hasard et les maisons de jeu (Ordonnance sur les maisons de jeu, OLMJ) | OLMJ | 2004-11-01 | 2004-01-01 ([RO 2004 4395](https://fedlex.data.admin.ch/eli/oc/2004/673)) |
