@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
+![Actes: 87](https://img.shields.io/badge/Actes-87-A3261F)
 
 ## Domaines
 
@@ -76,6 +76,7 @@
 | [0.142.114.941](0.142.114.941%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20du%20Lib%C3%A9ria%20%281963%29.md) | Traité d'amitié et de commerce du 23 juillet 1963 entre la Confédération suisse et la République du Libéria |  | 1964-09-22 | 1964-09-22 ([RO 1965 389](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281874%29.md) | Convention d'établissement du 6 juillet 1874 entre la Suisse et la Principauté de Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RO 1 414](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.187](0.142.115.187%20Arrangement%20avec%20le%20Luxembourg%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 20 octobre 1948 entre la Suisse et le Luxembourg réglant l'échange de stagiaires |  | 1948-10-20 | 1948-10-20 ([RO 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
+| [0.142.115.632](0.142.115.632%20%C3%89change%20de%20notes-20%20janvier%201994%20avec%20le%20Mexique%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%E2%80%A6%20%281994%29.md) | Échange de notes des 16 décembre 1993/20 janvier 1994 entre la Suisse et le Mexique concernant la suppression réciproque du visa pour les titulaires d'un passeport diplomatique, officiel et de service |  | 1994-02-01 | 1994-02-01 ([RO 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
 | [0.142.115.987](0.142.115.987%20Arrangement%20avec%20la%20Norv%C3%A8ge%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281986%29.md) | Arrangement du 14 août 1986 entre la Suisse et la Norvège relatif à l'échange de stagiaires |  | 1986-08-14 | 1986-08-14 ([RO 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Arrangement%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281984%29.md) | Arrangement du 28 juin 1984 réglant l'échange de stagiaires entre la Suisse et la Nouvelle-Zélande |  | 1984-05-01 | 1984-05-01 ([RO 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.363](0.142.116.363%20D%C3%A9claration%20avec%20le%20Royaume%20des%20Pays-Bas%20concernant%20l%27avis%20r%C3%A9ciproque%20de%20l%27admission%20des%20ali%C3%A9n%C3%A9s%E2%80%A6%20%281909%29.md) | Déclaration du 25 mars / 17 avril 1909 entre la Confédération suisse et le Royaume des Pays-Bas concernant l'avis réciproque de l'admission des aliénés de l'un des deux États dans les asiles de l'autre État et de leur sortie de ces établissements |  | 1909-04-17 | 1909-04-17 ([RO 25 475](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
