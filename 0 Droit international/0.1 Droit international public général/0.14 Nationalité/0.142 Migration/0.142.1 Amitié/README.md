@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 82](https://img.shields.io/badge/Actes-82-A3261F)
+![Actes: 83](https://img.shields.io/badge/Actes-83-A3261F)
 
 ## Domaines
 
@@ -67,6 +67,7 @@
 | [0.142.114.362](0.142.114.362%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Empire%20de%20Perse%20%28Iran%29.md) | Convention d'établissement du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec annexe) |  | 1935-07-02 | 1935-07-02 ([RO 51 427](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Arrangement%20avec%20l%27Irlande%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281949%29.md) | Arrangement du 14 mars 1949 entre la Suisse et l'Irlande réglant l'échange de stagiaires |  | 1949-03-14 | 1949-03-14 ([RO 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
 | [0.142.114.451](0.142.114.451%20Application%20%C3%A0%20l%27Islande%20du%20trait%C3%A9%20d%27amiti%C3%A9%2C%20de%20commerce%20et%20d%27%C3%A9tablissement%20avec%20le%20Danemark%20%281963%29.md) | Application à l'Islande du traité d'amitié, de commerce et d'établissement avec le Danemark, des 3/5 avril 1963 |  | 1963-04-18 | 1963-04-18 ([RO 1963 274](https://fedlex.data.admin.ch/eli/oc/1963/278_274_292)) |
+| [0.142.114.544](0.142.114.544%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281991%29.md) | Accord du 23 octobre 1991 entre la Suisse et l'Italie relatif à l'échange de stagiaires |  | 1993-03-23 | 1993-03-23 ([RO 1993 1724](https://fedlex.data.admin.ch/eli/oc/1993/1724_1724_1724)) |
 | [0.142.114.546](0.142.114.546%20%C3%89change%20de%20notes%20avec%20l%27Italie%20concernant%20la%20reconnaissance%20r%C3%A9ciproque%20de%20certains%E2%80%A6%20%28capomastro%29.md) | Échange de notes des 27/31 mai 1926 entre la Suisse et l'Italie concernant la reconnaissance réciproque de certains diplômes de maître maçon (capomastro) |  | 1926-05-31 | 1926-05-31 ([RO 43 125](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Accord%20avec%20l%27Italie%20concernant%20l%27exercice%20des%20professions%20d%27ing%C3%A9nieur%20et%20d%27architecte%20%281934%29.md) | Accord du 5 mai 1934 entre la Suisse et l'Italie concernant l'exercice des professions d'ingénieur et d'architecte |  | 1938-01-11 | 1938-01-11 ([RO 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.548](0.142.114.548%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20l%27%C3%A9migration%20de%20travailleurs%20italiens%20en%20Suisse%20%28avec%20prot.%20fin.%29.md) | Accord du 10 août 1964 entre la Suisse et l'Italie relatif à l'émigration de travailleurs italiens en Suisse (avec prot. fin.) |  | 1965-04-22 | 1965-04-22 ([RO 1965 405](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
