@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [832.30](832.30%20Loi%20sur%20les%20%C3%A9tablissements%20sp%C3%A9cialis%C3%A9s%20pour%20personnes%20%C3%A2g%C3%A9es%20%28LESPA%29.md) | Loi sur les établissements spécialisés pour personnes âgées | LESPA | 2005-01-01 | 2005-01-01 |
 | [832.301.1](832.301.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20traitement%20des%20dossiers%20de%20r%C3%A9duction%20de%20prix%20de%20pension%20aux%20pensionnaires%E2%80%A6.md) | Arrêté concernant le traitement des dossiers de réduction de prix de pension aux pensionnaires en institutions LESPA |  | 1998-01-01 | 1998-01-01 |
 | [832.310](832.310%20Arr%C3%AAt%C3%A9%20concernant%20la%20facturation%20des%20allocations%20pour%20impotents%20AVS-AI%20attribu%C3%A9es%E2%80%A6.md) | Arrêté concernant la facturation des allocations pour impotents AVS/AI attribuées à des pensionnaires soignés dans les établissements spécialisés pour personnes âgées et adultes handicapés ou dépendants reconnus du canton |  | 1998-01-01 | 1998-01-01 |
 | [832.32](832.32%20D%C3%A9cret%20concernant%20la%20cr%C3%A9ation%20d%27une%20Fondation%20des%20%C3%A9tablissements%20cantonaux%20pour%20personnes%20%C3%A2g%C3%A9es.md) | Décret concernant la création d'une Fondation des établissements cantonaux pour personnes âgées |  | 1996-01-01 | 1996-01-01 |
