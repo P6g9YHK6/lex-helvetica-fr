@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [142.31](142.31%20Loi%20sur%20l%27asile%20%28LAsi%29.md) | Loi du 26 juin 1998 sur l'asile (LAsi) | LAsi | 1999-10-01 | 1999-10-01 ([RO 1999 2262](https://fedlex.data.admin.ch/eli/oc/1999/358)) |
 | [142.311](142.311%20Ordonnance%201%20sur%20l%27asile%20relative%20%C3%A0%20la%20proc%C3%A9dure%20%28Ordonnance%201%20sur%20l%27asile%2C%20OA%201%29.md) | Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1) | OA 1 | 1999-10-01 | 2000-01-01 ([RO 1999 2302](https://fedlex.data.admin.ch/eli/oc/1999/359)) |
+| [142.311.23](142.311.23%20Ordonnance%20du%20DFJP%20relative%20%C3%A0%20l%27exploitation%20des%20centres%20d%27enregistrement%20%282001%29.md) | Ordonnance du DFJP du 14 mars 2001 relative à l'exploitation des centres d'enregistrement |  | 2001-04-01 | 2001-04-01 ([RO 2001 891](https://fedlex.data.admin.ch/eli/oc/2001/122)) |
 | [142.312](142.312%20Ordonnance%202%20sur%20l%27asile%20relative%20au%20financement%20%28Ordonnance%202%20sur%20l%27asile%2C%20OA%202%29.md) | Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2) | OA 2 | 1999-10-01 | 2001-01-01 ([RO 2001 113](https://fedlex.data.admin.ch/eli/oc/2001/20)) |
 | [142.314](142.314%20Ordonnance%203%20sur%20l%27asile%20relative%20au%20traitement%20de%20donn%C3%A9es%E2%80%A6%20%28Ordonnance%203%20sur%20l%27asile%2C%20OA%203%29.md) | Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3) | OA 3 | 1999-10-01 | 1999-10-01 ([RO 1999 2351](https://fedlex.data.admin.ch/eli/oc/1999/361)) |
 | [142.315](142.315%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27enregistrement%20automatis%C3%A9%20des%20personnes%20AUPER%20%28Ordonnance%20AUPER%29.md) | Ordonnance du 18 novembre 1992 sur le système d'enregistrement automatisé des personnes AUPER (Ordonnance AUPER) |  | 1993-01-01 | 2001-01-01 ([RO 2000 2937](https://fedlex.data.admin.ch/eli/oc/2000/521)) |
