@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [710](710%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>3 actes, voir le contenu</summary>📄 <a href="710%20Dispositions%20g%C3%A9n%C3%A9rales/710.1%20Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28LATeC%29.md">710.1</a> Loi sur l&#x27;aménagement du territoire et les constructions<br>📄 <a href="710%20Dispositions%20g%C3%A9n%C3%A9rales/710.2%20D%C3%A9cret%20fixant%20les%20principes%20g%C3%A9n%C3%A9raux%20et%20les%20objectifs%20en%20mati%C3%A8re%20d%27am%C3%A9nagement%20du%20territoire.md">710.2</a> Décret fixant les principes généraux et les objectifs en matière d&#x27;aménagement du territoire<br>📄 <a href="710%20Dispositions%20g%C3%A9n%C3%A9rales/710.31%20Ordonnance%20portant%20adoption%20du%20plan%20directeur%20cantonal.md">710.31</a> Ordonnance portant adoption du plan directeur cantonal</details> |
+| [710](710%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>4 actes, voir le contenu</summary>📄 <a href="710%20Dispositions%20g%C3%A9n%C3%A9rales/710.1%20Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28LATeC%29.md">710.1</a> Loi sur l&#x27;aménagement du territoire et les constructions<br>📄 <a href="710%20Dispositions%20g%C3%A9n%C3%A9rales/710.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28ReLATeC%29.md">710.11</a> Règlement d&#x27;exécution de la loi sur l&#x27;aménagement du territoire et les constructions<br>📄 <a href="710%20Dispositions%20g%C3%A9n%C3%A9rales/710.2%20D%C3%A9cret%20fixant%20les%20principes%20g%C3%A9n%C3%A9raux%20et%20les%20objectifs%20en%20mati%C3%A8re%20d%27am%C3%A9nagement%20du%20territoire.md">710.2</a> Décret fixant les principes généraux et les objectifs en matière d&#x27;aménagement du territoire<br>📄 <a href="710%20Dispositions%20g%C3%A9n%C3%A9rales/710.31%20Ordonnance%20portant%20adoption%20du%20plan%20directeur%20cantonal.md">710.31</a> Ordonnance portant adoption du plan directeur cantonal</details> |
