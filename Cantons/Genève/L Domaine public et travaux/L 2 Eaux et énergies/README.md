@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
 | [L 2 15.03](L%202%2015.03%20R%C3%A8glement%20sur%20la%20manoeuvre%20de%20l%27ouvrage%20de%20r%C3%A9gularisation%20du%20niveau%20du%20lac%20L%C3%A9man%20%C3%A0%20Gen%C3%A8ve%20%28RMORN%29.md) | Règlement sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman à Genève | RMORN | 1997-07-01 | 1997-07-01 |
 | [L 2 30](L%202%2030%20Loi%20sur%20l%27%C3%A9nergie%20%28LEn%29.md) | Loi sur l'énergie | LEn | 2002-03-01 | 2002-03-01 |
+| [L 2 30.08](L%202%2030.08%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20questions%20%C3%A9nerg%C3%A9tiques%20%28RCCQE%29.md) | Règlement de la commission consultative sur les questions énergétiques | RCCQE | 2002-06-20 | 2002-06-20 |
 | [L 2 35.03](L%202%2035.03%20R%C3%A8glement%20concernant%20l%27%C3%A9lection%20de%204%20membres%20du%20conseil%20d%27administration%20des%20Services%E2%80%A6%20%28RCASIP%29.md) | Règlement concernant l'élection de 4 membres du conseil d'administration des Services industriels de Genève par le personnel de cet établissement | RCASIP | 1998-10-22 | 1998-10-22 |
 | [L 2 35.06](L%202%2035.06%20R%C3%A8glement%20concernant%20l%27%C3%A9lection%20de%203%20membres%20du%20conseil%20d%27administration%20des%20Services%E2%80%A6%20%28RCASIM%29.md) | Règlement concernant l'élection de 3 membres du conseil d'administration des Services industriels de Genève par les conseillers municipaux du canton, à l'exception de ceux de la Ville de Genève | RCASIM | 1998-10-22 | 1998-10-22 |
 | [L 2 40](L%202%2040%20Loi%20instituant%20deux%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%20renouvelables%20et%20les%20%C3%A9conomies%E2%80%A6%20%28LFDER%29.md) | Loi instituant deux fonds pour le développement des énergies renouvelables et les économies d'énergie | LFDER | 2000-01-01 | 2000-01-01 |
