@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [417.02](417.02%20Loi%20sur%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi sur le statut du personnel de la Haute école spécialisée Valais (HES-Valais) |  | 2001-11-01 | 2001-11-01 |
 | [417.03](417.03%20Loi%20fixant%20le%20traitement%20du%20personnel%20des%20%C3%A9coles%20de%20formation%20professionnelle%20sup%C3%A9rieure.md) | Loi fixant le traitement du personnel des écoles de formation professionnelle supérieure |  | 2001-11-01 | 2001-11-01 |
+| [417.030](417.030%20Ordonnance%20concernant%20le%20traitement%20du%20personnel%20des%20%C3%A9coles%20de%20formation%20professionnelle%20sup%C3%A9rieure%E2%80%A6.md) | Ordonnance concernant le traitement du personnel des écoles de formation professionnelle supérieure en Valais |  | 2005-01-01 | 2005-01-01 |
 | [417.10](417.10%20Loi%20fixant%20la%20contribution%20des%20communes%20si%C3%A8ges%20aux%20institutions%20de%20formation%20et%20de%20recherche%E2%80%A6%20%28LCCS%29.md) | Loi fixant la contribution des communes sièges aux institutions de formation et de recherche du degré tertiaire | LCCS | 2000-04-01 | 2000-04-01 |
 | [417.104](417.104%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20et%20%C3%A9coles%E2%80%A6.md) | Arrêté concernant les taxes et contributions à charge des étudiants des filières et écoles supérieures spécialisées |  | 2003-09-01 | 2003-09-01 |
 | [417.11](417.11%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27une%20Ecole%20technique%20cantonale%20en%20informatique%20%28ETC%29%2C%20%C3%A0%20Sierre.md) | Loi concernant la création d'une Ecole technique cantonale en informatique (ETC), à Sierre |  | 2000-04-01 | 2000-04-01 |

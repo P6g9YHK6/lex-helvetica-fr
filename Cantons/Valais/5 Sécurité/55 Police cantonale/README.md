@@ -2,14 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [550.1](550.1%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-01-01 | 2005-01-01 |
 | [550.102](550.102%20R%C3%A8glement%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20financier%20pour%20le%20financement%20des%20t%C3%A2ches%20confidentielles%E2%80%A6%20%281998%29.md) | Règlement concernant la création d'un fonds financier pour le financement des tâches confidentielles d'enquête de police --> 550.103 |  | 1998-09-18 | 1998-09-18 |
 | [550.103](550.103%20R%C3%A8glement%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20financier%20pour%20le%20financement%20des%20t%C3%A2ches%20confidentielles%E2%80%A6.md) | Règlement concernant la création d'un fonds financier pour le financement des tâches confidentielles d'enquête de police |  | 1998-09-18 | 1998-09-18 |
+| [550.113](550.113%20R%C3%A8glement%20fixant%20les%20frais%20et%20les%20indemnit%C3%A9s%20%C3%A0%20verser%20aux%20membres%20du%20corps%20de%20la%20Police%20cantonale%E2%80%A6.md) | Règlement fixant les frais et les indemnités à verser aux membres du corps de la Police cantonale valaisanne |  | 2005-01-01 | 2005-01-01 |
 | [550.2](550.2%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande%20%5B1%5D.md) | Concordat réglant la coopération en matière de police en Suisse romande [1] |  | 1990-06-20 | 1990-06-20 |
 | [550.3](550.3%20Concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%5B1%5D.md) | Concordat sur les entreprises de sécurité [1] |  | 2004-07-01 | 2004-07-01 |
 | [550.300](550.300%20R%C3%A8glement%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9.md) | Règlement sur les entreprises de sécurité |  | 1999-10-01 | 1999-10-01 |

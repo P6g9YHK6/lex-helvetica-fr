@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [935.101](935.101%20Ordonnance%20concernant%20une%20exon%C3%A9ration%20de%20la%20taxe%20de%20s%C3%A9jour.md) | Ordonnance concernant une exonération de la taxe de séjour |  | 1996-11-01 | 1996-11-01 |
 | [935.104](935.104%20Arr%C3%AAt%C3%A9%20sur%20les%20%C3%A9moluments%20des%20patentes%20en%20mati%C3%A8re%20de%20guides%20de%20montagne%20et%20professeurs%20de%20ski.md) | Arrêté sur les émoluments des patentes en matière de guides de montagne et professeurs de ski |  | 1997-08-27 | 1997-08-27 |
 | [935.105](935.105%20Ordonnance%20relative%20aux%20guides%20de%20montagne%20et%20professeurs%20de%20ski.md) | Ordonnance relative aux guides de montagne et professeurs de ski |  | 2001-12-03 | 2001-12-03 |
+| [935.3](935.3%20Loi%20sur%20l%27h%C3%A9bergement%2C%20la%20restauration%20et%20le%20commerce%20de%20d%C3%A9tail%20de%20boissons%20alcoolis%C3%A9es%20%28LHR%29.md) | Loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées | LHR | 2005-01-01 | 2005-01-01 |
 | [935.5](935.5%20Loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels.md) | Loi concernant l'exécution de la loi fédérale sur les loteries et les paris professionnels |  | 2001-07-01 | 2001-07-01 |
 | [935.500](935.500%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20paris%E2%80%A6.md) | Règlement d'exécution de la loi concernant l'exécution de la loi fédérale sur les loteries et paris professionnels |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20et%20l%27exploitation%20des%20loteries.md) | Arrêté concernant l'organisation et l'exploitation des loteries |  | 1937-10-01 | 1937-10-01 |
