@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 142](https://img.shields.io/badge/Actes-142-A3261F)
+![Actes: 143](https://img.shields.io/badge/Actes-143-A3261F)
 
 ## Actes
 
@@ -107,6 +107,7 @@
 | [0.748.127.196.98](0.748.127.196.98%20Accord%20avec%20la%20R%C3%A9publique%20du%20Soudan%20relatif%20aux%20services%20a%C3%A9riens%20entre%20leurs%20territoires%E2%80%A6%20%281963%29.md) | Accord du 18 février 1963 entre la Confédération suisse et la République du Soudan relatif aux services aériens entre leurs territoires respectifs et au-delà |  | 1964-09-21 | 1983-04-04 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.12](0.748.127.197.12%20Accord%20avec%20Sri%20Lanka%20relatif%20aux%20transports%20a%C3%A9riens%20%281966%29.md) | Accord du 19 mai 1966 entre la Suisse et Sri Lanka relatif aux transports aériens (avec annexe) |  | 1967-06-01 | 2001-07-27 ([RO 1967 1021](https://fedlex.data.admin.ch/eli/oc/1967/981_1021_1015)) |
 | [0.748.127.197.14](0.748.127.197.14%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20Su%C3%A8de%20%281950%29.md) | Accord du 18 octobre 1950 relatif aux services aériens entre la Suisse et la Suède (avec annexe) |  | 1951-05-16 | 1997-02-12 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
+| [0.748.127.197.27](0.748.127.197.27%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20arabe%20syrienne%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%282003%29.md) | Accord du 22 août 2003 entre le Conseil fédéral suisse et le Gouvernement de la République arabe syrienne relatif au trafic aérien de lignes (avec annexe) |  | 2005-02-25 | 2005-02-25 ([RO 2005 1921](https://fedlex.data.admin.ch/eli/oc/2005/325)) |
 | [0.748.127.197.32](0.748.127.197.32%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Unie%20de%20Tanzanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%282004%29.md) | Accord du 24 mai 2004 entre le Conseil fédéral suisse et le Gouvernement de la République Unie de Tanzanie relatif au trafic aérien de lignes (avec annexe) |  | 2004-05-24 | 2004-05-24 ([RO 2006 3567](https://fedlex.data.admin.ch/eli/oc/2006/553)) |
 | [0.748.127.197.43](0.748.127.197.43%20Accord%20avec%20la%20R%C3%A9publique%20tch%C3%A8que%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281996%29.md) | Accord du 17 juillet 1996 entre la Confédération suisse et la République tchèque relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-04 | 1997-04-04 ([RO 2000 2267](https://fedlex.data.admin.ch/eli/oc/2000/359)) |
 | [0.748.127.197.45](0.748.127.197.45%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20de%20Tha%C3%AFlande%20relatif%20aux%20services%20a%C3%A9riens%20entre%20leurs%E2%80%A6%20%281984%29.md) | Accord du 22 novembre 1984 entre le Conseil fédéral suisse et le Gouvernement du Royaume de Thaïlande relatif aux services aériens entre leurs territoires respectifs et au-delà (avec annexe) |  | 1987-11-12 | 2000-11-22 ([RO 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
