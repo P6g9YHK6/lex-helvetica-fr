@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [461.301](461.301%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20protection%20des%20biens%20culturels%20%28RLSPC%29.md) | Règlement d'application de la loi sur la protection des biens culturels | RLSPC | 1995-09-01 | 1995-09-01 |
 | [461.301.2](461.301.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20conditions%20d%27octroi%20des%20subventions%20cantonales%20au%20titre%20de%20la%20conservation%E2%80%A6.md) | Arrêté concernant les conditions d'octroi des subventions cantonales au titre de la conservation et de la restauration des objets figurant aux inventaires et pour l'établissement du recensement architectural du canton de Neuchâtel |  | 1994-05-25 | 1994-05-25 |
 | [461.303.0](461.303.0%20Arr%C3%AAt%C3%A9%20prolongeant%20la%20dur%C3%A9e%20des%20zones%20r%C3%A9serv%C3%A9es%20pour%20les%20zones%20de%20constructions%20basses.md) | Arrêté prolongeant la durée des zones réservées pour les zones de constructions basses |  | 1993-06-17 | 1993-06-17 |
 | [461.303.1](461.303.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20cr%C3%A9ation%20de%20zones%20r%C3%A9serv%C3%A9es%20dans%20les%20r%C3%A9gions%20de%20la%20Vue-des-Alpes%2C%20des%20Loges%E2%80%A6.md) | Arrêté concernant la création de zones réservées dans les régions de la Vue-des-Alpes, des Loges et de la Montagne de Cernier |  | 1986-03-17 | 1986-03-17 |
