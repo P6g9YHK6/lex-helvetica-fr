@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [0.946.296.142](0.946.296.142%20Arrangement%20commercial%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281938%29.md) | Arrangement commercial du 5 mai 1938 entre la Suisse et la Nouvelle-Zélande |  | 1938-05-05 | 1938-05-05 ([RO 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.297.141](0.946.297.141%20Convention%20provisoire%20sur%20les%20relations%20commerciales%20avec%20la%20Su%C3%A8de%20%281924%29.md) | Convention provisoire du 20 mars 1924 sur les relations commerciales entre la Suisse et la Suède |  | 1924-04-25 | 1924-04-25 ([RO 40 239](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.631](0.946.297.631%20Convention%20de%20commerce%20avec%20la%20Turquie%20%28avec%20protocole%20de%20signature%29.md) | Convention de commerce du 13 décembre 1930 entre la Suisse et la Turquie (avec protocole de signature) |  | 1932-05-12 | 1932-05-12 ([RO 48 202](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
+| [0.946.297.722](0.946.297.722%20Accord%20avec%20l%27Union%20des%20R%C3%A9publiques%20sovi%C3%A9tiques%20socialistes%20concernant%20la%20repr%C3%A9sentation%E2%80%A6%20%281948%29.md) | Accord du 17 mars 1948 entre la Confédération suisse et l'Union des Républiques soviétiques socialistes concernant la représentation commerciale de l'Union des Républiques soviétiques socialistes en Suisse |  | 1948-04-01 | 1948-04-01 ([RO 1948 360](https://fedlex.data.admin.ch/eli/oc/1948/368_360_306)) |
 | [0.946.297.725](0.946.297.725%20Convention%20commerciale%20avec%20l%27Estonie%20%28avec%20protocole%20final%29.md) | Convention commerciale du 14 octobre 1925 entre la Suisse et l'Estonie (avec protocole final) |  | 1926-05-31 | 1926-05-31 ([RO 42 276](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Convention%20commerciale%20avec%20la%20Lettonie%20%28avec%20protocole%20final%29.md) | Convention commerciale du 4 décembre 1924 entre la Suisse et la Lettonie (avec protocole final) |  | 1925-05-02 | 1925-05-02 ([RO 41 315](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
 | [0.946.297.761](0.946.297.761%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20orientale%20de%20l%27Uruguay%20%28avec%20protocole%20add.%29.md) | Accord commercial du 4 mars 1938 entre la Confédération suisse et la République orientale de l'Uruguay (avec protocole add.) |  | 1941-10-21 | 1941-10-21 ([RO 57 1171](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
