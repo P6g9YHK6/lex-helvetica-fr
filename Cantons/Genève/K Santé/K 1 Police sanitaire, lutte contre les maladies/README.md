@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -36,5 +36,6 @@
 | [K 1 70.07](K%201%2070.07%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20des%20installations%20stationnaires%20%28RPRNI%29.md) | Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires | RPRNI | 2000-04-13 | 2000-04-13 |
 | [K 1 70.08](K%201%2070.08%20R%C3%A8glement%20sur%20la%20protection%20de%20l%27air%20%28RPAir%29.md) | Règlement sur la protection de l'air | RPAir | 2002-08-01 | 2002-08-01 |
 | [K 1 70.11](K%201%2070.11%20R%C3%A8glement%20instituant%20une%20commission%20cantonale%20de%20protection%20contre%20le%20bruit%20%28RComPASE%29.md) | Règlement instituant une commission cantonale de protection contre le bruit | RComPASE | 2002-08-29 | 2002-08-29 |
+| [K 1 70.12](K%201%2070.12%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20les%20substances%20dangereuses%20pour%E2%80%A6%20%28RaORRChim%29.md) | Règlement d'application de l'ordonnance fédérale sur les substances dangereuses pour l'environnement | RaORRChim | 2003-03-06 | 2003-03-06 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20le%20service%20de%20l%27%C3%A9cotoxicologue%E2%80%A6%20%28RSDEB%29.md) | Règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal | RSDEB | 1994-04-09 | 1994-04-09 |
 | [K 1 80](K%201%2080%20Loi%20concernant%20les%20rapports%20entre%20membres%20des%20professions%20de%20la%20sant%C3%A9%20et%20patients.md) | Loi concernant les rapports entre membres des professions de la santé et patients |  | 1998-01-01 | 1998-01-01 |
