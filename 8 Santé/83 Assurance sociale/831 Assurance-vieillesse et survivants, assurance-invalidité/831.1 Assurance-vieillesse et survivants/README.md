@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -15,5 +15,6 @@
 | [831.131.11](831.131.11%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20le%20statut%20des%20r%C3%A9fugi%C3%A9s%20et%20des%20apatrides%20dans%20l%27assurance-vieillesse%E2%80%A6.md) | Arrêté fédéral du 4 octobre 1962 concernant le statut des réfugiés et des apatrides dans l'assurance-vieillesse et survivants et dans l'assurance-invalidité |  | 1963-01-01 | 1997-01-01 ([RO 1996 2466](https://fedlex.data.admin.ch/eli/oc/1996/2466_2466_2466)) |
 | [831.131.12](831.131.12%20Ordonnance%20sur%20le%20remboursement%20aux%20%C3%A9trangers%20des%20cotisations%20vers%C3%A9es%20%C3%A0%20l%27assurance-vieillesse%E2%80%A6%20%28OR-AVS%29.md) | Ordonnance du 29 novembre 1995 sur le remboursement aux étrangers des cotisations versées à l'assurance-vieillesse et survivants (OR-AVS) | OR-AVS | 1997-01-01 | 2003-01-01 ([RO 2002 3344](https://fedlex.data.admin.ch/eli/oc/2002/503)) |
 | [831.135.1](831.135.1%20Ordonnance%20concernant%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%27assurance-vieillesse%20%28OMAV%29.md) | Ordonnance du 28 août 1978 concernant la remise de moyens auxiliaires par l'assurance-vieillesse (OMAV) | OMAV | 1979-01-01 | 2003-01-01 ([RO 2002 3718](https://fedlex.data.admin.ch/eli/oc/2002/573)) |
+| [831.143.15](831.143.15%20R%C3%A8glement%20du%20Tribunal%20arbitral%20de%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20l%27AVS-AI.md) | Règlement du Tribunal arbitral de la Commission fédérale de l'AVS/AI, du 11 octobre 1972 |  | 1973-01-01 | 2003-01-01 ([RO 2002 3719](https://fedlex.data.admin.ch/eli/oc/2002/574)) |
 | [831.143.32](831.143.32%20Ordonnance%20sur%20la%20Centrale%20de%20compensation%2C%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20compensation%E2%80%A6%20%28Ordonnance%20sur%20la%20CdC%29.md) | Ordonnance du 1<sup>er</sup> octobre 1999 sur la Centrale de compensation, la Caisse fédérale de compensation, la Caisse suisse de compensation et l'Office AI pour les assurés résidant à l'étranger (Ordonnance sur la CdC) |  | 1999-10-01 | 2001-07-01 ([RO 2001 1579](https://fedlex.data.admin.ch/eli/oc/2001/231)) |
 | [831.192.1](831.192.1%20Ordonnance%20concernant%20l%27administration%20des%20fonds%20de%20compensation%20de%20l%27assurance-vieillesse%E2%80%A6.md) | Ordonnance du 2 décembre 1996 concernant l'administration des fonds de compensation de l'assurance-vieillesse et survivants, de l'assurance-invalidité et du régime des allocations pour perte de gain (Ordonnance concernant l'administration des fonds de compensation de l'AVS, de l'AI et des APG) |  | 1997-01-01 | 2001-07-01 ([RO 2001 1580](https://fedlex.data.admin.ch/eli/oc/2001/232)) |
