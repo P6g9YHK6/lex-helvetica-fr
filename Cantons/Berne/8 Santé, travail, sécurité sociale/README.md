@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Domaines
 
@@ -12,5 +12,5 @@
 | [82](82%20Protection%20de%20l%27environnement/) | Protection de l'environnement | <details><summary>1 actes, voir le contenu</summary>📂 <a href="82%20Protection%20de%20l%27environnement/821%20Protection%20des%20eaux%2C%20canalisation%2C%20%C3%A9limination%20des%20d%C3%A9chets/">821</a> Protection des eaux, canalisation, élimination des déchets (1)</details> |
 | [83](83%20Travail/) | Travail | <details><summary>3 actes, voir le contenu</summary>📂 <a href="83%20Travail/832%20Protection%20des%20travailleurs/">832</a> Protection des travailleurs (2)<br>📂 <a href="83%20Travail/836%20March%C3%A9%20du%20travail/">836</a> Marché du travail (1)</details> |
 | [84](84%20Assurances%20sociales/) | Assurances sociales | <details><summary>2 actes, voir le contenu</summary>📂 <a href="84%20Assurances%20sociales/841%20Assurance-vieillesse%20et%20survivants%2C%20assurance-invalidit%C3%A9/">841</a> Assurance-vieillesse et survivants, assurance-invalidité (2)</details> |
-| [85](85%20Habitat/) | Habitat | <details><summary>2 actes, voir le contenu</summary>📂 <a href="85%20Habitat/853%20Maintien%20de%20locaux%20d%27habitation/">853</a> Maintien de locaux d&#x27;habitation (1)<br>📂 <a href="85%20Habitat/854%20Am%C3%A9lioration%20de%20l%27offre%20de%20logements/">854</a> Amélioration de l&#x27;offre de logements (1)</details> |
+| [85](85%20Habitat/) | Habitat | <details><summary>3 actes, voir le contenu</summary>📂 <a href="85%20Habitat/853%20Maintien%20de%20locaux%20d%27habitation/">853</a> Maintien de locaux d&#x27;habitation (1)<br>📂 <a href="85%20Habitat/854%20Am%C3%A9lioration%20de%20l%27offre%20de%20logements/">854</a> Amélioration de l&#x27;offre de logements (2)</details> |
 | [87](87%20Protection%20contre%20les%20incendies%20et%20les%20dommages%20dus%E2%80%A6/) | Protection contre les incendies et les dommages dus aux éléments | <details><summary>2 actes, voir le contenu</summary>📂 <a href="87%20Protection%20contre%20les%20incendies%20et%20les%20dommages%20dus%E2%80%A6/873%20Assurance/">873</a> Assurance (2)</details> |
