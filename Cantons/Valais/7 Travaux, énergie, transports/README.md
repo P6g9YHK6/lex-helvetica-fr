@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [71](71%20Expropriation/) | Expropriation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="71%20Expropriation/710.200%20Arr%C3%AAt%C3%A9%20concernant%20l%27ex%C3%A9cution%20de%20l%27article%2015%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27expropriation.md">710.200</a> Arrêté concernant l&#x27;exécution de l&#x27;article 15 de la loi fédérale sur l&#x27;expropriation</details> |
 | [72](72%20Travaux%20publics/) | Travaux publics | <details><summary>1 actes, voir le contenu</summary>📂 <a href="72%20Travaux%20publics/721%20Police%20des%20eaux/">721</a> Police des eaux (1)</details> |
 | [74](74%20Transports/) | Transports | <details><summary>1 actes, voir le contenu</summary>📂 <a href="74%20Transports/747%20Navigation/">747</a> Navigation (1)</details> |
