@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [0.916.443.945.42](0.916.443.945.42%20%C3%89change%20de%20lettres%20concernant%20des%20prescriptions%20de%20police%20v%C3%A9t%C3%A9rinaire%20sur%20la%20circulation%E2%80%A6%20%281954%29.md) | Échange de lettres du 20 octobre 1954 concernant des prescriptions de police vétérinaire sur la circulation des animaux à la frontière italo-suisse et le pacage de longue durée (avec annexe) |  | 1956-02-17 | 1956-02-17 ([RO 1956 600](https://fedlex.data.admin.ch/eli/oc/1956/554_600_604)) |
 | [0.916.443.966.31](0.916.443.966.31%20Convention%20V%C3%A9t%C3%A9rinaire%20avec%20la%20R%C3%A9publique%20Populaire%20Roumaine%20%281964%29.md) | Convention Vétérinaire du 28 février 1964 entre la Confédération Suisse et la République Populaire Roumaine |  | 1964-02-28 | 1964-02-28 ([RO 1965 726](https://fedlex.data.admin.ch/eli/oc/1965/722_726_724)) |
 | [0.916.443.966.311](0.916.443.966.311%20Protocole%20portant%20sur%20l%27application%20de%20l%27article%20premier%20de%20la%20Convention%20V%C3%A9t%C3%A9rinaire%20avec%E2%80%A6%20%281964%29.md) | Protocole du 28 février 1964 portant sur l'application de l'article premier de la Convention Vétérinaire entre la Confédération Suisse et la République Populaire Roumaine |  | 1964-02-28 | 1964-02-28 ([RO 1965 728](https://fedlex.data.admin.ch/eli/oc/1965/724_728_726)) |
+| [0.916.443.966.312](0.916.443.966.312%20Protocole%20portant%20sur%20l%27application%20de%20l%27article%20second%20de%20la%20Convention%20V%C3%A9t%C3%A9rinaire%20avec%E2%80%A6%20%281964%29.md) | Protocole du 28 février 1964 portant sur l'application de l'article second de la Convention Vétérinaire entre la Confédération Suisse et la République Populaire Roumaine (avec annexes) |  | 1964-02-28 | 1964-02-28 ([RO 1965 737](https://fedlex.data.admin.ch/eli/oc/1965/733_737_735)) |
