@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [E 4 55.0](E%204%2055.0%20Loi%20relative%20au%20concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20concernant%20les%20adultes%E2%80%A6%20%28L-CLDPA%29.md) | Loi relative au concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin | L-CLDPA | 1994-06-25 | 1994-06-25 |
 | [E 4 55.01](E%204%2055.01%20Arr%C3%AAt%C3%A9%20constatant%20l%27entr%C3%A9e%20en%20vigueur%20du%20r%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20de%20l%27ex%C3%A9cution%E2%80%A6.md) | Arrêté constatant l'entrée en vigueur du règlement sur le régime progressif de l'exécution des peines et de l'internement des délinquants d'habitude |  | 1989-01-12 | 1989-01-12 |
 | [E 4 55.03](E%204%2055.03%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20de%20l%27ex%C3%A9cution%20des%20peines%20et%20de%20l%27internement%E2%80%A6%20%28RRPEP%29.md) | Règlement sur le régime progressif de l'exécution des peines et de l'internement des délinquants d'habitude | RRPEP | 1989-01-01 | 1989-01-01 |
+| [E 4 55.06](E%204%2055.06%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20d%27une%20phase%20du%20r%C3%A9gime%20de%20fin%20de%20peine%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6%20%28REFPAD%29.md) | Règlement sur l'exécution d'une phase du régime de fin de peine sous forme des arrêts domiciliaires | REFPAD | 1999-09-01 | 1999-09-01 |
