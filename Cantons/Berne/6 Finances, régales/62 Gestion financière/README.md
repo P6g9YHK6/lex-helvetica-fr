@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -14,5 +14,9 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [620.0](620.0%20Loi%20sur%20les%20finances%20%28LFin%29.md) | Loi sur les finances | LFin | 2005-01-01 | 2005-01-01 |
+| [620.01](620.01%20D%C3%A9cret%20sur%20le%20compte%20sp%C3%A9cial%20des%20autorit%C3%A9s%20judiciaires.md) | Décret sur le compte spécial des autorités judiciaires |  | 2005-01-01 | 2005-01-01 |
+| [621.12](621.12%20Ordonnance%20sur%20le%20compte%20sp%C3%A9cial%20de%20l%E2%80%99administration%20d%C3%A9centralis%C3%A9e%20de%20la%20justice.md) | Ordonnance sur le compte spécial de l’administration décentralisée de la justice |  | 2005-01-01 | 2005-01-01 |
+| [621.15](621.15%20Ordonnance%20sur%20le%20compte%20sp%C3%A9cial%20des%20cliniques%20psychiatriques.md) | Ordonnance sur le compte spécial des cliniques psychiatriques |  | 2005-01-01 | 2005-01-01 |
 | [621.4](621.4%20D%C3%A9cret%20sur%20l%27administration%20des%20consignations%20judiciaires%20et%20des%20valeurs%20d%C3%A9pos%C3%A9es%20aupr%C3%A8s%E2%80%A6.md) | Décret sur l'administration des consignations judiciaires et des valeurs déposées auprès des tribunaux, des bureaux d'arrondissement du registre foncier et des offices des poursuites et des faillites |  | 2001-01-01 | 2001-01-01 |
 | [621.5](621.5%20Ordonnance%20sur%20les%20statistiques%20%28OStat%29.md) | Ordonnance sur les statistiques | OStat | 1997-07-01 | 1997-07-01 |
