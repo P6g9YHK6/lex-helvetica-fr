@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [112.5](112.5%20Loi%20d%C3%A9terminant%20le%20nombre%20et%20la%20circonscription%20des%20districts%20administratifs.md) | Loi déterminant le nombre et la circonscription des districts administratifs |  | 1988-07-01 | 2004-01-01 ([FR 2003_174](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3033/pdf_file)) |
+| [112.5](112.5%20Loi%20d%C3%A9terminant%20le%20nombre%20et%20la%20circonscription%20des%20districts%20administratifs.md) | Loi déterminant le nombre et la circonscription des districts administratifs |  | 1988-07-01 | 2005-01-01 ([FR 2004_163](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2649/pdf_file)) |
