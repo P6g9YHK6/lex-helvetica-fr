@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [0.822.721.6](0.822.721.6%20Convention%20no%20116%20pour%20la%20revision%20partielle%20des%20conventions%20adopt%C3%A9es%20par%20la%20Conf%C3%A9rence%20g%C3%A9n%C3%A9rale%E2%80%A6%20%281961%29.md) | Convention n<sup>o</sup> 116 du 26 juin 1961 pour la revision partielle des conventions adoptées par la Conférence générale de l'Organisation internationale du Travail en ses trente-deux premières sessions, en vue d'unifier les dispositions relatives à la préparation des rapports sur l'application des conventions par le Conseil d'administration du Bureau international du Travail |  | 1962-11-05 | 2002-01-25 ([RO 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.722.0](0.822.722.0%20Convention%20no%20120%20concernant%20l%27hygi%C3%A8ne%20dans%20le%20commerce%20et%20les%20bureaux%20%28avec%20recommandation%29.md) | Convention n<sup>o</sup> 120 du 8 juillet 1964 concernant l'hygiène dans le commerce et les bureaux (avec recommandation) |  | 1967-02-18 | 2004-10-15 ([RO 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
 | [0.822.723.8](0.822.723.8%20Convention%20no%20138%20concernant%20l%27%C3%A2ge%20minimum%20d%27admission%20%C3%A0%20l%27emploi%20%281973%29.md) | Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi |  | 2000-08-17 | 2004-11-23 ([RO 2005 1751](https://fedlex.data.admin.ch/eli/oc/2005/281)) |
+| [0.822.724.1](0.822.724.1%20Convention%20no%20141%20concernant%20les%20organisations%20de%20travailleurs%20ruraux%20et%20leur%20r%C3%B4le%20dans%E2%80%A6%20%281975%29.md) | Convention n<sup>o</sup> 141 du 23 juin 1975 concernant les organisations de travailleurs ruraux et leur rôle dans le développement économique et social |  | 1978-05-23 | 2004-11-30 ([RO 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
 | [0.822.724.4](0.822.724.4%20Convention%20no%20144%20concernant%20les%20consultations%20tripartites%20destin%C3%A9es%20%C3%A0%20promouvoir%20la%20mise%E2%80%A6%20%281976%29.md) | Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail |  | 2001-06-28 | 2001-06-28 ([RO 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
 | [0.822.725.22](0.822.725.22%20Accord%20europ%C3%A9en%20relatif%20au%20travail%20des%20%C3%A9quipages%20des%20v%C3%A9hicules%20effectuant%20des%20transports%E2%80%A6%20%28AETR%29.md) | Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe) | AETR | 2000-10-04 | 2000-10-04 ([RO 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.9](0.822.725.9%20Convention%20no%20159%20concernant%20la%20r%C3%A9adaptation%20professionnelle%20et%20l%27emploi%20des%20personnes%E2%80%A6%20%281983%29.md) | Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées |  | 1986-06-20 | 2002-04-09 ([RO 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
