@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [BE](Berne/) | Berne | <details><summary>13 actes, voir le contenu</summary>📂 <a href="Berne/1%20%C3%89tat%2C%20peuple%2C%20autorit%C3%A9s/">1</a> État, peuple, autorités (1)<br>📂 <a href="Berne/2%20Droit%20priv%C3%A9%2C%20proc%C3%A9dure%20civile%2C%20ex%C3%A9cution/">2</a> Droit privé, procédure civile, exécution (2)<br>📂 <a href="Berne/4%20%C3%89glise%2C%20culture%2C%20%C3%A9ducation%20et%20sciences/">4</a> Église, culture, éducation et sciences (8)<br>📂 <a href="Berne/7%20Constructions%2C%20travaux%20publics%2C%20%C3%A9nergie%2C%20transports%E2%80%A6/">7</a> Constructions, travaux publics, énergie, transports et communications (2)</details> |
+| [BE](Berne/) | Berne | <details><summary>14 actes, voir le contenu</summary>📂 <a href="Berne/1%20%C3%89tat%2C%20peuple%2C%20autorit%C3%A9s/">1</a> État, peuple, autorités (1)<br>📂 <a href="Berne/2%20Droit%20priv%C3%A9%2C%20proc%C3%A9dure%20civile%2C%20ex%C3%A9cution/">2</a> Droit privé, procédure civile, exécution (3)<br>📂 <a href="Berne/4%20%C3%89glise%2C%20culture%2C%20%C3%A9ducation%20et%20sciences/">4</a> Église, culture, éducation et sciences (8)<br>📂 <a href="Berne/7%20Constructions%2C%20travaux%20publics%2C%20%C3%A9nergie%2C%20transports%E2%80%A6/">7</a> Constructions, travaux publics, énergie, transports et communications (2)</details> |
