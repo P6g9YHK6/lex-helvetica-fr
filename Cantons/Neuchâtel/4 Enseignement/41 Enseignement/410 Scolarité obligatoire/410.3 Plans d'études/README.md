@@ -1,0 +1,11 @@
+# 📂 NE 410.3: Plans d'études - Expériences pédagogiques
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [410.31](410.31%20Plan%20d%27%C3%A9tudes/) | Plan d'études | <details><summary>1 actes, voir le contenu</summary>📄 <a href="410.31%20Plan%20d%27%C3%A9tudes/410.311%20Arr%C3%AAt%C3%A9%20approuvant%20le%20plan%20d%27%C3%A9tudes%20pour%20l%27enseignement%20primaire%20de%20Suisse%20romande%20des%20degr%C3%A9s%201%20%C3%A0%204.md">410.311</a> Arrêté approuvant le plan d&#x27;études pour l&#x27;enseignement primaire de Suisse romande des degrés 1 à 4</details> |
