@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [807.1](807.1%20Maladies%20transmissibles/) | Maladies transmissibles | <details><summary>2 actes, voir le contenu</summary>📄 <a href="807.1%20Maladies%20transmissibles/807.10%20R%C3%A8glement%20concernant%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20les%20maladies%E2%80%A6.md">807.10</a> Règlement concernant l&#x27;application de la loi fédérale sur la lutte contre les maladies transmissibles de l&#x27;homme<br>📄 <a href="807.1%20Maladies%20transmissibles/807.13%20R%C3%A8glement%20d%27application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20sur%20la%20lutte%20contre%20la%20tuberculose.md">807.13</a> Règlement d&#x27;application des prescriptions fédérales sur la lutte contre la tuberculose</details> |
 | [807.2](807.2%20Vaccinations/) | Vaccinations | <details><summary>1 actes, voir le contenu</summary>📄 <a href="807.2%20Vaccinations/807.201%20R%C3%A8glement%20sur%20les%20vaccinations%20et%20les%20revaccinations.md">807.201</a> Règlement sur les vaccinations et les revaccinations</details> |
+| [807.4](807.4%20Service%20m%C3%A9dico-social/) | Service médico-social | <details><summary>1 actes, voir le contenu</summary>📄 <a href="807.4%20Service%20m%C3%A9dico-social/807.401%20R%C3%A8glement%20du%20service%20m%C3%A9dico-social.md">807.401</a> Règlement du service médico-social</details> |
