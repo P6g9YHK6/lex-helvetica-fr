@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [831.40](831.40%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20pr%C3%A9voyance%20professionnelle%20vieillesse%2C%20survivants%20et%20invalidit%C3%A9%20%28LPP%29.md) | Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) | LPP | 1985-01-01 | 2002-06-01 ([RO 2002 685](https://fedlex.data.admin.ch/eli/oc/2002/139)) |
 | [831.42](831.42%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20libre%20passage%20dans%20la%20pr%C3%A9voyance%20professionnelle%E2%80%A6%20%28Loi%20sur%20le%20libre%20passage%2C%20LFLP%29.md) | Loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Loi sur le libre passage, LFLP) | LFLP | 1995-01-01 | 2001-01-01 ([RO 1999 2374](https://fedlex.data.admin.ch/eli/oc/1999/363)) |
 | [831.425](831.425%20Ordonnance%20sur%20le%20libre%20passage%20dans%20la%20pr%C3%A9voyance%E2%80%A6%20%28Ordonnance%20sur%20le%20libre%20passage%2C%20OLP%29.md) | Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP) | OLP | 1995-01-01 | 2001-01-01 ([RO 2000 3086](https://fedlex.data.admin.ch/eli/oc/2000/559)) |
 | [831.425.4](831.425.4%20Ordonnance%20du%20DFI%20concernant%20les%20tableaux%20de%20calcul%20de%20la%20prestation%20de%20sortie%20au%20sens%20de%20l%27art.%2022b%E2%80%A6.md) | Ordonnance du DFI du 24 novembre 1999 concernant les tableaux de calcul de la prestation de sortie au sens de l'art. 22<i>b</i> de la loi sur le libre passage |  | 2000-01-01 | 2000-01-01 ([RO 1999 3605](https://fedlex.data.admin.ch/eli/oc/1999/521)) |
