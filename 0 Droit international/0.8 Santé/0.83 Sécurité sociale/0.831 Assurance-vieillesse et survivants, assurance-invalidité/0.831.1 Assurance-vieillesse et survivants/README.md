@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
+![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [0.831.109.172.12](0.831.109.172.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281978%29.md) | Arrangement administratif du 30 novembre 1978 concernant les modalités d'application de la Convention de sécurité sociale du 24 septembre 1975 conclue entre la Confédération suisse et le Royaume de Belgique |  | 1977-05-01 | 1977-05-01 ([RO 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convention%20avec%20l%27Espagne%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20%28avec%20protocole%20final%20et%20%C3%A9change%20de%20lettres%29%20%281959%29.md) | Convention du 21 septembre 1959 entre la Suisse et l'Espagne sur la sécurité sociale (avec protocole final et échange de lettres) |  | 1960-07-01 | 1970-09-01 ([RO 1960 833](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20l%27Espagne%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 13 octobre 1969 entre la Confédération suisse et l'Espagne (avec protocole final) |  | 1970-09-01 | 1983-11-01 ([RO 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
+| [0.831.109.332.21](0.831.109.332.21%20Arrangement%20administratif%20concernant%20l%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%E2%80%A6%20%281990%29.md) | Arrangement administratif du 19 avril 1990 concernant l'application de la Convention de sécurité sociale entre la Suisse et l'Espagne du 13 octobre 1969 dans sa teneur modifiée par l'Avenant du 11 juin 1982 |  | 1990-08-01 | 1990-08-01 ([RO 1990 1273](https://fedlex.data.admin.ch/eli/oc/1990/1273_1273_1273)) |
 | [0.831.109.336.1](0.831.109.336.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20les%20Etats-Unis%20d%27Am%C3%A9rique%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 18 juillet 1979 entre la Confédération suisse et les Etats-Unis d'Amérique (avec protocole final) |  | 1980-11-01 | 1989-10-01 ([RO 1980 1670](https://fedlex.data.admin.ch/eli/oc/1980/1670_1670_1670)) |
 | [0.831.109.345.1](0.831.109.345.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Finlande%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 28 juin 1985 entre la Confédération suisse et la République de Finlande (avec protocole final) |  | 1986-10-01 | 1986-10-01 ([RO 1986 1537](https://fedlex.data.admin.ch/eli/oc/1986/1537_1537_1537)) |
 | [0.831.109.345.11](0.831.109.345.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281985%29.md) | Arrangement administratif du 28 juin 1985 concernant les modalités d'application de la Convention  de sécurité sociale du 28 juin 1985 entre la Confédération suisse et la République de Finlande |  | 1986-10-01 | 1986-10-01 ([RO 1986 1556](https://fedlex.data.admin.ch/eli/oc/1986/1556_1556_1556)) |
