@@ -1,0 +1,11 @@
+# 📂 RS 531.21: Réserves obligatoires librement convenues
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [531.215](531.215%20R%C3%A9serves%20obligatoires%20proprement%20dites/) | Réserves obligatoires proprement dites | <details><summary>2 actes, voir le contenu</summary>📂 <a href="531.215%20R%C3%A9serves%20obligatoires%20proprement%20dites/531.215.1%20Denr%C3%A9es%20alimentaires%20et%20fourrag%C3%A8res/">531.215.1</a> Denrées alimentaires et fourragères (1)<br>📂 <a href="531.215%20R%C3%A9serves%20obligatoires%20proprement%20dites/531.215.2%20Engrais/">531.215.2</a> Engrais (1)</details> |
