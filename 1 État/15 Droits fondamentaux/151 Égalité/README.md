@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [151.1](151.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28Loi%20sur%20l%27%C3%A9galit%C3%A9%2C%20LEg%29.md) | Loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes (Loi sur l'égalité, LEg) | LEg | 1996-07-01 | 1996-07-01 ([RO 1996 1498](https://fedlex.data.admin.ch/eli/oc/1996/1498_1498_1498)) |
+| [151.15](151.15%20Ordonnance%20relative%20aux%20aides%20financi%C3%A8res%20pr%C3%A9vues%20par%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%E2%80%A6.md) | Ordonnance du 22 mai 1996 relative aux aides financières prévues par la loi fédérale sur l'égalité entre femmes et hommes |  | 1996-07-01 | 1999-01-01 ([RO 1998 2715](https://fedlex.data.admin.ch/eli/oc/1998/2715_2715_2715)) |
