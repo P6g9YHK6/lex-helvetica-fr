@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [416.642](416.642%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire |  | 1999-08-01 | 1999-08-01 |
 | [416.643](416.643%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I |  | 2000-01-01 | 2000-01-01 |
 | [416.644](416.644%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%E2%80%A6%20%28DAHES%29.md) | Décret portant adhésion du canton de Neuchâtel à l'accord intercantonal sur les hautes écoles spécialisées | DAHES | 2000-06-19 | 2000-06-19 |
+| [416.65](416.65%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%E2%80%A6%20%28HES-S2%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande (HES-S2) |  | 2001-11-28 | 2001-11-28 |
 | [416.650](416.650%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20intercantonale%20amend%C3%A9e%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-S2%29.md) | Arrêté approuvant la convention intercantonale amendée créant la Haute école spécialisée santé-social de Suisse romande (HES-S2) |  | 2001-08-15 | 2001-08-15 |
 | [416.71](416.71%20R%C3%A8glement%20interne%20de%20l%27Ecole%20d%27ing%C3%A9nieurs%20du%20canton%20de%20Neuch%C3%A2tel.md) | Règlement interne de l'Ecole d'ingénieurs du canton de Neuchâtel |  | 2000-10-01 | 2000-10-01 |
 | [416.72](416.72%20R%C3%A8glement%20interne%20de%20la%20Haute%20%C3%A9cole%20d%27arts%20appliqu%C3%A9s%20du%20canton%20de%20Neuch%C3%A2tel.md) | Règlement interne de la Haute école d'arts appliqués du canton de Neuchâtel |  | 2000-10-01 | 2000-10-01 |
