@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
@@ -14,6 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.784.16](0.784.16%20Convention%20internationale%20des%20t%C3%A9l%C3%A9communications%20final%20et%20protocole%20add.%29%20%281982%29.md) | Convention internationale des télécommunications du 6 novembre 1982 (avec annexes, protocole final et protocole add.) |  | 1985-04-01 | 2004-12-27 ([RO 1985 1092](https://fedlex.data.admin.ch/eli/oc/1985/1092_1092_1092)) |
 | [0.784.161](0.784.161%20Protocole%20additionnel%20facultatif%20%C3%A0%20la%20Convention%20internationale%20des%20t%C3%A9l%C3%A9communications%20%281982%29.md) | Protocole additionnel facultatif du 6 novembre 1982 à la Convention internationale des télécommunications |  | 1985-05-01 | 1985-05-01 ([RO 1985 1092](https://fedlex.data.admin.ch/eli/oc/1985/1092_1092_1092)) |
 | [0.784.162](0.784.162%20R%C3%A8glement%20t%C3%A9l%C3%A9graphique%20international%20%281973%29.md) | Règlement télégraphique international du 11 avril 1973 |  | 1974-09-01 | 1974-09-01 ([RO 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
 | [0.784.163](0.784.163%20R%C3%A8glement%20t%C3%A9l%C3%A9phonique%20international%20%281973%29.md) | Règlement téléphonique international du 11 avril 1973 |  | 1974-09-01 | 1974-09-01 ([RO 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
