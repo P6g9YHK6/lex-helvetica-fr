@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -40,6 +40,7 @@
 | [0.631.252.945.460](0.631.252.945.460%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20relative%20aux%20bureaux%20%C3%A0%20contr%C3%B4les%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention du 11 mars 1961 entre la Confédération suisse et la République italienne relative aux bureaux à contrôles nationaux juxtaposés et au contrôle en cours de route (avec protocole final) |  | 1963-07-10 | 1963-07-10 ([RO 1961 573](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
 | [0.631.252.945.462.5](0.631.252.945.462.5%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20de%20bureaux%20%C3%A0%20contr%C3%B4les%20nationaux%20juxtapos%C3%A9s%E2%80%A6%20%281963%29.md) | Accord du 31 mai 1963 entre la Suisse et l'Italie relatif à la création de bureaux à contrôles nationaux juxtaposés, au tunnel routier du Grand-Saint-Bernard |  | 1963-11-30 | 1963-11-30 ([RO 1964 88](https://fedlex.data.admin.ch/eli/oc/1964/92_88_88)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convention%20avec%20l%27Autriche%20relative%20au%20trafic%20fronti%C3%A8re%20%281947%29.md) | Convention du 30 avril 1947 entre la Suisse et l'Autriche relative au trafic frontière |  | 1948-02-25 | 1948-02-25 ([RO 1948 181](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
+| [0.631.256.916.33](0.631.256.916.33%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20concernant%20le%20mouvement%20des%20personnes%20dans%20le%20petit%20trafic%E2%80%A6%20%281973%29.md) | Accord du 13 juin 1973 entre la Confédération suisse et la République d'Autriche concernant le mouvement des personnes dans le petit trafic frontalier |  | 1974-04-12 | 1974-04-12 ([RO 1974 693](https://fedlex.data.admin.ch/eli/oc/1974/693_693_693)) |
 | [0.631.256.934.91](0.631.256.934.91%20Accord%20avec%20la%20France%20relatif%20%C3%A0%20la%20circulation%20frontali%C3%A8re%20%281946%29.md) | Accord du 1<sup>er</sup> août 1946 entre la Suisse et la France relatif à la circulation frontalière |  | 1946-09-01 | 1946-09-01 ([RO 63 448](https://fedlex.data.admin.ch/eli/oc/63/446_448_450)) |
 | [0.631.256.934.95](0.631.256.934.95%20Compromis%20d%27arbitrage%20avec%20la%20France%20au%20sujet%20des%20zones%20franches%20de%20la%20Haute-Savoie%20et%20du%20Pays%E2%80%A6%20%281924%29.md) | Compromis d'arbitrage du 30 octobre 1924 entre la Suisse et la France au sujet des zones franches de la Haute-Savoie et du Pays de Gex |  | 1928-03-21 | 1928-03-21 ([RO 44 37](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
 | [0.631.256.934.951](0.631.256.934.951%20Arr%C3%AAt%20de%20la%20Cour%20permanente%20de%20justice%20internationale%20%281932%29.md) | Arrêt de la Cour permanente de justice internationale du 7 juin 1932 |  | 1932-06-07 | 1932-06-07 ([RO 11 119](https://fedlex.data.admin.ch/eli/oc/11/130_119_122)) |
