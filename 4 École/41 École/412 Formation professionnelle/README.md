@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 246](https://img.shields.io/badge/Actes-246-A3261F)
+![Actes: 245](https://img.shields.io/badge/Actes-245-A3261F)
 
 ## Actes
 
@@ -228,7 +228,6 @@
 | [412.101.222.32](412.101.222.32%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20souffleuse-souffleur%20de%20verre%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 décembre 2018 sur la formation professionnelle initiale de souffleuse/souffleur de verre pour appareils scientifiques avec certificat fédéral de capacité (CFC) |  | 2019-03-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.33](412.101.222.33%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 30 août 2019 sur la formation professionnelle initiale de tapissière-décoratrice/tapissier-décorateur avec certificat fédéral de capacité (CFC) |  | 2020-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.34](412.101.222.34%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20carrossi%C3%A8re%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 22 mars 2021 sur la formation professionnelle initiale de carrossière réparatrice / carrossier réparateur avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.222.35](412.101.222.35%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99informaticienne%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 mai 2021 sur la formation professionnelle initiale d’informaticienne d’entreprise / informaticien d’entreprise avec certificat fédéral de capacité (CFC) |  | 2021-07-01 | 2024-01-01 ([RO 2023 741](https://fedlex.data.admin.ch/eli/oc/2023/741)) |
 | [412.101.222.36](412.101.222.36%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20fa%C3%A7onneuse%20de%20produits%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de façonneuse de produits imprimés / façonneur de produits imprimés avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.37](412.101.222.37%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20reliure%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de technologue en reliure avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.38](412.101.222.38%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20capitaine%20de%20la%20navigation%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 15 juillet 2022 sur la formation professionnelle initiale de capitaine de la navigation intérieure avec certificat fédéral de capacité (CFC) |  | 2022-08-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
