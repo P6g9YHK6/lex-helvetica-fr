@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [413.10](413.10%20Loi%20fixant%20la%20contribution%20des%20communes%20du%20si%C3%A8ge%20des%20coll%C3%A8ges%20et%20%C3%A9tablissements%20cantonaux.md) | Loi fixant la contribution des communes du siège des collèges et établissements cantonaux |  | 1965-11-12 | 1965-11-12 |
+| [413.101](413.101%20Ordonnance%20concernant%20les%20directions%20des%20%C3%A9coles%20cantonales%20du%20degr%C3%A9%20secondaire%20II%20g%C3%A9n%C3%A9ral.md) | Ordonnance concernant les directions des écoles cantonales du degré secondaire II général |  | 1974-09-01 | 1974-09-01 |
