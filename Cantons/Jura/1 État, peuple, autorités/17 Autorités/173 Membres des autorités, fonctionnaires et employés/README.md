@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [173.111.51](173.111.51%20Directives%20concernant%20l%E2%80%99octroi%20de%20cong%C3%A9s%20extraordinaires%20pour%20les%20besoins%20du%20perfectionnement%E2%80%A6.md) | Directives concernant l’octroi de congés extraordinaires pour les besoins du perfectionnement professionnel, de l’acquisition d’une formation professionnelle ou pour l’exercice d’une activité sportive |  | 1982-05-04 | 1982-05-04 |
 | [173.113.1](173.113.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20gouvernementales%20en%20mati%C3%A8re%20de%20d%C3%A9mission%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences gouvernementales en matière de démission au chef du Service du personnel |  | 1981-10-01 | 1981-10-01 |
 | [173.411.5](173.411.5%20Ordonnance%20concernant%20le%20versement%20des%20allocations%20familiales%20et%20pour%20enfants%20aux%20magistrats%E2%80%A6.md) | Ordonnance concernant le versement des allocations familiales et pour enfants aux magistrats, fonctionnaires et employés occupés à temps partiel |  | 1980-03-01 | 1980-03-01 |
 | [173.413.1](173.413.1%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1980-07-03 | 1980-07-03 |
