@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 1976-01-01 |
 | [F 1 05.24](F%201%2005.24%20R%C3%A8glement%20relatif%20aux%20soins%20m%C3%A9dicaux%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RSMPP%29.md) | Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison | RSMPP | 1994-01-01 | 1994-01-01 |
 | [F 1 05.27](F%201%2005.27%20R%C3%A8glement%20relatif%20aux%20accidents%20de%20service%20des%20fonctionnaires%20du%20corps%20de%20police%E2%80%A6%20%28RASPP%29.md) | Règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison | RASPP | 1983-01-01 | 1983-01-01 |
+| [F 1 05.30](F%201%2005.30%20R%C3%A8glement%20de%20la%20commission%20de%20recours%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RCRPP%29.md) | Règlement de la commission de recours des fonctionnaires de police et de la prison | RCRPP | 2001-07-15 | 2001-07-15 |
 | [F 1 05.33](F%201%2005.33%20Convention%20relative%20aux%20attributions%20de%20police%20des%20agents%20municipaux%20de%20la%20Ville%20de%20Gen%C3%A8ve%20%28CAPAMV%29.md) | Convention relative aux attributions de police des agents municipaux de la Ville de Genève | CAPAMV | 1994-01-01 | 1994-01-01 |
 | [F 1 05.36](F%201%2005.36%20Convention-type%20relative%20aux%20attributions%20de%20police%20des%20agents%20municipaux%20des%20communes%20%28CTAPAM%29.md) | Convention-type relative aux attributions de police des agents municipaux des communes | CTAPAM | 1994-01-01 | 1994-01-01 |
 | [F 1 10](F%201%2010%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande%20%28CCPSR%29.md) | Concordat réglant la coopération en matière de police en Suisse romande | CCPSR | 1993-08-11 | 1993-08-11 |
