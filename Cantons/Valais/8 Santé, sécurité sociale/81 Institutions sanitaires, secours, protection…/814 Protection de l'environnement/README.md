@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [814.104](814.104%20Arr%C3%AAt%C3%A9%20fixant%20les%20frais%20et%20%C3%A9moluments%20pour%20les%20interventions%20en%20mati%C3%A8re%20d%27environnement.md) | Arrêté fixant les frais et émoluments pour les interventions en matière d'environnement |  | 1991-04-01 | 1991-04-01 |
 | [814.201](814.201%20Arr%C3%AAt%C3%A9%20concernant%20les%20p%C3%A9rim%C3%A8tres%20de%20protection%20des%20eaux%20souterraines.md) | Arrêté concernant les périmètres de protection des eaux souterraines |  | 1981-01-30 | 1981-01-30 |
 | [814.202](814.202%20Arr%C3%AAt%C3%A9%20concernant%20l%27utilisation%20des%20herbicides%20lors%20du%20nettoyage%20des%20canaux%20et%20rivi%C3%A8res.md) | Arrêté concernant l'utilisation des herbicides lors du nettoyage des canaux et rivières |  | 1972-02-03 | 1972-02-03 |
 | [814.203](814.203%20Arr%C3%AAt%C3%A9%20concernant%20l%27assainissement%20urbain.md) | Arrêté concernant l'assainissement urbain |  | 1964-04-02 | 1964-04-02 |
