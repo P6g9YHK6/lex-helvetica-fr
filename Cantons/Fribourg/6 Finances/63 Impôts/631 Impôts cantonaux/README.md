@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2004-01-01 ([FR 2003_112](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2909/pdf_file)) |
+| [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2005-01-01 ([FR 2004_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2603/pdf_file)) |
 | [631.13](631.13%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99%C3%A9ch%C3%A9ance%20et%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Arrêté concernant l’échéance et la perception des créances fiscales |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 22 / d 22](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9499/pdf_file)) |
 | [631.14](631.14%20Ordonnance%20concernant%20la%20consultation%20des%20registres%20de%20l%27imp%C3%B4t.md) | Ordonnance concernant la consultation des registres de l'impôt |  | 2002-07-01 | 2002-07-01 ([FR 2002_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1597/pdf_file)) |
 | [631.31](631.31%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99imposition%20d%E2%80%99apr%C3%A8s%20la%20d%C3%A9pense.md) | Arrêté sur l’imposition d’après la dépense |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 94 / d 95](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9545/pdf_file)) |
