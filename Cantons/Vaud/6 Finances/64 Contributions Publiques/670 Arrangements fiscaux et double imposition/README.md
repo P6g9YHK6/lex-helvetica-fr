@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -21,4 +21,5 @@
 | [670.97.1](670.97.1%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-TH%29.md) | ARRÊTÉ accordant la réciprocité, en matière d'impôt sur les successions et donations, au Canton de Thurgovie | ArSucc-TH | 1968-06-16 | 1968-06-16 |
 | [670.97.2](670.97.2%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-AR%29.md) | ARRÊTÉ accordant la réciprocité, en matière d'impôt sur les successions et donations, au Canton d'Appenzell, Rhodes extérieures | ArSucc-AR | 1969-11-21 | 1969-11-21 |
 | [670.97.3](670.97.3%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4ts%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-NE%29.md) | ARRÊTÉ accordant la réciprocité, en matière d'impôts sur les successions et donations, à la République et Canton de Neuchâtel | ArSucc-NE | 1972-01-01 | 1972-01-01 |
+| [670.97.4](670.97.4%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-BL%29.md) | ARRÊTÉ accordant la réciprocité, en matière d'impôt sur les successions et donations, au Canton de Bâle-Campagne | ArSucc-BL | 1973-08-01 | 1973-08-01 |
 | [670.98](670.98%20CONCORDAT%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%27interdiction%20des%20arrangements%E2%80%A6%20%28C-CHIAF%29.md) | CONCORDAT entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | C-CHIAF | 1960-01-07 | 1960-01-07 |
