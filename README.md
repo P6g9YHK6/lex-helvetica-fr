@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 470+ | 1875 | 470+ |
+| 470+ | 1875 | 480+ |
 
 ## Licence et responsabilité
 
@@ -111,7 +111,7 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 | [2](2%20Droit%20priv%C3%A9/) | Droit privé - Procédure civile - Exécution | <details><summary>5 actes, voir le contenu</summary>📂 <a href="2%20Droit%20priv%C3%A9/22%20Code%20des%20obligations/">22</a> Code des obligations (1)<br>📂 <a href="2%20Droit%20priv%C3%A9/23%20Propri%C3%A9t%C3%A9%20intellectuelle%20et%20protection%20des%20donn%C3%A9es/">23</a> Propriété intellectuelle et protection des données (2)<br>📂 <a href="2%20Droit%20priv%C3%A9/28%20Poursuite%20pour%20dettes%20et%20faillite/">28</a> Poursuite pour dettes et faillite (1)<br>📂 <a href="2%20Droit%20priv%C3%A9/29%20Droit%20international%20priv%C3%A9/">29</a> Droit international privé (1)</details> |
 | [4](4%20%C3%89cole/) | École - Science - Culture | <details><summary>3 actes, voir le contenu</summary>📂 <a href="4%20%C3%89cole/41%20%C3%89cole/">41</a> École (3)</details> |
 | [5](5%20D%C3%A9fense%20nationale/) | Défense nationale | <details><summary>2 actes, voir le contenu</summary>📂 <a href="5%20D%C3%A9fense%20nationale/51%20D%C3%A9fense%20militaire/">51</a> Défense militaire (2)</details> |
-| [6](6%20Finances/) | Finances | <details><summary>2 actes, voir le contenu</summary>📂 <a href="6%20Finances/63%20Douanes/">63</a> Douanes (1)<br>📂 <a href="6%20Finances/67%20Interdiction%20des%20arrangements%20fiscaux/">67</a> Interdiction des arrangements fiscaux. Double imposition (1)</details> |
+| [6](6%20Finances/) | Finances | <details><summary>3 actes, voir le contenu</summary>📂 <a href="6%20Finances/63%20Douanes/">63</a> Douanes (2)<br>📂 <a href="6%20Finances/67%20Interdiction%20des%20arrangements%20fiscaux/">67</a> Interdiction des arrangements fiscaux. Double imposition (1)</details> |
 | [7](7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>10 actes, voir le contenu</summary>📂 <a href="7%20Travaux%20publics/72%20Travaux%20publics/">72</a> Travaux publics (6)<br>📂 <a href="7%20Travaux%20publics/74%20Transports/">74</a> Transports (4)</details> |
 | [8](8%20Sant%C3%A9/) | Santé - Travail - Sécurité sociale | <details><summary>5 actes, voir le contenu</summary>📂 <a href="8%20Sant%C3%A9/83%20Assurance%20sociale/">83</a> Assurance sociale (5)</details> |
 | [9](9%20%C3%89conomie/) | Économie - Coopération technique | <details><summary>1 actes, voir le contenu</summary>📂 <a href="9%20%C3%89conomie/97%20Coop%C3%A9ration%20%C3%A9conomique%20et%20technique%20internationale/">97</a> Coopération économique et technique internationale (1)</details> |
