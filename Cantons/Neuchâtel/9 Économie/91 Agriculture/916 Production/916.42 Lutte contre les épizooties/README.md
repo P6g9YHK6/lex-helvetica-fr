@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [916.420.2](916.420.2%20R%C3%A8glement%20concernant%20les%20%C3%A9quipes%20d%27intervention%20en%20cas%20d%27%C3%A9pizooties%20hautement%20contagieuses.md) | Règlement concernant les équipes d'intervention en cas d'épizooties hautement contagieuses |  | 1996-12-18 | 1996-12-18 |
 | [916.421.34](916.421.34%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20taxateurs%20requis%20pour%20l%27estimation%20officielle%20des%20animaux%E2%80%A6.md) | Arrêté fixant les indemnités versées aux taxateurs requis pour l'estimation officielle des animaux éliminés pour cause d'épizooties |  | 1993-04-15 | 1993-04-15 |
 | [916.423.1](916.423.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20des%20cercles%20d%27inspection%20des%20ruchers.md) | Arrêté concernant l'organisation des cercles d'inspection des ruchers |  | 1970-11-24 | 1970-11-24 |
