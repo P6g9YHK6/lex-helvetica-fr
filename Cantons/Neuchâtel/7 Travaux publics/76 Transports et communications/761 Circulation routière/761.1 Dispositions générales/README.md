@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [761.104](761.104%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20aux%20directions%20de%20police%20locale%20des%20villes%20de%20Neuch%C3%A2tel%2C%20Le%20Locle%E2%80%A6.md) | Arrêté déléguant aux directions de police locale des villes de Neuchâtel, Le Locle et La Chaux-de-Fonds le droit d'intervenir à l'égard des détenteurs de cyclomoteurs |  | 1972-02-04 | 1972-02-04 |
+| [761.106](761.106%20Arr%C3%AAt%C3%A9%20concernant%20les%20acc%C3%A8s%20aux%20voies%20publiques%20ouvertes%20%C3%A0%20la%20circulation.md) | Arrêté concernant les accès aux voies publiques ouvertes à la circulation |  | 1989-02-22 | 1989-02-22 |
 | [761.107](761.107%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20une%E2%80%A6%20%28ordonnance%20sur%20la%20vignette%20routi%C3%A8re%29.md) | Arrêté d'application de l'ordonnance fédérale relative à une redevance pour l'utilisation des routes nationales (ordonnance sur la vignette routière) |  | 1985-01-01 | 1985-01-01 |
 | [761.108](761.108%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20r%C3%A9glant%20la%20redevance%20sur%20le%20trafic%20des%20poids%20lourds.md) | Arrêté d'application de l'ordonnance fédérale réglant la redevance sur le trafic des poids lourds |  | 1985-01-01 | 1985-01-01 |
 | [761.110](761.110%20Arr%C3%AAt%C3%A9%20concernant%20l%27octroi%20des%20facilit%C3%A9s%20de%20stationnement%20pour%20les%20v%C3%A9hicules%20d%27infirmes%20moteurs%E2%80%A6.md) | Arrêté concernant l'octroi des facilités de stationnement pour les véhicules d'infirmes moteurs et pour les véhicules de médecins |  | 1989-01-01 | 1989-01-01 |
