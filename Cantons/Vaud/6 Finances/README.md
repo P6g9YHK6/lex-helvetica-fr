@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [60](60%20Gestion%20Financi%C3%A8re/) | Gestion Financière | <details><summary>4 actes, voir le contenu</summary>📂 <a href="60%20Gestion%20Financi%C3%A8re/600%20Organisation%20financi%C3%A8re/">600</a> Organisation financière (4)</details> |
-| [64](64%20Contributions%20Publiques/) | Contributions Publiques | <details><summary>18 actes, voir le contenu</summary>📂 <a href="64%20Contributions%20Publiques/670%20Arrangements%20fiscaux%20et%20double%20imposition/">670</a> Arrangements fiscaux et double imposition (18)</details> |
+| [64](64%20Contributions%20Publiques/) | Contributions Publiques | <details><summary>19 actes, voir le contenu</summary>📂 <a href="64%20Contributions%20Publiques/670%20Arrangements%20fiscaux%20et%20double%20imposition/">670</a> Arrangements fiscaux et double imposition (19)</details> |
 | [68](68%20MONOPOLES%2C%20R%C3%A9gales%20et%20Concessions/) | MONOPOLES, Régales et Concessions | <details><summary>1 actes, voir le contenu</summary>📂 <a href="68%20MONOPOLES%2C%20R%C3%A9gales%20et%20Concessions/685%20Mines%2C%20prospection%2C%20production%20de%20p%C3%A9trole/">685</a> Mines, prospection, production de pétrole (1)</details> |
