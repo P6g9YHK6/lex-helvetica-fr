@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
@@ -16,3 +16,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [823.321](823.321%20Ordonnance%20sur%20les%20r%C3%A9serves%20de%20crise.md) | Ordonnance du 11 mars 1952 sur les réserves de crise |  | 1952-03-20 | 1999-12-01 ([RO 1999 3601](https://fedlex.data.admin.ch/eli/oc/1999/518)) |
+| [823.331](823.331%20Ordonnance%20relative%20%C3%A0%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%20d%27all%C3%A9gements%20fiscaux%20%28OCRC%29.md) | Ordonnance du 9 août 1988 relative à la constitution de réserves de crise bénéficiant d'allégements fiscaux (OCRC) | OCRC | 1988-10-01 | 2004-01-01 ([RO 2004 3435](https://fedlex.data.admin.ch/eli/oc/2004/453)) |
