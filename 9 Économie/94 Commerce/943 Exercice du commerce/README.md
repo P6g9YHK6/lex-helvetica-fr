@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [943.03](943.03%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20services%20de%20certification%20dans%E2%80%A6%20%28Loi%20sur%20la%20signature%20%C3%A9lectronique%2C%20SCSE%29.md) | Loi fédérale du 19 décembre 2003 sur les services de certification dans le domaine de la signature électronique (Loi sur la signature électronique, SCSE) | SCSE | 2005-01-01 | 2005-01-01 ([RO 2004 5085](https://fedlex.data.admin.ch/eli/oc/2004/788)) |
+| [943.032](943.032%20Ordonnance%20sur%20les%20services%20de%20certification%20dans%20le%20domaine%20de%20la%20signature%20%C3%A9lectronique%E2%80%A6.md) | Ordonnance du 3 décembre 2004 sur les services de certification dans le domaine de la signature électronique (Ordonnance sur la signature électronique, OSCSE) | OSCSE | 2005-01-01 | 2005-01-01 ([RO 2004 5101](https://fedlex.data.admin.ch/eli/oc/2004/789)) |
 | [943.1](943.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20itin%C3%A9rant.md) | Loi fédérale du 23 mars 2001 sur le commerce itinérant |  | 2003-01-01 | 2003-01-01 ([RO 2002 3080](https://fedlex.data.admin.ch/eli/oc/2002/452)) |
 | [943.11](943.11%20Ordonnance%20sur%20le%20commerce%20itin%C3%A9rant%20%28OCi%29.md) | Ordonnance du 4 septembre 2002 sur le commerce itinérant (OCi) |  | 2003-01-01 | 2004-01-01 ([RO 2004 753](https://fedlex.data.admin.ch/eli/oc/2004/77)) |
