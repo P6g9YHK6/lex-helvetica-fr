@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [747.1](747.1%20Loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20des%20bateaux.md) | Loi d'exécution de la loi fédérale sur le registre des bateaux |  | 1924-11-19 | 1924-11-19 |
+| [747.2](747.2%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20navigation%20int%C3%A9rieure%20et%20de%20l%27accord%20franco-suisse%E2%80%A6.md) | Loi d'application de la loi fédérale sur la navigation intérieure et de l'accord franco-suisse concernant la navigation sur le Léman |  | 1982-09-17 | 1982-09-17 |
