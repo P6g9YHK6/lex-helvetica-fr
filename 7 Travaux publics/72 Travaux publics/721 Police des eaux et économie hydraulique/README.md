@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Domaines
 
@@ -16,6 +16,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [721.20](721.20%20Convention%20intercantonale%20entre%20les%20cantons%20de%20Glaris%2C%20Schwyz%2C%20Saint-Gall%20et%20Zurich%20concernant%E2%80%A6.md) | Convention intercantonale du 23 novembre 2000 entre les cantons de Glaris, Schwyz, Saint-Gall et Zurich concernant l'ouvrage de la Linth |  | 2004-01-01 | 2004-01-01 ([RO 2003 2467](https://fedlex.data.admin.ch/eli/oc/2003/364)) |
 | [721.21](721.21%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20liquidation%20de%20l%27entreprise%20de%20la%20Linth.md) | Loi fédérale du 5 octobre 2001 sur la liquidation de l'entreprise de la Linth |  | 2004-01-01 | 2004-01-01 ([RO 2003 2475](https://fedlex.data.admin.ch/eli/oc/2003/365)) |
-| [721.61](721.61%20Convention%20intercantonale%20entre%20les%20cantons%20de%20Fribourg%2C%20Vaud%2C%20Neuch%C3%A2tel%2C%20Berne%20et%20Soleure%E2%80%A6.md) | Convention intercantonale du 4 février 1986 entre les cantons de Fribourg, Vaud, Neuchâtel, Berne et Soleure concernant l'entretien et la surveillance en commun de l'oeuvre intercantonale de la II<sup>e</sup> correction des eaux du Jura et la régularisation des eaux qui en font partie (Convention intercantonale 1985 sur la II<sup>e</sup> correction des eaux du Jura) |  | 1986-02-04 | 1994-01-01 ([RO 2003 3242](https://fedlex.data.admin.ch/eli/oc/2003/442)) |
