@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -33,6 +33,7 @@
 | [0.946.293.721](0.946.293.721%20Convention%20provisoire%20avec%20la%20Gr%C3%A8ce%20%28avec%20protocole%20add.%29.md) | Convention provisoire du 29 novembre 1926 entre la Suisse et la Grèce (avec protocole add.) |  | 1926-11-30 | 1960-01-01 ([RO 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20%C3%89change%20de%20notes%20avec%20la%20Gr%C3%A8ce%20concernant%20la%20convention%20provisoire%20de%20commerce%20%281947%29.md) | Échange de notes du 1<sup>er</sup> avril 1947 entre la Suisse et la Grèce concernant la convention provisoire de commerce du 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RO 63 371](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20du%20Guatemala%20%281955%29.md) | Accord commercial du 1<sup>er</sup> avril 1955 entre la Confédération Suisse et la République du Guatemala |  | 1955-04-11 | 1955-04-11 ([RO 1955 407](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
+| [0.946.293.811](0.946.293.811%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 26 avril 1962 entre la Confédération Suisse et la République de Guinée |  | 1963-07-29 | 1963-07-29 ([RO 1963 731](https://fedlex.data.admin.ch/eli/oc/1963/739_731_759)) |
 | [0.946.293.941](0.946.293.941%20Accord%20commercial%20provisoire%20avec%20la%20R%C3%A9publique%20d%27Ha%C3%AFti%20%281936%29.md) | Accord commercial provisoire du 23 décembre 1936 entre la Suisse et la République d'Haïti |  | 1936-12-23 | 1936-12-23 ([RO 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.271](0.946.294.271%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20d%27Indon%C3%A9sie%20%28avec%20protocole%20et%20%C3%A9change%20de%20lettres%29.md) | Accord commercial du 30 décembre 1954 entre la Confédération suisse et la République d'Indonésie (avec protocole et échange de lettres) |  | 1955-01-01 | 1955-01-01 ([RO 1955 64](https://fedlex.data.admin.ch/eli/oc/1955/64_64_65)) |
 | [0.946.294.361](0.946.294.361%20Accord%20provisoire%20avec%20la%20Perse%20concernant%20l%27%C3%A9tablissement%20et%20le%20commerce%20%281928%29.md) | Accord provisoire du 28 août 1928 entre la Suisse et la Perse concernant l'établissement et le commerce |  | 1928-08-28 | 1928-08-28 ([RO 44 755](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
