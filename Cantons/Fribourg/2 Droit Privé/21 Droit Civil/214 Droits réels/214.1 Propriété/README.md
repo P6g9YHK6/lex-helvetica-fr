@@ -1,0 +1,11 @@
+# 📂 FR 214.1: Propriété
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [214.12](214.12%20Acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%A9tranger/) | Acquisition d'immeubles par des personnes à l'étranger | <details><summary>1 actes, voir le contenu</summary>📄 <a href="214.12%20Acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%A9tranger/214.12.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20par%20des%20personnes%E2%80%A6%20%28LALFAIE%29.md">214.12.1</a> Loi d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger</details> |
