@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
+![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
 
 ## Actes
 
@@ -62,3 +62,14 @@
 | [141.1.61](141.1.61%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20des%20Ecasseys%2C%20Est%C3%A9venens%2C%20La%20Joux%2C%20Lieffrens%2C%20La%20Magne%E2%80%A6.md) | Décret relatif à la fusion des communes des Ecasseys, Estévenens, La Joux, Lieffrens, La Magne, Sommentier, Villariaz et Vuisternens-devant-Romont |  | 2003-01-01 | 2003-01-01 |
 | [141.1.62](141.1.62%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Estavayer-le-Gibloux%2C%20Rueyres-Saint-Laurent%2C%20Villarlod%E2%80%A6.md) | Décret relatif à la fusion des communes d'Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod et Villarsel-le-Gibloux |  | 2003-01-01 | 2003-01-01 |
 | [141.1.63](141.1.63%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Courtaman%20et%20Courtepin.md) | Décret relatif à la fusion des communes de Courtaman et Courtepin |  | 2003-01-01 | 2003-01-01 |
+| [141.1.64](141.1.64%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20La%20Corbaz%2C%20Cormagens%20et%20Lossy-Formangueires.md) | Décret relatif à la fusion des communes de La Corbaz, Cormagens et Lossy-Formangueires |  | 2004-01-01 | 2004-01-01 |
+| [141.1.65](141.1.65%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Mannens-Grandsivaz%20et%20Montagny.md) | Décret relatif à la fusion des communes de Mannens-Grandsivaz et Montagny |  | 2004-01-01 | 2004-01-01 |
+| [141.1.66](141.1.66%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Besencens%2C%20Fiaug%C3%A8res%20et%20Saint-Martin.md) | Décret relatif à la fusion des communes de Besencens, Fiaugères et Saint-Martin |  | 2004-01-01 | 2004-01-01 |
+| [141.1.67](141.1.67%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bouloz%2C%20Pont%20et%20Porsel.md) | Décret relatif à la fusion des communes de Bouloz, Pont et Porsel |  | 2004-01-01 | 2004-01-01 |
+| [141.1.68](141.1.68%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Enney%2C%20Estavannens%20et%20Villars-sous-Mont.md) | Décret relatif à la fusion des communes d'Enney, Estavannens et Villars-sous-Mont |  | 2004-01-01 | 2004-01-01 |
+| [141.1.69](141.1.69%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Chavannes-les-Forts%2C%20Prez-vers-Siviriez%2C%20Siviriez%E2%80%A6.md) | Décret relatif à la fusion des communes de Chavannes-les-Forts, Prez-vers-Siviriez, Siviriez et Villaraboud |  | 2004-01-01 | 2004-01-01 |
+| [141.1.70](141.1.70%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20La%20Neirigue%20et%20Vuisternens-devant-Romont.md) | Décret relatif à la fusion des communes de La Neirigue et Vuisternens-devant-Romont |  | 2004-01-01 | 2004-01-01 |
+| [141.1.71](141.1.71%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20du%20Cr%C3%AAt%2C%20Grattavache%20et%20Progens.md) | Décret relatif à la fusion des communes du Crêt, Grattavache et Progens |  | 2004-01-01 | 2004-01-01 |
+| [141.1.72](141.1.72%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Berlens%20et%20M%C3%A9zi%C3%A8res.md) | Décret relatif à la fusion des communes de Berlens et Mézières |  | 2004-01-01 | 2004-01-01 |
+| [141.1.73](141.1.73%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Middes%20et%20Torny-le-Grand.md) | Décret relatif à la fusion des communes de Middes et Torny-le-Grand |  | 2004-01-01 | 2004-01-01 |
+| [141.1.74](141.1.74%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Aumont%2C%20Frasses%2C%20Granges-de-Vesin%20et%20Montet%20%28Broye%29.md) | Décret relatif à la fusion des communes d'Aumont, Frasses, Granges-de-Vesin et Montet (Broye) |  | 2004-01-01 | 2004-01-01 |
