@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [611.01](611.01%20Ordonnance%20sur%20les%20finances%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OFC%29.md) | Ordonnance du 11 juin 1990 sur les finances de la Confédération (OFC) | OFC | 1990-07-01 | 2001-02-01 ([RO 2001 267](https://fedlex.data.admin.ch/eli/oc/2001/56)) |
 | [611.010](611.010%20Loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20am%C3%A9liorer%20les%20finances%20f%C3%A9d%C3%A9rales.md) | Loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales |  | 1975-01-01 | 2002-01-01 ([RO 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [611.021](611.021%20Ordonnance%20sur%20le%20Fonds%20social%20pour%20la%20d%C3%A9fense%20et%20la%20protection%20de%20la%20population.md) | Ordonnance du 5 mai 1999 sur le Fonds social pour la défense et la protection de la population |  | 1999-06-01 | 1999-10-12 ([RO 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
+| [611.1](611.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20blocage%20et%20la%20lib%C3%A9ration%20des%20cr%C3%A9dits%20dans%E2%80%A6%20%28Loi%20sur%20le%20blocage%20des%20cr%C3%A9dits%2C%20LBC%29.md) | Loi fédérale du 13 décembre 2002 sur le blocage et la libération des crédits dans le budget de la Confédération suisse (Loi sur le blocage des crédits, LBC) | LBC | 2002-12-14 | 2002-12-14 ([RO 2002 4205](https://fedlex.data.admin.ch/eli/oc/2002/681)) |
