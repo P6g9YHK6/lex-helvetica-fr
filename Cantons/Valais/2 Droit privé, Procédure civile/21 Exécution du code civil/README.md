@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [211.607](211.607%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9changes%20de%20parcelles%20par%20voie%20administrative%2C%20en%20vue%20de%20la%20r%C3%A9union%E2%80%A6.md) | Arrêté concernant les échanges de parcelles par voie administrative, en vue de la réunion des propriétés |  | 1923-07-05 | 1923-07-05 |
 | [211.610](211.610%20Ordonnance%20pour%20l%27introduction%20du%20registre%20foncier%20en%20Valais.md) | Ordonnance pour l'introduction du registre foncier en Valais |  | 1966-11-01 | 1966-11-01 |
 | [211.612](211.612%20Arr%C3%AAt%C3%A9%20concernant%20la%20proc%C3%A9dure%20%C3%A0%20suivre%20en%20vue%20de%20l%27%C3%A9puration%20des%20droits%20r%C3%A9els%2C%20lors%E2%80%A6.md) | Arrêté concernant la procédure à suivre en vue de l'épuration des droits réels, lors de l'introduction du registre foncier |  | 1929-12-27 | 1929-12-27 |
+| [211.613](211.613%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages.md) | Arrêté relatif à la propriété par étages |  | 1966-11-01 | 1966-11-01 |
