@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [211.603](211.603%20R%C3%A8glement%20concernant%20l%27organisation%20du%20service%20technique%20cantonal%20du%20registre%20foncier.md) | Règlement concernant l'organisation du service technique cantonal du registre foncier |  | 1912-09-17 | 1912-09-17 |
+| [211.605](211.605%20R%C3%A8glement%20concernant%20la%20conservation%20des%20mensurations%20cadastrales.md) | Règlement concernant la conservation des mensurations cadastrales |  | 1980-03-01 | 1980-03-01 |
 | [211.606](211.606%20R%C3%A8glement%20concernant%20l%27abornement%20des%20propri%C3%A9t%C3%A9s.md) | Règlement concernant l'abornement des propriétés |  | 1938-03-22 | 1938-03-22 |
 | [211.607](211.607%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9changes%20de%20parcelles%20par%20voie%20administrative%2C%20en%20vue%20de%20la%20r%C3%A9union%E2%80%A6.md) | Arrêté concernant les échanges de parcelles par voie administrative, en vue de la réunion des propriétés |  | 1923-07-05 | 1923-07-05 |
 | [211.610](211.610%20Ordonnance%20pour%20l%27introduction%20du%20registre%20foncier%20en%20Valais.md) | Ordonnance pour l'introduction du registre foncier en Valais |  | 1966-11-01 | 1966-11-01 |
