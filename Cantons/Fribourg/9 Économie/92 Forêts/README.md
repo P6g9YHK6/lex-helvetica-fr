@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [921](921%20For%C3%AAts/) | Forêts | <details><summary>1 actes, voir le contenu</summary>📄 <a href="921%20For%C3%AAts/921.4%20Convention%20relative%20%C3%A0%20la%20cr%C3%A9ation%20et%20%C3%A0%20l%E2%80%99exploitation%20de%20l%E2%80%99Ecole%20intercantonale%20de%20gardes%20forestiers%E2%80%A6.md">921.4</a> Convention relative à la création et à l’exploitation de l’Ecole intercantonale de gardes forestiers de Lyss</details> |
-| [923](923%20P%C3%AAche/) | Pêche | <details><summary>1 actes, voir le contenu</summary>📄 <a href="923%20P%C3%AAche/923.4%20Concordat%20sur%20l%E2%80%99exercice%20de%20la%20p%C3%AAche.md">923.4</a> Concordat sur l’exercice de la pêche</details> |
+| [923](923%20P%C3%AAche/) | Pêche | <details><summary>2 actes, voir le contenu</summary>📄 <a href="923%20P%C3%AAche/923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md">923.1</a> Loi sur la pêche<br>📄 <a href="923%20P%C3%AAche/923.4%20Concordat%20sur%20l%E2%80%99exercice%20de%20la%20p%C3%AAche.md">923.4</a> Concordat sur l’exercice de la pêche</details> |
