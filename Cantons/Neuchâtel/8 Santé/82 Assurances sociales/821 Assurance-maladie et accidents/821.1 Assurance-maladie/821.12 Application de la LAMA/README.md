@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [821.121.4](821.121.4%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20hospitaliers%20applicables%20aux%20assur%C3%A9s%20des%20caisses%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les tarifs hospitaliers applicables aux assurés des caisses d'assurance-maladie reconnues, non bénéficiaires d'une convention d'hospitalisation |  | 1986-02-19 | 1986-02-19 |
 | [821.125.10](821.125.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20chiropraticiens%20et%20caisses-maladie.md) | Arrêté approuvant la convention entre chiropraticiens et caisses-maladie |  | 1987-04-01 | 1987-04-01 |
 | [821.125.12](821.125.12%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20F%C3%A9d%C3%A9ration%20neuch%C3%A2teloise%20des%20assureurs-maladie%20%28FNAM%29%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association neuchâteloise des chiropraticiens (ANC), fixant la valeur du point pour les prestations chiropratiques |  | 1998-09-02 | 1998-09-02 |
+| [821.125.15](821.125.15%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20conclu%20entre%20la%20F%C3%A9d%C3%A9ration%20neuch%C3%A2teloise%E2%80%A6%20%28ARLD%29.md) | Arrêté approuvant l'accord tarifaire conclu entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association romande des logopédistes, section neuchâteloise (ARLD) |  | 1998-09-28 | 1998-09-28 |
 | [821.125.21](821.125.21%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20provisoire%201998%20pass%C3%A9%20entre%20la%20F%C3%A9d%C3%A9ration%20suisse%20des%20physioth%C3%A9rapeutes%E2%80%A6.md) | Arrêté approuvant l'accord provisoire 1998 passé entre la Fédération suisse des physiothérapeutes, section de Neuchâtel et la Fédération neuchâteloise des assureurs-maladie |  | 1998-01-01 | 1998-01-01 |
 | [821.125.250](821.125.250%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%2010%20%C3%A0%20la%20convention%20conclue%20entre%20la%20F%C3%A9d%C3%A9ration%20des%20physioth%C3%A9rapeutes%E2%80%A6.md) | Arrêté approuvant l'avenant N° 10 à la convention conclue entre la Fédération des physiothérapeutes et la FNCM |  | 1995-08-16 | 1995-08-16 |
 | [821.125.26](821.125.26%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20sur%20l%27application%20de%20la%20convention%20de%20physioth%C3%A9rapie%20par%20le%20Centre%20IMC%E2%80%A6.md) | Arrêté approuvant l'accord sur l'application de la convention de physiothérapie par le Centre IMC, à La Chaux- de-Fonds |  | 1992-10-21 | 1992-10-21 |
