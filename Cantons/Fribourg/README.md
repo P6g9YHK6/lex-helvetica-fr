@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
+![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>12 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Peuple%20et%20Territoire/">11</a> Peuple et Territoire (1)<br>📂 <a href="1%20%C3%89tat/12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/">12</a> Autorités Cantonales et Administration (9)<br>📂 <a href="1%20%C3%89tat/19%20Rapports%20%C3%89GLISES-%C3%89TAT/">19</a> Rapports ÉGLISES-ÉTAT (2)</details> |
-| [2](2%20Droit%20Priv%C3%A9/) | Droit Privé - Procédure Civile - Exécution Forcée | <details><summary>10 actes, voir le contenu</summary>📂 <a href="2%20Droit%20Priv%C3%A9/21%20Droit%20Civil/">21</a> Droit Civil (4)<br>📂 <a href="2%20Droit%20Priv%C3%A9/28%20Poursuite%20Pour%20Dettes%20et%20Faillite/">28</a> Poursuite Pour Dettes et Faillite (6)</details> |
+| [2](2%20Droit%20Priv%C3%A9/) | Droit Privé - Procédure Civile - Exécution Forcée | <details><summary>11 actes, voir le contenu</summary>📂 <a href="2%20Droit%20Priv%C3%A9/21%20Droit%20Civil/">21</a> Droit Civil (4)<br>📂 <a href="2%20Droit%20Priv%C3%A9/26%20Notariat/">26</a> Notariat - Légalisations (1)<br>📂 <a href="2%20Droit%20Priv%C3%A9/28%20Poursuite%20Pour%20Dettes%20et%20Faillite/">28</a> Poursuite Pour Dettes et Faillite (6)</details> |
 | [4](4%20Formation/) | Formation - Culture - Sport | <details><summary>1 actes, voir le contenu</summary>📂 <a href="4%20Formation/43%20Hautes%20Ecoles/">43</a> Hautes Ecoles (1)</details> |
 | [5](5%20D%C3%A9fense%20Nationale/) | Défense Nationale - Police | <details><summary>2 actes, voir le contenu</summary>📂 <a href="5%20D%C3%A9fense%20Nationale/51%20D%C3%A9fense%20Militaire/">51</a> Défense Militaire (1)<br>📂 <a href="5%20D%C3%A9fense%20Nationale/55%20Police/">55</a> Police (1)</details> |
 | [6](6%20Finances/) | Finances | <details><summary>10 actes, voir le contenu</summary>📂 <a href="6%20Finances/61%20Gestion%20Financi%C3%A8re%20de%20L%27%C3%89TAT/">61</a> Gestion Financière de L&#x27;ÉTAT (1)<br>📂 <a href="6%20Finances/63%20Imp%C3%B4ts/">63</a> Impôts (9)</details> |
