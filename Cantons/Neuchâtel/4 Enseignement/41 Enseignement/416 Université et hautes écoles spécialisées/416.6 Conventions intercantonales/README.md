@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,3 +13,5 @@
 | [416.631](416.631%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Arrêté ratifiant la convention-cadre relative à la coordination universitaire romande |  | 1980-07-09 | 1980-07-09 |
 | [416.632](416.632%20Convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Convention-cadre relative à la coordination universitaire romande |  | 1980-07-09 | 1980-07-09 |
 | [416.632.1](416.632.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Règlement d'exécution de la convention-cadre relative à la coordination universitaire romande |  | 1981-04-01 | 1981-04-01 |
+| [416.633](416.633%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20visant%20%C3%A0%20la%20cr%C3%A9ation%20d%27une%20haute%20%C3%A9cole%20p%C3%A9dagogique%E2%80%A6.md) | Arrêté portant adhésion à l'accord intercantonal visant à la création d'une haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel |  | 1998-03-02 | 1998-03-02 |
+| [416.633.1](416.633.1%20Accord%20visant%20%C3%A0%20la%20cr%C3%A9ation%20d%27une%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20commune%20aux%20cantons%20de%20Berne%E2%80%A6%20%28HEP-BEJUNE%29.md) | Accord visant à la création d'une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEP/BEJUNE) |  | 1998-03-02 | 1998-03-02 |
