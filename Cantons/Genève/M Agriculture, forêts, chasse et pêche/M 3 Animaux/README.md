@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [M 3 15.06](M%203%2015.06%20R%C3%A8glement%20concernant%20l%27estivage%20%28REstiv%29.md) | Règlement concernant l'estivage | REstiv | 1994-01-01 | 1994-01-01 |
 | [M 3 20.02](M%203%2020.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28RaLFE%29.md) | Règlement d'application de la loi fédérale sur les épizooties | RaLFE | 2003-01-11 | 2003-01-11 |
 | [M 3 25](M%203%2025%20Loi%20sur%20le%20fonds%20cantonal%20des%20%C3%A9pizooties%20%28LFCE%29.md) | Loi sur le fonds cantonal des épizooties | LFCE | 2002-11-16 | 2002-11-16 |
+| [M 3 25.03](M%203%2025.03%20R%C3%A8glement%20relatif%20au%20fonds%20cantonal%20des%20%C3%A9pizooties%20%28RFCE%29.md) | Règlement relatif au fonds cantonal des épizooties | RFCE | 2005-01-01 | 2005-01-01 |
 | [M 3 25.06](M%203%2025.06%20R%C3%A8glement%20relatif%20%C3%A0%20la%20vaccination%20contre%20la%20peste%20porcine.md) | Règlement relatif à la vaccination contre la peste porcine |  | 1959-04-01 | 1959-04-01 |
 | [M 3 30.04](M%203%2030.04%20R%C3%A8glement%20concernant%20l%27%C3%A9levage%20de%20souches%20pures%20d%27abeilles.md) | Règlement concernant l'élevage de souches pures d'abeilles |  | 1965-04-25 | 1965-04-25 |
 | [M 3 35.03](M%203%2035.03%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20les%20honoraires%20de%20l%27office%20v%C3%A9t%C3%A9rinaire%20cantonal.md) | Règlement sur les émoluments et les honoraires de l'office vétérinaire cantonal |  | 2000-02-10 | 2000-02-10 |
