@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [E 6 05](E%206%2005%20Loi%20sur%20le%20notariat%20%28LNot%29.md) | Loi sur le notariat | LNot | 2000-01-01 | 2000-01-01 |
 | [E 6 05.01](E%206%2005.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat%20%28RNot%29.md) | Règlement d'exécution de la loi sur le notariat | RNot | 2000-03-23 | 2000-03-23 |
+| [E 6 15.04](E%206%2015.04%20R%C3%A8glement%20sur%20l%27exercice%20de%20la%20profession%20d%27huissier%20judiciaire%20%28RHJ%29.md) | Règlement sur l'exercice de la profession d'huissier judiciaire | RHJ | 2002-03-14 | 2002-03-14 |
 | [E 6 15.06](E%206%2015.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20des%20huissiers%20judiciaires%20%28REmHJ%29.md) | Règlement fixant le tarif des émoluments des huissiers judiciaires | REmHJ | 1996-09-05 | 1996-09-05 |
 | [E 6 20](E%206%2020%20Loi%20r%C3%A9glementant%20la%20profession%20d%27agent%20d%27affaires%20%28LPAA%29.md) | Loi réglementant la profession d'agent d'affaires | LPAA | 2000-01-01 | 2000-01-01 |
 | [E 6 20.01](E%206%2020.01%20R%C3%A8glement%20sur%20l%27exercice%20de%20la%20profession%20d%27agent%20d%27affaires%20%28RPAA%29.md) | Règlement sur l'exercice de la profession d'agent d'affaires | RPAA | 2000-03-23 | 2000-03-23 |
