@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [71](71%20Expropriation/) | Expropriation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="71%20Expropriation/711.1%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20l%27autorit%C3%A9%20locale%20comp%C3%A9tente%20pour%20l%27application%20de%20l%27article%2015%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6.md">711.1</a> Arrêté désignant l&#x27;autorité locale compétente pour l&#x27;application de l&#x27;article 15 de la loi fédérale sur l&#x27;expropriation</details> |
 | [73](73%20Travaux%20publics/) | Travaux publics | <details><summary>1 actes, voir le contenu</summary>📂 <a href="73%20Travaux%20publics/735%20Routes%20et%20autres%20voies%20de%20transport%20et%20de%20communication/">735</a> Routes et autres voies de transport et de communication (1)</details> |
-| [76](76%20Transports%20et%20communications/) | Transports et communications | <details><summary>2 actes, voir le contenu</summary>📂 <a href="76%20Transports%20et%20communications/763%20Chemins%20de%20fer/">763</a> Chemins de fer (1)<br>📂 <a href="76%20Transports%20et%20communications/766%20Navigation/">766</a> Navigation (1)</details> |
+| [76](76%20Transports%20et%20communications/) | Transports et communications | <details><summary>3 actes, voir le contenu</summary>📂 <a href="76%20Transports%20et%20communications/763%20Chemins%20de%20fer/">763</a> Chemins de fer (1)<br>📂 <a href="76%20Transports%20et%20communications/766%20Navigation/">766</a> Navigation (2)</details> |
