@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -42,3 +42,4 @@
 | [141.1.42](141.1.42%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Farvagny-le-Grand%2C%20Farvagny-le-Petit%2C%20Grenilles%20et%20Posat.md) | Décret relatif à la fusion des communes de Farvagny-le-Grand, Farvagny-le-Petit, Grenilles et Posat |  | 1996-07-01 | 1996-07-01 |
 | [141.1.43](141.1.43%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Corm%C3%A9rod%2C%20Cournillens%2C%20Courtion%20et%20Misery.md) | Décret relatif à la fusion des communes de Cormérod, Cournillens, Courtion et Misery |  | 1997-07-01 | 1997-07-01 |
 | [141.1.44](141.1.44%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Billens%20et%20Hennens.md) | Décret relatif à la fusion des communes de Billens et Hennens |  | 1998-07-01 | 1998-07-01 |
+| [141.1.45](141.1.45%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Corpataux%20et%20de%20Magnedens.md) | Décret relatif à la fusion des communes de Corpataux et de Magnedens |  | 1999-07-01 | 1999-07-01 |
