@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [412.111](412.111%20R%C3%A8glement%20des%20%C3%A9coles%20moyennes.md) | Règlement des écoles moyennes |  | 1993-08-01 | 1993-08-01 |
 | [412.351.1](412.351.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20examens%20ordinaires%20de%20baccalaur%C3%A9at%20au%20Coll%C3%A8ge%20Saint-Charles%20de%20Porrentruy.md) | Arrêté concernant les examens ordinaires de baccalauréat au Collège Saint-Charles de Porrentruy |  | 1979-01-01 | 1979-01-01 |
 | [412.513](412.513%20Arr%C3%AAt%C3%A9%20cr%C3%A9ant%20un%20cycle%20de%20promotion%20%C3%A0%20l%27Ecole%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Arrêté créant un cycle de promotion à l'Ecole de culture générale |  | 1988-04-19 | 1988-04-19 |
 | [412.632](412.632%20Ordonnance%20concernant%20la%20prise%20en%20charge%20des%20frais%20de%20scolarit%C3%A9%20qui%20d%C3%A9coulent%20de%20la%20fr%C3%A9quentation%E2%80%A6.md) | Ordonnance concernant la prise en charge des frais de scolarité qui découlent de la fréquentation de lycées publics d'autres cantons |  | 1979-01-01 | 1979-01-01 |
