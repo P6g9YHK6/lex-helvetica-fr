@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
+![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
 
 ## Actes
 
@@ -41,6 +41,7 @@
 | [0.748.127.195.492](0.748.127.195.492%20Accord%20avec%20le%20Maroc%20relatif%20aux%20transports%20a%C3%A9riens%20non%20r%C3%A9guliers%20%281962%29.md) | Accord du 5 juillet 1962 entre la Suisse et le Maroc relatif aux transports aériens non réguliers |  | 1964-03-19 | 1964-03-19 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.58](0.748.127.195.58%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20de%20Mauritanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281979%29.md) | Accord du 13 mars 1979 entre la Confédération suisse et la République islamique de Mauritanie relatif au trafic aérien de lignes (avec annexe) |  | 1980-04-10 | 1980-04-10 ([RO 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
 | [0.748.127.195.94](0.748.127.195.94%20Accord%20bilat%C3%A9ral%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20du%20Nigeria%20relatif%20aux%20services%20a%C3%A9riens%20%281980%29.md) | Accord bilatéral du 12 septembre 1980 entre la Confédération suisse et la République fédérale du Nigeria relatif aux services aériens (avec annexe) |  | 1981-11-19 | 1981-11-19 ([RO 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
+| [0.748.127.196.16](0.748.127.196.16%20Accord%20avec%20le%20Sultanat%20d%27Oman%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281986%29.md) | Accord du 27 septembre 1986 entre la Confédération suisse et le Sultanat d'Oman relatif au trafic aérien de lignes (avec annexe) |  | 1993-02-04 | 1993-02-04 ([RO 1993 1930](https://fedlex.data.admin.ch/eli/oc/1993/1930_1930_1930)) |
 | [0.748.127.196.27](0.748.127.196.27%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20R%C3%A9publique%20de%20Panama%20%281964%29.md) | Accord du 21 avril 1964 relatif aux services aériens entre la Confédération suisse et la République de Panama |  | 1966-03-29 | 1966-03-29 ([RO 1966 743](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.196.32](0.748.127.196.32%20Accord%20avec%20la%20R%C3%A9publique%20du%20Paraguay%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281985%29.md) | Accord du 5 juin 1985 entre la Confédération suisse et la République du Paraguay relatif au trafic aérien de lignes (avec annexe) |  | 1987-11-06 | 1987-11-06 ([RO 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20les%20Pays-Bas%20%281949%29.md) | Accord provisoire du 7 mars 1949 relatif aux lignes aériennes entre la Suisse et les Pays-Bas |  | 1949-03-07 | 1962-11-01 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
