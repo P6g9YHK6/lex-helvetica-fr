@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.41](916.41%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28LVLFE%29.md) | Loi d'application de la législation fédérale sur les épizooties | LVLFE | 1997-03-01 | 1997-03-01 |
 | [916.41.1](916.41.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28RLVLFE%29.md) | Règlement d'exécution de la loi d'application de la législation fédérale sur les épizooties | RLVLFE | 1992-01-01 | 1992-01-01 |
+| [916.41.2](916.41.2%20R%C3%A8glement%20sur%20les%20%C3%A9quipes%20d%27intervention%20en%20cas%20d%27%C3%A9pizootie%20hautement%20contagieuse%20%28RIEHC%29.md) | Règlement sur les équipes d'intervention en cas d'épizootie hautement contagieuse | RIEHC | 2003-07-22 | 2003-07-22 |
 | [916.41.4](916.41.4%20Arr%C3%AAt%C3%A9%20sur%20les%20mesures%20%C3%A0%20prendre%20contre%20la%20rage%20%28ARage%29.md) | Arrêté sur les mesures à prendre contre la rage | ARage | 1999-06-30 | 1999-06-30 |
 | [916.41.5](916.41.5%20R%C3%A8glement%20fixant%20le%20tarif%20des%20indemnit%C3%A9s%20dues%20aux%20experts%20taxateurs%20%28Ri-ETax%29.md) | Règlement fixant le tarif des indemnités dues aux experts taxateurs | Ri-ETax | 1991-01-01 | 1991-01-01 |
 | [916.41.8](916.41.8%20Arr%C3%AAt%C3%A9%20concernant%20la%20castration%20des%20vaches%20%28ACCV%29.md) | Arrêté concernant la castration des vaches | ACCV | 1942-07-01 | 1942-07-01 |
