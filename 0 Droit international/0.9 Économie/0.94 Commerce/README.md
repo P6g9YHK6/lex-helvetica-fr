@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.946](0.946%20Commerce%20ext%C3%A9rieur/) | Commerce extérieur | <details><summary>7 actes, voir le contenu</summary>📂 <a href="0.946%20Commerce%20ext%C3%A9rieur/0.946.2%20Importation%20et%20exportation/">0.946.2</a> Importation et exportation. Service des paiements (7)</details> |
+| [0.946](0.946%20Commerce%20ext%C3%A9rieur/) | Commerce extérieur | <details><summary>8 actes, voir le contenu</summary>📂 <a href="0.946%20Commerce%20ext%C3%A9rieur/0.946.2%20Importation%20et%20exportation/">0.946.2</a> Importation et exportation. Service des paiements (8)</details> |
