@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [414.11](414.11%20LOI%20sur%20l%27Universit%C3%A9%20de%20Lausanne%20%28LUL%29.md) | LOI sur l'Université de Lausanne | LUL | 2005-01-01 | 2005-01-01 |
+| [414.11.1](414.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27Universit%C3%A9%20de%20Lausanne%20%28RLUL%29.md) | RÈGLEMENT d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne | RLUL | 2005-04-01 | 2005-04-01 |
 | [414.11.1.1](414.11.1.1%20R%C3%88GLEMENT%20sur%20les%20assistants%20%C3%A0%20l%27Universit%C3%A9%20de%20Lausanne%20%28RA-UL%29.md) | RÈGLEMENT sur les assistants à l'Université de Lausanne | RA-UL | 2004-08-20 | 2004-08-20 |
 | [414.11.1.1.1](414.11.1.1.1%20R%C3%88GLEMENT%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20assistants%20%C3%A0%20l%27Universit%C3%A9%20de%20Lausanne%20--%20414.11.1.2%20%28RRA-UL%29.md) | RÈGLEMENT fixant la rémunération des assistants à l'Université de Lausanne --> 414.11.1.2 | RRA-UL | 2005-01-01 | 2005-01-01 |
 | [414.11.1.2](414.11.1.2%20R%C3%88GLEMENT%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20assistants%20%C3%A0%20l%27Universit%C3%A9%20de%20Lausanne%20%28RRA-UL%29.md) | RÈGLEMENT fixant la rémunération des assistants à l'Université de Lausanne | RRA-UL | 2005-01-01 | 2005-01-01 |
