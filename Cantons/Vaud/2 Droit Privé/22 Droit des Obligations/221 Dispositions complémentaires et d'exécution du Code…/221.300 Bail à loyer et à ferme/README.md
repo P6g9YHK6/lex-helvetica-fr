@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [221.305](221.305%20Loi%20sur%20la%20proc%C3%A9dure%20d%27expulsion%20en%20mati%C3%A8re%20de%20baux%20%C3%A0%20loyer%20et%20%C3%A0%20ferme%20%28LPEBL%29.md) | Loi sur la procédure d'expulsion en matière de baux à loyer et à ferme | LPEBL | 2004-10-01 | 2004-10-01 |
 | [221.307](221.307%20Loi%20sur%20les%20garanties%20en%20mati%C3%A8re%20de%20baux%20%C3%A0%20loyer%20%28LGBL%29.md) | Loi sur les garanties en matière de baux à loyer | LGBL | 1984-05-15 | 1984-05-15 |
 | [221.311](221.311%20Loi%20fixant%20la%20proc%C3%A9dure%20dans%20les%20contestations%20relatives%20aux%20baux%20%C3%A0%20loyer%20immobiliers%E2%80%A6%20%28LPCBL%29.md) | Loi fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles | LPCBL | 1991-03-01 | 1991-03-01 |
 | [221.313](221.313%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20bail%20%C3%A0%20ferme%20agricole%20%28LVLBFA%29.md) | Loi d'application de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole | LVLBFA | 2002-11-29 | 2002-11-29 |
