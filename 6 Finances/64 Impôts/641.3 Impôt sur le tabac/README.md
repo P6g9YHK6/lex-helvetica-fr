@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [641.31](641.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20du%20tabac%20%28LTab%29.md) | Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab) | LTab | 1970-01-01 | 2003-08-01 ([RO 2003 2460](https://fedlex.data.admin.ch/eli/oc/2003/361)) |
 | [641.311](641.311%20Ordonnance%20sur%20l%27imposition%20du%20tabac%20%281969%29.md) | Ordonnance du 15 décembre 1969 sur l'imposition du tabac |  | 1970-01-01 | 2003-08-01 ([RO 2003 2465](https://fedlex.data.admin.ch/eli/oc/2003/363)) |
+| [641.316](641.316%20Ordonnance%20sur%20le%20fonds%20de%20pr%C3%A9vention%20du%20tabagisme%20%28OFPT%29%20%282004%29.md) | Ordonnance du 5 mars 2004 sur le fonds de prévention du tabagisme (OFPT) | OFPT | 2004-01-01 | 2004-01-01 ([RO 2004 1591](https://fedlex.data.admin.ch/eli/oc/2004/192)) |
