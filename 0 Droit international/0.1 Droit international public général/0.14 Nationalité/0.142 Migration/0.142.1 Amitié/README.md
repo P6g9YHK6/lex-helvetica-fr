@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 96](https://img.shields.io/badge/Actes-96-A3261F)
+![Actes: 97](https://img.shields.io/badge/Actes-97-A3261F)
 
 ## Domaines
 
@@ -102,6 +102,7 @@
 | [0.142.116.912](0.142.116.912%20%C3%89change%20de%20notes%20avec%20la%20Slov%C3%A9nie%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20%281992%29.md) | Échange de notes des 3/5 août 1992 entre la Suisse et la Slovénie sur la suppression réciproque de l'obligation du visa |  | 1992-09-04 | 1992-09-04 ([RO 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
 | [0.142.117.147](0.142.117.147%20Arrangement%20avec%20la%20Su%C3%A8de%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20%281948%29.md) | Arrangement du 16 mars 1948 entre la Suisse et la Suède relatif à l'admission de stagiaires |  | 1948-03-16 | 1948-03-16 ([RO 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20de%20la%20Syrie%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance de la Syrie |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.117.437](0.142.117.437%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20tch%C3%A8que%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281997%29.md) | Accord du 19 mai 1997 entre le Conseil fédéral suisse et le Gouvernement de la République tchèque relatif à l'échange de stagiaires |  | 1997-06-06 | 1997-06-06 ([RO 2000 2038](https://fedlex.data.admin.ch/eli/oc/2000/307)) |
 | [0.142.117.452](0.142.117.452%20%C3%89change%20de%20lettres%20avec%20la%20Tha%C3%AFlande%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%E2%80%A6%20%281990%29.md) | Échange de lettres du 30 juillet 1990 entre la Suisse et la Thaïlande concernant la suppression réciproque de l'obligation du visa pour les titulaires de passeports diplomatiques, de services ou spéciaux |  | 1990-08-29 | 1990-08-29 ([RO 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.631](0.142.117.631%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20Turquie%20%281925%29.md) | Traité d'amitié du 19 septembre 1925 entre la Suisse et la Turquie |  | 1927-04-23 | 1927-04-23 ([RO 43 106](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Turquie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 13 décembre 1930 entre la Suisse et la Turquie (avec prot. de signature) |  | 1932-04-16 | 1932-04-16 ([RO 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
