@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [340.11.1](340.11.1%20R%C3%A8glement%20des%20Etablissements%20de%20la%20plaine%20de%20l%27Orbe%20%28R-EPO%29.md) | Règlement des Etablissements de la plaine de l'Orbe | R-EPO | 1993-05-28 | 1993-05-28 |
 | [340.11.3](340.11.3%20R%C3%A8glement%20des%20maisons%20d%27arr%C3%AAts%20et%20de%20d%C3%A9tention%20pr%C3%A9ventive%20d%27Echallens%2C%20Morges%2C%20Orbe%2C%20Vevey%E2%80%A6%20%28R-EMOVL%29.md) | Règlement des maisons d'arrêts et de détention préventive d'Echallens, Morges, Orbe, Vevey et des salles d'arrêts de Lausanne | R-EMOVL | 1988-03-11 | 1988-03-11 |
 | [340.11.4](340.11.4%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20dans%20la%20prison%E2%80%A6%20%28RIS-Tuill%C3%A8re%29.md) | Règlement sur le régime intérieur et le statut des personnes incarcérées dans la prison de La Tuilière | RIS-Tuillère | 1992-06-12 | 1992-06-12 |
 | [340.11.5](340.11.5%20R%C3%A8glement%20sur%20l%27organisation%20et%20le%20personnel%20de%20la%20prison%20de%20La%20Tuili%C3%A8re%20%28ROP-Tuill%C3%A8re%29.md) | Règlement sur l'organisation et le personnel de la prison de La Tuilière | ROP-Tuillère | 1992-06-12 | 1992-06-12 |
