@@ -1,0 +1,11 @@
+# 📂 FR 431.5: Coopération intercantonale
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [431.5.6](431.5.6%20Accord%20intercantonal%20universitaire%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal universitaire | accord intercantonal universitaire, AIU | 1999-01-01 | 1999-01-01 |
