@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 82](https://img.shields.io/badge/Actes-82-A3261F)
+![Actes: 83](https://img.shields.io/badge/Actes-83-A3261F)
 
 ## Actes
 
@@ -43,6 +43,7 @@
 | [0.748.127.194.541](0.748.127.194.541%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Italie%20%281956%29.md) | Accord du 4 juin 1956 relatif aux services aériens entre la Suisse et l'Italie |  | 1958-05-31 | 1958-05-31 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.194.542](0.748.127.194.542%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20certains%20services%20a%C3%A9riens%20hors%20des%20lignes%20%281986%29.md) | Accord du 27 octobre 1986 entre la Confédération suisse et la République italienne concernant certains services aériens hors des lignes |  | 1990-03-23 | 1990-03-23 ([RO 1991 234](https://fedlex.data.admin.ch/eli/oc/1991/234_234_234)) |
 | [0.748.127.194.58](0.748.127.194.58%20Accord%20avec%20le%20Gouvernement%20de%20Jama%C3%AFque%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281974%29.md) | Accord du 7 novembre 1974 entre la Confédération Suisse et le Gouvernement de Jamaïque relatif aux transports aériens réguliers |  | 1976-05-03 | 1976-05-03 ([RO 1976 1466](https://fedlex.data.admin.ch/eli/oc/1976/1466_1466_1466)) |
+| [0.748.127.194.87](0.748.127.194.87%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 21 mai 1993 entre la Confédération suisse et la République de Lettonie relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-16 | 1997-04-16 ([RO 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.94](0.748.127.194.94%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lib%C3%A9ria%20relatif%20%C3%A0%20l%27%C3%A9tablissement%20et%20%C3%A0%20l%27exploitation%20de%20services%E2%80%A6%20%281961%29.md) | Accord du 31 août 1961 entre la Confédération Suisse et la République de Libéria relatif à l'établissement et à l'exploitation de services aériens entre leurs territoires respectifs et au-delà |  | 1963-07-25 | 1963-07-25 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20%281951%29.md) | Accord du 9 avril 1951 relatif aux transports aériens entre la Suisse et le Grand-Duché de Luxembourg |  | 1953-02-27 | 1953-02-27 ([RO 1953 1233](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.195.27](0.748.127.195.27%20Accord%20avec%20la%20Malaisie%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281968%29.md) | Accord du 6 septembre 1968 entre la Suisse et la Malaisie relatif aux transports aériens réguliers |  | 1970-03-04 | 1997-03-15 ([RO 1970 536](https://fedlex.data.admin.ch/eli/oc/1970/536_536_536)) |
