@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -29,5 +29,6 @@
 | [451.327](451.327%20D%C3%A9cision%20concernant%20la%20protection%20des%20marais%20de%20B%C3%A4rfel%2C%20Triest%2C%20Blasestafel%20et%20Mutterseewji%2C%20commune%E2%80%A6.md) | Décision concernant la protection des marais de "Bärfel", "Triest", "Blasestafel" et "Mutterseewji", commune d'Oberwald |  | 1996-07-05 | 1996-07-05 |
 | [451.328](451.328%20D%C3%A9cision%20concernant%20la%20protection%20du%20haut-marais%20Simplon-Hopschusee%20et%20de%20ses%20alentours.md) | Décision concernant la protection du haut-marais Simplon-Hopschusee et de ses alentours |  | 1996-07-05 | 1996-07-05 |
 | [451.329](451.329%20D%C3%A9cision%20concernant%20la%20protection%20du%20haut-marais%20Flesch%20%C3%A0%20Goppisberg.md) | Décision concernant la protection du haut-marais "Flesch" à Goppisberg |  | 1997-01-17 | 1997-01-17 |
+| [451.330](451.330%20D%C3%A9cision%20concernant%20la%20protection%20des%20zones%20alluviales%20Zeiterbode%20%C3%A0%20Biel%20et%20Selkingen%20et%20Matte%E2%80%A6.md) | Décision concernant la protection des zones alluviales "Zeiterbode" à Biel et Selkingen et "Matte" à Gluringen et Reckingen |  | 1997-05-16 | 1997-05-16 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
