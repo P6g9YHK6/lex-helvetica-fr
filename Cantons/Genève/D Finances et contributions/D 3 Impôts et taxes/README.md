@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -11,6 +11,9 @@
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
 | [D 3 05.16](D%203%2005.16%20R%C3%A8glement%20concernant%20l%E2%80%99adaptation%20de%20certaines%20contributions%20au%20co%C3%BBt%20de%20la%20vie%20%28RACV%29.md) | Règlement concernant l’adaptation de certaines contributions au coût de la vie | RACV | 1999-11-04 | 1999-11-04 |
 | [D 3 06](D%203%2006%20Loi%20relative%20%C3%A0%20la%20diminution%20de%20l%27imp%C3%B4t%20sur%20le%20revenu%20des%20personnes%20physiques%20%28LDIRPP%29.md) | Loi relative à la diminution de l'impôt sur le revenu des personnes physiques | LDIRPP | 1999-10-16 | 1999-10-16 |
+| [D 3 12](D%203%2012%20Loi%20sur%20l%27imposition%20dans%20le%20temps%20des%20personnes%20physiques%20%28LIPP-II%29.md) | Loi sur l'imposition dans le temps des personnes physiques | LIPP-II | 2001-01-01 | 2001-01-01 |
+| [D 3 13](D%203%2013%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20physiquesImp%C3%B4t%20sur%20la%20fortune%20%28LIPP-III%29.md) | Loi sur l’imposition des personnes physiquesImpôt sur la fortune | LIPP-III | 2001-01-01 | 2001-01-01 |
+| [D 3 14](D%203%2014%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20physiquesImp%C3%B4t%20sur%20le%20revenu%20%28revenu%20imposable%2C%20LIPP-IV%29.md) | Loi sur l’imposition des personnes physiquesImpôt sur le revenu (revenu imposable) | LIPP-IV | 2001-01-01 | 2001-01-01 |
 | [D 3 15.04](D%203%2015.04%20R%C3%A8glement%20concernant%20la%20r%C3%A9duction%20de%20l%27imp%C3%B4t%20sur%20le%20b%C3%A9n%C3%A9fice%20et%20le%20revenu%20et%20du%20droit%20de%20vente%E2%80%A6%20%28RRILSI%29.md) | Règlement concernant la réduction de l'impôt sur le bénéfice et le revenu et du droit de vente en cas de liquidation de sociétés immobilières | RRILSI | 1996-02-01 | 1996-02-01 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 1996-11-01 |
@@ -22,3 +25,4 @@
 | [D 3 65.0](D%203%2065.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%C3%A0%20adh%C3%A9rer%20au%20concordat%E2%80%A6%20%28L-CEJDP%29.md) | Loi autorisant le Conseil d'Etat de la République et canton de Genève à adhérer au concordat sur l'entraide judiciaire pour l'exécution des prétentions de droit public | L-CEJDP | 1977-03-05 | 1977-03-05 |
 | [D 3 75](D%203%2075%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20percevoir%20pour%20les%20Eglises%20reconnues%20qui%20lui%20en%20font%E2%80%A6%20%28LCEccl%29.md) | Loi autorisant le Conseil d’Etat à percevoir pour les Eglises reconnues qui lui en font la demande une contribution ecclésiastique | LCEccl | 1959-04-01 | 1959-04-01 |
 | [D 3 75.03](D%203%2075.03%20R%C3%A8glement%20relatif%20aux%20frais%20de%20perception%20de%20la%20contribution%20eccl%C3%A9siastique%20%28RFCEccl%29.md) | Règlement relatif aux frais de perception de la contribution ecclésiastique | RFCEccl | 1958-01-01 | 1958-01-01 |
+| [D 3 80.04](D%203%2080.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20fiscales%20f%C3%A9d%C3%A9rales%20%28RDDFF%29.md) | Règlement d’application de diverses dispositions fiscales fédérales | RDDFF | 2001-01-01 | 2001-01-01 |
