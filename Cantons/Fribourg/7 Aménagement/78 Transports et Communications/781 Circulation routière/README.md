@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [781.31](781.31%20Arr%C3%AAt%C3%A9%20concernant%20l%27emploi%20de%20v%C3%A9hicules%20%C3%A0%20moteur%20hors%20des%20routes.md) | Arrêté concernant l'emploi de véhicules à moteur hors des routes |  | 1988-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [781.51](781.51%20Ordonnance%20concernant%20l%27assurance%20responsabilit%C3%A9%20civile%20pour%20les%20cyclomoteurs.md) | Ordonnance concernant l'assurance responsabilité civile pour les cyclomoteurs |  | 2000-01-01 | 2000-01-01 |
 | [781.72](781.72%20Ordonnance%20concernant%20les%20moniteurs%20et%20les%20%C3%A9coles%20de%20conduite.md) | Ordonnance concernant les moniteurs et les écoles de conduite |  | 2003-01-01 | 2003-01-01 |
+| [781.82](781.82%20Ordonnance%20concernant%20les%20marchandises%20dangereuses%20transport%C3%A9es%20par%20route.md) | Ordonnance concernant les marchandises dangereuses transportées par route |  | 2004-01-01 | 2004-01-01 ([FR 2003_176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3037/pdf_file)) |
