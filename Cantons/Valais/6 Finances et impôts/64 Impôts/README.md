@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -15,9 +15,11 @@
 | [642.102](642.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20de%20recours%20en%20mati%C3%A8re%E2%80%A6.md) | Arrêté fixant les indemnités dues aux membres de la Commission cantonale de recours en matière d'impôt |  | 1999-01-01 | 1999-01-01 |
 | [642.103](642.103%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20pour%20la%20taxation%E2%80%A6.md) | Arrêté fixant les indemnités dues aux membres de la Commission cantonale pour la taxation des personnes morales |  | 1997-01-01 | 1997-01-01 |
 | [642.105](642.105%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27imp%C3%B4t%20%C3%A0%20forfait.md) | Arrêté relatif à l'impôt à forfait |  | 1993-01-01 | 1993-01-01 |
+| [642.106](642.106%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20perception%20des%20imp%C3%B4ts%20cantonaux%20et%20communaux%20par%20acomptes.md) | Arrêté relatif à la perception des impôts cantonaux et communaux par acomptes |  | 2003-01-01 | 2003-01-01 |
 | [642.107](642.107%20Arr%C3%AAt%C3%A9%20fixant%20la%20part%20des%20frais%20administratifs%20mis%20%C3%A0%20la%20charge%20du%20d%C3%A9biteur%20dans%20le%20cadre%E2%80%A6.md) | Arrêté fixant la part des frais administratifs mis à la charge du débiteur dans le cadre de la procédure d'encaissement |  | 1991-07-12 | 1991-07-12 |
 | [642.108](642.108%20Ordonnance%20sur%20la%20communication%20aux%20autorit%C3%A9s%20fiscales%20des%20transferts%20de%20propri%C3%A9t%C3%A9%20immobili%C3%A8re.md) | Ordonnance sur la communication aux autorités fiscales des transferts de propriété immobilière |  | 2001-01-01 | 2001-01-01 |
 | [642.110](642.110%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20et%20les%20investissements%20en%20mati%C3%A8re%20d%27%C3%A9conomie%20d%27%C3%A9nergie%20d%C3%A9ductibles.md) | Arrêté sur les frais et les investissements en matière d'économie d'énergie déductibles |  | 1997-01-01 | 1997-01-01 |
+| [642.200](642.200%20Ordonnance%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99imp%C3%B4t%20anticip%C3%A9%20et%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28OALIA%29.md) | Ordonnance d’application de la loi fédérale sur l’impôt anticipé et de l’ordonnance fédérale relative à l’imputation forfaitaire d’impôt | OALIA | 2003-01-01 | 2003-01-01 |
 | [643.1](643.1%20Loi%20sur%20le%20timbre%20%28LDM%29.md) | Loi sur le timbre | LDM | 1999-01-01 | 1999-01-01 |
 | [643.100](643.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20timbre.md) | Règlement d'exécution de la loi sur le timbre |  | 1987-01-01 | 1987-01-01 |
 | [645.102](645.102%20R%C3%A8glement%20concernant%20les%20teneurs%20des%20registres%20d%27imp%C3%B4ts%20dans%20les%20communes.md) | Règlement concernant les teneurs des registres d'impôts dans les communes |  | 1996-05-01 | 1996-05-01 |

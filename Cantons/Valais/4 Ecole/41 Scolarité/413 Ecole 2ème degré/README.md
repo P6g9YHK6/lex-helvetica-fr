@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [413.10](413.10%20Loi%20fixant%20la%20contribution%20des%20communes%20du%20si%C3%A8ge%20des%20coll%C3%A8ges%20et%20%C3%A9tablissements%20cantonaux.md) | Loi fixant la contribution des communes du siège des collèges et établissements cantonaux |  | 1965-11-12 | 1965-11-12 |
+| [413.100](413.100%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20concernant%20les%20%C3%A9tablissements%20de%20l%27enseignement%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9.md) | Règlement général concernant les établissements de l'enseignement secondaire du deuxième degré |  | 2003-01-01 | 2003-01-01 |
 | [413.101](413.101%20R%C3%A8glement%20concernant%20l%27organisation%20des%20coll%C3%A8ges%20cantonaux.md) | Règlement concernant l'organisation des collèges cantonaux |  | 1974-09-01 | 1974-09-01 |
 | [413.106](413.106%20R%C3%A8glement%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20commerce%20du%20canton%20du%20Valais%20%28REC%29.md) | Règlement des écoles supérieures de commerce du canton du Valais | REC | 1991-08-01 | 1991-08-01 |
 | [413.108](413.108%20R%C3%A8glement%20de%20l%27%C3%A9cole%20de%20degr%C3%A9%20dipl%C3%B4me.md) | Règlement de l'école de degré diplôme |  | 2002-01-30 | 2002-01-30 |
