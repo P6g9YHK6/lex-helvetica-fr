@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [0.193.413.14](0.193.413.14%20Trait%C3%A9%20de%20conciliation%20avec%20le%20Danemark%20%281924%29.md) | Traité de conciliation du 6 juin 1924 entre la Suisse et le Danemark |  | 1925-05-18 | 1925-05-18 ([RO 41 304](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Espagne%20%281926%29.md) | Traité de conciliation et de règlement judiciaire du 20 avril 1926 entre la Suisse et l'Espagne |  | 1927-01-29 | 1927-01-29 ([RO 43 61](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
 | [0.193.413.45](0.193.413.45%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Finlande%20%281927%29.md) | Traité de conciliation et de règlement judiciaire du 16 novembre 1927 entre la Suisse et la Finlande |  | 1928-06-11 | 1928-06-11 ([RO 44 418](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
+| [0.193.413.72](0.193.413.72%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Gr%C3%A8ce%20%281925%29.md) | Traité de conciliation et de règlement judiciaire du 21 septembre 1925 entre la Suisse et la Grèce |  | 1929-02-28 | 1929-02-28 ([RO 45 60](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.54](0.193.414.54%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Italie%20%281924%29.md) | Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie |  | 1925-01-29 | 1925-01-29 ([RO 41 183](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Trait%C3%A9%20de%20r%C3%A8glement%20judiciaire%20avec%20le%20Japon%20%281924%29.md) | Traité de règlement judiciaire du 26 décembre 1924 entre la Suisse et le Japon |  | 1925-12-19 | 1925-12-19 ([RO 42 26](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
 | [0.193.415.98](0.193.415.98%20Trait%C3%A9%20de%20conciliation%20avec%20la%20Norv%C3%A8ge%20%281925%29.md) | Traité de conciliation du 21 août 1925 entre la Suisse et la Norvège |  | 1926-07-08 | 1926-07-08 ([RO 42 300](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
