@@ -1,0 +1,11 @@
+# 📂 RS 420: Encouragement de la recherche et de l'innovation
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [420.31](420.31%20Ordonnance%20relative%20au%20syst%C3%A8me%20d%27information%20ARAMIS%20sur%20les%20projets%20de%20recherche%E2%80%A6%20%28Ordonnance%20ARAMIS%29.md) | Ordonnance du 14 avril 1999 relative au système d'information ARAMIS sur les projets de recherche et développement de la Confédération (Ordonnance ARAMIS) | ARAMIS | 1999-05-01 | 1999-05-01 ([RO 1999 1621](https://fedlex.data.admin.ch/eli/oc/1999/243)) |
