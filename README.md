@@ -101,7 +101,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 14 | 1564 | 12 |
+| 15 | 1564 | 13 |
 
 ## Licence et responsabilité
 
@@ -113,4 +113,4 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [Cantons](Cantons/) | Cantons | <details><summary>14 actes, voir le contenu</summary>📂 <a href="Cantons/Fribourg/">Fribourg</a>  (1)<br>📂 <a href="Cantons/Gen%C3%A8ve/">Genève</a>  (7)<br>📂 <a href="Cantons/Valais/">Valais</a>  (1)<br>📂 <a href="Cantons/Vaud/">Vaud</a>  (5)</details> |
+| [Cantons](Cantons/) | Cantons | <details><summary>15 actes, voir le contenu</summary>📂 <a href="Cantons/Fribourg/">Fribourg</a>  (1)<br>📂 <a href="Cantons/Gen%C3%A8ve/">Genève</a>  (8)<br>📂 <a href="Cantons/Valais/">Valais</a>  (1)<br>📂 <a href="Cantons/Vaud/">Vaud</a>  (5)</details> |
