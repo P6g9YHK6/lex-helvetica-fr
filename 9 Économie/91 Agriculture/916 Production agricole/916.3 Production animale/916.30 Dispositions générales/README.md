@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.307](916.307%20Ordonnance%20sur%20la%20production%20et%20la%20mise%20en%20circulation%E2%80%A6%20%28Ordonnance%20sur%20les%20aliments%20pour%20animaux%29.md) | Ordonnance du 26 mai 1999 sur la production et la mise en circulation des aliments pour animaux (Ordonnance sur les aliments pour animaux) |  | 1999-07-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
+| [916.307](916.307%20Ordonnance%20sur%20la%20production%20et%20la%20mise%20en%20circulation%E2%80%A6%20%28Ordonnance%20sur%20les%20aliments%20pour%20animaux%29.md) | Ordonnance du 26 mai 1999 sur la production et la mise en circulation des aliments pour animaux (Ordonnance sur les aliments pour animaux) |  | 1999-07-01 | 2003-01-01 ([RO 2002 4065](https://fedlex.data.admin.ch/eli/oc/2002/653)) |
 | [916.307.11](916.307.11%20Ordonnance%20de%20l%27OFAG%20sur%20la%20liste%20des%20aliments%20OGM%20pour%20animaux.md) | Ordonnance de l'OFAG du 16 juin 1999 sur la liste des aliments OGM pour animaux |  | 1999-07-01 | 2000-09-01 ([RO 2000 2037](https://fedlex.data.admin.ch/eli/oc/2000/306)) |
