@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [K 1 15.28](K%201%2015.28%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20les%20services%20de%20bact%C3%A9riologie%E2%80%A6.md) | Règlement fixant le tarif applicable aux analyses effectuées par les services de bactériologie et de virologie |  | 1994-01-01 | 1994-01-01 |
 | [K 1 21](K%201%2021%20Loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%27efficacit%C3%A9%20des%20transports%20sanitaires%20urgents%20%28LTSU%29.md) | Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents | LTSU | 2001-09-01 | 2001-09-01 |
 | [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%E2%80%99efficacit%C3%A9%E2%80%A6%20%28RTSU%29.md) | Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents | RTSU | 2001-07-01 | 2001-07-01 |
+| [K 1 25](K%201%2025%20Loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%20et%20sur%20la%20surveillance%E2%80%A6%20%28LPAAM%29.md) | Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques | LPAAM | 2002-03-01 | 2002-03-01 |
 | [K 1 25.01](K%201%2025.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%E2%80%A6.md) | Règlement d'exécution de la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques |  | 1994-01-01 | 1994-01-01 |
 | [K 1 30.04](K%201%2030.04%20R%C3%A8glement%20sur%20l%27office%20de%20coordination%20et%20d%27information%20pour%20personnes%20handicap%C3%A9es%E2%80%A6.md) | Règlement sur l'office de coordination et d'information pour personnes handicapées et sur la commission consultative pour la déficience mentale |  | 1994-01-01 | 1994-01-01 |
 | [K 1 40](K%201%2040%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20socio-%C3%A9ducatifs%20pour%20personnes%20handicap%C3%A9es%20mentales.md) | Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales |  | 1994-06-25 | 1994-06-25 |
@@ -28,6 +29,7 @@
 | [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20de%20l%27institut%20universitaire%20de%20m%C3%A9decine%20l%C3%A9gale%20%28RCURML%29.md) | Règlement de l'institut universitaire de médecine légale | RCURML | 1999-01-01 | 1999-01-01 |
 | [K 1 60](K%201%2060%20Loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%20et%20de%20tissus.md) | Loi sur les prélèvements et les transplantations d'organes et de tissus |  | 1996-05-18 | 1996-05-18 |
 | [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 1999-03-20 |
+| [K 1 70](K%201%2070%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%27environnement%20%28LaLPE%29.md) | Loi d'application de la loi fédérale sur la protection de l'environnement | LaLPE | 2002-03-01 | 2002-03-01 |
 | [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 1999-05-20 |
 | [K 1 70.07](K%201%2070.07%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20des%20installations%20stationnaires%20%28RPRNI%29.md) | Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires | RPRNI | 2000-04-13 | 2000-04-13 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20le%20service%20de%20l%27%C3%A9cotoxicologue%E2%80%A6%20%28RSDEB%29.md) | Règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal | RSDEB | 1994-04-09 | 1994-04-09 |
