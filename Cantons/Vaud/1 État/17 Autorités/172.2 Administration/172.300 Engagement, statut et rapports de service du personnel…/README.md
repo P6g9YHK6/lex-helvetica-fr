@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [172.31.3](172.31.3%20R%C3%A8glement%20sur%20la%20Commission%20paritaire%20%28RCPar%29.md) | Règlement sur la Commission paritaire | RCPar | 2003-01-01 | 2003-01-01 |
 | [172.31.4](172.31.4%20R%C3%A8glement%20sur%20les%20commissions%20du%20personnel%20%28RCPers%29.md) | Règlement sur les commissions du personnel | RCPers | 2003-01-01 | 2003-01-01 |
 | [172.31.5](172.31.5%20R%C3%A8glement%20sur%20l%27organe%20de%20conciliation%20et%20d%27arbitrage%20%28ROCA%29.md) | Règlement sur l'organe de conciliation et d'arbitrage | ROCA | 2003-01-01 | 2003-01-01 |
+| [172.31.6](172.31.6%20R%C3%A8glement%20sur%20le%20Tribunal%20de%20prud%27hommes%20de%20l%27Administration%20cantonale%20%28RTRIPAC%29.md) | Règlement sur le Tribunal de prud'hommes de l'Administration cantonale | RTRIPAC | 2004-07-01 | 2004-07-01 |
 | [172.31.8](172.31.8%20R%C3%A8glement%20sur%20le%2013e%20salaire%20%28R13%29.md) | Règlement sur le 13e salaire | R13 | 1990-01-01 | 1990-01-01 |
