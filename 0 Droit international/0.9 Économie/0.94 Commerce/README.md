@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 90](https://img.shields.io/badge/Actes-90-A3261F)
+![Actes: 91](https://img.shields.io/badge/Actes-91-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [0.941](0.941%20Monnaie/) | Monnaie. Poids et mesures. Métaux précieux | <details><summary>6 actes, voir le contenu</summary>📂 <a href="0.941%20Monnaie/0.941.1%20Monnaie/">0.941.1</a> Monnaie (2)<br>📂 <a href="0.941%20Monnaie/0.941.3%20M%C3%A9taux%20pr%C3%A9cieux/">0.941.3</a> Métaux précieux (4)</details> |
+| [0.945](0.945%20Encouragement%20du%20commerce/) | Encouragement du commerce | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.945%20Encouragement%20du%20commerce/0.945.113%20Protocole%20portant%20modification%20de%20la%20Convention%20sign%C3%A9e%20%C3%A0%20Paris%20le%2022%20novembre%201928%E2%80%A6%20%28avec%20appendice%29.md">0.945.113</a> Protocole du 30 novembre 1972 portant modification de la Convention signée à Paris le 22 novembre 1928 concernant les expositions internationales (avec appendice)</details> |
 | [0.946](0.946%20Commerce%20ext%C3%A9rieur/) | Commerce extérieur | <details><summary>84 actes, voir le contenu</summary>📂 <a href="0.946%20Commerce%20ext%C3%A9rieur/0.946.1%20Encouragement/">0.946.1</a> Encouragement (1)<br>📂 <a href="0.946%20Commerce%20ext%C3%A9rieur/0.946.2%20Importation%20et%20exportation/">0.946.2</a> Importation et exportation. Service des paiements (83)</details> |
