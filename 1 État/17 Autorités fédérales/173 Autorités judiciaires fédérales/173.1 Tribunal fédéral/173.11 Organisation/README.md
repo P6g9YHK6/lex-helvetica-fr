@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.110](173.110%20Loi%20f%C3%A9d%C3%A9rale%20d%27organisation%20judiciaire%20%28Organisation%20judiciaire%2C%20OJ%29%20%281943%29.md) | Loi fédérale du 16 décembre 1943 d'organisation judiciaire (Organisation judiciaire, OJ) | OJ | 1945-01-01 | 2001-01-01 ([RO 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
+| [173.110](173.110%20Loi%20f%C3%A9d%C3%A9rale%20d%27organisation%20judiciaire%20%28Organisation%20judiciaire%2C%20OJ%29%20%281943%29.md) | Loi fédérale du 16 décembre 1943 d'organisation judiciaire (Organisation judiciaire, OJ) | OJ | 1945-01-01 | 2001-02-01 ([RO 2001 114](https://fedlex.data.admin.ch/eli/oc/2001/21)) |
 | [173.110.3](173.110.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20supputation%20des%20d%C3%A9lais%20comprenant%20un%20samedi.md) | Loi fédérale du 21 juin 1963 sur la supputation des délais comprenant un samedi |  | 1963-10-03 | 1963-10-03 ([RO 1963 815](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
 | [173.111.1](173.111.1%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Règlement du Tribunal fédéral du 14 décembre 1978 |  | 1979-02-01 | 2000-07-01 ([RO 2000 2191](https://fedlex.data.admin.ch/eli/oc/2000/339)) |
 | [173.111.2](173.111.2%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20assurances%20%28Cour%20des%20assurances%20sociales%20du%20Tribunal%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Règlement du 16 novembre 1999 du Tribunal fédéral des assurances (Cour des assurances sociales du Tribunal fédéral suisse) |  | 2000-01-01 | 2000-01-01 ([RO 1999 3019](https://fedlex.data.admin.ch/eli/oc/1999/462)) |
