@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.192.110.127.32](0.192.110.127.32%20Accord%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20de%20l%27Agence%20internationale%20de%20l%27%C3%A9nergie%20atomique%20%281959%29.md) | Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique |  | 1969-09-16 | 2004-03-18 ([RO 2004 2979](https://fedlex.data.admin.ch/eli/oc/2004/373)) |
 | [0.192.110.3](0.192.110.3%20Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20du%20Conseil%20de%20l%27Europe%20%281949%29.md) | Accord général du 2 septembre 1949 sur les privilèges et immunités du Conseil de l'Europe |  | 1965-11-29 | 2003-11-28 ([RO 2004 1125](https://fedlex.data.admin.ch/eli/oc/2004/128)) |
 | [0.192.110.31](0.192.110.31%20Protocole%20additionnel%20%C3%A0%20l%27accord%20g%C3%A9n%C3%A9ral%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20du%20Conseil%20de%20l%27Europe%20%281952%29.md) | Protocole additionnel du 6 novembre 1952 à l'accord général sur les privilèges et immunités du Conseil de l'Europe |  | 1965-11-29 | 2003-11-28 ([RO 2004 1127](https://fedlex.data.admin.ch/eli/oc/2004/129)) |
 | [0.192.110.32](0.192.110.32%20Deuxi%C3%A8me%20protocole%20additionnel%20%C3%A0%20l%27accord%20g%C3%A9n%C3%A9ral%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20du%20Conseil%E2%80%A6%20%281956%29.md) | Deuxième protocole additionnel du 15 décembre 1956 à l'accord général sur  les privilèges et immunités du Conseil de l'Europe |  | 1965-11-29 | 2004-03-17 ([RO 1966 803](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
