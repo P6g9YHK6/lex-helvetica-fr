@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -19,7 +19,6 @@
 | [784.101.21](784.101.21%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20communication%20sur%20les%20installations%20de%20t%C3%A9l%C3%A9communication.md) | Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication |  | 2002-07-01 | 2004-01-01 ([RO 2003 5193](https://fedlex.data.admin.ch/eli/oc/2003/765)) |
 | [784.102.1](784.102.1%20Ordonnance%20sur%20la%20gestion%20des%20fr%C3%A9quences%20et%20les%20concessions%20de%20radiocommunication%20%28OGC%29.md) | Ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication (OGC) | OGC | 1998-01-01 | 2004-01-01 ([RO 2003 4773](https://fedlex.data.admin.ch/eli/oc/2003/696)) |
 | [784.102.11](784.102.11%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20communication%20sur%20la%20gestion%20des%20fr%C3%A9quences%20et%20les%20concessions%E2%80%A6.md) | Ordonnance de l'Office fédéral de la communication du 9 décembre 1997 sur la gestion des fréquences et les concessions de radiocommunication |  | 1998-01-01 | 2005-01-01 ([RO 2004 4973](https://fedlex.data.admin.ch/eli/oc/2004/751)) |
-| [784.103](784.103%20Ordonnance%20sur%20les%20services%20de%20certification%20%C3%A9lectronique%20%28OSCert%29.md) | Ordonnance du 12 avril 2000 sur les services de certification électronique (OSCert) | OSCert | 2000-05-01 | 2000-05-01 ([RO 2000 1257](https://fedlex.data.admin.ch/eli/oc/2000/203)) |
 | [784.103.1](784.103.1%20Ordonnance%20de%20l%27OFCOM%20sur%20les%20services%20de%20certification%20%C3%A9lectronique.md) | Ordonnance de l'OFCOM du 15 août 2001 sur les services de certification électronique |  | 2001-09-01 | 2001-09-01 ([RO 2001 2148](https://fedlex.data.admin.ch/eli/oc/2001/314)) |
 | [784.104](784.104%20Ordonnance%20sur%20les%20ressources%20d%27adressage%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28ORAT%29.md) | Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT) | ORAT | 1998-01-01 | 2004-01-01 ([RO 2003 4775](https://fedlex.data.admin.ch/eli/oc/2003/697)) |
 | [784.106](784.106%20Ordonnance%20sur%20les%20redevances%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28ORDT%29.md) | Ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications (ORDT) | ORDT | 1998-01-01 | 2004-01-01 ([RO 2003 4777](https://fedlex.data.admin.ch/eli/oc/2003/698)) |
