@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [50](50%20D%C3%A9fense%20G%C3%A9n%C3%A9rale/) | Défense Générale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="50%20D%C3%A9fense%20G%C3%A9n%C3%A9rale/50.31%20Arr%C3%AAt%C3%A9%20instituant%20une%20organisation%20cantonale%20en%20cas%20de%20catastrophe%20%28ORCAF%29.md">50.31</a> Arrêté instituant une organisation cantonale en cas de catastrophe</details> |
-| [51](51%20D%C3%A9fense%20Militaire/) | Défense Militaire | <details><summary>4 actes, voir le contenu</summary>📂 <a href="51%20D%C3%A9fense%20Militaire/511%20Organisation%20et%20administration/">511</a> Organisation et administration (3)<br>📂 <a href="51%20D%C3%A9fense%20Militaire/514%20Tir/">514</a> Tir (1)</details> |
+| [51](51%20D%C3%A9fense%20Militaire/) | Défense Militaire | <details><summary>5 actes, voir le contenu</summary>📂 <a href="51%20D%C3%A9fense%20Militaire/511%20Organisation%20et%20administration/">511</a> Organisation et administration (4)<br>📂 <a href="51%20D%C3%A9fense%20Militaire/514%20Tir/">514</a> Tir (1)</details> |
 | [55](55%20Police/) | Police | <details><summary>12 actes, voir le contenu</summary>📂 <a href="55%20Police/550%20Dispositions%20g%C3%A9n%C3%A9rales/">550</a> Dispositions générales (2)<br>📂 <a href="55%20Police/551%20Police%20cantonale/">551</a> Police cantonale (5)<br>📂 <a href="55%20Police/559%20Collaboration%20intercantonale/">559</a> Collaboration intercantonale (5)</details> |
