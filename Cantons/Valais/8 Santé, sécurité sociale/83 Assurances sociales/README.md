@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Domaines
 
@@ -16,5 +16,6 @@
 |---|---|---|---|---|
 | [831.2](831.2%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20invalidit%C3%A9.md) | Loi d'application de la loi fédérale sur l'assurance invalidité |  | 1994-01-20 | 1994-01-20 |
 | [831.4](831.4%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20pr%C3%A9voyance%20professionnelle%20vieillesse%2C%20survivants%E2%80%A6.md) | Loi d'application de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité |  | 1988-11-14 | 1988-11-14 |
+| [832.106](832.106%20Arr%C3%AAt%C3%A9%20concernant%20l%27affiliation%20obligatoire%20%C3%A0%20l%27assurance-maladie%20de%20certaines%20cat%C3%A9gories%E2%80%A6.md) | Arrêté concernant l'affiliation obligatoire à l'assurance-maladie de certaines catégories d'étrangers |  | 1994-03-02 | 1994-03-02 |
 | [832.107](832.107%20Arr%C3%AAt%C3%A9%20fixant%20les%20dispositions%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20modifiant%20le%20premier%20titre%20de%20la%20loi%E2%80%A6.md) | Arrêté fixant les dispositions d'exécution de la loi fédérale modifiant le premier titre de la loi sur l'assurance en cas de maladie et d'accidents |  | 1986-12-17 | 1986-12-17 |
 | [832.310](832.310%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20l%27inscription%20du%20poids%E2%80%A6.md) | Arrêté concernant l'application des prescriptions fédérales relatives à l'inscription du poids sur les gros colis destinés à être transportés par bateau |  | 1936-08-25 | 1936-08-25 |
