@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [165.208](165.208%20R%C3%A8glement%20concernant%20les%20attributions%20des%20pr%C3%A9sidents%20et%20pr%C3%A9sidentes%20du%20tribunal%E2%80%A6%20%28Berne%20-%20Laupen%29.md) | Règlement concernant les attributions des présidents et présidentes du tribunal d'arrondissement judiciaire VIII (Berne - Laupen) |  | 2003-01-01 | 2003-01-01 |
 | [165.210](165.210%20R%C3%A8glement%20concernant%20les%20attributions%20des%20pr%C3%A9sidents%20et%20pr%C3%A9sidentes%20du%20tribunal%E2%80%A6%20%28Thoune%29.md) | Règlement concernant les attributions des présidents et présidentes du tribunal d'arrondissement judiciaire X (Thoune) |  | 2004-11-22 | 2004-11-22 |
 | [165.215](165.215%20R%C3%A8glement%20concernant%20les%20attributions%20des%20pr%C3%A9sidents%20et%20pr%C3%A9sidentes%20du%20tribunal%20des%20mineurs%E2%80%A6.md) | Règlement concernant les attributions des présidents et présidentes du tribunal des mineurs de l'arrondissement judiciaire Berne-Mittelland |  | 1999-01-01 | 1999-01-01 |
+| [165.216](165.216%20R%C3%A8glement%20concernant%20les%20attributions%20des%20pr%C3%A9sidents%20et%20pr%C3%A9sidentes%20du%20Tribunal%20des%20mineurs%E2%80%A6.md) | Règlement concernant les attributions des présidents et présidentes du Tribunal des mineurs du Seeland et du Jura bernois dans l'arrondissement judiciaire des mineurs du Seeland |  | 2005-01-01 | 2005-01-01 |
 | [165.301](165.301%20Ordonnance%20sur%20les%20m%C3%A9decins%20d%27arrondissement.md) | Ordonnance sur les médecins d'arrondissement |  | 2004-09-01 | 2004-09-01 |
