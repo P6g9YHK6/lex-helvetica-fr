@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -11,6 +11,8 @@
 | [172.751](172.751%20D%C3%A9cret%20cr%C3%A9ant%20un%20fonds%20de%20roulement%20-%20%C2%ABV%C3%A9hicules%20%C3%A0%20moteur%20de%20l%27administration%20cantonale%C2%BB%20%28DF-VMA%29.md) | Décret créant un fonds de roulement: «Véhicules à moteur de l'administration cantonale» | DF-VMA | 1993-01-29 | 1993-01-29 |
 | [172.752](172.752%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20%C2%ABV%C3%A9hicules%20lourds%20et%20sp%C3%A9ciaux%20de%20l%27Administration%E2%80%A6%20%28DVLA%29.md) | Décret créant le compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics» | DVLA | 1988-01-26 | 1988-01-26 |
 | [172.753](172.753%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20Mat%C3%A9riel%20d%27entretien%20des%20routes%20nationales%20%28DCSRN%29.md) | Décret créant le compte spécial intitulé "Matériel d'entretien des routes nationales" | DCSRN | 1989-02-03 | 1989-02-03 |
+| [172.754](172.754%20D%C3%A9cret%20pour%20la%20cr%C3%A9ation%20d%27un%20compte%20sp%C3%A9cial%20intitul%C3%A9%20Cr%C3%A9dit%20d%27inventaire%20pour%E2%80%A6%20%28DCSHC%29.md) | Décret pour la création d'un compte spécial intitulé "Crédit d'inventaire" pour les investissements des Hospices cantonaux | DCSHC | 1994-11-22 | 1994-11-22 |
 | [172.76.1](172.76.1%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20la%20pr%C3%A9sentation%20des%20devis%20et%20des%20d%C3%A9comptes%20de%20construction%20de%20b%C3%A2timents%E2%80%A6%20%28APDD%29.md) | Arrêté réglementant la présentation des devis et des décomptes de construction de bâtiments présentés à l'Etat de Vaud | APDD | 1970-01-23 | 1970-01-23 |
 | [172.771](172.771%20D%C3%A9cret%20concernant%20l%27octroi%20d%27un%20droit%20de%20superficie%20%C3%A0%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Vaud%E2%80%A6%20%28DCPC%29.md) | Décret concernant l'octroi d'un droit de superficie à la Caisse de pensions de l'Etat de Vaud pour le bâtiment place de la Cathédrale 5, à Lausanne | DCPC | 1978-11-17 | 1978-11-17 |
+| [172.774](172.774%20D%C3%A9cret%20cr%C3%A9ant%20un%20fonds%20d%27%C3%A9tudes%20pr%C3%A9alables%20aux%20constructions%20ou%20corrections%20de%20routes%E2%80%A6%20%28DF-EPRC%29.md) | Décret créant un fonds d'études préalables aux constructions ou corrections de routes cantonales | DF-EPRC | 1994-11-22 | 1994-11-22 |
 | [172.775](172.775%20D%C3%A9cret%20portant%20%C3%A0%20quarante%20millions%20de%20francs%20le%20plafond%20du%20compte%20sp%C3%A9cial%20destin%C3%A9%E2%80%A6%20%28DAID%29.md) | Décret portant à quarante millions de francs le plafond du compte spécial destiné à l'acquisition d'immeubles ou de droits réels restreints en corrélation avec des plans d'extension | DAID | 1964-09-15 | 1964-09-15 |
