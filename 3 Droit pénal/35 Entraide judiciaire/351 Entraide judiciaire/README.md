@@ -2,11 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [351.1](351.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27entraide%20internationale%20en%20mati%C3%A8re%20p%C3%A9nale%20%28Loi%20sur%20l%27entraide%20p%C3%A9nale%E2%80%A6.md) | Loi fédérale du 20 mars 1981 sur l'entraide internationale en matière pénale (Loi sur l'entraide pénale internationale, EIMP) | EIMP | 1983-01-01 | 2002-01-01 ([RO 2001 3096](https://fedlex.data.admin.ch/eli/oc/2001/467)) |
+| [351.1](351.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27entraide%20internationale%20en%20mati%C3%A8re%20p%C3%A9nale%20%28Loi%20sur%20l%27entraide%20p%C3%A9nale%E2%80%A6.md) | Loi fédérale du 20 mars 1981 sur l'entraide internationale en matière pénale (Loi sur l'entraide pénale internationale, EIMP) | EIMP | 1983-01-01 | 2002-07-01 ([RO 2002 1493](https://fedlex.data.admin.ch/eli/oc/2002/237)) |
+| [351.20](351.20%20Loi%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20la%20coop%C3%A9ration%20avec%20les%20tribunaux%20internationaux%20charg%C3%A9s%20de%20poursuivre%E2%80%A6.md) | Loi fédérale du 21 décembre 1995 relative à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire |  | 1995-12-22 | 2002-07-01 ([RO 2002 1493](https://fedlex.data.admin.ch/eli/oc/2002/237)) |
 | [351.21](351.21%20Ordonnance%20concernant%20le%20Bureau%20central%20national%20Interpol%20Bern%20%28Ordonnance%20Interpol%29.md) | Ordonnance du 1<sup>er</sup> décembre 1986 concernant le Bureau central national Interpol Bern (Ordonnance Interpol) |  | 1987-01-01 | 2002-01-01 ([RO 2001 3316](https://fedlex.data.admin.ch/eli/oc/2001/494)) |
+| [351.6](351.6%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20coop%C3%A9ration%20avec%20la%20Cour%20p%C3%A9nale%20internationale%20%28LCPI%29.md) | Loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale internationale (LCPI) | LCPI | 2002-07-01 | 2002-07-01 ([RO 2002 1493](https://fedlex.data.admin.ch/eli/oc/2002/237)) |
