@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [70](70%20Am%C3%A9nagement%20du%20territoire/) | Aménagement du territoire | <details><summary>2 actes, voir le contenu</summary>📂 <a href="70%20Am%C3%A9nagement%20du%20territoire/701%20Fondement/">701</a> Fondement (2)</details> |
 | [71](71%20Expropriation/) | Expropriation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="71%20Expropriation/712.1%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27expropriation.md">712.1</a> Ordonnance portant exécution de la loi fédérale sur l&#x27;expropriation du 20 juin 1930</details> |
 | [72](72%20Constructions/) | Constructions | <details><summary>1 actes, voir le contenu</summary>📄 <a href="72%20Constructions/721.119%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20d%C3%A9signation%20des%20rivi%C3%A8res%20au%20sens%20de%20l%27article%2011%2C%201%20er%E2%80%A6.md">721.119</a> Arrêté du Conseil-exécutif concernant la désignation des rivières au sens de l&#x27;article 11, 1 er alinéa de la loi du 9 juin 1985 sur les constructions</details> |
 | [73](73%20Travaux%20publics/) | Travaux publics | <details><summary>3 actes, voir le contenu</summary>📂 <a href="73%20Travaux%20publics/731%20Dispositions%20g%C3%A9n%C3%A9rales/">731</a> Dispositions générales (1)<br>📂 <a href="73%20Travaux%20publics/732%20Routes%20et%20autres%20voies%20de%20transport%20et%20communication/">732</a> Routes et autres voies de transport et communication (2)</details> |
