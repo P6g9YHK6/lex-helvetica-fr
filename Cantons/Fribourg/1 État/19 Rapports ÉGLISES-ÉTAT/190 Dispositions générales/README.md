@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [190.1](190.1%20Loi%20concernant%20les%20rapports%20entre%20les%20communaut%C3%A9s%20confessionnelles%20et%20l%27Etat%20%28LRCCE%29.md) | Loi concernant les rapports entre les communautés confessionnelles et l'Etat | LRCCE | 1992-03-01 | 2001-01-01 ([FR BL/AGS 2000 f 267 / d 259](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9981/pdf_file)) |
+| [190.1](190.1%20Loi%20concernant%20les%20rapports%20entre%20les%20communaut%C3%A9s%20confessionnelles%20et%20l%27Etat%20%28LRCCE%29.md) | Loi concernant les rapports entre les communautés confessionnelles et l'Etat | LRCCE | 1992-03-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
