@@ -2,12 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [631.0](631.0%20Loi%20sur%20les%20contributions%20directes%20%28LCdir%29.md) | Loi sur les contributions directes | LCdir | 2005-01-01 | 2005-01-01 |
+| [631.00](631.00%20D%C3%A9cret%20fixant%20les%20coefficients%20de%20l%27imp%C3%B4t%20cantonal%20direct%20et%20de%20l%27imp%C3%B4t%20communal%20direct%20dus%20par%E2%80%A6.md) | Décret fixant les coefficients de l'impôt cantonal direct et de l'impôt communal direct dus par les personnes physiques |  | 2005-01-01 | 2005-01-01 |
 | [631.010.1](631.010.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20lieu%20du%20si%C3%A8ge%20du%20Tribunal%20fiscal.md) | Arrêté fixant le lieu du siège du Tribunal fiscal |  | 2001-01-01 | 2001-01-01 |
 | [631.011](631.011%20R%C3%A8glement%20concernant%20le%20traitement%20des%20demandes%20en%20remise%20des%20imp%C3%B4ts%20directs%20cantonal%20et%20communal.md) | Règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal |  | 2001-01-01 | 2001-01-01 |
 | [631.012](631.012%20Arr%C3%AAt%C3%A9%20concernant%20l%27hypoth%C3%A8que%20l%C3%A9gale%20pr%C3%A9vue%20%C3%A0%20l%27article%20247%20de%20la%20loi%20sur%20les%20contributions%E2%80%A6%20%28LCdir%29.md) | Arrêté concernant l'hypothèque légale prévue à l'article 247 de la loi sur les contributions directes (LCdir) |  | 2001-06-01 | 2001-06-01 |
