@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [133.11.1](133.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20police%20cantonale%20%28RLPol%29.md) | RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale | RLPol | 2003-01-01 | 2003-01-01 |
+| [133.12.1](133.12.1%20R%C3%88GLEMENT%20fixant%20les%20frais%20dus%20pour%20certaines%20interventions%20de%20la%20police%20cantonale%20%28RE-Pol%29.md) | RÈGLEMENT fixant les frais dus pour certaines interventions de la police cantonale | RE-Pol | 2004-07-01 | 2004-07-01 |
