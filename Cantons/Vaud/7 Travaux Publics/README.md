@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [70](70%20Am%C3%A9nagement%20du%20Territoire%20et%20Droit%20de%20la%20Construction/) | Aménagement du Territoire et Droit de la Construction | <details><summary>1 actes, voir le contenu</summary>📂 <a href="70%20Am%C3%A9nagement%20du%20Territoire%20et%20Droit%20de%20la%20Construction/705%20Droit%20de%20la%20construction/">705</a> Droit de la construction (1)</details> |
-| [72](72%20Domaine%20Public/) | Domaine Public | <details><summary>1 actes, voir le contenu</summary>📂 <a href="72%20Domaine%20Public/721%20Police%20des%20eaux/">721</a> Police des eaux (1)</details> |
+| [72](72%20Domaine%20Public/) | Domaine Public | <details><summary>2 actes, voir le contenu</summary>📂 <a href="72%20Domaine%20Public/721%20Police%20des%20eaux/">721</a> Police des eaux (2)</details> |
 | [73](73%20%C3%89nergie/) | Énergie | <details><summary>2 actes, voir le contenu</summary>📂 <a href="73%20%C3%89nergie/730%20%C3%89nergie%20en%20g%C3%A9n%C3%A9ral/">730</a> Énergie en général (2)</details> |
 | [74](74%20Transports/) | Transports | <details><summary>3 actes, voir le contenu</summary>📂 <a href="74%20Transports/740%20Transports%20en%20commun/">740</a> Transports en commun (1)<br>📂 <a href="74%20Transports/747%20Navigation/">747</a> Navigation (2)</details> |
