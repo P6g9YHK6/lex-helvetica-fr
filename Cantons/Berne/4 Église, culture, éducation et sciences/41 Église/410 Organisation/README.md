@@ -1,0 +1,11 @@
+# 📂 BE 410: Organisation
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [410.3](410.3%20%C3%89glise%20nationale%20catholique%20romaine/) | Église nationale catholique romaine | <details><summary>1 actes, voir le contenu</summary>📄 <a href="410.3%20%C3%89glise%20nationale%20catholique%20romaine/410.331%20Convention%20conclue%20relativement%20%C3%A0%20la%20r%C3%A9organisation%20et%20%C3%A0%20la%20nouvelle%20circonscription%20de%20l%27Ev%C3%AAch%C3%A9%E2%80%A6.md">410.331</a> Convention conclue relativement à la réorganisation et à la nouvelle circonscription de l&#x27;Evêché de Bâle</details> |
