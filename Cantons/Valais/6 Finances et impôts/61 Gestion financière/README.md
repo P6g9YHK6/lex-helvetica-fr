@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [611.102](611.102%20Ordonnance%20sur%20la%20gestion%20financi%C3%A8re%20des%20communes%20%28OGFCo%29.md) | Ordonnance sur la gestion financière des communes | OGFCo | 2004-07-01 | 2004-07-01 |
 | [611.103](611.103%20R%C3%A8glement%20concernant%20la%20repr%C3%A9sentation%20de%20l%27Etat%20devant%20les%20tribunaux.md) | Règlement concernant la représentation de l'Etat devant les tribunaux |  | 1989-06-09 | 1989-06-09 |
+| [612.1](612.1%20Loi%20sur%20le%20frein%20aux%20d%C3%A9penses%20et%20%C3%A0%20l%27endettement.md) | Loi sur le frein aux dépenses et à l'endettement |  | 2005-01-01 | 2005-01-01 |
 | [613.10](613.10%20D%C3%A9cret%20concernant%20l%27octroi%20d%27aides%20financi%C3%A8res%20en%20vue%20de%20l%27assainissement%20de%20communes%20en%20situation%E2%80%A6.md) | Décret concernant l'octroi d'aides financières en vue de l'assainissement de communes en situation financière précaire |  | 2003-09-26 | 2003-09-26 |
 | [614.100](614.100%20R%C3%A8glement%20concernant%20l%27Inspection%20cantonale%20des%20finances%20%28RICF%29.md) | Règlement concernant l'Inspection cantonale des finances | RICF | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1996-05-01 | 1996-05-01 |
