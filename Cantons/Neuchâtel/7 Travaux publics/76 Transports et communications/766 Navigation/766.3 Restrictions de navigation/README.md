@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -25,3 +25,4 @@
 | [766.386](766.386%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20la%20retenue%20de%20Moron%20sur%20le%20Douds.md) | Arrêté interdisant la navigation dans la retenue de Moron sur le Douds |  | 1993-03-22 | 1993-03-22 |
 | [766.387](766.387%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20l%27interdiction%20de%20stationner%20au%20port%20du%20Nid-du-Cr%C3%B4%2C%20territoire%20communal%20de%20Neuch%C3%A2tel.md) | Arrêté réglant l'interdiction de stationner au port du Nid-du-Crô, territoire communal de Neuchâtel |  | 1994-08-10 | 1994-08-10 |
 | [766.388](766.388%20Arr%C3%AAt%C3%A9%20interdisant%20l%27amarrage%20et%20le%20stationnement%20des%20bateaux%20aux%20extr%C3%A9mit%C3%A9s%20des%20pontons%20ainsi%20que%E2%80%A6.md) | Arrêté interdisant l'amarrage et le stationnement des bateaux aux extrémités des pontons ainsi que le long du mur est et de la jetée sud, au port des Jeunes-Rives, à Neuchâtel |  | 1995-01-11 | 1995-01-11 |
+| [766.389](766.389%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20ouest%20du%20port%20d%27Hauterive.md) | Arrêté interdisant la navigation dans les eaux bordant la rive ouest du port d'Hauterive |  | 1995-03-06 | 1995-03-06 |
