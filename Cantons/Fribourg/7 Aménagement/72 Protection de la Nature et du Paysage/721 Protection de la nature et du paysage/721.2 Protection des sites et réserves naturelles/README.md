@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [721.2.93](721.2.93%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20de%20La%20Souche%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière de La Souche, sur le territoire de la commune d'Arconciel --> 721.3.13 |  | 2003-01-01 | 2003-01-01 |
 | [721.2.94](721.2.94%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20En%20Biff%C3%A9%2C%20sur%20le%20territoire%20des%20communes%20de%20Botterens%E2%80%A6.md) | Ordonnance concernant la réserve forestière En Biffé, sur le territoire des communes de Botterens, Châtel-sur-Montsalvens et Villarbeney --> 721.3.14 |  | 2003-01-01 | 2003-01-01 |
 | [721.2.95](721.2.95%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20En%20Alli%C3%A8res%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière En Allières, sur le territoire de la commune de Hauteville --> 721.3.15 |  | 2003-01-01 | 2003-01-01 |
+| [721.2.96](721.2.96%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20La%20Leyte-Mot%C3%A9lon%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière La Leyte-Motélon, sur le territoire de la commune de Charmey --> 721.3.16 |  | 2003-11-01 | 2003-11-01 |
