@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [730.01](730.01%20Ordonnance%20sur%20l%27%C3%A9nergie%20%28OEne%29.md) | Ordonnance du 7 décembre 1998 sur l'énergie (OEne) | OEne | 1999-01-01 | 2002-01-01 ([RO 2002 181](https://fedlex.data.admin.ch/eli/oc/2002/32)) |
+| [730.01](730.01%20Ordonnance%20sur%20l%27%C3%A9nergie%20%28OEne%29.md) | Ordonnance du 7 décembre 1998 sur l'énergie (OEne) | OEne | 1999-01-01 | 2002-10-01 ([RO 2002 3005](https://fedlex.data.admin.ch/eli/oc/2002/435)) |
