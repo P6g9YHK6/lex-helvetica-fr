@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [439.12](439.12%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20conclusion%20d%27une%20convention%20avec%20le%20canton%20du%20Jura%20portant%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant la conclusion d'une convention avec le canton du Jura portant sur l'Ecole secondaire de La Courtine sise à Bellelay |  | 1996-01-01 | 1996-01-01 |
 | [439.13](439.13%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20au%20concordat%20sur%20la%20coordination%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne au concordat du 29 octobre 1970 sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
+| [439.17](439.17%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20sur%20les%20%C3%A9coles%E2%80%A6%20%28AESS%29.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'Accord intercantonal sur les écoles supérieures spécialisées (AESS) |  | 2000-09-01 | 2000-09-01 |
 | [439.18](439.18%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%E2%80%99accord%20intercantonal%E2%80%A6.md) | Arrêté du Grand Conseil concernant l’adhésion du canton de Berne à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études (Accord sur la reconnaissance des diplômes) |  | 1994-03-17 | 1994-03-17 |
 | [439.181.1](439.181.1%20Convention%20administrative%20pass%C3%A9e%20avec%20la%20Conf%C3%A9rence%20suisse%20des%20directeurs%20cantonaux%20de%20l%27instruction%E2%80%A6.md) | Convention administrative passée entre le Conseil fédéral suisse et la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) concernant la reconnaissance des certificats de maturité |  | 1995-01-16 | 1995-01-16 |
 | [439.181.2](439.181.2%20Ordonnance%20du%20Conseil%20f%C3%A9d%C3%A9ral-R%C3%A8glement%20de%20la%20CDIP%20sur%20la%20reconnaissance%20des%20certificats%E2%80%A6%20%28RRM%29.md) | Ordonnance du Conseil fédéral/Règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale (RRM) | RRM | 1995-08-01 | 1995-08-01 |
