@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [0.191](0.191%20Relations%20diplomatiques%20et%20consulaires/) | Relations diplomatiques et consulaires. Missions spéciales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.191%20Relations%20diplomatiques%20et%20consulaires/0.191.116.631%20Trait%C3%A9%20consulaire%20avec%20la%20Roumanie%20%281880%29.md">0.191.116.631</a> Traité consulaire du 14 février 1880 entre la Suisse et la Roumanie</details> |
+| [0.193](0.193%20R%C3%A8glements%20des%20conflits%20internationaux/) | Règlements des conflits internationaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.193%20R%C3%A8glements%20des%20conflits%20internationaux/0.193.411.36%20Trait%C3%A9%20d%27arbitrage%20et%20de%20conciliation%20avec%20le%20Reich%20allemand%20%28avec%20prot.%20fin.%29.md">0.193.411.36</a> Traité d&#x27;arbitrage et de conciliation du 3 décembre 1921 entre la Confédération suisse et le Reich allemand (avec prot. fin.)</details> |
