@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.420.514.26](0.420.514.26%20Accord%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20terminologie%20sous%20forme%20d%27%C3%A9change%20de%20lettres%20avec%E2%80%A6%20%281987%29.md) | Accord de coopération du 13 novembre 1987 en matière de terminologie sous forme d'échange de lettres entre la Confédération suisse et la Communauté économique européenne, la Communauté européenne du charbon et de l'acier et la Communauté européenne de l'énergie atomique (avec annexes) |  | 1987-12-23 | 1987-12-23 ([RO 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
 | [0.420.518](0.420.518%20Accord-cadre%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20les%20Communaut%C3%A9s%20europ%C3%A9ennes%20%281986%29.md) | Accord-cadre du 8 janvier 1986 de coopération scientifique et technique entre la Confédération suisse et les Communautés européennes |  | 1987-07-17 | 1987-07-17 ([RO 1986 183](https://fedlex.data.admin.ch/eli/oc/1986/183_183_183)) |
