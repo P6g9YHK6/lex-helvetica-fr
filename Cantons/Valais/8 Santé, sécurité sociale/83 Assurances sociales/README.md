@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [836](836%20Allocations%20familiales/) | Allocations familiales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="836%20Allocations%20familiales/836.100%20Ordonnance%20cantonale%20sur%20les%20allocations%20familiales%20%28OcAFam%29.md">836.100</a> Ordonnance cantonale sur les allocations familiales</details> |
-| [837](837%20Assurance-ch%C3%B4mage/) | Assurance-chômage | <details><summary>4 actes, voir le contenu</summary>📄 <a href="837%20Assurance-ch%C3%B4mage/837.101%20R%C3%A8glement%20fixant%20l%27organisation%20et%20la%20gestion%20de%20la%20Caisse%20publique%20cantonale%20valaisanne%20de%20ch%C3%B4mage.md">837.101</a> Règlement fixant l&#x27;organisation et la gestion de la Caisse publique cantonale valaisanne de chômage<br>📄 <a href="837%20Assurance-ch%C3%B4mage/837.102%20R%C3%A8glement%20fixant%20les%20t%C3%A2ches%2C%20les%20comp%C3%A9tences%20et%20l%27organisation%20des%20commissions%20tripartites.md">837.102</a> Règlement fixant les tâches, les compétences et l&#x27;organisation des commissions tripartites<br>📄 <a href="837%20Assurance-ch%C3%B4mage/837.103%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20de%20recours%20en%20mati%C3%A8re%E2%80%A6.md">837.103</a> Arrêté fixant les indemnités dues aux membres de la Commission cantonale de recours en matière de chômage<br>📄 <a href="837%20Assurance-ch%C3%B4mage/837.105%20R%C3%A8glement%20sur%20la%20reconnaissance%20et%20la%20validation%20d%27acquis.md">837.105</a> Règlement sur la reconnaissance et la validation d&#x27;acquis</details> |
+| [837](837%20Assurance-ch%C3%B4mage/) | Assurance-chômage | <details><summary>5 actes, voir le contenu</summary>📄 <a href="837%20Assurance-ch%C3%B4mage/837.101%20R%C3%A8glement%20fixant%20l%27organisation%20et%20la%20gestion%20de%20la%20Caisse%20publique%20cantonale%20valaisanne%20de%20ch%C3%B4mage.md">837.101</a> Règlement fixant l&#x27;organisation et la gestion de la Caisse publique cantonale valaisanne de chômage<br>📄 <a href="837%20Assurance-ch%C3%B4mage/837.102%20R%C3%A8glement%20fixant%20les%20t%C3%A2ches%2C%20les%20comp%C3%A9tences%20et%20l%27organisation%20des%20commissions%20tripartites.md">837.102</a> Règlement fixant les tâches, les compétences et l&#x27;organisation des commissions tripartites<br>📄 <a href="837%20Assurance-ch%C3%B4mage/837.103%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20de%20recours%20en%20mati%C3%A8re%E2%80%A6.md">837.103</a> Arrêté fixant les indemnités dues aux membres de la Commission cantonale de recours en matière de chômage<br>📄 <a href="837%20Assurance-ch%C3%B4mage/837.105%20R%C3%A8glement%20sur%20la%20reconnaissance%20et%20la%20validation%20d%27acquis.md">837.105</a> Règlement sur la reconnaissance et la validation d&#x27;acquis<br>📄 <a href="837%20Assurance-ch%C3%B4mage/837.106%20R%C3%A8glement%20instaurant%20des%20mesures%20cantonales%20suppl%C3%A9mentaires%20de%20r%C3%A9insertion%20professionnelle.md">837.106</a> Règlement instaurant des mesures cantonales supplémentaires de réinsertion professionnelle</details> |
 
 ## Actes
 
