@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,6 +17,5 @@
 | [916.351.021.2](916.351.021.2%20Ordonnance%20r%C3%A9glant%20l%E2%80%99assurance%20de%20la%20qualit%C3%A9%20dans%20l%E2%80%99entreprise%20industrielle%20de%20transformation%E2%80%A6.md) | Ordonnance réglant l’assurance de la qualité dans l’entreprise industrielle de transformation du lait |  | 1999-05-01 | 2000-11-01 ([RO 2000 2708](https://fedlex.data.admin.ch/eli/oc/2000/449)) |
 | [916.351.021.3](916.351.021.3%20Ordonnance%20r%C3%A9glant%20l%E2%80%99assurance%20de%20la%20qualit%C3%A9%20pour%20la%20transformation%20artisanale%20du%20lait.md) | Ordonnance réglant l’assurance de la qualité pour la transformation artisanale du lait |  | 1999-05-01 | 2000-11-01 ([RO 2000 2710](https://fedlex.data.admin.ch/eli/oc/2000/450)) |
 | [916.351.021.4](916.351.021.4%20Ordonnance%20r%C3%A9glant%20l%E2%80%99assurance%20de%20la%20qualit%C3%A9%20pendant%20l%E2%80%99affinage%20et%20le%20pr%C3%A9emballage%20du%20fromage.md) | Ordonnance réglant l’assurance de la qualité pendant l’affinage et le préemballage du fromage |  | 1999-05-01 | 2000-11-01 ([RO 2000 2712](https://fedlex.data.admin.ch/eli/oc/2000/451)) |
-| [916.355.1](916.355.1%20Ordonnance%20sur%20l%27importation%20de%20lait%20et%20de%20produits%20laitiers%2C%20d%27huiles%20et%20de%20graisses%20comestibles%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur l'importation de lait et de produits laitiers, d'huiles et de graisses comestibles, ainsi que de caséines et de caséinates (Ordonnance sur l'importation de lait et d'huiles comestibles, OILHGC) | OILHGC | 1999-01-01 | 1999-01-01 ([RO 1998 3266](https://fedlex.data.admin.ch/eli/oc/1998/3266_3266_3266)) |
-| [916.355.120](916.355.120%20Ordonnance%20du%20DFE%20sur%20des%20dispositions%20sp%C3%A9ciales%20relatives%20%C3%A0%20l%27importation%20de%20certains%20fromages.md) | Ordonnance du DFE du 8 juin 1995 sur des dispositions spéciales relatives à l'importation de certains fromages |  | 1995-07-01 | 1999-01-01 ([RO 1999 407](https://fedlex.data.admin.ch/eli/oc/1999/47)) |
+| [916.355.1](916.355.1%20Ordonnance%20sur%20l%27importation%20de%20lait%20et%20de%20produits%20laitiers%2C%20d%27huiles%20et%20de%20graisses%20comestibles%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur l'importation de lait et de produits laitiers, d'huiles et de graisses comestibles, ainsi que de caséines et de caséinates (Ordonnance sur l'importation de lait et d'huiles comestibles, OILHGC) | OILHGC | 1999-01-01 | 2002-06-01 ([RO 2002 902](https://fedlex.data.admin.ch/eli/oc/2002/160)) |
 | [916.357.1](916.357.1%20Ordonnance%20de%20l%27OFAG%20concernant%20l%27importation%20de%20beurre.md) | Ordonnance de l'OFAG du 30 mars 1999 concernant l'importation de beurre |  | 1999-05-01 | 2000-11-01 ([RO 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
