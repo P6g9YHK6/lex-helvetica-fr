@@ -17,5 +17,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [513.11](513.11%20Ordonnance%20sur%20l%27organisation%20de%20l%27arm%C3%A9e%20%28OOA%29%20%281994%29.md) | Ordonnance du 16 novembre 1994 sur l'organisation de l'armée (OOA) | OOA | 1995-01-01 | 2000-01-01 ([RO 2000 85](https://fedlex.data.admin.ch/eli/oc/2000/21)) |
+| [513.11](513.11%20Ordonnance%20sur%20l%27organisation%20de%20l%27arm%C3%A9e%20%28OOA%29%20%281994%29.md) | Ordonnance du 16 novembre 1994 sur l'organisation de l'armée (OOA) | OOA | 1995-01-01 | 2001-01-01 ([RO 2000 2860](https://fedlex.data.admin.ch/eli/oc/2000/492)) |
 | [513.111](513.111%20Ordonnance%20du%20DDPS%20sur%20l%27organisation%20de%20l%27arm%C3%A9e%20%28OOA-DDPS%29%20%281994%29.md) | Ordonnance du DDPS du 19 décembre 1994 sur l'organisation de l'armée (OOA-DDPS) | OOA-DDPS | 1995-01-01 | 2000-01-01 ([RO 2000 92](https://fedlex.data.admin.ch/eli/oc/2000/22)) |
