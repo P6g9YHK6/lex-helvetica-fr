@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,6 +15,5 @@
 | [632.111.722.1](632.111.722.1%20Ordonnance%20concernant%20les%20%C3%A9l%C3%A9ments%20mobiles%20et%20les%20taux%20des%20droits%20de%20douane%20applicables%E2%80%A6.md) | Ordonnance du 20 février 1978 concernant les éléments mobiles et les taux des droits de douane applicables à l'importation de produits agricoles transformés |  | 1978-03-01 | 2002-04-01 ([RO 2002 412](https://fedlex.data.admin.ch/eli/oc/2002/95)) |
 | [632.111.723](632.111.723%20Ordonnance%20r%C3%A9glant%20les%20contributions%20%C3%A0%20l%27exportation%20de%20produits%20agricoles%20transform%C3%A9s.md) | Ordonnance du 18 octobre 1995 réglant les contributions à l'exportation de produits agricoles transformés |  | 1995-11-01 | 1999-07-01 ([RO 1999 1717](https://fedlex.data.admin.ch/eli/oc/1999/267)) |
 | [632.111.723.1](632.111.723.1%20Ordonnance%20sur%20les%20taux%20des%20contributions%20%C3%A0%20l%27exportation%20de%20produits%20agricoles%20de%20base.md) | Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base |  | 1995-11-01 | 2002-07-01 ([RO 2002 1477](https://fedlex.data.admin.ch/eli/oc/2002/230)) |
-| [632.113.96](632.113.96%20Ordonnance%20concernant%20la%20suspension%20temporaire%20de%20droits%20de%20douane%20grevant%20les%20granul%C3%A9s%20de%20mati%C3%A8res%E2%80%A6.md) | Ordonnance du 28 août 1996 concernant la suspension temporaire de droits de douane grevant les granulés de matières plastiques |  | 1996-09-15 | 2000-09-15 ([RO 2000 2205](https://fedlex.data.admin.ch/eli/oc/2000/341)) |
 | [632.13](632.13%20Ordonnance%20sur%20la%20tare.md) | Ordonnance du 4 novembre 1987 sur la tare |  | 1988-01-01 | 2002-01-01 ([RO 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
 | [632.14](632.14%20Ordonnance%20sur%20la%20statistique%20du%20commerce%20ext%C3%A9rieur.md) | Ordonnance du 5 décembre 1988 sur la statistique du commerce extérieur |  | 1989-01-01 | 2000-02-01 ([RO 2000 611](https://fedlex.data.admin.ch/eli/oc/2000/102)) |
