@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [A 2 30](A%202%2030%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20%C3%A9ch%C3%A9ant%20un%20samedi%20%28LD%C3%A9lais%29.md) | Loi sur la computation des délais échéant un samedi | LDélais | 1963-08-02 | 1963-08-02 |
 | [A 2 35](A%202%2035%20Loi%20concernant%20la%20l%C3%A9gislation%20exp%C3%A9rimentale%20%28LLExp%29.md) | Loi concernant la législation expérimentale | LLExp | 1996-02-10 | 1996-02-10 |
 | [A 2 40](A%202%2040%20Loi%20sur%20la%20responsabilit%C3%A9%20de%20l%27Etat%20et%20des%20communes%20%28LREC%29.md) | Loi sur la responsabilité de l'Etat et des communes | LREC | 1997-01-01 | 1997-01-01 |
+| [A 2 50](A%202%2050%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28LaLEg%29.md) | Loi d'application de la loi fédérale sur l'égalité entre femmes et hommes | LaLEg | 1998-06-14 | 1998-06-14 |
