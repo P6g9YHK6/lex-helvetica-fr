@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [741.01](741.01%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LCR%29.md) | Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) | LCR | 1959-10-01 | 2004-03-01 ([RO 2004 647](https://fedlex.data.admin.ch/eli/oc/2004/56)) |
+| [741.01](741.01%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LCR%29.md) | Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) | LCR | 1959-10-01 | 2005-01-01 ([RO 2004 2849](https://fedlex.data.admin.ch/eli/oc/2004/350)) |
 | [741.031](741.031%20Ordonnance%20sur%20les%20amendes%20d%27ordre%20%28OAO%29.md) | Ordonnance du 4 mars 1996 sur les amendes d'ordre (OAO) | OAO | 1996-09-01 | 2003-04-01 ([RO 2002 3210](https://fedlex.data.admin.ch/eli/oc/2002/480)) |
 | [741.091](741.091%20Ordonnance%20r%C3%A9gissant%20les%20%C3%A9moluments%20de%20l%27Office%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27OFROU%29.md) | Ordonnance du 19 juin 1995 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU) |  | 1995-10-01 | 2003-10-01 ([RO 2003 3369](https://fedlex.data.admin.ch/eli/oc/2003/469)) |
