@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [784.101.112](784.101.112%20Ordonnance%20de%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20la%20communication%20relative%20%C3%A0%20la%20loi%E2%80%A6.md) | Ordonnance de la Commission fédérale de la communication du 17 novembre 1997 relative à la loi sur les télécommunications |  | 1998-01-01 | 2001-11-01 ([RO 2001 2432](https://fedlex.data.admin.ch/eli/oc/2001/349)) |
 | [784.101.113](784.101.113%20Ordonnance%20de%20l%E2%80%99Office%20f%C3%A9d%C3%A9ral%20de%20la%20communication%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%E2%80%A6.md) | Ordonnance de l’Office fédéral de la communication sur les services de télécommunication et les ressources d’adressage |  | 1998-01-01 | 2002-09-01 ([RO 2002 2673](https://fedlex.data.admin.ch/eli/oc/2002/376)) |
 | [784.101.115](784.101.115%20R%C3%A8glement%20interne%20de%20la%20ComCom.md) | Règlement interne du 6 novembre 1997 de la ComCom |  | 1997-12-15 | 1999-02-01 ([RO 1999 599](https://fedlex.data.admin.ch/eli/oc/1999/85)) |
+| [784.101.12](784.101.12%20Ordonnance%20de%20DETEC%20sur%20les%20raccordements%20de%20t%C3%A9l%C3%A9communication%20situ%C3%A9s%20hors%20des%20zones%20habit%C3%A9es.md) | Ordonnance de DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées |  | 1998-01-01 | 2003-01-01 ([RO 2002 209](https://fedlex.data.admin.ch/eli/oc/2002/41)) |
 | [784.101.2](784.101.2%20Ordonnance%20sur%20les%20installations%20de%20t%C3%A9l%C3%A9communication%20%28OIT%29.md) | Ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT) | OIT | 2002-07-01 | 2002-07-01 ([RO 2002 2086](https://fedlex.data.admin.ch/eli/oc/2002/310)) |
 | [784.101.21](784.101.21%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20communication%20sur%20les%20installations%20de%20t%C3%A9l%C3%A9communication.md) | Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication |  | 2002-07-01 | 2002-07-01 ([RO 2002 2111](https://fedlex.data.admin.ch/eli/oc/2002/311)) |
 | [784.102.1](784.102.1%20Ordonnance%20sur%20la%20gestion%20des%20fr%C3%A9quences%20et%20les%20concessions%20de%20radiocommunication%20%28OGC%29.md) | Ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication (OGC) | OGC | 1998-01-01 | 2002-07-01 ([RO 2002 2121](https://fedlex.data.admin.ch/eli/oc/2002/312)) |
