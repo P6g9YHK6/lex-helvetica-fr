@@ -1,0 +1,11 @@
+# 📂 NE 419: Constructions scolaires
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [419.10](419.10%20Loi%20donnant%20comp%C3%A9tence%20au%20Conseil%20d%27Etat%20de%20fixer%20les%20modalit%C3%A9s%20de%20paiement%20des%20subventions%E2%80%A6.md) | Loi donnant compétence au Conseil d'Etat de fixer les modalités de paiement des subventions cantonales accordées aux titre des constructions scolaires et des installations sportives |  | 1986-01-01 | 1986-01-01 |
