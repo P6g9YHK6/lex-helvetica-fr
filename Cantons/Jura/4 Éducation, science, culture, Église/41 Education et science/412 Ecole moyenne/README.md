@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [412.351.1](412.351.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20examens%20ordinaires%20de%20baccalaur%C3%A9at%20au%20Coll%C3%A8ge%20Saint-Charles%20de%20Porrentruy.md) | Arrêté concernant les examens ordinaires de baccalauréat au Collège Saint-Charles de Porrentruy |  | 1979-01-01 | 1979-01-01 |
 | [412.632](412.632%20Ordonnance%20concernant%20la%20prise%20en%20charge%20des%20frais%20de%20scolarit%C3%A9%20qui%20d%C3%A9coulent%20de%20la%20fr%C3%A9quentation%E2%80%A6.md) | Ordonnance concernant la prise en charge des frais de scolarité qui découlent de la fréquentation de lycées publics d'autres cantons |  | 1979-01-01 | 1979-01-01 |
+| [412.95](412.95%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20d%C3%A9finitive%20%C3%A0%20la%20convention%20relative%20%C3%A0%20l%E2%80%99admission%20d%E2%80%99%C3%A9l%C3%A8ves%20du%20Canton%E2%80%A6.md) | Arrêté portant adhésion définitive à la convention des 4 et 10 octobre 1966 relative à l’admission d’élèves du Canton de Berne aux écoles du Canton de Bâle-Ville |  | 1980-01-01 | 1980-01-01 |
