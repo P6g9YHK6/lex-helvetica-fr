@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.916.125](0.916.125%20Accord%20portant%20mandat%20du%20Groupe%20d%27%C3%A9tude%20international%20du%20jute%202001%20%282001%29.md) | Accord du 13 mars 2001 portant mandat du Groupe d'étude international du jute 2001 (avec annexe) |  | 2002-01-01 | 2002-01-01 ([RO 2006 339](https://fedlex.data.admin.ch/eli/oc/2006/55)) |
 | [0.916.148](0.916.148%20Accord%20portant%20cr%C3%A9ation%20de%20l%27Organisation%20Internationale%20de%20la%20Vigne%20et%20du%20Vin%20%282001%29.md) | Accord du 3 avril 2001 portant création de l'Organisation Internationale de la Vigne et du Vin (avec annexes) |  | 2004-01-01 | 2004-01-01 ([RO 2004 4011](https://fedlex.data.admin.ch/eli/oc/2004/584)) |
 | [0.916.202](0.916.202%20Convention%20pour%20l%27%C3%A9tablissement%20de%20l%27Organisation%20europ%C3%A9enne%20et%20m%C3%A9diterran%C3%A9enne%20pour%E2%80%A6%20%281951%29.md) | Convention du 18 avril 1951 pour l'établissement de l'Organisation européenne et méditerranéenne pour la protection des plantes (avec annexes) |  | 1951-04-18 | 1951-04-18 ([RO 2005 915](https://fedlex.data.admin.ch/eli/oc/2005/100)) |
+| [0.916.21](0.916.21%20Convention%20de%20Rotterdam%20sur%20la%20proc%C3%A9dure%20de%20consentement%20pr%C3%A9alable%20en%20connaissance%20de%20cause%E2%80%A6%20%281998%29.md) | Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes) |  | 2004-02-24 | 2004-02-24 ([RO 2004 3465](https://fedlex.data.admin.ch/eli/oc/2004/466)) |
 | [0.916.443.916.31](0.916.443.916.31%20Convention%20avec%20l%27Autriche%20sur%20les%20%C3%A9pizooties%20%281947%29.md) | Convention du 30 avril 1947 entre la Suisse et l'Autriche sur les épizooties |  | 1948-02-25 | 1948-02-25 ([RO 1948 181](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.916.443.934.92](0.916.443.934.92%20Convention%20avec%20la%20France%20r%C3%A9glant%20le%20service%20de%20police%20v%C3%A9t%C3%A9rinaire%20%28%C3%A9pizooties%29%20%C3%A0%20la%20gare%E2%80%A6%20%281914%29.md) | Convention du 11 juillet 1914 entre la Suisse et la France réglant le service de police vétérinaire (épizooties) à la gare internationale de Vallorbe |  | 1915-04-26 | 1915-04-26 ([RO 31 134](https://fedlex.data.admin.ch/eli/oc/31/135_134_134)) |
 | [0.916.443.945.41](0.916.443.945.41%20Convention%20v%C3%A9t%C3%A9rinaire%20entre%20la%20R%C3%A9publique%20italienne%20et%20la%20Conf%C3%A9d%C3%A9ration%20Suisse%20%281956%29.md) | Convention vétérinaire du 2 février 1956 entre la République italienne et la Confédération Suisse |  | 1958-02-15 | 1958-02-15 ([RO 1958 161](https://fedlex.data.admin.ch/eli/oc/1958/155_161_167)) |
