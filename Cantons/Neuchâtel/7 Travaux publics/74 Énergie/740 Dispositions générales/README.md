@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [740.04](740.04%20Arr%C3%AAt%C3%A9%20concernant%20les%20co%C3%BBts%20externes%20de%20l%27%C3%A9nergie%20%28ACEE%29.md) | Arrêté concernant les coûts externes de l'énergie | ACEE | 2003-05-01 | 2003-05-01 |
 | [740.1](740.1%20Loi%20sur%20l%27%C3%A9nergie%20%28LCEn%29.md) | Loi sur l'énergie | LCEn | 2002-01-01 | 2002-01-01 |
 | [740.10](740.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20l%27%C3%A9nergie%20%28RELCEn%29.md) | Règlement d'exécution de la loi cantonale sur l'énergie | RELCEn | 2003-01-01 | 2003-01-01 |
 | [740.103](740.103%20Arr%C3%AAt%C3%A9%20relatif%20au%20contr%C3%B4le%20p%C3%A9riodique%20des%20installations%20de%20chauffage%20%C3%A0%20air%20puls%C3%A9%20et%20atmosph%C3%A9rique%E2%80%A6.md) | Arrêté relatif au contrôle périodique des installations de chauffage à air pulsé et atmosphérique de puissance effective inférieure à 1 MW |  | 2000-01-01 | 2000-01-01 |
