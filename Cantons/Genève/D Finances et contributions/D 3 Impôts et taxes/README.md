@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
+| [D 3 06](D%203%2006%20Loi%20relative%20%C3%A0%20la%20diminution%20de%20l%27imp%C3%B4t%20sur%20le%20revenu%20des%20personnes%20physiques%20%28LDIRPP%29.md) | Loi relative à la diminution de l'impôt sur le revenu des personnes physiques | LDIRPP | 1999-10-16 | 1999-10-16 |
 | [D 3 15.04](D%203%2015.04%20R%C3%A8glement%20concernant%20la%20r%C3%A9duction%20de%20l%27imp%C3%B4t%20sur%20le%20b%C3%A9n%C3%A9fice%20et%20le%20revenu%20et%20du%20droit%20de%20vente%E2%80%A6%20%28RRILSI%29.md) | Règlement concernant la réduction de l'impôt sur le bénéfice et le revenu et du droit de vente en cas de liquidation de sociétés immobilières | RRILSI | 1996-02-01 | 1996-02-01 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 1996-11-01 |
