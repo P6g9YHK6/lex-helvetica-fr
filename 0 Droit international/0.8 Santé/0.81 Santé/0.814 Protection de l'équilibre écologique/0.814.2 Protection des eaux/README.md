@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.814.283](0.814.283%20Convention%20sur%20la%20protection%20du%20lac%20de%20Constance%20contre%20la%20pollution%20%281960%29.md) | Convention du 27 octobre 1960 sur la protection du lac de Constance contre la pollution |  | 1961-11-10 | 1961-11-10 ([RO 1961 923](https://fedlex.data.admin.ch/eli/oc/1961/905_923_943)) |
 | [0.814.284.6](0.814.284.6%20Convention%20relative%20%C3%A0%20la%20protection%20du%20Rhin%20contre%20la%20pollution%20par%20les%20chlorures%20%281976%29.md) | Convention du 3 décembre 1976 relative à la protection du Rhin contre la pollution par les chlorures (avec annexes) |  | 1985-07-05 | 1985-07-05 ([RO 1979 91](https://fedlex.data.admin.ch/eli/oc/1979/91_91_91)) |
 | [0.814.284.61](0.814.284.61%20%C3%89change%20de%20lettres%20avec%20la%20France%20modifiant%20la%20convention%20relative%20%C3%A0%20la%20protection%20du%20Rhin%E2%80%A6%20%281983%29.md) | Échange de lettres des 29 avril/13 mai 1983 entre la Suisse et la France modifiant la convention relative à la protection du Rhin contre la pollution par les chlorures |  | 1985-07-05 | 1985-07-05 ([RO 1985 1056](https://fedlex.data.admin.ch/eli/oc/1985/1056_1056_1056)) |
+| [0.814.284.62](0.814.284.62%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20relative%20%C3%A0%20la%20protection%20du%20Rhin%20contre%20la%20pollution%20par%E2%80%A6%20%281991%29.md) | Protocole additionnel du 25 septembre 1991 à la Convention du 3 décembre 1976 relative à la protection du Rhin contre la pollution par les chlorures (avec annexes) |  | 1994-11-01 | 1994-11-01 ([RO 1994 2276](https://fedlex.data.admin.ch/eli/oc/1994/2276_2276_2276)) |
 | [0.814.285](0.814.285%20Convention%20avec%20l%27Italie%20concernant%20la%20protection%20des%20eaux%20italo-suisses%20contre%20la%20pollution%20%281972%29.md) | Convention du 20 avril 1972 entre la Suisse et l'Italie concernant la protection des eaux italo-suisses contre la pollution |  | 1973-08-07 | 1973-08-07 ([RO 1973 1399](https://fedlex.data.admin.ch/eli/oc/1973/1399_1399_1399)) |
 | [0.814.285.1](0.814.285.1%20Accord%20avec%20le%20Gouvernement%20italien%20concernant%20des%20mesures%20communes%20pour%20la%20protection%20des%20eaux%E2%80%A6%20%281985%29.md) | Accord du 13 novembre 1985 entre le Conseil fédéral suisse et le Gouvernement italien concernant des mesures communes pour la protection des eaux contre la pollution |  | 1990-12-26 | 1990-12-26 ([RO 1991 237](https://fedlex.data.admin.ch/eli/oc/1991/237_237_237)) |
 | [0.814.287](0.814.287%20Convention%20sur%20la%20pr%C3%A9vention%20de%20la%20pollution%20des%20mers%20r%C3%A9sultant%20de%20l%27immersion%20de%20d%C3%A9chets%20um%29%20%281972%29.md) | Convention du 29 décembre 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets (avec annexes et mémorandum) |  | 1979-08-30 | 1994-02-20 ([RO 2005 73](https://fedlex.data.admin.ch/eli/oc/2005/14)) |
