@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.232.121.13](0.232.121.13%20Protocole%20de%20Gen%C3%A8ve%20relatif%20%C3%A0%20l%27Arrangement%20de%20la%20Haye%20concernant%20le%20d%C3%A9p%C3%B4t%20international%E2%80%A6%20%281975%29.md) | Protocole de Genève du 29 août 1975 relatif à l'Arrangement de la Haye concernant le dépôt international des dessins et modèles industriels |  | 1979-04-01 | 1984-08-01 ([RO 1979 607](https://fedlex.data.admin.ch/eli/oc/1979/607_607_607)) |
+| [0.232.121.2](0.232.121.2%20Arrangement%20de%20La%20Haye%20concernant%20le%20d%C3%A9p%C3%B4t%20international%20des%20dessins%20ou%20mod%C3%A8les%20industriels%E2%80%A6%20%281960%29.md) | Arrangement de La Haye concernant le dépôt international des dessins ou modèles industriels, révisé à La Haye le 28 novembre 1960 |  | 1984-08-01 | 2003-06-27 ([RO 2003 3533](https://fedlex.data.admin.ch/eli/oc/2003/505)) |
