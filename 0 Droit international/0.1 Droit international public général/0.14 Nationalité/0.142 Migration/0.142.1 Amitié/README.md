@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 117](https://img.shields.io/badge/Actes-117-A3261F)
+![Actes: 118](https://img.shields.io/badge/Actes-118-A3261F)
 
 ## Domaines
 
@@ -87,6 +87,7 @@
 | [0.142.114.546](0.142.114.546%20%C3%89change%20de%20notes%20avec%20l%27Italie%20concernant%20la%20reconnaissance%20r%C3%A9ciproque%20de%20certains%E2%80%A6%20%28capomastro%29.md) | Échange de notes des 27/31 mai 1926 entre la Suisse et l'Italie concernant la reconnaissance réciproque de certains diplômes de maître maçon (capomastro) |  | 1926-05-31 | 1926-05-31 ([RO 43 125](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Accord%20avec%20l%27Italie%20concernant%20l%27exercice%20des%20professions%20d%27ing%C3%A9nieur%20et%20d%27architecte%20%281934%29.md) | Accord du 5 mai 1934 entre la Suisse et l'Italie concernant l'exercice des professions d'ingénieur et d'architecte |  | 1938-01-11 | 1938-01-11 ([RO 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.548](0.142.114.548%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20l%27%C3%A9migration%20de%20travailleurs%20italiens%20en%20Suisse%20%28avec%20prot.%20fin.%29.md) | Accord du 10 août 1964 entre la Suisse et l'Italie relatif à l'émigration de travailleurs italiens en Suisse (avec prot. fin.) |  | 1965-04-22 | 1965-04-22 ([RO 1965 405](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
+| [0.142.114.549](0.142.114.549%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%20en%20situation%E2%80%A6%20%281998%29.md) | Accord du 10 septembre 1998 entre la Confédération suisse et la République italienne relatif à la réadmission des personnes en situation irrégulière (avec annexe) |  | 2000-05-01 | 2000-05-01 ([RO 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.142.114.631](0.142.114.631%20Trait%C3%A9%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20le%20Japon%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Traité d'établissement et de commerce du 21 juin 1911 entre la Suisse et le Japon (avec procès-verbal de signature) |  | 1911-12-21 | 1911-12-21 ([RO 28 65](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.872](0.142.114.872%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lettonie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281997%29.md) | Accord du 23 décembre 1997 entre le Conseil fédéral suisse et le Gouvernement de la République de Lettonie sur la suppression réciproque de l'obligation du visa |  | 1998-01-22 | 1998-01-22 ([RO 2000 2661](https://fedlex.data.admin.ch/eli/oc/2000/431)) |
 | [0.142.114.879](0.142.114.879%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 23 décembre 1997 entre le Conseil fédéral suisse et le Gouvernement de la République de Lettonie relatif à la réadmission de personnes en situation irrégulière (Accord sur la réadmission) (avec prot.) |  | 1998-01-22 | 1998-01-22 ([RO 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
