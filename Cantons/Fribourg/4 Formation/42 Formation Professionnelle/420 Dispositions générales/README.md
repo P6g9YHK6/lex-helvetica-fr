@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [420.1](420.1%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-01-01 | 2005-01-01 |
 | [420.11](420.11%20R%C3%A8glement%20sur%20la%20formation%20professionnelle%20%28RFP%29.md) | Règlement sur la formation professionnelle | RFP | 2004-01-01 | 2004-01-01 |
 | [420.13](420.13%20R%C3%A8glement%20concernant%20les%20examens%20finals%20des%20maturit%C3%A9s%20professionnelles%20dans%20les%20%C3%A9coles%E2%80%A6.md) | Règlement concernant les examens finals des maturités professionnelles dans les écoles professionnelles et de métiers |  | 2003-01-01 | 2003-01-01 |
 | [420.15](420.15%20Ordonnance%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20scolaires%20per%C3%A7us%20dans%20le%20cadre%20de%20l%27apprentissage.md) | Ordonnance fixant les écolages et les taxes scolaires perçus dans le cadre de l'apprentissage |  | 2004-09-01 | 2004-09-01 |
