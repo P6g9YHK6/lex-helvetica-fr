@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.111](173.111%20D%C3%A9cret%20portant%20application%20de%20la%20loi%20sur%20le%20statut%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%E2%80%A6%20%28OPer%29.md) | Décret portant application de la loi sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura | OPer | 1996-01-01 | 1996-01-01 |
+| [173.111.2](173.111.2%20Ordonnance%20concernant%20les%20traitements%2C%20les%20vacances%20et%20les%20fonctions%20accessoires%20autoris%C3%A9es%E2%80%A6.md) | Ordonnance concernant les traitements, les vacances et les fonctions accessoires autorisées du personnel de l'Etat |  | 2000-01-01 | 2000-01-01 |
 | [173.111.21](173.111.21%20Directive%20relative%20aux%20cong%C3%A9s%20pay%C3%A9s%20octroy%C3%A9s%20aux%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20assumant%20une%E2%80%A6.md) | Directive relative aux congés payés octroyés aux magistrats, fonctionnaires et employés assumant une charge publique autre que celle de parlementaire fédéral ou cantonal |  | 1999-02-09 | 1999-02-09 |
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
 | [173.111.4](173.111.4%20Ordonnance%20sur%20les%20mutations%20d%E2%80%99agents%20de%20l%E2%80%99administration%20jurassienne.md) | Ordonnance sur les mutations d’agents de l’administration jurassienne |  | 1994-03-01 | 1994-03-01 |
@@ -49,8 +50,10 @@
 | [173.413.197](173.413.197%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1996-01-01 | 1996-01-01 |
 | [173.413.198](173.413.198%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1997-01-01 | 1997-01-01 |
 | [173.413.199](173.413.199%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1998-01-01 | 1998-01-01 |
+| [173.413.200](173.413.200%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2000-01-01 | 2000-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Directives%20concernant%20la%20r%C3%A9tribution%20des%20jeunes%20gens%20et%20des%20jeunes%20filles%20affect%C3%A9s%2C%20durant%20leurs%E2%80%A6.md) | Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien |  | 1981-06-09 | 1981-06-09 |
+| [173.461.111](173.461.111%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20vers%C3%A9es%20en%20cas%20de%20changement%20du%20lieu%20de%20service.md) | Ordonnance concernant les indemnités versées en cas de changement du lieu de service |  | 2000-01-01 | 2000-01-01 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20huissiers%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux huissiers de la République et Canton du Jura |  | 1988-01-01 | 1988-01-01 |
 | [173.461.551](173.461.551%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20membres%20de%20la%20police%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux membres de la police cantonale et aux geôliers |  | 1993-06-01 | 1993-06-01 |
 | [173.461.722](173.461.722%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20de%20repas%20vers%C3%A9es%20au%20personnel%20de%20la%20section%20entretien%E2%80%A6.md) | Ordonnance concernant les indemnités de repas versées au personnel de la section entretien du Service des ponts et chaussées |  | 1997-05-01 | 1997-05-01 |
