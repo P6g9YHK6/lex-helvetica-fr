@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [C 1 10.09](C%201%2010.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20simplification%20de%20l%27enseignement%20de%20la%20syntaxe%20fran%C3%A7aise.md) | Règlement relatif à la simplification de l'enseignement de la syntaxe française |  | 1901-12-11 | 1901-12-11 |
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLEP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l'enseignement primaire | RCLEP | 1994-01-01 | 1994-01-01 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%27art%20%28REA%29.md) | Règlement des écoles d'art | REA | 1986-07-31 | 1986-07-31 |
+| [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%27%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d'études | AIRD | 1997-04-01 | 1997-04-01 |
 | [C 1 15.0](C%201%2015.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20reconnaissance%E2%80%A6%20%28L-AIRD%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études | L-AIRD | 1995-01-01 | 1995-01-01 |
 | [C 1 15.06](C%201%2015.06%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20en%20art%20visuel%20%28RRAV%29.md) | Règlement concernant la reconnaissance des diplômes en art visuel | RRAV | 1997-01-01 | 1997-01-01 |
 | [C 1 25](C%201%2025%20Concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28CHEA%29.md) | Concordat concernant l'Ecole suisse d'ingénieurs en agriculture | CHEA | 1993-03-16 | 1993-03-16 |
