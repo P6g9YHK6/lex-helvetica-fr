@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [80](80%20Sant%C3%A9/) | Santé | <details><summary>4 actes, voir le contenu</summary>📂 <a href="80%20Sant%C3%A9/810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/">810</a> Établissements sanitaires et apparentés (4)</details> |
-| [85](85%20Action%20Sociale/) | Action Sociale | <details><summary>5 actes, voir le contenu</summary>📂 <a href="85%20Action%20Sociale/850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/">850</a> Action sociale en général (5)</details> |
+| [80](80%20Sant%C3%A9/) | Santé | <details><summary>6 actes, voir le contenu</summary>📂 <a href="80%20Sant%C3%A9/810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/">810</a> Établissements sanitaires et apparentés (6)</details> |
+| [85](85%20Action%20Sociale/) | Action Sociale | <details><summary>6 actes, voir le contenu</summary>📂 <a href="85%20Action%20Sociale/850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/">850</a> Action sociale en général (6)</details> |
