@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [832.205.12](832.205.12%20Ordonnance%20sur%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%27assurance-accidents%20%28OMAA%29.md) | Ordonnance du 18 octobre 1984 sur la remise de moyens auxiliaires par l'assurance-accidents (OMAA) | OMAA | 1984-01-01 | 1984-01-01 ([RO 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
+| [832.206.2](832.206.2%20Ordonnance%20sur%20les%20tarifs%20des%20%C3%A9tablissements%20hospitaliers%20et%20de%20cure%20dans%20l%27assurance-accidents.md) | Ordonnance du 17 septembre 1986 sur les tarifs des établissements hospitaliers et de cure dans l'assurance-accidents |  | 1986-01-01 | 1986-01-01 ([RO 1986 1525](https://fedlex.data.admin.ch/eli/oc/1986/1525_1525_1525)) |
 | [832.27](832.27%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20ratification%20de%20la%20convention%20concernant%20l%27%C3%A9galit%C3%A9%20de%20traitement%E2%80%A6.md) | Arrêté fédéral du 9 juin 1927 portant ratification de la convention concernant l'égalité de traitement des travailleurs étrangers et nationaux en matière de réparation des accidents du travail, adoptée par la septième session de la Conférence internationale du travail |  | 1927-06-09 | 1927-06-09 ([RO 45 19](https://fedlex.data.admin.ch/eli/oc/45/19_19_19)) |
