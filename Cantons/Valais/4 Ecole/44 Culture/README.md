@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [440.1](440.1%20Loi%20sur%20la%20promotion%20de%20la%20culture%20%28LPrC%29.md) | Loi sur la promotion de la culture | LPrC | 1997-07-01 | 1997-07-01 |
 | [440.102](440.102%20R%C3%A8glement%20concernant%20les%20archives%20des%20organismes%20de%20l%27Etat.md) | Règlement concernant les archives des organismes de l'Etat |  | 1982-12-03 | 1982-12-03 |
 | [440.103](440.103%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9organisation%20des%20archives%20communales%20et%20bourgeoisiales.md) | Arrêté concernant la réorganisation des archives communales et bourgeoisiales |  | 1991-01-01 | 1991-01-01 |
 | [440.106](440.106%20R%C3%A8glement%20concernant%20les%20archives%20des%20organismes%20de%20l%27Etat.md) | Règlement concernant les archives des organismes de l'Etat |  | 1982-12-03 | 1982-12-03 |
