@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [172.356](172.356%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20journali%C3%A8res%20et%20de%20d%C3%A9placement%20des%20membres%20de%20commissions%E2%80%A6.md) | Ordonnance concernant les indemnités journalières et de déplacement des membres de commissions cantonales |  | 1988-06-01 | 1988-06-01 |
 | [172.411](172.411%20Loi%20sur%20le%20Conseil%20consultatif%20des%20Jurassiens%20domicili%C3%A9s%20%C3%A0%20l%E2%80%99ext%C3%A9rieur%20de%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6.md) | Loi sur le Conseil consultatif des Jurassiens domiciliés à l’extérieur de la République et Canton du Jura |  | 1991-03-01 | 1991-03-01 |
 | [172.441](172.441%20Loi%20instituant%20le%20Conseil%20scolaire.md) | Loi instituant le Conseil scolaire |  | 1983-01-01 | 1983-01-01 |
+| [172.481](172.481%20Loi%20instituant%20le%20Conseil%20de%20la%20sant%C3%A9%20publique.md) | Loi instituant le Conseil de la santé publique |  | 1995-01-01 | 1995-01-01 |
 | [172.91](172.91%20Arr%C3%AAt%C3%A9%20portant%20ratification%20de%20la%20Convention%20sur%20la%20Conf%C3%A9rence%20des%20gouvernements%20cantonaux.md) | Arrêté portant ratification de la Convention sur la Conférence des gouvernements cantonaux |  | 1993-10-19 | 1993-10-19 |
