@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [400.91](400.91%20Concordat%20sur%20la%20coordination%20scolaire%20%28C-CS%29.md) | Concordat sur la coordination scolaire | C-CS | 1971-06-09 | 1971-06-09 |
+| [400.92](400.92%20Convention%20entre%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20et%20le%20Canton%20de%20Vaud%20relative%E2%80%A6%20%28C-GE-Ecoles%29.md) | Convention entre la République et canton de Genève et le Canton de Vaud relative à l'admission dans leurs écoles publiques respectives d'élèves domiciliés sur le territoire de l'autre canton | C-GE-Ecoles | 1993-05-10 | 1993-05-10 |
 | [400.93](400.93%20Convention%20entre%20la%20R%C3%A9publique%20et%20Canton%20de%20Gen%C3%A8ve%20et%20le%20Canton%20de%20Vaud%20relative%E2%80%A6%20%28C-GE-Chavannes%29.md) | Convention entre la République et Canton de Genève et le Canton de Vaud relative à la scolarisation des élèves domiciliés sur le territoire de la commune de Chavannes-des-Bois | C-GE-Chavannes | 1986-02-05 | 1986-02-05 |
 | [400.95](400.95%20Convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves%20%28C-CDE%29.md) | Convention concernant le changement de domicile des élèves | C-CDE | 1907-12-07 | 1907-12-07 |
