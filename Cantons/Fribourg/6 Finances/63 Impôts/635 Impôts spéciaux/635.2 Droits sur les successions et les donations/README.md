@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [635.2.64](635.2.64%20D%C3%A9claration%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20gouvernements%20des%20cantons%20de%20Fribourg%20et%20de%20Lucerne%20concernant%E2%80%A6.md) | Déclaration de réciprocité entre les gouvernements des cantons de Fribourg et de Lucerne concernant l'exonération de l'impôt sur les successions |  | 1936-04-28 | 1936-04-28 |
 | [635.2.66](635.2.66%20Convention%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20gouvernements%20des%20cantons%20des%20Grisons%20et%20de%20Fribourg%20en%20mati%C3%A8re%E2%80%A6.md) | Convention de réciprocité entre les gouvernements des cantons des Grisons et de Fribourg en matière d'exonération de droits de succession |  | 1956-02-03 | 1956-02-03 |
 | [635.2.67](635.2.67%20D%C3%A9claration%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20gouvernements%20de%20la%20Principaut%C3%A9%20de%20Liechtenstein%20et%20du%20canton%E2%80%A6.md) | Déclaration de réciprocité entre les gouvernements de la Principauté de Liechtenstein et du canton de Fribourg en matière d'exonération d'impôt sur les successions et donations |  | 1957-02-26 | 1957-02-26 |
+| [635.2.68](635.2.68%20Convention%20entre%20les%20gouvernements%20des%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Fribourg%20concernant%20l%27exon%C3%A9ration%E2%80%A6.md) | Convention entre les gouvernements des cantons de Neuchâtel et de Fribourg concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1969-11-11 | 1969-11-11 |
