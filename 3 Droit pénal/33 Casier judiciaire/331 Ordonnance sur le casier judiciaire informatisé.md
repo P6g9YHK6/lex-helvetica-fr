@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 sur le casier judiciaire informatisé"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20040401/fr"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20050101/fr"
+version_date: "2005-01-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordonnance sur le casier judiciaire informatisé 
 
-du 1<sup>er</sup> décembre 1999 (Etat le 30    décembre 2003)
+du 1<sup>er</sup> décembre 1999 (Etat le 7    décembre 2004)
 
 Le Conseil fédéral suisse,
 
@@ -45,7 +45,7 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 - c. exécution des peines et des mesures, notamment modification et levée de mesures ainsi que planification de l’exécution;
 - d. exécution des contrôles de sécurité civils et militaires;
 - e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_2-2]et d’autres mesures d’expulsion administrative ou judiciaire, notamment les expulsions du territoire ordonnées par un tribunal et les mesures politiques d’éloignement;
-- f. appréciation de l’indignité éventuelle du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 28 juin 1998 sur l’asile[^art_2-3];
+- f. appréciation de l’indignité éventuelle du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 26 juin 1998 sur l’asile[^art_2-3];
 - g. conduite de la procédure de naturalisation;
 - h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_2-4];
 - i. mise en œuvre de la protection consulaire;
@@ -58,7 +58,7 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 [^art_2-3]: RS 142.31 
 [^art_2-4]: RS 741.01 
 [^art_2-5]: RS 431.01 
-[^art_2-6]: Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
+[^art_2-6]: Introduite par le ch. 1 de l’annexe à l’O du 5 déc. 2003 sur la procédure d’admission au service civil (RS 824.016). 
 [^art_2-7]: RS 824.0 
 
 ### Art. 3 Autorités concernées <a id="art-3"></a>
@@ -82,12 +82,12 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 - b. le Ministère public de la Confédération;
 - c.[^art_3-3] l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire et de la prise ou de la levée de mesures d’éloignement;
 - d. le Groupe du personnel de l’armée, dans le cadre d’une exclusion de l’armée, de l’avancement et des mutations militaires;
-- e. l’Office fédéral des réfugiés;
-- f. l’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)[^art_3-4];
+- e. l’Office fédéral des migrations[^art_3-4];
+- f. ...[^art_3-5]
 - g. les autorités cantonales de police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_3-5];
-- j.[^art_3-6] l’organe d’exécution du service civil.
+- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_3-6];
+- j.[^art_3-7] l’organe d’exécution du service civil.
 
 <sup>4</sup> Dans l’accomplissement de leurs tâches légales, les autorités suivantes, non raccordées au casier judiciaire, peuvent demander un extrait du casier judiciaire auprès de l’office ou du service de coordination de leur canton:
 
@@ -98,15 +98,16 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 - e. les autorités cantonales compétentes pour effectuer les contrôles de sécurité relatifs à des personnes;
 - f. les autorités fédérales ou cantonales compétentes pour exercer le droit de grâce;
 - g. les autorités cantonales compétentes pour la conduite de la procédure de naturalisation;
-- h.[^art_3-7] le service de la Confédération compétent pour l’exécution de la section 5 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
+- h.[^art_3-8] le service de la Confédération compétent pour l’exécution de la section 5 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
 
 [^art_3-1]: Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 26 sept. 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 172.220.117). 
 [^art_3-2]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
 [^art_3-3]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
-[^art_3-4]: La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). 
-[^art_3-5]: RS 120 
-[^art_3-6]: Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
-[^art_3-7]: Introduite par le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
+[^art_3-4]: Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813). Abrogée par le ch. 9 de l'annexe à l'O du 3 nov. 2004, avec effet au 1er janv. 2005  
+[^art_3-5]: (RO 2004 4813). 
+[^art_3-6]: RS 120 
+[^art_3-7]: Introduite par le ch. 1 de l’annexe à l’O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
+[^art_3-8]: Introduite par le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
 
 ### Art. 4 Haute surveillance et coordination par l’office <a id="art-4"></a>
 
@@ -143,7 +144,7 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 
 <sup>3</sup> L’office veille à ce que des contrôles du respect des mesures de sécurité informatique soient effectués auprès des autorités raccordées.
 
-[^art_7-1]: [RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 704 ch. II 1. RO 2000 1227 annexe ch. I 2]. Voir actuellement l'O du 26 sept. 2003 sur l'informatique dans l'administration fédérale (RS 172.010.58 ). 
+[^art_7-1]: [RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 704 ch. II 1. RO 2000 1227 annexe ch. I 2]. Voir actuellement l’O du 26 sept. 2003 sur l’informatique dans l’administration fédérale (RS 172.010.58). 
 [^art_7-2]: RS 235.11 
 
 ### Art. 8 Journalisation <a id="art-8"></a>
@@ -236,9 +237,9 @@ Sont éliminés du casier judiciaire les enregistrements concernant les personne
 <sup>1</sup> Les données concernant les personnes sont les suivantes:
 
 - a. numéro d’identité (numéro de système successif);
-- b. nom, nom de naissance, prénom;
-- c. date, lieu, pays de naissance;
-- d. sexe; e. lieu d’origine, nationalité;
+- b. nom, nom de naissance, prénom; c. date, lieu, pays de naissance;
+- d. sexe;
+- e. lieu d’origine, nationalité;
 - f. parents;
 - g. état civil, conjoint ou conjointe;
 - h. adresse, domicile inconnu, sans domicile fixe;
@@ -351,7 +352,7 @@ Si l’autorité qui enregistre les communications doute de l’exactitude des i
 
 Obligation de renseigner des offices de l’état civil et des contrôles des habitants
 
-Les offices de l’état civil et les contrôles des habitants sont tenus de fournir aux au-torités habilitées à traiter des données dans le casier judiciaire les renseignements nécessaires à l’établissement de l’identité des personnes dont les données doivent être traitées. Ils ne peuvent prélever aucun émolument à ce titre.
+Les offices de l’état civil et les contrôles des habitants sont tenus de fournir aux autorités habilitées à traiter des données dans le casier judiciaire les renseignements nécessaires à l’établissement de l’identité des personnes dont les données doivent être traitées. Ils ne peuvent prélever aucun émolument à ce titre.
 
 ## Section 5 Extraits du casier judiciaire
 
@@ -441,19 +442,18 @@ Abrogée
 
 ### Art. 35 Entrée en vigueur <a id="art-35"></a>
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2000. Annexe[^art_35-1] (art. 17, al. 2)
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2000. informatisé
 
-[^art_35-1]: Nouvelle teneur le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
+Annexe[^art_35-1] (art. 17, al. 2)
+
+[^art_35-1]: Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).). 
 
 ### Autorisations de traitement des données dans le casier judiciaire
 
-A = consultation E = enregistrement (enregistrement initial ou mutation)
-
 | Nom du champ de données | Confédération | Cantons | | | | | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OFJ-CJ OFP-IP IMES- | POL |
-| JM | MPC | GPA | ODR | IMES | DPIO | OESC | JP | EP | SERCO POLET OCR |
-|  |  |  | NAT |  |  | FED |  |  |  |  |  |  |  |  |  |  |
+| OFJ-CJ OFP-IP ODM- | JM | MPC | POL | GPA | ODM- | ODM- | DPIO | OESC | JP | EP | SERCO POLET OCR |
+|  |  |  | NAT |  |  | FED |  | REF | ETR |  |  |  |  |  |  |  |
 | Mention d’une éventuelle remarque interne | E |  | – – |  | – – |  | – – |  | – – |  | – – |  | – – |  | – – | – |
 | Mention d’une éventuelle demande en suspens auprès d’un casier judiciaire à l’étranger | A | A | A | A | A | A |  | – A | A | A |  | – A | A | A | A | – |
 | Etat de séjour pour citoyens étrangers | E | A | A | A | A | A |  | – A | A | A |  | – E | A | E | A | – |
@@ -480,30 +480,33 @@ A = consultation E = enregistrement (enregistrement initial ou mutation)
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | (n° de système successif) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date du jugement, date de la notification, autorité statuante | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
-| Date du jugement de l’instance précédente, instance précédente | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
-| Nom du champ de données | Confédération | Cantons |
-| OFJ-CJ OFP-IP IMES- | POL |
-| JM | MPC | GPA | ODR | IMES | DPIO | OESC | JP | EP | SERCO POLET OCR |
-|  |  |  | NAT |  |  | FED |  |  |  |  |  |  |  |  |  |  |
+| Date du jugement de l’instance | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
+
+informatisé
+
+| Nom du champ de données | Confédération | Cantons | | | | | | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OFJ-CJ OFP-IP ODM- | JM | MPC | POL | GPA | ODM- | ODM- | DPIO | OESC | JP | EP | SERCO POLET OCR |
+| précédente, instance précédente |  |  | NAT |  |  | FED |  | REF | ETR |  |  |  |  |  |  |  |
 | Numéro du dossier de l’autorité qui a statué | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Canton d’exécution | E | A | A | E | A | A | A | A | A | A | A | A | A | A | A | A |
 | Contradictoire, par défaut, mandat pénal | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Jugement initial, jugement complémentaire, jugement partiellement complémentaire | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Infraction, type d’infraction | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Taux d’alcoolémie | E |  | – – | E |  | – – |  | – – |  | – – |  | – E |  | – E |  | – – |
-| Date de l’infraction (date ou période) | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
+| Date de l’infraction | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
+| (date ou période) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Genre et durée de la peine principale | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Montant de l’amende, devise | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Durée du délai d’épreuve | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Mesures | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Durée de la détention préventive | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Mention d’une éventuelle règle de conduite | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
+| Nom du champ de données | Confédération | Cantons |
+| OFJ-CJ OFP-IP ODM- | JM | MPC | POL | GPA | ODM- | ODM- | DPIO | OESC | JP | EP | SERCO POLET OCR |
+|  |  |  | NAT |  |  | FED |  | REF | ETR |  |  |  |  |  |  |  |
 | Genre et durée de la peine accessoire, avec/sans sursis | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Règles de la fixation de la peine | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
-| Nom du champ de données | Confédération | Cantons |
-| OFJ-CJ OFP-IP IMES- | POL |
-| JM | MPC | GPA | ODR | IMES | DPIO | OESC | JP | EP | SERCO POLET OCR |
-| NAT | FED |
 
 5\. Décisions ultérieures
 
@@ -517,15 +520,18 @@ A = consultation E = enregistrement (enregistrement initial ou mutation)
 | Peine exécutée, non exécutée | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 | Expulsion du territoire exécutée, non exécutée | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 | Mesure | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
-| Durée du délai d’épreuve, patronage | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
+| Durée du délai d’épreuve, patronage E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 | Mention d’une éventuelle règle de conduite | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 | Imputation sur la peine suspendue | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 | Grâce | E | A | A | E | A | A | A | A | A | A | A | A | A | E | A | A |
 | Peine ultérieure selon l’art. 100<sup>ter</sup> CP | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
-| Nom du champ de données | Confédération | Cantons |
-| OFJ-CJ OFP-IP IMES- | POL |
-| JM | MPC | GPA | ODR | IMES | DPIO | OESC | JP | EP | SERCO POLET OCR |
-| NAT | FED |
+
+informatisé
+
+| Nom du champ de données | Confédération | Cantons | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| OFJ-CJ OFP-IP ODM- | JM | MPC | POL | GPA | ODM- | ODM- | DPIO | OESC | JP | EP | SERCO POLET OCR |
+| NAT | FED | REF | ETR |
 
 6\. Demande de casier judiciaire à l’étranger
 
@@ -545,7 +551,9 @@ de la demande
 
 Abréviations:
 
-OFJ-CJ Office fédéral de la justice, Casier judiciaire OFP-IP Office fédéral de la police, Interpol IMES-NAT Office fédéral de l’immigration, de l’intégration et de l’émigration, Nationalité JM Justice militaire MPC Ministère public de la Confédération POLFED Police fédérale GPA Groupe du personnel de l’armée ODR Office fédéral des réfugiés IMES Office fédéral de l’immigration, de l’intégration et de l’émigration DPIO Division de la protection des informations et des objets / contrôles de sécurité relatifs à des personnes OESC Organe d’exécution du service civil JP Autorité cantonale de la justice pénale EP Autorité cantonale de l’exécution des peines SERCO Service de coordination du canton POLET Police cantonale des étrangers OCR Office cantonal de la circulation routière
+OFJ-CJ Office fédéral de la justice, Casier judiciaire OFP-IP Office fédéral de la police, Interpol ODM-NAT Office fédéral des migrations, Nationalité JM Justice militaire MPC Ministère public de la Confédération POLFED Police fédérale GPA Groupe du personnel de l’armée ODM-REF Office fédéral des migrations, domaine de l’asile ODM-ETR Office fédéral des migrations, domaine des étrangers DPIO Division de la protection des informations et des objets / contrôles de sécurité relatifs à des personnes OESC Organe d’exécution du service civil JP Autorité cantonale de la justice pénale EP Autorité cantonale de l’exécution des peines SERCO Service de coordination du canton POLET Police cantonale des étrangers OCR Office cantonal de la circulation routière
+
+\= enregistrement (enregistrement initial ou mutation)
 
 Nom, nom de naissance,
 
@@ -553,6 +561,6 @@ Date, lieu, pays de naissance
 
 Lieu d’origine, nationalité
 
-Etat civil, conjoint ou conjointe E
+Etat civil, conjoint ou conjointe
 
 Adresse, domicile inconnu,
