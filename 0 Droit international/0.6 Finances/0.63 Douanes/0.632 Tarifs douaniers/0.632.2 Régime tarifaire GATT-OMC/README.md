@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.632.211.2](0.632.211.2%20Liste%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%281958%29.md) | Liste de la Confédération suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 1885](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
 | [0.632.291.721](0.632.291.721%20Convention%20tarifaire%20avec%20le%20Benelux%20%281959%29.md) | Convention tarifaire du 21 avril 1959 avec le Benelux |  | 1960-01-01 | 1960-01-01 ([RO 1959 1954](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
+| [0.632.291.722](0.632.291.722%20%C3%89change%20de%20lettres%20concernant%20la%20suppression%20des%20droits%20de%20douane%20%C3%A0%20l%27importation%20au%20Benelux%E2%80%A6%20%281958%29.md) | Échange de lettres du 14 novembre 1958 concernant la suppression des droits de douane à l'importation au Benelux de certaines machines suisses |  | 1960-01-01 | 1960-01-01 ([RO 1959 1966](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
 | [0.632.293.141](0.632.293.141%20Protocole%20avec%20le%20Royaume%20du%20Danemark%20relatif%20aux%20droits%20de%20douane%20%281959%29.md) | Protocole du 28 février 1959 entre la Confédération Suisse et le Royaume du Danemark relatif aux droits de douane |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20des%20concessions%20que%20le%20Gouvernement%20du%20Danemark%20accorde%20au%20Gouvernement%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Gouvernement du Danemark accorde au Gouvernement suisse (avec échange de lettres) |  | 1958-10-31 | 1958-10-31 ([RO 1959 1969](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
 | [0.632.293.451](0.632.293.451%20Avenant%20%C3%A0%20l%27accord%20commercial%20avec%20la%20Finlande%20%281958%29.md) | Avenant du 14 novembre 1958 à l'accord commercial du 24 juin 1927 entre la Suisse et la Finlande |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
