@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [701.01](701.01%20D%C3%A9cret%20sur%20la%20conception%20directrice%20cantonale%20de%20l%27am%C3%A9nagement%20du%20territoire%202004.md) | Décret sur la conception directrice cantonale de l'aménagement du territoire 2004 |  | 2005-03-21 | 2005-03-21 |
 | [701.011](701.011%20Arr%C3%AAt%C3%A9%20concernant%20l%27adoption%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire%E2%80%A6.md) | Arrêté concernant l'adoption du plan directeur cantonal de l'aménagement du territoire et les modifications apportées ultérieurement à ce plan |  | 1987-08-26 | 1987-08-26 |
 | [701.012](701.012%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la modification du plan directeur cantonal de l'aménagement du territoire |  | 1989-10-02 | 1989-10-02 |
 | [701.013](701.013%20Arr%C3%AAt%C3%A9%20concernant%20la%20deuxi%C3%A8me%20modification%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la deuxième modification du plan directeur cantonal de l'aménagement du territoire |  | 1991-08-16 | 1991-08-16 |
