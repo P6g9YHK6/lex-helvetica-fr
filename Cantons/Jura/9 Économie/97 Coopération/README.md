@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -37,3 +37,4 @@
 | [971.133](971.133%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20Convention%20intercantonale%20relative%20%C3%A0%20la%20mise%20en%20%C5%93uvre%E2%80%A6.md) | Arrêté portant approbation de la Convention intercantonale relative à la mise en œuvre de l'initiative communautaire INTERREG I |  | 1996-11-20 | 1996-11-20 |
 | [971.134](971.134%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%27accord-cadre%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20du%20programme%20d%27initiative%E2%80%A6.md) | Arrêté portant approbation de l'accord-cadre relatif à la mise en œuvre du programme d'initiative communautaire INTERREG II concernant la Franche-Comté et les cantons suisses membres de la Communauté de travail du Jura |  | 1996-11-20 | 1996-11-20 |
 | [974.171](974.171%20Arr%C3%AAt%C3%A9%20portant%20ratification%20de%20l%27entente%20entre%20le%20Conseil%20r%C3%A9gional%20de%20la%20Vall%C3%A9e%20d%27Aoste%E2%80%A6.md) | Arrêté portant ratification de l'entente entre le Conseil régional de la Vallée d'Aoste, le Parlement de la Communauté française de Belgique et le Parlement de la République et Canton du Jura instituant un Comité de coopération interparlementaire |  | 2001-03-21 | 2001-03-21 |
+| [974.172](974.172%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20Parlement%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20l%27Assembl%C3%A9e%20parlementaire%E2%80%A6.md) | Arrêté portant adhésion du Parlement de la République et Canton du Jura à l'Assemblée parlementaire de la Francophonie |  | 2002-01-01 | 2002-01-01 |
