@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [311.0](311.0%20Code%20p%C3%A9nal%20suisse%20%28CP%29.md) | Code pénal suisse du 21 décembre 1937 | CP | 1942-01-01 | 1995-01-01 ([RO 1994 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290)) |
+| [311.0](311.0%20Code%20p%C3%A9nal%20suisse%20%28CP%29.md) | Code pénal suisse du 21 décembre 1937 | CP | 1942-01-01 | 1997-02-01 ([RO 1997 68](https://fedlex.data.admin.ch/eli/oc/1997/68_68_68)) |
