@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [I 1 50.0](I%201%2050.0%20Loi%20concernant%20la%20convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28L-CISel%29.md) | Loi concernant la convention intercantonale sur la vente du sel en Suisse | L-CISel | 1975-02-01 | 1975-02-01 |
 | [I 1 51](I%201%2051%20Loi%20sur%20la%20vente%20du%20sel%20%28LVS%29.md) | Loi sur la vente du sel | LVS | 1978-12-23 | 1978-12-23 |
 | [I 1 51.01](I%201%2051.01%20R%C3%A8glement%20sur%20la%20vente%20du%20sel.md) | Règlement sur la vente du sel |  | 1975-01-01 | 1975-01-01 |
+| [I 1 60](I%201%2060%20Loi%20sur%20le%20tourisme%20%28LTour%29.md) | Loi sur le tourisme | LTour | 2001-01-01 | 2001-01-01 |
