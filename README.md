@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 900+ | 1875 | 890+ |
+| 900+ | 1875 | 900+ |
 
 ## Licence et responsabilité
 
