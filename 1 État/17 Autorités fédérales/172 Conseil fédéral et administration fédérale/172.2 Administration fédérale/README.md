@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [172.22](172.22%20Personnel%20de%20la%20Conf%C3%A9d%C3%A9ration/) | Personnel de la Confédération | <details><summary>1 actes, voir le contenu</summary>📄 <a href="172.22%20Personnel%20de%20la%20Conf%C3%A9d%C3%A9ration/172.221.102.2%20R%C3%A8glement%20des%20fonctionnaires%20Swisscom%20%28RFS%29.md">172.221.102.2</a> Règlement des fonctionnaires Swisscom (RFS) du 4 novembre 1998</details> |
+| [172.22](172.22%20Personnel%20de%20la%20Conf%C3%A9d%C3%A9ration/) | Personnel de la Confédération | <details><summary>2 actes, voir le contenu</summary>📄 <a href="172.22%20Personnel%20de%20la%20Conf%C3%A9d%C3%A9ration/172.221.102.2%20R%C3%A8glement%20des%20fonctionnaires%20Swisscom%20%28RFS%29.md">172.221.102.2</a> Règlement des fonctionnaires Swisscom (RFS) du 4 novembre 1998<br>📄 <a href="172.22%20Personnel%20de%20la%20Conf%C3%A9d%C3%A9ration/172.221.104.3%20Ordonnance%20sur%20l%27engagement%20de%20fonctionnaires%20f%C3%A9d%C3%A9raux%20dans%20des%20organisations%20internationales.md">172.221.104.3</a> Ordonnance du 31 mars 1993 sur l&#x27;engagement de fonctionnaires fédéraux dans des organisations internationales</details> |
