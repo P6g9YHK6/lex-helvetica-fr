@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [416.641](416.641%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Règlement concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées |  | 1999-08-01 | 1999-08-01 |
 | [416.642](416.642%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire |  | 1999-08-01 | 1999-08-01 |
 | [416.643](416.643%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I |  | 2000-01-01 | 2000-01-01 |
+| [416.644](416.644%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%E2%80%A6%20%28DAHES%29.md) | Décret portant adhésion du canton de Neuchâtel à l'accord intercantonal sur les hautes écoles spécialisées | DAHES | 2000-06-19 | 2000-06-19 |
