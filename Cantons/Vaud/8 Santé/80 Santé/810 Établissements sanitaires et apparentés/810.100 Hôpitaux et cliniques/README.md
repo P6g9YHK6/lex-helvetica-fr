@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [810.11.1](810.11.1%20R%C3%A8glement%20sur%20les%20Hospices%20cantonaux%20%28RLHC%29.md) | Règlement sur les Hospices cantonaux | RLHC | 1995-02-22 | 1995-02-22 |
 | [810.131](810.131%20D%C3%A9cret%20ratifiant%20une%20convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20l%27Etat%20de%20Vaud%20relative%20%C3%A0%20un%20%C3%A9change%E2%80%A6%20%28DCit%C3%A9H%29.md) | Décret ratifiant une convention entre la Confédération et l'Etat de Vaud relative à un échange de terrain et autorisant la poursuite des études pour la création d'une cité hospitalière et accordant un crédit en vue du financement de ces opérations | DCitéH | 1964-07-07 | 1964-07-07 |
 | [810.211](810.211%20D%C3%A9cret%20sur%20la%20Policlinique%20m%C3%A9dicale%20universitaire%20et%20dispensaire%20central%20de%20Lausanne%20%28DPMU%29.md) | Décret sur la Policlinique médicale universitaire et dispensaire central de Lausanne | DPMU | 1957-07-09 | 1957-07-09 |
 | [810.251](810.251%20D%C3%A9cret%20ratifiant%20la%20convention%20pass%C3%A9e%20entre%20l%27Etat%20de%20Vaud%20et%20l%27Asile%20des%20aveugles%20%28DAsAv%29.md) | Décret ratifiant la convention du 5 janvier 1953 passée entre l'Etat de Vaud et l'Asile des aveugles | DAsAv | 1953-05-15 | 1953-05-15 |
