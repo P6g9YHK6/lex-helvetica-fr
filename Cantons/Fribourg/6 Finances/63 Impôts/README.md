@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [635](635%20Imp%C3%B4ts%20sp%C3%A9ciaux/) | Impôts spéciaux | <details><summary>1 actes, voir le contenu</summary>📂 <a href="635%20Imp%C3%B4ts%20sp%C3%A9ciaux/635.2%20Droits%20sur%20les%20successions%20et%20les%20donations/">635.2</a> Droits sur les successions et les donations (1)</details> |
+| [635](635%20Imp%C3%B4ts%20sp%C3%A9ciaux/) | Impôts spéciaux | <details><summary>2 actes, voir le contenu</summary>📂 <a href="635%20Imp%C3%B4ts%20sp%C3%A9ciaux/635.2%20Droits%20sur%20les%20successions%20et%20les%20donations/">635.2</a> Droits sur les successions et les donations (2)</details> |
