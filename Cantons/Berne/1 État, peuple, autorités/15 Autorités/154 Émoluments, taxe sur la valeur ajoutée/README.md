@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [154.2](154.2%20%C3%89moluments%20de%20l%27administration%20cantonale/) | Émoluments de l'administration cantonale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="154.2%20%C3%89moluments%20de%20l%27administration%20cantonale/154.216%20Ordonnance%20%282%29%20fixant%20les%20%C3%A9moluments%20de%20la%20Direction%20de%20la%20justice%2C%20des%20affaires%20communales%E2%80%A6.md">154.216</a> Ordonnance (2) fixant les émoluments de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (domaine de compétence de l&#x27;ancienne Direction des cultes)</details> |
 | [154.6](154.6%20Perception%20et%20mise%20en%20compte/) | Perception et mise en compte | <details><summary>1 actes, voir le contenu</summary>📄 <a href="154.6%20Perception%20et%20mise%20en%20compte/154.61%20Ordonnance%20concernant%20la%20perception%20et%20la%20mise%20en%20compte%20d%E2%80%99%C3%A9moluments%20et%20de%20frais%20par%E2%80%A6%20%28OPEA%29.md">154.61</a> Ordonnance concernant la perception et la mise en compte d’émoluments et de frais par les autorités administratives</details> |
