@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.747.224.052.1](0.747.224.052.1%20Convention%20avec%20l%27Allemagne%20sur%20la%20r%C3%A9gularisation%20du%20Rhin%20entre%20Strasbourg-Kehl%20et%20Istein%20%281929%29.md) | Convention du 28 mars 1929 entre la Suisse et l'Allemagne sur la régularisation du Rhin entre Strasbourg-Kehl et Istein |  | 1930-06-07 | 1930-06-07 ([RO 46 390](https://fedlex.data.admin.ch/eli/oc/46/384_390_395)) |
+| [0.747.224.052.2](0.747.224.052.2%20Protocole%20des%20n%C3%A9gociations%20ayant%20pour%20objet%20de%20r%C3%A9gler%20les%20modalit%C3%A9s%20de%20la%20collaboration%E2%80%A6%20%281929%29.md) | Protocole des négociations du 18 décembre 1929 ayant pour objet de régler les modalités de la collaboration technique et administrative de l'Allemagne, de la France et de la Suisse pour l'exécution des travaux de régularisation du Rhin entre Strasbourg-Kehl et Istein |  | 1930-05-19 | 1955-09-30 ([RO 1955 969](https://fedlex.data.admin.ch/eli/oc/1955/943_969_976)) |
