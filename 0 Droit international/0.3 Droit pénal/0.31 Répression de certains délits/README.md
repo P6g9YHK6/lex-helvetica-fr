@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.311.11](0.311.11%20Convention%20pour%20la%20pr%C3%A9vention%20et%20la%20r%C3%A9pression%20du%20crime%20de%20g%C3%A9nocide%20%281948%29.md) | Convention du 9 décembre 1948 pour la prévention et la répression du crime de génocide |  | 2000-12-06 | 2000-12-06 ([RO 2002 2606](https://fedlex.data.admin.ch/eli/oc/2002/358)) |
 | [0.311.21](0.311.21%20Convention%20sur%20la%20lutte%20contre%20la%20corruption%20d%27agents%20publics%20%C3%A9trangers%20dans%20les%20transactions%E2%80%A6%20%281997%29.md) | Convention du 17 décembre 1997 sur la lutte contre la corruption d'agents publics étrangers dans les transactions commerciales internationales (avec annexe) |  | 2000-07-30 | 2000-07-30 ([RO 2003 4243](https://fedlex.data.admin.ch/eli/oc/2003/629)) |
