@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [414.133.2](414.133.2%20Ordonnance%20sur%20le%20doctorat%20d%C3%A9livr%C3%A9%20par%20l%27%C3%89cole%20polytechnique%E2%80%A6%20%28Ordonnance%20sur%20le%20doctorat%20%C3%A0%20l%27EPFL%29.md) | Ordonnance du 26 janvier 1998 sur le doctorat délivré par l'École polytechnique fédérale de Lausanne (Ordonnance sur le doctorat à l'EPFL) |  | 1998-02-01 | 2005-01-01 ([RO 2004 4335](https://fedlex.data.admin.ch/eli/oc/2004/653)) |
 | [414.134.2](414.134.2%20Ordonnance%20sur%20la%20postformation%20%C3%A0%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Lausanne%20%281999%29.md) | Ordonnance du 13 décembre 1999 sur la postformation à l'Ecole polytechnique fédérale de Lausanne |  | 2000-01-01 | 2005-01-01 ([RO 2004 4335](https://fedlex.data.admin.ch/eli/oc/2004/653)) |
 | [414.135.1](414.135.1%20Ordonnance%20g%C3%A9n%C3%A9rale%20concernant%20le%20contr%C3%B4le%20des%20acquis%20%C3%A0%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Zurich%E2%80%A6%20%282002%29.md) | Ordonnance générale du 10 septembre 2002 concernant le contrôle des acquis à l'Ecole polytechnique fédérale de Zurich (Ordonnance sur le contrôle des acquis à l'EPFZ) |  | 2002-10-01 | 2002-10-01 ([RO 2003 3069](https://fedlex.data.admin.ch/eli/oc/2003/421)) |
+| [414.138.1](414.138.1%20R%C3%A8glement%20disciplinaire%20de%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Zurich%20%28R%C3%A8glement%20disciplinaire%E2%80%A6%20%282004%29.md) | Règlement disciplinaire du 2 novembre 2004 de l'Ecole polytechnique fédérale de Zurich (Règlement disciplinaire de l'EPF de Zurich) |  | 2005-01-01 | 2005-01-01 ([RO 2004 5287](https://fedlex.data.admin.ch/eli/oc/2004/813)) |
