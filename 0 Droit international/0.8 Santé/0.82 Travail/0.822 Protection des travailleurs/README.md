@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [0.822.720.5](0.822.720.5%20Convention%20no%20105%20concernant%20l%27abolition%20du%20travail%20forc%C3%A9%20%281957%29.md) | Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l'abolition du travail forcé |  | 1959-07-18 | 2005-03-16 ([RO 2005 1853](https://fedlex.data.admin.ch/eli/oc/2005/310)) |
 | [0.822.721.1](0.822.721.1%20Convention%20no%20111%20concernant%20la%20discrimination%20en%20mati%C3%A8re%20d%27emploi%E2%80%A6%20%28avec%20recommandation%29.md) | Convention n<sup>o</sup> 111 du 25 juin 1958 concernant la discrimination en matière d'emploi et de profession (avec recommandation) |  | 1962-07-13 | 2005-03-14 ([RO 2005 1855](https://fedlex.data.admin.ch/eli/oc/2005/311)) |
 | [0.822.721.6](0.822.721.6%20Convention%20no%20116%20pour%20la%20revision%20partielle%20des%20conventions%20adopt%C3%A9es%20par%20la%20Conf%C3%A9rence%20g%C3%A9n%C3%A9rale%E2%80%A6%20%281961%29.md) | Convention n<sup>o</sup> 116 du 26 juin 1961 pour la revision partielle des conventions adoptées par la Conférence générale de l'Organisation internationale du Travail en ses trente-deux premières sessions, en vue d'unifier les dispositions relatives à la préparation des rapports sur l'application des conventions par le Conseil d'administration du Bureau international du Travail |  | 1962-11-05 | 2002-01-25 ([RO 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
+| [0.822.721.9](0.822.721.9%20Convention%20no%20119%20concernant%20la%20protection%20des%20machines%20%281963%29.md) | Convention n<sup>o</sup> 119 du 25 juin 1963 concernant la protection des machines |  | 1993-06-16 | 2005-03-29 ([RO 2005 2197](https://fedlex.data.admin.ch/eli/oc/2005/364)) |
 | [0.822.722.0](0.822.722.0%20Convention%20no%20120%20concernant%20l%27hygi%C3%A8ne%20dans%20le%20commerce%20et%20les%20bureaux%20%28avec%20recommandation%29.md) | Convention n<sup>o</sup> 120 du 8 juillet 1964 concernant l'hygiène dans le commerce et les bureaux (avec recommandation) |  | 1967-02-18 | 2004-10-15 ([RO 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
 | [0.822.723.8](0.822.723.8%20Convention%20no%20138%20concernant%20l%27%C3%A2ge%20minimum%20d%27admission%20%C3%A0%20l%27emploi%20%281973%29.md) | Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi |  | 2000-08-17 | 2004-11-23 ([RO 2005 1751](https://fedlex.data.admin.ch/eli/oc/2005/281)) |
 | [0.822.724.1](0.822.724.1%20Convention%20no%20141%20concernant%20les%20organisations%20de%20travailleurs%20ruraux%20et%20leur%20r%C3%B4le%20dans%E2%80%A6%20%281975%29.md) | Convention n<sup>o</sup> 141 du 23 juin 1975 concernant les organisations de travailleurs ruraux et leur rôle dans le développement économique et social |  | 1978-05-23 | 2004-11-30 ([RO 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
