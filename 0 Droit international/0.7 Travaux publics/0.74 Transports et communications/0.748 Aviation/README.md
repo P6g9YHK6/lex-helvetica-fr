@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 140](https://img.shields.io/badge/Actes-140-A3261F)
+![Actes: 141](https://img.shields.io/badge/Actes-141-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.748.0](0.748.0%20Convention%20relative%20%C3%A0%20l%27aviation%20civile%20internationale%20%281944%29.md) | Convention du 7 décembre 1944 relative à l'aviation civile internationale |  | 1947-04-04 | 2004-03-26 ([RO 2004 3999](https://fedlex.data.admin.ch/eli/oc/2004/580)) |
+| [0.748.01](0.748.01%20Protocole%20concernant%20le%20texte%20authentique%20trilingue%20de%20la%20Convention%20relative%E2%80%A6%20%28Chicago%2C%201944%29.md) | Protocole du 24 septembre 1968 concernant le texte authentique trilingue de la Convention relative à l'Aviation civile internationale (Chicago, 1944) |  | 1969-01-22 | 2005-02-17 ([RO 2005 1605](https://fedlex.data.admin.ch/eli/oc/2005/249)) |
 | [0.748.05](0.748.05%20Convention%20internationale%20de%20coop%C3%A9ration%20pour%20la%20s%C3%A9curit%C3%A9%20de%20la%20navigation%20a%C3%A9rienne%E2%80%A6%20%281960%29.md) | Convention internationale de coopération pour la sécurité de la navigation aérienne «EUROCONTROL» du 13 décembre 1960, amendée par le protocole du 12 février 1981 (avec annexes) |  | 1992-07-01 | 2004-02-25 ([RO 2004 3183](https://fedlex.data.admin.ch/eli/oc/2004/403)) |
 | [0.748.095.14](0.748.095.14%20%C3%89change%20de%20notes%20avec%20le%20Liechtenstein%20concernant%20la%20collaboration%20entre%20les%20autorit%C3%A9s%20suisses%E2%80%A6%20%282003%29.md) | Échange de notes du 27 janvier 2003 entre la Suisse et le Liechtenstein concernant la collaboration entre les autorités suisses et liechtensteinoises dans le secteur de l'aviation civile (avec annexes) |  | 2003-01-27 | 2003-01-27 ([RO 2003 3431](https://fedlex.data.admin.ch/eli/oc/2003/487)) |
 | [0.748.095.141](0.748.095.141%20%C3%89change%20de%20notes%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20visant%20%C3%A0%20r%C3%A9glementer%20le%20survol%E2%80%A6%20%282000%29.md) | Échange de notes des 1<sup>er</sup>/9 mai 2000 entre la Suisse et la Principauté de Liechtenstein visant à réglementer le survol du territoire de la Principauté de Liechtenstein par des aéronefs militaires et par d'autres aéronefs d'État |  | 2000-05-09 | 2000-05-09 ([RO 2001 2895](https://fedlex.data.admin.ch/eli/oc/2001/434)) |
