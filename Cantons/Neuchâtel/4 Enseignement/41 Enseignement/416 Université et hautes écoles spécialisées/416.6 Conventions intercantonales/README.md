@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -20,3 +20,5 @@
 | [416.634](416.634%20Convention%20intercantonale%20sur%20la%20haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20suisse%20occidentale%20%28HES-SO%29.md) | Convention intercantonale sur la haute école spécialisée de suisse occidentale | HES-SO | 1998-04-01 | 1998-04-01 |
 | [416.634.1](416.634.1%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20suisse%20occidentale%20%28HES-SO%29.md) | Concordat intercantonal créant une Haute école spécialisée de suisse occidentale (HES-SO) |  | 1998-04-01 | 1998-04-01 |
 | [416.640](416.640%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée (orientation éducation précoce spécialisée et orientation enseignement spécialisé) |  | 1999-01-01 | 1999-01-01 |
+| [416.641](416.641%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Règlement concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées |  | 1999-08-01 | 1999-08-01 |
+| [416.642](416.642%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20dipl%C3%B4mes%20d%27enseignement%20du%20degr%C3%A9%20primaire%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes des diplômes d'enseignement du degré primaire, du degré secondaire I et pour les écoles de maturité |  | 1999-08-01 | 1999-08-01 |
