@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
@@ -14,4 +14,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [811.011](811.011%20Ordonnance%20sur%20les%20droits%20et%20les%20devoirs%20des%20patients%20et%20patientes%20et%20des%20professionnels%E2%80%A6.md) | Ordonnance sur les droits et les devoirs des patients et patientes et des professionnels et professionnelles de la santé | Ordonnance sur les patients et les professionnels de la santé, OPat | 2003-01-01 | 2003-01-01 |
 | [811.06](811.06%20Ordonnance%20sur%20l%27euthanasie%20et%20le%20diagnostic%20de%20la%20mort.md) | Ordonnance sur l'euthanasie et le diagnostic de la mort |  | 1997-09-01 | 1997-09-01 |
