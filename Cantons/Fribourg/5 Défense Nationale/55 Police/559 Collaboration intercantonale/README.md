@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [559.2](559.2%20Convention%20sur%20les%20frais%20d%E2%80%99interventions%20de%20police%20extracantonales%20selon%20l%E2%80%99article%2016%E2%80%A6%20%28IKAPOL%29.md) | Convention sur les frais d’interventions de police extracantonales selon l’article 16 de la Constitution fédérale | IKAPOL | 1981-05-04 | 1981-05-04 |
 | [559.5](559.5%20Convention%20relative%20aux%20transports%20de%20police.md) | Convention relative aux transports de police |  | 1910-01-01 | 1910-01-01 |
