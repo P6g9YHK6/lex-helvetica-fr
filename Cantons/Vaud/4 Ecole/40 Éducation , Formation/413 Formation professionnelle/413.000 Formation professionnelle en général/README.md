@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [413.055.1](413.055.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20Prix%20Banque%20Cantonale%20Vaudoise%20en%20faveur%20des%20apprentis%20%28AF-BCVA%29.md) | Arrêté instituant un Fonds "Prix Banque Cantonale Vaudoise" en faveur des apprentis | AF-BCVA | 1996-03-06 | 1996-03-06 |
 | [413.057.1](413.057.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20de%20l%27Ecole%20professionnelle%20EPSIC%2C%20Lausanne%20%28AF-EPSIC%29.md) | Arrêté instituant un Fonds d'encouragement de l'Ecole professionnelle EPSIC, Lausanne | AF-EPSIC | 1994-01-05 | 1994-01-05 |
 | [413.059.1](413.059.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20du%20Centre%20d%27enseignement%20professionnel%E2%80%A6%20%28CEPNV%2C%20AF-CEPNV%29.md) | Arrêté instituant un Fonds d'encouragement du Centre d'enseignement professionnel du Nord vaudois, Yverdon-les- Bains (CEPNV) | AF-CEPNV | 1996-03-06 | 1996-03-06 |
+| [413.061.1](413.061.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20du%20Centre%20d%27enseignement%20professionnel%E2%80%A6%20%28CEPM%2C%20AF-CEPM%29.md) | Arrêté instituant un Fonds d'encouragement du Centre d'enseignement professionnel de Morges (CEPM) | AF-CEPM | 2002-09-23 | 2002-09-23 |
 | [413.063.1](413.063.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20de%20l%27Ecole%20professionnelle%20de%20Payerne%20%28AF-EPP%29.md) | Arrêté instituant un Fonds d'encouragement de l'Ecole professionnelle de Payerne | AF-EPP | 1997-04-30 | 1997-04-30 |
 | [413.065.1](413.065.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20de%20l%27Ecole%20technique%2C%20Ecole%20des%20m%C3%A9tiers%E2%80%A6%20%28ETML%2C%20AF-ETML%29.md) | Arrêté instituant un Fonds d'encouragement de l'Ecole technique, Ecole des métiers, Lausanne (ETML) | AF-ETML | 1996-03-06 | 1996-03-06 |
 | [413.067.1](413.067.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20de%20l%27Ecole%20de%20couture%2C%20Lausanne%20%28ECL%2C%20AF-ECL%29.md) | Arrêté instituant un Fonds d'encouragement de l'Ecole de couture, Lausanne (ECL) | AF-ECL | 1996-03-06 | 1996-03-06 |
