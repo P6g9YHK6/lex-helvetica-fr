@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [810.12](810.12%20Ordonnance%20sur%20les%20autorisations%20d%27exploiter%20un%20%C3%A9tablissement%20ou%20une%20institution%20sanitaire.md) | Ordonnance sur les autorisations d'exploiter un établissement ou une institution sanitaire |  | 1996-12-01 | 1996-12-01 |
 | [810.8](810.8%20Loi%20sur%20l%27organisation%20des%20secours%20%28LOSS%29.md) | Loi sur l'organisation des secours | LOSS | 1996-12-01 | 1996-12-01 |
