@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [K 1 15.16](K%201%2015.16%20R%C3%A8glement%20relatif%20au%20d%C3%A9compte%20des%20frais%20pour%20les%20vaccinations%20publiques%20et%20gratuites%20%28RDFVG%29.md) | Règlement relatif au décompte des frais pour les vaccinations publiques et gratuites | RDFVG | 1986-02-13 | 1986-02-13 |
 | [K 1 15.24](K%201%2015.24%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20sanitaire%20des%20piscines%20et%20bains%20publics%20%28RCSBP%29.md) | Règlement relatif au contrôle sanitaire des piscines et bains publics | RCSBP | 1994-01-01 | 1994-01-01 |
 | [K 1 15.28](K%201%2015.28%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20les%20services%20de%20bact%C3%A9riologie%E2%80%A6.md) | Règlement fixant le tarif applicable aux analyses effectuées par les services de bactériologie et de virologie |  | 1994-01-01 | 1994-01-01 |
+| [K 1 21](K%201%2021%20Loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%27efficacit%C3%A9%20des%20transports%20sanitaires%20urgents%20%28LTSU%29.md) | Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents | LTSU | 2001-09-01 | 2001-09-01 |
 | [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%E2%80%99efficacit%C3%A9%E2%80%A6%20%28RTSU%29.md) | Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents | RTSU | 2001-07-01 | 2001-07-01 |
 | [K 1 25.01](K%201%2025.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%E2%80%A6.md) | Règlement d'exécution de la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques |  | 1994-01-01 | 1994-01-01 |
 | [K 1 30.04](K%201%2030.04%20R%C3%A8glement%20sur%20l%27office%20de%20coordination%20et%20d%27information%20pour%20personnes%20handicap%C3%A9es%E2%80%A6.md) | Règlement sur l'office de coordination et d'information pour personnes handicapées et sur la commission consultative pour la déficience mentale |  | 1994-01-01 | 1994-01-01 |
