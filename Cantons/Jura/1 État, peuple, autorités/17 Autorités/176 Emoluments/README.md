@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [176.112](176.112%20D%C3%A9cret%20concernant%20la%20perception%20et%20mise%20en%20compte%20d%E2%80%99%C3%A9moluments%2C%20peines%20p%C3%A9cuniaires%2C%20amendes%20et%20frais%E2%80%A6.md) | Décret concernant la perception et mise en compte d’émoluments, peines pécuniaires, amendes et frais par les autorités administratives et judiciaires, ainsi que le versement et la mise en compte d’avances de frais de I’Etat |  | 1979-01-01 | 1979-01-01 |
+| [176.213](176.213%20D%C3%A9cret%20fixant%20les%20taxes%20per%C3%A7ues%20en%20mati%C3%A8re%20de%20police%20des%20%C3%A9trangers.md) | Décret fixant les taxes perçues en matière de police des étrangers |  | 1985-01-01 | 1985-01-01 |
 | [176.411](176.411%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20pour%20la%20d%C3%A9livrance%2C%20le%20renouvellement%20et%20l%E2%80%99annulation%20des%20actes%E2%80%A6.md) | Décret fixant les émoluments pour la délivrance, le renouvellement et l’annulation des actes d’origine |  | 1984-07-01 | 1984-07-01 |
 | [176.412](176.412%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20communaux%20en%20mati%C3%A8re%20de%20contr%C3%B4le%20des%20habitants.md) | Décret fixant les émoluments communaux en matière de contrôle des habitants |  | 1979-01-01 | 1979-01-01 |
 | [176.421](176.421%20D%C3%A9cret%20concernant%20les%20%C3%A9moluments%20de%20l%27autorit%C3%A9%20de%20protection%20de%20l%27enfant%20et%20de%20l%27adulte.md) | Décret concernant les émoluments de l'autorité de protection de l'enfant et de l'adulte |  | 1979-01-01 | 1979-01-01 |
