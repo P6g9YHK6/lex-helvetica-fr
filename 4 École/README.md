@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [41](41%20%C3%89cole/) | École | <details><summary>3 actes, voir le contenu</summary>📂 <a href="41%20%C3%89cole/414%20Haute%20%C3%A9cole/">414</a> Haute école (3)</details> |
+| [41](41%20%C3%89cole/) | École | <details><summary>4 actes, voir le contenu</summary>📂 <a href="41%20%C3%89cole/411%20%C3%89cole%20primaire/">411</a> École primaire (1)<br>📂 <a href="41%20%C3%89cole/414%20Haute%20%C3%A9cole/">414</a> Haute école (3)</details> |
 | [45](45%20Protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20animaux/) | Protection de la nature, du paysage et des animaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="45%20Protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20animaux/451.41%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20deux%20conventions%20de%20l%27UNESCO%20en%20mati%C3%A8re%20de%20protection%20du%20patrimoine%E2%80%A6.md">451.41</a> Arrêté fédéral du 19 juin 1975 approuvant deux conventions de l&#x27;UNESCO en matière de protection du patrimoine culturel et naturel et de conservation des zones humides</details> |
