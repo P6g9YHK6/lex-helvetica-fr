@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Domaines
 
@@ -23,6 +23,7 @@
 | [0.974.218.9](0.974.218.9%20Accord%20de%20Coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20de%20Bolivie%20%281973%29.md) | Accord de Coopération technique et scientifique du 30 novembre 1973 entre la Confédération suisse et la République de Bolivie |  | 1975-09-15 | 1975-09-15 ([RO 1975 2448](https://fedlex.data.admin.ch/eli/oc/1975/2448_2448_2448)) |
 | [0.974.219.8](0.974.219.8%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20F%C3%A9d%C3%A9rative%20du%20Br%C3%A9sil%20%281968%29.md) | Accord de coopération technique et scientifique du 26 avril 1968 entre la Confédération suisse et la République Fédérative du Brésil |  | 1969-08-26 | 1969-08-26 ([RO 1969 1101](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.221.61](0.974.221.61%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20de%20Haute-Volta%20%281978%29.md) | Accord de coopération technique des 20 juin/22 septembre 1978 entre la Confédération suisse et la République de Haute-Volta |  | 1981-02-25 | 1981-02-25 ([RO 1981 440](https://fedlex.data.admin.ch/eli/oc/1981/440_440_440)) |
+| [0.974.223.4](0.974.223.4%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20du%20Cap-Vert%20%281987%29.md) | Accord de coopération technique du 24 février 1987 entre la Confédération suisse et la République du Cap-Vert |  | 1987-02-24 | 1987-02-24 ([RO 1988 786](https://fedlex.data.admin.ch/eli/oc/1988/786_786_786)) |
 | [0.974.224.5](0.974.224.5%20Accord-cadre%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20la%20R%C3%A9publique%20du%20Chili%20%281968%29.md) | Accord-cadre de coopération scientifique et technique du 5 décembre 1968 entre la Confédération suisse et la République du Chili |  | 1969-10-02 | 1969-10-02 ([RO 1969 1111](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.226.3](0.974.226.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20de%20Colombie%20%281967%29.md) | Accord de coopération technique et scientifique du 1<sup>er</sup> février 1967 entre la Confédération suisse et la République de Colombie |  | 1969-11-15 | 1969-11-15 ([RO 1970 242](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
 | [0.974.228.5](0.974.228.5%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20du%20Costa%20Rica%20%281971%29.md) | Accord de coopération technique et scientifique du 17 novembre 1971 entre la Confédération suisse et la République du Costa Rica |  | 1972-09-04 | 1972-09-04 ([RO 1972 3155](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
