@@ -3,29 +3,29 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20030401/fr"
-version_date: "2003-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040101/fr"
+version_date: "2004-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
 source_format: "doc"
 ---
 
-¶[^preface-1]
+[^preface-1]¶
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 18 mars 2003)
+du 10 décembre 1907 (Etat le 2 décembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’article 64 de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 28 mai 1904[^preamble-3],
+vu l’art. 64 de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 28 mai 1904[^preamble-3],
 
 décrète:
 
 Code civil suisse
 
-[^preface-1]: RO 24 245, 27 200 et RS 2 3
+[^preface-1]: ¶ RO 24 245, 27 200 et RS 2 3
 [^preamble-1]: [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122 de la cst. du 18 avril 1999 (RS 101)
 [^preamble-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 [^preamble-3]: FF 1904 IV 1, 1907 VI 402
@@ -256,9 +256,7 @@ Le séjour dans une localité en vue d’y fréquenter les écoles, ou le fait d
 
 ##### B. Protection de la personnalité
 
-###### I. Contre des engagements excessifs[^i_contre_des_engagements_excessifs-1]
-
-[^i_contre_des_engagements_excessifs-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
+###### I. Contre des engagements excessifs
 
 ###### Art. 27 <a id="art-27"></a>
 
@@ -753,7 +751,7 @@ Les associations qui ne peuvent acquérir la personnalité ou qui ne l’ont pas
 
 ###### Art. 63 <a id="art-63"></a>
 
-<sup>1</sup> Les articles suivants sont applicables, si les statuts ne renferment pas de règles concernant l’organisation de l’association et ses rapports avec les sociétaires.
+<sup>1</sup> Les s suivants sont applicables, si les statuts ne renferment pas de règles concernant l’organisation de l’association et ses rapports avec les sociétaires.
 
 <sup>2</sup> Les statuts ne peuvent déroger aux règles dont l’application a lieu en vertu d’une disposition impérative de la loi.
 
@@ -983,7 +981,7 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 
 ###### Art. 89bis[^art_89bis-1] <a id="art-89bis"></a>
 
-<sup>1</sup> Les institutions de prévoyance en faveur du personnel constituées sous forme de fondations en vertu de l’article 331 du code des obligations[^art_89bis-2] sont en outre régies par les dispositions suivantes.[^art_89bis-3]
+<sup>1</sup> Les institutions de prévoyance en faveur du personnel constituées sous forme de fondations en vertu de l’art. 331 du code des obligations[^art_89bis-2] sont en outre régies par les dispositions suivantes.[^art_89bis-3]
 
 <sup>2</sup> Les organes de la fondation doivent donner aux bénéficiaires les renseignements nécessaires sur l’organisation, l’activité et la situation financière de la fondation.
 
@@ -993,7 +991,7 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 
 <sup>5</sup> Les bénéficiaires peuvent exiger en justice des prestations de la fondation, lorsqu’ils lui ont versé des contributions ou que les dispositions régissant la fondation leur donnent un droit à des prestations.
 
-<sup>6</sup> Les fondations de prévoyance en faveur du personnel, dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité, sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982[^art_89bis-6] sur la prévoyance professionnelle vieillesse, survivants et invalidité: articles 52 (responsabilité), 53 (contrôle), 56, 1er alinéa, lettre c, et 2e à 5e alinéas, 56*a*, 57 et 59 (fonds de garantie), 61 et 62 (surveillance), 71 (administration de la fortune), 73 et 74 (contentieux) et 75 à 79 (dispositions pénales).[^art_89bis-7]
+<sup>6</sup> Les fondations de prévoyance en faveur du personnel, dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité, sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982[^art_89bis-6] sur la prévoyance professionnelle vieillesse, survivants et invalidité: art. 52 (responsabilité), 53 (contrôle), 56, al. 1, let. c, et al. 2 à 5, 56*a*, 57 et 59 (fonds de garantie), 61 et 62 (surveillance), 71 (administration de la fortune), 73 et 74 (contentieux) et 75 à 79 (dispositions pénales).[^art_89bis-7]
 
 [^art_89bis-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 [^art_89bis-2]: RS 220
@@ -2943,7 +2941,7 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 <sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution; il règle en outre, s’agissant des conditions d’autorisation et de la surveillance, la collaboration avec les autorités cantonales compétentes en matière de placement d’enfants en vue d’adoption.
 
-<sup>4</sup> Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours à la commission de recours en matière d’activité d'intermédiaire en vue d’adoption.
+<sup>4</sup> Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours à la commission de recours en matière d’activité d’intermédiaire en vue d’adoption.
 
 [^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
@@ -3087,9 +3085,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 ###### D. Action
 
-###### I. Qualité pour agir[^i_qualité_pour_agir-1]
-
-[^i_qualité_pour_agir-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
+###### I. Qualité pour agir
 
 ###### Art. 279[^art_279-1] <a id="art-279"></a>
 
@@ -3522,9 +3518,7 @@ L’autorité tutélaire prononce le retrait de l’autorité parentale:
 
 ###### VI. Procédure
 
-###### 1. En général[^1_en_général-1]
-
-[^1_en_général-1]: Nouvelle teneur selon le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981 (RO 1980 31 35; FF 1977 III 1).
+###### 1. En général
 
 ###### Art. 314[^art_314-1] <a id="art-314"></a>
 
@@ -3550,9 +3544,7 @@ La procédure est réglée par la législation cantonale, sous réserve des pres
 
 ###### VII. For et compétence
 
-###### 1. En général[^1_en_général-2]
-
-[^1_en_général-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+###### 1. En général
 
 ###### Art. 315[^art_315-1] <a id="art-315"></a>
 
@@ -3781,9 +3773,7 @@ Dès que l’autorité parentale ou l’administration des père et mère prend 
 
 ###### B. Effets
 
-###### I. Ordre intérieur[^i_ordre_intérieur-1]
-
-[^i_ordre_intérieur-1]: Dans les textes allemand "Hausordnung und Fürsorge" et italien "ordine interno et cura".
+###### I. Ordre intérieur
 
 ###### Art. 332 <a id="art-332"></a>
 
@@ -3793,7 +3783,7 @@ Dès que l’autorité parentale ou l’administration des père et mère prend 
 
 <sup>3</sup> Le chef de famille veille à la conservation et à la sûreté de leurs effets avec la même diligence que s’il s’agissait des siens propres.
 
-###### II. Responsabilité
+###### II. Respon- sabilité
 
 ###### Art. 333 <a id="art-333"></a>
 
@@ -4495,9 +4485,7 @@ Si des entreprises commerciales, industrielles ou autres font partie du patrimoi
 
 ###### 1. Mineurs
 
-###### a. En général[^a_en_général-1]
-
-[^a_en_général-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11).
+###### a. En général
 
 ###### Art. 405 <a id="art-405"></a>
 
@@ -4527,7 +4515,7 @@ Si des entreprises commerciales, industrielles ou autres font partie du patrimoi
 
 [^art_406-1]: Nouvelle teneur selon le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981 (RO 1980 31 35; FF 1977 III 1).
 
-###### II. Représentation
+###### II. Représen- tation
 
 ###### 1. En général
 
@@ -4780,7 +4768,7 @@ Le tuteur et les membres des autorités de tutelle sont tenus d’observer, dans
 
 <sup>2</sup> …[^art_431-3]
 
-[^art_431-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11).
+[^art_431-1]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
 [^art_431-2]: Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
 [^art_431-3]: Abrogé par le ch. I 1de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093).
 
@@ -5042,11 +5030,11 @@ Parmi les parents, les derniers héritiers sont les grands-parents et leur post�
 
 [^art_460-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
 
+##### B. Le conjoint survivant
+
 ###### Art. 461[^art_461-1] <a id="art-461"></a>
 
 [^art_461-1]: Abrogé par le ch. I 2 de la LF du 25 juin 1976 (RO 1977 237; FF 1974 II 1). Voir toutefois l’art. 12a du tit. fin.
-
-##### B. Le conjoint survivant
 
 ###### Art. 462[^art_462-1] <a id="art-462"></a>
 
@@ -5279,7 +5267,7 @@ L’héritier réservataire peut être déshérité par disposition pour cause d
 
 Le disposant peut désigner une ou plusieurs personnes qui recueilleront la succession ou le legs si l’héritier ou le légataire prédécède ou répudie.
 
-###### F. Substitutions fidéicommissaires
+###### F. Substitutions fidéicommis- saires
 
 ###### I. Désignation des appelés
 
@@ -5589,9 +5577,7 @@ Les libéralités par testament ou pacte successoral ne sont point annulées si,
 
 ###### II. Vices de forme
 
-###### 1. En général[^1_en_général-3]
-
-[^1_en_général-3]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4882 4883; FF 1994 III 519, V 594).
+###### 1. En général
 
 ###### Art. 520 <a id="art-520"></a>
 
@@ -6153,7 +6139,7 @@ La répudiation du legs profite à celui qui le doit, si la disposition ne rév�
 
 <sup>3</sup> L’excédent actif est destiné en première ligne à payer les créanciers demandeurs; il sert ensuite à payer les autres créanciers et le solde revient aux héritiers en faveur desquels la répudiation avait eu lieu.
 
-###### VIII. Responsabilité en cas de répudiation
+###### VIII. Respon- sabilité en cas de répudiation
 
 ###### Art. 579 <a id="art-579"></a>
 
@@ -6273,7 +6259,7 @@ La répudiation du legs profite à celui qui le doit, si la disposition ne rév�
 
 <sup>3</sup> Dans tous les cas, les créanciers peuvent faire valoir leurs droits, en tant que ceux-ci sont garantis par des gages grevant les biens de la succession.
 
-###### E. Responsabilité en vertu de cautionnements
+###### E. Respon- sabilité en vertu de cautionne- ments
 
 ###### Art. 591 <a id="art-591"></a>
 
@@ -6325,7 +6311,7 @@ Toute succession dévolue au canton ou à la commune est inventoriée d’office
 
 <sup>1</sup> La liquidation comprend le règlement des affaires courantes du défunt, l’exécution de ses obligations, le recouvrement des créances, l’acquittement des legs dans la mesure de l’actif et, en tant que besoin, la reconnaissance judiciaire de ses droits et de ses engagements, ainsi que la réalisation des biens.
 
-<sup>2</sup> La vente des immeubles du défunt se fait aux enchères publiques, <br>à moins que tous les héritiers ne soient d’accord qu’elle ait lieu de gré <br>à gré.
+<sup>2</sup> La vente des immeubles du défunt se fait aux enchères publiques, à moins que tous les héritiers ne soient d’accord qu’elle ait lieu de gré à gré.
 
 <sup>3</sup> Les héritiers peuvent demander que tout ou partie des objets ou du numéraire qui ne sont pas nécessaires pour liquider la succession leur soient délivrés déjà pendant la liquidation.
 
@@ -6383,7 +6369,7 @@ L’action du légataire se prescrit par dix ans à compter soit du jour où il 
 
 <sup>3</sup> A la demande de l’un des héritiers, l’autorité compétente peut désigner un représentant de la communauté héréditaire jusqu’au moment du partage.
 
-###### II. Responsabilité des héritiers
+###### II. Respon- sabilité des héritiers
 
 ###### Art. 603 <a id="art-603"></a>
 
@@ -6471,7 +6457,7 @@ Les héritiers qui, à l’époque du décès, étaient logés et nourris dans l
 
 <sup>3</sup> Les héritiers conviennent de l’attribution des lots; sinon, les lots sont tirés au sort.
 
-###### III. Attribution et vente de certains biens héréditaires
+###### III. Attribution et vente de certains biens héré- ditaires
 
 ###### Art. 612 <a id="art-612"></a>
 
@@ -6592,7 +6578,7 @@ La reprise et l’imputation des entreprises et des immeubles agricoles sont ré
 
 <sup>2</sup> Les autres dispositions du défunt et les droits dérivant de l’action en réduction demeurent réservés.
 
-###### II. Libéralités excédant la portion héréditaire
+###### II. Libéralités excédant la portion héré- ditaire
 
 ###### Art. 629 <a id="art-629"></a>
 
@@ -6638,7 +6624,7 @@ Les présents d’usage ne sont pas sujets au rapport.
 
 <sup>2</sup> Cet acte n’est valable que s’il est fait en la forme écrite.
 
-###### II. Convention sur parts héréditaires
+###### II. Convention sur parts héré- ditaires
 
 ###### Art. 635 <a id="art-635"></a>
 
@@ -6674,7 +6660,7 @@ Les présents d’usage ne sont pas sujets au rapport.
 
 Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
-###### C. Responsabilité envers les tiers
+###### C. Respon- sabilité envers les tiers
 
 ###### I. Solidarité
 
@@ -6702,9 +6688,7 @@ Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
 ##### A. Eléments du droit de propriété
 
-###### I. En général[^i_en_général-1]
-
-[^i_en_général-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+###### I. En général
 
 ###### Art. 641 <a id="art-641"></a>
 
@@ -7021,9 +7005,7 @@ La dissolution de la propriété de plusieurs sur les entreprises et les immeubl
 
 ###### 4. Glissements de terrain
 
-###### a. En général[^a_en_général-2]
-
-[^a_en_général-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
+###### a. En général
 
 ###### Art. 660 <a id="art-660"></a>
 
@@ -7217,9 +7199,14 @@ Si la valeur des constructions excède évidemment celle du fonds, la partie qui
 
 <sup>1</sup> Si quelqu’un a mis dans son fonds des plantes appartenant à autrui ou ses propres plantes dans le fonds d’un tiers, les intéressés ont les mêmes droits et obligations que dans le cas de constructions élevées avec des matériaux étrangers ou de constructions mobilières.
 
-<sup>2</sup> Il est interdit de constituer un droit de superficie sur des plantes ou des forêts.
+<sup>2</sup> Une servitude correspondant au droit de superficie sur des plantes isolées ou des plantations peut être établie pour dix ans au moins et pour 100 ans au plus.[^art_678-1]
 
-###### V. Responsabilité du propriétaire
+<sup>3</sup> Le propriétaire grevé peut demander le rachat de la servitude avant l’expiration de la durée convenue s’il a conclu avec l’ayant droit un contrat de bail à ferme sur l’utilisation du sol et que ce contrat est résilié. Le juge décide des conséquences pécuniaires en tenant compte de toutes les circonstances.[^art_678-2]
+
+[^art_678-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4121 4122; FF 2002 4395).
+[^art_678-2]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4121 4122; FF 2002 4395).
+
+###### V. Respon- sabilité du propriétaire
 
 ###### Art. 679 <a id="art-679"></a>
 
@@ -7273,7 +7260,7 @@ Celui qui est atteint ou menacé d’un dommage parce qu’un propriétaire exc�
 
 [^art_681b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-###### 4. En cas de copropriété et de droit de superficie
+###### 4. En cas de copropriété et de droit de super- ficie
 
 ###### Art. 682 <a id="art-682"></a>
 
@@ -7544,7 +7531,7 @@ La législation cantonale peut accorder à des voisins ou à d’autres personne
 
 <sup>3</sup> La modification des dispositions prises peut être demandée, si des circonstances nouvelles se produisent.
 
-###### VII. Expropriation
+###### VII. Expro- priation
 
 ###### 1. Des sources
 
@@ -7843,9 +7830,7 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 ###### 1. Publicité et recherches
 
-###### a. En général[^a_en_général-3]
-
-[^a_en_général-3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+###### a. En général
 
 ###### Art. 720 <a id="art-720"></a>
 
@@ -8112,6 +8097,10 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 <sup>1</sup> L’usufruit peut être établi sur des meubles, des immeubles, des droits ou un patrimoine.
 
 <sup>2</sup> Il confère à l’usufruitier, sauf disposition contraire, un droit de jouissance complet sur la chose.
+
+<sup>3</sup> L’usufruit d’un immeuble peut être limité à une partie définie d’un bâtiment ou de l’immeuble.[^art_745-1]
+
+[^art_745-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4121 4122; FF 2002 4395).
 
 ###### II. Constitution de l’usufruit
 
@@ -8415,9 +8404,7 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 ###### C. Droit de superficie
 
-###### I. Objet et immatriculation au registre foncier[^i_objet_et_immatriculation_au_registre_f-1]
-
-[^i_objet_et_immatriculation_au_registre_f-1]: Nouveau titre marginal selon le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965 (RO 1965 449 454; FF 1963 I 993).
+###### I. Objet et immatriculation au registre foncier
 
 ###### Art. 779 <a id="art-779"></a>
 
@@ -10329,9 +10316,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 ##### C. Publicité du registre foncier
 
-###### I. Communication de renseignements et consultation[^i_communication_de_renseignements_et_con-1]
-
-[^i_communication_de_renseignements_et_con-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
+###### I. Communication de renseignements et consultation
 
 ###### Art. 970 <a id="art-970"></a>
 
@@ -10441,7 +10426,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 #### A. Principes généraux
 
-##### I. Non-rétroactivité des lois
+##### I. Non-rétro- activité des lois
 
 ###### Art. 1 <a id="art-1-2"></a>
 
@@ -11292,7 +11277,9 @@ La loi fédérale du 11 avril 1889[^art_58-2] sur la poursuite pour dettes et la
 
 <sup>3</sup> La loi fédérale du 25 juin 1891[^art_59-4] est complétée comme suit:
 
-Art. 7a à 7i ...
+Art. 7a à 7i
+
+…
 
 [^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RS 220).
 [^art_59-2]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
@@ -11935,7 +11922,7 @@ Le conjoint survivant peut demander que les biens entrés de son chef dans la co
 
 ##### C. Communauté réduite
 
-###### I. Avec stipulation de séparation de biens
+###### I. Avec stipu- lation de séparation de biens
 
 ###### Art. 237 <a id="art-237-2"></a>
 
@@ -12075,6 +12062,6 @@ Chaque époux a droit aux revenus de ses biens et au produit de son travail.
 
 <sup>2</sup> Le registre est public; des extraits sont délivrés à quiconque en fait la demande.
 
-<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux. <br>
+<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux.
 
 Table des matières
