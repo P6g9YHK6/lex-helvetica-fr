@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [172.752](172.752%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20%C2%ABV%C3%A9hicules%20lourds%20et%20sp%C3%A9ciaux%20de%20l%27Administration%E2%80%A6%20%28DVLA%29.md) | Décret créant le compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics» | DVLA | 1988-01-26 | 1988-01-26 |
 | [172.76.1](172.76.1%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20la%20pr%C3%A9sentation%20des%20devis%20et%20des%20d%C3%A9comptes%20de%20construction%20de%20b%C3%A2timents%E2%80%A6%20%28APDD%29.md) | Arrêté réglementant la présentation des devis et des décomptes de construction de bâtiments présentés à l'Etat de Vaud | APDD | 1970-01-23 | 1970-01-23 |
 | [172.771](172.771%20D%C3%A9cret%20concernant%20l%27octroi%20d%27un%20droit%20de%20superficie%20%C3%A0%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Vaud%E2%80%A6%20%28DCPC%29.md) | Décret concernant l'octroi d'un droit de superficie à la Caisse de pensions de l'Etat de Vaud pour le bâtiment place de la Cathédrale 5, à Lausanne | DCPC | 1978-11-17 | 1978-11-17 |
 | [172.775](172.775%20D%C3%A9cret%20portant%20%C3%A0%20quarante%20millions%20de%20francs%20le%20plafond%20du%20compte%20sp%C3%A9cial%20destin%C3%A9%E2%80%A6%20%28DAID%29.md) | Décret portant à quarante millions de francs le plafond du compte spécial destiné à l'acquisition d'immeubles ou de droits réels restreints en corrélation avec des plans d'extension | DAID | 1964-09-15 | 1964-09-15 |
