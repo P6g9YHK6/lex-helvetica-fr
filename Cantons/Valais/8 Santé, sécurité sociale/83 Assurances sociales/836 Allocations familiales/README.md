@@ -2,10 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [836.1](836.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20allocations%20familiales%20%28LALAFam%29.md) | Loi d'application de la loi fédérale sur les allocations familiales | LALAFam | 2002-01-01 | 2002-01-01 |
 | [836.100](836.100%20Ordonnance%20cantonale%20sur%20les%20allocations%20familiales%20%28OcAFam%29.md) | Ordonnance cantonale sur les allocations familiales | OcAFam | 1988-01-01 | 1988-01-01 |
+| [836.2](836.2%20Loi%20sur%20les%20allocations%20familiales%20aux%20salari%C3%A9s%20et%20sur%20le%20fonds%20cantonal%20pour%20la%20famille.md) | Loi sur les allocations familiales aux salariés et sur le fonds cantonal pour la famille |  | 2002-01-01 | 2002-01-01 |
