@@ -1,0 +1,12 @@
+# 📂 GE F 2: Séjour et établissements, police des étrangers, recensement
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [F 2 05.01](F%202%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20Conf%C3%A9d%C3%A9r%C3%A9s%20%28RSEC%29.md) | Règlement d'application de la loi sur le séjour et l'établissement des Confédérés | RSEC | 1993-05-25 | 1993-05-25 |
+| [F 2 20](F%202%2020%20Loi%20concernant%20le%20contr%C3%B4le%20de%20la%20population%20%28LCPop%29.md) | Loi concernant le contrôle de la population | LCPop | 1993-05-25 | 1993-05-25 |
