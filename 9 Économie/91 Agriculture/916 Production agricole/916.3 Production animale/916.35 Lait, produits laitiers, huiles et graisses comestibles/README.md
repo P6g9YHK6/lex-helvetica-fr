@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [916.356.111](916.356.111%20Ordonnance%20de%20l%27UCPL%20sur%20le%20versement%20de%20l%27indemnit%C3%A9%20de%20non-ensilage%20aux%20producteurs%20de%20lait%E2%80%A6.md) | Ordonnance de l'UCPL du 10 décembre 1993 sur le versement de l'indemnité de non-ensilage aux producteurs de lait commercial |  | 1993-11-01 | 1998-11-01 ([RO 1998 2684](https://fedlex.data.admin.ch/eli/oc/1998/2684_2684_2684)) |
 | [916.357.331](916.357.331%20Ordonnance%20relative%20%C3%A0%20la%20fabrication%20du%20beurre%20de%20choix%20%C3%A0%20partir%20de%20cr%C3%A8me%20de%20lait%20trait%C3%A9e%E2%80%A6.md) | Ordonnance du 31 mai 1995 relative à la fabrication du beurre de choix à partir de crème de lait traitée thermiquement |  | 1995-07-01 | 1998-11-01 ([RO 1998 2687](https://fedlex.data.admin.ch/eli/oc/1998/2687_2687_2687)) |
 | [916.357.334.1](916.357.334.1%20Ordonnance%20concernant%20la%20fabrication%20de%20%C2%ABLe%20beurre%C2%BB.md) | Ordonnance du 25 mars 1998 concernant la fabrication de «Le beurre» |  | 1998-11-01 | 1998-11-01 ([RO 1998 2689](https://fedlex.data.admin.ch/eli/oc/1998/2689_2689_2689)) |
+| [916.357.334.2](916.357.334.2%20Ordonnance%20sur%20le%20versement%20de%20la%20contribution%20suppl%C3%A9mentaire%20destin%C3%A9e%20%C3%A0%20r%C3%A9duire%20le%20prix%20du%20%C2%ABBeurre%C2%BB.md) | Ordonnance du 23 juin 1998 sur le versement de la contribution supplémentaire destinée à réduire le prix du «Beurre» |  | 1998-11-01 | 1998-11-01 ([RO 1998 2693](https://fedlex.data.admin.ch/eli/oc/1998/2693_2693_2693)) |
