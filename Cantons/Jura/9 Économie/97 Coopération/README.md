@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -25,3 +25,6 @@
 | [971.125](971.125%20Arr%C3%AAt%C3%A9%20relatif%20au%20programme%20de%20soins%20de%20sant%C3%A9%20primaires%20au%20Cameroun.md) | Arrêté relatif au programme de soins de santé primaires au Cameroun |  | 1992-01-01 | 1992-01-01 |
 | [971.126](971.126%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20et%20d%E2%80%99amiti%C3%A9%20entre%20la%20R%C3%A9gion%20de%20Moscou%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération et d’amitié entre la Région de Moscou et la République et Canton du Jura |  | 1992-12-16 | 1992-12-16 |
 | [971.127](971.127%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20entre%20la%20R%C3%A9publique%20de%20Slovaquie%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération entre la République de Slovaquie et la République et Canton du Jura |  | 1992-12-16 | 1992-12-16 |
+| [971.128](971.128%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20et%20d%E2%80%99amiti%C3%A9%20entre%20la%20Communaut%C3%A9%20Autonome%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération et d’amitié entre la Communauté Autonome Basque et la République et Canton du Jura |  | 1993-11-17 | 1993-11-17 |
+| [971.129](971.129%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20Convention%20de%20coop%C3%A9ration%20entre%20le%20Gouvernement%20Basque%E2%80%A6%20%28Cameroun%29.md) | Arrêté portant approbation de la Convention de coopération entre le Gouvernement Basque et la République et Canton du Jura relative au cofinancement d’un projet d’aide en soins de santé primaires dans le Département de la Mefou (Cameroun) |  | 1993-11-17 | 1993-11-17 |
+| [971.130](971.130%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20entre%20le%20D%C3%A9partement%20du%20Haut-Rhin%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération entre le Département du Haut-Rhin et la République et Canton du Jura |  | 1993-11-17 | 1993-11-17 |
