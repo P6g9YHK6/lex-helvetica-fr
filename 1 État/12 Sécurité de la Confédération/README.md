@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [120.1](120.1%20Ordonnance%20concernant%20l%27extension%20du%20devoir%20de%20renseigner%20et%20du%20droit%20de%20communiquer%20d%27autorit%C3%A9s%E2%80%A6.md) | Ordonnance du 7 novembre 2001 concernant l'extension du devoir de renseigner et du droit de communiquer d'autorités, d'offices et d'organisations visant à garantir la sécurité intérieure et extérieure |  | 2001-11-08 | 2001-11-08 ([RO 2001 3039](https://fedlex.data.admin.ch/eli/oc/2001/451)) |
 | [120.2](120.2%20Ordonnance%20sur%20les%20mesures%20visant%20au%20maintien%20de%20la%20s%C3%BBret%C3%A9%20int%C3%A9rieure%20%28OMSI%29.md) | Ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté intérieure (OMSI) | OMSI | 2001-08-01 | 2001-08-01 ([RO 2001 1829](https://fedlex.data.admin.ch/eli/oc/2001/284)) |
 | [120.3](120.3%20Ordonnance%20sur%20le%20syst%C3%A8me%20de%20traitement%20des%20donn%C3%A9es%20relatives%20%C3%A0%20la%20protection%E2%80%A6%20%28Ordonnance%20ISIS%29.md) | Ordonnance du 1<sup>er</sup> décembre 1999 sur le système de traitement des données relatives à la protection de l'Etat (Ordonnance ISIS) |  | 2000-01-01 | 2000-09-01 ([RO 2000 2027](https://fedlex.data.admin.ch/eli/oc/2000/302)) |
 | [120.4](120.4%20Ordonnance%20sur%20les%20contr%C3%B4les%20de%20s%C3%A9curit%C3%A9%20relatifs%20aux%20personnes%20%28OCSP%29.md) | Ordonnance du 20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes (OCSP) | OCSP | 1999-02-01 | 1999-02-01 ([RO 1999 655](https://fedlex.data.admin.ch/eli/oc/1999/97)) |
