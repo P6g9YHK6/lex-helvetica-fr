@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [910.1](910.1%20Loi%20sur%20l%27agriculture%20%28Loi%20sur%20l%27agriculture%2C%20LcAgr%29.md) | Loi sur l'agriculture | Loi sur l'agriculture, LcAgr | 1996-01-01 | 1996-01-01 |
 | [913.100](913.100%20Ordonnance%20sur%20les%20structures%20agricoles.md) | Ordonnance sur les structures agricoles |  | 1997-01-01 | 1997-01-01 |
 | [913.106](913.106%20R%C3%A8glement%20de%20base%20fixant%20le%20mode%20de%20calcul%20de%20la%20subvention%20diff%C3%A9rentielle.md) | Règlement de base fixant le mode de calcul de la subvention différentielle |  | 1993-01-01 | 1993-01-01 |
+| [913.107](913.107%20R%C3%A8glement%20fixant%20le%20mode%20de%20calcul%20de%20la%20subvention%20diff%C3%A9rentielle%20pour%20les%20travaux%20d%27am%C3%A9liorations%E2%80%A6.md) | Règlement fixant le mode de calcul de la subvention différentielle pour les travaux d'améliorations foncières |  | 1997-03-05 | 1997-03-05 |
 | [915.100](915.100%20R%C3%A8glement%20concernant%20l%27examen%20de%20capacit%C3%A9%20dans%20la%20profession%20d%27agriculteur%20pour%20les%20%C3%A9l%C3%A8ves%20ayant%E2%80%A6.md) | Règlement concernant l'examen de capacité dans la profession d'agriculteur pour les élèves ayant suivi l'ECA de Châteauneuf |  | 1983-05-18 | 1983-05-18 |
 | [915.101](915.101%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20pour%20agriculteurs%20%C3%A0%20l%27%C3%A9cole%E2%80%A6.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage pour agriculteurs à l'école d'agriculture de Viège |  | 1994-12-07 | 1994-12-07 |
 | [915.102](915.102%20R%C3%A8glement%20concernant%20l%27examen%20d%27apprentissage%20en%20viticulture.md) | Règlement concernant l'examen d'apprentissage en viticulture |  | 1983-05-18 | 1983-05-18 |
