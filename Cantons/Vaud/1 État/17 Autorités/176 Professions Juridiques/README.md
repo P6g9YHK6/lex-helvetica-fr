@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [177](177%20Avocats/) | Avocats | <details><summary>1 actes, voir le contenu</summary>📄 <a href="177%20Avocats/177.11.3%20Tarif%20des%20honoraires%20d%27avocat%20dus%20%C3%A0%20titre%20de%20d%C3%A9pens%20%28TAv%29.md">177.11.3</a> Tarif des honoraires d&#x27;avocat dus à titre de dépens</details> |
-| [179](179%20Autres%20professions%20juridiques/) | Autres professions juridiques | <details><summary>2 actes, voir le contenu</summary>📄 <a href="179%20Autres%20professions%20juridiques/179.11.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20profession%20d%27agent%20d%27affaires%20brevet%C3%A9%20%28ALPAg%29.md">179.11.1</a> Arrêté relatif à l&#x27;application de la loi du 20 mai 1957 sur la profession d&#x27;agent d&#x27;affaires breveté<br>📄 <a href="179%20Autres%20professions%20juridiques/179.11.3%20Tarif%20des%20honoraires%20d%27agent%20d%27affaires%20brevet%C3%A9%20dus%20%C3%A0%20titre%20de%20d%C3%A9pens%20%28TAg%29.md">179.11.3</a> Tarif des honoraires d&#x27;agent d&#x27;affaires breveté dus à titre de dépens</details> |
+| [179](179%20Autres%20professions%20juridiques/) | Autres professions juridiques | <details><summary>3 actes, voir le contenu</summary>📄 <a href="179%20Autres%20professions%20juridiques/179.11.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20profession%20d%27agent%20d%27affaires%20brevet%C3%A9%20%28ALPAg%29.md">179.11.1</a> Arrêté relatif à l&#x27;application de la loi du 20 mai 1957 sur la profession d&#x27;agent d&#x27;affaires breveté<br>📄 <a href="179%20Autres%20professions%20juridiques/179.11.3%20Tarif%20des%20honoraires%20d%27agent%20d%27affaires%20brevet%C3%A9%20dus%20%C3%A0%20titre%20de%20d%C3%A9pens%20%28TAg%29.md">179.11.3</a> Tarif des honoraires d&#x27;agent d&#x27;affaires breveté dus à titre de dépens<br>📄 <a href="179%20Autres%20professions%20juridiques/179.11.4%20R%C3%A8glement%20concernant%20les%20%C3%A9preuves%20pour%20l%27obtention%20du%20brevet%20de%20capacit%C3%A9%20d%27agent%20d%27affaires%E2%80%A6%20%28REAg%29.md">179.11.4</a> Règlement concernant les épreuves pour l&#x27;obtention du brevet de capacité d&#x27;agent d&#x27;affaires breveté</details> |
 
 ## Actes
 
