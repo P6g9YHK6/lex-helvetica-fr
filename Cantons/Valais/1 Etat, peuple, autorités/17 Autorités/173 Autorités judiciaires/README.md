@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [173.105](173.105%20R%C3%A8glement%20fixant%20la%20contribution%20des%20communes%20aux%20frais%20d%27installation%20et%20de%20fonctionnement%E2%80%A6%20%28ReCC%29.md) | Règlement fixant la contribution des communes aux frais d'installation et de fonctionnement des tribunaux et des offices du ministère public | ReCC | 1980-09-05 | 1980-09-05 |
 | [173.12](173.12%20Loi%20concernant%20le%20traitement%20des%20autorit%C3%A9s%20judiciaires%20et%20des%20repr%C3%A9sentants%20du%20minist%C3%A8re%20public.md) | Loi concernant le traitement des autorités judiciaires et des représentants du ministère public |  | 1996-01-01 | 1996-01-01 |
+| [173.122](173.122%20R%C3%A8glement%20concernant%20la%20r%C3%A9vision%20du%20concept%20salarial%20des%20greffiers.md) | Règlement concernant la révision du concept salarial des greffiers |  | 1996-01-01 | 1996-01-01 |
