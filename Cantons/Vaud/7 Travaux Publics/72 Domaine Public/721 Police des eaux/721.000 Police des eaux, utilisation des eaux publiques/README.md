@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [721.01.2](721.01.2%20Arr%C3%AAt%C3%A9%20relatif%20au%20personnel%20d%27entretien%20des%20corrections%20fluviales%20%28APECF%29.md) | Arrêté relatif au personnel d'entretien des corrections fluviales | APECF | 1966-04-22 | 1966-04-22 |
+| [721.01.3](721.01.3%20Arr%C3%AAt%C3%A9%20sur%20l%27acc%C3%A8s%20aux%20surfaces%20gel%C3%A9es%20des%20lacs%20et%20cours%20d%27eau%20d%C3%A9pendant%20du%20domaine%20public%20%28ASGDP%29.md) | Arrêté sur l'accès aux surfaces gelées des lacs et cours d'eau dépendant du domaine public | ASGDP | 1991-07-01 | 1991-07-01 |
 | [721.03](721.03%20Loi%20r%C3%A9glant%20l%27occupation%20et%20l%27exploitation%20des%20eaux%20souterraines%20d%C3%A9pendant%20du%20domaine%20public%E2%80%A6%20%28LESDP%29.md) | Loi réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal | LESDP | 1948-05-12 | 1948-05-12 |
 | [721.05.1](721.05.1%20Arr%C3%AAt%C3%A9%20sur%20les%20autorisations%20de%20pompage%20pour%20l%27arrosage%20%28AAPA%29.md) | Arrêté sur les autorisations de pompage pour l'arrosage | AAPA | 1977-03-18 | 1977-03-18 |
