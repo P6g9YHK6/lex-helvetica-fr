@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [411](411%20Ecole%20enfantine/) | Ecole enfantine - Ecole primaire - Ecole du cycle d'orientation | <details><summary>2 actes, voir le contenu</summary>📂 <a href="411%20Ecole%20enfantine/411.2%20Ecole%20primaire/">411.2</a> Ecole primaire (2)</details> |
+| [411](411%20Ecole%20enfantine/) | Ecole enfantine - Ecole primaire - Ecole du cycle d'orientation | <details><summary>3 actes, voir le contenu</summary>📂 <a href="411%20Ecole%20enfantine/411.0%20Dispositions%20g%C3%A9n%C3%A9rales/">411.0</a> Dispositions générales (1)<br>📂 <a href="411%20Ecole%20enfantine/411.2%20Ecole%20primaire/">411.2</a> Ecole primaire (2)</details> |
 | [415](415%20Personnel%20enseignant/) | Personnel enseignant | <details><summary>1 actes, voir le contenu</summary>📂 <a href="415%20Personnel%20enseignant/415.4%20Traitements/">415.4</a> Traitements (1)</details> |
 | [416](416%20Coordination%20scolaire/) | Coordination scolaire | <details><summary>1 actes, voir le contenu</summary>📄 <a href="416%20Coordination%20scolaire/416.1%20Concordat%20sur%20la%20coordination%20scolaire.md">416.1</a> Concordat sur la coordination scolaire</details> |
