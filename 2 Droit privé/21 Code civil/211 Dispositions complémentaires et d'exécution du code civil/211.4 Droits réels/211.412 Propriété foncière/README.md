@@ -1,0 +1,11 @@
+# 📂 RS 211.412: Propriété foncière
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [211.412.4](211.412.4%20Acquisition%20d%27immeubles%20par%20des%20personnes%20domicili%C3%A9es%E2%80%A6/) | Acquisition d'immeubles par des personnes domiciliées à l'étranger | <details><summary>1 actes, voir le contenu</summary>📄 <a href="211.412.4%20Acquisition%20d%27immeubles%20par%20des%20personnes%20domicili%C3%A9es%E2%80%A6/211.412.411%20Ordonnance%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%A9tranger%20%28OAIE%29.md">211.412.411</a> Ordonnance du 1&lt;sup&gt;er&lt;/sup&gt; octobre 1984 sur l&#x27;acquisition d&#x27;immeubles par des personnes à l&#x27;étranger (OAIE)</details> |
