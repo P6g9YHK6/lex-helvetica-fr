@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Domaines
 
@@ -32,6 +32,7 @@
 | [0.142.113.271](0.142.113.271%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281888%29.md) | Traité d'amitié, d'établissement et de commerce du 22 juin 1888 entre la Suisse et la République de l'Équateur |  | 1889-10-21 | 1889-10-21 ([RO 11 195](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Espagne%20%281879%29.md) | Convention d'établissement du 14 novembre 1879 entre la Suisse et l'Espagne |  | 1880-05-25 | 1880-05-25 ([RO 5 86](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.411](0.142.113.411%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20l%27%C3%89thiopie%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié et de commerce du 24 mai 1933 entre la Suisse et l'Éthiopie (avec prot. fin.) |  | 1934-09-21 | 1934-09-21 ([RO 50 644](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
+| [0.142.113.451](0.142.113.451%20Trait%C3%A9%20avec%20la%20Finlande%20concernant%20le%20traitement%20des%20ressortissants%20et%20des%20soci%C3%A9t%C3%A9s%E2%80%A6%20%28avec%20prot.%20add.%29.md) | Traité du 7 mai 1935 entre la Suisse et la Finlande concernant le traitement des ressortissants et des sociétés, coopératives et associations de l'autre pays (avec prot. add.) |  | 1936-01-28 | 1936-01-28 ([RO 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.491](0.142.113.491%20Trait%C3%A9%20sur%20l%27%C3%A9tablissement%20des%20Fran%C3%A7ais%20en%20Suisse%20et%20des%20Suisses%20en%20France%20%281882%29.md) | Traité du 23 février 1882 sur l'établissement des Français en Suisse et des Suisses en France |  | 1882-05-16 | 1882-05-16 ([RO 6 362](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
 | [0.142.113.721](0.142.113.721%20Convention%20d%27%C3%A9tablissement%20et%20de%20protection%20juridique%20avec%20la%20Gr%C3%A8ce%20%281927%29.md) | Convention d'établissement et de protection juridique du 1<sup>er</sup> décembre 1927 entre la Suisse et la Grèce |  | 1928-11-30 | 1928-11-30 ([RO 44 866](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.361](0.142.114.361%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27Empire%20de%20Perse%20%28Iran%29%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec prot. fin.) |  | 1935-06-01 | 1935-06-01 ([RO 51 422](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
