@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
+![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [0.741.10](0.741.10%20Convention%20sur%20la%20circulation%20routi%C3%A8re%20%281968%29.md) | Convention du 8 novembre 1968 sur la circulation routière (avec annexes) |  | 1992-12-11 | 2004-06-21 ([RO 2004 4111](https://fedlex.data.admin.ch/eli/oc/2004/602)) |
 | [0.741.101](0.741.101%20Accord%20europ%C3%A9en%20compl%C3%A9tant%20la%20Convention%20sur%20la%20circulation%20routi%C3%A8re%20ouverte%20%C3%A0%20la%20signature%E2%80%A6%20%281971%29.md) | Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe) |  | 1992-12-11 | 2004-06-25 ([RO 2005 1233](https://fedlex.data.admin.ch/eli/oc/2005/179)) |
 | [0.741.11](0.741.11%20Convention%20internationale%20relative%20%C3%A0%20la%20circulation%20automobile%20%281926%29.md) | Convention internationale du 24 avril 1926 relative à la circulation automobile (avec annexes) |  | 1931-10-21 | 1931-10-21 ([RO 46 741](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
+| [0.741.16](0.741.16%20Convention%20europ%C3%A9enne%20sur%20les%20effets%20internationaux%20de%20la%20d%C3%A9ch%C3%A9ance%20du%20droit%20de%20conduire%20un%E2%80%A6%20%281976%29.md) | Convention européenne du 3 juin 1976 sur les effets internationaux de la déchéance du droit de conduire un véhicule à moteur (avec annexe) |  | 1983-04-28 | 2004-07-12 ([RO 2004 4143](https://fedlex.data.admin.ch/eli/oc/2004/615)) |
 | [0.741.20](0.741.20%20Convention%20sur%20la%20signalisation%20routi%C3%A8re%20%281968%29.md) | Convention du 8 novembre 1968 sur la signalisation routière (avec annexes) |  | 1992-12-11 | 2004-06-21 ([RO 2004 4113](https://fedlex.data.admin.ch/eli/oc/2004/603)) |
 | [0.741.201](0.741.201%20Accord%20europ%C3%A9en%20compl%C3%A9tant%20la%20Convention%20sur%20la%20signalisation%20routi%C3%A8re%20ouverte%20%C3%A0%20la%20signature%E2%80%A6%20%281971%29.md) | Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe) |  | 1992-12-11 | 2004-06-15 ([RO 2004 3989](https://fedlex.data.admin.ch/eli/oc/2004/575)) |
 | [0.741.201.2](0.741.201.2%20Protocole%20sur%20les%20marques%20routi%C3%A8res%2C%20additionnel%20%C3%A0%20l%27Accord%20europ%C3%A9en%20compl%C3%A9tant%20la%20Convention%E2%80%A6%20%281973%29.md) | Protocole du 1<sup>er</sup> mars 1973 sur les marques routières, additionnel à l'Accord européen complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le  8 novembre 1968 (avec annexe) |  | 1992-12-11 | 2004-06-15 ([RO 2004 3991](https://fedlex.data.admin.ch/eli/oc/2004/576)) |
