@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [0.142.114.541](0.142.114.541%20Convention%20d%27%C3%A9tablissement%20et%20consulaire%20du%2022%20juillet%201868%E2%80%A6/) | Convention d'établissement et consulaire du 22 juillet 1868 entre la Suisse et l'Italie (avec décl.) | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.142.114.541%20Convention%20d%27%C3%A9tablissement%20et%20consulaire%20du%2022%20juillet%201868%E2%80%A6/0.142.114.541.2%20D%C3%A9claration%20avec%20l%27Italie%20concernant%20la%20prolongation%20de%20la%20convention%20pour%20la%20garantie%E2%80%A6%20%281879%29.md">0.142.114.541.2</a> Déclaration du 28 janvier 1879 entre la Suisse et l&#x27;Italie concernant la prolongation de la convention pour la garantie réciproque de la propriété artistique et littéraire, ainsi que de la convention d&#x27;établissement et consulaire du 22 juillet 1868</details> |
 
 ## Actes
 
