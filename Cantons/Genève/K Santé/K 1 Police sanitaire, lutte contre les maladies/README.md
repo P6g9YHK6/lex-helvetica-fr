@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
+![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
 
 ## Actes
 
@@ -49,4 +49,5 @@
 | [K 1 70.12](K%201%2070.12%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20la%20r%C3%A9duction%20des%20risques%20li%C3%A9s%E2%80%A6%20%28RaORRChim%29.md) | Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques | RaORRChim | 2003-03-06 | 2003-03-06 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20sur%20les%20substances%20dangereuses%20dans%20l%27environnement%20b%C3%A2ti%20%28RSDEB%29.md) | Règlement sur les substances dangereuses dans l'environnement bâti | RSDEB | 1994-04-09 | 1994-04-09 |
 | [K 1 71](K%201%2071%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20sites%20contamin%C3%A9s%20%28LaLSC%29.md) | Loi d'application de la législation fédérale sur les sites contaminés | LaLSC | 2003-03-27 | 2003-03-27 |
+| [K 1 75.03](K%201%2075.03%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20en%20mati%C3%A8re%20d%27addictions%20%28RComAdd%29.md) | Règlement instituant une commission consultative en matière d'addictions | RComAdd | 2005-04-02 | 2005-04-02 |
 | [K 1 80](K%201%2080%20Loi%20concernant%20les%20rapports%20entre%20membres%20des%20professions%20de%20la%20sant%C3%A9%20et%20patients.md) | Loi concernant les rapports entre membres des professions de la santé et patients |  | 1998-01-01 | 1998-01-01 |
