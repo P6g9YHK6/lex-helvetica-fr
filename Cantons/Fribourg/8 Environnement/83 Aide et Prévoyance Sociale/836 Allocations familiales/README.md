@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 2004-04-01 ([FR 2004_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2363/pdf_file)) |
+| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 2005-01-01 |
 | [836.11](836.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20allocations%20familiales%20%28RAFC%29.md) | Règlement d’exécution de la loi du 26 septembre 1990 sur les allocations familiales | RAFC | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [836.14](836.14%20Ordonnance%20fixant%20les%20montants%20des%20allocations%20familiales.md) | Ordonnance fixant les montants des allocations familiales |  | 2005-01-01 | 2005-01-01 |
 | [836.3](836.3%20Loi%20sur%20les%20allocations%20de%20maternit%C3%A9%20%28LAMat%29.md) | Loi sur les allocations de maternité | LAMat | 2003-01-01 | 2003-01-01 |
