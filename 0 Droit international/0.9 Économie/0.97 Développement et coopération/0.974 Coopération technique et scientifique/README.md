@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Domaines
 
@@ -37,5 +37,6 @@
 | [0.974.262.3](0.974.262.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20islamique%20du%20Pakistan%20%281966%29.md) | Accord de coopération technique et scientifique du 24 novembre 1966 entre la Confédération suisse et la République islamique du Pakistan |  | 1967-05-25 | 1967-05-25 ([RO 1967 1161](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.263.2](0.974.263.2%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%281971%29.md) | Accord de coopération technique et scientifique du 20 mai 1971 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République du Paraguay |  | 1971-11-06 | 1971-11-06 ([RO 1971 1653](https://fedlex.data.admin.ch/eli/oc/1971/1653_1653_1653)) |
 | [0.974.264.1](0.974.264.1%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20%281964%29.md) | Accord de coopération technique du 9 septembre 1964 entre le Conseil fédéral suisse et le Gouvernement de la République du Pérou |  | 1964-10-31 | 1964-10-31 ([RO 1965 1004](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
+| [0.974.266.7](0.974.266.7%20Accord%20de%20coop%C3%A9ration%20avec%20la%20R%C3%A9publique%20Rwandaise%20%281985%29.md) | Accord de coopération du 13 mars 1985 entre la Confédération suisse et la République Rwandaise |  | 1986-01-20 | 1986-01-20 ([RO 1986 341](https://fedlex.data.admin.ch/eli/oc/1986/341_341_341)) |
 | [0.974.273.2](0.974.273.2%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20unie%E2%80%A6%20%281966%29.md) | Accord de coopération technique et scientifique du 21 octobre 1966 entre la Confédération suisse et le Gouvernement de la République unie de Tanzanie |  | 1966-10-21 | 1966-10-21 ([RO 1967 1195](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
 | [0.974.275.8](0.974.275.8%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20tunisienne%20%281972%29.md) | Accord de coopération technique et scientifique du 27 octobre 1972 entre la Confédération suisse et la République tunisienne |  | 1973-09-11 | 1973-09-11 ([RO 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
