@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 1998-11-15 ([RO 1998 2566](https://fedlex.data.admin.ch/eli/oc/1998/2566_2566_2566)) |
+| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2000-01-01 ([RO 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [748.01](748.01%20Ordonnance%20sur%20l%27aviation%20%28OSAv%29.md) | Ordonnance du 14 novembre 1973 sur l'aviation (OSAv) | OSAv | 1974-01-01 | 1998-11-15 ([RO 1998 2570](https://fedlex.data.admin.ch/eli/oc/1998/2570_2570_2570)) |
 | [748.128](748.128%20Ordonnance%20sur%20la%20d%C3%A9limitation%20entre%20le%20trafic%20de%20lignes%20et%20les%20autres%20genres%20de%20trafic%20commercial.md) | Ordonnance du 11 août 1993 sur la délimitation entre le trafic de lignes et les autres genres de trafic commercial |  | 1993-09-01 | 1993-09-01 ([RO 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.132.1](748.132.1%20Ordonnance%20sur%20le%20service%20de%20la%20navigation%20a%C3%A9rienne%20%28OSNA%29.md) | Ordonnance du 18 décembre 1995 sur le service de la navigation aérienne (OSNA) | OSNA | 1996-01-01 | 1999-06-01 ([RO 1999 1722](https://fedlex.data.admin.ch/eli/oc/1999/270)) |
