@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -13,5 +13,6 @@
 | [946.203](946.203%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20personnes%20et%20entit%C3%A9s%20li%C3%A9es%20%C3%A0%20Oussama%20ben%20Laden%E2%80%A6.md) | Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban |  | 2000-10-03 | 2001-04-12 ([RO 2001 1353](https://fedlex.data.admin.ch/eli/oc/2001/186)) |
 | [946.207](946.207%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20certaines%20personnes%20originaires%20de%20l%27ancienne%E2%80%A6.md) | Ordonnance du 23 juin 1999 instituant des mesures à l'encontre de certaines personnes originaires de l'ancienne République fédérale de Yougoslavie |  | 1999-07-16 | 2000-11-28 ([RO 2001 110](https://fedlex.data.admin.ch/eli/oc/2001/19)) |
 | [946.208](946.208%20Ordonnance%20concernant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Libye.md) | Ordonnance du 12 janvier 1994 concernant des mesures à l'encontre de la Libye |  | 1994-01-13 | 1999-04-08 ([RO 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
+| [946.208.1](946.208.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Liberia.md) | Ordonnance du 27 juin 2001 instituant des mesures à l'encontre du Liberia |  | 2001-06-28 | 2001-06-28 ([RO 2001 1686](https://fedlex.data.admin.ch/eli/oc/2001/262)) |
 | [946.208.2](946.208.2%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar.md) | Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre du Myanmar |  | 2000-10-03 | 2000-10-03 ([RO 2000 2648](https://fedlex.data.admin.ch/eli/oc/2000/430)) |
 | [946.209](946.209%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Sierra%20Leone.md) | Ordonnance du 8 décembre 1997 instituant des mesures à l'encontre de la Sierra Leone |  | 1997-12-16 | 2000-09-01 ([RO 2000 2120](https://fedlex.data.admin.ch/eli/oc/2000/323)) |
