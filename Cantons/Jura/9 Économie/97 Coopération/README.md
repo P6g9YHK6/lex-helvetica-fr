@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -29,3 +29,6 @@
 | [971.128](971.128%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20et%20d%E2%80%99amiti%C3%A9%20entre%20la%20Communaut%C3%A9%20Autonome%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération et d’amitié entre la Communauté Autonome Basque et la République et Canton du Jura |  | 1993-11-17 | 1993-11-17 |
 | [971.129](971.129%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20Convention%20de%20coop%C3%A9ration%20entre%20le%20Gouvernement%20Basque%E2%80%A6%20%28Cameroun%29.md) | Arrêté portant approbation de la Convention de coopération entre le Gouvernement Basque et la République et Canton du Jura relative au cofinancement d’un projet d’aide en soins de santé primaires dans le Département de la Mefou (Cameroun) |  | 1993-11-17 | 1993-11-17 |
 | [971.130](971.130%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20entre%20le%20D%C3%A9partement%20du%20Haut-Rhin%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération entre le Département du Haut-Rhin et la République et Canton du Jura |  | 1993-11-17 | 1993-11-17 |
+| [971.131](971.131%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%27accord%20entre%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%28Accord%20de%20Karlsruhe%29.md) | Arrêté portant approbation de l'accord entre le Gouvernement de la République française, le Gouvernement de la République fédérale d'Allemagne, le Gouvernement du Grand-Duché de Luxembourg et le Conseil fédéral suisse sur la coopération transfrontalière entre les collectivités territoriales et les organismes publics locaux (Accord de Karlsruhe) |  | 1996-11-20 | 1996-11-20 |
+| [971.133](971.133%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20Convention%20intercantonale%20relative%20%C3%A0%20la%20mise%20en%20%C5%93uvre%E2%80%A6.md) | Arrêté portant approbation de la Convention intercantonale relative à la mise en œuvre de l'initiative communautaire INTERREG I |  | 1996-11-20 | 1996-11-20 |
+| [971.134](971.134%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%27accord-cadre%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20du%20programme%20d%27initiative%E2%80%A6.md) | Arrêté portant approbation de l'accord-cadre relatif à la mise en œuvre du programme d'initiative communautaire INTERREG II concernant la Franche-Comté et les cantons suisses membres de la Communauté de travail du Jura |  | 1996-11-20 | 1996-11-20 |
