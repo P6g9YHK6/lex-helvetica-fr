@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [410.512.1](410.512.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20doublement%20volontaire%20de%20la%20sixi%C3%A8me%20ann%C3%A9e%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant le doublement volontaire de la sixième année de la scolarité obligatoire |  | 1987-08-01 | 1987-08-01 |
 | [410.512.4](410.512.4%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20%C3%A9l%C3%A8ves%20en%20classes%20sp%C3%A9ciales%20et%20dans%20les%20%C3%A9tablissements%20pour%E2%80%A6.md) | Arrêté concernant le placement des élèves en classes spéciales et dans les établissements pour enfants et adolescents |  | 1986-03-03 | 1986-03-03 |
+| [410.515.2](410.515.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20classes%20de%20transition.md) | Arrêté concernant les classes de transition |  | 1990-12-19 | 1990-12-19 |
 | [410.517.1](410.517.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20lib%C3%A9ration%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant la libération de la scolarité obligatoire |  | 1990-08-01 | 1990-08-01 |
