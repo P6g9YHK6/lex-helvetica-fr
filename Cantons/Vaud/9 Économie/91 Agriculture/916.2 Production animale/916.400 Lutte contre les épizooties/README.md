@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.41](916.41%20LOI%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28LVLFE%29.md) | LOI d'application de la législation fédérale sur les épizooties | LVLFE | 1997-03-01 | 1997-03-01 |
 | [916.41.1](916.41.1%20R%C3%88GLEMENT%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28RLVLFE%29.md) | RÈGLEMENT d'exécution de la loi d'application de la législation fédérale sur les épizooties | RLVLFE | 1992-01-01 | 1992-01-01 |
+| [916.41.4](916.41.4%20ARR%C3%8AT%C3%89%20sur%20les%20mesures%20%C3%A0%20prendre%20contre%20la%20rage%20%28ARage%29.md) | ARRÊTÉ sur les mesures à prendre contre la rage | ARage | 1999-06-30 | 1999-06-30 |
 | [916.41.5](916.41.5%20R%C3%88GLEMENT%20fixant%20le%20tarif%20des%20indemnit%C3%A9s%20dues%20aux%20experts%20taxateurs%20%28Ri-ETax%29.md) | RÈGLEMENT fixant le tarif des indemnités dues aux experts taxateurs | Ri-ETax | 1991-01-01 | 1991-01-01 |
 | [916.41.8](916.41.8%20ARR%C3%8AT%C3%89%20concernant%20la%20castration%20des%20vaches%20%28ACCV%29.md) | ARRÊTÉ concernant la castration des vaches | ACCV | 1942-07-01 | 1942-07-01 |
 | [916.41.9.1](916.41.9.1%20R%C3%88GLEMENT%20concernant%20l%27ins%C3%A9mination%20artificielle%20et%20les%20ins%C3%A9minateurs%20%28RIAI%29.md) | RÈGLEMENT concernant l'insémination artificielle et les inséminateurs | RIAI | 1963-10-18 | 1963-10-18 |
