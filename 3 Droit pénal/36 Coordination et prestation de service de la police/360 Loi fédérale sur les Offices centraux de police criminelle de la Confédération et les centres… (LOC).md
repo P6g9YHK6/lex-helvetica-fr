@@ -3,31 +3,32 @@ sr: "360"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20020101/fr"
-version_date: "2002-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/fr"
+version_date: "2004-04-01"
 type: "Loi fédérale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
 source_format: "pdf-a"
 ---
 
-# Loi fédérale sur les Offices centraux de police criminelle de la Confédération
+# Loi fédérale sur les Offices centraux de police criminelle de la Confédération 
 
 ## (LOC[^loc1-1]
 
-du 7 octobre 1994 (Etat le 18    décembre 2001)
+du 7 octobre 1994 (Etat le 22    juillet 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les articles 64<sup>bis</sup> et 85, chiffre 7, de la constitution[^loc1-2];[^loc1-3] vu le message du Conseil fédéral du 12 janvier 1994<sup>4</sup>,
+vu les art. 64<sup>bis</sup> et 85, ch. 7, de la constitution[^loc1-2];[^loc1-3] vu le message du Conseil fédéral du 12 janvier 1994[^loc1-4],
 
 arrête:
 
-[^loc1-1]: Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367 1368; FF 1997 IV 1149).
-[^loc1-2]: [RS 1 3].  Aux dispositions mentionnées correspondent actuellement les art. 123 et 173 al. 1 let. b de la constitution du 18 avril 1999 (RS 101).
-[^loc1-3]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). FF 1994 I 1125
+[^loc1-1]: Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367 1368; FF 1997 IV 1149). 
+[^loc1-2]: [RS 1 3].  Aux dispositions mentionnées correspondent actuellement les art. 123 et 173 al. 1 let. b de la constitution du 18 avril 1999 (RS 101). 
+[^loc1-3]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
+[^loc1-4]: FF 1994 I 1125 
 
-## Section 1: Dispositions générales
+## Section 1 Dispositions générales
 
 ### Art. 1 Principe <a id="art-1"></a>
 
@@ -67,7 +68,9 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 - d. les autorités compétentes en matière de relations diplomatiques et consulaires;
 - e. les autres autorités compétentes en matière d’autorisation pour la circulation de certains biens.
 
-<sup>2</sup> L’autorité supérieure hiérarchiquement arbitre les différends au sein de l’administration fédérale; la Chambre d’accusation du Tribunal fédéral arbitre les différends entre autorités de la Confédération et autorités des cantons.
+<sup>2</sup> L’autorité supérieure hiérarchiquement arbitre les différends au sein de l’administration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les différends entre autorités de la Confédération et autorités des cantons.[^art_4-1]
+
+[^art_4-1]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). 
 
 ### Art. 5 Agents de liaison <a id="art-5"></a>
 
@@ -85,20 +88,20 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 <sup>2</sup> Le Conseil fédéral peut régler par voie d’ordonnance les modalités d’application de la loi.
 
-## Section 2: Office central de lutte contre le crime organisé
+## Section 2 Office central de lutte contre le crime organisé
 
 ### Art. 7 Tâches <a id="art-7"></a>
 
-<sup>1</sup> L’Office central de lutte contre le crime organisé est notamment chargé de démasquer les organisations criminelles telles qu’elles sont définies à l’article 260<sup>ter</sup> du code pénal[^art_7-1] et de lutter contre les infractions commises par ces organisations.
+<sup>1</sup> L’Office central de lutte contre le crime organisé est notamment chargé de démasquer les organisations criminelles telles qu’elles sont définies à l’art. 260<sup>ter</sup> du code pénal[^art_7-1]et de lutter contre les infractions commises par ces organisations.
 
 <sup>2</sup> Il a également pour tâche de découvrir et de combattre les infractions économiques sur lesquelles le procureur général peut enquêter en vertu de l’art. 340<sup>bis</sup> du code pénal.[^art_7-2]
 
 <sup>3</sup> Dans le cadre de l’exécution de demandes d’entraide judiciaire impliquant la recherche de preuves, il peut être chargé de l’administration des preuves, conformément à la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_7-3].[^art_7-4]
 
-[^art_7-1]: RS 311.0
-[^art_7-2]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
-[^art_7-3]: RS 312.0
-[^art_7-4]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
+[^art_7-1]: RS 311.0 
+[^art_7-2]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
+[^art_7-3]: RS 312.0 
+[^art_7-4]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
 
 ### Art. 8 Obligation d’informer <a id="art-8"></a>
 
@@ -106,39 +109,42 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 <sup>2</sup> L’office central informe les autorités de poursuite pénale de la Confédération et des cantons de tous les faits relatifs aux enquêtes annoncées.
 
-[^art_8-1]: RS 311.0
-[^art_8-2]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
+[^art_8-1]: RS 311.0 
+[^art_8-2]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
 
-## Section 3: Office central de lutte contre le trafic illicite des stupéfiants
+### Section 3: Office central de lutte contre le trafic illicite des stupéfiants 
 
-### Art. 9 Tâches <a id="art-9"></a>
+#### Art. 9 Tâches <a id="art-9"></a>
 
 <sup>1</sup> L’Office central de lutte contre le trafic illicite des stupéfiants soutient les autorités de la Confédération, des cantons et des autres Etats dans la prévention et la lutte contre le trafic illicite des stupéfiants.
 
-<sup>2</sup> Il peut être chargé dans le cadre de l’exécution de demandes d’entraide judiciaire avec recherche de preuves conformément aux dispositions de la loi fédérale sur la procédure pénale[^art_9-1].
+<sup>2</sup> Il peut être chargé dans le cadre de l’exécution de demandes d’entraide judiciaire avec recherche de preuves conformément aux dispositions de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_9-1].
 
-<sup>3</sup> …[^art_9-2]
+<sup>3</sup> ... [^art_9-2]
 
-[^art_9-1]: RS 312.0
-[^art_9-2]: Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique) (RO 2001 3071; FF 1998 1253). RS 812.121
+[^art_9-1]: RS 312.0 
+[^art_9-2]: Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique) (RO 2001 3071; FF 1998 1253). 
 
-### Art. 10 Obligation d’informer <a id="art-10"></a>
+#### Art. 10 Obligation d’informer <a id="art-10"></a>
 
-Les cantons doivent signaler à temps à l’office central toute poursuite pénale engagée pour réprimer une infraction à la loi du 3 octobre 1951<sup>13</sup> sur les stupéfiants.
+Les cantons doivent signaler à temps à l’office central toute poursuite pénale engagée pour réprimer une infraction à la loi du 3 octobre 1951[^art_10-1] sur les stupéfiants.
 
-## Section 4: Traitement de données personnelles
+[^art_10-1]: RS 812.121 
+
+## Section 4 Traitement de données personnelles
 
 ### Art. 11 Systèmes de traitement des données <a id="art-11"></a>
 
 <sup>1</sup> Les Offices centraux de police criminelle de la Confédération gèrent un système informatisé commun en vue d’accomplir les tâches qui leur sont confiées. Dans ce système, les données sont répertoriées en fonction de différentes catégories criminologiques. Le droit d’accès à chacune de ces catégories doit être octroyé en fonction du degré de nécessité qui fonde la collaboration entre les différents offices centraux au sens de la présente loi.[^art_11-1]
 
-<sup>2</sup> A l’aide de ce système, des données sensibles et des profils de la personnalité au sens de la loi fédérale du 19 juin 1992<sup>15</sup> sur la protection des données (LPD) peuvent être exploitées, à condition et aussi longtemps qu’ils s’avèrent nécessaires à l’exécution des tâches incombant à celui-ci.
+<sup>2</sup> A l’aide de ce système, des données sensibles et des profils de la personnalité au sens de la loi fédérale du 19 juin 1992[^art_11-2] sur la protection des données (LPD) peuvent être exploitées, à condition et aussi longtemps qu’ils s’avèrent nécessaires à l’exécution des tâches incombant à celui-ci.
 
 <sup>3</sup> Dans le système de traitement des données, les informations recueillies avant l’ouverture d’une enquête de police judiciaire et les données de la police judiciaire de la Confédération et des cantons doivent être exploitées séparément. Ce système de traitement des données doit être géré séparément des autres systèmes de la police et de l’administration.
 
 <sup>4</sup> Le traitement par l’office central de données personnelles résultant d’enquêtes pénales en cours est régi par le droit fédéral sur la protection des données.
 
-[^art_11-1]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367 1368; FF 1997 IV 1149). RS 235.1
+[^art_11-1]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367 1368; FF 1997 IV 1149). 
+[^art_11-2]: RS 235.1 
 
 ### Art. 12 Participation des cantons <a id="art-12"></a>
 
@@ -168,7 +174,7 @@ Information des personnes concernées et communication de renseignements
 
 <sup>4</sup> Les personnes recensées ayant déposé une demande de renseignements sont renseignées dès lors que les intérêts liés à la procédure pénale n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la loi sur la protection des données, pour autant que cela n’entraîne pas un volume de travail excessif.
 
-## Section 5: Dispositions finales
+## Section 5 Dispositions finales
 
 ### Art. 15 Dispositions d’exécution <a id="art-15"></a>
 
@@ -184,4 +190,6 @@ Le Conseil fédéral règle par voie d’ordonnance:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 199516
+Date de l’entrée en vigueur: 15 mars 199517
+
+<sup>17</sup> ACF du 22 fév. 1995 (RO 1995 880) 
