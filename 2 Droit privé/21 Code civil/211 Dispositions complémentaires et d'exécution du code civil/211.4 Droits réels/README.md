@@ -1,0 +1,11 @@
+# 📂 RS 211.4: Droits réels
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [211.413](211.413%20Propri%C3%A9t%C3%A9%20mobili%C3%A8re/) | Propriété mobilière | <details><summary>1 actes, voir le contenu</summary>📄 <a href="211.413%20Propri%C3%A9t%C3%A9%20mobili%C3%A8re/211.413.11%20Ordonnance%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20concernant%20l%27%C3%A9puration%20des%20registres%20des%20pactes%20de%20r%C3%A9serve%E2%80%A6.md">211.413.11</a> Ordonnance du Tribunal fédéral du 29 mars 1939 concernant l&#x27;épuration des registres des pactes de réserve de propriété</details> |
