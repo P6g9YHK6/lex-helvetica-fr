@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [414.110.12](414.110.12%20Convention%20avec%20le%20Conseil%20d%27%C3%89tat%20de%20Zurich%20au%20sujet%20du%20partage%20des%20pi%C3%A8ces%20qui%20constituent%20le%20mus%C3%A9e%E2%80%A6.md) | Convention du 1<sup>er</sup>/31 mars 1909 entre le Conseil fédéral suisse et le Conseil d'État de Zurich au sujet du partage des pièces qui constituent le musée commun de paléontologie |  | 1909-03-31 | 1909-03-31 ([RO 25 813](https://fedlex.data.admin.ch/eli/oc/25/759_813_752)) |
 | [414.110.2](414.110.2%20R%C3%A8glement%20interne%20du%20Conseil%20des%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%20%28R%C3%A8glement%20interne%20du%20Conseil%20des%20EPF%29%20%282001%29.md) | Règlement interne du Conseil des écoles polytechniques fédérales du 25 janvier 2001 (Règlement interne du Conseil des EPF) |  | 2001-02-01 | 2003-01-01 ([RO 2002 4000](https://fedlex.data.admin.ch/eli/oc/2002/640)) |
 | [414.110.3](414.110.3%20Ordonnance%20sur%20le%20domaine%20des%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%20%28Ordonnance%20sur%20le%20domaine%20des%20EPF%29.md) | Ordonnance du 19 novembre 2003 sur le domaine des écoles polytechniques fédérales (Ordonnance sur le domaine des EPF) |  | 2004-01-01 | 2004-01-01 ([RO 2004 305](https://fedlex.data.admin.ch/eli/oc/2004/16)) |
+| [414.110.37](414.110.37%20Ordonnance%20du%20Conseil%20des%20EPF%20sur%20les%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%E2%80%A6%20%28Ordonnance%20sur%20l%27EPFZ%20et%20l%27EPFL%29.md) | Ordonnance du Conseil des EPF du 13 novembre 2003 sur les écoles polytechniques fédérales de Zurich et de Lausanne (Ordonnance sur l'EPFZ et l'EPFL) |  | 2004-01-01 | 2004-01-01 ([RO 2004 319](https://fedlex.data.admin.ch/eli/oc/2004/17)) |
 | [414.110.371](414.110.371%20Ordonnance%20du%20Conseil%20des%20EPF%20sur%20l%27organisation%20de%20l%27Ecole%E2%80%A6%20%28Ordonnance%20sur%20l%27organisation%20de%20l%27EPFZ%29.md) | Ordonnance du Conseil des EPF du 14 mai 1998 sur l'organisation de l'Ecole polytechnique fédérale de Zurich (Ordonnance sur l'organisation de l'EPFZ) |  | 1998-10-01 | 2003-01-01 ([RO 2002 4001](https://fedlex.data.admin.ch/eli/oc/2002/641)) |
 | [414.110.372](414.110.372%20Ordonnance%20sur%20l%27organisation%20de%20l%27Ecole%20polytechnique%E2%80%A6%20%28Ordonnance%20sur%20l%27organisation%20de%20l%27EPFL%29.md) | Ordonnance du 15 novembre 2001 sur l'organisation de l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur l'organisation de l'EPFL) |  | 2002-01-01 | 2002-01-01 ([RO 2002 60](https://fedlex.data.admin.ch/eli/oc/2002/12)) |
 | [414.110.422.3](414.110.422.3%20Ordonnance%20concernant%20l%27admission%20%C3%A0%20l%27%C3%89cole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Lausanne.md) | Ordonnance du 8 mai 1995 concernant l'admission à l'École polytechnique fédérale de Lausanne |  | 1995-10-01 | 2003-07-01 ([RO 2003 3233](https://fedlex.data.admin.ch/eli/oc/2003/439)) |
