@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -16,6 +16,8 @@
 | [821.125.43](821.125.43%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%27avenant%20N%C2%B0%203%20conclu%20entre%20le%20laboratoire%20de%20diagnostic%E2%80%A6.md) | Arrêté portant approbation de l'avenant N° 3 conclu entre le laboratoire de diagnostic parasitologique et sérologique de l'Université de Neuchâtel et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1983-01-01 | 1983-01-01 |
 | [821.125.44](821.125.44%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%204%20r%C3%A9glant%20l%27application%20du%20nouveau%20tarif%20des%20analyses.md) | Arrêté approuvant l'avenant N° 4 réglant l'application du nouveau tarif des analyses |  | 1986-09-17 | 1986-09-17 |
 | [821.125.45](821.125.45%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%205%20%C3%A0%20la%20convention%20des%20laboratoires%20d%27analyses.md) | Arrêté approuvant l'avenant N° 5 à la convention des laboratoires d'analyses |  | 1988-03-01 | 1988-03-01 |
+| [821.125.46](821.125.46%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%206%20%C3%A0%20la%20convention%20des%20laboratoires%20d%27analyses.md) | Arrêté approuvant l'avenant N° 6 à la convention des laboratoires d'analyses |  | 1990-03-01 | 1990-03-01 |
+| [821.125.47](821.125.47%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%207%20%C3%A0%20la%20convention%20des%20laboratoires%20d%27analyses.md) | Arrêté approuvant l'avenant N° 7 à la convention des laboratoires d'analyses |  | 1990-03-01 | 1990-03-01 |
 | [821.125.50](821.125.50%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20conclue%20le%2030%20novembre%201969%2C%20par%20certains%20instituts%E2%80%A6.md) | Arrêté portant approbation de la convention conclue le 30 novembre 1969, par certains instituts médicaux et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1970-01-09 | 1970-01-09 |
 | [821.125.51](821.125.51%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20l%27arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20conclue%20le%2030%20novembre%201969%20par%E2%80%A6.md) | Arrêté complétant l'arrêté portant approbation de la convention conclue le 30 novembre 1969 par certains instituts médicaux et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1971-07-09 | 1971-07-09 |
 | [821.125.65](821.125.65%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20section%20Vaud-Neuch%C3%A2tel%20de%20l%27Association%20suisse%E2%80%A6.md) | Arrêté approuvant la convention conclue entre la section Vaud-Neuchâtel de l'Association suisse des sages-femmes et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1989-05-10 | 1989-05-10 |
