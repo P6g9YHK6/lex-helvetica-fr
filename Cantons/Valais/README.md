@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 95](https://img.shields.io/badge/Actes-95-A3261F)
+![Actes: 96](https://img.shields.io/badge/Actes-96-A3261F)
 
 ## Domaines
 
@@ -14,5 +14,5 @@
 | [5](5%20S%C3%A9curit%C3%A9/) | Sécurité | <details><summary>2 actes, voir le contenu</summary>📂 <a href="5%20S%C3%A9curit%C3%A9/52%20Protection%20civile/">52</a> Protection civile (1)<br>📂 <a href="5%20S%C3%A9curit%C3%A9/53%20Economie%20de%20guerre/">53</a> Economie de guerre (1)</details> |
 | [6](6%20Finances%20et%20imp%C3%B4ts/) | Finances et impôts | <details><summary>5 actes, voir le contenu</summary>📂 <a href="6%20Finances%20et%20imp%C3%B4ts/62%20Banque%20cantonale/">62</a> Banque cantonale (2)<br>📂 <a href="6%20Finances%20et%20imp%C3%B4ts/64%20Imp%C3%B4ts/">64</a> Impôts (1)<br>📂 <a href="6%20Finances%20et%20imp%C3%B4ts/67%20Arrangements%20fiscaux/">67</a> Arrangements fiscaux (1)<br>📂 <a href="6%20Finances%20et%20imp%C3%B4ts/69%20Sel/">69</a> Sel (1)</details> |
 | [7](7%20Travaux%2C%20%C3%A9nergie%2C%20transports/) | Travaux, énergie, transports | <details><summary>13 actes, voir le contenu</summary>📂 <a href="7%20Travaux%2C%20%C3%A9nergie%2C%20transports/71%20Expropriation/">71</a> Expropriation (2)<br>📂 <a href="7%20Travaux%2C%20%C3%A9nergie%2C%20transports/72%20Travaux%20publics/">72</a> Travaux publics (3)<br>📂 <a href="7%20Travaux%2C%20%C3%A9nergie%2C%20transports/73%20Energie/">73</a> Energie (1)<br>📂 <a href="7%20Travaux%2C%20%C3%A9nergie%2C%20transports/74%20Transports/">74</a> Transports (7)</details> |
-| [8](8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/) | Santé, sécurité sociale | <details><summary>14 actes, voir le contenu</summary>📂 <a href="8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/81%20Institutions%20sanitaires%2C%20secours%2C%20protection%E2%80%A6/">81</a> Institutions sanitaires, secours, protection de l&#x27;environnement (9)<br>📂 <a href="8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/82%20Travail/">82</a> Travail (4)<br>📂 <a href="8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/83%20Assurances%20sociales/">83</a> Assurances sociales (1)</details> |
+| [8](8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/) | Santé, sécurité sociale | <details><summary>15 actes, voir le contenu</summary>📂 <a href="8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/81%20Institutions%20sanitaires%2C%20secours%2C%20protection%E2%80%A6/">81</a> Institutions sanitaires, secours, protection de l&#x27;environnement (9)<br>📂 <a href="8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/82%20Travail/">82</a> Travail (4)<br>📂 <a href="8%20Sant%C3%A9%2C%20s%C3%A9curit%C3%A9%20sociale/83%20Assurances%20sociales/">83</a> Assurances sociales (2)</details> |
 | [9](9%20Economie/) | Economie | <details><summary>13 actes, voir le contenu</summary>📂 <a href="9%20Economie/91%20Agriculture/">91</a> Agriculture (7)<br>📂 <a href="9%20Economie/92%20For%C3%AAts/">92</a> Forêts (3)<br>📂 <a href="9%20Economie/93%20Commerce/">93</a> Commerce (3)</details> |
