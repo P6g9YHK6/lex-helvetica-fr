@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [910.1](910.1%20Loi%20sur%20la%20promotion%20de%20l%27agriculture%20%28LPAgr%29.md) | Loi sur la promotion de l'agriculture | LPAgr | 2004-09-01 | 2004-09-01 |
 | [910.10](910.10%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20promotion%20de%20l%27agriculture%20%28RELPAgr%29.md) | Règlement général d'exécution de la loi sur la promotion de l'agriculture | RELPAgr | 1999-09-01 | 1999-09-01 |
