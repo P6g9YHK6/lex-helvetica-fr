@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.1](0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/) | Droit international public général | <details><summary>4 actes, voir le contenu</summary>📂 <a href="0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/0.13%20Conf%C3%A9d%C3%A9ration%2C%20cantons%20et%20%C3%89tats%20limitrophes/">0.13</a> Confédération, cantons et États limitrophes (2)<br>📂 <a href="0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/0.14%20Nationalit%C3%A9/">0.14</a> Nationalité. Établissement et séjour (2)</details> |
+| [0.1](0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/) | Droit international public général | <details><summary>5 actes, voir le contenu</summary>📂 <a href="0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/0.13%20Conf%C3%A9d%C3%A9ration%2C%20cantons%20et%20%C3%89tats%20limitrophes/">0.13</a> Confédération, cantons et États limitrophes (2)<br>📂 <a href="0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/0.14%20Nationalit%C3%A9/">0.14</a> Nationalité. Établissement et séjour (3)</details> |
 | [0.2](0.2%20Droit%20priv%C3%A9/) | Droit privé - Procédure civile - Exécution | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.2%20Droit%20priv%C3%A9/0.21%20Droit%20des%20personnes%2C%20de%20la%20famille%20et%20des%20successions/">0.21</a> Droit des personnes, de la famille et des successions. Droits réels (1)</details> |
 | [0.6](0.6%20Finances/) | Finances | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.6%20Finances/0.63%20Douanes/">0.63</a> Douanes (1)</details> |
 | [0.7](0.7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>2 actes, voir le contenu</summary>📂 <a href="0.7%20Travaux%20publics/0.74%20Transports%20et%20communications/">0.74</a> Transports et communications (2)</details> |
