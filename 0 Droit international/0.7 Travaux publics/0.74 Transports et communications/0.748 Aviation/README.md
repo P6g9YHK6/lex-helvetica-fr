@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [0.748.127.196.36](0.748.127.196.36%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20les%20Pays-Bas%20%281949%29.md) | Accord provisoire du 7 mars 1949 relatif aux lignes aériennes entre la Suisse et les Pays-Bas |  | 1949-03-07 | 1962-11-01 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20la%20Tunisie%20%281960%29.md) | Accord du 21 mai 1960 relatif aux transports aériens entre la Suisse et la Tunisie |  | 1962-11-22 | 1962-11-22 ([RO 1961 899](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.131.934.91](0.748.131.934.91%20Convention%20avec%20la%20France%20concernant%20l%27am%C3%A9nagement%20de%20l%27a%C3%A9roport%20de%20Gen%C3%A8ve-Cointrin%E2%80%A6%20%281956%29.md) | Convention du 25 avril 1956 entre la Suisse et la France concernant l'aménagement de l'aéroport de Genève-Cointrin et la création de bureaux à contrôles nationaux juxtaposés à Ferney-Voltaire et à Genève-Cointrin |  | 1958-03-06 | 1962-09-04 ([RO 1958 133](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
+| [0.748.131.934.923](0.748.131.934.923%20%C3%89change%20de%20notes%20concernant%20le%20r%C3%A9gime%20des%20taxes%20sur%20le%20chiffre%20d%27affaires%20applicable%E2%80%A6%20%281965%29.md) | Échange de notes du 15 mai 1965 concernant le régime des taxes sur le chiffre d'affaires applicable aux opérations de construction et d'installation de l'aéroport de Bâle-Mulhouse à Blotzheim |  | 1965-05-15 | 1965-05-15 ([RO 1965 784](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
