@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [414.73](414.73%20Loi%20d%27application%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi d'application sur la Haute école spécialisée Valais (HES-Valais) |  | 2000-02-01 | 2000-02-01 |
 | [414.734](414.734%20Arr%C3%AAt%C3%A9%20concernant%20la%20taxe%20de%20cours%20%C3%A0%20percevoir%20des%20%C3%A9tudiants%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-Valais%29.md) | Arrêté concernant la taxe de cours à percevoir des étudiants de la Haute école spécialisée – Valais (HES-Valais) |  | 1998-08-01 | 1998-08-01 |
 | [414.735](414.735%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20postgrades%20%C2%ABQuality%20manager%C2%BB.md) | Règlement concernant les études postgrades «Quality manager» |  | 2000-01-01 | 2000-01-01 |
+| [414.75](414.75%20Convention%20intercantonale%20relative%20au%20contr%C3%B4le%20parlementaire%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%29.md) | Convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale (HES-SO) | HES-SO | 2003-10-01 | 2003-10-01 |
