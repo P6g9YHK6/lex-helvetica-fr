@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.946.293.212.1](0.946.293.212.1%20Protocole%20de%20l%27Accord%20de%20paiements%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20royal%E2%80%A6%20%281951%29.md) | Protocole du 26 décembre 1951 de l'Accord de paiements du 6 avril 1950 entre le Gouvernement suisse et le Gouvernement royal d'Égypte |  | 1952-01-01 | 1952-01-01 ([RO 1951 1373](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
 | [0.946.293.212.2](0.946.293.212.2%20Protocole%20additionnel%20%C3%A0%20l%27Accord%20de%20paiements%20et%20au%20Protocole%E2%80%A6%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Protocole additionnel des 19 août/8 septembre 1954 à l'Accord de paiements du 6 avril 1950 et au Protocole du 26 décembre 1951 entre le Gouvernement suisse et le Gouvernement égyptien (avec procès-verbal de signature) |  | 1954-09-08 | 1954-09-08 ([RO 1954 1009](https://fedlex.data.admin.ch/eli/oc/1954/985_1009_905)) |
 | [0.946.293.231](0.946.293.231%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20d%27El%20Salvador%20%281954%29.md) | Accord commercial du 11 février 1954 entre la Confédération suisse et la République d'El Salvador |  | 1954-07-15 | 1954-07-15 ([RO 1954 687](https://fedlex.data.admin.ch/eli/oc/1954/673_687_579)) |
+| [0.946.293.272](0.946.293.272%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord commercial du 8 octobre 1957 entre la Confédération suisse et la République de l'Équateur (avec échange de lettres) |  | 1958-09-19 | 1958-09-19 ([RO 1959 193](https://fedlex.data.admin.ch/eli/oc/1959/186_193_196)) |
 | [0.946.293.491](0.946.293.491%20Convention%20commerciale%20franco-suisse%20%28avec%20d%C3%A9cl.%29.md) | Convention commerciale franco-suisse du 31 mars 1937 (avec décl.) |  | 1937-04-15 | 1937-04-15 ([RO 14 464](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
 | [0.946.293.721.1](0.946.293.721.1%20%C3%89change%20de%20notes%20avec%20la%20Gr%C3%A8ce%20concernant%20la%20convention%20provisoire%20de%20commerce%20%281947%29.md) | Échange de notes du 1<sup>er</sup> avril 1947 entre la Suisse et la Grèce concernant la convention provisoire de commerce du 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RO 63 371](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20du%20Guatemala%20%281955%29.md) | Accord commercial du 1<sup>er</sup> avril 1955 entre la Confédération Suisse et la République du Guatemala |  | 1955-04-11 | 1955-04-11 ([RO 1955 407](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
