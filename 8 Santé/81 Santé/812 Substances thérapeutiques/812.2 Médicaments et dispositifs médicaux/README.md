@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [812.211](812.211%20Ordonnance%20sur%20la%20pharmacop%C3%A9e%20%28OPha%29.md) | Ordonnance du 17 octobre 2001 sur la pharmacopée (OPha) | OPha | 2002-01-01 | 2002-01-01 ([RO 2001 3005](https://fedlex.data.admin.ch/eli/oc/2001/442)) |
 | [812.214.11](812.214.11%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20concernant%20l%27%C3%A9diction%20de%20la%20pharmacop%C3%A9e%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées |  | 2002-01-01 | 2002-01-01 ([RO 2001 3008](https://fedlex.data.admin.ch/eli/oc/2001/443)) |
 | [812.215.4](812.215.4%20Ordonnance%20sur%20le%20personnel%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques.md) | Ordonnance du 28 septembre 2001 sur le personnel de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2002-01-01 ([RO 2001 3010](https://fedlex.data.admin.ch/eli/oc/2001/444)) |
+| [812.216](812.216%20Ordonnance%20sur%20l%27organisation%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques.md) | Ordonnance du 28 septembre 2001 sur l'organisation de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2002-01-01 ([RO 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
