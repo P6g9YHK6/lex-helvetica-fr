@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -40,3 +40,4 @@
 | [439.20-1](439.20-1%20Accord%20intercantonal%20universitaire%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal universitaire | accord intercantonal universitaire, AIU | 1998-01-01 | 1998-01-01 |
 | [439.25-1](439.25-1%20Concordat%20intercantonal%20de%20coordination%20universitaire.md) | Concordat intercantonal de coordination universitaire |  | 2001-01-01 | 2001-01-01 |
 | [439.26-1](439.26-1%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20universitaires%20sur%20la%20coop%C3%A9ration%20dans%20le%20domaine%E2%80%A6.md) | Convention entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 |
+| [439.28-1](439.28-1%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20Ecole%20P%C3%A9dagogique%20commune%20aux%20cantons%20de%20Berne%E2%80%A6%20%28HEP-BEJUNE%29.md) | Concordat intercantonal créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel | HEP-BEJUNE | 2001-08-01 | 2001-08-01 |
