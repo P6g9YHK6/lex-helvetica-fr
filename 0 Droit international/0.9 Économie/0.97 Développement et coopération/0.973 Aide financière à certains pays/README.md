@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.973.224.51](0.973.224.51%20%C3%89change%20de%20lettres%20avec%20le%20Chili%20concernant%20des%20cr%C3%A9dits%20accord%C3%A9s%20par%20un%20consortium%20de%20banques%E2%80%A6%20%281961%29.md) | Échange de lettres du 24 novembre 1961 entre la Suisse et le Chili concernant des crédits accordés par un consortium de banques suisses au Chili en vue du redressement de son économie |  | 1961-11-24 | 1961-11-24 ([RO 1962 77](https://fedlex.data.admin.ch/eli/oc/1962/75_77_79)) |
 | [0.973.242.31](0.973.242.31%20Accord%20avec%20le%20gouvernement%20de%20l%27Inde%20concernant%20l%27ouverture%20de%20cr%C3%A9dits%20de%20transfert%20%28avec%E2%80%A6%20%281960%29.md) | Accord du 30 juillet 1960 entre le gouvernement de la Confédération suisse et le gouvernement de l'Inde concernant l'ouverture de crédits de transfert (avec protocole d'application et échange de lettres) |  | 1960-07-30 | 1960-07-30 ([RO 1960 1678](https://fedlex.data.admin.ch/eli/oc/1960/1617_1678_1678)) |
+| [0.973.242.311](0.973.242.311%20%C3%89change%20de%20notes%20avec%20le%20Gouvernement%20de%20l%27Inde%2C%20concernant%20la%20lib%C3%A9ration%20de%20la%202e%20tranche%E2%80%A6%20%281962%29.md) | Échange de notes du 14 mai 1962 entre le Gouvernement de la Confédération suisse et le Gouvernement de l'Inde, concernant la libération de la 2<sup>e</sup> tranche et l'augmentation des crédits de transfert |  | 1962-05-14 | 1962-05-14 ([RO 1962 443](https://fedlex.data.admin.ch/eli/oc/1962/438_443_456)) |
