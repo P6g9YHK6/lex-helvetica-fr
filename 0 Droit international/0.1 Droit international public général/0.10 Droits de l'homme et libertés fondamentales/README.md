@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.101.2](0.101.2%20R%C3%A8glement%20de%20la%20Cour%20europ%C3%A9enne%20des%20Droits%20de%20l%27Homme%20%281998%29%20%282000-10%29.md) | Règlement de la Cour européenne des Droits de l'Homme du 4 novembre 1998 |  | 1998-11-01 | 1998-11-01 ([RO 2000 25](https://fedlex.data.admin.ch/eli/oc/2000/10)) |
 | [0.108](0.108%20Convention%20sur%20l%27%C3%A9limination%20de%20toutes%20les%20formes%20de%20discrimination%20%C3%A0%20l%27%C3%A9gard%20des%20femmes%20%281979%29.md) | Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes |  | 1997-04-26 | 1997-04-26 ([RO 1999 1579](https://fedlex.data.admin.ch/eli/oc/1999/239)) |
