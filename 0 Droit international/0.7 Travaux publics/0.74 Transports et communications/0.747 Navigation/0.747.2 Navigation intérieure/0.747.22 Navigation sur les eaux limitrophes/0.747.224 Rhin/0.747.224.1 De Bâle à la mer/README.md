@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.747.224.101.1](0.747.224.101.1%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20r%C3%A9vis%C3%A9e%20pour%20la%20navigation%20du%20Rhin%20sign%C3%A9e%20%C3%A0%20Mannheim%20le%2017%E2%80%A6%20%281972%29.md) | Protocole additionnel du 25 octobre 1972 à la Convention révisée pour la navigation du Rhin signée à Mannheim le 17 octobre 1868 |  | 1975-02-27 | 1975-02-27 ([RO 1975 628](https://fedlex.data.admin.ch/eli/oc/1975/628_628_628)) |
 | [0.747.224.102](0.747.224.102%20R%C3%A8glement%20de%20proc%C3%A9dure%20de%20la%20Chambre%20des%20Appels%20de%20la%20Commission%20Centrale%20pour%20la%20navigation%E2%80%A6%20%281969%29.md) | Règlement de procédure de la Chambre des Appels de la Commission Centrale pour la navigation du Rhin, du 23 octobre 1969 |  | 1970-04-01 | 1970-04-01 ([RO 1970 421](https://fedlex.data.admin.ch/eli/oc/1970/419_421_421)) |
