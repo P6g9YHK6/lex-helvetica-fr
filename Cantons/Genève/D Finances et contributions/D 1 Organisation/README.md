@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [D 1 05.03](D%201%2005.03%20R%C3%A8glement%20sur%20les%20taux%20et%20cat%C3%A9gories%20d%27amortissement%20%28RTxCA%29.md) | Règlement sur les taux et catégories d'amortissement | RTxCA | 2000-05-25 | 2000-05-25 |
 | [D 1 08](D%201%2008%20Loi%20sur%20le%20retour%20%C3%A0%20l%27%C3%A9quilibre%20des%20finances%20de%20l%27Etat%20de%20Gen%C3%A8ve.md) | Loi sur le retour à l'équilibre des finances de l'Etat de Genève |  | 1994-03-17 | 1994-03-17 |
 | [D 1 15](D%201%2015%20Loi%20sur%20la%20caisse%20des%20consignations%20de%20l%E2%80%99Etat%20%28LCCE%29.md) | Loi sur la caisse des consignations de l’Etat | LCCE | 1959-04-01 | 1959-04-01 |
 | [D 1 20.04](D%201%2020.04%20R%C3%A8glement%20concernant%20les%20rapports%20de%20la%20caisse%20d%27Etat%20avec%20les%20offices%20des%20poursuites%E2%80%A6%20%28RCEOPF%29.md) | Règlement concernant les rapports de la caisse d'Etat avec les offices des poursuites et des faillites | RCEOPF | 1959-04-01 | 1959-04-01 |
