@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [211.603](211.603%20R%C3%A8glement%20concernant%20l%27organisation%20du%20service%20technique%20cantonal%20du%20registre%20foncier.md) | Règlement concernant l'organisation du service technique cantonal du registre foncier |  | 1912-09-17 | 1912-09-17 |
+| [211.606](211.606%20R%C3%A8glement%20concernant%20l%27abornement%20des%20propri%C3%A9t%C3%A9s.md) | Règlement concernant l'abornement des propriétés |  | 1938-03-22 | 1938-03-22 |
 | [211.607](211.607%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9changes%20de%20parcelles%20par%20voie%20administrative%2C%20en%20vue%20de%20la%20r%C3%A9union%E2%80%A6.md) | Arrêté concernant les échanges de parcelles par voie administrative, en vue de la réunion des propriétés |  | 1923-07-05 | 1923-07-05 |
 | [211.612](211.612%20Arr%C3%AAt%C3%A9%20concernant%20la%20proc%C3%A9dure%20%C3%A0%20suivre%20en%20vue%20de%20l%27%C3%A9puration%20des%20droits%20r%C3%A9els%2C%20lors%E2%80%A6%20%281929%29.md) | Arrêté concernant la procédure à suivre en vue de l'épuration des droits réels, lors de l'introduction du registre foncier |  | 1929-12-27 | 1929-12-27 |
