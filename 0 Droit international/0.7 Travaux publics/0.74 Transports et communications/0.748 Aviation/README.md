@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
+![Actes: 94](https://img.shields.io/badge/Actes-94-A3261F)
 
 ## Actes
 
@@ -69,6 +69,7 @@
 | [0.748.127.196.54](0.748.127.196.54%20Accord%20provisoire%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Portugal%20%28avec%20%C3%A9change%20de%20notes%29.md) | Accord provisoire du 9 décembre 1946 relatif aux transports aériens entre la Suisse et le Portugal (avec échange de notes) |  | 1946-12-09 | 1975-08-30 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.65](0.748.127.196.65%20Accord%20entre%20la%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%20de%20Russie%20relatif%E2%80%A6%20%281993%29.md) | Accord du 2 septembre 1993 entre la Conseil fédéral suisse et le Gouvernement de la Fédération de Russie relatif au trafic aérien de lignes (avec annexe) |  | 1997-07-11 | 1997-07-11 ([RO 2001 1596](https://fedlex.data.admin.ch/eli/oc/2001/235)) |
 | [0.748.127.196.81](0.748.127.196.81%20Accord%20avec%20la%20R%C3%A9publique%20du%20S%C3%A9n%C3%A9gal%20relatif%20aux%20transports%20a%C3%A9riens%20%281963%29.md) | Accord du 23 janvier 1963 entre la Confédération Suisse et la République du Sénégal relatif aux transports aériens |  | 1964-09-07 | 1983-10-12 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
+| [0.748.127.196.89](0.748.127.196.89%20Accord%20avec%20la%20R%C3%A9publique%20de%20Singapour%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20entre%20leurs%E2%80%A6%20%281969%29.md) | Accord du 28 février 1969 entre la Confédération Suisse et la République de Singapour relatif aux transports aériens réguliers entre leurs territoires respectifs et au-delà |  | 1971-05-14 | 1997-10-10 ([RO 2002 2584](https://fedlex.data.admin.ch/eli/oc/2002/350)) |
 | [0.748.127.196.91](0.748.127.196.91%20Accord%20avec%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281992%29.md) | Accord du 4 décembre 1992 entre la Confédération suisse et la République de Slovénie relatif au trafic aérien de lignes (avec annexe) |  | 1997-03-25 | 1997-03-25 ([RO 2002 2517](https://fedlex.data.admin.ch/eli/oc/2002/340)) |
 | [0.748.127.196.98](0.748.127.196.98%20Accord%20avec%20la%20R%C3%A9publique%20du%20Soudan%20relatif%20aux%20services%20a%C3%A9riens%20entre%20leurs%20territoires%E2%80%A6%20%281963%29.md) | Accord du 18 février 1963 entre la Confédération suisse et la République du Soudan relatif aux services aériens entre leurs territoires respectifs et au-delà |  | 1964-09-21 | 1983-04-04 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.12](0.748.127.197.12%20Accord%20avec%20Sri%20Lanka%20relatif%20aux%20transports%20a%C3%A9riens%20%281966%29.md) | Accord du 19 mai 1966 entre la Suisse et Sri Lanka relatif aux transports aériens (avec annexe) |  | 1967-06-01 | 1997-07-21 ([RO 2002 2588](https://fedlex.data.admin.ch/eli/oc/2002/351)) |
