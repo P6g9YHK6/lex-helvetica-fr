@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 sur le casier judiciaire informatisé"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20040101/fr"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20040401/fr"
+version_date: "2004-04-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -44,25 +44,26 @@ But
 
 Le casier judiciaire sert les autorités fédérales et cantonales dans l’accomplissement des tâches suivantes:
 
-- a. conduite de procédures pénales cantonales ou fédérales, notamment les procédures pénales administratives, les procédures pénales militaires et les procédures de la Cour pénale fédérale;
+- a.[^art_2-1] conduite de procédures pénales cantonales ou fédérales, notamment les procédures pénales administratives, les procédures pénales militaires et les procédures du Tribunal pénal fédéral;
 - b. conduite des procédures d’entraide judiciaire internationale et d’extradition;
 - c. exécution des peines et des mesures, notamment modification et levée de mesures ainsi que planification de l’exécution;
 - d. exécution des contrôles de sécurité civils et militaires;
-- e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_2-1]et d’autres mesures d’expulsion administrative ou judiciaire, notamment les expulsions du territoire ordonnées par un tribunal et les mesures politiques d’éloignement;
-- f. appréciation de l’indignité éventuelle du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 28 juin 1998 sur l’asile[^art_2-2];
+- e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_2-2]et d’autres mesures d’expulsion administrative ou judiciaire, notamment les expulsions du territoire ordonnées par un tribunal et les mesures politiques d’éloignement;
+- f. appréciation de l’indignité éventuelle du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 28 juin 1998 sur l’asile[^art_2-3];
 - g. conduite de la procédure de naturalisation;
-- h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_2-3];
+- h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_2-4];
 - i. mise en œuvre de la protection consulaire;
-- j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_2-4];
+- j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^art_2-5];
 - k. prise et levée de mesures tutélaires ou de mesures de privation de liberté à des fins d’assistance;
-- l.[^art_2-5] examen des conditions d’admission et d’exclusion dans le cadre de la loi fédérale du 6 octobre 1995 sur le service civil[^art_2-6].
+- l.[^art_2-6] examen des conditions d’admission et d’exclusion dans le cadre de la loi fédérale du 6 octobre 1995 sur le service civil[^art_2-7].
 
-[^art_2-1]: RS 142.20 
-[^art_2-2]: RS 142.31 
-[^art_2-3]: RS 741.01 
-[^art_2-4]: RS 431.01 
-[^art_2-5]: Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
-[^art_2-6]: RS 824.0 
+[^art_2-1]: Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 26 sept. 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 172.220.117). 
+[^art_2-2]: RS 142.20 
+[^art_2-3]: RS 142.31 
+[^art_2-4]: RS 741.01 
+[^art_2-5]: RS 431.01 
+[^art_2-6]: Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
+[^art_2-7]: RS 824.0 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -78,22 +79,21 @@ Autorités concernées
 
 <sup>2</sup> Les autorités suivantes, non raccordées au casier judiciaire, communiquent leurs condamnations ou décisions ultérieures à l’office ou au service de coordination du canton compétent pour enregistrement dans le casier judiciaire:
 
-- a. les autorités mentionnées à l’al. 1, let. b à d, pour autant qu’elles ne sont pas raccordées au casier judiciaire;
-- b. la cour pénale fédérale;
+- a. les autorités mentionnées à l’al. 1, let. b à d, pour autant qu’elles ne sont pas raccordées au casier judiciaire; b.[^art_3-1] le Tribunal pénal fédéral;
 - c. les autorités administratives de la Confédération.
 
 <sup>3</sup> Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent consulter des données directement (en ligne):
 
-- a.[^art_3-1] les autorités énumérées à l’al. 1 ainsi que le service INTERPOL de l’Office fédéral de la police;
+- a.[^art_3-2] les autorités énumérées à l’al. 1 ainsi que le service INTERPOL de l’Office fédéral de la police;
 - b. le Ministère public de la Confédération;
-- c.[^art_3-2] l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire et de la prise ou de la levée de mesures d’éloignement;
+- c.[^art_3-3] l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire et de la prise ou de la levée de mesures d’éloignement;
 - d. le Groupe du personnel de l’armée, dans le cadre d’une exclusion de l’armée, de l’avancement et des mutations militaires;
 - e. l’Office fédéral des réfugiés;
-- f. l’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)[^art_3-3];
+- f. l’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)[^art_3-4];
 - g. les autorités cantonales de police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_3-4];
-- j.[^art_3-5] l’organe d’exécution du service civil.
+- i. les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_3-5];
+- j.[^art_3-6] l’organe d’exécution du service civil.
 
 <sup>4</sup> Dans l’accomplissement de leurs tâches légales, les autorités suivantes, non raccordées au casier judiciaire, peuvent demander un extrait du casier judiciaire auprès de l’office ou du service de coordination de leur canton:
 
@@ -104,14 +104,15 @@ Autorités concernées
 - e. les autorités cantonales compétentes pour effectuer les contrôles de sécurité relatifs à des personnes;
 - f. les autorités fédérales ou cantonales compétentes pour exercer le droit de grâce;
 - g. les autorités cantonales compétentes pour la conduite de la procédure de naturalisation;
-- h.[^art_3-6] le service de la Confédération compétent pour l’exécution de la section 5 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
+- h.[^art_3-7] le service de la Confédération compétent pour l’exécution de la section 5 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
 
-[^art_3-1]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
+[^art_3-1]: Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 26 sept. 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 172.220.117). 
 [^art_3-2]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
-[^art_3-3]: La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). 
-[^art_3-4]: RS 120 
-[^art_3-5]: Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
-[^art_3-6]: Introduite par le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
+[^art_3-3]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
+[^art_3-4]: La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). 
+[^art_3-5]: RS 120 
+[^art_3-6]: Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
+[^art_3-7]: Introduite par le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -269,14 +270,14 @@ Type de données
 - a. numéro d’identité (numéro de système successif);
 - b. nom, nom de naissance, prénom;
 - c. date, lieu, pays de naissance;
-- d. sexe;
-- e. lieu d’origine, nationalité;
+- d. sexe; e. lieu d’origine, nationalité;
 - f. parents;
 - g. état civil, conjoint ou conjointe;
 - h. adresse, domicile inconnu, sans domicile fixe;
 - i. mention d’un éventuel jugement;
 - j. mention d’une éventuelle enquête pénale en cours;
-- k. mention d’une éventuelle remarque interne; l. mention d’une éventuelle demande en suspens auprès d’un casier judiciaire à l’étranger;
+- k. mention d’une éventuelle remarque interne;
+- l. mention d’une éventuelle demande en suspens auprès d’un casier judiciaire à l’étranger;
 - m. état de séjour pour des citoyens étrangers;
 - n. date de mutation.
 
@@ -363,13 +364,14 @@ Les autorités cantonales compétentes enregistrent leurs communications au casi
 
 Communications des autorités fédérales et des autorités étrangères
 
-<sup>1</sup> La Cour pénale fédérale et les autorités administratives de la Confédération adressent leurs communications pour enregistrement directement à l’office.
+<sup>1</sup> Le Tribunal pénal fédéral et les autorités administratives de la Confédération adressent leurs communications pour enregistrement directement à l’office.[^art_20-1]
 
 <sup>2</sup> Les tribunaux militaires adressent leurs communications pour enregistrement à l’autorité compétente de la justice militaire. L’Office de l’auditeur en chef règle les détails.
 
-<sup>3</sup> Les condamnations prononcées à l’étranger contre des ressortissants suisses sont communiquées à l’office conformément à la Convention européenne d’entraide judiciaire en matière pénale du 20 avril 1959[^art_20-1] et aux traités internationaux.
+<sup>3</sup> Les condamnations prononcées à l’étranger contre des ressortissants suisses sont communiquées à l’office conformément à la Convention européenne d’entraide judiciaire en matière pénale du 20 avril 1959[^art_20-2] et aux traités internationaux.
 
-[^art_20-1]: RS 0.351.1 
+[^art_20-1]: Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 26 sept. 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 172.220.117). 
+[^art_20-2]: RS 0.351.1 
 
 ### Art. 21 <a id="art-21"></a>
 
@@ -523,7 +525,7 @@ Abrogée
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2000. Annexe<sup>29</sup>  (art. 17, al. 2)
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2000. Annexe<sup>32</sup>  (art. 17, al. 2)
 
 ## Autorisations de traitement des données dans le casier judiciaire
 
