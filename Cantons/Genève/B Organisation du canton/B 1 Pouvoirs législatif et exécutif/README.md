@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [B 1 03.0](B%201%2003.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20relative%20%C3%A0%20la%20n%C3%A9gociation%E2%80%A6%20%28L-CConv%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités des cantons avec l'étranger | L-CConv | 2001-08-11 | 2001-08-11 |
 | [B 1 12](B%201%2012%20Loi%20sur%20l%27incompatibilit%C3%A9%20de%20fonctions%20des%20conseillers%20d%27Etat%20%28LICE%29.md) | Loi sur l'incompatibilité de fonctions des conseillers d'Etat | LICE | 1997-12-06 | 1997-12-06 |
+| [B 1 15](B%201%2015%20Loi%20sur%20l%E2%80%99exercice%20des%20comp%C3%A9tences%20du%20Conseil%20d%E2%80%99Etat%20et%20l%E2%80%99organisation%20de%20l%E2%80%99administration%20%28LECO%29.md) | Loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration | LECO | 2002-03-01 | 2002-03-01 |
 | [B 1 15.06](B%201%2015.06%20R%C3%A8glement%20concernant%20les%20recours%20au%20Conseil%20d%27Etat.md) | Règlement concernant les recours au Conseil d'Etat |  | 1970-07-04 | 1970-07-04 |
 | [B 1 20](B%201%2020%20Loi%20concernant%20le%20traitement%20et%20la%20retraite%20des%20conseillers%20d%27Etat%20et%20du%20chancelier%20d%27Etat%20%28LTRCE%29.md) | Loi concernant le traitement et la retraite des conseillers d'Etat et du chancelier d'Etat | LTRCE | 1989-11-11 | 1989-11-11 |
 | [B 1 20.01](B%201%2020.01%20R%C3%A8glement%20concernant%20la%20retraite%20des%20conseillers%20d%27Etat%20et%20du%20chancelier%20d%27Etat%20%28RTRCE%29.md) | Règlement concernant la retraite des conseillers d'Etat et du chancelier d'Etat | RTRCE | 1985-01-01 | 1985-01-01 |
