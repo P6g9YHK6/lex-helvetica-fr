@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [211.113](211.113%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20pour%20l%27introduction%2C%20la%20formation%20et%20les%20inspections%20en%20mati%C3%A8re%20d%27%C3%A9tat%E2%80%A6.md) | Arrêté fixant les indemnités pour l'introduction, la formation et les inspections en matière d'état civil |  | 1984-01-01 | 1984-01-01 |
 | [211.603](211.603%20R%C3%A8glement%20concernant%20l%27organisation%20du%20service%20technique%20cantonal%20du%20registre%20foncier.md) | Règlement concernant l'organisation du service technique cantonal du registre foncier |  | 1912-09-17 | 1912-09-17 |
 | [211.605](211.605%20R%C3%A8glement%20concernant%20la%20conservation%20des%20mensurations%20cadastrales.md) | Règlement concernant la conservation des mensurations cadastrales |  | 1980-03-01 | 1980-03-01 |
 | [211.606](211.606%20R%C3%A8glement%20concernant%20l%27abornement%20des%20propri%C3%A9t%C3%A9s.md) | Règlement concernant l'abornement des propriétés |  | 1938-03-22 | 1938-03-22 |
