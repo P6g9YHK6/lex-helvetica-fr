@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -15,5 +15,6 @@
 | [L 1 15](L%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LaLRN%29.md) | Loi d'application de la loi fédérale sur les routes nationales | LaLRN | 1994-06-25 | 1994-06-25 |
 | [L 1 30.01](L%201%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99am%C3%A9nagement%E2%80%A6%20%28RaLAT%29.md) | Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire | RaLAT | 1994-01-01 | 1994-01-01 |
 | [L 1 40.01](L%201%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99extension%20des%20voies%20de%20communication%20et%20l%E2%80%99am%C3%A9nagement%E2%80%A6%20%28RExt%29.md) | Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités | RExt | 1995-11-23 | 1995-11-23 |
+| [L 1 45](L%201%2045%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20zones%20de%20d%C3%A9veloppement%20industriel%20ou%20d%E2%80%99activit%C3%A9s%20mixtes%20%28LZIAM%29.md) | Loi générale sur les zones de développement industriel ou d’activités mixtes | LZIAM | 2001-06-02 | 2001-06-02 |
 | [L 1 50](L%201%2050%20Loi%20sur%20le%20remembrement%20foncier%20urbain%20%28LRFU%29.md) | Loi sur le remembrement foncier urbain | LRFU | 1994-06-25 | 1994-06-25 |
 | [L 1 60.02](L%201%2060.02%20R%C3%A8glement%20instituant%20des%20mesures%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%E2%80%A6%20%28RaLCPR%29.md) | Règlement instituant des mesures d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre | RaLCPR | 1995-01-19 | 1995-01-19 |
