@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -20,10 +20,14 @@
 | [D 3 14.01](D%203%2014.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%E2%80%A6%20%28revenu%20imposable%2C%20RIPP-IV%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques (LIPP-IV) Impôt sur le revenu (revenu imposable) | RIPP-IV | 2001-11-22 | 2001-11-22 |
 | [D 3 15.04](D%203%2015.04%20R%C3%A8glement%20concernant%20la%20r%C3%A9duction%20de%20l%27imp%C3%B4t%20sur%20le%20b%C3%A9n%C3%A9fice%20et%20le%20revenu%20et%20du%20droit%20de%20vente%E2%80%A6%20%28RRILSI%29.md) | Règlement concernant la réduction de l'impôt sur le bénéfice et le revenu et du droit de vente en cas de liquidation de sociétés immobilières | RRILSI | 1996-02-01 | 1996-02-01 |
 | [D 3 16.01](D%203%2016.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques-%20D%C3%A9termination%E2%80%A6%20%28RIPP-V%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques- Détermination du revenu net - Calcul de l'impôt et rabais d'impôt - Compensation des effets de la progression à froid | RIPP-V | 2001-12-29 | 2001-12-29 |
+| [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2002-01-01 |
+| [D 3 20](D%203%2020%20Loi%20sur%20l%27imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%20et%20morales%20%28LISP%29.md) | Loi sur l'imposition à la source des personnes physiques et morales | LISP | 2002-01-01 | 2002-01-01 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 1996-11-01 |
 | [D 3 40](D%203%2040%20Loi%20sur%20les%20mutations%20au%20registre%20foncier%20%28LMRF%29.md) | Loi sur les mutations au registre foncier | LMRF | 1959-01-04 | 1959-01-04 |
+| [D 3 45](D%203%2045%20Loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20par%20l%27%C3%A9conomie%20priv%C3%A9e%20%28LRCEP%29.md) | Loi sur la constitution de réserves de crise par l'économie privée | LRCEP | 2002-01-01 | 2002-01-01 |
 | [D 3 45.01](D%203%2045.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20par%20l%27%C3%A9conomie%20priv%C3%A9e%20%28RRCEP%29.md) | Règlement d'exécution de la loi sur la constitution de réserves de crise par l'économie privée | RRCEP | 1994-01-01 | 1994-01-01 |
+| [D 3 50](D%203%2050%20Loi%20sur%20les%20all%C3%A9gements%20fiscaux%20pour%20les%20r%C3%A9serves%20de%20crise%20%28LAFRC%29.md) | Loi sur les allégements fiscaux pour les réserves de crise | LAFRC | 2002-01-01 | 2002-01-01 |
 | [D 3 60](D%203%2060%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%E2%80%99interdiction%20des%20arrangements%E2%80%A6%20%28CIAF%29.md) | Concordat entre les cantons de la Confédération suisse sur l’interdiction des arrangements fiscaux | CIAF | 1960-01-08 | 1960-01-08 |
 | [D 3 60.0](D%203%2060.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%2C%20au%20nom%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%E2%80%A6%20%28L-CIAF%29.md) | Loi autorisant le Conseil d'Etat à adhérer, au nom de la République et canton de Genève, au concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | L-CIAF | 1959-11-27 | 1959-11-27 |
 | [D 3 65](D%203%2065%20Concordat%20sur%20l%27entraide%20judiciaire%20pour%20l%27ex%C3%A9cution%20des%20pr%C3%A9tentions%20de%20droit%20public%20%28CEJDP%29.md) | Concordat sur l'entraide judiciaire pour l'exécution des prétentions de droit public | CEJDP | 1977-03-28 | 1977-03-28 |
