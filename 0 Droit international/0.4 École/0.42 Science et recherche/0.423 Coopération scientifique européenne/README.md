@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [0.423.32](0.423.32%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20l%27%C3%A9tablissement%20d%27un%20projet%20de%20petites%20centrales%20h%C3%A9liothermiques%20%281977%29.md) | Accord d'exécution du 6 octobre 1977 relatif à l'établissement d'un projet de petites centrales héliothermiques (avec annexes) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.51](0.423.51%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20recherche%20et%20de%20d%C3%A9veloppement%20de%20syst%C3%A8mes%E2%80%A6%20%281977%29.md) | Accord d'exécution du 6 octobre 1977 relatif à un programme de recherche et de développement de systèmes artificiels d'exploitation de l'énergie géothermique (avec annexe) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.71](0.423.71%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20recherche%20et%20de%20d%C3%A9veloppement%20en%20mati%C3%A8re%E2%80%A6%20%281977%29.md) | Accord d'exécution du 6 octobre 1977 relatif à un programme de recherche et de développement en matière de production d'hydrogène à partir de l'eau (avec annexe) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
+| [0.423.93](0.423.93%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20recherche%20et%20de%20d%C3%A9veloppement%20en%20mati%C3%A8re%E2%80%A6%20%281977%29.md) | Accord d'exécution du 16 mars 1977 relatif à un programme de recherche et de développement en matière de systèmes de pompes à chaleur pour une utilisation rationnelle de l'énergie (avec annexe) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
