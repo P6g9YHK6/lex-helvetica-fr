@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [161](161%20Organisation%20judiciaire/) | Organisation judiciaire | <details><summary>3 actes, voir le contenu</summary>📄 <a href="161%20Organisation%20judiciaire/161.13%20R%C3%A8glement%20de%20la%20tenue%20vestimentaire%20aux%20audiences.md">161.13</a> Règlement de la tenue vestimentaire aux audiences<br>📄 <a href="161%20Organisation%20judiciaire/161.5%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20notification%20d%27actes%20judiciaires.md">161.5</a> Arrêté relatif à la notification d&#x27;actes judiciaires<br>📄 <a href="161%20Organisation%20judiciaire/161.7%20Loi%20sur%20la%20supputation%20des%20d%C3%A9lais%20de%20droit%20cantonal.md">161.7</a> Loi sur la supputation des délais de droit cantonal</details> |
-| [162](162%20Autorit%C3%A9s%20judiciaires/) | Autorités judiciaires | <details><summary>2 actes, voir le contenu</summary>📂 <a href="162%20Autorit%C3%A9s%20judiciaires/162.22%20Tribunal%20des%20prud%27hommes/">162.22</a> Tribunal des prud&#x27;hommes (2)</details> |
+| [162](162%20Autorit%C3%A9s%20judiciaires/) | Autorités judiciaires | <details><summary>3 actes, voir le contenu</summary>📂 <a href="162%20Autorit%C3%A9s%20judiciaires/162.22%20Tribunal%20des%20prud%27hommes/">162.22</a> Tribunal des prud&#x27;hommes (2)<br>📂 <a href="162%20Autorit%C3%A9s%20judiciaires/162.6%20Statut%20des%20magistrats%20et%20fonctionnaires%20judiciaires/">162.6</a> Statut des magistrats et fonctionnaires judiciaires (1)</details> |
 | [164](164%20Frais%20de%20justice/) | Frais de justice | <details><summary>1 actes, voir le contenu</summary>📄 <a href="164%20Frais%20de%20justice/164.1%20Loi%20concernant%20le%20tarif%20des%20frais%20de%20justice%20%28LTFrais%29.md">164.1</a> Loi concernant le tarif des frais de justice</details> |
 | [165](165%20Avocats/) | Avocats | <details><summary>1 actes, voir le contenu</summary>📂 <a href="165%20Avocats/165.3%20D%C3%A9pens/">165.3</a> Dépens (1)</details> |
