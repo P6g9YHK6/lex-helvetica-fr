@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -10,3 +10,5 @@
 |---|---|---|
 | [812](812%20H%C3%B4pitaux/) | Hôpitaux | <details><summary>4 actes, voir le contenu</summary>📂 <a href="812%20H%C3%B4pitaux/812.2%20H%C3%B4pitaux%20publics%20et%20%C3%A9coles%20hospitali%C3%A8res/">812.2</a> Hôpitaux publics et écoles hospitalières (1)<br>📂 <a href="812%20H%C3%B4pitaux/812.5%20Cliniques%20psychiatriques/">812.5</a> Cliniques psychiatriques (3)</details> |
 | [813](813%20Substances%20th%C3%A9rapeutiques%2C%20stup%C3%A9fiants%20et%20produits%20chimiques/) | Substances thérapeutiques, stupéfiants et produits chimiques | <details><summary>1 actes, voir le contenu</summary>📂 <a href="813%20Substances%20th%C3%A9rapeutiques%2C%20stup%C3%A9fiants%20et%20produits%20chimiques/813.1%20Dispositions%20g%C3%A9n%C3%A9rales/">813.1</a> Dispositions générales (1)</details> |
+| [815](815%20Lutte%20contre%20les%20maladies/) | Lutte contre les maladies | <details><summary>1 actes, voir le contenu</summary>📂 <a href="815%20Lutte%20contre%20les%20maladies/815.1%20Maladies%20transmissibles/">815.1</a> Maladies transmissibles (1)</details> |
+| [817](817%20Denr%C3%A9es%20alimentaires/) | Denrées alimentaires | <details><summary>1 actes, voir le contenu</summary>📄 <a href="817%20Denr%C3%A9es%20alimentaires/817.015%20Ordonnance%20sur%20l%27exploitation%20de%20distributeurs%20automatiques%20de%20marchandises%20et%20de%20prestations%E2%80%A6.md">817.015</a> Ordonnance sur l&#x27;exploitation de distributeurs automatiques de marchandises et de prestations de services</details> |
