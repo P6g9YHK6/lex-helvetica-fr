@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [916.110](916.110%20R%C3%A8glement%20relatif%20%C3%A0%20l%27organisation%20de%20la%20Centrale%20cantonale%20des%20bl%C3%A9s.md) | Règlement relatif à l'organisation de la Centrale cantonale des blés |  | 1939-03-17 | 1939-03-17 |
+| [916.140](916.140%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9limitation%20en%20zones%20du%20vignoble.md) | Arrêté concernant la délimitation en zones du vignoble |  | 1980-10-03 | 1980-10-03 |
 | [916.406](916.406%20Loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27exercice%20intercantonal%20du%20commerce%20de%20b%C3%A9tail.md) | Loi d'adhésion au concordat sur l'exercice intercantonal du commerce de bétail |  | 1925-01-01 | 1925-01-01 |
 | [917.100](917.100%20Ordonnance%20concernant%20l%27assurance%20contre%20les%20accidents%20professionnels%20et%20la%20pr%C3%A9vention%20des%20accidents%E2%80%A6.md) | Ordonnance concernant l'assurance contre les accidents professionnels et la prévention des accidents dans l'agriculture |  | 1972-01-01 | 1972-01-01 |
