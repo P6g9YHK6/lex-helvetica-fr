@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 3 05](I%203%2005%20Loi%20sur%20les%20spectacles%20et%20les%20divertissements%20%28LSD%29.md) | Loi sur les spectacles et les divertissements | LSD | 2003-08-23 | 2003-08-23 |
 | [I 3 05.03](I%203%2005.03%20R%C3%A8glement%20concernant%20les%20spectacles%20et%20les%20divertissements%20ainsi%20que%20la%20perception%20du%20droit%E2%80%A6%20%28RSD%29.md) | Règlement concernant les spectacles et les divertissements ainsi que la perception du droit des pauvres | RSD | 2003-02-20 | 2003-02-20 |
 | [I 3 10.04](I%203%2010.04%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20des%20appareils%20automatiques.md) | Règlement relatif au contrôle des appareils automatiques |  | 1994-01-01 | 1994-01-01 |
 | [I 3 15](I%203%2015%20Huiti%C3%A8me%20convention%20relative%20%C3%A0%20la%20Loterie%20de%20la%20Suisse%20romande%20%28C-LoRo%29.md) | Huitième convention relative à la Loterie de la Suisse romande | C-LoRo | 1995-03-01 | 1995-03-01 |
