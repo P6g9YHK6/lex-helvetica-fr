@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -41,5 +41,6 @@
 | [451.337](451.337%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20zone%20alluviale%20de%20Gletschboden%20et%20de%20la%20marge%20glaciaire%E2%80%A6.md) | Décision concernant la protection de la zone alluviale de "Gletschboden" et de la marge glaciaire du glacier du Rhône à Oberwald |  | 1999-03-26 | 1999-03-26 |
 | [451.339](451.339%20D%C3%A9cision%20concernant%20la%20protection%20du%20bas-marais%20Zwisched%20B%C3%A4ch%20%C3%A0%20Obergesteln.md) | Décision concernant la protection du bas-marais "Zwisched Bäch" à Obergesteln |  | 1999-12-17 | 1999-12-17 |
 | [451.340](451.340%20D%C3%A9cision%20concernant%20la%20protection%20du%20site%20mar%C3%A9cageux%20Albrun%2C%20du%20bas-marais%20Oxefeld%20et%20du%20bas-marais%E2%80%A6.md) | Décision concernant la protection du site marécageux "Albrun", du bas-marais "Oxefeld" et du bas-marais "Blatt" à Binn |  | 1999-12-17 | 1999-12-17 |
+| [451.341](451.341%20D%C3%A9cision%20concernant%20la%20protection%20du%20site%20des%20Epines%20%C3%A0%20Conthey.md) | Décision concernant la protection du site des Epines à Conthey |  | 2000-01-21 | 2000-01-21 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
