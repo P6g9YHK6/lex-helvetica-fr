@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [312.0](312.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20p%C3%A9nale%20%28PPF%29.md) | Loi fédérale du 15 juin 1934 sur la procédure pénale | PPF | 1935-01-01 | 2002-01-01 ([RO 2001 3071](https://fedlex.data.admin.ch/eli/oc/2001/459)) |
 | [312.3](312.3%20Ordonnance%20r%C3%A9glant%20la%20communication%20des%20d%C3%A9cisions%20p%C3%A9nales%20prises%20par%E2%80%A6%20%28Ordonnance%20sur%20la%20communication%29.md) | Ordonnance du 1<sup>er</sup> décembre 1999 réglant la communication des décisions pénales prises par les autorités cantonales (Ordonnance sur la communication) |  | 2000-01-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
+| [312.5](312.5%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28LAVI%29.md) | Loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI) | LAVI | 1993-01-01 | 2002-10-01 ([RO 2002 2997](https://fedlex.data.admin.ch/eli/oc/2002/431)) |
