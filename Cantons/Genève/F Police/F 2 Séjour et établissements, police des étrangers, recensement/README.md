@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [F 2 05.01](F%202%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20Conf%C3%A9d%C3%A9r%C3%A9s%20%28RSEC%29.md) | Règlement d'application de la loi sur le séjour et l'établissement des Confédérés | RSEC | 1993-05-25 | 1993-05-25 |
+| [F 2 12.0](F%202%2012.0%20Loi%20d%27approbation%20du%20concordat%20sur%20l%27ex%C3%A9cution%20de%20la%20d%C3%A9tention%20administrative%20%C3%A0%20l%27%C3%A9gard%E2%80%A6%20%28L-CEDA%29.md) | Loi d'approbation du concordat sur l'exécution de la détention administrative à l'égard des étrangers | L-CEDA | 1997-09-29 | 1997-09-29 |
 | [F 2 15](F%202%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27asile%20%28LaLAsi%29.md) | Loi d'application de la loi fédérale sur l'asile | LaLAsi | 1994-06-25 | 1994-06-25 |
 | [F 2 20](F%202%2020%20Loi%20concernant%20le%20contr%C3%B4le%20de%20la%20population%20%28LCPop%29.md) | Loi concernant le contrôle de la population | LCPop | 1993-05-25 | 1993-05-25 |
 | [F 2 20.04](F%202%2020.04%20R%C3%A8glement%20relatif%20aux%20taxes%20per%C3%A7ues%20par%20l%27office%20cantonal%20de%20la%20population%20pour%20fourniture%E2%80%A6%20%28RTOCP%29.md) | Règlement relatif aux taxes perçues par l'office cantonal de la population pour fourniture de listes de données personnelles et statistiques | RTOCP | 1994-01-01 | 1994-01-01 |
