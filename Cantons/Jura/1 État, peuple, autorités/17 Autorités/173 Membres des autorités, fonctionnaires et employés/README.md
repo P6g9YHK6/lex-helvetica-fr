@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [173.31](173.31%20Ordonnance%20sur%20la%20promesse%20solennelle.md) | Ordonnance sur la promesse solennelle |  | 1983-11-01 | 1983-11-01 |
 | [173.411.02](173.411.02%20R%C3%A8glement%20concernant%20la%20commission%20d%E2%80%99%C3%A9valuation%20des%20fonctions.md) | Règlement concernant la commission d’évaluation des fonctions |  | 1991-09-24 | 1991-09-24 |
 | [173.411.1](173.411.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20traitement%20des%20membres%20du%20Gouvernement.md) | Arrêté fixant le traitement des membres du Gouvernement |  | 1990-01-01 | 1990-01-01 |
+| [173.411.11](173.411.11%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20horaires%20et%20de%20d%C3%A9placement%20dues%20aux%20anciens%20membres%E2%80%A6.md) | Ordonnance concernant les indemnités horaires et de déplacement dues aux anciens membres du Gouvernement pour l’exécution des mandats qui leur sont confiés |  | 1991-10-01 | 1991-10-01 |
 | [173.411.2](173.411.2%20Arr%C3%AAt%C3%A9%20concernant%20la%20classification%20des%20emplois%20de%20la%20fonction%20publique.md) | Arrêté concernant la classification des emplois de la fonction publique |  | 1985-03-05 | 1985-03-05 |
 | [173.411.41](173.411.41%20R%C3%A8glement%20concernant%20les%20conditions%20et%20la%20proc%C3%A9dure%20applicables%20aux%20modifications%20de%20traitements%E2%80%A6.md) | Règlement concernant les conditions et la procédure applicables aux modifications de traitements des magistrats, fonctionnaires et employés de la République et Canton du Jura |  | 1986-05-06 | 1986-05-06 |
 | [173.411.5](173.411.5%20Ordonnance%20concernant%20le%20versement%20des%20allocations%20familiales%20et%20pour%20enfants%20aux%20magistrats%E2%80%A6.md) | Ordonnance concernant le versement des allocations familiales et pour enfants aux magistrats, fonctionnaires et employés occupés à temps partiel |  | 1980-03-01 | 1980-03-01 |
