@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
+![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20peaux%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des peaux (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 470](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20os%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des os (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 477](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.362.1](0.946.291.362.1%20R%C3%A8glement%20de%20proc%C3%A9dure%20de%20la%20commission%20d%27arbitrage%20pour%20la%20liquidation%20de%20l%27ancien%20clearing%E2%80%A6%20%281958%29.md) | Règlement de procédure du 27 juin 1958 de la commission d'arbitrage pour la liquidation de l'ancien clearing germano-suisse |  | 1958-09-01 | 1958-09-01 ([RO 1958 690](https://fedlex.data.admin.ch/eli/oc/1958/660_690_689)) |
 | [0.946.291.363](0.946.291.363%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20p%C3%A9r%C3%A9quation%20des%20charges%20en%20Allemagne%20%281952%29.md) | Accord du 26 août 1952 entre la Confédération suisse et la République fédérale d'Allemagne sur la péréquation des charges en Allemagne |  | 1953-03-19 | 1953-03-19 ([RO 1953 134](https://fedlex.data.admin.ch/eli/oc/1953/134_134_134)) |
 | [0.946.291.364](0.946.291.364%20Accord%20sur%20les%20dettes%20ext%C3%A9rieures%20allemandes%20%281953%29.md) | Accord du 27 février 1953 sur les dettes extérieures allemandes |  | 1953-12-31 | 1953-12-31 ([RO 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
 | [0.946.291.364.1](0.946.291.364.1%20Accord%20concernant%20le%20r%C3%A8glement%20des%20dettes%20fonci%C3%A8res%20en%20francs%20suisses%20%281953%29.md) | Accord du 23 février 1953 concernant le règlement des dettes foncières en francs suisses |  | 1953-02-23 | 1953-02-23 ([RO 1954 142](https://fedlex.data.admin.ch/eli/oc/1954/140_142_1311)) |
