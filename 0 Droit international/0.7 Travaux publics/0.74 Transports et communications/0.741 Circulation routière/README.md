@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.741.21](0.741.21%20Convention%20sur%20l%27unification%20de%20la%20signalisation%20routi%C3%A8re%20%281931%29.md) | Convention du 30 mars 1931 sur l'unification de la signalisation routière (avec annexe) |  | 1935-04-19 | 1935-04-19 ([RO 50 1130](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
 | [0.741.319.136](0.741.319.136%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20relatif%20%C3%A0%20la%20r%C3%A9paration%20des%20dommages%20en%20cas%E2%80%A6%20%281969%29.md) | Accord du 30 mai 1969 entre la Confédération suisse et la République fédérale d'Allemagne relatif à la réparation des dommages en cas d'accidents de la circulation |  | 1971-07-22 | 1971-07-22 ([RO 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
 | [0.741.319.349](0.741.319.349%20%C3%89change%20de%20notes%20concernant%20la%20r%C3%A9paration%20r%C3%A9ciproque%20des%20dommages%20subis%20par%E2%80%A6%20%28avec%20m%C3%A9morandum%29.md) | Échange de notes du 16 octobre 1958 concernant la réparation réciproque des dommages subis par des ressortissants suisses ou français lors d'accidents causés par des véhicules automobiles (avec mémorandum) |  | 1958-07-01 | 1958-07-01 ([RO 1958 1087](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
+| [0.741.319.454](0.741.319.454%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20relatif%20%C3%A0%20la%20r%C3%A9paration%20des%20dommages%20en%20cas%20d%27accidents%E2%80%A6%20%281978%29.md) | Accord du 16 août 1978 entre la Confédération suisse et la République italienne relatif à la réparation des dommages en cas d'accidents de la circulation |  | 1979-12-15 | 1979-12-15 ([RO 1980 163](https://fedlex.data.admin.ch/eli/oc/1980/163_163_163)) |
 | [0.741.319.518](0.741.319.518%20Accord%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20relatif%20%C3%A0%20la%20r%C3%A9paration%20des%20dommages%20en%20cas%20d%27accidents%E2%80%A6%20%281975%29.md) | Accord du 15 avril 1975 entre la Confédération suisse et le Grand-Duché de Luxembourg relatif à la réparation des dommages en cas d'accidents de la circulation |  | 1975-08-11 | 1975-08-11 ([RO 1975 1497](https://fedlex.data.admin.ch/eli/oc/1975/1497_1497_1497)) |
 | [0.741.531.917.2](0.741.531.917.2%20%C3%89change%20de%20notes%20avec%20la%20Belgique%20sur%20la%20reconnaissance%20r%C3%A9ciproque%20des%20permis%20de%20conduire%20pour%E2%80%A6%20%281971%29.md) | Échange de notes du 1<sup>er</sup> juillet 1971 entre la Suisse et la Belgique sur la reconnaissance réciproque des permis de conduire pour véhicules automobiles |  | 1971-07-01 | 1971-07-01 ([RO 1972 773](https://fedlex.data.admin.ch/eli/oc/1972/765_773_697)) |
 | [0.741.531.941.8](0.741.531.941.8%20%C3%89change%20de%20notes%20avec%20la%20Hongrie%20sur%20la%20reconnaissance%20r%C3%A9ciproque%20des%20permis%20de%20conduire%20pour%E2%80%A6%20%281971%29.md) | Échange de notes du 10 septembre 1971 entre la Suisse et la Hongrie sur la reconnaissance réciproque des permis de conduire pour véhicules automobiles |  | 1971-09-30 | 1971-09-30 ([RO 1972 775](https://fedlex.data.admin.ch/eli/oc/1972/767_775_699)) |
