@@ -1,0 +1,11 @@
+# 📂 VD 740: Transports en commun
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [740.23.1](740.23.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20%C2%ABFonds%20d%27entraide%20en%20faveur%20des%20entreprises%20priv%C3%A9es%20de%20chemin%20de%20fer%E2%80%A6%20%28AF-CFN%29.md) | Arrêté instituant un «Fonds d'entraide en faveur des entreprises privées de chemin de fer et de navigation du Canton de Vaud» | AF-CFN | 1938-11-22 | 1938-11-22 |
