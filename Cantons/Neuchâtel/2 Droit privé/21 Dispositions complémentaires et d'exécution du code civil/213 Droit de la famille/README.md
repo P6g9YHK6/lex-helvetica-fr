@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [213.22](213.22%20Contributions%20d%27entretien/) | Contributions d'entretien | <details><summary>1 actes, voir le contenu</summary>📄 <a href="213.22%20Contributions%20d%27entretien/213.221%20Loi%20sur%20le%20recouvrement%20et%20l%27avance%20des%20contributions%20d%27entretien%20%28LRACE%29.md">213.221</a> Loi sur le recouvrement et l&#x27;avance des contributions d&#x27;entretien</details> |
 | [213.3](213.3%20Tutelle/) | Tutelle | <details><summary>2 actes, voir le contenu</summary>📄 <a href="213.3%20Tutelle/213.32%20Loi%20concernant%20les%20autorit%C3%A9s%20de%20protection%20de%20l%27enfant%20et%20de%20l%27adulte%20%28LAPEA%29.md">213.32</a> Loi concernant les autorités de protection de l&#x27;enfant et de l&#x27;adulte<br>📄 <a href="213.3%20Tutelle/213.33%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20deniers%20pupillaires.md">213.33</a> Arrêté concernant le placement des deniers pupillaires</details> |
 
 ## Actes
