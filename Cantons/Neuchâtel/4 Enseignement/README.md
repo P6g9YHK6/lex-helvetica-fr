@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [41](41%20Enseignement/) | Enseignement | <details><summary>38 actes, voir le contenu</summary>📂 <a href="41%20Enseignement/410%20Scolarit%C3%A9%20obligatoire/">410</a> Scolarité obligatoire (13)<br>📂 <a href="41%20Enseignement/411%20Enseignement%20secondaire%20sup%C3%A9rieur/">411</a> Enseignement secondaire supérieur (1)<br>📂 <a href="41%20Enseignement/414%20Formation%20professionnelle/">414</a> Formation professionnelle (11)<br>📂 <a href="41%20Enseignement/415%20Formation%20du%20corps%20enseignant/">415</a> Formation du corps enseignant (2)<br>📂 <a href="41%20Enseignement/416%20Universit%C3%A9%20et%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/">416</a> Université et hautes écoles spécialisées (10)<br>📂 <a href="41%20Enseignement/417%20%C3%89ducation%20physique%20et%20sports/">417</a> Éducation physique et sports (1)</details> |
+| [41](41%20Enseignement/) | Enseignement | <details><summary>39 actes, voir le contenu</summary>📂 <a href="41%20Enseignement/410%20Scolarit%C3%A9%20obligatoire/">410</a> Scolarité obligatoire (13)<br>📂 <a href="41%20Enseignement/411%20Enseignement%20secondaire%20sup%C3%A9rieur/">411</a> Enseignement secondaire supérieur (1)<br>📂 <a href="41%20Enseignement/414%20Formation%20professionnelle/">414</a> Formation professionnelle (11)<br>📂 <a href="41%20Enseignement/415%20Formation%20du%20corps%20enseignant/">415</a> Formation du corps enseignant (2)<br>📂 <a href="41%20Enseignement/416%20Universit%C3%A9%20et%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/">416</a> Université et hautes écoles spécialisées (11)<br>📂 <a href="41%20Enseignement/417%20%C3%89ducation%20physique%20et%20sports/">417</a> Éducation physique et sports (1)</details> |
 | [44](44%20Science/) | Science | <details><summary>3 actes, voir le contenu</summary>📂 <a href="44%20Science/441%20Observatoire%20cantonal/">441</a> Observatoire cantonal (1)<br>📂 <a href="44%20Science/442%20Documentation/">442</a> Documentation (2)</details> |
 | [46](46%20Environnement/) | Environnement | <details><summary>4 actes, voir le contenu</summary>📂 <a href="46%20Environnement/461%20Protection%20de%20la%20nature/">461</a> Protection de la nature (4)</details> |
