@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [412.1](412.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28LALFPr%29.md) | Loi d'application de la loi fédérale sur la formation professionnelle | LALFPr | 1996-05-01 | 1996-05-01 |
 | [412.100](412.100%20Ordonnance%20concernant%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%E2%80%A6%20%28OLALFPr%29.md) | Ordonnance concernant la loi d'application de la loi fédérale sur la formation professionnelle | OLALFPr | 1996-07-01 | 1996-07-01 |
+| [412.107](412.107%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20professionnelle%20commerciale%20d%C3%A9livr%C3%A9e%20par%20les%20Ecoles%20sup%C3%A9rieures%20de%20commerce%E2%80%A6%20%281999%29.md) | Règlement de la maturité professionnelle commerciale délivrée par les Ecoles supérieures de commerce du canton du Valais |  | 1999-09-01 | 1999-09-01 |
 | [412.113](412.113%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20peintre%20en%20b%C3%A2timents.md) | Règlement concernant la formation de chef d'équipe peintre en bâtiments |  | 1997-03-01 | 1997-03-01 |
