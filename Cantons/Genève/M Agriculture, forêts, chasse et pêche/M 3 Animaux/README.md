@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -17,5 +17,6 @@
 | [M 3 25.06](M%203%2025.06%20R%C3%A8glement%20relatif%20%C3%A0%20la%20vaccination%20contre%20la%20peste%20porcine.md) | Règlement relatif à la vaccination contre la peste porcine |  | 1959-04-01 | 1959-04-01 |
 | [M 3 30.04](M%203%2030.04%20R%C3%A8glement%20concernant%20l%27%C3%A9levage%20de%20souches%20pures%20d%27abeilles.md) | Règlement concernant l'élevage de souches pures d'abeilles |  | 1965-04-25 | 1965-04-25 |
 | [M 3 35.03](M%203%2035.03%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20les%20honoraires%20de%20l%27office%20v%C3%A9t%C3%A9rinaire%20cantonal.md) | Règlement sur les émoluments et les honoraires de l'office vétérinaire cantonal |  | 2000-02-10 | 2000-02-10 |
+| [M 3 50.02](M%203%2050.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28RaLPA%29.md) | Règlement d'application de la loi fédérale sur la protection des animaux | RaLPA | 2002-10-17 | 2002-10-17 |
 | [M 3 50.07](M%203%2050.07%20R%C3%A8glement%20de%20la%20fourri%C3%A8re%20cantonale%20%28RFour%29.md) | Règlement de la fourrière cantonale | RFour | 1991-01-31 | 1991-01-31 |
 | [M 3 50.12](M%203%2050.12%20R%C3%A8glement%20sur%20la%20d%C3%A9tention%20d%27animaux%20sauvages%20dangereux.md) | Règlement sur la détention d'animaux sauvages dangereux |  | 1986-07-10 | 1986-07-10 |
