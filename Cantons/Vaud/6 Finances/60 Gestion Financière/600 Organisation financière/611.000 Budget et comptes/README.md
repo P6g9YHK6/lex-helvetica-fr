@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [611.11.1](611.11.1%20R%C3%88GLEMENT%20sur%20la%20comptabilit%C3%A9%20g%C3%A9n%C3%A9rale%20de%20l%27Etat%20%28RCGE%29.md) | RÈGLEMENT sur la comptabilité générale de l'Etat | RCGE | 1951-07-01 | 1951-07-01 |
 | [611.11.2](611.11.2%20R%C3%88GLEMENT%20concernant%20la%20tenue%20de%20la%20comptabilit%C3%A9%20de%20l%27Etat%20de%20Vaud%20%28RTCGE%29.md) | RÈGLEMENT concernant la tenue de la comptabilité de l'Etat de Vaud | RTCGE | 1946-01-01 | 1946-01-01 |
