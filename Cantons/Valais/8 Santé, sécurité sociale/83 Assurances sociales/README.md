@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Domaines
 
@@ -20,6 +20,7 @@
 | [831.4](831.4%20Concordat%20sur%20la%20cr%C3%A9ation%20et%20l%27exploitation%20de%20l%27Autorit%C3%A9%20de%20surveillance%20LPP%20et%20des%20fondations%E2%80%A6.md) | Concordat sur la création et l'exploitation de l'Autorité de surveillance LPP et des fondations de Suisse occidentale |  | 1988-11-14 | 1988-11-14 |
 | [832.1](832.1%20Loi%20sur%20l%27assurance%20maladie.md) | Loi sur l'assurance maladie |  | 1996-01-01 | 1996-01-01 ([VS 2020-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/894/pdf_file)) |
 | [832.100](832.100%20Ordonnance%20d%C3%A9signant%20les%20autorit%C3%A9s%20et%20les%20proc%C3%A9dures%20en%20mati%C3%A8re%20d%27assurance%20maladie.md) | Ordonnance désignant les autorités et les procédures en matière d'assurance maladie |  | 1996-03-13 | 1996-03-13 |
+| [832.101](832.101%20Ordonnance%20sur%20le%20fonds%20cantonal%20de%20secours%20en%20mati%C3%A8re%20d%27assurance-maladie.md) | Ordonnance sur le fonds cantonal de secours en matière d'assurance-maladie |  | 2001-01-01 | 2001-01-01 |
 | [832.102](832.102%20R%C3%A8glement%20concernant%20la%20composition%20et%20l%27organisation%20du%20tribunal%20arbitral%20pr%C3%A9vu%20%C3%A0%20l%27article%2025%E2%80%A6.md) | Règlement concernant la composition et l'organisation du tribunal arbitral prévu à l'article 25 de la LAMA, ainsi que la procédure à suivre devant ce tribunal |  | 1999-01-01 | 1999-01-01 |
 | [832.106](832.106%20Arr%C3%AAt%C3%A9%20concernant%20l%27affiliation%20obligatoire%20%C3%A0%20l%27assurance-maladie%20de%20certaines%20cat%C3%A9gories%E2%80%A6.md) | Arrêté concernant l'affiliation obligatoire à l'assurance-maladie de certaines catégories d'étrangers |  | 1994-03-02 | 1994-03-02 |
 | [832.107](832.107%20Arr%C3%AAt%C3%A9%20fixant%20les%20dispositions%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20modifiant%20le%20premier%20titre%20de%20la%20loi%E2%80%A6.md) | Arrêté fixant les dispositions d'exécution de la loi fédérale modifiant le premier titre de la loi sur l'assurance en cas de maladie et d'accidents |  | 1986-12-17 | 1986-12-17 |
