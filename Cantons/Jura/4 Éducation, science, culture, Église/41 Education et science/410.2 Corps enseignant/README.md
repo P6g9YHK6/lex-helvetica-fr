@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [410.252.31](410.252.31%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20ma%C3%AEtresses%20et%20des%20ma%C3%AEtres%20de%20l%E2%80%99%C3%A9cole%20compl%C3%A9mentaire%E2%80%A6.md) | Ordonnance concernant la rétribution des maîtresses et des maîtres de l’école complémentaire ménagère obligatoire |  | 1979-01-01 | 1979-01-01 |
 | [410.252.32](410.252.32%20Ordonnance%20concernant%20les%20traitements%20des%20ma%C3%AEtres%20aux%20%C3%A9coles%20sup%C3%A9rieures%20de%20commerce.md) | Ordonnance concernant les traitements des maîtres aux écoles supérieures de commerce |  | 1979-01-01 | 1979-01-01 |
 | [410.252.331](410.252.331%20Arr%C3%AAt%C3%A9%20concernant%20la%20classification%20des%20directeurs%20des%20%C3%A9coles%20moyennes%20sup%C3%A9rieures%20relevant%E2%80%A6.md) | Arrêté concernant la classification des directeurs des écoles moyennes supérieures relevant du Département de I’Education et des Affaires sociales |  | 1979-01-01 | 1979-01-01 |
+| [410.254.4](410.254.4%20Ordonnance%20concernant%20les%20all%C3%A9gements%20des%20parts%20communales%20au%20traitement%20des%20enseignants.md) | Ordonnance concernant les allégements des parts communales au traitement des enseignants |  | 1983-02-01 | 1983-02-01 |
 | [410.263](410.263%20Ordonnance%20concernant%20les%20traitements%20assur%C3%A9s%20des%20ma%C3%AEtresses%20m%C3%A9nag%C3%A8res%20et%20des%20ma%C3%AEtresses%20d%E2%80%99ouvrages.md) | Ordonnance concernant les traitements assurés des maîtresses ménagères et des maîtresses d’ouvrages |  | 1979-01-01 | 1979-01-01 |
