@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Domaines
 
@@ -27,6 +27,7 @@
 | [0.142.113.271](0.142.113.271%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281888%29.md) | Traité d'amitié, d'établissement et de commerce du 22 juin 1888 entre la Suisse et la République de l'Équateur |  | 1889-10-21 | 1889-10-21 ([RO 11 195](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Espagne%20%281879%29.md) | Convention d'établissement du 14 novembre 1879 entre la Suisse et l'Espagne |  | 1880-05-25 | 1880-05-25 ([RO 5 86](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.491](0.142.113.491%20Trait%C3%A9%20sur%20l%27%C3%A9tablissement%20des%20Fran%C3%A7ais%20en%20Suisse%20et%20des%20Suisses%20en%20France%20%281882%29.md) | Traité du 23 février 1882 sur l'établissement des Français en Suisse et des Suisses en France |  | 1882-05-16 | 1882-05-16 ([RO 6 362](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
+| [0.142.114.546](0.142.114.546%20%C3%89change%20de%20notes%20avec%20l%27Italie%20concernant%20la%20reconnaissance%20r%C3%A9ciproque%20de%20certains%E2%80%A6%20%28capomastro%29.md) | Échange de notes des 27/31 mai 1926 entre la Suisse et l'Italie concernant la reconnaissance réciproque de certains diplômes de maître maçon (capomastro) |  | 1926-05-31 | 1926-05-31 ([RO 43 125](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.631](0.142.114.631%20Trait%C3%A9%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20le%20Japon%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Traité d'établissement et de commerce du 21 juin 1911 entre la Suisse et le Japon (avec procès-verbal de signature) |  | 1911-12-21 | 1911-12-21 ([RO 28 65](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.115.141](0.142.115.141%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281874%29.md) | Convention d'établissement du 6 juillet 1874 entre la Suisse et la Principauté de Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RO 1 414](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.116.363](0.142.116.363%20D%C3%A9claration%20avec%20le%20Royaume%20des%20Pays-Bas%20concernant%20l%27avis%20r%C3%A9ciproque%20de%20l%27admission%20des%20ali%C3%A9n%C3%A9s%E2%80%A6%20%281909%29.md) | Déclaration du 25 mars / 17 avril 1909 entre la Confédération suisse et le Royaume des Pays-Bas concernant l'avis réciproque de l'admission des aliénés de l'un des deux États dans les asiles de l'autre État et de leur sortie de ces établissements |  | 1909-04-17 | 1909-04-17 ([RO 25 475](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
