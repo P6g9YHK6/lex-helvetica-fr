@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [916.356.111](916.356.111%20Ordonnance%20de%20l%27UCPL%20sur%20le%20versement%20de%20l%27indemnit%C3%A9%20de%20non-ensilage%20aux%20producteurs%20de%20lait%E2%80%A6.md) | Ordonnance de l'UCPL du 10 décembre 1993 sur le versement de l'indemnité de non-ensilage aux producteurs de lait commercial |  | 1993-11-01 | 1998-11-01 ([RO 1998 2684](https://fedlex.data.admin.ch/eli/oc/1998/2684_2684_2684)) |
+| [916.357.331](916.357.331%20Ordonnance%20relative%20%C3%A0%20la%20fabrication%20du%20beurre%20de%20choix%20%C3%A0%20partir%20de%20cr%C3%A8me%20de%20lait%20trait%C3%A9e%E2%80%A6.md) | Ordonnance du 31 mai 1995 relative à la fabrication du beurre de choix à partir de crème de lait traitée thermiquement |  | 1995-07-01 | 1998-11-01 ([RO 1998 2687](https://fedlex.data.admin.ch/eli/oc/1998/2687_2687_2687)) |
