@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [L 5 05.20](L%205%2005.20%20R%C3%A8glement%20concernant%20les%20installations%20de%20camping%20%28RCamp%29.md) | Règlement concernant les installations de camping | RCamp | 1988-06-30 | 1988-06-30 |
 | [L 5 05.24](L%205%2005.24%20R%C3%A8glement%20relatif%20%C3%A0%20l%27installation%20et%20%C3%A0%20l%27utilisation%20d%27appareils%20employant%20comme%20dissolvant%E2%80%A6%20%28RAHC%29.md) | Règlement relatif à l'installation et à l'utilisation d'appareils employant comme dissolvant des hydrocarbures chlorés | RAHC | 1994-01-01 | 1994-01-01 |
 | [L 5 11](L%205%2011%20Loi%20sur%20l%27emploi%20du%20plomb%20et%20de%20ses%20compos%C3%A9s%20dans%20les%20travaux%20publics%20et%20dans%20les%20travaux%E2%80%A6%20%28LPlomb%29.md) | Loi sur l'emploi du plomb et de ses composés dans les travaux publics et dans les travaux privés du bâtiment | LPlomb | 1907-12-04 | 1907-12-04 |
+| [L 5 15](L%205%2015%20Loi%20sur%20les%20obligations%20des%20entrepreneurs%20de%20chantiers%20en%20cas%20d%27accidents%20%28LOECA%29.md) | Loi sur les obligations des entrepreneurs de chantiers en cas d'accidents | LOECA | 1994-06-25 | 1994-06-25 |
 | [L 5 40.01](L%205%2040.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27exercice%20des%20professions%20d%27architecte%20et%20d%27ing%C3%A9nieur%20%28RPAI%29.md) | Règlement d'application de la loi sur l'exercice des professions d'architecte et d'ingénieur | RPAI | 1994-01-01 | 1994-01-01 |
