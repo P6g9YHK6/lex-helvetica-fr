@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [850.517](850.517%20D%C3%A9cret%20organisant%20l%27administration%20de%20la%20Fondation%20Bourgeois%20%28DO-Bourgeois%29.md) | Décret organisant l'administration de la Fondation Bourgeois | DO-Bourgeois | 1876-05-30 | 1876-05-30 |
 | [850.523.1](850.523.1%20Arr%C3%AAt%C3%A9%20instituant%20une%20Fondation%20Dr%20Ernest-Alfred%20Correvon%20en%20faveur%20de%20jeunes%20filles%E2%80%A6%20%28Ain-Correvon%29.md) | Arrêté instituant une "Fondation Dr Ernest-Alfred Correvon" en faveur de jeunes filles vaudoises habitant Lausanne | Ain-Correvon | 1929-02-18 | 1929-02-18 |
 | [850.527](850.527%20D%C3%A9cret%20instituant%20pour%20les%20jeunes%20orphelins%20pauvres%20du%20canton%20un%20%C3%A9tablissement%20rural%20dit%E2%80%A6%20%28Din-Desponds%29.md) | Décret instituant pour les jeunes orphelins pauvres du canton un établissement rural dit "Orphelinat Desponds-Montagnon", à Vufflens-la-Ville, et accordant dans ce but au Conseil d'Etat un crédit de 57 500 francs, pour construction d'une maison d'habitation avec dépendances | Din-Desponds | 1911-05-30 | 1911-05-30 |
+| [850.529.1](850.529.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20comit%C3%A9%20de%20surveillance%20de%20l%27Orphelinat%20Desponds-Montagnon%E2%80%A6%20%28ACs-Desponds%29.md) | Arrêté instituant un comité de surveillance de l'Orphelinat Desponds-Montagnon, à Vufflens-la-Ville | ACs-Desponds | 1938-12-12 | 1938-12-12 |
