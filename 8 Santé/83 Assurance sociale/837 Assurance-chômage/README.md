@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [837.023.3](837.023.3%20Ordonnance%20sur%20l%27indemnisation%20des%20cantons%20pour%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27assurance-ch%C3%B4mage%E2%80%A6.md) | Ordonnance du 29 juin 2001 sur l'indemnisation des cantons pour l'exécution de la loi sur l'assurance-chômage (Ordonnance sur l'indemnisation des frais d'exécution de la LACI) |  | 2002-01-01 | 2002-01-01 ([RO 2001 2269](https://fedlex.data.admin.ch/eli/oc/2001/326)) |
 | [837.056.2](837.056.2%20Ordonnance%20du%20DEFR%20concernant%20les%20tarifs%20de%20remboursement%20des%20frais%20occasionn%C3%A9s%20par%20la%20fr%C3%A9quentation%E2%80%A6.md) | Ordonnance du DEFR du 18 juin 2003 concernant les tarifs de remboursement des frais occasionnés par la fréquentation des cours organisés dans le cadre de l'assurance-chômage |  | 2003-07-01 | 2003-07-01 ([RO 2003 1852](https://fedlex.data.admin.ch/eli/oc/2003/275)) |
 | [837.063.1](837.063.1%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20et%20de%20paiement%20de%20l%27assurance-ch%C3%B4mage%20%281983%29.md) | Ordonnance du 28 novembre 1983 sur les systèmes d'information et de paiement de l'assurance-chômage |  | 1984-01-01 | 2003-01-01 ([RO 2002 3949](https://fedlex.data.admin.ch/eli/oc/2002/621)) |
+| [837.063.2](837.063.2%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20du%20SECO%20pour%20l%27analyse%20des%20donn%C3%A9es%20du%20march%C3%A9%E2%80%A6%20%28Ordonnance%20LAMDA%29%20%282004%29.md) | Ordonnance du 7 juin 2004 sur le système d'information du SECO pour l'analyse des données du marché du travail (Ordonnance LAMDA) |  | 2004-07-01 | 2004-07-01 ([RO 2004 3051](https://fedlex.data.admin.ch/eli/oc/2004/394)) |
 | [837.13](837.13%20Ordonnance%20sur%20l%27indemnisation%20des%20frais%20d%27administration%20des%20cantons%20pour%20l%27ex%C3%A9cution%20de%20la%20loi%E2%80%A6.md) | Ordonnance du 30 octobre 1998 sur l'indemnisation des frais d'administration des cantons pour l'exécution de la loi sur l'assurance-chômage |  | 1999-01-01 | 1999-01-01 ([RO 1998 3028](https://fedlex.data.admin.ch/eli/oc/1998/3028_3028_3028)) |
 | [837.141](837.141%20Ordonnance%20sur%20le%20financement%20de%20l%27assurance-ch%C3%B4mage%20%28OFAC%29.md) | Ordonnance du 19 novembre 2003 sur le financement de l'assurance-chômage (OFAC) | OFAC | 2003-07-01 | 2003-07-01 ([RO 2003 4863](https://fedlex.data.admin.ch/eli/oc/2003/715)) |
 | [837.171](837.171%20Ordonnance%20sur%20l%27assurance-accidents%20des%20personnes%20au%20ch%C3%B4mage.md) | Ordonnance du 24 janvier 1996 sur l'assurance-accidents des personnes au chômage |  | 1996-01-01 | 2003-01-01 ([RO 1998 151](https://fedlex.data.admin.ch/eli/oc/1998/151_151_151)) |
