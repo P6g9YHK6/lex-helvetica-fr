@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [921.1](921.1%20Loi%20cantonale%20sur%20les%20for%C3%AAts%20%28LCFo%29.md) | Loi cantonale sur les forêts | LCFo | 1997-01-01 | 1997-01-01 |
 | [921.101.0](921.101.0%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20d%C3%A9coulant%20de%20l%27application%20de%20la%20loi%20cantonale%20sur%20les%20for%C3%AAts.md) | Arrêté fixant les émoluments découlant de l'application de la loi cantonale sur les forêts |  | 1997-07-01 | 1997-07-01 |
 | [921.101.1](921.101.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20participation%20des%20propri%C3%A9taires%20de%20for%C3%AAts%20publiques%20aux%20frais%20de%20fonctionnement%E2%80%A6.md) | Arrêté concernant la participation des propriétaires de forêts publiques aux frais de fonctionnement des arrondissements |  | 1997-07-01 | 1997-07-01 |
+| [921.109](921.109%20Arr%C3%AAt%C3%A9%20concernant%20la%20lutte%20antiparasitaire%20en%20for%C3%AAt.md) | Arrêté concernant la lutte antiparasitaire en forêt |  | 1997-08-13 | 1997-08-13 |
