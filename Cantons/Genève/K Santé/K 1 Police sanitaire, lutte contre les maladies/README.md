@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
+![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
 
 ## Actes
 
@@ -49,4 +49,5 @@
 | [K 1 70.12](K%201%2070.12%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20les%20substances%20dangereuses%20pour%E2%80%A6%20%28RaORRChim%29.md) | Règlement d'application de l'ordonnance fédérale sur les substances dangereuses pour l'environnement | RaORRChim | 2003-03-06 | 2003-03-06 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20le%20service%20de%20l%27%C3%A9cotoxicologue%E2%80%A6%20%28RSDEB%29.md) | Règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal | RSDEB | 1994-04-09 | 1994-04-09 |
 | [K 1 71](K%201%2071%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20sites%20contamin%C3%A9s%20%28LaLSC%29.md) | Loi d'application de la législation fédérale sur les sites contaminés | LaLSC | 2003-03-27 | 2003-03-27 |
+| [K 1 75.03](K%201%2075.03%20R%C3%A8glement%20instituant%20une%20commission%20mixte%20en%20mati%C3%A8re%20de%20toxicomanies%20%28RComAdd%29.md) | Règlement instituant une commission mixte en matière de toxicomanies | RComAdd | 2005-04-02 | 2005-04-02 |
 | [K 1 80](K%201%2080%20Loi%20concernant%20les%20rapports%20entre%20membres%20des%20professions%20de%20la%20sant%C3%A9%20et%20patients.md) | Loi concernant les rapports entre membres des professions de la santé et patients |  | 1998-01-01 | 1998-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -16,9 +16,16 @@
 | [C 1 10.09](C%201%2010.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20simplification%20de%20l%27enseignement%20de%20la%20syntaxe%20fran%C3%A7aise.md) | Règlement relatif à la simplification de l'enseignement de la syntaxe française |  | 1901-12-11 | 1901-12-11 |
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLEP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l'enseignement primaire | RCLEP | 1994-01-01 | 1994-01-01 |
 | [C 1 10.14](C%201%2010.14%20R%C3%A8glement%20concernant%20la%20formation%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%20de%20disciplines%20sp%C3%A9ciales%E2%80%A6%20%28RFMDS%29.md) | Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l'enseignement primaire | RFMDS | 2002-09-01 | 2002-09-01 |
+| [C 1 10.16](C%201%2010.16%20R%C3%A8glement%20concernant%20la%20formation%20professionnelle%20initiale%20en%20emploi%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%E2%80%A6%20%28RFMES%29.md) | Règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l'enseignement secondaire | RFMES | 2005-04-02 | 2005-04-02 |
+| [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%27enseignement%20secondaire%20%28RES%29.md) | Règlement de l'enseignement secondaire | RES | 2005-04-02 | 2005-04-02 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%27art%20%28REA%29.md) | Règlement des écoles d'art | REA | 1986-07-31 | 1986-07-31 |
+| [C 1 10.70](C%201%2010.70%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20%C2%AB%20%C3%A9cole%20du%20degr%C3%A9%20dipl%C3%B4me%20%C2%BB%20%C3%A0%20l%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20%28REDD%29.md) | Règlement relatif à la formation « école du degré diplôme » à l’école de culture générale | REDD | 2005-04-02 | 2005-04-02 |
+| [C 1 10.71](C%201%2010.71%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20de%20Gen%C3%A8ve%20%28RGymCG%29.md) | Règlement relatif à la formation gymnasiale au collège de Genève | RGymCG | 2005-04-02 | 2005-04-02 |
 | [C 1 10.72](C%201%2010.72%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20pour%20adultes%20Alice-Rivaz%20%28RCAd%29.md) | Règlement relatif à la formation gymnasiale au collège pour adultes Alice-Rivaz | RCAd | 2003-06-26 | 2003-06-26 |
+| [C 1 10.74](C%201%2010.74%20R%C3%A8glement%20relatif%20%C3%A0%20la%20maturit%C3%A9%20professionnelle%20%28RMatuPro%29.md) | Règlement relatif à la maturité professionnelle | RMatuPro | 2005-04-02 | 2005-04-02 |
 | [C 1 10.76](C%201%2010.76%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20technique%20%28RMatuTech%29.md) | Règlement de la maturité technique | RMatuTech | 2003-06-26 | 2003-06-26 |
+| [C 1 10.78](C%201%2010.78%20R%C3%A8glement%20des%20formations%20professionnelles%20commerciales%20%C3%A0%20l%27%C3%A9cole%20de%20commerce%20de%20Gen%C3%A8ve%20%28RFPC%29.md) | Règlement des formations professionnelles commerciales à l'école de commerce de Genève | RFPC | 2005-04-02 | 2005-04-02 |
+| [C 1 10.83](C%201%2010.83%20R%C3%A8glement%20relatif%20%C3%A0%20l%27enseignement%20priv%C3%A9%20%28REPriv%29.md) | Règlement relatif à l'enseignement privé | REPriv | 2005-04-02 | 2005-04-02 |
 | [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%27%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d'études | AIRD | 1997-04-01 | 1997-04-01 |
 | [C 1 15.0](C%201%2015.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20reconnaissance%E2%80%A6%20%28L-AIRD%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études | L-AIRD | 1995-01-01 | 1995-01-01 |
 | [C 1 15.04](C%201%2015.04%20Ordonnance%20du%20Conseil%20f%C3%A9d%C3%A9ral-R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directeurs%20cantonaux%E2%80%A6.md) | Ordonnance du Conseil fédéral/Règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique sur la reconnaissance des certificats de maturité gymnasiale |  | 1998-08-31 | 1998-08-31 |
@@ -27,6 +34,7 @@
 | [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
 | [C 1 15.15](C%201%2015.15%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28RREM%29.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité | RREM | 1998-08-30 | 1998-08-30 |
 | [C 1 20](C%201%2020%20Loi%20sur%20l%27encouragement%20aux%20%C3%A9tudes%20%28LEE%29.md) | Loi sur l'encouragement aux études | LEE | 2004-08-24 | 2004-08-24 |
+| [C 1 20.04](C%201%2020.04%20R%C3%A8glement%20concernant%20l%27allocation%20d%27encouragement%20%C3%A0%20la%20formation%20%28RAEF%29.md) | Règlement concernant l'allocation d'encouragement à la formation | RAEF | 2005-04-02 | 2005-04-02 |
 | [C 1 20.08](C%201%2020.08%20R%C3%A8glement%20concernant%20le%20remboursement%20partiel%20des%20%C3%A9colages%20aux%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20de%20musique%20%28REPEM%29.md) | Règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique | REPEM | 2002-09-01 | 2002-09-01 |
 | [C 1 23](C%201%2023%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20%C3%A9cole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20romande%20%28CHETSR%29.md) | Convention intercantonale relative à la Haute école de théâtre de Suisse romande | CHETSR | 2004-08-01 | 2004-08-01 |
 | [C 1 23.0](C%201%2023.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28HETSR%2C%20L-HETSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande (HETSR) | L-HETSR | 2004-08-01 | 2004-08-01 |
