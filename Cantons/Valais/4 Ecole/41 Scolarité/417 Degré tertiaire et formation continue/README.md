@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [417.115](417.115%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20de%20l%27%C3%A9cole%20technique%20cantonale%20en%20informatique%20%28ETC%29%E2%80%A6.md) | Règlement fixant le statut du corps enseignant de l'école technique cantonale en informatique (ETC), à Sierre |  | 1988-12-14 | 1988-12-14 |
+| [417.22](417.22%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20centre%20de%20formation%20p%C3%A9dagogique%20et%20sociale.md) | Loi concernant la création d'un centre de formation pédagogique et sociale |  | 1989-02-01 | 1989-02-01 |
