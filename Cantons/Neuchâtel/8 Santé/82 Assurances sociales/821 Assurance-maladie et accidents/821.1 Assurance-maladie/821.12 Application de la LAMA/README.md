@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [821.125.26](821.125.26%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20sur%20l%27application%20de%20la%20convention%20de%20physioth%C3%A9rapie%20par%20le%20Centre%20IMC%E2%80%A6.md) | Arrêté approuvant l'accord sur l'application de la convention de physiothérapie par le Centre IMC, à La Chaux- de-Fonds |  | 1992-10-21 | 1992-10-21 |
 | [821.125.27](821.125.27%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20sur%20l%27application%20de%20la%20convention%20de%20physioth%C3%A9rapie%20par%20les%20Foyers%E2%80%A6.md) | Arrêté approuvant l'accord sur l'application de la convention de physiothérapie par les Foyers Handicap de Neuchâtel et de La Chaux-de-Fonds |  | 1993-01-01 | 1993-01-01 |
 | [821.125.30](821.125.30%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20de%20pharmacie%20et%20son%20avenant%20conclu%20entre%20la%20F%C3%A9d%C3%A9ration%20cantonale%E2%80%A6.md) | Arrêté approuvant la convention de pharmacie et son avenant conclu entre la Fédération cantonale neuchâteloise des sociétés de secours mutuels et l'Ordre neuchâtelois des pharmaciens |  | 1991-03-11 | 1991-03-11 |
+| [821.125.31](821.125.31%20Arr%C3%AAt%C3%A9%20approuvant%20le%20r%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20conciliation%20entre%20la%20F%C3%A9d%C3%A9ration%E2%80%A6%20%28ONP%29.md) | Arrêté approuvant le règlement concernant la procédure de conciliation entre la Fédération neuchâteloise des caisses-maladie (FNCM) et l'Ordre neuchâtelois des pharmaciens (ONP) |  | 1994-09-01 | 1994-09-01 |
 | [821.125.40](821.125.40%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20conclue%20le%201er%20mars%201969%20par%20la%20F%C3%A9d%C3%A9ration%20cantonale%E2%80%A6.md) | Arrêté portant approbation de la convention conclue le 1er mars 1969 par la Fédération cantonale neuchâteloise des sociétés de secours mutuels, le Laboratoire d'analyses cliniques de La Chaux-de-Fonds et le Laboratoire d'analyses médicales à Neuchâtel |  | 1969-03-18 | 1969-03-18 |
 | [821.125.41](821.125.41%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%201%20%C3%A0%20la%20convention%20conclue%20le%201er%20mars%201969.md) | Arrêté approuvant l'avenant N° 1 à la convention conclue le 1er mars 1969 |  | 1972-01-01 | 1972-01-01 |
 | [821.125.42](821.125.42%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%202%20%C3%A0%20la%20convention%20conclue%20le%201er%20mars%201969.md) | Arrêté approuvant l'avenant N° 2 à la convention conclue le 1er mars 1969 |  | 1976-04-25 | 1976-04-25 |
