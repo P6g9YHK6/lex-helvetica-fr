@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [0.973.262.31](0.973.262.31%20Accord%20avec%20le%20gouvernement%20du%20Pakistan%20concernant%20l%27ouverture%20de%20cr%C3%A9dits%20de%20transfert%20%28avec%E2%80%A6%20%281964%29.md) | Accord du 22 juin 1964 entre le gouvernement de la Confédération suisse et le gouvernement du Pakistan concernant l'ouverture de crédits de transfert (avec protocole d'application et échange de lettres) |  | 1964-06-22 | 1964-06-22 ([RO 1965 65](https://fedlex.data.admin.ch/eli/oc/1965/61_65_65)) |
 | [0.973.276.321](0.973.276.321%20Accord%20avec%20la%20R%C3%A9publique%20turque%20concernant%20un%20cr%C3%A9dit%20de%207%20millions%20de%20francs%20suisses%E2%80%A6%20%281965%29.md) | Accord du 5 février 1965 entre la Confédération suisse et la République turque concernant un crédit de 7 millions de francs suisses à la Turquie |  | 1965-02-26 | 1965-02-26 ([RO 1965 211](https://fedlex.data.admin.ch/eli/oc/1965/211_211_211)) |
 | [0.973.276.321.1](0.973.276.321.1%20Protocole%20relatif%20%C3%A0%20l%27application%20de%20l%27accord%20avec%20la%20R%C3%A9publique%20turque%20concernant%20un%20cr%C3%A9dit%E2%80%A6%20%281965%29.md) | Protocole du 5 février 1965 relatif à l'application de l'accord entre la Confédération suisse et la République turque concernant un crédit de 7 millions de francs suisses à la Turquie (avec annexe) |  | 1965-02-26 | 1965-02-26 ([RO 1965 214](https://fedlex.data.admin.ch/eli/oc/1965/214_214_214)) |
+| [0.973.276.322](0.973.276.322%20Accord%20avec%20la%20R%C3%A9publique%20turque%20concernant%20l%27octroi%20d%27un%20pr%C3%AAt%20de%204%20millions%20de%20francs%20suisses%E2%80%A6%20%281965%29.md) | Accord du 5 février 1965 entre la Confédération suisse et la République turque concernant l'octroi d'un prêt de 4 millions de francs suisses à la Turquie |  | 1965-02-26 | 1965-02-26 ([RO 1965 218](https://fedlex.data.admin.ch/eli/oc/1965/218_218_218)) |
