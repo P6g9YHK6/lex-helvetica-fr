@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -19,3 +19,4 @@
 | [312.4](312.4%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20partage%20des%20valeurs%20patrimoniales%20confisqu%C3%A9es%20%28LVPC%29.md) | Loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées (LVPC) | LVPC | 2004-08-01 | 2004-08-01 ([RO 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [312.5](312.5%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28LAVI%29.md) | Loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI) | LAVI | 1993-01-01 | 2002-10-01 ([RO 2002 2997](https://fedlex.data.admin.ch/eli/oc/2002/431)) |
 | [312.8](312.8%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27investigation%20secr%C3%A8te%20%28LFIS%29.md) | Loi fédérale du 20 juin 2003 sur l'investigation secrète (LFIS) | LFIS | 2005-01-01 | 2005-01-01 ([RO 2004 1409](https://fedlex.data.admin.ch/eli/oc/2004/177)) |
+| [312.81](312.81%20Ordonnance%20sur%20l%27investigation%20secr%C3%A8te%20%28OISec%29.md) | Ordonnance du 10 novembre 2004 sur l'investigation secrète (OISec) | OISec | 2005-01-01 | 2005-01-01 ([RO 2004 4589](https://fedlex.data.admin.ch/eli/oc/2004/702)) |
