@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [766.34](766.34%20Arr%C3%AAt%C3%A9%20concernant%20la%20police%20de%20la%20navigation%20dans%20les%20bassins%20du%20Doubs.md) | Arrêté concernant la police de la navigation dans les bassins du Doubs |  | 1969-07-22 | 1969-07-22 |
 | [766.35](766.35%20Arr%C3%AAt%C3%A9%20concernant%20la%20navigation%20dans%20les%20baies%20de%20Witzwil%20et%20de%20la%20T%C3%A8ne%20et%20dans%20la%20partie%E2%80%A6.md) | Arrêté concernant la navigation dans les baies de Witzwil et de la Tène et dans la partie neuchâteloise du canal de la Thielle |  | 1972-09-12 | 1972-09-12 |
 | [766.36](766.36%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20entre%20le%20quai%20de%20Champ-Bougin%E2%80%A6.md) | Arrêté interdisant la navigation dans les eaux bordant la rive entre le quai de Champ-Bougin et le port de Serrières |  | 1983-01-19 | 1983-01-19 |
+| [766.37](766.37%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20les%20piscines%20du%20Nid-du-Cr%C3%B4%2C%20territoire%20de%20la%20ville%E2%80%A6.md) | Arrêté interdisant la navigation devant les piscines du Nid-du-Crô, territoire de la ville de Neuchâtel |  | 1990-07-04 | 1990-07-04 |
