@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -35,6 +35,7 @@
 | [0.831.109.314.1](0.831.109.314.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20du%20Danemark%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 5 janvier 1983 entre la Confédération suisse et le Royaume du Danemark (avec protocole final) |  | 1983-12-01 | 1997-12-01 ([RO 1983 1552](https://fedlex.data.admin.ch/eli/oc/1983/1552_1552_1552)) |
 | [0.831.109.314.111](0.831.109.314.111%20Premier%20avenant%20%C3%A0%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20conclue%20le%205%20janvier%201983%20avec%20le%20Royaume%E2%80%A6%20%281985%29.md) | Premier avenant du 18 septembre 1985 à la Convention de sécurité sociale conclue le 5 janvier 1983 entre la Confédération suisse et le Royaume du Danemark |  | 1986-10-01 | 1997-12-01 ([RO 1986 1502](https://fedlex.data.admin.ch/eli/oc/1986/1502_1502_1502)) |
 | [0.831.109.314.112](0.831.109.314.112%20Deuxi%C3%A8me%20avenant%20%C3%A0%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20conclue%20le%205%20janvier%201983%20avec%20le%20Royaume%E2%80%A6%20%281996%29.md) | Deuxième avenant du 11 avril 1996 à la Convention de sécurité sociale conclue le 5 janvier 1983 entre la Confédération suisse et le Royaume du Danemark |  | 1997-12-01 | 1997-12-01 ([RO 2000 2592](https://fedlex.data.admin.ch/eli/oc/2000/413)) |
+| [0.831.109.314.12](0.831.109.314.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281983%29.md) | Arrangement administratif du 10 novembre 1983 concernant les modalités d'application de la Convention de sécurité sociale du 5 janvier 1983 entre la Confédération suisse et le Royaume du Danemark (avec annexe) |  | 1983-12-01 | 1998-03-16 ([RO 2000 2602](https://fedlex.data.admin.ch/eli/oc/2000/415)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convention%20avec%20l%27Espagne%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20%28avec%20protocole%20final%20et%20%C3%A9change%20de%20lettres%29%20%281959%29.md) | Convention du 21 septembre 1959 entre la Suisse et l'Espagne sur la sécurité sociale (avec protocole final et échange de lettres) |  | 1960-07-01 | 1970-09-01 ([RO 1960 833](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20l%27Espagne%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 13 octobre 1969 entre la Confédération suisse et l'Espagne (avec protocole final) |  | 1970-09-01 | 1983-11-01 ([RO 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.332.21](0.831.109.332.21%20Arrangement%20administratif%20concernant%20l%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%E2%80%A6%20%281990%29.md) | Arrangement administratif du 19 avril 1990 concernant l'application de la Convention de sécurité sociale entre la Suisse et l'Espagne du 13 octobre 1969 dans sa teneur modifiée par l'Avenant du 11 juin 1982 |  | 1990-08-01 | 1990-08-01 ([RO 1990 1273](https://fedlex.data.admin.ch/eli/oc/1990/1273_1273_1273)) |
