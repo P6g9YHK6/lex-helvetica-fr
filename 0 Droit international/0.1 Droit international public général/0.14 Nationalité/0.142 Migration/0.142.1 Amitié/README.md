@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 105](https://img.shields.io/badge/Actes-105-A3261F)
+![Actes: 106](https://img.shields.io/badge/Actes-106-A3261F)
 
 ## Domaines
 
@@ -57,6 +57,7 @@
 | [0.142.113.327](0.142.113.327%20Arrangement%20avec%20l%27Espagne%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 17 juin 1948 entre la Suisse et l'Espagne réglant l'échange de stagiaires |  | 1948-06-17 | 1948-06-17 ([RO 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
 | [0.142.113.328](0.142.113.328%20Accord%20avec%20l%27Espagne%20sur%20l%27engagement%20de%20travailleurs%20espagnols%20en%20vue%20de%20leur%20emploi%20en%20Suisse%20%281961%29.md) | Accord du 2 mars 1961 entre la Suisse et l'Espagne sur l'engagement de travailleurs espagnols en vue de leur emploi en Suisse |  | 1961-11-10 | 1961-11-10 ([RO 1961 1003](https://fedlex.data.admin.ch/eli/oc/1961/981_1003_1023)) |
 | [0.142.113.328.1](0.142.113.328.1%20%C3%89change%20de%20lettres%20avec%20l%27Espagne%20concernant%20le%20traitement%20administratif%20des%20ressortissants%20d%27un%E2%80%A6%20%281989%29.md) | Échange de lettres des 9 août/31 octobre 1989 entre la Suisse et l'Espagne concernant le traitement administratif des ressortissants d'un pays dans l'autre après une résidence régulière et ininterrompue de cinq ans |  | 1990-11-26 | 1990-11-26 ([RO 1989 2551](https://fedlex.data.admin.ch/eli/oc/1989/2551_2551_2551)) |
+| [0.142.113.342](0.142.113.342%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Estonie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281998%29.md) | Accord du 29 janvier 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Estonie sur la suppression réciproque de l'obligation du visa |  | 1998-02-28 | 1998-02-28 ([RO 2000 1921](https://fedlex.data.admin.ch/eli/oc/2000/295)) |
 | [0.142.113.411](0.142.113.411%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20l%27%C3%89thiopie%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié et de commerce du 24 mai 1933 entre la Suisse et l'Éthiopie (avec prot. fin.) |  | 1934-09-21 | 1934-09-21 ([RO 50 644](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Trait%C3%A9%20avec%20la%20Finlande%20concernant%20le%20traitement%20des%20ressortissants%20et%20des%20soci%C3%A9t%C3%A9s%E2%80%A6%20%28avec%20prot.%20add.%29.md) | Traité du 7 mai 1935 entre la Suisse et la Finlande concernant le traitement des ressortissants et des sociétés, coopératives et associations de l'autre pays (avec prot. add.) |  | 1936-01-28 | 1936-01-28 ([RO 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.457](0.142.113.457%20Arrangement%20avec%20la%20Finlande%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281951%29.md) | Arrangement du 7 décembre 1951 entre la Suisse et la Finlande réglant l'échange de stagiaires |  | 1951-12-07 | 1951-12-07 ([RO 1985 1239](https://fedlex.data.admin.ch/eli/oc/1985/1239_1239_1239)) |
