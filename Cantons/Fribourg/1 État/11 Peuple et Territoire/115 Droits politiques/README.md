@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [115.1](115.1%20Loi%20sur%20l%E2%80%99exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l’exercice des droits politiques | LEDP | 2001-08-01 | 2001-08-01 ([FR BL/AGS 2001 f 138 / d 141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9583/pdf_file)) |
 | [115.11](115.11%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20des%20droits%20politiques%20%28REDP%29.md) | Règlement sur l’exercice des droits politiques | REDP | 2001-08-01 | 2001-08-01 ([FR BL/AGS 2001 f 330 / d 333](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9705/pdf_file)) |
