@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 347](https://img.shields.io/badge/Actes-347-A3261F)
+![Actes: 348](https://img.shields.io/badge/Actes-348-A3261F)
 
 ## Domaines
 
@@ -13,3 +13,4 @@
 | [0.73](0.73%20%C3%89nergie/) | Énergie | <details><summary>23 actes, voir le contenu</summary>📂 <a href="0.73%20%C3%89nergie/0.730%20%C3%89nergie%20en%20g%C3%A9n%C3%A9ral/">0.730</a> Énergie en général (3)<br>📂 <a href="0.73%20%C3%89nergie/0.732%20%C3%89nergie%20nucl%C3%A9aire/">0.732</a> Énergie nucléaire (20)</details> |
 | [0.74](0.74%20Transports%20et%20communications/) | Transports et communications | <details><summary>269 actes, voir le contenu</summary>📂 <a href="0.74%20Transports%20et%20communications/0.740%20R%C3%A9glementation%20g%C3%A9n%C3%A9rale%20et%20trafic%20combin%C3%A9/">0.740</a> Réglementation générale et trafic combiné (3)<br>📂 <a href="0.74%20Transports%20et%20communications/0.741%20Circulation%20routi%C3%A8re/">0.741</a> Circulation routière (77)<br>📂 <a href="0.74%20Transports%20et%20communications/0.742%20Chemins%20de%20fer/">0.742</a> Chemins de fer (34)<br>📂 <a href="0.74%20Transports%20et%20communications/0.747%20Navigation/">0.747</a> Navigation (25)<br>📂 <a href="0.74%20Transports%20et%20communications/0.748%20Aviation/">0.748</a> Aviation (130)</details> |
 | [0.78](0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/) | Postes et télécommunications | <details><summary>30 actes, voir le contenu</summary>📂 <a href="0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/0.780%20Mesures%20de%20surveillance/">0.780</a> Mesures de surveillance (1)<br>📂 <a href="0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/0.783%20Postes/">0.783</a> Postes (6)<br>📂 <a href="0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/0.784%20T%C3%A9l%C3%A9communications/">0.784</a> Télécommunications (23)</details> |
+| [0.79](0.79%20Droit%20spatial/) | Droit spatial | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.79%20Droit%20spatial/0.790.3%20Convention%20sur%20l%27immatriculation%20des%20objets%20lanc%C3%A9s%20dans%20l%27espace%20extra-atmosph%C3%A9rique%20%281974%29.md">0.790.3</a> Convention du 12 novembre 1974 sur l&#x27;immatriculation des objets lancés dans l&#x27;espace extra-atmosphérique</details> |
