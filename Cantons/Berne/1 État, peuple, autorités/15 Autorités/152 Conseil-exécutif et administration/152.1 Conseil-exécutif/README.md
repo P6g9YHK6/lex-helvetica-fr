@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [152.11](152.11%20Ordonnance%20sur%20l%27organisation%20du%20Conseil-ex%C3%A9cutif%20%28Ordonnance%20d%27organisation%20CE%3B%20OO%20CE%29.md) | Ordonnance sur l'organisation du Conseil-exécutif | Ordonnance d'organisation CE; OO CE | 1996-01-01 | 1996-01-01 |
 | [152.191](152.191%20Vereinbarung%20%C3%BCber%20die%20gegenseitige%20Information%20und%20Zusammenarbeit%20der%20nordwestschweizerischen%E2%80%A6.md) | Vereinbarung über die gegenseitige Information und Zusammenarbeit der nordwestschweizerischen Kantone |  | 1972-01-21 | 1972-01-21 |
 | [152.191.1](152.191.1%20Reglement%20%C3%BCber%20die%20gegenseitige%20Information%20der%20Kantonsregierungen%E2%80%A6%20%28Informationsreglement%29.md) | Reglement über die gegenseitige Information der Kantonsregierungen der Nordwestschweiz | Informationsreglement | 1972-01-21 | 1972-01-21 |
 | [152.192](152.192%20Conf%C3%A9rence%20des%20Gouvernements%20des%20cantons%20de%20Suisse%20occidentale.md) | Conférence des Gouvernements des cantons de Suisse occidentale |  | 1993-12-09 | 1993-12-09 |
