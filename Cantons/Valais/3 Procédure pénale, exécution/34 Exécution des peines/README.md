@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [340.200](340.200%20R%C3%A8glement%20sur%20les%20%C3%A9tablissements%20de%20d%C3%A9tention%20du%20canton%20du%20Valais.md) | Règlement sur les établissements de détention du canton du Valais |  | 1993-12-10 | 1993-12-10 |
 | [340.202](340.202%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20applicable%20aux%20jeunes%20adultes%20plac%C3%A9s%20dans%20une%20maison%20d%27%C3%A9ducation%E2%80%A6.md) | Règlement sur le régime progressif applicable aux jeunes adultes placés dans une maison d'éducation au travail |  | 1989-09-01 | 1989-09-01 |
 | [340.212](340.212%20R%C3%A8glement%20sur%20le%20patronage.md) | Règlement sur le patronage |  | 1993-01-01 | 1993-01-01 |
 | [343.3](343.3%20Loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20concernant%20les%20adultes%E2%80%A6.md) | Loi d'adhésion au concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin | Concordat latin sur la détention pénale des adultes | 1989-01-01 | 1989-01-01 |
