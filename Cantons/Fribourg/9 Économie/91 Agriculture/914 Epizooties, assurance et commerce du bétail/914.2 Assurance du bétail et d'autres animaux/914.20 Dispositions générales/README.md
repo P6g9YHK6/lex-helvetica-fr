@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [914.20.1](914.20.1%20Loi%20sur%20l%E2%80%99assurance%20des%20animaux%20de%20rente%20%28LAAR%29.md) | Loi sur l’assurance des animaux de rente | LAAR | 2004-01-01 | 2004-01-01 ([FR 2003_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2761/pdf_file)) |
 | [914.20.36](914.20.36%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20%C3%A0%20allouer%20dans%20le%20cadre%20de%20la%20lutte%20contre%20les%20pneumonies%E2%80%A6.md) | Ordonnance concernant les indemnités à allouer dans le cadre de la lutte contre les pneumonies porcines |  | 2003-01-01 | 2003-01-01 |
