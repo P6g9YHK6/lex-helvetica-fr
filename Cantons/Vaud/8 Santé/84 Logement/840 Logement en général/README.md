@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [840.11.2](840.11.2%20R%C3%A8glement%20sur%20les%20conditions%20d%27occupation%20des%20logements%20construits%20ou%20r%C3%A9nov%C3%A9s%20avec%20l%27appui%E2%80%A6%20%28RCOL%29.md) | Règlement sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics | RCOL | 1991-07-24 | 1991-07-24 |
 | [840.11.4](840.11.4%20R%C3%A8glement%20compl%C3%A9tant%20les%20dispositions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20l%27encouragement%20de%20la%20construction%E2%80%A6%20%28RCLF%29.md) | Règlement complétant les dispositions fédérales relatives à l'encouragement de la construction de logements mis en location | RCLF | 1996-05-22 | 1996-05-22 |
+| [840.11.4.1](840.11.4.1%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20d%27occupation%20des%20logements%20au%20b%C3%A9n%C3%A9fice%20des%20abaissements%E2%80%A6%20%28ACOL%29.md) | Arrêté fixant les conditions d'occupation des logements au bénéfice des abaissements complémentaires cantonaux et le taux de ces aides | ACOL | 1996-06-26 | 1996-06-26 |
 | [840.13](840.13%20Loi%20concernant%20l%27ali%C3%A9nation%20d%27appartements%20lou%C3%A9s%20%28LAAL%29.md) | Loi concernant l'aliénation d'appartements loués | LAAL | 1991-07-01 | 1991-07-01 |
 | [840.15](840.15%20Loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28LPPPL%29.md) | Loi sur la préservation et la promotion du parc locatif | LPPPL | 1991-07-01 | 1991-07-01 |
