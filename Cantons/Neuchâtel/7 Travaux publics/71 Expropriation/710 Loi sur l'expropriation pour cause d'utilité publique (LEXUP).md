@@ -1,0 +1,1173 @@
+---
+canton: "NE"
+nr: "710"
+title: "Loi sur l'expropriation pour cause d'utilité publique"
+short: "LEXUP"
+link: "https://www.lexfind.ch/fe/de/tol/10209"
+version_date: "1997-01-01"
+type: "Loi"
+in_force_since: "1997-01-01"
+source_format: "pdf"
+---
+
+# Loi sur l'expropriation pour cause d'utilité publique (LEXUP) 
+
+Le Grand Conseil de la République et Canton de Neuchâtel,
+
+vu l'article 8 de la Constitution cantonale, du 21 novembre 1858[^preamble-1];
+
+sur la proposition du Conseil d'Etat, du 8 décembre 1986,
+
+décrète:
+
+[^preamble-1]: RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+
+## Chapitre premier Généralités 
+
+### Définitions
+
+#### Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> L'expropriation formelle est un acte administratif par lequel une personne est contrainte, pour cause d'utilité publique et moyennant une pleine indemnité, de céder, en tout ou en partie, son droit de propriété ou tout autre droit réel ou personnel sur un immeuble, ou de supporter une restriction dans l'exercice de ces droits.
+
+<sup>2</sup> L'expropriation matérielle consiste en une atteinte particulièrement grave portée, en exécution de la loi, à la propriété ou à d'autres droits réels ou personnels et qui équivaut dans ses effets à une expropriation.
+
+### Champ d'application
+
+#### Art. 2 <a id="art-2"></a>
+
+<sup>1</sup> La présente loi s'applique à toutes les procédures d'expropriation engagées sur le territoire cantonal, sous réserve du droit fédéral.
+
+<sup>2</sup> Lorsque le droit fédéral laisse le choix entre la procédure fédérale et la procédure cantonale, la présente loi n'est pas applicable lorsque la demande a été introduite sur la base du droit fédéral.
+
+### Droit d'exproprier a) titulaire
+
+#### Art. 3 <a id="art-3"></a>
+
+<sup>1</sup> Le droit d'exproprier appartient à l'Etat, sous réserve de dispositions contraires de la législation cantonale.
+
+<sup>2</sup> Il peut être conféré par le Conseil d'Etat à une commune ou à une autre personne de droit public ou privé.
+
+### b) étendue
+
+#### Art. 4 <a id="art-4"></a>
+
+<sup>1</sup> Le droit d'exproprier ne peut être exercé que pour la réalisation d'un projet déclaré d'utilité publique.
+
+<sup>2</sup> Sont notamment considérés comme étant d'utilité publique:
+
+- a) les travaux nécessaires à la construction, à la transformation, à l'entretien et à l'exploitation d'ouvrages d'intérêt général ou à leur extension future;
+- b) le transport et le dépôt du matériel de construction nécessaire pour l'exécution desdits travaux;
+- c) l'acquisition et l'exploitation de ce matériel si l'on ne peut se le procurer qu'à des conditions particulièrement onéreuses;
+- d) l'exécution des mesures nécessaires au remplacement en nature de droits expropriés ou à la sauvegarde d'intérêts publics.
+
+### c) objet
+
+#### Art. 5 <a id="art-5"></a>
+
+<sup>1</sup> Peuvent faire l'objet d'une expropriation les biens-fonds, tous droits réels ou personnels sur des immeubles et ceux découlant des rapports de voisinage.
+
+<sup>2</sup> Ces droits peuvent être supprimés ou restreints, d'une manière définitive ou temporaire.
+
+### d) limite
+
+#### Art. 6 <a id="art-6"></a>
+
+Le droit d'exproprier ne peut être exercé que dans la mesure nécessaire pour atteindre le but recherché.
+
+### Extension a) à la demande de l'exproprié
+
+#### Art. 7 <a id="art-7"></a>
+
+<sup>1</sup> L'exproprié peut requérir l'expropriation totale lorsque la demande ne vise qu'une partie:
+
+- a) d'un immeuble dont le reste n'est plus susceptible d'être utilisé selon son affectation ou ne saurait l'être sans difficultés excessives;
+- b) de plusieurs immeubles si ceux-ci dépendent économiquement les uns des autres et ne peuvent plus être exploités sans difficultés excessives.
+
+<sup>2</sup> Il en est de même lorsque la demande vise un droit réel restreint si ces mêmes conditions sont remplies.
+
+<sup>3</sup> La demande d'extension doit être présentée simultanément et dans le même délai que les prétentions prévues à l'article 47.
+
+<sup>4</sup> L'exproprié peut renoncer à l'extension dès la fixation définitive de l'indemnité en communiquant par écrit sa décision à l'expropriant dans un délai de vingt jours.
+
+### b) à la demande de l'expropriant
+
+#### Art. 8 <a id="art-8"></a>
+
+<sup>1</sup> En cas d'expropriation partielle, lorsque l'indemnité pour la dépréciation de la partie restante d'un immeuble ou d'un ensemble d'immeubles dépendant économiquement les uns des autres est supérieure au tiers de la valeur de cette partie, l'expropriant a le droit de requérir l'expropriation totale.
+
+<sup>2</sup> L'expropriant est alors tenu de déclarer par écrit à l'exproprié, dans le délai de vingt jours dès la fixation définitive de l'indemnité, s'il opte pour l'expropriation partielle ou pour l'expropriation totale.
+
+### Estimation
+
+#### Art. 9 <a id="art-9"></a>
+
+La demande d'extension oblige la commission d'estimation à fixer l'indemnité à payer pour l'expropriation tant partielle que totale.
+
+### Expropriation temporaire
+
+#### Art. 10 <a id="art-10"></a>
+
+<sup>1</sup> L'expropriation peut être prononcée à titre temporaire pour une durée de 5 ans au maximum.
+
+<sup>2</sup> Exceptionnellement et à défaut d'entente entre les parties, le Conseil d'Etat est compétent pour prolonger cette durée.
+
+<sup>3</sup> Le délai court dès la prise de possession et prend fin en tout cas trois mois après l'achèvement de l'ouvrage pour lequel elle a été obtenue.
+
+<sup>4</sup> Si l'expropriation à titre temporaire fait perdre à un droit sa valeur essentielle, l'exproprié peut exiger l'expropriation définitive dans la forme prévue pour la demande d'extension.
+
+### Actes préparatoires
+
+#### Art. 11[^art_11-1] <a id="art-11"></a>
+
+<sup>1</sup> Tout propriétaire et tout titulaire d'un droit réel restreint ou d'un droit personnel sont tenus de laisser procéder aux actes préparatoires nécessaires à l'exécution d'un ouvrage pouvant donner lieu à une expropriation.
+
+<sup>2</sup> Sont considérés notamment comme des actes préparatoires les levées de plans, les visites des lieux, les piquetages, les mesurages et l'examen du sous-sol.
+
+<sup>3</sup> La personne intéressée est avisée par écrit au moins cinq jours à l'avance.
+
+<sup>4</sup> En cas de refus, le département désigné par le Conseil d'Etat (ci-après: le département) statue.
+
+[^art_11-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+## Chapitre 2 Déclaration d'utilité publique 
+
+### Principe
+
+#### Art. 12 <a id="art-12"></a>
+
+La déclaration d'utilité publique résulte:
+
+- a) d'une loi ou d'un décret lorsque l'expropriant est l'Etat;
+- b) d'une décision du Conseil d'Etat prise à l'issue de la procédure prévue aux articles ci-après lorsque l'expropriant est une commune ou une autre personne de droit public ou privé.
+
+### Demande
+
+#### Art. 13 <a id="art-13"></a>
+
+La demande de déclaration d'utilité publique adressée au Conseil d'Etat indique le but et l'objet de l'expropriation.
+
+### Pièces à déposer
+
+#### Art. 14 <a id="art-14"></a>
+
+<sup>1</sup> La demande doit être accompagnée:
+
+- a) d'un plan topographique sur lequel le projet est reporté;
+- b) d'un plan cadastral indiquant les emprises;
+- c) d'un descriptif du projet avec les plans nécessaires à sa compréhension.
+
+<sup>2</sup> En cas de besoin, le Conseil d'Etat peut requérir toute autre pièce utile.
+
+### Enquête publique
+
+#### Art. 15 <a id="art-15"></a>
+
+<sup>1</sup> La demande est mise à l'enquête publique par le Conseil d'Etat durant vingt jours dans la commune où se trouve l'immeuble touché par l'expropriation.
+
+<sup>2</sup> Si les immeubles sont situés dans plusieurs communes, la mise à l'enquête a lieu simultanément dans chacune d'elles.
+
+<sup>3</sup> L'enquête est annoncée par deux publications dans la Feuille officielle et dans un journal local ou régional.
+
+### Opposition
+
+#### Art. 16 <a id="art-16"></a>
+
+<sup>1</sup> Les intéressés peuvent faire opposition à l'utilité publique jusqu'à la clôture de l'enquête.
+
+<sup>2</sup> L'opposition doit être motivée et adressée en deux exemplaires au Conseil d'Etat.
+
+### Décision sur opposition
+
+#### Art. 17 <a id="art-17"></a>
+
+<sup>1</sup> Le Conseil d'Etat statue sur les oppositions.
+
+<sup>2</sup> Sa décision est communiquée aux opposants et à l'expropriant.
+
+### Décision sur la demande
+
+#### Art. 18 <a id="art-18"></a>
+
+La décision du Conseil d'Etat statuant sur le caractère d'utilité publique du projet peut être assortie de conditions.
+
+## Chapitre 3 Mise à l'enquête du projet 
+
+### Principe
+
+#### Art. 19 <a id="art-19"></a>
+
+<sup>1</sup> Tout projet d'expropriation reconnu d'utilité publique doit, à la demande de l'expropriant, être mis à l'enquête pendant vingt jours par la commune où se trouvent les immeubles touchés par l'expropriation.
+
+<sup>2</sup> Si les immeubles sont situés dans plusieurs communes, le projet est mis à l'enquête simultanément par chacune d'elles.
+
+### Procédure sommaire
+
+#### Art. 20[^art_20-1] <a id="art-20"></a>
+
+<sup>1</sup> Si les personnes atteintes par l'expropriation sont en nombre restreint et peuvent être déterminées exactement, l'expropriant peut, sur autorisation du département, renoncer à la mise à l'enquête publique et la remplacer par des avis personnels comprenant les mentions prévues à l'article 24.
+
+<sup>2</sup> La procédure sommaire est aussi applicable lorsque:
+
+- a) l'expropriation est opérée à titre temporaire;
+- b) l'expropriation est provoquée par des transformations ou des agrandissements peu importants d'ouvrages existants ou par l'entretien ou l'exploitation de ceux-ci;
+- c) l'étendue des droits à exproprier est modifiée par un changement apporté aux plans;
+- d) des droits de durée limitée doivent être renouvelés.
+
+[^art_20-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+### Dossier d'enquête
+
+#### Art. 21 <a id="art-21"></a>
+
+<sup>1</sup> En plus du but et de l'objet de sa demande, l'expropriant doit indiquer son adresse, les immeubles et droits immobiliers de nature réelle ou personnelle atteints par l'expropriation, ainsi que les surfaces à exproprier.
+
+<sup>2</sup> Les pièces à déposer pour l'enquête sont:
+
+- a) un plan topographique sur lequel le projet est reporté;
+- b) un plan cadastral indiquant les emprises;
+- c) un descriptif du projet avec les plans nécessaires à sa compréhension;
+- d) un tableau des droits à exproprier, conforme aux indications du registre foncier et mentionnant les titulaires de ces droits.
+
+### Publicité
+
+#### Art. 22 <a id="art-22"></a>
+
+L'enquête est annoncée par deux publications dans la Feuille officielle et dans un journal local ou régional.
+
+### Avis personnel
+
+#### Art. 23 <a id="art-23"></a>
+
+<sup>1</sup> L'expropriant avise de l'enquête les intéressés qui lui sont connus par le registre foncier ou de toute autre manière.
+
+<sup>2</sup> L'avis doit être donné sous pli recommandé dix jours au moins avant l'ouverture de l'enquête.
+
+### Contenu de la publication
+
+#### Art. 24 <a id="art-24"></a>
+
+La publication mentionne:
+
+- a) l'indication que le projet est mis à l'enquête et la durée de celle-ci;
+- b) le ou les lieux où le projet peut être consulté;
+- c) la possibilité pour tout propriétaire de faire opposition par écrit s'il estime que l'expropriation touche à ses intérêts d'une manière contraire aux principes généraux du droit;
+- d) l'indication que les oppositions doivent être présentées jusqu'à la fin de l'enquête, ainsi que le lieu de leur dépôt;
+- e) l'obligation pour les propriétaires d'aviser leurs fermiers et leurs locataires si leurs baux sont touchés par la demande d'expropriation;
+- f) l'avis que le droit de propriété est restreint au sens de l'article 35, alinéa 1.
+
+### Enquête prévue par une autre loi
+
+#### Art. 25 <a id="art-25"></a>
+
+<sup>1</sup> Lorsqu'une autre loi prévoit également une mise à l'enquête pour le même objet, la publication intervient selon la présente loi.
+
+<sup>2</sup> Les exigences complémentaires de cette autre loi sont réservées.
+
+### Opposition
+
+#### Art. 26 <a id="art-26"></a>
+
+L'opposition doit être motivée et adressée en deux exemplaires à la commune jusqu'à la clôture de l'enquête. Elle indique le nom et l'adresse de l'opposant ainsi que l'article cadastral de l'immeuble pour lequel il intervient.
+
+### Enquête terminée
+
+#### Art. 27 <a id="art-27"></a>
+
+<sup>1</sup> Sitôt l'enquête terminée, le Conseil communal atteste la période de mise à l'enquête et vise tous les documents déposés.
+
+<sup>2</sup> Il indique la date du dépôt des oppositions si elles n'ont pas été envoyées par courrier postal.
+
+### Transmission du dossier
+
+#### Art. 28[^art_28-1] <a id="art-28"></a>
+
+Le dossier d'enquête, accompagné des oppositions, est ensuite transmis par la commune au département.
+
+[^art_28-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+### Frais
+
+#### Art. 29 <a id="art-29"></a>
+
+Tous les frais de mise à l'enquête sont à la charge de l'expropriant.
+
+### Conciliation
+
+#### Art. 30 <a id="art-30"></a>
+
+<sup>1</sup> Le département convoque l'expropriant et les opposants, au besoin sur les lieux, pour tenter la conciliation.
+
+<sup>2</sup> Toutefois, si l'expropriation est requise par un service de l'Etat, la conciliation est tentée par lui.
+
+<sup>3</sup> Si l'une des parties fait défaut, la conciliation est réputée avoir échoué.
+
+### Transaction
+
+#### Art. 31 <a id="art-31"></a>
+
+<sup>1</sup> Si la conciliation aboutit, elle est consignée au procès-verbal de séance.
+
+<sup>2</sup> Signé par les parties, le procès-verbal a valeur de décision.
+
+### Entente directe
+
+#### Art. 32 <a id="art-32"></a>
+
+L'entente directe entre expropriant et opposant passée en la forme écrite a également valeur de décision.
+
+### Décision sur opposition
+
+#### Art. 33[^art_33-1] <a id="art-33"></a>
+
+A défaut de conciliation ou d'entente directe, le département statue sur les oppositions.
+
+[^art_33-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+### Modifications des plans
+
+#### Art. 34 <a id="art-34"></a>
+
+<sup>1</sup> Si la décision sur les oppositions entraîne une modification notable des plans, une nouvelle mise à l'enquête a lieu.
+
+<sup>2</sup> S'il s'agit de modifications mineures ou qui ne touchent qu'un nombre restreint de propriétaires, l'expropriant leur donne connaissance des modifications intervenues et leur fixe un nouveau délai d'opposition de vingt jours.
+
+### Ban d'expropriation
+
+#### Art. 35 <a id="art-35"></a>
+
+<sup>1</sup> Tant que la procédure d'expropriation est pendante, l'exproprié ne peut plus, sans le consentement de l'expropriant, entreprendre des actes de disposition de fait ou de droit s'ils rendent l'expropriation plus onéreuse.
+
+<sup>2</sup> Sur la base d'une attestation de la commune certifiant que le projet est mis à l'enquête, l'expropriant peut faire inscrire au registre foncier la restriction de la propriété découlant de l'alinéa précédent.
+
+<sup>3</sup> La restriction est inscrite sous la forme d'une mention intitulée "expropriation de droit cantonal".
+
+<sup>4</sup> Le ban est exécutoire dès l'ouverture de l'enquête, ou en cas de procédure sommaire, dès la réception des avis personnels.
+
+## Chapitre 4 Estimation 
+
+### Section 1
+
+#### Commission cantonale d'estimation
+
+##### Nomination
+
+###### Art. 36 <a id="art-36"></a>
+
+<sup>1</sup> Au début de chaque période administrative, le Conseil d'Etat nomme une commission cantonale d'estimation de huit membres de divers milieux et régions.
+
+<sup>2</sup> Parmi les membres ainsi désignés, le Conseil d'Etat désigne le président et le président suppléant qui doivent être des magistrats de l'ordre judiciaire.
+
+##### Composition
+
+###### Art. 37 <a id="art-37"></a>
+
+La commission siège à trois personnes. Le président choisit deux membres qui l'assistent pour traiter chaque affaire, en fonction de la nature de celle-ci.
+
+##### Compétence
+
+###### Art. 38 <a id="art-38"></a>
+
+<sup>1</sup> La commission statue sur tous les litiges ayant trait à l'indemnisation consécutive à une expropriation formelle ou matérielle, à l'exception de ceux qui sont expressément dévolus à une autre instance ou qui relèvent du droit civil.
+
+<sup>2</sup> Elle statue sur les demandes d'extension et les obligations en nature à charge de l'expropriant.
+
+<sup>3</sup> Elle accomplit les tâches qui lui sont dévolues par d'autres lois.
+
+##### Secrétariat
+
+###### Art. 39 <a id="art-39"></a>
+
+Le président désigne le secrétaire qui peut être choisi hors de la commission.
+
+##### Indemnité
+
+###### Art. 40 <a id="art-40"></a>
+
+Les membres de la commission et le secrétaire sont indemnisés selon un tarif arrêté par le Conseil d'Etat.
+
+##### Frais et dépens
+
+###### Art. 41 <a id="art-41"></a>
+
+<sup>1</sup> Les frais de la procédure devant la commission sont supportés par l'expropriant.
+
+<sup>2</sup> Des dépens peuvent être alloués à l'exproprié.
+
+<sup>3</sup> Si les prétentions de l'exproprié sont exagérées, tout ou partie des frais ainsi que des dépens peuvent être mis à sa charge.
+
+### Section 2
+
+#### Procédure préliminaire
+
+##### Principe
+
+###### Art. 42 <a id="art-42"></a>
+
+Les indemnités d'expropriation sont déterminées, dans la mesure du possible, par voie amiable.
+
+##### Offre d'indemnité
+
+###### Art. 43 <a id="art-43"></a>
+
+<sup>1</sup> L'expropriant a l'obligation d'offrir aux intéressés l'indemnité qu'il estime leur devoir.
+
+<sup>2</sup> L'exproprié est réputé refuser l'offre s'il ne répond pas dans les trente jours dès réception de celle-ci.
+
+##### Entente
+
+###### Art. 44 <a id="art-44"></a>
+
+En cas d'entente entre parties, la convention déploie tous les effets d'un prononcé d'estimation devenu définitif à l'égard des signataires.
+
+### Section 3
+
+#### Procédure d'estimation
+
+##### Demande en fixation des indemnités
+
+###### Art. 45 <a id="art-45"></a>
+
+<sup>1</sup> A défaut d'entente, l'expropriant adresse sans retard au président de la commission une demande motivée en fixation des indemnités.
+
+<sup>2</sup> Si l'expropriant abandonne le projet, il en avise les expropriés.
+
+##### Suspension
+
+###### Art. 46 <a id="art-46"></a>
+
+Avec le consentement des parties, la procédure peut être suspendue jusqu'à l'achèvement de l'ouvrage.
+
+##### Communication à l'exproprié
+
+###### Art. 47 <a id="art-47"></a>
+
+La commission communique sans délai la demande aux expropriés et les invite à indiquer et à justifier leurs prétentions dans un délai de vingt jours.
+
+##### Droit contesté
+
+###### Art. 48 <a id="art-48"></a>
+
+<sup>1</sup> Si l'existence d'un droit faisant l'objet d'une demande d'indemnité est contestée, la procédure est suspendue et il est fixé à l'expropriant un délai pour ouvrir action devant le juge ordinaire, à défaut de quoi ce droit sera considéré comme existant.
+
+<sup>2</sup> Les parties peuvent toutefois, par une déclaration expresse, attribuer à la commission la compétence de statuer sur la contestation.
+
+##### Conciliation
+
+###### Art. 49 <a id="art-49"></a>
+
+<sup>1</sup> La commission s'efforce de concilier les parties.
+
+<sup>2</sup> A cet effet, le président de la commission les cite à comparaître sans retard à une séance de conciliation tenue en principe sur les lieux.
+
+<sup>3</sup> Les parties doivent informer préalablement le président de leur participation à la séance de conciliation. Si une partie y renonce, la conciliation est réputée avoir échoué.
+
+##### Transaction
+
+###### Art. 50 <a id="art-50"></a>
+
+Le résultat de la conciliation est consigné au procès-verbal et déploie tous les effets d'un prononcé d'estimation devenu définitif à l'égard des signataires.
+
+##### Procédure
+
+###### Art. 51 <a id="art-51"></a>
+
+<sup>1</sup> Si la conciliation n'a pas abouti, la procédure continue.
+
+<sup>2</sup> La commission est tenue de procéder en présence des parties à la visite des immeubles à estimer si celle-ci n'a pas déjà eu lieu.
+
+<sup>3</sup> Il est suivi à la procédure malgré l'absence des parties.
+
+##### Expertise
+
+###### Art. 52 <a id="art-52"></a>
+
+La commission décide d'office ou sur demande d'ordonner une expertise si aucun de ses membres n'a les connaissances requises pour apprécier l'affaire.
+
+##### Décision
+
+###### Art. 53 <a id="art-53"></a>
+
+<sup>1</sup> L'instruction terminée, la commission se prononce à huis clos à la majorité des voix.
+
+<sup>2</sup> Sa décision doit intervenir dans le délai de trois mois dès la clôture de la procédure d'instruction.
+
+##### Notification
+
+###### Art. 54 <a id="art-54"></a>
+
+La décision de la commission est notifiée aux parties.
+
+##### Titulaires de droits de gages, de charges foncières, d'usufruits et de droits d'habitation
+
+###### Art. 55 <a id="art-55"></a>
+
+<sup>1</sup> Les titulaires de droits de gage, de charges foncières, d'usufruits et de droits d'habitation n'interviennent pas dans la procédure d'estimation et exercent leurs droits conformément au droit civil sur l'indemnité d'expropriation.
+
+<sup>2</sup> Ils peuvent cependant formuler personnellement des conclusions devant la commission s'ils risquent d'être lésés dans leurs droits.
+
+<sup>3</sup> Les titulaires d'un usufruit ou d'un droit d'habitation peuvent en outre demander la réparation du dommage résultant pour eux de l'expropriation de la chose soumise à usufruit.
+
+## Chapitre 5 L'indemnisation 
+
+### Section 1
+
+#### Calcul des indemnités
+
+##### Estimation
+
+###### Art. 56 <a id="art-56"></a>
+
+<sup>1</sup> Le préjudice subi par l'exproprié est estimé dans tous ses éléments, de manière que l'indemnité réponde à l'intérêt de l'exproprié à être maintenu dans ses droits.
+
+<sup>2</sup> L'indemnité tient compte de chaque élément du dommage et notamment:
+
+– de la valeur vénale de l'immeuble;
+
+– de la moins-value ou de la plus-value que peut subir l'immeuble ou l'une de ses parties dont l'exproprié reste propriétaire;
+
+– de tout autre préjudice qui est une conséquence directe de l'expropriation.
+
+##### Double estimation
+
+###### Art. 57 <a id="art-57"></a>
+
+<sup>1</sup> L'indemnité est fixée pour l'expropriation partielle et pour l'expropriation totale lorsque l'extension est demandée.
+
+<sup>2</sup> La commission communique aux intéressés le montant de son estimation.
+
+##### Date déterminante
+
+###### Art. 58 <a id="art-58"></a>
+
+Le préjudice subi par l'exproprié est estimé au jour où le ban d'expropriation est devenu exécutoire.
+
+##### Indemnités exclues
+
+###### Art. 59 <a id="art-59"></a>
+
+<sup>1</sup> La valeur affective n'entre pas en ligne de compte.
+
+<sup>2</sup> Il en est de même des ouvrages, aménagements, plantations et autres actes entrepris postérieurement au ban d'expropriation.
+
+<sup>3</sup> Les dommages indirects résultant de l'expropriation ne donnent pas lieu à indemnité.
+
+##### Mode de réparation
+
+###### Art. 60 <a id="art-60"></a>
+
+Sauf dispositions légales ou conventionnelles contraires, l'indemnité est versée en espèces.
+
+##### Réparation en nature
+
+###### Art. 61 <a id="art-61"></a>
+
+<sup>1</sup> L'expropriant est tenu de remettre les lieux en l'état dans les meilleurs délais.
+
+<sup>2</sup> Il doit remplacer les ouvrages tels que clôtures, canalisations et voies d'accès compte tenu de leur état antérieur et aménager ceux que le nouvel état des lieux rend nécessaires.
+
+<sup>3</sup> Toutefois, aucune indemnisation ni aménagement n'est dû pour ce qui existait à bien plaire sur le domaine public.
+
+##### Réparation d'autres dommages
+
+###### Art. 62 <a id="art-62"></a>
+
+L'expropriant doit en outre réparation des dommages causés à la propriété par les actes préparatoires ou les travaux ordonnés en cours de procédure.
+
+##### Parties intégrantes ou accessoires
+
+###### Art. 63 <a id="art-63"></a>
+
+Les parties intégrantes ou accessoires d'un immeuble susceptibles d'en être séparées sans frais excessifs et inutiles à l'exécution du projet sont remises au propriétaire qui le demande, pour autant qu'il n'en ait pas été tenu compte dans la fixation de l'indemnité.
+
+### Section 2
+
+#### Paiement des indemnités
+
+##### Paiement par l'expropriant a) lieu
+
+###### Art. 64 <a id="art-64"></a>
+
+<sup>1</sup> Les indemnités pour un immeuble ou un droit réel restreint sur un immeuble et les indemnités de dépréciation sont versées à l'inspection cantonale du registre foncier (ci-après: l'inspection cantonale), accompagnées de la décision les fixant définitivement.
+
+<sup>2</sup> Au cas où un notaire est mandaté pour instrumenter l'acte de transfert, les indemnités lui sont versées.
+
+<sup>3</sup> Les indemnités dues aux locataires et fermiers et celles dues pour les autres préjudices subis par l'exproprié sont payées par l'expropriant directement aux ayants droits.
+
+##### b) délai
+
+###### Art. 65 <a id="art-65"></a>
+
+<sup>1</sup> Les indemnités doivent être payées dans les meilleurs délais à compter du jour où le montant de l'indemnité a été fixé définitivement.
+
+<sup>2</sup> Cependant, si la mensuration ne peut pas être établie, l'expropriant paie à brève échéance le 80% de l'indemnité calculée sur la base des mesures indiquées sur le plan déposé et le solde aussitôt après l'établissement du plan de division par le géomètre cantonal.
+
+<sup>3</sup> Lorsque le transfert immobilier est réalisé sur la base d'un acte authentique, le règlement final intervient lors de la passation de l'acte devant le notaire.
+
+##### Intérêt
+
+###### Art. 66 <a id="art-66"></a>
+
+<sup>1</sup> Au cas où l'indemnité n'est pas payée dans les délais fixés ou convenus ou si elle n'est payée que partiellement, la somme encore due porte intérêt.
+
+<sup>2</sup> En cas de prise de possession anticipée et sous réserve du paiement prévu à l'article 80, alinéa 2, l'intérêt est dû dès la prise de possession effective.
+
+<sup>3</sup> Le taux d'intérêt est celui pratiqué par la Banque Cantonale Neuchâteloise pour les emprunts hypothécaires en premier rang à la date où la décision est devenue exécutoire.
+
+##### Répartition aux bénéficiaires a) consentement des intéressés
+
+###### Art. 67 <a id="art-67"></a>
+
+<sup>1</sup> L'inspection cantonale ne peut procéder au paiement de l'indemnité qu'avec le consentement des bénéficiaires de droits réels restreints et de droits personnels annotés.
+
+<sup>2</sup> L'indemnité due pour des servitudes expropriées ne peut être payée qu'après le consentement des titulaires de droits de gage et de charges foncières du fonds dominant.
+
+##### b) procédure
+
+###### Art. 68 <a id="art-68"></a>
+
+<sup>1</sup> L'inspection cantonale invite les intéressés à faire connaître leurs prétentions dans un délai de trente jours à défaut de quoi il n'est tenu compte de leurs droits que dans la mesure où ils figurent au registre foncier.
+
+<sup>2</sup> Elle établit un tableau de répartition, en tenant compte des titres justifiant définitivement l'expropriation, des productions des intéressés et des inscriptions au registre foncier; elle applique par analogie les règles sur la réalisation forcée des immeubles.
+
+<sup>3</sup> Elle communique le tableau de répartition à l'exproprié et aux autres intéressés avec l'avis qu'il deviendra définitif s'il n'est pas attaqué dans un délai de trente jours.
+
+<sup>4</sup> L'action est portée devant le juge civil du for de l'immeuble dans les formes de la procédure accélérée.
+
+##### Paiement
+
+###### Art. 69 <a id="art-69"></a>
+
+<sup>1</sup> L'inspection cantonale paie aux titulaires de droits de gage, de charges foncières, d'usufruits et de droits d'habitation les montants qui leur sont attribués aussitôt que leur collocation au tableau de répartition est devenue définitive et qu'ils ont produit leurs titres.
+
+<sup>2</sup> Les montants qui font l'objet de l'action en contestation du tableau de répartition sont consignés.
+
+<sup>3</sup> Le solde est versé à l'exproprié.
+
+##### Avis à l'expropriant
+
+###### Art. 70 <a id="art-70"></a>
+
+Aussitôt que les indemnités sont payées, l'inspection cantonale en informe l'expropriant.
+
+##### Poursuites
+
+###### Art. 71 <a id="art-71"></a>
+
+Les décisions de la commission, ses procès-verbaux et les ententes directes valent titre exécutoire au sens de l'article 80 LP[^art_71-1].
+
+[^art_71-1]: RS 281.1
+
+##### Prestations non pécuniaires
+
+###### Art. 72 <a id="art-72"></a>
+
+<sup>1</sup> Si les prestations de l'expropriant ne sont pas pécuniaires, il doit les exécuter dans un délai convenable.
+
+<sup>2</sup> A défaut, l'exproprié peut s'adresser au président de la commission qui fixera le délai dans lequel les prestations doivent être exécutées.
+
+<sup>3</sup> Si l'expropriant n'obtempère pas, le président de la commission peut, sur requête, autoriser l'ayant droit à exécuter lui-même les prestations aux frais de l'expropriant et obliger ce dernier, s'il y a lieu, à fournir une avance convenable pour les frais d'exécution.
+
+## Chapitre 6 Mesures d'exécution et autres mesures de disposition 
+
+### Section 1
+
+#### Acquisition du droit exproprié
+
+##### Entrée en possession
+
+###### Art. 73 <a id="art-73"></a>
+
+<sup>1</sup> Dès que l'indemnité est payée en conformité des articles 64 et suivants, l'expropriant entre en possession de l'immeuble exproprié.
+
+<sup>2</sup> S'il est au bénéfice d'une autorisation de prise de possession anticipée, celleci intervient aussitôt que l'une des prestations prévues à l'article 80 est fournie.
+
+##### Réquisition au registre foncier
+
+###### Art. 74 <a id="art-74"></a>
+
+<sup>1</sup> Dès que l'exproprié est indemnisé, l'inspection cantonale fait inscrire le droit de propriété de l'expropriant au registre foncier.
+
+<sup>2</sup> Il peut procéder de même pour l'inscription, la radiation ou la modification de tous autres droits immobiliers résultant de la décision d'expropriation.
+
+<sup>3</sup> En cas de prestations non pécuniaires, la complète indemnisation résulte d'une reconnaissance de l'exproprié ou d'une attestation du président de la commission.
+
+##### Emoluments
+
+###### Art. 75 <a id="art-75"></a>
+
+Les transferts consécutifs à une expropriation sont soumis à l'arrêté concernant le tarif des émoluments du registre foncier, du 15 décembre 1980[^art_75-1].
+
+[^art_75-1]: RLN VII 929; actuellement A du 21 mars 1988 (RSN 215.411.60)
+
+##### Inscription au registre foncier
+
+###### Art. 76 <a id="art-76"></a>
+
+<sup>1</sup> Le conservateur procède à l'inscription requise au registre foncier et en avise l'expropriant et l'exproprié.
+
+<sup>2</sup> Il pourvoit en outre aux modifications, rectifications ou radiations découlant de l'expropriation, aux cancellations des titres de gage ainsi qu'à la radiation de la mention "Expropriation de droit cantonal".
+
+### Section 2
+
+#### Prise de possession anticipée
+
+##### Principe
+
+###### Art. 77 <a id="art-77"></a>
+
+Lorsque l'expropriant rend vraisemblable que le retard à l'exécution des travaux lui causerait un sérieux préjudice, il peut demander par requête à la commission à être autorisé, par anticipation, à prendre possession de tout ou partie des immeubles ou à exercer les droits que l'expropriation a pour but de lui transférer.
+
+##### Conditions
+
+###### Art. 78 <a id="art-78"></a>
+
+La prise de possession anticipée ne peut être autorisée qu'aux conditions suivantes:
+
+- a) la loi, le décret ou l'arrêté déclarant d'utilité publique l'expropriation est entré en vigueur;
+- b) le droit d'être entendu a été respecté;
+- c) les constatations nécessaires à permettre l'estimation du dommage causé à l'exproprié ont été faites et protocolées.
+
+##### Compétences
+
+###### Art. 79 <a id="art-79"></a>
+
+<sup>1</sup> La commission est compétente pour autoriser la prise de possession anticipée.
+
+<sup>2</sup> Elle en fixe la date.
+
+<sup>3</sup> Elle rend sa décision au plus tôt lors de la séance de conciliation prévue dans la procédure d'estimation, même en l'absence de l'exproprié.
+
+##### Sûretés
+
+###### Art. 80 <a id="art-80"></a>
+
+<sup>1</sup> A moins que l'expropriant ne soit l'Etat ou une commune, la prise de possession anticipée ne peut pas avoir lieu avant que des sûretés garantissant l'indemnisation n'aient été fournies.
+
+<sup>2</sup> A la demande de l'expropriant, les sûretés peuvent être remplacées par le paiement d'une somme d'argent.
+
+<sup>3</sup> La commission fixe la nature des sûretés et le montant du paiement anticipé.
+
+### Section 3
+
+#### Renonciation à l'expropriation
+
+##### Renonciation
+
+###### Art. 81 <a id="art-81"></a>
+
+L'expropriant peut renoncer à l'expropriation, sauf en cas de prise de possession anticipée.
+
+##### Délai
+
+###### Art. 82 <a id="art-82"></a>
+
+<sup>1</sup> La déclaration de renonciation doit être faite au plus tard soixante jours à compter de celui où la décision fixant l'indemnité est devenue exécutoire.
+
+<sup>2</sup> S'il y a référendum contre la décision d'un législatif, le délai est reporté de dix jours après la votation populaire.
+
+##### Forme
+
+###### Art. 83 <a id="art-83"></a>
+
+<sup>1</sup> La renonciation s'opère par une déclaration écrite adressée par l'expropriant à l'autorité qui a statué en dernière instance ou devant laquelle la procédure est pendante.
+
+<sup>2</sup> Cette autorité la communique aux intéressés et au conservateur du registre foncier en l'invitant à radier la mention "expropriation de droit cantonal".
+
+##### Frais
+
+###### Art. 84 <a id="art-84"></a>
+
+<sup>1</sup> L'expropriant supporte tous les frais de procédure et il est tenu d'indemniser les intéressés pour le dommage matériel causé par l'expropriation et les frais justifiés qui en sont résultés.
+
+<sup>2</sup> En cas de contestation, le président de la commission statue.
+
+##### Prescription
+
+###### Art. 85 <a id="art-85"></a>
+
+L'action de l'exproprié lésé par la renonciation à l'expropriation se prescrit par un an dès qu'il en a reçu l'avis.
+
+### Section 4
+
+#### Droit de rétrocession
+
+##### Conditions
+
+###### Art. 86 <a id="art-86"></a>
+
+<sup>1</sup> Quel que soit le mode d'acquisition, l'exproprié ou ses héritiers peuvent demander la rétrocession des immeubles ou autres droits cédés contre remboursement de leur valeur si l'une des conditions suivantes est réalisée:
+
+- a) les travaux d'utilité publique ayant justifié l'expropriation n'ont pas été commencés dans un délai de cinq ans;
+- b) le droit exproprié en vue d'une extension future n'a pas été utilisé dans un délai de vingt ans;
+- c) les immeubles ne sont plus utilisés dans le but prévu d'utilité publique.
+
+<sup>2</sup> Dans ce cas, l'expropriant doit en aviser par écrit l'exproprié.
+
+<sup>3</sup> Les délais commencent à courir dès la date de l'inscription au registre foncier du transfert de l'ensemble des immeubles touchés par les travaux.
+
+##### Etendue
+
+###### Art. 87 <a id="art-87"></a>
+
+<sup>1</sup> Le droit de rétrocession ne peut s'exercer que pour la totalité des droits expropriés.
+
+<sup>2</sup> Ils sont restitués dans l'état où ils se trouvent au moment où la demande de rétrocession est formulée.
+
+##### Valeur de transfert
+
+###### Art. 88 <a id="art-88"></a>
+
+<sup>1</sup> La valeur des immeubles ou des autres droits rétrocédés correspond au montant de l'indemnité convenue ou fixée dans la procédure d'expropriation.
+
+<sup>2</sup> Il est également tenu compte de la moins-value et des impenses éventuelles.
+
+##### Obligation de remboursement
+
+###### Art. 89 <a id="art-89"></a>
+
+<sup>1</sup> Le bénéficiaire de la rétrocession est tenu de payer l'indemnité fixée dans les trois mois qui suivent l'accord des parties ou la décision définitive fixant celle-ci.
+
+<sup>2</sup> A défaut de paiement dans ce délai, le requérant perd son droit.
+
+##### Réquisition au registre foncier
+
+###### Art. 90 <a id="art-90"></a>
+
+<sup>1</sup> Dès que l'expropriant est indemnisé, le bénéficiaire de la rétrocession peut requérir l'inscription de son droit de propriété au registre foncier.
+
+<sup>2</sup> Il en est de même pour l'inscription, la radiation ou la modification de tous autres droits immobiliers.
+
+##### Possession
+
+###### Art. 91 <a id="art-91"></a>
+
+Le droit de rétrocession ne peut être exercé qu'à la condition que l'expropriant soit encore titulaire des droits immobiliers requis.
+
+##### Prescription
+
+###### Art. 92 <a id="art-92"></a>
+
+<sup>1</sup> Le droit d'exiger la rétrocession aux conditions de l'article 86, lettres a et b, se prescrit par un an dès l'expiration des délais qui y sont prévus.
+
+<sup>2</sup> Le droit d'exiger la rétrocession aux conditions de l'article 86, lettre c, se prescrit par un an à compter du jour où l'ayant droit a été avisé.
+
+<sup>3</sup> Si ce droit ne peut plus être exercé parce que l'expropriant a omis fautivement de donner l'avis prévu à l'article 86, alinéa 2, le dommage qui en est résulté pour l'ayant droit doit être réparé.
+
+##### Contestations
+
+###### Art. 93 <a id="art-93"></a>
+
+Les contestations relatives au droit de rétrocession sont soumises à la commission d'estimation.
+
+## Chapitre 7 Expropriation matérielle 
+
+### Disposition générale
+
+#### Art. 94 <a id="art-94"></a>
+
+Les dispositions de la présente loi sont applicables à l'expropriation matérielle, sous réserve de celles qui suivent.
+
+### Principe
+
+#### Art. 95 <a id="art-95"></a>
+
+Celui qui est atteint dans ses intérêts par une expropriation matérielle et qui entend en obtenir réparation adresse une demande au président de la commission.
+
+### Prescription
+
+#### Art. 96 <a id="art-96"></a>
+
+Le droit de demander une indemnité se prescrit par 10 ans dès le jour où la restriction est entrée en vigueur.
+
+### Demande d'indemnité
+
+#### Art. 97 <a id="art-97"></a>
+
+<sup>1</sup> La demande, déposée en deux exemplaires, doit être motivée et comporter des conclusions chiffrées.
+
+<sup>2</sup> Elle est dirigée contre l'Etat lorsque la restriction découle d'un acte législatif ou d'un plan cantonal et contre la commune lorsqu'elle résulte d'un règlement ou d'un plan communal.
+
+### Communication et citation en conciliation
+
+#### Art. 98 <a id="art-98"></a>
+
+<sup>1</sup> Si la demande ne lui paraît pas d'emblée irrecevable, le président la communique sans retard à la collectivité intéressée.
+
+<sup>2</sup> Simultanément, il cite les parties à comparaître à une audience de conciliation tenue en principe sur les lieux.
+
+<sup>3</sup> Si une des parties fait défaut, la conciliation est réputée avoir échoué.
+
+### Conciliation
+
+#### Art. 99 <a id="art-99"></a>
+
+<sup>1</sup> La collectivité publique se prononce lors de l'audience de conciliation sur les conclusions de la demande.
+
+<sup>2</sup> Si la conciliation aboutit, elle est consignée au procès-verbal qui est signé par les parties et a valeur de décision.
+
+<sup>3</sup> L'entente directe entre les parties, passée en la forme écrite, a également valeur de décision.
+
+### Echec de la conciliation
+
+#### Art. 100 <a id="art-100"></a>
+
+<sup>1</sup> A défaut de conciliation ou d'entente directe, le président fixe à la collectivité publique un délai raisonnable pour déposer une réponse motivée.
+
+<sup>2</sup> En cas de besoin, il peut ordonner un échange ultérieur d'écritures.
+
+### Instruction
+
+#### Art. 101 <a id="art-101"></a>
+
+<sup>1</sup> La commission instruit la cause et, d'office ou à la demande des parties, ordonne toute opération lui paraissant nécessaire à la constatation des faits, telle qu'une expertise ou l'audition de témoins.
+
+<sup>2</sup> Il est suivi à la procédure nonobstant l'absence des parties.
+
+### Contenu de la décision
+
+#### Art. 102 <a id="art-102"></a>
+
+Dans sa décision, la commission fixe:
+
+- a) la valeur vénale du droit immobilier auquel une restriction a été apportée, compte tenu de tous ses avantages et de toutes ses charges au jour où ladite restriction est entrée en vigueur;
+- b) l'indemnité correspondant au montant du dommage résultant, à la même date, de l'expropriation matérielle.
+
+### Montant excessif
+
+#### Art. 103 <a id="art-103"></a>
+
+<sup>1</sup> Si l'indemnité atteint un montant excessif par rapport à la valeur vénale du droit immobilier, la collectivité publique peut exiger le transfert du droit contre paiement de cette valeur seulement.
+
+<sup>2</sup> Cette prétention doit être présentée dans les soixante jours à compter de celui où la décision est devenue définitive.
+
+<sup>3</sup> La commission est compétente pour statuer sur cette prétention.
+
+### Intérêt
+
+#### Art. 104 <a id="art-104"></a>
+
+L'indemnité produit intérêt dès le jour où la prétention a été formulée par l'exproprié à la collectivité publique.
+
+#### Art. 105 <a id="art-105"></a>
+
+<sup>1</sup> L'indemnité est versée directement aux intéressés.
+
+<sup>2</sup> En cas de transfert du droit immobilier sujet à restriction, l'expropriant en verse la valeur fixée par la commission à l'inspection cantonale du registre foncier.
+
+### Mention au registre foncier
+
+#### Art. 106 <a id="art-106"></a>
+
+L'indemnité versée à la suite d'une expropriation matérielle peut faire l'objet d'une mention au registre foncier à la requête:
+
+- a) du département désigné par le Conseil d'Etat et en faveur de l'Etat si la restriction ou la mesure est de droit cantonal;
+- b) du Conseil communal en faveur de la commune si la restriction ou la mesure est de droit communal.
+
+### Renonciation
+
+#### Art. 107 <a id="art-107"></a>
+
+<sup>1</sup> La collectivité publique peut renoncer aux restrictions légales ayant donné lieu à une indemnité.
+
+<sup>2</sup> S'il s'agit d'une commune, elle ne peut renoncer qu'avec l'autorisation du Conseil d'Etat.
+
+<sup>3</sup> Pour le surplus, les articles 82 et suivants sont applicables.
+
+### Suppression de la restriction légale
+
+#### Art. 108 <a id="art-108"></a>
+
+<sup>1</sup> Lorsque la restriction légale ayant donné lieu à une indemnité est supprimée ou atténuée dans les dix ans à compter de la date du versement de cette dernière, la collectivité de droit public intéressée peut en demander le remboursement total ou partiel au titulaire du droit immobilier.
+
+<sup>2</sup> La demande est portée devant la commission et se prescrit par dix ans dès la réalisation des conditions prévues à l'alinéa 1.
+
+<sup>3</sup> L'ayant droit au remboursement peut requérir en tout temps sur l'immeuble concerné l'inscription d'une hypothèque légale de rang privilégié au sens de l'article 99 de la loi concernant l'introduction du code civil suisse, du 22 mars 1910[^art_108-1].
+
+[^art_108-1]: RSN 211.1
+
+## Chapitre 8 Dispositions finales 
+
+### Règles générales de procédure
+
+#### Art. 109 <a id="art-109"></a>
+
+Sous réserve de dispositions contraires, les règles générales de la loi sur la procédure et la juridiction administratives sont applicables aux procédures prévues dans la présente loi.
+
+### Recours
+
+#### Art. 110[^art_110-1] <a id="art-110"></a>
+
+Conformément à la loi sur la procédure et la juridiction administratives, sont susceptibles de recours au Tribunal administratif:
+
+- a) les décisions du Conseil d'Etat (art. 17, al. 1);
+- b) les décisions du département (art. 11, al. 4, 20, al. 1, et 33);
+- c) toutes les décisions de la commission d'estimation ou de son président.
+
+[^art_110-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+### Modifications de lois
+
+#### Art. 111 <a id="art-111"></a>
+
+Les dispositions des lois suivantes sont abrogées et remplacées:
+
+- a) Loi sur les routes et voies publiques, du 21 août 1849[^art_111-1]
+
+Art. 24, al. 2 b) Loi forestière, du 31 mai 1917[^art_111-2]
+
+[^art_111-1]: RSN 735.10; modification introduite dans ladite loi
+[^art_111-2]: RLN I 333; actuellement L du 6 février 1996 (RSN 921.1) avec effet au 1er janvier 1997
+
+#### Art. 96 <a id="art-96-2"></a>
+
+c) Loi sur les eaux, du 24 mars 1953[^art_96-1]
+
+[^art_96-1]: RSN 731.101; modification introduite dans ladite loi
+
+#### Art. 83 <a id="art-83-2"></a>
+
+d) Loi sur les constructions, du 12 février 1957[^art_83-1]
+
+[^art_83-1]: RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
+
+#### Art. 9 <a id="art-9-2"></a>
+
+e) Décret concernant la démolition et la transformation de maison d'habitation, du 18 juin 1963[^art_9-1]
+
+Art. 9, al. 2
+
+f) Loi sur la protection des monuments et des sites, du 26 octobre 1964[^art_9-2]
+
+Art. 17, al. 4
+
+[^art_9-1]: RSN 844.10; modification introduite dans ledit décret
+[^art_9-2]: Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
+
+#### Art. 30 Art. 31, al. 4 <a id="art-30-2"></a>
+
+#### Art. 42 <a id="art-42-2"></a>
+
+g) Loi sur la viticulture, du 30 juin 1976[^art_42-1]
+
+Art. 13, al. 4
+
+h) Loi sur les améliorations foncières, du 17 décembre 1980[^art_42-2]
+
+Art. 18, al. 2
+
+i) Loi sur la protection des eaux, du 15 octobre 1984[^art_42-3]
+
+[^art_42-1]: RSN 916.120; modification introduite dans ladite loi
+[^art_42-2]: RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
+[^art_42-3]: RSN 805.10; modification introduite dans ladite loi
+
+#### Art. 16 <a id="art-16-2"></a>
+
+### Lois complétées
+
+#### Art. 112 <a id="art-112"></a>
+
+Les lois suivantes sont complétées par une disposition ainsi libellée:
+
+- a) Loi concernant l'introduction du code civil suisse, du 22 mars 1910[^art_112-1]
+
+Art. 99, al. 1, let. 8
+
+b) Loi forestière, du 31 mai 1917[^art_112-2]
+
+Art. 30, al. 2
+
+[^art_112-1]: RSN 211.1; modification introduite dans ladite loi
+[^art_112-2]: RSN 921.1; modification introduite dans ladite loi
+
+### Clause abrogatoire
+
+#### Art. 113 <a id="art-113"></a>
+
+La loi sur l'expropriation pour cause d'utilité publique, du 21 avril 1913[^art_113-1], est abrogée.
+
+[^art_113-1]: RLN I 307
+
+### Disposition transitoire
+
+#### Art. 114 <a id="art-114"></a>
+
+Les procédures en cours sont traitées selon la loi sur l'expropriation pour cause d'utilité publique en vigueur au moment de l'introduction de la demande devant la commission d'expropriation, à moins que les parties conviennent d'un commun accord d'appliquer la présente loi.
+
+### Règlements
+
+#### Art. 115 <a id="art-115"></a>
+
+Le Conseil d'Etat désigne le département compétent en matière d'expropriation et édicte les dispositions nécessaires à l'application de la loi.
+
+### Référendum
+
+#### Art. 116 <a id="art-116"></a>
+
+La présente loi est soumise au référendum facultatif.
+
+### Exécution
+
+#### Art. 117 <a id="art-117"></a>
+
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.
+
+Loi promulguée par le Conseil d'Etat le 1<sup>er</sup> avril 1987.
+
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> avril 1987.
+
+### TABLE DES MATIERES
+
+### Loi sur l'expropriation pour cause d'utilité publique (LEXUP)
+
+CHAPITRE PREMIER Article
+
+### Généralités
+
+## Chapitre 2 Déclaration d'utilité publique 
+
+## Chapitre 3 Mise à l'enquête du projet 
+
+## Chapitre 4 Estimation 
+
+### Section 1 Commission cantonale d'estimation 
+
+### Section 2 Procédure préliminaire 
+
+### Section 3 Procédure d'estimation 
+
+| Demande en fixation des indemnités ................................................. | 45 |
+|---|---|
+| Suspension ......................................................................................... | 46 |
+| Communication à l'exproprié .............................................................. | 47 |
+| Droit contesté ..................................................................................... | 48 |
+| Conciliation ......................................................................................... | 49 |
+| Transaction ......................................................................................... | 50 |
+| Procédure ........................................................................................... | 51 |
+| Expertise ............................................................................................. | 52 |
+| Décision .............................................................................................. | 53 |
+| Notification .......................................................................................... | 54 |
+| Titulaires de droits de gages, de charges foncières, d'usufruits et de droits d'habitation ............................................................................... | 55 |
+
+## Chapitre 5 L'indemnisation 
+
+### Section 1 Calcul des indemnités 
+
+### Section 2 Paiement des indemnités 
+
+## Chapitre 6 Mesures d'exécution et autres mesures de disposition 
+
+### Section 1 Acquisition du droit exproprié 
+
+### Section 2 Prise de possession anticipée 
+
+### Section 3 Renonciation à l'expropriation 
+
+### Section 4 Droit de rétrocession 
+
+## Chapitre 7 Expropriation matérielle 
+
+## Chapitre 8
+
+### Dispositions finales
