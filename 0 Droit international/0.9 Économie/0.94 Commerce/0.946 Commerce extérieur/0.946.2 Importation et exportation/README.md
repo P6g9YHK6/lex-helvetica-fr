@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 85](https://img.shields.io/badge/Actes-85-A3261F)
+![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
 
 ## Actes
 
@@ -33,6 +33,7 @@
 | [0.946.292.491](0.946.292.491%20Accord%20de%20commerce%20avec%20la%20R%C3%A9publique%20populaire%20de%20Chine%20%281974%29.md) | Accord de commerce du 20 décembre 1974 entre la Confédération suisse et la République populaire de Chine |  | 1975-04-30 | 1975-04-30 ([RO 1975 1202](https://fedlex.data.admin.ch/eli/oc/1975/1202_1202_1202)) |
 | [0.946.292.721](0.946.292.721%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 18 octobre 1962 entre la Confédération suisse et la République du Congo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([RO 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 26 juin 1962 entre la Confédération Suisse et la République de Côte-d'Ivoire |  | 1962-12-18 | 1962-12-18 ([RO 1963 266](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
+| [0.946.293.141](0.946.293.141%20Protocole%20additionnel%20au%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20de%20commerce%20et%20d%27%C3%A9tablissement%20avec%20le%20Danemark%20%281991%29.md) | Protocole additionnel du 28 août 1991 au Traité d'amitié, de commerce et d'établissement du 10 février 1875 entre la Suisse et le Danemark |  | 1991-08-28 | 1991-08-28 ([RO 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.946.293.211](0.946.293.211%20Arrangement%20commercial%20provisoire%20avec%20l%27%C3%89gypte%20%281930%29.md) | Arrangement commercial provisoire du 19 avril 1930 entre la Suisse et l'Égypte |  | 1930-04-19 | 1930-04-19 ([RO 46 321](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Accord%20de%20paiements%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20royal%20d%27%C3%89gypte%20%28avec%E2%80%A6%20%281950%29.md) | Accord de paiements du 6 avril 1950 entre le Gouvernement suisse et le Gouvernement royal d'Égypte (avec procès-verbal de signature et annexes) |  | 1950-04-01 | 1954-06-02 ([RO 1954 685](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
 | [0.946.293.212.1](0.946.293.212.1%20Protocole%20de%20l%27Accord%20de%20paiements%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20royal%E2%80%A6%20%281951%29.md) | Protocole du 26 décembre 1951 de l'Accord de paiements du 6 avril 1950 entre le Gouvernement suisse et le Gouvernement royal d'Égypte |  | 1952-01-01 | 1952-01-01 ([RO 1951 1373](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
