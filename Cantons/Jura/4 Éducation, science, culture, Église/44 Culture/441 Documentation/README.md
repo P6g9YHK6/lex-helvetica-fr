@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -13,5 +13,6 @@
 | [441.212](441.212%20Ordonnance%20concernant%20l%E2%80%99administration%20des%20archives%20communales.md) | Ordonnance concernant l’administration des archives communales |  | 1979-01-01 | 1979-01-01 |
 | [441.221.1](441.221.1%20Directives%20concernant%20les%20biblioth%C3%A8ques%20publiques.md) | Directives concernant les bibliothèques publiques |  | 1988-01-01 | 1988-01-01 |
 | [441.221.2](441.221.2%20Directives%20concernant%20les%20biblioth%C3%A8ques%20scolaires.md) | Directives concernant les bibliothèques scolaires |  | 1988-01-01 | 1988-01-01 |
+| [441.221.3](441.221.3%20Arr%C3%AAt%C3%A9%20portant%20approbation%20du%20r%C3%A8glement%20de%20la%20Biblioth%C3%A8que%20cantonale%20jurassienne.md) | Arrêté portant approbation du règlement de la Bibliothèque cantonale jurassienne |  | 1993-03-05 | 1993-03-05 |
 | [441.226.1](441.226.1%20R%C3%A8glement%20concernant%20l%E2%80%99administration%20du%20Fonds%20Friedrich-Emil-Welti.md) | Règlement concernant l’administration du Fonds Friedrich-Emil-Welti |  | 1979-01-01 | 1979-01-01 |
 | [441.232](441.232%20Arr%C3%AAt%C3%A9%20instituant%20la%20commission%20des%20mus%C3%A9es.md) | Arrêté instituant la commission des musées |  | 1987-01-01 | 1987-01-01 |
