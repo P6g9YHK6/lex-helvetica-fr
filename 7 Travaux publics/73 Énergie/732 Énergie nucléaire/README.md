@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -13,8 +13,9 @@
 | [732.014](732.014%20Ordonnance%20sur%20le%20Fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20provenant%20des%20centrales%20nucl%C3%A9aires%E2%80%A6.md) | Ordonnance du 6 mars 2000 sur le Fonds de gestion des déchets radioactifs provenant des centrales nucléaires (Ordonnance sur le fonds de gestion, OFGes) | OFGes | 2000-04-01 | 2001-01-01 ([RO 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.014.1](732.014.1%20R%C3%A8glement%20du%20DETEC%20sur%20le%20fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20provenant%20des%20centrales%E2%80%A6.md) | Règlement du DETEC du 15 octobre 2001 sur le fonds de gestion des déchets radioactifs provenant des centrales nucléaires |  | 2001-01-01 | 2004-01-01 ([RO 2004 645](https://fedlex.data.admin.ch/eli/oc/2004/55)) |
 | [732.1](732.1%20Loi%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28LENu%29.md) | Loi du 21 mars 2003 sur l'énergie nucléaire (LENu) | LENu | 2005-01-01 | 2005-02-01 ([RO 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
-| [732.11](732.11%20Ordonnance%20sur%20les%20d%C3%A9finitions%20et%20les%20autorisations%20dans%20le%20domaine%20atomique%20%28Ordonnance%20atomique%2C%20OA%29%20%281984%29.md) | Ordonnance du 18 janvier 1984 sur les définitions et les autorisations dans le domaine atomique (Ordonnance atomique, OA) | OA | 1984-03-01 | 2002-03-01 ([RO 1996 2234](https://fedlex.data.admin.ch/eli/oc/1996/2234_2234_2234)) |
+| [732.11](732.11%20Ordonnance%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28OENu%29.md) | Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu) | OENu | 2005-02-01 | 2005-02-01 ([RO 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.12](732.12%20Ordonnance%20sur%20l%27application%20de%20garanties%20%282004%29.md) | Ordonnance du 18 août 2004 sur l'application de garanties |  | 2005-02-01 | 2005-02-01 ([RO 2005 267](https://fedlex.data.admin.ch/eli/oc/2005/41)) |
+| [732.21](732.21%20Ordonnance%20concernant%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20la%20s%C3%A9curit%C3%A9%20des%20installations%20nucl%C3%A9aires%20%281983%29.md) | Ordonnance du 14 mars 1983 concernant la Commission fédérale de la sécurité des installations nucléaires |  | 1983-04-01 | 2005-02-01 ([RO 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.32](732.32%20Ordonnance%20relative%20%C3%A0%20l%27organisation%20d%27intervention%20en%20cas%20d%27augmentation%20de%20la%20radioactivit%C3%A9%20%28OROIR%29.md) | Ordonnance du 26 juin 1991 relative à l'organisation d'intervention en cas d'augmentation de la radioactivité (OROIR) | OROIR | 1991-07-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [732.33](732.33%20Ordonnance%20sur%20la%20protection%20en%20cas%20d%27urgence%20au%20voisinage%20des%20installations%20nucl%C3%A9aires%20%281983%29.md) | Ordonnance du 28 novembre 1983 sur la protection en cas d'urgence au voisinage des installations nucléaires |  | 1984-01-01 | 2004-01-01 ([RO 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [732.34](732.34%20Ordonnance%20sur%20la%20Centrale%20nationale%20d%27alarme.md) | Ordonnance du 3 décembre 1990 sur la Centrale nationale d'alarme |  | 1991-04-01 | 1999-01-01 ([RO 1999 4](https://fedlex.data.admin.ch/eli/oc/1999/3)) |
