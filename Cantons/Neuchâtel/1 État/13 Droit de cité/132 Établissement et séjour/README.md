@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [132.031](132.031%20Arr%C3%AAt%C3%A9%20instituant%20le%20prix%20interculturel%20neuch%C3%A2telois%20%C2%AB%20Salut%20l%27%C3%A9tranger%20%C2%BB.md) | Arrêté instituant le prix interculturel neuchâtelois « Salut l'étranger » |  | 1995-05-01 | 1995-05-01 |
 | [132.04](132.04%20Loi%20sur%20l%27int%C3%A9gration%20et%20la%20coh%C3%A9sion%20multiculturelle.md) | Loi sur l'intégration et la cohésion multiculturelle |  | 1997-01-01 | 1997-01-01 |
 | [132.041](132.041%20R%C3%A8glement%20sur%20l%27int%C3%A9gration%20et%20la%20coh%C3%A9sion%20multiculturelle.md) | Règlement sur l'intégration et la cohésion multiculturelle |  | 1998-09-01 | 1998-09-01 |
+| [132.09](132.09%20Arr%C3%AAt%C3%A9%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27asile%20%28ALAsi%29.md) | Arrêté d'application de la législation fédérale sur l'asile | ALAsi | 2002-10-01 | 2002-10-01 |
