@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -48,3 +48,4 @@
 | [0.672.975.41](0.672.975.41%20Convention%20avec%20Trinit%C3%A9-et-Tobago%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%20d%27imp%C3%B4ts%E2%80%A6%20%281973%29.md) | Convention du 1<sup>er</sup> février 1973 entre la Suisse et Trinité-et-Tobago en vue d'éviter les doubles impositions en matière d'impôts sur le revenu |  | 1974-03-20 | 1974-03-20 ([RO 1974 922](https://fedlex.data.admin.ch/eli/oc/1974/921_922_922)) |
 | [0.672.975.81](0.672.975.81%20Convention%20avec%20la%20R%C3%A9publique%20tunisienne%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%E2%80%A6%20%281994%29.md) | Convention du 10 février 1994 entre la Confédération suisse et la République tunisienne en vue d'éviter les doubles impositions en matière d'impôts sur le revenu |  | 1995-04-28 | 1995-04-28 ([RO 1995 3026](https://fedlex.data.admin.ch/eli/oc/1995/3026_3026_3026)) |
 | [0.672.978.55](0.672.978.55%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Venezuela%20en%20vue%20d%27%C3%A9viter%20la%20double%20imposition%E2%80%A6%20%281985%29.md) | Accord du 7 novembre 1985 entre le Conseil fédéral suisse et le Gouvernement de la République du Venezuela en vue d'éviter la double imposition en matière de transports aériens |  | 1986-03-17 | 1986-03-17 ([RO 1986 800](https://fedlex.data.admin.ch/eli/oc/1986/800_800_800)) |
+| [0.672.978.91](0.672.978.91%20Convention%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20socialiste%20du%20Vietnam%20en%20vue%20d%27%C3%A9viter%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 6 mai 1996 entre le Conseil fédéral suisse et le Gouvernement de la République socialiste du Vietnam en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 1997-10-12 | 1997-10-12 ([RO 2000 2121](https://fedlex.data.admin.ch/eli/oc/2000/324)) |
