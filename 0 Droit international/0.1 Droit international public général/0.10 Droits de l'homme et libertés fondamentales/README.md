@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.101.093](0.101.093%20Protocole%20no%2013%20%C3%A0%20la%20Convention%20de%20sauvegarde%20des%20droits%20de%20l%27homme%20et%20des%20libert%C3%A9s%E2%80%A6%20%282002%29.md) | Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances |  | 2003-07-01 | 2003-07-01 ([RO 2003 2577](https://fedlex.data.admin.ch/eli/oc/2003/396)) |
 | [0.101.2](0.101.2%20R%C3%A8glement%20de%20la%20Cour%20europ%C3%A9enne%20des%20Droits%20de%20l%27Homme%20%281998%29%20%282000-10%29.md) | Règlement de la Cour européenne des Droits de l'Homme du 4 novembre 1998 |  | 1998-11-01 | 1998-11-01 ([RO 2000 25](https://fedlex.data.admin.ch/eli/oc/2000/10)) |
 | [0.101.3](0.101.3%20Accord%20europ%C3%A9en%20concernant%20les%20personnes%20participant%20aux%20proc%C3%A9dures%20devant%20la%20Cour%20europ%C3%A9enne%E2%80%A6%20%281996%29.md) | Accord européen du 5 mars 1996 concernant les personnes participant aux procédures devant la Cour européenne des droits de l'homme |  | 1999-01-01 | 2002-07-22 ([RO 2003 2225](https://fedlex.data.admin.ch/eli/oc/2003/330)) |
+| [0.103.2](0.103.2%20Pacte%20international%20relatif%20aux%20droits%20civils%20et%20politiques%20%281966%29.md) | Pacte international du 16 décembre 1966 relatif aux droits civils et politiques |  | 1992-09-18 | 2003-11-05 ([RO 2003 4079](https://fedlex.data.admin.ch/eli/oc/2003/604)) |
 | [0.103.22](0.103.22%20Deuxi%C3%A8me%20protocole%20facultatif%20se%20rapportant%20au%20Pacte%20international%20relatif%20aux%20droits%20civils%E2%80%A6%20%281989%29.md) | Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort |  | 1994-09-16 | 2003-08-21 ([RO 2003 3985](https://fedlex.data.admin.ch/eli/oc/2003/574)) |
 | [0.104](0.104%20Convention%20internationale%20sur%20l%27%C3%A9limination%20de%20toutes%20les%20formes%20de%20discrimination%20raciale%20%281965%29.md) | Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale |  | 1994-12-29 | 2003-06-19 ([RO 2005 87](https://fedlex.data.admin.ch/eli/oc/2005/18)) |
 | [0.106](0.106%20Convention%20europ%C3%A9enne%20pour%20la%20pr%C3%A9vention%20de%20la%20torture%20et%20des%20peines%20ou%20traitements%20inhumains%E2%80%A6%20%281987%29.md) | Convention européenne du 26 novembre 1987 pour la prévention de la torture et des peines ou traitements inhumains ou dégradants (avec annexe) |  | 1989-02-01 | 2002-09-20 ([RO 2003 370](https://fedlex.data.admin.ch/eli/oc/2003/76)) |
