@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -24,7 +24,9 @@
 | [D 3 16.01](D%203%2016.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques-%20D%C3%A9termination%E2%80%A6%20%28RIPP-V%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques- Détermination du revenu net - Calcul de l'impôt et rabais d'impôt - Compensation des effets de la progression à froid | RIPP-V | 2001-12-29 | 2001-12-29 |
 | [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2002-01-01 |
 | [D 3 20](D%203%2020%20Loi%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%20et%20morales%20%28LISP%29.md) | Loi sur l’imposition à la source des personnes physiques et morales | LISP | 2002-01-01 | 2002-01-01 |
+| [D 3 25](D%203%2025%20Loi%20sur%20les%20droits%20de%20succession%20%28LDS%29.md) | Loi sur les droits de succession | LDS | 2004-06-01 | 2004-06-01 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
+| [D 3 25.09](D%203%2025.09%20Bar%C3%A8me%20pour%20le%20calcul%20des%20droits%20de%20succession%20%28BCDS%29.md) | Barème pour le calcul des droits de succession | BCDS | 2004-06-01 | 2004-06-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 1996-11-01 |
 | [D 3 35.01](D%203%2035.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20dation%20en%20paiement%20%28RDatP%29.md) | Règlement d’application de la loi sur la dation en paiement | RDatP | 2002-06-06 | 2002-06-06 |
 | [D 3 40](D%203%2040%20Loi%20sur%20les%20mutations%20au%20registre%20foncier%20%28LMRF%29.md) | Loi sur les mutations au registre foncier | LMRF | 1959-01-04 | 1959-01-04 |
