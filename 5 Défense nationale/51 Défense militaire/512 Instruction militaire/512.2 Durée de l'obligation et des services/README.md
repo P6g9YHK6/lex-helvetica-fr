@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [512.21](512.21%20Ordonnance%20concernant%20la%20dur%C3%A9e%20du%20service%20militaire%2C%20les%20services%20d%27instruction%20ainsi%20que%E2%80%A6%20%281999%29.md) | Ordonnance du 20 septembre 1999 concernant la durée du service militaire, les services d'instruction ainsi que les promotions et les mutations dans l'armée (Ordonnance sur les services d'instruction, OSI) | OSI | 2000-01-01 | 2000-01-01 ([RO 1999 2903](https://fedlex.data.admin.ch/eli/oc/1999/458)) |
 | [512.26](512.26%20Ordonnance%20concernant%20l%E2%80%99instruction%20de%20la%20troupe%20en%20cas%20d%E2%80%99engagements%20de%20police%20%28OITEP%29.md) | Ordonnance du 14 avril 1999 concernant l’instruction de la troupe en cas d’engagements de police (OITEP) | OITEP | 1999-05-01 | 1999-05-01 ([RO 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
 | [512.271](512.271%20Ordonnance%20sur%20le%20service%20de%20vol%20militaire%20%28OSV%29%20%281994%29.md) | Ordonnance du 5 décembre 1994 sur le service de vol militaire (OSV) | OSV | 1995-01-01 | 2000-07-15 ([RO 2000 1743](https://fedlex.data.admin.ch/eli/oc/2000/261)) |
+| [512.271.4](512.271.4%20Ordonnance%20du%20DDPS%20concernant%20les%20op%C3%A9rateurs%20de%20drone.md) | Ordonnance du DDPS du 29 juin 2000 concernant les opérateurs de drone |  | 2000-07-15 | 2000-07-15 ([RO 2000 1747](https://fedlex.data.admin.ch/eli/oc/2000/262)) |
