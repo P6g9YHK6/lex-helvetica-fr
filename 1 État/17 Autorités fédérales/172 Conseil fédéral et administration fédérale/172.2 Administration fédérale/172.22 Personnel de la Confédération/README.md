@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [172.222](172.222%20Caisses%20d%27assurance/) | Caisses d'assurance | <details><summary>1 actes, voir le contenu</summary>📄 <a href="172.222%20Caisses%20d%27assurance/172.222.1%20Ordonnance%20r%C3%A9gissant%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28Statuts%20de%20la%20CFP%29%20%281994%29.md">172.222.1</a> Ordonnance du 24 août 1994 régissant la Caisse fédérale de pensions (Statuts de la CFP)</details> |
+| [172.222](172.222%20Caisses%20d%27assurance/) | Caisses d'assurance | <details><summary>2 actes, voir le contenu</summary>📄 <a href="172.222%20Caisses%20d%27assurance/172.222.1%20Ordonnance%20r%C3%A9gissant%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28Statuts%20de%20la%20CFP%29%20%281994%29.md">172.222.1</a> Ordonnance du 24 août 1994 régissant la Caisse fédérale de pensions (Statuts de la CFP)<br>📄 <a href="172.222%20Caisses%20d%27assurance/172.222.11%20Ordonnance%20sur%20l%27ex%C3%A9cution%20des%20statuts%20de%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28O%20sur%20la%20CFP%29.md">172.222.11</a> Ordonnance du 21 décembre 1994 sur l&#x27;exécution des statuts de la Caisse fédérale de pensions (O sur la CFP)</details> |
 
 ## Actes
 
