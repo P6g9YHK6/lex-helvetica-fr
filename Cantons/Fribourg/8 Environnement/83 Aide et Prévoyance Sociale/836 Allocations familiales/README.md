@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 2001-01-01 ([FR BL/AGS 2000 f 267 / d 259](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9981/pdf_file)) |
+| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [836.11](836.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20allocations%20familiales%20%28RAFC%29.md) | Règlement d’exécution de la loi du 26 septembre 1990 sur les allocations familiales | RAFC | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1991 f 79 / d 79](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10377/pdf_file)) |
 | [836.52](836.52%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20participation%20des%20communes%20au%20financement%20des%20allocations%E2%80%A6%20%28r%C3%A9gime%20f%C3%A9d%C3%A9ral%29.md) | Arrêté relatif à la participation des communes au financement des allocations familiales aux travailleurs agricoles et aux paysans de la montagne (régime fédéral) |  | 1996-07-01 | 1996-07-01 |
