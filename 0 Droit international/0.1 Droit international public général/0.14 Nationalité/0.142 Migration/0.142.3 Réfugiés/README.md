@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [0.142.30](0.142.30%20Convention%20relative%20au%20statut%20des%20r%C3%A9fugi%C3%A9s%20%281951%29.md) | Convention du 28 juillet 1951 relative au statut des réfugiés (avec annexe) |  | 1955-04-21 | 2002-05-03 ([RO 2002 3978](https://fedlex.data.admin.ch/eli/oc/2002/636)) |
 | [0.142.301](0.142.301%20Protocole%20relatif%20au%20statut%20des%20r%C3%A9fugi%C3%A9s%20%281967%29.md) | Protocole du 31 janvier 1967 relatif au statut des réfugiés |  | 1968-05-20 | 2002-05-06 ([RO 2002 4078](https://fedlex.data.admin.ch/eli/oc/2002/655)) |
 | [0.142.305](0.142.305%20Accord%20europ%C3%A9en%20sur%20le%20transfert%20de%20la%20responsabilit%C3%A9%20%C3%A0%20l%27%C3%A9gard%20des%20r%C3%A9fugi%C3%A9s%20%281980%29.md) | Accord européen du 16 octobre 1980 sur le transfert de la responsabilité à l'égard des réfugiés (avec annexe) |  | 1986-03-01 | 2002-04-29 ([RO 2002 3984](https://fedlex.data.admin.ch/eli/oc/2002/637)) |
+| [0.142.311](0.142.311%20Arrangement%20relatif%20aux%20marins%20r%C3%A9fugi%C3%A9s%20%281957%29.md) | Arrangement du 23 novembre 1957 relatif aux marins réfugiés |  | 1963-03-12 | 2004-06-30 ([RO 2004 4099](https://fedlex.data.admin.ch/eli/oc/2004/597)) |
 | [0.142.311.1](0.142.311.1%20Protocole%20relatif%20aux%20marins%20r%C3%A9fugi%C3%A9s%20%281973%29.md) | Protocole du 12 juin 1973 relatif aux marins réfugiés |  | 1975-03-30 | 2004-06-21 ([RO 2004 4101](https://fedlex.data.admin.ch/eli/oc/2004/598)) |
 | [0.142.36](0.142.36%20Accord%20concernant%20l%E2%80%99%C3%A9tablissement%20et%20le%20fonctionnement%20du%20Centre%20international%20pour%E2%80%A6%20%281993%29.md) | Accord du 1<sup>er</sup> juin 1993 concernant l’établissement et le fonctionnement du Centre international pour le développement des politiques migratoires (CIDPM) à Vienne, modifié le 27 mars 1996, le 26 avril 1996 ainsi que le 25 juin 2003 |  | 1993-05-01 | 2004-04-30 ([RO 2005 755](https://fedlex.data.admin.ch/eli/oc/2005/92)) |
 | [0.142.37](0.142.37%20Accord%20concernant%20la%20d%C3%A9livrance%20d%27un%20titre%20de%20voyage%20%C3%A0%20des%20r%C3%A9fugi%C3%A9s%20relevant%20de%20la%20comp%C3%A9tence%E2%80%A6%20%281946%29.md) | Accord du 15 octobre 1946 concernant la délivrance d'un titre de voyage à des réfugiés relevant de la compétence du Comité intergouvernemental pour les réfugiés |  | 1947-01-13 | 1971-07-01 ([RO 1971 1075](https://fedlex.data.admin.ch/eli/oc/1971/1075_1075_1075)) |
