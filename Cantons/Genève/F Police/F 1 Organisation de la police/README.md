@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -23,8 +23,9 @@
 | [F 1 15](F%201%2015%20Convention%20relative%20aux%20transports%20de%20police%20%28CTPol%29.md) | Convention relative aux transports de police | CTPol | 1965-03-23 | 1965-03-23 |
 | [F 1 15.0](F%201%2015.0%20Loi%20approuvant%20la%20convention%20relative%20aux%20transports%20de%20police%20%28L-CTPol%29.md) | Loi approuvant la convention relative aux transports de police | L-CTPol | 1960-05-06 | 1960-05-06 |
 | [F 1 20](F%201%2020%20Convention%20sur%20les%20frais%20d%E2%80%99interventions%20de%20police%20extracantonales%20selon%20l%E2%80%99article%2016%E2%80%A6%20%28CFIP%29.md) | Convention sur les frais d’interventions de police extracantonales selon l’article 16 de la Constitution fédérale | CFIP | 1980-06-10 | 1980-06-10 |
+| [F 1 25](F%201%2025%20Loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%20et%20la%20d%C3%A9livrance%20des%20certificats%20de%20bonne%E2%80%A6%20%28LCBVM%29.md) | Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | LCBVM | 2002-03-01 | 2002-03-01 |
 | [F 1 25.01](F%201%2025.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%E2%80%A6%20%28RCBVM%29.md) | Règlement d'application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | RCBVM | 2000-07-13 | 2000-07-13 |
-| [F 1 50](F%201%2050%20Loi%20sur%20l%27organisation%20et%20le%20personnel%20de%20la%20prison%20%28LOPP%29.md) | Loi sur l'organisation et le personnel de la prison | LOPP | 2001-12-22 | 2001-12-22 |
+| [F 1 50](F%201%2050%20Loi%20sur%20l%27organisation%20et%20le%20personnel%20de%20la%20prison%20%28LOPP%29.md) | Loi sur l'organisation et le personnel de la prison | LOPP | 2001-12-22 | 2002-03-01 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%27identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l'identification des détenus | RID | 1994-01-01 | 1994-01-01 |
 | [F 1 50.08](F%201%2050.08%20R%C3%A8glement%20relatif%20aux%20%C3%A9tablissements%20d%27ex%C3%A9cution%20de%20peines%20de%20courte%20dur%C3%A9e%2C%20de%20fin%20de%20peine%E2%80%A6%20%28REPSD%29.md) | Règlement relatif aux établissements d'exécution de peines de courte durée, de fin de peine et de semi-détention | REPSD | 1996-06-06 | 1996-06-06 |
 | [F 1 50.12](F%201%2050.12%20R%C3%A8glement%20de%20la%20maison%20d%27arr%C3%AAt%20de%20Favra.md) | Règlement de la maison d'arrêt de Favra |  | 1996-01-18 | 1996-01-18 |
