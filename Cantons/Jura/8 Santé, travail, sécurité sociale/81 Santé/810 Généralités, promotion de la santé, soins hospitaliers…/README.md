@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [810.91](810.91%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20de%20conventions%20avec%20les%20cliniques%20rhumatologiques%20de%20Baden%E2%80%A6.md) | Arrêté concernant la conclusion de conventions avec les cliniques rhumatologiques de Baden et de Rheinfelden |  | 1981-01-01 | 1981-01-01 |
 | [810.92](810.92%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20convention%20pass%C3%A9e%20entre%20l%E2%80%99Institution%20Lavigny%20et%20les%20cantons%E2%80%A6.md) | Arrêté concernant l’adhésion à la convention du 20 mars 1974 passée entre l’Institution Lavigny et les cantons de Berne, Fribourg, Genève, Neuchâtel, Tessin, Valais et Vaud |  | 1979-01-01 | 1979-01-01 |
 | [810.93](810.93%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20relative%20au%20Centre%20valaisan%20de%20pneumologie%20%C3%A0%20Montana.md) | Arrêté portant approbation de la convention relative au Centre valaisan de pneumologie à Montana |  | 1987-09-01 | 1987-09-01 |
+| [810.95](810.95%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%E2%80%99une%20convention%20intercantonale%20relative%20aux%20tarifs%20hospitaliers%E2%80%A6.md) | Arrêté concernant la conclusion d’une convention intercantonale relative aux tarifs hospitaliers applicables aux patients hors Canton |  | 1992-01-01 | 1992-01-01 |
