@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -26,6 +26,9 @@
 | [416.634.0](416.634.0%20D%C3%A9cret%20portant%20approbation%20de%20l%27avenant%20au%20concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%E2%80%A6.md) | Décret portant approbation de l'avenant au concordat intercantonal créant une Haute école spécialisée de Suisse occidentale acceptant l'adhésion de plein droit du canton de Berne |  | 2004-01-28 | 2004-01-28 |
 | [416.634.1](416.634.1%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20suisse%20occidentale%20%28HES-SO%29.md) | Concordat intercantonal créant une Haute école spécialisée de suisse occidentale (HES-SO) |  | 1998-04-01 | 1998-04-01 |
 | [416.634.2](416.634.2%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28HES-SO%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale (HES-SO) |  | 2003-10-29 | 2003-10-29 |
+| [416.634.20](416.634.20%20Arr%C3%AAt%C3%A9%20fixant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20convention%20intercantonale%20relative%20au%20contr%C3%B4le%E2%80%A6%20%28HES-SO%29.md) | Arrêté fixant l'entrée en vigueur de la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale (HES-SO) |  | 2005-01-01 | 2005-01-01 |
+| [416.634.200](416.634.200%20Convention%20intercantonale%20relative%20au%20contr%C3%B4le%20parlementaire%20de%20la%20HES-SO.md) | Convention intercantonale relative au contrôle parlementaire de la HES-SO |  | 2005-01-01 | 2005-01-01 |
+| [416.634.300](416.634.300%20Accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les hautes écoles spécialisées à partir de 2005 | AHES | 2005-01-01 | 2005-01-01 |
 | [416.636](416.636%20Loi%20sur%20la%20Haute%20%C3%A9cole%20neuch%C3%A2teloise%20%28HEN%2C%20LFMC%29.md) | Loi sur la Haute école neuchâteloise (HEN) | LFMC | 2004-08-01 | 2004-08-01 |
 | [416.636.2](416.636.2%20R%C3%A8glement%20des%20membres%20de%20la%20direction%20et%20du%20personnel%20d%27enseignement%20et%20de%20recherche%20de%20la%20Haute%E2%80%A6%20%28HEN%29.md) | Règlement des membres de la direction et du personnel d'enseignement et de recherche de la Haute école neuchâteloise (HEN) |  | 2004-08-01 | 2004-08-01 |
 | [416.640](416.640%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20sp%C3%A9cialis%C3%A9.md) | Règlement concernant la reconnaissance des diplômes d'enseignement spécialisé |  | 1999-01-01 | 1999-01-01 |
