@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [431.903](431.903%20Ordonnance%20sur%20le%20Registre%20des%20entreprises%20et%20des%20%C3%A9tablissements%20%28OREE%29.md) | Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE) | OREE | 1993-08-01 | 2003-10-01 ([RO 2003 3687](https://fedlex.data.admin.ch/eli/oc/2003/525)) |
+| [431.903](431.903%20Ordonnance%20sur%20le%20Registre%20des%20entreprises%20et%20des%20%C3%A9tablissements%20%28OREE%29.md) | Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE) | OREE | 1993-08-01 | 2004-08-01 ([RO 2004 3373](https://fedlex.data.admin.ch/eli/oc/2004/433)) |
