@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,10 @@
 |---|---|---|---|---|
 | [M 3 02](M%203%2002%20Convention%20intercantonale%20sur%20le%20commerce%20du%20b%C3%A9tail%20%28Concordat%20sur%20le%20commerce%20du%20b%C3%A9tail%2C%20CICB%29.md) | Convention intercantonale sur le commerce du bétail (Concordat sur le commerce du bétail) | CICB | 1967-05-29 | 1967-05-29 |
 | [M 3 02.0](M%203%2002.0%20Loi%20ratifiant%20l%E2%80%99adh%C3%A9sion%20du%20Conseil%20d%E2%80%99Etat%20%C3%A0%20la%20convention%20intercantonale%20sur%20le%20commerce%E2%80%A6%20%28L-CICB%29.md) | Loi ratifiant l’adhésion du Conseil d’Etat à la convention intercantonale sur le commerce du bétail | L-CICB | 1960-05-06 | 1960-05-06 |
+| [M 3 02.04](M%203%2002.04%20R%C3%A8glement%20relatif%20au%20commerce%20du%20b%C3%A9tail%20%28RCB%29.md) | Règlement relatif au commerce du bétail | RCB | 1994-01-01 | 1994-01-01 |
+| [M 3 10.03](M%203%2010.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27%C3%A9levage%20et%20aux%20concours%20de%20b%C3%A9tail%20%28REPAEP%29.md) | Règlement relatif à l'élevage et aux concours de bétail | REPAEP | 1994-01-01 | 1994-01-01 |
+| [M 3 15.03](M%203%2015.03%20R%C3%A8glement%20concernant%20l%27allocation%20d%27une%20subvention%20pour%20l%27alpage%20du%20jeune%20b%C3%A9tail%20%28RSAJB%29.md) | Règlement concernant l'allocation d'une subvention pour l'alpage du jeune bétail | RSAJB | 1994-01-01 | 1994-01-01 |
+| [M 3 15.06](M%203%2015.06%20R%C3%A8glement%20concernant%20l%27estivage%20%28REstiv%29.md) | Règlement concernant l'estivage | REstiv | 1994-01-01 | 1994-01-01 |
 | [M 3 25.06](M%203%2025.06%20R%C3%A8glement%20relatif%20%C3%A0%20la%20vaccination%20contre%20la%20peste%20porcine.md) | Règlement relatif à la vaccination contre la peste porcine |  | 1959-04-01 | 1959-04-01 |
 | [M 3 30.04](M%203%2030.04%20R%C3%A8glement%20concernant%20l%27%C3%A9levage%20de%20souches%20pures%20d%27abeilles.md) | Règlement concernant l'élevage de souches pures d'abeilles |  | 1965-04-25 | 1965-04-25 |
 | [M 3 50.07](M%203%2050.07%20R%C3%A8glement%20de%20la%20fourri%C3%A8re%20cantonale%20%28RFour%29.md) | Règlement de la fourrière cantonale | RFour | 1991-01-31 | 1991-01-31 |
