@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -12,5 +12,6 @@
 | [172.041.1](172.041.1%20Ordonnance%20g%C3%A9n%C3%A9rale%20sur%20les%20%C3%A9moluments%20%28OGEmol%29.md) | Ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol) | OGEmol | 2005-01-01 | 2005-01-01 ([RO 2004 4471](https://fedlex.data.admin.ch/eli/oc/2004/677)) |
 | [172.041.12](172.041.12%20Ordonnance%20de%20la%20Chancellerie%20f%C3%A9d%C3%A9rale%20concernant%20les%20taxes%20de%20transmission%20de%20donn%C3%A9es%20juridiques.md) | Ordonnance du 24 juin 1999 de la Chancellerie fédérale concernant les taxes de transmission de données juridiques |  | 1999-07-01 | 1999-07-01 ([RO 1999 1699](https://fedlex.data.admin.ch/eli/oc/1999/260)) |
 | [172.041.15](172.041.15%20Ordonnance%20du%20DFI%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20par%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20ArchF%2C%20OE%20ArchF%29.md) | Ordonnance du DFI du 1<sup>er</sup> décembre 1999 sur les émoluments perçus par les Archives fédérales (Ordonnance sur les émoluments ArchF) | OE ArchF | 2000-01-01 | 2000-01-01 ([RO 1999 3476](https://fedlex.data.admin.ch/eli/oc/1999/489)) |
+| [172.041.17](172.041.17%20Ordonnance%20sur%20les%20%C3%A9moluments%20du%20Contr%C3%B4le%20f%C3%A9d%C3%A9ral%20des%20finances%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20du%20CDF%29.md) | Ordonnance du 19 janvier 2005 sur les émoluments du Contrôle fédéral des finances (Ordonnance sur les émoluments du CDF) |  | 2005-03-01 | 2005-03-01 ([RO 2005 717](https://fedlex.data.admin.ch/eli/oc/2005/84)) |
 | [172.042.110](172.042.110%20Ordonnance%20sur%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20d%27%C3%A9tat%20civil%20%28OEEC%29.md) | Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC) | OEEC | 2000-01-01 | 2004-07-01 ([RO 2004 2903](https://fedlex.data.admin.ch/eli/oc/2004/360)) |
 | [172.048.191](172.048.191%20Ordonnance%20relative%20aux%20%C3%A9moluments%20per%C3%A7us%20en%20mati%C3%A8re%20d%27installations%20et%20d%27appareils%E2%80%A6%20%28OE-LSIT%29.md) | Ordonnance du 30 avril 1999 relative aux émoluments perçus en matière d'installations et d'appareils techniques (OE-LSIT) | OE-LSIT | 1999-07-01 | 2002-05-01 ([RO 2002 853](https://fedlex.data.admin.ch/eli/oc/2002/150)) |
