@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [152.513.2](152.513.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20chef%20de%20laboratoire%2C%20de%20chef%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de chef de laboratoire, de chef de bureau de construction ou de bureau de calcul à la division supérieure de l'Ecole d'ingénieurs du canton de Neuchâtel ETS |  | 1984-11-14 | 1984-11-14 |
 | [152.513.6](152.513.6%20Arr%C3%AAt%C3%A9%20concernant%20la%20couverture%20du%20risque%20accident%20non%20professionnel%20pour%20le%20personnel%E2%80%A6.md) | Arrêté concernant la couverture du risque accident non professionnel pour le personnel des établissements d'enseignement public |  | 1984-01-01 | 1984-01-01 |
