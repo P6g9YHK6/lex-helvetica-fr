@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [L 2 05.04](L%202%2005.04%20R%C3%A8glement%20sur%20l%27utilisation%20des%20eaux%20superficielles%20et%20souterraines%20%28RUESS%29.md) | Règlement sur l'utilisation des eaux superficielles et souterraines | RUESS | 2003-03-13 | 2003-03-13 |
 | [L 2 05.12](L%202%2005.12%20R%C3%A8glement%20sur%20les%20eaux%20r%C3%A9siduaires%20d%27origine%20agricole.md) | Règlement sur les eaux résiduaires d'origine agricole |  | 1998-04-30 | 1998-04-30 |
 | [L 2 05.15](L%202%2005.15%20R%C3%A8glement%20concernant%20les%20hydrocarbures%20et%20liquides%20assimil%C3%A9s.md) | Règlement concernant les hydrocarbures et liquides assimilés |  | 1994-10-27 | 1994-10-27 |
 | [L 2 05.18](L%202%2005.18%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20pour%20les%20contr%C3%B4les%20d%27assainissement%20relevant%20de%20la%20protection%E2%80%A6.md) | Règlement fixant les émoluments perçus pour les contrôles d'assainissement relevant de la protection des eaux |  | 1998-04-30 | 1998-04-30 |
