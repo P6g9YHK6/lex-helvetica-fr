@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -39,5 +39,6 @@
 | [451.335](451.335%20D%C3%A9cision%20concernant%20la%20protection%20des%20quatre%20zones%20alluviales%20d%27importance%20nationale%20et%20des%20marges%E2%80%A6.md) | Décision concernant la protection des quatre zones alluviales d'importance nationale et des marges glaciaires de Jegi et Langgletscher de la vallée de Lötschen |  | 1998-06-05 | 1998-06-05 |
 | [451.336](451.336%20D%C3%A9cision%20concernant%20la%20protection%20des%20marais%20La%20Gouille%20Verte%2C%20commune%20de%20Martigny-Combe.md) | Décision concernant la protection des marais "La Gouille Verte", commune de Martigny-Combe |  | 1998-06-19 | 1998-06-19 |
 | [451.337](451.337%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20zone%20alluviale%20de%20Gletschboden%20et%20de%20la%20marge%20glaciaire%E2%80%A6.md) | Décision concernant la protection de la zone alluviale de "Gletschboden" et de la marge glaciaire du glacier du Rhône à Oberwald |  | 1999-03-26 | 1999-03-26 |
+| [451.339](451.339%20D%C3%A9cision%20concernant%20la%20protection%20du%20bas-marais%20Zwisched%20B%C3%A4ch%20%C3%A0%20Obergesteln.md) | Décision concernant la protection du bas-marais "Zwisched Bäch" à Obergesteln |  | 1999-12-17 | 1999-12-17 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
