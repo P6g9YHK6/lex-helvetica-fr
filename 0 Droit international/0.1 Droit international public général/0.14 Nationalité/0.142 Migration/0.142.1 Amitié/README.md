@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
 
 ## Domaines
 
@@ -35,6 +35,7 @@
 | [0.142.111.722](0.142.111.722%20Convention%20avec%20la%20Belgique%20pour%20r%C3%A9gler%20la%20situation%20de%20la%20Suisse%20au%20Congo%20belge%20%281923%29.md) | Convention du 16 février 1923 entre la Suisse et la Belgique pour régler la situation de la Suisse au Congo belge |  | 1923-09-20 | 1923-09-20 ([RO 39 316](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.111.723](0.142.111.723%20%C3%89change%20de%20lettres%20avec%20la%20Belgique%20relatif%20%C3%A0%20l%27autorisation%20d%27%C3%A9tablissement%20accord%C3%A9e%E2%80%A6%20%281935%29.md) | Échange de lettres du 30 mars 1935 entre la Suisse et la Belgique relatif à l'autorisation d'établissement accordée aux ressortissants des deux États ayant cinq années de résidence régulière et ininterrompue sur le territoire de l'autre État |  | 1935-03-30 | 1935-03-30 ([RO 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
 | [0.142.111.727](0.142.111.727%20Arrangement%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20avec%20la%20Belgique%20%281935%29.md) | Arrangement du 30 mars 1935 relatif à l'admission de stagiaires entre la Suisse et la Belgique |  | 1935-03-30 | 1935-03-30 ([RO 1985 1640](https://fedlex.data.admin.ch/eli/oc/1985/1640_1640_1640)) |
+| [0.142.112.452](0.142.112.452%20%C3%89change%20de%20lettres%20avec%20le%20Chili%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281948%29.md) | Échange de lettres du 17 novembre 1948 entre la Suisse et le Chili concernant la suppression réciproque du visa |  | 1949-01-01 | 1990-07-01 ([RO 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20%C3%89change%20de%20notes%20concernant%20la%20renonciation%20aux%20droits%20d%27exterritorialit%C3%A9%20en%20Chine%20%281946%29.md) | Échange de notes du 13 mars 1946 concernant la renonciation aux droits d'exterritorialité en Chine |  | 1946-03-13 | 1946-03-13 ([RO 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20Colombie%20%281908%29.md) | Traité d'amitié, d'établissement et de commerce du 14 mars 1908 entre la Suisse et la Colombie |  | 1909-10-02 | 1909-10-02 ([RO 25 617](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
