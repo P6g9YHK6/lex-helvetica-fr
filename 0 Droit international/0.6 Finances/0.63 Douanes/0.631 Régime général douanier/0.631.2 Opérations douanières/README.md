@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 105](https://img.shields.io/badge/Actes-105-A3261F)
+![Actes: 106](https://img.shields.io/badge/Actes-106-A3261F)
 
 ## Actes
 
@@ -102,6 +102,7 @@
 | [0.631.256.913.62](0.631.256.913.62%20Convention%20germano-suisse%20concernant%20les%20questions%20soulev%C3%A9es%20par%20l%27incorporation%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention germano-suisse du 15 janvier 1936 concernant les questions soulevées par l'incorporation de l'enclave douanière de Jestetten dans le territoire douanier allemand (avec protocole final) |  | 1936-07-10 | 1985-10-07 ([RO 1985 1618](https://fedlex.data.admin.ch/eli/oc/1985/1618_1618_1618)) |
 | [0.631.256.913.63](0.631.256.913.63%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20concernant%20le%20mouvement%E2%80%A6%20%281970%29.md) | Accord du 21 mai 1970 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale d'Allemagne concernant le mouvement des personnes dans le petit trafic frontalier |  | 1970-08-01 | 1991-11-26 ([RO 1992 971](https://fedlex.data.admin.ch/eli/oc/1992/971_971_971)) |
 | [0.631.256.913.631](0.631.256.913.631%20%C3%89change%20de%20lettres%20modifiant%20l%27Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%E2%80%A6%20%281975%29.md) | Échange de lettres du 22 décembre 1975 modifiant l'Accord du 21 mai 1970 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale d'Allemagne concernant le mouvement des personnes dans le petit trafic frontalier |  | 1976-08-22 | 1976-08-22 ([RO 1976 1732](https://fedlex.data.admin.ch/eli/oc/1976/1732_1732_1732)) |
+| [0.631.256.913.65](0.631.256.913.65%20Convention%20germano-suisse%20sur%20le%20droit%20au%20transit%20%28avec%20protocole%20final%29.md) | Convention germano-suisse du 5 février 1958 sur le droit au transit (avec protocole final) |  | 1961-01-01 | 2002-03-01 ([RO 1960 1638](https://fedlex.data.admin.ch/eli/oc/1960/1578_1638_1638)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convention%20avec%20l%27Autriche%20relative%20au%20trafic%20fronti%C3%A8re%20%281947%29.md) | Convention du 30 avril 1947 entre la Suisse et l'Autriche relative au trafic frontière |  | 1948-02-25 | 1948-02-25 ([RO 1948 181](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.916.33](0.631.256.916.33%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20concernant%20le%20mouvement%20des%20personnes%20dans%20le%20petit%20trafic%E2%80%A6%20%281973%29.md) | Accord du 13 juin 1973 entre la Confédération suisse et la République d'Autriche concernant le mouvement des personnes dans le petit trafic frontalier |  | 1974-04-12 | 1974-04-12 ([RO 1974 693](https://fedlex.data.admin.ch/eli/oc/1974/693_693_693)) |
 | [0.631.256.934.91](0.631.256.934.91%20Accord%20avec%20la%20France%20relatif%20%C3%A0%20la%20circulation%20frontali%C3%A8re%20%281946%29.md) | Accord du 1<sup>er</sup> août 1946 entre la Suisse et la France relatif à la circulation frontalière |  | 1946-09-01 | 1946-09-01 ([RO 63 448](https://fedlex.data.admin.ch/eli/oc/63/446_448_450)) |
