@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [340.11.5](340.11.5%20R%C3%A8glement%20sur%20l%27organisation%20et%20le%20personnel%20de%20la%20prison%20de%20La%20Tuili%C3%A8re%20%28ROP-Tuill%C3%A8re%29.md) | Règlement sur l'organisation et le personnel de la prison de La Tuilière | ROP-Tuillère | 1992-06-12 | 1992-06-12 |
 | [340.11.6](340.11.6%20R%C3%A8glement%20des%20salles%20d%27arr%C3%AAts%20de%20commune%20%28RSAC%29%20%281978%29.md) | Règlement des salles d'arrêts de commune | RSAC | 1978-01-01 | 1978-01-01 |
 | [340.11.7](340.11.7%20R%C3%A8glement%20sur%20l%27infirmerie%20cellulaire%20des%20prisons%20de%20la%20Chaux-de-Fonds%20%28RIC-LCF%29.md) | Règlement sur l'infirmerie cellulaire des prisons de la Chaux-de-Fonds | RIC-LCF | 1989-01-01 | 1989-01-01 |
+| [340.11.8](340.11.8%20R%C3%A8glement%20pour%20le%20Conseil%20de%20surveillance%20des%20Maisons%20d%27arr%C3%AAts%20et%20de%20d%C3%A9tention%20pr%C3%A9ventive%E2%80%A6%20%28RCs-MATO%29.md) | Règlement pour le Conseil de surveillance des Maisons d'arrêts et de détention préventive, de la prison de La Tuilière et des Etablissements de la plaine de l'Orbe | RCs-MATO | 1999-05-12 | 1999-05-12 |
 | [340.11.9.1](340.11.9.1%20R%C3%A8glement%20concernant%20la%20Fondation%20latine%20Projets%20pilotes%20-%20Addictions%20%28R%20Addiction%29.md) | Règlement concernant la Fondation latine Projets pilotes - Addictions | R Addiction | 1991-10-16 | 1991-10-16 |
