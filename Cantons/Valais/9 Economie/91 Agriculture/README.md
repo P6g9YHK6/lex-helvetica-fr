@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [916.400](916.400%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20et%20de%20son%20ordonnance%20%281993%29.md) | Ordonnance d'exécution de la loi fédérale sur les épizooties et de son ordonnance |  | 1993-01-01 | 1993-01-01 |
 | [916.401](916.401%20Ordonnance%20concernant%20la%20lutte%20contre%20la%20rhinotrach%C3%A9ite%20infectieuse%20et%20la%20vulvovaginite%E2%80%A6%20%28IBR-IPV%29.md) | Ordonnance concernant la lutte contre la rhinotrachéite infectieuse et la vulvovaginite pustuleuse infectieuse des bovidés (IBR-IPV) |  | 1984-01-10 | 1984-01-10 |
 | [916.402](916.402%20Ordonnance%20concernant%20les%20mesures%20compl%C3%A9mentaires%20%C3%A0%20prendre%20dans%20la%20lutte%20contre%20la%20m%C3%A9trite%E2%80%A6%20%28MCE%29.md) | Ordonnance concernant les mesures complémentaires à prendre dans la lutte contre la métrite contagieuse équine (MCE) |  | 1989-03-15 | 1989-03-15 |
+| [916.403](916.403%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9quipe%20d%27intervention%20en%20cas%20d%27%C3%A9pizootie%20hautement%20contagieuse.md) | Arrêté concernant l'équipe d'intervention en cas d'épizootie hautement contagieuse |  | 2001-05-18 | 2001-05-18 |
 | [916.406](916.406%20Loi%20abrogeant%20la%20loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27exercice%20intercantonal%20du%20commerce%20de%20b%C3%A9tail.md) | Loi abrogeant la loi d'adhésion au concordat sur l'exercice intercantonal du commerce de bétail |  | 1925-01-01 | 1925-01-01 |
 | [916.407](916.407%20Loi%20d%27application%20concernant%20la%20destruction%20non%20dommageable%20des%20cadavres%20d%27animaux.md) | Loi d'application concernant la destruction non dommageable des cadavres d'animaux |  | 1996-05-01 | 1996-05-01 |
 | [916.6](916.6%20Loi%20abrogeant%20la%20loi%20concernant%20l%27assurance%20du%20b%C3%A9tail.md) | Loi abrogeant la loi concernant l'assurance du bétail |  | 1996-03-15 | 1996-03-15 |
