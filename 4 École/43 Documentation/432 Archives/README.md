@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [432.2](432.2%20Biblioth%C3%A8ques/) | Bibliothèques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="432.2%20Biblioth%C3%A8ques/432.211%20Ordonnance%20sur%20la%20Biblioth%C3%A8que%20nationale%20suisse%20%28Ordonnance%20sur%20la%20Biblioth%C3%A8que%20nationale%2C%20OBNS%29.md">432.211</a> Ordonnance du 14 janvier 1998 sur la Bibliothèque nationale suisse (Ordonnance sur la Bibliothèque nationale, OBNS)</details> |
+| [432.3](432.3%20Mus%C3%A9e%20national%20suisse/) | Musée national suisse | <details><summary>1 actes, voir le contenu</summary>📄 <a href="432.3%20Mus%C3%A9e%20national%20suisse/432.39%20Ordonnance%20sur%20les%20%C3%A9moluments%20du%20Mus%C3%A9e%20national%20suisse%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20du%20MNS%E2%80%A6.md">432.39</a> Ordonnance du 11 avril 2001 sur les émoluments du Musée national suisse (Ordonnance sur les émoluments du MNS, Ose-MNS)</details> |
 
 ## Actes
 
