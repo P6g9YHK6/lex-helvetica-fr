@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [461](461%20Protection%20de%20la%20nature/) | Protection de la nature | <details><summary>4 actes, voir le contenu</summary>📂 <a href="461%20Protection%20de%20la%20nature/461.1%20Protection%20de%20la%20nature/">461.1</a> Protection de la nature (3)<br>📂 <a href="461%20Protection%20de%20la%20nature/461.2%20Protection%20de%20biotopes/">461.2</a> Protection de biotopes (1)</details> |
+| [461](461%20Protection%20de%20la%20nature/) | Protection de la nature | <details><summary>5 actes, voir le contenu</summary>📂 <a href="461%20Protection%20de%20la%20nature/461.1%20Protection%20de%20la%20nature/">461.1</a> Protection de la nature (3)<br>📂 <a href="461%20Protection%20de%20la%20nature/461.2%20Protection%20de%20biotopes/">461.2</a> Protection de biotopes (1)<br>📂 <a href="461%20Protection%20de%20la%20nature/461.3%20Protection%20des%20biens%20culturels/">461.3</a> Protection des biens culturels (1)</details> |
 | [465](465%20Protection%20des%20animaux/) | Protection des animaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="465%20Protection%20des%20animaux/465.0%20Loi%20d%27introduction%20sur%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LILPA%29.md">465.0</a> Loi d&#x27;introduction sur la législation fédérale sur la protection des animaux</details> |
