@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.192.120.1](0.192.120.1%20Accord%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20de%20l%27Organisation%20des%20Nations%20Unies%20conclu%20avec%E2%80%A6%20%281946%29.md) | Accord sur les privilèges et immunités de l'Organisation des Nations Unies conclu entre le Conseil fédéral suisse et le Secrétaire général de l'Organisation des Nations Unies les 11 juin/1<sup>er</sup> juillet 1946 |  | 1946-07-01 | 1987-01-20 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.11](0.192.120.11%20%C3%89change%20de%20lettres%20avec%20l%27Organisation%20des%20Nations%20Unies%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%E2%80%A6%20%281946%29.md) | Échange de lettres des 22 octobre/4 novembre 1946 entre la Suisse et l'Organisation des Nations Unies sur les privilèges et immunités de cette Organisation en Suisse |  | 1946-11-04 | 1946-11-04 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
+| [0.192.120.111](0.192.120.111%20%C3%89change%20de%20lettres%20avec%20l%27Organisation%20des%20Nations%20Unies%20concernant%20le%20statut%E2%80%A6%20%28AVS-AI-APG%20et%20AC%29.md) | Échange de lettres des 26 octobre/19 décembre 1994 entre la Confédération suisse et l'Organisation des Nations Unies concernant le statut des fonctionnaires internationaux de nationalité suisse à l'égard des assurances sociales suisses (AVS/AI/APG et AC) |  | 1996-07-03 | 1996-07-03 ([RO 1997 609](https://fedlex.data.admin.ch/eli/oc/1997/609_609_609)) |
 | [0.192.120.178](0.192.120.178%20Arrangement%20avec%20le%20Secr%C3%A9taire%20g%C3%A9n%C3%A9ral%20de%20l%27Organisation%20des%20Nations%20Unies%20concernant%E2%80%A6%20%281956%29.md) | Arrangement du 9 juillet 1956 entre le Conseil fédéral suisse et le Secrétaire général de l'Organisation des Nations Unies concernant les services de radiocommunications de l'Office européen des Nations Unies |  | 1956-07-09 | 1956-07-09 ([RO 1956 1273](https://fedlex.data.admin.ch/eli/oc/1956/1193_1273_1287)) |
 | [0.192.120.241](0.192.120.241%20%C3%89change%20de%20lettres%20entre%20le%20D%C3%A9partement%20politique%20f%C3%A9d%C3%A9ral%20et%20l%27Organisation%20des%20Nations%20Unies%E2%80%A6%20%281969%29.md) | Échange de lettres des 30 janvier/25 février 1969 entre le Département politique fédéral et l'Organisation des Nations Unies pour l'éducation, la science et la culture sur les privilèges et immunités de l'UNESCO en Suisse |  | 1969-01-01 | 1969-01-01 ([RO 1983 549](https://fedlex.data.admin.ch/eli/oc/1983/549_549_549)) |
 | [0.192.120.241.1](0.192.120.241.1%20%C3%89change%20de%20lettres%20compl%C3%A9mentaires%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%20%C3%A9trang%C3%A8res%E2%80%A6%20%281984%29.md) | Échange de lettres complémentaires des 1<sup>er</sup>/15 juin 1984 entre le Département fédéral des affaires étrangères et l'Organisation des Nations Unies pour l'éducation, la science et la culture sur les privilèges et immunités de  l'UNESCO en Suisse |  | 1984-06-18 | 1984-06-18 ([RO 1984 872](https://fedlex.data.admin.ch/eli/oc/1984/872_872_872)) |
