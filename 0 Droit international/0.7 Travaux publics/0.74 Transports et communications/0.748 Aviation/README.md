@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.748.127.193.81](0.748.127.193.81%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20R%C3%A9publique%20de%20Guin%C3%A9e%20%281963%29.md) | Accord du 1<sup>er</sup> février 1963 relatif aux services aériens entre la Confédération Suisse et la République de Guinée |  | 1964-01-18 | 1964-01-18 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.194.32](0.748.127.194.32%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20le%20Royaume%20de%20l%27Irak%20%281952%29.md) | Accord du 31 mars 1952 relatif aux services aériens entre la Suisse et le Royaume de l'Irak |  | 1956-06-30 | 1962-04-01 ([RO 1953 1233](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.194.41](0.748.127.194.41%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20l%27Irlande%20%281948%29.md) | Accord provisoire du 6 mai 1948 relatif aux lignes aériennes entre la Suisse et l'Irlande |  | 1948-05-06 | 1957-11-07 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
+| [0.748.127.194.49](0.748.127.194.49%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20Isra%C3%ABl%20%281952%29.md) | Accord du 19 novembre 1952 relatif aux services aériens entre la Suisse et Israël |  | 1955-05-13 | 1970-10-23 ([RO 1955 975](https://fedlex.data.admin.ch/eli/oc/1955/950_975_983)) |
 | [0.748.127.194.541](0.748.127.194.541%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Italie%20%281956%29.md) | Accord du 4 juin 1956 relatif aux services aériens entre la Suisse et l'Italie |  | 1958-05-31 | 1958-05-31 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.194.94](0.748.127.194.94%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lib%C3%A9ria%20relatif%20%C3%A0%20l%27%C3%A9tablissement%20et%20%C3%A0%20l%27exploitation%20de%20services%E2%80%A6%20%281961%29.md) | Accord du 31 août 1961 entre la Confédération Suisse et la République de Libéria relatif à l'établissement et à l'exploitation de services aériens entre leurs territoires respectifs et au-delà |  | 1963-07-25 | 1963-07-25 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20%281951%29.md) | Accord du 9 avril 1951 relatif aux transports aériens entre la Suisse et le Grand-Duché de Luxembourg |  | 1953-02-27 | 1953-02-27 ([RO 1953 1233](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
