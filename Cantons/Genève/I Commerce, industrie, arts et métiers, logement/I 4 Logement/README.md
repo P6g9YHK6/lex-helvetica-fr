@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [I 4 45.06](I%204%2045.06%20R%C3%A8glement%20relatif%20%C3%A0%20la%20p%C3%A9nurie%20en%20mati%C3%A8re%20d%27habitations%20et%20de%20locaux%20commerciaux%20%28RPHLC%29.md) | Règlement relatif à la pénurie en matière d'habitations et de locaux commerciaux | RPHLC | 1990-07-01 | 1990-07-01 |
 | [I 4 50.03](I%204%2050.03%20R%C3%A8glement%20sur%20le%20service%20du%20logement%20et%20l%27annonce%20obligatoire%20des%20locaux%20vacants%20%28RSL%29.md) | Règlement sur le service du logement et l'annonce obligatoire des locaux vacants | RSL | 1994-01-01 | 1994-01-01 |
 | [I 4 55](I%204%2055%20Loi%20encourageant%20l%27accession%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20du%20logement%20par%20l%27%C3%A9pargne-logement%20%28LAPLE%29.md) | Loi encourageant l'accession à la propriété du logement par l'épargne-logement | LAPLE | 1983-01-01 | 1983-01-01 |
+| [I 4 55.01](I%204%2055.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20encourageant%20l%27accession%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20du%20logement%20par%E2%80%A6%20%28RAPLE%29.md) | Règlement d'application de la loi encourageant l'accession à la propriété du logement par l'épargne-logement | RAPLE | 1997-03-20 | 1997-03-20 |
 | [I 4 60.04](I%204%2060.04%20R%C3%A8glement%20de%20la%20commission%20consultative%20pour%20le%20logement%20des%20travailleurs%20saisonniers%20%28RRCLTS%29.md) | Règlement de la commission consultative pour le logement des travailleurs saisonniers | RRCLTS | 1994-01-01 | 1994-01-01 |
 | [I 4 60.08](I%204%2060.08%20R%C3%A8glement%20relatif%20au%20logement%20des%20travailleurs%20saisonniers%20%28RLTS%29.md) | Règlement relatif au logement des travailleurs saisonniers | RLTS | 1994-01-01 | 1994-01-01 |
 | [I 4 60.12](I%204%2060.12%20R%C3%A8glement%20concernant%20l%27%C3%A9molument%20annuel%20des%20employeurs%20recourant%20%C3%A0%20la%20main-d%27oeuvre%20%C3%A9trang%C3%A8re%E2%80%A6%20%28REAEMS%29.md) | Règlement concernant l'émolument annuel des employeurs recourant à la main-d'oeuvre étrangère saisonnière | REAEMS | 1994-01-01 | 1994-01-01 |
