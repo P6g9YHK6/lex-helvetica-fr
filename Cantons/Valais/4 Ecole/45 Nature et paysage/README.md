@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -48,3 +48,4 @@
 | [451.342](451.342%20D%C3%A9cision%20concernant%20la%20protection%20des%20biotopes%20de%20compensation%20Cleuson-Dixence%20sur%20le%20territoire%E2%80%A6.md) | Décision concernant la protection des biotopes de compensation Cleuson-Dixence sur le territoire de la commune de Nendaz, première série |  | 2000-07-28 | 2000-07-28 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
+| [455.1](455.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LALPA%29.md) | Loi d'application de la loi fédérale sur la protection des animaux | LALPA | 2004-01-01 | 2004-01-01 |
