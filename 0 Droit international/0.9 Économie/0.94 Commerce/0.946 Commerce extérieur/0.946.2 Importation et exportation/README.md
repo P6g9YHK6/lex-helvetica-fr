@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 84](https://img.shields.io/badge/Actes-84-A3261F)
+![Actes: 85](https://img.shields.io/badge/Actes-85-A3261F)
 
 ## Actes
 
@@ -56,6 +56,7 @@
 | [0.946.294.541](0.946.294.541%20Trait%C3%A9%20de%20commerce%20avec%20l%27Italie%20%281923%29.md) | Traité de commerce du 27 janvier 1923 entre la Suisse et l'Italie |  | 1923-02-20 | 1983-12-31 ([RO 1984 167](https://fedlex.data.admin.ch/eli/oc/1984/167_167_167)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocole%20additionnel%20au%20trait%C3%A9%20de%20commerce%20conclu%20avec%20l%27Italie%20le%2027%20janvier%201923%20%281933%29.md) | Protocole additionnel  du 30 décembre 1933 au traité de commerce conclu entre la Suisse et l'Italie le 27 janvier 1923 |  | 1934-01-26 | 1934-01-26 ([RO 50 631](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.541.4](0.946.294.541.4%20Accord%20concernant%20l%27exportation%20de%20vins%20italiens%20en%20Suisse%20%281961%29.md) | Accord du 25 avril 1961 concernant l'exportation de vins italiens en Suisse |  | 1962-03-01 | 1990-08-14 ([RO 1990 1305](https://fedlex.data.admin.ch/eli/oc/1990/1305_1305_1305)) |
+| [0.946.294.541.40](0.946.294.541.40%20Sixi%C3%A8me%20protocole%20additionnel%20%C3%A0%20l%27Accord%20italo-suisse%20concernant%20l%27exportation%20de%20vins%20italiens%E2%80%A6%20%281990%29.md) | Sixième protocole additionnel du 28 juin 1990 à l'Accord italo-suisse du 25 avril 1961 concernant l'exportation de vins italiens en Suisse |  | 1990-08-14 | 1990-08-14 ([RO 1990 1305](https://fedlex.data.admin.ch/eli/oc/1990/1305_1305_1305)) |
 | [0.946.294.541.41](0.946.294.541.41%20Convention%20avec%20l%27Italie%20concernant%20le%20moscato%20naturale%20d%27Asti%20%281969%29.md) | Convention du 17 juillet 1969 entre la Suisse et l'Italie concernant le moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([RO 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
 | [0.946.294.541.42](0.946.294.541.42%20Convention%20avec%20l%27Italie%20concernant%20quelques%20vins%20de%20la%20Valteline%20%281969%29.md) | Convention du 17 juillet 1969 entre la Suisse et l'Italie concernant quelques vins de la Valteline |  | 1970-04-10 | 1970-04-10 ([RO 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
 | [0.946.294.542](0.946.294.542%20Accord%20commercial%20avec%20l%27Italie%20%28avec%20protocole%20de%20signature%29.md) | Accord commercial du 21 octobre 1950 entre la Suisse et l'Italie (avec protocole de signature) |  | 1950-11-01 | 1950-11-01 ([RO 1950 1201](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
