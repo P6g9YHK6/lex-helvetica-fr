@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -17,5 +17,6 @@
 | [0.274.185.671](0.274.185.671%20%C3%89change%20de%20notes%20avec%20Monaco%20concernant%20le%20r%C3%A8glement%20des%20questions%20relatives%20%C3%A0%20la%20notification%E2%80%A6%20%281961%29.md) | Échange de notes des 24 août/28 septembre 1961 entre la Suisse et Monaco concernant le règlement des questions relatives à la notification des actes judiciaires et extrajudiciaires en matière civile et commerciale |  | 1961-09-28 | 1961-09-28 ([RO 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
 | [0.274.186.231](0.274.186.231%20%C3%89change%20de%20lettres%20avec%20le%20Pakistan%20concernant%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20civile%20%281960%29.md) | Échange de lettres des 12 mai/7 juillet 1960 entre la Suisse et le Pakistan concernant l'entraide judiciaire en matière civile |  | 1959-09-01 | 1959-09-01 ([RO 1982 1548](https://fedlex.data.admin.ch/eli/oc/1982/1548_1548_1548)) |
 | [0.274.186.491](0.274.186.491%20%C3%89change%20de%20notes%20avec%20la%20Pologne%20concernant%20l%27application%20de%20la%20Convention%20de%20La%20Haye%20relative%E2%80%A6%20%281928%29.md) | Échange de notes des 15 mars/18 août 1928 entre la Suisse et la Pologne concernant l'application de la Convention de La Haye relative à la procédure civile |  | 1928-08-18 | 1928-08-18 ([RO 44 780](https://fedlex.data.admin.ch/eli/oc/44/726_780_764)) |
+| [0.274.187.321](0.274.187.321%20%C3%89change%20de%20notes-30%20janvier%201964%20avec%20le%20Tanganyika%20concernant%20le%20maintien%20en%20vigueur%20dans%20leurs%E2%80%A6%20%281964%29.md) | Échange de notes des 2 décembre 1963/30 janvier 1964 entre la Suisse et le Tanganyika concernant le maintien en vigueur dans leurs rapports de la convention du 3 décembre 1937 entre la Suisse et la Grande-Bretagne en matière de procédure civile |  | 1964-01-30 | 1964-01-30 ([RO 1964 276](https://fedlex.data.admin.ch/eli/oc/1964/283_276_275)) |
 | [0.274.187.631](0.274.187.631%20Convention%20r%C3%A9glant%20les%20rapports%20judiciaires%20en%20mati%C3%A8re%20civile%20et%20commerciale%20avec%20la%20Turquie%20%281933%29.md) | Convention du 1<sup>er</sup> juin 1933 réglant les rapports judiciaires en matière civile et commerciale entre la Suisse et la Turquie |  | 1935-06-08 | 1935-06-08 ([RO 51 315](https://fedlex.data.admin.ch/eli/oc/51/305_315_470)) |
 | [0.274.187.721](0.274.187.721%20D%C3%A9claration%20avec%20l%27Estonie%20concernant%20l%27application%20r%C3%A9ciproque%20de%20la%20convention%20de%20La%20Haye%E2%80%A6%20%281926%29.md) | Déclaration du 29 octobre 1926 entre la Suisse et l'Estonie concernant l'application réciproque de la convention de La Haye relative à la procédure civile |  | 1927-05-24 | 1927-05-24 ([RO 43 118](https://fedlex.data.admin.ch/eli/oc/43/110_118_114)) |
