@@ -2,10 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [935.31](935.31%20Loi%20sur%20les%20auberges%20et%20les%20d%C3%A9bits%20de%20boissons%20%28LADB%29.md) | Loi sur les auberges et les débits de boissons | LADB | 2003-01-01 | 2003-01-01 |
+| [935.31.3](935.31.3%20R%C3%A8glement%20sur%20la%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20aux%20communes%20en%20mati%C3%A8re%20d%27auberges%20et%20de%20d%C3%A9bits%E2%80%A6%20%28RCADB%29.md) | Règlement sur la délégation des compétences aux communes en matière d'auberges et de débits de boissons et sur le registre des licences | RCADB | 2003-01-01 | 2003-01-01 |
 | [935.31.4](935.31.4%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20obligatoire%20des%20installations%20d%27amplification%20du%20son%20et%20%C3%A0%20rayon%20laser%20%28RCISL%29.md) | Règlement sur le contrôle obligatoire des installations d'amplification du son et à rayon laser | RCISL | 1997-06-11 | 1997-06-11 |
