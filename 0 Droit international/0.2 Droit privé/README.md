@@ -1,0 +1,11 @@
+# 📂 RS 0.2: Droit privé - Procédure civile - Exécution
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [0.21](0.21%20Droit%20des%20personnes%2C%20de%20la%20famille%20et%20des%20successions/) | Droit des personnes, de la famille et des successions. Droits réels | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.21%20Droit%20des%20personnes%2C%20de%20la%20famille%20et%20des%20successions/0.211.112.491.1%20Arrangement%20avec%20les%20%C3%89tats%20riverains%20du%20lac%20de%20Constance%20au%20sujet%20de%20l%27inscription%20des%20actes%E2%80%A6%20%281878%29.md">0.211.112.491.1</a> Arrangement du 29 novembre 1878 entre la Suisse et les États riverains du lac de Constance au sujet de l&#x27;inscription des actes de l&#x27;état civil concernant les cas de naissance et de décès sur le lac de Constance ou lorsqu&#x27;un cadavre vient à être retiré de l&#x27;eau</details> |
