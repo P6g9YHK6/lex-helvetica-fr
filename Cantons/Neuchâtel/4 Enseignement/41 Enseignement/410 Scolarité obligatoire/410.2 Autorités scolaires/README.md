@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [410.240](410.240%20Arr%C3%AAt%C3%A9%20concernant%20la%20fr%C3%A9quentation%20de%20l%27%C3%A9cole%20obligatoire.md) | Arrêté concernant la fréquentation de l'école obligatoire |  | 1986-02-19 | 1986-02-19 |
 | [410.241](410.241%20Arr%C3%AAt%C3%A9%20concernant%20le%20contr%C3%B4le%20de%20l%27enseignement%20priv%C3%A9.md) | Arrêté concernant le contrôle de l'enseignement privé |  | 1986-02-19 | 1986-02-19 |
 | [410.245](410.245%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20l%27option%20accord%C3%A9e%20aux%20%C3%A9l%C3%A8ves%20de%203e%20et%204e%20ann%C3%A9es%20de%20l%27enseignement%20secondaire%E2%80%A6.md) | Arrêté réglementant l'option accordée aux élèves de 3e et 4e années de l'enseignement secondaire inférieur relative aux travaux manuels |  | 1989-08-01 | 1989-08-01 |
+| [410.246](410.246%20R%C3%A8glement%20concernant%20l%27utilisation%20du%20cr%C3%A9dit%20d%27impulsion%20en%20faveur%20de%20l%27int%C3%A9gration%E2%80%A6%20%28RISE%29.md) | Règlement concernant l'utilisation du crédit d'impulsion en faveur de l'intégration des technologies de l'information et de la communication dans les écoles neuchâteloises | RISE | 2003-07-07 | 2003-07-07 |
 | [410.283](410.283%20Arr%C3%AAt%C3%A9%20relatif%20aux%20indemnit%C3%A9s%20de%20pr%C3%A9sence%20et%20aux%20r%C3%A9tributions%20pour%20les%20comit%C3%A9s%20de%20lecture%E2%80%A6.md) | Arrêté relatif aux indemnités de présence et aux rétributions pour les comités de lecture, les groupes d'études et de travail, les mandats d'auteurs et mandats spéciaux |  | 1993-03-31 | 1993-03-31 |
