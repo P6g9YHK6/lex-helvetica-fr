@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2000 f 267 / d 259](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9981/pdf_file)) |
+| [631.13](631.13%20Ordonnance%20concernant%20l%27%C3%A9ch%C3%A9ance%20et%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Ordonnance concernant l'échéance et la perception des créances fiscales |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 22 / d 22](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9499/pdf_file)) |
 | [631.33](631.33%20Arr%C3%AAt%C3%A9%20concernant%20l%27imposition%20des%20immeubles%20non%20agricoles.md) | Arrêté concernant l'imposition des immeubles non agricoles |  | 1993-01-01 | 1993-01-01 ([FR BL/AGS 1992 f 164 / d 169](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10361/pdf_file)) |
 | [631.34](631.34%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99imposition%20des%20immeubles%20agricoles.md) | Arrêté concernant l’imposition des immeubles agricoles |  | 1987-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 102 / d 103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9549/pdf_file)) |
 | [631.36](631.36%20Arr%C3%AAt%C3%A9%20concernant%20l%27imposition%20de%20la%20valeur%20locative%20du%20logement%20agricole.md) | Arrêté concernant l'imposition de la valeur locative du logement agricole |  | 1996-07-01 | 2001-01-01 ([FR BL/AGS 2001 f 102 / d 103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9549/pdf_file)) |
