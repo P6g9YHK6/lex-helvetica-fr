@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 85](https://img.shields.io/badge/Actes-85-A3261F)
+![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
 
 ## Domaines
 
@@ -86,6 +86,7 @@
 | [0.142.116.497](0.142.116.497%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Pologne%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281993%29.md) | Accord du 11 juin 1993 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République de Pologne relatif à l'échange de stagiaires |  | 1993-07-29 | 1993-07-29 ([RO 1993 2897](https://fedlex.data.admin.ch/eli/oc/1993/2897_2897_2897)) |
 | [0.142.116.545](0.142.116.545%20%C3%89change%20de%20notes%20avec%20le%20Portugal%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281975%29.md) | Échange de notes du 1<sup>er</sup> juillet 1975 entre la Suisse et le Portugal concernant la suppression réciproque du visa |  | 1975-08-01 | 1986-02-01 ([RO 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
 | [0.142.116.546](0.142.116.546%20%C3%89change%20de%20lettres%20avec%20le%20Portugal%20concernant%20le%20traitement%20administratif%20des%20ressortissants%E2%80%A6%20%281990%29.md) | Échange de lettres du 12 avril 1990 entre la Suisse et le Portugal concernant le traitement administratif des ressortissants d'un pays dans l'autre après une résidence régulière et ininterrompue de cinq ans |  | 1990-07-01 | 1990-07-01 ([RO 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
+| [0.142.116.547](0.142.116.547%20Accord%20avec%20le%20Portugal%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281993%29.md) | Accord du 7 juillet 1993 entre la Suisse et le Portugal relatif à l'échange de stagiaires |  | 1994-01-01 | 1994-01-01 ([RO 1993 3399](https://fedlex.data.admin.ch/eli/oc/1993/3399_3399_3399)) |
 | [0.142.116.631](0.142.116.631%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Roumanie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 19 juillet 1933 entre la Suisse et la Roumanie (avec prot. de signature) |  | 1934-08-25 | 1934-08-25 ([RO 50 638](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.116.657](0.142.116.657%20Accord%20avec%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%20de%20Russie%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281993%29.md) | Accord du 2 septembre 1993 entre le Gouvernement de la Confédération suisse et le Gouvernement de la Fédération de Russie relatif à l'échange de stagiaires |  | 1993-09-02 | 1993-09-02 ([RO 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
 | [0.142.116.912](0.142.116.912%20%C3%89change%20de%20notes%20avec%20la%20Slov%C3%A9nie%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20%281992%29.md) | Échange de notes des 3/5 août 1992 entre la Suisse et la Slovénie sur la suppression réciproque de l'obligation du visa |  | 1992-09-04 | 1992-09-04 ([RO 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
