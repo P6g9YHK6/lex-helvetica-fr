@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [0.822.719.7](0.822.719.7%20Convention%20no%2087%20concernant%20la%20libert%C3%A9%20syndicale%20et%20la%20protection%20du%20droit%20syndical%20%281948%29.md) | Convention n<sup>o</sup> 87 du 9 juillet 1948 concernant la liberté syndicale et la protection du droit syndical |  | 1976-03-25 | 2004-11-05 ([RO 2005 1747](https://fedlex.data.admin.ch/eli/oc/2005/279)) |
 | [0.822.719.9](0.822.719.9%20Convention%20no%2098%20concernant%20l%27application%20des%20principes%20du%20droit%20d%27organisation%E2%80%A6%20%281949%29.md) | Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective |  | 2000-08-17 | 2000-08-17 ([RO 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
 | [0.822.720.0](0.822.720.0%20Convention%20no%20100%20concernant%20l%27%C3%A9galit%C3%A9%20de%20r%C3%A9mun%C3%A9ration%20entre%20la%20main-d%27%C5%93uvre%20masculine%E2%80%A6%20%281951%29.md) | Convention n<sup>o</sup> 100 du 29 juin 1951 concernant l'égalité de rémunération entre la main-d'œuvre masculine et la main-d'œuvre féminine pour un travail de valeur égale |  | 1973-10-25 | 2004-09-23 ([RO 2005 1749](https://fedlex.data.admin.ch/eli/oc/2005/280)) |
+| [0.822.720.5](0.822.720.5%20Convention%20no%20105%20concernant%20l%27abolition%20du%20travail%20forc%C3%A9%20%281957%29.md) | Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l'abolition du travail forcé |  | 1959-07-18 | 2005-03-16 ([RO 2005 1853](https://fedlex.data.admin.ch/eli/oc/2005/310)) |
 | [0.822.721.1](0.822.721.1%20Convention%20no%20111%20concernant%20la%20discrimination%20en%20mati%C3%A8re%20d%27emploi%E2%80%A6%20%28avec%20recommandation%29.md) | Convention n<sup>o</sup> 111 du 25 juin 1958 concernant la discrimination en matière d'emploi et de profession (avec recommandation) |  | 1962-07-13 | 2005-03-14 ([RO 2005 1855](https://fedlex.data.admin.ch/eli/oc/2005/311)) |
 | [0.822.721.6](0.822.721.6%20Convention%20no%20116%20pour%20la%20revision%20partielle%20des%20conventions%20adopt%C3%A9es%20par%20la%20Conf%C3%A9rence%20g%C3%A9n%C3%A9rale%E2%80%A6%20%281961%29.md) | Convention n<sup>o</sup> 116 du 26 juin 1961 pour la revision partielle des conventions adoptées par la Conférence générale de l'Organisation internationale du Travail en ses trente-deux premières sessions, en vue d'unifier les dispositions relatives à la préparation des rapports sur l'application des conventions par le Conseil d'administration du Bureau international du Travail |  | 1962-11-05 | 2002-01-25 ([RO 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.722.0](0.822.722.0%20Convention%20no%20120%20concernant%20l%27hygi%C3%A8ne%20dans%20le%20commerce%20et%20les%20bureaux%20%28avec%20recommandation%29.md) | Convention n<sup>o</sup> 120 du 8 juillet 1964 concernant l'hygiène dans le commerce et les bureaux (avec recommandation) |  | 1967-02-18 | 2004-10-15 ([RO 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
