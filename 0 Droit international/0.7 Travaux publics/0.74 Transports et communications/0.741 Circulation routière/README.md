@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 76](https://img.shields.io/badge/Actes-76-A3261F)
+![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Convention%20internationale%20relative%20%C3%A0%20la%20circulation%20automobile%20%281926%29.md) | Convention internationale du 24 avril 1926 relative à la circulation automobile (avec annexes) |  | 1931-10-21 | 1931-10-21 ([RO 46 741](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Convention%20sur%20l%27unification%20de%20la%20signalisation%20routi%C3%A8re%20%281931%29.md) | Convention du 30 mars 1931 sur l'unification de la signalisation routière (avec annexe) |  | 1935-04-19 | 1935-04-19 ([RO 50 1130](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.31](0.741.31%20Convention%20sur%20la%20loi%20applicable%20en%20mati%C3%A8re%20d%27accidents%20de%20la%20circulation%20routi%C3%A8re%20%281971%29.md) | Convention du 4 mai 1971 sur la loi applicable en matière d'accidents de la circulation routière |  | 1987-01-02 | 2003-10-23 ([RO 2004 617](https://fedlex.data.admin.ch/eli/oc/2004/47)) |
 | [0.741.319.136](0.741.319.136%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20relatif%20%C3%A0%20la%20r%C3%A9paration%20des%20dommages%20en%20cas%E2%80%A6%20%281969%29.md) | Accord du 30 mai 1969 entre la Confédération suisse et la République fédérale d'Allemagne relatif à la réparation des dommages en cas d'accidents de la circulation |  | 1971-07-22 | 1971-07-22 ([RO 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
 | [0.741.319.163](0.741.319.163%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20relatif%20%C3%A0%20la%20r%C3%A9paration%20des%20dommages%20en%20cas%20d%27accidents%E2%80%A6%20%281979%29.md) | Accord du 23 mai 1979 entre la Confédération suisse et la République d'Autriche relatif à la réparation des dommages en cas d'accidents de la circulation |  | 1981-06-01 | 1981-06-01 ([RO 1981 516](https://fedlex.data.admin.ch/eli/oc/1981/516_516_516)) |
 | [0.741.319.349](0.741.319.349%20%C3%89change%20de%20notes%20concernant%20la%20r%C3%A9paration%20r%C3%A9ciproque%20des%20dommages%20subis%20par%E2%80%A6%20%28avec%20m%C3%A9morandum%29.md) | Échange de notes du 16 octobre 1958 concernant la réparation réciproque des dommages subis par des ressortissants suisses ou français lors d'accidents causés par des véhicules automobiles (avec mémorandum) |  | 1958-07-01 | 1958-07-01 ([RO 1958 1087](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
