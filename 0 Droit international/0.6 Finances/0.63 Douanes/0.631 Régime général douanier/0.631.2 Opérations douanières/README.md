@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
+![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.631.242.349](0.631.242.349%20Convention%20touchant%20le%20contr%C3%B4le%20du%20mouvement%20des%20boissons%20entre%20la%20France%20et%20la%20Suisse%20%281877%29.md) | Convention du 10 août 1877 touchant le contrôle du mouvement des boissons entre la France et la Suisse |  | 1878-04-10 | 1878-04-10 ([RO 3 377](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20D%C3%A9claration%20additionnelle%20%C3%A0%20la%20convention%20relative%20au%20contr%C3%B4le%20du%20mouvement%20des%20boissons%20avec%E2%80%A6%20%281897%29.md) | Déclaration additionnelle des 30 juillet/18 août 1897 à la convention du 10 août 1877 relative au contrôle du mouvement des boissons entre la Suisse et la France |  | 1897-08-18 | 1897-08-18 ([RO 16 211](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
+| [0.631.244.551](0.631.244.551%20Protocole%20additionnel%20%C3%A0%20l%27Accord%20pour%20l%27importation%20temporaire%20en%20franchise%20de%20douane%2C%20%C3%A0%20titre%E2%80%A6%20%281982%29.md) | Protocole additionnel du 29 septembre 1982 à l'Accord pour l'importation temporaire en franchise de douane, à titre de prêt gratuit et à des fins diagnostiques ou thérapeutiques, de matériel médico-chirurgical et de laboratoire destiné aux établissements sanitaires |  | 1985-01-01 | 1985-01-01 ([RO 1985 1038](https://fedlex.data.admin.ch/eli/oc/1985/1038_1038_1038)) |
 | [0.631.251.4](0.631.251.4%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20de%20v%C3%A9hicules%20routiers%20priv%C3%A9s%20%28avec%20acte%20final%29.md) | Convention douanière du 4 juin 1954 relative à l'importation temporaire de véhicules routiers privés (avec acte final) |  | 1957-12-15 | 1958-06-05 ([RO 2004 3669](https://fedlex.data.admin.ch/eli/oc/2004/503)) |
 | [0.631.251.7](0.631.251.7%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20pour%20usage%20priv%C3%A9%20des%20embarcations%E2%80%A6%20%281956%29.md) | Convention douanière du 18 mai 1956 relative à l'importation temporaire pour usage privé des embarcations de plaisance et des aéronefs (avec annexes et protocole de signature) |  | 1960-10-05 | 1960-10-25 ([RO 2004 3671](https://fedlex.data.admin.ch/eli/oc/2004/504)) |
 | [0.631.252.52](0.631.252.52%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20de%20v%C3%A9hicules%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention douanière du 18 mai 1956 relative à l'importation temporaire de véhicules routiers commerciaux (avec protocole de signature) |  | 1960-10-05 | 1960-10-05 ([RO 1960 1087](https://fedlex.data.admin.ch/eli/oc/1960/1039_1087_1083)) |
