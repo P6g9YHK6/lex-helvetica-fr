@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [410.235](410.235%20Arr%C3%AAt%C3%A9%20fixant%20le%20d%C3%A9lai%20dont%20disposent%20les%20commune%20pour%20organiser%20les%20%C3%A9coles%20secondaires%20conform%C3%A9ment%E2%80%A6.md) | Arrêté fixant le délai dont disposent les commune pour organiser les écoles secondaires conformément à la loi sur les autorités scolaires |  | 1983-12-23 | 1983-12-23 |
 | [410.240](410.240%20Arr%C3%AAt%C3%A9%20concernant%20la%20fr%C3%A9quentation%20de%20l%27%C3%A9cole%20obligatoire.md) | Arrêté concernant la fréquentation de l'école obligatoire |  | 1986-02-19 | 1986-02-19 |
 | [410.241](410.241%20Arr%C3%AAt%C3%A9%20concernant%20le%20contr%C3%B4le%20de%20l%27enseignement%20priv%C3%A9.md) | Arrêté concernant le contrôle de l'enseignement privé |  | 1986-02-19 | 1986-02-19 |
+| [410.245](410.245%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20l%27option%20accord%C3%A9e%20aux%20%C3%A9l%C3%A8ves%20de%203e%20et%204e%20ann%C3%A9es%20de%20l%27enseignement%20secondaire%E2%80%A6.md) | Arrêté réglementant l'option accordée aux élèves de 3e et 4e années de l'enseignement secondaire inférieur relative aux travaux manuels |  | 1989-08-01 | 1989-08-01 |
