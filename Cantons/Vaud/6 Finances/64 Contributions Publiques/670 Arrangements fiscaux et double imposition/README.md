@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [670.93](670.93%20Accord%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20cantons%20de%20Vaud%20et%20B%C3%A2le-Ville%20en%20mati%C3%A8re%20d%27exon%C3%A9ration%E2%80%A6%20%28A-rR-BS%29.md) | Accord de réciprocité entre les cantons de Vaud et Bâle-Ville en matière d'exonération de l'impôt sur le revenu et la fortune | A-rR-BS | 1959-06-30 | 1959-06-30 |
+| [670.94](670.94%20Accord%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20cantons%20de%20Vaud%20et%20Berne%20en%20mati%C3%A8re%20d%27exon%C3%A9ration%20de%20l%27imp%C3%B4t%E2%80%A6%20%28A-rR-BE%29.md) | Accord de réciprocité entre les cantons de Vaud et Berne en matière d'exonération de l'impôt sur le revenu et la fortune | A-rR-BE | 1960-02-12 | 1960-02-12 |
 | [670.95.1](670.95.1%20Arr%C3%AAt%C3%A9%20accordant%20au%20Canton%20de%20Berne%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-BE%29.md) | Arrêté accordant au Canton de Berne la réciprocité en matière de droit de mutation | ArMut-BE | 1925-04-28 | 1925-04-28 |
 | [670.95.2](670.95.2%20Arr%C3%AAt%C3%A9%20accordant%20au%20Canton%20de%20Saint-Gall%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-SG%29.md) | Arrêté accordant au Canton de Saint-Gall la réciprocité en matière de droit de mutation | ArMut-SG | 1930-12-08 | 1930-12-08 |
 | [670.95.3](670.95.3%20Arr%C3%AAt%C3%A9%20accordant%20au%20Canton%20de%20Glaris%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-GL%29.md) | Arrêté accordant au Canton de Glaris la réciprocité en matière de droit de mutation | ArMut-GL | 1930-12-08 | 1930-12-08 |
