@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [L 5 05.03](L%205%2005.03%20R%C3%A8glement%20sur%20les%20chantiers%20%28RChant%29.md) | Règlement sur les chantiers | RChant | 2002-09-12 | 2002-09-12 |
 | [L 5 05.06](L%205%2005.06%20R%C3%A8glement%20concernant%20les%20mesures%20en%20faveur%20des%20personnes%20handicap%C3%A9es%20dans%20le%20domaine%E2%80%A6%20%28RACI%29.md) | Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction | RACI | 1994-01-01 | 1994-01-01 |
+| [L 5 05.08](L%205%2005.08%20R%C3%A8glement%20concernant%20les%20ascenseurs%20et%20monte-charge%20%28RAsc%29.md) | Règlement concernant les ascenseurs et monte-charge | RAsc | 2003-05-08 | 2003-05-08 |
 | [L 5 05.16](L%205%2005.16%20R%C3%A8glement%20concernant%20les%20mesures%20de%20pr%C3%A9servation%20et%20de%20lutte%20contre%20l%27incendie%20ainsi%20que%E2%80%A6%20%28RMPLI%29.md) | Règlement concernant les mesures de préservation et de lutte contre l'incendie ainsi que l'emploi de certains objets | RMPLI | 1994-01-01 | 1994-01-01 |
 | [L 5 05.20](L%205%2005.20%20R%C3%A8glement%20concernant%20les%20installations%20de%20camping%20%28RCamp%29.md) | Règlement concernant les installations de camping | RCamp | 1988-06-30 | 1988-06-30 |
 | [L 5 05.24](L%205%2005.24%20R%C3%A8glement%20relatif%20%C3%A0%20l%27installation%20et%20%C3%A0%20l%27utilisation%20d%27appareils%20employant%20comme%20dissolvant%E2%80%A6%20%28RAHC%29.md) | Règlement relatif à l'installation et à l'utilisation d'appareils employant comme dissolvant des hydrocarbures chlorés | RAHC | 1994-01-01 | 1994-01-01 |
