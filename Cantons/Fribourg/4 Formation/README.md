@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [41](41%20%C3%89cole/) | École | <details><summary>2 actes, voir le contenu</summary>📂 <a href="41%20%C3%89cole/411%20Ecole%20enfantine/">411</a> Ecole enfantine - Ecole primaire - Ecole du cycle d&#x27;orientation (1)<br>📂 <a href="41%20%C3%89cole/416%20Coordination%20scolaire/">416</a> Coordination scolaire (1)</details> |
+| [41](41%20%C3%89cole/) | École | <details><summary>3 actes, voir le contenu</summary>📂 <a href="41%20%C3%89cole/411%20Ecole%20enfantine/">411</a> Ecole enfantine - Ecole primaire - Ecole du cycle d&#x27;orientation (1)<br>📂 <a href="41%20%C3%89cole/415%20Personnel%20enseignant/">415</a> Personnel enseignant (1)<br>📂 <a href="41%20%C3%89cole/416%20Coordination%20scolaire/">416</a> Coordination scolaire (1)</details> |
 | [43](43%20Hautes%20Ecoles/) | Hautes Ecoles | <details><summary>1 actes, voir le contenu</summary>📂 <a href="43%20Hautes%20Ecoles/431%20Universit%C3%A9/">431</a> Université (1)</details> |
