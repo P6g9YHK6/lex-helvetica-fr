@@ -3,69 +3,84 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010501/fr"
-version_date: "2001-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20010601/fr"
+version_date: "2001-06-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
-source_format: "pdf-a"
+source_format: "doc"
 ---
+
+R[^preface-1]O
 
 # Loi fédérale complétant le Code civil suisse
 
-## (Livre cinquième: Droit des obligations)
+(Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 24    avril 2001)
+du 30 mars 1911 (Etat le 24 avril 2001)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les messages du Conseil fédéral des 3 mars 1905 et 1<sup>er</sup> juin 1909[^livre_cinquième_droit_des_obligations-1],
+vu les messages du Conseil fédéral des 3 mars 1905 et 1er juin 1909[^preamble-1],
 
 arrête:
 
-[^livre_cinquième_droit_des_obligations-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
+Code des Obligations
 
-## Code des Obligations Première partie: Dispositions générales Titre premier: De la formation des Obligations Chapitre premier: Des obligations résultant d’un contrat
+[^preface-1]: RO 27 321; RS 2 189
+[^preamble-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
 
-### Art. 1 <a id="art-1"></a>
+## Première partie: Dispositions générales
 
-A. Conclusion [^art_1-1] Le contrat est parfait lorsque les parties ont, réciproquement et d’une du contrat manière concordante, manifesté leur volonté. I. Accord des parties
+### Titre premier: De la formation des Obligations
+
+#### Chapitre premier: Des obligations résultant d’un contrat
+
+##### A. Conclusion du contrat
+
+###### I. Accord des parties
+
+###### 1. Conditions générales
+
+###### Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> Le contrat est parfait lorsque les parties ont, réciproquement et d’une manière concordante, manifesté leur volonté.
 
 <sup>2</sup> Cette manifestation peut être expresse ou tacite.
 
-<sup>1.</sup> Conditions générales
+###### 2. Points secondaires réservés
 
-[^art_1-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
+###### Art. 2 <a id="art-2"></a>
 
-### Art. 2 <a id="art-2"></a>
-
-<sup>2.</sup> Points secon- [^art_2-1] Si les parties se sont mises d’accord sur tous les points essentiels, le daires réservés contrat est réputé conclu, lors même que des points secondaires ont été réservés.
+<sup>1</sup> Si les parties se sont mises d’accord sur tous les points essentiels, le contrat est réputé conclu, lors même que des points secondaires ont été réservés.
 
 <sup>2</sup> A défaut d’accord sur les points secondaires, le juge les règle en tenant compte de la nature de l’affaire.
 
 <sup>3</sup> Sont réservées les dispositions qui régissent la forme des contrats.
 
-[^art_2-1]: FF 1905 II 1, 1909 III 747, 1911 I 695
+###### II. Offre et acceptation
 
-### Art. 3 <a id="art-3"></a>
+###### 1. Offre avec délai pour accepter
 
-<sup>1</sup> Toute personne qui propose à une autre la conclusion d’un contrat II. Offre et acceptation en lui fixant un délai pour accepter, est liée par son offre jusqu’à 1. Offre avec l’expiration de ce délai. délai pour accepter
+###### Art. 3 <a id="art-3"></a>
+
+<sup>1</sup> Toute personne qui propose à une autre la conclusion d’un contrat en lui fixant un délai pour accepter, est liée par son offre jusqu’à l’expiration de ce délai.
 
 <sup>2</sup> Elle est déliée, si l’acceptation ne lui parvient pas avant l’expiration du délai.
 
-### 2. Offre sans délai pour accepter
+###### 2. Offre sans délai pour accepter
 
-#### a. Entre présents
+###### a. Entre présents
 
-##### Art. 4 <a id="art-4"></a>
+###### Art. 4 <a id="art-4"></a>
 
 <sup>1</sup> Lorsque l’offre a été faite à une personne présente, sans fixation d’un délai pour l’accepter, l’auteur de l’offre est délié si l’acceptation n’a pas lieu immédiatement.
 
 <sup>2</sup> Les contrats conclus par téléphone sont censés faits entre présents, si les parties ou leurs mandataires ont été personnellement en communication.
 
-#### b. Entre absents
+###### b. Entre absents
 
-##### Art. 5 <a id="art-5"></a>
+###### Art. 5 <a id="art-5"></a>
 
 <sup>1</sup> Lorsque l’offre a été faite sans fixation de délai à une personne non présente, l’auteur de l’offre reste lié jusqu’au moment où il peut s’attendre à l’arrivée d’une réponse expédiée à temps et régulièrement.
 
@@ -73,15 +88,15 @@ A. Conclusion [^art_1-1] Le contrat est parfait lorsque les parties ont, récipr
 
 <sup>3</sup> Si l’acceptation expédiée à temps parvient tardivement à l’auteur de l’offre, et que celui-ci entende ne pas être lié, il doit en informer immédiatement l’acceptant.
 
-### 3. Acceptation tacite
+###### 3. Acceptation tacite
 
-#### Art. 6 <a id="art-6"></a>
+###### Art. 6 <a id="art-6"></a>
 
 Lorsque l’auteur de l’offre ne devait pas, en raison soit de la nature spéciale de l’affaire, soit des circonstances, s’attendre à une acceptation expresse, le contrat est réputé conclu si l’offre n’a pas été refusée dans un délai convenable.
 
-#### 3a. Envoi de choses non commandées
+###### 3*a*. Envoi de choses non commandées
 
-##### Art. 6a[^art_6a-1] <a id="art-6a"></a>
+###### Art. 6*a*[^art_6a-1] <a id="art-6a"></a>
 
 <sup>1</sup> L’envoi d’une chose non commandée n’est pas considéré comme une offre.
 
@@ -91,53 +106,53 @@ Lorsque l’auteur de l’offre ne devait pas, en raison soit de la nature spéc
 
 [^art_6a-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 846 848; FF 1986 II 360).
 
-### 4. Offre sans engagement et offres publiques
+###### 4. Offre sans engagement et offres publiques
 
-#### Art. 7 <a id="art-7"></a>
+###### Art. 7 <a id="art-7"></a>
 
-<sup>1</sup> L’auteur de l’offre n’est pas lié s’il a fait à cet égard des réserves ex-presses, ou si son intention de ne pas s’obliger résulte soit des circonstances, soit de la nature spéciale de l’affaire.
+<sup>1</sup> L’auteur de l’offre n’est pas lié s’il a fait à cet égard des réserves expresses, ou si son intention de ne pas s’obliger résulte soit des circonstances, soit de la nature spéciale de l’affaire.
 
 <sup>2</sup> L’envoi de tarifs, de prix courants, etc., ne constitue pas une offre de contracter.
 
 <sup>3</sup> Le fait d’exposer des marchandises, avec indication du prix, est tenu dans la règle pour une offre.
 
-### 5. Promesses publiques
+###### 5. Promesses publiques
 
-#### Art. 8 <a id="art-8"></a>
+###### Art. 8 <a id="art-8"></a>
 
 <sup>1</sup> Celui qui promet publiquement un prix en échange d’une prestation est tenu de le payer conformément à sa promesse.
 
 <sup>2</sup> S’il retire sa promesse avant qu’une prestation lui soit parvenue, il est tenu de rembourser, au plus jusqu’à concurrence de ce qu’il avait promis, les impenses faites de bonne foi; à moins cependant qu’il ne prouve que le succès espéré n’aurait pas été obtenu.
 
-### 6. Retrait de l’offre et de l’acceptation
+###### 6. Retrait de l’offre et de l’acceptation
 
-#### Art. 9 <a id="art-9"></a>
+###### Art. 9 <a id="art-9"></a>
 
 <sup>1</sup> L’offre est considérée comme non avenue, si le retrait en parvient avant l’offre ou en même temps au destinataire, ou si, étant arrivé postérieurement, il est communiqué au destinataire avant que celui-ci ait pris connaissance de l’offre.
 
 <sup>2</sup> La même règle s’applique au retrait de l’acceptation.
 
-### III. Temps auquel remontent les effets d’un contrat entre absents
+###### III. Temps auquel remontent les effets d’un contrat entre absents
 
-#### Art. 10 <a id="art-10"></a>
+###### Art. 10 <a id="art-10"></a>
 
 <sup>1</sup> Le contrat conclu entre absents déploie ses effets dès le moment où l’acceptation a été expédiée.
 
 <sup>2</sup> Si une acceptation expresse n’est pas nécessaire, les effets du contrat remontent au moment de la réception de l’offre.
 
-### B. Forme des contrats
+##### B. Forme des contrats
 
-#### I. Règle générale et portée des formes prescrites
+###### I. Règle générale et portée des formes prescrites
 
-##### Art. 11 <a id="art-11"></a>
+###### Art. 11 <a id="art-11"></a>
 
 <sup>1</sup> La validité des contrats n’est subordonnée à l’observation d’une forme particulière qu’en vertu d’une prescription spéciale de la loi.
 
 <sup>2</sup> A défaut d’une disposition contraire sur la portée et les effets de la forme prescrite, le contrat n’est valable que si cette forme a été observée.
 
-#### II. Forme écrite
+###### II. Forme écrite
 
-##### 1. Forme requise par la loi
+###### 1. Forme requise par la loi
 
 ###### a. Sa portée
 
@@ -169,7 +184,7 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 
 Il est permis à toute personne qui ne peut signer de remplacer sa signature par une marque à la main, dûment légalisée, ou par une attestation authentique; sont réservées les dispositions concernant la lettre de change.
 
-##### 2. Forme réservée dans le contrat
+###### 2. Forme réservée dans le contrat
 
 ###### Art. 16 <a id="art-16"></a>
 
@@ -177,67 +192,65 @@ Il est permis à toute personne qui ne peut signer de remplacer sa signature par
 
 <sup>2</sup> S’il s’agit de la forme écrite, sans indication plus précise, il y a lieu d’observer les dispositions relatives à cette forme lorsqu’elle est exigée par la loi.
 
-### C. Cause de l’obligation
+##### C. Cause de l’obligation
 
-#### Art. 17 <a id="art-17"></a>
+###### Art. 17 <a id="art-17"></a>
 
 La reconnaissance d’une dette est valable, même si elle n’énonce pas la cause de l’obligation.
 
-### D. Interprétation des contrats; simulation
+##### D. Interprétation des contrats; simulation
 
-#### Art. 18 <a id="art-18"></a>
+###### Art. 18 <a id="art-18"></a>
 
 <sup>1</sup> Pour apprécier la forme et les clauses d’un contrat, il y a lieu de rechercher la réelle et commune intention des parties, sans s’arrêter aux expressions ou dénominations inexactes dont elles ont pu se servir, soit par erreur, soit pour déguiser la nature véritable de la convention.
 
 <sup>2</sup> Le débiteur ne peut opposer l’exception de simulation au tiers qui est devenu créancier sur la foi d’une reconnaissance écrite de la dette.
 
-### E. Objet du contrat
+##### E. Objet du contrat
 
-#### I. Eléments
+###### I. Eléments
 
-##### Art. 19 <a id="art-19"></a>
+###### Art. 19 <a id="art-19"></a>
 
 <sup>1</sup> L’objet d’un contrat peut être librement déterminé, dans les limites de la loi.
 
 <sup>2</sup> La loi n’exclut les conventions des parties que lorsqu’elle édicte une règle de droit strict, ou lorsqu’une dérogation à son texte serait contraire aux moeurs, à l’ordre public ou aux droits attachés à la personnalité.
 
-#### II. Nullité
+###### II. Nullité
 
-##### Art. 20 <a id="art-20"></a>
+###### Art. 20 <a id="art-20"></a>
 
 <sup>1</sup> Le contrat est nul s’il a pour objet une chose impossible, illicite ou contraire aux moeurs.
 
 <sup>2</sup> Si le contrat n’est vicié que dans certaines de ses clauses, ces clauses sont seules frappées de nullité, à moins qu’il n’y ait lieu d’admettre que le contrat n’aurait pas été conclu sans elles.
 
-#### III. Lésion
+###### III. Lésion
 
-##### Art. 21 <a id="art-21"></a>
+###### Art. 21 <a id="art-21"></a>
 
 <sup>1</sup> En cas de disproportion évidente entre la prestation promise par l’une des parties et la contre-prestation de l’autre, la partie lésée peut, dans le délai d’un an, déclarer qu’elle résilie le contrat et répéter ce qu’elle a payé, si la lésion a été déterminée par l’exploitation de sa gêne, de sa légèreté ou de son inexpérience.
 
 <sup>2</sup> Le délai d’un an court dès la conclusion du contrat.
 
-#### IV. Promesse de contracter
+###### IV. Promesse de contracter
 
-##### Art. 22 <a id="art-22"></a>
+###### Art. 22 <a id="art-22"></a>
 
 <sup>1</sup> L’obligation de passer une convention future peut être assumée contractuellement.
 
 <sup>2</sup> Lorsque, dans l’intérêt des parties, la loi subordonne la validité du contrat à l’observation d’une certaine forme, celle-ci s’applique également à la promesse de contracter.
 
-### F. Vices du consentement
+##### F. Vices du consentement
 
-#### I. Erreur
+###### I. Erreur
 
-##### 1. Effets de
+###### 1. Effets de l’erreur
 
 ###### Art. 23 <a id="art-23"></a>
 
 Le contrat n’oblige pas celle des parties qui, au moment de le conclure, était dans une erreur essentielle.
 
-###### l’erreur
-
-##### 2. Cas d’erreur
+###### 2. Cas d’erreur
 
 ###### Art. 24 <a id="art-24"></a>
 
@@ -252,7 +265,7 @@ Le contrat n’oblige pas celle des parties qui, au moment de le conclure, étai
 
 <sup>3</sup> De simples erreurs de calcul n’infirment pas la validité du contrat; elles doivent être corrigées.
 
-##### 3. Action contraire aux règles de la bonne foi
+###### 3. Action contraire aux règles de la bonne foi
 
 ###### Art. 25 <a id="art-25"></a>
 
@@ -260,7 +273,7 @@ Le contrat n’oblige pas celle des parties qui, au moment de le conclure, étai
 
 <sup>2</sup> Elle reste notamment obligée par le contrat qu’elle entendait faire, si l’autre partie se déclare prête à l’exécuter.
 
-##### 4. Erreur commise par négligence
+###### 4. Erreur commise par négligence
 
 ###### Art. 26 <a id="art-26"></a>
 
@@ -268,23 +281,23 @@ Le contrat n’oblige pas celle des parties qui, au moment de le conclure, étai
 
 <sup>2</sup> Le juge peut, si l’équité l’exige, allouer des dommages-intérêts plus considérables à la partie lésée.
 
-##### 5. Erreur d’un intermédiaire
+###### 5. Erreur d’un intermédiaire
 
 ###### Art. 27 <a id="art-27"></a>
 
 Les règles concernant l’erreur s’appliquent par analogie, lorsque la volonté d’une des parties a été inexactement transmise par un messager ou quelque autre intermédiaire.
 
-#### II. Dol
+###### II. Dol
 
-##### Art. 28 <a id="art-28"></a>
+###### Art. 28 <a id="art-28"></a>
 
 <sup>1</sup> La partie induite à contracter par le dol de l’autre n’est pas obligée, même si son erreur n’est pas essentielle.
 
 <sup>2</sup> La partie qui est victime du dol d’un tiers demeure obligée, à moins que l’autre partie n’ait connu ou dût connaître le dol lors de la conclusion du contrat.
 
-#### III. Crainte fondée
+###### III. Crainte fondée
 
-##### 1. Conclusion du contrat
+###### 1. Conclusion du contrat
 
 ###### Art. 29 <a id="art-29"></a>
 
@@ -292,7 +305,7 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>2</sup> Lorsque les menaces sont le fait d’un tiers et que l’autre partie ne les a ni connues, ni dû connaître, celui des contractants qui en est victime et qui veut se départir du contrat est tenu d’indemniser l’autre si l’équité l’exige.
 
-##### 2. Eléments de la crainte fondée
+###### 2. Eléments de la crainte fondée
 
 ###### Art. 30 <a id="art-30"></a>
 
@@ -300,9 +313,9 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>2</sup> La crainte de voir invoquer un droit ne peut être prise en considération que si la gêne de la partie menacée a été exploitée pour extorquer à celle-ci des avantages excessifs.
 
-#### IV. Vice du consentement couvert par la ratification du contrat
+###### IV. Vice du consentement couvert par la ratification du contrat
 
-##### Art. 31 <a id="art-31"></a>
+###### Art. 31 <a id="art-31"></a>
 
 <sup>1</sup> Le contrat entaché d’erreur ou de dol, ou conclu sous l’empire d’une crainte fondée, est tenu pour ratifié lorsque la partie qu’il n’oblige point a laissé s’écouler une année sans déclarer à l’autre sa résolution de ne pas le maintenir, ou sans répéter ce qu’elle a payé.
 
@@ -310,11 +323,11 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>3</sup> La ratification d’un contrat entaché de dol ou conclu sous l’empire d’une crainte fondée n’implique pas nécessairement la renonciation au droit de demander des dommages-intérêts.
 
-### G. Représentation
+##### G. Représentation
 
-#### I. En vertu de pouvoirs
+###### I. En vertu de pouvoirs
 
-##### 1. En général
+###### 1. En général
 
 ###### a. Effets de la représentation
 
@@ -336,7 +349,7 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>3</sup> Si les pouvoirs ont été portés par le représenté à la connaissance d’un tiers, leur étendue est déterminée envers ce dernier par les termes de la communication qui lui a été faite.
 
-##### 2. Pouvoirs découlant d’un acte juridique
+###### 2. Pouvoirs découlant d’un acte juridique
 
 ###### a. Restriction et révocation
 
@@ -348,7 +361,7 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>3</sup> Lorsque le représenté a fait connaître, soit en termes exprès, soit par ses actes, les pouvoirs qu’il a conférés, il ne peut en opposer aux tiers de bonne foi la révocation totale ou partielle que s’il a fait connaître également cette révocation.
 
-[^art_34-1]: Nouvelle teneur selon le ch. II art. 1er ch. 1 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_34-1]: Nouvelle teneur selon le ch. II art. 1er ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
 ###### b. Effets du décès, de l’incapacité, etc.
 
@@ -372,13 +385,13 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 ###### Art. 37 <a id="art-37"></a>
 
-<sup>1</sup> Aussi longtemps que le représentant n’a pas connaissance de l’ex-tinction de ses pouvoirs, le représenté ou ses ayants cause deviennent par son fait créanciers ou débiteurs comme si les pouvoirs existaient encore.
+<sup>1</sup> Aussi longtemps que le représentant n’a pas connaissance de l’extinction de ses pouvoirs, le représenté ou ses ayants cause deviennent par son fait créanciers ou débiteurs comme si les pouvoirs existaient encore.
 
 <sup>2</sup> Sont exceptés les cas dans lesquels des tiers ont su que les pouvoirs avaient pris fin.
 
-#### II. En l’absence de pouvoirs
+###### II. En l’absence de pouvoirs
 
-##### 1. Ratification
+###### 1. Ratification
 
 ###### Art. 38 <a id="art-38"></a>
 
@@ -386,27 +399,27 @@ Les règles concernant l’erreur s’appliquent par analogie, lorsque la volont
 
 <sup>2</sup> L’autre partie a le droit d’exiger que le représenté déclare, dans un délai convenable, s’il ratifie ou non le contrat; elle cesse d’être liée, faute de ratification dans ce délai.
 
-##### 2. A défaut de ratification
+###### 2. A défaut de ratification
 
 ###### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Si la ratification est refusée expressément ou tacitement, celui qui a pris la qualité de représentant peut être actionné en réparation du pré-judice résultant de l’invalidité du contrat, à moins qu’il ne prouve que l’autre partie a connu ou dû connaître l’absence de pouvoirs.
+<sup>1</sup> Si la ratification est refusée expressément ou tacitement, celui qui a pris la qualité de représentant peut être actionné en réparation du préjudice résultant de l’invalidité du contrat, à moins qu’il ne prouve que l’autre partie a connu ou dû connaître l’absence de pouvoirs.
 
 <sup>2</sup> En cas de faute du représentant, le juge peut, si l’équité l’exige, le condamner à des dommages-intérêts plus considérables.
 
 <sup>3</sup> L’action fondée sur l’enrichissement illégitime subsiste dans tous les cas.
 
-#### III. Dispositions spéciales réservées
+###### III. Dispositions spéciales réservées
 
-##### Art. 40 <a id="art-40"></a>
+###### Art. 40 <a id="art-40"></a>
 
-Sont réservées les dispositions spéciales sur les pouvoirs des représentants et organes de sociétés, ainsi que des fondés de procuration et au-tres mandataires commerciaux.
+Sont réservées les dispositions spéciales sur les pouvoirs des représentants et organes de sociétés, ainsi que des fondés de procuration et autres mandataires commerciaux.
 
-### H. Droit de révocation en matière de démarchage à domicile ou de contrats semblables
+##### H. Droit de révocation en matière de démarchage à domicile ou de contrats semblables
 
-#### I. Champ d’application
+###### I. Champ d’application
 
-##### Art. 40a [^art_40a-1] <a id="art-40a"></a>
+###### Art. 40*a*[^art_40a-1] <a id="art-40a"></a>
 
 <sup>1</sup> Les dispositions ci-après sont applicables aux contrats portant sur des choses mobilières ou des services destinés à un usage personnel ou familial du client si:
 
@@ -415,13 +428,13 @@ Sont réservées les dispositions spéciales sur les pouvoirs des représentants
 
 <sup>2</sup> Ces dispositions ne sont pas applicables aux contrats d’assurance.
 
-<sup>3</sup> En cas de modification importante du pouvoir d’achat de la monnaie, le Conseil fédéral adapte en conséquence le montant indiqué au 1<sup>er</sup> alinéa, lettre b.
+<sup>3</sup> En cas de modification importante du pouvoir d’achat de la monnaie, le Conseil fédéral adapte en conséquence le montant indiqué au 1er alinéa, lettre b.
 
 [^art_40a-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 846 848; FF 1986 II 360).
 
-#### II. Principe
+###### II. Principe
 
-##### Art. 40b [^art_40b-1] <a id="art-40b"></a>
+###### Art. 40*b*[^art_40b-1] <a id="art-40b"></a>
 
 L’acquéreur peut révoquer son offre ou son acceptation s’il a été invité à prendre un engagement:
 
@@ -432,9 +445,9 @@ L’acquéreur peut révoquer son offre ou son acceptation s’il a été invit�
 [^art_40b-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 846 848; FF 1986 II 360).
 [^art_40b-2]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3120 3121; FF 1993 I 757).
 
-#### III. Exceptions
+###### III. Exceptions
 
-##### Art. 40c [^art_40c-1] <a id="art-40c"></a>
+###### Art. 40*c*[^art_40c-1] <a id="art-40c"></a>
 
 L’acquéreur ne peut invoquer son droit de révocation:
 
@@ -443,9 +456,9 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 [^art_40c-1]: Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 846; FF 1986 II 360). Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3120 3121; FF 1993 I 757).
 
-#### IV. Obligation d’informer
+###### IV. Obligation d’informer
 
-##### Art. 40d [^art_40d-1] <a id="art-40d"></a>
+###### Art. 40*d*[^art_40d-1] <a id="art-40d"></a>
 
 <sup>1</sup> Le fournisseur doit, par écrit, informer l’acquéreur de son droit de révocation, de la forme et du délai à observer pour le faire valoir, et lui communiquer son adresse.
 
@@ -455,28 +468,28 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 [^art_40d-1]: Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 846; FF 1986 II 360). Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3120 3121; FF 1993 I 757).
 
-#### V. Révocation
+###### V. Révocation
 
-##### 1. Forme et délai
+###### 1. Forme et délai
 
-###### Art. 40e [^art_40e-1] <a id="art-40e"></a>
+###### Art. 40*e*[^art_40e-1] <a id="art-40e"></a>
 
 <sup>1</sup> L’acquéreur communique sa révocation par écrit au fournisseur.
 
 <sup>2</sup> Le délai de révocation est de sept jours et commence à courir dès que l’acquéreur:
 
 - a. A proposé ou accepté le contrat et
-- b. A eu connaissance des informations prévues à l’article 40d.
+- b. A eu connaissance des informations prévues à l’article 40*d*.
 
-<sup>3</sup> La preuve du moment où l’acquéreur a eu connaissance des informations prévues à l’article 40d incombe au fournisseur.
+<sup>3</sup> La preuve du moment où l’acquéreur a eu connaissance des informations prévues à l’article 40*d* incombe au fournisseur.
 
 <sup>4</sup> Le délai est respecté si l’avis de révocation est remis à la poste le septième jour.
 
 [^art_40e-1]: Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 846; FF 1986 II 360). Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3120 3121; FF 1993 I 757).
 
-##### 2. Conséquences
+###### 2. Conséquences
 
-###### Art. 40f [^art_40f-1] <a id="art-40f"></a>
+###### Art. 40*f*[^art_40f-1] <a id="art-40f"></a>
 
 <sup>1</sup> Si l’acquéreur a révoqué le contrat, les parties doivent rembourser les prestations reçues.
 
@@ -488,47 +501,47 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 [^art_40f-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 846 848; FF 1986 II 360).
 
-## Chapitre II: Des obligations résultant d’actes illicites
+#### Chapitre II: Des obligations résultant d’actes illicites
 
-### A. Principes généraux
+##### A. Principes généraux
 
-#### I. Conditions de la responsabilité
+###### I. Conditions de la responsabilité
 
-##### Art. 41 <a id="art-41"></a>
+###### Art. 41 <a id="art-41"></a>
 
 <sup>1</sup> Celui qui cause, d’une manière illicite, un dommage à autrui, soit intentionnellement, soit par négligence ou imprudence, est tenu de le réparer.
 
 <sup>2</sup> Celui qui cause intentionnellement un dommage à autrui par des faits contraires aux moeurs est également tenu de le réparer.
 
-#### II. Fixation du dommage
+###### II. Fixation du dommage
 
-##### Art. 42 <a id="art-42"></a>
+###### Art. 42 <a id="art-42"></a>
 
 <sup>1</sup> La preuve du dommage incombe au demandeur.
 
 <sup>2</sup> Lorsque le montant exact du dommage ne peut être établi, le juge le détermine équitablement en considération du cours ordinaire des choses et des mesures prises par la partie lésée.
 
-#### III. Fixation de l’indemnité
+###### III. Fixation de l’indemnité
 
-##### Art. 43 <a id="art-43"></a>
+###### Art. 43 <a id="art-43"></a>
 
 <sup>1</sup> Le juge détermine le mode ainsi que l’étendue de la réparation, d’après les circonstances et la gravité de la faute.
 
 <sup>2</sup> Des dommages-intérêts ne peuvent être alloués sous forme de rente que si le débiteur est en même temps astreint à fournir des sûretés.
 
-#### IV. Réduction de l’indemnité
+###### IV. Réduction de l’indemnité
 
-##### Art. 44 <a id="art-44"></a>
+###### Art. 44 <a id="art-44"></a>
 
 <sup>1</sup> Le juge peut réduire les dommages-intérêts, ou même n’en point allouer, lorsque la partie lésée a consenti à la lésion ou lorsque des faits dont elle est responsable ont contribué à créer le dommage, à l’augmenter, ou qu’ils ont aggravé la situation du débiteur.
 
 <sup>2</sup> Lorsque le préjudice n’a été cause ni intentionnellement ni par l’effet d’une grave négligence ou imprudence, et que sa réparation exposerait le débiteur à la gène, le juge peut équitablement réduire les dommages-intérêts.
 
-#### V. Cas particuliers
+###### V. Cas particuliers
 
-##### 1. Mort d’homme et lésions corporelles
+###### 1. Mort d’homme et lésions corporelles
 
-###### a. Dommagesintérêts en cas de mort
+###### a. Dommages-intérêts en cas de mort
 
 ###### Art. 45 <a id="art-45"></a>
 
@@ -538,7 +551,7 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 <sup>3</sup> Lorsque, par suite de la mort, d’autres personnes ont été privées de leur soutien, il y a également lieu de les indemniser de cette perte.
 
-###### b. Dommagesintérêts en cas de lésions corporelles
+###### b. Dommages-intérêts en cas de lésions corporelles
 
 ###### Art. 46 <a id="art-46"></a>
 
@@ -552,13 +565,13 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 Le juge peut, en tenant compte de circonstances particulières, allouer à la victime de lésions corporelles ou, en cas de mort d’homme, à la famille une indemnité équitable à titre de réparation morale.
 
-##### 2. ...
+###### 2. ...
 
 ###### Art. 48[^art_48-1] <a id="art-48"></a>
 
 [^art_48-1]: Abrogé par l’art. 21 al. 1 de la LF du 30 sept. 1943 sur la concurrence déloyale [RS 2 945]
 
-##### 3. Atteinte à la personnalité
+###### 3. Atteinte à la personnalité
 
 ###### Art 49[^art_49-1] <a id="art-49"></a>
 
@@ -569,19 +582,19 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 [^art_49-1]: Nouvelle teneur selon le ch. II 1 de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
 [^art_49-2]: Dans le texte allemand «... und diese nicht anders wiedergutgemacht worden ist» et dans le texte italien «... e questa non sia stata riparata in altro modo...» (... et que le préjudice subi n’ait pas été réparé autrement...).
 
-#### VI. Responsabilité générale
+###### VI. Responsabilité générale
 
-##### 1. En cas d’acte illicite
+###### 1. En cas d’acte illicite
 
 ###### Art. 50 <a id="art-50"></a>
 
 <sup>1</sup> Lorsque plusieurs ont causé ensemble un dommage, ils sont tenus solidairement de le réparer, sans qu’il y ait lieu de distinguer entre l’instigateur, l’auteur principal et le complice.
 
-<sup>2</sup> Le juge appréciera s’ils ont un droit de recours les uns contre les au-tres et déterminera, le cas échéant, l’étendue de ce recours.
+<sup>2</sup> Le juge appréciera s’ils ont un droit de recours les uns contre les autres et déterminera, le cas échéant, l’étendue de ce recours.
 
 <sup>3</sup> Le receleur n’est tenu du dommage qu’autant qu’il a reçu une part du gain ou causé un préjudice par le fait de sa coopération.
 
-##### 2. Concours de diverses causes de dommage
+###### 2. Concours de diverses causes de dommage
 
 ###### Art. 51 <a id="art-51"></a>
 
@@ -589,9 +602,9 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>2</sup> Le dommage est, dans la règle, supporté en première ligne par celle des personnes responsables dont l’acte illicite l’a déterminé et, en dernier lieu, par celle qui, sans qu’il y ait faute de sa part ni obligation contractuelle, en est tenue aux termes de la loi.
 
-#### VII. Légitime défense, cas de nécessité, usage autorisé de la force
+###### VII. Légitime défense, cas de nécessité, usage autorisé de la force
 
-##### Art. 52 <a id="art-52"></a>
+###### Art. 52 <a id="art-52"></a>
 
 <sup>1</sup> En cas de légitime défense, il n’est pas dû de réparation pour le dommage causé à la personne ou aux biens de l’agresseur.
 
@@ -599,37 +612,37 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>3</sup> Celui qui recourt à la force pour protéger ses droits ne doit aucune réparation, si, d’après les circonstances, l’intervention de l’autorité ne pouvait être obtenue en temps utile et s’il n’existait pas d’autre moyen d’empêcher que ces droits ne fussent perdus ou en fût rendu beaucoup plus difficile.
 
-#### VIII. Relation entre droit civil et droit pénal
+###### VIII. Relation entre droit civil et droit pénal
 
-##### Art. 53 <a id="art-53"></a>
+###### Art. 53 <a id="art-53"></a>
 
 <sup>1</sup> Le juge n’est point lié par les dispositions du droit criminel en matière d’imputabilité, ni par l’acquittement prononcé au pénal, pour décider s’il y a eu faute commise ou si l’auteur de l’acte illicite était capable de discernement.
 
 <sup>2</sup> Le jugement pénal ne lie pas davantage le juge civil en ce qui concerne l’appréciation de la faute et la fixation du dommage.
 
-### B. Responsabilité des personnes incapables de discernement
+##### B. Responsabilité des personnes incapables de discernement
 
-#### Art. 54 <a id="art-54"></a>
+###### Art. 54 <a id="art-54"></a>
 
 <sup>1</sup> Si l’équité l’exige, le juge peut condamner une personne même incapable de discernement à la réparation totale ou partielle du dommage qu’elle a causé.
 
 <sup>2</sup> Celui qui a été frappé d’une incapacité passagère de discernement est tenu de réparer le dommage qu’il a causé dans cet état, s’il ne prouve qu’il y a été mis sans sa faute.
 
-### C. Responsabilité de l’employeur
+##### C. Responsabilité de l’employeur
 
-#### Art. 55 <a id="art-55"></a>
+###### Art. 55 <a id="art-55"></a>
 
 <sup>1</sup> L employeur est responsable du dommage causé par ses travailleurs ou ses autres auxiliaires dans l’accomplissement de leur travail, s’il ne prouve qu’il a pris tous les soins commandés par les circonstances pour détourner un dommage de ce genre ou que sa diligence n’eût pas empêché le dommage de se produire.[^art_55-1]
 
 <sup>2</sup> L’employeur a son recours contre la personne qui a causé le préjudice, en tant qu’elle est responsable du dommage.
 
-[^art_55-1]: Nouvelle teneur selon le ch. II art. 1er ch. 2 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_55-1]: Nouvelle teneur selon le ch. II art. 1er ch. 2 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
-### D. Responsabilité du détenteur d’animaux
+##### D. Responsabilité du détenteur d’animaux
 
-#### I. Dommagesintérêts
+###### I. Dommages-intérêts
 
-##### Art. 56 <a id="art-56"></a>
+###### Art. 56 <a id="art-56"></a>
 
 <sup>1</sup> En cas de dommage causé par un animal, la personne qui le détient est responsable, si elle ne prouve qu’elle l’a gardé et surveillé avec toute l’attention commandée par les circonstances ou que sa diligence n’eût pas empêché le dommage de se produire.
 
@@ -639,35 +652,35 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 [^art_56-1]: Abrogé par l’art. 27 ch. 3 de la loi du 20 juin 1986 sur la chasse (RS 922.0).
 
-#### II. Droit de s’emparer des animaux
+###### II. Droit de s’emparer des animaux
 
-##### Art. 57 <a id="art-57"></a>
+###### Art. 57 <a id="art-57"></a>
 
 <sup>1</sup> Le possesseur d’un immeuble a le droit de s’emparer des animaux appartenant à autrui qui causent du dommage sur cet immeuble, et de les retenir en garantie de l’indemnité qui peut lui être due; il a même le droit de les tuer, si cette mesure est justifiée par les circonstances.
 
 <sup>2</sup> Il est toutefois tenu d’aviser sans retard le propriétaire des animaux, et, s’il ne le connaît pas, de prendre les mesures nécessaires pour le découvrir.
 
-### E. Responsabilité pour des bâtiments et autres ouvrages
+##### E. Responsabilité pour des bâtiments et autres ouvrages
 
-#### I. Dommagesintérêts
+###### I. Dommages-intérêts
 
-##### Art. 58 <a id="art-58"></a>
+###### Art. 58 <a id="art-58"></a>
 
-<sup>1</sup> Le propriétaire d’un bâtiment ou de tout autre ouvrage répond du dommage causé par des vices de construction ou par le défaut d’entre-tien.
+<sup>1</sup> Le propriétaire d’un bâtiment ou de tout autre ouvrage répond du dommage causé par des vices de construction ou par le défaut d’entretien.
 
 <sup>2</sup> Est réservé son recours contre les personnes responsables envers lui de ce chef.
 
-#### II. Mesures de sûreté
+###### II. Mesures de sûreté
 
-##### Art. 59 <a id="art-59"></a>
+###### Art. 59 <a id="art-59"></a>
 
 <sup>1</sup> Celui qui est menacé d’un dommage provenant du bâtiment ou de l’ouvrage d’autrui a le droit d’exiger du propriétaire que celui-ci prenne les mesures nécessaires pour écarter le danger.
 
 <sup>2</sup> Sont réservés les règlements de police concernant la protection des personnes et des propriétés.
 
-### F. Prescription
+##### F. Prescription
 
-#### Art. 60 <a id="art-60"></a>
+###### Art. 60 <a id="art-60"></a>
 
 <sup>1</sup> L’action en dommages-intérêts ou en paiement d’une somme d’argent à titre de réparation morale se prescrit par un an à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne qui en est l’auteur, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
 
@@ -675,29 +688,29 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>3</sup> Si l’acte illicite a donné naissance à une créance contre la partie lésée, celle-ci peut en refuser le paiement lors même que son droit d’exiger la réparation du dommage serait atteint par la prescription.
 
-### G. Responsabilité des fonctionnaires et employés publics
+##### G. Responsabilité des fonctionnaires et employés publics
 
-#### Art. 61 <a id="art-61"></a>
+###### Art. 61 <a id="art-61"></a>
 
 <sup>1</sup> La législation fédérale ou cantonale peut déroger aux dispositions du présent chapitre, en ce qui concerne la responsabilité encourue par des fonctionnaires et employés publics pour le dommage ou le tort moral qu’ils causent dans l’exercice de leur charge.
 
 <sup>2</sup> Les lois cantonales ne peuvent déroger aux dispositions du présent chapitre, s’il s’agit d’actes commis par des fonctionnaires ou des employés publics et se rattachant à l’exercice d’une industrie.
 
-## Chapitre III: Des obligations résultant de l’enrichissement illégitime
+#### Chapitre III: Des obligations résultant de l’enrichissement illégitime
 
-### A. Conditions
+##### A. Conditions
 
-#### I. En général
+###### I. En général
 
-##### Art. 62 <a id="art-62"></a>
+###### Art. 62 <a id="art-62"></a>
 
 <sup>1</sup> Celui qui, sans cause légitime, s’est enrichi aux dépens d’autrui, est tenu à restitution.
 
 <sup>2</sup> La restitution est due, en particulier, de ce qui a été reçu sans cause valable, en vertu d’une cause qui ne s’est pas réalisée, ou d’une cause qui a cessé d’exister.
 
-#### II. Paiement de l’indu
+###### II. Paiement de l’indu
 
-##### Art. 63 <a id="art-63"></a>
+###### Art. 63 <a id="art-63"></a>
 
 <sup>1</sup> Celui qui a payé volontairement ce qu’il ne devait pas ne peut le répéter s’il ne prouve qu’il a payé en croyant, par erreur, qu’il devait ce qu’il a payé.
 
@@ -707,49 +720,51 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 [^art_63-1]: RS 281.1
 
-### B. Etendue de la restitution
+##### B. Etendue de la restitution
 
-#### I. Obligation du défendeur
+###### I. Obligation du défendeur
 
-##### Art. 64 <a id="art-64"></a>
+###### Art. 64 <a id="art-64"></a>
 
 Il n’y a pas lieu à restitution, dans la mesure où celui qui a reçu indûment établit qu’il n’est plus enrichi lors de la répétition; à moins cependant qu’il ne se soit dessaisi de mauvaise foi de ce qu’il a reçu ou qu’il n’ait dû savoir, en se dessaisissant, qu’il pouvait être tenu à restituer.
 
-#### II. Droits résultant des impenses
+###### II. Droits résultant des impenses
 
-##### Art. 65 <a id="art-65"></a>
+###### Art. 65 <a id="art-65"></a>
 
 <sup>1</sup> Le défendeur a droit au remboursement de ses impenses nécessaires ou utiles; néanmoins, s’il était déjà de mauvaise foi lors de la réception, les impenses utiles ne lui sont remboursées que jusqu’à concurrence de la plus-value existant encore au moment de la restitution.
 
 <sup>2</sup> Les autres impenses ne lui donnent droit à aucune indemnité, mais il a la faculté d’enlever, avant toute restitution, ce qu’il a uni à la chose et qui en peut être séparé sans dommage pour elle, si le demandeur ne lui offre la contre-valeur de ses impenses.
 
-### C. Répétition exclue
+##### C. Répétition exclue
 
-#### Art. 66 <a id="art-66"></a>
+###### Art. 66 <a id="art-66"></a>
 
 Il n’y a pas lieu à répétition de ce qui a été donné en vue d’atteindre un but illicite ou contraire aux moeurs.
 
-### D. Prescription
+##### D. Prescription
 
-#### Art. 67 <a id="art-67"></a>
+###### Art. 67 <a id="art-67"></a>
 
 <sup>1</sup> L’action pour cause d’enrichissement illégitime se prescrit par un an à compter du jour où la partie lésée a eu connaissance de son droit de répétition, et, dans tous les cas, par dix ans dès la naissance de ce droit.
 
 <sup>2</sup> Si l’enrichissement consiste en une créance contre la partie lésée, celle-ci peut en refuser le paiement lors même que ses droits seraient atteints par la prescription.
 
-## Titre deuxième: De l’effet des obligations Chapitre premier: De l’exécution des obligations
+### Titre deuxième: De l’effet des obligations
 
-### A. Principes généraux
+#### Chapitre premier: De l’exécution des obligations
 
-#### I. Exécution par le débiteur luimême
+##### A. Principes généraux
 
-##### Art. 68 <a id="art-68"></a>
+###### I. Exécution par le débiteur lui-même
 
-Le débiteur est tenu d’exécuter personnellement son obligation que si le créancier a intérêt à ce qu’elle soit exécutée par le débiteur luimême.
+###### Art. 68 <a id="art-68"></a>
 
-#### II. Objet de l’exécution
+Le débiteur est tenu d’exécuter personnellement son obligation que si le créancier a intérêt à ce qu’elle soit exécutée par le débiteur lui-même.
 
-##### 1. Paiement partiel
+###### II. Objet de l’exécution
+
+###### 1. Paiement partiel
 
 ###### Art. 69 <a id="art-69"></a>
 
@@ -757,7 +772,7 @@ Le débiteur est tenu d’exécuter personnellement son obligation que si le cr�
 
 <sup>2</sup> Si le créancier accepte un paiement partiel, le débiteur ne peut refuser d’acquitter la partie reconnue de la dette.
 
-##### 2. Obligation indivisible
+###### 2. Obligation indivisible
 
 ###### Art. 70 <a id="art-70"></a>
 
@@ -767,7 +782,7 @@ Le débiteur est tenu d’exécuter personnellement son obligation que si le cr�
 
 <sup>3</sup> A moins que le contraire ne résulte des circonstances, le débiteur qui a payé a un recours contre ses codébiteurs pour leur part et portion et il est subrogé dans cette mesure aux droits du créancier.
 
-##### 3. Dette d’une chose indétermi-
+###### 3. Dette d’une chose indéterminée
 
 ###### Art. 71 <a id="art-71"></a>
 
@@ -775,13 +790,13 @@ Le débiteur est tenu d’exécuter personnellement son obligation que si le cr�
 
 <sup>2</sup> Toutefois, le débiteur ne peut offrir une chose de qualité inférieure à la qualité moyenne.
 
-##### 4. Obligations alternatives
+###### 4. Obligations alternatives
 
 ###### Art. 72 <a id="art-72"></a>
 
 Si le contraire ne résulte de l’affaire, le choix appartient au débiteur lorsque son obligation s’étend à plusieurs prestations mais qu’il ne peut être tenu que de l’une d’elles.
 
-##### 5. Intérêts
+###### 5. Intérêts
 
 ###### Art. 73 <a id="art-73"></a>
 
@@ -789,9 +804,9 @@ Si le contraire ne résulte de l’affaire, le choix appartient au débiteur lor
 
 <sup>2</sup> La répression des abus en matière d’intérêt conventionnel est réservée au droit public.
 
-### B. Lieu de l’exécution
+##### B. Lieu de l’exécution
 
-#### Art. 74 <a id="art-74"></a>
+###### Art. 74 <a id="art-74"></a>
 
 <sup>1</sup> Le lieu où l’obligation doit être exécutée est déterminé par la volonté expresse ou présumée des parties.
 
@@ -803,23 +818,25 @@ Si le contraire ne résulte de l’affaire, le choix appartient au débiteur lor
 
 <sup>3</sup> Si l’exécution d’une obligation qui devait être acquittée au domicile du créancier est notablement aggravée par le fait que le créancier a changé de domicile depuis que l’obligation a pris naissance, l’exécution peut avoir lieu valablement en son domicile primitif.
 
-### C. Epoque de l’exécution
+##### C. Epoque de l’exécution
 
-#### I. Obligations sans terme
+###### I. Obligations sans terme
 
-##### Art. 75 <a id="art-75"></a>
+###### Art. 75 <a id="art-75"></a>
 
 A défaut de terme stipulé ou résultant de la nature de l’affaire, l’obligation peut être exécutée et l’exécution peut en être exigée immédiatement.
 
-#### II. Obligations à terme
+###### II. Obligations à terme
 
-##### Art. 76 <a id="art-76"></a>
+###### 1. Termes mensuels
+
+###### Art. 76 <a id="art-76"></a>
 
 <sup>1</sup> Le terme fixé pour l’exécution au commencement ou à la fin d’un mois s’entend du premier ou du dernier jour du mois.
 
 <sup>2</sup> Le terme fixé au milieu d’un mois s’entend du quinze de ce mois.
 
-##### 2. Autres termes
+###### 2. Autres termes
 
 ###### Art. 77 <a id="art-77"></a>
 
@@ -828,14 +845,13 @@ A défaut de terme stipulé ou résultant de la nature de l’affaire, l’oblig
 - 1. Si le délai est fixé par jours, la dette est échue le dernier jour du délai, celui de la conclusion du contrat n’étant pas compté; s’il est de huit ou de quinze jours, il signifie non pas une ou deux semaines, mais huit ou quinze jours pleins;
 - 2. Si le délai est fixé par semaines, la dette est échue le jour qui, dans la dernière semaine, correspond par son nom au jour de la conclusion du contrat;
 - 3. Si le délai est fixé par mois ou par un laps de temps comprenant plusieurs mois (année, semestre, trimestre), la dette est échue le jour qui, dans le dernier mois, correspond par son quantième au jour de la conclusion du contrat; s’il n’y a pas, dans le dernier mois, de jour correspondant l’obligation s’exécute le dernier jour dudit mois.
-
-L’expression «demi-mois» équivaut à un délai de quinze jours; si le délai est d’un ou plusieurs mois et d’un demi-mois, les quinze jours sont comptés en dernier lieu.
+- L’expression «demi-mois» équivaut à un délai de quinze jours; si le délai est d’un ou plusieurs mois et d’un demi-mois, les quinze jours sont comptés en dernier lieu.
 
 <sup>2</sup> Ces règles sont également applicables si le délai court à partir d’une époque autre que celle de la conclusion du contrat.
 
 <sup>3</sup> Lorsqu’une obligation doit être exécutée au cours d’un certain laps de temps, le débiteur est tenu de s’acquitter avant l’expiration du délai fixé.
 
-##### 3. Dimanche et jours fériés
+###### 3. Dimanche et jours fériés
 
 ###### Art. 78 <a id="art-78"></a>
 
@@ -845,35 +861,35 @@ L’expression «demi-mois» équivaut à un délai de quinze jours; si le déla
 
 [^art_78-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1er de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
 
-#### III. Heures consacrées aux af-
+###### III. Heures consacrées aux affaires
 
-##### Art. 79 <a id="art-79"></a>
+###### Art. 79 <a id="art-79"></a>
 
 L’exécution a lieu et doit être acceptée, le jour de l’échéance, pendant les heures habituellement consacrées aux affaires.
 
-#### IV. Prolongation du terme
+###### IV. Prolongation du terme
 
-##### Art. 80 <a id="art-80"></a>
+###### Art. 80 <a id="art-80"></a>
 
 En cas de prolongation du terme convenu pour l’exécution, le nouveau délai court, sauf stipulation contraire, à partir du premier jour qui suit l’expiration du précédent délai.
 
-#### V. Exécution anticipée
+###### V. Exécution anticipée
 
-##### Art. 81 <a id="art-81"></a>
+###### Art. 81 <a id="art-81"></a>
 
 <sup>1</sup> Le débiteur peut exécuter son obligation avant l’échéance, si l’intention contraire des parties ne ressort ni des clauses ou de la nature du contrat, ni des circonstances.
 
 <sup>2</sup> Il n’a toutefois le droit de déduire un escompte que s’il y est autorisé par la convention ou l’usage.
 
-#### VI. Dans les contrats bilatéraux
+###### VI. Dans les contrats bilatéraux
 
-##### 1. Mode de l’exécution
+###### 1. Mode de l’exécution
 
 ###### Art. 82 <a id="art-82"></a>
 
 Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté ou offrir d’exécuter sa propre obligation, à moins qu’il ne soit au bénéfice d’un terme d’après les clauses ou la nature du contrat.
 
-##### 2. Résiliation unilatérale en cas d’insolvabilité
+###### 2. Résiliation unilatérale en cas d’insolvabilité
 
 ###### Art. 83 <a id="art-83"></a>
 
@@ -881,11 +897,11 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>2</sup> Elle peut se départir du contrat si cette garantie ne lui est pas fournie, à sa requête, dans un délai convenable.
 
-### D. Du paiement
+##### D. Du paiement
 
-#### I. Monnaie du pays
+###### I. Monnaie du pays
 
-##### Art. 84[^art_84-1] <a id="art-84"></a>
+###### Art. 84[^art_84-1] <a id="art-84"></a>
 
 <sup>1</sup> Le paiement d’une dette qui a pour objet une somme d’argent se fait en moyens de paiement ayant cours légal dans la monnaie due.
 
@@ -893,9 +909,9 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 [^art_84-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
 
-#### II. Imputation
+###### II. Imputation
 
-##### 1. En cas de
+###### 1. En cas de paiement partiel
 
 ###### Art. 85 <a id="art-85"></a>
 
@@ -903,7 +919,7 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>2</sup> Si le créancier a reçu pour une fraction de la créance des cautionnements, gages ou autres sûretés, le débiteur n’a pas le droit d’imputer un paiement partiel sur la fraction garantie ou mieux garantie de la créance.
 
-##### 2. S’il y a plusieurs dettes
+###### 2. S’il y a plusieurs dettes
 
 ###### a. D’après la déclaration du débiteur ou du créancier
 
@@ -923,9 +939,9 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>3</sup> Si aucune des dettes n’est échue, l’imputation se fait sur celle qui présente le moins de garanties pour le créancier.
 
-#### III. Quittance en remise du titre
+###### III. Quittance en remise du titre
 
-##### 1. Droit de les exiger
+###### 1. Droit de les exiger
 
 ###### Art. 88 <a id="art-88"></a>
 
@@ -933,7 +949,7 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>2</sup> Si le paiement n’est pas intégral ou si le titre confère d’autres droits au créancier, le débiteur peut seulement exiger une quittance et la mention du paiement sur le titre.
 
-##### 2. Effets
+###### 2. Effets
 
 ###### Art. 89 <a id="art-89"></a>
 
@@ -943,25 +959,25 @@ Celui qui poursuit l’exécution d’un contrat bilatéral doit avoir exécuté
 
 <sup>3</sup> La remise du titre au débiteur fait présumer l’extinction de la dette.
 
-##### 3. Impossibilité de remettre le titre
+###### 3. Impossibilité de remettre le titre
 
 ###### Art. 90 <a id="art-90"></a>
 
 <sup>1</sup> Si le créancier prétend avoir perdu son titre, le débiteur qui paie peut l’obliger à lui délivrer une déclaration authentique, ou dûment légalisée, constatant l’annulation du titre et l’extinction de la dette.
 
-<sup>2</sup> Sont réservées les dispositions concernant l’annulation de papiersvaleurs.
+<sup>2</sup> Sont réservées les dispositions concernant l’annulation de papiers-valeurs.
 
-### E. Demeure du créancier
+##### E. Demeure du créancier
 
-#### I. Conditions
+###### I. Conditions
 
-##### Art. 91 <a id="art-91"></a>
+###### Art. 91 <a id="art-91"></a>
 
 Le créancier est en demeure lorsqu’il refuse sans motif légitime d’accepter la prestation qui lui est régulièrement offerte, ou d’accomplir les actes préparatoires qui lui incombent et sans lesquels le débiteur ne peut exécuter son obligation.
 
-#### II. Effets
+###### II. Effets
 
-##### 1. Quand l’objet de l’obligation consiste en une chose
+###### 1. Quand l’objet de l’obligation consiste en une chose
 
 ###### a. Droit de consigner
 
@@ -969,7 +985,7 @@ Le créancier est en demeure lorsqu’il refuse sans motif légitime d’accepte
 
 <sup>1</sup> Lorsque le créancier est en demeure, le débiteur a le droit de consigner la chose aux frais et risques du créancier et de se libérer ainsi de son obligation.
 
-<sup>2</sup> Le juge décide du lieu de la consignation; toutefois les marchandises peuvent, même sans décision du juge, être consignées dans un entre-pôt.[^art_92-1]
+<sup>2</sup> Le juge décide du lieu de la consignation; toutefois les marchandises peuvent, même sans décision du juge, être consignées dans un entrepôt.[^art_92-1]
 
 [^art_92-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 
@@ -989,25 +1005,25 @@ Le créancier est en demeure lorsqu’il refuse sans motif légitime d’accepte
 
 <sup>2</sup> La créance renaît avec tous ses accessoires dès le retrait de la consignation.
 
-##### 2. Quand l’objet de l’obligation n’est pas une chose
+###### 2. Quand l’objet de l’obligation n’est pas une chose
 
 ###### Art. 95 <a id="art-95"></a>
 
 Lorsque l’objet de l’obligation ne consiste pas dans la livraison d’une chose, le débiteur peut, si le créancier est en demeure, résilier le contrat en conformité des dispositions qui régissent la demeure du débiteur.
 
-### F. Exécution empêchée pour d’autres causes
+##### F. Exécution empêchée pour d’autres causes
 
-#### Art. 96 <a id="art-96"></a>
+###### Art. 96 <a id="art-96"></a>
 
 Le débiteur est autorisé à consigner ou à se départir du contrat, comme dans le cas de la demeure du créancier, si la prestation due ne peut être offerte ni à ce dernier, ni à son représentant, pour une autre cause personnelle au créancier, ou s’il y a incertitude sur la personne de celui-ci sans la faute du débiteur.
 
-## Chapitre II: Des effets de l’inexécution des obligations
+#### Chapitre II: Des effets de l’inexécution des obligations
 
-### A. Inexécution
+##### A. Inexécution
 
-#### I. Responsabilité du débiteur
+###### I. Responsabilité du débiteur
 
-##### 1. En général
+###### 1. En général
 
 ###### Art. 97 <a id="art-97"></a>
 
@@ -1017,7 +1033,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 [^art_97-1]: RS 281.1
 
-##### 2. Obligations de faire et de ne pas faire
+###### 2. Obligations de faire et de ne pas faire
 
 ###### Art. 98 <a id="art-98"></a>
 
@@ -1027,9 +1043,9 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>3</sup> Le créancier a, en outre, le droit d’exiger que ce qui a été fait en contravention de l’engagement soit supprimé; il peut se faire autoriser à opérer cette suppression aux frais du débiteur.
 
-#### II. Etendue de la réparation
+###### II. Etendue de la réparation
 
-##### 1. En général
+###### 1. En général
 
 ###### Art. 99 <a id="art-99"></a>
 
@@ -1039,7 +1055,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>3</sup> Les règles relatives à la responsabilité dérivant d’actes illicites s’appliquent par analogie aux effets de la faute contractuelle.
 
-##### 2. Convention exclusive de la responsabilité
+###### 2. Convention exclusive de la responsabilité
 
 ###### Art. 100 <a id="art-100"></a>
 
@@ -1049,7 +1065,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>3</sup> Les règles particulières du contrat d’assurance demeurent réservées.
 
-##### 3. Responsabilité pour des auxiliaires
+###### 3. Responsabilité pour des auxiliaires
 
 ###### Art. 101 <a id="art-101"></a>
 
@@ -1059,21 +1075,21 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>3</sup> Si le créancier est au service du débiteur, ou si la responsabilité résulte de l’exercice d’une industrie concédée par l’autorité, le débiteur ne peut s’exonérer conventionnellement que de la responsabilité découlant d’une faute légère.
 
-[^art_101-1]: Nouvelle teneur selon le ch. II art. 1er ch. 3 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_101-1]: Nouvelle teneur selon le ch. II art. 1er ch. 3 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
-### B. Demeure du débiteur
+##### B. Demeure du débiteur
 
-#### I. Conditions
+###### I. Conditions
 
-##### Art. 102 <a id="art-102"></a>
+###### Art. 102 <a id="art-102"></a>
 
-<sup>1</sup> Le débiteur d’une obligation exigible est mis en demeure par l’inter-pellation du créancier.
+<sup>1</sup> Le débiteur d’une obligation exigible est mis en demeure par l’interpellation du créancier.
 
 <sup>2</sup> Lorsque le jour de l’exécution a été déterminé d’un commun accord, ou fixé par l’une des parties en vertu d’un droit à elle réservé et au moyen d’un avertissement régulier, le débiteur est mis en demeure par la seule expiration de ce jour.
 
-#### II. Effets
+###### II. Effets
 
-##### 1. Responsabilité pour les cas fortuits
+###### 1. Responsabilité pour les cas fortuits
 
 ###### Art. 103 <a id="art-103"></a>
 
@@ -1081,7 +1097,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>2</sup> Il peut se soustraire à cette responsabilité en prouvant qu’il s’est trouvé en demeure sans aucune faute de sa part ou que le cas fortuit aurait atteint la chose due, au détriment du créancier, même si l’exécution avait eu lieu à temps.
 
-##### 2. Intérêt moratoire
+###### 2. Intérêt moratoire
 
 ###### a. En général
 
@@ -1103,7 +1119,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>3</sup> Des intérêts ne peuvent être portés en compte pour cause de retard dans le paiement des intérêts moratoires.
 
-##### 3. Dommage supplémentaire
+###### 3. Dommage supplémentaire
 
 ###### Art. 106 <a id="art-106"></a>
 
@@ -1111,7 +1127,7 @@ Le débiteur est autorisé à consigner ou à se départir du contrat, comme dan
 
 <sup>2</sup> Si ce dommage supplémentaire peut être évalué à l’avance, le juge a la faculté d’en déterminer le montant en prononçant sur le fond.
 
-##### 4. Droit de résiliation
+###### 4. Droit de résiliation
 
 ###### a. Avec fixation d’un délai
 
@@ -1135,32 +1151,32 @@ La fixation d’un délai n’est pas nécessaire:
 
 ###### Art. 109 <a id="art-109"></a>
 
-<sup>1</sup> Le créancier qui se départ du contrat peut refuser la prestation pro-mise et répéter ce qu’il a déjà payé.
+<sup>1</sup> Le créancier qui se départ du contrat peut refuser la prestation promise et répéter ce qu’il a déjà payé.
 
 <sup>2</sup> Il peut en outre demander la réparation du dommage résultant de la caducité du contrat, si le débiteur ne prouve qu’aucune faute ne lui est imputable.
 
-## Chapitre III: De l’effet des obligations à l’égard des tiers
+#### Chapitre III: De l’effet des obligations à l’égard des tiers
 
-### A. Subrogation
+##### A. Subrogation
 
-#### Art. 110 <a id="art-110"></a>
+###### Art. 110 <a id="art-110"></a>
 
 Le tiers qui paie le créancier est légalement subrogé, jusqu’à due concurrence, aux droits de ce dernier:
 
 - 1. Lorsqu’il dégrève une chose mise en gage pour la dette d’autrui et qu’il possède sur cette chose un droit de propriété ou un autre droit réel;
 - 2. Lorsque le créancier a été prévenu par le débiteur que le tiers qui le paie doit prendre sa place.
 
-### B. Porte-fort
+##### B. Porte-fort
 
-#### Art. 111 <a id="art-111"></a>
+###### Art. 111 <a id="art-111"></a>
 
-Celui qui promet à autrui le fait d’un tiers, est tenu à des dommagesintérêts pour cause d’inexécution de la part de ce tiers.
+Celui qui promet à autrui le fait d’un tiers, est tenu à des dommages-intérêts pour cause d’inexécution de la part de ce tiers.
 
-### C. Stipulations pour autrui
+##### C. Stipulations pour autrui
 
-#### I. En général
+###### I. En général
 
-##### Art. 112 <a id="art-112"></a>
+###### Art. 112 <a id="art-112"></a>
 
 <sup>1</sup> Celui qui, agissant en son propre nom, a stipulé une obligation en faveur d’un tiers a le droit d’en exiger l’exécution au profit de ce tiers.
 
@@ -1168,43 +1184,43 @@ Celui qui promet à autrui le fait d’un tiers, est tenu à des dommagesintér�
 
 <sup>3</sup> Dans ce cas, et dès le moment où le tiers déclare au débiteur qu’il entend user de son droit, il ne dépend plus du créancier de libérer le débiteur.
 
-#### II. En cas de responsabilité civile couverte par une assurance
+###### II. En cas de responsabilité civile couverte par une assurance
 
-##### Art. 113 <a id="art-113"></a>
+###### Art. 113 <a id="art-113"></a>
 
-Lorsqu’un employeur est assuré contre les suites de la responsabilité civile et que l’employé a contribué au moins pour la moitié au paiement des primes, les droits dérivant de l’assurance appartiennent ex-clusivement à l’employé.
+Lorsqu’un employeur est assuré contre les suites de la responsabilité civile et que l’employé a contribué au moins pour la moitié au paiement des primes, les droits dérivant de l’assurance appartiennent exclusivement à l’employé.
 
-## Titre troisième: De l’extinction des obligations
+### Titre troisième: De l’extinction des obligations
 
-### A. Extinction des accessoires de l’obligation
+#### A. Extinction des accessoires de l’obligation
 
-#### Art. 114 <a id="art-114"></a>
+##### Art. 114 <a id="art-114"></a>
 
-<sup>1</sup> Lorsque l’obligation principale s’éteint par le paiement ou d’une au-tre manière, les cautionnements, gages et autres droits accessoires s’éteignent également.
+<sup>1</sup> Lorsque l’obligation principale s’éteint par le paiement ou d’une autre manière, les cautionnements, gages et autres droits accessoires s’éteignent également.
 
 <sup>2</sup> Les intérêts courus antérieurement ne peuvent plus être réclamés que si ce droit a été stipulé ou résulte des circonstances.
 
 <sup>3</sup> Sont réservées les dispositions spéciales sur le gage immobilier, les papiers-valeurs et le concordat.
 
-### B. Remise conventionnelle
+#### B. Remise conventionnelle
 
-#### Art. 115 <a id="art-115"></a>
+##### Art. 115 <a id="art-115"></a>
 
 Il n’est besoin d’aucune forme spéciale pour annuler ou réduire conventionnellement une créance, lors même que, d’après la loi ou la volonté des parties, l’obligation n’a pu prendre naissance que sous certaines conditions de forme.
 
-### C. Novation
+#### C. Novation
 
-#### I. En général
+##### I. En général
 
-##### Art. 116 <a id="art-116"></a>
+###### Art. 116 <a id="art-116"></a>
 
 <sup>1</sup> La novation ne se présume point.
 
 <sup>2</sup> En particulier, la novation ne résulte pas de la souscription d’un engagement de change en raison d’une dette existante, ni de la signature d’un nouveau titre de créance ou d’un nouvel acte de cautionnement; le tout, sauf convention contraire.
 
-#### II. Compte courant
+##### II. Compte courant
 
-##### Art. 117 <a id="art-117"></a>
+###### Art. 117 <a id="art-117"></a>
 
 <sup>1</sup> La seule inscription des divers articles dans un compte courant n’emporte point novation.
 
@@ -1212,9 +1228,9 @@ Il n’est besoin d’aucune forme spéciale pour annuler ou réduire convention
 
 <sup>3</sup> Si l’un des articles est au bénéfice de garanties spéciales, le créancier conserve ces garanties, même après que le solde du compte a été arrêté et reconnu; toute convention contraire demeure réservée.
 
-### D. Confusion
+#### D. Confusion
 
-#### Art. 118 <a id="art-118"></a>
+##### Art. 118 <a id="art-118"></a>
 
 <sup>1</sup> L’obligation est éteinte par confusion, lorsque les qualité de créancier et de débiteur se trouvent réunies dans la même personne.
 
@@ -1222,9 +1238,9 @@ Il n’est besoin d’aucune forme spéciale pour annuler ou réduire convention
 
 <sup>3</sup> Sont réservées les dispositions spéciales sur le gage immobilier et les papiers-valeurs.
 
-### E. Impossibilité de l’exécution
+#### E. Impossibilité de l’exécution
 
-#### Art. 119 <a id="art-119"></a>
+##### Art. 119 <a id="art-119"></a>
 
 <sup>1</sup> L’obligation s’éteint lorsque l’exécution en devient impossible par suite de circonstances non imputables au débiteur.
 
@@ -1232,11 +1248,11 @@ Il n’est besoin d’aucune forme spéciale pour annuler ou réduire convention
 
 <sup>3</sup> Sont exceptés les cas dans lesquels la loi ou le contrat mettent les risques à la charge du créancier avant même que l’obligation soit exécutée.
 
-### F. Compensation
+#### F. Compensation
 
-#### I. Conditions
+##### I. Conditions
 
-##### 1. En général
+###### 1. En général
 
 ###### Art. 120 <a id="art-120"></a>
 
@@ -1246,19 +1262,19 @@ Il n’est besoin d’aucune forme spéciale pour annuler ou réduire convention
 
 <sup>3</sup> La compensation d’une créance prescrite peut être invoquée, si la créance n’était pas éteinte par la prescription au moment où elle pouvait être compensée.
 
-##### 2. Cautionnement
+###### 2. Cautionnement
 
 ###### Art. 121 <a id="art-121"></a>
 
 La caution peut refuser de payer le créancier, en tant que le débiteur principal a le droit d’invoquer la compensation.
 
-##### 3. Stipulations pour autrui
+###### 3. Stipulations pour autrui
 
 ###### Art. 122 <a id="art-122"></a>
 
 Celui qui s’est obligé en faveur d’un tiers ne peut compenser sa dette avec ce que lui doit l’autre contractant.
 
-##### 4. En cas de faillite du débiteur
+###### 4. En cas de faillite du débiteur
 
 ###### Art. 123 <a id="art-123"></a>
 
@@ -1268,9 +1284,9 @@ Celui qui s’est obligé en faveur d’un tiers ne peut compenser sa dette avec
 
 [^art_123-1]: RS 281.1
 
-#### II. Effets
+##### II. Effets
 
-##### Art. 124 <a id="art-124"></a>
+###### Art. 124 <a id="art-124"></a>
 
 <sup>1</sup> La compensation n’a lieu qu’autant que le débiteur fait connaître au créancier son intention de l’invoquer.
 
@@ -1278,9 +1294,9 @@ Celui qui s’est obligé en faveur d’un tiers ne peut compenser sa dette avec
 
 <sup>3</sup> Sont réservés les usages particuliers du commerce en matière de compte courant.
 
-#### III. Créances non compensables
+##### III. Créances non compensables
 
-##### Art. 125 <a id="art-125"></a>
+###### Art. 125 <a id="art-125"></a>
 
 Ne peuvent être éteintes par compensation contre la volonté du créancier:
 
@@ -1290,23 +1306,23 @@ Ne peuvent être éteintes par compensation contre la volonté du créancier:
 
 [^art_125-1]: Dans les textes allemand «des Gläubigers» et italien «del creditore». Il faut lire en français «du créancier».
 
-#### IV. Renonciation
+##### IV. Renonciation
 
-##### Art. 126 <a id="art-126"></a>
+###### Art. 126 <a id="art-126"></a>
 
 Le débiteur peut renoncer d’avance à la compensation.
 
-### G. Prescription
+#### G. Prescription
 
-#### I. Délais
+##### I. Délais
 
-##### 1. Dix ans
+###### 1. Dix ans
 
 ###### Art. 127 <a id="art-127"></a>
 
 Toutes les actions se prescrivent par dix ans, lorsque le droit civil fédéral n’en dispose pas autrement.
 
-##### 2. Cinq ans
+###### 2. Cinq ans
 
 ###### Art. 128 <a id="art-128"></a>
 
@@ -1314,17 +1330,17 @@ Se prescrivent par cinq ans:
 
 - 1. Les loyers et fermages, les intérêts de capitaux et toutes autres redevances périodiques;
 - 2. Les actions pour fournitures de vivres, pension alimentaire et dépenses d’auberge;
-- 3.[^art_128-1] Les actions des artisans, pour leur travail; des marchands en détail, pour leurs fournitures; des médecins et autres gens de l’art, pour leurs soins; des avocats, procureurs, agents de droit et notaires, pour leurs services professionnels; ainsi que celles des travailleurs, pour leurs services.
+- 3. [^art_128-1] Les actions des artisans, pour leur travail; des marchands en détail, pour leurs fournitures; des médecins et autres gens de l’art, pour leurs soins; des avocats, procureurs, agents de droit et notaires, pour leurs services professionnels; ainsi que celles des travailleurs, pour leurs services.
 
-[^art_128-1]: Nouvelle teneur selon le ch. II art. 1er ch. 4 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_128-1]: Nouvelle teneur selon le ch. II art. 1er ch. 4 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
-##### 3. Délais péremptoires
+###### 3. Délais péremptoires
 
 ###### Art. 129 <a id="art-129"></a>
 
 Les délais de prescription fixés dans le présent titre ne peuvent être modifiés conventionnellement.
 
-##### 4. Début de la prescription
+###### 4. Début de la prescription
 
 ###### a. En général
 
@@ -1342,7 +1358,7 @@ Les délais de prescription fixés dans le présent titre ne peuvent être modif
 
 <sup>2</sup> La prescription de la créance entraîne celle des arrérages.
 
-##### 5. Supputation des délais
+###### 5. Supputation des délais
 
 ###### Art. 132 <a id="art-132"></a>
 
@@ -1350,22 +1366,22 @@ Les délais de prescription fixés dans le présent titre ne peuvent être modif
 
 <sup>2</sup> Les règles relatives à la computation des délais en matière d’exécution des obligations sont d’ailleurs applicables.
 
-#### II. Prescription des accessoires
+##### II. Prescription des accessoires
 
-##### Art. 133 <a id="art-133"></a>
+###### Art. 133 <a id="art-133"></a>
 
 La prescription de la créance principale entraîne celle des intérêts et autres créances accessoires.
 
-#### III. Empêchement et suspension de la prescription
+##### III. Empêchement et suspension de la prescription
 
-##### Art. 134 <a id="art-134"></a>
+###### Art. 134 <a id="art-134"></a>
 
 <sup>1</sup> La prescription ne court point et, si elle avait commencé à courir, elle est suspendue:
 
-- 1.[^art_134-1] A l’égard des créances des enfants contre leurs père et mère, tant que dure l’autorité parentale;
+- 1. [^art_134-1] A l’égard des créances des enfants contre leurs père et mère, tant que dure l’autorité parentale;
 - 2. A l’égard des créances du pupille contre son tuteur ou contre les autorités de tutelle, pendant la tutelle;
 - 3. A l’égard des créances des époux l’un contre l’autre, pendant le mariage;
-- 4.[^art_134-2] A l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
+- 4. [^art_134-2] A l’égard des créances des travailleurs contre l’employeur, lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
 - 5. Tant que le débiteur est usufruitier de la créance;
 - 6. Tant qu’il est impossible de faire valoir la créance devant un tribunal suisse.
 
@@ -1373,12 +1389,12 @@ La prescription de la créance principale entraîne celle des intérêts et autr
 
 <sup>3</sup> Sont réservées les dispositions spéciales de la loi sur la poursuite et la faillite.
 
-[^art_134-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
-[^art_134-2]: Nouvelle teneur selon le ch. II art. 1er ch. 5 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_134-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+[^art_134-2]: Nouvelle teneur selon le ch. II art. 1er ch. 5 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
-#### IV. Interruption
+##### IV. Interruption
 
-##### 1. Actes inter-ruptifs
+###### 1. Actes interruptifs
 
 ###### Art. 135 <a id="art-135"></a>
 
@@ -1387,7 +1403,7 @@ La prescription est interrompue:
 - 1. Lorsque le débiteur reconnaît la dette, notamment en payant des intérêts ou des acomptes, en constituant un gage ou en fournissant une caution;
 - 2. Lorsque le créancier fait valoir ses droits par des poursuites, par une action ou une exception devant un tribunal ou des arbitres, par une intervention dans une faillite ou par une citation en conciliation.
 
-##### 2. Effets de l’interruption envers des coobligés
+###### 2. Effets de l’interruption envers des coobligés
 
 ###### Art. 136 <a id="art-136"></a>
 
@@ -1397,7 +1413,7 @@ La prescription est interrompue:
 
 <sup>3</sup> La prescription interrompue contre la caution ne l’est point contre le débiteur principal.
 
-##### 3. Début du nouveau délai
+###### 3. Début du nouveau délai
 
 ###### a. Reconnaissance ou jugement
 
@@ -1417,21 +1433,21 @@ La prescription est interrompue:
 
 <sup>3</sup> Si l’interruption résulte de l’intervention dans une faillite, la prescription recommence à courir dès le moment où, d’après la législation sur la matière, il est de nouveau possible de faire valoir la créance.
 
-#### V. Délai supplémentaire, lorsque l’action a été mal introduite
+##### V. Délai supplémentaire, lorsque l’action a été mal introduite
 
-##### Art. 139 <a id="art-139"></a>
+###### Art. 139 <a id="art-139"></a>
 
 Lorsque l’action ou l’exception a été rejetée par suite de l’incompétence du juge saisi, ou en raison d’un vice de forme réparable, ou parce qu’elle était prématurée, le créancier jouit d’un délai supplémentaire de soixante jours pour faire valoir ses droits, si le délai de prescription est expiré dans l’intervalle.
 
-#### VI. Créance garantie par gage mobilier
+##### VI. Créance garantie par gage mobilier
 
-##### Art. 140 <a id="art-140"></a>
+###### Art. 140 <a id="art-140"></a>
 
 L’existence d’un gage mobilier en faveur de la créance n’empêche pas la prescription de celle-ci, mais le créancier conserve le droit de faire valoir son gage.
 
-#### VII. Renonciation à la prescription
+##### VII. Renonciation à la prescription
 
-##### Art. 141 <a id="art-141"></a>
+###### Art. 141 <a id="art-141"></a>
 
 <sup>1</sup> Est nulle toute renonciation anticipée à la prescription.
 
@@ -1439,25 +1455,29 @@ L’existence d’un gage mobilier en faveur de la créance n’empêche pas la 
 
 <sup>3</sup> Il en est de même si elle émane de l’un des codébiteurs d’une dette indivisible; et la renonciation faite par le débiteur principal n’est pas non plus opposable à la caution.
 
-##### Art. 142 <a id="art-142"></a>
+##### VIII. Invocation de la prescription
+
+###### Art. 142 <a id="art-142"></a>
 
 Le juge ne peut suppléer d’office le moyen résultant de la prescription.
 
-## Titre quatrième: Des modalités des obligations Chapitre premier: Des obligations solidaires
+### Titre quatrième: Des modalités des obligations
 
-### A. Solidarité passive
+#### Chapitre premier: Des obligations solidaires
 
-#### I. Conditions
+##### A. Solidarité passive
 
-##### Art. 143 <a id="art-143"></a>
+###### I. Conditions
+
+###### Art. 143 <a id="art-143"></a>
 
 <sup>1</sup> Il y a solidarité entre plusieurs débiteurs lorsqu’ils déclarent s’obliger de manière qu’à l’égard du créancier chacun d’eux soit tenu pour le tout.
 
 <sup>2</sup> A défaut d’une semblable déclaration, la solidarité n’existe que dans les cas prévus par la loi.
 
-#### II. Rapports entre créancier et débiteur
+###### II. Rapports entre créancier et débiteur
 
-##### 1. Effets
+###### 1. Effets
 
 ###### a. Responsabilité des codébiteurs
 
@@ -1473,15 +1493,15 @@ Le juge ne peut suppléer d’office le moyen résultant de la prescription.
 
 <sup>1</sup> Un débiteur solidaire ne peut opposer au créancier d’autres exceptions que celles qui résultent, soit de ses rapports personnels avec lui, soit de la cause ou de l’objet de l’obligation solidaire.
 
-<sup>2</sup> Il est responsable envers ses coobligés s’il ne fait pas valoir les ex-ceptions qui leur sont communes à tous.
+<sup>2</sup> Il est responsable envers ses coobligés s’il ne fait pas valoir les exceptions qui leur sont communes à tous.
 
-###### c. Fait personnel de l’un des co-débiteurs
+###### c. Fait personnel de l’un des codébiteurs
 
 ###### Art. 146 <a id="art-146"></a>
 
 Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver par son fait personnel la position des autres.
 
-##### 2. Extinction de l’obligation solidaire
+###### 2. Extinction de l’obligation solidaire
 
 ###### Art. 147 <a id="art-147"></a>
 
@@ -1489,9 +1509,11 @@ Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver pa
 
 <sup>2</sup> Si l’un des débiteurs solidaires est libéré sans que la dette ait été payée, sa libération ne profite aux autres que dans la mesure indiquée par les circonstances ou la nature de l’obligation.
 
-#### III. Rapports entre les codébiteurs
+###### III. Rapports entre les codébiteurs
 
-##### Art. 148 <a id="art-148"></a>
+###### 1. Partage de la solidarité
+
+###### Art. 148 <a id="art-148"></a>
 
 <sup>1</sup> Si le contraire ne résulte de leurs obligations, chacun des débiteurs solidaires doit prendre à sa charge une part égale du paiement fait au créancier.
 
@@ -1499,7 +1521,7 @@ Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver pa
 
 <sup>3</sup> Ce qui ne peut être récupéré de l’un d’eux se répartit par portions égales entre tous les autres.
 
-##### 2. Subrogation
+###### 2. Subrogation
 
 ###### Art. 149 <a id="art-149"></a>
 
@@ -1507,9 +1529,9 @@ Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver pa
 
 <sup>2</sup> Si le créancier améliore la condition de l’un des débiteurs solidaires au détriment des autres, il supporte personnellement les conséquences de son fait.
 
-### B. Solidarité active
+##### B. Solidarité active
 
-#### Art. 150 <a id="art-150"></a>
+###### Art. 150 <a id="art-150"></a>
 
 <sup>1</sup> Il y a solidarité entre plusieurs créanciers, lorsque le débiteur déclare conférer à chacun d’eux le droit de demander le paiement intégral de la créance, et lorsque cette solidarité est prévue par la loi.
 
@@ -1517,21 +1539,21 @@ Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver pa
 
 <sup>3</sup> Le débiteur a le choix de payer à l’un ou à l’autre, tant qu’il n’a pas été prévenu par les poursuites de l’un d’eux.
 
-## Chapitre II: Des obligations conditionnelles
+#### Chapitre II: Des obligations conditionnelles
 
-### A. Condition suspensive
+##### A. Condition suspensive
 
-#### I. En général
+###### I. En général
 
-##### Art. 151 <a id="art-151"></a>
+###### Art. 151 <a id="art-151"></a>
 
 <sup>1</sup> Le contrat est conditionnel, lorsque l’existence de l’obligation qui en forme l’objet est subordonnée à l’arrivée d’un événement incertain.
 
 <sup>2</sup> Il ne produit d’effets qu’à compter du moment où la condition s’accomplit, si les parties n’ont pas manifesté une intention contraire.
 
-#### II. Pendant que la condition est en suspens
+###### II. Pendant que la condition est en suspens
 
-##### Art. 152 <a id="art-152"></a>
+###### Art. 152 <a id="art-152"></a>
 
 <sup>1</sup> Tant que la condition n’est pas accomplie, le débiteur doit s’abstenir de tout acte qui empêcherait que l’obligation ne fût dûment exécutée.
 
@@ -1539,47 +1561,47 @@ Sauf stipulation contraire, l’un des débiteurs solidaires ne peut aggraver pa
 
 <sup>3</sup> Tout acte de disposition accompli avant l’avènement de la condition est nul en tant qu’il compromet les effets de celle-ci.
 
-#### III. Profit retiré dans l’intervalle
+###### III. Profit retiré dans l’intervalle
 
-##### Art. 153 <a id="art-153"></a>
+###### Art. 153 <a id="art-153"></a>
 
 <sup>1</sup> Le créancier auquel la chose promise a été livrée avant l’accomplissement de la condition peut, lorsque la condition s’accomplit, garder le profit réalisé dans l’intervalle.
 
 <sup>2</sup> Lorsque la condition vient à défaillir, il est tenu de restituer le profit réalisé.
 
-### B. Condition résolutoire
+##### B. Condition résolutoire
 
-#### Art. 154 <a id="art-154"></a>
+###### Art. 154 <a id="art-154"></a>
 
 <sup>1</sup> Le contrat dont la résolution est subordonnée à l’arrivée d’un événement incertain cesse de produire ses effets dès le moment où la condition s’accomplit.
 
 <sup>2</sup> Il n’y a point, dans la règle, d’effet rétroactif.
 
-### C. Dispositions communes
+##### C. Dispositions communes
 
-#### I. Accomplissement de la condition
+###### I. Accomplissement de la condition
 
-##### Art. 155 <a id="art-155"></a>
+###### Art. 155 <a id="art-155"></a>
 
 Si la condition a pour objet l’accomplissement d’un acte par l’une des parties, sans que celle-ci soit tenue d’agir personnellement, son héritier peut prendre sa place.
 
-#### II. Empêchement frauduleux
+###### II. Empêchement frauduleux
 
-##### Art. 156 <a id="art-156"></a>
+###### Art. 156 <a id="art-156"></a>
 
 La condition est réputée accomplie quand l’une des parties en a empêché l’avènement au mépris des règles de la bonne foi.
 
-#### III. Conditions prohibées
+###### III. Conditions prohibées
 
-##### Art. 157 <a id="art-157"></a>
+###### Art. 157 <a id="art-157"></a>
 
 Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une omission illicite ou contraire aux moeurs, l’obligation qui en dépend est nulle et de nul effet.
 
-## Chapitre III: Des arrhes, du dédit, des retenues de salaire et de la clause pénale
+#### Chapitre III: Des arrhes, du dédit, des retenues de salaire et de la clause pénale
 
-### A. Arrhes et dédit
+##### A. Arrhes et dédit
 
-#### Art. 158 <a id="art-158"></a>
+###### Art. 158 <a id="art-158"></a>
 
 <sup>1</sup> Celui qui donne des arrhes est réputé les donner en signe de la conclusion du contrat, et non à titre de dédit.
 
@@ -1587,17 +1609,17 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>3</sup> Lorsqu’un dédit a été stipulé, chacun des contractants est censé pouvoir se départir du contrat, celui qui a versé la somme en l’abandonnant, celui qui l’a reçue en la restituant au double.
 
-### B. ...
+##### B. ...
 
-#### Art. 159[^art_159-1] <a id="art-159"></a>
+###### Art. 159[^art_159-1] <a id="art-159"></a>
 
 [^art_159-1]: Abrogé par le ch. II art. 6 ch. 1 de la LF du 25 juin 1971 (à la fin du présent code, disp. fin. et trans. tit. X).
 
-### C. Clause pénale
+##### C. Clause pénale
 
-#### I. Droits du créancier
+###### I. Droits du créancier
 
-##### 1. Relation entre la peine et l’exécution
+###### 1. Relation entre la peine et l’exécution
 
 ###### Art. 160 <a id="art-160"></a>
 
@@ -1607,7 +1629,7 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>3</sup> Le débiteur conserve la faculté de prouver qu’il a le droit de se départir du contrat en payant la peine stipulée.
 
-##### 2. Relation entre la peine et le dommage
+###### 2. Relation entre la peine et le dommage
 
 ###### Art. 161 <a id="art-161"></a>
 
@@ -1615,7 +1637,7 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>2</sup> Le créancier dont le dommage dépasse le montant de la peine, ne peut réclamer une indemnité supérieure qu’en établissant une faute à la charge du débiteur.
 
-##### 3. Droit du créancier aux versement partiels en cas de résiliation
+###### 3. Droit du créancier aux versement partiels en cas de résiliation
 
 ###### Art. 162 <a id="art-162"></a>
 
@@ -1623,9 +1645,9 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>2</sup> Sont réservées les règles de la vente par acomptes.
 
-#### II. Montant, nullité et réduction de la peine
+###### II. Montant, nullité et réduction de la peine
 
-##### Art. 163 <a id="art-163"></a>
+###### Art. 163 <a id="art-163"></a>
 
 <sup>1</sup> Les parties fixent librement le montant de la peine.
 
@@ -1633,13 +1655,13 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>3</sup> Le juge doit réduire les peines qu’il estime excessives.
 
-## Titre cinquième: De la cession des créances et de la reprise de dette
+### Titre cinquième: De la cession des créances et de la reprise de dette
 
-### A. Cession des créances
+#### A. Cession des créances
 
-#### I. Conditions
+##### I. Conditions
 
-##### 1. Cession volontaire
+###### 1. Cession volontaire
 
 ###### a. Admissibilité
 
@@ -1657,15 +1679,15 @@ Lorsque la condition stipulée a pour objet de provoquer soit un acte, soit une 
 
 <sup>2</sup> Aucune forme particulière n’est requise pour la promesse de céder une créance.
 
-##### 2. Cession légale ou judiciaire
+###### 2. Cession légale ou judiciaire
 
 ###### Art. 166 <a id="art-166"></a>
 
 Lorsque la cession s’opère en vertu de la loi ou d’un jugement, elle est opposable aux tiers sans aucune formalité et même indépendamment de toute manifestation de volonté de la part du précédent créancier.
 
-#### II. Effets de la session
+##### II. Effets de la session
 
-##### 1. Situation du débiteur cédé
+###### 1. Situation du débiteur cédé
 
 ###### a. Paiement opéré de bonne foi
 
@@ -1691,7 +1713,7 @@ Le débiteur est valablement libéré si, avant que la cession ait été portée
 
 <sup>2</sup> S’il possédait contre le cédant une créance non encore exigible à cette époque, il peut invoquer la compensation, pourvu que sa créance ne soit pas devenue exigible postérieurement à la créance cédée.
 
-##### 2. Transfert des droits accessoires, titres et moyens de preuve
+###### 2. Transfert des droits accessoires, titres et moyens de preuve
 
 ###### Art. 170 <a id="art-170"></a>
 
@@ -1701,7 +1723,7 @@ Le débiteur est valablement libéré si, avant que la cession ait été portée
 
 <sup>3</sup> Les intérêts arriérés sont présumés avoir été cédés avec la créance principale.
 
-##### 3. Garantie
+###### 3. Garantie
 
 ###### a. En général
 
@@ -1717,7 +1739,7 @@ Le débiteur est valablement libéré si, avant que la cession ait été portée
 
 ###### Art. 172 <a id="art-172"></a>
 
-Lorsqu’une cession a eu lieu à titre de paiement, mais sans indication de la somme à décompter, le cessionnaire n’est tenu d’imputer sur sa créance que ce qu’il reçoit effectivement du débiteur, ou ce qu’il au-rait pu recevoir de lui en faisant les diligences nécessaires.
+Lorsqu’une cession a eu lieu à titre de paiement, mais sans indication de la somme à décompter, le cessionnaire n’est tenu d’imputer sur sa créance que ce qu’il reçoit effectivement du débiteur, ou ce qu’il aurait pu recevoir de lui en faisant les diligences nécessaires.
 
 ###### c. Etendue de la garantie
 
@@ -1727,17 +1749,17 @@ Lorsqu’une cession a eu lieu à titre de paiement, mais sans indication de la 
 
 <sup>2</sup> Lorsque la cession a lieu en vertu de la loi, le précédent créancier n’est garant ni de l’existence de la créance, ni de la solvabilité du débiteur.
 
-#### III. Règles spéciales réservées
+##### III. Règles spéciales réservées
 
-##### Art. 174 <a id="art-174"></a>
+###### Art. 174 <a id="art-174"></a>
 
 Sont réservées les règles spéciales auxquelles la loi soumet la cession de certains droits.
 
-### B. Reprise de dette
+#### B. Reprise de dette
 
-#### I. Débiteur et reprenant
+##### I. Débiteur et reprenant
 
-##### Art. 175 <a id="art-175"></a>
+###### Art. 175 <a id="art-175"></a>
 
 <sup>1</sup> La promesse faite à un débiteur de reprendre sa dette oblige le reprenant à le libérer soit en payant le créancier, soit en se chargeant de la dette du consentement de celui-ci.
 
@@ -1745,9 +1767,9 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>3</sup> L’ancien débiteur qui n’est pas libéré peut demander des sûretés au reprenant.
 
-#### II. Contrat entre reprenant et créancier
+##### II. Contrat entre reprenant et créancier
 
-##### 1. Offre et acceptation
+###### 1. Offre et acceptation
 
 ###### Art. 176 <a id="art-176"></a>
 
@@ -1757,7 +1779,7 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>3</sup> Le consentement du créancier peut être exprès ou résulter des circonstances; il se présume lorsque, sans faire de réserves, le créancier accepte un paiement ou consent à quelque autre acte accompli par le reprenant à titre de débiteur.
 
-##### 2. Offre annulée
+###### 2. Offre annulée
 
 ###### Art. 177 <a id="art-177"></a>
 
@@ -1765,9 +1787,9 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>2</sup> Celui qui a offert de reprendre une dette est libéré si, avant l’acceptation de son offre, une nouvelle reprise de dette a été convenue et que le nouveau reprenant ait adressé son offre au créancier.
 
-#### III. Effet du changement de débiteur
+##### III. Effet du changement de débiteur
 
-##### 1. Accessoires de la dette
+###### 1. Accessoires de la dette
 
 ###### Art. 178 <a id="art-178"></a>
 
@@ -1775,7 +1797,7 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>2</sup> Toutefois, les tiers qui ont constitué un gage en garantie de la dette et la caution ne restent obligés envers le créancier que s’ils ont consenti à la reprise de dette.
 
-##### 2. Exceptions
+###### 2. Exceptions
 
 ###### Art. 179 <a id="art-179"></a>
 
@@ -1785,17 +1807,17 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>3</sup> Il ne peut opposer au créancier les exceptions que les faits qui ont donné naissance à la reprise de dette lui auraient permis d’opposer à l’ancien débiteur.
 
-#### IV. Annulation du contrat
+##### IV. Annulation du contrat
 
-##### Art. 180 <a id="art-180"></a>
+###### Art. 180 <a id="art-180"></a>
 
 <sup>1</sup> Lorsque le contrat de reprise est annulé, l’ancienne dette renaît avec tous ses accessoires, mais sous réserve des droits appartenant aux tiers de bonne foi.
 
 <sup>2</sup> Le créancier peut, en outre, se faire indemniser par le reprenant du dommage qu’il a subi soit en perdant des garanties antérieurement constituées, soit de toute autre manière, si le reprenant ne peut établir que l’annulation du contrat et le préjudice causé au créancier ne lui sont pas imputables.
 
-#### V. Cession d’un patrimoine ou d’une entreprise avec actif et passif
+##### V. Cession d’un patrimoine ou d’une entreprise avec actif et passif
 
-##### Art. 181 <a id="art-181"></a>
+###### Art. 181 <a id="art-181"></a>
 
 <sup>1</sup> Celui qui acquiert un patrimoine ou une entreprise avec actif et passif devient responsable des dettes envers les créanciers, dès que l’acquisition a été portée par lui à leur connaissance ou qu’il l’a publiée dans les journaux.
 
@@ -1803,25 +1825,29 @@ Sont réservées les règles spéciales auxquelles la loi soumet la cession de c
 
 <sup>3</sup> Les effets d’un semblable transfert de passif sont d’ailleurs les mêmes que ceux du contrat de reprise de dette proprement dit.
 
-#### VI. Fusion et transformation d’entreprises
+##### VI. Fusion et transformation d’entreprises
 
-##### Art. 182 <a id="art-182"></a>
+###### Art. 182 <a id="art-182"></a>
 
 <sup>1</sup> Lorsque deux entreprises fusionnent en se transférant réciproquement leur actif et leur passif, les créanciers de l’une et de l’autre ont les droits dérivant de la cession d’un patrimoine, et l’entreprise nouvelle répond de tout le passif.
 
 <sup>2</sup> Les mêmes effets s’attachent à la constitution d’une société en nom collectif ou en commandite, quant aux dettes de l’entreprise individuelle absorbée par la société.
 
-#### VII. En matière de partages et de ventes immobilières
+##### VII. En matière de partages et de ventes immobilières
 
-##### Art. 183 <a id="art-183"></a>
+###### Art. 183 <a id="art-183"></a>
 
 Sont réservées les dispositions spéciales relatives à la reprise de dette en matière de partage successoral ou d’aliénation d’immeubles grevés de gages.
 
-## Deuxième partie: Des diverses espèces de contrats Titre sixième: De la vente et de l’échange Chapitre premier: Dispositions générales
+## Deuxième partie: Des diverses espèces de contrats
 
-### A. Droits et obligations des parties: en général
+### Titre sixième: De la vente et de l’échange
 
-#### Art. 184 <a id="art-184"></a>
+#### Chapitre premier: Dispositions générales
+
+##### A. Droits et obligations des parties: en général
+
+###### Art. 184 <a id="art-184"></a>
 
 <sup>1</sup> La vente est un contrat par lequel le vendeur s’oblige à livrer la chose vendue à l’acheteur et à lui en transférer la propriété, moyennant un prix que l’acheteur s’engage à lui payer.
 
@@ -1829,9 +1855,9 @@ Sont réservées les dispositions spéciales relatives à la reprise de dette en
 
 <sup>3</sup> Le prix de vente est suffisamment déterminé lorsqu’il peut l’être d’après les circonstances.
 
-### B. Profits et risques
+##### B. Profits et risques
 
-#### Art. 185 <a id="art-185"></a>
+###### Art. 185 <a id="art-185"></a>
 
 <sup>1</sup> Les profits et les risques de la chose passent à l’acquéreur dès la conclusion du contrat, sauf les exceptions résultant de circonstances ou de stipulations particulières.
 
@@ -1839,25 +1865,25 @@ Sont réservées les dispositions spéciales relatives à la reprise de dette en
 
 <sup>3</sup> Dans les contrats faits sous condition suspensive, les profits et les risques de la chose aliénée ne passent à l’acquéreur que dès l’accomplissement de la condition.
 
-### C. Législation cantonale réservée
+##### C. Législation cantonale réservée
 
-#### Art. 186 <a id="art-186"></a>
+###### Art. 186 <a id="art-186"></a>
 
 Il appartient à la législation cantonale de restreindre ou même de supprimer le droit de poursuivre en justice le recouvrement de créances résultant de la vente au détail de boissons spiritueuses, y compris les dépenses d’auberge.
 
-### Chapitre II: De la vente mobilière
+#### Chapitre II: De la vente mobilière
 
-#### A. Objet
+##### A. Objet
 
-##### Art. 187 <a id="art-187"></a>
+###### Art. 187 <a id="art-187"></a>
 
 <sup>1</sup> La vente mobilière est celle de toutes choses qui ne sont pas des biens-fonds ou des droits immatriculés comme immeubles au registre foncier.
 
 <sup>2</sup> La vente des parties intégrantes d’un immeuble est une vente mobilière lorsque, tels des fruits, les matériaux d’un bâtiment à démolir ou le produit des carrières, elles doivent être transférées comme meubles à l’acquéreur après leur séparation.
 
-#### B. Obligations du vendeur
+##### B. Obligations du vendeur
 
-##### I. Délivrance
+###### I. Délivrance
 
 ###### 1. Frais de la délivrance
 
@@ -1869,7 +1895,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 ###### Art. 189 <a id="art-189"></a>
 
-<sup>1</sup> Sauf usage ou convention contraire, les frais de transport sont à la charge de l’acheteur si la chose vendue doit être expédiée dans un au-tre lieu que celui de l’exécution du contrat.
+<sup>1</sup> Sauf usage ou convention contraire, les frais de transport sont à la charge de l’acheteur si la chose vendue doit être expédiée dans un autre lieu que celui de l’exécution du contrat.
 
 <sup>2</sup> Le vendeur est présumé avoir pris à sa charge les frais de transport, si la livraison a été stipulée franco.
 
@@ -1885,7 +1911,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 <sup>2</sup> Si l’acheteur entend demander la délivrance, il doit en informer le vendeur immédiatement après l’échéance du terme.
 
-###### b. Dommagesintérêts et calcul de ceux-ci
+###### b. Dommages-intérêts et calcul de ceux-ci
 
 ###### Art. 191 <a id="art-191"></a>
 
@@ -1895,15 +1921,15 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 <sup>3</sup> Si la vente porte sur des marchandises cotées à la bourse ou ayant un prix courant, l’acheteur peut se dispenser d’en acquérir d’autres et réclamer, à titre de dommages-intérêts, la différence entre le prix de vente et le cours du jour au terme fixé pour la livraison.
 
-##### II. Garantie en cas d’éviction
+###### II. Garantie en cas d’éviction
 
-###### 1. Obligation de
+###### 1. Obligation de garantir
 
 ###### Art. 192 <a id="art-192"></a>
 
 <sup>1</sup> Le vendeur est tenu de garantir l’acheteur de l’éviction qu’il souffre, dans la totalité ou dans une partie de la chose vendue, en raison d’un droit qui appartenait à un tiers déjà lors de la conclusion du contrat.
 
-<sup>2</sup> Si l’acheteur connaissait les risques d’éviction au moment de la conclusion du contrat, le vendeur n’est tenu que de la garantie qu’il a ex-pressément promise.
+<sup>2</sup> Si l’acheteur connaissait les risques d’éviction au moment de la conclusion du contrat, le vendeur n’est tenu que de la garantie qu’il a expressément promise.
 
 <sup>3</sup> Toute clause qui supprime ou restreint la garantie est nulle si le vendeur a intentionnellement dissimulé le droit appartenant au tiers.
 
@@ -1937,7 +1963,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 - 1. La restitution du prix payé, avec les intérêts, déduction faite des fruits et autres profits qu’il a perçus ou négligé de percevoir;
 - 2. Ses impenses, en tant qu’il ne peut s’en faire indemniser par le tiers qui l’évince;
-- 3. Tous les frais du procès, judiciaires et extrajudiciaires, à l’ex-ception de ceux qu’il aurait évités en dénonçant l’instance au vendeur;
+- 3. Tous les frais du procès, judiciaires et extrajudiciaires, à l’exception de ceux qu’il aurait évités en dénonçant l’instance au vendeur;
 - 4. Les autres dommages-intérêts résultant directement de l’éviction.
 
 <sup>2</sup> Le vendeur est également tenu de réparer tout autre préjudice subi par l’acheteur, s’il ne prouve qu’aucune faute ne lui est imputable.
@@ -1952,7 +1978,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 <sup>3</sup> Il doit alors rendre au vendeur la partie de la chose dont il n’a pas été évincé, avec les profits qu’il en a retirés dans l’intervalle.
 
-##### III. Garantie en raison des défauts de la chose
+###### III. Garantie en raison des défauts de la chose
 
 ###### 1. Objet de la garantie
 
@@ -1970,7 +1996,7 @@ Sauf usage ou convention contraire, les frais de la délivrance, notamment ceux 
 
 Il n’y a lieu à garantie dans le commerce du bétail (chevaux, ânes, mulets, race bovine, moutons, chèvres et porcs), que si le vendeur s’y est obligé par écrit envers l’acheteur ou s’il l’a intentionnellement induit en erreur.
 
-###### 2. Garantie ex-clue
+###### 2. Garantie exclue
 
 ###### Art. 199 <a id="art-199"></a>
 
@@ -1982,9 +2008,11 @@ Toute clause qui supprime ou restreint la garantie est nulle si le vendeur a fra
 
 <sup>1</sup> Le vendeur ne répond pas des défauts que l’acheteur connaissait au moment de la vente.
 
-<sup>2</sup> Il ne répond des défauts dont l’acheteur aurait dû s’apercevoir luimême en examinant la chose avec une attention suffisante, que s’il lui a affirmé qu’ils n’existaient pas.
+<sup>2</sup> Il ne répond des défauts dont l’acheteur aurait dû s’apercevoir lui-même en examinant la chose avec une attention suffisante, que s’il lui a affirmé qu’ils n’existaient pas.
 
 ###### 4. Vérification de la chose et avis au vendeur
+
+###### a. En général
 
 ###### Art. 201 <a id="art-201"></a>
 
@@ -2082,9 +2110,9 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 <sup>3</sup> Le vendeur ne peut invoquer la prescription d’un an, s’il est prouvé qu’il a induit l’acheteur en erreur intentionnellement.
 
-#### C. Obligations de l’acheteur
+##### C. Obligations de l’acheteur
 
-##### I. Paiement du prix et acceptation de la chose
+###### I. Paiement du prix et acceptation de la chose
 
 ###### Art. 211 <a id="art-211"></a>
 
@@ -2092,7 +2120,7 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 <sup>2</sup> Sauf usage ou convention contraire, la réception doit avoir lieu immédiatement.
 
-##### II. Détermination du prix
+###### II. Détermination du prix
 
 ###### Art. 212 <a id="art-212"></a>
 
@@ -2102,7 +2130,7 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 <sup>3</sup> Sont réservés les usages particuliers du commerce, d’après lesquels le prix de certaines marchandises se calcule, soit sur le poids brut, soit avec une déduction fixe ou de tant pour cent.
 
-##### III. Exigibilité et intérêts du prix de vente
+###### III. Exigibilité et intérêts du prix de vente
 
 ###### Art. 213 <a id="art-213"></a>
 
@@ -2110,7 +2138,7 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 <sup>2</sup> Indépendamment des dispositions sur la demeure encourue par la seule échéance du terme, le prix de vente porte intérêts, même sans interpellation, si tel est l’usage ou si l’acheteur peut retirer de la chose des fruits ou autres produits.
 
-##### IV. Demeure de l’acheteur
+###### IV. Demeure de l’acheteur
 
 ###### 1. Droit de résiliation du vendeur
 
@@ -2122,7 +2150,7 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 <sup>3</sup> Lorsque l’acheteur a été mis en possession de l’objet de la vente avant d’en avoir payé le prix, sa demeure n’autorise le vendeur à se départir du contrat et à répéter la chose que s’il s’en est expressément réservé le droit.
 
-###### 2. Dommagesintérêts et calcul de ceux-ci
+###### 2. Dommages-intérêts et calcul de ceux-ci
 
 ###### Art. 215 <a id="art-215"></a>
 
@@ -2130,32 +2158,32 @@ Le vendeur qui a induit l’acheteur en erreur intentionnellement ne peut se pr�
 
 <sup>2</sup> Lorsque la vente porte sur des marchandises cotées à la bourse ou ayant un prix courant, le vendeur peut se dispenser de les revendre, et réclamer, à titre de dommages-intérêts, la différence entre le prix de vente et le cours du jour au terme fixé pour l’exécution.
 
-### Chapitre III: De la vente d’immeubles
+#### Chapitre III: De la vente d’immeubles
 
-#### A. Forme du contrat
+##### A. Forme du contrat
 
-##### Art. 216 <a id="art-216"></a>
+###### Art. 216 <a id="art-216"></a>
 
 <sup>1</sup> Les ventes d’immeubles ne sont valables que si elles sont faites par acte authentique.
 
-<sup>2</sup> Les promesses de vente et les pactes de préemption, d’emption et de réméré portant sur un immeuble ne sont valables que s’ils ont été passés en la forme authentique. [^art_216-1]
+<sup>2</sup> Les promesses de vente et les pactes de préemption, d’emption et de réméré portant sur un immeuble ne sont valables que s’ils ont été passés en la forme authentique.[^art_216-1]
 
-<sup>3</sup> Les pactes de préemption qui ne fixent pas le prix à l’avance sont valables en la forme écrite. [^art_216-2]
+<sup>3</sup> Les pactes de préemption qui ne fixent pas le prix à l’avance sont valables en la forme écrite.[^art_216-2]
 
 [^art_216-1]: Nouvelle teneur selon le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 [^art_216-2]: Nouvelle teneur selon le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-#### Abis. Durée et annotation
+##### Abis. Durée et annotation
 
-##### Art. 216a [^art_216a-1] <a id="art-216a"></a>
+###### Art. 216*a*[^art_216a-1] <a id="art-216a"></a>
 
 Les droits de préemption et de réméré peuvent être convenus pour une durée de 25 ans au plus, les droits d’emption pour dix ans au plus, et être annotés au registre foncier.
 
 [^art_216a-1]: Introduit par le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-#### Ater. Transmissibilité par succession et cessibilité
+##### Ater. Transmissibilité par succession et cessibilité
 
-##### Art. 216b [^art_216b-1] <a id="art-216b"></a>
+###### Art. 216*b*[^art_216b-1] <a id="art-216b"></a>
 
 <sup>1</sup> Sauf convention contraire, les droits de préemption, d’emption et de réméré conventionnels sont transmissibles par succession, mais non cessibles.
 
@@ -2163,11 +2191,11 @@ Les droits de préemption et de réméré peuvent être convenus pour une durée
 
 [^art_216b-1]: Introduit par le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-#### Aquater. Droits de préemption
+##### Aquater. Droits de préemption
 
-##### I. Cas de pré-emption
+###### I. Cas de préemption
 
-###### Art. 216c [^art_216c-1] <a id="art-216c"></a>
+###### Art. 216*c*[^art_216c-1] <a id="art-216c"></a>
 
 <sup>1</sup> Le droit de préemption peut être invoqué en cas de vente de l’immeuble ainsi qu’à l’occasion de tout autre acte juridique équivalant économiquement à une vente (cas de préemption).
 
@@ -2175,9 +2203,9 @@ Les droits de préemption et de réméré peuvent être convenus pour une durée
 
 [^art_216c-1]: Introduit par le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-##### II. Effets du cas de préemption, conditions
+###### II. Effets du cas de préemption, conditions
 
-###### Art. 216d [^art_216d-1] <a id="art-216d"></a>
+###### Art. 216*d*[^art_216d-1] <a id="art-216d"></a>
 
 <sup>1</sup> Le vendeur doit informer les titulaires du droit de préemption de la conclusion du contrat de vente et de son contenu.
 
@@ -2187,36 +2215,34 @@ Les droits de préemption et de réméré peuvent être convenus pour une durée
 
 [^art_216d-1]: Introduit par le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-##### III. Exercice, préemption[^iii_exercice_préemption-1]
+###### III. Exercice, préemption
 
-[^iii_exercice_préemption-1]: Lire "péremption" (Dans le texte allemand "Verwirkung" et dans le texte italien "Perenzione").
-
-###### Art. 216e [^art_216e-1] <a id="art-216e"></a>
+###### Art. 216*e*[^art_216e-1] <a id="art-216e"></a>
 
 Si le titulaire du droit de préemption entend exercer son droit, il doit l’invoquer dans les trois mois à l’encontre du vendeur ou, si le droit est annoté au registre foncier, à l’encontre du propriétaire. Le délai commence à courir le jour où le titulaire a eu connaissance de la conclusion du contrat et de son contenu.
 
 [^art_216e-1]: Introduit par le ch. II de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404 1409; FF 1988 III 889).
 
-#### B. Vente conditionnelle et réserve de propriété
+##### B. Vente conditionnelle et réserve de propriété
 
-##### Art. 217 <a id="art-217"></a>
+###### Art. 217 <a id="art-217"></a>
 
 <sup>1</sup> Les ventes conditionnelles d’immeubles ne sont inscrites au registre foncier qu’après l’avènement de la condition.
 
 <sup>2</sup> Le pacte de réserve de propriété ne peut être inscrit.
 
-#### C. Immeubles agricoles
+##### C. Immeubles agricoles
 
-##### Art. 218 [^art_218-1] <a id="art-218"></a>
+###### Art. 218[^art_218-1] <a id="art-218"></a>
 
-L’aliénation des immeubles agricoles est  en outre régie par la loi fédérale du 4 octobre 1991 [^art_218-2] sur le droit foncier rural.
+L’aliénation des immeubles agricoles est en outre régie par la loi fédérale du 4 octobre 1991[^art_218-2] sur le droit foncier rural.
 
 [^art_218-1]: Nouvelle teneur selon l’art. 92 ch. 2 de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
 [^art_218-2]: RS 211.412.11
 
-#### D. Garantie
+##### D. Garantie
 
-##### Art. 219 <a id="art-219"></a>
+###### Art. 219 <a id="art-219"></a>
 
 <sup>1</sup> Sauf convention contraire, le vendeur est tenu d’indemniser l’acheteur lorsque l’immeuble n’a pas la contenance indiquée dans l’acte de vente.
 
@@ -2224,23 +2250,23 @@ L’aliénation des immeubles agricoles est  en outre régie par la loi fédéra
 
 <sup>3</sup> L’action en garantie pour les défauts d’un bâtiment se prescrit par cinq ans à compter du transfert de propriété.
 
-#### E. Profits et risques
+##### E. Profits et risques
 
-##### Art. 220 <a id="art-220"></a>
+###### Art. 220 <a id="art-220"></a>
 
 Lorsqu’un terme a été fixé conventionnellement pour la prise de possession de l’immeuble vendu, les profits et les risques de la chose sont présumés ne passer à l’acquéreur que dès l’échéance de ce terme.
 
-#### F. Renvoi aux règles de la vente
+##### F. Renvoi aux règles de la vente mobilière
 
-##### Art. 221 <a id="art-221"></a>
+###### Art. 221 <a id="art-221"></a>
 
 Les règles concernant la vente mobilière s’appliquent par analogie aux ventes d’immeubles.
 
-### Chapitre IV: De quelques espèces de vente
+#### Chapitre IV: De quelques espèces de vente
 
-#### A. Vente sur échantillon
+##### A. Vente sur échantillon
 
-##### Art. 222 <a id="art-222"></a>
+###### Art. 222 <a id="art-222"></a>
 
 <sup>1</sup> Dans la vente sur échantillon, celle des parties à qui l’échantillon a été confié n’est pas tenue de prouver l’identité de celui qu’elle représente avec celui qu’elle avait reçu; elle en est crue sur son affirmation personnelle en justice, même lorsque l’échantillon a changé de forme depuis sa remise, si ce changement est le résultat nécessaire de l’examen qui en a été fait.
 
@@ -2248,9 +2274,9 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 <sup>3</sup> Si l’échantillon s’est détérioré ou a péri chez l’acheteur, même sans la faute de celui-ci, le vendeur n’a plus à prouver que la chose est conforme à l’échantillon; il incombe à l’acheteur de prouver le contraire.
 
-#### B. Vente à l’essai ou à l’examen
+##### B. Vente à l’essai ou à l’examen
 
-##### I. Sa nature
+###### I. Sa nature
 
 ###### Art. 223 <a id="art-223"></a>
 
@@ -2258,7 +2284,7 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 <sup>2</sup> Tant que la chose n’est pas agréée, le vendeur en reste propriétaire, même si elle est passée en la possession de l’acheteur.
 
-##### II. Examen chez le vendeur
+###### II. Examen chez le vendeur
 
 ###### Art. 224 <a id="art-224"></a>
 
@@ -2266,7 +2292,7 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 <sup>2</sup> Faute d’un délai ainsi fixé, le vendeur peut, après un laps de temps convenable, sommer l’acheteur de déclarer s’il agrée la chose, et il cesse d’être lié si l’acheteur ne se prononce pas immédiatement.
 
-##### III. Examen chez l’acheteur
+###### III. Examen chez l’acheteur
 
 ###### Art. 225 <a id="art-225"></a>
 
@@ -2278,13 +2304,13 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 [^art_226-1]: Abrogé par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537).
 
-#### C. Ventes à tempérament
+##### C. Ventes à tempérament
 
-##### I. La vente par acomptes
+###### I. La vente par acomptes
 
 ###### 1. Définition; forme et contenu du contrat
 
-###### Art. 226a[^art_226a-1] <a id="art-226a"></a>
+###### Art. 226*a*[^art_226a-1] <a id="art-226a"></a>
 
 <sup>1</sup> Dans la vente par acomptes, le vendeur s’oblige à livrer à l’acheteur une chose mobilière avant le paiement intégral du prix et l’acheteur à s’acquitter du prix par paiements partiels.
 
@@ -2298,18 +2324,18 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 - 6. Toute autre prestation, en espèces ou en nature, à la charge de l’acheteur;
 - 7. Le montant et l’échéance du versement initial et des acomptes, ainsi que le nombre des acomptes;
 - 8. Le droit de l’acheteur de déclarer au vendeur, dans le délai de cinq jours, qu’il renonce à la conclusion du contrat;
-- 9.[^art_226a-2] Le cas échéant, le pacte de réserve de propriété et la cession de la créance du vendeur;
+- 9. [^art_226a-2] Le cas échéant, le pacte de réserve de propriété et la cession de la créance du vendeur;
 - 10. L’intérêt exigible de l’acheteur au bénéfice d’un sursis ou en demeure;
 - 11. Le lieu et la date de la signature du contrat.
 
-<sup>3</sup> Si l’objet de la vente, le montant du versement initial, le prix de vente au comptant et le prix de vente global ne sont pas indiqués, le contrat est nul; il l’est également lorsqu’il ne contient pas la mention du droit pour l’acheteur de renoncer à sa conclusion aux conditions prévues par l’article 226c.
+<sup>3</sup> Si l’objet de la vente, le montant du versement initial, le prix de vente au comptant et le prix de vente global ne sont pas indiqués, le contrat est nul; il l’est également lorsqu’il ne contient pas la mention du droit pour l’acheteur de renoncer à sa conclusion aux conditions prévues par l’article 226*c*.
 
 [^art_226a-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 [^art_226a-2]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 974 975; FF 1989 III 1189, 1990 I 108).
 
 ###### 2. Consentement du conjoint ou du représentant légal
 
-###### Art. 226b[^art_226b-1] <a id="art-226b"></a>
+###### Art. 226*b*[^art_226b-1] <a id="art-226b"></a>
 
 <sup>1</sup> La validité d’une vente par acomptes conclue par un acheteur marié est subordonnée au consentement écrit du conjoint, à la condition que les époux vivent en ménage commun et que l’engagement dépasse la somme de 1000 francs.
 
@@ -2321,11 +2347,11 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 ###### 3. Entrée en vigueur, déclaration de renonciation
 
-###### Art. 226c[^art_226c-1] <a id="art-226c"></a>
+###### Art. 226*c*[^art_226c-1] <a id="art-226c"></a>
 
 <sup>1</sup> Le contrat n’entre en vigueur pour l’acheteur que cinq jours après la remise en ses mains d’une copie signée par les parties. Pendant ce délai, l’acheteur peut déclarer par écrit au vendeur qu’il renonce à la conclusion du contrat. La renonciation anticipée à ce droit est nulle. Le délai est observé si la déclaration de renonciation est remise à la poste le dernier jour du délai.
 
-<sup>2</sup> Si le vendeur livre la chose avant l’expiration du délai mentionné au 1<sup>er</sup> alinéa, l’acheteur ne peut l’utiliser que dans la mesure nécessaire à l’examen usuel, faute de quoi le contrat entre en vigueur.
+<sup>2</sup> Si le vendeur livre la chose avant l’expiration du délai mentionné au 1er alinéa, l’acheteur ne peut l’utiliser que dans la mesure nécessaire à l’examen usuel, faute de quoi le contrat entre en vigueur.
 
 <sup>3</sup> Si l’acheteur renonce à la conclusion du contrat, aucun dédit ne peut être réclame.
 
@@ -2335,45 +2361,46 @@ Les règles concernant la vente mobilière s’appliquent par analogie aux vente
 
 ###### a. Versement initial et durée du contrat
 
-###### Art. 226d[^art_226d-1] <a id="art-226d"></a>
+###### Art. 226*d*[^art_226d-1] <a id="art-226d"></a>
 
 <sup>1</sup> L’acheteur est tenu d’effectuer au plus tard au moment de la livraison un versement initial minimum du cinquième du prix de vente au comptant et d’acquitter le solde dans un délai de deux ans et demi dès la conclusion du contrat.
 
-<sup>2</sup> Suivant la nature de l’objet de la vente, le Conseil fédéral peut, par voie d’ordonnance<sup>44,</sup> abaisser le versement initial légal jusqu’à 10 pour cent du prix de vente au comptant ou l’élever jusqu’à 35 pour cent et réduire jusqu’à un an et demi la durée légale maximum du contrat ou la prolonger jusqu’à cinq ans.
+<sup>2</sup> Suivant la nature de l’objet de la vente, le Conseil fédéral peut, par voie d’ordonnance[^art_226d-2], abaisser le versement initial légal jusqu’à 10 pour cent du prix de vente au comptant ou l’élever jusqu’à 35 pour cent et réduire jusqu’à un an et demi la durée légale maximum du contrat ou la prolonger jusqu’à cinq ans.
 
 <sup>3</sup> Le vendeur qui livre la chose à l’acheteur sans avoir reçu en entier le versement initial minimum fixé par la loi perd tout droit à la partie non payée de ce versement. Toute convention prévoyant le paiement d’acomptes à verser après l’expiration de la durée légale maximum du contrat est nulle, sauf si depuis la conclusion du contrat la situation économique de l’acheteur s’est modifiée considérablement à son détriment.
 
 <sup>4</sup> Toute augmentation du prix de vente tendant à compenser une renonciation au versement initial est nulle.
 
 [^art_226d-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
+[^art_226d-2]: Voir actuellement l’O du 23 avril 1975 concernant le versement initial minimum et la durée maximum du contrat en matière de vente par acomptes (RS 221.211.43).
 
 ###### b. ...
 
-###### Art. 226e <a id="art-226e"></a>
+###### Art. 226*e* <a id="art-226e"></a>
 
 ###### c. Exceptions de l’acheteur
 
-###### Art. 226f [^art_226f-1] <a id="art-226f"></a>
+###### Art. 226*f*[^art_226f-1] <a id="art-226f"></a>
 
 <sup>1</sup> L’acheteur ne peut pas renoncer d’avance au droit de compenser avec les créances du vendeur la créance que la vente par acomptes lui donne envers ce dernier.
 
 <sup>2</sup> Les exceptions de l’acheteur quant à la créance résultant du prix de vente ne peuvent, en cas de cession, être ni restreintes ni annulées.
 
-[^art_226f-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226f à 226k, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
+[^art_226f-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
 
 ###### d. Paiement du solde au comptant
 
-###### Art. 226g[^art_226g-1] <a id="art-226g"></a>
+###### Art. 226*g*[^art_226g-1] <a id="art-226g"></a>
 
 Sauf s’il a remis des effets de change en vue du paiement, l’acheteur peut en tout temps acquitter en un seul versement le solde du prix de vente. Toutes les majorations du prix de vente au comptant, calculées d’après la durée du contrat, sont réduites au moins de moitié proportionnellement à la réduction de la durée du contrat.
 
-[^art_226g-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226f à 226k, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
+[^art_226g-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
 
 ###### 5. Demeure de l’acheteur
 
 ###### a. Droit d’option du vendeur
 
-###### Art. 226h[^art_226h-1] <a id="art-226h"></a>
+###### Art. 226*h*[^art_226h-1] <a id="art-226h"></a>
 
 <sup>1</sup> Si l’acheteur est en demeure pour le paiement du versement initial, le vendeur ne peut qu’exiger ce versement ou résilier le contrat.
 
@@ -2381,41 +2408,41 @@ Sauf s’il a remis des effets de change en vue du paiement, l’acheteur peut e
 
 <sup>3</sup> Le vendeur doit impartir à l’acheteur un délai de quatorze jours au moins avant de pouvoir exiger le solde du prix de vente ou résilier le contrat.
 
-[^art_226h-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226f à 226k, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
+[^art_226h-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
 
 ###### b. Résiliation
 
-###### Art. 226i[^art_226i-1] <a id="art-226i"></a>
+###### Art. 226*i*[^art_226i-1] <a id="art-226i"></a>
 
 <sup>1</sup> Si l’acheteur est en demeure et que le vendeur résilie le contrat après avoir livré la chose, ils sont tenus de restituer les prestations qu’ils se sont faites. Le vendeur peut en outre réclamer un loyer équitable et une indemnité pour la détérioration de la chose. Il ne peut cependant exiger plus que ce qu’il aurait obtenu si le contrat avait été exécuté à temps.
 
 <sup>2</sup> Si le vendeur résilie le contrat avant d’avoir livré la chose, il ne peut exiger de l’acheteur qu’un intérêt équitable sur le capital et une indemnité pour la moins-value subie par la chose depuis la conclusion du contrat. Si une peine conventionnelle a été prévue, elle ne peut pas dépasser 10 pour cent du prix de vente au comptant.
 
-[^art_226i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226f à 226k, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
+[^art_226i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
 
 ###### c. Octroi de facilités de paiement par le juge
 
-###### Art 226k[^art_226k-1] <a id="art-226k"></a>
+###### Art 226*k*[^art_226k-1] <a id="art-226k"></a>
 
 Le juge peut accorder des facilités de paiement à l’acheteur en demeure et interdire au vendeur de reprendre la chose si l’acheteur offre la garantie de remplir ses obligations et s’il n’en résulte aucun préjudice pour le vendeur.
 
-[^art_226k-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226f à 226k, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
+[^art_226k-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537). Pour les art. 226*f* à 226*k*, voir l’art. 3 disp. fin. mod. 23 mars 1962, à la fin du CO.
 
 ###### 6. ...
 
-###### Art. 226l <a id="art-226l"></a>
+###### Art. 226*l* <a id="art-226l"></a>
 
 ###### 7. Champ d’application
 
-###### Art. 226m[^art_226m-1] <a id="art-226m"></a>
+###### Art. 226*m*[^art_226m-1] <a id="art-226m"></a>
 
 <sup>1</sup> Les dispositions qui précédent s’appliquent à tous les actes juridiques et combinaisons d’actes juridiques, en particulier aux contrats de location-vente, en tant que les parties visent les mêmes buts économiques que dans la vente par acomptes, quelles que soient les formes juridiques dont elles se servent.
 
-<sup>2</sup> Ces dispositions sont applicables par analogie aux prêts accordés pour permettre d’acquérir des choses mobilières, lorsque le vendeur cède au prêteur sa créance envers l’acheteur, avec ou sans réserve de propriété, ou que le vendeur et le prêteur s’entendent d’une autre manière pour procurer la chose à l’acheteur contre paiement ultérieur du prix par acomptes. Le contrat de prêt doit contenir en particulier les indications énumérées à l’article 226a, 2<sup>e</sup> alinéa, le prix de vente au comptant et le prix de vente global étant toutefois remplacés par la valeur nominale et le montant global du prêt.
+<sup>2</sup> Ces dispositions sont applicables par analogie aux prêts accordés pour permettre d’acquérir des choses mobilières, lorsque le vendeur cède au prêteur sa créance envers l’acheteur, avec ou sans réserve de propriété, ou que le vendeur et le prêteur s’entendent d’une autre manière pour procurer la chose à l’acheteur contre paiement ultérieur du prix par acomptes. Le contrat de prêt doit contenir en particulier les indications énumérées à l’article 226*a*, 2e alinéa, le prix de vente au comptant et le prix de vente global étant toutefois remplacés par la valeur nominale et le montant global du prêt.
 
 <sup>3</sup> Les dispositions sur la vente par acomptes sont inapplicables aux achats au comptant effectués au moyen de prêts par acomptes si le versement initial minimum fixé par la loi a été fait en mains du prêteur et si le prix de vente au comptant est acquitté sans supplément lors de la conclusion de la vente.
 
-<sup>4</sup> Les articles 226h, 2<sup>e</sup> alinéa, 226i, 1<sup>er</sup> alinéa, et 226k sont seuls applicables lorsque l’acheteur est inscrit au registre du commerce comme raison sociale ou comme personne autorisée à signer pour une raison individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entre-prise artisanale ou industrielle ou à un usage professionnel; il en est de même lorsque le prix de vente global ne dépasse pas 200 francs, ni la durée du contrat six mois, ou lorsque le prix de vente global doit être payé en moins de quatre acomptes, versement initial compris.
+<sup>4</sup> Les articles 226*h*, 2e alinéa, 226*i*, 1er alinéa, et 226*k* sont seuls applicables lorsque l’acheteur est inscrit au registre du commerce comme raison sociale ou comme personne autorisée à signer pour une raison individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel; il en est de même lorsque le prix de vente global ne dépasse pas 200 francs, ni la durée du contrat six mois, ou lorsque le prix de vente global doit être payé en moins de quatre acomptes, versement initial compris.
 
 [^art_226m-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
@@ -2423,11 +2450,11 @@ Le juge peut accorder des facilités de paiement à l’acheteur en demeure et i
 
 [^art_227-1]: Abrogé par le ch. I de la LF du 23 mars 1962 (RO 1962 1082; FF 1960 I 537).
 
-##### II. La vente avec paiements pré-alables
+###### II. La vente avec paiements préalables
 
 ###### 1. Définition: forme et contenu du contrat
 
-###### Art. 227a[^art_227a-1] <a id="art-227a"></a>
+###### Art. 227*a*[^art_227a-1] <a id="art-227a"></a>
 
 <sup>1</sup> Dans la vente avec paiements préalables, l’acheteur s’oblige à acquitter d’avance par acomptes le prix de vente d’une chose mobilière et le vendeur à remettre la chose à l’acheteur après paiement de ce prix.
 
@@ -2439,42 +2466,43 @@ Le juge peut accorder des facilités de paiement à l’acheteur en demeure et i
 - 4. Le nombre, le montant et l’échéance des paiements préalables, ainsi que la durée du contrat;
 - 5. La banque habilitée à recevoir les paiements préalables;
 - 6. L’intérêt dû à l’acheteur;
-- 7. Le droit de l’acheteur de déclarer au vendeur, dans le délai de cinq jours, qu’il renonce à la conclusion du contrat; 8. Le droit de dénonciation de l’acheteur, ainsi que le dédit à payer de ce fait;
+- 7. Le droit de l’acheteur de déclarer au vendeur, dans le délai de cinq jours, qu’il renonce à la conclusion du contrat;
+- 8. Le droit de dénonciation de l’acheteur, ainsi que le dédit à payer de ce fait;
 - 9. Le lieu et la date de la signature du contrat.
 
 [^art_227a-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
 ###### 2. Droits et obligations des parties
 
-###### a. Sûreté des paiements pré-alables
+###### a. Sûreté des paiements préalables
 
-###### Art. 227b[^art_227b-1] <a id="art-227b"></a>
+###### Art. 227*b*[^art_227b-1] <a id="art-227b"></a>
 
 <sup>1</sup> Lorsque le contrat est conclu pour plus d’une année ou pour une durée indéterminée, l’acheteur doit effectuer les paiements préalables à une banque mentionnée dans le contrat et soumise à la loi fédérale du 8 novembre 1934[^art_227b-2] sur les banques et les caisses d’épargne. Ces paiements sont portés sur un compte d’épargne ou de dépôt établi à son nom et produisant l’intérêt usuel.
 
 <sup>2</sup> La banque doit sauvegarder les intérêts des deux parties. Des retraits d’argent sont subordonnés au consentement des parties; ce consentement ne peut pas être donné d’avance.
 
-<sup>3</sup> Si l’acheteur dénonce le contrat en application de l’article 227f, le vendeur perd tous ses droits envers lui.[^art_227b-3]
+<sup>3</sup> Si l’acheteur dénonce le contrat en application de l’article 227*f*, le vendeur perd tous ses droits envers lui.[^art_227b-3]
 
 [^art_227b-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 [^art_227b-2]: RS 952.0
-[^art_227b-3]: Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+[^art_227b-3]: Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 
 ###### b. Droit de l’acheteur d’exiger la livraison
 
-###### Art. 227c[^art_227c-1] <a id="art-227c"></a>
+###### Art. 227*c*[^art_227c-1] <a id="art-227c"></a>
 
 <sup>1</sup> L’acheteur peut en tout temps exiger la livraison de la chose contre paiement du prix de vente entier; il doit toutefois accorder au vendeur les délais de livraison usuels si celui-ci doit d’abord se procurer la chose.
 
 <sup>2</sup> Le vendeur ne peut livrer la chose à l’acheteur que si les dispositions relatives au contrat de vente par acomptes sont respectées.
 
-<sup>3</sup> Lorsque l’acheteur a acquis plusieurs choses ou s’est réservé le droit de choisir, il peut se les faire remettre par livraisons partielles après avoir effectué le versement initial minimum prévu à l’article 226d, à moins que la chose ne forme un ensemble. Lorsque le prix de vente n’est pas entièrement versé, le vendeur titre de sûreté 10 pour cent du solde de la créance.
+<sup>3</sup> Lorsque l’acheteur a acquis plusieurs choses ou s’est réservé le droit de choisir, il peut se les faire remettre par livraisons partielles après avoir effectué le versement initial minimum prévu à l’article 226*d*, à moins que la chose ne forme un ensemble. Lorsque le prix de vente n’est pas entièrement versé, le vendeur titre de sûreté 10 pour cent du solde de la créance.
 
 [^art_227c-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
 ###### c. Paiement du prix
 
-###### Art. 227d[^art_227d-1] <a id="art-227d"></a>
+###### Art. 227*d*[^art_227d-1] <a id="art-227d"></a>
 
 Lorsque le contrat est conclu pour plus d’une année ou pour une durée indéterminée, le prix de vente doit être acquitté lors de la livraison de la chose. L’acheteur peut cependant déjà libérer en faveur du vendeur son avoir jusqu’à concurrence du tiers du prix en ce sens ne peut pas être stipulé lors de la conclusion du contrat.
 
@@ -2482,7 +2510,7 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 ###### d. Fixation du prix
 
-###### Art. 227e[^art_227e-1] <a id="art-227e"></a>
+###### Art. 227*e*[^art_227e-1] <a id="art-227e"></a>
 
 <sup>1</sup> Si le prix de vente est fixé lors de la conclusion du contrat, toute clause prévoyant un supplément de prix est nulle.
 
@@ -2496,7 +2524,7 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 ###### a. Droit de dénonciation
 
-###### Art. 227f[^art_227f-1] <a id="art-227f"></a>
+###### Art. 227*f*[^art_227f-1] <a id="art-227f"></a>
 
 <sup>1</sup> Jusqu’au moment où il se fait livrer la chose, l’acheteur peut en tout temps dénoncer le contrat dont la durée dépasse une année ou est indéterminée.
 
@@ -2508,7 +2536,7 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 ###### b. Durée du contrat
 
-###### Art. 227g[^art_227g-1] <a id="art-227g"></a>
+###### Art. 227*g*[^art_227g-1] <a id="art-227g"></a>
 
 <sup>1</sup> L’obligation d’effectuer des paiements préalables prend fin après cinq ans.
 
@@ -2518,23 +2546,23 @@ Lorsque le contrat est conclu pour plus d’une année ou pour une durée indét
 
 ###### 4. Demeure de l’acheteur
 
-###### Art. 227h[^art_227h-1] <a id="art-227h"></a>
+###### Art. 227*h*[^art_227h-1] <a id="art-227h"></a>
 
 <sup>1</sup> Lorsque l’acheteur est en demeure pour un ou plusieurs paiements préalables, le vendeur ne peut exiger que les paiements échus; toutefois, lorsque deux paiements représentant ensemble au moins le dixième de la créance globale ou un seul paiement préalable représentant au moins le quart de cette créance ou encore le dernier paiement sont échus, le vendeur est en outre en droit de résilier le contrat après l’expiration d’un délai d’un mois.
 
-<sup>2</sup> Lorsque le vendeur résilie le contrat conclu pour une année au plus, l’article 226i, 2<sup>e</sup> alinéa, est applicable par analogie. Lorsque la durée du contrat dépasse une année, le vendeur ne peut exiger que le dédit au sens de l’article 227f, 2<sup>e</sup> alinéa, ainsi que les bonifications qu’il avait accordées à l’acheteur en plus des intérêts bancaires au taux usuel.
+<sup>2</sup> Lorsque le vendeur résilie le contrat conclu pour une année au plus, l’article 226*i*, 2e alinéa, est applicable par analogie. Lorsque la durée du contrat dépasse une année, le vendeur ne peut exiger que le dédit au sens de l’article 227*f*, 2e alinéa, ainsi que les bonifications qu’il avait accordées à l’acheteur en plus des intérêts bancaires au taux usuel.
 
 <sup>3</sup> Si, dans le cas d’un contrat conclu pour plus d’une année, l’acheteur a demandé la livraison de la chose, le vendeur peut exiger un intérêt équitable sur le capital et une indemnité pour la moins-value subie entre-temps par la chose. Si une peine conventionnelle a été prévue, elle ne peut pas excéder 10 pour cent du prix de vente.
 
-<sup>4</sup> Si la chose a déjà été livrée, l’article 226i, 1<sup>er</sup> alinéa, est applicable à la résiliation du contrat.
+<sup>4</sup> Si la chose a déjà été livrée, l’article 226*i*, 1er alinéa, est applicable à la résiliation du contrat.
 
 [^art_227h-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
 ###### 5. Champ d’application
 
-###### Art. 227i[^art_227i-1] <a id="art-227i"></a>
+###### Art. 227*i*[^art_227i-1] <a id="art-227i"></a>
 
-Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au registre du commerce comme raison sociale ou comme personne autorisée à signer pour une raison individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel.
+Les articles 227*a* à 227*h* sont inapplicables lorsque l’acheteur est inscrit au registre du commerce comme raison sociale ou comme personne autorisée à signer pour une raison individuelle ou une société commerciale ou lorsque la vente se rapporte à des objets qui, par leur nature, sont destinés surtout à une entreprise artisanale ou industrielle ou à un usage professionnel.
 
 [^art_227i-1]: Introduit par le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
@@ -2549,9 +2577,9 @@ Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au
 [^art_228-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 [^art_228-2]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 974 975; FF 1989 III 1189, 1990 I 108).
 
-#### D. Enchères
+##### D. Enchères
 
-##### I. Conclusion de la vente
+###### I. Conclusion de la vente
 
 ###### Art. 229 <a id="art-229"></a>
 
@@ -2561,7 +2589,7 @@ Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au
 
 <sup>3</sup> La personne qui dirige les enchères est réputée avoir le droit d’adjuger la chose au plus offrant, si le vendeur n’a pas manifesté d’intention contraire.
 
-##### II. Nullité des enchères
+###### II. Nullité des enchères
 
 ###### Art. 230 <a id="art-230"></a>
 
@@ -2569,7 +2597,7 @@ Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au
 
 <sup>2</sup> Dans les enchères forcées, l’action est portée devant l’autorité de surveillance en matière de poursuites et de faillite; dans les autres cas, devant le juge.
 
-##### III. Quand l’enchérisseur est lié
+###### III. Quand l’enchérisseur est lié
 
 ###### 1. En général
 
@@ -2587,7 +2615,7 @@ Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au
 
 <sup>2</sup> Sont nulles les clauses qui obligeraient l’enchérisseur à maintenir sa mise au-delà des enchères; cette disposition ne s’applique pas aux enchères forcées, ni aux cas dans lesquels la vente doit être soumise à la ratification d’une autorité.
 
-##### IV. Paiement comptant
+###### IV. Paiement comptant
 
 ###### Art. 233 <a id="art-233"></a>
 
@@ -2595,7 +2623,7 @@ Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au
 
 <sup>2</sup> Le vendeur peut immédiatement se départir du contrat, s’il n’est pas payé comptant ou selon les conditions de vente.
 
-##### V. Garantie
+###### V. Garantie
 
 ###### Art. 234 <a id="art-234"></a>
 
@@ -2603,9 +2631,9 @@ Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au
 
 <sup>2</sup> L’adjudicataire acquiert la chose dans l’état et avec les droits et les charges qui résultent soit des registres publics ou des conditions de vente, soit de la loi elle-même.
 
-<sup>3</sup> Dans les enchères publiques et volontaires, le vendeur est tenu de la même garantie que dans les ventes ordinaires; il peut toutefois, par des conditions de vente dûment publiées, s’affranchir de toute garantie au-tre que celle dérivant de son dol.
+<sup>3</sup> Dans les enchères publiques et volontaires, le vendeur est tenu de la même garantie que dans les ventes ordinaires; il peut toutefois, par des conditions de vente dûment publiées, s’affranchir de toute garantie autre que celle dérivant de son dol.
 
-##### VI. Transfert de la propriété
+###### VI. Transfert de la propriété
 
 ###### Art. 235 <a id="art-235"></a>
 
@@ -2615,23 +2643,23 @@ Les articles 227a à 227h sont inapplicables lorsque l’acheteur est inscrit au
 
 <sup>3</sup> Sont réservées les règles concernant les adjudications au cours d’enchères forcées.
 
-##### VII. Droit cantonal
+###### VII. Droit cantonal
 
 ###### Art. 236 <a id="art-236"></a>
 
 Les cantons peuvent, en matière d’enchères publiques, édicter d’autres règles pourvu qu’elles ne dérogent pas au droit fédéral.
 
-### Chapitre V: De l’échange
+#### Chapitre V: De l’échange
 
-#### A. Renvoi aux règles de la vente
+##### A. Renvoi aux règles de la vente
 
-##### Art. 237 <a id="art-237"></a>
+###### Art. 237 <a id="art-237"></a>
 
 Les règles de la vente s’appliquent au contrat d’échange, en ce sens que chacun des copermutants est traité comme vendeur a la chose qu’il promet et comme acheteur quant à la chose qui lui est promise.
 
-#### B. Garantie
+##### B. Garantie
 
-##### Art. 238 <a id="art-238"></a>
+###### Art. 238 <a id="art-238"></a>
 
 Le copermutant qui est évincé de la chose par lui reçue ou qui l’a rendue en raison de ses défauts peut, à son choix, demander des dommages-intérêts ou répéter la chose qu’il a délivrée.
 
@@ -2657,7 +2685,7 @@ Le copermutant qui est évincé de la chose par lui reçue ou qui l’a rendue e
 
 <sup>2</sup> Les biens d’un incapable ne peuvent être donnés que sous réserve de la responsabilité de ses représentants légaux et en observant les règles prescrites en matière de tutelle.
 
-<sup>3</sup> Une donation peut être annulée à la demande de l’autorité tutélaire, lorsque le donateur est interdit pour cause de prodigalité et que la pro-cédure d’interdiction a été commencée contre lui dans l’année qui a suivi la donation.
+<sup>3</sup> Une donation peut être annulée à la demande de l’autorité tutélaire, lorsque le donateur est interdit pour cause de prodigalité et que la procédure d’interdiction a été commencée contre lui dans l’année qui a suivi la donation.
 
 ##### II. De recevoir
 
@@ -2739,11 +2767,11 @@ Celui qui, dans l’intention de donner, dispose d’une chose en faveur d’un 
 
 Le donateur peut révoquer les dons manuels et les promesses de donner qu’il a exécutées et actionner en restitution jusqu’à concurrence de l’enrichissement actuel de l’autre partie:
 
-- 1.[^art_249-1] Lorsque le donataire a commis un infraction pénale grave contre le donateur ou l’un de ses proches;
+- 1. [^art_249-1] Lorsque le donataire a commis un infraction pénale grave contre le donateur ou l’un de ses proches;
 - 2. Lorsqu’il a gravement failli aux devoirs que la loi lui impose envers le donateur ou sa famille;
 - 3. Lorsqu’il n’exécute pas, sans cause légitime, les charges grevant la donation.
 
-[^art_249-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
+[^art_249-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 
 ##### II. Révocation de la promesse de donner et refus d’exécution
 
@@ -2773,25 +2801,25 @@ Le donateur peut révoquer les dons manuels et les promesses de donner qu’il a
 
 Sauf disposition contraire, la donation qui a pour objet des prestations périodiques s’éteint au décès du donateur.
 
-### Titre huitième:[^titre_huitième_66_du_bail_à_loyer-1] Du bail à loyer
+### Titre huitième:[^titre_huitième_du_bail_à_loyer-1] Du bail à loyer
 
-[^titre_huitième_66_du_bail_à_loyer-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juillet 1990 (RO 1990 802 834; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du présent code.
+[^titre_huitième_du_bail_à_loyer-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juillet 1990 (RO 1990 802 834; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du présent code.
 
-### Chapitre premier: Dispositions générales
+#### Chapitre premier: Dispositions générales
 
-#### A. Définition et champ d’application
+##### A. Définition et champ d’application
 
-##### I. Définition
+###### I. Définition
 
 ###### Art. 253 <a id="art-253"></a>
 
 Le bail à loyer est un contrat par lequel le bailleur s’oblige à céder l’usage d’une chose au locataire, moyennant un loyer.
 
-##### II. Champ d’application
+###### II. Champ d’application
 
 ###### 1. Dispositions concernant les baux d’habitations et de locaux commerciaux
 
-###### Art. 253a <a id="art-253a"></a>
+###### Art. 253*a* <a id="art-253a"></a>
 
 <sup>1</sup> Les dispositions concernant les baux d’habitations et de locaux commerciaux s’appliquent aussi aux choses dont l’usage est cédé avec ces habitations ou locaux commerciaux.
 
@@ -2801,7 +2829,7 @@ Le bail à loyer est un contrat par lequel le bailleur s’oblige à céder l’
 
 ###### 2. Dispositions concernant la protection contre les loyers abusifs
 
-###### Art. 253b <a id="art-253b"></a>
+###### Art. 253*b* <a id="art-253b"></a>
 
 <sup>1</sup> Les dispositions sur la protection contre les loyers abusifs (art. 269 et s.) s’appliquent par analogie aux baux à ferme non agricoles et aux autres contrats qui visent principalement la cession à titre onéreux de l’usage d’habitations ou de locaux commerciaux.
 
@@ -2809,15 +2837,15 @@ Le bail à loyer est un contrat par lequel le bailleur s’oblige à céder l’
 
 <sup>3</sup> Les dispositions relatives à la contestation des loyers abusifs ne s’appliquent pas aux locaux d’habitation en faveur desquels des mesures d’encouragement ont été prises par les pouvoirs publics et dont le loyer est soumis au contrôle d’une autorité.
 
-#### B. Transactions couplées
+##### B. Transactions couplées
 
-##### Art. 254 <a id="art-254"></a>
+###### Art. 254 <a id="art-254"></a>
 
 Une transaction couplée avec le bail d’habitations ou de locaux commerciaux est nulle lorsque la conclusion ou la continuation du bail y est subordonnée et que, par cette transaction, le locataire contracte envers le bailleur ou un tiers des obligations qui ne sont pas en relation directe avec l’usage de la chose louée.
 
-#### C. Durée du bail
+##### C. Durée du bail
 
-##### Art. 255 <a id="art-255"></a>
+###### Art. 255 <a id="art-255"></a>
 
 <sup>1</sup> Le bail peut être conclu pour une durée déterminée ou indéterminée.
 
@@ -2825,9 +2853,9 @@ Une transaction couplée avec le bail d’habitations ou de locaux commerciaux e
 
 <sup>3</sup> Les autres baux sont réputés conclus pour une durée indéterminée.
 
-#### D. Obligations du bailleur
+##### D. Obligations du bailleur
 
-##### I. En général
+###### I. En général
 
 ###### Art. 256 <a id="art-256"></a>
 
@@ -2838,35 +2866,35 @@ Une transaction couplée avec le bail d’habitations ou de locaux commerciaux e
 - a. Dans des conditions générales préimprimées;
 - b. Dans les baux d’habitations ou de locaux commerciaux.
 
-##### II. Obligation de renseigner
+###### II. Obligation de renseigner
 
-###### Art. 256a <a id="art-256a"></a>
+###### Art. 256*a* <a id="art-256a"></a>
 
 <sup>1</sup> Si un procès-verbal a été établi lors de la restitution de la chose à la fin du bail précédent, le bailleur doit, sur demande, présenter ce document au nouveau locataire lors de la délivrance de la chose.
 
 <sup>2</sup> De même, le locataire peut exiger que le montant du loyer fixé dans le contrat de bail précédent lui soit communiqué.
 
-##### III. Contributions publiques et charges
+###### III. Contributions publiques et charges
 
-###### Art. 256b <a id="art-256b"></a>
+###### Art. 256*b* <a id="art-256b"></a>
 
 Le bailleur supporte les contributions publiques et les charges qui grèvent la chose louée.
 
-#### E. Obligations du locataire
+##### E. Obligations du locataire
 
-##### I. Paiement du loyer et des frais accessoires
+###### I. Paiement du loyer et des frais accessoires
+
+###### 1. Loyer
 
 ###### Art. 257 <a id="art-257"></a>
 
 Le loyer est la rémunération due par le locataire au bailleur pour la cession de l’usage de la chose.
 
-###### 1. Loyer
-
 ###### 2. Frais accessoires
 
 ###### a. En général
 
-###### Art. 257a <a id="art-257a"></a>
+###### Art. 257*a* <a id="art-257a"></a>
 
 <sup>1</sup> Les frais accessoires sont dus pour les prestations fournies par le bailleur ou un tiers en rapport avec l’usage de la chose.
 
@@ -2874,7 +2902,7 @@ Le loyer est la rémunération due par le locataire au bailleur pour la cession 
 
 ###### b. Habitations et locaux commerciaux
 
-###### Art. 257b <a id="art-257b"></a>
+###### Art. 257*b* <a id="art-257b"></a>
 
 <sup>1</sup> Pour les habitations et les locaux commerciaux, on entend par frais accessoires les dépenses effectives du bailleur pour des prestations en rapport avec l’usage de la chose, telles que frais de chauffage, d’eau chaude et autres frais d’exploitation, ainsi que les contributions publiques qui résultent de l’utilisation de la chose.
 
@@ -2882,21 +2910,21 @@ Le loyer est la rémunération due par le locataire au bailleur pour la cession 
 
 ###### 3. Termes de paiement
 
-###### Art. 257c <a id="art-257c"></a>
+###### Art. 257*c* <a id="art-257c"></a>
 
 Le locataire doit payer le loyer et, le cas échéant, les frais accessoires, à la fin de chaque mois, mais au plus tard à l’expiration du bail, sauf convention ou usage local contraires.
 
 ###### 4. Demeure du locataire
 
-###### Art. 257d <a id="art-257d"></a>
+###### Art. 257*d* <a id="art-257d"></a>
 
 <sup>1</sup> Lorsque, après la réception de la chose, le locataire a du retard pour s’acquitter d’un terme ou de frais accessoires échus, le bailleur peut lui fixer par écrit un délai de paiement et lui signifier qu’à défaut de paiement dans ce délai il résiliera le bail. Ce délai sera de dix jours au moins et, pour les baux d’habitations ou de locaux commerciaux, de 30 jours au moins.
 
 <sup>2</sup> Faute de paiement dans le délai fixé, le bailleur peut résilier le contrat avec effet immédiat; les baux d’habitations et de locaux commerciaux peuvent être résiliés moyennant un délai de congé minimum de 30 jours pour la fin d’un mois.
 
-##### II. Sûretés fournies par le locataire
+###### II. Sûretés fournies par le locataire
 
-###### Art. 257e <a id="art-257e"></a>
+###### Art. 257*e* <a id="art-257e"></a>
 
 <sup>1</sup> Si le locataire d’habitations ou de locaux commerciaux fournit des sûretés en espèces ou sous forme de papiers-valeurs, le bailleur doit les déposer auprès d’une banque, sur un compte d’épargne ou de dépôt au nom du locataire.
 
@@ -2906,9 +2934,9 @@ Le locataire doit payer le loyer et, le cas échéant, les frais accessoires, à
 
 <sup>4</sup> Les cantons peuvent édicter des dispositions complémentaires.
 
-##### III. Diligence et égards envers les voisins
+###### III. Diligence et égards envers les voisins
 
-###### Art. 257f <a id="art-257f"></a>
+###### Art. 257*f* <a id="art-257f"></a>
 
 <sup>1</sup> Le locataire est tenu d’user de la chose avec le soin nécessaire.
 
@@ -2918,50 +2946,50 @@ Le locataire doit payer le loyer et, le cas échéant, les frais accessoires, à
 
 <sup>4</sup> Les baux d’habitations et de locaux commerciaux peuvent toutefois être résiliés avec effet immédiat, si le locataire cause volontairement un préjudice grave à la chose.
 
-##### IV. Obligation d’aviser le bailleur
+###### IV. Obligation d’aviser le bailleur
 
-###### Art. 257g <a id="art-257g"></a>
+###### Art. 257*g* <a id="art-257g"></a>
 
 <sup>1</sup> Le locataire doit signaler au bailleur les défauts auxquels il n’est pas tenu de remédier lui-même.
 
 <sup>2</sup> Le locataire répond du dommage résultant de l’omission d’aviser le bailleur.
 
-##### V. Obligation de tolérer les réparations et inspections de la chose
+###### V. Obligation de tolérer les réparations et inspections de la chose
 
-###### Art. 257h <a id="art-257h"></a>
+###### Art. 257*h* <a id="art-257h"></a>
 
 <sup>1</sup> Le locataire doit tolérer les travaux destinés à remédier aux défauts de la chose ainsi qu’à réparer ou à prévenir des dommages.
 
 <sup>2</sup> Le locataire doit autoriser le bailleur à inspecter la chose dans la mesure où cet examen est nécessaire à l’entretien, à la vente ou à une location ultérieure.
 
-<sup>3</sup> Le bailleur doit annoncer à temps au locataire les travaux et les inspections et tenir compte, lors de leur accomplissement, des intérêts de celui-ci; les prétentions éventuelles du locataire en réduction du loyer (art. 259d) et en dommages-intérêts (art. 259e) sont réservées.
+<sup>3</sup> Le bailleur doit annoncer à temps au locataire les travaux et les inspections et tenir compte, lors de leur accomplissement, des intérêts de celui-ci; les prétentions éventuelles du locataire en réduction du loyer (art. 259*d*) et en dommages-intérêts (art. 259*e*) sont réservées.
 
-#### F. Inexécution ou exécution imparfaite du contrat lors de la délivrance de la chose
+##### F. Inexécution ou exécution imparfaite du contrat lors de la délivrance de la chose
 
-##### Art. 258 <a id="art-258"></a>
+###### Art. 258 <a id="art-258"></a>
 
 <sup>1</sup> Si le bailleur ne délivre pas la chose à la date convenue ou qu’il la délivre avec des défauts qui excluent ou entravent considérablement l’usage pour lequel elle a été louée, le locataire peut invoquer les articles 107 à 109 concernant l’inexécution des contrats.
 
-<sup>2</sup> Si malgré de tels défauts, le locataire accepte la chose et réclame l’exécution parfaite du contrat, il ne peut faire valoir que les prétentions qu’il serait en droit d’élever si les défauts étaient apparus pendant le bail (art. 259a à 259i).
+<sup>2</sup> Si malgré de tels défauts, le locataire accepte la chose et réclame l’exécution parfaite du contrat, il ne peut faire valoir que les prétentions qu’il serait en droit d’élever si les défauts étaient apparus pendant le bail (art. 259*a* à 259*i*).
 
-<sup>3</sup> Le locataire peut faire valoir les prétentions prévues aux articles 259a à 259i même si, au moment de la délivrance, la chose présente des défauts:
+<sup>3</sup> Le locataire peut faire valoir les prétentions prévues aux articles 259*a* à 259*i* même si, au moment de la délivrance, la chose présente des défauts:
 
-- a. Qui restreignent l’usage pour lequel elle a été louée, sans l’ex-clure ni l’entraver considérablement;
+- a. Qui restreignent l’usage pour lequel elle a été louée, sans l’exclure ni l’entraver considérablement;
 - b. Auxquels, pendant le bail, le locataire devrait remédier à ses propres frais (art. 259).
 
-#### G. Défauts pendant le bail
+##### G. Défauts pendant le bail
 
-##### I. Obligation du locataire de faire les menus travaux de nettoyage et de réparation
+###### I. Obligation du locataire de faire les menus travaux de nettoyage et de réparation
 
 ###### Art. 259 <a id="art-259"></a>
 
 Le locataire doit, conformément à l’usage local, remédier à ses frais aux défauts qui peuvent être éliminés par les menus travaux de nettoyage ou de réparation indispensables à l’entretien normal de la chose.
 
-##### II. Droits du locataire
+###### II. Droits du locataire
 
 ###### 1. En général
 
-###### Art. 259a <a id="art-259a"></a>
+###### Art. 259*a* <a id="art-259a"></a>
 
 <sup>1</sup> Lorsque apparaissent des défauts de la chose qui ne sont pas imputables au locataire et auxquels il n’est pas tenu de remédier à ses frais ou lorsque le locataire est empêché d’user de la chose conformément au contrat, il peut exiger du bailleur:
 
@@ -2976,7 +3004,7 @@ Le locataire doit, conformément à l’usage local, remédier à ses frais aux 
 
 ###### a. Principe
 
-###### Art. 259b <a id="art-259b"></a>
+###### Art. 259*b* <a id="art-259b"></a>
 
 Lorsque le bailleur a connaissance d’un défaut et qu’il n’y a pas remédié dans un délai convenable, le locataire peut:
 
@@ -2985,25 +3013,25 @@ Lorsque le bailleur a connaissance d’un défaut et qu’il n’y a pas remédi
 
 ###### b. Exception
 
-###### Art. 259c <a id="art-259c"></a>
+###### Art. 259*c* <a id="art-259c"></a>
 
 Le locataire ne peut pas exiger la remise en état de la chose lorsque le bailleur remplace celle-ci, dans un délai convenable, par une chose sans défaut.
 
 ###### 3. Réduction du loyer
 
-###### Art. 259d <a id="art-259d"></a>
+###### Art. 259*d* <a id="art-259d"></a>
 
 Si le défaut entrave ou restreint l’usage pour lequel la chose a été louée, le locataire peut exiger du bailleur une réduction proportionnelle du loyer à partir du moment où le bailleur a eu connaissance du défaut et jusqu’à l’élimination de ce dernier.
 
-###### 4. Dommagesintérêts
+###### 4. Dommages-intérêts
 
-###### Art. 259e <a id="art-259e"></a>
+###### Art. 259*e* <a id="art-259e"></a>
 
 Si, en raison du défaut, le locataire a subi un dommage, le bailleur lui doit des dommages-intérêts s’il ne prouve qu’aucune faute ne lui est imputable.
 
 ###### 5. Prise en charge du procès
 
-###### Art. 259f <a id="art-259f"></a>
+###### Art. 259*f* <a id="art-259f"></a>
 
 Si un tiers fait valoir sur la chose un droit incompatible avec celui du locataire, le bailleur est tenu de se charger du procès sur l’avertissement du locataire.
 
@@ -3011,7 +3039,7 @@ Si un tiers fait valoir sur la chose un droit incompatible avec celui du locatai
 
 ###### a. Principe
 
-###### Art. 259g <a id="art-259g"></a>
+###### Art. 259*g* <a id="art-259g"></a>
 
 <sup>1</sup> Le locataire d’un immeuble qui exige la réparation d’un défaut doit fixer par écrit au bailleur un délai raisonnable à cet effet; il peut lui signifier qu’à défaut de réparation dans ce délai, il consignera auprès d’un office désigné par le canton les loyers à échoir. Le locataire avisera par écrit le bailleur de son intention de consigner les loyers.
 
@@ -3019,7 +3047,7 @@ Si un tiers fait valoir sur la chose un droit incompatible avec celui du locatai
 
 ###### b. Libération des loyers consignés
 
-###### Art. 259h <a id="art-259h"></a>
+###### Art. 259*h* <a id="art-259h"></a>
 
 <sup>1</sup> Les loyers consignés sont acquis au bailleur si le locataire ne fait pas valoir, dans les 30 jours qui suivent l’échéance du premier loyer consigné, ses prétentions contre le bailleur auprès de l’autorité de conciliation.
 
@@ -3027,25 +3055,25 @@ Si un tiers fait valoir sur la chose un droit incompatible avec celui du locatai
 
 ###### c. Procédure
 
-###### Art. 259i <a id="art-259i"></a>
+###### Art. 259*i* <a id="art-259i"></a>
 
 <sup>1</sup> L’autorité de conciliation s’efforce d’amener les parties à un accord. Si elle n’y parvient pas, elle rend une décision quant aux prétentions des parties et à l’affectation des loyers.
 
 <sup>2</sup> La partie qui succombe peut saisir le juge dans les 30 jours, à défaut de quoi la décision de l’autorité de conciliation devient définitive.
 
-#### H. Rénovation et modification
+##### H. Rénovation et modification
 
-##### I. Par le bailleur
+###### I. Par le bailleur
 
 ###### Art. 260 <a id="art-260"></a>
 
 <sup>1</sup> Le bailleur n’a le droit de rénover ou de modifier la chose que si les travaux peuvent raisonnablement être imposés au locataire et que le bail n’a pas été résilié.
 
-<sup>2</sup> Lors de l’exécution de tels travaux, le bailleur doit tenir compte des intérêts du locataire; les prétentions du locataire en réduction du loyer (art. 259d) et en dommages-intérêts (art. 259e) sont réservées.
+<sup>2</sup> Lors de l’exécution de tels travaux, le bailleur doit tenir compte des intérêts du locataire; les prétentions du locataire en réduction du loyer (art. 259*d*) et en dommages-intérêts (art. 259*e*) sont réservées.
 
-##### II. Par le locataire
+###### II. Par le locataire
 
-###### Art. 260a <a id="art-260a"></a>
+###### Art. 260*a* <a id="art-260a"></a>
 
 <sup>1</sup> Le locataire n’a le droit de rénover ou de modifier la chose qu’avec le consentement écrit du bailleur.
 
@@ -3053,9 +3081,9 @@ Si un tiers fait valoir sur la chose un droit incompatible avec celui du locatai
 
 <sup>3</sup> Si, à la fin du bail, la chose présente une plus-value considérable résultant de la rénovation ou de la modification acceptées par le bailleur, le locataire peut exiger une indemnité pour cette plus-value; sont réservées les conventions écrites prévoyant des indemnités plus élevées.
 
-#### J. Changement de propriétaire
+##### J. Changement de propriétaire
 
-##### I. Aliénation de la chose
+###### I. Aliénation de la chose
 
 ###### Art. 261 <a id="art-261"></a>
 
@@ -3063,30 +3091,30 @@ Si un tiers fait valoir sur la chose un droit incompatible avec celui du locatai
 
 <sup>2</sup> Le nouveau propriétaire peut cependant:
 
-- a. Pour les habitations ou les locaux commerciaux, résilier le bail en observant le délai de congé légal pour le prochain terme légal s’il fait valoir un besoin urgent pour lui-même ou ses pro-ches parents ou alliés;
+- a. Pour les habitations ou les locaux commerciaux, résilier le bail en observant le délai de congé légal pour le prochain terme légal s’il fait valoir un besoin urgent pour lui-même ou ses proches parents ou alliés;
 - b. Pour une autre chose, résilier le bail en observant le délai de congé légal pour le prochain terme légal, à moins que le contrat ne permette d’y mettre fin plus tôt.
 
 <sup>3</sup> Si le nouveau propriétaire résilie le contrat plus tôt que ne le permettrait le bail, le bailleur précédent répond de tous les dommages ainsi causés au locataire.
 
 <sup>4</sup> Les dispositions relatives à l’expropriation sont réservées.
 
-##### II. Droits réels limités
+###### II. Droits réels limités
 
-###### Art. 261a <a id="art-261a"></a>
+###### Art. 261*a* <a id="art-261a"></a>
 
 Lorsque le bailleur accorde à un tiers un droit réel limité et que cette opération équivaut à un changement de propriétaire, les dispositions sur l’aliénation de la chose louée sont applicables par analogie.
 
-##### III. Annotation au registre foncier
+###### III. Annotation au registre foncier
 
-###### Art. 261b <a id="art-261b"></a>
+###### Art. 261*b* <a id="art-261b"></a>
 
 <sup>1</sup> Les parties peuvent stipuler l’annotation de baux d’immeubles au registre foncier.
 
 <sup>2</sup> L’annotation oblige tout nouveau propriétaire à laisser au locataire l’usage de l’immeuble en conformité du bail.
 
-#### K. Sous-location
+##### K. Sous-location
 
-##### Art. 262 <a id="art-262"></a>
+###### Art. 262 <a id="art-262"></a>
 
 <sup>1</sup> Le locataire peut sous-louer tout ou partie de la chose avec le consentement du bailleur.
 
@@ -3098,9 +3126,9 @@ Lorsque le bailleur accorde à un tiers un droit réel limité et que cette opé
 
 <sup>3</sup> Le locataire est garant envers le bailleur que le sous-locataire n’emploiera la chose qu’à l’usage autorisé par le bail principal. Le bailleur peut s’adresser directement au sous-locataire à l’effet de l’y obliger.
 
-#### L. Transfert du bail à un tiers
+##### L. Transfert du bail à un tiers
 
-##### Art. 263 <a id="art-263"></a>
+###### Art. 263 <a id="art-263"></a>
 
 <sup>1</sup> Le locataire d’un local commercial peut transférer son bail à un tiers avec le consentement écrit du bailleur.
 
@@ -3110,9 +3138,9 @@ Lorsque le bailleur accorde à un tiers un droit réel limité et que cette opé
 
 <sup>4</sup> Le locataire est libéré de ses obligations envers le bailleur. Il répond toutefois solidairement avec le tiers jusqu’à l’expiration de la durée du bail ou la résiliation de celui-ci selon le contrat ou la loi mais, dans tous les cas, pour deux ans au plus.
 
-#### M. Restitution anticipée de la chose
+##### M. Restitution anticipée de la chose
 
-##### Art. 264 <a id="art-264"></a>
+###### Art. 264 <a id="art-264"></a>
 
 <sup>1</sup> Lorsque le locataire restitue la chose sans observer les délai ou terme de congé, il n’est libéré de ses obligations envers le bailleur que s’il lui présente un nouveau locataire qui soit solvable et que le bailleur ne puisse raisonnablement refuser; le nouveau locataire doit en outre être disposé à reprendre le bail aux mêmes conditions.
 
@@ -3123,15 +3151,15 @@ Lorsque le bailleur accorde à un tiers un droit réel limité et que cette opé
 - a. De la valeur des impenses qu’il a pu épargner ainsi que
 - b. Des profits qu’il a retirés d’un autre usage de la chose ou auxquels il a intentionnellement renoncé.
 
-#### N. Compensation
+##### N. Compensation
 
-##### Art. 265 <a id="art-265"></a>
+###### Art. 265 <a id="art-265"></a>
 
 Le bailleur et le locataire ne peuvent renoncer à l’avance au droit de compenser les créances découlant du bail.
 
-#### O. Fin du bail
+##### O. Fin du bail
 
-##### I. Expiration de la durée convenue
+###### I. Expiration de la durée convenue
 
 ###### Art. 266 <a id="art-266"></a>
 
@@ -3139,11 +3167,11 @@ Le bailleur et le locataire ne peuvent renoncer à l’avance au droit de compen
 
 <sup>2</sup> Si le bail est reconduit tacitement, il devient un contrat de durée indéterminée.
 
-##### II. Délais et termes de congés
+###### II. Délais et termes de congés
 
 ###### 1. En général
 
-###### Art. 266a <a id="art-266a"></a>
+###### Art. 266*a* <a id="art-266a"></a>
 
 <sup>1</sup> Lorsque le bail est de durée indéterminée, une partie peut le résilier en observant les délais de congé et les termes légaux, sauf si un délai plus long ou un autre terme ont été convenus.
 
@@ -3151,39 +3179,39 @@ Le bailleur et le locataire ne peuvent renoncer à l’avance au droit de compen
 
 ###### 2. Immeubles et constructions mobilières
 
-###### Art. 266b <a id="art-266b"></a>
+###### Art. 266*b* <a id="art-266b"></a>
 
 Une partie peut résilier le bail d’un immeuble ou d’une construction mobilière en observant un délai de congé de trois mois pour le terme fixé par l’usage local ou, à défaut d’un tel usage, pour la fin d’un semestre de bail.
 
 ###### 3. Habitations
 
-###### Art. 266c <a id="art-266c"></a>
+###### Art. 266*c* <a id="art-266c"></a>
 
 Une partie peut résilier le bail d’une habitation en observant un délai de congé de trois mois pour le terme fixé par l’usage local ou, à défaut d’un tel usage, pour la fin d’un trimestre de bail.
 
 ###### 4. Locaux commerciaux
 
-###### Art. 266d <a id="art-266d"></a>
+###### Art. 266*d* <a id="art-266d"></a>
 
 Une partie peut résilier le bail d’un local commercial en observant un délai de congé de six mois pour le terme fixé par l’usage local ou, à défaut d’un tel usage, pour la fin d’un trimestre de bail.
 
 ###### 5. Chambres meublées et places de stationnement
 
-###### Art. 266e <a id="art-266e"></a>
+###### Art. 266*e* <a id="art-266e"></a>
 
 Une partie peut résilier le bail d’une chambre meublée, d’une place de stationnement ou d’une autre installation analogue louée séparément en observant un délai de congé de deux semaines pour la fin d’un mois de bail.
 
 ###### 6. Choses mobilières
 
-###### Art. 266f <a id="art-266f"></a>
+###### Art. 266*f* <a id="art-266f"></a>
 
 Une partie peut résilier le bail de choses mobilières à n’importe quel moment, en observant un délai de congé de trois jours.
 
-##### III. Congé extra-ordinaire
+###### III. Congé extraordinaire
 
 ###### 1. Justes motifs
 
-###### Art. 266g <a id="art-266g"></a>
+###### Art. 266*g* <a id="art-266g"></a>
 
 <sup>1</sup> Si, pour de justes motifs, l’exécution du contrat devient intolérable pour une partie, celle-ci peut résilier le bail à n’importe quel moment, en observant le délai de congé légal.
 
@@ -3191,7 +3219,7 @@ Une partie peut résilier le bail de choses mobilières à n’importe quel mome
 
 ###### 2. Faillite du locataire
 
-###### Art. 266h <a id="art-266h"></a>
+###### Art. 266*h* <a id="art-266h"></a>
 
 <sup>1</sup> En cas de faillite du locataire après la délivrance de la chose, le bailleur peut exiger que des sûretés lui soient fournies pour les loyers à échoir. A cet effet, il s’adresse par écrit au locataire et à l’administration de la faillite en leur fixant un délai convenable.
 
@@ -3199,21 +3227,21 @@ Une partie peut résilier le bail de choses mobilières à n’importe quel mome
 
 ###### 3. Décès du locataire
 
-###### Art. 266i <a id="art-266i"></a>
+###### Art. 266*i* <a id="art-266i"></a>
 
 En cas de décès du locataire, ses héritiers peuvent résilier le contrat en observant le délai de congé légal pour le prochain terme légal.
 
 ###### 4. Chose mobilière
 
-###### Art. 266k <a id="art-266k"></a>
+###### Art. 266*k* <a id="art-266k"></a>
 
 Le locataire d’une chose mobilière servant à son usage privé et louée par le bailleur dans l’exercice de son activité professionnelle peut résilier le bail en observant un délai de congé minimum de 30 jours pour la fin d’un trimestre de bail. Le bailleur n’a droit de ce chef à aucune indemnité.
 
-##### IV. Forme du congé pour les habitations et les locaux commerciaux
+###### IV. Forme du congé pour les habitations et les locaux commerciaux
 
 ###### 1. En général
 
-###### Art. 266l <a id="art-266l"></a>
+###### Art. 266*l* <a id="art-266l"></a>
 
 <sup>1</sup> Le congé des baux d’habitations et de locaux commerciaux doit être donné par écrit.
 
@@ -3223,7 +3251,7 @@ Le locataire d’une chose mobilière servant à son usage privé et louée par 
 
 ###### a. Congé donné par le locataire
 
-###### Art. 266m <a id="art-266m"></a>
+###### Art. 266*m* <a id="art-266m"></a>
 
 <sup>1</sup> Lorsque la chose louée sert de logement à la famille, un époux ne peut résilier le bail sans le consentement exprès de son conjoint.
 
@@ -3231,19 +3259,19 @@ Le locataire d’une chose mobilière servant à son usage privé et louée par 
 
 ###### b. Congé donné par le bailleur
 
-###### Art. 266n <a id="art-266n"></a>
+###### Art. 266*n* <a id="art-266n"></a>
 
-Le congé donné par le bailleur ainsi que la fixation d’un délai de paiement assorti d’une menace de résiliation (art. 257d) doivent être communiqués séparément au locataire et à son conjoint.
+Le congé donné par le bailleur ainsi que la fixation d’un délai de paiement assorti d’une menace de résiliation (art. 257*d*) doivent être communiqués séparément au locataire et à son conjoint.
 
 ###### 3. Nullité du congé
 
-###### Art. 266o <a id="art-266o"></a>
+###### Art. 266*o* <a id="art-266o"></a>
 
-Le congé qui ne satisfait pas aux conditions prévues aux articles 266l à 266n est nul.
+Le congé qui ne satisfait pas aux conditions prévues aux articles 266*l* à 266*n* est nul.
 
-#### P. Restitution de la chose
+##### P. Restitution de la chose
 
-##### I. En général
+###### I. En général
 
 ###### Art. 267 <a id="art-267"></a>
 
@@ -3251,9 +3279,9 @@ Le congé qui ne satisfait pas aux conditions prévues aux articles 266l à 266n
 
 <sup>2</sup> Est nulle toute convention conclue avant la fin du bail et prévoyant que le locataire devra verser une indemnité destinée à couvrir autre chose qu’un dommage éventuel.
 
-##### II. Vérification de l’état de la chose et avis au locataire
+###### II. Vérification de l’état de la chose et avis au locataire
 
-###### Art. 267a <a id="art-267a"></a>
+###### Art. 267*a* <a id="art-267a"></a>
 
 <sup>1</sup> Lors de la restitution, le bailleur doit vérifier l’état de la chose et aviser immédiatement le locataire des défauts dont celui-ci répond.
 
@@ -3261,9 +3289,9 @@ Le congé qui ne satisfait pas aux conditions prévues aux articles 266l à 266n
 
 <sup>3</sup> Si le bailleur découvre plus tard des défauts de ce genre, il doit les signaler immédiatement au locataire.
 
-#### Q. Droit de rétention du bailleur
+##### Q. Droit de rétention du bailleur
 
-##### I. Objet
+###### I. Objet
 
 ###### Art. 268 <a id="art-268"></a>
 
@@ -3273,35 +3301,35 @@ Le congé qui ne satisfait pas aux conditions prévues aux articles 266l à 266n
 
 <sup>3</sup> Ne sont pas soumis au droit de rétention les biens qui ne pourraient être saisis par les créanciers du locataire.
 
-##### II. Choses appartenant à des tiers
+###### II. Choses appartenant à des tiers
 
-###### Art. 268a <a id="art-268a"></a>
+###### Art. 268*a* <a id="art-268a"></a>
 
-<sup>1</sup> Les droits des tiers sur des choses dont le bailleur savait ou devait savoir qu’elles n’étaient pas la propriété du locataire prévalent sur le droit de rétention; il en va de même pour les choses que le possesseur a perdues, qui lui ont été volées ou dont il est dessaisi de quelque au-tre manière contre sa volonté.
+<sup>1</sup> Les droits des tiers sur des choses dont le bailleur savait ou devait savoir qu’elles n’étaient pas la propriété du locataire prévalent sur le droit de rétention; il en va de même pour les choses que le possesseur a perdues, qui lui ont été volées ou dont il est dessaisi de quelque autre manière contre sa volonté.
 
 <sup>2</sup> Lorsque le bailleur apprend seulement au cours du bail que des meubles apportés par le locataire ne sont pas la propriété de ce dernier, son droit de rétention sur ces meubles s’éteint s’il ne résilie pas le contrat pour le prochain terme.
 
-##### III. Exercice du droit
+###### III. Exercice du droit
 
-###### Art. 268b <a id="art-268b"></a>
+###### Art. 268*b* <a id="art-268b"></a>
 
 <sup>1</sup> Lorsque le locataire veut déménager ou a l’intention d’emporter les meubles qui se trouvent dans les locaux loués, le bailleur peut, avec l’assistance de l’autorité compétente, en retenir autant qu’il en faut pour garantir sa créance.
 
 <sup>2</sup> Les objets emportés clandestinement ou avec violence peuvent être réintégrés avec l’assistance de la force publique dans les dix jours qui suivent leur déplacement.
 
-### Chapitre II: Protection contre les loyers abusifs ou d’autres prétentions abusives du bailleur en matière de baux d’habitations et de locaux commerciaux
+#### Chapitre II: Protection contre les loyers abusifs ou d’autres prétentions abusives du bailleur en matière de baux d’habitations et de locaux commerciaux
 
-#### A. Loyers abusifs
+##### A. Loyers abusifs
 
-##### I. Règle
+###### I. Règle
 
 ###### Art. 269 <a id="art-269"></a>
 
 Les loyers sont abusifs lorsqu’ils permettent au bailleur d’obtenir un rendement excessif de la chose louée ou lorsqu’ils résultent d’un prix d’achat manifestement exagéré.
 
-##### II. Exceptions
+###### II. Exceptions
 
-###### Art. 269a <a id="art-269a"></a>
+###### Art. 269*a* <a id="art-269a"></a>
 
 Ne sont en règle générale pas abusifs les loyers qui, notamment:
 
@@ -3309,17 +3337,18 @@ Ne sont en règle générale pas abusifs les loyers qui, notamment:
 - b. Sont justifiés par des hausses de coûts ou par des prestations supplémentaires du bailleur;
 - c. Se situent, lorsqu’il s’agit de constructions récentes, dans les limites du rendement brut permettant de couvrir les frais;
 - d. Ne servent qu’à compenser une réduction du loyer accordée antérieurement grâce au report partiel des frais usuels de financement et sont fixés dans un plan de paiement connu du locataire à l’avance;
-- e. Ne compensent que le renchérissement pour le capital exposé aux risques; f. N’excèdent pas les limites recommandées dans les contrats-cadres conclus entre les associations de bailleurs et de locataires ou les organisations qui défendent des intérêts semblables.
+- e. Ne compensent que le renchérissement pour le capital exposé aux risques;
+- f. N’excèdent pas les limites recommandées dans les contrats-cadres conclus entre les associations de bailleurs et de locataires ou les organisations qui défendent des intérêts semblables.
 
-#### B. Loyers indexés
+##### B. Loyers indexés
 
-##### Art. 269b <a id="art-269b"></a>
+###### Art. 269*b* <a id="art-269b"></a>
 
 Les conventions prévoyant que le loyer est adapté en fonction d’un indice ne sont valables que si le bail est conclu pour une durée minimale de cinq ans et que la référence est l’indice suisse des prix à la consommation.
 
-#### C. Loyers échelonnés
+##### C. Loyers échelonnés
 
-##### Art. 269c <a id="art-269c"></a>
+###### Art. 269*c* <a id="art-269c"></a>
 
 Les conventions prévoyant que le loyer sera majoré périodiquement d’un montant déterminé ne sont valables que si:
 
@@ -3327,9 +3356,9 @@ Les conventions prévoyant que le loyer sera majoré périodiquement d’un mont
 - b. Le loyer n’est pas augmenté plus d’une fois par an; et
 - c. Le montant de l’augmentation est fixé en francs.
 
-#### D. Augmentations de loyer et autres modifications unilatérales du contrat par le bailleur
+##### D. Augmentations de loyer et autres modifications unilatérales du contrat par le bailleur
 
-##### Art. 269d <a id="art-269d"></a>
+###### Art. 269*d* <a id="art-269d"></a>
 
 <sup>1</sup> Le bailleur peut en tout temps majorer le loyer pour le prochain terme de résiliation. L’avis de majoration du loyer, avec indication des motifs, doit parvenir au locataire dix jours au moins avant le début du délai de résiliation et être effectué au moyen d’une formule agréée par le canton.
 
@@ -3339,67 +3368,67 @@ Les conventions prévoyant que le loyer sera majoré périodiquement d’un mont
 - b. Les motifs ne sont pas indiqués;
 - c. Elles sont assorties d’une résiliation ou d’une menace de résiliation.
 
-<sup>3</sup> Les 1<sup>er</sup> et 2<sup>e</sup> alinéas sont aussi applicables lorsque le bailleur envisage d’apporter unilatéralement au contrat d’autres modifications au détriment du locataire, par exemple en diminuant ses prestations ou en introduisant de nouveaux frais accessoires.
+<sup>3</sup> Les 1er et 2e alinéas sont aussi applicables lorsque le bailleur envisage d’apporter unilatéralement au contrat d’autres modifications au détriment du locataire, par exemple en diminuant ses prestations ou en introduisant de nouveaux frais accessoires.
 
-#### E. Contestation du loyer
+##### E. Contestation du loyer
 
-##### I. Demande de diminution du loyer
+###### I. Demande de diminution du loyer
 
 ###### 1. Loyer initial
 
 ###### Art. 270 <a id="art-270"></a>
 
-<sup>1</sup> Lorsque le locataire estime que le montant du loyer initial est abusif au sens des articles 269 et 269a, il peut le contester devant l’autorité de conciliation dans les 30 jours qui suivent la réception de la chose et en demander la diminution:
+<sup>1</sup> Lorsque le locataire estime que le montant du loyer initial est abusif au sens des articles 269 et 269*a*, il peut le contester devant l’autorité de conciliation dans les 30 jours qui suivent la réception de la chose et en demander la diminution:
 
 - a. S’il a été contraint de conclure le bail par nécessité personnelle ou familiale ou en raison de la situation sur le marché local du logement et des locaux commerciaux; ou
 - b. Si le bailleur a sensiblement augmenté le loyer initial pour la même chose par rapport au précédent loyer.
 
-<sup>2</sup> En cas de pénurie de logements, les cantons peuvent rendre obligatoire, sur tout ou partie de leur territoire, l’usage de la formule officielle mentionnée à l’article 269d pour la conclusion de tout nouveau bail.
+<sup>2</sup> En cas de pénurie de logements, les cantons peuvent rendre obligatoire, sur tout ou partie de leur territoire, l’usage de la formule officielle mentionnée à l’article 269*d* pour la conclusion de tout nouveau bail.
 
 ###### 2. En cours de bail
 
-###### Art. 270a <a id="art-270a"></a>
+###### Art. 270*a* <a id="art-270a"></a>
 
-<sup>1</sup> Le locataire peut contester le montant du loyer et en demander la diminution pour le prochain terme de résiliation, s’il a une raison d’admettre que la chose louée procure au bailleur un rendement ex-cessif au sens des articles 269 et 269a, à cause d’une notable modification des bases de calcul, résultant en particulier d’une baisse des frais.
+<sup>1</sup> Le locataire peut contester le montant du loyer et en demander la diminution pour le prochain terme de résiliation, s’il a une raison d’admettre que la chose louée procure au bailleur un rendement excessif au sens des articles 269 et 269*a*, à cause d’une notable modification des bases de calcul, résultant en particulier d’une baisse des frais.
 
-<sup>2</sup> Le locataire doit adresser par écrit sa demande de diminution au bailleur, qui a un délai de 30 jours pour se déterminer. Si le bailleur ne donne pas suite à la demande, qu’il ne l’accepte que partiellement ou qu’il ne répond pas dans le délai prescrit, le locataire peut saisir l’au-torité de conciliation dans un délai de 30 jours.
+<sup>2</sup> Le locataire doit adresser par écrit sa demande de diminution au bailleur, qui a un délai de 30 jours pour se déterminer. Si le bailleur ne donne pas suite à la demande, qu’il ne l’accepte que partiellement ou qu’il ne répond pas dans le délai prescrit, le locataire peut saisir l’autorité de conciliation dans un délai de 30 jours.
 
-<sup>3</sup> Le 2<sup>e</sup> alinéa n’est pas applicable lorsque le locataire qui conteste une augmentation de loyer en demande simultanément la diminution.
+<sup>3</sup> Le 2e alinéa n’est pas applicable lorsque le locataire qui conteste une augmentation de loyer en demande simultanément la diminution.
 
-##### II. Contestation des augmentations de loyer et des autres modifications unilatérales du contrat
+###### II. Contestation des augmentations de loyer et des autres modifications unilatérales du contrat
 
-###### Art. 270b <a id="art-270b"></a>
+###### Art. 270*b* <a id="art-270b"></a>
 
-<sup>1</sup> Si le locataire estime qu’une majoration de loyer est abusive au sens des articles 269 et 269a, il peut la contester devant l’autorité de conciliation dans les 30 jours qui suivent l’avis de majoration.
+<sup>1</sup> Si le locataire estime qu’une majoration de loyer est abusive au sens des articles 269 et 269*a*, il peut la contester devant l’autorité de conciliation dans les 30 jours qui suivent l’avis de majoration.
 
-<sup>2</sup> Le 1<sup>er</sup> alinéa est aussi applicable lorsque le bailleur apporte unilatéralement au contrat d’autres modifications au détriment du locataire, par exemple en diminuant ses prestations ou en introduisant de nouveaux frais accessoires.
+<sup>2</sup> Le 1er alinéa est aussi applicable lorsque le bailleur apporte unilatéralement au contrat d’autres modifications au détriment du locataire, par exemple en diminuant ses prestations ou en introduisant de nouveaux frais accessoires.
 
-##### III. Contestation des loyers indexés
+###### III. Contestation des loyers indexés
 
-###### Art. 270c <a id="art-270c"></a>
+###### Art. 270*c* <a id="art-270c"></a>
 
 Sous réserve de la contestation du loyer initial, une partie peut seulement faire valoir devant l’autorité de conciliation que l’augmentation ou la diminution du loyer demandée par l’autre partie n’est pas justifiée par une variation de l’indice ou qu’elle ne correspond pas à l’ampleur de celle-ci.
 
-##### IV. Contestation des loyers éche-
+###### IV. Contestation des loyers échelonnés
 
-###### Art. 270d <a id="art-270d"></a>
+###### Art. 270*d* <a id="art-270d"></a>
 
 Sous réserve de la contestation du loyer initial, le locataire ne peut pas contester le loyer pendant le bail.
 
-#### F. Validité du bail pendant la procédure de contestation
+##### F. Validité du bail pendant la procédure de contestation
 
-##### Art. 270e <a id="art-270e"></a>
+###### Art. 270*e* <a id="art-270e"></a>
 
 Le bail reste en vigueur sans changement:
 
 - a. Pendant la procédure de conciliation, si les parties ne sont pas parvenues à un accord;
-- b. Pendant la procédure judiciaire, sous réserve des mesures pro-visionnelles ordonnées par le juge.
+- b. Pendant la procédure judiciaire, sous réserve des mesures provisionnelles ordonnées par le juge.
 
-### Chapitre III: Protection contre les congés concernant les baux d’habitations et de locaux commerciaux
+#### Chapitre III: Protection contre les congés concernant les baux d’habitations et de locaux commerciaux
 
-#### A. Annulabilité du congé
+##### A. Annulabilité du congé
 
-##### I. En général
+###### I. En général
 
 ###### Art. 271 <a id="art-271"></a>
 
@@ -3407,37 +3436,37 @@ Le bail reste en vigueur sans changement:
 
 <sup>2</sup> Le congé doit être motivé si l’autre partie le demande.
 
-##### II. Congé donné par le bailleur
+###### II. Congé donné par le bailleur
 
-###### Art. 271a <a id="art-271a"></a>
+###### Art. 271*a* <a id="art-271a"></a>
 
 <sup>1</sup> Le congé est annulable lorsqu’il est donné par le bailleur, notamment:
 
 - a. Parce que le locataire fait valoir de bonne foi des prétentions découlant du bail;
 - b. Dans le but d’imposer une modification unilatérale du bail défavorable au locataire ou une adaptation de loyer;
 - c. Seulement dans le but d’amener le locataire à acheter l’appartement loué;
-- d. Pendant une procédure de conciliation ou une procédure judiciaire en rapport avec le bail, à moins que le locataire ne pro-cède au mépris des règles de la bonne foi;
+- d. Pendant une procédure de conciliation ou une procédure judiciaire en rapport avec le bail, à moins que le locataire ne procède au mépris des règles de la bonne foi;
 - e. Dans les trois ans à compter de la fin d’une procédure de conciliation ou d’une procédure judiciaire au sujet du bail et si le bailleur:
-- 1. A succombé dans une large mesure;
-- 2. A abandonné ou considérablement réduit ses prétentions ou conclusions;
-- 3. A renoncé à saisir le juge;
-- 4. A conclu une transaction ou s’est entendu de toute autre manière avec le locataire.
+  - 1. A succombé dans une large mesure;
+  - 2. A abandonné ou considérablement réduit ses prétentions ou conclusions;
+  - 3. A renoncé à saisir le juge;
+  - 4. A conclu une transaction ou s’est entendu de toute autre manière avec le locataire.
 - f. En raison de changements dans la situation familiale du locataire, sans qu’il en résulte des inconvénients majeurs pour le bailleur.
 
-<sup>2</sup> La lettre e du 1<sup>er</sup> alinéa est également applicable lorsque le locataire peut prouver par des écrits qu’il s’est entendu avec le bailleur, en dehors d’une procédure de conciliation ou d’une procédure judiciaire, sur une prétention relevant du bail.
+<sup>2</sup> La lettre *e* du 1er alinéa est également applicable lorsque le locataire peut prouver par des écrits qu’il s’est entendu avec le bailleur, en dehors d’une procédure de conciliation ou d’une procédure judiciaire, sur une prétention relevant du bail.
 
-<sup>3</sup> Les lettres d et e du 1<sup>er</sup> alinéa ne sont pas applicables lorsqu’un congé est donné:
+<sup>3</sup> Les lettres *d* et *e* du 1er alinéa ne sont pas applicables lorsqu’un congé est donné:
 
 - a. En raison du besoin urgent que le bailleur ou ses proches parents ou alliés peuvent avoir d’utiliser eux-mêmes les locaux;
-- b. En cas de demeure du locataire (art. 257d);
-- c. Pour violation grave par le locataire de son devoir de diligence ou pour de graves manques d’égards envers les voisins (art. 257f, 3<sup>e</sup> et 4<sup>e</sup> al.);
-- d. En cas d’aliénation de la chose louée (art. 261, 2<sup>e</sup> al.);
-- e. Pour de justes motifs (art. 266g);
-- f. En cas de faillite du locataire (art. 266h).
+- b. En cas de demeure du locataire (art. 257*d*);
+- c. Pour violation grave par le locataire de son devoir de diligence ou pour de graves manques d’égards envers les voisins (art. 257*f*, 3e et 4e al.);
+- d. En cas d’aliénation de la chose louée (art. 261, 2e al.);
+- e. Pour de justes motifs (art. 266*g*);
+- f. En cas de faillite du locataire (art. 266*h*).
 
-#### B. Prolongation du bail
+##### B. Prolongation du bail
 
-##### I. Droit du locataire
+###### I. Droit du locataire
 
 ###### Art. 272 <a id="art-272"></a>
 
@@ -3453,45 +3482,47 @@ Le bail reste en vigueur sans changement:
 
 <sup>3</sup> Lorsque le locataire demande une deuxième prolongation, l’autorité compétente examine en outre si le locataire a entrepris toutes les démarches qui pouvaient raisonnablement être exigées de lui afin de remédier aux conséquences pénibles du congé.
 
-###### Art. 272a <a id="art-272a"></a>
+###### II. Exclusion de la prolongation
 
-<sup>1</sup> Aucune prolongation n’est accordée lorsqu’un congé est donné: En cas de demeure du locataire (art. 257d);
+###### Art. 272*a* <a id="art-272a"></a>
 
-- a.
-- b. Pour violation grave par le locataire de son devoir de diligence ou pour de graves manques d’égards envers les voisins (art. 257f, 3<sup>e</sup> et 4<sup>e</sup> al.);
-- c. En cas de faillite du locataire (art. 266h);
+<sup>1</sup> Aucune prolongation n’est accordée lorsqu’un congé est donné:
+
+- a. En cas de demeure du locataire (art. 257*d*);
+- b. Pour violation grave par le locataire de son devoir de diligence ou pour de graves manques d’égards envers les voisins (art. 257*f*, 3e et 4e al.);
+- c. En cas de faillite du locataire (art. 266*h*);
 - d. Si, en prévision d’une transformation ou d’une démolition, le contrat de bail a expressément été conclu pour une période expirant au début des travaux ou à la réception de l’autorisation requise.
 
 <sup>2</sup> En règle générale, aucune prolongation n’est accordée lorsque le bailleur offre au locataire des locaux d’habitation ou des locaux commerciaux équivalents.
 
-##### III. Durée de la prolongation
+###### III. Durée de la prolongation
 
-###### Art. 272b <a id="art-272b"></a>
+###### Art. 272*b* <a id="art-272b"></a>
 
 <sup>1</sup> Le bail d’habitations peut être prolongé de quatre ans au maximum, celui de locaux commerciaux de six ans. Dans ces limites, une ou deux prolongations peuvent être accordées.
 
 <sup>2</sup> Lorsque les parties conviennent d’une prolongation du bail, elles ne sont liées à aucune durée maximale et le locataire peut renoncer à une deuxième prolongation.
 
-##### IV. Validité du bail
+###### IV. Validité du bail
 
-###### Art. 272c <a id="art-272c"></a>
+###### Art. 272*c* <a id="art-272c"></a>
 
 <sup>1</sup> Une partie peut demander que la décision de prolongation modifie le contrat en l’adaptant à la nouvelle situation.
 
 <sup>2</sup> Si la décision de prolongation n’a pas modifié le contrat, celui-ci reste en vigueur sans changements pendant la prolongation; sont réservées les possibilités d’adaptation légales.
 
-##### V. Congé donné pendant la pro-longation
+###### V. Congé donné pendant la prolongation
 
-###### Art. 272d <a id="art-272d"></a>
+###### Art. 272*d* <a id="art-272d"></a>
 
 A défaut d’un jugement ou d’un accord contraires, le locataire peut résilier le bail:
 
 - a. En observant un délai de congé d’un mois pour la fin d’un mois lorsque la prolongation ne dépasse pas une année;
 - b. En observant un délai de congé de trois mois pour un terme légal lorsque la prolongation dépasse une année.
 
-#### C. Procédure: autorité et délais
+##### C. Procédure: autorité et délais
 
-##### Art. 273 <a id="art-273"></a>
+###### Art. 273 <a id="art-273"></a>
 
 <sup>1</sup> La partie qui veut contester le congé doit saisir l’autorité de conciliation dans les 30 jours qui suivent la réception du congé.
 
@@ -3506,41 +3537,41 @@ A défaut d’un jugement ou d’un accord contraires, le locataire peut résili
 
 <sup>5</sup> La partie qui succombe peut saisir le juge dans les 30 jours, à défaut de quoi la décision de l’autorité de conciliation devient définitive.
 
-#### D. Logement de famille
+##### D. Logement de famille
 
-##### Art. 273a <a id="art-273a"></a>
+###### Art. 273*a* <a id="art-273a"></a>
 
 <sup>1</sup> Lorsque la chose louée sert de logement à la famille, le conjoint du locataire peut aussi contester le congé, demander la prolongation du bail et exercer les autres droits du locataire en cas de congé.
 
 <sup>2</sup> Les conventions prévoyant une prolongation du bail ne sont valables que si elles sont conclues avec les deux époux.
 
-#### E. Sous-location
+##### E. Sous-location
 
-##### Art. 273b <a id="art-273b"></a>
+###### Art. 273*b* <a id="art-273b"></a>
 
 <sup>1</sup> Les dispositions du présent chapitre s’appliquent à la sous-location jusqu’à l’extinction du bail principal. La prolongation n’est possible que pour la durée du bail principal.
 
 <sup>2</sup> Lorsque la sous-location a pour but principal d’éluder les dispositions sur la protection contre le congé, le sous-locataire bénéficie de cette protection sans égard au bail principal. Si ce dernier est résilié, le bailleur principal est subrogé au sous-bailleur dans le contrat avec le sous-locataire.
 
-#### F. Dispositions impératives
+##### F. Dispositions impératives
 
-##### Art. 273c <a id="art-273c"></a>
+###### Art. 273*c* <a id="art-273c"></a>
 
 <sup>1</sup> Le locataire ne peut renoncer à des droits que lui confère le présent chapitre que si ce dernier le prévoit expressément.
 
 <sup>2</sup> Les conventions contraires sont nulles.
 
-### Chapitre IV: Autorités et procédure
+#### Chapitre IV: Autorités et procédure
 
-#### A. Principe
+##### A. Principe
 
-##### Art. 274 <a id="art-274"></a>
+###### Art. 274 <a id="art-274"></a>
 
 Les cantons désignent les autorités compétentes et règlent la procédure.
 
-#### B. Autorité de conciliation
+##### B. Autorité de conciliation
 
-##### Art. 274a <a id="art-274a"></a>
+###### Art. 274*a* <a id="art-274a"></a>
 
 <sup>1</sup> Les cantons instituent des autorités cantonales, régionales ou communales de conciliation qui sont chargées, dans toute question relative aux baux de choses immobilières:
 
@@ -3550,35 +3581,35 @@ Les cantons désignent les autorités compétentes et règlent la procédure.
 - d. De transmettre les requêtes du locataire à l’autorité compétente lorsqu’une procédure d’expulsion est pendante;
 - e. De faire office de tribunal arbitral à la demande des parties.
 
-<sup>2</sup> Bailleurs et locataires sont représentés paritairement au sein des au-torités de conciliation par l’intermédiaire de leurs associations ou d’autres organisations défendant des intérêts semblables.
+<sup>2</sup> Bailleurs et locataires sont représentés paritairement au sein des autorités de conciliation par l’intermédiaire de leurs associations ou d’autres organisations défendant des intérêts semblables.
 
 <sup>3</sup> Les cantons peuvent désigner comme autorité de conciliation les organes paritaires prévus dans des contrats-cadres ou dans des conventions semblables.
 
-#### C. ...
+##### C. ...
 
-##### Art. 274b <a id="art-274b"></a>
+###### Art. 274*b* <a id="art-274b"></a>
 
-#### D. Tribunal arbitral
+##### D. Tribunal arbitral
 
-##### Art. 274c <a id="art-274c"></a>
+###### Art. 274*c* <a id="art-274c"></a>
 
-Pour les baux d’habitations, les parties ne peuvent pas exclure la compétence des autorités de conciliation et des autorités judiciaires en désignant par convention des tribunaux arbitraux. L’article 274a, 1<sup>er</sup> alinéa, lettre e, est réservé.
+Pour les baux d’habitations, les parties ne peuvent pas exclure la compétence des autorités de conciliation et des autorités judiciaires en désignant par convention des tribunaux arbitraux. L’article 274*a*, 1er alinéa, lettre e, est réservé.
 
-#### E. Procédure relative aux baux d’habitations et de locaux commerciaux
+##### E. Procédure relative aux baux d’habitations et de locaux commerciaux
 
-##### I. Principe
+###### I. Principe
 
-###### Art. 274d <a id="art-274d"></a>
+###### Art. 274*d* <a id="art-274d"></a>
 
 <sup>1</sup> Les cantons prévoient une procédure simple et rapide pour les litiges portant sur les baux d’habitations et de locaux commerciaux.
 
 <sup>2</sup> La procédure devant l’autorité de conciliation est gratuite; la partie téméraire peut cependant être condamnée à supporter tout ou partie des émoluments et frais judiciaires et à verser à l’autre partie une indemnité à titre de dépens.
 
-<sup>3</sup> L’autorité de conciliation et le juge établissent d’office les faits et apprécient librement les preuves; les parties sont tenues de leur pré-senter toutes les pièces nécessaires à l’appréciation du litige.
+<sup>3</sup> L’autorité de conciliation et le juge établissent d’office les faits et apprécient librement les preuves; les parties sont tenues de leur présenter toutes les pièces nécessaires à l’appréciation du litige.
 
-##### II. En matière de conciliation
+###### II. En matière de conciliation
 
-###### Art. 274e <a id="art-274e"></a>
+###### Art. 274*e* <a id="art-274e"></a>
 
 <sup>1</sup> L’autorité de conciliation s’efforce d’amener les parties à un accord. L’accord vaut transaction judiciaire.
 
@@ -3586,36 +3617,34 @@ Pour les baux d’habitations, les parties ne peuvent pas exclure la compétence
 
 <sup>3</sup> Lorsque l’autorité de conciliation rejette une requête en annulabilité du congé introduite par le locataire, elle examine d’office si le bail peut être prolongé.
 
-##### III. En matière judiciaire
+###### III. En matière judiciaire
 
-###### Art. 274f <a id="art-274f"></a>
+###### Art. 274*f* <a id="art-274f"></a>
 
 <sup>1</sup> La décision de l’autorité de conciliation devient définitive si la partie qui a succombé ne saisit pas le juge dans les 30 jours; si l’autorité a constaté l’échec de la tentative de conciliation, la partie qui persiste dans sa demande doit saisir le juge dans les 30 jours.
 
 <sup>2</sup> Le juge tranche aussi les questions préjudicielles de droit civil et peut ordonner des mesures provisionnelles pour la durée de la procédure.
 
-<sup>3</sup> L’article 274e, 3<sup>e</sup> alinéa, est applicable par analogie.
+<sup>3</sup> L’article 274*e*, 3e alinéa, est applicable par analogie.
 
-#### F. Compétence en cas d’expulsions
+##### F. Compétence en cas d’expulsions
 
-##### Art. 274g <a id="art-274g"></a>
+###### Art. 274*g* <a id="art-274g"></a>
 
-<sup>1</sup> Lorsque le locataire conteste un congé extraordinaire et qu’une pro-cédure d’expulsion est engagée contre lui, l’autorité compétente en matière d’expulsion statue aussi sur la validité du congé donné par le bailleur:
+<sup>1</sup> Lorsque le locataire conteste un congé extraordinaire et qu’une procédure d’expulsion est engagée contre lui, l’autorité compétente en matière d’expulsion statue aussi sur la validité du congé donné par le bailleur:
 
-En cas de demeure du locataire (art. 257d);
+- a. En cas de demeure du locataire (art. 257*d*);
+- b. Pour violation grave par le locataire de son devoir de diligence ou pour de graves manques d’égards envers les voisins (art. 257*f*, 3e et 4e al.);
+- c. Pour de justes motifs (art. 266*g*);
+- d. En cas de faillite du locataire (art. 266*h*).
 
-- a.
-- b. Pour violation grave par le locataire de son devoir de diligence ou pour de graves manques d’égards envers les voisins (art. 257f, 3<sup>e</sup> et 4<sup>e</sup> al.);
-- c. Pour de justes motifs (art. 266g);
-- d. En cas de faillite du locataire (art. 266h).
-
-<sup>2</sup> Lorsque le congé est donné par le bailleur pour de justes motifs (art. 266g), l’autorité compétente en matière d’expulsion statue aussi sur la demande de prolongation du bail.
+<sup>2</sup> Lorsque le congé est donné par le bailleur pour de justes motifs (art. 266*g*), l’autorité compétente en matière d’expulsion statue aussi sur la demande de prolongation du bail.
 
 <sup>3</sup> Si le locataire saisit l’autorité de conciliation, celle-ci transmet la requête à l’autorité compétente en matière d’expulsion.
 
-### Titre huitième<sup>bis</sup>:[^titre_huitièmebis_67_du_bail_à_ferme-1] Du bail à ferme
+### Titre huitièmebis:[^titre_huitièmebis_du_bail_à_ferme-1] Du bail à ferme
 
-[^titre_huitièmebis_67_du_bail_à_ferme-1]: Introduit par le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juillet 1990 (RO 1990 802 834; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du présent code.
+[^titre_huitièmebis_du_bail_à_ferme-1]: Introduit par le ch. I de la LF du 15 déc. 1989, en vigueur depuis le 1er juillet 1990 (RO 1990 802 834; FF 1985 I 1369). Voir aussi les disp. fin. des tit. VIII et VIIIbis art. 5, à la fin du présent code.
 
 #### A. Définition et champ d’application
 
@@ -3623,7 +3652,7 @@ En cas de demeure du locataire (art. 257d);
 
 ###### Art. 275 <a id="art-275"></a>
 
-Le bail à ferme est un contrat par lequel le bailleur s’oblige à céder au fermier, moyennant un fermage, l’usage d’un bien ou d’un droit pro-ductif et à lui en laisser percevoir les fruits ou les produits.
+Le bail à ferme est un contrat par lequel le bailleur s’oblige à céder au fermier, moyennant un fermage, l’usage d’un bien ou d’un droit productif et à lui en laisser percevoir les fruits ou les produits.
 
 ##### II. Champ d’application
 
@@ -3635,7 +3664,7 @@ Les dispositions concernant les baux à ferme portant sur des habitations ou des
 
 ###### 2. Bail agricole
 
-###### Art. 276a <a id="art-276a"></a>
+###### Art. 276*a* <a id="art-276a"></a>
 
 <sup>1</sup> Les baux à ferme portant sur des exploitations agricoles ou sur des immeubles affectés à l’agriculture sont régis par la loi fédérale du 4 octobre 1985[^art_276a-1] sur le bail à ferme agricole, en tant qu’elle contient des dispositions spéciales.
 
@@ -3683,7 +3712,7 @@ Le bailleur supporte les contributions publiques et les charges qui grèvent la 
 
 <sup>1</sup> Le fermier doit payer le fermage et, le cas échéant. les frais accessoires à la fin de chaque année de bail, mais au plus tard à l’expiration du bail, sauf convention ou usage local contraires.
 
-<sup>2</sup> En ce qui concerne les frais accessoires, l’article 257a est applicable.
+<sup>2</sup> En ce qui concerne les frais accessoires, l’article 257*a* est applicable.
 
 ###### 2. Demeure du fermier
 
@@ -3693,7 +3722,7 @@ Le bailleur supporte les contributions publiques et les charges qui grèvent la 
 
 <sup>2</sup> Faute de paiement dans le délai fixé, le bailleur peut résilier le contrat avec effet immédiat; les baux à ferme portant sur des habitations ou des locaux commerciaux peuvent être résiliés moyennant un délai de congé minimum de 30 jours pour la fin d’un mois.
 
-##### II. Diligence, égards envers les voisins et entre-tien de la chose
+##### II. Diligence, égards envers les voisins et entretien de la chose
 
 ###### 1. Diligence et égards envers les voisins
 
@@ -3711,7 +3740,7 @@ Le bailleur supporte les contributions publiques et les charges qui grèvent la 
 
 <sup>2</sup> Il doit, conformément à l’usage local, effectuer les petites réparations et remplacer les ustensiles et outils de peu de valeur qui ont péri de vétusté ou par l’usage.
 
-###### 3. Violation de ses devoirs par le
+###### 3. Violation de ses devoirs par le fermier
 
 ###### Art. 285 <a id="art-285"></a>
 
@@ -3735,18 +3764,18 @@ Le bailleur supporte les contributions publiques et les charges qui grèvent la 
 
 <sup>2</sup> Le fermier doit autoriser le bailleur à inspecter la chose dans la mesure où cet examen est nécessaire à l’entretien, à la vente ou à un affermage ultérieur.
 
-<sup>3</sup> Le bailleur doit annoncer à temps au fermier les travaux et les inspections et tenir compte, lors de leur accomplissement, des intérêts de celui-ci; les dispositions sur le bail à loyer (art. 259d et 259e) sont applicables par analogie en ce qui concerne les prétentions éventuelles du fermier en réduction du fermage et en dommages-intérêts.
+<sup>3</sup> Le bailleur doit annoncer à temps au fermier les travaux et les inspections et tenir compte, lors de leur accomplissement, des intérêts de celui-ci; les dispositions sur le bail à loyer (art. 259*d* et 259*e*) sont applicables par analogie en ce qui concerne les prétentions éventuelles du fermier en réduction du fermage et en dommages-intérêts.
 
 #### E. Droits du fermier en cas d’inexécution ou de défauts
 
 ##### Art. 288 <a id="art-288"></a>
 
-<sup>1</sup> Les dispositions sur le bail à loyer (art. 258 et 259a à 259i) sont applicables par analogie:
+<sup>1</sup> Les dispositions sur le bail à loyer (art. 258 et 259*a* à 259*i*) sont applicables par analogie:
 
 - a. Lorsque le bailleur ne délivre pas la chose à la date convenue ou qu’il la délivre avec des défauts;
 - b. Lorsque apparaissent des défauts de la chose qui ne sont pas imputables au fermier et auxquels il n’est pas tenu de remédier à ses frais ou que le fermier est empêché d’user de la chose conformément au contrat.
 
-<sup>2</sup> Les dérogations au détriment du fermier sont nulles si elles sont pré-vues:
+<sup>2</sup> Les dérogations au détriment du fermier sont nulles si elles sont prévues:
 
 - a. Dans des conditions générales préimprimées;
 - b. Dans les baux à ferme portant sur des habitations ou des locaux commerciaux.
@@ -3759,11 +3788,11 @@ Le bailleur supporte les contributions publiques et les charges qui grèvent la 
 
 <sup>1</sup> Le bailleur n’a le droit de rénover ou de modifier la chose que si les travaux peuvent raisonnablement être imposés au fermier et que le bail n’a pas été résilié.
 
-<sup>2</sup> Lors de l’exécution de tels travaux, le bailleur doit tenir compte des intérêts du fermier; les dispositions sur le bail à loyer (art. 259d et 259e) sont applicables par analogie en ce qui concerne les prétentions éventuelles du fermier en réduction du fermage et en dommages-intérêts.
+<sup>2</sup> Lors de l’exécution de tels travaux, le bailleur doit tenir compte des intérêts du fermier; les dispositions sur le bail à loyer (art. 259*d* et 259*e*) sont applicables par analogie en ce qui concerne les prétentions éventuelles du fermier en réduction du fermage et en dommages-intérêts.
 
 ##### II. Par le fermier
 
-###### Art. 289a <a id="art-289a"></a>
+###### Art. 289*a* <a id="art-289a"></a>
 
 <sup>1</sup> Sans le consentement écrit du bailleur, le fermier ne peut:
 
@@ -3772,13 +3801,13 @@ Le bailleur supporte les contributions publiques et les charges qui grèvent la 
 
 <sup>2</sup> Lorsque le bailleur a donné son consentement, il ne peut exiger la remise en état de la chose que s’il en a été convenu par écrit.
 
-<sup>3</sup> Si le bailleur n’a pas donné son consentement écrit à un changement, au sens du 1<sup>er</sup> alinéa, lettre a, et que le fermier n’a pas remis la chose en état dans un délai convenable, le bailleur peut résilier le contrat avec effet immédiat; les baux à ferme portant sur des habitations ou des locaux commerciaux peuvent être résiliés moyennant un délai de congé minimum de 30 jours pour la fin d’un mois.
+<sup>3</sup> Si le bailleur n’a pas donné son consentement écrit à un changement, au sens du 1er alinéa, lettre a, et que le fermier n’a pas remis la chose en état dans un délai convenable, le bailleur peut résilier le contrat avec effet immédiat; les baux à ferme portant sur des habitations ou des locaux commerciaux peuvent être résiliés moyennant un délai de congé minimum de 30 jours pour la fin d’un mois.
 
 #### G. Changement de propriétaire
 
 ##### Art. 290 <a id="art-290"></a>
 
-Les dispositions sur le bail à loyer (art. 261 à 261b) sont applicables par analogie:
+Les dispositions sur le bail à loyer (art. 261 à 261*b*) sont applicables par analogie:
 
 - a. En cas d’aliénation de la chose;
 - b. En cas d’octroi d’un droit réel limité;
@@ -3790,8 +3819,9 @@ Les dispositions sur le bail à loyer (art. 261 à 261b) sont applicables par an
 
 <sup>1</sup> Le fermier peut sous-affermer ou sous-louer tout ou partie de la chose avec le consentement du bailleur.
 
-<sup>2</sup> Le bailleur ne peut refuser son consentement à la sous-location de locaux qui font partie de la chose affermée que: a. Si le fermier refuse de lui communiquer les conditions de la sous-location;
+<sup>2</sup> Le bailleur ne peut refuser son consentement à la sous-location de locaux qui font partie de la chose affermée que:
 
+- a. Si le fermier refuse de lui communiquer les conditions de la sous-location;
 - b. Si les conditions de la sous-location, comparées à celles du contrat de bail principal, sont abusives;
 - c. Si la sous-location présente pour le bailleur des inconvénients majeurs.
 
@@ -3844,7 +3874,7 @@ L’article 265 est applicable par analogie à la compensation de créances déc
 
 <sup>3</sup> Lorsque le délai ou le terme de congé n’est pas respecté, la résiliation produit effet pour le prochain terme pertinent.
 
-##### III. Congé extra-ordinaire
+##### III. Congé extraordinaire
 
 ###### 1. Justes motifs
 
@@ -3856,7 +3886,7 @@ L’article 265 est applicable par analogie à la compensation de créances déc
 
 ###### 2. Faillite du fermier
 
-###### Art. 297a <a id="art-297a"></a>
+###### Art. 297*a* <a id="art-297a"></a>
 
 <sup>1</sup> En cas de faillite du fermier après la délivrance de la chose, le bail prend fin à l’ouverture de la faillite.
 
@@ -3864,11 +3894,11 @@ L’article 265 est applicable par analogie à la compensation de créances déc
 
 ###### 3. Décès du fermier
 
-###### Art. 297b <a id="art-297b"></a>
+###### Art. 297*b* <a id="art-297b"></a>
 
 En cas de décès du fermier, ses héritiers, de même que le bailleur, peuvent résilier le contrat en observant le délai de congé légal pour le prochain terme légal.
 
-##### IV. Forme du congé pour les habitations et les locaux commerciaux
+##### IV. Forme du congé pour les habitations et les locaux com- merciaux
 
 ###### Art. 298 <a id="art-298"></a>
 
@@ -3897,7 +3927,7 @@ En cas de décès du fermier, ses héritiers, de même que le bailleur, peuvent 
 
 ##### II. Vérification de l’état de la chose et avis au fermier
 
-###### Art. 299a <a id="art-299a"></a>
+###### Art. 299*a* <a id="art-299a"></a>
 
 <sup>1</sup> Lors de la restitution, le bailleur doit vérifier l’état de la chose et aviser immédiatement le fermier des défauts dont celui-ci répond.
 
@@ -3907,7 +3937,7 @@ En cas de décès du fermier, ses héritiers, de même que le bailleur, peuvent 
 
 ##### III. Remplacement des objets portés à l’inventaire
 
-###### Art. 299b <a id="art-299b"></a>
+###### Art. 299*b* <a id="art-299b"></a>
 
 <sup>1</sup> Si, lors de la délivrance de la chose, les objets portés à l’inventaire ont été estimés, le fermier doit, à la fin du bail, les restituer de même espèce et valeur ou payer la moins-value.
 
@@ -3917,7 +3947,7 @@ En cas de décès du fermier, ses héritiers, de même que le bailleur, peuvent 
 
 #### O. Droit de rétention
 
-##### Art. 299c <a id="art-299c"></a>
+##### Art. 299*c* <a id="art-299c"></a>
 
 Le bailleur a, pour la garantie du fermage de l’année écoulée et de l’année courante, le même droit de rétention qu’en matière de bail à loyer (art. 268 et s.).
 
@@ -3925,15 +3955,15 @@ Le bailleur a, pour la garantie du fermage de l’année écoulée et de l’ann
 
 ##### Art. 300 <a id="art-300"></a>
 
-<sup>1</sup> Les dispositions sur le bail à loyer (art. 271 à 273c) sont applicables par analogie pour ce qui est de la protection contre les congés concernant les baux à ferme portant sur des habitations ou des locaux commerciaux.
+<sup>1</sup> Les dispositions sur le bail à loyer (art. 271 à 273*c*) sont applicables par analogie pour ce qui est de la protection contre les congés concernant les baux à ferme portant sur des habitations ou des locaux commerciaux.
 
-<sup>2</sup> Les dispositions relatives au logement de la famille (art. 273a) ne sont pas applicables.
+<sup>2</sup> Les dispositions relatives au logement de la famille (art. 273*a*) ne sont pas applicables.
 
 #### Q. Autorités et procédure
 
 ##### Art. 301 <a id="art-301"></a>
 
-En cas de litiges découlant du bail à ferme, les dispositions sur le bail à loyer relatives à la compétence des autorités et à la procédure (art. 274 à 274g), sont applicables par analogie.
+En cas de litiges découlant du bail à ferme, les dispositions sur le bail à loyer relatives à la compétence des autorités et à la procédure (art. 274 à 274*g*), sont applicables par analogie.
 
 #### R. Bail à cheptel
 
@@ -3963,17 +3993,19 @@ En cas de litiges découlant du bail à ferme, les dispositions sur le bail à l
 
 <sup>2</sup> La résiliation doit être faite de bonne foi et ne doit pas avoir lieu en temps inopportun.
 
-### Titre neuvième: Du prêt Chapitre premier: Du prêt à usage
+### Titre neuvième: Du prêt
 
-#### A. Définition
+#### Chapitre premier: Du prêt à usage
 
-##### Art. 305 <a id="art-305"></a>
+##### A. Définition
+
+###### Art. 305 <a id="art-305"></a>
 
 Le prêt à usage est un contrat par lequel le prêteur s’oblige à céder gratuitement l’usage d’une chose que l’emprunteur s’engage à lui rendre après s’en être servi.
 
-#### B. Effets
+##### B. Effets
 
-##### I. Droits de l’emprunteur
+###### I. Droits de l’emprunteur
 
 ###### Art. 306 <a id="art-306"></a>
 
@@ -3983,7 +4015,7 @@ Le prêt à usage est un contrat par lequel le prêteur s’oblige à céder gra
 
 <sup>3</sup> L’emprunteur qui enfreint ces règles répond même du cas fortuit, à moins qu’il ne prouve que la chose en eût été atteinte également s’il les avait observées.
 
-##### II. Frais d’entre-tien
+###### II. Frais d’entretien
 
 ###### Art. 307 <a id="art-307"></a>
 
@@ -3991,15 +4023,15 @@ Le prêt à usage est un contrat par lequel le prêteur s’oblige à céder gra
 
 <sup>2</sup> Il peut répéter les dépenses extraordinaires qu’il a dû faire dans l’intérêt du prêteur.
 
-##### III. Responsabilité solidaire
+###### III. Responsabilité solidaire
 
 ###### Art. 308 <a id="art-308"></a>
 
 Ceux qui ont conjointement emprunté la même chose en sont solidairement responsables.
 
-#### C. Extinction
+##### C. Extinction
 
-##### I. En cas de prêts pour un usage convenu
+###### I. En cas de prêts pour un usage convenu
 
 ###### Art. 309 <a id="art-309"></a>
 
@@ -4007,29 +4039,29 @@ Ceux qui ont conjointement emprunté la même chose en sont solidairement respon
 
 <sup>2</sup> Le prêteur peut réclamer la chose, même auparavant, si l’emprunteur en fait un usage contraire à la convention, s’il la détériore, s’il autorise un tiers à s’en servir, ou enfin s’il survient au prêteur lui-même un besoin urgent et imprévu de la chose.
 
-##### II. En cas de prêt pour un usage indéterminé
+###### II. En cas de prêt pour un usage indéterminé
 
 ###### Art. 310 <a id="art-310"></a>
 
 Si le prêt a été fait pour un usage dont le but ni la durée ne sont déterminés, le prêteur est libre de réclamer la chose quand bon lui semble.
 
-##### III. Mort de l’emprunteur
+###### III. Mort de l’emprunteur
 
 ###### Art. 311 <a id="art-311"></a>
 
 Le prêt à usage finit par la mort de l’emprunteur.
 
-### Chapitre II: Du prêt de consommation
+#### Chapitre II: Du prêt de consommation
 
-#### A. Définition
+##### A. Définition
 
-##### Art. 312 <a id="art-312"></a>
+###### Art. 312 <a id="art-312"></a>
 
 Le prêt de consommation est un contrat par lequel le prêteur s’oblige à transférer la propriété d’une somme d’argent ou d’autres choses fongibles à l’emprunteur, à charge par ce dernier de lui en rendre autant de même espèce et qualité.
 
-#### B. Effets
+##### B. Effets
 
-##### I. Intérêts
+###### I. Intérêts
 
 ###### 1. Quand ils sont dus
 
@@ -4049,13 +4081,13 @@ Le prêt de consommation est un contrat par lequel le prêteur s’oblige à tra
 
 <sup>3</sup> Les parties ne peuvent, sous peine de nullité, convenir d’avance que les intérêts s’ajouteront au capital et produiront eux-mêmes des intérêts; les règles du commerce pour le calcul des intérêts composés dans les comptes courants de même que les autres usages analogues, admis notamment dans les opérations des caisses d’épargne, demeurent réservés.
 
-##### II. Prescription du droit à la délivrance et à l’acceptation
+###### II. Prescription du droit à la délivrance et à l’acceptation
 
 ###### Art. 315 <a id="art-315"></a>
 
 Le droit de l’emprunteur de réclamer la délivrance de la chose promise et celui du prêteur d’en exiger l’acceptation se prescrivent par six mois à compter du jour où l’autre partie est en demeure.
 
-##### III. Insolvabilité de l’emprunteur
+###### III. Insolvabilité de l’emprunteur
 
 ###### Art. 316 <a id="art-316"></a>
 
@@ -4063,29 +4095,29 @@ Le droit de l’emprunteur de réclamer la délivrance de la chose promise et ce
 
 <sup>2</sup> Il a ce droit même si l’insolvabilité est survenue avant la conclusion du contrat, et qu’il l’ait connue seulement après s’être engagé.
 
-#### C. Papiers-valeurs ou marchandises délivrés au lieu de numéraire
+##### C. Papiers-valeurs ou marchandises délivrés au lieu de numéraire
 
-##### Art. 317 <a id="art-317"></a>
+###### Art. 317 <a id="art-317"></a>
 
 <sup>1</sup> Lorsque le prêt est d’une certaine somme d’argent et que l’emprunteur reçoit, au lieu de numéraire, des papiers-valeurs ou des marchandises, la somme prêtée s’évalue d’après le cours ou le prix courant à l’époque et dans le lieu de la délivrance.
 
 <sup>2</sup> Toute convention contraire est nulle.
 
-#### D. Temps de la restitution
+##### D. Temps de la restitution
 
-##### Art. 318 <a id="art-318"></a>
+###### Art. 318 <a id="art-318"></a>
 
 Si le contrat ne fixe ni terme de restitution ni délai d’avertissement, et n’oblige pas l’emprunteur à rendre la chose à première réquisition, l’emprunteur a, pour la restituer, six semaines qui commencent à courir dès la première réclamation du prêteur.
 
-### Titre dixième: Du contrat de travail[^titre_dixième_du_contrat_de_travail69-1]
+### Titre dixième: Du contrat de travail[^titre_dixième_du_contrat_de_travail-1]
 
-[^titre_dixième_du_contrat_de_travail69-1]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461 1503; FF 1967 II 249). Voir aussi les disp. trans. et fin. du tit. X art. 7, à la fin du présent code.
+[^titre_dixième_du_contrat_de_travail-1]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461 1503; FF 1967 II 249). Voir aussi les disp. trans. et fin. du tit. X art. 7, à la fin du présent code.
 
-### Chapitre premier: Du contrat individuel de travail
+#### Chapitre premier: Du contrat individuel de travail
 
-#### A. Définition et formation
+##### A. Définition et formation
 
-##### I. Définition
+###### I. Définition
 
 ###### Art. 319 <a id="art-319"></a>
 
@@ -4093,7 +4125,7 @@ Si le contrat ne fixe ni terme de restitution ni délai d’avertissement, et n�
 
 <sup>2</sup> Est aussi réputé contrat individuel de travail le contrat par lequel un travailleur s’engage à travailler régulièrement au service de l’employeur par heures, demi-journées ou journées (travail à temps partiel).
 
-##### II. Formation
+###### II. Formation
 
 ###### Art. 320 <a id="art-320"></a>
 
@@ -4103,17 +4135,17 @@ Si le contrat ne fixe ni terme de restitution ni délai d’avertissement, et n�
 
 <sup>3</sup> Si le travailleur fournit de bonne foi un travail pour l’employeur en vertu d’un contrat qui se révèle nul par la suite, tous deux sont tenus de s’acquitter des obligations découlant des rapports de travail, comme s’il s’agissait d’un contrat valable, jusqu’à ce que l’un ou l’autre mette fin aux rapports de travail en raison de l’invalidité du contrat.
 
-#### B. Obligations du travailleur
+##### B. Obligations du travailleur
 
-##### I. Travail personnel
+###### I. Travail personnel
 
 ###### Art. 321 <a id="art-321"></a>
 
 Le travailleur exécute en personne le travail dont il s’est chargé, à moins que le contraire ne résulte d’un accord ou des circonstances.
 
-##### II. Diligence et fidélité à observer
+###### II. Diligence et fidélité à observer
 
-###### Art. 321a <a id="art-321a"></a>
+###### Art. 321*a* <a id="art-321a"></a>
 
 <sup>1</sup> Le travailleur exécute avec soin le travail qui lui est confié et sauvegarde fidèlement les intérêts légitimes de l’employeur.
 
@@ -4123,17 +4155,17 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>4</sup> Pendant la durée du contrat, le travailleur ne doit pas utiliser ni révéler des faits destinés à rester confidentiels, tels que les secrets de fabrication et d’affaires dont il a pris connaissance au service de l’employeur; il est tenu de garder le secret même après la fin du contrat en tant que l’exige la sauvegarde des intérêts légitimes de l’employeur.
 
-##### III. Obligation de rendre compte et de restituer
+###### III. Obligation de rendre compte et de restituer
 
-###### Art. 321b <a id="art-321b"></a>
+###### Art. 321*b* <a id="art-321b"></a>
 
 <sup>1</sup> Le travailleur rend compte à l’employeur de tout ce qu’il reçoit pour lui dans l’exercice de son activité contractuelle, notamment des sommes d’argent; il lui remet immédiatement ce qu’il a reçu.
 
 <sup>2</sup> Il remet en outre immédiatement à l’employeur tout ce qu’il produit par son activité contractuelle.
 
-##### IV. Heures de travail supplémentaire
+###### IV. Heures de travail supplémentaire
 
-###### Art. 321c <a id="art-321c"></a>
+###### Art. 321*c* <a id="art-321c"></a>
 
 <sup>1</sup> Si les circonstances exigent des heures de travail plus nombreuses que ne le prévoit le contrat ou l’usage, un contrat-type de travail ou une convention collective, le travailleur est tenu d’exécuter ce travail supplémentaire dans la mesure où il peut s’en charger et où les règles de la bonne foi permettent de le lui demander.
 
@@ -4141,25 +4173,25 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>3</sup> L’employeur est tenu de rétribuer les heures de travail supplémentaires qui ne sont pas compensées par un congé en versant le salaire normal majoré d’un quart au moins, sauf clause contraire d’un accord écrit, d’un contrat-type de travail ou d’une convention collective.
 
-##### V. Directives générales et instructions à observer
+###### V. Directives générales et instructions à observer
 
-###### Art. 321d <a id="art-321d"></a>
+###### Art. 321*d* <a id="art-321d"></a>
 
 <sup>1</sup> L’employeur peut établir des directives générales sur l’exécution du travail et la conduite des travailleurs dans son exploitation ou son ménage et leur donner des instructions particulières.
 
 <sup>2</sup> Le travailleur observe selon les règles de la bonne foi les directives générales de l’employeur et les instructions particulières qui lui ont été données.
 
-##### VI. Responsabilité du travailleur
+###### VI. Responsabilité du travailleur
 
-###### Art. 321e <a id="art-321e"></a>
+###### Art. 321*e* <a id="art-321e"></a>
 
 <sup>1</sup> Le travailleur répond du dommage qu’il cause à l’employeur intentionnellement ou par négligence.
 
 <sup>2</sup> La mesure de la diligence incombant au travailleur se détermine par le contrat, compte tenu du risque professionnel, de l’instruction ou des connaissances techniques nécessaires pour accomplir le travail promis, ainsi que des aptitudes et qualités du travailleur que l’employeur connaissait ou aurait dû connaître.
 
-#### C. Obligations de l’employeur
+##### C. Obligations de l’employeur
 
-##### I. Salaire
+###### I. Salaire
 
 ###### 1. Nature et montant en général
 
@@ -4171,29 +4203,29 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### 2. Participation au résultat de l’exploitation
 
-###### Art. 322a <a id="art-322a"></a>
+###### Art. 322*a* <a id="art-322a"></a>
 
 <sup>1</sup> Si en vertu du contrat, le travailleur a droit à une part du bénéfice ou du chiffre d’affaires ou participe d’une autre manière au résultat de l’exploitation, cette part est calculée sur la base du résultat de l’exercice annuel, déterminé conformément aux prescriptions légales et aux principes commerciaux généralement reconnus.
 
-<sup>2</sup> L’employeur fournit les renseignements nécessaires au travailleur ou, à sa place, à un expert désigné en commun ou par le juge; il auto-rise le travailleur ou l’expert à consulter les livres de comptabilité dans la mesure où le contrôle l’exige.
+<sup>2</sup> L’employeur fournit les renseignements nécessaires au travailleur ou, à sa place, à un expert désigné en commun ou par le juge; il autorise le travailleur ou l’expert à consulter les livres de comptabilité dans la mesure où le contrôle l’exige.
 
 <sup>3</sup> Si une participation aux bénéfices de l’entreprise est convenue, une copie du compte de profits et pertes de l’exercice annuel est en outre remise au travailleur qui le demande.
 
 ###### 3. Provision
 
-###### a. Naissance du droit à la provi-
+###### a. Naissance du droit à la provision
 
-###### Art. 322b <a id="art-322b"></a>
+###### Art. 322*b* <a id="art-322b"></a>
 
 <sup>1</sup> S’il est convenu que le travailleur a droit à une provision sur certaines affaires, elle lui est acquise dès que l’affaire a été valablement conclue avec le tiers.
 
 <sup>2</sup> En cas de contrats d’assurance ou d’affaires comportant une exécution par prestations successives, un accord écrit peut prévoir que le droit à la provision s’acquiert lors de l’exigibilité de chaque acompte ou à chaque prestation.
 
-<sup>3</sup> Le droit à la provision s’éteint lorsque l’employeur n’exécute pas l’affaire sans faute de sa part ou si le tiers ne remplit pas ses obligations; si l’inexécution n’est que partielle, la provision est réduite pro-portionnellement.
+<sup>3</sup> Le droit à la provision s’éteint lorsque l’employeur n’exécute pas l’affaire sans faute de sa part ou si le tiers ne remplit pas ses obligations; si l’inexécution n’est que partielle, la provision est réduite proportionnellement.
 
 ###### b. Décompte
 
-###### Art. 322c <a id="art-322c"></a>
+###### Art. 322*c* <a id="art-322c"></a>
 
 <sup>1</sup> Si le travailleur n’est pas tenu par le contrat d’établir un relevé de ses provisions, l’employeur lui remet à chaque échéance un décompte indiquant les affaires qui donnent droit à une provision.
 
@@ -4201,13 +4233,13 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### 4. Gratification
 
-###### Art. 322d <a id="art-322d"></a>
+###### Art. 322*d* <a id="art-322d"></a>
 
 <sup>1</sup> Si l’employeur accorde en sus du salaire une rétribution spéciale à certaines occasions, telles que Noël ou la fin de l’exercice annuel, le travailleur y a droit lorsqu’il en a été convenu ainsi.
 
 <sup>2</sup> En cas d’extinction des rapports de travail avant l’occasion qui donne lieu à la rétribution spéciale, le travailleur n’a droit à une part proportionnelle de cette rétribution que s’il en a été convenu ainsi.
 
-##### II. Paiement du salaire
+###### II. Paiement du salaire
 
 ###### 1. Délais et terme de paiement
 
@@ -4223,7 +4255,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### 2. Retenue sur le salaire
 
-###### Art. 323a <a id="art-323a"></a>
+###### Art. 323*a* <a id="art-323a"></a>
 
 <sup>1</sup> En tant que le prévoit un accord, l’usage, un contrat-type de travail ou une convention collective, l’employeur peut retenir une partie du salaire.
 
@@ -4233,7 +4265,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### 3. Garantie du salaire
 
-###### Art. 323b <a id="art-323b"></a>
+###### Art. 323*b* <a id="art-323b"></a>
 
 <sup>1</sup> Sauf accord ou usage contraire, le salaire en numéraire est payé pendant les heures de travail en monnaie ayant cours légal. Un décompte est remis au travailleur.
 
@@ -4241,7 +4273,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>3</sup> Les accords sur l’utilisation du salaire dans l’intérêt de l’employeur sont nuls.
 
-##### III. Salaire en cas d’empêchement de travailler
+###### III. Salaire en cas d’empêchement de travailler
 
 ###### 1. En cas de demeure de l’employeur
 
@@ -4255,7 +4287,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### a. Principe
 
-###### Art. 324a <a id="art-324a"></a>
+###### Art. 324*a* <a id="art-324a"></a>
 
 <sup>1</sup> Si le travailleur est empêché de travailler sans faute de sa part pour des causes inhérentes à sa personne, telles que maladie, accident, accomplissement d’une obligation légale ou d’une fonction publique, l’employeur lui verse le salaire pour un temps limité, y compris une indemnité équitable pour le salaire en nature perdu, dans la mesure où les rapports de travail ont duré plus de trois mois ou ont été conclus pour plus de trois mois.
 
@@ -4267,7 +4299,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### b. Exceptions
 
-###### Art. 324b <a id="art-324b"></a>
+###### Art. 324*b* <a id="art-324b"></a>
 
 <sup>1</sup> Si le travailleur est assuré obligatoirement, en vertu d’une disposition légale, contre les conséquences économiques d’un empêchement de travailler qui ne provient pas de sa faute mais est dû à des raisons inhérentes à sa personne, l’employeur ne doit pas le salaire lorsque les prestations d’assurance dues pour le temps limité couvrent les quatre cinquièmes au moins du salaire afférent à cette période.
 
@@ -4277,7 +4309,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 [^art_324b-1]: Introduit par le ch. 12 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
 
-##### IV. Cession et mise en gage de créances
+###### IV. Cession et mise en gage de créances
 
 ###### Art. 325[^art_325-1] <a id="art-325"></a>
 
@@ -4288,7 +4320,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 [^art_325-1]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 974 975; FF 1989 III 1189, 1990 I 108).
 [^art_325-2]: RS 281.1
 
-##### V. Travail aux pièces ou à la tâche
+###### V. Travail aux pièces ou à la tâche
 
 ###### 1. Fourniture de travail
 
@@ -4298,19 +4330,19 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 <sup>2</sup> L’employeur peut charger le travailleur d’un travail payé au temps lorsque les conditions de l’exploitation l’exigent momentanément ou qu’il se trouve, sans faute de sa part, dans l’impossibilité de fournir le travail aux pièces ou à la tâche prévu par le contrat.
 
-<sup>3</sup> Si le salaire payé au temps n’est pas fixé dans un accord, un contrattype de travail ou une convention collective, l’employeur doit verser au travailleur l’équivalent du salaire moyen aux pièces ou à la tâche qu’il gagnait jusqu’alors.
+<sup>3</sup> Si le salaire payé au temps n’est pas fixé dans un accord, un contrat-type de travail ou une convention collective, l’employeur doit verser au travailleur l’équivalent du salaire moyen aux pièces ou à la tâche qu’il gagnait jusqu’alors.
 
 <sup>4</sup> L’employeur qui ne peut pas fournir suffisamment de travail aux pièces ou à la tâche ni de travail payé au temps, n’en reste pas moins tenu, conformément aux dispositions sur la demeure, de payer le salaire qu’il devrait verser pour du travail payé au temps.
 
 ###### 2. Salaire
 
-###### Art. 326a <a id="art-326a"></a>
+###### Art. 326*a* <a id="art-326a"></a>
 
 <sup>1</sup> Lorsqu’en vertu du contrat le travailleur travaille aux pièces ou à la tâche, l’employeur doit lui indiquer le taux du salaire avant le début de chaque travail.
 
 <sup>2</sup> Si l’employeur omet de donner ces indications, il paye le salaire selon le taux fixé pour un travail identique ou analogue.
 
-##### VI. Instruments de travail, matériaux et frais
+###### VI. Instruments de travail, matériaux et frais
 
 ###### 1. Instruments de travail et matériaux
 
@@ -4324,7 +4356,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### a. En général
 
-###### Art. 327a <a id="art-327a"></a>
+###### Art. 327*a* <a id="art-327a"></a>
 
 <sup>1</sup> L’employeur rembourse au travailleur tous les frais imposés par l’exécution du travail et, lorsque le travailleur est occupé en dehors de son lieu de travail, les dépenses nécessaires pour son entretien.
 
@@ -4334,7 +4366,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### b. Véhicule à moteur
 
-###### Art. 327b <a id="art-327b"></a>
+###### Art. 327*b* <a id="art-327b"></a>
 
 <sup>1</sup> Si d’entente avec l’employeur, le travailleur utilise pour son travail son propre véhicule à moteur ou un véhicule à moteur mis à sa disposition par l’employeur, il a droit au remboursement des frais courants d’usage et d’entretien, dans la mesure où le véhicule sert à l’exécution du travail.
 
@@ -4346,13 +4378,13 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### c. Echéance
 
-###### Art. 327c <a id="art-327c"></a>
+###### Art. 327*c* <a id="art-327c"></a>
 
 <sup>1</sup> Le remboursement des frais a lieu en même temps que le paiement du salaire sur la base du décompte établi par le travailleur, à moins qu’un délai plus court ne soit convenu ou usuel.
 
 <sup>2</sup> Lorsque l’accomplissement de ses obligations contractuelles impose régulièrement des frais au travailleur, l’employeur lui fait une avance convenable pour les frais à couvrir, à intervalles déterminés et en tous cas chaque mois.
 
-##### VII. Protection de la personnalité du travailleur
+###### VII. Protection de la personnalité du travailleur
 
 ###### 1. En général
 
@@ -4367,7 +4399,7 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### 2. Communauté domestique
 
-###### Art. 328a <a id="art-328a"></a>
+###### Art. 328*a* <a id="art-328a"></a>
 
 <sup>1</sup> Lorsque le travailleur vit dans le ménage de l’employeur, celui-ci fournit une nourriture suffisante et un logement convenable.
 
@@ -4377,14 +4409,14 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### 3. Lors du traitement de données personnelles
 
-###### Art. 328b[^art_328b-1] <a id="art-328b"></a>
+###### Art. 328*b*[^art_328b-1] <a id="art-328b"></a>
 
-L’employeur ne peut traiter des données concernant le travailleur que dans la mesure où ces données portent sur les aptitudes du travailleur à remplir son emploi ou sont nécessaires à l’exécution du contrat de travail. En outre, les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données [^art_328b-2] sont applicables.
+L’employeur ne peut traiter des données concernant le travailleur que dans la mesure où ces données portent sur les aptitudes du travailleur à remplir son emploi ou sont nécessaires à l’exécution du contrat de travail. En outre, les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^art_328b-2] sont applicables.
 
 [^art_328b-1]: Introduit par le ch. 2 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juillet 1993 (RS 235.1).
 [^art_328b-2]: RS 235.1
 
-##### VIII. Congé hebdomadaire, vacances et congé pour les activités de jeunesse extrascolaires
+###### VIII. Congé hebdomadaire, vacances et congé pour les activités de jeunesse extrascolaires
 
 ###### 1. Congé[^1_congé-1]
 
@@ -4396,7 +4428,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 <sup>2</sup> Il peut exceptionnellement grouper les jours de congé auxquels le travailleur peut prétendre ou accorder deux demi-jours au lieu d’un jour complet, si des conditions particulières le justifient et si le travailleur y consent.
 
-<sup>3</sup> Il accorde au surplus au travailleur les heures et jours de congé usuels et, une fois le contrat dénoncé, le temps nécessaire pour chercher un autre emploi.
+<sup>3</sup> Il accorde au surplus au travailleur les heures et jours de congé <br>usuels et, une fois le contrat dénoncé, le temps nécessaire pour chercher un autre emploi.
 
 <sup>4</sup> Les parties tiennent équitablement compte des intérêts de l’employeur et du travailleur pour fixer les heures et jours de congé.
 
@@ -4404,7 +4436,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 ###### a. Durée
 
-###### Art. 329a <a id="art-329a"></a>
+###### Art. 329*a* <a id="art-329a"></a>
 
 <sup>1</sup> L’employeur accorde au travailleur, chaque année de service, quatre semaines de vacances au moins et cinq semaines au moins aux travailleurs jusqu’à l’âge de 20 ans révolus.[^art_329a-1]
 
@@ -4417,15 +4449,15 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 ###### b. Réduction
 
-###### Art. 329b <a id="art-329b"></a>
+###### Art. 329*b* <a id="art-329b"></a>
 
-<sup>1</sup> Lorsqu’au cours d’une année de service, le travailleur est, par sa pro-pre faute, empêché de travailler pendant plus d’un mois au total, l’employeur peut réduire la durée de ses vacances d’un douzième par mois complet d’absence.[^art_329b-1]
+<sup>1</sup> Lorsqu’au cours d’une année de service, le travailleur est, par sa propre faute, empêché de travailler pendant plus d’un mois au total, l’employeur peut réduire la durée de ses vacances d’un douzième par mois complet d’absence.[^art_329b-1]
 
 <sup>2</sup> Si la durée de l’empêchement n’est pas supérieure à un mois au cours d’une année de service, et si elle est provoquée, sans qu’il y ait faute de sa part, par des causes inhérentes à la personne du travailleur, telles que maladie, accident, accomplissement d’une obligation légale, exercice d’une fonction publique ou prise d’un congé-jeunesse, l’employeur n’a pas le droit de réduire la durée des vacances.[^art_329b-2]
 
 <sup>3</sup> L’employeur ne peut pas non plus diminuer les vacances d’une travailleuse si, en raison d’une grossesse et d’un accouchement, elle est empêchée de travailler pendant deux mois au plus.
 
-<sup>4</sup> Un contrat-type de travail ou une convention collective peut déroger aux 2<sup>e</sup> et 3<sup>e</sup> alinéas, à la condition d’offrir, dans l’ensemble, une réglementation au moins équivalente pour les travailleurs.[^art_329b-3]
+<sup>4</sup> Un contrat-type de travail ou une convention collective peut déroger aux 2e et 3e alinéas, à la condition d’offrir, dans l’ensemble, une réglementation au moins équivalente pour les travailleurs.[^art_329b-3]
 
 [^art_329b-1]: Nouvelle teneur selon l’art. 117 de la loi du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er janv. 1984 (RS 837.0, 837.01).
 [^art_329b-2]: Nouvelle teneur selon l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
@@ -4433,7 +4465,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 ###### c. Continuité et date
 
-###### Art. 329c <a id="art-329c"></a>
+###### Art. 329*c* <a id="art-329c"></a>
 
 <sup>1</sup> En règle générale, les vacances sont accordées pendant l’année de service correspondante; elles comprennent au moins deux semaines consécutives.[^art_329c-1]
 
@@ -4443,7 +4475,7 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 ###### d. Salaire
 
-###### Art. 329d <a id="art-329d"></a>
+###### Art. 329*d* <a id="art-329d"></a>
 
 <sup>1</sup> L’employeur verse au travailleur le salaire total afférent aux vacances et une indemnité équitable en compensation du salaire en nature.
 
@@ -4453,19 +4485,19 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 ###### 3. Congé pour les activités de jeunesse extra-scolaires
 
-###### Art. 329e[^art_329e-1] <a id="art-329e"></a>
+###### Art. 329*e*[^art_329e-1] <a id="art-329e"></a>
 
 <sup>1</sup> Chaque année de service, l’employeur accorde au travailleur jusqu’à l’âge de 30 ans révolus un congé-jeunesse représentant au plus et en tout une semaine de travail, lorsque ce dernier se livre bénévolement à des activités de jeunesse extra-scolaires pour le compte d’une organisation du domaine culturel ou social, en y exerçant des fonctions de direction, d’encadrement ou de conseil, ou qu’il suit la formation et les cours de perfectionnement nécessaires à l’exercice de ces activités.
 
 <sup>2</sup> Le travailleur n’a pas droit a un salaire pendant le congé-jeunesse. Un accord, un contrat-type de travail ou une convention collective peuvent déroger à cette règle, au profit du travailleur.
 
-<sup>3</sup> L’employeur et le travailleur conviennent des dates et de la durée du congé-jeunesse en tenant compte des intérêts de chacun. S’ils ne peuvent se mettre d’accord, le congé-jeunesse sera accordé à condition que le travailleur ait annoncé à l’employeur son intention de faire valoir son droit deux mois avant le début du congé. Les jours du congéjeunesse que le travailleur n’a pas pris à la fin de l’année civile ne peuvent être reportés sur l’année suivante.
+<sup>3</sup> L’employeur et le travailleur conviennent des dates et de la durée du congé-jeunesse en tenant compte des intérêts de chacun. S’ils ne peuvent se mettre d’accord, le congé-jeunesse sera accordé à condition que le travailleur ait annoncé à l’employeur son intention de faire valoir son droit deux mois avant le début du congé. Les jours du congé-jeunesse que le travailleur n’a pas pris à la fin de l’année civile ne peuvent être reportés sur l’année suivante.
 
 <sup>4</sup> A la demande de l’employeur, le travailleur apportera la preuve des tâches et des fonctions qui lui ont été attribuées dans le cadre des activités de jeunesse extra-scolaires.
 
 [^art_329e-1]: Introduit par l’art. 13 de la loi du 6 oct. 1989 sur les activités de jeunesse, en vigueur depuis le 1er janv. 1991 (RS 446.1).
 
-##### IX. Autres obligations
+###### IX. Autres obligations
 
 ###### 1. Sûreté
 
@@ -4477,69 +4509,69 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 <sup>3</sup> Si l’employeur fait valoir des prétentions contestées découlant du contrat de travail, il peut retenir la sûreté jusqu’à droit connu; à la demande du travailleur, il doit consigner en justice le montant retenu.
 
-<sup>4</sup> Dans la faillite de l’employeur, le travailleur peut réclamer la sûreté que l’employeur a tenue hors de son patrimoine, sous réserve des pré-tentions de celui-ci qui découlent du contrat de travail.
+<sup>4</sup> Dans la faillite de l’employeur, le travailleur peut réclamer la sûreté que l’employeur a tenue hors de son patrimoine, sous réserve des prétentions de celui-ci qui découlent du contrat de travail.
 
 ###### 2. Certificat
 
-###### Art. 330a <a id="art-330a"></a>
+###### Art. 330*a* <a id="art-330a"></a>
 
 <sup>1</sup> Le travailleur peut demander en tout temps à l’employeur un certificat portant sur la nature et la durée des rapports de travail, ainsi que sur la qualité de son travail et sa conduite.
 
 <sup>2</sup> A la demande expresse du travailleur, le certificat ne porte que sur la nature et la durée des rapports de travail.
 
-#### D. Prévoyance en faveur du personnel
+##### D. Prévoyance en faveur du personnel
 
-##### I. Obligations de l’employeur
+###### I. Obligations de l’employeur
 
 ###### Art. 331 <a id="art-331"></a>
 
 <sup>1</sup> Si l’employeur effectue des prestations dans un but de prévoyance ou si les travailleurs versent des contributions à cette fin, l’employeur doit transférer ces prestations et contributions à une fondation, à une société coopérative ou à une institution de droit public.
 
-<sup>2</sup> Lorsque les prestations de l’employeur et les contributions éventuelles du travailleur sont utilisées pour assurer celui-ci contre la maladie, les accidents, sur la vie, en cas d’invalidité ou de décès auprès d’une compagnie d’assurance soumise à surveillance ou auprès d’une caissemaladie reconnue, l’employeur est délié de l’obligation de transfert prévue à l’alinéa précédent, si le travailleur à une créance directe contre l’assureur au moment où le risque assuré se réalise.
+<sup>2</sup> Lorsque les prestations de l’employeur et les contributions éventuelles du travailleur sont utilisées pour assurer celui-ci contre la maladie, les accidents, sur la vie, en cas d’invalidité ou de décès auprès d’une compagnie d’assurance soumise à surveillance ou auprès d’une caisse-maladie reconnue, l’employeur est délié de l’obligation de transfert prévue à l’alinéa précédent, si le travailleur à une créance directe contre l’assureur au moment où le risque assuré se réalise.
 
 <sup>3</sup> Lorsqu’il incombe au travailleur de verser des cotisations à une institution de prévoyance, l’employeur est tenu de verser en même temps une contribution au moins égale à la somme des cotisations de tous les travailleurs; il financera sa contribution par ses moyens propres ou à l’aide de réserves de cotisations de l’institution de prévoyance; ces réserves doivent avoir été accumulées préalablement dans ce but par l’employeur et être comptabilisées séparément.[^art_331-1]
 
 <sup>4</sup> L’employeur donne au travailleur les renseignements nécessaires sur ses droits envers une institution de prévoyance professionnelle ou en faveur du personnel ou envers un assureur.[^art_331-2]
 
-<sup>5</sup> L’employeur livre à la Centrale du 2<sup>e</sup> pilier, sur demande de celle-ci, les informations dont il dispose et qui pourraient permettre de retrouver les ayants droit d’avoirs oubliés ou les institutions qui les gèrent.[^art_331-3]
+<sup>5</sup> L’employeur livre à la Centrale du 2e pilier, sur demande de celle-ci, les informations dont il dispose et qui pourraient permettre de retrouver les ayants droit d’avoirs oubliés ou les institutions qui les gèrent.[^art_331-3]
 
 [^art_331-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RS 831.40, 831.401 art. 1er al. 1).
 [^art_331-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 [^art_331-3]: Introduit par le ch. II 2 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384 1387; FF 1998 4873).
 
-##### II. Début et fin de la prévoyance
+###### II. Début et fin de la prévoyance
 
-###### Art. 331a[^art_331a-1] <a id="art-331a"></a>
+###### Art. 331*a*[^art_331a-1] <a id="art-331a"></a>
 
 <sup>1</sup> La prévoyance commence le jour où débute le rapport de travail; elle prend fin le jour où le travailleur quitte l’institution de prévoyance.
 
 <sup>2</sup> Le travailleur bénéficie toutefois d’une protection de prévoyance contre le risque du décès ou de l’invalidité jusqu’à la conclusion d’un nouveau rapport de prévoyance, mais au maximum pendant un mois.
 
-<sup>3</sup> L’institution de prévoyance peut exiger de l’assuré des cotisations de risque pour la prévoyance maintenue après la fin du rapport de pré-voyance.
+<sup>3</sup> L’institution de prévoyance peut exiger de l’assuré des cotisations de risque pour la prévoyance maintenue après la fin du rapport de prévoyance.
 
 [^art_331a-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 
-##### III. Cession et mise en gage
+###### III. Cession et mise en gage
 
-###### Art. 331b[^art_331b-1] <a id="art-331b"></a>
+###### Art. 331*b*[^art_331b-1] <a id="art-331b"></a>
 
 La créance en prestations de prévoyance futures ne peut être valablement ni cédée ni mise en gage avant d’être exigible.
 
 [^art_331b-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 
-##### IV. Réserves pour raisons de santé
+###### IV. Réserves pour raisons de santé
 
-###### Art. 331c[^art_331c-1] <a id="art-331c"></a>
+###### Art. 331*c*[^art_331c-1] <a id="art-331c"></a>
 
 Les institutions de prévoyance peuvent faire des réserves pour raisons de santé en relation avec les risques d’invalidité et de décès. La durée de ces réserves est de cinq ans au plus.
 
 [^art_331c-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 
-##### V. Encouragement à la pro-priété du logement
+###### V. Encouragement à la propriété du logement
 
 ###### 1. Mise en gage
 
-###### Art. 331d[^art_331d-1] <a id="art-331d"></a>
+###### Art. 331*d*[^art_331d-1] <a id="art-331d"></a>
 
 <sup>1</sup> Le travailleur peut, au plus tard trois ans avant la naissance du droit aux prestations de vieillesse, mettre en gage le droit aux prestations de prévoyance ou un montant à concurrence de sa prestation de libre passage pour la propriété d’un logement pour ses propres besoins.
 
@@ -4551,7 +4583,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>5</sup> Lorsque le travailleur est marié, la mise en gage n’est autorisée que si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal.
 
-<sup>6</sup> Si le gage est réalisé avant la survenance d’un cas de prévoyance ou avant le paiement en espèces, les articles 30d à 30f et 83a de la loi fédérale du 25 juin 1982[^art_331d-2] sur la prévoyance professionnelle vieillesse, survivants et invalidité sont applicables.
+<sup>6</sup> Si le gage est réalisé avant la survenance d’un cas de prévoyance ou avant le paiement en espèces, les articles 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982[^art_331d-2] sur la prévoyance professionnelle vieillesse, survivants et invalidité sont applicables.
 
 <sup>7</sup> Le Conseil fédéral détermine:
 
@@ -4563,7 +4595,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 ###### 2. Versement anticipé
 
-###### Art. 331e[^art_331e-1] <a id="art-331e"></a>
+###### Art. 331*e*[^art_331e-1] <a id="art-331e"></a>
 
 <sup>1</sup> Le travailleur peut, au plus tard trois ans avant la naissance du droit aux prestations de vieillesse, faire valoir auprès de son institution de prévoyance le droit au versement d’un montant pour la propriété d’un logement pour ses propres besoins.
 
@@ -4575,21 +4607,21 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>5</sup> Lorsque le travailleur est marié, le versement est autorisé uniquement si le conjoint donne son consentement écrit. S’il n’est pas possible de recueillir ce consentement ou s’il est refusé, le travailleur peut en appeler au tribunal.
 
-<sup>6</sup> Lorsque les époux divorcent avant la survenance d’un cas de pré-voyance, le versement anticipé est considéré comme une prestation de libre passage et est partagé conformément aux articles 122, 123 et 141 du code civil suisse[^art_331e-2] et à l’article 22 de la loi fédérale du 17 décembre 1993[^art_331e-3] sur le libre passage.[^art_331e-4]
+<sup>6</sup> Lorsque les époux divorcent avant la survenance d’un cas de prévoyance, le versement anticipé est considéré comme une prestation de libre passage et est partagé conformément aux articles 122, 123 et 141 du code civil suisse[^art_331e-2] et à l’article 22 de la loi fédérale du 17 décembre 1993[^art_331e-3] sur le libre passage.[^art_331e-4]
 
 <sup>7</sup> Si le versement anticipé ou la mise en gage remettent en question les liquidités de l’institution de prévoyance, celle-ci peut différer l’exécution des demandes y relatives. L’institution de prévoyance fixe dans son règlement un ordre de priorités pour l’ajournement de ces versements anticipés ou de ces mises en gage. Le Conseil fédéral règle les modalités.
 
-<sup>8</sup> Sont en outre applicables les articles 30d à 30f et 83a de la loi fédérale du 25 juin 1982[^art_331e-5] sur la prévoyance professionnelle vieillesse, survivants et invalidité
+<sup>8</sup> Sont en outre applicables les articles 30*d* à 30*f* et 83*a* de la loi fédérale du 25 juin 1982[^art_331e-5] sur la prévoyance professionnelle vieillesse, survivants et invalidité
 
 [^art_331e-1]: Introduit par le ch. II de la LF du 17 déc. 1993 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle, en vigueur depuis le 1er janv. 1995 (RO 1994 2372 2378; FF 1992 VI 229).
 [^art_331e-2]: RS 210
 [^art_331e-3]: RS 831.42
-[^art_331e-4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
+[^art_331e-4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 [^art_331e-5]: RS 831.40
 
-#### E. Droit aux inventions et autres biens immatériels
+##### E. Droit aux inventions et autres biens immatériels
 
-##### I. Inventions
+###### I. Inventions
 
 ###### Art. 332 <a id="art-332"></a>
 
@@ -4601,17 +4633,17 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 <sup>4</sup> Si l’invention n’est pas laissée au travailleur, l’employeur lui verse une rétribution spéciale équitable, compte tenu de toutes les circonstances, notamment de la valeur économique de l’invention, de la collaboration de l’employeur et de ses auxiliaires, de l’usage qui a été fait de ses installations, ainsi que des dépenses du travailleur et de sa situation dans l’entreprise.
 
-##### II. Dessins et modèles industriels
+###### II. Dessins et modèles industriels
 
-###### Art. 332a <a id="art-332a"></a>
+###### Art. 332*a* <a id="art-332a"></a>
 
 <sup>1</sup> Lorsque le travailleur crée, dans l’exercice de son activité au service de l’employeur et conformément à ses obligations contractuelles, un dessin ou modèle industriel, protégeable ou non, l’employeur peut l’utiliser dans la mesure où le but du contrat l’exige.
 
 <sup>2</sup> Le travailleur ne peut pas s’opposer, contrairement à la bonne foi, à l’exercice du droit de l’employeur d’utiliser le dessin ou le modèle.
 
-#### F. Transfert des rapports de travail
+##### F. Transfert des rapports de travail
 
-##### 1. Effets[^1_effets-1]
+###### 1. Effets[^1_effets-1]
 
 [^1_effets-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
 
@@ -4630,9 +4662,9 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 [^art_333-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
 [^art_333-2]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
 
-##### 2. Consultation de la représentation des travailleurs
+###### 2. Consultation de la représentation des travailleurs
 
-###### Art. 333a[^art_333a-1] <a id="art-333a"></a>
+###### Art. 333*a*[^art_333a-1] <a id="art-333a"></a>
 
 <sup>1</sup> Si l’employeur transfère l’entreprise ou une partie de celle-ci à un tiers, il est tenu d’informer la représentation des travailleurs ou, à défaut, les travailleurs en temps utile avant la réalisation du transfert de l’entreprise sur:
 
@@ -4643,9 +4675,9 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_333a-1]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
 
-#### G. Fin des rapports de travail
+##### G. Fin des rapports de travail
 
-##### I. Contrat de durée déterminée
+###### I. Contrat de durée déterminée
 
 ###### Art. 334[^art_334-1] <a id="art-334"></a>
 
@@ -4657,7 +4689,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_334-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
-##### II. Contrat de durée indéterminée
+###### II. Contrat de durée indéterminée
 
 ###### 1. Congé en général
 
@@ -4673,7 +4705,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 ###### a. En général
 
-###### Art. 335a[^art_335a-1] <a id="art-335a"></a>
+###### Art. 335*a*[^art_335a-1] <a id="art-335a"></a>
 
 <sup>1</sup> Les délais de congé doivent être identiques pour les deux parties; si un accord prévoit des délais différents, le délai le plus long est applicable aux deux parties.
 
@@ -4683,7 +4715,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 ###### b. Pendant le temps d’essai
 
-###### Art. 335b[^art_335b-1] <a id="art-335b"></a>
+###### Art. 335*b*[^art_335b-1] <a id="art-335b"></a>
 
 <sup>1</sup> Pendant le temps d’essai, chacune des parties peut résilier le contrat de travail à tout moment moyennant un délai de congé de sept jours; est considéré comme temps d’essai le premier mois de travail.
 
@@ -4695,7 +4727,7 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 ###### c. Après le temps d’essai
 
-###### Art. 335c[^art_335c-1] <a id="art-335c"></a>
+###### Art. 335*c*[^art_335c-1] <a id="art-335c"></a>
 
 <sup>1</sup> Le contrat peut être résilié pour la fin d’un mois moyennant un délai de congé d’un mois pendant la première année de service, de deux mois de la deuxième à la neuvième année de service, de trois mois ultérieurement.
 
@@ -4703,11 +4735,11 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 
 [^art_335c-1]: Introduit par le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
-##### IIbis. Licenciement collectif
+###### IIbis. Licenciement collectif
 
 ###### 1. Définition
 
-###### Art. 335d[^art_335d-1] <a id="art-335d"></a>
+###### Art. 335*d*[^art_335d-1] <a id="art-335d"></a>
 
 Par licenciement collectif, on entend les congés donnés dans une entreprise par l’employeur dans un délai de 30 jours pour des motifs non inhérents à la personne du travailleur et dont le nombre est au moins:
 
@@ -4719,7 +4751,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 ###### 2. Champ d’application
 
-###### Art. 335e[^art_335e-1] <a id="art-335e"></a>
+###### Art. 335*e*[^art_335e-1] <a id="art-335e"></a>
 
 <sup>1</sup> Les dispositions relatives au licenciement collectif s’appliquent également aux contrats de durée déterminée, lorsque les rapports de travail prennent fin avant l’expiration de la durée convenue.
 
@@ -4729,7 +4761,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 ###### 3. Consultation de la représentation des travailleurs
 
-###### Art. 335f[^art_335f-1] <a id="art-335f"></a>
+###### Art. 335*f*[^art_335f-1] <a id="art-335f"></a>
 
 <sup>1</sup> L’employeur qui envisage de procéder à un licenciement collectif est tenu de consulter la représentation des travailleurs ou, à défaut, les travailleurs.
 
@@ -4742,25 +4774,25 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 - c. Le nombre des travailleurs habituellement employés;
 - d. La période pendant laquelle il est envisagé de donner les congés.
 
-<sup>4</sup> Il transmet à l’office cantonal du travail une copie de la communication prévue au 3<sup>e</sup> alinéa.
+<sup>4</sup> Il transmet à l’office cantonal du travail une copie de la communication prévue au 3e alinéa.
 
 [^art_335f-1]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
 
 ###### 4. Procédure
 
-###### Art. 335g[^art_335g-1] <a id="art-335g"></a>
+###### Art. 335*g*[^art_335g-1] <a id="art-335g"></a>
 
 <sup>1</sup> L’employeur est tenu de notifier par écrit à l’office cantonal du travail tout projet de licenciement collectif et de transmettre à la représentation des travailleurs ou, à défaut, aux travailleurs une copie de cette notification.
 
-<sup>2</sup> La notification doit contenir les résultats de consultation de la représentation des travailleurs (art. 335f) ainsi que tous les renseignements utiles concernant le projet de licenciement collectif.
+<sup>2</sup> La notification doit contenir les résultats de consultation de la représentation des travailleurs (art. 335*f*) ainsi que tous les renseignements utiles concernant le projet de licenciement collectif.
 
-<sup>3</sup> L’office cantonal du travail tente de trouver des solutions aux pro-blèmes posés par le licenciement collectif projeté. La représentation des travailleurs ou, à défaut, les travailleurs peuvent lui communiquer leurs observations.
+<sup>3</sup> L’office cantonal du travail tente de trouver des solutions aux problèmes posés par le licenciement collectif projeté. La représentation des travailleurs ou, à défaut, les travailleurs peuvent lui communiquer leurs observations.
 
 <sup>4</sup> Si le contrat de travail est résilié dans le cadre d’un licenciement collectif, les rapports de travail prennent fin 30 jours après la notification du projet de licenciement collectif à l’office cantonal du travail, à moins que, selon les dispositions contractuelles ou légales, le congé ne produise effet à un terme ultérieur.
 
 [^art_335g-1]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
 
-##### III. Protection contre les congés
+###### III. Protection contre les congés
 
 ###### 1. Résiliation abusive
 
@@ -4774,15 +4806,15 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 - b. En raison de l’exercice par l’autre partie d’un droit constitutionnel, à moins que l’exercice de ce droit ne viole une obligation résultant du contrat de travail ou ne porte sur un point essentiel un préjudice grave au travail dans l’entreprise;
 - c. Seulement afin d’empêcher la naissance de prétentions juridiques de l’autre partie, résultant du contrat de travail;
 - d. Parce que l’autre partie fait valoir de bonne foi des prétentions résultant du contrat de travail;
-- e.[^art_336-2] Parce que l’autre partie accomplit un service obligatoire, militaire ou dans la protection civile, ou un service civil, en vertu de la législation fédérale, ou parce qu’elle accomplit une obligation légale lui incombant sans qu’elle ait demandé de l’assumer.
+- e. [^art_336-2] Parce que l’autre partie accomplit un service obligatoire, militaire ou dans la protection civile, ou un service civil, en vertu de la législation fédérale, ou parce qu’elle accomplit une obligation légale lui incombant sans qu’elle ait demandé de l’assumer.
 
 <sup>2</sup> Est également abusif le congé donné par l’employeur:
 
 - a. En raison de l’appartenance ou de la non-appartenance du travailleur à une organisation de travailleurs ou en raison de l’exercice conforme au droit d’une activité syndicale;
 - b. Pendant que le travailleur, représentant élu des travailleurs, est membre d’une commission d’entreprise ou d’une institution liée à l’entreprise et que l’employeur ne peut prouver qu’il avait un motif justifié de résiliation.
-- c.[^art_336-3] Sans respecter la procédure de consultation prévue pour les licenciements collectifs (art. 335f).
+- c. [^art_336-3] Sans respecter la procédure de consultation prévue pour les licenciements collectifs (art. 335*f*).
 
-<sup>3</sup> Dans les cas prévus au 2<sup>e</sup> alinéa, lettre b, la protection du représentant des travailleurs dont le mandat a pris fin en raison d’un transfert des rapports de travail (art. 333) est maintenue jusqu’au moment où ce mandat aurait expiré si le transfert n’avait pas eu lieu.[^art_336-4]
+<sup>3</sup> Dans les cas prévus au 2e alinéa, lettre b, la protection du représentant des travailleurs dont le mandat a pris fin en raison d’un transfert des rapports de travail (art. 333) est maintenue jusqu’au moment où ce mandat aurait expiré si le transfert n’avait pas eu lieu.[^art_336-4]
 
 [^art_336-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 [^art_336-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RS 824.0).
@@ -4791,22 +4823,22 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 ###### b. Sanction
 
-###### Art. 336a[^art_336a-1] <a id="art-336a"></a>
+###### Art. 336*a*[^art_336a-1] <a id="art-336a"></a>
 
 <sup>1</sup> La partie qui résilie abusivement le contrat doit verser à l’autre une indemnité.
 
 <sup>2</sup> L’indemnité est fixée par le juge, compte tenu de toutes les circonstances; toutefois, elle ne peut dépasser le montant correspondant à six mois de salaire du travailleur. Sont réservés les dommages-intérêts qui pourraient être dus à un autre titre.
 
-<sup>3</sup> En cas de congé abusif au sens de l’article 336, 2<sup>e</sup> alinéa, lettre c, l’indemnité ne peut s’élever au maximum qu’au montant correspondant à deux mois de salaire du travailleur.[^art_336a-2]
+<sup>3</sup> En cas de congé abusif au sens de l’article 336, 2e alinéa, lettre c, l’indemnité ne peut s’élever au maximum qu’au montant correspondant à deux mois de salaire du travailleur.[^art_336a-2]
 
 [^art_336a-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 [^art_336a-2]: Introduit par le ch. I de la LF du 17 déc. 1993, en vigueur depuis le 1er mai 1994 (RO 1994 804 807; FF 1993 I 757).
 
 ###### c. Procédure
 
-###### Art. 336b[^art_336b-1] <a id="art-336b"></a>
+###### Art. 336*b*[^art_336b-1] <a id="art-336b"></a>
 
-<sup>1</sup> La partie qui entend demander l’indemnité fondée sur les articles 336 et 336a doit faire opposition au congé par écrit auprès de l’autre partie au plus tard jusqu’à la fin du délai de congé.
+<sup>1</sup> La partie qui entend demander l’indemnité fondée sur les articles 336 et 336*a* doit faire opposition au congé par écrit auprès de l’autre partie au plus tard jusqu’à la fin du délai de congé.
 
 <sup>2</sup> Si l’opposition est valable et que les parties ne s’entendent pas pour maintenir le rapport de travail, la partie qui a reçu le congé peut faire valoir sa prétention à une indemnité. Elle doit agir par voie d’action en justice dans les 180 jours à compter de la fin du contrat, sous peine de péremption.
 
@@ -4816,11 +4848,11 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 ###### a. Par l’employeur
 
-###### Art. 336c[^art_336c-1] <a id="art-336c"></a>
+###### Art. 336*c*[^art_336c-1] <a id="art-336c"></a>
 
 <sup>1</sup> Après le temps d’essai, l’employeur ne peut pas résilier le contrat:
 
-- a.[^art_336c-2] Pendant que le travailleur accomplit un service obligatoire, militaire ou dans la protection civile, ou un service civil, en vertu de la législation fédérale, ou encore pendant les quatre semaines qui précédent et qui suivent ce service pour autant qu’il ait duré plus de onze[^art_336c-3] jours;
+- a. [^art_336c-2] Pendant que le travailleur accomplit un service obligatoire, militaire ou dans la protection civile, ou un service civil, en vertu de la législation fédérale, ou encore pendant les quatre semaines qui précédent et qui suivent ce service pour autant qu’il ait duré plus de onze[^art_336c-3] jours;
 - b. Pendant une incapacité de travail totale ou partielle résultant d’une maladie ou d’un accident non imputables à la faute du travailleur, et cela, durant 30 jours au cours de la première année de service, durant 90 jours de la deuxième à la cinquième année de service et durant 180 jours à partir de la sixième année de service;
 - c. Pendant la grossesse et au cours des seize semaines qui suivent l’accouchement;
 - d. Pendant que le travailleur participe, avec l’accord de l’employeur, à un service d’aide à l’étranger ordonné par l’autorité fédérale.
@@ -4836,15 +4868,15 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 ###### b. Par le travailleur
 
-###### Art. 336d [^art_336d-1] <a id="art-336d"></a>
+###### Art. 336*d*[^art_336d-1] <a id="art-336d"></a>
 
-<sup>1</sup> Après le temps d’essai, le travailleur ne peut pas résilier le contrat si un supérieur dont il est en mesure d’assumer les fonctions ou l’employeur lui-même se trouve empêché pour les motifs indiqués à l’article 336c, 1<sup>er</sup> alinéa, lettre a, et s’il incombe audit travailleur d’assurer le remplacement.
+<sup>1</sup> Après le temps d’essai, le travailleur ne peut pas résilier le contrat si un supérieur dont il est en mesure d’assumer les fonctions ou l’employeur lui-même se trouve empêché pour les motifs indiqués à l’article 336*c*, 1er alinéa, lettre *a*, et s’il incombe audit travailleur d’assurer le remplacement.
 
-<sup>2</sup> L’article 336c, 2<sup>e</sup> et 3<sup>e</sup> alinéas, est applicable par analogie.
+<sup>2</sup> L’article 336*c*, 2e et 3e alinéas, est applicable par analogie.
 
 [^art_336d-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
-##### IV. Résiliation immédiate
+###### IV. Résiliation immédiate
 
 ###### 1. Conditions
 
@@ -4852,7 +4884,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 ###### Art. 337 <a id="art-337"></a>
 
-<sup>1</sup> L’employeur et le travailleur peuvent résilier immédiatement le contrat en tout temps pour de justes motifs; la partie qui résilie immédiatement le contrat doit motiver sa décision par écrit si l’autre partie le demande. [^art_337-1]
+<sup>1</sup> L’employeur et le travailleur peuvent résilier immédiatement le contrat en tout temps pour de justes motifs; la partie qui résilie immédiatement le contrat doit motiver sa décision par écrit si l’autre partie le demande.[^art_337-1]
 
 <sup>2</sup> Sont notamment considérées comme de justes motifs toutes les circonstances qui, selon les règles de la bonne foi, ne permettent pas d’exiger de celui qui a donné le congé la continuation des rapports de travail.
 
@@ -4862,7 +4894,7 @@ Par licenciement collectif, on entend les congés donnés dans une entreprise pa
 
 ###### b. Insolvabilité de l’employeur
 
-###### Art. 337a <a id="art-337a"></a>
+###### Art. 337*a* <a id="art-337a"></a>
 
 En cas d’insolvabilité de l’employeur, le travailleur peut résilier immédiatement le contrat, si des sûretés ne lui sont pas fournies dans un délai convenable pour garantir ses prétentions contractuelles.
 
@@ -4870,7 +4902,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### a. Résiliation justifiée
 
-###### Art. 337b <a id="art-337b"></a>
+###### Art. 337*b* <a id="art-337b"></a>
 
 <sup>1</sup> Si les justes motifs de la résiliation immédiate du contrat consistent dans son inobservation par l’une des parties, celle-ci doit réparer intégralement le dommage causé, compte tenu de toutes les prétentions découlant des rapports de travail.
 
@@ -4878,7 +4910,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### b. Résiliation injustifiée
 
-###### Art. 337c[^art_337c-1] <a id="art-337c"></a>
+###### Art. 337*c*[^art_337c-1] <a id="art-337c"></a>
 
 <sup>1</sup> Lorsque l’employeur résilie immédiatement le contrat sans justes motifs, le travailleur a droit à ce qu’il aurait gagné, si les rapports de travail avaient pris fin à l’échéance du délai de congé ou à la cassation[^art_337c-2] du contrat conclu pour une durée déterminée.
 
@@ -4891,7 +4923,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### c. Non-entrée en service ou abandon injustifié de l’emploi
 
-###### Art. 337d <a id="art-337d"></a>
+###### Art. 337*d* <a id="art-337d"></a>
 
 <sup>1</sup> Lorsque le travailleur n’entre pas en service ou abandonne son emploi abruptement sans justes motifs, l’employeur a droit à une indemnité égale au quart du salaire mensuel; il a en outre droit à la réparation du dommage supplémentaire.
 
@@ -4904,7 +4936,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 [^art_337d-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 [^art_337d-2]: Abrogé par le ch. I de la LF du 18 mars 1988 (RO 1988 1472; FF 1984 II 574).
 
-##### V. Décès du travailleur ou de l’employeur
+###### V. Décès du travailleur ou de l’employeur
 
 ###### 1. Décès du travailleur
 
@@ -4916,13 +4948,13 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### 2. Décès de l’employeur
 
-###### Art. 338a <a id="art-338a"></a>
+###### Art. 338*a* <a id="art-338a"></a>
 
 <sup>1</sup> A la mort de l’employeur, le contrat passe aux héritiers; les dispositions relatives au transfert des rapports de travail en cas de transfert de l’entreprise sont applicables par analogie.
 
 <sup>2</sup> Le contrat conclu essentiellement en considération de la personne de l’employeur prend fin à son décès; toutefois, le travailleur peut réclamer une indemnité équitable pour le dommage causé par l’extinction prématurée du contrat.
 
-##### VI. Conséquences de la fin du contrat
+###### VI. Conséquences de la fin du contrat
 
 ###### 1. Exigibilité des créances
 
@@ -4932,11 +4964,11 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>2</sup> Lorsque le travailleur a droit à une provision pour des affaires dont l’exécution a lieu entièrement ou partiellement après la fin du contrat, l’exigibilité peut être différée par accord écrit, mais en général pour six mois au plus; l’exigibilité ne peut pas être différée de plus d’une année s’il s’agit d’affaires donnant lieu à des prestations successives, ni de plus de deux ans s’il s’agit de contrats d’assurance ou d’affaires dont l’exécution s’étend sur plus d’une demi-année.
 
-<sup>3</sup> Le droit à une participation au résultat de l’exploitation est exigible conformément à l’article 323, 3<sup>e</sup> alinéa.
+<sup>3</sup> Le droit à une participation au résultat de l’exploitation est exigible conformément à l’article 323, 3e alinéa.
 
 ###### 2. Restitution
 
-###### Art. 339a <a id="art-339a"></a>
+###### Art. 339*a* <a id="art-339a"></a>
 
 <sup>1</sup> Au moment où le contrat prend fin, les parties se rendent tout ce qu’elles se sont remis pour la durée du contrat, de même que tout ce que l’une d’elles pourrait avoir reçu de tiers pour le compte de l’autre.
 
@@ -4948,7 +4980,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### a. Conditions
 
-###### Art. 339b <a id="art-339b"></a>
+###### Art. 339*b* <a id="art-339b"></a>
 
 <sup>1</sup> Si les rapports de travail d’un travailleur âgé d’au moins 50 ans prennent fin après vingt ans ou plus, l’employeur verse au travailleur une indemnité à raison de ces longs rapports de travail.
 
@@ -4956,19 +4988,19 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### b. Montant et échéance
 
-###### Art. 339c <a id="art-339c"></a>
+###### Art. 339*c* <a id="art-339c"></a>
 
 <sup>1</sup> Le montant de l’indemnité peut être fixé par accord écrit, contrat-type de travail ou convention collective, mais ne doit pas être inférieur au montant du salaire pour deux mois.
 
 <sup>2</sup> Si le montant de l’indemnité n’est pas déterminé, le juge le fixe selon sa libre appréciation, compte tenu de toutes les circonstances; l’indemnité ne doit toutefois pas dépasser le montant du salaire pour huit mois.
 
-<sup>3</sup> L’indemnité peut être réduite ou supprimée si le travailleur a résilié le contrat sans justes motifs ou si l’employeur l’a résilié avec effet immédiat pour de justes motifs ou si le paiement de cette indemnité l’ex-poserait à la gène.
+<sup>3</sup> L’indemnité peut être réduite ou supprimée si le travailleur a résilié le contrat sans justes motifs ou si l’employeur l’a résilié avec effet immédiat pour de justes motifs ou si le paiement de cette indemnité l’exposerait à la gène.
 
 <sup>4</sup> L’indemnité est due au moment où les rapports de travail prennent fin, mais l’échéance peut en être différée par un accord écrit, par un contrat-type de travail, par une convention collective ou par le juge.
 
 ###### c. Prestations de remplacement
 
-###### Art. 339d <a id="art-339d"></a>
+###### Art. 339*d* <a id="art-339d"></a>
 
 <sup>1</sup> Si le travailleur reçoit des prestations d’une institution de prévoyance, celles-ci peuvent être déduites de l’indemnité à raison des longs rapports de travail dans la mesure où elles ont été financées soit par l’employeur lui-même, soit par l’institution de prévoyance au moyen de la contribution de l’employeur.[^art_339d-1]
 
@@ -4976,7 +5008,7 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 [^art_339d-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RS 831.40, 831.401 art. 1er al. 1).
 
-##### VII. Prohibition de faire concurrence
+###### VII. Prohibition de faire concurrence
 
 ###### 1. Conditions
 
@@ -4988,15 +5020,15 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### 2. Limitations
 
-###### Art. 340a <a id="art-340a"></a>
+###### Art. 340*a* <a id="art-340a"></a>
 
 <sup>1</sup> La prohibition doit être limitée convenablement quant au lieu, au temps et au genre d’affaires, de façon à ne pas compromettre l’avenir économique du travailleur contrairement à l’équité; elle ne peut excéder trois ans qu’en cas de circonstances particulières.
 
-<sup>2</sup> Le juge peut réduire selon sa libre appréciation une prohibition ex-cessive, en tenant compte de toutes les circonstances; il aura égard, d’une manière équitable, à une éventuelle contre-prestation de l’employeur.
+<sup>2</sup> Le juge peut réduire selon sa libre appréciation une prohibition excessive, en tenant compte de toutes les circonstances; il aura égard, d’une manière équitable, à une éventuelle contre-prestation de l’employeur.
 
 ###### 3. Conséquences des contraventions
 
-###### Art. 340b <a id="art-340b"></a>
+###### Art. 340*b* <a id="art-340b"></a>
 
 <sup>1</sup> Le travailleur qui enfreint la prohibition de faire concurrence est tenu de réparer le dommage qui en résulte pour l’employeur.
 
@@ -5006,15 +5038,15 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 ###### 4. Fin
 
-###### Art. 340c <a id="art-340c"></a>
+###### Art. 340*c* <a id="art-340c"></a>
 
 <sup>1</sup> La prohibition de faire concurrence cesse s’il est établi que l’employeur n’a plus d’intérêt réel à ce qu’elle soit maintenue.
 
 <sup>2</sup> La prohibition cesse également si l’employeur résilie le contrat sans que le travailleur lui ait donné un motif justifié ou si le travailleur résilie le contrat pour un motif justifié imputable à l’employeur.
 
-#### H. Impossibilité de renoncer et prescription
+##### H. Impossibilité de renoncer et prescription
 
-##### Art. 341 <a id="art-341"></a>
+###### Art. 341 <a id="art-341"></a>
 
 <sup>1</sup> Le travailleur ne peut pas renoncer, pendant la durée du contrat et durant le mois qui suit la fin de celui-ci, aux créances résultant de dispositions impératives de la loi ou d’une convention collective.
 
@@ -5026,16 +5058,16 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 
 <sup>1</sup> Sont réservées:
 
-- a.[^art_342-1] Les dispositions de la Confédération, des cantons et des communes concernant les rapports de travail de droit public, sauf en ce qui concerne les articles 331, al. 5, et 331a à 331e;
+- a. [^art_342-1] Les dispositions de la Confédération, des cantons et des communes concernant les rapports de travail de droit public, sauf en ce qui concerne les articles 331, al. 5, et 331*a* à 331*e*;
 - b. Les dispositions de droit public de la Confédération et des cantons sur le travail et la formation professionnelle.
 
 <sup>2</sup> Si des dispositions de la Confédération ou des cantons sur le travail et la formation professionnelle imposent à l’employeur ou au travailleur une obligation de droit public susceptible d’être l’objet d’un contrat individuel de travail, l’autre partie peut agir civilement en vue d’obtenir l’exécution de cette obligation.
 
 [^art_342-1]: Nouvelle teneur selon le ch. II 2 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384 1387; FF 1998 4873).
 
-#### K. Procédure civile
+##### K. Procédure civile
 
-##### Art. 343 <a id="art-343"></a>
+###### Art. 343 <a id="art-343"></a>
 
 <sup>1</sup> …[^art_343-1]
 
@@ -5049,19 +5081,21 @@ En cas d’insolvabilité de l’employeur, le travailleur peut résilier imméd
 [^art_343-2]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juin 2001 (RO 2001 1048 1049; FF 2000 3261 4497).
 [^art_343-3]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
-### Chapitre II: Des contrats individuels de travail de caractère spécial A. Du contrat d’apprentissage
+#### Chapitre II: Des contrats individuels de travail de caractère spécial
 
-#### I. Définition et formation
+##### A. Du contrat d’apprentissage
 
-##### 1. Définition
+###### I. Définition et formation
+
+###### 1. Définition
 
 ###### Art. 344 <a id="art-344"></a>
 
 Par le contrat d’apprentissage, le maître d’apprentissage s’engage à former l’apprenti à l’exercice d’une profession déterminée conformément aux règles du métier, et l’apprenti à travailler au service du maître d’apprentissage pour acquérir cette formation.
 
-##### 2. Formation et objet
+###### 2. Formation et objet
 
-###### Art. 344a <a id="art-344a"></a>
+###### Art. 344*a* <a id="art-344a"></a>
 
 <sup>1</sup> Le contrat d’apprentissage n’est valable que s’il est passé par écrit.
 
@@ -5071,19 +5105,19 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 <sup>4</sup> Les accords qui portent atteinte à la libre décision de l’apprenti quant à son activité professionnelle après l’apprentissage sont nuls.
 
-#### II. Effets
+###### II. Effets
 
-##### 1. Obligations spéciales de l’apprenti et de son représentant légal
+###### 1. Obligations spéciales de l’apprenti et de son représentant légal
 
 ###### Art. 345 <a id="art-345"></a>
 
 <sup>1</sup> L’apprenti fait tous ses efforts pour atteindre le but de l’apprentissage.
 
-<sup>2</sup> Le représentant légal de l’apprenti appuie de son mieux le maître d’apprentissage dans sa tâche et favorise la bonne entente entre celuici et l’apprenti.
+<sup>2</sup> Le représentant légal de l’apprenti appuie de son mieux le maître d’apprentissage dans sa tâche et favorise la bonne entente entre celui-ci et l’apprenti.
 
-##### 2. Obligations spéciales du maître d’apprentissage
+###### 2. Obligations spéciales du maître d’apprentissage
 
-###### Art. 345a <a id="art-345a"></a>
+###### Art. 345*a* <a id="art-345a"></a>
 
 <sup>1</sup> Le maître d’apprentissage forme lui-même l’apprenti; toutefois, il peut confier sous sa responsabilité la formation de l’apprenti à un remplaçant ayant les capacités professionnelles et les qualités personnelles nécessaires.
 
@@ -5095,9 +5129,9 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 [^art_345a-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet 1984 (RO 1984 580 581: FF 1982 III 177).
 
-#### III. Fin du contrat
+###### III. Fin du contrat
 
-##### 1. Résiliation anticipée
+###### 1. Résiliation anticipée
 
 ###### Art. 346 <a id="art-346"></a>
 
@@ -5111,27 +5145,29 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 [^art_346-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
-##### 2. Certificat d’apprentissage
+###### 2. Certificat d’apprentissage
 
-###### Art. 346a <a id="art-346a"></a>
+###### Art. 346*a* <a id="art-346a"></a>
 
 <sup>1</sup> Le maître d’apprentissage délivre à l’apprenti, au terme de l’apprentissage, un certificat indiquant la profession apprise et la durée de l’apprentissage.
 
 <sup>2</sup> A la demande de l’apprenti ou de son représentant légal, le certificat porte aussi sur les aptitudes, le travail et la conduite de l’apprenti.
 
-### B. Du contrat d’engagement des voyageurs de commerce
+##### B. Du contrat d’engagement des voyageurs de commerce
 
-#### I. Définition et formation
+###### I. Définition et formation
 
-##### Art. 347 <a id="art-347"></a>
+###### 1. Définition
+
+###### Art. 347 <a id="art-347"></a>
 
 <sup>1</sup> Par le contrat d’engagement des voyageurs de commerce, le voyageur de commerce s’oblige, contre paiement d’un salaire, à négocier ou à conclure, pour le compte d’un commerçant, d’un industriel ou d’un autre chef d’entreprise exploitée en la forme commerciale, des affaires de n’importe quelle nature hors de l’établissement.
 
 <sup>2</sup> N’est pas considéré comme voyageur de commerce le travailleur qui n’exerce pas principalement une activité de voyageur ou qui ne travaille qu’occasionnellement ou passagèrement pour l’employeur, de même que le voyageur qui fait des affaires pour son propre compte.
 
-##### 2. Formation et objet
+###### 2. Formation et objet
 
-###### Art. 347a <a id="art-347a"></a>
+###### Art. 347*a* <a id="art-347a"></a>
 
 <sup>1</sup> Le contrat doit être fait par écrit et régler notamment:
 
@@ -5144,9 +5180,9 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 <sup>3</sup> Un accord verbal ne peut porter que sur le début des services, sur les modalités et le rayon des voyages, ainsi que sur d’autres clauses ne contrevenant pas aux prescriptions légales ou aux stipulations écrites.
 
-#### II. Obligations et pouvoirs du voyageur de commerce
+###### II. Obligations et pouvoirs du voyageur de commerce
 
-##### 1. Obligations spéciales
+###### 1. Obligations spéciales
 
 ###### Art. 348 <a id="art-348"></a>
 
@@ -5156,9 +5192,9 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 <sup>3</sup> Le voyageur fait régulièrement rapport sur son activité, transmet immédiatement à l’employeur toutes les commandes qu’il a reçues et porte à sa connaissance tous les faits importants qui concernent le cercle de sa clientèle.
 
-##### 2. Ducroire
+###### 2. Ducroire
 
-###### Art. 348a <a id="art-348a"></a>
+###### Art. 348*a* <a id="art-348a"></a>
 
 <sup>1</sup> Sont nuls les accords en vertu desquels le voyageur de commerce répond du paiement ou d’un autre mode d’exécution des obligations de la clientèle ou supporte tout ou partie des frais de recouvrement de créances.
 
@@ -5166,9 +5202,9 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 <sup>3</sup> En ce qui concerne les contrats d’assurance, le voyageur acquisiteur peut s’engager par écrit à prendre à sa charge la moitié au plus des frais de recouvrement de créances si une prime ou fraction de prime n’a pas été payée et s’il demande qu’elle soit recouvrée par voie d’action en justice ou d’exécution forcée.
 
-##### 3. Pouvoirs
+###### 3. Pouvoirs
 
-###### Art. 348b <a id="art-348b"></a>
+###### Art. 348*b* <a id="art-348b"></a>
 
 <sup>1</sup> A moins qu’un accord écrit n’en dispose autrement, le voyageur de commerce n’a que le pouvoir de négocier des affaires
 
@@ -5178,9 +5214,9 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 [^art_348b-1]: RS 221.229.1
 
-#### III. Obligations spéciales de l’employeur
+###### III. Obligations spéciales de l’employeur
 
-##### 1. Rayon d’activité
+###### 1. Rayon d’activité
 
 ###### Art. 349 <a id="art-349"></a>
 
@@ -5188,11 +5224,11 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 <sup>2</sup> L’employeur peut modifier de son chef les dispositions contractuelles relatives au rayon ou au cercle de clients si un motif justifié le nécessite avant le terme de résiliation du contrat; est cependant réservé, dans ce cas, le droit du voyageur de commerce de demander une indemnité et de résilier le contrat pour de justes motifs.
 
-##### 2. Salaire
+###### 2. Salaire
 
 ###### a. En général
 
-###### Art. 349a <a id="art-349a"></a>
+###### Art. 349*a* <a id="art-349a"></a>
 
 <sup>1</sup> L’employeur paie au voyageur de commerce un salaire comprenant un traitement fixe, avec ou sans provision.
 
@@ -5202,7 +5238,7 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 ###### b. Provision
 
-###### Art. 349b <a id="art-349b"></a>
+###### Art. 349*b* <a id="art-349b"></a>
 
 <sup>1</sup> Lorsqu’un rayon ou un cercle de clients déterminé est attribué exclusivement à un voyageur de commerce, celui-ci a droit à la provision convenue ou usuelle pour toutes les affaires conclues par lui ou son employeur dans son rayon ou avec sa clientèle.
 
@@ -5212,7 +5248,7 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 ###### c. Empêchement de voyager
 
-###### Art. 349c <a id="art-349c"></a>
+###### Art. 349*c* <a id="art-349c"></a>
 
 <sup>1</sup> Lorsque le voyageur de commerce est empêché sans sa faute de voyager et que le salaire doit néanmoins lui être payé en vertu de la loi ou du contrat, ce salaire est calculé sur la base du traitement fixe et d’une indemnité convenable pour perte de la provision.
 
@@ -5220,25 +5256,25 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 <sup>3</sup> Lorsque le voyageur de commerce est empêché sans sa faute de voyager et que son salaire intégral lui est payé, il peut être employé dans l’établissement, à la demande de l’employeur, à d’autres travaux dont il est capable de se charger et qu’on peut raisonnablement exiger de lui.
 
-##### 3. Frais
+###### 3. Frais
 
-###### Art. 349d <a id="art-349d"></a>
+###### Art. 349*d* <a id="art-349d"></a>
 
 <sup>1</sup> Si le voyageur de commerce travaille en même temps pour le compte de plusieurs employeurs sans que la répartition des frais soit réglée par écrit, chaque employeur en rembourse une part égale.
 
 <sup>2</sup> Sont nuls les accords prévoyant que tout ou partie de l’indemnité pour frais est comprise dans le traitement fixe ou la provision.
 
-##### 4. Droit de rétention
+###### 4. Droit de rétention
 
-###### Art. 349e <a id="art-349e"></a>
+###### Art. 349*e* <a id="art-349e"></a>
 
 <sup>1</sup> En garantie des créances exigibles et, en cas d’insolvabilité de l’employeur, des créances inexigibles découlant du contrat, le voyageur de commerce peut retenir les choses mobilières et les papiers-valeurs, ainsi que les sommes qu’il recouvre de clients en vertu de son pouvoir d’encaissement.
 
 <sup>2</sup> Le droit de rétention ne peut pas être exercé sur les titres de transport, ni sur les tarifs de prix, ni sur les listes de clients et autres documents.
 
-#### IV. Fin du contrat
+###### IV. Fin du contrat
 
-##### 1. Cas spécial de résiliation
+###### 1. Cas spécial de résiliation
 
 ###### Art. 350 <a id="art-350"></a>
 
@@ -5246,35 +5282,35 @@ Par le contrat d’apprentissage, le maître d’apprentissage s’engage à for
 
 <sup>2</sup> Dans les mêmes circonstances, le voyageur de commerce qui a été occupé jusqu’à la fin d’une saison peut résilier le contrat jusqu’au début de la saison suivante, mais uniquement pour la fin du deuxième mois après la résiliation.
 
-##### 2. Conséquences spéciales
+###### 2. Conséquences spéciales
 
-###### Art. 350a <a id="art-350a"></a>
+###### Art. 350*a* <a id="art-350a"></a>
 
 <sup>1</sup> A la fin des rapports de travail, le voyageur de commerce a droit à la provision sur toutes les affaires qu’il a conclues ou négociées, ainsi que sur toutes les commandes transmises à l’employeur jusqu’à la fin des rapports de travail, quelle que soit la date de leur acceptation et de leur exécution.
 
 <sup>2</sup> A la fin des rapports de travail, le voyageur de commerce rend à l’employeur les échantillons et modèles, les tarifs de prix, les listes de clients et les autres documents mis à sa disposition pour son activité; le droit de rétention est réservé.
 
-### C. Du contrat de travail à domicile
+##### C. Du contrat de travail à domicile
 
-#### I. Définition et formation
+###### I. Définition et formation
 
-##### 1. Définition
+###### 1. Définition
 
 ###### Art. 351 <a id="art-351"></a>
 
 Par le contrat de travail à domicile, le travailleur s’engage à exécuter, seul ou avec l’aide de membres de sa famille et contre salaire, du travail pour l’employeur dans son propre logement ou dans un autre local de son choix.
 
-##### 2. Communication des conditions de travail
+###### 2. Communication des conditions de travail
 
-###### Art. 351a <a id="art-351a"></a>
+###### Art. 351*a* <a id="art-351a"></a>
 
 <sup>1</sup> Avant de confier du travail au travailleur, l’employeur lui indique chaque fois les modalités importantes de l’exécution, notamment les particularités non spécifiées dans des conditions générales de travail; il mentionne le matériel à fournir par le travailleur et indique par écrit l’indemnité due pour ce matériel, ainsi que le salaire.
 
 <sup>2</sup> Si le salaire et l’indemnité pour le matériel à fournir par le travailleur ne sont pas indiqués par écrit avant la remise du travail, les conditions usuelles de travail sont applicables.
 
-#### II. Obligations spéciales du travailleur
+###### II. Obligations spéciales du travailleur
 
-##### 1. Exécution du travail
+###### 1. Exécution du travail
 
 ###### Art. 352 <a id="art-352"></a>
 
@@ -5282,9 +5318,9 @@ Par le contrat de travail à domicile, le travailleur s’engage à exécuter, s
 
 <sup>2</sup> Si le travail exécuté est défectueux par sa faute, le travailleur le corrige à ses frais dans la mesure où les défauts peuvent être supprimés.
 
-##### 2. Matériel et instruments de travail
+###### 2. Matériel et instruments de travail
 
-###### Art. 352a <a id="art-352a"></a>
+###### Art. 352*a* <a id="art-352a"></a>
 
 <sup>1</sup> Le travailleur utilise avec soin le matériel et les instruments de travail que l’employeur lui a remis, lui rend compte de leur emploi et restitue le matériel non utilisé et les instruments de travail.
 
@@ -5292,9 +5328,9 @@ Par le contrat de travail à domicile, le travailleur s’engage à exécuter, s
 
 <sup>3</sup> Si le travailleur a détérioré, par sa faute, le matériel ou les instruments qui lui ont été remis, il est responsable envers l’employeur au plus du montant des frais de remplacement.
 
-#### III. Obligations spéciales de l’employeur
+###### III. Obligations spéciales de l’employeur
 
-##### 1. Acceptation du produit du travail
+###### 1. Acceptation du produit du travail
 
 ###### Art. 353 <a id="art-353"></a>
 
@@ -5302,11 +5338,11 @@ Par le contrat de travail à domicile, le travailleur s’engage à exécuter, s
 
 <sup>2</sup> Si l’employeur ne signale pas à temps les défauts au travailleur, le travail est considéré comme accepté.
 
-##### 2. Salaire
+###### 2. Salaire
 
 ###### a. Paiement
 
-###### Art. 353a <a id="art-353a"></a>
+###### Art. 353*a* <a id="art-353a"></a>
 
 <sup>1</sup> Lorsque le travailleur est occupé d’une manière ininterrompue par l’employeur, le salaire pour le travail fourni est payé par période d’un demi-mois ou, avec l’assentiment du travailleur, à la fin du mois; dans les autres cas, le salaire est payé au moment de la livraison du travail.
 
@@ -5314,31 +5350,33 @@ Par le contrat de travail à domicile, le travailleur s’engage à exécuter, s
 
 ###### b. En cas d’empêchement de travailler
 
-###### Art. 353b <a id="art-353b"></a>
+###### Art. 353*b* <a id="art-353b"></a>
 
-<sup>1</sup> L’employeur qui occupe le travailleur d’une manière ininterrompue lui paie le salaire conformément aux articles 324 et 324a lorsqu’il est en demeure d’accepter les services ou que le travailleur est empêché de travailler sans faute de sa part pour des causes inhérentes à sa personne.
+<sup>1</sup> L’employeur qui occupe le travailleur d’une manière ininterrompue lui paie le salaire conformément aux articles 324 et 324*a* lorsqu’il est en demeure d’accepter les services ou que le travailleur est empêché de travailler sans faute de sa part pour des causes inhérentes à sa personne.
 
-<sup>2</sup> Dans les autres cas, l’employeur n’est pas tenu de payer le salaire conformément aux articles 324 et 324a.
+<sup>2</sup> Dans les autres cas, l’employeur n’est pas tenu de payer le salaire conformément aux articles 324 et 324*a*.
 
-#### IV. Fin
+###### IV. Fin
 
-##### Art. 354 <a id="art-354"></a>
+###### Art. 354 <a id="art-354"></a>
 
 <sup>1</sup> Si du travail à l’essai est confié au travailleur, le contrat est considéré, sauf accord contraire, comme conclu à l’essai pour un temps déterminé.
 
 <sup>2</sup> Lorsque le travailleur est occupé d’une manière ininterrompue par l’employeur, le contrat est considéré, sauf accord contraire, comme conclu pour un temps indéterminé; dans les autres cas, il est réputé conclu pour un temps déterminé.
 
-### D. Applicabilité des dispositions générales
+##### D. Applicabilité des dispositions générales
 
-#### Art. 355 <a id="art-355"></a>
+###### Art. 355 <a id="art-355"></a>
 
 Les règles générales du contrat individuel de travail s’appliquent à titre supplétif au contrat d’apprentissage, au contrat d’engagement des voyageurs de commerce et au contrat de travail à domicile.
 
-### Chapitre III: De la convention collective de travail et du contrat-type de travail A. De la convention collective de travail
+#### Chapitre III: De la convention collective de travail et du contrat-type de travail
 
-#### I. Définition, objet, forme et durée
+##### A. De la convention collective de travail
 
-##### 1. Définition et objet
+###### I. Définition, objet, forme et durée
+
+###### 1. Définition et objet
 
 ###### Art. 356 <a id="art-356"></a>
 
@@ -5350,9 +5388,9 @@ Les règles générales du contrat individuel de travail s’appliquent à titre
 
 <sup>4</sup> Lorsque plusieurs associations d’employeurs ou de travailleurs sont liées par la convention, soit pour avoir pris part à sa conclusion, soit pour y avoir adhéré ultérieurement avec le consentement des parties, elles ont les unes envers les autres les mêmes droits et obligations; tout accord contraire est nul.
 
-##### 2. Liberté de s’affilier à une organisation et d’exercer la profession
+###### 2. Liberté de s’affilier à une organisation et d’exercer la profession
 
-###### Art. 356a <a id="art-356a"></a>
+###### Art. 356*a* <a id="art-356a"></a>
 
 <sup>1</sup> Les clauses de la convention et les accords entre les parties qui tendent à contraindre des employeurs ou des travailleurs à s’affilier à une association contractante sont nuls.
 
@@ -5360,9 +5398,9 @@ Les règles générales du contrat individuel de travail s’appliquent à titre
 
 <sup>3</sup> Les clauses et les accords visés à l’alinéa précédent sont exceptionnellement valables s’ils sont justifiés par des intérêts prépondérants dignes de protection, tels que la sécurité et la santé de personnes ou la qualité du travail; toutefois, l’intérêt d’éloigner de nouvelles personnes de la profession n’est pas digne de protection.
 
-##### 3. Soumission à la convention
+###### 3. Soumission à la convention
 
-###### Art. 356b <a id="art-356b"></a>
+###### Art. 356*b* <a id="art-356b"></a>
 
 <sup>1</sup> Les employeurs, ainsi que les travailleurs au service d’un employeur lié par la convention, peuvent se soumettre individuellement à cette dernière avec le consentement des parties; ils sont dès lors considérés comme liés par la convention.
 
@@ -5370,17 +5408,17 @@ Les règles générales du contrat individuel de travail s’appliquent à titre
 
 <sup>3</sup> Les clauses de la convention et les accords entre les parties qui tendent à contraindre les membres d’associations d’employeurs ou de travailleurs à se soumettre à la convention sont nuls lorsque ces associations ne peuvent devenir parties à la convention ou conclure une convention analogue.
 
-##### 4. Forme et durée
+###### 4. Forme et durée
 
-###### Art. 356c <a id="art-356c"></a>
+###### Art. 356*c* <a id="art-356c"></a>
 
-<sup>1</sup> La conclusion de la convention, ses modifications et sa résiliation par accord des parties, l’adhésion d’une nouvelle partie et la dénonciation ne sont valables qu’en la forme écrite; la déclaration de soumission individuelle de l’employeur ou du travailleur, le consentement des parties selon l’article 356b, 1<sup>e</sup><sup>r</sup> alinéa, ainsi que la dénonciation de la soumission sont également subordonnés à l’observation de la forme écrite.
+<sup>1</sup> La conclusion de la convention, ses modifications et sa résiliation par accord des parties, l’adhésion d’une nouvelle partie et la dénonciation ne sont valables qu’en la forme écrite; la déclaration de soumission individuelle de l’employeur ou du travailleur, le consentement des parties selon l’article 356*b*, 1er alinéa, ainsi que la dénonciation de la soumission sont également subordonnés à l’observation de la forme écrite.
 
 <sup>2</sup> Lorsque la convention n’a pas été conclue pour une durée déterminée, chaque partie peut, sauf stipulation contraire, la dénoncer après un an et moyennant un avertissement de six mois, avec effet pour toutes les autres parties; cette disposition s’applique par analogie à la soumission individuelle.
 
-#### II. Effets
+###### II. Effets
 
-##### 1. A l’égard des employeurs et travailleurs liés par la convention
+###### 1. A l’égard des employeurs et travailleurs liés par la convention
 
 ###### Art. 357 <a id="art-357"></a>
 
@@ -5388,17 +5426,17 @@ Les règles générales du contrat individuel de travail s’appliquent à titre
 
 <sup>2</sup> En tant qu’ils dérogent à des clauses impératives, les accords entre employeurs et travailleurs liés par la convention sont nuls et remplacés par ces clauses; toutefois, les dérogations stipulées en faveur des travailleurs sont valables.
 
-##### 2. A l’égard des parties
+###### 2. A l’égard des parties
 
-###### Art. 357a <a id="art-357a"></a>
+###### Art. 357*a* <a id="art-357a"></a>
 
 <sup>1</sup> Les parties veillent à l’observation de la convention; à cette fin, les associations interviennent auprès de leurs membres en usant, au besoin, des moyens que leur confèrent leurs statuts et la loi.
 
 <sup>2</sup> Chaque partie maintient la paix du travail et, en particulier, s’abstient de tout moyen de combat quant aux matières réglées dans la convention; l’obligation de maintenir la paix n’est illimitée que si les parties en sont convenues expressément.
 
-##### 3. Exécution commune
+###### 3. Exécution commune
 
-###### Art. 357b <a id="art-357b"></a>
+###### Art. 357*b* <a id="art-357b"></a>
 
 <sup>1</sup> Lorsque la convention est conclue par des associations, celles-ci peuvent stipuler qu’elles auront le droit, en commun, d’en exiger l’observation de la part des employeurs et travailleurs liés par elle, en tant qu’il s’agit des objets suivants:
 
@@ -5410,27 +5448,27 @@ Les règles générales du contrat individuel de travail s’appliquent à titre
 
 <sup>3</sup> Sauf clause contraire de la convention, les dispositions sur la société simple s’appliquent par analogie aux rapports internes des parties.
 
-#### III. Rapport avec le droit impératif
+###### III. Rapport avec le droit impératif
 
-##### Art. 358 <a id="art-358"></a>
+###### Art. 358 <a id="art-358"></a>
 
 Le droit impératif de la Confédération et des cantons l’emporte sur la convention; toutefois, les dérogations stipulées en faveur des travailleurs sont valables, à moins que le droit impératif ne s’y oppose expressément.
 
-### B. Du contrat-type de travail
+##### B. Du contrat-type de travail
 
-#### I. Définition et objet
+###### I. Définition et objet
 
-##### Art. 359 <a id="art-359"></a>
+###### Art. 359 <a id="art-359"></a>
 
 <sup>1</sup> Par le contrat-type de travail sont établies des clauses sur la conclusion, l’objet et la fin de diverses espèces de contrats de travail.
 
-<sup>2</sup> Les cantons sont tenus d’édicter des contrats-types pour les travailleurs agricoles et le service de maison; notamment, ces contratstypes règlent la durée du travail et du repos et les conditions de travail des travailleuses et des jeunes travailleurs.
+<sup>2</sup> Les cantons sont tenus d’édicter des contrats-types pour les travailleurs agricoles et le service de maison; notamment, ces contrats-types règlent la durée du travail et du repos et les conditions de travail des travailleuses et des jeunes travailleurs.
 
 <sup>3</sup> L’article 358 est applicable par analogie au contrat-type de travail.
 
-#### II. Autorités compétentes et procédure
+###### II. Autorités compétentes et procédure
 
-##### Art. 359a <a id="art-359a"></a>
+###### Art. 359*a* <a id="art-359a"></a>
 
 <sup>1</sup> Le Conseil fédéral édicte les contrats-types valables pour plusieurs cantons; les cantons sont compétents dans les autres cas.
 
@@ -5440,23 +5478,23 @@ Le droit impératif de la Confédération et des cantons l’emporte sur la conv
 
 <sup>4</sup> La même procédure est applicable à l’abrogation et à la modification d’un contrat-type de travail.
 
-#### III. Effets
+###### III. Effets
 
-##### Art. 360 <a id="art-360"></a>
+###### Art. 360 <a id="art-360"></a>
 
 <sup>1</sup> Sauf accord contraire, le contrat-type de travail s’applique directement aux rapports de travail qu’il régit.
 
 <sup>2</sup> Le contrat-type peut prévoir que les accords dérogeant à certaines de ses dispositions doivent être passés en la forme écrite.
 
-### Chapitre IV: Dispositions impératives
+#### Chapitre IV: Dispositions impératives
 
-#### A. Dispositions auxquelles il ne peut être dérogé ni au détriment de l’employeur ni à celui du travailleur
+##### A. Dispositions auxquelles il ne peut être dérogé ni au détriment de l’employeur ni à celui du travailleur
 
-##### Art. 361 <a id="art-361"></a>
+###### Art. 361 <a id="art-361"></a>
 
-<sup>1</sup> Il ne peut être dérogé aux dispositions ci-après par accord, contrattype de travail ou convention collective, ni au détriment de l’employeur ni au détriment du travailleur:
+<sup>1</sup> Il ne peut être dérogé aux dispositions ci-après par accord, contrat-type de travail ou convention collective, ni au détriment de l’employeur ni au détriment du travailleur:
 
-article 321c, 1<sup>er</sup> alinéa (heures de travail supplémentaire); article 323, 4<sup>e</sup> alinéa (avances); article 323b, 2<sup>e</sup> alinéa (compensation avec des créances contre l’autre partie); article 325, 2<sup>e</sup> alinéa (cession et mise en gage de créances de salaire); article 326, 2<sup>e</sup> alinéa (fourniture de travail); article 329d, 2<sup>e</sup> et 3<sup>e</sup> alinéas (salaire afférent aux vacances); article 331, 1<sup>er</sup> et 2<sup>e</sup> alinéas (prestations pour la prévoyance en faveur du personnel); article 331b, (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] ...[^art_361-2] article 334, 3<sup>e</sup> alinéa (résiliation en cas de contrat de longue durée); article 335 (résiliation du contrat); article 336, 1<sup>er</sup> alinéa (résiliation abusive); article 336a (indemnité en cas de résiliation abusive); article 336b (indemnité, procédure); article 336d (résiliation en temps inopportun par le travailleur); article 337, 1<sup>er</sup> et 2<sup>e</sup> alinéas (résiliation immédiate pour justes motifs); article 337b, 1<sup>er</sup> alinéa (conséquences de la résiliation justifiée); article 337d (conséquences de la non-entrée en service ou de l’abandon injustifié de l’emploi); article 339, 1<sup>er</sup> alinéa (exigibilité des créances); article 339a (restitution); article 340b, 1<sup>er</sup> et 2<sup>e</sup> alinéas (conséquences des contraventions à la prohibition de faire concurrence); article 342, 2<sup>e</sup> alinéa (effets de droit civil du droit public); ...[^art_361-3] article 346 (résiliation anticipée du contrat d’apprentis sage); article 349c, 3<sup>e</sup> alinéa (empêchement de voyager); article 350 (cas spécial de résiliation); article 350a, 2<sup>e</sup> alinéa (restitution).[^art_361-4]
+article 321*c*, 1er alinéa (heures de travail supplémentaire); article 323, 4e alinéa (avances); article 323*b*, 2e alinéa (compensation avec des créances contre l’autre partie); article 325, 2e alinéa (cession et mise en gage de créances de salaire); article 326, 2e alinéa (fourniture de travail); article 329*d*, 2e et 3e alinéas (salaire afférent aux vacances); article 331, 1er et 2e alinéas (prestations pour la prévoyance en faveur du personnel); article 331*b*, (cession et mise en gage de créances en prestations de prévoyance);[^art_361-1] ...[^art_361-2] article 334, 3e alinéa (résiliation en cas de contrat de longue durée); article 335 (résiliation du contrat); article 336, 1er alinéa (résiliation abusive); article 336*a* (indemnité en cas de résiliation abusive); article 336*b* (indemnité, procédure); article 336*d* (résiliation en temps inopportun par le travailleur); article 337, 1er et 2e alinéas (résiliation immédiate pour justes motifs); article 337*b*, 1er alinéa (conséquences de la résiliation justifiée); article 337*d* (conséquences de la non-entrée en service ou de l’abandon injustifié de l’emploi); article 339, 1er alinéa (exigibilité des créances); article 339*a* (restitution); article 340*b*, 1er et 2e alinéas (conséquences des contraventions à la prohibition de faire concurrence); article 342, 2e alinéa (effets de droit civil du droit public); ...[^art_361-3] article 346 (résiliation anticipée du contrat d’apprentis sage); article 349*c*, 3e alinéa (empêchement de voyager); article 350 (cas spécial de résiliation); article 350*a*, 2e alinéa (restitution).[^art_361-4]
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment de l’employeur ou du travailleur, sont nuls.
 
@@ -5465,15 +5503,15 @@ article 321c, 1<sup>er</sup> alinéa (heures de travail supplémentaire); articl
 [^art_361-3]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 [^art_361-4]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1472 1479; FF 1984 II 574).
 
-#### B. Dispositions auxquelles il ne peut pas être dérogé au détriment du travailleur
+##### B. Dispositions auxquelles il ne peut pas être dérogé au détriment du travailleur
 
-##### Art. 362 <a id="art-362"></a>
+###### Art. 362 <a id="art-362"></a>
 
-<sup>1</sup> Il ne peut pas être dérogé aux dispositions ci-après par accord, contrat-type de travail ou convention collective, au détriment du travailleur:
+<sup>1</sup> Il ne peut pas être dérogé aux dispositions ci-après par accord, <br>contrat-type de travail ou convention collective, au détriment du travailleur:
 
-article 321e (responsabilité du travailleur); article 322a, 2<sup>e</sup> et 3<sup>e</sup> alinéas (participation au résultat de l’exploitation); article 322b, 1<sup>er</sup> et 2<sup>e</sup> alinéas (naissance du droit à la provision); article 322c (décompte de la provision); article 323b 1<sup>er</sup> alinéa, 2<sup>e</sup> phrase (décompte de salaire); article 324 (salaire en cas de demeure de l’employeur); article 324a, 1<sup>er</sup> et 3<sup>e</sup> alinéas (salaire en cas d’empêchement du travailleur); article 324b (salaire en cas d’assurance obligatoire); article 326, 1<sup>er</sup>, 3<sup>e</sup> et 4<sup>e</sup> alinéas (travail aux pièces ou à la tâche); article 326a (salaire pour travail aux pièces ou à la tâche); article 327a, 1<sup>er</sup> alinéa (remboursement des frais en général); article 327b, 1<sup>er</sup> alinéa (remboursement des frais en cas d’utilisation d’un véhicule à moteur); article 327c, 2<sup>e</sup> alinéa (avances pour les frais);
+article 321*e* (responsabilité du travailleur); article 322*a*, 2e et 3e alinéas (participation au résultat de l’exploitation); article 322*b*, 1er et 2e alinéas (naissance du droit à la provision); article 322*c* (décompte de la provision); article 323*b* 1er alinéa, 2e phrase (décompte de salaire); article 324 (salaire en cas de demeure de l’employeur); article 324*a*, 1er et 3e alinéas (salaire en cas d’empêchement du travailleur); article 324*b* (salaire en cas d’assurance obligatoire); article 326, 1er, 3e et 4e alinéas (travail aux pièces ou à la tâche); article 326*a* (salaire pour travail aux pièces ou à la tâche); article 327*a*, 1er alinéa (remboursement des frais en général); article 327*b*, 1er alinéa (remboursement des frais en cas d’utilisation d’un véhicule à moteur); article 327*c*, 2e alinéa (avances pour les frais);
 
-article 328 (protection de la personne du travailleur en général); article 328a (protection de la personne du travailleur en cas de communauté domestique); article 328b (Protection de la personnalité lors du traitement de données personnelles);[^art_362-1] article 329, 1<sup>er</sup>, 2<sup>e</sup> et 3<sup>e</sup> alinéas (congé); article 329a, 1<sup>er</sup> et 3<sup>e</sup> alinéas (durée des vacances); article 329b, 2<sup>e</sup> et 3<sup>e</sup> alinéas (réduction de la durée des vacances); article 329c (continuité et date des vacances); article 329d, 1<sup>er</sup> alinéa (salaire afférent aux vacances); article 329e, 1<sup>er</sup> et 3<sup>e</sup> alinéas (congé-jeunesse);[^art_362-2] article 330, 1<sup>er</sup>, 3<sup>e</sup> et 4<sup>e</sup> alinéas (sûreté); article 330a (certificat); article 331, 3<sup>e</sup> et 4<sup>e</sup> alinéas (contributions et renseignements en matière de prévoyance en faveur du personnel); article 331a (début et fin de la prévoyance);[^art_362-3] ...[^art_362-4] article 332, 4<sup>e</sup> alinéa (rétribution en cas d’invention); article 333, 3<sup>e</sup> alinéa (responsabilité en cas de transfert des rapports de travail); article 336, 2<sup>e</sup> alinéa (résiliation abusive de la part de l’employeur); article 336c (résiliation en temps inopportun par l’employeur); article 337a (résiliation immédiate pour cause d’insolvabilité de l’employeur); article 337c, 1<sup>er</sup> alinéa (conséquences de la résiliation injustifiée); article 338 (décès du travailleur); article 338a (décès de l’employeur); article 339b (conditions pour l’indemnité de départ); article 339d (prestations de remplacement); article 340, 1<sup>er</sup> alinéa (conditions de la prohibition de faire concurrence); article 340a, 1<sup>er</sup> alinéa (limitations de la prohibition de faire concurrence); article 340c (fin de la prohibition de faire concurrence); article 341, 1<sup>er</sup> alinéa (impossibilité de renoncer); article 345a (obligations du maître d’apprentissage); article 346a (certificat d’apprentissage); article 349a, 1<sup>er</sup> alinéa (salaire du voyageur de commerce); article 349b, 3<sup>e</sup> alinéa (paiement de la provision); article 349c, 1<sup>er</sup> alinéa (salaire en cas d’empêchement de voyager); article 349e, 1<sup>er</sup> alinéa (droit de rétention du voyageur de commerce); article 350a, 1<sup>er</sup> alinéa (provision à la fin des rapports de travail); article 352a, 3<sup>e</sup> alinéa (responsabilité du travailleur à domicile); article 353 (acceptation du produit du travail); article 353a (paiement du salaire); article 353b, 1<sup>er</sup> alinéa (paiement du salaire en cas d’empêchement de travailler).[^art_362-5]
+article 328 (protection de la personne du travailleur en général); article 328*a* (protection de la personne du travailleur en cas de communauté domestique); article 328*b* (Protection de la personnalité lors du traitement de données personnelles);[^art_362-1] article 329, 1er, 2e et 3e alinéas (congé); article 329*a*, 1er et 3e alinéas (durée des vacances); article 329*b*, 2e et 3e alinéas (réduction de la durée des vacances); article 329*c* (continuité et date des vacances); article 329*d*, 1er alinéa (salaire afférent aux vacances); article 329*e*, 1er et 3e alinéas (congé-jeunesse);[^art_362-2] article 330, 1er, 3e et 4e alinéas (sûreté); article 330*a* (certificat); article 331, 3e et 4e alinéas (contributions et renseignements en matière de prévoyance en faveur du personnel); article 331*a* (début et fin de la prévoyance);[^art_362-3] ...[^art_362-4] article 332, 4e alinéa (rétribution en cas d’invention); article 333, 3e alinéa (responsabilité en cas de transfert des rapports de travail); article 336, 2e alinéa (résiliation abusive de la part de l’employeur); article 336*c* (résiliation en temps inopportun par l’employeur); article 337*a* (résiliation immédiate pour cause d’insolvabilité de l’employeur); article 337*c*, 1er alinéa (conséquences de la résiliation injustifiée); article 338 (décès du travailleur); article 338*a* (décès de l’employeur); article 339*b* (conditions pour l’indemnité de départ); article 339*d* (prestations de remplacement); article 340, 1er alinéa (conditions de la prohibition de faire concurrence); article 340*a*, 1er alinéa (limitations de la prohibition de faire concurrence); article 340*c* (fin de la prohibition de faire concurrence); article 341, 1er alinéa (impossibilité de renoncer); article 345*a* (obligations du maître d’apprentissage); article 346*a* (certificat d’apprentissage); article 349*a*, 1er alinéa (salaire du voyageur de commerce); article 349*b*, 3e alinéa (paiement de la provision); article 349*c*, 1er alinéa (salaire en cas d’empêchement de voyager); article 349*e*, 1er alinéa (droit de rétention du voyageur de commerce); article 350*a*, 1er alinéa (provision à la fin des rapports de travail); article 352*a*, 3e alinéa (responsabilité du travailleur à domicile); article 353 (acceptation du produit du travail); article 353*a* (paiement du salaire); article 353*b*, 1er alinéa (paiement du salaire en cas d’empêchement de travailler).[^art_362-5]
 
 <sup>2</sup> Les accords et les dispositions de contrats-types de travail et de conventions collectives qui dérogent aux dispositions susdites au détriment du travailleur, sont nuls.
 
@@ -5505,7 +5543,7 @@ Le contrat d’entreprise est un contrat par lequel une des parties (l’entrepr
 
 <sup>3</sup> Sauf usage ou convention contraire, l’entrepreneur est tenu de se procurer à ses frais les moyens, engins et outils qu’exige l’exécution de l’ouvrage.
 
-[^art_364-1]: Nouvelle teneur selon le ch. II art. 1er ch. 6 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_364-1]: Nouvelle teneur selon le ch. II art. 1er ch. 6 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
 ###### 2. Relativement à la matière fournie
 
@@ -5515,9 +5553,9 @@ Le contrat d’entreprise est un contrat par lequel une des parties (l’entrepr
 
 <sup>2</sup> Si la matière est fournie par le maître, l’entrepreneur est tenu d’en user avec tout le soin voulu, de rendre compte de l’emploi qu’il en a fait et de restituer ce qui en reste.
 
-<sup>3</sup> Si, dans le cours des travaux, la matière fournie par le maître ou le terrain désigné par lui est reconnu défectueux, ou s’il survient telle au-tre circonstance qui compromette l’exécution régulière ou ponctuelle de l’ouvrage, l’entrepreneur est tenu d’en informer immédiatement le maître, sous peine de supporter les conséquences de ces faits.
+<sup>3</sup> Si, dans le cours des travaux, la matière fournie par le maître ou le terrain désigné par lui est reconnu défectueux, ou s’il survient telle autre circonstance qui compromette l’exécution régulière ou ponctuelle de l’ouvrage, l’entrepreneur est tenu d’en informer immédiatement le maître, sous peine de supporter les conséquences de ces faits.
 
-###### 3. Commencement et exécution des travaux en conformité
+###### 3. Commencement et exécution des travaux en conformité du contrat
 
 ###### Art. 366 <a id="art-366"></a>
 
@@ -5587,7 +5625,7 @@ Le maître ne peut invoquer les droits résultant pour lui des défauts de l’o
 
 <sup>1</sup> Lorsque le prix a été fixé à forfait, l’entrepreneur est tenu d’exécuter l’ouvrage pour la somme fixée, et il ne peut réclamer aucune augmentation, même si l’ouvrage a exigé plus de travail ou de dépenses que ce qui avait été prévu.
 
-<sup>2</sup> Toutefois, si l’exécution de l’ouvrage est empêchée ou rendue difficile à l’excès par des circonstances extraordinaires, impossibles à pré-voir, ou exclues par les prévisions qu’ont admises les parties, le juge peut, en vertu de son pouvoir d’appréciation, accorder soit une augmentation du prix stipulé, soit la résiliation du contrat.
+<sup>2</sup> Toutefois, si l’exécution de l’ouvrage est empêchée ou rendue difficile à l’excès par des circonstances extraordinaires, impossibles à prévoir, ou exclues par les prévisions qu’ont admises les parties, le juge peut, en vertu de son pouvoir d’appréciation, accorder soit une augmentation du prix stipulé, soit la résiliation du contrat.
 
 <sup>3</sup> Le maître est tenu de payer le prix intégral, même si l’ouvrage a exigé moins de travail que ce qui avait été prévu.
 
@@ -5655,7 +5693,7 @@ Le contrat d’édition est un contrat par lequel l’auteur d’une oeuvre litt
 
 <sup>1</sup> Le contrat transfère à l’éditeur les droits de l’auteur, en tant et aussi longtemps que l’exécution de la convention l’exige.
 
-<sup>2</sup> Celui qui cède l’oeuvre à publier doit avoir le droit d’en disposer dans ce but au moment du contrat; il est tenu à garantir de ce chef, et, si l’oeuvre est protégée, la garantie s’étend à l’existence du droit d’au-teur.
+<sup>2</sup> Celui qui cède l’oeuvre à publier doit avoir le droit d’en disposer dans ce but au moment du contrat; il est tenu à garantir de ce chef, et, si l’oeuvre est protégée, la garantie s’étend à l’existence du droit d’auteur.
 
 <sup>3</sup> Si tout ou partie de l’oeuvre a déjà été cédée à un autre éditeur, ou si elle a été publiée au su du cédant, ce dernier doit en informer l’autre partie avant de conclure le contrat.
 
@@ -5663,11 +5701,11 @@ Le contrat d’édition est un contrat par lequel l’auteur d’une oeuvre litt
 
 ###### Art. 382 <a id="art-382"></a>
 
-<sup>1</sup> Tant que les éditions que l’éditeur a le droit de faire ne sont pas épuisées, l’auteur ou ses ayants cause ne peuvent disposer à son pré-judice ni de l’oeuvre entière, ni d’aucune de ses parties.
+<sup>1</sup> Tant que les éditions que l’éditeur a le droit de faire ne sont pas épuisées, l’auteur ou ses ayants cause ne peuvent disposer à son préjudice ni de l’oeuvre entière, ni d’aucune de ses parties.
 
 <sup>2</sup> Les articles de journaux et les articles isolés de peu d’étendue insérés dans une revue peuvent toujours être reproduits ailleurs par l’auteur ou ses ayants cause.
 
-<sup>3</sup> Les travaux faisant partie d’une oeuvre collective ou les articles de revue qui ont une certaine étendue ne peuvent être reproduits par l’au-teur ou ses ayants cause avant l’expiration d’un délai de trois mois à partir du moment où la publication en a été achevée.
+<sup>3</sup> Les travaux faisant partie d’une oeuvre collective ou les articles de revue qui ont une certaine étendue ne peuvent être reproduits par l’auteur ou ses ayants cause avant l’expiration d’un délai de trois mois à partir du moment où la publication en a été achevée.
 
 ##### III. Nombre des éditions
 
@@ -5769,11 +5807,13 @@ Sauf convention contraire, le droit de traduction demeure exclusivement réserv�
 
 <sup>2</sup> Le droit d’auteur appartient alors à l’éditeur.
 
-### Titre treizième: Du mandat Chapitre premier: Du mandat proprement dit
+### Titre treizième: Du mandat
 
-#### A. Définition
+#### Chapitre premier: Du mandat proprement dit
 
-##### Art. 394 <a id="art-394"></a>
+##### A. Définition
+
+###### Art. 394 <a id="art-394"></a>
 
 <sup>1</sup> Le mandat est un contrat par lequel le mandataire s’oblige, dans les termes de la convention, à gérer l’affaire dont il s’est chargé ou à rendre les services qu’il a promis.
 
@@ -5781,31 +5821,31 @@ Sauf convention contraire, le droit de traduction demeure exclusivement réserv�
 
 <sup>3</sup> Une rémunération est due au mandataire si la convention ou l’usage lui en assure une.
 
-#### B. Formation du contrat
+##### B. Formation du contrat
 
-##### Art. 395 <a id="art-395"></a>
+###### Art. 395 <a id="art-395"></a>
 
 A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se rapporte à des affaires pour la gestion desquelles le mandataire a une qualité officielle, ou qui rentrent dans l’exercice de sa profession, ou pour lesquelles il a publiquement offert ses services.
 
-#### C. Effets
+##### C. Effets
 
-##### I. Etendue du mandat
+###### I. Etendue du mandat
 
 ###### Art. 396 <a id="art-396"></a>
 
-<sup>1</sup> L’étendue du mandat est déterminée, si la convention ne l’a pas ex-pressément fixée, par la nature de l’affaire à laquelle il se rapporte.
+<sup>1</sup> L’étendue du mandat est déterminée, si la convention ne l’a pas expressément fixée, par la nature de l’affaire à laquelle il se rapporte.
 
 <sup>2</sup> En particulier, le mandat comprend le pouvoir de faire les actes juridiques nécessités par son exécution.
 
-<sup>3</sup> Le mandataire ne peut, sans un pouvoir spécial, intenter un procès, transiger, compromettre, souscrire des engagements de change, aliéner ou grever des immeubles, ni faire des donations; les règles de la pro-cédure fédérale et cantonale sont réservées.
+<sup>3</sup> Le mandataire ne peut, sans un pouvoir spécial, intenter un procès, transiger, compromettre, souscrire des engagements de change, aliéner ou grever des immeubles, ni faire des donations; les règles de la procédure fédérale et cantonale sont réservées.
 
-##### II. Obligations du mandataire
+###### II. Obligations du mandataire
 
 ###### 1. Exécution conforme au contrat
 
 ###### Art. 397 <a id="art-397"></a>
 
-<sup>1</sup> Le mandataire qui a reçu des instructions précises ne peut s’en écarter qu’autant que les circonstances ne lui permettent pas de rechercher l’autorisation du mandant et qu’il y a lieu d’admettre que celui-ci l’au-rait autorisé s’il avait été au courant de la situation.
+<sup>1</sup> Le mandataire qui a reçu des instructions précises ne peut s’en écarter qu’autant que les circonstances ne lui permettent pas de rechercher l’autorisation du mandant et qu’il y a lieu d’admettre que celui-ci l’aurait autorisé s’il avait été au courant de la situation.
 
 <sup>2</sup> Lorsque, en dehors de ces cas, le mandataire enfreint au détriment du mandant les instructions qu’il en a reçues, le mandat n’est réputé accompli que si le mandataire prend le préjudice à sa charge.
 
@@ -5819,9 +5859,9 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 <sup>2</sup> Le mandataire est responsable envers le mandant de la bonne et fidèle exécution du mandat.
 
-<sup>3</sup> Il est tenu de l’exécuter personnellement, à moins qu’il ne soit auto-risé à le transférer à un tiers, qu’il n’y soit contraint par les circonstances ou que l’usage ne permette une substitution de pouvoirs.
+<sup>3</sup> Il est tenu de l’exécuter personnellement, à moins qu’il ne soit autorisé à le transférer à un tiers, qu’il n’y soit contraint par les circonstances ou que l’usage ne permette une substitution de pouvoirs.
 
-[^art_398-1]: Nouvelle teneur selon le ch. II art. 1er ch. 7 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_398-1]: Nouvelle teneur selon le ch. II art. 1er ch. 7 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
 ###### b. En cas de substitution
 
@@ -5851,7 +5891,7 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 <sup>3</sup> Le mandant peut, de même, revendiquer dans la faillite du mandataire les objets mobiliers acquis par ce dernier en son propre nom, mais pour le compte du mandant; sauf à la masse à exercer le droit de rétention qui appartiendrait au mandataire.
 
-##### III. Obligations du mandant
+###### III. Obligations du mandant
 
 ###### Art. 402 <a id="art-402"></a>
 
@@ -5859,7 +5899,7 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 <sup>2</sup> Il doit aussi l’indemniser du dommage causé par l’exécution du mandat, s’il ne prouve que ce dommage est survenu sans sa faute.
 
-##### IV. Responsabilité en cas de mandat constitué ou accepté conjointement
+###### IV. Responsabilité en cas de mandat constitué ou accepté conjointement
 
 ###### Art. 403 <a id="art-403"></a>
 
@@ -5867,9 +5907,9 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 <sup>2</sup> Lorsque plusieurs personnes ont accepté conjointement un mandat, elles sont tenues solidairement de l’exécuter, et les actes faits par elles conjointement peuvent seuls obliger le mandant, à moins qu’elles ne soient autorisées à transférer leurs pouvoirs à un tiers.
 
-#### D. Fin du contrat
+##### D. Fin du contrat
 
-##### I. Causes
+###### I. Causes
 
 ###### 1. Révocation et répudiation
 
@@ -5887,31 +5927,29 @@ A moins d’un refus immédiat, le mandat est réputé accepté lorsqu’il se r
 
 <sup>2</sup> Toutefois, si l’extinction du mandat met en péril les intérêts du mandant, le mandataire, ses héritiers ou son représentant sont tenus de continuer la gestion jusqu’à ce que le mandant, ses héritiers ou son représentant soient en mesure d’y pourvoir eux-mêmes.
 
-##### II. Effets de l’ex-tinction du mandat
+###### II. Effets de l’extinction du mandat
 
 ###### Art. 406 <a id="art-406"></a>
 
 Le mandant ou ses héritiers sont tenus, comme si le mandat eût encore existé, des opérations que le mandataire a faites avant d’avoir connaissance de l’extinction du mandat.
 
-### Chapitre premier<sup>bis</sup>:[^chapitre_premierbis_148-1]
+#### Chapitre premierbis:[^chapitre_premierbis_du_mandat_visant_à_l-1] Du mandat visant à la conclusion d’un mariage ou à l’établissement d’un partenariat
 
-[^chapitre_premierbis_148-1]: Introduit par le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+[^chapitre_premierbis_du_mandat_visant_à_l-1]: Introduit par le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 
-### Du mandat visant à la conclusion d’un mariage ou à l’établissement d’un partenariat
+##### A. Définition et droit applicable
 
-#### A. Définition et droit applicable
-
-##### Art. 406a <a id="art-406a"></a>
+###### Art. 406*a* <a id="art-406a"></a>
 
 <sup>1</sup> Le mandat visant à la conclusion d’un mariage ou à l’établissement d’un partenariat est un contrat par lequel le mandataire s’oblige envers le mandant, moyennant rémunération, à lui présenter des personnes en vue de la conclusion d’un mariage ou de l’établissement d’un partenariat stable.
 
 <sup>2</sup> Les règles du mandat proprement dit sont applicables à titre supplétif à ce mandat.
 
-#### B. Présentation de personnes venant de l’étranger ou s’y rendant
+##### B. Présentation de personnes venant de l’étranger ou s’y rendant
 
-##### I. Frais du voyage de rapatriement
+###### I. Frais du voyage de rapatriement
 
-###### Art. 406b <a id="art-406b"></a>
+###### Art. 406*b* <a id="art-406b"></a>
 
 <sup>1</sup> En cas de présentation de personnes venant de l’étranger ou s’y rendant, le mandataire est tenu de rembourser les frais de rapatriement si le voyage de retour est entrepris dans les six mois qui suivent l’arrivée.
 
@@ -5919,11 +5957,11 @@ Le mandant ou ses héritiers sont tenus, comme si le mandat eût encore existé,
 
 <sup>3</sup> Le mandant n’est tenu de rembourser au mandataire les frais de rapatriement que jusqu’à concurrence du montant maximum prévu par le contrat.
 
-##### II. Autorisation
+###### II. Autorisation
 
-###### Art. 406c <a id="art-406c"></a>
+###### Art. 406*c* <a id="art-406c"></a>
 
-<sup>1</sup> L’activité à titre professionnel du mandataire est soumise à l’auto-risation et à la surveillance de l’autorité désignée par le droit cantonal lorsqu’elle concerne des personnes venant de l’étranger.
+<sup>1</sup> L’activité à titre professionnel du mandataire est soumise à l’autorisation et à la surveillance de l’autorité désignée par le droit cantonal lorsqu’elle concerne des personnes venant de l’étranger.
 
 <sup>2</sup> Le Conseil fédéral édicte les dispositions d’exécution et règle notamment:
 
@@ -5931,23 +5969,23 @@ Le mandant ou ses héritiers sont tenus, comme si le mandat eût encore existé,
 - b. les sanctions prises contre le mandataire en cas de contravention;
 - c. l’obligation du mandataire de garantir les frais du voyage de retour des personnes concernées par le mandat.
 
-#### C. Forme et contenu du contrat
+##### C. Forme et contenu du contrat
 
-##### Art. 406d <a id="art-406d"></a>
+###### Art. 406*d* <a id="art-406d"></a>
 
 Le contrat n’est valable que s’il est établi en la forme écrite et contient les indications suivantes:
 
 - 1. le nom et le domicile des parties;
 - 2. le nombre et la nature des prestations que le mandataire s’engage à fournir, ainsi que le montant de la rémunération et des frais correspondant à chaque prestation, notamment les frais d’inscription;
-- 3. en cas de présentation de personnes venant de l’étranger ou s’y rendant (art. 406b), le montant maximum de l’indemnité due par le mandant au mandataire si celui-ci a supporté les frais de rapatriement;
+- 3. en cas de présentation de personnes venant de l’étranger ou s’y rendant (art. 406*b*), le montant maximum de l’indemnité due par le mandant au mandataire si celui-ci a supporté les frais de rapatriement;
 - 4. les modalités de paiement;
 - 5. le droit du mandant de résoudre le contrat, par écrit et sans dédit, dans les sept jours qui suivent sa conclusion;
 - 6. l’interdiction pour le mandataire d’accepter un paiement avant l’échéance du délai de sept jours;
 - 7. le droit du mandant de révoquer par écrit le contrat en tout temps, mais à charge pour lui, s’il le fait en temps inopportun, d’indemniser le mandataire du dommage qu’il lui cause, à l’exclusion de toute autre indemnité.
 
-#### D. Entrée en vigueur, résolution du contrat
+##### D. Entrée en vigueur, résolution du contrat
 
-##### Art. 406e <a id="art-406e"></a>
+###### Art. 406*e* <a id="art-406e"></a>
 
 <sup>1</sup> Le contrat n’entre en vigueur pour le mandant que sept jours après la remise en ses mains d’une copie signée par les parties. Dans ce délai, le mandant peut déclarer par écrit au mandataire qu’il résout le contrat. La renonciation anticipée à ce droit est nulle. Le délai est observé si la déclaration de résolution est remise à la poste le septième jour.
 
@@ -5955,15 +5993,15 @@ Le contrat n’est valable que s’il est établi en la forme écrite et contien
 
 <sup>3</sup> Si le mandant résout le contrat, aucun dédit ne peut lui être réclamé.
 
-#### E. Déclaration de résolution et résiliation
+##### E. Déclaration de résolution et résiliation
 
-##### Art. 406f <a id="art-406f"></a>
+###### Art. 406*f* <a id="art-406f"></a>
 
 La déclaration de résolution et la résiliation du contrat doivent être faites par écrit.
 
-#### F. Information et protection des données
+##### F. Information et protection des données
 
-##### Art. 406g <a id="art-406g"></a>
+###### Art. 406*g* <a id="art-406g"></a>
 
 <sup>1</sup> Avant la signature du contrat et pendant son exécution, le mandataire informe le mandant des difficultés particulières pouvant survenir dans l’accomplissement du mandat au regard de sa personne.
 
@@ -5971,17 +6009,17 @@ La déclaration de résolution et la résiliation du contrat doivent être faite
 
 [^art_406g-1]: RS 235.1
 
-#### G. Rémunération et frais excessifs
+##### G. Rémunération et frais excessifs
 
-##### Art. 406h <a id="art-406h"></a>
+###### Art. 406*h* <a id="art-406h"></a>
 
 Lorsqu’une rémunération ou des frais excessifs ont été stipulés, le mandant peut demander au juge de les réduire équitablement.
 
-### Chapitre II: De la lettre et de l’ordre de crédit
+#### Chapitre II: De la lettre et de l’ordre de crédit
 
-#### A. Lettre de crédit
+##### A. Lettre de crédit
 
-##### Art. 407 <a id="art-407"></a>
+###### Art. 407 <a id="art-407"></a>
 
 <sup>1</sup> Est soumise aux règles du mandat et de l’assignation, la lettre de crédit par laquelle le destinataire est chargé de remettre, avec ou sans fixation d’un maximum, à une personne déterminée les valeurs dont celle-ci fera la demande.
 
@@ -5989,9 +6027,9 @@ Lorsqu’une rémunération ou des frais excessifs ont été stipulés, le manda
 
 <sup>3</sup> Le mandat conféré par une lettre de crédit n’est réputé accepté que si l’acceptation a été faite pour une somme déterminée.
 
-#### B. Ordre de crédit
+##### B. Ordre de crédit
 
-##### I. Définition et forme
+###### I. Définition et forme
 
 ###### Art. 408 <a id="art-408"></a>
 
@@ -5999,37 +6037,37 @@ Lorsqu’une rémunération ou des frais excessifs ont été stipulés, le manda
 
 <sup>2</sup> Toutefois, le mandant n’encourt cette responsabilité que si l’ordre a été donné par écrit.
 
-##### II. Incapacité du crédité
+###### II. Incapacité du crédité
 
 ###### Art. 409 <a id="art-409"></a>
 
 Le mandant ne peut exciper contre le créditeur du fait que le crédité est personnellement incapable de s’obliger.
 
-##### III. Délais accordés arbitrairement
+###### III. Délais accordés arbitrairement
 
 ###### Art. 410 <a id="art-410"></a>
 
 Le mandant cesse d’être responsable de la dette, lorsque le créditeur a accordé de son chef des délais au crédité ou négligé de procéder contre lui aux termes de ses instructions.
 
-##### IV. Droits et obligations des parties
+###### IV. Droits et obligations des parties
 
 ###### Art. 411 <a id="art-411"></a>
 
 Les droits et obligations du mandant et du crédité sont régis par les dispositions applicables à la caution et au débiteur principal.
 
-### Chapitre III: Du courtage
+#### Chapitre III: Du courtage
 
-#### A. Définition et forme
+##### A. Définition et forme
 
-##### Art. 412 <a id="art-412"></a>
+###### Art. 412 <a id="art-412"></a>
 
 <sup>1</sup> Le courtage est un contrat par lequel le courtier est chargé, moyennant un salaire, soit d’indiquer à l’autre partie l’occasion de conclure une convention, soit de lui servir d’intermédiaire pour la négociation d’un contrat.
 
 <sup>2</sup> Les règles du mandat sont, d’une manière générale, applicables au courtage.
 
-#### B. Salaire du courtier
+##### B. Salaire du courtier
 
-##### I. Quand il est dû
+###### I. Quand il est dû
 
 ###### Art. 413 <a id="art-413"></a>
 
@@ -6039,55 +6077,55 @@ Les droits et obligations du mandant et du crédité sont régis par les disposi
 
 <sup>3</sup> S’il a été convenu que les dépenses du courtier lui seraient remboursées, elles lui sont dues lors même que l’affaire n’a pas abouti.
 
-##### II. Comment il est fixé
+###### II. Comment il est fixé
 
 ###### Art. 414 <a id="art-414"></a>
 
 La rémunération qui n’est pas déterminée s’acquitte, s’il existe un tarif, par le paiement du salaire qui y est prévu; à défaut de tarif, le salaire usuel est réputé convenu.
 
-##### III. Déchéance
+###### III. Déchéance
 
 ###### Art. 415 <a id="art-415"></a>
 
 Le courtier perd son droit au salaire et au remboursement de ses dépenses, s’il agit dans l’intérêt du tiers contractant au mépris de ses obligations, ou s’il se fait promettre par lui une rémunération dans des circonstances où les règles de la bonne foi s’y opposaient.
 
-##### IV. ...
+###### IV. ...
 
 ###### Art. 416[^art_416-1] <a id="art-416"></a>
 
 [^art_416-1]: Abrogé par le ch. 2 de l’annexe à la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1).
 
-##### V. Salaire excessif
+###### V. Salaire excessif
 
 ###### Art. 417[^art_417-1] <a id="art-417"></a>
 
 Lorsqu’un salaire excessif a été stipulé soit pour avoir indiqué une occasion de conclure un contrat individuel de travail ou une vente d’immeuble, soit pour avoir négocié l’un de ces contrats, il peut être, à la requête du débiteur, équitablement réduit par le juge.
 
-[^art_417-1]: Nouvelle teneur selon le ch. II art. 1er ch. 8 de la LF du 25 juin 1971, en vigueur depuis le
+[^art_417-1]: Nouvelle teneur selon le ch. II art. 1er ch. 8 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (à la fin du présent code, disp. fin. et trans. tit. X).
 
-#### C. Droit cantonal réservé
+##### C. Droit cantonal réservé
 
-##### Art. 418 <a id="art-418"></a>
+###### Art. 418 <a id="art-418"></a>
 
 Les cantons peuvent soumettre à des prescriptions spéciales les agents de change, les courtiers et les bureaux de placement.
 
-### Chapitre IV: Du contrat d’agence[^chapitre_iv_du_contrat_d_agence152-1]
+#### Chapitre IV: Du contrat d’agence[^chapitre_iv_du_contrat_d_agence-1]
 
-[^chapitre_iv_du_contrat_d_agence152-1]: Introduit par le ch. I de la LF du 4 fév. 1949 (RO 1949 813 819).
+[^chapitre_iv_du_contrat_d_agence-1]: Introduit par le ch. I de la LF du 4 fév. 1949 (RO 1949 813 819).
 
-#### A. Règles générales
+##### A. Règles générales
 
-##### I. Définition
+###### I. Définition
 
-###### Art. 418a <a id="art-418a"></a>
+###### Art. 418*a* <a id="art-418a"></a>
 
 <sup>1</sup> L’agent est celui qui prend à titre permanent l’engagement de négocier la conclusion d’affaires pour un ou plusieurs mandants ou d’en conclure en leur nom et pour leur compte, sans être lié envers eux par un contrat de travail.
 
 <sup>2</sup> Sauf convention écrite prévoyant le contraire, les dispositions du présent chapitre s’appliquent également aux personnes exerçant accessoirement la profession d’agent. Les dispositions relatives au ducroire, à la prohibition de faire concurrence et à la résiliation du contrat pour de justes motifs ne peuvent pas être rendues inopérantes par convention au détriment de l’agent.
 
-##### II. Droit applicable
+###### II. Droit applicable
 
-###### Art. 418b <a id="art-418b"></a>
+###### Art. 418*b* <a id="art-418b"></a>
 
 <sup>1</sup> Le chapitre relatif au courtage est applicable à titre supplétif aux agents négociateurs, le titre concernant la commission l’est aux agents stipulateurs.
 
@@ -6095,9 +6133,11 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 [^art_418b-1]: Abrogé par le ch. I let. b de l’annexe à la LF du 18 déc. 1987 sur le droit international privé (RS 291).
 
-#### B. Obligations de l’agent
+##### B. Obligations de l’agent
 
-##### Art. 418c <a id="art-418c"></a>
+###### I. Règles générales et ducroire
+
+###### Art. 418*c* <a id="art-418c"></a>
 
 <sup>1</sup> L’agent veille aux intérêts du mandant avec la diligence requise d’un bon commerçant.
 
@@ -6105,31 +6145,31 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 <sup>3</sup> Il ne peut assumer que moyennant convention écrite l’engagement de répondre du paiement ou de l’exécution des autres obligations incombant à ses clients ou celui de supporter tout ou partie des frais de recouvrement des créances. L’agent acquiert ainsi un droit à une rémunération spéciale équitable qui ne peut pas lui être supprimée par convention.
 
-##### II. Obligation de garder le secret et prohibition de faire concurrence
+###### II. Obligation de garder le secret et prohibition de faire concurrence
 
-###### Art. 418d <a id="art-418d"></a>
+###### Art. 418*d* <a id="art-418d"></a>
 
 <sup>1</sup> L’agent ne peut, même après la fin du contrat, utiliser ou révéler les secrets d’affaires du mandant qui lui ont été confiés ou dont il a eu connaissance en raison du contrat.
 
 <sup>2</sup> Les dispositions sur le contrat de travail sont applicables par analogie à l’obligation contractuelle de ne pas faire concurrence. Lorsqu’une prohibition de faire concurrence a été convenue, l’agent a droit, à la fin du contrat, à une indemnité spéciale équitable qui ne peut pas lui être supprimée par convention.
 
-#### C. Pouvoir de représentation
+##### C. Pouvoir de représentation
 
-##### Art. 418e <a id="art-418e"></a>
+###### Art. 418*e* <a id="art-418e"></a>
 
 <sup>1</sup> L’agent est présumé n’avoir que le droit de négocier des affaires, de recevoir les avis relatifs aux défauts de la chose et les autres déclarations par lesquelles les clients exercent ou réservent leurs droits en raison de la prestation défectueuse du mandant et d’exercer les droits de ce dernier pour assurer ses moyens de preuve.
 
 <sup>2</sup> En revanche, l’agent n’est pas présumé avoir le droit d’accepter des paiements, d’accorder des délais de paiement ou de convenir avec les clients d’autres modifications du contrat.
 
-<sup>3</sup> Les articles 34 et 44, 3<sup>e</sup> alinéa, de la loi fédérale du 2 avril 1908[^art_418e-1] sur le contrat d’assurance sont réservés.
+<sup>3</sup> Les articles 34 et 44, 3e alinéa, de la loi fédérale du 2 avril 1908[^art_418e-1] sur le contrat d’assurance sont réservés.
 
 [^art_418e-1]: RS 221.229.1
 
-#### D. Obligations du mandant
+##### D. Obligations du mandant
 
-##### I. En général
+###### I. En général
 
-###### Art. 418f <a id="art-418f"></a>
+###### Art. 418*f* <a id="art-418f"></a>
 
 <sup>1</sup> Le mandant doit faire tout ce qu’il peut pour permettre à l’agent d’exercer son activité avec succès. En particulier, il doit mettre à sa disposition les documents nécessaires.
 
@@ -6137,13 +6177,13 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 <sup>3</sup> Sauf convention écrite prévoyant le contraire, l’agent à qui est attribué une clientèle ou un rayon déterminé en a l’exclusivité.
 
-##### II. Provision
+###### II. Provision
 
 ###### 1. Pour affaires négociées et conclues
 
 ###### a. Droit à la provision et étendue
 
-###### Art. 418g <a id="art-418g"></a>
+###### Art. 418*g* <a id="art-418g"></a>
 
 <sup>1</sup> L’agent a droit à la provision convenue ou usuelle pour toutes les affaires qu’il a négociées ou conclues pendant la durée du contrat. Sauf convention écrite prévoyant le contraire il y a aussi droit pour les affaires conclues sans son concours par le mandant pendant la durée du contrat, mais avec des clients qu’il a procurés pour des affaires de ce genre.
 
@@ -6153,7 +6193,7 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 ###### b. Extinction du droit à la provision
 
-###### Art. 418h <a id="art-418h"></a>
+###### Art. 418*h* <a id="art-418h"></a>
 
 <sup>1</sup> L’agent perd son droit à la provision dans la mesure où l’exécution d’une affaire conclue est empêchée par une cause non imputable au mandant.
 
@@ -6161,13 +6201,13 @@ Les cantons peuvent soumettre à des prescriptions spéciales les agents de chan
 
 ###### c. Exigibilité de la provision
 
-###### Art. 418i <a id="art-418i"></a>
+###### Art. 418*i* <a id="art-418i"></a>
 
 La provision est exigible, sauf convention ou usage contraire, pour la fin du semestre de l’année civile dans lequel l’affaire a été conclue; en matière d’assurances, elle n’est toutefois exigible que dans la mesure où la première prime annuelle a été payée.
 
 ###### d. Relevé de compte
 
-###### Art. 418k <a id="art-418k"></a>
+###### Art. 418*k* <a id="art-418k"></a>
 
 <sup>1</sup> Si l’agent n’est pas tenu par convention écrite de présenter un relevé de ses provisions, le mandant doit lui remettre un relevé de compte à chaque échéance en indiquant les affaires donnant droit à une provision.
 
@@ -6175,41 +6215,41 @@ La provision est exigible, sauf convention ou usage contraire, pour la fin du se
 
 ###### 2. Provision d’encaissement
 
-###### Art. 418l <a id="art-418l"></a>
+###### Art. 418*l* <a id="art-418l"></a>
 
 <sup>1</sup> Sauf convention ou usage contraire, l’agent a droit à une provision d’encaissement sur les sommes qu’il a encaissées en vertu d’un ordre du mandant et qu’il lui a remises.
 
 <sup>2</sup> A la fin du contrat, l’agent perd tout pouvoir d’encaissement et son droit à des provisions d’encaissement ultérieures s’éteint.
 
-##### III. Empêchement de travailler
+###### III. Empêchement de travailler
 
-###### Art. 418m <a id="art-418m"></a>
+###### Art. 418*m* <a id="art-418m"></a>
 
 <sup>1</sup> Lorsque le mandant, en violant ses obligations légales ou contractuelles, a empêché par sa faute l’agent de gagner la provision convenue ou à laquelle celui-ci pouvait s’attendre raisonnablement, il est tenu de lui payer une indemnité équitable. Toute convention contraire est nulle.
 
 <sup>2</sup> L’agent qui ne peut travailler que pour un seul mandant et qui est empêché de travailler, sans sa faute, pour cause de maladie, de service militaire obligatoire en vertu de la législation fédérale ou pour telle cause analogue, a droit pour un temps relativement court, si le contrat dure depuis un an au moins, à une rémunération équitable en rapport avec la perte de gain qu’il a subie. L’agent ne peut pas renoncer d’avance à ce droit.
 
-##### IV. Frais et débours
+###### IV. Frais et débours
 
-###### Art. 418n <a id="art-418n"></a>
+###### Art. 418*n* <a id="art-418n"></a>
 
 <sup>1</sup> Sauf convention ou usage contraire, l’agent n’a pas droit au remboursement des frais et débours résultant de l’exercice normal de son activité, mais bien de ceux qu’il a assumés en vertu d’instructions spéciales du mandant ou en sa qualité de gérant de ce dernier, tels que les frais de transport et de douane.
 
 <sup>2</sup> Le remboursement des frais et débours est dû même si l’affaire n’aboutit pas.
 
-##### V. Droit de rétention
+###### V. Droit de rétention
 
-###### Art. 418o <a id="art-418o"></a>
+###### Art. 418*o* <a id="art-418o"></a>
 
 <sup>1</sup> En garantie des créances exigibles qui découlent du contrat, l’agent a sur les choses mobilières et les papiers-valeurs qu’il détient en vertu du contrat, ainsi que sur les sommes qui lui ont été versées par des clients en vertu de son pouvoir d’encaissement, un droit de rétention auquel il ne peut pas renoncer d’avance; lorsque le mandant est insolvable, l’agent peut exercer ce droit même pour la garantie d’une créance non exigible.
 
 <sup>2</sup> Le droit de rétention ne peut pas être exercé sur les tarifs et les listes de clients.
 
-#### E. Fin du contrat
+##### E. Fin du contrat
 
-##### I. Expiration du temps
+###### I. Expiration du temps
 
-###### Art. 418p <a id="art-418p"></a>
+###### Art. 418*p* <a id="art-418p"></a>
 
 <sup>1</sup> Le contrat d’agence fait pour une durée déterminée ou dont la durée résulte de son but prend fin à l’expiration du temps prévu, sans qu’il soit nécessaire de donner congé.
 
@@ -6217,11 +6257,11 @@ La provision est exigible, sauf convention ou usage contraire, pour la fin du se
 
 <sup>3</sup> Lorsque la résiliation est subordonnée à un congé préalable, le contrat est réputé renouvelé si aucune des parties n’a donné congé.
 
-##### II. Par résiliation
+###### II. Par résiliation
 
 ###### 1. En général
 
-###### Art. 418q <a id="art-418q"></a>
+###### Art. 418*q* <a id="art-418q"></a>
 
 <sup>1</sup> Lorsque le contrat d’agence n’a pas été fait pour une durée déterminée et qu’une telle durée ne résulte pas non plus de son but, il peut être résilié de part et d’autre, au cours de la première année, moyennant un congé donné un mois d’avance pour la fin d’un mois. Un délai de congé plus court doit être stipulé par écrit.
 
@@ -6231,25 +6271,25 @@ La provision est exigible, sauf convention ou usage contraire, pour la fin du se
 
 ###### 2. Pour de justes motifs
 
-###### Art. 418r <a id="art-418r"></a>
+###### Art. 418*r* <a id="art-418r"></a>
 
 <sup>1</sup> Le mandant et l’agent peuvent, sans avertissement préalable, résilier immédiatement le contrat pour de justes motifs.
 
 <sup>2</sup> Les dispositions relatives au contrat de travail sont applicables par analogie.
 
-##### III. Mort, incapacité, faillite
+###### III. Mort, incapacité, faillite
 
-###### Art. 418s <a id="art-418s"></a>
+###### Art. 418*s* <a id="art-418s"></a>
 
 <sup>1</sup> Le contrat d’agence finit par la mort ou l’incapacité de l’agent, ainsi que par la faillite du mandant.
 
 <sup>2</sup> Le contrat finit par la mort du mandant lorsqu’il a été conclu essentiellement en raison de sa personne.
 
-##### IV. Droits de l’agent
+###### IV. Droits de l’agent
 
 ###### 1. Provision
 
-###### Art. 418t <a id="art-418t"></a>
+###### Art. 418*t* <a id="art-418t"></a>
 
 <sup>1</sup> Sauf convention ou usage contraire, l’agent n’a droit à une provision pour les commandes supplémentaires d’un client qu’il a procuré pendant la durée du contrat que si elles sont passées avant la fin du contrat.
 
@@ -6259,7 +6299,7 @@ La provision est exigible, sauf convention ou usage contraire, pour la fin du se
 
 ###### 2. Indemnité pour la clientèle
 
-###### Art. 418u <a id="art-418u"></a>
+###### Art. 418*u* <a id="art-418u"></a>
 
 <sup>1</sup> Lorsque l’agent, par son activité, a augmenté sensiblement le nombre des clients du mandant et que ce dernier ou son ayant cause tire un profit effectif de ses relations d’affaires avec ces clients même après la fin du contrat, l’agent ou ses héritiers ont droit, à moins que ce ne soit inéquitable, à une indemnité convenable, qui ne peut pas leur être supprimée par convention.
 
@@ -6267,9 +6307,9 @@ La provision est exigible, sauf convention ou usage contraire, pour la fin du se
 
 <sup>3</sup> Aucune indemnité n’est due lorsque le contrat a été résilié pour un motif imputable à l’agent.
 
-##### V. Devoir de restitution
+###### V. Devoir de restitution
 
-###### Art. 418v <a id="art-418v"></a>
+###### Art. 418*v* <a id="art-418v"></a>
 
 Chaque partie est tenue de restituer à la fin du contrat tout ce qui lui a été remis pour la durée du contrat soit par l’autre partie, soit par des tiers pour le compte de cette dernière. Sont réservés les droits de rétention des parties.
 
@@ -6309,11 +6349,11 @@ Celui qui, sans mandat, gère l’affaire d’autrui, est tenu de la gérer conf
 
 <sup>1</sup> Lorsque son intérêt commandait que la gestion fût entreprise, le maître doit rembourser au gérant, en principal et intérêts, toutes ses dépenses nécessaires ainsi que ses dépenses utiles justifiées par les circonstances, le décharger dans la même mesure de tous les engagements qu’il a pris et l’indemniser de tout autre dommage que le juge fixera librement.
 
-<sup>2</sup> Cette disposition peut être invoquée par celui qui a donné à sa gestion les soins nécessaires, même si le résultat espéré n’a pas été obtenu.
+<sup>2</sup> Cette disposition peut être invoquée par celui qui a donné à sa <br>gestion les soins nécessaires, même si le résultat espéré n’a pas été obtenu.
 
 <sup>3</sup> A l’égard des dépenses que le gérant n’est pas admis à répéter, il a le droit d’enlèvement comme en matière d’enrichissement illégitime.
 
-##### II. Affaire entre-prise dans l’intérêt du gérant
+##### II. Affaire entreprise dans l’intérêt du gérant
 
 ###### Art. 423 <a id="art-423"></a>
 
@@ -6339,7 +6379,9 @@ Si les actes du gérant ont été ratifiés par le maître, les règles du manda
 
 <sup>2</sup> Les règles du mandat sont applicables au contrat de commission, sauf les dérogations résultant du présent titre.
 
-##### II. Obligations du commission-
+##### II. Obligations du commissionnaire
+
+###### 1. Avis obligatoire et assurance
 
 ###### Art. 426 <a id="art-426"></a>
 
@@ -6528,7 +6570,7 @@ Le commissionnaire-expéditeur ou agent de transport qui, moyennant salaire et e
 
 ###### Art. 446 <a id="art-446"></a>
 
-Le voiturier, en exerçant les droits qui dérivent pour lui des soins à donner à la marchandise, sauvegarde de son mieux les intérêts du pro-priétaire; en cas de faute, il est passible de dommages-intérêts.
+Le voiturier, en exerçant les droits qui dérivent pour lui des soins à donner à la marchandise, sauvegarde de son mieux les intérêts du propriétaire; en cas de faute, il est passible de dommages-intérêts.
 
 ###### 2. Responsabilité du voiturier
 
@@ -6536,7 +6578,7 @@ Le voiturier, en exerçant les droits qui dérivent pour lui des soins à donner
 
 ###### Art. 447 <a id="art-447"></a>
 
-<sup>1</sup> Si la marchandise périt ou se perd, le voiturier en doit la valeur intégrale, à moins qu’il ne prouve que la perte ou la destruction résulte soit de la nature même de la chose, soit d’une faute imputable à l’ex-péditeur ou au destinataire ou des instructions données par l’un d’eux, soit de circonstances que les précautions prises par un voiturier diligent n’auraient pu prévenir.
+<sup>1</sup> Si la marchandise périt ou se perd, le voiturier en doit la valeur intégrale, à moins qu’il ne prouve que la perte ou la destruction résulte soit de la nature même de la chose, soit d’une faute imputable à l’expéditeur ou au destinataire ou des instructions données par l’un d’eux, soit de circonstances que les précautions prises par un voiturier diligent n’auraient pu prévenir.
 
 <sup>2</sup> Est considéré comme une faute de l’expéditeur le fait qu’il a négligé d’informer le voiturier de la valeur particulièrement élevée de la marchandise.
 
@@ -6550,7 +6592,7 @@ Le voiturier, en exerçant les droits qui dérivent pour lui des soins à donner
 
 <sup>2</sup> Faute de convention spéciale, l’indemnité ne peut excéder celle qui serait accordée en cas de perte totale.
 
-###### c. Responsabilité pour les inter-médiaires
+###### c. Responsabilité pour les intermédiaires
 
 ###### Art. 449 <a id="art-449"></a>
 
@@ -6588,7 +6630,7 @@ Le voiturier est tenu d’aviser le destinataire aussitôt après l’arrivée d
 
 <sup>2</sup> La vente peut être prévenue par le paiement de toutes les créances dont la marchandise est prétendument grevée, ou par la consignation de leur montant.
 
-###### 7. Prescription de l’action en dommagesintérêts
+###### 7. Prescription de l’action en dommages- intérêts
 
 ###### Art. 454 <a id="art-454"></a>
 
@@ -6668,7 +6710,7 @@ Le commissionnaire-expéditeur qui utilise une entreprise publique de transport 
 
 ##### Art. 462 <a id="art-462"></a>
 
-<sup>1</sup> Le mandataire commercial est la personne qui, sans avoir la qualité de fondé de procuration, est chargée de représenter le chef d’une maison de commerce, d’une fabrique ou de quelque autre établissement exploité en la forme commerciale, soit pour toutes les affaires de l’entreprise, soit pour certaines opérations déterminées; ses pouvoirs s’étendent à tous les actes que comportent habituellement cette entre-prise ou ces opérations.
+<sup>1</sup> Le mandataire commercial est la personne qui, sans avoir la qualité de fondé de procuration, est chargée de représenter le chef d’une maison de commerce, d’une fabrique ou de quelque autre établissement exploité en la forme commerciale, soit pour toutes les affaires de l’entreprise, soit pour certaines opérations déterminées; ses pouvoirs s’étendent à tous les actes que comportent habituellement cette entreprise ou ces opérations.
 
 <sup>2</sup> Toutefois le mandataire commercial ne peut souscrire des engagements de change, emprunter ni plaider, si ce n’est en vertu de pouvoirs exprès.
 
@@ -6686,7 +6728,7 @@ Le commissionnaire-expéditeur qui utilise une entreprise publique de transport 
 
 <sup>2</sup> S’ils contreviennent à cette disposition, le chef de la maison a contre eux une action en dommages-intérêts et il peut prendre à son compte les opérations ainsi faites.
 
-#### E. Fin de la pro-curation et des autres mandats commerciaux
+#### E. Fin de la procuration et des autres mandats commerciaux
 
 ##### Art. 465 <a id="art-465"></a>
 
@@ -6760,7 +6802,7 @@ Si l’assigné refuse le paiement que lui demande l’assignataire ou s’il d�
 
 <sup>1</sup> Le dépôt est un contrat par lequel le dépositaire s’oblige envers le déposant à recevoir une chose mobilière que celui-ci lui confie et à la garder en lieu sûr.
 
-<sup>2</sup> Le dépositaire ne peut exiger une rémunération que si elle a été ex-pressément stipulée, ou si, eu égard aux circonstances, il devait s’attendre à être rémunéré.
+<sup>2</sup> Le dépositaire ne peut exiger une rémunération que si elle a été expressément stipulée, ou si, eu égard aux circonstances, il devait s’attendre à être rémunéré.
 
 ##### II. Obligations du déposant
 
@@ -6768,7 +6810,7 @@ Si l’assigné refuse le paiement que lui demande l’assignataire ou s’il d�
 
 <sup>1</sup> Le déposant doit rembourser au dépositaire les dépenses que l’exécution du contrat a rendues nécessaires.
 
-<sup>2</sup> Il est tenu d’indemniser le dépositaire du dommage occasionné par le dépôt, à moins qu’il ne prouve que ce dommage s’est produit sans au-cune faute de sa part.
+<sup>2</sup> Il est tenu d’indemniser le dépositaire du dommage occasionné par le dépôt, à moins qu’il ne prouve que ce dommage s’est produit sans aucune faute de sa part.
 
 ##### III. Obligations du dépositaire
 
@@ -6794,7 +6836,7 @@ Si l’assigné refuse le paiement que lui demande l’assignataire ou s’il d�
 
 ###### Art. 476 <a id="art-476"></a>
 
-<sup>1</sup> Le dépositaire ne peut rendre le dépôt avant le terme fixé, à moins que des circonstances imprévues ne le mettent hors d’état de le garder plus longtemps sans danger pour la chose ou sans préjudice pour luimême.
+<sup>1</sup> Le dépositaire ne peut rendre le dépôt avant le terme fixé, à moins que des circonstances imprévues ne le mettent hors d’état de le garder plus longtemps sans danger pour la chose ou sans préjudice pour lui-même.
 
 <sup>2</sup> A défaut de terme fixé, il peut restituer en tout temps.
 
@@ -6810,7 +6852,7 @@ La restitution s’opère aux frais et risques du déposant, dans le lieu même 
 
 Ceux qui ont reçu conjointement un dépôt en sont solidairement responsables.
 
-###### 4. Droits de pro-priété prétendus par des tiers
+###### 4. Droits de propriété prétendus par des tiers
 
 ###### Art. 479 <a id="art-479"></a>
 
@@ -6832,7 +6874,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>2</sup> Une convention tacite se présume, dans le sens indiqué, si la somme a été remise non scellée et non close.
 
-<sup>3</sup> Lorsque le dépôt consiste en d’autres choses fongibles ou en papiersvaleurs, le dépositaire n’a le droit d’en disposer que s’il y a été expressément autorisé par le déposant.
+<sup>3</sup> Lorsque le dépôt consiste en d’autres choses fongibles ou en papiers-valeurs, le dépositaire n’a le droit d’en disposer que s’il y a été expressément autorisé par le déposant.
 
 #### C. Du contrat d’entrepôt
 
@@ -6856,7 +6898,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>3</sup> Il doit lui permettre de constater l’état des marchandises, et de procéder à des essais pendant le temps consacré aux affaires, ainsi que de prendre en tout temps les mesures conservatoires nécessaires.
 
-##### III. Mélange de choses entre-posées
+##### III. Mélange de choses entreposées
 
 ###### Art. 484 <a id="art-484"></a>
 
@@ -6876,7 +6918,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>3</sup> Les créances de l’entrepositaire sont garanties par un droit de rétention sur les marchandises, aussi longtemps qu’il est en possession de celles-ci ou qu’il en peut disposer au moyen du titre qui les représente.
 
-##### V. Restitution des marchandi-
+##### V. Restitution des marchandises
 
 ###### Art. 486 <a id="art-486"></a>
 
@@ -6930,9 +6972,9 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>2</sup> Les règles concernant le droit de rétention du bailleur s’appliquent par analogie.
 
-### Titre vingtième: Du cautionnement[^titre_vingtième_du_cautionnement158-1]
+### Titre vingtième: Du cautionnement[^titre_vingtième_du_cautionnement-1]
 
-[^titre_vingtième_du_cautionnement158-1]: Nouvelle teneur selon le ch. I de la LF du 10 déc. 1941, en vigueur depuis le 1er juillet 1942 (RO 58 279 290 646; FF 1939 II 857). Voir les disp. trans. de ce titre à la fin du CO.
+[^titre_vingtième_du_cautionnement-1]: Nouvelle teneur selon le ch. I de la LF du 10 déc. 1941, en vigueur depuis le 1er juillet 1942 (RO 58 279 290 646; FF 1939 II 857). Voir les disp. trans. de ce titre à la fin du CO.
 
 #### A. Conditions
 
@@ -6958,7 +7000,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>3</sup> Pour les cautionnements de dettes de droit public envers la Confédération ou ses établissements de droit public ou envers un canton, comme les droits de douane, les impôts et autres droits semblables, et pour les cautionnements de transport, il suffit dans tous les cas de la déclaration écrite de la caution et de l’indication numérique, dans l’acte même, du montant total à concurrence duquel elle est tenue.
 
-<sup>4</sup> Si la somme garantie est fractionnée en vue d’éluder la forme au-thentique, la forme prescrite pour le montant total doit être observée.
+<sup>4</sup> Si la somme garantie est fractionnée en vue d’éluder la forme authentique, la forme prescrite pour le montant total doit être observée.
 
 <sup>5</sup> Pour les modifications subséquentes du cautionnement, sauf l’augmentation du montant et la transformation d’un cautionnement simple en un cautionnement solidaire, la forme écrite suffit. Lorsque la dette est reprise par un tiers et que le débiteur est libéré de ce fait, le cautionnement s’éteint à moins que la caution n’ait consenti par écrit à cette reprise.
 
@@ -6972,7 +7014,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>1</sup> Une personne mariée ne peut cautionner valablement qu’avec le consentement écrit de son conjoint donné préalablement ou au plus tard simultanément dans l’espèce, à moins que les époux ne soient séparés de corps par jugement.
 
-<sup>2</sup> Ce consentement n’est pas nécessaire si le cautionnement est donné par une personne inscrite sur le registre du commerce en qualité de chef d’une raison individuelle, de membre d’une société en nom collectif, de membre indéfiniment responsable d’une société en commandite, d’administrateur ou de directeur d’une société anonyme, d’administrateur d’une société en commandite par actions ou d’associégérant d’une société à responsabilité limitée.
+<sup>2</sup> Ce consentement n’est pas nécessaire si le cautionnement est donné par une personne inscrite sur le registre du commerce en qualité de chef d’une raison individuelle, de membre d’une société en nom collectif, de membre indéfiniment responsable d’une société en commandite, d’administrateur ou de directeur d’une société anonyme, d’administrateur d’une société en commandite par actions ou d’associé-gérant d’une société à responsabilité limitée.
 
 <sup>3</sup> Pour les modifications subséquentes d’un cautionnement, le consentement du conjoint n’est nécessaire que si le montant total doit être augmenté ou un cautionnement simple transformé en un cautionnement solidaire ou si la modification a pour effet de diminuer notablement les sûretés.
 
@@ -6992,7 +7034,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>2</sup> Lorsque la créance est garantie par des gages, la caution simple peut exiger que le créancier se paie d’abord sur eux, à moins que le débiteur ne soit en faillite ou n’ait obtenu un sursis concordataire.
 
-<sup>3</sup> Lorsque la caution s’est engagée seulement à rembourser au créancier le montant de sa perte, elle ne peut être recherchée que si un acte de défaut de biens définitif a été délivré contre le débiteur ou si celuici a transféré son domicile à l’étranger ou si en raison du transfert de son domicile d’un Etat étranger dans un autre l’exercice du droit du créancier est sensiblement entravé. Lorsqu’un concordat a été conclu, la caution peut être recherchée immédiatement après son entrée en vigueur pour la partie remise de la dette.
+<sup>3</sup> Lorsque la caution s’est engagée seulement à rembourser au créancier le montant de sa perte, elle ne peut être recherchée que si un acte de défaut de biens définitif a été délivré contre le débiteur ou si celui-ci a transféré son domicile à l’étranger ou si en raison du transfert de son domicile d’un Etat étranger dans un autre l’exercice du droit du créancier est sensiblement entravé. Lorsqu’un concordat a été conclu, la caution peut être recherchée immédiatement après son entrée en vigueur pour la partie remise de la dette.
 
 <sup>4</sup> Sont réservées les conventions contraires.
 
@@ -7037,7 +7079,8 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 <sup>2</sup> Dans cette limite, elle est tenue, sauf convention contraire:
 
 - 1. Du montant de la dette, ainsi que des suites légales de la faute ou de la demeure du débiteur. Elle ne répond toutefois du dommage résultant de la caducité du contrat et n’encourt une peine conventionnelle que s’il en a expressément été convenu;
-- 2. Des frais des poursuites et des actions intentées contre le débiteur, pourvu qu’elle ait été mise, en temps utile, à même de les prévenir en désintéressant le créancier, ainsi que, le cas échéant, des frais occasionnés par la remise de gages et le transfert de droits de gage; 3. Des intérêts conventionnels à concurrence des intérêts courants pour l’année et des intérêts échus d’une année; le cas échéant, de l’annuité courante et d’une annuité échue.
+- 2. Des frais des poursuites et des actions intentées contre le débiteur, pourvu qu’elle ait été mise, en temps utile, à même de les prévenir en désintéressant le créancier, ainsi que, le cas échéant, des frais occasionnés par la remise de gages et le transfert de droits de gage;
+- 3. Des intérêts conventionnels à concurrence des intérêts courants pour l’année et des intérêts échus d’une année; le cas échéant, de l’annuité courante et d’une annuité échue.
 
 <sup>3</sup> A moins que le contraire ne résulte du contrat ou des circonstances, la caution ne répond que des engagements du débiteur qui sont postérieurs à la souscription du cautionnement.
 
@@ -7057,7 +7100,7 @@ Lorsque deux ou plusieurs personnes déposent entre les mains d’un tiers, en v
 
 <sup>2</sup> Quelle que soit la nature du cautionnement, la caution peut, en fournissant des sûretés d’ordre réel, demander au juge de suspendre la poursuite dirigée contre elle jusqu’à ce que tous les gages aient été réalisés et qu’un acte de défaut de biens définitif ait été délivré contre le débiteur, ou qu’un concordat ait été conclu.
 
-<sup>3</sup> Si l’exigibilité de la dette est subordonnée à un avertissement pré-alable de la part du créancier ou du débiteur, le délai ne court, pour la caution, qu’à partir du jour où l’avertissement lui est signifié.
+<sup>3</sup> Si l’exigibilité de la dette est subordonnée à un avertissement préalable de la part du créancier ou du débiteur, le délai ne court, pour la caution, qu’à partir du jour où l’avertissement lui est signifié.
 
 <sup>4</sup> Si le débiteur est domicilié à l’étranger et se trouve dans l’impossibilité de s’acquitter ou ne peut s’exécuter que partiellement en raison de prescriptions de la loi étrangère, par exemple en matière de trafic de compensation ou d’interdiction de transférer des devises, la caution domiciliée en Suisse peut également invoquer cette loi, à moins qu’elle n’y ait renoncé.
 
@@ -7119,9 +7162,7 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 - 2. Lorsqu’il est en demeure ou ne peut être recherché que dans des conditions sensiblement plus difficiles parce qu’il a transféré son domicile dans un autre Etat;
 - 3. Lorsque, en raison des pertes qu’il a subies, ou de la diminution de la valeur de sûretés, ou encore d’une faute par lui commise, la caution court des risques sensiblement plus grands qu’au moment où elle s’est engagée.
 
-###### b. Droit de recours de la caution
-
-###### aa. En général
+###### b. Droit de recours de la caution aa. En général
 
 ###### Art. 507 <a id="art-507"></a>
 
@@ -7131,11 +7172,11 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 <sup>3</sup> Sont toutefois réservées les actions et exceptions qui dérivent des rapports juridiques entre la caution et le débiteur.
 
-<sup>4</sup> Lorsqu’un gage garantissant une créance est réalisé ou que le pro-priétaire effectue volontairement le paiement, celui-ci ne peut exercer de recours contre la caution que s’il en a été ainsi convenu entre elle et lui ou si le gage a été constitué subséquemment par un tiers.
+<sup>4</sup> Lorsqu’un gage garantissant une créance est réalisé ou que le propriétaire effectue volontairement le paiement, celui-ci ne peut exercer de recours contre la caution que s’il en a été ainsi convenu entre elle et lui ou si le gage a été constitué subséquemment par un tiers.
 
-<sup>5</sup> La prescription du droit de recours de la caution court dès que celleci a désintéressé le créancier.
+<sup>5</sup> La prescription du droit de recours de la caution court dès que celle-ci a désintéressé le créancier.
 
-<sup>6</sup> La caution n’a aucun droit de recours contre le débiteur lorsqu’elle a payé une dette ne donnant lieu à aucune action en justice ou ne liant pas le débiteur par suite d’erreur ou d’incapacité de contracter. Toutefois, si elle a garanti une dette prescrite par mandat du débiteur, celuici répond envers elle selon les règles du mandat.
+<sup>6</sup> La caution n’a aucun droit de recours contre le débiteur lorsqu’elle a payé une dette ne donnant lieu à aucune action en justice ou ne liant pas le débiteur par suite d’erreur ou d’incapacité de contracter. Toutefois, si elle a garanti une dette prescrite par mandat du débiteur, celui-ci répond envers elle selon les règles du mandat.
 
 ###### bb. Avis du paiement opéré par la caution
 
@@ -7157,7 +7198,7 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 <sup>2</sup> Si la qualité de débiteur et celle de caution se trouvent réunies dans la même personne, le créancier conserve les avantages particuliers qui résultent pour lui du cautionnement.
 
-<sup>3</sup> Tout cautionnement donné par une personne physique s’éteint à l’ex-piration du délai de vingt ans dès sa conclusion. Font exception les cautionnements de dettes de droit public envers la Confédération ou ses établissements de droit public ou envers un canton, comme les droits de douane, les impôts et autres droits semblables, et les cautionnements de transport, ainsi que les cautionnements d’officiers publics et d’employés et les cautionnements de prestations périodiques.
+<sup>3</sup> Tout cautionnement donné par une personne physique s’éteint à l’expiration du délai de vingt ans dès sa conclusion. Font exception les cautionnements de dettes de droit public envers la Confédération ou ses établissements de droit public ou envers un canton, comme les droits de douane, les impôts et autres droits semblables, et les cautionnements de transport, ainsi que les cautionnements d’officiers publics et d’employés et les cautionnements de prestations périodiques.
 
 <sup>4</sup> Pendant la dernière année de ce délai, la caution peut être recherchée même si elle s’est engagée pour un délai plus long, à moins qu’elle n’ait précédemment prolongé le cautionnement ou ne l’ait remplacé par un nouveau.
 
@@ -7231,7 +7272,7 @@ La caution peut requérir des sûretés du débiteur et, si la dette est exigibl
 
 #### D. Jeu dans les maisons de jeu, prêts des maisons de jeu
 
-##### Art. 515a[^art_515a-1] <a id="art-515a"></a>
+##### Art. 515*a*[^art_515a-1] <a id="art-515a"></a>
 
 Les jeux de hasard dans les maisons de jeu donnent un droit de créance dans la mesure où ils se sont déroulés dans une maison de jeu autorisée par l’autorité compétente.
 
@@ -7267,11 +7308,9 @@ Le contrat de rente viagère n’est valable que s’il a été fait en la forme
 
 <sup>2</sup> Si la personne sur la tête de qui elle est constituée décède avant la fin de la période pour laquelle la rente est payable d’avance, le débiteur doit le terme tout entier.
 
-<sup>3</sup> Si le débiteur tombe en faillite, le créancier peut faire valoir ses droits en réclamant un capital équivalent à celui qu’exigerait, au moment de l’ouverture de la faillite, la constitution d’une rente égale au-près d’une caisse de rentes sérieuse.
+<sup>3</sup> Si le débiteur tombe en faillite, le créancier peut faire valoir ses droits en réclamant un capital équivalent à celui qu’exigerait, au moment de l’ouverture de la faillite, la constitution d’une rente égale auprès d’une caisse de rentes sérieuse.
 
-###### 2. Cessibilité[^2_cessibilité-1]
-
-[^2_cessibilité-1]: Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+###### 2. Cessibilité
 
 ###### Art. 519 <a id="art-519"></a>
 
@@ -7399,6 +7438,8 @@ Le créancier qui remet à l’autre partie un immeuble y conserve, pour la gara
 
 ##### II. Bénéfices et pertes
 
+###### 1. Partage des bénéfices
+
 ###### Art. 532 <a id="art-532"></a>
 
 Les associés sont tenus de partager entre eux tout gain qui, par sa nature, doit revenir à la société.
@@ -7443,7 +7484,7 @@ Aucun associé ne peut faire pour son compte personnel des affaires qui seraient
 
 ###### Art. 537 <a id="art-537"></a>
 
-<sup>1</sup> Si l’un des associés a fait des dépenses ou assumé des obligations pour les affaires de la société, les autres associés en sont tenus envers lui; ils répondent également des pertes qu’il a subies et qui sont la conséquence directe de sa gestion ou des risques inséparables de celleci.
+<sup>1</sup> Si l’un des associés a fait des dépenses ou assumé des obligations pour les affaires de la société, les autres associés en sont tenus envers lui; ils répondent également des pertes qu’il a subies et qui sont la conséquence directe de sa gestion ou des risques inséparables de celle-ci.
 
 <sup>2</sup> L’associé qui fait une avance de fonds à la société peut en réclamer les intérêts à compter du jour où il l’a faite.
 
@@ -7475,7 +7516,7 @@ Aucun associé ne peut faire pour son compte personnel des affaires qui seraient
 
 ###### Art. 540 <a id="art-540"></a>
 
-<sup>1</sup> A moins que le présent titre ou le contrat de société n’en dispose au-trement, les rapports des associés gérants avec les autres associés sont soumis aux règles du mandat.
+<sup>1</sup> A moins que le présent titre ou le contrat de société n’en dispose autrement, les rapports des associés gérants avec les autres associés sont soumis aux règles du mandat.
 
 <sup>2</sup> Lorsqu’un associé agit pour le compte de la société sans posséder le droit d’administrer, ou lorsqu’un associé gérant outrepasse ses pouvoirs, il y a lieu d’appliquer les règles de la gestion d’affaires.
 
@@ -7515,7 +7556,7 @@ Aucun associé ne peut faire pour son compte personnel des affaires qui seraient
 
 <sup>2</sup> Les créanciers d’un associé ne peuvent exercer leurs droits que sur sa part de liquidation, à moins que le contrat de la société n’en dispose autrement.
 
-<sup>3</sup> Les associés sont solidairement responsables des engagements qu’ils ont assumés envers les tiers, en agissant conjointement ou par l’entre-mise d’un représentant; toutes conventions contraires sont réservées.
+<sup>3</sup> Les associés sont solidairement responsables des engagements qu’ils ont assumés envers les tiers, en agissant conjointement ou par l’entremise d’un représentant; toutes conventions contraires sont réservées.
 
 #### D. Fin de la société
 
@@ -7591,29 +7632,31 @@ Aucun associé ne peut faire pour son compte personnel des affaires qui seraient
 
 La dissolution de la société ne modifie pas les engagements contractés envers les tiers.
 
-## Troisième partie: Des sociétés commerciales et de la société coopérative[^troisième_partie-1]
+## Troisième partie: Des sociétés commerciales et de la société coopérative[^troisième_partie_des_sociétés_commercial-1]
 
-[^troisième_partie-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
+[^troisième_partie_des_sociétés_commercial-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
 
-### Titre vingt-quatrième: De la société en nom collectif Chapitre premier: Définition et constitution de la société
+### Titre vingt-quatrième: De la société en nom collectif
 
-#### A. Sociétés exerçant une activité commerciale
+#### Chapitre premier: Définition et constitution de la société
 
-##### Art. 552 <a id="art-552"></a>
+##### A. Sociétés exerçant une activité commerciale
+
+###### Art. 552 <a id="art-552"></a>
 
 <sup>1</sup> La société en nom collectif est celle que contractent deux ou plusieurs personnes physiques, sous une raison sociale et sans restreindre leur responsabilité envers les créanciers de la société, pour faire le commerce, exploiter une fabrique ou exercer en la forme commerciale quelque autre industrie.
 
 <sup>2</sup> Les membres de la société sont tenus de la faire inscrire sur le registre du commerce.
 
-#### B. Sociétés n’exerçant pas une activité commerciale
+##### B. Sociétés n’exerçant pas une activité commerciale
 
-##### Art. 553 <a id="art-553"></a>
+###### Art. 553 <a id="art-553"></a>
 
 Si la société n’exploite pas une industrie en la forme commerciale, elle n’existe comme société en nom collectif que du moment où elle se fait inscrire sur le registre du commerce.
 
-#### C. Inscription sur le registre du commerce
+##### C. Inscription sur le registre du commerce
 
-##### I. Lieu et objet
+###### I. Lieu et objet
 
 ###### Art. 554 <a id="art-554"></a>
 
@@ -7626,13 +7669,13 @@ Si la société n’exploite pas une industrie en la forme commerciale, elle n�
 - 3. Le moment où commence la société;
 - 4. Les dispositions qui restreindraient le droit de représenter la société.
 
-##### II. Représentation
+###### II. Représentation
 
 ###### Art. 555 <a id="art-555"></a>
 
 Ne peuvent être inscrites sur le registre du commerce, en matière de droit de représentation, que les dispositions qui confèrent ce droit à l’un des associés seulement ou à quelques-uns d’entre eux, ou celles qui portent que la société sera représentée par un associé conjointement avec d’autres associés ou avec des fondés de procuration.
 
-##### III. Formes à observer
+###### III. Formes à observer
 
 ###### Art. 556 <a id="art-556"></a>
 
@@ -7640,11 +7683,9 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>2</sup> Les associés chargés de représenter la société apposent personnellement la signature sociale et leur propre signature devant le fonctionnaire préposé au registre, ou les lui remettent dûment légalisées.
 
-### Chapitre II: Rapports des associés entre eux
+#### Chapitre II: Rapports des associés entre eux
 
-#### A. Liberté du
-
-##### contrat. Renvoi aux règles de la société simple
+##### A. Liberté du contrat. Renvoi aux règles de la société simple
 
 ###### Art. 557 <a id="art-557"></a>
 
@@ -7652,9 +7693,9 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>2</sup> Si le contrat n’en dispose pas autrement, il y a lieu d’appliquer les règles de la société simple, sauf les modifications qui résultent des articles suivants.
 
-#### B. Compte de profits et pertes
+##### B. Compte de profits et pertes
 
-##### Art. 558 <a id="art-558"></a>
+###### Art. 558 <a id="art-558"></a>
 
 <sup>1</sup> A la fin de l’exercice, les bénéfices ou les pertes, ainsi que la part de chaque associé, seront déterminés sur la base du compte de profits et pertes et du bilan.
 
@@ -7662,9 +7703,9 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>3</sup> Lors du calcul des bénéfices et des pertes, les honoraires convenus pour le travail d’un associé sont assimilés à une dette de la société.
 
-#### C. Droit aux bénéfices, intérêts et honoraires
+##### C. Droit aux bénéfices, intérêts et honoraires
 
-##### Art. 559 <a id="art-559"></a>
+###### Art. 559 <a id="art-559"></a>
 
 <sup>1</sup> Chaque associé a le droit de retirer de la caisse sociale les bénéfices, intérêts et honoraires afférents à l’exercice écoulé.
 
@@ -7672,37 +7713,37 @@ Ne peuvent être inscrites sur le registre du commerce, en matière de droit de 
 
 <sup>3</sup> Les bénéfices, intérêts et honoraires que l’associé n’a pas perçus sont, après l’établissement du bilan, ajoutés à sa part de l’actif social si aucun des autres associés ne s’y oppose.
 
-#### D. Pertes
+##### D. Pertes
 
-##### Art. 560 <a id="art-560"></a>
+###### Art. 560 <a id="art-560"></a>
 
 <sup>1</sup> Lorsque des pertes ont diminué une part de l’actif social, l’associé conserve son droit au paiement des honoraires et aux intérêts de sa part réduite, mais il ne peut retirer des bénéfices avant que sa part ait été reconstituée.
 
 <sup>2</sup> Aucun associé n’est tenu de faire un apport supérieur à celui qui est prévu par le contrat, ni de compléter son apport réduit par des pertes.
 
-#### E. Prohibition de faire concurrence
+##### E. Prohibition de faire concurrence
 
-##### Art. 561 <a id="art-561"></a>
+###### Art. 561 <a id="art-561"></a>
 
 Aucun des associés ne peut, dans la branche exploitée par la société et sans le consentement des autres, faire des opérations pour son compte personnel ou pour le compte d’un tiers, ni s’intéresser à une autre entreprise à titre d’associé indéfiniment responsable ou de commanditaire, ni faire partie d’une société à responsabilité limitée.
 
-### Chapitre III: Rapports de la société envers les tiers
+#### Chapitre III: Rapports de la société envers les tiers
 
-#### A. En général
+##### A. En général
 
-##### Art. 562 <a id="art-562"></a>
+###### Art. 562 <a id="art-562"></a>
 
 La société peut, sous sa raison sociale, acquérir des droits et s’engager, actionner et être actionnée en justice.
 
-#### B. Représentation
+##### B. Représentation
 
-##### I. Droit de représenter la société
+###### I. Droit de représenter la société
 
 ###### Art. 563 <a id="art-563"></a>
 
 Si le registre du commerce ne contient aucune inscription contraire, les tiers de bonne foi peuvent admettre que chaque associé a le droit de représenter la société.
 
-##### II. Etendue de ce droit
+###### II. Etendue de ce droit
 
 ###### Art. 564 <a id="art-564"></a>
 
@@ -7710,7 +7751,7 @@ Si le registre du commerce ne contient aucune inscription contraire, les tiers d
 
 <sup>2</sup> Toute clause limitant l’étendue de ces pouvoirs est nulle à l’égard des tiers de bonne foi.
 
-##### III. Retrait de ce droit
+###### III. Retrait de ce droit
 
 ###### Art. 565 <a id="art-565"></a>
 
@@ -7718,13 +7759,13 @@ Si le registre du commerce ne contient aucune inscription contraire, les tiers d
 
 <sup>2</sup> A la requête d’un associé qui rend vraisemblable l’existence de tels motifs, le juge peut, s’il y a péril en la demeure, prononcer le retrait provisoire du droit de représenter la société. Ce retrait est inscrit sur le registre du commerce.
 
-##### IV. Fondés de procuration et mandataires commerciaux
+###### IV. Fondés de procuration et mandataires commerciaux
 
 ###### Art. 566 <a id="art-566"></a>
 
 Il ne peut être désigné de fondé de procuration ni de mandataire commercial pour toutes les affaires de l’entreprise qu’avec le consentement de tous les associés gérants, mais chacun d’eux a qualité pour le révoquer avec effet à l’égard des tiers.
 
-##### V. Actes accomplis au nom de la société et actes illicites
+###### V. Actes accomplis au nom de la société et actes illicites
 
 ###### Art. 567 <a id="art-567"></a>
 
@@ -7734,9 +7775,9 @@ Il ne peut être désigné de fondé de procuration ni de mandataire commercial 
 
 <sup>3</sup> La société répond du dommage résultant d’actes illicites qu’un associé commet dans la gestion des affaires sociales.
 
-#### C. Situation des créanciers sociaux
+##### C. Situation des créanciers sociaux
 
-##### I. Responsabilité des associés
+###### I. Responsabilité des associés
 
 ###### Art. 568 <a id="art-568"></a>
 
@@ -7746,7 +7787,7 @@ Il ne peut être désigné de fondé de procuration ni de mandataire commercial 
 
 <sup>3</sup> Néanmoins un associé ne peut être recherché personnellement pour une dette sociale, même après sa sortie de la société que s’il est en faillite ou si la société est dissoute ou a été l’objet de poursuites restées infructueuses. Demeure réservée la responsabilité d’un associé pour un cautionnement solidaire souscrit en faveur de la société.
 
-##### II. Responsabilité de nouveaux associés
+###### II. Responsabilité de nouveaux associés
 
 ###### Art. 569 <a id="art-569"></a>
 
@@ -7754,7 +7795,7 @@ Il ne peut être désigné de fondé de procuration ni de mandataire commercial 
 
 <sup>2</sup> Toute convention contraire entre associés est sans effet à l’égard des tiers.
 
-##### III. Faillite de la société
+###### III. Faillite de la société
 
 ###### Art. 570 <a id="art-570"></a>
 
@@ -7762,7 +7803,7 @@ Il ne peut être désigné de fondé de procuration ni de mandataire commercial 
 
 <sup>2</sup> Les associés n’ont pas le droit de produire dans la faillite de la société le capital et les intérêts courants de leurs apports, mais ils peuvent faire valoir leurs prétentions pour les intérêts échus, les honoraires et les dépenses faites dans l’intérêt de la société.
 
-##### IV. Faillite de la société et des associés
+###### IV. Faillite de la société et des associés
 
 ###### Art. 571 <a id="art-571"></a>
 
@@ -7774,17 +7815,17 @@ Il ne peut être désigné de fondé de procuration ni de mandataire commercial 
 
 [^art_571-1]: RS 281.1
 
-#### D. Situation des créanciers personnels d’un associé
+##### D. Situation des créanciers personnels d’un associé
 
-##### Art. 572 <a id="art-572"></a>
+###### Art. 572 <a id="art-572"></a>
 
 <sup>1</sup> Les créanciers personnels d’un associé n’ont, pour se faire payer ou pour obtenir des sûretés, aucun droit sur l’actif social.
 
 <sup>2</sup> Ils n’ont droit, dans la procédure d’exécution, qu’aux intérêts, aux honoraires, aux bénéfices et à la part de liquidation revenant à leur débiteur en sa qualité d’associé.
 
-#### E. Compensation
+##### E. Compensation
 
-##### Art. 573 <a id="art-573"></a>
+###### Art. 573 <a id="art-573"></a>
 
 <sup>1</sup> Le débiteur de la société ne peut compenser une créance de celle-ci avec ce que lui doit personnellement un associé.
 
@@ -7792,21 +7833,21 @@ Il ne peut être désigné de fondé de procuration ni de mandataire commercial 
 
 <sup>3</sup> Toutefois, lorsqu’un créancier de la société est en même temps débiteur personnel d’un associé, la compensation est opposable aussi bien à l’un qu’à l’autre dès l’instant où l’associé peut être recherché personnellement pour une dette de la société.
 
-### Chapitre IV: Dissolution de la société et sortie des associés
+#### Chapitre IV: Dissolution de la société et sortie des associés
 
-#### A. En général
+##### A. En général
 
-##### Art. 574 <a id="art-574"></a>
+###### Art. 574 <a id="art-574"></a>
 
 <sup>1</sup> La société est dissoute par l’ouverture de sa faillite. Au surplus, les règles de la société simple sont applicables à la dissolution, sauf les dérogations résultant du présent titre.
 
 <sup>2</sup> Sauf le cas de faillite, la dissolution est inscrite sur le registre du commerce à la diligence des associés.
 
-<sup>3</sup> Lorsqu’une action tendant à la dissolution de la société est ouverte, le juge peut, à la requête d’une des parties, ordonner des mesures pro-visionnelles.
+<sup>3</sup> Lorsqu’une action tendant à la dissolution de la société est ouverte, le juge peut, à la requête d’une des parties, ordonner des mesures provisionnelles.
 
-#### B. Dissolution requise par les créanciers d’un associé
+##### B. Dissolution requise par les créanciers d’un associé
 
-##### Art. 575 <a id="art-575"></a>
+###### Art. 575 <a id="art-575"></a>
 
 <sup>1</sup> En cas de faillite d’un associé, l’administration de la faillite peut, après un avertissement donné au moins six mois à l’avance, demander la dissolution de la société, même lorsque celle-ci a été constituée pour une durée déterminée.
 
@@ -7814,27 +7855,27 @@ Il ne peut être désigné de fondé de procuration ni de mandataire commercial 
 
 <sup>3</sup> Aussi longtemps que la dissolution n’est pas inscrite sur le registre du commerce, la société ou les autres associés peuvent détourner l’effet de l’avertissement prévu ci-dessus en désintéressant la masse ou le créancier poursuivant.
 
-#### C. Sortie d’un ou plusieurs associés
+##### C. Sortie d’un ou plusieurs associés
 
-##### I. Convention
+###### I. Convention
 
 ###### Art. 576 <a id="art-576"></a>
 
 S’il a été convenu, avant la dissolution, que nonobstant la sortie d’un ou de plusieurs associés la société continuerait, elle ne prend fin qu’à l’égard des associés sortants; elle subsiste avec les mêmes droits et les mêmes engagements.
 
-##### II. Exclusion par le juge
+###### II. Exclusion par le juge
 
 ###### Art. 577 <a id="art-577"></a>
 
 Lorsque la dissolution pourrait être demandée pour de justes motifs se rapportant principalement à un ou à plusieurs associés, le juge peut, si tous les autres le requièrent, prononcer l’exclusion, en ordonnant la délivrance à l’associé ou aux associés exclus de ce qui leur revient dans l’actif social.
 
-##### III. Exclusion par les autres associés
+###### III. Exclusion par les autres associés
 
 ###### Art. 578 <a id="art-578"></a>
 
 Lorsqu’un associé est déclaré en faillite ou que le créancier d’un associé demande la dissolution de la société après avoir fait saisir la part de liquidation de son débiteur, les autres associés peuvent exclure celui-ci en lui remboursant ce qui lui revient dans l’actif social.
 
-##### IV. Société composée de deux associés
+###### IV. Société composée de deux associés
 
 ###### Art. 579 <a id="art-579"></a>
 
@@ -7842,7 +7883,7 @@ Lorsqu’un associé est déclaré en faillite ou que le créancier d’un assoc
 
 <sup>2</sup> Le juge peut en disposer ainsi lorsque la dissolution est demandée pour un juste motif se rapportant principalement à la personne d’un des associés.
 
-##### V. Somme due à l’associé sortant
+###### V. Somme due à l’associé sortant
 
 ###### Art. 580 <a id="art-580"></a>
 
@@ -7850,23 +7891,23 @@ Lorsqu’un associé est déclaré en faillite ou que le créancier d’un assoc
 
 <sup>2</sup> Si le contrat de société ne prévoit rien à cet égard et si les parties ne peuvent s’entendre, le juge détermine cette somme en tenant compte de l’état de l’actif social lors de la sortie et, le cas échéant, de la faute de l’associé sortant.
 
-##### VI. Inscription
+###### VI. Inscription
 
 ###### Art. 581 <a id="art-581"></a>
 
 La sortie d’un associé, ainsi que la continuation des affaires par l’un des associés, doivent être inscrites sur le registre du commerce.
 
-### Chapitre V: Liquidation
+#### Chapitre V: Liquidation
 
-#### A. Règle
+##### A. Règle
 
-##### Art 582 <a id="art-582"></a>
+###### Art 582 <a id="art-582"></a>
 
 La liquidation de la société dissoute s’opère conformément aux dispositions qui suivent, à moins que les associés ne soient convenus d’un autre règlement ou que la société ne soit en faillite.
 
-#### B. Liquidateurs
+##### B. Liquidateurs
 
-##### Art. 583 <a id="art-583"></a>
+###### Art. 583 <a id="art-583"></a>
 
 <sup>1</sup> La liquidation est faite par les associés gérants, à moins que des empêchements inhérents à leurs personnes ne s’y opposent et que les associés ne conviennent de désigner d’autres liquidateurs.
 
@@ -7874,15 +7915,15 @@ La liquidation de la société dissoute s’opère conformément aux disposition
 
 <sup>3</sup> Les liquidateurs sont inscrits sur le registre du commerce, même si la représentation de la société n’est pas modifiée.
 
-#### C. Représentation d’héritiers
+##### C. Représentation d’héritiers
 
-##### Art. 584 <a id="art-584"></a>
+###### Art. 584 <a id="art-584"></a>
 
 Les héritiers d’un associé doivent désigner un mandataire commun, qui les représente dans la liquidation.
 
-#### D. Droits et obligations des liquidateurs
+##### D. Droits et obligations des liquidateurs
 
-##### Art. 585 <a id="art-585"></a>
+###### Art. 585 <a id="art-585"></a>
 
 <sup>1</sup> Les liquidateurs ont pour mission de terminer les affaires courantes, d’exécuter les engagements, de faire rentrer les créances de la société dissoute et de réaliser l’actif social dans la mesure exigée pour la répartition.
 
@@ -7892,17 +7933,17 @@ Les héritiers d’un associé doivent désigner un mandataire commun, qui les r
 
 <sup>4</sup> La société répond du dommage résultant d’actes illicites qu’un liquidateur commet dans la gestion des affaires sociales.
 
-#### E. Répartition provisoire
+##### E. Répartition provisoire
 
-##### Art. 586 <a id="art-586"></a>
+###### Art. 586 <a id="art-586"></a>
 
 <sup>1</sup> Les fonds sans emploi pendant la liquidation sont provisoirement distribués entre les associés et imputés sur la part de liquidation définitive.
 
 <sup>2</sup> Les fonds nécessaires au paiement des dettes litigieuses ou non encore échues sont retenus.
 
-#### F. Règlement des comptes
+##### F. Règlement des comptes
 
-##### I. Bilan
+###### I. Bilan
 
 ###### Art. 587 <a id="art-587"></a>
 
@@ -7910,7 +7951,7 @@ Les héritiers d’un associé doivent désigner un mandataire commun, qui les r
 
 <sup>2</sup> Lorsque celle-ci se prolonge, les liquidateurs dressent chaque année un bilan intérimaire.
 
-##### II. Remboursement du capital et répartition de l’excédent
+###### II. Remboursement du capital et répartition de l’excédent
 
 ###### Art. 588 <a id="art-588"></a>
 
@@ -7918,51 +7959,53 @@ Les héritiers d’un associé doivent désigner un mandataire commun, qui les r
 
 <sup>2</sup> L’excédent est distribué entre les associés suivant les dispositions applicables à la répartition des bénéfices.
 
-#### G. Radiation au registre du commerce
+##### G. Radiation au registre du commerce
 
-##### Art. 589 <a id="art-589"></a>
+###### Art. 589 <a id="art-589"></a>
 
 Après la fin de la liquidation, les liquidateurs requièrent la radiation de la raison sociale au registre du commerce.
 
-#### H. Conservation des livres et au-tres documents
+##### H. Conservation des livres et autres documents
 
-##### Art. 590 <a id="art-590"></a>
+###### Art. 590 <a id="art-590"></a>
 
-<sup>1</sup> Les livres et autres documents de la société dissoute sont conservés, pendant dix ans à compter de la radiation de la raison sociale, dans un lieu désigné par les associés ou, s’ils ne peuvent s’entendre, par le pré-posé au registre du commerce.
+<sup>1</sup> Les livres et autres documents de la société dissoute sont conservés, pendant dix ans à compter de la radiation de la raison sociale, dans un lieu désigné par les associés ou, s’ils ne peuvent s’entendre, par le préposé au registre du commerce.
 
 <sup>2</sup> Les associés et leurs héritiers gardent le droit de les consulter.
 
-### Chapitre VI: Prescription
+#### Chapitre VI: Prescription
 
-#### A. Objet et délai
+##### A. Objet et délai
 
-##### Art. 591 <a id="art-591"></a>
+###### Art. 591 <a id="art-591"></a>
 
-<sup>1</sup> Les actions qu’un créancier de la société peut faire valoir contre un associé en raison de dettes sociales se prescrivent par cinq ans dès la publication de sa sortie ou de la dissolution de la société dans la Feuille officielle suisse du commerce, à moins que la créance ne soit, de par sa nature, soumise à une prescription plus courte.
+<sup>1</sup> Les actions qu’un créancier de la société peut faire valoir contre un associé en raison de dettes sociales se prescrivent par cinq ans dès la publication de sa sortie ou de la dissolution de la société dans la *Feuille officielle suisse du commerce,* à moins que la créance ne soit, de par sa nature, soumise à une prescription plus courte.
 
 <sup>2</sup> Si la créance n’est devenue exigible que postérieurement à la publication, le délai court dès l’exigibilité.
 
 <sup>3</sup> La prescription ne s’applique point aux actions des associés les uns contre les autres.
 
-#### B. Cas spéciaux
+##### B. Cas spéciaux
 
-##### Art. 592 <a id="art-592"></a>
+###### Art. 592 <a id="art-592"></a>
 
 <sup>1</sup> La prescription de cinq ans n’est pas opposable au créancier qui exerce ses droits uniquement sur des biens non encore partagés de la société.
 
 <sup>2</sup> Si l’affaire est reprise, avec actif et passif, par un associé, il ne peut opposer aux créanciers la prescription de cinq ans. Pour les autres associés, en revanche, la prescription de deux ans est substituée à celle de cinq ans selon les règles de la reprise de dettes; cette dernière disposition est également applicable en cas de reprise par un tiers.
 
-#### C. Interruption
+##### C. Interruption
 
-##### Art. 593 <a id="art-593"></a>
+###### Art. 593 <a id="art-593"></a>
 
 L’interruption de la prescription envers la société qui a continué d’exister ou envers un associé quelconque n’a pas d’effet à l’égard de l’associé sortant.
 
-### Titre vingt-cinquième: De la société en commandite Chapitre premier: Définition et constitution de la société
+### Titre vingt-cinquième: De la société en commandite
 
-#### A. Sociétés exerçant une activité commerciale
+#### Chapitre premier: Définition et constitution de la société
 
-##### Art. 594 <a id="art-594"></a>
+##### A. Sociétés exerçant une activité commerciale
+
+###### Art. 594 <a id="art-594"></a>
 
 <sup>1</sup> La société en commandite est celle que contractent deux ou plusieurs personnes, sous une raison sociale, pour faire le commerce, exploiter une fabrique ou exercer en la forme commerciale une autre industrie quelconque, lorsque l’un au moins des associés est indéfiniment responsable et qu’un ou plusieurs autres, appelés commanditaires, ne sont tenus qu’à concurrence d’un apport déterminé, dénommé commandite.
 
@@ -7970,15 +8013,15 @@ L’interruption de la prescription envers la société qui a continué d’exis
 
 <sup>3</sup> Les membres de la société sont tenus de la faire inscrire sur le registre du commerce.
 
-#### B. Sociétés n’exerçant pas une activité commerciale
+##### B. Sociétés n’exerçant pas une activité commerciale
 
-##### Art. 595 <a id="art-595"></a>
+###### Art. 595 <a id="art-595"></a>
 
 Si la société n’exploite pas une industrie en la forme commerciale, elle n’existe comme société en commandite que si elle se fait inscrire sur le registre du commerce.
 
-#### C. Inscription sur le registre du commerce
+##### C. Inscription sur le registre du commerce
 
-##### I. Lieu et objet
+###### I. Lieu et objet
 
 ###### Art. 596 <a id="art-596"></a>
 
@@ -7994,19 +8037,17 @@ Si la société n’exploite pas une industrie en la forme commerciale, elle n�
 
 <sup>3</sup> Si la commandite n’est pas ou n’est que partiellement versée en argent comptant, l’apport en nature et la valeur qui lui est attribuée sont expressément déclarés et inscrits sur le registre du commerce.
 
-##### II. Formes à observer
+###### II. Formes à observer
 
 ###### Art. 597 <a id="art-597"></a>
 
-<sup>1</sup> Les demandes ayant pour objet l’inscription de faits ou la modification d’inscriptions doivent être signées par tous les associés en pré-sence du fonctionnaire préposé au registre du commerce ou lui être remises par écrit et revêtues des signatures dûment légalisées.
+<sup>1</sup> Les demandes ayant pour objet l’inscription de faits ou la modification d’inscriptions doivent être signées par tous les associés en présence du fonctionnaire préposé au registre du commerce ou lui être remises par écrit et revêtues des signatures dûment légalisées.
 
 <sup>2</sup> Les associés indéfiniment responsables qui sont chargés de représenter la société apposent personnellement la signature sociale et leur propre signature devant le fonctionnaire préposé au registre, ou les lui remettent dûment légalisées.
 
-### Chapitre II: Rapports des associés entre eux
+#### Chapitre II: Rapports des associés entre eux
 
-#### A. Liberté du
-
-##### contrat. Renvoi aux règles de la société en nom collectif
+##### A. Liberté du contrat. Renvoi aux règles de la société en nom collectif
 
 ###### Art. 598 <a id="art-598"></a>
 
@@ -8014,25 +8055,25 @@ Si la société n’exploite pas une industrie en la forme commerciale, elle n�
 
 <sup>2</sup> Si le contrat n’en dispose pas autrement, il y a lieu d’appliquer les règles de la société en nom collectif, sauf les modifications qui résultent des articles suivants.
 
-#### B. Gestion
+##### B. Gestion
 
-##### Art. 599 <a id="art-599"></a>
+###### Art. 599 <a id="art-599"></a>
 
 La société est gérée par l’associé ou les associés indéfiniment responsables.
 
-#### C. Situation du commanditaire
+##### C. Situation du commanditaire
 
-##### Art. 600 <a id="art-600"></a>
+###### Art. 600 <a id="art-600"></a>
 
 <sup>1</sup> Le commanditaire n’a, en cette qualité, ni le droit ni l’obligation de gérer les affaires de la société.
 
 <sup>2</sup> Il ne peut non plus s’opposer aux actes de l’administration qui rentrent dans le cadre des opérations ordinaires de la société.
 
-<sup>3</sup> Il a le droit de réclamer une copie du compte de profits et pertes et du bilan, et d’en contrôler l’exactitude en consultant les livres et au-tres documents, ou de remettre ce contrôle aux soins d’un expert qui n’a pas d’intérêt dans la société; en cas de contestation, l’expert est désigné par le juge.
+<sup>3</sup> Il a le droit de réclamer une copie du compte de profits et pertes et du bilan, et d’en contrôler l’exactitude en consultant les livres et autres documents, ou de remettre ce contrôle aux soins d’un expert qui n’a pas d’intérêt dans la société; en cas de contestation, l’expert est désigné par le juge.
 
-#### D. Participation aux bénéfices et aux pertes
+##### D. Participation aux bénéfices et aux pertes
 
-##### Art. 601 <a id="art-601"></a>
+###### Art. 601 <a id="art-601"></a>
 
 <sup>1</sup> Le commanditaire n’est tenu des pertes qu’à concurrence du montant de sa commandite.
 
@@ -8040,47 +8081,47 @@ La société est gérée par l’associé ou les associés indéfiniment respons
 
 <sup>3</sup> Si le montant inscrit de la commandite n’a pas été intégralement versé ou a été réduit, les intérêts, bénéfices et, le cas échéant, les honoraires ne peuvent y être ajoutés qu’à concurrence de ce montant.
 
-### Chapitre III: Rapports de la société envers les tiers
+#### Chapitre III: Rapports de la société envers les tiers
 
-#### A. En général
+##### A. En général
 
-##### Art. 602 <a id="art-602"></a>
+###### Art. 602 <a id="art-602"></a>
 
 La société peut, sous sa raison sociale, acquérir des droits et s’engager, actionner et être actionnée en justice.
 
-#### B. Représentation
+##### B. Représentation
 
-##### Art. 603 <a id="art-603"></a>
+###### Art. 603 <a id="art-603"></a>
 
 La société est représentée par l’associé ou les associés indéfiniment responsables, conformément aux règles applicables aux sociétés en nom collectif.
 
-#### C. Responsabilité de l’associé tenu indéfiniment
+##### C. Responsabilité de l’associé tenu indéfiniment
 
-##### Art. 604 <a id="art-604"></a>
+###### Art. 604 <a id="art-604"></a>
 
 L’associé indéfiniment responsable ne peut être personnellement recherché pour une dette de la société avant que celle-ci ait été dissoute ou ait été l’objet de poursuites infructueuses.
 
-#### D. Responsabilité du commanditaire
+##### D. Responsabilité du commanditaire
 
-##### I. Quand il agit pour la société
+###### I. Quand il agit pour la société
 
 ###### Art. 605 <a id="art-605"></a>
 
 Le commanditaire qui conclut des affaires pour la société sans déclarer expressément n’agir qu’en qualité de fondé de procuration ou de mandataire est tenu, à l’égard des tiers de bonne foi, comme un associé indéfiniment responsable, des engagements résultant de ces affaires.
 
-##### II. Faute d’inscription
+###### II. Faute d’inscription
 
 ###### Art. 606 <a id="art-606"></a>
 
 Lorsque la société a fait des affaires avant d’être inscrite sur le registre du commerce, le commanditaire est tenu, à l’égard des tiers, comme un associé indéfiniment responsable, des dettes sociales nées antérieurement, à moins qu’il n’établisse que les tiers connaissaient les restrictions apportées à sa responsabilité.
 
-##### III. Nom du commanditaire dans la raison sociale
+###### III. Nom du commanditaire dans la raison sociale
 
 ###### Art. 607 <a id="art-607"></a>
 
 Le commanditaire dont le nom figure dans la raison sociale est tenu envers les créanciers de la société de la même manière qu’un associé indéfiniment responsable.
 
-##### IV. Etendue de la responsabilité
+###### IV. Etendue de la responsabilité
 
 ###### Art. 608 <a id="art-608"></a>
 
@@ -8090,7 +8131,7 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>3</sup> Les créanciers sont admis à faire la preuve que la valeur attribuée aux apports en nature ne correspond pas à leur valeur réelle au moment où ils ont été effectués.
 
-##### V. Diminution du montant de la commandite
+###### V. Diminution du montant de la commandite
 
 ###### Art. 609 <a id="art-609"></a>
 
@@ -8098,7 +8139,7 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>2</sup> Les dettes sociales nées avant cette publication demeurent garanties par le montant intégral de la commandite.
 
-##### VI. Actions des créanciers
+###### VI. Actions des créanciers
 
 ###### Art. 610 <a id="art-610"></a>
 
@@ -8106,7 +8147,7 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>2</sup> Si la société est dissoute, les créanciers, les liquidateurs ou l’administration de la faillite peuvent demander que la commandite soit remise à la masse en liquidation ou en faillite, en tant qu’elle n’a pas été apportée ou qu’elle a été restituée au commanditaire.
 
-##### VII. Paiement d’intérêts et de bénéfices
+###### VII. Paiement d’intérêts et de bénéfices
 
 ###### Art. 611 <a id="art-611"></a>
 
@@ -8114,7 +8155,7 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>2</sup> Le commanditaire n’est pas tenu de restituer les intérêts ou bénéfices s’il pouvait admettre de bonne foi, au vu du bilan régulier, que la condition précitée était remplie.
 
-##### VIII. Entrée dans une société
+###### VIII. Entrée dans une société
 
 ###### Art. 612 <a id="art-612"></a>
 
@@ -8122,25 +8163,25 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>2</sup> Toute convention contraire entre associés est sans effet à l’égard des tiers.
 
-#### E. Situation des créanciers personnels
+##### E. Situation des créanciers personnels
 
-##### Art. 613 <a id="art-613"></a>
+###### Art. 613 <a id="art-613"></a>
 
 <sup>1</sup> Les créanciers personnels d’un associé indéfiniment responsable ou d’un commanditaire n’ont, pour se faire payer ou pour obtenir des sûretés, aucun droit sur l’actif social.
 
 <sup>2</sup> Ils n’ont droit, dans la procédure d’exécution, qu’aux intérêts, aux bénéfices et à la part de liquidation revenant à leur débiteur en sa qualité d’associé, ainsi qu’aux honoraires qui pourraient lui être attribués.
 
-#### F. Compensation
+##### F. Compensation
 
-##### Art. 614 <a id="art-614"></a>
+###### Art. 614 <a id="art-614"></a>
 
 <sup>1</sup> Le créancier de la société qui est en même temps débiteur personnel du commanditaire ne peut lui opposer la compensation que si le commanditaire est indéfiniment responsable.
 
 <sup>2</sup> La compensation est soumise d’ailleurs aux règles établies pour la société en nom collectif.
 
-#### G. Faillite
+##### G. Faillite
 
-##### I. Règle générale
+###### I. Règle générale
 
 ###### Art. 615 <a id="art-615"></a>
 
@@ -8148,7 +8189,7 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>2</sup> De même, la faillite de l’un des associés n’entraîne pas celle de la société.
 
-##### II. Faillite de la société
+###### II. Faillite de la société
 
 ###### Art. 616 <a id="art-616"></a>
 
@@ -8156,21 +8197,21 @@ Le commanditaire dont le nom figure dans la raison sociale est tenu envers les c
 
 <sup>2</sup> La commandite entièrement ou partiellement libérée ne peut être produite dans la masse à titre de créance.
 
-##### III. Contribution de l’associé indéfiniment responsable
+###### III. Contribution de l’associé indéfiniment responsable
 
 ###### Art. 617 <a id="art-617"></a>
 
 Lorsque l’actif social est insuffisant pour désintéresser les créanciers de la société, ces derniers ont le droit de poursuivre le paiement de ce qui leur reste dû sur les biens personnels de chacun des associés indéfiniment responsables, en concurrence avec les créanciers personnels de ceux-ci.
 
-##### IV. Faillite du commanditaire
+###### IV. Faillite du commanditaire
 
 ###### Art. 618 <a id="art-618"></a>
 
 Les créanciers sociaux et la société ne jouissent, dans la faillite d’un commanditaire, d’aucun privilège à égard de ses créanciers personnels.
 
-### Chapitre IV: Dissolution, liquidation, prescription
+#### Chapitre IV: Dissolution, liquidation, prescription
 
-#### Art. 619 <a id="art-619"></a>
+##### Art. 619 <a id="art-619"></a>
 
 <sup>1</sup> Les dispositions régissant la société en nom collectif sont applicables à la dissolution et à la liquidation de la société en commandite, ainsi qu’à la prescription des actions contre les associés.
 
@@ -8180,11 +8221,11 @@ Les créanciers sociaux et la société ne jouissent, dans la faillite d’un co
 
 [^titre_vingt_sixième_de_la_société_anonym-1]: Voir les disp. fin. de ce titre, à la fin du présent code.
 
-### Chapitre premier: Dispositions générales
+#### Chapitre premier: Dispositions générales
 
-#### A. Définition
+##### A. Définition
 
-##### Art. 620 <a id="art-620"></a>
+###### Art. 620 <a id="art-620"></a>
 
 <sup>1</sup> La société anonyme est celle qui se forme sous une raison sociale, dont le capital-actions[^art_620-1] est déterminé à l’avance, divisé en actions, et dont les dettes ne sont garanties que par l’actif social.
 
@@ -8194,17 +8235,17 @@ Les créanciers sociaux et la société ne jouissent, dans la faillite d’un co
 
 [^art_620-1]: Nouveau terme selon le ch. II 1 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
 
-#### B. Capital-actions minimum
+##### B. Capital-actions minimum
 
-##### Art. 621 [^art_621-1] <a id="art-621"></a>
+###### Art. 621[^art_621-1] <a id="art-621"></a>
 
 Le capital-actions ne peut être inférieur à 100 000 francs.
 
 [^art_621-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### C. Actions
+##### C. Actions
 
-##### I. Espèces
+###### I. Espèces
 
 ###### Art. 622 <a id="art-622"></a>
 
@@ -8214,14 +8255,14 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 <sup>3</sup> Ils peuvent prévoir que des actions nominatives devront ou pourront être converties en actions au porteur, ou des actions au porteur en actions nominatives.
 
-<sup>4</sup> La valeur nominale de l’action ne peut être inférieure à 1 centime. [^art_622-1]
+<sup>4</sup> La valeur nominale de l’action ne peut être inférieure à 1 centime.[^art_622-1]
 
-<sup>5</sup> Les titres sont signés par un membre du conseil d’administration [^art_622-2] au moins. La société peut décider que même les actions émises en grand nombre doivent porter au moins une signature manuscrite.
+<sup>5</sup> Les titres sont signés par un membre du conseil d’administration[^art_622-2] au moins. La société peut décider que même les actions émises en grand nombre doivent porter au moins une signature manuscrite.
 
 [^art_622-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er mai 2001 (RO 2001 1047; FF 2000 3995 ch. 2.2.1 5091).
 [^art_622-2]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). II a été tenu compte de cette modification dans tout le présent texte.
 
-##### II. Division et réunion
+###### II. Division et réunion
 
 ###### Art. 623 <a id="art-623"></a>
 
@@ -8229,49 +8270,50 @@ Le capital-actions ne peut être inférieur à 100 000 francs.
 
 <sup>2</sup> La réunion en titres de valeur nominale plus élevée ne peut s’opérer que du consentement de l’actionnaire.
 
-##### III. Cours d’émission
+###### III. Cours d’émission
 
 ###### Art. 624 <a id="art-624"></a>
 
 <sup>1</sup> Les actions ne peuvent être émises qu’au pair ou à un cours supérieur. Demeure réservée l’émission de nouvelles actions destinées à remplacer celles qui ont été annulées.
 
-<sup>2</sup> et <sup>3</sup>... [^art_624-1]
+<sup>2</sup> et 3 ...[^art_624-1]
 
 [^art_624-1]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-#### D. Nombre des actionnaires
+##### D. Nombre des actionnaires
 
-##### Art. 625 <a id="art-625"></a>
+###### Art. 625 <a id="art-625"></a>
 
-<sup>1</sup> La société comptera, lors de sa fondation, au moins autant d’actionnaires qu’il est nécessaire pour constituer le conseil d’administration [^art_625-1]et la révision [^art_625-2] conformément aux statuts; leur nombre ne peut être inférieur à trois.
+<sup>1</sup> La société comptera, lors de sa fondation, au moins autant d’actionnaires qu’il est nécessaire pour constituer le conseil d’administration[^art_625-1] et la révision[^art_625-2] conformément aux statuts; leur nombre ne peut être inférieur à trois.
 
 <sup>2</sup> Lorsque le nombre des actionnaires tombe au-dessous de ce chiffre ou que la société ne possède pas les organes prescrits, le juge peut, à la requête d’un actionnaire ou d’un créancier, prononcer la dissolution, à moins que la société ne rétablisse la situation légale dans un délai convenable. Lorsque l’action est introduite, le juge peut, à la requête d’une partie, ordonner des mesures provisionnelles.
 
 [^art_625-1]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
 [^art_625-2]: Nouveau terme selon le ch. II 2 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
 
-#### E. Statuts
+##### E. Statuts
 
-##### I. Dispositions nécessaires
+###### I. Dispositions nécessaires
 
-###### Art. 626 [^art_626-1] <a id="art-626"></a>
+###### Art. 626[^art_626-1] <a id="art-626"></a>
 
 Les statuts doivent contenir des dispositions sur:
 
 - 1. La raison sociale et le siège de la société;
 - 2. Le but de la société;
 - 3. Le montant du capital-actions et des apports effectués;
-- 4. Le nombre, la valeur nominale et l’espèce des actions; 5. La convocation de l’assemblée générale et le droit de vote des actionnaires;
+- 4. Le nombre, la valeur nominale et l’espèce des actions;
+- 5. La convocation de l’assemblée générale et le droit de vote des actionnaires;
 - 6. Les organes chargés de l’administration et de la révision;
 - 7. La forme à observer pour les publications de la société.
 
 [^art_626-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Autres dispositions
+###### II. Autres dispositions
 
 ###### 1. En général
 
-###### Art. 627 [^art_627-1] <a id="art-627"></a>
+###### Art. 627[^art_627-1] <a id="art-627"></a>
 
 Ne sont valables qu’à la condition de figurer dans les statuts les dispositions concernant:
 
@@ -8291,31 +8333,29 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 [^art_627-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 2. Dispositions particulières relatives aux apports en nature, aux reprises de biens et aux avantages particuliers[^2_dispositions_particulières_relatives_a-1]
-
-[^2_dispositions_particulières_relatives_a-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 2. Dispositions particulières relatives aux apports en nature, aux reprises de biens et aux avantages particuliers
 
 ###### Art. 628 <a id="art-628"></a>
 
-<sup>1</sup> Si un actionnaire fait un apport en nature, les statuts doivent indiquer l’objet et l’estimation de cet apport, le nom de l’apporteur et les actions qui lui reviennent. [^art_628-1]
+<sup>1</sup> Si un actionnaire fait un apport en nature, les statuts doivent indiquer l’objet et l’estimation de cet apport, le nom de l’apporteur et les actions qui lui reviennent.[^art_628-1]
 
-<sup>2</sup> Si la société reprend des biens ou envisage la reprise de biens d’un actionnaire ou d’un tiers, les statuts doivent indiquer l’objet de la reprise, le nom de l’aliénateur et la contre-prestation de la société. [^art_628-2]
+<sup>2</sup> Si la société reprend des biens ou envisage la reprise de biens d’un actionnaire ou d’un tiers, les statuts doivent indiquer l’objet de la reprise, le nom de l’aliénateur et la contre-prestation de la société.[^art_628-2]
 
 <sup>3</sup> Si, lors de la constitution de la société, des avantages sont stipulés en faveur des fondateurs ou d’autres personnes, les statuts doivent indiquer le nom des bénéficiaires et déterminer exactement l’étendue et la valeur de ces avantages.
 
-<sup>4</sup> L’assemblée générale peut décider, après dix ans, d’abroger les dispositions statutaires sur les apports en nature ou les reprises de biens. [^art_628-3]
+<sup>4</sup> L’assemblée générale peut décider, après dix ans, d’abroger les dispositions statutaires sur les apports en nature ou les reprises de biens.[^art_628-3]
 
 [^art_628-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_628-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_628-3]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### F. Fondation
+##### F. Fondation
 
-##### I. Acte constitutif
+###### I. Acte constitutif
 
 ###### 1. Contenu
 
-###### Art. 629 [^art_629-1] <a id="art-629"></a>
+###### Art. 629[^art_629-1] <a id="art-629"></a>
 
 <sup>1</sup> La société est constituée par un acte passé en la forme authentique dans lequel les fondateurs déclarent fonder une société anonyme, arrêtent le texte des statuts et désignent les organes.
 
@@ -8329,17 +8369,18 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 ###### 2. Souscription d’actions
 
-###### Art. 630 [^art_630-1] <a id="art-630"></a>
+###### Art. 630[^art_630-1] <a id="art-630"></a>
 
 Pour être valable, la souscription requiert:
 
-- 1. L’indication du nombre, de la valeur nominale, de l’espèce, de la catégorie et du prix d’émission des actions; 2. L’engagement inconditionnel d’effectuer un apport correspondant au prix d’émission.
+- 1. L’indication du nombre, de la valeur nominale, de l’espèce, de la catégorie et du prix d’émission des actions;
+- 2. L’engagement inconditionnel d’effectuer un apport correspondant au prix d’émission.
 
 [^art_630-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Pièces justificatives
+###### II. Pièces justificatives
 
-###### Art. 631 [^art_631-1] <a id="art-631"></a>
+###### Art. 631[^art_631-1] <a id="art-631"></a>
 
 <sup>1</sup> L’officier public mentionne dans l’acte constitutif chacune des pièces justificatives et atteste qu’elles ont été soumises aux fondateurs.
 
@@ -8347,11 +8388,11 @@ Pour être valable, la souscription requiert:
 
 [^art_631-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Apports
+###### III. Apports
 
 ###### 1. Apport minimum
 
-###### Art. 632 [^art_632-1] <a id="art-632"></a>
+###### Art. 632[^art_632-1] <a id="art-632"></a>
 
 <sup>1</sup> Lors de la constitution de la société, les souscripteurs doivent avoir libéré 20 pour cent au moins de la valeur nominale de chaque action.
 
@@ -8363,9 +8404,9 @@ Pour être valable, la souscription requiert:
 
 ###### a. En espèces
 
-###### Art. 633 [^art_633-1] <a id="art-633"></a>
+###### Art. 633[^art_633-1] <a id="art-633"></a>
 
-<sup>1</sup> Les apports en espèces doivent être déposés auprès d’un établissement soumis à la loi fédérale sur les banques et les caisses d’épargne [^art_633-2]et être tenus à la disposition exclusive de la société.
+<sup>1</sup> Les apports en espèces doivent être déposés auprès d’un établissement soumis à la loi fédérale sur les banques et les caisses d’épargne[^art_633-2] et être tenus à la disposition exclusive de la société.
 
 <sup>2</sup> Cet établissement ne remet cette somme qu’après l’inscription de la société au registre du commerce.
 
@@ -8374,7 +8415,7 @@ Pour être valable, la souscription requiert:
 
 ###### b. En nature
 
-###### Art. 634 [^art_634-1] <a id="art-634"></a>
+###### Art. 634[^art_634-1] <a id="art-634"></a>
 
 Les apports en nature ne valent comme couverture que lorsque:
 
@@ -8386,19 +8427,19 @@ Les apports en nature ne valent comme couverture que lorsque:
 
 ###### c. Libération ultérieure
 
-###### Art. 634a [^art_634a-1] <a id="art-634a"></a>
+###### Art. 634*a*[^art_634a-1] <a id="art-634a"></a>
 
 <sup>1</sup> Le conseil d’administration décide de l’appel ultérieur d’apports relatifs aux actions non entièrement libérées.
 
 <sup>2</sup> La libération ultérieure peut être effectuée en espèces, en nature ou par compensation.
 
-[^art_634a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992  733 785; FF 1983 II 757).
+[^art_634a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### 3. Vérification des apports
 
 ###### a. Rapport de fondation
 
-###### Art. 635 [^art_635-1] <a id="art-635"></a>
+###### Art. 635[^art_635-1] <a id="art-635"></a>
 
 Les fondateurs rendent compte dans un rapport écrit:
 
@@ -8410,41 +8451,42 @@ Les fondateurs rendent compte dans un rapport écrit:
 
 ###### b. Attestation de vérification
 
-###### Art. 635a [^art_635a-1] <a id="art-635a"></a>
+###### Art. 635*a*[^art_635a-1] <a id="art-635a"></a>
 
 Un réviseur vérifie le rapport de fondation et atteste par écrit qu’il est complet et exact.
 
-[^art_635a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992  733 785; FF 1983 II 757).
+[^art_635a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### Art. 636 à 639 [^art_636-1] <a id="art-636"></a>
+###### Art. 636 à 639[^art_636-1] <a id="art-636"></a>
 
 [^art_636-1]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-#### G. Inscription au registre du commerce
+##### G. Inscription au registre du commerce
 
-##### I. Réquisition [^i_réquisition-1]
+###### I. Réquisition[^i_réquisition-1]
 
 [^i_réquisition-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### Art. 640 <a id="art-640"></a>
 
-<sup>1</sup> La société est inscrite au registre du commerce du lieu où elle a son siège. [^art_640-1]
+<sup>1</sup> La société est inscrite au registre du commerce du lieu où elle a son siège.[^art_640-1]
 
 <sup>2</sup> La demande d’inscription est signée par les membres du conseil d’administration en présence du fonctionnaire préposé au registre ou lui est remise par écrit et revêtue des signatures dûment légalisées.
 
 <sup>3</sup> Sont annexés à la demande d’inscription:
 
 - 1. Un exemplaire des statuts certifié conforme;
-- 2. L’acte constitutif avec ses annexes; 3. Le document qui constate la nomination des membres du conseil d’administration et de l’organe de révision, et indique leur domicile ou leur siège et, pour les premiers, leur nationalité. [^art_640-2]
+- 2. L’acte constitutif avec ses annexes;
+- 3. Le document qui constate la nomination des membres du conseil d’administration et de l’organe de révision, et indique leur domicile ou leur siège et, pour les premiers, leur nationalité.[^art_640-2]
 
 <sup>4</sup> Le nom de personnes chargées de représenter la société est communiqué au préposé. Lorsqu’elles ont été désignées par le conseil d’administration, le procès-verbal des délibérations est produit dans son texte original ou en copie certifiée conforme.
 
 [^art_640-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_640-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Objet de l’inscription
+###### II. Objet de l’inscription
 
-###### Art. 641 [^art_641-1] <a id="art-641"></a>
+###### Art. 641[^art_641-1] <a id="art-641"></a>
 
 Sont inscrits au registre du commerce:
 
@@ -8462,7 +8504,7 @@ Sont inscrits au registre du commerce:
 
 [^art_641-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Succursales
+###### III. Succursales
 
 ###### Art. 642 <a id="art-642"></a>
 
@@ -8474,9 +8516,9 @@ Sont inscrits au registre du commerce:
 
 [^art_642-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
-#### H. Acquisition de la personnalité
+##### H. Acquisition de la personnalité
 
-##### I. Moment; inaccomplissement des conditions légales[^i_moment_inaccomplissement_des_condition-1]
+###### I. Moment; inaccomplissement des conditions légales[^i_moment_inaccomplissement_des_condition-1]
 
 [^i_moment_inaccomplissement_des_condition-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -8488,9 +8530,9 @@ Sont inscrits au registre du commerce:
 
 <sup>3</sup> Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le juge peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. Lorsque l’action est introduite, le juge peut aussi, à la requête d’une partie, ordonner des mesures provisionnelles.
 
-<sup>4</sup> L’action s’éteint si elle n’est pas introduite au plus tard trois mois dès la publication dans la Feuille officielle suisse du commerce.
+<sup>4</sup> L’action s’éteint si elle n’est pas introduite au plus tard trois mois dès la publication dans la *Feuille officielle suisse du commerce.*
 
-##### II. Actions émises avant l’inscription
+###### II. Actions émises avant l’inscription
 
 ###### Art. 644 <a id="art-644"></a>
 
@@ -8498,7 +8540,7 @@ Sont inscrits au registre du commerce:
 
 <sup>2</sup> Les auteurs de l’émission sont responsables de tout le dommage causé.
 
-##### III. Actes faits avant l’inscription
+###### III. Actes faits avant l’inscription
 
 ###### Art. 645 <a id="art-645"></a>
 
@@ -8506,17 +8548,15 @@ Sont inscrits au registre du commerce:
 
 <sup>2</sup> Toutefois, lorsque des obligations expressément contractées au nom de la future société ont été assumées par elle dans les trois mois à dater de son inscription, les personnes qui les ont contractées en sont libérées, et la société demeure seule engagée.
 
-###### Art. 646 [^art_646-1] <a id="art-646"></a>
+###### Art. 646[^art_646-1] <a id="art-646"></a>
 
 [^art_646-1]: Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-#### J. Modification des statuts [^j_modification_des_statuts-1]
+##### J. Modification des statuts
 
-[^j_modification_des_statuts-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### Art. 647 <a id="art-647"></a>
 
-##### Art. 647 <a id="art-647"></a>
-
-<sup>1</sup> Toute décision de l’assemblée générale ou du conseil d’administration qui modifie les statuts doit faire l’objet d’un acte authentique. [^art_647-1]
+<sup>1</sup> Toute décision de l’assemblée générale ou du conseil d’administration qui modifie les statuts doit faire l’objet d’un acte authentique.[^art_647-1]
 
 <sup>2</sup> La décision est communiquée par le conseil d’administration au bureau du registre du commerce pour être inscrite sur la foi des pièces correspondantes.
 
@@ -8524,21 +8564,21 @@ Sont inscrits au registre du commerce:
 
 [^art_647-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### Art. 648 et 649 [^art_648-1] <a id="art-648"></a>
+###### Art. 648 et 649[^art_648-1] <a id="art-648"></a>
 
 [^art_648-1]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-#### K. Augmentation du capital-actions
+##### K. Augmentation du capital-actions
 
-##### I. Augmentation ordinaire et augmentation autorisée
+###### I. Augmentation ordinaire et augmentation autorisée
 
 ###### 1. Augmentation ordinaire
 
-###### Art. 650 [^art_650-1] <a id="art-650"></a>
+###### Art. 650[^art_650-1] <a id="art-650"></a>
 
 <sup>1</sup> L’augmentation du capital-actions est décidée par l’assemblée générale; elle doit être exécutée par le conseil d’administration dans les trois mois.
 
-<sup>2</sup> La décision de l’assemblée générale doit être constatée par acte au-thentique et mentionner:
+<sup>2</sup> La décision de l’assemblée générale doit être constatée par acte authentique et mentionner:
 
 - 1. Le montant nominal total de l’augmentation et le montant des apports qui doivent être effectués à ce titre;
 - 2. Le nombre, la valeur nominale et l’espèce des actions, ainsi que les privilèges attachés à certaines catégories d’entre elles;
@@ -8558,7 +8598,7 @@ Sont inscrits au registre du commerce:
 
 ###### a. Base statutaire
 
-###### Art. 651 [^art_651-1] <a id="art-651"></a>
+###### Art. 651[^art_651-1] <a id="art-651"></a>
 
 <sup>1</sup> L’assemblée générale peut, par une modification des statuts, autoriser le conseil d’administration à augmenter le capital-actions dans un délai n’excédant pas deux ans.
 
@@ -8572,11 +8612,11 @@ Sont inscrits au registre du commerce:
 
 ###### b. Adaptation des statuts
 
-###### Art. 651a [^art_651a-1] <a id="art-651a"></a>
+###### Art. 651*a*[^art_651a-1] <a id="art-651a"></a>
 
 <sup>1</sup> Après chaque augmentation du capital-actions, le conseil d’administration réduit d’autant le montant nominal du capital-actions autorisé qui figure dans les statuts.
 
-<sup>2</sup> A l’expiration du délai fixé pour l’augmentation autorisée du capitalactions, le conseil d’administration décide la suppression de la disposition statutaire y relative.
+<sup>2</sup> A l’expiration du délai fixé pour l’augmentation autorisée du capital-actions, le conseil d’administration décide la suppression de la disposition statutaire y relative.
 
 [^art_651a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -8584,7 +8624,7 @@ Sont inscrits au registre du commerce:
 
 ###### a. Souscription d’actions
 
-###### Art. 652 [^art_652-1] <a id="art-652"></a>
+###### Art. 652[^art_652-1] <a id="art-652"></a>
 
 <sup>1</sup> Les actions sont souscrites dans un document particulier (bulletin de souscription) selon les règles en vigueur pour la fondation.
 
@@ -8596,7 +8636,7 @@ Sont inscrits au registre du commerce:
 
 ###### b. Prospectus d’émission
 
-###### Art. 652a [^art_652a-1] <a id="art-652a"></a>
+###### Art. 652*a*[^art_652a-1] <a id="art-652a"></a>
 
 <sup>1</sup> Lorsque des actions nouvelles sont offertes en souscription publique, la société publie un prospectus d’émission donnant des indications sur:
 
@@ -8612,13 +8652,13 @@ Sont inscrits au registre du commerce:
 
 [^art_652a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### c. Droit de sous-cription préférentiel
+###### c. Droit de souscription préférentiel
 
-###### Art. 652b [^art_652b-1] <a id="art-652b"></a>
+###### Art. 652*b*[^art_652b-1] <a id="art-652b"></a>
 
 <sup>1</sup> Tout actionnaire a droit à la part des actions nouvellement émises qui correspond à sa participation antérieure.
 
-<sup>2</sup> La décision prise par l’assemblée générale d’augmenter le capital-actions ne peut supprimer le droit de souscription préférentiel que pour de justes motifs. Sont notamment de justes motifs: l’acquisition d’une entreprise, ou de parties d’entreprise ou de participations à une entre-prise ainsi que la participation des travailleurs. Nul ne doit être avantagé ou désavantagé de manière non fondée par la suppression du droit de souscription préférentiel.
+<sup>2</sup> La décision prise par l’assemblée générale d’augmenter le capital-actions ne peut supprimer le droit de souscription préférentiel que pour de justes motifs. Sont notamment de justes motifs: l’acquisition d’une entreprise, ou de parties d’entreprise ou de participations à une entreprise ainsi que la participation des travailleurs. Nul ne doit être avantagé ou désavantagé de manière non fondée par la suppression du droit de souscription préférentiel.
 
 <sup>3</sup> La société ne peut, pour des motifs de restrictions statutaires de la transmissibilité des actions nominatives, retirer l’exercice du droit d’acquérir des actions à l’actionnaire auquel elle a accordé ce droit.
 
@@ -8626,7 +8666,7 @@ Sont inscrits au registre du commerce:
 
 ###### d. Libération des apports
 
-###### Art. 652c [^art_652c-1] <a id="art-652c"></a>
+###### Art. 652*c*[^art_652c-1] <a id="art-652c"></a>
 
 Sauf disposition contraire de la loi, les règles sur la fondation s’appliquent à la libération des apports.
 
@@ -8634,7 +8674,7 @@ Sauf disposition contraire de la loi, les règles sur la fondation s’appliquen
 
 ###### e. Augmentation au moyen de fonds propres
 
-###### Art. 652d [^art_652d-1] <a id="art-652d"></a>
+###### Art. 652*d*[^art_652d-1] <a id="art-652d"></a>
 
 <sup>1</sup> Le capital-actions peut aussi être augmenté par la conversion de fonds propres dont la société peut librement disposer.
 
@@ -8644,20 +8684,21 @@ Sauf disposition contraire de la loi, les règles sur la fondation s’appliquen
 
 ###### f. Rapport d’augmentation
 
-###### Art. 652e [^art_652e-1] <a id="art-652e"></a>
+###### Art. 652*e*[^art_652e-1] <a id="art-652e"></a>
 
 Le conseil d’administration rend compte dans un rapport écrit:
 
 - 1. De la nature et de l’état des apports en nature ou des reprises de biens et du bien-fondé de leur évaluation;
 - 2. De l’existence de la dette et de la réalisation des conditions nécessaires a sa compensation;
-- 3. De la libre disponibilité des fonds propres convertis; 4. De l’application de la décision de l’assemblée générale, en particulier quant à la limitation ou à la suppression du droit de souscription préférentiel et quant au sort des droits de sous-cription préférentiels non exercés ou supprimés;
+- 3. De la libre disponibilité des fonds propres convertis;
+- 4. De l’application de la décision de l’assemblée générale, en particulier quant à la limitation ou à la suppression du droit de souscription préférentiel et quant au sort des droits de souscription préférentiels non exercés ou supprimés;
 - 5. Des motifs et du bien-fondé des avantages particuliers accordés à certains actionnaires ou à d’autres personnes.
 
 [^art_652e-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### g. Attestation de vérification
 
-###### Art. 652f [^art_652f-1] <a id="art-652f"></a>
+###### Art. 652*f*[^art_652f-1] <a id="art-652f"></a>
 
 <sup>1</sup> L’organe de révision vérifie le rapport d’augmentation et atteste par écrit qu’il est complet et exact.
 
@@ -8667,7 +8708,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### h. Modification des statuts et constatations
 
-###### Art. 652g[^art_652g-1] <a id="art-652g"></a>
+###### Art. 652*g*[^art_652g-1] <a id="art-652g"></a>
 
 <sup>1</sup> Au vu du rapport d’augmentation du capital et, si nécessaire, de l’attestation de vérification, le conseil d’administration décide la modification des statuts et constate que:
 
@@ -8675,7 +8716,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 - 2. Les apports promis correspondent au prix total d’émission;
 - 3. Les apports ont été effectués conformément aux exigences légales et statutaires ou à la décision de l’assemblée générale.
 
-<sup>2</sup> La décision et les constatations doivent faire l’objet d’un acte au-thentique. L’officier public mentionne tous les documents à la base de l’augmentation du capital-actions et atteste qu’ils ont été soumis au conseil d’administration.
+<sup>2</sup> La décision et les constatations doivent faire l’objet d’un acte authentique. L’officier public mentionne tous les documents à la base de l’augmentation du capital-actions et atteste qu’ils ont été soumis au conseil d’administration.
 
 <sup>3</sup> Les statuts modifiés, le rapport d’augmentation, l’attestation de vérification, ainsi que les contrats relatifs aux apports en nature et les contrats de reprises de biens existants sont joints à l’acte authentique.
 
@@ -8683,7 +8724,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### i. Inscription au registre du commerce; nullité d’actions émises avant l’inscription
 
-###### Art. 652h[^art_652h-1] <a id="art-652h"></a>
+###### Art. 652*h*[^art_652h-1] <a id="art-652h"></a>
 
 <sup>1</sup> Le conseil d’administration demande l’inscription au registre du commerce de la modification des statuts ainsi que des constatations qu’il en a faites.
 
@@ -8692,11 +8733,11 @@ Le conseil d’administration rend compte dans un rapport écrit:
 - 1. Les actes authentiques relatifs aux décisions de l’assemblée générale et du conseil d’administration, avec leurs annexes;
 - 2. Un exemplaire certifié conforme des statuts modifiés.
 
-<sup>3</sup> Les actions émises avant l’inscription de l’augmentation du capitalactions sont nulles; la validité des engagements qui résultent de la souscription de ces actions n’en est pas affectée.
+<sup>3</sup> Les actions émises avant l’inscription de l’augmentation du capital-actions sont nulles; la validité des engagements qui résultent de la souscription de ces actions n’en est pas affectée.
 
 [^art_652h-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Augmentation conditionnelle
+###### II. Augmentation conditionnelle
 
 ###### 1. Principe
 
@@ -8710,7 +8751,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### 2. Limites
 
-###### Art. 653a [^art_653a-1] <a id="art-653a"></a>
+###### Art. 653*a*[^art_653a-1] <a id="art-653a"></a>
 
 <sup>1</sup> Le montant nominal dont le capital-actions peut être augmenté conditionnellement ne doit pas dépasser la moitié du capital-actions existant.
 
@@ -8720,7 +8761,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### 3. Base statutaire
 
-###### Art. 653b [^art_653b-1] <a id="art-653b"></a>
+###### Art. 653*b*[^art_653b-1] <a id="art-653b"></a>
 
 <sup>1</sup> Les statuts doivent indiquer:
 
@@ -8742,7 +8783,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### 4. Protection des actionnaires
 
-###### Art. 653c [^art_653c-1] <a id="art-653c"></a>
+###### Art. 653*c*[^art_653c-1] <a id="art-653c"></a>
 
 <sup>1</sup> Si, lors d’une augmentation conditionnelle du capital, des obligations d’emprunt ou d’autres obligations auxquelles sont liés des droits de conversion ou d’option sont émises, ces obligations doivent être offertes en souscription en priorité aux actionnaires proportionnellement à leur participation antérieure.
 
@@ -8754,7 +8795,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### 5. Protection des titulaires d’un droit de conversion ou d’option
 
-###### Art. 653d [^art_653d-1] <a id="art-653d"></a>
+###### Art. 653*d*[^art_653d-1] <a id="art-653d"></a>
 
 <sup>1</sup> Le créancier ou le travailleur titulaire d’un droit de conversion ou d’option lui permettant d’acquérir des actions nominatives ne peut voir son droit limité par une restriction de la transmissibilité des actions nominatives, à moins que cette réserve n’ait été prévue dans les statuts et dans le prospectus d’émission.
 
@@ -8766,11 +8807,11 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### a. Exercice des droits; apports
 
-###### Art. 653e [^art_653e-1] <a id="art-653e"></a>
+###### Art. 653*e*[^art_653e-1] <a id="art-653e"></a>
 
 <sup>1</sup> Le droit de conversion ou d’option est exercé par une déclaration écrite qui se réfère à la disposition statutaire sur l’augmentation conditionnelle du capital; si la loi exige un prospectus d’émission, la déclaration doit également se référer à celui-ci.
 
-<sup>2</sup> La libération des apports en espèces ou par compensation s’effectue auprès d’un établissement soumis à la loi fédérale sur les banques et les caisses d’épargne [^art_653e-2].
+<sup>2</sup> La libération des apports en espèces ou par compensation s’effectue auprès d’un établissement soumis à la loi fédérale sur les banques et les caisses d’épargne[^art_653e-2].
 
 <sup>3</sup> Les droits de l’actionnaire naissent au moment de la libération de l’apport.
 
@@ -8779,7 +8820,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### b. Attestation de vérification
 
-###### Art. 653f [^art_653f-1] <a id="art-653f"></a>
+###### Art. 653*f*[^art_653f-1] <a id="art-653f"></a>
 
 <sup>1</sup> A la fin de chaque exercice ou plus tôt si le conseil d’administration le requiert, un réviseur particulièrement qualifié vérifie si les actions nouvelles ont été émises conformément à la loi, aux statuts et, le cas échéant, au prospectus d’émission.
 
@@ -8789,7 +8830,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### c. Adaptation des statuts
 
-###### Art. 653g [^art_653g-1] <a id="art-653g"></a>
+###### Art. 653*g*[^art_653g-1] <a id="art-653g"></a>
 
 <sup>1</sup> A la réception de l’attestation de vérification, le conseil d’administration constate par acte authentique le nombre, la valeur nominale et l’espèce des actions nouvellement émises, ainsi que les privilèges attachés à certaines catégories et l’état du capital-actions à la fin de l’exercice ou au moment de la vérification. Il procède à l’adaptation nécessaire des statuts.
 
@@ -8799,7 +8840,7 @@ Le conseil d’administration rend compte dans un rapport écrit:
 
 ###### d. Inscription au registre du commerce
 
-###### Art. 653h [^art_653h-1] <a id="art-653h"></a>
+###### Art. 653*h*[^art_653h-1] <a id="art-653h"></a>
 
 Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’administration requiert l’inscription de la modification des statuts au registre du commerce en produisant l’acte authentique et l’attestation de vérification.
 
@@ -8807,7 +8848,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 ###### 7. Epuration
 
-###### Art. 653i [^art_653i-1] <a id="art-653i"></a>
+###### Art. 653*i*[^art_653i-1] <a id="art-653i"></a>
 
 <sup>1</sup> Après qu’un réviseur particulièrement qualifié a constaté par écrit l’extinction des droits de conversion ou d’option, les dispositions statutaires relatives à l’augmentation conditionnelle du capital doivent être supprimées par le conseil d’administration.
 
@@ -8815,9 +8856,9 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 [^art_653i-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Actions privilégiées
+###### III. Actions privilégiées
 
-###### 1. Conditions [^1_conditions-1]
+###### 1. Conditions[^1_conditions-1]
 
 [^1_conditions-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -8829,13 +8870,11 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 <sup>3</sup> Cette disposition est également applicable en cas de modification ou de suppression de droits de priorité attachés par les statuts aux actions privilégiées.
 
-###### Art. 655 [^art_655-1] <a id="art-655"></a>
+###### Art. 655[^art_655-1] <a id="art-655"></a>
 
 [^art_655-1]: Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-###### 2. Droits attachés aux actions privilégiées[^2_droits_attachés_aux_actions_privilégié-1]
-
-[^2_droits_attachés_aux_actions_privilégié-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 2. Droits attachés aux actions privilégiées
 
 ###### Art. 656 <a id="art-656"></a>
 
@@ -8843,11 +8882,11 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 <sup>2</sup> Les avantages peuvent s’étendre notamment aux dividendes, avec ou sans droit aux dividendes supplémentaires, à la part de liquidation et au droit préférentiel de souscription en cas d’émissions futures.
 
-#### L. Bons e participation
+##### L. Bons e participation
 
-##### I. Définition; dispositions applicables
+###### I. Définition; dispositions applicables
 
-###### Art. 656a [^art_656a-1] <a id="art-656a"></a>
+###### Art. 656*a*[^art_656a-1] <a id="art-656a"></a>
 
 <sup>1</sup> Les statuts peuvent prévoir un capital-participation divisé en parts (bons de participation). Ces bons de participation sont émis contre un apport; ils ont une valeur nominale et ne confèrent pas le droit de vote.
 
@@ -8857,15 +8896,15 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 [^art_656a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Capital-participation et capital-actions
+###### II. Capital-participation et capital-actions
 
-###### Art. 656b [^art_656b-1] <a id="art-656b"></a>
+###### Art. 656*b*[^art_656b-1] <a id="art-656b"></a>
 
 <sup>1</sup> Le montant du capital-participation ne peut dépasser le double du capital-actions.
 
 <sup>2</sup> Les dispositions sur le capital minimum et sur l’apport minimum total ne sont pas applicables.
 
-<sup>3</sup> En matière de limitation du droit qu’a la société d’acquérir ses pro-pres actions, de réserve générale, d’institution d’un contrôle spécial contre la volonté de l’assemblée générale et d’avis obligatoire en cas de perte en capital, le capital-participation doit être ajouté au capitalactions.
+<sup>3</sup> En matière de limitation du droit qu’a la société d’acquérir ses propres actions, de réserve générale, d’institution d’un contrôle spécial contre la volonté de l’assemblée générale et d’avis obligatoire en cas de perte en capital, le capital-participation doit être ajouté au capital-actions.
 
 <sup>4</sup> L’augmentation autorisée ou conditionnelle du capital-actions et du capital-participation ne doit pas dépasser en tout la moitié de la somme du capital-actions et du capital-participation existants.
 
@@ -8873,23 +8912,23 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 [^art_656b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Statut juridique du participant
+###### III. Statut juridique du participant
 
 ###### 1. En général
 
-###### Art. 656c [^art_656c-1] <a id="art-656c"></a>
+###### Art. 656*c*[^art_656c-1] <a id="art-656c"></a>
 
 <sup>1</sup> Le participant n’a ni le droit de vote ni, dans la mesure où les statuts n’en disposent pas autrement, aucun des droits qui s’y rapportent.
 
 <sup>2</sup> Sont considérés comme droits qui se rapportent au droit de vote, le droit de faire convoquer l’assemblée générale, le droit d’y prendre part, le droit d’obtenir des renseignements, le droit de consulter les documents et le droit de faire des propositions.
 
-<sup>3</sup> Si les statuts ne leur accordent pas le droit d’obtenir des renseignements ou de consulter les documents, ou le droit de proposer l’institution d’un contrôle spécial (art. 697a et s.), les participants peuvent adresser une requête écrite à l’assemblée générale visant à obtenir des renseignements ou à consulter les documents ou encore à faire procéder à un contrôle spécial.
+<sup>3</sup> Si les statuts ne leur accordent pas le droit d’obtenir des renseignements ou de consulter les documents, ou le droit de proposer l’institution d’un contrôle spécial (art. 697*a* et s.), les participants peuvent adresser une requête écrite à l’assemblée générale visant à obtenir des renseignements ou à consulter les documents ou encore à faire procéder à un contrôle spécial.
 
 [^art_656c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### 2. Communication de la convocation et des décisions de l’assemblée générale
 
-###### Art. 656d [^art_656d-1] <a id="art-656d"></a>
+###### Art. 656*d*[^art_656d-1] <a id="art-656d"></a>
 
 <sup>1</sup> Sont communiqués aux participants la convocation à l’assemblée générale ainsi que les objets portés à l’ordre du jour et les propositions.
 
@@ -8899,7 +8938,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 ###### 3. Représentation au conseil d’administration
 
-###### Art. 656e[^art_656e-1] <a id="art-656e"></a>
+###### Art. 656*e*[^art_656e-1] <a id="art-656e"></a>
 
 Les statuts peuvent reconnaître aux participants le droit à un représentant au conseil d’administration.
 
@@ -8909,7 +8948,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ###### a. En général
 
-###### Art. 656f [^art_656f-1] <a id="art-656f"></a>
+###### Art. 656*f*[^art_656f-1] <a id="art-656f"></a>
 
 <sup>1</sup> Les statuts ne doivent pas défavoriser les participants par rapport aux actionnaires lors de la répartition du bénéfice résultant du bilan et du produit de liquidation, ainsi que lors de la souscription de nouvelles actions.
 
@@ -8923,7 +8962,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ###### b. Droits de souscription préférentiels
 
-###### Art. 656g[^art_656g-1] <a id="art-656g"></a>
+###### Art. 656*g*[^art_656g-1] <a id="art-656g"></a>
 
 <sup>1</sup> Lors de la création d’un capital-participation, les actionnaires ont le même droit de souscription préférentiel que lors de l’émission d’actions nouvelles.
 
@@ -8933,9 +8972,9 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 [^art_656g-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### M. Bons de jouissance
+##### M. Bons de jouissance
 
-##### Art. 657 [^art_657-1] <a id="art-657"></a>
+###### Art. 657[^art_657-1] <a id="art-657"></a>
 
 <sup>1</sup> Les statuts peuvent prévoir l’attribution de bons de jouissance à des personnes liées à la société par des mises de fonds antérieures, à des actionnaires, des créanciers, des travailleurs ou à des personnes liées à la société à un titre analogue. Ils doivent indiquer le nombre des bons de jouissance émis et le contenu des droits qui leur sont attachés.
 
@@ -8949,15 +8988,15 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 [^art_657-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### Art. 658 [^art_658-1] <a id="art-658"></a>
+###### Art. 658[^art_658-1] <a id="art-658"></a>
 
 [^art_658-1]: Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-#### N. Acquisition par la société de ses propres actions
+##### N. Acquisition par la société de ses propres actions
 
-##### I. Limitations
+###### I. Limitations
 
-###### Art. 659 [^art_659-1] <a id="art-659"></a>
+###### Art. 659[^art_659-1] <a id="art-659"></a>
 
 <sup>1</sup> La société ne peut acquérir ses propres actions que si elle dispose librement d’une part de ses fonds propres équivalant au montant de la dépense nécessaire et si la valeur nominale de l’ensemble de ces actions ne dépasse pas dix pour cent du capital-actions.
 
@@ -8965,9 +9004,9 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 [^art_659-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Conséquences de l’acquisition
+###### II. Conséquences de l’acquisition
 
-###### Art. 659a [^art_659a-1] <a id="art-659a"></a>
+###### Art. 659*a*[^art_659a-1] <a id="art-659a"></a>
 
 <sup>1</sup> Le droit de vote lié aux actions propres et les droits qui leur sont attachés sont suspendus.
 
@@ -8975,9 +9014,9 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 [^art_659a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Acquisition par des filiales
+###### III. Acquisition par des filiales
 
-###### Art. 659b[^art_659b-1] <a id="art-659b"></a>
+###### Art. 659*b*[^art_659b-1] <a id="art-659b"></a>
 
 <sup>1</sup> Si une société détient une participation majoritaire dans des filiales, l’acquisition de ses actions par ces filiales est soumise aux mêmes limitations et a les mêmes conséquences que l’acquisition par la société de ses propres actions.
 
@@ -8987,11 +9026,11 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 [^art_659b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-### Chapitre II: Droits et obligations des actionnaires
+#### Chapitre II: Droits et obligations des actionnaires
 
-#### A. Droit au bénéfice et liquidation
+##### A. Droit au bénéfice et liquidation
 
-##### I. En général
+###### I. En général
 
 ###### Art. 660[^art_660-1] <a id="art-660"></a>
 
@@ -9003,15 +9042,15 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 [^art_660-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Calcul de ces parts
+###### II. Calcul de ces parts
 
 ###### Art. 661 <a id="art-661"></a>
 
-Sauf disposition contraire des statuts, les parts de bénéfice et de liquidation sont calculées en proportion des versements opérés au capitalactions.
+Sauf disposition contraire des statuts, les parts de bénéfice et de liquidation sont calculées en proportion des versements opérés au capital-actions.
 
-#### B. Rapport annuel
+##### B. Rapport annuel
 
-##### I. En général
+###### I. En général
 
 ###### 1. Eléments constitutifs
 
@@ -9025,7 +9064,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 ###### 2. Etablissement régulier des comptes annuels
 
-###### Art. 662a [^art_662a-1] <a id="art-662a"></a>
+###### Art. 662*a*[^art_662a-1] <a id="art-662a"></a>
 
 <sup>1</sup> Les comptes annuels sont dressés conformément aux principes régissant l’établissement régulier des comptes, de manière à donner un aperçu aussi sûr que possible du patrimoine et des résultats de la société. Ils contiennent les chiffres de l’exercice précédent.
 
@@ -9034,7 +9073,8 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 - 1. L’intégralité des comptes annuels;
 - 2. La clarté et le caractère essentiel des informations;
 - 3. La prudence;
-- 4. Le principe de continuation de l’exploitation; 5. La continuité dans la présentation et l’évaluation;
+- 4. Le principe de continuation de l’exploitation;
+- 5. La continuité dans la présentation et l’évaluation;
 - 6. L’interdiction de la compensation entre actifs et passifs, ainsi qu’entre charges et produits.
 
 <sup>3</sup> Des dérogations aux principes de la continuation de l’exploitation, de la continuité dans la présentation et l’évaluation et de l’interdiction de la compensation sont admissibles si elles sont fondées. Elles seront exposées dans l’annexe.
@@ -9043,13 +9083,13 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 [^art_662a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Compte de profits et pertes; structure minimale
+###### II. Compte de profits et pertes; structure minimale
 
-###### Art. 663 [^art_663-1] <a id="art-663"></a>
+###### Art. 663[^art_663-1] <a id="art-663"></a>
 
 <sup>1</sup> Dans le compte de profits et pertes figurent les produits et les charges d’exploitation, hors exploitation et exceptionnels.
 
-<sup>2</sup> Les produits comprennent le chiffre d’affaires résultant des ventes et des prestations de services, les produits financiers et les bénéfices pro-venant de l’aliénation d’actifs immobilisés, présentés séparément.
+<sup>2</sup> Les produits comprennent le chiffre d’affaires résultant des ventes et des prestations de services, les produits financiers et les bénéfices provenant de l’aliénation d’actifs immobilisés, présentés séparément.
 
 <sup>3</sup> Les charges comprennent les charges de matières et de marchandises, les frais de personnel, les charges financières et les charges d’amortissement, présentées séparément.
 
@@ -9057,9 +9097,9 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 [^art_663-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Bilan; structure minimale
+###### III. Bilan; structure minimale
 
-###### Art. 663a [^art_663a-1] <a id="art-663a"></a>
+###### Art. 663*a*[^art_663a-1] <a id="art-663a"></a>
 
 <sup>1</sup> Le bilan fait état de l’actif circulant et de l’actif immobilisé, des fonds étrangers et des fonds propres.
 
@@ -9067,13 +9107,13 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 <sup>3</sup> Les fonds étrangers se subdivisent en dettes sur achats et prestations de services, autres dettes à court terme, dettes à long terme et provisions pour risques et charges; les fonds propres en capital-actions, réserves légales et autres réserves, et en bénéfice résultant du bilan.
 
-<sup>4</sup> Sont également indiqués séparément la part non libérée du capitalactions, le montant global des participations, des créances et des dettes envers d’autres sociétés du groupe ou envers les actionnaires qui détiennent une participation dans la société, les comptes de régularisation et le déficit résultant du bilan.
+<sup>4</sup> Sont également indiqués séparément la part non libérée du capital-actions, le montant global des participations, des créances et des dettes envers d’autres sociétés du groupe ou envers les actionnaires qui détiennent une participation dans la société, les comptes de régularisation et le déficit résultant du bilan.
 
 [^art_663a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### IV. Annexe
+###### IV. Annexe
 
-###### Art. 663b [^art_663b-1] <a id="art-663b"></a>
+###### Art. 663*b*[^art_663b-1] <a id="art-663b"></a>
 
 L’annexe contient les informations suivantes:
 
@@ -9092,20 +9132,20 @@ L’annexe contient les informations suivantes:
 
 [^art_663b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### V. Participations dans les sociétés publiques
+###### V. Participations dans les sociétés publiques
 
-###### Art. 663c [^art_663c-1] <a id="art-663c"></a>
+###### Art. 663*c*[^art_663c-1] <a id="art-663c"></a>
 
-<sup>1</sup> Les sociétés dont les actions [^art_663c-2] sont cotées en bourse sont tenues d’indiquer dans l’annexe au bilan les actionnaires importants et leurs participations pour autant qu’elles en aient connaissance ou doivent en avoir connaissance.
+<sup>1</sup> Les sociétés dont les actions[^art_663c-2] sont cotées en bourse sont tenues d’indiquer dans l’annexe au bilan les actionnaires importants et leurs participations pour autant qu’elles en aient connaissance ou doivent en avoir connaissance.
 
-<sup>2</sup> Sont réputés actionnaires importants, les actionnaires et les groupes d’actionnaires liés par des conventions de vote, dont la participation dépasse 5 pour cent de l’ensemble des voix. Si une limite inférieure en pour-cent de la propriété en actions nominatives (art. 685d, 1<sup>er</sup> al.) est fixée par les statuts, cette limite est déterminante pour l’obligation de publier.
+<sup>2</sup> Sont réputés actionnaires importants, les actionnaires et les groupes d’actionnaires liés par des conventions de vote, dont la participation dépasse 5 pour cent de l’ensemble des voix. Si une limite inférieure en pour-cent de la propriété en actions nominatives (art. 685*d*, 1er al.) est fixée par les statuts, cette limite est déterminante pour l’obligation de publier.
 
 [^art_663c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_663c-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 
-##### VI. Rapport annuel
+###### VI. Rapport annuel
 
-###### Art. 663d[^art_663d-1] <a id="art-663d"></a>
+###### Art. 663*d*[^art_663d-1] <a id="art-663d"></a>
 
 <sup>1</sup> Le rapport annuel de gestion expose la marche des affaires ainsi que la situation économique et financière de la société.
 
@@ -9113,13 +9153,13 @@ L’annexe contient les informations suivantes:
 
 [^art_663d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### VII. Comptes de groupe
+###### VII. Comptes de groupe
 
 ###### 1. Etablissement obligatoire
 
-###### Art. 663e[^art_663e-1] <a id="art-663e"></a>
+###### Art. 663*e*[^art_663e-1] <a id="art-663e"></a>
 
-<sup>1</sup> La société qui, par la détention de la majorité des voix ou d’une au-tre manière, réunit avec elle sous une direction unique une ou plusieurs sociétés (groupe de sociétés) doit établir des comptes annuels consolidés (comptes de groupe).
+<sup>1</sup> La société qui, par la détention de la majorité des voix ou d’une autre manière, réunit avec elle sous une direction unique une ou plusieurs sociétés (groupe de sociétés) doit établir des comptes annuels consolidés (comptes de groupe).
 
 <sup>2</sup> La société est libérée de l’obligation de dresser un compte consolidé si, pendant deux exercices consécutifs, deux des grandeurs suivantes ne sont pas dépassées par la société mère et ses filiales:
 
@@ -9138,7 +9178,7 @@ L’annexe contient les informations suivantes:
 
 ###### 2. Filiale mère
 
-###### Art. 663f [^art_663f-1] <a id="art-663f"></a>
+###### Art. 663*f*[^art_663f-1] <a id="art-663f"></a>
 
 <sup>1</sup> Toute société qui est comprise dans le compte consolidé d’une société mère, établi et vérifié selon les dispositions du droit suisse ou d’un droit étranger équivalent, et qui porte le compte consolidé à la connaissance des actionnaires et des créanciers comme ses propres comptes annuels, n’est pas tenue de dresser un compte de groupe particulier.
 
@@ -9148,7 +9188,7 @@ L’annexe contient les informations suivantes:
 
 ###### 3. Etablissement
 
-###### Art. 663g [^art_663g-1] <a id="art-663g"></a>
+###### Art. 663*g*[^art_663g-1] <a id="art-663g"></a>
 
 <sup>1</sup> Les comptes de groupe sont soumis aux principes régissant l’établissement régulier des comptes annuels.
 
@@ -9156,9 +9196,9 @@ L’annexe contient les informations suivantes:
 
 [^art_663g-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1993 (RO 1992 733 785; FF 1983 II 757).
 
-##### VIII. Protection et adaptation
+###### VIII. Protection et adaptation
 
-###### Art. 663h [^art_663h-1] <a id="art-663h"></a>
+###### Art. 663*h*[^art_663h-1] <a id="art-663h"></a>
 
 <sup>1</sup> Dans les comptes annuels, le rapport annuel et les comptes de groupe, on peut omettre les indications qui risquent de causer des préjudices importants à la société ou au groupe. L’organe de révision est informé des motifs de cette omission.
 
@@ -9166,11 +9206,11 @@ L’annexe contient les informations suivantes:
 
 [^art_663h-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### IX. Evaluation
+###### IX. Evaluation
 
 ###### 1. Frais de fondation, d’augmentation du capital et d’organisation
 
-###### Art. 664 [^art_664-1] <a id="art-664"></a>
+###### Art. 664[^art_664-1] <a id="art-664"></a>
 
 Les frais de fondation, d’augmentation du capital-actions et d’organisation qui sont nécessités par la constitution, l’extension ou la transformation de l’entreprise peuvent être portés au bilan. Ils doivent être indiqués séparément et amortis en cinq ans.
 
@@ -9180,7 +9220,7 @@ Les frais de fondation, d’augmentation du capital-actions et d’organisation 
 
 ###### a. En général
 
-###### Art. 665 [^art_665-1] <a id="art-665"></a>
+###### Art. 665[^art_665-1] <a id="art-665"></a>
 
 L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou à son coût de revient, déduction faite des amortissements nécessaires.
 
@@ -9188,7 +9228,7 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 ###### b. Participations
 
-###### Art. 665a [^art_665a-1] <a id="art-665a"></a>
+###### Art. 665*a*[^art_665a-1] <a id="art-665a"></a>
 
 <sup>1</sup> Les participations et autres immobilisations financières font également partie de l’actif immobilisé.
 
@@ -9196,11 +9236,11 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 <sup>3</sup> Les parts donnant droit à 20 pour cent des droits de vote au moins sont considérées comme participation.
 
-[^art_665a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO
+[^art_665a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### 3. Stocks
 
-###### Art. 666 [^art_666-1] <a id="art-666"></a>
+###### Art. 666[^art_666-1] <a id="art-666"></a>
 
 <sup>1</sup> Les matières premières, les produits en cours de fabrication et les produits finis ainsi que les marchandises peuvent être évalués au plus à leur prix d’acquisition ou à leur coût de revient.
 
@@ -9210,7 +9250,7 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 ###### 4. Titres
 
-###### Art. 667 [^art_667-1] <a id="art-667"></a>
+###### Art. 667[^art_667-1] <a id="art-667"></a>
 
 <sup>1</sup> Les titres cotés en bourse peuvent être évalués au plus au cours moyen qu’ils ont enregistré le dernier mois précédant la date du bilan.
 
@@ -9218,13 +9258,13 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 [^art_667-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### Art. 668 [^art_668-1] <a id="art-668"></a>
+###### Art. 668[^art_668-1] <a id="art-668"></a>
 
 [^art_668-1]: Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
 ###### 5. Amortissements, corrections de valeur et provisions pour risques et charges
 
-###### Art. 669 [^art_669-1] <a id="art-669"></a>
+###### Art. 669[^art_669-1] <a id="art-669"></a>
 
 <sup>1</sup> Des amortissements, corrections de valeur et provisions pour risques et charges sont effectués dans la mesure où ils sont nécessaires selon les principes généralement admis dans le commerce. Des provisions pour risques et charges sont notamment constituées pour couvrir les engagements incertains et les risques de pertes sur les affaires en cours.
 
@@ -9246,15 +9286,15 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 [^art_670-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### C. Réserves
+##### C. Réserves
 
-##### I. Réserves légales
+###### I. Réserves légales
 
 ###### 1. Réserve générale
 
 ###### Art. 671[^art_671-1] <a id="art-671"></a>
 
-<sup>1</sup> 5 pour cent du bénéfice de l’exercice sont affectés à la réserve générale jusqu’à ce que celle-ci atteigne 20 pour cent du capital-actions libéré.
+1 5 pour cent du bénéfice de l’exercice sont affectés à la réserve générale jusqu’à ce que celle-ci atteigne 20 pour cent du capital-actions libéré.
 
 <sup>2</sup> Sont aussi affectés à cette réserve, même lorsqu’elle a atteint la limite légale:
 
@@ -9262,9 +9302,9 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 - 2. Le solde des versements opérés sur des actions annulées, diminué de la perte qui aurait été subie sur les actions émises en leur lieu et place;
 - 3. 10 pour cent des montants qui sont répartis comme part de bénéfice après le paiement d’un dividende de 5 pour cent.
 
-<sup>3</sup> Tant que la réserve générale ne dépasse pas la moitié du capital-actions, elle ne peut être employée qu’à couvrir des pertes ou à prendre des mesures permettant à l’entreprise de se maintenir en temps d’ex-ploitation déficitaire, d’éviter le chômage ou d’en atténuer les conséquences.
+<sup>3</sup> Tant que la réserve générale ne dépasse pas la moitié du capital-actions, elle ne peut être employée qu’à couvrir des pertes ou à prendre des mesures permettant à l’entreprise de se maintenir en temps d’exploitation déficitaire, d’éviter le chômage ou d’en atténuer les conséquences.
 
-<sup>4</sup> Les dispositions du 2<sup>e</sup> alinéa, chiffre 3, et 3<sup>e</sup> alinéa, ne sont pas applicables aux sociétés dont le but principal est de prendre des participations dans d’autres entreprises (sociétés holding).
+<sup>4</sup> Les dispositions du 2e alinéa, chiffre 3, et 3e alinéa, ne sont pas applicables aux sociétés dont le but principal est de prendre des participations dans d’autres entreprises (sociétés holding).
 
 <sup>5</sup> Sous réserve des dispositions de droit public, les entreprises de transport concessionnaires ne sont pas tenues de constituer cette réserve.
 
@@ -9274,25 +9314,25 @@ L’actif immobilisé peut être évalué au plus à son prix d’acquisition ou
 
 ###### 2. Réserve pour actions propres
 
-###### Art. 671a [^art_671a-1] <a id="art-671a"></a>
+###### Art. 671*a*[^art_671a-1] <a id="art-671a"></a>
 
-La réserve constituée par la société à raison de la détention de ses pro-pres actions peut être dissoute dans la limite de leur valeur d’acquisition si les actions sont aliénées ou cancellées.
+La réserve constituée par la société à raison de la détention de ses propres actions peut être dissoute dans la limite de leur valeur d’acquisition si les actions sont aliénées ou cancellées.
 
 [^art_671a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
 ###### 3. Réserve de réévaluation
 
-###### Art. 671b [^art_671b-1] <a id="art-671b"></a>
+###### Art. 671*b*[^art_671b-1] <a id="art-671b"></a>
 
 La réserve de réévaluation ne peut être dissoute que par transformation en capital-actions, par amortissement ou par aliénation des actifs réévalués.
 
 [^art_671b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Réserves statutaires
+###### II. Réserves statutaires
 
 ###### 1. En général
 
-###### Art. 672 [^art_672-1] <a id="art-672"></a>
+###### Art. 672[^art_672-1] <a id="art-672"></a>
 
 <sup>1</sup> Les statuts peuvent prescrire que la réserve sera augmentée de montants supérieurs à 5 pour cent du bénéfice de l’exercice et excédera les 20 pour cent légalement fixés du capital-actions libéré.
 
@@ -9302,15 +9342,15 @@ La réserve de réévaluation ne peut être dissoute que par transformation en c
 
 ###### 2. A des fins de prévoyance en faveur de travailleurs
 
-###### Art. 673 [^art_673-1] <a id="art-673"></a>
+###### Art. 673[^art_673-1] <a id="art-673"></a>
 
 Les statuts peuvent aussi prévoir la constitution en particulier de réserves destinées à créer et à soutenir des institutions de prévoyance en faveur des travailleurs de l’entreprise.
 
 [^art_673-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Relations entre dividende et réserves
+###### III. Relations entre dividende et réserves
 
-###### Art. 674 [^art_674-1] <a id="art-674"></a>
+###### Art. 674[^art_674-1] <a id="art-674"></a>
 
 <sup>1</sup> Le dividende ne peut être fixé qu’après que les affectations aux réserves légales et statutaires ont été opérées conformément à la loi et aux statuts.
 
@@ -9319,13 +9359,13 @@ Les statuts peuvent aussi prévoir la constitution en particulier de réserves d
 - 1. Nécessaire à des fins de remplacement;
 - 2. Justifié pour assurer d’une manière durable la prospérité de l’entreprise ou la répartition d’un dividende aussi constant que possible compte tenu des intérêts de tous les actionnaires.
 
-<sup>3</sup> Elle peut aussi, même à défaut de toute disposition statutaire, constituer des réserves sur le bénéfice résultant du bilan, pour créer et soutenir des institutions de prévoyance au profit de travailleurs de l’entre-prise ou des institutions analogues.
+<sup>3</sup> Elle peut aussi, même à défaut de toute disposition statutaire, constituer des réserves sur le bénéfice résultant du bilan, pour créer et soutenir des institutions de prévoyance au profit de travailleurs de l’entreprise ou des institutions analogues.
 
 [^art_674-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### D. Dividendes, intérêts intercalaires et tantièmes
+##### D. Dividendes, intérêts intercalaires et tantièmes
 
-##### I. Dividendes
+###### I. Dividendes
 
 ###### Art. 675 <a id="art-675"></a>
 
@@ -9335,7 +9375,7 @@ Les statuts peuvent aussi prévoir la constitution en particulier de réserves d
 
 [^art_675-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Intérêts intercalaires
+###### II. Intérêts intercalaires
 
 ###### Art. 676 <a id="art-676"></a>
 
@@ -9343,7 +9383,7 @@ Les statuts peuvent aussi prévoir la constitution en particulier de réserves d
 
 <sup>2</sup> Lorsque la société décide, pour étendre le cercle de ses opérations, d’émettre de nouvelles actions, elle peut attribuer à celles-ci un intérêt déterminé, qui est mis à la charge du compte d’installation; cet intérêt n’est consenti que jusqu’à une date exactement fixée et qui ne pourra être postérieure à la mise en exploitation des installations nouvelles.
 
-##### III. Tantièmes
+###### III. Tantièmes
 
 ###### Art. 677[^art_677-1] <a id="art-677"></a>
 
@@ -9351,9 +9391,9 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 [^art_677-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### E. Restitution de prestations
+##### E. Restitution de prestations
 
-##### I. En général
+###### I. En général
 
 ###### Art. 678[^art_678-1] <a id="art-678"></a>
 
@@ -9361,13 +9401,13 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>2</sup> Ils sont également tenus de restituer les autres prestations de la société qui sont en disproportion évidente avec leur contre-prestation et la situation économique de la société.
 
-<sup>3</sup> L’action en restitution appartient à la société et à l’actionnaire; celuici agit en paiement à la société.
+<sup>3</sup> L’action en restitution appartient à la société et à l’actionnaire; celui-ci agit en paiement à la société.
 
 <sup>4</sup> L’obligation de restitution se prescrit par cinq ans à compter de la réception de la prestation.
 
 [^art_678-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Tantièmes en cas de faillite
+###### II. Tantièmes en cas de faillite
 
 ###### Art. 679[^art_679-1] <a id="art-679"></a>
 
@@ -9377,9 +9417,9 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 [^art_679-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### F. Versements des actionnaires
+##### F. Versements des actionnaires
 
-##### I. Objet
+###### I. Objet
 
 ###### Art. 680 <a id="art-680"></a>
 
@@ -9387,7 +9427,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>2</sup> Ils n’ont pas le droit de réclamer la restitution de leurs versements.
 
-##### II. Effets de la demeure
+###### II. Effets de la demeure
 
 ###### 1. Aux termes de la loi et des statuts
 
@@ -9395,7 +9435,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>1</sup> Les actionnaires qui ne libèrent pas leurs actions en temps utile doivent des intérêts moratoires.
 
-<sup>2</sup> Le conseil d’administration peut déclarer en outre qu’ils sont déchus des droits résultant de leur souscription et que leurs versements sont acquis à la société, et émettre des actions nouvelles en lieu et place de celles qui ont été ainsi annulées. Si les titres déjà émis ne sont pas restitués, l’annulation sera publiée dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts.
+<sup>2</sup> Le conseil d’administration peut déclarer en outre qu’ils sont déchus des droits résultant de leur souscription et que leurs versements sont acquis à la société, et émettre des actions nouvelles en lieu et place de celles qui ont été ainsi annulées. Si les titres déjà émis ne sont pas restitués, l’annulation sera publiée dans la *Feuille offi**cielle suisse du commerce* et, au surplus, en la forme prévue par les statuts.
 
 <sup>3</sup> Les statuts peuvent aussi frapper d’une peine conventionnelle les actionnaires en demeure.
 
@@ -9403,15 +9443,15 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ###### Art. 682 <a id="art-682"></a>
 
-<sup>1</sup> Si le conseil d’administration se propose de déclarer les actionnaires en demeure déchus de leurs droits de souscripteurs ou de leur réclamer l’exécution de la clause pénale prévue par les statuts, elle doit publier au moins trois fois des appels de versements dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts, en leur impartissant un nouveau délai d’un mois au moins à compter de la dernière publication. La déchéance ne peut être prononcée et l’application de la clause pénale ne peut être exigée que si l’actionnaire ne paie pas non plus dans le nouveau délai.
+<sup>1</sup> Si le conseil d’administration se propose de déclarer les actionnaires en demeure déchus de leurs droits de souscripteurs ou de leur réclamer l’exécution de la clause pénale prévue par les statuts, elle doit publier au moins trois fois des appels de versements dans la *Feuille officielle suisse du commerce* et, au surplus, en la forme prévue par les statuts, en leur impartissant un nouveau délai d’un mois au moins à compter de la dernière publication. La déchéance ne peut être prononcée et l’application de la clause pénale ne peut être exigée que si l’actionnaire ne paie pas non plus dans le nouveau délai.
 
 <sup>2</sup> Pour les titres nominatifs, la sommation a lieu par un avis adressé sous pli recommandé aux actionnaires inscrits sur le registre des actions. Dans ce cas, le nouveau délai court à partir de la réception de l’avis.
 
 <sup>3</sup> L’actionnaire en demeure est tenu, envers la société, du montant qui n’est pas couvert par les prestations du nouvel actionnaire.
 
-#### G. Emission et transfert
+##### G. Emission et transfert
 
-##### I. Actions au porteur
+###### I. Actions au porteur
 
 ###### Art. 683 <a id="art-683"></a>
 
@@ -9419,7 +9459,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>2</sup> Les titres émis auparavant sont nuls. Demeure réservé l’action en dommages-intérêts.
 
-##### II. Actions nominatives
+###### II. Actions nominatives
 
 ###### Art. 684[^art_684-1] <a id="art-684"></a>
 
@@ -9429,9 +9469,9 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 [^art_684-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### H. Restriction à la transmissibilité
+##### H. Restriction à la transmissibilité
 
-##### I. Restriction légale
+###### I. Restriction légale
 
 ###### Art. 685[^art_685-1] <a id="art-685"></a>
 
@@ -9441,11 +9481,11 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 [^art_685-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Restriction statutaire
+###### II. Restriction statutaire
 
 ###### 1. Principes
 
-###### Art. 685a[^art_685a-1] <a id="art-685a"></a>
+###### Art. 685*a*[^art_685a-1] <a id="art-685a"></a>
 
 <sup>1</sup> Les statuts peuvent prescrire que le transfert des actions nominatives est subordonné à l’approbation de la société.
 
@@ -9459,7 +9499,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ###### a. Motifs de refus
 
-###### Art. 685b[^art_685b-1] <a id="art-685b"></a>
+###### Art. 685*b*[^art_685b-1] <a id="art-685b"></a>
 
 <sup>1</sup> La société peut refuser son approbation en invoquant un juste motif prévu par les statuts ou en offrant à l’aliénateur de reprendre les actions pour son propre compte, pour le compte d’autres actionnaires ou pour celui de tiers, à leur valeur réelle au moment de la requête.
 
@@ -9467,7 +9507,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>3</sup> La société peut en outre refuser l’inscription au registre des actions si l’acquéreur n’a pas expressément déclaré qu’il reprenait les actions en son propre nom et pour son propre compte.
 
-<sup>4</sup> Si les actions ont été acquises par succession, partage successoral, en vertu du régime matrimonial ou dans une procédure d’exécution forcée, la société ne peut refuser son approbation que si elle offre à l’acquéreur de reprendre les actions en cause à leur valeur réelle.
+<sup>4</sup> Si les actions ont été acquises par succession, partage successoral, <br>en vertu du régime matrimonial ou dans une procédure d’exécution forcée, la société ne peut refuser son approbation que si elle offre à l’acquéreur de reprendre les actions en cause à leur valeur réelle.
 
 <sup>5</sup> L’acquéreur peut demander que le juge du siège de la société détermine la valeur réelle. La société supporte les frais d’évaluation.
 
@@ -9479,7 +9519,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ###### b. Effets
 
-###### Art. 685c[^art_685c-1] <a id="art-685c"></a>
+###### Art. 685*c*[^art_685c-1] <a id="art-685c"></a>
 
 <sup>1</sup> Tant que l’approbation nécessaire au transfert des actions n’est pas donnée, la propriété des actions et tous les droits en découlant restent à l’aliénateur.
 
@@ -9493,7 +9533,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ###### a. Conditions de refus
 
-###### Art. 685d[^art_685d-1] <a id="art-685d"></a>
+###### Art. 685*d*[^art_685d-1] <a id="art-685d"></a>
 
 <sup>1</sup> La société ne peut refuser comme actionnaire l’acquéreur d’actions nominatives cotées en bourse que si les statuts prévoient une limite en pour-cent des actions nominatives jusqu’à laquelle un acquéreur doit être reconnu comme actionnaire, et que cette limite est dépassée.
 
@@ -9506,7 +9546,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ###### b. Obligation d’annoncer
 
-###### Art. 685e[^art_685e-1] <a id="art-685e"></a>
+###### Art. 685*e*[^art_685e-1] <a id="art-685e"></a>
 
 Si des actions nominatives cotées en bourse sont vendues en bourse, la banque de l’aliénateur annonce immédiatement à la société le nom du vendeur et le nombre d’actions vendues.
 
@@ -9514,7 +9554,7 @@ Si des actions nominatives cotées en bourse sont vendues en bourse, la banque d
 
 ###### c. Transfert du droit
 
-###### Art. 685f [^art_685f-1] <a id="art-685f"></a>
+###### Art. 685*f*[^art_685f-1] <a id="art-685f"></a>
 
 <sup>1</sup> Si des actions nominatives cotées en bourse sont acquises en bourse, les droits passent à l’acquéreur du fait de leur transfert. Si des actions nominatives cotées en bourse sont acquises hors bourse, les droits passent à l’acquéreur dès que celui-ci a déposé auprès de la société une demande de reconnaissance comme actionnaire.
 
@@ -9528,7 +9568,7 @@ Si des actions nominatives cotées en bourse sont vendues en bourse, la banque d
 
 ###### d. Délai de refus
 
-###### Art. 685g[^art_685g-1] <a id="art-685g"></a>
+###### Art. 685*g*[^art_685g-1] <a id="art-685g"></a>
 
 Si la société ne refuse pas la reconnaissance de l’acquéreur dans les 20 jours, celui-ci est réputé reconnu comme actionnaire.
 
@@ -9552,15 +9592,13 @@ Si la société ne refuse pas la reconnaissance de l’acquéreur dans les 20 jo
 
 ###### b. Radiation
 
-###### Art. 686a[^art_686a-1] <a id="art-686a"></a>
+###### Art. 686*a*[^art_686a-1] <a id="art-686a"></a>
 
 La société peut, après avoir entendu la personne concernée, biffer les inscriptions au registre des actions lorsque celles-ci ont été faites sur la base d’informations fausses données par l’acquéreur. Celui-ci doit en être immédiatement informé.
 
 [^art_686a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 5. Actions nominatives non entièrement libérées[^5_actions_nominatives_non_entièrement_li-1]
-
-[^5_actions_nominatives_non_entièrement_li-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 5. Actions nominatives non entièrement libérées
 
 ###### Art. 687 <a id="art-687"></a>
 
@@ -9572,7 +9610,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 <sup>4</sup> Tant que des actions nominatives ne sont pas libérées à concurrence de leur valeur nominale, le montant versé doit être indiqué sur le titre.
 
-##### III. Certificats intérimaires
+###### III. Certificats intérimaires
 
 ###### Art. 688 <a id="art-688"></a>
 
@@ -9582,9 +9620,9 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 <sup>3</sup> Pour les actions nominatives, les certificats intérimaires doivent être nominatifs. Le transfert est régi par les dispositions applicables à ces actions.
 
-#### J. Droits sociaux inhérents à la qualité d’actionnaire
+##### J. Droits sociaux inhérents à la qualité d’actionnaire
 
-##### I. Participation à l’assemblée générale
+###### I. Participation à l’assemblée générale
 
 ###### 1. Principe
 
@@ -9598,7 +9636,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 ###### 2. Légitimation à l’égard de la société
 
-###### Art. 689a[^art_689a-1] <a id="art-689a"></a>
+###### Art. 689*a*[^art_689a-1] <a id="art-689a"></a>
 
 <sup>1</sup> Peut exercer les droits sociaux liés à l’action nominative quiconque y est habilité par son inscription au registre des actions ou par les pouvoirs écrits reçus de l’actionnaire.
 
@@ -9610,7 +9648,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 ###### a. En général
 
-###### Art. 689b[^art_689b-1] <a id="art-689b"></a>
+###### Art. 689*b*[^art_689b-1] <a id="art-689b"></a>
 
 <sup>1</sup> Quiconque exerce des droits sociaux en qualité de représentant est tenu de suivre les instructions du représenté.
 
@@ -9620,7 +9658,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 ###### b. Par un membre d’un organe de la société
 
-###### Art. 689c[^art_689c-1] <a id="art-689c"></a>
+###### Art. 689*c*[^art_689c-1] <a id="art-689c"></a>
 
 Si la société propose aux actionnaires de les faire représenter à une assemblée générale par un membre de ses organes ou par une autre personne dépendant d’elle, elle doit aussi désigner une personne indépendante que les actionnaires puissent charger de les représenter.
 
@@ -9628,7 +9666,7 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 ###### c. Par un dépositaire
 
-###### Art. 689d[^art_689d-1] <a id="art-689d"></a>
+###### Art. 689*d*[^art_689d-1] <a id="art-689d"></a>
 
 <sup>1</sup> Pour exercer les droits sociaux liés aux actions reçues en dépôt, le représentant dépositaire demande des instructions au déposant avant chaque assemblée générale, pour exercer son droit de vote.
 
@@ -9641,7 +9679,7 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 ###### d. Communication
 
-###### Art. 689e[^art_689e-1] <a id="art-689e"></a>
+###### Art. 689*e*[^art_689e-1] <a id="art-689e"></a>
 
 <sup>1</sup> Les organes, les représentants indépendants et les représentants dépositaires communiquent à la société le nombre, l’espèce, la valeur nominale et la catégorie des actions qu’ils représentent. A défaut de ces informations, les décisions de l’assemblée générale sont annulables aux mêmes conditions qu’en cas de participation sans droit à l’assemblée générale.
 
@@ -9649,9 +9687,7 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 [^art_689e-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### 4. S’il y a plusieurs ayants droit[^4_s_il_y_a_plusieurs_ayants_droit-1]
-
-[^4_s_il_y_a_plusieurs_ayants_droit-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+###### 4. S’il y a plusieurs ayants droit
 
 ###### Art. 690 <a id="art-690"></a>
 
@@ -9659,7 +9695,7 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 <sup>2</sup> L’action grevée d’un droit d’usufruit est représentée par l’usufruitier; celui-ci est responsable envers le propriétaire s’il ne prend pas ses intérêts en équitable considération.
 
-##### II. Participation sans droit à l’assemblée générale
+###### II. Participation sans droit à l’assemblée générale
 
 ###### Art. 691 <a id="art-691"></a>
 
@@ -9669,7 +9705,7 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 <sup>3</sup> Lorsque des personnes qui n’ont pas le droit de participer à l’assemblée générale coopèrent à l’une de ses décisions, chaque actionnaire peut l’attaquer en justice, même faute de toute protestation préalable, à moins que la preuve ne soit faite que cette coopération n’a exercé aucune influence sur la décision prise.
 
-##### III. Droit de vote à l’assemblée générale
+###### III. Droit de vote à l’assemblée générale
 
 ###### 1. Principe
 
@@ -9687,14 +9723,14 @@ Si la société propose aux actionnaires de les faire représenter à une assemb
 
 <sup>1</sup> Les statuts peuvent déclarer que le droit de vote sera exercé proportionnellement au nombre des actions de chaque actionnaire sans égard à leur valeur nominale, de telle sorte que chaque action donne droit à une voix.
 
-<sup>2</sup> Dans ce cas, des actions de valeur nominale inférieure à d’autres actions de la société ne peuvent être émises que comme actions nominatives et doivent être intégralement libérées. La valeur nominale des autres actions ne peut pas être plus de dix fois supérieure à celle des actions à droit de vote privilégié. [^art_693-1]
+<sup>2</sup> Dans ce cas, des actions de valeur nominale inférieure à d’autres actions de la société ne peuvent être émises que comme actions nominatives et doivent être intégralement libérées. La valeur nominale des autres actions ne peut pas être plus de dix fois supérieure à celle des actions à droit de vote privilégié.[^art_693-1]
 
 <sup>3</sup> La détermination du droit de vote proportionnellement au nombre d’actions ne s’applique pas lorsqu’il s’agit de:
 
 - 1. Désigner l’organe de révision;
 - 2. Désigner les experts chargés de vérifier tout ou une partie de la gestion;
 - 3. Décider l’institution d’un contrôle spécial;
-- 4. Décider l’ouverture d’une action en responsabilité. [^art_693-2]
+- 4. Décider l’ouverture d’une action en responsabilité.[^art_693-2]
 
 [^art_693-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_693-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
@@ -9713,15 +9749,15 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>2</sup> Cette défense ne s’applique pas aux réviseurs.
 
-##### IV. Droits de contrôle des actionnaires
+###### IV. Droits de contrôle des actionnaires
 
 ###### 1. Communication du rapport de gestion
 
-###### Art. 696 [^art_696-1] <a id="art-696"></a>
+###### Art. 696[^art_696-1] <a id="art-696"></a>
 
 <sup>1</sup> Le rapport de gestion et le rapport de révision sont mis à la disposition des actionnaires au siège de la société, au plus tard 20 jours avant l’assemblée générale ordinaire. Chaque actionnaire peut exiger qu’un exemplaire de ces documents lui soit délivré dans les meilleurs délais.
 
-<sup>2</sup> Les titulaires d’actions nominatives en sont informés par une communication écrite, les titulaires d’actions au porteur par une publication dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts.
+<sup>2</sup> Les titulaires d’actions nominatives en sont informés par une communication écrite, les titulaires d’actions au porteur par une publication dans la *Feuille officielle suisse du commerce* et, au surplus, en la forme prévue par les statuts.
 
 <sup>3</sup> Tout actionnaire peut encore, dans l’année qui suit l’assemblée générale, se faire délivrer par la société le rapport de gestion dans la forme approuvée par l’assemblée générale ainsi que le rapport de révision.
 
@@ -9729,7 +9765,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### 2. Renseignements et consultation
 
-###### Art. 697 [^art_697-1] <a id="art-697"></a>
+###### Art. 697[^art_697-1] <a id="art-697"></a>
 
 <sup>1</sup> Lors de l’assemblée générale, tout actionnaire peut demander des renseignements au conseil d’administration sur les affaires de la société et à l’organe de révision sur l’exécution et le résultat de sa vérification.
 
@@ -9741,11 +9777,11 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 [^art_697-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### V. Droit à l’institution d’un contrôle spécial
+###### V. Droit à l’institution d’un contrôle spécial
 
 ###### 1. Avec l’accord de l’assemblée générale
 
-###### Art. 697a [^art_697a-1] <a id="art-697a"></a>
+###### Art. 697*a*[^art_697a-1] <a id="art-697a"></a>
 
 <sup>1</sup> Tout actionnaire peut proposer à l’assemblée générale l’institution d’un contrôle spécial afin d’élucider des faits déterminés, si cela est nécessaire à l’exercice de ses droits et s’il a déjà usé de son droit à être renseigné ou à consulter les pièces.
 
@@ -9755,7 +9791,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### 2. En cas de refus de l’assemblée générale
 
-###### Art. 697b [^art_697b-1] <a id="art-697b"></a>
+###### Art. 697*b*[^art_697b-1] <a id="art-697b"></a>
 
 <sup>1</sup> Si l’assemblée générale ne donne pas suite à la proposition, des actionnaires représentant 10 pour cent au moins du capital-actions ou des actions d’une valeur nominale de 2 millions de francs peuvent, dans les trois mois, demander au juge la désignation d’un contrôleur spécial.
 
@@ -9765,7 +9801,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### 3. Désignation
 
-###### Art. 697c [^art_697c-1] <a id="art-697c"></a>
+###### Art. 697*c*[^art_697c-1] <a id="art-697c"></a>
 
 <sup>1</sup> Le juge statue après avoir entendu la société et la personne qui a requis le contrôle spécial à l’assemblée générale.
 
@@ -9777,7 +9813,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### 4. Activité
 
-###### Art. 697d [^art_697d-1] <a id="art-697d"></a>
+###### Art. 697*d*[^art_697d-1] <a id="art-697d"></a>
 
 <sup>1</sup> Le contrôle spécial doit être effectué dans un délai utile sans perturber inutilement la marche des affaires.
 
@@ -9791,7 +9827,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### 5. Rapport
 
-###### Art. 697e [^art_697e-1] <a id="art-697e"></a>
+###### Art. 697*e*[^art_697e-1] <a id="art-697e"></a>
 
 <sup>1</sup> Le contrôleur spécial rend compte du résultat de son contrôle de manière détaillée, tout en sauvegardant le secret des affaires. Il présente son rapport au juge.
 
@@ -9803,7 +9839,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### 6. Délibération et communication
 
-###### Art. 697f [^art_697f-1] <a id="art-697f"></a>
+###### Art. 697*f*[^art_697f-1] <a id="art-697f"></a>
 
 <sup>1</sup> Le conseil d’administration soumet le rapport et les prises de position à l’assemblée générale suivante.
 
@@ -9813,7 +9849,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ###### 7. Frais
 
-###### Art. 697g [^art_697g-1] <a id="art-697g"></a>
+###### Art. 697*g*[^art_697g-1] <a id="art-697g"></a>
 
 <sup>1</sup> Si le juge agrée la requête tendant à désigner un contrôleur spécial, il met l’avance et les frais à la charge de la société. Si des circonstances particulières le justifient, il peut mettre tout ou partie des frais à la charge des requérants.
 
@@ -9821,24 +9857,26 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 [^art_697g-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### K. Publication des comptes annuels et des comptes de groupe
+##### K. Publication des comptes annuels et des comptes de groupe
 
-##### Art. 697h [^art_697h-1] <a id="art-697h"></a>
+###### Art. 697*h*[^art_697h-1] <a id="art-697h"></a>
 
-<sup>1</sup> Après leur approbation par l’assemblée générale, les comptes annuels et les comptes de groupe, accompagnés des rapports des réviseurs, sont publiés dans la Feuille officielle suisse du commerce ou délivrés en un exemplaire et à ses frais à toute personne qui en fait la demande dans l’année qui suit l’approbation, si:
+<sup>1</sup> Après leur approbation par l’assemblée générale, les comptes annuels et les comptes de groupe, accompagnés des rapports des réviseurs, sont publiés dans la *Feuille officielle suisse du commerce* ou délivrés en un exemplaire et à ses frais à toute personne qui en fait la demande dans l’année qui suit l’approbation, si:
 
 - 1. La société est débitrice d’un emprunt par obligations;
 - 2. Les actions de la société sont cotées en bourse.
 
-<sup>2</sup> Les autres sociétés anonymes autorisent les créanciers qui ont un intérêt digne de protection à consulter les comptes annuels, les comptes de groupe et les rapports des réviseurs. En cas de litige, le juge tranche.
+<sup>2</sup> Les autres sociétés anonymes autorisent les créanciers qui ont un <br>intérêt digne de protection à consulter les comptes annuels, les comptes de groupe et les rapports des réviseurs. En cas de litige, le juge tranche.
 
 [^art_697h-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-### Chapitre III: Organisation de la société A. Assemblée générale
+#### Chapitre III: Organisation de la société
 
-#### I. Ses pouvoirs
+##### A. Assemblée générale
 
-##### Art. 698 <a id="art-698"></a>
+###### I. Ses pouvoirs
+
+###### Art. 698 <a id="art-698"></a>
 
 <sup>1</sup> L’assemblée générale des actionnaires est le pouvoir suprême de la société.
 
@@ -9849,13 +9887,13 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 - 3. D’approuver le rapport annuel et les comptes de groupe;
 - 4. D’approuver les comptes annuels et de déterminer l’emploi du bénéfice résultant du bilan, en particulier de fixer le dividende et les tantièmes;
 - 5. De donner décharge aux membres du conseil d’administration;
-- 6. De prendre toutes les décisions qui lui sont réservées par la loi ou les statuts. [^art_698-1]
+- 6. De prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^art_698-1]
 
 [^art_698-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### II. Convocation et inscription à l’ordre du jour
+###### II. Convocation et inscription à l’ordre du jour
 
-##### 1. Droit et obligation[^1_droit_et_obligation-1]
+###### 1. Droit et obligation[^1_droit_et_obligation-1]
 
 [^1_droit_et_obligation-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -9865,13 +9903,13 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>2</sup> L’assemblée générale ordinaire a lieu chaque année dans les six mois qui suivent la clôture de l’exercice; des assemblées générales extraordinaires sont convoquées aussi souvent qu’il est nécessaire.
 
-<sup>3</sup> Un ou plusieurs actionnaires représentant ensemble 10 pour cent au moins du capital-actions peuvent aussi requérir la convocation de l’assemblée générale. Des actionnaires qui représentent des actions totalisant une valeur nominale de 1 million de francs peuvent requérir l’inscription d’un objet à l’ordre du jour. La convocation et l’inscription d’un objet à l’ordre du jour doivent être requises par écrit en indiquant les objets de discussion et les propositions. [^art_699-1]
+<sup>3</sup> Un ou plusieurs actionnaires représentant ensemble 10 pour cent au moins du capital-actions peuvent aussi requérir la convocation de l’assemblée générale. Des actionnaires qui représentent des actions totalisant une valeur nominale de 1 million de francs peuvent requérir l’inscription d’un objet à l’ordre du jour. La convocation et l’inscription d’un objet à l’ordre du jour doivent être requises par écrit en indiquant les objets de discussion et les propositions.[^art_699-1]
 
 <sup>4</sup> Si le conseil d’administration ne donne pas suite à cette requête dans un délai convenable, la convocation est ordonnée par le juge, à la demande des requérants.
 
 [^art_699-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 2. Mode de convocation
+###### 2. Mode de convocation
 
 ###### Art. 700[^art_700-1] <a id="art-700"></a>
 
@@ -9885,7 +9923,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 [^art_700-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 3. Réunion de tous les actionnaires
+###### 3. Réunion de tous les actionnaires
 
 ###### Art. 701 <a id="art-701"></a>
 
@@ -9893,9 +9931,9 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>2</sup> Aussi longtemps qu’ils sont présents, cette assemblée a le droit de délibérer et de statuer valablement sur tous les objets qui sont du ressort de l’assemblée générale.
 
-#### III. Mesures préparatoires; procès-verbal
+###### III. Mesures préparatoires; procès-verbal
 
-##### Art. 702[^art_702-1] <a id="art-702"></a>
+###### Art. 702[^art_702-1] <a id="art-702"></a>
 
 <sup>1</sup> Le conseil d’administration prend les mesures nécessaires pour constater le droit de vote des actionnaires.
 
@@ -9910,9 +9948,9 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 [^art_702-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### IV. Décisions et élections
+###### IV. Décisions et élections
 
-##### 1. En général[^1_en_général-1]
+###### 1. En général[^1_en_général-1]
 
 [^1_en_général-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -9920,7 +9958,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 Si la loi ou les statuts n’en disposent pas autrement, l’assemblée générale prend ses décisions et procède aux élections à la majorité absolue des voix attribuées aux actions représentées.
 
-##### 2. Décisions importantes
+###### 2. Décisions importantes
 
 ###### Art. 704[^art_704-1] <a id="art-704"></a>
 
@@ -9930,30 +9968,28 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 - 2. L’introduction d’actions à droit de vote privilégié;
 - 3. La restriction de la transmissibilité des actions nominatives;
 - 4. L’augmentation autorisée ou conditionnelle du capital-actions;
-- 5. L’augmentation du capital-actions au moyen des fonds pro-pres, contre apport en nature ou en vue d’une reprise de biens et l’octroi d’avantages particuliers;
+- 5. L’augmentation du capital-actions au moyen des fonds propres, contre apport en nature ou en vue d’une reprise de biens et l’octroi d’avantages particuliers;
 - 6. La limitation ou la suppression du droit de souscription préférentiel;
 - 7. Le transfert du siège de la société;
 - 8. La dissolution de la société sans liquidation.
 
 <sup>2</sup> Les dispositions statutaires qui prévoient pour la prise de certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées qu’à la majorité prévue.
 
-<sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la Feuille officielle suisse du commerce.
+<sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille of**ficielle suisse du commerce.*
 
 [^art_704-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### V. Droit de révoquer les membres du conseil d’administration et de l’organe de révision[^v_droit_de_révoquer_les_membres_du_conse-1]
+###### V. Droit de révoquer les membres du conseil d’administration et de l’organe de révision
 
-[^v_droit_de_révoquer_les_membres_du_conse-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-
-##### Art. 705 <a id="art-705"></a>
+###### Art. 705 <a id="art-705"></a>
 
 <sup>1</sup> L’assemblée générale peut révoquer les membres du conseil d’administration et les réviseurs, ainsi que tous fondés de procuration et mandataires nommés par elle.
 
 <sup>2</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées.
 
-#### VI. Droit d’attaquer les décisions de l’assemblée générale
+###### VI. Droit d’attaquer les décisions de l’assemblée générale
 
-##### 1. Qualité pour agir et motifs[^1_qualité_pour_agir_et_motifs-1]
+###### 1. Qualité pour agir et motifs[^1_qualité_pour_agir_et_motifs-1]
 
 [^1_qualité_pour_agir_et_motifs-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -9968,16 +10004,16 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 - 3. Entraînent pour les actionnaires une inégalité de traitement ou un préjudice non justifiés par le but de la société;
 - 4. Suppriment le but lucratif de la société sans l’accord de tous les actionnaires.[^art_706-1]
 
-<sup>3</sup> et <sup>4</sup>  ...[^art_706-2]
+<sup>3</sup> et 4 ...[^art_706-2]
 
 <sup>5</sup> Le jugement qui annule une décision de l’assemblée générale est opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
 
 [^art_706-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_706-2]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733, FF 1983 II 757).
 
-##### 2. Procédure
+###### 2. Procédure
 
-###### Art. 706a[^art_706a-1] <a id="art-706a"></a>
+###### Art. 706*a*[^art_706a-1] <a id="art-706a"></a>
 
 <sup>1</sup> L’action s’éteint si elle n’est pas exercée au plus tard dans les deux mois qui suivent l’assemblée générale.
 
@@ -9987,9 +10023,9 @@ Si la loi ou les statuts n’en disposent pas autrement, l’assemblée généra
 
 [^art_706a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### VII. Nullité
+###### VII. Nullité
 
-##### Art. 706b[^art_706b-1] <a id="art-706b"></a>
+###### Art. 706*b*[^art_706b-1] <a id="art-706b"></a>
 
 Sont nulles en particulier les décisions de l’assemblée générale qui:
 
@@ -9999,13 +10035,13 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_706b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-### B. Conseil d’administration[^b_conseil_d_administration317-1]
+##### B. Conseil d’administration[^b_conseil_d_administration-1]
 
-[^b_conseil_d_administration317-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^b_conseil_d_administration-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### I. En général
+###### I. En général
 
-##### 1. Eligibilité [^1_eligibilité-1]
+###### 1. Eligibilité[^1_eligibilité-1]
 
 [^1_eligibilité-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
@@ -10017,7 +10053,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 <sup>3</sup> Lorsqu’une personne morale ou une société commerciale est membre de la société, elle ne peut avoir la qualité de membre du conseil d’administration, mais ses représentants sont éligibles en son lieu et place.
 
-##### 2. Nationalité et domicile
+###### 2. Nationalité et domicile
 
 ###### Art. 708[^art_708-1] <a id="art-708"></a>
 
@@ -10031,7 +10067,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_708-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 3. Représentation de catégories et de groupes d’actionnaires
+###### 3. Représentation de catégories et de groupes d’actionnaires
 
 ###### Art. 709[^art_709-1] <a id="art-709"></a>
 
@@ -10041,7 +10077,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_709-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 4. Durée des fonctions
+###### 4. Durée des fonctions
 
 ###### Art. 710[^art_710-1] <a id="art-710"></a>
 
@@ -10051,7 +10087,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_710-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 5. Radiation d’un membre du conseil d’administration
+###### 5. Radiation d’un membre du conseil d’administration
 
 ###### Art. 711[^art_711-1] <a id="art-711"></a>
 
@@ -10061,9 +10097,9 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_711-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### II. Organisation
+###### II. Organisation
 
-##### 1. Président et secrétaire
+###### 1. Président et secrétaire
 
 ###### Art. 712[^art_712-1] <a id="art-712"></a>
 
@@ -10073,7 +10109,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_712-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 2. Décisions
+###### 2. Décisions
 
 ###### Art. 713[^art_713-1] <a id="art-713"></a>
 
@@ -10085,7 +10121,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 [^art_713-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 3. Décisions nulles
+###### 3. Décisions nulles
 
 ###### Art. 714[^art_714-1] <a id="art-714"></a>
 
@@ -10093,7 +10129,7 @@ Les motifs de nullité des décisions de l’assemblée générale s’appliquen
 
 [^art_714-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 4. Droit à la convocation
+###### 4. Droit à la convocation
 
 ###### Art. 715[^art_715-1] <a id="art-715"></a>
 
@@ -10101,9 +10137,9 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_715-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 5. Droit aux renseignements et à la consultation
+###### 5. Droit aux renseignements et à la consultation
 
-###### Art. 715a[^art_715a-1] <a id="art-715a"></a>
+###### Art. 715*a*[^art_715a-1] <a id="art-715a"></a>
 
 <sup>1</sup> Chaque membre du conseil d’administration a le droit d’obtenir des renseignements sur toutes les affaires de la société.
 
@@ -10119,9 +10155,9 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_715a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### III. Attributions
+###### III. Attributions
 
-##### 1. En général
+###### 1. En général
 
 ###### Art. 716[^art_716-1] <a id="art-716"></a>
 
@@ -10131,9 +10167,9 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_716-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 2. Attributions inaliénables
+###### 2. Attributions inaliénables
 
-###### Art. 716a[^art_716a-1] <a id="art-716a"></a>
+###### Art. 716*a*[^art_716a-1] <a id="art-716a"></a>
 
 <sup>1</sup> Le conseil d’administration a les attributions intransmissibles et inaliénables suivantes:
 
@@ -10142,16 +10178,17 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 - 3. Fixer les principes de la comptabilité et du contrôle financier ainsi que le plan financier pour autant que celui-ci soit nécessaire à la gestion de la société;
 - 4. Nommer et révoquer les personnes chargées de la gestion et de la représentation;
 - 5. Exercer la haute surveillance sur les personnes chargées de la gestion pour s’assurer notamment qu’elles observent la loi, les statuts, les règlements et les instructions données;
-- 6. Etablir le rapport de gestion[^art_716a-2], préparer l’assemblée générale et exécuter ses décisions; 7. Informer le juge en cas de surendettement.
+- 6. Etablir le rapport de gestion[^art_716a-2], préparer l’assemblée générale et exécuter ses décisions;
+- 7. Informer le juge en cas de surendettement.
 
 <sup>2</sup> Le conseil d’administration peut répartir entre ses membres, pris individuellement ou groupés en comités, la charge de préparer et d’exécuter ses décisions ou de surveiller certaines affaires. Il veille à ce que ses membres soient convenablement informés.
 
 [^art_716a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_716a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 
-##### 3. Délégation de la gestion
+###### 3. Délégation de la gestion
 
-###### Art. 716b[^art_716b-1] <a id="art-716b"></a>
+###### Art. 716*b*[^art_716b-1] <a id="art-716b"></a>
 
 <sup>1</sup> Les statuts peuvent autoriser le conseil d’administration à déléguer tout ou partie de la gestion à un ou plusieurs de ses membres ou à des tiers conformément au règlement d’organisation.
 
@@ -10161,9 +10198,9 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_716b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### IV. Devoirs de diligence et de fidélité
+###### IV. Devoirs de diligence et de fidélité
 
-##### Art. 717[^art_717-1] <a id="art-717"></a>
+###### Art. 717[^art_717-1] <a id="art-717"></a>
 
 <sup>1</sup> Les membres du conseil d’administration, de même que les tiers qui s’occupent de la gestion, exercent leurs attributions avec toute la diligence nécessaire et veillent fidèlement aux intérêts de la société.
 
@@ -10171,9 +10208,9 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_717-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### V. Représentation
+###### V. Représentation
 
-##### 1. En général
+###### 1. En général
 
 ###### Art. 718[^art_718-1] <a id="art-718"></a>
 
@@ -10185,9 +10222,9 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_718-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 2. Etendue et limitation
+###### 2. Etendue et limitation
 
-###### Art. 718a[^art_718a-1] <a id="art-718a"></a>
+###### Art. 718*a*[^art_718a-1] <a id="art-718a"></a>
 
 <sup>1</sup> Les personnes autorisées à représenter la société ont le droit d’accomplir au nom de celle-ci tous les actes que peut impliquer le but social.
 
@@ -10195,19 +10232,19 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 [^art_718a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 3. Signature
+###### 3. Signature
 
 ###### Art. 719 <a id="art-719"></a>
 
 Les personnes autorisées à représenter la société signent en ajoutant leur signature personnelle à la raison sociale.
 
-##### 4. Inscription
+###### 4. Inscription
 
 ###### Art. 720 <a id="art-720"></a>
 
 Le conseil d’administration est tenue de communiquer au préposé au registre du commerce, en vue de leur inscription, les noms des personnes qui ont le droit de représenter la société, en produisant la copie certifiée conforme du document qui leur confère ce droit. Elles apposent leur signature en présence du fonctionnaire préposé au registre ou la lui remettent dûment légalisée.
 
-##### 5. Fondés de procuration et mandataires commerciaux
+###### 5. Fondés de procuration et mandataires commerciaux
 
 ###### Art. 721[^art_721-1] <a id="art-721"></a>
 
@@ -10215,21 +10252,21 @@ Le conseil d’administration peut nommer des fondés de procuration et d’autr
 
 [^art_721-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### VI. Responsabilité pour les or-
+###### VI. Responsabilité pour les organes
 
-##### Art. 722[^art_722-1] <a id="art-722"></a>
+###### Art. 722[^art_722-1] <a id="art-722"></a>
 
 La société répond des actes illicites commis dans la gestion de ses affaires par une personne autorisée à la gérer ou à la représenter.
 
 [^art_722-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### Art. 723 et 724[^art_723-1] <a id="art-723"></a>
+###### Art. 723 et 724[^art_723-1] <a id="art-723"></a>
 
 [^art_723-1]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-#### VII. Perte de capital et surendettement
+###### VII. Perte de capital et surendettement
 
-##### 1. Avis obligatoires
+###### 1. Avis obligatoires
 
 ###### Art. 725[^art_725-1] <a id="art-725"></a>
 
@@ -10239,16 +10276,11 @@ La société répond des actes illicites commis dans la gestion de ses affaires 
 
 [^art_725-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 2. Ouverture ou ajournement de la faillite
+###### 2. Ouverture ou ajournement de la faillite
 
-###### Art. 725a[^art_725a-1] <a id="art-725a"></a>
+###### Art. 725*a*[^art_725a-1] <a id="art-725a"></a>
 
-<sup>1</sup> Au vu de l’avis, le juge déclare la faillite. Il peut l’ajourner, à la re-
-
-| quête | du | conseil | d’administration | ou | d’un | créancier, | si |
-|---|---|---|---|---|---|---|---|
-
-l’assainissement de la société paraît possible; dans ce cas, il prend les mesures propres à la conservation de l’actif social.
+<sup>1</sup> Au vu de l’avis, le juge déclare la faillite. Il peut l’ajourner, à la requête du conseil d’administration ou d’un créancier, si l’assainissement de la société paraît possible; dans ce cas, il prend les mesures propres à la conservation de l’actif social.
 
 <sup>2</sup> Le juge peut désigner un curateur et soit priver le conseil d’administration de son pouvoir de disposition soit subordonner ses décisions à l’accord du curateur. Il définit en détail les attributions de celui-ci.
 
@@ -10256,11 +10288,9 @@ l’assainissement de la société paraît possible; dans ce cas, il prend les m
 
 [^art_725a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### VIII. Révocation et suspension[^viii_révocation_et_suspension-1]
+###### VIII. Révocation et suspension
 
-[^viii_révocation_et_suspension-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
-
-##### Art. 726 <a id="art-726"></a>
+###### Art. 726 <a id="art-726"></a>
 
 <sup>1</sup> Le conseil d’administration peut révoquer en tout temps les comités, délégués, directeurs, ainsi que tous fondés de procuration et mandataires nommés par lui.
 
@@ -10268,13 +10298,13 @@ l’assainissement de la société paraît possible; dans ce cas, il prend les m
 
 <sup>3</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées ou suspendues dans l’exercice de leurs fonctions.
 
-### C. Organe de révision[^c_organe_de_révision341-1]
+##### C. Organe de révision[^c_organe_de_révision-1]
 
-[^c_organe_de_révision341-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
+[^c_organe_de_révision-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### I. Election
+###### I. Election
 
-##### 1. En général
+###### 1. En général
 
 ###### Art. 727[^art_727-1] <a id="art-727"></a>
 
@@ -10284,11 +10314,11 @@ l’assainissement de la société paraît possible; dans ce cas, il prend les m
 
 [^art_727-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 2. Qualifications
+###### 2. Qualifications
 
 ###### a. En général
 
-###### Art. 727a[^art_727a-1] <a id="art-727a"></a>
+###### Art. 727*a*[^art_727a-1] <a id="art-727a"></a>
 
 Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissement de leur tâche auprès de la société soumise à révision.
 
@@ -10296,24 +10326,24 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 ###### b. Qualifications particulières
 
-###### Art. 727b[^art_727b-1] <a id="art-727b"></a>
+###### Art. 727*b*[^art_727b-1] <a id="art-727b"></a>
 
 <sup>1</sup> Les réviseurs doivent posséder des qualifications professionnelles particulières lorsque:
 
 - 1. La société est débitrice d’un emprunt par obligations;
 - 2. Les actions de la société sont cotées en bourse, ou négociées avant bourse, ou
 - 3. Deux des grandeurs suivantes sont dépassées pendant deux exercices consécutifs:
-- a. Total du bilan de 20 millions de francs;
-- b. Chiffre d’affaires de 40 millions de francs;
-- c. Moyenne annuelle de 200 travailleurs.
+  - a. Total du bilan de 20 millions de francs;
+  - b. Chiffre d’affaires de 40 millions de francs;
+  - c. Moyenne annuelle de 200 travailleurs.
 
 <sup>2</sup> Le Conseil fédéral définit les qualifications exigées des réviseurs.
 
 [^art_727b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 3. Indépendance
+###### 3. Indépendance
 
-###### Art. 727c[^art_727c-1] <a id="art-727c"></a>
+###### Art. 727*c*[^art_727c-1] <a id="art-727c"></a>
 
 <sup>1</sup> Les réviseurs doivent être indépendants du conseil d’administration et d’un éventuel actionnaire disposant de la majorité des voix. Ils ne peuvent en particulier être au service de la société soumise à révision ni exécuter pour elle des travaux incompatibles avec leur mandat de vérification.
 
@@ -10321,9 +10351,9 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 [^art_727c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 4. Election d’une société commerciale ou coopérative
+###### 4. Election d’une société commerciale ou coopérative
 
-###### Art. 727d[^art_727d-1] <a id="art-727d"></a>
+###### Art. 727*d*[^art_727d-1] <a id="art-727d"></a>
 
 <sup>1</sup> Les sociétés commerciales ou coopératives sont aussi éligibles à l’organe de révision.
 
@@ -10333,9 +10363,9 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 [^art_727d-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### II. Durée de fonction, démission, révocation et radiation du registre du commerce
+###### II. Durée de fonction, démission, révocation et radiation du registre du commerce
 
-##### Art. 727e[^art_727e-1] <a id="art-727e"></a>
+###### Art. 727*e*[^art_727e-1] <a id="art-727e"></a>
 
 <sup>1</sup> La durée de fonction est de trois ans au plus; elle prend fin lors de l’assemblée générale à laquelle le dernier rapport doit être soumis. La réélection est possible.
 
@@ -10347,9 +10377,9 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 [^art_727e-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### III. Désignation par le juge
+###### III. Désignation par le juge
 
-##### Art. 727f [^art_727f-1] <a id="art-727f"></a>
+###### Art. 727*f*[^art_727f-1] <a id="art-727f"></a>
 
 <sup>1</sup> Lorsque le préposé au registre du commerce apprend que la société n’a pas d’organe de révision, il lui impartit un délai pour régulariser sa situation.
 
@@ -10361,11 +10391,11 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 [^art_727f-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### IV. Attributions
+###### IV. Attributions
 
-##### 1. Vérification
+###### 1. Vérification
 
-###### Art. 728 [^art_728-1] <a id="art-728"></a>
+###### Art. 728[^art_728-1] <a id="art-728"></a>
 
 <sup>1</sup> L’organe de révision vérifie si la comptabilité, les comptes annuels et la proposition concernant l’emploi du bénéfice résultant du bilan sont conformes à la loi et aux statuts.
 
@@ -10373,9 +10403,9 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 [^art_728-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 2. Rapport
+###### 2. Rapport
 
-###### Art. 729 [^art_729-1] <a id="art-729"></a>
+###### Art. 729[^art_729-1] <a id="art-729"></a>
 
 <sup>1</sup> L’organe de révision présente à l’assemblée générale un rapport écrit sur le résultat de sa vérification. Il recommande l’approbation des comptes annuels avec ou sans réserves, ou leur renvoi au conseil d’administration.
 
@@ -10383,17 +10413,17 @@ Les réviseurs doivent avoir les qualifications nécessaires à l’accomplissem
 
 [^art_729-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 3. Rapport explicatif
+###### 3. Rapport explicatif
 
-###### Art. 729a[^art_729a-1] <a id="art-729a"></a>
+###### Art. 729*a*[^art_729a-1] <a id="art-729a"></a>
 
 Pour les sociétés soumises à la vérification de réviseurs particulièrement qualifiés, l’organe de révision présente au conseil d’administration un rapport, dans lequel il commente l’exécution et le résultat de sa vérification.
 
 [^art_729a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 4. Avis obligatoires
+###### 4. Avis obligatoires
 
-###### Art. 729b[^art_729b-1] <a id="art-729b"></a>
+###### Art. 729*b*[^art_729b-1] <a id="art-729b"></a>
 
 <sup>1</sup> Si, au cours de sa vérification, l’organe de révision constate des violations de la loi ou des statuts, il en avertit par écrit le conseil d’administration et dans les cas graves également l’assemblée générale.
 
@@ -10401,19 +10431,19 @@ Pour les sociétés soumises à la vérification de réviseurs particulièrement
 
 [^art_729b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 5. Conditions relatives aux décisions de l’assemblée générale
+###### 5. Conditions relatives aux décisions de l’assemblée générale
 
-###### Art. 729c[^art_729c-1] <a id="art-729c"></a>
+###### Art. 729*c*[^art_729c-1] <a id="art-729c"></a>
 
 <sup>1</sup> L’assemblée générale ne peut approuver les comptes annuels ni décider de l’emploi du bénéfice résultant du bilan que si un rapport de révision lui est soumis et si un réviseur est présent.
 
-<sup>2</sup> Les décisions visées au 1e<sup>r</sup> alinéa sont nulles si aucun rapport n’est présenté et annulables si aucun réviseur n’est présent.
+<sup>2</sup> Les décisions visées au 1er alinéa sont nulles si aucun rapport n’est présenté et annulables si aucun réviseur n’est présent.
 
 <sup>3</sup> L’assemblée générale peut renoncer à la présence d’un réviseur par une décision prise à l’unanimité.
 
 [^art_729c-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### 6. Sauvegarde du secret des affaires; discrétion
+###### 6. Sauvegarde du secret des affaires; discrétion
 
 ###### Art. 730[^art_730-1] <a id="art-730"></a>
 
@@ -10423,9 +10453,9 @@ Pour les sociétés soumises à la vérification de réviseurs particulièrement
 
 [^art_730-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### V. Dispositions particulières
+###### V. Dispositions particulières
 
-##### Art. 731[^art_731-1] <a id="art-731"></a>
+###### Art. 731[^art_731-1] <a id="art-731"></a>
 
 <sup>1</sup> Les statuts et l’assemblée générale peuvent régler l’organisation de l’organe de révision de manière plus détaillée et étendre ses attributions. Ils ne peuvent toutefois confier à cet organe des attributions du conseil d’administration ou des attributions qui compromettraient son indépendance.
 
@@ -10433,9 +10463,9 @@ Pour les sociétés soumises à la vérification de réviseurs particulièrement
 
 [^art_731-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### VI. Vérification des comptes de groupe
+###### VI. Vérification des comptes de groupe
 
-##### Art. 731a[^art_731a-1] <a id="art-731a"></a>
+###### Art. 731*a*[^art_731a-1] <a id="art-731a"></a>
 
 <sup>1</sup> Si la société doit établir des comptes de groupe, un réviseur particulièrement qualifié vérifie s’ils sont conformes à la loi et aux règles de consolidation.
 
@@ -10443,48 +10473,48 @@ Pour les sociétés soumises à la vérification de réviseurs particulièrement
 
 [^art_731a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-### Chapitre IV: Réduction du capital-actions
+#### Chapitre IV: Réduction du capital-actions
 
-#### A. Décision de réduction
+##### A. Décision de réduction
 
-##### Art. 732 <a id="art-732"></a>
+###### Art. 732 <a id="art-732"></a>
 
-<sup>1</sup> Lorsqu’une société se propose de réduire son capital-actions sans remplacer simultanément le montant de la réduction par du capitalactions nouveau à verser entièrement, l’assemblée générale doit modifier les statuts.
+<sup>1</sup> Lorsqu’une société se propose de réduire son capital-actions sans remplacer simultanément le montant de la réduction par du capital-actions nouveau à verser entièrement, l’assemblée générale doit modifier les statuts.
 
 <sup>2</sup> L’assemblée générale ne peut décider la réduction du capital-actions que si un rapport de révision spécial constate que les créances sont entièrement couvertes par le capital-actions réduit. Le rapport de révision doit être établi par un réviseur particulièrement qualifié. Celui-ci doit être présent à l’assemblée générale qui prend la décision.[^art_732-1]
 
 <sup>3</sup> La décision constate le résultat du rapport de révision et indique de quelle façon doit être effectuée la réduction du capital-actions.
 
-<sup>4</sup> Tout gain comptable qui pourrait résulter de la réduction du capitalactions devra être affecté exclusivement aux amortissements.
+<sup>4</sup> Tout gain comptable qui pourrait résulter de la réduction du capital-actions devra être affecté exclusivement aux amortissements.
 
 <sup>5</sup> Le capital-actions ne peut en aucun cas être ramené à une somme inférieure à 100 000 francs.[^art_732-2]
 
 [^art_732-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_732-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### B. Avis aux créanciers
+##### B. Avis aux créanciers
 
-##### Art. 733 <a id="art-733"></a>
+###### Art. 733 <a id="art-733"></a>
 
-Lorsque l’assemblée générale a décidé de réduire le capital-actions, le conseil d’administration publie la décision trois fois dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts et elle avise les créanciers que, dans les deux mois qui suivront la troisième publication dans la Feuille officielle suisse du commerce, ils pourront produire leurs créances et exiger d’être désintéressés ou garantis.
+Lorsque l’assemblée générale a décidé de réduire le capital-actions, le conseil d’administration publie la décision trois fois dans la *Feuille of**ficielle suisse du com**merce* et, au surplus, en la forme prévue par les statuts et elle avise les créanciers que, dans les deux mois qui suivront la troisième publication dans la *Feuille offi**cielle suisse du commerce,* ils pourront produire leurs créances et exiger d’être désintéressés ou garantis.
 
-#### C. Opération de réduction
+##### C. Opération de réduction
 
-##### Art. 734 <a id="art-734"></a>
+###### Art. 734 <a id="art-734"></a>
 
 La réduction du capital-actions ne peut être opérée qu’après que le délai imparti aux créanciers est expiré et que les créanciers annoncés ont été désintéressés ou garantis, et ne peut être inscrite qu’après qu’il a été constaté par un acte authentique que les prescriptions du présent chapitre ont été observées. Le rapport spécial de révision sera annexé à l’acte authentique.
 
-#### D. Réduction en cas de bilan déficitaire
+##### D. Réduction en cas de bilan déficitaire
 
-##### Art. 735 <a id="art-735"></a>
+###### Art. 735 <a id="art-735"></a>
 
 Si, pour supprimer un excédent passif constaté au bilan et résultant de pertes, la société réduit le capital-actions d’un montant qui ne dépasse pas la diminution, le conseil d’administration peut se passer d’aviser les créanciers et de les désintéresser ou de les garantir.
 
-### Chapitre V: Dissolution de la société
+#### Chapitre V: Dissolution de la société
 
-#### A. Dissolution en général
+##### A. Dissolution en général
 
-##### I. Causes
+###### I. Causes
 
 ###### Art. 736 <a id="art-736"></a>
 
@@ -10493,12 +10523,12 @@ La société est dissoute:
 - 1. En conformité des statuts;
 - 2. Par une décision de l’assemblée générale constatée en la forme authentique;
 - 3. Par l’ouverture de la faillite;
-- 4.[^art_736-1]Par un jugement, lorsque des actionnaires représentant ensemble 10 pour cent au moins du capital-actions requièrent la dissolution pour de justes motifs. En lieu et place, le juge peut adopter une autre solution adaptée aux circonstances et acceptable pour les intéressés;
+- 4. [^art_736-1] Par un jugement, lorsque des actionnaires représentant ensemble 10 pour cent au moins du capital-actions requièrent la dissolution pour de justes motifs. En lieu et place, le juge peut adopter une autre solution adaptée aux circonstances et acceptable pour les intéressés;
 - 5. Pour les autres motifs prévus par la loi.
 
 [^art_736-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Inscription au registre du commerce
+###### II. Inscription au registre du commerce
 
 ###### Art. 737[^art_737-1] <a id="art-737"></a>
 
@@ -10506,15 +10536,15 @@ Sauf le cas de faillite ou de décision judiciaire, la dissolution est inscrite 
 
 [^art_737-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Conséquences
+###### III. Conséquences
 
 ###### Art. 738 <a id="art-738"></a>
 
 La société dissoute entre en liquidation, sauf en cas de fusion, de reprise par une corporation de droit public ou de transformation en société à responsabilité limitée.
 
-#### B. Dissolution avec liquidation
+##### B. Dissolution avec liquidation
 
-##### I. La société pen-
+###### I. La société pendant sa liquidation. Compétence
 
 ###### Art. 739 <a id="art-739"></a>
 
@@ -10522,7 +10552,7 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de reprise pa
 
 <sup>2</sup> Pendant la liquidation, les pouvoirs des organes sociaux sont restreints aux actes qui sont nécessaires à cette opération et qui, de par leur nature, ne sont point du ressort des liquidateurs.
 
-##### II. Désignation et révocation des liquidateurs
+###### II. Désignation et révocation des liquidateurs
 
 ###### 1. Désignation[^1_désignation-1]
 
@@ -10553,7 +10583,7 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de reprise pa
 
 [^art_741-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Objet de la liquidation
+###### III. Objet de la liquidation
 
 ###### 1. Bilan. Appel aux créanciers
 
@@ -10561,7 +10591,7 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de reprise pa
 
 <sup>1</sup> Les liquidateurs dressent un bilan lors de leur entrée en fonction.
 
-<sup>2</sup> A cet effet, les créanciers sont informés de la dissolution de la société et sommés de faire connaître leurs réclamations, ceux qui sont mentionnés dans les livres ou connus autrement, par avis spécial, ceux qui sont inconnus ou dont le domicile est ignoré, par publication dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts.
+<sup>2</sup> A cet effet, les créanciers sont informés de la dissolution de la société et sommés de faire connaître leurs réclamations, ceux qui sont mentionnés dans les livres ou connus autrement, par avis spécial, ceux qui sont inconnus ou dont le domicile est ignoré, par publication dans la *Feuille officielle suisse du commerce* et, au surplus, en la forme prévue par les statuts.
 
 ###### 2. Autres obligations
 
@@ -10600,21 +10630,21 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de reprise pa
 [^art_745-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_745-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### IV. Radiation au registre du commerce
+###### IV. Radiation au registre du commerce
 
 ###### Art. 746 <a id="art-746"></a>
 
 Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le préposé au registre du commerce que la raison sociale est éteinte.
 
-##### V. Conservation des livres de la société
+###### V. Conservation des livres de la société
 
 ###### Art. 747 <a id="art-747"></a>
 
 Les livres de la société dissoute sont conservés pendant dix ans en un lieu sûr, désigné par les liquidateurs ou, si ces derniers ne peuvent s’entendre, par le préposé au registre du commerce.
 
-#### C. Dissolution sans liquidation
+##### C. Dissolution sans liquidation
 
-##### I. Fusion
+###### I. Fusion
 
 ###### 1. Reprise d’une société anonyme par une autre société de même espèce
 
@@ -10654,7 +10684,7 @@ Lorsqu’une société anonyme est dissoute par le fait qu’une autre société
 
 <sup>2</sup> Sont d’ailleurs applicables par analogie les règles relatives à la reprise d’une société anonyme par une autre société de même espèce.
 
-##### II. Reprise par une corporation
+###### II. Reprise par une corporation de droit public
 
 ###### Art. 751 <a id="art-751"></a>
 
@@ -10664,11 +10694,11 @@ Lorsqu’une société anonyme est dissoute par le fait qu’une autre société
 
 <sup>3</sup> Dès cette inscription, le transfert de l’actif et du passif est accompli, et la raison sociale de la société doit être radiée.
 
-### Chapitre VI: Responsabilité
+#### Chapitre VI: Responsabilité
 
-#### A. Responsabilité
+##### A. Responsabilité
 
-##### I. Pour le prospectus d’émission
+###### I. Pour le prospectus d’émission
 
 ###### Art. 752[^art_752-1] <a id="art-752"></a>
 
@@ -10676,7 +10706,7 @@ Ceux qui, lors de la fondation d’une société ou d’une émission d’action
 
 [^art_752-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Dans les actes de fondation
+###### II. Dans les actes de fondation
 
 ###### Art. 753[^art_753-1] <a id="art-753"></a>
 
@@ -10684,11 +10714,11 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 
 - 1. En indiquant de manière inexacte ou trompeuse, en dissimulant ou en déguisant, intentionnellement ou par négligence, des apports en nature, des reprises de biens ou des avantages particuliers accordés à des actionnaires ou à d’autres personnes, dans les statuts, dans un rapport de fondation ou d’augmentation de capital-actions, ou en agissant de quelque autre manière illégale lors de l’approbation d’une telle mesure;
 - 2. En faisant inscrire, intentionnellement ou par négligence, la société au registre du commerce au vu d’une attestation ou de quelque autre document qui renfermerait des indications inexactes;
-- 3. En concourant sciemment à ce que soient acceptées des sous-criptions émanant de personnes insolvables.
+- 3. En concourant sciemment à ce que soient acceptées des souscriptions émanant de personnes insolvables.
 
 [^art_753-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### III. Dans l’administration, la gestion et la liquidation
+###### III. Dans l’administration, la gestion et la liquidation
 
 ###### Art. 754[^art_754-1] <a id="art-754"></a>
 
@@ -10698,7 +10728,7 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 
 [^art_754-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### IV. Dans la révision
+###### IV. Dans la révision
 
 ###### Art. 755[^art_755-1] <a id="art-755"></a>
 
@@ -10706,9 +10736,9 @@ Toutes les personnes qui s’occupent de la vérification des comptes annuels et
 
 [^art_755-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### B. Dommage subi par la société
+##### B. Dommage subi par la société
 
-##### I. Prétentions hors faillite
+###### I. Prétentions hors faillite
 
 ###### Art. 756[^art_756-1] <a id="art-756"></a>
 
@@ -10718,7 +10748,7 @@ Toutes les personnes qui s’occupent de la vérification des comptes annuels et
 
 [^art_756-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-##### II. Prétentions dans la faillite
+###### II. Prétentions dans la faillite
 
 ###### Art. 757[^art_757-1] <a id="art-757"></a>
 
@@ -10731,19 +10761,19 @@ Toutes les personnes qui s’occupent de la vérification des comptes annuels et
 [^art_757-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_757-2]: RS 281.1
 
-##### III. Effet de la décharge
+###### III. Effet de la décharge
 
 ###### Art. 758[^art_758-1] <a id="art-758"></a>
 
-<sup>1</sup> Pour les faits révélés, la décharge donnée par l’assemblée générale est opposable à la société et à l’actionnaire qui a adhéré à la décharge ou qui a acquis les actions postérieurement en connaissance de celleci.
+<sup>1</sup> Pour les faits révélés, la décharge donnée par l’assemblée générale est opposable à la société et à l’actionnaire qui a adhéré à la décharge ou qui a acquis les actions postérieurement en connaissance de celle-ci.
 
 <sup>2</sup> Le droit des autres actionnaires d’intenter action s’éteint six mois après la décharge.
 
 [^art_758-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### C. Responsabilité solidaire et action récursoire
+##### C. Responsabilité solidaire et action récursoire
 
-##### Art. 759[^art_759-1] <a id="art-759"></a>
+###### Art. 759[^art_759-1] <a id="art-759"></a>
 
 <sup>1</sup> Si plusieurs personnes répondent d’un même dommage, chacune d’elles est solidairement responsable dans la mesure où le dommage peut lui être imputé personnellement en raison de sa faute et au vu des circonstances.
 
@@ -10753,21 +10783,21 @@ Toutes les personnes qui s’occupent de la vérification des comptes annuels et
 
 [^art_759-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### D. Prescription
+##### D. Prescription
 
-##### Art. 760 <a id="art-760"></a>
+###### Art. 760 <a id="art-760"></a>
 
-<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui pré-cèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage, ainsi que de la personne responsable, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
+<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui précèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage, ainsi que de la personne responsable, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
 
 <sup>2</sup> Si les dommages-intérêts dérivent d’une infraction soumise par les lois pénales à une prescription de plus longue durée, cette prescription s’applique à l’action civile.
+
+#### Chapitre VII: Participation de corporations de droit public
 
 ##### Art. 761[^art_761-1] <a id="art-761"></a>
 
 [^art_761-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
-### Chapitre VII: Participation de corporations de droit public
-
-#### Art. 762 <a id="art-762"></a>
+##### Art. 762 <a id="art-762"></a>
 
 <sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société anonyme, les statuts de la société peuvent lui conférer le droit de déléguer des représentants au sein du conseil d’administration ou de l’organe de révision même si elle n’est pas actionnaire.[^art_762-1]
 
@@ -10780,13 +10810,13 @@ Toutes les personnes qui s’occupent de la vérification des comptes annuels et
 [^art_762-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 [^art_762-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-### Chapitre VIII: Institutions de droit public non soumises à la présente loi
+#### Chapitre VIII: Institutions de droit public non soumises à la présente loi
 
-#### Art. 763 <a id="art-763"></a>
+##### Art. 763 <a id="art-763"></a>
 
 <sup>1</sup> Les dispositions concernant les sociétés anonymes ne sont pas applicables aux sociétés ou établissements tels que banques, caisses d’assurance, entreprises électriques créés par des lois cantonales spéciales et administrés avec le concours des autorités publiques, si le canton est subsidiairement responsable de leurs obligations et encore que la totalité ou une fraction du capital soit divisée en actions et fournie par des particuliers.
 
-<sup>2</sup> Ces dispositions ne sont pas applicables aux sociétés et établissements créés avant le 1e<sup>r</sup> janvier 1883 par des lois cantonales spéciales, et administrés avec le concours d’autorités publiques, alors même que le canton n’est pas subsidiairement responsable de leurs obligations.
+<sup>2</sup> Ces dispositions ne sont pas applicables aux sociétés et établissements créés avant le 1er janvier 1883 par des lois cantonales spéciales, et administrés avec le concours d’autorités publiques, alors même que le canton n’est pas subsidiairement responsable de leurs obligations.
 
 ### Titre vingt-septième: De la société en commandite par actions
 
@@ -10828,7 +10858,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 #### C. Contrôle
 
-##### I. Désignation
+##### I. Désignation et pouvoirs
 
 ###### Art. 768 <a id="art-768"></a>
 
@@ -10864,11 +10894,13 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>2</sup> Lorsqu’un des associés indéfiniment responsables fait usage de ce droit, les autres continuent la société, à moins que les statuts n’en disposent autrement.
 
-### Titre vingt-huitième: De la société à responsabilité limitée Chapitre premier: Dispositions générales
+### Titre vingt-huitième: De la société à responsabilité limitée
 
-#### A. Définition
+#### Chapitre premier: Dispositions générales
 
-##### Art. 772 <a id="art-772"></a>
+##### A. Définition
+
+###### Art. 772 <a id="art-772"></a>
 
 <sup>1</sup> La société à responsabilité limitée est celle que forment deux ou plusieurs personnes ou sociétés commerciales sous une raison sociale et dont le capital est déterminé à l’avance (capital social).
 
@@ -10876,31 +10908,31 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>3</sup> La société peut être fondée pour faire le commerce, exploiter une fabrique ou exercer en la forme commerciale quelque autre industrie, ou encore pour atteindre d’autres buts économiques.
 
-#### B. Capital social
+##### B. Capital social
 
-##### Art. 773 <a id="art-773"></a>
+###### Art. 773 <a id="art-773"></a>
 
 Le capital social ne peut être inférieur à 20 000 francs ni excéder 2 millions de francs.
 
-#### C. Part sociale
+##### C. Part sociale
 
-##### Art. 774 <a id="art-774"></a>
+###### Art. 774 <a id="art-774"></a>
 
 <sup>1</sup> Le montant des parts des divers associés peut être diffèrent, mais il doit être de 1000 francs au moins ou d’un multiple de 1000 francs.
 
 <sup>2</sup> Un associé ne peut posséder plus d’une part. L’associé doit, lors de la fondation de la société, libérer sa part de 50 pour cent au moins par des versements en argent ou par des apports en nature.
 
-#### D. Nombre des associés
+##### D. Nombre des associés
 
-##### Art. 775 <a id="art-775"></a>
+###### Art. 775 <a id="art-775"></a>
 
 <sup>1</sup> La société comptera, lors de sa fondation, au moins deux associés.
 
 <sup>2</sup> Lorsque, dans la suite, il n’en reste plus qu’un ou que la société ne possède plus les organes nécessaires à son fonctionnement, le juge peut, à la requête d’un associé ou d’un créancier, prononcer la dissolution si la société ne rétablit pas la situation légale dans le délai convenable. Lorsque l’action est introduite, le juge peut aussi, à la requête d’une partie, ordonner des mesures provisionnelles.
 
-#### E. Statuts
+##### E. Statuts
 
-##### I. Clauses nécessaires
+###### I. Clauses nécessaires
 
 ###### Art. 776 <a id="art-776"></a>
 
@@ -10911,12 +10943,15 @@ Les statuts doivent contenir des dispositions sur les points suivants:
 - 3. Le montant du capital social, ainsi que de la part de chaque associé;
 - 4. La forme à observer pour les publications de la société.
 
-##### II. Autres clauses
+###### II. Autres clauses
+
+###### 1. En général
 
 ###### Art. 777 <a id="art-777"></a>
 
-Ne sont valables qu’à la condition de figurer dans les statuts les dispositions concernant: 1. La fixation d’un montant supérieur au minimum légal pour la libération des parts sociales, les dérogations aux prescriptions de la loi concernant cette libération, ainsi que la peine conventionnelle due pour retard apporté à la libération;
+Ne sont valables qu’à la condition de figurer dans les statuts les dispositions concernant:
 
+- 1. La fixation d’un montant supérieur au minimum légal pour la libération des parts sociales, les dérogations aux prescriptions de la loi concernant cette libération, ainsi que la peine conventionnelle due pour retard apporté à la libération;
 - 2. L’obligation, pour les associés, de faire, au-delà de leur part sociale, des versements supplémentaires ou d’autres prestations, les précisions concernant ces dernières pouvant être contenues dans un règlement;
 - 3. L’institution du vote par correspondance, ainsi que des dispositions spéciales sur la convocation de l’assemblée des associés et l’invitation à voter par correspondance;
 - 4. Les dérogations aux prescriptions légales sur la détermination du droit de vote de chaque associé dans les assemblées des associés et sur les conditions de validité des décisions de ces dernières;
@@ -10936,9 +10971,9 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>2</sup> Si la société doit reprendre des biens de l’associé ou de tiers, les statuts indiquent la valeur de ces biens, le nom du cédant et la prestation effectuée par la société.
 
-#### F. Fondation
+##### F. Fondation
 
-##### Art. 779 <a id="art-779"></a>
+###### Art. 779 <a id="art-779"></a>
 
 <sup>1</sup> La société est créée par un acte passé en la forme authentique et signé par tous les fondateurs, où ceux-ci déclarent constituer une société à responsabilité limitée et arrêtent le texte des statuts.
 
@@ -10952,9 +10987,9 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>4</sup> Les apports en nature ne valent comme couverture que si la société, dès son inscription sur le registre du commerce, peut en disposer directement comme propriétaire ou a le droit d’en requérir l’inscription sans condition sur le registre foncier.
 
-#### G. Inscription sur le registre du commerce
+##### G. Inscription sur le registre du commerce
 
-##### I. Demande d’inscription
+###### I. Demande d’inscription
 
 ###### Art. 780 <a id="art-780"></a>
 
@@ -10971,7 +11006,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>4</sup> Une expédition certifiée conforme des statuts et l’acte constitutif sont joints à la demande. En outre les requérants doivent prouver que toutes les parts sociales ont été souscrites, que le montant légal ou un montant supérieur fixé par les statuts pour les versements à opérer sur chaque part sociale a été payé ou est couvert par les apports statutaires en nature, et que les versements et les apports sont à la libre disposition de la société.
 
-##### II. Objet de l’inscription
+###### II. Objet de l’inscription
 
 ###### Art. 781 <a id="art-781"></a>
 
@@ -10987,7 +11022,7 @@ Sont inscrits sur le registre du commerce:
 - 8. Le mode de représentation de la société;
 - 9. La forme à observer pour les publications de la société.
 
-##### III. Succursales
+###### III. Succursales
 
 ###### Art. 782 <a id="art-782"></a>
 
@@ -10999,9 +11034,9 @@ Sont inscrits sur le registre du commerce:
 
 [^art_782-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
-#### H. Acquisition de la personnalité
+##### H. Acquisition de la personnalité
 
-##### Art. 783 <a id="art-783"></a>
+###### Art. 783 <a id="art-783"></a>
 
 <sup>1</sup> La société n’acquiert la personnalité que par son inscription sur le registre du commerce.
 
@@ -11009,9 +11044,11 @@ Sont inscrits sur le registre du commerce:
 
 <sup>3</sup> Toutefois, lorsque des obligations expressément contractées au nom de la future société ont été assumées par elle dans les trois mois à dater de son inscription, les personnes qui les ont contractées en sont libérées, et la société demeure seule engagée.
 
-#### J. Modification des statuts
+##### J. Modification des statuts
 
-##### Art. 784 <a id="art-784"></a>
+###### I. Décisions
+
+###### Art. 784 <a id="art-784"></a>
 
 <sup>1</sup> Toute décision de l’assemblée générale qui modifie les statuts doit être l’objet d’un acte authentique.
 
@@ -11019,7 +11056,7 @@ Sont inscrits sur le registre du commerce:
 
 <sup>3</sup> Toutefois, l’assentiment unanime des associés est nécessaire pour que leurs prestations puissent être augmentées ou leur responsabilité étendue.
 
-##### II. Inscription sur le registre du commerce
+###### II. Inscription sur le registre du commerce
 
 ###### Art. 785 <a id="art-785"></a>
 
@@ -11027,7 +11064,7 @@ Sont inscrits sur le registre du commerce:
 
 <sup>2</sup> Elle ne produit d’effet que dès son inscription.
 
-##### III. Augmentation du capital social
+###### III. Augmentation du capital social
 
 ###### 1. Forme
 
@@ -11043,17 +11080,21 @@ Sont inscrits sur le registre du commerce:
 
 Sauf disposition contraire des statuts ou de la décision portant augmentation du capital, chaque associé a le droit de réclamer une augmentation proportionnée à sa part sociale.
 
-##### IV. Réduction du capital social
+###### IV. Réduction du capital social
 
 ###### Art. 788 <a id="art-788"></a>
 
 <sup>1</sup> Le capital social ne peut être réduit à moins de 20 000 francs, ni la valeur de chacune des parts sociales à moins de 1000 francs.
 
-<sup>2</sup> Les règles concernant la réduction du capital d’une société anonyme s’appliquent d’ailleurs par analogie à la société à responsabilité limitée. Toutefois les créanciers doivent être avisés, et les créances pro-duites doivent être payées ou garanties même lorsqu’un excédent passif constaté au bilan et résultant de pertes doit être supprimé par amortissement.
+<sup>2</sup> Les règles concernant la réduction du capital d’une société anonyme s’appliquent d’ailleurs par analogie à la société à responsabilité limitée. Toutefois les créanciers doivent être avisés, et les créances produites doivent être payées ou garanties même lorsqu’un excédent passif constaté au bilan et résultant de pertes doit être supprimé par amortissement.
 
-### Chapitre II: Droits et obligations des associés
+#### Chapitre II: Droits et obligations des associés
 
-#### Art. 789 <a id="art-789"></a>
+##### A. Parts sociales
+
+###### I. En général
+
+###### Art. 789 <a id="art-789"></a>
 
 <sup>1</sup> L’apport à effectuer par chaque associé détermine sa part sociale.
 
@@ -11063,9 +11104,7 @@ Sauf disposition contraire des statuts ou de la décision portant augmentation d
 
 <sup>4</sup> Une part sociale ne peut être constatée par un titre que pour le tout.
 
-#### II. Registre des parts socia-
-
-##### les. Liste des associés
+###### II. Registre des parts sociales. Liste des associés
 
 ###### Art. 790 <a id="art-790"></a>
 
@@ -11077,9 +11116,9 @@ Sauf disposition contraire des statuts ou de la décision portant augmentation d
 
 <sup>4</sup> Les gérants répondent personnellement et solidairement de tout dommage causé par la tenue défectueuse du registre des parts sociales et des listes, ainsi que par les mentions inexactes.
 
-#### III. Transfert
+###### III. Transfert
 
-##### 1. Cession
+###### 1. Cession
 
 ###### Art. 791 <a id="art-791"></a>
 
@@ -11091,7 +11130,7 @@ Sauf disposition contraire des statuts ou de la décision portant augmentation d
 
 <sup>4</sup> La cession et la promesse de cession d’une part sociale ne seront valables que si elles sont constatées par acte authentique.
 
-##### 2. Succession. Régime matrimonial
+###### 2. Succession. Régime matrimonial
 
 ###### Art. 792 <a id="art-792"></a>
 
@@ -11099,9 +11138,9 @@ Sauf disposition contraire des statuts ou de la décision portant augmentation d
 
 <sup>2</sup> Même lorsque les statuts prévoient ce consentement, l’inscription ne peut être refusée que si la part sociale est reprise à sa valeur réelle par un acquéreur que désigne la société.
 
-#### IV. Exécution forcée
+###### IV. Exécution forcée
 
-##### 1. Dénonciation et liquidation de la société
+###### 1. Dénonciation et liquidation de la société
 
 ###### Art. 793 <a id="art-793"></a>
 
@@ -11109,7 +11148,7 @@ Sauf disposition contraire des statuts ou de la décision portant augmentation d
 
 <sup>2</sup> Lorsque la dénonciation a entraîné la dissolution et la liquidation de la société, les liquidateurs doivent remettre à l’administration de la faillite ou à l’office des poursuites la part de liquidation revenant à l’associé poursuivi.
 
-##### 2. Moyens d’éviter la dissolution
+###### 2. Moyens d’éviter la dissolution
 
 ###### Art. 794 <a id="art-794"></a>
 
@@ -11122,31 +11161,31 @@ Sauf disposition contraire des statuts ou de la décision portant augmentation d
 
 <sup>2</sup> Le montant de la reprise et la somme par laquelle les droits de l’associé exclu ont été liquidés doivent être remis à l’administration de la faillite ou à l’office des poursuites.
 
-#### V. Division
+###### V. Division
 
-##### Art. 795 <a id="art-795"></a>
+###### Art. 795 <a id="art-795"></a>
 
 La division d’une part et l’aliénation d’une fraction de part sont permises lorsque les statuts ne l’interdisent point et que les fractions ne sont pas inférieures à 1000 francs. Ces opérations doivent, pour être valables, recueillir le même assentiment et être l’objet de la même inscription que la cession d’une part entière.
 
-#### VI. Acquisition par un coassocié
+###### VI. Acquisition par un coassocié
 
-##### Art. 796 <a id="art-796"></a>
+###### Art. 796 <a id="art-796"></a>
 
 <sup>1</sup> Les dispositions qui régissent le transfert d’une part sociale s’appliquent aussi à l’acquisition par un associé.
 
 <sup>2</sup> La part d’un associé qui acquiert la totalité ou une fraction de la part d’un autre associé est augmentée de la valeur nominale correspondante.
 
-#### VII. Parts indivises entre plusieurs associés
+###### VII. Parts indivises entre plusieurs associés
 
-##### Art. 797 <a id="art-797"></a>
+###### Art. 797 <a id="art-797"></a>
 
 <sup>1</sup> Lorsqu’une part sociale est indivise entre plusieurs associés, ceux-ci doivent désigner un représentant commun.
 
 <sup>2</sup> Tant que cette part n’est pas divisée, ils sont tenus solidairement envers la société des prestations y afférentes.
 
-#### B. Versements
+##### B. Versements
 
-##### I. Obligation et mode de les opérer
+###### I. Obligation et mode de les opérer
 
 ###### Art. 798 <a id="art-798"></a>
 
@@ -11154,11 +11193,9 @@ La division d’une part et l’aliénation d’une fraction de part sont permis
 
 <sup>2</sup> L’obligation de libérer les parts sociales ne peut être l’objet d’une remise ou d’une prorogation qu’en cas de réduction du capital social.
 
-##### II. Demeure
+###### II. Demeure
 
-###### 1. Intérêts mora-
-
-###### toires. Exclusion
+###### 1. Intérêts moratoires. Exclusion
 
 ###### Art. 799 <a id="art-799"></a>
 
@@ -11182,9 +11219,9 @@ La division d’une part et l’aliénation d’une fraction de part sont permis
 
 <sup>2</sup> Cette responsabilité est réglée selon l’ordre des inscriptions, avec droit de recours contre les associés qui précédent. L’un de ceux-ci peut être recherché dès l’instant où l’associé ultérieurement inscrit n’a pas payé dans le mois à compter de la sommation à lui faite.
 
-#### C. Responsabilité des associés
+##### C. Responsabilité des associés
 
-##### Art. 802 <a id="art-802"></a>
+###### Art. 802 <a id="art-802"></a>
 
 <sup>1</sup> Les associés sont tenus solidairement, comme des associés en nom collectif, de toutes les obligations de la société, mais jusqu’à concurrence seulement du montant du capital social inscrit.
 
@@ -11194,21 +11231,21 @@ La division d’une part et l’aliénation d’une fraction de part sont permis
 
 <sup>4</sup> Lorsque la société est dissoute, les liquidateurs ou l’administration de la faillite doivent déterminer les sommes dont sont tenus les divers associés et en exiger le versement.
 
-#### D. Versements supplémentaires
+##### D. Versements supplémentaires
 
-##### Art. 803 <a id="art-803"></a>
+###### Art. 803 <a id="art-803"></a>
 
 <sup>1</sup> Les statuts peuvent obliger les associés à opérer, au-delà de leurs parts sociales, des versements supplémentaires. Ceux-ci ne doivent être affectés qu’à éteindre les pertes ressortant du bilan et ils ne sont pas soumis aux règles concernant le capital social.
 
 <sup>2</sup> Les dispositions des statuts qui exigent ces versements supplémentaires ne sont valables que si elles limitent l’ensemble de ces versements à un montant déterminé ou proportionné au capital social.
 
-<sup>3</sup> Une décision de la société ordonne les versements supplémentaires et ci détermine le montant, qui, sauf disposition contraire, sera pro-portionné aux parts sociales.
+<sup>3</sup> Une décision de la société ordonne les versements supplémentaires et ci détermine le montant, qui, sauf disposition contraire, sera proportionné aux parts sociales.
 
 <sup>4</sup> Les règles concernant la demeure en matière de versement des apports et la réalisation des parts sociales s’appliquent à ces prestations supplémentaires; si un associé est exclu, ceux qui le précèdent ne répondent pas du montant dû à titre de versement supplémentaire.
 
-#### E. Droit aux bénéfices
+##### E. Droit aux bénéfices
 
-##### I. En général
+###### I. En général
 
 ###### Art. 804 <a id="art-804"></a>
 
@@ -11216,13 +11253,13 @@ La division d’une part et l’aliénation d’une fraction de part sont permis
 
 <sup>2</sup> Il ne peut pas être versé d’intérêts sur le capital social; cependant, des intérêts intercalaires peuvent être payés d’après les règles prévues pour la société anonyme.
 
-##### II. Bilan et fonds de réserve
+###### II. Bilan et fonds de réserve
 
 ###### Art. 805 <a id="art-805"></a>
 
 Les règles de la société anonyme en matière de bilan et de fonds de réserve s’appliquent à la société à responsabilité limitée.
 
-##### III. Restitution de parts de bénéfice
+###### III. Restitution de parts de bénéfice
 
 ###### Art. 806 <a id="art-806"></a>
 
@@ -11232,19 +11269,19 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>3</sup> L’action en restitution se prescrit par cinq ans ou, si la perception a eu lieu de bonne foi, par deux ans dès la réception du paiement.
 
-#### F. Acquisition ou nantissement de parts sociales par la société
+##### F. Acquisition ou nantissement de parts sociales par la société
 
-##### Art. 807 <a id="art-807"></a>
+###### Art. 807 <a id="art-807"></a>
 
 <sup>1</sup> Aussi longtemps que les parts sociales ne sont pas entièrement libérées, la société ne peut ni les acquérir ni les recevoir en nantissement, si ce n’est en paiement de créances qui ne résultent pas de la participation consentie par l’associé.
 
 <sup>2</sup> Elle peut acquérir des parts entièrement libérées, mais seulement par un prélèvement d’actifs excédant le capital social.
 
-### Chapitre III: Organisation de la société
+#### Chapitre III: Organisation de la société
 
-#### A. Assemblée des associés
+##### A. Assemblée des associés
 
-##### I. Décisions de la société
+###### I. Décisions de la société
 
 ###### Art. 808 <a id="art-808"></a>
 
@@ -11260,7 +11297,7 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>6</sup> Le droit d’attaquer des décisions de la société est soumis aux règles prescrites pour la société anonyme.
 
-##### II. Convocation
+###### II. Convocation
 
 ###### Art. 809 <a id="art-809"></a>
 
@@ -11274,7 +11311,7 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>5</sup> Tous les associés peuvent, s’il n’y a pas d’opposition, tenir une assemblée des associés sans observer les formes prévues pour sa convocation. Aussi longtemps qu’ils sont présents, cette assemblée a le droit de délibérer et de statuer valablement sur les objets qui sont du ressort de l’assemblée des associés.
 
-##### III. Pouvoirs
+###### III. Pouvoirs
 
 ###### Art. 810 <a id="art-810"></a>
 
@@ -11291,9 +11328,9 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>2</sup> Rentrent aussi dans les pouvoirs de l’assemblée des associés, sauf disposition contraire des statuts, les appels de versements sur les parts sociales, de même que la désignation de fondés de procuration et de mandataires commerciaux pour toutes les affaires de l’entreprise.
 
-#### B. Gestion et représentation
+##### B. Gestion et représentation
 
-##### I. Par les associés
+###### I. Par les associés
 
 ###### Art. 811 <a id="art-811"></a>
 
@@ -11303,7 +11340,7 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>3</sup> Les associés qui entrent dans la société après sa fondation n’ont le droit et l’obligation de gérer et de représenter la société que s’ils leur ont été dévolus par une décision spéciale de la société.
 
-##### II. Par des tiers
+###### II. Par des tiers
 
 ###### Art. 812 <a id="art-812"></a>
 
@@ -11311,7 +11348,7 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>2</sup> Les pouvoirs et la responsabilité de ces personnes sont soumis aux règles prescrites pour les associés gérants.
 
-##### III. Domicile des gérants
+###### III. Domicile des gérants
 
 ###### Art. 813 <a id="art-813"></a>
 
@@ -11319,7 +11356,7 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>2</sup> Lorsque cette règle n’est plus observée, le préposé au registre du commerce impartit à la société un délai pour rétablir la situation légale; si elle ne régularise pas sa situation avant l’expiration du délai, elle est d’office déclarée dissoute.
 
-##### IV. Pouvoirs. Leur restriction et leur retrait
+###### IV. Pouvoirs. Leur restriction et leur retrait
 
 ###### Art. 814 <a id="art-814"></a>
 
@@ -11331,7 +11368,7 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>4</sup> La société répond des actes illicites commis dans la gestion des affaires sociales par une personne autorisée à la gérer ou à la représenter.
 
-##### V. Signature. Inscription
+###### V. Signature. Inscription
 
 ###### Art. 815 <a id="art-815"></a>
 
@@ -11339,13 +11376,13 @@ Les règles de la société anonyme en matière de bilan et de fonds de réserve
 
 <sup>2</sup> Si la société à responsabilité limitée comprend des sociétés commerciales ou des sociétés coopératives qui ont le droit de la représenter, tous les gérants de la société à responsabilité limitée sont inscrits sur le registre du commerce.
 
-##### VI. Fondés de procuration et mandataires commerciaux
+###### VI. Fondés de procuration et mandataires commerciaux
 
 ###### Art. 816 <a id="art-816"></a>
 
 Des fondés de procuration et des mandataires commerciaux pour toutes les affaires de l’entreprise ne peuvent être désignés, sauf disposition contraire des statuts, que par une décision de la société; en revanche, chaque gérant est autorisé à les révoquer.
 
-##### VII. Avis obligatoire en cas de diminution du capital social et d’insolvabilité
+###### VII. Avis obligatoire en cas de diminution du capital social et d’insolvabilité
 
 ###### Art. 817 <a id="art-817"></a>
 
@@ -11353,7 +11390,7 @@ Des fondés de procuration et des mandataires commerciaux pour toutes les affair
 
 <sup>2</sup> Lorsque les associés sont tenus d’opérer des versements supplémentaires et que la société est insolvable, le juge ne doit être informé que si la perte constatée par le bilan n’est pas couverte dans les trois mois.
 
-##### VIII. Prohibition de faire concurrence
+###### VIII. Prohibition de faire concurrence
 
 ###### Art. 818 <a id="art-818"></a>
 
@@ -11361,19 +11398,19 @@ Des fondés de procuration et des mandataires commerciaux pour toutes les affair
 
 <sup>2</sup> Les statuts peuvent étendre cette prohibition à tous les associés.
 
-#### C. Contrôle
+##### C. Contrôle
 
-##### Art. 819 <a id="art-819"></a>
+###### Art. 819 <a id="art-819"></a>
 
 <sup>1</sup> Si le pouvoir de gérer la société n’appartient pas à tous les associés, les associés non gérants ont le même droit de contrôle que les membres de la société simple qui n’ont pas la gestion.
 
 <sup>2</sup> Les statuts peuvent substituer à ce contrôle un organe spécial, qui devra contrôler aussi la tenue du registre des parts sociales. La composition et la mission de cet organe sont régies par les dispositions sur le contrôle de la société anonyme. Chaque associé a les mêmes droits de contrôle que l’actionnaire.
 
-### Chapitre IV: Dissolution et sortie
+#### Chapitre IV: Dissolution et sortie
 
-#### A. Causes de dissolution
+##### A. Causes de dissolution
 
-##### Art. 820 <a id="art-820"></a>
+###### Art. 820 <a id="art-820"></a>
 
 La société est dissoute:
 
@@ -11383,15 +11420,13 @@ La société est dissoute:
 - 4. Par un jugement, lorsqu’un associé demande la dissolution pour de justes motifs;
 - 5. Pour les autres motifs prévus par la loi.
 
-#### B. Inscription sur le registre du commerce
+##### B. Inscription sur le registre du commerce
 
-##### Art. 821 <a id="art-821"></a>
+###### Art. 821 <a id="art-821"></a>
 
 La dissolution qui n’a pas pour cause la faillite est inscrite sur le registre du commerce à la diligence des gérants.
 
-#### C. Droit de
-
-##### sortie. Exclusion par le juge
+##### C. Droit de sortie. Exclusion par le juge
 
 ###### Art. 822 <a id="art-822"></a>
 
@@ -11403,15 +11438,15 @@ La dissolution qui n’a pas pour cause la faillite est inscrite sur le registre
 
 <sup>4</sup> La sortie et l’exclusion n’ont d’effet que si les règles concernant la réduction du capital social sont observées, à moins que l’associé sortant ne soit désintéressé par prélèvement d’actifs excédant le capital social ou que sa part ne soit réalisée conformément aux prescriptions sur la demeure en matière de versements ou reprise par un autre associé.
 
-#### D. Liquidation
+##### D. Liquidation
 
-##### Art. 823 <a id="art-823"></a>
+###### Art. 823 <a id="art-823"></a>
 
 Les règles de la société anonyme s’appliquent par analogie à la nomination et à la révocation des liquidateurs, à la procédure de liquidation, à la radiation de la société au registre du commerce et à la conservation des livres.
 
-#### E. Transformation d’une société anonyme en société du présent titre
+##### E. Transformation d’une société anonyme en société du présent titre
 
-##### I. Conditions
+###### I. Conditions
 
 ###### Art. 824 <a id="art-824"></a>
 
@@ -11421,7 +11456,7 @@ Une société anonyme peut se transformer, sans liquidation, en société à res
 - 2. Les actionnaires seront avisés dans la forme prévue par les statuts qu’ils peuvent participer à la nouvelle société jusqu’à concurrence du montant nominal de leurs actions;
 - 3. Cette participation représentera au moins les deux tiers du capital de l’ancienne société.
 
-##### II. Droits des actionnaires
+###### II. Droits des actionnaires
 
 ###### Art. 825 <a id="art-825"></a>
 
@@ -11429,7 +11464,7 @@ Une société anonyme peut se transformer, sans liquidation, en société à res
 
 <sup>2</sup> Cette part se calcule en conformité d’un bilan qui doit être approuvé dans l’assemblée générale des actionnaires par une majorité des trois quarts au moins du capital social représenté.
 
-##### III. Droits des créanciers
+###### III. Droits des créanciers
 
 ###### Art. 826 <a id="art-826"></a>
 
@@ -11443,31 +11478,33 @@ Une société anonyme peut se transformer, sans liquidation, en société à res
 
 <sup>5</sup> La dissolution de la société est portée, en vue de son inscription, à la connaissance du préposé au registre du commerce. Lorsque les créanciers qui n’acceptent pas la nouvelle société pour débitrice ont été désintéressés ou garantis, le préposé est invité à radier la société.
 
-### Chapitre V: Responsabilité
+#### Chapitre V: Responsabilité
 
-#### Art. 827 <a id="art-827"></a>
+##### Art. 827 <a id="art-827"></a>
 
 La responsabilité des personnes qui ont coopéré à la fondation de la société, des gérants, des contrôleurs et des liquidateurs est soumise aux règles prescrites pour la société anonyme.
 
-### Titre vingt-neuvième: De la société coopérative Chapitre premier: Définition et constitution de la société
+### Titre vingt-neuvième: De la société coopérative
 
-#### A. Société coopérative du droit des obligations
+#### Chapitre premier: Définition et constitution de la société
 
-##### Art. 828 <a id="art-828"></a>
+##### A. Société coopérative du droit des obligations
+
+###### Art. 828 <a id="art-828"></a>
 
 <sup>1</sup> La société coopérative est celle que forment des personnes ou sociétés commerciales d’un nombre variable, organisées corporativement, et qui poursuit principalement le but de favoriser ou de garantir, par une action commune, des intérêts économiques déterminés de ses membres.
 
 <sup>2</sup> La constitution de sociétés coopératives à capital déterminé d’avance est prohibée.
 
-#### B. Sociétés coopératives de droit public
+##### B. Sociétés coopératives de droit public
 
-##### Art. 829 <a id="art-829"></a>
+###### Art. 829 <a id="art-829"></a>
 
 Les communautés de droit public poursuivant un but coopératif sont régies par le droit public de la Confédération et des cantons.
 
-#### C. Constitution
+##### C. Constitution
 
-##### I. Conditions
+###### I. Conditions
 
 ###### 1. En général
 
@@ -11481,9 +11518,9 @@ La société coopérative n’existe que si, après la rédaction des statuts et
 
 <sup>1</sup> Sept membres au moins doivent prendre part à la constitution d’une société coopérative.
 
-<sup>2</sup> Lorsque le nombre des associés tombe au-dessous de ce chiffre ou que la société ne possède pas les organes nécessaires à son fonctionnement, le juge peut, à la requête d’un associé ou d’un créancier, pro-noncer la dissolution si la société ne rétablit pas la situation légale dans un délai convenable. Lorsque l’action est introduite, le juge peut aussi, à la requête d’une partie, ordonner des mesures provisionnelles.
+<sup>2</sup> Lorsque le nombre des associés tombe au-dessous de ce chiffre ou que la société ne possède pas les organes nécessaires à son fonctionnement, le juge peut, à la requête d’un associé ou d’un créancier, prononcer la dissolution si la société ne rétablit pas la situation légale dans un délai convenable. Lorsque l’action est introduite, le juge peut aussi, à la requête d’une partie, ordonner des mesures provisionnelles.
 
-##### II. Statuts
+###### II. Statuts
 
 ###### 1. Clauses nécessaires
 
@@ -11512,7 +11549,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 - 7. L’extension ou la restriction du droit de vote;
 - 8. Le calcul et la destination de l’excédent actif dans le compte d’exercice et en cas de liquidation.
 
-##### III. Assemblée constitutive
+###### III. Assemblée constitutive
 
 ###### Art. 834 <a id="art-834"></a>
 
@@ -11524,7 +11561,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>4</sup> Jusqu’à l’inscription de la société sur le registre du commerce, la qualité d’associé ne peut s’acquérir que par la signature des statuts.
 
-##### IV. Inscription sur le registre du commerce
+###### IV. Inscription sur le registre du commerce
 
 ###### 1. Demande d’inscription
 
@@ -11560,7 +11597,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 [^art_837-1]: Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
-##### V. Acquisition de la personnalité
+###### V. Acquisition de la personnalité
 
 ###### Art. 838 <a id="art-838"></a>
 
@@ -11570,19 +11607,19 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>3</sup> Toutefois, lorsque des obligations expressément contractées au nom de la future société ont été assumées par elle dans les trois mois à dater de son inscription, les personnes qui les ont contractées en sont libérées, et la société demeure seule engagée.
 
-### Chapitre II: Acquisition de la qualité d’associé
+#### Chapitre II: Acquisition de la qualité d’associé
 
-#### A. En principe
+##### A. En principe
 
-##### Art. 839 <a id="art-839"></a>
+###### Art. 839 <a id="art-839"></a>
 
 <sup>1</sup> La société peut en tout temps recevoir de nouveaux membres.
 
-<sup>2</sup> Les statuts peuvent, sous réserve de ce qui est prescrit quant au nombre variable des associés, régler les conditions particulières de l’admission; ces conditions ne doivent pas rendre l’entrée onéreuse à l’ex-cès.
+<sup>2</sup> Les statuts peuvent, sous réserve de ce qui est prescrit quant au nombre variable des associés, régler les conditions particulières de l’admission; ces conditions ne doivent pas rendre l’entrée onéreuse à l’excès.
 
-#### B. Déclaration d’entrée
+##### B. Déclaration d’entrée
 
-##### Art. 840 <a id="art-840"></a>
+###### Art. 840 <a id="art-840"></a>
 
 <sup>1</sup> Celui qui désire acquérir la qualité d’associé doit présenter une déclaration écrite.
 
@@ -11590,9 +11627,9 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>3</sup> L’administration prononce sur l’admission de nouveaux sociétaires, à moins que les statuts ne disposent qu’une déclaration d’entrée est suffisante, ou n’exigent une décision de l’assemblée générale.
 
-#### C. Liée à un contrat d’assurance
+##### C. Liée à un contrat d’assurance
 
-##### Art. 841 <a id="art-841"></a>
+###### Art. 841 <a id="art-841"></a>
 
 <sup>1</sup> Lorsque la qualité d’associé dépend de la conclusion d’un contrat d’assurance avec la société, elle s’acquiert par le fait que l’organe compétent accepte la proposition d’assurance.
 
@@ -11600,11 +11637,11 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 [^art_841-1]: RS 221.229.1
 
-### Chapitre III: Perte de la qualité d’associé
+#### Chapitre III: Perte de la qualité d’associé
 
-#### A. Sortie
+##### A. Sortie
 
-##### I. Libre exercice du droit de sortie
+###### I. Libre exercice du droit de sortie
 
 ###### Art. 842 <a id="art-842"></a>
 
@@ -11614,7 +11651,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>3</sup> Les statuts ou la convention ne peuvent supprimer d’une façon durable le droit de sortie ni en rendre l’exercice onéreux à l’excès.
 
-##### II. Limitation du droit de sortie
+###### II. Limitation du droit de sortie
 
 ###### Art. 843 <a id="art-843"></a>
 
@@ -11622,7 +11659,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>2</sup> La sortie est permise même pendant ce temps si elle se fonde sur de justes motifs. Demeure réservée l’obligation de verser une indemnité équitable sous les conditions prescrites pour le libre exercice du droit de sortie.
 
-##### III. Délai de dénonciation et date de la sortie
+###### III. Délai de dénonciation et date de la sortie
 
 ###### Art. 844 <a id="art-844"></a>
 
@@ -11630,15 +11667,15 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>2</sup> Les statuts peuvent prévoir un délai plus court et autoriser la sortie pendant l’exercice annuel.
 
-##### IV. Exercice du droit de sortie en cas de faillite et de saisie
+###### IV. Exercice du droit de sortie en cas de faillite et de saisie
 
 ###### Art. 845 <a id="art-845"></a>
 
 Lorsque les statuts réservent en faveur de l’associé sortant une part de la fortune sociale, le droit de sortie qui lui appartient peut être exercé dans sa faillite par l’administration de la faillite, ou par le préposé aux poursuites si cette part devait être saisie.
 
-#### B. Exclusion
+##### B. Exclusion
 
-##### Art. 846 <a id="art-846"></a>
+###### Art. 846 <a id="art-846"></a>
 
 <sup>1</sup> Les statuts peuvent spécifier les causes d’exclusion d’un associé.
 
@@ -11648,9 +11685,9 @@ Lorsque les statuts réservent en faveur de l’associé sortant une part de la 
 
 <sup>4</sup> Il peut être tenu au versement d’une indemnité sous les conditions prescrites pour le libre exercice du droit de sortie.
 
-#### C. Décès de l’associé
+##### C. Décès de l’associé
 
-##### Art. 847 <a id="art-847"></a>
+###### Art. 847 <a id="art-847"></a>
 
 <sup>1</sup> La qualité d’associé s’éteint par le décès.
 
@@ -11660,15 +11697,15 @@ Lorsque les statuts réservent en faveur de l’associé sortant une part de la 
 
 <sup>4</sup> La communauté des héritiers désigne un représentant de ses intérêts dans la société.
 
-#### D. Perte de fonction ou d’emploi ou fin d’un contrat
+##### D. Perte de fonction ou d’emploi ou fin d’un contrat
 
-##### Art. 848 <a id="art-848"></a>
+###### Art. 848 <a id="art-848"></a>
 
 Lorsque la qualité d’associé est attachée à une fonction ou à un emploi ou qu’elle dépend de la conclusion d’un contrat, notamment avec une société coopérative d’assurance, elle s’éteint par la perte de la fonction ou de l’emploi ou par la fin du contrat, à moins que les statuts n’en disposent autrement.
 
-#### E. Transfert de la qualité d’associé
+##### E. Transfert de la qualité d’associé
 
-##### I. En général
+###### I. En général
 
 ###### Art. 849 <a id="art-849"></a>
 
@@ -11678,7 +11715,7 @@ Lorsque la qualité d’associé est attachée à une fonction ou à un emploi o
 
 <sup>3</sup> Lorsque la qualité d’associé dépend de la conclusion d’un contrat, les statuts peuvent prescrire que la qualité d’associé est transférée de plein droit par la reprise du contrat.
 
-##### II. Aliénation d’un immeuble ou d’une exploitation
+###### II. Aliénation d’un immeuble ou d’une exploitation
 
 ###### Art. 850 <a id="art-850"></a>
 
@@ -11688,25 +11725,25 @@ Lorsque la qualité d’associé est attachée à une fonction ou à un emploi o
 
 <sup>3</sup> La clause portant transfert de la qualité d’associé en cas d’aliénation de l’immeuble ne peut être opposée à des tiers que si elle est annotée au registre foncier.
 
-#### F. Sortie du nouvel associé
+##### F. Sortie du nouvel associé
 
-##### Art. 851 <a id="art-851"></a>
+###### Art. 851 <a id="art-851"></a>
 
 Lorsque la qualité d’associé est transférée ou acquise par voie de succession, les conditions mises à la sortie s’appliquent au nouvel associé.
 
-### Chapitre IV: Droits et obligations des associés
+#### Chapitre IV: Droits et obligations des associés
 
-#### A. Constatation de la qualité d’associé
+##### A. Constatation de la qualité d’associé
 
-##### Art 852 <a id="art-852"></a>
+###### Art 852 <a id="art-852"></a>
 
 <sup>1</sup> Les statuts peuvent prescrire l’établissement d’une pièce constatant la qualité d’associé.
 
 <sup>2</sup> Cette constatation peut aussi être formulée dans le titre de part sociale.
 
-#### B. Titres de part sociale
+##### B. Titres de part sociale
 
-##### Art. 853 <a id="art-853"></a>
+###### Art. 853 <a id="art-853"></a>
 
 <sup>1</sup> Lorsque les parts sociales sont constatées par des titres, toute personne qui entre dans la société doit en acquérir un au moins.
 
@@ -11714,21 +11751,21 @@ Lorsque la qualité d’associé est transférée ou acquise par voie de success
 
 <sup>3</sup> Les titres constatant les parts sociales sont créés au nom de l’associé. Toutefois, ils n’ont pas le caractère de papiers-valeurs et ne constituent que des preuves.
 
-#### C. Egalité entre associés
+##### C. Egalité entre associés
 
-##### Art. 854 <a id="art-854"></a>
+###### Art. 854 <a id="art-854"></a>
 
 Tous les associés ont, en dehors des exceptions prévues par la loi, les mêmes droits et les mêmes obligations.
 
-#### D. Droits des associés
+##### D. Droits des associés
 
-##### I. Droit de vote
+###### I. Droit de vote
 
 ###### Art. 855 <a id="art-855"></a>
 
-Les associés exercent, dans l’assemblée générale ou dans les votations par correspondance autorisées par la loi, les droits qui leur appartiennent relativement aux affaires sociales, notamment ceux qui concernent la gestion et les actes destinés à assurer la prospérité de l’entre-prise.
+Les associés exercent, dans l’assemblée générale ou dans les votations par correspondance autorisées par la loi, les droits qui leur appartiennent relativement aux affaires sociales, notamment ceux qui concernent la gestion et les actes destinés à assurer la prospérité de l’entreprise.
 
-##### II. Droit de contrôle des associés
+###### II. Droit de contrôle des associés
 
 ###### 1. Communication du bilan
 
@@ -11746,11 +11783,11 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>2</sup> Ils ne peuvent consulter les livres et la correspondance qu’en vertu d’une autorisation expresse de l’assemblée générale ou d’une décision de l’administration, et à la condition que le secret des affaires ne soit pas compromis.
 
-<sup>3</sup> Le juge peut obliger la société à renseigner ses membres, par des ex-traits certifiés conformes de ses livres ou de sa correspondance, sur des faits précis qui sont importants pour l’exercice du droit de contrôle. De telles communications ne doivent pas compromettre les intérêts de la société.
+<sup>3</sup> Le juge peut obliger la société à renseigner ses membres, par des extraits certifiés conformes de ses livres ou de sa correspondance, sur des faits précis qui sont importants pour l’exercice du droit de contrôle. De telles communications ne doivent pas compromettre les intérêts de la société.
 
 <sup>4</sup> Le droit de contrôle des associés ne peut être supprimé ou restreint ni par les statuts, ni par une décision d’un organe social.
 
-##### III. Droit éventuel à l’excédent
+###### III. Droit éventuel à l’excédent
 
 ###### 1. Calcul de l’excédent
 
@@ -11792,18 +11829,16 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>3</sup> Si une portion de l’excédent supérieure au taux usuel de l’intérêt pour les prêts à long terme sans sûretés spéciales est répartie sur les parts sociales, il est également prélevé au profit du fonds de réserve un dixième du montant dépassant le susdit taux.
 
-###### 5. Fonds de pré-voyance[^5_fonds_de_pré_voyance-1]
-
-[^5_fonds_de_pré_voyance-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+###### 5. Fonds de prévoyance
 
 ###### Art 862 <a id="art-862"></a>
 
 <sup>1</sup> Les statuts peuvent notamment prévoir la constitution de fonds destinés soit à créer et à soutenir des institutions[^art_862-1] de prévoyance[^art_862-2] au profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des associés.
 
-<sup>2</sup> à <sup>4</sup> ...[^art_862-3]
+<sup>2</sup> à 4 ...[^art_862-3]
 
-[^art_862-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-[^art_862-2]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+[^art_862-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
+[^art_862-2]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 [^art_862-3]: Abrogés par le ch. I let. b de la LF du 21 mars 1958 (RO 1958 389; FF 1956 II 845).
 
 ###### 6. Autres réserves
@@ -11816,11 +11851,11 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>3</sup> D’autres sommes peuvent être prélevées de la même manière sur l’excédent pour créer et soutenir des institutions[^art_863-1] de prévoyance[^art_863-2] au profit d’employés, d’ouvriers et d’associés, ou telles autres institutions analogues, même si les statuts ne le prévoient pas; ces prélèvements sont soumis aux dispositions qui régissent les fonds statutaires de prévoyance[^art_863-3] .
 
-[^art_863-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-[^art_863-2]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-[^art_863-3]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+[^art_863-1]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
+[^art_863-2]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
+[^art_863-3]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958 (RO 1958 389 392; FF 1956 II 845).
 
-##### IV. Droit à l’avoir social
+###### IV. Droit à l’avoir social
 
 ###### 1. Aux termes des statuts
 
@@ -11842,15 +11877,15 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>2</sup> Lorsque la société est dissoute dans l’année qui suit la sortie ou le décès d’un associé, et que l’actif est réparti, l’associé sortant ou ses héritiers ont les mêmes droits que les personnes qui étaient membres de la société lors de la dissolution.
 
-#### E. Obligations
+##### E. Obligations
 
-##### I. Bonne foi
+###### I. Bonne foi
 
 ###### Art. 866 <a id="art-866"></a>
 
 Les associés sont tenus de veiller de bonne foi à la défense des intérêts sociaux.
 
-##### II. Prestations
+###### II. Prestations
 
 ###### Art. 867 <a id="art-867"></a>
 
@@ -11862,7 +11897,7 @@ Les associés sont tenus de veiller de bonne foi à la défense des intérêts s
 
 <sup>4</sup> Sauf disposition contraire des statuts, cette déclaration de déchéance n’exonère pas l’associé de ses obligations exigibles ni de celles qui le deviendraient par suite de l’exclusion.
 
-##### III. Responsabilité
+###### III. Responsabilité
 
 ###### 1. De la société
 
@@ -11898,7 +11933,7 @@ La fortune sociale répond des engagements de la société. Sauf disposition con
 
 <sup>2</sup> Cette obligation peut être illimitée ou restreinte à des sommes déterminées, ou encore proportionnée aux contributions statutaires ou aux parts sociales.
 
-<sup>3</sup> Lorsque les statuts ne contiennent pas de dispositions concernant les versements à opérer par chacun des associés, la répartition se fait pro-portionnellement au montant des parts sociales ou, s’il n’en existe pas, par tête.
+<sup>3</sup> Lorsque les statuts ne contiennent pas de dispositions concernant les versements à opérer par chacun des associés, la répartition se fait proportionnellement au montant des parts sociales ou, s’il n’en existe pas, par tête.
 
 <sup>4</sup> Les versements peuvent être exigés en tout temps. En cas de faillite de la société, le droit de les réclamer est exercé par l’administration de la faillite.
 
@@ -11962,7 +11997,7 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>2</sup> En outre, les associés sortants ou exclus, de même que les héritiers d’un associé décédé, ont le droit de requérir directement l’inscription de la sortie, de l’exclusion ou du décès sur le registre du commerce. Le préposé au registre avise immédiatement de cette réquisition l’administration de la société.
 
-<sup>3</sup> Les sociétés d’assurance concessionnaires sont dispensées de l’obligation de porter les noms de leurs membres à la connaissance du pré-posé au registre du commerce.
+<sup>3</sup> Les sociétés d’assurance concessionnaires sont dispensées de l’obligation de porter les noms de leurs membres à la connaissance du préposé au registre du commerce.
 
 ###### k. Prescription de l’action en responsabilité
 
@@ -11972,11 +12007,11 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>2</sup> Le droit de recours des associés entre eux se prescrit également par une année à compter du paiement qui est l’objet du recours.
 
-### Chapitre V: Organisation de la société
+#### Chapitre V: Organisation de la société
 
-#### A. Assemblée générale
+##### A. Assemblée générale
 
-##### I. Ses pouvoirs
+###### I. Ses pouvoirs
 
 ###### Art. 879 <a id="art-879"></a>
 
@@ -11990,13 +12025,13 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 - 4. De donner décharge aux administrateurs;
 - 5. De prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.
 
-##### II. Votation par correspondance
+###### II. Votation par correspondance
 
 ###### Art. 880 <a id="art-880"></a>
 
 Les sociétés de plus de trois cents membres, de même que celles où la majorité des membres est formée de sociétés coopératives, peuvent disposer, dans leurs statuts, que les associés exercent tout ou partie des attributions de l’assemblée générale en votant par correspondance.
 
-##### III. Convocation
+###### III. Convocation
 
 ###### 1. Droit et obligation de convoquer
 
@@ -12032,23 +12067,23 @@ Les sociétés de plus de trois cents membres, de même que celles où la majori
 
 Lorsque tous les associés sont présents à l’assemblée, ils peuvent, s’il n’y a pas d’opposition, prendre des décisions sans observer les formes prévues pour la convocation de l’assemblée générale.
 
-##### IV. Droit de vote
+###### IV. Droit de vote
 
 ###### Art. 885 <a id="art-885"></a>
 
 Chaque associé a droit à une voix dans l’assemblée générale ou dans les votations par correspondance.
 
-##### V. Représentation d’un associé
+###### V. Représentation d’un associé
 
 ###### Art. 886 <a id="art-886"></a>
 
-<sup>1</sup> Le droit de vote peut être exercé en assemblée générale par l’inter-médiaire d’un autre associé, mais aucun membre ne peut représenter plus d’un associé.
+<sup>1</sup> Le droit de vote peut être exercé en assemblée générale par l’intermédiaire d’un autre associé, mais aucun membre ne peut représenter plus d’un associé.
 
 <sup>2</sup> Les sociétés de plus de mille membres peuvent disposer, dans leurs statuts, qu’un associé a le droit de représenter jusqu’à neuf membres.
 
 <sup>3</sup> Les statuts peuvent permettre à un associé de se faire représenter par un membre de sa famille ayant l’exercice des droits civils.
 
-##### VI. Exclusion du droit de vote
+###### VI. Exclusion du droit de vote
 
 ###### Art. 887 <a id="art-887"></a>
 
@@ -12056,7 +12091,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Cette défense ne s’applique pas aux contrôleurs.
 
-##### VII. Décisions
+###### VII. Décisions
 
 ###### 1. En général
 
@@ -12076,7 +12111,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>3</sup> L’exercice du droit de sortie ne peut être subordonné, dans ce cas, au paiement d’une indemnité.
 
-##### VIII. Droit de révoquer les administrateurs et contrôleurs
+###### VIII. Droit de révoquer les administrateurs et contrôleurs
 
 ###### Art. 890 <a id="art-890"></a>
 
@@ -12086,7 +12121,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>3</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées.
 
-##### IX. Droit d’attaquer les décisions de l’assemblée générale
+###### IX. Droit d’attaquer les décisions de l’assemblée générale
 
 ###### Art. 891 <a id="art-891"></a>
 
@@ -12096,7 +12131,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>3</sup> Le jugement qui annule une décision est opposable à tous les associés, et chacun d’eux peut s’en prévaloir.
 
-##### X. Assemblée des délégués
+###### X. Assemblée des délégués
 
 ###### Art. 892 <a id="art-892"></a>
 
@@ -12108,7 +12143,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>4</sup> Pour le surplus, l’assemblée des délégués est soumise aux dispositions de la loi qui régissent l’assemblée générale.
 
-##### XI. Régime exceptionnel des sociétés d’assurance
+###### XI. Régime exceptionnel des sociétés d’assurance
 
 ###### Art. 893 <a id="art-893"></a>
 
@@ -12116,9 +12151,9 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Ne peuvent être transférées les attributions relatives à l’introduction ou à l’extension du régime des versements supplémentaires, à la dissolution de la société ou à sa fusion.
 
-#### B. Administration
+##### B. Administration
 
-##### I. Eligibilité
+###### I. Eligibilité
 
 ###### 1. Qualité d’associé
 
@@ -12136,7 +12171,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Lorsque ces règles ne sont plus observées dans une société, le préposé au registre du commerce impartit un délai à celle-ci pour rétablir la situation légale; si elle ne régularise pas sa situation avant l’expiration du délai, elle est d’office déclarée dissoute.
 
-##### II. Durée des fonctions
+###### II. Durée des fonctions
 
 ###### Art. 896 <a id="art-896"></a>
 
@@ -12144,13 +12179,13 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>2</sup> Les règles concernant la durée des fonctions de l’administration dans les sociétés anonymes sont applicables aux sociétés d’assurance concessionnaires.
 
-##### III. Comités
+###### III. Comités
 
 ###### Art. 897 <a id="art-897"></a>
 
 Les statuts peuvent conférer une partie des obligations et des pouvoirs de l’administration à un ou plusieurs comités élus par elle.
 
-##### IV. Gestion et représentation
+###### IV. Gestion et représentation
 
 ###### 1. Transfert
 
@@ -12180,7 +12215,7 @@ Les personnes autorisées à représenter la société signent en ajoutant leur 
 
 L’administration est tenue de communiquer au préposé au registre du commerce, en vue de leur inscription, les noms des personnes qui ont le droit de représenter la société, en produisant la copie certifiée conforme du document qui leur confère ce droit. Elles apposent leur signature en présence du fonctionnaire préposé au registre ou la lui remettent dûment légalisée.
 
-##### V. Obligations
+###### V. Obligations
 
 ###### 1. En général
 
@@ -12193,7 +12228,7 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 - 1. De préparer les délibérations de l’assemblée générale et d’exécuter les décisions de celle-ci;
 - 2. De surveiller les personnes chargées de la gestion et de la représentation, afin d’assurer à l’entreprise une activité conforme à la loi, aux statuts et aux règlements, et de se faire renseigner régulièrement sur la marche des affaires.
 
-<sup>3</sup> L’administration est responsable de la tenue régulière des procèsverbaux du conseil et de l’assemblée générale, ainsi que des livres nécessaires et de la liste des associés; elle répond en outre de l’établissement du compte d’exploitation et du bilan annuel et de la remise de ces pièces à l’examen des contrôleurs conformément aux prescriptions de la loi, ainsi que des communications pour le registre du commerce dans les cas d’admission et de sortie d’associés.
+<sup>3</sup> L’administration est responsable de la tenue régulière des procès-verbaux du conseil et de l’assemblée générale, ainsi que des livres nécessaires et de la liste des associés; elle répond en outre de l’établissement du compte d’exploitation et du bilan annuel et de la remise de ces pièces à l’examen des contrôleurs conformément aux prescriptions de la loi, ainsi que des communications pour le registre du commerce dans les cas d’admission et de sortie d’associés.
 
 ###### 2. Avis obligatoire en cas d’insolvabilité ou de diminution du capital
 
@@ -12211,7 +12246,7 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 
 <sup>6</sup> Dans les sociétés d’assurance concessionnaires les créances des associés dérivant de contrats d’assurance sont assimilés à des créances ordinaires.
 
-##### VI. Restitution de paiements
+###### VI. Restitution de paiements
 
 ###### Art. 904 <a id="art-904"></a>
 
@@ -12221,7 +12256,7 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 
 <sup>3</sup> Le juge statue librement, en tenant compte de toutes les circonstances.
 
-##### VII. Suspension et révocation
+###### VII. Suspension et révocation
 
 ###### Art. 905 <a id="art-905"></a>
 
@@ -12231,9 +12266,9 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 
 <sup>3</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées ou suspendues dans l’exercice de leurs fonctions.
 
-#### C. Contrôle
+##### C. Contrôle
 
-##### I. Sa nomination
+###### I. Sa nomination
 
 ###### Art. 906 <a id="art-906"></a>
 
@@ -12245,7 +12280,7 @@ L’administration est tenue de communiquer au préposé au registre du commerce
 
 <sup>4</sup> Des autorités ou des personnes morales, telles qu’une société fiduciaire ou un syndicat de revision, peuvent être chargées du contrôle.
 
-##### II. Ses attributions
+###### II. Ses attributions
 
 ###### 1. Obligation de vérifier la comptabilité
 
@@ -12281,11 +12316,11 @@ Il est interdit aux contrôleurs de communiquer aux associés individuellement o
 
 <sup>2</sup> Ils peuvent prévoir, outre les opérations ordinaires de contrôle, la vérification périodique de toute la gestion par des syndicats de revision ou une revision par des experts spéciaux.
 
-### Chapitre VI: Dissolution de la société
+#### Chapitre VI: Dissolution de la société
 
-#### A. Causes de dissolution
+##### A. Causes de dissolution
 
-##### Art. 911 <a id="art-911"></a>
+###### Art. 911 <a id="art-911"></a>
 
 La société est dissoute:
 
@@ -12294,15 +12329,15 @@ La société est dissoute:
 - 3. Par l’ouverture de la faillite;
 - 4. Pour les autres motifs prévus par la loi.
 
-#### B. Inscription sur le registre du commerce
+##### B. Inscription sur le registre du commerce
 
-##### Art. 912 <a id="art-912"></a>
+###### Art. 912 <a id="art-912"></a>
 
 Sauf le cas de faillite, la dissolution de la société est communiquée au Bureau du registre du commerce par les soins de l’administration.
 
-#### C. Liquidation. Répartition de l’actif
+##### C. Liquidation. Répartition de l’actif
 
-##### Art. 913 <a id="art-913"></a>
+###### Art. 913 <a id="art-913"></a>
 
 <sup>1</sup> La liquidation de la société s’opère, sous réserve des dispositions qui suivent, en conformité des règles adoptées pour la société anonyme.
 
@@ -12314,9 +12349,9 @@ Sauf le cas de faillite, la dissolution de la société est communiquée au Bure
 
 <sup>5</sup> Si les statuts n’en disposent autrement, l’affectation est du ressort de l’assemblée générale.
 
-#### D. Fusion
+##### D. Fusion
 
-##### Art. 914 <a id="art-914"></a>
+###### Art. 914 <a id="art-914"></a>
 
 Lorsqu’une société coopérative est dissoute par le fait qu’une autre société de même nature reprend l’actif et le passif, les dispositions suivantes sont applicables:
 
@@ -12332,9 +12367,9 @@ Lorsqu’une société coopérative est dissoute par le fait qu’une autre soci
 - 10. Durant le même laps de temps, et dans la mesure où la responsabilité des membres de la société dissoute ou leur obligation de faire des versements supplémentaires sont réduites par l’effet de la fusion, cette réduction ne peut être opposée aux créanciers de ladite société;
 - 11. Lorsque, par l’effet de la fusion, naissent ou s’aggravent, pour les membres de la société dissoute, la responsabilité personnelle ou l’obligation de faire des versements supplémentaires, la décision de fusionner doit réunir la majorité des trois quarts de l’ensemble des associés. Les dispositions relatives à la responsabilité ou aux versements supplémentaires ne s’appliquent point aux associés qui n’ont pas adhéré à la décision de fusion et déclarent, en outre, leur sortie dans les trois mois à compter du jour où la décision a été publiée.
 
-#### E. Reprise par une corporation de droit public
+##### E. Reprise par une corporation de droit public
 
-##### Art. 915 <a id="art-915"></a>
+###### Art. 915 <a id="art-915"></a>
 
 <sup>1</sup> Lorsque les biens d’une société coopérative sont repris par la Confédération, par un canton ou, sous la garantie du canton, par un district ou une commune, la liquidation peut être conventionnellement exclue si l’assemblée générale y consent.
 
@@ -12342,55 +12377,55 @@ Lorsqu’une société coopérative est dissoute par le fait qu’une autre soci
 
 <sup>3</sup> Dès cette inscription, le transfert de l’actif et du passif est accompli, et la raison sociale de la société doit être radiée.
 
-### Chapitre VII: Responsabilité
+#### Chapitre VII: Responsabilité
 
-#### A. Envers la société
+##### A. Envers la société
 
-##### Art. 916 <a id="art-916"></a>
+###### Art. 916 <a id="art-916"></a>
 
 Toutes les personnes chargées de l’administration, de la gestion ou du contrôle, ainsi que les liquidateurs, répondent envers la société du préjudice qu’elles lui causent en manquant intentionnellement ou par négligence à leurs devoirs.
 
-#### B. Envers la société, les associés et les créanciers
+##### B. Envers la société, les associés et les créanciers
 
-##### Art. 917 <a id="art-917"></a>
+###### Art. 917 <a id="art-917"></a>
 
 <sup>1</sup> Les membres de l’administration et les liquidateurs répondent, à l’égard de la société de même qu’envers les membres de celle-ci et ses créanciers, des dommages qu’ils leur causent en manquant intentionnellement ou par négligence aux devoirs que la loi leur impose en cas d’insolvabilité de la société.
 
 <sup>2</sup> L’action en réparation d’un dommage qui aurait été éprouvé par la société elle-même, mais subi d’une manière seulement indirecte par les associés ou les créanciers, s’exerce conformément aux règles adoptées pour la société anonyme.
 
-#### C. Solidarité et recours
+##### C. Solidarité et recours
 
-##### Art. 918 <a id="art-918"></a>
+###### Art. 918 <a id="art-918"></a>
 
 <sup>1</sup> Les personnes qui répondent d’un même dommage en sont tenues solidairement.
 
 <sup>2</sup> Le juge règle le recours de ces personnes les unes contre les autres en prenant en considération le degré de la faute de chacune.
 
-#### D. Prescription
+##### D. Prescription
 
-##### Art. 919 <a id="art-919"></a>
+###### Art. 919 <a id="art-919"></a>
 
-<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui pré-cèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage, ainsi que de la personne responsable, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
+<sup>1</sup> Les actions en responsabilité que régissent les dispositions qui précèdent se prescrivent par cinq ans à compter du jour où la partie lésée a eu connaissance du dommage, ainsi que de la personne responsable, et, dans tous les cas, par dix ans dès le jour où le fait dommageable s’est produit.
 
 <sup>2</sup> Si les dommages-intérêts dérivent d’une infraction soumise par les lois pénales à une prescription de plus longue durée, cette prescription s’applique à l’action civile.
 
-#### E. Dans des sociétés de crédit et d’assurance
+##### E. Dans des sociétés de crédit et d’assurance
 
-##### Art. 920 <a id="art-920"></a>
+###### Art. 920 <a id="art-920"></a>
 
 Dans les sociétés de crédit et les sociétés d’assurance concessionnaires, la responsabilité est soumise aux règles adoptées pour la société anonyme.
 
-### Chapitre VIII: Fédérations
+#### Chapitre VIII: Fédérations
 
-#### A. Conditions
+##### A. Conditions
 
-##### Art. 921 <a id="art-921"></a>
+###### Art. 921 <a id="art-921"></a>
 
 Trois sociétés coopératives au moins peuvent se fédérer et constituer une société de même espèce.
 
-#### B. Organisation
+##### B. Organisation
 
-##### I. Assemblée des délégués
+###### I. Assemblée des délégués
 
 ###### Art. 922 <a id="art-922"></a>
 
@@ -12400,13 +12435,13 @@ Trois sociétés coopératives au moins peuvent se fédérer et constituer une s
 
 <sup>3</sup> Sauf clause contraire des statuts, chaque délégué possède une voix.
 
-##### II. Administration
+###### II. Administration
 
 ###### Art. 923 <a id="art-923"></a>
 
 L’administration se compose de membres des sociétés fédérées, si les statuts n’en disposent autrement.
 
-##### III. Contrôle. Recours au juge
+###### III. Contrôle. Recours au juge
 
 ###### Art. 924 <a id="art-924"></a>
 
@@ -12414,15 +12449,15 @@ L’administration se compose de membres des sociétés fédérées, si les stat
 
 <sup>2</sup> Ils peuvent conférer à l’administration commune le droit d’attaquer devant le juge les décisions prises isolément par les sociétés fédérées.
 
-##### IV. Exclusion d’obligations nouvelles
+###### IV. Exclusion d’obligations nouvelles
 
 ###### Art. 925 <a id="art-925"></a>
 
 Les membres de la société qui entre dans une fédération ne peuvent être astreints de ce chef à d’autres obligations que celles qui leur incombaient aux termes de la loi ou des statuts de leur société.
 
-### Chapitre IX: Participation de corporations de droit public
+#### Chapitre IX: Participation de corporations de droit public
 
-#### Art. 926 <a id="art-926"></a>
+##### Art. 926 <a id="art-926"></a>
 
 <sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société coopérative, les statuts de celle-ci peuvent lui conférer le droit de déléguer des représentants dans les organes de l’administration et du contrôle.
 
@@ -12430,9 +12465,9 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 <sup>3</sup> Les administrateurs et contrôleurs délégués par une corporation de droit public ne peuvent être révoqués que par elle. La corporation répond pour ses délégués envers la société, les associés et les créanciers, sous réserve de recours selon le droit applicable de la Confédération ou du canton.
 
-## Quatrième partie: Du registre du commerce, des raisons de commerce et de la comptabilité commerciale[^quatrième_partie-1]
+## Quatrième partie: Du registre du commerce, des raisons de commerce et de la comptabilité commerciale[^quatrième_partie_du_registre_du_commerce-1]
 
-[^quatrième_partie-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
+[^quatrième_partie_du_registre_du_commerce-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
 
 ### Titre trentième: Du registre du commerce
 
@@ -12476,11 +12511,11 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 ###### Art. 931 <a id="art-931"></a>
 
-<sup>1</sup> L’inscription sur le registre du commerce est publiée intégralement et sans délai dans la Feuille officielle suisse du commerce, à moins que la loi ou une ordonnance ne dispose que la publication en sera faite partiellement ou par extrait.
+<sup>1</sup> L’inscription sur le registre du commerce est publiée intégralement et sans délai dans la *Feuille officielle suisse du commerce*, à moins que la loi ou une ordonnance ne dispose que la publication en sera faite partiellement ou par extrait.
 
-<sup>2</sup> De même toutes les publications exigées par la loi sont faites dans la Feuille officielle suisse du commerce.
+<sup>2</sup> De même toutes les publications exigées par la loi sont faites dans la *Feuille offi**cielle suisse du commerce*.
 
-<sup>3</sup> Le Conseil fédéral édicte les prescriptions relatives à l’organisation de la Feuille officielle suisse du commerce.
+<sup>3</sup> Le Conseil fédéral édicte les prescriptions relatives à l’organisation de la *Feuille officielle suisse du commerce*.
 
 #### B. Inscriptions
 
@@ -12490,7 +12525,7 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 <sup>1</sup> La date de l’inscription sur le registre du commerce est celle de la mention faite sur le journal.
 
-<sup>2</sup> L’inscription n’est opposable aux tiers que dès le jour ouvrable qui suit celui dont la date figure sur le numéro de la Feuille officielle suisse du commerce où est publiée l’inscription. Ce jour ouvrable est aussi le point de départ du délai qui commence à courir avec la publication de l’inscription.
+<sup>2</sup> L’inscription n’est opposable aux tiers que dès le jour ouvrable qui suit celui dont la date figure sur le numéro de la *Feuille officielle suisse du commerce* où est publiée l’inscription. Ce jour ouvrable est aussi le point de départ du délai qui commence à courir avec la publication de l’inscription.
 
 <sup>3</sup> Demeurent réservées les dispositions spéciales de la loi aux termes desquelles l’inscription est immédiatement suivie d’effet à l’égard des tiers ou marque le point de départ d’un délai.
 
@@ -12696,7 +12731,7 @@ Le préposé au registre du commerce doit inviter d’office les intéressés à
 
 ##### Art. 956 <a id="art-956"></a>
 
-<sup>1</sup> Dès que la raison de commerce d’un particulier, d’une société commerciale ou d’une société coopérative a été inscrite sur le registre et publiée dans la Feuille officielle suisse du commerce, l’ayant droit en a l’usage exclusif.
+<sup>1</sup> Dès que la raison de commerce d’un particulier, d’une société commerciale ou d’une société coopérative a été inscrite sur le registre et publiée dans la *Feuille offi**cielle suisse du commerce*, l’ayant droit en a l’usage exclusif.
 
 <sup>2</sup> Celui qui subit un préjudice du fait de l’usage indu d’une raison de commerce peut demander au juge d’y mettre fin et, s’il y a faute, réclamer des dommages-intérêts.
 
@@ -12772,29 +12807,31 @@ L’inventaire, le compte d’exploitation et le bilan sont signés par le chef 
 
 Demeurent réservées les dispositions pénales réprimant la violation du devoir de tenir des livres, ainsi que de conserver les livres et la correspondance.
 
-## Cinquième partie: Des papiers-valeurs[^cinquième_partie_des_papiers_valeurs394-1]
+## Cinquième partie: Des papiers-valeurs[^cinquième_partie_des_papiers_valeurs-1]
 
-[^cinquième_partie_des_papiers_valeurs394-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
+[^cinquième_partie_des_papiers_valeurs-1]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juillet 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
 
-### Titre trente-troisième: Des titres nominatifs, au porteur ou à ordre Chapitre premier: Dispositions générales
+### Titre trente-troisième: Des titres nominatifs, au porteur ou à ordre
 
-#### A. Définition du papier-valeur
+#### Chapitre premier: Dispositions générales
 
-##### Art. 965 <a id="art-965"></a>
+##### A. Définition du papier-valeur
+
+###### Art. 965 <a id="art-965"></a>
 
 Sont papiers-valeurs tous les titres auxquels un droit incorporé est incorporé d’une manière telle qu’il soit impossible de le faire valoir ou de le transférer indépendamment du titre.
 
-#### B. Obligations dérivant du papier-valeur
+##### B. Obligations dérivant du papier-valeur
 
-##### Art. 966 <a id="art-966"></a>
+###### Art. 966 <a id="art-966"></a>
 
 <sup>1</sup> Celui dont la dette est incorporée dans un papier-valeur n’est tenu de payer que contre la remise du titre.
 
 <sup>2</sup> Sauf dol ou négligence grave de sa part le débiteur est libéré par un paiement à l’échéance entre les mains de la personne à qui le titre confère la qualité de créancier.
 
-#### C. Transfert
+##### C. Transfert
 
-##### I. Forme ordinaire
+###### I. Forme ordinaire
 
 ###### Art. 967 <a id="art-967"></a>
 
@@ -12804,7 +12841,7 @@ Sont papiers-valeurs tous les titres auxquels un droit incorporé est incorporé
 
 <sup>3</sup> La loi ou la convention peut prévoir, pour le transfert, la coopération d’autres personnes, en particulier du débiteur.
 
-##### II. Endossement
+###### II. Endossement
 
 ###### 1. Forme
 
@@ -12820,17 +12857,17 @@ Sont papiers-valeurs tous les titres auxquels un droit incorporé est incorporé
 
 Les droits de l’endosseur sont, pour tous les papiers-valeurs transmissibles, transférés à l’acquéreur par l’endossement et la remise du titre, à moins que l’objet ou la nature de ce dernier ne fasse présumer qu’il en est autrement.
 
-#### D. Conversion
+##### D. Conversion
 
-##### Art. 970 <a id="art-970"></a>
+###### Art. 970 <a id="art-970"></a>
 
 <sup>1</sup> Un titre nominatif ou un titre à ordre ne peut être converti valablement en un titre au porteur qu’avec l’assentiment de tous ceux auxquels il confère des droits et impose des obligations. Cet assentiment doit être mentionné sur le titre même.
 
-<sup>2</sup> La même règle est applicable à la conversion d’un titre au porteur en un titre nominatif ou à ordre. Si, dans ce dernier cas, l’une des personnes auxquelles le titre confère des droits ou impose des obligations ne donne pas son assentiment, la conversion reste valable, mais ne pro-duit d’effets qu’entre le créancier qui en est l’auteur et son ayant cause immédiat.
+<sup>2</sup> La même règle est applicable à la conversion d’un titre au porteur en un titre nominatif ou à ordre. Si, dans ce dernier cas, l’une des personnes auxquelles le titre confère des droits ou impose des obligations ne donne pas son assentiment, la conversion reste valable, mais ne produit d’effets qu’entre le créancier qui en est l’auteur et son ayant cause immédiat.
 
-#### E. Annulation
+##### E. Annulation
 
-##### I. Conditions
+###### I. Conditions
 
 ###### Art. 971 <a id="art-971"></a>
 
@@ -12838,7 +12875,7 @@ Les droits de l’endosseur sont, pour tous les papiers-valeurs transmissibles, 
 
 <sup>2</sup> L’annulation peut être demandée par celui qui, lors de la perte ou de la découverte de la perte, avait droit au titre.
 
-##### II. Procédure. Effets
+###### II. Procédure. Effets
 
 ###### Art. 972 <a id="art-972"></a>
 
@@ -12846,23 +12883,23 @@ Les droits de l’endosseur sont, pour tous les papiers-valeurs transmissibles, 
 
 <sup>2</sup> La procédure d’annulation et ses effets sont d’ailleurs régis par les dispositions applicables aux diverses catégories de papiers-valeurs.
 
-#### F. Dispositions spéciales
+##### F. Dispositions spéciales
 
-##### Art. 973 <a id="art-973"></a>
+###### Art. 973 <a id="art-973"></a>
 
 Demeurent réservées les règles spéciales concernant les divers papiers-valeurs, notamment les effets de change, les chèques et les titres de gage.
 
-### Chapitre II: Des titres nominatifs
+#### Chapitre II: Des titres nominatifs
 
-#### A. Définition
+##### A. Définition
 
-##### Art. 974 <a id="art-974"></a>
+###### Art. 974 <a id="art-974"></a>
 
 Est titre nominatif tout papier-valeur créé au nom d’une personne déterminée, et qui n’est ni émis à ordre ni déclaré titre à ordre par la loi.
 
-#### B. Preuve du droit du créancier
+##### B. Preuve du droit du créancier
 
-##### I. Règle générale
+###### I. Règle générale
 
 ###### Art. 975 <a id="art-975"></a>
 
@@ -12870,33 +12907,33 @@ Est titre nominatif tout papier-valeur créé au nom d’une personne détermin�
 
 <sup>2</sup> Le débiteur qui paie sans avoir obtenu cette justification n’est pas libéré à l’égard d’un tiers qui établirait ses droits de créancier.
 
-##### II. Justification par la seule possession du titre
+###### II. Justification par la seule possession du titre
 
 ###### Art. 976 <a id="art-976"></a>
 
 Le débiteur qui s’est réservé, sur le titre nominatif, la faculté de payer entre les mains de tout porteur est libéré par le paiement qu’il a fait de bonne foi au porteur même s’il ne lui a pas réclamé la justification de sa qualité de créancier: il n’est cependant pas tenu de payer entre les mains du porteur.
 
-#### C. Annulation
+##### C. Annulation
 
-##### Art. 977 <a id="art-977"></a>
+###### Art. 977 <a id="art-977"></a>
 
 <sup>1</sup> Sauf dispositions contraires, les titres nominatifs sont annulés selon les règles applicables aux titres au porteur.
 
-<sup>2</sup> Le débiteur peut se réserver sur le titre le droit de recourir à une pro-cédure d’annulation plus simple en réduisant le nombre des sommations publiques ou la durée des délais; il peut aussi se réserver le droit de payer valablement, même sans présentation et sans annulation du titre, quand le créancier a déclaré dans un acte authentique ou dûment légalisé que titre et dette sont éteints.
+<sup>2</sup> Le débiteur peut se réserver sur le titre le droit de recourir à une procédure d’annulation plus simple en réduisant le nombre des sommations publiques ou la durée des délais; il peut aussi se réserver le droit de payer valablement, même sans présentation et sans annulation du titre, quand le créancier a déclaré dans un acte authentique ou dûment légalisé que titre et dette sont éteints.
 
-### Chapitre III: Des titres au porteur
+#### Chapitre III: Des titres au porteur
 
-#### A. Définition
+##### A. Définition
 
-##### Art. 978 <a id="art-978"></a>
+###### Art. 978 <a id="art-978"></a>
 
 <sup>1</sup> Est titre au porteur tout papier-valeur dont le texte ou la forme constate que chaque porteur en sera reconnu comme l’ayant droit.
 
-<sup>2</sup> Toutefois le débiteur ne peut plus valablement payer lorsque les au-torités judiciaires ou de police lui en ont fait défense.
+<sup>2</sup> Toutefois le débiteur ne peut plus valablement payer lorsque les autorités judiciaires ou de police lui en ont fait défense.
 
-#### B. Exceptions du débiteur
+##### B. Exceptions du débiteur
 
-##### I. En général
+###### I. En général
 
 ###### Art. 979 <a id="art-979"></a>
 
@@ -12906,7 +12943,7 @@ Le débiteur qui s’est réservé, sur le titre nominatif, la faculté de payer
 
 <sup>3</sup> Il ne peut exciper du fait que le titre a été mis en circulation contre son gré.
 
-##### II. Coupons d’intérêts au porteur
+###### II. Coupons d’intérêts au porteur
 
 ###### Art. 980 <a id="art-980"></a>
 
@@ -12914,9 +12951,9 @@ Le débiteur qui s’est réservé, sur le titre nominatif, la faculté de payer
 
 <sup>2</sup> Il a toutefois le droit, lors du paiement du capital, de retenir jusqu’à la fin du délai de prescription établi pour les coupons d’intérêts le montant des coupons qui ne seraient échus qu’après le remboursement du capital, si ces coupons ne lui ont pas été remis avec le titre, à moins que les coupons non délivrés n’aient été annulés ou que des sûretés ne soient fournies pour le montant de ces coupons.
 
-#### C. Annulation
+##### C. Annulation
 
-##### I. En général
+###### I. En général
 
 ###### 1. Requête[^1_requête-1]
 
@@ -12952,13 +12989,13 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 ###### Art. 984 <a id="art-984"></a>
 
-<sup>1</sup> La sommation de produire le titre est publiée trois fois dans la Feuille officielle suisse du commerce.
+<sup>1</sup> La sommation de produire le titre est publiée trois fois dans la *Feuille officielle suisse du commerce*.
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
 ###### 5. Effets
 
-###### a. En cas de pro-duction du titre
+###### a. En cas de production du titre
 
 ###### Art. 985 <a id="art-985"></a>
 
@@ -12972,11 +13009,11 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 <sup>1</sup> Lorsque le titre n’est pas produit dans le délai imparti, le juge peut prononcer l’annulation ou prendre, s’il y a lieu, d’autres mesures.
 
-<sup>2</sup> L’annulation d’un titre au porteur est immédiatement publiée dans la Feuille officielle suisse du commerce et par tels autres moyens qui paraissent utiles au juge.
+<sup>2</sup> L’annulation d’un titre au porteur est immédiatement publiée dans la *Feuille offi**cielle suisse du commerce* et par tels autres moyens qui paraissent utiles au juge.
 
 <sup>3</sup> Dès que l’annulation est prononcée, le requérant peut demander qu’un nouveau titre lui soit remis à ses frais ou que le paiement de la dette exigible lui soit fait.
 
-##### II. Procédure pour les coupons isolés
+###### II. Procédure pour les coupons isolés
 
 ###### Art. 987 <a id="art-987"></a>
 
@@ -12984,31 +13021,33 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 <sup>2</sup> Le juge ordonne que le montant des titres soit remis au requérant dès que trois ans se sont écoulés à compter de l’échéance, si aucun ayant droit ne s’est présenté dans l’intervalle.
 
-##### III. Procédure pour les billets de banque, etc.
+###### III. Procédure pour les billets de banque, etc.
 
 ###### Art. 988 <a id="art-988"></a>
 
 Ne peuvent être l’objet d’une demande d’annulation les billets de banque de même que les autres titres au porteur émis en nombre considérable pour une somme fixe, payables à vue et destinés à remplacer le numéraire.
 
-#### D. Cédules hypothécaires et lettres de rente
+##### D. Cédules hypothécaires et lettres de rente
 
-##### Art. 989 <a id="art-989"></a>
+###### Art. 989 <a id="art-989"></a>
 
 Demeurent réservées les dispositions spéciales relatives à la cédule hypothécaire et à la lettre de rente qui sont au porteur.
 
-### Chapitre IV: De la lettre de change et du billet à ordre A. De la capacité de s’obliger
+#### Chapitre IV: De la lettre de change et du billet à ordre
 
-#### Art. 990 <a id="art-990"></a>
+##### A. De la capacité de s’obliger
+
+###### Art. 990 <a id="art-990"></a>
 
 Quiconque est capable de s’obliger par contrat peut s’obliger par lettre de change ou par billet à ordre.
 
-### B. De la lettre de change
+##### B. De la lettre de change
 
 I. De la création et de la forme de la lettre de change
 
-#### 1. Enonciations
+###### 1. Enonciations
 
-##### Art. 991 <a id="art-991"></a>
+###### Art. 991 <a id="art-991"></a>
 
 La lettre de change contient:
 
@@ -13021,9 +13060,9 @@ La lettre de change contient:
 - 7. L’indication de la date et du lieu où la lettre est créée;
 - 8. La signature de celui qui émet la lettre (tireur).
 
-#### 2. Défauts d’énonciations
+###### 2. Défauts d’énonciations
 
-##### Art. 992 <a id="art-992"></a>
+###### Art. 992 <a id="art-992"></a>
 
 <sup>1</sup> Le titre dans lequel une des énonciations indiquées à l’article précédent fait défaut ne vaut pas comme lettre de change, sauf dans les cas déterminés par les alinéas suivants.
 
@@ -13033,9 +13072,9 @@ La lettre de change contient:
 
 <sup>4</sup> La lettre de change n’indiquant pas le lieu de sa création est considérée comme souscrite dans le lieu désigné à côté du nom du tireur.
 
-#### 3. Espèces
+###### 3. Espèces
 
-##### Art. 993 <a id="art-993"></a>
+###### Art. 993 <a id="art-993"></a>
 
 <sup>1</sup> La lettre de change peut être à l’ordre du tireur lui-même.
 
@@ -13043,15 +13082,15 @@ La lettre de change contient:
 
 <sup>3</sup> Elle peut être tirée pour le compte d’un tiers.
 
-#### 4. Lettre de change domiciliée
+###### 4. Lettre de change domiciliée
 
-##### Art. 994 <a id="art-994"></a>
+###### Art. 994 <a id="art-994"></a>
 
 Une lettre de change peut être payable au domicile d’un tiers, soit dans la localité où le tiré a son domicile, soit dans une autre localité.
 
-#### 5. Promesse d’intérêts
+###### 5. Promesse d’intérêts
 
-##### Art. 995 <a id="art-995"></a>
+###### Art. 995 <a id="art-995"></a>
 
 <sup>1</sup> Dans une lettre de change payable à vue ou à un certain délai de vue, il peut être stipulé par le tireur que la somme sera productive d’intérêts. Dans toute autre lettre de change, cette stipulation est réputée non écrite.
 
@@ -13059,45 +13098,45 @@ Une lettre de change peut être payable au domicile d’un tiers, soit dans la l
 
 <sup>3</sup> Les intérêts courent à partir de la date de la lettre de change si une autre date n’est pas indiquée.
 
-#### 6. Différences dans l’énonciation du montant
+###### 6. Différences dans l’énonciation du montant
 
-##### Art. 996 <a id="art-996"></a>
+###### Art. 996 <a id="art-996"></a>
 
 <sup>1</sup> La lettre de change dont le montant est écrit à la fois en toutes lettres et en chiffres vaut, en cas de différence, pour la somme écrite en toutes lettres.
 
 <sup>2</sup> La lettre de change dont le montant est écrit plusieurs fois, soit en toutes lettres, soit en chiffres, ne vaut, en cas de différence, que pour la moindre somme.
 
-#### 7. Signature de personnes incapables de s’obliger
+###### 7. Signature de personnes incapables de s’obliger
 
-##### Art. 997 <a id="art-997"></a>
+###### Art. 997 <a id="art-997"></a>
 
-Si la lettre de change porte des signatures de personnes incapables de s’obliger par lettre de change, des signatures fausses ou des signatures de personnes imaginaires, ou des signatures qui, pour toute autre raison, ne sauraient obliger les personnes qui ont signé la lettre de change, ou au nom desquelles elle a été signée, les obligations des au-tres signataires n’en sont pas moins valables.
+Si la lettre de change porte des signatures de personnes incapables de s’obliger par lettre de change, des signatures fausses ou des signatures de personnes imaginaires, ou des signatures qui, pour toute autre raison, ne sauraient obliger les personnes qui ont signé la lettre de change, ou au nom desquelles elle a été signée, les obligations des autres signataires n’en sont pas moins valables.
 
-#### 8. Signature sans pouvoirs
+###### 8. Signature sans pouvoirs
 
-##### Art. 998 <a id="art-998"></a>
+###### Art. 998 <a id="art-998"></a>
 
 Quiconque appose sa signature sur une lettre de change, comme représentant d’une personne pour laquelle il n’avait pas le pouvoir d’agir, est obligé lui-même en vertu de la lettre et, s’il a payé, a les mêmes droits qu’aurait eus le prétendu représenté. Il en est de même du représentant qui a dépassé ses pouvoirs.
 
-#### 9. Responsabilité du tireur
+###### 9. Responsabilité du tireur
 
-##### Art. 999 <a id="art-999"></a>
+###### Art. 999 <a id="art-999"></a>
 
 <sup>1</sup> Le tireur est garant de l’acceptation et du paiement.
 
 <sup>2</sup> Il peut s’exonérer de la garantie de l’acceptation; toute clause par laquelle il s’exonère de la garantie du paiement est réputée non écrite.
 
-#### 10. Lettre de change en blanc
+###### 10. Lettre de change en blanc
 
-##### Art. 1000 <a id="art-1000"></a>
+###### Art. 1000 <a id="art-1000"></a>
 
 Si une lettre de change, incomplète à l’émission, a été complétée contrairement aux accords intervenus, l’inobservation de ces accords ne peut pas être opposée au porteur, à moins qu’il n’ait acquis la lettre de change de mauvaise foi ou que, en l’acquérant, il n’ait commis une faute lourde.
 
 II. De l’endossement
 
-#### 1. Transmissibilité
+###### 1. Transmissibilité
 
-##### Art. 1001 <a id="art-1001"></a>
+###### Art. 1001 <a id="art-1001"></a>
 
 <sup>1</sup> Toute lettre de change, même non expressément tirée à ordre, est transmissible par la voie de l’endossement.
 
@@ -13105,9 +13144,9 @@ II. De l’endossement
 
 <sup>3</sup> L’endossement peut être fait même au profit du tiré, accepteur ou non, du tireur ou de tout autre obligé. Ces personnes peuvent endosser la lettre à nouveau.
 
-#### 2. Eléments
+###### 2. Eléments
 
-##### Art. 1002 <a id="art-1002"></a>
+###### Art. 1002 <a id="art-1002"></a>
 
 <sup>1</sup> L’endossement doit être pur et simple. Toute condition à laquelle il est subordonné est réputée non écrite.
 
@@ -13115,17 +13154,17 @@ II. De l’endossement
 
 <sup>3</sup> L’endossement au porteur vaut comme endossement en blanc.
 
-#### 3. Formes
+###### 3. Formes
 
-##### Art. 1003 <a id="art-1003"></a>
+###### Art. 1003 <a id="art-1003"></a>
 
 <sup>1</sup> L’endossement doit être inscrit sur la lettre de change ou sur une feuille qui y est attachée (allonge). Il doit être signé par l’endosseur.
 
 <sup>2</sup> L’endossement peut ne pas désigner le bénéficiaire ou consister simplement dans la signature de l’endosseur (endossement en blanc). Dans ce dernier cas, l’endossement, pour être valable, doit être inscrit au dos de la lettre de change ou sur l’allonge.
 
-#### 4. Effets
+###### 4. Effets
 
-##### a. Transfert
+###### a. Transfert
 
 ###### Art. 1004 <a id="art-1004"></a>
 
@@ -13137,7 +13176,7 @@ II. De l’endossement
 - 2. Endosser la lettre de nouveau en blanc ou à une autre personne;
 - 3. Remettre la lettre à un tiers, sans remplir le blanc et sans l’endosser.
 
-##### b. Garanties
+###### b. Garanties
 
 ###### Art. 1005 <a id="art-1005"></a>
 
@@ -13145,23 +13184,23 @@ II. De l’endossement
 
 <sup>2</sup> Il peut interdire un nouvel endossement; dans ce cas, il n’est pas tenu à la garantie envers les personnes auxquelles la lettre est ultérieurement endossée.
 
-##### c. Légitimation du porteur
+###### c. Légitimation du porteur
 
 ###### Art. 1006 <a id="art-1006"></a>
 
-<sup>1</sup> Le détenteur d’une lettre de change est considéré comme porteur légitime, s’il justifie de son droit par une suite ininterrompue d’endossements, même si le dernier endossement est en blanc. Les endossements biffés sont à cet égard réputés non écrits. Quand un endossement en blanc est suivi d’un autre endossement, le signataire de celuici est réputé avoir acquis la lettre par l’endossement en blanc.
+<sup>1</sup> Le détenteur d’une lettre de change est considéré comme porteur légitime, s’il justifie de son droit par une suite ininterrompue d’endossements, même si le dernier endossement est en blanc. Les endossements biffés sont à cet égard réputés non écrits. Quand un endossement en blanc est suivi d’un autre endossement, le signataire de celui-ci est réputé avoir acquis la lettre par l’endossement en blanc.
 
 <sup>2</sup> Si une personne a été dépossédée d’une lettre de change par quelque événement que ce soit, le porteur, justifiant de son droit de la manière indiquée à l’alinéa précédent, n’est tenu de se dessaisir de la lettre que s’il l’a acquise de mauvaise foi ou si, en l’acquérant, il a commis une faute lourde.
 
-#### 5. Exceptions
+###### 5. Exceptions
 
-##### Art. 1007 <a id="art-1007"></a>
+###### Art. 1007 <a id="art-1007"></a>
 
 Les personnes actionnées en vertu de la lettre de change ne peuvent pas opposer au porteur les exceptions fondées sur leurs rapports personnels avec le tireur ou avec les porteurs antérieurs, à moins que le porteur, en acquérant la lettre, n’ait agi sciemment au détriment du débiteur.
 
-#### 6. Endossement par procuration
+###### 6. Endossement par procuration
 
-##### Art. 1008 <a id="art-1008"></a>
+###### Art. 1008 <a id="art-1008"></a>
 
 <sup>1</sup> Lorsque l’endossement contient la mention «valeur en recouvrement», «pour encaissement», «par procuration» ou toute autre mention impliquant un simple mandat, le porteur peut exercer tous les droits dérivant de la lettre de change, mais il ne peut endosser celle-ci qu’à titre de procuration.
 
@@ -13169,17 +13208,17 @@ Les personnes actionnées en vertu de la lettre de change ne peuvent pas opposer
 
 <sup>3</sup> Le mandat renfermé dans un endossement de procuration ne prend pas fin par le décès du mandant ou la survenance de son incapacité.
 
-#### 7. Endossement pignoratif
+###### 7. Endossement pignoratif
 
-##### Art. 1009 <a id="art-1009"></a>
+###### Art. 1009 <a id="art-1009"></a>
 
 <sup>1</sup> Lorsqu’un endossement contient la mention «valeur en garantie», «valeur en gage» ou toute autre mention impliquant un nantissement, le porteur peut exercer tous les droits dérivant de la lettre de change, mais un endossement fait par lui ne vaut que comme un endossement à titre de procuration.
 
 <sup>2</sup> Les obligés ne peuvent invoquer contre le porteur les exceptions fondées sur leurs rapports personnels avec l’endosseur, à moins que le porteur, en recevant la lettre, n’ait agi sciemment au détriment du débiteur.
 
-#### 8. Endossement postérieur à l’échéance ou au protêt
+###### 8. Endossement postérieur à l’échéance ou au protêt
 
-##### Art. 1010 <a id="art-1010"></a>
+###### Art. 1010 <a id="art-1010"></a>
 
 <sup>1</sup> L’endossement postérieur à l’échéance produit les mêmes effets qu’un endossement antérieur. Toutefois, l’endossement postérieur au protêt faute de paiement, ou fait après l’expiration du délai fixé pour dresser le protêt, ne produit que les effets d’une cession ordinaire.
 
@@ -13187,15 +13226,15 @@ Les personnes actionnées en vertu de la lettre de change ne peuvent pas opposer
 
 III. De l’acceptation
 
-#### 1. Droit de présentation
+###### 1. Droit de présentation
 
-##### Art. 1011 <a id="art-1011"></a>
+###### Art. 1011 <a id="art-1011"></a>
 
 La lettre de change peut être, jusqu’à l’échéance, présentée à l’acceptation du tiré, au lieu de son domicile, par le porteur ou même par un simple détenteur.
 
-#### 2. Ordre ou défense de présentation
+###### 2. Ordre ou défense de présentation
 
-##### Art. 1012 <a id="art-1012"></a>
+###### Art. 1012 <a id="art-1012"></a>
 
 <sup>1</sup> Dans toute lettre de change, le tireur peut stipuler qu’elle devra être présentée à l’acceptation, avec ou sans fixation de délai.
 
@@ -13205,9 +13244,9 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>4</sup> Tout endosseur peut stipuler que la lettre devra être présentée à l’acceptation, avec ou sans fixation de délai, à moins qu’elle n’ait été déclarée non acceptable par le tireur.
 
-#### 3. Obligation de présenter les lettres de change à un certain délai de vue
+###### 3. Obligation de présenter les lettres de change à un certain délai de vue
 
-##### Art. 1013 <a id="art-1013"></a>
+###### Art. 1013 <a id="art-1013"></a>
 
 <sup>1</sup> Les lettres de change à un certain délai de vue doivent être présentées à l’acceptation dans le délai d’un an à partir de leur date.
 
@@ -13215,41 +13254,41 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>3</sup> Ces délais peuvent être abrégés par les endosseurs.
 
-#### 4. Seconde présentation
+###### 4. Seconde présentation
 
-##### Art. 1014 <a id="art-1014"></a>
+###### Art. 1014 <a id="art-1014"></a>
 
 <sup>1</sup> Le tiré peut demander qu’une seconde présentation lui soit faite le lendemain de la première. Les intéressés ne sont admis à prétendre qu’il n’a pas été fait droit à cette demande que si celle-ci est mentionnée dans le protêt.
 
 <sup>2</sup> Le porteur n’est pas obligé de se dessaisir, entre les mains du tiré, de la lettre présentée à l’acceptation.
 
-#### 5. Forme de l’acceptation
+###### 5. Forme de l’acceptation
 
-##### Art. 1015 <a id="art-1015"></a>
+###### Art. 1015 <a id="art-1015"></a>
 
 <sup>1</sup> L’acceptation est écrite sur la lettre de change. Elle est exprimée par le mot «accepté» ou tout autre mot équivalent; elle est signée du tiré. La simple signature du tiré apposée au recto de la lettre vaut acceptation.
 
 <sup>2</sup> Quand la lettre est payable à un certain délai de vue ou lorsqu’elle doit être présentée à l’acceptation dans un délai déterminé en vertu d’une stipulation spéciale, l’acceptation doit être datée du jour où elle a été donnée, à moins que le porteur n’exige qu’elle soit datée du jour de la présentation. A défaut de date, le porteur, pour conserver ses droits de recours contre les endosseurs et contre le tireur, fait constater cette omission par un protêt dressé en temps utile.
 
-#### 6. Acceptation restreinte
+###### 6. Acceptation restreinte
 
-##### Art. 1016 <a id="art-1016"></a>
+###### Art. 1016 <a id="art-1016"></a>
 
 <sup>1</sup> L’acceptation est pure et simple, mais le tiré peut la restreindre à une partie de la somme.
 
 <sup>2</sup> Toute autre modification apportée par l’acceptation aux énonciations de la lettre de change équivaut à un refus d’acceptation. Toutefois, l’accepteur est tenu dans les termes de son acceptation.
 
-#### 7. Domiciliataire et lieu de paiement
+###### 7. Domiciliataire et lieu de paiement
 
-##### Art. 1017 <a id="art-1017"></a>
+###### Art. 1017 <a id="art-1017"></a>
 
 <sup>1</sup> Quand le tireur a indiqué dans la lettre de change un lieu de paiement autre que celui du domicile du tiré, sans désigner un tiers chez qui le paiement doit être effectué, le tiré peut l’indiquer lors de l’acceptation. A défaut de cette indication, l’accepteur est réputé s’être obligé à payer lui-même au lieu du paiement.
 
 <sup>2</sup> Si la lettre est payable au domicile du tiré, celui-ci peut, dans l’acceptation, indiquer une adresse du même lieu où le paiement doit être effectué.
 
-#### 8. Effets de l’acceptation
+###### 8. Effets de l’acceptation
 
-##### a. En général
+###### a. En général
 
 ###### Art. 1018 <a id="art-1018"></a>
 
@@ -13257,25 +13296,27 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>2</sup> A défaut de paiement, le porteur, même s’il est le tireur, a contre l’accepteur une action directe résultant de la lettre de change pour tout ce qui peut être exigé en vertu des articles 1045 et 1046.
 
-##### b. Acceptation biffée
+###### b. Acceptation biffée
 
 ###### Art. 1019 <a id="art-1019"></a>
 
 <sup>1</sup> Si le tiré qui a revêtu la lettre de change de son acceptation a biffé celle-ci avant la restitution de la lettre, l’acceptation est censée refusée. Sauf preuve contraire, la radiation est réputée avoir été faite avant la restitution du titre.
 
-<sup>2</sup> Toutefois, si le tiré a fait connaître son acceptation par écrit au porteur ou à un signataire quelconque, il est tenu envers ceux-ci dans les termes de son acceptation. IV. De l’aval
+<sup>2</sup> Toutefois, si le tiré a fait connaître son acceptation par écrit au porteur ou à un signataire quelconque, il est tenu envers ceux-ci dans les termes de son acceptation.
 
-#### 1. Donneurs d’aval
+IV. De l’aval
 
-##### Art. 1020 <a id="art-1020"></a>
+###### 1. Donneurs d’aval
+
+###### Art. 1020 <a id="art-1020"></a>
 
 <sup>1</sup> Le paiement d’une lettre de change peut être garanti pour tout ou partie de son montant par un aval.
 
 <sup>2</sup> Cette garantie est fournie par un tiers ou même par un signataire de la lettre.
 
-#### 2. Forme
+###### 2. Forme
 
-##### Art. 1021 <a id="art-1021"></a>
+###### Art. 1021 <a id="art-1021"></a>
 
 <sup>1</sup> L’aval est donné sur la lettre de change ou sur une allonge.
 
@@ -13285,9 +13326,9 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>4</sup> L’aval doit indiquer pour le compte de qui il est donné. A défaut de cette indication, il est réputé donné pour le tireur.
 
-#### 3. Effets
+###### 3. Effets
 
-##### Art. 1022 <a id="art-1022"></a>
+###### Art. 1022 <a id="art-1022"></a>
 
 <sup>1</sup> Le donneur d’aval est tenu de la même manière que celui dont il s’est porté garant.
 
@@ -13297,33 +13338,33 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 V. De l’échéance
 
-#### 1. En général
+###### 1. En général
 
-##### Art. 1023 <a id="art-1023"></a>
+###### Art. 1023 <a id="art-1023"></a>
 
-<sup>1</sup> Une lettre de change peut être tirée: à vue; à un certain délai de vue; à un certain délai de date; à jour fixe.
+<sup>1</sup> Une lettre de change peut être tirée: <br>à vue; <br>à un certain délai de vue; <br>à un certain délai de date; <br>à jour fixe.
 
 <sup>2</sup> Les lettres de change, soit à d’autres échéances, soit à échéances successives, sont nulles.
 
-#### 2. Des lettres de change à vue
+###### 2. Des lettres de change à vue
 
-##### Art. 1024 <a id="art-1024"></a>
+###### Art. 1024 <a id="art-1024"></a>
 
 <sup>1</sup> La lettre de change à vue est payable à sa présentation. Elle doit être présentée au paiement dans le délai d’un an à partir de sa date. Le tireur peut abréger ce délai ou en stipuler un plus long. Ces délais peuvent être abrégés par les endosseurs.
 
 <sup>2</sup> Le tireur peut prescrire qu’une lettre de change payable à vue ne doit pas être présentée au paiement avant un terme indiqué. Dans ce cas, le délai de présentation part de ce terme.
 
-#### 3. Des lettres de change à un certain délai de vue
+###### 3. Des lettres de change à un certain délai de vue
 
-##### Art. 1025 <a id="art-1025"></a>
+###### Art. 1025 <a id="art-1025"></a>
 
 <sup>1</sup> L’échéance d’une lettre de change à un certain délai de vue est déterminée, soit par la date de l’acceptation, soit par celle du protêt.
 
 <sup>2</sup> En l’absence du protêt, l’acceptation non datée est réputée, à l’égard de l’accepteur, avoir été donnée le dernier jour du délai prévu pour la présentation à l’acceptation.
 
-#### 4. Calcul des délais
+###### 4. Calcul des délais
 
-##### Art. 1026 <a id="art-1026"></a>
+###### Art. 1026 <a id="art-1026"></a>
 
 <sup>1</sup> L’échéance d’une lettre de change tirée à un ou plusieurs mois de date ou de vue a lieu à la date correspondante du mois où le paiement doit être effectué. A défaut de date correspondante, l’échéance a lieu le dernier jour de ce mois.
 
@@ -13335,9 +13376,9 @@ V. De l’échéance
 
 <sup>5</sup> L’expression «demi-mois» indique un délai de quinze jours.
 
-#### 5. Ancien style
+###### 5. Ancien style
 
-##### Art. 1027 <a id="art-1027"></a>
+###### Art. 1027 <a id="art-1027"></a>
 
 <sup>1</sup> Quand une lettre de change est payable à jour fixe dans un lieu où le calendrier est diffèrent de celui du lieu de l’émission, la date de l’échéance est considérée comme fixée d’après le calendrier du lieu de paiement.
 
@@ -13349,17 +13390,17 @@ V. De l’échéance
 
 VI. Du paiement
 
-#### 1. Présentation au paiement
+###### 1. Présentation au paiement
 
-##### Art. 1028 <a id="art-1028"></a>
+###### Art. 1028 <a id="art-1028"></a>
 
 <sup>1</sup> Le porteur d’une lettre de change payable à jour fixe ou à un certain délai de date ou de vue doit présenter la lettre de change au paiement, soit le jour où elle est payable, soit l’un des deux jours ouvrables qui suivent.
 
 <sup>2</sup> La présentation d’une lettre de change à une chambre de compensation dirigée par la Banque nationale suisse équivaut à une présentation au paiement.
 
-#### 2. Quittance. Paiement partiel
+###### 2. Quittance. Paiement partiel
 
-##### Art. 1029 <a id="art-1029"></a>
+###### Art. 1029 <a id="art-1029"></a>
 
 <sup>1</sup> Le tiré peut exiger, en payant la lettre de change, qu’elle lui soit remise acquittée par le porteur.
 
@@ -13367,9 +13408,9 @@ VI. Du paiement
 
 <sup>3</sup> En cas de paiement partiel, le tiré peut exiger que mention de ce paiement soit faite sur la lettre et que quittance lui en soit donnée.
 
-#### 3. Paiement anticipé et paiement à l’échéance
+###### 3. Paiement anticipé et paiement à l’échéance
 
-##### Art. 1030 <a id="art-1030"></a>
+###### Art. 1030 <a id="art-1030"></a>
 
 <sup>1</sup> Le porteur d’une lettre de change ne peut être contraint d’en recevoir le paiement avant l’échéance.
 
@@ -13377,9 +13418,9 @@ VI. Du paiement
 
 <sup>3</sup> Celui qui paie à l’échéance est valablement libéré, à moins qu’il n’y ait de sa part une fraude ou une faute lourde. Il est obligé de vérifier la régularité de la suite des endossements mais non la signature des endosseurs.
 
-#### 4. Paiement en monnaie étrangère
+###### 4. Paiement en monnaie étrangère
 
-##### Art. 1031 <a id="art-1031"></a>
+###### Art. 1031 <a id="art-1031"></a>
 
 <sup>1</sup> Lorsqu’une lettre de change est stipulée payable en une monnaie n’ayant pas cours au lieu du paiement, le montant peut en être payé dans la monnaie du pays d’après sa valeur au jour de l’échéance. Si le débiteur est en retard, le porteur peut, à son choix, demander que le montant de la lettre de change soit payé dans la monnaie du pays d’après le cours soit du jour de l’échéance, soit du jour du paiement.
 
@@ -13389,17 +13430,17 @@ VI. Du paiement
 
 <sup>4</sup> Si le montant de la lettre de change est indiqué dans une monnaie ayant la même dénomination, mais une valeur différente dans le pays d’émission et dans celui du paiement, on est présumé s’être référé à la monnaie du lieu du paiement.
 
-#### 5. Consignation
+###### 5. Consignation
 
-##### Art. 1032 <a id="art-1032"></a>
+###### Art. 1032 <a id="art-1032"></a>
 
 A défaut de présentation de la lettre de change au paiement dans le délai fixé par l’article 1028, tout débiteur a la faculté d’en remettre le montant en dépôt à l’autorité compétente, aux frais, risques et périls du porteur.
 
 VII. Des recours faute d’acceptation et faute de paiement
 
-#### 1. Recours du porteur
+###### 1. Recours du porteur
 
-##### Art. 1033[^art_1033-1] <a id="art-1033"></a>
+###### Art. 1033[^art_1033-1] <a id="art-1033"></a>
 
 Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autres obligés: à l’échéance: si le paiement n’a pas eu lieu; même avant l’échéance:
 
@@ -13409,15 +13450,15 @@ Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autr
 
 [^art_1033-1]: Dans le texte allemand, cet article compte deux alinéas. Le 2e al. commence à «même avant l’échéance».
 
-#### 2. Protêt
+###### 2. Protêt
 
-##### a. Conditions et délais
+###### a. Conditions et délais
 
 ###### Art. 1034 <a id="art-1034"></a>
 
 <sup>1</sup> Le refus d’acceptation ou de paiement doit être constaté par un acte authentique (protêt faute d’acceptation ou faute de paiement).
 
-<sup>2</sup> Le protêt faute d’acceptation doit être fait dans les délais fixés pour la présentation à l’acceptation. Si, dans le cas prévu par l’article 1014, 1<sup>e</sup><sup>r</sup> alinéa, la première présentation a eu lieu le dernier jour du délai, le protêt peut encore être dressé le lendemain.
+<sup>2</sup> Le protêt faute d’acceptation doit être fait dans les délais fixés pour la présentation à l’acceptation. Si, dans le cas prévu par l’article 1014, 1er alinéa, la première présentation a eu lieu le dernier jour du délai, le protêt peut encore être dressé le lendemain.
 
 <sup>3</sup> Le protêt faute de paiement d’une lettre de change payable à jour fixe ou à un certain délai de date ou de vue doit être fait l’un des deux jours ouvrables qui suivent le jour où la lettre de change est payable. S’il s’agit d’une lettre payable à vue, le protêt doit être dressé dans les conditions indiquées à l’alinéa précédent pour dresser le protêt faute d’acceptation.
 
@@ -13427,13 +13468,13 @@ Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autr
 
 <sup>6</sup> En cas de faillite déclarée du tiré, accepteur ou non, ainsi qu’en cas de faillite déclarée du tireur d’une lettre non acceptable, la production du jugement déclaratif de la faillite suffit pour permettre au porteur d’exercer ses recours.
 
-##### b. Officier public compétent
+###### b. Officier public compétent
 
 ###### Art. 1035 <a id="art-1035"></a>
 
 Le protêt doit être dressé par une personne ou un office public ayant qualité à cet effet.
 
-##### c. Enonciations
+###### c. Enonciations
 
 ###### Art. 1036 <a id="art-1036"></a>
 
@@ -13448,7 +13489,7 @@ Le protêt doit être dressé par une personne ou un office public ayant qualit�
 
 <sup>3</sup> Lorsque le tiré à qui une lettre de change est présentée à l’acceptation demande qu’une seconde présentation lui soit faite le lendemain, cette demande est insérée dans le protêt.
 
-##### d. Forme
+###### d. Forme
 
 ###### Art. 1037 <a id="art-1037"></a>
 
@@ -13458,19 +13499,19 @@ Le protêt doit être dressé par une personne ou un office public ayant qualit�
 
 <sup>3</sup> Mention de cette opération est faite sur les autres exemplaires ou sur la copie.
 
-##### e. En cas d’acceptation partielle
+###### e. En cas d’acceptation partielle
 
 ###### Art. 1038 <a id="art-1038"></a>
 
 Lorsque l’acceptation est restreinte à une partie de la somme et qu’un protêt est dressé de ce chef, il y a lieu de faire une copie de la lettre et de rédiger le protêt sur cette copie.
 
-##### f. Protêt dressé contre plusieurs personnes
+###### f. Protêt dressé contre plusieurs personnes
 
 ###### Art. 1039 <a id="art-1039"></a>
 
 Lorsqu’une même prestation fondée sur une lettre de change doit être réclamée à plusieurs personnes, les protêts peuvent être dressés dans un seul et même acte.
 
-##### g. Copie du protêt
+###### g. Copie du protêt
 
 ###### Art. 1040 <a id="art-1040"></a>
 
@@ -13487,15 +13528,15 @@ Lorsqu’une même prestation fondée sur une lettre de change doit être récla
 
 <sup>3</sup> Les personnes ou les offices publics ayant qualité pour dresser les protêts en conservent des copies rangées par ordre chronologique.
 
-##### h. Vices de forme
+###### h. Vices de forme
 
 ###### Art. 1041 <a id="art-1041"></a>
 
 Le protêt signé par la personne ou l’office public ayant qualité à cet effet est valable, même s’il n’a pas été rédigé conformément à la loi ou s’il contient des énonciations inexactes.
 
-#### 3. Avis
+###### 3. Avis
 
-##### Art. 1042 <a id="art-1042"></a>
+###### Art. 1042 <a id="art-1042"></a>
 
 <sup>1</sup> Le porteur doit donner avis du défaut d’acceptation ou de paiement à son endosseur et au tireur dans les quatre jours ouvrables qui suivent le jour du protêt ou celui de la présentation en cas de clause de retour sans frais. Chaque endosseur doit, dans les deux jours ouvrables qui suivent le jour où il a reçu l’avis, faire connaître à son endosseur l’avis qu’il a reçu, en indiquant les noms et les adresses de ceux qui ont donné les avis précédents, et ainsi de suite, en remontant jusqu’au tireur. Les délais ci-dessus indiqués courent de la réception de l’avis précédent.
 
@@ -13509,9 +13550,9 @@ Le protêt signé par la personne ou l’office public ayant qualité à cet eff
 
 <sup>6</sup> Celui qui ne donne pas l’avis dans le délai ci-dessus indiqué n’encourt pas de déchéance; il est responsable, s’il y a lieu, du préjudice causé par sa négligence, sans que les dommages-intérêts puissent dépasser le montant de la lettre de change.
 
-#### 4. Clause «sans protêt»
+###### 4. Clause «sans protêt»
 
-##### Art. 1043 <a id="art-1043"></a>
+###### Art. 1043 <a id="art-1043"></a>
 
 <sup>1</sup> Le tireur, un endosseur ou un avaliseur peut, par la clause «retour sans frais», «sans protêt», ou toute autre clause équivalente, inscrite sur le titre et signée, dispenser le porteur de faire dresser, pour exercer ses recours, un protêt faute d’acceptation ou faute de paiement.
 
@@ -13519,9 +13560,9 @@ Le protêt signé par la personne ou l’office public ayant qualité à cet eff
 
 <sup>3</sup> Si la clause est inscrite par le tireur, elle produit ses effets à l’égard de tous les signataires; si elle est inscrite par un endosseur ou un avaliseur, elle produit ses effets seulement à l’égard de celui-ci. Si malgré la clause inscrite par le tireur, le porteur fait dresser le protêt, les frais en restent à sa charge. Quand la clause émane d’un endosseur ou d’un avaliseur, les frais du protêt, s’il en est dressé un, peuvent être recouvrés contre tous les signataires.
 
-#### 5. Garantie solidaire des personnes obligées
+###### 5. Garantie solidaire des personnes obligées
 
-##### Art. 1044 <a id="art-1044"></a>
+###### Art. 1044 <a id="art-1044"></a>
 
 <sup>1</sup> Tous ceux qui ont tiré, accepté, endossé ou avalisé une lettre de change sont tenus solidairement envers le porteur.
 
@@ -13531,9 +13572,9 @@ Le protêt signé par la personne ou l’office public ayant qualité à cet eff
 
 <sup>4</sup> L’action intentée contre un des obligés n’empêche pas d’agir contre les autres, même postérieurs à celui qui a été d’abord poursuivi.
 
-#### 6. Etendue du recours
+###### 6. Etendue du recours
 
-##### a. Du porteur
+###### a. Du porteur
 
 ###### Art. 1045 <a id="art-1045"></a>
 
@@ -13546,7 +13587,7 @@ Le protêt signé par la personne ou l’office public ayant qualité à cet eff
 
 <sup>2</sup> Si le recours est exercé avant l’échéance, déduction sera faite d’un escompte sur le montant de la lettre. Cet escompte sera calculé, d’après le taux de l’escompte officiel (taux de la Banque nationale suisse), tel qu’il existe à la date du recours au lieu du domicile du porteur.
 
-##### b. De celui qui a remboursé
+###### b. De celui qui a remboursé
 
 ###### Art. 1046 <a id="art-1046"></a>
 
@@ -13557,7 +13598,7 @@ Celui qui a remboursé la lettre de change peut réclamer à ses garants:
 - 3. Les frais qu’il a faits;
 - 4. Un droit de commission de 2 pour mille au plus.
 
-##### c. Droit à la remise de la lettre, du protêt et de la quittance
+###### c. Droit à la remise de la lettre, du protêt et de la quittance
 
 ###### Art. 1047 <a id="art-1047"></a>
 
@@ -13565,13 +13606,13 @@ Celui qui a remboursé la lettre de change peut réclamer à ses garants:
 
 <sup>2</sup> Tout endosseur qui a remboursé la lettre de change peut biffer son endossement et ceux des endosseurs subséquents.
 
-##### d. En cas d’acceptation partielle
+###### d. En cas d’acceptation partielle
 
 ###### Art. 1048 <a id="art-1048"></a>
 
 En cas d’exercice d’un recours après une acceptation partielle, celui qui rembourse la somme pour laquelle la lettre n’a pas été acceptée peut exiger que ce remboursement soit mentionné sur la lettre et qu’il lui en soit donné quittance. Le porteur doit, en outre, lui remettre une copie certifiée conforme de la lettre et le protêt pour permettre l’exercice des recours ultérieurs.
 
-##### e. Retraite
+###### e. Retraite
 
 ###### Art. 1049 <a id="art-1049"></a>
 
@@ -13581,9 +13622,9 @@ En cas d’exercice d’un recours après une acceptation partielle, celui qui r
 
 <sup>3</sup> Si la retraite est tirée par le porteur, le montant en est fixé d’après le cours d’une lettre de change à vue, tirée du lieu où la lettre primitive était payable sur le lieu du domicile du garant. Si la retraite est tirée par un endosseur, le montant en est fixé d’après le cours d’une lettre à vue tirée du lieu où le tireur de la retraite a son domicile sur le lieu du domicile du garant.
 
-#### 7. Déchéances
+###### 7. Déchéances
 
-##### a. En général
+###### a. En général
 
 ###### Art. 1050 <a id="art-1050"></a>
 
@@ -13599,7 +13640,7 @@ pour la présentation au paiement en cas de clause de retour sans frais, le port
 
 <sup>3</sup> Si la stipulation d’un délai pour la présentation est contenue dans un endossement, l’endosseur, seul, peut s’en prévaloir.
 
-##### b. Force majeure
+###### b. Force majeure
 
 ###### Art. 1051 <a id="art-1051"></a>
 
@@ -13615,7 +13656,7 @@ pour la présentation au paiement en cas de clause de retour sans frais, le port
 
 <sup>6</sup> Ne sont point considérés comme constituant des cas de force majeure les faits purement personnels au porteur ou à celui qu’il a chargé de la présentation de la lettre ou de la confection du protêt.
 
-##### c. Enrichissement
+###### c. Enrichissement
 
 ###### Art. 1052 <a id="art-1052"></a>
 
@@ -13633,11 +13674,13 @@ VIII. Du transfert de la provision
 
 <sup>2</sup> Si le tireur déclare sur la lettre de change faire cession de ses droits relatifs à la provision, ceux-ci passent au porteur.
 
-<sup>3</sup> Après publication de la faillite ou notification de la cession, le tiré ne peut payer qu’au porteur dûment légitimé, contre remise de la lettre de change. IX. De l’intervention
+<sup>3</sup> Après publication de la faillite ou notification de la cession, le tiré ne peut payer qu’au porteur dûment légitimé, contre remise de la lettre de change.
 
-#### 1. Dispositions générales
+IX. De l’intervention
 
-##### Art. 1054 <a id="art-1054"></a>
+###### 1. Dispositions générales
+
+###### Art. 1054 <a id="art-1054"></a>
 
 <sup>1</sup> Le tireur, un endosseur ou un avaliseur peut indiquer une personne pour accepter ou payer au besoin.
 
@@ -13647,25 +13690,25 @@ VIII. Du transfert de la provision
 
 <sup>4</sup> L’intervenant est tenu de donner, dans un délai de deux jours ouvrables, avis de son intervention à celui pour qui il est intervenu. En cas d’inobservation de ce délai, il est responsable, s’il y a lieu, du préjudice causé par sa négligence sans que les dommages-intérêts puissent dépasser le montant de la lettre de change.
 
-#### 2. Acceptation par intervention
+###### 2. Acceptation par intervention
 
-##### a. Conditions. Situation du porteur
+###### a. Conditions. Situation du porteur
 
 ###### Art. 1055 <a id="art-1055"></a>
 
 <sup>1</sup> L’acceptation par intervention peut avoir lieu dans tous les cas où des recours sont ouverts, avant l’échéance, au porteur d’une lettre de change acceptable.
 
-<sup>2</sup> Lorsqu’il a été indiqué sur la lettre de change une personne pour l’accepter ou la payer au besoin au lieu du paiement, le porteur ne peut exercer avant l’échéance ses droits de recours contre celui qui a apposé l’indication et contre les signataires subséquents, à moins qu’il n’ait présenté la lettre de change à la personne désignée et que, celleci ayant refusé l’acceptation, ce refus n’ait été constaté par un protêt.
+<sup>2</sup> Lorsqu’il a été indiqué sur la lettre de change une personne pour l’accepter ou la payer au besoin au lieu du paiement, le porteur ne peut exercer avant l’échéance ses droits de recours contre celui qui a apposé l’indication et contre les signataires subséquents, à moins qu’il n’ait présenté la lettre de change à la personne désignée et que, celle-ci ayant refusé l’acceptation, ce refus n’ait été constaté par un protêt.
 
 <sup>3</sup> Dans les autres cas d’intervention, le porteur peut refuser l’acceptation par intervention. Toutefois s’il l’admet, il perd les recours qui lui appartiennent avant l’échéance contre celui pour qui l’acceptation a été donnée et contre les signataires subséquents.
 
-##### b. Forme
+###### b. Forme
 
 ###### Art. 1056 <a id="art-1056"></a>
 
 L’acceptation par intervention est mentionnée sur la lettre de change; elle est signée par l’intervenant. Elle indique pour le compte de qui elle a lieu; à défaut de cette indication, l’acceptation est réputée donnée pour le tireur.
 
-##### c. Obligation de l’accepteur; effets quant au droit de recours
+###### c. Obligation de l’accepteur; effets quant au droit de recours
 
 ###### Art. 1057 <a id="art-1057"></a>
 
@@ -13673,9 +13716,9 @@ L’acceptation par intervention est mentionnée sur la lettre de change; elle e
 
 <sup>2</sup> Malgré l’acceptation par intervention, celui pour lequel elle a été faite et ses garants peuvent exiger du porteur, contre remboursement de la somme indiquée à l’article 1045, la remise de la lettre de charge, du protêt et d’un compte acquitté, s’il y a lieu.
 
-#### 3. Paiement par intervention
+###### 3. Paiement par intervention
 
-##### a. Conditions
+###### a. Conditions
 
 ###### Art. 1058 <a id="art-1058"></a>
 
@@ -13685,7 +13728,7 @@ L’acceptation par intervention est mentionnée sur la lettre de change; elle e
 
 <sup>3</sup> Il doit être fait au plus tard le lendemain du dernier jour admis pour la confection du protêt faute de paiement.
 
-##### b. Obligation du porteur
+###### b. Obligation du porteur
 
 ###### Art. 1059 <a id="art-1059"></a>
 
@@ -13693,13 +13736,13 @@ L’acceptation par intervention est mentionnée sur la lettre de change; elle e
 
 <sup>2</sup> A défaut de protêt dans ce délai, celui qui a indiqué le besoin ou pour le compte de qui la lettre a été acceptée et les endosseurs postérieurs cessent d’être obligés.
 
-##### c. Conséquence du refus
+###### c. Conséquence du refus
 
 ###### Art. 1060 <a id="art-1060"></a>
 
 Le porteur qui refuse le paiement par intervention perd ses recours contre ceux qui auraient été libérés.
 
-##### d. Droit à la remise de la lettre, du protêt et de la quittance
+###### d. Droit à la remise de la lettre, du protêt et de la quittance
 
 ###### Art. 1061 <a id="art-1061"></a>
 
@@ -13707,7 +13750,7 @@ Le porteur qui refuse le paiement par intervention perd ses recours contre ceux 
 
 <sup>2</sup> La lettre de change et le protêt, s’il en a été dressé un, doivent être remis au payeur par intervention.
 
-##### e. Transfert des droits du porteur. Concours d’intervenants
+###### e. Transfert des droits du porteur. Concours d’intervenants
 
 ###### Art. 1062 <a id="art-1062"></a>
 
@@ -13719,9 +13762,9 @@ Le porteur qui refuse le paiement par intervention perd ses recours contre ceux 
 
 X. De la pluralité d’exemplaires (duplicata) et des copies
 
-#### 1. Pluralité d’exemplaires
+###### 1. Pluralité d’exemplaires
 
-##### a. Droit à plusieurs exemplaires
+###### a. Droit à plusieurs exemplaires
 
 ###### Art. 1063 <a id="art-1063"></a>
 
@@ -13731,7 +13774,7 @@ X. De la pluralité d’exemplaires (duplicata) et des copies
 
 <sup>3</sup> Tout porteur d’une lettre n’indiquant pas qu’elle a été tirée en un exemplaire unique peut exiger à ses frais la délivrance de plusieurs exemplaires. A cet effet, il doit s’adresser à son endosseur immédiat, qui est tenu de lui prêter ses soins pour agir contre son propre endosseur, et ainsi de suite, en remontant jusqu’au tireur. Les endosseurs sont tenus de reproduire les endossements sur les nouveaux exemplaires.
 
-##### b. Relation des divers exemplaires entre eux
+###### b. Relation des divers exemplaires entre eux
 
 ###### Art. 1064 <a id="art-1064"></a>
 
@@ -13739,7 +13782,7 @@ X. De la pluralité d’exemplaires (duplicata) et des copies
 
 <sup>2</sup> L’endosseur qui a transféré les exemplaires à différentes personnes, ainsi que les endosseurs subséquents, sont tenu à raison de tous les exemplaires portant leur signature et qui n’ont pas été restitués.
 
-##### c. Mention de l’acceptation
+###### c. Mention de l’acceptation
 
 ###### Art. 1065 <a id="art-1065"></a>
 
@@ -13747,11 +13790,12 @@ X. De la pluralité d’exemplaires (duplicata) et des copies
 
 <sup>2</sup> Si elle s’y refuse, le porteur ne peut exercer de recours qu’après avoir fait constater par un protêt:
 
-- 1. Que l’exemplaire envoyé à l’acceptation ne lui a pas été remis sur sa demande; 2. Que l’acceptation ou le paiement n’a pu être obtenu sur un au-tre exemplaire.
+- 1. Que l’exemplaire envoyé à l’acceptation ne lui a pas été remis sur sa demande;
+- 2. Que l’acceptation ou le paiement n’a pu être obtenu sur un autre exemplaire.
 
-#### 2. Copies
+###### 2. Copies
 
-##### a. Forme et effets
+###### a. Forme et effets
 
 ###### Art. 1066 <a id="art-1066"></a>
 
@@ -13761,7 +13805,7 @@ X. De la pluralité d’exemplaires (duplicata) et des copies
 
 <sup>3</sup> Elle peut être endossée et avalisée de la même manière et avec les mêmes effets que l’original.
 
-##### b. Délivrance de l’original
+###### b. Délivrance de l’original
 
 ###### Art. 1067 <a id="art-1067"></a>
 
@@ -13779,9 +13823,9 @@ En cas d’altération du texte d’une lettre de change, les signataires posté
 
 XII. De la prescription
 
-#### 1. Délais
+###### 1. Délais
 
-##### Art. 1069 <a id="art-1069"></a>
+###### Art. 1069 <a id="art-1069"></a>
 
 <sup>1</sup> Toutes actions résultant de la lettre de change contre l’accepteur se prescrivent par trois ans à compter de la date de l’échéance.
 
@@ -13789,15 +13833,15 @@ XII. De la prescription
 
 <sup>3</sup> Les actions des endosseurs les uns contre les autres et contre le tireur se prescrivent par six mois à partir du jour où l’endosseur a remboursé la lettre ou du jour où il a été lui-même actionné.
 
-#### 2. Interruption
+###### 2. Interruption
 
-##### a. Causes
+###### a. Causes
 
 ###### Art. 1070 <a id="art-1070"></a>
 
 La prescription est interrompue par l’introduction d’une action en justice, une réquisition de poursuite, une dénonciation d’instance ou par une production faite dans la faillite.
 
-##### b. Effets
+###### b. Effets
 
 ###### Art. 1071 <a id="art-1071"></a>
 
@@ -13807,9 +13851,9 @@ La prescription est interrompue par l’introduction d’une action en justice, 
 
 XIII. De l’annulation
 
-#### 1. Mesures provisionnelles
+###### 1. Mesures provisionnelles
 
-##### Art. 1072 <a id="art-1072"></a>
+###### Art. 1072 <a id="art-1072"></a>
 
 <sup>1</sup> Celui qui est dessaisi sans sa volonté d’une lettre de change peut requérir du juge une ordonnance interdisant au tiré de payer le titre.[^art_1072-1]
 
@@ -13817,17 +13861,17 @@ XIII. De l’annulation
 
 [^art_1072-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 
-#### 2. Si le détenteur du titre est connu
+###### 2. Si le détenteur du titre est connu
 
-##### Art. 1073 <a id="art-1073"></a>
+###### Art. 1073 <a id="art-1073"></a>
 
 <sup>1</sup> Lorsque le détenteur de la lettre de change est connu, le juge fixe au requérant un délai convenable pour intenter l’action en restitution.
 
-<sup>2</sup> Si le requérant n’actionne pas dans le délai fixé, le juge lève l’inter-diction de payer faite au tiré.
+<sup>2</sup> Si le requérant n’actionne pas dans le délai fixé, le juge lève l’interdiction de payer faite au tiré.
 
-#### 3. Si le détenteur est inconnu
+###### 3. Si le détenteur est inconnu
 
-##### a. Obligation du requérant
+###### a. Obligation du requérant
 
 ###### Art. 1074 <a id="art-1074"></a>
 
@@ -13835,13 +13879,13 @@ XIII. De l’annulation
 
 <sup>2</sup> Celui qui demande l’annulation doit rendre plausible qu’il a été dessaisi du titre sans sa volonté et en produire une copie ou en indiquer la teneur essentielle.
 
-##### b. Sommation
+###### b. Sommation
 
 ###### Art. 1075 <a id="art-1075"></a>
 
-Après ces justifications, le juge somme le détenteur inconnu de pro-duire la lettre de change dans un délai déterminé, sous peine d’en voir prononcer l’annulation.
+Après ces justifications, le juge somme le détenteur inconnu de produire la lettre de change dans un délai déterminé, sous peine d’en voir prononcer l’annulation.
 
-##### c. Délais
+###### c. Délais
 
 ###### Art. 1076 <a id="art-1076"></a>
 
@@ -13851,17 +13895,17 @@ Après ces justifications, le juge somme le détenteur inconnu de pro-duire la l
 
 <sup>3</sup> Le délai court, à l’égard des lettres de change échues, dès le jour où la première sommation a été publiée et, à l’égard des titres non échus, dès l’échéance.
 
-##### d. Publication
+###### d. Publication
 
 ###### Art. 1077 <a id="art-1077"></a>
 
-<sup>1</sup> La sommation de produire est publiée trois fois dans la Feuille officielle suisse du commerce.
+<sup>1</sup> La sommation de produire est publiée trois fois dans la *Feuille offi**cielle suisse du commerce*.
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
-#### 4. Effets
+###### 4. Effets
 
-##### a. En cas de pro-duction du titre
+###### a. En cas de production du titre
 
 ###### Art. 1078 <a id="art-1078"></a>
 
@@ -13869,7 +13913,7 @@ Après ces justifications, le juge somme le détenteur inconnu de pro-duire la l
 
 <sup>2</sup> Si l’action n’est pas intentée dans ce délai, le juge restitue le titre à celui qui l’a produit et lève l’interdiction de payer faite au tiré.
 
-##### b. Si le titre n’est pas produit
+###### b. Si le titre n’est pas produit
 
 ###### Art. 1079 <a id="art-1079"></a>
 
@@ -13877,17 +13921,19 @@ Après ces justifications, le juge somme le détenteur inconnu de pro-duire la l
 
 <sup>2</sup> Dès lors l’action de change peut être encore intentée contre l’accepteur.
 
-#### 5. Ordonnances du juge
+###### 5. Ordonnances du juge
 
-##### Art. 1080 <a id="art-1080"></a>
+###### Art. 1080 <a id="art-1080"></a>
 
 <sup>1</sup> Le juge peut, déjà avant de prononcer l’annulation, ordonner à l’accepteur de consigner le montant de la lettre de change ou, contre sûreté suffisante, de le payer.
 
-<sup>2</sup> Le montant de la sûreté garantit celui qui, de bonne foi, est devenu acquéreur de la lettre de change; il peut être retiré si le titre est annulé ou si les droits en dérivant sont éteints pour quelque autre cause. XIV. Dispositions générales
+<sup>2</sup> Le montant de la sûreté garantit celui qui, de bonne foi, est devenu acquéreur de la lettre de change; il peut être retiré si le titre est annulé ou si les droits en dérivant sont éteints pour quelque autre cause.
 
-#### 1. Délais
+XIV. Dispositions générales
 
-##### a. Jours fériés
+###### 1. Délais
+
+###### a. Jours fériés
 
 ###### Art. 1081 <a id="art-1081"></a>
 
@@ -13898,21 +13944,21 @@ Après ces justifications, le juge somme le détenteur inconnu de pro-duire la l
 [^art_1081-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1er de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
 [^art_1081-2]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1er de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
 
-##### b. Calcul des délais
+###### b. Calcul des délais
 
 ###### Art. 1082 <a id="art-1082"></a>
 
 Les délais légaux ou conventionnels ne comprennent pas le jour qui leur sert de point de départ.
 
-##### c. Exclusion des jours de grâce
+###### c. Exclusion des jours de grâce
 
 ###### Art. 1083 <a id="art-1083"></a>
 
 Aucun jour de grâce, ni légal ni judiciaire n’est admis.
 
-#### 2. Lieu où doivent se faire les actes relatifs à la lettre de change
+###### 2. Lieu où doivent se faire les actes relatifs à la lettre de change
 
-##### Art. 1084 <a id="art-1084"></a>
+###### Art. 1084 <a id="art-1084"></a>
 
 <sup>1</sup> La présentation à l’acceptation ou au paiement, le protêt, la demande de duplicata, ainsi que tous les autres actes à faire auprès d’une personne déterminée, doivent être faits dans ses bureaux ou, à défaut de bureaux, dans sa demeure.
 
@@ -13920,9 +13966,9 @@ Aucun jour de grâce, ni légal ni judiciaire n’est admis.
 
 <sup>3</sup> Toutefois, ces recherches peuvent être abandonnées si les informations prises auprès de la police ou de l’office postal de la localité sont restées infructueuses.
 
-#### 3. Signature manuscrite; signa-
+###### 3. Signature manuscrite; signature des aveugles
 
-##### Art. 1085 <a id="art-1085"></a>
+###### Art. 1085 <a id="art-1085"></a>
 
 <sup>1</sup> Les déclarations faites par lettre de change doivent porter la signature manuscrite de leur auteur.
 
@@ -13932,17 +13978,17 @@ Aucun jour de grâce, ni légal ni judiciaire n’est admis.
 
 XV. Du conflit des lois
 
-#### 1. Capacité de s’obliger
+###### 1. Capacité de s’obliger
 
-##### Art. 1086 <a id="art-1086"></a>
+###### Art. 1086 <a id="art-1086"></a>
 
 <sup>1</sup> La capacité d’une personne pour s’engager par lettre de change et billet à ordre est déterminée par sa loi nationale. Si cette loi nationale déclare compétente la loi d’un autre pays, cette dernière loi est appliquée.
 
 <sup>2</sup> La personne qui serait incapable, d’après la loi indiquée par l’alinéa précédent, est néanmoins valablement tenue, si la signature a été donnée sur le territoire d’un pays d’après la législation duquel la personne aurait été capable.
 
-#### 2. Forme et délais des engagements de change
+###### 2. Forme et délais des engagements de change
 
-##### a. En général
+###### a. En général
 
 ###### Art. 1087 <a id="art-1087"></a>
 
@@ -13952,21 +13998,21 @@ XV. Du conflit des lois
 
 <sup>3</sup> De même, les engagements pris en matière de lettre de change ou de billet à ordre à l’étranger par un Suisse seront valables en Suisse à l’égard d’un autre ressortissant de ce pays, pourvu qu’ils aient été pris dans une forme prévue par la loi suisse.
 
-##### b. Actes destinés à exercer et conserver les droits en matière de change
+###### b. Actes destinés à exercer et conserver les droits en matière de change
 
 ###### Art. 1088 <a id="art-1088"></a>
 
 La forme et les délais du protêt, ainsi que la forme des autres actes nécessaires à l’exercice ou à la conservation des droits en matière de lettre de change et de billet à ordre, sont réglés par les lois du pays sur le territoire duquel doit être dressé le protêt ou passé l’acte en question.
 
-##### c. Exercice de recours
+###### c. Exercice de recours
 
 ###### Art. 1089 <a id="art-1089"></a>
 
 Les délais de l’exercice de l’action en recours restent déterminés pour tous les signataires par la loi du lieu de la création du titre.
 
-#### 3. Effets des engagements de change
+###### 3. Effets des engagements de change
 
-##### a. En général
+###### a. En général
 
 ###### Art. 1090 <a id="art-1090"></a>
 
@@ -13974,42 +14020,45 @@ Les délais de l’exercice de l’action en recours restent déterminés pour t
 
 <sup>2</sup> Les effets que produisent les signatures des autres obligés par lettre de change ou billet à ordre sont déterminés par la loi du pays sur le territoire duquel les signatures ont été données.
 
-##### b. Acceptation partielle et paiement partiel
+###### b. Acceptation partielle et paiement partiel
 
 ###### Art. 1091 <a id="art-1091"></a>
 
 La loi du pays où la lettre de change est payable règle la question de savoir si l’acceptation peut être restreinte à une partie de la somme ou si le porteur est tenu ou non de recevoir un paiement partiel.
 
-##### c. Paiement
+###### c. Paiement
 
 ###### Art. 1092 <a id="art-1092"></a>
 
 Le paiement à l’échéance, en particulier le calcul du jour de l’échéance et du paiement, de même que le paiement des lettres de change dont le montant est exprimé en monnaie étrangère, se règlent conformément à la loi du pays dans le territoire duquel le titre est payable.
 
-##### d. Droits dérivant de l’enrichissement
+###### d. Droits dérivant de l’enrichissement
 
 ###### Art. 1093 <a id="art-1093"></a>
 
 L’action exercée pour cause d’enrichissement illégitime contre le tiré, contre le domiciliataire ou contre la personne ou raison de commerce pour le compte de laquelle la lettre de change a été tirée se règle en conformité de la loi du pays où ces personnes sont domiciliées.
 
-##### e. Transfert de la créance
+###### e. Transfert de la créance
 
 ###### Art. 1094 <a id="art-1094"></a>
 
 La loi du lieu de la création du titre détermine si le porteur d’une lettre de change acquiert la créance qui a donné lieu à l’émission du titre.
 
-##### f. Annulation
+###### f. Annulation
 
 ###### Art. 1095 <a id="art-1095"></a>
 
 La loi du pays où la lettre de change ou le billet à ordre sont payables détermine les mesures à prendre en cas de perte ou de vol de la lettre de change ou du billet à ordre.
 
-### C. Du billet à ordre
+##### C. Du billet à ordre
 
-#### Art. 1096 <a id="art-1096"></a>
+###### 1. Enonciations
 
-Le billet à ordre contient: 1. La dénomination du titre insérée dans le texte même et exprimée dans la langue employée pour la rédaction de ce titre;
+###### Art. 1096 <a id="art-1096"></a>
 
+Le billet à ordre contient:
+
+- 1. La dénomination du titre insérée dans le texte même et exprimée dans la langue employée pour la rédaction de ce titre;
 - 2. La promesse pure et simple de payer une somme déterminée;
 - 3. L’indication de l’échéance;
 - 4. Celle du lieu où le paiement doit s’effectuer;
@@ -14017,9 +14066,9 @@ Le billet à ordre contient: 1. La dénomination du titre insérée dans le text
 - 6. L’indication de la date et du lieu où le billet est souscrit;
 - 7. La signature de celui qui émet le titre (souscripteur).
 
-#### 2. Défaut d’énonciations
+###### 2. Défaut d’énonciations
 
-##### Art. 1097 <a id="art-1097"></a>
+###### Art. 1097 <a id="art-1097"></a>
 
 <sup>1</sup> Le titre dans lequel une des énonciations indiquées à l’article précédent fait défaut ne vaut pas comme billet à ordre, sauf dans les cas déterminés par les alinéas suivants.
 
@@ -14029,9 +14078,9 @@ Le billet à ordre contient: 1. La dénomination du titre insérée dans le text
 
 <sup>4</sup> Le billet à ordre n’indiquant pas le lieu de sa création est considéré comme souscrit dans le lieu désigné à côté du nom du souscripteur.
 
-#### 3. Renvoi aux règles sur la lettre de change
+###### 3. Renvoi aux règles sur la lettre de change
 
-##### Art. 1098 <a id="art-1098"></a>
+###### Art. 1098 <a id="art-1098"></a>
 
 <sup>1</sup> Sont applicables au billet à ordre, en tant qu’elles ne sont pas incompatibles avec la nature de ce titre, les dispositions relatives à la lettre de change et concernant:
 
@@ -14043,19 +14092,21 @@ les jours fériés, la computation des délais, l’interdiction des jours de gr
 
 <sup>3</sup> Sont également applicables au billet à ordre, les dispositions relatives à l’aval (art. 1020 à 1022); dans le cas prévu à l’article 1021, dernier alinéa, si l’aval n’indique pas pour le compte de qui il a été donné, il est réputé l’avoir été pour le compte du souscripteur du billet à ordre.
 
-#### 4. Responsabilité du souscripteur; présentation et délai de vue
+###### 4. Responsabilité du souscripteur; présentation et délai de vue
 
-##### Art. 1099 <a id="art-1099"></a>
+###### Art. 1099 <a id="art-1099"></a>
 
 <sup>1</sup> Le souscripteur d’un billet à ordre est obligé de la même manière que l’accepteur d’une lettre de change.
 
 <sup>2</sup> Les billets à ordre payables à un certain délai de vue doivent être présentés au visa du souscripteur dans les délais fixés à l’article 1013. Le délai de vue court de la date du visa signé du souscripteur sur le billet. Le refus du souscripteur de donner son visa daté est constaté par un protêt (art. 1015) dont la date sert de point de départ au délai de vue.
 
-### Chapitre V: Du chèque I. De la création et de la forme du chèque
+#### Chapitre V: Du chèque
 
-#### 1. Enonciations
+##### I. De la création et de la forme du chèque
 
-##### Art. 1100 <a id="art-1100"></a>
+###### 1. Enonciations
+
+###### Art. 1100 <a id="art-1100"></a>
 
 Le chèque contient:
 
@@ -14066,9 +14117,9 @@ Le chèque contient:
 - 5. L’indication de la date et du lieu où le chèque est créé;
 - 6. La signature de celui qui émet le chèque (tireur).
 
-#### 2. Défaut d’énonciations
+###### 2. Défaut d’énonciations
 
-##### Art. 1101 <a id="art-1101"></a>
+###### Art. 1101 <a id="art-1101"></a>
 
 <sup>1</sup> Le titre dans lequel une des énonciations indiquées à l’article précédent fait défaut ne vaut pas comme chèque, sauf dans les cas déterminés par les alinéas suivants.
 
@@ -14078,17 +14129,17 @@ Le chèque contient:
 
 <sup>4</sup> Le chèque sans indication du lieu de sa création est considéré comme souscrit dans le lieu désigné à côté du nom du tireur.
 
-#### 3. Désignation du tiré
+###### 3. Désignation du tiré
 
-##### Art. 1102 <a id="art-1102"></a>
+###### Art. 1102 <a id="art-1102"></a>
 
 <sup>1</sup> Les chèques payables en Suisse ne peuvent être tirés que sur des banquiers.
 
 <sup>2</sup> Un chèque tiré sur une autre personne vaut comme simple assignation.
 
-#### 4. Provision préalable
+###### 4. Provision préalable
 
-##### Art. 1103 <a id="art-1103"></a>
+###### Art. 1103 <a id="art-1103"></a>
 
 <sup>1</sup> Le chèque ne peut être émis que si le tireur a des fonds à sa disposition chez le tiré et conformément à une convention, expresse ou tacite, d’après laquelle le tireur a le droit de disposer de ces fonds par chèque. Néanmoins, en cas d’inobservation de ces prescriptions, la validité du titre comme chèque n’est pas atteinte.
 
@@ -14096,15 +14147,15 @@ Le chèque contient:
 
 <sup>3</sup> Le tireur qui émet un chèque sans posséder de provision chez le tiré pour la somme indiquée doit au porteur 5 pour cent du montant non couvert du chèque, outre la réparation du dommage causé.
 
-#### 5. Acceptation exclue
+###### 5. Acceptation exclue
 
-##### Art. 1104 <a id="art-1104"></a>
+###### Art. 1104 <a id="art-1104"></a>
 
 Le chèque ne peut pas être accepté. Une mention d’acceptation portée sur le chèque est réputée non écrite.
 
-#### 6. Désignation du créancier
+###### 6. Désignation du créancier
 
-##### Art. 1105 <a id="art-1105"></a>
+###### Art. 1105 <a id="art-1105"></a>
 
 <sup>1</sup> Le chèque peut être stipulé payable:
 
@@ -14118,33 +14169,33 @@ au porteur.
 
 <sup>3</sup> Le chèque sans indication du bénéficiaire vaut comme chèque au porteur.
 
-#### 7. Stipulation d’intérêts
+###### 7. Stipulation d’intérêts
 
-##### Art. 1106 <a id="art-1106"></a>
+###### Art. 1106 <a id="art-1106"></a>
 
 Toute stipulation d’intérêts insérée dans le chèque est réputée non écrite.
 
-#### 8. Lieux de paiement et chèque domicilié
+###### 8. Lieux de paiement et chèque domicilié
 
-##### Art. 1107 <a id="art-1107"></a>
+###### Art. 1107 <a id="art-1107"></a>
 
 Le chèque peut être payable au domicile d’un tiers, soit dans la localité où le tiré a son domicile, soit dans une autre localité, à condition toutefois que le tiers soit banquier.
 
-### II. De la transmission
+##### II. De la transmission
 
-#### 1. Transmissibilité
+###### 1. Transmissibilité
 
-##### Art. 1108 <a id="art-1108"></a>
+###### Art. 1108 <a id="art-1108"></a>
 
 <sup>1</sup> Le chèque stipulé payable au profit d’une personne dénommée avec ou sans clause expresse «à ordre» est transmissible par la voie de l’endossement.
 
 <sup>2</sup> Le chèque stipulé payable au profit d’une personne dénommée avec la clause «non à ordre» ou une clause équivalente n’est transmissible que dans la forme et avec les effets d’une cession ordinaire.
 
-<sup>3</sup> L’endossement peut être fait même au profit du tireur ou de tout au-tre obligé. Ces personnes peuvent endosser le chèque à nouveau.
+<sup>3</sup> L’endossement peut être fait même au profit du tireur ou de tout autre obligé. Ces personnes peuvent endosser le chèque à nouveau.
 
-#### 2. Eléments
+###### 2. Eléments
 
-##### Art. 1109 <a id="art-1109"></a>
+###### Art. 1109 <a id="art-1109"></a>
 
 <sup>1</sup> L’endossement doit être pur et simple. Toute condition à laquelle il est subordonné est réputée non écrite.
 
@@ -14154,55 +14205,55 @@ Le chèque peut être payable au domicile d’un tiers, soit dans la localité o
 
 <sup>4</sup> L’endossement au porteur vaut comme endossement en blanc.
 
-<sup>5</sup> L’endossement au tiré ne vaut que comme quittance, sauf dans le cas où le tiré a plusieurs établissements et où l’endossement est fait au bénéfice d’un établissement autre que celui sur lequel le chèque a été tiré.
+<sup>5</sup> L’endossement au tiré ne vaut que comme quittance, sauf dans le cas où le tiré a plusieurs établissements et où l’endossement est fait au <br>bénéfice d’un établissement autre que celui sur lequel le chèque a été tiré.
 
-#### 3. Légitimation du porteur
+###### 3. Légitimation du porteur
 
-##### Art. 1110 <a id="art-1110"></a>
+###### Art. 1110 <a id="art-1110"></a>
 
-Le détenteur d’un chèque endossable est considéré comme porteur légitime s’il justifie de son droit par une suite ininterrompue d’endossements, même si le dernier endossement est en blanc. Les endossements biffés sont, à cet égard, réputés non écrits. Quand un endossement en blanc est suivi d’un autre endossement, le signataire de celuici est réputé avoir acquis le chèque par l’endossement en blanc.
+Le détenteur d’un chèque endossable est considéré comme porteur légitime s’il justifie de son droit par une suite ininterrompue d’endossements, même si le dernier endossement est en blanc. Les endossements biffés sont, à cet égard, réputés non écrits. Quand un endossement en blanc est suivi d’un autre endossement, le signataire de celui-ci est réputé avoir acquis le chèque par l’endossement en blanc.
 
-#### 4. Chèque au porteur
+###### 4. Chèque au porteur
 
-##### Art. 1111 <a id="art-1111"></a>
+###### Art. 1111 <a id="art-1111"></a>
 
 Un endossement figurant sur un chèque au porteur rend l’endosseur responsable aux termes des dispositions qui régissent le recours; il ne convertit, d’ailleurs, pas le titre en un chèque à ordre.
 
-#### 5. Dépossession
+###### 5. Dépossession
 
-##### Art. 1112 <a id="art-1112"></a>
+###### Art. 1112 <a id="art-1112"></a>
 
 Lorsqu’une personne a été dépossédée d’un chèque par quelque événement que ce soit, le porteur entre les mains duquel le chèque est parvenu – soit qu’il s’agisse d’un chèque au porteur, soit qu’il s’agisse d’un chèque endossable pour lequel le porteur justifie de son droit de la manière indiquée à l’article 1110 – n’est tenu de se dessaisir du chèque que s’il l’a acquis de mauvaise foi ou si, en l’acquérant, il a commis une faute lourde.
 
-#### 6. Droits dérivant de l’endossement postérieur à l’échéance ou au protêt
+###### 6. Droits dérivant de l’endossement postérieur à l’échéance ou au protêt
 
-##### Art. 1113 <a id="art-1113"></a>
+###### Art. 1113 <a id="art-1113"></a>
 
 <sup>1</sup> L’endossement fait après le protêt ou une constatation équivalente, ou après l’expiration du délai de présentation, ne produit que les effets d’une cession ordinaire.
 
 <sup>2</sup> Sauf preuve contraire, l’endossement sans date est présumé avoir été fait avant le protêt ou les constatations équivalentes ou avant l’expiration du délai visé à l’alinéa précédent.
 
-### III. De l’aval
+##### III. De l’aval
 
-#### Art. 1114 <a id="art-1114"></a>
+###### Art. 1114 <a id="art-1114"></a>
 
 <sup>1</sup> Le paiement d’un chèque peut être garanti pour tout ou partie de son montant par un aval.
 
 <sup>2</sup> Cette garantie est fournie par un tiers, sauf le tiré, ou même par un signataire du chèque.
 
-### IV. De la présentation et du paiement
+##### IV. De la présentation et du paiement
 
-#### 1. Echéance
+###### 1. Echéance
 
-##### Art. 1115 <a id="art-1115"></a>
+###### Art. 1115 <a id="art-1115"></a>
 
 <sup>1</sup> Le chèque est payable à vue. Toute mention contraire est réputée non écrite.
 
 <sup>2</sup> Le chèque présenté au paiement avant le jour indiqué comme date d’émission est payable le jour de la présentation.
 
-#### 2. Présentation au paiement
+###### 2. Présentation au paiement
 
-##### Art. 1116 <a id="art-1116"></a>
+###### Art. 1116 <a id="art-1116"></a>
 
 <sup>1</sup> Le chèque émis et payable dans le même pays doit être présenté au paiement dans le délai de huit jours.
 
@@ -14212,21 +14263,21 @@ Lorsqu’une personne a été dépossédée d’un chèque par quelque événeme
 
 <sup>4</sup> Le point de départ des délais susindiqués est le jour porté sur le chèque comme date d’émission.
 
-#### 3. Ancien style
+###### 3. Ancien style
 
-##### Art. 1117 <a id="art-1117"></a>
+###### Art. 1117 <a id="art-1117"></a>
 
 Lorsqu’un chèque est tiré entre deux places ayant des calendriers différents, le jour de l’émission sera ramené au jour correspondant du calendrier du lieu du paiement.
 
-#### 4. Présentation à une chambre de compensation
+###### 4. Présentation à une chambre de compensation
 
-##### Art. 1118 <a id="art-1118"></a>
+###### Art. 1118 <a id="art-1118"></a>
 
 La présentation d’un chèque à une chambre de compensation dirigée par la Banque nationale suisse équivaut à la présentation au paiement.
 
-#### 5. Révocation
+###### 5. Révocation
 
-##### a. En général
+###### a. En général
 
 ###### Art. 1119 <a id="art-1119"></a>
 
@@ -14236,23 +14287,23 @@ La présentation d’un chèque à une chambre de compensation dirigée par la B
 
 <sup>3</sup> Si le tireur allègue que le chèque a été perdu par lui ou par un tiers, il peut en interdire le paiement au tiré.
 
-##### b. En cas de mort, d’incapacité et de faillite
+###### b. En cas de mort, d’incapacité et de faillite
 
 ###### Art. 1120 <a id="art-1120"></a>
 
 Ni le décès du tireur ni son incapacité survenant après l’émission ni sa faillite ne touchent aux effets du chèque.
 
-#### 6. Vérification des endosse-
+###### 6. Vérification des endossements
 
-##### Art. 1121 <a id="art-1121"></a>
+###### Art. 1121 <a id="art-1121"></a>
 
 Le tiré qui paie un chèque endossable est obligé de vérifier la régularité de la suite des endossements mais non la signature des endosseurs.
 
-#### 7. Paiement en monnaie étrangère
+###### 7. Paiement en monnaie étrangère
 
-##### Art. 1122 <a id="art-1122"></a>
+###### Art. 1122 <a id="art-1122"></a>
 
-<sup>1</sup> Lorsqu’un chèque est stipulé payable en une monnaie n’ayant pas cours au lieu du paiement, le montant peut en être payé, dans le délai de présentation du chèque, en la monnaie du pays d’après sa valeur au jour du paiement. Si le paiement n’a pas été effectué à la présentation, le porteur peut, à son choix, demander que le montant du chèque soit payé dans la monnaie du pays d’après le cours, soit du jour de la pré-sentation, soit du jour du paiement.
+<sup>1</sup> Lorsqu’un chèque est stipulé payable en une monnaie n’ayant pas cours au lieu du paiement, le montant peut en être payé, dans le délai de présentation du chèque, en la monnaie du pays d’après sa valeur au jour du paiement. Si le paiement n’a pas été effectué à la présentation, le porteur peut, à son choix, demander que le montant du chèque soit payé dans la monnaie du pays d’après le cours, soit du jour de la présentation, soit du jour du paiement.
 
 <sup>2</sup> Les usages du lieu du paiement servent à déterminer la valeur de la monnaie étrangère. Toutefois, le tireur peut stipuler que la somme à payer sera calculée d’après un cours déterminé dans le chèque.
 
@@ -14260,11 +14311,11 @@ Le tiré qui paie un chèque endossable est obligé de vérifier la régularité
 
 <sup>4</sup> Si le montant du chèque est indiqué dans une monnaie ayant la même dénomination, mais une valeur différente, dans le pays d’émission et dans celui du paiement, on est présumé s’être référé à la monnaie du lieu du paiement.
 
-### V. Du chèque barré et du chèque à porter en compte
+##### V. Du chèque barré et du chèque à porter en compte
 
-#### 1. Chèque barré
+###### 1. Chèque barré
 
-##### a. Définition
+###### a. Définition
 
 ###### Art. 1123 <a id="art-1123"></a>
 
@@ -14278,7 +14329,7 @@ Le tiré qui paie un chèque endossable est obligé de vérifier la régularité
 
 <sup>5</sup> Le biffage du barrement ou du nom du banquier désigné est réputé non avenu.
 
-##### b. Effets
+###### b. Effets
 
 ###### Art. 1124 <a id="art-1124"></a>
 
@@ -14292,9 +14343,9 @@ Le tiré qui paie un chèque endossable est obligé de vérifier la régularité
 
 <sup>5</sup> Le tiré ou le banquier qui n’observe pas les dispositions ci-dessus est responsable du préjudice jusqu’à concurrence du montant du chèque.
 
-#### 2. Chèque à porter en compte
+###### 2. Chèque à porter en compte
 
-##### a. En général
+###### a. En général
 
 ###### Art. 1125 <a id="art-1125"></a>
 
@@ -14306,7 +14357,7 @@ Le tiré qui paie un chèque endossable est obligé de vérifier la régularité
 
 <sup>4</sup> Le tiré qui n’observe pas les dispositions ci-dessus est responsable du préjudice jusqu’à concurrence du montant du chèque.
 
-##### b. Droits du porteur en cas de faillite, suspension de paiements, saisie
+###### b. Droits du porteur en cas de faillite, suspension de paiements, saisie
 
 ###### Art. 1126 <a id="art-1126"></a>
 
@@ -14316,17 +14367,17 @@ Le tiré qui paie un chèque endossable est obligé de vérifier la régularité
 
 [^art_1126-1]: RS 952.0
 
-##### c. Droits du porteur en cas de refus d’opérer virement ou compensation
+###### c. Droits du porteur en cas de refus d’opérer virement ou compensation
 
 ###### Art. 1127 <a id="art-1127"></a>
 
 Le porteur d’un chèque de compensation a, en outre, le droit d’exercer son recours s’il établit que le tiré refuse d’en opérer le virement sans condition ou si la chambre de compensation du lieu de paiement déclare que ce chèque ne se prête pas à éteindre des dettes du porteur.
 
-### VI. Du recours faute de paiement
+##### VI. Du recours faute de paiement
 
-#### 1. Droits du porteur
+###### 1. Droits du porteur
 
-##### Art. 1128 <a id="art-1128"></a>
+###### Art. 1128 <a id="art-1128"></a>
 
 Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autres obligés, si le chèque, présenté en temps utile, n’est pas payé et si le refus de paiement est constaté:
 
@@ -14334,28 +14385,28 @@ Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autr
 - 2. Soit par une déclaration du tiré, datée et écrite sur le chèque avec l’indication du jour de la présentation;
 - 3. Soit par une déclaration datée d’une chambre de compensation constatant que le chèque a été remis en temps utile et qu’il n’a pas été payé.
 
-#### 2. Protêt. Délais
+###### 2. Protêt. Délais
 
-##### Art. 1129 <a id="art-1129"></a>
+###### Art. 1129 <a id="art-1129"></a>
 
 <sup>1</sup> Le protêt ou la constatation équivalente doit être fait avant l’expiration du délai de présentation.
 
 <sup>2</sup> Si la présentation a lieu le dernier jour du délai, le protêt ou la constatation équivalente peut être établi le premier jour ouvrable suivant.
 
-#### 3. Etendue du recours
+###### 3. Etendue du recours
 
-##### Art. 1130 <a id="art-1130"></a>
+###### Art. 1130 <a id="art-1130"></a>
 
 Le porteur peut réclamer à celui contre lequel il exerce son recours:
 
 - 1. Le montant du chèque non payé;
-- 2. Les intérêts au taux de 6 pour cent à partir du jour de la pré-sentation;
+- 2. Les intérêts au taux de 6 pour cent à partir du jour de la présentation;
 - 3. Les frais du protêt ou de la constatation équivalente, ceux des avis donnés, ainsi que les autres frais;
 - 4. Un droit de commission d’un tiers pour cent au plus.
 
-#### 4. Réserve concernant la force majeure
+###### 4. Réserve concernant la force majeure
 
-##### Art. 1131 <a id="art-1131"></a>
+###### Art. 1131 <a id="art-1131"></a>
 
 <sup>1</sup> Quand la présentation du chèque, la confection du protêt ou la constatation équivalente dans les délais prescrits est empêchée par un obstacle insurmontable (prescription légale d’un Etat quelconque ou autre cas de force majeure), ces délais sont prolongés.
 
@@ -14367,83 +14418,83 @@ Le porteur peut réclamer à celui contre lequel il exerce son recours:
 
 <sup>5</sup> Ne sont pas considérés comme constituant des cas de force majeure les faits purement personnels au porteur ou à celui qu’il a chargé de la présentation du chèque ou de l’établissement du protêt ou d’une constatation équivalente.
 
-### VII. Du chèque faux ou falsifié
+##### VII. Du chèque faux ou falsifié
 
-#### Art. 1132 <a id="art-1132"></a>
+###### Art. 1132 <a id="art-1132"></a>
 
 Le dommage résultant d’un chèque faux ou falsifié est à la charge du tiré si aucune faute n’est imputable à la personne désignée comme tireur dans le titre; la faute du tireur consistera notamment dans le fait de n’avoir pas veillé avec assez de soin à la conservation des formulaires de chèque qui lui ont été remis.
 
-### VIII. De la pluralité d’exemplaires
+##### VIII. De la pluralité d’exemplaires
 
-#### Art. 1133 <a id="art-1133"></a>
+###### Art. 1133 <a id="art-1133"></a>
 
 Sauf les chèques au porteur, tout chèque émis dans un pays et payable dans un autre pays ou dans une partie d’outre-mer du même pays et vice versa, ou bien émis et payable dans la même partie ou dans diverses parties d’outre-mer du même pays, peut être tiré en plusieurs exemplaires identiques. Lorsqu’un chèque est établi en plusieurs exemplaires, ces exemplaires doivent être numérotés dans le texte même du titre, faute de quoi chacun d’eux est considéré comme un chèque distinct.
 
-### IX. De la prescription
+##### IX. De la prescription
 
-#### Art. 1134 <a id="art-1134"></a>
+###### Art. 1134 <a id="art-1134"></a>
 
 <sup>1</sup> Les actions en recours du porteur contre les endosseurs, le tireur et les autres obligés se prescrivent par six mois à partir de l’expiration du délai de présentation.
 
 <sup>2</sup> Les actions en recours des divers obligés au paiement d’un chèque les uns contre les autres se prescrivent par six mois à partir du jour où l’obligé a remboursé le chèque ou du jour où il a été lui-même actionné.
 
-### X. Dispositions générales
+##### X. Dispositions générales
 
-#### 1. Définition du «banquier»
+###### 1. Définition du «banquier»
 
-##### Art. 1135 <a id="art-1135"></a>
+###### Art. 1135 <a id="art-1135"></a>
 
 Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce qui sont soumises à la loi fédérale du 8 novembre 1934[^art_1135-1] sur les banques et les caisses d’épargne.
 
 [^art_1135-1]: RS 952.0
 
-#### 2. Délais
+###### 2. Délais
 
-##### a. Jours fériés
+###### a. Jours fériés
 
 ###### Art. 1136 <a id="art-1136"></a>
 
 <sup>1</sup> La présentation et le protêt d’un chèque ne peuvent être faits qu’un jour ouvrable.
 
-<sup>2</sup> Lorsque le dernier jour du délai accordé par la loi pour l’accomplissement des actes relatifs au chèque et notamment pour la présentation ou pour l’établissement du protêt ou d’un acte équivalent, est un dimanche ou un autre jour reconnu férié[^art_1136-1] par l’Etat, ce délai est pro-rogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
+<sup>2</sup> Lorsque le dernier jour du délai accordé par la loi pour l’accomplissement des actes relatifs au chèque et notamment pour la présentation ou pour l’établissement du protêt ou d’un acte équivalent, est un dimanche ou un autre jour reconnu férié[^art_1136-1] par l’Etat, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 
 [^art_1136-1]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1er de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi – RS 173.110.3).
 
-##### b. Calcul des délais
+###### b. Calcul des délais
 
 ###### Art. 1137 <a id="art-1137"></a>
 
 Les délais prévus par la présente loi ne comprennent pas le jour qui leur sert de point de départ.
 
-### XI. Du conflit des lois
+##### XI. Du conflit des lois
 
-#### 1. Capacité passive de s’obliger par chèque
+###### 1. Capacité passive de s’obliger par chèque
 
-##### Art. 1138 <a id="art-1138"></a>
+###### Art. 1138 <a id="art-1138"></a>
 
 <sup>1</sup> La loi du pays où le chèque est payable détermine les per sonnes sur lesquelles un chèque peut être tiré.
 
 <sup>2</sup> Si, d’après cette loi, le titre est nul comme chèque en raison de la personne sur laquelle il a été tiré, les obligations résultant des signatures y apposées dans d’autres pays dont les lois ne contiennent pas ladite disposition sont néanmoins valables.
 
-#### 2. Forme et délais des engagements par chèque
+###### 2. Forme et délais des engagements par chèque
 
-##### Art. 1139 <a id="art-1139"></a>
+###### Art. 1139 <a id="art-1139"></a>
 
-<sup>1</sup> La forme des engagements pris en matière de chèques est réglée par la loi du pays sur le territoire duquel ces engagements ont été sous-crits. Toutefois, l’observation des formes prescrites par la loi du lieu du paiement suffit.
+<sup>1</sup> La forme des engagements pris en matière de chèques est réglée par la loi du pays sur le territoire duquel ces engagements ont été souscrits. Toutefois, l’observation des formes prescrites par la loi du lieu du paiement suffit.
 
 <sup>2</sup> Cependant, si les engagements souscrits sur un chèque ne sont pas valables d’après les dispositions de l’alinéa précédent, mais qu’ils soient conformes à la législation du pays où un engagement ultérieur a été souscrit, la circonstance que les premiers engagements sont irréguliers en la forme n’infirme pas la validité de l’engagement ultérieur.
 
 <sup>3</sup> De même, les engagements pris en matière de chèques à l’étranger par un Suisse seront valables en Suisse à l’égard d’un autre de ses ressortissants, pourvu qu’ils aient été pris dans la forme prévue par la loi suisse.
 
-#### 3. Effets des engagements de chèques
+###### 3. Effets des engagements de chèques
 
-##### a. Loi du lieu de souscription
+###### a. Loi du lieu de souscription
 
 ###### Art. 1140 <a id="art-1140"></a>
 
 La loi du pays sur le territoire duquel les obligations résultant du chèque ont été souscrites règle les effets de ces obligations.
 
-##### b. Loi du lieu de paiement
+###### b. Loi du lieu de paiement
 
 ###### Art. 1141 <a id="art-1141"></a>
 
@@ -14453,21 +14504,21 @@ La loi du pays où le chèque est payable détermine:
 - 2. Le délai de présentation;
 - 3. Si le chèque peut être accepté, certifié, confirmé ou visé et quels sont les effets de ces mentions;
 - 4. Si le porteur peut exiger et s’il est tenu de recevoir un paiement partiel;
-- 5. Si le chèque peut être barré ou être revêtu de la clause «à porter en compte» ou d’une expression équivalente et quels sont les effets de ce barrement ou de cette clause ou de cette ex-pression équivalente;
+- 5. Si le chèque peut être barré ou être revêtu de la clause «à porter en compte» ou d’une expression équivalente et quels sont les effets de ce barrement ou de cette clause ou de cette expression équivalente;
 - 6. Si le porteur a des droits spéciaux sur la provision et quelle est la nature de ceux-ci;
 - 7. Si le tireur peut révoquer le chèque ou faire opposition au paiement de celui-ci;
 - 8. Les mesures à prendre en cas de perte ou de vol du chèque;
 - 9. Si un protêt ou une constatation équivalente est nécessaire pour conserver le droit de recours contre les endosseurs, le tireur et les autres obligés.
 
-##### c. Loi du lieu de domicile
+###### c. Loi du lieu de domicile
 
 ###### Art. 1142 <a id="art-1142"></a>
 
 Les droits dérivant de l’enrichissement illégitime contre le tiré ou le domiciliataire se règlent en conformité de la loi du pays où ces personnes sont domiciliées.
 
-### XII. Application du droit de change
+##### XII. Application du droit de change
 
-#### Art. 1143 <a id="art-1143"></a>
+###### Art. 1143 <a id="art-1143"></a>
 
 <sup>1</sup> Les dispositions suivantes du droit de change sont applicables au chèque:
 
@@ -14476,7 +14527,7 @@ Les droits dérivant de l’enrichissement illégitime contre le tiré ou le dom
 - 3. Articles 996 à 1000 sur les différences dans l’énonciation du montant, la signature de personnes incapables de s’obliger, la signature sans pouvoirs, la responsabilité du tireur et la lettre de change en blanc;
 - 4. Articles 1003 à 1005 sur l’endossement;
 - 5. Article 1007 sur les exceptions de la lettre de change;
-- 6. Article 1008 sur les droits dérivant de l’endossement par pro-curation;
+- 6. Article 1008 sur les droits dérivant de l’endossement par procuration;
 - 7. Articles 1021 et 1022 sur la forme et les effets de l’aval;
 - 8. Article 1029 sur le droit d’exiger une quittance et le paiement partiel;
 - 9. Articles 1035 à 1037 et articles 1039 à 1041 sur le protêt;
@@ -14489,31 +14540,31 @@ Les droits dérivant de l’enrichissement illégitime contre le tiré ou le dom
 - 16. Article 1064 sur la relation des divers exemplaires entre eux;
 - 17. Article 1068 sur les altérations;
 - 18. Articles 1070 et 1071 sur l’interruption de la prescription;
-- 19. Articles 1072 à 1078 et 1079, 1<sup>er</sup> alinéa, sur l’annulation;
+- 19. Articles 1072 à 1078 et 1079, 1er alinéa, sur l’annulation;
 - 20. Articles 1083 à 1085 sur l’exclusion des jours de grâce, le lieu où doivent se faire les actes relatifs à la lettre de change et la signature manuscrite;
 - 21. Articles 1086, 1088 et 1089 sur le conflit des lois relatif à la capacité de s’obliger, aux actes destinés à exercer et conserver les droits en matière de change et à l’exercice des recours.
 
 <sup>2</sup> Ne sont pas applicables au chèque les dispositions de ces articles relatives à l’acceptation de la lettre de change.
 
-<sup>3</sup> Pour être applicables au chèque, les articles 1042, 1<sup>er</sup>alinéa, 1043, 1<sup>er</sup> et 3<sup>e</sup> alinéas, et 1047 sont complétés en ce sens que le protêt peut être remplacé par la constatation analogue prévue à l’article 1128, chiffres 2 et 3.
+<sup>3</sup> Pour être applicables au chèque, les articles 1042, 1er alinéa, 1043, 1er et 3e alinéas, et 1047 sont complétés en ce sens que le protêt peut être remplacé par la constatation analogue prévue à l’article 1128, chiffres 2 et 3.
 
-### XIII. Réserve de la législation spéciale
+##### XIII. Réserve de la législation spéciale
 
-#### Art. 1144 <a id="art-1144"></a>
+###### Art. 1144 <a id="art-1144"></a>
 
 Demeurent réservées les dispositions particulières régissant le chèque postal.
 
-### Chapitre VI: Des titres analogues aux effets de change et des autres titres à ordre
+#### Chapitre VI: Des titres analogues aux effets de change et des autres titres à ordre
 
-#### A. En général
+##### A. En général
 
-##### I. Conditions
+###### I. Conditions
 
 ###### Art. 1145 <a id="art-1145"></a>
 
 Est considéré comme titre à ordre tout papier-valeur créé avec la clause à ordre ou déclaré tel par la loi.
 
-##### II. Exceptions du débiteur
+###### II. Exceptions du débiteur
 
 ###### Art. 1146 <a id="art-1146"></a>
 
@@ -14521,9 +14572,9 @@ Est considéré comme titre à ordre tout papier-valeur créé avec la clause à
 
 <sup>2</sup> Il peut opposer les exceptions fondées sur ses rapports personnels avec le tireur ou avec un porteur antérieur si le porteur, en acquérant le titre, a agi sciemment au détriment du débiteur.
 
-#### B. Titres analogues aux effets de change
+##### B. Titres analogues aux effets de change
 
-##### I. Assignation à ordre
+###### I. Assignation à ordre
 
 ###### 1. En général
 
@@ -14557,7 +14608,7 @@ Les dispositions de la loi fédérale du 11 avril 1889[^art_1150-1] sur la pours
 
 [^art_1150-1]: RS 281.1
 
-##### II. Promesse de payer à ordre
+###### II. Promesse de payer à ordre
 
 ###### Art. 1151 <a id="art-1151"></a>
 
@@ -14569,9 +14620,9 @@ Les dispositions de la loi fédérale du 11 avril 1889[^art_1150-1] sur la pours
 
 [^art_1151-1]: RS 281.1
 
-#### C. Autres titres endossables
+##### C. Autres titres endossables
 
-##### Art. 1152 <a id="art-1152"></a>
+###### Art. 1152 <a id="art-1152"></a>
 
 <sup>1</sup> Tous titres par lesquels le souscripteur s’engage à faire dans un lieu, dans un temps et pour une somme déterminés, certains paiements en numéraire ou la livraison de certaines quantités de choses fongibles peuvent être transférés par endossement s’ils sont expressément créés à ordre.
 
@@ -14579,11 +14630,11 @@ Les dispositions de la loi fédérale du 11 avril 1889[^art_1150-1] sur la pours
 
 <sup>3</sup> Les dispositions relatives au recours en matière d’effets de change ne sont pas applicables à ces titres.
 
-### Chapitre VII: Des titres représentatifs de marchandises
+#### Chapitre VII: Des titres représentatifs de marchandises
 
-#### A. Enonciations
+##### A. Enonciations
 
-##### Art. 1153 <a id="art-1153"></a>
+###### Art. 1153 <a id="art-1153"></a>
 
 Les titres représentatifs de marchandises émis comme papiers-valeurs par un entrepositaire ou un voiturier doivent mentionner:
 
@@ -14591,44 +14642,46 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 - 2. Le nom et le domicile de cette personne;
 - 3. Le nom et le domicile du déposant ou de l’expéditeur;
 - 4. La désignation de la marchandise entreposée ou expédiée, avec indication de sa qualité, de sa quantité et des signes qui peuvent l’individualiser;
-- 5. Les émoluments et frais à payer ou dont le paiement a été anti-cipé;
+- 5. Les émoluments et frais à payer ou dont le paiement a été anticipé;
 - 6. Les conventions particulières des intéressés relatives à la manutention des marchandises;
 - 7. Le nombre des exemplaires du titre;
 - 8. Le nom de la personne qui a le droit de disposer, ou la mention que le titre est à ordre ou au porteur.
 
-#### B. Du warrant
+##### B. Du warrant
 
-##### Art. 1154 <a id="art-1154"></a>
+###### Art. 1154 <a id="art-1154"></a>
 
 <sup>1</sup> Lorsque plusieurs exemplaires d’un de ces titres sont dressés et que l’un d’eux est destiné à être remis en nantissement, il doit être désigné comme tel (warrant) et renfermer d’ailleurs les éléments d’un titre représentatif de marchandises.
 
 <sup>2</sup> L’émission du warrant est mentionnée sur les autres exemplaires, et tout nantissement y est inscrit avec indication de la somme à payer et de l’échéance.
 
-#### C. Portée des formes prescrites
+##### C. Portée des formes prescrites
 
-##### Art. 1155 <a id="art-1155"></a>
+###### Art. 1155 <a id="art-1155"></a>
 
 <sup>1</sup> Les titres émis pour des marchandises entreposées ou qui sont l’objet d’un contrat de transport ne constituent point des papiers-valeurs si les formes requises par la loi n’ont pas été observées; ils n’ont que le caractère de récépissés ou d’autres documents probatoires.
 
-<sup>2</sup> Les titres émis par des entrepositaires qui n’ont pas obtenu de l’au-torité compétente la concession prévue par la loi sont considérés comme des papiers-valeurs si les formes légales ont été observées. Les auteurs de ces émissions seront frappés par l’autorité cantonale compétente d’une amende pouvant atteindre 1000 francs.
+<sup>2</sup> Les titres émis par des entrepositaires qui n’ont pas obtenu de l’autorité compétente la concession prévue par la loi sont considérés comme des papiers-valeurs si les formes légales ont été observées. Les auteurs de ces émissions seront frappés par l’autorité cantonale compétente d’une amende pouvant atteindre 1000 francs.
 
-### Titre trente-quatrième: Des emprunts par obligations Chapitre premier: Du prospectus obligatoire pour les émissions
+### Titre trente-quatrième: Des emprunts par obligations
 
-#### Art. 1156 <a id="art-1156"></a>
+#### Chapitre premier: Du prospectus obligatoire pour les émissions
+
+##### Art. 1156 <a id="art-1156"></a>
 
 <sup>1</sup> Les obligations d’un emprunt ne peuvent être mises en souscription publique ou introduites en bourse que sur la foi d’un prospectus.
 
-<sup>2</sup> Les dispositions concernant le prospectus pour l’émission d’actions nouvelles sont applicables par analogie; au surplus, le prospectus doit mentionner le détail des conditions de l’emprunt, notamment en ce qui a trait aux intérêts, au remboursement, aux garanties particulières pré-vues pour les obligations et, le cas échéant, à la représentation de la communauté des créanciers.
+<sup>2</sup> Les dispositions concernant le prospectus pour l’émission d’actions nouvelles sont applicables par analogie; au surplus, le prospectus doit mentionner le détail des conditions de l’emprunt, notamment en ce qui a trait aux intérêts, au remboursement, aux garanties particulières prévues pour les obligations et, le cas échéant, à la représentation de la communauté des créanciers.
 
 <sup>3</sup> Lorsque des obligations ont été émises sans un prospectus conforme aux dispositions qui précédent, ou lorsque le prospectus contient des assertions inexactes ou des indications contraires aux exigences de la loi, les personnes qui y ont contribué sont solidairement responsables du préjudice qu’elles ont causé intentionnellement ou par négligence.
 
-### Chapitre II: De la communauté des créanciers dans les emprunts par obligations[^chapitre_ii-1]
+#### Chapitre II: De la communauté des créanciers dans les emprunts par obligations[^chapitre_ii_de_la_communauté_des_créanci-1]
 
-[^chapitre_ii-1]: Nouvelle teneur selon le ch. I de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
+[^chapitre_ii_de_la_communauté_des_créanci-1]: Nouvelle teneur selon le ch. I de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
 
-#### A. Conditions
+##### A. Conditions
 
-##### Art. 1157 <a id="art-1157"></a>
+###### Art. 1157 <a id="art-1157"></a>
 
 <sup>1</sup> Lorsque les obligations d’un emprunt pour lequel des conditions uniformes ont été adoptées sont émises, directement ou indirectement, à la suite d’une souscription publique, par un débiteur ayant en Suisse son domicile ou un établissement industriel ou commercial, les créanciers constituent, de plein droit, une communauté.
 
@@ -14636,9 +14689,9 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>3</sup> Les dispositions du présent chapitre ne sont pas applicables aux emprunts de la Confédération, des cantons, des communes et de collectivités ou institutions de droit public.
 
-#### B. Le représentant de la communauté
+##### B. Le représentant de la communauté
 
-##### I. Désignation
+###### I. Désignation
 
 ###### Art. 1158 <a id="art-1158"></a>
 
@@ -14648,7 +14701,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>3</sup> Si plusieurs représentants ont été désignés, ils exercent, sauf convention contraire, leurs pouvoirs conjointement.
 
-##### II. Pouvoirs du représentant
+###### II. Pouvoirs du représentant
 
 ###### 1. Règles générales
 
@@ -14678,7 +14731,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>2</sup> Le représentant est tenu de sauvegarder avec la plus grande diligence et en toute impartialité les droits tant des créanciers que du débiteur et du propriétaire du gage.
 
-##### III. Fin des pouvoirs
+###### III. Fin des pouvoirs
 
 ###### Art. 1162 <a id="art-1162"></a>
 
@@ -14690,7 +14743,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>4</sup> Lorsque les pouvoirs du représentant s’éteignent pour une cause quelconque, le juge prend, à la requête d’un obligataire ou du débiteur, les mesures commandées par la sauvegarde de leurs droits.
 
-##### IV. Frais
+###### IV. Frais
 
 ###### Art. 1163 <a id="art-1163"></a>
 
@@ -14698,9 +14751,9 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>2</sup> Les frais d’un représentant élu par la communauté des créanciers sont imputés sur les prestations du débiteur de l’emprunt et portés en compte à tous les créanciers au prorata de la valeur nominale des obligations qu’ils détiennent.
 
-#### C. Assemblée des créanciers
+##### C. Assemblée des créanciers
 
-##### I. Règles générales
+###### I. Règles générales
 
 ###### Art. 1164 <a id="art-1164"></a>
 
@@ -14712,7 +14765,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>4</sup> Les frais occasionnés par la convocation et la réunion de l’assemblée sont à la charge du débiteur.
 
-##### II. Convocation
+###### II. Convocation
 
 ###### 1. Règles générales
 
@@ -14742,7 +14795,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 [^art_1166-1]: RS 281.1
 
-##### III. Réunion
+###### III. Réunion
 
 ###### 1. Droit de vote
 
@@ -14762,15 +14815,15 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>2</sup> Il n’est pas permis au débiteur de représenter des obligataires ayant droit de vote.
 
-##### IV. Règles de procédure
+###### IV. Règles de procédure
 
 ###### Art. 1169 <a id="art-1169"></a>
 
 Le Conseil fédéral édicte des règles pour la convocation de l’assemblée des créanciers, la communication de l’ordre du jour, la justification du droit de prendre part à l’assemblée, la présidence de celle-ci, la forme à observer pour les décisions et le mode selon lequel les intéressés en sont avisés.
 
-#### D. Décisions de la communauté
+##### D. Décisions de la communauté
 
-##### I. Restriction des droits des créanciers
+###### I. Restriction des droits des créanciers
 
 ###### 1. Mesures licites et majorité requise
 
@@ -14788,11 +14841,7 @@ Le Conseil fédéral édicte des règles pour la convocation de l’assemblée d
 - 6. L’autorisation d’un remboursement anticipé du capital;
 - 7. La constitution d’un gage avec droit de priorité en faveur de nouveaux capitaux versés à l’entreprise, la modification des sûretés garantissant un emprunt ou la renonciation totale ou partielle à ces sûretés;
 - 8. L’approbation de la revision des clauses qui limitent l’émission des obligations par rapport au capital-actions;
-
-| 9. | L’approbation | de | la | conversion | totale | ou | partielle |
-|---|---|---|---|---|---|---|---|
-
-d’obligations de l’emprunt en actions.
+- 9. L’approbation de la conversion totale ou partielle d’obligations de l’emprunt en actions.
 
 <sup>2</sup> Ces mesures peuvent être combinées.
 
@@ -14800,7 +14849,7 @@ d’obligations de l’emprunt en actions.
 
 ###### Art. 1171 <a id="art-1171"></a>
 
-<sup>1</sup> Lorsqu’il existe plus d’une communauté de créanciers, le débiteur peut leur soumettre simultanément une ou diverses des mesures pré-vues par le précédent article, dans le premier cas sous la réserve que la mesure proposée ne sera valable que si toutes les communautés y adhèrent, dans le second sous la réserve supplémentaire que la validité de chacune de ces mesures dépendra de l’acceptation des autres.
+<sup>1</sup> Lorsqu’il existe plus d’une communauté de créanciers, le débiteur peut leur soumettre simultanément une ou diverses des mesures prévues par le précédent article, dans le premier cas sous la réserve que la mesure proposée ne sera valable que si toutes les communautés y adhèrent, dans le second sous la réserve supplémentaire que la validité de chacune de ces mesures dépendra de l’acceptation des autres.
 
 <sup>2</sup> Sont considérées comme acceptées les propositions auxquelles ont adhéré les représentants d’au moins les deux tiers du capital en circulation de toutes les communautés, à condition encore que la majorité de ces dernières les ait approuvées et que, dans chacune d’elles, les propositions aient été agréées au moins par la majorité simple du capital représenté.
 
@@ -14867,7 +14916,7 @@ L’approbation ne peut être refusée que dans les cas suivants:
 
 ###### Art. 1178 <a id="art-1178"></a>
 
-<sup>1</sup> Tout obligataire peut, dans les trente jours, conformément à la pro-cédure de recours en matière de poursuite et de faillite, déférer au Tribunal fédéral le prononcé d’approbation d’une décision à laquelle il n’a pas adhéré, lorsque cette décision viole la loi ou n’est pas appropriée aux circonstances.
+<sup>1</sup> Tout obligataire peut, dans les trente jours, conformément à la procédure de recours en matière de poursuite et de faillite, déférer au Tribunal fédéral le prononcé d’approbation d’une décision à laquelle il n’a pas adhéré, lorsque cette décision viole la loi ou n’est pas appropriée aux circonstances.
 
 <sup>2</sup> De même, le créancier qui a adhéré à une décision et le débiteur peuvent recourir contre le refus de l’approuver.
 
@@ -14881,7 +14930,7 @@ L’approbation ne peut être refusée que dans les cas suivants:
 
 <sup>3</sup> Le débiteur et tout obligataire peuvent, dans les trente jours, conformément à la procédure de recours en matière de poursuite et de faillite, recourir au Tribunal fédéral contre la révocation de l’approbation, lorsqu’elle viole la loi ou n’est pas appropriée aux circonstances. De même, l’obligataire requérant peut recourir contre le refus de révoquer l’approbation.
 
-##### II. Autres décisions
+###### II. Autres décisions
 
 ###### 1. Pouvoirs du représentant de la communauté
 
@@ -14905,27 +14954,27 @@ L’approbation ne peut être refusée que dans les cas suivants:
 
 Tout obligataire qui n’a pas adhéré aux décisions visées par les articles 1180 et 1181 peut, lorsqu’elles violent la loi ou des clauses conventionnelles, les déférer au juge dans le mois à compter du jour où il en a eu connaissance.
 
-#### E. Cas particuliers
+##### E. Cas particuliers
 
-##### I. Faillite du débiteur
+###### I. Faillite du débiteur
 
 ###### Art. 1183 <a id="art-1183"></a>
 
-<sup>1</sup> Lorsque le débiteur est déclaré en faillite, l’administration de la faillite convoque immédiatement une assemblée des créanciers, qui donne au représentant déjà désigné, ou à celui qu’elle désignera ellemême, les pouvoirs nécessaires pour sauvegarder d’une manière égale les droits des créanciers dans la faillite.
+<sup>1</sup> Lorsque le débiteur est déclaré en faillite, l’administration de la faillite convoque immédiatement une assemblée des créanciers, qui donne au représentant déjà désigné, ou à celui qu’elle désignera elle-même, les pouvoirs nécessaires pour sauvegarder d’une manière égale les droits des créanciers dans la faillite.
 
 <sup>2</sup> Faute de décision conférant les pouvoirs nécessaires à un représentant, chaque créancier exerce personnellement ses droits.
 
-##### II. Concordat
+###### II. Concordat
 
 ###### Art. 1184 <a id="art-1184"></a>
 
-<sup>1</sup> Dans la procédure concordataire, les créanciers ne prennent, sous réserve de ce qui est prescrit pour les emprunts garantis par gage, au-cune décision au sujet du concordat et leur adhésion est exclusivement régie par la loi fédérale du 11 avril 1889[^art_1184-1] sur la poursuite pour dettes et la faillite.
+<sup>1</sup> Dans la procédure concordataire, les créanciers ne prennent, sous réserve de ce qui est prescrit pour les emprunts garantis par gage, aucune décision au sujet du concordat et leur adhésion est exclusivement régie par la loi fédérale du 11 avril 1889[^art_1184-1] sur la poursuite pour dettes et la faillite.
 
 <sup>2</sup> Les règles de la communauté des créanciers s’appliquent aux créanciers de l’emprunt garantis par gage, en tant que des restrictions seraient apportées à leurs droits dans une mesure excédant les effets du concordat.
 
 [^art_1184-1]: RS 281.1
 
-##### III. Emprunts d’entreprises de chemins de fer ou de navigation
+###### III. Emprunts d’entreprises de chemins de fer ou de navigation
 
 ###### Art. 1185 <a id="art-1185"></a>
 
@@ -14937,182 +14986,184 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les articles 
 
 <sup>4</sup> Dès que le Tribunal fédéral est saisi de la requête tendant à la convocation d’une assemblée des créanciers, il peut ordonner un sursis ayant les effets prévus à l’article 1166.
 
-#### F. Droit impératif
+##### F. Droit impératif
 
-##### Art. 1186 <a id="art-1186"></a>
+###### Art. 1186 <a id="art-1186"></a>
 
 <sup>1</sup> Les droits conférés par la loi à la communauté des créanciers et à son représentant ne peuvent être supprimés, ni restreints par les conditions de l’emprunt ou par des conventions spéciales entre les créanciers et le débiteur.
 
-<sup>2</sup> Sont réservées les dispositions des conditions de l’emprunt qui rendent les décisions de l’assemblée des créanciers plus difficiles à obtenir.
+<sup>2</sup> Sont réservées les dispositions des conditions de l’emprunt qui <br>rendent les décisions de l’assemblée des créanciers plus difficiles à obtenir.
 
-### Dispositions transitoires de la loi fédérale du 30 mars 1911
+## Dispositions transitoires de la loi fédérale du 30 mars 1911
 
 I. Le titre final du code civil suisse[^dispositions_transitoires_de_la_loi_fédé-1] reçoit les modifications suivantes: Les articles 58 et 59 de ce titre sont abrogés. Les articles 60 et 61 deviennent les articles 58 et 59. L’article 62 devient l’article 60; il est modifié comme il suit: ...
 
 L’article 63, alinéas 1 et 2 devient l’article 61.
 
-II. La présente loi entrera en vigueur le 1<sup>er</sup> janvier 1912.
+II. La présente loi entrera en vigueur le 1er janvier 1912.
 
 Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874[^dispositions_transitoires_de_la_loi_fédé-2] concernant les votations populaires sur les lois et arrêtés fédéraux, de publier la présente loi.
 
 [^dispositions_transitoires_de_la_loi_fédé-1]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 [^dispositions_transitoires_de_la_loi_fédé-2]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
 
-### Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
+## Dispositions finales de la modification du 23 mars 1962[^dispositions_finales_de_la_modification_-1]
 
 [^dispositions_finales_de_la_modification_-1]: Introduites par le ch. II de la LF du 23 mars 1962, en vigueur depuis le 1er janv. 1963 (RO 1962 1082 1091; FF 1960 I 537).
 
-#### A. Privilège dans la faillite
+### A. Privilège dans la faillite
 
-##### Art. 1 <a id="art-1-2"></a>
+#### Art. 1 <a id="art-1-2"></a>
 
-L’article 219[^art_1-2] de la loi fédérale du 11 avril 1889[^art_1-3] sur la poursuite pour dettes et la faillite est complété comme il suit:
+L’article 219[^art_1-1] de la loi fédérale du 11 avril 1889[^art_1-2] sur la poursuite pour dettes et la faillite est complété comme il suit:
 
 «Troisième classe, d. ...
 
-[^art_1-2]: Cet art. a été partiellement modifié.
-[^art_1-3]: RS 281.1
+[^art_1-1]: Cet art. a été partiellement modifié.
+[^art_1-2]: RS 281.1
 
-#### B. Concurrence déloyale
+### B. Concurrence déloyale
 
-##### Art. 2 <a id="art-2-2"></a>
+#### Art. 2 <a id="art-2-2"></a>
 
-Les articles premier et 13 de la loi fédérale du 30 septembre 1943[^art_2-2] sur la concurrence déloyale sont complétés comme il suit (à l’art. 1<sup>er</sup>, let. i et k, à l’art. 13, let. h et i):
+Les articles premier et 13 de la loi fédérale du 30 septembre 1943[^art_2-1] sur la concurrence déloyale sont complétés comme il suit (à l’art. 1er, let. i et k, à l’art. 13, let. h et i):
 
 …
 
-[^art_2-2]: [RS 2 945; RO 1970 308, 1978 2057. RO 1988 223 art. 28]
+[^art_2-1]: [RS 2 945; RO 1970 308, 1978 2057. RO 1988 223 art. 28]
 
-#### C. Dispositions transitoires
+### C. Dispositions transitoires
 
-##### Art. 3 <a id="art-3-2"></a>
+#### Art. 3 <a id="art-3-2"></a>
 
-<sup>1</sup> Les articles 226f, 226g, 226h, 226i et 226k sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les articles 226*f*, 226*g*, 226*h*, 226*i* et 226*k* sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> L’article 226k est seul applicable aux ventes avec paiements préalables conclues avant l’entrée en vigueur de la présente loi. Ces contrats doivent toutefois être adaptés dans le délai d’une année à l’article 227b, à défaut de quoi ils sont caducs, l’avoir intégral de l’acheteur, intérêts et bonifications compris, devant lui être remis.
+<sup>2</sup> L’article 226*k* est seul applicable aux ventes avec paiements préalables conclues avant l’entrée en vigueur de la présente loi. Ces contrats doivent toutefois être adaptés dans le délai d’une année à l’article 227*b*, à défaut de quoi ils sont caducs, l’avoir intégral de l’acheteur, intérêts et bonifications compris, devant lui être remis.
 
-#### D. Entrée en vigueur
+### D. Entrée en vigueur
 
-##### Art. 4 <a id="art-4-2"></a>
+#### Art. 4 <a id="art-4-2"></a>
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-### Dispositions finales des titres huitième et huitième<sup>bis</sup> [^dispositions_finales_des_titres_huitième-1]
+## Dispositions finales des titres huitième et huitièmebis[^dispositions_finales_des_titres_huitième-1]
 
 [^dispositions_finales_des_titres_huitième-1]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juillet 1990 (RO 1990 802 834: FF 1985 I 1369).
 
-#### Art. 1 <a id="art-1-3"></a>
+### Art. 1 <a id="art-1-3"></a>
 
-L’arrêté fédéral du 30 juin 1972[^art_1-4] instituant des mesures contre les abus dans le secteur locatif est abrogé.
+L’arrêté fédéral du 30 juin 1972[^art_1-3] instituant des mesures contre les abus dans le secteur locatif est abrogé.
 
-[^art_1-4]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-3]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
 
-#### Art. 2 <a id="art-2-3"></a>
+### Art. 2 <a id="art-2-3"></a>
 
-La loi fédérale du 4 octobre 1985[^art_2-3] sur le bail à ferme agricole est modifiée comme il suit:
+La loi fédérale du 4 octobre 1985[^art_2-2] sur le bail à ferme agricole est modifiée comme il suit:
 
-Art. 1<sup>er</sup>, 4<sup>e</sup> al. ...
+Art. 1er, 4e al. ...
 
 Section 7 (du Chapitre 2): ...
 
 Art. 22a ...
 
-Section 7<sup>bis</sup> (du Chapitre 2): ..
+Section 7bis (du Chapitre 2): ..
 
 Art. 25b ...
 
-[^art_2-3]: RS 221.213.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^art_2-2]: RS 221.213.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-#### Art. 3 <a id="art-3-3"></a>
+### Art. 3 <a id="art-3-3"></a>
 
 La loi fédérale sur la poursuite pour dettes et la faillite[^art_3-1] est modifiée comme il suit:
 
-Art. 23[^art_3-2], 1<sup>er</sup> al., ch. 2 Abrogé Titre neuvième[^art_3-3]: ...
+Art. 23[^art_3-2], 1er al., ch. 2 Abrogé
+
+Titre neuvième[^art_3-3]: ...
 
 Art. 282 Abrogé
 
-Art. 283, 1<sup>er</sup> al. ...
+Art. 283, 1er al. ...
 
 [^art_3-1]: RS 281.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [^art_3-2]: Cet art. a actuellement une nouvelle teneur.
 [^art_3-3]: Ce titre a actuellement une nouvelle teneur.
 
-#### Art. 4 <a id="art-4-3"></a>
+### Art. 4 <a id="art-4-3"></a>
 
 Le code pénal suisse[^art_4-1] est modifié comme il suit:
 
-Art. 325<sup>bis</sup> ...
+Art. 325bis ...
 
 Art. 326, titre marginal ...
 
-Art. 326<sup>bis</sup> ...
+Art. 326bis ...
 
 [^art_4-1]: RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
-#### Art. 5 <a id="art-5-2"></a>
+### Art. 5 <a id="art-5-2"></a>
 
 <sup>1</sup> Les dispositions sur la protection contre le congé en matière de baux à loyer et de baux à ferme portant sur des habitations ou des locaux commerciaux s’appliquent à tous les baux à loyer et à ferme pour lesquels le congé est donné après l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Lorsqu’un bail à loyer ou à ferme a été résilié avant l’entrée en vigueur de la présente loi et que le congé ne produit effet qu’après cette date, les délais pour contester le congé et pour demander une prolongation du bail (art. 273) ne commencent à courir qu’au moment de l’entrée en vigueur de la présente loi.
 
-#### Art. 6 <a id="art-6-2"></a>
+### Art. 6 <a id="art-6-2"></a>
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-### Dispositions finales et transitoires du titre dixième[^dispositions_finales_et_transitoires_du_-1]
+## Dispositions finales et transitoires du titre dixième[^dispositions_finales_et_transitoires_du_-1]
 
 [^dispositions_finales_et_transitoires_du_-1]: Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461 1503; FF 1967 II 249).
 
-#### Modification du CO
+### Modification du CO
 
-##### Art. 1 <a id="art-1-4"></a>
+#### Art. 1 <a id="art-1-4"></a>
 
-Le code des obligations du 30 mars 1911 est modifié comme il suit:[^art_1-5]
+Le code des obligations du 30 mars 1911 est modifié comme il suit:[^art_1-4]
 
-1\. Art. 34, 1<sup>er</sup> al. ...
+1\. Art. 34, 1er al. ...
 
-<sup>2.</sup> Art. 55, 1<sup>er</sup> al. ...
+2\. Art. 55, 1er al. ...
 
-<sup>3.</sup> Art. 101, 1<sup>er</sup> al. ...
+3\. Art. 101, 1er al. ...
 
-<sup>4.</sup> Art. 128, ch. 3 ...
+4\. Art. 128, ch. 3 ...
 
-<sup>5.</sup> Art. 134, 1<sup>er</sup> al., ch. 4 ...
+5\. Art. 134, 1er al., ch. 4 ...
 
-<sup>6.</sup> Art. 364, 1<sup>er</sup> al. ...
+6\. Art. 364, 1er al. ...
 
-<sup>7.</sup> Art. 398, 1<sup>er</sup> al. ...
+7\. Art. 398, 1er al. ...
 
-<sup>8.</sup> Art. 417 ...
+8\. Art. 417 ...
 
-<sup>9.</sup> Art. 418a, 1<sup>er</sup> al. Ne concerne que les textes allemand et italien.
+9\. Art. 418a, 1er al. Ne concerne que les textes allemand et italien.
 
-<sup>10.</sup> Art. 464, 1<sup>er</sup> al. Ne concerne que le texte allemand.
+10\. Art. 464, 1er al. Ne concerne que le texte allemand.
 
-<sup>11.</sup> Art. 465, 1<sup>er</sup> al. ...
+11\. Art. 465, 1er al. ...
 
-<sup>12.</sup> Art. 503, 2<sup>e</sup> al. ...
+12\. Art. 503, 2e al. ...
 
-[^art_1-5]: Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+[^art_1-4]: Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
-#### Modification du CC
+### Modification du CC
 
-##### Art. 2 <a id="art-2-4"></a>
+#### Art. 2 <a id="art-2-4"></a>
 
-Le code civil suisse du 10 décembre 1907[^art_2-4] est modifié comme il suit:
+Le code civil suisse du 10 décembre 1907[^art_2-3] est modifié comme il suit:
 
-<sup>1.</sup> Art. 89<sup>bis</sup>, titre marginal et 1<sup>er</sup>, 3<sup>e</sup>, 4<sup>e</sup> al.  [^art_2-5] ...
+1\. Art. 89bis, titre marginal et 1er, 3e, 4e al.[^art_2-4] ...
 
-<sup>2.</sup> Art. 331, 2<sup>e</sup> al. ...
+2\. Art. 331, 2e al. ...
 
-[^art_2-4]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-[^art_2-5]: L’al. 4 a actuellement une nouvelle teneur.
+[^art_2-3]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+[^art_2-4]: L’al. 4 a actuellement une nouvelle teneur.
 
-#### Modification de la loi sur le contrat d’assurance
+### Modification de la loi sur le contrat d’assurance
 
-##### Art. 3 <a id="art-3-4"></a>
+#### Art. 3 <a id="art-3-4"></a>
 
 La loi fédérale du 2 avril 1908[^art_3-4] sur le contrat d’assurance est modifiée comme il suit:
 
@@ -15120,148 +15171,149 @@ Art. 87 ...
 
 [^art_3-4]: RS 221.229.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
-#### Modification de la loi sur l’agriculture
+### Modification de la loi sur l’agriculture
 
-##### Art. 4 <a id="art-4-4"></a>
+#### Art. 4 <a id="art-4-4"></a>
 
 La loi fédérale du 3 octobre 1951[^art_4-2] sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture) est modifiée comme il suit:
 
-Art. 100, 1<sup>er</sup> al. ...
+Art. 100, 1er al. ...
 
 [^art_4-2]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 
-#### Modification de la loi
+### Modification de la loi sur le travail
 
-##### Art. 5 <a id="art-5-3"></a>
+#### Art. 5 <a id="art-5-3"></a>
 
 La loi fédérale du 13 mars 1964[^art_5-1] sur le travail dans l’industrie, l’artisanat et le commerce est modifiée comme il suit:
 
-<sup>1.</sup> Art. 38 ...
+1\. Art. 38 ...
 
-<sup>2.</sup> Art. 39, titre marginal et 1<sup>er</sup> al. ...
+2\. Art. 39, titre marginal et 1er al. ...
 
-<sup>3.</sup> Art. 49, 3<sup>e</sup> al. ...
+3\. Art. 49, 3e al. ...
 
 [^art_5-1]: RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-#### Abrogation de dispositions de droit fédéral
+### Abrogation de dispositions de droit fédéral
 
-##### Art. 6 <a id="art-6-3"></a>
+#### Art. 6 <a id="art-6-3"></a>
 
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 
 - 1. Les articles 159 et 463 du code des obligations;
 - 2. L’article 130 de la loi fédérale du 13 juin 1911[^art_6-1] sur l’assurance en cas de maladie et d’accidents;
-- 3. Les articles 20 à 26, 28, 29 et 69, 2<sup>e</sup> et 5<sup>e</sup> alinéas, de la loi fédérale du 18 juin 1914[^art_6-2] sur le travail dans les fabriques;
+- 3. Les articles 20 à 26, 28, 29 et 69, 2e et 5e alinéas, de la loi fédérale du 18 juin 1914[^art_6-2] sur le travail dans les fabriques;
 - 4. Les articles 4, 8, 1er, 2e et 5e alinéas, 9 et 19 de la loi fédérale du 12 décembre 1940[^art_6-3] sur le travail à domicile;
 - 5. La loi fédérale du 13 juin 1941[^art_6-4] sur les conditions d’engagement des voyageurs de commerce;
-- 6. La loi fédérale du 1<sup>e</sup><sup>r</sup> avril 1949[^art_6-5] restreignant le droit de résilier un contrat de travail en cas de service militaire;
+- 6. La loi fédérale du 1er avril 1949[^art_6-5] restreignant le droit de résilier un contrat de travail en cas de service militaire;
 - 7. Les articles 96 et 97 de la loi fédérale du 3 octobre 1951[^art_6-6] sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture);
-- 8. L’article 32 de la loi fédérale du 25 septembre 1952[^art_6-7] sur les allocations pour perte de gain en faveur des militaires et des personnes astreintes à servir dans l’Organisation de la pro-tection civile;
+- 8. L’article 32 de la loi fédérale du 25 septembre 1952[^art_6-7] sur les allocations pour perte de gain en faveur des militaires et des personnes astreintes à servir dans l’Organisation de la protection civile;
 - 9. L’article 19 de la loi fédérale du 28 septembre 1956[^art_6-8] permettant d’étendre le champ d’application de la convention collective de travail;
-- 10. L’article 49 de la loi fédérale du 23 mars 1962[^art_6-9] sur la pro-tection civile;
-- 11. Les articles 20, 2<sup>e</sup> alinéa, et 59 de la loi fédérale du 20 septembre 1963[^art_6-10] sur la formation professionnelle;
-- 12. Les articles 64 et 72, 2<sup>e</sup> alinéa, lettre a, de la loi fédérale du 13 mars 1964[^art_6-11] sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail).
+- 10. L’article 49 de la loi fédérale du 23 mars 1962[^art_6-9] sur la protection civile;
+- 11. Les articles 20, 2e alinéa, et 59 de la loi fédérale du 20 septembre 1963[^art_6-10] sur la formation professionnelle;
+- 12. Les articles 64 et 72, 2e alinéa, lettre a*,* de la loi fédérale du 13 mars 1964[^art_6-11] sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail).
 
 [^art_6-1]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 [^art_6-2]: RS 821.41
 [^art_6-3]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
 [^art_6-4]: [RS 2 768; RO 1966 57 art. 69]
 [^art_6-5]: [RO 1949 II 1394]
-[^art_6-6]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c,
+[^art_6-6]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 [^art_6-7]: RS 834.1. Actuellement «loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée ou dans la protection civile».
 [^art_6-8]: RS 221.215.311
 [^art_6-9]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
 [^art_6-10]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 785]
 [^art_6-11]: RS 822.11
 
-#### Adaptation des rapports juridiques nés sous l’empire de l’ancien droit
+### Adaptation des rapports juridiques nés sous l’empire de l’ancien droit
 
-##### Art. 7 <a id="art-7-2"></a>
+#### Art. 7 <a id="art-7-2"></a>
 
 <sup>1</sup> Les contrats de travail (contrats individuels de travail, contrats-types de travail et conventions collectives de travail) existant au moment de l’entrée en vigueur de la présente loi doivent être adaptés à ses dispositions dans le délai d’une année; passé ce délai, la présente loi est applicable à tous les contrats de travail.
 
-<sup>2</sup> Les institutions de prévoyance en faveur du personnel qui existent au moment de l’entrée en vigueur[^art_7-1] de la présente loi doivent, jusqu’au 1<sup>er</sup> janvier 1977, adapter leurs statuts ou règlements, en observant les prescriptions de forme prévues pour leur modification, aux articles 331a, 331b et 331c; ceux-ci s’appliquent dès le 1<sup>er</sup> janvier 1977 à toutes les institutions de prévoyance.[^art_7-2]
+<sup>2</sup> Les institutions de prévoyance en faveur du personnel qui existent au moment de l’entrée en vigueur[^art_7-1] de la présente loi doivent, jusqu’au 1er janvier 1977, adapter leurs statuts ou règlements, en observant les prescriptions de forme prévues pour leur modification, aux articles 331*a*, 331*b* et 331*c*; ceux-ci s’appliquent dès le 1er janvier 1977 à toutes les institutions de prévoyance.[^art_7-2]
 
-[^art_7-1]: 
+[^art_7-1]: er janv. 1972
 [^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1972 1974; FF 1976 I 1273).
 
-#### Entrée en vigueur
+### Entrée en vigueur
 
-##### Art. 8 <a id="art-8-2"></a>
+#### Art. 8 <a id="art-8-2"></a>
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-### Dispositions finales du chapitre IV du titre treizième[^dispositions_finales_du_chapitre_iv_du_t-1]
+## Dispositions finales du chapitre IV du titre treizième[^dispositions_finales_du_chapitre_iv_du_t-1]
 
 [^dispositions_finales_du_chapitre_iv_du_t-1]: Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 813 819; FF 1947 III 681).
 
-#### A. Régime transitoire
+### A. Régime transitoire
 
-##### Art. 1 <a id="art-1-5"></a>
+#### Art. 1 <a id="art-1-5"></a>
 
-<sup>1</sup> Les articles 418d 1<sup>er</sup> alinéa, 418<sup>f</sup>, 1<sup>er</sup> alinéa, 418k, 2<sup>e</sup> alinéa, 418o, 418p, 418r et 418s s’appliquent immédiatement aux contrats d’agence déjà conclus à l’entrée en vigueur de la nouvelle loi.
+<sup>1</sup> Les articles 418*d* 1er alinéa, 418*f*, 1er alinéa, 418*k*, 2e alinéa, 418*o*, 418*p*, 418*r* et 418*s* s’appliquent immédiatement aux contrats d’agence déjà conclus à l’entrée en vigueur de la nouvelle loi.
 
 <sup>2</sup> Les contrats d’agence déjà conclus à l’entrée en vigueur de la nouvelle loi devront être adaptés à ses dispositions dans le délai de deux ans. Après l’expiration de ce délai, la nouvelle loi sera aussi applicable aux contrats d’agence conclus antérieurement.
 
 <sup>3</sup> Sauf convention contraire, les dispositions du présent chapitre seront également applicables, après l’expiration du délai de deux ans, aux contrats déjà conclus à l’entrée en vigueur de la nouvelle loi par des personnes n’exerçant qu’accessoirement la profession d’agent.
 
-#### B. Privilège dans la faillite
+### B. Privilège dans la faillite
 
-##### Art. 2 <a id="art-2-5"></a>
+#### Art. 2 <a id="art-2-5"></a>
 
-L’article 219[^art_2-6] de la loi fédérale du 11 avril 1889[^art_2-7] sur la poursuite pour dettes et la faillite est complété par la disposition suivante:
+L’article 219[^art_2-5] de la loi fédérale du 11 avril 1889[^art_2-6] sur la poursuite pour dettes et la faillite est complété par la disposition suivante:
 
 «Troisième classe,
 
-c. ...
+*c.* ...
 
-[^art_2-6]: Cet art. a été partiellement modifié.
-[^art_2-7]: RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[^art_2-5]: Cet art. a été partiellement modifié.
+[^art_2-6]: RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
-#### C. Entrée en vigueur
+### C. Entrée en vigueur
 
-##### Art. 3 <a id="art-3-5"></a>
+#### Art. 3 <a id="art-3-5"></a>
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-### Dispositions transitoires du titre vingtième[^dispositions_transitoires_du_titre_vingt-1]
-
-<sup>1</sup> Les dispositions du droit nouveau sont applicables à tous les cautionnements donnés après l’entrée en vigueur de la présente loi.
-
-<sup>2</sup> Elles ne sont applicables aux cautionnements donnés antérieurement que pour les faits qui se produisent postérieurement et avec les restrictions suivantes:
-
-- 1. Les nouveaux articles 492, 3<sup>e</sup> alinéa, 496, 2<sup>e</sup> alinéa, 497, 3<sup>e</sup> et 4<sup>e</sup> alinéas, 499, 500, 501, 4<sup>e</sup> alinéa, 507, 4<sup>e</sup> et 6<sup>e</sup> alinéas, 511, 1<sup>er</sup> alinéa, ne sont pas applicables;
-- 2. Les dispositions des nouveaux articles 493 sur la forme et 494 sur le consentement du conjoint ne leur sont applicables qu’en tant qu’elles visent des modifications ultérieures du cautionnement;
-- 3. L’article 496, 1<sup>er</sup> alinéa, leur est applicable en ce sens que la caution peut être recherchée non seulement avant le débiteur et avant la réalisation des gages immobiliers, mais aussi avant la réalisation des autres gages, pourvu que le débiteur soit en retard dans le paiement de sa dette et ait été sommé en vain de s’acquitter ou que son insolvabilité soit notoire;
-- 4. Pour l’avis de retard prévu à l’article 505, 1<sup>er</sup> alinéa, un délai de six mois à compter du début du retard, mais au moins de trois mois dès l’entrée en vigueur de la loi est garanti au créancier;
-- 5. L’article 505, 2<sup>e</sup> alinéa, n’est applicable qu’aux faillites et sursis concordataires prononcés trois mois au moins après l’entrée en vigueur de la loi;
-- 6. Le délai indiqué à l’article 509, 3<sup>e</sup> alinéa, ne court que du jour de l’entrée en vigueur de la loi.
-
-<sup>3</sup> Sont réservés les articles 67 à 71 de la loi fédérale du 1<sup>e</sup><sup>r</sup> octobre 1925[^dispositions_transitoires_du_titre_vingt-2] sur les douanes.
-
-<sup>4</sup> Le Conseil fédéral fixe la date d’entrée en vigueur de la présente loi.
+## Dispositions transitoires du titre vingtième[^dispositions_transitoires_du_titre_vingt-1]
 
 [^dispositions_transitoires_du_titre_vingt-1]: Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juillet 1942 (RO 58 279 290 646; FF 1939 II 857).
+
+1 Les dispositions du droit nouveau sont applicables à tous les cautionnements donnés après l’entrée en vigueur de la présente loi.
+
+2 Elles ne sont applicables aux cautionnements donnés antérieurement que pour les faits qui se produisent postérieurement et avec les restrictions suivantes:
+
+- 1. Les nouveaux articles 492, 3e alinéa, 496, 2e alinéa, 497, 3e et 4e alinéas, 499, 500, 501, 4e alinéa, 507, 4e et 6e alinéas, 511, 1er alinéa, ne sont pas applicables;
+- 2. Les dispositions des nouveaux articles 493 sur la forme et 494 sur le consentement du conjoint ne leur sont applicables qu’en tant qu’elles visent des modifications ultérieures du cautionnement;
+- 3. L’article 496, 1er alinéa, leur est applicable en ce sens que la caution peut être recherchée non seulement avant le débiteur et avant la réalisation des gages immobiliers, mais aussi avant la réalisation des autres gages, pourvu que le débiteur soit en retard dans le paiement de sa dette et ait été sommé en vain de s’acquitter ou que son insolvabilité soit notoire;
+- 4. Pour l’avis de retard prévu à l’article 505, 1er alinéa, un délai de six mois à compter du début du retard, mais au moins de trois mois dès l’entrée en vigueur de la loi est garanti au créancier;
+- 5. L’article 505, 2e alinéa, n’est applicable qu’aux faillites et sursis concordataires prononcés trois mois au moins après l’entrée en vigueur de la loi;
+- 6. Le délai indiqué à l’article 509, 3e alinéa, ne court que du jour de l’entrée en vigueur de la loi.
+
+3 Sont réservés les articles 67 à 71 de la loi fédérale du 1er octobre 1925[^dispositions_transitoires_du_titre_vingt-2] sur les douanes.
+
+4 Le Conseil fédéral fixe la date d’entrée en vigueur de la présente loi.
+
 [^dispositions_transitoires_du_titre_vingt-2]: RS 631.0
 
-### Dispositions finales et transitoires des titres vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
+## Dispositions finales et transitoires des titres vingt-quatrième à trente-troisième[^dispositions_finales_et_transitoires_des-1]
 
 [^dispositions_finales_et_transitoires_des-1]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
 
-#### A. Application du titre final
+### A. Application du titre final
 
-##### Art. 1 <a id="art-1-6"></a>
+#### Art. 1 <a id="art-1-6"></a>
 
-Les dispositions du titre final du code civil suisse du 10 décembre 1907[^art_1-6] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil suisse du 10 décembre 1907[^art_1-5] sont applicables aux matières régies par la présente loi.
 
-[^art_1-6]: RS 210
+[^art_1-5]: RS 210
 
-#### B. Adaptation des sociétés de l’ancien droit au nouveau régime légal
+### B. Adaptation des sociétés de l’ancien droit au nouveau régime légal
 
-##### I. En général
+#### I. En général
 
-###### Art. 2 <a id="art-2-6"></a>
+##### Art. 2 <a id="art-2-6"></a>
 
 <sup>1</sup> Les sociétés anonymes, les sociétés en commandite par actions et les sociétés coopératives inscrites sur le registre du commerce lors de l’entrée en vigueur de la présente loi, et qui ne seraient pas conformes aux règles de celle-ci, sont tenues d’adapter, dans un délai de cinq ans, leurs statuts aux exigences de la législation nouvelle.
 
@@ -15271,70 +15323,68 @@ Les dispositions du titre final du code civil suisse du 10 décembre 1907[^art_1
 
 <sup>4</sup> Le Conseil fédéral peut, dans un cas déterminé, prolonger l’application de la loi ancienne aux sociétés coopératives d’assurance et de crédit. La demande doit lui en être faite avant l’expiration de trois ans à partir de l’entrée en vigueur de la loi.
 
-##### II. Fonds de bienfaisance[^ii_fonds_de_bienfaisance-1]
+#### II. Fonds de bienfaisance
 
-[^ii_fonds_de_bienfaisance-1]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
-
-###### Art. 3 <a id="art-3-6"></a>
+##### Art. 3 <a id="art-3-6"></a>
 
 Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^art_3-5] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des articles 673[^art_3-6] et 862.
 
 [^art_3-5]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
 [^art_3-6]: Cet article a actuellement une nouvelle teneur.
 
-##### III. Conversion des sociétés coopératives
+#### III. Conversion des sociétés coopératives
 
-###### Art. 4 <a id="art-4-5"></a>
+##### Art. 4 <a id="art-4-5"></a>
 
 Le Conseil fédéral peut édicter d’une façon générale ou pour un cas d’espèce des prescriptions sur la conversion sans liquidation d’une société coopérative en société commerciale. Il sauvegardera convenablement, dans ce cas, les intérêts des associés et des créanciers.
 
-#### C. Règles concernant le bilan
+### C. Règles concernant le bilan
 
-##### I. Dérogation en cas de crise économique
+#### I. Dérogation en cas de crise économique
 
-###### Art. 5 <a id="art-5-4"></a>
+##### Art. 5 <a id="art-5-4"></a>
 
 <sup>1</sup> Lorsque des difficultés économiques extraordinaires l’exigent, le Conseil fédéral peut prescrire que les personnes et sociétés tenues de dresser un bilan auront le droit de déroger aux règles prévues par le présent code en matière de bilan. La décision doit être publiée.
 
 <sup>2</sup> Lorsqu’une telle décision a été appliquée pour l’établissement d’un bilan, il en est fait mention dans ce dernier.
 
-##### II. ...
+#### II. ...
 
-###### Art. 6[^art_6-12] <a id="art-6-4"></a>
+##### Art. 6[^art_6-12] <a id="art-6-4"></a>
 
 [^art_6-12]: Sans objet.
 
-#### D. Responsabilité des membres d’une société coopérative
+### D. Responsabilité des membres d’une société coopérative
 
-##### Art. 7 <a id="art-7-3"></a>
+#### Art. 7 <a id="art-7-3"></a>
 
 <sup>1</sup> Les modifications que subit, de par la présente loi, la responsabilité des membres de sociétés coopératives ne peuvent porter atteinte aux droits des créanciers existant lors de l’entrée en vigueur de la législation nouvelle.
 
 <sup>2</sup> Les sociétés coopératives dont les membres ne répondent personnellement des engagements sociaux qu’en vertu de l’article 689 du code des obligations jusqu’ici en vigueur[^art_7-3] demeurent pendant cinq ans soumises audit code.
 
-<sup>3</sup> Au cours de cette période, l’assemblée générale peut, à la majorité absolue des voix, exclure totalement ou partiellement ou constater ex-pressément la responsabilité individuelle. La disposition de l’article 889, 2<sup>e</sup> alinéa, relative à la sortie n’est pas applicable.
+<sup>3</sup> Au cours de cette période, l’assemblée générale peut, à la majorité absolue des voix, exclure totalement ou partiellement ou constater expressément la responsabilité individuelle. La disposition de l’article 889, 2e alinéa, relative à la sortie n’est pas applicable.
 
 [^art_7-3]: RO 27 321
 
-#### E. Raisons de commerce
+### E. Raisons de commerce
 
-##### Art. 8 <a id="art-8-3"></a>
+#### Art. 8 <a id="art-8-3"></a>
 
 <sup>1</sup> Les raisons de commerce existant lors de l’entrée en vigueur de la présente loi et qui ne seraient pas conformes à ses dispositions peuvent subsister sans changement pendant deux ans à compter de ce moment.
 
 <sup>2</sup> Toutefois, si elles subissent dans l’intervalle des modifications quelconques, elles doivent être mises en harmonie avec les règles de la législation nouvelle.
 
-#### F. Papiers-valeurs
+### F. Papiers-valeurs
 
-##### I. Titres nominatifs
+#### I. Titres nominatifs
 
-###### Art. 9 <a id="art-9-2"></a>
+##### Art. 9 <a id="art-9-2"></a>
 
 Les livrets de caisse d’épargne et de dépôt, les certificats d’épargne et de dépôt, créés comme titres nominatifs avant l’entrée en vigueur de la législation nouvelle, sont régis par les dispositions de l’article 977 relatives à l’annulation de titres même si le débiteur ne s’est pas expressément réservé, dans le titre, la faculté de payer sans que ce dernier lui soit présenté ou soit annulé.
 
-##### II. Actions
+#### II. Actions
 
-###### 1. Valeur nominale
+##### 1. Valeur nominale
 
 ###### Art. 10 <a id="art-10-2"></a>
 
@@ -15343,93 +15393,93 @@ Les actions émises avant l’entrée en vigueur de la présente loi peuvent:
 - 1. Conserver une valeur nominale inférieure à 100 francs;
 - 2. Etre réduites dans les trois ans dès l’entrée en vigueur de la présente loi, à une valeur nominale inférieure à 100 francs en cas de réduction du capital social.
 
-###### 2. Actions au porteur non entièrement libérées
+##### 2. Actions au porteur non entièrement libérées
 
 ###### Art. 11 <a id="art-11-2"></a>
 
-<sup>1</sup> Les actions et les certificats provisoires au porteur émis avant l’entrée en vigueur de la présente loi ne sont pas soumis aux dispositions des articles 683 et 688, 1<sup>e</sup><sup>r</sup> et 3<sup>e</sup> alinéas.
+<sup>1</sup> Les actions et les certificats provisoires au porteur émis avant l’entrée en vigueur de la présente loi ne sont pas soumis aux dispositions des articles 683 et 688, 1er et 3e alinéas.
 
 <sup>2</sup> Les droits et obligations des souscripteurs et acquéreurs de ces titres sont régis par le droit jusqu’ici en vigueur.
 
-##### III. Lettres de change et chèques
+#### III. Lettres de change et chèques
 
-###### Art. 12 <a id="art-12-2"></a>
+##### Art. 12 <a id="art-12-2"></a>
 
 Les lettres de change et les chèques créés avant l’entrée en vigueur de la présente loi sont soumis, pour tous leurs effets, au droit ancien.
 
-#### G. Communauté des créanciers
+### G. Communauté des créanciers
 
-##### Art. 13 <a id="art-13-2"></a>
+#### Art. 13 <a id="art-13-2"></a>
 
 Les dispositions de l’ordonnance du 20 février 1918[^art_13-1] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^art_13-2], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
 [^art_13-1]: [RO 34 231, 35 301, 36 637 913. RS 2 189 in fine, ch. 4 des disp. fin. du chap. II du tit. XXXIV]
 [^art_13-2]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
-#### H. ...
+### H. ...
 
-##### Art. 14[^art_14-1] <a id="art-14-2"></a>
+#### Art. 14[^art_14-1] <a id="art-14-2"></a>
 
 [^art_14-1]: Abrogé par le ch. I let. c de l’annexe à la LF du 18 déc. 1987 sur le droit international privé (RS 291).
 
-#### J. Modification de la loi sur la poursuite pour dettes et la faillite
+### J. Modification de la loi sur la poursuite pour dettes et la faillite
 
-##### Art. 15 <a id="art-15-2"></a>
+#### Art. 15 <a id="art-15-2"></a>
 
 La loi fédérale du 11 avril 1889[^art_15-1] sur la poursuite pour dettes et la faillite est ainsi modifiée:
 
 …[^art_15-2]
 
 [^art_15-1]: RS 281.1
-[^art_15-2]: Il s’agit des art. 39 al. 1 ch. 4bis et 7bis, 39 al. 2, 47 al. 3, 68a, 178 al. 2 ch. 2, 182 ch. 4, 183 et 219 al. 4 2e classe let. e, dont les modifications sont insérées dans ladite loi.
+[^art_15-2]: Il s’agit des art. 39 al. 1 ch. 4bis et 7bis, 39 al. 2, 47 al. 3, 68*a*, 178 al. 2 ch. 2, 182 ch. 4, 183 et 219 al. 4 2e classe let. e*,* dont les modifications sont insérées dans ladite loi.
 
-#### K. Rapport avec la loi sur les banques
+### K. Rapport avec la loi sur les banques
 
-##### I. Réserve générale
+#### I. Réserve générale
 
-###### Art. 16 <a id="art-16-2"></a>
+##### Art. 16 <a id="art-16-2"></a>
 
 Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934[^art_16-1] sur les banques et les caisses d’épargne.
 
 [^art_16-1]: RS 952.0
 
-##### II. Modification de certaines prescriptions
+#### II. Modification de certaines prescriptions
 
-###### Art. 17 <a id="art-17-2"></a>
+##### Art. 17 <a id="art-17-2"></a>
 
 La loi fédérale du 8 novembre 1934[^art_17-1] sur les banques et les caisses d’épargne est modifiée comme il suit:
 
-<sup>1.</sup> L’article 11 est complété par un 2<sup>e</sup> alinéa de la teneur suivante:
+1\. L’article 11 est complété par un 2e alinéa de la teneur suivante:
 
 …
 
-<sup>2.</sup> L’article 13, 2<sup>e</sup> alinéa, est ainsi rédigé:
+2\. L’article 13, 2e alinéa, est ainsi rédigé:
 
 …
 
-<sup>3.</sup> L’article 14 est complété par un 4<sup>e</sup> alinéa, de la teneur suivante:
+3\. L’article 14 est complété par un 4e alinéa, de la teneur suivante:
 
 …
 
-<sup>4.</sup> L’article 39 est abrogé et remplacé par la disposition suivante:
+4\. L’article 39 est abrogé et remplacé par la disposition suivante:
 
 …
 
 [^art_17-1]: RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-#### L. Abrogation du droit civil fédéral
+### L. Abrogation du droit civil fédéral
 
-##### Art. 18 <a id="art-18-2"></a>
+#### Art. 18 <a id="art-18-2"></a>
 
 Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^art_18-1], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
 
 [^art_18-1]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
 
-#### M. Entrée en vigueur de la présente loi
+### M. Entrée en vigueur de la présente loi
 
-##### Art. 19 <a id="art-19-2"></a>
+#### Art. 19 <a id="art-19-2"></a>
 
-<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> juillet 1937.
+<sup>1</sup> La présente loi entre en vigueur le 1er juillet 1937.
 
 <sup>2</sup> Est excepté le chapitre concernant la communauté des créanciers dans les emprunts par obligations (art. 1157 à 1182), dont l’entrée en vigueur sera fixée par le Conseil fédéral.[^art_19-1]
 
@@ -15437,139 +15487,134 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 [^art_19-1]: Ce chapitre a été mis en vigueur selon le texte du 1er avril 1949. Pour le texte primitif, voir RO 53 185.
 
-### Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
+## Dispositions finales du titre vingt-sixième[^dispositions_finales_du_titre_vingt_sixi-1]
 
 [^dispositions_finales_du_titre_vingt_sixi-1]: Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-#### A. Titre final du code civil
+### A. Titre final du code civil
 
-##### Art. 1 <a id="art-1-7"></a>
+#### Art. 1 <a id="art-1-7"></a>
 
-Le titre final du code civil[^art_1-7] est applicable à la présente loi.
+Le titre final du code civil[^art_1-6] est applicable à la présente loi.
 
-[^art_1-7]: RS 210
+[^art_1-6]: RS 210
 
-#### B. Adaptation au nouveau régime légal
+### B. Adaptation au nouveau régime légal
 
-##### I. En général
+#### I. En général
 
-###### Art. 2 <a id="art-2-7"></a>
+##### Art. 2 <a id="art-2-7"></a>
 
-<sup>1</sup> Les sociétés anonymes et les sociétés en commandite par actions inscrites au registre du commerce lors de l’entrée en vigueur de la pré-sente loi et qui ne seraient pas conformes aux règles de celle-ci sont tenues d’adapter leurs statuts aux exigences de la législation nouvelle dans un délai de cinq ans.
+<sup>1</sup> Les sociétés anonymes et les sociétés en commandite par actions inscrites au registre du commerce lors de l’entrée en vigueur de la présente loi et qui ne seraient pas conformes aux règles de celle-ci sont tenues d’adapter leurs statuts aux exigences de la législation nouvelle dans un délai de cinq ans.
 
-<sup>2</sup> Les sociétés qui, malgré une sommation officielle publiée à plusieurs reprises dans la Feuille officielle suisse du commerce et dans les Feuilles officielles cantonales n’adaptent pas leurs statuts dans les cinq ans aux dispositions sur le capital minimum, le montant minimal de libération et les bons de participation et de jouissance sont dissoutes par le juge à la requête du préposé au registre du commerce. Le juge peut impartir un délai supplémentaire de six mois au plus. Les sociétés constituées avant le 1<sup>er</sup> janvier 1985 ne sont pas tenues d’adapter leur disposition statutaire relative au capital minimum. Les sociétés dont le capital-participation dépassait le double du capitalactions au 1<sup>er</sup> janvier 1985 ne sont pas tenues de s’adapter à la limite légale.
+<sup>2</sup> Les sociétés qui, malgré une sommation officielle publiée à plusieurs reprises dans la *Feuille officielle suisse du commerce* et dans les Feuilles officielles cantonales n’adaptent pas leurs statuts dans les cinq ans aux dispositions sur le capital minimum, le montant minimal de libération et les bons de participation et de jouissance sont dissoutes par le juge à la requête du préposé au registre du commerce. Le juge peut impartir un délai supplémentaire de six mois au plus. Les sociétés constituées avant le 1er janvier 1985 ne sont pas tenues d’adapter leur disposition statutaire relative au capital minimum. Les sociétés dont le capital-participation dépassait le double du capital-actions au 1er janvier 1985 ne sont pas tenues de s’adapter à la limite légale.
 
 <sup>3</sup> Les autres dispositions statutaires incompatibles avec le nouveau régime légal restent en vigueur jusqu’à leur adaptation, mais au plus pendant cinq ans.
 
-##### II. Dispositions particulières
+#### II. Dispositions particulières
 
-###### 1. Bons de participation et de jouissance
+##### 1. Bons de participation et de jouissance
 
 ###### Art. 3 <a id="art-3-7"></a>
 
-<sup>1</sup> Les articles 656a, 656b, 2<sup>e</sup> et 3<sup>e</sup> alinéas, 656c et 656d, ainsi que 656g s’appliquent aux sociétés existant dès l’entrée en vigueur de la présente loi, même en cas de non-conformité des statuts ou des conditions d’émission. Ils s’appliquent à tous les titres désignés comme bons de participation ou bons de jouissance qui ont une valeur nominale et sont portés au passif du bilan.
+<sup>1</sup> Les articles 656*a*, 656*b*, 2e et 3e alinéas, 656*c* et 656*d*, ainsi que 656*g* s’appliquent aux sociétés existant dès l’entrée en vigueur de la présente loi, même en cas de non-conformité des statuts ou des conditions d’émission. Ils s’appliquent à tous les titres désignés comme bons de participation ou bons de jouissance qui ont une valeur nominale et sont portés au passif du bilan.
 
-<sup>2</sup> S’agissant des titres mentionnés au 1<sup>er</sup> alinéa, les sociétés doivent, dans un délai de cinq ans, transcrire les conditions d’émission dans les statuts et les adapter à l’article 656f, requérir les inscriptions nécessaires au registre du commerce et qualifier de bons de participation les titres en circulation qui ne sont pas désignés comme tels.
+<sup>2</sup> S’agissant des titres mentionnés au 1er alinéa, les sociétés doivent, dans un délai de cinq ans, transcrire les conditions d’émission dans les statuts et les adapter à l’article 656*f*, requérir les inscriptions nécessaires au registre du commerce et qualifier de bons de participation les titres en circulation qui ne sont pas désignés comme tels.
 
-<sup>3</sup> Les titres autres que ceux qui sont mentionnés au 1<sup>er</sup> alinéa sont soumis aux nouvelles dispositions sur les bons de jouissance, même s’ils sont qualifiés de bons de participation. Ils doivent être qualifiés conformément au nouveau droit dans un délai de cinq ans et ne peuvent plus avoir de valeur nominale. Les statuts doivent être modifiés en conséquence. La conversion en bons de participation est réservée.
+<sup>3</sup> Les titres autres que ceux qui sont mentionnés au 1er alinéa sont soumis aux nouvelles dispositions sur les bons de jouissance, même s’ils sont qualifiés de bons de participation. Ils doivent être qualifiés conformément au nouveau droit dans un délai de cinq ans et ne peuvent plus avoir de valeur nominale. Les statuts doivent être modifiés en conséquence. La conversion en bons de participation est réservée.
 
-###### 2. Refus des propriétaires d’actions nominatives
+##### 2. Refus des propriétaires d’actions nominatives
 
 ###### Art. 4 <a id="art-4-6"></a>
 
-En complément à l’article 685d, 1<sup>er</sup> alinéa, la société peut, en vertu d’une disposition statutaire, refuser l’acquéreur d’actions nominatives cotées en bourse, pour autant et aussi longtemps que leur acceptation pourrait empêcher la société de produire la preuve exigée par la législation fédérale relative à la composition du cercle des actionnaires.
+En complément à l’article 685d, 1er alinéa, la société peut, en vertu d’une disposition statutaire, refuser l’acquéreur d’actions nominatives cotées en bourse, pour autant et aussi longtemps que leur acceptation pourrait empêcher la société de produire la preuve exigée par la législation fédérale relative à la composition du cercle des actionnaires.
 
-###### 3. Actions à droit de vote privilégié
+##### 3. Actions à droit de vote privilégié
 
 ###### Art. 5 <a id="art-5-5"></a>
 
-Les sociétés qui, en application de l’article 10 des dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 sur la révision des titres vingt-quatrième à trente-troisième du code des obligations[^art_5-2], ont maintenu des actions à droit de vote privilégié avec une valeur nominale inférieure à 10 francs ainsi que les sociétés dont les plus grandes actions ont une valeur nominale supérieure à dix fois celle des plus petites, n’ont pas l’obligation d’adapter leurs statuts à l’article 693, 2<sup>e</sup> alinéa, deuxième phrase. Toutefois, elles ne peuvent plus émettre de nouvelles actions dont la valeur nominale est supérieure à dix fois la valeur nominale des plus petites ou inférieure à 10 pour cent de la valeur nominale des plus grandes.
+Les sociétés qui, en application de l’article 10 des dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 sur la révision des titres vingt-quatrième à trente-troisième du code des obligations[^art_5-2], ont maintenu des actions à droit de vote privilégié avec une valeur nominale inférieure à 10 francs ainsi que les sociétés dont les plus grandes actions ont une valeur nominale supérieure à dix fois celle des plus petites, n’ont pas l’obligation d’adapter leurs statuts à l’article 693, 2e alinéa, deuxième phrase. Toutefois, elles ne peuvent plus émettre de nouvelles actions dont la valeur nominale est supérieure à dix fois la valeur nominale des plus petites ou inférieure à 10 pour cent de la valeur nominale des plus grandes.
 
 [^art_5-2]: Ci-devant.
 
-###### 4. Majorités qualifiées
+##### 4. Majorités qualifiées
 
 ###### Art. 6 <a id="art-6-5"></a>
 
 Si une société, en reproduisant simplement des dispositions de l’ancien droit, a repris dans ses statuts, pour certaines décisions, les dispositions relatives à des majorités qualifiées, elle peut dans l’année qui suit l’entrée en vigueur de cette loi décider de s’adapter au nouveau droit à la majorité absolue des voix représentées a l’assemblée générale.
 
-#### C. Modification de lois fédérales
+### C. Modification de lois fédérales
 
-##### Art. 7 <a id="art-7-4"></a>
+#### Art. 7 <a id="art-7-4"></a>
 
 Sont modifiées:
 
-#### 1. Loi fédérale du 27 juin 1973[^1_loi_fédérale_du_27_juin_1973467_sur_le-1] sur les droits de timbre
+1\. Loi fédérale du 27 juin 1973[^art_7-4] sur les droits de timbre
 
-Art. 1<sup>er</sup>, 1<sup>er</sup> al., let. a et b[^1_loi_fédérale_du_27_juin_1973467_sur_le-2] ...
+Art. 1er, 1er al., let. a et b[^art_7-5] ...
 
-Art. 5, 1<sup>er</sup> al., let. a, 5<sup>e</sup> tiret et 2<sup>e</sup> al., let. b ...
+Art. 5, 1er al., let. a, 5e tiret et 2e al., let. b ...
 
-Art. 6, 1<sup>er</sup> al., let. g ...
+Art. 6, 1er al., let. g ...
 
-Art. 7, 1<sup>er</sup> al., let. a et a<sup>bis</sup> ...
+Art. 7, 1er al., let. a et abis ...
 
-Art. 9, 1<sup>er</sup> al., let. c[^1_loi_fédérale_du_27_juin_1973467_sur_le-3] et d ...
+Art. 9, 1er al., let. c[^art_7-6] et d ...
 
-Art. 11, let. b[^1_loi_fédérale_du_27_juin_1973467_sur_le-4] ... Art. 13, 2<sup>e</sup> al., let. a[^1_loi_fédérale_du_27_juin_1973467_sur_le-5] , 2<sup>e</sup> tiret ...
+Art. 11, let. b[^art_7-7] ...
 
-Art. 14, 1<sup>er</sup> al., let. a[^1_loi_fédérale_du_27_juin_1973467_sur_le-6] et b ...
+Art. 13, 2e al., let. a[^art_7-8] , 2e tiret ...
 
-[^1_loi_fédérale_du_27_juin_1973467_sur_le-1]: RS 641.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^1_loi_fédérale_du_27_juin_1973467_sur_le-2]: Cette disposition a actuellement une nouvelle teneur.
-[^1_loi_fédérale_du_27_juin_1973467_sur_le-3]: Cette disposition a actuellement une nouvelle teneur.
-[^1_loi_fédérale_du_27_juin_1973467_sur_le-4]: Cette disposition a actuellement une nouvelle teneur.
-[^1_loi_fédérale_du_27_juin_1973467_sur_le-5]: Cette disposition a actuellement une nouvelle teneur.
-[^1_loi_fédérale_du_27_juin_1973467_sur_le-6]: Cette disposition a actuellement une nouvelle teneur.
+Art. 14, 1er al., let. a[^art_7-9] et b ...
 
-#### 2. Loi fédérale du 13 octobre 1965[^2_loi_fédérale_du_13_octobre_1965473_sur-1] sur l’impôt anticipé
+2\. Loi fédérale du 13 octobre 1965[^art_7-10] sur l’impôt anticipé
 
-Art. 4, 1<sup>er</sup> al., let. b ...
+Art. 4, 1er al., let. b ...
 
-[^2_loi_fédérale_du_13_octobre_1965473_sur-1]: RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
+3\. Loi fédérale sur la surveillance des assurances[^art_7-11]
 
-#### 3. Loi fédérale sur la surveillance des assurances[^3_loi_fédérale_sur_la_surveillance_des_a-1]
+Art. 21, 2e à 4e al. ...
 
-Art. 21, 2<sup>e</sup> à 4<sup>e</sup> al. ...
+Art. 42, 1er al., let. a[^art_7-12] ...
 
-Art. 42, 1<sup>er</sup> al., let. a[^3_loi_fédérale_sur_la_surveillance_des_a-2] ...
+[^art_7-4]: RS 641.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^art_7-5]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-6]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-7]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-8]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-9]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-10]: RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[^art_7-11]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^art_7-12]: Cette disposition a actuellement une nouvelle teneur.
 
-[^3_loi_fédérale_sur_la_surveillance_des_a-1]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^3_loi_fédérale_sur_la_surveillance_des_a-2]: Cette disposition a actuellement une nouvelle teneur.
+### D. Référendum
 
-##### D. Référendum
-
-###### Art. 8 <a id="art-8-4"></a>
+#### Art. 8 <a id="art-8-4"></a>
 
 La présente loi est sujette au référendum facultatif.
 
-##### E. Entrée en vigueur
+### E. Entrée en vigueur
 
-###### Art. 9 <a id="art-9-3"></a>
+#### Art. 9 <a id="art-9-3"></a>
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-### Dispositions finales du chapitre II du titre trente-quatrième[^dispositions_finales_du_chapitre_ii_du_t-1]
-
-- 1. L’article 657, 3<sup>e</sup> alinéa<sup>477,</sup> du code des obligations est supprimé; un dernier alinéa de la teneur suivante est ajouté à cet article:
-
-... 2. Les articles 71, 1<sup>er</sup> alinéa, 72, 1<sup>er</sup> alinéa et 73, de la loi fédérale du 28 septembre 1944[^dispositions_finales_du_chapitre_ii_du_t-2] instituant des mesures juridiques en faveur de l’industrie hôtelière et de la broderie sont abrogés et remplacés par les dispositions suivantes:
-
-…[^dispositions_finales_du_chapitre_ii_du_t-3]
-
-3\. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
-
-Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
-
-Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que pré-voit l’article 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
-
-En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 revisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
-
-4\. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-4] sur la communauté des créanciers dans les emprunts par obligations.
-
-5\. Le Conseil fédéral fixe la date de l’entrée en vigueur de la pré-sente loi.
+## Dispositions finales du chapitre II du titre trente-quatrième[^dispositions_finales_du_chapitre_ii_du_t-1]
 
 [^dispositions_finales_du_chapitre_ii_du_t-1]: Introduites par le ch. II de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905).
-[^dispositions_finales_du_chapitre_ii_du_t-2]: [RS 10 440; RO 1949 I 820 ch. II ch. 2 II 1769, 1950 II 995, 1953 505. RO 1955 1129 art. 80 let. c]
-[^dispositions_finales_du_chapitre_ii_du_t-3]: Pour le texte de ces dispositions, voir RO 1949 I 820 ch. II ch. 2.
-[^dispositions_finales_du_chapitre_ii_du_t-4]: [RO 34 231, 35 301, 36 637 913]
+
+- 1. L’article 657, 3e alinéa[^dispositions_finales_du_chapitre_ii_du_t-2], du code des obligations est supprimé; un dernier alinéa de la teneur suivante est ajouté à cet article:
+- .. .
+- 2. Les articles 71, 1er alinéa, 72, 1er alinéa et 73, de la loi fédérale du 28 septembre 1944[^dispositions_finales_du_chapitre_ii_du_t-3] instituant des mesures juridiques en faveur de l’industrie hôtelière et de la broderie sont abrogés et remplacés par les dispositions suivantes:
+- .. .[^dispositions_finales_du_chapitre_ii_du_t-4]
+- 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
+- Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
+- Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’article 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
+- En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 revisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
+- 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^dispositions_finales_du_chapitre_ii_du_t-5] sur la communauté des créanciers dans les emprunts par obligations.
+- 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+
+[^dispositions_finales_du_chapitre_ii_du_t-2]: Cet article a actuellement une nouvelle teneur.
+[^dispositions_finales_du_chapitre_ii_du_t-3]: [RS 10 440; RO 1949 I 820 ch. II ch. 2 II 1769, 1950 II 995, 1953 505. RO 1955 1129 art. 80 let. c]
+[^dispositions_finales_du_chapitre_ii_du_t-4]: Pour le texte de ces dispositions, voir RO 1949 I 820 ch. II ch. 2.
+[^dispositions_finales_du_chapitre_ii_du_t-5]: [RO 34 231, 35 301, 36 637 913]
