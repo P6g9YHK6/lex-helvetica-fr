@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.520.31](0.520.31%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20Convention%20de%20la%20Haye%20pour%20la%20protection%20des%20biens%20culturels%20en%20cas%E2%80%A6%20%281954%29.md) | Règlement d'exécution du 14 mai 1954 de la Convention de la Haye pour la  protection des biens culturels en cas de conflit armé |  | 1962-08-15 | 1962-08-15 ([RO 1962 1057](https://fedlex.data.admin.ch/eli/oc/1962/1022_1057_1061)) |
+| [0.520.33](0.520.33%20Deuxi%C3%A8me%20Protocole%20relatif%20%C3%A0%20la%20Convention%20de%20la%20Haye%20de%201954%20pour%20la%20protection%20des%20biens%E2%80%A6%20%281999%29.md) | Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé |  | 2004-10-09 | 2004-10-09 ([RO 2005 149](https://fedlex.data.admin.ch/eli/oc/2005/29)) |
