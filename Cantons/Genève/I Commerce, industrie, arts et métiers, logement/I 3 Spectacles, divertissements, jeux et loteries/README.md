@@ -1,0 +1,13 @@
+# 📂 GE I 3: Spectacles, divertissements, jeux et loteries
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [I 3 10.04](I%203%2010.04%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20des%20appareils%20automatiques.md) | Règlement relatif au contrôle des appareils automatiques |  | 1994-01-01 | 1994-01-01 |
+| [I 3 15.03](I%203%2015.03%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels%20%28RaLLP%29.md) | Règlement d'exécution de la loi fédérale sur les loteries et les paris professionnels | RaLLP | 1994-01-01 | 1994-01-01 |
+| [I 3 20.04](I%203%2020.04%20R%C3%A8glement%20relatif%20%C3%A0%20l%27organisation%20de%20tirs%20aux%20armes%20%C3%A0%20feu%2C%20%C3%A0%20air%20comprim%C3%A9%2C%20%C3%A0%20traits%E2%80%A6%20%28ROTA%29.md) | Règlement relatif à l'organisation de tirs aux armes à feu, à air comprimé, à traits ou à flèches | ROTA | 1994-01-01 | 1994-01-01 |
