@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [410.210.114](410.210.114%20R%C3%A8glement%20concernant%20la%20participation%20des%20adultes%20aux%20cours%20et%20manifestations%20de%20l%E2%80%99Institut%E2%80%A6.md) | Règlement concernant la participation des adultes aux cours et manifestations de l’Institut pédagogique |  | 1985-11-01 | 1985-11-01 |
 | [410.210.13](410.210.13%20Ordonnance%20instituant%20un%20concours%20d%E2%80%99entr%C3%A9e%20%C3%A0%20l%E2%80%99Institut%20p%C3%A9dagogique.md) | Ordonnance instituant un concours d’entrée à l’Institut pédagogique |  | 1984-01-01 | 1984-01-01 |
 | [410.210.36](410.210.36%20R%C3%A8glement%20concernant%20les%20droits%20d%E2%80%99examens%20pour%20l%E2%80%99obtention%20de%20brevets%20d%E2%80%99enseignement.md) | Règlement concernant les droits d’examens pour l’obtention de brevets d’enseignement |  | 1979-01-01 | 1979-01-01 |
 | [410.252.31](410.252.31%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20ma%C3%AEtresses%20et%20des%20ma%C3%AEtres%20de%20l%E2%80%99%C3%A9cole%20compl%C3%A9mentaire%E2%80%A6.md) | Ordonnance concernant la rétribution des maîtresses et des maîtres de l’école complémentaire ménagère obligatoire |  | 1979-01-01 | 1979-01-01 |
