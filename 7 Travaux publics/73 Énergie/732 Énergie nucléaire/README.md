@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [732.01](732.01%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20loi%20sur%20l%27%C3%A9nergie%20atomique.md) | Arrêté fédéral du 6 octobre 1978 concernant la loi sur l'énergie atomique |  | 1979-07-01 | 2001-01-01 ([RO 2001 283](https://fedlex.data.admin.ch/eli/oc/2001/57)) |
 | [732.013](732.013%20Ordonnance%20concernant%20le%20fonds%20pour%20la%20d%C3%A9saffectation%20d%27installations%20nucl%C3%A9aires%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 5 décembre 1983 concernant le fonds pour la désaffectation d'installations nucléaires (Ordonnance sur le fonds de désaffectation, ODIN) | ODIN | 1984-01-01 | 2001-01-01 ([RO 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.014](732.014%20Ordonnance%20sur%20le%20Fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20provenant%20des%20centrales%20nucl%C3%A9aires%E2%80%A6.md) | Ordonnance du 6 mars 2000 sur le Fonds de gestion des déchets radioactifs provenant des centrales nucléaires (Ordonnance sur le fonds de gestion, OFGes) | OFGes | 2000-04-01 | 2001-01-01 ([RO 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.11](732.11%20Ordonnance%20sur%20les%20d%C3%A9finitions%20et%20les%20autorisations%20dans%20le%20domaine%20atomique%20%28Ordonnance%20atomique%2C%20OA%29.md) | Ordonnance du 18 janvier 1984 sur les définitions et les autorisations dans le domaine atomique (Ordonnance atomique, OA) | OA | 1984-03-01 | 2001-01-01 ([RO 2001 131](https://fedlex.data.admin.ch/eli/oc/2001/27)) |
