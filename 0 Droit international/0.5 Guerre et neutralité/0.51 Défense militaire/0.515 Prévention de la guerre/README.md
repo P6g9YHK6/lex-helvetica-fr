@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.515.031](0.515.031%20Accord%20avec%20l%27Agence%20internationale%20de%20l%27%C3%A9nergie%20atomique%20relatif%20%C3%A0%20l%27application%20de%20garanties%E2%80%A6%20%281978%29.md) | Accord du 6 septembre 1978 entre la Confédération suisse et l'Agence internationale de l'énergie atomique relatif à l'application de garanties dans le cadre du traité sur la non-prolifération des armes nucléaires |  | 1978-09-06 | 1978-09-06 ([RO 1978 1720](https://fedlex.data.admin.ch/eli/oc/1978/1720_1720_1720)) |
 | [0.515.10](0.515.10%20Convention%20relative%20%C3%A0%20l%27ouverture%20des%20hostilit%C3%A9s%20%281907%29.md) | Convention du 18 octobre 1907 relative à l'ouverture des hostilités |  | 1910-07-11 | 1979-06-01 ([RO 1979 957](https://fedlex.data.admin.ch/eli/oc/1979/957_957_957)) |
+| [0.515.104](0.515.104%20D%C3%A9claration%20relative%20%C3%A0%20l%27interdiction%20de%20lancer%20des%20projectiles%20et%20des%20explosifs%20du%20haut%E2%80%A6%20%281907%29.md) | Déclaration du 18 octobre 1907 relative à l'interdiction de lancer des projectiles et des explosifs du haut de ballons |  | 1910-05-12 | 1985-11-01 ([RO 1985 1604](https://fedlex.data.admin.ch/eli/oc/1985/1604_1604_1604)) |
 | [0.515.111](0.515.111%20Convention%20concernant%20les%20lois%20et%20coutumes%20de%20la%20guerre%20sur%20terre%20%28avec%20r%C3%A8glement%29.md) | Convention du 29 juillet 1899 concernant les lois et coutumes de la guerre sur terre (avec règlement) |  | 1907-06-28 | 1979-06-01 ([RO 1972 1604](https://fedlex.data.admin.ch/eli/oc/1972/1572_1604_1776)) |
 | [0.515.122](0.515.122%20Convention%20relative%20au%20r%C3%A9gime%20des%20navires%20de%20commerce%20ennemis%20au%20d%C3%A9but%20des%20hostilit%C3%A9s%20%281907%29.md) | Convention du 18 octobre 1907 relative au régime des navires de commerce ennemis au début des hostilités |  | 1910-07-11 | 1910-07-11 ([RO 26 401](https://fedlex.data.admin.ch/eli/oc/26/545_401_527)) |
 | [0.515.123](0.515.123%20Convention%20relative%20%C3%A0%20la%20transformation%20des%20navires%20de%20commerce%20en%20b%C3%A2timents%20de%20guerre%20%281907%29.md) | Convention du 18 octobre 1907 relative à la transformation des navires de commerce en bâtiments de guerre |  | 1910-07-11 | 1979-06-01 ([RO 1979 957](https://fedlex.data.admin.ch/eli/oc/1979/957_957_957)) |
