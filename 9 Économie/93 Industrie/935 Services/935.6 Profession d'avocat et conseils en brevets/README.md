@@ -1,0 +1,11 @@
+# 📂 RS 935.6: Profession d'avocat et conseils en brevets
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [935.61](935.61%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20libre%20circulation%20des%20avocats%20%28Loi%20sur%20les%20avocats%2C%20LLCA%29.md) | Loi fédérale du 23 juin 2000 sur la libre circulation des avocats (Loi sur les avocats, LLCA) | LLCA | 2002-06-01 | 2002-06-01 ([RO 2002 863](https://fedlex.data.admin.ch/eli/oc/2002/153)) |
