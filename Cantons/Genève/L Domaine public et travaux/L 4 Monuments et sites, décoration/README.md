@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,3 +12,5 @@
 | [L 4 05.15](L%204%2005.15%20R%C3%A8glement%20applicable%20%C3%A0%20certains%20sites%20prot%C3%A9g%C3%A9s%20et%20aux%20r%C3%A9serves%20naturelles.md) | Règlement applicable à certains sites protégés et aux réserves naturelles |  | 1999-11-04 | 1999-11-04 |
 | [L 4 05.18](L%204%2005.18%20R%C3%A8glement%20relatif%20%C3%A0%20la%20protection%20et%20%C3%A0%20la%20surveillance%20du%20val%20de%20l%27Allondon.md) | Règlement relatif à la protection et à la surveillance du val de l'Allondon |  | 1999-11-04 | 1999-11-04 |
 | [L 4 05.21](L%204%2005.21%20R%C3%A8glement%20relatif%20%C3%A0%20la%20protection%20et%20%C3%A0%20la%20surveillance%20de%20la%20r%C3%A9gion%20du%20Moulin-de-Vert.md) | Règlement relatif à la protection et à la surveillance de la région du Moulin-de-Vert |  | 1999-11-04 | 1999-11-04 |
+| [L 4 13](L%204%2013%20Loi%20sur%20la%20protection%20g%C3%A9n%C3%A9rale%20des%20rives%20du%20Rh%C3%B4ne%20%28LPRRh%C3%B4ne%29.md) | Loi sur la protection générale des rives du Rhône | LPRRhône | 2000-01-01 | 2000-01-01 |
+| [L 4 16](L%204%2016%20Loi%20sur%20la%20protection%20g%C3%A9n%C3%A9rale%20et%20l%27am%C3%A9nagement%20des%20rives%20de%20l%27Arve%20%28LPRArve%29.md) | Loi sur la protection générale et l'aménagement des rives de l'Arve | LPRArve | 2000-01-01 | 2000-01-01 |
