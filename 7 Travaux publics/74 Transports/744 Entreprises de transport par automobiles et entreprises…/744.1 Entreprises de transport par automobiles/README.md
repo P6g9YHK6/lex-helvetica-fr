@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [744.11](744.11%20Ordonnance%20sur%20les%20concessions%20pour%20le%20transport%20des%20voyageurs%20%28OCTV%29.md) | Ordonnance du 25 novembre 1998 sur les concessions pour le transport des voyageurs (OCTV) | OCTV | 1999-01-01 | 1999-01-01 ([RO 1999 721](https://fedlex.data.admin.ch/eli/oc/1999/106)) |
+| [744.11](744.11%20Ordonnance%20sur%20les%20concessions%20pour%20le%20transport%20des%20voyageurs%20%28OCTV%29.md) | Ordonnance du 25 novembre 1998 sur les concessions pour le transport des voyageurs (OCTV) | OCTV | 1999-01-01 | 2000-10-01 ([RO 2000 2103](https://fedlex.data.admin.ch/eli/oc/2000/320)) |
