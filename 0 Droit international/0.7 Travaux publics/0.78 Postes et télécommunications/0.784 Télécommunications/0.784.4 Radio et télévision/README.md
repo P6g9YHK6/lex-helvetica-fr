@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [0.784.409.514](0.784.409.514%20Coop%C3%A9ration%20dans%20le%20domaine%20de%20la%20radio-t%C3%A9l%C3%A9vision%20avec%E2%80%A6/) | Coopération dans le domaine de la radio/télévision avec le Liechtenstein | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.784.409.514%20Coop%C3%A9ration%20dans%20le%20domaine%20de%20la%20radio-t%C3%A9l%C3%A9vision%20avec%E2%80%A6/0.784.409.514.1%20%C3%89change%20de%20notes%20avec%20le%20Gouvernement%20de%20la%20Principaut%C3%A9%20de%20Liechtenstein%20concernant%E2%80%A6%20%281999%29.md">0.784.409.514.1</a> Échange de notes du 15 mars 1999 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant l&#x27;application des règles sur la publicité et le parrainage dans le domaine de la radio/télévision</details> |
 
 ## Actes
 
