@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [190.1](190.1%20Loi%20concernant%20les%20rapports%20entre%20les%20Eglises%20et%20l%E2%80%99Etat%20%28LEE%29.md) | Loi concernant les rapports entre les Eglises et l’Etat | LEE | 1992-03-01 | 1998-01-01 ([FR BL/AGS 1991 f 448 / d 455](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10399/pdf_file)) |
+| [190.1](190.1%20Loi%20concernant%20les%20rapports%20entre%20les%20Eglises%20et%20l%E2%80%99Etat%20%28LEE%29.md) | Loi concernant les rapports entre les Eglises et l’Etat | LEE | 1992-03-01 | 2001-01-01 ([FR BL/AGS 2000 f 267 / d 259](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9981/pdf_file)) |
