@@ -2,10 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [177.11](177.11%20Loi%20sur%20la%20profession%20d%27avocat%20%28LPAv%29.md) | Loi sur la profession d'avocat | LPAv | 2003-01-01 | 2003-01-01 |
+| [177.11.2](177.11.2%20R%C3%A8glement%20pour%20les%20examens%20d%27avocat%20%28REAv%29.md) | Règlement pour les examens d'avocat | REAv | 2003-01-01 | 2003-01-01 |
 | [177.11.3](177.11.3%20Tarif%20des%20honoraires%20d%27avocat%20dus%20%C3%A0%20titre%20de%20d%C3%A9pens%20%28TAv%29.md) | Tarif des honoraires d'avocat dus à titre de dépens | TAv | 2000-10-01 | 2000-10-01 |
