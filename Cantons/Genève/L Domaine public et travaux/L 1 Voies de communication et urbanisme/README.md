@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2003-01-11 |
 | [L 1 05.04](L%201%2005.04%20R%C3%A8glement%20sur%20les%20autorisations%20%C2%AB%20%C3%A0%20bien%20plaire%20%C2%BB%20sur%20le%20lac%20%28ROEP%29.md) | Règlement sur les autorisations « à bien plaire » sur le lac | ROEP | 1998-12-29 | 1998-12-29 |
 | [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 1999-11-04 |
 | [L 1 10.06](L%201%2010.06%20R%C3%A8glement%20sur%20la%20d%C3%A9signation%20des%20art%C3%A8res%20et%20la%20num%C3%A9rotation%20des%20b%C3%A2timents%20%28RNGAB%29.md) | Règlement sur la désignation des artères et la numérotation des bâtiments | RNGAB | 1998-03-01 | 1998-03-01 |
