@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.632.2](0.632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/) | Régime tarifaire GATT/OMC | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/0.632.293.141.1%20Liste%20des%20concessions%20que%20le%20Gouvernement%20du%20Danemark%20accorde%20au%20Gouvernement%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md">0.632.293.141.1</a> Liste des concessions que le Gouvernement du Danemark accorde au Gouvernement suisse (avec échange de lettres)</details> |
+| [0.632.2](0.632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/) | Régime tarifaire GATT/OMC | <details><summary>2 actes, voir le contenu</summary>📄 <a href="0.632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/0.632.293.141.1%20Liste%20des%20concessions%20que%20le%20Gouvernement%20du%20Danemark%20accorde%20au%20Gouvernement%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md">0.632.293.141.1</a> Liste des concessions que le Gouvernement du Danemark accorde au Gouvernement suisse (avec échange de lettres)<br>📄 <a href="0.632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/0.632.294.543%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20le%20traitement%20douanier%20de%20certaines%20marchandises%20%281958%29.md">0.632.294.543</a> Échange de lettres du 22 novembre 1958 entre la Suisse et l&#x27;Italie concernant le traitement douanier de certaines marchandises</details> |
