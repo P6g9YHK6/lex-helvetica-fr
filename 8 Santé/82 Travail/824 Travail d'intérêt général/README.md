@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [824.016](824.016%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27admission%20au%20service%20civil.md) | Ordonnance du 5 décembre 2003 sur la procédure d'admission au service civil |  | 2004-01-01 | 2004-01-01 ([RO 2003 5267](https://fedlex.data.admin.ch/eli/oc/2003/772)) |
 | [824.091](824.091%20Ordonnance%20concernant%20la%20d%C3%A9l%C3%A9gation%20de%20t%C3%A2ches%20d%27ex%C3%A9cution%20du%20service%20civil%20%C3%A0%20des%20tiers%20%28ODSC%29.md) | Ordonnance du 22 mai 1996 concernant la délégation de tâches d'exécution du service civil à des tiers (ODSC) | ODSC | 1996-06-01 | 2004-01-01 ([RO 2003 4855](https://fedlex.data.admin.ch/eli/oc/2003/711)) |
 | [824.095](824.095%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20du%20service%20civil.md) | Ordonnance du 14 août 1996 sur le système d'information du service civil |  | 1996-09-01 | 1998-11-01 ([RO 1998 2530](https://fedlex.data.admin.ch/eli/oc/1998/2530_2530_2530)) |
+| [824.11](824.11%20Ordonnance%20du%20DEFR%20sur%20les%20prestations%20en%20esp%C3%A8ces%20en%20faveur%20des%20personnes%20effectuant%20le%20service%E2%80%A6.md) | Ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil |  | 2004-05-01 | 2004-05-01 ([RO 2004 2083](https://fedlex.data.admin.ch/eli/oc/2004/239)) |
