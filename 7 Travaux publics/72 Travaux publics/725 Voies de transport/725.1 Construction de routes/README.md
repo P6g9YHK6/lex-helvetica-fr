@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [725.151](725.151%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20la%20convention%20avec%20la%20R%C3%A9publique%20italienne%2C%20relative%20%C3%A0%20la%20construction%E2%80%A6.md) | Arrêté fédéral du 17 décembre 1958 approuvant la convention entre la Confédération suisse et la République italienne, relative à la construction et à l'exploitation d'un tunnel routier sous le Grand-Saint-Bernard |  | 1959-06-13 | 1959-06-13 ([RO 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
+| [725.151.1](725.151.1%20Convention%20avec%20les%20cantons%20de%20Vaud%20et%20du%20Valais%20au%20sujet%20du%20tunnel%20routier%20sous%E2%80%A6.md) | Convention du 23 mai 1958 entre la Confédération suisse et les cantons de Vaud et du Valais au sujet du tunnel routier sous le Grand-Saint-Bernard |  | 1959-06-13 | 1959-06-13 ([RO 1959 1391](https://fedlex.data.admin.ch/eli/oc/1959/1337_1391_1391)) |
