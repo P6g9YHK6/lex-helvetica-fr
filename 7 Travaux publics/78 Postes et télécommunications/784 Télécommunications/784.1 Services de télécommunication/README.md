@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,4 +18,5 @@
 | [784.102.11](784.102.11%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20communication%20sur%20la%20gestion%20des%20fr%C3%A9quences%20et%20les%20concessions%E2%80%A6%20%281997%29.md) | Ordonnance de l'Office fédéral de la communication du 9 décembre 1997 sur la gestion des fréquences et les concessions de radiocommunication |  | 1998-01-01 | 2000-05-01 ([RO 2000 1090](https://fedlex.data.admin.ch/eli/oc/2000/170)) |
 | [784.104](784.104%20Ordonnance%20sur%20les%20ressources%20d%27adressage%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28ORAT%29.md) | Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT) | ORAT | 1998-01-01 | 2000-05-01 ([RO 2000 1093](https://fedlex.data.admin.ch/eli/oc/2000/171)) |
 | [784.106](784.106%20Ordonnance%20sur%20les%20redevances%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28ORDT%29%20%281997%29.md) | Ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications (ORDT) | ORDT | 1998-01-01 | 2000-05-01 ([RO 2000 1097](https://fedlex.data.admin.ch/eli/oc/2000/172)) |
+| [784.106.11](784.106.11%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20communication%20sur%20les%20redevances%20dans%20le%20domaine%E2%80%A6.md) | Ordonnance de l'Office fédéral de la communication du 22 décembre 1997 sur les redevances dans le domaine des télécommunications |  | 1998-01-01 | 2000-05-01 ([RO 2000 1099](https://fedlex.data.admin.ch/eli/oc/2000/173)) |
 | [784.106.12](784.106.12%20Ordonnance%20du%20DETEC%20sur%20les%20%C3%A9moluments%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%281997%29.md) | Ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le domaine des télécommunications |  | 1998-01-01 | 2000-01-01 ([RO 2000 1100](https://fedlex.data.admin.ch/eli/oc/2000/174)) |
