@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 83](https://img.shields.io/badge/Actes-83-A3261F)
+![Actes: 84](https://img.shields.io/badge/Actes-84-A3261F)
 
 ## Domaines
 
@@ -14,6 +14,6 @@
 | [0.4](0.4%20%C3%89cole/) | École - Science - Culture | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.4%20%C3%89cole/0.41%20%C3%89cole/">0.41</a> École (1)</details> |
 | [0.5](0.5%20Guerre%20et%20neutralit%C3%A9/) | Guerre et neutralité | <details><summary>3 actes, voir le contenu</summary>📂 <a href="0.5%20Guerre%20et%20neutralit%C3%A9/0.51%20D%C3%A9fense%20militaire/">0.51</a> Défense militaire (3)</details> |
 | [0.6](0.6%20Finances/) | Finances | <details><summary>3 actes, voir le contenu</summary>📂 <a href="0.6%20Finances/0.63%20Douanes/">0.63</a> Douanes (3)</details> |
-| [0.7](0.7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>23 actes, voir le contenu</summary>📂 <a href="0.7%20Travaux%20publics/0.72%20Travaux%20publics/">0.72</a> Travaux publics (1)<br>📂 <a href="0.7%20Travaux%20publics/0.74%20Transports%20et%20communications/">0.74</a> Transports et communications (18)<br>📂 <a href="0.7%20Travaux%20publics/0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/">0.78</a> Postes et télécommunications (4)</details> |
+| [0.7](0.7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>24 actes, voir le contenu</summary>📂 <a href="0.7%20Travaux%20publics/0.72%20Travaux%20publics/">0.72</a> Travaux publics (2)<br>📂 <a href="0.7%20Travaux%20publics/0.74%20Transports%20et%20communications/">0.74</a> Transports et communications (18)<br>📂 <a href="0.7%20Travaux%20publics/0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/">0.78</a> Postes et télécommunications (4)</details> |
 | [0.8](0.8%20Sant%C3%A9/) | Santé - Travail - Sécurité sociale | <details><summary>12 actes, voir le contenu</summary>📂 <a href="0.8%20Sant%C3%A9/0.81%20Sant%C3%A9/">0.81</a> Santé (9)<br>📂 <a href="0.8%20Sant%C3%A9/0.85%20Assistance/">0.85</a> Assistance (3)</details> |
 | [0.9](0.9%20%C3%89conomie/) | Économie - Coopération technique | <details><summary>6 actes, voir le contenu</summary>📂 <a href="0.9%20%C3%89conomie/0.91%20Agriculture/">0.91</a> Agriculture (1)<br>📂 <a href="0.9%20%C3%89conomie/0.92%20For%C3%AAts/">0.92</a> Forêts. Chasse. Pêche (4)<br>📂 <a href="0.9%20%C3%89conomie/0.94%20Commerce/">0.94</a> Commerce (1)</details> |
