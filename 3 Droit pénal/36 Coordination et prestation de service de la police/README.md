@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [361.1](361.1%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20fond%C3%A9%20sur%20les%20profils%20d%27ADN%20%28Ordonnance%20ADNS%29.md) | Ordonnance du 31 mai 2000 sur le système d'information fondé sur les profils d'ADN (Ordonnance ADNS) |  | 2000-07-01 | 2002-01-01 ([RO 2002 111](https://fedlex.data.admin.ch/eli/oc/2002/20)) |
 | [361.2](361.2%20Ordonnance%20sur%20le%20syst%C3%A8me%20informatis%C3%A9%20de%20gestion%20et%20d%27indexation%20de%20dossiers%E2%80%A6%20%28Ordonnance%20IPAS%29.md) | Ordonnance du 21 novembre 2001 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS) |  | 2002-01-01 | 2005-01-01 ([RO 2004 4813](https://fedlex.data.admin.ch/eli/oc/2004/728)) |
 | [361.3](361.3%20Ordonnance%20sur%20le%20traitement%20des%20donn%C3%A9es%20signal%C3%A9tiques%20biom%C3%A9triques.md) | Ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques |  | 2002-01-01 | 2005-01-01 ([RO 2004 4813](https://fedlex.data.admin.ch/eli/oc/2004/728)) |
+| [363](363%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27utilisation%20de%20profils%20d%27ADN%20dans%20les%20proc%C3%A9dures%20p%C3%A9nales%E2%80%A6%20%28Loi%20sur%20les%20profils%20d%27ADN%29.md) | Loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Loi sur les profils d'ADN) |  | 2005-01-01 | 2005-01-01 ([RO 2004 5269](https://fedlex.data.admin.ch/eli/oc/2004/811)) |
