@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.132.136.51](0.132.136.51%20Convention%20avec%20l%27Empire%20allemand%20concernant%20la%20r%C3%A9gularisation%20de%20la%20fronti%C3%A8re%20pr%C3%A8s%20de%20Constance%20%281879%29.md) | Convention du 24 juin 1879 entre la Suisse et l'Empire allemand concernant la régularisation de la frontière près de Constance |  | 1879-08-14 | 1879-08-14 ([RO 4 246](https://fedlex.data.admin.ch/eli/oc/4/282_246_282)) |
 | [0.132.136.511](0.132.136.511%20D%C3%A9claration%20avec%20le%20Grand-Duch%C3%A9%20de%20Bade%20concernant%20les%20b%C3%A2timents%20%C3%A9lev%C3%A9s%20%C3%A0%20la%20fronti%C3%A8re%E2%80%A6%20%281893%29.md) | Déclaration du 8 décembre 1893 entre la Suisse et le Grand-Duché de Bade concernant les bâtiments élevés à la frontière entre les deux États à Kreuzlingen |  | 1893-12-08 | 1893-12-08 ([RO 14 73](https://fedlex.data.admin.ch/eli/oc/14/82_73_85)) |
 | [0.132.136.52](0.132.136.52%20Convention%20avec%20le%20Reich%20allemand%20sur%20le%20d%C3%A9placement%20de%20la%20fronti%C3%A8re%20entre%20le%20canton%E2%80%A6%20%281938%29.md) | Convention du 21 septembre 1938 entre la Suisse et le Reich allemand sur le déplacement de la frontière entre le canton de Thurgovie et l'arrondissement de la ville de Constance |  | 1939-06-13 | 1939-06-13 ([RO 55 470](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
+| [0.132.163.2](0.132.163.2%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20l%27abornement%20de%20la%20fronti%C3%A8re%20entre%20les%20deux%20%C3%89tats%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 20 juillet 1970 entre la Confédération suisse et la République d'Autriche sur l'abornement de la frontière entre les deux États et l'entretien des signes de démarcation (avec prot.) |  | 1972-09-16 | 1972-09-16 ([RO 1972 1886](https://fedlex.data.admin.ch/eli/oc/1972/1862_1886_2066)) |
 | [0.132.349.11](0.132.349.11%20Convention%20avec%20la%20France%20relative%20%C3%A0%20la%20d%C3%A9limitation%20de%20la%20fronti%C3%A8re%20entre%20le%20mont%20Dolent%E2%80%A6%20%281891%29.md) | Convention du 10 juin 1891 entre la Suisse et la France relative à la délimitation de la frontière entre le mont Dolent et le lac Léman (avec annexe) |  | 1902-11-22 | 1902-11-22 ([RO 19 411](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
 | [0.132.349.111](0.132.349.111%20Convention%20avec%20la%20R%C3%A9publique%20Fran%C3%A7aise%20concernant%20une%20rectification%20de%20la%20fronti%C3%A8re%E2%80%A6%20%281963%29.md) | Convention du 23 août 1963 entre la Confédération Suisse et la République Française concernant une rectification de la frontière franco-suisse |  | 1967-07-11 | 1967-07-11 ([RO 1964 1253](https://fedlex.data.admin.ch/eli/oc/1964/1245_1253_1285)) |
 | [0.132.349.14](0.132.349.14%20Convention%20avec%20la%20France%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20dans%20le%20Lac%20L%C3%A9man%20%281953%29.md) | Convention du 25 février 1953 entre la Suisse et la France sur la détermination de la frontière dans le Lac Léman |  | 1957-09-10 | 1957-09-10 ([RO 1957 865](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
