@@ -1,0 +1,11 @@
+# 📂 BE 817: Denrées alimentaires
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [817.015](817.015%20Ordonnance%20sur%20l%27exploitation%20de%20distributeurs%20automatiques%20de%20marchandises%20et%20de%20prestations%E2%80%A6.md) | Ordonnance sur l'exploitation de distributeurs automatiques de marchandises et de prestations de services | Ordonnance sur les distributeurs automatiques | 1995-05-01 | 1995-05-01 |
