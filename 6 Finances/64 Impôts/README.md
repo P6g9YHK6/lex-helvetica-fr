@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [641.1](641.1%20Droits%20de%20timbre/) | Droits de timbre | <details><summary>1 actes, voir le contenu</summary>📄 <a href="641.1%20Droits%20de%20timbre/641.131%20Ordonnance%20concernant%20la%20suppression%20du%20droit%20de%20timbre%20de%20n%C3%A9gociation%20sur%20l%27%C3%A9mission%20d%27emprunts%E2%80%A6.md">641.131</a> Ordonnance du 15 mars 1993 concernant la suppression du droit de timbre de négociation sur l&#x27;émission d&#x27;emprunts libellés en francs suisses de débiteurs étrangers</details> |
-| [642.1](642.1%20Imp%C3%B4ts%20directs/) | Impôts directs | <details><summary>1 actes, voir le contenu</summary>📄 <a href="642.1%20Imp%C3%B4ts%20directs/642.112%20Ordonnance%20sur%20l%27estimation%20des%20immeubles%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct.md">642.112</a> Ordonnance du 31 juillet 1986 sur l&#x27;estimation des immeubles en matière d&#x27;impôt fédéral direct</details> |
+| [642.1](642.1%20Imp%C3%B4ts%20directs/) | Impôts directs | <details><summary>2 actes, voir le contenu</summary>📄 <a href="642.1%20Imp%C3%B4ts%20directs/642.112%20Ordonnance%20sur%20l%27estimation%20des%20immeubles%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct.md">642.112</a> Ordonnance du 31 juillet 1986 sur l&#x27;estimation des immeubles en matière d&#x27;impôt fédéral direct<br>📄 <a href="642.1%20Imp%C3%B4ts%20directs/642.116.1%20Ordonnance%20sur%20les%20mesures%20en%20faveur%20de%20l%27utilisation%20rationnelle%20de%20l%27%C3%A9nergie%20et%20du%20recours%E2%80%A6.md">642.116.1</a> Ordonnance du 24 août 1992 sur les mesures en faveur de l&#x27;utilisation rationnelle de l&#x27;énergie et du recours aux énergies renouvelables</details> |
