@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [122.0](122.0%20Organisation%20g%C3%A9n%C3%A9rale/) | Organisation générale | <details><summary>2 actes, voir le contenu</summary>📄 <a href="122.0%20Organisation%20g%C3%A9n%C3%A9rale/122.0.17%20Ordonnance%20sur%20la%20gestion%20des%20s%C3%A9ances%20du%20Conseil%20d%27Etat%20%28OGSCE%29.md">122.0.17</a> Ordonnance sur la gestion des séances du Conseil d&#x27;Etat<br>📄 <a href="122.0%20Organisation%20g%C3%A9n%C3%A9rale/122.0.31%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md">122.0.31</a> Règlement de la Conférence des secrétaires généraux</details> |
+| [122.0](122.0%20Organisation%20g%C3%A9n%C3%A9rale/) | Organisation générale | <details><summary>3 actes, voir le contenu</summary>📄 <a href="122.0%20Organisation%20g%C3%A9n%C3%A9rale/122.0.1%20Loi%20sur%20l%27organisation%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20%28LOCEA%29.md">122.0.1</a> Loi sur l&#x27;organisation du Conseil d&#x27;Etat et de l&#x27;administration<br>📄 <a href="122.0%20Organisation%20g%C3%A9n%C3%A9rale/122.0.17%20Ordonnance%20sur%20la%20gestion%20des%20s%C3%A9ances%20du%20Conseil%20d%27Etat%20%28OGSCE%29.md">122.0.17</a> Ordonnance sur la gestion des séances du Conseil d&#x27;Etat<br>📄 <a href="122.0%20Organisation%20g%C3%A9n%C3%A9rale/122.0.31%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md">122.0.31</a> Règlement de la Conférence des secrétaires généraux</details> |
 | [122.2](122.2%20Chancellerie%20et%20Directions/) | Chancellerie et Directions | <details><summary>1 actes, voir le contenu</summary>📂 <a href="122.2%20Chancellerie%20et%20Directions/122.23%20Direction%20de%20la%20s%C3%A9curit%C3%A9%20et%20de%20la%20justice/">122.23</a> Direction de la sécurité et de la justice (1)</details> |
 | [122.3](122.3%20Pr%C3%A9fets/) | Préfets | <details><summary>3 actes, voir le contenu</summary>📄 <a href="122.3%20Pr%C3%A9fets/122.3.1%20Loi%20sur%20les%20pr%C3%A9fets.md">122.3.1</a> Loi sur les préfets<br>📄 <a href="122.3%20Pr%C3%A9fets/122.3.21%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20de%20repr%C3%A9sentation%20et%20de%20d%C3%A9placement%20des%20pr%C3%A9fets.md">122.3.21</a> Ordonnance concernant les indemnités de représentation et de déplacement des préfets<br>📄 <a href="122.3%20Pr%C3%A9fets/122.3.61%20Tarif%20concernant%20les%20%C3%A9moluments%20de%20pr%C3%A9fecture.md">122.3.61</a> Tarif concernant les émoluments de préfecture</details> |
 | [122.7](122.7%20Personnel%20de%20l%E2%80%99Etat/) | Personnel de l’Etat | <details><summary>15 actes, voir le contenu</summary>📂 <a href="122.7%20Personnel%20de%20l%E2%80%99Etat/122.70%20Dispositions%20g%C3%A9n%C3%A9rales/">122.70</a> Dispositions générales (1)<br>📂 <a href="122.7%20Personnel%20de%20l%E2%80%99Etat/122.72%20Traitements/">122.72</a> Traitements (6)<br>📂 <a href="122.7%20Personnel%20de%20l%E2%80%99Etat/122.73%20Pr%C3%A9voyance/">122.73</a> Prévoyance (8)</details> |
