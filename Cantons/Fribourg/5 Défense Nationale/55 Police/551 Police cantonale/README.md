@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [551.21](551.21%20D%C3%A9cret%20fixant%20l%E2%80%99effectif%20des%20agents%20de%20la%20Police%20cantonale.md) | Décret fixant l’effectif des agents de la Police cantonale |  | 1996-07-01 | 2000-03-28 |
 | [551.23](551.23%20Arr%C3%AAt%C3%A9%20sur%20les%20agents%20auxiliaires%20de%20la%20Police%20cantonale.md) | Arrêté sur les agents auxiliaires de la Police cantonale |  | 1996-07-01 | 1996-07-01 |
 | [551.24](551.24%20R%C3%A8glement%20concernant%20l%27habillement%2C%20l%27%C3%A9quipement%20et%20l%27armement%20des%20agents%20de%20la%20Police%20cantonale.md) | Règlement concernant l'habillement, l'équipement et l'armement des agents de la Police cantonale |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
+| [551.32](551.32%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99indemnit%C3%A9%20de%20service%20vers%C3%A9e%20aux%20agents%20et%20agentes%20de%20police.md) | Ordonnance relative à l’indemnité de service versée aux agents et agentes de police |  | 2003-02-01 | 2003-02-01 ([FR 2003_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2743/pdf_file)) |
 | [551.38](551.38%20Ordonnance%20relative%20%C3%A0%20la%20prestation%20li%C3%A9e%20au%20march%C3%A9%20du%20travail%20vers%C3%A9e%20aux%20agents%20et%20agentes%20de%20police.md) | Ordonnance relative à la prestation liée au marché du travail versée aux agents et agentes de police |  | 2003-02-01 | 2003-02-01 |
 | [551.61](551.61%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9moluments%20de%20la%20Police%20cantonale.md) | Arrêté concernant les émoluments de la Police cantonale |  | 2003-01-01 | 2003-01-01 |
 | [551.62](551.62%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20pour%20les%20services%20assur%C3%A9s%20par%20la%20Police%20cantonale%20lors%E2%80%A6.md) | Arrêté concernant les émoluments perçus pour les services assurés par la Police cantonale lors de manifestations sportives intercantonales |  | 2003-01-01 | 2003-01-01 |
