@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [0.784.162](0.784.162%20R%C3%A8glement%20t%C3%A9l%C3%A9graphique%20international%20%281973%29.md) | Règlement télégraphique international du 11 avril 1973 |  | 1974-09-01 | 1974-09-01 ([RO 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
 | [0.784.163](0.784.163%20R%C3%A8glement%20t%C3%A9l%C3%A9phonique%20international%20%281973%29.md) | Règlement téléphonique international du 11 avril 1973 |  | 1974-09-01 | 1974-09-01 ([RO 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
 | [0.784.181](0.784.181%20Arrangement%20portant%20sur%20l%27extension%20du%20r%C3%A9seau%20de%20t%C3%A9l%C3%A9communication%20pour%20EURONET%20au%20territoire%E2%80%A6%20%281979%29.md) | Arrangement du 7 mai 1979 portant sur l'extension du réseau de télécommunication pour EURONET au territoire de la Confédération suisse |  | 1979-08-22 | 1979-08-22 ([RO 1981 1355](https://fedlex.data.admin.ch/eli/oc/1981/1355_1355_1355)) |
+| [0.784.182](0.784.182%20Protocole%20tripartite%20sur%20la%20teneur%20des%20accords%20pour%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20r%C3%A9seau%E2%80%A6%20%281981%29.md) | Protocole tripartite du 18 décembre 1981 sur la teneur des accords pour la coopération en matière de réseau de données conclus entre la Confédération suisse et la Communauté économique européenne, d'une part, et le Royaume de Suède, d'autre part |  | 1981-12-18 | 1981-12-18 ([RO 1983 322](https://fedlex.data.admin.ch/eli/oc/1983/322_322_322)) |
 | [0.784.194.541](0.784.194.541%20Convention%20avec%20l%27Italie%20concernant%20la%20pose%20d%27un%20c%C3%A2ble%20t%C3%A9l%C3%A9graphique-t%C3%A9l%C3%A9phonique%20dans%20le%20tunnel%E2%80%A6%20%281905%29.md) | Convention du 5 mai 1905 entre la Suisse et l'Italie concernant la pose d'un câble télégraphique-téléphonique dans le tunnel du Simplon |  | 1905-05-05 | 1905-05-05 ([RO 32 696](https://fedlex.data.admin.ch/eli/oc/32/689_696_703)) |
 | [0.784.194.542](0.784.194.542%20Convention%20avec%20l%27Italie%20r%C3%A9glant%20les%20services%20t%C3%A9l%C3%A9graphique%20et%20t%C3%A9l%C3%A9phonique%20%C3%A0%20la%20gare%E2%80%A6%20%281906%29.md) | Convention du 18 janvier 1906 entre la Suisse et l'Italie réglant les services télégraphique et téléphonique à la gare internationale de Domodossola |  | 1906-05-25 | 1906-05-25 ([RO 22 213](https://fedlex.data.admin.ch/eli/oc/22/199_213_205)) |
