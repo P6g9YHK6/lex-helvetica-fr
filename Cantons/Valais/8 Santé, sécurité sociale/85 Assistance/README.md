@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [850.1](850.1%20Loi%20sur%20l%27int%C3%A9gration%20et%20l%27aide%20sociale%20%28LIAS%29.md) | Loi sur l'intégration et l'aide sociale | LIAS | 2005-01-01 | 2005-01-01 |
+| [850.100](850.100%20Ordonnance%20sur%20l%27int%C3%A9gration%20et%20l%27aide%20sociale%20%28OLIAS%29.md) | Ordonnance sur l'intégration et l'aide sociale | OLIAS | 2005-01-07 | 2005-01-07 |
 | [850.110](850.110%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20personnes%20relevant%20du%20domaine%20de%20l%27asile%20dans%20le%20canton%E2%80%A6.md) | Arrêté concernant la prise en charge des personnes relevant du domaine de l'asile dans le canton du Valais |  | 2004-04-01 | 2004-04-01 |
 | [850.2](850.2%20Loi%20sur%20l%27harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%20socio-professionnelle%20%28LHarm%29.md) | Loi sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle | LHarm | 2005-01-01 | 2005-01-01 |
 | [850.200](850.200%20R%C3%A8glement%20sur%20l%27harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%E2%80%A6.md) | Règlement sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle |  | 2005-01-01 | 2005-01-01 |
