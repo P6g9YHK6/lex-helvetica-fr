@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [0.193.413.45](0.193.413.45%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Finlande%20%281927%29.md) | Traité de conciliation et de règlement judiciaire du 16 novembre 1927 entre la Suisse et la Finlande |  | 1928-06-11 | 1928-06-11 ([RO 44 418](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
 | [0.193.413.49](0.193.413.49%20Trait%C3%A9%20de%20conciliation%20et%20d%27arbitrage%20obligatoire%20avec%20la%20France%20%281925%29.md) | Traité de conciliation et d'arbitrage obligatoire du 6 avril 1925 entre la Suisse et la France |  | 1934-03-23 | 1934-03-23 ([RO 50 275](https://fedlex.data.admin.ch/eli/oc/50/266_275_314)) |
 | [0.193.413.67](0.193.413.67%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20le%20Royaume-Uni%E2%80%A6%20%281965%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 7 juillet 1965 entre la Confédération Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexes et échange de lettres) |  | 1967-02-09 | 1967-02-09 ([RO 1966 1591](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
+| [0.193.413.671](0.193.413.671%20%C3%89change%20de%20lettres%20avec%20le%20Royaume%20de%20Grande-Bretagne%20et%20d%27Irlande%20du%20Nord%20relatif%E2%80%A6%20%281970%29.md) | Échange de lettres entre la Confédération suisse et le Royaume de Grande-Bretagne et d'Irlande du Nord des 21/28  août 1970 relatif à l'application au Bailliage de Guernesey  et à l'Île de Man du Traité de conciliation, de règlement judiciaire et d'arbitrage du 7 juillet 1965 |  | 1970-08-28 | 1970-08-28 ([RO 1970 1083](https://fedlex.data.admin.ch/eli/oc/1970/1087_1083_1083)) |
 | [0.193.413.72](0.193.413.72%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Gr%C3%A8ce%20%281925%29.md) | Traité de conciliation et de règlement judiciaire du 21 septembre 1925 entre la Suisse et la Grèce |  | 1929-02-28 | 1929-02-28 ([RO 45 60](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.49](0.193.414.49%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20Isra%C3%ABl%20%281965%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 2 août 1965 entre la Suisse et Israël |  | 1966-12-14 | 1966-12-14 ([RO 1966 1591](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.414.54](0.193.414.54%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Italie%20%281924%29.md) | Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie |  | 1925-01-29 | 1925-01-29 ([RO 41 183](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
