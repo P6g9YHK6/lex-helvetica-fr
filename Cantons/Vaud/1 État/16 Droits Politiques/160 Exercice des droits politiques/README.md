@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [160.03](160.03%20Loi%20concernant%20l%27%C3%A9lection%20des%20membres%20vaudois%20du%20Conseil%20des%20Etats%20%28LCE%29.md) | Loi concernant l'élection des membres vaudois du Conseil des Etats | LCE | 2003-09-01 | 2003-09-01 |
 | [160.05](160.05%20Loi%20sur%20les%20incompatibilit%C3%A9s%20r%C3%A9sultant%20de%20l%27octroi%20des%20droits%20politiques%20aux%20femmes%20%28LIDP%29.md) | Loi sur les incompatibilités résultant de l'octroi des droits politiques aux femmes | LIDP | 1959-05-22 | 1959-05-22 |
