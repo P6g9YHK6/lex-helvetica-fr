@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -35,6 +35,9 @@
 | [821.125.91](821.125.91%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20de%20l%27Office%20m%C3%A9dico-p%C3%A9dagogique%20pour%20les%20assur%C3%A9s%20des%20caisses%E2%80%A6.md) | Arrêté fixant les tarifs de l'Office médico-pédagogique pour les assurés des caisses d'assurance-maladie reconnues |  | 1992-01-15 | 1992-01-15 |
 | [821.125.92](821.125.92%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20Clinique%20de%20la%20Tour%2C%20La%20Chaux-de-Fonds%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Clinique de la Tour, La Chaux-de-Fonds, et les caisses-maladie |  | 1994-09-26 | 1994-09-26 |
 | [821.127.10](821.127.10%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%204%20modifiant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 4 modifiant la convention neuchâteloise d'hospitalisation |  | 1996-01-01 | 1996-01-01 |
+| [821.127.100](821.127.100%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%201%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 1 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 1997-01-01 |
+| [821.127.101](821.127.101%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%206%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 6 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 1997-01-01 |
+| [821.127.102](821.127.102%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%208%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 8 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 1997-01-01 |
 | [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 1991-01-01 |
 | [821.128](821.128%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20d%27hospitalisation%20hors%20du%20canton%E2%80%A6%20%28urgence%20ou%20n%C3%A9cessit%C3%A9%20m%C3%A9dicale%29.md) | Arrêté approuvant la convention d'hospitalisation hors du canton de domicile en cas de force majeure (urgence ou nécessité médicale) |  | 1994-11-16 | 1994-11-16 |
 | [821.128.10](821.128.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20les%20caisses-maladie%20et%20l%27H%C3%B4pital%20de%20l%27Ile%20%C3%A0%20Berne.md) | Arrêté approuvant la convention entre les caisses-maladie et l'Hôpital de l'Ile à Berne |  | 1993-07-01 | 1993-07-01 |
