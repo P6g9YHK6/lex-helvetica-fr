@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [60](60%20Gestion%20Financi%C3%A8re/) | Gestion Financière | <details><summary>2 actes, voir le contenu</summary>📂 <a href="60%20Gestion%20Financi%C3%A8re/600%20Organisation%20financi%C3%A8re/">600</a> Organisation financière (2)</details> |
-| [64](64%20Contributions%20Publiques/) | Contributions Publiques | <details><summary>21 actes, voir le contenu</summary>📂 <a href="64%20Contributions%20Publiques/640%20Imp%C3%B4ts%20cantonaux%20et%20communaux/">640</a> Impôts cantonaux et communaux (1)<br>📂 <a href="64%20Contributions%20Publiques/670%20Arrangements%20fiscaux%20et%20double%20imposition/">670</a> Arrangements fiscaux et double imposition (20)</details> |
+| [64](64%20Contributions%20Publiques/) | Contributions Publiques | <details><summary>22 actes, voir le contenu</summary>📂 <a href="64%20Contributions%20Publiques/640%20Imp%C3%B4ts%20cantonaux%20et%20communaux/">640</a> Impôts cantonaux et communaux (2)<br>📂 <a href="64%20Contributions%20Publiques/670%20Arrangements%20fiscaux%20et%20double%20imposition/">670</a> Arrangements fiscaux et double imposition (20)</details> |
 | [68](68%20MONOPOLES%2C%20R%C3%A9gales%20et%20Concessions/) | MONOPOLES, Régales et Concessions | <details><summary>2 actes, voir le contenu</summary>📂 <a href="68%20MONOPOLES%2C%20R%C3%A9gales%20et%20Concessions/685%20Mines%2C%20prospection%2C%20production%20de%20p%C3%A9trole/">685</a> Mines, prospection, production de pétrole (2)</details> |
