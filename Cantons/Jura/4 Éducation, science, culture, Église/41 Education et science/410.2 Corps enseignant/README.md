@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [410.210.11](410.210.11%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20sur%20la%20formation%20du%20corps%20enseignant.md) | Ordonnance portant exécution de la loi sur la formation du corps enseignant |  | 1993-08-01 | 1993-08-01 |
 | [410.210.114](410.210.114%20R%C3%A8glement%20concernant%20la%20participation%20des%20adultes%20aux%20cours%20et%20manifestations%20de%20l%E2%80%99Institut%E2%80%A6.md) | Règlement concernant la participation des adultes aux cours et manifestations de l’Institut pédagogique |  | 1985-11-01 | 1985-11-01 |
+| [410.210.12](410.210.12%20Ordonnance%20sur%20la%20formation%20p%C3%A9dagogique%20des%20candidats%20%C3%A0%20l%E2%80%99enseignement%20dans%20les%20%C3%A9coles%20moyennes.md) | Ordonnance sur la formation pédagogique des candidats à l’enseignement dans les écoles moyennes |  | 1995-08-01 | 1995-08-01 |
 | [410.210.13](410.210.13%20Ordonnance%20instituant%20un%20concours%20d%E2%80%99entr%C3%A9e%20%C3%A0%20l%E2%80%99Institut%20p%C3%A9dagogique.md) | Ordonnance instituant un concours d’entrée à l’Institut pédagogique |  | 1984-01-01 | 1984-01-01 |
 | [410.210.14](410.210.14%20Ordonnance%20concernant%20le%20passage%20de%20ma%C3%AEtres%20primaires%20dans%20l%E2%80%99enseignement%20secondaire%20et%20vice-versa%E2%80%A6.md) | Ordonnance concernant le passage de maîtres primaires dans l’enseignement secondaire et vice-versa et l’accès des maîtresses ACT à l’enseignement des activités manuelles |  | 1992-08-01 | 1992-08-01 |
 | [410.210.36](410.210.36%20R%C3%A8glement%20concernant%20les%20droits%20d%E2%80%99examens%20pour%20l%E2%80%99obtention%20de%20brevets%20d%E2%80%99enseignement.md) | Règlement concernant les droits d’examens pour l’obtention de brevets d’enseignement |  | 1979-01-01 | 1979-01-01 |
