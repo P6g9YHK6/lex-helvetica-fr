@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -26,3 +26,4 @@
 | [0.192.122.632.3](0.192.122.632.3%20Accord%20avec%20l%27Association%20europ%C3%A9enne%20de%20libre-%C3%A9change%20pour%20d%C3%A9terminer%20le%20statut%20juridique%E2%80%A6%20%281961%29.md) | Accord du 10 août 1961 entre le Conseil fédéral suisse et l'Association européenne de libre-échange pour déterminer le statut juridique de cette Association en Suisse |  | 1961-08-10 | 1961-08-10 ([RO 1961 763](https://fedlex.data.admin.ch/eli/oc/1961/749_763_779)) |
 | [0.192.122.632.31](0.192.122.632.31%20%C3%89change%20de%20lettres%20avec%20l%27Association%20europ%C3%A9enne%20de%20libre-%C3%A9change%20concernant%20le%20statut%20fiscal%E2%80%A6%20%281961%29.md) | Échange de lettres du 10 août 1961 entre la Suisse et l'Association européenne de libre-échange concernant le statut fiscal des fonctionnaires suisses au service de cette Association |  | 1961-08-10 | 1961-08-10 ([RO 1992 2382](https://fedlex.data.admin.ch/eli/oc/1992/2382_2382_2382)) |
 | [0.192.122.935](0.192.122.935%20%C3%89change%20de%20lettres%20concernant%20le%20statut%20juridique%20en%20Suisse%20du%20Comit%C3%A9%20intergouvernemental%20pour%E2%80%A6%20%281954%29.md) | Échange de lettres des 7 avril/3 mai 1954 concernant le statut juridique en Suisse du Comité intergouvernemental pour les migrations européennes |  | 1954-05-03 | 1954-05-03 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
+| [0.192.122.971](0.192.122.971%20Convention%20concernant%20la%20Banque%20des%20r%C3%A8glements%20internationaux%20%28avec%20Charte%20constitutive%E2%80%A6%20%281930%29.md) | Convention du 20 janvier 1930 concernant la Banque des règlements internationaux (avec Charte constitutive et statuts de la Banque) |  | 1930-02-26 | 1969-12-10 ([RO 1970 464](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
