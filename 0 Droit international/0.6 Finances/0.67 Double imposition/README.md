@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.672.916.32](0.672.916.32%20Convention%20avec%20la%20R%C3%A9publique%20d%27Autriche%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%E2%80%A6%20%281974%29.md) | Convention du 30 janvier 1974 entre la Confédération suisse et la République d'Autriche en vue d'éviter les doubles impositions en matière d'impôts sur les successions |  | 1974-12-04 | 1974-12-04 ([RO 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
 | [0.672.917.25](0.672.917.25%20%C3%89change%20de%20notes%20avec%20le%20gouvernement%20belge%20concernant%20l%27imposition%20des%20entreprises%E2%80%A6%20%281959%29.md) | Échange de notes du 29 juin 1959 entre le Conseil fédéral suisse et le gouvernement belge concernant l'imposition des entreprises de navigation maritime ou aérienne en Suisse et au Congo belge |  | 1959-06-29 | 1959-06-29 ([RO 1959 639](https://fedlex.data.admin.ch/eli/oc/1959/617_639_619)) |
 | [0.672.919.85](0.672.919.85%20Echange%20de%20notes%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20br%C3%A9silien%20concernant%E2%80%A6%20%281956%29.md) | Echange de notes du 22 juin 1956 entre le Gouvernement suisse et le Gouvernement brésilien concernant l'imposition des entreprises de navigation maritime et aérienne |  | 1956-06-22 | 1956-06-22 ([RO 1956 1087](https://fedlex.data.admin.ch/eli/oc/1956/1007_1087_1097)) |
 | [0.672.931.42](0.672.931.42%20Convention%20avec%20le%20Royaume%20du%20Danemark%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%E2%80%A6%20%281973%29.md) | Convention du 23 novembre 1973 entre la Confédération suisse et le Royaume du Danemark en vue d'éviter les doubles impositions en matière d'impôts sur les successions |  | 1974-10-15 | 1974-10-15 ([RO 1974 1719](https://fedlex.data.admin.ch/eli/oc/1974/1719_1719_1719)) |
