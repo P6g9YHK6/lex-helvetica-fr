@@ -3,8 +3,8 @@ sr: "680"
 title: "Loi fédérale du 21 juin 1932 sur l'alcool (LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20031201/fr"
-version_date: "2003-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20040201/fr"
+version_date: "2004-02-01"
 type: "Loi fédérale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,19 +15,20 @@ source_format: "doc"
 
 # Loi fédérale sur l’alcool
 
-du 21 juin 1932 (Etat le 14 octobre 2003)
+du 21 juin 1932 (Etat le 27 janvier 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 32bis de la constitution fédérale[^preamble-1]; <br>vu le message du Conseil fédéral du 1er juin 1931[^preamble-2],
+vu l’art. 32bis de la constitution[^preamble-1];[^preamble-2] <br>vu le message du Conseil fédéral du 1er juin 1931[^preamble-3],
 
 arrête:
 
 [^preface-1]: ¶ RO 48 437 et RS 6 853
-[^preamble-1]: [RS 1 3]
-[^preamble-2]: FF 1931 I 729
+[^preamble-1]: [RS 1 3, 1985 1025, 1996 1490]. A la disposition mentionnée correspondent actuellement les art. 105 et 131, al. 1, let. b, et al. 3, de la Constitution du 18 avril 1999 (RS 101).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 455 456; FF 2003 1980).
+[^preamble-3]: FF 1931 I 729
 
-## Chapitre premier: Dispositions générales
+## Chapitre I Dispositions générales
 
 ### I. Champ <br>d’application
 
@@ -49,7 +50,7 @@ La fabrication, la rectification, l’importation, l’exportation, le transit, 
 
 [^art_2-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
-## Chapitre II. Production indigène
+## Chapitre II Production indigène
 
 ### I. Droit de la Confédération
 
@@ -308,7 +309,7 @@ Le bouilleur de cru n’est autorisé à garder en franchise d’impôt que l’
 
 <sup>5</sup> Les commettants qui ne remplissent pas les conditions de l’al. 2 sont soumis aux prescriptions concernant les distillateurs professionnels pour l’autorisation de distiller, le contrôle, l’utilisation et l’imposition de l’eau-de-vie produite. Le contrôle peut être simplifié pour les commettants produisant de petites quantités d’eau-de-vie.
 
-<sup>6</sup> Si un commettant a été puni pour contravention grave à la loi sur l’alcool ou pour contravention commise en récidive, ou s’adonne à l’ivrognerie, la Régie peut lui interdire de donner des ordres de distiller prévus par l’al. 5. De plus, le Conseil fédéral peut déclarer le droit de faire distiller incompatible avec l’exercice d’autres professions si le contrôle des matières premières, de la production et de l’utilisation de l’eau-de-vie en est entravé.
+<sup>6</sup> Si un commettant a été puni pour contravention grave à la loi fédérale sur l’alcool ou pour contravention commise en récidive, ou s’adonne à l’ivrognerie, la Régie peut lui interdire de donner des ordres de distiller prévus par l’al. 5. De plus, le Conseil fédéral peut déclarer le droit de faire distiller incompatible avec l’exercice d’autres professions si le contrôle des matières premières, de la production et de l’utilisation de l’eau-de-vie en est entravé.
 
 [^art_19-1]: Nouvelle teneur selon l’art. 1er de la LF du 25 oct. 1949, en vigueur depuis le 1er mars 1950 (RO 1950 I 72 79; FF 1949 I 681).
 
@@ -379,9 +380,12 @@ Le bouilleur de cru n’est autorisé à garder en franchise d’impôt que l’
 - b. Les spécialités de vin, les vins doux et les mistelles, dont la teneur en alcool est au plus de 22 % du volume;
 - c. Les vermouths et autres vins de raisins frais préparés avec des plantes ou des substances aromatiques, dont la teneur en alcool est au plus de 22 % du volume.
 
+<sup>2bis</sup> L’impôt est augmenté de 300 % pour les boissons distillées sucrées dont la teneur en alcool est inférieure à 15 % du volume, qui contiennent au moins 50 grammes de sucre par litre exprimé en sucre inverti ou une édulcoration équivalente, et qui sont mises dans le commerce sous forme de mélanges prêts à la consommation, en bouteilles ou dans d’autres récipients.[^art_23bis-2]
+
 <sup>3</sup> Le Conseil fédéral règle l’assujettissement à l’impôt ainsi que le remboursement ou l’imputation de la charge fiscale perçue, conformément à la présente loi, sur les matières employées.
 
 [^art_23bis-1]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
+[^art_23bis-2]: Introduit par le le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 455 456; FF 2003 1980).
 
 ### VI. ...
 
@@ -397,7 +401,7 @@ La Régie fédérale des alcools peut ordonner que les appareils à distiller qu
 
 [^art_25-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 
-## Chapitre III. Importation, exportation et transit
+## Chapitre III Importation, exportation et transit
 
 ### Art. 26[^art_26-1] <a id="art-26"></a>
 
@@ -488,7 +492,7 @@ Les alcools et les produits contenant de l’alcool qui sont impropres à la con
 
 [^art_36-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
-## Chapitre IV. Vente par la Régie
+## Chapitre IV Vente par la Régie
 
 ### I. Conditions
 
@@ -516,7 +520,7 @@ Les alcools et les produits contenant de l’alcool qui sont impropres à la con
 
 [^art_38-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 
-## Chapitre V. <br>Commerce des boissons distillées destinées <br>à la consommation[^chapitre_v_commerce_des_boissons_distill-1]
+## Chapitre V <br>Commerce des boissons distillées destinées <br>à la consommation[^chapitre_v_commerce_des_boissons_distill-1]
 
 [^chapitre_v_commerce_des_boissons_distill-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983 (RO 1982 694 700; FF 1979 I 57).
 
@@ -689,7 +693,7 @@ La Régie encourage la coordination entre les cantons en matière de réglementa
 
 [^art_43-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983 (RO 1982 694 700; FF 1979 I 57).
 
-## Chapitre Va. <br>Autres mesures pour diminuer la consommation <br>des eaux-de-vie[^chapitre_va_autres_mesures_pour_diminuer-1]
+## Chapitre V*a* <br>Autres mesures pour diminuer la consommation <br>des eaux-de-vie[^chapitre_va_autres_mesures_pour_diminuer-1]
 
 [^chapitre_va_autres_mesures_pour_diminuer-1]: Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968 (RO 1968 83 84; FF 1967 I 361).
 
@@ -703,7 +707,7 @@ La Régie encourage la coordination entre les cantons en matière de réglementa
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968 (RO 1968 83 84; FF 1967 I 361).
 
-## Chapitre VI. Répartition des recettes
+## Chapitre VI Répartition des recettes
 
 ### I. Recettes nettes de la Régie <br>fédérale des alcools
 
@@ -743,13 +747,13 @@ Les recettes provenant des taxes perçues annuellement au titre des autorisation
 
 [^art_46-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983 (RO 1982 694 700; FF 1979 I 57).
 
-## Chapitre VII. Recours
+## Chapitre VII Recours
 
 ### I. Recours <br>à la Commission de recours <br>de l’alcool
 
 #### Art. 47[^art_47-1] <a id="art-47"></a>
 
-<sup>1</sup> Les décisions de la Régie fédérale des alcools sont susceptibles de recours à la Commission de recours de l’alcool, qui est indépendante de l’administration. Font exception les décisions qui, en raison de leur objet, ne peuvent pas être attaquées par la voie du recours de droit administratif (art. 99 OJ[^art_47-2]), ainsi que les décisions relevant de la procédure pénale administrative.
+<sup>1</sup> Les décisions de la Régie fédérale des alcools sont susceptibles de recours à la Commission de recours de l’alcool, qui est indépendante de l’administration. Font exception les décisions qui, en raison de leur objet, ne peuvent pas être attaquées par la voie du recours de droit administratif (art. 99 de l’organisation judiciaire, du 16 déc. 1943[^art_47-2]), ainsi que les décisions relevant de la procédure pénale administrative.
 
 <sup>2</sup> Le Conseil fédéral règle l’organisation de la Commission de recours de l’alcool et en nomme les membres. Ceux-ci ne doivent pas faire partie de l’administration fédérale.
 
@@ -772,9 +776,9 @@ Les recettes provenant des taxes perçues annuellement au titre des autorisation
 [^art_49-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 [^art_49-3]: RS 631.0
 
-## Chapitre VIII. Dispositions pénales[^chapitre_viii_dispositions_pénales-1]
+## Chapitre VIII Dispositions pénales[^chapitre_viiidispositions_pénales-1]
 
-[^chapitre_viii_dispositions_pénales-1]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS 313.0).
+[^chapitre_viiidispositions_pénales-1]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS 313.0).
 
 ### Art. 50 et 51[^art_50-1] <a id="art-50"></a>
 
@@ -940,7 +944,7 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 
 [^art_63-1]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS 313.0).
 
-## Chapitre IX. Recouvrement
+## Chapitre IX Recouvrement
 
 ### Art. 64[^art_64-1] <a id="art-64"></a>
 
@@ -977,7 +981,7 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 
 <sup>2</sup> La sûreté peut être fournie sous forme de consignation d’espèces ou de papiers-valeurs ou sous forme de cautionnement. Les art. 66 à 72 de la loi fédérale du 1er octobre 1925[^art_67-1] sur les douanes sont applicables par analogie en ce qui concerne la nature des sûretés et leur constitution. La Régie décide de l’acceptation et de la valeur des sûretés.
 
-<sup>3</sup> La réquisition de sûretés est notifiée au redevable par lettre recommandée...[^art_67-2]
+<sup>3</sup> La réquisition de sûretés est notifiée au redevable par lettre recommandée ...[^art_67-2].
 
 <sup>4</sup> La décision de la Régie concernant les sûretés est immédiatement exécutoire: elle est assimilée à un jugement dans le sens de l’art. 80 et à la réquisition de séquestre dans le sens de l’art. 271 de la loi fédérale du 11 avril 1889[^art_67-3] sur la poursuite pour dettes et la faillite. L’action en mainlevée du séquestre prévue par l’art. 279 de cette dernière loi n’est pas recevable.
 
@@ -1003,18 +1007,18 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 
 <sup>4</sup> Elle peut notamment accorder un sursis pour le paiement de l’impôt sur les eaux-de-vie de spécialités, afin de tenir compte des conditions de vente de ces produits.
 
-<sup>5</sup> La remise ou le remboursement d’une charge fiscale au redevable qui a l’obligation selon la loi sur l’alcool de tenir une comptabilité n’a lieu que s’il apporte la preuve que la marchandise grevée de ladite charge fiscale a disparu.[^art_69-1]
+<sup>5</sup> La remise ou le remboursement d’une charge fiscale au redevable qui a l’obligation selon la loi fédérale sur l’alcool de tenir une comptabilité n’a lieu que s’il apporte la preuve que la marchandise grevée de ladite charge fiscale a disparu.[^art_69-1]
 
 <sup>6</sup> La remise ou le remboursement d’une charge fiscale au redevable n’a lieu que si la marchandise est détruite sous contrôle de la Régie dans un délai de cinq ans à partir du moment où ladite charge fiscale est devenue exigible.[^art_69-2]
 
 [^art_69-1]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 [^art_69-2]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 
-## Chapitre X. Organisation
+## Chapitre X Organisation
 
 ### I. Autorités administratives
 
-### 1. Conseil fédéral <br>et Département des finances
+### 1. Conseil fédéral et <br>Département des finances
 
 #### Art. 70 <a id="art-70"></a>
 
@@ -1087,7 +1091,7 @@ Les fonctionnaires et employés fédéraux, de même que toutes les autres perso
 
 [^art_76a-1]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
 
-## Chapitre XI. Dispositions transitoires et finales
+## Chapitre XI Dispositions transitoires et finales
 
 ### I. Dispositions transitoires
 
