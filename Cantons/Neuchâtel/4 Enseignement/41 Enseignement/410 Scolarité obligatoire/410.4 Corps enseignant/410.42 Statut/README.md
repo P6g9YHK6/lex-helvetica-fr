@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
@@ -15,3 +15,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.420.11](410.420.11%20Arr%C3%AAt%C3%A9%20concernant%20l%27obtention%20du%20brevet%20d%27aptitude%20p%C3%A9dagogique.md) | Arrêté concernant l'obtention du brevet d'aptitude pédagogique |  | 1974-07-16 | 1974-07-16 |
+| [410.420.21](410.420.21%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20de%20remplacement%20dans%20les%20%C3%A9coles%20publiques.md) | Arrêté fixant les indemnités de remplacement dans les écoles publiques |  | 1990-06-01 | 1990-06-01 |
