@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [90](90%20D%C3%A9veloppement%20%C3%89conomique/) | Développement Économique | <details><summary>1 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20%C3%89conomique/900%20Dispositions%20g%C3%A9n%C3%A9rales/">900</a> Dispositions générales (1)</details> |
+| [90](90%20D%C3%A9veloppement%20%C3%89conomique/) | Développement Économique | <details><summary>2 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20%C3%89conomique/900%20Dispositions%20g%C3%A9n%C3%A9rales/">900</a> Dispositions générales (2)</details> |
 | [91](91%20Agriculture/) | Agriculture | <details><summary>8 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/911%20Formation%20et%20recherche/">911</a> Formation et recherche (1)<br>📂 <a href="91%20Agriculture/913%20Production%20animale/">913</a> Production animale (1)<br>📂 <a href="91%20Agriculture/914%20Epizooties%2C%20assurance%20et%20commerce%20du%20b%C3%A9tail/">914</a> Epizooties, assurance et commerce du bétail (2)<br>📂 <a href="91%20Agriculture/915%20Subventions/">915</a> Subventions (1)<br>📂 <a href="91%20Agriculture/917%20Am%C3%A9liorations%20fonci%C3%A8res/">917</a> Améliorations foncières (3)</details> |
 | [92](92%20For%C3%AAts/) | Forêts - Chasse - Pêche | <details><summary>7 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts/921%20For%C3%AAts/">921</a> Forêts (3)<br>📂 <a href="92%20For%C3%AAts/922%20Chasse/">922</a> Chasse (1)<br>📂 <a href="92%20For%C3%AAts/923%20P%C3%AAche/">923</a> Pêche (3)</details> |
 | [93](93%20Industrie%20et%20Artisanat/) | Industrie et Artisanat | <details><summary>2 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20Artisanat/931%20Exploitation%20du%20sous-sol/">931</a> Exploitation du sous-sol (2)</details> |
