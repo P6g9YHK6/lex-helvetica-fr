@@ -1,0 +1,11 @@
+# 📂 RS 0.97: Développement et coopération
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [0.970](0.970%20D%C3%A9veloppement%20et%20coop%C3%A9ration%20en%20g%C3%A9n%C3%A9ral/) | Développement et coopération en général | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.970%20D%C3%A9veloppement%20et%20coop%C3%A9ration%20en%20g%C3%A9n%C3%A9ral/0.970.44%20Protocole%20additionnel%20no%20I%20%C3%A0%20la%20Convention%20de%20Coop%C3%A9ration%20%C3%89conomique%20Europ%C3%A9enne%20sur%20la%20Capacit%C3%A9%E2%80%A6%20%281948%29.md">0.970.44</a> Protocole additionnel n&lt;sup&gt;o&lt;/sup&gt; I du 16 avril 1948 à la Convention de Coopération Économique Européenne sur la Capacité Juridique, les Privilèges et les Immunités de l&#x27;Organisation</details> |
