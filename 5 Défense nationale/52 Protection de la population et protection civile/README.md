@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [520.1](520.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LPPCi%29%20%282002%29.md) | Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi) | LPPCi | 2004-01-01 | 2004-01-01 ([RO 2003 4187](https://fedlex.data.admin.ch/eli/oc/2003/620)) |
 | [520.11](520.11%20Ordonnance%20sur%20la%20protection%20civile%20%28OPCi%29%20%281994%29.md) | Ordonnance du 19 octobre 1994 sur la protection civile (OPCi) | OPCi | 1995-01-01 | 2002-05-01 ([RO 2002 723](https://fedlex.data.admin.ch/eli/oc/2002/141)) |
 | [520.13](520.13%20Ordonnance%20concernant%20le%20personnel%20de%20r%C3%A9serve%20de%20la%20protection%20civile%20%281996%29.md) | Ordonnance du 29 novembre 1996 concernant le personnel de réserve de la protection civile |  | 1997-01-01 | 1999-01-01 ([RO 1999 1380](https://fedlex.data.admin.ch/eli/oc/1999/196)) |
 | [520.17](520.17%20Ordonnance%20sur%20le%20calcul%20forfaitaire%20des%20subventions%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20de%20protection%20civile%20%28OCFS%29%20%281994%29.md) | Ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions fédérales en matière de protection civile (OCFS) | OCFS | 1995-01-01 | 1999-01-01 ([RO 1998 2831](https://fedlex.data.admin.ch/eli/oc/1998/2831_2831_2831)) |
