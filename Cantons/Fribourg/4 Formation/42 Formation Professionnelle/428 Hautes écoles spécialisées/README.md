@@ -2,12 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [428.2](428.2%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Concordat intercantonal créant une Haute Ecole spécialisée de Suisse occidentale | HES-SO | 2005-01-01 | 2005-01-01 |
+| [428.3](428.3%20Convention%20intercantonale%20relative%20au%20contr%C3%B4le%20parlementaire%20sur%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%29.md) | Convention intercantonale relative au contrôle parlementaire sur la Haute Ecole spécialisée de Suisse occidentale | HES-SO | 2005-01-01 | 2005-01-01 |
 | [428.4](428.4%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20technique%20et%20de%20gestion%20%28LHEF-TG%29.md) | Loi sur la Haute Ecole fribourgeoise de technique et de gestion | LHEF-TG | 2003-01-01 | 2003-01-01 |
 | [428.42](428.42%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20recherche%20appliqu%C3%A9e%20et%20de%20d%C3%A9veloppement%E2%80%A6.md) | Règlement fixant les conditions d'utilisation du Fonds de recherche appliquée et de développement de la Haute Ecole fribourgeoise de technique et de gestion |  | 2004-01-01 | 2004-01-01 |
 | [428.5](428.5%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20Ecole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20Romande%20%28HETSR%29.md) | Convention intercantonale relative à la Haute Ecole de théâtre de Suisse Romande | HETSR | 2003-06-26 | 2003-06-26 |
