@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
 
 ## Actes
 
@@ -38,6 +38,7 @@
 | [439.29](439.29%20Ordonnance%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20d%C3%A9livr%C3%A9s%20par%20les%20hautes%20%C3%A9coles%E2%80%A6.md) | Ordonnance concernant la reconnaissance des diplômes cantonaux délivrés par les hautes écoles spécialisées dans le domaine de la santé |  | 2001-10-25 | 2001-10-25 |
 | [439.30](439.30%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20BEJUNE%20relative%20%C3%A0%20la%20mobilit%C3%A9%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention BEJUNE relative à la mobilité des élèves des écoles de formation générale du niveau secondaire II dans l'espace défini par les trois cantons de Berne, du Jura et de Neuchâtel |  | 2001-08-01 | 2001-08-01 |
 | [439.31](439.31%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20de%20collaboration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
+| [439.12-1](439.12-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20l%27Ecole%20secondaire%E2%80%A6.md) | Convention entre le canton de Berne et la République et Canton du Jura concernant l'Ecole secondaire de La Courtine sise à Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
 | [439.20-1](439.20-1%20Accord%20intercantonal%20universitaire%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal universitaire | accord intercantonal universitaire, AIU | 1998-01-01 | 1998-01-01 |
 | [439.25-1](439.25-1%20Concordat%20intercantonal%20de%20coordination%20universitaire.md) | Concordat intercantonal de coordination universitaire |  | 2001-01-01 | 2001-01-01 |
