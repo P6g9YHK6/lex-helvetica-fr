@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [817.021.23](817.021.23%20Ordonnance%20du%20DFI%20sur%20les%20substances%20%C3%A9trang%C3%A8res%20et%20les%20composants%20dans%20les%20denr%C3%A9es%20alimentaires%E2%80%A6%20%281995%29.md) | Ordonnance du DFI du 26 juin 1995 sur les substances étrangères et  les composants dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC) | OSEC | 1995-07-01 | 2000-03-01 ([RO 2000 352](https://fedlex.data.admin.ch/eli/oc/2000/70)) |
+| [817.051](817.051%20Ordonnance%20du%20DFI%20sur%20les%20exigences%20d%27ordre%20hygi%C3%A9nique%E2%80%A6%20%28Ordonnance%20sur%20l%27hygi%C3%A8ne%2C%20OHyg%29.md) | Ordonnance du DFI du 26 juin 1995 sur les exigences d'ordre hygiénique et microbiologique concernant les denrées alimentaires, les objets usuels, les locaux, les installations et le personnel (Ordonnance sur l'hygiène, OHyg) | OHyg | 1995-07-01 | 2000-03-01 ([RO 2000 368](https://fedlex.data.admin.ch/eli/oc/2000/71)) |
 | [817.451](817.451%20Ordonnance%20concernant%20le%20contr%C3%B4le%20personnel%20en%20mati%C3%A8re%20de%20denr%C3%A9es%20alimentaires%20%C3%A0%20l%27arm%C3%A9e%20et%20son%E2%80%A6.md) | Ordonnance du 22 janvier 1998 concernant le contrôle personnel en matière de denrées alimentaires à l'armée et son examen |  | 1998-02-01 | 1998-02-01 ([RO 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
