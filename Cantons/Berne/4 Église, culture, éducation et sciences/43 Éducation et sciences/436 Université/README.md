@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [436.4](436.4%20Droits%20de%20cours%20et%20%C3%A9moluments/) | Droits de cours et émoluments | <details><summary>1 actes, voir le contenu</summary>📄 <a href="436.4%20Droits%20de%20cours%20et%20%C3%A9moluments/436.48%20Ordonnance%20fixant%20les%20tarifs%20de%20l%27Institut%20de%20pathophysiologie%20de%20l%27Universit%C3%A9%20de%20Berne.md">436.48</a> Ordonnance fixant les tarifs de l&#x27;Institut de pathophysiologie de l&#x27;Université de Berne</details> |
+| [436.5](436.5%20Pas%20de%20d%C3%A9signation/) | Pas de désignation | <details><summary>2 actes, voir le contenu</summary>📄 <a href="436.5%20Pas%20de%20d%C3%A9signation/436.51%20Ordonnance%20fixant%20les%20tarifs%20de%20la%20Clinique%20pour%20petits%20animaux%20de%20l%27Universit%C3%A9%20de%20Berne.md">436.51</a> Ordonnance fixant les tarifs de la Clinique pour petits animaux de l&#x27;Université de Berne<br>📄 <a href="436.5%20Pas%20de%20d%C3%A9signation/436.52%20Ordonnance%20fixant%20les%20tarifs%20de%20la%20Clinique%20pour%20chevaux%20et%20animaux%20de%20rente%20de%20l%27Universit%C3%A9%E2%80%A6.md">436.52</a> Ordonnance fixant les tarifs de la Clinique pour chevaux et animaux de rente de l&#x27;Université de Berne</details> |
