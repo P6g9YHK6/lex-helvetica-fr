@@ -3,28 +3,28 @@ sr: "272"
 title: "Loi fédérale du 24 mars 2000 sur les fors en matière civile (Loi sur les fors, LFors)"
 short: "LFors"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20010101/fr"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20040701/fr"
+version_date: "2004-07-01"
 type: "Loi fédérale"
 adopted: "2000-03-24"
 in_force_since: "2001-01-01"
 source_format: "pdf-a"
 ---
 
-# Loi fédérale sur les fors en matière civile
+# Loi fédérale sur les fors en matière civile 
 
 ## (Loi sur les fors, LFors)
 
-du 24 mars 2000 (Etat le 3    octobre 2000)
+du 24 mars 2000 (Etat le 1<sup>er</sup> juin 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 30 et 122 de la constitution fédérale[^loi_sur_les_fors_lfors-1], vu le message du Conseil fédéral du 18 novembre 1998[^loi_sur_les_fors_lfors-2],
+vu les art. 30 et 122 de la Constitution[^loi_sur_les_fors_lfors-1], vu le message du Conseil fédéral du 18 novembre 1998[^loi_sur_les_fors_lfors-2],
 
 arrête:
 
-[^loi_sur_les_fors_lfors-1]: RS 101
-[^loi_sur_les_fors_lfors-2]: FF 1999 2591
+[^loi_sur_les_fors_lfors-1]: RS 101 
+[^loi_sur_les_fors_lfors-2]: FF 1999 2591 
 
 ## Chapitre 1 Objet et champ d’application
 
@@ -38,7 +38,7 @@ arrête:
 - b. fixées dans la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_1-1];
 - c. en matière de navigation intérieure, maritime et aérienne.
 
-[^art_1-1]: RS 281.1
+[^art_1-1]: RS 281.1 
 
 ## Chapitre 2 Règles générales en matière de for
 
@@ -63,7 +63,7 @@ Domicile et siège
 
 <sup>2</sup> Le domicile est déterminé d’après le code civil (CC)[^art_3-1]. L’art. 24 CC n’est pas applicable.
 
-[^art_3-1]: RS 210
+[^art_3-1]: RS 210 
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -128,7 +128,7 @@ Juridiction gracieuse
 
 Sauf disposition légale contraire, le tribunal du domicile ou du siège du requérant est compétent pour les affaires relevant de la juridiction gracieuse.
 
-## Chapitre 3 Fors spéciaux Section 1 Droit des personnes
+## Chapitre 3 Fors spéciaux Section 1 Droit des personnes 
 
 ### Art. 12 <a id="art-12"></a>
 
@@ -141,7 +141,7 @@ Le tribunal du domicile ou du siège de l’une des parties est compétent pour 
 - c. des actions en protection du nom et en contestation d’un changement de nom;
 - d. des actions et requêtes fondées sur l’art. 15 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_12-1].
 
-[^art_12-1]: RS 235.1
+[^art_12-1]: RS 235.1 
 
 ### Art. 13 <a id="art-13"></a>
 
@@ -193,7 +193,7 @@ Le tribunal du domicile de l’une des parties est impérativement compétent po
 
 <sup>2</sup> Les autorités du dernier domicile du défunt sont compétentes pour prendre les mesures en rapport avec la dévolution; si le décès n’est pas survenu à ce domicile, l’autorité du lieu du décès communique le fait à l’autorité du domicile et prend les mesures nécessaires pour assurer la conservation des biens sis au lieu du décès.
 
-[^art_18-1]: RS 211.412.11
+[^art_18-1]: RS 211.412.11 
 
 ## Section 4 Droits réels
 
@@ -259,7 +259,7 @@ Droit du travail
 
 <sup>3</sup> Est également compétent, en plus des tribunaux visés aux al. 1 et 2, le tribunal du lieu où le travailleur est détaché temporairement pour autant que l’action concerne des prétentions nées durant cette mission.
 
-[^art_24-1]: RS 823.11
+[^art_24-1]: RS 823.11 
 
 ## Section 6 Actions fondées sur un acte illicite
 
@@ -277,7 +277,7 @@ Accidents de véhicules à moteur et de bicyclettes
 
 <sup>2</sup> En plus du tribunal mentionné à l’al. 1, est également compétent pour les actions dirigées contre le bureau national d’assurance (art. 74 de la LF du 19 déc. 1958 sur la circulation routière, LCR[^art_26-1]) ou contre le fonds national de garantie (art. 76 LCR), le tribunal du siège d’une succursale du défendeur.
 
-[^art_26-1]: RS 741.01
+[^art_26-1]: RS 741.01 
 
 ### Art. 27 <a id="art-27"></a>
 
@@ -298,6 +298,15 @@ La compétence du juge pénal de statuer sur les conclusions civiles est réserv
 Droit des sociétés
 
 Le tribunal du domicile ou du siège du défendeur ou le tribunal du siège de la société est compétent pour connaître des actions en responsabilité fondées sur le droit des sociétés.
+
+### Art. 29a[^art_29a-1] <a id="art-29a"></a>
+
+Fusions, scissions, transformations et transferts de patrimoine
+
+Le tribunal du siège de l’un des sujets participants est compétent pour les actions fondées sur la loi du 3 octobre 2003 sur la fusion[^art_29a-2].
+
+[^art_29a-1]: Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RS 221.301). 
+[^art_29a-2]: RS 221.301 
 
 ### Art. 30 <a id="art-30"></a>
 
@@ -381,320 +390,444 @@ Référendum et entrée en vigueur
 
 ## Modification du droit en vigueur
 
-## 1.  Organisation judiciaire[^1_organisation_judiciaire10-1]
+## 1. Organisation judiciaire[^1_organisation_judiciaire12-1]
 
-Préambule ...
+Préambule
+
+…
 
 Art. 41, al. 2
 
 …
 
-[^1_organisation_judiciaire10-1]: RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^1_organisation_judiciaire12-1]: RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-## 2.  Code civil [^2_code_civil_11-1]
+## 2. Code civil[^2_code_civil13-1]
 
-Préambule ...
+Préambule
 
-Art. 28b, 28f, al. 2, 28l, al. 2, et 35, al. 2 Abrogés
+…
+
+Art. 28b, 28f, al. 2, 28l, al. 2, et 35, al. 2
+
+Abrogés
 
 Art. 135, al. 1
 
 …
 
-Art. 180 et 186 Abrogés
+Art. 180 et 186
 
-Art. 190, titre marginal
+Abrogés
 
-…
-
-Art. 190, al. 2 Abrogé
-
-Art. 194 Abrogé Art. 220, al. 3
+Art. 190, titre marginal et al. 2
 
 …
 
-Art. 253 Abrogé
+<sup>2</sup> Abrogé
 
-Art. 279, titre marginal
+Art. 194
 
-…
-
-Art. 279, al. 2 et 3 Abrogés
-
-Art. 538, titre marginal
+Abrogé Art. 220, al. 3
 
 …
 
-Art. 538, al. 2 Abrogé
+Art. 253
 
-Art. 551, al. 1
+Abrogé
+
+Art. 279, titre marginal ainsi que al. 2 et 3
 
 …
 
-Art. 551, al. 3 Abrogé
+<sup>2</sup> et <sup>3</sup> Abrogés
+
+Art. 538, titre marginal et al. 2
+
+…
+
+<sup>2</sup> Abrogé
+
+Art. 551, al. 1 et 3
+
+…
+
+<sup>3</sup> Abrogés
 
 Art. 712l, al. 2
 
 …
 
-[^2_code_civil_11-1]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+[^2_code_civil13-1]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code. 
 
-## 3.  Loi fédérale du 4 octobre 1991 sur le droit foncier rural [^3_loi_fédérale_du_4_octobre_1991_sur_le_-1]
+## 3. Loi fédérale du 4 octobre 1991 sur le droit foncier rural[^3_loi_fédérale_du_4_octobre_1991_sur_le_-1]
 
-Préambule ...
+Préambule
 
-Art. 82 Abrogé
+…
 
-[^3_loi_fédérale_du_4_octobre_1991_sur_le_-1]: RS 211.412.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Art. 82
 
-## 4.  Loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des personnes à l’étranger[^4_loi_fédérale_du_16_décembre_1983_sur_l-1]
+Abrogé
 
-Préambule ...
+[^3_loi_fédérale_du_4_octobre_1991_sur_le_-1]: RS 211.412.11. La modification mentionnée ci-dessous est insérée dans ladite loi. 
 
-Art. 27, al. 1, phrase introductive ...
+## 4. Loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des personnes à l’étranger[^4_loi_fédérale_du_16_décembre_1983_sur_l-1] 
 
-[^4_loi_fédérale_du_16_décembre_1983_sur_l-1]: RS 211.412.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Préambule
 
-## 5.  Code des obligations [^5_code_des_obligations_14-1]
+... Art. 27, al. 1, phrase introductive
 
-Art. 40g Abrogé
+…
+
+[^4_loi_fédérale_du_16_décembre_1983_sur_l-1]: RS 211.412.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+
+## 5. Code des obligations[^5_code_des_obligations16-1]
+
+Art. 40g
+
+Abrogé
 
 Art. 92, al. 2
 
 …
 
-Art. 226l, 274b et 343, al. 1 Abrogés
+Art. 226l, 274b et 343, al. 1
 
-Art. 361 Abroger le renvoi à l’art. 343, al. 1 (choix du for ordinaire)
+Abrogés
 
-Art. 642, al. 3, 761, 782, al. 3, et 837, al. 3 Abrogés
+Art. 361
 
-Art. 981, titre marginal
+Abroger le renvoi à l’art. 343, al. 1 (choix du for ordinaire)
+
+Art. 642, al. 3, 761, 782, al. 3, et 837, al. 3
+
+Abrogés
+
+Art. 981, titre marginal et al. 2
 
 …
 
-Art. 981, al. 2 Abrogé
+<sup>2</sup> Abrogé
 
 Art. 1072, al. 1
 
 …
 
-Art. 1165, al. 4 Abrogé
+Art. 1165, al. 4
 
-[^5_code_des_obligations_14-1]: RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+Abrogé
 
-## 6.  Loi fédérale du 28 mars 1905 sur la responsabilité civile des entreprises de chemins de fer et de bateaux à vapeur et de la Poste Suisse[^6_loi_fédérale_du_28_mars_1905_sur_la_re-1]
+[^5_code_des_obligations16-1]: RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code. 
 
-Art. 19 Abrogé
+## 6. Loi fédérale du 28 mars 1905 sur la responsabilité civile des entreprises de chemins de fer et de bateaux à vapeur et de la Poste Suisse[^6_loi_fédérale_du_28_mars_1905_sur_la_re-1] 
 
-[^6_loi_fédérale_du_28_mars_1905_sur_la_re-1]: RS 221.112.742
+Art. 19
 
-## 7.  Loi fédérale du 4 octobre 1985 sur le bail à ferme agricole[^7_loi_fédérale_du_4_octobre_1985_sur_le_-1]
+Abrogé
 
-Préambule ...
+[^6_loi_fédérale_du_28_mars_1905_sur_la_re-1]: RS 221.112.742 
 
-Art. 48, titre médian ...
+## 7. Loi fédérale du 4 octobre 1985 sur le bail à ferme agricole[^7_loi_fédérale_du_4_octobre_1985_sur_le_-1]
 
-Art. 48, al. 2 Abrogé
+Préambule
 
-[^7_loi_fédérale_du_4_octobre_1985_sur_le_-1]: RS 221.213.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+…
 
-## 8.  Loi fédérale du 2 avril 1908 sur le contrat d’assurance[^8_loi_fédérale_du_2_avril_1908_sur_le_co-1]
+Art. 48, titre médian et al. 2
 
-Préambule ...
+…
+
+<sup>2</sup> Abrogé
+
+[^7_loi_fédérale_du_4_octobre_1985_sur_le_-1]: RS 221.213.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+
+## 8. Loi fédérale du 2 avril 1908 sur le contrat d’assurance[^8_loi_fédérale_du_2_avril_1908_sur_le_co-1]
+
+Préambule
+
+…
 
 Art. 46a
 
 …
 
-[^8_loi_fédérale_du_2_avril_1908_sur_le_co-1]: RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^8_loi_fédérale_du_2_avril_1908_sur_le_co-1]: RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-## 9.  Loi fédérale du 9 octobre 1992 sur le droit d’auteur[^9_loi_fédérale_du_9_octobre_1992_sur_le_-1]
+## 9. Loi fédérale du 9 octobre 1992 sur le droit d’auteur[^9_loi_fédérale_du_9_octobre_1992_sur_le_-1]
 
-Préambule ...
-
-Art. 64, titre médian
-
-... Art. 64, al. 1 et 2 Abrogés
-
-Art. 65, al. 3 Abrogé
-
-[^9_loi_fédérale_du_9_octobre_1992_sur_le_-1]: RS 231.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-## 10.  Loi fédérale du 28 août 1992 sur la protection des marques[^10_loi_fédérale_du_28_août_1992_sur_la_p-1]
-
-Préambule ...
-
-Art. 58, titre médian
+Préambule
 
 …
 
-Art. 58, al. 1 et 2 Abrogés
-
-Art. 59, al. 3 Abrogé
-
-[^10_loi_fédérale_du_28_août_1992_sur_la_p-1]: RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-## 11.  Loi fédérale du 25 juin 1954 sur les brevets[^11_loi_fédérale_du_25_juin_1954_sur_les_-1]
-
-Préambule ...
-
-Art. 75, 78 et 86, al. 3 Abrogés
-
-[^11_loi_fédérale_du_25_juin_1954_sur_les_-1]: RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-## 12.  Loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^12_loi_fédérale_du_20_mars_1975_sur_la_p-1]
-
-Préambule ...
-
-Art. 41 et 47 Abrogés
-
-[^12_loi_fédérale_du_20_mars_1975_sur_la_p-1]: RS 232.16. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-## 13.  Loi fédérale du 19 juin 1992 sur la protection des données[^13_loi_fédérale_du_19_juin_1992_sur_la_p-1]
-
-Préambule ...
-
-Art. 15, al. 4 ...
-
-[^13_loi_fédérale_du_19_juin_1992_sur_la_p-1]: RS 235.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-## 14.  Loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^14_loi_fédérale_du_19_décembre_1986_cont-1]
-
-Préambule ...
-
-Art. 12, titre médian
+Art. 64, titre médian ainsi que al. 1 et 2
 
 …
 
-Art. 12, al. 1 Abrogé
+<sup>1</sup> et <sup>2</sup> Abrogés Art. 65, al. 3
 
-[^14_loi_fédérale_du_19_décembre_1986_cont-1]: RS 241. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Abrogé
 
-## 15.  Loi du 6 octobre 1995 sur les cartels[^15_loi_du_6_octobre_1995_sur_les_cartels-1]
+[^9_loi_fédérale_du_9_octobre_1992_sur_le_-1]: RS 231.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-Préambule ...
+## 10. Loi fédérale du 28 août 1992 sur la protection des marques[^10_loi_fédérale_du_28_août_1992_sur_la_p-1]
 
-Art. 14, al. 2 Abrogé
+Préambule
 
-[^15_loi_du_6_octobre_1995_sur_les_cartels-1]: RS 251. La modification mentionnée ci-dessous est insérée dans ladite loi.
+…
 
-## 16.  Loi fédérale du 18 mars 1983 sur la responsabilité civile en matière nucléaire [^16_loi_fédérale_du_18_mars_1983_sur_la_r-1]
+Art. 58, titre médian ainsi que al. 1 et 2
 
-Préambule ... Art. 24 Abrogé
+…
 
-[^16_loi_fédérale_du_18_mars_1983_sur_la_r-1]: RS 732.44. La modification mentionnée ci-dessous est insérée dans ladite loi.
+<sup>1</sup> et <sup>2</sup> Abrogés
 
-## 17.  Loi fédérale du 19 décembre 1958 sur la circulation routière[^17_loi_fédérale_du_19_décembre_1958_sur_-1]
+Art. 59, al. 3
 
-Préambule ...
+Abrogé
 
-Art. 84 Abrogé
+[^10_loi_fédérale_du_28_août_1992_sur_la_p-1]: RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-[^17_loi_fédérale_du_19_décembre_1958_sur_-1]: RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
+## 11. Loi fédérale du 25 juin 1954 sur les brevets[^11_loi_fédérale_du_25_juin_1954_sur_les_-1]
 
-## 18.  Loi fédérale du 20 décembre 1957 sur les chemins de fer[^18_loi_fédérale_du_20_décembre_1957_sur_-1]
+Préambule
 
-Préambule ...
+…
 
-Art. 4 Abrogé
+Art. 75, 78 et 86, al. 3
 
-Art. 95, al. 1, première partie de la phrase ...
+Abrogés
 
-[^18_loi_fédérale_du_20_décembre_1957_sur_-1]: RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^11_loi_fédérale_du_25_juin_1954_sur_les_-1]: RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi. 
 
-## 19.  Loi fédérale du 5 octobre 1990 sur les voies de raccordement ferroviaires[^19_loi_fédérale_du_5_octobre_1990_sur_le-1]
+## 12. Loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^12_loi_fédérale_du_20_mars_1975_sur_la_p-1] 
 
-Préambule ...
+Préambule
 
-Art. 21, al. 4 ...
+…
 
-[^19_loi_fédérale_du_5_octobre_1990_sur_le-1]: RS 742.141.5. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Art. 41 et 47
 
-## 20.  Loi fédérale du 29 mars 1950 sur les entreprises de trolleybus[^20_loi_fédérale_du_29_mars_1950_sur_les_-1]
+Abrogés
 
-Préambule ... Art. 15, al. 3 Abrogé
+[^12_loi_fédérale_du_20_mars_1975_sur_la_p-1]: RS 232.16. La modification mentionnée ci-dessous est insérée dans ladite loi. 
 
-[^20_loi_fédérale_du_29_mars_1950_sur_les_-1]: RS 744.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
+## 13. Loi fédérale du 19 juin 1992 sur la protection des données[^13_loi_fédérale_du_19_juin_1992_sur_la_p-1]
 
-## 21.  Loi fédérale du 4 octobre 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux[^21_loi_fédérale_du_4_octobre_1963_sur_le-1]
+Préambule
 
-Préambule ...
+…
 
-Art. 40 Abrogé
+Art. 15, al. 4
 
-[^21_loi_fédérale_du_4_octobre_1963_sur_le-1]: RS 746.1. La mdification mentionnée ci-dessous est insérée dans ladite loi.
+…
 
-## 22.  Loi du 30 avril 1997 sur l’organisation de la Poste[^22_loi_du_30_avril_1997_sur_l_organisati-1]
+[^13_loi_fédérale_du_19_juin_1992_sur_la_p-1]: RS 235.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-Préambule ...
+## 14. Loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^14_loi_fédérale_du_19_décembre_1986_cont-1]
+
+Préambule
+
+…
+
+Art. 12, titre médian et al. 1
+
+…
+
+<sup>1</sup> Abrogé
+
+[^14_loi_fédérale_du_19_décembre_1986_cont-1]: RS 241. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+
+## 15. Loi du 6 octobre 1995 sur les cartels[^15_loi_du_6_octobre_1995_sur_les_cartels-1]
+
+Préambule
+
+…
+
+Art. 14, al. 2
+
+Abrogé
+
+[^15_loi_du_6_octobre_1995_sur_les_cartels-1]: RS 251. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+
+## 16. Loi fédérale du 18 mars 1983 sur la responsabilité civile en matière nucléaire[^16_loi_fédérale_du_18_mars_1983_sur_la_r-1] 
+
+Préambule
+
+…
+
+Art. 24
+
+Abrogé
+
+[^16_loi_fédérale_du_18_mars_1983_sur_la_r-1]: RS 732.44. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+
+## 17. Loi fédérale du 19 décembre 1958 sur la circulation routière[^17_loi_fédérale_du_19_décembre_1958_sur_-1]
+
+Préambule
+
+…
+
+Art. 84
+
+Abrogé
+
+[^17_loi_fédérale_du_19_décembre_1958_sur_-1]: RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+
+## 18. Loi fédérale du 20 décembre 1957 sur les chemins de fer[^18_loi_fédérale_du_20_décembre_1957_sur_-1]
+
+Préambule
+
+…
+
+Art. 4
+
+Abrogé
+
+Art. 95, al. 1, première partie de la phrase
+
+…
+
+[^18_loi_fédérale_du_20_décembre_1957_sur_-1]: RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+
+## 19. Loi fédérale du 5 octobre 1990 sur les voies de raccordement ferroviaires[^19_loi_fédérale_du_5_octobre_1990_sur_le-1] 
+
+Préambule
+
+…
+
+Art. 21, al. 4
+
+…
+
+[^19_loi_fédérale_du_5_octobre_1990_sur_le-1]: RS 742.141.5. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+
+## 20. Loi fédérale du 29 mars 1950 sur les entreprises de trolleybus[^20_loi_fédérale_du_29_mars_1950_sur_les_-1]
+
+Préambule
+
+... Art. 15, al. 3
+
+Abrogé
+
+[^20_loi_fédérale_du_29_mars_1950_sur_les_-1]: RS 744.21. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+
+## 21. Loi fédérale du 4 octobre 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux[^21_loi_fédérale_du_4_octobre_1963_sur_le-1] 
+
+Préambule
+
+…
+
+Art. 40
+
+Abrogé
+
+[^21_loi_fédérale_du_4_octobre_1963_sur_le-1]: RS 746.1. La mdification mentionnée ci-dessous est insérée dans ladite loi. 
+
+## 22. Loi du 30 avril 1997 sur l’organisation de la Poste[^22_loi_du_30_avril_1997_sur_l_organisati-1]
+
+Préambule
+
+…
 
 Titre précédant  l’art. 16
 
 …
 
-Art. 16, titre médian Abrogé
+Art. 16, titre médian
 
-Art. 17 Abrogé
+Abrogé
 
-[^22_loi_du_30_avril_1997_sur_l_organisati-1]: RS 783.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Art. 17
 
-## 23.  Loi fédérale du 30 avril 1997 sur la poste[^23_loi_fédérale_du_30_avril_1997_sur_la_-1]
+Abrogé
 
-Préambule ...
+[^22_loi_du_30_avril_1997_sur_l_organisati-1]: RS 783.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-Art. 17, al. 2 Abrogé
+## 23. Loi fédérale du 30 avril 1997 sur la poste[^23_loi_fédérale_du_30_avril_1997_sur_la_-1]
 
-[^23_loi_fédérale_du_30_avril_1997_sur_la_-1]: RS 783.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Préambule
 
-## 24.  Loi du 30 avril 1997 sur l’entreprise de télécommunications[^24_loi_du_30_avril_1997_sur_l_entreprise-1]
+…
 
-Préambule ...
+Art. 17, al. 2
 
-Art. 19, al. 2 et 3 Abrogés
+Abrogé
 
-[^24_loi_du_30_avril_1997_sur_l_entreprise-1]: RS 784.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[^23_loi_fédérale_du_30_avril_1997_sur_la_-1]: RS 783.0. La modification mentionnée ci-dessous est insérée dans ladite loi. 
 
-## 25.  Loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^25_loi_fédérale_du_6_octobre_1989_sur_le-1]
+## 24. Loi du 30 avril 1997 sur l’entreprise de télécommunications[^24_loi_du_30_avril_1997_sur_l_entreprise-1]
 
-Préambule ...
+Préambule
+
+…
+
+Art. 19, al. 2 et 3
+
+Abrogés
+
+[^24_loi_du_30_avril_1997_sur_l_entreprise-1]: RS 784.11. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+
+## 25. Loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^25_loi_fédérale_du_6_octobre_1989_sur_le-1] 
+
+Préambule
+
+…
 
 Titre précédant l’art. 10
 
 …
 
-Art. 10, al. 1 Abrogé
+Art. 10, al. 1
+
+Abrogé
 
 Titre précédant l’art. 23
 
 …
 
-Art. 23, al. 1 Abrogé
+Art. 23, al. 1
 
-[^25_loi_fédérale_du_6_octobre_1989_sur_le-1]: RS 823.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Abrogé
 
-## 26.  Loi fédérale du 4 octobre 1930 sur les voyageurs de commerce[^26_loi_fédérale_du_4_octobre_1930_sur_le-1]
+[^25_loi_fédérale_du_6_octobre_1989_sur_le-1]: RS 823.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-Préambule ...
+## 26. Loi fédérale du 4 octobre 1930 sur les voyageurs de commerce[^26_loi_fédérale_du_4_octobre_1930_sur_le-1]
 
-Art. 11 Abrogé
+Préambule
 
-[^26_loi_fédérale_du_4_octobre_1930_sur_le-1]: RS 943.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+…
 
-## 27.  Loi fédérale du 18 mars 1994 sur les fonds de placement[^27_loi_fédérale_du_18_mars_1994_sur_les_-1]
+Art. 11
 
-Préambule ...
+Abrogé
 
-Chapitre 9 (Art. 68) Abrogé
+[^26_loi_fédérale_du_4_octobre_1930_sur_le-1]: [RS 10 214; RO 2000 2355 annexe ch. 26. RO 2002 3080 art. 20] 
 
-[^27_loi_fédérale_du_18_mars_1994_sur_les_-1]: RS 951.31. La modification mentionnée ci-dessous est insérée dans ladite loi.
+## 27. Loi fédérale du 18 mars 1994 sur les fonds de placement[^27_loi_fédérale_du_18_mars_1994_sur_les_-1]
 
-## 28.  Loi fédérale du 23 juin 1978 sur la surveillance des assurances[^28_loi_fédérale_du_23_juin_1978_sur_la_s-1]
+Préambule
 
-Préambule ...
+…
 
-Titre précédant l’art. 26 ...
+Chapitre 9 (Art. 68)
 
-Art. 28 et 29 Abrogés
+Abrogé
 
-[^28_loi_fédérale_du_23_juin_1978_sur_la_s-1]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^27_loi_fédérale_du_18_mars_1994_sur_les_-1]: RS 951.31. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+
+## 28. Loi fédérale du 23 juin 1978 sur la surveillance des assurances[^28_loi_fédérale_du_23_juin_1978_sur_la_s-1]
+
+Préambule
+
+…
+
+Titre précédant l’art. 26
+
+…
+
+Art. 28 et 29
+
+Abrogés
+
+[^28_loi_fédérale_du_23_juin_1978_sur_la_s-1]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
