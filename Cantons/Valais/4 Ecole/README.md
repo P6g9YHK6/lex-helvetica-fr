@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [44](44%20Culture/) | Culture | <details><summary>1 actes, voir le contenu</summary>📄 <a href="44%20Culture/440.2%20Convention%20entre%20l%27Etat%20du%20Valais%20et%20le%20v%C3%A9n%C3%A9rable%20chapitre%20de%20la%20cath%C3%A9drale%20de%20Sion%2C%20concernant%E2%80%A6.md">440.2</a> Convention entre l&#x27;Etat du Valais et le vénérable chapitre de la cathédrale de Sion, concernant l&#x27;entretien de Valère</details> |
-| [45](45%20Nature%20et%20paysage/) | Nature et paysage | <details><summary>1 actes, voir le contenu</summary>📄 <a href="45%20Nature%20et%20paysage/451.111%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20for%C3%AAt%20d%27Aletsch%2C%20commune%20de%20Riederalp.md">451.111</a> Décision concernant la protection de la forêt d&#x27;Aletsch, commune de Riederalp</details> |
+| [45](45%20Nature%20et%20paysage/) | Nature et paysage | <details><summary>2 actes, voir le contenu</summary>📄 <a href="45%20Nature%20et%20paysage/451.111%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20for%C3%AAt%20d%27Aletsch%2C%20commune%20de%20Riederalp.md">451.111</a> Décision concernant la protection de la forêt d&#x27;Aletsch, commune de Riederalp<br>📄 <a href="45%20Nature%20et%20paysage/451.112%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20r%C3%A9gion%20du%20M%C3%A4rjelensee.md">451.112</a> Décision concernant la protection de la région du Märjelensee</details> |
