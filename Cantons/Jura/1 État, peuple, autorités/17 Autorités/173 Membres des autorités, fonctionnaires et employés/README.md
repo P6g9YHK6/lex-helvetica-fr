@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
+![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2001-01-01 |
+| [173.110](173.110%20Arr%C3%AAt%C3%A9%20dressant%20la%20liste%20des%20emplois%20dont%20les%20titulaires%20ont%20qualit%C3%A9%20de%20fonctionnaire.md) | Arrêté dressant la liste des emplois dont les titulaires ont qualité de fonctionnaire |  | 2004-08-01 | 2004-08-01 |
 | [173.111](173.111%20D%C3%A9cret%20portant%20application%20de%20la%20loi%20sur%20le%20statut%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%E2%80%A6%20%28OPer%29%20%281996%29.md) | Décret portant application de la loi sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura | OPer | 1996-01-01 | 1996-01-01 |
 | [173.111.2](173.111.2%20Ordonnance%20concernant%20les%20traitements%2C%20les%20vacances%20et%20les%20fonctions%20accessoires%20autoris%C3%A9es%E2%80%A6%20%282000%29.md) | Ordonnance concernant les traitements, les vacances et les fonctions accessoires autorisées du personnel de l'Etat |  | 2000-01-01 | 2000-01-01 |
 | [173.111.21](173.111.21%20Directive%20relative%20aux%20cong%C3%A9s%20pay%C3%A9s%20octroy%C3%A9s%20aux%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20assumant%20une%E2%80%A6.md) | Directive relative aux congés payés octroyés aux magistrats, fonctionnaires et employés assumant une charge publique autre que celle de parlementaire fédéral ou cantonal |  | 1999-02-09 | 1999-02-09 |
