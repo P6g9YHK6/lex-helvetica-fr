@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [935.1](935.1%20Loi%20sur%20le%20tourisme.md) | Loi sur le tourisme |  | 1996-11-01 | 1996-11-01 |
 | [935.100](935.100%20Ordonnance%20g%C3%A9n%C3%A9rale%20sur%20la%20loi%20sur%20le%20tourisme.md) | Ordonnance générale sur la loi sur le tourisme |  | 1996-11-01 | 1996-11-01 |
 | [935.101](935.101%20Ordonnance%20concernant%20une%20exon%C3%A9ration%20de%20la%20taxe%20de%20s%C3%A9jour.md) | Ordonnance concernant une exonération de la taxe de séjour |  | 1996-11-01 | 1996-11-01 |
+| [935.104](935.104%20Arr%C3%AAt%C3%A9%20sur%20les%20%C3%A9moluments%20des%20patentes%20en%20mati%C3%A8re%20de%20guides%20de%20montagne%20et%20professeurs%20de%20ski.md) | Arrêté sur les émoluments des patentes en matière de guides de montagne et professeurs de ski |  | 1997-08-27 | 1997-08-27 |
 | [935.500](935.500%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20paris%E2%80%A6.md) | Règlement d'exécution de la loi concernant l'exécution de la loi fédérale sur les loteries et paris professionnels |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20et%20l%27exploitation%20des%20loteries.md) | Arrêté concernant l'organisation et l'exploitation des loteries |  | 1937-10-01 | 1937-10-01 |
 | [935.702](935.702%20R%C3%A8glement%20fixant%20la%20r%C3%A9partition%20du%20montant%20mis%20%C3%A0%20disposition%20par%20la%20Loterie%20romande%20en%20vue%20de%20venir%E2%80%A6.md) | Règlement fixant la répartition du montant mis à disposition par la Loterie romande en vue de venir en aide aux fondations et autres institutions au service des personnes âgées |  | 1992-06-10 | 1992-06-10 |
