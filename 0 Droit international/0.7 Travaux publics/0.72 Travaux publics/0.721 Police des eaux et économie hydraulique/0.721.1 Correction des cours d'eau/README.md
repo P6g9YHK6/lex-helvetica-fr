@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [0.721.193.496](0.721.193.496%20Convention%20avec%20la%20France%20concernant%20la%20correction%20du%20ruisseau%20%C2%ABLe%20Boiron%C2%BB%20%281959%29.md) | Convention du 3 décembre 1959 entre la Suisse et la France concernant la correction du ruisseau «Le Boiron» |  | 1960-12-01 | 1960-12-01 ([RO 1960 1546](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.721.194.545](0.721.194.545%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20la%20correction%E2%80%A6%20%28communes%20de%20Chiasso%20et%20de%20C%C3%B4me%29.md) | Convention du 5 avril 1951 entre la Confédération suisse et la République italienne concernant la correction de la Roggia Molinara (communes de Chiasso et de Côme) |  | 1953-04-18 | 1953-04-18 ([RO 1953 401](https://fedlex.data.admin.ch/eli/oc/1953/401_401_413)) |
 | [0.721.194.546.1](0.721.194.546.1%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20les%20travaux%20d%27am%C3%A9nagement%20du%20cours%20d%27eau%E2%80%A6%20%281970%29.md) | Échange de lettres du 15 juin 1970 entre la Suisse et l'Italie concernant les travaux d'aménagement du cours d'eau de la Breggia sur la frontière italo-suisse (avec annexe) |  | 1970-06-15 | 1970-06-15 ([RO 1970 1373](https://fedlex.data.admin.ch/eli/oc/1970/1377_1373_1373)) |
+| [0.721.194.546.2](0.721.194.546.2%20Convention%20avec%20l%27Italie%20relative%20%C3%A0%20l%27am%C3%A9nagement%20hydraulique%20du%20torrent%20Breggia%20%C3%A0%20la%20fronti%C3%A8re%E2%80%A6%20%281972%29.md) | Convention du 23 juin 1972 entre la Suisse et l'Italie relative à l'aménagement hydraulique du torrent Breggia à la frontière italo-suisse (avec annexes) |  | 1976-10-05 | 1976-10-05 ([RO 1976 2017](https://fedlex.data.admin.ch/eli/oc/1976/2017_2017_2017)) |
