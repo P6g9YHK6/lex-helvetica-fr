@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
+![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
 
 ## Actes
 
@@ -52,6 +52,7 @@
 | [0.831.109.418.1](0.831.109.418.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Hongrie%20%281996%29.md) | Convention de sécurité sociale du 4 juin 1996 entre la Confédération suisse et la République de Hongrie |  | 1998-01-01 | 1998-01-01 ([RO 2000 1207](https://fedlex.data.admin.ch/eli/oc/2000/195)) |
 | [0.831.109.418.11](0.831.109.418.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281998%29.md) | Arrangement administratif du 20 février 1998 concernant les modalités d'application de la Convention de sécurité sociale du 4 juin 1996 entre la Confédération suisse et la République de Hongrie |  | 1998-01-01 | 1998-01-01 ([RO 2000 1221](https://fedlex.data.admin.ch/eli/oc/2000/197)) |
 | [0.831.109.441.1](0.831.109.441.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20l%27Irlande%20%281997%29.md) | Convention de sécurité sociale du 11 décembre 1997 entre la Confédération suisse et l'Irlande |  | 1999-07-01 | 1999-07-01 ([RO 2000 2337](https://fedlex.data.admin.ch/eli/oc/2000/371)) |
+| [0.831.109.441.11](0.831.109.441.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%282000%29.md) | Arrangement administratif du 12 mai 2000 concernant les modalités d'application de la Convention de sécurité sociale du 11 décembre 1997 entre la Confédération suisse et l'Irlande |  | 1999-07-01 | 1999-07-01 ([RO 2001 2698](https://fedlex.data.admin.ch/eli/oc/2001/400)) |
 | [0.831.109.449.1](0.831.109.449.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20l%27%C3%89tat%20d%27Isra%C3%ABl%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Convention de sécurité sociale du 23 mars 1984 entre la Confédération suisse et l'État d'Israël (avec échange de lettres) |  | 1985-10-01 | 1985-10-01 ([RO 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
 | [0.831.109.449.11](0.831.109.449.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281985%29.md) | Arrangement administratif du 18 septembre 1985 concernant les modalités d'application de la Convention de sécurité sociale conclue le 23 mars 1984 entre la Confédération suisse et l'État d'Israël |  | 1985-10-01 | 1985-10-01 ([RO 1985 1795](https://fedlex.data.admin.ch/eli/oc/1985/1795_1795_1795)) |
 | [0.831.109.454.1](0.831.109.454.1%20Convention%20avec%20l%27Italie%20relative%20aux%20assurances%20sociales%20%28avec%20protocole%20final%29.md) | Convention du 17 octobre 1951 entre la Suisse et l'Italie relative aux assurances sociales (avec protocole final) |  | 1953-12-28 | 1964-09-01 ([RO 1954 249](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
