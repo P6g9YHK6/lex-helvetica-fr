@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
+![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
 
 ## Domaines
 
@@ -58,6 +58,7 @@
 | [0.142.114.451](0.142.114.451%20Application%20%C3%A0%20l%27Islande%20du%20trait%C3%A9%20d%27amiti%C3%A9%2C%20de%20commerce%20et%20d%27%C3%A9tablissement%20avec%20le%20Danemark%20%281963%29.md) | Application à l'Islande du traité d'amitié, de commerce et d'établissement avec le Danemark, des 3/5 avril 1963 |  | 1963-04-18 | 1963-04-18 ([RO 1963 274](https://fedlex.data.admin.ch/eli/oc/1963/278_274_292)) |
 | [0.142.114.546](0.142.114.546%20%C3%89change%20de%20notes%20avec%20l%27Italie%20concernant%20la%20reconnaissance%20r%C3%A9ciproque%20de%20certains%E2%80%A6%20%28capomastro%29.md) | Échange de notes des 27/31 mai 1926 entre la Suisse et l'Italie concernant la reconnaissance réciproque de certains diplômes de maître maçon (capomastro) |  | 1926-05-31 | 1926-05-31 ([RO 43 125](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Accord%20avec%20l%27Italie%20concernant%20l%27exercice%20des%20professions%20d%27ing%C3%A9nieur%20et%20d%27architecte%20%281934%29.md) | Accord du 5 mai 1934 entre la Suisse et l'Italie concernant l'exercice des professions d'ingénieur et d'architecte |  | 1938-01-11 | 1938-01-11 ([RO 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
+| [0.142.114.548](0.142.114.548%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20l%27%C3%A9migration%20de%20travailleurs%20italiens%20en%20Suisse%20%28avec%20prot.%20fin.%29.md) | Accord du 10 août 1964 entre la Suisse et l'Italie relatif à l'émigration de travailleurs italiens en Suisse (avec prot. fin.) |  | 1965-04-22 | 1965-04-22 ([RO 1965 405](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.631](0.142.114.631%20Trait%C3%A9%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20le%20Japon%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Traité d'établissement et de commerce du 21 juin 1911 entre la Suisse et le Japon (avec procès-verbal de signature) |  | 1911-12-21 | 1911-12-21 ([RO 28 65](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.891](0.142.114.891%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20du%20Liban%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance du Liban |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.114.941](0.142.114.941%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20du%20Lib%C3%A9ria%20%281963%29.md) | Traité d'amitié et de commerce du 23 juillet 1963 entre la Confédération suisse et la République du Libéria |  | 1964-09-22 | 1964-09-22 ([RO 1965 389](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
