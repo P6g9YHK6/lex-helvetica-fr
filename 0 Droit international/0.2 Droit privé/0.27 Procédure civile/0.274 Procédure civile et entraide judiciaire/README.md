@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.274.11](0.274.11%20Convention%20relative%20%C3%A0%20la%20proc%C3%A9dure%20civile%20%281905%29.md) | Convention du 17 juillet 1905 relative à la procédure civile |  | 1909-04-27 | 2001-09-14 ([RO 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
 | [0.274.132](0.274.132%20Convention%20sur%20l%27obtention%20des%20preuves%20%C3%A0%20l%27%C3%A9tranger%20en%20mati%C3%A8re%20civile%20ou%20commerciale%20%281970%29.md) | Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale |  | 1995-01-01 | 2001-06-01 ([RO 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.161](0.274.161%20Convention%20europ%C3%A9enne%20dans%20le%20domaine%20de%20l%27information%20sur%20le%20droit%20%C3%A9tranger%20%281968%29.md) | Convention européenne du 7 juin 1968 dans le domaine de l'information sur le droit étranger |  | 1970-11-20 | 1992-12-15 ([RO 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
 | [0.274.181.361](0.274.181.361%20D%C3%A9claration%20avec%20l%27Empire%20allemand%20au%20sujet%20de%20la%20correspondance%20directe%E2%80%A6%20%28avec%20liste%29.md) | Déclaration du 1<sup>er</sup>/13 décembre 1878 entre la Suisse et l'Empire allemand au sujet de la correspondance directe entre les autorités judiciaires des deux pays (avec liste) |  | 1879-01-01 | 2001-09-01 ([RO 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
