@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
@@ -15,4 +15,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.974.242.3](0.974.242.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20l%27Inde%20%281966%29.md) | Accord de coopération technique et scientifique du 27 septembre 1966 entre la Confédération suisse et le Gouvernement de l'Inde |  | 1966-09-27 | 1966-09-27 ([RO 1966 1567](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.264.1](0.974.264.1%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20%281964%29.md) | Accord de coopération technique du 9 septembre 1964 entre le Conseil fédéral suisse et le Gouvernement de la République du Pérou |  | 1964-10-31 | 1964-10-31 ([RO 1965 1004](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
