@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,4 +18,5 @@
 | [122.73.23](122.73.23%20Arr%C3%AAt%C3%A9%20fixant%20les%20bases%20de%20calcul%20du%20rachat%20et%20de%20son%20amortissement%20%C3%A0%20la%20Caisse%20de%20pr%C3%A9voyance%E2%80%A6.md) | Arrêté fixant les bases de calcul du rachat et de son amortissement à la Caisse de prévoyance du personnel de l'Etat |  | 1994-01-01 | 1994-01-01 |
 | [122.73.24](122.73.24%20Arr%C3%AAt%C3%A9%20fixant%20la%20m%C3%A9thode%20de%20calcul%20de%20la%20somme%20des%20salaires%20coordonn%C3%A9s%20pour%20les%20affili%C3%A9s%20au%20r%C3%A9gime%E2%80%A6.md) | Arrêté fixant la méthode de calcul de la somme des salaires coordonnés pour les affiliés au régime de pensions de la Caisse de prévoyance du personnel de l'Etat au 31 décembre 1993 |  | 1994-01-01 | 1994-01-01 |
 | [122.73.25](122.73.25%20Arr%C3%AAt%C3%A9%20fixant%20les%20coefficients%20d%27amortissement%20de%20l%27avance%20AVS%20de%20la%20Caisse%20de%20pr%C3%A9voyance%E2%80%A6.md) | Arrêté fixant les coefficients d'amortissement de l'avance AVS de la Caisse de prévoyance du personnel de l'Etat |  | 1994-01-01 | 1994-01-01 |
+| [122.73.33](122.73.33%20Ordonnance%20fixant%20les%20taux%20de%20conversion%20pour%20le%20calcul%20de%20la%20rente%20de%20vieillesse%20dans%20le%20r%C3%A9gime%20LPP%E2%80%A6.md) | Ordonnance fixant les taux de conversion pour le calcul de la rente de vieillesse dans le régime LPP de la Caisse de prévoyance du personnel de l'Etat |  | 2005-04-01 | 2005-04-01 |
 | [122.73.61](122.73.61%20R%C3%A8glement%20relatif%20au%20Fonds%20d%27entraide%20sociale.md) | Règlement relatif au Fonds d'entraide sociale |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
