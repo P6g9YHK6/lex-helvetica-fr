@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
+![Actes: 58](https://img.shields.io/badge/Actes-58-A3261F)
 
 ## Actes
 
@@ -42,6 +42,7 @@
 | [0.975.256.3](0.975.256.3%20Accord%20avec%20les%20%C3%89tats-Unis%20Mexicains%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 10 juillet 1995 entre la Confédération suisse et les États-Unis Mexicains concernant la promotion et la protection réciproque des investissements (avec annexe et prot.) |  | 1996-03-14 | 1996-03-14 ([RO 2012 681](https://fedlex.data.admin.ch/eli/oc/2012/103)) |
 | [0.975.256.5](0.975.256.5%20Accord%20avec%20la%20R%C3%A9publique%20de%20Moldova%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 30 novembre 1995 entre la Confédération suisse et la République de Moldova concernant la promotion et la protection réciproque des investissements |  | 1996-11-29 | 1996-11-29 ([RO 1998 2595](https://fedlex.data.admin.ch/eli/oc/1998/2595_2595_2595)) |
 | [0.975.257.2](0.975.257.2%20Accord%20avec%20la%20Mongolie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%20des%20investissements%20%281997%29.md) | Accord du 29 janvier 1997 entre la Confédération suisse et la Mongolie concernant la promotion et la protection réciproque des investissements |  | 1999-09-09 | 1999-09-09 ([RO 2001 2475](https://fedlex.data.admin.ch/eli/oc/2001/363)) |
+| [0.975.257.7](0.975.257.7%20Accord%20avec%20la%20R%C3%A9publique%20de%20Namibie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 1<sup>er</sup> août 1994 entre la Confédération suisse et la République de Namibie concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 2000-04-26 | 2000-04-26 ([RO 2003 1551](https://fedlex.data.admin.ch/eli/oc/2003/243)) |
 | [0.975.261.8](0.975.261.8%20Convention%20avec%20la%20R%C3%A9publique%20d%27Ouganda%20concernant%20l%27encouragement%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 23 août 1971 entre la Confédération Suisse et la République d'Ouganda concernant l'encouragement et la protection réciproque des investissements (avec prot.) |  | 1972-05-08 | 1972-05-08 ([RO 1972 2524](https://fedlex.data.admin.ch/eli/oc/1972/2471_2524_2301)) |
 | [0.975.262.1](0.975.262.1%20Accord%20avec%20la%20R%C3%A9publique%20d%27Ouzb%C3%A9kistan%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281993%29.md) | Accord du 16 avril 1993 entre la Confédération suisse et la République d'Ouzbékistan concernant la promotion et la protection réciproque des investissements |  | 1993-11-05 | 1993-11-05 ([RO 1999 2111](https://fedlex.data.admin.ch/eli/oc/1999/329)) |
 | [0.975.262.3](0.975.262.3%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20du%20Pakistan%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281995%29.md) | Accord du 11 juillet 1995 entre la Confédération suisse et la République islamique du Pakistan concernant la promotion et la protection réciproque des investissements |  | 1996-05-06 | 1996-05-06 ([RO 1998 2601](https://fedlex.data.admin.ch/eli/oc/1998/2601_2601_2601)) |
