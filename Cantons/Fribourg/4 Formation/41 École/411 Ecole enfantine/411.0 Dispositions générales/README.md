@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [411.0.1](411.0.1%20Loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28loi%20scolaire%2C%20LS%29.md) | Loi sur la scolarité obligatoire | loi scolaire, LS | 1986-08-01 | 1990-09-01 |
-| [411.0.11](411.0.11%20R%C3%A8glement%20de%20la%20loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28RLS%29.md) | Règlement de la loi sur la scolarité obligatoire | RLS | 1987-08-01 | 1990-01-01 |
+| [411.0.11](411.0.11%20R%C3%A8glement%20de%20la%20loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28RLS%29.md) | Règlement de la loi sur la scolarité obligatoire | RLS | 1987-08-01 | 1990-09-01 |
