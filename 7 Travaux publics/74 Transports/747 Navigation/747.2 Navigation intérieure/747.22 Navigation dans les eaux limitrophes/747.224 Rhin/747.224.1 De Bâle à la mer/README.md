@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [747.224.122](747.224.122%20R%C3%A8glement%20de%20pilotage%20sur%20le%20Rhin%20entre%20B%C3%A2le%20et%20Mannheim-Ludwigshafen.md) | Règlement du 24 avril 1968 de pilotage sur le Rhin entre Bâle et Mannheim/Ludwigshafen |  | 1968-10-01 | 1968-10-01 ([RO 1968 1301](https://fedlex.data.admin.ch/eli/oc/1968/1254_1301_1216)) |
+| [747.224.123](747.224.123%20R%C3%A8glement%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20des%20patentes%20radar.md) | Règlement du 4 mars 1999 relatif à la délivrance des patentes radar |  | 2000-01-01 | 2000-01-01 ([RO 1999 1568](https://fedlex.data.admin.ch/eli/oc/1999/235)) |
 | [747.224.123.1](747.224.123.1%20Ordonnance%20mettant%20en%20vigueur%20le%20r%C3%A8glement%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20des%20patentes%20radar.md) | Ordonnance du 4 mars 1999 mettant en vigueur le règlement relatif à la délivrance des patentes radar |  | 2000-01-01 | 2000-01-01 ([RO 1999 1568](https://fedlex.data.admin.ch/eli/oc/1999/235)) |
 | [747.224.141.2](747.224.141.2%20R%C3%A8glement%20pour%20le%20transport%20de%20mati%C3%A8res%20dangereuses%20sur%20le%20Rhin%20%28ADNR%29.%20Pres.%20temporaires.md) | Règlement pour le transport de matières dangereuses sur le Rhin (ADNR). Pres. temporaires | ADNR | 1999-04-01 | 1999-04-01 ([RO 1999 1190](https://fedlex.data.admin.ch/eli/oc/1999/159)) |
