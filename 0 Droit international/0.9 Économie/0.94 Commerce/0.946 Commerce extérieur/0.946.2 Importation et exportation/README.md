@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
+![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [0.946.292.161](0.946.292.161%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281969%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 6 mai 1969 entre la Confédération suisse et la République de Haute-Volta |  | 1969-09-15 | 1969-09-15 ([RO 1969 1084](https://fedlex.data.admin.ch/eli/oc/1969/1060_1084_1082)) |
 | [0.946.292.271](0.946.292.271%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281963%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 28 janvier 1963 entre la Confédération suisse et la République fédérale du Cameroun |  | 1964-04-06 | 1964-04-06 ([RO 1964 399](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
 | [0.946.292.271.1](0.946.292.271.1%20Protocole%20d%27application%20de%20l%27accord%20de%20commerce%20de%20protection%20des%20investissements%E2%80%A6%20%281967%29.md) | Protocole d'application du 26 janvier 1967 de l'accord de commerce de protection des investissements et de coopération technique entre la Suisse et le Cameroun du 28 janvier 1963 en ce qui concerne la coopération technique |  | 1967-01-26 | 1967-01-26 ([RO 1967 1191](https://fedlex.data.admin.ch/eli/oc/1967/1151_1191_1185)) |
+| [0.946.292.361](0.946.292.361%20Accord%20de%20commerce%2C%20de%20promotion%20et%20de%20protection%20des%20investissements%20avec%20la%20R%C3%A9publique%E2%80%A6%20%281973%29.md) | Accord de commerce, de promotion et de protection des investissements du 28 février 1973 entre la Confédération Suisse et la République Centrafricaine |  | 1973-07-04 | 1973-07-04 ([RO 1973 1275](https://fedlex.data.admin.ch/eli/oc/1973/1275_1275_1275)) |
 | [0.946.292.451](0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md) | Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili |  | 1899-01-31 | 1899-01-31 ([RO 17 51](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.292.451.1](0.946.292.451.1%20Accord%20commercial%20compl%C3%A9mentaire%20avec%20le%20Chili%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord commercial complémentaire entre la Suisse et le Chili, du 17 juin 1955 (avec échange de lettres) |  | 1955-07-01 | 1955-07-01 ([RO 1955 705](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
 | [0.946.292.721](0.946.292.721%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 18 octobre 1962 entre la Confédération suisse et la République du Congo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([RO 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
