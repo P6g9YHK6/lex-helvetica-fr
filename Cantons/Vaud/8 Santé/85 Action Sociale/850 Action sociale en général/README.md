@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [850.050](850.050%20Aide%20sociale/) | Aide sociale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="850.050%20Aide%20sociale/850.051.5%20R%C3%88GLEMENT%20sur%20l%27aide%20sociale%20aux%20personnes%20dont%20la%20demande%20d%27asile%20a%20fait%20l%27objet%20d%27une%E2%80%A6%20%28NEM%2C%20RAS-NEM%29.md">850.051.5</a> RÈGLEMENT sur l&#x27;aide sociale aux personnes dont la demande d&#x27;asile a fait l&#x27;objet d&#x27;une décision de non-entrée en matière (NEM)</details> |
 | [850.100](850.100%20Aide%20%C3%A0%20l%27h%C3%A9bergement%20m%C3%A9dico-social/) | Aide à l'hébergement médico-social | <details><summary>1 actes, voir le contenu</summary>📄 <a href="850.100%20Aide%20%C3%A0%20l%27h%C3%A9bergement%20m%C3%A9dico-social/850.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20d%27aide%20aux%20personnes%20recourant%20%C3%A0%20l%27action%20m%C3%A9dico-sociale%20%28RLAPRAMS%29.md">850.11.1</a> RÈGLEMENT d&#x27;application de la loi du 24 janvier 2006 d&#x27;aide aux personnes recourant à l&#x27;action médico-sociale</details> |
 | [850.300](850.300%20Allocations%20de%20maternit%C3%A9%2C%20assurance-maternit%C3%A9/) | Allocations de maternité, assurance-maternité | <details><summary>1 actes, voir le contenu</summary>📄 <a href="850.300%20Allocations%20de%20maternit%C3%A9%2C%20assurance-maternit%C3%A9/850.31.1%20R%C3%88GLEMENT%20sur%20l%27allocation%20de%20maternit%C3%A9%20%28RAMat%29.md">850.31.1</a> RÈGLEMENT sur l&#x27;allocation de maternité</details> |
 | [850.400](850.400%20Protection%20et%20aide%20%C3%A0%20la%20jeunesse-Foyers%20pour%20enfants%E2%80%A6/) | Protection et aide à la jeunesse / Foyers pour enfants et adolescents | <details><summary>2 actes, voir le contenu</summary>📄 <a href="850.400%20Protection%20et%20aide%20%C3%A0%20la%20jeunesse-Foyers%20pour%20enfants%E2%80%A6/850.41.6%20ARR%C3%8AT%C3%89%20instituant%20un%20%C2%AB%20Fonds%20d%27aide%20%C3%A0%20la%20jeunesse%C2%BB%20%28AF-AJ%29.md">850.41.6</a> ARRÊTÉ instituant un « Fonds d&#x27;aide à la jeunesse»<br>📄 <a href="850.400%20Protection%20et%20aide%20%C3%A0%20la%20jeunesse-Foyers%20pour%20enfants%E2%80%A6/850.42.1%20R%C3%88GLEMENT%20sur%20le%20fonds%20d%27encouragement%20des%20mineurs%20%28RF-EM%29.md">850.42.1</a> RÈGLEMENT sur le fonds d&#x27;encouragement des mineurs</details> |
