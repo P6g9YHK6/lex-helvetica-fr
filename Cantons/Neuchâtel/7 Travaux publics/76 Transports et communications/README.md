@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [761](761%20Circulation%20routi%C3%A8re/) | Circulation routière | <details><summary>2 actes, voir le contenu</summary>📂 <a href="761%20Circulation%20routi%C3%A8re/761.1%20Dispositions%20g%C3%A9n%C3%A9rales/">761.1</a> Dispositions générales (1)<br>📂 <a href="761%20Circulation%20routi%C3%A8re/761.5%20Motocross/">761.5</a> Motocross (1)</details> |
+| [761](761%20Circulation%20routi%C3%A8re/) | Circulation routière | <details><summary>3 actes, voir le contenu</summary>📂 <a href="761%20Circulation%20routi%C3%A8re/761.1%20Dispositions%20g%C3%A9n%C3%A9rales/">761.1</a> Dispositions générales (1)<br>📂 <a href="761%20Circulation%20routi%C3%A8re/761.5%20Motocross/">761.5</a> Motocross (1)<br>📂 <a href="761%20Circulation%20routi%C3%A8re/761.6%20Elimination%20des%20v%C3%A9hicules%20automobiles/">761.6</a> Elimination des véhicules automobiles (1)</details> |
 | [763](763%20Chemins%20de%20fer/) | Chemins de fer | <details><summary>1 actes, voir le contenu</summary>📄 <a href="763%20Chemins%20de%20fer/763.10%20D%C3%A9cret%20concernant%20la%20nomination%20des%20repr%C3%A9sentants%20de%20l%27Etat%20dans%20l%27administration%20des%20Chemins%20de%20fer%E2%80%A6.md">763.10</a> Décret concernant la nomination des représentants de l&#x27;Etat dans l&#x27;administration des Chemins de fer fédéraux et des autres entreprises de transport</details> |
 | [764](764%20T%C3%A9l%C3%A9ph%C3%A9riques/) | Téléphériques – Téléskis et skilifts | <details><summary>2 actes, voir le contenu</summary>📄 <a href="764%20T%C3%A9l%C3%A9ph%C3%A9riques/764.10%20Arr%C3%AAt%C3%A9%20concernant%20les%20installations%20m%C3%A9caniques%20destin%C3%A9es%20%C3%A0%20remorquer%20les%20skieurs.md">764.10</a> Arrêté concernant les installations mécaniques destinées à remorquer les skieurs<br>📄 <a href="764%20T%C3%A9l%C3%A9ph%C3%A9riques/764.3%20Concordat%20concernant%20les%20t%C3%A9l%C3%A9ph%C3%A9riques%20et%20skilifts%20sans%20concession%20f%C3%A9d%C3%A9rale.md">764.3</a> Concordat concernant les téléphériques et skilifts sans concession fédérale</details> |
 | [766](766%20Navigation/) | Navigation | <details><summary>7 actes, voir le contenu</summary>📂 <a href="766%20Navigation/766.1%20Dispositions%20g%C3%A9n%C3%A9rales/">766.1</a> Dispositions générales (2)<br>📂 <a href="766%20Navigation/766.3%20Restrictions%20de%20navigation/">766.3</a> Restrictions de navigation (5)</details> |
