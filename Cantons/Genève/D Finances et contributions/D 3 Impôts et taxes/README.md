@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -12,5 +12,6 @@
 | [D 3 40](D%203%2040%20Loi%20sur%20les%20mutations%20au%20registre%20foncier%20%28LMRF%29.md) | Loi sur les mutations au registre foncier | LMRF | 1959-01-04 | 1959-01-04 |
 | [D 3 60](D%203%2060%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%E2%80%99interdiction%20des%20arrangements%E2%80%A6%20%28CIAF%29.md) | Concordat entre les cantons de la Confédération suisse sur l’interdiction des arrangements fiscaux | CIAF | 1960-01-08 | 1960-01-08 |
 | [D 3 60.0](D%203%2060.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%2C%20au%20nom%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%E2%80%A6%20%28L-CIAF%29.md) | Loi autorisant le Conseil d'Etat à adhérer, au nom de la République et canton de Genève, au concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | L-CIAF | 1959-11-27 | 1959-11-27 |
+| [D 3 65.0](D%203%2065.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%C3%A0%20adh%C3%A9rer%20au%20concordat%E2%80%A6%20%28L-CEJDP%29.md) | Loi autorisant le Conseil d'Etat de la République et canton de Genève à adhérer au concordat sur l'entraide judiciaire pour l'exécution des prétentions de droit public | L-CEJDP | 1977-03-05 | 1977-03-05 |
 | [D 3 75](D%203%2075%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20percevoir%20pour%20les%20Eglises%20reconnues%20qui%20lui%20en%20font%E2%80%A6%20%28LCEccl%29.md) | Loi autorisant le Conseil d’Etat à percevoir pour les Eglises reconnues qui lui en font la demande une contribution ecclésiastique | LCEccl | 1959-04-01 | 1959-04-01 |
 | [D 3 75.03](D%203%2075.03%20R%C3%A8glement%20relatif%20aux%20frais%20de%20perception%20de%20la%20contribution%20eccl%C3%A9siastique%20%28RFCEccl%29.md) | Règlement relatif aux frais de perception de la contribution ecclésiastique | RFCEccl | 1958-01-01 | 1958-01-01 |
