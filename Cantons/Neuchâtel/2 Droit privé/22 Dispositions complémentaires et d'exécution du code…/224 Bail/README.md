@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [224.2](224.2%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20des%20titres%20huiti%C3%A8me%E2%80%A6%20%28bail%20%C3%A0%20loyer%20et%20bail%20%C3%A0%20ferme%29.md) | Arrêté d'exécution de la loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme) |  | 1993-11-01 | 1993-11-01 |
 | [224.30](224.30%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20bail%20%C3%A0%20ferme%20agricole.md) | Arrêté d'exécution de la loi d'introduction de la loi fédérale sur le bail à ferme agricole |  | 1987-01-01 | 1987-01-01 |
