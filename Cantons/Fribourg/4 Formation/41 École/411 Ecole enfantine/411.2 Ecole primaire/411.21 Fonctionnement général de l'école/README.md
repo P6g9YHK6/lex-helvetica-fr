@@ -1,0 +1,11 @@
+# 📂 FR 411.21: Fonctionnement général de l'école
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [411.21.52](411.21.52%20Arr%C3%AAt%C3%A9%20adoptant%20le%20plan%20d%27%C3%A9tudes%20romand%20des%20quatre%20premi%C3%A8res%20ann%C3%A9es%20de%20l%27enseignement%20primaire.md) | Arrêté adoptant le plan d'études romand des quatre premières années de l'enseignement primaire |  | 1973-01-09 | 1973-01-09 |
