@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [C 1 10.09](C%201%2010.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20simplification%20de%20l%27enseignement%20de%20la%20syntaxe%20fran%C3%A7aise.md) | Règlement relatif à la simplification de l'enseignement de la syntaxe française |  | 1901-12-11 | 1901-12-11 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%27art%20%28REA%29.md) | Règlement des écoles d'art | REA | 1986-07-31 | 1986-07-31 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%27approbation%20du%20concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28L-CHEA%29.md) | Loi d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture | L-CHEA | 1992-12-12 | 1992-12-12 |
+| [C 1 35](C%201%2035%20Accord%20intercantonal%20sur%20la%20participation%20au%20financement%20des%20universit%C3%A9s%20pour%20les%20ann%C3%A9es%201993%E2%80%A6%20%28AIFU%29.md) | Accord intercantonal sur la participation au financement des universités pour les années 1993 à 1998 | AIFU | 1993-01-01 | 1993-01-01 |
 | [C 1 35.0](C%201%2035.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20participation%E2%80%A6%20%28L-AIFU%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la participation au financement des universités pour les années 1993-1998 | L-AIFU | 1992-08-01 | 1992-08-01 |
 | [C 1 40](C%201%2040%20Loi%20concernant%20la%20fondation%20de%20la%20facult%C3%A9%20autonome%20de%20th%C3%A9ologie%20protestante%20%28LFTP%29.md) | Loi concernant la fondation de la faculté autonome de théologie protestante | LFTP | 1975-06-28 | 1975-06-28 |
 | [C 1 45](C%201%2045%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20groupe%20multidisciplinaire%20charg%C3%A9%20de%20l%27%C3%A9tude%2C%20de%20l%27enseignement%E2%80%A6%20%28LGMNC%29.md) | Loi concernant la création d'un groupe multidisciplinaire chargé de l'étude, de l'enseignement introductif et de l'information sur les médecines non conventionnelles | LGMNC | 1992-06-13 | 1992-06-13 |
