@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [L 2 15.03](L%202%2015.03%20R%C3%A8glement%20sur%20la%20manoeuvre%20de%20l%27ouvrage%20de%20r%C3%A9gularisation%20du%20niveau%20du%20lac%20L%C3%A9man%20%C3%A0%20Gen%C3%A8ve%20%28RMORN%29.md) | Règlement sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman à Genève | RMORN | 1997-07-01 | 1997-07-01 |
 | [L 2 35.03](L%202%2035.03%20R%C3%A8glement%20concernant%20l%27%C3%A9lection%20de%204%20membres%20du%20conseil%20d%27administration%20des%20Services%E2%80%A6%20%28RCASIP%29.md) | Règlement concernant l'élection de 4 membres du conseil d'administration des Services industriels de Genève par le personnel de cet établissement | RCASIP | 1998-10-22 | 1998-10-22 |
 | [L 2 35.06](L%202%2035.06%20R%C3%A8glement%20concernant%20l%27%C3%A9lection%20de%203%20membres%20du%20conseil%20d%27administration%20des%20Services%E2%80%A6%20%28RCASIM%29.md) | Règlement concernant l'élection de 3 membres du conseil d'administration des Services industriels de Genève par les conseillers municipaux du canton, à l'exception de ceux de la Ville de Genève | RCASIM | 1998-10-22 | 1998-10-22 |
+| [L 2 40](L%202%2040%20Loi%20instituant%20deux%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%20renouvelables%20et%20les%20%C3%A9conomies%E2%80%A6%20%28LFDER%29.md) | Loi instituant deux fonds pour le développement des énergies renouvelables et les économies d'énergie | LFDER | 2000-01-01 | 2000-01-01 |
