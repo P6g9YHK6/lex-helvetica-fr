@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2000-07-21 ([RO 2002 862](https://fedlex.data.admin.ch/eli/oc/2002/152)) |
+| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2002-01-01 ([RO 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2001-04-15 ([RO 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [916.404](916.404%20Ordonnance%20concernant%20la%20banque%20de%20donn%C3%A9es%20sur%20le%20trafic%20des%20animaux.md) | Ordonnance du 18 août 1999 concernant la banque de données sur le trafic des animaux |  | 1999-10-01 | 2001-04-15 ([RO 2001 1349](https://fedlex.data.admin.ch/eli/oc/2001/185)) |
 | [916.404.2](916.404.2%20Ordonnance%20concernant%20les%20%C3%A9moluments%20li%C3%A9s%20au%20trafic%20des%20animaux.md) | Ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux |  | 2001-04-15 | 2001-04-15 ([RO 2001 1349](https://fedlex.data.admin.ch/eli/oc/2001/185)) |
