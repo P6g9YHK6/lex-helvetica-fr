@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
+![Actes: 58](https://img.shields.io/badge/Actes-58-A3261F)
 
 ## Actes
 
@@ -44,6 +44,7 @@
 | [821.125.90](821.125.90%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20le%2017%20novembre%201997%20entre%20l%27office%20m%C3%A9dico-p%C3%A9dagogique%E2%80%A6.md) | Arrêté approuvant la convention conclue le 17 novembre 1997 entre l'office médico-pédagogique et la Fédération neuchâteloise des assureurs-maladie |  | 1998-01-01 | 1998-01-01 |
 | [821.125.91](821.125.91%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20de%20l%27Office%20m%C3%A9dico-p%C3%A9dagogique%20pour%20les%20assur%C3%A9s%20des%20caisses%E2%80%A6.md) | Arrêté fixant les tarifs de l'Office médico-pédagogique pour les assurés des caisses d'assurance-maladie reconnues |  | 1992-01-15 | 1992-01-15 |
 | [821.125.92](821.125.92%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20Clinique%20de%20la%20Tour%2C%20La%20Chaux-de-Fonds%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Clinique de la Tour, La Chaux-de-Fonds, et les caisses-maladie |  | 1994-09-26 | 1994-09-26 |
+| [821.125.920](821.125.920%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20sur%20les%20traitements%20ambulatoires%20conclue%20entre%20la%20Clinique%E2%80%A6.md) | Arrêté approuvant la convention sur les traitements ambulatoires conclue entre la Clinique de la Tour S.A. et la FNAM |  | 2001-05-29 | 2001-05-29 |
 | [821.125.93](821.125.93%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20Clinique%20Lanixa%20S.A.%2C%20La%20Chaux-de-Fonds%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Clinique Lanixa S.A., La Chaux-de-Fonds et la Fédération neuchâteloise des assureurs-maladie |  | 1998-01-01 | 1998-01-01 |
 | [821.125.931](821.125.931%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20de%20la%20Clinique%20Lanixa%20pour%20les%20patients%20hospitalis%C3%A9s%20en%20division%20commune.md) | Arrêté fixant le tarif de la Clinique Lanixa pour les patients hospitalisés en division commune |  | 1998-01-01 | 1998-01-01 |
 | [821.125.94](821.125.94%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20Chrysalide%20et%20la%20FNAM.md) | Arrêté approuvant la convention conclue entre la Chrysalide et la FNAM |  | 2000-03-20 | 2000-03-20 |
