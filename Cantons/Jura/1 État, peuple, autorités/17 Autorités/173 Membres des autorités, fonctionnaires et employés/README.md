@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -44,6 +44,7 @@
 | [173.413.195](173.413.195%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1993-01-01 | 1993-01-01 |
 | [173.413.196](173.413.196%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1994-01-01 | 1994-01-01 |
 | [173.413.197](173.413.197%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1996-01-01 | 1996-01-01 |
+| [173.413.198](173.413.198%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1997-01-01 | 1997-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20employ%C3%A9s%20dont%20l%E2%80%99activit%C3%A9%20ne%20figure%20pas%20dans%E2%80%A6.md) | Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions |  | 1981-06-09 | 1981-06-09 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20l%27habillement%20des%20huissiers.md) | Ordonnance concernant l'habillement des huissiers |  | 1988-01-01 | 1988-01-01 |
