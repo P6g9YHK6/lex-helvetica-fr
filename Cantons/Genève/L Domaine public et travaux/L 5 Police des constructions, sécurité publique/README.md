@@ -2,11 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [L 5 05.06](L%205%2005.06%20R%C3%A8glement%20concernant%20l%27accessibilit%C3%A9%20des%20constructions%20et%20installations%20diverses%20%28RACI%29.md) | Règlement concernant l'accessibilité des constructions et installations diverses | RACI | 1994-01-01 | 1994-01-01 |
+| [L 5 05.16](L%205%2005.16%20R%C3%A8glement%20concernant%20les%20mesures%20de%20pr%C3%A9servation%20et%20de%20lutte%20contre%20l%E2%80%99incendie%20ainsi%20que%E2%80%A6%20%28RMPLI%29.md) | Règlement concernant les mesures de préservation et de lutte contre l’incendie ainsi que l’emploi de certains objets | RMPLI | 1994-01-01 | 1994-01-01 |
 | [L 5 05.20](L%205%2005.20%20R%C3%A8glement%20sur%20les%20campings%20%28RCamp%29.md) | Règlement sur les campings | RCamp | 1988-06-30 | 1988-06-30 |
+| [L 5 05.24](L%205%2005.24%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99installation%20et%20%C3%A0%20l%E2%80%99utilisation%20d%E2%80%99appareils%20employant%20comme%20dissolvant%E2%80%A6%20%28RAHC%29.md) | Règlement relatif à l’installation et à l’utilisation d’appareils employant comme dissolvant des hydrocarbures chlorés | RAHC | 1994-01-01 | 1994-01-01 |
 | [L 5 11](L%205%2011%20Loi%20sur%20l%27emploi%20du%20plomb%20et%20de%20ses%20compos%C3%A9s%20dans%20les%20travaux%20publics%20et%20dans%20les%20travaux%E2%80%A6%20%28LPlomb%29.md) | Loi sur l'emploi du plomb et de ses composés dans les travaux publics et dans les travaux privés du bâtiment | LPlomb | 1907-12-04 | 1907-12-04 |
+| [L 5 40.01](L%205%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99exercice%20des%20professions%20d%E2%80%99architecte%20et%20d%E2%80%99ing%C3%A9nieur%20%28RPAI%29.md) | Règlement d’application de la loi sur l’exercice des professions d’architecte et d’ingénieur | RPAI | 1994-01-01 | 1994-01-01 |

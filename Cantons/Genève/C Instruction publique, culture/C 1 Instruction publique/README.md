@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [C 1 05.0](C%201%2005.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20intercantonal%20sur%20la%20coordination%E2%80%A6%20%28L-CICS%29.md) | Loi autorisant le Conseil d’Etat à adhérer au concordat intercantonal sur la coordination scolaire | L-CICS | 1971-06-19 | 1971-06-19 |
 | [C 1 10.06](C%201%2010.06%20R%C3%A8glement%20fixant%20l%E2%80%99%C3%A9molument%20pour%20l%E2%80%99%C3%A9tablissement%20d%E2%80%99attestations%20particuli%C3%A8res%20et%20de%20duplicatas.md) | Règlement fixant l’émolument pour l’établissement d’attestations particulières et de duplicatas |  | 1992-06-25 | 1992-06-25 |
 | [C 1 10.09](C%201%2010.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20simplification%20de%20l%E2%80%99enseignement%20de%20la%20syntaxe%20fran%C3%A7aise.md) | Règlement relatif à la simplification de l’enseignement de la syntaxe française |  | 1901-12-11 | 1901-12-11 |
+| [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLEP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux de l’enseignement primaire régulier et spécialisé | RCLEP | 1994-01-01 | 1994-01-01 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%E2%80%99art%20%28REA%29.md) | Règlement des écoles d’art | REA | 1986-07-31 | 1986-07-31 |
 | [C 1 25](C%201%2025%20Concordat%20concernant%20la%20Haute%20%C3%A9cole%20suisse%20d%27agronomie%20%28CHEA%29.md) | Concordat concernant la Haute école suisse d'agronomie | CHEA | 1993-03-16 | 1993-03-16 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%E2%80%99approbation%20du%20concordat%20concernant%20la%20Haute%20%C3%A9cole%20suisse%20d%E2%80%99agronomie%20%28L-CHEA%29.md) | Loi d’approbation du concordat concernant la Haute école suisse d’agronomie | L-CHEA | 1992-12-12 | 1992-12-12 |
