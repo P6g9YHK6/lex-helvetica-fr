@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [F 3](F%203%20Police%20de%20la%20rue%20et%20autres%20lieux%20publics/) | Police de la rue et autres lieux publics | <details><summary>2 actes, voir le contenu</summary>📄 <a href="F%203%20Police%20de%20la%20rue%20et%20autres%20lieux%20publics/F%203%2005%20Loi%20sur%20la%20r%C3%A9pression%20de%20l%27abus%20des%20appareils%20servant%20%C3%A0%20%C3%A9mettre%20ou%20recevoir%20des%20sons.md">F 3 05</a> Loi sur la répression de l&#x27;abus des appareils servant à émettre ou recevoir des sons<br>📄 <a href="F%203%20Police%20de%20la%20rue%20et%20autres%20lieux%20publics/F%203%2025.04%20R%C3%A8glement%20sur%20le%20vagabondage%20et%20la%20mendicit%C3%A9%20%28RVM%29.md">F 3 25.04</a> Règlement sur le vagabondage et la mendicité</details> |
 | [F 4](F%204%20Police%20du%20feu/) | Police du feu | <details><summary>1 actes, voir le contenu</summary>📄 <a href="F%204%20Police%20du%20feu/F%204%2015%20Loi%20sur%20les%20caisses%20de%20secours%20des%20sapeurs-pompiers%20%28LCSSP%29.md">F 4 15</a> Loi sur les caisses de secours des sapeurs-pompiers</details> |
