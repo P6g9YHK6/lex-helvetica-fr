@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [641.20](641.20%20Loi%20f%C3%A9d%C3%A9rale%20r%C3%A9gissant%20la%20taxe%20sur%20la%20valeur%20ajout%C3%A9e%20%28Loi%20sur%20la%20TVA%2C%20LTVA%29%20%281999%29.md) | Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA) | LTVA | 2001-01-01 | 2001-01-01 ([RO 2000 1134](https://fedlex.data.admin.ch/eli/oc/2000/183)) |
 | [641.203](641.203%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20rel%C3%A8vement%20des%20taux%20de%20la%20taxe%20sur%20la%20valeur%20ajout%C3%A9e%20en%20faveur%20de%20l%27AVS.md) | Loi fédérale du 20 mars 1998 sur le relèvement des taux de la taxe sur la valeur ajoutée en faveur de l'AVS |  | 1999-01-01 | 1999-01-01 ([RO 1998 1803](https://fedlex.data.admin.ch/eli/oc/1998/1803_1803_1803)) |
