@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.72.21](122.72.21%20Ordonnance%20relative%20%C3%A0%20la%20classification%20des%20fonctions%20du%20personnel%20de%20l%27Etat.md) | Ordonnance relative à la classification des fonctions du personnel de l'Etat |  | 1992-01-01 | 1992-01-01 |
+| [122.72.21](122.72.21%20Ordonnance%20relative%20%C3%A0%20la%20classification%20des%20fonctions%20du%20personnel%20de%20l%27Etat.md) | Ordonnance relative à la classification des fonctions du personnel de l'Etat |  | 1992-01-01 | 1993-01-01 |
 | [122.72.22](122.72.22%20R%C3%A8glement%20relatif%20%C3%A0%20la%20proc%C3%A9dure%20d%27%C3%A9valuation%20et%20de%20classification%20des%20fonctions%20du%20personnel%E2%80%A6%20%28RECF%29.md) | Règlement relatif à la procédure d'évaluation et de classification des fonctions du personnel de l'Etat | RECF | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 302 / d 308](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10417/pdf_file)) |
