@@ -1,0 +1,11 @@
+# 📂 FR 841.1: Assurance-vieillesse et survivants
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [841.1.63](841.1.63%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20compte%20et%20la%20perception%20des%20parts%20communales%20aux%20charges%20financi%C3%A8res%E2%80%A6.md) | Arrêté concernant la mise en compte et la perception des parts communales aux charges financières incombant au canton pour l’assurance-vieillesse et survivants, l’assurance-invalidité, les prestations complémentaires à l’AVS/AI et les allocations familiales aux travailleurs agricoles et aux petits paysans |  | 1972-04-18 | 1972-04-18 ([FR BL/AGS 1972 f 88 / d 89](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11157/pdf_file)) |
