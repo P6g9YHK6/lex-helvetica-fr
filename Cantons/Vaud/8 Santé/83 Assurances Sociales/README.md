@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [831](831%20AVS-AI-Pr%C3%A9voyance%20professionnelle/) | AVS / AI / Prévoyance professionnelle | <details><summary>4 actes, voir le contenu</summary>📂 <a href="831%20AVS-AI-Pr%C3%A9voyance%20professionnelle/831.400%20Pr%C3%A9voyance%20professionnelle/">831.400</a> Prévoyance professionnelle (4)</details> |
 | [832](832%20Assurance-maladie%20et%20accidents/) | Assurance-maladie et accidents | <details><summary>1 actes, voir le contenu</summary>📂 <a href="832%20Assurance-maladie%20et%20accidents/832.800%20Assurance-accidents/">832.800</a> Assurance-accidents (1)</details> |
-| [836](836%20Allocations%20familiales/) | Allocations familiales | <details><summary>4 actes, voir le contenu</summary>📂 <a href="836%20Allocations%20familiales/836.000%20Allocations%20familiales%20en%20g%C3%A9n%C3%A9ral/">836.000</a> Allocations familiales en général (2)<br>📂 <a href="836%20Allocations%20familiales/836.900%20Conventions%20%28allocations%20familiales%29/">836.900</a> Conventions (allocations familiales) (2)</details> |
+| [836](836%20Allocations%20familiales/) | Allocations familiales | <details><summary>5 actes, voir le contenu</summary>📂 <a href="836%20Allocations%20familiales/836.000%20Allocations%20familiales%20en%20g%C3%A9n%C3%A9ral/">836.000</a> Allocations familiales en général (3)<br>📂 <a href="836%20Allocations%20familiales/836.900%20Conventions%20%28allocations%20familiales%29/">836.900</a> Conventions (allocations familiales) (2)</details> |
