@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 610+ | 1564 | 590+ |
+| 610+ | 1564 | 600+ |
 
 ## Licence et responsabilité
 
@@ -115,4 +115,4 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 | [7](7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>7 actes, voir le contenu</summary>📂 <a href="7%20Travaux%20publics/72%20Travaux%20publics/">72</a> Travaux publics (4)<br>📂 <a href="7%20Travaux%20publics/74%20Transports/">74</a> Transports (3)</details> |
 | [8](8%20Sant%C3%A9/) | Santé - Travail - Sécurité sociale | <details><summary>2 actes, voir le contenu</summary>📂 <a href="8%20Sant%C3%A9/83%20Assurance%20sociale/">83</a> Assurance sociale (2)</details> |
 | [9](9%20%C3%89conomie/) | Économie - Coopération technique | <details><summary>1 actes, voir le contenu</summary>📂 <a href="9%20%C3%89conomie/97%20Coop%C3%A9ration%20%C3%A9conomique%20et%20technique%20internationale/">97</a> Coopération économique et technique internationale (1)</details> |
-| [Cantons](Cantons/) | Cantons | <details><summary>260+ actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a>  (28)<br>📂 <a href="Cantons/Fribourg/">Fribourg</a>  (42)<br>📂 <a href="Cantons/Gen%C3%A8ve/">Genève</a>  (44)<br>📂 <a href="Cantons/Neuch%C3%A2tel/">Neuchâtel</a>  (47)<br>📂 <a href="Cantons/Valais/">Valais</a>  (27)<br>📂 <a href="Cantons/Vaud/">Vaud</a>  (79)</details> |
+| [Cantons](Cantons/) | Cantons | <details><summary>260+ actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a>  (28)<br>📂 <a href="Cantons/Fribourg/">Fribourg</a>  (42)<br>📂 <a href="Cantons/Gen%C3%A8ve/">Genève</a>  (44)<br>📂 <a href="Cantons/Neuch%C3%A2tel/">Neuchâtel</a>  (47)<br>📂 <a href="Cantons/Valais/">Valais</a>  (28)<br>📂 <a href="Cantons/Vaud/">Vaud</a>  (79)</details> |
