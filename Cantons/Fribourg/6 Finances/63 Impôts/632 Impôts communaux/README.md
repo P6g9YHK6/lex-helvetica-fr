@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [632.1](632.1%20Loi%20sur%20les%20imp%C3%B4ts%20communaux%20%28LICo%29.md) | Loi sur les impôts communaux | LICo | 1963-01-01 | 1999-01-01 ([FR BL/AGS 1997 f 450 / d 457](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10033/pdf_file)) |
+| [632.1](632.1%20Loi%20sur%20les%20imp%C3%B4ts%20communaux%20%28LICo%29.md) | Loi sur les impôts communaux | LICo | 1963-01-01 | 1999-11-01 ([FR BL/AGS 1999 f 58 / d 59](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10001/pdf_file)) |
