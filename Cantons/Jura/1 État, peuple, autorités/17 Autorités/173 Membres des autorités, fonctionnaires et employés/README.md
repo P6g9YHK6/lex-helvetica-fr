@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -27,9 +27,11 @@
 | [173.413.17](173.413.17%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1985-01-15 | 1985-01-15 |
 | [173.413.18](173.413.18%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1985-07-01 | 1985-07-01 |
 | [173.413.19](173.413.19%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1987-07-01 | 1987-07-01 |
+| [173.413.191](173.413.191%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1989-01-01 | 1989-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Directives%20concernant%20la%20r%C3%A9tribution%20des%20jeunes%20gens%20et%20des%20jeunes%20filles%20affect%C3%A9s%2C%20durant%20leurs%E2%80%A6.md) | Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien |  | 1981-06-09 | 1981-06-09 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20huissiers%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux huissiers de la République et Canton du Jura |  | 1988-01-01 | 1988-01-01 |
+| [173.461.751](173.461.751%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20gardes%20de%20l%E2%80%99Office%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l’Office des eaux et de la protection de la nature |  | 1989-01-01 | 1989-01-01 |
 | [173.461.915](173.461.915%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20des%20fonctionnaires%20de%20I%E2%80%99Ecole%20d%E2%80%99agriculture%E2%80%A6.md) | Ordonnance concernant le remboursement des dépenses des fonctionnaires de I’Ecole d’agriculture et ménagère rurale du Jura |  | 1980-01-01 | 1980-01-01 |
 | [173.471](173.471%20Ordonnance%20concernant%20le%20versement%20du%20traitement%20au%20personnel%20de%20I%E2%80%99Etat%20en%20cas%20de%20service%20militaire.md) | Ordonnance concernant le versement du traitement au personnel de I’Etat en cas de service militaire |  | 1979-01-01 | 1979-01-01 |
 | [173.52](173.52%20D%C3%A9cret%20sur%20la%20Caisse%20de%20pensions%20des%20membres%20du%20Gouvernement.md) | Décret sur la Caisse de pensions des membres du Gouvernement |  | 1979-01-01 | 1979-01-01 |
