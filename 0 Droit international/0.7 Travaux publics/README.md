@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [0.72](0.72%20Travaux%20publics/) | Travaux publics | <details><summary>2 actes, voir le contenu</summary>📂 <a href="0.72%20Travaux%20publics/0.721%20Police%20des%20eaux%20et%20%C3%A9conomie%20hydraulique/">0.721</a> Police des eaux et économie hydraulique (2)</details> |
-| [0.74](0.74%20Transports%20et%20communications/) | Transports et communications | <details><summary>19 actes, voir le contenu</summary>📂 <a href="0.74%20Transports%20et%20communications/0.742%20Chemins%20de%20fer/">0.742</a> Chemins de fer (17)<br>📂 <a href="0.74%20Transports%20et%20communications/0.747%20Navigation/">0.747</a> Navigation (2)</details> |
+| [0.74](0.74%20Transports%20et%20communications/) | Transports et communications | <details><summary>20 actes, voir le contenu</summary>📂 <a href="0.74%20Transports%20et%20communications/0.740%20R%C3%A9glementation%20g%C3%A9n%C3%A9rale%20et%20trafic%20combin%C3%A9/">0.740</a> Réglementation générale et trafic combiné (1)<br>📂 <a href="0.74%20Transports%20et%20communications/0.742%20Chemins%20de%20fer/">0.742</a> Chemins de fer (17)<br>📂 <a href="0.74%20Transports%20et%20communications/0.747%20Navigation/">0.747</a> Navigation (2)</details> |
 | [0.78](0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/) | Postes et télécommunications | <details><summary>4 actes, voir le contenu</summary>📂 <a href="0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/0.783%20Postes/">0.783</a> Postes (2)<br>📂 <a href="0.78%20Postes%20et%20t%C3%A9l%C3%A9communications/0.784%20T%C3%A9l%C3%A9communications/">0.784</a> Télécommunications (2)</details> |
