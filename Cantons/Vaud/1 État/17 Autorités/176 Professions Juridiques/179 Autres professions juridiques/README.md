@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [179.11.1](179.11.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20profession%20d%27agent%20d%27affaires%20brevet%C3%A9%20%28ALPAg%29.md) | Arrêté relatif à l'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté | ALPAg | 1982-07-05 | 1982-07-05 |
 | [179.11.3](179.11.3%20Tarif%20des%20honoraires%20d%27agent%20d%27affaires%20brevet%C3%A9%20dus%20%C3%A0%20titre%20de%20d%C3%A9pens%20%28TAg%29.md) | Tarif des honoraires d'agent d'affaires breveté dus à titre de dépens | TAg | 2000-10-01 | 2000-10-01 |
+| [179.11.4](179.11.4%20R%C3%A8glement%20concernant%20les%20%C3%A9preuves%20pour%20l%27obtention%20du%20brevet%20de%20capacit%C3%A9%20d%27agent%20d%27affaires%E2%80%A6%20%28REAg%29.md) | Règlement concernant les épreuves pour l'obtention du brevet de capacité d'agent d'affaires breveté | REAg | 2002-02-05 | 2002-02-05 |
