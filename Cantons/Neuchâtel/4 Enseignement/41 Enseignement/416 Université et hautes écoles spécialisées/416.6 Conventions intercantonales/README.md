@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [416.622](416.622%20Convention-cadre%20relative%20aux%20Centres%20universitaires%20d%27enseignement%20et%20de%20recherche%20d%27int%C3%A9r%C3%AAt%20commun.md) | Convention-cadre relative aux Centres universitaires d'enseignement et de recherche d'intérêt commun |  | 1974-03-15 | 1974-03-15 |
 | [416.631](416.631%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Arrêté ratifiant la convention-cadre relative à la coordination universitaire romande |  | 1980-07-09 | 1980-07-09 |
 | [416.632](416.632%20Convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Convention-cadre relative à la coordination universitaire romande |  | 1980-07-09 | 1980-07-09 |
+| [416.632.1](416.632.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Règlement d'exécution de la convention-cadre relative à la coordination universitaire romande |  | 1981-04-01 | 1981-04-01 |
