@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [0.831.109.636.1](0.831.109.636.1%20Convention%20avec%20le%20Royaume%20des%20Pays-Bas%20sur%20les%20assurances%20sociales%20%28avec%20protocole%20add.%29.md) | Convention du 28 mars 1958 entre la Confédération suisse et le Royaume des Pays-Bas sur les assurances sociales (avec protocole add.) |  | 1958-12-01 | 1971-07-01 ([RO 1958 1059](https://fedlex.data.admin.ch/eli/oc/1958/1017_1059_1063)) |
 | [0.831.109.636.11](0.831.109.636.11%20Accord%20compl%C3%A9mentaire%20%C3%A0%20la%20convention%20avec%20le%20Royaume%20des%20Pays-Bas%20sur%20les%20assurances%20sociales%20%281960%29.md) | Accord complémentaire du 14 octobre 1960 à la convention du 28 mars 1958 entre la Confédération Suisse et le Royaume des Pays-Bas sur les assurances sociales |  | 1959-10-01 | 1959-10-01 ([RO 1960 1294](https://fedlex.data.admin.ch/eli/oc/1960/1237_1294_1288)) |
 | [0.831.109.636.12](0.831.109.636.12%20Arrangement%20administratif%20relatif%20aux%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20avec%20le%20Royaume%E2%80%A6%20%281958%29.md) | Arrangement administratif des 28 mars/3 juin 1958 relatif aux modalités d'application de la Convention entre la Confédération suisse et le Royaume des Pays-Bas sur les assurances sociales |  | 1958-12-01 | 1958-12-01 ([RO 1958 1074](https://fedlex.data.admin.ch/eli/oc/1958/1031_1074_1078)) |
+| [0.831.109.636.2](0.831.109.636.2%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20des%20Pays-Bas%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 27 mai 1970 entre la Confédération suisse et le Royaume des Pays-Bas (avec protocole final) |  | 1971-07-01 | 1971-07-01 ([RO 1971 1038](https://fedlex.data.admin.ch/eli/oc/1971/1036_1038_1037)) |
