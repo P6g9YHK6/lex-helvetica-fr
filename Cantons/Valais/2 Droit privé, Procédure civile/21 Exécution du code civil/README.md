@@ -2,13 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [211.113](211.113%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20pour%20l%27introduction%2C%20la%20formation%20et%20les%20inspections%20en%20mati%C3%A8re%20d%27%C3%A9tat%E2%80%A6.md) | Arrêté fixant les indemnités pour l'introduction, la formation et les inspections en matière d'état civil |  | 1984-01-01 | 1984-01-01 |
+| [211.41](211.41%20Loi%20r%C3%A9glant%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%E2%80%A6%20%28LALFAIE%29.md) | Loi réglant l'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger | LALFAIE | 1991-08-01 | 1991-08-01 |
+| [211.410](211.410%20R%C3%A8glement%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%A9tranger%20%28RAIE%29.md) | Règlement sur l'acquisition d'immeubles par des personnes à l'étranger | RAIE | 1991-08-01 | 1991-08-01 |
 | [211.603](211.603%20R%C3%A8glement%20concernant%20l%27organisation%20du%20service%20technique%20cantonal%20du%20registre%20foncier.md) | Règlement concernant l'organisation du service technique cantonal du registre foncier |  | 1912-09-17 | 1912-09-17 |
 | [211.604](211.604%20Arr%C3%AAt%C3%A9%20concernant%20la%20perception%20de%20taxes%20pour%20la%20livraison%20de%20fiches%20signal%C3%A9tiques%20de%20points%E2%80%A6.md) | Arrêté concernant la perception de taxes pour la livraison de fiches signalétiques de points trigonométriques avec coordonnées, ainsi que de points de nivellement |  | 1989-09-18 | 1989-09-18 |
 | [211.605](211.605%20R%C3%A8glement%20concernant%20la%20conservation%20des%20mensurations%20cadastrales.md) | Règlement concernant la conservation des mensurations cadastrales |  | 1980-03-01 | 1980-03-01 |
