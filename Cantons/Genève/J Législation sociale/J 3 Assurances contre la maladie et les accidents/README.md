@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [J 3 05.20](J%203%2005.20%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20infirmi%C3%A8res%20et%20infirmiers%E2%80%A6%20%28RTCADom%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les infirmières et infirmiers et les organisations de soins et d'aide à domicile | RTCADom | 1996-01-01 | 1996-01-01 |
+| [J 3 05.28](J%203%2005.28%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20pharmacies%20d%E2%80%99hospitalisation%E2%80%A6%20%28RTCPHD%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les pharmacies d’hospitalisation à domicile | RTCPHD | 1997-04-17 | 1997-04-17 |
 | [J 3 05.32](J%203%2005.32%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20sages-femmes%20%28RTCSF%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les sages-femmes | RTCSF | 1997-01-01 | 1997-01-01 |
 | [J 3 20.03](J%203%2020.03%20R%C3%A8glement%20concernant%20la%20caisse%20nationale%20suisse%20d%27assurance%20en%20cas%20d%27accidents%20%28RCNA%29.md) | Règlement concernant la caisse nationale suisse d'assurance en cas d'accidents | RCNA | 1959-04-01 | 1959-04-01 |
 | [J 3 20.06](J%203%2020.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20m%C3%A9dicales%20pour%20la%20caisse%20nationale%20suisse%E2%80%A6%20%28RTMCNA%29.md) | Règlement fixant le tarif des prestations médicales pour la caisse nationale suisse d'assurance en cas d'accidents | RTMCNA | 1994-01-01 | 1994-01-01 |
