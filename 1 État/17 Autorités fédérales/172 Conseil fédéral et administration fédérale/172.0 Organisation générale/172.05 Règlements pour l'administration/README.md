@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [172.056.111](172.056.111%20Ordonnance%20du%20DETEC%20sur%20l%27exemption%20du%20droit%20des%20march%C3%A9s%20publics.md) | Ordonnance du DETEC du 18 juillet 2002 sur l'exemption du droit des marchés publics |  | 2002-09-01 | 2002-09-01 ([RO 2002 2663](https://fedlex.data.admin.ch/eli/oc/2002/369)) |
 | [172.056.4](172.056.4%20Accord%20intercantonal%20sur%20les%20march%C3%A9s%20publics.md) | Accord intercantonal du 25 novembre 1994 sur les marchés publics |  | 1996-05-21 | 2000-04-25 ([RO 2000 1015](https://fedlex.data.admin.ch/eli/oc/2000/153)) |
 | [172.057.31](172.057.31%20Ordonnance%20relative%20%C3%A0%20l%27utilisation%20de%20v%C3%A9hicules%20de%20location%20et%20de%20v%C3%A9hicules%20de%20la%20flotte%20officielle%E2%80%A6.md) | Ordonnance du 21 novembre 1990 relative à l'utilisation de véhicules de location et de véhicules de la flotte officielle par des agents de la Confédération |  | 1990-12-01 | 2000-01-01 ([RO 2000 198](https://fedlex.data.admin.ch/eli/oc/2000/35)) |
+| [172.058.41](172.058.41%20Ordonnance%20concernant%20l%27attribution%20de%20places%20de%20stationnement%20dans%20l%27administration%20f%C3%A9d%C3%A9rale.md) | Ordonnance du 20 mai 1992 concernant l'attribution de places de stationnement dans l'administration fédérale |  | 1992-09-01 | 2003-01-01 ([RO 2002 4149](https://fedlex.data.admin.ch/eli/oc/2002/667)) |
