@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
@@ -15,3 +15,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [915.5](915.5%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention%20intercantonale%20sur%20la%20participation%20des%20cantons%20aux%20co%C3%BBts%E2%80%A6.md) | Arrêté ratifiant la convention intercantonale sur la participation des cantons aux coûts de l'enseignement dans la formation professionnelle en agriculture et en économie familiale rurale (convention sur les contributions aux coûts de la formation professionnelle agricole |  | 1997-05-07 | 1997-05-07 |
+| [915.50](915.50%20Arr%C3%AAt%C3%A9%20approuvant%20les%20modifications%20de%20la%20convention%20intercantonale%20sur%20la%20participation%20des%20cantons%E2%80%A6.md) | Arrêté approuvant les modifications de la convention intercantonale sur la participation des cantons aux coûts de l'enseignement dans la formation professionnelle en agriculture et en économie familiale rurale (convention sur les contributions aux coûts de la formation professionnelle agricole) |  | 2001-03-07 | 2001-03-07 |
