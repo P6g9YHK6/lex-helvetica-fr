@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [810](810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/) | Établissements sanitaires et apparentés | <details><summary>6 actes, voir le contenu</summary>📂 <a href="810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/810.300%20H%C3%A9bergement%20m%C3%A9dico-social/">810.300</a> Hébergement médico-social (6)</details> |
+| [818](818%20Lutte%20contre%20les%20maladies/) | Lutte contre les maladies | <details><summary>1 actes, voir le contenu</summary>📂 <a href="818%20Lutte%20contre%20les%20maladies/818.000%20Lutte%20contre%20les%20maladies%20en%20g%C3%A9n%C3%A9ral/">818.000</a> Lutte contre les maladies en général (1)</details> |
