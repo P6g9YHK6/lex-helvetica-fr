@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 143](https://img.shields.io/badge/Actes-143-A3261F)
+![Actes: 144](https://img.shields.io/badge/Actes-144-A3261F)
 
 ## Actes
 
@@ -151,3 +151,4 @@
 | [0.748.710.3](0.748.710.3%20Convention%20pour%20la%20r%C3%A9pression%20d%27actes%20illicites%20dirig%C3%A9s%20contre%20la%20s%C3%A9curit%C3%A9%20de%20l%27aviation%20civile%20%281971%29.md) | Convention du 23 septembre 1971 pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile |  | 1978-02-16 | 2004-02-17 ([RO 2004 1625](https://fedlex.data.admin.ch/eli/oc/2004/197)) |
 | [0.748.710.31](0.748.710.31%20Protocole%20pour%20la%20r%C3%A9pression%20des%20actes%20illicites%20de%20violence%20dans%20les%20a%C3%A9roports%20servant%E2%80%A6%20%281988%29.md) | Protocole du 24 février 1988 pour la répression des actes illicites de violence dans les aéroports servant à l'aviation civile internationale, complémentaire à la Convention pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile, faite à Montréal le 23 septembre 1971 |  | 1990-11-08 | 2004-09-16 ([RO 2005 1613](https://fedlex.data.admin.ch/eli/oc/2005/253)) |
 | [0.748.710.4](0.748.710.4%20Convention%20sur%20le%20marquage%20des%20explosifs%20plastiques%20et%20en%20feuilles%20aux%20fins%20de%20d%C3%A9tection%20%281991%29.md) | Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe) |  | 1998-06-21 | 2005-02-19 ([RO 2005 1615](https://fedlex.data.admin.ch/eli/oc/2005/254)) |
+| [0.748.710.933.6](0.748.710.933.6%20Echange%20de%20notes-4%20et%2029%20mars%202005%20avec%20le%20Gouvernement%20des%20Etats-Unis%20concernant%E2%80%A6%20%282005%29.md) | Echange de notes des 22 décembre 2004/4 et 29 mars 2005 entre le Conseil fédéral suisse et le Gouvernement des Etats-Unis concernant la transmission de données relatives aux passagers aériens (Passenger Name Record, PNR) par des compagnies aériennes à des autorités étrangères (avec annexe) |  | 2005-03-29 | 2005-03-29 ([RO 2006 511](https://fedlex.data.admin.ch/eli/oc/2006/74)) |
