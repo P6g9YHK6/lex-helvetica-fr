@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [514.541](514.541%20Ordonnance%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%20et%20les%20munitions%20%28Ordonnance%20sur%20les%20armes%2C%20OArm%29%20%281998%29.md) | Ordonnance du 21 septembre 1998 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm) | OArm | 1999-01-01 | 1999-01-01 ([RO 1998 2549](https://fedlex.data.admin.ch/eli/oc/1998/2549_2549_2549)) |
 | [514.544.1](514.544.1%20R%C3%A8glement%20d%27examen%20pour%20la%20patente%20de%20commerce%20d%27armes.md) | Règlement du 21 septembre 1998 d'examen pour la patente de commerce d'armes |  | 1999-01-01 | 1999-01-01 ([RO 1998 2618](https://fedlex.data.admin.ch/eli/oc/1998/2618_2618_2618)) |
 | [514.544.2](514.544.2%20Ordonnance%20sur%20les%20exigences%20minimales%20relatives%20aux%20locaux%20commerciaux%20servant%20au%20commerce%20d%27armes%20%281998%29.md) | Ordonnance du 21 septembre 1998 sur les exigences minimales relatives aux locaux commerciaux servant au commerce d'armes |  | 1999-01-01 | 1999-01-01 ([RO 1998 2620](https://fedlex.data.admin.ch/eli/oc/1998/2620_2620_2620)) |
+| [514.546.1](514.546.1%20R%C3%A8glement%20d%27examen%20pour%20le%20permis%20de%20port%20d%27armes.md) | Règlement du 21 septembre 1998 d'examen pour le permis de port d'armes |  | 1999-01-01 | 1999-01-01 ([RO 1998 2622](https://fedlex.data.admin.ch/eli/oc/1998/2622_2622_2622)) |
