@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
+![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
 
 ## Actes
 
@@ -49,6 +49,7 @@
 | [0.946.294.491.1](0.946.294.491.1%20%C3%89change%20de%20lettres%20avec%20l%27%C3%89tat%20d%27Isra%C3%ABl%20concernant%20les%20%C3%A9changes%20commerciaux%20entre%20les%20deux%20pays%20%281957%29.md) | Échange de lettres du 28 mars 1957 entre la Suisse et l'État d'Israël concernant les échanges commerciaux entre les deux pays |  | 1956-10-15 | 1956-10-15 ([RO 1959 325](https://fedlex.data.admin.ch/eli/oc/1959/311_325_302)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocole%20additionnel%20au%20trait%C3%A9%20de%20commerce%20conclu%20avec%20l%27Italie%20le%2027%20janvier%201923%20%281933%29.md) | Protocole additionnel  du 30 décembre 1933 au traité de commerce conclu entre la Suisse et l'Italie le 27 janvier 1923 |  | 1934-01-26 | 1934-01-26 ([RO 50 631](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.541.41](0.946.294.541.41%20Convention%20avec%20l%27Italie%20concernant%20le%20moscato%20naturale%20d%27Asti%20%281969%29.md) | Convention du 17 juillet 1969 entre la Suisse et l'Italie concernant le moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([RO 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
+| [0.946.294.541.42](0.946.294.541.42%20Convention%20avec%20l%27Italie%20concernant%20quelques%20vins%20de%20la%20Valteline%20%281969%29.md) | Convention du 17 juillet 1969 entre la Suisse et l'Italie concernant quelques vins de la Valteline |  | 1970-04-10 | 1970-04-10 ([RO 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
 | [0.946.294.542](0.946.294.542%20Accord%20commercial%20avec%20l%27Italie%20%28avec%20protocole%20de%20signature%29.md) | Accord commercial du 21 octobre 1950 entre la Suisse et l'Italie (avec protocole de signature) |  | 1950-11-01 | 1950-11-01 ([RO 1950 1201](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.542.1](0.946.294.542.1%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20l%27%C3%A9l%C3%A9vation%20du%20contingent%20contractuel%20des%20vins%E2%80%A6%20%281969%29.md) | Échange de lettres du 18 juillet 1969 entre la Suisse et l'Italie concernant l'élévation du contingent contractuel des vins de la Valteline |  | 1968-11-01 | 1968-11-01 ([RO 1970 475](https://fedlex.data.admin.ch/eli/oc/1970/475_475_475)) |
 | [0.946.294.545](0.946.294.545%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20le%20r%C3%A8glement%20des%20rapports%20d%27assurance%E2%80%A6%20%281947%29.md) | Accord du 9 juillet 1947 entre la Confédération suisse et la République italienne concernant le règlement des rapports d'assurance et de réassurance entre les deux pays |  | 1947-07-09 | 1947-07-09 ([RO 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
