@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [B 5 05.06](B%205%2005.06%20R%C3%A8glement%20sur%20les%20cadres%20interm%C3%A9diaires%20de%20l%E2%80%99administration%20cantonale%20%28RCIAC%29.md) | Règlement sur les cadres intermédiaires de l’administration cantonale | RCIAC | 1988-01-01 | 1988-01-01 |
 | [B 5 05.09](B%205%2005.09%20R%C3%A8glement%20concernant%20les%20prestations%20compl%C3%A9mentaires%20aux%20magistrats%20et%20aux%20membres%20du%20personnel%E2%80%A6%20%28RPPE%29.md) | Règlement concernant les prestations complémentaires aux magistrats et aux membres du personnel de l'Etat en cas d'accidents | RPPE | 1997-10-30 | 1997-10-30 |
 | [B 5 05.15](B%205%2005.15%20R%C3%A8glement%20concernant%20la%20responsabilit%C3%A9%20des%20caissiers%20des%20services%20de%20l%27administration%20cantonale%20%28RRCS%29.md) | Règlement concernant la responsabilité des caissiers des services de l'administration cantonale | RRCS | 1994-01-01 | 1994-01-01 |
+| [B 5 05.18](B%205%2005.18%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20personnel%20exer%C3%A7ant%20des%20fonctions%20manuelles%E2%80%A6%20%28RStFM%29.md) | Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des constructions et des technologies de l'information et du territoire | RStFM | 1998-11-12 | 1998-11-12 |
 | [B 5 15.22](B%205%2015.22%20R%C3%A8glement%20relatif%20%C3%A0%20l%27allocation%20unique%20de%20vie%20ch%C3%A8re%20%28RAUVC%29.md) | Règlement relatif à l'allocation unique de vie chère | RAUVC | 1992-01-01 | 1992-01-01 |
 | [B 5 15.24](B%205%2015.24%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20pour%20l%27utilisation%20des%20voitures%20automobiles%20ou%20motocycles%E2%80%A6%20%28RD%C3%A9bours%29.md) | Règlement fixant les indemnités pour l'utilisation des voitures automobiles ou motocycles, propriété particulière de membres du personnel de l'administration cantonale | RDébours | 1997-01-01 | 1997-01-01 |
 | [B 5 15.30](B%205%2015.30%20R%C3%A8glement%20instituant%20des%20commissions%20du%20personnel%20au%20sein%20de%20l%27administration%20cantonale%20%28RComPers%29.md) | Règlement instituant des commissions du personnel au sein de l'administration cantonale | RComPers | 1996-06-20 | 1996-06-20 |
