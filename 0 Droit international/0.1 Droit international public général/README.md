@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 244](https://img.shields.io/badge/Actes-244-A3261F)
+![Actes: 245](https://img.shields.io/badge/Actes-245-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [0.10](0.10%20Droits%20de%20l%27homme%20et%20libert%C3%A9s%20fondamentales/) | Droits de l'homme et libertés fondamentales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.10%20Droits%20de%20l%27homme%20et%20libert%C3%A9s%20fondamentales/0.108%20Convention%20sur%20l%27%C3%A9limination%20de%20toutes%20les%20formes%20de%20discrimination%20%C3%A0%20l%27%C3%A9gard%20des%20femmes%20%281979%29.md">0.108</a> Convention du 18 décembre 1979 sur l&#x27;élimination de toutes les formes de discrimination à l&#x27;égard des femmes</details> |
 | [0.13](0.13%20Conf%C3%A9d%C3%A9ration%2C%20cantons%20et%20%C3%89tats%20limitrophes/) | Confédération, cantons et États limitrophes | <details><summary>37 actes, voir le contenu</summary>📂 <a href="0.13%20Conf%C3%A9d%C3%A9ration%2C%20cantons%20et%20%C3%89tats%20limitrophes/0.131%20Coop%C3%A9ration%20transfrontali%C3%A8re/">0.131</a> Coopération transfrontalière (3)<br>📂 <a href="0.13%20Conf%C3%A9d%C3%A9ration%2C%20cantons%20et%20%C3%89tats%20limitrophes/0.132%20Territoire/">0.132</a> Territoire (34)</details> |
 | [0.14](0.14%20Nationalit%C3%A9/) | Nationalité. Établissement et séjour | <details><summary>100 actes, voir le contenu</summary>📂 <a href="0.14%20Nationalit%C3%A9/0.141%20Nationalit%C3%A9/">0.141</a> Nationalité (2)<br>📂 <a href="0.14%20Nationalit%C3%A9/0.142%20Migration/">0.142</a> Migration (98)</details> |
 | [0.17](0.17%20L%C3%A9galisation/) | Légalisation. Responsabilité de l'État. Marchés publics | <details><summary>2 actes, voir le contenu</summary>📄 <a href="0.17%20L%C3%A9galisation/0.172.031.63%20Trait%C3%A9%20avec%20l%27Autriche%20concernant%20la%20l%C3%A9galisation%20d%27actes%20publics%20%28avec%20liste%29.md">0.172.031.63</a> Traité du 21 août 1916 entre la Suisse et l&#x27;Autriche concernant la légalisation d&#x27;actes publics (avec liste)<br>📄 <a href="0.17%20L%C3%A9galisation/0.175.031.63%20Trait%C3%A9%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20la%20r%C3%A9ciprocit%C3%A9%20dans%20le%20domaine%20de%20la%20responsabilit%C3%A9%E2%80%A6%20%281979%29.md">0.175.031.63</a> Traité du 23 mai 1979 entre la Confédération suisse et la République d&#x27;Autriche sur la réciprocité dans le domaine de la responsabilité de l&#x27;État</details> |
