@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
+![Actes: 64](https://img.shields.io/badge/Actes-64-A3261F)
 
 ## Actes
 
@@ -59,6 +59,7 @@
 | [173.413.202](173.413.202%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie%20%282001%29.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2001-01-01 | 2001-01-01 |
 | [173.413.203](173.413.203%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie%20%282002%29.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2002-01-01 | 2002-01-01 |
 | [173.413.204](173.413.204%20Arr%C3%AAt%C3%A9%20concernant%20l%27adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l'adaptation des traitements au coût de la vie |  | 2003-01-01 | 2003-01-01 |
+| [173.413.205](173.413.205%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2004-01-01 | 2004-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20employ%C3%A9s%20dont%20l%E2%80%99activit%C3%A9%20ne%20figure%20pas%20dans%E2%80%A6.md) | Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions |  | 1981-06-09 | 1981-06-09 |
 | [173.461](173.461%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20du%20personnel%20de%20l%27Etat.md) | Ordonnance concernant le remboursement des dépenses du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
@@ -69,4 +70,5 @@
 | [173.461.751](173.461.751%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20gardes%20de%20l%27Office%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l'Office de l'environnement |  | 1989-01-01 | 1989-01-01 |
 | [173.461.915](173.461.915%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20des%20fonctionnaires%20de%20I%E2%80%99Ecole%20d%E2%80%99agriculture%E2%80%A6.md) | Ordonnance concernant le remboursement des dépenses des fonctionnaires de I’Ecole d’agriculture et ménagère rurale du Jura |  | 1980-01-01 | 1980-01-01 |
 | [173.471](173.471%20Ordonnance%20concernant%20le%20versement%20du%20traitement%20au%20personnel%20de%20I%E2%80%99Etat%20en%20cas%20de%20service%20militaire.md) | Ordonnance concernant le versement du traitement au personnel de I’Etat en cas de service militaire |  | 1979-01-01 | 1979-01-01 |
+| [173.51](173.51%20Loi%20sur%20la%20Caisse%20de%20pensions%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%28LCPJU%29.md) | Loi sur la Caisse de pensions de la République et Canton du Jura | LCPJU | 2004-01-01 | 2004-01-01 |
 | [173.52](173.52%20Loi%20concernant%20la%20pr%C3%A9voyance%20des%20membres%20du%20Gouvernement.md) | Loi concernant la prévoyance des membres du Gouvernement |  | 1979-01-01 | 1979-01-01 |
