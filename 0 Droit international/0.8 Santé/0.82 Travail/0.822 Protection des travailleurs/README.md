@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.822.719.9](0.822.719.9%20Convention%20no%2098%20concernant%20l%27application%20des%20principes%20du%20droit%20d%27organisation%E2%80%A6%20%281949%29.md) | Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective |  | 2000-08-17 | 2000-08-17 ([RO 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
 | [0.822.723.8](0.822.723.8%20Convention%20no%20138%20concernant%20l%27%C3%A2ge%20minimum%20d%27admission%20%C3%A0%20l%27emploi%20%281973%29.md) | Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi |  | 2000-08-17 | 2000-08-17 ([RO 2001 1427](https://fedlex.data.admin.ch/eli/oc/2001/204)) |
+| [0.822.725.22](0.822.725.22%20Accord%20europ%C3%A9en%20relatif%20au%20travail%20des%20%C3%A9quipages%20des%20v%C3%A9hicules%20effectuant%20des%20transports%E2%80%A6%20%28AETR%29.md) | Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe) | AETR | 2000-10-04 | 2000-10-04 ([RO 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
