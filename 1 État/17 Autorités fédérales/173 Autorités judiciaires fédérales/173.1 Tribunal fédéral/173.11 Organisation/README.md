@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [173.110](173.110%20Loi%20f%C3%A9d%C3%A9rale%20d%27organisation%20judiciaire%20%28Organisation%20judiciaire%2C%20OJ%29.md) | Loi fédérale du 16 décembre 1943 d'organisation judiciaire (Organisation judiciaire, OJ) | OJ | 1945-01-01 | 2001-03-01 ([RO 2001 1029](https://fedlex.data.admin.ch/eli/oc/2001/150)) |
 | [173.110.3](173.110.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20supputation%20des%20d%C3%A9lais%20comprenant%20un%20samedi.md) | Loi fédérale du 21 juin 1963 sur la supputation des délais comprenant un samedi |  | 1963-10-03 | 1963-10-03 ([RO 1963 815](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
-| [173.111.1](173.111.1%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Règlement du Tribunal fédéral du 14 décembre 1978 |  | 1979-02-01 | 2000-07-01 ([RO 2000 2191](https://fedlex.data.admin.ch/eli/oc/2000/339)) |
+| [173.111.1](173.111.1%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Règlement du Tribunal fédéral du 14 décembre 1978 |  | 1979-02-01 | 2002-01-01 ([RO 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
+| [173.111.18](173.111.18%20Directives%20concernant%20la%20chronique%20de%20l%27activit%C3%A9%20judiciaire%20du%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Directives du 24 août 1994 concernant la chronique de l'activité judiciaire du Tribunal fédéral |  | 1994-10-01 | 2002-01-01 ([RO 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
 | [173.111.2](173.111.2%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20assurances%20%28Cour%20des%20assurances%20sociales%20du%20Tribunal%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Règlement du 16 novembre 1999 du Tribunal fédéral des assurances (Cour des assurances sociales du Tribunal fédéral suisse) |  | 2000-01-01 | 2001-04-01 ([RO 2001 965](https://fedlex.data.admin.ch/eli/oc/2001/130)) |
 | [173.118.2](173.118.2%20Ordonnance%20sur%20les%20%C3%A9moluments%20administratifs%20du%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Ordonnance du 24 août 1994 sur les émoluments administratifs du Tribunal fédéral |  | 1994-10-01 | 1999-10-01 ([RO 1999 3009](https://fedlex.data.admin.ch/eli/oc/1999/460)) |
