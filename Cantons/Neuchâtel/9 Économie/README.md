@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [91](91%20Agriculture/) | Agriculture | <details><summary>2 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/916%20Production/">916</a> Production (2)</details> |
+| [92](92%20For%C3%AAts/) | Forêts – Chasse – Pêche | <details><summary>1 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts/922%20Chasse/">922</a> Chasse (1)</details> |
 | [93](93%20Industrie%20et%20artisanat/) | Industrie et artisanat | <details><summary>2 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20artisanat/931%20Mines%20et%20carri%C3%A8res/">931</a> Mines et carrières (1)<br>📂 <a href="93%20Industrie%20et%20artisanat/933%20Services/">933</a> Services (1)</details> |
 | [94](94%20Commerce/) | Commerce | <details><summary>10 actes, voir le contenu</summary>📂 <a href="94%20Commerce/941%20Police%20du%20commerce/">941</a> Police du commerce (10)</details> |
 | [96](96%20Assurance/) | Assurance | <details><summary>2 actes, voir le contenu</summary>📂 <a href="96%20Assurance/961%20Caisse%20cantonale%20d%27assurance%20populaire/">961</a> Caisse cantonale d&#x27;assurance populaire (2)</details> |
