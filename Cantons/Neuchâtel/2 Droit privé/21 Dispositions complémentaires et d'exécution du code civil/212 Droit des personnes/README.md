@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [212.11](212.11%20Domicile/) | Domicile | <details><summary>1 actes, voir le contenu</summary>📄 <a href="212.11%20Domicile/212.110%20Arr%C3%AAt%C3%A9%20relatif%20au%20domicile%20des%20personnes%20hospitalis%C3%A9es.md">212.110</a> Arrêté relatif au domicile des personnes hospitalisées</details> |
-| [212.12](212.12%20%C3%89tat%20civil/) | État civil | <details><summary>2 actes, voir le contenu</summary>📄 <a href="212.12%20%C3%89tat%20civil/212.120%20R%C3%A8glement%20sur%20l%27%C3%A9tat%20civil%20%28REC%29.md">212.120</a> Règlement sur l&#x27;état civil<br>📄 <a href="212.12%20%C3%89tat%20civil/212.120.0%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9union%20d%27arrondissements%20de%20l%27%C3%A9tat%20civil%20et%20la%20modification%20du%20r%C3%A8glement%E2%80%A6.md">212.120.0</a> Arrêté concernant la réunion d&#x27;arrondissements de l&#x27;état civil et la modification du règlement de l&#x27;état civil</details> |
+| [212.12](212.12%20%C3%89tat%20civil/) | État civil | <details><summary>3 actes, voir le contenu</summary>📄 <a href="212.12%20%C3%89tat%20civil/212.120%20R%C3%A8glement%20sur%20l%27%C3%A9tat%20civil%20%28REC%29.md">212.120</a> Règlement sur l&#x27;état civil<br>📄 <a href="212.12%20%C3%89tat%20civil/212.120.0%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9union%20d%27arrondissements%20de%20l%27%C3%A9tat%20civil%20et%20la%20modification%20du%20r%C3%A8glement%E2%80%A6.md">212.120.0</a> Arrêté concernant la réunion d&#x27;arrondissements de l&#x27;état civil et la modification du règlement de l&#x27;état civil<br>📄 <a href="212.12%20%C3%89tat%20civil/212.120.01%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20pour%20la%20consultation%20des%20registres%20de%20l%27%C3%A9tat%20civil.md">212.120.01</a> Arrêté fixant les émoluments pour la consultation des registres de l&#x27;état civil</details> |
