@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [102](102%20Trait%C3%A9%20concernant%20le%20r%C3%A8glement%20de%20l%27affaire%20de%20Neuch%C3%A2tel.md) | Traité concernant le règlement de l'affaire de Neuchâtel |  | 1857-06-16 | 1857-06-16 |
 | [104](104%20Convention%20entre%20les%20cantons%20de%20Berne%20et%20Neuch%C3%A2tel%20au%20sujet%20de%20la%20rectification%20des%20fronti%C3%A8res%E2%80%A6.md) | Convention entre les cantons de Berne et Neuchâtel au sujet de la rectification des frontières cantonales le long de la Thielle supérieure |  | 1895-10-18 | 1895-10-18 |
+| [104.0](104.0%20D%C3%A9cret%20portant%20adoption%20de%20la%20modification%20de%20la%20limite%20cantonale%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%E2%80%A6.md) | Décret portant adoption de la modification de la limite cantonale entre les cantons de Neuchâtel et Berne dans le lit de la Thielle, entre les lacs de Neuchâtel et Bienne, et à La Cibourg, commune de La Chaux-de-Fonds |  | 1995-05-22 | 1995-05-22 |
 | [104.1](104.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27adoption%20du%20trac%C3%A9%20de%20la%20limite%20cantonale%20dans%20le%20lac%20de%20Neuch%C3%A2tel.md) | Arrêté concernant l'adoption du tracé de la limite cantonale dans le lac de Neuchâtel |  | 1995-02-22 | 1995-02-22 |
 | [105](105%20Arr%C3%AAt%C3%A9%20concernant%20la%20c%C3%A9l%C3%A9bration%20de%20l%27anniversaire%20de%20la%20fondation%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse.md) | Arrêté concernant la célébration de l'anniversaire de la fondation de la Confédération suisse |  | 1990-10-08 | 1990-10-08 |
 | [106](106%20Arr%C3%AAt%C3%A9%20concernant%20le%20Je%C3%BBne%20f%C3%A9d%C3%A9ral.md) | Arrêté concernant le Jeûne fédéral |  | 1992-11-04 | 1992-11-04 |
