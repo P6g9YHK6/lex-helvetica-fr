@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
+![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
 
 ## Domaines
 
@@ -13,7 +13,7 @@
 | [3](3%20Droit%20P%C3%A9nal/) | Droit Pénal - Procédure Pénale - Exécution | <details><summary>1 actes, voir le contenu</summary>📂 <a href="3%20Droit%20P%C3%A9nal/34%20Ex%C3%A9cution%20des%20Peines%20et%20Mesures/">34</a> Exécution des Peines et Mesures (1)</details> |
 | [4](4%20Formation/) | Formation - Culture - Sport | <details><summary>5 actes, voir le contenu</summary>📂 <a href="4%20Formation/41%20%C3%89cole/">41</a> École (3)<br>📂 <a href="4%20Formation/43%20Hautes%20Ecoles/">43</a> Hautes Ecoles (2)</details> |
 | [5](5%20D%C3%A9fense%20Nationale/) | Défense Nationale - Police | <details><summary>2 actes, voir le contenu</summary>📂 <a href="5%20D%C3%A9fense%20Nationale/51%20D%C3%A9fense%20Militaire/">51</a> Défense Militaire (1)<br>📂 <a href="5%20D%C3%A9fense%20Nationale/55%20Police/">55</a> Police (1)</details> |
-| [6](6%20Finances/) | Finances | <details><summary>14 actes, voir le contenu</summary>📂 <a href="6%20Finances/61%20Gestion%20Financi%C3%A8re%20de%20L%27%C3%89TAT/">61</a> Gestion Financière de L&#x27;ÉTAT (1)<br>📂 <a href="6%20Finances/63%20Imp%C3%B4ts/">63</a> Impôts (13)</details> |
+| [6](6%20Finances/) | Finances | <details><summary>15 actes, voir le contenu</summary>📂 <a href="6%20Finances/61%20Gestion%20Financi%C3%A8re%20de%20L%27%C3%89TAT/">61</a> Gestion Financière de L&#x27;ÉTAT (1)<br>📂 <a href="6%20Finances/63%20Imp%C3%B4ts/">63</a> Impôts (14)</details> |
 | [7](7%20Am%C3%A9nagement/) | Aménagement - Énergie - Transports | <details><summary>10 actes, voir le contenu</summary>📂 <a href="7%20Am%C3%A9nagement/72%20Protection%20de%20la%20Nature%20et%20du%20Paysage/">72</a> Protection de la Nature et du Paysage – Protection des Animaux (1)<br>📂 <a href="7%20Am%C3%A9nagement/73%20Protection%20Contre%20les%20Incendies%20et%20les%20%C3%89l%C3%A9ments%20Naturels/">73</a> Protection Contre les Incendies et les Éléments Naturels (2)<br>📂 <a href="7%20Am%C3%A9nagement/74%20Travaux%20Publics/">74</a> Travaux Publics (1)<br>📂 <a href="7%20Am%C3%A9nagement/75%20Domaine%20Public/">75</a> Domaine Public (2)<br>📂 <a href="7%20Am%C3%A9nagement/76%20Expropriation/">76</a> Expropriation (1)<br>📂 <a href="7%20Am%C3%A9nagement/77%20%C3%89nergie/">77</a> Énergie (1)<br>📂 <a href="7%20Am%C3%A9nagement/78%20Transports%20et%20Communications/">78</a> Transports et Communications (2)</details> |
 | [8](8%20Environnement/) | Environnement - Santé - Affaires Sociales | <details><summary>11 actes, voir le contenu</summary>📂 <a href="8%20Environnement/82%20Sant%C3%A9/">82</a> Santé (3)<br>📂 <a href="8%20Environnement/83%20Aide%20et%20Pr%C3%A9voyance%20Sociale/">83</a> Aide et Prévoyance Sociale (1)<br>📂 <a href="8%20Environnement/84%20Assurances%20Sociales/">84</a> Assurances Sociales (4)<br>📂 <a href="8%20Environnement/86%20Travail/">86</a> Travail (3)</details> |
 | [9](9%20%C3%89conomie/) | Économie | <details><summary>9 actes, voir le contenu</summary>📂 <a href="9%20%C3%89conomie/91%20Agriculture/">91</a> Agriculture (2)<br>📂 <a href="9%20%C3%89conomie/92%20For%C3%AAts/">92</a> Forêts - Chasse - Pêche (2)<br>📂 <a href="9%20%C3%89conomie/93%20Industrie%20et%20Artisanat/">93</a> Industrie et Artisanat (2)<br>📂 <a href="9%20%C3%89conomie/94%20Commerce/">94</a> Commerce (2)<br>📂 <a href="9%20%C3%89conomie/95%20Services/">95</a> Services (1)</details> |
