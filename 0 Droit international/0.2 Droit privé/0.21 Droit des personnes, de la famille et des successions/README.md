@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.211.112.111](0.211.112.111%20Convention%20relative%20%C3%A0%20la%20d%C3%A9livrance%20de%20certains%20extraits%20d%27actes%20de%20l%27%C3%A9tat%20civil%20destin%C3%A9s%E2%80%A6%20%281956%29.md) | Convention du 27 septembre 1956 relative à la délivrance de certains extraits d'actes de l'état civil destinés à l'étranger (avec annexe) |  | 1958-11-12 | 2001-10-01 ([RO 2002 570](https://fedlex.data.admin.ch/eli/oc/2002/128)) |
+| [0.211.112.112](0.211.112.112%20Convention%20relative%20%C3%A0%20la%20d%C3%A9livrance%20d%27extraits%20plurilingues%20d%27actes%20de%20l%27%C3%A9tat%20civil%20%281976%29.md) | Convention du 8 septembre 1976 relative à la délivrance d'extraits plurilingues d'actes de l'état civil |  | 1990-04-18 | 2004-09-13 ([RO 2005 995](https://fedlex.data.admin.ch/eli/oc/2005/113)) |
 | [0.211.112.13](0.211.112.13%20Convention%20portant%20extension%20de%20la%20comp%C3%A9tence%20des%20autorit%C3%A9s%20qualifi%C3%A9es%20pour%20recevoir%E2%80%A6%20%281961%29.md) | Convention du 14 septembre 1961 portant extension de la compétence des autorités qualifiées pour recevoir les reconnaissances d'enfants naturels |  | 1964-05-29 | 1990-04-01 ([RO 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
 | [0.211.112.413.6](0.211.112.413.6%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20suppression%E2%80%A6%20%28avec%20prot.%20et%20annexe%29.md) | Accord du 4 novembre 1985 entre la Confédération suisse et la République fédérale d'Allemagne sur la suppression de la légalisation et l'échange des actes de l'état civil, ainsi que sur la délivrance de certificats de capacité matrimoniale (avec prot. et annexe) |  | 1988-07-01 | 1988-07-01 ([RO 1988 1179](https://fedlex.data.admin.ch/eli/oc/1988/1179_1179_1179)) |
 | [0.211.112.416.3](0.211.112.416.3%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20la%20suppression%20de%20la%20l%C3%A9galisation%20et%20sur%20l%27%C3%A9change%E2%80%A6%20%281962%29.md) | Accord du 26 avril 1962 entre la Confédération suisse et la République d'Autriche sur la suppression de la légalisation et sur l'échange des actes de l'état civil, ainsi que sur la délivrance de certificats de capacité matrimoniale (avec annexes) |  | 1963-02-01 | 1976-08-24 ([RO 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
