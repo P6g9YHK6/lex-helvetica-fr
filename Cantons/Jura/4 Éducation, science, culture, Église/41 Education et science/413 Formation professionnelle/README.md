@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -28,4 +28,5 @@
 | [413.271](413.271%20Ordonnance%20sur%20la%20formation%20%C3%A9l%C3%A9mentaire.md) | Ordonnance sur la formation élémentaire |  | 1994-01-01 | 1994-01-01 |
 | [413.311](413.311%20D%C3%A9cret%20sur%20l%E2%80%99encouragement%20au%20perfectionnement%20professionnel.md) | Décret sur l’encouragement au perfectionnement professionnel |  | 1993-07-01 | 1993-07-01 |
 | [413.322](413.322%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20de%20I%E2%80%99Ecole%20technique%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Arrêté portant création de I’Ecole technique de la République et Canton du Jura |  | 1994-08-01 | 1994-08-01 |
+| [413.323](413.323%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20de%20l%E2%80%99Ecole%20sup%C3%A9rieure%20jurassienne%20d%E2%80%99informatique%20de%20gestion.md) | Arrêté portant création de l’Ecole supérieure jurassienne d’informatique de gestion |  | 2002-05-01 | 2002-05-01 |
 | [413.611](413.611%20D%C3%A9cret%20concernant%20le%20financement%20de%20l%27enseignement%20et%20de%20la%20formation%20des%20niveaux%20secondaire%20II%E2%80%A6.md) | Décret concernant le financement de l'enseignement et de la formation des niveaux secondaire II et tertiaire |  | 1995-01-01 | 1995-01-01 |
