@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [415.32](415.32%20Ordonnance%20concernant%20les%20prestations%20de%20la%20Conf%C3%A9d%C3%A9ration%20pour%20le%20sport%20des%20a%C3%AEn%C3%A9s.md) | Ordonnance du 15 décembre 1998 concernant les prestations de la Confédération pour le sport des aînés |  | 1999-01-01 | 1999-01-01 ([RO 1999 587](https://fedlex.data.admin.ch/eli/oc/1999/79)) |
+| [415.75](415.75%20Ordonnance%20du%20DDPS%20concernant%20les%20%C3%A9tudes%20de%20dipl%C3%B4me%20en%20sport%20HES.md) | Ordonnance du DDPS du 20 mai 1998 concernant les études de diplôme en sport HES |  | 1998-06-01 | 2000-07-01 ([RO 2000 1551](https://fedlex.data.admin.ch/eli/oc/2000/238)) |
