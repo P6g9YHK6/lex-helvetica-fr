@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [132](132%20Territoire%20cantonal/) | Territoire cantonal | <details><summary>1 actes, voir le contenu</summary>📄 <a href="132%20Territoire%20cantonal/132.23%20Arr%C3%AAt%C3%A9%20portant%20fixation%20des%20armoiries%20des%20districts.md">132.23</a> Arrêté portant fixation des armoiries des districts</details> |
+| [132](132%20Territoire%20cantonal/) | Territoire cantonal | <details><summary>2 actes, voir le contenu</summary>📄 <a href="132%20Territoire%20cantonal/132.159.1%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20d%C3%A9finitive%20%C3%A0%20la%20Convention%20entre%20les%20cantons%20de%20Berne%20et%20de%20Soleure%E2%80%A6.md">132.159.1</a> Arrêté portant adhésion définitive à la Convention du 3 mars 1953 entre les cantons de Berne et de Soleure concernant la rectification de leur frontière commune<br>📄 <a href="132%20Territoire%20cantonal/132.23%20Arr%C3%AAt%C3%A9%20portant%20fixation%20des%20armoiries%20des%20districts.md">132.23</a> Arrêté portant fixation des armoiries des districts</details> |
