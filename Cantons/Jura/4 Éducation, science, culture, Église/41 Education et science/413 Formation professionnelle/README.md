@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [413.251.3](413.251.3%20R%C3%A8glement%20concernant%20les%20attributions%20de%20l%E2%80%99inspecteur%20des%20%C3%A9coles%20professionnelles.md) | Règlement concernant les attributions de l’inspecteur des écoles professionnelles |  | 1979-01-01 | 1979-01-01 |
 | [413.252.4](413.252.4%20Ordonnance%20concernant%20le%20r%C3%A9gime%20des%20absences%20dans%20les%20%C3%A9coles%20professionnelles%20artisanales%E2%80%A6.md) | Ordonnance concernant le régime des absences dans les écoles professionnelles artisanales et commerciales, ainsi que dans les ateliers d’apprentissage |  | 1979-01-01 | 1979-01-01 |
 | [413.254.2](413.254.2%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20le%20statut%20du%20ma%C3%AEtre%20de%20pratique%20en%20%C3%A9cole%20de%20m%C3%A9tiers%20et%20d%E2%80%99arts%20appliqu%C3%A9s.md) | Arrêté définissant le statut du maître de pratique en école de métiers et d’arts appliqués |  | 1992-08-01 | 1992-08-01 |
+| [413.311](413.311%20D%C3%A9cret%20sur%20l%E2%80%99encouragement%20au%20perfectionnement%20professionnel.md) | Décret sur l’encouragement au perfectionnement professionnel |  | 1993-07-01 | 1993-07-01 |
