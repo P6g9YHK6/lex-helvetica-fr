@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -21,3 +21,4 @@
 | [817.451](817.451%20Ordonnance%20concernant%20le%20contr%C3%B4le%20personnel%20en%20mati%C3%A8re%20de%20denr%C3%A9es%20alimentaires%20%C3%A0%20l%27arm%C3%A9e%20et%20son%E2%80%A6.md) | Ordonnance du 22 janvier 1998 concernant le contrôle personnel en matière de denrées alimentaires à l'armée et son examen |  | 1998-02-01 | 1998-02-01 ([RO 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Ordonnance%20du%20DFI%20sur%20les%20qualifications%20des%20experts%20en%20champignons%20%28Ordonnance%20sur%20les%20experts%E2%80%A6.md) | Ordonnance du DFI du 26 juin 1995 sur les qualifications des experts en champignons (Ordonnance sur les experts en champignons) |  | 1995-07-01 | 2002-05-01 ([RO 2002 677](https://fedlex.data.admin.ch/eli/oc/2002/135)) |
 | [817.51](817.51%20Ordonnance%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20pour%20le%20contr%C3%B4le%20des%20denr%C3%A9es%20alimentaires%20%28O%C3%A9mol%29.md) | Ordonnance du 1<sup>er</sup> mars 1995 concernant les émoluments perçus pour le contrôle des denrées alimentaires (Oémol) | Oémol | 1995-07-01 | 2002-05-01 ([RO 2002 679](https://fedlex.data.admin.ch/eli/oc/2002/136)) |
+| [817.92](817.92%20Ordonnance%20concernant%20le%20dipl%C3%B4me%20f%C3%A9d%C3%A9ral%20de%20chimiste%20en%20denr%C3%A9es%20alimentaires.md) | Ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en denrées alimentaires |  | 1991-05-15 | 2002-05-01 ([RO 2002 681](https://fedlex.data.admin.ch/eli/oc/2002/137)) |
