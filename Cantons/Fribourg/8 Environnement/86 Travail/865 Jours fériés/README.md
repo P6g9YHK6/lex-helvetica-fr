@@ -1,0 +1,11 @@
+# 📂 FR 865: Jours fériés
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [865.51](865.51%20Arr%C3%AAt%C3%A9%20concernant%20la%20c%C3%A9l%C3%A9bration%20de%20la%20F%C3%AAte%20f%C3%A9d%C3%A9rale%20d%27actions%20de%20gr%C3%A2ces.md) | Arrêté concernant la célébration de la Fête fédérale d'actions de grâces |  | 1930-09-06 | 1930-09-06 ([FR BL/AGS 1930 f 64 / d 66](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11349/pdf_file)) |
