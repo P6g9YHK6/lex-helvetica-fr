@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [451.113](451.113%20D%C3%A9cision%20concernant%20la%20protection%20de%20G%C3%A9ronde%2C%20de%20Plantzette%2C%20de%20l%27Ancien-Sierre%20et%20de%20Rawyre.md) | Décision concernant la protection de Géronde, de Plantzette, de l'Ancien-Sierre et de Rawyre |  | 1959-04-07 | 1959-04-07 |
 | [451.114](451.114%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20for%C3%AAt%20et%20du%20site%20de%20Derborence.md) | Décision concernant la protection de la forêt et du site de Derborence |  | 1961-03-30 | 1961-03-30 |
 | [451.115](451.115%20D%C3%A9cision%20concernant%20la%20protection%20du%20site%20de%20la%20colline%20de%20Rarogne.md) | Décision concernant la protection du site de la colline de Rarogne |  | 1963-10-18 | 1963-10-18 |
+| [451.116](451.116%20D%C3%A9cision%20concernant%20la%20protection%20du%20site%20de%20la%20chapelle%20de%20Bettmeralp.md) | Décision concernant la protection du site de la chapelle de Bettmeralp |  | 1970-06-17 | 1970-06-17 |
 | [451.313](451.313%20D%C3%A9cision%20concernant%20la%20protection%20de%20l%27adonis%20du%20printemps%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Décision concernant la protection de l'adonis du printemps sur le territoire de la commune de Tourtemagne |  | 1944-04-16 | 1944-04-16 |
 | [451.314](451.314%20D%C3%A9cision%20concernant%20la%20protection%20des%20an%C3%A9mones%20soufr%C3%A9es%20et%20alpines%20et%20des%20gentianes%20de%20toutes%E2%80%A6.md) | Décision concernant la protection des anémones soufrées et alpines et des gentianes de toutes espèces dans la région désignée ci-après, sur territoire des communes de Lens, Chermignon, Montana, Randogne et Icogne |  | 1959-03-22 | 1959-03-22 |
 | [451.320](451.320%20D%C3%A9cision%20concernant%20la%20protection%20des%20marais%20de%20Poutafontanaz.md) | Décision concernant la protection des marais de Poutafontanaz |  | 1959-06-09 | 1959-06-09 |
