@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
+![Actes: 90](https://img.shields.io/badge/Actes-90-A3261F)
 
 ## Actes
 
@@ -68,6 +68,7 @@
 | [0.748.127.196.81](0.748.127.196.81%20Accord%20avec%20la%20R%C3%A9publique%20du%20S%C3%A9n%C3%A9gal%20relatif%20aux%20transports%20a%C3%A9riens%20%281963%29.md) | Accord du 23 janvier 1963 entre la Confédération Suisse et la République du Sénégal relatif aux transports aériens |  | 1964-09-07 | 1983-10-12 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.196.91](0.748.127.196.91%20Accord%20avec%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281992%29.md) | Accord du 4 décembre 1992 entre la Confédération suisse et la République de Slovénie relatif au trafic aérien de lignes (avec annexe) |  | 1997-03-25 | 1997-03-25 ([RO 2002 2517](https://fedlex.data.admin.ch/eli/oc/2002/340)) |
 | [0.748.127.196.98](0.748.127.196.98%20Accord%20avec%20la%20R%C3%A9publique%20du%20Soudan%20relatif%20aux%20services%20a%C3%A9riens%20entre%20leurs%20territoires%E2%80%A6%20%281963%29.md) | Accord du 18 février 1963 entre la Confédération suisse et la République du Soudan relatif aux services aériens entre leurs territoires respectifs et au-delà |  | 1964-09-21 | 1983-04-04 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
+| [0.748.127.197.12](0.748.127.197.12%20Accord%20avec%20Sri%20Lanka%20relatif%20aux%20transports%20a%C3%A9riens%20%281966%29.md) | Accord du 19 mai 1966 entre la Suisse et Sri Lanka relatif aux transports aériens (avec annexe) |  | 1967-06-01 | 1997-07-21 ([RO 2002 2588](https://fedlex.data.admin.ch/eli/oc/2002/351)) |
 | [0.748.127.197.14](0.748.127.197.14%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20Su%C3%A8de%20%281950%29.md) | Accord du 18 octobre 1950 relatif aux services aériens entre la Suisse et la Suède (avec annexe) |  | 1951-05-16 | 1997-02-12 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.41](0.748.127.197.41%20Accord%20provisoire%20sur%20les%20lignes%20a%C3%A9riennes%20avec%20la%20Tch%C3%A9coslovaquie%20%281947%29.md) | Accord provisoire du 10 septembre 1947 sur les lignes aériennes entre la Suisse et la Tchécoslovaquie |  | 1948-04-14 | 1997-04-04 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.43](0.748.127.197.43%20Accord%20avec%20la%20R%C3%A9publique%20tch%C3%A8que%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281996%29.md) | Accord du 17 juillet 1996 entre la Confédération suisse et la République tchèque relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-04 | 1997-04-04 ([RO 2000 2267](https://fedlex.data.admin.ch/eli/oc/2000/359)) |
