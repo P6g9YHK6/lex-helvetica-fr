@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [432.11.1](432.11.1%20R%C3%A8glement%20pour%20les%20Archives%20cantonales%20vaudoises%20%28RACV%29.md) | Règlement pour les Archives cantonales vaudoises | RACV | 2005-01-01 | 2005-01-01 |
 | [432.11.1.1](432.11.1.1%20Arr%C3%AAt%C3%A9%20ordonnant%20la%20remise%20aux%20Archives%20cantonales%20des%20anciens%20registres%20et%20autres%20documents%E2%80%A6%20%28AACVar%29.md) | Arrêté ordonnant la remise aux Archives cantonales des anciens registres et autres documents du gouvernement antérieurs à 1803 | AACVar | 1946-01-22 | 1946-01-22 |
 | [432.11.1.2](432.11.1.2%20Arr%C3%AAt%C3%A9%20ordonnant%20la%20remise%20aux%20Archives%20cantonales%20des%20anciens%20plans%20cadastraux%20et%20terriers%20%28AACVap%29.md) | Arrêté ordonnant la remise aux Archives cantonales des anciens plans cadastraux et terriers | AACVap | 2001-08-13 | 2001-08-13 |
 | [432.15.1](432.15.1%20R%C3%A8glement%20interdisant%20l%27%C3%A9limination%20de%20documents%20%28RED%29.md) | Règlement interdisant l'élimination de documents | RED | 2001-08-13 | 2001-08-13 |
