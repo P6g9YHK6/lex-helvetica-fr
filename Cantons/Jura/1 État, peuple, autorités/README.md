@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
+![Actes: 82](https://img.shields.io/badge/Actes-82-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [10](10%20Constitution%20et%20autres%20actes%20fondamentaux/) | Constitution et autres actes fondamentaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="10%20Constitution%20et%20autres%20actes%20fondamentaux/105.1%20Arr%C3%AAt%C3%A9%20proclamant%20la%20Nouvelle%20Rauracienne%20hymne%20officiel%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md">105.1</a> Arrêté proclamant la Nouvelle Rauracienne hymne officiel de la République et Canton du Jura</details> |
 | [11](11%20Trait%C3%A9s%2C%20concordats%20et%20conventions/) | Traités, concordats et conventions | <details><summary>1 actes, voir le contenu</summary>📄 <a href="11%20Trait%C3%A9s%2C%20concordats%20et%20conventions/111.1%20Loi%20sur%20l%E2%80%99approbation%20des%20trait%C3%A9s%2C%20concordats%20et%20autres%20conventions.md">111.1</a> Loi sur l’approbation des traités, concordats et autres conventions</details> |
 | [13](13%20Population%20et%20territoire/) | Population et territoire | <details><summary>3 actes, voir le contenu</summary>📂 <a href="13%20Population%20et%20territoire/131%20Recensement%20et%20statistique%20annuelle%20de%20la%20population/">131</a> Recensement et statistique annuelle de la population (1)<br>📂 <a href="13%20Population%20et%20territoire/132%20Territoire%20cantonal/">132</a> Territoire cantonal (2)</details> |
 | [14](14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/) | Droit de cité, établissement, séjour | <details><summary>9 actes, voir le contenu</summary>📂 <a href="14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/141%20Droit%20de%20cit%C3%A9/">141</a> Droit de cité (2)<br>📂 <a href="14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/142%20Etablissement%20et%20s%C3%A9jour/">142</a> Etablissement et séjour (4)<br>📂 <a href="14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/143%20Papiers%20d%27identit%C3%A9%2C%20l%C3%A9galisation%20des%20signatures/">143</a> Papiers d&#x27;identité, légalisation des signatures (3)</details> |
