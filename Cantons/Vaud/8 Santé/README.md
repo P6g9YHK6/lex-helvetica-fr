@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [80](80%20Sant%C3%A9/) | Santé | <details><summary>12 actes, voir le contenu</summary>📂 <a href="80%20Sant%C3%A9/800%20Organisation%20de%20la%20sant%C3%A9/">800</a> Organisation de la santé (1)<br>📂 <a href="80%20Sant%C3%A9/810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/">810</a> Établissements sanitaires et apparentés (9)<br>📂 <a href="80%20Sant%C3%A9/814%20Protection%20de%20l%27%C3%A9quilibre%20%C3%A9cologique/">814</a> Protection de l&#x27;équilibre écologique (1)<br>📂 <a href="80%20Sant%C3%A9/818%20Lutte%20contre%20les%20maladies/">818</a> Lutte contre les maladies (1)</details> |
+| [80](80%20Sant%C3%A9/) | Santé | <details><summary>13 actes, voir le contenu</summary>📂 <a href="80%20Sant%C3%A9/800%20Organisation%20de%20la%20sant%C3%A9/">800</a> Organisation de la santé (1)<br>📂 <a href="80%20Sant%C3%A9/810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/">810</a> Établissements sanitaires et apparentés (9)<br>📂 <a href="80%20Sant%C3%A9/814%20Protection%20de%20l%27%C3%A9quilibre%20%C3%A9cologique/">814</a> Protection de l&#x27;équilibre écologique (2)<br>📂 <a href="80%20Sant%C3%A9/818%20Lutte%20contre%20les%20maladies/">818</a> Lutte contre les maladies (1)</details> |
 | [82](82%20Travail/) | Travail | <details><summary>1 actes, voir le contenu</summary>📂 <a href="82%20Travail/823%20March%C3%A9%20du%20travail/">823</a> Marché du travail (1)</details> |
 | [83](83%20Assurances%20Sociales/) | Assurances Sociales | <details><summary>4 actes, voir le contenu</summary>📂 <a href="83%20Assurances%20Sociales/831%20AVS-AI-Pr%C3%A9voyance%20professionnelle/">831</a> AVS / AI / Prévoyance professionnelle (1)<br>📂 <a href="83%20Assurances%20Sociales/836%20Allocations%20familiales/">836</a> Allocations familiales (3)</details> |
 | [85](85%20Action%20Sociale/) | Action Sociale | <details><summary>9 actes, voir le contenu</summary>📂 <a href="85%20Action%20Sociale/850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/">850</a> Action sociale en général (9)</details> |
