@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Domaines
 
@@ -52,6 +52,7 @@
 | [0.142.116.364](0.142.116.364%20%C3%89change%20de%20notes%20avec%20les%20Pays-Bas%20relatif%20%C3%A0%20l%27autorisation%20d%27%C3%A9tablissement%20accord%C3%A9e%E2%80%A6%20%281935%29.md) | Échange de notes du 16 février 1935 entre la Suisse et les Pays-Bas relatif à l'autorisation d'établissement accordée aux ressortissants des deux États ayant cinq années de résidence régulière et ininterrompue sur le territoire de l'autre État |  | 1935-02-16 | 1935-02-16 ([RO 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.369](0.142.116.369%20Convention%20avec%20les%20Pays-Bas%20relative%20%C3%A0%20la%20reprise%20r%C3%A9ciproque%20des%20ressortissants%20des%20deux%20%C3%89tats%20%281910%29.md) | Convention du 7 mai 1910 entre la Suisse et les Pays-Bas relative à la reprise réciproque des ressortissants des deux États |  | 1912-01-03 | 1912-01-03 ([RO 28 38](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.631](0.142.116.631%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Roumanie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 19 juillet 1933 entre la Suisse et la Roumanie (avec prot. de signature) |  | 1934-08-25 | 1934-08-25 ([RO 50 638](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
+| [0.142.117.147](0.142.117.147%20Arrangement%20avec%20la%20Su%C3%A8de%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20%281948%29.md) | Arrangement du 16 mars 1948 entre la Suisse et la Suède relatif à l'admission de stagiaires |  | 1948-03-16 | 1948-03-16 ([RO 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20de%20la%20Syrie%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance de la Syrie |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.117.631](0.142.117.631%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20Turquie%20%281925%29.md) | Traité d'amitié du 19 septembre 1925 entre la Suisse et la Turquie |  | 1927-04-23 | 1927-04-23 ([RO 43 106](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Turquie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 13 décembre 1930 entre la Suisse et la Turquie (avec prot. de signature) |  | 1932-04-16 | 1932-04-16 ([RO 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
