@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [172.220](172.220%20Rapports%20de%20travail/) | Rapports de travail | <details><summary>1 actes, voir le contenu</summary>📄 <a href="172.220%20Rapports%20de%20travail/172.220.1%20Loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28LPers%29.md">172.220.1</a> Loi du 24 mars 2000 sur le personnel de la Confédération (LPers)</details> |
+| [172.220](172.220%20Rapports%20de%20travail/) | Rapports de travail | <details><summary>2 actes, voir le contenu</summary>📄 <a href="172.220%20Rapports%20de%20travail/172.220.1%20Loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28LPers%29.md">172.220.1</a> Loi du 24 mars 2000 sur le personnel de la Confédération (LPers)<br>📄 <a href="172.220%20Rapports%20de%20travail/172.220.11%20Ordonnance-cadre%20relative%20%C3%A0%20la%20loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28Ordonnance-cadre%20LPers%29.md">172.220.11</a> Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)</details> |
 | [172.222](172.222%20Caisses%20d%27assurance/) | Caisses d'assurance | <details><summary>2 actes, voir le contenu</summary>📄 <a href="172.222%20Caisses%20d%27assurance/172.222.1%20Ordonnance%20r%C3%A9gissant%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28Statuts%20de%20la%20CFP%29.md">172.222.1</a> Ordonnance du 24 août 1994 régissant la Caisse fédérale de pensions (Statuts de la CFP)<br>📄 <a href="172.222%20Caisses%20d%27assurance/172.222.11%20Ordonnance%20sur%20l%27ex%C3%A9cution%20des%20statuts%20de%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28O%20sur%20la%20CFP%29.md">172.222.11</a> Ordonnance du 21 décembre 1994 sur l&#x27;exécution des statuts de la Caisse fédérale de pensions (O sur la CFP)</details> |
 
 ## Actes
