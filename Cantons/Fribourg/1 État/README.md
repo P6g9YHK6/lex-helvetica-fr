@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [11](11%20Peuple%20et%20Territoire/) | Peuple et Territoire | <details><summary>1 actes, voir le contenu</summary>📂 <a href="11%20Peuple%20et%20Territoire/113%20Armoiries/">113</a> Armoiries (1)</details> |
-| [12](12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/) | Autorités Cantonales et Administration | <details><summary>8 actes, voir le contenu</summary>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/126%20Emoluments/">126</a> Emoluments (2)<br>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/129%20Dispositions%20diverses/">129</a> Dispositions diverses (6)</details> |
+| [12](12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/) | Autorités Cantonales et Administration | <details><summary>9 actes, voir le contenu</summary>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/126%20Emoluments/">126</a> Emoluments (3)<br>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/129%20Dispositions%20diverses/">129</a> Dispositions diverses (6)</details> |
 | [19](19%20Rapports%20%C3%89GLISES-%C3%89TAT/) | Rapports ÉGLISES-ÉTAT | <details><summary>2 actes, voir le contenu</summary>📂 <a href="19%20Rapports%20%C3%89GLISES-%C3%89TAT/191%20Eglise%20catholique%20romaine/">191</a> Eglise catholique romaine (1)<br>📂 <a href="19%20Rapports%20%C3%89GLISES-%C3%89TAT/192%20Eglise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e/">192</a> Eglise évangélique réformée (1)</details> |
