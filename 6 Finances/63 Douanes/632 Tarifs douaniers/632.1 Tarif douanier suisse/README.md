@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,4 +11,5 @@
 | [632.104](632.104%20Ordonnance%20concernant%20la%20mise%20en%20vigueur%20de%20taux%20du%20droit%20de%20douane%20du%20tarif%20g%C3%A9n%C3%A9ral%20convenus%20dans%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant la mise en vigueur de taux du droit de douane du tarif général convenus dans le cadre de l'accord OMC |  | 1999-01-01 | 1999-01-01 ([RO 1999 319](https://fedlex.data.admin.ch/eli/oc/1999/37)) |
 | [632.111.722](632.111.722%20Ordonnance%20concernant%20le%20calcul%20des%20%C3%A9l%C3%A9ments%20mobiles%20applicables%20%C3%A0%20l%27importation%20de%20produits%E2%80%A6.md) | Ordonnance du 18 octobre 1995 concernant le calcul des éléments mobiles applicables à l'importation de produits agricoles transformés |  | 1995-11-01 | 1999-07-01 ([RO 1999 1514](https://fedlex.data.admin.ch/eli/oc/1999/226)) |
 | [632.111.723](632.111.723%20Ordonnance%20r%C3%A9glant%20les%20contributions%20%C3%A0%20l%27exportation%20de%20produits%20agricoles%20transform%C3%A9s.md) | Ordonnance du 18 octobre 1995 réglant les contributions à l'exportation de produits agricoles transformés |  | 1995-11-01 | 1999-07-01 ([RO 1999 1717](https://fedlex.data.admin.ch/eli/oc/1999/267)) |
+| [632.111.723.1](632.111.723.1%20Ordonnance%20sur%20les%20taux%20des%20contributions%20%C3%A0%20l%27exportation%20de%20produits%20agricoles%20de%20base.md) | Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base |  | 1995-11-01 | 2000-01-01 ([RO 1999 3133](https://fedlex.data.admin.ch/eli/oc/1999/476)) |
 | [632.13](632.13%20Ordonnance%20sur%20la%20tare.md) | Ordonnance du 4 novembre 1987 sur la tare |  | 1988-01-01 | 1999-07-01 ([RO 1999 1514](https://fedlex.data.admin.ch/eli/oc/1999/226)) |
