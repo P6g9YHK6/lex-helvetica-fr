@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.632.401.01](0.632.401.01%20Protocole%20additionnel%20%C3%A0%20l%27Accord%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%E2%80%A6%20%28avec%20prot.%20n%C2%B0%206%20et%20d%C3%A9cl.%29.md) | Protocole additionnel du 12 juillet 1989 à l'Accord entre la Confédération suisse et la Communauté économique européenne, visant à éliminer et à prévenir les restrictions quantitatives à l'exportation ou mesures d'effet équivalent (avec prot. n° 6 et décl.) |  | 1990-07-04 | 1990-07-04 ([RO 1990 1343](https://fedlex.data.admin.ch/eli/oc/1990/1343_1343_1343)) |
 | [0.632.401.1](0.632.401.1%20Protocole%20no%201%20concernant%20le%20r%C3%A9gime%20applicable%20%C3%A0%20certains%20produits%20%281972%29.md) | Protocole n<sup>o</sup> 1 du 22 Juillet 1972 concernant le régime applicable à certains produits |  | 1973-01-01 | 1982-01-01 ([RO 1982 1493](https://fedlex.data.admin.ch/eli/oc/1982/1493_1493_1493)) |
 | [0.632.401.21](0.632.401.21%20Accord%20sous%20forme%20d%27%C3%A9change%20de%20lettres%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20relatif%E2%80%A6%20%281985%29.md) | Accord sous forme d'échange de lettres du 18 novembre 1985 entre la Confédération suisse et la Communauté économique européenne relatif au régime des échanges concernant les soupes, sauces et condiments |  | 1986-01-01 | 1986-01-01 ([RO 1986 108](https://fedlex.data.admin.ch/eli/oc/1986/108_108_108)) |
 | [0.632.401.6](0.632.401.6%20Accord%20additionnel%20sur%20la%20validit%C3%A9%20pour%20la%20Principaut%C3%A9%20de%20Liechtenstein%20de%20l%27accord%E2%80%A6%20%281972%29.md) | Accord additionnel du 22 juillet 1972 sur la validité pour la Principauté de Liechtenstein de l'accord entre la Communauté économique européenne et la Confédération suisse du 22 juillet 1972 |  | 1973-01-01 | 1975-05-29 ([RO 1975 1441](https://fedlex.data.admin.ch/eli/oc/1975/1441_1441_1441)) |
