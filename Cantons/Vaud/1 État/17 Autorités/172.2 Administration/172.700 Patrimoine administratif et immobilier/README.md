@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [172.73.1](172.73.1%20R%C3%A8glement%20d%27utilisation%20de%20l%27amphith%C3%A9%C3%A2tre%20d%27Avenches%20%28RUAA%29.md) | Règlement d'utilisation de l'amphithéâtre d'Avenches | RUAA | 1995-12-20 | 1995-12-20 |
 | [172.751](172.751%20D%C3%A9cret%20cr%C3%A9ant%20un%20fonds%20de%20roulement%20-%20%C2%ABV%C3%A9hicules%20%C3%A0%20moteur%20de%20l%27administration%20cantonale%C2%BB%20%28DF-VMA%29.md) | Décret créant un fonds de roulement: «Véhicules à moteur de l'administration cantonale» | DF-VMA | 1993-01-29 | 1993-01-29 |
 | [172.752](172.752%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20%C2%ABV%C3%A9hicules%20lourds%20et%20sp%C3%A9ciaux%20de%20l%27Administration%E2%80%A6%20%28DVLA%29.md) | Décret créant le compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics» | DVLA | 1988-01-26 | 1988-01-26 |
 | [172.753](172.753%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20Mat%C3%A9riel%20d%27entretien%20des%20routes%20nationales%20%28DCSRN%29.md) | Décret créant le compte spécial intitulé "Matériel d'entretien des routes nationales" | DCSRN | 1989-02-03 | 1989-02-03 |
