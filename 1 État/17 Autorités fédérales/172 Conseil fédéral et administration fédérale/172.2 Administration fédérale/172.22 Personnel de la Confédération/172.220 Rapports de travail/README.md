@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [172.220.111.6](172.220.111.6%20Ordonnance%20concernant%20les%20employ%C3%A9s%20nomm%C3%A9s%20pour%20une%20dur%C3%A9e%E2%80%A6%20%28Ordonnance%20sur%20la%20dur%C3%A9e%20de%20fonction%29.md) | Ordonnance du 17 octobre 2001 concernant les employés nommés pour une durée de fonction (Ordonnance sur la durée de fonction) |  | 2002-01-01 | 2003-11-01 ([RO 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
 | [172.220.111.7](172.220.111.7%20Ordonnance%20sur%20le%20personnel%20des%20services%20de%20nettoyage.md) | Ordonnance sur le personnel des services de nettoyage |  | 2002-01-01 | 2002-01-01 ([RO 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.71](172.220.111.71%20Ordonnance%20du%20DFF%20sur%20l%E2%80%99%C3%A9valuation%20personnelle%20et%20le%20salaire%20du%20personnel%20des%20services%20de%20nettoyage%E2%80%A6.md) | Ordonnance du DFF sur l’évaluation personnelle et le salaire du personnel des services de nettoyage (Ordonnance du DFF sur le personnel des services de nettoyage) |  | 2002-07-01 | 2002-07-01 ([RO 2002 1760](https://fedlex.data.admin.ch/eli/oc/2002/265)) |
-| [172.220.111.8](172.220.111.8%20Ordonnance%20concernant%20le%20versement%20d%27une%20allocation%20unique%20au%20personnel%20de%20l%27Administration%20g%C3%A9n%C3%A9rale%E2%80%A6%20%282001%29.md) | Ordonnance du 7 décembre 2001 concernant le versement d'une allocation unique au personnel de l'Administration générale de la Confédération en 2002 |  | 2002-01-01 | - |
 | [172.220.111.8](172.220.111.8%20Ordonnance%20concernant%20les%20allocations%20uniques%20vers%C3%A9es%20au%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20en%202005%E2%80%A6.md) | Ordonnance concernant les allocations uniques versées au personnel de la Confédération en 2005 et en 2006 |  | 2005-01-01 | 2005-01-01 ([RO 2004 5261](https://fedlex.data.admin.ch/eli/oc/2004/808)) |
 | [172.220.111.82](172.220.111.82%20Ordonnance%20concernant%20le%20versement%20d%27une%20allocation%20unique%20au%20personnel%20du%20domaine%20des%20EPF%20en%202002.md) | Ordonnance du 24 janvier 2002 concernant le versement d'une allocation unique au personnel du domaine des EPF en 2002 |  | 2002-03-01 | 2002-03-01 ([RO 2002 361](https://fedlex.data.admin.ch/eli/oc/2002/80)) |
 | [172.220.112](172.220.112%20Ordonnance%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20pour%E2%80%A6.md) | Ordonnance du 20 décembre 2000 concernant l'entrée en vigueur de la loi sur le personnel de la Confédération pour les CFF et le maintien en vigueur de certains actes législatifs (Ordonnance concernant la mise en vigueur de la LPers pour les CFF) |  | 2001-01-01 | 2001-01-01 ([RO 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
