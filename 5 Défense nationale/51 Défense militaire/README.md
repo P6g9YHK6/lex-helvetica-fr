@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Domaines
 
@@ -12,5 +12,5 @@
 | [511](511%20Obligations%20militaires/) | Obligations militaires | <details><summary>2 actes, voir le contenu</summary>📂 <a href="511%20Obligations%20militaires/511.1%20Recrutement/">511.1</a> Recrutement (1)<br>📂 <a href="511%20Obligations%20militaires/511.2%20Contr%C3%B4les/">511.2</a> Contrôles (1)</details> |
 | [512](512%20Instruction%20militaire/) | Instruction militaire | <details><summary>5 actes, voir le contenu</summary>📂 <a href="512%20Instruction%20militaire/512.2%20Dur%C3%A9e%20de%20l%27obligation%20et%20des%20services/">512.2</a> Durée de l&#x27;obligation et des services. Mutations (2)<br>📂 <a href="512%20Instruction%20militaire/512.3%20Activit%C3%A9s%20hors%20du%20service/">512.3</a> Activités hors du service (3)</details> |
 | [513](513%20Organisation%20de%20l%27arm%C3%A9e/) | Organisation de l'armée | <details><summary>6 actes, voir le contenu</summary>📂 <a href="513%20Organisation%20de%20l%27arm%C3%A9e/513.2%20Armes/">513.2</a> Armes (1)<br>📂 <a href="513%20Organisation%20de%20l%27arm%C3%A9e/513.5%20Service%20de%20la%20Croix-Rouge/">513.5</a> Service de la Croix-Rouge (2)<br>📂 <a href="513%20Organisation%20de%20l%27arm%C3%A9e/513.7%20Recours%20%C3%A0%20la%20troupe%20dans%20des%20actions%20civiles/">513.7</a> Recours à la troupe dans des actions civiles (3)</details> |
-| [514](514%20%C3%89quipement%20militaire/) | Équipement militaire | <details><summary>8 actes, voir le contenu</summary>📂 <a href="514%20%C3%89quipement%20militaire/514.4%20Animaux/">514.4</a> Animaux (1)<br>📂 <a href="514%20%C3%89quipement%20militaire/514.5%20Mat%C3%A9riel%20de%20guerre%2C%20armes%20et%20munitions/">514.5</a> Matériel de guerre, armes et munitions (7)</details> |
+| [514](514%20%C3%89quipement%20militaire/) | Équipement militaire | <details><summary>9 actes, voir le contenu</summary>📂 <a href="514%20%C3%89quipement%20militaire/514.4%20Animaux/">514.4</a> Animaux (2)<br>📂 <a href="514%20%C3%89quipement%20militaire/514.5%20Mat%C3%A9riel%20de%20guerre%2C%20armes%20et%20munitions/">514.5</a> Matériel de guerre, armes et munitions (7)</details> |
 | [518](518%20Protection%20des%20victimes%20de%20la%20guerre/) | Protection des victimes de la guerre | <details><summary>2 actes, voir le contenu</summary>📄 <a href="518%20Protection%20des%20victimes%20de%20la%20guerre/518.0%20Arr%C3%AAt%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral%20concernant%20l%27application%20des%20conventions%20de%20Gen%C3%A8ve%20dans%20l%27arm%C3%A9e.md">518.0</a> Arrêté du Conseil fédéral du 29 août 1952 concernant l&#x27;application des conventions de Genève dans l&#x27;armée<br>📄 <a href="518%20Protection%20des%20victimes%20de%20la%20guerre/518.52%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20les%20Protocoles%20additionnels%20aux%20conventions%20de%20Gen%C3%A8ve.md">518.52</a> Arrêté fédéral du 9 octobre 1981 concernant les Protocoles additionnels aux conventions de Genève</details> |
