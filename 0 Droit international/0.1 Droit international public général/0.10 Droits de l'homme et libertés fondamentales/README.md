@@ -1,0 +1,11 @@
+# 📂 RS 0.10: Droits de l'homme et libertés fondamentales
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [0.108](0.108%20Convention%20sur%20l%27%C3%A9limination%20de%20toutes%20les%20formes%20de%20discrimination%20%C3%A0%20l%27%C3%A9gard%20des%20femmes%20%281979%29.md) | Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes |  | 1997-04-26 | 1997-04-26 ([RO 1999 1579](https://fedlex.data.admin.ch/eli/oc/1999/239)) |
