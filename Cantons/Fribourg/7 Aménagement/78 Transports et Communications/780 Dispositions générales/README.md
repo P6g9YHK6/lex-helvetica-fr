@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [780.1](780.1%20Loi%20sur%20les%20transports%20%28LTr%29.md) | Loi sur les transports | LTr | 1996-07-01 | 2002-01-01 |
-| [780.11](780.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20transports%20%28RTr%29.md) | Règlement d’exécution de la loi sur les transports | RTr | 1997-01-01 | 2000-01-01 |
+| [780.11](780.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20transports%20%28RTr%29.md) | Règlement d’exécution de la loi sur les transports | RTr | 1997-01-01 | 2002-03-01 ([FR 2002_024](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1435/pdf_file)) |
