@@ -1,0 +1,11 @@
+# 📂 FR 821.30: Dispositions générales
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [821.30.16](821.30.16%20Ordonnance%20fixant%20le%20tarif%20des%20frais%20du%20Service%20de%20la%20s%C3%A9curit%C3%A9%20alimentaire%20et%20des%20affaires%E2%80%A6%20%28OFSAAV%29.md) | Ordonnance fixant le tarif des frais du Service de la sécurité alimentaire et des affaires vétérinaires | OFSAAV | 1996-01-01 | 1996-01-01 |
