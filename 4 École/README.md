@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [41](41%20%C3%89cole/) | École | <details><summary>7 actes, voir le contenu</summary>📂 <a href="41%20%C3%89cole/411%20%C3%89cole%20primaire/">411</a> École primaire (1)<br>📂 <a href="41%20%C3%89cole/412%20Formation%20professionnelle/">412</a> Formation professionnelle (1)<br>📂 <a href="41%20%C3%89cole/414%20Haute%20%C3%A9cole/">414</a> Haute école (4)<br>📂 <a href="41%20%C3%89cole/418%20Diffusion%20de%20la%20formation%20suisse%20%C3%A0%20l%27%C3%A9tranger/">418</a> Diffusion de la formation suisse à l&#x27;étranger (1)</details> |
+| [42](42%20Science%20et%20recherche/) | Science et recherche | <details><summary>1 actes, voir le contenu</summary>📂 <a href="42%20Science%20et%20recherche/424%20Recherche%20nucl%C3%A9aire/">424</a> Recherche nucléaire (1)</details> |
 | [45](45%20Protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20animaux/) | Protection de la nature, du paysage et des animaux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="45%20Protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20animaux/451.41%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20deux%20conventions%20de%20l%27UNESCO%20en%20mati%C3%A8re%20de%20protection%20du%20patrimoine%E2%80%A6.md">451.41</a> Arrêté fédéral du 19 juin 1975 approuvant deux conventions de l&#x27;UNESCO en matière de protection du patrimoine culturel et naturel et de conservation des zones humides<br>📄 <a href="45%20Protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20animaux/451.46%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20Convention%20sur%20la%20conservation%20des%20esp%C3%A8ces%20migratrices%20appartenant%E2%80%A6.md">451.46</a> Arrêté fédéral du 14 décembre 1994 concernant la Convention sur la conservation des espèces migratrices appartenant à la faune sauvage</details> |
