@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [701.411](701.411%20D%C3%A9cret%20sur%20le%20plan%20directeur%20cantonal%20%28DPDC%29.md) | Décret sur le plan directeur cantonal | DPDC | 1984-05-04 | 1984-05-04 |
+| [701.412](701.412%20D%C3%A9cret%20portant%20adoption%20du%20plan%20directeur%20cantonal%20%28DAPDC%29.md) | Décret portant adoption du plan directeur cantonal | DAPDC | 1987-12-01 | 1987-12-01 |
 | [701.441](701.441%20D%C3%A9cret%20instituant%20une%20aide%20aux%20communes%20%C3%A9tablissant%20des%20plans%20directeurs%20d%27am%C3%A9nagement%20r%C3%A9gional%20%28DACPD%29.md) | Décret instituant une aide aux communes établissant des plans directeurs d'aménagement régional | DACPD | 1983-01-01 | 1983-01-01 |
