@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [A 1 01](A%201%2001%20Acte%20d%E2%80%99union%20de%20la%20R%C3%A9publique%20de%20Gen%C3%A8ve%20%C3%A0%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%28AcU-GE-CH%29.md) | Acte d’union de la République de Genève à la Confédération suisse | AcU-GE-CH | 1815-05-19 | 1815-05-19 |
 | [A 1 02](A%201%2002%20Trait%C3%A9%20entre%20Sa%20Majest%C3%A9%20tr%C3%A8s%20chrestienne%20et%20la%20Republique%20de%20Geneve%20%28Tr-F-GE%29.md) | Traité entre Sa Majesté très chrestienne et la Republique de Geneve | Tr-F-GE | 1749-08-15 | 1749-08-15 |
+| [A 1 03](A%201%2003%20Extrait%20du%20Proc%C3%A8s-verbal%20de%20la%20d%C3%A9limitation%20entre%20le%20territoire%20du%20royaume%20de%20France%E2%80%A6%20%28PVDT-F-GE%29.md) | Extrait du Procès-verbal de la délimitation entre le territoire du royaume de France et celui du canton de Genève | PVDT-F-GE | 1825-07-20 | 1825-07-20 |
 | [A 1 04](A%201%2004%20Extrait%20du%20Proc%C3%A8s-verbal%20de%20d%C3%A9limitation%20du%20territoire%20de%20C%C3%A9ligny%20%28PVDT-C%C3%A9l%29.md) | Extrait du Procès-verbal de délimitation du territoire de Céligny | PVDT-Cél | 1726-10-05 | 1726-10-05 |
 | [A 1 05](A%201%2005%20Protocole%20du%20Congr%C3%A8s%20de%20Vienne%20%28territoire%20c%C3%A9d%C3%A9%20au%20canton%20de%20Gen%C3%A8ve%2C%20PCVienne-1%29.md) | Protocole du Congrès de Vienne (territoire cédé au canton de Genève) | PCVienne-1 | 1815-03-29 | 1815-03-29 |
 | [A 1 06](A%201%2006%20Protocole%20du%20Congr%C3%A8s%20de%20Vienne%20%28relatif%20%C3%A0%20la%20neutralisation%20du%20Chablais%20et%20du%20Faucigny%29%20%28PCVienne-2%29.md) | Protocole du Congrès de Vienne (relatif à la neutralisation du Chablais et du Faucigny) | PCVienne-2 | 1815-03-29 | 1815-03-29 |
