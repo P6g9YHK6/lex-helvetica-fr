@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20peaux%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des peaux (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 470](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20os%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des os (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 477](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.271](0.946.291.271%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20alg%C3%A9rienne%20d%C3%A9mocratique%20et%20populaire%20%28avec%20listes%29.md) | Accord commercial du 5 juillet 1963 entre la Confédération suisse et la République algérienne démocratique et populaire (avec listes) |  | 1963-07-01 | 1963-07-01 ([RO 1990 248](https://fedlex.data.admin.ch/eli/oc/1990/248_248_248)) |
 | [0.946.291.362.1](0.946.291.362.1%20R%C3%A8glement%20de%20proc%C3%A9dure%20de%20la%20commission%20d%27arbitrage%20pour%20la%20liquidation%20de%20l%27ancien%20clearing%E2%80%A6%20%281958%29.md) | Règlement de procédure du 27 juin 1958 de la commission d'arbitrage pour la liquidation de l'ancien clearing germano-suisse |  | 1958-09-01 | 1958-09-01 ([RO 1958 690](https://fedlex.data.admin.ch/eli/oc/1958/660_690_689)) |
 | [0.946.291.363](0.946.291.363%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20p%C3%A9r%C3%A9quation%20des%20charges%20en%20Allemagne%20%281952%29.md) | Accord du 26 août 1952 entre la Confédération suisse et la République fédérale d'Allemagne sur la péréquation des charges en Allemagne |  | 1953-03-19 | 1953-03-19 ([RO 1953 134](https://fedlex.data.admin.ch/eli/oc/1953/134_134_134)) |
 | [0.946.291.364](0.946.291.364%20Accord%20sur%20les%20dettes%20ext%C3%A9rieures%20allemandes%20%281953%29.md) | Accord du 27 février 1953 sur les dettes extérieures allemandes |  | 1953-12-31 | 1953-12-31 ([RO 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
