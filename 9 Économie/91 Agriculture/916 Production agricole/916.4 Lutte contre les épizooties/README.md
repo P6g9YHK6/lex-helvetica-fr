@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2001-01-01 ([RO 2001 259](https://fedlex.data.admin.ch/eli/oc/2001/53)) |
 | [916.405.4](916.405.4%20Ordonnance%20sur%20l%27aide%20au%20Service%20consultatif%20et%20sanitaire%20en%20mati%C3%A8re%20d%27%C3%A9levage%20de%20petits%E2%80%A6%20%28OSSPR%29.md) | Ordonnance du 13 janvier 1999 sur l'aide au Service consultatif et sanitaire en matière d'élevage de petits ruminants (OSSPR) | OSSPR | 1999-02-01 | 1999-02-01 ([RO 1999 611](https://fedlex.data.admin.ch/eli/oc/1999/90)) |
 | [916.441.22](916.441.22%20Ordonnance%20concernant%20l%27%C3%A9limination%20des%20d%C3%A9chets%20animaux%20%28OELDA%29%20%281993%29.md) | Ordonnance du 3 février 1993 concernant l'élimination des déchets animaux (OELDA) | OELDA | 1993-03-01 | 2001-01-01 ([RO 2001 259](https://fedlex.data.admin.ch/eli/oc/2001/53)) |
+| [916.443.47](916.443.47%20Ordonnance%20de%20l%27OVF%20%281-01%29%20instituant%20des%20mesures%20temporaires%20%C3%A0%20la%20fronti%C3%A8re%20pour%20lutter%20contre%E2%80%A6.md) | Ordonnance de l'OVF (1/01) du 28 mars 2001 instituant des mesures temporaires à la frontière pour lutter contre la fièvre aphteuse |  | 2001-04-02 | 2001-04-02 ([RO 2001 1003](https://fedlex.data.admin.ch/eli/oc/2001/142)) |
