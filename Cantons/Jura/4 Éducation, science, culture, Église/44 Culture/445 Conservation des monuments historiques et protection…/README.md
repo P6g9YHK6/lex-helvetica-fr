@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -10,4 +10,6 @@
 |---|---|---|---|---|
 | [445.11](445.11%20R%C3%A8glement%20concernant%20la%20conservation%20des%20objets%20d%E2%80%99art%20et%20monuments%20historiques.md) | Règlement concernant la conservation des objets d’art et monuments historiques |  | 1979-01-01 | 1979-01-01 |
 | [445.12](445.12%20Ordonnance%20relative%20%C3%A0%20la%20loi%20sur%20la%20conservation%20des%20objets%20d%E2%80%99art%20et%20monuments%20historiques.md) | Ordonnance relative à la loi sur la conservation des objets d’art et monuments historiques |  | 1979-01-01 | 1979-01-01 |
+| [445.2](445.2%20Ordonnance%20sur%20la%20protection%20et%20la%20conservation%20des%20curiosit%C3%A9s%20naturelles%20et%20des%20antiquit%C3%A9s%20dans%E2%80%A6.md) | Ordonnance sur la protection et la conservation des curiosités naturelles et des antiquités dans le canton du Jura |  | 1982-08-01 | 1982-08-01 |
 | [445.4](445.4%20D%C3%A9cret%20sur%20la%20protection%20et%20la%20conservation%20des%20monuments%20et%20objets%20arch%C3%A9ologiques%20%28LPPAP%29.md) | Décret sur la protection et la conservation des monuments et objets archéologiques | LPPAP | 1979-01-01 | 1979-01-01 |
+| [445.42](445.42%20Ordonnance%20concernant%20les%20fouilles%20arch%C3%A9ologiques.md) | Ordonnance concernant les fouilles archéologiques |  | 1982-08-01 | 1982-08-01 |
