@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [0.132.454.1](0.132.454.1%20%C3%89change%20de%20notes-5%20ao%C3%BBt%201937%20concernant%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20italo-suisse%E2%80%A6%20%281936%29.md) | Échange de notes des 10 décembre 1936/5 août 1937 concernant la détermination de la frontière italo-suisse entre le Piz Lad et le Run Do ou Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([RO 1969 1320](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
 | [0.132.454.2](0.132.454.2%20Convention%20avec%20le%20Royaume%20d%27Italie%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20italo-suisse%E2%80%A6%20%281941%29.md) | Convention du 24 juillet 1941 entre la Confédération suisse et le Royaume d'Italie sur la détermination de la frontière italo-suisse entre le Run Do ou Cima Garibaldi et le mont Dolent |  | 1942-09-23 | 1942-09-23 ([RO 58 997](https://fedlex.data.admin.ch/eli/oc/58/995_997_1041)) |
 | [0.132.454.3](0.132.454.3%20Convention%20avec%20le%20Royaume%20d%27Italie%20sur%20l%27entretien%20de%20l%27abornement%20de%20toute%20la%20fronti%C3%A8re%E2%80%A6%20%281941%29.md) | Convention du 24 juillet 1941 entre la Confédération suisse et le Royaume d'Italie sur l'entretien de l'abornement de toute la frontière italo-suisse entre le Piz Lad ou Piz Lat et le mont Dolent (avec annexe) |  | 1942-09-23 | 1942-09-23 ([RO 58 1008](https://fedlex.data.admin.ch/eli/oc/58/1016_1008_1062)) |
+| [0.132.514.1](0.132.514.1%20Trait%C3%A9%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20au%20sujet%20d%27une%20revision%20g%C3%A9n%C3%A9rale%20de%20la%20fronti%C3%A8re%E2%80%A6%20%281948%29.md) | Traité du 23 décembre 1948 entre la Confédération suisse et la Principauté de Liechtenstein au sujet d'une revision générale de la frontière dans le secteur Rhin-Würznerhorn (avec description du tracé de la frontière) |  | 1949-08-15 | 1949-08-15 ([RO 1949 1153](https://fedlex.data.admin.ch/eli/oc/1949/1061_1153_1083)) |
