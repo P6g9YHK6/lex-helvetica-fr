@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [810](810%20M%C3%A9decine%20et%20dignit%C3%A9%20humaine/) | Médecine et dignité humaine | <details><summary>2 actes, voir le contenu</summary>📂 <a href="810%20M%C3%A9decine%20et%20dignit%C3%A9%20humaine/810.1%20Procr%C3%A9ation%20m%C3%A9dicalement%20assist%C3%A9e%20et%20g%C3%A9nie%20g%C3%A9n%C3%A9tique%20dans%E2%80%A6/">810.1</a> Procréation médicalement assistée et génie génétique dans le domaine humain (2)</details> |
+| [810](810%20M%C3%A9decine%20et%20dignit%C3%A9%20humaine/) | Médecine et dignité humaine | <details><summary>3 actes, voir le contenu</summary>📂 <a href="810%20M%C3%A9decine%20et%20dignit%C3%A9%20humaine/810.1%20Procr%C3%A9ation%20m%C3%A9dicalement%20assist%C3%A9e%20et%20g%C3%A9nie%20g%C3%A9n%C3%A9tique%20dans%E2%80%A6/">810.1</a> Procréation médicalement assistée et génie génétique dans le domaine humain (3)</details> |
 | [811](811%20Professions%20m%C3%A9dicales/) | Professions médicales | <details><summary>5 actes, voir le contenu</summary>📂 <a href="811%20Professions%20m%C3%A9dicales/811.1%20Professions%20m%C3%A9dicales%20universitaires/">811.1</a> Professions médicales universitaires (5)</details> |
 | [812](812%20Substances%20th%C3%A9rapeutiques/) | Substances thérapeutiques | <details><summary>3 actes, voir le contenu</summary>📂 <a href="812%20Substances%20th%C3%A9rapeutiques/812.1%20En%20g%C3%A9n%C3%A9ral/">812.1</a> En général. Stupéfiants (2)<br>📂 <a href="812%20Substances%20th%C3%A9rapeutiques/812.2%20M%C3%A9dicaments%20et%20dispositifs%20m%C3%A9dicaux/">812.2</a> Médicaments et dispositifs médicaux (1)</details> |
 | [813](813%20Produits%20chimiques/) | Produits chimiques | <details><summary>3 actes, voir le contenu</summary>📄 <a href="813%20Produits%20chimiques/813.013.4%20Ordonnance%20sur%20les%20fiches%20de%20donn%C3%A9es%20de%20s%C3%A9curit%C3%A9%20relatives%20aux%20toxiques%20et%20aux%20substances%E2%80%A6.md">813.013.4</a> Ordonnance du 9 novembre 1998 sur les fiches de données de sécurité relatives aux toxiques et aux substances dangereuses pour l&#x27;environnement<br>📄 <a href="813%20Produits%20chimiques/813.016.5%20Ordonnance%20sur%20les%20Bonnes%20pratiques%20de%20laboratoire%20%28OBPL%29.md">813.016.5</a> Ordonnance du 2 février 2000 sur les Bonnes pratiques de laboratoire (OBPL)<br>📄 <a href="813%20Produits%20chimiques/813.39%20Ordonnance%20sur%20l%27interdiction%20de%20substances%20toxiques%20%28OITox%29.md">813.39</a> Ordonnance du 23 décembre 1971 sur l&#x27;interdiction de substances toxiques</details> |
