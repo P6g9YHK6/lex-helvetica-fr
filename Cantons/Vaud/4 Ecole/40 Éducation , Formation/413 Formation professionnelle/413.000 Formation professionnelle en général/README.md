@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [413.01](413.01%20LOI%20sur%20la%20formation%20professionnelle%20%28LVLFPr%29.md) | LOI sur la formation professionnelle | LVLFPr | 2001-08-01 | 2001-08-01 |
 | [413.01.2](413.01.2%20R%C3%88GLEMENT%20concernant%20l%27assurance-maladie%20et%20accidents%20des%20apprentis%20%28RAMAA%29.md) | RÈGLEMENT concernant l'assurance-maladie et accidents des apprentis | RAMAA | 1994-08-01 | 1994-08-01 |
 | [413.01.3](413.01.3%20R%C3%88GLEMENT%20sur%20la%20formation%20d%27employ%C3%A9%28e%29%20en%20%C3%A9conomie%20familiale%20%28RFEEF%29.md) | RÈGLEMENT sur la formation d'employé(e) en économie familiale | RFEEF | 2000-07-01 | 2000-07-01 |
 | [413.051.1](413.051.1%20ARR%C3%8AT%C3%89%20instituant%20un%20Fonds%20de%20la%20F%C3%A9d%C3%A9ration%20vaudoise%20des%20entrepreneurs%20du%20b%C3%A2timent%E2%80%A6%20%28AF-FVBTP%29.md) | ARRÊTÉ instituant un "Fonds de la Fédération vaudoise des entrepreneurs du bâtiment et de travaux publics" | AF-FVBTP | 1970-02-06 | 1970-02-06 |
