@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [922.03](922.03%20Loi%20sur%20la%20faune%20%28LFaune%29.md) | Loi sur la faune | LFaune | 2003-01-01 | 2003-01-01 |
 | [922.03.2](922.03.2%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20des%20escargots%20%28APEsc%29.md) | Arrêté concernant la protection des escargots | APEsc | 1985-08-07 | 1985-08-07 |

@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [142.21.1](142.21.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27aide%20aux%20requ%C3%A9rants%20d%27asile%20et%20%C3%A0%20certaines%20cat%C3%A9gories%E2%80%A6%20%28RLARA%29.md) | Règlement d'application de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers | RLARA | 2001-12-03 | 2001-12-03 |
+| [142.23.1](142.23.1%20R%C3%A8glement%20sur%20le%20fonds%20pour%20le%20renforcement%20du%20financement%20cantonal%20en%20mati%C3%A8re%20d%27asile%20%28RF-CA%29.md) | Règlement sur le fonds pour le renforcement du financement cantonal en matière d'asile | RF-CA | 2003-01-01 | 2003-01-01 |
