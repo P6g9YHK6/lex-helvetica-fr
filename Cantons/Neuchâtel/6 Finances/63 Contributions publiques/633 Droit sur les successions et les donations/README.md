@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [633.411](633.411%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20B%C3%A2le-Campagne%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Bâle-Campagne concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1973-01-03 | 1973-01-03 |
 | [633.412](633.412%20Convention%20entre%20les%20cantons%20de%20Saint-Gall%20et%20de%20Neuch%C3%A2tel%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Saint-Gall et de Neuchâtel concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1973-10-26 | 1973-10-26 |
 | [633.413](633.413%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20du%20Valais%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et du Valais concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1977-01-01 | 1977-01-01 |
+| [633.414](633.414%20Convention%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Lucerne%20concernant%20l%27exon%C3%A9ration%E2%80%A6.md) | Convention de réciprocité entre les cantons de Neuchâtel et de Lucerne concernant l'exonération de la taxe des successions et donations de certaines libéralités de tout impôt sur les successions et sur les donations |  | 2002-06-20 | 2002-06-20 |
