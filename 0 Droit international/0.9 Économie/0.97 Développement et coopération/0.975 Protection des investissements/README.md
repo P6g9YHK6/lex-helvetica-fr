@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
+![Actes: 73](https://img.shields.io/badge/Actes-73-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.975.2](0.975.2%20Convention%20pour%20le%20R%C3%A8glement%20des%20Diff%C3%A9rends%20relatifs%20aux%20Investissements%20entre%20%C3%89tats%E2%80%A6%20%281965%29.md) | Convention du 18 mars 1965 pour le Règlement des Différends relatifs aux Investissements entre États et Ressortissants d'autres États |  | 1968-06-14 | 2003-08-27 ([RO 2003 3365](https://fedlex.data.admin.ch/eli/oc/2003/466)) |
 | [0.975.212.3](0.975.212.3%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281992%29.md) | Accord du 22 septembre 1992 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie concernant la promotion et la protection réciproque des investissements |  | 1993-04-30 | 1993-04-30 ([RO 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.215.4](0.975.215.4%20Accord%20avec%20la%20R%C3%A9publique%20Argentine%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 12 avril 1991 entre la Confédération suisse et la République Argentine concernant la promotion et la protection réciproque des investissements |  | 1992-11-06 | 1992-11-06 ([RO 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.215.6](0.975.215.6%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281998%29.md) | Accord du 19 novembre 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Arménie concernant la promotion et la protection réciproque des investissements |  | 2002-11-04 | 2002-11-04 ([RO 2003 2453](https://fedlex.data.admin.ch/eli/oc/2003/359)) |
