@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [817.022.291](817.022.291%20Ordonnance%20du%20DFI%20sur%20les%20champignons%20%28Ordonnance%20sur%20les%20champignons%2C%20OCh%29.md) | Ordonnance du DFI du 26 juin 1995 sur les champignons (Ordonnance sur les champignons, OCh) | OCh | 1995-07-01 | 2002-05-01 ([RO 2002 781](https://fedlex.data.admin.ch/eli/oc/2002/145)) |
 | [817.022.361](817.022.361%20Ordonnance%20du%20DFI%20sur%20les%20pratiques%20et%20traitements%20oenologiques%20autoris%C3%A9s.md) | Ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements oenologiques autorisés |  | 2002-05-01 | 2002-05-01 ([RO 2002 665](https://fedlex.data.admin.ch/eli/oc/2002/132)) |
 | [817.04](817.04%20Ordonnance%20sur%20les%20objets%20usuels%20%28OUs%29.md) | Ordonnance du 1<sup>er</sup> mars 1995 sur les objets usuels (OUs) | OUs | 1995-07-01 | 2002-05-01 ([RO 2002 669](https://fedlex.data.admin.ch/eli/oc/2002/133)) |
+| [817.041.1](817.041.1%20Ordonnance%20du%20DFI%20sur%20les%20mat%C3%A9riaux%20et%20objets%20en%20mati%C3%A8re%20plastique%20%28Ordonnance%20sur%20les%20mati%C3%A8res%E2%80%A6%20%281995%29.md) | Ordonnance du DFI du 26 juin 1995 sur les matériaux et objets en matière plastique (Ordonnance sur les matières plastiques, OPla) | OPla | 1995-07-01 | 2004-02-01 ([RO 2004 503](https://fedlex.data.admin.ch/eli/oc/2004/36)) |
 | [817.042.1](817.042.1%20Ordonnance%20du%20DFI%20sur%20les%20cosm%C3%A9tiques%20%28OCos%29.md) | Ordonnance du DFI du 26 juin 1995 sur les cosmétiques (OCos) | OCos | 1995-07-01 | 2002-05-01 ([RO 2002 791](https://fedlex.data.admin.ch/eli/oc/2002/146)) |
 | [817.044.1](817.044.1%20Ordonnance%20du%20DFI%20sur%20la%20s%C3%A9curit%C3%A9%20des%20jouets%20%28Ordonnance%20sur%20les%20jouets%2C%20OSJo%29.md) | Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo) | OSJo | 2002-05-01 | 2003-11-01 ([RO 2003 3733](https://fedlex.data.admin.ch/eli/oc/2003/530)) |
 | [817.045.1](817.045.1%20Ordonnance%20du%20DFI%20sur%20les%20g%C3%A9n%C3%A9rateurs%20d%27a%C3%A9rosols%20%28OA%C3%A9ro%29.md) | Ordonnance du DFI du 26 juin 1995 sur les générateurs d'aérosols (OAéro) | OAéro | 1995-07-01 | 2002-05-01 ([RO 2002 836](https://fedlex.data.admin.ch/eli/oc/2002/147)) |
