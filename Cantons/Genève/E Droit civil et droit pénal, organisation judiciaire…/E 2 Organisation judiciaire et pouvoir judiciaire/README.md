@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [E 2 05.04](E%202%2005.04%20R%C3%A8glement%20sur%20l%27assistance%20juridique%20%28RAJ%29.md) | Règlement sur l'assistance juridique | RAJ | 2003-03-01 | 2003-03-01 |
 | [E 2 20.03](E%202%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27%C3%A9lection%20de%20certains%20membres%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28REMCSM%29.md) | Règlement relatif à l'élection de certains membres du conseil supérieur de la magistrature | REMCSM | 1998-06-27 | 1998-06-27 |
 | [E 2 40](E%202%2040%20Loi%20concernant%20le%20traitement%20et%20la%20retraite%20des%20magistrats%20du%20pouvoir%20judiciaire%20%28LTRPJ%29.md) | Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire | LTRPJ | 2003-01-01 | 2003-01-01 |
 | [E 2 40.04](E%202%2040.04%20R%C3%A8glement%20relatif%20%C3%A0%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats%20du%20pouvoir%20judiciaire%20%28RPPPJ%29.md) | Règlement relatif à la prévoyance professionnelle des magistrats du pouvoir judiciaire | RPPPJ | 2002-01-01 | 2002-01-01 |
