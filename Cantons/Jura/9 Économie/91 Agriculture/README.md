@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [914](914%20Cr%C3%A9dit%20agricole/) | Crédit agricole | <details><summary>1 actes, voir le contenu</summary>📄 <a href="914%20Cr%C3%A9dit%20agricole/914.11%20Ordonnance%20sur%20les%20cr%C3%A9dits%20d%E2%80%99investissements%20dans%20l%E2%80%99agriculture%20et%20l%E2%80%99aide%20aux%20exploitations%E2%80%A6.md">914.11</a> Ordonnance sur les crédits d’investissements dans l’agriculture et l’aide aux exploitations paysannes</details> |
 | [915](915%20Formation%20agricole/) | Formation agricole | <details><summary>1 actes, voir le contenu</summary>📄 <a href="915%20Formation%20agricole/915.61%20Arr%C3%AAt%C3%A9%20approuvant%20l%E2%80%99adh%C3%A9sion%20d%C3%A9finitive%20au%20concordat%20concernant%20le%20Technicum%20agricole%20suisse.md">915.61</a> Arrêté approuvant l’adhésion définitive au concordat du 30 juin 1964 concernant le Technicum agricole suisse</details> |
-| [916](916%20Production%20et%20vente/) | Production et vente | <details><summary>8 actes, voir le contenu</summary>📂 <a href="916%20Production%20et%20vente/916.2%20Protection%20des%20v%C3%A9g%C3%A9taux/">916.2</a> Protection des végétaux (1)<br>📂 <a href="916%20Production%20et%20vente/916.4%20Production%20animale/">916.4</a> Production animale (4)<br>📂 <a href="916%20Production%20et%20vente/916.5%20Lutte%20contre%20les%20%C3%A9pizooties/">916.5</a> Lutte contre les épizooties (1)<br>📂 <a href="916%20Production%20et%20vente/916.6%20Assurance%20du%20b%C3%A9tail/">916.6</a> Assurance du bétail (1)<br>📂 <a href="916%20Production%20et%20vente/916.7%20Commerce%20du%20b%C3%A9tail/">916.7</a> Commerce du bétail (1)</details> |
+| [916](916%20Production%20et%20vente/) | Production et vente | <details><summary>9 actes, voir le contenu</summary>📂 <a href="916%20Production%20et%20vente/916.2%20Protection%20des%20v%C3%A9g%C3%A9taux/">916.2</a> Protection des végétaux (1)<br>📂 <a href="916%20Production%20et%20vente/916.4%20Production%20animale/">916.4</a> Production animale (5)<br>📂 <a href="916%20Production%20et%20vente/916.5%20Lutte%20contre%20les%20%C3%A9pizooties/">916.5</a> Lutte contre les épizooties (1)<br>📂 <a href="916%20Production%20et%20vente/916.6%20Assurance%20du%20b%C3%A9tail/">916.6</a> Assurance du bétail (1)<br>📂 <a href="916%20Production%20et%20vente/916.7%20Commerce%20du%20b%C3%A9tail/">916.7</a> Commerce du bétail (1)</details> |
 | [917](917%20S%C3%A9curit%C3%A9%20sociale/) | Sécurité sociale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="917%20S%C3%A9curit%C3%A9%20sociale/917.32%20Ordonnance%20concernant%20l%E2%80%99assurance-accidents%20et%20la%20pr%C3%A9vention%20des%20accidents%20dans%20l%E2%80%99agriculture.md">917.32</a> Ordonnance concernant l’assurance-accidents et la prévention des accidents dans l’agriculture</details> |
