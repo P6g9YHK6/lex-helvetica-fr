@@ -1,0 +1,11 @@
+# 📂 FR 732.1: Assurance immobilière
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [732.1.1](732.1.1%20Loi%20sur%20l%27assurance%20immobili%C3%A8re%2C%20la%20pr%C3%A9vention%20et%20les%20secours%20en%20mati%C3%A8re%20de%20feu%20et%20d%27%C3%A9l%C3%A9ments%E2%80%A6%20%28LECAB%29.md) | Loi sur l'assurance immobilière, la prévention et les secours en matière de feu et d'éléments naturels | LECAB | 1967-01-01 | 1967-01-01 |
