@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 59](https://img.shields.io/badge/Actes-59-A3261F)
+![Actes: 60](https://img.shields.io/badge/Actes-60-A3261F)
 
 ## Actes
 
@@ -60,6 +60,7 @@
 | [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 1991-01-01 |
 | [821.128](821.128%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20d%27autorisation%20des%20hospitalisations%20hors%20canton%20%28art.%2041%2C%20al.%203%2C%20LAMal%29.md) | Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal) |  | 1994-11-16 | 1994-11-16 |
 | [821.128.01](821.128.01%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20sis%20en%20dehors%20du%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel |  | 1998-08-12 | 1998-08-12 |
+| [821.128.02](821.128.02%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20d%C3%A9coulant%20de%20l%27article%2041%2C%20alin%C3%A9a%203%2C%20LAMal.md) | Arrêté fixant la procédure découlant de l'article 41, alinéa 3, LAMal |  | 2001-08-15 | 2001-08-15 |
 | [821.128.10](821.128.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20les%20caisses-maladie%20et%20l%27H%C3%B4pital%20de%20l%27Ile%20%C3%A0%20Berne.md) | Arrêté approuvant la convention entre les caisses-maladie et l'Hôpital de l'Ile à Berne |  | 1993-07-01 | 1993-07-01 |
 | [821.128.100](821.128.100%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20entre%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel%20et%20l%27H%C3%B4pital%20de%20l%27Ile%20%C3%A0%20Berne.md) | Arrêté approuvant l'accord entre la République et Canton de Neuchâtel et l'Hôpital de l'Ile à Berne |  | 1998-02-18 | 1998-02-18 |
 | [821.128.11](821.128.11%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20pour%20les%20hospitalisations%20des%20ressortissants%20des%20cantons%20signataires%E2%80%A6.md) | Arrêté fixant le tarif pour les hospitalisations des ressortissants des cantons signataires à la convention-cadre intercantonale instaurant des principes généraux concernant le calcul des rémunérations pour un séjour hospitalier hors canton lors de l'application de l'article 41, alinéa 3, LAMal |  | 1999-01-01 | 1999-01-01 |
