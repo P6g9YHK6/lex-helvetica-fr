@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [G 2 05](G%202%2005%20Loi%20d%27application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20protection%20civile%20%28LaLPCi%29.md) | Loi d'application des dispositions fédérales sur la protection civile | LaLPCi | 1996-07-20 | 1996-07-20 |
+| [G 2 05.01](G%202%2005.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20protection%E2%80%A6%20%28RProCi%29.md) | Règlement d'exécution de la loi d'application des dispositions fédérales sur la protection civile | RProCi | 2003-02-01 | 2003-02-01 |
 | [G 2 10.02](G%202%2010.02%20R%C3%A8glement%20d%27application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%E2%80%A6%20%28RaPBC%29.md) | Règlement d'application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé | RaPBC | 1997-11-13 | 1997-11-13 |
