@@ -1,0 +1,11 @@
+# 📂 VD 10: Constitution et Textes Fondamentaux
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [105](105%20Armoiries%20et%20si%C3%A8ge/) | Armoiries et siège | <details><summary>2 actes, voir le contenu</summary>📄 <a href="105%20Armoiries%20et%20si%C3%A8ge/105.111%20D%C3%89CRET%20Sceau%20et%20couleurs%20du%20Canton%20de%20Vaud%20%28DSC%29.md">105.111</a> DÉCRET Sceau et couleurs du Canton de Vaud<br>📄 <a href="105%20Armoiries%20et%20si%C3%A8ge/105.111.1%20ARR%C3%8AT%C3%89%20Sceau%20du%20pr%C3%A9fet%2C%20sous-pr%C3%A9fets%2C%20tribunaux%20et%20municipalit%C3%A9s%20%28ASC%29.md">105.111.1</a> ARRÊTÉ Sceau du préfet, sous-préfets, tribunaux et municipalités</details> |
