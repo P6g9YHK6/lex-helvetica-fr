@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.5.11](211.5.11%20Ordonnance%20concernant%20la%20surveillance%20des%20fondations%20%28OSF%29.md) | Ordonnance concernant la surveillance des fondations | OSF | 1944-12-01 | 1977-01-01 |
+| [211.5.11](211.5.11%20Ordonnance%20concernant%20la%20surveillance%20des%20fondations%20%28OSF%29.md) | Ordonnance concernant la surveillance des fondations | OSF | 1944-12-01 | 1992-01-01 |
