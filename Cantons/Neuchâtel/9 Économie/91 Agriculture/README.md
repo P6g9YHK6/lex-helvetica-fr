@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [915](915%20Recherche%20agricole/) | Recherche agricole | <details><summary>1 actes, voir le contenu</summary>📂 <a href="915%20Recherche%20agricole/915.2%20%C3%89cole%20cantonale%20des%20m%C3%A9tiers%20de%20la%20terre%20et%20de%20la%20nature/">915.2</a> École cantonale des métiers de la terre et de la nature (1)</details> |
+| [915](915%20Recherche%20agricole/) | Recherche agricole | <details><summary>2 actes, voir le contenu</summary>📂 <a href="915%20Recherche%20agricole/915.2%20%C3%89cole%20cantonale%20des%20m%C3%A9tiers%20de%20la%20terre%20et%20de%20la%20nature/">915.2</a> École cantonale des métiers de la terre et de la nature (2)</details> |
 | [916](916%20Production/) | Production | <details><summary>6 actes, voir le contenu</summary>📂 <a href="916%20Production/916.12%20Viticulture/">916.12</a> Viticulture (1)<br>📂 <a href="916%20Production/916.42%20Lutte%20contre%20les%20%C3%A9pizooties/">916.42</a> Lutte contre les épizooties (2)<br>📂 <a href="916%20Production/916.5%20Commerce%20du%20b%C3%A9tail/">916.5</a> Commerce du bétail (3)</details> |
