@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Actes
 
@@ -33,6 +33,7 @@
 | [821.125.51](821.125.51%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20l%27arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20conclue%20le%2030%20novembre%201969%20par%E2%80%A6.md) | Arrêté complétant l'arrêté portant approbation de la convention conclue le 30 novembre 1969 par certains instituts médicaux et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1971-07-09 | 1971-07-09 |
 | [821.125.60](821.125.60%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20section%20neuch%C3%A2teloise%20de%20l%27Association%20suisse%E2%80%A6.md) | Arrêté approuvant la convention conclue entre la section neuchâteloise de l'Association suisse des infirmières et infirmiers diplômés et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1992-02-12 | 1992-02-12 |
 | [821.125.61](821.125.61%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%202%20%C3%A0%20la%20convention%20conclue%20entre%20la%20section%20neuch%C3%A2teloise%E2%80%A6.md) | Arrêté approuvant l'avenant N° 2 à la convention conclue entre la section neuchâteloise de l'Association des infirmières et infirmiers diplômés et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1992-02-12 | 1992-02-12 |
+| [821.125.62](821.125.62%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20pour%20les%20homes.md) | Arrêté approuvant la convention neuchâteloise pour les homes |  | 2001-01-01 | 2001-01-01 |
 | [821.125.630](821.125.630%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20applicable%20dans%20les%20homes%20m%C3%A9dicalis%C3%A9s%20pour%20les%20assureurs-maladie%E2%80%A6.md) | Arrêté concernant le tarif applicable dans les homes médicalisés pour les assureurs-maladie non-signataires des conventions existantes |  | 1998-01-01 | 1998-01-01 |
 | [821.125.65](821.125.65%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20section%20Vaud-Neuch%C3%A2tel%20de%20l%27Association%20suisse%E2%80%A6.md) | Arrêté approuvant la convention conclue entre la section Vaud-Neuchâtel de l'Association suisse des sages-femmes et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1989-05-10 | 1989-05-10 |
 | [821.125.66](821.125.66%20Arr%C3%AAt%C3%A9%20approuvant%20le%20tarif%20des%20sages-femmes.md) | Arrêté approuvant le tarif des sages-femmes |  | 1989-05-10 | 1989-05-10 |
