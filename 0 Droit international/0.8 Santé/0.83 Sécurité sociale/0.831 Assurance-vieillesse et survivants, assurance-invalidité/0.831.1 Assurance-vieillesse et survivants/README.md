@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [0.831.109.372.1](0.831.109.372.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20de%20Gr%C3%A8ce%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 1<sup>er</sup> juin 1973 entre la Confédération Suisse et le Royaume de Grèce (avec protocole final) |  | 1974-12-01 | 1974-12-01 ([RO 1974 1681](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281980%29.md) | Arrangement administratif du 24 octobre 1980 concernant les modalités d'application de la Convention de sécurité sociale du 1<sup>er</sup> juin 1973 entre la Suisse et la Grèce (avec annexes) |  | 1974-12-01 | 1974-12-01 ([RO 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
 | [0.831.109.449.1](0.831.109.449.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20l%27%C3%89tat%20d%27Isra%C3%ABl%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Convention de sécurité sociale du 23 mars 1984 entre la Confédération suisse et l'État d'Israël (avec échange de lettres) |  | 1985-10-01 | 1985-10-01 ([RO 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
+| [0.831.109.449.11](0.831.109.449.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281985%29.md) | Arrangement administratif du 18 septembre 1985 concernant les modalités d'application de la Convention de sécurité sociale conclue le 23 mars 1984 entre la Confédération suisse et l'État d'Israël |  | 1985-10-01 | 1985-10-01 ([RO 1985 1795](https://fedlex.data.admin.ch/eli/oc/1985/1795_1795_1795)) |
 | [0.831.109.454.1](0.831.109.454.1%20Convention%20avec%20l%27Italie%20relative%20aux%20assurances%20sociales%20%28avec%20protocole%20final%29.md) | Convention du 17 octobre 1951 entre la Suisse et l'Italie relative aux assurances sociales (avec protocole final) |  | 1953-12-28 | 1964-09-01 ([RO 1954 249](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
 | [0.831.109.454.2](0.831.109.454.2%20Convention%20avec%20la%20R%C3%A9publique%20Italienne%20relative%20%C3%A0%20la%20s%C3%A9curit%C3%A9%20sociale%20%28avec%20protocole%20final%29.md) | Convention du 14 décembre 1962 entre la Confédération Suisse et la République Italienne relative à la sécurité sociale (avec protocole final) |  | 1964-09-01 | 1982-02-01 ([RO 1964 729](https://fedlex.data.admin.ch/eli/oc/1964/725_729_737)) |
 | [0.831.109.454.21](0.831.109.454.21%20Avenant%20%C3%A0%20la%20Convention%20relative%20%C3%A0%20la%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%E2%80%A6%20%28avec%20protocole%20final%29.md) | Avenant du 4 juillet 1969 à la Convention relative à la sécurité sociale entre la Confédération suisse et la République italienne, du 14 décembre 1962 (avec protocole final) |  | 1973-07-01 | 1982-02-01 ([RO 1973 1183](https://fedlex.data.admin.ch/eli/oc/1973/1183_1183_1183)) |
