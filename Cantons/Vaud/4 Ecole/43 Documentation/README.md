@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [432](432%20Archives/) | Archives | <details><summary>1 actes, voir le contenu</summary>📄 <a href="432%20Archives/432.11.1.1%20Arr%C3%AAt%C3%A9%20ordonnant%20la%20remise%20aux%20Archives%20cantonales%20des%20anciens%20registres%20et%20autres%20documents%E2%80%A6%20%28AACVar%29.md">432.11.1.1</a> Arrêté ordonnant la remise aux Archives cantonales des anciens registres et autres documents du gouvernement antérieurs à 1803</details> |
+| [433](433%20Biblioth%C3%A8ques/) | Bibliothèques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="433%20Biblioth%C3%A8ques/433.11.2%20R%C3%A8glement%20sur%20la%20phonoth%C3%A8que%20de%20la%20Biblioth%C3%A8que%20cantonale%20et%20universitaire%20%28RPBCU%29.md">433.11.2</a> Règlement sur la phonothèque de la Bibliothèque cantonale et universitaire</details> |
