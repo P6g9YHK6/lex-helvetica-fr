@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,5 +18,6 @@
 | [641.416](641.416%20D%C3%A9cret%20fixant%20le%20tarif%20des%20%C3%A9moluments%20pour%20l%E2%80%99%C3%A9tablissement%20de%20plans%20de%20r%C3%A9partition%20des%20imp%C3%B4ts%E2%80%A6.md) | Décret fixant le tarif des émoluments pour l’établissement de plans de répartition des impôts municipaux |  | 1989-01-01 | 1989-01-01 |
 | [641.541.1](641.541.1%20D%C3%A9cret%20concernant%20la%20r%C3%A9partition%20des%20valeurs%20officielles%20de%20forces%20hydrauliques%20entre%20les%20communes%E2%80%A6.md) | Décret concernant la répartition des valeurs officielles de forces hydrauliques entre les communes intéressées |  | 1979-01-01 | 1979-01-01 |
 | [641.543.100](641.543.100%20Ordonnance%20r%C3%A9glant%20les%20modalit%C3%A9s%20de%20la%20r%C3%A9vision%20g%C3%A9n%C3%A9rale%20des%20valeurs%20officielles%20d%27immeubles%E2%80%A6.md) | Ordonnance réglant les modalités de la révision générale des valeurs officielles d'immeubles et de forces hydrauliques |  | 1994-10-01 | 1994-10-01 |
+| [641.543.101](641.543.101%20Arr%C3%AAt%C3%A9%20fixant%20l%27entr%C3%A9e%20en%20vigueur%20des%20nouvelles%20valeurs%20locatives%20des%20immeubles.md) | Arrêté fixant l'entrée en vigueur des nouvelles valeurs locatives des immeubles |  | 1996-02-14 | 1996-02-14 |
 | [641.91](641.91%20Loi%20instituant%20un%20rabais%20fiscal%20pour%20la%20p%C3%A9riode%201981-1982.md) | Loi instituant un rabais fiscal pour la période 1981/1982 |  | 1983-01-01 | 1983-01-01 |
 | [641.911](641.911%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20instituant%20un%20rabais%20fiscal%20pour%20la%20p%C3%A9riode%201981-1982.md) | Ordonnance portant exécution de la loi instituant un rabais fiscal pour la période 1981/1982 |  | 1981-01-01 | 1981-01-01 |
