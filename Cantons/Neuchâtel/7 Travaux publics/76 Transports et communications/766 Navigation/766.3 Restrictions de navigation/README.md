@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -28,3 +28,5 @@
 | [766.388](766.388%20Arr%C3%AAt%C3%A9%20interdisant%20l%E2%80%99amarrage%20et%20le%20stationnement%20des%20bateaux%20aux%20extr%C3%A9mit%C3%A9s%20des%20pontons%20ainsi%20que%E2%80%A6.md) | Arrêté interdisant l’amarrage et le stationnement des bateaux aux extrémités des pontons ainsi que le long du mur est et de la jetée sud, au Port des Jeunes-Rives, à Neuchâtel |  | 1995-01-11 | 1995-01-11 |
 | [766.389](766.389%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20ouest%20du%20port%20d%27Hauterive.md) | Arrêté interdisant la navigation dans les eaux bordant la rive ouest du port d'Hauterive |  | 1995-03-06 | 1995-03-06 |
 | [766.390](766.390%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20l%27amarrage%20des%20bateaux%20%C3%A0%20Maison-Monsieur%2C%20commune%20de%20La%20Chaux-de-Fonds.md) | Arrêté réglant l'amarrage des bateaux à Maison-Monsieur, commune de La Chaux-de-Fonds |  | 1995-07-10 | 1995-07-10 |
+| [766.391](766.391%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20%C3%A0%20l%27ouest%20du%20port%20de%20Saint-Aubin.md) | Arrêté interdisant la navigation dans les eaux bordant la rive à l'ouest du port de Saint-Aubin |  | 2000-08-16 | 2000-08-16 |
+| [766.392](766.392%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20au%20large%20des%20Jeunes-Rives%2C%20%C3%A0%20Neuch%C3%A2tel%20%282000%29.md) | Arrêté interdisant la navigation au large des Jeunes-Rives, à Neuchâtel |  | 2000-08-16 | 2000-08-16 |
