@@ -1,0 +1,11 @@
+# 📂 BE 410.1: Dispositions générales
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [410.141](410.141%20Ordonnance%20sur%20la%20constatation%20de%20l%27appartenance%20%C3%A0%20une%20Eglise%20nationale.md) | Ordonnance sur la constatation de l'appartenance à une Eglise nationale |  | 1995-01-01 | 1995-01-01 |
