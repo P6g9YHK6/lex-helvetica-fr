@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [212.3](212.3%20Filiation/) | Filiation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="212.3%20Filiation/212.3.85%20Arr%C3%AAt%C3%A9%20sur%20le%20placement%20d%E2%80%99enfants.md">212.3.85</a> Arrêté sur le placement d’enfants</details> |
-| [212.5](212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/) | Protection de l'enfant et de l'adulte | <details><summary>1 actes, voir le contenu</summary>📄 <a href="212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/212.5.1%20Loi%20d%E2%80%99organisation%20tut%C3%A9laire%20%28LOT%29.md">212.5.1</a> Loi d’organisation tutélaire</details> |
+| [212.5](212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/) | Protection de l'enfant et de l'adulte | <details><summary>2 actes, voir le contenu</summary>📄 <a href="212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/212.5.1%20Loi%20d%E2%80%99organisation%20tut%C3%A9laire%20%28LOT%29.md">212.5.1</a> Loi d’organisation tutélaire<br>📄 <a href="212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/212.5.52%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27assistance%20judiciaire%20en%20mati%C3%A8re%20de%20privation%20de%20libert%C3%A9%20%C3%A0%20des%20fins%20d%27assistance.md">212.5.52</a> Arrêté relatif à l&#x27;assistance judiciaire en matière de privation de liberté à des fins d&#x27;assistance</details> |
