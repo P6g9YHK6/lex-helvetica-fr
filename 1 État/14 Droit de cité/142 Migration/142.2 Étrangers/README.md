@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,4 +11,5 @@
 | [142.20](142.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28LSEE%29.md) | Loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers (LSEE) | LSEE | 1934-01-01 | 2000-09-01 ([RO 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
 | [142.205](142.205%20Ordonnance%20sur%20l%27int%C3%A9gration%20des%20%C3%A9trangers%20%28OIE%29.md) | Ordonnance du 13 septembre 2000 sur l'intégration des étrangers (OIE) | OIE | 2000-10-01 | 2000-10-01 ([RO 2000 2281](https://fedlex.data.admin.ch/eli/oc/2000/360)) |
 | [142.211](142.211%20Ordonnance%20concernant%20l%27entr%C3%A9e%20et%20la%20d%C3%A9claration%20d%27arriv%C3%A9e%20des%20%C3%A9trangers%20%28OEArr%29.md) | Ordonnance du 14 janvier 1998 concernant l'entrée et la déclaration d'arrivée des étrangers (OEArr) | OEArr | 1998-02-01 | 2001-10-01 ([RO 2001 2325](https://fedlex.data.admin.ch/eli/oc/2001/339)) |
+| [142.215](142.215%20Ordonnance%20sur%20le%20Registre%20central%20des%20%C3%A9trangers%20%28Ordonnance%20RCE%29.md) | Ordonnance du 23 novembre 1994 sur le Registre central des étrangers (Ordonnance RCE) |  | 1995-01-01 | 2002-01-01 ([RO 2001 3184](https://fedlex.data.admin.ch/eli/oc/2001/481)) |
 | [142.281](142.281%20Ordonnance%20sur%20l%27ex%C3%A9cution%20du%20renvoi%20et%20de%20l%27expulsion%20d%27%C3%A9trangers%20%28OERE%29.md) | Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE) | OERE | 1999-10-01 | 2001-08-01 ([RO 2001 1748](https://fedlex.data.admin.ch/eli/oc/2001/272)) |
