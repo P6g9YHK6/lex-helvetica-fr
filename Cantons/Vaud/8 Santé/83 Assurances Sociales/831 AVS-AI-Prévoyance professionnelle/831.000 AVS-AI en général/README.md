@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [831.01.1](831.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20instituant%20l%27office%20de%20l%27assurance-invalidit%C3%A9%20pour%20le%20Canton%E2%80%A6%20%28RLOAI%29.md) | Règlement d'application de la loi du 14 septembre 1993 instituant l'office de l'assurance-invalidité pour le Canton de Vaud | RLOAI | 1995-01-01 | 1995-01-01 |
 | [831.05.1](831.05.1%20R%C3%A8glement%20sur%20le%20traitement%20des%20graves%20difficult%C3%A9s%20d%27%C3%A9locution%20dans%20l%27assurance-invalidit%C3%A9%20%28RTDEAI%29.md) | Règlement sur le traitement des graves difficultés d'élocution dans l'assurance-invalidité | RTDEAI | 1991-11-22 | 1991-11-22 |
