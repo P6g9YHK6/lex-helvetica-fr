@@ -1,0 +1,54 @@
+---
+sr: "122"
+title: "Ordonnance instituant des mesures à l’encontre du groupe «Al-Qaïda» et d’organisations apparentées"
+eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20011108/fr"
+version_date: "2001-11-08"
+type: "Ordonnance du Conseil fédéral"
+adopted: "2001-11-07"
+in_force_since: "2001-11-08"
+source_format: "pdf-a"
+---
+
+# Ordonnance instituant des mesures à l’encontre du groupe «Al-Qaïda» et d’organisations apparentées
+
+du 7 novembre 2001 (Etat le 19    mars 2002)
+
+Le Conseil fédéral suisse,
+
+vu les art. 184, al. 3, et 185, al. 3, de la Constitution[^preamble-1],
+
+arrête:
+
+[^preamble-1]: RS 101
+
+## Art. 1 Interdiction du groupe <a id="art-1"></a>
+
+<sup>1</sup> Le groupe «Al-Qaïda» est interdit.
+
+<sup>2</sup> L’interdiction s’étend aux groupes de couverture, à ceux qui émanent d’«Al- Qaïda» et aux organisations ou groupes dont les dirigeants, les buts et les moyens sont identiques à ceux d’«Al-Qaïda», ou qui agissent sur son ordre.[^art_1-1]
+
+[^art_1-1]: RO 2002 376
+
+## Art. 2 Dispositions pénales <a id="art-2"></a>
+
+<sup>1</sup> Quiconque s’associe sur le territoire suisse à un groupe interdit au sens de l’art. 1, met à sa disposition des ressources humaines ou matérielles, organise des actions de propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière sera puni de l’emprisonnement ou de l’amende, sous réserve de dispositions pénales plus sévères.[^art_2-1]
+
+<sup>2</sup> Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal[^art_2-2] est applicable.
+
+[^art_2-1]: RO 2002 376
+[^art_2-2]: RS 311.0
+
+## Art. 3 Confiscation de valeurs patrimoniales <a id="art-3"></a>
+
+Les dispositions générales du code pénal[^art_3-1], en particulier l’art. 59, ch. 3 et 4, sont applicables.
+
+[^art_3-1]: RS 311.0
+
+## Art. 4 Communication des décisions <a id="art-4"></a>
+
+Les autorités compétentes communiquent au Ministère public de la Confédération et à l’Office fédéral de la police, en expédition intégrale, sans retard ni frais, tous les jugements, prononcés administratifs et ordonnances de non-lieu. Sécurité de la Confédération
+
+## Art. 5 Entrée en vigueur et durée de validité <a id="art-5"></a>
+
+La présente ordonnance entre en vigueur le 8 novembre 2001 et a effet jusqu’au 31 décembre 2003.
