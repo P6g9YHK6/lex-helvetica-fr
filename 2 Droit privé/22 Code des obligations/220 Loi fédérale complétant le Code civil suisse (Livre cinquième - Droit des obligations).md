@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040701/fr"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20050101/fr"
+version_date: "2005-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1er juin 2004)
+du 30 mars 1911 (Etat le 21 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -166,7 +166,9 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 
 <sup>1</sup> Le contrat pour lequel la loi exige la forme écrite doit être signé par toutes les personnes auxquelles il impose des obligations.
 
-<sup>2</sup> Si la loi n’en dispose autrement, une lettre ou un télégramme équivaut à la forme écrite, pourvu que la lettre ou l’original du télégramme porte la signature des parties qui s’obligent.
+<sup>2</sup> …[^art_13-1]
+
+[^art_13-1]: Abrogé par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, avec effet au 1<sup>er</sup> janv. 2005 (RS 943.03).
 
 ###### c. Signature
 
@@ -176,7 +178,12 @@ Lorsque la loi exige qu’un contrat soit fait en la forme écrite, cette règle
 
 <sup>2</sup> Celle qui procède de quelque moyen mécanique n’est tenu pour suffisante que dans les affaires où elle est admise par l’usage, notamment lorsqu’il s’agit de signer des papiers-valeurs émis en nombre considérable.
 
+<sup>2bis</sup> La signature électronique qualifiée, basée sur un certificat qualifié émanant d’un fournisseur de services de certification reconnu au sens de la loi du 19 décembre 2003 sur la signature électronique[^art_14-1] est assimilée à la signature manuscrite. Les dispositions légales ou conventionnelles contraires sont réservées.[^art_14-2]
+
 <sup>3</sup> La signature des aveugles ne les oblige que si elle a été dûment légalisée, ou s’il est établi qu’ils ont connu le texte de l’acte au moment de signer.
+
+[^art_14-1]: RS 943.03
+[^art_14-2]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
 
 ###### d. Marques pouvant remplacer la signature
 
@@ -503,6 +510,10 @@ L’acquéreur ne peut invoquer son droit de révocation:
 
 #### Chapitre II: Des obligations résultant d’actes illicites
 
+##### Art. 40*g*[^art_40g-1] <a id="art-40g"></a>
+
+[^art_40g-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er juillet 1991 (RO 1991 846 848; FF 1986 II 360). Abrogé par le ch. 5 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+
 ##### A. Principes généraux
 
 ###### I. Conditions de la responsabilité
@@ -686,7 +697,20 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>2</sup> Sont réservés les règlements de police concernant la protection des personnes et des propriétés.
 
-##### F. Prescription
+###### F. Responsabilité en matière de clé de signature
+
+###### Art. 59*a*[^art_59a-1] <a id="art-59a"></a>
+
+<sup>1</sup> Le titulaire d’une clé de signature répond envers les tiers des <br>dommages que ces derniers ont subis parce qu’ils se sont fiés à un certificat qualifié valable délivré par un fournisseur de services de certification reconnu au sens de la loi du 19 décembre 2003 sur la signature électronique[^art_59a-2].
+
+<sup>2</sup> Le titulaire de la clé de signature est libéré de sa responsabilité s’il peut établir de manière crédible qu’il a pris les mesures de sécurité raisonnablement imposées par les circonstances pour éviter une utilisation abusive de la clé de signature.
+
+<sup>3</sup> Le Conseil fédéral arrête les mesures de sécurité à prendre au sens de l’al. 2.
+
+[^art_59a-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
+[^art_59a-2]: RS 943.03
+
+##### G. Prescription
 
 ###### Art. 60 <a id="art-60"></a>
 
@@ -696,7 +720,7 @@ Le juge peut, en tenant compte de circonstances particulières, allouer à la vi
 
 <sup>3</sup> Si l’acte illicite a donné naissance à une créance contre la partie lésée, celle-ci peut en refuser le paiement lors même que son droit d’exiger la réparation du dommage serait atteint par la prescription.
 
-##### G. Responsabilité des fonctionnaires et employés publics
+##### H. Responsabilité des fonctionnaires et employés publics
 
 ###### Art. 61 <a id="art-61"></a>
 
@@ -4001,7 +4025,7 @@ Le droit de l’emprunteur de réclamer la délivrance de la chose promise et ce
 
 <sup>2</sup> Il a ce droit même si l’insolvabilité est survenue avant la conclusion du contrat, et qu’il l’ait connue seulement après s’être engagé.
 
-##### C. Papiers-valeurs ou marchandises délivrés au lieu de numéraire
+##### C. Papiers- valeurs ou marchandises délivrés au lieu de numéraire
 
 ###### Art. 317 <a id="art-317"></a>
 
@@ -4433,13 +4457,13 @@ L’employeur ne peut traiter des données concernant le travailleur que dans la
 
 <sup>2</sup> Lorsque les prestations de l’employeur et les contributions éventuelles du travailleur sont utilisées pour assurer celui-ci contre la maladie, les accidents, sur la vie, en cas d’invalidité ou de décès auprès d’une compagnie d’assurance soumise à surveillance ou auprès d’une caisse-maladie reconnue, l’employeur est délié de l’obligation de transfert prévue à l’alinéa précédent, si le travailleur à une créance directe contre l’assureur au moment où le risque assuré se réalise.
 
-<sup>3</sup> Lorsqu’il incombe au travailleur de verser des cotisations à une institution de prévoyance, l’employeur est tenu de verser en même temps une contribution au moins égale à la somme des cotisations de tous les travailleurs; il financera sa contribution par ses moyens propres ou à l’aide de réserves de cotisations de l’institution de prévoyance; ces réserves doivent avoir été accumulées préalablement dans ce but par l’employeur et être comptabilisées séparément.[^art_331-1]
+<sup>3</sup> Lorsqu’il incombe au travailleur de verser des cotisations à une institution de prévoyance, l’employeur est tenu de verser en même temps une contribution au moins égale à la somme des cotisations de tous les travailleurs; il financera sa contribution par ses moyens propres ou à l’aide de réserves de cotisations de l’institution de prévoyance; ces réserves doivent avoir été accumulées préalablement dans ce but par l’employeur et être comptabilisées séparément. L’employeur doit transférer à l’institution de prévoyance le montant de la cotisation déduite du salaire du travailleur en même temps que sa propre contribution, au plus tard à la fin du premier mois suivant l’année civile ou l’année d’assurance pour lesquelles les cotisations sont dues.[^art_331-1]
 
 <sup>4</sup> L’employeur donne au travailleur les renseignements nécessaires sur ses droits envers une institution de prévoyance professionnelle ou en faveur du personnel ou envers un assureur.[^art_331-2]
 
 <sup>5</sup> L’employeur livre à la Centrale du 2e pilier, sur demande de celle-ci, les informations dont il dispose et qui pourraient permettre de retrouver les ayants droit d’avoirs oubliés ou les institutions qui les gèrent.[^art_331-3]
 
-[^art_331-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RS 831.40, 831.401 art. 1er al. 1).
+[^art_331-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1<sup>er</sup> janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 [^art_331-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RS 831.42).
 [^art_331-3]: Introduit par le ch. II 2 de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384 1387; FF 1998 4873).
 
@@ -4522,6 +4546,16 @@ Les institutions de prévoyance peuvent faire des réserves pour raisons de sant
 [^art_331e-3]: RS 831.42
 [^art_331e-4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 [^art_331e-5]: RS 831.40
+
+###### 3. Limitations en cas de découvert de l’institution de prévoyance
+
+###### Art. 331*f*[^art_331f-1] <a id="art-331f"></a>
+
+<sup>1</sup> L’institution de prévoyance peut prévoir dans son règlement que la mise en gage, le versement anticipé et le remboursement peuvent être limités dans le temps, réduits ou refusés aussi longtemps que cette institution se trouve en situation de découvert.
+
+<sup>2</sup> Le Conseil fédéral fixe les conditions dans lesquelles les limitations au sens de l’al. 1 sont admises et en détermine l’étendue.
+
+[^art_331f-1]: Introduit par le ch. 2 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
 
 ###### E. Droit sur des inventions et des designs
 
@@ -6536,7 +6570,7 @@ Lorsque le commissionnaire peut se porter personnellement acheteur ou vendeur et
 
 Le commissionnaire n’est plus admis à se porter personnellement acheteur ou vendeur, si le commettant a révoqué son ordre et que la révocation soit parvenue au commissionnaire avant que celui-ci ait expédié l’avis de l’exécution du mandat.
 
-#### B. Du commissionnaire-expéditeur
+#### B. Du commissionnaire- expéditeur
 
 ##### Art. 439 <a id="art-439"></a>
 
@@ -6703,7 +6737,7 @@ Le voiturier est tenu d’aviser le destinataire aussitôt après l’arrivée d
 
 <sup>3</sup> Le présent article n’est pas applicable aux camionneurs.
 
-#### E. Responsabilité du commissionnaire-expéditeur
+#### E. Responsabilité du commissionnaire- expéditeur
 
 ##### Art. 457 <a id="art-457"></a>
 
@@ -8278,7 +8312,7 @@ Les créanciers sociaux et la société ne jouissent, dans la faillite d’un co
 
 [^art_620-1]: Nouveau terme selon le ch. II 1 de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757). Il a été tenu compte de cette modification dans tout le présent texte.
 
-##### B. Capital-actions minimum
+##### B. Capital- actions minimum
 
 ###### Art. 621[^art_621-1] <a id="art-621"></a>
 
@@ -8607,7 +8641,7 @@ Sont inscrits au registre du commerce:
 
 [^art_648-1]: Abrogés par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757).
 
-##### K. Augmentation du capital-actions
+##### K. Augmentation du capital- actions
 
 ###### I. Augmentation ordinaire et augmentation autorisée
 
@@ -8933,7 +8967,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil d’admi
 
 [^art_656a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juillet 1992 (RO 1992 733 785; FF 1983 II 757).
 
-###### II. Capital-participation et capital-actions
+###### II. Capital- participation et capital-actions
 
 ###### Art. 656*b*[^art_656b-1] <a id="art-656b"></a>
 
@@ -10527,7 +10561,7 @@ Pour les sociétés soumises à la vérification de réviseurs particulièrement
 
 ###### Art. 733 <a id="art-733"></a>
 
-Lorsque l’assemblée générale a décidé de réduire le capital-actions, le conseil d’administration publie la décision trois fois dans la *Feuille of**ficielle suisse du com**merce* et, au surplus, en la forme prévue par les statuts et elle avise les créanciers que, dans les deux mois qui suivront la troisième publication dans la *Feuille offi**cielle suisse du commerce,* ils pourront produire leurs créances et exiger d’être désintéressés ou garantis.
+Lorsque l’assemblée générale a décidé de réduire le capital-actions, le conseil d’administration publie la décision trois fois dans la *Feuille officielle suisse du com**merce* et, au surplus, en la forme prévue par les statuts et elle avise les créanciers que, dans les deux mois qui suivront la troisième publication dans la *Feuille offi**cielle suisse du commerce,* ils pourront produire leurs créances et exiger d’être désintéressés ou garantis.
 
 ##### C. Opération de réduction
 
@@ -10751,7 +10785,7 @@ Toutes les personnes qui s’occupent de la vérification des comptes annuels et
 
 <sup>1</sup> Dans la faillite de la société lésée, les créanciers sociaux ont aussi le droit de demander le paiement à la société de dommages-intérêts. Toutefois, les droits des actionnaires et des créanciers sociaux sont exercés en premier lieu par l’administration de la faillite.
 
-<sup>2</sup> Si l’administration de la faillite renonce à exercer ces droits, tout actionnaire ou créancier social peut le faire. Le produit sert d’abord a couvrir les créances des créanciers demandeurs, conformément aux dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_757-2]. Les actionnaires demandeurs participent à l’excédent dans la mesure de leur participation à la société; le reste tombe dans la masse.
+<sup>2</sup> Si l’administration de la faillite renonce à exercer ces droits, tout actionnaire ou créancier social peut le faire. Le produit sert d’abord à couvrir les créances des créanciers demandeurs, conformément aux dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_757-2]. Les actionnaires demandeurs participent à l’excédent dans la mesure de leur participation à la société; le reste tombe dans la masse.
 
 <sup>3</sup> Est réservée la cession de créance de la société, conformément à l’art. 260 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
 
@@ -12454,13 +12488,23 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 <sup>3</sup> Les cantons sont tenus subsidiairement du dommage non réparé par les fonctionnaires responsables.
 
-##### III. Ordonnances du Conseil fédéral
+##### III. Ordonnances 1. En général
 
 ###### Art. 929 <a id="art-929"></a>
 
 <sup>1</sup> Le Conseil fédéral prend les ordonnances relatives à l’organisation, à la tenue et à la surveillance du registre du commerce, à la procédure, aux émoluments, ainsi qu’aux voies de recours.
 
 <sup>2</sup> Les émoluments doivent être proportionnés à l’importance économique de l’entreprise.
+
+##### 2. Tenue informatisée du registre du commerce
+
+###### Art. 929*a*[^art_929a-1] <a id="art-929a"></a>
+
+<sup>1</sup> Le Conseil fédéral édicte les dispositions concernant la tenue informatisée du registre du commerce et l’échange électronique des données entre les autorités du registre du commerce. Il peut en particulier prescrire aux cantons la tenue informatisée du registre du commerce, l’acceptation de pièces justificatives produites sous forme électronique, la saisie électronique de pièces justificatives et la transmission de données sous forme électronique.
+
+<sup>2</sup> Le Conseil fédéral règle les conditions auxquelles, le cas échéant, le dépôt électronique de réquisitions et de pièces justificatives aux offices du registre du commerce est admissible. Il peut édicter des dispositions sur la conservation des pièces justificatives et prescrire aux cantons l’établissement d’extraits certifiés conformes du registre du commerce sous forme électronique.
+
+[^art_929a-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
 
 ##### IV. Publicité
 
@@ -12476,7 +12520,11 @@ Le registre du commerce est public; la publicité s’applique aux demandes d’
 
 <sup>2</sup> De même toutes les publications exigées par la loi sont faites dans la *Feuille offi**cielle suisse du commerce*.
 
+<sup>2bis</sup> Le Conseil fédéral peut mettre à la disposition du public les informations publiées dans la Feuille officielle suisse du commerce sous une autre forme.[^art_931-1]
+
 <sup>3</sup> Le Conseil fédéral édicte les prescriptions relatives à l’organisation de la *Feuille officielle suisse du commerce*.
+
+[^art_931-1]: Introduit par le ch. 2 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 (RS 943.03).
 
 #### B. Inscriptions
 
@@ -15012,7 +15060,7 @@ d. ...
 
 #### Art. 2 <a id="art-2-2"></a>
 
-Les articles premier et 13 de la loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^art_2-1] sont complétés comme il suit (à l’art. 1, let. i et k, à l’art. 13, let. h et i):
+Les art. 1 et 13 de la loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^art_2-1] sont complétés comme il suit (à l’art. 1, let. i et k, à l’art. 13, let. h et i):
 
 …
 
@@ -15054,7 +15102,7 @@ Section 7 (du Chapitre 2):
 
 …
 
-Art. 22a
+Art. 22a[^art_2-3]
 
 …
 
@@ -15067,6 +15115,7 @@ Art. 25b
 …
 
 [^art_2-2]: RS 221.213.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^art_2-3]: Cet art. a actuellement une nouvelle teneur.
 
 ### Art. 3 <a id="art-3-3"></a>
 
@@ -15100,7 +15149,7 @@ Art. 325bis
 
 …
 
-Art. 326, titre marginal
+Art. 326, titre marginal[^art_4-2]
 
 …
 
@@ -15109,6 +15158,7 @@ Art. 326bis
 …
 
 [^art_4-1]: RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+[^art_4-2]: Cet art. a actuellement une nouvelle teneur.
 
 ### Art. 5 <a id="art-5-2"></a>
 
@@ -15186,9 +15236,9 @@ Ne concerne que le texte allemand.
 
 #### Art. 2 <a id="art-2-4"></a>
 
-Le code civil suisse du 10 décembre 1907[^art_2-3] est modifié comme il suit:
+Le code civil suisse du 10 décembre 1907[^art_2-4] est modifié comme il suit:
 
-1\. Art. 89bis, titre marginal et al. 1, 3, 4[^art_2-4]
+1\. Art. 89bis, titre marginal et al. 1, 3, 4[^art_2-5]
 
 …
 
@@ -15196,8 +15246,8 @@ Le code civil suisse du 10 décembre 1907[^art_2-3] est modifié comme il suit:
 
 …
 
-[^art_2-3]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-[^art_2-4]: L’al. 4 a actuellement une nouvelle teneur.
+[^art_2-4]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+[^art_2-5]: L’al. 4 est abrogé.
 
 ### Modification de la loi sur le contrat d’assurance
 
@@ -15215,13 +15265,13 @@ Art. 87
 
 #### Art. 4 <a id="art-4-4"></a>
 
-La loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture)[^art_4-2] est modifiée comme il suit:
+La loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture)[^art_4-3] est modifiée comme il suit:
 
 Art. 100, al. 1
 
 …
 
-[^art_4-2]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
+[^art_4-3]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 
 ### Modification de la loi sur le travail
 
@@ -15262,7 +15312,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 - 11. les art. 20, al. 2, et 59 de la loi fédérale du 20 septembre 1963 sur la formation professionnelle[^art_6-10];
 - 12. les art. 64 et 72, al. 2, let. a*,* de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail)[^art_6-11].
 
-[^art_6-1]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
+[^art_6-1]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
 [^art_6-2]: RS 821.41
 [^art_6-3]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
 [^art_6-4]: [RS 2 768; RO 1966 57 art. 69]
@@ -15309,12 +15359,12 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 #### Art. 2 <a id="art-2-5"></a>
 
-L’art. 219[^art_2-5] de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_2-6] est complété par la disposition suivante:
+L’art. 219[^art_2-6] de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_2-7] est complété par la disposition suivante:
 
 «Troisième classe, c. ...
 
-[^art_2-5]: Cet art. a été partiellement modifié.
-[^art_2-6]: RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[^art_2-6]: Cet art. a été partiellement modifié.
+[^art_2-7]: RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 ### C. Entrée en vigueur
 
@@ -15378,9 +15428,9 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 [^art_3-5]: Actuellement «de prévoyance» (LF du 21 mars 1958 – RO 1958 389).
 [^art_3-6]: Cet article a actuellement une nouvelle teneur.
 
-##### Art. 4[^art_4-3] <a id="art-4-5"></a>
+##### Art. 4[^art_4-4] <a id="art-4-5"></a>
 
-[^art_4-3]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
+[^art_4-4]: Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juillet 2004 (RS 221.301).
 
 ### C. Règles concernant le bilan
 
@@ -15418,7 +15468,7 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 <sup>2</sup> Toutefois, si elles subissent dans l’intervalle des modifications quelconques, elles doivent être mises en harmonie avec les règles de la législation nouvelle.
 
-### F. Papiers-valeurs
+### F. Papiers- valeurs
 
 #### I. Titres nominatifs
 
@@ -15455,16 +15505,16 @@ Les lettres de change et les chèques créés avant l’entrée en vigueur de la
 
 #### Art. 13 <a id="art-13-2"></a>
 
-Les dispositions de l’ordonnance du 20 février 1918[^art_13-1] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^art_13-2], demeurent applicables aux cas qui ont été réglés sous leur empire.
+Les dispositions de l’ordonnance du 20 février 1918[^art_13-2] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^art_13-3], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
-[^art_13-1]: [RO 34 231, 35 301, 36 637 913]
-[^art_13-2]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
+[^art_13-2]: [RO 34 231, 35 301, 36 637 913]
+[^art_13-3]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
 
 ### H. ...
 
-#### Art. 14[^art_14-1] <a id="art-14-2"></a>
+#### Art. 14[^art_14-3] <a id="art-14-2"></a>
 
-[^art_14-1]: Abrogé par le ch. I let. c de l’annexe à la LF du 18 déc. 1987 sur le droit international privé (RS 291).
+[^art_14-3]: Abrogé par le ch. I let. c de l’annexe à la LF du 18 déc. 1987 sur le droit international privé (RS 291).
 
 ### J. Modification de la loi sur la poursuite pour dettes et la faillite
 
@@ -15501,15 +15551,17 @@ La loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne
 
 …
 
-3\. L’art. 14 est complété par un al. 4, de la teneur suivante:
+3\. L’art. 14[^art_17-2] est complété par un al. 4, de la teneur suivante:
 
 …
 
-4\. L’art. 39 est abrogé et remplacé par la disposition suivante:
+4\. L’art. 39[^art_17-3] est abrogé et remplacé par la disposition suivante:
 
 …
 
 [^art_17-1]: RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[^art_17-2]: Cet art. est abrogé.
+[^art_17-3]: Cet art. a actuellement une nouvelle teneur.
 
 ### L. Abrogation du droit civil fédéral
 
@@ -15623,7 +15675,7 @@ Art. 13, al. 2, let. a[^art_7-8], 2e tiret
 
 …
 
-Art. 14, al. 1, let. a[^art_7-9] et b
+Art. 14, al. 1, let. a et b[^art_7-9]
 
 …
 
@@ -15635,23 +15687,24 @@ Art. 4, al. 1, let. b
 
 3\. Loi fédérale du 23 juin 1978 sur la surveillance des assurances[^art_7-11]
 
-Art. 21, al. 2 à 4
+Art. 21, al. 2 à 4[^art_7-12]
 
 …
 
-Art. 42, al. 1, let. a[^art_7-12]
+Art. 42, al. 1, let. a[^art_7-13]
 
 …
 
 [^art_7-4]: RS 641.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [^art_7-5]: Cette disposition a actuellement une nouvelle teneur.
-[^art_7-6]: Cette disposition a actuellement une nouvelle teneur.
-[^art_7-7]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-6]: Cette disposition est abrogée.
+[^art_7-7]: Cette disposition est abrogée.
 [^art_7-8]: Cette disposition a actuellement une nouvelle teneur.
-[^art_7-9]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-9]: Ces dispositions sont abrogées.
 [^art_7-10]: RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [^art_7-11]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^art_7-12]: Cette disposition a actuellement une nouvelle teneur.
+[^art_7-12]: L'al. 4 a actuellement une nouvelle teneur.
+[^art_7-13]: Cette disposition a actuellement une nouvelle teneur.
 
 ### D. Référendum
 
