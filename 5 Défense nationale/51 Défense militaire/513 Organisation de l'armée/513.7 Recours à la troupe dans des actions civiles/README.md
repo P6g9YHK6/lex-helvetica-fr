@@ -1,0 +1,11 @@
+# 📂 RS 513.7: Recours à la troupe dans des actions civiles
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [513.71](513.71%20Ordonnance%20sur%20le%20recours%20%C3%A0%20la%20troupe%20pour%20assurer%20le%20service%20d%27ordre%20%28OSO%29.md) | Ordonnance du 3 septembre 1997 sur le recours à la troupe pour assurer le service d'ordre (OSO) | OSO | 1997-10-01 | 1997-10-01 ([RO 1997 2141](https://fedlex.data.admin.ch/eli/oc/1997/2141_2141_2141)) |
