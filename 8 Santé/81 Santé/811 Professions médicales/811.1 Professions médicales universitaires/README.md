@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [811.112.42](811.112.42%20Ordonnance%20concernant%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20pour%E2%80%A6.md) | Ordonnance du 4 octobre 2001 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens pour la Faculté de médecine de l'Université de Bâle |  | 2001-10-04 | 2001-10-04 ([RO 2001 2558](https://fedlex.data.admin.ch/eli/oc/2001/382)) |
 | [811.112.52](811.112.52%20Ordonnance%20sur%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examen%20pour%20le%20cursus%E2%80%A6.md) | Ordonnance du 31 octobre 2000 sur l'expérimentation d'un modèle spécial d'enseignement et d'examen pour le cursus pharmaceutique de l'Ecole polytechnique fédérale de Zurich et pour le diplôme fédéral de pharmacien |  | 2000-11-01 | 2000-11-01 ([RO 2000 2810](https://fedlex.data.admin.ch/eli/oc/2000/476)) |
 | [811.112.53](811.112.53%20Ordonnance%20sur%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examen%20pour%20le%20cursus%E2%80%A6.md) | Ordonnance du 31 octobre 2000 sur l'expérimentation d'un modèle spécial d'enseignement et d'examen pour le cursus pharmaceutique du département des sciences pharmaceutiques de l'Université de Bâle et pour le diplôme fédéral de pharmacien |  | 2000-11-01 | 2000-11-01 ([RO 2000 2817](https://fedlex.data.admin.ch/eli/oc/2000/477)) |
+| [811.112.54](811.112.54%20Ordonnance%20sur%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20pour%20le%20cursus%E2%80%A6.md) | Ordonnance du 4 octobre 2001 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens pour le cursus en sciences pharmaceutiques de l'Institut de pharmacie de l'Université de Lausanne |  | 2001-10-04 | 2001-10-04 ([RO 2001 2565](https://fedlex.data.admin.ch/eli/oc/2001/383)) |
