@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [461.101](461.101%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20le%20d%C3%A9partement%20charg%C3%A9%20d%27appliquer%20les%20dispositions%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%E2%80%A6.md) | Arrêté désignant le département chargé d'appliquer les dispositions de la législation fédérale et cantonale relatives à la protection de la faune |  | 1977-09-20 | 1977-09-20 |
 | [461.102](461.102%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20des%20escargots.md) | Arrêté concernant la protection des escargots |  | 1968-02-16 | 1968-02-16 |
 | [461.105](461.105%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20de%20la%20flore.md) | Arrêté concernant la protection de la flore |  | 1965-07-13 | 1965-07-13 |
