@@ -1,0 +1,12 @@
+# 📂 VD 836.000: Allocations familiales en général
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [836.11.1](836.11.1%20ARR%C3%8AT%C3%89%20appliquant%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20fixant%20le%20r%C3%A9gime%20des%20allocations%20familiales%E2%80%A6%20%28AVLFA%29.md) | ARRÊTÉ appliquant la législation fédérale fixant le régime des allocations familiales aux travailleurs agricoles et aux petits paysans | AVLFA | 1962-07-01 | 1962-07-01 |
+| [836.15.1](836.15.1%20R%C3%88GLEMENT%20concernant%20les%20t%C3%A2ches%20suppl%C3%A9mentaires%20de%20la%20Caisse%20cantonale%20AVS%2C%20relatives%E2%80%A6%20%28RCAVS%29.md) | RÈGLEMENT concernant les tâches supplémentaires de la Caisse cantonale AVS, relatives à la Caisse générale d'allocations familiales en faveur des employés, ouvriers et fonctionnaires et à la Fédération rurale vaudoise de mutualité et d'assurances sociales, ainsi qu'au régime fédéral des allocations familiales aux travailleurs agricoles et aux petits paysans | RCAVS | 1962-07-01 | 1962-07-01 |
