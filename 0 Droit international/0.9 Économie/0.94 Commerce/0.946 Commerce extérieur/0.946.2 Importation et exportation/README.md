@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
+![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
 
 ## Actes
 
@@ -47,6 +47,7 @@
 | [0.946.293.811](0.946.293.811%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 26 avril 1962 entre la Confédération Suisse et la République de Guinée |  | 1963-07-29 | 1963-07-29 ([RO 1963 731](https://fedlex.data.admin.ch/eli/oc/1963/739_731_759)) |
 | [0.946.293.941](0.946.293.941%20Accord%20commercial%20provisoire%20avec%20la%20R%C3%A9publique%20d%27Ha%C3%AFti%20%281936%29.md) | Accord commercial provisoire du 23 décembre 1936 entre la Suisse et la République d'Haïti |  | 1936-12-23 | 1936-12-23 ([RO 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.271](0.946.294.271%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20d%27Indon%C3%A9sie%20%28avec%20protocole%20et%20%C3%A9change%20de%20lettres%29.md) | Accord commercial du 30 décembre 1954 entre la Confédération suisse et la République d'Indonésie (avec protocole et échange de lettres) |  | 1955-01-01 | 1955-01-01 ([RO 1955 64](https://fedlex.data.admin.ch/eli/oc/1955/64_64_65)) |
+| [0.946.294.321](0.946.294.321%20Accord%20de%20coop%C3%A9ration%20commerciale%2C%20%C3%A9conomique%20et%20technique%20avec%20la%20R%C3%A9publique%20d%27Irak%20%281978%29.md) | Accord de coopération commerciale, économique et technique du 11 février 1978 entre la Confédération suisse et la République d'Irak |  | 1978-11-28 | 1978-11-28 ([RO 1978 2047](https://fedlex.data.admin.ch/eli/oc/1978/2047_2047_2047)) |
 | [0.946.294.361](0.946.294.361%20Accord%20provisoire%20avec%20la%20Perse%20concernant%20l%27%C3%A9tablissement%20et%20le%20commerce%20%281928%29.md) | Accord provisoire du 28 août 1928 entre la Suisse et la Perse concernant l'établissement et le commerce |  | 1928-08-28 | 1928-08-28 ([RO 44 755](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.362](0.946.294.362%20Relations%20%C3%A9conomiques%20avec%20l%27Iran%2C%20%C3%89change%20de%20lettres%20%281964%29.md) | Relations économiques avec l'Iran, Échange de lettres du 1<sup>er</sup> février 1964 |  | 1964-02-01 | 1964-02-01 ([RO 1964 87](https://fedlex.data.admin.ch/eli/oc/1964/91_87_87)) |
 | [0.946.294.411](0.946.294.411%20%C3%89change%20de%20lettres%20entre%20le%20gouvernement%20d%27Irlande%20et%20le%20gouvernement%20suisse%20concernant%E2%80%A6%20%281951%29.md) | Échange de lettres du 26 décembre 1951 entre le gouvernement d'Irlande et le gouvernement suisse concernant la conclusion d'un accord commercial |  | 1951-12-26 | 1951-12-26 ([RO 1951 1376](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
