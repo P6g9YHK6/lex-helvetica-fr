@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Actes
 
@@ -42,6 +42,7 @@
 | [0.946.294.545](0.946.294.545%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20le%20r%C3%A8glement%20des%20rapports%20d%27assurance%E2%80%A6%20%281947%29.md) | Accord du 9 juillet 1947 entre la Confédération suisse et la République italienne concernant le règlement des rapports d'assurance et de réassurance entre les deux pays |  | 1947-07-09 | 1947-07-09 ([RO 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.295.491](0.946.295.491%20Protocole%20avec%20le%20Maroc%20concernant%20la%20clause%20de%20la%20nation%20la%20plus%20favoris%C3%A9e%20%281957%29.md) | Protocole du 29 août 1957 entre la Suisse et le Maroc concernant la clause de la nation la plus favorisée |  | 1957-08-29 | 1957-08-29 ([RO 1958 271](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
 | [0.946.295.631](0.946.295.631%20Accord%20commercial%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%281950%29.md) | Accord commercial du 2 septembre 1950 entre la Confédération suisse et les États-Unis du Mexique |  | 1950-09-02 | 1950-09-02 ([RO 1950 915](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
+| [0.946.295.891](0.946.295.891%20Accord%20de%20commerce%2C%20d%27investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord de commerce, d'investissements et de coopération technique du 28 mars 1962 entre la Confédération Suisse et la République du Niger (avec échange de lettres) |  | 1962-11-17 | 1962-11-17 ([RO 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
 | [0.946.296.142](0.946.296.142%20Arrangement%20commercial%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281938%29.md) | Arrangement commercial du 5 mai 1938 entre la Suisse et la Nouvelle-Zélande |  | 1938-05-05 | 1938-05-05 ([RO 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.296.142.1](0.946.296.142.1%20%C3%89change%20de%20notes%20avec%20le%20Gouvernement%20de%20la%20Nouvelle-Z%C3%A9lande%20concernant%20l%27arrangement%20commercial%E2%80%A6%20%281957%29.md) | Échange de notes du 6 mars 1957 entre le Gouvernement de la Confédération suisse et le Gouvernement de la Nouvelle-Zélande concernant l'arrangement commercial entre la Suisse et la Nouvelle-Zélande |  | 1957-03-22 | 1957-03-22 ([RO 1957 335](https://fedlex.data.admin.ch/eli/oc/1957/335_335_350)) |
 | [0.946.296.411](0.946.296.411%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20%281953%29.md) | Accord commercial du 20 juillet 1953 entre la Confédération suisse et la République du Pérou |  | 1954-10-21 | 1954-10-21 ([RO 1955 287](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
