@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
+![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
 
 ## Domaines
 
@@ -26,6 +26,7 @@
 | [0.142.111.631.7](0.142.111.631.7%20D%C3%A9claration%20avec%20l%27Autriche-Hongrie%20au%20sujet%20du%20rapatriement%20d%27individus%20ayant%20perdu%20leur%20droit%E2%80%A6%20%281887%29.md) | Déclaration du 21/28 octobre 1887 entre la Suisse et l'Autriche-Hongrie au sujet du rapatriement d'individus ayant perdu leur droit de cité primitif |  | 1887-10-28 | 1887-10-28 ([RO 10 266](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20D%C3%A9claration%20avec%20l%27Autriche%20concernant%20le%20droit%20de%20refoulement%20r%C3%A9ciproque%20sur%20la%20ligne%20de%20chemin%E2%80%A6%20%281911%29.md) | Déclaration du 15 mars 1911 entre la Suisse et l'Autriche concernant le droit de refoulement réciproque sur la ligne de chemin de fer St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RO 27 123](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.636](0.142.111.636%20Convention%20provisoire%20avec%20la%20R%C3%A9publique%20d%27Autriche%20concernant%20l%27activit%C3%A9%20professionnelle%E2%80%A6%20%281947%29.md) | Convention provisoire du 30 avril 1947 entre la Confédération suisse et la République d'Autriche concernant l'activité professionnelle des voyageurs de commerce et le traitement en douane des échantillons de marchandises |  | 1948-02-25 | 1948-02-25 ([RO 1948 204](https://fedlex.data.admin.ch/eli/oc/1948/216_204_178)) |
+| [0.142.111.637](0.142.111.637%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20l%27%C3%A9change%20de%20stagiaires%20%281956%29.md) | Accord du 19 mars 1956 entre la Confédération suisse et la République d'Autriche sur l'échange de stagiaires |  | 1956-05-15 | 1979-01-01 ([RO 1979 156](https://fedlex.data.admin.ch/eli/oc/1979/156_156_156)) |
 | [0.142.111.638](0.142.111.638%20Accord%20avec%20le%20Gouvernement%20f%C3%A9d%C3%A9ral%20autrichien%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%E2%80%A6%20%281950%29.md) | Accord du 14 septembre 1950 entre le Conseil fédéral suisse et le Gouvernement fédéral autrichien sur la suppression réciproque de l'obligation du visa |  | 1950-09-14 | 1950-09-14 ([RO 1951 642](https://fedlex.data.admin.ch/eli/oc/1951/644_642_660)) |
 | [0.142.111.638.1](0.142.111.638.1%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20des%20mesures%20sp%C3%A9ciales%20en%20rapport%20avec%20la%20suppression%E2%80%A6%20%281950%29.md) | Accord du 14 septembre 1950 entre la Confédération suisse et la République d'Autriche sur des mesures spéciales en rapport avec la suppression de l'obligation du visa |  | 1951-05-04 | 1951-05-04 ([RO 1951 643](https://fedlex.data.admin.ch/eli/oc/1951/645_643_662)) |
 | [0.142.111.638.3](0.142.111.638.3%20%C3%89change%20de%20lettres%20avec%20l%27Autriche%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%E2%80%A6%20%281957%29.md) | Échange de lettres du 1<sup>er</sup> juin 1957 entre la Suisse et l'Autriche concernant la suppression réciproque de l'obligation du passeport pour le passage de la frontière |  | 1957-06-15 | 1957-06-15 ([RO 1995 5029](https://fedlex.data.admin.ch/eli/oc/1995/5029_5029_5029)) |
