@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [281.33](281.33%20Ordonnance%20sur%20la%20conservation%20des%20pi%C3%A8ces%20relatives%20aux%20poursuites%20et%20aux%20faillites%20%28OCDoc%29.md) | Ordonnance du 5 juin 1996 sur la conservation des pièces relatives aux poursuites et aux faillites (OCDoc) | OCDoc | 1997-01-01 | 1997-01-01 ([RO 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
 | [281.41](281.41%20Ordonnance%20concernant%20la%20saisie%20et%20la%20r%C3%A9alisation%20de%20parts%20de%20communaut%C3%A9s%20%28OPC%29.md) | Ordonnance du 17 janvier 1923 concernant la saisie et la réalisation de parts de communautés (OPC) | OPC | 1923-04-01 | 1997-01-01 ([RO 1996 2897](https://fedlex.data.admin.ch/eli/oc/1996/2897_2897_2897)) |
 | [281.51](281.51%20Ordonnance%20concernant%20la%20saisie%2C%20le%20s%C3%A9questre%20et%20la%20r%C3%A9alisation%20des%20droits%20d%C3%A9coulant%E2%80%A6%20%28OSAss%29.md) | Ordonnance du 10 mai 1910 concernant la saisie, le séquestre et la réalisation des droits découlant d'assurances d'après la loi fédérale du 2 avril 1908 sur le contrat d'assurance (OSAss) | OSAss | 1910-07-01 | 1997-01-01 ([RO 1996 2917](https://fedlex.data.admin.ch/eli/oc/1996/2917_2917_2917)) |
+| [281.52](281.52%20Ordonnance%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20sur%20la%20faillite%20de%20la%20soci%C3%A9t%C3%A9%20coop%C3%A9rative%20%28OFCoop%29.md) | Ordonnance du Tribunal fédéral du 20 décembre 1937 sur la faillite de la société coopérative (OFCoop) | OFCoop | 1938-01-12 | 1997-01-01 ([RO 1996 2920](https://fedlex.data.admin.ch/eli/oc/1996/2920_2920_2920)) |
