@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [850.60](850.60%20Ordonnance%20concernant%20l%27application%20de%20la%20loi%20sur%20l%27int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28ODIPH%29.md) | Ordonnance concernant l'application de la loi sur l'intégration des personnes handicapées | ODIPH | 1996-05-01 | 1996-05-01 |
 | [850.600](850.600%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20aux%20investissements%20en%20vertu%20de%20la%20loi%E2%80%A6.md) | Règlement concernant l'octroi de subventions aux investissements en vertu de la loi sur l'intégration des personnes handicapées |  | 1994-01-19 | 1994-02-11 |
 | [850.601](850.601%20Arr%C3%AAt%C3%A9%20sur%20les%20aides%20financi%C3%A8res%20pour%20la%20suppression%20des%20barri%C3%A8res%20architecturales%20dans%E2%80%A6.md) | Arrêté sur les aides financières pour la suppression des barrières architecturales dans les constructions et installations existantes |  | 1994-01-01 | 1994-01-01 |
+| [857.1](857.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20centres%20de%20consultation%20en%20mati%C3%A8re%20de%20grossesse.md) | Loi d'application de la loi fédérale sur les centres de consultation en matière de grossesse |  | 1996-05-01 | 1996-05-01 |
