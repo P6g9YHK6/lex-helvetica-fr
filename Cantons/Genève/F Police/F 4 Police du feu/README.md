@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [F 4 05.12](F%204%2005.12%20R%C3%A8glement%20destin%C3%A9%20%C3%A0%20favoriser%20l%27acquisition%20d%27extincteurs%20avec%20une%20participation%20financi%C3%A8re%E2%80%A6.md) | Règlement destiné à favoriser l'acquisition d'extincteurs avec une participation financière de l'Etat |  | 2003-08-01 | 2003-08-01 |
 | [F 4 10.03](F%204%2010.03%20Convention%20relative%20%C3%A0%20l%27intervention%20du%20service%20d%27incendie%20et%20de%20secours%20hors%20du%20territoire%E2%80%A6%20%28CISIS%29.md) | Convention relative à l'intervention du service d'incendie et de secours hors du territoire de la Ville de Genève et à sa collaboration avec les services de sécurité de l'aéroport international de Genève | CISIS | 1996-09-05 | 1996-09-05 |
 | [F 4 15](F%204%2015%20Loi%20sur%20les%20caisses%20de%20secours%20des%20sapeurs-pompiers%20%28LCSSP%29.md) | Loi sur les caisses de secours des sapeurs-pompiers | LCSSP | 1923-01-01 | 1923-01-01 |
+| [F 4 15.01](F%204%2015.01%20R%C3%A8glement%20sur%20les%20caisses%20de%20secours%20et%20primes%20d%E2%80%99anciennet%C3%A9%20des%20sapeurs-pompiers%20des%20trois%E2%80%A6%20%28RCSSP%29.md) | Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers des trois arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac | RCSSP | 2004-09-02 | 2004-09-02 |
