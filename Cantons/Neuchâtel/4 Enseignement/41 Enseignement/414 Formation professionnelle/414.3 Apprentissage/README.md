@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [414.301.1](414.301.1%20Arr%C3%AAt%C3%A9%20instituant%20l%27obligation%20de%20fournir%20une%20attestation%20m%C3%A9dicale%20avant%20l%27entr%C3%A9e%20en%20apprentissage%E2%80%A6.md) | Arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée en apprentissage dans les professions de boulanger et de boulanger-pâtissier |  | 1984-04-11 | 1984-04-11 |
 | [414.301.2](414.301.2%20Arr%C3%AAt%C3%A9%20instituant%20l%27obligation%20de%20fournir%20une%20attestation%20m%C3%A9dicale%20avant%20l%27entr%C3%A9e%20en%20apprentissage%E2%80%A6.md) | Arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée en apprentissage dans les professions de cuisinier, cuisinière ou de sommelier, sommelière |  | 1984-04-11 | 1984-04-11 |
+| [414.301.3](414.301.3%20Arr%C3%AAt%C3%A9%20instituant%20l%27obligation%20de%20fournir%20une%20attestation%20m%C3%A9dicale%20avant%20l%27entr%C3%A9e%20en%20apprentissage%E2%80%A6.md) | Arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée en apprentissage dans la profession de peintre en automobiles |  | 1984-08-28 | 1984-08-28 |
+| [414.301.4](414.301.4%20Arr%C3%AAt%C3%A9%20instituant%20l%27obligation%20de%20fournir%20une%20attestation%20m%C3%A9dicale%20avant%20l%27entr%C3%A9e%20en%20apprentissage%E2%80%A6.md) | Arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée en apprentissage dans la profession de peintre en bâtiment |  | 1984-08-28 | 1984-08-28 |
