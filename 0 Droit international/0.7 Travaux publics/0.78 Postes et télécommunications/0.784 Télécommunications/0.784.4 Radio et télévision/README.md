@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [0.784.403.332](0.784.403.332%20%C3%89change%20de%20lettres-10%20janvier%201980%20avec%20l%27Espagne%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20de%20permis%E2%80%A6%20%281979%29.md) | Échange de lettres des 18 avril 1979/10 janvier 1980 entre la Suisse et l'Espagne relatif à la délivrance de permis aux radioamateurs |  | 1980-01-25 | 1980-01-25 ([RO 1990 1992](https://fedlex.data.admin.ch/eli/oc/1990/1992_1992_1992)) |
 | [0.784.403.336](0.784.403.336%20%C3%89change%20de%20lettres%20avec%20les%20%C3%89tats-Unis%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20de%20permis%20aux%20radioamateurs%20%281967%29.md) | Échange de lettres des 12 janvier/16 mai 1967 entre la Suisse et les États-Unis relatif à la délivrance de permis aux radioamateurs |  | 1967-05-16 | 1967-05-16 ([RO 1991 797](https://fedlex.data.admin.ch/eli/oc/1991/797_797_797)) |
 | [0.784.403.367](0.784.403.367%20%C3%89change%20de%20lettres%20avec%20la%20Grande-Bretagne%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20de%20permis%20aux%20radioamateurs%20%281967%29.md) | Échange de lettres des 27/29 juin 1967 entre la Suisse et la Grande-Bretagne relatif à la délivrance de permis aux radioamateurs |  | 1967-06-29 | 1967-06-29 ([RO 1991 1349](https://fedlex.data.admin.ch/eli/oc/1991/1349_1349_1349)) |
+| [0.784.403.372](0.784.403.372%20%C3%89change%20de%20lettres%20avec%20la%20Gr%C3%A8ce%20concernant%20les%20radioamateurs%20%281994%29.md) | Échange de lettres des 10 juin/13 juillet 1994 entre la Suisse et la Grèce concernant les radioamateurs |  | 1994-08-27 | 1994-08-27 ([RO 1995 4837](https://fedlex.data.admin.ch/eli/oc/1995/4837_4837_4837)) |
 | [0.784.403.745](0.784.403.745%20%C3%89change%20de%20lettres%20avec%20la%20Tha%C3%AFlande%20concernant%20les%20radioamateurs%20%281993%29.md) | Échange de lettres des 19 juillet/26 octobre 1993 entre la Suisse et la Thaïlande concernant les radioamateurs |  | 1993-12-10 | 1993-12-10 ([RO 1994 131](https://fedlex.data.admin.ch/eli/oc/1994/131_131_131)) |
