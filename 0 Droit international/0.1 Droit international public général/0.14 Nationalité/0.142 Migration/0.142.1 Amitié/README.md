@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 92](https://img.shields.io/badge/Actes-92-A3261F)
+![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
 
 ## Domaines
 
@@ -78,6 +78,7 @@
 | [0.142.114.941](0.142.114.941%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20du%20Lib%C3%A9ria%20%281963%29.md) | Traité d'amitié et de commerce du 23 juillet 1963 entre la Confédération suisse et la République du Libéria |  | 1964-09-22 | 1964-09-22 ([RO 1965 389](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281874%29.md) | Convention d'établissement du 6 juillet 1874 entre la Suisse et la Principauté de Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RO 1 414](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.162](0.142.115.162%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lituanie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 4 octobre 1995 entre le Conseil fédéral suisse et le Gouvernement de la République de Lituanie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-11-03 | 1995-11-03 ([RO 1997 154](https://fedlex.data.admin.ch/eli/oc/1997/154_154_154)) |
+| [0.142.115.169](0.142.115.169%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lituanie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 26 septembre 1996 entre le Conseil fédéral suisse et le Gouvernement de la République de Lituanie relatif à la réadmission de personnes en situation irrégulière (Accord sur la réadmission) (avec prot.) |  | 1996-11-01 | 1996-11-01 ([RO 1996 2988](https://fedlex.data.admin.ch/eli/oc/1996/2988_2988_2988)) |
 | [0.142.115.187](0.142.115.187%20Arrangement%20avec%20le%20Luxembourg%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 20 octobre 1948 entre la Suisse et le Luxembourg réglant l'échange de stagiaires |  | 1948-10-20 | 1948-10-20 ([RO 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.115.632](0.142.115.632%20%C3%89change%20de%20notes-20%20janvier%201994%20avec%20le%20Mexique%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%E2%80%A6%20%281994%29.md) | Échange de notes des 16 décembre 1993/20 janvier 1994 entre la Suisse et le Mexique concernant la suppression réciproque du visa pour les titulaires d'un passeport diplomatique, officiel et de service |  | 1994-02-01 | 1994-02-01 ([RO 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
 | [0.142.115.677](0.142.115.677%20Accord%20avec%20le%20Gouvernement%20de%20S.A.S.%20le%20Prince%20Souverain%20de%20Monaco%20r%C3%A9glant%20l%27%C3%A9change%E2%80%A6%20%281996%29.md) | Accord du 25 mars 1996 entre le Conseil fédéral suisse et le Gouvernement de S.A.S. le Prince Souverain de Monaco réglant l'échange de stagiaires |  | 1996-03-25 | 1996-03-25 ([RO 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
