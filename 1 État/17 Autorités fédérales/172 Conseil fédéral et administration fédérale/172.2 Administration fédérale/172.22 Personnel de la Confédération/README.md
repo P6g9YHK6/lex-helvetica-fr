@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -19,3 +19,4 @@
 | [172.221.104.1](172.221.104.1%20Ordonnance%20sur%20les%20rapports%20de%20service%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux%20et%20chefs%20des%20services%20d%27information%E2%80%A6.md) | Ordonnance du 30 janvier 1991 sur les rapports de service des secrétaires généraux et chefs des services d'information des départements |  | 1991-02-01 | 1999-01-01 ([RO 1999 744](https://fedlex.data.admin.ch/eli/oc/1999/112)) |
 | [172.221.104.2](172.221.104.2%20Ordonnance%20sur%20le%20statut%20des%20collaborateurs%20personnels%20des%20chefs%20de%20d%C3%A9partement.md) | Ordonnance du 25 février 1980 sur le statut des collaborateurs personnels des chefs de département |  | 1981-03-15 | 1999-02-01 ([RO 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
 | [172.221.104.3](172.221.104.3%20Ordonnance%20sur%20l%27engagement%20de%20fonctionnaires%20f%C3%A9d%C3%A9raux%20dans%20des%20organisations%20internationales.md) | Ordonnance du 31 mars 1993 sur l'engagement de fonctionnaires fédéraux dans des organisations internationales |  | 1993-05-01 | 1999-01-01 ([RO 1998 2614](https://fedlex.data.admin.ch/eli/oc/1998/2614_2614_2614)) |
+| [172.221.104.4](172.221.104.4%20Ordonnance%20sur%20l%27engagement%20de%20personnel%20dans%20des%20actions%20de%20maintien%20de%20la%20paix%20et%20de%20bons%20offices.md) | Ordonnance du 24 avril 1996 sur l'engagement de personnel dans des actions de maintien de la paix et de bons offices |  | 1996-05-01 | 1999-09-01 ([RO 1999 2449](https://fedlex.data.admin.ch/eli/oc/1999/374)) |
