@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [162.1](162.1%20Tribunal%20cantonal/) | Tribunal cantonal | <details><summary>1 actes, voir le contenu</summary>📄 <a href="162.1%20Tribunal%20cantonal/162.102%20R%C3%A8glement%20du%20Tribunal%20cantonal.md">162.102</a> Règlement du Tribunal cantonal</details> |
 | [162.22](162.22%20Tribunal%20des%20prud%27hommes/) | Tribunal des prud'hommes | <details><summary>2 actes, voir le contenu</summary>📄 <a href="162.22%20Tribunal%20des%20prud%27hommes/162.221.0%20Loi%20portant%20r%C3%A9vision%20de%20la%20loi%20sur%20la%20nomination%20et%20la%20juridiction%20des%20prud%27hommes.md">162.221.0</a> Loi portant révision de la loi sur la nomination et la juridiction des prud&#x27;hommes<br>📄 <a href="162.22%20Tribunal%20des%20prud%27hommes/162.221.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20indemnit%C3%A9s%20pay%C3%A9es%20en%20mati%C3%A8re%20de%20prud%27hommes.md">162.221.1</a> Arrêté concernant le tarif des indemnités payées en matière de prud&#x27;hommes</details> |
 | [162.6](162.6%20Statut%20des%20magistrats%20et%20fonctionnaires%20judiciaires/) | Statut des magistrats et fonctionnaires judiciaires | <details><summary>2 actes, voir le contenu</summary>📄 <a href="162.6%20Statut%20des%20magistrats%20et%20fonctionnaires%20judiciaires/162.611%20Arr%C3%AAt%C3%A9%20concernant%20le%20statut%20des%20magistrats%20de%20l%27ordre%20judiciaire.md">162.611</a> Arrêté concernant le statut des magistrats de l&#x27;ordre judiciaire<br>📄 <a href="162.6%20Statut%20des%20magistrats%20et%20fonctionnaires%20judiciaires/162.612%20Loi%20concernant%20les%20mesures%20de%20pr%C3%A9voyance%20en%20faveur%20des%20magistrats%20de%20l%27ordre%20judiciaire.md">162.612</a> Loi concernant les mesures de prévoyance en faveur des magistrats de l&#x27;ordre judiciaire</details> |
