@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [0.453](0.453%20Convention%20sur%20le%20commerce%20international%20des%20esp%C3%A8ces%20de%20faune%20et%20de%20flore%20sauvages%20menac%C3%A9es%E2%80%A6%20%281973%29.md) | Convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction (avec annexes I à IV) |  | 1975-07-01 | 2000-07-19 ([RO 2001 1978](https://fedlex.data.admin.ch/eli/oc/2001/302)) |
 | [0.455](0.455%20Convention%20relative%20%C3%A0%20la%20conservation%20de%20la%20vie%20sauvage%20et%20du%20milieu%20naturel%20de%20l%27Europe%20%281979%29.md) | Convention du 19 septembre 1979 relative à la conservation de la vie sauvage et du milieu naturel de l'Europe (avec annexes) |  | 1982-06-01 | 1999-03-06 ([RO 2008 3257](https://fedlex.data.admin.ch/eli/oc/2008/439)) |
 | [0.456](0.456%20Convention%20europ%C3%A9enne%20pour%20la%20protection%20des%20animaux%20de%20compagnie%20%281987%29.md) | Convention européenne du 13 novembre 1987 pour la protection des animaux de compagnie |  | 1994-06-01 | 2002-02-25 ([RO 2002 3504](https://fedlex.data.admin.ch/eli/oc/2002/524)) |
+| [0.457](0.457%20Convention%20europ%C3%A9enne%20sur%20la%20protection%20des%20animaux%20vert%C3%A9br%C3%A9s%20utilis%C3%A9s%20%C3%A0%20des%20fins%20exp%C3%A9rimentales%E2%80%A6%20%281986%29.md) | Convention européenne du 18 mars 1986 sur la protection des animaux vertébrés utilisés à des fins expérimentales ou à  d'autres fins scientifiques (avec annexes) |  | 1994-06-01 | 2004-08-04 ([RO 2004 5001](https://fedlex.data.admin.ch/eli/oc/2004/760)) |
