@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [90](90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/) | Développement général de l'économie | <details><summary>1 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/901%20Politique%20r%C3%A9gionale/">901</a> Politique régionale (1)</details> |
+| [90](90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/) | Développement général de l'économie | <details><summary>2 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/900%20Promotion%20de%20l%27%C3%A9conomie%20cantonale/">900</a> Promotion de l&#x27;économie cantonale (1)<br>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/901%20Politique%20r%C3%A9gionale/">901</a> Politique régionale (1)</details> |
 | [91](91%20Agriculture/) | Agriculture | <details><summary>2 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/916%20Production/">916</a> Production (2)</details> |
 | [92](92%20For%C3%AAts/) | Forêts – Chasse – Pêche | <details><summary>1 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts/922%20Chasse/">922</a> Chasse (1)</details> |
 | [93](93%20Industrie%20et%20artisanat/) | Industrie et artisanat | <details><summary>2 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20artisanat/931%20Mines%20et%20carri%C3%A8res/">931</a> Mines et carrières (1)<br>📂 <a href="93%20Industrie%20et%20artisanat/933%20Services/">933</a> Services (1)</details> |
