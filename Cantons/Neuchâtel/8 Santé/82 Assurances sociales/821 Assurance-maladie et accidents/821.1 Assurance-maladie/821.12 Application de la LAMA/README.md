@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -29,3 +29,4 @@
 | [821.125.91](821.125.91%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20de%20l%27Office%20m%C3%A9dico-p%C3%A9dagogique%20pour%20les%20assur%C3%A9s%20des%20caisses%E2%80%A6.md) | Arrêté fixant les tarifs de l'Office médico-pédagogique pour les assurés des caisses d'assurance-maladie reconnues |  | 1992-01-15 | 1992-01-15 |
 | [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 1991-01-01 |
 | [821.128.20](821.128.20%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20l%27Association%20neuch%C3%A2teloise%20des%20%C3%A9tablissements%20pour%20malades%E2%80%A6.md) | Arrêté approuvant la convention du 18 mars 1980 entre l'Association neuchâteloise des établissements pour malades et la Fédération cantonale neuchâteloise des sociétés de secours mutuels concernant l'hospitalisation dans les hôpitaux neuchâtelois des assurés des caisses-maladie, domiciliés en Suisse mais hors du canton |  | 1980-01-01 | 1980-01-01 |
+| [821.128.22](821.128.22%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%2013%20%C3%A0%20la%20convention%20d%27hospitalisation%20dans%E2%80%A6%20%28convenance%20personnelle%29.md) | Arrêté approuvant l'avenant N° 13 à la convention d'hospitalisation dans les établissements neuchâtelois des assurés des caisses-maladie domiciliés hors canton (convenance personnelle) |  | 1992-03-02 | 1992-03-02 |
