@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [172.056.12](172.056.12%20Ordonnance%20sur%20l%27adaptation%20des%20valeurs%20seuils%20des%20march%C3%A9s%20publics%20pour%20l%27ann%C3%A9e%202000%20%281999%29.md) | Ordonnance du 8 décembre 1999 sur l'adaptation des valeurs seuils des marchés publics pour l'année 2000 |  | 2000-01-01 | 2000-01-01 ([RO 1999 3496](https://fedlex.data.admin.ch/eli/oc/1999/491)) |
+| [172.057.31](172.057.31%20Ordonnance%20relative%20%C3%A0%20l%27utilisation%20de%20v%C3%A9hicules%20de%20location%20et%20de%20v%C3%A9hicules%20de%20la%20flotte%20officielle%E2%80%A6.md) | Ordonnance du 21 novembre 1990 relative à l'utilisation de véhicules de location et de véhicules de la flotte officielle par des agents de la Confédération |  | 1990-12-01 | 2000-01-01 ([RO 2000 198](https://fedlex.data.admin.ch/eli/oc/2000/35)) |
