@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
@@ -15,4 +15,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [432.41](432.41%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20la%20participation%20et%20l%27aide%20financi%C3%A8re%20%C3%A0%20la%20Fondation%20du%20Mus%C3%A9e%20international%E2%80%A6.md) | Loi fédérale du 5 octobre 2001 concernant la participation et l'aide financière à la Fondation du Musée international de la Croix-Rouge et du Croissant-Rouge |  | 2002-08-01 | 2002-08-01 ([RO 2002 1902](https://fedlex.data.admin.ch/eli/oc/2002/282)) |
 | [432.51](432.51%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20l%27octroi%20d%27une%20aide%20financi%C3%A8re%20au%20Mus%C3%A9e%20suisse%20des%20transports.md) | Arrêté fédéral du 18 décembre 1998 concernant l'octroi d'une aide financière au Musée suisse des transports |  | 1999-07-01 | 1999-07-01 ([RO 1999 1703](https://fedlex.data.admin.ch/eli/oc/1999/261)) |
