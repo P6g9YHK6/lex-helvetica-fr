@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
+![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [821.121.3](821.121.3%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20d%27admission%20des%20homes%20pour%20personnes%20%C3%A2g%C3%A9es%20sur%20la%20liste%20cantonale%E2%80%A6.md) | Arrêté fixant les conditions d'admission des homes pour personnes âgées sur la liste cantonale au sens de l'article 39 LAMal |  | 1998-01-01 | 1998-01-01 |
 | [821.121.4](821.121.4%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20hospitaliers%20applicables%20aux%20assur%C3%A9s%20des%20caisses%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les tarifs hospitaliers applicables aux assurés des caisses d'assurance-maladie reconnues, non bénéficiaires d'une convention d'hospitalisation |  | 1986-02-19 | 1986-02-19 |
+| [821.121.61](821.121.61%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20frais%20hospitaliers%20cons%C3%A9cutifs%20%C3%A0%20l%27ex%C3%A9cution%20d%27une%20mesure%E2%80%A6.md) | Arrêté concernant la prise en charge des frais hospitaliers consécutifs à l'exécution d'une mesure pénale |  | 1998-11-11 | 1998-11-11 |
 | [821.125.10](821.125.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20chiropraticiens%20et%20caisses-maladie.md) | Arrêté approuvant la convention entre chiropraticiens et caisses-maladie |  | 1987-04-01 | 1987-04-01 |
 | [821.125.12](821.125.12%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20F%C3%A9d%C3%A9ration%20neuch%C3%A2teloise%20des%20assureurs-maladie%20%28FNAM%29%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association neuchâteloise des chiropraticiens (ANC), fixant la valeur du point pour les prestations chiropratiques |  | 1998-09-02 | 1998-09-02 |
 | [821.125.15](821.125.15%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20conclu%20entre%20la%20F%C3%A9d%C3%A9ration%20neuch%C3%A2teloise%E2%80%A6%20%28ARLD%29.md) | Arrêté approuvant l'accord tarifaire conclu entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association romande des logopédistes, section neuchâteloise (ARLD) |  | 1998-09-28 | 1998-09-28 |
