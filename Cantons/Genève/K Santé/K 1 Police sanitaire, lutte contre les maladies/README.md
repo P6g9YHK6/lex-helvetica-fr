@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [K 1 25](K%201%2025%20Loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%20et%20sur%20la%20surveillance%E2%80%A6%20%28LPAAM%29.md) | Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques | LPAAM | 2002-03-01 | 2002-03-01 |
 | [K 1 25.01](K%201%2025.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%E2%80%A6.md) | Règlement d'exécution de la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques |  | 1994-01-01 | 1994-01-01 |
 | [K 1 30.04](K%201%2030.04%20R%C3%A8glement%20sur%20l%27office%20de%20coordination%20et%20d%27information%20pour%20personnes%20handicap%C3%A9es%E2%80%A6.md) | Règlement sur l'office de coordination et d'information pour personnes handicapées et sur la commission consultative pour la déficience mentale |  | 1994-01-01 | 1994-01-01 |
+| [K 1 35](K%201%2035%20Loi%20sur%20le%20centre%20d%E2%80%99int%C3%A9gration%20professionnelle.md) | Loi sur le centre d’intégration professionnelle |  | 2005-03-31 | 2005-03-31 |
 | [K 1 36](K%201%2036%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LIPH%29.md) | Loi sur l’intégration des personnes handicapées | LIPH | 2005-01-01 | 2005-01-01 |
 | [K 1 36.01](K%201%2036.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28RIPH%29.md) | Règlement d’application de la loi sur l’intégration des personnes handicapées | RIPH | 2004-01-01 | 2004-01-01 |
 | [K 1 40](K%201%2040%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20socio-%C3%A9ducatifs%20pour%20personnes%20handicap%C3%A9es%20mentales.md) | Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales |  | 1994-06-25 | 1994-06-25 |
