@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -38,3 +38,4 @@
 | [0.973.276.322](0.973.276.322%20Accord%20avec%20la%20R%C3%A9publique%20turque%20concernant%20l%27octroi%20d%27un%20pr%C3%AAt%20de%204%20millions%20de%20francs%20suisses%E2%80%A6%20%281965%29.md) | Accord du 5 février 1965 entre la Confédération suisse et la République turque concernant l'octroi d'un prêt de 4 millions de francs suisses à la Turquie |  | 1965-02-26 | 1965-02-26 ([RO 1965 218](https://fedlex.data.admin.ch/eli/oc/1965/218_218_218)) |
 | [0.973.276.323](0.973.276.323%20Accord%20avec%20la%20R%C3%A9publique%20de%20Turquie%20concernant%20un%20cr%C3%A9dit%20de%207%20millions%20de%20francs%20suisses%E2%80%A6%20%281965%29.md) | Accord du 3 décembre 1965 entre la Confédération Suisse et la République de Turquie concernant un crédit de 7 millions de francs suisses à la Turquie |  | 1966-01-29 | 1966-01-29 ([RO 1966 421](https://fedlex.data.admin.ch/eli/oc/1966/405_421_421)) |
 | [0.973.276.338](0.973.276.338%20Accord%20avec%20la%20R%C3%A9publique%20de%20Turquie%20concernant%20un%20cr%C3%A9dit%20de%2035%20millions%20de%20francs%20au%20titre%E2%80%A6%20%281980%29.md) | Accord du 17 octobre 1980 entre la Confédération suisse et la République de Turquie concernant un crédit de 35 millions de francs au titre d'aide économique à la Turquie |  | 1981-09-23 | 1981-09-23 ([RO 1981 1597](https://fedlex.data.admin.ch/eli/oc/1981/1597_1597_1597)) |
+| [0.973.276.338.1](0.973.276.338.1%20%C3%89change%20de%20lettres%20relatif%20%C3%A0%20l%27Accord%20avec%20la%20R%C3%A9publique%20de%20Turquie%20concernant%20un%20cr%C3%A9dit%20de%2035%E2%80%A6%20%281982%29.md) | Échange de lettres des 10 mai/28 juin 1982 relatif à l'Accord entre la Confédération suisse et la République de Turquie concernant un crédit de 35 millions de francs au titre d'aide économique à la Turquie |  | 1982-06-28 | 1982-06-28 ([RO 1982 1296](https://fedlex.data.admin.ch/eli/oc/1982/1296_1296_1296)) |
