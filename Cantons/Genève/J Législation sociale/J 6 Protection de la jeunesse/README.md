@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [J 6 20.04](J%206%2020.04%20R%C3%A8glement%20sur%20la%20surveillance%20des%20mineurs%20%28RSM%29.md) | Règlement sur la surveillance des mineurs | RSM | 1993-09-01 | 1993-09-01 |
 | [J 6 30](J%206%2030%20Loi%20concernant%20l%27attribution%20de%20subventions%20aux%20institutions%20recevant%20des%20enfants%20d%27%C3%A2ge%E2%80%A6%20%28LASIEP%29.md) | Loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire | LASIEP | 1989-04-01 | 1989-04-01 |
 | [J 6 30.01](J%206%2030.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20concernant%20l%27attribution%20de%20subventions%20aux%20institutions%E2%80%A6%20%28RASIEP%29.md) | Règlement d'application de la loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire | RASIEP | 1989-06-01 | 1989-06-01 |
+| [J 6 35](J%206%2035%20Loi%20sur%20la%20coordination%2C%20le%20contr%C3%B4le%20et%20l%27octroi%20de%20subventions%20aux%20institutions%20genevoises%E2%80%A6%20%28LCSIES%29.md) | Loi sur la coordination, le contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes | LCSIES | 1994-08-06 | 1994-08-06 |
