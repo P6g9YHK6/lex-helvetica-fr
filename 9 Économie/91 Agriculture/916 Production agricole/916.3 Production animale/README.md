@@ -19,4 +19,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.322.1](916.322.1%20Ordonnance%20sur%20l%27importation%20d%27animaux%20de%20l%27esp%C3%A8ce%20chevaline%20%28Ordonnance%20sur%20l%27importation%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur l'importation d'animaux de l'espèce chevaline (Ordonnance sur l'importation de chevaux, OICh) | OICh | 1999-01-01 | 2001-03-01 ([RO 2001 313](https://fedlex.data.admin.ch/eli/oc/2001/66)) |
+| [916.322.1](916.322.1%20Ordonnance%20sur%20l%27importation%20d%27animaux%20de%20l%27esp%C3%A8ce%20chevaline%20%28Ordonnance%20sur%20l%27importation%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur l'importation d'animaux de l'espèce chevaline (Ordonnance sur l'importation de chevaux, OICh) | OICh | 1999-01-01 | 2002-01-01 ([RO 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
