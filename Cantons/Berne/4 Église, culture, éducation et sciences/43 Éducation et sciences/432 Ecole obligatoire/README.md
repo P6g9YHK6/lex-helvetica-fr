@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [432.1](432.1%20%C3%89cole%20enfantine/) | École enfantine | <details><summary>1 actes, voir le contenu</summary>📄 <a href="432.1%20%C3%89cole%20enfantine/432.111%20Ordonnance%20sur%20les%20%C3%A9coles%20enfantines%20%28OJE%29.md">432.111</a> Ordonnance sur les écoles enfantines</details> |
 | [432.2](432.2%20%C3%89cole%20obligatoire/) | École obligatoire | <details><summary>2 actes, voir le contenu</summary>📂 <a href="432.2%20%C3%89cole%20obligatoire/432.27%20Mesures%20de%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20ordinaire/">432.27</a> Mesures de pédagogie spécialisée ordinaire (2)</details> |
