@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [182.11](182.11%20R%C3%A8glement%20du%20Tribunal%20cantonal.md) | Règlement du Tribunal cantonal |  | 2001-01-01 | 2001-01-01 |
+| [182.21](182.21%20R%C3%A8glement%20du%20Tribunal%20de%20premi%C3%A8re%20instance.md) | Règlement du Tribunal de première instance |  | 2001-10-18 | 2001-10-18 |
 | [182.321](182.321%20R%C3%A8glement%20sur%20les%20attributions%20des%20greffiers%20de%20tribunaux.md) | Règlement sur les attributions des greffiers de tribunaux |  | 1984-01-01 | 1984-01-01 |
 | [182.34](182.34%20Loi%20instituant%20le%20Conseil%20de%20prud%E2%80%99hommes.md) | Loi instituant le Conseil de prud’hommes |  | 2001-01-01 | 2001-01-01 |
 | [182.35](182.35%20Loi%20instituant%20le%20Tribunal%20des%20baux%20%C3%A0%20loyer%20et%20%C3%A0%20ferme.md) | Loi instituant le Tribunal des baux à loyer et à ferme |  | 2001-01-01 | 2001-01-01 |
