@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -42,6 +42,7 @@
 | [C 1 29.0](C%201%2029.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%E2%80%A6%20%28L-CHES-S2%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande | L-CHES-S2 | 2001-12-01 | 2001-12-01 |
 | [C 1 30](C%201%2030%20Loi%20sur%20l%27universit%C3%A9%20%28LU%29.md) | Loi sur l'université | LU | 2004-10-26 | 2004-10-26 |
 | [C 1 30.01](C%201%2030.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27universit%C3%A9%20%28RALU%29.md) | Règlement d'application de la loi sur l'université | RALU | 2003-01-01 | 2003-01-01 |
+| [C 1 30.06](C%201%2030.06%20R%C3%A8glement%20de%20l%E2%80%99universit%C3%A9%20%28RU%29.md) | Règlement de l’université | RU | 2005-02-24 | 2005-02-24 |
 | [C 1 32](C%201%2032%20Accord%20intercantonal%20universitaire%20%28AIU%29.md) | Accord intercantonal universitaire | AIU | 1999-01-01 | 1999-01-01 |
 | [C 1 32.0](C%201%2032.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20universitaire%20%28L-AIU%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal universitaire | L-AIU | 1998-04-25 | 1998-04-25 |
 | [C 1 33](C%201%2033%20Concordat%20intercantonal%20de%20coordination%20universitaire%20%28CICU%29.md) | Concordat intercantonal de coordination universitaire | CICU | 2001-02-14 | 2001-02-14 |
