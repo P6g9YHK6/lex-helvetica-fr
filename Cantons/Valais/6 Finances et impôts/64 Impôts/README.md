@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [642.105](642.105%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27imp%C3%B4t%20%C3%A0%20forfait.md) | Arrêté relatif à l'impôt à forfait |  | 1993-01-01 | 1993-01-01 |
 | [642.107](642.107%20Arr%C3%AAt%C3%A9%20fixant%20la%20part%20des%20frais%20administratifs%20mis%20%C3%A0%20la%20charge%20du%20d%C3%A9biteur%20dans%20le%20cadre%E2%80%A6.md) | Arrêté fixant la part des frais administratifs mis à la charge du débiteur dans le cadre de la procédure d'encaissement |  | 1991-07-12 | 1991-07-12 |
 | [643.100](643.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20timbre.md) | Règlement d'exécution de la loi sur le timbre |  | 1987-01-01 | 1987-01-01 |
+| [645.102](645.102%20R%C3%A8glement%20concernant%20les%20teneurs%20des%20registres%20d%27imp%C3%B4ts%20dans%20les%20communes.md) | Règlement concernant les teneurs des registres d'impôts dans les communes |  | 1996-05-01 | 1996-05-01 |
