@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
 
 ## Actes
 
@@ -55,3 +55,9 @@
 | [141.1.55](141.1.55%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bionnens%2C%20Mossel%2C%20Ursy%20et%20Vauderens.md) | Décret relatif à la fusion des communes de Bionnens, Mossel, Ursy et Vauderens |  | 2001-01-01 | 2001-01-01 |
 | [141.1.56](141.1.56%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Gillarens%2C%20Promasens%20et%20Rue.md) | Décret relatif à la fusion des communes de Gillarens, Promasens et Rue |  | 2001-01-01 | 2001-01-01 |
 | [141.1.57](141.1.57%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Albeuve%2C%20Lessoc%2C%20Montbovon%20et%20Neirivue.md) | Décret relatif à la fusion des communes d'Albeuve, Lessoc, Montbovon et Neirivue |  | 2002-01-01 | 2002-01-01 |
+| [141.1.58](141.1.58%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bonnefontaine%2C%20Essert%2C%20Mont%C3%A9vraz%2C%20Oberried%2C%20Praroman%E2%80%A6.md) | Décret relatif à la fusion des communes de Bonnefontaine, Essert, Montévraz, Oberried, Praroman et Zénauva |  | 2003-01-01 | 2003-01-01 |
+| [141.1.59](141.1.59%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Avry-devant-Pont%2C%20Le%20Bry%20et%20Gumefens.md) | Décret relatif à la fusion des communes d'Avry-devant-Pont, Le Bry et Gumefens |  | 2003-01-01 | 2003-01-01 |
+| [141.1.60](141.1.60%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Gurmels%2C%20Guschelmuth%2C%20Liebistorf%20et%20Wallenbuch.md) | Décret relatif à la fusion des communes de Gurmels, Guschelmuth, Liebistorf et Wallenbuch |  | 2003-01-01 | 2003-01-01 |
+| [141.1.61](141.1.61%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20des%20Ecasseys%2C%20Est%C3%A9venens%2C%20La%20Joux%2C%20Lieffrens%2C%20La%20Magne%E2%80%A6.md) | Décret relatif à la fusion des communes des Ecasseys, Estévenens, La Joux, Lieffrens, La Magne, Sommentier, Villariaz et Vuisternens-devant-Romont |  | 2003-01-01 | 2003-01-01 |
+| [141.1.62](141.1.62%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Estavayer-le-Gibloux%2C%20Rueyres-Saint-Laurent%2C%20Villarlod%E2%80%A6.md) | Décret relatif à la fusion des communes d'Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod et Villarsel-le-Gibloux |  | 2003-01-01 | 2003-01-01 |
+| [141.1.63](141.1.63%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Courtaman%20et%20Courtepin.md) | Décret relatif à la fusion des communes de Courtaman et Courtepin |  | 2003-01-01 | 2003-01-01 |

@@ -1,0 +1,13 @@
+# 📂 FR 46: Sport
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [460](460%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="460%20Dispositions%20g%C3%A9n%C3%A9rales/460.12%20Arr%C3%AAt%C3%A9%20relatif%20au%20Service%20du%20sport%20et%20%C3%A0%20la%20Commission%20cantonale%20du%20sport%20et%20de%20l%27%C3%A9ducation%20physique.md">460.12</a> Arrêté relatif au Service du sport et à la Commission cantonale du sport et de l&#x27;éducation physique</details> |
+| [461](461%20Education%20physique%20et%20sport%20dans%20les%20%C3%A9coles/) | Education physique et sport dans les écoles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="461%20Education%20physique%20et%20sport%20dans%20les%20%C3%A9coles/461.11%20R%C3%A8glement%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20encourageant%20l%27%C3%A9ducation%20physique%20et%20les%20sports%E2%80%A6.md">461.11</a> Règlement d&#x27;application de la législation fédérale encourageant l&#x27;éducation physique et les sports dans les écoles</details> |
+| [462](462%20Mouvement%20Jeunesse%20et%20Sport/) | Mouvement Jeunesse et Sport | <details><summary>1 actes, voir le contenu</summary>📄 <a href="462%20Mouvement%20Jeunesse%20et%20Sport/462.11%20Arr%C3%AAt%C3%A9%20relatif%20au%20mouvement%20Jeunesse%20et%20Sport.md">462.11</a> Arrêté relatif au mouvement Jeunesse et Sport</details> |
