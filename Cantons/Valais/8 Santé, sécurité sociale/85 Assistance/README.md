@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [850.11](850.11%20D%C3%A9cret%20concernant%20la%20prise%20en%20charge%20par%20l%27aide%20sociale%20des%20r%C3%A9fugi%C3%A9s%20avec%20permis%20C%20et%20des%20personnes%E2%80%A6.md) | Décret concernant la prise en charge par l'aide sociale des réfugiés avec permis C et des personnes au bénéfice d'un permis B humanitaire |  | 1999-10-01 | 1999-10-01 |
 | [850.110](850.110%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20personnes%20relevant%20du%20domaine%20de%20l%27asile%20dans%20le%20canton%E2%80%A6.md) | Arrêté concernant la prise en charge des personnes relevant du domaine de l'asile dans le canton du Valais |  | 2004-04-01 | 2004-04-01 |
 | [850.4](850.4%20Loi%20en%20faveur%20de%20la%20jeunesse%20%28LJe%29.md) | Loi en faveur de la jeunesse | LJe | 2001-06-01 | 2001-06-01 |
 | [850.400](850.400%20Ordonnance%20sur%20les%20diff%C3%A9rentes%20structures%20en%20faveur%20de%20la%20jeunesse%20%28OJe%29.md) | Ordonnance sur les différentes structures en faveur de la jeunesse | OJe | 2003-06-01 | 2003-06-01 |
