@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [916.2](916.2%20Production%20animale/) | Production animale | <details><summary>1 actes, voir le contenu</summary>📂 <a href="916.2%20Production%20animale/916.310%20B%C3%A9tail/">916.310</a> Bétail (1)</details> |
+| [916.2](916.2%20Production%20animale/) | Production animale | <details><summary>2 actes, voir le contenu</summary>📂 <a href="916.2%20Production%20animale/916.310%20B%C3%A9tail/">916.310</a> Bétail (1)<br>📂 <a href="916.2%20Production%20animale/916.400%20Lutte%20contre%20les%20%C3%A9pizooties/">916.400</a> Lutte contre les épizooties (1)</details> |
