@@ -2,13 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [M 5 05](M%205%2005%20Loi%20sur%20la%20faune%20%28LFaune%29.md) | Loi sur la faune | LFaune | 2000-01-01 | 2000-01-01 |
+| [M 5 05.01](M%205%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20faune%20%28RFaune%29.md) | Règlement d'application de la loi sur la faune | RFaune | 2004-12-14 | 2004-12-14 |
+| [M 5 10.01](M%205%2010.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20for%C3%AAts%20%28RFor%C3%AAts%29.md) | Règlement d'application de la loi sur les forêts | RForêts | 2004-12-14 | 2004-12-14 |
 | [M 5 10.04](M%205%2010.04%20R%C3%A8glement%20sur%20l%27emploi%20des%20graines%20et%20plants%20forestiers%20%28RGPF%29.md) | Règlement sur l'emploi des graines et plants forestiers | RGPF | 1972-03-23 | 1972-03-23 |
 | [M 5 10.08](M%205%2010.08%20R%C3%A8glement%20concernant%20la%20circulation%20des%20v%C3%A9hicules%20automobiles%20et%20des%20cyclomoteurs%20dans%E2%80%A6%20%28RCVF%29.md) | Règlement concernant la circulation des véhicules automobiles et des cyclomoteurs dans les forêts, sites protégés, secteurs mis à ban et les cultures | RCVF | 1994-01-01 | 1994-01-01 |
 | [M 5 15.02](M%205%2015.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20eaux.md) | Règlement d'application de la loi fédérale sur la protection des eaux |  | 1994-04-21 | 1994-04-21 |
