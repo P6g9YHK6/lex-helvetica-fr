@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [152.031.2](152.031.2%20Loi%20sur%20la%20soci%C3%A9t%C3%A9%20anonyme%20Bedag%20Informatique%20%28Loi%20sur%20la%20Bedag%2C%20LBI%29.md) | Loi sur la société anonyme Bedag Informatique | Loi sur la Bedag, LBI | 2003-01-01 | 2003-01-01 |
 | [152.04](152.04%20Loi%20cantonale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LCPD%29.md) | Loi cantonale sur la protection des données | LCPD | 2003-01-01 | 2003-01-01 |
 | [152.061](152.061%20Ordonnance%20sur%20le%20cr%C3%A9dit%20de%20repr%C3%A9sentation%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le crédit de représentation du Conseil-exécutif |  | 1998-01-01 | 1998-01-01 |
+| [152.073](152.073%20Ordonnance%20portant%20introduction%20de%20la%20loi%20sur%20l%27%C3%A9galit%C3%A9%20pour%20les%20handicap%C3%A9s%20%28OiLHand%29.md) | Ordonnance portant introduction de la loi sur l'égalité pour les handicapés | OiLHand | 2005-01-01 | 2005-01-01 |
