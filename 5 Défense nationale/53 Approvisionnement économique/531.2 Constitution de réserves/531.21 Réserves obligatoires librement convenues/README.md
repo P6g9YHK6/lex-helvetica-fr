@@ -2,10 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [531.215](531.215%20R%C3%A9serves%20obligatoires%20proprement%20dites/) | Réserves obligatoires proprement dites | <details><summary>3 actes, voir le contenu</summary>📂 <a href="531.215%20R%C3%A9serves%20obligatoires%20proprement%20dites/531.215.1%20Denr%C3%A9es%20alimentaires%20et%20fourrag%C3%A8res/">531.215.1</a> Denrées alimentaires et fourragères (2)<br>📂 <a href="531.215%20R%C3%A9serves%20obligatoires%20proprement%20dites/531.215.2%20Engrais/">531.215.2</a> Engrais (1)</details> |
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [531.211](531.211%20Ordonnance%20sur%20les%20principes%20g%C3%A9n%C3%A9raux%20de%20la%20constitution%20de%20r%C3%A9serves%20%28Ordonnance%20sur%20la%20constitution%E2%80%A6.md) | Ordonnance du 6 juillet 1983 sur les principes généraux de la constitution de réserves (Ordonnance sur la constitution de réserves) |  | 1983-09-01 | 2001-07-01 ([RO 2001 1448](https://fedlex.data.admin.ch/eli/oc/2001/207)) |
