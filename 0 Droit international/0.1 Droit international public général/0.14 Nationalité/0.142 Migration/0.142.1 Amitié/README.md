@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Domaines
 
@@ -27,6 +27,7 @@
 | [0.142.111.723](0.142.111.723%20%C3%89change%20de%20lettres%20avec%20la%20Belgique%20relatif%20%C3%A0%20l%27autorisation%20d%27%C3%A9tablissement%20accord%C3%A9e%E2%80%A6%20%281935%29.md) | Échange de lettres du 30 mars 1935 entre la Suisse et la Belgique relatif à l'autorisation d'établissement accordée aux ressortissants des deux États ayant cinq années de résidence régulière et ininterrompue sur le territoire de l'autre État |  | 1935-03-30 | 1935-03-30 ([RO 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
 | [0.142.111.727](0.142.111.727%20Arrangement%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20avec%20la%20Belgique%20%281935%29.md) | Arrangement du 30 mars 1935 relatif à l'admission de stagiaires entre la Suisse et la Belgique |  | 1935-03-30 | 1935-03-30 ([RO 1985 1640](https://fedlex.data.admin.ch/eli/oc/1985/1640_1640_1640)) |
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
+| [0.142.112.491.1](0.142.112.491.1%20%C3%89change%20de%20notes%20concernant%20la%20renonciation%20aux%20droits%20d%27exterritorialit%C3%A9%20en%20Chine%20%281946%29.md) | Échange de notes du 13 mars 1946 concernant la renonciation aux droits d'exterritorialité en Chine |  | 1946-03-13 | 1946-03-13 ([RO 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20Colombie%20%281908%29.md) | Traité d'amitié, d'établissement et de commerce du 14 mars 1908 entre la Suisse et la Colombie |  | 1909-10-02 | 1909-10-02 ([RO 25 617](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.113.211](0.142.113.211%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27%C3%89gypte%20%281934%29.md) | Traité d'amitié du 7 juin 1934 entre la Suisse et l'Égypte |  | 1935-03-10 | 1935-03-10 ([RO 51 250](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.271](0.142.113.271%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281888%29.md) | Traité d'amitié, d'établissement et de commerce du 22 juin 1888 entre la Suisse et la République de l'Équateur |  | 1889-10-21 | 1889-10-21 ([RO 11 195](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
