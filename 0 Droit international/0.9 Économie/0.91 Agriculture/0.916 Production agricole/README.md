@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.916.111.311](0.916.111.311%20Accord%20international%20sur%20les%20c%C3%A9r%C3%A9ales%20de%201995%20%281994%29.md) | Accord international sur les céréales de 1995 |  | 1995-07-01 | 1999-07-01 ([RO 2002 4109](https://fedlex.data.admin.ch/eli/oc/2002/662)) |
+| [0.916.111.311](0.916.111.311%20Accord%20international%20sur%20les%20c%C3%A9r%C3%A9ales%20de%201995%20%281994%29.md) | Accord international sur les céréales de 1995 |  | 1995-07-01 | 2001-07-01 ([RO 2002 458](https://fedlex.data.admin.ch/eli/oc/2002/104)) |
 | [0.916.113.1](0.916.113.1%20Accord%20international%20de%201992%20sur%20le%20sucre%20%281992%29.md) | Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe) |  | 1993-01-20 | 2001-06-19 ([RO 2001 2746](https://fedlex.data.admin.ch/eli/oc/2001/416)) |
 | [0.916.202](0.916.202%20Convention%20pour%20l%27%C3%A9tablissement%20de%20l%27Organisation%20europ%C3%A9enne%20et%20m%C3%A9diterran%C3%A9enne%20pour%E2%80%A6%20%281951%29.md) | Convention du 18 avril 1951 pour l'établissement de l'Organisation européenne et méditerranéenne pour la protection des plantes (avec annexes) |  | 1951-04-18 | 1951-04-18 ([RO 2005 915](https://fedlex.data.admin.ch/eli/oc/2005/100)) |
 | [0.916.443.916.31](0.916.443.916.31%20Convention%20avec%20l%27Autriche%20sur%20les%20%C3%A9pizooties%20%281947%29.md) | Convention du 30 avril 1947 entre la Suisse et l'Autriche sur les épizooties |  | 1948-02-25 | 1948-02-25 ([RO 1948 181](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
