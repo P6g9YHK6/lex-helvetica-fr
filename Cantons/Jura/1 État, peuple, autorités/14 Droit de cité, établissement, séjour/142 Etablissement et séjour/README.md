@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [142.11](142.11%20Loi%20sur%20l%27%C3%A9tablissement%20et%20le%20s%C3%A9jour%20des%20citoyens%20suisses.md) | Loi sur l'établissement et le séjour des citoyens suisses |  | 1978-11-09 | 1978-11-09 |
 | [142.111](142.111%20D%C3%A9cret%20concernant%20l%E2%80%99%C3%A9tablissement%20et%20le%20s%C3%A9jour%20des%20citoyens%20suisses.md) | Décret concernant l’établissement et le séjour des citoyens suisses |  | 1979-01-01 | 1979-01-01 |
+| [142.21](142.21%20Ordonnance%20concernant%20le%20s%C3%A9jour%20et%20l%E2%80%99%C3%A9tablissement%20des%20%C3%A9trangers.md) | Ordonnance concernant le séjour et l’établissement des étrangers |  | 1995-12-01 | 1995-12-01 |
 | [142.22](142.22%20Ordonnance%20concernant%20la%20d%C3%A9claration%20du%20d%C3%A9part%20des%20%C3%A9trangers.md) | Ordonnance concernant la déclaration du départ des étrangers |  | 1979-01-01 | 1979-01-01 |
 | [142.25](142.25%20Ordonnance%20concernant%20la%20garantie%20exig%C3%A9e%20des%20%C3%A9trangers.md) | Ordonnance concernant la garantie exigée des étrangers |  | 1979-01-01 | 1979-01-01 |
