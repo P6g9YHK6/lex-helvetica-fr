@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [60](60%20Gestion%20financi%C3%A8re/) | Gestion financière | <details><summary>1 actes, voir le contenu</summary>📄 <a href="60%20Gestion%20financi%C3%A8re/601.10%20D%C3%A9cret%20concernant%20l%27amortissement%20des%20diff%C3%A9rents%20postes%20de%20l%27actif%20des%20bilans%20de%20l%27Etat%E2%80%A6.md">601.10</a> Décret concernant l&#x27;amortissement des différents postes de l&#x27;actif des bilans de l&#x27;Etat et des communes</details> |
-| [63](63%20Contributions%20publiques/) | Contributions publiques | <details><summary>19 actes, voir le contenu</summary>📂 <a href="63%20Contributions%20publiques/633%20Droit%20sur%20les%20successions%20et%20les%20donations/">633</a> Droit sur les successions et les donations (14)<br>📂 <a href="63%20Contributions%20publiques/636%20Autres%20contributions%20publiques/">636</a> Autres contributions publiques (1)<br>📂 <a href="63%20Contributions%20publiques/637%20Ex%C3%A9cution%20des%20droits%20et%20imp%C3%B4ts%20f%C3%A9d%C3%A9raux/">637</a> Exécution des droits et impôts fédéraux (2)<br>📂 <a href="63%20Contributions%20publiques/638%20Arrangements%20fiscaux%20et%20double%20imposition/">638</a> Arrangements fiscaux et double imposition (2)</details> |
+| [63](63%20Contributions%20publiques/) | Contributions publiques | <details><summary>20 actes, voir le contenu</summary>📂 <a href="63%20Contributions%20publiques/633%20Droit%20sur%20les%20successions%20et%20les%20donations/">633</a> Droit sur les successions et les donations (15)<br>📂 <a href="63%20Contributions%20publiques/636%20Autres%20contributions%20publiques/">636</a> Autres contributions publiques (1)<br>📂 <a href="63%20Contributions%20publiques/637%20Ex%C3%A9cution%20des%20droits%20et%20imp%C3%B4ts%20f%C3%A9d%C3%A9raux/">637</a> Exécution des droits et impôts fédéraux (2)<br>📂 <a href="63%20Contributions%20publiques/638%20Arrangements%20fiscaux%20et%20double%20imposition/">638</a> Arrangements fiscaux et double imposition (2)</details> |
 | [68](68%20R%C3%A9gales/) | Régales | <details><summary>2 actes, voir le contenu</summary>📂 <a href="68%20R%C3%A9gales/681%20R%C3%A9gale%20des%20sels/">681</a> Régale des sels (2)</details> |
