@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [170.500](170.500%20Publications%20officielles/) | Publications officielles | <details><summary>2 actes, voir le contenu</summary>📄 <a href="170.500%20Publications%20officielles/170.52%20LOI%20sur%20la%20forme%20des%20lois%20et%20d%C3%A9crets%20%28LLD%29.md">170.52</a> LOI sur la forme des lois et décrets<br>📄 <a href="170.500%20Publications%20officielles/170.551%20D%C3%89CRET%20r%C3%A9glant%20les%20questions%20relatives%20%C3%A0%20la%20publication%20de%20la%20Feuille%20des%20avis%20officiels%E2%80%A6%20%28DFAO%29.md">170.551</a> DÉCRET réglant les questions relatives à la publication de la Feuille des avis officiels du Canton de Vaud</details> |
+| [170.500](170.500%20Publications%20officielles/) | Publications officielles | <details><summary>3 actes, voir le contenu</summary>📄 <a href="170.500%20Publications%20officielles/170.52%20LOI%20sur%20la%20forme%20des%20lois%20et%20d%C3%A9crets%20%28LLD%29.md">170.52</a> LOI sur la forme des lois et décrets<br>📄 <a href="170.500%20Publications%20officielles/170.53%20LOI%20sur%20la%20promulgation%20des%20lois%2C%20d%C3%A9crets%20et%20arr%C3%AAt%C3%A9s%20%28LPLDA%29.md">170.53</a> LOI sur la promulgation des lois, décrets et arrêtés<br>📄 <a href="170.500%20Publications%20officielles/170.551%20D%C3%89CRET%20r%C3%A9glant%20les%20questions%20relatives%20%C3%A0%20la%20publication%20de%20la%20Feuille%20des%20avis%20officiels%E2%80%A6%20%28DFAO%29.md">170.551</a> DÉCRET réglant les questions relatives à la publication de la Feuille des avis officiels du Canton de Vaud</details> |
