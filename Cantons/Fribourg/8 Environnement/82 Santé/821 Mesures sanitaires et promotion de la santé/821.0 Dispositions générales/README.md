@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [821.0.1](821.0.1%20Loi%20sur%20la%20sant%C3%A9%20%28LSan%29.md) | Loi sur la santé | LSan | 2001-01-01 | 2001-01-01 ([FR BL/AGS 1999 f 430 / d 439](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9989/pdf_file)) |
 | [821.0.13](821.0.13%20Ordonnance%20sur%20le%20Conseil%20de%20sant%C3%A9.md) | Ordonnance sur le Conseil de santé |  | 2001-01-01 | 2001-01-01 |
+| [821.0.17](821.0.17%20R%C3%A8glement%20sur%20les%20services%20d%E2%80%99ambulance%20et%20les%20transports%20de%20patients%20et%20patientes.md) | Règlement sur les services d’ambulance et les transports de patients et patientes |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2000 f 788 / d 768](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9971/pdf_file)) |
