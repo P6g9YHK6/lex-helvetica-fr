@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,3 +11,5 @@
 | [419.1](419.1%20Loi%20concernant%20la%20haute%20%C3%A9cole%20p%C3%A9dagogique%20%28HEP%2C%20LHEP%29.md) | Loi concernant la haute école pédagogique (HEP) | LHEP | 2001-01-01 | 2001-01-01 |
 | [419.102](419.102%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20haute%20%C3%A9cole%20p%C3%A9dagogique%20%28HEP%29.md) | Ordonnance concernant le statut du personnel de la haute école pédagogique (HEP) |  | 2001-03-01 | 2001-03-01 |
 | [419.105](419.105%20R%C3%A8glement%20concernant%20le%20plan%20d%27%C3%A9tude%20de%20la%20formation%20initiale%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%E2%80%A6%20%28HEP%29.md) | Règlement concernant le plan d'étude de la formation initiale de la Haute école pédagogique du Valais (HEP) | HEP | 2001-08-01 | 2001-08-01 |
+| [419.2](419.2%20Loi%20d%27adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20cr%C3%A9ant%20la%20HES%20sant%C3%A9-social%20de%20Suisse%20romande.md) | Loi d'adhésion à la Convention intercantonale créant la HES santé-social de Suisse romande |  | 2002-10-01 | 2002-10-01 |
+| [419.20](419.20%20Loi%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Loi créant la Haute école spécialisée santé-social Valais (HEVs2) |  | 2002-10-01 | 2002-10-01 |
