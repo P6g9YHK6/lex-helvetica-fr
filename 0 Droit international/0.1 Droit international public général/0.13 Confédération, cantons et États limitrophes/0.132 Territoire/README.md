@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.132.136.52](0.132.136.52%20Convention%20avec%20le%20Reich%20allemand%20sur%20le%20d%C3%A9placement%20de%20la%20fronti%C3%A8re%20entre%20le%20canton%E2%80%A6%20%281938%29.md) | Convention du 21 septembre 1938 entre la Suisse et le Reich allemand sur le déplacement de la frontière entre le canton de Thurgovie et l'arrondissement de la ville de Constance |  | 1939-06-13 | 1939-06-13 ([RO 55 470](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
 | [0.132.349.11](0.132.349.11%20Convention%20avec%20la%20France%20relative%20%C3%A0%20la%20d%C3%A9limitation%20de%20la%20fronti%C3%A8re%20entre%20le%20mont%20Dolent%E2%80%A6%20%281891%29.md) | Convention du 10 juin 1891 entre la Suisse et la France relative à la délimitation de la frontière entre le mont Dolent et le lac Léman (avec annexe) |  | 1902-11-22 | 1902-11-22 ([RO 19 411](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
 | [0.132.349.14](0.132.349.14%20Convention%20avec%20la%20France%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20dans%20le%20Lac%20L%C3%A9man%20%281953%29.md) | Convention du 25 février 1953 entre la Suisse et la France sur la détermination de la frontière dans le Lac Léman |  | 1957-09-10 | 1957-09-10 ([RO 1957 865](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
+| [0.132.349.17](0.132.349.17%20Convention%20avec%20la%20France%20concernant%20une%20rectification%20de%20la%20fronti%C3%A8re%20sur%20l%27Hermance%20%281959%29.md) | Convention du 3 décembre 1959 entre la Suisse et la France concernant une rectification de la frontière sur l'Hermance |  | 1960-12-01 | 1960-12-01 ([RO 1960 1546](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.132.349.34](0.132.349.34%20Convention%20avec%20la%20France%20sur%20diverses%20modifications%20de%20la%20fronti%C3%A8re%20%281953%29.md) | Convention du 25 février 1953 entre la Suisse et la France sur diverses modifications de la frontière |  | 1957-09-10 | 1957-09-10 ([RO 1957 865](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.454.1](0.132.454.1%20%C3%89change%20de%20notes-5%20ao%C3%BBt%201937%20concernant%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20italo-suisse%E2%80%A6%20%281936%29.md) | Échange de notes des 10 décembre 1936/5 août 1937 concernant la détermination de la frontière italo-suisse entre le Piz Lad et le Run Do ou Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([RO 1969 1320](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
 | [0.132.454.2](0.132.454.2%20Convention%20avec%20le%20Royaume%20d%27Italie%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20italo-suisse%E2%80%A6%20%281941%29.md) | Convention du 24 juillet 1941 entre la Confédération suisse et le Royaume d'Italie sur la détermination de la frontière italo-suisse entre le Run Do ou Cima Garibaldi et le mont Dolent |  | 1942-09-23 | 1942-09-23 ([RO 58 997](https://fedlex.data.admin.ch/eli/oc/58/995_997_1041)) |
