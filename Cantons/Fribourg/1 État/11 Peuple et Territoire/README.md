@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
@@ -11,3 +11,4 @@
 | [111](111%20Population/) | Population | <details><summary>1 actes, voir le contenu</summary>📄 <a href="111%20Population/111.11%20Ordonnance%20relative%20%C3%A0%20la%20population%20dite%20l%C3%A9gale.md">111.11</a> Ordonnance relative à la population dite légale</details> |
 | [113](113%20Armoiries/) | Armoiries | <details><summary>1 actes, voir le contenu</summary>📄 <a href="113%20Armoiries/113.31%20Arr%C3%AAt%C3%A9%20concernant%20la%20reconnaissance%20officielle%20des%20armoiries%20des%20districts%20et%20des%20communes.md">113.31</a> Arrêté concernant la reconnaissance officielle des armoiries des districts et des communes</details> |
 | [114](114%20Droit%20de%20cit%C3%A9/) | Droit de cité - Etablissement et séjour | <details><summary>2 actes, voir le contenu</summary>📂 <a href="114%20Droit%20de%20cit%C3%A9/114.2%20Etablissement%20et%20s%C3%A9jour/">114.2</a> Etablissement et séjour (2)</details> |
+| [116](116%20Droit%20de%20p%C3%A9tition/) | Droit de pétition | <details><summary>1 actes, voir le contenu</summary>📄 <a href="116%20Droit%20de%20p%C3%A9tition/116.1%20Loi%20sur%20le%20droit%20de%20p%C3%A9tition.md">116.1</a> Loi sur le droit de pétition</details> |
