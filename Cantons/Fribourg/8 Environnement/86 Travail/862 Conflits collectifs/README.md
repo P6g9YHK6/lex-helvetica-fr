@@ -1,0 +1,11 @@
+# 📂 FR 862: Conflits collectifs
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [862.2](862.2%20Loi%20instituant%20un%20Office%20de%20conciliation%20en%20mati%C3%A8re%20de%20conflits%20collectifs%20de%20travail%20%28LOCCT%29.md) | Loi instituant un Office de conciliation en matière de conflits collectifs de travail | LOCCT | 1989-02-01 | 1989-02-01 ([FR BL/AGS 1988 f 306 / d 311](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9951/pdf_file)) |
