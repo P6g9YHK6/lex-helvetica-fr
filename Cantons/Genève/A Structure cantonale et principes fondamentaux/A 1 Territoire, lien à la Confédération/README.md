@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [A 1 04](A%201%2004%20Extrait%20du%20Proc%C3%A8s-verbal%20de%20d%C3%A9limitation%20du%20territoire%20de%20C%C3%A9ligny%20%28PVDT-C%C3%A9l%29.md) | Extrait du Procès-verbal de délimitation du territoire de Céligny | PVDT-Cél | 1726-10-05 | 1726-10-05 |
 | [A 1 05](A%201%2005%20Protocole%20du%20Congr%C3%A8s%20de%20Vienne%20%28territoire%20c%C3%A9d%C3%A9%20au%20canton%20de%20Gen%C3%A8ve%2C%20PCVienne-1%29.md) | Protocole du Congrès de Vienne (territoire cédé au canton de Genève) | PCVienne-1 | 1815-03-29 | 1815-03-29 |
 | [A 1 06](A%201%2006%20Protocole%20du%20Congr%C3%A8s%20de%20Vienne%20%28relatif%20%C3%A0%20la%20neutralisation%20du%20Chablais%20et%20du%20Faucigny%29%20%28PCVienne-2%29.md) | Protocole du Congrès de Vienne (relatif à la neutralisation du Chablais et du Faucigny) | PCVienne-2 | 1815-03-29 | 1815-03-29 |
+| [A 1 07](A%201%2007%20Trait%C3%A9%20de%20Turin%20entre%20Sa%20Majest%C3%A9%20le%20roi%20de%20Sardaigne%2C%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20et%20le%20canton%E2%80%A6%20%28TrTurin%29.md) | Traité de Turin entre Sa Majesté le roi de Sardaigne, la Confédération suisse et le canton de Genève | TrTurin | 1816-03-16 | 1816-03-16 |
 | [A 1 09](A%201%2009%20Fronti%C3%A8re%20Vaud-Gen%C3%A8ve%20ou%20Trait%C3%A9%20de%20Lausanne%20%28TrLausanne%29.md) | Frontière Vaud-Genève ou Traité de Lausanne | TrLausanne | 1564-10-20 | 1564-10-20 |
