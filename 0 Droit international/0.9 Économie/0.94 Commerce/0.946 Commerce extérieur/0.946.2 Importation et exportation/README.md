@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.946.282](0.946.282%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20os%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des os (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 477](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
 | [0.946.291.271](0.946.291.271%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20alg%C3%A9rienne%20d%C3%A9mocratique%20et%20populaire%20%28avec%20listes%29.md) | Accord commercial du 5 juillet 1963 entre la Confédération suisse et la République algérienne démocratique et populaire (avec listes) |  | 1963-07-01 | 1963-07-01 ([RO 1990 248](https://fedlex.data.admin.ch/eli/oc/1990/248_248_248)) |
 | [0.946.291.271.6](0.946.291.271.6%20Protocole%20avec%20l%27Alg%C3%A9rie%20concernant%20la%20clause%20de%20la%20nation%20la%20plus%20favoris%C3%A9e%20%281964%29.md) | Protocole du 9 avril 1964 entre la Suisse et l'Algérie concernant la clause de la nation la plus favorisée |  | 1964-04-09 | 1964-04-09 ([RO 1990 252](https://fedlex.data.admin.ch/eli/oc/1990/252_252_252)) |
+| [0.946.291.361](0.946.291.361%20%C3%89change%20de%20lettres%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20relatif%20aux%20relations%20%C3%A9conomiques%E2%80%A6%20%281977%29.md) | Échange de lettres du 15 décembre 1977 entre la Confédération suisse et la République fédérale d'Allemagne relatif aux relations économiques entre les deux pays |  | 1977-12-15 | 1977-12-15 ([RO 1978 757](https://fedlex.data.admin.ch/eli/oc/1978/757_757_757)) |
 | [0.946.291.361.1](0.946.291.361.1%20Vingt-et-uni%C3%A8me%20protocole%20additionnel%20%C3%A0%20l%27accord%20commercial%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%E2%80%A6%20%281977%29.md) | Vingt-et-unième protocole additionnel du 13 septembre 1977 à l'accord commercial entre la Confédération suisse et la République fédérale d'Allemagne du 2 décembre 1954 |  | 1977-09-13 | 1977-09-13 ([RO 1957 397](https://fedlex.data.admin.ch/eli/oc/1957/397_397_411)) |
 | [0.946.291.362.1](0.946.291.362.1%20R%C3%A8glement%20de%20proc%C3%A9dure%20de%20la%20commission%20d%27arbitrage%20pour%20la%20liquidation%20de%20l%27ancien%20clearing%E2%80%A6%20%281958%29.md) | Règlement de procédure du 27 juin 1958 de la commission d'arbitrage pour la liquidation de l'ancien clearing germano-suisse |  | 1958-09-01 | 1958-09-01 ([RO 1958 690](https://fedlex.data.admin.ch/eli/oc/1958/660_690_689)) |
 | [0.946.291.363](0.946.291.363%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20p%C3%A9r%C3%A9quation%20des%20charges%20en%20Allemagne%20%281952%29.md) | Accord du 26 août 1952 entre la Confédération suisse et la République fédérale d'Allemagne sur la péréquation des charges en Allemagne |  | 1953-03-19 | 1953-03-19 ([RO 1953 134](https://fedlex.data.admin.ch/eli/oc/1953/134_134_134)) |
