@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.353.3](0.353.3%20Convention%20europ%C3%A9enne%20pour%20la%20r%C3%A9pression%20du%20terrorisme%20%281977%29.md) | Convention européenne du 27 janvier 1977 pour la répression du terrorisme |  | 1983-08-20 | 1983-08-20 ([RO 1983 1041](https://fedlex.data.admin.ch/eli/oc/1983/1041_1041_1041)) |
 | [0.353.916.31](0.353.916.31%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20en%20vue%20de%20compl%C3%A9ter%20la%20Convention%20europ%C3%A9enne%20d%27extradition%E2%80%A6%20%281972%29.md) | Accord du 13 juin 1972 entre la Confédération suisse et la République d'Autriche en vue de compléter la Convention européenne d'extradition du 13 décembre 1957 et de faciliter son application |  | 1974-12-14 | 1974-12-14 ([RO 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
 | [0.353.917.21](0.353.917.21%20%C3%89change%20de%20notes%20concernant%20l%27application%20du%20trait%C3%A9%20belgo-suisse%20d%27extradition%20au%20Congo%20belge%E2%80%A6%20%281938%29.md) | Échange de notes des 13/14 mai 1938 concernant l'application du traité belgo-suisse d'extradition au Congo belge et aux territoires du Ruanda-Urundi |  | 1938-08-13 | 1938-08-13 ([RO 54 378](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
 | [0.353.928.9](0.353.928.9%20%C3%89change%20de%20notes%20concernant%20l%27application%20avec%20la%20C%C3%B4te%20d%27Ivoire%20du%20Trait%C3%A9%20conclu%20avec%20la%20France%E2%80%A6%20%281988%29.md) | Échange de notes des 24 mai/6 juin 1988 concernant l'application entre la Suisse et la Côte d'Ivoire du Traité du 9 juillet 1869 conclu entre la Suisse et la France sur l'extradition réciproque des malfaiteurs |  | 1960-08-07 | 1960-08-07 ([RO 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
