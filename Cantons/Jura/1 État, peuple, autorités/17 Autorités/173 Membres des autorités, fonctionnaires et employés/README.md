@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [173.111](173.111%20D%C3%A9cret%20portant%20application%20de%20la%20loi%20sur%20le%20statut%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%E2%80%A6%20%28OPer%29.md) | Décret portant application de la loi sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura | OPer | 1996-01-01 | 1996-01-01 |
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
 | [173.111.4](173.111.4%20Ordonnance%20sur%20les%20mutations%20d%E2%80%99agents%20de%20l%E2%80%99administration%20jurassienne.md) | Ordonnance sur les mutations d’agents de l’administration jurassienne |  | 1994-03-01 | 1994-03-01 |
 | [173.111.51](173.111.51%20Directives%20concernant%20l%E2%80%99octroi%20de%20cong%C3%A9s%20extraordinaires%20pour%20les%20besoins%20du%20perfectionnement%E2%80%A6.md) | Directives concernant l’octroi de congés extraordinaires pour les besoins du perfectionnement professionnel, de l’acquisition d’une formation professionnelle ou pour l’exercice d’une activité sportive |  | 1982-05-04 | 1982-05-04 |
@@ -16,6 +17,7 @@
 | [173.116.1](173.116.1%20Ordonnance%20fixant%20la%20comp%C3%A9tence%20d%E2%80%99autoriser%20les%20magistrats%20et%20fonctionnaires%20%C3%A0%20d%C3%A9poser%20en%20justice.md) | Ordonnance fixant la compétence d’autoriser les magistrats et fonctionnaires à déposer en justice |  | 1982-10-01 | 1982-10-01 |
 | [173.12](173.12%20Loi%20concernant%20le%20statut%20des%20membres%20de%20la%20fonction%20publique%20exer%C3%A7ant%20un%20mandat%20de%20parlementaire%E2%80%A6.md) | Loi concernant le statut des membres de la fonction publique exerçant un mandat de parlementaire fédéral |  | 1990-09-01 | 1990-09-01 |
 | [173.31](173.31%20Ordonnance%20sur%20la%20promesse%20solennelle.md) | Ordonnance sur la promesse solennelle |  | 1983-11-01 | 1983-11-01 |
+| [173.411](173.411%20D%C3%A9cret%20concernant%20le%20traitement%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20de%20la%20R%C3%A9publique%E2%80%A6.md) | Décret concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura |  | 1996-01-01 | 1996-01-01 |
 | [173.411.02](173.411.02%20R%C3%A8glement%20concernant%20la%20commission%20d%E2%80%99%C3%A9valuation%20des%20fonctions.md) | Règlement concernant la commission d’évaluation des fonctions |  | 1991-09-24 | 1991-09-24 |
 | [173.411.1](173.411.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20traitement%20des%20membres%20du%20Gouvernement.md) | Arrêté fixant le traitement des membres du Gouvernement |  | 1990-01-01 | 1990-01-01 |
 | [173.411.11](173.411.11%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20horaires%20et%20de%20d%C3%A9placement%20dues%20aux%20anciens%20membres%E2%80%A6.md) | Ordonnance concernant les indemnités horaires et de déplacement dues aux anciens membres du Gouvernement pour l’exécution des mandats qui leur sont confiés |  | 1991-10-01 | 1991-10-01 |
@@ -23,6 +25,7 @@
 | [173.411.31](173.411.31%20R%C3%A8glement%20de%20la%20commission%20de%20conciliation%20appel%C3%A9e%20%C3%A0%20conna%C3%AEtre%20les%20contestations%20d%C3%A9coulant%E2%80%A6.md) | Règlement de la commission de conciliation appelée à connaître les contestations découlant de l’application du décret concernant le traitement des magistrats, fonctionnaires et employés |  | 1995-01-01 | 1995-01-01 |
 | [173.411.41](173.411.41%20R%C3%A8glement%20concernant%20les%20conditions%20et%20la%20proc%C3%A9dure%20applicables%20aux%20modifications%20de%20traitements%E2%80%A6.md) | Règlement concernant les conditions et la procédure applicables aux modifications de traitements des magistrats, fonctionnaires et employés de la République et Canton du Jura |  | 1986-05-06 | 1986-05-06 |
 | [173.411.5](173.411.5%20Ordonnance%20concernant%20le%20versement%20des%20allocations%20familiales%20et%20pour%20enfants%20aux%20magistrats%E2%80%A6.md) | Ordonnance concernant le versement des allocations familiales et pour enfants aux magistrats, fonctionnaires et employés occupés à temps partiel |  | 1980-03-01 | 1980-03-01 |
+| [173.412](173.412%20D%C3%A9cret%20concernant%20le%20versement%20d%E2%80%99un%20treizi%C3%A8me%20mois%20de%20traitement%20aux%20magistrats%20et%20fonctionnaires%E2%80%A6.md) | Décret concernant le versement d’un treizième mois de traitement aux magistrats et fonctionnaires de la République et Canton du Jura |  | 1996-01-01 | 1996-01-01 |
 | [173.413.1](173.413.1%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1980-07-03 | 1980-07-03 |
 | [173.413.11](173.413.11%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1980-09-02 | 1980-09-02 |
 | [173.413.111](173.413.111%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1981-01-06 | 1981-01-06 |
@@ -40,6 +43,7 @@
 | [173.413.194](173.413.194%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1992-01-01 | 1992-01-01 |
 | [173.413.195](173.413.195%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1993-01-01 | 1993-01-01 |
 | [173.413.196](173.413.196%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1994-01-01 | 1994-01-01 |
+| [173.413.197](173.413.197%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1996-01-01 | 1996-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Directives%20concernant%20la%20r%C3%A9tribution%20des%20jeunes%20gens%20et%20des%20jeunes%20filles%20affect%C3%A9s%2C%20durant%20leurs%E2%80%A6.md) | Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien |  | 1981-06-09 | 1981-06-09 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20huissiers%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux huissiers de la République et Canton du Jura |  | 1988-01-01 | 1988-01-01 |
