@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [C 2 05.04](C%202%2005.04%20R%C3%A8glement%20fixant%20l%27%C3%A9molument%20pour%20l%27%C3%A9tablissement%20de%20duplicata%20en%20mati%C3%A8re%20d%27apprentissage%20%28REmDA%29.md) | Règlement fixant l'émolument pour l'établissement de duplicata en matière d'apprentissage | REmDA | 1967-05-25 | 1967-05-25 |
+| [C 2 05.17](C%202%2005.17%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%E2%80%A6%20%28RAEL%29.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de lapidaire en gemmes et pierres précieuses | RAEL | 1989-05-18 | 1989-05-18 |
 | [C 2 05.20](C%202%2005.20%20R%C3%A8glement%20concernant%20l%E2%80%99apprentissage%20de%20la%20profession%20de%20diamantaire%20%28RAdiam%29.md) | Règlement concernant l’apprentissage de la profession de diamantaire | RAdiam | 1964-02-02 | 1964-02-02 |
