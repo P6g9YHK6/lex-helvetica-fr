@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>3 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/">12</a> Autorités Cantonales et Administration (3)</details> |
-| [2](2%20Droit%20Priv%C3%A9/) | Droit Privé - Procédure Civile - Exécution Forcée | <details><summary>3 actes, voir le contenu</summary>📂 <a href="2%20Droit%20Priv%C3%A9/28%20Poursuite%20Pour%20Dettes%20et%20Faillite/">28</a> Poursuite Pour Dettes et Faillite (3)</details> |
+| [2](2%20Droit%20Priv%C3%A9/) | Droit Privé - Procédure Civile - Exécution Forcée | <details><summary>4 actes, voir le contenu</summary>📂 <a href="2%20Droit%20Priv%C3%A9/28%20Poursuite%20Pour%20Dettes%20et%20Faillite/">28</a> Poursuite Pour Dettes et Faillite (4)</details> |
