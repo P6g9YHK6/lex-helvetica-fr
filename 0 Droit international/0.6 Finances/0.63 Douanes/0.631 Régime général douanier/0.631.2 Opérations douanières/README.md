@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [0.631.242.349](0.631.242.349%20Convention%20touchant%20le%20contr%C3%B4le%20du%20mouvement%20des%20boissons%20entre%20la%20France%20et%20la%20Suisse%20%281877%29.md) | Convention du 10 août 1877 touchant le contrôle du mouvement des boissons entre la France et la Suisse |  | 1878-04-10 | 1878-04-10 ([RO 3 377](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20D%C3%A9claration%20additionnelle%20%C3%A0%20la%20convention%20relative%20au%20contr%C3%B4le%20du%20mouvement%20des%20boissons%20avec%E2%80%A6%20%281897%29.md) | Déclaration additionnelle des 30 juillet/18 août 1897 à la convention du 10 août 1877 relative au contrôle du mouvement des boissons entre la Suisse et la France |  | 1897-08-18 | 1897-08-18 ([RO 16 211](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
 | [0.631.252.913.65](0.631.252.913.65%20Convention-3%20janvier%201909%20entre%20la%20direction%20g%C3%A9n%C3%A9rale%20des%20chemins%20de%20fer%20badois%20de%20l%27%C3%89tat%E2%80%A6%20%281908%29.md) | Convention des 3 décembre 1908/3 janvier 1909 entre la direction générale des chemins de fer badois de l'État à Karlsruhe et la direction du II<sup>e</sup> arrondissement des douanes suisses à Schaffhouse concernant l'expédition douanière suisse des trains à Erzingen, Schaffhouse-gare et Thayngen en ce qui concerne le trafic des marchandises |  | 1909-01-01 | 1909-01-01 ([RO 32 719](https://fedlex.data.admin.ch/eli/oc/32/711_719_726)) |
+| [0.631.252.945.43](0.631.252.945.43%20Convention%20avec%20l%27Italie%20concernant%20le%20service%20des%20p%C3%A9ages%20dans%20les%20gares%20internationales%E2%80%A6%20%281882%29.md) | Convention du 15 décembre 1882 entre la Suisse et l'Italie concernant le service des péages dans les gares internationales de Chiasso et Luino |  | 1883-07-09 | 1925-03-18 ([RO 41 219](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
