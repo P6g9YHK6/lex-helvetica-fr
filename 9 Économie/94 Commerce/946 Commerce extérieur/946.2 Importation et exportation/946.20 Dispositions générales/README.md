@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [946.208.1](946.208.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Liberia.md) | Ordonnance du 27 juin 2001 instituant des mesures à l'encontre du Liberia |  | 2001-06-28 | 2001-06-28 ([RO 2001 1686](https://fedlex.data.admin.ch/eli/oc/2001/262)) |
 | [946.208.2](946.208.2%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar.md) | Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre du Myanmar |  | 2000-10-03 | 2000-10-03 ([RO 2000 2648](https://fedlex.data.admin.ch/eli/oc/2000/430)) |
 | [946.209](946.209%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Sierra%20Leone.md) | Ordonnance du 8 décembre 1997 instituant des mesures à l'encontre de la Sierra Leone |  | 1997-12-16 | 2002-03-01 ([RO 2002 451](https://fedlex.data.admin.ch/eli/oc/2002/99)) |
+| [946.209.2](946.209.2%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Zimbabwe.md) | Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe |  | 2002-03-20 | 2002-03-20 ([RO 2002 875](https://fedlex.data.admin.ch/eli/oc/2002/154)) |
