@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [111](111%20Population/) | Population | <details><summary>1 actes, voir le contenu</summary>📄 <a href="111%20Population/111.11%20Ordonnance%20relative%20%C3%A0%20la%20population%20dite%20l%C3%A9gale.md">111.11</a> Ordonnance relative à la population dite légale</details> |
+| [111](111%20Population/) | Population | <details><summary>2 actes, voir le contenu</summary>📄 <a href="111%20Population/111.11%20Ordonnance%20relative%20%C3%A0%20la%20population%20dite%20l%C3%A9gale.md">111.11</a> Ordonnance relative à la population dite légale<br>📄 <a href="111%20Population/111.12%20Arr%C3%AAt%C3%A9%20indiquant%20les%20effectifs%20au%204%20d%C3%A9cembre%201990%20et%20au%2031%20d%C3%A9cembre%201992%20de%20la%20population%20dite%20%C2%AB%E2%80%A6.md">111.12</a> Arrêté indiquant les effectifs au 4 décembre 1990 et au 31 décembre 1992 de la population dite « légale » et de la population résidante des communes du canton de Fribourg</details> |
 | [112](112%20Territoire/) | Territoire | <details><summary>1 actes, voir le contenu</summary>📄 <a href="112%20Territoire/112.5%20Loi%20d%C3%A9terminant%20le%20nombre%20et%20la%20circonscription%20des%20districts%20administratifs.md">112.5</a> Loi déterminant le nombre et la circonscription des districts administratifs</details> |
 | [113](113%20Armoiries/) | Armoiries | <details><summary>1 actes, voir le contenu</summary>📄 <a href="113%20Armoiries/113.31%20Arr%C3%AAt%C3%A9%20concernant%20la%20reconnaissance%20officielle%20des%20armoiries%20des%20districts%20et%20des%20communes.md">113.31</a> Arrêté concernant la reconnaissance officielle des armoiries des districts et des communes</details> |
 | [114](114%20Droit%20de%20cit%C3%A9/) | Droit de cité - Etablissement et séjour | <details><summary>2 actes, voir le contenu</summary>📂 <a href="114%20Droit%20de%20cit%C3%A9/114.2%20Etablissement%20et%20s%C3%A9jour/">114.2</a> Etablissement et séjour (2)</details> |
