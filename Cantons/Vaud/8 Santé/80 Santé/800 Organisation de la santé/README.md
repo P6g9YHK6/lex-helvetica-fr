@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [800.000](800.000%20Organisation%20de%20la%20sant%C3%A9%20en%20g%C3%A9n%C3%A9ral/) | Organisation de la santé en général | <details><summary>1 actes, voir le contenu</summary>📄 <a href="800.000%20Organisation%20de%20la%20sant%C3%A9%20en%20g%C3%A9n%C3%A9ral/800.01.5%20R%C3%A8glement%20sur%20le%20fonds%20pour%20le%20d%C3%A9veloppement%20de%20la%20pr%C3%A9vention%20et%20de%20la%20promotion%20de%20la%20sant%C3%A9%20%28RF-DPS%29.md">800.01.5</a> Règlement sur le fonds pour le développement de la prévention et de la promotion de la santé</details> |
-| [801.100](801.100%20Soins%20%C3%A0%20domicile/) | Soins à domicile | <details><summary>1 actes, voir le contenu</summary>📄 <a href="801.100%20Soins%20%C3%A0%20domicile/801.11%20Loi%20sur%20l%27Association%20vaudoise%20d%27aide%20et%20de%20soins%20%C3%A0%20domicile%20%28LAVASAD%29.md">801.11</a> Loi sur l&#x27;Association vaudoise d&#x27;aide et de soins à domicile</details> |
+| [801.100](801.100%20Soins%20%C3%A0%20domicile/) | Soins à domicile | <details><summary>2 actes, voir le contenu</summary>📄 <a href="801.100%20Soins%20%C3%A0%20domicile/801.11%20Loi%20sur%20l%27Association%20vaudoise%20d%27aide%20et%20de%20soins%20%C3%A0%20domicile%20%28LAVASAD%29.md">801.11</a> Loi sur l&#x27;Association vaudoise d&#x27;aide et de soins à domicile<br>📄 <a href="801.100%20Soins%20%C3%A0%20domicile/801.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27Association%20vaudoise%20d%27aide%20et%20de%20soins%20%C3%A0%20domicile%20%28RLAVASAD%29.md">801.11.1</a> Règlement d&#x27;application de la loi du 6 octobre 2009 sur l&#x27;Association vaudoise d&#x27;aide et de soins à domicile</details> |
