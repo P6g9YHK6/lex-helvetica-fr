@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [170.41](170.41%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6%20%28CPDT-JUNE%29.md) | Arrêté portant adhésion de la République et Canton du Jura à la convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel | CPDT-JUNE | 1987-01-01 | 1987-01-01 |
 | [170.51](170.51%20Loi%20sur%20les%20publications%20officielles.md) | Loi sur les publications officielles |  | 1986-07-01 | 1986-07-01 |
 | [170.511](170.511%20Ordonnance%20concernant%20la%20publication%20du%20Recueil%20syst%C3%A9matique%20et%20du%20Recueil%20officiel.md) | Ordonnance concernant la publication du Recueil systématique et du Recueil officiel |  | 1979-01-01 | 1979-01-01 |
 | [170.513](170.513%20Ordonnance%20concernant%20la%20publication%20du%20Journal%20officiel.md) | Ordonnance concernant la publication du Journal officiel |  | 1979-01-01 | 1979-01-01 |
