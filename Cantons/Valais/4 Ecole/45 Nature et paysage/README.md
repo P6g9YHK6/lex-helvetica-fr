@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -31,5 +31,6 @@
 | [451.329](451.329%20D%C3%A9cision%20concernant%20la%20protection%20du%20haut-marais%20Flesch%20%C3%A0%20Goppisberg.md) | Décision concernant la protection du haut-marais "Flesch" à Goppisberg |  | 1997-01-17 | 1997-01-17 |
 | [451.330](451.330%20D%C3%A9cision%20concernant%20la%20protection%20des%20zones%20alluviales%20Zeiterbode%20%C3%A0%20Biel%20et%20Selkingen%20et%20Matte%E2%80%A6.md) | Décision concernant la protection des zones alluviales "Zeiterbode" à Biel et Selkingen et "Matte" à Gluringen et Reckingen |  | 1997-05-16 | 1997-05-16 |
 | [451.331](451.331%20D%C3%A9cision%20concernant%20la%20protection%20du%20marais%20de%20Mutt%20%C3%A0%20Rarogne.md) | Décision concernant la protection du marais de "Mutt" à Rarogne |  | 1997-05-23 | 1997-05-23 |
+| [451.332](451.332%20D%C3%A9cision%20concernant%20la%20protection%20du%20marais%20de%20Champex%20%C3%A0%20Orsi%C3%A8res.md) | Décision concernant la protection du marais de Champex à Orsières |  | 1997-07-11 | 1997-07-11 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
