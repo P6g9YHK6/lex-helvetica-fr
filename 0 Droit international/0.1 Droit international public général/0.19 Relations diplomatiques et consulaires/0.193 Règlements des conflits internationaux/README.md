@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -39,5 +39,6 @@
 | [0.193.416.54](0.193.416.54%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20le%20Portugal%20%281928%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 17 octobre 1928 entre la Suisse et le Portugal |  | 1929-11-09 | 1929-11-09 ([RO 45 532](https://fedlex.data.admin.ch/eli/oc/45/506_532_494)) |
 | [0.193.416.63](0.193.416.63%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20obligatoires%20avec%20la%20Roumanie%20%281926%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage obligatoires du 3 février 1926 entre la Suisse et la Roumanie |  | 1926-08-27 | 1926-08-27 ([RO 42 550](https://fedlex.data.admin.ch/eli/oc/42/521_550_400)) |
 | [0.193.417.141](0.193.417.141%20Trait%C3%A9%20de%20conciliation%20avec%20la%20Su%C3%A8de%20%281924%29.md) | Traité de conciliation du 2 juin 1924 entre la Suisse et la Suède |  | 1925-02-14 | 1925-02-14 ([RO 41 211](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
+| [0.193.417.142](0.193.417.142%20Convention%20d%27arbitrage%20avec%20la%20Su%C3%A8de%20et%20Norv%C3%A8ge%20%28avec%20prot.%20de%20signature%29.md) | Convention d'arbitrage du 17 décembre 1904 entre la Suisse et la Suède et Norvège (avec prot. de signature) |  | 1995-07-13 | 1995-07-13 ([RO 21 583](https://fedlex.data.admin.ch/eli/oc/21/632_583_600)) |
 | [0.193.417.41](0.193.417.41%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20la%20Tch%C3%A9coslovaquie%20%281929%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 20 septembre 1929 entre la Suisse et la Tchécoslovaquie |  | 1930-06-07 | 1930-06-07 ([RO 46 314](https://fedlex.data.admin.ch/eli/oc/46/310_314_320)) |
 | [0.193.417.63](0.193.417.63%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20la%20Turquie%20%281928%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 9 décembre 1928 entre la Suisse et la Turquie |  | 1930-08-07 | 1930-08-07 ([RO 46 482](https://fedlex.data.admin.ch/eli/oc/46/474_482_486)) |
