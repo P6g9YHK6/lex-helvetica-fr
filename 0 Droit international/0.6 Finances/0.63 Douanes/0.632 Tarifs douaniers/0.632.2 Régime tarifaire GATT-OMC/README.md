@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [0.632.294.542](0.632.294.542%20Protocole%20concernant%20l%27importation%20de%20bois%20et%20produits%20forestiers%20de%20Suisse%20en%20Italie%20%281958%29.md) | Protocole du 22 novembre 1958 concernant l'importation de bois et produits forestiers de Suisse en Italie |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20le%20traitement%20douanier%20de%20certaines%20marchandises%20%281958%29.md) | Échange de lettres du 22 novembre 1958 entre la Suisse et l'Italie concernant le traitement douanier de certaines marchandises |  | 1958-11-22 | 1958-11-22 ([RO 1959 2026](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
 | [0.632.295.981](0.632.295.981%20Protocole%20concernant%20les%20concessions%20tarifaires%20suisso-norv%C3%A9giennes%20%281959%29.md) | Protocole du 6 mars 1959 concernant les concessions tarifaires suisso-norvégiennes |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
+| [0.632.295.981.1](0.632.295.981.1%20Liste%20des%20concessions%20que%20la%20Norv%C3%A8ge%20accorde%20%C3%A0%20la%20Suisse%20%281959%29.md) | Liste des concessions que la Norvège accorde à la Suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 2034](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
