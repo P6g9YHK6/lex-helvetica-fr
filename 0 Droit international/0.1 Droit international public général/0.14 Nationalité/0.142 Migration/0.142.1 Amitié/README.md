@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Domaines
 
@@ -46,6 +46,7 @@
 | [0.142.113.494](0.142.113.494%20Trait%C3%A9%20de%20travail%20avec%20la%20France%20%28avec%20prot.%29.md) | Traité de travail du 1<sup>er</sup> août 1946 entre la Suisse et la France (avec prot.) |  | 1947-02-03 | 1947-02-03 ([RO 63 436](https://fedlex.data.admin.ch/eli/oc/63/434_436_438)) |
 | [0.142.113.495](0.142.113.495%20Accord%20relatif%20%C3%A0%20l%27immigration%20et%20%C3%A0%20l%27%C3%A9tablissement%20en%20France%20d%27exploitants%20agricoles%20suisses%20%281946%29.md) | Accord du 1<sup>er</sup> août 1946 relatif à l'immigration et à l'établissement en France d'exploitants agricoles suisses |  | 1946-08-01 | 1946-08-01 ([RO 63 441](https://fedlex.data.admin.ch/eli/oc/63/439_441_443)) |
 | [0.142.113.497](0.142.113.497%20Accord%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20en%20France%20et%20en%20Suisse%20%281946%29.md) | Accord du 1<sup>er</sup> août 1946 relatif à l'admission de stagiaires en France et en Suisse |  | 1946-08-01 | 1946-08-01 ([RO 63 444](https://fedlex.data.admin.ch/eli/oc/63/442_444_446)) |
+| [0.142.113.498](0.142.113.498%20Accord%20avec%20la%20France%20relatif%20aux%20travailleurs%20frontaliers%20%281958%29.md) | Accord du 15 avril 1958 entre la Suisse et la France relatif aux travailleurs frontaliers |  | 1958-04-15 | 1958-04-15 ([RO 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.721](0.142.113.721%20Convention%20d%27%C3%A9tablissement%20et%20de%20protection%20juridique%20avec%20la%20Gr%C3%A8ce%20%281927%29.md) | Convention d'établissement et de protection juridique du 1<sup>er</sup> décembre 1927 entre la Suisse et la Grèce |  | 1928-11-30 | 1928-11-30 ([RO 44 866](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.231](0.142.114.231%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20d%27%C3%A9tablissement%20avec%20Sa%20Majest%C3%A9%20le%20Roi%20du%20Royaume-Uni%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié et d'établissement du 14 août 1948 entre la Confédération suisse et Sa Majesté le Roi du Royaume-Uni de la Grande-Bretagne et de l'Irlande et des Dominions britanniques au-delà des mers, au nom du Dominion de l'Inde (avec prot. fin.) |  | 1949-05-05 | 1949-05-05 ([RO 1949 429](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
 | [0.142.114.361](0.142.114.361%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27Empire%20de%20Perse%20%28Iran%29%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec prot. fin.) |  | 1935-06-01 | 1935-06-01 ([RO 51 422](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
