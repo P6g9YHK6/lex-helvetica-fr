@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -20,5 +20,6 @@
 | [0.193.414.63](0.193.414.63%20Trait%C3%A9%20de%20r%C3%A8glement%20judiciaire%20avec%20le%20Japon%20%281924%29.md) | Traité de règlement judiciaire du 26 décembre 1924 entre la Suisse et le Japon |  | 1925-12-19 | 1925-12-19 ([RO 42 26](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
 | [0.193.415.98](0.193.415.98%20Trait%C3%A9%20de%20conciliation%20avec%20la%20Norv%C3%A8ge%20%281925%29.md) | Traité de conciliation du 21 août 1925 entre la Suisse et la Norvège |  | 1926-07-08 | 1926-07-08 ([RO 42 300](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
 | [0.193.416.36](0.193.416.36%20Trait%C3%A9%20de%20conciliation%20avec%20les%20Pays-Bas%20%281925%29.md) | Traité de conciliation du 12 décembre 1925 entre la Suisse et les Pays-Bas |  | 1927-06-11 | 1927-06-11 ([RO 43 154](https://fedlex.data.admin.ch/eli/oc/43/146_154_152)) |
+| [0.193.416.54](0.193.416.54%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20le%20Portugal%20%281928%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 17 octobre 1928 entre la Suisse et le Portugal |  | 1929-11-09 | 1929-11-09 ([RO 45 532](https://fedlex.data.admin.ch/eli/oc/45/506_532_494)) |
 | [0.193.416.63](0.193.416.63%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20obligatoires%20avec%20la%20Roumanie%20%281926%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage obligatoires du 3 février 1926 entre la Suisse et la Roumanie |  | 1926-08-27 | 1926-08-27 ([RO 42 550](https://fedlex.data.admin.ch/eli/oc/42/521_550_400)) |
 | [0.193.417.141](0.193.417.141%20Trait%C3%A9%20de%20conciliation%20avec%20la%20Su%C3%A8de%20%281924%29.md) | Traité de conciliation du 2 juin 1924 entre la Suisse et la Suède |  | 1925-02-14 | 1925-02-14 ([RO 41 211](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
