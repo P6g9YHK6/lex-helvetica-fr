@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [172.751](172.751%20D%C3%A9cret%20cr%C3%A9ant%20un%20fonds%20de%20roulement%20-%20%C2%ABV%C3%A9hicules%20%C3%A0%20moteur%20de%20l%27administration%20cantonale%C2%BB%20%28DF-VMA%29.md) | Décret créant un fonds de roulement: «Véhicules à moteur de l'administration cantonale» | DF-VMA | 1993-01-29 | 1993-01-29 |
 | [172.752](172.752%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20%C2%ABV%C3%A9hicules%20lourds%20et%20sp%C3%A9ciaux%20de%20l%27Administration%E2%80%A6%20%28DVLA%29.md) | Décret créant le compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics» | DVLA | 1988-01-26 | 1988-01-26 |
 | [172.753](172.753%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20Mat%C3%A9riel%20d%27entretien%20des%20routes%20nationales%20%28DCSRN%29.md) | Décret créant le compte spécial intitulé "Matériel d'entretien des routes nationales" | DCSRN | 1989-02-03 | 1989-02-03 |
 | [172.76.1](172.76.1%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20la%20pr%C3%A9sentation%20des%20devis%20et%20des%20d%C3%A9comptes%20de%20construction%20de%20b%C3%A2timents%E2%80%A6%20%28APDD%29.md) | Arrêté réglementant la présentation des devis et des décomptes de construction de bâtiments présentés à l'Etat de Vaud | APDD | 1970-01-23 | 1970-01-23 |
