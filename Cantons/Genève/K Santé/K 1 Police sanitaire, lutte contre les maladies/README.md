@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [K 1 05](K%201%2005%20Loi%20sur%20l%27aide%20%C3%A0%20domicile%20%28LADom%29.md) | Loi sur l'aide à domicile | LADom | 2002-01-01 | 2002-01-01 |
+| [K 1 07](K%201%2007%20Loi%20sur%20les%20centres%20d%27action%20sociale%20et%20de%20sant%C3%A9%20%28LCASS%29.md) | Loi sur les centres d'action sociale et de santé | LCASS | 2005-01-01 | 2005-01-01 |
 | [K 1 07.01](K%201%2007.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20centres%20d%27action%20sociale%20et%20de%20sant%C3%A9%20%28RCASS%29.md) | Règlement d'application de la loi sur les centres d'action sociale et de santé | RCASS | 2002-01-01 | 2002-01-01 |
 | [K 1 10](K%201%2010%20Loi%20instituant%20un%20plan%20directeur%20des%20prestations%20sanitaires.md) | Loi instituant un plan directeur des prestations sanitaires |  | 1995-06-01 | 1995-06-01 |
 | [K 1 15](K%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20les%20maladies%E2%80%A6%20%28loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20LaLEpid%29.md) | Loi d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies) | LaLEpid | 1979-02-01 | 1979-02-01 |
@@ -21,9 +22,11 @@
 | [K 1 15.28](K%201%2015.28%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20les%20services%20de%20bact%C3%A9riologie%E2%80%A6.md) | Règlement fixant le tarif applicable aux analyses effectuées par les services de bactériologie et de virologie |  | 1994-01-01 | 1994-01-01 |
 | [K 1 21](K%201%2021%20Loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%27efficacit%C3%A9%20des%20transports%20sanitaires%20urgents%20%28LTSU%29.md) | Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents | LTSU | 2001-09-01 | 2001-09-01 |
 | [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%E2%80%99efficacit%C3%A9%E2%80%A6%20%28RTSU%29.md) | Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents | RTSU | 2001-07-01 | 2001-07-01 |
+| [K 1 21.03](K%201%2021.03%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20renforcement%20m%C3%A9dical%20des%20services%20d%E2%80%99ambulances%20effectu%C3%A9%E2%80%A6%20%28RTRSA%29.md) | Règlement fixant le tarif relatif au renforcement médical des services d’ambulances effectué par les services mobiles d’urgence et de réanimation de la brigade sanitaire cantonale | RTRSA | 2005-01-01 | 2005-01-01 |
 | [K 1 25](K%201%2025%20Loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%20et%20sur%20la%20surveillance%E2%80%A6%20%28LPAAM%29.md) | Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques | LPAAM | 2002-03-01 | 2002-03-01 |
 | [K 1 25.01](K%201%2025.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%E2%80%A6.md) | Règlement d'exécution de la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques |  | 1994-01-01 | 1994-01-01 |
 | [K 1 30.04](K%201%2030.04%20R%C3%A8glement%20sur%20l%27office%20de%20coordination%20et%20d%27information%20pour%20personnes%20handicap%C3%A9es%E2%80%A6.md) | Règlement sur l'office de coordination et d'information pour personnes handicapées et sur la commission consultative pour la déficience mentale |  | 1994-01-01 | 1994-01-01 |
+| [K 1 36](K%201%2036%20Loi%20sur%20l%27int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LIPH%29.md) | Loi sur l'intégration des personnes handicapées | LIPH | 2005-01-01 | 2005-01-01 |
 | [K 1 36.01](K%201%2036.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28RIPH%29.md) | Règlement d'application de la loi sur l'intégration des personnes handicapées | RIPH | 2004-01-01 | 2004-01-01 |
 | [K 1 40](K%201%2040%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20socio-%C3%A9ducatifs%20pour%20personnes%20handicap%C3%A9es%20mentales.md) | Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales |  | 1994-06-25 | 1994-06-25 |
 | [K 1 55](K%201%2055%20Loi%20concernant%20la%20constatation%20des%20d%C3%A9c%C3%A8s%20et%20les%20interventions%20sur%20les%20cadavres%20humains.md) | Loi concernant la constatation des décès et les interventions sur les cadavres humains |  | 1996-05-18 | 1996-05-18 |
