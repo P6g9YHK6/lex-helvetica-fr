@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [A 1 07](A%201%2007%20Trait%C3%A9%20de%20Turin%20entre%20Sa%20Majest%C3%A9%20le%20roi%20de%20Sardaigne%2C%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20et%20le%20canton%E2%80%A6%20%28TrTurin%29.md) | Traité de Turin entre Sa Majesté le roi de Sardaigne, la Confédération suisse et le canton de Genève | TrTurin | 1816-03-16 | 1816-03-16 |
 | [A 1 08](A%201%2008%20Convention%20pour%20le%20partage%20des%20biens%20appartenant%20aux%20communes%20dont%20une%20partie%20seulement%20a%20%C3%A9t%C3%A9%E2%80%A6%20%28CPart%29.md) | Convention pour le partage des biens appartenant aux communes dont une partie seulement a été cédée à la Suisse par S. M. le roi de Sardaigne, d’après le traité du 16 mars 1816 | CPart | 1834-05-11 | 1834-05-11 |
 | [A 1 09](A%201%2009%20Fronti%C3%A8re%20Vaud-Gen%C3%A8ve%20ou%20Trait%C3%A9%20de%20Lausanne%20%28TrLausanne%29.md) | Frontière Vaud-Genève ou Traité de Lausanne | TrLausanne | 1564-10-20 | 1564-10-20 |
+| [A 1 10](A%201%2010%20Convention%20avec%20la%20France%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20dans%20le%20lac%20L%C3%A9man%20%28CDFL%C3%A9man%29.md) | Convention entre la Suisse et la France sur la détermination de la frontière dans le lac Léman | CDFLéman | 1957-09-10 | 1957-09-10 |
