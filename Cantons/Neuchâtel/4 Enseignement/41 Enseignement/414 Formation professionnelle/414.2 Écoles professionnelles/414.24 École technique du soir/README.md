@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [414.243.2](414.243.2%20R%C3%A8glement%20concernant%20le%20certificat%20cantonal%20d%27op%C3%A9rateur%20en%20m%C3%A9canique.md) | Règlement concernant le certificat cantonal d'opérateur en mécanique |  | 1990-08-15 | 1990-08-15 |
 | [414.243.20](414.243.20%20R%C3%A8glement%20concernant%20le%20programme%20d%27enseignement%20relatif%20au%20certificat%20cantonal%20d%27op%C3%A9rateur%E2%80%A6.md) | Règlement concernant le programme d'enseignement relatif au certificat cantonal d'opérateur en mécanique |  | 1990-08-01 | 1990-08-01 |
 | [414.250](414.250%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20du%20Centre%20Pierre-Coullery%20%28Centre%20neuch%C3%A2telois%20des%20formations%20du%20domaine%E2%80%A6.md) | Règlement général du Centre Pierre-Coullery (Centre neuchâtelois des formations du domaine santé-social) |  | 2003-01-01 | 2003-01-01 |
+| [414.250.051](414.250.051%20R%C3%A8glement%20de%20promotion%20de%202e%20en%203e%20ann%C3%A9e%20de%20formation%20des%20assistant-e-s%20en%20soins%20et%20sant%C3%A9%E2%80%A6.md) | Règlement de promotion de 2e en 3e année de formation des assistant-e-s en soins et santé communautaire |  | 2003-11-26 | 2003-11-26 |
 | [414.250.2](414.250.2%20R%C3%A8glement%20de%20fili%C3%A8re%20de%20la%20formation%20cantonale%20d%27aide%20en%20g%C3%A9riatrie.md) | Règlement de filière de la formation cantonale d'aide en gériatrie |  | 2003-08-01 | 2003-08-01 |
 | [414.250.3](414.250.3%20R%C3%A8glement%20de%20fili%C3%A8re%20de%20la%20formation%20d%27aide%20soignant%20et%20aide%20soignante%20en%20cours%20d%27emploi.md) | Règlement de filière de la formation d'aide soignant et aide soignante en cours d'emploi |  | 2003-08-15 | 2003-08-15 |
 | [414.250.4](414.250.4%20R%C3%A8glement%20de%20fili%C3%A8re%20de%20la%20formation%20d%27aide%20soignant%20et%20aide%20soignante%20en%20%C3%A9cole.md) | Règlement de filière de la formation d'aide soignant et aide soignante en école |  | 2003-08-01 | 2003-08-01 |
