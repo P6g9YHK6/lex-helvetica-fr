@@ -2,18 +2,24 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 4 10](I%204%2010%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28LGFL%29.md) | Loi protégeant les garanties fournies par les locataires | LGFL | 1994-01-01 | 1994-01-01 |
 | [I 4 10.01](I%204%2010.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28RGFL%29.md) | Règlement d’exécution de la loi protégeant les garanties fournies par les locataires | RGFL | 1986-10-23 | 1986-10-23 |
 | [I 4 25.04](I%204%2025.04%20R%C3%A8glement%20concernant%20l%27exemption%20d%27imp%C3%B4ts%20des%20capitaux%20investis%20dans%20la%20construction%20d%27immeubles.md) | Règlement concernant l'exemption d'impôts des capitaux investis dans la construction d'immeubles |  | 1960-05-06 | 1960-05-06 |
 | [I 4 30](I%204%2030%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%20de%20logements%20%28LaLECL%29.md) | Loi d'application de la loi fédérale concernant l'encouragement à la construction de logements | LaLECL | 1983-01-01 | 1983-01-01 |
 | [I 4 35](I%204%2035%20Loi%20d%27application%20de%20l%27arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%E2%80%A6%20%28LaAECL%29.md) | Loi d'application de l'arrêté fédéral concernant l'encouragement à la construction de logements à caractère social | LaAECL | 1982-01-01 | 1982-01-01 |
+| [I 4 35.04](I%204%2035.04%20R%C3%A8glement%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%20de%20logements%20%C3%A0%20caract%C3%A8re%20social%20%28RECL%29.md) | Règlement concernant l'encouragement à la construction de logements à caractère social | RECL | 1994-01-01 | 1994-01-01 |
 | [I 4 40](I%204%2040%20Loi%20pour%20un%20plan%20d%27urgence-logements%20%28LPUL%29.md) | Loi pour un plan d'urgence-logements | LPUL | 1991-08-17 | 1991-08-17 |
 | [I 4 45.03](I%204%2045.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20consignation%20du%20loyer%20%28RConsign%29.md) | Règlement relatif à la consignation du loyer | RConsign | 1990-07-01 | 1990-07-01 |
 | [I 4 45.06](I%204%2045.06%20R%C3%A8glement%20relatif%20%C3%A0%20la%20p%C3%A9nurie%20en%20mati%C3%A8re%20d%27habitations%20et%20de%20locaux%20commerciaux%20%28RPHLC%29.md) | Règlement relatif à la pénurie en matière d'habitations et de locaux commerciaux | RPHLC | 1990-07-01 | 1990-07-01 |
+| [I 4 50.03](I%204%2050.03%20R%C3%A8glement%20sur%20le%20service%20du%20logement%20et%20l%27annonce%20obligatoire%20des%20locaux%20vacants%20%28RSL%29.md) | Règlement sur le service du logement et l'annonce obligatoire des locaux vacants | RSL | 1994-01-01 | 1994-01-01 |
 | [I 4 55](I%204%2055%20Loi%20encourageant%20l%27accession%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20du%20logement%20par%20l%27%C3%A9pargne-logement%20%28LAPLE%29.md) | Loi encourageant l'accession à la propriété du logement par l'épargne-logement | LAPLE | 1983-01-01 | 1983-01-01 |
+| [I 4 60.04](I%204%2060.04%20R%C3%A8glement%20de%20la%20commission%20consultative%20pour%20le%20logement%20des%20travailleurs%20saisonniers%20%28RRCLTS%29.md) | Règlement de la commission consultative pour le logement des travailleurs saisonniers | RRCLTS | 1994-01-01 | 1994-01-01 |
+| [I 4 60.08](I%204%2060.08%20R%C3%A8glement%20relatif%20au%20logement%20des%20travailleurs%20saisonniers%20%28RLTS%29.md) | Règlement relatif au logement des travailleurs saisonniers | RLTS | 1994-01-01 | 1994-01-01 |
+| [I 4 60.12](I%204%2060.12%20R%C3%A8glement%20concernant%20l%27%C3%A9molument%20annuel%20des%20employeurs%20recourant%20%C3%A0%20la%20main-d%27oeuvre%20%C3%A9trang%C3%A8re%E2%80%A6%20%28REAEMS%29.md) | Règlement concernant l'émolument annuel des employeurs recourant à la main-d'oeuvre étrangère saisonnière | REAEMS | 1994-01-01 | 1994-01-01 |
 | [I 4 60.16](I%204%2060.16%20R%C3%A8glement%20fixant%20la%20participation%20des%20employeurs%20qui%20recourent%20%C3%A0%20la%20main-d%27%C5%93uvre%20%C3%A9trang%C3%A8re%E2%80%A6%20%28RPEFPS%29.md) | Règlement fixant la participation des employeurs qui recourent à la main-d'œuvre étrangère au financement du « poste sanitaire de frontière et centre d'accueil de Genève » | RPEFPS | 1975-01-01 | 1975-01-01 |
