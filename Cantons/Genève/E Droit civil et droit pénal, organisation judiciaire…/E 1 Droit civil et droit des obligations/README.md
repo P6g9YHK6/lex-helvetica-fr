@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -11,6 +11,8 @@
 | [E 1 13](E%201%2013%20Loi%20sur%20l%27%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l'état civil | LEC | 2000-01-01 | 2000-01-01 |
 | [E 1 21.02](E%201%2021.02%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%27activit%C3%A9%20%C3%A0%20titre%20professionnel%E2%80%A6%20%28ROAMCM%29.md) | Règlement d'application de l'ordonnance fédérale sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant | ROAMCM | 2000-01-01 | 2000-01-01 |
 | [E 1 25.01](E%201%2025.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27avance%20et%20le%20recouvrement%20des%20pensions%20alimentaires%20%28RARPA%29.md) | Règlement d'application de la loi sur l'avance et le recouvrement des pensions alimentaires | RARPA | 1993-01-01 | 1993-01-01 |
+| [E 1 27](E%201%2027%20Loi%20sur%20le%20partenariat%20%28LPart-GE%29.md) | Loi sur le partenariat | LPart-GE | 2001-05-05 | 2001-05-05 |
+| [E 1 27.01](E%201%2027.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20partenariat%20%28RPart-GE%29.md) | Règlement d'application de la loi sur le partenariat | RPart-GE | 2001-05-05 | 2001-05-05 |
 | [E 1 40](E%201%2040%20Loi%20concernant%20la%20vente%20d%27objets%20abandonn%C3%A9s%20sur%20les%20terrains%20de%20l%27Etat%20%28LVOA%29.md) | Loi concernant la vente d'objets abandonnés sur les terrains de l'Etat | LVOA | 1959-04-01 | 1959-04-01 |
 | [E 1 40.03](E%201%2040.03%20R%C3%A8glement%20concernant%20les%20objets%20trouv%C3%A9s%20%28RObjT%29.md) | Règlement concernant les objets trouvés | RObjT | 1999-03-27 | 1999-03-27 |
 | [E 1 42](E%201%2042%20Loi%20limitant%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20%28LLAI%29.md) | Loi limitant l’acquisition d’immeubles | LLAI | 1959-04-01 | 1959-04-01 |
