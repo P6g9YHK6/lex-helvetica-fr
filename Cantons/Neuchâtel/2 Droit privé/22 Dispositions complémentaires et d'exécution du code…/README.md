@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -13,3 +13,4 @@
 | [225](225%20Contrat%20de%20travail/) | Contrat de travail | <details><summary>3 actes, voir le contenu</summary>📂 <a href="225%20Contrat%20de%20travail/225.4%20Contrats-types/">225.4</a> Contrats-types (3)</details> |
 | [226](226%20Cautionnement/) | Cautionnement | <details><summary>1 actes, voir le contenu</summary>📄 <a href="226%20Cautionnement/226.1%20D%C3%A9cret%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20du%20titre%20XX%20r%C3%A9vis%C3%A9%20du%20code%20des%20obligations%20%28Du%20cautionnement%29.md">226.1</a> Décret concernant l&#x27;entrée en vigueur du titre XX révisé du code des obligations (Du cautionnement)</details> |
 | [227](227%20Soci%C3%A9t%C3%A9s%20commerciales%20et%20soci%C3%A9t%C3%A9s%20coop%C3%A9ratives/) | Sociétés commerciales et sociétés coopératives | <details><summary>1 actes, voir le contenu</summary>📄 <a href="227%20Soci%C3%A9t%C3%A9s%20commerciales%20et%20soci%C3%A9t%C3%A9s%20coop%C3%A9ratives/227.1%20Loi%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20du%20code%20des%20obligations%20r%C3%A9vis%C3%A9%20%28LICO23-34%29.md">227.1</a> Loi concernant l&#x27;entrée en vigueur du code des obligations révisé</details> |
+| [228](228%20Registre%20du%20commerce/) | Registre du commerce | <details><summary>1 actes, voir le contenu</summary>📄 <a href="228%20Registre%20du%20commerce/228.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20du%20registre%20du%20commerce.md">228.1</a> Arrêté concernant l&#x27;organisation du registre du commerce</details> |
