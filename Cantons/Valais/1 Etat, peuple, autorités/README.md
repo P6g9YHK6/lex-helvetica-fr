@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [11](11%20%C3%89l%C3%A9ments%20fondamentaux/) | Éléments fondamentaux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="11%20%C3%89l%C3%A9ments%20fondamentaux/111.1%20Loi%20sur%20le%20sceau%20de%20la%20R%C3%A9publique.md">111.1</a> Loi sur le sceau de la République<br>📄 <a href="11%20%C3%89l%C3%A9ments%20fondamentaux/112.1%20Loi%20concernant%20les%20prestations%20%C3%A0%20faire%20par%20la%20ville%20de%20Sion%20comme%20chef-lieu%20du%20canton.md">112.1</a> Loi concernant les prestations à faire par la ville de Sion comme chef-lieu du canton</details> |
-| [17](17%20Autorit%C3%A9s/) | Autorités | <details><summary>6 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s/170%20Responsabilit%C3%A9%2C%20information%2C%20comp%C3%A9tences/">170</a> Responsabilité, information, compétences (1)<br>📂 <a href="17%20Autorit%C3%A9s/172%20Conseil%20d%27Etat%20et%20administration/">172</a> Conseil d&#x27;Etat et administration (3)<br>📂 <a href="17%20Autorit%C3%A9s/173%20Autorit%C3%A9s%20judiciaires/">173</a> Autorités judiciaires (1)<br>📂 <a href="17%20Autorit%C3%A9s/175%20Communes%20et%20bourgeoisies/">175</a> Communes et bourgeoisies (1)</details> |
+| [17](17%20Autorit%C3%A9s/) | Autorités | <details><summary>7 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s/170%20Responsabilit%C3%A9%2C%20information%2C%20comp%C3%A9tences/">170</a> Responsabilité, information, compétences (2)<br>📂 <a href="17%20Autorit%C3%A9s/172%20Conseil%20d%27Etat%20et%20administration/">172</a> Conseil d&#x27;Etat et administration (3)<br>📂 <a href="17%20Autorit%C3%A9s/173%20Autorit%C3%A9s%20judiciaires/">173</a> Autorités judiciaires (1)<br>📂 <a href="17%20Autorit%C3%A9s/175%20Communes%20et%20bourgeoisies/">175</a> Communes et bourgeoisies (1)</details> |
