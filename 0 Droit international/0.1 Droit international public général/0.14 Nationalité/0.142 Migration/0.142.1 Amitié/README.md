@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Domaines
 
@@ -36,3 +36,4 @@
 | [0.142.116.363](0.142.116.363%20D%C3%A9claration%20avec%20le%20Royaume%20des%20Pays-Bas%20concernant%20l%27avis%20r%C3%A9ciproque%20de%20l%27admission%20des%20ali%C3%A9n%C3%A9s%E2%80%A6%20%281909%29.md) | Déclaration du 25 mars / 17 avril 1909 entre la Confédération suisse et le Royaume des Pays-Bas concernant l'avis réciproque de l'admission des aliénés de l'un des deux États dans les asiles de l'autre État et de leur sortie de ces établissements |  | 1909-04-17 | 1909-04-17 ([RO 25 475](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
 | [0.142.116.369](0.142.116.369%20Convention%20avec%20les%20Pays-Bas%20relative%20%C3%A0%20la%20reprise%20r%C3%A9ciproque%20des%20ressortissants%20des%20deux%20%C3%89tats%20%281910%29.md) | Convention du 7 mai 1910 entre la Suisse et les Pays-Bas relative à la reprise réciproque des ressortissants des deux États |  | 1912-01-03 | 1912-01-03 ([RO 28 38](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.117.631](0.142.117.631%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20Turquie%20%281925%29.md) | Traité d'amitié du 19 septembre 1925 entre la Suisse et la Turquie |  | 1927-04-23 | 1927-04-23 ([RO 43 106](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
+| [0.142.117.632](0.142.117.632%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Turquie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 13 décembre 1930 entre la Suisse et la Turquie (avec prot. de signature) |  | 1932-04-16 | 1932-04-16 ([RO 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
