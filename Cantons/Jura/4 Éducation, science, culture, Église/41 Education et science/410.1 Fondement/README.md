@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -11,8 +11,10 @@
 | [410.100](410.100%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20au%20concordat%20sur%20la%20coordination%E2%80%A6.md) | Arrêté concernant l’adhésion de la République et Canton du Jura au concordat du 29 octobre 1970 sur la coordination scolaire |  | 1979-03-22 | 1979-03-22 |
 | [410.101](410.101%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20l%E2%80%99Accord%20intercantonal%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à l’Accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d’études |  | 1995-08-01 | 1995-08-01 |
 | [410.111](410.111%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20scolaire%20%28Ordonnance%20scolaire%29.md) | Ordonnance portant exécution de la loi scolaire | Ordonnance scolaire | 1999-08-01 | 1999-08-01 |
+| [410.111.1](410.111.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%E2%80%99enseignement%20d%E2%80%99appui%20ambulatoire.md) | Arrêté relatif à l’enseignement d’appui ambulatoire |  | 2003-08-01 | 2003-08-01 |
 | [410.111.2](410.111.2%20R%C3%A8glement%20concernant%20l%E2%80%99orientation%20des%20%C3%A9l%C3%A8ves%20en%20sixi%C3%A8me%20ann%C3%A9e.md) | Règlement concernant l’orientation des élèves en sixième année |  | 1999-08-01 | 1999-08-01 |
 | [410.111.3](410.111.3%20R%C3%A8glement%20concernant%20l%E2%80%99orientation%20des%20%C3%A9l%C3%A8ves%20%C3%A0%20l%E2%80%99%C3%A9cole%20secondaire.md) | Règlement concernant l’orientation des élèves à l’école secondaire |  | 1999-08-01 | 1999-08-01 |
+| [410.111.4](410.111.4%20Directives%20concernant%20les%20classes%20de%20soutien%20du%20degr%C3%A9%20secondaire.md) | Directives concernant les classes de soutien du degré secondaire |  | 2003-08-01 | 2003-08-01 |
 | [410.112](410.112%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20des%20coordinateurs%20et%20des%20charg%C3%A9es%20de%20mission%20engag%C3%A9s%20par%20le%20D%C3%A9partement%E2%80%A6.md) | Arrêté fixant le statut des coordinateurs et des chargées de mission engagés par le Département de l'Education |  | 2001-08-01 | 2001-08-01 |
 | [410.163](410.163%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20limites%20pour%20les%20transports%20scolaires.md) | Arrêté fixant les normes limites pour les transports scolaires |  | 1994-08-01 | 1994-08-01 |
 | [410.164](410.164%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20de%20repas%20susceptibles%20d%27%C3%AAtre%20vers%C3%A9es%20aux%20parents%20d%27%C3%A9l%C3%A8ves%20des%20%C3%A9coles%E2%80%A6.md) | Arrêté fixant les indemnités de repas susceptibles d'être versées aux parents d'élèves des écoles primaires et secondaires |  | 1994-10-24 | 1994-10-24 |
