@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [461.303.0](461.303.0%20Arr%C3%AAt%C3%A9%20prolongeant%20la%20dur%C3%A9e%20des%20zones%20r%C3%A9serv%C3%A9es%20pour%20les%20zones%20de%20constructions%20basses.md) | Arrêté prolongeant la durée des zones réservées pour les zones de constructions basses |  | 1993-06-17 | 1993-06-17 |
 | [461.303.1](461.303.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20cr%C3%A9ation%20de%20zones%20r%C3%A9serv%C3%A9es%20dans%20les%20r%C3%A9gions%20de%20la%20Vue-des-Alpes%2C%20des%20Loges%E2%80%A6.md) | Arrêté concernant la création de zones réservées dans les régions de la Vue-des-Alpes, des Loges et de la Montagne de Cernier |  | 1986-03-17 | 1986-03-17 |
 | [461.303.10](461.303.10%20Arr%C3%AAt%C3%A9%20concernant%20une%20modification%20de%20limite%20de%20la%20zone%20de%20cr%C3%AAtes%20et%20for%C3%AAts%20fix%C3%A9e%20par%20le%20d%C3%A9cret%E2%80%A6.md) | Arrêté concernant une modification de limite de la zone de crêtes et forêts fixée par le décret concernant la protection des sites naturels du canton |  | 1988-11-28 | 1988-11-28 |
 | [461.303.11](461.303.11%20Arr%C3%AAt%C3%A9%20concernant%20la%20cr%C3%A9ation%20d%27une%20zone%20de%20constructions%20basses%20%C3%A0%20la%20Rouvraie.md) | Arrêté concernant la création d'une zone de constructions basses à la Rouvraie |  | 1988-12-21 | 1988-12-21 |
