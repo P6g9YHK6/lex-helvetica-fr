@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [832.20](832.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-accidents%20%28LAA%29.md) | Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA) | LAA | 1984-01-01 | 1999-01-01 ([RO 1999 1321](https://fedlex.data.admin.ch/eli/oc/1999/181)) |
 | [832.202](832.202%20Ordonnance%20sur%20l%27assurance-accidents%20%28OLAA%29.md) | Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA) | OLAA | 1984-01-01 | 1998-01-01 ([RO 1998 151](https://fedlex.data.admin.ch/eli/oc/1998/151_151_151)) |
 | [832.205.12](832.205.12%20Ordonnance%20sur%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%27assurance-accidents%20%28OMAA%29.md) | Ordonnance du 18 octobre 1984 sur la remise de moyens auxiliaires par l'assurance-accidents (OMAA) | OMAA | 1984-01-01 | 1984-01-01 ([RO 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
 | [832.205.27](832.205.27%20Ordonnance%20sur%20les%20allocations%20de%20rench%C3%A9rissement%20aux%20rentiers%20de%20l%27assurance-accidents%20obligatoire.md) | Ordonnance du 25 novembre 1998 sur les allocations de renchérissement aux rentiers de l'assurance-accidents obligatoire |  | 1999-01-01 | 1999-01-01 ([RO 1998 2982](https://fedlex.data.admin.ch/eli/oc/1998/2982_2982_2982)) |
