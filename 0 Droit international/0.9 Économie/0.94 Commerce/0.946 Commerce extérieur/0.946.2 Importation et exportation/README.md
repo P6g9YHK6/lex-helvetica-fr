@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
+![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
 
 ## Actes
 
@@ -69,4 +69,5 @@
 | [0.946.297.726](0.946.297.726%20Convention%20commerciale%20avec%20la%20Lettonie%20%28avec%20protocole%20final%29.md) | Convention commerciale du 4 décembre 1924 entre la Suisse et la Lettonie (avec protocole final) |  | 1925-05-02 | 1925-05-02 ([RO 41 315](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
 | [0.946.297.761](0.946.297.761%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20orientale%20de%20l%27Uruguay%20%28avec%20protocole%20add.%29.md) | Accord commercial du 4 mars 1938 entre la Confédération suisse et la République orientale de l'Uruguay (avec protocole add.) |  | 1941-10-21 | 1941-10-21 ([RO 57 1171](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
 | [0.946.298.181](0.946.298.181%20Trait%C3%A9%20de%20commerce%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rative%20populaire%20de%20Yougoslavie%20%281948%29.md) | Traité de commerce du 27 septembre 1948 entre la Confédération suisse et la République fédérative populaire de Yougoslavie |  | 1948-10-01 | 1948-10-01 ([RO 1948 986](https://fedlex.data.admin.ch/eli/oc/1948/998_986_960)) |
+| [0.946.298.181.1](0.946.298.181.1%20%C3%89change%20de%20notes%20avec%20la%20Yougoslavie%20relatif%20%C3%A0%20l%27abolition%20du%20service%20r%C3%A9glement%C3%A9%20des%20paiements%E2%80%A6%20%281968%29.md) | Échange de notes du 16 décembre 1968 entre la Suisse et la Yougoslavie relatif à l'abolition du service réglementé des paiements entre les deux pays |  | 1968-12-16 | 1968-12-16 ([RO 1969 187](https://fedlex.data.admin.ch/eli/oc/1969/175_187_187)) |
 | [0.946.298.182](0.946.298.182%20%C3%89change%20de%20notes%20avec%20la%20Yougoslavie%20concernant%20l%27importation%20de%20vins%20doux%20yougoslaves%20%281965%29.md) | Échange de notes des 17 septembre/3 novembre 1965 entre la Suisse et la Yougoslavie concernant l'importation de vins doux yougoslaves |  | 1966-07-01 | 1966-07-01 ([RO 1966 683](https://fedlex.data.admin.ch/eli/oc/1966/659_683_679)) |
