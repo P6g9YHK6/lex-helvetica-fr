@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [340.01.2](340.01.2%20R%C3%A8glement%20sur%20la%20Commission%20interdisciplinaire%20consultative%20concernant%20les%20d%C3%A9linquants%20dangereux%20%28RCIC%29.md) | Règlement sur la Commission interdisciplinaire consultative concernant les délinquants dangereux | RCIC | 1996-01-24 | 1996-01-24 |
 | [340.01.3](340.01.3%20R%C3%A8glement%20pour%20la%20Commission%20de%20lib%C3%A9ration%20%28RCL%29.md) | Règlement pour la Commission de libération | RCL | 1997-02-26 | 1997-02-26 |
 | [340.01.4](340.01.4%20R%C3%A8glement%20concernant%20l%27ex%C3%A9cution%20des%20peines%20par%20journ%C3%A9es%20s%C3%A9par%C3%A9es%20et%20sous%20la%20forme%E2%80%A6%20%28RJsSd%29%20%281993%29.md) | Règlement concernant l'exécution des peines par journées séparées et sous la forme de semi-détention | RJsSd | 1993-02-19 | 1993-02-19 |
+| [340.01.5](340.01.5%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20du%20travail%20d%27int%C3%A9r%C3%AAt%20g%C3%A9n%C3%A9ral%20%28RTig%29.md) | Règlement sur l'exécution du travail d'intérêt général | RTig | 1997-04-23 | 1997-04-23 |
 | [340.01.8](340.01.8%20R%C3%A8glement%20sur%20les%20t%C3%A2ches%20et%20comp%C3%A9tences%20de%20l%27autorit%C3%A9%20de%20probation%20%28RProb%29.md) | Règlement sur les tâches et compétences de l'autorité de probation | RProb | 1993-11-26 | 1993-11-26 |
 | [340.05.4](340.05.4%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20progressif%20applicable%20aux%20jeunes%20adultes%20plac%C3%A9s%20dans%20une%20maison%E2%80%A6%20%28RMET%29.md) | Règlement concernant le régime progressif applicable aux jeunes adultes placés dans une maison d'éducation au travail | RMET | 1989-09-01 | 1989-09-01 |
