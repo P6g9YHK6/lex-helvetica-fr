@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.946.2](0.946.2%20Importation%20et%20exportation/) | Importation et exportation. Service des paiements | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.946.2%20Importation%20et%20exportation/0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md">0.946.292.451</a> Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili</details> |
+| [0.946.2](0.946.2%20Importation%20et%20exportation/) | Importation et exportation. Service des paiements | <details><summary>2 actes, voir le contenu</summary>📄 <a href="0.946.2%20Importation%20et%20exportation/0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md">0.946.292.451</a> Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili<br>📄 <a href="0.946.2%20Importation%20et%20exportation/0.946.297.141%20Convention%20provisoire%20sur%20les%20relations%20commerciales%20avec%20la%20Su%C3%A8de%20%281924%29.md">0.946.297.141</a> Convention provisoire du 20 mars 1924 sur les relations commerciales entre la Suisse et la Suède</details> |
