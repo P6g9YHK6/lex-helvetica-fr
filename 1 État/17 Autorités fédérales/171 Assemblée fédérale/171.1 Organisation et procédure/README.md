@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,5 +11,4 @@
 | [171.10](171.10%20Loi%20sur%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20%28Loi%20sur%20le%20Parlement%2C%20LParl%29.md) | Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl) | LParl | 2003-12-01 | 2003-12-01 ([RO 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
 | [171.105](171.105%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20la%20Commission%20de%20r%C3%A9daction.md) | Ordonnance de l'Assemblée fédérale du 3 octobre 2003 sur la Commission de rédaction |  | 2003-12-01 | 2003-12-01 ([RO 2003 3601](https://fedlex.data.admin.ch/eli/oc/2003/511)) |
 | [171.11](171.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28Loi%20sur%20les%20rapports%20entre%20les%20conseils%2C%20LREC%29.md) | Loi fédérale du 23 mars 1962 sur la procédure de l'Assemblée fédérale, ainsi que sur la forme, la publication et l'entrée en vigueur des actes législatifs (Loi sur les rapports entre les conseils) | LREC | 1962-12-01 | 2003-12-01 ([RO 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
-| [171.115](171.115%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20les%20Services%20du%20Parlement.md) | Ordonnance de l'Assemblée fédérale du 7 octobre 1988 sur les Services du Parlement |  | 1989-02-01 | 2002-01-01 ([RO 2001 3590](https://fedlex.data.admin.ch/eli/oc/2001/536)) |
 | [171.14](171.14%20R%C3%A8glement%20du%20Conseil%20des%20Etats%20%28RCE%29.md) | Règlement du Conseil des Etats du 24 septembre 1986 | RCE | 1986-12-01 | 2000-01-01 ([RO 1987 222](https://fedlex.data.admin.ch/eli/oc/1987/222_222_222)) |
