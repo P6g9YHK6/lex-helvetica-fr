@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [0.946.293.211](0.946.293.211%20Arrangement%20commercial%20provisoire%20avec%20l%27%C3%89gypte%20%281930%29.md) | Arrangement commercial provisoire du 19 avril 1930 entre la Suisse et l'Égypte |  | 1930-04-19 | 1930-04-19 ([RO 46 321](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Accord%20de%20paiements%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20royal%20d%27%C3%89gypte%20%28avec%E2%80%A6%20%281950%29.md) | Accord de paiements du 6 avril 1950 entre le Gouvernement suisse et le Gouvernement royal d'Égypte (avec procès-verbal de signature et annexes) |  | 1950-04-01 | 1954-06-02 ([RO 1954 685](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
 | [0.946.293.212.1](0.946.293.212.1%20Protocole%20de%20l%27Accord%20de%20paiements%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20royal%E2%80%A6%20%281951%29.md) | Protocole du 26 décembre 1951 de l'Accord de paiements du 6 avril 1950 entre le Gouvernement suisse et le Gouvernement royal d'Égypte |  | 1952-01-01 | 1952-01-01 ([RO 1951 1373](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
+| [0.946.293.231](0.946.293.231%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20d%27El%20Salvador%20%281954%29.md) | Accord commercial du 11 février 1954 entre la Confédération suisse et la République d'El Salvador |  | 1954-07-15 | 1954-07-15 ([RO 1954 687](https://fedlex.data.admin.ch/eli/oc/1954/673_687_579)) |
 | [0.946.293.491](0.946.293.491%20Convention%20commerciale%20franco-suisse%20%28avec%20d%C3%A9cl.%29.md) | Convention commerciale franco-suisse du 31 mars 1937 (avec décl.) |  | 1937-04-15 | 1937-04-15 ([RO 14 464](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
 | [0.946.293.721.1](0.946.293.721.1%20%C3%89change%20de%20notes%20avec%20la%20Gr%C3%A8ce%20concernant%20la%20convention%20provisoire%20de%20commerce%20%281947%29.md) | Échange de notes du 1<sup>er</sup> avril 1947 entre la Suisse et la Grèce concernant la convention provisoire de commerce du 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RO 63 371](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.941](0.946.293.941%20Accord%20commercial%20provisoire%20avec%20la%20R%C3%A9publique%20d%27Ha%C3%AFti%20%281936%29.md) | Accord commercial provisoire du 23 décembre 1936 entre la Suisse et la République d'Haïti |  | 1936-12-23 | 1936-12-23 ([RO 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
