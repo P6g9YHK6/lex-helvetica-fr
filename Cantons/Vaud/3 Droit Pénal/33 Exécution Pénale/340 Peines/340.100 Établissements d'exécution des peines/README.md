@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [340.11.1](340.11.1%20R%C3%A8glement%20des%20Etablissements%20de%20la%20plaine%20de%20l%27Orbe%20%28R-EPO%29.md) | Règlement des Etablissements de la plaine de l'Orbe | R-EPO | 1993-05-28 | 1993-05-28 |
 | [340.11.2](340.11.2%20R%C3%A8glement%20de%20la%20prison%20du%20Bois-Mermet%20%C3%A0%20Lausanne%20%28R-BM%29.md) | Règlement de la prison du Bois-Mermet à Lausanne | R-BM | 1988-03-11 | 1988-03-11 |
 | [340.11.3](340.11.3%20R%C3%A8glement%20des%20maisons%20d%27arr%C3%AAts%20et%20de%20d%C3%A9tention%20pr%C3%A9ventive%20d%27Echallens%2C%20Morges%2C%20Orbe%2C%20Vevey%E2%80%A6%20%28R-EMOVL%29.md) | Règlement des maisons d'arrêts et de détention préventive d'Echallens, Morges, Orbe, Vevey et des salles d'arrêts de Lausanne | R-EMOVL | 1988-03-11 | 1988-03-11 |
 | [340.11.4](340.11.4%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20dans%20la%20prison%E2%80%A6%20%28RIS-Tuill%C3%A8re%29.md) | Règlement sur le régime intérieur et le statut des personnes incarcérées dans la prison de La Tuilière | RIS-Tuillère | 1992-06-12 | 1992-06-12 |
