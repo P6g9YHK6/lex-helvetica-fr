@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [172.220.112](172.220.112%20Ordonnance%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20pour%E2%80%A6.md) | Ordonnance du 20 décembre 2000 concernant l'entrée en vigueur de la loi sur le personnel de la Confédération pour les CFF et le maintien en vigueur de certains actes législatifs (Ordonnance concernant la mise en vigueur de la LPers pour les CFF) |  | 2001-01-01 | 2001-01-01 ([RO 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
 | [172.220.113](172.220.113%20Ordonnance%20sur%20le%20personnel%20du%20domaine%20des%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%20%28Ordonnance%E2%80%A6.md) | Ordonnance sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF) |  | 2002-01-01 | 2002-01-01 ([RO 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Ordonnance%20sur%20le%20personnel%20scientifique%20de%20l%27Ecole%20Polytechnique%20F%C3%A9d%C3%A9rale%20de%20Zurich.md) | Ordonnance du 4 décembre 2001 sur le personnel scientifique de l'Ecole Polytechnique Fédérale de Zurich |  | 2002-01-01 | 2002-01-01 ([RO 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
+| [172.220.113.41](172.220.113.41%20Ordonnance%20sur%20la%20commission%20paritaire%20de%20r%C3%A9examen%20de%20l%27%C3%A9valuation%20des%20fonctions%20dans%20le%20domaine%E2%80%A6.md) | Ordonnance du 11 avril 2002 sur la commission paritaire de réexamen de l'évaluation des fonctions dans le domaine des EPF |  | 2002-05-01 | 2002-05-01 ([RO 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.114](172.220.114%20Ordonnance%20sur%20le%20personnel%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20%28OPersTF%29.md) | Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF) | OPersTF | 2002-01-01 | 2002-01-01 ([RO 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
 | [172.220.114.1](172.220.114.1%20Ordonnance%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20concernant%20les%20juges%20d%27instruction%20f%C3%A9d%C3%A9raux%20%28OTFJI%29.md) | Ordonnance du Tribunal fédéral du 10 janvier 2002 concernant les juges d'instruction fédéraux (OTFJI) | OTFJI | 2002-01-10 | 2002-01-10 ([RO 2002 307](https://fedlex.data.admin.ch/eli/oc/2002/66)) |
 | [172.220.115](172.220.115%20Ordonnance%20sur%20le%20personnel%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20assurances%20%28OPersTFA%29.md) | Ordonnance sur le personnel du Tribunal fédéral des assurances du 23 octobre 2001 (OPersTFA) | OPersTFA | 2002-01-01 | 2002-01-01 ([RO 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
