@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [0.741.619.163](0.741.619.163%20Accord%20avec%20l%27Autriche%20relatif%20aux%20transports%20internationaux%20par%20route%20%281958%29.md) | Accord du 22 octobre 1958 entre la Suisse et l'Autriche relatif aux transports internationaux par route |  | 1959-04-04 | 1980-08-01 ([RO 1980 1018](https://fedlex.data.admin.ch/eli/oc/1980/1018_1018_1018)) |
 | [0.741.619.172](0.741.619.172%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20de%20Belgique%20relatif%20aux%20transports%20internationaux%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 25 février 1975 entre le Conseil fédéral suisse et le Gouvernement du Royaume de Belgique relatif aux transports internationaux par route (avec prot.) |  | 1975-07-24 | 1975-07-24 ([RO 1975 1442](https://fedlex.data.admin.ch/eli/oc/1975/1443_1442_1443)) |
 | [0.741.619.214](0.741.619.214%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Bulgarie%20relatif%20aux%20transports%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 30 mai 1974 entre le Conseil fédéral suisse et le Gouvernement de la République populaire de Bulgarie relatif aux transports internationaux par route (avec prot.) |  | 1974-10-03 | 1996-02-23 ([RO 1996 1926](https://fedlex.data.admin.ch/eli/oc/1996/1926_1926_1926)) |
+| [0.741.619.291](0.741.619.291%20Accord%20entre%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Croatie%20relatif%E2%80%A6%20%281995%29.md) | Accord du 30 juin 1995 entre Conseil fédéral suisse et le Gouvernement de la République de Croatie relatif aux transports internationaux par route de personnes et de marchandises |  | 1996-05-17 | 1996-05-17 ([RO 1996 1927](https://fedlex.data.admin.ch/eli/oc/1996/1927_1927_1927)) |
 | [0.741.619.314](0.741.619.314%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20du%20Danemark%20relatif%20aux%20transports%20internationaux%20par%E2%80%A6%20%281981%29.md) | Accord du 27 août 1981 entre le Conseil fédéral suisse et le Gouvernement du Royaume du Danemark relatif aux transports internationaux par route |  | 1982-03-25 | 1982-03-25 ([RO 1982 921](https://fedlex.data.admin.ch/eli/oc/1982/921_921_921)) |
 | [0.741.619.332](0.741.619.332%20Accord%20avec%20l%27Espagne%20relatif%20aux%20transports%20internationaux%20par%20route%20%281963%29.md) | Accord du 23 janvier 1963 entre la Suisse et l'Espagne relatif aux transports internationaux par route |  | 1963-08-21 | 1963-08-21 ([RO 1963 759](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.345](0.741.619.345%20Accord%20avec%20le%20Gouvernement%20de%20la%20Finlande%20relatif%20aux%20transports%20internationaux%20par%20route%20%281980%29.md) | Accord du 16 janvier 1980 entre le Conseil fédéral suisse et le Gouvernement de la Finlande relatif aux transports internationaux par route |  | 1981-05-28 | 1991-01-01 ([RO 1991 620](https://fedlex.data.admin.ch/eli/oc/1991/620_620_620)) |
