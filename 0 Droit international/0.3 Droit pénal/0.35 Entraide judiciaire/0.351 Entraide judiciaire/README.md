@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Domaines
 
@@ -15,6 +15,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.351.1](0.351.1%20Convention%20europ%C3%A9enne%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20%281959%29.md) | Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 |  | 1967-03-20 | 2005-02-01 ([RO 2005 333](https://fedlex.data.admin.ch/eli/oc/2005/46)) |
+| [0.351.12](0.351.12%20Deuxi%C3%A8me%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20europ%C3%A9enne%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%E2%80%A6%20%282001%29.md) | Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale |  | 2005-02-01 | 2005-02-01 ([RO 2005 1821](https://fedlex.data.admin.ch/eli/oc/2005/299)) |
 | [0.351.5](0.351.5%20Convention%20sur%20la%20pr%C3%A9vention%20et%20la%20r%C3%A9pression%20des%20infractions%20contre%20les%20personnes%20jouissant%E2%80%A6%20%281973%29.md) | Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques |  | 1985-04-04 | 2004-03-05 ([RO 2004 2985](https://fedlex.data.admin.ch/eli/oc/2004/376)) |
 | [0.351.913.61](0.351.913.61%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20en%20vue%20de%20compl%C3%A9ter%E2%80%A6%20%28avec%20observations%20et%20liste%29.md) | Accord du 13 novembre 1969 entre la Confédération suisse et la République fédérale d'Allemagne en vue de compléter la Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 et de faciliter son application (avec observations et liste) |  | 1977-01-01 | 2002-03-01 ([RO 2003 1022](https://fedlex.data.admin.ch/eli/oc/2003/182)) |
 | [0.351.915.8](0.351.915.8%20Trait%C3%A9%20avec%20l%27Australie%20sur%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20%281991%29.md) | Traité du 25 novembre 1991 entre la Suisse et l'Australie sur l'entraide judiciaire en matière pénale |  | 1994-07-31 | 1994-07-31 ([RO 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
