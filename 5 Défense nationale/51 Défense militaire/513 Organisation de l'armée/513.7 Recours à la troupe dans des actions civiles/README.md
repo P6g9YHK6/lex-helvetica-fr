@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [513.71](513.71%20Ordonnance%20sur%20le%20recours%20%C3%A0%20la%20troupe%20pour%20assurer%20le%20service%20d%27ordre%20%28OSO%29.md) | Ordonnance du 3 septembre 1997 sur le recours à la troupe pour assurer le service d'ordre (OSO) | OSO | 1997-10-01 | 1997-10-01 ([RO 1997 2141](https://fedlex.data.admin.ch/eli/oc/1997/2141_2141_2141)) |
 | [513.72](513.72%20Ordonnance%20sur%20le%20recours%20%C3%A0%20la%20troupe%20pour%20assurer%20le%20service%20de%20police%20fronti%C3%A8re%20%28OSPF%29.md) | Ordonnance du 3 septembre 1997 sur le recours à la troupe pour assurer le service de police frontière (OSPF) | OSPF | 1997-10-01 | 1997-10-01 ([RO 1997 2144](https://fedlex.data.admin.ch/eli/oc/1997/2144_2144_2144)) |
+| [513.73](513.73%20Ordonnance%20sur%20le%20recours%20%C3%A0%20la%20troupe%20pour%20assurer%20la%20protection%20de%20personnes%20et%20de%20biens%20%28OPPB%29.md) | Ordonnance du 3 septembre 1997 sur le recours à la troupe pour assurer la protection de personnes et de biens (OPPB) | OPPB | 1997-10-01 | 1997-10-01 ([RO 1997 2147](https://fedlex.data.admin.ch/eli/oc/1997/2147_2147_2147)) |
