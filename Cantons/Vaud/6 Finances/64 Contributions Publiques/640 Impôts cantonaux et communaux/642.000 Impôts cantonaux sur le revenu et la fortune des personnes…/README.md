@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [642.11.2](642.11.2%20R%C3%88GLEMENT%20sur%20la%20d%C3%A9duction%20des%20frais%20relatifs%20aux%20immeubles%20priv%C3%A9s%20%28RDFIP%29.md) | RÈGLEMENT sur la déduction des frais relatifs aux immeubles privés | RDFIP | 2001-01-01 | 2001-01-01 |
 | [642.11.4](642.11.4%20R%C3%88GLEMENT%20sur%20la%20d%C3%A9duction%20en%20mati%C3%A8re%20d%27assurances%20et%20d%27int%C3%A9r%C3%AAts%20de%20capitaux%20d%27%C3%A9pargne%20%28RDACE%29.md) | RÈGLEMENT sur la déduction en matière d'assurances et d'intérêts de capitaux d'épargne | RDACE | 2001-01-01 | 2001-01-01 |
 | [642.11.5](642.11.5%20R%C3%88GLEMENT%20sur%20le%20passage%20de%20la%20taxation%20bisannuelle%20praenumerando%20%C3%A0%20la%20taxation%20annuelle%E2%80%A6%20%28RbisPM%29.md) | RÈGLEMENT sur le passage de la taxation bisannuelle praenumerando à la taxation annuelle postnumerando des personnes morales | RbisPM | 1995-01-01 | 1995-01-01 |
+| [642.11.7](642.11.7%20R%C3%88GLEMENT%20relatif%20%C3%A0%20la%20perception%20%C3%A9chelonn%C3%A9e%20des%20imp%C3%B4ts%20des%20personnes%20physiques%20%28RPEPP%29.md) | RÈGLEMENT relatif à la perception échelonnée des impôts des personnes physiques | RPEPP | 2005-01-01 | 2005-01-01 |
 | [642.11.8](642.11.8%20R%C3%88GLEMENT%20relatif%20%C3%A0%20la%20perception%20%C3%A9chelonn%C3%A9e%20des%20imp%C3%B4ts%20des%20personnes%20morales%20%28RPEPM%29.md) | RÈGLEMENT relatif à la perception échelonnée des impôts des personnes morales | RPEPM | 2003-01-01 | 2003-01-01 |
 | [642.11.9.2](642.11.9.2%20R%C3%88GLEMENT%20sur%20la%20d%C3%A9duction%20des%20primes%20et%20cotisations%20d%27assurances%20de%20rente%20viag%C3%A8re%20%28RDRV%29.md) | RÈGLEMENT sur la déduction des primes et cotisations d'assurances de rente viagère | RDRV | 2001-01-01 | 2001-01-01 |
 | [642.11.9.3](642.11.9.3%20R%C3%88GLEMENT%20sur%20le%20r%C3%A9gime%20transitoire%20des%20primes%20et%20de%20l%27imposition%20des%20prestations%E2%80%A6%20%28RDARV%29.md) | RÈGLEMENT sur le régime transitoire des primes et de l'imposition des prestations des assurances de rente viagère | RDARV | 2001-01-01 | 2001-01-01 |

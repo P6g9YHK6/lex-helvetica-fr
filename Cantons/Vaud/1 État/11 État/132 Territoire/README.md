@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [132.100](132.100%20Division%20du%20territoire/) | Division du territoire | <details><summary>2 actes, voir le contenu</summary>📄 <a href="132.100%20Division%20du%20territoire/132.11%20LOI%20sur%20la%20division%20du%20canton%20en%20districts%20%28LDCD%29.md">132.11</a> LOI sur la division du canton en districts<br>📄 <a href="132.100%20Division%20du%20territoire/132.13%20LOI%20sur%20la%20division%20du%20canton%20en%20cercles%20%28LDCC%29.md">132.13</a> LOI sur la division du canton en cercles</details> |
+| [132.100](132.100%20Division%20du%20territoire/) | Division du territoire | <details><summary>3 actes, voir le contenu</summary>📄 <a href="132.100%20Division%20du%20territoire/132.11%20LOI%20sur%20la%20division%20du%20canton%20en%20districts%20%28LDCD%29.md">132.11</a> LOI sur la division du canton en districts<br>📄 <a href="132.100%20Division%20du%20territoire/132.13%20LOI%20sur%20la%20division%20du%20canton%20en%20cercles%20%28LDCC%29.md">132.13</a> LOI sur la division du canton en cercles<br>📄 <a href="132.100%20Division%20du%20territoire/132.15.1%20TABLEAU%20des%2019%20districts%20et%20des%20376%20communes%20du%20Canton%20de%20Vaud%20%28TDiCom%29.md">132.15.1</a> TABLEAU des 19 districts et des 376 communes du Canton de Vaud</details> |
 | [132.200](132.200%20Fronti%C3%A8res/) | Frontières | <details><summary>1 actes, voir le contenu</summary>📄 <a href="132.200%20Fronti%C3%A8res/132.211%20D%C3%89CRET%20ratifiant%20le%20trait%C3%A9%20avec%20la%20France%20concernant%20la%20vall%C3%A9e%20des%20Dappes%20%28DDappes%29.md">132.211</a> DÉCRET ratifiant le traité avec la France concernant la vallée des Dappes</details> |

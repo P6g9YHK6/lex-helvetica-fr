@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [923.01](923.01%20LOI%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | LOI sur la pêche | LPêche | 1994-01-01 | 1994-01-01 |
 | [923.01.1](923.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20p%C3%AAche%20%28RLP%C3%AAche%29.md) | RÈGLEMENT d'application de la loi du 29 novembre 1978 sur la pêche | RLPêche | 2004-03-01 | 2004-03-01 |
+| [923.01.2](923.01.2%20R%C3%88GLEMENT%20sur%20la%20p%C3%AAche%20dans%20les%20lacs%20de%20Joux%2C%20Brenet%20et%20Ter%20%28RP%C3%AAche-JBT%29.md) | RÈGLEMENT sur la pêche dans les lacs de Joux, Brenet et Ter | RPêche-JBT | 2005-01-01 | 2005-01-01 |
