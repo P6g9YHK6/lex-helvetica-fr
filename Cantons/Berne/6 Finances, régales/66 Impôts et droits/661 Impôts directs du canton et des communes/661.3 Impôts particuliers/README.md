@@ -1,0 +1,14 @@
+# 📂 BE 661.3: Impôts particuliers
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [661.312.51](661.312.51%20Ordonnance%20concernant%20la%20d%C3%A9falcation%20des%20frais%20d%27entretien%2C%20d%27exploitation%20et%20de%20g%C3%A9rance%E2%80%A6%20%28OFI%29.md) | Ordonnance concernant la défalcation des frais d'entretien, d'exploitation et de gérance d'immeubles | OFI | 2001-01-01 | 2001-01-01 |
+| [661.312.56](661.312.56%20Ordonnance%20sur%20les%20frais%20professionnels%20%28OFrP%29.md) | Ordonnance sur les frais professionnels | OFrP | 2001-01-01 | 2001-01-01 |
+| [661.312.58](661.312.58%20Ordonnance%20sur%20les%20charges%20justifi%C3%A9es%20par%20l%27usage%20commercial%20%28OCJUC%29.md) | Ordonnance sur les charges justifiées par l'usage commercial | OCJUC | 2001-01-01 | 2001-01-01 |
+| [661.312.59](661.312.59%20Ordonnance%20sur%20les%20amortissements%20%28OAm%29.md) | Ordonnance sur les amortissements | OAm | 2001-01-01 | 2001-01-01 |
