@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [822.1](822.1%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="822.1%20Dispositions%20g%C3%A9n%C3%A9rales/822.102%20R%C3%A8glement%20des%20commissions%20d%27arbitrage%20institu%C3%A9es%20par%20les%20caisses%20de%20compensation%20pour%20allocations%E2%80%A6.md">822.102</a> Règlement des commissions d&#x27;arbitrage instituées par les caisses de compensation pour allocations familiales</details> |
 | [822.3](822.3%20Caisse%20cantonale%20de%20compensation%20pour%20allocations%20familiales/) | Caisse cantonale de compensation pour allocations familiales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="822.3%20Caisse%20cantonale%20de%20compensation%20pour%20allocations%20familiales/822.30%20R%C3%A8glement%20de%20la%20Caisse%20cantonale%20de%20compensation.md">822.30</a> Règlement de la Caisse cantonale de compensation</details> |
