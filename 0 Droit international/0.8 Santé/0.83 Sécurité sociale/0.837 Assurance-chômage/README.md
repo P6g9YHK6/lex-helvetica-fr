@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [0.837.916.3](0.837.916.3%20Accord%20d%27assurance-ch%C3%B4mage%20avec%20la%20R%C3%A9publique%20d%27Autriche%20%28avec%20protocole%20final%29.md) | Accord d'assurance-chômage du 14 décembre 1978 entre la Confédération suisse et la République d'Autriche (avec protocole final) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2122](https://fedlex.data.admin.ch/eli/oc/1979/2117_2122_2122)) |
 | [0.837.934.91](0.837.934.91%20Convention%20d%27assurance-ch%C3%B4mage%20avec%20la%20R%C3%A9publique%20fran%C3%A7aise%20%281978%29.md) | Convention d'assurance-chômage du 14 décembre 1978 entre la Confédération suisse et la République française |  | 1980-01-01 | 1980-01-01 ([RO 1979 2122](https://fedlex.data.admin.ch/eli/oc/1979/2117_2122_2122)) |
 | [0.837.934.92](0.837.934.92%20Arrangement%20avec%20la%20France%20concernant%20l%27assistance%20r%C3%A9ciproque%20aux%20ch%C3%B4meurs%20des%20deux%20pays%20%281933%29.md) | Arrangement du 9 juin 1933 entre la Suisse et la France concernant l'assistance réciproque aux chômeurs des deux pays |  | 1937-07-15 | 1937-07-15 ([RO 53 706](https://fedlex.data.admin.ch/eli/oc/53/710_706_726)) |
+| [0.837.951.4](0.837.951.4%20Accord%20d%27assurance-ch%C3%B4mage%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281979%29.md) | Accord d'assurance-chômage du 15 janvier 1979 entre la Confédération suisse et la Principauté de Liechtenstein |  | 1980-01-01 | 1980-01-01 ([RO 1979 2122](https://fedlex.data.admin.ch/eli/oc/1979/2117_2122_2122)) |
