@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [946.201.1](946.201.1%20Ordonnance%20sur%20la%20surveillance%20de%20l%27importation%20de%20certains%20biens%20industriels.md) | Ordonnance du 11 septembre 2002 sur la surveillance de l'importation de certains biens industriels |  | 2002-09-12 | 2002-09-12 ([RO 2002 3191](https://fedlex.data.admin.ch/eli/oc/2002/477)) |
 | [946.202](946.202%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20contr%C3%B4le%20des%20biens%20utilisables%20%C3%A0%20des%20fins%E2%80%A6%20%28Loi%20sur%20le%20contr%C3%B4le%20des%20biens%2C%20LCB%29.md) | Loi fédérale du 13 décembre 1996 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Loi sur le contrôle des biens, LCB) | LCB | 1997-10-01 | 2002-03-01 ([RO 2002 248](https://fedlex.data.admin.ch/eli/oc/2002/53)) |
 | [946.202.1](946.202.1%20Ordonnance%20sur%20l%27exportation%2C%20l%27importation%20et%20le%20transit%20des%20biens%20utilisables%20%C3%A0%20des%20fins%20civiles%E2%80%A6.md) | Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB) | OCB | 1997-10-01 | 2002-03-01 ([RO 2002 349](https://fedlex.data.admin.ch/eli/oc/2002/78)) |
 | [946.202.21](946.202.21%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20produits%20chimiques%20utilisables%20%C3%A0%20des%20fins%20civiles%20et%20militaires%E2%80%A6.md) | Ordonnance du 3 septembre 1997 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh) | OCPCh | 1997-10-01 | 2001-02-01 ([RO 2001 316](https://fedlex.data.admin.ch/eli/oc/2001/68)) |
