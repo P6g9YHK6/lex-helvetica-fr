@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,3 +15,5 @@
 | [923.97](923.97%20Concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Morat%20%28C-P%C3%AAche-Morat%29.md) | Concordat sur la pêche dans le lac de Morat | C-Pêche-Morat | 2004-01-01 | 2004-01-01 |
 | [923.97.1](923.97.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Morat%20%28RC-P%C3%AAche-Morat%29.md) | Règlement d'exécution du concordat du 19 mai 2003 sur la pêche dans le lac de Morat | RC-Pêche-Morat | 2004-01-01 | 2004-01-01 |
 | [923.99](923.99%20Concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Neuch%C3%A2tel%20%28C-P%C3%AAche-NE%29.md) | Concordat sur la pêche dans le lac de Neuchâtel | C-Pêche-NE | 2004-01-01 | 2004-01-01 |
+| [923.99.1](923.99.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Neuch%C3%A2tel%20%28RC-P%C3%AAche-NE%29.md) | Règlement d'exécution du concordat du 19 mai 2003 sur la pêche dans le lac de Neuchâtel | RC-Pêche-NE | 2004-07-01 | 2004-07-01 |
+| [923.99.1.1](923.99.1.1%20R%C3%A8glement%20sur%20l%27exercice%20de%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Neuch%C3%A2tel%20en%202004%2C%202005%20et%202006%20%28RP%C3%AAche-NE%29.md) | Règlement sur l'exercice de la pêche dans le lac de Neuchâtel en 2004, 2005 et 2006 | RPêche-NE | 2004-07-01 | 2004-07-01 |
