@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [641.201](641.201%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20r%C3%A9gissant%20la%20taxe%20sur%20la%20valeur%20ajout%C3%A9e%20%28OLTVA%29.md) | Ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée (OLTVA) | OLTVA | 2001-01-01 | 2001-01-01 ([RO 2000 1347](https://fedlex.data.admin.ch/eli/oc/2000/213)) |
 | [641.201.31](641.201.31%20Ordonnance%20du%20DFF%20r%C3%A9gissant%20la%20franchise%20d%27imp%C3%B4t%20%C3%A0%20l%27importation%20de%20biens%20en%20petites%20quantit%C3%A9s%E2%80%A6.md) | Ordonnance du DFF du 20 juin 2000 régissant la franchise d'impôt à l'importation de biens en petites quantités, d'une valeur minime ou dont le montant de l'impôt est insignifiant |  | 2001-01-01 | 2001-01-01 ([RO 2000 2143](https://fedlex.data.admin.ch/eli/oc/2000/327)) |
 | [641.203](641.203%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20sur%20le%20rel%C3%A8vement%20des%20taux%20de%20la%20taxe%20sur%20la%20valeur%20ajout%C3%A9e%20en%20faveur%20de%20l%E2%80%99AVS-AI.md) | Arrêté fédéral sur le relèvement des taux de la taxe sur la valeur ajoutée en faveur de l’AVS/AI |  | 1999-01-01 | 1999-01-01 ([RO 1998 1803](https://fedlex.data.admin.ch/eli/oc/1998/1803_1803_1803)) |
+| [641.203.2](641.203.2%20Ordonnance%20concernant%20la%20proc%C3%A9dure%20de%20versement%20au%20Fonds%20de%20compensation%20de%20l%E2%80%99AVS%20d%E2%80%99une%20part%E2%80%A6.md) | Ordonnance concernant la procédure de versement au Fonds de compensation de l’AVS d’une part des recettes de la TVA |  | 1999-01-01 | 2001-01-01 ([RO 2001 1371](https://fedlex.data.admin.ch/eli/oc/2001/191)) |
