@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [411.0.1](411.0.1%20Loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28loi%20scolaire%2C%20LS%29.md) | Loi sur la scolarité obligatoire | loi scolaire, LS | 1986-08-01 | 1996-06-10 |
 | [411.0.11](411.0.11%20R%C3%A8glement%20de%20la%20loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28RLS%29.md) | Règlement de la loi sur la scolarité obligatoire | RLS | 1987-08-01 | 1994-09-01 |
+| [411.0.71](411.0.71%20Arr%C3%AAt%C3%A9%20sur%20l%27%C3%A9ducation%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Arrêté sur l'éducation routière à l'école |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1993 f 395 / d 399](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10323/pdf_file)) |
