@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [916.115](916.115%20Loi%20sur%20l%27arboriculture%20fruiti%C3%A8re%20%28LARF%29.md) | Loi sur l'arboriculture fruitière | LARF | 1965-01-01 | 1965-01-01 |
 | [916.115.1](916.115.1%20R%C3%A8glement%20de%20la%20Commission%20consultative%20arboricole%20%28RCCA%29.md) | Règlement de la Commission consultative arboricole | RCCA | 1978-10-06 | 1978-10-06 |
 | [916.115.3](916.115.3%20R%C3%A8glement%20de%20la%20Station%20cantonale%20d%27arboriculture%20%28RSCA%29.md) | Règlement de la Station cantonale d'arboriculture | RSCA | 1965-07-30 | 1965-07-30 |
+| [916.115.4](916.115.4%20Arr%C3%AAt%C3%A9%20concernant%20les%20arboriculteurs%20patent%C3%A9s%20%28AAP%29.md) | Arrêté concernant les arboriculteurs patentés | AAP | 1991-07-01 | 1991-07-01 |
