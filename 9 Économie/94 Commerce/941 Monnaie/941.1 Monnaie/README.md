@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [941.10](941.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27unit%C3%A9%20mon%C3%A9taire%20et%20les%20moyens%20de%20paiement%20%28LUMMP%29.md) | Loi fédérale du 22 décembre 1999 sur l'unité monétaire et les moyens de paiement (LUMMP) | LUMMP | 2000-05-01 | 2000-05-01 ([RO 2000 1144](https://fedlex.data.admin.ch/eli/oc/2000/186)) |
-| [941.101](941.101%20Ordonnance%20sur%20la%20monnaie.md) | Ordonnance du 19 novembre 1997 sur la monnaie |  | 1997-12-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
+| [941.101](941.101%20Ordonnance%20sur%20la%20monnaie%20%28O%20sur%20la%20monnaie%29.md) | Ordonnance du 12 avril 2000 sur la monnaie (O sur la monnaie) |  | 2000-05-01 | 2000-05-01 ([RO 2000 1203](https://fedlex.data.admin.ch/eli/oc/2000/194)) |
 | [941.15](941.15%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20l%27adh%C3%A9sion%20de%20la%20Suisse%20aux%20accords%20g%C3%A9n%C3%A9raux%20d%27emprunt%20du%20Fonds%20mon%C3%A9taire%E2%80%A6.md) | Arrêté fédéral du 14 décembre 1983 concernant l'adhésion de la Suisse aux accords généraux d'emprunt du Fonds monétaire international |  | 1983-12-14 | 1983-12-14 ([RO 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
