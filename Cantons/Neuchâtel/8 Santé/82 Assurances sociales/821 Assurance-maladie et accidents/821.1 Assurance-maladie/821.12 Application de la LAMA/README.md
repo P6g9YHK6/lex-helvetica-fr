@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
+![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
 
 ## Actes
 
@@ -75,4 +75,6 @@
 | [821.128.20](821.128.20%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20l%27Association%20neuch%C3%A2teloise%20des%20%C3%A9tablissements%20pour%20malades%E2%80%A6.md) | Arrêté approuvant la convention du 18 mars 1980 entre l'Association neuchâteloise des établissements pour malades et la Fédération cantonale neuchâteloise des sociétés de secours mutuels concernant l'hospitalisation dans les hôpitaux neuchâtelois des assurés des caisses-maladie, domiciliés en Suisse mais hors du canton |  | 1980-01-01 | 1980-01-01 |
 | [821.128.21](821.128.21%20Arr%C3%AAt%C3%A9%20approuvant%20les%20tarifs%20concernant%20l%27hospitalisation%20dans%E2%80%A6%20%28convenance%20personnelle%29.md) | Arrêté approuvant les tarifs concernant l'hospitalisation dans les établissements neuchâtelois des assurés des caisses-maladie domiciliés hors canton (convenance personnelle) |  | 1997-04-02 | 1997-04-02 |
 | [821.128.22](821.128.22%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%2013%20%C3%A0%20la%20convention%20d%27hospitalisation%20dans%E2%80%A6%20%28convenance%20personnelle%29.md) | Arrêté approuvant l'avenant N° 13 à la convention d'hospitalisation dans les établissements neuchâtelois des assurés des caisses-maladie domiciliés hors canton (convenance personnelle) |  | 1992-03-02 | 1992-03-02 |
+| [821.129](821.129%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20des%20soins%20%C3%A0%20domicile.md) | Arrêté approuvant la convention neuchâteloise des soins à domicile |  | 2005-01-01 | 2005-01-01 |
+| [821.129.01](821.129.01%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20des%20soins%20%C3%A0%20domicile.md) | Arrêté approuvant l'annexe 1 à la convention neuchâteloise des soins à domicile |  | 2005-01-01 | 2005-01-01 |
 | [821.129.1](821.129.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20applicable%20par%20les%20services%20de%20soins%20%C3%A0%20domicile%20pour%E2%80%A6.md) | Arrêté concernant le tarif applicable par les services de soins à domicile pour les assureurs-maladie non-signataires de la convention neuchâteloise des soins à domicile |  | 1999-01-01 | 1999-01-01 |
