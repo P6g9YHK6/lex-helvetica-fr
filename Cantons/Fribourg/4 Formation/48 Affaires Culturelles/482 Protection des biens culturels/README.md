@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [482.1](482.1%20Loi%20sur%20la%20protection%20des%20biens%20culturels%20%28LPBC%29.md) | Loi sur la protection des biens culturels | LPBC | 1993-09-01 | 1993-09-01 ([FR BL/AGS 1991 f 601 / d 613](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10395/pdf_file)) |
-| [482.42](482.42%20Arr%C3%AAt%C3%A9%20instituant%20une%20commission%20du%20recensement%20du%20patrimoine%20artistique.md) | Arrêté instituant une commission du recensement du patrimoine artistique |  | 1984-01-01 | 1984-01-01 ([FR BL/AGS 1983 f 466 / d 472](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10595/pdf_file)) |
-| [482.43](482.43%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20conservation%20du%20patrimoine%20architectural%20alpestre.md) | Arrêté relatif à la conservation du patrimoine architectural alpestre |  | 1990-06-01 | 1990-06-01 ([FR BL/AGS 1990 f 117 / d 118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10455/pdf_file)) |
-| [482.44](482.44%20Arr%C3%AAt%C3%A9%20instituant%20une%20commission%20du%20recensement%20des%20chalets%20d%E2%80%99alpage.md) | Arrêté instituant une commission du recensement des chalets d’alpage |  | 1988-01-01 | 1988-01-01 ([FR BL/AGS 1987 f 371 / d 375](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10509/pdf_file)) |
+| [482.11](482.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20protection%20des%20biens%20culturels%20%28RELPBC%29.md) | Règlement d’exécution de la loi sur la protection des biens culturels | RELPBC | 1993-09-01 | 1993-09-01 ([FR BL/AGS 1993 f 373 / d 377](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10325/pdf_file)) |
+| [482.42](482.42%20Arr%C3%AAt%C3%A9%20instituant%20une%20commission%20du%20recensement%20du%20patrimoine%20artistique.md) | Arrêté instituant une commission du recensement du patrimoine artistique |  | 1984-01-01 | 1993-09-01 ([FR BL/AGS 1993 f 373 / d 377](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10325/pdf_file)) |
+| [482.43](482.43%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20conservation%20du%20patrimoine%20architectural%20alpestre.md) | Arrêté relatif à la conservation du patrimoine architectural alpestre |  | 1990-06-01 | 1993-09-01 ([FR BL/AGS 1993 f 373 / d 377](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10325/pdf_file)) |
+| [482.44](482.44%20Arr%C3%AAt%C3%A9%20instituant%20une%20commission%20du%20recensement%20des%20chalets%20d%E2%80%99alpage.md) | Arrêté instituant une commission du recensement des chalets d’alpage |  | 1988-01-01 | 1993-09-01 ([FR BL/AGS 1993 f 373 / d 377](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10325/pdf_file)) |
