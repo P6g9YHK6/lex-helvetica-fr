@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [102](102%20Trait%C3%A9%20concernant%20le%20r%C3%A8glement%20de%20l%27affaire%20de%20Neuch%C3%A2tel.md) | Traité concernant le règlement de l'affaire de Neuchâtel |  | 1857-06-16 | 1857-06-16 |
 | [104](104%20Convention%20entre%20les%20cantons%20de%20Berne%20et%20Neuch%C3%A2tel%20au%20sujet%20de%20la%20rectification%20des%20fronti%C3%A8res%E2%80%A6.md) | Convention entre les cantons de Berne et Neuchâtel au sujet de la rectification des frontières cantonales le long de la Thielle supérieure |  | 1895-10-18 | 1895-10-18 |
 | [105](105%20Arr%C3%AAt%C3%A9%20concernant%20la%20c%C3%A9l%C3%A9bration%20de%20l%27anniversaire%20de%20la%20fondation%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse.md) | Arrêté concernant la célébration de l'anniversaire de la fondation de la Confédération suisse |  | 1990-10-08 | 1990-10-08 |
+| [106](106%20Arr%C3%AAt%C3%A9%20concernant%20le%20Je%C3%BBne%20f%C3%A9d%C3%A9ral.md) | Arrêté concernant le Jeûne fédéral |  | 1992-11-04 | 1992-11-04 |
