@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -47,3 +47,4 @@
 | [439.26-1](439.26-1%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20universitaires%20sur%20la%20coop%C3%A9ration%20dans%20le%20domaine%E2%80%A6.md) | Convention entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 |
 | [439.28-1](439.28-1%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20Ecole%20P%C3%A9dagogique%20commune%20aux%20cantons%20de%20Berne%E2%80%A6%20%28HEP-BEJUNE%29.md) | Concordat intercantonal créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel | HEP-BEJUNE | 2001-08-01 | 2001-08-01 |
 | [439.31-1](439.31-1%20Convention%20de%20collaboration%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20canton%20du%20Jura%20dans%20le%20but%E2%80%A6.md) | Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
+| [439.33-1](439.33-1%20Convention%20intercantonale%20relative%20%C3%A0%20la%20production%20de%20l%27information%20sur%20les%20%C3%A9tudes%E2%80%A6.md) | Convention intercantonale relative à la production de l'information sur les études et les professions, du 27 septembre 2001 |  | 2003-04-01 | 2003-04-01 |
