@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
+![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
 
 ## Domaines
 
@@ -60,6 +60,7 @@
 | [0.142.114.547](0.142.114.547%20Accord%20avec%20l%27Italie%20concernant%20l%27exercice%20des%20professions%20d%27ing%C3%A9nieur%20et%20d%27architecte%20%281934%29.md) | Accord du 5 mai 1934 entre la Suisse et l'Italie concernant l'exercice des professions d'ingénieur et d'architecte |  | 1938-01-11 | 1938-01-11 ([RO 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.631](0.142.114.631%20Trait%C3%A9%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20le%20Japon%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Traité d'établissement et de commerce du 21 juin 1911 entre la Suisse et le Japon (avec procès-verbal de signature) |  | 1911-12-21 | 1911-12-21 ([RO 28 65](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.891](0.142.114.891%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20du%20Liban%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance du Liban |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.114.941](0.142.114.941%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20du%20Lib%C3%A9ria%20%281963%29.md) | Traité d'amitié et de commerce du 23 juillet 1963 entre la Confédération suisse et la République du Libéria |  | 1964-09-22 | 1964-09-22 ([RO 1965 389](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281874%29.md) | Convention d'établissement du 6 juillet 1874 entre la Suisse et la Principauté de Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RO 1 414](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.187](0.142.115.187%20Arrangement%20avec%20le%20Luxembourg%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 20 octobre 1948 entre la Suisse et le Luxembourg réglant l'échange de stagiaires |  | 1948-10-20 | 1948-10-20 ([RO 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.116.363](0.142.116.363%20D%C3%A9claration%20avec%20le%20Royaume%20des%20Pays-Bas%20concernant%20l%27avis%20r%C3%A9ciproque%20de%20l%27admission%20des%20ali%C3%A9n%C3%A9s%E2%80%A6%20%281909%29.md) | Déclaration du 25 mars / 17 avril 1909 entre la Confédération suisse et le Royaume des Pays-Bas concernant l'avis réciproque de l'admission des aliénés de l'un des deux États dans les asiles de l'autre État et de leur sortie de ces établissements |  | 1909-04-17 | 1909-04-17 ([RO 25 475](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
