@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.632.223](0.632.223%20Accord%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20de%20l%27art.%20VI%20de%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%281967%29.md) | Accord du 30 juin 1967 relatif à la mise en œuvre de l'art. VI de l'Accord général sur les tarifs douaniers et le commerce |  | 1968-07-01 | 1968-07-01 ([RO 1967 1765](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
 | [0.632.231](0.632.231%20Protocole%20de%20Gen%C3%A8ve%20%281979%29%20annex%C3%A9%20%C3%A0%20l%27accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%28avec%20liste%20LIX-Suisse%29.md) | Protocole de Genève (1979) annexé à l'accord général sur les tarifs douaniers et le commerce, du 30 juin 1979 (avec liste LIX-Suisse) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.1](0.632.231.1%20Accord%20relatif%20%C3%A0%20l%27interpr%C3%A9tation%20et%20%C3%A0%20l%27application%20des%20articles%20VI%2C%20XVI%20et%20XXIII%20de%20l%27Accord%E2%80%A6%20%281979%29.md) | Accord du 12 avril 1979 relatif à l'interprétation et à l'application des articles VI, XVI et XXIII de l'Accord général sur les tarifs douaniers et le commerce (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.2](0.632.231.2%20Accord%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20de%20l%27article%20VI%20de%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%281979%29.md) | Accord du 12 avril 1979 relatif à la mise en œuvre de l'article VI de l'Accord général sur les tarifs douaniers et le commerce |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.290.11](0.632.290.11%20Accord%20de%20compensation%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20au%20titre%20du%20paragraphe%206%E2%80%A6%20%28GATT%29.md) | Accord de compensation du 2 juin 1961 entre la Confédération suisse et la Communauté économique européenne au titre du paragraphe 6 de l'article XXIV de l'accord général sur les tarifs douaniers et le commerce (GATT) |  | 1961-06-02 | 1962-06-26 ([RO 1962 1743](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accord%20tarifaire%20avec%20la%20Communaut%C3%A9%20%C3%89conomique%20Europ%C3%A9enne%20%281962%29.md) | Accord tarifaire du 26 juin 1962 avec la Communauté Économique Européenne |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Accord%20concernant%20les%20produits%20horlogers%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20ainsi%20que%20ses%E2%80%A6%20%281967%29.md) | Accord du 30 juin 1967 concernant les produits horlogers entre la Confédération suisse et la Communauté économique européenne ainsi que ses États membres |  | 1968-01-01 | 1968-01-01 ([RO 1967 1765](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
