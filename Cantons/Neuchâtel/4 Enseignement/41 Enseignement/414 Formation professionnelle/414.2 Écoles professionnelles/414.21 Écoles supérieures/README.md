@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [414.211](414.211%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20%C3%A9coles%E2%80%A6%20%28AESS%29.md) | Arrêté portant adhésion du canton de Neuchâtel à l'accord intercantonal sur les écoles supérieures spécialisées (AESS) |  | 2001-08-01 | 2001-08-01 |
 | [414.212](414.212%20R%C3%A8glement%20organique%20de%20l%27Ecole%20sup%C3%A9rieure%20neuch%C3%A2teloise%20d%27informatique%20de%20gestion.md) | Règlement organique de l'Ecole supérieure neuchâteloise d'informatique de gestion |  | 1996-01-01 | 1996-01-01 |
+| [414.214](414.214%20R%C3%A8glement%20organique%20de%20l%27Ecole%20sup%C3%A9rieure%20d%27%C3%A9conomie.md) | Règlement organique de l'Ecole supérieure d'économie |  | 2002-08-01 | 2002-08-01 |
