@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [632.10](632.10%20Loi%20sur%20le%20tarif%20des%20douanes%20%28LTaD%29.md) | Loi du 9 octobre 1986 sur le tarif des douanes (LTaD) | LTaD | 1988-01-01 | 2000-06-01 ([RO 2002 3643](https://fedlex.data.admin.ch/eli/oc/2002/553)) |
 | [632.104](632.104%20Ordonnance%20concernant%20la%20mise%20en%20vigueur%20de%20taux%20du%20droit%20de%20douane%20du%20tarif%20g%C3%A9n%C3%A9ral%20convenus%20dans%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant la mise en vigueur de taux du droit de douane du tarif général convenus dans le cadre de l'accord OMC |  | 1999-01-01 | 2000-01-01 ([RO 1999 3551](https://fedlex.data.admin.ch/eli/oc/1999/505)) |
 | [632.111.722](632.111.722%20Ordonnance%20concernant%20le%20calcul%20des%20%C3%A9l%C3%A9ments%20mobiles%20applicables%20%C3%A0%20l%27importation%20de%20produits%E2%80%A6.md) | Ordonnance du 18 octobre 1995 concernant le calcul des éléments mobiles applicables à l'importation de produits agricoles transformés |  | 1995-11-01 | 2000-01-01 ([RO 1999 3579](https://fedlex.data.admin.ch/eli/oc/1999/507)) |
 | [632.111.722.1](632.111.722.1%20Ordonnance%20concernant%20les%20%C3%A9l%C3%A9ments%20mobiles%20et%20les%20taux%20des%20droits%20de%20douane%20applicables%E2%80%A6.md) | Ordonnance du 20 février 1978 concernant les éléments mobiles et les taux des droits de douane applicables à l'importation de produits agricoles transformés |  | 1978-03-01 | 2000-01-01 ([RO 1999 3573](https://fedlex.data.admin.ch/eli/oc/1999/506)) |
