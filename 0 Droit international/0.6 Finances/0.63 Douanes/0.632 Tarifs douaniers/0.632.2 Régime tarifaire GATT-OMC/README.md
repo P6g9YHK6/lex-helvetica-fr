@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.632.211](0.632.211%20D%C3%A9cision%20relative%20%C3%A0%20l%27accession%20de%20la%20Suisse%20%C3%A0%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%281966%29.md) | Décision du 1<sup>er</sup> avril 1966 relative à l'accession de la Suisse à l'Accord général sur les tarifs douaniers et le commerce |  | 1966-04-01 | 1966-04-01 ([RO 1966 990](https://fedlex.data.admin.ch/eli/oc/1966/963_990_982)) |
 | [0.632.211.2](0.632.211.2%20Liste%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%281958%29.md) | Liste de la Confédération suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 1885](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
 | [0.632.290.11](0.632.290.11%20Accord%20de%20compensation%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20au%20titre%20du%20paragraphe%206%E2%80%A6%20%28GATT%29.md) | Accord de compensation du 2 juin 1961 entre la Confédération suisse et la Communauté économique européenne au titre du paragraphe 6 de l'article XXIV de l'accord général sur les tarifs douaniers et le commerce (GATT) |  | 1961-06-02 | 1962-06-26 ([RO 1962 1743](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accord%20tarifaire%20avec%20la%20Communaut%C3%A9%20%C3%89conomique%20Europ%C3%A9enne%20%281962%29.md) | Accord tarifaire du 26 juin 1962 avec la Communauté Économique Européenne |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
