@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,5 +18,6 @@
 | [439.181.5](439.181.5%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%20musical.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical |  | 1997-09-01 | 1997-09-01 |
 | [439.181.511](439.181.511%20Plan%20d%27%C3%A9tudes%20cadre%20pour%20le%20dipl%C3%B4me%20artistique%20et%20de%20p%C3%A9dagogie%20musicale%20%28jazz%29.md) | Plan d'études cadre pour le diplôme artistique et de pédagogie musicale (jazz) |  | 1997-08-28 | 1997-08-28 |
 | [439.181.512](439.181.512%20Plan%20d%27%C3%A9tudes%20cadre%20pour%20le%20dipl%C3%B4me%20d%27enseignement%20vocal%E2%80%A6%20%28dipl%C3%B4me%20de%20p%C3%A9dagogie%20musicale%29.md) | Plan d'études cadre pour le diplôme d'enseignement vocal et instrumental en musique classique (diplôme de pédagogie musicale) |  | 1997-09-01 | 1997-09-01 |
+| [439.182.1](439.182.1%20Ordonnance%20de%20la%20Conf%C3%A9rence%20des%20directeurs%20cantonaux%20des%20affaires%20sanitaires%20%28CDS%29%20concernant%E2%80%A6%20%28ORDE%29.md) | Ordonnance de la Conférence des directeurs cantonaux des affaires sanitaires (CDS) concernant la reconnaissance des diplômes étrangers | ORDE | 1998-01-01 | 1998-01-01 |
 | [439.19](439.19%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20relatif%20%C3%A0%20la%20conclusion%20de%20la%20Convention%20intercantonale%20concernant%E2%80%A6.md) | Arrêté du Conseil-exécutif relatif à la conclusion de la Convention intercantonale concernant l'Ecole romande de psychomotricité |  | 1995-08-01 | 1995-08-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
