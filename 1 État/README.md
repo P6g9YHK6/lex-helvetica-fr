@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
+![Actes: 82](https://img.shields.io/badge/Actes-82-A3261F)
 
 ## Domaines
 
@@ -14,5 +14,5 @@
 | [14](14%20Droit%20de%20cit%C3%A9/) | Droit de cité. Établissement. Séjour | <details><summary>9 actes, voir le contenu</summary>📂 <a href="14%20Droit%20de%20cit%C3%A9/142%20Migration/">142</a> Migration (8)<br>📂 <a href="14%20Droit%20de%20cit%C3%A9/143%20Documents%20d%27identit%C3%A9/">143</a> Documents d&#x27;identité (1)</details> |
 | [15](15%20Droits%20fondamentaux/) | Droits fondamentaux | <details><summary>5 actes, voir le contenu</summary>📂 <a href="15%20Droits%20fondamentaux/151%20%C3%89galit%C3%A9/">151</a> Égalité (2)<br>📂 <a href="15%20Droits%20fondamentaux/152%20Libert%C3%A9s%20d%27opinion%20et%20d%27information/">152</a> Libertés d&#x27;opinion et d&#x27;information (3)</details> |
 | [16](16%20Droits%20politiques/) | Droits politiques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="16%20Droits%20politiques/161.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20droits%20politiques%20%28LDP%29.md">161.1</a> Loi fédérale du 17 décembre 1976 sur les droits politiques (LDP)</details> |
-| [17](17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/) | Autorités fédérales | <details><summary>58 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/170%20Dispositions%20g%C3%A9n%C3%A9rales%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales/">170</a> Dispositions générales des autorités fédérales (4)<br>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/171%20Assembl%C3%A9e%20f%C3%A9d%C3%A9rale/">171</a> Assemblée fédérale (3)<br>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/172%20Conseil%20f%C3%A9d%C3%A9ral%20et%20administration%20f%C3%A9d%C3%A9rale/">172</a> Conseil fédéral et administration fédérale (44)<br>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/173%20Autorit%C3%A9s%20judiciaires%20f%C3%A9d%C3%A9rales/">173</a> Autorités judiciaires fédérales (7)</details> |
+| [17](17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/) | Autorités fédérales | <details><summary>59 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/170%20Dispositions%20g%C3%A9n%C3%A9rales%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales/">170</a> Dispositions générales des autorités fédérales (4)<br>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/171%20Assembl%C3%A9e%20f%C3%A9d%C3%A9rale/">171</a> Assemblée fédérale (3)<br>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/172%20Conseil%20f%C3%A9d%C3%A9ral%20et%20administration%20f%C3%A9d%C3%A9rale/">172</a> Conseil fédéral et administration fédérale (45)<br>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/173%20Autorit%C3%A9s%20judiciaires%20f%C3%A9d%C3%A9rales/">173</a> Autorités judiciaires fédérales (7)</details> |
 | [19](19%20Affaires%20%C3%A9trang%C3%A8res/) | Affaires étrangères | <details><summary>1 actes, voir le contenu</summary>📂 <a href="19%20Affaires%20%C3%A9trang%C3%A8res/191%20Relations%20diplomatiques%20et%20consulaires/">191</a> Relations diplomatiques et consulaires (1)</details> |
