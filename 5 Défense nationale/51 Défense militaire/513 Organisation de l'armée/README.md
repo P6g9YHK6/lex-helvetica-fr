@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [513.5](513.5%20Service%20de%20la%20Croix-Rouge/) | Service de la Croix-Rouge | <details><summary>1 actes, voir le contenu</summary>📄 <a href="513.5%20Service%20de%20la%20Croix-Rouge/513.511%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20relatif%20%C3%A0%20une%20subvention%20%C3%A0%20accorder%20%C3%A0%20la%20soci%C3%A9t%C3%A9%20centrale%20de%20la%20Croix-Rouge%20suisse.md">513.511</a> Arrêté fédéral du 19 décembre 1913 relatif à une subvention à accorder à la société centrale de la Croix-Rouge suisse.</details> |
+| [513.7](513.7%20Recours%20%C3%A0%20la%20troupe%20dans%20des%20actions%20civiles/) | Recours à la troupe dans des actions civiles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="513.7%20Recours%20%C3%A0%20la%20troupe%20dans%20des%20actions%20civiles/513.71%20Ordonnance%20sur%20le%20recours%20%C3%A0%20la%20troupe%20pour%20assurer%20le%20service%20d%27ordre%20%28OSO%29.md">513.71</a> Ordonnance du 3 septembre 1997 sur le recours à la troupe pour assurer le service d&#x27;ordre (OSO)</details> |
