@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [439.12](439.12%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20conclusion%20d%27une%20convention%20avec%20le%20canton%20du%20Jura%20portant%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant la conclusion d'une convention avec le canton du Jura portant sur l'Ecole secondaire de La Courtine sise à Bellelay |  | 1996-01-01 | 1996-01-01 |
 | [439.13](439.13%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20au%20concordat%20sur%20la%20coordination%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne au concordat du 29 octobre 1970 sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
+| [439.15](439.15%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20Convention%20entre%20Berne%2C%20Jura%20et%20Neuch%C3%A2tel%E2%80%A6%20%28Convention%20BEJUNE%29.md) | Arrêté du Conseil-exécutif concernant la Convention entre Berne, Jura et Neuchâtel sur les contributions des cantons aux frais d'enseignement | Convention BEJUNE | 2001-08-01 | 2001-08-01 |
 | [439.17](439.17%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20sur%20les%20%C3%A9coles%E2%80%A6%20%28AESS%29.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'Accord intercantonal sur les écoles supérieures spécialisées (AESS) |  | 2000-09-01 | 2000-09-01 |
 | [439.18](439.18%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%E2%80%99accord%20intercantonal%E2%80%A6.md) | Arrêté du Grand Conseil concernant l’adhésion du canton de Berne à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études (Accord sur la reconnaissance des diplômes) |  | 1994-03-17 | 1994-03-17 |
 | [439.181.1](439.181.1%20Convention%20administrative%20pass%C3%A9e%20avec%20la%20Conf%C3%A9rence%20suisse%20des%20directeurs%20cantonaux%20de%20l%27instruction%E2%80%A6.md) | Convention administrative passée entre le Conseil fédéral suisse et la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) concernant la reconnaissance des certificats de maturité |  | 1995-01-16 | 1995-01-16 |
@@ -34,6 +35,7 @@
 | [439.24](439.24%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I |  | 2000-01-01 | 2000-01-01 |
 | [439.25](439.25%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20au%20Concordat%20intercantonal%20de%20coordination%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion au Concordat intercantonal de coordination universitaire |  | 2001-01-01 | 2001-01-01 |
 | [439.26](439.26%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la convention entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 |
+| [439.30](439.30%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20BEJUNE%20relative%20%C3%A0%20la%20mobilit%C3%A9%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention BEJUNE relative à la mobilité des élèves des écoles de formation générale du niveau secondaire II dans l'espace défini par les trois cantons de Berne, du Jura et de Neuchâtel |  | 2001-08-01 | 2001-08-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
 | [439.20-1](439.20-1%20Accord%20intercantonal%20universitaire%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal universitaire | accord intercantonal universitaire, AIU | 1998-01-01 | 1998-01-01 |
 | [439.25-1](439.25-1%20Concordat%20intercantonal%20de%20coordination%20universitaire.md) | Concordat intercantonal de coordination universitaire |  | 2001-01-01 | 2001-01-01 |
