@@ -2,10 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [142.11](142.11%20Loi%20concernant%20le%20contr%C3%B4le%20des%20habitants.md) | Loi concernant le contrôle des habitants |  | 1978-11-09 | 1978-11-09 |
+| [142.111](142.111%20D%C3%A9cret%20concernant%20l%E2%80%99%C3%A9tablissement%20et%20le%20s%C3%A9jour%20des%20citoyens%20suisses%20%281979%29.md) | Décret concernant l’établissement et le séjour des citoyens suisses |  | 1979-01-01 | 1979-01-01 |
+| [142.22](142.22%20Ordonnance%20concernant%20la%20d%C3%A9claration%20du%20d%C3%A9part%20des%20%C3%A9trangers.md) | Ordonnance concernant la déclaration du départ des étrangers |  | 1979-01-01 | 1979-01-01 |
+| [142.25](142.25%20Ordonnance%20concernant%20la%20garantie%20exig%C3%A9e%20des%20%C3%A9trangers.md) | Ordonnance concernant la garantie exigée des étrangers |  | 1979-01-01 | 1979-01-01 |
