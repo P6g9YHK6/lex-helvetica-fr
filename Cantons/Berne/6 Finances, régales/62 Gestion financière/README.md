@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [622](622%20Contr%C3%B4le%20des%20finances/) | Contrôle des finances | <details><summary>1 actes, voir le contenu</summary>📄 <a href="622%20Contr%C3%B4le%20des%20finances/622.1%20Loi%20cantonale%20sur%20le%20Contr%C3%B4le%20des%20finances%20%28LCCF%29.md">622.1</a> Loi cantonale sur le Contrôle des finances</details> |
 
 ## Actes
 
