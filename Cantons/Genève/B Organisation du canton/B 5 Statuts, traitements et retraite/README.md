@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [B 5 05.03](B%205%2005.03%20R%C3%A8glement%20sur%20les%20cadres%20sup%C3%A9rieurs%20de%20l%27administration%20cantonale%20%28RCSAC%29.md) | Règlement sur les cadres supérieurs de l'administration cantonale | RCSAC | 2001-11-22 | 2001-11-22 |
 | [B 5 05.06](B%205%2005.06%20R%C3%A8glement%20sur%20les%20cadres%20interm%C3%A9diaires%20de%20l%E2%80%99administration%20cantonale%20%28RCIAC%29.md) | Règlement sur les cadres intermédiaires de l’administration cantonale | RCIAC | 1988-01-01 | 1988-01-01 |
 | [B 5 05.09](B%205%2005.09%20R%C3%A8glement%20concernant%20les%20prestations%20compl%C3%A9mentaires%20aux%20magistrats%20et%20aux%20membres%20du%20personnel%E2%80%A6%20%28RPPE%29.md) | Règlement concernant les prestations complémentaires aux magistrats et aux membres du personnel de l'Etat en cas d'accidents | RPPE | 1997-10-30 | 1997-10-30 |
 | [B 5 05.12](B%205%2005.12%20R%C3%A8glement%20d%27application%20concernant%20l%27horaire%20variable%20avec%20enregistrement%20m%C3%A9canique%20des%20temps%E2%80%A6%20%28RHV%29.md) | Règlement d'application concernant l'horaire variable avec enregistrement mécanique des temps de travail | RHV | 2001-08-01 | 2001-08-01 |
