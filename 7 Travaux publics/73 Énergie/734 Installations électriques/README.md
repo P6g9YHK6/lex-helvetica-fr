@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [734.24](734.24%20Ordonnance%20sur%20l%27Inspection%20f%C3%A9d%C3%A9rale%20des%20installations%20%C3%A0%20courant%20fort%20%28Ordonnance%20sur%20l%27ESTI%29.md) | Ordonnance du 7 décembre 1992 sur l'Inspection fédérale des installations à courant fort (Ordonnance sur l'ESTI) |  | 1993-01-01 | 2001-01-01 ([RO 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
 | [734.25](734.25%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27approbation%20des%20plans%20d%27installations%20%C3%A9lectriques%20%28OPIE%29.md) | Ordonnance du 2 février 2000 sur la procédure d'approbation des plans d'installations électriques (OPIE) | OPIE | 2000-03-01 | 2000-03-01 ([RO 2000 734](https://fedlex.data.admin.ch/eli/oc/2000/123)) |
 | [734.26](734.26%20Ordonnance%20sur%20les%20mat%C3%A9riels%20%C3%A9lectriques%20%C3%A0%20basse%20tension%20%28OMBT%29.md) | Ordonnance du 9 avril 1997 sur les matériels électriques à basse tension (OMBT) | OMBT | 1997-05-01 | 2000-03-01 ([RO 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
-| [734.27](734.27%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20basse%20tension%20%28Ordonnance%20sur%20les%20installations%E2%80%A6.md) | Ordonnance du 6 septembre 1989 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT) | OIBT | 1989-10-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [734.272.3](734.272.3%20Ordonnance%20sur%20les%20examens%20d%27%C3%A9lectricien%20d%27exploitation%20et%20de%20monteur%20d%27installations%20sp%C3%A9ciales.md) | Ordonnance du 22 septembre 1989 sur les examens d'électricien d'exploitation et de monteur d'installations spéciales |  | 1989-10-01 | 2000-07-01 ([RO 2000 1759](https://fedlex.data.admin.ch/eli/oc/2000/265)) |
 | [734.42](734.42%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20des%20chemins%20de%20fer%20%28OIEC%29.md) | Ordonnance du 5 décembre 1994 sur les installations électriques des chemins de fer (OIEC) | OIEC | 1995-01-01 | 2000-03-01 ([RO 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
 | [734.5](734.5%20Ordonnance%20sur%20la%20compatibilit%C3%A9%20%C3%A9lectromagn%C3%A9tique%20%28OCEM%29.md) | Ordonnance du 9 avril 1997 sur la compatibilité électromagnétique (OCEM) | OCEM | 1997-05-01 | 2001-01-01 ([RO 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
