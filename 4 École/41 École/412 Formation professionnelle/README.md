@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [412.101](412.101%20Ordonnance%20sur%20la%20formation%20professionnelle%20%28OFPr%29.md) | Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr) | OFPr | 2004-01-01 | 2004-01-01 ([RO 2003 5047](https://fedlex.data.admin.ch/eli/oc/2003/748)) |
 | [412.101.220.01](412.101.220.01%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20sp%C3%A9cialiste%20en%20photographie%20%282004%29.md) | Ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de spécialiste en photographie |  | 2005-01-01 | 2005-01-01 ([RO 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20du%20commerce%E2%80%A6%20%282004%29.md) | Ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale d'assistante du commerce de détail/assistant du commerce de détail |  | 2005-01-01 | 2005-01-01 ([RO 2005 719](https://fedlex.data.admin.ch/eli/oc/2005/85)) |
+| [412.101.220.03](412.101.220.03%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20gestionnaire%20du%20commerce%20de%20d%C3%A9tail%20%282004%29.md) | Ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale de gestionnaire du commerce de détail |  | 2005-01-01 | 2005-01-01 ([RO 2005 721](https://fedlex.data.admin.ch/eli/oc/2005/86)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20%281998%29.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordonnance%20concernant%20l%27Institut%20suisse%20de%20p%C3%A9dagogie%20pour%20la%20formation%20professionnelle.md) | Ordonnance du 7 septembre 1983 concernant l'Institut suisse de pédagogie pour la formation professionnelle |  | 1983-10-01 | 2001-04-01 ([RO 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.106.0](412.106.0%20Ordonnance%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20%C3%A9coles%20sup%C3%A9rieures%20techniques.md) | Ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures techniques |  | 2001-04-01 | 2001-04-01 ([RO 2001 1167](https://fedlex.data.admin.ch/eli/oc/2001/171)) |
