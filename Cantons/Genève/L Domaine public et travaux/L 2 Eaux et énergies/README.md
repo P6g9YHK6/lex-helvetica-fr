@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 2 05](L%202%2005%20Loi%20sur%20les%20eaux%20%28LEaux-GE%29.md) | Loi sur les eaux | LEaux-GE | 2004-01-31 | 2004-01-31 |
+| [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2004-12-28 |
 | [L 2 05.04](L%202%2005.04%20R%C3%A8glement%20sur%20l%27utilisation%20des%20eaux%20superficielles%20et%20souterraines%20%28RUESS%29.md) | Règlement sur l'utilisation des eaux superficielles et souterraines | RUESS | 2003-03-13 | 2003-03-13 |
 | [L 2 05.12](L%202%2005.12%20R%C3%A8glement%20sur%20les%20eaux%20r%C3%A9siduaires%20d%27origine%20agricole.md) | Règlement sur les eaux résiduaires d'origine agricole |  | 1998-04-30 | 1998-04-30 |
 | [L 2 05.15](L%202%2005.15%20R%C3%A8glement%20concernant%20les%20hydrocarbures%20et%20liquides%20assimil%C3%A9s.md) | Règlement concernant les hydrocarbures et liquides assimilés |  | 1994-10-27 | 1994-10-27 |
