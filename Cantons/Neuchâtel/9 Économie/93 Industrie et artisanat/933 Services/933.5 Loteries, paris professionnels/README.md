@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [933.51](933.51%20Loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels%20%28LE-LFLot%29.md) | Loi concernant l'exécution de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels | LE-LFLot | 2001-01-01 | 2001-01-01 |
 | [933.52](933.52%20Loi%20d%E2%80%99introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%E2%80%99argent%20%28LILJAr%29.md) | Loi d’introduction de la loi fédérale sur les jeux d’argent | LILJAr | 2000-12-20 | 2000-12-20 |
