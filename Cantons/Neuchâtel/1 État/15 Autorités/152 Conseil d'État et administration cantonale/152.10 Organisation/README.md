@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [152.100.07](152.100.07%20R%C3%A8glement%20concernant%20les%20rapports%20du%20Conseil%20d%27Etat%20%C3%A0%20l%27intention%20du%20Grand%20Conseil.md) | Règlement concernant les rapports du Conseil d'Etat à l'intention du Grand Conseil |  | 1991-01-01 | 1991-01-01 |
 | [152.100.08](152.100.08%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20%C3%A0%20la%20chancellerie%20la%20comp%C3%A9tence%20de%20faire%20opposition%20aux%20commandements%20de%20payer%E2%80%A6.md) | Arrêté déléguant à la chancellerie la compétence de faire opposition aux commandements de payer notifiés à l'Etat |  | 1996-04-03 | 1996-04-03 |
 | [152.100.09](152.100.09%20Arr%C3%AAt%C3%A9%20instituant%20une%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md) | Arrêté instituant une Conférence des secrétaires généraux |  | 1999-02-17 | 1999-02-17 |
+| [152.100.10](152.100.10%20R%C3%A8glement%20concernant%20la%20communication%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20cantonale.md) | Règlement concernant la communication du Conseil d'Etat et de l'administration cantonale |  | 2001-03-26 | 2001-03-26 |
