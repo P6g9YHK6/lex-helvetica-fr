@@ -2,11 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [810.23](810.23%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20de%20pathologie%20de%20I%E2%80%99H%C3%B4pital%20r%C3%A9gional%20de%20Del%C3%A9mont.md) | Arrêté concernant le service de pathologie de I’Hôpital régional de Delémont |  | 1979-01-01 | 1979-01-01 |
+| [810.511.2](810.511.2%20Ordonnance%20sur%20le%20placement%20familial%20de%20patients%20des%20%C3%A9tablissements%20psychiatriques%20cantonaux.md) | Ordonnance sur le placement familial de patients des établissements psychiatriques cantonaux |  | 1981-01-01 | 1981-01-01 |
+| [810.515](810.515%20Ordonnance%20concernant%20l%E2%80%99internement%20de%20malades%20mentaux%20dans%20des%20%C3%A9tablissements%20priv%C3%A9s.md) | Ordonnance concernant l’internement de malades mentaux dans des établissements privés |  | 1981-01-01 | 1981-01-01 |
+| [810.91](810.91%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20de%20conventions%20avec%20les%20cliniques%20rhumatologiques%20de%20Baden%E2%80%A6.md) | Arrêté concernant la conclusion de conventions avec les cliniques rhumatologiques de Baden et de Rheinfelden |  | 1981-01-01 | 1981-01-01 |
 | [810.92](810.92%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20convention%20pass%C3%A9e%20entre%20l%E2%80%99Institution%20Lavigny%20et%20les%20cantons%E2%80%A6.md) | Arrêté concernant l’adhésion à la convention du 20 mars 1974 passée entre l’Institution Lavigny et les cantons de Berne, Fribourg, Genève, Neuchâtel, Tessin, Valais et Vaud |  | 1979-01-01 | 1979-01-01 |
