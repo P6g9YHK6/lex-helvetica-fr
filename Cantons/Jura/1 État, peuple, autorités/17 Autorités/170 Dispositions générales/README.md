@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [170.513](170.513%20Ordonnance%20concernant%20la%20publication%20du%20Journal%20officiel.md) | Ordonnance concernant la publication du Journal officiel |  | 1979-01-01 | 1979-01-01 |
 | [170.514](170.514%20Ordonnance%20concernant%20la%20publication%20de%20la%20Feuille%20d%E2%80%99Avis.md) | Ordonnance concernant la publication de la Feuille d’Avis |  | 1979-01-01 | 1979-01-01 |
 | [170.71](170.71%20Loi%20visant%20%C3%A0%20prot%C3%A9ger%20et%20%C3%A0%20soutenir%20la%20famille.md) | Loi visant à protéger et à soutenir la famille |  | 2001-01-01 | 2001-01-01 |
+| [170.812](170.812%20Arr%C3%AAt%C3%A9%20concernant%20la%20cr%C3%A9ation%20d%27une%20commission%20permanente%20de%20la%20communication%20et%20de%20la%20coordination%E2%80%A6.md) | Arrêté concernant la création d'une commission permanente de la communication et de la coordination du site Internet |  | 2001-02-06 | 2001-02-06 |
