@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
+![Actes: 90](https://img.shields.io/badge/Actes-90-A3261F)
 
 ## Domaines
 
@@ -76,6 +76,7 @@
 | [0.142.114.891](0.142.114.891%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20du%20Liban%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance du Liban |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.114.941](0.142.114.941%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20du%20Lib%C3%A9ria%20%281963%29.md) | Traité d'amitié et de commerce du 23 juillet 1963 entre la Confédération suisse et la République du Libéria |  | 1964-09-22 | 1964-09-22 ([RO 1965 389](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281874%29.md) | Convention d'établissement du 6 juillet 1874 entre la Suisse et la Principauté de Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RO 1 414](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
+| [0.142.115.162](0.142.115.162%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lituanie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 4 octobre 1995 entre le Conseil fédéral suisse et le Gouvernement de la République de Lituanie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-11-03 | 1995-11-03 ([RO 1997 154](https://fedlex.data.admin.ch/eli/oc/1997/154_154_154)) |
 | [0.142.115.187](0.142.115.187%20Arrangement%20avec%20le%20Luxembourg%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 20 octobre 1948 entre la Suisse et le Luxembourg réglant l'échange de stagiaires |  | 1948-10-20 | 1948-10-20 ([RO 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.115.632](0.142.115.632%20%C3%89change%20de%20notes-20%20janvier%201994%20avec%20le%20Mexique%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%E2%80%A6%20%281994%29.md) | Échange de notes des 16 décembre 1993/20 janvier 1994 entre la Suisse et le Mexique concernant la suppression réciproque du visa pour les titulaires d'un passeport diplomatique, officiel et de service |  | 1994-02-01 | 1994-02-01 ([RO 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
 | [0.142.115.772](0.142.115.772%20%C3%89change%20de%20notes%20avec%20la%20Namibie%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%E2%80%A6%20%281995%29.md) | Échange de notes des 31 août/18 septembre 1995 entre la Suisse et la Namibie concernant la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-10-18 | 1995-10-18 ([RO 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
