@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [931](931%20Mines%20et%20carri%C3%A8res/) | Mines et carrières | <details><summary>3 actes, voir le contenu</summary>📄 <a href="931%20Mines%20et%20carri%C3%A8res/931.11%20LOI%20sur%20les%20mines%20%28LMines%29.md">931.11</a> LOI sur les mines<br>📄 <a href="931%20Mines%20et%20carri%C3%A8res/931.11.1%20R%C3%88GLEMENT%20sur%20les%20mines%20%28RLMines%29.md">931.11.1</a> RÈGLEMENT sur les mines<br>📄 <a href="931%20Mines%20et%20carri%C3%A8res/931.17.1%20ARR%C3%8AT%C3%89%20concernant%20la%20surveillance%20%C3%A0%20exercer%20par%20l%27Etat%20sur%20les%20mines%20et%20carri%C3%A8res%20%28AMines%29.md">931.17.1</a> ARRÊTÉ concernant la surveillance à exercer par l&#x27;Etat sur les mines et carrières</details> |
+| [941](941%20Monnaie%2C%20poids%20et%20mesures%2C%20m%C3%A9taux%20pr%C3%A9cieux%2C%20explosifs/) | Monnaie, poids et mesures, métaux précieux, explosifs | <details><summary>1 actes, voir le contenu</summary>📂 <a href="941%20Monnaie%2C%20poids%20et%20mesures%2C%20m%C3%A9taux%20pr%C3%A9cieux%2C%20explosifs/941.200%20Poids%20et%20mesures/">941.200</a> Poids et mesures (1)</details> |
