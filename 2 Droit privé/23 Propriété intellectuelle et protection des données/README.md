@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [231](231%20Droit%20d%27auteur/) | Droit d'auteur | <details><summary>1 actes, voir le contenu</summary>📄 <a href="231%20Droit%20d%27auteur/231.5%20Arr%C3%AAt%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral%20r%C3%A9glant%20les%20conditions%20de%20r%C3%A9ciprocit%C3%A9%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%E2%80%A6.md">231.5</a> Arrêté du Conseil fédéral du 26 septembre 1924 réglant les conditions de réciprocité entre la Suisse et les États-Unis d&#x27;Amérique  relatives à la protection des œuvres littéraires et artistiques</details> |
 | [232](232%20Propri%C3%A9t%C3%A9%20industrielle/) | Propriété industrielle | <details><summary>6 actes, voir le contenu</summary>📂 <a href="232%20Propri%C3%A9t%C3%A9%20industrielle/232.1%20Marques%2C%20Designs%2C%20brevets%20d%27invention%2C%20protection%E2%80%A6/">232.1</a> Marques, Designs, brevets d&#x27;invention, protection de variétés végétales (6)</details> |
+| [235](235%20Protection%20des%20donn%C3%A9es/) | Protection des données | <details><summary>1 actes, voir le contenu</summary>📄 <a href="235%20Protection%20des%20donn%C3%A9es/235.11%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28OLPD%29%20%281993%29.md">235.11</a> Ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)</details> |
