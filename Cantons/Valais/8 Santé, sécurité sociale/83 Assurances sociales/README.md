@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Domaines
 
@@ -15,6 +15,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [831.103](831.103%20R%C3%A8glement%20concernant%20la%20Caisse%20de%20compensation%20du%20canton%20du%20Valais%20et%20les%20agences%20locales%20AVS.md) | Règlement concernant la Caisse de compensation du canton du Valais et les agences locales AVS |  | 2001-01-01 | 2001-01-01 |
 | [831.2](831.2%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20invalidit%C3%A9.md) | Loi d'application de la loi fédérale sur l'assurance invalidité |  | 1994-01-20 | 1994-01-20 |
 | [831.4](831.4%20Concordat%20sur%20la%20cr%C3%A9ation%20et%20l%27exploitation%20de%20l%27Autorit%C3%A9%20de%20surveillance%20LPP%20et%20des%20fondations%E2%80%A6.md) | Concordat sur la création et l'exploitation de l'Autorité de surveillance LPP et des fondations de Suisse occidentale |  | 1988-11-14 | 1988-11-14 |
 | [832.1](832.1%20Loi%20sur%20l%27assurance%20maladie.md) | Loi sur l'assurance maladie |  | 1996-01-01 | 1996-01-01 ([VS 2020-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/894/pdf_file)) |
