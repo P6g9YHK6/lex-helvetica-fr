@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Domaines
 
@@ -47,3 +47,4 @@
 | [0.974.272.9](0.974.272.9%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Tadjikistan%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%281999%29.md) | Accord du 19 octobre 1999 entre le Conseil fédéral suisse et le Gouvernement de la République du Tadjikistan concernant la coopération technique et financière et l'aide humanitaire |  | 2000-11-15 | 2000-11-15 ([RO 2002 27](https://fedlex.data.admin.ch/eli/oc/2002/7)) |
 | [0.974.273.2](0.974.273.2%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20unie%E2%80%A6%20%281966%29.md) | Accord de coopération technique et scientifique du 21 octobre 1966 entre la Confédération suisse et le Gouvernement de la République unie de Tanzanie |  | 1966-10-21 | 1966-10-21 ([RO 1967 1195](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
 | [0.974.275.8](0.974.275.8%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20tunisienne%20%281972%29.md) | Accord de coopération technique et scientifique du 27 octobre 1972 entre la Confédération suisse et la République tunisienne |  | 1973-09-11 | 1973-09-11 ([RO 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
+| [0.974.278.9](0.974.278.9%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20socialiste%20du%20Vi%C3%AAtnam%20concernant%E2%80%A6%20%282002%29.md) | Accord-cadre du 7 juin 2002 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République socialiste du Viêtnam concernant la coopération au développement |  | 2002-09-12 | 2002-09-12 ([RO 2003 3300](https://fedlex.data.admin.ch/eli/oc/2003/457)) |
