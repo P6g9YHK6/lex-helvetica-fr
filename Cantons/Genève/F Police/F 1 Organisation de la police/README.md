@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [F 1 05.09](F%201%2005.09%20R%C3%A8glement%20fixant%20les%20cong%C3%A9s%20annuels%20des%20fonctionnaires%20de%20police%20%28RCAFP%29.md) | Règlement fixant les congés annuels des fonctionnaires de police | RCAFP | 1988-06-09 | 1988-06-09 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 1976-01-01 |
 | [F 1 05.27](F%201%2005.27%20R%C3%A8glement%20relatif%20aux%20accidents%20de%20service%20des%20fonctionnaires%20du%20corps%20de%20police%E2%80%A6%20%28RASPP%29.md) | Règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison | RASPP | 1983-01-01 | 1983-01-01 |
 | [F 1 15](F%201%2015%20Convention%20relative%20aux%20transports%20de%20police%20%28CTPol%29.md) | Convention relative aux transports de police | CTPol | 1965-03-23 | 1965-03-23 |
