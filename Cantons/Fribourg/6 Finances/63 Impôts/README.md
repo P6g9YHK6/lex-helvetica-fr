@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [632](632%20Imp%C3%B4ts%20communaux/) | Impôts communaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="632%20Imp%C3%B4ts%20communaux/632.1%20Loi%20sur%20les%20imp%C3%B4ts%20communaux%20%28LICo%29.md">632.1</a> Loi sur les impôts communaux</details> |
 | [635](635%20Imp%C3%B4ts%20sp%C3%A9ciaux/) | Impôts spéciaux | <details><summary>6 actes, voir le contenu</summary>📂 <a href="635%20Imp%C3%B4ts%20sp%C3%A9ciaux/635.2%20Droits%20sur%20les%20successions%20et%20les%20donations/">635.2</a> Droits sur les successions et les donations (6)</details> |
 | [636](636%20Interdiction%20des%20arrangements%20fiscaux/) | Interdiction des arrangements fiscaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="636%20Interdiction%20des%20arrangements%20fiscaux/636.1%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%E2%80%99interdiction%20des%20arrangements%20fiscaux.md">636.1</a> Concordat entre les cantons de la Confédération suisse sur l’interdiction des arrangements fiscaux</details> |
