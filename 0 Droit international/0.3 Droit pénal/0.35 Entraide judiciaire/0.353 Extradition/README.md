@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Domaines
 
@@ -28,6 +28,7 @@
 | [0.353.932.7](0.353.932.7%20Arrangement%20provisoire%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20sur%20l%27extradition%20des%20malfaiteurs%E2%80%A6%20%281888%29.md) | Arrangement provisoire du 22 juin 1888 entre la Suisse et la République de l'Équateur sur l'extradition des malfaiteurs et l'exécution des commissions rogatoires |  | 1889-10-21 | 1889-10-21 ([RO 11 201](https://fedlex.data.admin.ch/eli/oc/11/219_201_219)) |
 | [0.353.933.6](0.353.933.6%20Trait%C3%A9%20d%27extradition%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281990%29.md) | Traité d'extradition du 14 novembre 1990 entre la Confédération suisse et les États-Unis d'Amérique |  | 1997-09-10 | 1997-09-10 ([RO 1997 2763](https://fedlex.data.admin.ch/eli/oc/1997/2763_2763_2763)) |
 | [0.353.934.3](0.353.934.3%20%C3%89change%20de%20lettres-31%20janvier%201974%20concernant%20l%27application%20avec%20les%20Fidji%20du%20trait%C3%A9%E2%80%A6%20%281974%29.md) | Échange de lettres des 14 juillet 1972/31 janvier 1974 concernant l'application entre la Suisse et les Fidji du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1970-10-10 | 1970-10-10 ([RO 1974 604](https://fedlex.data.admin.ch/eli/oc/1974/603_604_604)) |
+| [0.353.936.71](0.353.936.71%20Convention%20additionnelle%20au%20trait%C3%A9%20d%27extradition%20avec%20la%20Grande-Bretagne%20%281934%29.md) | Convention additionnelle du 19 décembre 1934 au traité d'extradition entre la Suisse et la Grande-Bretagne |  | 1935-09-07 | 2003-05-13 ([RO 2011 3679](https://fedlex.data.admin.ch/eli/oc/2011/516)) |
 | [0.353.936.72](0.353.936.72%20%C3%89change%20de%20notes%20concernant%20l%27application%20du%20trait%C3%A9%20anglo-suisse%20d%27extradition%20aux%20protectorats%E2%80%A6%20%281909%29.md) | Échange de notes des 17/23 août 1909 concernant l'application du traité anglo-suisse d'extradition aux protectorats britanniques en Afrique |  | 1909-08-23 | 1909-08-23 ([RO 12 137](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
 | [0.353.936.74](0.353.936.74%20%C3%89change%20de%20notes-19%20septembre%201929%20concernant%20l%27application%20du%20trait%C3%A9%20anglo-suisse%20d%27extradition%E2%80%A6%20%281929%29.md) | Échange de notes des 30 novembre 1927/19 septembre 1929 concernant l'application du traité anglo-suisse d'extradition aux mandats britanniques |  | 1929-09-19 | 1929-09-19 ([RO 45 645](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
 | [0.353.936.77](0.353.936.77%20%C3%89change%20de%20notes%20concernant%20l%27application%20du%20trait%C3%A9%20anglo-suisse%20d%27extradition%20aux%20protectorats%E2%80%A6%20%281937%29.md) | Échange de notes des 15 février/16 mars 1937 concernant l'application du traité anglo-suisse d'extradition aux protectorats britanniques de Zanzibar et des îles Salomon |  | 1937-03-16 | 1937-03-16 ([RO 53 179](https://fedlex.data.admin.ch/eli/oc/53/179_179_)) |
