@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -14,4 +14,5 @@
 | [611.014](611.014%20Ordonnance%20r%C3%A9glant%20la%20perception%20de%20taxes%20et%20d%27%C3%A9moluments%20par%20la%20Commission%20f%C3%A9d%C3%A9rale%20des%20banques%E2%80%A6.md) | Ordonnance du 2 décembre 1996 réglant la perception de taxes et d'émoluments par la Commission fédérale des banques (Ordonnance sur les émoluments de la CFB, Oém-CFB) | Oém-CFB | 1997-02-01 | 2003-11-01 ([RO 2003 3701](https://fedlex.data.admin.ch/eli/oc/2003/526)) |
 | [611.021](611.021%20Ordonnance%20sur%20le%20Fonds%20social%20pour%20la%20d%C3%A9fense%20et%20la%20protection%20de%20la%20population%20%281999%29.md) | Ordonnance du 5 mai 1999 sur le Fonds social pour la défense et la protection de la population |  | 1999-06-01 | 1999-10-12 ([RO 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
 | [611.032](611.032%20R%C3%A8glement%20de%20la%20Fondation%20Gleyre%20%28Legs%20Strohl-Fern%29.md) | Règlement de la Fondation Gleyre (Legs Strohl-Fern) du 25 janvier 1949 |  | 1949-01-01 | 2003-01-01 ([RO 2002 4188](https://fedlex.data.admin.ch/eli/oc/2002/676)) |
+| [611.051](611.051%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20la%20soumission%20des%20demandes%20de%20cr%C3%A9dits%20d%27engagement%E2%80%A6.md) | Ordonnance de l'Assemblée fédérale du 18 juin 2004 concernant la soumission des demandes de crédits d'engagement destinés à l'acquisition de biens-fonds ou à des constructions |  | 2004-08-01 | 2004-08-01 ([RO 2004 3007](https://fedlex.data.admin.ch/eli/oc/2004/383)) |
 | [611.1](611.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20blocage%20et%20la%20lib%C3%A9ration%20des%20cr%C3%A9dits%20dans%E2%80%A6%20%28Loi%20sur%20le%20blocage%20des%20cr%C3%A9dits%2C%20LBC%29.md) | Loi fédérale du 13 décembre 2002 sur le blocage et la libération des crédits dans le budget de la Confédération suisse (Loi sur le blocage des crédits, LBC) | LBC | 2002-12-14 | 2002-12-14 ([RO 2002 4205](https://fedlex.data.admin.ch/eli/oc/2002/681)) |
