@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.232.1](0.232.1%20Indications%20de%20provenance%2C%20marques%2C%20mod%C3%A8les%2C%20dessins%E2%80%A6/) | Indications de provenance, marques, modèles, dessins, brevets d'invention, protection des obtentions végétales | <details><summary>8 actes, voir le contenu</summary>📂 <a href="0.232.1%20Indications%20de%20provenance%2C%20marques%2C%20mod%C3%A8les%2C%20dessins%E2%80%A6/0.232.11%20Indications%20de%20provenance%2C%20marques/">0.232.11</a> Indications de provenance, marques (7)<br>📂 <a href="0.232.1%20Indications%20de%20provenance%2C%20marques%2C%20mod%C3%A8les%2C%20dessins%E2%80%A6/0.232.14%20Brevets%20d%27invention/">0.232.14</a> Brevets d&#x27;invention (1)</details> |
+| [0.232.1](0.232.1%20Indications%20de%20provenance%2C%20marques%2C%20mod%C3%A8les%2C%20dessins%E2%80%A6/) | Indications de provenance, marques, modèles, dessins, brevets d'invention, protection des obtentions végétales | <details><summary>9 actes, voir le contenu</summary>📂 <a href="0.232.1%20Indications%20de%20provenance%2C%20marques%2C%20mod%C3%A8les%2C%20dessins%E2%80%A6/0.232.11%20Indications%20de%20provenance%2C%20marques/">0.232.11</a> Indications de provenance, marques (7)<br>📂 <a href="0.232.1%20Indications%20de%20provenance%2C%20marques%2C%20mod%C3%A8les%2C%20dessins%E2%80%A6/0.232.14%20Brevets%20d%27invention/">0.232.14</a> Brevets d&#x27;invention (2)</details> |
