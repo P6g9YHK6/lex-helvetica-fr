@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 75](https://img.shields.io/badge/Actes-75-A3261F)
+![Actes: 76](https://img.shields.io/badge/Actes-76-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.831.109.232.12](0.831.109.232.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281994%29.md) | Arrangement administratif du 24 février 1994 concernant les modalités d'application de la Convention de sécurité sociale du 24 février 1994 entre la Confédération suisse et le Canada |  | 1995-10-01 | 1995-10-01 ([RO 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
 | [0.831.109.232.2](0.831.109.232.2%20Entente%20en%20mati%C3%A8re%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Qu%C3%A9bec%20%28avec%20protocole%20final%29.md) | Entente du 25 février 1994 en matière de sécurité sociale entre la Confédération suisse et le Québec (avec protocole final) |  | 1995-10-01 | 1995-10-01 ([RO 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.22](0.831.109.232.22%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20l%27Entente%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281994%29.md) | Arrangement administratif du 25 février 1994 concernant les modalités d'application de l'Entente de sécurité sociale entre la Confédération suisse et le Québec |  | 1995-10-01 | 1995-10-01 ([RO 1995 4311](https://fedlex.data.admin.ch/eli/oc/1995/4311_4311_4311)) |
+| [0.831.109.245.1](0.831.109.245.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20du%20Chili%20%281996%29.md) | Convention de sécurité sociale du 20 juin 1996 entre la Confédération suisse et la République du Chili |  | 1998-03-01 | 1998-03-01 ([RO 2000 2077](https://fedlex.data.admin.ch/eli/oc/2000/315)) |
 | [0.831.109.258.1](0.831.109.258.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Chypre%20%281995%29.md) | Convention de sécurité sociale du 30 mai 1995 entre la Confédération suisse et la République de Chypre |  | 1997-01-01 | 1997-01-01 ([RO 1997 1458](https://fedlex.data.admin.ch/eli/oc/1997/1458_1458_1458)) |
 | [0.831.109.258.12](0.831.109.258.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281998%29.md) | Arrangement administratif du 20 mai 1998 concernant les modalités d'application de la Convention de sécurité sociale du 30 mai 1995 entre la Confédération suisse et la République de Chypre |  | 1997-01-01 | 1997-01-01 ([RO 2001 2537](https://fedlex.data.admin.ch/eli/oc/2001/376)) |
 | [0.831.109.291.1](0.831.109.291.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Croatie%20%281996%29.md) | Convention de sécurité sociale du 9 avril 1996 entre la Confédération suisse et la République de Croatie |  | 1998-01-01 | 1998-01-01 ([RO 1998 2157](https://fedlex.data.admin.ch/eli/oc/1998/2157_2157_2157)) |
