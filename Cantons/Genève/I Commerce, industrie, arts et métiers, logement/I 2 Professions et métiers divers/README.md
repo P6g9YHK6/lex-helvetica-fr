@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [I 2 12.01](I%202%2012.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20agents%20interm%C3%A9diaires%20%28RAInt%29.md) | Règlement d'exécution de la loi sur les agents intermédiaires | RAInt | 1996-03-23 | 1996-03-23 |
 | [I 2 18.02](I%202%2018.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%E2%80%A6%20%28RaLArm%29.md) | Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions | RaLArm | 1999-01-01 | 1999-01-01 |
 | [I 2 21](I%202%2021%20Loi%20sur%20la%20restauration%2C%20le%20d%C3%A9bit%20de%20boissons%20et%20l%27h%C3%A9bergement%20%28LRDBH%29.md) | Loi sur la restauration, le débit de boissons et l'hébergement | LRDBH | 2001-09-01 | 2001-09-01 |
+| [I 2 21.01](I%202%2021.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20restauration%2C%20le%20d%C3%A9bit%20de%20boissons%20et%20l%27h%C3%A9bergement%20%28RRDBH%29.md) | Règlement d'exécution de la loi sur la restauration, le débit de boissons et l'hébergement | RRDBH | 2003-03-13 | 2003-03-13 |
 | [I 2 30](I%202%2030%20Loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28LVVE%29.md) | Loi sur les ventes volontaires aux enchères publiques | LVVE | 1994-06-25 | 1994-06-25 |
 | [I 2 30.01](I%202%2030.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28RVVE%29.md) | Règlement d'exécution de la loi sur les ventes volontaires aux enchères publiques | RVVE | 1994-01-01 | 1994-01-01 |
 | [I 2 36](I%202%2036%20Loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28LIDL%29.md) | Loi instituant le dépôt légal | LIDL | 2000-01-15 | 2000-01-15 |
