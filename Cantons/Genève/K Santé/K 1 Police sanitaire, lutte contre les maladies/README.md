@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [K 1 55](K%201%2055%20Loi%20concernant%20la%20constatation%20des%20d%C3%A9c%C3%A8s%20et%20les%20interventions%20sur%20les%20cadavres%20humains.md) | Loi concernant la constatation des décès et les interventions sur les cadavres humains |  | 1996-05-18 | 1996-05-18 |
 | [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20de%20l%27institut%20universitaire%20de%20m%C3%A9decine%20l%C3%A9gale%20%28RCURML%29.md) | Règlement de l'institut universitaire de médecine légale | RCURML | 1999-01-01 | 1999-01-01 |
 | [K 1 60](K%201%2060%20Loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%20et%20de%20tissus.md) | Loi sur les prélèvements et les transplantations d'organes et de tissus |  | 1996-05-18 | 1996-05-18 |
+| [K 1 60.01](K%201%2060.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%E2%80%A6.md) | Règlement d'application de la loi sur les prélèvements et les transplantations d'organes et de tissus |  | 2003-01-01 | 2003-01-01 |
 | [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 1999-03-20 |
 | [K 1 70](K%201%2070%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%27environnement%20%28LaLPE%29.md) | Loi d'application de la loi fédérale sur la protection de l'environnement | LaLPE | 2002-03-01 | 2002-03-01 |
 | [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 1999-05-20 |

@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [F 2 05](F%202%2005%20Loi%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20Conf%C3%A9d%C3%A9r%C3%A9s%20%28LSEC%29.md) | Loi sur le séjour et l'établissement des Confédérés | LSEC | 2003-01-01 | 2003-01-01 |
 | [F 2 05.01](F%202%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20Conf%C3%A9d%C3%A9r%C3%A9s%20%28RSEC%29.md) | Règlement d'application de la loi sur le séjour et l'établissement des Confédérés | RSEC | 1993-05-25 | 1993-05-25 |
 | [F 2 10](F%202%2010%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28LaLSEE%29.md) | Loi d'application de la loi fédérale sur le séjour et l'établissement des étrangers | LaLSEE | 2002-06-01 | 2002-06-01 |
 | [F 2 12](F%202%2012%20Concordat%20sur%20l%E2%80%99ex%C3%A9cution%20de%20la%20d%C3%A9tention%20administrative%20%C3%A0%20l%E2%80%99%C3%A9gard%20des%20%C3%A9trangers%20%28CEDA%29.md) | Concordat sur l’exécution de la détention administrative à l’égard des étrangers | CEDA | 1997-10-15 | 1997-10-15 |
