@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
+![Actes: 82](https://img.shields.io/badge/Actes-82-A3261F)
 
 ## Domaines
 
@@ -42,6 +42,7 @@
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20%C3%89change%20de%20notes%20concernant%20la%20renonciation%20aux%20droits%20d%27exterritorialit%C3%A9%20en%20Chine%20%281946%29.md) | Échange de notes du 13 mars 1946 concernant la renonciation aux droits d'exterritorialité en Chine |  | 1946-03-13 | 1946-03-13 ([RO 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20Colombie%20%281908%29.md) | Traité d'amitié, d'établissement et de commerce du 14 mars 1908 entre la Suisse et la Colombie |  | 1909-10-02 | 1909-10-02 ([RO 25 617](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
+| [0.142.112.912](0.142.112.912%20%C3%89change%20de%20notes%20avec%20la%20Croatie%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20pour%E2%80%A6%20%281993%29.md) | Échange de notes des 8/9 février 1993 entre la Suisse et la Croatie sur la suppression réciproque de l'obligation du  visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1993-03-11 | 1993-03-11 ([RO 1993 1720](https://fedlex.data.admin.ch/eli/oc/1993/1720_1720_1720)) |
 | [0.142.113.141](0.142.113.141%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20de%20commerce%20et%20d%27%C3%A9tablissement%20avec%20le%20Danemark%20%28avec%20art.%20add.%29.md) | Traité d'amitié, de commerce et d'établissement du 10 février 1875 entre la Suisse et le Danemark (avec art. add.) |  | 1875-07-10 | 1991-08-28 ([RO 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.142.113.141.1](0.142.113.141.1%20%C3%89change%20de%20lettres%20avec%20le%20Danemark%20relatif%20au%20traitement%20en%20mati%C3%A8re%20de%20police%20des%20%C3%A9trangers%E2%80%A6%20%281962%29.md) | Échange de lettres du 6 septembre 1962 entre la Suisse et le Danemark relatif au traitement en matière de police des étrangers des ressortissants d'un pays dans l'autre |  | 1962-09-06 | 1962-09-06 ([RO 1983 1083](https://fedlex.data.admin.ch/eli/oc/1983/1083_1083_1083)) |
 | [0.142.113.147](0.142.113.147%20Arrangement%20avec%20le%20Danemark%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20%281948%29.md) | Arrangement du 21 février 1948 entre la Suisse et le Danemark relatif à l'admission de stagiaires |  | 1948-02-21 | 1948-02-21 ([RO 1985 1233](https://fedlex.data.admin.ch/eli/oc/1985/1233_1233_1233)) |
