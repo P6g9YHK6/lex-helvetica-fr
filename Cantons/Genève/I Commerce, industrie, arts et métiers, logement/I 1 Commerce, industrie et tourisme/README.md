@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [I 1 40.08](I%201%2040.08%20R%C3%A8glement%20relatif%20%C3%A0%20la%20livraison%20et%20%C3%A0%20la%20vente%20des%20fruits%20et%20l%C3%A9gumes%20sur%20les%20march%C3%A9s%20publics.md) | Règlement relatif à la livraison et à la vente des fruits et légumes sur les marchés publics |  | 1959-04-01 | 1959-04-01 |
 | [I 1 50](I%201%2050%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28CISel%29.md) | Convention intercantonale sur la vente du sel en Suisse | CISel | 1975-10-01 | 1975-10-01 |
 | [I 1 50.0](I%201%2050.0%20Loi%20concernant%20la%20convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28L-CISel%29.md) | Loi concernant la convention intercantonale sur la vente du sel en Suisse | L-CISel | 1975-02-01 | 1975-02-01 |
+| [I 1 51](I%201%2051%20Loi%20sur%20la%20vente%20du%20sel%20%28LVS%29.md) | Loi sur la vente du sel | LVS | 1978-12-23 | 1978-12-23 |
 | [I 1 51.01](I%201%2051.01%20R%C3%A8glement%20sur%20la%20vente%20du%20sel.md) | Règlement sur la vente du sel |  | 1975-01-01 | 1975-01-01 |
