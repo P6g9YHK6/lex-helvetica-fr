@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,4 +16,5 @@
 | [122.72.22](122.72.22%20R%C3%A8glement%20relatif%20%C3%A0%20la%20proc%C3%A9dure%20d%E2%80%99%C3%A9valuation%20et%20de%20classification%20des%20fonctions%20du%20personnel%E2%80%A6%20%28RECF%29.md) | Règlement relatif à la procédure d’évaluation et de classification des fonctions du personnel de l’Etat | RECF | 1992-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.72.23](122.72.23%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20fixation%20des%20traitements%20initiaux%20du%20personnel%20de%20l%27Etat.md) | Arrêté relatif à la fixation des traitements initiaux du personnel de l'Etat |  | 1994-03-01 | 1994-03-01 ([FR BL/AGS 1994 f 200 / d 204](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9941/pdf_file)) |
 | [122.72.24](122.72.24%20Arr%C3%AAt%C3%A9%20fixant%20le%20syst%C3%A8me%20d%27%C3%A9valuation%20des%20fonctions%20du%20personnel%20de%20l%27Etat.md) | Arrêté fixant le système d'évaluation des fonctions du personnel de l'Etat |  | 1999-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.72.25](122.72.25%20Ordonnance%20relative%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27%C3%A9chelle%20sp%C3%A9ciale%20des%20fonctions.md) | Ordonnance relative à la classification des fonctions dans l'échelle spéciale des fonctions |  | 2004-01-01 | 2004-01-01 ([FR 2003_185](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3055/pdf_file)) |
 | [122.72.52](122.72.52%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20r%C3%A9cup%C3%A9ration%20des%20indemnit%C3%A9s%20touch%C3%A9es%20par%20des%20collaborateurs%20de%20l%27Etat%E2%80%A6.md) | Arrêté relatif à la récupération des indemnités touchées par des collaborateurs de l'Etat représentant celui-ci au sein de conseils d'administration, de conseils de fondation ou d'autres organes exécutifs de personnes morales de droit privé ou public |  | 2003-01-01 | 2003-01-01 |
