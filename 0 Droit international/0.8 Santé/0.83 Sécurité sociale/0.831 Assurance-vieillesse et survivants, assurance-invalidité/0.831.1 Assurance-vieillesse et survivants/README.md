@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
+![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.831.107](0.831.107%20Accord%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%20des%20bateliers%20rh%C3%A9nans%20adopt%C3%A9%20par%20la%20Conf%C3%A9rence%E2%80%A6%20%28r%C3%A9vis%C3%A9%29.md) | Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans adopté par la Conférence gouvernementale chargée de réviser l'accord du 13 février 1961 concernant la sécurité sociale des bateliers rhénans (révisé) (avec annexes) |  | 1987-12-01 | 1993-04-14 ([RO 1988 419](https://fedlex.data.admin.ch/eli/oc/1988/419_419_419)) |
 | [0.831.107.1](0.831.107.1%20Arrangement%20administratif%20pour%20l%27application%20de%20l%27Accord%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%E2%80%A6%20%281987%29.md) | Arrangement administratif du 26 novembre 1987 pour l'application de l'Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans (avec annexes) |  | 1987-12-01 | 1987-12-01 ([RO 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Convention%20europ%C3%A9enne%20relative%20%C3%A0%20la%20protection%20sociale%20des%20agriculteurs%20%281974%29.md) | Convention européenne du 6 mai 1974 relative à la protection sociale des agriculteurs (avec annexe) |  | 1977-06-17 | 1989-07-01 ([RO 1975 2239](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
 | [0.831.109.136.1](0.831.109.136.1%20Convention%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20%28avec%20protocole%20final%29.md) | Convention du 25 février 1964 sur la sécurité sociale entre la Confédération suisse et la République fédérale d'Allemagne (avec protocole final) |  | 1966-05-01 | 1990-04-01 ([RO 1966 621](https://fedlex.data.admin.ch/eli/oc/1966/601_621_617)) |
