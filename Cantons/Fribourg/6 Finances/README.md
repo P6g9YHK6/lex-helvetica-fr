@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [61](61%20Gestion%20Financi%C3%A8re%20de%20L%27%C3%89TAT/) | Gestion Financière de L'ÉTAT | <details><summary>1 actes, voir le contenu</summary>📂 <a href="61%20Gestion%20Financi%C3%A8re%20de%20L%27%C3%89TAT/612%20Comptes/">612</a> Comptes (1)</details> |
-| [63](63%20Imp%C3%B4ts/) | Impôts | <details><summary>9 actes, voir le contenu</summary>📂 <a href="63%20Imp%C3%B4ts/632%20Imp%C3%B4ts%20communaux/">632</a> Impôts communaux (1)<br>📂 <a href="63%20Imp%C3%B4ts/635%20Imp%C3%B4ts%20sp%C3%A9ciaux/">635</a> Impôts spéciaux (7)<br>📂 <a href="63%20Imp%C3%B4ts/636%20Interdiction%20des%20arrangements%20fiscaux/">636</a> Interdiction des arrangements fiscaux (1)</details> |
+| [63](63%20Imp%C3%B4ts/) | Impôts | <details><summary>10 actes, voir le contenu</summary>📂 <a href="63%20Imp%C3%B4ts/632%20Imp%C3%B4ts%20communaux/">632</a> Impôts communaux (1)<br>📂 <a href="63%20Imp%C3%B4ts/635%20Imp%C3%B4ts%20sp%C3%A9ciaux/">635</a> Impôts spéciaux (8)<br>📂 <a href="63%20Imp%C3%B4ts/636%20Interdiction%20des%20arrangements%20fiscaux/">636</a> Interdiction des arrangements fiscaux (1)</details> |
