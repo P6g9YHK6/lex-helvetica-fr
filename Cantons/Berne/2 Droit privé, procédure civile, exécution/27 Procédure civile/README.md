@@ -1,0 +1,11 @@
+# 📂 BE 27: Procédure civile
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [279](279%20Conventions%20intercantonales/) | Conventions intercantonales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="279%20Conventions%20intercantonales/279.1%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20portant%20dispense%20de%20fournir%20la%20caution%20%C2%ABJudicatum%20solvi%C2%BB.md">279.1</a> Loi portant adhésion au concordat portant dispense de fournir la caution «Judicatum solvi»</details> |
