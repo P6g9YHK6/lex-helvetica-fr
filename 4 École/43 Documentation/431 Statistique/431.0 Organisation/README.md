@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -11,4 +11,3 @@
 | [431.01](431.01%20Loi%20sur%20la%20statistique%20f%C3%A9d%C3%A9rale%20%28LSF%29.md) | Loi du 9 octobre 1992 sur la statistique fédérale (LSF) | LSF | 1993-08-01 | 2000-04-01 ([RO 2000 948](https://fedlex.data.admin.ch/eli/oc/2000/146)) |
 | [431.011](431.011%20Ordonnance%20concernant%20l%27organisation%20de%20la%20statistique%20f%C3%A9d%C3%A9rale.md) | Ordonnance du 30 juin 1993 concernant l'organisation de la statistique fédérale |  | 1993-08-01 | 2000-04-01 ([RO 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
 | [431.012.1](431.012.1%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20des%20relev%C3%A9s%20statistiques%E2%80%A6%20%28Ordonnance%20sur%20les%20relev%C3%A9s%20statistiques%29.md) | Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques) |  | 1993-08-01 | 2003-08-01 ([RO 2003 1955](https://fedlex.data.admin.ch/eli/oc/2003/298)) |
-| [431.09](431.09%20Ordonnance%20sur%20les%20%C3%A9moluments%20pour%20les%20prestations%20de%20services%20statistiques%20des%20unit%C3%A9s%E2%80%A6.md) | Ordonnance du 30 juin 1993 sur les émoluments pour les prestations de services statistiques des unités administratives fédérales |  | 1993-08-01 | 2000-07-01 ([RO 2000 1555](https://fedlex.data.admin.ch/eli/oc/2000/239)) |
