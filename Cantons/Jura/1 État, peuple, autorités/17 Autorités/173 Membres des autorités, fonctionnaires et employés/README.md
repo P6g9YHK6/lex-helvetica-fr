@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [173.411.1](173.411.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20traitement%20des%20membres%20du%20Gouvernement.md) | Arrêté fixant le traitement des membres du Gouvernement |  | 1990-01-01 | 1990-01-01 |
 | [173.411.11](173.411.11%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20horaires%20et%20de%20d%C3%A9placement%20dues%20aux%20anciens%20membres%E2%80%A6.md) | Ordonnance concernant les indemnités horaires et de déplacement dues aux anciens membres du Gouvernement pour l’exécution des mandats qui leur sont confiés |  | 1991-10-01 | 1991-10-01 |
 | [173.411.2](173.411.2%20Arr%C3%AAt%C3%A9%20concernant%20la%20classification%20des%20emplois%20de%20la%20fonction%20publique.md) | Arrêté concernant la classification des emplois de la fonction publique |  | 1985-03-05 | 1985-03-05 |
+| [173.411.31](173.411.31%20R%C3%A8glement%20de%20la%20commission%20de%20conciliation%20appel%C3%A9e%20%C3%A0%20conna%C3%AEtre%20les%20contestations%20d%C3%A9coulant%E2%80%A6.md) | Règlement de la commission de conciliation appelée à connaître les contestations découlant de l’application du décret concernant le traitement des magistrats, fonctionnaires et employés |  | 1995-01-01 | 1995-01-01 |
 | [173.411.41](173.411.41%20R%C3%A8glement%20concernant%20les%20conditions%20et%20la%20proc%C3%A9dure%20applicables%20aux%20modifications%20de%20traitements%E2%80%A6.md) | Règlement concernant les conditions et la procédure applicables aux modifications de traitements des magistrats, fonctionnaires et employés de la République et Canton du Jura |  | 1986-05-06 | 1986-05-06 |
 | [173.411.5](173.411.5%20Ordonnance%20concernant%20le%20versement%20des%20allocations%20familiales%20et%20pour%20enfants%20aux%20magistrats%E2%80%A6.md) | Ordonnance concernant le versement des allocations familiales et pour enfants aux magistrats, fonctionnaires et employés occupés à temps partiel |  | 1980-03-01 | 1980-03-01 |
 | [173.413.1](173.413.1%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1980-07-03 | 1980-07-03 |
