@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [12](12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/) | Autorités Cantonales et Administration | <details><summary>4 actes, voir le contenu</summary>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/129%20Dispositions%20diverses/">129</a> Dispositions diverses (4)</details> |
+| [19](19%20Rapports%20%C3%89GLISES-%C3%89TAT/) | Rapports ÉGLISES-ÉTAT | <details><summary>1 actes, voir le contenu</summary>📂 <a href="19%20Rapports%20%C3%89GLISES-%C3%89TAT/191%20Eglise%20catholique%20romaine/">191</a> Eglise catholique romaine (1)</details> |
