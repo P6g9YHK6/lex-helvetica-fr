@@ -101,7 +101,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 45 | 1564 | 45 |
+| 46 | 1564 | 46 |
 
 ## Licence et responsabilité
 
@@ -114,5 +114,5 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 | RS | Domaine | Actes |
 |---|---|---|
 | [0](0%20Droit%20international/) | Droit international | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0%20Droit%20international/0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/">0.1</a> Droit international public général (1)</details> |
-| [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>1 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Armoiries/">11</a> Armoiries. Siège de la Confédération. Fête nationale (1)</details> |
+| [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>2 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Armoiries/">11</a> Armoiries. Siège de la Confédération. Fête nationale (2)</details> |
 | [Cantons](Cantons/) | Cantons | <details><summary>43 actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a>  (8)<br>📂 <a href="Cantons/Fribourg/">Fribourg</a>  (10)<br>📂 <a href="Cantons/Gen%C3%A8ve/">Genève</a>  (10)<br>📂 <a href="Cantons/Neuch%C3%A2tel/">Neuchâtel</a>  (1)<br>📂 <a href="Cantons/Valais/">Valais</a>  (4)<br>📂 <a href="Cantons/Vaud/">Vaud</a>  (10)</details> |
