@@ -1,0 +1,12 @@
+# 📂 JU 75: Eaux
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [751](751%20Police%20des%20eaux/) | Police des eaux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="751%20Police%20des%20eaux/751.121%20Arr%C3%AAt%C3%A9%20concernant%20les%20corporations%20de%20digues%3B%20examen%20du%20compte%20annuel.md">751.121</a> Arrêté concernant les corporations de digues; examen du compte annuel<br>📄 <a href="751%20Police%20des%20eaux/751.151%20Ordonnance%20concernant%20l%E2%80%99amarrage%20de%20bateaux%2C%20radeaux%2C%20etc.%2C%20sur%20les%20cours%20d%E2%80%99eau%20du%20domaine%20public%E2%80%A6.md">751.151</a> Ordonnance concernant l’amarrage de bateaux, radeaux, etc., sur les cours d’eau du domaine public et privé</details> |
+| [752](752%20Economie%20hydraulique/) | Economie hydraulique | <details><summary>6 actes, voir le contenu</summary>📄 <a href="752%20Economie%20hydraulique/752.321%20Ordonnance%20concernant%20les%20installations%20d%E2%80%99alimentation%20en%20eau%20potable.md">752.321</a> Ordonnance concernant les installations d’alimentation en eau potable<br>📄 <a href="752%20Economie%20hydraulique/752.41%20Loi%20sur%20l%E2%80%99utilisation%20des%20eaux.md">752.41</a> Loi sur l’utilisation des eaux<br>📄 <a href="752%20Economie%20hydraulique/752.411%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99utilisation%20des%20eaux.md">752.411</a> Ordonnance portant exécution de la loi du 26 octobre 1978 sur l’utilisation des eaux<br>📄 <a href="752%20Economie%20hydraulique/752.421%20D%C3%A9cret%20concernant%20l%E2%80%99octroi%20de%20concessions%20de%20force%20hydraulique%2C%20de%20pompes%20hydrothermiques%E2%80%A6.md">752.421</a> Décret concernant l’octroi de concessions de force hydraulique, de pompes hydrothermiques et de droits d’eau d’usage<br>📄 <a href="752%20Economie%20hydraulique/752.461%20D%C3%A9cret%20sur%20les%20redevances%20et%20les%20%C3%A9moluments%20dus%20pour%20l%E2%80%99utilisation%20des%20eaux.md">752.461</a> Décret sur les redevances et les émoluments dus pour l’utilisation des eaux<br>📄 <a href="752%20Economie%20hydraulique/752.511%20Arr%C3%AAt%C3%A9%20portant%20interdiction%20d%E2%80%99utiliser%20le%20tritium%20pour%20les%20analyses%20hydrologiques.md">752.511</a> Arrêté portant interdiction d’utiliser le tritium pour les analyses hydrologiques</details> |
