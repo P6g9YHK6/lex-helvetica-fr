@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.831.109.332.1](0.831.109.332.1%20Convention%20avec%20l%27Espagne%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20%28avec%20protocole%20final%20et%20%C3%A9change%20de%20lettres%29%20%281959%29.md) | Convention du 21 septembre 1959 entre la Suisse et l'Espagne sur la sécurité sociale (avec protocole final et échange de lettres) |  | 1960-07-01 | 1970-09-01 ([RO 1960 833](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.367.1](0.831.109.367.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 21 février 1968 entre la Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec protocole final) |  | 1969-04-01 | 1969-04-01 ([RO 1969 259](https://fedlex.data.admin.ch/eli/oc/1969/252_259_259)) |
 | [0.831.109.454.1](0.831.109.454.1%20Convention%20avec%20l%27Italie%20relative%20aux%20assurances%20sociales%20%28avec%20protocole%20final%29.md) | Convention du 17 octobre 1951 entre la Suisse et l'Italie relative aux assurances sociales (avec protocole final) |  | 1953-12-28 | 1964-09-01 ([RO 1954 249](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
+| [0.831.109.454.212](0.831.109.454.212%20Arrangement%20administratif%20concernant%20l%27application%20de%20l%27Avenant%20%C3%A0%20la%20Convention%20relative%E2%80%A6%20%281974%29.md) | Arrangement administratif du 25 février 1974 concernant l'application de l'Avenant du 4 juillet 1969 à la Convention relative à la sécurité sociale entre la Confédération suisse et la République italienne et complétant et modifiant l'Arrangement administratif du 18 décembre 1963 |  | 1973-07-01 | 1973-07-01 ([RO 1975 1463](https://fedlex.data.admin.ch/eli/oc/1975/1463_1463_1463)) |
 | [0.831.109.454.22](0.831.109.454.22%20Accord%20compl%C3%A9mentaire%20%C3%A0%20la%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20en%20mati%C3%A8re%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281963%29.md) | Accord complémentaire  du 18 décembre 1963 à la Convention entre la Confédération suisse et la République italienne en matière de sécurité sociale du 14 décembre 1962 |  | 1964-09-01 | 1964-09-01 ([RO 1964 745](https://fedlex.data.admin.ch/eli/oc/1964/743_745_756)) |
 | [0.831.109.518.1](0.831.109.518.1%20Convention%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20en%20mati%C3%A8re%20d%27assurances%20sociales%20%28avec%20protocole%20final%29.md) | Convention du 14 novembre 1955 entre la Confédération suisse et le Grand-Duché de Luxembourg en matière d'assurances sociales (avec protocole final) |  | 1957-04-01 | 1957-04-01 ([RO 1957 281](https://fedlex.data.admin.ch/eli/oc/1957/281_281_291)) |
 | [0.831.109.518.12](0.831.109.518.12%20Arrangement%20administratif%20relatif%20aux%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20conclue%20avec%E2%80%A6%20%281957%29.md) | Arrangement administratif du 27 février 1957 relatif aux modalités d'application de la Convention conclue entre la Suisse et le Grand-Duché de Luxembourg en matière d'assurances sociales |  | 1957-02-27 | 1957-02-27 ([RO 1957 294](https://fedlex.data.admin.ch/eli/oc/1957/295_294_306)) |
