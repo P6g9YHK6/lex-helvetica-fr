@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,4 +18,5 @@
 | [0.747.341.2](0.747.341.2%20Convention%20internationale%20de%201978%20sur%20les%20normes%20de%20formation%20des%20gens%20de%20mer%2C%20de%20d%C3%A9livrance%E2%80%A6%20%281978%29.md) | Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe) |  | 1988-03-15 | 2004-10-28 ([RO 2005 1303](https://fedlex.data.admin.ch/eli/oc/2005/195)) |
 | [0.747.356.1](0.747.356.1%20Convention%20d%27Ath%C3%A8nes%20de%201974%20relative%20au%20transport%20par%20mer%20de%20passagers%20et%20de%20leurs%20bagages%20%281974%29.md) | Convention d'Athènes de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974 |  | 1988-03-14 | 2004-09-03 ([RO 2005 1307](https://fedlex.data.admin.ch/eli/oc/2005/196)) |
 | [0.747.363.321](0.747.363.321%20Convention%20sur%20le%20r%C3%A8glement%20international%20de%201972%20pour%20pr%C3%A9venir%E2%80%A6%20%28avec%20r%C3%A8glement%20et%20annexes%29.md) | Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes) |  | 1977-07-15 | 2004-10-28 ([RO 2005 1311](https://fedlex.data.admin.ch/eli/oc/2005/198)) |
+| [0.747.363.4](0.747.363.4%20Convention%20internationale%20de%201989%20sur%20l%27assistance%20%281989%29.md) | Convention internationale de 1989 sur l'assistance, du 28 avril  1989 |  | 1996-07-14 | 2004-11-16 ([RO 2005 1317](https://fedlex.data.admin.ch/eli/oc/2005/201)) |
 | [0.747.396.54](0.747.396.54%20Accord%20avec%20le%20Portugal%20concernant%20le%20traitement%20des%20entreprises%20de%20navigation%20%281958%29.md) | Accord du 10 mai 1958 entre la Suisse et le Portugal concernant le traitement des entreprises de navigation |  | 1958-07-30 | 1958-07-30 ([RO 1958 781](https://fedlex.data.admin.ch/eli/oc/1958/751_781_785)) |
