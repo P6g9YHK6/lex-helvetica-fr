@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Domaines
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [0.63](0.63%20Douanes/) | Douanes | <details><summary>12 actes, voir le contenu</summary>📂 <a href="0.63%20Douanes/0.631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/">0.631</a> Régime général douanier (12)</details> |
 | [0.64](0.64%20Imp%C3%B4ts/) | Impôts | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.64%20Imp%C3%B4ts/0.642%20Imp%C3%B4ts%20directs/">0.642</a> Impôts directs (1)</details> |
+| [0.67](0.67%20Double%20imposition/) | Double imposition | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.67%20Double%20imposition/0.672.963.62%20Convention%20avec%20le%20Royaume%20des%20Pays-Bas%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20dans%E2%80%A6%20%28avec%20prot.%20fin.%29.md">0.672.963.62</a> Convention du 12 novembre 1951 entre la Confédération suisse et le Royaume des Pays-Bas en vue d&#x27;éviter les doubles impositions dans le domaine des impôts sur les successions (avec prot. fin.)</details> |
