@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [811.112.56](811.112.56%20Ordonnance%20sur%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20pour%20le%20premier%E2%80%A6.md) | Ordonnance du 4 octobre 2001 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens pour le premier cycle d'études en sciences pharmaceutiques à l'Université de Berne |  | 2001-10-04 | 2001-10-04 ([RO 2001 2569](https://fedlex.data.admin.ch/eli/oc/2001/385)) |
 | [811.112.57](811.112.57%20Ordonnance%20sur%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20pour%20le%20premier%E2%80%A6.md) | Ordonnance du 4 octobre 2001 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens pour le premier cycle d'études en sciences pharmaceutiques à l'Université de Fribourg |  | 2001-10-04 | 2001-10-04 ([RO 2001 2574](https://fedlex.data.admin.ch/eli/oc/2001/386)) |
 | [811.113](811.113%20Ordonnance%20sur%20la%20formation%20postgrade%20et%20la%20reconnaissance%20des%20dipl%C3%B4mes%20et%20des%20titres%20postgrades%E2%80%A6.md) | Ordonnance du 17 octobre 2001 sur la formation postgrade et la reconnaissance des diplômes et des titres postgrades des professions médicales |  | 2002-06-01 | 2002-06-01 ([RO 2002 1189](https://fedlex.data.admin.ch/eli/oc/2002/198)) |
+| [811.114](811.114%20R%C3%A8glement%20du%20Comit%C3%A9%20de%20la%20formation%20postgrade%20pour%20les%20professions%20m%C3%A9dicales.md) | Règlement du 26 mars 2002 du Comité de la formation postgrade pour les professions médicales |  | 2002-09-24 | 2002-09-24 ([RO 2002 3892](https://fedlex.data.admin.ch/eli/oc/2002/599)) |
