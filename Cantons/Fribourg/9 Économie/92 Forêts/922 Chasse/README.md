@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -14,6 +14,9 @@
 | [922.12](922.12%20R%C3%A8glement%20concernant%20l%27examen%20d%27aptitude%20%C3%A0%20la%20chasse.md) | Règlement concernant l'examen d'aptitude à la chasse |  | 1999-05-10 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.121](922.121%20Ordonnance%20DIAF%20concernant%20les%20%C3%A9preuves%20et%20les%20conditions%20de%20r%C3%A9ussite%20de%20l%27examen%20d%27aptitude%E2%80%A6.md) | Ordonnance DIAF concernant les épreuves et les conditions de réussite de l'examen d'aptitude à la chasse |  | 1999-06-01 | 2004-04-01 ([FR 2004_037](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2395/pdf_file)) |
 | [922.14](922.14%20Ordonnance%20concernant%20la%20chasse%20du%20sanglier%20%28RExCha%29.md) | Ordonnance concernant la chasse du sanglier | RExCha | 2000-08-01 | 2004-07-01 ([FR 2004_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2451/pdf_file)) |
+| [922.14](922.14%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20de%20la%20chasse%20%28RExCha%29%20%282004%29.md) | Règlement sur l’exercice de la chasse | RExCha | 2004-07-01 | 2004-07-01 |
+| [922.142](922.142%20Ordonnance%20sur%20les%20droits%20sp%C3%A9ciaux%20des%20conducteurs%20de%20chiens%20de%20rouge.md) | Ordonnance sur les droits spéciaux des conducteurs de chiens de rouge |  | 2004-07-01 | 2004-07-01 |
+| [922.17](922.17%20Ordonnance%20concernant%20les%20zones%20prot%C3%A9g%C3%A9es%20pour%20les%20animaux%20sauvages.md) | Ordonnance concernant les zones protégées pour les animaux sauvages |  | 2004-07-01 | 2004-07-01 |
 | [922.181](922.181%20Ordonnance%20concernant%20l%27emploi%20des%20v%C3%A9hicules%20par%20les%20chasseurs.md) | Ordonnance concernant l'emploi des véhicules par les chasseurs |  | 2003-01-01 | 2003-01-01 |
 | [922.21](922.21%20Ordonnance%20sur%20la%20surveillance%20de%20la%20faune%20et%20de%20la%20flore%2C%20de%20la%20chasse%20et%20de%20la%20p%C3%AAche%20%28OSurv%29.md) | Ordonnance sur la surveillance de la faune et de la flore, de la chasse et de la pêche | OSurv | 2004-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.4](922.4%20Concordat%20sur%20l%E2%80%99exercice%20et%20la%20surveillance%20de%20la%20chasse.md) | Concordat sur l’exercice et la surveillance de la chasse |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
