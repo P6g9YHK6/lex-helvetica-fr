@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,4 +18,6 @@
 | [340.01.7](340.01.7%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20d%27une%20phase%20du%20r%C3%A9gime%20de%20fin%20de%20peine%20sous%20forme%20d%27arr%C3%AAts%E2%80%A6%20%28Rad2%29.md) | Règlement sur l'exécution d'une phase du régime de fin de peine sous forme d'arrêts domiciliaires | Rad2 | 2003-07-01 | 2003-07-01 |
 | [340.01.8](340.01.8%20R%C3%A8glement%20sur%20les%20t%C3%A2ches%20et%20comp%C3%A9tences%20de%20l%27autorit%C3%A9%20de%20probation%20%28RProb%29.md) | Règlement sur les tâches et compétences de l'autorité de probation | RProb | 1993-11-26 | 1993-11-26 |
 | [340.05.1](340.05.1%20Arr%C3%AAt%C3%A9%20sur%20l%27assurance-accidents%20des%20d%C3%A9tenus%20et%20intern%C3%A9s%20%28AAADI%29.md) | Arrêté sur l'assurance-accidents des détenus et internés | AAADI | 2000-03-13 | 2000-03-13 |
+| [340.05.2](340.05.2%20R%C3%A8glement%20concernant%20l%27octroi%20de%20cong%C3%A9s%20aux%20condamn%C3%A9s%20adultes%20primaires%20et%20r%C3%A9cidivistes%20%28ROC%29.md) | Règlement concernant l'octroi de congés aux condamnés adultes primaires et récidivistes | ROC | 2004-11-01 | 2004-11-01 |
+| [340.05.3](340.05.3%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20de%20l%27ex%C3%A9cution%20des%20peines%20et%20de%20l%27internement%E2%80%A6%20%28RRProg%29.md) | Règlement sur le régime progressif de l'exécution des peines et de l'internement des délinquants d'habitude | RRProg | 2004-11-01 | 2004-11-01 |
 | [340.05.4](340.05.4%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20progressif%20applicable%20aux%20jeunes%20adultes%20plac%C3%A9s%20dans%20une%20maison%E2%80%A6%20%28RMET%29.md) | Règlement concernant le régime progressif applicable aux jeunes adultes placés dans une maison d'éducation au travail | RMET | 1989-09-01 | 1989-09-01 |
