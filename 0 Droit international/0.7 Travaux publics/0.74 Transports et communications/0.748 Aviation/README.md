@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -41,3 +41,4 @@
 | [0.748.131.934.92](0.748.131.934.92%20Convention%20franco-suisse%20relative%20%C3%A0%20la%20construction%20et%20%C3%A0%20l%27exploitation%20de%20l%27a%C3%A9roport%E2%80%A6%20%281949%29.md) | Convention franco-suisse du 4 juillet 1949 relative à la construction et à l'exploitation de l'aéroport de Bâle-Mulhouse, à Blotzheim |  | 1950-11-25 | 1971-02-25 ([RO 1950 1333](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
 | [0.748.131.934.923](0.748.131.934.923%20%C3%89change%20de%20notes%20concernant%20le%20r%C3%A9gime%20des%20taxes%20sur%20le%20chiffre%20d%27affaires%20applicable%E2%80%A6%20%281965%29.md) | Échange de notes du 15 mai 1965 concernant le régime des taxes sur le chiffre d'affaires applicable aux opérations de construction et d'installation de l'aéroport de Bâle-Mulhouse à Blotzheim |  | 1965-05-15 | 1965-05-15 ([RO 1965 784](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
 | [0.748.213.11](0.748.213.11%20Accord%20multilat%C3%A9ral%20relatif%20aux%20certificats%20de%20navigabilit%C3%A9%20des%20a%C3%A9ronefs%20import%C3%A9s%20%281960%29.md) | Accord multilatéral du 22 avril 1960 relatif aux certificats de navigabilité des aéronefs importés |  | 1961-10-20 | 1972-06-01 ([RO 1961 928](https://fedlex.data.admin.ch/eli/oc/1961/911_928_948)) |
+| [0.748.213.193.36](0.748.213.193.36%20Arrangement%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20sur%20les%20certificats%20de%20navigabilit%C3%A9%20des%20a%C3%A9ronefs%E2%80%A6%20%281961%29.md) | Arrangement du 13 octobre 1961 entre la Suisse et les États-Unis d'Amérique sur les certificats de navigabilité des aéronefs importés |  | 1962-11-21 | 1977-01-07 ([RO 1962 1671](https://fedlex.data.admin.ch/eli/oc/1962/1613_1671_1693)) |
