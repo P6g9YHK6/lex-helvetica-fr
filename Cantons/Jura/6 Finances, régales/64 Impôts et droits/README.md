@@ -1,0 +1,12 @@
+# 📂 JU 64: Impôts et droits
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [641](641%20Imp%C3%B4ts%20directs%20de%20l%27Etat%20et%20des%20communes/) | Impôts directs de l'Etat et des communes | <details><summary>2 actes, voir le contenu</summary>📄 <a href="641%20Imp%C3%B4ts%20directs%20de%20l%27Etat%20et%20des%20communes/641.312.21%20Ordonnance%20concernant%20l%E2%80%99%C3%A9valuation%20de%20la%20d%C3%A9pense%20pour%20l%E2%80%99imposition%20%C3%A0%20forfait%20de%20contribuables%E2%80%A6.md">641.312.21</a> Ordonnance concernant l’évaluation de la dépense pour l’imposition à forfait de contribuables étrangers<br>📄 <a href="641%20Imp%C3%B4ts%20directs%20de%20l%27Etat%20et%20des%20communes/641.541.1%20D%C3%A9cret%20concernant%20la%20r%C3%A9partition%20des%20valeurs%20officielles%20de%20forces%20hydrauliques%20entre%20les%20communes%E2%80%A6.md">641.541.1</a> Décret concernant la répartition des valeurs officielles de forces hydrauliques entre les communes intéressées</details> |
+| [649](649%20Arrangements%20fiscaux%20et%20double%20imposition/) | Arrangements fiscaux et double imposition | <details><summary>2 actes, voir le contenu</summary>📄 <a href="649%20Arrangements%20fiscaux%20et%20double%20imposition/649.721%20Ordonnance%20sur%20l%27imputation%20forfaitaire%20d%27imp%C3%B4t.md">649.721</a> Ordonnance sur l&#x27;imputation forfaitaire d&#x27;impôt<br>📄 <a href="649%20Arrangements%20fiscaux%20et%20double%20imposition/649.791%20Ordonnance%20concernant%20le%20remboursement%20de%20la%20retenue%20suppl%C3%A9mentaire%20d%E2%80%99imp%C3%B4t%20Etats-Unis%20d%E2%80%99Am%C3%A9rique.md">649.791</a> Ordonnance concernant le remboursement de la retenue supplémentaire d’impôt Etats-Unis d’Amérique</details> |
