@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -32,3 +32,4 @@
 | [0.192.122.632.31](0.192.122.632.31%20%C3%89change%20de%20lettres%20avec%20l%27Association%20europ%C3%A9enne%20de%20libre-%C3%A9change%20concernant%20le%20statut%20fiscal%E2%80%A6%20%281961%29.md) | Échange de lettres du 10 août 1961 entre la Suisse et l'Association européenne de libre-échange concernant le statut fiscal des fonctionnaires suisses au service de cette Association |  | 1961-08-10 | 1961-08-10 ([RO 1992 2382](https://fedlex.data.admin.ch/eli/oc/1992/2382_2382_2382)) |
 | [0.192.122.935](0.192.122.935%20%C3%89change%20de%20lettres%20concernant%20le%20statut%20juridique%20en%20Suisse%20du%20Comit%C3%A9%20intergouvernemental%20pour%E2%80%A6%20%281954%29.md) | Échange de lettres des 7 avril/3 mai 1954 concernant le statut juridique en Suisse du Comité intergouvernemental pour les migrations européennes |  | 1954-05-03 | 1954-05-03 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.971](0.192.122.971%20Convention%20concernant%20la%20Banque%20des%20r%C3%A8glements%20internationaux%20%28avec%20Charte%20constitutive%E2%80%A6%20%281930%29.md) | Convention du 20 janvier 1930 concernant la Banque des règlements internationaux (avec Charte constitutive et statuts de la Banque) |  | 1930-02-26 | 1969-12-10 ([RO 1970 464](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
+| [0.192.122.975](0.192.122.975%20%C3%89change%20de%20lettres%20entre%20le%20D%C3%A9partement%20politique%20f%C3%A9d%C3%A9ral%20et%20la%20Banque%20asiatique%E2%80%A6%20%281971%29.md) | Échange de lettres des 23 juillet/11 août 1971 entre le Département politique fédéral et la Banque asiatique de développement concernant le bureau de la banque à Zurich et le personnel qui y est affecté |  | 1971-08-11 | 1971-08-11 ([RO 1971 1355](https://fedlex.data.admin.ch/eli/oc/1971/1360_1355_1355)) |
