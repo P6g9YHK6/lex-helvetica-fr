@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 890+ | 1875 | 880+ |
+| 890+ | 1875 | 890+ |
 
 ## Licence et responsabilité
 
@@ -115,4 +115,4 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 | [6](6%20Finances/) | Finances | <details><summary>5 actes, voir le contenu</summary>📂 <a href="6%20Finances/63%20Douanes/">63</a> Douanes (2)<br>📂 <a href="6%20Finances/67%20Interdiction%20des%20arrangements%20fiscaux/">67</a> Interdiction des arrangements fiscaux. Double imposition (3)</details> |
 | [7](7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>13 actes, voir le contenu</summary>📂 <a href="7%20Travaux%20publics/72%20Travaux%20publics/">72</a> Travaux publics (6)<br>📂 <a href="7%20Travaux%20publics/73%20%C3%89nergie/">73</a> Énergie (1)<br>📂 <a href="7%20Travaux%20publics/74%20Transports/">74</a> Transports (6)</details> |
 | [8](8%20Sant%C3%A9/) | Santé - Travail - Sécurité sociale | <details><summary>5 actes, voir le contenu</summary>📂 <a href="8%20Sant%C3%A9/83%20Assurance%20sociale/">83</a> Assurance sociale (5)</details> |
-| [9](9%20%C3%89conomie/) | Économie - Coopération technique | <details><summary>1 actes, voir le contenu</summary>📂 <a href="9%20%C3%89conomie/97%20Coop%C3%A9ration%20%C3%A9conomique%20et%20technique%20internationale/">97</a> Coopération économique et technique internationale (1)</details> |
+| [9](9%20%C3%89conomie/) | Économie - Coopération technique | <details><summary>2 actes, voir le contenu</summary>📂 <a href="9%20%C3%89conomie/94%20Commerce/">94</a> Commerce (1)<br>📂 <a href="9%20%C3%89conomie/97%20Coop%C3%A9ration%20%C3%A9conomique%20et%20technique%20internationale/">97</a> Coopération économique et technique internationale (1)</details> |
