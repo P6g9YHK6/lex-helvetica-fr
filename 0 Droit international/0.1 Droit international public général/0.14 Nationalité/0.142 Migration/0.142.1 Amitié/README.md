@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 120](https://img.shields.io/badge/Actes-120-A3261F)
+![Actes: 121](https://img.shields.io/badge/Actes-121-A3261F)
 
 ## Domaines
 
@@ -121,6 +121,7 @@
 | [0.142.116.637](0.142.116.637%20Accord%20avec%20la%20R%C3%A9publique%20de%20Roumanie%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281999%29.md) | Accord du 25 novembre 1999 entre le Conseil fédéral suisse et la République de Roumanie relatif à l'échange de stagiaires |  | 2000-07-25 | 2000-07-25 ([RO 2004 571](https://fedlex.data.admin.ch/eli/oc/2004/41)) |
 | [0.142.116.657](0.142.116.657%20Accord%20avec%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%20de%20Russie%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281993%29.md) | Accord du 2 septembre 1993 entre le Gouvernement de la Confédération suisse et le Gouvernement de la Fédération de Russie relatif à l'échange de stagiaires |  | 1993-09-02 | 1993-09-02 ([RO 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
 | [0.142.116.902](0.142.116.902%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Slovaque%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281998%29.md) | Accord du 2 juin 1998 entre le Conseil fédéral suisse et le Gouvernement de la République Slovaque sur la suppression réciproque de l'obligation du visa |  | 1998-07-02 | 1998-07-02 ([RO 2002 1146](https://fedlex.data.admin.ch/eli/oc/2002/189)) |
+| [0.142.116.907](0.142.116.907%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Slovaque%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281995%29.md) | Accord du 8 décembre 1995 entre le Conseil fédéral suisse et le Gouvernement de la République Slovaque relatif à l'échange de stagiaires |  | 1996-02-06 | 2000-09-18 ([RO 2004 665](https://fedlex.data.admin.ch/eli/oc/2004/62)) |
 | [0.142.116.912](0.142.116.912%20%C3%89change%20de%20notes%20avec%20la%20Slov%C3%A9nie%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20%281992%29.md) | Échange de notes des 3/5 août 1992 entre la Suisse et la Slovénie sur la suppression réciproque de l'obligation du visa |  | 1992-09-04 | 1992-09-04 ([RO 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
 | [0.142.117.147](0.142.117.147%20Arrangement%20avec%20la%20Su%C3%A8de%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20%281948%29.md) | Arrangement du 16 mars 1948 entre la Suisse et la Suède relatif à l'admission de stagiaires |  | 1948-03-16 | 1948-03-16 ([RO 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20de%20la%20Syrie%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance de la Syrie |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
