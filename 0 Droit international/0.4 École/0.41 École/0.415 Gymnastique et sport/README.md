@@ -1,0 +1,11 @@
+# 📂 RS 0.415: Gymnastique et sport
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [0.415.951.41](0.415.951.41%20Accord%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20Jeunesse%E2%80%A6%20%281981%29.md) | Accord du 8 avril 1981 entre la Confédération suisse et la Principauté de Liechtenstein sur la collaboration dans le domaine de Jeunesse et Sports (avec annexes) |  | 1982-02-08 | 1995-01-01 ([RO 1996 1038](https://fedlex.data.admin.ch/eli/oc/1996/1038_1038_1038)) |
