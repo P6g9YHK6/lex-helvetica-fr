@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [152.511.16](152.511.16%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9mun%C3%A9ration%20des%20personnes%20effectuant%20un%20stage%20aupr%C3%A8s%20d%27un%20magistrat%20ou%20dans%E2%80%A6.md) | Arrêté concernant la rémunération des personnes effectuant un stage auprès d'un magistrat ou dans l'administration après des études universitaires |  | 1998-05-13 | 1998-05-13 |
 | [152.511.3](152.511.3%20R%C3%A8glement%20concernant%20les%20conditions%20de%20travail%20du%20personnel%20du%20garage%20de%20l%27Etat%2C%20du%20personnel%E2%80%A6.md) | Règlement concernant les conditions de travail du personnel du garage de l'Etat, du personnel du garage du centre d'entretien routier N 5 et des cantonniers de l'Etat |  | 1997-01-01 | 1997-01-01 |
 | [152.512.01](152.512.01%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20r%C3%A8glement%20des%20fonctionnaires.md) | Arrêté complétant le règlement des fonctionnaires |  | 1998-01-01 | 1998-01-01 |
 | [152.513.1](152.513.1%20Arr%C3%AAt%C3%A9%20pr%C3%A9cisant%20le%20statut%20du%20personnel%20enseignant%20des%20institutions%20pour%20enfants%20et%20adolescents.md) | Arrêté précisant le statut du personnel enseignant des institutions pour enfants et adolescents |  | 1997-01-01 | 1997-01-01 |
