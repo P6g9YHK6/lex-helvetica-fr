@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [442](442%20Art%2C%20fondations%20artistiques/) | Art, fondations artistiques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="442%20Art%2C%20fondations%20artistiques/442.31.1%20R%C3%A8glement%20concernant%20l%27animation%20artistique%20des%20b%C3%A2timents%20de%20l%27Etat%20%28RAABE%29.md">442.31.1</a> Règlement concernant l&#x27;animation artistique des bâtiments de l&#x27;Etat</details> |
+| [443](443%20Cin%C3%A9ma/) | Cinéma | <details><summary>1 actes, voir le contenu</summary>📄 <a href="443%20Cin%C3%A9ma/443.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20cin%C3%A9ma%20%28RLCin%29.md">443.11.1</a> Règlement d&#x27;application de la loi du 27 novembre 1963 sur le cinéma</details> |
