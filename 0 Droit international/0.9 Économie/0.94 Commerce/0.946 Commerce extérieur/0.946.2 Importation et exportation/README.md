@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.946.293.491](0.946.293.491%20Convention%20commerciale%20franco-suisse%20%28avec%20d%C3%A9cl.%29.md) | Convention commerciale franco-suisse du 31 mars 1937 (avec décl.) |  | 1937-04-15 | 1937-04-15 ([RO 14 464](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
 | [0.946.293.721.1](0.946.293.721.1%20%C3%89change%20de%20notes%20avec%20la%20Gr%C3%A8ce%20concernant%20la%20convention%20provisoire%20de%20commerce%20%281947%29.md) | Échange de notes du 1<sup>er</sup> avril 1947 entre la Suisse et la Grèce concernant la convention provisoire de commerce du 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RO 63 371](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.941](0.946.293.941%20Accord%20commercial%20provisoire%20avec%20la%20R%C3%A9publique%20d%27Ha%C3%AFti%20%281936%29.md) | Accord commercial provisoire du 23 décembre 1936 entre la Suisse et la République d'Haïti |  | 1936-12-23 | 1936-12-23 ([RO 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
+| [0.946.294.271](0.946.294.271%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20d%27Indon%C3%A9sie%20%28avec%20protocole%20et%20%C3%A9change%20de%20lettres%29.md) | Accord commercial du 30 décembre 1954 entre la Confédération suisse et la République d'Indonésie (avec protocole et échange de lettres) |  | 1955-01-01 | 1955-01-01 ([RO 1955 64](https://fedlex.data.admin.ch/eli/oc/1955/64_64_65)) |
 | [0.946.294.361](0.946.294.361%20Accord%20provisoire%20avec%20la%20Perse%20concernant%20l%27%C3%A9tablissement%20et%20le%20commerce%20%281928%29.md) | Accord provisoire du 28 août 1928 entre la Suisse et la Perse concernant l'établissement et le commerce |  | 1928-08-28 | 1928-08-28 ([RO 44 755](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.411](0.946.294.411%20%C3%89change%20de%20lettres%20entre%20le%20gouvernement%20d%27Irlande%20et%20le%20gouvernement%20suisse%20concernant%E2%80%A6%20%281951%29.md) | Échange de lettres du 26 décembre 1951 entre le gouvernement d'Irlande et le gouvernement suisse concernant la conclusion d'un accord commercial |  | 1951-12-26 | 1951-12-26 ([RO 1951 1376](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocole%20additionnel%20au%20trait%C3%A9%20de%20commerce%20conclu%20avec%20l%27Italie%20le%2027%20janvier%201923%20%281933%29.md) | Protocole additionnel  du 30 décembre 1933 au traité de commerce conclu entre la Suisse et l'Italie le 27 janvier 1923 |  | 1934-01-26 | 1934-01-26 ([RO 50 631](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
