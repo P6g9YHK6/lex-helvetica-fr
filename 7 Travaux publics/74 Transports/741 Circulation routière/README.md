@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [741.0](741.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="741.0%20Dispositions%20g%C3%A9n%C3%A9rales/741.031%20Ordonnance%20sur%20les%20amendes%20d%27ordre%20%28OAO%29.md">741.031</a> Ordonnance du 4 mars 1996 sur les amendes d&#x27;ordre (OAO)</details> |
+| [741.0](741.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>2 actes, voir le contenu</summary>📄 <a href="741.0%20Dispositions%20g%C3%A9n%C3%A9rales/741.01%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LCR%29.md">741.01</a> Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)<br>📄 <a href="741.0%20Dispositions%20g%C3%A9n%C3%A9rales/741.031%20Ordonnance%20sur%20les%20amendes%20d%27ordre%20%28OAO%29.md">741.031</a> Ordonnance du 4 mars 1996 sur les amendes d&#x27;ordre (OAO)</details> |
 | [741.1](741.1%20R%C3%A8gles%20de%20circulation/) | Règles de circulation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="741.1%20R%C3%A8gles%20de%20circulation/741.11%20Ordonnance%20sur%20les%20r%C3%A8gles%20de%20la%20circulation%20routi%C3%A8re%20%28OCR%29.md">741.11</a> Ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)</details> |
 | [741.2](741.2%20Signalisation/) | Signalisation | <details><summary>2 actes, voir le contenu</summary>📄 <a href="741.2%20Signalisation/741.21%20Ordonnance%20sur%20la%20signalisation%20routi%C3%A8re%20%28OSR%29.md">741.21</a> Ordonnance du 5 septembre 1979 sur la signalisation routière (OSR)<br>📄 <a href="741.2%20Signalisation/741.272%20Ordonnance%20concernant%20les%20routes%20de%20grand%20transit.md">741.272</a> Ordonnance du 18 décembre 1991 concernant les routes de grand transit</details> |
 | [741.3](741.3%20Responsabilit%C3%A9%20civile%20et%20assurance/) | Responsabilité civile et assurance | <details><summary>1 actes, voir le contenu</summary>📄 <a href="741.3%20Responsabilit%C3%A9%20civile%20et%20assurance/741.31%20Ordonnance%20sur%20l%27assurance%20des%20v%C3%A9hicules%20%28OAV%29.md">741.31</a> Ordonnance du 20 novembre 1959 sur l&#x27;assurance des véhicules (OAV)</details> |
