@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [670.95.5](670.95.5%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20B%C3%A2le-Ville%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-BS%29.md) | Arrêté accordant la réciprocité au Canton de Bâle-Ville en matière de droit de mutation | ArMut-BS | 1939-04-28 | 1939-04-28 |
 | [670.95.6](670.95.6%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20Lucerne%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-LU%29.md) | Arrêté accordant la réciprocité au Canton de Lucerne en matière de droit de mutation | ArMut-LU | 1939-06-16 | 1939-06-16 |
 | [670.95.7](670.95.7%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20Zoug%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-ZG%29.md) | Arrêté accordant la réciprocité au Canton de Zoug en matière de droit de mutation | ArMut-ZG | 1950-02-14 | 1950-02-14 |
+| [670.95.8](670.95.8%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20des%20Grisons%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-GR%29.md) | Arrêté accordant la réciprocité au Canton des Grisons en matière de droit de mutation | ArMut-GR | 1957-05-31 | 1957-05-31 |
