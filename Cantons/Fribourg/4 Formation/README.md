@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
+![Actes: 94](https://img.shields.io/badge/Actes-94-A3261F)
 
 ## Domaines
 
@@ -13,5 +13,5 @@
 | [43](43%20Hautes%20Ecoles/) | Hautes Ecoles | <details><summary>19 actes, voir le contenu</summary>📂 <a href="43%20Hautes%20Ecoles/430%20Dispositions%20g%C3%A9n%C3%A9rales/">430</a> Dispositions générales (6)<br>📂 <a href="43%20Hautes%20Ecoles/431%20Universit%C3%A9/">431</a> Université (7)<br>📂 <a href="43%20Hautes%20Ecoles/432%20Hautes%20Ecoles%20sp%C3%A9cialis%C3%A9es/">432</a> Hautes Ecoles spécialisées (2)<br>📂 <a href="43%20Hautes%20Ecoles/435%20Coop%C3%A9ration%20intercantonale/">435</a> Coopération intercantonale (4)</details> |
 | [44](44%20Bourses%20et%20Prets%20de%20Formation/) | Bourses et Prets de Formation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="44%20Bourses%20et%20Prets%20de%20Formation/44.1%20Loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20de%20formation%20%28LBPE%29.md">44.1</a> Loi sur les bourses et prêts de formation</details> |
 | [45](45%20Formation%20des%20Adultes/) | Formation des Adultes | <details><summary>2 actes, voir le contenu</summary>📄 <a href="45%20Formation%20des%20Adultes/45.1%20Loi%20sur%20la%20formation%20des%20adultes%20%28LFAd%29.md">45.1</a> Loi sur la formation des adultes<br>📄 <a href="45%20Formation%20des%20Adultes/45.11%20R%C3%A8glement%20sur%20la%20formation%20des%20adultes%20%28RFAd%29.md">45.11</a> Règlement sur la formation des adultes</details> |
-| [46](46%20Sport/) | Sport | <details><summary>3 actes, voir le contenu</summary>📂 <a href="46%20Sport/460%20Dispositions%20g%C3%A9n%C3%A9rales/">460</a> Dispositions générales (1)<br>📂 <a href="46%20Sport/461%20Education%20physique%20et%20sport%20dans%20les%20%C3%A9coles/">461</a> Education physique et sport dans les écoles (1)<br>📂 <a href="46%20Sport/462%20Mouvement%20Jeunesse%20et%20Sport/">462</a> Mouvement Jeunesse et Sport (1)</details> |
+| [46](46%20Sport/) | Sport | <details><summary>4 actes, voir le contenu</summary>📂 <a href="46%20Sport/460%20Dispositions%20g%C3%A9n%C3%A9rales/">460</a> Dispositions générales (2)<br>📂 <a href="46%20Sport/461%20Education%20physique%20et%20sport%20dans%20les%20%C3%A9coles/">461</a> Education physique et sport dans les écoles (1)<br>📂 <a href="46%20Sport/462%20Mouvement%20Jeunesse%20et%20Sport/">462</a> Mouvement Jeunesse et Sport (1)</details> |
 | [48](48%20Affaires%20Culturelles/) | Affaires Culturelles | <details><summary>14 actes, voir le contenu</summary>📂 <a href="48%20Affaires%20Culturelles/480%20Dispositions%20g%C3%A9n%C3%A9rales/">480</a> Dispositions générales - Promotion des activités culturelles (2)<br>📂 <a href="48%20Affaires%20Culturelles/481%20Institutions%20culturelles%20de%20l%27Etat/">481</a> Institutions culturelles de l&#x27;Etat (7)<br>📂 <a href="48%20Affaires%20Culturelles/482%20Protection%20des%20biens%20culturels/">482</a> Protection des biens culturels (5)</details> |
