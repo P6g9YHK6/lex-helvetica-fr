@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [417.102](417.102%20Arr%C3%AAt%C3%A9%20concernant%20l%27introduction%20de%20l%27enseignement%20de%20l%27%C3%A9ducation%20physique%20et%20du%20sport%20dans%E2%80%A6.md) | Arrêté concernant l'introduction de l'enseignement de l'éducation physique et du sport dans les écoles techniques et professionnelles |  | 1975-10-28 | 1975-10-28 |
 | [417.105](417.105%20R%C3%A8glement%20du%20sport%20scolaire%20facultatif.md) | Règlement du sport scolaire facultatif |  | 1988-01-01 | 1988-01-01 |
 | [417.105.1](417.105.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20suspension%20du%20subventionnement%20du%20sport%20scolaire%20facultatif.md) | Arrêté relatif à la suspension du subventionnement du sport scolaire facultatif |  | 1992-09-16 | 1992-09-16 |
+| [417.105.2](417.105.2%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20participation%20aux%20frais%20des%20cours%20de%20formation%20et%20de%20perfectionnement%E2%80%A6%20%28J%2BS%29.md) | Arrêté relatif à la participation aux frais des cours de formation et de perfectionnement Jeunesse et Sport (J+S) |  | 1992-11-15 | 1992-11-15 |
