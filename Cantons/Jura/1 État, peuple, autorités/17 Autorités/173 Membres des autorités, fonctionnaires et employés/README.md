@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [173.12](173.12%20Loi%20concernant%20le%20statut%20des%20membres%20de%20la%20fonction%20publique%20exer%C3%A7ant%20un%20mandat%20de%20parlementaire%E2%80%A6.md) | Loi concernant le statut des membres de la fonction publique exerçant un mandat de parlementaire fédéral |  | 1990-09-01 | 1990-09-01 |
 | [173.31](173.31%20Ordonnance%20sur%20la%20promesse%20solennelle.md) | Ordonnance sur la promesse solennelle |  | 1983-11-01 | 1983-11-01 |
 | [173.411](173.411%20D%C3%A9cret%20concernant%20le%20traitement%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20de%20la%20R%C3%A9publique%E2%80%A6.md) | Décret concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura |  | 1996-01-01 | 1996-01-01 |
+| [173.411.011](173.411.011%20Arr%C3%AAt%C3%A9%20fixant%20l%E2%80%99%C3%A9chelle%20des%20salaires%20des%20agents%20de%20poursuite%20engag%C3%A9s%20%C3%A0%20salaire%20fixe.md) | Arrêté fixant l’échelle des salaires des agents de poursuite engagés à salaire fixe |  | 1998-01-01 | 1998-01-01 |
 | [173.411.02](173.411.02%20R%C3%A8glement%20concernant%20la%20commission%20d%E2%80%99%C3%A9valuation%20des%20fonctions.md) | Règlement concernant la commission d’évaluation des fonctions |  | 1991-09-24 | 1991-09-24 |
 | [173.411.1](173.411.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20traitement%20des%20membres%20du%20Gouvernement.md) | Arrêté fixant le traitement des membres du Gouvernement |  | 1990-01-01 | 1990-01-01 |
 | [173.411.11](173.411.11%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20horaires%20et%20de%20d%C3%A9placement%20dues%20aux%20anciens%20membres%E2%80%A6.md) | Ordonnance concernant les indemnités horaires et de déplacement dues aux anciens membres du Gouvernement pour l’exécution des mandats qui leur sont confiés |  | 1991-10-01 | 1991-10-01 |
@@ -46,6 +47,7 @@
 | [173.413.196](173.413.196%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1994-01-01 | 1994-01-01 |
 | [173.413.197](173.413.197%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1996-01-01 | 1996-01-01 |
 | [173.413.198](173.413.198%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1997-01-01 | 1997-01-01 |
+| [173.413.199](173.413.199%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1998-01-01 | 1998-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Directives%20concernant%20la%20r%C3%A9tribution%20des%20jeunes%20gens%20et%20des%20jeunes%20filles%20affect%C3%A9s%2C%20durant%20leurs%E2%80%A6.md) | Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien |  | 1981-06-09 | 1981-06-09 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20huissiers%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux huissiers de la République et Canton du Jura |  | 1988-01-01 | 1988-01-01 |
