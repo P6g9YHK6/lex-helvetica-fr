@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.191.01](0.191.01%20Convention%20de%20Vienne%20sur%20les%20relations%20diplomatiques%20%281961%29.md) | Convention de Vienne du 18 avril 1961 sur les relations diplomatiques |  | 1964-04-24 | 2003-03-14 ([RO 2003 2414](https://fedlex.data.admin.ch/eli/oc/2003/347)) |
 | [0.191.022](0.191.022%20Protocole%20de%20signature%20facultative%20%C3%A0%20la%20Convention%20de%20Vienne%20sur%20les%20relations%20consulaires%E2%80%A6%20%281963%29.md) | Protocole de signature facultative du 24 avril 1963 à la Convention de Vienne sur les relations consulaires concernant l'acquisition de la nationalité |  | 1992-07-12 | 2001-02-15 ([RO 2001 467](https://fedlex.data.admin.ch/eli/oc/2001/93)) |
 | [0.191.116.541](0.191.116.541%20Convention%20consulaire%20avec%20le%20Portugal%20%281883%29.md) | Convention consulaire du 27 août 1883 entre la Suisse et le Portugal |  | 1988-01-13 | 1988-01-13 ([RO 10 402](https://fedlex.data.admin.ch/eli/oc/10/443_402_443)) |
 | [0.191.116.631](0.191.116.631%20Trait%C3%A9%20consulaire%20avec%20la%20Roumanie%20%281880%29.md) | Traité consulaire du 14 février 1880 entre la Suisse et la Roumanie |  | 1881-01-31 | 1881-01-31 ([RO 5 263](https://fedlex.data.admin.ch/eli/oc/5/282_263_282)) |
