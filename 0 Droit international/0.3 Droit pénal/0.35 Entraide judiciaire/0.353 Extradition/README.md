@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.353.932.3](0.353.932.3%20Convention%20avec%20le%20Salvador%20sur%20l%27extradition%20r%C3%A9ciproque%20des%20malfaiteurs%20%281883%29.md) | Convention du 30 octobre 1883 entre la Suisse et le Salvador sur l'extradition réciproque des malfaiteurs |  | 1885-07-01 | 1885-07-01 ([RO 7 637](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
+| [0.353.981.8](0.353.981.8%20Trait%C3%A9%20d%27extradition%20avec%20la%20Serbie%20%28Yougoslavie%29%20%28avec%20note%20suisse%29.md) | Traité d'extradition du 28 novembre 1887 entre la Suisse et la Serbie (Yougoslavie) (avec note suisse) |  | 1888-07-05 | 1888-07-05 ([RO 10 619](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
