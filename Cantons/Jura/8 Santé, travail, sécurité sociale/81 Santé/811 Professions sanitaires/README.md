@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [811.214](811.214%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20di%C3%A9t%C3%A9ticienne.md) | Ordonnance concernant l’exercice de la profession de diététicienne |  | 1995-01-01 | 1995-01-01 |
 | [811.216](811.216%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99ergoth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession d’ergothérapeute |  | 1994-01-01 | 1994-01-01 |
 | [811.217](811.217%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99infirmi%C3%A8re%20et%20infirmier.md) | Ordonnance concernant l’exercice de la profession d’infirmière et infirmier |  | 1994-01-01 | 1994-01-01 |
+| [811.218](811.218%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20logop%C3%A9diste.md) | Ordonnance concernant l'exercice de la profession de logopédiste |  | 1996-07-01 | 1996-07-01 |
 | [811.219](811.219%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20d%27opticien.md) | Ordonnance concernant l'exercice de la profession d'opticien |  | 1996-01-01 | 1996-01-01 |
 | [811.220](811.220%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20p%C3%A9dicure-podologue.md) | Ordonnance concernant l’exercice de la profession de pédicure-podologue |  | 1994-01-01 | 1994-01-01 |
 | [811.221](811.221%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20physioth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession de physiothérapeute |  | 1994-01-01 | 1994-01-01 |
