@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
@@ -17,4 +17,3 @@
 | [510.10](510.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27arm%C3%A9e%20et%20l%27administration%20militaire%20%28Loi%20sur%20l%27arm%C3%A9e%2C%20LAAM%29.md) | Loi fédérale du 3 février 1995 sur l'armée et l'administration militaire (Loi sur l'armée, LAAM) | LAAM | 1996-01-01 | 2004-01-01 ([RO 2003 3957](https://fedlex.data.admin.ch/eli/oc/2003/570)) |
 | [510.102](510.102%20Ordonnance%20sur%20l%27escadre%20de%20surveillance%20%28O%20esca%20surv%29.md) | Ordonnance du 29 octobre 2003 sur l'escadre de surveillance (O esca surv) | O esca sur | 2004-01-01 | 2004-01-01 ([RO 2003 3995](https://fedlex.data.admin.ch/eli/oc/2003/579)) |
 | [510.107.0](510.107.0%20R%C3%A8glement%20de%20service%20de%20l%27arm%C3%A9e%20%28RSA%29.md) | Règlement de service de l'armée du 22 juin 1994 (RSA) | RSA | 1995-01-01 | 2004-03-01 ([RO 2004 729](https://fedlex.data.admin.ch/eli/oc/2004/72)) |
-| [510.109](510.109%20Ordonnance%20concernant%20l%27%C3%A9tat-major%20du%20Conseil%20f%C3%A9d%C3%A9ral%20Division%20Presse%20et%20Radio.md) | Ordonnance du 27 novembre 2000 concernant l'état-major du Conseil fédéral Division Presse et Radio |  | 2001-01-01 | 2001-01-01 ([RO 2001 5](https://fedlex.data.admin.ch/eli/oc/2001/2)) |
