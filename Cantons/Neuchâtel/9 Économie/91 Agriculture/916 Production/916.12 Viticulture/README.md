@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [916.120.11](916.120.11%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20et%20le%20fonctionnement%20d%27une%20commission%20de%20d%C3%A9gustation%20des%20vins%E2%80%A6%20%28AOC%29.md) | Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC) |  | 2002-03-01 | 2002-03-01 |
 | [916.120.13](916.120.13%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9finition%20du%20vin%20non%20filtr%C3%A9%20de%20Neuch%C3%A2tel.md) | Arrêté concernant la définition du vin non filtré de Neuchâtel |  | 1995-11-29 | 1995-11-29 |
 | [916.120.3](916.120.3%20Arr%C3%AAt%C3%A9%20relatif%20aux%20r%C3%A8gles%20d%27enc%C3%A9pagement.md) | Arrêté relatif aux règles d'encépagement |  | 1997-04-30 | 1997-04-30 |
 | [916.120.5](916.120.5%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20et%20le%20fonctionnement%20d%27une%20commission%20d%27experts%20en%20mati%C3%A8re%20de%20cadastre%E2%80%A6.md) | Arrêté sur l'organisation et le fonctionnement d'une commission d'experts en matière de cadastre viticole |  | 1999-06-21 | 1999-06-21 |
