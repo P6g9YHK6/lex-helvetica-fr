@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [451.0](451.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>3 actes, voir le contenu</summary>📄 <a href="451.0%20Dispositions%20g%C3%A9n%C3%A9rales/451.01%20Loi%20sur%20l%27encouragement%20des%20activit%C3%A9s%20culturelles%20%28LEAC%29.md">451.01</a> Loi sur l&#x27;encouragement des activités culturelles<br>📄 <a href="451.0%20Dispositions%20g%C3%A9n%C3%A9rales/451.03%20R%C3%A8glement%20du%20fonds%20pour%20l%27encouragement%20des%20activit%C3%A9s%20culturelles%20et%20artistiques.md">451.03</a> Règlement du fonds pour l&#x27;encouragement des activités culturelles et artistiques<br>📄 <a href="451.0%20Dispositions%20g%C3%A9n%C3%A9rales/451.04%20R%C3%A8glement%20concernant%20l%27attribution%20du%20Prix%20de%20litt%C3%A9rature%20du%20canton%20de%20Neuch%C3%A2tel.md">451.04</a> Règlement concernant l&#x27;attribution du Prix de littérature du canton de Neuchâtel</details> |
-| [451.2](451.2%20Musique/) | Musique | <details><summary>1 actes, voir le contenu</summary>📄 <a href="451.2%20Musique/451.20%20Loi%20sur%20le%20Conservatoire%20neuch%C3%A2telois%20%28LFMC%29.md">451.20</a> Loi sur le Conservatoire neuchâtelois</details> |
+| [451.2](451.2%20Musique/) | Musique | <details><summary>2 actes, voir le contenu</summary>📄 <a href="451.2%20Musique/451.20%20Loi%20sur%20le%20Conservatoire%20neuch%C3%A2telois%20%28LFMC%29.md">451.20</a> Loi sur le Conservatoire neuchâtelois<br>📄 <a href="451.2%20Musique/451.201.0%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20et%20%C3%A0%20l%27indice%20horaire%20des%20membres%20de%20la%20direction%E2%80%A6.md">451.201.0</a> Arrêté relatif à la classification des fonctions et à l&#x27;indice horaire des membres de la direction et du personnel enseignant du Conservatoire neuchâtelois</details> |
