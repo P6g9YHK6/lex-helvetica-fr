@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [C 2 05.04](C%202%2005.04%20R%C3%A8glement%20fixant%20l%27%C3%A9molument%20pour%20l%27%C3%A9tablissement%20de%20duplicata%20en%20mati%C3%A8re%20d%27apprentissage%20%28REmDA%29.md) | Règlement fixant l'émolument pour l'établissement de duplicata en matière d'apprentissage | REmDA | 1967-05-25 | 1967-05-25 |
+| [C 2 05.08](C%202%2005.08%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20d%27apprentissage%20de%20viticulteur%20%28RAEV%29.md) | Règlement concernant l'apprentissage et l'examen d'apprentissage de viticulteur | RAEV | 1996-07-11 | 1996-07-11 |
 | [C 2 05.14](C%202%2005.14%20R%C3%A8glement%20provisoire%20concernant%20l%27apprentissage%20et%20l%27examen%E2%80%A6%20%28option%20r%C3%A9glage%2C%20option%20d%C3%A9cottage%2C%20RAEH%29.md) | Règlement provisoire concernant l'apprentissage et l'examen de fin d'apprentissage d'horloger (option réglage, option décottage) | RAEH | 1992-04-16 | 1992-04-16 |
 | [C 2 05.17](C%202%2005.17%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%E2%80%A6%20%28RAEL%29.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de lapidaire en gemmes et pierres précieuses | RAEL | 1989-05-18 | 1989-05-18 |
 | [C 2 05.20](C%202%2005.20%20R%C3%A8glement%20concernant%20l%E2%80%99apprentissage%20de%20la%20profession%20de%20diamantaire%20%28RAdiam%29.md) | Règlement concernant l’apprentissage de la profession de diamantaire | RAdiam | 1964-02-02 | 1964-02-02 |
