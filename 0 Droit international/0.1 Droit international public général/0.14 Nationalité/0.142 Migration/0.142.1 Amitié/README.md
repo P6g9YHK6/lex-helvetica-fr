@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Domaines
 
@@ -26,6 +26,7 @@
 | [0.142.111.722](0.142.111.722%20Convention%20avec%20la%20Belgique%20pour%20r%C3%A9gler%20la%20situation%20de%20la%20Suisse%20au%20Congo%20belge%20%281923%29.md) | Convention du 16 février 1923 entre la Suisse et la Belgique pour régler la situation de la Suisse au Congo belge |  | 1923-09-20 | 1923-09-20 ([RO 39 316](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.631](0.142.112.631%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20Colombie%20%281908%29.md) | Traité d'amitié, d'établissement et de commerce du 14 mars 1908 entre la Suisse et la Colombie |  | 1909-10-02 | 1909-10-02 ([RO 25 617](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
+| [0.142.113.211](0.142.113.211%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27%C3%89gypte%20%281934%29.md) | Traité d'amitié du 7 juin 1934 entre la Suisse et l'Égypte |  | 1935-03-10 | 1935-03-10 ([RO 51 250](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.271](0.142.113.271%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281888%29.md) | Traité d'amitié, d'établissement et de commerce du 22 juin 1888 entre la Suisse et la République de l'Équateur |  | 1889-10-21 | 1889-10-21 ([RO 11 195](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Espagne%20%281879%29.md) | Convention d'établissement du 14 novembre 1879 entre la Suisse et l'Espagne |  | 1880-05-25 | 1880-05-25 ([RO 5 86](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.411](0.142.113.411%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20l%27%C3%89thiopie%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié et de commerce du 24 mai 1933 entre la Suisse et l'Éthiopie (avec prot. fin.) |  | 1934-09-21 | 1934-09-21 ([RO 50 644](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
