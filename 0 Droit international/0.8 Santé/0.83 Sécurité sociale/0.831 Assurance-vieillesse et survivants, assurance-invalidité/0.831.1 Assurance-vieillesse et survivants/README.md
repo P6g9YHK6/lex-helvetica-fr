@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.831.109.136.11](0.831.109.136.11%20Convention%20compl%C3%A9mentaire%20relative%20aux%20assurances%20sociales%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%E2%80%A6%20%281962%29.md) | Convention complémentaire du 24 décembre 1962 relative aux assurances sociales entre la Confédération suisse et la République fédérale d'Allemagne |  | 1963-11-17 | 1963-11-17 ([RO 1963 939](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convention%20avec%20l%27Espagne%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20%28avec%20protocole%20final%20et%20%C3%A9change%20de%20lettres%29%20%281959%29.md) | Convention du 21 septembre 1959 entre la Suisse et l'Espagne sur la sécurité sociale (avec protocole final et échange de lettres) |  | 1960-07-01 | 1970-09-01 ([RO 1960 833](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
+| [0.831.109.349.1](0.831.109.349.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20fran%C3%A7aise%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 3 juillet 1975 entre la Confédération suisse et la République française (avec protocole final) |  | 1976-11-01 | 1976-11-01 ([RO 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
 | [0.831.109.367.1](0.831.109.367.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 21 février 1968 entre la Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec protocole final) |  | 1969-04-01 | 1969-04-01 ([RO 1969 259](https://fedlex.data.admin.ch/eli/oc/1969/252_259_259)) |
 | [0.831.109.372.1](0.831.109.372.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20de%20Gr%C3%A8ce%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 1<sup>er</sup> juin 1973 entre la Confédération Suisse et le Royaume de Grèce (avec protocole final) |  | 1974-12-01 | 1974-12-01 ([RO 1974 1681](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281980%29.md) | Arrangement administratif du 24 octobre 1980 concernant les modalités d'application de la Convention de sécurité sociale du 1<sup>er</sup> juin 1973 entre la Suisse et la Grèce (avec annexes) |  | 1974-12-01 | 1974-12-01 ([RO 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
