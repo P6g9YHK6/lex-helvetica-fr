@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [62](62%20Banque%20cantonale/) | Banque cantonale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="62%20Banque%20cantonale/620.3%20Concordat%20intercantonal%20r%C3%A9primant%20les%20abus%20en%20mati%C3%A8re%20d%27int%C3%A9r%C3%AAt%20conventionnel.md">620.3</a> Concordat intercantonal réprimant les abus en matière d&#x27;intérêt conventionnel</details> |
 | [67](67%20Arrangements%20fiscaux/) | Arrangements fiscaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="67%20Arrangements%20fiscaux/671.1%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%27interdiction%20des%20arrangements%20fiscaux.md">671.1</a> Concordat entre les cantons de la Confédération suisse sur l&#x27;interdiction des arrangements fiscaux</details> |
+| [69](69%20Sel/) | Sel | <details><summary>1 actes, voir le contenu</summary>📄 <a href="69%20Sel/691.1%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse.md">691.1</a> Convention intercantonale sur la vente du sel en Suisse</details> |
