@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.721](0.721%20Police%20des%20eaux%20et%20%C3%A9conomie%20hydraulique/) | Police des eaux et économie hydraulique | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.721%20Police%20des%20eaux%20et%20%C3%A9conomie%20hydraulique/0.721.1%20Correction%20des%20cours%20d%27eau/">0.721.1</a> Correction des cours d&#x27;eau (1)</details> |
+| [0.721](0.721%20Police%20des%20eaux%20et%20%C3%A9conomie%20hydraulique/) | Police des eaux et économie hydraulique | <details><summary>2 actes, voir le contenu</summary>📂 <a href="0.721%20Police%20des%20eaux%20et%20%C3%A9conomie%20hydraulique/0.721.1%20Correction%20des%20cours%20d%27eau/">0.721.1</a> Correction des cours d&#x27;eau (1)<br>📂 <a href="0.721%20Police%20des%20eaux%20et%20%C3%A9conomie%20hydraulique/0.721.8%20Forces%20hydrauliques/">0.721.8</a> Forces hydrauliques (1)</details> |
