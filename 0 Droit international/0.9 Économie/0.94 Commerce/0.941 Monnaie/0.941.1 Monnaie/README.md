@@ -1,0 +1,11 @@
+# 📂 RS 0.941.1: Monnaie
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [0.941.15](0.941.15%20Accords%20g%C3%A9n%C3%A9raux%20d%27emprunt%20du%20Fonds%20mon%C3%A9taire%20international%20de%201962-1983%20%281983%29.md) | Accords généraux d'emprunt du Fonds monétaire international de 1962/1983 (avec annexe et lettre) |  | 1984-04-10 | 1984-04-10 ([RO 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
