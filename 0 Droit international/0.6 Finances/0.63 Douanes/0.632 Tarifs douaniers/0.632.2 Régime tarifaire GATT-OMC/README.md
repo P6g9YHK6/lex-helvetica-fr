@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [0.632.291.361](0.632.291.361%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20r%C3%A9glant%20des%20questions%20douani%C3%A8res%20d%27ordre%20g%C3%A9n%C3%A9ral%20%281958%29.md) | Accord du 21 novembre 1958 entre la Confédération suisse et la République fédérale d'Allemagne réglant des questions douanières d'ordre général |  | 1960-05-01 | 1960-05-01 ([RO 1960 434](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
 | [0.632.291.721](0.632.291.721%20Convention%20tarifaire%20avec%20le%20Benelux%20%281959%29.md) | Convention tarifaire du 21 avril 1959 avec le Benelux |  | 1960-01-01 | 1960-01-01 ([RO 1959 1954](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
 | [0.632.291.722](0.632.291.722%20%C3%89change%20de%20lettres%20concernant%20la%20suppression%20des%20droits%20de%20douane%20%C3%A0%20l%27importation%20au%20Benelux%E2%80%A6%20%281958%29.md) | Échange de lettres du 14 novembre 1958 concernant la suppression des droits de douane à l'importation au Benelux de certaines machines suisses |  | 1960-01-01 | 1960-01-01 ([RO 1959 1966](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
+| [0.632.292.321](0.632.292.321%20%C3%89change%20de%20lettres%20avec%20le%20Canada%20concernant%20l%27exportation%20de%20fromages%20%281979%29.md) | Échange de lettres des 10/11 juillet 1979 entre la Suisse et le Canada concernant l'exportation de fromages |  | 1979-07-11 | 1979-07-11 ([RO 1979 2611](https://fedlex.data.admin.ch/eli/oc/1979/2604_2611_2611)) |
 | [0.632.293.141](0.632.293.141%20Protocole%20avec%20le%20Royaume%20du%20Danemark%20relatif%20aux%20droits%20de%20douane%20%281959%29.md) | Protocole du 28 février 1959 entre la Confédération Suisse et le Royaume du Danemark relatif aux droits de douane |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20des%20concessions%20que%20le%20Gouvernement%20du%20Danemark%20accorde%20au%20Gouvernement%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Gouvernement du Danemark accorde au Gouvernement suisse (avec échange de lettres) |  | 1958-10-31 | 1958-10-31 ([RO 1959 1969](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
 | [0.632.293.321](0.632.293.321%20%C3%89change%20de%20lettres%20avec%20l%27Espagne%20%281962%29.md) | Échange de lettres du 29 octobre 1962 entre la Suisse et l'Espagne |  | 1963-08-28 | 1963-08-28 ([RO 1963 746](https://fedlex.data.admin.ch/eli/oc/1963/752_746_774)) |
