@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [412.112](412.112%20Directives%20relatives%20%C3%A0%20l%27admission%20des%20%C3%A9l%C3%A8ves%20dans%20les%20%C3%A9coles%20moyennes.md) | Directives relatives à l'admission des élèves dans les écoles moyennes |  | 1999-09-09 | 1999-09-09 |
 | [412.113](412.113%20Directives%20concernant%20les%20r%C3%A9orientations%20et%20les%20passerelles%20dans%20les%20%C3%A9coles%20moyennes.md) | Directives concernant les réorientations et les passerelles dans les écoles moyennes |  | 2000-06-05 | 2000-06-05 |
 | [412.214](412.214%20Directives%20concernant%20la%20formation%20des%20%C3%A9l%C3%A8ves%20artistes%20ou%20sportifs%20prometteurs%20ou%20reconnus%20de%20haut%E2%80%A6.md) | Directives concernant la formation des élèves artistes ou sportifs prometteurs ou reconnus de haut niveau dans les écoles des niveaux secondaires I et II |  | 2001-05-05 | 2001-05-05 |
+| [412.292](412.292%20Convention%20de%20collaboration%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20dans%20le%20but%E2%80%A6.md) | Convention de collaboration entre le canton de Berne et la République et Canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-05-08 | 2001-05-08 |
 | [412.311.1](412.311.1%20R%C3%A8glement%20concernant%20l%E2%80%99organisation%20des%20%C3%A9tudes%20au%20Lyc%C3%A9e%20cantonal.md) | Règlement concernant l’organisation des études au Lycée cantonal |  | 2000-08-01 | 2000-08-01 |
 | [412.350](412.350%20R%C3%A8glement%20sur%20la%20reconnaissance%20des%20certificats%20de%20maturit%C3%A9%20gymnasiale%20%28RRM%29.md) | Règlement sur la reconnaissance des certificats de maturité gymnasiale | RRM | 1995-08-01 | 1995-08-01 |
 | [412.351](412.351%20Ordonnance%20concernant%20les%20examens%20ordinaires%20de%20la%20maturit%C3%A9%20gymnasiale%20dans%20les%20lyc%C3%A9es%E2%80%A6.md) | Ordonnance concernant les examens ordinaires de la maturité gymnasiale dans les lycées de la République et Canton du Jura |  | 2001-01-01 | 2001-01-01 |
