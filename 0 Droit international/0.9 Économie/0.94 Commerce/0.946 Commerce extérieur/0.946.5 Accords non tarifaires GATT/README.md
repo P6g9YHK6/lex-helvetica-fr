@@ -1,0 +1,11 @@
+# 📂 RS 0.946.5: Accords non tarifaires GATT
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [0.946.523.21](0.946.523.21%20Accord%20avec%20le%20Canada%20sur%20la%20reconnaissance%20mutuelle%20d%27%C3%A9valuations%20de%20la%20conformit%C3%A9%20%281998%29.md) | Accord du 3 décembre 1998 entre la Confédération suisse et le Canada sur la reconnaissance mutuelle d'évaluations de la conformité (avec annexes sectorielles) |  | 1999-05-01 | 1999-05-01 ([RO 2001 2898](https://fedlex.data.admin.ch/eli/oc/2001/435)) |
