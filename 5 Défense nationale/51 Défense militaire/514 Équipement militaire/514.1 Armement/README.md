@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [514.10](514.10%20Ordonnance%20concernant%20l%27%C3%A9quipement%20personnel%20%28OEPers%29%20%281995%29.md) | Ordonnance du 25 octobre 1995 concernant l'équipement personnel (OEPers) | OEPers | 1996-01-01 | 2002-01-01 ([RO 2002 8](https://fedlex.data.admin.ch/eli/oc/2002/2)) |
+| [514.10](514.10%20Ordonnance%20concernant%20l%27%C3%A9quipement%20personnel%20des%20militaires%20%28OEPM%29%20%282003%29.md) | Ordonnance du 5 décembre 2003 concernant l'équipement personnel des militaires (OEPM) | OEPM | 2004-01-01 | 2004-01-01 ([RO 2003 5137](https://fedlex.data.admin.ch/eli/oc/2003/755)) |
 | [514.101](514.101%20Ordonnance%20du%20DDPS%20concernant%20l%27%C3%A9quipement%20personnel%20%28OEPers-DDPS%29%20%281995%29.md) | Ordonnance du DDPS du 31 octobre 1995 concernant l'équipement personnel (OEPers-DDPS) | OEPers-DDPS | 1996-01-01 | 2002-01-01 ([RO 2001 3335](https://fedlex.data.admin.ch/eli/oc/2001/500)) |
