@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [0.351.2](0.351.2%20Conv/) | Conv. européenne dans le domaine de l'information sur le droit étranger | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.351.2%20Conv/0.351.21%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20europ%C3%A9enne%20dans%20le%20domaine%20de%20l%27information%20sur%20le%20droit%E2%80%A6%20%281978%29.md">0.351.21</a> Protocole additionnel du 15 mars 1978 à la Convention européenne dans le domaine de l&#x27;information sur le droit étranger</details> |
 
 ## Actes
 
