@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.353.917.21](0.353.917.21%20%C3%89change%20de%20notes%20concernant%20l%27application%20du%20trait%C3%A9%20belgo-suisse%20d%27extradition%20au%20Congo%20belge%E2%80%A6%20%281938%29.md) | Échange de notes des 13/14 mai 1938 concernant l'application du traité belgo-suisse d'extradition au Congo belge et aux territoires du Ruanda-Urundi |  | 1938-08-13 | 1938-08-13 ([RO 54 378](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
+| [0.353.928.9](0.353.928.9%20%C3%89change%20de%20notes%20concernant%20l%27application%20avec%20la%20C%C3%B4te%20d%27Ivoire%20du%20Trait%C3%A9%20conclu%20avec%20la%20France%E2%80%A6%20%281988%29.md) | Échange de notes des 24 mai/6 juin 1988 concernant l'application entre la Suisse et la Côte d'Ivoire du Traité du 9 juillet 1869 conclu entre la Suisse et la France sur l'extradition réciproque des malfaiteurs |  | 1960-08-07 | 1960-08-07 ([RO 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
 | [0.353.932.3](0.353.932.3%20Convention%20avec%20le%20Salvador%20sur%20l%27extradition%20r%C3%A9ciproque%20des%20malfaiteurs%20%281883%29.md) | Convention du 30 octobre 1883 entre la Suisse et le Salvador sur l'extradition réciproque des malfaiteurs |  | 1885-07-01 | 1885-07-01 ([RO 7 637](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
 | [0.353.932.7](0.353.932.7%20Arrangement%20provisoire%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20sur%20l%27extradition%20des%20malfaiteurs%E2%80%A6%20%281888%29.md) | Arrangement provisoire du 22 juin 1888 entre la Suisse et la République de l'Équateur sur l'extradition des malfaiteurs et l'exécution des commissions rogatoires |  | 1889-10-21 | 1889-10-21 ([RO 11 201](https://fedlex.data.admin.ch/eli/oc/11/219_201_219)) |
 | [0.353.936.72](0.353.936.72%20%C3%89change%20de%20notes%20concernant%20l%27application%20du%20trait%C3%A9%20anglo-suisse%20d%27extradition%20aux%20protectorats%E2%80%A6%20%281909%29.md) | Échange de notes des 17/23 août 1909 concernant l'application du traité anglo-suisse d'extradition aux protectorats britanniques en Afrique |  | 1909-08-23 | 1909-08-23 ([RO 12 137](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
