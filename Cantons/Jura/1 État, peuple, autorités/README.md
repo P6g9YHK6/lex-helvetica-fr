@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [11](11%20Trait%C3%A9s%2C%20concordats%20et%20conventions/) | Traités, concordats et conventions | <details><summary>1 actes, voir le contenu</summary>📄 <a href="11%20Trait%C3%A9s%2C%20concordats%20et%20conventions/111.1%20Loi%20sur%20l%E2%80%99approbation%20des%20trait%C3%A9s%2C%20concordats%20et%20autres%20conventions.md">111.1</a> Loi sur l’approbation des traités, concordats et autres conventions</details> |
 | [13](13%20Population%20et%20territoire/) | Population et territoire | <details><summary>2 actes, voir le contenu</summary>📂 <a href="13%20Population%20et%20territoire/132%20Territoire%20cantonal/">132</a> Territoire cantonal (2)</details> |
 | [14](14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/) | Droit de cité, établissement, séjour | <details><summary>7 actes, voir le contenu</summary>📂 <a href="14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/141%20Droit%20de%20cit%C3%A9/">141</a> Droit de cité (2)<br>📂 <a href="14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/142%20Etablissement%20et%20s%C3%A9jour/">142</a> Etablissement et séjour (4)<br>📂 <a href="14%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/143%20Papiers%20d%27identit%C3%A9%2C%20l%C3%A9galisation%20des%20signatures/">143</a> Papiers d&#x27;identité, légalisation des signatures (1)</details> |
 | [17](17%20Autorit%C3%A9s/) | Autorités | <details><summary>11 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s/170%20Dispositions%20g%C3%A9n%C3%A9rales/">170</a> Dispositions générales (3)<br>📂 <a href="17%20Autorit%C3%A9s/173%20Membres%20des%20autorit%C3%A9s%2C%20fonctionnaires%20et%20employ%C3%A9s/">173</a> Membres des autorités, fonctionnaires et employés (5)<br>📂 <a href="17%20Autorit%C3%A9s/176%20Emoluments/">176</a> Emoluments (3)</details> |
