@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [41](41%20%C3%89glise/) | Église | <details><summary>5 actes, voir le contenu</summary>📂 <a href="41%20%C3%89glise/410%20Organisation/">410</a> Organisation (4)<br>📂 <a href="41%20%C3%89glise/411%20Paroisses/">411</a> Paroisses (1)</details> |
+| [41](41%20%C3%89glise/) | Église | <details><summary>6 actes, voir le contenu</summary>📂 <a href="41%20%C3%89glise/410%20Organisation/">410</a> Organisation (5)<br>📂 <a href="41%20%C3%89glise/411%20Paroisses/">411</a> Paroisses (1)</details> |
 | [43](43%20%C3%89ducation%20et%20sciences/) | Éducation et sciences | <details><summary>1 actes, voir le contenu</summary>📂 <a href="43%20%C3%89ducation%20et%20sciences/438%20Subventions%20de%20l%27%C3%89tat%2C%20subsides%20de%20formation%20et%20fondations/">438</a> Subventions de l&#x27;État, subsides de formation et fondations (1)</details> |
