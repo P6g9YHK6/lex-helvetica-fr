@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [842.1.1](842.1.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28LALAMal%29.md) | Loi d’application de la loi fédérale sur l’assurance-maladie | LALAMal | 1997-01-01 | 2000-01-01 ([FR BL/AGS 1999 f 286 / d 290](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10085/pdf_file)) |
+| [842.1.1](842.1.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28LALAMal%29.md) | Loi d’application de la loi fédérale sur l’assurance-maladie | LALAMal | 1997-01-01 | 2002-01-01 ([FR BL/AGS 2001 f 136 / d 138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9579/pdf_file)) |
 | [842.1.12](842.1.12%20Convention%20d%27application%20de%20la%20loi%20sur%20l%27assurance-maladie.md) | Convention d'application de la loi sur l'assurance-maladie |  | 1984-01-01 | 1984-01-01 |
 | [842.1.121](842.1.121%20Avenant%20I%20%C3%A0%20la%20convention%20sur%20l%27assurance-maladie%20%28affili%C3%A9s%20d%27office%29.md) | Avenant I à la convention sur l'assurance-maladie (affiliés d'office) |  | 1985-11-01 | 1985-11-01 |
 | [842.1.18](842.1.18%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20cadre%20m%C3%A9dical.md) | Arrêté fixant le tarif cadre médical |  | 1998-01-01 | 1998-01-01 ([FR BL/AGS 1998 f 177 / d 176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9935/pdf_file)) |
