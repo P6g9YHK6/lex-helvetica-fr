@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 60](https://img.shields.io/badge/Actes-60-A3261F)
+![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
 
 ## Actes
 
@@ -64,6 +64,7 @@
 | [821.128.10](821.128.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20les%20caisses-maladie%20et%20l%27H%C3%B4pital%20de%20l%27Ile%20%C3%A0%20Berne.md) | Arrêté approuvant la convention entre les caisses-maladie et l'Hôpital de l'Ile à Berne |  | 1993-07-01 | 1993-07-01 |
 | [821.128.100](821.128.100%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20entre%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel%20et%20l%27H%C3%B4pital%20de%20l%27Ile%20%C3%A0%20Berne.md) | Arrêté approuvant l'accord entre la République et Canton de Neuchâtel et l'Hôpital de l'Ile à Berne |  | 1998-02-18 | 1998-02-18 |
 | [821.128.11](821.128.11%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20pour%20les%20hospitalisations%20des%20ressortissants%20des%20cantons%20signataires%E2%80%A6.md) | Arrêté fixant le tarif pour les hospitalisations des ressortissants des cantons signataires à la convention-cadre intercantonale instaurant des principes généraux concernant le calcul des rémunérations pour un séjour hospitalier hors canton lors de l'application de l'article 41, alinéa 3, LAMal |  | 1999-01-01 | 1999-01-01 |
+| [821.128.13](821.128.13%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20intercantonale%20d%27hospitalisation%20hors%20canton%20conclue%E2%80%A6.md) | Arrêté approuvant la convention intercantonale d'hospitalisation hors canton conclue entre les cantons de Fribourg, Genève, Jura, Neuchâtel, Tessin, Valais et Vaud |  | 2001-11-07 | 2001-11-07 |
 | [821.128.20](821.128.20%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20l%27Association%20neuch%C3%A2teloise%20des%20%C3%A9tablissements%20pour%20malades%E2%80%A6.md) | Arrêté approuvant la convention du 18 mars 1980 entre l'Association neuchâteloise des établissements pour malades et la Fédération cantonale neuchâteloise des sociétés de secours mutuels concernant l'hospitalisation dans les hôpitaux neuchâtelois des assurés des caisses-maladie, domiciliés en Suisse mais hors du canton |  | 1980-01-01 | 1980-01-01 |
 | [821.128.21](821.128.21%20Arr%C3%AAt%C3%A9%20approuvant%20les%20tarifs%20concernant%20l%27hospitalisation%20dans%E2%80%A6%20%28convenance%20personnelle%29.md) | Arrêté approuvant les tarifs concernant l'hospitalisation dans les établissements neuchâtelois des assurés des caisses-maladie domiciliés hors canton (convenance personnelle) |  | 1997-04-02 | 1997-04-02 |
 | [821.128.22](821.128.22%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%2013%20%C3%A0%20la%20convention%20d%27hospitalisation%20dans%E2%80%A6%20%28convenance%20personnelle%29.md) | Arrêté approuvant l'avenant N° 13 à la convention d'hospitalisation dans les établissements neuchâtelois des assurés des caisses-maladie domiciliés hors canton (convenance personnelle) |  | 1992-03-02 | 1992-03-02 |
