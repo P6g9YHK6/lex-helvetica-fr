@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
 | [D 3 40](D%203%2040%20Loi%20sur%20les%20mutations%20au%20registre%20foncier%20%28LMRF%29.md) | Loi sur les mutations au registre foncier | LMRF | 1959-01-04 | 1959-01-04 |
+| [D 3 45.01](D%203%2045.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20par%20l%27%C3%A9conomie%20priv%C3%A9e%20%28RRCEP%29.md) | Règlement d'exécution de la loi sur la constitution de réserves de crise par l'économie privée | RRCEP | 1994-01-01 | 1994-01-01 |
 | [D 3 60](D%203%2060%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%E2%80%99interdiction%20des%20arrangements%E2%80%A6%20%28CIAF%29.md) | Concordat entre les cantons de la Confédération suisse sur l’interdiction des arrangements fiscaux | CIAF | 1960-01-08 | 1960-01-08 |
 | [D 3 60.0](D%203%2060.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%2C%20au%20nom%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%E2%80%A6%20%28L-CIAF%29.md) | Loi autorisant le Conseil d'Etat à adhérer, au nom de la République et canton de Genève, au concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | L-CIAF | 1959-11-27 | 1959-11-27 |
 | [D 3 65](D%203%2065%20Concordat%20sur%20l%27entraide%20judiciaire%20pour%20l%27ex%C3%A9cution%20des%20pr%C3%A9tentions%20de%20droit%20public%20%28CEJDP%29.md) | Concordat sur l'entraide judiciaire pour l'exécution des prétentions de droit public | CEJDP | 1977-03-28 | 1977-03-28 |
