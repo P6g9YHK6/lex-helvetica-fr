@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Domaines
 
@@ -42,3 +42,4 @@
 | [0.353.973.2](0.353.973.2%20%C3%89change%20de%20notes%20concernant%20le%20maintien%20en%20vigueur%20avec%20la%20Tanzanie%20du%20trait%C3%A9%20anglo-suisse%E2%80%A6%20%281967%29.md) | Échange de notes des 25 août/28 septembre 1967 concernant le maintien en vigueur entre la Suisse et la Tanzanie du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1963-12-09 | 1963-12-09 ([RO 1968 169](https://fedlex.data.admin.ch/eli/oc/1968/163_169_171)) |
 | [0.353.977.6](0.353.977.6%20Trait%C3%A9%20d%27extradition%20avec%20la%20R%C3%A9publique%20de%20l%27Uruguay%20%281923%29.md) | Traité d'extradition du 27 février 1923 entre la Suisse et la République de l'Uruguay |  | 1927-07-15 | 1927-07-15 ([RO 43 135](https://fedlex.data.admin.ch/eli/oc/43/127_135_132)) |
 | [0.353.981.8](0.353.981.8%20Trait%C3%A9%20d%27extradition%20avec%20la%20Serbie%20%28Yougoslavie%29%20%28avec%20note%20suisse%29.md) | Traité d'extradition du 28 novembre 1887 entre la Suisse et la Serbie (Yougoslavie) (avec note suisse) |  | 1888-07-05 | 1888-07-05 ([RO 10 619](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
+| [0.353.982.3](0.353.982.3%20Note%20de%20la%20Zambie%20concernant%20l%27application%20%C3%A0%20la%20Zambie%20du%20Trait%C3%A9%20d%27extradition%E2%80%A6%20%281994%29.md) | Note de la Zambie du 31 janvier 1994 concernant l'application à la Zambie du Traité d'extradition du 26 novembre 1880 et de la Convention additionnelle du 19 décembre 1934 entre la Suisse et la Grande-Bretagne |  | 1994-01-31 | 1994-01-31 ([RO 1994 1119](https://fedlex.data.admin.ch/eli/oc/1994/1119_1119_1119)) |
