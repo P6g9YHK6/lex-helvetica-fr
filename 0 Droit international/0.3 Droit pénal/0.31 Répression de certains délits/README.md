@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [0.311.33](0.311.33%20Convention%20internationale%20pour%20la%20suppression%20de%20la%20traite%20des%20femmes%20et%20des%20enfants%20%28avec%20acte%20final%29.md) | Convention internationale du 30 septembre 1921 pour la suppression de la traite des femmes et des enfants (avec acte final) |  | 1926-02-01 | 2002-01-10 ([RO 2002 466](https://fedlex.data.admin.ch/eli/oc/2002/108)) |
 | [0.311.41](0.311.41%20Arrangement%20relatif%20%C3%A0%20la%20r%C3%A9pression%20de%20la%20circulation%20des%20publications%20obsc%C3%A8nes%20%281910%29.md) | Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes |  | 1911-09-15 | 2002-04-11 ([RO 2002 2728](https://fedlex.data.admin.ch/eli/oc/2002/398)) |
 | [0.311.42](0.311.42%20Convention%20internationale%20pour%20la%20r%C3%A9pression%20de%20la%20circulation%20et%20du%20trafic%E2%80%A6%20%28avec%20acte%20final%29.md) | Convention internationale du 12 septembre 1923 pour la répression de la circulation et du trafic des publications obscènes (avec acte final) |  | 1926-02-01 | 2002-05-14 ([RO 2002 2729](https://fedlex.data.admin.ch/eli/oc/2002/399)) |
+| [0.311.53](0.311.53%20Convention%20relative%20au%20blanchiment%2C%20au%20d%C3%A9pistage%2C%20%C3%A0%20la%20saisie%20et%20%C3%A0%20la%20confiscation%20des%20produits%E2%80%A6%20%281990%29.md) | Convention du 8 novembre 1990 relative au blanchiment, au dépistage, à la saisie et à la confiscation des produits du crime |  | 1993-09-01 | 2002-11-20 ([RO 2003 1508](https://fedlex.data.admin.ch/eli/oc/2003/241)) |
 | [0.312.1](0.312.1%20Statut%20de%20Rome%20de%20la%20Cour%20p%C3%A9nale%20internationale%20%281998%29.md) | Statut de Rome de la Cour pénale internationale du 17 juillet 1998 |  | 2002-07-01 | 2002-07-01 ([RO 2002 3743](https://fedlex.data.admin.ch/eli/oc/2002/586)) |
