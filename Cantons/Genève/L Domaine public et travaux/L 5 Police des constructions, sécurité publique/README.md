@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [L 5 05.03](L%205%2005.03%20R%C3%A8glement%20sur%20les%20chantiers%20%28RChant%29.md) | Règlement sur les chantiers | RChant | 2002-09-12 | 2002-09-12 |
 | [L 5 05.06](L%205%2005.06%20R%C3%A8glement%20concernant%20l%27accessibilit%C3%A9%20des%20constructions%20et%20installations%20diverses%20%28RACI%29.md) | Règlement concernant l'accessibilité des constructions et installations diverses | RACI | 1994-01-01 | 1994-01-01 |
 | [L 5 05.16](L%205%2005.16%20R%C3%A8glement%20concernant%20les%20mesures%20de%20pr%C3%A9servation%20et%20de%20lutte%20contre%20l%E2%80%99incendie%20ainsi%20que%E2%80%A6%20%28RMPLI%29.md) | Règlement concernant les mesures de préservation et de lutte contre l’incendie ainsi que l’emploi de certains objets | RMPLI | 1994-01-01 | 1994-01-01 |
 | [L 5 05.20](L%205%2005.20%20R%C3%A8glement%20sur%20les%20campings%20%28RCamp%29.md) | Règlement sur les campings | RCamp | 1988-06-30 | 1988-06-30 |
