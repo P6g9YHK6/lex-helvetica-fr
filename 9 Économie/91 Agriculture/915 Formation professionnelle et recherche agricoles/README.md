@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [915.1](915.1%20Ordonnance%20sur%20la%20formation%20professionnelle%20agricole%20%28OFPA%29%20%281993%29.md) | Ordonnance du 13 décembre 1993 sur la formation professionnelle agricole (OFPA) | OFPA | 1994-01-01 | 1999-01-01 ([RO 1999 303](https://fedlex.data.admin.ch/eli/oc/1999/35)) |
+| [915.1](915.1%20Ordonnance%20sur%20la%20vulgarisation%20agricole%20et%20la%20vulgarisation%E2%80%A6%20%28Ordonnance%20sur%20la%20vulgarisation%20agricole%29%20%282003%29.md) | Ordonnance du 26 novembre 2003 sur la vulgarisation agricole et la vulgarisation en économie familiale rurale (Ordonnance sur la vulgarisation agricole) |  | 2004-01-01 | 2004-01-01 ([RO 2003 4893](https://fedlex.data.admin.ch/eli/oc/2003/721)) |
