@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [822.30](822.30%20R%C3%A8glement%20de%20la%20Caisse%20cantonale%20de%20compensation.md) | Règlement de la Caisse cantonale de compensation |  | 1980-06-27 | 1980-06-27 |
 | [822.31](822.31%20R%C3%A8glement%20de%20la%20Caisse%20cantonale%20de%20compensation%20pour%20allocations%20familiales.md) | Règlement de la Caisse cantonale de compensation pour allocations familiales |  | 1988-12-21 | 1988-12-21 |
+| [822.312](822.312%20Arr%C3%AAt%C3%A9%20fixant%20le%20taux%20des%20contributions%20des%20membres%20de%20la%20Caisse%20cantonale%20de%20compensation%20pour%E2%80%A6.md) | Arrêté fixant le taux des contributions des membres de la Caisse cantonale de compensation pour allocations familiales |  | 2001-07-01 | 2001-07-01 |
 | [822.32](822.32%20Arr%C3%AAt%C3%A9%20allouant%20une%20indemnit%C3%A9%20aux%20communes%20pour%20la%20gestion%20de%20leur%20agence%20AVS.md) | Arrêté allouant une indemnité aux communes pour la gestion de leur agence AVS |  | 1993-01-01 | 1993-01-01 |
