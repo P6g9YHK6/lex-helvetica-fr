@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -14,5 +14,6 @@
 | [122.70.17](122.70.17%20Ordonnance%20relative%20%C3%A0%20la%20surveillance%20de%20l%E2%80%99utilisation%20d%E2%80%99Internet%20par%20le%20personnel%20de%20l%E2%80%99Etat.md) | Ordonnance relative à la surveillance de l’utilisation d’Internet par le personnel de l’Etat |  | 2002-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.70.22](122.70.22%20R%C3%A8glement%20sur%20les%20voies%20de%20droit%20relatives%20aux%20qualifications%20p%C3%A9riodiques%20du%20personnel%20de%20l%27Etat.md) | Règlement sur les voies de droit relatives aux qualifications périodiques du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
 | [122.70.43](122.70.43%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27engagement%20de%20personnes%20invalides%20%28ORPS%29.md) | Arrêté relatif à l'engagement de personnes invalides | ORPS | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.70.72](122.70.72%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99adoption%20de%20mesures%20favorisant%20la%20cr%C3%A9ation%20de%20places%20de%20stages%20dans%E2%80%A6.md) | Ordonnance relative à l’adoption de mesures favorisant la création de places de stages dans l’administration cantonale et l’intégration des jeunes demandeurs d’emploi dans le monde du travail |  | 2005-02-01 | 2005-02-01 ([FR 2005_007](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1923/pdf_file)) |
 | [122.70.81](122.70.81%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99encouragement%20%C3%A0%20la%20prise%20de%20la%20retraite%20du%20personnel%20de%20l%E2%80%99Etat%20pour%E2%80%A6.md) | Ordonnance relative à l’encouragement à la prise de la retraite du personnel de l’Etat pour les années 2004, 2005 et 2006 |  | 2004-01-01 | 2004-01-01 |
 | [122.70.82](122.70.82%20Arr%C3%AAt%C3%A9%20concernant%20le%20subventionnement%20de%20programmes%20d%27encouragement%20%C3%A0%20la%20prise%20de%20la%20retraite%20dans%E2%80%A6.md) | Arrêté concernant le subventionnement de programmes d'encouragement à la prise de la retraite dans les institutions subventionnées par l'Etat |  | 2003-01-01 | 2003-01-01 |
