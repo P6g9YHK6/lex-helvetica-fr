@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [0.353.961.8](0.353.961.8%20%C3%89change%20de%20notes%20concernant%20le%20maintien%20en%20vigueur%20avec%20l%27Ouganda%20du%20trait%C3%A9%20anglo-suisse%E2%80%A6%20%281965%29.md) | Échange de notes des 14 janvier/21 septembre 1965 concernant le maintien en vigueur entre la Suisse et l'Ouganda du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1965-01-01 | 1965-01-01 ([RO 1966 957](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
 | [0.353.962.3](0.353.962.3%20%C3%89change%20de%20notes-28%20novembre%201955%20concernant%20le%20maintien%20en%20vigueur%20avec%20le%20Pakistan%20du%20trait%C3%A9%E2%80%A6%20%281955%29.md) | Échange de notes des 11 décembre 1954/28 novembre 1955 concernant le maintien en vigueur entre la Suisse et le Pakistan du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1955-11-28 | 1955-11-28 ([RO 1955 1168](https://fedlex.data.admin.ch/eli/oc/1955/1146_1168_1176)) |
 | [0.353.963.2](0.353.963.2%20Convention%20d%27extradition%20avec%20le%20Paraguay%20%281906%29.md) | Convention d'extradition du 30 juin 1906 entre la Suisse et le Paraguay |  | 1907-10-26 | 1907-10-26 ([RO 23 676](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
+| [0.353.966.7](0.353.966.7%20%C3%89change%20de%20notes%20concernant%20l%27application%2C%20avec%20la%20R%C3%A9publique%20rwandaise%2C%20de%20la%20Convention%E2%80%A6%20%281971%29.md) | Échange de notes des 22/30 juin 1971 concernant l'application, entre la Suisse et la République rwandaise, de la Convention du 13 mai 1874 conclue entre la Suisse et la Belgique sur l'extradition réciproque des malfaiteurs, modifiée par la Convention du 11 septembre 1882 |  | 1971-06-30 | 1971-06-30 ([RO 1971 1818](https://fedlex.data.admin.ch/eli/oc/1971/1813_1818_1818)) |
 | [0.353.973.2](0.353.973.2%20%C3%89change%20de%20notes%20concernant%20le%20maintien%20en%20vigueur%20avec%20la%20Tanzanie%20du%20trait%C3%A9%20anglo-suisse%E2%80%A6%20%281967%29.md) | Échange de notes des 25 août/28 septembre 1967 concernant le maintien en vigueur entre la Suisse et la Tanzanie du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1963-12-09 | 1963-12-09 ([RO 1968 169](https://fedlex.data.admin.ch/eli/oc/1968/163_169_171)) |
 | [0.353.977.6](0.353.977.6%20Trait%C3%A9%20d%27extradition%20avec%20la%20R%C3%A9publique%20de%20l%27Uruguay%20%281923%29.md) | Traité d'extradition du 27 février 1923 entre la Suisse et la République de l'Uruguay |  | 1927-07-15 | 1927-07-15 ([RO 43 135](https://fedlex.data.admin.ch/eli/oc/43/127_135_132)) |
 | [0.353.981.8](0.353.981.8%20Trait%C3%A9%20d%27extradition%20avec%20la%20Serbie%20%28Yougoslavie%29%20%28avec%20note%20suisse%29.md) | Traité d'extradition du 28 novembre 1887 entre la Suisse et la Serbie (Yougoslavie) (avec note suisse) |  | 1888-07-05 | 1888-07-05 ([RO 10 619](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
