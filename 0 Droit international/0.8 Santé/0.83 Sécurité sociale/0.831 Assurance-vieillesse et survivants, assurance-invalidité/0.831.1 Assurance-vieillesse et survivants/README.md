@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [0.831.109.232.22](0.831.109.232.22%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20l%27Entente%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281994%29.md) | Arrangement administratif du 25 février 1994 concernant les modalités d'application de l'Entente de sécurité sociale entre la Confédération suisse et le Québec |  | 1995-10-01 | 1995-10-01 ([RO 1995 4311](https://fedlex.data.admin.ch/eli/oc/1995/4311_4311_4311)) |
 | [0.831.109.258.1](0.831.109.258.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Chypre%20%281995%29.md) | Convention de sécurité sociale du 30 mai 1995 entre la Confédération suisse et la République de Chypre |  | 1997-01-01 | 1997-01-01 ([RO 1997 1458](https://fedlex.data.admin.ch/eli/oc/1997/1458_1458_1458)) |
 | [0.831.109.258.12](0.831.109.258.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281998%29.md) | Arrangement administratif du 20 mai 1998 concernant les modalités d'application de la Convention de sécurité sociale du 30 mai 1995 entre la Confédération suisse et la République de Chypre |  | 1997-01-01 | 1997-01-01 ([RO 2001 2537](https://fedlex.data.admin.ch/eli/oc/2001/376)) |
+| [0.831.109.291.12](0.831.109.291.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281997%29.md) | Arrangement administratif du 24 novembre 1997 concernant les modalités d'application de la Convention de sécurité sociale du 9 avril 1996 entre la Confédération suisse et la République de Croatie |  | 1998-01-01 | 1998-01-01 ([RO 1998 2173](https://fedlex.data.admin.ch/eli/oc/1998/2173_2173_2172)) |
 | [0.831.109.314.1](0.831.109.314.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20du%20Danemark%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 5 janvier 1983 entre la Confédération suisse et le Royaume du Danemark (avec protocole final) |  | 1983-12-01 | 1997-12-01 ([RO 1983 1552](https://fedlex.data.admin.ch/eli/oc/1983/1552_1552_1552)) |
 | [0.831.109.314.111](0.831.109.314.111%20Premier%20avenant%20%C3%A0%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20conclue%20le%205%20janvier%201983%20avec%20le%20Royaume%E2%80%A6%20%281985%29.md) | Premier avenant du 18 septembre 1985 à la Convention de sécurité sociale conclue le 5 janvier 1983 entre la Confédération suisse et le Royaume du Danemark |  | 1986-10-01 | 1997-12-01 ([RO 1986 1502](https://fedlex.data.admin.ch/eli/oc/1986/1502_1502_1502)) |
 | [0.831.109.314.112](0.831.109.314.112%20Deuxi%C3%A8me%20avenant%20%C3%A0%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20conclue%20le%205%20janvier%201983%20avec%20le%20Royaume%E2%80%A6%20%281996%29.md) | Deuxième avenant du 11 avril 1996 à la Convention de sécurité sociale conclue le 5 janvier 1983 entre la Confédération suisse et le Royaume du Danemark |  | 1997-12-01 | 1997-12-01 ([RO 2000 2592](https://fedlex.data.admin.ch/eli/oc/2000/413)) |
