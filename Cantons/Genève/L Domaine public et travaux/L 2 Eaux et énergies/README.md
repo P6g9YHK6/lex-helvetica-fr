@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [L 2 15](L%202%2015%20Acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%20de%20l%E2%80%99%C3%A9coulement%20des%20eaux%E2%80%A6%20%28AICRL%29.md) | Acte intercantonal concernant la correction et la régularisation de l’écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | AICRL | 1985-12-16 | 1985-12-16 |
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
