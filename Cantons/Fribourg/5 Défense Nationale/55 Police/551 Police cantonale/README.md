@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 1998-12-01 ([FR BL/AGS 1997 f 376 / d 383](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10111/pdf_file)) |
+| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 2002-01-01 ([FR BL/AGS 1999 f 314 / d 319](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10153/pdf_file)) |
 | [551.21](551.21%20D%C3%A9cret%20fixant%20l%E2%80%99effectif%20des%20agents%20de%20la%20Police%20cantonale.md) | Décret fixant l’effectif des agents de la Police cantonale |  | 1996-07-01 | 2000-03-28 |
 | [551.23](551.23%20Arr%C3%AAt%C3%A9%20sur%20les%20agents%20auxiliaires%20de%20la%20Police%20cantonale.md) | Arrêté sur les agents auxiliaires de la Police cantonale |  | 1996-07-01 | 1996-07-01 |
 | [551.24](551.24%20R%C3%A8glement%20concernant%20l%27habillement%2C%20l%27%C3%A9quipement%20et%20l%27armement%20des%20agents%20de%20la%20Police%20cantonale.md) | Règlement concernant l'habillement, l'équipement et l'armement des agents de la Police cantonale |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
