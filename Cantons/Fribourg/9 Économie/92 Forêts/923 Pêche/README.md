@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 1979-11-01 ([FR BL/AGS 1979 f 76 / d 78](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11089/pdf_file)) |
-| [923.4](923.4%20Concordat%20sur%20l%E2%80%99exercice%20de%20la%20p%C3%AAche.md) | Concordat sur l’exercice de la pêche |  | 1969-01-01 | 1981-03-15 |
+| [923.4](923.4%20Concordat%20sur%20l%E2%80%99exercice%20de%20la%20p%C3%AAche.md) | Concordat sur l’exercice de la pêche |  | 1969-01-01 | 1983-01-01 |
