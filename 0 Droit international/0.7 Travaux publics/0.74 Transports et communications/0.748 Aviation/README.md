@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [0.748.127.194.94](0.748.127.194.94%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lib%C3%A9ria%20relatif%20%C3%A0%20l%27%C3%A9tablissement%20et%20%C3%A0%20l%27exploitation%20de%20services%E2%80%A6%20%281961%29.md) | Accord du 31 août 1961 entre la Confédération Suisse et la République de Libéria relatif à l'établissement et à l'exploitation de services aériens entre leurs territoires respectifs et au-delà |  | 1963-07-25 | 1963-07-25 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20%281951%29.md) | Accord du 9 avril 1951 relatif aux transports aériens entre la Suisse et le Grand-Duché de Luxembourg |  | 1953-02-27 | 1953-02-27 ([RO 1953 1233](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.195.492](0.748.127.195.492%20Accord%20avec%20le%20Maroc%20relatif%20aux%20transports%20a%C3%A9riens%20non%20r%C3%A9guliers%20%281962%29.md) | Accord du 5 juillet 1962 entre la Suisse et le Maroc relatif aux transports aériens non réguliers |  | 1964-03-19 | 1964-03-19 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.195.58](0.748.127.195.58%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20de%20Mauritanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281979%29.md) | Accord du 13 mars 1979 entre la Confédération suisse et la République islamique de Mauritanie relatif au trafic aérien de lignes (avec annexe) |  | 1980-04-10 | 1980-04-10 ([RO 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
 | [0.748.127.196.27](0.748.127.196.27%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20R%C3%A9publique%20de%20Panama%20%281964%29.md) | Accord du 21 avril 1964 relatif aux services aériens entre la Confédération suisse et la République de Panama |  | 1966-03-29 | 1966-03-29 ([RO 1966 743](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20les%20Pays-Bas%20%281949%29.md) | Accord provisoire du 7 mars 1949 relatif aux lignes aériennes entre la Suisse et les Pays-Bas |  | 1949-03-07 | 1962-11-01 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.49](0.748.127.196.49%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Pologne%20relatif%20aux%20transports%20a%C3%A9riens%E2%80%A6%20%281961%29.md) | Accord du 18 mai 1961 entre le Conseil fédéral suisse et le Gouvernement de la République populaire de Pologne relatif aux transports aériens civils |  | 1963-05-13 | 1970-07-27 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
