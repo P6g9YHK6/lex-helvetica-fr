@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [836](836%20Allocations%20familiales/) | Allocations familiales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="836%20Allocations%20familiales/836.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20les%20allocations%20familiales%20aux%20agriculteurs%E2%80%A6%20%28RAFI%29.md">836.100</a> Règlement d&#x27;exécution de la loi cantonale sur les allocations familiales aux agriculteurs indépendants</details> |
+| [837](837%20Assurance-ch%C3%B4mage/) | Assurance-chômage | <details><summary>1 actes, voir le contenu</summary>📄 <a href="837%20Assurance-ch%C3%B4mage/837.101%20R%C3%A8glement%20fixant%20l%27organisation%20de%20la%20Caisse%20publique%20cantonale%20valaisanne%20de%20ch%C3%B4mage.md">837.101</a> Règlement fixant l&#x27;organisation de la Caisse publique cantonale valaisanne de chômage</details> |
 
 ## Actes
 
