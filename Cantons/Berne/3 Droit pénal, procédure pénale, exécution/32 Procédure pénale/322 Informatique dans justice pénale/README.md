@@ -1,0 +1,11 @@
+# 📂 BE 322: Informatique dans justice pénale
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [322.111](322.111%20Ordonnance%20sur%20le%20r%C3%A9gime%20applicable%20aux%20mineurs%20d%C3%A9linquants%20%28ORM%29.md) | Ordonnance sur le régime applicable aux mineurs délinquants | ORM | 1998-01-01 | 1998-01-01 |
