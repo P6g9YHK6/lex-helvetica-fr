@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [0.41](0.41%20%C3%89cole/) | École | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.41%20%C3%89cole/0.411%20%C3%89cole%20primaire/">0.411</a> École primaire (1)</details> |
-| [0.42](0.42%20Science%20et%20recherche/) | Science et recherche | <details><summary>9 actes, voir le contenu</summary>📂 <a href="0.42%20Science%20et%20recherche/0.423%20Coop%C3%A9ration%20scientifique%20europ%C3%A9enne/">0.423</a> Coopération scientifique européenne (7)<br>📂 <a href="0.42%20Science%20et%20recherche/0.424%20Recherche%20nucl%C3%A9aire/">0.424</a> Recherche nucléaire (1)<br>📂 <a href="0.42%20Science%20et%20recherche/0.425%20Recherches%20spatiales/">0.425</a> Recherches spatiales (1)</details> |
+| [0.42](0.42%20Science%20et%20recherche/) | Science et recherche | <details><summary>10 actes, voir le contenu</summary>📂 <a href="0.42%20Science%20et%20recherche/0.423%20Coop%C3%A9ration%20scientifique%20europ%C3%A9enne/">0.423</a> Coopération scientifique européenne (7)<br>📂 <a href="0.42%20Science%20et%20recherche/0.424%20Recherche%20nucl%C3%A9aire/">0.424</a> Recherche nucléaire (1)<br>📂 <a href="0.42%20Science%20et%20recherche/0.425%20Recherches%20spatiales/">0.425</a> Recherches spatiales (2)</details> |
 | [0.43](0.43%20Documentation/) | Documentation | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.43%20Documentation/0.434%20%C3%89changes%20de%20publications/">0.434</a> Échanges de publications (1)</details> |
