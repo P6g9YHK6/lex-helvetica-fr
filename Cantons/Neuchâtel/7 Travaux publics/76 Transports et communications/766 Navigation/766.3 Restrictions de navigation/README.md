@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -19,3 +19,6 @@
 | [766.380](766.380%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20la%20Plage%20de%20Boudry%2C%20territoire%20de%20la%20ville%20et%20commune%E2%80%A6.md) | Arrêté interdisant la navigation devant la Plage de Boudry, territoire de la ville et commune de Boudry |  | 1992-05-04 | 1992-05-04 |
 | [766.381](766.381%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20la%20Plage%20de%20la%20Pointe%20du%20Grain%2C%20territoire%20de%20la%20commune%E2%80%A6.md) | Arrêté interdisant la navigation devant la Plage de la Pointe du Grain, territoire de la commune de Bevaix |  | 1992-05-04 | 1992-05-04 |
 | [766.382](766.382%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20la%20navigation%20devant%20les%20nouvelles%20rives%2C%20territoire%20de%20la%20commune%20de%20Saint-Blaise.md) | Arrêté réglant la navigation devant les nouvelles rives, territoire de la commune de Saint-Blaise |  | 1992-07-01 | 1992-07-01 |
+| [766.383](766.383%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20la%20navigation%20au%20large%20des%20Jeunes-Rives%2C%20territoire%20de%20la%20commune%20de%20Neuch%C3%A2tel.md) | Arrêté réglant la navigation au large des Jeunes-Rives, territoire de la commune de Neuchâtel |  | 1992-08-19 | 1992-08-19 |
+| [766.384](766.384%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20la%20navigation%20dans%20la%20baie%20de%20La%20T%C3%A8ne%2C%20territoire%20de%20la%20commune%20de%20Marin-Epagnier.md) | Arrêté réglant la navigation dans la baie de La Tène, territoire de la commune de Marin-Epagnier |  | 1992-08-19 | 1992-08-19 |
+| [766.385](766.385%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20la%20navigation%20entre%20la%20limite%20communale%20Auvernier%20%E2%80%93%20Colombier%20et%20le%20port%E2%80%A6.md) | Arrêté réglant la navigation entre la limite communale Auvernier – Colombier et le port de la pisciculture, territoire de la commune de Colombier |  | 1992-08-19 | 1992-08-19 |
