@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [173.113.1](173.113.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20gouvernementales%20en%20mati%C3%A8re%20de%20d%C3%A9mission%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences gouvernementales en matière de démission au chef du Service du personnel |  | 1981-10-01 | 1981-10-01 |
 | [173.116.1](173.116.1%20Ordonnance%20fixant%20la%20comp%C3%A9tence%20d%E2%80%99autoriser%20les%20magistrats%20et%20fonctionnaires%20%C3%A0%20d%C3%A9poser%20en%20justice.md) | Ordonnance fixant la compétence d’autoriser les magistrats et fonctionnaires à déposer en justice |  | 1982-10-01 | 1982-10-01 |
 | [173.31](173.31%20Ordonnance%20sur%20la%20promesse%20solennelle.md) | Ordonnance sur la promesse solennelle |  | 1983-11-01 | 1983-11-01 |
+| [173.411.1](173.411.1%20D%C3%A9cret%20fixant%20le%20traitement%20des%20membres%20du%20Gouvernement.md) | Décret fixant le traitement des membres du Gouvernement |  | 1990-01-01 | 1990-01-01 |
 | [173.411.2](173.411.2%20R%C3%A8glement%20sur%20le%20syst%C3%A8me%20d%27%C3%A9valuation%20des%20fonctions%20et%20des%20t%C3%A2ches%20particuli%C3%A8res.md) | Règlement sur le système d'évaluation des fonctions et des tâches particulières |  | 1985-03-05 | 1985-03-05 |
 | [173.411.41](173.411.41%20R%C3%A8glement%20concernant%20les%20conditions%20et%20la%20proc%C3%A9dure%20applicables%20aux%20modifications%20de%20traitements%E2%80%A6.md) | Règlement concernant les conditions et la procédure applicables aux modifications de traitements des magistrats, fonctionnaires et employés de la République et Canton du Jura |  | 1986-05-06 | 1986-05-06 |
 | [173.411.5](173.411.5%20Ordonnance%20concernant%20le%20versement%20des%20allocations%20familiales%20et%20pour%20enfants%20aux%20magistrats%E2%80%A6.md) | Ordonnance concernant le versement des allocations familiales et pour enfants aux magistrats, fonctionnaires et employés occupés à temps partiel |  | 1980-03-01 | 1980-03-01 |
@@ -28,6 +29,7 @@
 | [173.413.18](173.413.18%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1985-07-01 | 1985-07-01 |
 | [173.413.19](173.413.19%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1987-07-01 | 1987-07-01 |
 | [173.413.191](173.413.191%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1989-01-01 | 1989-01-01 |
+| [173.413.192](173.413.192%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1990-01-01 | 1990-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20employ%C3%A9s%20dont%20l%E2%80%99activit%C3%A9%20ne%20figure%20pas%20dans%E2%80%A6.md) | Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions |  | 1981-06-09 | 1981-06-09 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20l%27habillement%20des%20huissiers.md) | Ordonnance concernant l'habillement des huissiers |  | 1988-01-01 | 1988-01-01 |
