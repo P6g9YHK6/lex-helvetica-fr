@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.2.11](211.2.11%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28REC%29.md) | Règlement sur l’état civil | REC | 1987-01-01 | 2002-01-01 ([FR 2002_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1381/pdf_file)) |
+| [211.2.11](211.2.11%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28REC%29.md) | Règlement sur l’état civil | REC | 1987-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
