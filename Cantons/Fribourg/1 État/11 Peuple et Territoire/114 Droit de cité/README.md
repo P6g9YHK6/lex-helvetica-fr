@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [114.1](114.1%20Droit%20de%20cit%C3%A9/) | Droit de cité | <details><summary>1 actes, voir le contenu</summary>📄 <a href="114.1%20Droit%20de%20cit%C3%A9/114.1.1%20Loi%20sur%20le%20droit%20de%20cit%C3%A9%20fribourgeois%20%28LDCF%29.md">114.1.1</a> Loi sur le droit de cité fribourgeois</details> |
-| [114.2](114.2%20Etablissement%20et%20s%C3%A9jour/) | Etablissement et séjour | <details><summary>4 actes, voir le contenu</summary>📂 <a href="114.2%20Etablissement%20et%20s%C3%A9jour/114.21%20Contr%C3%B4le%20des%20habitants/">114.21</a> Contrôle des habitants (2)<br>📂 <a href="114.2%20Etablissement%20et%20s%C3%A9jour/114.22%20Etrangers/">114.22</a> Etrangers (1)<br>📂 <a href="114.2%20Etablissement%20et%20s%C3%A9jour/114.23%20Asile/">114.23</a> Asile (1)</details> |
+| [114.2](114.2%20Etablissement%20et%20s%C3%A9jour/) | Etablissement et séjour | <details><summary>5 actes, voir le contenu</summary>📂 <a href="114.2%20Etablissement%20et%20s%C3%A9jour/114.21%20Contr%C3%B4le%20des%20habitants/">114.21</a> Contrôle des habitants (2)<br>📂 <a href="114.2%20Etablissement%20et%20s%C3%A9jour/114.22%20Etrangers/">114.22</a> Etrangers (1)<br>📂 <a href="114.2%20Etablissement%20et%20s%C3%A9jour/114.23%20Asile/">114.23</a> Asile (2)</details> |
