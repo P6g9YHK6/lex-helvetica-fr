@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [705.1](705.1%20Loi%20sur%20les%20constructions%20%28LC%29.md) | Loi sur les constructions | LC | 2004-07-01 | 2004-07-01 |
 | [705.100](705.100%20Ordonnance%20sur%20les%20constructions%20%28OC%29.md) | Ordonnance sur les constructions | OC | 2004-06-01 | 2004-06-01 |
 | [705.102](705.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20des%20constructions.md) | Arrêté fixant les indemnités dues aux membres de la Commission cantonale des constructions |  | 2003-01-01 | 2003-01-01 |
+| [705.104](705.104%20Arr%C3%AAt%C3%A9%20fixant%20les%20frais%20et%20%C3%A9moluments%20applicables%20aux%20demandes%20d%27autorisation%20de%20construire%20trait%C3%A9es%E2%80%A6.md) | Arrêté fixant les frais et émoluments applicables aux demandes d'autorisation de construire traitées par le secrétariat cantonal des constructions |  | 2004-08-02 | 2004-08-02 |
