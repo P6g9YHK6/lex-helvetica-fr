@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [914.10.11](914.10.11%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OEpiz%29.md) | Ordonnance sur les épizooties | OEpiz | 1971-01-01 | 1998-12-01 |
+| [914.10.31](914.10.31%20Arr%C3%AAt%C3%A9%20du%20concernant%20les%20v%C3%A9t%C3%A9rinaires%20de%20cantonnement.md) | Arrêté du concernant les vétérinaires de cantonnement |  | 1999-01-01 | 1999-01-01 |
 | [914.10.6](914.10.6%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9limination%20des%20d%C3%A9chets%20animaux.md) | Loi d'application de la législation fédérale sur l'élimination des déchets animaux |  | 1998-01-01 | 1998-01-01 ([FR BL/AGS 1997 f 250 / d 253](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10037/pdf_file)) |
