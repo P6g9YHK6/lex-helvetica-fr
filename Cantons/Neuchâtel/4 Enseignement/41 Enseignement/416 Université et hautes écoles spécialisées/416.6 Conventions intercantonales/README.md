@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [416.640](416.640%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée (orientation éducation précoce spécialisée et orientation enseignement spécialisé) |  | 1999-01-01 | 1999-01-01 |
 | [416.641](416.641%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Règlement concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées |  | 1999-08-01 | 1999-08-01 |
 | [416.642](416.642%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20dipl%C3%B4mes%20d%27enseignement%20du%20degr%C3%A9%20primaire%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes des diplômes d'enseignement du degré primaire, du degré secondaire I et pour les écoles de maturité |  | 1999-08-01 | 1999-08-01 |
+| [416.643](416.643%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I |  | 2000-01-01 | 2000-01-01 |
