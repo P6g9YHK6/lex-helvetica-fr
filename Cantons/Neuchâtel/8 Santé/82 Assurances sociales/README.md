@@ -2,10 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [821](821%20Assurance-maladie%20et%20accidents/) | Assurance-maladie et accidents | <details><summary>9 actes, voir le contenu</summary>📂 <a href="821%20Assurance-maladie%20et%20accidents/821.1%20Assurance-maladie/">821.1</a> Assurance-maladie (7)<br>📂 <a href="821%20Assurance-maladie%20et%20accidents/821.5%20Pr%C3%A9vention%20des%20accidents%20et%20maladies%20professionnels/">821.5</a> Prévention des accidents et maladies professionnels (2)</details> |
+| [820](820%20Assurance-vieillesse%20et%20survivants/) | Assurance-vieillesse et survivants – Assurance-invalidité | <details><summary>1 actes, voir le contenu</summary>📂 <a href="820%20Assurance-vieillesse%20et%20survivants/820.1%20Assurance-vieilllesse%20et%20survivants/">820.1</a> Assurance-vieilllesse et survivants (1)</details> |
+| [821](821%20Assurance-maladie%20et%20accidents/) | Assurance-maladie et accidents | <details><summary>10 actes, voir le contenu</summary>📂 <a href="821%20Assurance-maladie%20et%20accidents/821.1%20Assurance-maladie/">821.1</a> Assurance-maladie (7)<br>📂 <a href="821%20Assurance-maladie%20et%20accidents/821.5%20Pr%C3%A9vention%20des%20accidents%20et%20maladies%20professionnels/">821.5</a> Prévention des accidents et maladies professionnels (3)</details> |
+| [822](822%20Allocations%20familiales/) | Allocations familiales | <details><summary>1 actes, voir le contenu</summary>📂 <a href="822%20Allocations%20familiales/822.3%20Caisse%20cantonale%20de%20compensation%20pour%20allocations%20familiales/">822.3</a> Caisse cantonale de compensation pour allocations familiales (1)</details> |
