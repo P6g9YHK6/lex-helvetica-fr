@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
+![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
 
 ## Actes
 
@@ -61,6 +61,7 @@
 | [0.946.294.671](0.946.294.671%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20le%20Royaume%20hach%C3%A9mite%20de%20Jordanie%20%281976%29.md) | Accord de commerce et de coopération économique du 11 novembre 1976 entre la Confédération suisse et le Royaume hachémite de Jordanie |  | 1977-04-28 | 1977-04-28 ([RO 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
 | [0.946.295.231](0.946.295.231%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 17 mars 1964 entre la Confédération suisse et la République malgache (avec échange de lettres) |  | 1966-03-31 | 1966-03-31 ([RO 1966 1455](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
 | [0.946.295.491](0.946.295.491%20Protocole%20avec%20le%20Maroc%20concernant%20la%20clause%20de%20la%20nation%20la%20plus%20favoris%C3%A9e%20%281957%29.md) | Protocole du 29 août 1957 entre la Suisse et le Maroc concernant la clause de la nation la plus favorisée |  | 1957-08-29 | 1957-08-29 ([RO 1958 271](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
+| [0.946.295.581](0.946.295.581%20Accord%20de%20commerce%2C%20de%20promotion%20et%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%E2%80%A6%20%281976%29.md) | Accord de commerce, de promotion et protection des investissements et de coopération économique et technique du 9 septembre 1976 entre la Confédération suisse et la République islamique de Mauritanie |  | 1978-05-30 | 1978-05-30 ([RO 1978 1197](https://fedlex.data.admin.ch/eli/oc/1978/1197_1197_1197)) |
 | [0.946.295.631](0.946.295.631%20Accord%20commercial%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%281950%29.md) | Accord commercial du 2 septembre 1950 entre la Confédération suisse et les États-Unis du Mexique |  | 1950-09-02 | 1950-09-02 ([RO 1950 915](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.295.891](0.946.295.891%20Accord%20de%20commerce%2C%20d%27investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord de commerce, d'investissements et de coopération technique du 28 mars 1962 entre la Confédération Suisse et la République du Niger (avec échange de lettres) |  | 1962-11-17 | 1962-11-17 ([RO 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
 | [0.946.296.142](0.946.296.142%20Arrangement%20commercial%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281938%29.md) | Arrangement commercial du 5 mai 1938 entre la Suisse et la Nouvelle-Zélande |  | 1938-05-05 | 1938-05-05 ([RO 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
