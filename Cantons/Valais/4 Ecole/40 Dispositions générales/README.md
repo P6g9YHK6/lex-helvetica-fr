@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [400.9](400.9%20Concordat%20sur%20la%20coordination%20scolaire%20%5B1%5D.md) | Concordat sur la coordination scolaire [1] |  | 1971-05-12 | 1972-05-01 |
 | [400.90](400.90%20Loi%20sur%20la%20coordination%20scolaire.md) | Loi sur la coordination scolaire |  | 1991-09-01 | 1991-09-01 |
 | [405.200](405.200%20R%C3%A8glement%20concernant%20les%20conditions%20d%27engagement%20du%20personnel%20enseignant%20des%20%C3%A9coles%20primaires%E2%80%A6.md) | Règlement concernant les conditions d'engagement du personnel enseignant des écoles primaires et secondaires |  | 1963-09-01 | 1963-09-01 |
+| [405.3](405.3%20Loi%20sur%20le%20traitement%20du%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%20secondaire%E2%80%A6%20%28LTSO%29.md) | Loi sur le traitement du personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel | LTSO | 1996-01-01 | 1996-01-01 |
