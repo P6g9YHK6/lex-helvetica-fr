@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [811.112.22](811.112.22%20Ordonnance%20concernant%20le%20test%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20%C3%A0%20la%20Facult%C3%A9%E2%80%A6.md) | Ordonnance du 25 août 1995 concernant le test d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine de l'Université de Genève |  | 1995-10-01 | 2002-10-01 ([RO 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.241](811.112.241%20Ordonnance%20concernant%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20%C3%A0%20la%20Facult%C3%A9%E2%80%A6.md) | Ordonnance du 1<sup>er</sup> novembre 1999 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine de l'Université de Berne |  | 1999-11-01 | 2002-10-01 ([RO 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.242](811.112.242%20Ordonnance%20concernant%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20%C3%A0%20la%20Facult%C3%A9%E2%80%A6.md) | Ordonnance du 24 octobre 1996 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine de l'Université de Lausanne |  | 1996-11-01 | 2002-10-01 ([RO 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
+| [811.112.243](811.112.243%20Ordonnance%20du%20DFI%20sur%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20%C3%A0%20la%20Facult%C3%A9%E2%80%A6.md) | Ordonnance du DFI du 3 septembre 2003 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine de l'Université de Zurich |  | 2003-10-01 | 2003-10-01 ([RO 2003 3388](https://fedlex.data.admin.ch/eli/oc/2003/475)) |
 | [811.112.31](811.112.31%20Ordonnance%20du%20DFI%20concernant%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%E2%80%A6.md) | Ordonnance du DFI du 20 septembre 2002 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens à l'Institut de médecine dentaire de la Faculté de médecine de l'Université de Genève |  | 2002-10-01 | 2002-10-01 ([RO 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.41](811.112.41%20Ordonnance%20concernant%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20%C3%A0%20la%20Facult%C3%A9%E2%80%A6.md) | Ordonnance du 1<sup>er</sup> novembre 1999 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine-vétérinaire de l'Université de Berne |  | 1999-11-01 | 2002-10-01 ([RO 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.42](811.112.42%20Ordonnance%20concernant%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20pour%E2%80%A6.md) | Ordonnance du 4 octobre 2001 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens pour la Faculté de médecine de l'Université de Bâle |  | 2001-10-04 | 2001-10-04 ([RO 2001 2558](https://fedlex.data.admin.ch/eli/oc/2001/382)) |
