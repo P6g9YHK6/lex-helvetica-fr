@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [152.100.00](152.100.00%20R%C3%A8glement%20protocolaire%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel.md) | Règlement protocolaire de la République et Canton de Neuchâtel |  | 2003-07-07 | 2003-07-07 |
+| [152.100.001](152.100.001%20R%C3%A8glement%20sur%20l%27organisation%20du%20Conseil%20d%27Etat.md) | Règlement sur l'organisation du Conseil d'Etat |  | 2005-03-16 | 2005-03-16 |
 | [152.100.03](152.100.03%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20du%20d%C3%A9veloppement%20territorial%20et%20de%20l%E2%80%99environnement%20%28RO-DDTE%29.md) | Règlement d’organisation du Département du développement territorial et de l’environnement | RO-DDTE | 1995-01-01 | 1995-01-01 |
 | [152.100.04](152.100.04%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20la%20sant%C3%A9%2C%20de%20la%20jeunesse%20et%20des%20sports%20%28RO-DSJS%29.md) | Règlement d’organisation du Département de la santé, de la jeunesse et des sports | RO-DSJS | 2002-01-01 | 2002-01-01 |
 | [152.100.05](152.100.05%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20la%20formation%20et%20des%20finances%20%28RO-DFFI%29.md) | Règlement d’organisation du Département de la formation et des finances | RO-DFFI | 2003-12-17 | 2003-12-17 |
