@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.142](0.142%20Migration/) | Migration | <details><summary>35 actes, voir le contenu</summary>📂 <a href="0.142%20Migration/0.142.1%20Amiti%C3%A9/">0.142.1</a> Amitié. Établissement et séjour (35)</details> |
+| [0.142](0.142%20Migration/) | Migration | <details><summary>36 actes, voir le contenu</summary>📂 <a href="0.142%20Migration/0.142.1%20Amiti%C3%A9/">0.142.1</a> Amitié. Établissement et séjour (36)</details> |
