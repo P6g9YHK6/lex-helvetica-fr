@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
@@ -12,3 +12,4 @@
 | [632.2](632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/) | Régime tarifaire GATT/OMC | <details><summary>1 actes, voir le contenu</summary>📄 <a href="632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/632.249.163%20Ordonnance%20sur%20l%27application%20de%20la%20clause%20de%20sauvegarde%20sp%C3%A9ciale%20dans%20le%20domaine%20de%20la%20viande%E2%80%A6.md">632.249.163</a> Ordonnance du 30 avril 1999 sur l&#x27;application de la clause de sauvegarde spéciale dans le domaine de la viande de porc</details> |
 | [632.3](632.3%20R%C3%A9gime%20tarifaire%20AELE/) | Régime tarifaire AELE | <details><summary>1 actes, voir le contenu</summary>📄 <a href="632.3%20R%C3%A9gime%20tarifaire%20AELE/632.319%20Ordonnance%20sur%20les%20droits%20de%20douane%20applicables%20aux%20marchandises%E2%80%A6%20%28Ordonnance%20sur%20le%20libre-%C3%A9change%202%29.md">632.319</a> Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l&#x27;UE et de l&#x27;AELE) (Ordonnance sur le libre-échange 2)</details> |
 | [632.4](632.4%20R%C3%A9gime%20tarifaire%20selon%20les%20accords%20avec%20la%20CEE%2C%20la%20CE%E2%80%A6/) | Régime tarifaire selon les accords avec la CEE, la CE et l'UE | <details><summary>1 actes, voir le contenu</summary>📄 <a href="632.4%20R%C3%A9gime%20tarifaire%20selon%20les%20accords%20avec%20la%20CEE%2C%20la%20CE%E2%80%A6/632.422.0%20Ordonnance%20sur%20les%20droits%20de%20douane%20applicables%20%C3%A0%20certains%20produits%20dans%20le%20trafic%20avec%E2%80%A6%20%281998%29.md">632.422.0</a> Ordonnance du 14 décembre 1998 sur les droits de douane applicables à certains produits dans le trafic avec la Communauté européenne en 1999</details> |
+| [632.9](632.9%20R%C3%A9gime%20tarifaire%20en%20faveur%20des%20pays%20en%20voie%20de%20d%C3%A9veloppement/) | Régime tarifaire en faveur des pays en voie de développement | <details><summary>1 actes, voir le contenu</summary>📄 <a href="632.9%20R%C3%A9gime%20tarifaire%20en%20faveur%20des%20pays%20en%20voie%20de%20d%C3%A9veloppement/632.911%20Ordonnance%20fixant%20les%20droits%20de%20douane%20pr%C3%A9f%C3%A9rentiels%20en%20faveur%20des%20pays%20en%20d%C3%A9veloppement%20%28Ordonnance%E2%80%A6%20%281997%29.md">632.911</a> Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)</details> |
