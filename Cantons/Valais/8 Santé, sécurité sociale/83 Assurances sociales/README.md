@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Domaines
 
@@ -19,6 +19,7 @@
 | [831.4](831.4%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20pr%C3%A9voyance%20professionnelle%20vieillesse%2C%20survivants%E2%80%A6.md) | Loi d'application de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité |  | 1988-11-14 | 1988-11-14 |
 | [832.1](832.1%20Loi%20sur%20l%27assurance%20maladie.md) | Loi sur l'assurance maladie |  | 1996-01-01 | 1996-01-01 ([VS 2020-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/894/pdf_file)) |
 | [832.100](832.100%20Ordonnance%20d%C3%A9signant%20les%20autorit%C3%A9s%20et%20les%20proc%C3%A9dures%20en%20mati%C3%A8re%20d%27assurance%20maladie.md) | Ordonnance désignant les autorités et les procédures en matière d'assurance maladie |  | 1996-03-13 | 1996-03-13 |
+| [832.102](832.102%20R%C3%A8glement%20concernant%20la%20composition%20et%20l%27organisation%20du%20tribunal%20arbitral%20pr%C3%A9vu%20%C3%A0%20l%27article%2025%E2%80%A6.md) | Règlement concernant la composition et l'organisation du tribunal arbitral prévu à l'article 25 de la LAMA, ainsi que la procédure à suivre devant ce tribunal |  | 1999-01-01 | 1999-01-01 |
 | [832.106](832.106%20Arr%C3%AAt%C3%A9%20concernant%20l%27affiliation%20obligatoire%20%C3%A0%20l%27assurance-maladie%20de%20certaines%20cat%C3%A9gories%E2%80%A6.md) | Arrêté concernant l'affiliation obligatoire à l'assurance-maladie de certaines catégories d'étrangers |  | 1994-03-02 | 1994-03-02 |
 | [832.107](832.107%20Arr%C3%AAt%C3%A9%20fixant%20les%20dispositions%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20modifiant%20le%20premier%20titre%20de%20la%20loi%E2%80%A6.md) | Arrêté fixant les dispositions d'exécution de la loi fédérale modifiant le premier titre de la loi sur l'assurance en cas de maladie et d'accidents |  | 1986-12-17 | 1986-12-17 |
 | [832.310](832.310%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20l%27inscription%20du%20poids%E2%80%A6.md) | Arrêté concernant l'application des prescriptions fédérales relatives à l'inscription du poids sur les gros colis destinés à être transportés par bateau |  | 1936-08-25 | 1936-08-25 |
