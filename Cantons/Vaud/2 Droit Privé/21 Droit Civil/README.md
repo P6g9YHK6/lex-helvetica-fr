@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [211](211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/) | Dispositions complémentaires et d'exécution du Code civil | <details><summary>11 actes, voir le contenu</summary>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.250%20Tutelle/">211.250</a> Tutelle (5)<br>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.400%20Droits%20r%C3%A9els/">211.400</a> Droits réels (3)<br>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.500%20Acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%89tranger/">211.500</a> Acquisition d&#x27;immeubles par des personnes à l&#x27;Étranger (2)<br>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.600%20Registre%20foncier%2C%20mensuration%20cadastrale/">211.600</a> Registre foncier, mensuration cadastrale (1)</details> |
+| [211](211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/) | Dispositions complémentaires et d'exécution du Code civil | <details><summary>12 actes, voir le contenu</summary>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.250%20Tutelle/">211.250</a> Tutelle (6)<br>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.400%20Droits%20r%C3%A9els/">211.400</a> Droits réels (3)<br>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.500%20Acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%89tranger/">211.500</a> Acquisition d&#x27;immeubles par des personnes à l&#x27;Étranger (2)<br>📂 <a href="211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20Code%20civil/211.600%20Registre%20foncier%2C%20mensuration%20cadastrale/">211.600</a> Registre foncier, mensuration cadastrale (1)</details> |
