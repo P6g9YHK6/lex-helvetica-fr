@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.831.107.1](0.831.107.1%20Arrangement%20administratif%20pour%20l%27application%20de%20l%27Accord%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%E2%80%A6%20%281987%29.md) | Arrangement administratif du 26 novembre 1987 pour l'application de l'Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans (avec annexes) |  | 1987-12-01 | 1987-12-01 ([RO 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Convention%20europ%C3%A9enne%20relative%20%C3%A0%20la%20protection%20sociale%20des%20agriculteurs%20%281974%29.md) | Convention européenne du 6 mai 1974 relative à la protection sociale des agriculteurs (avec annexe) |  | 1977-06-17 | 1989-07-01 ([RO 1975 2239](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
+| [0.831.109.136.1](0.831.109.136.1%20Convention%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20%28avec%20protocole%20final%29.md) | Convention du 25 février 1964 sur la sécurité sociale entre la Confédération suisse et la République fédérale d'Allemagne (avec protocole final) |  | 1966-05-01 | 1990-04-01 ([RO 1966 621](https://fedlex.data.admin.ch/eli/oc/1966/601_621_617)) |
 | [0.831.109.136.11](0.831.109.136.11%20Convention%20compl%C3%A9mentaire%20relative%20aux%20assurances%20sociales%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%E2%80%A6%20%281962%29.md) | Convention complémentaire du 24 décembre 1962 relative aux assurances sociales entre la Confédération suisse et la République fédérale d'Allemagne |  | 1963-11-17 | 1963-11-17 ([RO 1963 939](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.136.2](0.831.109.136.2%20Convention%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%20entre%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%E2%80%A6%20%281977%29.md) | Convention du 9 décembre 1977 concernant la sécurité sociale entre la République fédérale d'Allemagne, la Principauté de Liechtenstein, la République d'Autriche et la Confédération suisse (avec annexes et protocole final) |  | 1980-11-01 | 1983-12-12 ([RO 1980 1606](https://fedlex.data.admin.ch/eli/oc/1980/1606_1606_1606)) |
 | [0.831.109.136.21](0.831.109.136.21%20Convention%20compl%C3%A9mentaire%20de%20la%20Convention%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%20entre%20la%20R%C3%A9publique%E2%80%A6%20%281982%29.md) | Convention complémentaire du 8 octobre 1982 de la Convention concernant la sécurité sociale du 9 décembre 1977 entre la République fédérale d'Allemagne, la Principauté de Liechtenstein, la République d'Autriche et la Confédération suisse |  | 1983-12-12 | 1983-12-12 ([RO 1984 20](https://fedlex.data.admin.ch/eli/oc/1984/20_20_20)) |
