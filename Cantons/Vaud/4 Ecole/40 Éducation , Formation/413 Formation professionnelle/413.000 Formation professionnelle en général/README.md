@@ -2,10 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [413.051.1](413.051.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20de%20la%20F%C3%A9d%C3%A9ration%20vaudoise%20des%20entrepreneurs%20du%20b%C3%A2timent%E2%80%A6%20%28AF-FVBTP%29.md) | Arrêté instituant un "Fonds de la Fédération vaudoise des entrepreneurs du bâtiment et de travaux publics" | AF-FVBTP | 1970-02-06 | 1970-02-06 |
+| [413.057.1](413.057.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20de%20l%27Ecole%20professionnelle%20EPSIC%2C%20Lausanne%20%28AF-EPSIC%29.md) | Arrêté instituant un Fonds d'encouragement de l'Ecole professionnelle EPSIC, Lausanne | AF-EPSIC | 1994-01-05 | 1994-01-05 |
+| [413.069.1](413.069.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20des%20%C3%A9l%C3%A8ves%20de%20l%27Ecole%20d%27arts%20appliqu%C3%A9s%20et%20des%20apprentis%E2%80%A6%20%28AF-EAAEPV%29.md) | Arrêté instituant un Fonds des élèves de l'Ecole d'arts appliqués et des apprentis des Ecoles professionnelles artisanale et commerciale de Vevey | AF-EAAEPV | 1994-01-05 | 1994-01-05 |
+| [413.071.1](413.071.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20en%20faveur%20de%20l%27Ecole%20sup%C3%A9rieure%20vaudoise%20d%27informatique%E2%80%A6%20%28AF-ESVIG%29.md) | Arrêté instituant un Fonds en faveur de l'Ecole supérieure vaudoise d'informatique de gestion | AF-ESVIG | 1994-01-05 | 1994-01-05 |
