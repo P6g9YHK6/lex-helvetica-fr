@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [721.2.95](721.2.95%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20En%20Alli%C3%A8res%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière En Allières, sur le territoire de la commune de Hauteville --> 721.3.15 |  | 2003-01-01 | 2003-01-01 |
 | [721.2.96](721.2.96%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20La%20Leyte-Mot%C3%A9lon%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière La Leyte-Motélon, sur le territoire de la commune de Charmey --> 721.3.16 |  | 2003-11-01 | 2003-11-01 |
 | [721.2.97](721.2.97%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Grand-Paine-Auta-Chia%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Grand-Paine-Auta-Chia, sur le territoire de la commune de Cerniat --> 721.3.17 |  | 2003-12-01 | 2003-12-01 |
+| [721.2.98](721.2.98%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Galm%20Sud%2C%20sur%20le%20territoire%20des%20communes%20de%20Gurmels%E2%80%A6.md) | Ordonnance concernant la réserve forestière Galm Sud, sur le territoire des communes de Gurmels et de Jeuss et sur celui du Staatswald Galm --> 721.3.18 |  | 2003-12-16 | 2003-12-16 |
