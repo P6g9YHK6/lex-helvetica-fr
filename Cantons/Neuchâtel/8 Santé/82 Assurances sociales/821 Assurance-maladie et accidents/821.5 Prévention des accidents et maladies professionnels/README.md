@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [821.522](821.522%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20l%27ordonnance%20du%20Conseil%20f%C3%A9d%C3%A9ral%2C%20concernant%20l%27%C3%A9tablissement%20et%20l%27exploitation%E2%80%A6.md) | Arrêté d'exécution de l'ordonnance du Conseil fédéral du 9 avril 1925, concernant l'établissement et l'exploitation des générateurs de vapeur et des récipients de vapeur |  | 1925-08-18 | 1925-08-18 |
+| [821.523](821.523%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20l%27ordonnance%20du%20Conseil%20f%C3%A9d%C3%A9ral%2C%20concernant%20l%27installation%20et%20l%27exploitation%E2%80%A6.md) | Arrêté d'exécution de l'ordonnance du Conseil fédéral, du 19 mars 1938, concernant l'installation et l'exploitation des récipients sous pression |  | 1938-10-11 | 1938-10-11 |
