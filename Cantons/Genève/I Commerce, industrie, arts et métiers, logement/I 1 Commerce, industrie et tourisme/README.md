@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [I 1 30](I%201%2030%20Loi%20concernant%20la%20poursuite%20et%20le%20jugement%20des%20infractions%20commises%20apr%C3%A8s%20le%2031%20d%C3%A9cembre%201956%E2%80%A6.md) | Loi concernant la poursuite et le jugement des infractions commises après le 31 décembre 1956 en matière de contrôle des prix |  | 1960-05-06 | 1960-05-06 |
 | [I 1 40.04](I%201%2040.04%20R%C3%A8glement%20sur%20la%20r%C3%A9gale%20des%20march%C3%A9s.md) | Règlement sur la régale des marchés |  | 1973-07-01 | 1973-07-01 |
 | [I 1 40.08](I%201%2040.08%20R%C3%A8glement%20relatif%20%C3%A0%20la%20livraison%20et%20%C3%A0%20la%20vente%20des%20fruits%20et%20l%C3%A9gumes%20sur%20les%20march%C3%A9s%20publics.md) | Règlement relatif à la livraison et à la vente des fruits et légumes sur les marchés publics |  | 1959-04-01 | 1959-04-01 |
+| [I 1 51.01](I%201%2051.01%20R%C3%A8glement%20sur%20la%20vente%20du%20sel.md) | Règlement sur la vente du sel |  | 1975-01-01 | 1975-01-01 |
