@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -18,6 +18,8 @@
 | [601.200](601.200%20D%C3%A9cret%20portant%20prorogation%20du%20d%C3%A9cret%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20d%C3%A9roger%20partiellement%E2%80%A6.md) | Décret portant prorogation du décret autorisant le Conseil d'Etat à déroger partiellement et temporairement au principe de la spécialité des dépenses et à renoncer à la péremption des crédits non utilisés |  | 2002-01-01 | 2002-01-01 |
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2003-01-01 |
 | [601.60](601.60%20Arr%C3%AAt%C3%A9%20concernant%20les%20demandes%20de%20location%20et%20d%27ameublement%20des%20services%20de%20l%27administration%E2%80%A6.md) | Arrêté concernant les demandes de location et d'ameublement des services de l'administration cantonale |  | 2000-06-28 | 2000-06-28 |
+| [601.70](601.70%20Loi%20portant%20adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20sur%20les%20march%C3%A9s%20publics%20%28LAIMP%29.md) | Loi portant adhésion à l'Accord intercantonal sur les marchés publics | LAIMP | 2004-01-26 | 2004-01-26 |
+| [601.71](601.71%20Accord%20intercantonal%20sur%20les%20march%C3%A9s%20publics%20%28AIMP%29.md) | Accord intercantonal sur les marchés publics | AIMP | 2004-01-26 | 2004-01-26 |
 | [601.72](601.72%20Loi%20cantonale%20sur%20les%20march%C3%A9s%20publics%20%28LCMP%29.md) | Loi cantonale sur les marchés publics | LCMP | 2004-01-01 | 2004-01-01 |
 | [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 1999-04-01 |
 | [601.80](601.80%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20subventions%20%28RELSub%29.md) | Règlement d'exécution de la loi sur les subventions | RELSub | 2003-02-05 | 2003-02-05 |
