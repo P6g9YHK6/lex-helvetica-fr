@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [D 1 15](D%201%2015%20Loi%20sur%20la%20caisse%20des%20consignations%20de%20l%E2%80%99Etat%20%28LCCE%29.md) | Loi sur la caisse des consignations de l’Etat | LCCE | 1959-04-01 | 1959-04-01 |
 | [D 1 20.04](D%201%2020.04%20R%C3%A8glement%20concernant%20les%20rapports%20de%20la%20caisse%20de%20l%E2%80%99Etat%20avec%20les%20offices%20cantonaux%E2%80%A6%20%28RCEOCPF%29.md) | Règlement concernant les rapports de la caisse de l’Etat avec les offices cantonaux des poursuites et des faillites | RCEOCPF | 1959-04-01 | 1959-04-01 |
+| [D 1 45.0](D%201%2045.0%20Loi%20approuvant%20l%27accord%20franco-suisse%2C%20conclu%20le%2029%20janvier%201973%2C%20relatif%20%C3%A0%20la%20compensation%E2%80%A6%20%28L-ACFF%29.md) | Loi approuvant l'accord franco-suisse, conclu le 29 janvier 1973, relatif à la compensation financière en faveur des communes frontalières françaises | L-ACFF | 1973-11-17 | 1973-11-17 |
