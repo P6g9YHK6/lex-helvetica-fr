@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [428.4](428.4%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20technique%20et%20de%20gestion%20%28LHEF-TG%29.md) | Loi sur la Haute Ecole fribourgeoise de technique et de gestion | LHEF-TG | 2003-01-01 | 2003-01-01 |
 | [428.8](428.8%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20de%20Suisse%20romande%20%28HES-S2%29.md) | Convention intercantonale créant la Haute Ecole spécialisée santé-social de Suisse romande (HES-S2) |  | 2002-11-29 | 2002-11-29 |
