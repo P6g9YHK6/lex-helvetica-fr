@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [741.42](741.42%20D%C3%A9cret%20concernant%20l%27assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles%20et%20de%20cyclomoteurs.md) | Décret concernant l'assurance-responsabilité civile des détenteurs de cycles et de cyclomoteurs |  | 1991-01-01 | 1991-01-01 |
 | [741.421](741.421%20Ordonnance%20concernant%20l%E2%80%99assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles.md) | Ordonnance concernant l’assurance-responsabilité civile des détenteurs de cycles |  | 1979-01-01 | 1979-01-01 |
 | [741.611.01](741.611.01%20Arr%C3%AAt%C3%A9%20portant%20indexation%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules.md) | Arrêté portant indexation de la taxe sur les véhicules |  | 1998-01-01 | 1998-01-01 |
+| [741.611.1](741.611.1%20Ordonnance%20concernant%20la%20r%C3%A9duction%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules%20en%20faveur%20des%20handicap%C3%A9s.md) | Ordonnance concernant la réduction de la taxe sur les véhicules en faveur des handicapés |  | 1999-01-01 | 1999-01-01 |
