@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [814.31.3](814.31.3%20Arr%C3%AAt%C3%A9%20sur%20les%20silos-enveloppes%20%28ASE%29.md) | Arrêté sur les silos-enveloppes | ASE | 1974-11-22 | 1974-11-22 |
+| [814.315](814.315%20D%C3%A9cret%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution%20et%20modifiant%20l%27article%2059%2C%20alin%C3%A9a%202%E2%80%A6%20%28DPEP%29.md) | Décret sur la protection des eaux contre la pollution et modifiant l'article 59, alinéa 2, de la loi du 17 septembre 1974 | DPEP | 1981-11-27 | 1981-11-27 |
