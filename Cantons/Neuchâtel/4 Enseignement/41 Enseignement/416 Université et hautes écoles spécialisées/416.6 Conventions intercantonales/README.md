@@ -1,0 +1,12 @@
+# 📂 NE 416.6: Conventions intercantonales
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [416.621](416.621%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention-cadre%20relative%20aux%20centres%20universitaires%20d%27enseignement%E2%80%A6.md) | Arrêté ratifiant la convention-cadre relative aux centres universitaires d'enseignement et de recherche d'intérêt commun |  | 1974-03-15 | 1974-03-15 |
+| [416.622](416.622%20Convention-cadre%20relative%20aux%20Centres%20universitaires%20d%27enseignement%20et%20de%20recherche%20d%27int%C3%A9r%C3%AAt%20commun.md) | Convention-cadre relative aux Centres universitaires d'enseignement et de recherche d'intérêt commun |  | 1974-03-15 | 1974-03-15 |
