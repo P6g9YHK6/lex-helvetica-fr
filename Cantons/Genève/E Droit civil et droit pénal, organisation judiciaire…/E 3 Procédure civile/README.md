@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -14,5 +14,6 @@
 | [E 3 25.0](E%203%2025.0%20Loi%20approuvant%20l%27adh%C3%A9sion%20du%20canton%20de%20Gen%C3%A8ve%20au%20concordat%20intercantonal%20lib%C3%A9rant%20le%20demandeur%E2%80%A6%20%28L-CCFP%29.md) | Loi approuvant l'adhésion du canton de Genève au concordat intercantonal libérant le demandeur de l'obligation de garantir les frais du procès | L-CCFP | 1960-05-06 | 1960-05-06 |
 | [E 3 30](E%203%2030%20Concordat%20sur%20l%27arbitrage%20%28CArb%29.md) | Concordat sur l'arbitrage | CArb | 1971-01-09 | 1971-01-09 |
 | [E 3 30.0](E%203%2030.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20sur%20l%27arbitrage%20%28L-CArb%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'arbitrage | L-CArb | 1983-01-08 | 1983-01-08 |
+| [E 3 40](E%203%2040%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20fonds%20de%20placement.md) | Loi d'application de la loi fédérale sur les fonds de placement |  | 1987-08-01 | 1987-08-01 |
 | [E 3 50](E%203%2050%20Concordat%20sur%20l%27ex%C3%A9cution%20des%20jugements%20civils%20%28CEJC%29.md) | Concordat sur l'exécution des jugements civils | CEJC | 1981-07-21 | 1981-07-21 |
 | [E 3 50.0](E%203%2050.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%C3%A0%20adh%C3%A9rer%20au%20concordat%E2%80%A6%20%28L-CEJC%29.md) | Loi autorisant le Conseil d'Etat de la République et canton de Genève à adhérer au concordat sur l'exécution des jugements civils | L-CEJC | 1981-06-20 | 1981-06-20 |
