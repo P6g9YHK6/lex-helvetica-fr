@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [831.0](831.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="831.0%20Dispositions%20g%C3%A9n%C3%A9rales/831.0.1%20Loi%20sur%20l%27aide%20sociale%20%28LASoc%29.md">831.0.1</a> Loi sur l&#x27;aide sociale</details> |
+| [831.0](831.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>2 actes, voir le contenu</summary>📄 <a href="831.0%20Dispositions%20g%C3%A9n%C3%A9rales/831.0.1%20Loi%20sur%20l%27aide%20sociale%20%28LASoc%29.md">831.0.1</a> Loi sur l&#x27;aide sociale<br>📄 <a href="831.0%20Dispositions%20g%C3%A9n%C3%A9rales/831.0.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20sociale%20%28RELASoc%29.md">831.0.11</a> Règlement d&#x27;exécution de la loi sur l&#x27;aide sociale</details> |
