@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.742.1](0.742.1%20Construction%20et%20exploitation/) | Construction et exploitation | <details><summary>6 actes, voir le contenu</summary>📂 <a href="0.742.1%20Construction%20et%20exploitation/0.742.14%20Dispositions%20particuli%C3%A8res/">0.742.14</a> Dispositions particulières (6)</details> |
+| [0.742.1](0.742.1%20Construction%20et%20exploitation/) | Construction et exploitation | <details><summary>7 actes, voir le contenu</summary>📂 <a href="0.742.1%20Construction%20et%20exploitation/0.742.14%20Dispositions%20particuli%C3%A8res/">0.742.14</a> Dispositions particulières (7)</details> |
