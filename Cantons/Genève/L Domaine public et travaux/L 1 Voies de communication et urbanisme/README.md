@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 1 05.04](L%201%2005.04%20R%C3%A8glement%20sur%20les%20autorisations%20%C2%AB%20%C3%A0%20bien%20plaire%20%C2%BB%20sur%20le%20lac%20%28ROEP%29.md) | Règlement sur les autorisations « à bien plaire » sur le lac | ROEP | 1998-12-29 | 1998-12-29 |
+| [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 1999-11-04 |
 | [L 1 10.06](L%201%2010.06%20R%C3%A8glement%20sur%20la%20d%C3%A9signation%20des%20art%C3%A8res%20et%20la%20num%C3%A9rotation%20des%20b%C3%A2timents%20%28RNGAB%29.md) | Règlement sur la désignation des artères et la numérotation des bâtiments | RNGAB | 1998-03-01 | 1998-03-01 |
 | [L 1 10.09](L%201%2010.09%20R%C3%A8glement%20interdisant%20les%20travaux%20culturaux%20en%20dehors%20des%20limites%20des%20champs%20qui%20sont%E2%80%A6%20%28RITCLC%29.md) | Règlement interdisant les travaux culturaux en dehors des limites des champs qui sont en bordure des artères cantonales, communales ou privées ouvertes au public | RITCLC | 1967-06-24 | 1967-06-24 |
 | [L 1 15](L%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LaLRN%29.md) | Loi d'application de la loi fédérale sur les routes nationales | LaLRN | 1994-06-25 | 1994-06-25 |
