@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 2 03.01](I%202%2003.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27exercice%20des%20professions%20ou%20industries%20permanentes%2C%20ambulantes%E2%80%A6.md) | Règlement d'exécution de la loi sur l'exercice des professions ou industries permanentes, ambulantes et temporaires |  | 1997-12-04 | 1997-12-04 |
 | [I 2 03.04](I%202%2003.04%20R%C3%A8glement%20concernant%20l%27installation%20et%20l%27exploitation%20d%27appareils%20distributeurs%20automatiques%E2%80%A6%20%28RIECA%29.md) | Règlement concernant l'installation et l'exploitation d'appareils distributeurs automatiques de marchandises | RIECA | 1994-01-01 | 1994-01-01 |
 | [I 2 03.08](I%202%2003.08%20R%C3%A8glement%20sur%20l%27assurance-responsabilit%C3%A9%20civile%20des%20exploitants%20de%20m%C3%A9tiers%20forains%20ou%20analogues%E2%80%A6.md) | Règlement sur l'assurance-responsabilité civile des exploitants de métiers forains ou analogues et d'appareils mécaniques et électriques |  | 1997-11-20 | 1997-11-20 |
 | [I 2 03.12](I%202%2003.12%20R%C3%A8glement%20concernant%20l%27organisation%20des%20ventes%20de%20charit%C3%A9%2C%20bazars%20ou%20manifestations%20analogues.md) | Règlement concernant l'organisation des ventes de charité, bazars ou manifestations analogues |  | 1994-01-01 | 1994-01-01 |
