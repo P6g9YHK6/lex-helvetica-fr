@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [411.106](411.106%20Arr%C3%AAt%C3%A9%20concernant%20le%20livret%20scolaire%20de%20l%27enseignement%20obligatoire%20%28O%C3%89val%29.md) | Arrêté concernant le livret scolaire de l'enseignement obligatoire | OÉval | 1976-09-01 | 1976-09-01 |
+| [411.108](411.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27enseignement%20%C3%A0%20temps%20partiel%20dans%20les%20%C3%A9coles%20primaires%20du%20canton%20du%20Valais.md) | Arrêté relatif à l'enseignement à temps partiel dans les écoles primaires du canton du Valais |  | 1985-02-08 | 1985-02-08 |
