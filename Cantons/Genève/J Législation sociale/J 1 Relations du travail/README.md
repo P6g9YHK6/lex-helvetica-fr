@@ -2,15 +2,18 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [J 1 05](J%201%2005%20Loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28LIRT%29.md) | Loi sur l'inspection et les relations du travail | LIRT | 2004-05-15 | 2004-05-15 |
+| [J 1 05.01](J%201%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28RIRT%29.md) | Règlement d'application de la loi sur l'inspection et les relations du travail | RIRT | 2005-03-03 | 2005-03-03 |
 | [J 1 15](J%201%2015%20Loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28LCRCT%29.md) | Loi concernant la Chambre des relations collectives de travail | LCRCT | 2004-05-15 | 2004-05-15 |
+| [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d'application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2005-03-03 |
 | [J 1 20](J%201%2020%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20employ%C3%A9s%20%28LPGFE%29.md) | Loi protégeant les garanties fournies par les employés | LPGFE | 1959-04-01 | 1959-04-01 |
+| [J 1 30.04](J%201%2030.04%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20conditions%20d%27hygi%C3%A8ne%20et%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%28RComHyg%29.md) | Règlement de la commission consultative sur les conditions d'hygiène et de sécurité au travail | RComHyg | 2005-03-03 | 2005-03-03 |
 | [J 1 45](J%201%2045%20Loi%20sur%20les%20jours%20f%C3%A9ri%C3%A9s%20%28LJF%29.md) | Loi sur les jours fériés | LJF | 1991-01-01 | 1991-01-01 |
 | [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20r%C3%83%C2%A9glant%20les%20conditions%20de%20travail%20entre%20les%20employeurs%20agricoles%E2%80%A6%20%28CTT-Agri%29.md) | Contrat-type de travail rÃ©glant les conditions de travail entre les employeurs agricoles du canton de GenÃ ̈ve et les travailleurs agricoles | CTT-Agri | 2004-07-01 | 2004-07-01 |
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20r%C3%83%C2%A9glant%20les%20conditions%20de%20travail%20des%20travailleurs%E2%80%A6%20%28CTT-Flor%29.md) | Contrat-type de travail rÃ©glant les conditions de travail des travailleurs de la floriculture du canton de GenÃ ̈ve | CTT-Flor | 2004-07-01 | 2004-07-01 |
