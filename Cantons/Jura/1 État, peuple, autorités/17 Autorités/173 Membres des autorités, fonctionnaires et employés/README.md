@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [173.413.11](173.413.11%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1980-09-02 | 1980-09-02 |
 | [173.413.111](173.413.111%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1981-01-06 | 1981-01-06 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
+| [173.441](173.441%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20employ%C3%A9s%20dont%20l%E2%80%99activit%C3%A9%20ne%20figure%20pas%20dans%E2%80%A6.md) | Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions |  | 1981-06-09 | 1981-06-09 |
 | [173.461.915](173.461.915%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20des%20fonctionnaires%20de%20I%E2%80%99Ecole%20d%E2%80%99agriculture%E2%80%A6.md) | Ordonnance concernant le remboursement des dépenses des fonctionnaires de I’Ecole d’agriculture et ménagère rurale du Jura |  | 1980-01-01 | 1980-01-01 |
 | [173.471](173.471%20Ordonnance%20concernant%20le%20versement%20du%20traitement%20au%20personnel%20de%20I%E2%80%99Etat%20en%20cas%20de%20service%20militaire.md) | Ordonnance concernant le versement du traitement au personnel de I’Etat en cas de service militaire |  | 1979-01-01 | 1979-01-01 |
 | [173.52](173.52%20Loi%20concernant%20la%20pr%C3%A9voyance%20des%20membres%20du%20Gouvernement.md) | Loi concernant la prévoyance des membres du Gouvernement |  | 1979-01-01 | 1979-01-01 |
