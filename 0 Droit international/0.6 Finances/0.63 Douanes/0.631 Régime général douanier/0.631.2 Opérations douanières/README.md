@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
+![Actes: 94](https://img.shields.io/badge/Actes-94-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.631.242.012](0.631.242.012%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20de%20mat%C3%A9riel%20p%C3%A9dagogique%20%281970%29.md) | Convention douanière du 8 juin 1970 relative à l'importation temporaire de matériel pédagogique (avec annexe) |  | 1974-02-14 | 1991-10-01 ([RO 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
 | [0.631.242.031](0.631.242.031%20D%C3%A9cision%20no%201-95%20de%20la%20Commission%20mixte%2C%20concernant%20les%20invitations%20lanc%C3%A9es%E2%80%A6%20%28avec%20lettres%29.md) | Décision n<sup>o</sup> 1/95 de la Commission mixte du 26 octobre 1995, concernant les invitations lancées à la République de Pologne, la République de Hongrie, la République tchèque et  la République slovaque pour adhérer à la convention du 20 mai 1987 sur la simplification des formalités dans les échanges de marchandises (avec lettres) |  | 1996-01-01 | 1996-01-01 ([RO 1996 1053](https://fedlex.data.admin.ch/eli/oc/1996/1053_1053_1053)) |
+| [0.631.242.04](0.631.242.04%20Convention%20relative%20%C3%A0%20un%20r%C3%A9gime%20de%20transit%20commun%20%28avec%20appendices%20et%20prot.%20add.%29.md) | Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.) |  | 1988-01-01 | 1999-03-31 ([RO 1999 2192](https://fedlex.data.admin.ch/eli/oc/1999/346)) |
 | [0.631.242.041](0.631.242.041%20D%C3%A9cision%20no%201-95%20de%20la%20Commission%20mixte%2C%20concernant%20les%20invitations%20lanc%C3%A9es%E2%80%A6%20%28avec%20lettres%29.md) | Décision n<sup>o</sup> 1/95 de la Commission mixte, du 26 octobre 1995, concernant les invitations lancées à la République de  Pologne, la République de Hongrie, la République tchèque et  la République slovaque pour adhérer à la convention du 20  mai 1987 relative à un régime de transit commun (avec lettres) |  | 1996-01-01 | 1996-01-01 ([RO 1996 1064](https://fedlex.data.admin.ch/eli/oc/1996/1064_1064_1064)) |
 | [0.631.242.044](0.631.242.044%20D%C3%A9cision%20no%204-94%20de%20la%20Commission%20mixte%20fixant%20des%20mesures%20transitoires%20pour%20l%27application%E2%80%A6%20%281994%29.md) | Décision n<sup>o</sup> 4/94 de la Commission mixte du 8 décembre 1994 fixant des mesures transitoires pour l'application de la convention du 20 mai 1987 relative à un régime de transit commun |  | 1995-01-01 | 1995-01-01 ([RO 1995 527](https://fedlex.data.admin.ch/eli/oc/1995/527_527_527)) |
 | [0.631.242.349](0.631.242.349%20Convention%20touchant%20le%20contr%C3%B4le%20du%20mouvement%20des%20boissons%20entre%20la%20France%20et%20la%20Suisse%20%281877%29.md) | Convention du 10 août 1877 touchant le contrôle du mouvement des boissons entre la France et la Suisse |  | 1878-04-10 | 1878-04-10 ([RO 3 377](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
