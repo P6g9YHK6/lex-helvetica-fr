@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.274.181.651](0.274.181.651%20%C3%89change%20de%20lettres%20concernant%20l%27application%20avec%20les%20Bahamas%20de%20la%20convention%20conclue%20le%203%E2%80%A6%20%281977%29.md) | Échange de lettres des 3 mars/3 mai 1977 concernant l'application entre la Suisse et les Bahamas de la convention conclue le 3 décembre 1937 par la Suisse et la  Grande-Bretagne en matière de procédure civile |  | 1977-05-03 | 1977-05-03 ([RO 1977 905](https://fedlex.data.admin.ch/eli/oc/1977/905_905_905)) |
 | [0.274.181.721](0.274.181.721%20D%C3%A9claration%20avec%20la%20Belgique%20concernant%20la%20transmission%20directe%20des%20actes%20judiciaires%2C%20etc%20%281900%29.md) | Déclaration du 29 novembre 1900 entre la Suisse et la Belgique concernant la transmission directe des actes judiciaires, etc. |  | 1900-11-29 | 1900-11-29 ([RO 18 271](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20Convention%20avec%20la%20Belgique%20sur%20l%27assistance%20judiciaire%20devant%20les%20tribunaux%20%28b%C3%A9n%C3%A9fice%20du%20pauvre%29.md) | Convention du 9 décembre 1886 entre la Suisse et la Belgique sur l'assistance judiciaire devant les tribunaux (bénéfice du pauvre) |  | 1886-12-30 | 1886-12-30 ([RO 9 336](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
+| [0.274.183.191](0.274.183.191%20%C3%89change%20de%20notes%20concernant%20l%27application%20avec%20la%20Dominique%20de%20la%20Convention%20conclue%20avec%E2%80%A6%20%281987%29.md) | Échange de notes des 7 juillet/26 août 1987 concernant l'application entre la Suisse et la Dominique de la Convention du 3 décembre 1937 conclue entre la Suisse et la Grande-Bretagne en matière de procédure civile |  | 1978-11-03 | 1978-11-03 ([RO 1987 1475](https://fedlex.data.admin.ch/eli/oc/1987/1475_1475_1475)) |
 | [0.274.183.431](0.274.183.431%20%C3%89change%20de%20lettres-27%20mars%201972%20concernant%20l%27application%20avec%20les%20Fidji%20de%20la%20Convention%20conclue%E2%80%A6%20%281972%29.md) | Échange de lettres des 20 octobre 1971/27 mars 1972 concernant l'application entre la Suisse et les Fidji de la Convention du 3 décembre 1937 conclue entre la Suisse et la Grande-Bretagne en matière de procédure civile |  | 1970-10-10 | 1970-10-10 ([RO 1972 803](https://fedlex.data.admin.ch/eli/oc/1972/795_803_727)) |
 | [0.274.183.721](0.274.183.721%20Convention%20r%C3%A9glant%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20civile%20et%20commerciale%20avec%20la%20Gr%C3%A8ce%20%281934%29.md) | Convention du 30 mars 1934 réglant l'entraide judiciaire en matière civile et commerciale entre la Suisse et la Grèce |  | 1938-01-27 | 1938-01-27 ([RO 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
 | [0.274.184.181](0.274.184.181%20%C3%89change%20de%20notes%20avec%20la%20Hongrie%20concernant%20la%20transmission%20d%27actes%20judiciaires%E2%80%A6%20%281972%29.md) | Échange de notes du 30 octobre 1972 entre la Suisse et la Hongrie concernant la transmission d'actes judiciaires et extrajudiciaires et de commissions rogatoires |  | 1972-10-30 | 1972-10-30 ([RO 1972 2866](https://fedlex.data.admin.ch/eli/oc/1972/2811_2866_2645)) |
