@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [414.71](414.71%20Arr%C3%AAt%C3%A9%20concernant%20le%20registre%20de%20la%20profession%20et%20l%27ex%C3%A9cution%20des%20commandes%20de%20l%27Etat%E2%80%A6.md) | Arrêté concernant le registre de la profession et l'exécution des commandes de l'Etat et des communes |  | 1967-05-12 | 1967-05-12 |
 | [414.711](414.711%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20professions%20%C3%A0%20inscrire%20dans%20le%20registre%20de%20la%20profession.md) | Arrêté désignant les professions à inscrire dans le registre de la profession |  | 1939-04-25 | 1939-04-25 |
 | [414.712](414.712%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20professions%20%C3%A0%20inscrire%20dans%20le%20registre%20de%20la%20profession.md) | Arrêté désignant les professions à inscrire dans le registre de la profession |  | 1940-11-29 | 1940-11-29 |
 | [414.714](414.714%20Arr%C3%AAt%C3%A9%20concernant%20l%27inscription%20au%20registre%20de%20la%20profession%20des%20m%C3%A9caniciens%20en%20automobiles.md) | Arrêté concernant l'inscription au registre de la profession des mécaniciens en automobiles |  | 1941-12-12 | 1941-12-12 |
