@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Domaines
 
@@ -35,6 +35,7 @@
 | [0.974.247.2](0.974.247.2%20Accord%20concernant%20la%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20du%20Kenya%20%281970%29.md) | Accord du 5 mai 1970 concernant la coopération technique et scientifique entre la Confédération Suisse et la République du Kenya |  | 1970-05-05 | 1970-05-05 ([RO 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.254.12](0.974.254.12%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20du%20Mali%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord de coopération technique du 6 octobre 1977 entre la Confédération suisse et la République du Mali (avec échange de lettres) |  | 1977-10-06 | 1977-10-06 ([RO 1978 477](https://fedlex.data.admin.ch/eli/oc/1978/477_477_477)) |
 | [0.974.258.1](0.974.258.1%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20le%20Gouvernement%20royal%20du%20N%C3%A9pal%20%281972%29.md) | Accord de coopération technique du 18 août 1972 entre le Conseil fédéral suisse et le Gouvernement royal du Népal |  | 1973-03-06 | 1973-03-06 ([RO 1973 887](https://fedlex.data.admin.ch/eli/oc/1973/887_887_888)) |
+| [0.974.258.5](0.974.258.5%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Nicaragua%20%281994%29.md) | Accord du 12 avril 1994 entre le Conseil fédéral suisse et le Gouvernement de la République du Nicaragua |  | 1994-04-12 | 1994-04-12 ([RO 2002 3558](https://fedlex.data.admin.ch/eli/oc/2002/533)) |
 | [0.974.258.92](0.974.258.92%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20du%20Niger%20%281978%29.md) | Accord de coopération technique du 7 août 1978 entre la Confédération suisse et la République du Niger |  | 1978-08-07 | 1978-08-07 ([RO 1978 1573](https://fedlex.data.admin.ch/eli/oc/1978/1573_1573_1573)) |
 | [0.974.262.3](0.974.262.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20islamique%20du%20Pakistan%20%281966%29.md) | Accord de coopération technique et scientifique du 24 novembre 1966 entre la Confédération suisse et la République islamique du Pakistan |  | 1967-05-25 | 1967-05-25 ([RO 1967 1161](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.263.2](0.974.263.2%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%281971%29.md) | Accord de coopération technique et scientifique du 20 mai 1971 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République du Paraguay |  | 1971-11-06 | 1971-11-06 ([RO 1971 1653](https://fedlex.data.admin.ch/eli/oc/1971/1653_1653_1653)) |
