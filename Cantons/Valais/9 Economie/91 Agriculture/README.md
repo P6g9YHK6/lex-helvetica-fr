@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -13,5 +13,6 @@
 | [916.110](916.110%20R%C3%A8glement%20relatif%20%C3%A0%20l%27organisation%20de%20la%20Centrale%20cantonale%20des%20bl%C3%A9s.md) | Règlement relatif à l'organisation de la Centrale cantonale des blés |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9limitation%20en%20zones%20du%20vignoble.md) | Arrêté concernant la délimitation en zones du vignoble |  | 1980-10-03 | 1980-10-03 |
 | [916.401](916.401%20Ordonnance%20concernant%20la%20lutte%20contre%20la%20rhinotrach%C3%A9ite%20infectieuse%20et%20la%20vulvovaginite%E2%80%A6%20%28IBR-IPV%29.md) | Ordonnance concernant la lutte contre la rhinotrachéite infectieuse et la vulvovaginite pustuleuse infectieuse des bovidés (IBR-IPV) |  | 1984-01-10 | 1984-01-10 |
+| [916.402](916.402%20Ordonnance%20concernant%20les%20mesures%20compl%C3%A9mentaires%20%C3%A0%20prendre%20dans%20la%20lutte%20contre%20la%20m%C3%A9trite%E2%80%A6%20%28MCE%29.md) | Ordonnance concernant les mesures complémentaires à prendre dans la lutte contre la métrite contagieuse équine (MCE) |  | 1989-03-15 | 1989-03-15 |
 | [916.406](916.406%20Loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27exercice%20intercantonal%20du%20commerce%20de%20b%C3%A9tail.md) | Loi d'adhésion au concordat sur l'exercice intercantonal du commerce de bétail |  | 1925-01-01 | 1925-01-01 |
 | [917.100](917.100%20Ordonnance%20concernant%20l%27assurance%20contre%20les%20accidents%20professionnels%20et%20la%20pr%C3%A9vention%20des%20accidents%E2%80%A6.md) | Ordonnance concernant l'assurance contre les accidents professionnels et la prévention des accidents dans l'agriculture |  | 1972-01-01 | 1972-01-01 |
