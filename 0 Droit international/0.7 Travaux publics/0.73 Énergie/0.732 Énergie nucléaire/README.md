@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [0.732.211.36](0.732.211.36%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20l%27information%20mutuelle%E2%80%A6%20%281982%29.md) | Accord du 10 août 1982 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République fédérale d'Allemagne sur l'information mutuelle lors de la construction et de l'exploitation d'installations nucléaires proches de la frontière (avec annexe) |  | 1983-09-19 | 1983-09-19 ([RO 1983 1335](https://fedlex.data.admin.ch/eli/oc/1983/1335_1335_1335)) |
 | [0.732.321.36](0.732.321.36%20Convention%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20protection%20contre%E2%80%A6%20%281978%29.md) | Convention du 31 mai 1978 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale d'Allemagne sur la protection contre les radiations en cas d'alarme |  | 1979-01-10 | 1988-03-25 ([RO 1988 779](https://fedlex.data.admin.ch/eli/oc/1988/779_779_779)) |
 | [0.732.321.361](0.732.321.361%20%C3%89change%20de%20notes%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20concernant%20l%27application%E2%80%A6%20%281986%29.md) | Échange de notes du 25 juillet 1986 entre la Suisse et la République fédérale d'Allemagne concernant l'application de la Convention des 31 mai 1978/15 février 1980/25 juillet 1986 sur la protection contre les radiations en cas d'alarme |  | 1988-03-25 | 1988-03-25 ([RO 1988 781](https://fedlex.data.admin.ch/eli/oc/1988/781_781_781)) |
+| [0.732.915.8](0.732.915.8%20Accord%20avec%20le%20Gouvernement%20de%20l%27Australie%20concernant%20l%27utilisation%20pacifique%20de%20l%27%C3%A9nergie%E2%80%A6%20%281986%29.md) | Accord du 28 janvier 1986 entre le Gouvernement de la Confédération suisse et le Gouvernement de l'Australie concernant l'utilisation pacifique de l'énergie atomique (avec annexes et échanges de lettres) |  | 1988-07-27 | 1988-07-27 ([RO 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
