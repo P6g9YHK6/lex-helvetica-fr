@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [141.1](141.1%20Loi%20sur%20le%20droit%20de%20cit%C3%A9%20valaisan.md) | Loi sur le droit de cité valaisan |  | 1995-05-01 | 1995-05-01 |
 | [141.100](141.100%20R%C3%A8glement%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20droit%20de%20cit%C3%A9%20valaisan.md) | Règlement concernant l'exécution de la loi sur le droit de cité valaisan |  | 1995-05-01 | 1995-05-01 |
 | [142.4](142.4%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20mesures%20de%20contrainte%20en%20mati%C3%A8re%20de%20droit%E2%80%A6%20%28LALMC%29.md) | Loi d'application de la loi fédérale sur les mesures de contrainte en matière de droit des étrangers | LALMC | 1997-07-15 | 1997-07-15 |
+| [142.400](142.400%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20mesures%E2%80%A6%20%28OLALMC%29.md) | Ordonnance d'exécution de la loi d'application de la loi fédérale sur les mesures de contrainte en matière de droit des étrangers | OLALMC | 1997-07-15 | 1997-07-15 |
 | [143.100](143.100%20R%C3%A8glement%20concernant%20la%20d%C3%A9livrance%20des%20actes%20d%27origine.md) | Règlement concernant la délivrance des actes d'origine |  | 1996-03-06 | 1996-03-06 |
 | [143.102](143.102%20Arr%C3%AAt%C3%A9%20concernant%20la%20carte%20de%20l%C3%A9gitimation%20pour%20le%20retrait%20de%20billets%20d%27indig%C3%A8ne.md) | Arrêté concernant la carte de légitimation pour le retrait de billets d'indigène |  | 1994-12-01 | 1994-12-01 |
