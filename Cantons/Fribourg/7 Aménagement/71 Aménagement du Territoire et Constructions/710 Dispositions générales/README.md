@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [710.1](710.1%20Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28LATeC%29.md) | Loi sur l'aménagement du territoire et les constructions | LATeC | 2004-02-01 | 2004-02-01 |
+| [710.11](710.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28ReLATeC%29.md) | Règlement d’exécution de la loi du 9 mai 1983 sur l’aménagement du territoire et les constructions | ReLATeC | 2005-04-01 | 2005-04-01 |
 | [710.2](710.2%20D%C3%A9cret%20fixant%20les%20id%C3%A9es%20directrices%20et%20les%20objectifs%20en%20mati%C3%A8re%20d%E2%80%99am%C3%A9nagement%20du%20territoire.md) | Décret fixant les idées directrices et les objectifs en matière d’aménagement du territoire |  | 2000-01-01 | 2000-01-01 |
 | [710.31](710.31%20Ordonnance%20portant%20adoption%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption du plan directeur cantonal |  | 2002-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
