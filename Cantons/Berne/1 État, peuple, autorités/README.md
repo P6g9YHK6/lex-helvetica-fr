@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [15](15%20Autorit%C3%A9s/) | Autorités | <details><summary>4 actes, voir le contenu</summary>📂 <a href="15%20Autorit%C3%A9s/151%20Grand%20Conseil/">151</a> Grand Conseil (1)<br>📂 <a href="15%20Autorit%C3%A9s/152%20Conseil-ex%C3%A9cutif%20et%20administration/">152</a> Conseil-exécutif et administration (3)</details> |
+| [15](15%20Autorit%C3%A9s/) | Autorités | <details><summary>5 actes, voir le contenu</summary>📂 <a href="15%20Autorit%C3%A9s/151%20Grand%20Conseil/">151</a> Grand Conseil (2)<br>📂 <a href="15%20Autorit%C3%A9s/152%20Conseil-ex%C3%A9cutif%20et%20administration/">152</a> Conseil-exécutif et administration (3)</details> |
 | [17](17%20Communes/) | Communes | <details><summary>1 actes, voir le contenu</summary>📂 <a href="17%20Communes/170%20Dispositions%20fondamentales/">170</a> Dispositions fondamentales (1)</details> |
