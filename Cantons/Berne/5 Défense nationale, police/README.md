@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [51](51%20D%C3%A9fense%20militaire/) | Défense militaire | <details><summary>2 actes, voir le contenu</summary>📂 <a href="51%20D%C3%A9fense%20militaire/515%20Militaires/">515</a> Militaires (2)</details> |
 | [52](52%20D%C3%A9fense%20g%C3%A9n%C3%A9rale%20et%20secours%20en%20cas%20de%20catastrophe/) | Défense générale et secours en cas de catastrophe | <details><summary>2 actes, voir le contenu</summary>📂 <a href="52%20D%C3%A9fense%20g%C3%A9n%C3%A9rale%20et%20secours%20en%20cas%20de%20catastrophe/521%20Protection%20de%20la%20population/">521</a> Protection de la population (2)</details> |
-| [55](55%20Police/) | Police | <details><summary>2 actes, voir le contenu</summary>📂 <a href="55%20Police/551%20Dispositions%20g%C3%A9n%C3%A9rales/">551</a> Dispositions générales (2)</details> |
+| [55](55%20Police/) | Police | <details><summary>3 actes, voir le contenu</summary>📂 <a href="55%20Police/551%20Dispositions%20g%C3%A9n%C3%A9rales/">551</a> Dispositions générales (2)<br>📂 <a href="55%20Police/559%20Conventions%20intercantonales/">559</a> Conventions intercantonales (1)</details> |
