@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [122.90](122.90%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>3 actes, voir le contenu</summary>📄 <a href="122.90%20Dispositions%20g%C3%A9n%C3%A9rales/122.90.1%20D%C3%A9cret%20concernant%20l%27introduction%20dans%20l%27administration%20cantonale%2C%20%C3%A0%20titre%20exp%C3%A9rimental%E2%80%A6.md">122.90.1</a> Décret concernant l&#x27;introduction dans l&#x27;administration cantonale, à titre expérimental, de la gestion par mandats de prestations<br>📄 <a href="122.90%20Dispositions%20g%C3%A9n%C3%A9rales/122.90.11%20Ordonnance%20relative%20%C3%A0%20la%20gestion%20par%20prestations.md">122.90.11</a> Ordonnance relative à la gestion par prestations<br>📄 <a href="122.90%20Dispositions%20g%C3%A9n%C3%A9rales/122.90.12%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9signation%20des%20unit%C3%A9s%20administratives%20autoris%C3%A9es%20%C3%A0%20se%20g%C3%A9rer%20par%E2%80%A6.md">122.90.12</a> Ordonnance relative à la désignation des unités administratives autorisées à se gérer par prestations</details> |
 | [122.91](122.91%20March%C3%A9s%20publics/) | Marchés publics | <details><summary>3 actes, voir le contenu</summary>📄 <a href="122.91%20March%C3%A9s%20publics/122.91.1%20Loi%20sur%20les%20march%C3%A9s%20publics%20%28LCMP%29.md">122.91.1</a> Loi sur les marchés publics<br>📄 <a href="122.91%20March%C3%A9s%20publics/122.91.11%20R%C3%A8glement%20sur%20les%20march%C3%A9s%20publics%20%28RCMP%29.md">122.91.11</a> Règlement sur les marchés publics<br>📄 <a href="122.91%20March%C3%A9s%20publics/122.91.2%20Accord%20intercantonal%20de%201994%20sur%20les%20march%C3%A9s%20publics%20%28AIMP%201994%29.md">122.91.2</a> Accord intercantonal de 1994 sur les marchés publics</details> |
 | [122.92](122.92%20Construction%20de%20b%C3%A2timents/) | Construction de bâtiments | <details><summary>1 actes, voir le contenu</summary>📄 <a href="122.92%20Construction%20de%20b%C3%A2timents/122.92.12%20R%C3%A8glement%20concernant%20les%20commissions%20de%20b%C3%A2tisse%20de%20l%27Etat.md">122.92.12</a> Règlement concernant les commissions de bâtisse de l&#x27;Etat</details> |
 | [122.93](122.93%20Acquisition%20d%27immeubles/) | Acquisition d'immeubles | <details><summary>2 actes, voir le contenu</summary>📄 <a href="122.93%20Acquisition%20d%27immeubles/122.93.12%20R%C3%A8glement%20concernant%20la%20Commission%20d%27acquisition%20des%20immeubles.md">122.93.12</a> Règlement concernant la Commission d&#x27;acquisition des immeubles<br>📄 <a href="122.93%20Acquisition%20d%27immeubles/122.93.16%20Tarif%20des%20frais%20et%20honoraires%20per%C3%A7us%20par%20la%20Commission%20d%27acquisition%20des%20immeubles.md">122.93.16</a> Tarif des frais et honoraires perçus par la Commission d&#x27;acquisition des immeubles</details> |

@@ -2,13 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [122.73.1](122.73.1%20Loi%20sur%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%20de%20l%27Etat%20%28LCP%29.md) | Loi sur la Caisse de prévoyance du personnel de l'Etat | LCP | 1994-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.73.10](122.73.10%20Ordonnance%20concernant%20l%27adaptation%20de%20la%20loi%20sur%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%20de%20l%27Etat%E2%80%A6.md) | Ordonnance concernant l'adaptation de la loi sur la Caisse de prévoyance du personnel de l'Etat aux modifications de la LPP, de la LFLP et de leurs ordonnances |  | 2005-01-01 | 2005-01-01 |
+| [122.73.12](122.73.12%20Ordonnance%20concernant%20l%27affiliation%20des%20institutions%20externes%20%C3%A0%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%E2%80%A6.md) | Ordonnance concernant l'affiliation des institutions externes à la Caisse de prévoyance du personnel de l'Etat |  | 2005-01-01 | 2005-01-01 |
 | [122.73.13](122.73.13%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20fonctionnement%20du%20comit%C3%A9%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%E2%80%A6.md) | Arrêté fixant les modalités de fonctionnement du comité de la Caisse de prévoyance du personnel de l'Etat |  | 1994-01-01 | 1994-01-01 |
 | [122.73.14](122.73.14%20Arr%C3%AAt%C3%A9%20fixant%20les%20m%C3%A9thodes%20d%27arrondissement%20relatives%20au%20calcul%20des%20contributions%20et%20prestations%E2%80%A6.md) | Arrêté fixant les méthodes d'arrondissement relatives au calcul des contributions et prestations de la Caisse de prévoyance du personnel de l'Etat |  | 1994-01-01 | 1994-01-01 |
 | [122.73.16](122.73.16%20Arr%C3%AAt%C3%A9%20concernant%20l%27encouragement%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20du%20logement%20au%20moyen%20de%20la%20pr%C3%A9voyance%E2%80%A6.md) | Arrêté concernant l'encouragement à la propriété du logement au moyen de la prévoyance professionnelle pour les assurés de la Caisse de prévoyance du personnel de l'Etat |  | 1997-01-01 | 1997-01-01 |
