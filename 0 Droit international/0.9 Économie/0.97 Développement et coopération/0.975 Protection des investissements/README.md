@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
+![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [0.975.223.4](0.975.223.4%20Accord%20avec%20la%20R%C3%A9publique%20du%20Cap-Vert%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 28 octobre 1991 entre la Confédération suisse et la République du Cap-Vert concernant la promotion et la protection réciproque des investissements |  | 1992-05-06 | 1992-05-06 ([RO 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
 | [0.975.224.5](0.975.224.5%20Accord%20avec%20la%20R%C3%A9publique%20du%20Chili%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 24 septembre 1999 entre la Confédération suisse et la République du Chili concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 2002-05-02 | 2002-05-02 ([RO 2003 753](https://fedlex.data.admin.ch/eli/oc/2003/146)) |
 | [0.975.227.6](0.975.227.6%20Accord%20avec%20la%20R%C3%A9publique%20populaire%20d%C3%A9mocratique%20de%20Cor%C3%A9e%20concernant%20la%20promotion%E2%80%A6%20%281998%29.md) | Accord du 14 décembre 1998 entre la Confédération suisse et la République populaire démocratique de Corée concernant la promotion et la protection réciproque des investissements |  | 2000-11-15 | 2000-11-15 ([RO 2012 673](https://fedlex.data.admin.ch/eli/oc/2012/102)) |
+| [0.975.228.5](0.975.228.5%20Accord%20avec%20la%20R%C3%A9publique%20du%20Costa%20Rica%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%282000%29.md) | Accord du 1<sup>er</sup> août 2000 entre la Confédération suisse et la République du Costa Rica concernant la promotion et la protection réciproque des investissements |  | 2002-11-19 | 2002-11-19 ([RO 2004 3927](https://fedlex.data.admin.ch/eli/oc/2004/556)) |
 | [0.975.229.1](0.975.229.1%20Accord%20avec%20la%20R%C3%A9publique%20de%20Croatie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281996%29.md) | Accord du 30 octobre 1996 entre la Confédération suisse et la République de Croatie concernant la promotion et la protection réciproque des investissements |  | 1997-06-17 | 1997-06-17 ([RO 2002 537](https://fedlex.data.admin.ch/eli/oc/2002/120)) |
 | [0.975.229.4](0.975.229.4%20Accord%20avec%20la%20R%C3%A9publique%20de%20Cuba%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%281996%29.md) | Accord du 28 juin 1996 entre la Confédération suisse et la République de Cuba concernant la promotion et la protection réciproques des investissements |  | 1997-11-07 | 1997-11-07 ([RO 1999 2135](https://fedlex.data.admin.ch/eli/oc/1999/333)) |
 | [0.975.231.6](0.975.231.6%20Accord%20avec%20la%20R%C3%A9publique%20de%20Djibouti%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%282001%29.md) | Accord du 4 février 2001 entre la Confédération suisse et la République de Djibouti concernant la promotion et la protection réciproque des investissements |  | 2001-06-10 | 2001-06-10 ([RO 2006 1925](https://fedlex.data.admin.ch/eli/oc/2006/300)) |
