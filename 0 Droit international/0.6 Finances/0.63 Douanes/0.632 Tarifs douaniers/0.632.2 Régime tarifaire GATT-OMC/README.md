@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Actes
 
@@ -37,6 +37,7 @@
 | [0.632.293.361](0.632.293.361%20Accord%20tarifaire%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281961%29.md) | Accord tarifaire du 20 novembre 1961 avec les États-Unis d'Amérique |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.293.361.1](0.632.293.361.1%20Liste%20des%20concessions%20accord%C3%A9es%20par%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20aux%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281961%29.md) | Liste des concessions accordées par la Confédération suisse aux États-Unis d'Amérique |  | 1963-01-01 | 1963-01-01 ([RO 1962 1699](https://fedlex.data.admin.ch/eli/oc/1962/1641_1699_1721)) |
 | [0.632.293.361.2](0.632.293.361.2%20Liste%20des%20concessions%20que%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20accordent%20%C3%A0%20la%20Suisse%20%281961%29.md) | Liste des concessions que les États-Unis d'Amérique accordent à la Suisse |  | 1963-01-01 | 1963-01-01 ([RO 1962 1705](https://fedlex.data.admin.ch/eli/oc/1962/1647_1705_1727)) |
+| [0.632.293.362](0.632.293.362%20Accord%20avec%20les%20%C3%89tats-Unis%20concernant%20le%20fromage%20%281979%29.md) | Accord du 12 avril 1979 entre la Suisse et les États-Unis concernant le fromage (avec annexes) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.293.362.1](0.632.293.362.1%20%C3%89change%20de%20lettres%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281979%29.md) | Échange de lettres du 12 avril 1979 entre la Suisse et les États-Unis d'Amérique |  | 1979-04-12 | 1979-04-12 ([RO 1979 2604](https://fedlex.data.admin.ch/eli/oc/1979/2599_2604_2604)) |
 | [0.632.293.451](0.632.293.451%20Avenant%20%C3%A0%20l%27accord%20commercial%20avec%20la%20Finlande%20%281958%29.md) | Avenant du 14 novembre 1958 à l'accord commercial du 24 juin 1927 entre la Suisse et la Finlande |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.451.1](0.632.293.451.1%20Liste%20des%20concessions%20que%20la%20Finlande%20accorde%20%C3%A0%20la%20Suisse%20%281958%29.md) | Liste des concessions que la Finlande accorde à la Suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 1974](https://fedlex.data.admin.ch/eli/oc/1959/1912_1974_1989)) |
