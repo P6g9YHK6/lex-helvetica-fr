@@ -3,8 +3,8 @@ sr: "101"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20260308/fr"
-version_date: "2026-03-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20290101/fr"
+version_date: "2029-01-01"
 type: "Arrêté fédéral soumis au référendum obligatoire"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Constitution fédérale de la Confédération suisse
 
-du 18 avril 1999 (État le 8 mars 2026)
+du 18 avril 1999 (État le 1<sup>er</sup> janvier 2029)
 
 **Préambule**
 
@@ -1541,7 +1541,11 @@ La législation sur la métrologie relève de la compétence de la Confédérati
 
 <sup>2</sup> Dans la mesure où la nature de l’impôt le permet, les principes de l’universalité, de l’égalité de traitement et de la capacité économique doivent, en particulier, être respectés.
 
+<sup>2bis</sup> Lors de la perception de l’impôt immobilier sur les résidences secondaires essentiellement à usage personnel, les cantons peuvent déroger aux principes visés à l’al. 2 dans les limites prévues par la législation fédérale et pour autant que la valeur locative des résidences secondaires à usage personnel ne soit pas imposée par la Confédération et les cantons.[^art_127-1]
+
 <sup>3</sup> La double imposition par les cantons est interdite. La Confédération prend les mesures nécessaires.
+
+[^art_127-1]: Accepté en [votation populaire du 28 sept. 2025](http://www.bk.admin.ch/ch/f/pore/va/20250928/index.html), en vigueur depuis le 1<sup>er</sup> janv. 2029 (AF du 20 déc. 2024, ACF du 30 avr. 2026, ACF du 1<sup>er</sup> avr. 2026; [RO **2026** 212](https://fedlex.data.admin.ch/eli/oc/2026/212); [FF **2024** 1773](https://fedlex.data.admin.ch/eli/fga/2024/1773), [2101](https://fedlex.data.admin.ch/eli/fga/2024/2101); [**2025** 17](https://fedlex.data.admin.ch/eli/fga/2025/17); [**2026** 1165](https://fedlex.data.admin.ch/eli/fga/2026/1165)).
 
 #### Art. 128 Impôts directs[^art_128-1]* <a id="art-128"></a>
 
@@ -4672,7 +4676,7 @@ Réserves
 - – en or 99
 - – monétaires 99
 
-Résidences secondaires 75*b,* 197 ch. 9
+Résidences secondaires 75*b*, 127, 197 ch. 9
 
 Respect
 
