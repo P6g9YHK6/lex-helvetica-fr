@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.748.127.192.72](0.748.127.192.72%20Accord%20avec%20le%20Congo-Brazzaville%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281964%29.md) | Accord du 24 octobre 1964 entre la Suisse et le Congo-Brazzaville relatif aux transports aériens réguliers |  | 1968-07-30 | 1968-07-30 ([RO 1966 743](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.192.73](0.748.127.192.73%20Accord%20avec%20la%20R%C3%A9publique%20D%C3%A9mocratique%20du%20Congo%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281970%29.md) | Accord du 21 janvier 1970 entre la Suisse et la République Démocratique du Congo relatif aux transports aériens réguliers |  | 1971-09-13 | 1975-02-03 ([RO 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.193.72](0.748.127.193.72%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20la%20Gr%C3%A8ce%20%281948%29.md) | Accord provisoire du 26 mai 1948 relatif aux lignes aériennes entre la Suisse et la Grèce |  | 1948-05-26 | 1948-05-26 ([RO 1949 523](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
+| [0.748.127.193.76](0.748.127.193.76%20Accord%20avec%20la%20R%C3%A9publique%20du%20Guatemala%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20internationaux%20%281974%29.md) | Accord du 27 février 1974 entre la Confédération Suisse et la République du Guatemala relatif aux transports aériens réguliers internationaux |  | 1975-04-08 | 1975-04-08 ([RO 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.193.81](0.748.127.193.81%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20R%C3%A9publique%20de%20Guin%C3%A9e%20%281963%29.md) | Accord du 1<sup>er</sup> février 1963 relatif aux services aériens entre la Confédération Suisse et la République de Guinée |  | 1964-01-18 | 1964-01-18 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.194.32](0.748.127.194.32%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20le%20Royaume%20de%20l%27Irak%20%281952%29.md) | Accord du 31 mars 1952 relatif aux services aériens entre la Suisse et le Royaume de l'Irak |  | 1956-06-30 | 1962-04-01 ([RO 1953 1233](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.194.41](0.748.127.194.41%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20l%27Irlande%20%281948%29.md) | Accord provisoire du 6 mai 1948 relatif aux lignes aériennes entre la Suisse et l'Irlande |  | 1948-05-06 | 1957-11-07 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
