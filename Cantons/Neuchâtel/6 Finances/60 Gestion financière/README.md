@@ -2,11 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [601.01](601.01%20Arr%C3%AAt%C3%A9%20fixant%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitation%20accord%C3%A9s%20par%20l%27Etat.md) | Arrêté fixant des conditions pour le calcul des subsides d'exploitation accordés par l'Etat |  | 1994-01-01 | 1994-01-01 |
+| [601.02](601.02%20Arr%C3%AAt%C3%A9%20fixant%20provisoirement%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitations%20accord%C3%A9s%20par%E2%80%A6%20%281994%29.md) | Arrêté fixant provisoirement des conditions pour le calcul des subsides d'exploitations accordés par l'Etat |  | 1994-01-01 | 1994-01-01 |
 | [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20%C5%93uvre%20de%20la%20LFinEC%20et%20du%20RLFinEC.md) | Arrêté concernant la mise en œuvre de la LFinEC et du RLFinEC |  | 1992-01-01 | 1992-01-01 |
 | [601.10](601.10%20D%C3%A9cret%20concernant%20l%27amortissement%20des%20diff%C3%A9rents%20postes%20de%20l%27actif%20des%20bilans%20de%20l%27Etat%E2%80%A6.md) | Décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes |  | 1980-10-21 | 1980-10-21 |
