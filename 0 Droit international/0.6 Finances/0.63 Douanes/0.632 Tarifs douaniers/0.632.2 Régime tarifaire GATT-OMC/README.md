@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -46,6 +46,7 @@
 | [0.632.293.451](0.632.293.451%20Avenant%20%C3%A0%20l%27accord%20commercial%20avec%20la%20Finlande%20%281958%29.md) | Avenant du 14 novembre 1958 à l'accord commercial du 24 juin 1927 entre la Suisse et la Finlande |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.451.1](0.632.293.451.1%20Liste%20des%20concessions%20que%20la%20Finlande%20accorde%20%C3%A0%20la%20Suisse%20%281958%29.md) | Liste des concessions que la Finlande accorde à la Suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 1974](https://fedlex.data.admin.ch/eli/oc/1959/1912_1974_1989)) |
 | [0.632.293.671](0.632.293.671%20Liste%20des%20concessions%20que%20le%20Royaume-Uni%20accorde%20%C3%A0%20la%20Suisse%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Royaume-Uni accorde à la Suisse (avec échange de lettres) |  | 1959-03-09 | 1959-03-09 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
+| [0.632.294.491](0.632.294.491%20R%C3%A9sultat%20des%20n%C3%A9gociations%20bilat%C3%A9rales%20men%C3%A9es%20entre%20les%20d%C3%A9l%C3%A9gations%20de%20Suisse%20et%20d%27Isra%C3%ABl%20dans%E2%80%A6%20%281979%29.md) | Résultat des négociations bilatérales menées entre les délégations de Suisse et d'Israël dans le cadre de négociations commerciales multilatérales, du 29 mars 1979 (avec annexes) |  | 1980-01-01 | 1980-01-01 ([RO 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
 | [0.632.294.541](0.632.294.541%20Protocole%20concernant%20la%20mise%20en%20vigueur%20des%20nouvelles%20concessions%20tarifaires%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Protocole du 22 novembre 1958 concernant la mise en vigueur des nouvelles concessions tarifaires et l'abrogation de l'Avenant du 14 juillet 1950 au traité de commerce entre la Suisse et l'Italie du 27 janvier 1923 (avec échange de lettres) |  | 1960-01-01 | 1960-01-01 ([RO 1959 2022](https://fedlex.data.admin.ch/eli/oc/1959/1958_2022_2044)) |
 | [0.632.294.542](0.632.294.542%20Protocole%20concernant%20l%27importation%20de%20bois%20et%20produits%20forestiers%20de%20Suisse%20en%20Italie%20%281958%29.md) | Protocole du 22 novembre 1958 concernant l'importation de bois et produits forestiers de Suisse en Italie |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20le%20traitement%20douanier%20de%20certaines%20marchandises%20%281958%29.md) | Échange de lettres du 22 novembre 1958 entre la Suisse et l'Italie concernant le traitement douanier de certaines marchandises |  | 1958-11-22 | 1958-11-22 ([RO 1959 2026](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
