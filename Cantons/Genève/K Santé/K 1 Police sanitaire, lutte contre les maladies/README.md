@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -34,6 +34,7 @@
 | [K 1 60](K%201%2060%20Loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%20et%20de%20tissus.md) | Loi sur les prélèvements et les transplantations d'organes et de tissus |  | 1996-05-18 | 1996-05-18 |
 | [K 1 60.01](K%201%2060.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%E2%80%A6.md) | Règlement d'application de la loi sur les prélèvements et les transplantations d'organes et de tissus |  | 2003-01-01 | 2003-01-01 |
 | [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 1999-03-20 |
+| [K 1 65.01](K%201%2065.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20cimeti%C3%A8res%20%28RCim%29.md) | Règlement d'exécution de la loi sur les cimetières | RCim | 2005-02-03 | 2005-02-03 |
 | [K 1 70](K%201%2070%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%27environnement%20%28LaLPE%29.md) | Loi d'application de la loi fédérale sur la protection de l'environnement | LaLPE | 2002-03-01 | 2002-03-01 |
 | [K 1 70.02](K%201%2070.02%20R%C3%A8glement%20d%27application%20transitoire%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%27environnement.md) | Règlement d'application transitoire de la loi fédérale sur la protection de l'environnement |  | 2003-07-03 | 2003-07-03 |
 | [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 1999-05-20 |
