@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [770.32](770.32%20Ordonnance%20sur%20le%20contr%C3%B4le%20obligatoire%20des%20installations%20de%20combustion%20%28OCIC%29.md) | Ordonnance sur le contrôle obligatoire des installations de combustion | OCIC | 1986-04-01 | 1992-01-01 |
+| [770.32](770.32%20Ordonnance%20sur%20le%20contr%C3%B4le%20obligatoire%20des%20installations%20de%20combustion%20%28OCIC%29.md) | Ordonnance sur le contrôle obligatoire des installations de combustion | OCIC | 1986-04-01 | 1992-07-01 |
