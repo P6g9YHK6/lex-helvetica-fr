@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [173.01.1](173.01.1%20R%C3%A8glement%20sur%20les%20offices%20judiciaires%20%28ROJ%29.md) | Règlement sur les offices judiciaires | ROJ | 2004-03-10 | 2004-03-10 |
 | [173.01.2](173.01.2%20Arr%C3%AAt%C3%A9%20sur%20les%20arrondissements%20judiciaires%20et%20le%20si%C3%A8ge%20des%20tribunaux%20d%27arrondissement%20%28AAJTJ%29.md) | Arrêté sur les arrondissements judiciaires et le siège des tribunaux d'arrondissement | AAJTJ | 2000-10-01 | 2000-10-01 |
 | [173.01.4](173.01.4%20R%C3%A8glement%20sur%20les%20autres%20activit%C3%A9s%20lucratives%20des%20magistrats%20professionnels%20de%20l%27ordre%E2%80%A6%20%28RAMOJ%29.md) | Règlement sur les autres activités lucratives des magistrats professionnels de l'ordre judiciaire | RAMOJ | 1999-04-01 | 1999-04-01 |
 | [173.01.5](173.01.5%20Arr%C3%AAt%C3%A9%20sur%20les%20d%C3%A9placements%20en%20mati%C3%A8re%20judiciaire%20%28ADJ%29.md) | Arrêté sur les déplacements en matière judiciaire | ADJ | 2000-10-01 | 2000-10-01 |
