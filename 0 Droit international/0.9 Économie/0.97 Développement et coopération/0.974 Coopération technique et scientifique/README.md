@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Domaines
 
@@ -17,6 +17,7 @@
 |---|---|---|---|---|
 | [0.974.19](0.974.19%20Statuts%20du%20Secr%C3%A9tariat%20international%20du%20service%20volontaire%20%28ISVS%29.md) | Statuts du Secrétariat international du service volontaire (ISVS), du 19 février 1965 |  | 1968-06-01 | 1968-06-01 ([RO 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.219.8](0.974.219.8%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20F%C3%A9d%C3%A9rative%20du%20Br%C3%A9sil%20%281968%29.md) | Accord de coopération technique et scientifique du 26 avril 1968 entre la Confédération suisse et la République Fédérative du Brésil |  | 1969-08-26 | 1969-08-26 ([RO 1969 1101](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
+| [0.974.224.5](0.974.224.5%20Accord-cadre%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20la%20R%C3%A9publique%20du%20Chili%20%281968%29.md) | Accord-cadre de coopération scientifique et technique du 5 décembre 1968 entre la Confédération suisse et la République du Chili |  | 1969-10-02 | 1969-10-02 ([RO 1969 1111](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.242.3](0.974.242.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20l%27Inde%20%281966%29.md) | Accord de coopération technique et scientifique du 27 septembre 1966 entre la Confédération suisse et le Gouvernement de l'Inde |  | 1966-09-27 | 1966-09-27 ([RO 1966 1567](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.262.3](0.974.262.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20islamique%20du%20Pakistan%20%281966%29.md) | Accord de coopération technique et scientifique du 24 novembre 1966 entre la Confédération suisse et la République islamique du Pakistan |  | 1967-05-25 | 1967-05-25 ([RO 1967 1161](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.264.1](0.974.264.1%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20%281964%29.md) | Accord de coopération technique du 9 septembre 1964 entre le Conseil fédéral suisse et le Gouvernement de la République du Pérou |  | 1964-10-31 | 1964-10-31 ([RO 1965 1004](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
