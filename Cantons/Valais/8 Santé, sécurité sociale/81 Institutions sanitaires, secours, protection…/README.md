@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [814](814%20Protection%20de%20l%27environnement/) | Protection de l'environnement | <details><summary>1 actes, voir le contenu</summary>📄 <a href="814%20Protection%20de%20l%27environnement/814.203%20Arr%C3%AAt%C3%A9%20concernant%20l%27assainissement%20urbain.md">814.203</a> Arrêté concernant l&#x27;assainissement urbain</details> |
+| [814](814%20Protection%20de%20l%27environnement/) | Protection de l'environnement | <details><summary>2 actes, voir le contenu</summary>📄 <a href="814%20Protection%20de%20l%27environnement/814.203%20Arr%C3%AAt%C3%A9%20concernant%20l%27assainissement%20urbain.md">814.203</a> Arrêté concernant l&#x27;assainissement urbain<br>📄 <a href="814%20Protection%20de%20l%27environnement/814.206%20Arr%C3%AAt%C3%A9%20concernant%20l%27exploitation%20de%20gravi%C3%A8res.md">814.206</a> Arrêté concernant l&#x27;exploitation de gravières</details> |
