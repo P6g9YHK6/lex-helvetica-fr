@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.725.121.1](0.725.121.1%20%C3%89change%20de%20lettres%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20suppression%20et%20l%27all%C3%A9gement%E2%80%A6%20%281978%29.md) | Échange de lettres du 9 juin 1978 entre la Confédération suisse et la République fédérale d'Allemagne sur la suppression et l'allégement des droits d'entrée lors de la construction, de l'entretien, des modifications et de l'exploitation de lieux de franchissement de la frontière et de ponts frontières |  | 1980-06-10 | 1980-06-10 ([RO 1980 960](https://fedlex.data.admin.ch/eli/oc/1980/960_960_960)) |
 | [0.725.151](0.725.151%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20relative%20%C3%A0%20la%20construction%20et%20%C3%A0%20l%27exploitation%20d%27un%E2%80%A6%20%281958%29.md) | Convention du 23 mai 1958 entre la Confédération suisse et la République italienne relative à la construction et à l'exploitation d'un tunnel routier sous le Grand-Saint-Bernard |  | 1959-06-13 | 1959-06-13 ([RO 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
