@@ -1,0 +1,11 @@
+# 📂 RS 641.5: Imposition des véhicules automobiles
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [641.514](641.514%20Ordonnance%20du%20DFF%20sur%20l%27int%C3%A9r%C3%AAt%20de%20retard%20pour%20l%27imp%C3%B4t%20sur%20les%20v%C3%A9hicules%20automobiles.md) | Ordonnance du DFF du 6 décembre 2001 sur l'intérêt de retard pour l'impôt sur les véhicules automobiles |  | 2002-01-01 | 2002-01-01 ([RO 2001 3382](https://fedlex.data.admin.ch/eli/oc/2001/506)) |
