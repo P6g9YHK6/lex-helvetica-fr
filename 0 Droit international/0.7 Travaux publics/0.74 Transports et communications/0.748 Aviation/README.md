@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.748.127.192.72](0.748.127.192.72%20Accord%20avec%20le%20Congo-Brazzaville%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281964%29.md) | Accord du 24 octobre 1964 entre la Suisse et le Congo-Brazzaville relatif aux transports aériens réguliers |  | 1968-07-30 | 1968-07-30 ([RO 1966 743](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.192.73](0.748.127.192.73%20Accord%20avec%20la%20R%C3%A9publique%20D%C3%A9mocratique%20du%20Congo%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281970%29.md) | Accord du 21 janvier 1970 entre la Suisse et la République Démocratique du Congo relatif aux transports aériens réguliers |  | 1971-09-13 | 1975-02-03 ([RO 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.192.81](0.748.127.192.81%20Accord%20avec%20la%20R%C3%A9publique%20de%20Cor%C3%A9e%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281975%29.md) | Accord du 15 décembre 1975 entre la Confédération Suisse et la République de Corée relatif aux transports aériens réguliers |  | 1976-11-20 | 1990-08-20 ([RO 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
+| [0.748.127.193.14](0.748.127.193.14%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20le%20Danemark%20%281950%29.md) | Accord du 22 juin 1950 relatif aux services aériens entre la Suisse et le Danemark |  | 1951-05-11 | 1997-02-12 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.25](0.748.127.193.25%20Accord%20avec%20les%20Emirats%20arabes%20unis%20relatif%20%C3%A0%20l%27%C3%A9tablissement%20de%20services%20a%C3%A9riens%20r%C3%A9guliers%E2%80%A6%20%281989%29.md) | Accord du 13 mars 1989 entre la Confédération suisse et les Emirats arabes unis relatif à l'établissement de services aériens réguliers entre leurs territoires respectifs et au-delà (avec annexe) |  | 1993-02-09 | 1993-02-09 ([RO 1993 1526](https://fedlex.data.admin.ch/eli/oc/1993/1526_1526_1526)) |
 | [0.748.127.193.27](0.748.127.193.27%20Accord%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281974%29.md) | Accord du 6 mai 1974 entre la Confédération Suisse et la République de l'Équateur relatif aux transports aériens réguliers |  | 1976-02-23 | 1976-02-23 ([RO 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
 | [0.748.127.193.32](0.748.127.193.32%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Espagne%20%281950%29.md) | Accord du 3 août 1950 relatif aux services aériens entre la Suisse et l'Espagne |  | 1950-08-03 | 1990-01-17 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
