@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [0.191.116.541](0.191.116.541%20Convention%20consulaire%20avec%20le%20Portugal%20%281883%29.md) | Convention consulaire du 27 août 1883 entre la Suisse et le Portugal |  | 1988-01-13 | 1988-01-13 ([RO 10 402](https://fedlex.data.admin.ch/eli/oc/10/443_402_443)) |
 | [0.191.116.631](0.191.116.631%20Trait%C3%A9%20consulaire%20avec%20la%20Roumanie%20%281880%29.md) | Traité consulaire du 14 février 1880 entre la Suisse et la Roumanie |  | 1881-01-31 | 1881-01-31 ([RO 5 263](https://fedlex.data.admin.ch/eli/oc/5/282_263_282)) |
 | [0.191.2](0.191.2%20Convention%20sur%20les%20missions%20sp%C3%A9ciales%20%281969%29.md) | Convention du 8 décembre 1969 sur les missions spéciales |  | 1985-06-21 | 2001-04-01 ([RO 2001 1007](https://fedlex.data.admin.ch/eli/oc/2001/144)) |
+| [0.191.21](0.191.21%20Protocole%20de%20signature%20facultative%20%C3%A0%20la%20Convention%20sur%20les%20missions%20sp%C3%A9ciales%20concernant%E2%80%A6%20%281969%29.md) | Protocole de signature facultative du 8 décembre 1969 à la Convention sur les missions spéciales concernant le règlement obligatoire des différends |  | 1985-06-21 | 2001-04-01 ([RO 2001 1008](https://fedlex.data.admin.ch/eli/oc/2001/145)) |
