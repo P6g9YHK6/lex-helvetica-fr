@@ -1,0 +1,109 @@
+<p align="center">
+  <img src=".github/logo.svg" alt="Lex Helvetica" width="320">
+</p>
+
+# Lex Helvetica: Droit fédéral en français
+
+**Tout le droit fédéral suisse, chaque version depuis 1828, sous forme d'historique Git.**
+
+| | |
+|---|---|
+| **Droit** | [![laws](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Flaws.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws) [![versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fversions.json)](https://p6g9yhk6.github.io/lex-helvetica/#/versions) [![articles](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Farticles.json)](https://p6g9yhk6.github.io/lex-helvetica/#/stats) [![ending](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fending.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?ending=1) |
+| **Historique** | [![commits](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fcommits.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/commits/main) [![files](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Ffiles.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/graphs/code-frequency) [![lines](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Flines.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/graphs/code-frequency) [![tags](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Ftags.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/tags) [![since](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fsince.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/first) [![last](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Flast.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/commit/main) [![year](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fyear.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/year) |
+| **Démocratie** | [![votes](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fvotes.json)](https://p6g9yhk6.github.io/lex-helvetica/#/votes) [![bodies](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fbodies.json)](https://p6g9yhk6.github.io/lex-helvetica/#/bodies) |
+| **À venir** | [![upcoming](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fupcoming.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) [![next](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fnext.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) |
+| **Langues** | [![translated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Ftranslated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?has=fr) [![stale](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fstale.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?stale=fr) |
+| **Données** | [![formats](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fformats.json)](https://p6g9yhk6.github.io/lex-helvetica/#/stats) [![words](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fwords.json)](https://p6g9yhk6.github.io/lex-helvetica/#/search) [![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fupdated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/status) [![repo size](https://img.shields.io/github/repo-size/P6g9YHK6/lex-helvetica-fr?color=555555)](https://github.com/P6g9YHK6/lex-helvetica-fr) |
+| **Liens** | [![site web: lex-helvetica](https://img.shields.io/badge/site%20web-lex--helvetica-A3261F)](https://p6g9yhk6.github.io/lex-helvetica/) [![source: Fedlex](https://img.shields.io/badge/source-Fedlex-555555)](https://www.fedlex.admin.ch) [![licence: MPL-2.0](https://img.shields.io/badge/licence-MPL--2.0-555555)](LICENSE.md) |
+
+Le Recueil systématique (RS) avec toutes les versions fournies par Fedlex. Chaque commit est un acte modificateur du Recueil officiel (RO), daté de son entrée en vigueur, avec l'autorité qui l'a adopté comme auteur. Le droit se lit ainsi avec les outils conçus pour le code source : historique, comparaison, recherche.
+
+| | | |
+|---|---|---|
+| 📜 | **Tout l'historique** | chaque version de chaque acte, du plus ancien texte consolidé à aujourd'hui |
+| 🔎 | **Suivre un article** | `git blame` montre quel acte du RO a introduit une ligne |
+| 📅 | **Le droit à une date** | tags `stand/AAAA-01-01` pour l'état au 1er janvier de chaque année |
+| 🏷️ | **Chaque acte du RO en tag** | `as/2020/5831` montre exactement ce qu'un acte a modifié |
+| 🔜 | **Droit à venir** | publié mais pas encore en vigueur : en pull requests dans le dépôt principal |
+| 🗂️ | **Ordre du RS** | dossiers selon la systématique, avec un sommaire dans chaque dossier |
+
+## Ce que vous pouvez en faire
+
+Historique d'un acte:
+
+```sh
+git log --format="%as %s" -- "1 État/10 Constitution fédérale/101 Constitution fédérale de la Confédération suisse (Cst.).md"
+```
+
+Qui a introduit quelle ligne:
+
+```sh
+git blame "1 État/10 Constitution fédérale/101 Constitution fédérale de la Confédération suisse (Cst.).md"
+```
+
+Le droit au 1er janvier 2010:
+
+```sh
+git switch --detach stand/2010-01-01
+```
+
+Ce qui a changé en un an:
+
+```sh
+git diff --stat stand/2023-01-01 stand/2024-01-01
+```
+
+Ce qu'un acte du RO a modifié:
+
+```sh
+git tag -l "as/2024/*"
+git show as/2024/1
+```
+
+Tout ce qui est entré en vigueur un jour donné:
+
+```sh
+git log --oneline --grep="^In-Force: 2024-01-01"
+```
+
+Tous les actes d'un office:
+
+```sh
+git log --oneline --grep="^Office: Office fédéral de la santé publique"
+```
+
+## Structure
+
+Dossiers et fichiers portent le numéro et le titre du RS. Chaque fichier commence par des métadonnées (numéro RS, ELI, version, entrée en vigueur, format source), suivies du texte en Markdown.
+
+```
+1 État/
+  10 Constitution fédérale/
+    101 Constitution fédérale de la Confédération suisse (Cst.).md
+```
+
+## Lire les commits
+
+L'auteur est l'autorité qui a adopté l'acte (Assemblée fédérale, Conseil fédéral, département, office), les coauteurs sont les offices compétents. La date d'auteur est l'entrée en vigueur, la date de commit la publication. À la fin de chaque message, des champs comme `AS`, `In-Force`, `Office`, `Curia-Vista` et `BBl` se cherchent avec `git log --grep` (leurs valeurs sont en français, sauf le numéro AS).
+
+## Droit à venir
+
+Les actes publiés mais pas encore en vigueur attendent en pull requests dans [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica/pulls), étiquetées avec leur date. Le jour de l'entrée en vigueur, ils arrivent sur `main`.
+
+## En chiffres
+
+| Actes | Historique depuis | Actes modificateurs |
+|---|---|---|
+| 1 | 1828 | 1 |
+
+## Licence et responsabilité
+
+Les actes législatifs ne sont pas protégés par le droit d'auteur (art. 5 LDA). La structure, les sommaires et les métadonnées sont sous [Mozilla Public License 2.0](LICENSE.md). Copie non officielle : seule la publication sur [fedlex.admin.ch](https://www.fedlex.admin.ch) fait foi.
+
+Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui contient toutes les langues comme sous-modules.
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [Cantons](Cantons/) | Cantons | <details><summary>1 actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a> Berne (1)</details> |
