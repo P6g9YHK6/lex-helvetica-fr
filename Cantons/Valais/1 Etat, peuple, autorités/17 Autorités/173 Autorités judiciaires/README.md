@@ -1,0 +1,11 @@
+# 📂 VS 173: Autorités judiciaires
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [173.105](173.105%20R%C3%A8glement%20fixant%20la%20contribution%20des%20communes%20aux%20frais%20d%27installation%20et%20de%20fonctionnement%E2%80%A6%20%28ReCC%29.md) | Règlement fixant la contribution des communes aux frais d'installation et de fonctionnement des tribunaux et des offices du ministère public | ReCC | 1980-09-05 | 1980-09-05 |
