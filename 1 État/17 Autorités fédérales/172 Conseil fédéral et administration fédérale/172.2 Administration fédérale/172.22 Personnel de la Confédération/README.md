@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [172.222](172.222%20Caisses%20d%27assurance/) | Caisses d'assurance | <details><summary>1 actes, voir le contenu</summary>📄 <a href="172.222%20Caisses%20d%27assurance/172.222.1%20Ordonnance%20r%C3%A9gissant%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28Statuts%20de%20la%20CFP%29%20%281994%29.md">172.222.1</a> Ordonnance du 24 août 1994 régissant la Caisse fédérale de pensions (Statuts de la CFP)</details> |
 
 ## Actes
 
