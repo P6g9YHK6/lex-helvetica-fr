@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [823.21](823.21%20Ordonnance%20limitant%20le%20nombre%20des%20%C3%A9trangers%20%28OLE%29.md) | Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE) | OLE | 1986-11-01 | 2002-06-01 ([RO 2002 1769](https://fedlex.data.admin.ch/eli/oc/2002/268)) |
+| [823.21](823.21%20Ordonnance%20limitant%20le%20nombre%20des%20%C3%A9trangers%20%28OLE%29.md) | Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE) | OLE | 1986-11-01 | 2002-11-01 ([RO 2002 3571](https://fedlex.data.admin.ch/eli/oc/2002/537)) |
