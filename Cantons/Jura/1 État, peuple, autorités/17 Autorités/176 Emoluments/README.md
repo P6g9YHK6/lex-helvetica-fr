@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [176.411](176.411%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20pour%20la%20d%C3%A9livrance%2C%20le%20renouvellement%20et%20l%E2%80%99annulation%20des%20actes%E2%80%A6.md) | Décret fixant les émoluments pour la délivrance, le renouvellement et l’annulation des actes d’origine |  | 1984-07-01 | 1984-07-01 |
 | [176.412](176.412%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20communaux%20en%20mati%C3%A8re%20de%20contr%C3%B4le%20des%20habitants.md) | Décret fixant les émoluments communaux en matière de contrôle des habitants |  | 1979-01-01 | 1979-01-01 |
 | [176.421](176.421%20D%C3%A9cret%20concernant%20les%20%C3%A9moluments%20de%20l%27autorit%C3%A9%20de%20protection%20de%20l%27enfant%20et%20de%20l%27adulte.md) | Décret concernant les émoluments de l'autorité de protection de l'enfant et de l'adulte |  | 1979-01-01 | 1979-01-01 |
+| [176.481](176.481%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif-cadre%20des%20%C3%A9moluments%20pour%20le%20contr%C3%B4le%20des%20viandes%20et%20le%20contr%C3%B4le%20des%20animaux%E2%80%A6.md) | Arrêté fixant le tarif-cadre des émoluments pour le contrôle des viandes et le contrôle des animaux avant abattage |  | 1998-07-01 | 1998-07-01 |
 | [176.511](176.511%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20judiciaires.md) | Décret fixant les émoluments judiciaires |  | 1996-01-01 | 1996-01-01 |
 | [176.521](176.521%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20et%20autres%20indemnit%C3%A9s%20en%20mati%C3%A8re%20de%20juridiction%20p%C3%A9nale.md) | Décret fixant les émoluments et autres indemnités en matière de juridiction pénale |  | 1992-01-29 | 1992-01-29 |
 | [176.531](176.531%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20juridiction%20administrative%20et%20constitutionnelle.md) | Décret fixant les émoluments en matière de juridiction administrative et constitutionnelle |  | 1987-03-01 | 1987-03-01 |
