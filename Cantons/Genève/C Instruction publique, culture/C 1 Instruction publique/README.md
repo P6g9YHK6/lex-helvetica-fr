@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -26,6 +26,8 @@
 | [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
 | [C 1 15.15](C%201%2015.15%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28RREM%29.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité | RREM | 1998-08-30 | 1998-08-30 |
 | [C 1 20.08](C%201%2020.08%20R%C3%A8glement%20concernant%20le%20remboursement%20partiel%20des%20%C3%A9colages%20aux%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20de%20musique%20%28REPEM%29.md) | Règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique | REPEM | 2002-09-01 | 2002-09-01 |
+| [C 1 23](C%201%2023%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20%C3%A9cole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20romande%20%28CHETSR%29.md) | Convention intercantonale relative à la Haute école de théâtre de Suisse romande | CHETSR | 2004-08-01 | 2004-08-01 |
+| [C 1 23.0](C%201%2023.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28HETSR%2C%20L-HETSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande (HETSR) | L-HETSR | 2004-08-01 | 2004-08-01 |
 | [C 1 25](C%201%2025%20Concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28CHEA%29.md) | Concordat concernant l'Ecole suisse d'ingénieurs en agriculture | CHEA | 1993-03-16 | 1993-03-16 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%27approbation%20du%20concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28L-CHEA%29.md) | Loi d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture | L-CHEA | 1992-12-12 | 1992-12-12 |
 | [C 1 26.04](C%201%2026.04%20R%C3%A8glement%20d%27admission%20HES-SO%20%28RAdmHES-SO%29.md) | Règlement d'admission HES-SO | RAdmHES-SO | 1999-03-01 | 1999-03-01 |
