@@ -2,12 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [832.301.1](832.301.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20traitement%20des%20dossiers%20de%20r%C3%A9duction%20de%20prix%20de%20pension%20aux%20pensionnaires%E2%80%A6.md) | Arrêté concernant le traitement des dossiers de réduction de prix de pension aux pensionnaires en institutions LESPA |  | 1998-01-01 | 1998-01-01 |
+| [832.310](832.310%20Arr%C3%AAt%C3%A9%20concernant%20la%20facturation%20des%20allocations%20pour%20impotents%20AVS-AI%20attribu%C3%A9es%E2%80%A6.md) | Arrêté concernant la facturation des allocations pour impotents AVS/AI attribuées à des pensionnaires soignés dans les établissements spécialisés pour personnes âgées et adultes handicapés ou dépendants reconnus du canton |  | 1998-01-01 | 1998-01-01 |
 | [832.32](832.32%20D%C3%A9cret%20concernant%20la%20cr%C3%A9ation%20d%27une%20Fondation%20des%20%C3%A9tablissements%20cantonaux%20pour%20personnes%20%C3%A2g%C3%A9es.md) | Décret concernant la création d'une Fondation des établissements cantonaux pour personnes âgées |  | 1996-01-01 | 1996-01-01 |
 | [832.322](832.322%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20%C3%A9tablissements%20cantonaux%20pour%20personnes%20%C3%A2g%C3%A9es.md) | Règlement général des établissements cantonaux pour personnes âgées |  | 1992-02-05 | 1992-02-05 |
 | [832.323](832.323%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20reconnaissance%20d%27utilit%C3%A9%20publique%20du%20home%20m%C3%A9dicalis%C3%A9%20psychiatrique%20Pavillon%20D%20%E2%80%A6.md) | Arrêté relatif à la reconnaissance d'utilité publique du home médicalisé psychiatrique "Pavillon D - Les Acacias", en tant qu'établissement spécialisé pour personnes âgées et adultes handicapés ou dépendants |  | 1989-02-22 | 1989-02-22 |
