@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [922.1](922.1%20Loi%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%20biotopes%20%28LCha%29.md) | Loi sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | LCha | 1997-07-01 | 1997-07-01 ([FR BL/AGS 1996 f 651 / d 660](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10049/pdf_file)) |
+| [922.11](922.11%20R%C3%A8glement%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%E2%80%A6%20%28RCha%29.md) | Règlement sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | RCha | 2000-08-01 | 2000-08-01 ([FR BL/AGS 2000 f 415 / d 389](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/12047/pdf_file)) |
 | [922.12](922.12%20R%C3%A8glement%20concernant%20l%E2%80%99examen%20d%E2%80%99aptitude%20pour%20chasseurs.md) | Règlement concernant l’examen d’aptitude pour chasseurs |  | 1999-05-10 | 2000-04-26 ([FR BL/AGS 2000 f 216 / d 223](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11957/pdf_file)) |
 | [922.121](922.121%20Ordonnance%20concernant%20les%20%C3%A9preuves%20et%20les%20conditions%20de%20r%C3%A9ussite%20de%20l%E2%80%99examen%20d%E2%80%99aptitude%20pour%E2%80%A6.md) | Ordonnance concernant les épreuves et les conditions de réussite de l’examen d’aptitude pour chasseurs |  | 1999-06-01 | 2000-06-01 ([FR BL/AGS 2000 f 244 / d 234](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11971/pdf_file)) |
 | [922.4](922.4%20Concordat%20sur%20l%E2%80%99exercice%20et%20la%20surveillance%20de%20la%20chasse.md) | Concordat sur l’exercice et la surveillance de la chasse |  | 1996-07-01 | 1998-03-01 ([FR BL/AGS 1998 f 248 / d 248](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10185/pdf_file)) |
