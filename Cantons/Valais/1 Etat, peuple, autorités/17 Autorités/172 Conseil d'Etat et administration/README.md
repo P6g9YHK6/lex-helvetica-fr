@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [172.216](172.216%20R%C3%A8glement%20concernant%20les%20apprentis%20de%20l%27administration%20centrale%20et%20des%20%C3%A9tablissements%20cantonaux.md) | Règlement concernant les apprentis de l'administration centrale et des établissements cantonaux |  | 1982-05-19 | 1982-05-19 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais |  | 1999-01-01 | 1999-01-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
+| [172.432](172.432%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20diverses%20et%20de%20d%C3%A9placement%C3%A0%20verser%20au%20personnel%20ouvrier%E2%80%A6.md) | Règlement fixant les indemnités diverses et de déplacementà verser au personnel ouvrier et aux cantonniers du Service des routes et des cours d’eau |  | 2005-01-01 | 2005-01-01 |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 1999-07-01 |
 | [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2001-01-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |

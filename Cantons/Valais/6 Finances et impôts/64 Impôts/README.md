@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [641.5](641.5%20Loi%20sur%20l%E2%80%99imposition%20des%20v%C3%A9hicules%20automobiles.md) | Loi sur l’imposition des véhicules automobiles |  | 2005-01-01 | 2005-01-01 |
 | [641.52](641.52%20Loi%20sur%20l%27imposition%20des%20bateaux.md) | Loi sur l'imposition des bateaux |  | 1996-01-01 | 1996-01-01 |
 | [642.034](642.034%20Accord%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%20%C3%A0%20l%27imposition%20des%20r%C3%A9mun%C3%A9rations%E2%80%A6.md) | Accord entre le Conseil fédéral suisse et le gouvernement de la République française relatif à l'imposition des rémunérations des travailleurs frontaliers |  | 1986-06-24 | 1986-06-24 |
 | [642.100](642.100%20R%C3%A8glement%20d%27application%20de%20la%20loi%20fiscale%20%28RALF%29.md) | Règlement d'application de la loi fiscale | RALF | 2001-01-01 | 2001-01-01 |

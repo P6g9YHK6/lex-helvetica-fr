@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [400.104](400.104%20R%C3%A8glement%20concernant%20l%27organisation%20de%20l%27ann%C3%A9e%20scolaire.md) | Règlement concernant l'organisation de l'année scolaire |  | 1973-03-14 | 1973-03-14 |
 | [400.105](400.105%20R%C3%A8glement%20concernant%20l%27apposition%20de%20signatures%20et%20de%20sceaux%20officiels%20sur%20des%20dipl%C3%B4mes%20ou%20documents%E2%80%A6.md) | Règlement concernant l'apposition de signatures et de sceaux officiels sur des diplômes ou documents similaires émanant d'institutions privées |  | 1999-01-01 | 1999-01-01 |
 | [400.106](400.106%20R%C3%A8glement%20concernant%20la%20reconnaissance%20d%27une%20%C3%A9cole%20secondaire%20priv%C3%A9e.md) | Règlement concernant la reconnaissance d'une école secondaire privée |  | 1965-11-01 | 1965-11-01 |
+| [400.107](400.107%20R%C3%A8glement%20concernant%20l%27inspection%20des%20%C3%A9coles%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%E2%80%A6.md) | Règlement concernant l'inspection des écoles de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré |  | 2005-01-01 | 2005-01-01 |
 | [400.108](400.108%20R%C3%A8glement%20fixant%20le%20statut%20de%20la%20commission%20scolaire.md) | Règlement fixant le statut de la commission scolaire |  | 1991-01-09 | 1991-01-09 |
 | [400.109](400.109%20R%C3%A8glement%20concernant%20le%20Conseil%20de%20l%27instruction%20publique.md) | Règlement concernant le Conseil de l'instruction publique |  | 1985-12-27 | 1985-12-27 |
 | [400.110](400.110%20R%C3%A8glement%20sur%20l%27orientation%20scolaire%20et%20professionnelle.md) | Règlement sur l'orientation scolaire et professionnelle |  | 1985-03-08 | 1985-03-08 |
