@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.353.936.74](0.353.936.74%20%C3%89change%20de%20notes-19%20septembre%201929%20concernant%20l%27application%20du%20trait%C3%A9%20anglo-suisse%20d%27extradition%E2%80%A6%20%281929%29.md) | Échange de notes des 30 novembre 1927/19 septembre 1929 concernant l'application du traité anglo-suisse d'extradition aux mandats britanniques |  | 1929-09-19 | 1929-09-19 ([RO 45 645](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
 | [0.353.936.77](0.353.936.77%20%C3%89change%20de%20notes%20concernant%20l%27application%20du%20trait%C3%A9%20anglo-suisse%20d%27extradition%20aux%20protectorats%E2%80%A6%20%281937%29.md) | Échange de notes des 15 février/16 mars 1937 concernant l'application du traité anglo-suisse d'extradition aux protectorats britanniques de Zanzibar et des îles Salomon |  | 1937-03-16 | 1937-03-16 ([RO 53 179](https://fedlex.data.admin.ch/eli/oc/53/179_179_)) |
 | [0.353.947.2](0.353.947.2%20%C3%89change%20de%20notes%20concernant%20le%20maintien%20en%20vigueur%20avec%20le%20Kenya%20du%20trait%C3%A9%20anglo-suisse%E2%80%A6%20%281965%29.md) | Échange de notes des 19 mai/21 septembre 1965 concernant le maintien en vigueur entre la Suisse et le Kenya du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1965-09-21 | 1965-09-21 ([RO 1966 957](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
+| [0.353.953.2](0.353.953.2%20%C3%89change%20de%20notes%20concernant%20le%20maintien%20en%20vigueur%20avec%20le%20Malawi%20du%20trait%C3%A9%20anglo-suisse%E2%80%A6%20%281967%29.md) | Échange de notes des 6 janvier/19 décembre 1967 concernant  le maintien en vigueur entre la Suisse et le Malawi du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1967-01-06 | 1967-01-06 ([RO 1968 168](https://fedlex.data.admin.ch/eli/oc/1968/162_168_170)) |
 | [0.353.961.8](0.353.961.8%20%C3%89change%20de%20notes%20concernant%20le%20maintien%20en%20vigueur%20avec%20l%27Ouganda%20du%20trait%C3%A9%20anglo-suisse%E2%80%A6%20%281965%29.md) | Échange de notes des 14 janvier/21 septembre 1965 concernant le maintien en vigueur entre la Suisse et l'Ouganda du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1965-01-01 | 1965-01-01 ([RO 1966 957](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
 | [0.353.962.3](0.353.962.3%20%C3%89change%20de%20notes-28%20novembre%201955%20concernant%20le%20maintien%20en%20vigueur%20avec%20le%20Pakistan%20du%20trait%C3%A9%E2%80%A6%20%281955%29.md) | Échange de notes des 11 décembre 1954/28 novembre 1955 concernant le maintien en vigueur entre la Suisse et le Pakistan du traité anglo-suisse d'extradition du 26 novembre 1880 |  | 1955-11-28 | 1955-11-28 ([RO 1955 1168](https://fedlex.data.admin.ch/eli/oc/1955/1146_1168_1176)) |
 | [0.353.963.2](0.353.963.2%20Convention%20d%27extradition%20avec%20le%20Paraguay%20%281906%29.md) | Convention d'extradition du 30 juin 1906 entre la Suisse et le Paraguay |  | 1907-10-26 | 1907-10-26 ([RO 23 676](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
