@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [142.21](142.21%20Ordonnance%20concernant%20le%20s%C3%A9jour%20et%20l%E2%80%99%C3%A9tablissement%20des%20%C3%A9trangers.md) | Ordonnance concernant le séjour et l’établissement des étrangers |  | 1995-12-01 | 1995-12-01 |
 | [142.22](142.22%20Ordonnance%20concernant%20la%20d%C3%A9claration%20du%20d%C3%A9part%20des%20%C3%A9trangers.md) | Ordonnance concernant la déclaration du départ des étrangers |  | 1979-01-01 | 1979-01-01 |
 | [142.25](142.25%20Ordonnance%20concernant%20la%20garantie%20exig%C3%A9e%20des%20%C3%A9trangers.md) | Ordonnance concernant la garantie exigée des étrangers |  | 1979-01-01 | 1979-01-01 |
+| [142.31](142.31%20Ordonnance%20fixant%20les%20comp%C3%A9tences%20et%20la%20proc%C3%A9dure%20en%20mati%C3%A8re%20d%27asile.md) | Ordonnance fixant les compétences et la procédure en matière d'asile |  | 1998-04-01 | 1998-04-01 |
