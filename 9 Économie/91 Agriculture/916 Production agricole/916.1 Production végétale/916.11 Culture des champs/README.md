@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [916.111](916.111%20C%C3%A9r%C3%A9ales%20panifiables/) | Céréales panifiables | <details><summary>2 actes, voir le contenu</summary>📄 <a href="916.111%20C%C3%A9r%C3%A9ales%20panifiables/916.111.121%20Ordonnance%20concernant%20la%20r%C3%A9serve%20suppl%C3%A9mentaire%20de%20bl%C3%A9.md">916.111.121</a> Ordonnance du 10 novembre 1959 concernant la réserve supplémentaire de blé<br>📄 <a href="916.111%20C%C3%A9r%C3%A9ales%20panifiables/916.111.414%20Ordonnance%20fixant%20les%20prix%20de%20vente%20du%20bl%C3%A9%20indig%C3%A8ne.md">916.111.414</a> Ordonnance du 19 septembre 1983 fixant les prix de vente du blé indigène</details> |
+| [916.111](916.111%20C%C3%A9r%C3%A9ales%20panifiables/) | Céréales panifiables | <details><summary>3 actes, voir le contenu</summary>📄 <a href="916.111%20C%C3%A9r%C3%A9ales%20panifiables/916.111.011%20Ordonnance%20du%20DFEP%20sur%20l%27approvisionnement%20du%20pays%20en%20bl%C3%A9.md">916.111.011</a> Ordonnance du DFEP du 16 juin 1986 sur l&#x27;approvisionnement du pays en blé<br>📄 <a href="916.111%20C%C3%A9r%C3%A9ales%20panifiables/916.111.121%20Ordonnance%20concernant%20la%20r%C3%A9serve%20suppl%C3%A9mentaire%20de%20bl%C3%A9.md">916.111.121</a> Ordonnance du 10 novembre 1959 concernant la réserve supplémentaire de blé<br>📄 <a href="916.111%20C%C3%A9r%C3%A9ales%20panifiables/916.111.414%20Ordonnance%20fixant%20les%20prix%20de%20vente%20du%20bl%C3%A9%20indig%C3%A8ne.md">916.111.414</a> Ordonnance du 19 septembre 1983 fixant les prix de vente du blé indigène</details> |
 | [916.112](916.112%20Autres%20c%C3%A9r%C3%A9ales/) | Autres céréales. Fourrages et pailles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="916.112%20Autres%20c%C3%A9r%C3%A9ales/916.112.231%20Ordonnance%20du%20DEFR%20sur%20les%20r%C3%A9gimes%20douaniers%20pr%C3%A9f%C3%A9rentiels%2C%20les%20valeurs%20de%20rendement%20et%20les%20recettes%E2%80%A6.md">916.112.231</a> Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard</details> |
 | [916.116](916.116%20Tabac/) | Tabac | <details><summary>1 actes, voir le contenu</summary>📄 <a href="916.116%20Tabac/916.116.4%20Ordonnance%20fixant%20les%20prix%20de%20production%20et%20les%20prix%20aux%20fabricants%20pour%20le%20tabac%20indig%C3%A8ne.md">916.116.4</a> Ordonnance du 18 décembre 1996 fixant les prix de production et les prix aux fabricants pour le tabac indigène</details> |
 
