@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [818.101](818.101%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20les%20maladies%20transmissibles%20de%20l%27homme%20%28Loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20LEp%29%20%281970%29.md) | Loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies) | LEp | 1974-07-01 | 2000-09-01 ([RO 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
+| [818.111](818.111%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20sur%20le%20contr%C3%B4le%20des%20transplants.md) | Arrêté fédéral du 22 mars 1996 sur le contrôle des transplants |  | 1996-08-01 | 2001-07-01 ([RO 2001 1505](https://fedlex.data.admin.ch/eli/oc/2001/220)) |
 | [818.141.1](818.141.1%20Ordonnance%20sur%20la%20d%C3%A9claration%20des%20maladies%20transmissibles%20de%20l%27homme%20%28Ordonnance%20sur%20la%20d%C3%A9claration%29.md) | Ordonnance du 13 janvier 1999 sur la déclaration des maladies transmissibles de l'homme (Ordonnance sur la déclaration) |  | 1999-03-01 | 1999-03-01 ([RO 1999 1092](https://fedlex.data.admin.ch/eli/oc/1999/144)) |
 | [818.141.11](818.141.11%20Ordonnance%20du%20DFI%20sur%20les%20d%C3%A9clarations%20de%20m%C3%A9decin%20et%20de%20laboratoire.md) | Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire |  | 1999-03-01 | 2001-02-01 ([RO 2001 285](https://fedlex.data.admin.ch/eli/oc/2001/58)) |
