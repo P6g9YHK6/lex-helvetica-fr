@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [836](836%20Allocations%20familiales/) | Allocations familiales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="836%20Allocations%20familiales/836.100%20Ordonnance%20cantonale%20sur%20les%20allocations%20familiales%20%28OcAFam%29.md">836.100</a> Ordonnance cantonale sur les allocations familiales</details> |
 
 ## Actes
 
