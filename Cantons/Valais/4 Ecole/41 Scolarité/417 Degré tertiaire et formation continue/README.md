@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [417.22](417.22%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20centre%20de%20formation%20p%C3%A9dagogique%20et%20sociale.md) | Loi concernant la création d'un centre de formation pédagogique et sociale |  | 1989-02-01 | 1989-02-01 |
 | [417.23](417.23%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27une%20%C3%A9cole%20suisse%20de%20tourisme.md) | Loi concernant la création d'une école suisse de tourisme |  | 2000-04-01 | 2000-04-01 |
 | [417.235](417.235%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20de%20l%27Ecole%20suisse%20de%20tourisme%20%28EST%29.md) | Règlement fixant le statut du corps enseignant de l'Ecole suisse de tourisme (EST) |  | 1993-01-01 | 1993-01-01 |
+| [417.4](417.4%20Loi%20sur%20la%20formation%20continue%20des%20adultes%20%28LFCA%29.md) | Loi sur la formation continue des adultes | LFCA | 2001-07-01 | 2001-07-01 |
