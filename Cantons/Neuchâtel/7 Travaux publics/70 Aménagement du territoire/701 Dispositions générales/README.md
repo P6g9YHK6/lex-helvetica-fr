@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [701.011](701.011%20Arr%C3%AAt%C3%A9%20concernant%20l%27adoption%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire%E2%80%A6.md) | Arrêté concernant l'adoption du plan directeur cantonal de l'aménagement du territoire et les modifications apportées ultérieurement à ce plan |  | 1987-08-26 | 1987-08-26 |
 | [701.012](701.012%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la modification du plan directeur cantonal de l'aménagement du territoire |  | 1989-10-02 | 1989-10-02 |
 | [701.013](701.013%20Arr%C3%AAt%C3%A9%20concernant%20la%20deuxi%C3%A8me%20modification%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la deuxième modification du plan directeur cantonal de l'aménagement du territoire |  | 1991-08-16 | 1991-08-16 |
+| [701.014](701.014%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la modification du plan directeur cantonal de l'aménagement du territoire |  | 1993-06-23 | 1993-06-23 |
 | [701.05](701.05%20D%C3%A9cret%20concernant%20la%20protection%20des%20marais%2C%20des%20sites%20mar%C3%A9cageux%20et%20des%20zones%20alluviales%E2%80%A6.md) | Décret concernant la protection des marais, des sites marécageux et des zones alluviales d'importance nationale |  | 1990-08-29 | 1990-08-29 |
 | [701.06](701.06%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20le%20d%C3%A9partement%20charg%C3%A9%20de%20l%27application%20du%20d%C3%A9cret%20concernant%20la%20protection%E2%80%A6.md) | Arrêté désignant le département chargé de l'application du décret concernant la protection des marais, des sites marécageux et des zones alluviales d'importance nationale |  | 1990-08-29 | 1990-08-29 |
 | [701.5](701.5%20Convention%20relative%20%C3%A0%20la%20communaut%C3%A9%20d%27%C3%A9tudes%20pour%20l%27am%C3%A9nagement%20du%20territoire.md) | Convention relative à la communauté d'études pour l'aménagement du territoire |  | 1974-03-15 | 1974-03-15 |
