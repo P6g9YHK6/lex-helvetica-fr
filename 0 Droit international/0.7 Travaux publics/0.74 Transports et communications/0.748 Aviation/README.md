@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -57,6 +57,7 @@
 | [0.748.127.196.49](0.748.127.196.49%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Pologne%20relatif%20aux%20transports%20a%C3%A9riens%E2%80%A6%20%281961%29.md) | Accord du 18 mai 1961 entre le Conseil fédéral suisse et le Gouvernement de la République populaire de Pologne relatif aux transports aériens civils |  | 1963-05-13 | 1970-07-27 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.54](0.748.127.196.54%20Accord%20provisoire%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Portugal%20%28avec%20%C3%A9change%20de%20notes%29.md) | Accord provisoire du 9 décembre 1946 relatif aux transports aériens entre la Suisse et le Portugal (avec échange de notes) |  | 1946-12-09 | 1975-08-30 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.81](0.748.127.196.81%20Accord%20avec%20la%20R%C3%A9publique%20du%20S%C3%A9n%C3%A9gal%20relatif%20aux%20transports%20a%C3%A9riens%20%281963%29.md) | Accord du 23 janvier 1963 entre la Confédération Suisse et la République du Sénégal relatif aux transports aériens |  | 1964-09-07 | 1983-10-12 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
+| [0.748.127.196.91](0.748.127.196.91%20Accord%20avec%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281992%29.md) | Accord du 4 décembre 1992 entre la Confédération suisse et la République de Slovénie relatif au trafic aérien de lignes (avec annexe) |  | 1997-03-25 | 1997-03-25 ([RO 2002 2517](https://fedlex.data.admin.ch/eli/oc/2002/340)) |
 | [0.748.127.196.98](0.748.127.196.98%20Accord%20avec%20la%20R%C3%A9publique%20du%20Soudan%20relatif%20aux%20services%20a%C3%A9riens%20entre%20leurs%20territoires%E2%80%A6%20%281963%29.md) | Accord du 18 février 1963 entre la Confédération suisse et la République du Soudan relatif aux services aériens entre leurs territoires respectifs et au-delà |  | 1964-09-21 | 1983-04-04 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.14](0.748.127.197.14%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20Su%C3%A8de%20%281950%29.md) | Accord du 18 octobre 1950 relatif aux services aériens entre la Suisse et la Suède (avec annexe) |  | 1951-05-16 | 1997-02-12 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.49](0.748.127.197.49%20Accord%20avec%20la%20R%C3%A9publique%20togolaise%20relatif%20aux%20transports%20a%C3%A9riens%20%281980%29.md) | Accord du 3 décembre 1980 entre la Confédération suisse et la République togolaise relatif aux transports aériens (avec annexe) |  | 1983-04-12 | 1983-04-12 ([RO 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
