@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [834.2.12](834.2.12%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99%C3%A9valuation%20des%20besoins%20en%20soins%20et%20en%20accompagnement.md) | Arrêté sur l’évaluation des besoins en soins et en accompagnement |  | 2002-01-01 | 2002-01-01 ([FR BL/AGS 2001 f 650 / d 662](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9867/pdf_file)) |
+| [834.2.12](834.2.12%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99%C3%A9valuation%20des%20besoins%20en%20soins%20et%20en%20accompagnement.md) | Arrêté sur l’évaluation des besoins en soins et en accompagnement |  | 2002-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
