@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [417.200](417.200%20Formations%20m%C3%A9dicales/) | Formations médicales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="417.200%20Formations%20m%C3%A9dicales/417.271%20D%C3%A9cret%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20signer%20une%20convention%20avec%20la%20Fondation%20de%20l%27H%C3%B4pital%E2%80%A6%20%28DHM-EIA%29.md">417.271</a> Décret autorisant le Conseil d&#x27;Etat à signer une convention avec la Fondation de l&#x27;Hôpital de Morges et accordant un crédit pour la construction d&#x27;une école d&#x27;infirmières-assistantes</details> |
 | [417.400](417.400%20Formation%20des%20adultes/) | Formation des adultes | <details><summary>1 actes, voir le contenu</summary>📄 <a href="417.400%20Formation%20des%20adultes/417.411%20D%C3%A9cret%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%2C%20au%20nom%20de%20l%27Etat%20de%20Vaud%2C%20%C3%A0%20l%27Association%20pour%E2%80%A6%20%28DAGS%29.md">417.411</a> Décret autorisant le Conseil d&#x27;Etat à adhérer, au nom de l&#x27;Etat de Vaud, à l&#x27;Association pour le Gymnase du soir</details> |
