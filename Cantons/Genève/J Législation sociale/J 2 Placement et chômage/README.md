@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [J 2 10.12](J%202%2010.12%20R%C3%A8glement%20d%27application%20de%20l%27arr%C3%AAt%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral%20concernant%20la%20d%C3%A9claration%20du%20d%C3%A9part%E2%80%A6%20%28RaADDE%29.md) | Règlement d'application de l'arrêté du Conseil fédéral concernant la déclaration du départ des étrangers | RaADDE | 1994-01-01 | 1994-01-01 |
+| [J 2 25.01](J%202%2025.01%20R%C3%A8glement%20relatif%20%C3%A0%20l%27indexation%20des%20prestations%20cantonales%20accord%C3%A9es%20aux%20ch%C3%B4meurs%20en%20fin%E2%80%A6%20%28RIPCFD%29.md) | Règlement relatif à l'indexation des prestations cantonales accordées aux chômeurs en fin de droit | RIPCFD | 2003-01-01 | 2003-01-01 |
