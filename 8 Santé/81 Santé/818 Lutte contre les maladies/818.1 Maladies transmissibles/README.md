@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -12,5 +12,6 @@
 | [818.111](818.111%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20sur%20le%20contr%C3%B4le%20des%20transplants.md) | Arrêté fédéral du 22 mars 1996 sur le contrôle des transplants |  | 1996-08-01 | 2002-01-01 ([RO 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
 | [818.111.3](818.111.3%20Ordonnance%20sur%20le%20contr%C3%B4le%20transplants.md) | Ordonnance du 26 juin 1996 sur le contrôle transplants |  | 1996-08-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.123.1](818.123.1%20Ordonnance%20sur%20les%20laboratoires%20de%20microbiologie%20et%20de%20s%C3%A9rologie.md) | Ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie |  | 1996-08-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
+| [818.138.2](818.138.2%20Ordonnance%20sur%20la%20d%C3%A9sinfection%20et%20la%20d%C3%A9sinfestation.md) | Ordonnance du 4 novembre 1981 sur la désinfection et la désinfestation |  | 1982-01-01 | 2002-05-01 ([RO 2002 573](https://fedlex.data.admin.ch/eli/oc/2002/131)) |
 | [818.141.1](818.141.1%20Ordonnance%20sur%20la%20d%C3%A9claration%20des%20maladies%20transmissibles%20de%20l%27homme%20%28Ordonnance%20sur%20la%20d%C3%A9claration%29.md) | Ordonnance du 13 janvier 1999 sur la déclaration des maladies transmissibles de l'homme (Ordonnance sur la déclaration) |  | 1999-03-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.141.11](818.141.11%20Ordonnance%20sur%20les%20d%C3%A9clarations%20de%20m%C3%A9decin%20et%20de%20laboratoire.md) | Ordonnance sur les déclarations de médecin et de laboratoire |  | 1999-03-01 | 2002-01-01 ([RO 2001 3397](https://fedlex.data.admin.ch/eli/oc/2001/514)) |
