@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.631](0.631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/) | Régime général douanier | <details><summary>2 actes, voir le contenu</summary>📂 <a href="0.631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/0.631.2%20Op%C3%A9rations%20douani%C3%A8res/">0.631.2</a> Opérations douanières (2)</details> |
+| [0.631](0.631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/) | Régime général douanier | <details><summary>3 actes, voir le contenu</summary>📂 <a href="0.631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/0.631.2%20Op%C3%A9rations%20douani%C3%A8res/">0.631.2</a> Opérations douanières (3)</details> |
