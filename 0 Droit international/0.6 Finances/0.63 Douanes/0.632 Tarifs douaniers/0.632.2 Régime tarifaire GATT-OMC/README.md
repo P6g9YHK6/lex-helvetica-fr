@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [0.632.231.41](0.632.231.41%20Accord%20relatif%20aux%20obstacles%20techniques%20au%20commerce%20%281979%29.md) | Accord du 12 avril 1979 relatif aux obstacles techniques au commerce (avec annexes) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.43](0.632.231.43%20Accord%20relatif%20aux%20proc%C3%A9dures%20en%20mati%C3%A8re%20de%20licences%20d%27importation%20%281979%29.md) | Accord du 12 avril 1979 relatif aux procédures en matière de licences d'importation |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20D%C3%A9claration%20relative%20aux%20mesures%20commerciales%20prises%20%C3%A0%20des%20fins%20de%20balance%20des%20paiements%20%281979%29.md) | Déclaration relative aux mesures commerciales prises à des fins de balance des paiements |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.53](0.632.231.53%20Obligations%20contract%C3%A9es%20par%20la%20Suisse%20en%20mati%C3%A8re%20d%27importation%20de%20viande%20bovine%20%281979%29.md) | Obligations contractées par la Suisse en matière d'importation de viande bovine |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.61](0.632.231.61%20Mesures%20de%20sauvegarde%20%C3%A0%20des%20fins%20de%20d%C3%A9veloppement%20%281979%29.md) | Mesures de sauvegarde à des fins de développement |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.62](0.632.231.62%20Traitement%20diff%C3%A9renci%C3%A9%20et%20plus%20favorable.%20R%C3%A9ciprocit%C3%A9%20et%20participation%20plus%20compl%C3%A8te%20des%20pays%E2%80%A6%20%281979%29.md) | Traitement différencié et plus favorable. Réciprocité et participation plus complète des pays en voie de développement |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.7](0.632.231.7%20M%C3%A9morandum%20d%27accord%20concernant%20les%20notifications%2C%20les%20consultations%2C%20le%20r%C3%A8glement%20des%20diff%C3%A9rends%E2%80%A6%20%281979%29.md) | Mémorandum d'accord concernant les notifications, les consultations, le règlement des différends et la surveillance (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
