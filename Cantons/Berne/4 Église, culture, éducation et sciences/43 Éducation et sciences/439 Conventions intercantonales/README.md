@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [439.181.6](439.181.6%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité |  | 1998-08-01 | 1998-08-01 |
 | [439.181.7](439.181.7%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formateur%20et%20formatrice%20d%27adultes.md) | Règlement concernant la reconnaissance des diplômes de formateur et formatrice d'adultes |  | 1998-08-01 | 1998-08-01 |
 | [439.181.8](439.181.8%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20sp%C3%A9cialis%C3%A9.md) | Règlement concernant la reconnaissance des diplômes d'enseignement spécialisé |  | 1999-01-01 | 1999-01-01 |
+| [439.181.9](439.181.9%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'adhésion du canton de Berne à la convention intercantonale du 24 septembre 1998 relative au cycle de formation des directeurs et directrices d'établissements |  | 1999-03-24 | 1999-03-24 |
 | [439.182.1](439.182.1%20Ordonnance%20de%20la%20Conf%C3%A9rence%20des%20directeurs%20cantonaux%20des%20affaires%20sanitaires%20%28CDS%29%20concernant%E2%80%A6%20%28ORDE%29.md) | Ordonnance de la Conférence des directeurs cantonaux des affaires sanitaires (CDS) concernant la reconnaissance des diplômes étrangers | ORDE | 1998-01-01 | 1998-01-01 |
 | [439.19](439.19%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20relatif%20%C3%A0%20la%20conclusion%20de%20la%20Convention%20intercantonale%20concernant%E2%80%A6.md) | Arrêté du Conseil-exécutif relatif à la conclusion de la Convention intercantonale concernant l'Ecole romande de psychomotricité |  | 1995-08-01 | 1995-08-01 |
 | [439.20](439.20%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%27Accord%20intercantonal%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à l'Accord intercantonal universitaire du 20 février 1997 |  | 1998-01-01 | 1998-01-01 |
