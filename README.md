@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 88 | 1875 | 88 |
+| 89 | 1875 | 89 |
 
 ## Licence et responsabilité
 
@@ -110,4 +110,5 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 | [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>2 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Armoiries/">11</a> Armoiries. Siège de la Confédération. Fête nationale (2)</details> |
 | [2](2%20Droit%20priv%C3%A9/) | Droit privé - Procédure civile - Exécution | <details><summary>1 actes, voir le contenu</summary>📂 <a href="2%20Droit%20priv%C3%A9/23%20Propri%C3%A9t%C3%A9%20intellectuelle%20et%20protection%20des%20donn%C3%A9es/">23</a> Propriété intellectuelle et protection des données (1)</details> |
 | [4](4%20%C3%89cole/) | École - Science - Culture | <details><summary>3 actes, voir le contenu</summary>📂 <a href="4%20%C3%89cole/41%20%C3%89cole/">41</a> École (3)</details> |
+| [5](5%20D%C3%A9fense%20nationale/) | Défense nationale | <details><summary>1 actes, voir le contenu</summary>📂 <a href="5%20D%C3%A9fense%20nationale/51%20D%C3%A9fense%20militaire/">51</a> Défense militaire (1)</details> |
 | [7](7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>2 actes, voir le contenu</summary>📂 <a href="7%20Travaux%20publics/72%20Travaux%20publics/">72</a> Travaux publics (1)<br>📂 <a href="7%20Travaux%20publics/74%20Transports/">74</a> Transports (1)</details> |
