@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [423.413](423.413%20D%C3%A9cret%20sur%20les%20%C3%A9coles%20de%20musique%20et%20les%20conservatoires%20%28D%C3%A9cret%20sur%20les%20%C3%A9coles%20de%20musique%2C%20DEM%29%20%281999%29.md) | Décret sur les écoles de musique et les conservatoires | Décret sur les écoles de musique, DEM | 1999-01-01 | 1999-01-01 |
 | [423.414](423.414%20Ordonnance%20sur%20la%20Conf%C3%A9rence%20culturelle%20r%C3%A9gionale%20de%20Bienne%20%28OCCR%20Bienne%29.md) | Ordonnance sur la Conférence culturelle régionale de Bienne | OCCR Bienne | 1998-08-01 | 1998-08-01 |
 | [423.415](423.415%20Ordonnance%20sur%20la%20conf%C3%A9rence%20culturelle%20r%C3%A9gionale%20de%20Langenthal%20%28OCCR%C3%A9g%20Langenthal%29.md) | Ordonnance sur la conférence culturelle régionale de Langenthal | OCCRég Langenthal | 2000-03-01 | 2000-03-01 |
+| [423.416](423.416%20Ordonnance%20sur%20la%20conf%C3%A9rence%20culturelle%20r%C3%A9gionale%20de%20Thoune%20%28OCCR%C3%A9g%20Thoune%29.md) | Ordonnance sur la conférence culturelle régionale de Thoune | OCCRég Thoune | 2001-08-01 | 2001-08-01 |
