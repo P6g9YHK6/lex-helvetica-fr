@@ -2,12 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [K 1 05](K%201%2005%20Loi%20sur%20l%27aide%20%C3%A0%20domicile%20%28LADom%29.md) | Loi sur l'aide à domicile | LADom | 2002-01-01 | 2002-01-01 |
+| [K 1 07.01](K%201%2007.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20centres%20d%27action%20sociale%20et%20de%20sant%C3%A9%20%28RCASS%29.md) | Règlement d'application de la loi sur les centres d'action sociale et de santé | RCASS | 2002-01-01 | 2002-01-01 |
 | [K 1 10](K%201%2010%20Loi%20instituant%20un%20plan%20directeur%20des%20prestations%20sanitaires.md) | Loi instituant un plan directeur des prestations sanitaires |  | 1995-06-01 | 1995-06-01 |
 | [K 1 15](K%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20les%20maladies%E2%80%A6%20%28loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20LaLEpid%29.md) | Loi d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies) | LaLEpid | 1979-02-01 | 1979-02-01 |
 | [K 1 15.01](K%201%2015.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20RaLEpid%29.md) | Règlement d'exécution de la loi d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies) | RaLEpid | 1994-01-01 | 1994-01-01 |
