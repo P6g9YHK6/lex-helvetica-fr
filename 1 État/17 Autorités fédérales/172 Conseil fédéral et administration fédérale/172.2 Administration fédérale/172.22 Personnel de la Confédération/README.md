@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
@@ -17,7 +17,6 @@
 | [172.221.10](172.221.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20statut%20des%20fonctionnaires%20%28Statut%20des%20fonctionnaires%2C%20StF%29.md) | Loi fédérale du 30 juin 1927 sur le statut des fonctionnaires (Statut des fonctionnaires, StF) | StF | 1928-01-01 | 2000-08-01 ([RO 2000 1853](https://fedlex.data.admin.ch/eli/oc/2000/284)) |
 | [172.221.101](172.221.101%20R%C3%A8glement%20des%20fonctionnaires%20%281%29%20%28RF%201%29.md) | Règlement des fonctionnaires (1) du 10 novembre 1959 (RF 1) | RF 1 | 1959-12-01 | 2001-01-01 ([RO 1973 133](https://fedlex.data.admin.ch/eli/oc/1973/133_133_135)) |
 | [172.221.102.1](172.221.102.1%20R%C3%A8glement%20des%20fonctionnaires%202%20%28RF%202%29.md) | Règlement des fonctionnaires 2 du 15 mars 1993 (RF 2) | RF 2 | 1993-04-01 | 2000-04-01 ([RO 2000 947](https://fedlex.data.admin.ch/eli/oc/2000/145)) |
-| [172.221.102.2](172.221.102.2%20R%C3%A8glement%20des%20fonctionnaires%20Swisscom%20%28RFS%29.md) | Règlement des fonctionnaires Swisscom (RFS) du 4 novembre 1998 | RFS | 1998-12-01 | 1998-12-01 ([RO 1999 162](https://fedlex.data.admin.ch/eli/oc/1999/25)) |
 | [172.221.103](172.221.103%20R%C3%A8glement%20des%20fonctionnaires%20%283%29%20%28RF%203%29.md) | Règlement des fonctionnaires (3) du 29 décembre 1964 (RF 3) | RF 3 | 1965-04-01 | 2001-01-01 ([RO 2000 2955](https://fedlex.data.admin.ch/eli/oc/2000/527)) |
 | [172.221.104](172.221.104%20R%C3%A8glement%20des%20employ%C3%A9s%20%28RE%29.md) | Règlement des employés du 10 novembre 1959 (RE) | RE | 1959-12-01 | 2001-01-01 ([RO 2000 2958](https://fedlex.data.admin.ch/eli/oc/2000/528)) |
 | [172.221.104.0](172.221.104.0%20Ordonnance%20sur%20les%20mesures%20%C3%A0%20prendre%20en%20faveur%20du%20personnel%20en%20cas%20de%20restructurations%20dans%E2%80%A6.md) | Ordonnance du 18 octobre 1995 sur les mesures à prendre en faveur du personnel en cas de restructurations dans l'administration générale de la Confédération |  | 1996-01-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
