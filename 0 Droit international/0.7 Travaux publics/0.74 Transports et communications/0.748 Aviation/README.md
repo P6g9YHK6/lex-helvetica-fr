@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
+![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
 
 ## Actes
 
@@ -61,6 +61,7 @@
 | [0.748.127.196.91](0.748.127.196.91%20Accord%20avec%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281992%29.md) | Accord du 4 décembre 1992 entre la Confédération suisse et la République de Slovénie relatif au trafic aérien de lignes (avec annexe) |  | 1997-03-25 | 1997-03-25 ([RO 2002 2517](https://fedlex.data.admin.ch/eli/oc/2002/340)) |
 | [0.748.127.196.98](0.748.127.196.98%20Accord%20avec%20la%20R%C3%A9publique%20du%20Soudan%20relatif%20aux%20services%20a%C3%A9riens%20entre%20leurs%20territoires%E2%80%A6%20%281963%29.md) | Accord du 18 février 1963 entre la Confédération suisse et la République du Soudan relatif aux services aériens entre leurs territoires respectifs et au-delà |  | 1964-09-21 | 1983-04-04 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.14](0.748.127.197.14%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20Su%C3%A8de%20%281950%29.md) | Accord du 18 octobre 1950 relatif aux services aériens entre la Suisse et la Suède (avec annexe) |  | 1951-05-16 | 1997-02-12 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
+| [0.748.127.197.41](0.748.127.197.41%20Accord%20provisoire%20sur%20les%20lignes%20a%C3%A9riennes%20avec%20la%20Tch%C3%A9coslovaquie%20%281947%29.md) | Accord provisoire du 10 septembre 1947 sur les lignes aériennes entre la Suisse et la Tchécoslovaquie |  | 1948-04-14 | 1997-04-04 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.49](0.748.127.197.49%20Accord%20avec%20la%20R%C3%A9publique%20togolaise%20relatif%20aux%20transports%20a%C3%A9riens%20%281980%29.md) | Accord du 3 décembre 1980 entre la Confédération suisse et la République togolaise relatif aux transports aériens (avec annexe) |  | 1983-04-12 | 1983-04-12 ([RO 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.54](0.748.127.197.54%20Accord%20avec%20Trinit%C3%A9-et-Tobago%20relatif%20aux%20services%20a%C3%A9riens%20%281971%29.md) | Accord du 15 décembre 1971 entre la Confédération Suisse et Trinité-et-Tobago relatif aux services aériens |  | 1974-01-14 | 1974-01-14 ([RO 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20la%20Tunisie%20%281960%29.md) | Accord du 21 mai 1960 relatif aux transports aériens entre la Suisse et la Tunisie |  | 1962-11-22 | 1962-11-22 ([RO 1961 899](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
