@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20fixant%20le%20forfait%20annuel%20vers%C3%A9%20aux%20%C3%A9coles%20pour%20les%20frais%20suppl%C3%A9mentaires%20occasionn%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant le forfait annuel versé aux écoles pour les frais supplémentaires occasionnés par les enfants de requérants d'asile ou de parents n'ayant pas encore droit au regroupement familial |  | 1993-02-01 | 1993-02-01 |
 | [410.180](410.180%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20intercantonal%20sur%20la%20coordination%20scolaire.md) | Loi portant adhésion au concordat intercantonal sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
 | [410.181](410.181%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
+| [410.182](410.182%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention%20intercantonale%20concernant%20l%27Ecole%20romande%20de%20psychomotricit%C3%A9%20%28ERP%29.md) | Arrêté ratifiant la convention intercantonale concernant l'Ecole romande de psychomotricité (ERP) |  | 1995-05-30 | 1995-05-30 |
 | [410.190](410.190%20Convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves.md) | Convention concernant le changement de domicile des élèves |  | 1907-12-07 | 1907-12-07 |
 | [410.191](410.191%20Annexe%20%C3%A0%20la%20convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves.md) | Annexe à la convention du 7 décembre 1907 concernant le changement de domicile des élèves |  | 1929-10-11 | 1929-10-11 |
