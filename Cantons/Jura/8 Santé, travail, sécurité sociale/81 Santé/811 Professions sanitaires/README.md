@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [811.220](811.220%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20p%C3%A9dicure-podologue.md) | Ordonnance concernant l’exercice de la profession de pédicure-podologue |  | 1994-01-01 | 1994-01-01 |
 | [811.221](811.221%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20physioth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession de physiothérapeute |  | 1994-01-01 | 1994-01-01 |
 | [811.222](811.222%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20psychomotricien.md) | Ordonnance concernant l'exercice de la profession de psychomotricien |  | 1995-01-01 | 1995-01-01 |
+| [811.223](811.223%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20psychoth%C3%A9rapeute%20non-m%C3%A9decin.md) | Ordonnance concernant l’exercice de la profession de psychothérapeute non-médecin |  | 2002-08-20 | 2002-08-20 |
 | [811.224](811.224%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20sage-femme.md) | Ordonnance concernant l’exercice de la profession de sage-femme |  | 1994-01-01 | 1994-01-01 |
 | [811.225](811.225%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20technicien-dentiste.md) | Ordonnance concernant l'exercice de la profession de technicien-dentiste |  | 1995-07-01 | 1995-07-01 |
 | [811.89](811.89%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20intercantonale%20concernant%20la%20formation%20aux%20professions%E2%80%A6.md) | Arrêté portant approbation de la convention intercantonale concernant la formation aux professions de la santé (professions médicales exceptées) et son financement |  | 1996-01-01 | 1996-01-01 |
