@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [730](730%20%C3%89nergie%20en%20g%C3%A9n%C3%A9ral/) | Énergie en général | <details><summary>2 actes, voir le contenu</summary>📄 <a href="730%20%C3%89nergie%20en%20g%C3%A9n%C3%A9ral/730.01.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9tablissement%20des%20lignes%20%C3%A9lectriques%20%C3%A0%20fort%20et%20%C3%A0%20faible%20courant%20%28ALEFF%29.md">730.01.1</a> Arrêté concernant l&#x27;établissement des lignes électriques à fort et à faible courant<br>📄 <a href="730%20%C3%89nergie%20en%20g%C3%A9n%C3%A9ral/730.35.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9tablissement%20des%20lignes%20%C3%A9lectriques%20%C3%A0%20fort%20et%20%C3%A0%20faible%20courant%20%28ALEFF%29.md">730.35.1</a> Arrêté concernant l&#x27;établissement des lignes électriques à fort et à faible courant</details> |
+| [731](731%20Forces%20hydrauliques/) | Forces hydrauliques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="731%20Forces%20hydrauliques/731.01.1.1%20R%C3%A8glement%20sur%20le%20versement%20de%20ristournes%20aux%20communes%20par%20les%20entreprises%20b%C3%A9n%C3%A9ficiant%E2%80%A6%20%28RRECE%29.md">731.01.1.1</a> Règlement sur le versement de ristournes aux communes par les entreprises bénéficiant de concessions d&#x27;eau de l&#x27;Etat</details> |
