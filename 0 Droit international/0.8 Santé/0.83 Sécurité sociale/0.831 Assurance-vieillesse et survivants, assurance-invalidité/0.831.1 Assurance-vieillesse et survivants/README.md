@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.831.109.136.11](0.831.109.136.11%20Convention%20compl%C3%A9mentaire%20relative%20aux%20assurances%20sociales%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%E2%80%A6%20%281962%29.md) | Convention complémentaire du 24 décembre 1962 relative aux assurances sociales entre la Confédération suisse et la République fédérale d'Allemagne |  | 1963-11-17 | 1963-11-17 ([RO 1963 939](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
+| [0.831.109.367.1](0.831.109.367.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 21 février 1968 entre la Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec protocole final) |  | 1969-04-01 | 1969-04-01 ([RO 1969 259](https://fedlex.data.admin.ch/eli/oc/1969/252_259_259)) |
 | [0.831.109.454.1](0.831.109.454.1%20Convention%20avec%20l%27Italie%20relative%20aux%20assurances%20sociales%20%28avec%20protocole%20final%29.md) | Convention du 17 octobre 1951 entre la Suisse et l'Italie relative aux assurances sociales (avec protocole final) |  | 1953-12-28 | 1964-09-01 ([RO 1954 249](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
 | [0.831.109.454.22](0.831.109.454.22%20Accord%20compl%C3%A9mentaire%20%C3%A0%20la%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20en%20mati%C3%A8re%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281963%29.md) | Accord complémentaire  du 18 décembre 1963 à la Convention entre la Confédération suisse et la République italienne en matière de sécurité sociale du 14 décembre 1962 |  | 1964-09-01 | 1964-09-01 ([RO 1964 745](https://fedlex.data.admin.ch/eli/oc/1964/743_745_756)) |
 | [0.831.109.518.1](0.831.109.518.1%20Convention%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20en%20mati%C3%A8re%20d%27assurances%20sociales%20%28avec%20protocole%20final%29.md) | Convention du 14 novembre 1955 entre la Confédération suisse et le Grand-Duché de Luxembourg en matière d'assurances sociales (avec protocole final) |  | 1957-04-01 | 1957-04-01 ([RO 1957 281](https://fedlex.data.admin.ch/eli/oc/1957/281_281_291)) |
