@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,3 +16,5 @@
 | [766.36](766.36%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20entre%20le%20quai%20de%20Champ-Bougin%E2%80%A6.md) | Arrêté interdisant la navigation dans les eaux bordant la rive entre le quai de Champ-Bougin et le port de Serrières |  | 1983-01-19 | 1983-01-19 |
 | [766.37](766.37%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20les%20piscines%20du%20Nid-du-Cr%C3%B4%2C%20territoire%20de%20la%20ville%E2%80%A6.md) | Arrêté interdisant la navigation devant les piscines du Nid-du-Crô, territoire de la ville de Neuchâtel |  | 1990-07-04 | 1990-07-04 |
 | [766.38](766.38%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20%C3%A0%20l%27ouest%20du%20m%C3%B4le%20de%20Pr%C3%A9fargier%2C%20territoire%20de%20la%20commune%E2%80%A6.md) | Arrêté interdisant la navigation à l'ouest du môle de Préfargier, territoire de la commune de Marin-Epagnier |  | 1991-05-21 | 1991-05-21 |
+| [766.380](766.380%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20la%20Plage%20de%20Boudry%2C%20territoire%20de%20la%20ville%20et%20commune%E2%80%A6.md) | Arrêté interdisant la navigation devant la Plage de Boudry, territoire de la ville et commune de Boudry |  | 1992-05-04 | 1992-05-04 |
+| [766.381](766.381%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20la%20Plage%20de%20la%20Pointe%20du%20Grain%2C%20territoire%20de%20la%20commune%E2%80%A6.md) | Arrêté interdisant la navigation devant la Plage de la Pointe du Grain, territoire de la commune de Bevaix |  | 1992-05-04 | 1992-05-04 |
