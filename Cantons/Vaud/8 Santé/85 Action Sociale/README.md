@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [850](850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/) | Action sociale en général | <details><summary>3 actes, voir le contenu</summary>📂 <a href="850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/850.500%20Institutions%20d%27assistance%2C%20collectes%20publiques%2C%20soutien%E2%80%A6/">850.500</a> Institutions d&#x27;assistance, collectes publiques, soutien aux nécessiteux (3)</details> |
+| [850](850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/) | Action sociale en général | <details><summary>4 actes, voir le contenu</summary>📂 <a href="850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/850.500%20Institutions%20d%27assistance%2C%20collectes%20publiques%2C%20soutien%E2%80%A6/">850.500</a> Institutions d&#x27;assistance, collectes publiques, soutien aux nécessiteux (4)</details> |
