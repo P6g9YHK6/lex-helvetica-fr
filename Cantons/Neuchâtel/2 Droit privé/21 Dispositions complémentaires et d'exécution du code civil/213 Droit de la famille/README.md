@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [213.3](213.3%20Tutelle/) | Tutelle | <details><summary>1 actes, voir le contenu</summary>📄 <a href="213.3%20Tutelle/213.33%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20deniers%20pupillaires.md">213.33</a> Arrêté concernant le placement des deniers pupillaires</details> |
+| [213.3](213.3%20Tutelle/) | Tutelle | <details><summary>2 actes, voir le contenu</summary>📄 <a href="213.3%20Tutelle/213.32%20Loi%20d%27application%20des%20dispositions%20du%20code%20civil%20sur%20la%20privation%20de%20libert%C3%A9%20%C3%A0%20des%20fins%E2%80%A6%20%28LAPEA%29.md">213.32</a> Loi d&#x27;application des dispositions du code civil sur la privation de liberté à des fins d&#x27;assistance<br>📄 <a href="213.3%20Tutelle/213.33%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20deniers%20pupillaires.md">213.33</a> Arrêté concernant le placement des deniers pupillaires</details> |
