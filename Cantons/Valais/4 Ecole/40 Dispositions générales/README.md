@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [400.102](400.102%20R%C3%A8glement%20concernant%20l%27%C3%A9ducation%20physique%20%C3%A0%20l%27%C3%A9cole.md) | Règlement concernant l'éducation physique à l'école |  | 1977-04-27 | 1977-04-27 |
 | [400.104](400.104%20R%C3%A8glement%20concernant%20l%27organisation%20de%20l%27ann%C3%A9e%20scolaire.md) | Règlement concernant l'organisation de l'année scolaire |  | 1973-03-14 | 1973-03-14 |
 | [400.106](400.106%20R%C3%A8glement%20concernant%20la%20reconnaissance%20d%27une%20%C3%A9cole%20secondaire%20priv%C3%A9e.md) | Règlement concernant la reconnaissance d'une école secondaire privée |  | 1965-11-01 | 1965-11-01 |
+| [400.110](400.110%20R%C3%A8glement%20sur%20l%27orientation%20scolaire%20et%20professionnelle.md) | Règlement sur l'orientation scolaire et professionnelle |  | 1985-03-08 | 1985-03-08 |
 | [400.9](400.9%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-05-12 | 1972-05-01 |
 | [405.200](405.200%20R%C3%A8glement%20concernant%20les%20conditions%20d%27engagement%20du%20personnel%20enseignant%20des%20%C3%A9coles%20primaires%E2%80%A6.md) | Règlement concernant les conditions d'engagement du personnel enseignant des écoles primaires et secondaires |  | 1963-09-01 | 1963-09-01 |
