@@ -1,0 +1,11 @@
+# 📂 FR 866.1: Placement
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [866.1.14](866.1.14%20Statuts%20de%20l%27Association%20cantonale%20de%20coordination%20%C2%AB%20Orientation-Formation-Emploi%20%C2%BB%20%28ORFOREM%29.md) | Statuts de l'Association cantonale de coordination « Orientation-Formation-Emploi » (ORFOREM) |  | 1993-11-30 | 1993-11-30 |
