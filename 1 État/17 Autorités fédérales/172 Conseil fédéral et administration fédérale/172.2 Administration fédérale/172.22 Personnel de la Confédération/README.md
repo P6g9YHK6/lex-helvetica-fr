@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Domaines
 
@@ -27,4 +27,5 @@
 | [172.221.104.4](172.221.104.4%20Ordonnance%20sur%20l%27engagement%20de%20personnel%20dans%20des%20actions%20de%20maintien%20de%20la%20paix%20et%20de%20bons%20offices.md) | Ordonnance du 24 avril 1996 sur l'engagement de personnel dans des actions de maintien de la paix et de bons offices |  | 1996-05-01 | 1999-09-01 ([RO 1999 2449](https://fedlex.data.admin.ch/eli/oc/1999/374)) |
 | [172.221.105](172.221.105%20R%C3%A8glement%20concernant%20le%20traitement%20des%20fonctionnaires%20du%20degr%C3%A9%20hors%20classe.md) | Règlement du 18 décembre 1996 concernant le traitement des fonctionnaires du degré hors classe |  | 1997-01-01 | 2000-01-01 ([RO 2000 267](https://fedlex.data.admin.ch/eli/oc/2000/50)) |
 | [172.221.106.1](172.221.106.1%20R%C3%A8glement%20des%20fonctionnaires%20du%20domaine%20des%20EPF%20%28RF%20domaine%20des%20EPF%29.md) | Règlement des fonctionnaires du domaine des EPF du 13 décembre 1999 (RF domaine des EPF) |  | 2000-01-01 | 2000-01-01 ([RO 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
+| [172.221.106.2](172.221.106.2%20R%C3%A8glement%20des%20employ%C3%A9s%20du%20domaine%20des%20EPF%20%28RE%20domaine%20des%20EPF%29.md) | Règlement des employés du domaine des EPF du 13 décembre 1999 (RE domaine des EPF) |  | 2000-01-01 | 2000-01-01 ([RO 2000 457](https://fedlex.data.admin.ch/eli/oc/2000/94)) |
 | [172.221.111.1](172.221.111.1%20Ordonnance%20concernant%20la%20classification%20des%20fonctions.md) | Ordonnance du 15 décembre 1988 concernant la classification des fonctions |  | 1989-01-01 | 2000-01-01 ([RO 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
