@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.51](0.51%20D%C3%A9fense%20militaire/) | Défense militaire | <details><summary>23 actes, voir le contenu</summary>📂 <a href="0.51%20D%C3%A9fense%20militaire/0.512%20Coop%C3%A9ration%20en%20mati%C3%A8re%20d%27instruction%20militaire/">0.512</a> Coopération en matière d&#x27;instruction militaire (2)<br>📂 <a href="0.51%20D%C3%A9fense%20militaire/0.515%20Pr%C3%A9vention%20de%20la%20guerre/">0.515</a> Prévention de la guerre. Lois et coutumes de la guerre. Neutralité (20)<br>📂 <a href="0.51%20D%C3%A9fense%20militaire/0.518%20Protection%20des%20victimes%20de%20la%20guerre/">0.518</a> Protection des victimes de la guerre (1)</details> |
+| [0.51](0.51%20D%C3%A9fense%20militaire/) | Défense militaire | <details><summary>24 actes, voir le contenu</summary>📂 <a href="0.51%20D%C3%A9fense%20militaire/0.510%20Statut%20des%20militaires/">0.510</a> Statut des militaires (1)<br>📂 <a href="0.51%20D%C3%A9fense%20militaire/0.512%20Coop%C3%A9ration%20en%20mati%C3%A8re%20d%27instruction%20militaire/">0.512</a> Coopération en matière d&#x27;instruction militaire (2)<br>📂 <a href="0.51%20D%C3%A9fense%20militaire/0.515%20Pr%C3%A9vention%20de%20la%20guerre/">0.515</a> Prévention de la guerre. Lois et coutumes de la guerre. Neutralité (20)<br>📂 <a href="0.51%20D%C3%A9fense%20militaire/0.518%20Protection%20des%20victimes%20de%20la%20guerre/">0.518</a> Protection des victimes de la guerre (1)</details> |
 | [0.52](0.52%20Protection%20de%20la%20population%20et%20protection%20civile/) | Protection de la population et protection civile | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.52%20Protection%20de%20la%20population%20et%20protection%20civile/0.520%20Protection%20des%20biens%20culturels/">0.520</a> Protection des biens culturels (1)</details> |
