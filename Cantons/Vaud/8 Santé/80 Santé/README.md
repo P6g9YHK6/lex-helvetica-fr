@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
+![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [800](800%20Organisation%20de%20la%20sant%C3%A9/) | Organisation de la santé | <details><summary>4 actes, voir le contenu</summary>📂 <a href="800%20Organisation%20de%20la%20sant%C3%A9/800.000%20Organisation%20de%20la%20sant%C3%A9%20en%20g%C3%A9n%C3%A9ral/">800.000</a> Organisation de la santé en général (1)<br>📂 <a href="800%20Organisation%20de%20la%20sant%C3%A9/801.100%20Soins%20%C3%A0%20domicile/">801.100</a> Soins à domicile (3)</details> |
+| [800](800%20Organisation%20de%20la%20sant%C3%A9/) | Organisation de la santé | <details><summary>5 actes, voir le contenu</summary>📂 <a href="800%20Organisation%20de%20la%20sant%C3%A9/800.000%20Organisation%20de%20la%20sant%C3%A9%20en%20g%C3%A9n%C3%A9ral/">800.000</a> Organisation de la santé en général (2)<br>📂 <a href="800%20Organisation%20de%20la%20sant%C3%A9/801.100%20Soins%20%C3%A0%20domicile/">801.100</a> Soins à domicile (3)</details> |
 | [810](810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/) | Établissements sanitaires et apparentés | <details><summary>15 actes, voir le contenu</summary>📂 <a href="810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/810.000%20%C3%89tablissements%20sanitaires%20en%20g%C3%A9n%C3%A9ral/">810.000</a> Établissements sanitaires en général (1)<br>📂 <a href="810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/810.100%20H%C3%B4pitaux%20et%20cliniques/">810.100</a> Hôpitaux et cliniques (7)<br>📂 <a href="810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/810.300%20H%C3%A9bergement%20m%C3%A9dico-social/">810.300</a> Hébergement médico-social (6)<br>📂 <a href="810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/810.400%20Autres%20%C3%A9tablissements/">810.400</a> Autres établissements (1)</details> |
 | [811](811%20Professions%20de%20la%20sant%C3%A9/) | Professions de la santé | <details><summary>2 actes, voir le contenu</summary>📂 <a href="811%20Professions%20de%20la%20sant%C3%A9/811.000%20Professions%20de%20la%20sant%C3%A9%20en%20g%C3%A9n%C3%A9ral/">811.000</a> Professions de la santé en général (1)<br>📂 <a href="811%20Professions%20de%20la%20sant%C3%A9/811.400%20V%C3%A9t%C3%A9rinaires%2C%20cliniques%20v%C3%A9t%C3%A9rinaires/">811.400</a> Vétérinaires, cliniques vétérinaires (1)</details> |
 | [812](812%20Substances%20th%C3%A9rapeutiques/) | Substances thérapeutiques | <details><summary>5 actes, voir le contenu</summary>📂 <a href="812%20Substances%20th%C3%A9rapeutiques/812.000%20Substances%20th%C3%A9rapeutiques%20en%20g%C3%A9n%C3%A9ral/">812.000</a> Substances thérapeutiques en général (4)<br>📂 <a href="812%20Substances%20th%C3%A9rapeutiques/812.100%20Stup%C3%A9fiants/">812.100</a> Stupéfiants (1)</details> |
