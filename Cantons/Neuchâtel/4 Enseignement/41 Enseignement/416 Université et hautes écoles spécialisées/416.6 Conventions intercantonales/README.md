@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -26,6 +26,8 @@
 | [416.634.0](416.634.0%20D%C3%A9cret%20portant%20approbation%20de%20l%27avenant%20au%20concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%E2%80%A6.md) | Décret portant approbation de l'avenant au concordat intercantonal créant une Haute école spécialisée de Suisse occidentale acceptant l'adhésion de plein droit du canton de Berne |  | 2004-01-28 | 2004-01-28 |
 | [416.634.1](416.634.1%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20suisse%20occidentale%20%28HES-SO%29.md) | Concordat intercantonal créant une Haute école spécialisée de suisse occidentale (HES-SO) |  | 1998-04-01 | 1998-04-01 |
 | [416.634.2](416.634.2%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28HES-SO%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale (HES-SO) |  | 2003-10-29 | 2003-10-29 |
+| [416.636](416.636%20Loi%20sur%20la%20formation%20musicale%20%28LFMC%29.md) | Loi sur la formation musicale | LFMC | 2004-08-01 | 2004-08-01 |
+| [416.636.2](416.636.2%20R%C3%A8glement%20des%20membres%20de%20la%20direction%20et%20du%20personnel%20d%27enseignement%20et%20de%20recherche%20de%20la%20Haute%E2%80%A6%20%28HEN%29.md) | Règlement des membres de la direction et du personnel d'enseignement et de recherche de la Haute école neuchâteloise (HEN) |  | 2004-08-01 | 2004-08-01 |
 | [416.640](416.640%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée (orientation éducation précoce spécialisée et orientation enseignement spécialisé) |  | 1999-01-01 | 1999-01-01 |
 | [416.641](416.641%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Règlement concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées |  | 1999-08-01 | 1999-08-01 |
 | [416.642](416.642%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20dipl%C3%B4mes%20d%27enseignement%20du%20degr%C3%A9%20primaire%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes des diplômes d'enseignement du degré primaire, du degré secondaire I et pour les écoles de maturité |  | 1999-08-01 | 1999-08-01 |
@@ -35,6 +37,7 @@
 | [416.650](416.650%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20intercantonale%20amend%C3%A9e%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-S2%29.md) | Arrêté approuvant la convention intercantonale amendée créant la Haute école spécialisée santé-social de Suisse romande (HES-S2) |  | 2001-08-15 | 2001-08-15 |
 | [416.66](416.66%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28HETSR%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention intercantonale relative à la création de la Haute école de théâtre de Suisse romande (HETSR) |  | 2003-09-01 | 2003-09-01 |
 | [416.660](416.660%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20%C3%A9cole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20romande%20%28HETSR%29.md) | Convention intercantonale relative à la Haute école de théâtre de Suisse romande (HETSR) |  | 2003-09-01 | 2003-09-01 |
+| [416.67](416.67%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20visant%20%C3%A0%20la%20cr%C3%A9ation%20de%20la%20Haute%E2%80%A6%20%28HEN%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention visant à la création de la Haute école ARC Neuchâtel-Berne-Jura et portant abrogation des dispositions légales relatives à la Haute école neuchâteloise (HEN) |  | 2004-08-01 | 2004-08-01 |
 | [416.71](416.71%20R%C3%A8glement%20interne%20de%20l%27Ecole%20d%27ing%C3%A9nieurs%20du%20canton%20de%20Neuch%C3%A2tel.md) | Règlement interne de l'Ecole d'ingénieurs du canton de Neuchâtel |  | 2000-10-01 | 2000-10-01 |
 | [416.72](416.72%20R%C3%A8glement%20interne%20de%20la%20Haute%20%C3%A9cole%20d%27arts%20appliqu%C3%A9s%20du%20canton%20de%20Neuch%C3%A2tel.md) | Règlement interne de la Haute école d'arts appliqués du canton de Neuchâtel |  | 2000-10-01 | 2000-10-01 |
 | [416.73](416.73%20R%C3%A8glement%20interne%20de%20la%20Haute%20%C3%A9cole%20de%20gestion%20de%20Neuch%C3%A2tel.md) | Règlement interne de la Haute école de gestion de Neuchâtel |  | 2000-10-01 | 2000-10-01 |
