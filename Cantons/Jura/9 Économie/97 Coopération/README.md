@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [971.123](971.123%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99approbation%20de%20la%20Convention-cadre%20entre%20la%20R%C3%A9publique%20socialiste%20sovi%C3%A9tique%E2%80%A6.md) | Arrêté concernant l’approbation de la Convention-cadre entre la République socialiste soviétique de Géorgie et la République et Canton du Jura |  | 1990-10-25 | 1990-10-25 |
 | [971.124](971.124%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99approbation%20de%20la%20Convention%20%28programme%20d%E2%80%99%C3%A9changes%20de%20jeunes%29%E2%80%A6.md) | Arrêté concernant l’approbation de la Convention (programme d’échanges de jeunes) entre la République socialiste soviétique de Géorgie et la République et Canton du Jura |  | 1990-10-25 | 1990-10-25 |
 | [971.125](971.125%20Arr%C3%AAt%C3%A9%20relatif%20au%20programme%20de%20soins%20de%20sant%C3%A9%20primaires%20au%20Cameroun.md) | Arrêté relatif au programme de soins de santé primaires au Cameroun |  | 1992-01-01 | 1992-01-01 |
+| [971.125.1](971.125.1%20Arr%C3%AAt%C3%A9%20octroyant%20un%20cr%C3%A9dit%20pour%20le%20financement%20de%20la%20deuxi%C3%A8me%20phase%20%28ann%C3%A9es%201995%20et%201996%29%E2%80%A6.md) | Arrêté octroyant un crédit pour le financement de la deuxième phase (années 1995 et 1996) du programme de soins de santé primaires au Cameroun |  | 1995-01-01 | 1995-01-01 |
 | [971.126](971.126%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20et%20d%E2%80%99amiti%C3%A9%20entre%20la%20R%C3%A9gion%20de%20Moscou%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération et d’amitié entre la Région de Moscou et la République et Canton du Jura |  | 1992-12-16 | 1992-12-16 |
 | [971.127](971.127%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20entre%20la%20R%C3%A9publique%20de%20Slovaquie%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération entre la République de Slovaquie et la République et Canton du Jura |  | 1992-12-16 | 1992-12-16 |
 | [971.128](971.128%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20l%E2%80%99Accord%20de%20coop%C3%A9ration%20et%20d%E2%80%99amiti%C3%A9%20entre%20la%20Communaut%C3%A9%20Autonome%E2%80%A6.md) | Arrêté portant approbation de l’Accord de coopération et d’amitié entre la Communauté Autonome Basque et la République et Canton du Jura |  | 1993-11-17 | 1993-11-17 |

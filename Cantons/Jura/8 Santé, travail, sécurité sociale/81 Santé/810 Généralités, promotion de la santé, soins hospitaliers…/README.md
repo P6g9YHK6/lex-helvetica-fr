@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [810.111.6](810.111.6%20Ordonnance%20concernant%20la%20gestion%20financi%C3%A8re%20des%20h%C3%B4pitaux%20subventionn%C3%A9s%20par%20I%27Etat.md) | Ordonnance concernant la gestion financière des hôpitaux subventionnés par I'Etat |  | 1981-07-01 | 1981-07-01 |
 | [810.116](810.116%20Ordonnance%20fixant%20la%20composition%2C%20les%20attributions%20et%20le%20fonctionnement%20du%20comit%C3%A9%20des%20acqu%C3%A9reurs%E2%80%A6.md) | Ordonnance fixant la composition, les attributions et le fonctionnement du comité des acquéreurs des services hospitaliers |  | 1994-10-15 | 1994-10-15 |
 | [810.23](810.23%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20de%20pathologie%20de%20I%E2%80%99H%C3%B4pital%20r%C3%A9gional%20de%20Del%C3%A9mont.md) | Arrêté concernant le service de pathologie de I’Hôpital régional de Delémont |  | 1979-01-01 | 1979-01-01 |
+| [810.41](810.41%20D%C3%A9cret%20relatif%20%C3%A0%20l%27organisation%20g%C3%A9rontologique%20cantonale.md) | Décret relatif à l'organisation gérontologique cantonale |  | 1995-01-01 | 1995-01-01 |
 | [810.511.2](810.511.2%20Ordonnance%20sur%20le%20placement%20familial%20de%20patients%20des%20%C3%A9tablissements%20psychiatriques%20cantonaux.md) | Ordonnance sur le placement familial de patients des établissements psychiatriques cantonaux |  | 1981-01-01 | 1981-01-01 |
 | [810.515](810.515%20Ordonnance%20concernant%20l%E2%80%99internement%20de%20malades%20mentaux%20dans%20des%20%C3%A9tablissements%20priv%C3%A9s.md) | Ordonnance concernant l’internement de malades mentaux dans des établissements privés |  | 1981-01-01 | 1981-01-01 |
 | [810.91](810.91%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20de%20conventions%20avec%20les%20cliniques%20rhumatologiques%20de%20Baden%E2%80%A6.md) | Arrêté concernant la conclusion de conventions avec les cliniques rhumatologiques de Baden et de Rheinfelden |  | 1981-01-01 | 1981-01-01 |
