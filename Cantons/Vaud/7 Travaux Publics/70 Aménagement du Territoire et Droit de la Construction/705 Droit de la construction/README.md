@@ -1,0 +1,11 @@
+# 📂 VD 705: Droit de la construction
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [705.300](705.300%20Dispositions%20particuli%C3%A8res%20du%20droit%20de%20la%20construction/) | Dispositions particulières du droit de la construction | <details><summary>1 actes, voir le contenu</summary>📄 <a href="705.300%20Dispositions%20particuli%C3%A8res%20du%20droit%20de%20la%20construction/705.33.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20d%27un%20fonds%20destin%C3%A9%20%C3%A0%20faciliter%20par%20l%27octroi%20de%20subsides%E2%80%A6%20%28AF-EC%29.md">705.33.1</a> Arrêté relatif à la création d&#x27;un fonds destiné à faciliter par l&#x27;octroi de subsides à des communes ou à des particuliers des solutions satisfaisantes au regard de l&#x27;esthétique des constructions</details> |
