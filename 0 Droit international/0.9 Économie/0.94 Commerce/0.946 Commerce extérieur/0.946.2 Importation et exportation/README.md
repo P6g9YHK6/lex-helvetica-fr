@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [0.946.293.941](0.946.293.941%20Accord%20commercial%20provisoire%20avec%20la%20R%C3%A9publique%20d%27Ha%C3%AFti%20%281936%29.md) | Accord commercial provisoire du 23 décembre 1936 entre la Suisse et la République d'Haïti |  | 1936-12-23 | 1936-12-23 ([RO 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.361](0.946.294.361%20Accord%20provisoire%20avec%20la%20Perse%20concernant%20l%27%C3%A9tablissement%20et%20le%20commerce%20%281928%29.md) | Accord provisoire du 28 août 1928 entre la Suisse et la Perse concernant l'établissement et le commerce |  | 1928-08-28 | 1928-08-28 ([RO 44 755](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocole%20additionnel%20au%20trait%C3%A9%20de%20commerce%20conclu%20avec%20l%27Italie%20le%2027%20janvier%201923%20%281933%29.md) | Protocole additionnel  du 30 décembre 1933 au traité de commerce conclu entre la Suisse et l'Italie le 27 janvier 1923 |  | 1934-01-26 | 1934-01-26 ([RO 50 631](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
+| [0.946.294.542](0.946.294.542%20Accord%20commercial%20avec%20l%27Italie%20%28avec%20protocole%20de%20signature%29.md) | Accord commercial du 21 octobre 1950 entre la Suisse et l'Italie (avec protocole de signature) |  | 1950-11-01 | 1950-11-01 ([RO 1950 1201](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.545](0.946.294.545%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20le%20r%C3%A8glement%20des%20rapports%20d%27assurance%E2%80%A6%20%281947%29.md) | Accord du 9 juillet 1947 entre la Confédération suisse et la République italienne concernant le règlement des rapports d'assurance et de réassurance entre les deux pays |  | 1947-07-09 | 1947-07-09 ([RO 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.295.631](0.946.295.631%20Accord%20commercial%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%281950%29.md) | Accord commercial du 2 septembre 1950 entre la Confédération suisse et les États-Unis du Mexique |  | 1950-09-02 | 1950-09-02 ([RO 1950 915](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.296.142](0.946.296.142%20Arrangement%20commercial%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281938%29.md) | Arrangement commercial du 5 mai 1938 entre la Suisse et la Nouvelle-Zélande |  | 1938-05-05 | 1938-05-05 ([RO 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
