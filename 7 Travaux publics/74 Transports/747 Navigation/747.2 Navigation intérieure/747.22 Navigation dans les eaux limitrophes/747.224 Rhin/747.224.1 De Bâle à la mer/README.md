@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [747.224.111.2](747.224.111.2%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin |  | 1995-10-01 | 2000-04-01 ([RO 2000 547](https://fedlex.data.admin.ch/eli/oc/2000/98)) |
 | [747.224.121](747.224.121%20R%C3%A8glement%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20des%20patentes%20du%20Rhin%20%28r%C3%A8glement%20des%20patentes%20du%20Rhin%29.md) | Règlement du 28 novembre 1996 relatif à la délivrance des patentes du Rhin (règlement des patentes du Rhin) |  | 1998-01-01 | 2000-01-01 ([RO 1999 2745](https://fedlex.data.admin.ch/eli/oc/1999/439)) |
 | [747.224.122](747.224.122%20R%C3%A8glement%20de%20pilotage%20sur%20le%20Rhin%20entre%20B%C3%A2le%20et%20Mannheim-Ludwigshafen.md) | Règlement du 24 avril 1968 de pilotage sur le Rhin entre Bâle et Mannheim/Ludwigshafen |  | 1968-10-01 | 1968-10-01 ([RO 1968 1301](https://fedlex.data.admin.ch/eli/oc/1968/1254_1301_1216)) |
 | [747.224.123](747.224.123%20R%C3%A8glement%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20des%20patentes%20radar.md) | Règlement du 4 mars 1999 relatif à la délivrance des patentes radar |  | 2000-01-01 | 2000-01-01 ([RO 1999 1568](https://fedlex.data.admin.ch/eli/oc/1999/235)) |
