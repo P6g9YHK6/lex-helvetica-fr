@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.923.21](0.923.21%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%20la%20p%C3%AAche%20dans%20le%20Lac%20L%C3%A9man%20%281980%29.md) | Accord du 20 novembre 1980 entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le Lac Léman (avec annexe) |  | 1980-09-01 | 2001-05-07 ([RO 2003 501](https://fedlex.data.admin.ch/eli/oc/2003/109)) |
 | [0.923.211](0.923.211%20R%C3%A8glement%20d%27application%20de%20l%27Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%E2%80%A6%20%282000%29.md) | Règlement d'application du 7 décembre 2000 de l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le Lac Léman (avec annexe) |  | 2001-01-01 | 2001-01-01 ([RO 2003 477](https://fedlex.data.admin.ch/eli/oc/2003/107)) |
 | [0.923.212](0.923.212%20Echange%20de%20notes%20relatif%20%C3%A0%20l%27Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%E2%80%A6%20%282000%29.md) | Echange de notes des 19/28 décembre 2000 relatif à l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le Lac Léman |  | 2001-05-07 | 2001-05-07 ([RO 2003 499](https://fedlex.data.admin.ch/eli/oc/2003/108)) |
 | [0.923.22](0.923.22%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%20l%27exercice%20de%20la%20p%C3%AAche%E2%80%A6%20%281991%29.md) | Accord du 29 juillet 1991 entre le Conseil fédéral suisse et le Gouvernement de la République française concernant l'exercice de la pêche et la protection des milieux aquatiques dans la partie du Doubs formant frontière entre les deux États (avec annexe) |  | 1993-07-01 | 1993-07-01 ([RO 1993 2445](https://fedlex.data.admin.ch/eli/oc/1993/2445_2445_2445)) |
