@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [215.126.10](215.126.10%20Arr%C3%AAt%C3%A9%20dressant%20la%20liste%20des%20lieux%20dans%20lesquels%20l%27acquisition%20de%20logements%20de%20vacances%E2%80%A6.md) | Arrêté dressant la liste des lieux dans lesquels l'acquisition de logements de vacances ou d'appartements dans un apparthôtel peut être autorisée |  | 1996-07-01 | 1996-07-01 |
 | [215.126.2](215.126.2%20Loi%20touchant%20les%20acquisitions%20d%E2%80%99immeubles%20et%20de%20droits%20hypoth%C3%A9caires.md) | Loi touchant les acquisitions d’immeubles et de droits hypothécaires |  | 1979-01-01 | 1979-01-01 |
 | [215.231](215.231%20Ordonnance%20concernant%20l%E2%80%99engagement%20du%20b%C3%A9tail.md) | Ordonnance concernant l’engagement du bétail |  | 1979-01-01 | 1979-01-01 |
+| [215.322.1](215.322.1%20Ordonnance%20concernant%20l%27organisation%20du%20registre%20foncier.md) | Ordonnance concernant l'organisation du registre foncier |  | 2000-01-01 | 2000-01-01 |
 | [215.341](215.341%20Loi%20sur%20la%20g%C3%A9oinformation%20%28LG%C3%A9o%29.md) | Loi sur la géoinformation | LGéo | 1979-01-01 | 1979-01-01 |
 | [215.342.1](215.342.1%20D%C3%A9cret%20relatif%20%C3%A0%20la%20mise%20%C3%A0%20jour%20des%20documents%20cadastraux.md) | Décret relatif à la mise à jour des documents cadastraux |  | 1979-01-01 | 1979-01-01 |
 | [215.342.6](215.342.6%20Ordonnance%20sur%20le%20tarif%20des%20honoraires%20pour%20la%20conservation%20des%20documents%20cadastraux.md) | Ordonnance sur le tarif des honoraires pour la conservation des documents cadastraux |  | 1989-06-01 | 1989-06-01 |
