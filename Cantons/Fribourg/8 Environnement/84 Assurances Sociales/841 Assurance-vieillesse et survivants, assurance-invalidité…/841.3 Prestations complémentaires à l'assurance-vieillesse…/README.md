@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [841.3.1](841.3.1%20Loi%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%20et%20invalidit%C3%A9.md) | Loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité |  | 1966-01-01 | 1971-01-01 ([FR BL/AGS 1970 f 97 / d 101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11173/pdf_file)) |
+| [841.3.11](841.3.11%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%E2%80%A6%20%28AEPC%29.md) | Arrêté d'exécution de la loi du 16 novembre 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, modifiée par celle du 11 novembre 1970 | AEPC | 1971-01-01 | 1971-01-01 ([FR BL/AGS 1971 f 75 / d 76](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11171/pdf_file)) |
