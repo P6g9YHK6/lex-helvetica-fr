@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [0.631.256.934.952](0.631.256.934.952%20Sentence%20arbitrale%20concernant%20les%20importations%20en%20Suisse%20des%20produits%20des%20zones%20franches%E2%80%A6%20%281933%29.md) | Sentence arbitrale du 1<sup>er</sup> décembre 1933 concernant les importations en Suisse des produits des zones franches de la Haute-Savoie et du Pays de Gex |  | 1933-12-01 | 1933-12-01 ([RO 49 1028](https://fedlex.data.admin.ch/eli/oc/49/1003_1028_)) |
 | [0.631.256.934.953.1](0.631.256.934.953.1%20%C3%89change%20de%20notes%20avec%20la%20France%20relatif%20aux%20contingents%20agricoles%20provenant%20des%20zones%20franches%E2%80%A6%20%281950%29.md) | Échange de notes des 22/31 mars 1950 entre la Suisse et la France relatif aux contingents agricoles provenant des zones franches de la Haute-Savoie et du Pays de Gex |  | 1950-03-31 | 1950-03-31 ([RO 1950 402](https://fedlex.data.admin.ch/eli/oc/1950/386_402_393)) |
 | [0.631.256.934.99](0.631.256.934.99%20Convention%20avec%20la%20France%20sur%20les%20rapports%20de%20voisinage%20et%20la%20surveillance%20des%20for%C3%AAts%E2%80%A6%20%281938%29.md) | Convention du 31 janvier 1938 entre la Suisse et la France sur les rapports de voisinage et la surveillance des forêts limitrophes (avec protocole de signature et échange de notes) |  | 1938-06-01 | 1938-06-01 ([RO 54 207](https://fedlex.data.admin.ch/eli/oc/54/207_207_204)) |
+| [0.631.256.945.41](0.631.256.945.41%20Convention%20avec%20l%27Italie%20relative%20au%20trafic%20de%20fronti%C3%A8re%20et%20au%20pacage%20e%20lettres%E2%80%A6%20%281953%29.md) | Convention du 2 juillet 1953 entre la Suisse et l'Italie relative au trafic de frontière et au pacage (avec annexes, échanges de lettres et procès-verbal) |  | 1956-02-17 | 1956-02-17 ([RO 1956 575](https://fedlex.data.admin.ch/eli/oc/1956/531_575_579)) |
