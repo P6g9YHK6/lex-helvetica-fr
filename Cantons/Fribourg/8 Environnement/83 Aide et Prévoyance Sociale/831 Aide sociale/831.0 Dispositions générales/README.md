@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [831.0.1](831.0.1%20Loi%20sur%20l%27aide%20sociale%20%28LASoc%29.md) | Loi sur l'aide sociale | LASoc | 1992-04-07 | 2000-01-01 ([FR BL/AGS 1998 f 574 / d 581](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10171/pdf_file)) |
+| [831.0.11](831.0.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20sociale%20%28RELASoc%29.md) | Règlement d'exécution de la loi sur l'aide sociale | RELASoc | 2000-01-01 | 2000-01-01 ([FR BL/AGS 1999 f 523 / d 534](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9985/pdf_file)) |
