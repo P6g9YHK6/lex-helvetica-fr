@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -21,5 +21,6 @@
 | [400.9](400.9%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-05-12 | 1972-05-01 |
 | [400.90](400.90%20Loi%20sur%20la%20coordination%20scolaire.md) | Loi sur la coordination scolaire |  | 1991-09-01 | 1991-09-01 |
 | [405.1](405.1%20Loi%20concernant%20la%20contribution%20des%20communes%20au%20traitement%20du%20personnel%20enseignant%20dans%20les%20%C3%A9coles%E2%80%A6.md) | Loi concernant la contribution des communes au traitement du personnel enseignant dans les écoles primaires et les écoles du cycle d'orientation |  | 1996-05-01 | 1996-05-01 |
+| [405.101](405.101%20R%C3%A8glement%20concernant%20les%20directions%20d%27%C3%A9cole%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Règlement concernant les directions d'école de la scolarité obligatoire |  | 2002-08-01 | 2002-08-01 |
 | [405.200](405.200%20R%C3%A8glement%20concernant%20les%20conditions%20d%27engagement%20du%20personnel%20enseignant%20des%20%C3%A9coles%20primaires%E2%80%A6.md) | Règlement concernant les conditions d'engagement du personnel enseignant des écoles primaires et secondaires |  | 1963-09-01 | 1963-09-01 |
 | [405.3](405.3%20Loi%20concernant%20le%20traitement%20du%20personnel%20enseignant%20des%20%C3%A9coles%20primaires%2C%20du%20cycle%E2%80%A6%20%28LTSO%29.md) | Loi concernant le traitement du personnel enseignant des écoles primaires, du cycle d'orientation et des écoles secondaires du deuxième degré | LTSO | 1996-01-01 | 1996-01-01 |
