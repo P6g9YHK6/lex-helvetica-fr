@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [415.4](415.4%20Traitements/) | Traitements | <details><summary>2 actes, voir le contenu</summary>📄 <a href="415.4%20Traitements/415.4.42%20Ordonnance%20fixant%20les%20honoraires%20pour%20l%27encadrement%20de%20stages%20dans%20les%20classes%20enfantines%E2%80%A6.md">415.4.42</a> Ordonnance fixant les honoraires pour l&#x27;encadrement de stages dans les classes enfantines et primaires<br>📄 <a href="415.4%20Traitements/415.4.62%20Arr%C3%AAt%C3%A9%20concernant%20le%20mode%20de%20paiement%20des%20traitements%20du%20personnel%20enseignant%20des%20classes%20sp%C3%A9ciales%E2%80%A6.md">415.4.62</a> Arrêté concernant le mode de paiement des traitements du personnel enseignant des classes spéciales AI</details> |
+| [415.0](415.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="415.0%20Dispositions%20g%C3%A9n%C3%A9rales/415.0.62%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20des%20ma%C3%AEtres%20qui%20enseignent%20dans%20les%20classes%20sp%C3%A9ciales%20relevant%20des%20communes.md">415.0.62</a> Arrêté fixant le statut des maîtres qui enseignent dans les classes spéciales relevant des communes</details> |
+| [415.4](415.4%20Traitements/) | Traitements | <details><summary>3 actes, voir le contenu</summary>📄 <a href="415.4%20Traitements/415.4.24%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20frais%20de%20remplacement%20des%20membres%20du%20corps%20enseignant%20%C3%A9lus%E2%80%A6.md">415.4.24</a> Arrêté concernant la prise en charge des frais de remplacement des membres du corps enseignant élus députés<br>📄 <a href="415.4%20Traitements/415.4.42%20Ordonnance%20fixant%20les%20honoraires%20pour%20l%27encadrement%20de%20stages%20dans%20les%20classes%20enfantines%E2%80%A6.md">415.4.42</a> Ordonnance fixant les honoraires pour l&#x27;encadrement de stages dans les classes enfantines et primaires<br>📄 <a href="415.4%20Traitements/415.4.62%20Arr%C3%AAt%C3%A9%20concernant%20le%20mode%20de%20paiement%20des%20traitements%20du%20personnel%20enseignant%20des%20classes%20sp%C3%A9ciales%E2%80%A6.md">415.4.62</a> Arrêté concernant le mode de paiement des traitements du personnel enseignant des classes spéciales AI</details> |

@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [432.11](432.11%20Coop%C3%A9ration%20intercantonale/) | Coopération intercantonale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="432.11%20Coop%C3%A9ration%20intercantonale/432.11.1%20Convention%20intercantonale%20sur%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale.md">432.11.1</a> Convention intercantonale sur la Haute Ecole spécialisée de Suisse occidentale</details> |
+| [432.12](432.12%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale--Fribourg%E2%80%A6/) | Haute Ecole spécialisée de Suisse occidentale //Fribourg (HES-SO//FR) | <details><summary>1 actes, voir le contenu</summary>📄 <a href="432.12%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale--Fribourg%E2%80%A6/432.12.54%20R%C3%A8glement%20d%27admission%2C%20de%20promotion%20et%20d%27examens%20%C3%A0%20la%20Haute%20Ecole%20de%20gestion%20de%20Fribourg.md">432.12.54</a> Règlement d&#x27;admission, de promotion et d&#x27;examens à la Haute Ecole de gestion de Fribourg</details> |
