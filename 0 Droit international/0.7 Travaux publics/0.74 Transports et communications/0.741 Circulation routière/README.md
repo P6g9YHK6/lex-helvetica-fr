@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
+![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
 
 ## Actes
 
@@ -45,7 +45,6 @@
 | [0.741.619.314](0.741.619.314%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20du%20Danemark%20relatif%20aux%20transports%20internationaux%20par%E2%80%A6%20%281981%29.md) | Accord du 27 août 1981 entre le Conseil fédéral suisse et le Gouvernement du Royaume du Danemark relatif aux transports internationaux par route |  | 1982-03-25 | 1982-03-25 ([RO 1982 921](https://fedlex.data.admin.ch/eli/oc/1982/921_921_921)) |
 | [0.741.619.332](0.741.619.332%20Accord%20avec%20l%27Espagne%20relatif%20aux%20transports%20internationaux%20par%20route%20%281963%29.md) | Accord du 23 janvier 1963 entre la Suisse et l'Espagne relatif aux transports internationaux par route |  | 1963-08-21 | 1963-08-21 ([RO 1963 759](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.334](0.741.619.334%20Accord%20entre%20la%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Estonie%20relatif%E2%80%A6%20%281997%29.md) | Accord du 25 juin 1997 entre la Conseil fédéral suisse et le Gouvernement de la République d'Estonie relatif aux transports internationaux par route de personnes et de marchandises |  | 1997-08-27 | 1997-08-27 ([RO 2003 2429](https://fedlex.data.admin.ch/eli/oc/2003/352)) |
-| [0.741.619.334.1](0.741.619.334.1%20Echange%20de%20notes%20avec%20la%20R%C3%A9publique%20d%27Estonie%20concernant%20la%20distribution%20de%20contingents%20pour%E2%80%A6%20%282001%29.md) | Echange de notes des 27 septembre/23 octobre 2001 entre la Confédération suisse et la République d'Estonie concernant la distribution de contingents pour des véhicules routiers d'un poids global de 40 tonnes |  | 2001-10-23 | 2001-10-23 ([RO 2003 3797](https://fedlex.data.admin.ch/eli/oc/2003/549)) |
 | [0.741.619.345](0.741.619.345%20Accord%20avec%20le%20Gouvernement%20de%20la%20Finlande%20relatif%20aux%20transports%20internationaux%20par%20route%20%281980%29.md) | Accord du 16 janvier 1980 entre le Conseil fédéral suisse et le Gouvernement de la Finlande relatif aux transports internationaux par route |  | 1981-05-28 | 1991-01-01 ([RO 1991 620](https://fedlex.data.admin.ch/eli/oc/1991/620_620_620)) |
 | [0.741.619.349.6](0.741.619.349.6%20%C3%89change%20de%20lettres%20avec%20la%20France%20au%20sujet%20de%20la%20suppression%20du%20chemin%20de%20fer%E2%80%A6%20%281965%29.md) | Échange de lettres du 24 juillet 1965 entre la Suisse et la France au sujet de la suppression du chemin de fer Nyon-Crassier-Divonne et son remplacement par un service automobile |  | 1965-07-24 | 1965-07-24 ([RO 1965 819](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accord%20avec%20la%20France%20sur%20le%20r%C3%A9gime%20de%20la%20route%20internationale%20de%20Grand%20Lucelle%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Accord du 29 janvier 1937 entre la Suisse et la France sur le régime de la route internationale de Grand Lucelle à Klösterli (avec prot. fin.) |  | 1938-02-05 | 1938-02-05 ([RO 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
