@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [0.632.293.141](0.632.293.141%20Protocole%20avec%20le%20Royaume%20du%20Danemark%20relatif%20aux%20droits%20de%20douane%20%281959%29.md) | Protocole du 28 février 1959 entre la Confédération Suisse et le Royaume du Danemark relatif aux droits de douane |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20des%20concessions%20que%20le%20Gouvernement%20du%20Danemark%20accorde%20au%20Gouvernement%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Gouvernement du Danemark accorde au Gouvernement suisse (avec échange de lettres) |  | 1958-10-31 | 1958-10-31 ([RO 1959 1969](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
+| [0.632.293.451](0.632.293.451%20Avenant%20%C3%A0%20l%27accord%20commercial%20avec%20la%20Finlande%20%281958%29.md) | Avenant du 14 novembre 1958 à l'accord commercial du 24 juin 1927 entre la Suisse et la Finlande |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.671](0.632.293.671%20Liste%20des%20concessions%20que%20le%20Royaume-Uni%20accorde%20%C3%A0%20la%20Suisse%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Royaume-Uni accorde à la Suisse (avec échange de lettres) |  | 1959-03-09 | 1959-03-09 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20le%20traitement%20douanier%20de%20certaines%20marchandises%20%281958%29.md) | Échange de lettres du 22 novembre 1958 entre la Suisse et l'Italie concernant le traitement douanier de certaines marchandises |  | 1958-11-22 | 1958-11-22 ([RO 1959 2026](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
