@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.274.181.721](0.274.181.721%20D%C3%A9claration%20avec%20la%20Belgique%20concernant%20la%20transmission%20directe%20des%20actes%20judiciaires%2C%20etc%20%281900%29.md) | Déclaration du 29 novembre 1900 entre la Suisse et la Belgique concernant la transmission directe des actes judiciaires, etc. |  | 1900-11-29 | 1900-11-29 ([RO 18 271](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20Convention%20avec%20la%20Belgique%20sur%20l%27assistance%20judiciaire%20devant%20les%20tribunaux%20%28b%C3%A9n%C3%A9fice%20du%20pauvre%29.md) | Convention du 9 décembre 1886 entre la Suisse et la Belgique sur l'assistance judiciaire devant les tribunaux (bénéfice du pauvre) |  | 1886-12-30 | 1886-12-30 ([RO 9 336](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
 | [0.274.183.721](0.274.183.721%20Convention%20r%C3%A9glant%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20civile%20et%20commerciale%20avec%20la%20Gr%C3%A8ce%20%281934%29.md) | Convention du 30 mars 1934 réglant l'entraide judiciaire en matière civile et commerciale entre la Suisse et la Grèce |  | 1938-01-27 | 1938-01-27 ([RO 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
+| [0.274.184.721](0.274.184.721%20%C3%89change%20de%20notes%20avec%20le%20Kenya%20concernant%20le%20maintien%20en%20vigueur%20dans%20leurs%20rapports%E2%80%A6%20%281965%29.md) | Échange de notes des 19 mai/21 septembre 1965 entre la Suisse et le Kenya concernant le maintien en vigueur dans leurs rapports de la convention du 3 décembre 1937 entre la Suisse et la Grande-Bretagne en matière de procédure civile |  | 1965-09-21 | 1965-09-21 ([RO 1966 958](https://fedlex.data.admin.ch/eli/oc/1966/932_958_950)) |
 | [0.274.185.671](0.274.185.671%20%C3%89change%20de%20notes%20avec%20Monaco%20concernant%20le%20r%C3%A8glement%20des%20questions%20relatives%20%C3%A0%20la%20notification%E2%80%A6%20%281961%29.md) | Échange de notes des 24 août/28 septembre 1961 entre la Suisse et Monaco concernant le règlement des questions relatives à la notification des actes judiciaires et extrajudiciaires en matière civile et commerciale |  | 1961-09-28 | 1961-09-28 ([RO 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
 | [0.274.186.181](0.274.186.181%20%C3%89change%20de%20notes%20avec%20l%27Ouganda%20concernant%20le%20maintien%20en%20vigueur%20dans%20leurs%20rapports%E2%80%A6%20%281965%29.md) | Échange de notes des 24 mars/26 mai 1965 entre la Suisse et l'Ouganda concernant le maintien en vigueur dans leurs rapports de la convention du 3 décembre 1937 entre la Suisse et la Grande-Bretagne en matière de procédure civile |  | 1965-01-01 | 1965-01-01 ([RO 1965 720](https://fedlex.data.admin.ch/eli/oc/1965/716_720_718)) |
 | [0.274.186.231](0.274.186.231%20%C3%89change%20de%20lettres%20avec%20le%20Pakistan%20concernant%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20civile%20%281960%29.md) | Échange de lettres des 12 mai/7 juillet 1960 entre la Suisse et le Pakistan concernant l'entraide judiciaire en matière civile |  | 1959-09-01 | 1959-09-01 ([RO 1982 1548](https://fedlex.data.admin.ch/eli/oc/1982/1548_1548_1548)) |
