@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [915.91](915.91%20Concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28C-ESIA%29.md) | Concordat concernant l'Ecole suisse d'ingénieurs en agriculture | C-ESIA | 1993-03-16 | 1993-03-16 |
+| [915.91](915.91%20Concordat%20concernant%20la%20Haute%20%C3%A9cole%20suisse%20d%27agronomie%20%28C-HESA%29.md) | Concordat concernant la Haute école suisse d'agronomie | C-HESA | 1993-03-16 | 2001-10-29 |
