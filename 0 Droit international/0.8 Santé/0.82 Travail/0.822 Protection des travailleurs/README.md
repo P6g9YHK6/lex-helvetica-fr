@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.822.713.6](0.822.713.6%20Convention%20no%2026%20concernant%20l%27institution%20de%20m%C3%A9thodes%20de%20fixation%20des%20salaires%20minima%20%281928%29.md) | Convention n<sup>o</sup> 26 du 16 juin 1928 concernant l'institution de méthodes de fixation des salaires minima |  | 1948-05-08 | 2002-01-14 ([RO 2002 475](https://fedlex.data.admin.ch/eli/oc/2002/113)) |
+| [0.822.713.9](0.822.713.9%20Convention%20no%2029%20concernant%20le%20travail%20forc%C3%A9%20ou%20obligatoire%20%281930%29.md) | Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire |  | 1941-05-23 | 2002-07-02 ([RO 2002 2915](https://fedlex.data.admin.ch/eli/oc/2002/426)) |
 | [0.822.719.9](0.822.719.9%20Convention%20no%2098%20concernant%20l%27application%20des%20principes%20du%20droit%20d%27organisation%E2%80%A6%20%281949%29.md) | Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective |  | 2000-08-17 | 2000-08-17 ([RO 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
 | [0.822.721.6](0.822.721.6%20Convention%20no%20116%20pour%20la%20revision%20partielle%20des%20conventions%20adopt%C3%A9es%20par%20la%20Conf%C3%A9rence%20g%C3%A9n%C3%A9rale%E2%80%A6%20%281961%29.md) | Convention n<sup>o</sup> 116 du 26 juin 1961 pour la revision partielle des conventions adoptées par la Conférence générale de l'Organisation internationale du Travail en ses trente-deux premières sessions, en vue d'unifier les dispositions relatives à la préparation des rapports sur l'application des conventions par le Conseil d'administration du Bureau international du Travail |  | 1962-11-05 | 2002-01-25 ([RO 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.723.8](0.822.723.8%20Convention%20no%20138%20concernant%20l%27%C3%A2ge%20minimum%20d%27admission%20%C3%A0%20l%27emploi%20%281973%29.md) | Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi |  | 2000-08-17 | 2000-08-17 ([RO 2001 1427](https://fedlex.data.admin.ch/eli/oc/2001/204)) |
