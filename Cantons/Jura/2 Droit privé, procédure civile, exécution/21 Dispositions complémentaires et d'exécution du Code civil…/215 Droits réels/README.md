@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [215.231](215.231%20Ordonnance%20concernant%20l%E2%80%99engagement%20du%20b%C3%A9tail.md) | Ordonnance concernant l’engagement du bétail |  | 1979-01-01 | 1979-01-01 |
 | [215.341](215.341%20Loi%20sur%20les%20lev%C3%A9es%20topographiques%20et%20cadastrales%20%28LG%C3%A9o%29.md) | Loi sur les levées topographiques et cadastrales | LGéo | 1979-01-01 | 1979-01-01 |
 | [215.342.1](215.342.1%20D%C3%A9cret%20relatif%20%C3%A0%20la%20mise%20%C3%A0%20jour%20des%20documents%20cadastraux.md) | Décret relatif à la mise à jour des documents cadastraux |  | 1979-01-01 | 1979-01-01 |
+| [215.342.6](215.342.6%20Ordonnance%20sur%20le%20tarif%20des%20honoraires%20pour%20la%20conservation%20des%20documents%20cadastraux.md) | Ordonnance sur le tarif des honoraires pour la conservation des documents cadastraux |  | 1989-06-01 | 1989-06-01 |
