@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 140](https://img.shields.io/badge/Actes-140-A3261F)
+![Actes: 141](https://img.shields.io/badge/Actes-141-A3261F)
 
 ## Domaines
 
@@ -19,6 +19,7 @@
 | [0.142.111.141](0.142.111.141%20Convention%20avec%20l%27Afghanistan%20%28avec%20prot.%20fin.%29.md) | Convention du 17 février 1928 entre la Suisse et l'Afghanistan (avec prot. fin.) |  | 1928-04-20 | 1928-04-20 ([RO 44 236](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
 | [0.142.111.187](0.142.111.187%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Afrique%20du%20Sud%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281998%29.md) | Accord du 15 juin 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Afrique du Sud relatif à l'échange de stagiaires |  | 1998-06-15 | 1998-06-15 ([RO 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Convention%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20l%27Albanie%20%28avec%20prot.%20fin.%29.md) | Convention d'établissement et de commerce du 10 juin 1929 entre la Suisse et l'Albanie (avec prot. fin.) |  | 1930-03-03 | 1930-03-03 ([RO 46 82](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
+| [0.142.111.232](0.142.111.232%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282004%29.md) | Accord du 19 mars 2004 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique |  | 2004-07-01 | 2004-07-01 ([RO 2004 3945](https://fedlex.data.admin.ch/eli/oc/2004/562)) |
 | [0.142.111.239](0.142.111.239%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 29 février 2000 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie relatif à la réadmission de personnes en situation irrégulière (avec prot.) |  | 2000-09-01 | 2002-07-03 ([RO 2004 1275](https://fedlex.data.admin.ch/eli/oc/2004/149)) |
 | [0.142.111.272](0.142.111.272%20%C3%89change%20de%20notes%20avec%20l%27Alg%C3%A9rie%20concernant%20la%20dispense%20r%C3%A9ciproque%20du%20visa%20envers%20certains%E2%80%A6%20%281991%29.md) | Échange de notes des 15 janvier/28 mai 1991 entre la Suisse et l'Algérie concernant la dispense réciproque du visa envers certains ressortissants de l'autre État |  | 1991-05-28 | 1991-05-28 ([RO 1991 1890](https://fedlex.data.admin.ch/eli/oc/1991/1890_1890_1890)) |
 | [0.142.111.272.1](0.142.111.272.1%20%C3%89change%20de%20lettres%20avec%20l%27Alg%C3%A9rie%20compl%C3%A9tant%20l%27accord%20concernant%20la%20dispense%20r%C3%A9ciproque%20du%20visa%E2%80%A6%20%281992%29.md) | Échange de lettres des 15/21 juin 1992 entre la Suisse et l'Algérie complétant l'accord des 15 janvier/28 mai 1991 concernant la dispense réciproque du visa envers certains ressortissants de l'autre État |  | 1992-09-21 | 1992-09-21 ([RO 1993 2895](https://fedlex.data.admin.ch/eli/oc/1993/2895_2895_2895)) |
