@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.946.281](0.946.281%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20peaux%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des peaux (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 470](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.292.451](0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md) | Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili |  | 1899-01-31 | 1899-01-31 ([RO 17 51](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.294.361](0.946.294.361%20Accord%20provisoire%20avec%20la%20Perse%20concernant%20l%27%C3%A9tablissement%20et%20le%20commerce%20%281928%29.md) | Accord provisoire du 28 août 1928 entre la Suisse et la Perse concernant l'établissement et le commerce |  | 1928-08-28 | 1928-08-28 ([RO 44 755](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.297.141](0.946.297.141%20Convention%20provisoire%20sur%20les%20relations%20commerciales%20avec%20la%20Su%C3%A8de%20%281924%29.md) | Convention provisoire du 20 mars 1924 sur les relations commerciales entre la Suisse et la Suède |  | 1924-04-25 | 1924-04-25 ([RO 40 239](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
