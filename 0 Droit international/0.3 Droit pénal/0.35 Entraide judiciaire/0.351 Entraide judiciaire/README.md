@@ -2,13 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.351.913.61](0.351.913.61%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20en%20vue%20de%20compl%C3%A9ter%E2%80%A6%20%28avec%20observations%20et%20liste%29.md) | Accord du 13 novembre 1969 entre la Confédération suisse et la République fédérale d'Allemagne en vue de compléter la Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 et de faciliter son application (avec observations et liste) |  | 1977-01-01 | 2001-09-01 ([RO 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
 | [0.351.915.8](0.351.915.8%20Trait%C3%A9%20avec%20l%27Australie%20sur%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20%281991%29.md) | Traité du 25 novembre 1991 entre la Suisse et l'Australie sur l'entraide judiciaire en matière pénale |  | 1994-07-31 | 1994-07-31 ([RO 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
+| [0.351.916.32](0.351.916.32%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20en%20vue%20de%20compl%C3%A9ter%20la%20Convention%20europ%C3%A9enne%E2%80%A6%20%28avec%20liste%29.md) | Accord du 13 juin 1972 entre la Confédération suisse et la République d'Autriche en vue de compléter la Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 et de faciliter son application (avec liste) |  | 1974-12-14 | 2001-09-01 ([RO 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
 | [0.351.923.2](0.351.923.2%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20le%20Canada%20%281993%29.md) | Traité d'entraide judiciaire en matière pénale du 7 octobre 1993 entre la Suisse et le Canada |  | 1995-11-17 | 1995-11-17 ([RO 1996 317](https://fedlex.data.admin.ch/eli/oc/1996/317_317_317)) |
 | [0.351.932.7](0.351.932.7%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281997%29.md) | Traité d'entraide judiciaire en matière pénale du 4 juillet 1997 entre la Confédération suisse et la République de l'Équateur |  | 1999-01-19 | 1999-01-19 ([RO 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
 | [0.351.933.6](0.351.933.6%20Trait%C3%A9%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20sur%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Traité du 25 mai 1973 entre la Confédération Suisse et les États-Unis d'Amérique sur l'entraide judiciaire en matière pénale (avec échange de lettres) |  | 1977-01-23 | 1977-01-23 ([RO 1977 41](https://fedlex.data.admin.ch/eli/oc/1977/41_41_41)) |
