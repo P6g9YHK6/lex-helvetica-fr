@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 18 | 1875 | 18 |
+| 19 | 1875 | 19 |
 
 ## Licence et responsabilité
 
@@ -106,5 +106,5 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0](0%20Droit%20international/) | Droit international | <details><summary>16 actes, voir le contenu</summary>📂 <a href="0%20Droit%20international/0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/">0.1</a> Droit international public général (7)<br>📂 <a href="0%20Droit%20international/0.2%20Droit%20priv%C3%A9/">0.2</a> Droit privé - Procédure civile - Exécution (2)<br>📂 <a href="0%20Droit%20international/0.6%20Finances/">0.6</a> Finances (1)<br>📂 <a href="0%20Droit%20international/0.7%20Travaux%20publics/">0.7</a> Travaux publics - Énergie - Transports et communications (5)<br>📂 <a href="0%20Droit%20international/0.8%20Sant%C3%A9/">0.8</a> Santé - Travail - Sécurité sociale (1)</details> |
+| [0](0%20Droit%20international/) | Droit international | <details><summary>17 actes, voir le contenu</summary>📂 <a href="0%20Droit%20international/0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/">0.1</a> Droit international public général (7)<br>📂 <a href="0%20Droit%20international/0.2%20Droit%20priv%C3%A9/">0.2</a> Droit privé - Procédure civile - Exécution (2)<br>📂 <a href="0%20Droit%20international/0.6%20Finances/">0.6</a> Finances (1)<br>📂 <a href="0%20Droit%20international/0.7%20Travaux%20publics/">0.7</a> Travaux publics - Énergie - Transports et communications (5)<br>📂 <a href="0%20Droit%20international/0.8%20Sant%C3%A9/">0.8</a> Santé - Travail - Sécurité sociale (2)</details> |
 | [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>2 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Armoiries/">11</a> Armoiries. Siège de la Confédération. Fête nationale (2)</details> |
