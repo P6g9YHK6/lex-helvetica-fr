@@ -1,0 +1,11 @@
+# 📂 FR 772.0: Dispositions générales
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [772.0.2](772.0.2%20Loi%20sur%20l%27approvisionnement%20en%20%C3%A9nergie%20%C3%A9lectrique%20%28LAEE%29.md) | Loi sur l'approvisionnement en énergie électrique | LAEE | 2003-11-01 | 2003-11-01 ([FR 2003_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2907/pdf_file)) |
