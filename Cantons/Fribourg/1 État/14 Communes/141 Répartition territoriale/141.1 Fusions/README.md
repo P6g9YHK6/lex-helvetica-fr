@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -40,3 +40,4 @@
 | [141.1.40](141.1.40%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Blessens%20et%20de%20Rue.md) | Décret relatif à la fusion des communes de Blessens et de Rue |  | 1996-07-01 | 1996-07-01 |
 | [141.1.41](141.1.41%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Chandon%20et%20de%20L%C3%A9chelles.md) | Décret relatif à la fusion des communes de Chandon et de Léchelles |  | 1996-07-01 | 1996-07-01 |
 | [141.1.42](141.1.42%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Farvagny-le-Grand%2C%20Farvagny-le-Petit%2C%20Grenilles%20et%20Posat.md) | Décret relatif à la fusion des communes de Farvagny-le-Grand, Farvagny-le-Petit, Grenilles et Posat |  | 1996-07-01 | 1996-07-01 |
+| [141.1.43](141.1.43%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Corm%C3%A9rod%2C%20Cournillens%2C%20Courtion%20et%20Misery.md) | Décret relatif à la fusion des communes de Cormérod, Cournillens, Courtion et Misery |  | 1997-07-01 | 1997-07-01 |
