@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>7 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/">12</a> Autorités Cantonales et Administration (6)<br>📂 <a href="1%20%C3%89tat/19%20Rapports%20%C3%89GLISES-%C3%89TAT/">19</a> Rapports ÉGLISES-ÉTAT (1)</details> |
+| [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>8 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/">12</a> Autorités Cantonales et Administration (7)<br>📂 <a href="1%20%C3%89tat/19%20Rapports%20%C3%89GLISES-%C3%89TAT/">19</a> Rapports ÉGLISES-ÉTAT (1)</details> |
 | [2](2%20Droit%20Priv%C3%A9/) | Droit Privé - Procédure Civile - Exécution Forcée | <details><summary>7 actes, voir le contenu</summary>📂 <a href="2%20Droit%20Priv%C3%A9/21%20Droit%20Civil/">21</a> Droit Civil (2)<br>📂 <a href="2%20Droit%20Priv%C3%A9/28%20Poursuite%20Pour%20Dettes%20et%20Faillite/">28</a> Poursuite Pour Dettes et Faillite (5)</details> |
 | [5](5%20D%C3%A9fense%20Nationale/) | Défense Nationale - Police | <details><summary>2 actes, voir le contenu</summary>📂 <a href="5%20D%C3%A9fense%20Nationale/51%20D%C3%A9fense%20Militaire/">51</a> Défense Militaire (1)<br>📂 <a href="5%20D%C3%A9fense%20Nationale/55%20Police/">55</a> Police (1)</details> |
 | [6](6%20Finances/) | Finances | <details><summary>1 actes, voir le contenu</summary>📂 <a href="6%20Finances/61%20Gestion%20Financi%C3%A8re%20de%20L%27%C3%89TAT/">61</a> Gestion Financière de L&#x27;ÉTAT (1)</details> |
