@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [610.1](610.1%20Loi%20sur%20les%20finances%20de%20l%27Etat%20%28LFE%29.md) | Loi sur les finances de l'Etat | LFE | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1994 f 613 / d 619](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10105/pdf_file)) |
 | [610.11](610.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20finances%20de%20l%27Etat%20%28RFE%29.md) | Règlement d'exécution de la loi sur les finances de l'Etat | RFE | 1996-07-01 | 1996-07-01 |
+| [610.16](610.16%20Ordonnance%20sur%20les%20modalit%C3%A9s%20de%20perception%20des%20cr%C3%A9ances%20de%20l%27Etat.md) | Ordonnance sur les modalités de perception des créances de l'Etat |  | 1998-04-01 | 1998-04-01 ([FR BL/AGS 1998 f 147 / d 146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10015/pdf_file)) |
