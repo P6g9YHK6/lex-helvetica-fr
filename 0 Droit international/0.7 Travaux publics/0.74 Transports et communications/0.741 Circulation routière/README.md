@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
+![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
 
 ## Actes
 
@@ -49,6 +49,7 @@
 | [0.741.619.349.7](0.741.619.349.7%20Accord%20avec%20la%20France%20sur%20le%20r%C3%A9gime%20de%20la%20route%20internationale%20de%20Grand%20Lucelle%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Accord du 29 janvier 1937 entre la Suisse et la France sur le régime de la route internationale de Grand Lucelle à Klösterli (avec prot. fin.) |  | 1938-02-05 | 1938-02-05 ([RO 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
 | [0.741.619.372](0.741.619.372%20Accord%20avec%20le%20Royaume%20de%20Gr%C3%A8ce%20relatif%20aux%20transports%20internationaux%20par%20route%20%281970%29.md) | Accord du 8 août 1970 entre la Confédération suisse et le Royaume de Grèce relatif aux transports internationaux par route |  | 1971-09-06 | 1971-09-06 ([RO 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.418](0.741.619.418%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20hongroise%20relatif%20aux%20transports%E2%80%A6%20%281980%29.md) | Accord du 16 janvier 1980 entre le Conseil fédéral suisse et le Gouvernement de la République populaire hongroise relatif aux transports internationaux par route |  | 1980-08-24 | 1992-07-30 ([RO 1999 1865](https://fedlex.data.admin.ch/eli/oc/1999/307)) |
+| [0.741.619.418.1](0.741.619.418.1%20Echange%20de%20notes%20avec%20la%20R%C3%A9publique%20de%20Hongrie%20concernant%20la%20distribution%20de%20contingents%20pour%E2%80%A6%20%282001%29.md) | Echange de notes des 5 juillet/19 novembre 2001 entre la Confédération suisse et la République de Hongrie concernant la distribution de contingents pour des véhicules routiers d'un poids global de 40 tonnes, ainsi que pour les courses à vide et les courses transportant des marchandises légères |  | 2001-11-19 | 2001-11-19 ([RO 2003 3801](https://fedlex.data.admin.ch/eli/oc/2003/550)) |
 | [0.741.619.467](0.741.619.467%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20Hach%C3%A9mite%20de%20Jordanie%20relatif%20aux%20transports%E2%80%A6%20%281984%29.md) | Accord du 3 septembre 1984 entre le Conseil fédéral suisse et le Gouvernement du Royaume Hachémite de Jordanie relatif aux transports internationaux de voyageurs et de marchandises par route |  | 1987-11-23 | 1987-11-23 ([RO 1988 279](https://fedlex.data.admin.ch/eli/oc/1988/279_279_279)) |
 | [0.741.619.487](0.741.619.487%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20aux%20transports%20internationaux%20par%20route%E2%80%A6%20%281998%29.md) | Accord du 28 avril 1998 entre la Confédération suisse et la République de Lettonie relatif aux transports internationaux par route de personnes et de marchandises |  | 1998-12-13 | 1998-12-13 ([RO 2001 1534](https://fedlex.data.admin.ch/eli/oc/2001/226)) |
 | [0.741.619.514.1](0.741.619.514.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20Principaut%C3%A9%20de%20Liechtenstein%20relatif%20aux%20transports%E2%80%A6%20%281999%29.md) | Accord du 4 mars 1999 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein relatif aux transports internationaux de personnes par route |  | 1999-04-23 | 1999-04-23 ([RO 2003 679](https://fedlex.data.admin.ch/eli/oc/2003/135)) |
