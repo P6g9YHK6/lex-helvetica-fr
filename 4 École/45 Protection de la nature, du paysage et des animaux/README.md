@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [451.12](451.12%20Ordonnance%20concernant%20l%27Inventaire%20f%C3%A9d%C3%A9ral%20des%20sites%20construits%20%C3%A0%20prot%C3%A9ger%20en%20Suisse%20%28OISOS%29%20%281981%29.md) | Ordonnance du 9 septembre 1981 concernant l'Inventaire fédéral des sites construits à protéger en Suisse (OISOS) | OISOS | 1981-10-01 | 2000-06-01 ([RO 2000 1383](https://fedlex.data.admin.ch/eli/oc/2000/216)) |
 | [451.31](451.31%20Ordonnance%20sur%20la%20protection%20des%20zones%20alluviales%20d%27importance%E2%80%A6%20%28Ordonnance%20sur%20les%20zones%20alluviales%29.md) | Ordonnance du 28 octobre 1992 sur la protection des zones alluviales d'importance nationale (Ordonnance sur les zones alluviales) |  | 1992-11-15 | 2001-08-01 ([RO 2001 1849](https://fedlex.data.admin.ch/eli/oc/2001/286)) |
 | [451.33](451.33%20Ordonnance%20sur%20la%20protection%20des%20bas-marais%20d%27importance%20nationale%20%28Ordonnance%20sur%20les%20bas-marais%29.md) | Ordonnance du 7 septembre 1994 sur la protection des bas-marais d'importance nationale (Ordonnance sur les bas-marais) |  | 1994-10-01 | 2001-08-01 ([RO 2001 1861](https://fedlex.data.admin.ch/eli/oc/2001/287)) |
+| [451.34](451.34%20Ordonnance%20sur%20la%20protection%20des%20sites%20de%20reproduction%E2%80%A6%20%28Ordonnance%20sur%20les%20batraciens%2C%20OBat%29.md) | Ordonnance du 15 juin 2001 sur la protection des sites de reproduction de batraciens d'importance nationale (Ordonnance sur les batraciens, OBat) | OBat | 2001-08-01 | 2001-08-01 ([RO 2001 2273](https://fedlex.data.admin.ch/eli/oc/2001/328)) |
 | [451.35](451.35%20Ordonnance%20sur%20la%20protection%20des%20sites%20mar%C3%A9cageux%20d%27une%20beaut%C3%A9%E2%80%A6%20%28Ordonnance%20sur%20les%20sites%20mar%C3%A9cageux%29.md) | Ordonnance du 1<sup>er</sup> mai 1996 sur la protection des sites marécageux d'une beauté particulière et d'importance nationale (Ordonnance sur les sites marécageux) |  | 1996-07-01 | 2001-08-01 ([RO 2001 1894](https://fedlex.data.admin.ch/eli/oc/2001/288)) |
 | [451.41](451.41%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20deux%20conventions%20de%20l%27UNESCO%20en%20mati%C3%A8re%20de%20protection%20du%20patrimoine%E2%80%A6.md) | Arrêté fédéral du 19 juin 1975 approuvant deux conventions de l'UNESCO en matière de protection du patrimoine culturel et naturel et de conservation des zones humides |  | 1975-06-19 | 1975-06-19 ([RO 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20Convention%20sur%20la%20conservation%20des%20esp%C3%A8ces%20migratrices%20appartenant%E2%80%A6.md) | Arrêté fédéral du 14 décembre 1994 concernant la Convention sur la conservation des espèces migratrices appartenant à la faune sauvage |  | 1995-07-01 | 1995-07-01 ([RO 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
