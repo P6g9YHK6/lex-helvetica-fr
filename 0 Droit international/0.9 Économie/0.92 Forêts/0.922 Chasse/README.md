@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.922.71](0.922.71%20Convention%20pour%20la%20protection%20des%20oiseaux%20utiles%20%C3%A0%20l%27agriculture%20%281902%29.md) | Convention du 19 mars 1902 pour la protection des oiseaux utiles à l'agriculture |  | 1906-12-06 | 1906-12-06 ([RO 22 565](https://fedlex.data.admin.ch/eli/oc/22/611_565_639)) |
 | [0.922.934.9](0.922.934.9%20Convention%20pour%20la%20r%C3%A9pression%20des%20d%C3%A9lits%20de%20chasse%20additionnelle%20%C3%A0%20la%20convention%20franco-suisse%E2%80%A6%20%281884%29.md) | Convention du 31 octobre 1884 pour la répression des délits de chasse additionnelle à la convention franco-suisse du 23 février 1882 sur les rapports de voisinage et la surveillance des forêts limitrophes |  | 1885-08-07 | 1885-08-07 ([RO 8 179](https://fedlex.data.admin.ch/eli/oc/8/183_179_183)) |
