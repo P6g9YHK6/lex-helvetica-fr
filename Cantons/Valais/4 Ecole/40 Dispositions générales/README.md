@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [400.100](400.100%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20diverses%20en%20vertu%20de%20la%20loi%20sur%20l%27instruction%20publique.md) | Règlement concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique |  | 1988-01-01 | 1988-01-01 |
 | [400.102](400.102%20R%C3%A8glement%20concernant%20l%27%C3%A9ducation%20physique%20%C3%A0%20l%27%C3%A9cole.md) | Règlement concernant l'éducation physique à l'école |  | 1977-04-27 | 1977-04-27 |
 | [400.104](400.104%20R%C3%A8glement%20concernant%20l%27organisation%20de%20l%27ann%C3%A9e%20scolaire.md) | Règlement concernant l'organisation de l'année scolaire |  | 1973-03-14 | 1973-03-14 |
 | [400.106](400.106%20R%C3%A8glement%20concernant%20la%20reconnaissance%20d%27une%20%C3%A9cole%20secondaire%20priv%C3%A9e.md) | Règlement concernant la reconnaissance d'une école secondaire privée |  | 1965-11-01 | 1965-11-01 |
