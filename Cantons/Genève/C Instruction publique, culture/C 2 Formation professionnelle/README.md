@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [C 2 05.14](C%202%2005.14%20R%C3%A8glement%20provisoire%20concernant%20l%27apprentissage%20et%20l%27examen%E2%80%A6%20%28option%20r%C3%A9glage%2C%20option%20d%C3%A9cottage%2C%20RAEH%29.md) | Règlement provisoire concernant l'apprentissage et l'examen de fin d'apprentissage d'horloger (option réglage, option décottage) | RAEH | 1992-04-16 | 1992-04-16 |
 | [C 2 05.17](C%202%2005.17%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%E2%80%A6%20%28RAEL%29.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de lapidaire en gemmes et pierres précieuses | RAEL | 1989-05-18 | 1989-05-18 |
 | [C 2 05.20](C%202%2005.20%20R%C3%A8glement%20concernant%20l%E2%80%99apprentissage%20de%20la%20profession%20de%20diamantaire%20%28RAdiam%29.md) | Règlement concernant l’apprentissage de la profession de diamantaire | RAdiam | 1964-02-02 | 1964-02-02 |
+| [C 2 08](C%202%2008%20Loi%20sur%20la%20formation%20continue%20des%20adultes%20%28LFCA%29.md) | Loi sur la formation continue des adultes | LFCA | 2002-07-27 | 2002-07-27 |
