@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -60,6 +60,7 @@
 | [0.975.257.7](0.975.257.7%20Accord%20avec%20la%20R%C3%A9publique%20de%20Namibie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 1<sup>er</sup> août 1994 entre la Confédération suisse et la République de Namibie concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 2000-04-26 | 2000-04-26 ([RO 2003 1551](https://fedlex.data.admin.ch/eli/oc/2003/243)) |
 | [0.975.258.5](0.975.258.5%20Accord%20avec%20la%20R%C3%A9publique%20du%20Nicaragua%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281998%29.md) | Accord du 30 novembre 1998 entre la Confédération suisse et la République du Nicaragua concernant la promotion et la protection réciproque des investissements |  | 2000-05-02 | 2000-05-02 ([RO 2001 2317](https://fedlex.data.admin.ch/eli/oc/2001/337)) |
 | [0.975.259.4](0.975.259.4%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20du%20Nig%C3%A9ria%20concernant%20la%20promotion%E2%80%A6%20%282000%29.md) | Accord du 30 novembre 2000 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale du Nigéria concernant la promotion et la protection réciproques des investissements |  | 2003-04-01 | 2003-04-01 ([RO 2004 4149](https://fedlex.data.admin.ch/eli/oc/2004/618)) |
+| [0.975.261.6](0.975.261.6%20Accord%20avec%20le%20Gouvernement%20du%20Sultanat%20d%27Oman%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%282004%29.md) | Accord du 17 août 2004 entre le Conseil fédéral suisse et le Gouvernement du Sultanat d'Oman concernant la promotion et la protection réciproque des investissements |  | 2005-01-18 | 2005-01-18 ([RO 2005 929](https://fedlex.data.admin.ch/eli/oc/2005/101)) |
 | [0.975.261.8](0.975.261.8%20Convention%20avec%20la%20R%C3%A9publique%20d%27Ouganda%20concernant%20l%27encouragement%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 23 août 1971 entre la Confédération Suisse et la République d'Ouganda concernant l'encouragement et la protection réciproque des investissements (avec prot.) |  | 1972-05-08 | 1972-05-08 ([RO 1972 2524](https://fedlex.data.admin.ch/eli/oc/1972/2471_2524_2301)) |
 | [0.975.262.1](0.975.262.1%20Accord%20avec%20la%20R%C3%A9publique%20d%27Ouzb%C3%A9kistan%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281993%29.md) | Accord du 16 avril 1993 entre la Confédération suisse et la République d'Ouzbékistan concernant la promotion et la protection réciproque des investissements |  | 1993-11-05 | 1993-11-05 ([RO 1999 2111](https://fedlex.data.admin.ch/eli/oc/1999/329)) |
 | [0.975.262.3](0.975.262.3%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20du%20Pakistan%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281995%29.md) | Accord du 11 juillet 1995 entre la Confédération suisse et la République islamique du Pakistan concernant la promotion et la protection réciproque des investissements |  | 1996-05-06 | 1996-05-06 ([RO 1998 2601](https://fedlex.data.admin.ch/eli/oc/1998/2601_2601_2601)) |
