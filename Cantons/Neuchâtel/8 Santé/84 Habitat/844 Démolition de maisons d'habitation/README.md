@@ -1,0 +1,11 @@
+# 📂 NE 844: Démolition de maisons d'habitation
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [844.10](844.10%20D%C3%A9cret%20concernant%20la%20d%C3%A9molition%20et%20la%20transformation%20de%20maisons%20d%27habitation.md) | Décret concernant la démolition et la transformation de maisons d'habitation |  | 1989-10-09 | 1989-10-09 |
