@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [814.100](814.100%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20l%27%C3%A9tude%20de%20l%27impact%E2%80%A6%20%28ROEIE%29.md) | Règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement | ROEIE | 1997-01-01 | 1997-01-01 |
 | [814.104](814.104%20Arr%C3%AAt%C3%A9%20fixant%20les%20frais%20et%20%C3%A9moluments%20pour%20les%20interventions%20en%20mati%C3%A8re%20d%27environnement.md) | Arrêté fixant les frais et émoluments pour les interventions en matière d'environnement |  | 1991-04-01 | 1991-04-01 |
 | [814.200](814.200%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20relative%20%C3%A0%20la%20d%C3%A9limitation%20des%20zones%20et%20p%C3%A9rim%C3%A8tres%20de%20protection%E2%80%A6.md) | Règlement concernant la procédure relative à la délimitation des zones et périmètres de protection des eaux souterraines |  | 1996-01-31 | 1996-01-31 |
 | [814.201](814.201%20Arr%C3%AAt%C3%A9%20concernant%20les%20p%C3%A9rim%C3%A8tres%20de%20protection%20des%20eaux%20souterraines.md) | Arrêté concernant les périmètres de protection des eaux souterraines |  | 1981-01-30 | 1981-01-30 |
