@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [32](32%20Proc%C3%A9dure%20p%C3%A9nale/) | Procédure pénale | <details><summary>5 actes, voir le contenu</summary>📂 <a href="32%20Proc%C3%A9dure%20p%C3%A9nale/322%20R%C3%A9gime%20mineurs/">322</a> Régime mineurs (1)<br>📂 <a href="32%20Proc%C3%A9dure%20p%C3%A9nale/324%20Amendes%20d%27ordre/">324</a> Amendes d&#x27;ordre (3)<br>📂 <a href="32%20Proc%C3%A9dure%20p%C3%A9nale/325%20Pouvoir%20r%C3%A9pressif%20des%20communes/">325</a> Pouvoir répressif des communes (1)</details> |
 | [34](34%20Ex%C3%A9cution/) | Exécution | <details><summary>6 actes, voir le contenu</summary>📂 <a href="34%20Ex%C3%A9cution/341%20Dispositions%20g%C3%A9n%C3%A9rales/">341</a> Dispositions générales (2)<br>📂 <a href="34%20Ex%C3%A9cution/342%20Etablissements/">342</a> Etablissements (1)<br>📂 <a href="34%20Ex%C3%A9cution/346%20Frais/">346</a> Frais (2)<br>📂 <a href="34%20Ex%C3%A9cution/349%20Conventions%20intercantonales/">349</a> Conventions intercantonales (1)</details> |
-| [35](35%20Entraide%20judiciaire%20dans%20les%20affaires%20p%C3%A9nales%20de%20droit%E2%80%A6/) | Entraide judiciaire dans les affaires pénales de droit cantonal | <details><summary>1 actes, voir le contenu</summary>📄 <a href="35%20Entraide%20judiciaire%20dans%20les%20affaires%20p%C3%A9nales%20de%20droit%E2%80%A6/351.1%20Ordonnance%20concernant%20la%20r%C3%A9glementation%20interne%20des%20affaires%20intercantonales%20d%E2%80%99extradition.md">351.1</a> Ordonnance concernant la réglementation interne des affaires intercantonales d’extradition</details> |
+| [35](35%20Entraide%20judiciaire%20dans%20les%20affaires%20p%C3%A9nales%20de%20droit%E2%80%A6/) | Entraide judiciaire dans les affaires pénales de droit cantonal | <details><summary>2 actes, voir le contenu</summary>📄 <a href="35%20Entraide%20judiciaire%20dans%20les%20affaires%20p%C3%A9nales%20de%20droit%E2%80%A6/351.1%20Ordonnance%20concernant%20la%20r%C3%A9glementation%20interne%20des%20affaires%20intercantonales%20d%E2%80%99extradition.md">351.1</a> Ordonnance concernant la réglementation interne des affaires intercantonales d’extradition<br>📄 <a href="35%20Entraide%20judiciaire%20dans%20les%20affaires%20p%C3%A9nales%20de%20droit%E2%80%A6/351.71%20Loi%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20au%20concordat%20sur%20l%E2%80%99entraide%20judiciaire%E2%80%A6.md">351.71</a> Loi portant adhésion de la République et Canton du Jura au concordat sur l’entraide judiciaire et la coopération intercantonale en matière pénale</details> |
