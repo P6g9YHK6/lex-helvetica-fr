@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [0.747.224.052.2](0.747.224.052.2%20Protocole%20des%20n%C3%A9gociations%20ayant%20pour%20objet%20de%20r%C3%A9gler%20les%20modalit%C3%A9s%20de%20la%20collaboration%E2%80%A6%20%281929%29.md) | Protocole des négociations du 18 décembre 1929 ayant pour objet de régler les modalités de la collaboration technique et administrative de l'Allemagne, de la France et de la Suisse pour l'exécution des travaux de régularisation du Rhin entre Strasbourg-Kehl et Istein |  | 1930-05-19 | 1955-09-30 ([RO 1955 969](https://fedlex.data.admin.ch/eli/oc/1955/943_969_976)) |
 | [0.747.224.053.1](0.747.224.053.1%20Convention%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20concernant%20le%20financement%E2%80%A6%20%281966%29.md) | Convention du 25 mai 1966 entre le Conseil fédéral suisse et le gouvernement de la République fédérale d'Allemagne concernant le financement des travaux d'aménagement du Rhin entre Neuburgweier/Lauterbourg et St-Goar |  | 1967-08-07 | 1967-08-07 ([RO 1967 1185](https://fedlex.data.admin.ch/eli/oc/1967/1145_1185_1179)) |
 | [0.747.224.053.3](0.747.224.053.3%20Convention%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%20le%20financement%20des%20travaux%E2%80%A6%20%281969%29.md) | Convention du 22 juillet 1969 entre le Conseil fédéral suisse et le Gouvernement de la République française concernant le financement des travaux d'aménagement du Rhin entre Strasbourg/Kehl et Lauterbourg/Neuburgweier |  | 1971-03-15 | 1971-03-15 ([RO 1971 416](https://fedlex.data.admin.ch/eli/oc/1971/416_416_416)) |
+| [0.747.224.054.3](0.747.224.054.3%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%20%C3%A0%20l%27am%C3%A9nagement%20des%20ouvrages%E2%80%A6%20%281994%29.md) | Accord du 14 mars 1994 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l'aménagement des ouvrages de navigation de Kembs |  | 1995-02-06 | 1995-02-06 ([RO 1995 4278](https://fedlex.data.admin.ch/eli/oc/1995/4278_4278_4278)) |
