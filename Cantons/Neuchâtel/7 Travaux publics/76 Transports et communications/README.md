@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,4 @@
 | [763](763%20Chemins%20de%20fer/) | Chemins de fer | <details><summary>1 actes, voir le contenu</summary>📄 <a href="763%20Chemins%20de%20fer/763.10%20D%C3%A9cret%20concernant%20la%20nomination%20des%20repr%C3%A9sentants%20de%20l%27Etat%20dans%20l%27administration%20des%20Chemins%20de%20fer%E2%80%A6.md">763.10</a> Décret concernant la nomination des représentants de l&#x27;Etat dans l&#x27;administration des Chemins de fer fédéraux et des autres entreprises de transport</details> |
 | [764](764%20T%C3%A9l%C3%A9ph%C3%A9riques/) | Téléphériques – Téléskis et skilifts | <details><summary>2 actes, voir le contenu</summary>📄 <a href="764%20T%C3%A9l%C3%A9ph%C3%A9riques/764.10%20Arr%C3%AAt%C3%A9%20concernant%20les%20installations%20m%C3%A9caniques%20destin%C3%A9es%20%C3%A0%20remorquer%20les%20skieurs.md">764.10</a> Arrêté concernant les installations mécaniques destinées à remorquer les skieurs<br>📄 <a href="764%20T%C3%A9l%C3%A9ph%C3%A9riques/764.3%20Concordat%20concernant%20les%20t%C3%A9l%C3%A9ph%C3%A9riques%20et%20skilifts%20sans%20concession%20f%C3%A9d%C3%A9rale.md">764.3</a> Concordat concernant les téléphériques et skilifts sans concession fédérale</details> |
 | [765](765%20Entreprises%20de%20transport/) | Entreprises de transport | <details><summary>1 actes, voir le contenu</summary>📄 <a href="765%20Entreprises%20de%20transport/765.42%20Arr%C3%AAt%C3%A9%20instituant%20un%20Conseil%20des%20transports%20et%20des%20voies%20de%20communication.md">765.42</a> Arrêté instituant un Conseil des transports et des voies de communication</details> |
-| [766](766%20Navigation/) | Navigation | <details><summary>8 actes, voir le contenu</summary>📂 <a href="766%20Navigation/766.1%20Dispositions%20g%C3%A9n%C3%A9rales/">766.1</a> Dispositions générales (2)<br>📂 <a href="766%20Navigation/766.3%20Restrictions%20de%20navigation/">766.3</a> Restrictions de navigation (6)</details> |
+| [766](766%20Navigation/) | Navigation | <details><summary>9 actes, voir le contenu</summary>📂 <a href="766%20Navigation/766.1%20Dispositions%20g%C3%A9n%C3%A9rales/">766.1</a> Dispositions générales (2)<br>📂 <a href="766%20Navigation/766.3%20Restrictions%20de%20navigation/">766.3</a> Restrictions de navigation (7)</details> |
