@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
+![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
 
 ## Domaines
 
@@ -15,5 +15,5 @@
 | [5](5%20D%C3%A9fense%20g%C3%A9n%C3%A9rale/) | Défense générale – Police | <details><summary>2 actes, voir le contenu</summary>📂 <a href="5%20D%C3%A9fense%20g%C3%A9n%C3%A9rale/50%20D%C3%A9fense%20militaire/">50</a> Défense militaire (1)<br>📂 <a href="5%20D%C3%A9fense%20g%C3%A9n%C3%A9rale/56%20Police/">56</a> Police (1)</details> |
 | [6](6%20Finances/) | Finances | <details><summary>7 actes, voir le contenu</summary>📂 <a href="6%20Finances/63%20Contributions%20publiques/">63</a> Contributions publiques (7)</details> |
 | [7](7%20Travaux%20publics/) | Travaux publics – Énergie – Transports et communications | <details><summary>15 actes, voir le contenu</summary>📂 <a href="7%20Travaux%20publics/71%20Expropriation/">71</a> Expropriation (1)<br>📂 <a href="7%20Travaux%20publics/72%20Constructions/">72</a> Constructions (1)<br>📂 <a href="7%20Travaux%20publics/73%20Travaux%20publics/">73</a> Travaux publics (4)<br>📂 <a href="7%20Travaux%20publics/76%20Transports%20et%20communications/">76</a> Transports et communications (9)</details> |
-| [8](8%20Sant%C3%A9/) | Santé – Travail – Sécurité sociale – Dommages dus aux éléments | <details><summary>16 actes, voir le contenu</summary>📂 <a href="8%20Sant%C3%A9/80%20Sant%C3%A9/">80</a> Santé (3)<br>📂 <a href="8%20Sant%C3%A9/82%20Assurances%20sociales/">82</a> Assurances sociales (3)<br>📂 <a href="8%20Sant%C3%A9/83%20Assistance%20sociale/">83</a> Assistance sociale (3)<br>📂 <a href="8%20Sant%C3%A9/84%20Habitat/">84</a> Habitat (5)<br>📂 <a href="8%20Sant%C3%A9/86%20Protection%20contre%20les%20dommages%20dus%20aux%20%C3%A9l%C3%A9ments/">86</a> Protection contre les dommages dus aux éléments (2)</details> |
+| [8](8%20Sant%C3%A9/) | Santé – Travail – Sécurité sociale – Dommages dus aux éléments | <details><summary>17 actes, voir le contenu</summary>📂 <a href="8%20Sant%C3%A9/80%20Sant%C3%A9/">80</a> Santé (4)<br>📂 <a href="8%20Sant%C3%A9/82%20Assurances%20sociales/">82</a> Assurances sociales (3)<br>📂 <a href="8%20Sant%C3%A9/83%20Assistance%20sociale/">83</a> Assistance sociale (3)<br>📂 <a href="8%20Sant%C3%A9/84%20Habitat/">84</a> Habitat (5)<br>📂 <a href="8%20Sant%C3%A9/86%20Protection%20contre%20les%20dommages%20dus%20aux%20%C3%A9l%C3%A9ments/">86</a> Protection contre les dommages dus aux éléments (2)</details> |
 | [9](9%20%C3%89conomie/) | Économie | <details><summary>8 actes, voir le contenu</summary>📂 <a href="9%20%C3%89conomie/91%20Agriculture/">91</a> Agriculture (1)<br>📂 <a href="9%20%C3%89conomie/93%20Industrie%20et%20artisanat/">93</a> Industrie et artisanat (2)<br>📂 <a href="9%20%C3%89conomie/94%20Commerce/">94</a> Commerce (3)<br>📂 <a href="9%20%C3%89conomie/96%20Assurance/">96</a> Assurance (2)</details> |
