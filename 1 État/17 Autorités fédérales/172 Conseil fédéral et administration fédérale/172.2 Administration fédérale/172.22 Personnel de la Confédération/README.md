@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -14,6 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [172.221.101](172.221.101%20R%C3%A8glement%20des%20fonctionnaires%20%281%29%20%28RF%201%29.md) | Règlement des fonctionnaires (1) du 10 novembre 1959 (RF 1) | RF 1 | 1959-12-01 | 2000-01-01 ([RO 2000 257](https://fedlex.data.admin.ch/eli/oc/2000/45)) |
 | [172.221.102.1](172.221.102.1%20R%C3%A8glement%20des%20fonctionnaires%202%20%28RF%202%29.md) | Règlement des fonctionnaires 2 du 15 mars 1993 (RF 2) | RF 2 | 1993-04-01 | 2000-01-01 ([RO 2000 259](https://fedlex.data.admin.ch/eli/oc/2000/46)) |
 | [172.221.102.2](172.221.102.2%20R%C3%A8glement%20des%20fonctionnaires%20Swisscom%20%28RFS%29.md) | Règlement des fonctionnaires Swisscom (RFS) du 4 novembre 1998 | RFS | 1998-12-01 | 1998-12-01 ([RO 1999 162](https://fedlex.data.admin.ch/eli/oc/1999/25)) |
 | [172.221.103](172.221.103%20R%C3%A8glement%20des%20fonctionnaires%20%283%29%20%28RF%203%29.md) | Règlement des fonctionnaires (3) du 29 décembre 1964 (RF 3) | RF 3 | 1965-04-01 | 2000-01-01 ([RO 2000 260](https://fedlex.data.admin.ch/eli/oc/2000/47)) |
