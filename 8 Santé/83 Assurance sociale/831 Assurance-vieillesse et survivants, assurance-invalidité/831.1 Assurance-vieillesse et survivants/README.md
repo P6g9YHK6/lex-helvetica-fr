@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.10](831.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28LAVS%29.md) | Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS) | LAVS | 1948-01-01 | 2001-02-01 ([RO 2001 292](https://fedlex.data.admin.ch/eli/oc/2001/59)) |
+| [831.10](831.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28LAVS%29.md) | Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS) | LAVS | 1948-01-01 | 2002-06-01 ([RO 2002 685](https://fedlex.data.admin.ch/eli/oc/2002/139)) |
 | [831.101](831.101%20R%C3%A8glement%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28RAVS%29.md) | Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS) | RAVS | 1947-11-01 | 2002-01-01 ([RO 2002 199](https://fedlex.data.admin.ch/eli/oc/2002/34)) |
 | [831.111](831.111%20Ordonnance%20concernant%20l%27assurance-vieillesse%2C%20survivants%20et%20invalidit%C3%A9%20facultative%20%28OAF%29.md) | Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF) | OAF | 1961-06-01 | 2001-04-01 ([RO 2000 2828](https://fedlex.data.admin.ch/eli/oc/2000/479)) |
 | [831.131.11](831.131.11%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20le%20statut%20des%20r%C3%A9fugi%C3%A9s%20et%20des%20apatrides%20dans%20l%27assurance-vieillesse%E2%80%A6.md) | Arrêté fédéral du 4 octobre 1962 concernant le statut des réfugiés et des apatrides dans l'assurance-vieillesse et survivants et dans l'assurance-invalidité |  | 1963-01-01 | 1997-01-01 ([RO 1996 2466](https://fedlex.data.admin.ch/eli/oc/1996/2466_2466_2466)) |
