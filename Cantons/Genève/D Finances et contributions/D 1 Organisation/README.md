@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [D 1 15](D%201%2015%20Loi%20sur%20la%20caisse%20des%20consignations%20de%20l%E2%80%99Etat%20%28LCCE%29.md) | Loi sur la caisse des consignations de l’Etat | LCCE | 1959-04-01 | 1959-04-01 |
 | [D 1 20.04](D%201%2020.04%20R%C3%A8glement%20concernant%20les%20rapports%20de%20la%20caisse%20d%27Etat%20avec%20les%20offices%20des%20poursuites%E2%80%A6%20%28RCEOPF%29.md) | Règlement concernant les rapports de la caisse d'Etat avec les offices des poursuites et des faillites | RCEOPF | 1959-04-01 | 1959-04-01 |
+| [D 1 25](D%201%2025%20Loi%20c%C3%A9dant%20aux%20%C3%A9tablissements%20publics%20m%C3%A9dicaux%20et%20%C3%A0%20l%27hospice%20g%C3%A9n%C3%A9ral%2C%20pour%20une%20dur%C3%A9e%E2%80%A6%20%28LPSu%29.md) | Loi cédant aux établissements publics médicaux et à l'hospice général, pour une durée indéterminée, le produit net des successions attribuées à l'Etat par l'article 466 du code civil | LPSu | 1984-01-01 | 1984-01-01 |
 | [D 1 45](D%201%2045%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20sur%20la%20compensation%20financi%C3%A8re%20relative%E2%80%A6%20%28ACFF%29.md) | Accord entre le Conseil fédéral suisse et le Gouvernement de la République française sur la compensation financière relative aux frontaliers travaillant à Genève | ACFF | 1973-11-20 | 1973-11-20 |
 | [D 1 45.0](D%201%2045.0%20Loi%20approuvant%20l%27accord%20franco-suisse%2C%20conclu%20le%2029%20janvier%201973%2C%20relatif%20%C3%A0%20la%20compensation%E2%80%A6%20%28L-ACFF%29.md) | Loi approuvant l'accord franco-suisse, conclu le 29 janvier 1973, relatif à la compensation financière en faveur des communes frontalières françaises | L-ACFF | 1973-11-17 | 1973-11-17 |
