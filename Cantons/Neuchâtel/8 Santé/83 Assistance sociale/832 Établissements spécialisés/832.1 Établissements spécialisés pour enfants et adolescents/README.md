@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [832.102](832.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20champ%20d%27application%20de%20la%20loi%20sur%20l%27aide%20financi%C3%A8re%20aux%20%C3%A9tablissements%E2%80%A6.md) | Arrêté concernant le champ d'application de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton |  | 1970-10-16 | 1970-10-16 |
+| [832.104](832.104%20Arr%C3%AAt%C3%A9%20concernant%20la%20reconnaissance%20des%20institutions%20pour%20enfants%20atteints%20de%20d%C3%A9ficience%20physique%E2%80%A6.md) | Arrêté concernant la reconnaissance des institutions pour enfants atteints de déficience physique ou mentale ou de troubles du comportement |  | 1982-05-26 | 1982-05-26 |
 | [832.12](832.12%20D%C3%A9cret%20concernant%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Décret concernant la Fondation François-Louis Borel |  | 1968-01-12 | 1968-01-12 |
 | [832.121](832.121%20Acte%20constitutif%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Acte constitutif de la Fondation François-Louis Borel |  | 1968-12-06 | 1968-12-06 |
 | [832.122](832.122%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Arrêté concernant l'organisation de la Fondation François-Louis Borel |  | 1969-10-10 | 1969-10-10 |
