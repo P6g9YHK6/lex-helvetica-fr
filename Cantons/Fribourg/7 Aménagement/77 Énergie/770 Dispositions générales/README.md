@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [770.1](770.1%20Loi%20sur%20l%E2%80%99%C3%A9nergie%20%28LEn%29.md) | Loi sur l’énergie | LEn | 2000-10-01 | 2000-10-01 ([FR BL/AGS 2000 f 400 / d 373](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9979/pdf_file)) |
 | [770.32](770.32%20Arr%C3%AAt%C3%A9%20concernant%20le%20contr%C3%B4le%20obligatoire%20de%20certaines%20installations%20de%20chauffage%E2%80%A6%20%28OCIC%29.md) | Arrêté concernant le contrôle obligatoire de certaines installations de chauffage et de préparation d’eau chaude | OCIC | 1986-04-01 | 1998-01-01 |
