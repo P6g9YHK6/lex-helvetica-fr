@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [172.220.111.6](172.220.111.6%20Ordonnance%20concernant%20les%20employ%C3%A9s%20nomm%C3%A9s%20pour%20une%20dur%C3%A9e%E2%80%A6%20%28Ordonnance%20sur%20la%20dur%C3%A9e%20de%20fonction%29.md) | Ordonnance du 17 octobre 2001 concernant les employés nommés pour une durée de fonction (Ordonnance sur la durée de fonction) |  | 2002-01-01 | 2002-01-01 ([RO 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Ordonnance%20sur%20le%20personnel%20des%20services%20de%20nettoyage.md) | Ordonnance sur le personnel des services de nettoyage |  | 2002-01-01 | 2002-01-01 ([RO 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.8](172.220.111.8%20Ordonnance%20concernant%20le%20versement%20d%27une%20allocation%20unique%20au%20personnel%20de%20l%27Administration%20g%C3%A9n%C3%A9rale%E2%80%A6.md) | Ordonnance du 7 décembre 2001 concernant le versement d'une allocation unique au personnel de l'Administration générale de la Confédération en 2002 |  | 2002-01-01 | 2002-01-01 ([RO 2002 58](https://fedlex.data.admin.ch/eli/oc/2002/11)) |
+| [172.220.111.82](172.220.111.82%20Ordonnance%20concernant%20le%20versement%20d%27une%20allocation%20unique%20au%20personnel%20du%20domaine%20des%20EPF%20en%202002.md) | Ordonnance du 24 janvier 2002 concernant le versement d'une allocation unique au personnel du domaine des EPF en 2002 |  | 2002-03-01 | 2002-03-01 ([RO 2002 361](https://fedlex.data.admin.ch/eli/oc/2002/80)) |
 | [172.220.112](172.220.112%20Ordonnance%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20pour%E2%80%A6.md) | Ordonnance du 20 décembre 2000 concernant l'entrée en vigueur de la loi sur le personnel de la Confédération pour les CFF et le maintien en vigueur de certains actes législatifs (Ordonnance concernant la mise en vigueur de la LPers pour les CFF) |  | 2001-01-01 | 2001-01-01 ([RO 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
 | [172.220.113](172.220.113%20Ordonnance%20sur%20le%20personnel%20du%20domaine%20des%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%20%28Ordonnance%E2%80%A6.md) | Ordonnance sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF) |  | 2002-01-01 | 2002-01-01 ([RO 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Ordonnance%20sur%20le%20personnel%20scientifique%20de%20l%27Ecole%20Polytechnique%20F%C3%A9d%C3%A9rale%20de%20Zurich.md) | Ordonnance du 4 décembre 2001 sur le personnel scientifique de l'Ecole Polytechnique Fédérale de Zurich |  | 2002-01-01 | 2002-01-01 ([RO 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
