@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -17,7 +17,6 @@
 | [946.206](946.206%20Ordonnance%20instituant%20des%20mesures%20%C3%A9conomiques%20envers%20la%20R%C3%A9publique%20d%27Irak.md) | Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak |  | 1990-08-07 | 2004-11-10 ([RO 2004 4553](https://fedlex.data.admin.ch/eli/oc/2004/692)) |
 | [946.206.1](946.206.1%20Ordonnance%20sur%20la%20confiscation%20des%20avoirs%20et%20ressources%20%C3%A9conomiques%20irakiens%20gel%C3%A9s%20et%20leur%20transfert%E2%80%A6.md) | Ordonnance du 18 mai 2004 sur la confiscation des avoirs et ressources économiques irakiens gelés et leur transfert au Fonds de développement pour l'Irak |  | 2004-07-01 | 2004-07-01 ([RO 2004 2873](https://fedlex.data.admin.ch/eli/oc/2004/354)) |
 | [946.207](946.207%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20certaines%20personnes%20originaires%20de%20l%27ancienne%E2%80%A6.md) | Ordonnance du 23 juin 1999 instituant des mesures à l'encontre de certaines personnes originaires de l'ancienne République fédérale de Yougoslavie |  | 1999-07-16 | 2003-01-01 ([RO 2002 3961](https://fedlex.data.admin.ch/eli/oc/2002/629)) |
-| [946.208.1](946.208.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Liberia.md) | Ordonnance du 27 juin 2001 instituant des mesures à l'encontre du Liberia |  | 2001-06-28 | 2003-07-09 ([RO 2003 2185](https://fedlex.data.admin.ch/eli/oc/2003/323)) |
 | [946.208.2](946.208.2%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar.md) | Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre du Myanmar |  | 2000-10-03 | 2003-10-16 ([RO 2003 3755](https://fedlex.data.admin.ch/eli/oc/2003/537)) |
 | [946.209](946.209%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Sierra%20Leone.md) | Ordonnance du 8 décembre 1997 instituant des mesures à l'encontre de la Sierra Leone |  | 1997-12-16 | 2004-11-15 ([RO 2004 4555](https://fedlex.data.admin.ch/eli/oc/2004/693)) |
 | [946.209.2](946.209.2%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Zimbabwe.md) | Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe |  | 2002-03-20 | 2004-04-07 ([RO 2004 1789](https://fedlex.data.admin.ch/eli/oc/2004/214)) |
