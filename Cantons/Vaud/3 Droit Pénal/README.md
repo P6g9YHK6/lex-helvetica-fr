@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [31](31%20Droit%20P%C3%89NAL%2C%20Proc%C3%A9dure%20P%C3%A9nale/) | Droit PÉNAL, Procédure Pénale | <details><summary>4 actes, voir le contenu</summary>📂 <a href="31%20Droit%20P%C3%89NAL%2C%20Proc%C3%A9dure%20P%C3%A9nale/311%20Droit%20p%C3%A9nal%20en%20g%C3%A9n%C3%A9ral/">311</a> Droit pénal en général (2)<br>📂 <a href="31%20Droit%20P%C3%89NAL%2C%20Proc%C3%A9dure%20P%C3%A9nale/312%20Proc%C3%A9dure%20p%C3%A9nale/">312</a> Procédure pénale (2)</details> |
-| [33](33%20Ex%C3%A9cution%20P%C3%A9nale/) | Exécution Pénale | <details><summary>4 actes, voir le contenu</summary>📂 <a href="33%20Ex%C3%A9cution%20P%C3%A9nale/340%20Peines/">340</a> Peines (4)</details> |
+| [33](33%20Ex%C3%A9cution%20P%C3%A9nale/) | Exécution Pénale | <details><summary>6 actes, voir le contenu</summary>📂 <a href="33%20Ex%C3%A9cution%20P%C3%A9nale/340%20Peines/">340</a> Peines (6)</details> |
