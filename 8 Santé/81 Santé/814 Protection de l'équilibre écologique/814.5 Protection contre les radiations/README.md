@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
@@ -14,6 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [814.501](814.501%20Ordonnance%20sur%20la%20radioprotection%20%28ORaP%29%20%281994%29.md) | Ordonnance du 22 juin 1994 sur la radioprotection (ORaP) | ORaP | 1994-10-01 | 2000-01-01 ([RO 2000 934](https://fedlex.data.admin.ch/eli/oc/2000/140)) |
 | [814.501.261](814.501.261%20Ordonnance%20sur%20les%20formations%20et%20les%20activit%C3%A9s%20autoris%C3%A9es%20en%20mati%C3%A8re%20de%20radioprotection%20%28Ordonnance%E2%80%A6%20%281998%29.md) | Ordonnance du 15 septembre 1998 sur les formations et les activités autorisées en matière de radioprotection (Ordonnance sur la formation en radioprotection) |  | 1999-01-01 | 1999-01-01 ([RO 1999 476](https://fedlex.data.admin.ch/eli/oc/1999/64)) |
 | [814.501.43](814.501.43%20Ordonnance%20sur%20la%20dosim%C3%A9trie%20individuelle%20%28Ordonnance%20sur%20la%20dosim%C3%A9trie%29%20%281999%29.md) | Ordonnance du 7 octobre 1999 sur la dosimétrie individuelle (Ordonnance sur la dosimétrie) |  | 2000-01-01 | 2000-01-01 ([RO 2000 840](https://fedlex.data.admin.ch/eli/oc/2000/136)) |
 | [814.56](814.56%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20dans%20le%20domaine%20de%20la%20radioprotection%20%28OERap%29%20%281999%29.md) | Ordonnance du 24 mars 1999 sur les émoluments perçus dans le domaine de la radioprotection (OERap) | OERap | 1999-04-01 | 1999-04-01 ([RO 1999 1395](https://fedlex.data.admin.ch/eli/oc/1999/203)) |
