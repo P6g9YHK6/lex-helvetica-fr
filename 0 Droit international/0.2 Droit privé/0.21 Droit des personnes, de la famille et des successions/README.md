@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.211.112.445.4](0.211.112.445.4%20Accord%20avec%20la%20R%C3%A9publique%20Italienne%20sur%20la%20dispense%20de%20l%C3%A9galisation%2C%20l%27%C3%A9change%20des%20actes%E2%80%A6%20%281966%29.md) | Accord du 16 novembre 1966 entre la Confédération Suisse et la République Italienne sur la dispense de légalisation, l'échange des actes de l'état civil et la présentation des certificats requis pour contracter mariage |  | 1968-10-01 | 1968-10-01 ([RO 1968 977](https://fedlex.data.admin.ch/eli/oc/1968/937_977_893)) |
 | [0.211.112.491.1](0.211.112.491.1%20Arrangement%20avec%20les%20%C3%89tats%20riverains%20du%20lac%20de%20Constance%20au%20sujet%20de%20l%27inscription%20des%20actes%E2%80%A6%20%281878%29.md) | Arrangement du 29 novembre 1878 entre la Suisse et les États riverains du lac de Constance au sujet de l'inscription des actes de l'état civil concernant les cas de naissance et de décès sur le lac de Constance ou lorsqu'un cadavre vient à être retiré de l'eau |  | 1880-03-16 | 1880-03-16 ([RO 5 26](https://fedlex.data.admin.ch/eli/oc/5/26_26_26)) |
 | [0.211.213.232.1](0.211.213.232.1%20M%C3%A9morandum%20d%27accord%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%28ci-apr%C3%A8s%20la%20Suisse%29%20et%20le%20Gouvernement%E2%80%A6%20%282003%29.md) | Mémorandum d'accord du 5 juin 2003 entre la Confédération suisse (ci-après la Suisse) et le Gouvernement de la Province du Manitoba (ci-après le Manitoba) sur la reconnaissance, l'exécution, l'établissement et la modification des obligations alimentaires |  | 2003-06-05 | 2003-06-05 ([RO 2004 3701](https://fedlex.data.admin.ch/eli/oc/2004/514)) |
+| [0.211.221.131](0.211.221.131%20Convention%20europ%C3%A9enne%20sur%20le%20statut%20juridique%20des%20enfants%20n%C3%A9s%20hors%20mariage%20%281975%29.md) | Convention européenne du 15 octobre 1975 sur le statut juridique des enfants nés hors mariage |  | 1978-08-11 | 2003-06-20 ([RO 2003 2504](https://fedlex.data.admin.ch/eli/oc/2003/379)) |
 | [0.211.221.311](0.211.221.311%20Convention%20sur%20la%20protection%20des%20enfants%20et%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20d%27adoption%E2%80%A6%20%28avec%20liste%29.md) | Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste) |  | 2003-01-01 | 2003-01-01 ([RO 2003 415](https://fedlex.data.admin.ch/eli/oc/2003/99)) |
 | [0.211.221.431](0.211.221.431%20Convention%20sur%20la%20loi%20applicable%20aux%20obligations%20alimentaires%20envers%20les%20enfants%20%281956%29.md) | Convention du 24 octobre 1956 sur la loi applicable aux obligations alimentaires envers les enfants |  | 1965-01-17 | 2001-10-01 ([RO 1964 1285](https://fedlex.data.admin.ch/eli/oc/1964/1277_1285_1317)) |
 | [0.211.222.1](0.211.222.1%20Convention%20relative%20%C3%A0%20l%27%C3%A9tablissement%20de%20la%20filiation%20maternelle%20des%20enfants%20naturels%20%281962%29.md) | Convention du 12 septembre 1962 relative à l'établissement de la filiation maternelle des enfants naturels |  | 1964-04-23 | 1964-04-23 ([RO 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
