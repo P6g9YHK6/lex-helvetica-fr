@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [822.11](822.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20travail%20dans%20l%27industrie%2C%20l%27artisanat%20et%20le%20commerce%20%28Loi%20sur%20le%20travail%2C%20LTr%29.md) | Loi fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le commerce (Loi sur le travail, LTr) | LTr | 1966-02-01 | 2000-08-01 ([RO 2000 1568](https://fedlex.data.admin.ch/eli/oc/2000/241)) |
+| [822.14](822.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27information%20et%20la%20consultation%20des%20travailleurs%20dans%E2%80%A6%20%28Loi%20sur%20la%20participation%29.md) | Loi fédérale du 17 décembre 1993 sur l'information et la consultation des travailleurs dans les entreprises (Loi sur la participation) |  | 1994-05-01 | 2000-08-01 ([RO 2000 1569](https://fedlex.data.admin.ch/eli/oc/2000/242)) |
