@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [0.132.349.111](0.132.349.111%20Convention%20avec%20la%20R%C3%A9publique%20Fran%C3%A7aise%20concernant%20une%20rectification%20de%20la%20fronti%C3%A8re%E2%80%A6%20%281963%29.md) | Convention du 23 août 1963 entre la Confédération Suisse et la République Française concernant une rectification de la frontière franco-suisse |  | 1967-07-11 | 1967-07-11 ([RO 1964 1253](https://fedlex.data.admin.ch/eli/oc/1964/1245_1253_1285)) |
 | [0.132.349.14](0.132.349.14%20Convention%20avec%20la%20France%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20dans%20le%20Lac%20L%C3%A9man%20%281953%29.md) | Convention du 25 février 1953 entre la Suisse et la France sur la détermination de la frontière dans le Lac Léman |  | 1957-09-10 | 1957-09-10 ([RO 1957 865](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.349.17](0.132.349.17%20Convention%20avec%20la%20France%20concernant%20une%20rectification%20de%20la%20fronti%C3%A8re%20sur%20l%27Hermance%20%281959%29.md) | Convention du 3 décembre 1959 entre la Suisse et la France concernant une rectification de la frontière sur l'Hermance |  | 1960-12-01 | 1960-12-01 ([RO 1960 1546](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
+| [0.132.349.18](0.132.349.18%20Convention%20avec%20la%20R%C3%A9publique%20fran%C3%A7aise%20portant%20rectification%E2%80%A6%20%28D%C3%A9partement%20de%20la%20Haute-Savoie%29.md) | Convention du 18 septembre 1996 entre la Confédération suisse et la République française portant rectification de la frontière franco-suisse suite au raccordement des autoroutes entre Bardonnex (Canton de Genève) et Saint-Julien-en-Genevois (Département de la Haute-Savoie) |  | 2000-03-01 | 2000-03-01 ([RO 2000 2384](https://fedlex.data.admin.ch/eli/oc/2000/378)) |
 | [0.132.349.19](0.132.349.19%20Convention%20avec%20la%20France%20concernant%20une%20rectification%20de%20la%20fronti%C3%A8re%20entre%20le%20canton%20de%20Gen%C3%A8ve%E2%80%A6%20%281973%29.md) | Convention du 10 juillet 1973 entre la Suisse et la France concernant une rectification de la frontière entre le canton de Genève et le département de la Haute-Savoie |  | 1975-04-15 | 1975-04-15 ([RO 1975 893](https://fedlex.data.admin.ch/eli/oc/1975/893_893_893)) |
 | [0.132.349.20](0.132.349.20%20Convention%20avec%20la%20France%20sur%20diverses%20modifications%20de%20la%20fronti%C3%A8re%20le%20long%20de%20la%20route%E2%80%A6%20%281953%29.md) | Convention du 25 février 1953 entre la Suisse et la France sur diverses modifications de la frontière le long de la route nationale française n<sup>o</sup> 206 |  | 1979-11-26 | 1979-11-26 ([RO 1957 865](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.349.27](0.132.349.27%20Convention%20avec%20la%20France%20relative%20%C3%A0%20une%20modification%20de%20la%20fronti%C3%A8re%20entre%20le%20canton%20de%20Vaud%E2%80%A6%20%281959%29.md) | Convention du 3 décembre 1959 entre la Suisse et la France relative à une modification de la frontière entre le canton de Vaud et le département de l'Ain |  | 1967-06-01 | 1967-06-01 ([RO 1960 1546](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
