@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 1 10](I%201%2010%20Loi%20sur%20la%20concurrence%20d%C3%A9loyale%2C%20l%E2%80%99indication%20et%20la%20surveillance%20des%20prix%E2%80%A6%20%28LCDIPJ%29.md) | Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires | LCDIPJ | 2000-01-01 | 2000-01-01 |
 | [I 1 10.07](I%201%2010.07%20R%C3%A8glement%20fixant%20un%20%C3%A9molument%20pour%20toute%20autorisation%20de%20liquidation%20totale%20ou%20partielle%E2%80%A6.md) | Règlement fixant un émolument pour toute autorisation de liquidation totale ou partielle ou d'opérations analogues |  | 1975-12-25 | 1975-12-25 |
 | [I 1 20.03](I%201%2020.03%20R%C3%A8glement%20sur%20la%20vente%20et%20la%20livraison%20des%20combustibles%20au%20poids.md) | Règlement sur la vente et la livraison des combustibles au poids |  | 1994-01-01 | 1994-01-01 |
 | [I 1 25](I%201%2025%20Loi%20relative%20%C3%A0%20Timelab%20%E2%80%93%20Fondation%20du%20laboratoire%20d%E2%80%99horlogerie%20et%20de%20microtechnique%20de%20Gen%C3%A8ve%20%28LTLHM%29.md) | Loi relative à Timelab – Fondation du laboratoire d’horlogerie et de microtechnique de Genève | LTLHM | 1959-10-23 | 1959-10-23 |

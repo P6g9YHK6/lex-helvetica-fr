@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [F 4 05](F%204%2005%20Loi%20sur%20la%20pr%C3%A9vention%20des%20sinistres%2C%20l%E2%80%99organisation%20et%20l%E2%80%99intervention%20des%20sapeurs-pompiers%20%28LPSSP%29.md) | Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers | LPSSP | 2000-01-01 | 2000-01-01 |
 | [F 4 05.08](F%204%2005.08%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20applicables%20aux%20interventions%20effectu%C3%A9es%20par%20l%E2%80%99office%E2%80%A6%20%28REmFeu%29.md) | Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection de la population et des affaires militaires et la direction de l’inspectorat de la construction | REmFeu | 1996-02-08 | 1996-02-08 |
 | [F 4 10.03](F%204%2010.03%20Convention%20relative%20%C3%A0%20l%27intervention%20du%20service%20d%27incendie%20et%20de%20secours%20hors%20du%20territoire%E2%80%A6%20%28CISIS%29.md) | Convention relative à l'intervention du service d'incendie et de secours hors du territoire de la Ville de Genève et à sa collaboration avec les services de sécurité de l'aéroport international de Genève | CISIS | 1996-09-05 | 1996-09-05 |
 | [F 4 15](F%204%2015%20Loi%20sur%20les%20caisses%20de%20secours%20des%20sapeurs-pompiers%20%28LCSSP%29.md) | Loi sur les caisses de secours des sapeurs-pompiers | LCSSP | 1923-01-01 | 1923-01-01 |

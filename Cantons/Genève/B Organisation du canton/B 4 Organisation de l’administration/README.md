@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -12,5 +12,6 @@
 | [B 4 05.22](B%204%2005.22%20R%C3%A8glement%20de%20l%E2%80%99office%20du%20personnel%20de%20l%E2%80%99Etat%20%28ROPE%29.md) | Règlement de l’office du personnel de l’Etat | ROPE | 1998-04-30 | 1998-04-30 |
 | [B 4 15.03](B%204%2015.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27utilisation%20des%20appareils%20t%C3%A9l%C3%A9phoniques%20de%20l%27administration%20cantonale%20%28RATAC%29.md) | Règlement relatif à l'utilisation des appareils téléphoniques de l'administration cantonale | RATAC | 1994-01-01 | 1994-01-01 |
 | [B 4 30.08](B%204%2030.08%20R%C3%A8glement%20concernant%20la%20protection%20de%20la%20sant%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20du%20travail%20au%20sein%E2%80%A6%20%28RPST%29.md) | Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale | RPST | 1999-08-05 | 1999-08-05 |
+| [B 4 35](B%204%2035%20Loi%20sur%20les%20informations%20trait%C3%A9es%20automatiquement%20par%20ordinateur%20%28LITAO%29.md) | Loi sur les informations traitées automatiquement par ordinateur | LITAO | 2000-01-01 | 2000-01-01 |
 | [B 4 35.01](B%204%2035.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20informations%20trait%C3%A9es%20automatiquement%20par%20ordinateur%20%28RITAO%29.md) | Règlement d'exécution de la loi sur les informations traitées automatiquement par ordinateur | RITAO | 1994-01-01 | 1994-01-01 |
 | [B 4 40.05](B%204%2040.05%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20requis%20pour%20les%20prestations%20de%20l%E2%80%99office%20cantonal%E2%80%A6%20%28REmStat%29.md) | Règlement sur les émoluments requis pour les prestations de l’office cantonal de la statistique | REmStat | 1993-07-01 | 1993-07-01 |
