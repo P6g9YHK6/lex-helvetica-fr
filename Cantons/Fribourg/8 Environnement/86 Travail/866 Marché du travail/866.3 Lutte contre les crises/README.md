@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [866.3.3](866.3.3%20Loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%20d%E2%80%99all%C3%A9gements%20fiscaux.md) | Loi sur la constitution de réserves de crise bénéficiant d’allégements fiscaux |  | 1996-07-01 | 2001-01-01 ([FR BL/AGS 2000 f 267 / d 259](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9981/pdf_file)) |
+| [866.3.3](866.3.3%20Loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%20d%27all%C3%A9gements%20fiscaux.md) | Loi sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
