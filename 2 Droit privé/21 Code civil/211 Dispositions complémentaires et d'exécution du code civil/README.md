@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [211.4](211.4%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>2 actes, voir le contenu</summary>📂 <a href="211.4%20Droits%20r%C3%A9els/211.412%20Propri%C3%A9t%C3%A9%20fonci%C3%A8re/">211.412</a> Propriété foncière (1)<br>📂 <a href="211.4%20Droits%20r%C3%A9els/211.413%20Propri%C3%A9t%C3%A9%20mobili%C3%A8re/">211.413</a> Propriété mobilière (1)</details> |
+| [211.4](211.4%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>3 actes, voir le contenu</summary>📂 <a href="211.4%20Droits%20r%C3%A9els/211.412%20Propri%C3%A9t%C3%A9%20fonci%C3%A8re/">211.412</a> Propriété foncière (2)<br>📂 <a href="211.4%20Droits%20r%C3%A9els/211.413%20Propri%C3%A9t%C3%A9%20mobili%C3%A8re/">211.413</a> Propriété mobilière (1)</details> |
