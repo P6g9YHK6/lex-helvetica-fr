@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -21,5 +21,6 @@
 | [451.314](451.314%20D%C3%A9cision%20concernant%20la%20protection%20des%20an%C3%A9mones%20soufr%C3%A9es%20et%20alpines%20et%20des%20gentianes%20de%20toutes%E2%80%A6.md) | Décision concernant la protection des anémones soufrées et alpines et des gentianes de toutes espèces dans la région désignée ci-après, sur territoire des communes de Lens, Chermignon, Montana, Randogne et Icogne |  | 1959-03-22 | 1959-03-22 |
 | [451.320](451.320%20D%C3%A9cision%20concernant%20la%20protection%20des%20marais%20de%20Poutafontanaz.md) | Décision concernant la protection des marais de Poutafontanaz |  | 1959-06-09 | 1959-06-09 |
 | [451.321](451.321%20D%C3%A9cision%20concernant%20la%20protection%20du%20lac%20de%20Morgins%20et%20de%20ses%20environs%20imm%C3%A9diats.md) | Décision concernant la protection du lac de Morgins et de ses environs immédiats |  | 1978-01-18 | 1978-01-18 |
+| [451.323](451.323%20D%C3%A9cision%20concernant%20la%20protection%20du%20marais%20des%20Rigoles%20%C3%A0%20Vionnaz.md) | Décision concernant la protection du marais des Rigoles à Vionnaz |  | 1991-09-11 | 1991-09-11 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
