@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [151.105](151.105%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20commission%20de%20gestion%20et%20des%20finances.md) | Règlement de fonctionnement de la commission de gestion et des finances |  | 2004-10-18 | 2004-10-18 |
 | [151.106](151.106%20R%C3%A8glement%20de%20la%20commission%20des%20affaires%20ext%C3%A9rieures%20concernant%20les%20d%C3%A9l%C3%A9gations.md) | Règlement de la commission des affaires extérieures concernant les délégations |  | 2003-05-01 | 2003-05-01 |
 | [151.110](151.110%20Loi%20sur%20la%20haute%20surveillance%20de%20la%20gestion%20du%20Tribunal%20cantonal%E2%80%A6%20%28loi%20sur%20la%20haute%20surveillance%2C%20LHS%29.md) | Loi sur la haute surveillance de la gestion du Tribunal cantonal et l'exercice des autres compétences du Grand Conseil en matière judiciaire | loi sur la haute surveillance, LHS | 2004-03-24 | 2004-03-24 |
 | [151.20](151.20%20Arr%C3%AAt%C3%A9%20concernant%20les%20indemnit%C3%A9s%20de%20repr%C3%A9sentation%20des%20membres%20du%20bureau%20du%20Grand%20Conseil.md) | Arrêté concernant les indemnités de représentation des membres du bureau du Grand Conseil |  | 2003-08-13 | 2003-08-13 |
