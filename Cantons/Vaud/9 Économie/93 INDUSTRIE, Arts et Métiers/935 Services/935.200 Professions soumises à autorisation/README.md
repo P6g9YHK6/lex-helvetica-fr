@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [935.21.1](935.21.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20guides%20de%20montagne%20et%20les%20aspirants-guides%20%28RLGM%29.md) | Règlement d'exécution de la loi du 17 février 1971 sur les guides de montagne et les aspirants-guides | RLGM | 1992-01-01 | 1992-01-01 |
 | [935.21.2](935.21.2%20R%C3%A8glement%20pour%20les%20colonnes%20de%20secours%20%28RCS%29.md) | Règlement pour les colonnes de secours | RCS | 1971-06-11 | 1971-06-11 |
 | [935.23.1](935.23.1%20R%C3%A8glement%20portant%20tarif%20des%20ascensions%20et%20courses%20dans%20les%20Alpes%20vaudoises%20%28RE-Alpes%29.md) | Règlement portant tarif des ascensions et courses dans les Alpes vaudoises | RE-Alpes | 1990-05-18 | 1990-05-18 |
