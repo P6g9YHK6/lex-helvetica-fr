@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.132.136.511](0.132.136.511%20D%C3%A9claration%20avec%20le%20Grand-Duch%C3%A9%20de%20Bade%20concernant%20les%20b%C3%A2timents%20%C3%A9lev%C3%A9s%20%C3%A0%20la%20fronti%C3%A8re%E2%80%A6%20%281893%29.md) | Déclaration du 8 décembre 1893 entre la Suisse et le Grand-Duché de Bade concernant les bâtiments élevés à la frontière entre les deux États à Kreuzlingen |  | 1893-12-08 | 1893-12-08 ([RO 14 73](https://fedlex.data.admin.ch/eli/oc/14/82_73_85)) |
 | [0.132.136.52](0.132.136.52%20Convention%20avec%20le%20Reich%20allemand%20sur%20le%20d%C3%A9placement%20de%20la%20fronti%C3%A8re%20entre%20le%20canton%E2%80%A6%20%281938%29.md) | Convention du 21 septembre 1938 entre la Suisse et le Reich allemand sur le déplacement de la frontière entre le canton de Thurgovie et l'arrondissement de la ville de Constance |  | 1939-06-13 | 1939-06-13 ([RO 55 470](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
 | [0.132.349.11](0.132.349.11%20Convention%20avec%20la%20France%20relative%20%C3%A0%20la%20d%C3%A9limitation%20de%20la%20fronti%C3%A8re%20entre%20le%20mont%20Dolent%E2%80%A6%20%281891%29.md) | Convention du 10 juin 1891 entre la Suisse et la France relative à la délimitation de la frontière entre le mont Dolent et le lac Léman (avec annexe) |  | 1902-11-22 | 1902-11-22 ([RO 19 411](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
+| [0.132.349.111](0.132.349.111%20Convention%20avec%20la%20R%C3%A9publique%20Fran%C3%A7aise%20concernant%20une%20rectification%20de%20la%20fronti%C3%A8re%E2%80%A6%20%281963%29.md) | Convention du 23 août 1963 entre la Confédération Suisse et la République Française concernant une rectification de la frontière franco-suisse |  | 1967-07-11 | 1967-07-11 ([RO 1964 1253](https://fedlex.data.admin.ch/eli/oc/1964/1245_1253_1285)) |
 | [0.132.349.14](0.132.349.14%20Convention%20avec%20la%20France%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20dans%20le%20Lac%20L%C3%A9man%20%281953%29.md) | Convention du 25 février 1953 entre la Suisse et la France sur la détermination de la frontière dans le Lac Léman |  | 1957-09-10 | 1957-09-10 ([RO 1957 865](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.349.17](0.132.349.17%20Convention%20avec%20la%20France%20concernant%20une%20rectification%20de%20la%20fronti%C3%A8re%20sur%20l%27Hermance%20%281959%29.md) | Convention du 3 décembre 1959 entre la Suisse et la France concernant une rectification de la frontière sur l'Hermance |  | 1960-12-01 | 1960-12-01 ([RO 1960 1546](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.132.349.27](0.132.349.27%20Convention%20avec%20la%20France%20relative%20%C3%A0%20une%20modification%20de%20la%20fronti%C3%A8re%20entre%20le%20canton%20de%20Vaud%E2%80%A6%20%281959%29.md) | Convention du 3 décembre 1959 entre la Suisse et la France relative à une modification de la frontière entre le canton de Vaud et le département de l'Ain |  | 1967-06-01 | 1967-06-01 ([RO 1960 1546](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
