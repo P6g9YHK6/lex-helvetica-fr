@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,3 +13,5 @@
 | [414.182](414.182%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20dans%20l%27industrie%20laiti%C3%A8re.md) | Arrêté concernant la formation professionnelle dans l'industrie laitière |  | 1958-07-01 | 1958-07-01 |
 | [414.195](414.195%20Arr%C3%AAt%C3%A9%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20forestier-b%C3%BBcheron.md) | Arrêté concernant l'apprentissage et l'examen de fin d'apprentissage de forestier-bûcheron |  | 1997-02-19 | 1997-02-19 |
 | [414.196](414.196%20Arr%C3%AAt%C3%A9%20concernant%20l%27apprentissage%20et%20l%27examen%20d%27apprentissage%20de%20la%20profession%20d%27agriculteur.md) | Arrêté concernant l'apprentissage et l'examen d'apprentissage de la profession d'agriculteur |  | 1998-04-29 | 1998-04-29 |
+| [414.197](414.197%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%E2%80%A6.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de viticulteur |  | 1999-04-14 | 1999-04-14 |
+| [414.198](414.198%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%20de%20caviste.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de caviste |  | 1999-04-14 | 1999-04-14 |
