@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [153.411.110](153.411.110%20R%C3%A8glement%20n%20o%2010%20-%20Saisonniers.md) | Règlement n o 10: Saisonniers |  | 1994-01-01 | 1994-01-01 |
 | [153.421](153.421%20Ordonnance%20concernant%20l%27admission%20dans%20la%20Caisse%20d%27assurance%20de%20l%27administration%20de%20l%27Etat%20de%20Berne%E2%80%A6.md) | Ordonnance concernant l'admission dans la Caisse d'assurance de l'administration de l'Etat de Berne des forestiers bûcherons et des ouvriers forestiers de l'Etat engagés à l'heure |  | 1982-01-01 | 1982-01-01 |
 | [153.471](153.471%20Ordonnance%20sur%20l%27octroi%20de%20suppl%C3%A9ments%20fixes%20aux%20b%C3%A9n%C3%A9ficiaires%E2%80%A6%20%28Ordonnance%20sur%20les%20suppl%C3%A9ments%29.md) | Ordonnance sur l'octroi de suppléments fixes aux bénéficiaires de rentes de la Caisse d'assurance de l'administration de l'Etat de Berne et de la Caisse d'assurance du corps enseignant bernois qui touchent des rentes AVS ou AI modestes | Ordonnance sur les suppléments | 1990-01-01 | 1990-01-01 |

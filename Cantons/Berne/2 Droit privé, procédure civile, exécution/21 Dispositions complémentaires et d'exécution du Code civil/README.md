@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [212](212%20Droit%20des%20personnes/) | Droit des personnes | <details><summary>1 actes, voir le contenu</summary>📂 <a href="212%20Droit%20des%20personnes/212.2%20Personnes%20morales/">212.2</a> Personnes morales (1)</details> |
-| [215](215%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>2 actes, voir le contenu</summary>📂 <a href="215%20Droits%20r%C3%A9els/215.1%20Propri%C3%A9t%C3%A9/">215.1</a> Propriété (1)<br>📂 <a href="215%20Droits%20r%C3%A9els/215.2%20Droits%20r%C3%A9els%20limit%C3%A9s/">215.2</a> Droits réels limités (1)</details> |
+| [213](213%20Droit%20de%20la%20famille/) | Droit de la famille | <details><summary>1 actes, voir le contenu</summary>📂 <a href="213%20Droit%20de%20la%20famille/213.2%20Parent%C3%A9/">213.2</a> Parenté (1)</details> |
+| [215](215%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>3 actes, voir le contenu</summary>📂 <a href="215%20Droits%20r%C3%A9els/215.1%20Propri%C3%A9t%C3%A9/">215.1</a> Propriété (1)<br>📂 <a href="215%20Droits%20r%C3%A9els/215.2%20Droits%20r%C3%A9els%20limit%C3%A9s/">215.2</a> Droits réels limités (1)<br>📂 <a href="215%20Droits%20r%C3%A9els/215.3%20Possession%20et%20registre%20foncier/">215.3</a> Possession et registre foncier (1)</details> |
