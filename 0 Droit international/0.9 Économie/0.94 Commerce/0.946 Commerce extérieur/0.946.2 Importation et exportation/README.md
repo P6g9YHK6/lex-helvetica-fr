@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.946.291.364](0.946.291.364%20Accord%20sur%20les%20dettes%20ext%C3%A9rieures%20allemandes%20%281953%29.md) | Accord du 27 février 1953 sur les dettes extérieures allemandes |  | 1953-12-31 | 1953-12-31 ([RO 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
 | [0.946.291.364.1](0.946.291.364.1%20Accord%20concernant%20le%20r%C3%A8glement%20des%20dettes%20fonci%C3%A8res%20en%20francs%20suisses%20%281953%29.md) | Accord du 23 février 1953 concernant le règlement des dettes foncières en francs suisses |  | 1953-02-23 | 1953-02-23 ([RO 1954 142](https://fedlex.data.admin.ch/eli/oc/1954/140_142_1311)) |
 | [0.946.291.364.2](0.946.291.364.2%20Accord%20germano-suisse%20sur%20le%20service%20de%20la%20dette%20des%20usines%20hydro%C3%A9lectriques%20fronti%C3%A8res%20du%20Rhin%20%281953%29.md) | Accord germano-suisse du 11 juillet 1953 sur le service de la dette des usines hydroélectriques frontières du Rhin |  | 1953-10-19 | 1953-10-19 ([RO 1953 935](https://fedlex.data.admin.ch/eli/oc/1953/915_935_965)) |
+| [0.946.291.631](0.946.291.631%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20concernant%20les%20%C3%A9changes%20commerciaux%20et%20le%20service%E2%80%A6%20%281954%29.md) | Accord du 15 septembre 1954 entre la Confédération suisse et la République d'Autriche concernant les échanges commerciaux et le service des paiements |  | 1954-09-15 | 1954-09-15 ([RO 1954 1005](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
 | [0.946.291.721](0.946.291.721%20Trait%C3%A9%20de%20commerce%20avec%20l%27Union%20%C3%A9conomique%20belgo-luxembourgeoise%20%28avec%20protocole%20de%20signature%29.md) | Traité de commerce du 26 août 1929 entre la Suisse et l'Union économique belgo-luxembourgeoise (avec protocole de signature) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.981](0.946.291.981%20Accord%20commercial%20provisoire%20avec%20le%20Br%C3%A9sil%20%281936%29.md) | Accord commercial provisoire du 24 juillet 1936 entre la Suisse et le Brésil |  | 1936-08-01 | 1936-08-01 ([RO 52 671](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.451](0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md) | Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili |  | 1899-01-31 | 1899-01-31 ([RO 17 51](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
