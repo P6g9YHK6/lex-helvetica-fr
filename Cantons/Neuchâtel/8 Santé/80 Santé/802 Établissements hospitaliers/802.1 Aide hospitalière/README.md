@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [802.113](802.113%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20relative%20%C3%A0%20la%20prise%20en%20charge%20partielle%20des%20frais%20relatifs%E2%80%A6.md) | Arrêté approuvant la convention relative à la prise en charge partielle des frais relatifs au traitement des patients neuchâtelois au Centre suisse pour paraplégiques de Bâle |  | 1986-01-01 | 1986-01-01 |
 | [802.114](802.114%20Arr%C3%AAt%C3%A9%20approuvant%20la%20Convention%20intercantonale%20romande%20pour%20l%27hospitalisation%20hors%20canton.md) | Arrêté approuvant la Convention intercantonale romande pour l'hospitalisation hors canton |  | 1991-12-02 | 1991-12-02 |
 | [802.115](802.115%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20les%20cantons%20du%20Jura%20et%20de%20Neuch%C3%A2tel%20et%20l%27H%C3%B4pital%E2%80%A6.md) | Arrêté approuvant la convention conclue entre les cantons du Jura et de Neuchâtel et l'Hôpital de La Chaux-de-Fonds |  | 1997-01-01 | 1997-01-01 |
+| [802.116](802.116%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20No%202%20%C3%A0%20la%20convention%20intercantonale%20relative%20%C3%A0%20l%27hospitalisation%E2%80%A6.md) | Arrêté approuvant l'avenant No 2 à la convention intercantonale du 10 décembre 1996 relative à l'hospitalisation de patient(e)s franc-montagnard(e)s à l'Hôpital de la ville de La Chaux-de-Fonds |  | 1998-08-26 | 1998-08-26 |
