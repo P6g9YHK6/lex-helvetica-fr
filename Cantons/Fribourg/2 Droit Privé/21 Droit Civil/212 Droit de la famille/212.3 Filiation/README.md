@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [212.3.85](212.3.85%20Ordonnance%20concernant%20la%20surveillance%20des%20enfants%20plac%C3%A9s%20chez%20des%20parents%20nourriciers.md) | Ordonnance concernant la surveillance des enfants placés chez des parents nourriciers |  | 1989-09-01 | 1989-09-01 |
+| [212.3.85](212.3.85%20Ordonnance%20concernant%20la%20surveillance%20des%20enfants%20plac%C3%A9s%20chez%20des%20parents%20nourriciers.md) | Ordonnance concernant la surveillance des enfants placés chez des parents nourriciers |  | 1989-09-01 | 1992-01-01 |
