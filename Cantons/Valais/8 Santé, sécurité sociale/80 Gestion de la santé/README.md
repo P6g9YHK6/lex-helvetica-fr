@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2004-01-01 |
+| [800.10](800.10%20Loi%20sur%20les%20%C3%A9tablissements%20et%20institutions%20sanitaires%20%28LEIS%29.md) | Loi sur les établissements et institutions sanitaires | LEIS | 2004-07-16 | 2004-07-16 |
 | [800.102](800.102%20R%C3%A8glement%20sur%20le%20Conseil%20de%20sant%C3%A9%20et%20d%27%C3%A9thique%20--%20800.103%20%281996%29.md) | Règlement sur le Conseil de santé et d'éthique --> 800.103 |  | 1996-12-01 | 1996-12-01 |
 | [800.104](800.104%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20relatifs%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20sant%C3%A9.md) | Arrêté sur les frais relatifs à l'application de la loi sur la santé |  | 2001-06-15 | 2001-06-15 |
 | [800.16](800.16%20Ordonnance%20sur%20le%20transfert%20des%20infrastructures%20hospitali%C3%A8res.md) | Ordonnance sur le transfert des infrastructures hospitalières |  | 2004-01-01 | 2004-01-01 |
