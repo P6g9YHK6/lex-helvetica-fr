@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [172.111.151](172.111.151%20Ordonnance%20concernant%20le%20Bureau%20de%20la%20condition%20f%C3%A9minine.md) | Ordonnance concernant le Bureau de la condition féminine |  | 1985-10-15 | 1985-10-15 |
 | [172.356](172.356%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20journali%C3%A8res%20et%20de%20d%C3%A9placement%20des%20membres%20de%20commissions%E2%80%A6.md) | Ordonnance concernant les indemnités journalières et de déplacement des membres de commissions cantonales |  | 1988-06-01 | 1988-06-01 |
+| [172.411](172.411%20Loi%20sur%20le%20Conseil%20consultatif%20des%20Jurassiens%20domicili%C3%A9s%20%C3%A0%20l%E2%80%99ext%C3%A9rieur%20de%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6.md) | Loi sur le Conseil consultatif des Jurassiens domiciliés à l’extérieur de la République et Canton du Jura |  | 1991-03-01 | 1991-03-01 |
 | [172.441](172.441%20Loi%20instituant%20le%20Conseil%20scolaire.md) | Loi instituant le Conseil scolaire |  | 1983-01-01 | 1983-01-01 |
