@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [812.212.1](812.212.1%20Ordonnance%20sur%20les%20autorisations%20dans%20le%20domaine%20des%20m%C3%A9dicaments%20%28OAM%C3%A9d%29.md) | Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments (OAMéd) | OAMéd | 2002-01-01 | 2002-01-01 ([RO 2001 3399](https://fedlex.data.admin.ch/eli/oc/2001/515)) |
 | [812.212.21](812.212.21%20Ordonnance%20sur%20les%20m%C3%A9dicaments%20%28OM%C3%A9d%29.md) | Ordonnance du 17 octobre 2001 sur les médicaments (OMéd) | OMéd | 2002-01-01 | 2002-01-01 ([RO 2001 3420](https://fedlex.data.admin.ch/eli/oc/2001/516)) |
 | [812.212.22](812.212.22%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20les%20exigences%20relatives%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd) | OEMéd | 2002-01-01 | 2002-01-01 ([RO 2001 3437](https://fedlex.data.admin.ch/eli/oc/2001/517)) |
+| [812.212.23](812.212.23%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20l%27autorisation%20simplifi%C3%A9e%E2%80%A6%20%28OASM%C3%A9d%29.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur l'autorisation simplifiée et l'annonce obligatoire des médicaments (OASMéd) | OASMéd | 2002-01-01 | 2002-01-01 ([RO 2001 3469](https://fedlex.data.admin.ch/eli/oc/2001/518)) |
 | [812.214.11](812.214.11%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20concernant%20l%27%C3%A9diction%20de%20la%20pharmacop%C3%A9e%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées |  | 2002-01-01 | 2002-01-01 ([RO 2001 3008](https://fedlex.data.admin.ch/eli/oc/2001/443)) |
 | [812.215.4](812.215.4%20Ordonnance%20sur%20le%20personnel%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques.md) | Ordonnance du 28 septembre 2001 sur le personnel de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2002-01-01 ([RO 2001 3010](https://fedlex.data.admin.ch/eli/oc/2001/444)) |
 | [812.216](812.216%20Ordonnance%20sur%20l%27organisation%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques.md) | Ordonnance du 28 septembre 2001 sur l'organisation de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2002-01-01 ([RO 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
