@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,4 +11,5 @@
 | [461.101](461.101%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20le%20d%C3%A9partement%20charg%C3%A9%20d%27appliquer%20les%20dispositions%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%E2%80%A6.md) | Arrêté désignant le département chargé d'appliquer les dispositions de la législation fédérale et cantonale relatives à la protection de la faune |  | 1977-09-20 | 1977-09-20 |
 | [461.102](461.102%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20des%20escargots.md) | Arrêté concernant la protection des escargots |  | 1968-02-16 | 1968-02-16 |
 | [461.105](461.105%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20de%20la%20flore.md) | Arrêté concernant la protection de la flore |  | 1965-07-13 | 1965-07-13 |
+| [461.106](461.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20des%20haies%20et%20des%20bosquets.md) | Arrêté concernant la protection des haies et des bosquets |  | 1996-08-21 | 1996-08-21 |
 | [461.12](461.12%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20des%20r%C3%A9serves%20naturelles%20neuch%C3%A2teloises%20de%20la%20faune%20et%20de%20la%20flore.md) | Arrêté fixant le statut des réserves naturelles neuchâteloises de la faune et de la flore |  | 1994-12-21 | 1994-12-21 |
