@@ -3,8 +3,8 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20000901/fr"
-version_date: "2000-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20030601/fr"
+version_date: "2003-06-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -13,17 +13,15 @@ source_format: "doc"
 
 ¶[^preface-1]
 
-<br> <br>
-
 # Loi fédérale sur l’aménagement du territoire
 
-(Loi sur l'aménagement du territoire, LAT)[^preface-2]
+(Loi sur l’aménagement du territoire, LAT)[^preface-2]
 
-du 22 juin 1979 (Etat le 22 août 2000)
+du 22 juin 1979 (Etat le 13 mai 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les articles 22quater et 34sexies de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 27 février 1978[^preamble-3],
+vu les art. 22quater et 34sexies de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 27 février 1978[^preamble-3],
 
 arrête:
 
@@ -33,7 +31,7 @@ arrête:
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059).
 [^preamble-3]: FF 1978 I 1007
 
-## Titre premier: Introduction
+## Titre 1 Introduction
 
 ### Art. 1 Buts <a id="art-1"></a>
 
@@ -97,9 +95,9 @@ arrête:
 
 <sup>3</sup> Les cantons peuvent prescrire la mention au registre foncier du versement d’indemnités dues par suite de restrictions au droit de propriété.
 
-## Titre deuxième: Mesures d’aménagement
+## Titre 2 Mesures d’aménagement
 
-### Chapitre premier: Plans directeurs des cantons
+### Chapitre 1 Plans directeurs des cantons
 
 #### Art. 6 Etudes de base <a id="art-6"></a>
 
@@ -161,7 +159,7 @@ Les plans directeurs définissent au moins:
 
 <sup>3</sup> Lorsqu’aucun accord n’est intervenu, le Conseil fédéral statue au plus tard trois ans après l’ouverture de la procédure de conciliation.
 
-### Chapitre 2: Mesures particulières de la Confédération
+### Chapitre 2 Mesures particulières de la Confédération
 
 #### Art. 13 Conceptions et plans sectoriels <a id="art-13"></a>
 
@@ -169,9 +167,9 @@ Les plans directeurs définissent au moins:
 
 <sup>2</sup> Elle collabore avec les cantons et leur donne connaissance en temps utile de ses conceptions et plans sectoriels ainsi que de ses projets de construction.
 
-### Chapitre 3: Plans d’affectation
+### Chapitre 3 Plans d’affectation
 
-#### Section 1: But et contenu
+#### Section 1 But et contenu
 
 ##### Art. 14 Définition <a id="art-14"></a>
 
@@ -186,7 +184,7 @@ Les zones à bâtir comprennent les terrains propres à la construction qui:
 - a. Sont déjà largement bâtis, ou
 - b. Seront probablement nécessaires à la construction dans les quinze ans à venir et seront équipés dans ce laps de temps.
 
-##### Art. 16[^art_16-1] Zones agricoles <a id="art-16"></a>
+##### Art. 16[^art_16zones-1] Zones agricoles <a id="art-16"></a>
 
 <sup>1</sup> Les zones agricoles servent à garantir la base d’approvisionnement du pays à long terme, à sauvegarder le paysage et les espaces de délassement et à assurer l’équilibre écologique; elles devraient être maintenues autant que possible libres de toute construction en raison des différentes fonctions de la zone agricole et comprennent:
 
@@ -197,7 +195,7 @@ Les zones à bâtir comprennent les terrains propres à la construction qui:
 
 <sup>3</sup> Dans leurs plans d’aménagement, les cantons tiennent compte de façon adéquate des différentes fonctions des zones agricoles.
 
-[^art_16-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_16zones-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 
 ##### Art. 16*a*[^art_16aconstructions-1] Constructions et installations conformes à l’affectation de la zone agricole <a id="art-16a"></a>
 
@@ -238,18 +236,18 @@ Les constructions et les installations qui ne sont plus utilisées conformément
 
 <sup>1</sup> Un terrain est réputé équipé lorsqu’il est desservi d’une manière adaptée à l’utilisation prévue par des voies d’accès et par des conduites auxquelles il est possible de se raccorder sans frais disproportionnés pour l’alimentation en eau et en énergie, ainsi que pour l’évacuation des eaux usées.
 
-<sup>2</sup> Les zones à bâtir sont équipées par la collectivité intéressée dans le délai prévu par le programme d'équipement.[^art_19-1] Le droit cantonal règle la participation financière des propriétaires fonciers.
+<sup>2</sup> Les zones à bâtir sont équipées par la collectivité intéressée dans le délai prévu par le programme d’équipement.[^art_19equipement-1] Le droit cantonal règle la participation financière des propriétaires fonciers.
 
-<sup>3</sup> Si la collectivité intéressée n'équipe pas les zones à bâtir dans les délais prévus, elle doit permettre aux propriétaires fonciers d'équiper eux-mêmes leur terrain selon les plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon les dispositions du droit cantonal.[^art_19-2]
+<sup>3</sup> Si la collectivité intéressée n’équipe pas les zones à bâtir dans les délais prévus, elle doit permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon les plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon les dispositions du droit cantonal.[^art_19equipement-2]
 
-[^art_19-1]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965 966; FF 1994 III 1059).
-[^art_19-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965 966; FF 1994 III 1059).
+[^art_19equipement-1]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965 966; FF 1994 III 1059).
+[^art_19equipement-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965 966; FF 1994 III 1059).
 
 ##### Art. 20 Remembrement <a id="art-20"></a>
 
 Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut être ordonné d’office et au besoin exécuté par l’autorité compétente.
 
-#### Section 2: Effets
+#### Section 2 Effets
 
 ##### Art. 21 Force obligatoire et adaptation <a id="art-21"></a>
 
@@ -272,14 +270,14 @@ Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut
 
 Le droit cantonal règle les exceptions prévues à l’intérieur de la zone à bâtir.
 
-##### Art. 24[^art_24-1] Exceptions prévues hors de la zone à bâtir <a id="art-24"></a>
+##### Art. 24[^art_24exceptions-1] Exceptions prévues hors de la zone à bâtir <a id="art-24"></a>
 
 En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être délivrées pour de nouvelles constructions ou installations ou pour tout changement d’affectation si:
 
 - a. l’implantation de ces constructions ou installations hors de la zone à bâtir est imposée par leur destination;
 - b. aucun intérêt prépondérant ne s’y oppose.
 
-[^art_24-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_24exceptions-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 
 ##### Art. 24*a*[^art_24achangement-1] Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation <a id="art-24a"></a>
 
@@ -334,35 +332,35 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 [^art_24dexceptions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 
-#### Section 3: Compétence et procédure
+#### Section 3 Compétence et procédure
 
 ##### Art. 25 Compétence cantonale <a id="art-25"></a>
 
 <sup>1</sup> Les cantons règlent la compétence et la procédure.
 
-<sup>1bis</sup> Ils impartissent des délais dont ils règlent les effets dans toutes les procédures requises pour implanter, transformer ou changer d’affectation les constructions et installations.[^art_25-1]
+<sup>1bis</sup> Ils impartissent des délais dont ils règlent les effets dans toutes les procédures requises pour implanter, transformer ou changer d’affectation les constructions et installations.[^art_2-3]
 
-<sup>2</sup> Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité cantonale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une dérogation peut être accordée.[^art_25-2]
+<sup>2</sup> Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité cantonale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une dérogation peut être accordée.[^art_2-4]
 
-[^art_25-1]: Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-[^art_25-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_2-3]: Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_2-4]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 
-##### Art. 25*a*[^art_25a-1] Principes de la coordination <a id="art-25a"></a>
+##### Art. 25*a*[^art_25aprincipes-1] Principes de la coordination <a id="art-25a"></a>
 
-<sup>1</sup> Une autorité chargée de la coordination est désignée lorsque l'implantation ou la transformation d'une construction ou d'une installation nécessite des décisions émanant de plusieurs autorités.
+<sup>1</sup> Une autorité chargée de la coordination est désignée lorsque l’implantation ou la transformation d’une construction ou d’une installation nécessite des décisions émanant de plusieurs autorités.
 
-<sup>2</sup> L'autorité chargée de la coordination:
+<sup>2</sup> L’autorité chargée de la coordination:
 
 - a. peut prendre les dispositions nécessaires pour conduire les procédures;
-- b. veille à ce que toutes les pièces du dossier de requête soient mises en même temps à l'enquête publique;
+- b. veille à ce que toutes les pièces du dossier de requête soient mises en même temps à l’enquête publique;
 - c. recueille les avis circonstanciés relatifs au projet auprès de toutes les autorités cantonales et fédérales concernées par la procédure;
 - d. veille à la concordance matérielle ainsi que, en règle générale, à une notification commune ou simultanée des décisions.
 
 <sup>3</sup> Les décisions ne doivent pas être contradictoires.
 
-<sup>4</sup> Ces principes sont applicables par analogie à la procédure des plans d'affectation.
+<sup>4</sup> Ces principes sont applicables par analogie à la procédure des plans d’affectation.
 
-[^art_25a-1]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
+[^art_25aprincipes-1]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
 
 ##### Art. 26 Approbation des plans d’affectation par une autorité cantonale <a id="art-26"></a>
 
@@ -378,25 +376,21 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>2</sup> Une zone réservée ne peut être prévue que pour cinq ans au plus; le droit cantonal peut prolonger ce délai.
 
-## Titre troisième: Contributions fédérales
+## Titre 3 Contributions fédérales
 
-### Art. 28[^art_28-1] Participation aux frais d’élaboration des plans directeurs <a id="art-28"></a>
+### Art. 28[^art_28-1] <a id="art-28"></a>
 
-<sup>1</sup> La Confédération participe, dans les limites des crédits ouverts, aux frais d’élaboration des plans directeurs en accordant des subventions jusqu’à concurrence de 30 pour cent de ces frais.
-
-<sup>2</sup> L’Assemblée fédérale vote à cette fin un crédit d’engagement pluriannuel.
-
-[^art_28-1]: Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_28-1]: Abrogé par le ch. I de la LF du 13 déc. 2002 (RO 2003 1021; FF 2002 6482).
 
 ### Art. 29 Contribution aux indemnisations pour des mesures de protection <a id="art-29"></a>
 
-La Confédération peut contribuer au versement d’indemnités résultant de mesures de protection au sens de l’article 17, lorsque ces mesures de protection présentent une importance particulière.
+La Confédération peut contribuer au versement d’indemnités résultant de mesures de protection au sens de l’art. 17, lorsque ces mesures de protection présentent une importance particulière.
 
 ### Art. 30 Condition à l’octroi d’autres subventions <a id="art-30"></a>
 
 Lorsqu’en vertu d’autres lois fédérales, la Confédération alloue des subventions en faveur de mesures qui ont des effets sur l’organisation du territoire, elle exige que celles-ci soient conformes aux plans directeurs approuvés par le Conseil fédéral.
 
-## Titre quatrième: Organisation
+## Titre 4 Organisation
 
 ### Art. 31 Services cantonaux <a id="art-31"></a>
 
@@ -404,11 +398,11 @@ Les cantons désignent un service chargé de l’aménagement du territoire.
 
 ### Art. 32 Service fédéral de l’aménagement du territoire <a id="art-32"></a>
 
-Le service compétent de la Confédération est l’Office fédéral du développement territorial[^art_32-1].
+Le service compétent de la Confédération est l’Office fédéral du développement territorial[^art_32service-1].
 
-[^art_32-1]: Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+[^art_32service-1]: Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
 
-## Titre cinquième: Protection juridique
+## Titre 5 Protection juridique
 
 ### Art. 33 Droit cantonal <a id="art-33"></a>
 
@@ -421,21 +415,21 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 - a. Que la qualité pour recourir est reconnue au moins dans les mêmes limites qu’en matière de recours de droit administratif devant le Tribunal fédéral;
 - b. Qu’une autorité de recours au moins ait un libre pouvoir d’examen.
 
-<sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l'article 25*a*, 1er alinéa, est applicable.[^art_33-1]
+<sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^art_33droit-1]
 
-[^art_33-1]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
+[^art_33droit-1]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
 
 ### Art. 34 Droit fédéral <a id="art-34"></a>
 
-<sup>1</sup> Le recours de droit administratif au Tribunal fédéral est recevable contre les décisions prises par l’autorité cantonale de dernière instance sur des indemnisations résultant de restrictions apportées au droit de propriété (art. 5), sur la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir et sur des demandes de dérogation en vertu des art. 24 à 24*d*.[^art_34-1]
+<sup>1</sup> Le recours de droit administratif au Tribunal fédéral est recevable contre les décisions prises par l’autorité cantonale de dernière instance sur des indemnisations résultant de restrictions apportées au droit de propriété (art. 5), sur la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir et sur des demandes de dérogation en vertu des art. 24 à 24*d*.[^art_34droit-1]
 
 <sup>2</sup> Les cantons ou les communes ont qualité pour recourir.
 
 <sup>3</sup> Les autres décisions prises par les autorités cantonales de dernière instance sont définitives; le recours de droit public au Tribunal fédéral est réservé.
 
-[^art_34-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_34droit-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 
-### Titre sixième: Dispositions finales
+### Titre 6 Dispositions finales
 
 #### Art. 35 Délai pour l’établissement des plans directeurs et des plans d’affectation <a id="art-35"></a>
 
