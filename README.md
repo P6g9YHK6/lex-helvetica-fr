@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 7 | 1828 | 8 |
+| 8 | 1828 | 9 |
 
 ## Licence et responsabilité
 
@@ -106,4 +106,4 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [Cantons](Cantons/) | Cantons | <details><summary>7 actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a> Berne (7)</details> |
+| [Cantons](Cantons/) | Cantons | <details><summary>8 actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a> Berne (8)</details> |
