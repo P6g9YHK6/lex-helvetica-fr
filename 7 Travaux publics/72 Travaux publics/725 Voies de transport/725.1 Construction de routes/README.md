@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [725.116.2](725.116.2%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20l%27utilisation%20de%20l%27imp%C3%B4t%20sur%20les%20huiles%20min%C3%A9rales%20%C3%A0%20affectation%E2%80%A6%20%28LUMin%29.md) | Loi fédérale du 22 mars 1985 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien (LUMin) | LUMin | 1985-01-01 | 2000-01-01 ([RO 1999 2202](https://fedlex.data.admin.ch/eli/oc/1999/348)) |
 | [725.116.23](725.116.23%20Ordonnance%20sur%20les%20routes%20principales.md) | Ordonnance du 8 avril 1987 sur les routes principales |  | 1987-01-01 | 1999-09-01 ([RO 1999 2204](https://fedlex.data.admin.ch/eli/oc/1999/349)) |
 | [725.14](725.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20transit%20routier%20dans%20la%20r%C3%A9gion%20alpine%20%28LTRA%29.md) | Loi fédérale du 17 juin 1994 sur le transit routier dans la région alpine (LTRA) | LTRA | 1995-01-01 | 1995-01-01 ([RO 1994 2712](https://fedlex.data.admin.ch/eli/oc/1994/2712_2712_2712)) |
 | [725.151](725.151%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20la%20convention%20avec%20la%20R%C3%A9publique%20italienne%2C%20relative%20%C3%A0%20la%20construction%E2%80%A6.md) | Arrêté fédéral du 17 décembre 1958 approuvant la convention entre la Confédération suisse et la République italienne, relative à la construction et à l'exploitation d'un tunnel routier sous le Grand-Saint-Bernard |  | 1959-06-13 | 1959-06-13 ([RO 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
