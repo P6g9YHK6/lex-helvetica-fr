@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [670.95.3](670.95.3%20ARR%C3%8AT%C3%89%20accordant%20au%20Canton%20de%20Glaris%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-GL%29.md) | ARRÊTÉ accordant au Canton de Glaris la réciprocité en matière de droit de mutation | ArMut-GL | 1930-12-08 | 1930-12-08 |
 | [670.95.4](670.95.4%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20d%27Argovie%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-AG%29.md) | ARRÊTÉ accordant la réciprocité au Canton d'Argovie en matière de droit de mutation | ArMut-AG | 1938-02-25 | 1938-02-25 |
 | [670.95.5](670.95.5%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20B%C3%A2le-Ville%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-BS%29.md) | ARRÊTÉ accordant la réciprocité au Canton de Bâle-Ville en matière de droit de mutation | ArMut-BS | 1939-04-28 | 1939-04-28 |
+| [670.95.6](670.95.6%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20Lucerne%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-LU%29.md) | ARRÊTÉ accordant la réciprocité au Canton de Lucerne en matière de droit de mutation | ArMut-LU | 1939-06-16 | 1939-06-16 |
