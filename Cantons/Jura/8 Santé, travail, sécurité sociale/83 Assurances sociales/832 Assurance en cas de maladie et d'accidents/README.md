@@ -2,13 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [832.041.5](832.041.5%20Ordonnance%20concernant%20l%E2%80%99assurance-maladie%20et%20accidents%20des%20apprentis.md) | Ordonnance concernant l’assurance-maladie et accidents des apprentis |  | 1984-01-01 | 1984-01-01 |
 | [832.114](832.114%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20concernant%20l%27assurance%20en%20cas%20de%20maladie.md) | Ordonnance portant exécution de la loi du 9 novembre 1978 concernant l'assurance en cas de maladie |  | 1979-01-01 | 1979-01-01 |
+| [832.20](832.20%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-accidents.md) | Loi portant introduction de la loi fédérale du 20 mars 1981 sur l’assurance-accidents |  | 1984-01-01 | 1984-01-01 |
+| [832.200](832.200%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9signation%20de%20l%E2%80%99autorit%C3%A9%20comp%C3%A9tente%20au%20sens%20de%20l%E2%80%99article%2086%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6.md) | Arrêté concernant la désignation de l’autorité compétente au sens de l’article 86 de la loi fédérale sur l’assurance-accidents |  | 1984-01-01 | 1984-01-01 |
 | [832.25](832.25%20Ordonnance%20concernant%20les%20d%C3%A9clarations%20et%20enqu%C3%AAtes%20en%20mati%C3%A8re%20d%E2%80%99accidents%20qui%20frappent%20des%20personnes%E2%80%A6.md) | Ordonnance concernant les déclarations et enquêtes en matière d’accidents qui frappent des personnes assurées auprès de la Caisse nationale suisse |  | 1979-01-01 | 1979-01-01 |
 | [832.311](832.311%20Ordonnance%20concernant%20les%20d%C3%A9p%C3%B4ts%20d%E2%80%99explosifs.md) | Ordonnance concernant les dépôts d’explosifs |  | 1979-01-01 | 1979-01-01 |
 | [832.312](832.312%20Ordonnance%20concernant%20la%20garde%20d%E2%80%99explosifs%20dits%20de%20s%C3%BBret%C3%A9.md) | Ordonnance concernant la garde d’explosifs dits de sûreté |  | 1979-01-01 | 1979-01-01 |
