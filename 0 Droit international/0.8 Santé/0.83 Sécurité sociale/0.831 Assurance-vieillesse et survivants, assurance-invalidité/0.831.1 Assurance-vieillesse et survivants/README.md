@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -38,6 +38,7 @@
 | [0.831.109.636.12](0.831.109.636.12%20Arrangement%20administratif%20relatif%20aux%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20avec%20le%20Royaume%E2%80%A6%20%281958%29.md) | Arrangement administratif des 28 mars/3 juin 1958 relatif aux modalités d'application de la Convention entre la Confédération suisse et le Royaume des Pays-Bas sur les assurances sociales |  | 1958-12-01 | 1958-12-01 ([RO 1958 1074](https://fedlex.data.admin.ch/eli/oc/1958/1031_1074_1078)) |
 | [0.831.109.636.2](0.831.109.636.2%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20des%20Pays-Bas%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 27 mai 1970 entre la Confédération suisse et le Royaume des Pays-Bas (avec protocole final) |  | 1971-07-01 | 1971-07-01 ([RO 1971 1038](https://fedlex.data.admin.ch/eli/oc/1971/1036_1038_1037)) |
 | [0.831.109.654.12](0.831.109.654.12%20Arrangement%20administratif%20fixant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281976%29.md) | Arrangement administratif du 24 septembre 1976 fixant les modalités d'application de la Convention  de sécurité sociale du 11 septembre 1975 entre la Suisse et le Portugal (avec annexes) |  | 1977-03-01 | 1979-07-12 ([RO 1980 215](https://fedlex.data.admin.ch/eli/oc/1980/215_215_215)) |
+| [0.831.109.672.1](0.831.109.672.1%20%C3%89change%20de%20lettres%20en%20mati%C3%A8re%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Saint%20Marin%20%281981%29.md) | Échange de lettres du 16 décembre 1981 en matière de sécurité sociale entre la Suisse et la République de Saint Marin |  | 1983-03-01 | 1983-03-01 ([RO 1983 219](https://fedlex.data.admin.ch/eli/oc/1983/219_219_219)) |
 | [0.831.109.714.1](0.831.109.714.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20de%20Su%C3%A8de%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 20 octobre 1978 entre la Confédération suisse et le Royaume de Suède (avec protocole final) |  | 1980-03-01 | 1980-03-01 ([RO 1980 223](https://fedlex.data.admin.ch/eli/oc/1980/223_223_223)) |
 | [0.831.109.763.1](0.831.109.763.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Turquie%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 1<sup>er</sup> mai 1969 entre la Suisse et la République de Turquie (avec protocole final) |  | 1972-01-01 | 1981-06-01 ([RO 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.763.11](0.831.109.763.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281970%29.md) | Arrangement administratif du 14 janvier 1970 concernant les modalités d'application de la Convention de sécurité sociale conclue entre la Suisse et la République de Turquie le 1<sup>er</sup> mai 1969 (avec annexes) |  | 1972-01-01 | 1972-01-01 ([RO 1976 591](https://fedlex.data.admin.ch/eli/oc/1976/590_591_591)) |
