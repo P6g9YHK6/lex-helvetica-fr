@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -24,5 +24,6 @@
 | [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20du%20Centre%20universitaire%20romand%20de%20m%C3%A9decine%20l%C3%A9gale%2C%20site%20de%20Gen%C3%A8ve%20%28RCURML%29.md) | Règlement du Centre universitaire romand de médecine légale, site de Genève | RCURML | 1999-01-01 | 1999-01-01 |
 | [K 1 60](K%201%2060%20Loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%20et%20de%20tissus.md) | Loi sur les prélèvements et les transplantations d'organes et de tissus |  | 1996-05-18 | 1996-05-18 |
 | [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 1999-03-20 |
+| [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 1999-05-20 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20sur%20les%20substances%20dangereuses%20dans%20l%27environnement%20b%C3%A2ti%20%28RSDEB%29.md) | Règlement sur les substances dangereuses dans l'environnement bâti | RSDEB | 1994-04-09 | 1994-04-09 |
 | [K 1 80](K%201%2080%20Loi%20concernant%20les%20rapports%20entre%20membres%20des%20professions%20de%20la%20sant%C3%A9%20et%20patients.md) | Loi concernant les rapports entre membres des professions de la santé et patients |  | 1998-01-01 | 1998-01-01 |
