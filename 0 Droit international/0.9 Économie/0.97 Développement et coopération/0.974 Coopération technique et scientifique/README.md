@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Domaines
 
@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | [0.974.10](0.974.10%20Accord%20avec%20l%27Organisation%20des%20Nations%20Unies%20pour%20l%27alimentation%20et%20l%27agriculture%20relatif%20%C3%A0%20leur%E2%80%A6%20%281973%29.md) | Accord du 29 octobre 1973 entre le Conseil fédéral suisse et l'Organisation des Nations Unies pour l'alimentation et l'agriculture relatif à leur coopération pour l'octroi d'assistance aux pays en voie de développement |  | 1973-10-29 | 1973-10-29 ([RO 1974 185](https://fedlex.data.admin.ch/eli/oc/1974/185_185_185)) |
 | [0.974.11](0.974.11%20Acte%20constitutif%20de%20l%27Organisation%20des%20Nations%20Unies%20pour%20le%20d%C3%A9veloppement%20industriel%20%281979%29.md) | Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes) |  | 1985-06-21 | 2004-06-17 ([RO 2004 4029](https://fedlex.data.admin.ch/eli/oc/2004/587)) |
+| [0.974.12](0.974.12%20Convention%20de%20Tampere%20sur%20la%20mise%20%C3%A0%20disposition%20de%20ressources%20de%20t%C3%A9l%C3%A9communication%20pour%E2%80%A6%20%281998%29.md) | Convention de Tampere du 18 juin 1998 sur la mise à disposition de ressources de télécommunication pour l'atténuation des effets des catastrophes et pour les opérations de secours en cas de catastrophe |  | 2005-01-08 | 2005-01-08 ([RO 2011 3839](https://fedlex.data.admin.ch/eli/oc/2011/546)) |
 | [0.974.19](0.974.19%20Statuts%20du%20Secr%C3%A9tariat%20international%20du%20service%20volontaire%20%28ISVS%29.md) | Statuts du Secrétariat international du service volontaire (ISVS), du 19 février 1965 |  | 1968-06-01 | 1968-06-01 ([RO 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.212.3](0.974.212.3%20Accord%20avec%20le%20Gouvernement%20de%20l%27Albanie%20concernant%20la%20coop%C3%A9ration%20technique%2C%20financi%C3%A8re%E2%80%A6%20%28Accord-cadre%29%20%282001%29.md) | Accord du 20 février 2001 entre le Gouvernement de la Confédération suisse et le Gouvernement de l'Albanie concernant la coopération technique, financière et humanitaire (Accord-cadre) |  | 2001-06-28 | 2001-06-28 ([RO 2003 2661](https://fedlex.data.admin.ch/eli/oc/2003/407)) |
 | [0.974.215.6](0.974.215.6%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282004%29.md) | Accord du 3 avril 2004 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République d'Arménie concernant la coopération technique et financière et l'aide humanitaire |  | 2004-11-25 | 2004-11-25 ([RO 2005 2469](https://fedlex.data.admin.ch/eli/oc/2005/421)) |
