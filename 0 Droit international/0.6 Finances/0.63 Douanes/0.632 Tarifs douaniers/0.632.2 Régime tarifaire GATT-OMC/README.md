@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
+![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
 
 ## Actes
 
@@ -60,3 +60,4 @@
 | [0.632.296.141](0.632.296.141%20R%C3%A9sultats%20de%20n%C3%A9gociations%20bilat%C3%A9rales%20entre%20les%20d%C3%A9l%C3%A9gations%20suisse%20et%20n%C3%A9o-z%C3%A9landaise%20dans%E2%80%A6%20%281979%29.md) | Résultats de négociations bilatérales du 10 juillet 1979 entre les délégations suisse et néo-zélandaise dans le cadre des négociations commerciales multilatérales (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.296.451](0.632.296.451%20N%C3%A9gociations%20relatives%20%C3%A0%20l%27accession%20de%20la%20R%C3%A9publique%20des%20Philippines%20dans%20le%20contexte%E2%80%A6%20%281979%29.md) | Négociations du 31 juillet 1979 relatives à l'accession de la République des Philippines dans le contexte des négociations commerciales multilatérales (avec annexes et échanges de lettres) |  | 1980-01-01 | 1980-01-01 ([RO 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
 | [0.632.297.141](0.632.297.141%20R%C3%A9sultat%20des%20n%C3%A9gociations%20avec%20la%20Su%C3%A8de%20engag%C3%A9es%20au%20titre%20de%20l%27article%20XXVIII%20en%20vue%20du%20retrait%E2%80%A6%20%281981%29.md) | Résultat des négociations du 22 septembre 1981 entre la Suisse et la Suède engagées au titre de l'article XXVIII en vue du retrait de concessions reprises dans la Liste LIX-Suisse (avec annexe et échange de lettres) |  | 1981-09-22 | 1981-09-22 ([RO 1981 1926](https://fedlex.data.admin.ch/eli/oc/1981/1926_1926_1926)) |
+| [0.632.297.451](0.632.297.451%20%C3%89change%20de%20lettres%20avec%20la%20Tha%C3%AFlande%20concernant%20l%27accession%20de%20la%20Tha%C3%AFlande%20au%20GATT%20%281982%29.md) | Échange de lettres du 22 octobre 1982 entre la Suisse et la Thaïlande concernant l'accession de la Thaïlande au GATT (avec annexe) |  | 1982-11-20 | 1982-11-20 ([RO 1983 299](https://fedlex.data.admin.ch/eli/oc/1983/299_299_299)) |
