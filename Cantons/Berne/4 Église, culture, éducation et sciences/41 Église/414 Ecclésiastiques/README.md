@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [414.3](414.3%20Rapports%20de%20service/) | Rapports de service | <details><summary>1 actes, voir le contenu</summary>📄 <a href="414.3%20Rapports%20de%20service/414.312%20Ordonnance%20sur%20les%20rapports%20de%20travail%20des%20stagiaires%20de%20l%E2%80%99Eglise%20r%C3%A9form%C3%A9e%20%C3%A9vang%C3%A9lique%E2%80%A6.md">414.312</a> Ordonnance sur les rapports de travail des stagiaires de l’Eglise réformée évangélique et de l’Eglise catholique chrétienne</details> |
-| [414.5](414.5%20Traitements%20et%20pensions%20de%20retraite/) | Traitements et pensions de retraite | <details><summary>2 actes, voir le contenu</summary>📄 <a href="414.5%20Traitements%20et%20pensions%20de%20retraite/414.533%20Ordonnance%20concernant%20les%20prestations%20en%20nature%20des%20paroisses%20catholiques%20romaines%20du%20Jura.md">414.533</a> Ordonnance concernant les prestations en nature des paroisses catholiques romaines du Jura<br>📄 <a href="414.5%20Traitements%20et%20pensions%20de%20retraite/414.535%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20pension%20de%20l%27Ev%C3%AAque%20de%20B%C3%A2le%20en%20cas%20de%20retraite%20pour%20cause%E2%80%A6.md">414.535</a> Arrêté du Conseil-exécutif concernant la pension de l&#x27;Evêque de Bâle en cas de retraite pour cause de maladie ou d&#x27;invalidité</details> |
+| [414.5](414.5%20Traitements%20et%20pensions%20de%20retraite/) | Traitements et pensions de retraite | <details><summary>3 actes, voir le contenu</summary>📄 <a href="414.5%20Traitements%20et%20pensions%20de%20retraite/414.533%20Ordonnance%20concernant%20les%20prestations%20en%20nature%20des%20paroisses%20catholiques%20romaines%20du%20Jura.md">414.533</a> Ordonnance concernant les prestations en nature des paroisses catholiques romaines du Jura<br>📄 <a href="414.5%20Traitements%20et%20pensions%20de%20retraite/414.535%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20pension%20de%20l%27Ev%C3%AAque%20de%20B%C3%A2le%20en%20cas%20de%20retraite%20pour%20cause%E2%80%A6.md">414.535</a> Arrêté du Conseil-exécutif concernant la pension de l&#x27;Evêque de Bâle en cas de retraite pour cause de maladie ou d&#x27;invalidité<br>📄 <a href="414.5%20Traitements%20et%20pensions%20de%20retraite/414.54%20Ordonnance%20sur%20la%20r%C3%A9mun%C3%A9ration%20des%20rabbins%20%28OFPR%29.md">414.54</a> Ordonnance sur la rémunération des rabbins</details> |
 | [414.6](414.6%20Domaine%20curial/) | Domaine curial | <details><summary>1 actes, voir le contenu</summary>📄 <a href="414.6%20Domaine%20curial/414.61%20Ordonnance%20concernant%20le%20transfert%20des%20domaines%20curiaux.md">414.61</a> Ordonnance concernant le transfert des domaines curiaux</details> |
