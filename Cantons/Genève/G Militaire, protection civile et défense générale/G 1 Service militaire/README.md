@@ -2,10 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [G 1 05](G%201%2005%20Loi%20d%27application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20taxe%20d%27exemption%20de%20l%27obligation%20de%20servir%20%28LaTE%29.md) | Loi d'application des dispositions fédérales sur la taxe d'exemption de l'obligation de servir | LaTE | 1997-01-01 | 1997-01-01 |
+| [G 1 05.03](G%201%2005.03%20R%C3%A8glement%20concernant%20l%27application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20et%20cantonales%20sur%20la%20taxe%E2%80%A6%20%28RaTE%29.md) | Règlement concernant l'application des prescriptions fédérales et cantonales sur la taxe d'exemption de l'obligation de servir | RaTE | 1997-01-01 | 1997-01-01 |
 | [G 1 30.04](G%201%2030.04%20R%C3%A8glement%20relatif%20aux%20examens%20d%27aptitudes%20physiques%20%28REAP%29.md) | Règlement relatif aux examens d'aptitudes physiques | REAP | 1959-04-01 | 1959-04-01 |
