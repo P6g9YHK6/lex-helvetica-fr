@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [M 5 15.02](M%205%2015.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20eaux.md) | Règlement d'application de la loi fédérale sur la protection des eaux |  | 1994-04-21 | 1994-04-21 |
 | [M 5 15.04](M%205%2015.04%20R%C3%A8glement%20instituant%20une%20commission%20cantonale%20de%20la%20protection%20des%20eaux.md) | Règlement instituant une commission cantonale de la protection des eaux |  | 1994-04-21 | 1994-04-21 |
 | [M 5 15.08](M%205%2015.08%20R%C3%A8glement%20concernant%20la%20commission%20cantonale%20consultative%20pour%20l%27%C3%A9tude%2C%20l%27adaptation%E2%80%A6%20%28RComHydr%29.md) | Règlement concernant la commission cantonale consultative pour l'étude, l'adaptation, la coordination des mesures à prendre pour lutter contre les accidents d'hydrocarbures et autres produits nocifs | RComHydr | 1994-04-21 | 1994-04-21 |
+| [M 5 25.03](M%205%2025.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20protection%20de%20la%20flore.md) | Règlement relatif à la protection de la flore |  | 1995-11-23 | 1995-11-23 |
 | [M 5 35](M%205%2035%20Loi%20sur%20l%27organisation%20du%20service%20des%20for%C3%AAts%2C%20de%20la%20faune%20et%20de%20la%20protection%20de%20la%20nature%20%28LODAEN%29.md) | Loi sur l'organisation du service des forêts, de la faune et de la protection de la nature | LODAEN | 1977-06-04 | 1977-06-04 |
