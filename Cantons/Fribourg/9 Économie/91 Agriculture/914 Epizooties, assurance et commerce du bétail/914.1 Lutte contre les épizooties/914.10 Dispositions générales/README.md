@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [914.10.11](914.10.11%20Arr%C3%AAt%C3%A9%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28AAE%29.md) | Arrêté d’application de la législation fédérale sur les épizooties | AAE | 1971-01-01 | 1997-02-01 |
+| [914.10.11](914.10.11%20Arr%C3%AAt%C3%A9%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28AAE%29.md) | Arrêté d’application de la législation fédérale sur les épizooties | AAE | 1971-01-01 | 1998-12-01 |
 | [914.10.6](914.10.6%20Loi%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99%C3%A9limination%20des%20d%C3%A9chets%20animaux.md) | Loi d’application de la législation fédérale sur l’élimination des déchets animaux |  | 1998-01-01 | 1998-01-01 ([FR BL/AGS 1997 f 250 / d 253](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10037/pdf_file)) |
