@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20r%C3%83%C2%A9glant%20les%20conditions%20de%20travail%20des%20travailleurs%E2%80%A6%20%28CTT-Flor%29.md) | Contrat-type de travail rÃ©glant les conditions de travail des travailleurs de la floriculture du canton de GenÃ ̈ve | CTT-Flor | 2004-07-01 | 2004-07-01 |
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20pour%20les%20travailleurs%20au%20pair%20%28CTT-TPMaj%29.md) | Contrat-type de travail pour les travailleurs au pair | CTT-TPMaj | 2004-07-01 | 2004-07-01 |
 | [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20pour%20les%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail pour les jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2004-07-01 |
+| [J 1 50.19](J%201%2050.19%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20l%27accord%20salarial%20genevois%20dans%20le%20secteur%E2%80%A6%20%28ArASHR%29.md) | Arrêté étendant le champ d'application de l'accord salarial genevois dans le secteur de l'hôtellerie-restauration conclu à Genève le 27 novembre 2002 | ArASHR | 2005-04-01 | 2005-04-01 |
 | [J 1 50.20](J%201%2050.20%20Accord%20salarial%20genevois%20dans%20le%20secteur%20de%20l%27h%C3%B4tellerie-restauration%20%28ASHR%29.md) | Accord salarial genevois dans le secteur de l'hôtellerie-restauration | ASHR | 2005-01-01 | 2005-01-01 |
 | [J 1 50.25](J%201%2050.25%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20des%20conventions%20collectives%20de%20travail%20pour%E2%80%A6%20%28ArCCT-MTMB%29.md) | Arrêté étendant le champ d'application des conventions collectives de travail pour les métiers de la métallurgie du bâtiment, conclues à Genève le 15 juin 2004 | ArCCT-MTMB | 2005-02-01 | 2005-02-01 |
 | [J 1 50.26](J%201%2050.26%20Convention%20collective%20de%20travail%20pour%20le%20m%C3%A9tier%20de%20monteur%20%C3%A9lectricien%20dans%20le%20canton%E2%80%A6%20%28CCT-MTMB%29.md) | Convention collective de travail pour le métier de monteur électricien dans le canton de Genève | CCT-MTMB | 2005-01-01 | 2005-01-01 |
