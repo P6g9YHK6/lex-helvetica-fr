@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [0.822.725.0](0.822.725.0%20Convention%20no%20150%20concernant%20l%27administration%20du%20travail%20-%20r%C3%B4le%2C%20fonctions%20et%20organisation%20%281978%29.md) | Convention n<sup>o</sup> 150 du 26 juin 1978 concernant l'administration du travail: rôle, fonctions et organisation |  | 1982-03-03 | 2005-02-16 ([RO 2005 1773](https://fedlex.data.admin.ch/eli/oc/2005/290)) |
 | [0.822.725.1](0.822.725.1%20Convention%20no%20151%20concernant%20la%20protection%20du%20droit%20d%27organisation%20et%20les%20proc%C3%A9dures%E2%80%A6%20%281978%29.md) | Convention n<sup>o</sup> 151 du 27 juin 1978 concernant la protection du droit d'organisation et les procédures de détermination des conditions d'emploi dans la fonction publique |  | 1982-03-03 | 2004-12-30 ([RO 2005 1775](https://fedlex.data.admin.ch/eli/oc/2005/291)) |
 | [0.822.725.22](0.822.725.22%20Accord%20europ%C3%A9en%20relatif%20au%20travail%20des%20%C3%A9quipages%20des%20v%C3%A9hicules%20effectuant%20des%20transports%E2%80%A6%20%28AETR%29.md) | Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe) | AETR | 2000-10-04 | 2000-10-04 ([RO 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
+| [0.822.725.4](0.822.725.4%20Convention%20no%20154%20concernant%20la%20promotion%20de%20la%20n%C3%A9gociation%20collective%20%281981%29.md) | Convention n<sup>o</sup> 154 du 19 juin 1981 concernant la promotion de la négociation collective |  | 1984-11-16 | 2005-02-16 ([RO 2005 1777](https://fedlex.data.admin.ch/eli/oc/2005/292)) |
 | [0.822.725.9](0.822.725.9%20Convention%20no%20159%20concernant%20la%20r%C3%A9adaptation%20professionnelle%20et%20l%27emploi%20des%20personnes%E2%80%A6%20%281983%29.md) | Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées |  | 1986-06-20 | 2002-04-09 ([RO 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
 | [0.822.726.2](0.822.726.2%20Convention%20no%20162%20concernant%20la%20s%C3%A9curit%C3%A9%20dans%20l%27utilisation%20de%20l%27amiante%20%281986%29.md) | Convention n<sup>o</sup> 162 du 24 juin 1986 concernant la sécurité dans l'utilisation de l'amiante |  | 1993-06-16 | 2004-11-12 ([RO 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
 | [0.822.727.3](0.822.727.3%20Convention%20no%20173%20concernant%20la%20protection%20des%20cr%C3%A9ances%20des%20travailleurs%20en%20cas%20d%27insolvabilit%C3%A9%E2%80%A6%20%281992%29.md) | Convention n<sup>o</sup> 173 du 25 juin 1992 concernant la protection des créances des travailleurs en cas d'insolvabilité de leur employeur |  | 1996-06-16 | 2001-09-27 ([RO 2002 456](https://fedlex.data.admin.ch/eli/oc/2002/103)) |
