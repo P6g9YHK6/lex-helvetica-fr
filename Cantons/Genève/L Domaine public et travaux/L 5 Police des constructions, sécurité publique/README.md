@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -14,4 +14,6 @@
 | [L 5 05.24](L%205%2005.24%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99installation%20et%20%C3%A0%20l%E2%80%99utilisation%20d%E2%80%99appareils%20employant%20comme%20dissolvant%E2%80%A6%20%28RAHC%29.md) | Règlement relatif à l’installation et à l’utilisation d’appareils employant comme dissolvant des hydrocarbures chlorés | RAHC | 1994-01-01 | 1994-01-01 |
 | [L 5 11](L%205%2011%20Loi%20sur%20l%27emploi%20du%20plomb%20et%20de%20ses%20compos%C3%A9s%20dans%20les%20travaux%20publics%20et%20dans%20les%20travaux%E2%80%A6%20%28LPlomb%29.md) | Loi sur l'emploi du plomb et de ses composés dans les travaux publics et dans les travaux privés du bâtiment | LPlomb | 1907-12-04 | 1907-12-04 |
 | [L 5 15](L%205%2015%20Loi%20sur%20les%20obligations%20des%20entrepreneurs%20de%20chantiers%20en%20cas%20d%E2%80%99accidents%20%28LOECA%29.md) | Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents | LOECA | 1994-06-25 | 1994-06-25 |
+| [L 5 25](L%205%2025%20Loi%20sur%20le%20ramonage%20et%20les%20contr%C3%B4les%20sp%C3%A9cifiques%20des%20%C3%A9manations%20de%20fum%C3%A9es%20%28LRam%29.md) | Loi sur le ramonage et les contrôles spécifiques des émanations de fumées | LRam | 2000-01-01 | 2000-01-01 |
+| [L 5 40](L%205%2040%20Loi%20sur%20l%E2%80%99exercice%20des%20professions%20d%E2%80%99architecte%20et%20d%E2%80%99ing%C3%A9nieur%20%28LPAI%29.md) | Loi sur l’exercice des professions d’architecte et d’ingénieur | LPAI | 2000-01-01 | 2000-01-01 |
 | [L 5 40.01](L%205%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99exercice%20des%20professions%20d%E2%80%99architecte%20et%20d%E2%80%99ing%C3%A9nieur%20%28RPAI%29.md) | Règlement d’application de la loi sur l’exercice des professions d’architecte et d’ingénieur | RPAI | 1994-01-01 | 1994-01-01 |
