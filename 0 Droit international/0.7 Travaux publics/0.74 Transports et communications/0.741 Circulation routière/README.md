@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Convention%20internationale%20relative%20%C3%A0%20la%20circulation%20automobile%20%281926%29.md) | Convention internationale du 24 avril 1926 relative à la circulation automobile (avec annexes) |  | 1931-10-21 | 1931-10-21 ([RO 46 741](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Convention%20sur%20l%27unification%20de%20la%20signalisation%20routi%C3%A8re%20%281931%29.md) | Convention du 30 mars 1931 sur l'unification de la signalisation routière (avec annexe) |  | 1935-04-19 | 1935-04-19 ([RO 50 1130](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.319.349](0.741.319.349%20%C3%89change%20de%20notes%20concernant%20la%20r%C3%A9paration%20r%C3%A9ciproque%20des%20dommages%20subis%20par%E2%80%A6%20%28avec%20m%C3%A9morandum%29.md) | Échange de notes du 16 octobre 1958 concernant la réparation réciproque des dommages subis par des ressortissants suisses ou français lors d'accidents causés par des véhicules automobiles (avec mémorandum) |  | 1958-07-01 | 1958-07-01 ([RO 1958 1087](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
 | [0.741.531.971.4](0.741.531.971.4%20%C3%89change%20de%20lettres%20avec%20la%20Su%C3%A8de%20sur%20la%20reconnaissance%20r%C3%A9ciproque%20des%20permis%20de%20circulation%E2%80%A6%20%281958%29.md) | Échange de lettres du 30 avril 1958 entre la Suisse et la Suède sur la reconnaissance réciproque des permis de circulation et de conduire dans le trafic automobile |  | 1958-06-01 | 1958-06-01 ([RO 1972 779](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
 | [0.741.583.913.6](0.741.583.913.6%20Accord%20avec%20l%27Allemagne%20ayant%20pour%20but%20d%27%C3%A9carter%20les%20difficult%C3%A9s%20r%C3%A9sultant%20de%20l%27imposition%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 20 juin 1928 entre la Suisse et l'Allemagne ayant pour but d'écarter les difficultés résultant de l'imposition et de la circulation des véhicules automobiles (avec prot.) |  | 1928-07-15 | 1928-07-15 ([RO 13 600](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20Accord%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20belge%20concernant%20le%20r%C3%A9gime%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Accord du 30 août 1935 entre le Gouvernement suisse et le Gouvernement belge concernant le régime fiscal des véhicules à moteur (avec prot. fin.) |  | 1935-10-01 | 1935-10-01 ([RO 13 610](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
