@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [0.822](0.822%20Protection%20des%20travailleurs/) | Protection des travailleurs | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.822%20Protection%20des%20travailleurs/0.822.719.9%20Convention%20no%2098%20concernant%20l%27application%20des%20principes%20du%20droit%20d%27organisation%E2%80%A6%20%281949%29.md">0.822.719.9</a> Convention n&lt;sup&gt;o&lt;/sup&gt; 98 du 1&lt;sup&gt;er&lt;/sup&gt; juillet 1949 concernant l&#x27;application des principes du droit d&#x27;organisation et de négociation collective</details> |
 | [0.823](0.823%20March%C3%A9%20du%20travail/) | Marché du travail | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.823%20March%C3%A9%20du%20travail/0.823.2%20Travailleurs%20%C3%A9trangers/">0.823.2</a> Travailleurs étrangers (1)</details> |
