@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.822.712.1](0.822.712.1%20Convention%20no%2011%20concernant%20les%20droits%20d%27association%20et%20de%20coalition%20des%20travailleurs%20agricoles%20%281921%29.md) | Convention n<sup>o</sup> 11 du 12 novembre 1921 concernant les droits d'association et de coalition des travailleurs agricoles |  | 1940-05-23 | 2004-08-27 ([RO 2005 1765](https://fedlex.data.admin.ch/eli/oc/2005/286)) |
 | [0.822.713.6](0.822.713.6%20Convention%20no%2026%20concernant%20l%27institution%20de%20m%C3%A9thodes%20de%20fixation%20des%20salaires%20minima%20%281928%29.md) | Convention n<sup>o</sup> 26 du 16 juin 1928 concernant l'institution de méthodes de fixation des salaires minima |  | 1948-05-08 | 2002-01-14 ([RO 2002 475](https://fedlex.data.admin.ch/eli/oc/2002/113)) |
 | [0.822.713.9](0.822.713.9%20Convention%20no%2029%20concernant%20le%20travail%20forc%C3%A9%20ou%20obligatoire%20%281930%29.md) | Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire |  | 1941-05-23 | 2002-07-02 ([RO 2002 2915](https://fedlex.data.admin.ch/eli/oc/2002/426)) |
 | [0.822.719.0](0.822.719.0%20Convention%20no%2080%20pour%20la%20revision%20partielle%20des%20conventions%20adopt%C3%A9es%20par%20la%20Conf%C3%A9rence%20g%C3%A9n%C3%A9rale%E2%80%A6%20%281946%29.md) | Convention n<sup>o</sup> 80 du 9 octobre 1946 pour la revision partielle des conventions adoptées par la Conférence générale de l'Organisation internationale du travail en ses vingt-huit premières sessions, en vue d'assurer l'exercice futur de certaines fonctions de chancellerie confiées par les dites conventions au secrétaire général de la Société des Nations et d'y apporter des amendements complémentaires nécessités par la dissolution de la Société des Nations et par l'amendement de la Constitution de l'Organisation |  | 1947-05-28 | 2004-06-12 ([RO 2004 2845](https://fedlex.data.admin.ch/eli/oc/2004/348)) |
