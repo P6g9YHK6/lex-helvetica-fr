@@ -1,0 +1,11 @@
+# 📂 VD 705.300: Dispositions particulières du droit de la construction
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [705.33.1](705.33.1%20ARR%C3%8AT%C3%89%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20d%27un%20fonds%20destin%C3%A9%20%C3%A0%20faciliter%20par%20l%27octroi%20de%20subsides%E2%80%A6%20%28AF-EC%29.md) | ARRÊTÉ relatif à la création d'un fonds destiné à faciliter par l'octroi de subsides à des communes ou à des particuliers des solutions satisfaisantes au regard de l'esthétique des constructions | AF-EC | 1948-01-01 | 1948-01-01 |
