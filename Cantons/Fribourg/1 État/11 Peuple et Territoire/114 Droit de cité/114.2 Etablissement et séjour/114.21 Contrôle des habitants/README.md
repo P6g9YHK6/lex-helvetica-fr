@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [114.21.1](114.21.1%20Loi%20sur%20le%20contr%C3%B4le%20des%20habitants%20%28LCH%29.md) | Loi sur le contrôle des habitants | LCH | 1987-01-01 | 1987-01-01 ([FR BL/AGS 1986 f 169 / d 171](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10541/pdf_file)) |
+| [114.21.16](114.21.16%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20contr%C3%B4le%20des%20habitants.md) | Arrêté fixant les émoluments en matière de contrôle des habitants |  | 1987-01-01 | 1987-01-01 ([FR BL/AGS 1986 f 585 / d 605](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10523/pdf_file)) |
