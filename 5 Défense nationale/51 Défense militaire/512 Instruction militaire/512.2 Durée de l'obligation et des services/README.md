@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [512.271](512.271%20Ordonnance%20sur%20le%20service%20de%20vol%20militaire%20%28OSV%29.md) | Ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV) | OSV | 2004-01-01 | 2005-01-01 ([RO 2004 5043](https://fedlex.data.admin.ch/eli/oc/2004/773)) |
 | [512.271.1](512.271.1%20Ordonnance%20du%20DDPS%20sur%20les%20membres%20du%20service%20de%20vol%20militaire%20%28OMSVM%29.md) | Ordonnance du DDPS du 4 décembre 2003 sur les membres du service de vol militaire(OMSVM) | OMSVM | 2004-01-01 | 2005-01-01 ([RO 2004 5045](https://fedlex.data.admin.ch/eli/oc/2004/774)) |
 | [512.271.5](512.271.5%20Ordonnance%20du%20DDPS%20sur%20l%27Institut%20de%20m%C3%A9decine%20a%C3%A9ronautique%20%28OIMA%29.md) | Ordonnance du DDPS du 15 novembre 2001 sur l'Institut de médecine aéronautique (OIMA) | OIMA | 2002-01-01 | 2002-01-01 ([RO 2001 2748](https://fedlex.data.admin.ch/eli/oc/2001/418)) |
+| [512.272](512.272%20Ordonnance%20sur%20la%20commission%20de%20surveillance%20de%20la%20formation%20a%C3%A9ronautique%20des%20candidats%20pilotes%E2%80%A6.md) | Ordonnance du 26 janvier 2005 sur la commission de surveillance de la formation aéronautique des candidats pilotes militaires, pilotes professionnels, moniteurs de vol et éclaireurs parachutistes |  | 2005-02-15 | 2005-02-15 ([RO 2005 723](https://fedlex.data.admin.ch/eli/oc/2005/87)) |
