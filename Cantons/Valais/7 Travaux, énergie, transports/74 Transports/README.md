@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Domaines
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [741](741%20Circulation%20routi%C3%A8re/) | Circulation routière | <details><summary>1 actes, voir le contenu</summary>📄 <a href="741%20Circulation%20routi%C3%A8re/741.106%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20d%27autorisations%20de%20manifestations%20sportives%20automobiles%E2%80%A6.md">741.106</a> Arrêté fixant le tarif des émoluments d&#x27;autorisations de manifestations sportives automobiles, motocyclistes, cyclistes et autres</details> |
 | [743](743%20T%C3%A9l%C3%A9ph%C3%A9riques%20et%20t%C3%A9l%C3%A9skis/) | Téléphériques et téléskis | <details><summary>1 actes, voir le contenu</summary>📄 <a href="743%20T%C3%A9l%C3%A9ph%C3%A9riques%20et%20t%C3%A9l%C3%A9skis/743.2%20Concordat%20concernant%20les%20t%C3%A9l%C3%A9ph%C3%A9riques%20et%20skilifts%20sans%20concession%20f%C3%A9d%C3%A9rale.md">743.2</a> Concordat concernant les téléphériques et skilifts sans concession fédérale</details> |
-| [747](747%20Navigation/) | Navigation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="747%20Navigation/747.1%20Loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20des%20bateaux.md">747.1</a> Loi d&#x27;exécution de la loi fédérale sur le registre des bateaux</details> |
+| [747](747%20Navigation/) | Navigation | <details><summary>2 actes, voir le contenu</summary>📄 <a href="747%20Navigation/747.1%20Loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20des%20bateaux.md">747.1</a> Loi d&#x27;exécution de la loi fédérale sur le registre des bateaux<br>📄 <a href="747%20Navigation/747.2%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20navigation%20int%C3%A9rieure%20et%20de%20l%27accord%20franco-suisse%E2%80%A6.md">747.2</a> Loi d&#x27;application de la loi fédérale sur la navigation intérieure et de l&#x27;accord franco-suisse concernant la navigation sur le Léman</details> |
 | [748](748%20Aviation/) | Aviation | <details><summary>2 actes, voir le contenu</summary>📄 <a href="748%20Aviation/748.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20navigation%20a%C3%A9rienne.md">748.100</a> Règlement d&#x27;exécution de la loi fédérale sur la navigation aérienne<br>📄 <a href="748%20Aviation/748.101%20Ordonnance%20sur%20la%20demande%20en%20mainlev%C3%A9e%20de%20la%20saisie%20conservatoire.md">748.101</a> Ordonnance sur la demande en mainlevée de la saisie conservatoire</details> |
