@@ -14,7 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.50](814.50%20Loi%20sur%20la%20radioprotection%20%28LRaP%29.md) | Loi du 22 mars 1991 sur la radioprotection (LRaP) | LRaP | 1994-10-01 | 2004-04-01 ([RO 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
+| [814.50](814.50%20Loi%20sur%20la%20radioprotection%20%28LRaP%29.md) | Loi du 22 mars 1991 sur la radioprotection (LRaP) | LRaP | 1994-10-01 | 2005-02-01 ([RO 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [814.501](814.501%20Ordonnance%20sur%20la%20radioprotection%20%28ORaP%29%20%281994%29.md) | Ordonnance du 22 juin 1994 sur la radioprotection (ORaP) | ORaP | 1994-10-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [814.501.1](814.501.1%20Ordonnance%20du%20DFI%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20protection%20contre%20les%20radiations%E2%80%A6%20%28CPR%29.md) | Ordonnance du DFI du 31 octobre 2001 sur la Commission fédérale de protection contre les radiations et de surveillance de la radioactivité (CPR) | CPR | 2002-01-01 | 2002-01-01 ([RO 2002 71](https://fedlex.data.admin.ch/eli/oc/2002/14)) |
 | [814.501.261](814.501.261%20Ordonnance%20sur%20les%20formations%20et%20les%20activit%C3%A9s%20autoris%C3%A9es%20en%20mati%C3%A8re%20de%20radioprotection%20%28Ordonnance%E2%80%A6%20%281998%29.md) | Ordonnance du 15 septembre 1998 sur les formations et les activités autorisées en matière de radioprotection (Ordonnance sur la formation en radioprotection) |  | 1999-01-01 | 1999-01-01 ([RO 1999 476](https://fedlex.data.admin.ch/eli/oc/1999/64)) |
