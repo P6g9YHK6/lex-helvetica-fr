@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [834.1.2](834.1.2%20Loi%20d%E2%80%99aide%20aux%20institutions%20sp%C3%A9cialis%C3%A9es%20pour%20personnes%20handicap%C3%A9es%20ou%20inadapt%C3%A9es%20%28LIFAP%29.md) | Loi d’aide aux institutions spécialisées pour personnes handicapées ou inadaptées | LIFAP | 1988-01-01 | 1995-09-01 |
 | [834.1.21](834.1.21%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99aide%20aux%20institutions%20sp%C3%A9cialis%C3%A9es%20pour%20personnes%20handicap%C3%A9es%E2%80%A6%20%28RIFAP%29.md) | Règlement d’exécution de la loi du 20 mai 1986 d’aide aux institutions spécialisées pour personnes handicapées ou inadaptées | RIFAP | 1988-01-01 | 1992-01-01 |
+| [834.1.4](834.1.4%20Loi%20concernant%20la%20constitution%20de%20la%20fondation%20de%20droit%20public%20cantonal%20%C2%AB%20Bellevue%20%C2%BB%20pour%20l%E2%80%99accueil%E2%80%A6.md) | Loi concernant la constitution de la fondation de droit public cantonal « Bellevue » pour l’accueil de personnes handicapées psychiques et mentales |  | 1996-07-01 | 1996-07-01 |
 | [834.1.41](834.1.41%20Arr%C3%AAt%C3%A9%20concernant%20la%20constitution%20et%20l%27organisation%20de%20la%20fondation%20de%20droit%20public%20cantonal%20%C2%AB%E2%80%A6.md) | Arrêté concernant la constitution et l'organisation de la fondation de droit public cantonal « Bellevue » pour l'accueil de personnes handicapées psychiques et mentales |  | 1992-01-01 | 1992-01-01 |
 | [834.1.5](834.1.5%20Convention%20intercantonale%20sur%20le%20remboursement%20de%20l%27exc%C3%A9dent%E2%80%A6%20%28convention%20relative%20aux%20institutions%29.md) | Convention intercantonale sur le remboursement de l'excédent des charges d'exploitation et la collaboration en faveur des institutions pour enfants et adolescents de même que des institutions pour handicapés | convention relative aux institutions | 1987-01-01 | 1987-01-01 |
 | [834.1.6](834.1.6%20Convention%20intercantonale%20relative%20%C3%A0%20la%20couverture%20des%20frais%20entra%C3%AEn%C3%A9s%20par%20l%27accueil%2C%20dans%E2%80%A6.md) | Convention intercantonale relative à la couverture des frais entraînés par l'accueil, dans des institutions spécialisées, d'enfants, d'adolescents et d'adultes placés hors de leur canton de domicile |  | 1976-01-01 | 1976-01-01 |
