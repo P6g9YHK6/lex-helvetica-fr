@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.192.1](0.192.1%20Statut%20juridique/) | Statut juridique | <details><summary>3 actes, voir le contenu</summary>📂 <a href="0.192.1%20Statut%20juridique/0.192.12%20En%20Suisse/">0.192.12</a> En Suisse (3)</details> |
+| [0.192.1](0.192.1%20Statut%20juridique/) | Statut juridique | <details><summary>4 actes, voir le contenu</summary>📂 <a href="0.192.1%20Statut%20juridique/0.192.12%20En%20Suisse/">0.192.12</a> En Suisse (4)</details> |
