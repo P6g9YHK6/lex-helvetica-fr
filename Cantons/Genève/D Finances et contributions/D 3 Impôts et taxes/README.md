@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [D 3 12.01](D%203%2012.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20dans%20le%20temps%20des%20personnes%20physiques%20%28RIPP-II%29.md) | Règlement d'application de la loi sur l'imposition dans le temps des personnes physiques | RIPP-II | 2001-11-08 | 2001-11-08 |
 | [D 3 13](D%203%2013%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20physiquesImp%C3%B4t%20sur%20la%20fortune%20%28LIPP-III%29.md) | Loi sur l’imposition des personnes physiquesImpôt sur la fortune | LIPP-III | 2001-01-01 | 2001-01-01 |
 | [D 3 14](D%203%2014%20Loi%20sur%20l%27imposition%20des%20personnes%20physiquesImp%C3%B4t%20sur%20le%20revenu%20%28revenu%20imposable%2C%20LIPP-IV%29.md) | Loi sur l'imposition des personnes physiquesImpôt sur le revenu (revenu imposable) | LIPP-IV | 2001-01-01 | 2001-01-01 |
+| [D 3 14.01](D%203%2014.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%E2%80%A6%20%28revenu%20imposable%2C%20RIPP-IV%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques (LIPP-IV) Impôt sur le revenu (revenu imposable) | RIPP-IV | 2001-11-22 | 2001-11-22 |
 | [D 3 15.04](D%203%2015.04%20R%C3%A8glement%20concernant%20la%20r%C3%A9duction%20de%20l%27imp%C3%B4t%20sur%20le%20b%C3%A9n%C3%A9fice%20et%20le%20revenu%20et%20du%20droit%20de%20vente%E2%80%A6%20%28RRILSI%29.md) | Règlement concernant la réduction de l'impôt sur le bénéfice et le revenu et du droit de vente en cas de liquidation de sociétés immobilières | RRILSI | 1996-02-01 | 1996-02-01 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 1996-11-01 |
