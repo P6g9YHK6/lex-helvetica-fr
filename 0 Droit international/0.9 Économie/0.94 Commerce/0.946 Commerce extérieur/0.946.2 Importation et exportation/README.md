@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -33,6 +33,7 @@
 | [0.946.294.545](0.946.294.545%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20le%20r%C3%A8glement%20des%20rapports%20d%27assurance%E2%80%A6%20%281947%29.md) | Accord du 9 juillet 1947 entre la Confédération suisse et la République italienne concernant le règlement des rapports d'assurance et de réassurance entre les deux pays |  | 1947-07-09 | 1947-07-09 ([RO 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.295.631](0.946.295.631%20Accord%20commercial%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%281950%29.md) | Accord commercial du 2 septembre 1950 entre la Confédération suisse et les États-Unis du Mexique |  | 1950-09-02 | 1950-09-02 ([RO 1950 915](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.296.142](0.946.296.142%20Arrangement%20commercial%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281938%29.md) | Arrangement commercial du 5 mai 1938 entre la Suisse et la Nouvelle-Zélande |  | 1938-05-05 | 1938-05-05 ([RO 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
+| [0.946.296.411](0.946.296.411%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20%281953%29.md) | Accord commercial du 20 juillet 1953 entre la Confédération suisse et la République du Pérou |  | 1954-10-21 | 1954-10-21 ([RO 1955 287](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.297.141](0.946.297.141%20Convention%20provisoire%20sur%20les%20relations%20commerciales%20avec%20la%20Su%C3%A8de%20%281924%29.md) | Convention provisoire du 20 mars 1924 sur les relations commerciales entre la Suisse et la Suède |  | 1924-04-25 | 1924-04-25 ([RO 40 239](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.142](0.946.297.142%20Accord%20pour%20le%20r%C3%A8glement%20des%20%C3%A9changes%20commerciaux%20avec%20le%20Royaume%20de%20Su%C3%A8de%20%281951%29.md) | Accord du 20 juin 1951 pour le règlement des échanges commerciaux entre la Suisse et le Royaume de Suède |  | 1951-06-01 | 1951-06-01 ([RO 1951 619](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
 | [0.946.297.631](0.946.297.631%20Convention%20de%20commerce%20avec%20la%20Turquie%20%28avec%20protocole%20de%20signature%29.md) | Convention de commerce du 13 décembre 1930 entre la Suisse et la Turquie (avec protocole de signature) |  | 1932-05-12 | 1932-05-12 ([RO 48 202](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
