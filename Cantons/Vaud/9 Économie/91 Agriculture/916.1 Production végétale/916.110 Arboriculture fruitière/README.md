@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [916.115.1](916.115.1%20R%C3%88GLEMENT%20de%20la%20Commission%20consultative%20arboricole%20%28RCCA%29.md) | RÈGLEMENT de la Commission consultative arboricole | RCCA | 1978-10-06 | 1978-10-06 |
 | [916.115.3](916.115.3%20R%C3%88GLEMENT%20de%20la%20Station%20cantonale%20d%27arboriculture%20%28RSCA%29.md) | RÈGLEMENT de la Station cantonale d'arboriculture | RSCA | 1965-07-30 | 1965-07-30 |
 | [916.115.4](916.115.4%20ARR%C3%8AT%C3%89%20concernant%20les%20arboriculteurs%20patent%C3%A9s%20%28AAP%29.md) | ARRÊTÉ concernant les arboriculteurs patentés | AAP | 1991-07-01 | 1991-07-01 |
+| [916.115.5](916.115.5%20ARR%C3%8AT%C3%89%20sur%20les%20p%C3%A9pini%C3%A9ristes-arboriculteurs%20autoris%C3%A9s%20%28APAA%29.md) | ARRÊTÉ sur les pépiniéristes-arboriculteurs autorisés | APAA | 1991-12-06 | 1991-12-06 |
