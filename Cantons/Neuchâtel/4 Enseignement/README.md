@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [41](41%20Enseignement/) | Enseignement | <details><summary>3 actes, voir le contenu</summary>📂 <a href="41%20Enseignement/410%20Scolarit%C3%A9%20obligatoire/">410</a> Scolarité obligatoire (2)<br>📂 <a href="41%20Enseignement/414%20Formation%20professionnelle/">414</a> Formation professionnelle (1)</details> |
+| [41](41%20Enseignement/) | Enseignement | <details><summary>4 actes, voir le contenu</summary>📂 <a href="41%20Enseignement/410%20Scolarit%C3%A9%20obligatoire/">410</a> Scolarité obligatoire (2)<br>📂 <a href="41%20Enseignement/414%20Formation%20professionnelle/">414</a> Formation professionnelle (2)</details> |
