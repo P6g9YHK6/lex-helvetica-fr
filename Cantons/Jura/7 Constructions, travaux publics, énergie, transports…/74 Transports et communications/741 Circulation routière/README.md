@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [741.41](741.41%20Ordonnance%20sur%20la%20circulation%20des%20cycles.md) | Ordonnance du 6 décembre 1978 sur la circulation des cycles |  | 1978-12-06 | 1978-12-06 |
 | [741.42](741.42%20D%C3%A9cret%20concernant%20l%27assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles%20et%20de%20cyclomoteurs.md) | Décret concernant l'assurance-responsabilité civile des détenteurs de cycles et de cyclomoteurs |  | 1991-01-01 | 1991-01-01 |
 | [741.421](741.421%20Ordonnance%20concernant%20l%E2%80%99assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles.md) | Ordonnance concernant l’assurance-responsabilité civile des détenteurs de cycles |  | 1979-01-01 | 1979-01-01 |
+| [741.611.01](741.611.01%20Arr%C3%AAt%C3%A9%20portant%20indexation%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules.md) | Arrêté portant indexation de la taxe sur les véhicules |  | 1998-01-01 | 1998-01-01 |
