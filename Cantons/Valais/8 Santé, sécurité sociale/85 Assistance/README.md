@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [850.1](850.1%20Loi%20sur%20l%27int%C3%A9gration%20et%20l%27aide%20sociale%20%28LIAS%29.md) | Loi sur l'intégration et l'aide sociale | LIAS | 2005-01-01 | 2005-01-01 |
 | [850.110](850.110%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20requ%C3%A9rants%20dont%20la%20demande%20d%E2%80%99asile%20a%20fait%20l%E2%80%99objet%20d%E2%80%99une%E2%80%A6.md) | Arrêté concernant la prise en charge des requérants dont la demande d’asile a fait l’objet d’une décision de non-entrée en matière |  | 2004-04-01 | 2004-04-01 |
 | [850.2](850.2%20Loi%20sur%20l%E2%80%99harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%20socio-professionnelle%20%28LHarm%29.md) | Loi sur l’harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle | LHarm | 2005-01-01 | 2005-01-01 |
+| [850.200](850.200%20R%C3%A8glement%20sur%20l%27harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%E2%80%A6.md) | Règlement sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle |  | 2005-01-01 | 2005-01-01 |
 | [850.4](850.4%20Loi%20en%20faveur%20de%20la%20jeunesse%20%28LJe%29.md) | Loi en faveur de la jeunesse | LJe | 2001-06-01 | 2001-06-01 |
 | [850.400](850.400%20Ordonnance%20sur%20diff%C3%A9rentes%20structures%20en%20faveur%20de%20la%20jeunesse%20%28OJe%29.md) | Ordonnance sur différentes structures en faveur de la jeunesse | OJe | 2003-06-01 | 2003-06-01 |
 | [850.402](850.402%20R%C3%A8glement%20sur%20diff%C3%A9rentes%20structures%20en%20faveur%20de%20la%20jeunesse%20%28RDSJe%29.md) | Règlement sur différentes structures en faveur de la jeunesse | RDSJe | 2001-06-01 | 2001-06-01 |
