@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Domaines
 
@@ -21,6 +21,7 @@
 | [0.142.111.631.7](0.142.111.631.7%20D%C3%A9claration%20avec%20l%27Autriche-Hongrie%20au%20sujet%20du%20rapatriement%20d%27individus%20ayant%20perdu%20leur%20droit%E2%80%A6%20%281887%29.md) | Déclaration du 21/28 octobre 1887 entre la Suisse et l'Autriche-Hongrie au sujet du rapatriement d'individus ayant perdu leur droit de cité primitif |  | 1887-10-28 | 1887-10-28 ([RO 10 266](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20D%C3%A9claration%20avec%20l%27Autriche%20concernant%20le%20droit%20de%20refoulement%20r%C3%A9ciproque%20sur%20la%20ligne%20de%20chemin%E2%80%A6%20%281911%29.md) | Déclaration du 15 mars 1911 entre la Suisse et l'Autriche concernant le droit de refoulement réciproque sur la ligne de chemin de fer St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RO 27 123](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.721](0.142.111.721%20Trait%C3%A9%20d%27%C3%A9tablissement%20avec%20la%20Belgique%20%281887%29.md) | Traité d'établissement du 4 juin 1887 entre la Suisse et la Belgique |  | 1888-06-07 | 1888-06-07 ([RO 10 540](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
+| [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.631](0.142.112.631%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20Colombie%20%281908%29.md) | Traité d'amitié, d'établissement et de commerce du 14 mars 1908 entre la Suisse et la Colombie |  | 1909-10-02 | 1909-10-02 ([RO 25 617](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.113.271](0.142.113.271%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281888%29.md) | Traité d'amitié, d'établissement et de commerce du 22 juin 1888 entre la Suisse et la République de l'Équateur |  | 1889-10-21 | 1889-10-21 ([RO 11 195](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Espagne%20%281879%29.md) | Convention d'établissement du 14 novembre 1879 entre la Suisse et l'Espagne |  | 1880-05-25 | 1880-05-25 ([RO 5 86](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
