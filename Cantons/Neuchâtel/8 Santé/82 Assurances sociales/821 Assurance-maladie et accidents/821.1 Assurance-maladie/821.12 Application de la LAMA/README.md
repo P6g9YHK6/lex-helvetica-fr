@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -48,6 +48,7 @@
 | [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 1991-01-01 |
 | [821.128](821.128%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20d%27hospitalisation%20hors%20du%20canton%E2%80%A6%20%28urgence%20ou%20n%C3%A9cessit%C3%A9%20m%C3%A9dicale%29.md) | Arrêté approuvant la convention d'hospitalisation hors du canton de domicile en cas de force majeure (urgence ou nécessité médicale) |  | 1994-11-16 | 1994-11-16 |
 | [821.128.10](821.128.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20les%20caisses-maladie%20et%20l%27H%C3%B4pital%20de%20l%27Ile%20%C3%A0%20Berne.md) | Arrêté approuvant la convention entre les caisses-maladie et l'Hôpital de l'Ile à Berne |  | 1993-07-01 | 1993-07-01 |
+| [821.128.100](821.128.100%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20entre%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel%20et%20l%27H%C3%B4pital%20de%20l%27Ile%20%C3%A0%20Berne.md) | Arrêté approuvant l'accord entre la République et Canton de Neuchâtel et l'Hôpital de l'Ile à Berne |  | 1998-02-18 | 1998-02-18 |
 | [821.128.20](821.128.20%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20l%27Association%20neuch%C3%A2teloise%20des%20%C3%A9tablissements%20pour%20malades%E2%80%A6.md) | Arrêté approuvant la convention du 18 mars 1980 entre l'Association neuchâteloise des établissements pour malades et la Fédération cantonale neuchâteloise des sociétés de secours mutuels concernant l'hospitalisation dans les hôpitaux neuchâtelois des assurés des caisses-maladie, domiciliés en Suisse mais hors du canton |  | 1980-01-01 | 1980-01-01 |
 | [821.128.21](821.128.21%20Arr%C3%AAt%C3%A9%20approuvant%20les%20tarifs%20concernant%20l%27hospitalisation%20dans%E2%80%A6%20%28convenance%20personnelle%29.md) | Arrêté approuvant les tarifs concernant l'hospitalisation dans les établissements neuchâtelois des assurés des caisses-maladie domiciliés hors canton (convenance personnelle) |  | 1997-04-02 | 1997-04-02 |
 | [821.128.22](821.128.22%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%2013%20%C3%A0%20la%20convention%20d%27hospitalisation%20dans%E2%80%A6%20%28convenance%20personnelle%29.md) | Arrêté approuvant l'avenant N° 13 à la convention d'hospitalisation dans les établissements neuchâtelois des assurés des caisses-maladie domiciliés hors canton (convenance personnelle) |  | 1992-03-02 | 1992-03-02 |
