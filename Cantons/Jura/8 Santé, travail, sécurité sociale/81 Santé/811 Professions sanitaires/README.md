@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -16,11 +16,13 @@
 | [811.214](811.214%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20di%C3%A9t%C3%A9ticienne.md) | Ordonnance concernant l’exercice de la profession de diététicienne |  | 1995-01-01 | 1995-01-01 |
 | [811.216](811.216%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99ergoth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession d’ergothérapeute |  | 1994-01-01 | 1994-01-01 |
 | [811.217](811.217%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99infirmi%C3%A8re%20et%20infirmier.md) | Ordonnance concernant l’exercice de la profession d’infirmière et infirmier |  | 1994-01-01 | 1994-01-01 |
+| [811.219](811.219%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20d%27opticien.md) | Ordonnance concernant l'exercice de la profession d'opticien |  | 1996-01-01 | 1996-01-01 |
 | [811.220](811.220%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20p%C3%A9dicure-podologue.md) | Ordonnance concernant l’exercice de la profession de pédicure-podologue |  | 1994-01-01 | 1994-01-01 |
 | [811.221](811.221%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20physioth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession de physiothérapeute |  | 1994-01-01 | 1994-01-01 |
 | [811.222](811.222%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20psychomotricien.md) | Ordonnance concernant l'exercice de la profession de psychomotricien |  | 1995-01-01 | 1995-01-01 |
 | [811.224](811.224%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20sage-femme.md) | Ordonnance concernant l’exercice de la profession de sage-femme |  | 1994-01-01 | 1994-01-01 |
 | [811.225](811.225%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20technicien-dentiste.md) | Ordonnance concernant l'exercice de la profession de technicien-dentiste |  | 1995-07-01 | 1995-07-01 |
+| [811.89](811.89%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20intercantonale%20concernant%20la%20formation%20aux%20professions%E2%80%A6.md) | Arrêté portant approbation de la convention intercantonale concernant la formation aux professions de la santé (professions médicales exceptées) et son financement |  | 1996-01-01 | 1996-01-01 |
 | [811.891](811.891%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20convention%20entre%20les%20cantons%20et%20la%20Croix-Rouge%20suisse%20concernant%E2%80%A6.md) | Arrêté concernant l’adhésion à la convention du 20 mai 1976 entre les cantons et la Croix-Rouge suisse concernant la formation professionnelle du personnel infirmier, médico-technique et médico-thérapeutique |  | 1979-01-01 | 1979-01-01 |
 | [811.893](811.893%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%E2%80%99une%20convention%20avec%20le%20canton%20de%20Berne%20portant%2C%20dans%20le%20domaine%E2%80%A6.md) | Arrêté concernant la conclusion d’une convention avec le canton de Berne portant, dans le domaine hospitalier, sur l’indemnisation de prestations scolaires aux habitants du canton voisin |  | 1981-01-01 | 1981-01-01 |
 | [811.894](811.894%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20convention%20du%201er%20janvier%201977%20liant%20I%E2%80%99Ecole%20d%E2%80%99infirmi%C3%A8res%E2%80%A6.md) | Arrêté concernant l’adhésion à la convention du 1er janvier 1977 liant I’Ecole d’infirmières en hygiène maternelle et pédiatrie "L’Abri" aux cantons de Vaud, Neuchâtel et Valais |  | 1983-07-01 | 1983-07-01 |
