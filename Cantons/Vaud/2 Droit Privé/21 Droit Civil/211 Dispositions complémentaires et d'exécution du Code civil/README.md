@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [211.250](211.250%20Tutelle/) | Tutelle | <details><summary>3 actes, voir le contenu</summary>📄 <a href="211.250%20Tutelle/211.255.4%20R%C3%88GLEMENT%20sur%20le%20registre%20des%20mesures%20de%20protection%20%28RRMP%29.md">211.255.4</a> RÈGLEMENT sur le registre des mesures de protection<br>📄 <a href="211.250%20Tutelle/211.255.5%20ARR%C3%8AT%C3%89%20sur%20l%27Office%20du%20tuteur%20g%C3%A9n%C3%A9ral%20%28AOTu%29.md">211.255.5</a> ARRÊTÉ sur l&#x27;Office du tuteur général<br>📄 <a href="211.250%20Tutelle/211.255.6%20ARR%C3%8AT%C3%89%20instituant%20le%20Fonds%20des%20pupilles%20du%20Tuteur%20g%C3%A9n%C3%A9ral%20%28AF-PTu%29.md">211.255.6</a> ARRÊTÉ instituant le &quot;Fonds des pupilles du Tuteur général&quot;</details> |
-| [211.400](211.400%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>2 actes, voir le contenu</summary>📄 <a href="211.400%20Droits%20r%C3%A9els/211.43.1%20ARR%C3%8AT%C3%89%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages%20%28ACE-PPE%29.md">211.43.1</a> ARRÊTÉ relatif à la propriété par étages<br>📄 <a href="211.400%20Droits%20r%C3%A9els/211.45.1%20R%C3%88GLEMENT%20concernant%20l%27engagement%20du%20b%C3%A9tail%20et%20la%20tenue%20des%20registres%20%28RETR%29.md">211.45.1</a> RÈGLEMENT concernant l&#x27;engagement du bétail et la tenue des registres</details> |
+| [211.400](211.400%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>3 actes, voir le contenu</summary>📄 <a href="211.400%20Droits%20r%C3%A9els/211.42.1%20R%C3%88GLEMENT%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%E2%80%A6%20%28RLVLDFR%29.md">211.42.1</a> RÈGLEMENT concernant l&#x27;exécution de la loi du 13 septembre 1993 d&#x27;application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural<br>📄 <a href="211.400%20Droits%20r%C3%A9els/211.43.1%20ARR%C3%8AT%C3%89%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages%20%28ACE-PPE%29.md">211.43.1</a> ARRÊTÉ relatif à la propriété par étages<br>📄 <a href="211.400%20Droits%20r%C3%A9els/211.45.1%20R%C3%88GLEMENT%20concernant%20l%27engagement%20du%20b%C3%A9tail%20et%20la%20tenue%20des%20registres%20%28RETR%29.md">211.45.1</a> RÈGLEMENT concernant l&#x27;engagement du bétail et la tenue des registres</details> |
