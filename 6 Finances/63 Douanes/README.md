@@ -1,0 +1,11 @@
+# 📂 RS 63: Douanes
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [631](631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/) | Régime général douanier | <details><summary>1 actes, voir le contenu</summary>📄 <a href="631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/631.253.41%20Ordonnance%20mettant%20en%20vigueur%20le%20r%C3%A8glement%20relatif%20%C3%A0%20la%20cl%C3%B4ture%20douani%C3%A8re%20des%20b%C3%A2timents%20du%20Rhin.md">631.253.41</a> Ordonnance du 26 mars 1965 mettant en vigueur le règlement relatif à la clôture douanière des bâtiments du Rhin</details> |
