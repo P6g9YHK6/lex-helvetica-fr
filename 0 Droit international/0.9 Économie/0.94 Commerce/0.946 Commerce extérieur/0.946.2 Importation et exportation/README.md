@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 106](https://img.shields.io/badge/Actes-106-A3261F)
+![Actes: 107](https://img.shields.io/badge/Actes-107-A3261F)
 
 ## Actes
 
@@ -97,6 +97,7 @@
 | [0.946.297.142](0.946.297.142%20Accord%20pour%20le%20r%C3%A8glement%20des%20%C3%A9changes%20commerciaux%20avec%20le%20Royaume%20de%20Su%C3%A8de%20%281951%29.md) | Accord du 20 juin 1951 pour le règlement des échanges commerciaux entre la Suisse et le Royaume de Suède |  | 1951-06-01 | 1951-06-01 ([RO 1951 619](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
 | [0.946.297.271](0.946.297.271%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20la%20R%C3%A9publique%20Arabe%20Syrienne%20%281976%29.md) | Accord de commerce et de coopération économique du 29 novembre 1976 entre la Confédération Suisse et la République Arabe Syrienne |  | 1977-09-30 | 1977-09-30 ([RO 1977 1889](https://fedlex.data.admin.ch/eli/oc/1977/1890_1889_1889)) |
 | [0.946.297.361](0.946.297.361%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281967%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 21 février 1967 entre la Confédération suisse et la République du Tchad |  | 1967-10-31 | 1967-10-31 ([RO 1968 9](https://fedlex.data.admin.ch/eli/oc/1968/9_9_9)) |
+| [0.946.297.412](0.946.297.412%20Accord%20sur%20les%20%C3%A9changes%20%C3%A9conomiques%20avec%20la%20R%C3%A9publique%20Socialiste%20Tch%C3%A9coslovaque%20%28avec%20protocole%29.md) | Accord du 7 mai 1971 sur les échanges économiques entre la Confédération suisse et la République Socialiste Tchécoslovaque (avec protocole) |  | 1971-07-01 | 2003-12-31 ([RO 2004 2445](https://fedlex.data.admin.ch/eli/oc/2004/293)) |
 | [0.946.297.491](0.946.297.491%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281964%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 17 janvier 1964 entre la Confédération Suisse et la République Togolaise |  | 1966-08-09 | 1966-08-09 ([RO 1966 1443](https://fedlex.data.admin.ch/eli/oc/1966/1393_1443_1431)) |
 | [0.946.297.581](0.946.297.581%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20Tunisienne%20%28avec%20listes%29.md) | Accord commercial du 23 décembre 1976 entre la Confédération Suisse et la République Tunisienne (avec listes) |  | 1977-04-26 | 1977-04-26 ([RO 1977 1261](https://fedlex.data.admin.ch/eli/oc/1977/1261_1261_1261)) |
 | [0.946.297.581.1](0.946.297.581.1%20Protocole%20%C3%A0%20l%27Accord%20commercial%20avec%20la%20R%C3%A9publique%20Tunisienne%2C%20relatif%20aux%20transferts%E2%80%A6%20%281963%29.md) | Protocole du 15 novembre 1963 à l'Accord commercial du 2 décembre 1961 entre la Confédération Suisse et la République Tunisienne, relatif aux transferts d'assurances et de réassurances |  | 1963-11-15 | 1963-11-15 ([RO 1963 1073](https://fedlex.data.admin.ch/eli/oc/1963/1068_1073_1113)) |
