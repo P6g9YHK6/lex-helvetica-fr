@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [850.500](850.500%20Institutions%20d%27assistance%2C%20collectes%20publiques%2C%20soutien%E2%80%A6/) | Institutions d'assistance, collectes publiques, soutien aux nécessiteux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="850.500%20Institutions%20d%27assistance%2C%20collectes%20publiques%2C%20soutien%E2%80%A6/850.517%20D%C3%A9cret%20organisant%20l%27administration%20de%20la%20Fondation%20Bourgeois%20%28DO-Bourgeois%29.md">850.517</a> Décret organisant l&#x27;administration de la Fondation Bourgeois</details> |
+| [850.500](850.500%20Institutions%20d%27assistance%2C%20collectes%20publiques%2C%20soutien%E2%80%A6/) | Institutions d'assistance, collectes publiques, soutien aux nécessiteux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="850.500%20Institutions%20d%27assistance%2C%20collectes%20publiques%2C%20soutien%E2%80%A6/850.517%20D%C3%A9cret%20organisant%20l%27administration%20de%20la%20Fondation%20Bourgeois%20%28DO-Bourgeois%29.md">850.517</a> Décret organisant l&#x27;administration de la Fondation Bourgeois<br>📄 <a href="850.500%20Institutions%20d%27assistance%2C%20collectes%20publiques%2C%20soutien%E2%80%A6/850.527%20D%C3%A9cret%20instituant%20pour%20les%20jeunes%20orphelins%20pauvres%20du%20canton%20un%20%C3%A9tablissement%20rural%20dit%E2%80%A6%20%28Din-Desponds%29.md">850.527</a> Décret instituant pour les jeunes orphelins pauvres du canton un établissement rural dit &quot;Orphelinat Desponds-Montagnon&quot;, à Vufflens-la-Ville, et accordant dans ce but au Conseil d&#x27;Etat un crédit de 57 500 francs, pour construction d&#x27;une maison d&#x27;habitation avec dépendances</details> |
