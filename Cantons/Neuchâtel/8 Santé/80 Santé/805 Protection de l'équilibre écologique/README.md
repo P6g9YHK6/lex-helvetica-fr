@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [805.1](805.1%20Protection%20des%20eaux/) | Protection des eaux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="805.1%20Protection%20des%20eaux/805.100.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27attribution%20aux%20villes%20de%20Neuch%C3%A2tel%2C%20du%20Locle%20et%20de%20La%20Chaux-de-Fonds%E2%80%A6.md">805.100.1</a> Arrêté concernant l&#x27;attribution aux villes de Neuchâtel, du Locle et de La Chaux-de-Fonds, de la compétence de prendre des décisions en matière d&#x27;entreposage de liquides pouvant altérer les eaux<br>📄 <a href="805.1%20Protection%20des%20eaux/805.116%20Arr%C3%AAt%C3%A9%20instituant%20un%20groupe%20de%20travail%20charg%C3%A9%20d%27examiner%20les%20mesures%20%C3%A0%20prendre%20pour%20assurer%E2%80%A6.md">805.116</a> Arrêté instituant un groupe de travail chargé d&#x27;examiner les mesures à prendre pour assurer la pureté de l&#x27;air et des eaux dans la région industrielle de l&#x27;Entre-Deux-Lacs</details> |
+| [805.2](805.2%20Protection%20de%20l%27air/) | Protection de l'air | <details><summary>1 actes, voir le contenu</summary>📄 <a href="805.2%20Protection%20de%20l%27air/805.23%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20contre%20le%20bruit%20%28OPB%29.md">805.23</a> Arrêté d&#x27;exécution de l&#x27;ordonnance fédérale sur la protection contre le bruit (OPB)</details> |
 
 ## Actes
 
