@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.20](916.20%20Ordonnance%20sur%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%28OPV%29.md) | Ordonnance du 28 février 2001 sur la protection des végétaux (OPV) | OPV | 2001-07-01 | 2001-07-01 ([RO 2001 1191](https://fedlex.data.admin.ch/eli/oc/2001/174)) |
+| [916.20](916.20%20Ordonnance%20sur%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%28OPV%29.md) | Ordonnance du 28 février 2001 sur la protection des végétaux (OPV) | OPV | 2001-07-01 | 2002-05-01 ([RO 2002 945](https://fedlex.data.admin.ch/eli/oc/2002/169)) |
 | [916.225](916.225%20Ordonnance%20du%20DFE%20sur%20les%20contributions%20f%C3%A9d%C3%A9rales%20aux%20indemnit%C3%A9s%20vers%C3%A9es%20%C3%A0%20la%20suite%20de%20l%27application%E2%80%A6.md) | Ordonnance du DFE du 22 janvier 2001 sur les contributions fédérales aux indemnités versées à la suite de l'application de mesures phytosanitaires officielles à l'intérieur du pays |  | 2001-02-01 | 2001-02-01 ([RO 2001 454](https://fedlex.data.admin.ch/eli/oc/2001/90)) |
