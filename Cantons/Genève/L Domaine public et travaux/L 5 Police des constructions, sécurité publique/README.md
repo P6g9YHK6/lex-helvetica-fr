@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [L 5 05.16](L%205%2005.16%20R%C3%A8glement%20concernant%20les%20mesures%20de%20pr%C3%A9servation%20et%20de%20lutte%20contre%20l%E2%80%99incendie%20ainsi%20que%E2%80%A6%20%28RMPLI%29.md) | Règlement concernant les mesures de préservation et de lutte contre l’incendie ainsi que l’emploi de certains objets | RMPLI | 1994-01-01 | 1994-01-01 |
 | [L 5 05.20](L%205%2005.20%20R%C3%A8glement%20sur%20les%20campings%20%28RCamp%29.md) | Règlement sur les campings | RCamp | 1988-06-30 | 1988-06-30 |
 | [L 5 05.24](L%205%2005.24%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99installation%20et%20%C3%A0%20l%E2%80%99utilisation%20d%E2%80%99appareils%20employant%20comme%20dissolvant%E2%80%A6%20%28RAHC%29.md) | Règlement relatif à l’installation et à l’utilisation d’appareils employant comme dissolvant des hydrocarbures chlorés | RAHC | 1994-01-01 | 1994-01-01 |
+| [L 5 07.0](L%205%2007.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27%C3%A9limination%E2%80%A6%20%28L-AIETC%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur l'élimination des entraves techniques au commerce | L-AIETC | 2001-07-07 | 2001-07-07 |
 | [L 5 11](L%205%2011%20Loi%20sur%20l%27emploi%20du%20plomb%20et%20de%20ses%20compos%C3%A9s%20dans%20les%20travaux%20publics%20et%20dans%20les%20travaux%E2%80%A6%20%28LPlomb%29.md) | Loi sur l'emploi du plomb et de ses composés dans les travaux publics et dans les travaux privés du bâtiment | LPlomb | 1907-12-04 | 1907-12-04 |
 | [L 5 15](L%205%2015%20Loi%20sur%20les%20obligations%20des%20entrepreneurs%20de%20chantiers%20en%20cas%20d%E2%80%99accidents%20%28LOECA%29.md) | Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents | LOECA | 1994-06-25 | 1994-06-25 |
 | [L 5 20.01](L%205%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20d%C3%A9molitions%2C%20transformations%20et%20r%C3%A9novations%20de%20maisons%E2%80%A6%20%28RDTR%29.md) | Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation | RDTR | 2000-04-27 | 2000-04-27 |
