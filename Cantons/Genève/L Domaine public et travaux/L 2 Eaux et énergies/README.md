@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,3 +15,5 @@
 | [L 2 15](L%202%2015%20Acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%20de%20l%E2%80%99%C3%A9coulement%20des%20eaux%E2%80%A6%20%28AICRL%29.md) | Acte intercantonal concernant la correction et la régularisation de l’écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | AICRL | 1985-12-16 | 1985-12-16 |
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
 | [L 2 15.03](L%202%2015.03%20R%C3%A8glement%20sur%20la%20manoeuvre%20de%20l%27ouvrage%20de%20r%C3%A9gularisation%20du%20niveau%20du%20lac%20L%C3%A9man%20%C3%A0%20Gen%C3%A8ve%20%28RMORN%29.md) | Règlement sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman à Genève | RMORN | 1997-07-01 | 1997-07-01 |
+| [L 2 35.03](L%202%2035.03%20R%C3%A8glement%20concernant%20l%27%C3%A9lection%20de%204%20membres%20du%20conseil%20d%27administration%20des%20Services%E2%80%A6%20%28RCASIP%29.md) | Règlement concernant l'élection de 4 membres du conseil d'administration des Services industriels de Genève par le personnel de cet établissement | RCASIP | 1998-10-22 | 1998-10-22 |
+| [L 2 35.06](L%202%2035.06%20R%C3%A8glement%20concernant%20l%27%C3%A9lection%20de%203%20membres%20du%20conseil%20d%27administration%20des%20Services%E2%80%A6%20%28RCASIM%29.md) | Règlement concernant l'élection de 3 membres du conseil d'administration des Services industriels de Genève par les conseillers municipaux du canton, à l'exception de ceux de la Ville de Genève | RCASIM | 1998-10-22 | 1998-10-22 |
