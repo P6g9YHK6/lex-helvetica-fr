@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 85](https://img.shields.io/badge/Actes-85-A3261F)
+![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [41](41%20Enseignement/) | Enseignement | <details><summary>69 actes, voir le contenu</summary>📂 <a href="41%20Enseignement/410%20Scolarit%C3%A9%20obligatoire/">410</a> Scolarité obligatoire (28)<br>📂 <a href="41%20Enseignement/411%20Enseignement%20secondaire%20sup%C3%A9rieur/">411</a> Enseignement secondaire supérieur (1)<br>📂 <a href="41%20Enseignement/414%20Formation%20professionnelle/">414</a> Formation professionnelle (18)<br>📂 <a href="41%20Enseignement/415%20Formation%20du%20corps%20enseignant/">415</a> Formation du corps enseignant (8)<br>📂 <a href="41%20Enseignement/416%20Universit%C3%A9%20et%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/">416</a> Université et hautes écoles spécialisées (11)<br>📂 <a href="41%20Enseignement/417%20%C3%89ducation%20physique%20et%20sports/">417</a> Éducation physique et sports (2)<br>📂 <a href="41%20Enseignement/419%20Constructions%20scolaires/">419</a> Constructions scolaires (1)</details> |
+| [41](41%20Enseignement/) | Enseignement | <details><summary>70 actes, voir le contenu</summary>📂 <a href="41%20Enseignement/410%20Scolarit%C3%A9%20obligatoire/">410</a> Scolarité obligatoire (29)<br>📂 <a href="41%20Enseignement/411%20Enseignement%20secondaire%20sup%C3%A9rieur/">411</a> Enseignement secondaire supérieur (1)<br>📂 <a href="41%20Enseignement/414%20Formation%20professionnelle/">414</a> Formation professionnelle (18)<br>📂 <a href="41%20Enseignement/415%20Formation%20du%20corps%20enseignant/">415</a> Formation du corps enseignant (8)<br>📂 <a href="41%20Enseignement/416%20Universit%C3%A9%20et%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/">416</a> Université et hautes écoles spécialisées (11)<br>📂 <a href="41%20Enseignement/417%20%C3%89ducation%20physique%20et%20sports/">417</a> Éducation physique et sports (2)<br>📂 <a href="41%20Enseignement/419%20Constructions%20scolaires/">419</a> Constructions scolaires (1)</details> |
 | [44](44%20Science/) | Science | <details><summary>6 actes, voir le contenu</summary>📂 <a href="44%20Science/441%20Observatoire%20cantonal/">441</a> Observatoire cantonal (2)<br>📂 <a href="44%20Science/442%20Documentation/">442</a> Documentation (4)</details> |
 | [45](45%20Culture/) | Culture | <details><summary>1 actes, voir le contenu</summary>📂 <a href="45%20Culture/451.0%20Dispositions%20g%C3%A9n%C3%A9rales/">451.0</a> Dispositions générales (1)</details> |
 | [46](46%20Environnement/) | Environnement | <details><summary>9 actes, voir le contenu</summary>📂 <a href="46%20Environnement/461%20Protection%20de%20la%20nature/">461</a> Protection de la nature (8)<br>📂 <a href="46%20Environnement/465%20Protection%20des%20animaux/">465</a> Protection des animaux (1)</details> |
