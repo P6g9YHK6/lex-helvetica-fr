@@ -1,0 +1,11 @@
+# 📂 RS 0.276: Exécution des jugements
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [0.276.191.631](0.276.191.631%20Convention%20avec%20l%27Autriche%20relative%20%C3%A0%20la%20reconnaissance%20et%20%C3%A0%20l%27ex%C3%A9cution%20de%20d%C3%A9cisions%E2%80%A6%20%281927%29.md) | Convention du 15 mars 1927 entre la Suisse et l'Autriche relative à la reconnaissance et à l'exécution de décisions judiciaires |  | 1929-03-28 | 1929-03-28 ([RO 45 29](https://fedlex.data.admin.ch/eli/oc/45/29_29_29)) |
