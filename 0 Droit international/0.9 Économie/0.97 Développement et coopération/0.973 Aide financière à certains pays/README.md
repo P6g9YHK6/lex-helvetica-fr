@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [0.973.264.51](0.973.264.51%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20des%20Philippines%20concernant%20l%27ouverture%20de%20cr%C3%A9dits%E2%80%A6%20%281978%29.md) | Accord du 11 août 1978 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République des Philippines concernant l'ouverture de crédits de transfert (avec prot. d'application et échange de lettres) |  | 1978-08-11 | 1978-12-01 ([RO 1979 160](https://fedlex.data.admin.ch/eli/oc/1979/161_160_161)) |
 | [0.973.264.91](0.973.264.91%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Pologne%20relatif%20%C3%A0%20la%20dette%20ext%C3%A9rieure%E2%80%A6%20%281981%29.md) | Accord du 24 juillet 1981 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République populaire de Pologne relatif à la dette extérieure de la Pologne |  | 1981-08-18 | 1981-08-18 ([RO 1981 1595](https://fedlex.data.admin.ch/eli/oc/1981/1595_1595_1595)) |
 | [0.973.265.4](0.973.265.4%20D%C3%A9cision%20du%20Conseil%20no%204-1976.%20Fonds%20AELE%20de%20d%C3%A9veloppement%20industriel%20en%20faveur%E2%80%A6%20%28avec%20statuts%29.md) | Décision du Conseil n<sup>o</sup> 4/1976 du 7 avril 1976. Fonds AELE de développement industriel en faveur du Portugal (avec statuts) |  | 1977-02-01 | 1986-01-01 ([RO 1990 1999](https://fedlex.data.admin.ch/eli/oc/1990/1999_1999_1999)) |
+| [0.973.265.41](0.973.265.41%20D%C3%A9cision%20du%20Conseil%20mixte%20no%204-1985.%20Fonds%20AELE%20de%20d%C3%A9veloppement%20industriel%20en%20faveur%E2%80%A6%20%281985%29.md) | Décision du Conseil mixte n<sup>o</sup> 4/1985 du 17 décembre 1985. Fonds AELE de développement industriel en faveur du Portugal. Amendements des statuts |  | 1986-01-01 | 1986-01-01 ([RO 1990 2001](https://fedlex.data.admin.ch/eli/oc/1990/2001_2001_2001)) |
 | [0.973.269.81](0.973.269.81%20Accord%20de%20consolidation%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20du%20Soudan%20%281980%29.md) | Accord de consolidation du 1<sup>er</sup> avril 1980 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République démocratique du Soudan |  | 1980-06-28 | 1980-06-28 ([RO 1980 1025](https://fedlex.data.admin.ch/eli/oc/1980/1025_1025_1025)) |
 | [0.973.269.82](0.973.269.82%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20du%20Soudan%20concernant%E2%80%A6%20%281982%29.md) | Accord du 19 octobre 1982 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République démocratique du Soudan concernant le rééchelonnement de dettes soudanaises |  | 1982-10-19 | 1982-10-19 ([RO 1982 2094](https://fedlex.data.admin.ch/eli/oc/1982/2094_2094_2094)) |
 | [0.973.274.91](0.973.274.91%20Accord%20de%20consolidation%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20togolaise%20%281979%29.md) | Accord de consolidation du 27 septembre 1979 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République togolaise |  | 1979-11-01 | 1979-11-01 ([RO 1979 2140](https://fedlex.data.admin.ch/eli/oc/1979/2136_2140_2140)) |
