@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [I 1 10.07](I%201%2010.07%20R%C3%A8glement%20fixant%20un%20%C3%A9molument%20pour%20toute%20autorisation%20de%20liquidation%20totale%20ou%20partielle%E2%80%A6.md) | Règlement fixant un émolument pour toute autorisation de liquidation totale ou partielle ou d'opérations analogues |  | 1975-12-25 | 1975-12-25 |
+| [I 1 20.03](I%201%2020.03%20R%C3%A8glement%20sur%20la%20vente%20et%20la%20livraison%20des%20combustibles%20au%20poids.md) | Règlement sur la vente et la livraison des combustibles au poids |  | 1994-01-01 | 1994-01-01 |
 | [I 1 25](I%201%2025%20Loi%20sur%20le%20contr%C3%B4le%20facultatif%20des%20montres%20%28LCFM%29.md) | Loi sur le contrôle facultatif des montres | LCFM | 1959-10-23 | 1959-10-23 |
 | [I 1 30](I%201%2030%20Loi%20concernant%20la%20poursuite%20et%20le%20jugement%20des%20infractions%20commises%20apr%C3%A8s%20le%2031%20d%C3%A9cembre%201956%E2%80%A6.md) | Loi concernant la poursuite et le jugement des infractions commises après le 31 décembre 1956 en matière de contrôle des prix |  | 1960-05-06 | 1960-05-06 |
 | [I 1 40.04](I%201%2040.04%20R%C3%A8glement%20sur%20la%20r%C3%A9gale%20des%20march%C3%A9s.md) | Règlement sur la régale des marchés |  | 1973-07-01 | 1973-07-01 |

@@ -2,11 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [B 5 05.06](B%205%2005.06%20R%C3%A8glement%20sur%20les%20cadres%20interm%C3%A9diaires%20de%20l%E2%80%99administration%20cantonale%20%28RCIAC%29.md) | Règlement sur les cadres intermédiaires de l’administration cantonale | RCIAC | 1988-01-01 | 1988-01-01 |
+| [B 5 05.15](B%205%2005.15%20R%C3%A8glement%20concernant%20la%20responsabilit%C3%A9%20des%20caissiers%20des%20services%20de%20l%27administration%20cantonale%20%28RRCS%29.md) | Règlement concernant la responsabilité des caissiers des services de l'administration cantonale | RRCS | 1994-01-01 | 1994-01-01 |
 | [B 5 15.22](B%205%2015.22%20R%C3%A8glement%20relatif%20%C3%A0%20l%27allocation%20unique%20de%20vie%20ch%C3%A8re%20%28RAUVC%29.md) | Règlement relatif à l'allocation unique de vie chère | RAUVC | 1992-01-01 | 1992-01-01 |
+| [B 5 15.34](B%205%2015.34%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20charg%C3%A9e%20d%27examiner%20l%27am%C3%A9lioration%20g%C3%A9n%C3%A9rale%E2%80%A6%20%28RComPrest%29.md) | Règlement instituant une commission paritaire chargée d'examiner l'amélioration générale des prestations offertes aux usagers des établissements publics médicaux | RComPrest | 1994-01-01 | 1994-01-01 |
