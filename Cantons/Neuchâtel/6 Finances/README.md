@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [63](63%20Contributions%20publiques/) | Contributions publiques | <details><summary>14 actes, voir le contenu</summary>📂 <a href="63%20Contributions%20publiques/633%20Droit%20sur%20les%20successions%20et%20les%20donations/">633</a> Droit sur les successions et les donations (10)<br>📂 <a href="63%20Contributions%20publiques/636%20Autres%20contributions%20publiques/">636</a> Autres contributions publiques (1)<br>📂 <a href="63%20Contributions%20publiques/637%20Ex%C3%A9cution%20des%20droits%20et%20imp%C3%B4ts%20f%C3%A9d%C3%A9raux/">637</a> Exécution des droits et impôts fédéraux (2)<br>📂 <a href="63%20Contributions%20publiques/638%20Arrangements%20fiscaux%20et%20double%20imposition/">638</a> Arrangements fiscaux et double imposition (1)</details> |
+| [63](63%20Contributions%20publiques/) | Contributions publiques | <details><summary>15 actes, voir le contenu</summary>📂 <a href="63%20Contributions%20publiques/633%20Droit%20sur%20les%20successions%20et%20les%20donations/">633</a> Droit sur les successions et les donations (11)<br>📂 <a href="63%20Contributions%20publiques/636%20Autres%20contributions%20publiques/">636</a> Autres contributions publiques (1)<br>📂 <a href="63%20Contributions%20publiques/637%20Ex%C3%A9cution%20des%20droits%20et%20imp%C3%B4ts%20f%C3%A9d%C3%A9raux/">637</a> Exécution des droits et impôts fédéraux (2)<br>📂 <a href="63%20Contributions%20publiques/638%20Arrangements%20fiscaux%20et%20double%20imposition/">638</a> Arrangements fiscaux et double imposition (1)</details> |
