@@ -2,12 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [152.511.3](152.511.3%20R%C3%A8glement%20concernant%20les%20conditions%20de%20travail%20du%20personnel%20du%20garage%20de%20l%27Etat%2C%20du%20personnel%E2%80%A6.md) | Règlement concernant les conditions de travail du personnel du garage de l'Etat, du personnel du garage du centre d'entretien routier N 5 et des cantonniers de l'Etat |  | 1997-01-01 | 1997-01-01 |
+| [152.513.1](152.513.1%20Arr%C3%AAt%C3%A9%20pr%C3%A9cisant%20le%20statut%20du%20personnel%20enseignant%20des%20institutions%20pour%20enfants%20et%20adolescents.md) | Arrêté précisant le statut du personnel enseignant des institutions pour enfants et adolescents |  | 1997-01-01 | 1997-01-01 |
 | [152.513.2](152.513.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20chef%20de%20laboratoire%2C%20de%20chef%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de chef de laboratoire, de chef de bureau de construction ou de bureau de calcul à la division supérieure de l'Ecole d'ingénieurs du canton de Neuchâtel ETS |  | 1984-11-14 | 1984-11-14 |
 | [152.513.3](152.513.3%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20ma%C3%AEtre%20titulaire%20de%20laboratoire%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de maître titulaire de laboratoire ou de bureau de construction des écoles professionnelles et des écoles de métiers |  | 1990-08-01 | 1990-08-01 |
 | [152.513.4](152.513.4%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20ma%C3%AEtre%20de%20pratique%20des%20%C3%A9coles%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de maître de pratique des écoles professionnelles et des écoles de métiers |  | 1990-08-01 | 1990-08-01 |
