@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [122.72.21](122.72.21%20Arr%C3%AAt%C3%A9%20concernant%20la%20classification%20des%20fonctions%20du%20personnel%20de%20l%E2%80%99Etat.md) | Arrêté concernant la classification des fonctions du personnel de l’Etat |  | 1992-01-01 | 1994-03-01 |
 | [122.72.22](122.72.22%20R%C3%A8glement%20relatif%20%C3%A0%20la%20proc%C3%A9dure%20d%E2%80%99%C3%A9valuation%20et%20de%20classification%20des%20fonctions%20du%20personnel%E2%80%A6%20%28RECF%29.md) | Règlement relatif à la procédure d’évaluation et de classification des fonctions du personnel de l’Etat | RECF | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 302 / d 308](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10417/pdf_file)) |
+| [122.72.23](122.72.23%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20fixation%20des%20traitements%20initiaux%20du%20personnel%20de%20l%27Etat.md) | Arrêté relatif à la fixation des traitements initiaux du personnel de l'Etat |  | 1994-03-01 | 1994-03-01 ([FR BL/AGS 1994 f 200 / d 204](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9941/pdf_file)) |
