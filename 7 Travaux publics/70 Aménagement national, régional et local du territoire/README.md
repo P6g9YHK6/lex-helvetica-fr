@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [700](700%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%2C%20LAT%29.md) | Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT) | LAT | 1980-01-01 | 2000-09-01 ([RO 2000 2042](https://fedlex.data.admin.ch/eli/oc/2000/309)) |
+| [700](700%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%2C%20LAT%29.md) | Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT) | LAT | 1980-01-01 | 2003-06-01 ([RO 2003 1021](https://fedlex.data.admin.ch/eli/oc/2003/181)) |
 | [700.1](700.1%20Ordonnance%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28OAT%29.md) | Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT) | OAT | 2000-09-01 | 2000-09-01 ([RO 2000 2047](https://fedlex.data.admin.ch/eli/oc/2000/310)) |
 | [700.4](700.4%20Ordonnance%20concernant%20la%20participation%20aux%20frais%20d%27%C3%A9laboration%20des%20plans%20directeurs.md) | Ordonnance du 13 août 1980 concernant la participation aux frais d'élaboration des plans directeurs |  | 1980-01-01 | 2000-11-01 ([RO 2000 2623](https://fedlex.data.admin.ch/eli/oc/2000/420)) |
 | [704](704%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%20de%20randonn%C3%A9e%20p%C3%A9destre%20%28LCPR%29.md) | Loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre (LCPR) | LCPR | 1987-01-01 | 1996-02-01 ([RO 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
