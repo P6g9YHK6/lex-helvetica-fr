@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,3 +18,5 @@
 | [A 1 08](A%201%2008%20Convention%20pour%20le%20partage%20des%20biens%20appartenant%20aux%20communes%20dont%20une%20partie%20seulement%20a%20%C3%A9t%C3%A9%E2%80%A6%20%28CPart%29.md) | Convention pour le partage des biens appartenant aux communes dont une partie seulement a été cédée à la Suisse par S. M. le roi de Sardaigne, d’après le traité du 16 mars 1816 | CPart | 1834-05-11 | 1834-05-11 |
 | [A 1 09](A%201%2009%20Fronti%C3%A8re%20Vaud-Gen%C3%A8ve%20ou%20Trait%C3%A9%20de%20Lausanne%20%28TrLausanne%29.md) | Frontière Vaud-Genève ou Traité de Lausanne | TrLausanne | 1564-10-20 | 1564-10-20 |
 | [A 1 10](A%201%2010%20Convention%20avec%20la%20France%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20dans%20le%20lac%20L%C3%A9man%20%28CDFL%C3%A9man%29.md) | Convention entre la Suisse et la France sur la détermination de la frontière dans le lac Léman | CDFLéman | 1957-09-10 | 1957-09-10 |
+| [A 1 11](A%201%2011%20Accord%20de%20Karlsruhe%20sur%20la%20coop%C3%A9ration%20transfrontali%C3%A8re%20entre%20les%20collectivit%C3%A9s%20territoriales%E2%80%A6%20%28AKCT%29.md) | Accord de Karlsruhe sur la coopération transfrontalière entre les collectivités territoriales et organismes publics locaux | AKCT | 2004-07-01 | 2004-07-01 |
+| [A 1 11.0](A%201%2011.0%20Loi%20ratifiant%20l%27extension%20au%20canton%20de%20Gen%C3%A8ve%20de%20l%27Accord%20de%20Karlsruhe%20sur%20la%20coop%C3%A9ration%E2%80%A6%20%28L-AKCT%29.md) | Loi ratifiant l'extension au canton de Genève de l'Accord de Karlsruhe sur la coopération transfrontalière entre les collectivités territoriales et organismes publics locaux, signé le 23 janvier 1996 | L-AKCT | 2004-07-01 | 2004-07-01 |
