@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -27,5 +27,6 @@
 | [451.325](451.325%20D%C3%A9cision%20concernant%20la%20protection%20du%20haut-marais%20La%20Mara%C3%AEche%20de%20Plex%20%C3%A0%20Collonges.md) | Décision concernant la protection du haut-marais "La Maraîche de Plex" à Collonges |  | 1995-03-22 | 1995-03-22 |
 | [451.326](451.326%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20zone%20alluviale%20Sand%20%C3%A0%20Oberwald.md) | Décision concernant la protection de la zone alluviale "Sand" à Oberwald |  | 1995-10-18 | 1995-10-18 |
 | [451.327](451.327%20D%C3%A9cision%20concernant%20la%20protection%20des%20marais%20de%20B%C3%A4rfel%2C%20Triest%2C%20Blasestafel%20et%20Mutterseewji%2C%20commune%E2%80%A6.md) | Décision concernant la protection des marais de "Bärfel", "Triest", "Blasestafel" et "Mutterseewji", commune d'Oberwald |  | 1996-07-05 | 1996-07-05 |
+| [451.328](451.328%20D%C3%A9cision%20concernant%20la%20protection%20du%20haut-marais%20Simplon-Hopschusee%20et%20de%20ses%20alentours.md) | Décision concernant la protection du haut-marais Simplon-Hopschusee et de ses alentours |  | 1996-07-05 | 1996-07-05 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
