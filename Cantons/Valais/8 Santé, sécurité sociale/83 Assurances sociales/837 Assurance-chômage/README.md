@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [837.1](837.1%20Loi%20sur%20l%27emploi%20et%20les%20mesures%20en%20faveur%20des%20ch%C3%B4meurs%20%28LEMC%29.md) | Loi sur l'emploi et les mesures en faveur des chômeurs | LEMC | 2005-01-01 | 2005-01-01 |
 | [837.100](837.100%20R%C3%A8glement%20sur%20l%27emploi%20et%20les%20mesures%20en%20faveur%20des%20ch%C3%B4meurs%20%28REMC%29.md) | Règlement sur l'emploi et les mesures en faveur des chômeurs | REMC | 2004-01-01 | 2004-01-01 |
 | [837.101](837.101%20R%C3%A8glement%20fixant%20l%27organisation%20de%20la%20Caisse%20publique%20cantonale%20valaisanne%20de%20ch%C3%B4mage.md) | Règlement fixant l'organisation de la Caisse publique cantonale valaisanne de chômage |  | 1996-01-17 | 1996-01-17 |
 | [837.102](837.102%20R%C3%A8glement%20fixant%20les%20t%C3%A2ches%2C%20les%20comp%C3%A9tences%20et%20l%27organisation%20des%20commissions%20tripartites.md) | Règlement fixant les tâches, les compétences et l'organisation des commissions tripartites |  | 1996-05-01 | 1996-05-01 |
