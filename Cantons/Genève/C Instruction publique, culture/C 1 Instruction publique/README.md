@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [C 1 26.04](C%201%2026.04%20R%C3%A8glement%20d%27admission%20HES-SO%20%28RAdmHES-SO%29.md) | Règlement d'admission HES-SO | RAdmHES-SO | 1999-03-01 | 1999-03-01 |
 | [C 1 27](C%201%2027%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28CHES-SO%29.md) | Concordat intercantonal créant une Haute école spécialisée de Suisse occidentale | CHES-SO | 1999-10-19 | 1999-10-19 |
 | [C 1 27.0](C%201%2027.0%20Loi%20d%27approbation%20du%20concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%2C%20L-CHES-SO%29.md) | Loi d'approbation du concordat intercantonal créant une Haute école spécialisée de Suisse occidentale (HES-SO) | L-CHES-SO | 1998-05-16 | 1998-05-16 |
+| [C 1 29](C%201%2029%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20de%20Suisse%20romande%20%28CHES-S2%29.md) | Convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande | CHES-S2 | 2002-11-29 | 2002-11-29 |
 | [C 1 29.0](C%201%2029.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%E2%80%A6%20%28L-CHES-S2%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande | L-CHES-S2 | 2001-12-01 | 2001-12-01 |
 | [C 1 32](C%201%2032%20Accord%20intercantonal%20universitaire%20%28AIU%29.md) | Accord intercantonal universitaire | AIU | 1999-01-01 | 1999-01-01 |
 | [C 1 32.0](C%201%2032.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20universitaire%20%28L-AIU%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal universitaire | L-AIU | 1998-04-25 | 1998-04-25 |
