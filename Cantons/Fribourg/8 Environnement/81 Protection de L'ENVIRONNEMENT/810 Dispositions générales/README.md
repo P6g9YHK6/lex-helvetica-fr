@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [810.13](810.13%20Arr%C3%AAt%C3%A9%20d%E2%80%99ex%C3%A9cution%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%20sur%20les%20substances%20dangereuses%20pour%E2%80%A6%20%28OCChim%29.md) | Arrêté d’exécution de l’ordonnance fédérale sur les substances dangereuses pour l’environnement | OCChim | 1990-05-01 | 1992-01-01 |
+| [810.13](810.13%20Arr%C3%AAt%C3%A9%20d%E2%80%99ex%C3%A9cution%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%20sur%20les%20substances%20dangereuses%20pour%E2%80%A6%20%28OCChim%29.md) | Arrêté d’exécution de l’ordonnance fédérale sur les substances dangereuses pour l’environnement | OCChim | 1990-05-01 | 2002-01-01 ([FR 2002_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1377/pdf_file)) |
 | [810.14](810.14%20Arr%C3%AAt%C3%A9%20d%E2%80%99ex%C3%A9cution%20de%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20protection%20contre%20les%20accidents%20majeurs.md) | Arrêté d’exécution de dispositions fédérales sur la protection contre les accidents majeurs |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1992 f 265 / d 265](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10355/pdf_file)) |
 | [810.16](810.16%20Ordonnance%20fixant%20les%20%C3%A9moluments%20du%20Service%20de%20l%E2%80%99environnement.md) | Ordonnance fixant les émoluments du Service de l’environnement |  | 1996-07-01 | 1996-07-01 |
 | [810.2](810.2%20Loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28LGD%29.md) | Loi sur la gestion des déchets | LGD | 1997-10-01 | 1997-10-01 ([FR BL/AGS 1996 f 580 / d 585](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10051/pdf_file)) |
