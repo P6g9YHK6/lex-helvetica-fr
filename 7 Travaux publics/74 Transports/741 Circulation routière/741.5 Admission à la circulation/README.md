@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [741.53](741.53%20Ordonnance%20sur%20le%20registre%20des%20autorisations%20de%20conduire.md) | Ordonnance du 23 août 2000 sur le registre des autorisations de conduire |  | 2000-10-01 | 2003-10-01 ([RO 2003 3375](https://fedlex.data.admin.ch/eli/oc/2003/471)) |
 | [741.541](741.541%20Ordonnance%20concernant%20les%20v%C3%A9hicules%20automobiles%20de%20la%20Conf%C3%A9d%C3%A9ration%20et%20leurs%20conducteurs%20%28OVCC%29.md) | Ordonnance du 31 mars 1971 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC) | OVCC | 1971-05-01 | 1999-01-01 ([RO 1994 2211](https://fedlex.data.admin.ch/eli/oc/1994/2211_2211_2211)) |
 | [741.55](741.55%20Ordonnance%20sur%20le%20registre%20automatis%C3%A9%20des%20mesures%20administratives%20%28Ordonnance%20sur%20le%20registre%20ADMAS%29.md) | Ordonnance du 18 octobre 2000 sur le registre automatisé des mesures administratives (Ordonnance sur le registre ADMAS) |  | 2001-01-01 | 2003-04-01 ([RO 2002 3320](https://fedlex.data.admin.ch/eli/oc/2002/490)) |
+| [741.56](741.56%20Ordonnance%20sur%20le%20registre%20automatis%C3%A9%20des%20v%C3%A9hicules%E2%80%A6%20%28Ordonnance%20sur%20le%20registre%20MOFIS%29.md) | Ordonnance du 3 septembre 2003 sur le registre automatisé des véhicules et des détenteurs de véhicules (Ordonnance sur le registre MOFIS) |  | 2003-10-01 | 2003-10-01 ([RO 2003 3376](https://fedlex.data.admin.ch/eli/oc/2003/472)) |
