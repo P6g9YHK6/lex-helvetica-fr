@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [411.121](411.121%20R%C3%A8glement%20interne%20du%20Lyc%C3%A9e%20Blaise-Cendrars%2C%20La%20Chaux-de-Fonds.md) | Règlement interne du Lycée Blaise-Cendrars, La Chaux-de-Fonds |  | 1999-08-16 | 1999-08-16 |
 | [411.122](411.122%20R%C3%A8glement%20interne%20du%20Lyc%C3%A9e%20Jean-Piaget%2C%20Neuch%C3%A2tel.md) | Règlement interne du Lycée Jean-Piaget, Neuchâtel |  | 1999-08-16 | 1999-08-16 |
 | [411.123](411.123%20R%C3%A8glement%20interne%20du%20Lyc%C3%A9e%20Denis-de-Rougemont%2C%20Neuch%C3%A2tel%20et%20Fleurier.md) | Règlement interne du Lycée Denis-de-Rougemont, Neuchâtel et Fleurier |  | 1999-08-01 | 1999-08-01 |
+| [411.125](411.125%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20%C3%A9tudes%20des%20lyc%C3%A9es%20d%27enseignement%20professionnel.md) | Règlement général des études des lycées d'enseignement professionnel |  | 2002-08-22 | 2002-08-22 |
