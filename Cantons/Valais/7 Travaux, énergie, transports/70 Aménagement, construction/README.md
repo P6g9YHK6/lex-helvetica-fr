@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [701.101](701.101%20R%C3%A8glement%20concernant%20les%20mesures%20d%27encouragement%20en%20mati%C3%A8re%20d%27am%C3%A9nagement%20du%20territoire.md) | Règlement concernant les mesures d'encouragement en matière d'aménagement du territoire |  | 1990-06-20 | 1990-06-20 |
+| [701.102](701.102%20D%C3%A9cision%20concernant%20les%20objectifs%20d%27am%C3%A9nagement%20du%20territoire.md) | Décision concernant les objectifs d'aménagement du territoire |  | 1992-10-02 | 1992-10-02 |
 | [701.2](701.2%20Loi%20concernant%20le%20remembrement%20et%20la%20rectification%20de%20limites.md) | Loi concernant le remembrement et la rectification de limites |  | 1991-06-19 | 1991-06-19 |
 | [701.6](701.6%20Loi%20concernant%20la%20perception%20des%20contributions%20de%20propri%C3%A9taires%20fonciers%20aux%20frais%20d%27%C3%A9quipements%E2%80%A6.md) | Loi concernant la perception des contributions de propriétaires fonciers aux frais d'équipements et aux frais d'autres ouvrages publics | Loi sur les contributions des propiétaires fonciers | 1989-01-01 | 1989-01-01 |
