@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [413.251.3](413.251.3%20R%C3%A8glement%20concernant%20les%20attributions%20de%20l%E2%80%99inspecteur%20des%20%C3%A9coles%20professionnelles.md) | Règlement concernant les attributions de l’inspecteur des écoles professionnelles |  | 1979-01-01 | 1979-01-01 |
 | [413.252.4](413.252.4%20Ordonnance%20concernant%20le%20r%C3%A9gime%20des%20absences%20dans%20les%20%C3%A9coles%20professionnelles%20artisanales%E2%80%A6.md) | Ordonnance concernant le régime des absences dans les écoles professionnelles artisanales et commerciales, ainsi que dans les ateliers d’apprentissage |  | 1979-01-01 | 1979-01-01 |
 | [413.254.2](413.254.2%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20le%20statut%20du%20ma%C3%AEtre%20de%20pratique%20en%20%C3%A9cole%20de%20m%C3%A9tiers%20et%20d%E2%80%99arts%20appliqu%C3%A9s.md) | Arrêté définissant le statut du maître de pratique en école de métiers et d’arts appliqués |  | 1992-08-01 | 1992-08-01 |
+| [413.255](413.255%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance sur la maturité professionnelle |  | 2000-03-01 | 2000-03-01 |
 | [413.255.101](413.255.101%20R%C3%A8glement%20provisoire%20de%20la%20maturit%C3%A9%20professionnelle%20technique.md) | Règlement provisoire de la maturité professionnelle technique |  | 1994-12-19 | 1994-12-19 |
 | [413.255.102](413.255.102%20R%C3%A8glement%20provisoire%20de%20la%20maturit%C3%A9%20professionnelle%20commerciale%20%28variante%20int%C3%A9gr%C3%A9e%29.md) | Règlement provisoire de la maturité professionnelle commerciale (variante intégrée) |  | 1996-02-12 | 1996-02-12 |
 | [413.255.103](413.255.103%20R%C3%A8glement%20provisoire%20de%20la%20maturit%C3%A9%20professionnelle%20commerciale%20%28variante%20CFC%2B1%29.md) | Règlement provisoire de la maturité professionnelle commerciale (variante CFC+1) |  | 1996-02-12 | 1996-02-12 |
