@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [670.95.6](670.95.6%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20Lucerne%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-LU%29.md) | Arrêté accordant la réciprocité au Canton de Lucerne en matière de droit de mutation | ArMut-LU | 1939-06-16 | 1939-06-16 |
 | [670.95.7](670.95.7%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20Zoug%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-ZG%29.md) | Arrêté accordant la réciprocité au Canton de Zoug en matière de droit de mutation | ArMut-ZG | 1950-02-14 | 1950-02-14 |
 | [670.95.8](670.95.8%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20des%20Grisons%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-GR%29.md) | Arrêté accordant la réciprocité au Canton des Grisons en matière de droit de mutation | ArMut-GR | 1957-05-31 | 1957-05-31 |
+| [670.96](670.96%20Accord%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20cantons%20de%20Schaffhouse%20et%20de%20Vaud%20en%20mati%C3%A8re%20d%27exon%C3%A9ration%E2%80%A6%20%28A-rSucc-SH%29.md) | Accord de réciprocité entre les cantons de Schaffhouse et de Vaud en matière d'exonération d'impôt sur les successions et donations | A-rSucc-SH | 1984-01-01 | 1984-01-01 |
 | [670.97.1](670.97.1%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-TH%29.md) | Arrêté accordant la réciprocité, en matière d'impôt sur les successions et donations, au Canton de Thurgovie | ArSucc-TH | 1968-06-16 | 1968-06-16 |
 | [670.97.2](670.97.2%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-AR%29.md) | Arrêté accordant la réciprocité, en matière d'impôt sur les successions et donations, au Canton d'Appenzell, Rhodes extérieures | ArSucc-AR | 1969-11-21 | 1969-11-21 |
 | [670.97.3](670.97.3%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4ts%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-NE%29.md) | Arrêté accordant la réciprocité, en matière d'impôts sur les successions et donations, à la République et Canton de Neuchâtel | ArSucc-NE | 1972-01-01 | 1972-01-01 |
