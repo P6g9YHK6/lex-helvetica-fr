@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [821.121.4](821.121.4%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20hospitaliers%20applicables%20aux%20assur%C3%A9s%20des%20caisses%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les tarifs hospitaliers applicables aux assurés des caisses d'assurance-maladie reconnues, non bénéficiaires d'une convention d'hospitalisation |  | 1986-02-19 | 1986-02-19 |
+| [821.125.10](821.125.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20chiropraticiens%20et%20caisses-maladie.md) | Arrêté approuvant la convention entre chiropraticiens et caisses-maladie |  | 1987-04-01 | 1987-04-01 |
 | [821.125.40](821.125.40%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20conclue%20le%201er%20mars%201969%20par%20la%20F%C3%A9d%C3%A9ration%20cantonale%E2%80%A6.md) | Arrêté portant approbation de la convention conclue le 1er mars 1969 par la Fédération cantonale neuchâteloise des sociétés de secours mutuels, le Laboratoire d'analyses cliniques de La Chaux-de-Fonds et le Laboratoire d'analyses médicales à Neuchâtel |  | 1969-03-18 | 1969-03-18 |
 | [821.125.41](821.125.41%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%201%20%C3%A0%20la%20convention%20conclue%20le%201er%20mars%201969.md) | Arrêté approuvant l'avenant N° 1 à la convention conclue le 1er mars 1969 |  | 1972-01-01 | 1972-01-01 |
 | [821.125.42](821.125.42%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%202%20%C3%A0%20la%20convention%20conclue%20le%201er%20mars%201969.md) | Arrêté approuvant l'avenant N° 2 à la convention conclue le 1er mars 1969 |  | 1976-04-25 | 1976-04-25 |
