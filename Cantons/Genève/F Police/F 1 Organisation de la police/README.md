@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [F 1 05.05](F%201%2005.05%20R%C3%A8glement%20concernant%20l%27%C3%A9charpe%20du%20chef%20de%20la%20police%2C%20des%20commissaires%20et%20officiers%20de%20police.md) | Règlement concernant l'écharpe du chef de la police, des commissaires et officiers de police |  | 1993-12-09 | 1993-12-09 |
+| [F 1 05.06](F%201%2005.06%20R%C3%A8glement%20concernant%20les%20uniformes%20de%20la%20gendarmerie%20%28RUG%29.md) | Règlement concernant les uniformes de la gendarmerie | RUG | 1999-01-01 | 1999-01-01 |
 | [F 1 05.09](F%201%2005.09%20R%C3%A8glement%20fixant%20les%20cong%C3%A9s%20annuels%20des%20fonctionnaires%20de%20police%20%28RCAFP%29.md) | Règlement fixant les congés annuels des fonctionnaires de police | RCAFP | 1988-06-09 | 1988-06-09 |
 | [F 1 05.12](F%201%2005.12%20R%C3%A8glement%20concernant%20l%27interdiction%20d%27%C3%A9tablir%20des%20copies%20autres%20que%20celles%20qui%20sont%20destin%C3%A9es%E2%80%A6%20%28RIC%29.md) | Règlement concernant l'interdiction d'établir des copies autres que celles qui sont destinées au service | RIC | 1997-11-13 | 1997-11-13 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 1976-01-01 |
