@@ -1,0 +1,11 @@
+# 📂 NE 821.12: Application de la LAMA
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [821.125.40](821.125.40%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20conclue%20le%201er%20mars%201969%20par%20la%20F%C3%A9d%C3%A9ration%20cantonale%E2%80%A6.md) | Arrêté portant approbation de la convention conclue le 1er mars 1969 par la Fédération cantonale neuchâteloise des sociétés de secours mutuels, le Laboratoire d'analyses cliniques de La Chaux-de-Fonds et le Laboratoire d'analyses médicales à Neuchâtel |  | 1969-03-18 | 1969-03-18 |
