@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [741.421](741.421%20Ordonnance%20concernant%20l%E2%80%99assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles.md) | Ordonnance concernant l’assurance-responsabilité civile des détenteurs de cycles |  | 1979-01-01 | 1979-01-01 |
 | [741.611](741.611%20D%C3%A9cret%20sur%20l%27imposition%20des%20v%C3%A9hicules%20routiers%20et%20des%20bateaux.md) | Décret sur l'imposition des véhicules routiers et des bateaux |  | 2004-03-01 | 2004-03-01 |
 | [741.611.01](741.611.01%20Arr%C3%AAt%C3%A9%20portant%20indexation%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules.md) | Arrêté portant indexation de la taxe sur les véhicules |  | 1998-01-01 | 1998-01-01 |
+| [741.611.02](741.611.02%20Arr%C3%AAt%C3%A9%20portant%20indexation%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules.md) | Arrêté portant indexation de la taxe sur les véhicules |  | 2005-01-01 | 2005-01-01 |
 | [741.611.1](741.611.1%20Ordonnance%20concernant%20la%20r%C3%A9duction%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules%20en%20faveur%20des%20handicap%C3%A9s.md) | Ordonnance concernant la réduction de la taxe sur les véhicules en faveur des handicapés |  | 1999-01-01 | 1999-01-01 |
