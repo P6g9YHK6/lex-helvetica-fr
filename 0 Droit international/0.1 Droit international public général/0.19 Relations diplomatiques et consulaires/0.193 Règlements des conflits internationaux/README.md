@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.193.411.36](0.193.411.36%20Trait%C3%A9%20d%27arbitrage%20et%20de%20conciliation%20avec%20le%20Reich%20allemand%20%28avec%20prot.%20fin.%29.md) | Traité d'arbitrage et de conciliation du 3 décembre 1921 entre la Confédération suisse et le Reich allemand (avec prot. fin.) |  | 1922-05-26 | 1922-05-26 ([RO 38 350](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
 | [0.193.414.54](0.193.414.54%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Italie%20%281924%29.md) | Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie |  | 1925-01-29 | 1925-01-29 ([RO 41 183](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
+| [0.193.417.141](0.193.417.141%20Trait%C3%A9%20de%20conciliation%20avec%20la%20Su%C3%A8de%20%281924%29.md) | Traité de conciliation du 2 juin 1924 entre la Suisse et la Suède |  | 1925-02-14 | 1925-02-14 ([RO 41 211](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
