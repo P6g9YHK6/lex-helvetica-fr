@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Domaines
 
@@ -12,5 +12,5 @@
 | [11](11%20%C3%89tat/) | État | <details><summary>7 actes, voir le contenu</summary>📂 <a href="11%20%C3%89tat/111%20%C3%89tat/">111</a> État (2)<br>📂 <a href="11%20%C3%89tat/132%20Territoire/">132</a> Territoire (3)<br>📂 <a href="11%20%C3%89tat/133%20Ordre%20et%20s%C3%A9curit%C3%A9/">133</a> Ordre et sécurité (2)</details> |
 | [15](15%20Droits%20Fondamentaux/) | Droits Fondamentaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="15%20Droits%20Fondamentaux/150.11%20Loi%20sur%20les%20associations%20illicites%20%28LASSI%29.md">150.11</a> Loi sur les associations illicites</details> |
 | [16](16%20Droits%20Politiques/) | Droits Politiques | <details><summary>1 actes, voir le contenu</summary>📂 <a href="16%20Droits%20Politiques/160%20Exercice%20des%20droits%20politiques/">160</a> Exercice des droits politiques (1)</details> |
-| [17](17%20Autorit%C3%A9s/) | Autorités | <details><summary>22 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s/170%20Autorit%C3%A9s%20en%20g%C3%A9n%C3%A9ral/">170</a> Autorités en général (4)<br>📂 <a href="17%20Autorit%C3%A9s/172.2%20Administration/">172.2</a> Administration (11)<br>📂 <a href="17%20Autorit%C3%A9s/173%20Tribunaux/">173</a> Tribunaux (5)<br>📂 <a href="17%20Autorit%C3%A9s/175%20Communes/">175</a> Communes (1)<br>📂 <a href="17%20Autorit%C3%A9s/176%20Professions%20Juridiques/">176</a> Professions Juridiques (1)</details> |
+| [17](17%20Autorit%C3%A9s/) | Autorités | <details><summary>23 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s/170%20Autorit%C3%A9s%20en%20g%C3%A9n%C3%A9ral/">170</a> Autorités en général (4)<br>📂 <a href="17%20Autorit%C3%A9s/172.2%20Administration/">172.2</a> Administration (12)<br>📂 <a href="17%20Autorit%C3%A9s/173%20Tribunaux/">173</a> Tribunaux (5)<br>📂 <a href="17%20Autorit%C3%A9s/175%20Communes/">175</a> Communes (1)<br>📂 <a href="17%20Autorit%C3%A9s/176%20Professions%20Juridiques/">176</a> Professions Juridiques (1)</details> |
 | [18](18%20%C3%89GLISE%2C%20Religion/) | ÉGLISE, Religion | <details><summary>1 actes, voir le contenu</summary>📂 <a href="18%20%C3%89GLISE%2C%20Religion/180%20%C3%89glise/">180</a> Église (1)</details> |
