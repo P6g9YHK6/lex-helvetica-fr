@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20peaux%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des peaux (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 470](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Arrangement%20international%20relatif%20%C3%A0%20l%27exportation%20des%20os%20%28avec%20protocole%29.md) | Arrangement international du 11 juillet 1928 relatif à l'exportation des os (avec protocole) |  | 1929-10-01 | 1929-10-01 ([RO 45 477](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.721](0.946.291.721%20Trait%C3%A9%20de%20commerce%20avec%20l%27Union%20%C3%A9conomique%20belgo-luxembourgeoise%20%28avec%20protocole%20de%20signature%29.md) | Traité de commerce du 26 août 1929 entre la Suisse et l'Union économique belgo-luxembourgeoise (avec protocole de signature) |  | 1930-07-15 | 1930-07-15 ([RO 46 328](https://fedlex.data.admin.ch/eli/oc/46/324_328_334)) |
 | [0.946.292.451](0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md) | Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili |  | 1899-01-31 | 1899-01-31 ([RO 17 51](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.293.211](0.946.293.211%20Arrangement%20commercial%20provisoire%20avec%20l%27%C3%89gypte%20%281930%29.md) | Arrangement commercial provisoire du 19 avril 1930 entre la Suisse et l'Égypte |  | 1930-04-19 | 1930-04-19 ([RO 46 321](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.294.361](0.946.294.361%20Accord%20provisoire%20avec%20la%20Perse%20concernant%20l%27%C3%A9tablissement%20et%20le%20commerce%20%281928%29.md) | Accord provisoire du 28 août 1928 entre la Suisse et la Perse concernant l'établissement et le commerce |  | 1928-08-28 | 1928-08-28 ([RO 44 755](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
