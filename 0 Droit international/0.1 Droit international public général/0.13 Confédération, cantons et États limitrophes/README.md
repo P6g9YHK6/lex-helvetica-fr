@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.132](0.132%20Territoire/) | Territoire | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.132%20Territoire/0.132.136.51%20Convention%20avec%20l%27Empire%20allemand%20concernant%20la%20r%C3%A9gularisation%20de%20la%20fronti%C3%A8re%20pr%C3%A8s%20de%20Constance%20%281879%29.md">0.132.136.51</a> Convention du 24 juin 1879 entre la Suisse et l&#x27;Empire allemand concernant la régularisation de la frontière près de Constance</details> |
+| [0.132](0.132%20Territoire/) | Territoire | <details><summary>2 actes, voir le contenu</summary>📄 <a href="0.132%20Territoire/0.132.136.5%20Convention%20avec%20le%20Grand-Duch%C3%A9%20de%20Bade%20concernant%20la%20r%C3%A9gularisation%20de%20la%20fronti%C3%A8re%E2%80%A6%20%28avec%20prot.%20fin.%29.md">0.132.136.5</a> Convention du 28 avril 1878 entre la Suisse et le Grand-Duché de Bade concernant la régularisation de la frontière près de Constance (avec prot. fin.)<br>📄 <a href="0.132%20Territoire/0.132.136.51%20Convention%20avec%20l%27Empire%20allemand%20concernant%20la%20r%C3%A9gularisation%20de%20la%20fronti%C3%A8re%20pr%C3%A8s%20de%20Constance%20%281879%29.md">0.132.136.51</a> Convention du 24 juin 1879 entre la Suisse et l&#x27;Empire allemand concernant la régularisation de la frontière près de Constance</details> |
