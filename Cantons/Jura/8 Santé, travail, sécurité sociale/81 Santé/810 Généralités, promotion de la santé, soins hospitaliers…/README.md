@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -24,4 +24,5 @@
 | [810.93](810.93%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20relative%20au%20Centre%20valaisan%20de%20pneumologie%20%C3%A0%20Montana.md) | Arrêté portant approbation de la convention relative au Centre valaisan de pneumologie à Montana |  | 1987-09-01 | 1987-09-01 |
 | [810.94](810.94%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%E2%80%99une%20convention%20intercantonale%20relative%20%C3%A0%20la%20collaboration%E2%80%A6.md) | Arrêté concernant la conclusion d’une convention intercantonale relative à la collaboration hospitalière entre le Canton de Berne et la République et Canton du Jura |  | 1993-01-01 | 1993-01-01 |
 | [810.95](810.95%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%E2%80%99une%20convention%20intercantonale%20relative%20aux%20tarifs%20hospitaliers%E2%80%A6.md) | Arrêté concernant la conclusion d’une convention intercantonale relative aux tarifs hospitaliers applicables aux patients hors Canton |  | 1992-01-01 | 1992-01-01 |
+| [810.961](810.961%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%27une%20convention%20hospitali%C3%A8re%20avec%20le%20canton%20de%20B%C3%A2le-Ville.md) | Arrêté concernant la conclusion d'une convention hospitalière avec le canton de Bâle-Ville |  | 1996-07-01 | 1996-07-01 |
 | [810.962](810.962%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%27une%20convention%20avec%20le%20Centre%20b%C3%A2lois%20de%20r%C3%A9adaptation%E2%80%A6%20%28REHAB%29.md) | Arrêté concernant la conclusion d'une convention avec le Centre bâlois de réadaptation des personnes traumatisées médullaires et cérébro-lésées (REHAB) |  | 1994-01-01 | 1994-01-01 |
