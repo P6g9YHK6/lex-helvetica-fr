@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [641.61](641.61%20Loi%20sur%20l%27imposition%20des%20huiles%20min%C3%A9rales%20%28Limpmin%29.md) | Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin) | Limpmin | 1997-01-01 | 2002-01-01 ([RO 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
-| [641.611](641.611%20Ordonnance%20sur%20l%27imposition%20des%20huiles%20min%C3%A9rales%20%28Oimpmin%29.md) | Ordonnance du 20 novembre 1996 sur l'imposition des huiles minérales (Oimpmin) | Oimpmin | 1997-01-01 | 2002-01-01 ([RO 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
+| [641.611](641.611%20Ordonnance%20sur%20l%27imposition%20des%20huiles%20min%C3%A9rales%20%28Oimpmin%29.md) | Ordonnance du 20 novembre 1996 sur l'imposition des huiles minérales (Oimpmin) | Oimpmin | 1997-01-01 | 2002-08-01 ([RO 2002 2084](https://fedlex.data.admin.ch/eli/oc/2002/309)) |
 | [641.612](641.612%20Ordonnance%20sur%20les%20all%C3%A9gements%20fiscaux%20et%20l%E2%80%99int%C3%A9r%C3%AAt%20de%20retard%20pour%20l%E2%80%99imp%C3%B4t%20sur%20les%20huiles%20min%C3%A9rales.md) | Ordonnance sur les allégements fiscaux et l’intérêt de retard pour l’impôt sur les huiles minérales |  | 1997-01-01 | 2002-01-01 ([RO 2001 3383](https://fedlex.data.admin.ch/eli/oc/2001/507)) |
