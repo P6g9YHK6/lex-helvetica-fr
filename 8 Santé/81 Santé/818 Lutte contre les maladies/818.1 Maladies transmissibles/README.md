@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [818.101](818.101%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20les%20maladies%20transmissibles%20de%20l%27homme%20%28Loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20LEp%29.md) | Loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies) | LEp | 1974-07-01 | 2002-01-01 ([RO 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
+| [818.101.21](818.101.21%20Ordonnance%20sur%20la%20pr%C3%A9vention%20de%20la%20maladie%20de%20Creutzfeldt-Jakob%20lors%20des%20interventions%E2%80%A6%20%28OMCJ%29.md) | Ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ) | OMCJ | 2003-01-01 | 2003-01-01 ([RO 2002 3902](https://fedlex.data.admin.ch/eli/oc/2002/602)) |
 | [818.111](818.111%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20sur%20le%20contr%C3%B4le%20des%20transplants.md) | Arrêté fédéral du 22 mars 1996 sur le contrôle des transplants |  | 1996-08-01 | 2002-10-18 ([RO 2002 3335](https://fedlex.data.admin.ch/eli/oc/2002/499)) |
 | [818.111.3](818.111.3%20Ordonnance%20sur%20le%20contr%C3%B4le%20transplants.md) | Ordonnance du 26 juin 1996 sur le contrôle transplants |  | 1996-08-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.123.1](818.123.1%20Ordonnance%20sur%20les%20laboratoires%20de%20microbiologie%20et%20de%20s%C3%A9rologie.md) | Ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie |  | 1996-08-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
