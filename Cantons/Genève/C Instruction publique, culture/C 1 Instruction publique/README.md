@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [C 1 15.09](C%201%2015.09%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20travail%20social%20%28RRTS%29.md) | Règlement concernant la reconnaissance des diplômes des écoles supérieures de travail social | RRTS | 1997-07-01 | 1997-07-01 |
 | [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
 | [C 1 15.15](C%201%2015.15%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28RREM%29.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité | RREM | 1998-08-30 | 1998-08-30 |
+| [C 1 20](C%201%2020%20Loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28LBPE%29.md) | Loi sur les bourses et prêts d'études | LBPE | 2004-08-24 | 2004-08-24 |
 | [C 1 20.08](C%201%2020.08%20R%C3%A8glement%20concernant%20l%27exon%C3%A9ration%20partielle%20des%20%C3%A9colages%20aux%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20accr%C3%A9dit%C3%A9es%E2%80%A6%20%28REPEM%29.md) | Règlement concernant l'exonération partielle des écolages aux élèves des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre | REPEM | 2002-09-01 | 2002-09-01 |
 | [C 1 23](C%201%2023%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20%C3%A9cole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20romande%20%28CHETSR%29.md) | Convention intercantonale relative à la Haute école de théâtre de Suisse romande | CHETSR | 2004-08-01 | 2004-08-01 |
 | [C 1 23.0](C%201%2023.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28L-CHETSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande | L-CHETSR | 2004-08-01 | 2004-08-01 |
