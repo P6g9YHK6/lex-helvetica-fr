@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.274.181.362](0.274.181.362%20D%C3%A9claration%20avec%20l%27Allemagne%20concernant%20la%20simplification%20des%20relations%20en%20mati%C3%A8re%20d%27assistance%E2%80%A6%20%281910%29.md) | Déclaration du 30 avril 1910 entre la Suisse et l'Allemagne concernant la simplification des relations en matière d'assistance judiciaire |  | 1910-06-01 | 1910-06-01 ([RO 26 160](https://fedlex.data.admin.ch/eli/oc/26/164_160_160)) |
 | [0.274.181.364](0.274.181.364%20D%C3%A9claration%20avec%20l%27Empire%20allemand%20au%20sujet%20de%20la%20correspondance%20directe%20entre%20les%20autorit%C3%A9s%E2%80%A6%20%281899%29.md) | Déclaration du 8/28 novembre 1899 entre la Suisse et l'Empire allemand au sujet de la correspondance directe entre les autorités judiciaires et les autorités administratives des deux pays en ce qui concerne la propriété industrielle |  | 1900-01-01 | 1900-01-01 ([RO 17 568](https://fedlex.data.admin.ch/eli/oc/17/619_568_609)) |
 | [0.274.181.721](0.274.181.721%20D%C3%A9claration%20avec%20la%20Belgique%20concernant%20la%20transmission%20directe%20des%20actes%20judiciaires%2C%20etc%20%281900%29.md) | Déclaration du 29 novembre 1900 entre la Suisse et la Belgique concernant la transmission directe des actes judiciaires, etc. |  | 1900-11-29 | 1900-11-29 ([RO 18 271](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20Convention%20avec%20la%20Belgique%20sur%20l%27assistance%20judiciaire%20devant%20les%20tribunaux%20%28b%C3%A9n%C3%A9fice%20du%20pauvre%29.md) | Convention du 9 décembre 1886 entre la Suisse et la Belgique sur l'assistance judiciaire devant les tribunaux (bénéfice du pauvre) |  | 1886-12-30 | 1886-12-30 ([RO 9 336](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
