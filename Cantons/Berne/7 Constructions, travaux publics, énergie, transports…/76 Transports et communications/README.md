@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [763](763%20Funiculaires%20et%20t%C3%A9l%C3%A9skis/) | Funiculaires et téléskis | <details><summary>1 actes, voir le contenu</summary>📄 <a href="763%20Funiculaires%20et%20t%C3%A9l%C3%A9skis/763.1-1%20Concordat%20concernant%20les%20installations%20de%20transport%20par%20c%C3%A2bles%20et%20skilifts%20sans%20concession%20f%C3%A9d%C3%A9rale.md">763.1-1</a> Concordat concernant les installations de transport par câbles et skilifts sans concession fédérale</details> |
-| [767](767%20Navigation/) | Navigation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="767%20Navigation/767.4%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20l%27article%2062%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20des%20bateaux.md">767.4</a> Ordonnance concernant l&#x27;exécution de l&#x27;article 62 de la loi fédérale du 28 septembre 1923 sur le registre des bateaux</details> |
+| [767](767%20Navigation/) | Navigation | <details><summary>2 actes, voir le contenu</summary>📄 <a href="767%20Navigation/767.2%20D%C3%A9cret%20sur%20l%27imposition%20des%20bateaux%20%28DIB%29.md">767.2</a> Décret sur l&#x27;imposition des bateaux<br>📄 <a href="767%20Navigation/767.4%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20l%27article%2062%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20des%20bateaux.md">767.4</a> Ordonnance concernant l&#x27;exécution de l&#x27;article 62 de la loi fédérale du 28 septembre 1923 sur le registre des bateaux</details> |
