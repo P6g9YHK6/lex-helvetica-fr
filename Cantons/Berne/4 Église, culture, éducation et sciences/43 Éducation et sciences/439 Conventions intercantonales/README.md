@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [439.19](439.19%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20relatif%20%C3%A0%20la%20conclusion%20de%20la%20Convention%20intercantonale%20concernant%E2%80%A6.md) | Arrêté du Conseil-exécutif relatif à la conclusion de la Convention intercantonale concernant l'Ecole romande de psychomotricité |  | 1995-08-01 | 1995-08-01 |
 | [439.20](439.20%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%27Accord%20intercantonal%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à l'Accord intercantonal universitaire du 20 février 1997 |  | 1998-01-01 | 1998-01-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
+| [439.20-1](439.20-1%20Accord%20intercantonal%20universitaire%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal universitaire | accord intercantonal universitaire, AIU | 1998-01-01 | 1998-01-01 |
