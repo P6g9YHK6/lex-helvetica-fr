@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [422.12](422.12%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20%C3%A0%20l%E2%80%99Ecole%20technique%20de%20la%20construction%20%28ETC%29.md) | Règlement concernant les études à l’Ecole technique de la construction (ETC) |  | 1996-07-01 | 1996-07-01 |
+| [422.12](422.12%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20%C3%A0%20l%E2%80%99Ecole%20technique%20de%20la%20construction%20%28ETC%29.md) | Règlement concernant les études à l’Ecole technique de la construction (ETC) |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
