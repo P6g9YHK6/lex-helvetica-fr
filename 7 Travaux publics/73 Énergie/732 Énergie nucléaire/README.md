@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [732.0](732.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27utilisation%20pacifique%20de%20l%27%C3%A9nergie%20atomique%20%28Loi%20sur%20l%27%C3%A9nergie%20atomique%2C%20LEA%29.md) | Loi fédérale du 23 décembre 1959 sur l'utilisation pacifique de l'énergie atomique (Loi sur l'énergie atomique, LEA) | LEA | 1960-07-01 | 2004-08-01 ([RO 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
-| [732.01](732.01%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20loi%20sur%20l%27%C3%A9nergie%20atomique.md) | Arrêté fédéral du 6 octobre 1978 concernant la loi sur l'énergie atomique |  | 1979-07-01 | 2001-01-01 ([RO 2001 283](https://fedlex.data.admin.ch/eli/oc/2001/57)) |
 | [732.013](732.013%20Ordonnance%20concernant%20le%20fonds%20pour%20la%20d%C3%A9saffectation%20d%27installations%20nucl%C3%A9aires%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 5 décembre 1983 concernant le fonds pour la désaffectation d'installations nucléaires (Ordonnance sur le fonds de désaffectation, ODIN) | ODIN | 1984-01-01 | 2001-01-01 ([RO 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.013.3](732.013.3%20R%C3%A8glement%20du%20DETEC%20sur%20le%20fonds%20pour%20la%20d%C3%A9saffectation%20d%27installations%20nucl%C3%A9aires.md) | Règlement du DETEC du 21 février 1985 sur le fonds pour la désaffectation d'installations nucléaires |  | 1984-01-01 | 2004-01-01 ([RO 1985 586](https://fedlex.data.admin.ch/eli/oc/1985/586_586_586)) |
 | [732.014](732.014%20Ordonnance%20sur%20le%20Fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20provenant%20des%20centrales%20nucl%C3%A9aires%E2%80%A6.md) | Ordonnance du 6 mars 2000 sur le Fonds de gestion des déchets radioactifs provenant des centrales nucléaires (Ordonnance sur le fonds de gestion, OFGes) | OFGes | 2000-04-01 | 2001-01-01 ([RO 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
