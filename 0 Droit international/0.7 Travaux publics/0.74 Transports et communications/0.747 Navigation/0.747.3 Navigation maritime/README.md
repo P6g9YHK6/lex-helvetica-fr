@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.747.305.91](0.747.305.91%20Convention%20portant%20cr%C3%A9ation%20de%20l%27organisation%20maritime%20internationale%20%281948%29.md) | Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes) |  | 1958-03-17 | 2002-11-07 ([RO 2004 3291](https://fedlex.data.admin.ch/eli/oc/2004/422)) |
+| [0.747.305.91](0.747.305.91%20Convention%20portant%20cr%C3%A9ation%20de%20l%27organisation%20maritime%20internationale%20%281948%29.md) | Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes) |  | 1958-03-17 | 2003-08-27 ([RO 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
 | [0.747.363.321](0.747.363.321%20Convention%20sur%20le%20r%C3%A8glement%20international%20de%201972%20pour%20pr%C3%A9venir%E2%80%A6%20%28avec%20r%C3%A8glement%20et%20annexes%29.md) | Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes) |  | 1977-07-15 | 1995-11-04 ([RO 2012 6273](https://fedlex.data.admin.ch/eli/oc/2012/740)) |
 | [0.747.396.54](0.747.396.54%20Accord%20avec%20le%20Portugal%20concernant%20le%20traitement%20des%20entreprises%20de%20navigation%20%281958%29.md) | Accord du 10 mai 1958 entre la Suisse et le Portugal concernant le traitement des entreprises de navigation |  | 1958-07-30 | 1958-07-30 ([RO 1958 781](https://fedlex.data.admin.ch/eli/oc/1958/751_781_785)) |
