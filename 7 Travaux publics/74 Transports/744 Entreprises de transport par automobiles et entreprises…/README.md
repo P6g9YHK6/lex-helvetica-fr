@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [744.1](744.1%20Entreprises%20de%20transport%20par%20automobiles/) | Entreprises de transport par automobiles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="744.1%20Entreprises%20de%20transport%20par%20automobiles/744.11%20Ordonnance%20sur%20les%20concessions%20pour%20le%20transport%20des%20voyageurs%20%28OCTV%29.md">744.11</a> Ordonnance du 25 novembre 1998 sur les concessions pour le transport des voyageurs (OCTV)</details> |
+| [744.2](744.2%20Entreprises%20de%20trolleybus/) | Entreprises de trolleybus | <details><summary>1 actes, voir le contenu</summary>📄 <a href="744.2%20Entreprises%20de%20trolleybus/744.211%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20entreprises%20de%20trolleybus%20%28Ordonnance%20sur%20les%20trolleybus%29.md">744.211</a> Ordonnance d&#x27;exécution du 6 juillet 1951 de la loi sur les entreprises de  trolleybus (Ordonnance sur les trolleybus)</details> |
