@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Domaines
 
@@ -19,6 +19,7 @@
 | [0.974.10](0.974.10%20Accord%20avec%20l%27Organisation%20des%20Nations%20Unies%20pour%20l%27alimentation%20et%20l%27agriculture%20relatif%20%C3%A0%20leur%E2%80%A6%20%281973%29.md) | Accord du 29 octobre 1973 entre le Conseil fédéral suisse et l'Organisation des Nations Unies pour l'alimentation et l'agriculture relatif à leur coopération pour l'octroi d'assistance aux pays en voie de développement |  | 1973-10-29 | 1973-10-29 ([RO 1974 185](https://fedlex.data.admin.ch/eli/oc/1974/185_185_185)) |
 | [0.974.19](0.974.19%20Statuts%20du%20Secr%C3%A9tariat%20international%20du%20service%20volontaire%20%28ISVS%29.md) | Statuts du Secrétariat international du service volontaire (ISVS), du 19 février 1965 |  | 1968-06-01 | 1968-06-01 ([RO 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.216.7](0.974.216.7%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20Populaire%20du%20Bangladesh%20%281976%29.md) | Accord de coopération technique du 7 avril 1976 entre la Confédération Suisse et la République Populaire du Bangladesh |  | 1976-04-07 | 1976-04-07 ([RO 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
+| [0.974.217.4](0.974.217.4%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20populaire%20du%20B%C3%A9nin%20%281981%29.md) | Accord de coopération technique du 23 janvier 1981 entre la Confédération suisse et la République populaire du Bénin |  | 1981-01-23 | 1981-01-23 ([RO 1981 252](https://fedlex.data.admin.ch/eli/oc/1981/252_252_252)) |
 | [0.974.218.9](0.974.218.9%20Accord%20de%20Coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20de%20Bolivie%20%281973%29.md) | Accord de Coopération technique et scientifique du 30 novembre 1973 entre la Confédération suisse et la République de Bolivie |  | 1975-09-15 | 1975-09-15 ([RO 1975 2448](https://fedlex.data.admin.ch/eli/oc/1975/2448_2448_2448)) |
 | [0.974.219.8](0.974.219.8%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20F%C3%A9d%C3%A9rative%20du%20Br%C3%A9sil%20%281968%29.md) | Accord de coopération technique et scientifique du 26 avril 1968 entre la Confédération suisse et la République Fédérative du Brésil |  | 1969-08-26 | 1969-08-26 ([RO 1969 1101](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.224.5](0.974.224.5%20Accord-cadre%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20la%20R%C3%A9publique%20du%20Chili%20%281968%29.md) | Accord-cadre de coopération scientifique et technique du 5 décembre 1968 entre la Confédération suisse et la République du Chili |  | 1969-10-02 | 1969-10-02 ([RO 1969 1111](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
