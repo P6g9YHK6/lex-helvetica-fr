@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [0.832.31](0.832.31%20Pr%C3%A9vention%20des%20accidents%20professionnels/) | Prévention des accidents professionnels | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.832.31%20Pr%C3%A9vention%20des%20accidents%20professionnels/0.832.311.18%20Convention%20no%2027%20concernant%20l%27indication%20du%20poids%20sur%20les%20gros%20colis%20transport%C3%A9s%20par%20bateau%20%281929%29.md">0.832.311.18</a> Convention n&lt;sup&gt;o&lt;/sup&gt; 27 du 21 juin 1929 concernant l&#x27;indication du poids sur les gros colis transportés par bateau</details> |
+| [0.832.32](0.832.32%20Pr%C3%A9vention%20des%20maladies%20professionnelles/) | Prévention des maladies professionnelles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.832.32%20Pr%C3%A9vention%20des%20maladies%20professionnelles/0.832.326%20Convention%20no%20136%20concernant%20la%20protection%20contre%20les%20risques%20d%27intoxication%20dus%20au%20benz%C3%A8ne%20%281971%29.md">0.832.326</a> Convention n&lt;sup&gt;o&lt;/sup&gt; 136 du 23 juin 1971 concernant la protection contre les risques d&#x27;intoxication dus au benzène</details> |
