@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Domaines
 
@@ -49,6 +49,7 @@
 | [439.31](439.31%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20de%20collaboration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
 | [439.321](439.321%20Ordonnance%20concernant%20la%20d%C3%A9signation%20de%20l%27instance%20cantonale%20de%20recours%20pour%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28HES-S2%29.md) | Ordonnance concernant la désignation de l'instance cantonale de recours pour la Haute école spécialisée de Suisse romande santé-social (HES-S2) |  | 2003-10-01 | 2003-10-01 |
 | [439.33](439.33%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à la convention intercantonale du 27 septembre 2001 relative à la production de l'information sur les études et les professions |  | 2003-04-01 | 2003-04-01 |
+| [439.35](439.35%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20convention%20relative%20%C3%A0%20l%27%C3%A9change%20linguistique%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant la convention relative à l'échange linguistique des élèves des régions du Pays-d'Enhaut et Haut-Simmental et Gessenay |  | 2004-08-01 | 2004-08-01 |
 | [439.12-1](439.12-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20l%27Ecole%20secondaire%E2%80%A6.md) | Convention entre le canton de Berne et la République et Canton du Jura concernant l'Ecole secondaire de La Courtine sise à Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
 | [439.20-1](439.20-1%20Accord%20intercantonal%20sur%20les%20contributions%20aux%20co%C3%BBts%E2%80%A6%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires | accord intercantonal universitaire, AIU | 1998-01-01 | 1998-01-01 |
