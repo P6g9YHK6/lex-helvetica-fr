@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.975.229.4](0.975.229.4%20Accord%20avec%20la%20R%C3%A9publique%20de%20Cuba%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%281996%29.md) | Accord du 28 juin 1996 entre la Confédération suisse et la République de Cuba concernant la promotion et la protection réciproques des investissements |  | 1997-11-07 | 1997-11-07 ([RO 1999 2135](https://fedlex.data.admin.ch/eli/oc/1999/333)) |
 | [0.975.232.3](0.975.232.3%20Accord%20avec%20la%20R%C3%A9publique%20d%27El%20Salvador%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 8 décembre 1994 entre la Confédération suisse et la République d'El Salvador concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1996-09-16 | 1996-09-16 ([RO 1998 2647](https://fedlex.data.admin.ch/eli/oc/1998/2647_2647_2647)) |
 | [0.975.233.4](0.975.233.4%20Accord%20avec%20la%20R%C3%A9publique%20d%27Estonie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281992%29.md) | Accord du 21 décembre 1992 entre la Confédération suisse et la  République d'Estonie concernant la promotion et la  protection réciproque des investissements |  | 1993-08-18 | 1993-08-18 ([RO 1996 1787](https://fedlex.data.admin.ch/eli/oc/1996/1787_1787_1787)) |
+| [0.975.234.1](0.975.234.1%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20et%20d%C3%A9mocratique%20d%27%C3%89thiopie%20concernant%20la%20promotion%E2%80%A6%20%281998%29.md) | Accord du 26 juin 1998 entre la Confédération suisse et la République fédérale et démocratique d'Éthiopie concernant la promotion et la protection réciproque des investissements |  | 1998-12-07 | 1998-12-07 ([RO 2001 1967](https://fedlex.data.admin.ch/eli/oc/2001/297)) |
 | [0.975.235.8](0.975.235.8%20Accord%20avec%20la%20R%C3%A9publique%20de%20Gambie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281993%29.md) | Accord du 22 novembre 1993 entre la Confédération suisse et la République de Gambie concernant la promotion et la protection réciproque des investissements |  | 1994-03-30 | 1994-03-30 ([RO 1999 2173](https://fedlex.data.admin.ch/eli/oc/1999/343)) |
 | [0.975.236.3](0.975.236.3%20Accord%20avec%20la%20R%C3%A9publique%20du%20Ghana%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 8 octobre 1991 entre la Confédération suisse et la République du Ghana concernant la promotion et la protection réciproque des investissements |  | 1993-06-16 | 1993-06-16 ([RO 1999 1640](https://fedlex.data.admin.ch/eli/oc/1999/249)) |
 | [0.975.241.4](0.975.241.4%20Accord%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%20des%20investissements%20avec%E2%80%A6%20%281993%29.md) | Accord du 14 octobre 1993 concernant la promotion et la protection réciproque des investissements entre la Confédération suisse et la République du Honduras |  | 1998-08-31 | 1998-08-31 ([RO 2004 4117](https://fedlex.data.admin.ch/eli/oc/2004/605)) |
