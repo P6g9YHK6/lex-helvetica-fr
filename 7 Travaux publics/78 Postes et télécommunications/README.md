@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [784](784%20T%C3%A9l%C3%A9communications/) | Télécommunications | <details><summary>12 actes, voir le contenu</summary>📂 <a href="784%20T%C3%A9l%C3%A9communications/784.1%20Services%20de%20t%C3%A9l%C3%A9communication/">784.1</a> Services de télécommunication (12)</details> |
+| [784](784%20T%C3%A9l%C3%A9communications/) | Télécommunications | <details><summary>13 actes, voir le contenu</summary>📂 <a href="784%20T%C3%A9l%C3%A9communications/784.1%20Services%20de%20t%C3%A9l%C3%A9communication/">784.1</a> Services de télécommunication (13)</details> |
