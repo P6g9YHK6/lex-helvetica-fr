@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [810.016](810.016%20Arr%C3%AAt%C3%A9%20portant%20constitution%20du%20fonds%20de%20promotion%20de%20la%20sant%C3%A9.md) | Arrêté portant constitution du fonds de promotion de la santé |  | 1993-10-12 | 1993-10-12 |
 | [810.019.1](810.019.1%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20Fondation%20suisse%20pour%20la%20promotion%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à la Fondation suisse pour la promotion de la santé |  | 1989-11-23 | 1989-11-23 |
 | [810.019.2](810.019.2%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20pass%C3%A9e%20avec%20la%20Ligue%20jurassienne%20contre%20les%20toxicomanies.md) | Arrêté portant approbation de la convention passée avec la Ligue jurassienne contre les toxicomanies |  | 1990-04-26 | 1990-04-26 |
 | [810.111.6](810.111.6%20Ordonnance%20concernant%20la%20gestion%20financi%C3%A8re%20des%20h%C3%B4pitaux%20subventionn%C3%A9s%20par%20I%27Etat.md) | Ordonnance concernant la gestion financière des hôpitaux subventionnés par I'Etat |  | 1981-07-01 | 1981-07-01 |
