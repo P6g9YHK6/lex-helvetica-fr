@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [165.206](165.206%20R%C3%A8glement%20concernant%20les%20attributions%20des%20pr%C3%A9sidents%20et%20pr%C3%A9sidentes%E2%80%A6%20%28Obersimmental%20-%20Gessenay%29.md) | Règlement concernant les attributions des présidents et présidentes du tribunal des arrondissements judiciaires VI (Signau - Trachselwald), IX (Schwarzenburg - Seftigen), XI (Interlaken - Oberhasli), XII (Frutigen - Niedersimmental) et XIII (Obersimmental - Gessenay) |  | 1997-01-01 | 1999-06-01 |
 | [165.208](165.208%20R%C3%A8glement%20concernant%20les%20attributions%20des%20pr%C3%A9sidents%20et%20pr%C3%A9sidentes%20du%20tribunal%E2%80%A6%20%28Berne%20-%20Laupen%29.md) | Règlement concernant les attributions des présidents et présidentes du tribunal d'arrondissement judiciaire VIII (Berne - Laupen) |  | 2003-01-01 | 2003-01-01 |
 | [165.215](165.215%20R%C3%A8glement%20concernant%20les%20attributions%20des%20pr%C3%A9sidents%20et%20pr%C3%A9sidentes%20du%20tribunal%20des%20mineurs%E2%80%A6.md) | Règlement concernant les attributions des présidents et présidentes du tribunal des mineurs de l'arrondissement judiciaire Berne-Mittelland |  | 1999-01-01 | 1999-01-01 |
+| [165.301](165.301%20Ordonnance%20sur%20les%20m%C3%A9decins%20d%27arrondissement.md) | Ordonnance sur les médecins d'arrondissement |  | 2004-09-01 | 2004-09-01 |
