@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
+![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [439.4](439.4%20Hautes%20%C3%A9coles%20d%27agronomie/) | Hautes écoles d'agronomie | <details><summary>1 actes, voir le contenu</summary>📄 <a href="439.4%20Hautes%20%C3%A9coles%20d%27agronomie/439.41%20Loi%20concernant%20les%20hautes%20%C3%A9coles%20d%E2%80%99agronomie%20%28LCHEA%29.md">439.41</a> Loi concernant les hautes écoles d’agronomie</details> |
 
 ## Actes
 
