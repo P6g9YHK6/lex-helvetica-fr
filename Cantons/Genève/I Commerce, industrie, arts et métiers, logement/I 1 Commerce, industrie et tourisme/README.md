@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -10,10 +10,13 @@
 |---|---|---|---|---|
 | [I 1 10](I%201%2010%20Loi%20sur%20la%20concurrence%20d%C3%A9loyale%2C%20les%20liquidations%20et%20op%C3%A9rations%20analogues%E2%80%A6%20%28LCDIPJ%29.md) | Loi sur la concurrence déloyale, les liquidations et opérations analogues et sur les jeux-concours publicitaires | LCDIPJ | 2000-01-01 | 2000-01-01 |
 | [I 1 10.07](I%201%2010.07%20R%C3%A8glement%20fixant%20un%20%C3%A9molument%20pour%20toute%20autorisation%20de%20liquidation%20totale%20ou%20partielle%E2%80%A6.md) | Règlement fixant un émolument pour toute autorisation de liquidation totale ou partielle ou d'opérations analogues |  | 1975-12-25 | 1975-12-25 |
+| [I 1 15.04](I%201%2015.04%20R%C3%A8glement%20sur%20le%20service%20de%20m%C3%A9trologie%20de%20l%27office%20cantonal%20de%20l%27inspection%20du%20commerce%20%28RaLM%C3%A9tr%29.md) | Règlement sur le service de métrologie de l'office cantonal de l'inspection du commerce | RaLMétr | 2002-02-14 | 2002-02-14 |
+| [I 1 15.08](I%201%2015.08%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20%C3%A0%20percevoir%20par%20le%20service%20de%20m%C3%A9trologie%20de%20l%27office%20cantonal%E2%80%A6.md) | Règlement fixant les émoluments à percevoir par le service de métrologie de l'office cantonal de l'inspection du commerce |  | 2002-02-14 | 2002-02-14 |
 | [I 1 20.03](I%201%2020.03%20R%C3%A8glement%20sur%20la%20vente%20et%20la%20livraison%20des%20combustibles%20au%20poids.md) | Règlement sur la vente et la livraison des combustibles au poids |  | 1994-01-01 | 1994-01-01 |
 | [I 1 25](I%201%2025%20Loi%20sur%20le%20contr%C3%B4le%20facultatif%20des%20montres%20%28LCFM%29.md) | Loi sur le contrôle facultatif des montres | LCFM | 1959-10-23 | 1959-10-23 |
 | [I 1 25.08](I%201%2025.08%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20facultatif%20des%20montres%20de%20Gen%C3%A8ve%20%28RCFM%29.md) | Règlement sur le contrôle facultatif des montres de Genève | RCFM | 1994-01-06 | 1994-01-06 |
 | [I 1 30](I%201%2030%20Loi%20concernant%20la%20poursuite%20et%20le%20jugement%20des%20infractions%20commises%20apr%C3%A8s%20le%2031%20d%C3%A9cembre%201956%E2%80%A6.md) | Loi concernant la poursuite et le jugement des infractions commises après le 31 décembre 1956 en matière de contrôle des prix |  | 1960-05-06 | 1960-05-06 |
+| [I 1 30.03](I%201%2030.03%20R%C3%A8glement%20concernant%20l%27indication%20des%20prix%20et%20la%20m%C3%A9trologie%20%28RPrix%29.md) | Règlement concernant l'indication des prix et la métrologie | RPrix | 2002-02-14 | 2002-02-14 |
 | [I 1 40.04](I%201%2040.04%20R%C3%A8glement%20sur%20la%20r%C3%A9gale%20des%20march%C3%A9s.md) | Règlement sur la régale des marchés |  | 1973-07-01 | 1973-07-01 |
 | [I 1 40.08](I%201%2040.08%20R%C3%A8glement%20relatif%20%C3%A0%20la%20livraison%20et%20%C3%A0%20la%20vente%20des%20fruits%20et%20l%C3%A9gumes%20sur%20les%20march%C3%A9s%20publics.md) | Règlement relatif à la livraison et à la vente des fruits et légumes sur les marchés publics |  | 1959-04-01 | 1959-04-01 |
 | [I 1 50](I%201%2050%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28CISel%29.md) | Convention intercantonale sur la vente du sel en Suisse | CISel | 1975-10-01 | 1975-10-01 |
