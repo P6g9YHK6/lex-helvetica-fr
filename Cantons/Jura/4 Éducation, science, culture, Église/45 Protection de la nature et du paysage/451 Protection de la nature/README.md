@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [451.113](451.113%20Arr%C3%AAt%C3%A9%20instituant%20une%20commission%20pour%20la%20protection%20de%20la%20nature.md) | Arrêté instituant une commission pour la protection de la nature |  | 1983-01-18 | 1983-01-18 |
 | [451.311](451.311%20Arr%C3%AAt%C3%A9%20mettant%20le%20Doubs%20et%20ses%20environs%20imm%C3%A9diats%20situ%C3%A9s%20en%20territoire%20jurassien%20sous%20la%20protection%E2%80%A6.md) | Arrêté mettant le Doubs et ses environs immédiats situés en territoire jurassien sous la protection de I’Etat |  | 1980-02-05 | 1980-02-05 |
 | [451.321](451.321%20Arr%C3%AAt%C3%A9%20mettant%20l%E2%80%99%C3%A9tang%20de%20Bolleman%20et%20ses%20environs%20imm%C3%A9diats%20sous%20la%20protection%20de%20I%E2%80%99Etat.md) | Arrêté mettant l’étang de Bolleman et ses environs immédiats sous la protection de I’Etat |  | 1980-02-05 | 1980-02-05 |
 | [451.322](451.322%20Arr%C3%AAt%C3%A9%20mettant%20l%E2%80%99%C3%A9tang%20de%20la%20Gru%C3%A8re%20et%20ses%20environs%20imm%C3%A9diats%20sous%20la%20protection%20de%20I%E2%80%99Etat.md) | Arrêté mettant l’étang de la Gruère et ses environs immédiats sous la protection de I’Etat |  | 1980-02-05 | 1980-02-05 |
