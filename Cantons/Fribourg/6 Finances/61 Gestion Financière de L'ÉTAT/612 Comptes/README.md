@@ -1,0 +1,11 @@
+# 📂 FR 612: Comptes
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [612.81](612.81%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20v%C3%A9rification%20des%20comptes%20des%20institutions%20de%20droit%20public.md) | Arrêté relatif à la vérification des comptes des institutions de droit public |  | 1924-01-22 | 1924-01-22 ([FR BL/AGS 1924 f 7 / d 7](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11365/pdf_file)) |
