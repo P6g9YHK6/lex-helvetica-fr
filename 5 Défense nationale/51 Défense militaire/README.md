@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [510](510%20Organisation%20et%20administration%20militaires/) | Organisation et administration militaires | <details><summary>3 actes, voir le contenu</summary>📂 <a href="510%20Organisation%20et%20administration%20militaires/510.3%20Administration%20de%20l%27arm%C3%A9e/">510.3</a> Administration de l&#x27;armée (1)<br>📂 <a href="510%20Organisation%20et%20administration%20militaires/510.4%20Administration%20militaire/">510.4</a> Administration militaire (2)</details> |
-| [513](513%20Organisation%20de%20l%27arm%C3%A9e/) | Organisation de l'armée | <details><summary>3 actes, voir le contenu</summary>📂 <a href="513%20Organisation%20de%20l%27arm%C3%A9e/513.5%20Service%20de%20la%20Croix-Rouge/">513.5</a> Service de la Croix-Rouge (1)<br>📂 <a href="513%20Organisation%20de%20l%27arm%C3%A9e/513.7%20Recours%20%C3%A0%20la%20troupe%20dans%20des%20actions%20civiles/">513.7</a> Recours à la troupe dans des actions civiles (2)</details> |
+| [513](513%20Organisation%20de%20l%27arm%C3%A9e/) | Organisation de l'armée | <details><summary>4 actes, voir le contenu</summary>📂 <a href="513%20Organisation%20de%20l%27arm%C3%A9e/513.5%20Service%20de%20la%20Croix-Rouge/">513.5</a> Service de la Croix-Rouge (1)<br>📂 <a href="513%20Organisation%20de%20l%27arm%C3%A9e/513.7%20Recours%20%C3%A0%20la%20troupe%20dans%20des%20actions%20civiles/">513.7</a> Recours à la troupe dans des actions civiles (3)</details> |
 | [518](518%20Protection%20des%20victimes%20de%20la%20guerre/) | Protection des victimes de la guerre | <details><summary>2 actes, voir le contenu</summary>📄 <a href="518%20Protection%20des%20victimes%20de%20la%20guerre/518.0%20Arr%C3%AAt%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral%20concernant%20l%27application%20des%20conventions%20de%20Gen%C3%A8ve%20dans%20l%27arm%C3%A9e.md">518.0</a> Arrêté du Conseil fédéral du 29 août 1952 concernant l&#x27;application des conventions de Genève dans l&#x27;armée<br>📄 <a href="518%20Protection%20des%20victimes%20de%20la%20guerre/518.52%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20les%20Protocoles%20additionnels%20aux%20conventions%20de%20Gen%C3%A8ve.md">518.52</a> Arrêté fédéral du 9 octobre 1981 concernant les Protocoles additionnels aux conventions de Genève</details> |
