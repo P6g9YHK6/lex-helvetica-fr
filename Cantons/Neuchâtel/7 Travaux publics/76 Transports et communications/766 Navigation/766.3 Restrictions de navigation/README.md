@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [766.38](766.38%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20%C3%A0%20l%27ouest%20du%20m%C3%B4le%20de%20Pr%C3%A9fargier%2C%20territoire%20de%20la%20commune%E2%80%A6.md) | Arrêté interdisant la navigation à l'ouest du môle de Préfargier, territoire de la commune de Marin-Epagnier |  | 1991-05-21 | 1991-05-21 |
 | [766.380](766.380%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20la%20Plage%20de%20Boudry%2C%20territoire%20de%20la%20ville%20et%20commune%E2%80%A6.md) | Arrêté interdisant la navigation devant la Plage de Boudry, territoire de la ville et commune de Boudry |  | 1992-05-04 | 1992-05-04 |
 | [766.381](766.381%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20la%20Plage%20de%20la%20Pointe%20du%20Grain%2C%20territoire%20de%20la%20commune%E2%80%A6.md) | Arrêté interdisant la navigation devant la Plage de la Pointe du Grain, territoire de la commune de Bevaix |  | 1992-05-04 | 1992-05-04 |
+| [766.382](766.382%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20la%20navigation%20devant%20les%20nouvelles%20rives%2C%20territoire%20de%20la%20commune%20de%20Saint-Blaise.md) | Arrêté réglant la navigation devant les nouvelles rives, territoire de la commune de Saint-Blaise |  | 1992-07-01 | 1992-07-01 |
