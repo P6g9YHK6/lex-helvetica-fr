@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Domaines
 
@@ -13,5 +13,5 @@
 | [410.3](410.3%20Plans%20d%27%C3%A9tudes/) | Plans d'études - Expériences pédagogiques | <details><summary>5 actes, voir le contenu</summary>📂 <a href="410.3%20Plans%20d%27%C3%A9tudes/410.31%20Plan%20d%27%C3%A9tudes/">410.31</a> Plan d&#x27;études (4)<br>📂 <a href="410.3%20Plans%20d%27%C3%A9tudes/410.35%20Exp%C3%A9riences%20p%C3%A9dagogiques/">410.35</a> Expériences pédagogiques (1)</details> |
 | [410.4](410.4%20Corps%20enseignant/) | Corps enseignant | <details><summary>4 actes, voir le contenu</summary>📂 <a href="410.4%20Corps%20enseignant/410.42%20Statut/">410.42</a> Statut (4)</details> |
 | [410.5](410.5%20%C3%89l%C3%A8ves/) | Élèves | <details><summary>6 actes, voir le contenu</summary>📂 <a href="410.5%20%C3%89l%C3%A8ves/410.51%20Admission/">410.51</a> Admission – Avancement – Doublement volontaire – Promotion – Libération (4)<br>📂 <a href="410.5%20%C3%89l%C3%A8ves/410.54%20%C3%89ducation%20routi%C3%A8re/">410.54</a> Éducation routière (1)<br>📂 <a href="410.5%20%C3%89l%C3%A8ves/410.56%20Vacances/">410.56</a> Vacances (1)</details> |
-| [410.6](410.6%20Contributions/) | Contributions - Ecolages | <details><summary>1 actes, voir le contenu</summary>📄 <a href="410.6%20Contributions/410.610.3%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9colages%20propres%20aux%20classes%20pour%20sportifs%20et%20artistes%20de%20l%27Ecole%20sup%C3%A9rieure%E2%80%A6.md">410.610.3</a> Arrêté concernant les écolages propres aux classes pour sportifs et artistes de l&#x27;Ecole supérieure de commerce de Neuchâtel</details> |
+| [410.6](410.6%20Contributions/) | Contributions - Ecolages | <details><summary>2 actes, voir le contenu</summary>📄 <a href="410.6%20Contributions/410.610.3%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9colages%20propres%20aux%20classes%20pour%20sportifs%20et%20artistes%20de%20l%27Ecole%20sup%C3%A9rieure%E2%80%A6.md">410.610.3</a> Arrêté concernant les écolages propres aux classes pour sportifs et artistes de l&#x27;Ecole supérieure de commerce de Neuchâtel<br>📄 <a href="410.6%20Contributions/410.612%20Arr%C3%AAt%C3%A9%20concernant%20le%20remboursement%20des%20contributions%20communales%20en%20mati%C3%A8re%20d%27enseignement.md">410.612</a> Arrêté concernant le remboursement des contributions communales en matière d&#x27;enseignement</details> |
 | [410.8](410.8%20Aide%20%C3%A0%20la%20jeunesse/) | Aide à la jeunesse | <details><summary>5 actes, voir le contenu</summary>📂 <a href="410.8%20Aide%20%C3%A0%20la%20jeunesse/410.81%20Orientation%20scolaire%20et%20professionnelle/">410.81</a> Orientation scolaire et professionnelle (2)<br>📂 <a href="410.8%20Aide%20%C3%A0%20la%20jeunesse/410.83%20Office%20m%C3%A9dico-p%C3%A9dagogique/">410.83</a> Office médico-pédagogique (1)<br>📂 <a href="410.8%20Aide%20%C3%A0%20la%20jeunesse/410.86%20M%C3%A9decine%20scolaire/">410.86</a> Médecine scolaire (2)</details> |
