@@ -1,0 +1,11 @@
+# 📂 NE 74: Énergie
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [740](740%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="740%20Dispositions%20g%C3%A9n%C3%A9rales/740.2%20Arr%C3%AAt%C3%A9%20concernant%20la%20cr%C3%A9ation%20du%20service%20cantonal%20de%20l%27%C3%A9nergie.md">740.2</a> Arrêté concernant la création du service cantonal de l&#x27;énergie</details> |
