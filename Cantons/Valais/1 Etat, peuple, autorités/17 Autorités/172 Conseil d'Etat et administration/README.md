@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais |  | 1999-01-01 | 1999-01-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 1999-07-01 |
+| [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2001-01-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |
