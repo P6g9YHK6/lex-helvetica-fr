@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 99](https://img.shields.io/badge/Actes-99-A3261F)
+![Actes: 100](https://img.shields.io/badge/Actes-100-A3261F)
 
 ## Actes
 
@@ -59,6 +59,7 @@
 | [0.748.127.195.492](0.748.127.195.492%20Accord%20avec%20le%20Maroc%20relatif%20aux%20transports%20a%C3%A9riens%20non%20r%C3%A9guliers%20%281962%29.md) | Accord du 5 juillet 1962 entre la Suisse et le Maroc relatif aux transports aériens non réguliers |  | 1964-03-19 | 1964-03-19 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.54](0.748.127.195.54%20Accord%20avec%20Maurice%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281979%29.md) | Accord du 14 novembre 1979 entre la Confédération suisse et Maurice relatif au trafic aérien de lignes (avec annexe) |  | 1981-12-23 | 1997-09-11 ([RO 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.195.58](0.748.127.195.58%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20de%20Mauritanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281979%29.md) | Accord du 13 mars 1979 entre la Confédération suisse et la République islamique de Mauritanie relatif au trafic aérien de lignes (avec annexe) |  | 1980-04-10 | 1980-04-10 ([RO 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
+| [0.748.127.195.75](0.748.127.195.75%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Gouvernement%20de%20l%27Union%20de%20Birmanie%20%281960%29.md) | Accord du 31 octobre 1960 relatif aux transports aériens entre le Conseil fédéral suisse et le Gouvernement de l'Union de Birmanie (avec annexe) |  | 1962-08-20 | 1998-06-05 ([RO 1961 899](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.195.94](0.748.127.195.94%20Accord%20bilat%C3%A9ral%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20du%20Nigeria%20relatif%20aux%20services%20a%C3%A9riens%20%281980%29.md) | Accord bilatéral du 12 septembre 1980 entre la Confédération suisse et la République fédérale du Nigeria relatif aux services aériens (avec annexe) |  | 1981-11-19 | 1981-11-19 ([RO 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.195.98](0.748.127.195.98%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20Norv%C3%A8ge%20%281954%29.md) | Accord du 30 décembre 1954 relatif aux services aériens entre la Suisse et la Norvège |  | 1957-04-04 | 1997-02-12 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.196.16](0.748.127.196.16%20Accord%20avec%20le%20Sultanat%20d%27Oman%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281986%29.md) | Accord du 27 septembre 1986 entre la Confédération suisse et le Sultanat d'Oman relatif au trafic aérien de lignes (avec annexe) |  | 1993-02-04 | 1993-02-04 ([RO 1993 1930](https://fedlex.data.admin.ch/eli/oc/1993/1930_1930_1930)) |
