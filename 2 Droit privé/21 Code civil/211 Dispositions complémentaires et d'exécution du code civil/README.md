@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [211.1](211.1%20Droit%20des%20personnes/) | Droit des personnes | <details><summary>2 actes, voir le contenu</summary>📂 <a href="211.1%20Droit%20des%20personnes/211.112%20%C3%89tat%20civil/">211.112</a> État civil (2)</details> |
-| [211.4](211.4%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>4 actes, voir le contenu</summary>📂 <a href="211.4%20Droits%20r%C3%A9els/211.412%20Propri%C3%A9t%C3%A9%20fonci%C3%A8re/">211.412</a> Propriété foncière (3)<br>📂 <a href="211.4%20Droits%20r%C3%A9els/211.413%20Propri%C3%A9t%C3%A9%20mobili%C3%A8re/">211.413</a> Propriété mobilière (1)</details> |
+| [211.4](211.4%20Droits%20r%C3%A9els/) | Droits réels | <details><summary>5 actes, voir le contenu</summary>📂 <a href="211.4%20Droits%20r%C3%A9els/211.412%20Propri%C3%A9t%C3%A9%20fonci%C3%A8re/">211.412</a> Propriété foncière (4)<br>📂 <a href="211.4%20Droits%20r%C3%A9els/211.413%20Propri%C3%A9t%C3%A9%20mobili%C3%A8re/">211.413</a> Propriété mobilière (1)</details> |
