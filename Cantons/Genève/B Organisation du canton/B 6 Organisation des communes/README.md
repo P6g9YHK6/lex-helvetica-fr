@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [B 6 05.06](B%206%2005.06%20R%C3%A8glement%20concernant%20l%27%C3%A9charpe%20des%20maires%2C%20conseillers%20administratifs%20et%20adjoints%20des%20communes%20%28REchM%29.md) | Règlement concernant l'écharpe des maires, conseillers administratifs et adjoints des communes | REchM | 1993-06-17 | 1993-06-17 |
 | [B 6 10](B%206%2010%20Loi%20sur%20le%20fonds%20d%27%C3%A9quipement%20communal%20%28LFEC%29.md) | Loi sur le fonds d'équipement communal | LFEC | 1961-04-01 | 1961-04-01 |
 | [B 6 15](B%206%2015%20Loi%20sur%20l%27encouragement%20aux%20sports%20%28LESports%29.md) | Loi sur l'encouragement aux sports | LESports | 1985-01-26 | 1985-01-26 |
