@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [632.911](632.911%20Ordonnance%20fixant%20les%20droits%20de%20douane%20pr%C3%A9f%C3%A9rentiels%20en%20faveur%20des%20pays%20en%20d%C3%A9veloppement%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires) |  | 1997-03-01 | 2002-05-01 ([RO 2002 740](https://fedlex.data.admin.ch/eli/oc/2002/142)) |
+| [632.911](632.911%20Ordonnance%20fixant%20les%20droits%20de%20douane%20pr%C3%A9f%C3%A9rentiels%20en%20faveur%20des%20pays%20en%20d%C3%A9veloppement%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires) |  | 1997-03-01 | 2003-04-01 ([RO 2003 529](https://fedlex.data.admin.ch/eli/oc/2003/113)) |
