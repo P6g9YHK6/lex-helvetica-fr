@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -11,6 +11,8 @@
 | [930.100](930.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Règlement d'exécution de la loi sur la police du commerce |  | 1986-01-01 | 1986-01-01 |
 | [930.101](930.101%20R%C3%A8glement%20concernant%20les%20cas%20sp%C3%A9ciaux%20de%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Règlement concernant les cas spéciaux de la loi sur la police du commerce |  | 1991-07-03 | 1991-07-03 |
 | [930.106](930.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20participation%20de%20l%27Etat%20%C3%A0%20l%27aide%20des%20coop%C3%A9ratives%20de%20cautionnement%20des%20arts%E2%80%A6.md) | Arrêté concernant la participation de l'Etat à l'aide des coopératives de cautionnement des arts et métiers aux artisans et commerçants |  | 1950-12-23 | 1950-12-23 |
+| [935.1](935.1%20Loi%20sur%20le%20tourisme.md) | Loi sur le tourisme |  | 1996-11-01 | 1996-11-01 |
+| [935.100](935.100%20Ordonnance%20g%C3%A9n%C3%A9rale%20sur%20la%20loi%20sur%20le%20tourisme.md) | Ordonnance générale sur la loi sur le tourisme |  | 1996-11-01 | 1996-11-01 |
 | [935.500](935.500%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20paris%E2%80%A6.md) | Règlement d'exécution de la loi concernant l'exécution de la loi fédérale sur les loteries et paris professionnels |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20et%20l%27exploitation%20des%20loteries.md) | Arrêté concernant l'organisation et l'exploitation des loteries |  | 1937-10-01 | 1937-10-01 |
 | [935.702](935.702%20R%C3%A8glement%20fixant%20la%20r%C3%A9partition%20du%20montant%20mis%20%C3%A0%20disposition%20par%20la%20Loterie%20romande%20en%20vue%20de%20venir%E2%80%A6.md) | Règlement fixant la répartition du montant mis à disposition par la Loterie romande en vue de venir en aide aux fondations et autres institutions au service des personnes âgées |  | 1992-06-10 | 1992-06-10 |
