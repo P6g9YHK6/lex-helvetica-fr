@@ -2,12 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20de%20fermeture%20des%20magasins%20%28LHFM%29.md) | Loi sur les heures de fermeture des magasins | LHFM | 2002-12-01 | 2002-12-01 |
+| [I 1 05.01](I%201%2005.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20de%20fermeture%20des%20magasins%20%28RHFM%29.md) | Règlement d'exécution de la loi sur les heures de fermeture des magasins | RHFM | 2002-12-01 | 2002-12-01 |
 | [I 1 10](I%201%2010%20Loi%20sur%20la%20concurrence%20d%C3%A9loyale%2C%20les%20liquidations%20et%20op%C3%A9rations%20analogues%E2%80%A6%20%28LCDIPJ%29.md) | Loi sur la concurrence déloyale, les liquidations et opérations analogues et sur les jeux-concours publicitaires | LCDIPJ | 2000-01-01 | 2000-01-01 |
 | [I 1 10.07](I%201%2010.07%20R%C3%A8glement%20fixant%20un%20%C3%A9molument%20pour%20toute%20autorisation%20de%20liquidation%20totale%20ou%20partielle%E2%80%A6.md) | Règlement fixant un émolument pour toute autorisation de liquidation totale ou partielle ou d'opérations analogues |  | 1975-12-25 | 1975-12-25 |
 | [I 1 15.04](I%201%2015.04%20R%C3%A8glement%20sur%20le%20service%20de%20m%C3%A9trologie%20de%20l%27office%20cantonal%20de%20l%27inspection%20du%20commerce%20%28RaLM%C3%A9tr%29.md) | Règlement sur le service de métrologie de l'office cantonal de l'inspection du commerce | RaLMétr | 2002-02-14 | 2002-02-14 |
