@@ -1,0 +1,11 @@
+# 📂 RS 414.5: Coopération internationale
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [414.51](414.51%20Loi%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20la%20coop%C3%A9ration%20internationale%20en%20mati%C3%A8re%20d%27%C3%A9ducation%2C%20de%20formation%E2%80%A6.md) | Loi fédérale du 8 octobre 1999 relative à la coopération internationale en matière d'éducation, de formation professionnelle, de jeunesse et de mobilité |  | 2000-01-01 | 2000-01-01 ([RO 2000 310](https://fedlex.data.admin.ch/eli/oc/2000/58)) |
