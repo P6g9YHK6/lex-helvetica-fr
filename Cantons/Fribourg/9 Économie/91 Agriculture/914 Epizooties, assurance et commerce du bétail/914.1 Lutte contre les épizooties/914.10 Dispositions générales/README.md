@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [914.10.11](914.10.11%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OEpiz%29.md) | Ordonnance sur les épizooties | OEpiz | 1971-01-01 | 1992-01-01 |
+| [914.10.11](914.10.11%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OEpiz%29.md) | Ordonnance sur les épizooties | OEpiz | 1971-01-01 | 1997-02-01 |
