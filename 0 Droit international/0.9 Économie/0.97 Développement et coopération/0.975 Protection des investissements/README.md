@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.975.212.3](0.975.212.3%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281992%29.md) | Accord du 22 septembre 1992 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie concernant la promotion et la protection réciproque des investissements |  | 1993-04-30 | 1993-04-30 ([RO 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.215.4](0.975.215.4%20Accord%20avec%20la%20R%C3%A9publique%20Argentine%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 12 avril 1991 entre la Confédération suisse et la République Argentine concernant la promotion et la protection réciproque des investissements |  | 1992-11-06 | 1992-11-06 ([RO 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.223.4](0.975.223.4%20Accord%20avec%20la%20R%C3%A9publique%20du%20Cap-Vert%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 28 octobre 1991 entre la Confédération suisse et la République du Cap-Vert concernant la promotion et la protection réciproque des investissements |  | 1992-05-06 | 1992-05-06 ([RO 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
 | [0.975.241.8](0.975.241.8%20Accord%20avec%20la%20R%C3%A9publique%20Populaire%20Hongroise%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 5 octobre 1988 entre la Confédération suisse et la République Populaire Hongroise concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1989-05-16 | 1989-05-16 ([RO 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
