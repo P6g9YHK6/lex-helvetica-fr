@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [416.611](416.611%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%27accord%20intercantonal%20universitaire%20%28participation%E2%80%A6.md) | Décret portant adhésion du canton de Neuchâtel à l'accord intercantonal universitaire (participation au financement des universités) |  | 1998-05-18 | 1998-05-18 |
 | [416.612](416.612%20Accord%20intercantonal%20sur%20les%20contributions%20aux%20co%C3%BBts%E2%80%A6%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires | accord intercantonal universitaire, AIU | 1998-05-18 | 1998-05-18 |
+| [416.615](416.615%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20au%20concordat%20intercantonal%20de%20coordination%E2%80%A6.md) | Décret portant adhésion du canton de Neuchâtel au concordat intercantonal de coordination universitaire |  | 2001-01-12 | 2001-01-12 |
 | [416.621](416.621%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention-cadre%20relative%20aux%20centres%20universitaires%20d%27enseignement%E2%80%A6.md) | Arrêté ratifiant la convention-cadre relative aux centres universitaires d'enseignement et de recherche d'intérêt commun |  | 1974-03-15 | 1974-03-15 |
 | [416.622](416.622%20Convention-cadre%20relative%20aux%20Centres%20universitaires%20d%27enseignement%20et%20de%20recherche%20d%27int%C3%A9r%C3%AAt%20commun.md) | Convention-cadre relative aux Centres universitaires d'enseignement et de recherche d'intérêt commun |  | 1974-03-15 | 1974-03-15 |
 | [416.631](416.631%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Arrêté ratifiant la convention-cadre relative à la coordination universitaire romande |  | 1980-07-09 | 1980-07-09 |
