@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [921.1](921.1%20Loi%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28LFCN%29.md) | Loi sur les forêts et la protection contre les catastrophes naturelles | LFCN | 1999-11-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [921.11](921.11%20R%C3%A8glement%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28RFCN%29.md) | Règlement sur les forêts et la protection contre les catastrophes naturelles | RFCN | 2002-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
+| [921.12](921.12%20Ordonnance%20concernant%20la%20lutte%20contre%20le%20bostryche.md) | Ordonnance concernant la lutte contre le bostryche |  | 2005-03-01 | 2005-03-01 ([FR 2005_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1955/pdf_file)) |
 | [921.16](921.16%20Ordonnance%20concernant%20les%20subventions%20cantonales%20aux%20for%C3%AAts%20et%20%C3%A0%20la%20protection%20contre%E2%80%A6.md) | Ordonnance concernant les subventions cantonales aux forêts et à la protection contre les catastrophes naturelles |  | 2004-04-01 | 2005-01-01 ([FR 2004_151](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2625/pdf_file)) |
 | [921.17](921.17%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20d%27un%20fonds%20d%27investissement%20forestier.md) | Arrêté portant création d'un fonds d'investissement forestier |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [921.27](921.27%20R%C3%A8glement%20relatif%20aux%20indemnit%C3%A9s%20sp%C3%A9ciales%20vers%C3%A9es%20au%20personnel%20du%20Service%20des%20for%C3%AAts%E2%80%A6.md) | Règlement relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature |  | 1996-07-01 | 2004-01-01 ([FR 2004_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2383/pdf_file)) |
