@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [741.01.1](741.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20vaudoise%20sur%20la%20circulation%20routi%C3%A8re%20%28RLVCR%29.md) | Règlement d'application de la loi vaudoise sur la circulation routière | RLVCR | 1994-09-28 | 1994-09-28 |
 | [741.01.2](741.01.2%20R%C3%A8glement%20sur%20la%20signalisation%20routi%C3%A8re%20%28RVSR%29.md) | Règlement sur la signalisation routière | RVSR | 1991-07-01 | 1991-07-01 |
