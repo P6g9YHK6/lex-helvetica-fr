@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [161](161%20Organisation%20judiciaire/) | Organisation judiciaire | <details><summary>1 actes, voir le contenu</summary>📄 <a href="161%20Organisation%20judiciaire/161.5%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20notification%20d%27actes%20judiciaires.md">161.5</a> Arrêté relatif à la notification d&#x27;actes judiciaires</details> |
+| [164](164%20Frais%20de%20justice/) | Frais de justice | <details><summary>1 actes, voir le contenu</summary>📄 <a href="164%20Frais%20de%20justice/164.1%20Loi%20concernant%20le%20tarif%20des%20frais%20de%20justice%20%28LTFrais%29.md">164.1</a> Loi concernant le tarif des frais de justice</details> |
