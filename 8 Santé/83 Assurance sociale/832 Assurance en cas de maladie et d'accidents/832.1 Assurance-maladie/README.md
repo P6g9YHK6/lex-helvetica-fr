@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.10](832.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LAMal%29.md) | Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) | LAMal | 1996-01-01 | 2001-01-01 ([RO 2000 2755](https://fedlex.data.admin.ch/eli/oc/2000/463)) |
+| [832.10](832.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LAMal%29.md) | Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) | LAMal | 1996-01-01 | 2002-01-01 ([RO 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
 | [832.102](832.102%20Ordonnance%20sur%20l%27assurance-maladie%20%28OAMal%29.md) | Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal) | OAMal | 1996-01-01 | 2001-01-01 ([RO 2000 889](https://fedlex.data.admin.ch/eli/oc/2000/137)) |
 | [832.102.4](832.102.4%20Ordonnance%20sur%20la%20garantie%20de%20la%20qualit%C3%A9%20des%20programmes%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20r%C3%A9alis%C3%A9%20par%E2%80%A6.md) | Ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein réalisé par mammographie |  | 1999-07-01 | 1999-07-01 ([RO 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.112.1](832.112.1%20Ordonnance%20sur%20la%20compensation%20des%20risques%20dans%20l%27assurance-maladie%20%28OCoR%29.md) | Ordonnance du 12 avril 1995 sur la compensation des risques dans l'assurance-maladie (OCoR) | OCoR | 1996-01-01 | 2001-01-01 ([RO 2001 140](https://fedlex.data.admin.ch/eli/oc/2001/32)) |
