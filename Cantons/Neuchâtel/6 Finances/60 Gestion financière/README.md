@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2003-01-01 |
 | [601.60](601.60%20Arr%C3%AAt%C3%A9%20concernant%20les%20demandes%20de%20location%20et%20d%27ameublement%20des%20services%20de%20l%27administration%E2%80%A6.md) | Arrêté concernant les demandes de location et d'ameublement des services de l'administration cantonale |  | 2000-06-28 | 2000-06-28 |
 | [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 1999-04-01 |
+| [601.80](601.80%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20subventions%20%28RELSub%29.md) | Règlement d'exécution de la loi sur les subventions | RELSub | 2003-02-05 | 2003-02-05 |
