@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
+![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [141.1.1](141.1.1%20D%C3%A9cret%20relative%20%C3%A0%20l%27encouragement%20aux%20fusions%20de%20communes%20%28LEFC%29.md) | Décret relative à l'encouragement aux fusions de communes | LEFC | 2003-10-01 | 2003-10-01 |
 | [141.1.11](141.1.11%20Arr%C3%AAt%C3%A9%20concernant%20la%20dissolution%20de%20la%20commune%20de%20Granges-la-%20Battiaz%20et%20la%20r%C3%A9union%20de%20son%E2%80%A6.md) | Arrêté concernant la dissolution de la commune de Granges-la- Battiaz et la réunion de son territoire à celui de Chavannes-sous-Orsonnens |  | 1996-07-01 | 1996-07-01 |
 | [141.1.12](141.1.12%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9union%20de%20la%20commune%20d%27Arruffens%20%C3%A0%20celle%20de%20Romont.md) | Arrêté concernant la réunion de la commune d'Arruffens à celle de Romont |  | 1996-07-01 | 1996-07-01 |
 | [141.1.13](141.1.13%20D%C3%A9cret%20pronon%C3%A7ant%20la%20r%C3%A9union%20des%20communes%20de%20Romont%20et%20d%27Arruffens.md) | Décret prononçant la réunion des communes de Romont et d'Arruffens |  | 1996-07-01 | 1996-07-01 |
