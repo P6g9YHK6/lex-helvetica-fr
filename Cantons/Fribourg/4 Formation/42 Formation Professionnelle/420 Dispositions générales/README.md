@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [420.11](420.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28RFP%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur la formation professionnelle | RFP | 2004-01-01 | 2004-01-01 |
 | [420.13](420.13%20R%C3%A8glement%20concernant%20les%20examens%20finals%20des%20maturit%C3%A9s%20professionnelles%20dans%20les%20%C3%A9coles%E2%80%A6.md) | Règlement concernant les examens finals des maturités professionnelles dans les écoles professionnelles et de métiers |  | 2003-01-01 | 2003-01-01 |
 | [420.16](420.16%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20pour%20la%20remise%20des%20formules%20officielles%20d%C3%A9livr%C3%A9es%20par%20le%20Service%E2%80%A6.md) | Arrêté fixant les émoluments pour la remise des formules officielles délivrées par le Service de la formation professionnelle |  | 2003-01-01 | 2003-01-01 |
 | [420.17](420.17%20Arr%C3%AAt%C3%A9%20fixant%20les%20contributions%20du%20patronat%20%C3%A0%20la%20formation%20professionnelle.md) | Arrêté fixant les contributions du patronat à la formation professionnelle |  | 1996-07-01 | 1996-07-01 |
