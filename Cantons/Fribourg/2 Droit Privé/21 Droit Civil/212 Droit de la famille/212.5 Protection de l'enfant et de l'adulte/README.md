@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [212.5.1](212.5.1%20Loi%20concernant%20la%20protection%20de%20l%27enfant%20et%20de%20l%27adulte%20%28LPEA%29.md) | Loi concernant la protection de l'enfant et de l'adulte | LPEA | 1950-09-15 | 1998-12-01 |
+| [212.5.1](212.5.1%20Loi%20concernant%20la%20protection%20de%20l%27enfant%20et%20de%20l%27adulte%20%28LPEA%29.md) | Loi concernant la protection de l'enfant et de l'adulte | LPEA | 1950-09-15 | 2000-01-01 |
