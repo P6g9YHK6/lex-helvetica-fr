@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [412.0](412.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>2 actes, voir le contenu</summary>📄 <a href="412.0%20Dispositions%20g%C3%A9n%C3%A9rales/412.0.17%20Arr%C3%AAt%C3%A9%20fixant%20les%20taxes%20d%E2%80%99examens%20finals%20des%20%C3%A9coles%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9.md">412.0.17</a> Arrêté fixant les taxes d’examens finals des écoles du secondaire du deuxième degré<br>📄 <a href="412.0%20Dispositions%20g%C3%A9n%C3%A9rales/412.0.42%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20des%20jurys%20des%20examens%20finals%20des%20%C3%A9coles%20du%20secondaire%E2%80%A6.md">412.0.42</a> Arrêté sur les indemnités dues aux membres des jurys des examens finals des écoles du secondaire du deuxième degré</details> |
+| [412.0](412.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>3 actes, voir le contenu</summary>📄 <a href="412.0%20Dispositions%20g%C3%A9n%C3%A9rales/412.0.1%20Loi%20sur%20l%E2%80%99enseignement%20secondaire%20sup%C3%A9rieur%20%28LESS%29.md">412.0.1</a> Loi sur l’enseignement secondaire supérieur<br>📄 <a href="412.0%20Dispositions%20g%C3%A9n%C3%A9rales/412.0.17%20Arr%C3%AAt%C3%A9%20fixant%20les%20taxes%20d%E2%80%99examens%20finals%20des%20%C3%A9coles%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9.md">412.0.17</a> Arrêté fixant les taxes d’examens finals des écoles du secondaire du deuxième degré<br>📄 <a href="412.0%20Dispositions%20g%C3%A9n%C3%A9rales/412.0.42%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20des%20jurys%20des%20examens%20finals%20des%20%C3%A9coles%20du%20secondaire%E2%80%A6.md">412.0.42</a> Arrêté sur les indemnités dues aux membres des jurys des examens finals des écoles du secondaire du deuxième degré</details> |
