@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.331](410.331%20Convention%20conclue%20relativement%20%C3%A0%20la%20r%C3%A9organisation%20et%20%C3%A0%20la%20nouvelle%20circonscription%20de%20l%27Ev%C3%AAch%C3%A9%E2%80%A6.md) | Convention conclue relativement à la réorganisation et à la nouvelle circonscription de l'Evêché de Bâle |  | 1828-03-26 | 1828-03-26 |
+| [410.332](410.332%20Convention%20conclue%20entre%20les%20Hauts%20Etats%20de%20Lucerne%2C%20Berne%2C%20Soleure%20et%20Zoug%20relativement%E2%80%A6.md) | Convention conclue entre les Hauts Etats de Lucerne, Berne, Soleure et Zoug relativement à l'organisation de l'Evêché de Bâle |  | 1828-03-28 | 1828-03-28 |
