@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 95](https://img.shields.io/badge/Actes-95-A3261F)
+![Actes: 96](https://img.shields.io/badge/Actes-96-A3261F)
 
 ## Actes
 
@@ -69,6 +69,7 @@
 | [0.946.294.542.1](0.946.294.542.1%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20l%27%C3%A9l%C3%A9vation%20du%20contingent%20contractuel%20des%20vins%E2%80%A6%20%281969%29.md) | Échange de lettres du 18 juillet 1969 entre la Suisse et l'Italie concernant l'élévation du contingent contractuel des vins de la Valteline |  | 1968-11-01 | 1968-11-01 ([RO 1970 475](https://fedlex.data.admin.ch/eli/oc/1970/475_475_475)) |
 | [0.946.294.545](0.946.294.545%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20le%20r%C3%A8glement%20des%20rapports%20d%27assurance%E2%80%A6%20%281947%29.md) | Accord du 9 juillet 1947 entre la Confédération suisse et la République italienne concernant le règlement des rapports d'assurance et de réassurance entre les deux pays |  | 1947-07-09 | 1947-07-09 ([RO 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.294.671](0.946.294.671%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20le%20Royaume%20hach%C3%A9mite%20de%20Jordanie%20%281976%29.md) | Accord de commerce et de coopération économique du 11 novembre 1976 entre la Confédération suisse et le Royaume hachémite de Jordanie |  | 1977-04-28 | 1977-04-28 ([RO 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
+| [0.946.295.201](0.946.295.201%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20le%20Gouvernement%20mac%C3%A9donien%20%281996%29.md) | Accord de commerce et de coopération économique du 8 janvier 1996 entre le Conseil fédéral suisse et le Gouvernement macédonien (avec annexe) |  | 1996-09-01 | 1996-09-01 ([RO 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
 | [0.946.295.231](0.946.295.231%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 17 mars 1964 entre la Confédération suisse et la République malgache (avec échange de lettres) |  | 1966-03-31 | 1966-03-31 ([RO 1966 1455](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
 | [0.946.295.411](0.946.295.411%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20la%20R%C3%A9publique%20du%20Mali%20%281978%29.md) | Accord de commerce et de coopération économique du 8 mars 1978 entre la Confédération suisse et la République du Mali |  | 1979-04-06 | 1979-04-06 ([RO 1979 843](https://fedlex.data.admin.ch/eli/oc/1979/843_843_843)) |
 | [0.946.295.491](0.946.295.491%20Protocole%20avec%20le%20Maroc%20concernant%20la%20clause%20de%20la%20nation%20la%20plus%20favoris%C3%A9e%20%281957%29.md) | Protocole du 29 août 1957 entre la Suisse et le Maroc concernant la clause de la nation la plus favorisée |  | 1957-08-29 | 1957-08-29 ([RO 1958 271](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
