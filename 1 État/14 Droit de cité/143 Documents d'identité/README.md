@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [143.1](143.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20documents%20d%27identit%C3%A9%20des%20ressortissants%E2%80%A6%20%28Loi%20sur%20les%20documents%20d%27identit%C3%A9%2C%20LDI%29.md) | Loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants suisses (Loi sur les documents d'identité, LDI) | LDI | 2002-10-01 | 2002-10-01 ([RO 2002 3061](https://fedlex.data.admin.ch/eli/oc/2002/441)) |
 | [143.10](143.10%20Ordonnance%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20les%20documents%20d%27identit%C3%A9.md) | Ordonnance du 20 septembre 2002 concernant l'entrée en vigueur de la loi sur les documents d'identité |  | 2002-10-01 | 2002-10-01 ([RO 2002 3067](https://fedlex.data.admin.ch/eli/oc/2002/442)) |
 | [143.11](143.11%20Ordonnance%20sur%20les%20documents%20d%27identit%C3%A9%20des%20ressortissants%20suisses%20%28Ordonnance%20sur%20les%20documents%E2%80%A6.md) | Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI) | OLDI | 2002-10-01 | 2003-01-01 ([RO 2002 3151](https://fedlex.data.admin.ch/eli/oc/2002/468)) |
+| [143.116](143.116%20Ordonnance%20du%20DFAE%20concernant%20l%27ordonnance%20sur%20les%20documents%20d%27identit%C3%A9%20des%20ressortissants%E2%80%A6%20%28OOLDI%29.md) | Ordonnance du DFAE du 13 novembre 2002 concernant l'ordonnance sur les documents d'identité des ressortissants suisses (OOLDI) | OOLDI | 2003-01-01 | 2003-01-01 ([RO 2002 4133](https://fedlex.data.admin.ch/eli/oc/2002/664)) |
 | [143.12](143.12%20Ordonnance%20sur%20l%27acte%20d%27origine.md) | Ordonnance du 22 décembre 1980 sur l'acte d'origine |  | 1981-07-01 | 2000-08-01 ([RO 2000 2028](https://fedlex.data.admin.ch/eli/oc/2000/303)) |
 | [143.21](143.21%20Ordonnance%20relative%20%C3%A0%20l%27introduction%20du%20passeport%202003.md) | Ordonnance du 20 décembre 2000 relative à l'introduction du passeport 2003 |  | 2003-01-01 | 2003-01-01 ([RO 2001 187](https://fedlex.data.admin.ch/eli/oc/2001/44)) |
 | [143.5](143.5%20Ordonnance%20sur%20la%20remise%20de%20documents%20de%20voyage%20%C3%A0%20des%20%C3%A9trangers%20%28ODV%29.md) | Ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers (ODV) | ODV | 1999-10-01 | 1999-10-01 ([RO 1999 2368](https://fedlex.data.admin.ch/eli/oc/1999/362)) |
