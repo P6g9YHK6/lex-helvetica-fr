@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,4 +11,5 @@
 | [734.0](734.0%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20les%20installations%20%C3%A9lectriques%20%C3%A0%20faible%20et%20%C3%A0%20fort%20courant%20%28Loi%E2%80%A6.md) | Loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant (Loi sur les installations électriques, LIE) | LIE | 1903-02-01 | 2000-01-01 ([RO 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [734.1](734.1%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20courant%20faible%20%28Ordonnance%20sur%20le%20courant%20faible%29.md) | Ordonnance du 30 mars 1994 sur les installations électriques à courant faible (Ordonnance sur le courant faible) |  | 1994-06-01 | 2000-03-01 ([RO 1994 1185](https://fedlex.data.admin.ch/eli/oc/1994/1185_1185_1185)) |
 | [734.24](734.24%20Ordonnance%20sur%20l%27Inspection%20f%C3%A9d%C3%A9rale%20des%20installations%20%C3%A0%20courant%20fort%20%28Ordonnance%20sur%20l%27ESTI%29.md) | Ordonnance du 7 décembre 1992 sur l'Inspection fédérale des installations à courant fort (Ordonnance sur l'ESTI) |  | 1993-01-01 | 1999-01-01 ([RO 1999 17](https://fedlex.data.admin.ch/eli/oc/1999/6)) |
+| [734.25](734.25%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27approbation%20des%20plans%20d%27installations%20%C3%A9lectriques%20%28OPIE%29.md) | Ordonnance du 2 février 2000 sur la procédure d'approbation des plans d'installations électriques (OPIE) | OPIE | 2000-03-01 | 2000-03-01 ([RO 2000 734](https://fedlex.data.admin.ch/eli/oc/2000/123)) |
 | [734.27](734.27%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20basse%20tension%20%28Ordonnance%20sur%20les%20installations%E2%80%A6%20%281989%29.md) | Ordonnance du 6 septembre 1989 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT) | OIBT | 1989-10-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
