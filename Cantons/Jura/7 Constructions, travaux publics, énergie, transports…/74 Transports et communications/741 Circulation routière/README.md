@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [741.151](741.151%20Ordonnance%20sur%20la%20police%20des%20routes%20et%20la%20signalisation%20routi%C3%A8re.md) | Ordonnance du 6 décembre 1978 sur la police des routes et la signalisation routière |  | 1978-12-06 | 1978-12-06 |
 | [741.171](741.171%20Ordonnance%20sur%20l%E2%80%99utilisation%20de%20v%C3%A9hicules%20automobiles%20hors%20de%20la%20voie%20publique.md) | Ordonnance sur l’utilisation de véhicules automobiles hors de la voie publique |  | 1979-01-01 | 1979-01-01 |
 | [741.191](741.191%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20du%20D%C3%A9partement%20des%20Finances%20et%20de%20la%20Police%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences du Département des Finances et de la Police au chef de l’Office des véhicules pour autoriser les manifestations sportives sur la voie publique et la circulation hors de la voie publique |  | 1983-01-01 | 1983-01-01 |
+| [741.25](741.25%20Ordonnance%20concernant%20les%20entreprises%20de%20d%C3%A9pannage%20routier.md) | Ordonnance concernant les entreprises de dépannage routier |  | 1998-05-01 | 1998-05-01 |
 | [741.371](741.371%20R%C3%A8glement%20concernant%20l%27exercice%20de%20la%20profession%20de%20ma%C3%AEtre%20de%20conduite.md) | Règlement du 6 décembre 1978 concernant l'exercice de la profession de maître de conduite |  | 1978-12-06 | 1978-12-06 |
 | [741.41](741.41%20Ordonnance%20sur%20la%20circulation%20des%20cycles.md) | Ordonnance du 6 décembre 1978 sur la circulation des cycles |  | 1978-12-06 | 1978-12-06 |
 | [741.42](741.42%20D%C3%A9cret%20concernant%20l%27assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles%20et%20de%20cyclomoteurs.md) | Décret concernant l'assurance-responsabilité civile des détenteurs de cycles et de cyclomoteurs |  | 1991-01-01 | 1991-01-01 |
