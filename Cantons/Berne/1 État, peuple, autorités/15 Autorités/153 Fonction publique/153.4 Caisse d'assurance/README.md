@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [153.411.107](153.411.107%20R%C3%A8glement%20n%20o%207%20-%20Pr%C3%AAts%20hypoth%C3%A9caires.md) | Règlement n o 7: Prêts hypothécaires |  | 1999-03-01 | 1999-03-01 |
 | [153.411.108](153.411.108%20R%C3%A8glement%20n%20o%208%20-%20Rachat.md) | Règlement n o 8: Rachat |  | 1995-01-01 | 1995-01-01 |
 | [153.411.110](153.411.110%20R%C3%A8glement%20n%20o%2010%20-%20Saisonniers.md) | Règlement n o 10: Saisonniers |  | 1994-01-01 | 1994-01-01 |
 | [153.421](153.421%20Ordonnance%20concernant%20l%27admission%20dans%20la%20Caisse%20d%27assurance%20de%20l%27administration%20de%20l%27Etat%20de%20Berne%E2%80%A6.md) | Ordonnance concernant l'admission dans la Caisse d'assurance de l'administration de l'Etat de Berne des forestiers bûcherons et des ouvriers forestiers de l'Etat engagés à l'heure |  | 1982-01-01 | 1982-01-01 |
