@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [H 3 10](H%203%2010%20Loi%20sur%20la%20proc%C3%A9dure%20en%20mati%C3%A8re%20de%20zones%20de%20s%C3%A9curit%C3%A9%20et%20de%20bruit%20%28LZSB%29.md) | Loi sur la procédure en matière de zones de sécurité et de bruit | LZSB | 1994-06-25 | 1994-06-25 |
 | [H 3 15.03](H%203%2015.03%20R%C3%A8glement%20interdisant%20la%20descente%20des%20hydravions%20commerciaux%20sur%20la%20partie%20du%20lac%20de%20Gen%C3%A8ve%E2%80%A6%20%28RHydr%29.md) | Règlement interdisant la descente des hydravions commerciaux sur la partie du lac de Genève entre le pont du Mont-Blanc et la Versoix | RHydr | 1948-01-28 | 1948-01-28 |
 | [H 3 25.01](H%203%2025.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27a%C3%A9roport%20international%20de%20Gen%C3%A8ve%20%28RAIG%29.md) | Règlement d'application de la loi sur l'aéroport international de Genève | RAIG | 1994-02-15 | 1994-02-15 |
+| [H 3 25.08](H%203%2025.08%20R%C3%A8glement%20concernant%20le%20statut%20transitoire%20du%20personnel%20de%20l%27a%C3%A9roport%20international%20de%20Gen%C3%A8ve.md) | Règlement concernant le statut transitoire du personnel de l'aéroport international de Genève |  | 1994-12-15 | 1994-12-15 |
