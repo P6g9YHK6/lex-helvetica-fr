@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
+![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
 
 ## Actes
 
@@ -45,6 +45,7 @@
 | [821.125.92](821.125.92%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20Clinique%20de%20la%20Tour%2C%20La%20Chaux-de-Fonds%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Clinique de la Tour, La Chaux-de-Fonds, et les caisses-maladie |  | 1994-09-26 | 1994-09-26 |
 | [821.125.93](821.125.93%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20Clinique%20Lanixa%20S.A.%2C%20La%20Chaux-de-Fonds%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Clinique Lanixa S.A., La Chaux-de-Fonds et la Fédération neuchâteloise des assureurs-maladie |  | 1998-01-01 | 1998-01-01 |
 | [821.125.931](821.125.931%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20de%20la%20Clinique%20Lanixa%20pour%20les%20patients%20hospitalis%C3%A9s%20en%20division%20commune.md) | Arrêté fixant le tarif de la Clinique Lanixa pour les patients hospitalisés en division commune |  | 1998-01-01 | 1998-01-01 |
+| [821.125.94](821.125.94%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20Chrysalide%20et%20la%20FNAM.md) | Arrêté approuvant la convention conclue entre la Chrysalide et la FNAM |  | 2000-03-20 | 2000-03-20 |
 | [821.127](821.127%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant la convention neuchâteloise d'hospitalisation |  | 1998-06-30 | 1998-06-30 |
 | [821.127.0](821.127.0%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20pour%20les%20traitements%20ambulatoires%20pratiqu%C3%A9s%20en%20milieu%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire pour les traitements ambulatoires pratiqués en milieu hospitalier et son annexe, relatifs à la convention neuchâteloise d'hospitalisation |  | 1998-06-30 | 1998-06-30 |
 | [821.127.001](821.127.001%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20hospitalier%20neuch%C3%A2telois%20de%20r%C3%A9f%C3%A9rence%20%28THN%29%20%C3%A0%20d%C3%A9faut%20de%20convention%20pour%E2%80%A6.md) | Arrêté fixant le tarif hospitalier neuchâtelois de référence (THN) à défaut de convention pour l'hospitalisation en division commune dans des hôpitaux publics ou subventionnés ainsi que pour les traitements ambulatoires dans lesdits hôpitaux |  | 1998-01-01 | 1998-01-01 |
