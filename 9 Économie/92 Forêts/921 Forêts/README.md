@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [921.0](921.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20for%C3%AAts%20%28Loi%20sur%20les%20for%C3%AAts%2C%20LFo%29.md) | Loi fédérale du 4 octobre 1991 sur les forêts (Loi sur les forêts, LFo) | LFo | 1993-01-01 | 2000-01-01 ([RO 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [921.552.1](921.552.1%20Ordonnance%20sur%20le%20mat%C3%A9riel%20forestier%20de%20reproduction.md) | Ordonnance du 29 novembre 1994 sur le matériel forestier de reproduction |  | 1995-01-01 | 1995-01-01 ([RO 1995 231](https://fedlex.data.admin.ch/eli/oc/1995/231_231_231)) |
