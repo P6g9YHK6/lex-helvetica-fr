@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.192.120.11](0.192.120.11%20%C3%89change%20de%20lettres%20avec%20l%27Organisation%20des%20Nations%20Unies%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%E2%80%A6%20%281946%29.md) | Échange de lettres des 22 octobre/4 novembre 1946 entre la Suisse et l'Organisation des Nations Unies sur les privilèges et immunités de cette Organisation en Suisse |  | 1946-11-04 | 1946-11-04 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.242](0.192.120.242%20Accord%20avec%20l%27Organisation%20M%C3%A9t%C3%A9orologique%20Mondiale%20pour%20r%C3%A9gler%20le%20statut%20juridique%20de%20cette%E2%80%A6%20%281955%29.md) | Accord du 10 mars 1955 entre le Conseil Fédéral Suisse et l'Organisation Météorologique Mondiale pour régler le statut juridique de cette Organisation en Suisse |  | 1951-12-20 | 1951-12-20 ([RO 1956 1143](https://fedlex.data.admin.ch/eli/oc/1956/1063_1143_1155)) |
+| [0.192.120.242.2](0.192.120.242.2%20%C3%89change%20de%20lettres%20avec%20l%27Organisation%20M%C3%A9t%C3%A9orologique%20Mondiale%20concernant%20le%20statut%20juridique%E2%80%A6%20%281955%29.md) | Échange de lettres du 10 mars 1955 entre la Suisse et  l'Organisation Météorologique Mondiale concernant le statut juridique en Suisse de cette Organisation |  | 1955-03-10 | 1955-03-10 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.278.3](0.192.120.278.3%20%C3%89change%20de%20lettres%20avec%20l%27Union%20postale%20universelle%20concernant%20le%20statut%20juridique%20en%20Suisse%E2%80%A6%20%281948%29.md) | Échange de lettres des 5 février/22 avril 1948 entre la Suisse et l'Union postale universelle concernant le statut juridique en Suisse de cette Organisation |  | 1948-01-01 | 1948-01-01 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.281](0.192.120.281%20Accord%20avec%20l%27Organisation%20mondiale%20de%20la%20sant%C3%A9%20pour%20r%C3%A9gler%20le%20statut%20juridique%20de%20cette%E2%80%A6%20%281948%29.md) | Accord du 21 août 1948 entre le Conseil Fédéral Suisse et l'Organisation mondiale de la santé pour régler le statut juridique de cette organisation en Suisse |  | 1948-07-17 | 1948-07-17 ([RO 1956 1198](https://fedlex.data.admin.ch/eli/oc/1956/1120_1198_1210)) |
 | [0.192.120.281.1](0.192.120.281.1%20Arrangement%20d%27ex%C3%A9cution%20de%20l%27accord%20conclu%20avec%20l%27Organisation%20Mondiale%20de%20la%20Sant%C3%A9%20pour%20r%C3%A9gler%E2%80%A6%20%281948%29.md) | Arrangement d'exécution du 21 septembre 1948 de l'accord conclu entre le Conseil Fédéral Suisse et l'Organisation Mondiale de la Santé pour régler le statut juridique de cette organisation en Suisse |  | 1948-07-17 | 1948-07-17 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
