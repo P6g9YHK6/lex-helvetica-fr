@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [814.31.1](814.31.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution%20%28RLPEP%29.md) | Règlement d'application de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution | RLPEP | 1993-12-03 | 1993-12-03 |
 | [814.31.1.1](814.31.1.1%20Arr%C3%AAt%C3%A9%20sur%20les%20mesures%20de%20protection%20des%20eaux%20%C3%A0%20prendre%20lors%20de%20la%20construction%E2%80%A6%20%28APSF%29.md) | Arrêté sur les mesures de protection des eaux à prendre lors de la construction et de l'exploitation de silos à fourrage | APSF | 1991-07-01 | 1991-07-01 |
 | [814.31.1.2](814.31.1.2%20R%C3%A8glement%20sur%20l%27entretien%20des%20installations%20particuli%C3%A8res%20d%27%C3%A9puration%20des%20eaux%20us%C3%A9es%20m%C3%A9nag%C3%A8res%E2%80%A6%20%28RIEEU%29.md) | Règlement sur l'entretien des installations particulières d'épuration des eaux usées ménagères et des installations de prétraitement industrielles | RIEEU | 1994-01-19 | 1994-01-19 |
+| [814.31.2](814.31.2%20Arr%C3%AAt%C3%A9%20fixant%20le%20taux%20de%20la%20subvention%20cantonale%20pour%20les%20installations%20d%27%C3%A9vacuation%E2%80%A6%20%28ASETE%29.md) | Arrêté fixant le taux de la subvention cantonale pour les installations d'évacuation et de traitement des eaux usées et claires des zones urbanisées, ainsi que pour les plans généraux d'évacuation des eaux des biens-fonds | ASETE | 2003-12-12 | 2003-12-12 |
 | [814.31.3](814.31.3%20Arr%C3%AAt%C3%A9%20sur%20les%20silos-enveloppes%20%28ASE%29.md) | Arrêté sur les silos-enveloppes | ASE | 1974-11-22 | 1974-11-22 |
 | [814.315](814.315%20D%C3%A9cret%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution%20et%20modifiant%20l%27article%2059%2C%20alin%C3%A9a%202%E2%80%A6%20%28DPEP%29.md) | Décret sur la protection des eaux contre la pollution et modifiant l'article 59, alinéa 2, de la loi du 17 septembre 1974 | DPEP | 1981-11-27 | 1981-11-27 |
