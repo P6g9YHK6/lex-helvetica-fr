@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [410.210.13](410.210.13%20Ordonnance%20instituant%20un%20concours%20d%E2%80%99entr%C3%A9e%20%C3%A0%20l%E2%80%99Institut%20p%C3%A9dagogique.md) | Ordonnance instituant un concours d’entrée à l’Institut pédagogique |  | 1984-01-01 | 1984-01-01 |
 | [410.210.14](410.210.14%20Ordonnance%20concernant%20le%20passage%20de%20ma%C3%AEtres%20primaires%20dans%20l%E2%80%99enseignement%20secondaire%20et%20vice-versa%E2%80%A6.md) | Ordonnance concernant le passage de maîtres primaires dans l’enseignement secondaire et vice-versa et l’accès des maîtresses ACT à l’enseignement des activités manuelles |  | 1992-08-01 | 1992-08-01 |
 | [410.210.36](410.210.36%20R%C3%A8glement%20concernant%20les%20droits%20d%E2%80%99examens%20pour%20l%E2%80%99obtention%20de%20brevets%20d%E2%80%99enseignement.md) | Règlement concernant les droits d’examens pour l’obtention de brevets d’enseignement |  | 1979-01-01 | 1979-01-01 |
+| [410.252.1](410.252.1%20Ordonnance%20fixant%20le%20nombre%20des%20le%C3%A7ons%20obligatoires%20des%20enseignants.md) | Ordonnance fixant le nombre des leçons obligatoires des enseignants |  | 1994-01-01 | 1994-01-01 |
 | [410.252.23](410.252.23%20Ordonnance%20sur%20la%20r%C3%A9tribution%20des%20le%C3%A7ons%20suppl%C3%A9mentaires%20donn%C3%A9es%20par%20un%20ma%C3%AEtre%20occup%C3%A9%20%C3%A0%20plein-temps%E2%80%A6.md) | Ordonnance sur la rétribution des leçons supplémentaires données par un maître occupé à plein-temps et de l’enseignement dispensé de façon irrégulière durant un semestre entier |  | 1989-08-01 | 1989-08-01 |
 | [410.252.24](410.252.24%20Ordonnance%20sur%20l%27indemnisation%20et%20la%20diminution%20du%20temps%20d%27enseignement%20des%20directeurs%2C%20m%C3%A9diateurs%E2%80%A6.md) | Ordonnance sur l'indemnisation et la diminution du temps d'enseignement des directeurs, médiateurs et titulaires d'autres fonctions dans les écoles enfantines, primaires et secondaires |  | 1993-08-01 | 1993-08-01 |
 | [410.252.26](410.252.26%20Ordonnance%20concernant%20l%27indemnisation%20des%20enseignants%20en%20cas%20de%20licenciement%20ou%20de%20non-reconduction%E2%80%A6.md) | Ordonnance concernant l'indemnisation des enseignants en cas de licenciement ou de non-reconduction consécutifs à une décision de fermeture de classe |  | 1993-08-01 | 1993-08-01 |
