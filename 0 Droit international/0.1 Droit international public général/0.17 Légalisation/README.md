@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [0.172.05](0.172.05%20Ac/) | Ac. OMC sur les marchés publics | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.172.05%20Ac/0.172.052.68%20Accord%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20sur%20certains%20aspects%20relatifs%20aux%20march%C3%A9s%20publics%20%281999%29.md">0.172.052.68</a> Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur certains aspects relatifs aux marchés publics (avec annexes et acte final)</details> |
 
 ## Actes
 
