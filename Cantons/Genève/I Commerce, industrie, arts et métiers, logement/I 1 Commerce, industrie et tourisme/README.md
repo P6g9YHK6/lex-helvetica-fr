@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 1 10.07](I%201%2010.07%20R%C3%A8glement%20fixant%20un%20%C3%A9molument%20pour%20toute%20autorisation%20de%20liquidation%20totale%20ou%20partielle%E2%80%A6.md) | Règlement fixant un émolument pour toute autorisation de liquidation totale ou partielle ou d'opérations analogues |  | 1975-12-25 | 1975-12-25 |
 | [I 1 25](I%201%2025%20Loi%20relative%20%C3%A0%20Timelab%20%E2%80%93%20Fondation%20du%20laboratoire%20d%E2%80%99horlogerie%20et%20de%20microtechnique%20de%20Gen%C3%A8ve%20%28LTLHM%29.md) | Loi relative à Timelab – Fondation du laboratoire d’horlogerie et de microtechnique de Genève | LTLHM | 1959-10-23 | 1959-10-23 |
 | [I 1 30](I%201%2030%20Loi%20concernant%20la%20poursuite%20et%20le%20jugement%20des%20infractions%20commises%20apr%C3%A8s%20le%2031%20d%C3%A9cembre%201956%E2%80%A6.md) | Loi concernant la poursuite et le jugement des infractions commises après le 31 décembre 1956 en matière de contrôle des prix |  | 1960-05-06 | 1960-05-06 |
 | [I 1 40.04](I%201%2040.04%20R%C3%A8glement%20sur%20la%20r%C3%A9gale%20des%20march%C3%A9s.md) | Règlement sur la régale des marchés |  | 1973-07-01 | 1973-07-01 |
