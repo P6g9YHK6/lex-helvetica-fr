@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [821.0.1](821.0.1%20Loi%20sur%20la%20sant%C3%A9%20%28LSan%29.md) | Loi sur la santé | LSan | 2001-01-01 | 2001-01-01 ([FR BL/AGS 1999 f 430 / d 439](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9989/pdf_file)) |
 | [821.0.13](821.0.13%20Ordonnance%20sur%20le%20Conseil%20de%20sant%C3%A9.md) | Ordonnance sur le Conseil de santé |  | 2001-01-01 | 2001-01-01 |
