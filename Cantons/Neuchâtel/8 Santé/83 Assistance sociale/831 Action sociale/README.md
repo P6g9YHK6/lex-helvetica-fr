@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [831.01](831.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27action%20sociale%20%28RELASoc%29.md) | Règlement d'exécution de la loi sur l'action sociale | RELASoc | 1997-01-01 | 1997-01-01 |
 | [831.2](831.2%20D%C3%A9cret%20portant%20cr%C3%A9ation%20d%27un%20fonds%20de%20d%C3%A9sendettement%20et%20de%20pr%C3%A9vention%20sociale%20en%20faveur%E2%80%A6.md) | Décret portant création d'un fonds de désendettement et de prévention sociale en faveur de la famille |  | 1994-05-01 | 1994-05-01 |
 | [831.3](831.3%20Loi%20sur%20la%20lutte%20et%20la%20pr%C3%A9vention%20contre%20le%20surendettement%20%28LLPS%29.md) | Loi sur la lutte et la prévention contre le surendettement | LLPS | 1999-01-01 | 1999-01-01 |
+| [831.30](831.30%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20lutte%20et%20la%20pr%C3%A9vention%20contre%20le%20surendettement%20%28RLLPS%29.md) | Règlement d’exécution de la loi sur la lutte et la prévention contre le surendettement | RLLPS | 1999-08-11 | 1999-08-11 |
