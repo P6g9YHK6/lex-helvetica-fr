@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [670.95.7](670.95.7%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20de%20Zoug%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-ZG%29.md) | ARRÊTÉ accordant la réciprocité au Canton de Zoug en matière de droit de mutation | ArMut-ZG | 1950-02-14 | 1950-02-14 |
 | [670.95.8](670.95.8%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20au%20Canton%20des%20Grisons%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-GR%29.md) | ARRÊTÉ accordant la réciprocité au Canton des Grisons en matière de droit de mutation | ArMut-GR | 1957-05-31 | 1957-05-31 |
 | [670.97.1](670.97.1%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-TH%29.md) | ARRÊTÉ accordant la réciprocité, en matière d'impôt sur les successions et donations, au Canton de Thurgovie | ArSucc-TH | 1968-06-16 | 1968-06-16 |
+| [670.97.2](670.97.2%20ARR%C3%8AT%C3%89%20accordant%20la%20r%C3%A9ciprocit%C3%A9%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-AR%29.md) | ARRÊTÉ accordant la réciprocité, en matière d'impôt sur les successions et donations, au Canton d'Appenzell, Rhodes extérieures | ArSucc-AR | 1969-11-21 | 1969-11-21 |
 | [670.98](670.98%20CONCORDAT%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%27interdiction%20des%20arrangements%E2%80%A6%20%28C-CHIAF%29.md) | CONCORDAT entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | C-CHIAF | 1960-01-07 | 1960-01-07 |
