@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [0.946.292.361](0.946.292.361%20Accord%20de%20commerce%2C%20de%20promotion%20et%20de%20protection%20des%20investissements%20avec%20la%20R%C3%A9publique%E2%80%A6%20%281973%29.md) | Accord de commerce, de promotion et de protection des investissements du 28 février 1973 entre la Confédération Suisse et la République Centrafricaine |  | 1973-07-04 | 1973-07-04 ([RO 1973 1275](https://fedlex.data.admin.ch/eli/oc/1973/1275_1275_1275)) |
 | [0.946.292.451](0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md) | Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili |  | 1899-01-31 | 1899-01-31 ([RO 17 51](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.292.451.1](0.946.292.451.1%20Accord%20commercial%20compl%C3%A9mentaire%20avec%20le%20Chili%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord commercial complémentaire entre la Suisse et le Chili, du 17 juin 1955 (avec échange de lettres) |  | 1955-07-01 | 1955-07-01 ([RO 1955 705](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
+| [0.946.292.491](0.946.292.491%20Accord%20de%20commerce%20avec%20la%20R%C3%A9publique%20populaire%20de%20Chine%20%281974%29.md) | Accord de commerce du 20 décembre 1974 entre la Confédération suisse et la République populaire de Chine |  | 1975-04-30 | 1975-04-30 ([RO 1975 1202](https://fedlex.data.admin.ch/eli/oc/1975/1202_1202_1202)) |
 | [0.946.292.721](0.946.292.721%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 18 octobre 1962 entre la Confédération suisse et la République du Congo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([RO 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 26 juin 1962 entre la Confédération Suisse et la République de Côte-d'Ivoire |  | 1962-12-18 | 1962-12-18 ([RO 1963 266](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
 | [0.946.293.211](0.946.293.211%20Arrangement%20commercial%20provisoire%20avec%20l%27%C3%89gypte%20%281930%29.md) | Arrangement commercial provisoire du 19 avril 1930 entre la Suisse et l'Égypte |  | 1930-04-19 | 1930-04-19 ([RO 46 321](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
