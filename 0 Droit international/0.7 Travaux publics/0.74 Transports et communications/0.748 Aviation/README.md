@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 83](https://img.shields.io/badge/Actes-83-A3261F)
+![Actes: 84](https://img.shields.io/badge/Actes-84-A3261F)
 
 ## Actes
 
@@ -46,6 +46,7 @@
 | [0.748.127.194.87](0.748.127.194.87%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 21 mai 1993 entre la Confédération suisse et la République de Lettonie relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-16 | 1997-04-16 ([RO 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.94](0.748.127.194.94%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lib%C3%A9ria%20relatif%20%C3%A0%20l%27%C3%A9tablissement%20et%20%C3%A0%20l%27exploitation%20de%20services%E2%80%A6%20%281961%29.md) | Accord du 31 août 1961 entre la Confédération Suisse et la République de Libéria relatif à l'établissement et à l'exploitation de services aériens entre leurs territoires respectifs et au-delà |  | 1963-07-25 | 1963-07-25 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20%281951%29.md) | Accord du 9 avril 1951 relatif aux transports aériens entre la Suisse et le Grand-Duché de Luxembourg |  | 1953-02-27 | 1953-02-27 ([RO 1953 1233](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
+| [0.748.127.195.19](0.748.127.195.19%20Accord%20avec%20Macao%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281995%29.md) | Accord du 5 septembre 1995 entre la Confédération suisse et Macao relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-21 | 1997-04-21 ([RO 2005 2631](https://fedlex.data.admin.ch/eli/oc/2005/457)) |
 | [0.748.127.195.27](0.748.127.195.27%20Accord%20avec%20la%20Malaisie%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281968%29.md) | Accord du 6 septembre 1968 entre la Suisse et la Malaisie relatif aux transports aériens réguliers |  | 1970-03-04 | 1997-03-15 ([RO 1970 536](https://fedlex.data.admin.ch/eli/oc/1970/536_536_536)) |
 | [0.748.127.195.41](0.748.127.195.41%20Accord%20avec%20la%20R%C3%A9publique%20du%20Mali%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281981%29.md) | Accord du 27 juin 1981 entre la Confédération suisse et la République du Mali relatif au trafic aérien de lignes (avec annexe) |  | 1989-10-04 | 1989-10-04 ([RO 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.195.492](0.748.127.195.492%20Accord%20avec%20le%20Maroc%20relatif%20aux%20transports%20a%C3%A9riens%20non%20r%C3%A9guliers%20%281962%29.md) | Accord du 5 juillet 1962 entre la Suisse et le Maroc relatif aux transports aériens non réguliers |  | 1964-03-19 | 1964-03-19 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
