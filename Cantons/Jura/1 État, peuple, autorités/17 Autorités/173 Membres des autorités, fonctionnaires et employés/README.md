@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
 | [173.111.51](173.111.51%20Directives%20concernant%20l%E2%80%99octroi%20de%20cong%C3%A9s%20extraordinaires%20pour%20les%20besoins%20du%20perfectionnement%E2%80%A6.md) | Directives concernant l’octroi de congés extraordinaires pour les besoins du perfectionnement professionnel, de l’acquisition d’une formation professionnelle ou pour l’exercice d’une activité sportive |  | 1982-05-04 | 1982-05-04 |
 | [173.113.1](173.113.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20gouvernementales%20en%20mati%C3%A8re%20de%20d%C3%A9mission%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences gouvernementales en matière de démission au chef du Service du personnel |  | 1981-10-01 | 1981-10-01 |
+| [173.114.1](173.114.1%20R%C3%A8glement%20de%20la%20commission%20du%20personnel%20de%20l%E2%80%99administration%20jurassienne.md) | Règlement de la commission du personnel de l’administration jurassienne |  | 1991-01-15 | 1991-01-15 |
 | [173.116.1](173.116.1%20Ordonnance%20fixant%20la%20comp%C3%A9tence%20d%E2%80%99autoriser%20les%20magistrats%20et%20fonctionnaires%20%C3%A0%20d%C3%A9poser%20en%20justice.md) | Ordonnance fixant la compétence d’autoriser les magistrats et fonctionnaires à déposer en justice |  | 1982-10-01 | 1982-10-01 |
 | [173.12](173.12%20Loi%20concernant%20le%20statut%20des%20membres%20de%20la%20fonction%20publique%20exer%C3%A7ant%20un%20mandat%20de%20parlementaire%E2%80%A6.md) | Loi concernant le statut des membres de la fonction publique exerçant un mandat de parlementaire fédéral |  | 1990-09-01 | 1990-09-01 |
 | [173.31](173.31%20Ordonnance%20sur%20la%20promesse%20solennelle.md) | Ordonnance sur la promesse solennelle |  | 1983-11-01 | 1983-11-01 |
