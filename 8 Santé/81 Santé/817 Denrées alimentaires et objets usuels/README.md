@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [817.022.361](817.022.361%20Ordonnance%20du%20DFI%20sur%20les%20pratiques%20et%20traitements%20oenologiques%20autoris%C3%A9s.md) | Ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements oenologiques autorisés |  | 2002-05-01 | 2002-05-01 ([RO 2002 665](https://fedlex.data.admin.ch/eli/oc/2002/132)) |
 | [817.04](817.04%20Ordonnance%20sur%20les%20objets%20usuels%20%28OUs%29.md) | Ordonnance du 1<sup>er</sup> mars 1995 sur les objets usuels (OUs) | OUs | 1995-07-01 | 2002-05-01 ([RO 2002 669](https://fedlex.data.admin.ch/eli/oc/2002/133)) |
 | [817.042.1](817.042.1%20Ordonnance%20du%20DFI%20sur%20les%20cosm%C3%A9tiques%20%28OCos%29.md) | Ordonnance du DFI du 26 juin 1995 sur les cosmétiques (OCos) | OCos | 1995-07-01 | 2002-05-01 ([RO 2002 791](https://fedlex.data.admin.ch/eli/oc/2002/146)) |
+| [817.044.1](817.044.1%20Ordonnance%20du%20DFI%20sur%20la%20s%C3%A9curit%C3%A9%20des%20jouets%20%28Ordonnance%20sur%20les%20jouets%2C%20OSJo%29.md) | Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo) | OSJo | 2002-05-01 | 2002-05-01 ([RO 2002 1082](https://fedlex.data.admin.ch/eli/oc/2002/173)) |
 | [817.045.1](817.045.1%20Ordonnance%20du%20DFI%20sur%20les%20g%C3%A9n%C3%A9rateurs%20d%27a%C3%A9rosols%20%28OA%C3%A9ro%29.md) | Ordonnance du DFI du 26 juin 1995 sur les générateurs d'aérosols (OAéro) | OAéro | 1995-07-01 | 2002-05-01 ([RO 2002 836](https://fedlex.data.admin.ch/eli/oc/2002/147)) |
 | [817.051](817.051%20Ordonnance%20du%20DFI%20sur%20les%20exigences%20d%27ordre%20hygi%C3%A9nique%E2%80%A6%20%28Ordonnance%20sur%20l%27hygi%C3%A8ne%2C%20OHyg%29.md) | Ordonnance du DFI du 26 juin 1995 sur les exigences d'ordre hygiénique et microbiologique concernant les denrées alimentaires, les objets usuels, les locaux, les installations et le personnel (Ordonnance sur l'hygiène, OHyg) | OHyg | 1995-07-01 | 2002-05-01 ([RO 2002 839](https://fedlex.data.admin.ch/eli/oc/2002/148)) |
 | [817.141](817.141%20Ordonnance%20r%C3%A9glant%20la%20d%C3%A9signation%20des%20fromages%20suisses.md) | Ordonnance du 10 décembre 1981 réglant la désignation des fromages suisses |  | 1982-01-01 | 2002-05-01 ([RO 2002 848](https://fedlex.data.admin.ch/eli/oc/2002/149)) |
