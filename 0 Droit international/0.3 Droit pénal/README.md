@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.31](0.31%20R%C3%A9pression%20de%20certains%20d%C3%A9lits/) | Répression de certains délits | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.31%20R%C3%A9pression%20de%20certains%20d%C3%A9lits/0.311.21%20Convention%20sur%20la%20lutte%20contre%20la%20corruption%20d%27agents%20publics%20%C3%A9trangers%20dans%20les%20transactions%E2%80%A6%20%281997%29.md">0.311.21</a> Convention du 17 décembre 1997 sur la lutte contre la corruption d&#x27;agents publics étrangers dans les transactions commerciales internationales (avec annexe)</details> |
 | [0.35](0.35%20Entraide%20judiciaire/) | Entraide judiciaire. Extradition | <details><summary>48 actes, voir le contenu</summary>📂 <a href="0.35%20Entraide%20judiciaire/0.351%20Entraide%20judiciaire/">0.351</a> Entraide judiciaire (11)<br>📂 <a href="0.35%20Entraide%20judiciaire/0.353%20Extradition/">0.353</a> Extradition (37)</details> |
-| [0.36](0.36%20Coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police/) | Coopération entre les autorités de police | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.36%20Coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police/0.360%20Coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police%20avec%20des%20%C3%89tats%E2%80%A6/">0.360</a> Coopération entre les autorités de police avec des États individuels (1)</details> |
+| [0.36](0.36%20Coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police/) | Coopération entre les autorités de police | <details><summary>2 actes, voir le contenu</summary>📂 <a href="0.36%20Coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police/0.360%20Coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police%20avec%20des%20%C3%89tats%E2%80%A6/">0.360</a> Coopération entre les autorités de police avec des États individuels (2)</details> |
