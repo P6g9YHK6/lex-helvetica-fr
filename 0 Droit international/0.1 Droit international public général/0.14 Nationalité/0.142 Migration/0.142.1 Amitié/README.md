@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
@@ -14,6 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.142.111.361](0.142.111.361%20Trait%C3%A9%20d%27%C3%A9tablissement%20avec%20l%27Empire%20allemand%20%281909%29.md) | Traité d'établissement du 13 novembre 1909 entre la Confédération suisse et l'Empire allemand |  | 1911-10-01 | 1911-10-01 ([RO 27 677](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
 | [0.142.111.631.7](0.142.111.631.7%20D%C3%A9claration%20avec%20l%27Autriche-Hongrie%20au%20sujet%20du%20rapatriement%20d%27individus%20ayant%20perdu%20leur%20droit%E2%80%A6%20%281887%29.md) | Déclaration du 21/28 octobre 1887 entre la Suisse et l'Autriche-Hongrie au sujet du rapatriement d'individus ayant perdu leur droit de cité primitif |  | 1887-10-28 | 1887-10-28 ([RO 10 266](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20D%C3%A9claration%20avec%20l%27Autriche%20concernant%20le%20droit%20de%20refoulement%20r%C3%A9ciproque%20sur%20la%20ligne%20de%20chemin%E2%80%A6%20%281911%29.md) | Déclaration du 15 mars 1911 entre la Suisse et l'Autriche concernant le droit de refoulement réciproque sur la ligne de chemin de fer St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RO 27 123](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.721](0.142.111.721%20Trait%C3%A9%20d%27%C3%A9tablissement%20avec%20la%20Belgique%20%281887%29.md) | Traité d'établissement du 4 juin 1887 entre la Suisse et la Belgique |  | 1888-06-07 | 1888-06-07 ([RO 10 540](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
