@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 58](https://img.shields.io/badge/Actes-58-A3261F)
+![Actes: 59](https://img.shields.io/badge/Actes-59-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [0.831.109.232.1](0.831.109.232.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Canada%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 24 février 1994 entre la Confédération suisse et le Canada (avec protocole final) |  | 1995-10-01 | 1995-10-01 ([RO 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.12](0.831.109.232.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281994%29.md) | Arrangement administratif du 24 février 1994 concernant les modalités d'application de la Convention de sécurité sociale du 24 février 1994 entre la Confédération suisse et le Canada |  | 1995-10-01 | 1995-10-01 ([RO 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
 | [0.831.109.232.2](0.831.109.232.2%20Entente%20en%20mati%C3%A8re%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Qu%C3%A9bec%20%28avec%20protocole%20final%29.md) | Entente du 25 février 1994 en matière de sécurité sociale entre la Confédération suisse et le Québec (avec protocole final) |  | 1995-10-01 | 1995-10-01 ([RO 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
+| [0.831.109.232.22](0.831.109.232.22%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20l%27Entente%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281994%29.md) | Arrangement administratif du 25 février 1994 concernant les modalités d'application de l'Entente de sécurité sociale entre la Confédération suisse et le Québec |  | 1995-10-01 | 1995-10-01 ([RO 1995 4311](https://fedlex.data.admin.ch/eli/oc/1995/4311_4311_4311)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convention%20avec%20l%27Espagne%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20%28avec%20protocole%20final%20et%20%C3%A9change%20de%20lettres%29%20%281959%29.md) | Convention du 21 septembre 1959 entre la Suisse et l'Espagne sur la sécurité sociale (avec protocole final et échange de lettres) |  | 1960-07-01 | 1970-09-01 ([RO 1960 833](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20l%27Espagne%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 13 octobre 1969 entre la Confédération suisse et l'Espagne (avec protocole final) |  | 1970-09-01 | 1983-11-01 ([RO 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.332.21](0.831.109.332.21%20Arrangement%20administratif%20concernant%20l%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%E2%80%A6%20%281990%29.md) | Arrangement administratif du 19 avril 1990 concernant l'application de la Convention de sécurité sociale entre la Suisse et l'Espagne du 13 octobre 1969 dans sa teneur modifiée par l'Avenant du 11 juin 1982 |  | 1990-08-01 | 1990-08-01 ([RO 1990 1273](https://fedlex.data.admin.ch/eli/oc/1990/1273_1273_1273)) |
