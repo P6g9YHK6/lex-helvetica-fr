@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [0.274.131](0.274.131%20Convention%20relative%20%C3%A0%20la%20signification%20et%20la%20notification%20%C3%A0%20l%27%C3%A9tranger%20des%20actes%20judiciaires%E2%80%A6%20%281965%29.md) | Convention du 15 novembre 1965 relative à la signification et la notification à l'étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale (avec annexe) |  | 1995-01-01 | 2002-12-05 ([RO 2003 733](https://fedlex.data.admin.ch/eli/oc/2003/143)) |
 | [0.274.132](0.274.132%20Convention%20sur%20l%27obtention%20des%20preuves%20%C3%A0%20l%27%C3%A9tranger%20en%20mati%C3%A8re%20civile%20ou%20commerciale%20%281970%29.md) | Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale |  | 1995-01-01 | 2001-06-01 ([RO 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.133](0.274.133%20Convention%20tendant%20%C3%A0%20faciliter%20l%27acc%C3%A8s%20international%20%C3%A0%20la%20justice%20%281980%29.md) | Convention du 25 octobre 1980 tendant à faciliter l'accès international à la justice (avec annexe) |  | 1995-01-01 | 2002-07-01 ([RO 2002 2822](https://fedlex.data.admin.ch/eli/oc/2002/415)) |
+| [0.274.137](0.274.137%20Accord%20europ%C3%A9en%20sur%20la%20transmission%20des%20demandes%20d%27assistance%20judiciaire%20%281977%29.md) | Accord européen du 27 janvier 1977 sur la transmission des demandes d'assistance judiciaire |  | 1995-01-02 | 2004-03-02 ([RO 2004 3457](https://fedlex.data.admin.ch/eli/oc/2004/463)) |
 | [0.274.15](0.274.15%20Convention%20sur%20le%20recouvrement%20des%20aliments%20%C3%A0%20l%27%C3%A9tranger%20%281956%29.md) | Convention du 20 juin 1956 sur le recouvrement des aliments à l'étranger |  | 1977-11-04 | 2003-12-12 ([RO 2004 2517](https://fedlex.data.admin.ch/eli/oc/2004/300)) |
 | [0.274.161](0.274.161%20Convention%20europ%C3%A9enne%20dans%20le%20domaine%20de%20l%27information%20sur%20le%20droit%20%C3%A9tranger%20%281968%29.md) | Convention européenne du 7 juin 1968 dans le domaine de l'information sur le droit étranger |  | 1970-11-20 | 1992-12-15 ([RO 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
 | [0.274.181.361](0.274.181.361%20D%C3%A9claration%20avec%20l%27Empire%20allemand%20au%20sujet%20de%20la%20correspondance%20directe%E2%80%A6%20%28avec%20liste%29.md) | Déclaration du 1<sup>er</sup>/13 décembre 1878 entre la Suisse et l'Empire allemand au sujet de la correspondance directe entre les autorités judiciaires des deux pays (avec liste) |  | 1879-01-01 | 2001-09-01 ([RO 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
