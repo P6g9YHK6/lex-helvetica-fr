@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
+![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [10](10%20Fondement/) | Fondement | <details><summary>3 actes, voir le contenu</summary>📂 <a href="10%20Fondement/105%20Territoire%20cantonal/">105</a> Territoire cantonal (2)<br>📂 <a href="10%20Fondement/107%20Information%20du%20public/">107</a> Information du public (1)</details> |
+| [10](10%20Fondement/) | Fondement | <details><summary>4 actes, voir le contenu</summary>📂 <a href="10%20Fondement/103%20Publications%20officielles/">103</a> Publications officielles (1)<br>📂 <a href="10%20Fondement/105%20Territoire%20cantonal/">105</a> Territoire cantonal (2)<br>📂 <a href="10%20Fondement/107%20Information%20du%20public/">107</a> Information du public (1)</details> |
 | [12](12%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/) | Droit de cité, établissement, séjour | <details><summary>3 actes, voir le contenu</summary>📂 <a href="12%20Droit%20de%20cit%C3%A9%2C%20%C3%A9tablissement%2C%20s%C3%A9jour/122%20%C3%89tablissement%20et%20s%C3%A9jour/">122</a> Établissement et séjour (3)</details> |
 | [14](14%20Droits%20politiques/) | Droits politiques | <details><summary>1 actes, voir le contenu</summary>📂 <a href="14%20Droits%20politiques/141%20%C3%89lections%20et%20votations/">141</a> Élections et votations (1)</details> |
 | [15](15%20Autorit%C3%A9s/) | Autorités | <details><summary>23 actes, voir le contenu</summary>📂 <a href="15%20Autorit%C3%A9s/151%20Grand%20Conseil/">151</a> Grand Conseil (2)<br>📂 <a href="15%20Autorit%C3%A9s/152%20Conseil-ex%C3%A9cutif%20et%20administration/">152</a> Conseil-exécutif et administration (10)<br>📂 <a href="15%20Autorit%C3%A9s/153%20Fonction%20publique/">153</a> Fonction publique (7)<br>📂 <a href="15%20Autorit%C3%A9s/154%20%C3%89moluments%2C%20taxe%20sur%20la%20valeur%20ajout%C3%A9e/">154</a> Émoluments, taxe sur la valeur ajoutée (4)</details> |
