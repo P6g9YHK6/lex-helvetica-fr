@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [633.409](633.409%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Berne%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Berne concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1971-01-01 | 1971-01-01 |
 | [633.410](633.410%20Convention%20entre%20les%20cantons%20de%20Vaud%20et%20de%20Neuch%C3%A2tel%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Vaud et de Neuchâtel concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1972-01-01 | 1972-01-01 |
 | [633.411](633.411%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20B%C3%A2le-Campagne%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Bâle-Campagne concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1973-01-03 | 1973-01-03 |
+| [633.412](633.412%20Convention%20entre%20les%20cantons%20de%20Saint-Gall%20et%20de%20Neuch%C3%A2tel%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Saint-Gall et de Neuchâtel concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1973-10-26 | 1973-10-26 |
