@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [0.822.724.1](0.822.724.1%20Convention%20no%20141%20concernant%20les%20organisations%20de%20travailleurs%20ruraux%20et%20leur%20r%C3%B4le%20dans%E2%80%A6%20%281975%29.md) | Convention n<sup>o</sup> 141 du 23 juin 1975 concernant les organisations de travailleurs ruraux et leur rôle dans le développement économique et social |  | 1978-05-23 | 2004-11-30 ([RO 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
 | [0.822.724.2](0.822.724.2%20Convention%20no%20142%20concernant%20le%20r%C3%B4le%20de%20l%27orientation%20et%20de%20la%20formation%20professionnelle%20dans%E2%80%A6%20%281975%29.md) | Convention n<sup>o</sup> 142 du 23 juin 1975 concernant le rôle de l'orientation et de la formation professionnelle dans la mise en valeur des ressources humaines |  | 1978-05-23 | 2004-12-09 ([RO 2005 1771](https://fedlex.data.admin.ch/eli/oc/2005/289)) |
 | [0.822.724.4](0.822.724.4%20Convention%20no%20144%20concernant%20les%20consultations%20tripartites%20destin%C3%A9es%20%C3%A0%20promouvoir%20la%20mise%E2%80%A6%20%281976%29.md) | Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail |  | 2001-06-28 | 2001-06-28 ([RO 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
+| [0.822.725.0](0.822.725.0%20Convention%20no%20150%20concernant%20l%27administration%20du%20travail%20-%20r%C3%B4le%2C%20fonctions%20et%20organisation%20%281978%29.md) | Convention n<sup>o</sup> 150 du 26 juin 1978 concernant l'administration du travail: rôle, fonctions et organisation |  | 1982-03-03 | 2005-02-16 ([RO 2005 1773](https://fedlex.data.admin.ch/eli/oc/2005/290)) |
 | [0.822.725.1](0.822.725.1%20Convention%20no%20151%20concernant%20la%20protection%20du%20droit%20d%27organisation%20et%20les%20proc%C3%A9dures%E2%80%A6%20%281978%29.md) | Convention n<sup>o</sup> 151 du 27 juin 1978 concernant la protection du droit d'organisation et les procédures de détermination des conditions d'emploi dans la fonction publique |  | 1982-03-03 | 2004-12-30 ([RO 2005 1775](https://fedlex.data.admin.ch/eli/oc/2005/291)) |
 | [0.822.725.22](0.822.725.22%20Accord%20europ%C3%A9en%20relatif%20au%20travail%20des%20%C3%A9quipages%20des%20v%C3%A9hicules%20effectuant%20des%20transports%E2%80%A6%20%28AETR%29.md) | Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe) | AETR | 2000-10-04 | 2000-10-04 ([RO 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.9](0.822.725.9%20Convention%20no%20159%20concernant%20la%20r%C3%A9adaptation%20professionnelle%20et%20l%27emploi%20des%20personnes%E2%80%A6%20%281983%29.md) | Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées |  | 1986-06-20 | 2002-04-09 ([RO 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
