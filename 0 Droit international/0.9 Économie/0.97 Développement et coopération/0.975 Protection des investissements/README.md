@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [0.975.256.3](0.975.256.3%20Accord%20avec%20les%20%C3%89tats-Unis%20Mexicains%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 10 juillet 1995 entre la Confédération suisse et les États-Unis Mexicains concernant la promotion et la protection réciproque des investissements (avec annexe et prot.) |  | 1996-03-14 | 1996-03-14 ([RO 2012 681](https://fedlex.data.admin.ch/eli/oc/2012/103)) |
 | [0.975.261.8](0.975.261.8%20Convention%20avec%20la%20R%C3%A9publique%20d%27Ouganda%20concernant%20l%27encouragement%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 23 août 1971 entre la Confédération Suisse et la République d'Ouganda concernant l'encouragement et la protection réciproque des investissements (avec prot.) |  | 1972-05-08 | 1972-05-08 ([RO 1972 2524](https://fedlex.data.admin.ch/eli/oc/1972/2471_2524_2301)) |
 | [0.975.262.1](0.975.262.1%20Accord%20avec%20la%20R%C3%A9publique%20d%27Ouzb%C3%A9kistan%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281993%29.md) | Accord du 16 avril 1993 entre la Confédération suisse et la République d'Ouzbékistan concernant la promotion et la protection réciproque des investissements |  | 1993-11-05 | 1993-11-05 ([RO 1999 2111](https://fedlex.data.admin.ch/eli/oc/1999/329)) |
+| [0.975.262.3](0.975.262.3%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20du%20Pakistan%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281995%29.md) | Accord du 11 juillet 1995 entre la Confédération suisse et la République islamique du Pakistan concernant la promotion et la protection réciproque des investissements |  | 1996-05-06 | 1996-05-06 ([RO 1998 2601](https://fedlex.data.admin.ch/eli/oc/1998/2601_2601_2601)) |
 | [0.975.262.7](0.975.262.7%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Panama%20concernant%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord du 19 octobre 1983 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République du Panama concernant la promotion et la protection des investissements (avec échange de lettres) |  | 1985-08-22 | 1985-08-22 ([RO 1985 1376](https://fedlex.data.admin.ch/eli/oc/1985/1376_1376_1376)) |
 | [0.975.263.2](0.975.263.2%20Accord%20avec%20la%20R%C3%A9publique%20du%20Paraguay%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281992%29.md) | Accord du 31 janvier 1992 entre la Confédération suisse et la République du Paraguay concernant la promotion et la protection réciproque des investissements |  | 1992-09-28 | 1992-09-28 ([RO 1992 2384](https://fedlex.data.admin.ch/eli/oc/1992/2384_2384_2384)) |
 | [0.975.264.1](0.975.264.1%20Accord%20avec%20la%20R%C3%A9publique%20P%C3%A9rou%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 22 novembre 1991 entre la Confédération suisse et la République Pérou concernant la promotion et la protection réciproque des investissements |  | 1993-11-23 | 1993-11-23 ([RO 1999 1607](https://fedlex.data.admin.ch/eli/oc/1999/241)) |
