@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 98](https://img.shields.io/badge/Actes-98-A3261F)
+![Actes: 99](https://img.shields.io/badge/Actes-99-A3261F)
 
 ## Domaines
 
@@ -64,6 +64,7 @@
 | [0.142.113.498](0.142.113.498%20Accord%20avec%20la%20France%20relatif%20aux%20travailleurs%20frontaliers%20%281958%29.md) | Accord du 15 avril 1958 entre la Suisse et la France relatif aux travailleurs frontaliers |  | 1958-04-15 | 1958-04-15 ([RO 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.721](0.142.113.721%20Convention%20d%27%C3%A9tablissement%20et%20de%20protection%20juridique%20avec%20la%20Gr%C3%A8ce%20%281927%29.md) | Convention d'établissement et de protection juridique du 1<sup>er</sup> décembre 1927 entre la Suisse et la Grèce |  | 1928-11-30 | 1928-11-30 ([RO 44 866](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20%C3%89change%20de%20lettres%20avec%20la%20Gr%C3%A8ce%20concernant%20le%20traitement%20administratif%20des%20ressortissants%20d%27un%E2%80%A6%20%281992%29.md) | Échange de lettres du 12 mars 1992 entre la Suisse et la Grèce concernant le traitement administratif des ressortissants d'un pays dans l'autre après une résidence régulière et ininterrompue de cinq ans |  | 1992-07-01 | 1992-07-01 ([RO 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
+| [0.142.114.182](0.142.114.182%20%C3%89change%20de%20notes%20avec%20la%20Hongrie%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281990%29.md) | Échange de notes du 7 août 1990 entre la Suisse et la Hongrie concernant la suppression réciproque du visa |  | 1990-08-22 | 1997-06-19 ([RO 2003 626](https://fedlex.data.admin.ch/eli/oc/2003/126)) |
 | [0.142.114.189](0.142.114.189%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Hongrie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20Arrangement%29.md) | Accord du 4 février 1994 entre le Conseil fédéral suisse et le Gouvernement de la République de Hongrie relatif à la réadmission et à la remise de personnes à la frontière (avec  Arrangement) |  | 1995-06-08 | 1995-06-08 ([RO 1995 3958](https://fedlex.data.admin.ch/eli/oc/1995/3958_3958_3958)) |
 | [0.142.114.231](0.142.114.231%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20d%27%C3%A9tablissement%20avec%20Sa%20Majest%C3%A9%20le%20Roi%20du%20Royaume-Uni%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié et d'établissement du 14 août 1948 entre la Confédération suisse et Sa Majesté le Roi du Royaume-Uni de la Grande-Bretagne et de l'Irlande et des Dominions britanniques au-delà des mers, au nom du Dominion de l'Inde (avec prot. fin.) |  | 1949-05-05 | 1949-05-05 ([RO 1949 429](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
 | [0.142.114.361](0.142.114.361%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27Empire%20de%20Perse%20%28Iran%29%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec prot. fin.) |  | 1935-06-01 | 1935-06-01 ([RO 51 422](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
