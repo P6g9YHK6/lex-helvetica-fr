@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [172.220.111.6](172.220.111.6%20Ordonnance%20concernant%20les%20employ%C3%A9s%20nomm%C3%A9s%20pour%20une%20dur%C3%A9e%E2%80%A6%20%28Ordonnance%20sur%20la%20dur%C3%A9e%20de%20fonction%29.md) | Ordonnance du 17 octobre 2001 concernant les employés nommés pour une durée de fonction (Ordonnance sur la durée de fonction) |  | 2002-01-01 | 2002-01-01 ([RO 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Ordonnance%20sur%20le%20personnel%20des%20services%20de%20nettoyage.md) | Ordonnance sur le personnel des services de nettoyage |  | 2002-01-01 | 2002-01-01 ([RO 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.112](172.220.112%20Ordonnance%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20pour%E2%80%A6.md) | Ordonnance du 20 décembre 2000 concernant l'entrée en vigueur de la loi sur le personnel de la Confédération pour les CFF et le maintien en vigueur de certains actes législatifs (Ordonnance concernant la mise en vigueur de la LPers pour les CFF) |  | 2001-01-01 | 2001-01-01 ([RO 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
+| [172.220.114](172.220.114%20Ordonnance%20sur%20le%20personnel%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20%28OPersTF%29.md) | Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF) | OPersTF | 2002-01-01 | 2002-01-01 ([RO 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
