@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [0.741.619.136](0.741.619.136%20Accord%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20postes%20et%20des%20chemins%20de%20fer%20et%20le%20ministre%E2%80%A6%20%281953%29.md) | Accord du 17 décembre 1953 entre le Département fédéral des postes et des chemins de fer et le ministre des transports de la République fédérale d'Allemagne sur le transport professionnel de personnes et de choses par route (avec annexes) |  | 1954-02-01 | 1954-02-01 ([RO 1954 449](https://fedlex.data.admin.ch/eli/oc/1954/434_449_333)) |
 | [0.741.619.163](0.741.619.163%20Accord%20avec%20l%27Autriche%20relatif%20aux%20transports%20internationaux%20par%20route%20%281958%29.md) | Accord du 22 octobre 1958 entre la Suisse et l'Autriche relatif aux transports internationaux par route |  | 1959-04-04 | 1980-08-01 ([RO 1980 1018](https://fedlex.data.admin.ch/eli/oc/1980/1018_1018_1018)) |
 | [0.741.619.172](0.741.619.172%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20de%20Belgique%20relatif%20aux%20transports%20internationaux%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 25 février 1975 entre le Conseil fédéral suisse et le Gouvernement du Royaume de Belgique relatif aux transports internationaux par route (avec prot.) |  | 1975-07-24 | 1975-07-24 ([RO 1975 1442](https://fedlex.data.admin.ch/eli/oc/1975/1443_1442_1443)) |
+| [0.741.619.314](0.741.619.314%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20du%20Danemark%20relatif%20aux%20transports%20internationaux%20par%E2%80%A6%20%281981%29.md) | Accord du 27 août 1981 entre le Conseil fédéral suisse et le Gouvernement du Royaume du Danemark relatif aux transports internationaux par route |  | 1982-03-25 | 1982-03-25 ([RO 1982 921](https://fedlex.data.admin.ch/eli/oc/1982/921_921_921)) |
 | [0.741.619.332](0.741.619.332%20Accord%20avec%20l%27Espagne%20relatif%20aux%20transports%20internationaux%20par%20route%20%281963%29.md) | Accord du 23 janvier 1963 entre la Suisse et l'Espagne relatif aux transports internationaux par route |  | 1963-08-21 | 1963-08-21 ([RO 1963 759](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.349.6](0.741.619.349.6%20%C3%89change%20de%20lettres%20avec%20la%20France%20au%20sujet%20de%20la%20suppression%20du%20chemin%20de%20fer%E2%80%A6%20%281965%29.md) | Échange de lettres du 24 juillet 1965 entre la Suisse et la France au sujet de la suppression du chemin de fer Nyon-Crassier-Divonne et son remplacement par un service automobile |  | 1965-07-24 | 1965-07-24 ([RO 1965 819](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accord%20avec%20la%20France%20sur%20le%20r%C3%A9gime%20de%20la%20route%20internationale%20de%20Grand%20Lucelle%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Accord du 29 janvier 1937 entre la Suisse et la France sur le régime de la route internationale de Grand Lucelle à Klösterli (avec prot. fin.) |  | 1938-02-05 | 1938-02-05 ([RO 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
