@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.021](172.021%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20administrative%20%28PA%29.md) | Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA) | PA | 1969-10-01 | 2002-01-01 ([RO 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
+| [172.021](172.021%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20administrative%20%28PA%29.md) | Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA) | PA | 1969-10-01 | 2003-01-01 ([RO 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
