@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [922.000](922.000%20Chasse%20et%20protection%20des%20animaux%20en%20g%C3%A9n%C3%A9ral/) | Chasse et protection des animaux en général | <details><summary>1 actes, voir le contenu</summary>📄 <a href="922.000%20Chasse%20et%20protection%20des%20animaux%20en%20g%C3%A9n%C3%A9ral/922.03.2%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20des%20escargots%20%28APEsc%29.md">922.03.2</a> Arrêté concernant la protection des escargots</details> |
+| [922.900](922.900%20Conventions%20%28chasse%20et%20protection%20des%20animaux%29/) | Conventions (chasse et protection des animaux) | <details><summary>1 actes, voir le contenu</summary>📄 <a href="922.900%20Conventions%20%28chasse%20et%20protection%20des%20animaux%29/922.91%20Concordat%20sur%20l%27exercice%20et%20la%20surveillance%20de%20la%20chasse%20%28C-Ch%29.md">922.91</a> Concordat sur l&#x27;exercice et la surveillance de la chasse</details> |
