@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 58](https://img.shields.io/badge/Actes-58-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
 | [173.111.4](173.111.4%20Ordonnance%20sur%20les%20mutations%20d%E2%80%99agents%20de%20l%E2%80%99administration%20jurassienne.md) | Ordonnance sur les mutations d’agents de l’administration jurassienne |  | 1994-03-01 | 1994-03-01 |
 | [173.111.51](173.111.51%20Directives%20concernant%20l%E2%80%99octroi%20de%20cong%C3%A9s%20extraordinaires%20pour%20les%20besoins%20du%20perfectionnement%E2%80%A6.md) | Directives concernant l’octroi de congés extraordinaires pour les besoins du perfectionnement professionnel, de l’acquisition d’une formation professionnelle ou pour l’exercice d’une activité sportive |  | 1982-05-04 | 1982-05-04 |
+| [173.112](173.112%20D%C3%A9cret%20fixant%20la%20cessation%20de%20plein%20droit%20des%20rapports%20de%20service.md) | Décret fixant la cessation de plein droit des rapports de service |  | 2002-01-01 | 2002-01-01 |
 | [173.113.1](173.113.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20gouvernementales%20en%20mati%C3%A8re%20de%20d%C3%A9mission%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences gouvernementales en matière de démission au chef du Service du personnel |  | 1981-10-01 | 1981-10-01 |
 | [173.113.2](173.113.2%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20I%E2%80%99Economie%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de I’Economie et de la Coopération concernant l’engagement d’employés de I’Etat financé totalement par le Fonds de I’assurance-chômage |  | 1997-02-19 | 1997-02-19 |
 | [173.114.1](173.114.1%20R%C3%A8glement%20de%20la%20commission%20du%20personnel%20de%20l%E2%80%99administration%20jurassienne.md) | Règlement de la commission du personnel de l’administration jurassienne |  | 1991-01-15 | 1991-01-15 |
@@ -54,6 +55,7 @@
 | [173.413.200](173.413.200%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2000-01-01 | 2000-01-01 |
 | [173.413.201](173.413.201%20Arr%C3%AAt%C3%A9%20portant%20augmentation%20des%20traitements%20en%20vue%20de%20leur%20adaptation%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté portant augmentation des traitements en vue de leur adaptation au coût de la vie |  | 2001-01-01 | 2001-01-01 |
 | [173.413.202](173.413.202%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2001-01-01 | 2001-01-01 |
+| [173.413.203](173.413.203%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2002-01-01 | 2002-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Directives%20concernant%20la%20r%C3%A9tribution%20des%20jeunes%20gens%20et%20des%20jeunes%20filles%20affect%C3%A9s%2C%20durant%20leurs%E2%80%A6.md) | Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien |  | 1981-06-09 | 1981-06-09 |
 | [173.461.111](173.461.111%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20vers%C3%A9es%20en%20cas%20de%20changement%20du%20lieu%20de%20service.md) | Ordonnance concernant les indemnités versées en cas de changement du lieu de service |  | 2000-01-01 | 2000-01-01 |
