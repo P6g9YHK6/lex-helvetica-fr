@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [132.1](132.1%20Loi%20sur%20la%20juridiction%20des%20prud%27hommes.md) | Loi sur la juridiction des prud'hommes |  | 2003-07-01 | 2003-07-01 |
 | [132.2](132.2%20Loi%20instituant%20le%20tribunal%20des%20baux%20%28LTB%29.md) | Loi instituant le tribunal des baux | LTB | 2003-07-01 | 2003-07-01 |
 | [132.6](132.6%20Loi%20sur%20la%20juridiction%20p%C3%A9nale%20des%20mineurs.md) | Loi sur la juridiction pénale des mineurs |  | 2003-01-01 | 2003-01-01 |
+| [132.62](132.62%20Ordonnance%20sur%20la%20m%C3%A9diation%20dans%20la%20juridiction%20p%C3%A9nale%20des%20mineurs%20%28OMJPM%29.md) | Ordonnance sur la médiation dans la juridiction pénale des mineurs | OMJPM | 2004-01-01 | 2004-01-01 |
