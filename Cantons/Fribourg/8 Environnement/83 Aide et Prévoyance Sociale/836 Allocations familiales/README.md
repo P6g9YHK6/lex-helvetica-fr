@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 1992-01-01 ([FR BL/AGS 1991 f 448 / d 455](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10399/pdf_file)) |
+| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 1995-04-01 ([FR BL/AGS 1994 f 596 / d 601](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10285/pdf_file)) |
