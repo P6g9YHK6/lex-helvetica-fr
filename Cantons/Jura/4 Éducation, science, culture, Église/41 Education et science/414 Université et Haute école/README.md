@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [414.73](414.73%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20intercantonale%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-S2%29.md) | Arrêté portant approbation de la convention intercantonale créant une Haute école spécialisée santé-social de Suisse romande (HES-S2) |  | 2002-11-29 | 2002-11-29 |
 | [414.731](414.731%20Arr%C3%AAt%C3%A9%20portant%20d%C3%A9signation%20de%20l%27instance%20cantonale%20pour%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-S2%29.md) | Arrêté portant désignation de l'instance cantonale pour la Haute école spécialisée santé-social de Suisse romande (HES-S2) |  | 2002-11-29 | 2002-11-29 |
 | [414.74](414.74%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20Ecole%20de%20th%C3%A9%C3%A2tre%E2%80%A6%20%28HETSR%29.md) | Arrêté portant approbation de la convention intercantonale relative à la Haute Ecole de théâtre de Suisse romande (HETSR) | HETSR | 2002-08-01 | 2002-08-01 |
+| [414.75](414.75%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20concernant%20la%20Haute%20Ecole%20ARC%20Berne-Jura-Neuch%C3%A2tel.md) | Arrêté portant approbation de la convention concernant la Haute Ecole ARC Berne-Jura-Neuchâtel |  | 2004-08-01 | 2004-08-01 |
