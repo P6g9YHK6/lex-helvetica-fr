@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [441.21](441.21%20Loi%20sur%20les%20archives%20publiques%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Loi sur les archives publiques de la République et Canton du Jura |  | 1985-01-01 | 1985-01-01 |
+| [441.211](441.211%20Ordonnance%20sur%20les%20archives%20publiques%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Ordonnance sur les archives publiques de la République et Canton du Jura |  | 1988-05-01 | 1988-05-01 |
 | [441.212](441.212%20Ordonnance%20concernant%20l%E2%80%99administration%20des%20archives%20communales.md) | Ordonnance concernant l’administration des archives communales |  | 1979-01-01 | 1979-01-01 |
 | [441.221.1](441.221.1%20Directives%20concernant%20les%20biblioth%C3%A8ques%20publiques.md) | Directives concernant les bibliothèques publiques |  | 1988-01-01 | 1988-01-01 |
 | [441.221.2](441.221.2%20Directives%20concernant%20les%20biblioth%C3%A8ques%20scolaires.md) | Directives concernant les bibliothèques scolaires |  | 1988-01-01 | 1988-01-01 |
