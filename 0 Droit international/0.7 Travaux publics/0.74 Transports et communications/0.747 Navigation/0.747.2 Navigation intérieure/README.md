@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.747.22](0.747.22%20Navigation%20sur%20les%20eaux%20limitrophes/) | Navigation sur les eaux limitrophes | <details><summary>6 actes, voir le contenu</summary>📂 <a href="0.747.22%20Navigation%20sur%20les%20eaux%20limitrophes/0.747.224%20Rhin/">0.747.224</a> Rhin (6)</details> |
+| [0.747.22](0.747.22%20Navigation%20sur%20les%20eaux%20limitrophes/) | Navigation sur les eaux limitrophes | <details><summary>7 actes, voir le contenu</summary>📂 <a href="0.747.22%20Navigation%20sur%20les%20eaux%20limitrophes/0.747.224%20Rhin/">0.747.224</a> Rhin (7)</details> |
