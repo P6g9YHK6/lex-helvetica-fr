@@ -94,7 +94,7 @@ Les actes publiés mais pas encore en vigueur attendent en pull requests dans [l
 
 | Actes | Historique depuis | Actes modificateurs |
 |---|---|---|
-| 85 | 1564 | 85 |
+| 86 | 1564 | 86 |
 
 ## Licence et responsabilité
 
@@ -106,6 +106,6 @@ Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui c
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0](0%20Droit%20international/) | Droit international | <details><summary>29 actes, voir le contenu</summary>📂 <a href="0%20Droit%20international/0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/">0.1</a> Droit international public général (9)<br>📂 <a href="0%20Droit%20international/0.2%20Droit%20priv%C3%A9/">0.2</a> Droit privé - Procédure civile - Exécution (3)<br>📂 <a href="0%20Droit%20international/0.3%20Droit%20p%C3%A9nal/">0.3</a> Droit pénal - Entraide (1)<br>📂 <a href="0%20Droit%20international/0.4%20%C3%89cole/">0.4</a> École - Science - Culture (1)<br>📂 <a href="0%20Droit%20international/0.6%20Finances/">0.6</a> Finances (1)<br>📂 <a href="0%20Droit%20international/0.7%20Travaux%20publics/">0.7</a> Travaux publics - Énergie - Transports et communications (6)<br>📂 <a href="0%20Droit%20international/0.8%20Sant%C3%A9/">0.8</a> Santé - Travail - Sécurité sociale (5)<br>📂 <a href="0%20Droit%20international/0.9%20%C3%89conomie/">0.9</a> Économie - Coopération technique (3)</details> |
+| [0](0%20Droit%20international/) | Droit international | <details><summary>30 actes, voir le contenu</summary>📂 <a href="0%20Droit%20international/0.1%20Droit%20international%20public%20g%C3%A9n%C3%A9ral/">0.1</a> Droit international public général (9)<br>📂 <a href="0%20Droit%20international/0.2%20Droit%20priv%C3%A9/">0.2</a> Droit privé - Procédure civile - Exécution (3)<br>📂 <a href="0%20Droit%20international/0.3%20Droit%20p%C3%A9nal/">0.3</a> Droit pénal - Entraide (2)<br>📂 <a href="0%20Droit%20international/0.4%20%C3%89cole/">0.4</a> École - Science - Culture (1)<br>📂 <a href="0%20Droit%20international/0.6%20Finances/">0.6</a> Finances (1)<br>📂 <a href="0%20Droit%20international/0.7%20Travaux%20publics/">0.7</a> Travaux publics - Énergie - Transports et communications (6)<br>📂 <a href="0%20Droit%20international/0.8%20Sant%C3%A9/">0.8</a> Santé - Travail - Sécurité sociale (5)<br>📂 <a href="0%20Droit%20international/0.9%20%C3%89conomie/">0.9</a> Économie - Coopération technique (3)</details> |
 | [1](1%20%C3%89tat/) | État - Peuple - Autorités | <details><summary>2 actes, voir le contenu</summary>📂 <a href="1%20%C3%89tat/11%20Armoiries/">11</a> Armoiries. Siège de la Confédération. Fête nationale (2)</details> |
 | [Cantons](Cantons/) | Cantons | <details><summary>54 actes, voir le contenu</summary>📂 <a href="Cantons/Berne/">Berne</a>  (11)<br>📂 <a href="Cantons/Fribourg/">Fribourg</a>  (12)<br>📂 <a href="Cantons/Gen%C3%A8ve/">Genève</a>  (11)<br>📂 <a href="Cantons/Neuch%C3%A2tel/">Neuchâtel</a>  (3)<br>📂 <a href="Cantons/Valais/">Valais</a>  (5)<br>📂 <a href="Cantons/Vaud/">Vaud</a>  (12)</details> |
