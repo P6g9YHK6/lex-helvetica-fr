@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [725.11](725.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LRN%29.md) | Loi fédérale du 8 mars 1960 sur les routes nationales (LRN) | LRN | 1960-06-21 | 2000-01-01 ([RO 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [725.111](725.111%20Ordonnance%20sur%20les%20routes%20nationales%20%28ORN%29.md) | Ordonnance du 18 décembre 1995 sur les routes nationales (ORN) | ORN | 1996-01-01 | 2000-03-01 ([RO 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
+| [725.113.11](725.113.11%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20sur%20le%20r%C3%A9seau%20des%20routes%20nationales.md) | Arrêté fédéral du 21 juin 1960 sur le réseau des routes nationales |  | 1960-06-21 | 2002-01-01 ([RO 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20l%E2%80%99utilisation%20de%20l%E2%80%99imp%C3%B4t%20sur%20les%20huiles%20min%C3%A9rales%20%C3%A0%20affectation%20obligatoire%E2%80%A6.md) | Loi fédérale concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (LUMin |  | 1985-01-01 | 2001-01-01 ([RO 2000 2864](https://fedlex.data.admin.ch/eli/oc/2000/495)) |
 | [725.116.23](725.116.23%20Ordonnance%20sur%20les%20routes%20principales.md) | Ordonnance du 8 avril 1987 sur les routes principales |  | 1987-01-01 | 1999-09-01 ([RO 1999 2204](https://fedlex.data.admin.ch/eli/oc/1999/349)) |
 | [725.116.244](725.116.244%20Ordonnance%20concernant%20les%20contributions%20aux%20frais%20des%20mesures%20n%C3%A9cessit%C3%A9es%20par%20le%20trafic%20routier%E2%80%A6.md) | Ordonnance du 25 avril 1990 concernant les contributions aux frais des mesures nécessitées par le trafic routier et prises en vertu de l'ordonnance sur la protection de l'air |  | 1990-05-01 | 2000-01-01 ([RO 2000 271](https://fedlex.data.admin.ch/eli/oc/2000/53)) |
