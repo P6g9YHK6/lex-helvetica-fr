@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [415.01.1](415.01.1%20R%C3%A8glement%20sur%20l%27%C3%A9ducation%20physique%20dans%20les%20%C3%A9coles%20%28REPE%29.md) | Règlement sur l'éducation physique dans les écoles | REPE | 1991-07-01 | 1991-07-01 |
 | [415.11.1](415.11.1%20R%C3%A8glement%20sur%20Jeunesse%20et%20Sport%20%28RJS%29.md) | Règlement sur "Jeunesse et Sport" | RJS | 1977-09-01 | 1977-09-01 |
