@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.831.109.136.11](0.831.109.136.11%20Convention%20compl%C3%A9mentaire%20relative%20aux%20assurances%20sociales%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%E2%80%A6%20%281962%29.md) | Convention complémentaire du 24 décembre 1962 relative aux assurances sociales entre la Confédération suisse et la République fédérale d'Allemagne |  | 1963-11-17 | 1963-11-17 ([RO 1963 939](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
+| [0.831.109.136.22](0.831.109.136.22%20Arrangement%20administratif%20relatif%20%C3%A0%20l%27application%20de%20la%20Convention%20de%209%20d%C3%A9cembre%201977%20concernant%E2%80%A6%20%281979%29.md) | Arrangement administratif du 28 mars 1979 relatif à l'application de la Convention de 9 décembre 1977  concernant la sécurité sociale entre la République fédérale d'Allemagne, la Principauté de Liechtenstein, la République d'Autriche et la Confédération suisse |  | 1980-11-01 | 1980-11-01 ([RO 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
 | [0.831.109.172.1](0.831.109.172.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20de%20Belgique%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 24 septembre 1975 entre la Confédération suisse et le Royaume de Belgique (avec protocole final) |  | 1977-05-01 | 1977-05-01 ([RO 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281978%29.md) | Arrangement administratif du 30 novembre 1978 concernant les modalités d'application de la Convention de sécurité sociale du 24 septembre 1975 conclue entre la Confédération suisse et le Royaume de Belgique |  | 1977-05-01 | 1977-05-01 ([RO 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
 | [0.831.109.332.1](0.831.109.332.1%20Convention%20avec%20l%27Espagne%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20%28avec%20protocole%20final%20et%20%C3%A9change%20de%20lettres%29%20%281959%29.md) | Convention du 21 septembre 1959 entre la Suisse et l'Espagne sur la sécurité sociale (avec protocole final et échange de lettres) |  | 1960-07-01 | 1970-09-01 ([RO 1960 833](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
