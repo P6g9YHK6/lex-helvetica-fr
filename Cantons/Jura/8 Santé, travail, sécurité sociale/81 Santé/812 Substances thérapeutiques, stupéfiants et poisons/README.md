@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [812.111](812.111%20D%C3%A9cret%20sur%20la%20fabrication%20et%20le%20commerce%20de%20gros%20des%20m%C3%A9dicaments.md) | Décret sur la fabrication et le commerce de gros des médicaments |  | 1979-01-01 | 1979-01-01 |
 | [812.51](812.51%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20fournitures%20de%20m%C3%A9dicaments%20faites%20par%20les%20pharmaciens%20ou%20les%20m%C3%A9decins%E2%80%A6.md) | Arrêté concernant le tarif des fournitures de médicaments faites par les pharmaciens ou les médecins aux membres de caisses-maladie reconnues |  | 1979-01-01 | 1979-01-01 |
 | [812.52](812.52%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20m%C3%A9dicaments%20d%C3%A9livr%C3%A9s%20par%20les%20pharmaciens%20ou%20m%C3%A9decins%20aux%20personnes%E2%80%A6.md) | Arrêté concernant le tarif des médicaments délivrés par les pharmaciens ou médecins aux personnes assurées obligatoirement auprès de la Caisse nationale suisse d’assurance en cas d’accidents |  | 1979-01-01 | 1979-01-01 |
+| [812.81](812.81%20Ordonnance%20sur%20l%E2%80%99emploi%20de%20gaz%20toxiques%20pour%20la%20destruction%20des%20parasites%20dans%20les%20locaux%E2%80%A6.md) | Ordonnance sur l’emploi de gaz toxiques pour la destruction des parasites dans les locaux d’habitation et de travail |  | 1981-01-01 | 1981-01-01 |
