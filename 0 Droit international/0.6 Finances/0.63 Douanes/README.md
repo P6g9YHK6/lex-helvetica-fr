@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [0.631](0.631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/) | Régime général douanier | <details><summary>14 actes, voir le contenu</summary>📂 <a href="0.631%20R%C3%A9gime%20g%C3%A9n%C3%A9ral%20douanier/0.631.2%20Op%C3%A9rations%20douani%C3%A8res/">0.631.2</a> Opérations douanières (14)</details> |
-| [0.632](0.632%20Tarifs%20douaniers/) | Tarifs douaniers | <details><summary>2 actes, voir le contenu</summary>📂 <a href="0.632%20Tarifs%20douaniers/0.632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/">0.632.2</a> Régime tarifaire GATT/OMC (2)</details> |
+| [0.632](0.632%20Tarifs%20douaniers/) | Tarifs douaniers | <details><summary>3 actes, voir le contenu</summary>📂 <a href="0.632%20Tarifs%20douaniers/0.632.2%20R%C3%A9gime%20tarifaire%20GATT-OMC/">0.632.2</a> Régime tarifaire GATT/OMC (3)</details> |
