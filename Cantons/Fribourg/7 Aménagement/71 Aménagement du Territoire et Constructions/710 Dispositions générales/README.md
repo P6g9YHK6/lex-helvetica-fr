@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [710.2](710.2%20D%C3%A9cret%20fixant%20les%20id%C3%A9es%20directrices%20et%20les%20objectifs%20en%20mati%C3%A8re%20d%E2%80%99am%C3%A9nagement%20du%20territoire.md) | Décret fixant les idées directrices et les objectifs en matière d’aménagement du territoire |  | 2000-01-01 | 2000-01-01 |
+| [710.31](710.31%20Ordonnance%20portant%20adoption%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption du plan directeur cantonal |  | 2002-07-01 | 2002-07-01 ([FR 2002_057](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1575/pdf_file)) |
