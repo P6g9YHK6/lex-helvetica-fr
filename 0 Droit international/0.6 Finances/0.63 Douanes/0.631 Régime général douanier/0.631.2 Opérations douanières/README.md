@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [0.631.252.913.65](0.631.252.913.65%20Convention-3%20janvier%201909%20entre%20la%20direction%20g%C3%A9n%C3%A9rale%20des%20chemins%20de%20fer%20badois%20de%20l%27%C3%89tat%E2%80%A6%20%281908%29.md) | Convention des 3 décembre 1908/3 janvier 1909 entre la direction générale des chemins de fer badois de l'État à Karlsruhe et la direction du II<sup>e</sup> arrondissement des douanes suisses à Schaffhouse concernant l'expédition douanière suisse des trains à Erzingen, Schaffhouse-gare et Thayngen en ce qui concerne le trafic des marchandises |  | 1909-01-01 | 1909-01-01 ([RO 32 719](https://fedlex.data.admin.ch/eli/oc/32/711_719_726)) |
 | [0.631.252.945.43](0.631.252.945.43%20Convention%20avec%20l%27Italie%20concernant%20le%20service%20des%20p%C3%A9ages%20dans%20les%20gares%20internationales%E2%80%A6%20%281882%29.md) | Convention du 15 décembre 1882 entre la Suisse et l'Italie concernant le service des péages dans les gares internationales de Chiasso et Luino |  | 1883-07-09 | 1925-03-18 ([RO 41 219](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
 | [0.631.252.945.44](0.631.252.945.44%20Convention%20avec%20l%27Italie%20r%C3%A9glant%20le%20service%20des%20douanes%20sur%20la%20ligne%20du%20chemin%20de%20fer%20du%20Simplon%E2%80%A6%20%281906%29.md) | Convention du 24 mars 1906 entre la Suisse et l'Italie réglant le service des douanes sur la ligne du chemin de fer du Simplon entre Brigue et Domodossola |  | 1906-05-25 | 1927-09-14 ([RO 43 369](https://fedlex.data.admin.ch/eli/oc/43/353_369_363)) |
+| [0.631.256.934.95](0.631.256.934.95%20Compromis%20d%27arbitrage%20avec%20la%20France%20au%20sujet%20des%20zones%20franches%20de%20la%20Haute-Savoie%20et%20du%20Pays%E2%80%A6%20%281924%29.md) | Compromis d'arbitrage du 30 octobre 1924 entre la Suisse et la France au sujet des zones franches de la Haute-Savoie et du Pays de Gex |  | 1928-03-21 | 1928-03-21 ([RO 44 37](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
