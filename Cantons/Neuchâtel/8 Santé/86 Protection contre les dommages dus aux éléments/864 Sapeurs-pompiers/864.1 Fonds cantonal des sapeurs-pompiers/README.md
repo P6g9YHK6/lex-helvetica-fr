@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [864.102.0](864.102.0%20Arr%C3%AAt%C3%A9%20concernant%20la%20classification%20des%20corps%20de%20sapeurs-pompiers.md) | Arrêté concernant la classification des corps de sapeurs-pompiers |  | 1998-01-01 | 1998-01-01 |
+| [864.102.01](864.102.01%20Arr%C3%AAt%C3%A9%20concernant%20le%20financement%20des%20mesures%20de%20pr%C3%A9vention%20contre%20l%27incendie%20et%20les%20%C3%A9l%C3%A9ments%E2%80%A6.md) | Arrêté concernant le financement des mesures de prévention contre l'incendie et les éléments naturels |  | 2003-01-01 | 2003-01-01 |
 | [864.104.3](864.104.3%20Arr%C3%AAt%C3%A9%20concernant%20l%27allocation%20temporaire%20et%20extraordinaire%20de%20subsides%20aux%20communes%20pour%E2%80%A6.md) | Arrêté concernant l'allocation temporaire et extraordinaire de subsides aux communes pour l'acquisition des manteaux et des pantalons de protection contre le feu |  | 1998-06-01 | 1998-06-01 |
