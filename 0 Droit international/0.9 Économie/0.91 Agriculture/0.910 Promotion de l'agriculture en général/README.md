@@ -1,0 +1,11 @@
+# 📂 RS 0.910: Promotion de l'agriculture en général
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [0.910.5](0.910.5%20Acte%20constitutif%20de%20l%27Organisation%20des%20Nations%20Unies%20pour%20l%27Alimentation%20et%20l%27Agriculture%20%28FAO%29.md) | Acte constitutif de l'Organisation des Nations Unies pour l'Alimentation et l'Agriculture (FAO) du 16 octobre 1945 (avec annexe) |  | 1947-02-19 | 1991-11-18 ([RO 2005 2087](https://fedlex.data.admin.ch/eli/oc/2005/336)) |
