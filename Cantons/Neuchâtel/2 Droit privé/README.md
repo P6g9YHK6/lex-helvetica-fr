@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [21](21%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%20civil/) | Dispositions complémentaires et d'exécution du code civil | <details><summary>1 actes, voir le contenu</summary>📂 <a href="21%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%20civil/215%20Droits%20r%C3%A9els/">215</a> Droits réels (1)</details> |
+| [22](22%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/) | Dispositions complémentaires et d'exécution du code des obligations | <details><summary>1 actes, voir le contenu</summary>📂 <a href="22%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/223%20Vente/">223</a> Vente (1)</details> |
 | [25](25%20Proc%C3%A9dure%20civile/) | Procédure civile | <details><summary>1 actes, voir le contenu</summary>📂 <a href="25%20Proc%C3%A9dure%20civile/253%20Conventions%20intercantonales/">253</a> Conventions intercantonales (1)</details> |
