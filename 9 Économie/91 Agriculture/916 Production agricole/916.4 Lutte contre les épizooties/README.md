@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 1999-07-01 ([RO 1999 1347](https://fedlex.data.admin.ch/eli/oc/1999/189)) |
 | [916.405.4](916.405.4%20Ordonnance%20sur%20l%27aide%20au%20Service%20consultatif%20et%20sanitaire%20en%20mati%C3%A8re%20d%27%C3%A9levage%20de%20petits%E2%80%A6%20%28OSSPR%29.md) | Ordonnance du 13 janvier 1999 sur l'aide au Service consultatif et sanitaire en matière d'élevage de petits ruminants (OSSPR) | OSSPR | 1999-02-01 | 1999-02-01 ([RO 1999 611](https://fedlex.data.admin.ch/eli/oc/1999/90)) |
