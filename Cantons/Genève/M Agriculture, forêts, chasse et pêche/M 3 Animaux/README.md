@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [M 3 02.0](M%203%2002.0%20Loi%20ratifiant%20l%E2%80%99adh%C3%A9sion%20du%20Conseil%20d%E2%80%99Etat%20%C3%A0%20la%20convention%20intercantonale%20sur%20le%20commerce%E2%80%A6%20%28L-CICB%29.md) | Loi ratifiant l’adhésion du Conseil d’Etat à la convention intercantonale sur le commerce du bétail | L-CICB | 1960-05-06 | 1960-05-06 |
 | [M 3 25.06](M%203%2025.06%20R%C3%A8glement%20relatif%20%C3%A0%20la%20vaccination%20contre%20la%20peste%20porcine.md) | Règlement relatif à la vaccination contre la peste porcine |  | 1959-04-01 | 1959-04-01 |
 | [M 3 30.04](M%203%2030.04%20R%C3%A8glement%20concernant%20l%27%C3%A9levage%20de%20souches%20pures%20d%27abeilles.md) | Règlement concernant l'élevage de souches pures d'abeilles |  | 1965-04-25 | 1965-04-25 |
+| [M 3 50.12](M%203%2050.12%20R%C3%A8glement%20sur%20la%20d%C3%A9tention%20d%27animaux%20sauvages%20dangereux.md) | Règlement sur la détention d'animaux sauvages dangereux |  | 1986-07-10 | 1986-07-10 |
