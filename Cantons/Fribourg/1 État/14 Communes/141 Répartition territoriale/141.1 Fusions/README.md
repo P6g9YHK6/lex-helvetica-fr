@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Actes
 
@@ -43,6 +43,14 @@
 | [141.1.43](141.1.43%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Corm%C3%A9rod%2C%20Cournillens%2C%20Courtion%20et%20Misery.md) | Décret relatif à la fusion des communes de Cormérod, Cournillens, Courtion et Misery |  | 1997-07-01 | 1997-07-01 |
 | [141.1.44](141.1.44%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Billens%20et%20Hennens.md) | Décret relatif à la fusion des communes de Billens et Hennens |  | 1998-07-01 | 1998-07-01 |
 | [141.1.45](141.1.45%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Corpataux%20et%20de%20Magnedens.md) | Décret relatif à la fusion des communes de Corpataux et de Magnedens |  | 1999-07-01 | 1999-07-01 |
+| [141.1.46](141.1.46%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Marsens%20et%20de%20Vuippens.md) | Décret relatif à la fusion des communes de Marsens et de Vuippens |  | 2001-01-01 | 2001-01-01 |
 | [141.1.47](141.1.47%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Gurmels%20et%20de%20Kleingurmels.md) | Décret relatif à la fusion des communes de Gurmels et de Kleingurmels |  | 2000-01-01 | 2000-01-01 |
 | [141.1.48](141.1.48%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Montagny-la-Ville%20et%20de%20Montagny-les-Monts.md) | Décret relatif à la fusion des communes de Montagny-la-Ville et de Montagny-les-Monts |  | 2000-01-01 | 2000-01-01 |
 | [141.1.49](141.1.49%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Grolley%20et%20de%20Corsalettes.md) | Décret relatif à la fusion des communes de Grolley et de Corsalettes |  | 2000-01-01 | 2000-01-01 |
+| [141.1.50](141.1.50%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Ecuvillens%20et%20de%20Posieux.md) | Décret relatif à la fusion des communes d'Ecuvillens et de Posieux |  | 2001-01-01 | 2001-01-01 |
+| [141.1.51](141.1.51%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Avry-sur-Matran%20et%20de%20Corjolens.md) | Décret relatif à la fusion des communes d'Avry-sur-Matran et de Corjolens |  | 2001-01-01 | 2001-01-01 |
+| [141.1.52](141.1.52%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Lentigny%2C%20Lovens%20et%20Onnens.md) | Décret relatif à la fusion des communes de Lentigny, Lovens et Onnens |  | 2001-01-01 | 2001-01-01 |
+| [141.1.53](141.1.53%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Chavannes-sous-%20Orsonnens%2C%20Orsonnens%2C%20Villargiroud%E2%80%A6.md) | Décret relatif à la fusion des communes de Chavannes-sous- Orsonnens, Orsonnens, Villargiroud et Villarsiviriaux |  | 2001-01-01 | 2001-01-01 |
+| [141.1.54](141.1.54%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Maules%2C%20Romanens%2C%20Rueyres-Treyfayes%20et%20S%C3%A2les.md) | Décret relatif à la fusion des communes de Maules, Romanens, Rueyres-Treyfayes et Sâles |  | 2001-01-01 | 2001-01-01 |
+| [141.1.55](141.1.55%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bionnens%2C%20Mossel%2C%20Ursy%20et%20Vauderens.md) | Décret relatif à la fusion des communes de Bionnens, Mossel, Ursy et Vauderens |  | 2001-01-01 | 2001-01-01 |
+| [141.1.56](141.1.56%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Gillarens%2C%20Promasens%20et%20Rue.md) | Décret relatif à la fusion des communes de Gillarens, Promasens et Rue |  | 2001-01-01 | 2001-01-01 |
