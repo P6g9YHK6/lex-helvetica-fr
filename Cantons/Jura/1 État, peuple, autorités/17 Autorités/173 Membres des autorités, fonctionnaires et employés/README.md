@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [173.113.1](173.113.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20gouvernementales%20en%20mati%C3%A8re%20de%20d%C3%A9mission%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences gouvernementales en matière de démission au chef du Service du personnel |  | 1981-10-01 | 1981-10-01 |
 | [173.116.1](173.116.1%20Ordonnance%20fixant%20la%20comp%C3%A9tence%20d%E2%80%99autoriser%20les%20magistrats%20et%20fonctionnaires%20%C3%A0%20d%C3%A9poser%20en%20justice.md) | Ordonnance fixant la compétence d’autoriser les magistrats et fonctionnaires à déposer en justice |  | 1982-10-01 | 1982-10-01 |
 | [173.31](173.31%20Ordonnance%20sur%20la%20promesse%20solennelle.md) | Ordonnance sur la promesse solennelle |  | 1983-11-01 | 1983-11-01 |
+| [173.411.1](173.411.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20traitement%20des%20membres%20du%20Gouvernement.md) | Arrêté fixant le traitement des membres du Gouvernement |  | 1990-01-01 | 1990-01-01 |
 | [173.411.2](173.411.2%20Arr%C3%AAt%C3%A9%20concernant%20la%20classification%20des%20emplois%20de%20la%20fonction%20publique.md) | Arrêté concernant la classification des emplois de la fonction publique |  | 1985-03-05 | 1985-03-05 |
 | [173.411.41](173.411.41%20R%C3%A8glement%20concernant%20les%20conditions%20et%20la%20proc%C3%A9dure%20applicables%20aux%20modifications%20de%20traitements%E2%80%A6.md) | Règlement concernant les conditions et la procédure applicables aux modifications de traitements des magistrats, fonctionnaires et employés de la République et Canton du Jura |  | 1986-05-06 | 1986-05-06 |
 | [173.411.5](173.411.5%20Ordonnance%20concernant%20le%20versement%20des%20allocations%20familiales%20et%20pour%20enfants%20aux%20magistrats%E2%80%A6.md) | Ordonnance concernant le versement des allocations familiales et pour enfants aux magistrats, fonctionnaires et employés occupés à temps partiel |  | 1980-03-01 | 1980-03-01 |
@@ -28,6 +29,7 @@
 | [173.413.18](173.413.18%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1985-07-01 | 1985-07-01 |
 | [173.413.19](173.413.19%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1987-07-01 | 1987-07-01 |
 | [173.413.191](173.413.191%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1989-01-01 | 1989-01-01 |
+| [173.413.192](173.413.192%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 1990-01-01 | 1990-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Directives%20concernant%20la%20r%C3%A9tribution%20des%20jeunes%20gens%20et%20des%20jeunes%20filles%20affect%C3%A9s%2C%20durant%20leurs%E2%80%A6.md) | Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien |  | 1981-06-09 | 1981-06-09 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20huissiers%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux huissiers de la République et Canton du Jura |  | 1988-01-01 | 1988-01-01 |
