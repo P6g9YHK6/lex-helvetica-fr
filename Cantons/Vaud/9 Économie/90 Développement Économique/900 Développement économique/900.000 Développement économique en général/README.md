@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [900.01.1](900.01.1%20Arr%C3%AAt%C3%A9%20appliquant%20la%20loi%20sur%20l%27organisation%20professionnelle%20%28ALOPr%29.md) | Arrêté appliquant la loi du 12 décembre 1944 sur l'organisation professionnelle | ALOPr | 1955-07-05 | 1955-07-05 |
 | [900.03](900.03%20Loi%20sur%20le%20d%C3%A9veloppement%20r%C3%A9gional%20%28LDER%29.md) | Loi sur le développement régional | LDER | 1994-06-07 | 1994-06-07 |
 | [900.03.1](900.03.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20d%C3%A9veloppement%20%C3%A9conomique%20r%C3%A9gional%20%28RLDER%29.md) | Règlement d'application de la loi du 20 mai 1985 sur le développement économique régional | RLDER | 1986-07-02 | 1986-07-02 |
+| [900.05.2](900.05.2%20R%C3%A8glement%20sur%20l%27aide%20financi%C3%A8re%20aux%20entreprises%20%28RAFE%29.md) | Règlement sur l'aide financière aux entreprises | RAFE | 2000-12-18 | 2000-12-18 |
 | [900.051](900.051%20D%C3%A9cret%20instituant%20une%20aide%20financi%C3%A8re%20%C3%A0%20la%20diversification%20%28DAFD%29.md) | Décret instituant une aide financière à la diversification | DAFD | 1999-11-30 | 1999-11-30 |
