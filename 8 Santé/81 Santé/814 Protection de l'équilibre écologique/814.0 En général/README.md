@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [814.012](814.012%20Ordonnance%20sur%20la%20protection%20contre%20les%20accidents%20majeurs%20%28Ordonnance%20sur%20les%20accidents%20majeurs%E2%80%A6.md) | Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM) | OPAM | 1991-04-01 | 2000-03-01 ([RO 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [814.013](814.013%20Ordonnance%20sur%20les%20substances%20dangereuses%20pour%20l%27environnement%20%28Ordonnance%20sur%20les%20substances%2C%20Osubst%29.md) | Ordonnance du 9 juin 1986 sur les substances dangereuses pour l'environnement (Ordonnance sur les substances, Osubst) | Osubst | 1986-09-01 | 2000-03-01 ([RO 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [814.018](814.018%20Ordonnance%20sur%20la%20taxe%20d%27incitation%20sur%20les%20compos%C3%A9s%20organiques%20volatils%20%28OCOV%29.md) | Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV) | OCOV | 1998-01-01 | 1999-01-01 ([RO 1999 604](https://fedlex.data.admin.ch/eli/oc/1999/88)) |
+| [814.018.21](814.018.21%20Ordonnance%20du%20DETEC%20sur%20l%27indemnisation%20des%20cantons%20pour%20leur%20contribution%20%C3%A0%20l%27ex%C3%A9cution%E2%80%A6.md) | Ordonnance du DETEC du 15 février 2000 sur l'indemnisation des cantons pour leur contribution à l'exécution de l'ordonnance sur la taxe d'incitation sur les composés organiques volatils |  | 2000-03-01 | 2000-03-01 ([RO 2000 986](https://fedlex.data.admin.ch/eli/oc/2000/149)) |
