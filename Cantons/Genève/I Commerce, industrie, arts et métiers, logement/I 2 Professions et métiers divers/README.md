@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -24,5 +24,6 @@
 | [I 2 30.01](I%202%2030.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28RVVE%29.md) | Règlement d'exécution de la loi sur les ventes volontaires aux enchères publiques | RVVE | 1994-01-01 | 1994-01-01 |
 | [I 2 36](I%202%2036%20Loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28LIDL%29.md) | Loi instituant le dépôt légal | LIDL | 2000-01-15 | 2000-01-15 |
 | [I 2 36.01](I%202%2036.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28RIDL%29.md) | Règlement d'application de la loi instituant le dépôt légal | RIDL | 1994-01-01 | 1994-01-01 |
+| [I 2 37.03](I%202%2037.03%20R%C3%A8glement%20sur%20les%20%C3%A9diteurs%20et%20imprimeurs%20%28REI%29.md) | Règlement sur les éditeurs et imprimeurs | REI | 2003-03-20 | 2003-03-20 |
 | [I 2 37.06](I%202%2037.06%20R%C3%A8glement%20sur%20la%20vente%2C%20la%20distribution%20et%20le%20colportage%20des%20journaux%2C%20publications%20et%20%C3%A9crits%E2%80%A6.md) | Règlement sur la vente, la distribution et le colportage des journaux, publications et écrits quelconques |  | 1994-01-01 | 1994-01-01 |
 | [I 2 49.04](I%202%2049.04%20R%C3%A8glement%20relatif%20%C3%A0%20l%27exercice%20de%20la%20prostitution%20%28RProst%29.md) | Règlement relatif à l'exercice de la prostitution | RProst | 1994-07-14 | 1994-07-14 |
