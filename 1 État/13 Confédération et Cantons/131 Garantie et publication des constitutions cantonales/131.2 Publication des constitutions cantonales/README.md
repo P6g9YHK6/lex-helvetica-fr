@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2002-09-23 ([fga/1989/3_873_833_773](https://fedlex.data.admin.ch/eli/fga/1989/3_873_833_773)) |
 | [131.233](131.233%20Constitution%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel.md) | Constitution de la République et Canton de Neuchâtel, du 24 septembre 2000 |  | 2002-01-01 | 2002-01-01 ([fga/2001/523](https://fedlex.data.admin.ch/eli/fga/2001/523)) |
+| [131.234](131.234%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve.md) | Constitution de la République et canton de Genève, du 24 mai 1847 |  | 1847-05-25 | 2003-03-12 ([fga/1959/1_1425_1433_453](https://fedlex.data.admin.ch/eli/fga/1959/1_1425_1433_453)) |
