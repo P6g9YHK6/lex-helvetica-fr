@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [831.301](831.301%20Ordonnance%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%E2%80%A6%20%28OPC-AVS-AI%29.md) | Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI) | OPC-AVS/AI | 1971-01-01 | 2001-01-01 ([RO 2000 2908](https://fedlex.data.admin.ch/eli/oc/2000/508)) |
 | [831.301.1](831.301.1%20Ordonnance%20relative%20au%20remboursement%20des%20frais%20de%20maladie%20et%20des%20frais%20r%C3%A9sultant%20de%20l%27invalidit%C3%A9%E2%80%A6%20%28OMPC%29.md) | Ordonnance du 29 décembre 1997 relative au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires (OMPC) | OMPC | 1998-01-01 | 2000-02-01 ([RO 2000 81](https://fedlex.data.admin.ch/eli/oc/2000/17)) |
 | [831.307](831.307%20Ordonnance%2001%20concernant%20les%20adaptations%20dans%20le%20r%C3%A9gime%20des%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI.md) | Ordonnance 01 du 18 septembre 2000 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI |  | 2001-01-01 | 2001-01-01 ([RO 2000 2636](https://fedlex.data.admin.ch/eli/oc/2000/426)) |
-| [831.309.1](831.309.1%20Ordonnance%20relative%20aux%20primes%20moyennes%20cantonales%202001%20de%20l%27assurance%20obligatoire%20des%20soins%20pour%E2%80%A6.md) | Ordonnance du 25 octobre 2000 relative aux primes moyennes cantonales 2001 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2001-01-01 | 2001-01-01 ([RO 2000 2672](https://fedlex.data.admin.ch/eli/oc/2000/436)) |
+| [831.309.1](831.309.1%20Ordonnance%20relative%20aux%20primes%20moyennes%20cantonales%202001%20de%20l%27assurance%20obligatoire%20des%20soins%20pour%E2%80%A6%20%282000%29.md) | Ordonnance du 25 octobre 2000 relative aux primes moyennes cantonales 2001 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2001-01-01 | - |
+| [831.309.1](831.309.1%20Ordonnance%20relative%20aux%20primes%20moyennes%20cantonales%202002%20de%20l%27assurance%20obligatoire%20des%20soins%20pour%E2%80%A6.md) | Ordonnance du 25 octobre 2001 relative aux primes moyennes cantonales 2002 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2002-01-01 | 2002-01-01 ([RO 2001 2735](https://fedlex.data.admin.ch/eli/oc/2001/411)) |
