@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -14,4 +14,5 @@
 | [0.975.261.8](0.975.261.8%20Convention%20avec%20la%20R%C3%A9publique%20d%27Ouganda%20concernant%20l%27encouragement%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 23 août 1971 entre la Confédération Suisse et la République d'Ouganda concernant l'encouragement et la protection réciproque des investissements (avec prot.) |  | 1972-05-08 | 1972-05-08 ([RO 1972 2524](https://fedlex.data.admin.ch/eli/oc/1972/2471_2524_2301)) |
 | [0.975.268.9](0.975.268.9%20Convention%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Singapour%20concernant%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Convention du 6 mars 1978 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République de Singapour concernant l'encouragement et la protection réciproque des investissements (avec échange de lettres) |  | 1978-05-03 | 1978-05-03 ([RO 1978 1190](https://fedlex.data.admin.ch/eli/oc/1978/1190_1190_1190)) |
 | [0.975.269.8](0.975.269.8%20Convention%20avec%20la%20R%C3%A9publique%20D%C3%A9mocratique%20du%20Soudan%20concernant%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Convention du 17 février 1974 entre la Confédération suisse et la République Démocratique du Soudan concernant l'encouragement et la protection réciproque des investissements (avec échange de lettres) |  | 1974-12-14 | 1974-12-14 ([RO 1975 97](https://fedlex.data.admin.ch/eli/oc/1975/97_97_97)) |
+| [0.975.271.2](0.975.271.2%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20socialiste%20de%20Sri%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord du 23 septembre 1981 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République démocratique socialiste de Sri Lanka concernant l'encouragement et la protection réciproque des investissements (avec échange de lettres) |  | 1982-02-12 | 1982-02-12 ([RO 1982 929](https://fedlex.data.admin.ch/eli/oc/1982/929_929_929)) |
 | [0.975.282.1](0.975.282.1%20Accord%20avec%20la%20R%C3%A9publique%20du%20Za%C3%AFre%20relatif%20%C3%A0%20la%20protection%20et%20%C3%A0%20l%27encouragement%E2%80%A6%20%281972%29.md) | Accord du 10 mars 1972 entre la Confédération suisse et la République du Zaïre relatif à la protection et à l'encouragement des investissements |  | 1973-05-10 | 1973-05-10 ([RO 1973 983](https://fedlex.data.admin.ch/eli/oc/1973/982_983_983)) |
