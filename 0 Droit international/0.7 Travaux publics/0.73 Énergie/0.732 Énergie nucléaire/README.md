@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [0.732.915.8](0.732.915.8%20Accord%20avec%20le%20Gouvernement%20de%20l%27Australie%20concernant%20l%27utilisation%20pacifique%20de%20l%27%C3%A9nergie%E2%80%A6%20%281986%29.md) | Accord du 28 janvier 1986 entre le Gouvernement de la Confédération suisse et le Gouvernement de l'Australie concernant l'utilisation pacifique de l'énergie atomique (avec annexes et échanges de lettres) |  | 1988-07-27 | 1988-07-27 ([RO 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
 | [0.732.923.2](0.732.923.2%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20du%20Canada%20concernant%20les%20utilisations%20pacifiques%E2%80%A6%20%281987%29.md) | Accord de coopération du 22 décembre 1987 entre le Conseil fédéral suisse et le Gouvernement du Canada concernant les utilisations pacifiques de l'énergie nucléaire (avec annexes et échanges de lettres) |  | 1989-06-13 | 1989-06-13 ([RO 1989 1547](https://fedlex.data.admin.ch/eli/oc/1989/1547_1547_1547)) |
 | [0.732.924.9](0.732.924.9%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Chine%20concernant%E2%80%A6%20%281986%29.md) | Accord de coopération du 12 novembre 1986 entre le Gouvernement de la Suisse et le Gouvernement de la République populaire de Chine concernant l'utilisation pacifique de l'énergie nucléaire (avec annexes) |  | 1988-08-15 | 1988-08-15 ([RO 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
+| [0.732.934.93](0.732.934.93%20%C3%89change%20de%20lettres%20avec%20la%20France%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20d%27une%20%C2%ABCommission%20mixte%20franco-suisse%E2%80%A6%20%281989%29.md) | Échange de lettres du 30 novembre 1989 entre la Suisse et la France relatif à la création d'une «Commission mixte franco-suisse de sûreté nucléaire» |  | 1989-11-30 | 1989-11-30 ([RO 1990 246](https://fedlex.data.admin.ch/eli/oc/1990/246_246_246)) |
