@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -50,6 +50,7 @@
 | [173.441](173.441%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20employ%C3%A9s%20dont%20l%E2%80%99activit%C3%A9%20ne%20figure%20pas%20dans%E2%80%A6.md) | Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions |  | 1981-06-09 | 1981-06-09 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20l%27habillement%20des%20huissiers.md) | Ordonnance concernant l'habillement des huissiers |  | 1988-01-01 | 1988-01-01 |
 | [173.461.551](173.461.551%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20sp%C3%A9ciales%20des%20employ%C3%A9s%20de%20la%20police%20cantonale.md) | Ordonnance concernant le remboursement des dépenses spéciales des employés de la police cantonale |  | 1993-06-01 | 1993-06-01 |
+| [173.461.722](173.461.722%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20de%20repas%20vers%C3%A9es%20au%20personnel%20du%20Service%20des%20infrastructures.md) | Ordonnance concernant les indemnités de repas versées au personnel du Service des infrastructures |  | 1997-05-01 | 1997-05-01 |
 | [173.461.751](173.461.751%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20gardes%20de%20l%27Office%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l'Office de l'environnement |  | 1989-01-01 | 1989-01-01 |
 | [173.461.915](173.461.915%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20des%20fonctionnaires%20de%20I%E2%80%99Ecole%20d%E2%80%99agriculture%E2%80%A6.md) | Ordonnance concernant le remboursement des dépenses des fonctionnaires de I’Ecole d’agriculture et ménagère rurale du Jura |  | 1980-01-01 | 1980-01-01 |
 | [173.471](173.471%20Ordonnance%20concernant%20le%20versement%20du%20traitement%20au%20personnel%20de%20I%E2%80%99Etat%20en%20cas%20de%20service%20militaire.md) | Ordonnance concernant le versement du traitement au personnel de I’Etat en cas de service militaire |  | 1979-01-01 | 1979-01-01 |
