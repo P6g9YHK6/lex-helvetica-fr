@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,5 @@
 | [122.92](122.92%20Construction%20de%20b%C3%A2timents/) | Construction de bâtiments | <details><summary>1 actes, voir le contenu</summary>📄 <a href="122.92%20Construction%20de%20b%C3%A2timents/122.92.12%20R%C3%A8glement%20concernant%20les%20commissions%20de%20b%C3%A2tisse%20de%20l%27Etat.md">122.92.12</a> Règlement concernant les commissions de bâtisse de l&#x27;Etat</details> |
 | [122.93](122.93%20Acquisition%20d%27immeubles/) | Acquisition d'immeubles | <details><summary>2 actes, voir le contenu</summary>📄 <a href="122.93%20Acquisition%20d%27immeubles/122.93.12%20R%C3%A8glement%20concernant%20la%20Commission%20d%27acquisition%20des%20immeubles.md">122.93.12</a> Règlement concernant la Commission d&#x27;acquisition des immeubles<br>📄 <a href="122.93%20Acquisition%20d%27immeubles/122.93.16%20Tarif%20des%20frais%20et%20honoraires%20per%C3%A7us%20par%20la%20Commission%20d%27acquisition%20des%20immeubles.md">122.93.16</a> Tarif des frais et honoraires perçus par la Commission d&#x27;acquisition des immeubles</details> |
 | [122.96](122.96%20Gestion%20de%20l%27informatique/) | Gestion de l'informatique | <details><summary>1 actes, voir le contenu</summary>📄 <a href="122.96%20Gestion%20de%20l%27informatique/122.96.11%20Ordonnance%20sur%20la%20gouvernance%20de%20la%20digitalisation%20et%20des%20syst%C3%A8mes%20d%27information%20de%20l%27Etat%20%28OGDSI%29.md">122.96.11</a> Ordonnance sur la gouvernance de la digitalisation et des systèmes d&#x27;information de l&#x27;Etat</details> |
+| [122.97](122.97%20Gestion%20des%20restaurants%20de%20l%27Etat/) | Gestion des restaurants de l'Etat | <details><summary>1 actes, voir le contenu</summary>📄 <a href="122.97%20Gestion%20des%20restaurants%20de%20l%27Etat/122.97.11%20Ordonnance%20concernant%20l%27exploitation%20et%20la%20gestion%20des%20restaurants%20et%20mensas%20de%20l%27Etat.md">122.97.11</a> Ordonnance concernant l&#x27;exploitation et la gestion des restaurants et mensas de l&#x27;Etat</details> |
 | [122.98](122.98%20Gestion%20des%20places%20de%20stationnement/) | Gestion des places de stationnement | <details><summary>1 actes, voir le contenu</summary>📄 <a href="122.98%20Gestion%20des%20places%20de%20stationnement/122.98.11%20Arr%C3%AAt%C3%A9%20concernant%20l%27attribution%20et%20la%20gestion%20des%20places%20de%20stationnement%20pour%20voitures.md">122.98.11</a> Arrêté concernant l&#x27;attribution et la gestion des places de stationnement pour voitures</details> |
