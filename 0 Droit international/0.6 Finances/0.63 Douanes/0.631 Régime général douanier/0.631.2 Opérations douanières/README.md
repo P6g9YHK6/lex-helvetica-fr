@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
@@ -45,6 +45,7 @@
 | [0.631.252.945.460](0.631.252.945.460%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20relative%20aux%20bureaux%20%C3%A0%20contr%C3%B4les%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention du 11 mars 1961 entre la Confédération suisse et la République italienne relative aux bureaux à contrôles nationaux juxtaposés et au contrôle en cours de route (avec protocole final) |  | 1963-07-10 | 1963-07-10 ([RO 1961 573](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
 | [0.631.252.945.461.3](0.631.252.945.461.3%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20de%20bureaux%20%C3%A0%20contr%C3%B4les%20nationaux%20juxtapos%C3%A9s%E2%80%A6%20%281974%29.md) | Accord du 28 février 1974 entre la Suisse et l'Italie relatif à la création de bureaux à contrôles nationaux juxtaposés au passage de Chiasso-strada/Ponte Chiasso |  | 1974-07-01 | 1974-07-01 ([RO 1974 1241](https://fedlex.data.admin.ch/eli/oc/1974/1241_1241_1241)) |
 | [0.631.252.945.461.7](0.631.252.945.461.7%20Accord%20avec%20l%27Italie%20relatif%20au%20contr%C3%B4le%20dans%20les%20trains%20en%20cours%20de%20route%20sur%20le%20parcours%20Ponte%E2%80%A6%20%281975%29.md) | Accord du 15 décembre 1975 entre la Suisse et l'Italie relatif au contrôle dans les trains en cours de route sur le parcours Ponte Ribellasca-Camedo |  | 1976-04-15 | 1976-04-15 ([RO 1976 1146](https://fedlex.data.admin.ch/eli/oc/1976/1146_1146_1146)) |
+| [0.631.252.945.462.3](0.631.252.945.462.3%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20l%27institution%20d%27un%20bureau%20%C3%A0%20contr%C3%B4les%20nationaux%20juxtapos%C3%A9s%20au%20Col%E2%80%A6%20%281975%29.md) | Accord du 15 décembre 1975 entre la Suisse et l'Italie relatif à l'institution d'un bureau à contrôles nationaux juxtaposés au Col du Menouve |  | 1976-04-15 | 1976-04-15 ([RO 1976 1155](https://fedlex.data.admin.ch/eli/oc/1976/1155_1155_1155)) |
 | [0.631.252.945.462.5](0.631.252.945.462.5%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20de%20bureaux%20%C3%A0%20contr%C3%B4les%20nationaux%20juxtapos%C3%A9s%E2%80%A6%20%281963%29.md) | Accord du 31 mai 1963 entre la Suisse et l'Italie relatif à la création de bureaux à contrôles nationaux juxtaposés, au tunnel routier du Grand-Saint-Bernard |  | 1963-11-30 | 1963-11-30 ([RO 1964 88](https://fedlex.data.admin.ch/eli/oc/1964/92_88_88)) |
 | [0.631.253.224.1](0.631.253.224.1%20Accord%20relatif%20au%20r%C3%A9gime%20douanier%20et%20fiscal%20du%20gasoil%20consomm%C3%A9%20comme%20avitaillement%20de%20bord%20dans%E2%80%A6%20%281952%29.md) | Accord du 16 mai 1952 relatif au régime douanier et fiscal du gasoil consommé comme avitaillement de bord dans la navigation rhénane |  | 1954-01-28 | 1975-02-15 ([RO 1975 474](https://fedlex.data.admin.ch/eli/oc/1975/474_474_474)) |
 | [0.631.256.916.31](0.631.256.916.31%20Convention%20avec%20l%27Autriche%20relative%20au%20trafic%20fronti%C3%A8re%20%281947%29.md) | Convention du 30 avril 1947 entre la Suisse et l'Autriche relative au trafic frontière |  | 1948-02-25 | 1948-02-25 ([RO 1948 181](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
