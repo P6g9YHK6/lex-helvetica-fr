@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [831.301](831.301%20Ordonnance%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%E2%80%A6%20%28OPC-AVS-AI%29.md) | Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI) | OPC-AVS/AI | 1971-01-01 | 1999-01-01 ([RO 1998 2582](https://fedlex.data.admin.ch/eli/oc/1998/2582_2582_2582)) |
 | [831.307](831.307%20Ordonnance%2099%20concernant%20les%20adaptations%20dans%20le%20r%C3%A9gime%20des%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI.md) | Ordonnance 99 du 16 septembre 1998 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI |  | 1999-01-01 | 1999-01-01 ([RO 1998 2584](https://fedlex.data.admin.ch/eli/oc/1998/2584_2584_2584)) |
+| [831.309.1](831.309.1%20Ordonnance%20relative%20aux%20primes%20moyennes%20cantonales%20pour%20l%27assurance%20obligatoire%20des%20soins%20pour%E2%80%A6.md) | Ordonnance du 28 octobre 1998 relative aux primes moyennes cantonales pour l'assurance obligatoire des soins pour l'année 1999 |  | 1999-01-01 | 1999-01-01 ([RO 1998 2921](https://fedlex.data.admin.ch/eli/oc/1998/2921_2921_2921)) |
