@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [173.01.5](173.01.5%20Arr%C3%AAt%C3%A9%20sur%20les%20d%C3%A9placements%20en%20mati%C3%A8re%20judiciaire%20%28ADJ%29.md) | Arrêté sur les déplacements en matière judiciaire | ADJ | 2000-10-01 | 2000-10-01 |
 | [173.01.8](173.01.8%20R%C3%A8glement%20sur%20la%20suppl%C3%A9ance%20entre%20juges%20d%27instruction%20pour%20la%20garde%20commune%20des%20week-ends%E2%80%A6%20%28RSu%29.md) | Règlement sur la suppléance entre juges d'instruction pour la garde commune des week-ends et des jours fériés | RSu | 2002-11-01 | 2002-11-01 |
 | [173.05](173.05%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20comprenant%20un%20samedi%20%28LSam%29.md) | Loi sur la computation des délais comprenant un samedi | LSam | 1966-06-03 | 1966-06-03 |
+| [173.071](173.071%20D%C3%A9cret%20fixant%20les%20traitements%20de%20certains%20magistrats%20de%20l%27ordre%20judiciaire%20%28Dt-OJ%29.md) | Décret fixant les traitements de certains magistrats de l'ordre judiciaire | Dt-OJ | 2003-01-01 | 2003-01-01 |
