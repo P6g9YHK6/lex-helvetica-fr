@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2003-04-01 ([RO 2002 3071](https://fedlex.data.admin.ch/eli/oc/2002/445)) |
 | [747.224.111.2](747.224.111.2%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin |  | 1995-10-01 | 2003-01-01 ([RO 2002 4057](https://fedlex.data.admin.ch/eli/oc/2002/647)) |
 | [747.224.112](747.224.112%20Prescriptions%20concernant%20la%20couleur%20et%20l%27intensit%C3%A9%20des%20feux%2C%20ainsi%20que%20l%27agr%C3%A9ment%20des%20fanaux%E2%80%A6.md) | Prescriptions du 31 mai 1990 concernant la couleur et l'intensité des feux, ainsi que l'agrément des fanaux de signalisation pour la navigation du Rhin |  | 1991-01-01 | 2001-10-01 ([RO 2001 449](https://fedlex.data.admin.ch/eli/oc/2001/86)) |
 | [747.224.121](747.224.121%20R%C3%A8glement%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20des%20patentes%20du%20Rhin%20%28r%C3%A8glement%20des%20patentes%20du%20Rhin%29.md) | Règlement du 28 novembre 1996 relatif à la délivrance des patentes du Rhin (règlement des patentes du Rhin) |  | 1998-01-01 | 2002-10-01 ([RO 2002 370](https://fedlex.data.admin.ch/eli/oc/2002/85)) |
