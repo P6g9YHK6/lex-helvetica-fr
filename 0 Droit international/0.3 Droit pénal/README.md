@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [0.35](0.35%20Entraide%20judiciaire/) | Entraide judiciaire. Extradition | <details><summary>11 actes, voir le contenu</summary>📂 <a href="0.35%20Entraide%20judiciaire/0.351%20Entraide%20judiciaire/">0.351</a> Entraide judiciaire (1)<br>📂 <a href="0.35%20Entraide%20judiciaire/0.353%20Extradition/">0.353</a> Extradition (10)</details> |
+| [0.35](0.35%20Entraide%20judiciaire/) | Entraide judiciaire. Extradition | <details><summary>12 actes, voir le contenu</summary>📂 <a href="0.35%20Entraide%20judiciaire/0.351%20Entraide%20judiciaire/">0.351</a> Entraide judiciaire (1)<br>📂 <a href="0.35%20Entraide%20judiciaire/0.353%20Extradition/">0.353</a> Extradition (11)</details> |
