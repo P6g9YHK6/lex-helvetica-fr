@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [800](800%20Police%20sanitaire%20g%C3%A9n%C3%A9rale/) | Police sanitaire générale | <details><summary>2 actes, voir le contenu</summary>📄 <a href="800%20Police%20sanitaire%20g%C3%A9n%C3%A9rale/800.50%20Arr%C3%AAt%C3%A9%20concernant%20la%20profession%20d%27esth%C3%A9ticienne.md">800.50</a> Arrêté concernant la profession d&#x27;esthéticienne<br>📄 <a href="800%20Police%20sanitaire%20g%C3%A9n%C3%A9rale/800.60%20Arr%C3%AAt%C3%A9%20interdisant%20les%20s%C3%A9ances%20et%20repr%C3%A9sentations%20publiques%20de%20magn%C3%A9tisme%20ou%20d%27hypnotisme.md">800.60</a> Arrêté interdisant les séances et représentations publiques de magnétisme ou d&#x27;hypnotisme</details> |
+| [802](802%20%C3%89tablissements%20hospitaliers/) | Établissements hospitaliers – Institutions parahospitalières | <details><summary>1 actes, voir le contenu</summary>📂 <a href="802%20%C3%89tablissements%20hospitaliers/802.5%20Institutions%20parahospitali%C3%A8res/">802.5</a> Institutions parahospitalières (1)</details> |
 | [805](805%20Protection%20de%20l%27%C3%A9quilibre%20%C3%A9cologique/) | Protection de l'équilibre écologique | <details><summary>1 actes, voir le contenu</summary>📂 <a href="805%20Protection%20de%20l%27%C3%A9quilibre%20%C3%A9cologique/805.1%20Protection%20des%20eaux/">805.1</a> Protection des eaux (1)</details> |
