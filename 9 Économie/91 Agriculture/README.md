@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Domaines
 
@@ -14,3 +14,4 @@
 | [914](914%20Cr%C3%A9dit%20agricole/) | Crédit agricole | <details><summary>1 actes, voir le contenu</summary>📄 <a href="914%20Cr%C3%A9dit%20agricole/914.11%20Ordonnance%20sur%20l%27aide%20aux%20exploitations%20accord%C3%A9e%20au%20titre%20de%20mesure%20d%27accompagnement%20social%E2%80%A6.md">914.11</a> Ordonnance du 7 décembre 1998 sur l&#x27;aide aux exploitations accordée au titre de mesure d&#x27;accompagnement social (Ordonnance sur l&#x27;aide aux exploitations, OAEx)</details> |
 | [915](915%20Formation%20professionnelle%20et%20recherche%20agricoles/) | Formation professionnelle et recherche agricoles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="915%20Formation%20professionnelle%20et%20recherche%20agricoles/915.1%20Ordonnance%20sur%20la%20formation%20professionnelle%20agricole%20%28OFPA%29.md">915.1</a> Ordonnance du 13 décembre 1993 sur la formation professionnelle agricole (OFPA)</details> |
 | [916](916%20Production%20agricole/) | Production agricole | <details><summary>27 actes, voir le contenu</summary>📂 <a href="916%20Production%20agricole/916.0%20Dispositions%20g%C3%A9n%C3%A9rales/">916.0</a> Dispositions générales (1)<br>📂 <a href="916%20Production%20agricole/916.1%20Production%20v%C3%A9g%C3%A9tale/">916.1</a> Production végétale (10)<br>📂 <a href="916%20Production%20agricole/916.2%20Protection%20des%20v%C3%A9g%C3%A9taux/">916.2</a> Protection des végétaux (4)<br>📂 <a href="916%20Production%20agricole/916.3%20Production%20animale/">916.3</a> Production animale (12)</details> |
+| [919](919%20Ex%C3%A9cution%20de%20la%20loi%20sur%20l%27agriculture/) | Exécution de la loi sur l'agriculture | <details><summary>1 actes, voir le contenu</summary>📄 <a href="919%20Ex%C3%A9cution%20de%20la%20loi%20sur%20l%27agriculture/919.117.72%20Ordonnance%20sur%20les%20interprofessions%20et%20les%20organisations%20de%20producteurs.md">919.117.72</a> Ordonnance du 7 décembre 1998 sur les interprofessions et les organisations de producteurs</details> |
