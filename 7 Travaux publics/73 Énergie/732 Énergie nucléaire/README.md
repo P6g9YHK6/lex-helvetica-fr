@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [732.013](732.013%20Ordonnance%20concernant%20le%20fonds%20pour%20la%20d%C3%A9saffectation%20d%27installations%20nucl%C3%A9aires%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 5 décembre 1983 concernant le fonds pour la désaffectation d'installations nucléaires (Ordonnance sur le fonds de désaffectation, ODIN) | ODIN | 1984-01-01 | 2001-01-01 ([RO 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.014](732.014%20Ordonnance%20sur%20le%20Fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20provenant%20des%20centrales%20nucl%C3%A9aires%E2%80%A6.md) | Ordonnance du 6 mars 2000 sur le Fonds de gestion des déchets radioactifs provenant des centrales nucléaires (Ordonnance sur le fonds de gestion, OFGes) | OFGes | 2000-04-01 | 2001-01-01 ([RO 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.32](732.32%20Ordonnance%20relative%20%C3%A0%20l%27organisation%20d%27intervention%20en%20cas%20d%27augmentation%20de%20la%20radioactivit%C3%A9%20%28OROIR%29.md) | Ordonnance du 26 juin 1991 relative à l'organisation d'intervention en cas d'augmentation de la radioactivité (OROIR) | OROIR | 1991-07-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [732.34](732.34%20Ordonnance%20sur%20la%20Centrale%20nationale%20d%27alarme.md) | Ordonnance du 3 décembre 1990 sur la Centrale nationale d'alarme |  | 1991-04-01 | 1999-01-01 ([RO 1999 4](https://fedlex.data.admin.ch/eli/oc/1999/3)) |
