@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [0.632.211](0.632.211%20D%C3%A9cision%20relative%20%C3%A0%20l%27accession%20de%20la%20Suisse%20%C3%A0%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%281966%29.md) | Décision du 1<sup>er</sup> avril 1966 relative à l'accession de la Suisse à l'Accord général sur les tarifs douaniers et le commerce |  | 1966-04-01 | 1966-04-01 ([RO 1966 990](https://fedlex.data.admin.ch/eli/oc/1966/963_990_982)) |
 | [0.632.211.1](0.632.211.1%20Protocole%20d%27accession%20de%20la%20Suisse%20%C3%A0%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%20et%20le%20commerce%20%281966%29.md) | Protocole du 1<sup>er</sup> avril 1966 d'accession de la Suisse à l'Accord général sur les tarifs douaniers et le commerce |  | 1966-08-01 | 1966-08-01 ([RO 1966 989](https://fedlex.data.admin.ch/eli/oc/1966/962_989_981)) |
 | [0.632.211.2](0.632.211.2%20Liste%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%281958%29.md) | Liste de la Confédération suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 1885](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
+| [0.632.22](0.632.22%20Acte%20final%20%C3%A9tablissant%20l%27authenticit%C3%A9%20des%20r%C3%A9sultats%20de%20la%20Conf%C3%A9rence%20de%20n%C3%A9gociations%E2%80%A6%20%281967%29.md) | Acte final du 30 juin 1967 établissant l'authenticité des résultats de la Conférence de négociations commerciales de 1964-67, tenue sous les auspices des Parties contractantes à l'Accord général sur les tarifs douaniers et le commerce |  | 1967-06-30 | 1967-06-30 ([RO 1967 1767](https://fedlex.data.admin.ch/eli/oc/1967/1719_1767_1761)) |
 | [0.632.290.11](0.632.290.11%20Accord%20de%20compensation%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20au%20titre%20du%20paragraphe%206%E2%80%A6%20%28GATT%29.md) | Accord de compensation du 2 juin 1961 entre la Confédération suisse et la Communauté économique européenne au titre du paragraphe 6 de l'article XXIV de l'accord général sur les tarifs douaniers et le commerce (GATT) |  | 1961-06-02 | 1962-06-26 ([RO 1962 1743](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accord%20tarifaire%20avec%20la%20Communaut%C3%A9%20%C3%89conomique%20Europ%C3%A9enne%20%281962%29.md) | Accord tarifaire du 26 juin 1962 avec la Communauté Économique Européenne |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.291.361](0.632.291.361%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20r%C3%A9glant%20des%20questions%20douani%C3%A8res%20d%27ordre%20g%C3%A9n%C3%A9ral%20%281958%29.md) | Accord du 21 novembre 1958 entre la Confédération suisse et la République fédérale d'Allemagne réglant des questions douanières d'ordre général |  | 1960-05-01 | 1960-05-01 ([RO 1960 434](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
