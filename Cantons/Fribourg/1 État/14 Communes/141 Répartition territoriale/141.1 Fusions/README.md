@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Actes
 
@@ -73,3 +73,9 @@
 | [141.1.72](141.1.72%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Berlens%20et%20M%C3%A9zi%C3%A8res.md) | Décret relatif à la fusion des communes de Berlens et Mézières |  | 2004-01-01 | 2004-01-01 |
 | [141.1.73](141.1.73%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Middes%20et%20Torny-le-Grand.md) | Décret relatif à la fusion des communes de Middes et Torny-le-Grand |  | 2004-01-01 | 2004-01-01 |
 | [141.1.74](141.1.74%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Aumont%2C%20Frasses%2C%20Granges-de-Vesin%20et%20Montet%20%28Broye%29.md) | Décret relatif à la fusion des communes d'Aumont, Frasses, Granges-de-Vesin et Montet (Broye) |  | 2004-01-01 | 2004-01-01 |
+| [141.1.75](141.1.75%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Cugy%20et%20Vesin.md) | Décret relatif à la fusion des communes de Cugy et Vesin |  | 2005-01-01 | 2005-01-01 |
+| [141.1.76](141.1.76%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Lussy%20et%20Villarimboud.md) | Décret relatif à la fusion des communes de Lussy et Villarimboud |  | 2005-01-01 | 2005-01-01 |
+| [141.1.79](141.1.79%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Cordast%20et%20Gurmels.md) | Décret relatif à la fusion des communes de Cordast et Gurmels |  | 2005-01-01 | 2005-01-01 |
+| [141.1.80](141.1.80%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Delley%20et%20Portalban.md) | Décret relatif à la fusion des communes de Delley et Portalban |  | 2005-01-01 | 2005-01-01 |
+| [141.1.81](141.1.81%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Chapelle%20%28Broye%29%20et%20Cheiry.md) | Décret relatif à la fusion des communes de Chapelle (Broye) et Cheiry |  | 2005-01-01 | 2005-01-01 |
+| [141.1.82](141.1.82%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Praratoud%20et%20Surpierre.md) | Décret relatif à la fusion des communes de Praratoud et Surpierre |  | 2005-01-01 | 2005-01-01 |
