@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.812.101.945.4](0.812.101.945.4%20Accord%20avec%20l%27Italie%20concernant%20le%20commerce%20des%20produits%20m%C3%A9dicinaux%20%281936%29.md) | Accord du 20 juin 1936 entre la Suisse et l'Italie concernant le commerce des produits médicinaux |  | 1939-05-01 | 1939-05-01 ([RO 55 540](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
+| [0.812.101.951.4](0.812.101.951.4%20%C3%89change%20de%20notes%20avec%20le%20Liechtenstein%20concernant%20la%20validit%C3%A9%20de%20la%20l%C3%A9gislation%20suisse%E2%80%A6%20%282001%29.md) | Échange de notes du 11 décembre 2001 entre la Suisse et le Liechtenstein concernant la validité de la législation suisse sur les produits thérapeutiques au Liechtenstein |  | 2002-01-01 | 2002-01-01 ([RO 2002 2788](https://fedlex.data.admin.ch/eli/oc/2002/410)) |
 | [0.812.121.0](0.812.121.0%20Convention%20unique%20sur%20les%20stup%C3%A9fiants%20de%201961%2C%20conclue%20le%2030%20mars%201961%20%281961%29.md) | Convention unique sur les stupéfiants de 1961, conclue le 30 mars 1961 |  | 1970-02-22 | 2001-12-18 ([RO 2002 472](https://fedlex.data.admin.ch/eli/oc/2002/110)) |
 | [0.812.121.1](0.812.121.1%20Protocole%20mettant%20fin%20aux%20arrangements%20de%20Bruxelles%20pour%20l%27unification%20de%20la%20formule%E2%80%A6%20%281952%29.md) | Protocole du 20 mai 1952 mettant fin aux arrangements de Bruxelles pour l'unification de la formule des médicaments héroïques |  | 1953-03-10 | 1953-03-10 ([RO 1953 481](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Convention%20internationale%20de%20l%27opium%20%28avec%20protocole%29.md) | Convention internationale de l'opium du 23 janvier 1912 (avec protocole) |  | 1925-01-15 | 1971-09-01 ([RO 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
