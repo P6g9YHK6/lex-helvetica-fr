@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [850.11](850.11%20D%C3%A9cret%20concernant%20la%20prise%20en%20charge%20par%20l%27aide%20sociale%20des%20r%C3%A9fugi%C3%A9s%20avec%20permis%20C%20et%20des%20personnes%E2%80%A6.md) | Décret concernant la prise en charge par l'aide sociale des réfugiés avec permis C et des personnes au bénéfice d'un permis B humanitaire |  | 1999-10-01 | 1999-10-01 |
 | [850.6](850.6%20Loi%20sur%20l%27int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LDIPH%29.md) | Loi sur l'intégration des personnes handicapées | LDIPH | 1996-05-01 | 1996-05-01 |
 | [850.60](850.60%20Ordonnance%20concernant%20l%27application%20de%20la%20loi%20sur%20l%27int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28ODIPH%29.md) | Ordonnance concernant l'application de la loi sur l'intégration des personnes handicapées | ODIPH | 1996-05-01 | 1996-05-01 |
 | [850.600](850.600%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20aux%20investissements%20en%20vertu%20de%20la%20loi%E2%80%A6.md) | Règlement concernant l'octroi de subventions aux investissements en vertu de la loi sur l'intégration des personnes handicapées |  | 1994-01-19 | 1994-02-11 |
