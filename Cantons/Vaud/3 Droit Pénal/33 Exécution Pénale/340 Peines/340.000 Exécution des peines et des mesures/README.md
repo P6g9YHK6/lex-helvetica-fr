@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [340.01.1](340.01.1%20R%C3%A8glement%20sur%20le%20statut%20des%20personnes%20condamn%C3%A9es%20ex%C3%A9cutant%20une%20peine%20privative%20de%20libert%C3%A9%20ou%20une%E2%80%A6%20%28RSPC%29.md) | Règlement sur le statut des personnes condamnées exécutant une peine privative de liberté ou une mesure | RSPC | 1999-09-29 | 1999-09-29 |
 | [340.01.2](340.01.2%20R%C3%A8glement%20sur%20la%20Commission%20interdisciplinaire%20consultative%20concernant%20les%20d%C3%A9linquants%20dangereux%20%28RCIC%29.md) | Règlement sur la Commission interdisciplinaire consultative concernant les délinquants dangereux | RCIC | 1996-01-24 | 1996-01-24 |
 | [340.01.3](340.01.3%20R%C3%A8glement%20pour%20la%20Commission%20de%20lib%C3%A9ration%20%28RCL%29.md) | Règlement pour la Commission de libération | RCL | 1997-02-26 | 1997-02-26 |
 | [340.01.4](340.01.4%20R%C3%A8glement%20concernant%20l%27ex%C3%A9cution%20des%20peines%20par%20journ%C3%A9es%20s%C3%A9par%C3%A9es%20et%20sous%20la%20forme%E2%80%A6%20%28RJsSd%29%20%281993%29.md) | Règlement concernant l'exécution des peines par journées séparées et sous la forme de semi-détention | RJsSd | 1993-02-19 | 1993-02-19 |
