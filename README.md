@@ -1,0 +1,116 @@
+<p align="center">
+  <img src=".github/logo.svg" alt="Lex Helvetica" width="320">
+</p>
+
+# Lex Helvetica: Droit suisse en français
+
+**Le droit fédéral et celui des cantons francophones, chaque version depuis 1564, sous forme d'historique Git.**
+
+| | |
+|---|---|
+| **Droit** | [![laws](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Flaws.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws) [![versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fversions.json)](https://p6g9yhk6.github.io/lex-helvetica/#/versions) [![articles](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Farticles.json)](https://p6g9yhk6.github.io/lex-helvetica/#/stats) [![ending](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fending.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?ending=1) |
+| **Historique** | [![commits](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fcommits.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/commits/main) [![files](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Ffiles.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/graphs/code-frequency) [![lines](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Flines.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/graphs/code-frequency) [![tags](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Ftags.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/tags) [![since](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fsince.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/first) [![last](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Flast.json)](https://github.com/P6g9YHK6/lex-helvetica-fr/commit/main) [![year](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fyear.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/year) |
+| **Démocratie** | [![votes](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fvotes.json)](https://p6g9yhk6.github.io/lex-helvetica/#/votes) [![bodies](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fbodies.json)](https://p6g9yhk6.github.io/lex-helvetica/#/bodies) |
+| **À venir** | [![upcoming](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fupcoming.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) [![next](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fnext.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) |
+| **Langues** | [![translated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Ftranslated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?has=fr) [![stale](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fstale.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?stale=fr) |
+| **Données** | [![words](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fwords.json)](https://p6g9yhk6.github.io/lex-helvetica/#/search) [![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Ffr%2Fupdated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/status) [![repo size](https://img.shields.io/github/repo-size/P6g9YHK6/lex-helvetica-fr?color=555555)](https://github.com/P6g9YHK6/lex-helvetica-fr) |
+| **Liens** | [![site web: lex-helvetica](https://img.shields.io/badge/site%20web-lex--helvetica-A3261F)](https://p6g9yhk6.github.io/lex-helvetica/) [![source: Fedlex](https://img.shields.io/badge/source-Fedlex-555555)](https://www.fedlex.admin.ch) [![source: LexWork · LexFind](https://img.shields.io/badge/source-LexWork%20%C2%B7%20LexFind-555555)](https://www.lexfind.ch) [![licence: MPL-2.0](https://img.shields.io/badge/licence-MPL--2.0-555555)](LICENSE.md) |
+
+Le Recueil systématique (RS) avec toutes les versions fournies par Fedlex et, sous Cantons/, les recueils des cantons (LexWork, LexFind). Chaque commit est un acte modificateur du Recueil officiel (RO), daté de son entrée en vigueur, avec l'autorité qui l'a adopté comme auteur. Le droit se lit ainsi avec les outils conçus pour le code source : historique, comparaison, recherche.
+
+| | | |
+|---|---|---|
+| 📜 | **Tout l'historique** | chaque version de chaque acte, du plus ancien texte consolidé à aujourd'hui |
+| 🔎 | **Suivre un article** | `git blame` montre quel acte du RO a introduit une ligne |
+| 📅 | **Le droit à une date** | tags `stand/AAAA-01-01` pour l'état au 1er janvier de chaque année |
+| 🏷️ | **Chaque acte du RO en tag** | `as/2020/5831` montre exactement ce qu'un acte a modifié |
+| 🔜 | **Droit à venir** | publié mais pas encore en vigueur : en pull requests dans ce dépôt et dans le dépôt principal |
+| 🗂️ | **Ordre du RS** | dossiers selon la systématique, avec un sommaire dans chaque dossier |
+| 🏔️ | **Droit cantonal** | sous `Cantons/`, chaque canton selon sa propre systématique ; un tag par publication dans la feuille officielle, par exemple `be/25-022` |
+
+## Ce que vous pouvez en faire
+
+Historique d'un acte:
+
+```sh
+git log --format="%as %s" -- "1 État/10 Constitution fédérale/101 Constitution fédérale de la Confédération suisse (Cst.).md"
+```
+
+Qui a introduit quelle ligne:
+
+```sh
+git blame "1 État/10 Constitution fédérale/101 Constitution fédérale de la Confédération suisse (Cst.).md"
+```
+
+Le droit au 1er janvier 2010:
+
+```sh
+git switch --detach stand/2010-01-01
+```
+
+Ce qui a changé en un an:
+
+```sh
+git diff --stat stand/2023-01-01 stand/2024-01-01
+```
+
+Ce qu'un acte du RO a modifié:
+
+```sh
+git tag -l "as/2024/*"
+git show as/2024/1
+```
+
+Tout ce qui est entré en vigueur un jour donné:
+
+```sh
+git log --oneline --grep="^In-Force: 2024-01-01"
+```
+
+Tous les actes d'un office:
+
+```sh
+git log --oneline --grep="^Office: Office fédéral de la santé publique"
+```
+
+Toutes les modifications d'un canton:
+
+```sh
+git log --oneline --grep="^Canton: VD"
+```
+
+## Structure
+
+Dossiers et fichiers portent le numéro et le titre du RS. Chaque fichier commence par des métadonnées (numéro RS, ELI, version, entrée en vigueur, format source), suivies du texte en Markdown. Sous `Cantons/<canton>/`, numéros et titres sont ceux du recueil cantonal ; les métadonnées y donnent `canton`, `nr` et `link` (l'acte dans le recueil du canton).
+
+```
+1 État/
+  10 Constitution fédérale/
+    101 Constitution fédérale de la Confédération suisse (Cst.).md
+```
+
+## Lire les commits
+
+L'auteur est l'autorité qui a adopté l'acte (Assemblée fédérale, Conseil fédéral, département, office), les coauteurs sont les offices compétents. La date d'auteur est l'entrée en vigueur, la date de commit la publication. À la fin de chaque message, des champs comme `AS`, `In-Force`, `Office`, `Curia-Vista` et `BBl` se cherchent avec `git log --grep` (leurs valeurs sont en français, sauf le numéro AS). En droit cantonal, l'auteur est le peuple, le parlement ou le gouvernement du canton, le committer le canton ; les champs sont `Canton`, `Gazette` (numéro dans la feuille officielle), `Published`, `In-Force` et `Source`. Quand la source ne nomme pas d'acte modificateur, un commit réunit les modifications d'un canton à une date.
+
+## Droit à venir
+
+Les actes publiés mais pas encore en vigueur attendent en pull requests dans [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica/pulls), étiquetées avec leur date. Le jour de l'entrée en vigueur, ils arrivent sur `main`.
+
+## En chiffres
+
+| Actes | Historique depuis | Actes modificateurs |
+|---|---|---|
+| 1 | 1564 | 1 |
+
+## Licence et responsabilité
+
+Les actes législatifs ne sont pas protégés par le droit d'auteur (art. 5 LDA). La structure, les sommaires et les métadonnées sont sous [Mozilla Public License 2.0](LICENSE.md). Copie non officielle : seule la publication officielle fait foi, sur [fedlex.admin.ch](https://www.fedlex.admin.ch) pour le droit fédéral, dans le recueil du canton pour le droit cantonal.
+
+Fait partie de [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), qui contient toutes les langues comme sous-modules.
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [Cantons](Cantons/) | Cantons | <details><summary>1 actes, voir le contenu</summary>📂 <a href="Cantons/Gen%C3%A8ve/">Genève</a>  (1)</details> |
