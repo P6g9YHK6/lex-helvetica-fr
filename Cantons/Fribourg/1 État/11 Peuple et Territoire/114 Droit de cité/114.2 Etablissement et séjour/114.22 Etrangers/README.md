@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [114.22.13](114.22.13%20R%C3%A8glement%20concernant%20la%20d%C3%A9tention%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Règlement concernant la détention en matière de droit des étrangers |  | 1997-05-01 | 1997-05-01 ([FR BL/AGS 1997 f 147 / d 148](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10039/pdf_file)) |
+| [114.22.13](114.22.13%20R%C3%A8glement%20concernant%20la%20d%C3%A9tention%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Règlement concernant la détention en matière de droit des étrangers |  | 1997-05-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
