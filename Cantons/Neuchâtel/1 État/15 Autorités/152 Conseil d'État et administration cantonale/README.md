@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [152.1](152.1%20Organisation%2C%20proc%C3%A9dure%20administrative%2C%20%C3%A9moluments/) | Organisation, procédure administrative, émoluments | <details><summary>1 actes, voir le contenu</summary>📄 <a href="152.1%20Organisation%2C%20proc%C3%A9dure%20administrative%2C%20%C3%A9moluments/152.112%20R%C3%A8glement%20concernant%20la%20formulation%20non%20sexiste%20des%20textes%20officiels.md">152.112</a> Règlement concernant la formulation non sexiste des textes officiels</details> |
 | [152.10](152.10%20Organisation/) | Organisation | <details><summary>2 actes, voir le contenu</summary>📄 <a href="152.10%20Organisation/152.100.03%20R%C3%A8glement%20d%27organisation%20du%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20%28RO-DDTE%29.md">152.100.03</a> Règlement d&#x27;organisation du Département de la gestion du territoire<br>📄 <a href="152.10%20Organisation/152.100.07%20R%C3%A8glement%20concernant%20les%20rapports%20du%20Conseil%20d%27Etat%20%C3%A0%20l%27intention%20du%20Grand%20Conseil.md">152.100.07</a> Règlement concernant les rapports du Conseil d&#x27;Etat à l&#x27;intention du Grand Conseil</details> |
 | [152.107](152.107%20Service%20juridique%20de%20l%27%C3%89tat/) | Service juridique de l'État | <details><summary>1 actes, voir le contenu</summary>📄 <a href="152.107%20Service%20juridique%20de%20l%27%C3%89tat/152.107.10%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20juridique%20de%20l%27Etat.md">152.107.10</a> Arrêté concernant le service juridique de l&#x27;Etat</details> |
 | [152.109](152.109%20Commission%20cantonale%20de%20l%27informatique/) | Commission cantonale de l'informatique | <details><summary>1 actes, voir le contenu</summary>📄 <a href="152.109%20Commission%20cantonale%20de%20l%27informatique/152.109.10%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20la%20politique%20informatique%20cantonale.md">152.109.10</a> Arrêté définissant la politique informatique cantonale</details> |
