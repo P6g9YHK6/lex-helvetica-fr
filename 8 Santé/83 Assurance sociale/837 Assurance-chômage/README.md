@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,6 +12,5 @@
 | [837.02](837.02%20Ordonnance%20sur%20l%27assurance-ch%C3%B4mage%20obligatoire%E2%80%A6%20%28Ordonnance%20sur%20l%27assurance-ch%C3%B4mage%2C%20OACI%29.md) | Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI) | OACI | 1984-01-01 | 2001-01-01 ([RO 2000 2921](https://fedlex.data.admin.ch/eli/oc/2000/515)) |
 | [837.023.3](837.023.3%20Ordonnance%20sur%20l%27indemnisation%20des%20cantons%20pour%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27assurance-ch%C3%B4mage%E2%80%A6.md) | Ordonnance du 29 juin 2001 sur l'indemnisation des cantons pour l'exécution de la loi sur l'assurance-chômage (Ordonnance sur l'indemnisation des frais d'exécution de la LACI) |  | 2002-01-01 | 2002-01-01 ([RO 2001 2269](https://fedlex.data.admin.ch/eli/oc/2001/326)) |
 | [837.063.1](837.063.1%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20et%20de%20paiement%20de%20l%27assurance-ch%C3%B4mage.md) | Ordonnance du 28 novembre 1983 sur les systèmes d'information et de paiement de l'assurance-chômage |  | 1984-01-01 | 2001-01-01 ([RO 2000 2921](https://fedlex.data.admin.ch/eli/oc/2000/515)) |
-| [837.13](837.13%20Ordonnance%20sur%20l%27indemnisation%20des%20frais%20d%27administration%20des%20cantons%20pour%20l%27ex%C3%A9cution%20de%20la%20loi%E2%80%A6.md) | Ordonnance du 30 octobre 1998 sur l'indemnisation des frais d'administration des cantons pour l'exécution de la loi sur l'assurance-chômage |  | 1999-01-01 | 1999-01-01 ([RO 1998 3028](https://fedlex.data.admin.ch/eli/oc/1998/3028_3028_3028)) |
 | [837.171](837.171%20Ordonnance%20sur%20l%27assurance-accidents%20des%20personnes%20au%20ch%C3%B4mage.md) | Ordonnance du 24 janvier 1996 sur l'assurance-accidents des personnes au chômage |  | 1996-01-01 | 2000-01-01 ([RO 1999 2549](https://fedlex.data.admin.ch/eli/oc/1999/400)) |
 | [837.174](837.174%20Ordonnance%20sur%20la%20pr%C3%A9voyance%20professionnelle%20obligatoire%20des%20ch%C3%B4meurs.md) | Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs |  | 1997-07-01 | 2001-01-01 ([RO 2001 142](https://fedlex.data.admin.ch/eli/oc/2001/34)) |
