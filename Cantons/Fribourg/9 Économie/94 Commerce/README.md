@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,4 @@
 | [941](941%20Publicit%C3%A9/) | Publicité | <details><summary>2 actes, voir le contenu</summary>📄 <a href="941%20Publicit%C3%A9/941.2%20Loi%20sur%20les%20r%C3%A9clames%20%28LRec%29.md">941.2</a> Loi sur les réclames<br>📄 <a href="941%20Publicit%C3%A9/941.21%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20r%C3%A9clames.md">941.21</a> Règlement d&#x27;exécution de la loi du 6 novembre 1986 sur les réclames</details> |
 | [942](942%20Contr%C3%B4le%20des%20prix/) | Contrôle des prix | <details><summary>1 actes, voir le contenu</summary>📄 <a href="942%20Contr%C3%B4le%20des%20prix/942.11%20Arr%C3%AAt%C3%A9%20sur%20le%20contr%C3%B4le%20des%20prix.md">942.11</a> Arrêté sur le contrôle des prix</details> |
 | [946](946%20Appareils%20et%20maisons%20de%20jeu/) | Appareils et maisons de jeu | <details><summary>1 actes, voir le contenu</summary>📄 <a href="946%20Appareils%20et%20maisons%20de%20jeu/946.2%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20maisons%20de%20jeu.md">946.2</a> Loi d&#x27;application de la loi fédérale sur les maisons de jeu</details> |
-| [947](947%20Commerce%20de%20certaines%20marchandises/) | Commerce de certaines marchandises | <details><summary>2 actes, voir le contenu</summary>📂 <a href="947%20Commerce%20de%20certaines%20marchandises/947.2%20Sel/">947.2</a> Sel (1)<br>📂 <a href="947%20Commerce%20de%20certaines%20marchandises/947.7%20Substances%20explosibles/">947.7</a> Substances explosibles (1)</details> |
+| [947](947%20Commerce%20de%20certaines%20marchandises/) | Commerce de certaines marchandises | <details><summary>3 actes, voir le contenu</summary>📂 <a href="947%20Commerce%20de%20certaines%20marchandises/947.2%20Sel/">947.2</a> Sel (1)<br>📂 <a href="947%20Commerce%20de%20certaines%20marchandises/947.6%20Armes%20et%20munitions/">947.6</a> Armes et munitions (1)<br>📂 <a href="947%20Commerce%20de%20certaines%20marchandises/947.7%20Substances%20explosibles/">947.7</a> Substances explosibles (1)</details> |
