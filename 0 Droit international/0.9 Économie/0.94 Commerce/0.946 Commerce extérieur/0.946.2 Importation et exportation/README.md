@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.946.291.721](0.946.291.721%20Trait%C3%A9%20de%20commerce%20avec%20l%27Union%20%C3%A9conomique%20belgo-luxembourgeoise%20%28avec%20protocole%20de%20signature%29.md) | Traité de commerce du 26 août 1929 entre la Suisse et l'Union économique belgo-luxembourgeoise (avec protocole de signature) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.981](0.946.291.981%20Accord%20commercial%20provisoire%20avec%20le%20Br%C3%A9sil%20%281936%29.md) | Accord commercial provisoire du 24 juillet 1936 entre la Suisse et le Brésil |  | 1936-08-01 | 1936-08-01 ([RO 52 671](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.451](0.946.292.451%20Trait%C3%A9%20de%20commerce%20avec%20le%20Chili%20%281897%29.md) | Traité de commerce du 31 octobre 1897 entre la Suisse et le Chili |  | 1899-01-31 | 1899-01-31 ([RO 17 51](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
+| [0.946.292.451.1](0.946.292.451.1%20Accord%20commercial%20compl%C3%A9mentaire%20avec%20le%20Chili%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord commercial complémentaire entre la Suisse et le Chili, du 17 juin 1955 (avec échange de lettres) |  | 1955-07-01 | 1955-07-01 ([RO 1955 705](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
 | [0.946.293.211](0.946.293.211%20Arrangement%20commercial%20provisoire%20avec%20l%27%C3%89gypte%20%281930%29.md) | Arrangement commercial provisoire du 19 avril 1930 entre la Suisse et l'Égypte |  | 1930-04-19 | 1930-04-19 ([RO 46 321](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Accord%20de%20paiements%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20royal%20d%27%C3%89gypte%20%28avec%E2%80%A6%20%281950%29.md) | Accord de paiements du 6 avril 1950 entre le Gouvernement suisse et le Gouvernement royal d'Égypte (avec procès-verbal de signature et annexes) |  | 1950-04-01 | 1954-06-02 ([RO 1954 685](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
 | [0.946.293.212.1](0.946.293.212.1%20Protocole%20de%20l%27Accord%20de%20paiements%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20royal%E2%80%A6%20%281951%29.md) | Protocole du 26 décembre 1951 de l'Accord de paiements du 6 avril 1950 entre le Gouvernement suisse et le Gouvernement royal d'Égypte |  | 1952-01-01 | 1952-01-01 ([RO 1951 1373](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
