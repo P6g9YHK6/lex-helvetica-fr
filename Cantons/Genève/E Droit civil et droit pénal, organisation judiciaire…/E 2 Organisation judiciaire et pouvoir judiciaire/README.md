@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [E 2 05.04](E%202%2005.04%20R%C3%A8glement%20sur%20l%27assistance%20juridique%20%28RAJ%29.md) | Règlement sur l'assistance juridique | RAJ | 2003-03-01 | 2003-03-01 |
+| [E 2 05.06](E%202%2005.06%20R%C3%A8glement%20relatif%20aux%20m%C3%A9diateurs%20p%C3%A9naux%20et%20civils%20%28RM%C3%A9d%29.md) | Règlement relatif aux médiateurs pénaux et civils | RMéd | 2005-01-01 | 2005-01-01 |
 | [E 2 10](E%202%2010%20Loi%20fixant%20le%20nombre%20de%20certains%20magistrats%20du%20pouvoir%20judiciaire.md) | Loi fixant le nombre de certains magistrats du pouvoir judiciaire |  | 2003-05-31 | 2003-05-31 |
 | [E 2 20](E%202%2020%20Loi%20instituant%20un%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28LCSM%29.md) | Loi instituant un conseil supérieur de la magistrature | LCSM | 2004-06-01 | 2004-06-01 |
 | [E 2 20.03](E%202%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27%C3%A9lection%20de%20certains%20membres%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28REMCSM%29.md) | Règlement relatif à l'élection de certains membres du conseil supérieur de la magistrature | REMCSM | 1998-06-27 | 1998-06-27 |
