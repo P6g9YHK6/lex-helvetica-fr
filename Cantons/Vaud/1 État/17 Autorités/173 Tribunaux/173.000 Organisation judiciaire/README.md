@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [173.01.4](173.01.4%20R%C3%A8glement%20sur%20les%20activit%C3%A9s%20diverses%20des%20magistrats%20permanents%20de%20l%27ordre%20judiciaire%20%28RAMOJ%29.md) | Règlement sur les activités diverses des magistrats permanents de l'ordre judiciaire | RAMOJ | 1999-04-01 | 1999-04-01 |
 | [173.05](173.05%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20comprenant%20un%20samedi%20%28LSam%29.md) | Loi sur la computation des délais comprenant un samedi | LSam | 1966-06-03 | 1966-06-03 |
