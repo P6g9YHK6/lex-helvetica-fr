@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.632.291.722](0.632.291.722%20%C3%89change%20de%20lettres%20concernant%20la%20suppression%20des%20droits%20de%20douane%20%C3%A0%20l%27importation%20au%20Benelux%E2%80%A6%20%281958%29.md) | Échange de lettres du 14 novembre 1958 concernant la suppression des droits de douane à l'importation au Benelux de certaines machines suisses |  | 1960-01-01 | 1960-01-01 ([RO 1959 1966](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
 | [0.632.293.141](0.632.293.141%20Protocole%20avec%20le%20Royaume%20du%20Danemark%20relatif%20aux%20droits%20de%20douane%20%281959%29.md) | Protocole du 28 février 1959 entre la Confédération Suisse et le Royaume du Danemark relatif aux droits de douane |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20des%20concessions%20que%20le%20Gouvernement%20du%20Danemark%20accorde%20au%20Gouvernement%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Gouvernement du Danemark accorde au Gouvernement suisse (avec échange de lettres) |  | 1958-10-31 | 1958-10-31 ([RO 1959 1969](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
+| [0.632.293.321](0.632.293.321%20%C3%89change%20de%20lettres%20avec%20l%27Espagne%20%281962%29.md) | Échange de lettres du 29 octobre 1962 entre la Suisse et l'Espagne |  | 1963-08-28 | 1963-08-28 ([RO 1963 746](https://fedlex.data.admin.ch/eli/oc/1963/752_746_774)) |
 | [0.632.293.361](0.632.293.361%20Accord%20tarifaire%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281961%29.md) | Accord tarifaire du 20 novembre 1961 avec les États-Unis d'Amérique |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.293.361.1](0.632.293.361.1%20Liste%20des%20concessions%20accord%C3%A9es%20par%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20aux%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281961%29.md) | Liste des concessions accordées par la Confédération suisse aux États-Unis d'Amérique |  | 1963-01-01 | 1963-01-01 ([RO 1962 1699](https://fedlex.data.admin.ch/eli/oc/1962/1641_1699_1721)) |
 | [0.632.293.361.2](0.632.293.361.2%20Liste%20des%20concessions%20que%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20accordent%20%C3%A0%20la%20Suisse%20%281961%29.md) | Liste des concessions que les États-Unis d'Amérique accordent à la Suisse |  | 1963-01-01 | 1963-01-01 ([RO 1962 1705](https://fedlex.data.admin.ch/eli/oc/1962/1647_1705_1727)) |
