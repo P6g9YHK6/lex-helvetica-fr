@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [215.1](215.1%20Propri%C3%A9t%C3%A9/) | Propriété | <details><summary>4 actes, voir le contenu</summary>📂 <a href="215.1%20Propri%C3%A9t%C3%A9/215.124%20Propri%C3%A9t%C3%A9%20fonci%C3%A8re%20rurale/">215.124</a> Propriété foncière rurale (3)<br>📂 <a href="215.1%20Propri%C3%A9t%C3%A9/215.129%20Estimation%20officielle%20des%20immeubles/">215.129</a> Estimation officielle des immeubles (1)</details> |
 | [215.2](215.2%20Droits%20r%C3%A9els%20limit%C3%A9s/) | Droits réels limités | <details><summary>1 actes, voir le contenu</summary>📄 <a href="215.2%20Droits%20r%C3%A9els%20limit%C3%A9s/215.231%20Ordonnance%20concernant%20l%27engagement%20du%20b%C3%A9tail.md">215.231</a> Ordonnance concernant l&#x27;engagement du bétail</details> |
-| [215.3](215.3%20Possession%20et%20registre%20foncier/) | Possession et registre foncier | <details><summary>4 actes, voir le contenu</summary>📂 <a href="215.3%20Possession%20et%20registre%20foncier/215.32%20Registre%20foncier/">215.32</a> Registre foncier (2)<br>📂 <a href="215.3%20Possession%20et%20registre%20foncier/215.33%20Registre%20des%20droits%20d%27alpage/">215.33</a> Registre des droits d&#x27;alpage (1)<br>📂 <a href="215.3%20Possession%20et%20registre%20foncier/215.34%20Mensurations%20cadastrales/">215.34</a> Mensurations cadastrales (1)</details> |
+| [215.3](215.3%20Possession%20et%20registre%20foncier/) | Possession et registre foncier | <details><summary>6 actes, voir le contenu</summary>📂 <a href="215.3%20Possession%20et%20registre%20foncier/215.32%20Registre%20foncier/">215.32</a> Registre foncier (3)<br>📂 <a href="215.3%20Possession%20et%20registre%20foncier/215.33%20Registre%20des%20droits%20d%27alpage/">215.33</a> Registre des droits d&#x27;alpage (1)<br>📂 <a href="215.3%20Possession%20et%20registre%20foncier/215.34%20Mensurations%20cadastrales/">215.34</a> Mensurations cadastrales (2)</details> |
