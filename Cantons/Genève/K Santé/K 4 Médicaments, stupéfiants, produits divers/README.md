@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [K 4 20.06](K%204%2020.06%20R%C3%A8glement%20concernant%20la%20prescription%2C%20la%20dispensation%20et%20l%27administration%20de%20stup%C3%A9fiants%20destin%C3%A9s%E2%80%A6.md) | Règlement concernant la prescription, la dispensation et l'administration de stupéfiants destinés au traitement des personnes dépendantes |  | 1996-12-19 | 1996-12-19 |
 | [K 4 25.02](K%204%2025.02%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20des%20toxiques%20et%20de%20son%20ordonnance%E2%80%A6%20%28RaLChim%29.md) | Règlement d'exécution de la loi fédérale sur le commerce des toxiques et de son ordonnance d'exécution | RaLChim | 1994-04-21 | 1994-04-21 |
