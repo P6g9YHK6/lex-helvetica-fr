@@ -1,0 +1,11 @@
+# 📂 VD 84: Logement
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [840](840%20Logement%20en%20g%C3%A9n%C3%A9ral/) | Logement en général | <details><summary>2 actes, voir le contenu</summary>📄 <a href="840%20Logement%20en%20g%C3%A9n%C3%A9ral/840.13%20Loi%20concernant%20l%27ali%C3%A9nation%20d%27appartements%20lou%C3%A9s%20%28LAAL%29.md">840.13</a> Loi concernant l&#x27;aliénation d&#x27;appartements loués<br>📄 <a href="840%20Logement%20en%20g%C3%A9n%C3%A9ral/840.15%20Loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28LPPPL%29.md">840.15</a> Loi sur la préservation et la promotion du parc locatif</details> |
