@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [439.181.8](439.181.8%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20sp%C3%A9cialis%C3%A9.md) | Règlement concernant la reconnaissance des diplômes d'enseignement spécialisé |  | 1999-01-01 | 1999-01-01 |
 | [439.181.9](439.181.9%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'adhésion du canton de Berne à la convention intercantonale du 24 septembre 1998 relative au cycle de formation des directeurs et directrices d'établissements |  | 1999-03-24 | 1999-03-24 |
 | [439.182.1](439.182.1%20Ordonnance%20de%20la%20Conf%C3%A9rence%20des%20directeurs%20cantonaux%20des%20affaires%20sanitaires%20%28CDS%29%20concernant%E2%80%A6%20%28ORDE%29.md) | Ordonnance de la Conférence des directeurs cantonaux des affaires sanitaires (CDS) concernant la reconnaissance des diplômes étrangers | ORDE | 1998-01-01 | 1998-01-01 |
+| [439.182.2](439.182.2%20R%C3%A8glement%20de%20la%20Croix-Rouge%20suisse%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20%C3%A9trangers.md) | Règlement de la Croix-Rouge suisse concernant la reconnaissance des diplômes étrangers |  | 1999-05-20 | 1999-05-20 |
 | [439.19](439.19%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20relatif%20%C3%A0%20la%20conclusion%20de%20la%20Convention%20intercantonale%20concernant%E2%80%A6.md) | Arrêté du Conseil-exécutif relatif à la conclusion de la Convention intercantonale concernant l'Ecole romande de psychomotricité |  | 1995-08-01 | 1995-08-01 |
 | [439.20](439.20%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20contributions%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires |  | 1998-01-01 | 1998-01-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
