@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [842.1.1](842.1.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28LALAMal%29.md) | Loi d’application de la loi fédérale sur l’assurance-maladie | LALAMal | 1997-01-01 | 1997-01-01 ([FR BL/AGS 1995 f 600 / d 599](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10087/pdf_file)) |
 | [842.1.12](842.1.12%20Convention%20d%27application%20de%20la%20loi%20sur%20l%27assurance-maladie.md) | Convention d'application de la loi sur l'assurance-maladie |  | 1984-01-01 | 1984-01-01 |
 | [842.1.121](842.1.121%20Avenant%20I%20%C3%A0%20la%20convention%20sur%20l%27assurance-maladie%20%28affili%C3%A9s%20d%27office%29.md) | Avenant I à la convention sur l'assurance-maladie (affiliés d'office) |  | 1985-11-01 | 1985-11-01 |
 | [842.1.19](842.1.19%20Arr%C3%AAt%C3%A9%20introduisant%20une%20proc%C3%A9dure%20simple%20et%20rapide%20pour%20les%20contestations%20relatives%20aux%20assurances%E2%80%A6.md) | Arrêté introduisant une procédure simple et rapide pour les contestations relatives aux assurances complémentaires à l'assurance-maladie sociale |  | 1996-07-01 | 1996-07-01 |
