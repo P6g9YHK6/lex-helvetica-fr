@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.274.132](0.274.132%20Convention%20sur%20l%27obtention%20des%20preuves%20%C3%A0%20l%27%C3%A9tranger%20en%20mati%C3%A8re%20civile%20ou%20commerciale%20%281970%29.md) | Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale |  | 1995-01-01 | 2001-06-01 ([RO 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.161](0.274.161%20Convention%20europ%C3%A9enne%20dans%20le%20domaine%20de%20l%27information%20sur%20le%20droit%20%C3%A9tranger%20%281968%29.md) | Convention européenne du 7 juin 1968 dans le domaine de l'information sur le droit étranger |  | 1970-11-20 | 1992-12-15 ([RO 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
 | [0.274.181.362](0.274.181.362%20D%C3%A9claration%20avec%20l%27Allemagne%20concernant%20la%20simplification%20des%20relations%20en%20mati%C3%A8re%20d%27assistance%E2%80%A6%20%281910%29.md) | Déclaration du 30 avril 1910 entre la Suisse et l'Allemagne concernant la simplification des relations en matière d'assistance judiciaire |  | 1910-06-01 | 1910-06-01 ([RO 26 160](https://fedlex.data.admin.ch/eli/oc/26/164_160_160)) |
 | [0.274.181.364](0.274.181.364%20D%C3%A9claration%20avec%20l%27Empire%20allemand%20au%20sujet%20de%20la%20correspondance%20directe%20entre%20les%20autorit%C3%A9s%E2%80%A6%20%281899%29.md) | Déclaration du 8/28 novembre 1899 entre la Suisse et l'Empire allemand au sujet de la correspondance directe entre les autorités judiciaires et les autorités administratives des deux pays en ce qui concerne la propriété industrielle |  | 1900-01-01 | 1900-01-01 ([RO 17 568](https://fedlex.data.admin.ch/eli/oc/17/619_568_609)) |
