@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.211.112.491.1](0.211.112.491.1%20Arrangement%20avec%20les%20%C3%89tats%20riverains%20du%20lac%20de%20Constance%20au%20sujet%20de%20l%27inscription%20des%20actes%E2%80%A6%20%281878%29.md) | Arrangement du 29 novembre 1878 entre la Suisse et les États riverains du lac de Constance au sujet de l'inscription des actes de l'état civil concernant les cas de naissance et de décès sur le lac de Constance ou lorsqu'un cadavre vient à être retiré de l'eau |  | 1880-03-16 | 1880-03-16 ([RO 5 26](https://fedlex.data.admin.ch/eli/oc/5/26_26_26)) |
+| [0.211.231.022](0.211.231.022%20D%C3%A9claration%20avec%20l%27Allemagne%20concernant%20la%20correspondance%20en%20mati%C3%A8re%20de%20tutelle%20%281914%29.md) | Déclaration du 26 juin 1914 entre la Suisse et l'Allemagne concernant la correspondance en matière de tutelle |  | 1914-10-01 | 1914-10-01 ([RO 30 275](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
