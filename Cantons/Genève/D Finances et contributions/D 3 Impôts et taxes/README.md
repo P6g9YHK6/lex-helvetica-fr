@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [D 3 20](D%203%2020%20Loi%20sur%20l%27imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%20et%20morales%20%28LISP%29.md) | Loi sur l'imposition à la source des personnes physiques et morales | LISP | 2002-01-01 | 2002-01-01 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 1996-11-01 |
+| [D 3 35.01](D%203%2035.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20dation%20en%20paiement%20%28RDatP%29.md) | Règlement d'application de la loi sur la dation en paiement | RDatP | 2002-06-06 | 2002-06-06 |
 | [D 3 40](D%203%2040%20Loi%20sur%20les%20mutations%20au%20registre%20foncier%20%28LMRF%29.md) | Loi sur les mutations au registre foncier | LMRF | 1959-01-04 | 1959-01-04 |
 | [D 3 45](D%203%2045%20Loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20par%20l%27%C3%A9conomie%20priv%C3%A9e%20%28LRCEP%29.md) | Loi sur la constitution de réserves de crise par l'économie privée | LRCEP | 2002-01-01 | 2002-01-01 |
 | [D 3 45.01](D%203%2045.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20par%20l%27%C3%A9conomie%20priv%C3%A9e%20%28RRCEP%29.md) | Règlement d'exécution de la loi sur la constitution de réserves de crise par l'économie privée | RRCEP | 1994-01-01 | 1994-01-01 |
