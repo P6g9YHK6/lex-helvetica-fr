@@ -2,16 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [221](221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/) | Dispositions complémentaires et d'exécution du code des obligations | <details><summary>14 actes, voir le contenu</summary>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.213%20Bail/">221.213</a> Bail (3)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.215%20Contrat%20de%20travail/">221.215</a> Contrat de travail (7)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.218%20Mandat/">221.218</a> Mandat (1)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.229%20Contrat%20d%27assurance/">221.229</a> Contrat d&#x27;assurance (1)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.41%20Registre%20du%20commerce/">221.41</a> Registre du commerce (1)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.522%20Communaut%C3%A9%20des%20cr%C3%A9anciers%20dans%20les%20emprunts%20par%20obligations/">221.522</a> Communauté des créanciers dans les emprunts par obligations (1)</details> |
+| [221](221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/) | Dispositions complémentaires et d'exécution du code des obligations | <details><summary>15 actes, voir le contenu</summary>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.213%20Bail/">221.213</a> Bail (3)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.215%20Contrat%20de%20travail/">221.215</a> Contrat de travail (7)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.218%20Mandat/">221.218</a> Mandat (1)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.229%20Contrat%20d%27assurance/">221.229</a> Contrat d&#x27;assurance (2)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.41%20Registre%20du%20commerce/">221.41</a> Registre du commerce (1)<br>📂 <a href="221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/221.522%20Communaut%C3%A9%20des%20cr%C3%A9anciers%20dans%20les%20emprunts%20par%20obligations/">221.522</a> Communauté des créanciers dans les emprunts par obligations (1)</details> |
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [220](220%20Loi%20f%C3%A9d%C3%A9rale%20compl%C3%A9tant%20le%20Code%20civil%20suisse%20%28Livre%20cinqui%C3%A8me%20-%20Droit%20des%20obligations%29.md) | Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations) | CO | 1912-01-01 | 2000-05-01 ([RO 2000 1144](https://fedlex.data.admin.ch/eli/oc/2000/186)) |
+| [220](220%20Loi%20f%C3%A9d%C3%A9rale%20compl%C3%A9tant%20le%20Code%20civil%20suisse%20%28Livre%20cinqui%C3%A8me%20-%20Droit%20des%20obligations%29.md) | Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations) | CO | 1912-01-01 | 2001-01-01 ([RO 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
