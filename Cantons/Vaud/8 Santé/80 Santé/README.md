@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [800](800%20Organisation%20de%20la%20sant%C3%A9/) | Organisation de la santé | <details><summary>1 actes, voir le contenu</summary>📂 <a href="800%20Organisation%20de%20la%20sant%C3%A9/801.100%20Soins%20%C3%A0%20domicile/">801.100</a> Soins à domicile (1)</details> |
 | [810](810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/) | Établissements sanitaires et apparentés | <details><summary>9 actes, voir le contenu</summary>📂 <a href="810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/810.100%20H%C3%B4pitaux%20et%20cliniques/">810.100</a> Hôpitaux et cliniques (3)<br>📂 <a href="810%20%C3%89tablissements%20sanitaires%20et%20apparent%C3%A9s/810.300%20H%C3%A9bergement%20m%C3%A9dico-social/">810.300</a> Hébergement médico-social (6)</details> |
+| [818](818%20Lutte%20contre%20les%20maladies/) | Lutte contre les maladies | <details><summary>1 actes, voir le contenu</summary>📂 <a href="818%20Lutte%20contre%20les%20maladies/818.500%20D%C3%A9chets%20carn%C3%A9s/">818.500</a> Déchets carnés (1)</details> |
