@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [I 1 30](I%201%2030%20Loi%20concernant%20la%20poursuite%20et%20le%20jugement%20des%20infractions%20commises%20apr%C3%A8s%20le%2031%20d%C3%A9cembre%201956%E2%80%A6.md) | Loi concernant la poursuite et le jugement des infractions commises après le 31 décembre 1956 en matière de contrôle des prix |  | 1960-05-06 | 1960-05-06 |
 | [I 1 30.03](I%201%2030.03%20R%C3%A8glement%20concernant%20l%27indication%20des%20prix%20%28RPrix%29.md) | Règlement concernant l'indication des prix | RPrix | 2002-02-14 | 2002-02-14 |
 | [I 1 35.02](I%201%2035.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20itin%C3%A9rant%20%28RaLFCI%29.md) | Règlement d'application de la loi fédérale sur le commerce itinérant | RaLFCI | 2003-01-01 | 2003-01-01 |
+| [I 1 36](I%201%2036%20Loi%20en%20faveur%20du%20d%C3%A9veloppement%20de%20l%E2%80%99%C3%A9conomie%20et%20de%20l%E2%80%99emploi%20%28LD%C3%A9vEco%29.md) | Loi en faveur du développement de l’économie et de l’emploi | LDévEco | 2005-03-01 | 2005-03-01 |
 | [I 1 37](I%201%2037%20Loi%20sur%20l%27aide%20aux%20entreprises%20%28LAE%29.md) | Loi sur l'aide aux entreprises | LAE | 2003-05-08 | 2003-05-08 |
 | [I 1 37.01](I%201%2037.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27aide%20aux%20entreprises%20%28RAE%29%20%282003%29.md) | Règlement d'application de la loi sur l'aide aux entreprises | RAE | 2003-05-08 | 2003-05-08 |
 | [I 1 40.04](I%201%2040.04%20R%C3%A8glement%20sur%20la%20r%C3%A9gale%20des%20march%C3%A9s.md) | Règlement sur la régale des marchés |  | 1973-07-01 | 1973-07-01 |
