@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [I 4 40](I%204%2040%20Loi%20pour%20un%20plan%20d%27urgence-logements%20%28LPUL%29.md) | Loi pour un plan d'urgence-logements | LPUL | 1991-08-17 | 1991-08-17 |
 | [I 4 45.03](I%204%2045.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20consignation%20du%20loyer%20%28RConsign%29.md) | Règlement relatif à la consignation du loyer | RConsign | 1990-07-01 | 1990-07-01 |
 | [I 4 45.06](I%204%2045.06%20R%C3%A8glement%20relatif%20%C3%A0%20la%20p%C3%A9nurie%20en%20mati%C3%A8re%20d%E2%80%99habitations%20et%20de%20locaux%20commerciaux%20%28RPHLC%29.md) | Règlement relatif à la pénurie en matière d’habitations et de locaux commerciaux | RPHLC | 1990-07-01 | 1990-07-01 |
+| [I 4 45.07](I%204%2045.07%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20les%20cat%C3%A9gories%20de%20logements%20o%C3%B9%20s%C3%A9vit%20la%20p%C3%A9nurie%20en%20vue%20de%20l%E2%80%99application%E2%80%A6%20%28ArCAP%29.md) | Arrêté déterminant les catégories de logements où sévit la pénurie en vue de l’application de l’article 207 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile | ArCAP | 2005-01-01 | 2005-01-01 |
 | [I 4 50.03](I%204%2050.03%20R%C3%A8glement%20sur%20le%20service%20du%20logement%20et%20l%27annonce%20obligatoire%20des%20locaux%20vacants%20%28RSL%29.md) | Règlement sur le service du logement et l'annonce obligatoire des locaux vacants | RSL | 1994-01-01 | 1994-01-01 |
 | [I 4 53](I%204%2053%20Loi%20sur%20l%E2%80%99aide%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20individuelle%20%28LAPI%29.md) | Loi sur l’aide à la propriété individuelle | LAPI | 1997-11-01 | 1997-11-01 |
 | [I 4 53.01](I%204%2053.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99aide%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20individuelle%20%28RAPI%29.md) | Règlement d’application de la loi sur l’aide à la propriété individuelle | RAPI | 1997-11-01 | 1997-11-01 |

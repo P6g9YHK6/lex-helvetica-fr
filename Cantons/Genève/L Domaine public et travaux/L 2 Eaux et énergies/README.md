@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [L 2 05.12](L%202%2005.12%20R%C3%A8glement%20sur%20les%20eaux%20r%C3%A9siduaires%20d%27origine%20agricole.md) | Règlement sur les eaux résiduaires d'origine agricole |  | 1998-04-30 | 1998-04-30 |
 | [L 2 05.15](L%202%2005.15%20R%C3%A8glement%20concernant%20les%20hydrocarbures%20et%20liquides%20assimil%C3%A9s.md) | Règlement concernant les hydrocarbures et liquides assimilés |  | 1994-10-27 | 1994-10-27 |
 | [L 2 05.18](L%202%2005.18%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20pour%20les%20contr%C3%B4les%20d%27assainissement%20relevant%20de%20la%20protection%E2%80%A6.md) | Règlement fixant les émoluments perçus pour les contrôles d'assainissement relevant de la protection des eaux |  | 1998-04-30 | 1998-04-30 |
+| [L 2 05.21](L%202%2005.21%20R%C3%A8glement%20relatif%20aux%20taxes%20d%27assainissement%20des%20eaux%20%28RTAss%29.md) | Règlement relatif aux taxes d'assainissement des eaux | RTAss | 2005-01-01 | 2005-01-01 |
 | [L 2 05.24](L%202%2005.24%20R%C3%A8glement%20instituant%20une%20commission%20des%20ports.md) | Règlement instituant une commission des ports |  | 1994-01-01 | 1994-01-01 |
 | [L 2 15](L%202%2015%20Acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%20de%20l%E2%80%99%C3%A9coulement%20des%20eaux%E2%80%A6%20%28AICRL%29.md) | Acte intercantonal concernant la correction et la régularisation de l’écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | AICRL | 1985-12-16 | 1985-12-16 |
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
