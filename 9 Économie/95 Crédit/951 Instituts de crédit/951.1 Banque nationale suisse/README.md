@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [951.11](951.11%20Loi%20sur%20la%20Banque%20nationale%20%28LBN%29%20%281953%29.md) | Loi du 23 décembre 1953 sur la Banque nationale (LBN) | LBN | 1954-07-01 | 2004-02-01 ([RO 2004 297](https://fedlex.data.admin.ch/eli/oc/2004/13)) |
+| [951.11](951.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20Banque%20nationale%20suisse%20%28Loi%20sur%20la%20Banque%20nationale%2C%20LBN%29.md) | Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN) | LBN | 2004-05-01 | 2004-05-01 ([RO 2004 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)) |
