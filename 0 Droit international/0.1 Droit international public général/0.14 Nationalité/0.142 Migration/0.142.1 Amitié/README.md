@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Domaines
 
@@ -75,6 +75,7 @@
 | [0.142.116.369](0.142.116.369%20Convention%20avec%20les%20Pays-Bas%20relative%20%C3%A0%20la%20reprise%20r%C3%A9ciproque%20des%20ressortissants%20des%20deux%20%C3%89tats%20%281910%29.md) | Convention du 7 mai 1910 entre la Suisse et les Pays-Bas relative à la reprise réciproque des ressortissants des deux États |  | 1912-01-03 | 1912-01-03 ([RO 28 38](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.451](0.142.116.451%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20des%20Philippines%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié du 30 août 1956 entre la Confédération suisse et la République des Philippines (avec prot. fin.) |  | 1957-12-09 | 1957-12-09 ([RO 1958 33](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
 | [0.142.116.545](0.142.116.545%20%C3%89change%20de%20notes%20avec%20le%20Portugal%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281975%29.md) | Échange de notes du 1<sup>er</sup> juillet 1975 entre la Suisse et le Portugal concernant la suppression réciproque du visa |  | 1975-08-01 | 1986-02-01 ([RO 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
+| [0.142.116.546](0.142.116.546%20%C3%89change%20de%20lettres%20avec%20le%20Portugal%20concernant%20le%20traitement%20administratif%20des%20ressortissants%E2%80%A6%20%281990%29.md) | Échange de lettres du 12 avril 1990 entre la Suisse et le Portugal concernant le traitement administratif des ressortissants d'un pays dans l'autre après une résidence régulière et ininterrompue de cinq ans |  | 1990-07-01 | 1990-07-01 ([RO 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
 | [0.142.116.631](0.142.116.631%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Roumanie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 19 juillet 1933 entre la Suisse et la Roumanie (avec prot. de signature) |  | 1934-08-25 | 1934-08-25 ([RO 50 638](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.117.147](0.142.117.147%20Arrangement%20avec%20la%20Su%C3%A8de%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20%281948%29.md) | Arrangement du 16 mars 1948 entre la Suisse et la Suède relatif à l'admission de stagiaires |  | 1948-03-16 | 1948-03-16 ([RO 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20de%20la%20Syrie%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance de la Syrie |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
