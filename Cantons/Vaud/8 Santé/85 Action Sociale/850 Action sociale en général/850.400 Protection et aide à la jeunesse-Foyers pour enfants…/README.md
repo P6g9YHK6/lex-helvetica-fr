@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [850.41](850.41%20Loi%20sur%20la%20protection%20des%20mineurs%20%28LProMin%29.md) | Loi sur la protection des mineurs | LProMin | 2005-01-01 | 2005-01-01 |
 | [850.41.6](850.41.6%20Arr%C3%AAt%C3%A9%20instituant%20un%20%C2%AB%20Fonds%20d%27aide%20%C3%A0%20la%20jeunesse%C2%BB%20%28AF-AJ%29.md) | Arrêté instituant un « Fonds d'aide à la jeunesse» | AF-AJ | 2000-03-13 | 2000-03-13 |
 | [850.42.1](850.42.1%20R%C3%A8glement%20sur%20le%20fonds%20d%27encouragement%20des%20mineurs%20%28RF-EM%29.md) | Règlement sur le fonds d'encouragement des mineurs | RF-EM | 1999-03-03 | 1999-03-03 |
