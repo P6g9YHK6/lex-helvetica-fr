@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [641.202](641.202%20Contrat%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20communes%20grisonnes%20de%20Samnaun%20et%20de%20Tschlin%E2%80%A6.md) | Contrat du 26 juin 2002 entre la Confédération et les communes grisonnes de Samnaun et de Tschlin sur la compensation des pertes de la taxe sur la valeur ajoutée |  | 2001-01-01 | 2001-01-01 ([RO 2002 3113](https://fedlex.data.admin.ch/eli/oc/2002/456)) |
 | [641.203](641.203%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20rel%C3%A8vement%20des%20taux%20de%20la%20taxe%20sur%20la%20valeur%20ajout%C3%A9e%20en%20faveur%20de%20l%27AVS.md) | Loi fédérale du 20 mars 1998 sur le relèvement des taux de la taxe sur la valeur ajoutée en faveur de l'AVS |  | 1999-01-01 | 1999-01-01 ([RO 1998 1803](https://fedlex.data.admin.ch/eli/oc/1998/1803_1803_1803)) |
 | [641.203.2](641.203.2%20Ordonnance%20concernant%20la%20proc%C3%A9dure%20de%20versement%20au%20Fonds%20de%20compensation%20de%20l%27AVS%20de%20la%20part%E2%80%A6%20%281999%29.md) | Ordonnance du 19 avril 1999 concernant la procédure de versement au Fonds de compensation de l'AVS de la part des recettes de la TVA destinée à l'AVS |  | 1999-01-01 | 2001-01-01 ([RO 2001 1371](https://fedlex.data.admin.ch/eli/oc/2001/191)) |
+| [641.204](641.204%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20l%27affectation%20du%20produit%20de%20la%20taxe%20sur%20la%20valeur%E2%80%A6%20%282004%29.md) | Ordonnance de l'Assemblée fédérale du 4 juin 2004 concernant l'affectation du produit de la taxe sur la valeur ajoutée à partir du 1<sup>er</sup> janvier 2004 |  | 2004-01-01 | 2004-01-01 ([RO 2004 3009](https://fedlex.data.admin.ch/eli/oc/2004/384)) |
