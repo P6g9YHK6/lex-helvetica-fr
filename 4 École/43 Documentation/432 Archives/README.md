@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [432.2](432.2%20Biblioth%C3%A8ques/) | Bibliothèques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="432.2%20Biblioth%C3%A8ques/432.211%20Ordonnance%20sur%20la%20Biblioth%C3%A8que%20nationale%20suisse%20%28Ordonnance%20sur%20la%20Biblioth%C3%A8que%20nationale%2C%20OBNS%29.md">432.211</a> Ordonnance du 14 janvier 1998 sur la Bibliothèque nationale suisse (Ordonnance sur la Bibliothèque nationale, OBNS)</details> |
 
 ## Actes
 
