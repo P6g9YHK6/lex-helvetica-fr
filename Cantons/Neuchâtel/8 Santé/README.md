@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,4 @@
 | [82](82%20Assurances%20sociales/) | Assurances sociales | <details><summary>6 actes, voir le contenu</summary>📂 <a href="82%20Assurances%20sociales/821%20Assurance-maladie%20et%20accidents/">821</a> Assurance-maladie et accidents (6)</details> |
 | [83](83%20Assistance%20sociale/) | Assistance sociale | <details><summary>4 actes, voir le contenu</summary>📂 <a href="83%20Assistance%20sociale/832%20%C3%89tablissements%20sp%C3%A9cialis%C3%A9s/">832</a> Établissements spécialisés (4)</details> |
 | [84](84%20Habitat/) | Habitat | <details><summary>5 actes, voir le contenu</summary>📂 <a href="84%20Habitat/841%20Encouragement%20%C3%A0%20la%20construction%20de%20logements/">841</a> Encouragement à la construction de logements (5)</details> |
-| [86](86%20Protection%20contre%20les%20dommages%20dus%20aux%20%C3%A9l%C3%A9ments/) | Protection contre les dommages dus aux éléments | <details><summary>2 actes, voir le contenu</summary>📂 <a href="86%20Protection%20contre%20les%20dommages%20dus%20aux%20%C3%A9l%C3%A9ments/863%20Assurance/">863</a> Assurance (2)</details> |
+| [86](86%20Protection%20contre%20les%20dommages%20dus%20aux%20%C3%A9l%C3%A9ments/) | Protection contre les dommages dus aux éléments | <details><summary>3 actes, voir le contenu</summary>📂 <a href="86%20Protection%20contre%20les%20dommages%20dus%20aux%20%C3%A9l%C3%A9ments/863%20Assurance/">863</a> Assurance (2)<br>📂 <a href="86%20Protection%20contre%20les%20dommages%20dus%20aux%20%C3%A9l%C3%A9ments/864%20Sapeurs-pompiers/">864</a> Sapeurs-pompiers (1)</details> |
