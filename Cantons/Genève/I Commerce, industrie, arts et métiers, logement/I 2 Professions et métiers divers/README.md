@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [I 2 18.02](I%202%2018.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%E2%80%A6%20%28RaLArm%29.md) | Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions | RaLArm | 1999-01-01 | 1999-01-01 |
 | [I 2 30](I%202%2030%20Loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28LVVE%29.md) | Loi sur les ventes volontaires aux enchères publiques | LVVE | 1994-06-25 | 1994-06-25 |
 | [I 2 30.01](I%202%2030.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28RVVE%29.md) | Règlement d'exécution de la loi sur les ventes volontaires aux enchères publiques | RVVE | 1994-01-01 | 1994-01-01 |
+| [I 2 36](I%202%2036%20Loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28LIDL%29.md) | Loi instituant le dépôt légal | LIDL | 2000-01-15 | 2000-01-15 |
 | [I 2 36.01](I%202%2036.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28RIDL%29.md) | Règlement d'application de la loi instituant le dépôt légal | RIDL | 1994-01-01 | 1994-01-01 |
 | [I 2 37.06](I%202%2037.06%20R%C3%A8glement%20sur%20la%20vente%2C%20la%20distribution%20et%20le%20colportage%20des%20journaux%2C%20publications%20et%20%C3%A9crits%E2%80%A6.md) | Règlement sur la vente, la distribution et le colportage des journaux, publications et écrits quelconques |  | 1994-01-01 | 1994-01-01 |
 | [I 2 49.04](I%202%2049.04%20R%C3%A8glement%20relatif%20%C3%A0%20l%27exercice%20de%20la%20prostitution%20%28RProst%29.md) | Règlement relatif à l'exercice de la prostitution | RProst | 1994-07-14 | 1994-07-14 |
