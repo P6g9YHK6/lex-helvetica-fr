@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [10](10%20Constitution%20et%20Textes%20Fondamentaux/) | Constitution et Textes Fondamentaux | <details><summary>2 actes, voir le contenu</summary>📂 <a href="10%20Constitution%20et%20Textes%20Fondamentaux/105%20Armoiries%20et%20si%C3%A8ge/">105</a> Armoiries et siège (2)</details> |
-| [11](11%20%C3%89tat/) | État | <details><summary>2 actes, voir le contenu</summary>📂 <a href="11%20%C3%89tat/111%20%C3%89tat/">111</a> État (1)<br>📂 <a href="11%20%C3%89tat/132%20Territoire/">132</a> Territoire (1)</details> |
+| [11](11%20%C3%89tat/) | État | <details><summary>3 actes, voir le contenu</summary>📂 <a href="11%20%C3%89tat/111%20%C3%89tat/">111</a> État (1)<br>📂 <a href="11%20%C3%89tat/132%20Territoire/">132</a> Territoire (2)</details> |
 | [17](17%20Autorit%C3%A9s/) | Autorités | <details><summary>2 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s/170%20Autorit%C3%A9s%20en%20g%C3%A9n%C3%A9ral/">170</a> Autorités en général (1)<br>📂 <a href="17%20Autorit%C3%A9s/175%20Communes/">175</a> Communes (1)</details> |
