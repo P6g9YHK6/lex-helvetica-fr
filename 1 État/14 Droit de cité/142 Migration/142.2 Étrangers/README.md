@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [142.20](142.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28LSEE%29.md) | Loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers (LSEE) | LSEE | 1934-01-01 | 2000-09-01 ([RO 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
+| [142.20](142.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28LSEE%29.md) | Loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers (LSEE) | LSEE | 1934-01-01 | 2002-06-01 ([RO 2002 685](https://fedlex.data.admin.ch/eli/oc/2002/139)) |
 | [142.205](142.205%20Ordonnance%20sur%20l%27int%C3%A9gration%20des%20%C3%A9trangers%20%28OIE%29.md) | Ordonnance du 13 septembre 2000 sur l'intégration des étrangers (OIE) | OIE | 2000-10-01 | 2000-10-01 ([RO 2000 2281](https://fedlex.data.admin.ch/eli/oc/2000/360)) |
 | [142.211](142.211%20Ordonnance%20concernant%20l%27entr%C3%A9e%20et%20la%20d%C3%A9claration%20d%27arriv%C3%A9e%20des%20%C3%A9trangers%20%28OEArr%29.md) | Ordonnance du 14 janvier 1998 concernant l'entrée et la déclaration d'arrivée des étrangers (OEArr) | OEArr | 1998-02-01 | 2002-01-01 ([RO 2002 171](https://fedlex.data.admin.ch/eli/oc/2002/30)) |
 | [142.215](142.215%20Ordonnance%20sur%20le%20Registre%20central%20des%20%C3%A9trangers%20%28Ordonnance%20RCE%29.md) | Ordonnance du 23 novembre 1994 sur le Registre central des étrangers (Ordonnance RCE) |  | 1995-01-01 | 2002-01-01 ([RO 2001 3184](https://fedlex.data.admin.ch/eli/oc/2001/481)) |
