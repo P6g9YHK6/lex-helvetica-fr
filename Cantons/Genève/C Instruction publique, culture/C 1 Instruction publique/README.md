@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%27%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d'études | AIRD | 1997-04-01 | 1997-04-01 |
 | [C 1 15.0](C%201%2015.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20reconnaissance%E2%80%A6%20%28L-AIRD%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études | L-AIRD | 1995-01-01 | 1995-01-01 |
 | [C 1 15.06](C%201%2015.06%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20en%20art%20visuel%20%28RRAV%29.md) | Règlement concernant la reconnaissance des diplômes en art visuel | RRAV | 1997-01-01 | 1997-01-01 |
+| [C 1 15.09](C%201%2015.09%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20travail%20social%20%28RRTS%29.md) | Règlement concernant la reconnaissance des diplômes des écoles supérieures de travail social | RRTS | 1997-07-01 | 1997-07-01 |
 | [C 1 25](C%201%2025%20Concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28CHEA%29.md) | Concordat concernant l'Ecole suisse d'ingénieurs en agriculture | CHEA | 1993-03-16 | 1993-03-16 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%27approbation%20du%20concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28L-CHEA%29.md) | Loi d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture | L-CHEA | 1992-12-12 | 1992-12-12 |
 | [C 1 35](C%201%2035%20Accord%20intercantonal%20sur%20la%20participation%20au%20financement%20des%20universit%C3%A9s%20pour%20les%20ann%C3%A9es%201993%E2%80%A6%20%28AIFU%29.md) | Accord intercantonal sur la participation au financement des universités pour les années 1993 à 1998 | AIFU | 1993-01-01 | 1993-01-01 |
