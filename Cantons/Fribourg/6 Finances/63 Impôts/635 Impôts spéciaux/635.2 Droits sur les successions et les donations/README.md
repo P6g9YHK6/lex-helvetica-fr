@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [635.2.11](635.2.11%20Ordonnance%20sur%20l%27imp%C3%B4t%20sur%20les%20successions%20et%20les%20donations%20%28OISD%29.md) | Ordonnance sur l'impôt sur les successions et les donations | OISD | 1997-02-01 | 1997-02-01 |
 | [635.2.15](635.2.15%20Ordonnance%20concernant%20la%20d%C3%A9duction%20des%20frais%20fun%C3%A9raires%20pour%20le%20calcul%20de%20l%27imp%C3%B4t%E2%80%A6.md) | Ordonnance concernant la déduction des frais funéraires pour le calcul de l'impôt sur les successions |  | 1997-01-01 | 1997-01-01 |
 | [635.2.6](635.2.6%20Liste%20chronologique%20des%20conventions%20de%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droits%20sur%20les%20successions%E2%80%A6.md) | Liste chronologique des conventions de réciprocité en matière de droits sur les successions et les donations |  | 1991-07-02 | 1991-07-31 |
 | [635.2.61](635.2.61%20Convention%20entre%20les%20gouvernements%20des%20cantons%20de%20Fribourg%20et%20de%20St-%20Gall%20concernant%20l%27exon%C3%A9ration%E2%80%A6.md) | Convention entre les gouvernements des cantons de Fribourg et de St- Gall concernant l'exonération de libéralités accordées à des institutions d'utilité publique ou de bienfaisance |  | 1928-11-27 | 1928-11-27 |
