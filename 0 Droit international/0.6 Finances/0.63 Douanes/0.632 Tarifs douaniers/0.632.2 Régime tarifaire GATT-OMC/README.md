@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
+![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
 
 ## Actes
 
@@ -54,6 +54,7 @@
 | [0.632.294.541](0.632.294.541%20Protocole%20concernant%20la%20mise%20en%20vigueur%20des%20nouvelles%20concessions%20tarifaires%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Protocole du 22 novembre 1958 concernant la mise en vigueur des nouvelles concessions tarifaires et l'abrogation de l'Avenant du 14 juillet 1950 au traité de commerce entre la Suisse et l'Italie du 27 janvier 1923 (avec échange de lettres) |  | 1960-01-01 | 1960-01-01 ([RO 1959 2022](https://fedlex.data.admin.ch/eli/oc/1959/1958_2022_2044)) |
 | [0.632.294.542](0.632.294.542%20Protocole%20concernant%20l%27importation%20de%20bois%20et%20produits%20forestiers%20de%20Suisse%20en%20Italie%20%281958%29.md) | Protocole du 22 novembre 1958 concernant l'importation de bois et produits forestiers de Suisse en Italie |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20%C3%89change%20de%20lettres%20avec%20l%27Italie%20concernant%20le%20traitement%20douanier%20de%20certaines%20marchandises%20%281958%29.md) | Échange de lettres du 22 novembre 1958 entre la Suisse et l'Italie concernant le traitement douanier de certaines marchandises |  | 1958-11-22 | 1958-11-22 ([RO 1959 2026](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
+| [0.632.295.631](0.632.295.631%20%C3%89change%20de%20lettres%20avec%20le%20Mexique%20relatif%20aux%20relations%20commerciales%20%281981%29.md) | Échange de lettres du 15 décembre 1981 entre la Suisse et le Mexique relatif aux relations commerciales (avec annexe) |  | 1982-08-07 | 1982-08-07 ([RO 1983 231](https://fedlex.data.admin.ch/eli/oc/1983/231_231_231)) |
 | [0.632.295.981](0.632.295.981%20Protocole%20concernant%20les%20concessions%20tarifaires%20suisso-norv%C3%A9giennes%20%281959%29.md) | Protocole du 6 mars 1959 concernant les concessions tarifaires suisso-norvégiennes |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.295.981.1](0.632.295.981.1%20Liste%20des%20concessions%20que%20la%20Norv%C3%A8ge%20accorde%20%C3%A0%20la%20Suisse%20%281959%29.md) | Liste des concessions que la Norvège accorde à la Suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 2034](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
 | [0.632.296.141](0.632.296.141%20R%C3%A9sultats%20de%20n%C3%A9gociations%20bilat%C3%A9rales%20entre%20les%20d%C3%A9l%C3%A9gations%20suisse%20et%20n%C3%A9o-z%C3%A9landaise%20dans%E2%80%A6%20%281979%29.md) | Résultats de négociations bilatérales du 10 juillet 1979 entre les délégations suisse et néo-zélandaise dans le cadre des négociations commerciales multilatérales (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
