@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.747.305.91](0.747.305.91%20Convention%20portant%20cr%C3%A9ation%20de%20l%27organisation%20maritime%20internationale%20%281948%29.md) | Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes) |  | 1958-03-17 | 2003-08-27 ([RO 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
 | [0.747.331.52](0.747.331.52%20Convention%20internationale%20sur%20la%20limitation%20de%20la%20responsabilit%C3%A9%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention internationale du 10 octobre 1957 sur la limitation de la responsabilité des propriétaires de navires de mer (avec protocole de signature) |  | 1968-05-31 | 2005-02-10 ([RO 2005 1599](https://fedlex.data.admin.ch/eli/oc/2005/246)) |
 | [0.747.331.521](0.747.331.521%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20sur%20la%20limitation%E2%80%A6%20%281979%29.md) | Protocole du 21 décembre 1979 portant modification de la Convention internationale sur la limitation de la responsabilité des propriétaires de navires de mer du 10 octobre 1957 |  | 1988-04-20 | 2005-02-10 ([RO 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
+| [0.747.331.53](0.747.331.53%20Convention%20de%201976%20sur%20la%20limitation%20de%20la%20responsabilit%C3%A9%20en%20mati%C3%A8re%20de%20cr%C3%A9ances%20maritimes%20%281976%29.md) | Convention de 1976 sur la limitation de la responsabilité en matière de créances maritimes, du 19 novembre 1976 |  | 1988-04-01 | 2005-02-10 ([RO 2005 1603](https://fedlex.data.admin.ch/eli/oc/2005/248)) |
 | [0.747.341.2](0.747.341.2%20Convention%20internationale%20de%201978%20sur%20les%20normes%20de%20formation%20des%20gens%20de%20mer%2C%20de%20d%C3%A9livrance%E2%80%A6%20%281978%29.md) | Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe) |  | 1988-03-15 | 2004-10-28 ([RO 2005 1303](https://fedlex.data.admin.ch/eli/oc/2005/195)) |
 | [0.747.356.1](0.747.356.1%20Convention%20d%27Ath%C3%A8nes%20de%201974%20relative%20au%20transport%20par%20mer%20de%20passagers%20et%20de%20leurs%20bagages%20%281974%29.md) | Convention d'Athènes de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974 |  | 1988-03-14 | 2004-09-03 ([RO 2005 1307](https://fedlex.data.admin.ch/eli/oc/2005/196)) |
 | [0.747.356.11](0.747.356.11%20Protocole%20de%20la%20Convention%20d%27Ath%C3%A8nes%201974%20relative%20au%20transport%20par%20mer%20de%20passagers%20et%20de%20leurs%E2%80%A6%20%281976%29.md) | Protocole du 19 novembre 1976 de la Convention d'Athènes 1974 relative au transport par mer de passagers et de leurs bagages |  | 1989-04-30 | 2004-12-13 ([RO 2005 1309](https://fedlex.data.admin.ch/eli/oc/2005/197)) |
