@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20scolarisation%20des%20%C3%A9l%C3%A8ves%20relevant%20du%20domaine%20de%20l%E2%80%99asile%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté relatif à la scolarisation des élèves relevant du domaine de l’asile et des élèves sans-papiers dans la scolarité obligatoire |  | 1993-02-01 | 1993-02-01 |
 | [410.180](410.180%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20intercantonal%20sur%20la%20coordination%20scolaire.md) | Loi portant adhésion au concordat intercantonal sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
 | [410.181](410.181%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
+| [410.182](410.182%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention%20intercantonale%20concernant%20l%27Ecole%20romande%20de%20psychomotricit%C3%A9%20%28ERP%29.md) | Arrêté ratifiant la convention intercantonale concernant l'Ecole romande de psychomotricité (ERP) |  | 1995-05-30 | 1995-05-30 |
 | [410.190](410.190%20Convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves.md) | Convention concernant le changement de domicile des élèves |  | 1907-12-07 | 1907-12-07 |
 | [410.191](410.191%20Annexe%20%C3%A0%20la%20convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves.md) | Annexe à la convention du 7 décembre 1907 concernant le changement de domicile des élèves |  | 1929-10-11 | 1929-10-11 |
