@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -35,5 +35,6 @@
 | [451.332](451.332%20D%C3%A9cision%20concernant%20la%20protection%20du%20marais%20de%20Champex%20%C3%A0%20Orsi%C3%A8res.md) | Décision concernant la protection du marais de Champex à Orsières |  | 1997-07-11 | 1997-07-11 |
 | [451.333](451.333%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20zone%20alluviale%20d%27importance%20nationale%20Grund%2C%20communes%E2%80%A6.md) | Décision concernant la protection de la zone alluviale d'importance nationale "Grund", communes de Ried-Brigue et Brigue-Glis |  | 1997-09-19 | 1997-09-19 |
 | [451.334](451.334%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20zone%20alluviale%20Bilderne%2C%20communes%20de%20M%C3%B6rel%20et%20Filet.md) | Décision concernant la protection de la zone alluviale "Bilderne", communes de Mörel et Filet |  | 1998-05-01 | 1998-05-01 |
+| [451.335](451.335%20D%C3%A9cision%20concernant%20la%20protection%20des%20quatre%20zones%20alluviales%20d%27importance%20nationale%20et%20des%20marges%E2%80%A6.md) | Décision concernant la protection des quatre zones alluviales d'importance nationale et des marges glaciaires de Jegi et Langgletscher de la vallée de Lötschen |  | 1998-06-05 | 1998-06-05 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
