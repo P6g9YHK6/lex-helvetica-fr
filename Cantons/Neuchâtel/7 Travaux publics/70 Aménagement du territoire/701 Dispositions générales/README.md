@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [701.5](701.5%20Convention%20relative%20%C3%A0%20la%20communaut%C3%A9%20d%27%C3%A9tudes%20pour%20l%27am%C3%A9nagement%20du%20territoire.md) | Convention relative à la communauté d'études pour l'aménagement du territoire |  | 1974-03-15 | 1974-03-15 |
 | [701.60](701.60%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%E2%80%A6.md) | Règlement d'exécution de la loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre |  | 1989-06-19 | 1989-06-19 |
 | [701.61](701.61%20Arr%C3%AAt%C3%A9%20concernant%20les%20organisations%20priv%C3%A9es%20sp%C3%A9cialis%C3%A9es.md) | Arrêté concernant les organisations privées spécialisées |  | 1990-06-05 | 1990-06-05 |
+| [701.62](701.62%20Arr%C3%AAt%C3%A9%20concernant%20l%27adoption%20du%20plan%20directeur%20cantonal%20des%20chemins%20pour%20pi%C3%A9tons%20et%20des%20chemins%E2%80%A6.md) | Arrêté concernant l'adoption du plan directeur cantonal des chemins pour piétons et des chemins de randonnée pédestre |  | 1991-07-03 | 1991-07-03 |
