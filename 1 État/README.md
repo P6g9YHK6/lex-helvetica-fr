@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Domaines
 
@@ -14,3 +14,4 @@
 | [14](14%20Droit%20de%20cit%C3%A9/) | Droit de cité. Établissement. Séjour | <details><summary>6 actes, voir le contenu</summary>📂 <a href="14%20Droit%20de%20cit%C3%A9/142%20Migration/">142</a> Migration (5)<br>📂 <a href="14%20Droit%20de%20cit%C3%A9/143%20Documents%20d%27identit%C3%A9/">143</a> Documents d&#x27;identité (1)</details> |
 | [15](15%20Droits%20fondamentaux/) | Droits fondamentaux | <details><summary>5 actes, voir le contenu</summary>📂 <a href="15%20Droits%20fondamentaux/151%20%C3%89galit%C3%A9/">151</a> Égalité (2)<br>📂 <a href="15%20Droits%20fondamentaux/152%20Libert%C3%A9s%20d%27opinion%20et%20d%27information/">152</a> Libertés d&#x27;opinion et d&#x27;information (3)</details> |
 | [17](17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/) | Autorités fédérales | <details><summary>24 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/172%20Conseil%20f%C3%A9d%C3%A9ral%20et%20administration%20f%C3%A9d%C3%A9rale/">172</a> Conseil fédéral et administration fédérale (21)<br>📂 <a href="17%20Autorit%C3%A9s%20f%C3%A9d%C3%A9rales/173%20Autorit%C3%A9s%20judiciaires%20f%C3%A9d%C3%A9rales/">173</a> Autorités judiciaires fédérales (3)</details> |
+| [19](19%20Affaires%20%C3%A9trang%C3%A8res/) | Affaires étrangères | <details><summary>1 actes, voir le contenu</summary>📂 <a href="19%20Affaires%20%C3%A9trang%C3%A8res/191%20Relations%20diplomatiques%20et%20consulaires/">191</a> Relations diplomatiques et consulaires (1)</details> |
