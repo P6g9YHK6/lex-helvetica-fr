@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [172.216](172.216%20R%C3%A8glement%20concernant%20les%20apprentis%20de%20l%27administration%20centrale%20et%20des%20%C3%A9tablissements%20cantonaux.md) | Règlement concernant les apprentis de l'administration centrale et des établissements cantonaux |  | 1982-05-19 | 1982-05-19 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais |  | 1999-01-01 | 1999-01-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
+| [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 1999-07-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |
