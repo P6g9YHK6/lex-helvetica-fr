@@ -1,0 +1,12 @@
+# 📂 GE E 4: Droit pénal et procédure pénale
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [E 4 55](E%204%2055%20Concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20concernant%20les%20adultes%20et%20les%20jeunes%20adultes%E2%80%A6%20%28CLDPA%29.md) | Concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin | CLDPA | 1989-01-01 | 1989-01-01 |
+| [E 4 55.03](E%204%2055.03%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20de%20l%27ex%C3%A9cution%20des%20peines%20et%20de%20l%27internement%E2%80%A6%20%28RRPEP%29.md) | Règlement sur le régime progressif de l'exécution des peines et de l'internement des délinquants d'habitude | RRPEP | 1989-01-01 | 1989-01-01 |
