@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [521](521%20Organisation/) | Organisation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="521%20Organisation/521.15%20Arr%C3%AAt%C3%A9%20concernant%20l%27octroi%20de%20subventions%20aux%20formations%20d%27intervention%20en%20cas%20d%27urgence.md">521.15</a> Arrêté concernant l&#x27;octroi de subventions aux formations d&#x27;intervention en cas d&#x27;urgence</details> |
 | [527](527%20Service%20sanitaire%20coordonn%C3%A9/) | Service sanitaire coordonné | <details><summary>1 actes, voir le contenu</summary>📄 <a href="527%20Service%20sanitaire%20coordonn%C3%A9/527.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20sanitaire%20coordonn%C3%A9.md">527.1</a> Arrêté concernant le service sanitaire coordonné</details> |
