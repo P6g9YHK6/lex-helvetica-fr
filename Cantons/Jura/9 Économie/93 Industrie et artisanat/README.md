@@ -1,0 +1,12 @@
+# 📂 JU 93: Industrie et artisanat
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [931](931%20Mines/) | Mines | <details><summary>2 actes, voir le contenu</summary>📄 <a href="931%20Mines/931.1%20Loi%20sur%20l%27exploitation%20des%20mati%C3%A8res%20premi%C3%A8res%20min%C3%A9rales%20%28Loi%20sur%20les%20mines%29.md">931.1</a> Loi sur l&#x27;exploitation des matières premières minérales<br>📄 <a href="931%20Mines/931.41%20Ordonnance%20concernant%20les%20forages%20p%C3%A9troliers%20%28Ordonnance%20sur%20les%20forages%29.md">931.41</a> Ordonnance concernant les forages pétroliers</details> |
+| [935](935%20Services/) | Services | <details><summary>13 actes, voir le contenu</summary>📂 <a href="935%20Services/935.2%20Tourisme/">935.2</a> Tourisme (2)<br>📂 <a href="935%20Services/935.5%20Loteries%2C%20paris%20et%20jeux/">935.5</a> Loteries, paris et jeux (4)<br>📂 <a href="935%20Services/935.9%20Activit%C3%A9s%20lucratives%20soumises%20%C3%A0%20autorisation/">935.9</a> Activités lucratives soumises à autorisation (7)</details> |
