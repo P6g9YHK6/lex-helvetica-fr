@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.3.11](412.3.11%20R%C3%A8glement%20sur%20l%27%C3%A9cole%20de%20commerce%20%C3%A0%20plein%20temps%20%28RECPT%29.md) | Règlement sur l'école de commerce à plein temps | RECPT | 1996-07-01 | 1996-07-01 |
+| [412.3.11](412.3.11%20R%C3%A8glement%20sur%20l%27%C3%A9cole%20de%20commerce%20%C3%A0%20plein%20temps%20%28RECPT%29.md) | Règlement sur l'école de commerce à plein temps | RECPT | 1996-07-01 | 2001-09-01 |
