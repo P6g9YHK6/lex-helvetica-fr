@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [461.303.1](461.303.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20cr%C3%A9ation%20de%20zones%20r%C3%A9serv%C3%A9es%20dans%20les%20r%C3%A9gions%20de%20la%20Vue-des-Alpes%2C%20des%20Loges%E2%80%A6.md) | Arrêté concernant la création de zones réservées dans les régions de la Vue-des-Alpes, des Loges et de la Montagne de Cernier |  | 1986-03-17 | 1986-03-17 |
+| [461.303.10](461.303.10%20Arr%C3%AAt%C3%A9%20concernant%20une%20modification%20de%20limite%20de%20la%20zone%20de%20cr%C3%AAtes%20et%20for%C3%AAts%20fix%C3%A9e%20par%20le%20d%C3%A9cret%E2%80%A6.md) | Arrêté concernant une modification de limite de la zone de crêtes et forêts fixée par le décret concernant la protection des sites naturels du canton |  | 1988-11-28 | 1988-11-28 |
