@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 91](https://img.shields.io/badge/Actes-91-A3261F)
+![Actes: 92](https://img.shields.io/badge/Actes-92-A3261F)
 
 ## Domaines
 
@@ -80,6 +80,7 @@
 | [0.142.115.162](0.142.115.162%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lituanie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 4 octobre 1995 entre le Conseil fédéral suisse et le Gouvernement de la République de Lituanie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-11-03 | 1995-11-03 ([RO 1997 154](https://fedlex.data.admin.ch/eli/oc/1997/154_154_154)) |
 | [0.142.115.187](0.142.115.187%20Arrangement%20avec%20le%20Luxembourg%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 20 octobre 1948 entre la Suisse et le Luxembourg réglant l'échange de stagiaires |  | 1948-10-20 | 1948-10-20 ([RO 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.115.632](0.142.115.632%20%C3%89change%20de%20notes-20%20janvier%201994%20avec%20le%20Mexique%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%E2%80%A6%20%281994%29.md) | Échange de notes des 16 décembre 1993/20 janvier 1994 entre la Suisse et le Mexique concernant la suppression réciproque du visa pour les titulaires d'un passeport diplomatique, officiel et de service |  | 1994-02-01 | 1994-02-01 ([RO 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
+| [0.142.115.677](0.142.115.677%20Accord%20avec%20le%20Gouvernement%20de%20S.A.S.%20le%20Prince%20Souverain%20de%20Monaco%20r%C3%A9glant%20l%27%C3%A9change%E2%80%A6%20%281996%29.md) | Accord du 25 mars 1996 entre le Conseil fédéral suisse et le Gouvernement de S.A.S. le Prince Souverain de Monaco réglant l'échange de stagiaires |  | 1996-03-25 | 1996-03-25 ([RO 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.772](0.142.115.772%20%C3%89change%20de%20notes%20avec%20la%20Namibie%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%E2%80%A6%20%281995%29.md) | Échange de notes des 31 août/18 septembre 1995 entre la Suisse et la Namibie concernant la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-10-18 | 1995-10-18 ([RO 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.987](0.142.115.987%20Arrangement%20avec%20la%20Norv%C3%A8ge%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281986%29.md) | Arrangement du 14 août 1986 entre la Suisse et la Norvège relatif à l'échange de stagiaires |  | 1986-08-14 | 1986-08-14 ([RO 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Arrangement%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281984%29.md) | Arrangement du 28 juin 1984 réglant l'échange de stagiaires entre la Suisse et la Nouvelle-Zélande |  | 1984-05-01 | 1984-05-01 ([RO 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
