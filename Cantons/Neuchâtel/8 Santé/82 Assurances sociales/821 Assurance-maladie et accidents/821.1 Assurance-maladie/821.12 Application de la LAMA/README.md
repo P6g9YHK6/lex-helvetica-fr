@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [821.125.61](821.125.61%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%202%20%C3%A0%20la%20convention%20conclue%20entre%20la%20section%20neuch%C3%A2teloise%E2%80%A6.md) | Arrêté approuvant l'avenant N° 2 à la convention conclue entre la section neuchâteloise de l'Association des infirmières et infirmiers diplômés et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1992-02-12 | 1992-02-12 |
 | [821.125.65](821.125.65%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20section%20Vaud-Neuch%C3%A2tel%20de%20l%27Association%20suisse%E2%80%A6.md) | Arrêté approuvant la convention conclue entre la section Vaud-Neuchâtel de l'Association suisse des sages-femmes et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1989-05-10 | 1989-05-10 |
 | [821.125.66](821.125.66%20Arr%C3%AAt%C3%A9%20approuvant%20le%20tarif%20des%20sages-femmes.md) | Arrêté approuvant le tarif des sages-femmes |  | 1989-05-10 | 1989-05-10 |
+| [821.125.67](821.125.67%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20entre%20sages-femmes%20et%20la%20Caisse%20de%20sant%C3%A9%20La%20F%C3%A9d%C3%A9rale.md) | Arrêté approuvant la convention tarifaire entre sages-femmes et la Caisse de santé "La Fédérale" |  | 1995-05-03 | 1995-05-03 |
 | [821.125.70](821.125.70%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20tarifaire%20concernant%20la%20location%20d%27inhalateurs%E2%80%A6.md) | Arrêté portant approbation de la convention tarifaire concernant la location d'inhalateurs et d'appareils respiratoires signée le 11 avril 1974 par l'Association suisse contre la tuberculose et les maladies pulmonaires et l'Union des fédérations suisses des caisses-maladie |  | 1975-10-10 | 1975-10-10 |
 | [821.125.80](821.125.80%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20concernant%20l%27ergoth%C3%A9rapie.md) | Arrêté approuvant la convention tarifaire concernant l'ergothérapie |  | 1994-05-25 | 1994-05-25 |
 | [821.125.91](821.125.91%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20de%20l%27Office%20m%C3%A9dico-p%C3%A9dagogique%20pour%20les%20assur%C3%A9s%20des%20caisses%E2%80%A6.md) | Arrêté fixant les tarifs de l'Office médico-pédagogique pour les assurés des caisses d'assurance-maladie reconnues |  | 1992-01-15 | 1992-01-15 |
