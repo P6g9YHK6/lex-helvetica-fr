@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [511.22](511.22%20Ordonnance%20sur%20les%20contr%C3%B4les%20militaires%20%28OC%29.md) | Ordonnance du 7 décembre 1998 sur les contrôles militaires (OC) | OC | 1999-02-01 | 2001-01-01 ([RO 2001 190](https://fedlex.data.admin.ch/eli/oc/2001/46)) |
+| [511.22](511.22%20Ordonnance%20sur%20les%20contr%C3%B4les%20militaires%20%28OCoM%29.md) | Ordonnance du 10 décembre 2004 sur les contrôles militaires (OCoM) | OCoM | 2005-01-01 | 2005-01-01 ([RO 2004 5299](https://fedlex.data.admin.ch/eli/oc/2004/817)) |
