@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [I 2 03.04](I%202%2003.04%20R%C3%A8glement%20concernant%20l%27installation%20et%20l%27exploitation%20d%27appareils%20distributeurs%20automatiques%E2%80%A6%20%28RIECA%29.md) | Règlement concernant l'installation et l'exploitation d'appareils distributeurs automatiques de marchandises | RIECA | 1994-01-01 | 1994-01-01 |
 | [I 2 03.12](I%202%2003.12%20R%C3%A8glement%20concernant%20l%27organisation%20des%20ventes%20de%20charit%C3%A9%2C%20bazars%20ou%20manifestations%20analogues.md) | Règlement concernant l'organisation des ventes de charité, bazars ou manifestations analogues |  | 1994-01-01 | 1994-01-01 |
+| [I 2 12.01](I%202%2012.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20agents%20interm%C3%A9diaires%20%28RAInt%29.md) | Règlement d'exécution de la loi sur les agents intermédiaires | RAInt | 1996-03-23 | 1996-03-23 |
 | [I 2 30](I%202%2030%20Loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28LVVE%29.md) | Loi sur les ventes volontaires aux enchères publiques | LVVE | 1994-06-25 | 1994-06-25 |
 | [I 2 30.01](I%202%2030.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28RVVE%29.md) | Règlement d'exécution de la loi sur les ventes volontaires aux enchères publiques | RVVE | 1994-01-01 | 1994-01-01 |
 | [I 2 36.01](I%202%2036.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28RIDL%29.md) | Règlement d'application de la loi instituant le dépôt légal | RIDL | 1994-01-01 | 1994-01-01 |
