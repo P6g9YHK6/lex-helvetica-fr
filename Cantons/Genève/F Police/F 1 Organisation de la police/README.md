@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -21,5 +21,6 @@
 | [F 1 15.0](F%201%2015.0%20Loi%20approuvant%20la%20convention%20relative%20aux%20transports%20de%20police%20%28L-CTPol%29.md) | Loi approuvant la convention relative aux transports de police | L-CTPol | 1960-05-06 | 1960-05-06 |
 | [F 1 20](F%201%2020%20Convention%20sur%20les%20frais%20d%E2%80%99interventions%20de%20police%20extracantonales%20selon%20l%E2%80%99article%2016%E2%80%A6%20%28CFIP%29.md) | Convention sur les frais d’interventions de police extracantonales selon l’article 16 de la Constitution fédérale | CFIP | 1980-06-10 | 1980-06-10 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%27identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l'identification des détenus | RID | 1994-01-01 | 1994-01-01 |
+| [F 1 50.12](F%201%2050.12%20R%C3%A8glement%20de%20la%20maison%20d%27arr%C3%AAt%20de%20Favra.md) | Règlement de la maison d'arrêt de Favra |  | 1996-01-18 | 1996-01-18 |
 | [F 1 50.16](F%201%2050.16%20R%C3%A8glement%20du%20quartier%20carc%C3%A9ral%20psychiatrique%20%28RQCP%29.md) | Règlement du quartier carcéral psychiatrique | RQCP | 1994-01-01 | 1994-01-01 |
 | [F 1 50.20](F%201%2050.20%20R%C3%A8glement%20du%20centre%20de%20socioth%C3%A9rapie%20%C2%AB%20La%20P%C3%A2querette%20%C2%BB%20%28RP%C3%A2querette%29.md) | Règlement du centre de sociothérapie « La Pâquerette » | RPâquerette | 1994-01-01 | 1994-01-01 |
