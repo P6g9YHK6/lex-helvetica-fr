@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [176.412](176.412%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20communaux%20en%20mati%C3%A8re%20de%20contr%C3%B4le%20des%20habitants.md) | Décret fixant les émoluments communaux en matière de contrôle des habitants |  | 1979-01-01 | 1979-01-01 |
 | [176.421](176.421%20D%C3%A9cret%20concernant%20les%20%C3%A9moluments%20de%20l%27autorit%C3%A9%20de%20protection%20de%20l%27enfant%20et%20de%20l%27adulte.md) | Décret concernant les émoluments de l'autorité de protection de l'enfant et de l'adulte |  | 1979-01-01 | 1979-01-01 |
 | [176.531](176.531%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20juridiction%20administrative%20et%20constitutionnelle.md) | Décret fixant les émoluments en matière de juridiction administrative et constitutionnelle |  | 1987-03-01 | 1987-03-01 |
+| [176.533](176.533%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20de%20la%20Commission%20cantonale%20des%20recours%20en%20mati%C3%A8re%20d%E2%80%99imp%C3%B4ts.md) | Décret fixant les émoluments de la Commission cantonale des recours en matière d’impôts |  | 1989-01-01 | 1989-01-01 |
