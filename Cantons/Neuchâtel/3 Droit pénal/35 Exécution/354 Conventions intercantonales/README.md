@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [354.1](354.1%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20concernant%20les%20adultes%E2%80%A6.md) | Loi portant adhésion au concordat du 22 octobre 1984 sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin |  | 1985-12-16 | 1985-12-16 |
 | [354.2](354.2%20Concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20concernant%20les%20adultes%20et%20les%20jeunes%20adultes%20dans%E2%80%A6.md) | Concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin | Concordat latin sur la détention pénale des adultes | 1989-01-01 | 1989-01-01 |
+| [354.22](354.22%20R%C3%A8glement%20concernant%20la%20fondation%20pour%20toxicomanes%20intern%C3%A9s%20et%20condamn%C3%A9s%20%28R%C3%A8glement%20sur%20le%20TIG%29.md) | Règlement concernant la fondation pour toxicomanes internés et condamnés | Règlement sur le TIG | 1991-09-01 | 1991-09-01 |
 | [354.26](354.26%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20progressif%20applicable%20aux%20jeunes%20adultes%20plac%C3%A9s%20dans%20une%20maison%E2%80%A6.md) | Règlement concernant le régime progressif applicable aux jeunes adultes placés dans une maison d'éducation au travail |  | 1990-01-10 | 1990-01-10 |
 | [354.3](354.3%20Arr%C3%AAt%C3%A9%20portant%20ratification%20de%20la%20convention%20intercantonale%20concernant%20l%27ex%C3%A9cution%20des%20peines%E2%80%A6%20%28Berne%29.md) | Arrêté portant ratification de la convention intercantonale concernant l'exécution des peines et mesures prononcées contre des femmes aux Etablissements de Hindelbank (Berne) |  | 1976-01-01 | 1976-01-01 |
