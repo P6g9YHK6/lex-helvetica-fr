@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [411.0](411.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="411.0%20Dispositions%20g%C3%A9n%C3%A9rales/411.0.1%20Loi%20sur%20l%E2%80%99%C3%A9cole%20enfantine%2C%20l%E2%80%99%C3%A9cole%20primaire%20et%20l%E2%80%99%C3%A9cole%20du%20cycle%20d%E2%80%99orientation%20%28loi%20scolaire%20LS%29.md">411.0.1</a> Loi sur l’école enfantine, l’école primaire et l’école du cycle d’orientation</details> |
+| [411.0](411.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>2 actes, voir le contenu</summary>📄 <a href="411.0%20Dispositions%20g%C3%A9n%C3%A9rales/411.0.1%20Loi%20sur%20l%E2%80%99%C3%A9cole%20enfantine%2C%20l%E2%80%99%C3%A9cole%20primaire%20et%20l%E2%80%99%C3%A9cole%20du%20cycle%20d%E2%80%99orientation%20%28loi%20scolaire%20LS%29.md">411.0.1</a> Loi sur l’école enfantine, l’école primaire et l’école du cycle d’orientation<br>📄 <a href="411.0%20Dispositions%20g%C3%A9n%C3%A9rales/411.0.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20scolaire%20%28RLS%29.md">411.0.11</a> Règlement d’exécution de la loi scolaire</details> |
 | [411.2](411.2%20Ecole%20primaire/) | Ecole primaire | <details><summary>2 actes, voir le contenu</summary>📂 <a href="411.2%20Ecole%20primaire/411.21%20Fonctionnement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9cole/">411.21</a> Fonctionnement général de l&#x27;école (2)</details> |
 | [411.3](411.3%20Ecole%20du%20cycle%20d%27orientation/) | Ecole du cycle d'orientation | <details><summary>1 actes, voir le contenu</summary>📂 <a href="411.3%20Ecole%20du%20cycle%20d%27orientation/411.31%20Fonctionnement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9cole/">411.31</a> Fonctionnement général de l&#x27;école (1)</details> |
