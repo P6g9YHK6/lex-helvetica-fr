@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [641.312.57](641.312.57%20Directives%20relatives%20%C3%A0%20l%27%C3%A9tendue%20des%20amortissements%20autoris%C3%A9s.md) | Directives relatives à l'étendue des amortissements autorisés |  | 2002-01-01 | 2002-01-01 |
 | [641.41](641.41%20D%C3%A9cret%20concernant%20le%20partage%20de%20l%27imp%C3%B4t%20entre%20les%20communes%20jurassiennes.md) | Décret concernant le partage de l'impôt entre les communes jurassiennes |  | 2001-01-01 | 2001-01-01 |
 | [641.416](641.416%20D%C3%A9cret%20fixant%20le%20tarif%20des%20%C3%A9moluments%20pour%20l%E2%80%99%C3%A9tablissement%20de%20plans%20de%20r%C3%A9partition%20des%20imp%C3%B4ts%E2%80%A6.md) | Décret fixant le tarif des émoluments pour l’établissement de plans de répartition des impôts municipaux |  | 1989-01-01 | 1989-01-01 |
+| [641.518](641.518%20Ordonnance%20concernant%20les%20moyens%20de%20preuve%20pour%20les%20impenses.md) | Ordonnance concernant les moyens de preuve pour les impenses |  | 2003-02-25 | 2003-02-25 |
 | [641.541.1](641.541.1%20D%C3%A9cret%20concernant%20la%20r%C3%A9partition%20des%20valeurs%20officielles%20de%20forces%20hydrauliques%20entre%20les%20communes%E2%80%A6.md) | Décret concernant la répartition des valeurs officielles de forces hydrauliques entre les communes intéressées |  | 1979-01-01 | 1979-01-01 |
 | [641.543.100](641.543.100%20Ordonnance%20r%C3%A9glant%20les%20modalit%C3%A9s%20de%20la%20r%C3%A9vision%20g%C3%A9n%C3%A9rale%20des%20valeurs%20officielles%20d%27immeubles%E2%80%A6.md) | Ordonnance réglant les modalités de la révision générale des valeurs officielles d'immeubles et de forces hydrauliques |  | 1994-10-01 | 1994-10-01 |
 | [641.543.101](641.543.101%20Arr%C3%AAt%C3%A9%20fixant%20l%27entr%C3%A9e%20en%20vigueur%20des%20nouvelles%20valeurs%20locatives%20des%20immeubles.md) | Arrêté fixant l'entrée en vigueur des nouvelles valeurs locatives des immeubles |  | 1996-02-14 | 1996-02-14 |
