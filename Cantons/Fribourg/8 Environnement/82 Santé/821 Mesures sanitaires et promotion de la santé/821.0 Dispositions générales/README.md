@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [821.0.22](821.0.22%20Ordonnance%20concernant%20le%20registre%20servant%20au%20programme%20cantonal%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%E2%80%A6.md) | Ordonnance concernant le registre servant au programme cantonal de dépistage du cancer du sein réalisé par mammographie |  | 2003-11-01 | 2003-11-01 |
 | [821.0.4](821.0.4%20Loi%20relative%20%C3%A0%20la%20centrale%20144%20d%27appels%20d%27urgence%20sanitaire.md) | Loi relative à la centrale 144 d'appels d'urgence sanitaire |  | 2004-01-01 | 2004-01-01 |
 | [821.0.81](821.0.81%20Ordonnance%20sur%20la%20m%C3%A9decine%20scolaire.md) | Ordonnance sur la médecine scolaire |  | 2004-09-01 | 2004-09-01 ([FR 2005_020](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1949/pdf_file)) |
+| [821.0.82](821.0.82%20Ordonnance%20fixant%20l%27organisation%20de%20la%20m%C3%A9decine%20scolaire%20%C3%A0%20l%27%C3%A9cole%20primaire.md) | Ordonnance fixant l'organisation de la médecine scolaire à l'école primaire |  | 2005-02-01 | 2005-02-01 |
