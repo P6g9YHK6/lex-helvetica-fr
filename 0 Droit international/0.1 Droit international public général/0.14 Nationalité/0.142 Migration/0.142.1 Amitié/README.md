@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
+![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
 
 ## Domaines
 
@@ -67,6 +67,7 @@
 | [0.142.114.941](0.142.114.941%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20du%20Lib%C3%A9ria%20%281963%29.md) | Traité d'amitié et de commerce du 23 juillet 1963 entre la Confédération suisse et la République du Libéria |  | 1964-09-22 | 1964-09-22 ([RO 1965 389](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281874%29.md) | Convention d'établissement du 6 juillet 1874 entre la Suisse et la Principauté de Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RO 1 414](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.187](0.142.115.187%20Arrangement%20avec%20le%20Luxembourg%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 20 octobre 1948 entre la Suisse et le Luxembourg réglant l'échange de stagiaires |  | 1948-10-20 | 1948-10-20 ([RO 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
+| [0.142.116.147](0.142.116.147%20Arrangement%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281984%29.md) | Arrangement du 28 juin 1984 réglant l'échange de stagiaires entre la Suisse et la Nouvelle-Zélande |  | 1984-05-01 | 1984-05-01 ([RO 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.363](0.142.116.363%20D%C3%A9claration%20avec%20le%20Royaume%20des%20Pays-Bas%20concernant%20l%27avis%20r%C3%A9ciproque%20de%20l%27admission%20des%20ali%C3%A9n%C3%A9s%E2%80%A6%20%281909%29.md) | Déclaration du 25 mars / 17 avril 1909 entre la Confédération suisse et le Royaume des Pays-Bas concernant l'avis réciproque de l'admission des aliénés de l'un des deux États dans les asiles de l'autre État et de leur sortie de ces établissements |  | 1909-04-17 | 1909-04-17 ([RO 25 475](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
 | [0.142.116.364](0.142.116.364%20%C3%89change%20de%20notes%20avec%20les%20Pays-Bas%20relatif%20%C3%A0%20l%27autorisation%20d%27%C3%A9tablissement%20accord%C3%A9e%E2%80%A6%20%281935%29.md) | Échange de notes du 16 février 1935 entre la Suisse et les Pays-Bas relatif à l'autorisation d'établissement accordée aux ressortissants des deux États ayant cinq années de résidence régulière et ininterrompue sur le territoire de l'autre État |  | 1935-02-16 | 1935-02-16 ([RO 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Arrangement%20avec%20les%20Pays-Bas%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281952%29.md) | Arrangement du 20 novembre 1952 entre la Suisse et les Pays-Bas réglant l'échange de stagiaires |  | 1952-11-20 | 1952-11-20 ([RO 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
