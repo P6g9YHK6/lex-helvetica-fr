@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [410](410%20Scolarit%C3%A9%20obligatoire/) | Scolarité obligatoire | <details><summary>2 actes, voir le contenu</summary>📂 <a href="410%20Scolarit%C3%A9%20obligatoire/410.1%20Dispositions%20g%C3%A9n%C3%A9rales/">410.1</a> Dispositions générales (2)</details> |
 | [414](414%20Formation%20professionnelle/) | Formation professionnelle | <details><summary>4 actes, voir le contenu</summary>📂 <a href="414%20Formation%20professionnelle/414.7%20Registre%20de%20la%20profession/">414.7</a> Registre de la profession (4)</details> |
+| [415](415%20Formation%20du%20corps%20enseignant/) | Formation du corps enseignant | <details><summary>1 actes, voir le contenu</summary>📂 <a href="415%20Formation%20du%20corps%20enseignant/415.1%20Ma%C3%AEtresses%20et%20ma%C3%AEtres%20de%20l%27%C3%A9cole%20enfantine/">415.1</a> Maîtresses et maîtres de l&#x27;école enfantine - Institutrices et instituteurs (1)</details> |
