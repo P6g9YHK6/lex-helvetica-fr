@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [635.2.68](635.2.68%20Convention%20entre%20les%20gouvernements%20des%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Fribourg%20concernant%20l%27exon%C3%A9ration%E2%80%A6.md) | Convention entre les gouvernements des cantons de Neuchâtel et de Fribourg concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1969-11-11 | 1969-11-11 |
 | [635.2.69](635.2.69%20Convention%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20gouvernements%20des%20cantons%20de%20Fribourg%20et%20de%20B%C3%A2le-Campagne%E2%80%A6.md) | Convention de réciprocité entre les gouvernements des cantons de Fribourg et de Bâle-Campagne concernant l'exonération de l'impôt sur les successions et sur les donations |  | 1973-04-30 | 1973-04-30 |
 | [635.2.70](635.2.70%20Convention%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20gouvernements%20des%20cantons%20d%27Argovie%20et%20de%20Fribourg%20concernant%E2%80%A6.md) | Convention de réciprocité entre les gouvernements des cantons d'Argovie et de Fribourg concernant l'exonération de libéralités de l'impôt sur les successions et sur les donations |  | 1973-11-26 | 1973-11-26 |
+| [635.2.71](635.2.71%20Convention%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20gouvernements%20des%20cantons%20du%20Valais%20et%20de%20Fribourg%20concernant%E2%80%A6.md) | Convention de réciprocité entre les gouvernements des cantons du Valais et de Fribourg concernant les exonérations de l'impôt sur les successions et donations |  | 1978-08-14 | 1978-08-14 |
