@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [916.421.50](916.421.50%20Arr%C3%AAt%C3%A9%20concernant%20le%20pacage.md) | Arrêté concernant le pacage |  | 2000-01-13 | 2000-01-13 |
 | [916.423](916.423%20R%C3%A8glement%20concernant%20la%20police%20sanitaire%20des%20abeilles.md) | Règlement concernant la police sanitaire des abeilles |  | 1999-03-01 | 1999-03-01 |
 | [916.423.1](916.423.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20des%20cercles%20d%27inspection%20des%20ruchers.md) | Arrêté concernant l'organisation des cercles d'inspection des ruchers |  | 1970-11-24 | 1970-11-24 |
+| [916.423.10](916.423.10%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%2C%20vacations%20et%20frais%20vers%C3%A9s%20aux%20inspecteurs%20des%20ruchers.md) | Arrêté fixant les indemnités, vacations et frais versés aux inspecteurs des ruchers |  | 2005-01-01 | 2005-01-01 |
