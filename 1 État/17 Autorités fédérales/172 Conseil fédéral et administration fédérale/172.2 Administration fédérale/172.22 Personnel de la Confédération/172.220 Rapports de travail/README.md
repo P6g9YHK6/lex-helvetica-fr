@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [172.220.111.2](172.220.111.2%20Ordonnance%20concernant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20pour%E2%80%A6.md) | Ordonnance du 3 juillet 2001 concernant l'entrée en vigueur de la loi sur le personnel de la Confédération pour l'administration fédérale, le Tribunal fédéral et les Services du Parlement ainsi que le maintien en vigueur et l'abrogation d'actes législatifs (Ordonnance de mise en vigueur de la LPers pour l'administration fédérale) |  | 2002-01-01 | 2002-01-01 ([RO 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.220.111.3](172.220.111.3%20Ordonnance%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OPers%29.md) | Ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers) | OPers | 2002-01-01 | 2002-01-01 ([RO 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.31](172.220.111.31%20Ordonnance%20du%20DFF%20concernant%20l%27ordonnance%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28O-OPers%29.md) | Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers) | O-OPers | 2002-01-01 | 2002-01-01 ([RO 2001 3198](https://fedlex.data.admin.ch/eli/oc/2001/485)) |
+| [172.220.111.310.1](172.220.111.310.1%20Ordonnance%20du%20DFAE%20sur%20les%20prestations%20accord%C3%A9es%20aux%20employ%C3%A9s%20de%20l%27administration%20f%C3%A9d%C3%A9rale%20en%20vue%E2%80%A6.md) | Ordonnance du DFAE du 8 mars 2002 sur les prestations accordées aux employés de l'administration fédérale en vue de leur engagement par des organisations internationales |  | 2002-01-01 | 2002-01-01 ([RO 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Ordonnance%20du%20DDPS%20sur%20le%20Corps%20des%20instructeurs%20%28OI-DDPS%29.md) | Ordonnance du DDPS du 24 octobre 2001 sur le Corps des instructeurs (OI-DDPS) | OI-DDPS | 2002-01-01 | 2002-01-01 ([RO 2002 49](https://fedlex.data.admin.ch/eli/oc/2002/10)) |
 | [172.220.111.310.3](172.220.111.310.3%20Ordonnance%20du%20DFF%20concernant%20les%20pr%C3%AAts%20hypoth%C3%A9caires%20%C3%A0%20taux%20bonifi%C3%A9%20%28Ordonnance%20du%20DFF%20sur%20les%20pr%C3%AAts%E2%80%A6.md) | Ordonnance du DFF concernant les prêts hypothécaires à taux bonifié (Ordonnance du DFF sur les prêts hypothécaires) |  | 2002-01-01 | 2002-01-01 ([RO 2002 218](https://fedlex.data.admin.ch/eli/oc/2002/46)) |
 | [172.220.111.343.1](172.220.111.343.1%20Ordonnance%20du%20DDPS%20r%C3%A9gissant%20l%27%C3%A9valuation%20des%20fonctions%20particuli%C3%A8res%20du%20DDPS%20%28Ordonnance%E2%80%A6.md) | Ordonnance du DDPS du 14 novembre 2001 régissant l'évaluation des fonctions particulières du DDPS (Ordonnance sur l'évaluation des fonctions du DDPS) |  | 2002-01-01 | 2002-01-01 ([RO 2002 83](https://fedlex.data.admin.ch/eli/oc/2002/18)) |
