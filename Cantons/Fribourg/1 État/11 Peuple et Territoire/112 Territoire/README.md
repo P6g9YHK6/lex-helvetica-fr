@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [112.5](112.5%20Loi%20d%C3%A9terminant%20les%20districts%20administratifs.md) | Loi déterminant les districts administratifs |  | 1988-07-01 | 1997-01-01 ([FR BL/AGS 1996 f 435 / d 439](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10229/pdf_file)) |
+| [112.5](112.5%20Loi%20d%C3%A9terminant%20les%20districts%20administratifs.md) | Loi déterminant les districts administratifs |  | 1988-07-01 | 1998-01-01 ([FR BL/AGS 1997 f 242 / d 244](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10207/pdf_file)) |
