@@ -2,16 +2,18 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [913.106](913.106%20R%C3%A8glement%20de%20base%20fixant%20le%20mode%20de%20calcul%20de%20la%20subvention%20diff%C3%A9rentielle.md) | Règlement de base fixant le mode de calcul de la subvention différentielle |  | 1993-01-01 | 1993-01-01 |
 | [915.100](915.100%20R%C3%A8glement%20concernant%20l%27examen%20de%20capacit%C3%A9%20dans%20la%20profession%20d%27agriculteur%20pour%20les%20%C3%A9l%C3%A8ves%20ayant%E2%80%A6.md) | Règlement concernant l'examen de capacité dans la profession d'agriculteur pour les élèves ayant suivi l'ECA de Châteauneuf |  | 1983-05-18 | 1983-05-18 |
 | [915.102](915.102%20R%C3%A8glement%20concernant%20l%27examen%20d%27apprentissage%20en%20viticulture.md) | Règlement concernant l'examen d'apprentissage en viticulture |  | 1983-05-18 | 1983-05-18 |
 | [916.110](916.110%20R%C3%A8glement%20relatif%20%C3%A0%20l%27organisation%20de%20la%20Centrale%20cantonale%20des%20bl%C3%A9s.md) | Règlement relatif à l'organisation de la Centrale cantonale des blés |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9limitation%20en%20zones%20du%20vignoble.md) | Arrêté concernant la délimitation en zones du vignoble |  | 1980-10-03 | 1980-10-03 |
+| [916.400](916.400%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20et%20de%20son%20ordonnance.md) | Ordonnance d'exécution de la loi fédérale sur les épizooties et de son ordonnance |  | 1993-01-01 | 1993-01-01 |
 | [916.401](916.401%20Ordonnance%20concernant%20la%20lutte%20contre%20la%20rhinotrach%C3%A9ite%20infectieuse%20et%20la%20vulvovaginite%E2%80%A6%20%28IBR-IPV%29.md) | Ordonnance concernant la lutte contre la rhinotrachéite infectieuse et la vulvovaginite pustuleuse infectieuse des bovidés (IBR-IPV) |  | 1984-01-10 | 1984-01-10 |
 | [916.402](916.402%20Ordonnance%20concernant%20les%20mesures%20compl%C3%A9mentaires%20%C3%A0%20prendre%20dans%20la%20lutte%20contre%20la%20m%C3%A9trite%E2%80%A6%20%28MCE%29.md) | Ordonnance concernant les mesures complémentaires à prendre dans la lutte contre la métrite contagieuse équine (MCE) |  | 1989-03-15 | 1989-03-15 |
 | [916.406](916.406%20Loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27exercice%20intercantonal%20du%20commerce%20de%20b%C3%A9tail.md) | Loi d'adhésion au concordat sur l'exercice intercantonal du commerce de bétail |  | 1925-01-01 | 1925-01-01 |

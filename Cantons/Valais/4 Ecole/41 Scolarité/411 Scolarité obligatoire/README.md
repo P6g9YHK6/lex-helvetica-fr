@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [411.106](411.106%20Arr%C3%AAt%C3%A9%20concernant%20le%20livret%20scolaire%20de%20l%27enseignement%20obligatoire%20%28O%C3%89val%29.md) | Arrêté concernant le livret scolaire de l'enseignement obligatoire | OÉval | 1976-09-01 | 1976-09-01 |
 | [411.108](411.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27enseignement%20%C3%A0%20temps%20partiel%20dans%20les%20%C3%A9coles%20primaires%20du%20canton%20du%20Valais.md) | Arrêté relatif à l'enseignement à temps partiel dans les écoles primaires du canton du Valais |  | 1985-02-08 | 1985-02-08 |
 | [411.2](411.2%20Loi%20concernant%20le%20cycle%20d%27orientation%20%28LCO%29.md) | Loi concernant le cycle d'orientation | LCO | 1987-07-24 | 1987-07-24 |
+| [411.301](411.301%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20des%20pouvoirs%20publics%20aux%20frais%20journaliers%20d%27%C3%A9cole%E2%80%A6.md) | Arrêté fixant le montant de la contribution des pouvoirs publics aux frais journaliers d'école en institution spécialisée |  | 1993-01-01 | 1993-01-01 |
