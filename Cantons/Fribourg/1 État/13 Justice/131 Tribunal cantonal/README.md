@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [131.5.21](131.5.21%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20chefs-lieux%20des%20justices%20de%20paix.md) | Arrêté désignant les chefs-lieux des justices de paix |  | 1996-07-01 | 1996-07-01 |
 | [131.5.22](131.5.22%20Ordonnance%20rattachant%20la%20commune%20de%20Courtepin%20au%205e%20cercle%20de%20justice%20de%20paix%20de%20l%27arrondissement%E2%80%A6.md) | Ordonnance rattachant la commune de Courtepin au 5e cercle de justice de paix de l'arrondissement du Lac |  | 2003-01-01 | 2003-01-01 |
 | [131.5.23](131.5.23%20Ordonnance%20modifiant%20provisoirement%20la%20circonscription%20des%20justices%20de%20paix%20de%20l%27arrondissement%E2%80%A6.md) | Ordonnance modifiant provisoirement la circonscription des justices de paix de l'arrondissement de la Gruyère |  | 2004-01-01 | 2004-01-01 |
+| [131.5.24](131.5.24%20Ordonnance%20modifiant%20provisoirement%20la%20circonscription%20des%20justices%20de%20paix%20de%20l%27arrondissement%E2%80%A6.md) | Ordonnance modifiant provisoirement la circonscription des justices de paix de l'arrondissement de la Glâne |  | 2005-01-01 | 2005-01-01 |
 | [131.5.31](131.5.31%20Ordonnance%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20juges%20de%20paix%2C%20des%20assesseurs%20et%20des%20greffiers%20des%20justices%E2%80%A6.md) | Ordonnance fixant la rémunération des juges de paix, des assesseurs et des greffiers des justices de paix |  | 2004-01-01 | 2004-01-01 |

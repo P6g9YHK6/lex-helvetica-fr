@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -15,4 +15,7 @@
 | [511.26](511.26%20Arr%C3%AAt%C3%A9%20modifiant%20la%20circonscription%20de%20la%20section%20militaire%20de%20Villaraboud.md) | Arrêté modifiant la circonscription de la section militaire de Villaraboud |  | 2002-01-01 | 2002-01-01 |
 | [511.27](511.27%20Ordonnance%20modifiant%20la%20circonscription%20de%20la%20section%20militaire%20d%27Autigny.md) | Ordonnance modifiant la circonscription de la section militaire d'Autigny |  | 2003-01-01 | 2003-01-01 |
 | [511.28](511.28%20Ordonnance%20modifiant%20la%20circonscription%20de%20la%20section%20militaire%20de%20Domdidier.md) | Ordonnance modifiant la circonscription de la section militaire de Domdidier |  | 2003-01-01 | 2003-01-01 |
+| [511.29](511.29%20Ordonnance%20modifiant%20la%20circonscription%20de%20la%20section%20militaire%20de%20Fribourg.md) | Ordonnance modifiant la circonscription de la section militaire de Fribourg |  | 2005-01-01 | 2005-01-01 |
+| [511.30](511.30%20Ordonnance%20modifiant%20la%20circonscription%20de%20la%20section%20militaire%20de%20Tafers.md) | Ordonnance modifiant la circonscription de la section militaire de Tafers |  | 2005-01-01 | 2005-01-01 |
+| [511.31](511.31%20Ordonnance%20modifiant%20la%20circonscription%20de%20sections%20militaires.md) | Ordonnance modifiant la circonscription de sections militaires |  | 2005-01-01 | 2005-01-01 |
 | [511.52](511.52%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99attribution%20des%20comp%C3%A9tences%20en%20mati%C3%A8re%20de%20sanctions%20disciplinaires%20militaires.md) | Arrêté concernant l’attribution des compétences en matière de sanctions disciplinaires militaires |  | 1996-07-01 | 2003-01-01 ([FR 2003_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2741/pdf_file)) |

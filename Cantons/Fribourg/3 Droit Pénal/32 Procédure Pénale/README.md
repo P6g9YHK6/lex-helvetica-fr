@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,3 +12,5 @@
 | [32.15](32.15%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20officiers%20de%20la%20Police%20cantonale%20charg%C3%A9s%20d%27exercer%20les%20fonctions%20d%27officiers%E2%80%A6.md) | Arrêté désignant les officiers de la Police cantonale chargés d'exercer les fonctions d'officiers de police judiciaire |  | 1998-12-01 | 1998-12-01 |
 | [32.16](32.16%20Tarif%20des%20indemnit%C3%A9s%20de%20partie%20en%20mati%C3%A8re%20p%C3%A9nale.md) | Tarif des indemnités de partie en matière pénale |  | 1998-12-01 | 1998-12-01 |
 | [32.2](32.2%20Loi%20portant%20adaptation%20de%20la%20l%C3%A9gislation%20cantonale%20au%20code%20de%20proc%C3%A9dure%20p%C3%A9nale%20%5Bdroit%20transitoire%5D.md) | Loi portant adaptation de la législation cantonale au code de procédure pénale [droit transitoire] |  | 1998-12-01 | 1998-12-01 |
+| [32.4](32.4%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions.md) | Loi d'application de la législation fédérale sur l'aide aux victimes d'infractions |  | 2005-01-01 | 2005-01-01 |
+| [32.71](32.71%20Ordonnance%20concernant%20l%27investigation%20secr%C3%A8te.md) | Ordonnance concernant l'investigation secrète |  | 2005-01-01 | 2005-01-01 |
