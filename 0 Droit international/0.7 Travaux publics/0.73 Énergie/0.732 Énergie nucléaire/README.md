@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.732.011](0.732.011%20Statut%20de%20l%27Agence%20internationale%20de%20l%27%C3%A9nergie%20atomique%20%281956%29.md) | Statut de l'Agence internationale de l'énergie atomique du 26 octobre 1956 (avec annexe) |  | 1957-07-29 | 2005-02-10 ([RO 2005 1579](https://fedlex.data.admin.ch/eli/oc/2005/239)) |
 | [0.732.011.933.6](0.732.011.933.6%20Accord%20entre%20l%27Agence%20internationale%20de%20l%27%C3%A9nergie%20atomique%2C%20le%20Gouvernement%20suisse%E2%80%A6%20%281972%29.md) | Accord du 28 février 1972 entre l'Agence internationale de l'énergie atomique, le Gouvernement suisse et le Gouvernement des États-Unis d'Amérique pour l'application de garanties |  | 1972-02-28 | 1972-02-28 ([RO 1973 303](https://fedlex.data.admin.ch/eli/oc/1973/306_303_307)) |
 | [0.732.020](0.732.020%20Convention%20sur%20la%20s%C3%BBret%C3%A9%20nucl%C3%A9aire%20%281994%29.md) | Convention du 17 juin 1994 sur la sûreté nucléaire |  | 1996-12-11 | 2003-08-27 ([RO 2003 3314](https://fedlex.data.admin.ch/eli/oc/2003/461)) |
 | [0.732.021](0.732.021%20Convention%20sur%20l%27%C3%A9tablissement%20d%27un%20contr%C3%B4le%20de%20s%C3%A9curit%C3%A9%20dans%20le%20domaine%20de%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%281957%29.md) | Convention du 20 décembre 1957 sur l'établissement d'un contrôle de sécurité dans le domaine de l'énergie nucléaire (avec annexe) |  | 1959-07-22 | 1973-01-01 ([RO 1959 909](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
