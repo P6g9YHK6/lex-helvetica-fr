@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [722.11](722.11%20Loi%20sur%20la%20construction%20et%20l%27entretien%20des%20routes%20%28LCER%29.md) | Loi sur la construction et l'entretien des routes | LCER | 2005-01-01 | 2005-01-01 |
 | [722.112.1](722.112.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20au%20chef%20du%20Service%20des%20ponts%20et%20chauss%C3%A9es%20en%20mati%C3%A8re%E2%80%A6.md) | Ordonnance portant délégation de compétences au chef du Service des ponts et chaussées en matière de police de construction des routes |  | 1985-03-01 | 1985-03-01 |
 | [722.123.31](722.123.31%20Ordonnance%20concernant%20les%20routes%20d%27approvisionnement%20%C3%A0%20maintenir%20constamment%20ouvertes%20aux%20transports%E2%80%A6.md) | Ordonnance concernant les routes d'approvisionnement à maintenir constamment ouvertes aux transports exceptionnels |  | 1998-12-01 | 1998-12-01 |
 | [722.123.42](722.123.42%20D%C3%A9cret%20sur%20le%20calcul%20des%20subventions%20cantonales%20aux%20frais%20de%20construction%20des%20routes%20communales.md) | Décret sur le calcul des subventions cantonales aux frais de construction des routes communales |  | 1979-01-01 | 1979-01-01 |
