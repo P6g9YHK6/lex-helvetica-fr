@@ -1,26 +1,27 @@
 ---
 sr: "122"
-title: "Ordonnance instituant des mesures à l’encontre du groupe «Al-Qaïda» et d’organisations apparentées"
+title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20011108/fr"
-version_date: "2001-11-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20020502/fr"
+version_date: "2002-05-02"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
 source_format: "pdf-a"
 ---
 
-# Ordonnance instituant des mesures à l’encontre du groupe «Al-Qaïda» et d’organisations apparentées
+# Ordonnance interdisant le groupe «Al-Qaïda» et les organisations apparentées[^preamble-1]
 
-du 7 novembre 2001 (Etat le 19    mars 2002)
+du 7 novembre 2001 (Etat le 9    juillet 2002)
 
 Le Conseil fédéral suisse,
 
-vu les art. 184, al. 3, et 185, al. 3, de la Constitution[^preamble-1],
+vu les art. 184, al. 3, et 185, al. 3, de la Constitution[^preamble-2],
 
 arrête:
 
-[^preamble-1]: RS 101
+[^preamble-1]: Nouvelle teneur selon le ch. II de l’O du 1er mai 2002 (RO 2002 1646).
+[^preamble-2]: RS 101
 
 ## Art. 1 Interdiction du groupe <a id="art-1"></a>
 
