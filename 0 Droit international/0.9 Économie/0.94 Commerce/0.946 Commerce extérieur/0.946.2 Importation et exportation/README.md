@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 75](https://img.shields.io/badge/Actes-75-A3261F)
+![Actes: 76](https://img.shields.io/badge/Actes-76-A3261F)
 
 ## Actes
 
@@ -82,4 +82,5 @@
 | [0.946.298.181](0.946.298.181%20Trait%C3%A9%20de%20commerce%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rative%20populaire%20de%20Yougoslavie%20%281948%29.md) | Traité de commerce du 27 septembre 1948 entre la Confédération suisse et la République fédérative populaire de Yougoslavie |  | 1948-10-01 | 1948-10-01 ([RO 1948 986](https://fedlex.data.admin.ch/eli/oc/1948/998_986_960)) |
 | [0.946.298.181.1](0.946.298.181.1%20%C3%89change%20de%20notes%20avec%20la%20Yougoslavie%20relatif%20%C3%A0%20l%27abolition%20du%20service%20r%C3%A9glement%C3%A9%20des%20paiements%E2%80%A6%20%281968%29.md) | Échange de notes du 16 décembre 1968 entre la Suisse et la Yougoslavie relatif à l'abolition du service réglementé des paiements entre les deux pays |  | 1968-12-16 | 1968-12-16 ([RO 1969 187](https://fedlex.data.admin.ch/eli/oc/1969/175_187_187)) |
 | [0.946.298.182](0.946.298.182%20%C3%89change%20de%20notes%20avec%20la%20Yougoslavie%20concernant%20l%27importation%20de%20vins%20doux%20yougoslaves%20%281965%29.md) | Échange de notes des 17 septembre/3 novembre 1965 entre la Suisse et la Yougoslavie concernant l'importation de vins doux yougoslaves |  | 1966-07-01 | 1966-07-01 ([RO 1966 683](https://fedlex.data.admin.ch/eli/oc/1966/659_683_679)) |
+| [0.946.298.183](0.946.298.183%20Protocole%20instituant%20une%20Commission%20Mixte%20pour%20la%20coop%C3%A9ration%20%C3%A9conomique%2C%20commerciale%E2%80%A6%20%281977%29.md) | Protocole du 5 avril 1977 instituant une Commission Mixte pour la coopération économique, commerciale, industrielle et scientifico-technique entre la Confédération Suisse et la République Socialiste Fédérative de Yougoslavie |  | 1977-09-27 | 1977-09-27 ([RO 1977 1922](https://fedlex.data.admin.ch/eli/oc/1977/1922_1922_1922)) |
 | [0.946.298.211](0.946.298.211%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20du%20Za%C3%AFre%20%281972%29.md) | Accord commercial du 10 mars 1972 entre la Confédération suisse et la République du Zaïre |  | 1973-05-10 | 1973-05-10 ([RO 1973 979](https://fedlex.data.admin.ch/eli/oc/1973/979_979_979)) |
