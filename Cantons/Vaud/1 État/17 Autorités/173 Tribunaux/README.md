@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [173.000](173.000%20Organisation%20judiciaire/) | Organisation judiciaire | <details><summary>1 actes, voir le contenu</summary>📄 <a href="173.000%20Organisation%20judiciaire/173.05%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20comprenant%20un%20samedi%20%28LSam%29.md">173.05</a> Loi sur la computation des délais comprenant un samedi</details> |
-| [173.400](173.400%20Tribunal%20des%20assurances/) | Tribunal des assurances | <details><summary>1 actes, voir le contenu</summary>📄 <a href="173.400%20Tribunal%20des%20assurances/173.41.1%20Arr%C3%AAt%C3%A9%20attribuant%20au%20Tribunal%20des%20assurances%20la%20comp%C3%A9tence%20de%20statuer%20sur%20les%20recours%E2%80%A6%20%28ATAs-CPL%29.md">173.41.1</a> Arrêté attribuant au Tribunal des assurances la compétence de statuer sur les recours interjetés contre les décisions du conseil d&#x27;administration de la Caisse de pensions du personnel communal de Lausanne</details> |
+| [173.400](173.400%20Tribunal%20des%20assurances/) | Tribunal des assurances | <details><summary>2 actes, voir le contenu</summary>📄 <a href="173.400%20Tribunal%20des%20assurances/173.41.1%20Arr%C3%AAt%C3%A9%20attribuant%20au%20Tribunal%20des%20assurances%20la%20comp%C3%A9tence%20de%20statuer%20sur%20les%20recours%E2%80%A6%20%28ATAs-CPL%29.md">173.41.1</a> Arrêté attribuant au Tribunal des assurances la compétence de statuer sur les recours interjetés contre les décisions du conseil d&#x27;administration de la Caisse de pensions du personnel communal de Lausanne<br>📄 <a href="173.400%20Tribunal%20des%20assurances/173.41.2%20R%C3%A8glement%20attribuant%20au%20Tribunal%20des%20assurances%20la%20comp%C3%A9tence%20de%20statuer%20sur%20les%20recours%E2%80%A6%20%28RTAs-CIP%29.md">173.41.2</a> Règlement attribuant au Tribunal des assurances la compétence de statuer sur les recours interjetés contre les décisions de la Caisse intercommunale de pensions</details> |
