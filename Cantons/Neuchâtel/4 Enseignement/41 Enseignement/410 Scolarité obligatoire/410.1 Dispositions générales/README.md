@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20scolarisation%20des%20%C3%A9l%C3%A8ves%20relevant%20du%20domaine%20de%20l%E2%80%99asile%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté relatif à la scolarisation des élèves relevant du domaine de l’asile et des élèves sans-papiers dans la scolarité obligatoire |  | 1993-02-01 | 1993-02-01 |
 | [410.132](410.132%20R%C3%A8glement%20de%20la%20CDIP%20sur%20la%20reconnaissance%20des%20certificats%20de%20maturit%C3%A9%20gymnasiale%20%28RRM%29.md) | Règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale | RRM | 1995-08-01 | 1995-08-01 |
+| [410.132.1](410.132.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20grilles%20horaires%20de%20la%20maturit%C3%A9%20gymnasiale.md) | Arrêté concernant les grilles horaires de la maturité gymnasiale |  | 1998-08-01 | 1998-08-01 |
 | [410.180](410.180%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20intercantonal%20sur%20la%20coordination%20scolaire.md) | Loi portant adhésion au concordat intercantonal sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
 | [410.181](410.181%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
 | [410.182](410.182%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention%20intercantonale%20concernant%20l%27Ecole%20romande%20de%20psychomotricit%C3%A9%20%28ERP%29.md) | Arrêté ratifiant la convention intercantonale concernant l'Ecole romande de psychomotricité (ERP) |  | 1995-05-30 | 1995-05-30 |
