@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [0.632.231.43](0.632.231.43%20Accord%20relatif%20aux%20proc%C3%A9dures%20en%20mati%C3%A8re%20de%20licences%20d%27importation%20%281979%29.md) | Accord du 12 avril 1979 relatif aux procédures en matière de licences d'importation |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20D%C3%A9claration%20relative%20aux%20mesures%20commerciales%20prises%20%C3%A0%20des%20fins%20de%20balance%20des%20paiements%20%281979%29.md) | Déclaration relative aux mesures commerciales prises à des fins de balance des paiements |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.61](0.632.231.61%20Mesures%20de%20sauvegarde%20%C3%A0%20des%20fins%20de%20d%C3%A9veloppement%20%281979%29.md) | Mesures de sauvegarde à des fins de développement |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.7](0.632.231.7%20M%C3%A9morandum%20d%27accord%20concernant%20les%20notifications%2C%20les%20consultations%2C%20le%20r%C3%A8glement%20des%20diff%C3%A9rends%E2%80%A6%20%281979%29.md) | Mémorandum d'accord concernant les notifications, les consultations, le règlement des différends et la surveillance (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.290.11](0.632.290.11%20Accord%20de%20compensation%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20au%20titre%20du%20paragraphe%206%E2%80%A6%20%28GATT%29.md) | Accord de compensation du 2 juin 1961 entre la Confédération suisse et la Communauté économique européenne au titre du paragraphe 6 de l'article XXIV de l'accord général sur les tarifs douaniers et le commerce (GATT) |  | 1961-06-02 | 1962-06-26 ([RO 1962 1743](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accord%20tarifaire%20avec%20la%20Communaut%C3%A9%20%C3%89conomique%20Europ%C3%A9enne%20%281962%29.md) | Accord tarifaire du 26 juin 1962 avec la Communauté Économique Européenne |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Accord%20concernant%20les%20produits%20horlogers%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20ainsi%20que%20ses%E2%80%A6%20%281967%29.md) | Accord du 30 juin 1967 concernant les produits horlogers entre la Confédération suisse et la Communauté économique européenne ainsi que ses États membres |  | 1968-01-01 | 1968-01-01 ([RO 1967 1765](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
