@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [850.11](850.11%20D%C3%A9cret%20concernant%20la%20prise%20en%20charge%20par%20l%27aide%20sociale%20des%20r%C3%A9fugi%C3%A9s%20avec%20permis%20C%20et%20des%20personnes%E2%80%A6.md) | Décret concernant la prise en charge par l'aide sociale des réfugiés avec permis C et des personnes au bénéfice d'un permis B humanitaire |  | 1999-10-01 | 1999-10-01 |
 | [850.4](850.4%20Loi%20en%20faveur%20de%20la%20jeunesse%20%28LJe%29.md) | Loi en faveur de la jeunesse | LJe | 2001-06-01 | 2001-06-01 |
+| [850.400](850.400%20Ordonnance%20sur%20diff%C3%A9rentes%20structures%20en%20faveur%20de%20la%20jeunesse%20%28OJe%29.md) | Ordonnance sur différentes structures en faveur de la jeunesse | OJe | 2003-06-01 | 2003-06-01 |
 | [850.402](850.402%20R%C3%A8glement%20sur%20diff%C3%A9rentes%20structures%20en%20faveur%20de%20la%20jeunesse%20%28RDSJe%29.md) | Règlement sur différentes structures en faveur de la jeunesse | RDSJe | 2001-06-01 | 2001-06-01 |
 | [850.404](850.404%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20du%20Service%20cantonal%20de%20la%20jeunesse.md) | Arrêté fixant les émoluments du Service cantonal de la jeunesse |  | 2001-06-01 | 2001-06-01 |
 | [850.6](850.6%20Loi%20sur%20l%27int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LDIPH%29.md) | Loi sur l'intégration des personnes handicapées | LDIPH | 1996-05-01 | 1996-05-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [822.102](822.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20logement%20des%20travailleurs.md) | Arrêté concernant le logement des travailleurs |  | 1969-01-01 | 1969-01-01 |
 | [822.103](822.103%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20du%20Tribunal%20du%20travail.md) | Arrêté fixant les indemnités dues aux membres du Tribunal du travail |  | 1997-01-01 | 1997-01-01 |
 | [822.106](822.106%20R%C3%A8glement%20sur%20l%E2%80%99octroi%20de%20permis%20professionnels%20pour%20les%20conducteurs%E2%80%A6%20%28permis%20machinistes%2C%20RPM%29.md) | Règlement sur l’octroi de permis professionnels pour les conducteurs de machines de travail (permis machinistes) | RPM | 2001-10-01 | 2001-10-01 |
+| [822.15](822.15%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s.md) | Loi d’application de la loi fédérale sur les travailleurs détachés |  | 2003-06-01 | 2003-06-01 |
 | [822.2](822.2%20Loi%20sur%20le%20repos%20du%20dimanche%20et%20des%20jours%20de%20f%C3%AAte.md) | Loi sur le repos du dimanche et des jours de fête |  | 1996-05-01 | 1996-05-01 |
 | [822.20](822.20%20Loi%20concernant%20l%27ouverture%20des%20magasins.md) | Loi concernant l'ouverture des magasins |  | 2002-11-01 | 2002-11-01 |
 | [822.200](822.200%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20repos%20du%20dimanche%20et%20des%20jours%20de%20f%C3%AAte.md) | Règlement d'exécution de la loi sur le repos du dimanche et des jours de fête |  | 1966-12-02 | 1966-12-02 |
