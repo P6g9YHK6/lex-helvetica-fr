@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [C 1 27.0](C%201%2027.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20Haute%E2%80%A6%20%28L-CHES-SO%29.md) | Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale sur la Haute école spécialisée de Suisse occidentale | L-CHES-SO | 1998-05-16 | 1998-05-16 |
 | [C 1 32](C%201%2032%20Accord%20intercantonal%20sur%20les%20contributions%20aux%20co%C3%BBts%E2%80%A6%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires (accord intercantonal universitaire) | AIU | 1999-01-01 | 1999-01-01 |
 | [C 1 32.0](C%201%2032.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%E2%80%99accord%E2%80%A6%20%28accord%20intercantonal%20universitaire%2C%20L-AIU%29.md) | Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires (accord intercantonal universitaire) | L-AIU | 1998-04-25 | 1998-04-25 |
+| [C 1 33](C%201%2033%20Concordat%20intercantonal%20de%20coordination%20universitaire%20%28CICU%29.md) | Concordat intercantonal de coordination universitaire | CICU | 2001-02-14 | 2001-02-14 |
 | [C 1 33.0](C%201%2033.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20intercantonal%20de%20coordination%E2%80%A6%20%28L-CICU%29.md) | Loi autorisant le Conseil d’Etat à adhérer au concordat intercantonal de coordination universitaire du 9 décembre 1999 | L-CICU | 2001-01-20 | 2001-01-20 |
 | [C 1 40](C%201%2040%20Loi%20concernant%20la%20fondation%20de%20la%20facult%C3%A9%20autonome%20de%20th%C3%A9ologie%20protestante%20%28LFTP%29.md) | Loi concernant la fondation de la faculté autonome de théologie protestante | LFTP | 1975-06-28 | 1975-06-28 |
 | [C 1 45](C%201%2045%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20groupe%20multidisciplinaire%20charg%C3%A9%20de%20l%27%C3%A9tude%2C%20de%20l%27enseignement%E2%80%A6%20%28LGMNC%29.md) | Loi concernant la création d'un groupe multidisciplinaire chargé de l'étude, de l'enseignement introductif et de l'information sur les médecines non conventionnelles | LGMNC | 1992-06-13 | 1992-06-13 |
