@@ -1,0 +1,11 @@
+# 📂 BE 432.21: Dispositions générales
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [432.213.11](432.213.11%20Ordonnance%20de%20Direction%20concernant%20l%E2%80%99%C3%A9valuation%20et%20les%20d%C3%A9cisions%20d%E2%80%99orientation%20%C3%A0%20l%E2%80%99%C3%A9cole%E2%80%A6%20%28ODED%29.md) | Ordonnance de Direction concernant l’évaluation et les décisions d’orientation à l’école obligatoire | ODED | 2004-08-01 | 2004-08-01 |
