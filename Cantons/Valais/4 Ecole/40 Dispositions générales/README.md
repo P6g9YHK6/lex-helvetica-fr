@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,4 +16,5 @@
 | [400.109](400.109%20R%C3%A8glement%20concernant%20le%20Conseil%20de%20l%27instruction%20publique.md) | Règlement concernant le Conseil de l'instruction publique |  | 1985-12-27 | 1985-12-27 |
 | [400.110](400.110%20R%C3%A8glement%20sur%20l%27orientation%20scolaire%20et%20professionnelle.md) | Règlement sur l'orientation scolaire et professionnelle |  | 1985-03-08 | 1985-03-08 |
 | [400.9](400.9%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-05-12 | 1972-05-01 |
+| [400.90](400.90%20Loi%20sur%20la%20coordination%20scolaire.md) | Loi sur la coordination scolaire |  | 1991-09-01 | 1991-09-01 |
 | [405.200](405.200%20R%C3%A8glement%20concernant%20les%20conditions%20d%27engagement%20du%20personnel%20enseignant%20des%20%C3%A9coles%20primaires%E2%80%A6.md) | Règlement concernant les conditions d'engagement du personnel enseignant des écoles primaires et secondaires |  | 1963-09-01 | 1963-09-01 |
