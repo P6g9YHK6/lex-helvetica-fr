@@ -2,13 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [417.10](417.10%20Loi%20fixant%20la%20localisation%20des%20%C3%A9coles%20cantonales%20du%20degr%C3%A9%20tertiaire%20et%20la%20contribution%E2%80%A6%20%28LCCS%29.md) | Loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges | LCCS | 2000-04-01 | 2000-04-01 |
+| [417.11](417.11%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27une%20Ecole%20technique%20cantonale%20en%20informatique%20%28ETC%29%2C%20%C3%A0%20Sierre.md) | Loi concernant la création d'une Ecole technique cantonale en informatique (ETC), à Sierre |  | 2000-04-01 | 2000-04-01 |
 | [417.115](417.115%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20de%20l%27%C3%A9cole%20technique%20cantonale%20en%20informatique%20%28ETC%29%E2%80%A6.md) | Règlement fixant le statut du corps enseignant de l'école technique cantonale en informatique (ETC), à Sierre |  | 1988-12-14 | 1988-12-14 |
 | [417.120](417.120%20R%C3%A8glement%20concernant%20les%20certificats%20cantonaux%20d%C3%A9cern%C3%A9s%20par%20l%27Ecole%20sup%C3%A9rieure%20d%27informatique%E2%80%A6.md) | Règlement concernant les certificats cantonaux décernés par l'Ecole supérieure d'informatique de gestion |  | 1999-09-01 | 1999-09-01 |
 | [417.22](417.22%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20centre%20de%20formation%20p%C3%A9dagogique%20et%20sociale.md) | Loi concernant la création d'un centre de formation pédagogique et sociale |  | 1989-02-01 | 1989-02-01 |
+| [417.23](417.23%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27une%20%C3%A9cole%20suisse%20de%20tourisme.md) | Loi concernant la création d'une école suisse de tourisme |  | 2000-04-01 | 2000-04-01 |
 | [417.235](417.235%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20de%20l%27Ecole%20suisse%20de%20tourisme%20%28EST%29.md) | Règlement fixant le statut du corps enseignant de l'Ecole suisse de tourisme (EST) |  | 1993-01-01 | 1993-01-01 |
