@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [413.10](413.10%20Loi%20fixant%20la%20contribution%20des%20communes%20du%20si%C3%A8ge%20des%20coll%C3%A8ges%20et%20%C3%A9tablissements%20cantonaux.md) | Loi fixant la contribution des communes du siège des collèges et établissements cantonaux |  | 1965-11-12 | 1965-11-12 |
 | [413.101](413.101%20Ordonnance%20concernant%20les%20directions%20des%20%C3%A9coles%20cantonales%20du%20degr%C3%A9%20secondaire%20II%20g%C3%A9n%C3%A9ral.md) | Ordonnance concernant les directions des écoles cantonales du degré secondaire II général |  | 1974-09-01 | 1974-09-01 |
+| [413.106](413.106%20R%C3%A8glement%20des%20%C3%A9coles%20des%20m%C3%A9tiers%20du%20commerce%20%28REC%29.md) | Règlement des écoles des métiers du commerce | REC | 1991-08-01 | 1991-08-01 |
 | [413.114](413.114%20Arr%C3%AAt%C3%A9%20fixant%20les%20finances%20d%27inscription%20aux%20examens%20de%20maturit%C3%A9%20et%20de%20dipl%C3%B4me%20commercial.md) | Arrêté fixant les finances d'inscription aux examens de maturité et de diplôme commercial |  | 1991-07-12 | 1991-07-12 |
