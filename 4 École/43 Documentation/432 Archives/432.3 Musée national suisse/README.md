@@ -1,0 +1,11 @@
+# 📂 RS 432.3: Musée national suisse
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [432.39](432.39%20Ordonnance%20sur%20les%20%C3%A9moluments%20du%20Mus%C3%A9e%20national%20suisse%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20du%20MNS%E2%80%A6.md) | Ordonnance du 11 avril 2001 sur les émoluments du Musée national suisse (Ordonnance sur les émoluments du MNS, Ose-MNS) | Ose-MNS | 2001-05-01 | 2001-05-01 ([RO 2001 1295](https://fedlex.data.admin.ch/eli/oc/2001/178)) |
