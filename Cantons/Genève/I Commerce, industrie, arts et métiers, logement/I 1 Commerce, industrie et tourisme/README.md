@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [I 1 15.08](I%201%2015.08%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20%C3%A0%20percevoir%20par%20le%20service%20de%20m%C3%A9trologie%20de%20l%27office%20cantonal%E2%80%A6.md) | Règlement fixant les émoluments à percevoir par le service de métrologie de l'office cantonal de l'inspection du commerce |  | 2002-02-14 | 2002-02-14 |
 | [I 1 20.03](I%201%2020.03%20R%C3%A8glement%20sur%20la%20vente%20et%20la%20livraison%20des%20combustibles%20au%20poids.md) | Règlement sur la vente et la livraison des combustibles au poids |  | 1994-01-01 | 1994-01-01 |
 | [I 1 25](I%201%2025%20Loi%20relative%20%C3%A0%20Timelab%20%E2%80%93%20Fondation%20du%20laboratoire%20d%E2%80%99horlogerie%20et%20de%20microtechnique%20de%20Gen%C3%A8ve%20%28LTLHM%29.md) | Loi relative à Timelab – Fondation du laboratoire d’horlogerie et de microtechnique de Genève | LTLHM | 1959-10-23 | 1959-10-23 |
+| [I 1 25.04](I%201%2025.04%20R%C3%A8glement%20concernant%20l%27organisation%20du%20bureau%20de%20contr%C3%B4le%20facultatif%20des%20montres%20de%20Gen%C3%A8ve%E2%80%A6%20%28RBCFM%29.md) | Règlement concernant l'organisation du bureau de contrôle facultatif des montres de Genève, poinçon de Genève | RBCFM | 2004-10-12 | 2004-10-12 |
 | [I 1 25.08](I%201%2025.08%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20facultatif%20des%20montres%20de%20Gen%C3%A8ve%20%28RCFM%29.md) | Règlement sur le contrôle facultatif des montres de Genève | RCFM | 1994-01-06 | 1994-01-06 |
 | [I 1 30](I%201%2030%20Loi%20concernant%20la%20poursuite%20et%20le%20jugement%20des%20infractions%20commises%20apr%C3%A8s%20le%2031%20d%C3%A9cembre%201956%E2%80%A6.md) | Loi concernant la poursuite et le jugement des infractions commises après le 31 décembre 1956 en matière de contrôle des prix |  | 1960-05-06 | 1960-05-06 |
 | [I 1 30.03](I%201%2030.03%20R%C3%A8glement%20concernant%20l%27indication%20des%20prix%20%28RPrix%29.md) | Règlement concernant l'indication des prix | RPrix | 2002-02-14 | 2002-02-14 |
