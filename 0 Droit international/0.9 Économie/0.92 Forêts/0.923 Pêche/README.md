@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.923.211](0.923.211%20R%C3%A8glement%20d%27application%20de%20l%27Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%E2%80%A6%20%282000%29.md) | Règlement d'application du 7 décembre 2000 de l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le Lac Léman (avec annexe) |  | 2001-01-01 | 2001-01-01 ([RO 2003 477](https://fedlex.data.admin.ch/eli/oc/2003/107)) |
+| [0.923.212](0.923.212%20Echange%20de%20notes%20relatif%20%C3%A0%20l%27Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%E2%80%A6%20%282000%29.md) | Echange de notes des 19/28 décembre 2000 relatif à l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le Lac Léman |  | 2001-05-07 | 2001-05-07 ([RO 2003 499](https://fedlex.data.admin.ch/eli/oc/2003/108)) |
 | [0.923.22](0.923.22%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%20l%27exercice%20de%20la%20p%C3%AAche%E2%80%A6%20%281991%29.md) | Accord du 29 juillet 1991 entre le Conseil fédéral suisse et le Gouvernement de la République française concernant l'exercice de la pêche et la protection des milieux aquatiques dans la partie du Doubs formant frontière entre les deux États (avec annexe) |  | 1993-07-01 | 1993-07-01 ([RO 1993 2445](https://fedlex.data.admin.ch/eli/oc/1993/2445_2445_2445)) |
 | [0.923.220.1](0.923.220.1%20%C3%89change%20de%20notes%20avec%20la%20France%20relatif%20%C3%A0%20l%27interpr%C3%A9tation%20de%20l%27article%206%20de%20l%27accord%20concernant%E2%80%A6%20%281995%29.md) | Échange de notes du 30 décembre 1995 entre la Suisse et la France relatif à l'interprétation de l'article 6 de l'accord du 29 juillet 1991 concernant l'exercice de la pêche et la protection des milieux aquatiques dans la partie du Doubs formant frontière entre les deux États |  | 1996-01-01 | 1996-01-01 ([RO 1996 884](https://fedlex.data.admin.ch/eli/oc/1996/884_884_884)) |
 | [0.923.31](0.923.31%20Convention%20arr%C3%AAtant%20des%20dispositions%20uniformes%20sur%20la%20p%C3%AAche%20dans%20le%20lac%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention du 5 juillet 1893 arrêtant des dispositions uniformes sur la pêche dans le lac de Constance (avec protocole final) |  | 1893-12-22 | 1967-10-01 ([RO 1967 1287](https://fedlex.data.admin.ch/eli/oc/1967/1246_1287_1280)) |
