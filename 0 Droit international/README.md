@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Domaines
 
@@ -14,5 +14,5 @@
 | [0.4](0.4%20%C3%89cole/) | École - Science - Culture | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.4%20%C3%89cole/0.41%20%C3%89cole/">0.41</a> École (1)</details> |
 | [0.6](0.6%20Finances/) | Finances | <details><summary>1 actes, voir le contenu</summary>📂 <a href="0.6%20Finances/0.63%20Douanes/">0.63</a> Douanes (1)</details> |
 | [0.7](0.7%20Travaux%20publics/) | Travaux publics - Énergie - Transports et communications | <details><summary>6 actes, voir le contenu</summary>📂 <a href="0.7%20Travaux%20publics/0.74%20Transports%20et%20communications/">0.74</a> Transports et communications (6)</details> |
-| [0.8](0.8%20Sant%C3%A9/) | Santé - Travail - Sécurité sociale | <details><summary>6 actes, voir le contenu</summary>📂 <a href="0.8%20Sant%C3%A9/0.81%20Sant%C3%A9/">0.81</a> Santé (5)<br>📂 <a href="0.8%20Sant%C3%A9/0.85%20Assistance/">0.85</a> Assistance (1)</details> |
+| [0.8](0.8%20Sant%C3%A9/) | Santé - Travail - Sécurité sociale | <details><summary>7 actes, voir le contenu</summary>📂 <a href="0.8%20Sant%C3%A9/0.81%20Sant%C3%A9/">0.81</a> Santé (6)<br>📂 <a href="0.8%20Sant%C3%A9/0.85%20Assistance/">0.85</a> Assistance (1)</details> |
 | [0.9](0.9%20%C3%89conomie/) | Économie - Coopération technique | <details><summary>3 actes, voir le contenu</summary>📂 <a href="0.9%20%C3%89conomie/0.92%20For%C3%AAts/">0.92</a> Forêts. Chasse. Pêche (3)</details> |
