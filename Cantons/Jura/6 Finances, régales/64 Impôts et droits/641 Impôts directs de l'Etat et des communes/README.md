@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [641.111.01](641.111.01%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1991-01-01 | 1991-01-01 |
 | [641.111.02](641.111.02%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1992-01-01 | 1992-01-01 |
 | [641.111.03](641.111.03%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1993-01-01 | 1993-01-01 |
+| [641.111.04](641.111.04%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20pour%20l%27imp%C3%B4t%20sur%20la%20fortune%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%E2%80%A6.md) | Arrêté portant adaptation pour l'impôt sur la fortune des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1994-01-01 | 1994-01-01 |
 | [641.261](641.261%20Ordonnance%20relative%20aux%20exon%C3%A9rations%20de%20l%E2%80%99imp%C3%B4t.md) | Ordonnance relative aux exonérations de l’impôt |  | 1989-01-01 | 1989-01-01 |
 | [641.262](641.262%20Ordonnance%20relative%20au%20traitement%20fiscal%20de%20la%20pr%C3%A9voyance%20professionnelle.md) | Ordonnance relative au traitement fiscal de la prévoyance professionnelle |  | 1989-01-01 | 1989-01-01 |
 | [641.312.21](641.312.21%20Ordonnance%20concernant%20l%E2%80%99%C3%A9valuation%20de%20la%20d%C3%A9pense%20pour%20l%E2%80%99imposition%20%C3%A0%20forfait%20de%20contribuables%E2%80%A6.md) | Ordonnance concernant l’évaluation de la dépense pour l’imposition à forfait de contribuables étrangers |  | 1979-01-01 | 1979-01-01 |
