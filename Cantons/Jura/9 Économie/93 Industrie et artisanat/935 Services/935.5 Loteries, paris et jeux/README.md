@@ -1,0 +1,14 @@
+# 📂 JU 935.5: Loteries, paris et jeux
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [935.51](935.51%20Loi%20sur%20le%20jeu.md) | Loi sur le jeu |  | 1979-01-01 | 1979-01-01 |
+| [935.511](935.511%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels.md) | Ordonnance portant exécution de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels |  | 1979-01-01 | 1979-01-01 |
+| [935.531](935.531%20Ordonnance%20concernant%20les%20appareils%20de%20jeu%20%C3%A0%20l%E2%80%99argent%20et%20les%20totalisateurs.md) | Ordonnance concernant les appareils de jeu à l’argent et les totalisateurs |  | 1979-01-01 | 1979-01-01 |
+| [935.551](935.551%20Ordonnance%20concernant%20l%E2%80%99exploitation%20%C3%A0%20titre%20professionnel%20d%E2%80%99appareils%20de%20jeu.md) | Ordonnance concernant l’exploitation à titre professionnel d’appareils de jeu |  | 1979-01-01 | 1979-01-01 |
