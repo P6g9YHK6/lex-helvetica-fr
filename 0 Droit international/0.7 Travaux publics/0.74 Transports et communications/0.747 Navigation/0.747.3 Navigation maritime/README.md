@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.747.305.11](0.747.305.11%20Convention%20internationale%20sur%20la%20mer%20territoriale%20et%20la%20zone%20contigu%C3%AB%20%281958%29.md) | Convention internationale du 29 avril 1958 sur la mer territoriale et la zone contiguë |  | 1966-06-17 | 2004-04-26 ([RO 2004 3619](https://fedlex.data.admin.ch/eli/oc/2004/492)) |
+| [0.747.305.12](0.747.305.12%20Convention%20internationale%20sur%20la%20haute%20mer%20%281958%29.md) | Convention internationale du 29 avril 1958 sur la haute mer (avec annexes) |  | 1966-06-17 | 2004-06-24 ([RO 2005 1293](https://fedlex.data.admin.ch/eli/oc/2005/191)) |
 | [0.747.305.411](0.747.305.411%20Convention%20internationale%20sur%20les%20lignes%20de%20charge%20%281966%29.md) | Convention internationale du 5 avril 1966 sur les lignes de charge (avec annexes) |  | 1968-07-23 | 2003-09-25 ([RO 2004 111](https://fedlex.data.admin.ch/eli/oc/2004/8)) |
 | [0.747.305.91](0.747.305.91%20Convention%20portant%20cr%C3%A9ation%20de%20l%27organisation%20maritime%20internationale%20%281948%29.md) | Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes) |  | 1958-03-17 | 2003-08-27 ([RO 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
 | [0.747.363.321](0.747.363.321%20Convention%20sur%20le%20r%C3%A8glement%20international%20de%201972%20pour%20pr%C3%A9venir%E2%80%A6%20%28avec%20r%C3%A8glement%20et%20annexes%29.md) | Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes) |  | 1977-07-15 | 2003-11-29 ([RO 2025 322](https://fedlex.data.admin.ch/eli/oc/2025/322)) |
