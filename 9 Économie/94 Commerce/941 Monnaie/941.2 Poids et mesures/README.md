@@ -1,0 +1,12 @@
+# 📂 RS 941.2: Poids et mesures
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [941.210](941.210%20Ordonnance%20sur%20la%20qualification%20des%20instruments%20de%20mesure%20%28Ordonnance%20sur%20les%20v%C3%A9rifications%29.md) | Ordonnance du 17 décembre 1984 sur la qualification des instruments de mesure (Ordonnance sur les vérifications) |  | 1985-02-01 | 1999-01-01 ([RO 1999 133](https://fedlex.data.admin.ch/eli/oc/1999/22)) |
+| [941.292](941.292%20Ordonnance%20d%C3%A9finissant%20la%20comp%C3%A9tence%20et%20les%20t%C3%A2ches%20des%20cantons%20en%20mati%C3%A8re%20de%20m%C3%A9trologie%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 25 juin 1980 définissant la compétence et les tâches des cantons en matière de métrologie (Ordonnance sur les offices de vérification) |  | 1980-08-01 | 1999-01-01 ([RO 1999 133](https://fedlex.data.admin.ch/eli/oc/1999/22)) |
