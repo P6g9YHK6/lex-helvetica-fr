@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -31,6 +31,7 @@
 | [0.946.294.271](0.946.294.271%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20d%27Indon%C3%A9sie%20%28avec%20protocole%20et%20%C3%A9change%20de%20lettres%29.md) | Accord commercial du 30 décembre 1954 entre la Confédération suisse et la République d'Indonésie (avec protocole et échange de lettres) |  | 1955-01-01 | 1955-01-01 ([RO 1955 64](https://fedlex.data.admin.ch/eli/oc/1955/64_64_65)) |
 | [0.946.294.361](0.946.294.361%20Accord%20provisoire%20avec%20la%20Perse%20concernant%20l%27%C3%A9tablissement%20et%20le%20commerce%20%281928%29.md) | Accord provisoire du 28 août 1928 entre la Suisse et la Perse concernant l'établissement et le commerce |  | 1928-08-28 | 1928-08-28 ([RO 44 755](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.411](0.946.294.411%20%C3%89change%20de%20lettres%20entre%20le%20gouvernement%20d%27Irlande%20et%20le%20gouvernement%20suisse%20concernant%E2%80%A6%20%281951%29.md) | Échange de lettres du 26 décembre 1951 entre le gouvernement d'Irlande et le gouvernement suisse concernant la conclusion d'un accord commercial |  | 1951-12-26 | 1951-12-26 ([RO 1951 1376](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
+| [0.946.294.491](0.946.294.491%20Protocole%20agr%C3%A9%C3%A9%20avec%20l%27%C3%89tat%20d%27Isra%C3%ABl%20relatif%20aux%20%C3%A9changes%20commerciaux%20entre%20les%20deux%20pays%20%281956%29.md) | Protocole du 14 septembre 1956 agréé entre la Confédération suisse et l'État d'Israël relatif aux échanges commerciaux entre les deux pays |  | 1956-10-15 | 1956-10-15 ([RO 1956 1281](https://fedlex.data.admin.ch/eli/oc/1956/1199_1281_1295)) |
 | [0.946.294.541.1](0.946.294.541.1%20Protocole%20additionnel%20au%20trait%C3%A9%20de%20commerce%20conclu%20avec%20l%27Italie%20le%2027%20janvier%201923%20%281933%29.md) | Protocole additionnel  du 30 décembre 1933 au traité de commerce conclu entre la Suisse et l'Italie le 27 janvier 1923 |  | 1934-01-26 | 1934-01-26 ([RO 50 631](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.542](0.946.294.542%20Accord%20commercial%20avec%20l%27Italie%20%28avec%20protocole%20de%20signature%29.md) | Accord commercial du 21 octobre 1950 entre la Suisse et l'Italie (avec protocole de signature) |  | 1950-11-01 | 1950-11-01 ([RO 1950 1201](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.545](0.946.294.545%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20le%20r%C3%A8glement%20des%20rapports%20d%27assurance%E2%80%A6%20%281947%29.md) | Accord du 9 juillet 1947 entre la Confédération suisse et la République italienne concernant le règlement des rapports d'assurance et de réassurance entre les deux pays |  | 1947-07-09 | 1947-07-09 ([RO 63 822](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
