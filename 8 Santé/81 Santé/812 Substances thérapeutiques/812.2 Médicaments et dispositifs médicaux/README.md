@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,5 +18,6 @@
 | [812.213](812.213%20Ordonnance%20sur%20les%20dispositifs%20m%C3%A9dicaux%20%28ODim%29.md) | Ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim) | ODim | 2002-01-01 | 2002-01-01 ([RO 2001 3487](https://fedlex.data.admin.ch/eli/oc/2001/520)) |
 | [812.214.11](812.214.11%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20concernant%20l%27%C3%A9diction%20de%20la%20pharmacop%C3%A9e%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées |  | 2002-01-01 | 2002-01-01 ([RO 2001 3008](https://fedlex.data.admin.ch/eli/oc/2001/443)) |
 | [812.214.2](812.214.2%20Ordonnance%20sur%20les%20essais%20cliniques%20de%20produits%20th%C3%A9rapeutiques%20%28OClin%29.md) | Ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques (OClin) | OClin | 2002-01-01 | 2002-01-01 ([RO 2001 3511](https://fedlex.data.admin.ch/eli/oc/2001/521)) |
+| [812.214.5](812.214.5%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 9 novembre 2001 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT) | OEPT | 2002-01-01 | 2002-01-01 ([RO 2001 3525](https://fedlex.data.admin.ch/eli/oc/2001/522)) |
 | [812.215.4](812.215.4%20Ordonnance%20sur%20le%20personnel%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques.md) | Ordonnance du 28 septembre 2001 sur le personnel de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2002-01-01 ([RO 2001 3010](https://fedlex.data.admin.ch/eli/oc/2001/444)) |
 | [812.216](812.216%20Ordonnance%20sur%20l%27organisation%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques.md) | Ordonnance du 28 septembre 2001 sur l'organisation de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2002-01-01 ([RO 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
