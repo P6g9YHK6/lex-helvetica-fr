@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [633.407](633.407%20Convention%20entre%20les%20cantons%20de%20Thurgovie%20et%20de%20Neuch%C3%A2tel%20en%20mati%C3%A8re%20d%27exon%C3%A9ration%20de%20l%27imp%C3%B4t%E2%80%A6.md) | Convention entre les cantons de Thurgovie et de Neuchâtel en matière d'exonération de l'impôt sur les successions et sur les donations |  | 1971-05-28 | 1971-05-28 |
 | [633.408](633.408%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20d%27Argovie%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et d'Argovie concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1971-01-01 | 1971-01-01 |
 | [633.409](633.409%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Berne%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Berne concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1971-01-01 | 1971-01-01 |
+| [633.410](633.410%20Convention%20entre%20les%20cantons%20de%20Vaud%20et%20de%20Neuch%C3%A2tel%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Vaud et de Neuchâtel concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1972-01-01 | 1972-01-01 |
