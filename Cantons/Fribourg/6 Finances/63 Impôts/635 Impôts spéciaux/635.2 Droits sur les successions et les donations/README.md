@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [635.2.15](635.2.15%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9duction%20des%20frais%20mortuaires%20pour%20le%20calcul%20des%20droits%20d%E2%80%99enregistrement.md) | Arrêté concernant la déduction des frais mortuaires pour le calcul des droits d’enregistrement |  | 1997-01-01 | 1997-01-01 |
 | [635.2.6](635.2.6%20Liste%20chronologique%20des%20conventions%20de%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droits%20sur%20les%20successions%E2%80%A6.md) | Liste chronologique des conventions de réciprocité en matière de droits sur les successions et les donations |  | 1991-07-02 | 1991-07-31 |
 | [635.2.61](635.2.61%20Convention%20entre%20les%20gouvernements%20des%20cantons%20de%20Fribourg%20et%20de%20St-%20Gall%20concernant%20l%27exon%C3%A9ration%E2%80%A6.md) | Convention entre les gouvernements des cantons de Fribourg et de St- Gall concernant l'exonération de libéralités accordées à des institutions d'utilité publique ou de bienfaisance |  | 1928-11-27 | 1928-11-27 |
 | [635.2.62](635.2.62%20Convention%20entre%20les%20gouvernements%20des%20cantons%20de%20Fribourg%20et%20de%20Glaris%20concernant%20l%27exon%C3%A9ration%E2%80%A6.md) | Convention entre les gouvernements des cantons de Fribourg et de Glaris concernant l'exonération de libéralités accordées à des institutions d'utilité publique ou de bienfaisance |  | 1931-03-26 | 1931-03-26 |
