@@ -2,18 +2,19 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [922.1](922.1%20Loi%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%20biotopes%20%28LCha%29.md) | Loi sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | LCha | 1997-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
-| [922.11](922.11%20Ordonnance%20concernant%20la%20chasse%20%28OCha%29.md) | Ordonnance concernant la chasse | OCha | 2000-08-01 | 2003-06-01 ([FR 2003_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2813/pdf_file)) |
-| [922.12](922.12%20R%C3%A8glement%20concernant%20l%27examen%20d%27aptitude%20%C3%A0%20la%20chasse.md) | Règlement concernant l'examen d'aptitude à la chasse |  | 1999-05-10 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [922.1](922.1%20Loi%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%20biotopes%20%28LCha%29.md) | Loi sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | LCha | 1997-07-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
+| [922.11](922.11%20Ordonnance%20concernant%20la%20chasse%20%28OCha%29.md) | Ordonnance concernant la chasse | OCha | 2000-08-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
+| [922.12](922.12%20R%C3%A8glement%20concernant%20l%27examen%20d%27aptitude%20%C3%A0%20la%20chasse.md) | Règlement concernant l'examen d'aptitude à la chasse |  | 1999-05-10 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.121](922.121%20Ordonnance%20DIAF%20concernant%20les%20%C3%A9preuves%20et%20les%20conditions%20de%20r%C3%A9ussite%20de%20l%27examen%20d%27aptitude%E2%80%A6.md) | Ordonnance DIAF concernant les épreuves et les conditions de réussite de l'examen d'aptitude à la chasse |  | 1999-06-01 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
-| [922.14](922.14%20Ordonnance%20concernant%20la%20chasse%20du%20sanglier%20%28RExCha%29.md) | Ordonnance concernant la chasse du sanglier | RExCha | 2000-08-01 | 2003-06-01 ([FR 2003_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2817/pdf_file)) |
+| [922.14](922.14%20Ordonnance%20concernant%20la%20chasse%20du%20sanglier%20%28RExCha%29.md) | Ordonnance concernant la chasse du sanglier | RExCha | 2000-08-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.181](922.181%20Ordonnance%20concernant%20l%27emploi%20des%20v%C3%A9hicules%20par%20les%20chasseurs.md) | Ordonnance concernant l'emploi des véhicules par les chasseurs |  | 2003-01-01 | 2003-01-01 |
+| [922.21](922.21%20Ordonnance%20sur%20la%20surveillance%20de%20la%20faune%20et%20de%20la%20flore%2C%20de%20la%20chasse%20et%20de%20la%20p%C3%AAche%20%28OSurv%29.md) | Ordonnance sur la surveillance de la faune et de la flore, de la chasse et de la pêche | OSurv | 2004-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.4](922.4%20Concordat%20sur%20l%E2%80%99exercice%20et%20la%20surveillance%20de%20la%20chasse.md) | Concordat sur l’exercice et la surveillance de la chasse |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [922.5](922.5%20Concordat%20concernant%20la%20chasse%20sur%20le%20lac%20de%20Neuch%C3%A2tel.md) | Concordat concernant la chasse sur le lac de Neuchâtel |  | 1998-03-01 | 1998-03-01 ([FR BL/AGS 1998 f 234 / d 234](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10017/pdf_file)) |
 | [922.6](922.6%20Concordat%20concernant%20la%20chasse%20sur%20le%20lac%20de%20Morat.md) | Concordat concernant la chasse sur le lac de Morat |  | 1998-03-01 | 1998-03-01 |
