@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [451.35](451.35%20Ordonnance%20sur%20la%20protection%20des%20sites%20mar%C3%A9cageux%20d%27une%20beaut%C3%A9%E2%80%A6%20%28Ordonnance%20sur%20les%20sites%20mar%C3%A9cageux%29.md) | Ordonnance du 1<sup>er</sup> mai 1996 sur la protection des sites marécageux d'une beauté particulière et d'importance nationale (Ordonnance sur les sites marécageux) |  | 1996-07-01 | 2000-08-01 ([RO 2000 1869](https://fedlex.data.admin.ch/eli/oc/2000/288)) |
 | [451.41](451.41%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20deux%20conventions%20de%20l%27UNESCO%20en%20mati%C3%A8re%20de%20protection%20du%20patrimoine%E2%80%A6.md) | Arrêté fédéral du 19 juin 1975 approuvant deux conventions de l'UNESCO en matière de protection du patrimoine culturel et naturel et de conservation des zones humides |  | 1975-06-19 | 1975-06-19 ([RO 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20Convention%20sur%20la%20conservation%20des%20esp%C3%A8ces%20migratrices%20appartenant%E2%80%A6.md) | Arrêté fédéral du 14 décembre 1994 concernant la Convention sur la conservation des espèces migratrices appartenant à la faune sauvage |  | 1995-07-01 | 1995-07-01 ([RO 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
+| [451.51](451.51%20Loi%20f%C3%A9d%C3%A9rale%20accordant%20une%20aide%20financi%C3%A8re%20en%20faveur%20de%20la%20sauvegarde%20et%20de%20la%20gestion%20de%20paysages%E2%80%A6.md) | Loi fédérale du 3 mai 1991 accordant une aide financière en faveur de la sauvegarde et de la gestion de paysages ruraux traditionnels |  | 1991-08-01 | 2001-08-01 ([RO 2000 935](https://fedlex.data.admin.ch/eli/oc/2000/141)) |
 | [453](453%20Ordonnance%20sur%20la%20conservation%20des%20esp%C3%A8ces%20%28OCE%29%20%281981%29.md) | Ordonnance du 19 août 1981 sur la conservation des espèces (OCE) | OCE | 1981-09-01 | 2001-07-01 ([RO 2001 1191](https://fedlex.data.admin.ch/eli/oc/2001/174)) |
 | [453.1](453.1%20Ordonnance%20sur%20les%20contr%C3%B4les%20dans%20le%20cadre%20de%20la%20Convention%20sur%20la%20conservation%20des%20esp%C3%A8ces%20%281975%29.md) | Ordonnance du 16 juin 1975 sur les contrôles dans le cadre de la Convention sur la conservation des espèces |  | 1975-07-01 | 2000-04-01 ([RO 1987 2602](https://fedlex.data.admin.ch/eli/oc/1987/2602_2602_2602)) |
 | [455.1](455.1%20Ordonnance%20sur%20la%20protection%20des%20animaux%20%28OPAn%29%20%281981%29.md) | Ordonnance du 27 mai 1981 sur la protection des animaux (OPAn) | OPAn | 1981-07-01 | 2001-04-15 ([RO 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
