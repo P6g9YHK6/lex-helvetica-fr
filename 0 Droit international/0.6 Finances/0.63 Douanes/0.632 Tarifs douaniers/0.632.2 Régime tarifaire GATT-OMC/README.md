@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
+![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.632.231.61](0.632.231.61%20Mesures%20de%20sauvegarde%20%C3%A0%20des%20fins%20de%20d%C3%A9veloppement%20%281979%29.md) | Mesures de sauvegarde à des fins de développement |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.62](0.632.231.62%20Traitement%20diff%C3%A9renci%C3%A9%20et%20plus%20favorable.%20R%C3%A9ciprocit%C3%A9%20et%20participation%20plus%20compl%C3%A8te%20des%20pays%E2%80%A6%20%281979%29.md) | Traitement différencié et plus favorable. Réciprocité et participation plus complète des pays en voie de développement |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.7](0.632.231.7%20M%C3%A9morandum%20d%27accord%20concernant%20les%20notifications%2C%20les%20consultations%2C%20le%20r%C3%A8glement%20des%20diff%C3%A9rends%E2%80%A6%20%281979%29.md) | Mémorandum d'accord concernant les notifications, les consultations, le règlement des différends et la surveillance (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.8](0.632.231.8%20Accord%20relatif%20au%20commerce%20des%20a%C3%A9ronefs%20civils%20%281979%29.md) | Accord du 12 avril 1979 relatif au commerce des aéronefs civils (avec annexe) |  | 1985-01-01 | 1985-01-01 ([RO 1979 2614](https://fedlex.data.admin.ch/eli/oc/1979/2607_2614_2614)) |
 | [0.632.232](0.632.232%20%C3%89change%20de%20lettres%20%28Liste%20LIX-Suisse%29.md) | Échange de lettres du 20 février 1981 (Liste LIX-Suisse) |  | 1981-02-20 | 1981-02-20 ([RO 1981 366](https://fedlex.data.admin.ch/eli/oc/1981/366_366_366)) |
 | [0.632.290.11](0.632.290.11%20Accord%20de%20compensation%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20au%20titre%20du%20paragraphe%206%E2%80%A6%20%28GATT%29.md) | Accord de compensation du 2 juin 1961 entre la Confédération suisse et la Communauté économique européenne au titre du paragraphe 6 de l'article XXIV de l'accord général sur les tarifs douaniers et le commerce (GATT) |  | 1961-06-02 | 1962-06-26 ([RO 1962 1743](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accord%20tarifaire%20avec%20la%20Communaut%C3%A9%20%C3%89conomique%20Europ%C3%A9enne%20%281962%29.md) | Accord tarifaire du 26 juin 1962 avec la Communauté Économique Européenne |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
