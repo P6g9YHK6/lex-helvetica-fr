@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [251](251%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20cartels%20et%20autres%20restrictions%20%C3%A0%20la%20concurrence%20%28Loi%20sur%20les%20cartels%2C%20LCart%29.md) | Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart) | LCart | 1996-02-01 | 2004-04-01 ([RO 2004 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)) |
 | [251.4](251.4%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20concentrations%20d%27entreprises.md) | Ordonnance du 17 juin 1996 sur le contrôle des concentrations d'entreprises |  | 1996-07-01 | 2004-04-01 ([RO 2004 1395](https://fedlex.data.admin.ch/eli/oc/2004/174)) |
+| [251.5](251.5%20Ordonnance%20sur%20les%20sanctions%20en%20cas%20de%20restrictions%20illicites%20%C3%A0%20la%20concurrence%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 12 mars 2004 sur les sanctions en cas de restrictions illicites à la concurrence (Ordonnance sur les sanctions LCart, OS LCart) | OS LCart | 2004-04-01 | 2004-04-01 ([RO 2004 1397](https://fedlex.data.admin.ch/eli/oc/2004/175)) |
