@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -32,9 +32,11 @@
 | [C 1 23.0](C%201%2023.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28HETSR%2C%20L-HETSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande (HETSR) | L-HETSR | 2004-08-01 | 2004-08-01 |
 | [C 1 25](C%201%2025%20Concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28CHEA%29.md) | Concordat concernant l'Ecole suisse d'ingénieurs en agriculture | CHEA | 1993-03-16 | 1993-03-16 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%27approbation%20du%20concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28L-CHEA%29.md) | Loi d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture | L-CHEA | 1992-12-12 | 1992-12-12 |
+| [C 1 26](C%201%2026%20Loi%20cantonale%20sur%20les%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%28LHES-SO-GE%29.md) | Loi cantonale sur les Hautes écoles spécialisées | LHES-SO-GE | 2005-01-01 | 2005-01-01 |
 | [C 1 26.04](C%201%2026.04%20R%C3%A8glement%20d%27admission%20HES-SO%20%28RAdmHES-SO%29.md) | Règlement d'admission HES-SO | RAdmHES-SO | 1999-03-01 | 1999-03-01 |
 | [C 1 27](C%201%2027%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28CHES-SO%29.md) | Concordat intercantonal créant une Haute école spécialisée de Suisse occidentale | CHES-SO | 1999-10-19 | 1999-10-19 |
 | [C 1 27.0](C%201%2027.0%20Loi%20d%27approbation%20du%20concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%2C%20L-CHES-SO%29.md) | Loi d'approbation du concordat intercantonal créant une Haute école spécialisée de Suisse occidentale (HES-SO) | L-CHES-SO | 1998-05-16 | 1998-05-16 |
+| [C 1 28](C%201%2028%20Convention%20intercantonale%20relative%20au%20contr%C3%B4le%20parlementaire%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28CCPHES-SO%29.md) | Convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale | CCPHES-SO | 2005-01-01 | 2005-01-01 |
 | [C 1 28.0](C%201%2028.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28L-CCPHES-SO%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale | L-CCPHES-SO | 2003-04-26 | 2003-04-26 |
 | [C 1 29](C%201%2029%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20de%20Suisse%20romande%20%28CHES-S2%29.md) | Convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande | CHES-S2 | 2002-11-29 | 2002-11-29 |
 | [C 1 29.0](C%201%2029.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%E2%80%A6%20%28L-CHES-S2%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande | L-CHES-S2 | 2001-12-01 | 2001-12-01 |
