@@ -3,19 +3,19 @@ sr: "842"
 title: "Loi fédérale du 21 mars 2003 encourageant le logement à loyer ou à prix modérés (Loi sur le logement, LOG)"
 short: "LOG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20031001/fr"
-version_date: "2003-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20050101/fr"
+version_date: "2005-01-01"
 type: "Loi fédérale"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
 source_format: "pdf-a"
 ---
 
-# Loi fédérale encourageant le logement à loyer ou à prix modérés
+# Loi fédérale encourageant le logement à loyer ou à prix modérés 
 
 ## (Loi sur le logement, LOG)
 
-du 21 mars 2003 (Etat le 2    septembre 2003)
+du 21 mars 2003 (Etat le 6    avril 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,8 +23,8 @@ vu l’art. 108 de la Constitution[^loi_sur_le_logement_log-1], vu le message du
 
 arrête:
 
-[^loi_sur_le_logement_log-1]: RS 101
-[^loi_sur_le_logement_log-2]: FF 2002 2649
+[^loi_sur_le_logement_log-1]: RS 101 
+[^loi_sur_le_logement_log-2]: FF 2002 2649 
 
 ## Section 1 Dispositions générales
 
@@ -85,7 +85,7 @@ Le Conseil fédéral fixe les conditions auxquelles l’aide fédérale est acco
 
 <sup>2</sup> Les sanctions de droit administratif prévues à l’art. 40 de la loi du 5 octobre 1990 sur les subventions s’appliquent aux infractions à l’obligation de fournir des renseignements.
 
-[^art_9-1]: RS 616.1
+[^art_9-1]: RS 616.1 
 
 ## Section 2 Logements à loyer modéré
 
@@ -100,7 +100,9 @@ Les instruments mis en œuvre au titre des mesures d’encouragement sont:
 - a. les prêts sans intérêt ou à taux préférentiel;
 - b. les cautionnements.
 
-### Art. 12 Prêts sans intérêt ou à taux préférentiel <a id="art-12"></a>
+### Art. 12[^art_12-1] <a id="art-12"></a>
+
+Prêts sans intérêt ou à taux préférentiel
 
 <sup>1</sup> L’office peut accorder des prêts aux propriétaires de logements locatifs et aux titulaires d’un droit de superficie sur des logements locatifs si:
 
@@ -122,6 +124,8 @@ Les instruments mis en œuvre au titre des mesures d’encouragement sont:
 <sup>4</sup> Les prêts doivent être garantis par gage immobilier.
 
 <sup>5</sup> Ils doivent être amortis.
+
+[^art_12-1]: L’application de cet art. est suspendue jusqu’au 31 décembre 2008 avec effet au 1er janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633 1647; FF 2003 5091). 
 
 ### Art. 13 Frais accessoires <a id="art-13"></a>
 
@@ -192,7 +196,9 @@ Les instruments mis en œuvre au titre des mesures d’encouragement sont:
 - a. les prêts sans intérêt ou à taux préférentiel;
 - b. les arrière-cautionnements.
 
-### Art. 24 Prêts sans intérêt ou à taux préférentiel <a id="art-24"></a>
+### Art. 24[^art_24-1] <a id="art-24"></a>
+
+Prêts sans intérêt ou à taux préférentiel
 
 <sup>1</sup> L’office peut accorder des prêts garantis par gage immobilier pour des logements en propriété.
 
@@ -201,6 +207,8 @@ Les instruments mis en œuvre au titre des mesures d’encouragement sont:
 <sup>3</sup> Ils doivent être amortis.
 
 <sup>4</sup> L’office fixe les montants forfaitaires.
+
+[^art_24-1]: L’application de cet art. est suspendue jusqu’au 31 décembre 2008 avec effet au 1er janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633 1647; FF 2003 5091). 
 
 ### Art. 25 Détermination de la réduction d’intérêts <a id="art-25"></a>
 
@@ -262,7 +270,7 @@ Les instruments mis en œuvre au titre des mesures d’encouragement sont:
 
 La réalisation forcée d’un logement en propriété faisant l’objet d’un prêt ou d’un arrière-cautionnement met fin à l’aide fédérale.
 
-## Section 4 Organisations œuvrant à la construction de logements d’utilité publique
+## Section 4 Organisations œuvrant à la construction de logements d’utilité publique 
 
 ### Art. 33 Principe <a id="art-33"></a>
 
@@ -373,7 +381,8 @@ L’Assemblée fédérale adopte par arrêté fédéral simple les crédits d’
 
 <sup>3</sup> Les mandats de prestations établissent:
 
-- a. la nature, l’ampleur et la rétribution des prestations que les mandataires doivent fournir; b. les modalités de la présentation du rapport périodique, du contrôle de la qualité, de la présentation du budget et des comptes.
+- a. la nature, l’ampleur et la rétribution des prestations que les mandataires doivent fournir;
+- b. les modalités de la présentation du rapport périodique, du contrôle de la qualité, de la présentation du budget et des comptes.
 
 ### Art. 48 Evaluation <a id="art-48"></a>
 
@@ -408,13 +417,13 @@ Le Conseil fédéral veille à ce que les mesures prises en vertu de la présent
 
 <sup>2</sup> Les personnes coupables d’une infraction visée à l’al. 1 ou aux art. 37 et 38 de la loi du 5 octobre 1990 sur les subventions[^art_51-1] peuvent être exclues des aides fédérales accordées en vertu de la présente loi ou d’autres dispositions, ou encore écartées de l’adjudication de travaux de la Confédération.
 
-[^art_51-1]: RS 616.1
+[^art_51-1]: RS 616.1 
 
 ### Art. 52 Dispositions pénales <a id="art-52"></a>
 
 Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^art_52-1] s’appliquent aux délits, à l’obtention frauduleuse d’un avantage et aux poursuites pénales.
 
-[^art_52-1]: RS 616.1
+[^art_52-1]: RS 616.1 
 
 ### Art. 53 Mesures extraordinaires <a id="art-53"></a>
 
@@ -432,13 +441,13 @@ Lorsque le bénéficiaire de l’aide fédérale n’est plus en mesure d’hono
 
 <sup>4</sup> Les autorités de conciliation prévues par le code des obligations[^art_54-1] sont compétentes pour contrôler les frais accessoires.
 
-[^art_54-1]: RS 220
+[^art_54-1]: RS 220 
 
 ### Art. 55 Traitement des demandes par des tiers mandatés <a id="art-55"></a>
 
 Si les demandes visées aux art. 24, 26, 36 et 37 sont traitées par des tiers mandatés, la procédure est régie par les dispositions de la loi du 5 octobre 1990 sur les subventions[^art_55-1].
 
-[^art_55-1]: RS 616.1
+[^art_55-1]: RS 616.1 
 
 ### Art. 56 Voies de droit <a id="art-56"></a>
 
@@ -461,8 +470,8 @@ Sont abrogés:
 - 1. la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements[^art_58-1];
 - 2. l’arrêté fédéral du 11 mars 1971 relatif à de nouvelles mesures visant à encourager la construction de logements[^art_58-2].
 
-[^art_58-1]: [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415, 1992 288 annexe ch. 40]
-[^art_58-2]: [RO 1971 348]
+[^art_58-1]: [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415, 1992 288 annexe ch. 40] 
+[^art_58-2]: [RO 1971 348] 
 
 ### Art. 59 Dispositions transitoires <a id="art-59"></a>
 
@@ -482,13 +491,13 @@ Sont abrogés:
 - b. les autres créanciers impliqués déclarent un abandon de créance substantiel;
 - c. le propriétaire investit de nouveaux moyens pour le financement.
 
-[^art_59-1]: RS 843
+[^art_59-1]: RS 843 
 
 ### Art. 60 Prêts accordés en vertu de l’ancien droit <a id="art-60"></a>
 
 Dès l’entrée en vigueur de la présente loi, l’office gère les prêts accordés conformément à l’arrêté fédéral du 7 octobre 1947 tendant à encourager la construction de logements pour le personnel de la Confédération[^art_60-1].
 
-[^art_60-1]: [RS 10 936; RO 1958 93. FF 1994 III 884 ch. I 1]
+[^art_60-1]: [RS 10 936; RO 1958 93. FF 1994 III 884 ch. I 1] 
 
 ### Art. 61 Référendum et entrée en vigueur <a id="art-61"></a>
 
@@ -496,6 +505,6 @@ Dès l’entrée en vigueur de la présente loi, l’office gère les prêts acc
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 200312
+Date de l’entrée en vigueur: 1er octobre 200314
 
-<sup>12</sup> ACF du 19 août 2003 (RO 2003 3096).
+<sup>14</sup> ACF du 19 août 2003 (RO 2003 3096). 
