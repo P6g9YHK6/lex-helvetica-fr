@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 4 10.01](I%204%2010.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28RGFL%29.md) | Règlement d’exécution de la loi protégeant les garanties fournies par les locataires | RGFL | 1986-10-23 | 1986-10-23 |
 | [I 4 25.04](I%204%2025.04%20R%C3%A8glement%20concernant%20l%27exemption%20d%27imp%C3%B4ts%20des%20capitaux%20investis%20dans%20la%20construction%20d%27immeubles.md) | Règlement concernant l'exemption d'impôts des capitaux investis dans la construction d'immeubles |  | 1960-05-06 | 1960-05-06 |
 | [I 4 30](I%204%2030%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%20de%20logements%20%28LaLECL%29.md) | Loi d'application de la loi fédérale concernant l'encouragement à la construction de logements | LaLECL | 1983-01-01 | 1983-01-01 |
 | [I 4 35](I%204%2035%20Loi%20d%27application%20de%20l%27arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%E2%80%A6%20%28LaAECL%29.md) | Loi d'application de l'arrêté fédéral concernant l'encouragement à la construction de logements à caractère social | LaAECL | 1982-01-01 | 1982-01-01 |
