@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [224.1](224.1%20Loi%20d%27introduction%20des%20titres%20huiti%C3%A8me%20et%20huiti%C3%A8me%20bis%20du%20code%E2%80%A6%20%28bail%20%C3%A0%20loyer%20et%20bail%20%C3%A0%20ferme%2C%20LICO%29.md) | Loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme) | LICO | 2005-03-21 | 2005-03-21 |
 | [224.2](224.2%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20des%20titres%20huiti%C3%A8me%E2%80%A6%20%28bail%20%C3%A0%20loyer%20et%20bail%20%C3%A0%20ferme%29.md) | Arrêté d'exécution de la loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme) |  | 1993-11-01 | 1993-11-01 |
 | [224.20](224.20%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20l%27autorit%C3%A9%20comp%C3%A9tente%20pour%20agr%C3%A9er%20les%20formules%20officielles%20de%20cong%C3%A9%E2%80%A6.md) | Arrêté désignant l'autorité compétente pour agréer les formules officielles de congé et de majoration du loyer |  | 1993-12-06 | 1993-12-06 |
 | [224.3](224.3%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20bail%20%C3%A0%20ferme%20agricole%20%28LI-LBFA%29.md) | Loi d'introduction de la loi fédérale sur le bail à ferme agricole | LI-LBFA | 1998-01-01 | 1998-01-01 |
