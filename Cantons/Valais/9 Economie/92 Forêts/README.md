@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [921](921%20For%C3%AAts/) | Forêts | <details><summary>2 actes, voir le contenu</summary>📄 <a href="921%20For%C3%AAts/921.105%20R%C3%A8glement%20de%20service%20des%20gardes%20forestiers%20de%20triage.md">921.105</a> Règlement de service des gardes forestiers de triage<br>📄 <a href="921%20For%C3%AAts/921.106%20R%C3%A8glement%20concernant%20l%27utilisation%20du%20fonds%20cantonal%20de%20reboisement.md">921.106</a> Règlement concernant l&#x27;utilisation du fonds cantonal de reboisement</details> |
+| [921](921%20For%C3%AAts/) | Forêts | <details><summary>3 actes, voir le contenu</summary>📄 <a href="921%20For%C3%AAts/921.1%20Loi%20foresti%C3%A8re%20%28LcFo%29.md">921.1</a> Loi forestière<br>📄 <a href="921%20For%C3%AAts/921.105%20R%C3%A8glement%20de%20service%20des%20gardes%20forestiers%20de%20triage.md">921.105</a> Règlement de service des gardes forestiers de triage<br>📄 <a href="921%20For%C3%AAts/921.106%20R%C3%A8glement%20concernant%20l%27utilisation%20du%20fonds%20cantonal%20de%20reboisement.md">921.106</a> Règlement concernant l&#x27;utilisation du fonds cantonal de reboisement</details> |
 | [923](923%20P%C3%AAche/) | Pêche | <details><summary>1 actes, voir le contenu</summary>📄 <a href="923%20P%C3%AAche/923.901%20R%C3%A8glement%20d%27application%20de%20l%27accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%E2%80%A6.md">923.901</a> Règlement d&#x27;application de l&#x27;accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le lac Léman</details> |
