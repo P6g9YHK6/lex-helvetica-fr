@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.822.713.6](0.822.713.6%20Convention%20no%2026%20concernant%20l%27institution%20de%20m%C3%A9thodes%20de%20fixation%20des%20salaires%20minima%20%281928%29.md) | Convention n<sup>o</sup> 26 du 16 juin 1928 concernant l'institution de méthodes de fixation des salaires minima |  | 1948-05-08 | 2002-01-14 ([RO 2002 475](https://fedlex.data.admin.ch/eli/oc/2002/113)) |
 | [0.822.719.9](0.822.719.9%20Convention%20no%2098%20concernant%20l%27application%20des%20principes%20du%20droit%20d%27organisation%E2%80%A6%20%281949%29.md) | Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l'application des principes du droit d'organisation et de négociation collective |  | 2000-08-17 | 2000-08-17 ([RO 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
 | [0.822.723.8](0.822.723.8%20Convention%20no%20138%20concernant%20l%27%C3%A2ge%20minimum%20d%27admission%20%C3%A0%20l%27emploi%20%281973%29.md) | Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi |  | 2000-08-17 | 2000-08-17 ([RO 2001 1427](https://fedlex.data.admin.ch/eli/oc/2001/204)) |
 | [0.822.724.4](0.822.724.4%20Convention%20no%20144%20concernant%20les%20consultations%20tripartites%20destin%C3%A9es%20%C3%A0%20promouvoir%20la%20mise%E2%80%A6%20%281976%29.md) | Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail |  | 2001-06-28 | 2001-06-28 ([RO 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
