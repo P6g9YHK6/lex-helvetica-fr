@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [832.011.3](832.011.3%20Arr%C3%AAt%C3%A9%20concernant%20la%20convention%20tarifaire%20conclue%20par%20la%20Soci%C3%A9t%C3%A9%20m%C3%A9dicale%20jurassienne%E2%80%A6.md) | Arrêté concernant la convention tarifaire conclue par la Société médicale jurassienne et la Fédération cantonale des caisses-maladie |  | 1988-01-01 | 1988-01-01 |
 | [832.041.5](832.041.5%20Ordonnance%20concernant%20l%E2%80%99assurance-maladie%20et%20accidents%20des%20apprentis.md) | Ordonnance concernant l’assurance-maladie et accidents des apprentis |  | 1984-01-01 | 1984-01-01 |
 | [832.041.51](832.041.51%20Arr%C3%AAt%C3%A9%20modifiant%20le%20montant%20de%20l%E2%80%99indemnit%C3%A9%20journali%C3%A8re%20de%20l%E2%80%99assurance-maladie%20des%20apprentis.md) | Arrêté modifiant le montant de l’indemnité journalière de l’assurance-maladie des apprentis |  | 1984-07-01 | 1984-07-01 |
 | [832.114](832.114%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20concernant%20l%27assurance%20en%20cas%20de%20maladie.md) | Ordonnance portant exécution de la loi du 9 novembre 1978 concernant l'assurance en cas de maladie |  | 1979-01-01 | 1979-01-01 |
