@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.632.231](0.632.231%20Protocole%20de%20Gen%C3%A8ve%20%281979%29%20annex%C3%A9%20%C3%A0%20l%27accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%28avec%20liste%20LIX-Suisse%29.md) | Protocole de Genève (1979) annexé à l'accord général sur les tarifs douaniers et le commerce, du 30 juin 1979 (avec liste LIX-Suisse) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.1](0.632.231.1%20Accord%20relatif%20%C3%A0%20l%27interpr%C3%A9tation%20et%20%C3%A0%20l%27application%20des%20articles%20VI%2C%20XVI%20et%20XXIII%20de%20l%27Accord%E2%80%A6%20%281979%29.md) | Accord du 12 avril 1979 relatif à l'interprétation et à l'application des articles VI, XVI et XXIII de l'Accord général sur les tarifs douaniers et le commerce (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.2](0.632.231.2%20Accord%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20de%20l%27article%20VI%20de%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%281979%29.md) | Accord du 12 avril 1979 relatif à la mise en œuvre de l'article VI de l'Accord général sur les tarifs douaniers et le commerce |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.3](0.632.231.3%20Accord%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20de%20l%27article%20VII%20de%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%E2%80%A6%20%281979%29.md) | Accord du 12 avril 1979 relatif à la mise en œuvre de l'article VII de l'Accord général sur les tarifs douaniers et le commerce (avec annexes) |  | 1981-01-01 | 1981-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.41](0.632.231.41%20Accord%20relatif%20aux%20obstacles%20techniques%20au%20commerce%20%281979%29.md) | Accord du 12 avril 1979 relatif aux obstacles techniques au commerce (avec annexes) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.43](0.632.231.43%20Accord%20relatif%20aux%20proc%C3%A9dures%20en%20mati%C3%A8re%20de%20licences%20d%27importation%20%281979%29.md) | Accord du 12 avril 1979 relatif aux procédures en matière de licences d'importation |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20D%C3%A9claration%20relative%20aux%20mesures%20commerciales%20prises%20%C3%A0%20des%20fins%20de%20balance%20des%20paiements%20%281979%29.md) | Déclaration relative aux mesures commerciales prises à des fins de balance des paiements |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
