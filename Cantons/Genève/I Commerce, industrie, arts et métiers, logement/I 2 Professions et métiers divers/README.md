@@ -2,14 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [I 2 03.04](I%202%2003.04%20R%C3%A8glement%20concernant%20l%E2%80%99installation%2C%20l%27exploitation%20et%20le%20contr%C3%B4le%20des%20appareils%20automatiques%20%28RIECA%29.md) | Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques | RIECA | 1994-01-01 | 1994-01-01 |
+| [I 2 03.08](I%202%2003.08%20R%C3%A8glement%20sur%20l%27assurance-responsabilit%C3%A9%20civile%20des%20exploitants%20de%20m%C3%A9tiers%20forains%20ou%20analogues%E2%80%A6.md) | Règlement sur l'assurance-responsabilité civile des exploitants de métiers forains ou analogues et d'appareils mécaniques et électriques |  | 1997-11-20 | 1997-11-20 |
 | [I 2 03.12](I%202%2003.12%20R%C3%A8glement%20concernant%20l%E2%80%99organisation%20des%20ventes%20de%20charit%C3%A9%2C%20bazars%20ou%20manifestations%20analogues.md) | Règlement concernant l’organisation des ventes de charité, bazars ou manifestations analogues |  | 1994-01-01 | 1994-01-01 |
+| [I 2 09.01](I%202%2009.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20le%20commerce%20d%E2%80%99objets%20usag%C3%A9s%20ou%20de%20seconde%20main%20%28RCOU%29.md) | Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde main | RCOU | 1997-11-20 | 1997-11-20 |
 | [I 2 12.01](I%202%2012.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20agentes%20et%20agents%20interm%C3%A9diaires%20%28RAInt%29.md) | Règlement d’exécution de la loi sur les agentes et agents intermédiaires | RAInt | 1996-03-23 | 1996-03-23 |
 | [I 2 30](I%202%2030%20Loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28LVVE%29.md) | Loi sur les ventes volontaires aux enchères publiques | LVVE | 1994-06-25 | 1994-06-25 |
 | [I 2 30.01](I%202%2030.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28RVVE%29.md) | Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques | RVVE | 1994-01-01 | 1994-01-01 |
