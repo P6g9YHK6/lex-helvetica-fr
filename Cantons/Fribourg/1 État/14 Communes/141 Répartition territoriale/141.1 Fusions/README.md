@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -54,3 +54,4 @@
 | [141.1.54](141.1.54%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Maules%2C%20Romanens%2C%20Rueyres-Treyfayes%20et%20S%C3%A2les.md) | Décret relatif à la fusion des communes de Maules, Romanens, Rueyres-Treyfayes et Sâles |  | 2001-01-01 | 2001-01-01 |
 | [141.1.55](141.1.55%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bionnens%2C%20Mossel%2C%20Ursy%20et%20Vauderens.md) | Décret relatif à la fusion des communes de Bionnens, Mossel, Ursy et Vauderens |  | 2001-01-01 | 2001-01-01 |
 | [141.1.56](141.1.56%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Gillarens%2C%20Promasens%20et%20Rue.md) | Décret relatif à la fusion des communes de Gillarens, Promasens et Rue |  | 2001-01-01 | 2001-01-01 |
+| [141.1.57](141.1.57%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Albeuve%2C%20Lessoc%2C%20Montbovon%20et%20Neirivue.md) | Décret relatif à la fusion des communes d'Albeuve, Lessoc, Montbovon et Neirivue |  | 2002-01-01 | 2002-01-01 |
