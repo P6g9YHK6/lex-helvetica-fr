@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.814.281](0.814.281%20Convention%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%20la%20protection%20des%20eaux%E2%80%A6%20%281962%29.md) | Convention du 16 novembre 1962 entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la protection des eaux du lac Léman contre la pollution |  | 1963-11-01 | 1963-11-01 ([RO 1963 959](https://fedlex.data.admin.ch/eli/oc/1963/967_959_995)) |
 | [0.814.281.1](0.814.281.1%20Accord%20franco-suisse%20sur%20l%27intervention%20des%20organes%20charg%C3%A9s%20de%20la%20lutte%20contre%20la%20pollution%E2%80%A6%20%281977%29.md) | Accord franco-suisse du 5 mai 1977 sur l'intervention des organes chargés de la lutte contre la pollution accidentelle des eaux par les hydrocarbures ou autres substances pouvant altérer les eaux, et reconnus comme tels dans le cadre de la Convention franco-suisse du 16 novembre 1962 concernant la protection des eaux du lac Léman contre la pollution |  | 1977-11-18 | 1977-11-18 ([RO 1977 2204](https://fedlex.data.admin.ch/eli/oc/1977/2204_2204_2204)) |
 | [0.814.283](0.814.283%20Convention%20sur%20la%20protection%20du%20lac%20de%20Constance%20contre%20la%20pollution%20%281960%29.md) | Convention du 27 octobre 1960 sur la protection du lac de Constance contre la pollution |  | 1961-11-10 | 1961-11-10 ([RO 1961 923](https://fedlex.data.admin.ch/eli/oc/1961/905_923_943)) |
+| [0.814.284](0.814.284%20Convention%20pour%20la%20protection%20du%20Rhin%20%281999%29.md) | Convention du 12 avril 1999 pour la protection du Rhin (avec annexe et prot. de signature) |  | 2003-01-01 | 2003-01-01 ([RO 2003 1933](https://fedlex.data.admin.ch/eli/oc/2003/293)) |
 | [0.814.284.6](0.814.284.6%20Convention%20relative%20%C3%A0%20la%20protection%20du%20Rhin%20contre%20la%20pollution%20par%20les%20chlorures%20%281976%29.md) | Convention du 3 décembre 1976 relative à la protection du Rhin contre la pollution par les chlorures (avec annexes) |  | 1985-07-05 | 1985-07-05 ([RO 1979 91](https://fedlex.data.admin.ch/eli/oc/1979/91_91_91)) |
 | [0.814.284.61](0.814.284.61%20%C3%89change%20de%20lettres%20avec%20la%20France%20modifiant%20la%20convention%20relative%20%C3%A0%20la%20protection%20du%20Rhin%E2%80%A6%20%281983%29.md) | Échange de lettres des 29 avril/13 mai 1983 entre la Suisse et la France modifiant la convention relative à la protection du Rhin contre la pollution par les chlorures |  | 1985-07-05 | 1985-07-05 ([RO 1985 1056](https://fedlex.data.admin.ch/eli/oc/1985/1056_1056_1056)) |
 | [0.814.284.62](0.814.284.62%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20relative%20%C3%A0%20la%20protection%20du%20Rhin%20contre%20la%20pollution%20par%E2%80%A6%20%281991%29.md) | Protocole additionnel du 25 septembre 1991 à la Convention du 3 décembre 1976 relative à la protection du Rhin contre la pollution par les chlorures (avec annexes) |  | 1994-11-01 | 1994-11-01 ([RO 1994 2276](https://fedlex.data.admin.ch/eli/oc/1994/2276_2276_2276)) |
