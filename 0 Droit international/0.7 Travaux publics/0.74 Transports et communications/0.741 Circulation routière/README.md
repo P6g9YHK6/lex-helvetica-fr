@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [0.741.583.913.6](0.741.583.913.6%20Accord%20avec%20l%27Allemagne%20ayant%20pour%20but%20d%27%C3%A9carter%20les%20difficult%C3%A9s%20r%C3%A9sultant%20de%20l%27imposition%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 20 juin 1928 entre la Suisse et l'Allemagne ayant pour but d'écarter les difficultés résultant de l'imposition et de la circulation des véhicules automobiles (avec prot.) |  | 1928-07-15 | 1928-07-15 ([RO 13 600](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20Accord%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20belge%20concernant%20le%20r%C3%A9gime%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Accord du 30 août 1935 entre le Gouvernement suisse et le Gouvernement belge concernant le régime fiscal des véhicules à moteur (avec prot. fin.) |  | 1935-10-01 | 1935-10-01 ([RO 13 610](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
 | [0.741.612](0.741.612%20Communication%20de%20la%20Chancellerie%20f%C3%A9d%C3%A9rale%20concernant%20les%20accords%20relatifs%20%C3%A0%20la%20suppression%E2%80%A6%20%281951%29.md) | Communication de la Chancellerie fédérale du 6 juin 1951 concernant les accords relatifs à la suppression des restrictions à la liberté de la circulation routière |  | 1951-06-06 | 1954-09-08 ([RO 1954 1064](https://fedlex.data.admin.ch/eli/oc/1954/1040_1064_960)) |
+| [0.741.618](0.741.618%20Accord%20relatif%20aux%20services%20occasionnels%20internationaux%20de%20voyageurs%20par%20route%20effectu%C3%A9s%20par%E2%80%A6%20%28ASOR%29.md) | Accord du 26 mai 1982 relatif aux services occasionnels internationaux de voyageurs par route effectués par autocars ou par autobus (ASOR) (avec annexe et acte final) |  | 1987-01-01 | 1987-01-01 ([RO 1986 2263](https://fedlex.data.admin.ch/eli/oc/1986/2263_2263_2263)) |
 | [0.741.619.136](0.741.619.136%20Accord%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20postes%20et%20des%20chemins%20de%20fer%20et%20le%20ministre%E2%80%A6%20%281953%29.md) | Accord du 17 décembre 1953 entre le Département fédéral des postes et des chemins de fer et le ministre des transports de la République fédérale d'Allemagne sur le transport professionnel de personnes et de choses par route (avec annexes) |  | 1954-02-01 | 1954-02-01 ([RO 1954 449](https://fedlex.data.admin.ch/eli/oc/1954/434_449_333)) |
 | [0.741.619.163](0.741.619.163%20Accord%20avec%20l%27Autriche%20relatif%20aux%20transports%20internationaux%20par%20route%20%281958%29.md) | Accord du 22 octobre 1958 entre la Suisse et l'Autriche relatif aux transports internationaux par route |  | 1959-04-04 | 1980-08-01 ([RO 1980 1018](https://fedlex.data.admin.ch/eli/oc/1980/1018_1018_1018)) |
 | [0.741.619.172](0.741.619.172%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20de%20Belgique%20relatif%20aux%20transports%20internationaux%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 25 février 1975 entre le Conseil fédéral suisse et le Gouvernement du Royaume de Belgique relatif aux transports internationaux par route (avec prot.) |  | 1975-07-24 | 1975-07-24 ([RO 1975 1442](https://fedlex.data.admin.ch/eli/oc/1975/1443_1442_1443)) |
