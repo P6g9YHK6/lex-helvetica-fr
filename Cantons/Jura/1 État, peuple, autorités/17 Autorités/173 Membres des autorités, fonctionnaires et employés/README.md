@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
+| [173.111.4](173.111.4%20Ordonnance%20sur%20les%20mutations%20d%E2%80%99agents%20de%20l%E2%80%99administration%20jurassienne.md) | Ordonnance sur les mutations d’agents de l’administration jurassienne |  | 1994-03-01 | 1994-03-01 |
 | [173.111.51](173.111.51%20Directives%20concernant%20l%E2%80%99octroi%20de%20cong%C3%A9s%20extraordinaires%20pour%20les%20besoins%20du%20perfectionnement%E2%80%A6.md) | Directives concernant l’octroi de congés extraordinaires pour les besoins du perfectionnement professionnel, de l’acquisition d’une formation professionnelle ou pour l’exercice d’une activité sportive |  | 1982-05-04 | 1982-05-04 |
 | [173.113.1](173.113.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20gouvernementales%20en%20mati%C3%A8re%20de%20d%C3%A9mission%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences gouvernementales en matière de démission au chef du Service du personnel |  | 1981-10-01 | 1981-10-01 |
 | [173.114.1](173.114.1%20R%C3%A8glement%20de%20la%20commission%20du%20personnel%20de%20l%E2%80%99administration%20jurassienne.md) | Règlement de la commission du personnel de l’administration jurassienne |  | 1991-01-15 | 1991-01-15 |
