@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [C 1 15.06](C%201%2015.06%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20en%20art%20visuel%20%28RRAV%29.md) | Règlement concernant la reconnaissance des diplômes en art visuel | RRAV | 1997-01-01 | 1997-01-01 |
 | [C 1 15.09](C%201%2015.09%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20travail%20social%20%28RRTS%29.md) | Règlement concernant la reconnaissance des diplômes des écoles supérieures de travail social | RRTS | 1997-07-01 | 1997-07-01 |
 | [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
+| [C 1 15.15](C%201%2015.15%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28RREM%29.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité | RREM | 1998-08-30 | 1998-08-30 |
 | [C 1 25](C%201%2025%20Concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28CHEA%29.md) | Concordat concernant l'Ecole suisse d'ingénieurs en agriculture | CHEA | 1993-03-16 | 1993-03-16 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%27approbation%20du%20concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%20en%20agriculture%20%28L-CHEA%29.md) | Loi d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture | L-CHEA | 1992-12-12 | 1992-12-12 |
 | [C 1 27.0](C%201%2027.0%20Loi%20d%27approbation%20du%20concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%2C%20L-CHES-SO%29.md) | Loi d'approbation du concordat intercantonal créant une Haute école spécialisée de Suisse occidentale (HES-SO) | L-CHES-SO | 1998-05-16 | 1998-05-16 |
