@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [M 2 15.06](M%202%2015.06%20R%C3%A8glement%20sur%20la%20lutte%20contre%20le%20feu%20bact%C3%A9rien%20%28RLFB%29.md) | Règlement sur la lutte contre le feu bactérien | RLFB | 2002-10-10 | 2002-10-10 |
 | [M 2 25.03](M%202%2025.03%20R%C3%A8glement%20sur%20la%20police%20rurale%20%28RPRur%29.md) | Règlement sur la police rurale | RPRur | 1955-12-30 | 1955-12-30 |
 | [M 2 30](M%202%2030%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27agriculture%20%28LaLAgr%29.md) | Loi d'application de la législation fédérale sur l'agriculture | LaLAgr | 2000-01-01 | 2000-01-01 |
 | [M 2 30.02](M%202%2030.02%20R%C3%A8glement%20d%27application%20des%20ordonnances%20f%C3%A9d%C3%A9rales%20sur%20les%20paiements%20directs%E2%80%A6%20%28RaOPD%29.md) | Règlement d'application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs | RaOPD | 2002-01-17 | 2002-01-17 |
