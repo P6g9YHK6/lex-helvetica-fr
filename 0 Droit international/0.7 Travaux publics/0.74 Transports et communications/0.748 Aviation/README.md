@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.748.127.191.14](0.748.127.191.14%20Accord%20avec%20le%20Royaume%20d%27Afghanistan%20relatif%20aux%20services%20a%C3%A9riens%20%281961%29.md) | Accord du 27 septembre 1961 entre la Confédération suisse et le Royaume d'Afghanistan relatif aux services aériens |  | 1963-08-25 | 1963-08-25 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.191.27](0.748.127.191.27%20Accord%20avec%20l%27Alg%C3%A9rie%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281963%29.md) | Accord du 18 juin 1963 entre la Suisse et l'Algérie relatif aux transports aériens réguliers |  | 1967-06-13 | 1967-06-13 ([RO 1967 1101](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.63](0.748.127.191.63%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Autriche%20%281949%29.md) | Accord du 19 décembre 1949 relatif aux services aériens entre la Suisse et l'Autriche |  | 1949-12-19 | 1949-12-19 ([RO 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.72](0.748.127.191.72%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20Belgique%20%281960%29.md) | Accord du 24 mars 1960 relatif aux services aériens entre la Suisse et la Belgique |  | 1961-11-27 | 1961-11-27 ([RO 1961 1089](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
 | [0.748.127.193.72](0.748.127.193.72%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20la%20Gr%C3%A8ce%20%281948%29.md) | Accord provisoire du 26 mai 1948 relatif aux lignes aériennes entre la Suisse et la Grèce |  | 1948-05-26 | 1948-05-26 ([RO 1949 523](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
