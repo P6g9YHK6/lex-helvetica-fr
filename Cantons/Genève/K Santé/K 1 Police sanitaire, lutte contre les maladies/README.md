@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [K 1 55](K%201%2055%20Loi%20concernant%20la%20constatation%20des%20d%C3%A9c%C3%A8s%20et%20les%20interventions%20sur%20les%20cadavres%20humains.md) | Loi concernant la constatation des décès et les interventions sur les cadavres humains |  | 1996-05-18 | 1996-05-18 |
 | [K 1 60](K%201%2060%20Loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%20et%20de%20tissus.md) | Loi sur les prélèvements et les transplantations d'organes et de tissus |  | 1996-05-18 | 1996-05-18 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20sur%20les%20substances%20dangereuses%20dans%20l%27environnement%20b%C3%A2ti%20%28RSDEB%29.md) | Règlement sur les substances dangereuses dans l'environnement bâti | RSDEB | 1994-04-09 | 1994-04-09 |
+| [K 1 80](K%201%2080%20Loi%20concernant%20les%20rapports%20entre%20membres%20des%20professions%20de%20la%20sant%C3%A9%20et%20patients.md) | Loi concernant les rapports entre membres des professions de la santé et patients |  | 1998-01-01 | 1998-01-01 |
