@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
@@ -14,6 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [172.221.102.1](172.221.102.1%20R%C3%A8glement%20des%20fonctionnaires%202%20%28RF%202%29.md) | Règlement des fonctionnaires 2 du 15 mars 1993 (RF 2) | RF 2 | 1993-04-01 | 2000-01-01 ([RO 2000 259](https://fedlex.data.admin.ch/eli/oc/2000/46)) |
 | [172.221.102.2](172.221.102.2%20R%C3%A8glement%20des%20fonctionnaires%20Swisscom%20%28RFS%29.md) | Règlement des fonctionnaires Swisscom (RFS) du 4 novembre 1998 | RFS | 1998-12-01 | 1998-12-01 ([RO 1999 162](https://fedlex.data.admin.ch/eli/oc/1999/25)) |
 | [172.221.104.0](172.221.104.0%20Ordonnance%20sur%20les%20mesures%20%C3%A0%20prendre%20en%20faveur%20du%20personnel%20en%20cas%20de%20restructurations%20dans%E2%80%A6.md) | Ordonnance du 18 octobre 1995 sur les mesures à prendre en faveur du personnel en cas de restructurations dans l'administration générale de la Confédération |  | 1996-01-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [172.221.104.1](172.221.104.1%20Ordonnance%20sur%20les%20rapports%20de%20service%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux%20et%20chefs%20des%20services%20d%27information%E2%80%A6.md) | Ordonnance du 30 janvier 1991 sur les rapports de service des secrétaires généraux et chefs des services d'information des départements |  | 1991-02-01 | 1999-01-01 ([RO 1999 744](https://fedlex.data.admin.ch/eli/oc/1999/112)) |
