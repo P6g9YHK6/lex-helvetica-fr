@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [410.210.12](410.210.12%20Ordonnance%20sur%20la%20formation%20p%C3%A9dagogique%20des%20candidats%20%C3%A0%20l%E2%80%99enseignement%20dans%20les%20%C3%A9coles%20moyennes.md) | Ordonnance sur la formation pédagogique des candidats à l’enseignement dans les écoles moyennes |  | 1995-08-01 | 1995-08-01 |
 | [410.210.13](410.210.13%20Ordonnance%20instituant%20un%20concours%20d%E2%80%99entr%C3%A9e%20%C3%A0%20l%E2%80%99Institut%20p%C3%A9dagogique.md) | Ordonnance instituant un concours d’entrée à l’Institut pédagogique |  | 1984-01-01 | 1984-01-01 |
 | [410.210.14](410.210.14%20Ordonnance%20concernant%20le%20passage%20de%20ma%C3%AEtres%20primaires%20dans%20l%E2%80%99enseignement%20secondaire%20et%20vice-versa%E2%80%A6.md) | Ordonnance concernant le passage de maîtres primaires dans l’enseignement secondaire et vice-versa et l’accès des maîtresses ACT à l’enseignement des activités manuelles |  | 1992-08-01 | 1992-08-01 |
+| [410.210.16](410.210.16%20Directives%20concernant%20les%20honoraires%2C%20indemnit%C3%A9s%20et%20autres%20prestations%20accord%C3%A9s%20dans%20le%20cadre%E2%80%A6.md) | Directives concernant les honoraires, indemnités et autres prestations accordés dans le cadre des cours de perfectionnement et de formation continue du corps enseignant |  | 1997-01-01 | 1997-01-01 |
 | [410.210.36](410.210.36%20R%C3%A8glement%20concernant%20les%20droits%20d%E2%80%99examens%20pour%20l%E2%80%99obtention%20de%20brevets%20d%E2%80%99enseignement.md) | Règlement concernant les droits d’examens pour l’obtention de brevets d’enseignement |  | 1979-01-01 | 1979-01-01 |
 | [410.251](410.251%20Loi%20sur%20les%20traitements%20des%20membres%20du%20corps%20enseignant.md) | Loi sur les traitements des membres du corps enseignant |  | 1995-01-01 | 1995-01-01 |
 | [410.252.1](410.252.1%20Ordonnance%20fixant%20le%20nombre%20des%20le%C3%A7ons%20obligatoires%20des%20enseignants.md) | Ordonnance fixant le nombre des leçons obligatoires des enseignants |  | 1994-01-01 | 1994-01-01 |

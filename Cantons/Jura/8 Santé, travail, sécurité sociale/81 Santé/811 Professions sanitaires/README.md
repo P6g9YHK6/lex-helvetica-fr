@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [811.121](811.121%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20m%C3%A9decine%20v%C3%A9t%C3%A9rinaire.md) | Ordonnance concernant l’exercice de la médecine vétérinaire |  | 1994-01-01 | 1994-01-01 |
 | [811.131](811.131%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20m%C3%A9decine%20dentaire.md) | Ordonnance concernant l’exercice de la médecine dentaire |  | 1994-01-01 | 1994-01-01 |
 | [811.211](811.211%20Ordonnance%20concernant%20le%20service%20ambulancier.md) | Ordonnance concernant le service ambulancier |  | 1994-01-01 | 1994-01-01 |
+| [811.212](811.212%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20chef%20de%20laboratoire%20d%27analyses%20m%C3%A9dicales.md) | Ordonnance concernant l'exercice de la profession de chef de laboratoire d'analyses médicales |  | 1997-01-01 | 1997-01-01 |
 | [811.213](811.213%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20chiropraticien.md) | Ordonnance concernant l’exercice de la profession de chiropraticien |  | 1995-01-01 | 1995-01-01 |
 | [811.214](811.214%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20di%C3%A9t%C3%A9ticienne.md) | Ordonnance concernant l’exercice de la profession de diététicienne |  | 1995-01-01 | 1995-01-01 |
 | [811.216](811.216%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99ergoth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession d’ergothérapeute |  | 1994-01-01 | 1994-01-01 |
