@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [0.632.290.11](0.632.290.11%20Accord%20de%20compensation%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20au%20titre%20du%20paragraphe%206%E2%80%A6%20%28GATT%29.md) | Accord de compensation du 2 juin 1961 entre la Confédération suisse et la Communauté économique européenne au titre du paragraphe 6 de l'article XXIV de l'accord général sur les tarifs douaniers et le commerce (GATT) |  | 1961-06-02 | 1962-06-26 ([RO 1962 1743](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Accord%20tarifaire%20avec%20la%20Communaut%C3%A9%20%C3%89conomique%20Europ%C3%A9enne%20%281962%29.md) | Accord tarifaire du 26 juin 1962 avec la Communauté Économique Européenne |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Accord%20concernant%20les%20produits%20horlogers%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20ainsi%20que%20ses%E2%80%A6%20%281967%29.md) | Accord du 30 juin 1967 concernant les produits horlogers entre la Confédération suisse et la Communauté économique européenne ainsi que ses États membres |  | 1968-01-01 | 1968-01-01 ([RO 1967 1765](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
+| [0.632.290.16](0.632.290.16%20%C3%89change%20de%20lettres%20avec%20les%20Communaut%C3%A9s%20europ%C3%A9ennes%20concernant%20l%27application%20de%20droits%E2%80%A6%20%281979%29.md) | Échange de lettres des 6/14 septembre 1979 entre la Suisse et les Communautés européennes concernant l'application de droits de monopole à l'importation en Suisse de produits d'appellation d'origine «cognac» et «armagnac» |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.291.361](0.632.291.361%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20r%C3%A9glant%20des%20questions%20douani%C3%A8res%20d%27ordre%20g%C3%A9n%C3%A9ral%20%281958%29.md) | Accord du 21 novembre 1958 entre la Confédération suisse et la République fédérale d'Allemagne réglant des questions douanières d'ordre général |  | 1960-05-01 | 1960-05-01 ([RO 1960 434](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
 | [0.632.291.721](0.632.291.721%20Convention%20tarifaire%20avec%20le%20Benelux%20%281959%29.md) | Convention tarifaire du 21 avril 1959 avec le Benelux |  | 1960-01-01 | 1960-01-01 ([RO 1959 1954](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
 | [0.632.291.722](0.632.291.722%20%C3%89change%20de%20lettres%20concernant%20la%20suppression%20des%20droits%20de%20douane%20%C3%A0%20l%27importation%20au%20Benelux%E2%80%A6%20%281958%29.md) | Échange de lettres du 14 novembre 1958 concernant la suppression des droits de douane à l'importation au Benelux de certaines machines suisses |  | 1960-01-01 | 1960-01-01 ([RO 1959 1966](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
