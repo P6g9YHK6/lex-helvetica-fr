@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [840.11.5](840.11.5%20R%C3%A8glement%20sur%20les%20pr%C3%AAts%20et%20les%20cautionnements%20pour%20les%20logements%20%28RPCLo%29.md) | Règlement sur les prêts et les cautionnements pour les logements | RPCLo | 1997-04-09 | 1997-04-09 |
 | [840.13](840.13%20Loi%20concernant%20l%27ali%C3%A9nation%20d%27appartements%20lou%C3%A9s%20%28LAAL%29.md) | Loi concernant l'aliénation d'appartements loués | LAAL | 1991-07-01 | 1991-07-01 |
 | [840.15](840.15%20Loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28LPPPL%29.md) | Loi sur la préservation et la promotion du parc locatif | LPPPL | 1991-07-01 | 1991-07-01 |
+| [840.15.1](840.15.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28RLPPPL%29.md) | Règlement d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif | RLPPPL | 1998-12-16 | 1998-12-16 |
