@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [781.31](781.31%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99emploi%20de%20v%C3%A9hicules%20%C3%A0%20moteur%20hors%20des%20routes.md) | Arrêté concernant l’emploi de véhicules à moteur hors des routes |  | 1988-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [781.51](781.51%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99assurance%20responsabilit%C3%A9%20civile%20des%20cycles%2C%20des%20cyclomoteurs%20et%20des%20v%C3%A9hicules%E2%80%A6.md) | Arrêté concernant l’assurance responsabilité civile des cycles, des cyclomoteurs et des véhicules qui leur sont assimilés |  | 2000-01-01 | 2000-01-01 |
 | [781.72](781.72%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20moniteur%20de%20conduite%20et%20l%E2%80%99exploitation%20d%E2%80%99%C3%A9coles%E2%80%A6.md) | Arrêté concernant l’exercice de la profession de moniteur de conduite et l’exploitation d’écoles de conduite |  | 2003-01-01 | 2003-01-01 |
+| [781.82](781.82%20Ordonnance%20concernant%20les%20marchandises%20dangereuses%20transport%C3%A9es%20par%20route.md) | Ordonnance concernant les marchandises dangereuses transportées par route |  | 2004-01-01 | 2004-01-01 ([FR 2003_176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3037/pdf_file)) |
