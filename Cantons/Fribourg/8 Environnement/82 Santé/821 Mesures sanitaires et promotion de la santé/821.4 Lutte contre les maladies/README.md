@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [821.41](821.41%20Maladies%20transmissibles/) | Maladies transmissibles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="821.41%20Maladies%20transmissibles/821.41.12%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20fusion%20du%20laboratoire%20de%20l%27h%C3%B4pital%20fribourgeois%20et%20de%20l%27Institut%20cantonal%E2%80%A6.md">821.41.12</a> Arrêté relatif à la fusion du laboratoire de l&#x27;hôpital fribourgeois et de l&#x27;Institut cantonal d&#x27;hygiène et de microbiologie</details> |
-| [821.44](821.44%20Alcoolisme%20et%20autres%20toxicomanies/) | Alcoolisme et autres toxicomanies | <details><summary>1 actes, voir le contenu</summary>📄 <a href="821.44%20Alcoolisme%20et%20autres%20toxicomanies/821.44.1%20Loi%20sur%20la%20lutte%20contre%20l%27alcoolisme.md">821.44.1</a> Loi sur la lutte contre l&#x27;alcoolisme</details> |
+| [821.44](821.44%20Alcoolisme%20et%20autres%20toxicomanies/) | Alcoolisme et autres toxicomanies | <details><summary>2 actes, voir le contenu</summary>📄 <a href="821.44%20Alcoolisme%20et%20autres%20toxicomanies/821.44.1%20Loi%20sur%20la%20lutte%20contre%20l%27alcoolisme.md">821.44.1</a> Loi sur la lutte contre l&#x27;alcoolisme<br>📄 <a href="821.44%20Alcoolisme%20et%20autres%20toxicomanies/821.44.12%20Arr%C3%AAt%C3%A9%20concernant%20la%20pr%C3%A9vention%20de%20l%27alcoolisme%20et%20des%20autres%20toxicomanies.md">821.44.12</a> Arrêté concernant la prévention de l&#x27;alcoolisme et des autres toxicomanies</details> |
