@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [823.1](823.1%20Placement/) | Placement | <details><summary>1 actes, voir le contenu</summary>📄 <a href="823.1%20Placement/823.114%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20en%20mati%C3%A8re%20de%20placement%20et%20de%20statistique%20du%20march%C3%A9%E2%80%A6%20%28O-PLASTA%29%20%281992%29.md">823.114</a> Ordonnance du 14 décembre 1992 sur le système d&#x27;information en matière de placement et de statistique du marché du travail (O-PLASTA)</details> |
+| [823.2](823.2%20Travailleurs%20%C3%A9trangers/) | Travailleurs étrangers | <details><summary>1 actes, voir le contenu</summary>📄 <a href="823.2%20Travailleurs%20%C3%A9trangers/823.21%20Ordonnance%20limitant%20le%20nombre%20des%20%C3%A9trangers%20%28OLE%29.md">823.21</a> Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)</details> |
 
 ## Actes
 
