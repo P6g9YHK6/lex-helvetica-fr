@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [952.0](952.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20banques%20et%20les%20caisses%20d%27%C3%A9pargne%20%28Loi%20sur%20les%20banques%2C%20LB%29.md) | Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB) | LB | 1935-03-01 | 2004-07-01 ([RO 2004 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)) |
+| [952.0](952.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20banques%20et%20les%20caisses%20d%27%C3%A9pargne%20%28Loi%20sur%20les%20banques%2C%20LB%29.md) | Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB) | LB | 1935-03-01 | 2005-01-01 ([RO 2004 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)) |
 | [952.02](952.02%20Ordonnance%20sur%20les%20banques%20et%20les%20caisses%20d%27%C3%A9pargne%20%28Ordonnance%20sur%20les%20banques%2C%20OB%29.md) | Ordonnance du 17 mai 1972 sur les banques et les caisses d'épargne (Ordonnance sur les banques, OB) | OB | 1972-07-01 | 2004-07-01 ([RO 2004 2777](https://fedlex.data.admin.ch/eli/oc/2004/341)) |
 | [952.721](952.721%20R%C3%A8glement%20de%20la%20Commission%20f%C3%A9d%C3%A9rale%20des%20banques%20%28R-CFB%29.md) | Règlement du 20 novembre 1997 de la Commission fédérale des banques (R-CFB) | R-CFB | 1998-01-01 | 2003-07-01 ([RO 2003 2223](https://fedlex.data.admin.ch/eli/oc/2003/329)) |
