@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [0.672.959.82](0.672.959.82%20Convention%20avec%20le%20Royaume%20de%20Norv%C3%A8ge%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20dans%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Convention du 7 décembre 1956 entre la Confédération suisse et le Royaume de Norvège en vue d'éviter les doubles impositions dans le domaine des impôts sur les successions (avec prot. fin.) |  | 1957-07-03 | 1957-07-03 ([RO 1957 713](https://fedlex.data.admin.ch/eli/oc/1957/707_713_733)) |
 | [0.672.963.62](0.672.963.62%20Convention%20avec%20le%20Royaume%20des%20Pays-Bas%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20dans%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Convention du 12 novembre 1951 entre la Confédération suisse et le Royaume des Pays-Bas en vue d'éviter les doubles impositions dans le domaine des impôts sur les successions (avec prot. fin.) |  | 1952-01-09 | 1952-01-09 ([RO 1952 177](https://fedlex.data.admin.ch/eli/oc/1952/177_177_181)) |
 | [0.672.964.95](0.672.964.95%20%C3%89change%20de%20notes%20avec%20la%20Pologne%20concernant%20l%27imposition%20des%20entreprises%20de%20navigation%20maritime%E2%80%A6%20%281961%29.md) | Échange de notes du 13 juin 1961 entre la Suisse et la Pologne concernant l'imposition des entreprises de navigation maritime et aérienne |  | 1961-06-13 | 1961-06-13 ([RO 1961 570](https://fedlex.data.admin.ch/eli/oc/1961/564_570_586)) |
+| [0.672.975.41](0.672.975.41%20Convention%20avec%20Trinit%C3%A9-et-Tobago%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%20d%27imp%C3%B4ts%E2%80%A6%20%281973%29.md) | Convention du 1<sup>er</sup> février 1973 entre la Suisse et Trinité-et-Tobago en vue d'éviter les doubles impositions en matière d'impôts sur le revenu |  | 1974-03-20 | 1974-03-20 ([RO 1974 922](https://fedlex.data.admin.ch/eli/oc/1974/921_922_922)) |
