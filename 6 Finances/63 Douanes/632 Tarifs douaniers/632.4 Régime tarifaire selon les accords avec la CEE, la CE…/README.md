@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [632.411.3](632.411.3%20Ordonnance%20sur%20l%27%C3%A9tablissement%20des%20preuves%20d%27origine.md) | Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine |  | 1997-07-01 | 2002-05-01 ([RO 2002 740](https://fedlex.data.admin.ch/eli/oc/2002/142)) |
+| [632.411.3](632.411.3%20Ordonnance%20sur%20l%27%C3%A9tablissement%20des%20preuves%20d%27origine.md) | Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine |  | 1997-07-01 | 2003-01-01 ([RO 2003 1594](https://fedlex.data.admin.ch/eli/oc/2003/246)) |
 | [632.421.0](632.421.0%20Ordonnance%20sur%20les%20droits%20de%20douane%20applicables%20aux%20marchandises%20dans%E2%80%A6%20%28Ordonnance%20sur%20le%20libre-%C3%A9change%29.md) | Ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l'AELE et la CE (Ordonnance sur le libre-échange) |  | 2002-06-01 | 2002-06-01 ([RO 2002 1158](https://fedlex.data.admin.ch/eli/oc/2002/192)) |
