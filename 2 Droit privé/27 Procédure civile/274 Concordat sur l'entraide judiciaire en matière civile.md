@@ -2,8 +2,8 @@
 sr: "274"
 title: "Concordat des 26 avril, 8/9 novembre 1974 sur l'entraide judiciaire en matière civile "
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1_1_1"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1976/1_1_1/19860101/fr"
-version_date: "1986-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1976/1_1_1/20030101/fr"
+version_date: "2003-01-01"
 type: "Conventions entre la Confédération et les cantons"
 adopted: "1974-04-26"
 in_force_since: "1975-04-15"
@@ -20,7 +20,7 @@ adopté par la Conférence des chefs des départements cantonaux de justice et p
 
 approuvé par le Conseil fédéral le 15 avril 1975
 
-(Etat le 27 mai 2003)
+(Etat le 12 août 2003)
 
 [^preface-1]: RO 1976 1
 
@@ -207,7 +207,7 @@ Fribourg
 
 1\) Présidents des tribunaux d’arrondissement
 
-2\) a) Direction de la justice
+2\) a) Service de la justice[^art_11entr-4]
 
 b) Tribunal cantonal
 
@@ -239,7 +239,7 @@ b) Gerichtspräsident
 
 Bâle-Campagne
 
-1\) a) Bezirksgerichtspräsident[^art_11entr-4]
+1\) a) Bezirksgerichtspräsident[^art_11entr-5]
 
 b) Bezirksgerichtspräsident
 
@@ -249,7 +249,7 @@ b) Obergericht
 
 3\) Obergericht
 
-Schaffhouse[^art_11entr-5]
+Schaffhouse[^art_11entr-6]
 
 1\) a) Gerichtskanzlei erster Instanz
 
@@ -273,7 +273,7 @@ b) Kantonsgerichtspräsident
 
 3\) Kantonsgerichtspräsident
 
-Appenzell Rh.-Int.[^art_11entr-6]
+Appenzell Rh.-Int.[^art_11entr-7]
 
 1\) a) Bezirksgerichtspräsident
 
@@ -291,13 +291,13 @@ Saint-Gall
 
 b) Bezirksgerichtspräsident
 
-2\) a) Kantongerichtspräsident[^art_11entr-7]
+2\) a) Kantongerichtspräsident[^art_11entr-8]
 
-b) Kantongerichtspräsident[^art_11entr-8]
+b) Kantongerichtspräsident[^art_11entr-9]
 
 3\) Kantonsgerichtspräsident
 
-Grisons[^art_11entr-9]
+Grisons[^art_11entr-10]
 
 1\) a) Bezirksgerichtspräsident
 
@@ -309,7 +309,7 @@ b) Kantonsgerichtspräsident
 
 3\) Kantonsgerichtspräsident
 
-Argovie[^art_11entr-10]
+Argovie[^art_11entr-11]
 
 1\) a) Gerichtspräsident
 
@@ -321,7 +321,7 @@ b) Obergericht
 
 3\) Gerichtspräsident
 
-Thurgovie[^art_11entr-11]
+Thurgovie[^art_11entr-12]
 
 1\) a) Bezirksgerichtspräsidenten
 
@@ -383,7 +383,7 @@ b Tribunal de première instance
 
 3\) Département de justice et police
 
-Jura[^art_11entr-12]
+Jura[^art_11entr-13]
 
 1\) Les présidents des tribunaux de districts
 
@@ -395,66 +395,67 @@ Sont parties au concordat les cantons suivants:
 
 |  | depuis le |
 |---|---|
-| Zurich | 6 juin 1977[^art_11entr-13] |
-| Berne | 15 janvier 1991[^art_11entr-14] |
-| Lucerne | 9 janvier 1979[^art_11entr-15] |
-| Uri | 3 avril 1979[^art_11entr-16] |
-| Schwyz | 12 avril 1976[^art_11entr-17] |
-| Unterwald-le-Haut | 12 avril 1976[^art_11entr-18] |
-| Unterwald-le-Bas | 16 février 1976[^art_11entr-19] |
-| Glaris | 12 décembre 1977[^art_11entr-20] |
-| Zoug | 4 août 1981[^art_11entr-21] |
-| Fribourg | 2 février 1976[^art_11entr-22] |
-| Soleure | 27 décembre 1976[^art_11entr-23] |
-| Bâle-Ville | 31 mai 1976[^art_11entr-24] |
-| Bâle-Campagne | 6 juin 1977[^art_11entr-25] |
-| Schaffhouse | 6 février 1979[^art_11entr-26] |
+| Zurich | 6 juin 1977[^art_11entr-14] |
+| Berne | 15 janvier 1991[^art_11entr-15] |
+| Lucerne | 9 janvier 1979[^art_11entr-16] |
+| Uri | 3 avril 1979[^art_11entr-17] |
+| Schwyz | 12 avril 1976[^art_11entr-18] |
+| Unterwald-le-Haut | 12 avril 1976[^art_11entr-19] |
+| Unterwald-le-Bas | 16 février 1976[^art_11entr-20] |
+| Glaris | 12 décembre 1977[^art_11entr-21] |
+| Zoug | 4 août 1981[^art_11entr-22] |
+| Fribourg | 2 février 1976[^art_11entr-23] |
+| Soleure | 27 décembre 1976[^art_11entr-24] |
+| Bâle-Ville | 31 mai 1976[^art_11entr-25] |
+| Bâle-Campagne | 6 juin 1977[^art_11entr-26] |
+| Schaffhouse | 6 février 1979[^art_11entr-27] |
 | Appenzell Rh.-Ext. | 12 janvier 1976 |
-| Appenzell Rh.-Int. | 25 octobre 1976[^art_11entr-27] |
-| Saint-Gall | 21 novembre 1977[^art_11entr-28] |
-| Grisons | 18 juillet 1978[^art_11entr-29] |
-| Argovie | 1er janvier 1988[^art_11entr-30] |
-| Thurgovie | 31 janvier 1989[^art_11entr-31] |
-| Tessin | 12 juin 1990[^art_11entr-32] |
+| Appenzell Rh.-Int. | 25 octobre 1976[^art_11entr-28] |
+| Saint-Gall | 21 novembre 1977[^art_11entr-29] |
+| Grisons | 18 juillet 1978[^art_11entr-30] |
+| Argovie | 1er janvier 1988[^art_11entr-31] |
+| Thurgovie | 31 janvier 1989[^art_11entr-32] |
+| Tessin | 12 juin 1990[^art_11entr-33] |
 | Vaud | 12 janvier 1976 |
-| Valais | 6 juin 1977[^art_11entr-33] |
-| Neuchâtel | 15 mars 1976[^art_11entr-34] |
-| Genève | 23 février 1976[^art_11entr-35] |
-| Jura | 6 mars 1979[^art_11entr-36] |
+| Valais | 6 juin 1977[^art_11entr-34] |
+| Neuchâtel | 15 mars 1976[^art_11entr-35] |
+| Genève | 23 février 1976[^art_11entr-36] |
+| Jura | 6 mars 1979[^art_11entr-37] |
 
 [^art_11entr-1]: RO 1979 8
 [^art_11entr-2]: RO 1977 2139
 [^art_11entr-3]: RO 1977 2139
-[^art_11entr-4]: RO 1977 861
-[^art_11entr-5]: RO 1979 172
-[^art_11entr-6]: RO 1976 2033
-[^art_11entr-7]: RO 1977 1957
+[^art_11entr-4]: RO 2003 2459
+[^art_11entr-5]: RO 1977 861
+[^art_11entr-6]: RO 1979 172
+[^art_11entr-7]: RO 1976 2033
 [^art_11entr-8]: RO 1977 1957
-[^art_11entr-9]: RO 2003 1193
-[^art_11entr-10]: RO 1988 46
-[^art_11entr-11]: RO 1989 170
-[^art_11entr-12]: RO 1979 253
-[^art_11entr-13]: RO 1977 861
-[^art_11entr-14]: RO 1991 4
-[^art_11entr-15]: RO 1979 8
-[^art_11entr-16]: RO 1979 446
-[^art_11entr-17]: RO 1976 827
+[^art_11entr-9]: RO 1977 1957
+[^art_11entr-10]: RO 2003 1193
+[^art_11entr-11]: RO 1988 46
+[^art_11entr-12]: RO 1989 170
+[^art_11entr-13]: RO 1979 253
+[^art_11entr-14]: RO 1977 861
+[^art_11entr-15]: RO 1991 4
+[^art_11entr-16]: RO 1979 8
+[^art_11entr-17]: RO 1979 446
 [^art_11entr-18]: RO 1976 827
-[^art_11entr-19]: RO 1976 201
-[^art_11entr-20]: RO 1977 2139
-[^art_11entr-21]: RO 1981 982
-[^art_11entr-22]: RO 1976 113
-[^art_11entr-23]: RO 1976 2788
-[^art_11entr-24]: RO 1976 1165
-[^art_11entr-25]: RO 1977 861
-[^art_11entr-26]: RO 1979 172
-[^art_11entr-27]: RO 1976 2033
-[^art_11entr-28]: RO 1977 1957
-[^art_11entr-29]: RO 1978 1032
-[^art_11entr-30]: RO 1988 46
-[^art_11entr-31]: RO 1989 170
-[^art_11entr-32]: RO 1990 866
-[^art_11entr-33]: RO 1977 861
-[^art_11entr-34]: RO 1976 616
-[^art_11entr-35]: RO 1976 231
-[^art_11entr-36]: RO 1979 253
+[^art_11entr-19]: RO 1976 827
+[^art_11entr-20]: RO 1976 201
+[^art_11entr-21]: RO 1977 2139
+[^art_11entr-22]: RO 1981 982
+[^art_11entr-23]: RO 1976 113
+[^art_11entr-24]: RO 1976 2788
+[^art_11entr-25]: RO 1976 1165
+[^art_11entr-26]: RO 1977 861
+[^art_11entr-27]: RO 1979 172
+[^art_11entr-28]: RO 1976 2033
+[^art_11entr-29]: RO 1977 1957
+[^art_11entr-30]: RO 1978 1032
+[^art_11entr-31]: RO 1988 46
+[^art_11entr-32]: RO 1989 170
+[^art_11entr-33]: RO 1990 866
+[^art_11entr-34]: RO 1977 861
+[^art_11entr-35]: RO 1976 616
+[^art_11entr-36]: RO 1976 231
+[^art_11entr-37]: RO 1979 253
