@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Domaines
 
@@ -24,6 +24,7 @@
 | [0.142.111.631.8](0.142.111.631.8%20D%C3%A9claration%20avec%20l%27Autriche%20concernant%20le%20droit%20de%20refoulement%20r%C3%A9ciproque%20sur%20la%20ligne%20de%20chemin%E2%80%A6%20%281911%29.md) | Déclaration du 15 mars 1911 entre la Suisse et l'Autriche concernant le droit de refoulement réciproque sur la ligne de chemin de fer St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([RO 27 123](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.636](0.142.111.636%20Convention%20provisoire%20avec%20la%20R%C3%A9publique%20d%27Autriche%20concernant%20l%27activit%C3%A9%20professionnelle%E2%80%A6%20%281947%29.md) | Convention provisoire du 30 avril 1947 entre la Confédération suisse et la République d'Autriche concernant l'activité professionnelle des voyageurs de commerce et le traitement en douane des échantillons de marchandises |  | 1948-02-25 | 1948-02-25 ([RO 1948 204](https://fedlex.data.admin.ch/eli/oc/1948/216_204_178)) |
 | [0.142.111.638](0.142.111.638%20Accord%20avec%20le%20Gouvernement%20f%C3%A9d%C3%A9ral%20autrichien%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%E2%80%A6%20%281950%29.md) | Accord du 14 septembre 1950 entre le Conseil fédéral suisse et le Gouvernement fédéral autrichien sur la suppression réciproque de l'obligation du visa |  | 1950-09-14 | 1950-09-14 ([RO 1951 642](https://fedlex.data.admin.ch/eli/oc/1951/644_642_660)) |
+| [0.142.111.638.1](0.142.111.638.1%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20des%20mesures%20sp%C3%A9ciales%20en%20rapport%20avec%20la%20suppression%E2%80%A6%20%281950%29.md) | Accord du 14 septembre 1950 entre la Confédération suisse et la République d'Autriche sur des mesures spéciales en rapport avec la suppression de l'obligation du visa |  | 1951-05-04 | 1951-05-04 ([RO 1951 643](https://fedlex.data.admin.ch/eli/oc/1951/645_643_662)) |
 | [0.142.111.721](0.142.111.721%20Trait%C3%A9%20d%27%C3%A9tablissement%20avec%20la%20Belgique%20%281887%29.md) | Traité d'établissement du 4 juin 1887 entre la Suisse et la Belgique |  | 1888-06-07 | 1888-06-07 ([RO 10 540](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.111.722](0.142.111.722%20Convention%20avec%20la%20Belgique%20pour%20r%C3%A9gler%20la%20situation%20de%20la%20Suisse%20au%20Congo%20belge%20%281923%29.md) | Convention du 16 février 1923 entre la Suisse et la Belgique pour régler la situation de la Suisse au Congo belge |  | 1923-09-20 | 1923-09-20 ([RO 39 316](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.111.723](0.142.111.723%20%C3%89change%20de%20lettres%20avec%20la%20Belgique%20relatif%20%C3%A0%20l%27autorisation%20d%27%C3%A9tablissement%20accord%C3%A9e%E2%80%A6%20%281935%29.md) | Échange de lettres du 30 mars 1935 entre la Suisse et la Belgique relatif à l'autorisation d'établissement accordée aux ressortissants des deux États ayant cinq années de résidence régulière et ininterrompue sur le territoire de l'autre État |  | 1935-03-30 | 1935-03-30 ([RO 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
