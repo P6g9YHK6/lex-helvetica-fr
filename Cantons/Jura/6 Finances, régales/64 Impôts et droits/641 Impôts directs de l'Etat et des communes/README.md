@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -20,11 +20,14 @@
 | [641.312.21](641.312.21%20Ordonnance%20concernant%20l%E2%80%99%C3%A9valuation%20de%20la%20d%C3%A9pense%20pour%20l%E2%80%99imposition%20%C3%A0%20forfait%20de%20contribuables%E2%80%A6.md) | Ordonnance concernant l’évaluation de la dépense pour l’imposition à forfait de contribuables étrangers |  | 1979-01-01 | 1979-01-01 |
 | [641.312.51](641.312.51%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9duction%20des%20frais%20d%27entretien%20d%27immeubles.md) | Ordonnance relative à la déduction des frais d'entretien d'immeubles |  | 2001-01-01 | 2001-01-01 |
 | [641.312.56](641.312.56%20Ordonnance%20relative%20%C3%A0%20l%27%C3%A9valuation%20des%20frais%20professionnels%20li%C3%A9s%20%C3%A0%20une%20activit%C3%A9%20lucrative%20d%C3%A9pendante.md) | Ordonnance relative à l'évaluation des frais professionnels liés à une activité lucrative dépendante |  | 2001-01-01 | 2001-01-01 |
+| [641.312.561](641.312.561%20Directives%20concernant%20l%27assujettissement%20des%20gains%20accessoires%20de%20caract%C3%A8re%20politique%20et%20autres.md) | Directives concernant l'assujettissement des gains accessoires de caractère politique et autres |  | 2002-01-01 | 2002-01-01 |
+| [641.312.57](641.312.57%20Directives%20relatives%20%C3%A0%20l%27%C3%A9tendue%20des%20amortissements%20autoris%C3%A9s.md) | Directives relatives à l'étendue des amortissements autorisés |  | 2002-01-01 | 2002-01-01 |
 | [641.41](641.41%20D%C3%A9cret%20concernant%20le%20partage%20de%20l%27imp%C3%B4t%20entre%20les%20communes%20jurassiennes.md) | Décret concernant le partage de l'impôt entre les communes jurassiennes |  | 2001-01-01 | 2001-01-01 |
 | [641.416](641.416%20D%C3%A9cret%20fixant%20le%20tarif%20des%20%C3%A9moluments%20pour%20l%E2%80%99%C3%A9tablissement%20de%20plans%20de%20r%C3%A9partition%20des%20imp%C3%B4ts%E2%80%A6.md) | Décret fixant le tarif des émoluments pour l’établissement de plans de répartition des impôts municipaux |  | 1989-01-01 | 1989-01-01 |
 | [641.541.1](641.541.1%20D%C3%A9cret%20concernant%20la%20r%C3%A9partition%20des%20valeurs%20officielles%20de%20forces%20hydrauliques%20entre%20les%20communes%E2%80%A6.md) | Décret concernant la répartition des valeurs officielles de forces hydrauliques entre les communes intéressées |  | 1979-01-01 | 1979-01-01 |
 | [641.543.100](641.543.100%20Ordonnance%20r%C3%A9glant%20les%20modalit%C3%A9s%20de%20la%20r%C3%A9vision%20g%C3%A9n%C3%A9rale%20des%20valeurs%20officielles%20d%27immeubles%E2%80%A6.md) | Ordonnance réglant les modalités de la révision générale des valeurs officielles d'immeubles et de forces hydrauliques |  | 1994-10-01 | 1994-10-01 |
 | [641.543.101](641.543.101%20Arr%C3%AAt%C3%A9%20fixant%20l%27entr%C3%A9e%20en%20vigueur%20des%20nouvelles%20valeurs%20locatives%20des%20immeubles.md) | Arrêté fixant l'entrée en vigueur des nouvelles valeurs locatives des immeubles |  | 1996-02-14 | 1996-02-14 |
+| [641.543.102](641.543.102%20Arr%C3%AAt%C3%A9%20fixant%20l%27entr%C3%A9e%20en%20vigueur%20des%20nouvelles%20valeurs%20locatives%20des%20immeubles%20agricoles.md) | Arrêté fixant l'entrée en vigueur des nouvelles valeurs locatives des immeubles agricoles |  | 2002-01-01 | 2002-01-01 |
 | [641.543.111](641.543.111%20Arr%C3%AAt%C3%A9%20concernant%20le%20principe%20et%20les%20modalit%C3%A9s%20de%20la%20r%C3%A9vision%20lin%C3%A9aire%20des%20valeurs%20officielles.md) | Arrêté concernant le principe et les modalités de la révision linéaire des valeurs officielles |  | 2001-12-21 | 2001-12-21 |
 | [641.543.12](641.543.12%20Ordonnance%20concernant%20la%20contribution%20de%20l%27Etat%20aux%20frais%20de%20la%20revision%20g%C3%A9n%C3%A9rale%20des%20valeurs%E2%80%A6.md) | Ordonnance concernant la contribution de l'Etat aux frais de la revision générale des valeurs officielles d'immeubles et de forces hydrauliques, ainsi qu'aux frais relatifs aux rectifications et aux nouvelles estimations |  | 1997-06-24 | 1997-06-24 |
 | [641.611](641.611%20D%C3%A9cret%20concernant%20la%20Commission%20cantonale%20des%20recours%20en%20mati%C3%A8re%20d%27imp%C3%B4ts.md) | Décret concernant la Commission cantonale des recours en matière d'impôts |  | 2001-01-01 | 2001-01-01 |
