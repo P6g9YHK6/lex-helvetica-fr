@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [41](41%20%C3%89glise/) | Église | <details><summary>14 actes, voir le contenu</summary>📂 <a href="41%20%C3%89glise/410%20Organisation/">410</a> Organisation (7)<br>📂 <a href="41%20%C3%89glise/411%20Paroisses/">411</a> Paroisses (4)<br>📂 <a href="41%20%C3%89glise/412%20Minist%C3%A8res%20religieux/">412</a> Ministères religieux (1)<br>📂 <a href="41%20%C3%89glise/414%20Eccl%C3%A9siastiques/">414</a> Ecclésiastiques (2)</details> |
 | [42](42%20Culture/) | Culture | <details><summary>1 actes, voir le contenu</summary>📂 <a href="42%20Culture/421%20Documentation/">421</a> Documentation (1)</details> |
-| [43](43%20%C3%89ducation%20et%20sciences/) | Éducation et sciences | <details><summary>4 actes, voir le contenu</summary>📂 <a href="43%20%C3%89ducation%20et%20sciences/433%20%C3%89cole%20moyenne%2C%20%C3%A9cole%20de%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%2C%20%C3%A9cole%20du%20degr%C3%A9%E2%80%A6/">433</a> École moyenne, école de maturité spécialisée, école du degré diplôme (1)<br>📂 <a href="43%20%C3%89ducation%20et%20sciences/438%20Subventions%20de%20l%27%C3%89tat%2C%20subsides%20de%20formation%20et%20fondations/">438</a> Subventions de l&#x27;État, subsides de formation et fondations (3)</details> |
+| [43](43%20%C3%89ducation%20et%20sciences/) | Éducation et sciences | <details><summary>5 actes, voir le contenu</summary>📂 <a href="43%20%C3%89ducation%20et%20sciences/433%20%C3%89cole%20moyenne%2C%20%C3%A9cole%20de%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%2C%20%C3%A9cole%20du%20degr%C3%A9%E2%80%A6/">433</a> École moyenne, école de maturité spécialisée, école du degré diplôme (1)<br>📂 <a href="43%20%C3%89ducation%20et%20sciences/438%20Subventions%20de%20l%27%C3%89tat%2C%20subsides%20de%20formation%20et%20fondations/">438</a> Subventions de l&#x27;État, subsides de formation et fondations (3)<br>📂 <a href="43%20%C3%89ducation%20et%20sciences/439%20Conventions%20intercantonales/">439</a> Conventions intercantonales (1)</details> |
