@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
+![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
 
 ## Domaines
 
@@ -15,6 +15,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [821.100.02](821.100.02%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20d%27application%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28LILAMal%29.md) | Arrêté approuvant la convention d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal) |  | 1997-12-17 | 1997-12-17 |
+| [821.102.10](821.102.10%20Arr%C3%AAt%C3%A9%20fixant%20le%20contr%C3%B4le%20de%20l%27affiliation%20et%20le%20droit%20%C3%A0%20la%20r%C3%A9duction%20des%20subsides%20des%20assur%C3%A9s%E2%80%A6.md) | Arrêté fixant le contrôle de l'affiliation et le droit à la réduction des subsides des assurés résidant dans un Etat membre de la Communauté européenne, en Islande ou en Norvège |  | 2002-06-01 | 2002-06-01 |
 | [821.106](821.106%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20relative%20au%20rel%C3%A8vement%20des%20limites%20de%20revenu%20introduit%E2%80%A6.md) | Arrêté d'application de l'ordonnance fédérale relative au relèvement des limites de revenu introduit dans la LAMal |  | 1997-01-01 | 1997-01-01 |
 | [821.130](821.130%20Arr%C3%AAt%C3%A9%20approuvant%20la%20r%C3%A8gle%20d%27interpr%C3%A9tation%20No%201%20de%20la%20convention%20tarifaire%20suisse%20entre%20le%20CAMS%E2%80%A6.md) | Arrêté approuvant la règle d'interprétation No 1 de la convention tarifaire suisse entre le CAMS et l'ASI concernant les prestations de soins ambulatoires et à domicile |  | 1998-01-01 | 1998-01-01 |
 | [821.140](821.140%20Arr%C3%AAt%C3%A9%20approuvant%20le%20contrat-cadre%20relatif%20%C3%A0%20l%27application%20de%20la%20m%C3%A9thode%20PLAISIR.md) | Arrêté approuvant le contrat-cadre relatif à l'application de la méthode PLAISIR |  | 1999-02-01 | 1999-02-01 |
