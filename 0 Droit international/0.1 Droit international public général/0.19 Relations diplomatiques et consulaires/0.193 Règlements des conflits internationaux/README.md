@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [0.193.412.63](0.193.412.63%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20la%20Colombie%20%281927%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 20 août 1927 entre la Suisse et la Colombie |  | 1930-12-29 | 1930-12-29 ([RO 47 2](https://fedlex.data.admin.ch/eli/oc/47/2_2_2)) |
 | [0.193.412.85](0.193.412.85%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20Costa%20Rica%20%281965%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 15 janvier 1965 entre la Suisse et Costa Rica |  | 1967-09-08 | 1967-09-08 ([RO 1966 1591](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.412.89](0.193.412.89%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20la%20C%C3%B4te-d%27Ivoire%20%281962%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 22 octobre 1962 entre la Suisse et la Côte-d'Ivoire |  | 1968-03-20 | 1968-03-20 ([RO 1966 1591](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
+| [0.193.412.91](0.193.412.91%20Trait%C3%A9%20de%20conciliation%20et%20d%27arbitrage%20avec%20la%20R%C3%A9publique%20de%20Croatie%20%281995%29.md) | Traité de conciliation et d'arbitrage du 23 mai 1995 entre la Confédération suisse et la République de Croatie |  | 2002-06-13 | 2002-06-13 ([RO 2002 3735](https://fedlex.data.admin.ch/eli/oc/2002/583)) |
 | [0.193.413.14](0.193.413.14%20Trait%C3%A9%20de%20conciliation%20avec%20le%20Danemark%20%281924%29.md) | Traité de conciliation du 6 juin 1924 entre la Suisse et le Danemark |  | 1925-05-18 | 1925-05-18 ([RO 41 304](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Espagne%20%281926%29.md) | Traité de conciliation et de règlement judiciaire du 20 avril 1926 entre la Suisse et l'Espagne |  | 1927-01-29 | 1927-01-29 ([RO 43 61](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
 | [0.193.413.36](0.193.413.36%20Trait%C3%A9%20d%27arbitrage%20et%20de%20conciliation%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281931%29.md) | Traité d'arbitrage et de conciliation du 16 février 1931 entre la Suisse et les États-Unis d'Amérique |  | 1932-05-23 | 1932-05-23 ([RO 48 298](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
