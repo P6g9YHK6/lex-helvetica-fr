@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [741.108](741.108%20Arr%C3%AAt%C3%A9%20concernant%20les%20restrictions%20%C3%A0%20la%20circulation%20des%20v%C3%A9hicules%20%C3%A0%20moteur%20sur%20certaines%20routes%E2%80%A6.md) | Arrêté concernant les restrictions à la circulation des véhicules à moteur sur certaines routes et chemins du canton |  | 1991-03-29 | 1991-03-29 |
 | [741.109](741.109%20Arr%C3%AAt%C3%A9%20concernant%20les%20restrictions%20de%20la%20circulation%20des%20v%C3%A9hicules%20%C3%A0%20moteur%20sur%20la%20route%20T%C3%A4sch%20%E2%80%A6.md) | Arrêté concernant les restrictions de la circulation des véhicules à moteur sur la route Täsch - Zermatt |  | 1983-03-30 | 1983-03-30 ([VS 2020-055](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/872/pdf_file)) |
 | [741.110](741.110%20R%C3%A8glement%20sur%20les%20pistes%20de%20karting%2C%20de%20motocross%20et%20autres%20pistes%20similaires.md) | Règlement sur les pistes de karting, de motocross et autres pistes similaires |  | 1999-07-01 | 1999-07-01 |
+| [741.111](741.111%20R%C3%A8glement%20sur%20l%27utilisation%20des%20v%C3%A9hicules%20%C3%A0%20chenilles.md) | Règlement sur l'utilisation des véhicules à chenilles |  | 2003-02-01 | 2003-02-01 |
