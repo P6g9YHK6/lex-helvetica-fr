@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [704](704%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%20de%20randonn%C3%A9e%20p%C3%A9destre%20%28LCPR%29.md) | Loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre (LCPR) | LCPR | 1987-01-01 | 1996-02-01 ([RO 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
+| [704.1](704.1%20Ordonnance%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%20de%20randonn%C3%A9e%20p%C3%A9destre%20%28OCPR%29.md) | Ordonnance du 26 novembre 1986 sur les chemins pour piétons et les chemins de randonnée pédestre (OCPR) | OCPR | 1987-01-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [704.5](704.5%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9signation%20des%20organisations%20sp%C3%A9cialis%C3%A9es%20pour%20les%20chemins%20pour%20pi%C3%A9tons%E2%80%A6.md) | Ordonnance du 16 avril 1993 relative à la désignation des organisations spécialisées pour les chemins pour piétons et les chemins de randonnée pédestre habilitées à recourir |  | 1993-07-01 | 1993-07-01 ([RO 1993 1702](https://fedlex.data.admin.ch/eli/oc/1993/1702_1702_1702)) |
