@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [916.115](916.115%20LOI%20sur%20l%27arboriculture%20fruiti%C3%A8re%20%28LARF%29.md) | LOI sur l'arboriculture fruitière | LARF | 1965-01-01 | 1965-01-01 |
+| [916.115.3](916.115.3%20R%C3%88GLEMENT%20de%20la%20Station%20cantonale%20d%27arboriculture%20%28RSCA%29.md) | RÈGLEMENT de la Station cantonale d'arboriculture | RSCA | 1965-07-30 | 1965-07-30 |
