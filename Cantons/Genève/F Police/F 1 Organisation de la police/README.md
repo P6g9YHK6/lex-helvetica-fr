@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [F 1 05.09](F%201%2005.09%20R%C3%A8glement%20fixant%20les%20cong%C3%A9s%20annuels%20des%20fonctionnaires%20de%20police%20%28RCAFP%29.md) | Règlement fixant les congés annuels des fonctionnaires de police | RCAFP | 1988-06-09 | 1988-06-09 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 1976-01-01 |
 | [F 1 05.27](F%201%2005.27%20R%C3%A8glement%20relatif%20aux%20accidents%20de%20service%20des%20fonctionnaires%20du%20corps%20de%20police%E2%80%A6%20%28RASPP%29.md) | Règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison | RASPP | 1983-01-01 | 1983-01-01 |
+| [F 1 10](F%201%2010%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande%20%28CCPSR%29.md) | Concordat réglant la coopération en matière de police en Suisse romande | CCPSR | 1993-08-11 | 1993-08-11 |
 | [F 1 15](F%201%2015%20Convention%20relative%20aux%20transports%20de%20police%20%28CTPol%29.md) | Convention relative aux transports de police | CTPol | 1965-03-23 | 1965-03-23 |
 | [F 1 15.0](F%201%2015.0%20Loi%20approuvant%20la%20convention%20relative%20aux%20transports%20de%20police%20%28L-CTPol%29.md) | Loi approuvant la convention relative aux transports de police | L-CTPol | 1960-05-06 | 1960-05-06 |
 | [F 1 20](F%201%2020%20Convention%20sur%20les%20frais%20d%E2%80%99interventions%20de%20police%20extracantonales%20selon%20l%E2%80%99article%2016%E2%80%A6%20%28CFIP%29.md) | Convention sur les frais d’interventions de police extracantonales selon l’article 16 de la Constitution fédérale | CFIP | 1980-06-10 | 1980-06-10 |
