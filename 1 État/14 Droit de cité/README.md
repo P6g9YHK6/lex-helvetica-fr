@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [141](141%20Droit%20de%20cit%C3%A9%20suisse/) | Droit de cité suisse | <details><summary>1 actes, voir le contenu</summary>📄 <a href="141%20Droit%20de%20cit%C3%A9%20suisse/141.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27acquisition%20et%20la%20perte%20de%20la%20nationalit%C3%A9%20suisse%20%28Loi%20sur%20la%20nationalit%C3%A9%2C%20LN%29.md">141.0</a> Loi fédérale du 29 septembre 1952 sur l&#x27;acquisition et la perte de la  nationalité suisse (Loi sur la nationalité, LN)</details> |
-| [142](142%20Migration/) | Migration | <details><summary>13 actes, voir le contenu</summary>📂 <a href="142%20Migration/142.2%20%C3%89trangers/">142.2</a> Étrangers (6)<br>📂 <a href="142%20Migration/142.3%20R%C3%A9fugi%C3%A9s/">142.3</a> Réfugiés (7)</details> |
+| [142](142%20Migration/) | Migration | <details><summary>14 actes, voir le contenu</summary>📂 <a href="142%20Migration/142.2%20%C3%89trangers/">142.2</a> Étrangers (7)<br>📂 <a href="142%20Migration/142.3%20R%C3%A9fugi%C3%A9s/">142.3</a> Réfugiés (7)</details> |
 | [143](143%20Documents%20d%27identit%C3%A9/) | Documents d'identité | <details><summary>2 actes, voir le contenu</summary>📄 <a href="143%20Documents%20d%27identit%C3%A9/143.12%20Ordonnance%20sur%20l%27acte%20d%27origine.md">143.12</a> Ordonnance du 22 décembre 1980 sur l&#x27;acte d&#x27;origine<br>📄 <a href="143%20Documents%20d%27identit%C3%A9/143.5%20Ordonnance%20sur%20la%20remise%20de%20documents%20de%20voyage%20%C3%A0%20des%20%C3%A9trangers%20%28ODV%29.md">143.5</a> Ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers (ODV)</details> |
