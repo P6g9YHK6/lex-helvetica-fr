@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Actes
 
@@ -53,3 +53,4 @@
 | [0.632.295.981](0.632.295.981%20Protocole%20concernant%20les%20concessions%20tarifaires%20suisso-norv%C3%A9giennes%20%281959%29.md) | Protocole du 6 mars 1959 concernant les concessions tarifaires suisso-norvégiennes |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.295.981.1](0.632.295.981.1%20Liste%20des%20concessions%20que%20la%20Norv%C3%A8ge%20accorde%20%C3%A0%20la%20Suisse%20%281959%29.md) | Liste des concessions que la Norvège accorde à la Suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 2034](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
 | [0.632.296.141](0.632.296.141%20R%C3%A9sultats%20de%20n%C3%A9gociations%20bilat%C3%A9rales%20entre%20les%20d%C3%A9l%C3%A9gations%20suisse%20et%20n%C3%A9o-z%C3%A9landaise%20dans%E2%80%A6%20%281979%29.md) | Résultats de négociations bilatérales du 10 juillet 1979 entre les délégations suisse et néo-zélandaise dans le cadre des négociations commerciales multilatérales (avec annexe) |  | 1980-01-01 | 1980-01-01 ([RO 1979 2153](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.296.451](0.632.296.451%20N%C3%A9gociations%20relatives%20%C3%A0%20l%27accession%20de%20la%20R%C3%A9publique%20des%20Philippines%20dans%20le%20contexte%E2%80%A6%20%281979%29.md) | Négociations du 31 juillet 1979 relatives à l'accession de la République des Philippines dans le contexte des négociations commerciales multilatérales (avec annexes et échanges de lettres) |  | 1980-01-01 | 1980-01-01 ([RO 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
