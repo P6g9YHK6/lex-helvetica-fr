@@ -2,11 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [813.10](813.10%20Loi%20sur%20l%27emploi%20et%20l%27assurance-ch%C3%B4mage%20%28LEmpl%29.md) | Loi sur l'emploi et l'assurance-chômage | LEmpl | 2004-09-01 | 2004-09-01 |
+| [813.100](813.100%20R%C3%A8glement%20concernant%20l%27assurance-ch%C3%B4mage%20%28RAC%29.md) | Règlement concernant l'assurance-chômage | RAC | 2004-09-01 | 2004-09-01 |
 | [813.100.01](813.100.01%20R%C3%A8glement%20d%27organisation%20de%20la%20commission%20tripartite%20des%20ORP.md) | Règlement d'organisation de la commission tripartite des ORP |  | 2000-12-13 | 2000-12-13 |
 | [813.102](813.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20en%20vertu%20de%20la%20loi%20sur%20le%20service%20de%20l%27emploi.md) | Arrêté fixant les émoluments perçus en vertu de la loi sur le service de l'emploi |  | 2001-01-01 | 2001-01-01 |
+| [813.110](813.110%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20et%20cantonale%20en%20mati%C3%A8re%20de%20licenciements%E2%80%A6%20%28RSE%29.md) | Règlement d'exécution de la législation fédérale et cantonale en matière de licenciements collectifs, de placement public et privé et de location de services | RSE | 2004-09-01 | 2004-09-01 |
+| [813.111](813.111%20R%C3%A8glement%20d%27organisation%20de%20la%20commission%20tripartite%20charg%C3%A9e%20de%20l%27observation%20du%20march%C3%A9%20du%20travail.md) | Règlement d'organisation de la commission tripartite chargée de l'observation du marché du travail |  | 2004-09-01 | 2004-09-01 |
