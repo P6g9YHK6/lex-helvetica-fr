@@ -2,11 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [215.321.2](215.321.2%20Ordonnance%20concernant%20le%20registre%20foncier%20cantonal%20et%20l%27introduction%20du%20registre%20foncier%20f%C3%A9d%C3%A9ral.md) | Ordonnance concernant le registre foncier cantonal et l'introduction du registre foncier fédéral |  | 1994-01-01 | 1994-01-01 |
+| [215.321.5](215.321.5%20Ordonnance%20concernant%20le%20syst%C3%A8me%20d%27information%20sur%20les%20donn%C3%A9es%20relatives%E2%80%A6%20%28Ordonnance%20GRUDIS%29.md) | Ordonnance concernant le système d'information sur les données relatives aux immeubles | Ordonnance GRUDIS | 2005-04-01 | 2005-04-01 |
 | [215.322.1](215.322.1%20D%C3%A9cret%20sur%20l%27organisation%20des%20bureaux%20d%27arrondissement%20du%20registre%20foncier.md) | Décret sur l'organisation des bureaux d'arrondissement du registre foncier |  | 2003-08-01 | 2003-08-01 |

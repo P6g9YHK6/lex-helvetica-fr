@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [90](90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/) | Développement général de l'économie | <details><summary>3 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/901%20En%20g%C3%A9n%C3%A9ral/">901</a> En général (3)</details> |
-| [91](91%20Agriculture/) | Agriculture | <details><summary>14 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/910%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral/">910</a> Développement général (3)<br>📂 <a href="91%20Agriculture/913%20Am%C3%A9liorations%20fonci%C3%A8res%20et%20foresti%C3%A8res/">913</a> Améliorations foncières et forestières (1)<br>📂 <a href="91%20Agriculture/916%20Production%20et%20vente/">916</a> Production et vente (10)</details> |
+| [91](91%20Agriculture/) | Agriculture | <details><summary>15 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/910%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral/">910</a> Développement général (4)<br>📂 <a href="91%20Agriculture/913%20Am%C3%A9liorations%20fonci%C3%A8res%20et%20foresti%C3%A8res/">913</a> Améliorations foncières et forestières (1)<br>📂 <a href="91%20Agriculture/916%20Production%20et%20vente/">916</a> Production et vente (10)</details> |
 | [92](92%20For%C3%AAts%2C%20chasse%2C%20p%C3%AAche/) | Forêts, chasse, pêche | <details><summary>10 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts%2C%20chasse%2C%20p%C3%AAche/922%20Chasse%2C%20protection%20de%20la%20faune%20sauvage/">922</a> Chasse, protection de la faune sauvage (5)<br>📂 <a href="92%20For%C3%AAts%2C%20chasse%2C%20p%C3%AAche/923%20P%C3%AAche/">923</a> Pêche (5)</details> |
-| [93](93%20Industrie%20et%20artisanat/) | Industrie et artisanat | <details><summary>9 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20artisanat/930%20Dispositions%20g%C3%A9n%C3%A9rales/">930</a> Dispositions générales (2)<br>📂 <a href="93%20Industrie%20et%20artisanat/931%20Mines/">931</a> Mines (2)<br>📂 <a href="93%20Industrie%20et%20artisanat/935%20Services/">935</a> Services (5)</details> |
+| [93](93%20Industrie%20et%20artisanat/) | Industrie et artisanat | <details><summary>10 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20artisanat/930%20Dispositions%20g%C3%A9n%C3%A9rales/">930</a> Dispositions générales (2)<br>📂 <a href="93%20Industrie%20et%20artisanat/931%20Mines/">931</a> Mines (2)<br>📂 <a href="93%20Industrie%20et%20artisanat/935%20Services/">935</a> Services (6)</details> |
 | [94](94%20Commerce/) | Commerce | <details><summary>10 actes, voir le contenu</summary>📂 <a href="94%20Commerce/941%20Poids%20et%20mesures/">941</a> Poids et mesures (1)<br>📂 <a href="94%20Commerce/942%20Prix/">942</a> Prix (1)<br>📂 <a href="94%20Commerce/943%20Exercice%20du%20commerce/">943</a> Exercice du commerce (3)<br>📂 <a href="94%20Commerce/945%20Conventions%20intercantonales/">945</a> Conventions intercantonales (5)</details> |
