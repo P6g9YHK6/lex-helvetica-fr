@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Actes
 
@@ -40,6 +40,7 @@
 | [439.29](439.29%20Ordonnance%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20d%C3%A9livr%C3%A9s%20par%20les%20hautes%20%C3%A9coles%E2%80%A6.md) | Ordonnance concernant la reconnaissance des diplômes cantonaux délivrés par les hautes écoles spécialisées dans le domaine de la santé |  | 2001-10-25 | 2001-10-25 |
 | [439.30](439.30%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20BEJUNE%20relative%20%C3%A0%20la%20mobilit%C3%A9%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention BEJUNE relative à la mobilité des élèves des écoles de formation générale du niveau secondaire II dans l'espace défini par les trois cantons de Berne, du Jura et de Neuchâtel |  | 2001-08-01 | 2001-08-01 |
 | [439.31](439.31%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20de%20collaboration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
+| [439.321](439.321%20Ordonnance%20concernant%20la%20d%C3%A9signation%20de%20l%27instance%20cantonale%20de%20recours%20pour%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28HES-S2%29.md) | Ordonnance concernant la désignation de l'instance cantonale de recours pour la Haute école spécialisée de Suisse romande santé-social (HES-S2) |  | 2003-10-01 | 2003-10-01 |
 | [439.33](439.33%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à la convention intercantonale du 27 septembre 2001 relative à la production de l'information sur les études et les professions |  | 2003-04-01 | 2003-04-01 |
 | [439.12-1](439.12-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20l%27Ecole%20secondaire%E2%80%A6.md) | Convention entre le canton de Berne et la République et Canton du Jura concernant l'Ecole secondaire de La Courtine sise à Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
