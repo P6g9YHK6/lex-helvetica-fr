@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [C 1 10.09](C%201%2010.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20simplification%20de%20l%27enseignement%20de%20la%20syntaxe%20fran%C3%A7aise.md) | Règlement relatif à la simplification de l'enseignement de la syntaxe française |  | 1901-12-11 | 1901-12-11 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%27art%20%28REA%29.md) | Règlement des écoles d'art | REA | 1986-07-31 | 1986-07-31 |
 | [C 1 40](C%201%2040%20Loi%20concernant%20la%20fondation%20de%20la%20facult%C3%A9%20autonome%20de%20th%C3%A9ologie%20protestante%20%28LFTP%29.md) | Loi concernant la fondation de la faculté autonome de théologie protestante | LFTP | 1975-06-28 | 1975-06-28 |
+| [C 1 45](C%201%2045%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20groupe%20multidisciplinaire%20charg%C3%A9%20de%20l%27%C3%A9tude%2C%20de%20l%27enseignement%E2%80%A6%20%28LGMNC%29.md) | Loi concernant la création d'un groupe multidisciplinaire chargé de l'étude, de l'enseignement introductif et de l'information sur les médecines non conventionnelles | LGMNC | 1992-06-13 | 1992-06-13 |
