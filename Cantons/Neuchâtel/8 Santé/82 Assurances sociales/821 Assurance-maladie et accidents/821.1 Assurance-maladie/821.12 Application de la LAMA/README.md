@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -23,4 +23,5 @@
 | [821.125.65](821.125.65%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20section%20Vaud-Neuch%C3%A2tel%20de%20l%27Association%20suisse%E2%80%A6.md) | Arrêté approuvant la convention conclue entre la section Vaud-Neuchâtel de l'Association suisse des sages-femmes et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1989-05-10 | 1989-05-10 |
 | [821.125.66](821.125.66%20Arr%C3%AAt%C3%A9%20approuvant%20le%20tarif%20des%20sages-femmes.md) | Arrêté approuvant le tarif des sages-femmes |  | 1989-05-10 | 1989-05-10 |
 | [821.125.70](821.125.70%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20tarifaire%20concernant%20la%20location%20d%27inhalateurs%E2%80%A6.md) | Arrêté portant approbation de la convention tarifaire concernant la location d'inhalateurs et d'appareils respiratoires signée le 11 avril 1974 par l'Association suisse contre la tuberculose et les maladies pulmonaires et l'Union des fédérations suisses des caisses-maladie |  | 1975-10-10 | 1975-10-10 |
+| [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 1991-01-01 |
 | [821.128.20](821.128.20%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20l%27Association%20neuch%C3%A2teloise%20des%20%C3%A9tablissements%20pour%20malades%E2%80%A6.md) | Arrêté approuvant la convention du 18 mars 1980 entre l'Association neuchâteloise des établissements pour malades et la Fédération cantonale neuchâteloise des sociétés de secours mutuels concernant l'hospitalisation dans les hôpitaux neuchâtelois des assurés des caisses-maladie, domiciliés en Suisse mais hors du canton |  | 1980-01-01 | 1980-01-01 |
