@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Domaines
 
@@ -28,4 +28,5 @@
 | [172.221.105](172.221.105%20R%C3%A8glement%20concernant%20le%20traitement%20des%20fonctionnaires%20du%20degr%C3%A9%20hors%20classe.md) | Règlement du 18 décembre 1996 concernant le traitement des fonctionnaires du degré hors classe |  | 1997-01-01 | 2001-01-01 ([RO 2000 2959](https://fedlex.data.admin.ch/eli/oc/2000/529)) |
 | [172.221.106.1](172.221.106.1%20R%C3%A8glement%20des%20fonctionnaires%20du%20domaine%20des%20EPF%20%28RF%20domaine%20des%20EPF%29.md) | Règlement des fonctionnaires du domaine des EPF du 13 décembre 1999 (RF domaine des EPF) |  | 2000-01-01 | 2000-01-01 ([RO 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
 | [172.221.106.2](172.221.106.2%20R%C3%A8glement%20des%20employ%C3%A9s%20du%20domaine%20des%20EPF%20%28RE%20domaine%20des%20EPF%29.md) | Règlement des employés du domaine des EPF du 13 décembre 1999 (RE domaine des EPF) |  | 2000-01-01 | 2000-01-01 ([RO 2000 457](https://fedlex.data.admin.ch/eli/oc/2000/94)) |
+| [172.221.109](172.221.109%20Ordonnance%20concernant%20le%20versement%20d%27une%20allocation%20unique%20au%20personnel%20de%20l%27Administration%20g%C3%A9n%C3%A9rale%E2%80%A6.md) | Ordonnance du 11 décembre 2000 concernant le versement d'une allocation unique au personnel de l'Administration générale de la Confédération en 2001 |  | 2001-01-01 | 2001-01-01 ([RO 2000 2960](https://fedlex.data.admin.ch/eli/oc/2000/530)) |
 | [172.221.111.1](172.221.111.1%20Ordonnance%20concernant%20la%20classification%20des%20fonctions.md) | Ordonnance du 15 décembre 1988 concernant la classification des fonctions |  | 1989-01-01 | 2000-01-01 ([RO 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
