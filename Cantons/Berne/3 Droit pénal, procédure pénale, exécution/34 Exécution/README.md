@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [342](342%20Etablissements/) | Etablissements | <details><summary>1 actes, voir le contenu</summary>📄 <a href="342%20Etablissements/342.221%20Ordonnance%20concernant%20les%20mesures%20disciplinaires%20applicables%20dans%20les%20foyers%20d%27%C3%A9ducation%20%C2%ABPr%C3%AAles%C2%BB%E2%80%A6.md">342.221</a> Ordonnance concernant les mesures disciplinaires applicables dans les foyers d&#x27;éducation «Prêles» et «Lory» du canton de Berne</details> |
 | [349](349%20Conventions%20intercantonales/) | Conventions intercantonales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="349%20Conventions%20intercantonales/349.1%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20au%20concordat%20de%20la%20Suisse%20du%20Nord-Ouest%E2%80%A6.md">349.1</a> Arrêté du Grand Conseil concernant l&#x27;adhésion au concordat de la Suisse du Nord-Ouest et de la Suisse centrale sur l&#x27;exécution des peines et mesures</details> |
