@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.193.235](0.193.235%20Convention%20relative%20%C3%A0%20la%20conciliation%20et%20%C3%A0%20l%27arbitrage%20au%20sein%20de%20la%20CSCE%20%28avec%20prot.%20financier%29.md) | Convention du 15 décembre 1992 relative à la conciliation et à l'arbitrage au sein de la CSCE (avec prot. financier) |  | 1994-12-05 | 2001-09-03 ([RO 2002 3682](https://fedlex.data.admin.ch/eli/oc/2002/566)) |
 | [0.193.235.1](0.193.235.1%20%C3%89change%20de%20lettres%20avec%20la%20Cour%20de%20conciliation%20et%20d%27arbitrage%20au%20sein%20de%20l%27OSCE%20portant%E2%80%A6%20%281997%29.md) | Échange de lettres des 23 octobre/12 novembre 1997 entre la Suisse et la Cour de conciliation et d'arbitrage au sein de l'OSCE portant sur les dépenses relatives aux locaux de la Cour et à leur équipement initial (avec annexe) |  | 1997-11-12 | 1997-11-12 ([RO 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
 | [0.193.311](0.193.311%20Trait%C3%A9%20de%20renonciation%20%C3%A0%20la%20guerre%20%281928%29.md) | Traité du 27 août 1928 de renonciation à la guerre |  | 1929-12-02 | 1988-12-01 ([RO 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
 | [0.193.411.36](0.193.411.36%20Trait%C3%A9%20d%27arbitrage%20et%20de%20conciliation%20avec%20le%20Reich%20allemand%20%28avec%20prot.%20fin.%29.md) | Traité d'arbitrage et de conciliation du 3 décembre 1921 entre la Confédération suisse et le Reich allemand (avec prot. fin.) |  | 1922-05-26 | 1922-05-26 ([RO 38 350](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
