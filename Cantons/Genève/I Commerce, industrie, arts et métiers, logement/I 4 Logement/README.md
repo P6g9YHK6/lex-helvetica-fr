@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [I 4 07](I%204%2007%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20contrats-cadres%20de%20baux%20%C3%A0%20loyer%20et%20leur%E2%80%A6%20%28LaLCBL%29.md) | Loi d'application de la loi fédérale sur les contrats-cadres de baux à loyer et leur déclaration de force obligatoire générale | LaLCBL | 1997-11-15 | 1997-11-15 |
 | [I 4 10](I%204%2010%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28LGFL%29.md) | Loi protégeant les garanties fournies par les locataires | LGFL | 1994-01-01 | 1994-01-01 |
 | [I 4 10.01](I%204%2010.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28RGFL%29.md) | Règlement d’exécution de la loi protégeant les garanties fournies par les locataires | RGFL | 1986-10-23 | 1986-10-23 |
 | [I 4 25.04](I%204%2025.04%20R%C3%A8glement%20concernant%20l%27exemption%20d%27imp%C3%B4ts%20des%20capitaux%20investis%20dans%20la%20construction%20d%27immeubles.md) | Règlement concernant l'exemption d'impôts des capitaux investis dans la construction d'immeubles |  | 1960-05-06 | 1960-05-06 |
