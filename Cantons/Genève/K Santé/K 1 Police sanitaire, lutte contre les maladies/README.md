@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -20,4 +20,6 @@
 | [K 1 25.01](K%201%2025.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%E2%80%A6.md) | Règlement d'exécution de la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques |  | 1994-01-01 | 1994-01-01 |
 | [K 1 30.04](K%201%2030.04%20R%C3%A8glement%20sur%20l%27office%20de%20coordination%20et%20d%27information%20pour%20personnes%20handicap%C3%A9es%E2%80%A6.md) | Règlement sur l'office de coordination et d'information pour personnes handicapées et sur la commission consultative pour la déficience mentale |  | 1994-01-01 | 1994-01-01 |
 | [K 1 40](K%201%2040%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20socio-%C3%A9ducatifs%20pour%20personnes%20handicap%C3%A9es%20mentales.md) | Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales |  | 1994-06-25 | 1994-06-25 |
+| [K 1 55](K%201%2055%20Loi%20concernant%20la%20constatation%20des%20d%C3%A9c%C3%A8s%20et%20les%20interventions%20sur%20les%20cadavres%20humains.md) | Loi concernant la constatation des décès et les interventions sur les cadavres humains |  | 1996-05-18 | 1996-05-18 |
+| [K 1 60](K%201%2060%20Loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%20et%20de%20tissus.md) | Loi sur les prélèvements et les transplantations d'organes et de tissus |  | 1996-05-18 | 1996-05-18 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20le%20service%20de%20l%27%C3%A9cotoxicologue%E2%80%A6%20%28RSDEB%29.md) | Règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal | RSDEB | 1994-04-09 | 1994-04-09 |
