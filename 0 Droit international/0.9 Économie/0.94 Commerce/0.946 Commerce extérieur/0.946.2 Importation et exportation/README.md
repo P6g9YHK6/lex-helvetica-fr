@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 103](https://img.shields.io/badge/Actes-103-A3261F)
+![Actes: 104](https://img.shields.io/badge/Actes-104-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [0.946.291.541](0.946.291.541%20Accord%20de%20commerce%20et%20de%20paiements%20avec%20la%20R%C3%A9publique%20Argentine%20%281957%29.md) | Accord de commerce et de paiements du 25 novembre 1957 entre la Confédération Suisse et la République Argentine |  | 1957-11-26 | 1957-11-26 ([RO 1958 38](https://fedlex.data.admin.ch/eli/oc/1958/38_38_42)) |
 | [0.946.291.561](0.946.291.561%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20%281998%29.md) | Accord de commerce et de coopération économique du 19 novembre 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Arménie |  | 2000-01-01 | 2000-01-01 ([RO 2001 50](https://fedlex.data.admin.ch/eli/oc/2001/10)) |
 | [0.946.291.631](0.946.291.631%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20concernant%20les%20%C3%A9changes%20commerciaux%20et%20le%20service%E2%80%A6%20%281954%29.md) | Accord du 15 septembre 1954 entre la Confédération suisse et la République d'Autriche concernant les échanges commerciaux et le service des paiements |  | 1954-09-15 | 1954-09-15 ([RO 1954 1005](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
+| [0.946.291.641](0.946.291.641%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%282000%29.md) | Accord de commerce et de coopération économique du 30 octobre 2000 entre le Conseil fédéral suisse et le Gouvernement de la République d'Azerbaïdjan (avec annexes) |  | 2001-08-01 | 2001-08-01 ([RO 2003 1258](https://fedlex.data.admin.ch/eli/oc/2003/216)) |
 | [0.946.291.691](0.946.291.691%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20la%20R%C3%A9publique%20du%20B%C3%A9larus%20%281993%29.md) | Accord de commerce et de coopération économique du 28 mai 1993 entre la Confédération suisse et la République du Bélarus |  | 1994-08-01 | 1994-08-01 ([RO 1995 1192](https://fedlex.data.admin.ch/eli/oc/1995/1192_1192_1192)) |
 | [0.946.291.721](0.946.291.721%20Trait%C3%A9%20de%20commerce%20avec%20l%27Union%20%C3%A9conomique%20belgo-luxembourgeoise%20%28avec%20protocole%20de%20signature%29.md) | Traité de commerce du 26 août 1929 entre la Suisse et l'Union économique belgo-luxembourgeoise (avec protocole de signature) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.722](0.946.291.722%20Accord%20commercial%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20d%27une%20part%2C%20et%20le%20Royaume%20des%20Pays-Bas%E2%80%A6%20%281957%29.md) | Accord commercial du 21 juin 1957 entre la Confédération suisse, d'une part, et le Royaume des Pays-Bas et l'Union Économique belgo-luxembourgeoise, d'autre part |  | 1957-04-01 | 1993-04-01 ([RO 1992 2070](https://fedlex.data.admin.ch/eli/oc/1992/2070_2070_2070)) |
