@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [0.211.221.131](0.211.221.131%20Convention%20europ%C3%A9enne%20sur%20le%20statut%20juridique%20des%20enfants%20n%C3%A9s%20hors%20mariage%20%281975%29.md) | Convention européenne du 15 octobre 1975 sur le statut juridique des enfants nés hors mariage |  | 1978-08-11 | 2003-06-20 ([RO 2003 2504](https://fedlex.data.admin.ch/eli/oc/2003/379)) |
 | [0.211.221.311](0.211.221.311%20Convention%20sur%20la%20protection%20des%20enfants%20et%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20d%27adoption%E2%80%A6%20%28avec%20liste%29.md) | Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste) |  | 2003-01-01 | 2003-12-08 ([RO 2004 2583](https://fedlex.data.admin.ch/eli/oc/2004/310)) |
 | [0.211.221.431](0.211.221.431%20Convention%20sur%20la%20loi%20applicable%20aux%20obligations%20alimentaires%20envers%20les%20enfants%20%281956%29.md) | Convention du 24 octobre 1956 sur la loi applicable aux obligations alimentaires envers les enfants |  | 1965-01-17 | 2001-10-01 ([RO 1964 1285](https://fedlex.data.admin.ch/eli/oc/1964/1277_1285_1317)) |
+| [0.211.221.432](0.211.221.432%20Convention%20concernant%20la%20reconnaissance%20et%20l%27ex%C3%A9cution%20des%20d%C3%A9cisions%20en%20mati%C3%A8re%20d%27obligations%E2%80%A6%20%281958%29.md) | Convention du 15 avril 1958 concernant la reconnaissance et l'exécution des décisions en matière d'obligations alimentaires envers les enfants |  | 1965-01-17 | 2004-11-02 ([RO 2005 1003](https://fedlex.data.admin.ch/eli/oc/2005/117)) |
 | [0.211.222.1](0.211.222.1%20Convention%20relative%20%C3%A0%20l%27%C3%A9tablissement%20de%20la%20filiation%20maternelle%20des%20enfants%20naturels%20%281962%29.md) | Convention du 12 septembre 1962 relative à l'établissement de la filiation maternelle des enfants naturels |  | 1964-04-23 | 1964-04-23 ([RO 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
 | [0.211.230.01](0.211.230.01%20Convention%20europ%C3%A9enne%20sur%20la%20reconnaissance%20et%20l%27ex%C3%A9cution%20des%20d%C3%A9cisions%20en%20mati%C3%A8re%20de%20garde%E2%80%A6%20%281980%29.md) | Convention européenne du 20 mai 1980 sur la reconnaissance et l'exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants |  | 1984-01-01 | 1994-08-01 ([RO 1994 1793](https://fedlex.data.admin.ch/eli/oc/1994/1793_1793_1793)) |
 | [0.211.230.02](0.211.230.02%20Convention%20sur%20les%20aspects%20civils%20de%20l%27enl%C3%A8vement%20international%20d%27enfants%20%28CLaH%2080%29.md) | Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste) |  | 1984-01-01 | 2004-04-28 ([RO 2004 3881](https://fedlex.data.admin.ch/eli/oc/2004/539)) |
