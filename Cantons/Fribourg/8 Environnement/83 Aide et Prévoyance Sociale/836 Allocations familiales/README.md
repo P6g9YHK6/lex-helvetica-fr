@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 1995-04-01 ([FR BL/AGS 1994 f 596 / d 601](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10285/pdf_file)) |
+| [836.52](836.52%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20participation%20des%20communes%20au%20financement%20des%20allocations%E2%80%A6%20%28r%C3%A9gime%20f%C3%A9d%C3%A9ral%29.md) | Arrêté relatif à la participation des communes au financement des allocations familiales aux travailleurs agricoles et aux paysans de la montagne (régime fédéral) |  | 1996-07-01 | 1996-07-01 |
