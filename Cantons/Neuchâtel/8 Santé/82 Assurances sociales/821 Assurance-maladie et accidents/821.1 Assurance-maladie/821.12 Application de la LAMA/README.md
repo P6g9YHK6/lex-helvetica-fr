@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -40,7 +40,10 @@
 | [821.125.92](821.125.92%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20Clinique%20de%20la%20Tour%2C%20La%20Chaux-de-Fonds%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Clinique de la Tour, La Chaux-de-Fonds, et les caisses-maladie |  | 1994-09-26 | 1994-09-26 |
 | [821.125.93](821.125.93%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20Clinique%20Lanixa%20S.A.%2C%20La%20Chaux-de-Fonds%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Clinique Lanixa S.A., La Chaux-de-Fonds et la Fédération neuchâteloise des assureurs-maladie |  | 1998-01-01 | 1998-01-01 |
 | [821.125.931](821.125.931%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20de%20la%20Clinique%20Lanixa%20pour%20les%20patients%20hospitalis%C3%A9s%20en%20division%20commune.md) | Arrêté fixant le tarif de la Clinique Lanixa pour les patients hospitalisés en division commune |  | 1998-01-01 | 1998-01-01 |
+| [821.127](821.127%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant la convention neuchâteloise d'hospitalisation |  | 1998-06-30 | 1998-06-30 |
+| [821.127.0](821.127.0%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20pour%20les%20traitements%20ambulatoires%20pratiqu%C3%A9s%20en%20milieu%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire pour les traitements ambulatoires pratiqués en milieu hospitalier et son annexe, relatifs à la convention neuchâteloise d'hospitalisation |  | 1998-06-30 | 1998-06-30 |
 | [821.127.001](821.127.001%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20hospitalier%20neuch%C3%A2telois%20de%20r%C3%A9f%C3%A9rence%20%28THN%29%20%C3%A0%20d%C3%A9faut%20de%20convention%20pour%E2%80%A6.md) | Arrêté fixant le tarif hospitalier neuchâtelois de référence (THN) à défaut de convention pour l'hospitalisation en division commune dans des hôpitaux publics ou subventionnés ainsi que pour les traitements ambulatoires dans lesdits hôpitaux |  | 1998-01-01 | 1998-01-01 |
+| [821.127.02](821.127.02%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20No%202.1%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant No 2.1 à la convention neuchâteloise d'hospitalisation |  | 1998-06-30 | 1998-06-30 |
 | [821.127.10](821.127.10%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%204%20modifiant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 4 modifiant la convention neuchâteloise d'hospitalisation |  | 1996-01-01 | 1996-01-01 |
 | [821.127.100](821.127.100%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%201%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 1 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 1997-01-01 |
 | [821.127.101](821.127.101%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%206%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 6 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 1997-01-01 |
