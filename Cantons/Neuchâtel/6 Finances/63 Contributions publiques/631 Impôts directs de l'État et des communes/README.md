@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [631.010.1](631.010.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20lieu%20du%20si%C3%A8ge%20du%20Tribunal%20fiscal.md) | Arrêté fixant le lieu du siège du Tribunal fiscal |  | 2001-01-01 | 2001-01-01 |
 | [631.011](631.011%20R%C3%A8glement%20concernant%20le%20traitement%20des%20demandes%20en%20remise%20des%20imp%C3%B4ts%20directs%20cantonal%20et%20communal.md) | Règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal |  | 2001-01-01 | 2001-01-01 |
 | [631.012](631.012%20Arr%C3%AAt%C3%A9%20concernant%20l%27hypoth%C3%A8que%20l%C3%A9gale%20pr%C3%A9vue%20%C3%A0%20l%27article%20247%20de%20la%20loi%20sur%20les%20contributions%E2%80%A6%20%28LCdir%29.md) | Arrêté concernant l'hypothèque légale prévue à l'article 247 de la loi sur les contributions directes (LCdir) |  | 2001-06-01 | 2001-06-01 |
+| [631.014](631.014%20R%C3%A8glement%20concernant%20l%27acc%C3%A8s%20aux%20donn%C3%A9es%20fiscales%20par%20le%20guichet%20s%C3%A9curis%C3%A9%20unique.md) | Règlement concernant l'accès aux données fiscales par le guichet sécurisé unique |  | 2005-03-01 | 2005-03-01 |
 | [631.022](631.022%20R%C3%A8glement%20concernant%20la%20d%C3%A9termination%20de%20l%27estimation%E2%80%A6%20%28b%C3%A2timents%20et%20terrains%20non%20agricoles%2C%20REI%29.md) | Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiments et terrains non agricoles) | REI | 2001-01-01 | 2001-01-01 |
 | [631.023](631.023%20R%C3%A8glement%20concernant%20la%20d%C3%A9termination%20de%20l%27estimation%20cadastrale%20des%20immeubles%20%28b%C3%A2timent%E2%80%A6%20%28REIAgr%29.md) | Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiment et terrains affectés à l'économie rurale) | REIAgr | 2001-01-01 | 2001-01-01 |
 | [631.1](631.1%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%E2%80%A6.md) | Loi d'introduction de la loi fédérale sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 2001-01-01 | 2001-01-01 |
