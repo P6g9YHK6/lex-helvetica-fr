@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [551.21](551.21%20D%C3%A9cret%20fixant%20l%E2%80%99effectif%20des%20agents%20de%20la%20Police%20cantonale.md) | Décret fixant l’effectif des agents de la Police cantonale |  | 1996-07-01 | 1996-07-01 |
 | [551.23](551.23%20Arr%C3%AAt%C3%A9%20sur%20les%20agents%20auxiliaires%20de%20la%20Police%20cantonale.md) | Arrêté sur les agents auxiliaires de la Police cantonale |  | 1996-07-01 | 1996-07-01 |
 | [551.24](551.24%20R%C3%A8glement%20concernant%20l%27habillement%2C%20l%27%C3%A9quipement%20et%20l%27armement%20des%20agents%20de%20la%20Police%20cantonale.md) | Règlement concernant l'habillement, l'équipement et l'armement des agents de la Police cantonale |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
+| [551.78](551.78%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20participation%20de%20l%E2%80%99Etat%20aux%20frais%20de%20l%E2%80%99assurance-maladie%E2%80%A6%20%28r%C3%A9gime%20transitoire%29.md) | Arrêté relatif à la participation de l’Etat aux frais de l’assurance-maladie des agents de la force publique (régime transitoire) |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1995 f 659 / d 657](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10079/pdf_file)) |
