@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [281.32](281.32%20Ordonnance%20sur%20l%27administration%20des%20offices%20de%20faillite%20%28OAOF%29.md) | Ordonnance du 13 juillet 1911 sur l'administration des offices de faillite (OAOF) | OAOF | 1912-01-01 | 1997-01-01 ([RO 1996 2884](https://fedlex.data.admin.ch/eli/oc/1996/2884_2884_2884)) |
 | [281.33](281.33%20Ordonnance%20sur%20la%20conservation%20des%20pi%C3%A8ces%20relatives%20aux%20poursuites%20et%20aux%20faillites%20%28OCDoc%29.md) | Ordonnance du 5 juin 1996 sur la conservation des pièces relatives aux poursuites et aux faillites (OCDoc) | OCDoc | 1997-01-01 | 1997-01-01 ([RO 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
 | [281.41](281.41%20Ordonnance%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20concernant%20la%20saisie%20et%20la%20r%C3%A9alisation%20de%20parts%20de%20communaut%C3%A9s.md) | Ordonnance du Tribunal fédéral concernant la saisie et la réalisation de parts de communautés |  | 1923-04-01 | 1997-01-01 ([RO 1996 2897](https://fedlex.data.admin.ch/eli/oc/1996/2897_2897_2897)) |
+| [281.51](281.51%20Ordonnance%20concernant%20la%20saisie%2C%20le%20s%C3%A9questre%20et%20la%20r%C3%A9alisation%20des%20droits%20d%C3%A9coulant%E2%80%A6%20%28OSAss%29.md) | Ordonnance du 10 mai 1910 concernant la saisie, le séquestre et la réalisation des droits découlant d'assurances d'après la loi fédérale du 2 avril 1908 sur le contrat d'assurance (OSAss) | OSAss | 1910-07-01 | 1997-01-01 ([RO 1996 2917](https://fedlex.data.admin.ch/eli/oc/1996/2917_2917_2917)) |
