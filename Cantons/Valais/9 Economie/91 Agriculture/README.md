@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [913.106](913.106%20R%C3%A8glement%20de%20base%20fixant%20le%20mode%20de%20calcul%20de%20la%20subvention%20diff%C3%A9rentielle.md) | Règlement de base fixant le mode de calcul de la subvention différentielle |  | 1993-01-01 | 1993-01-01 |
 | [915.100](915.100%20R%C3%A8glement%20concernant%20l%27examen%20de%20capacit%C3%A9%20dans%20la%20profession%20d%27agriculteur%20pour%20les%20%C3%A9l%C3%A8ves%20ayant%E2%80%A6.md) | Règlement concernant l'examen de capacité dans la profession d'agriculteur pour les élèves ayant suivi l'ECA de Châteauneuf |  | 1983-05-18 | 1983-05-18 |
+| [915.101](915.101%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20pour%20agriculteurs%20%C3%A0%20l%27%C3%A9cole%E2%80%A6.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage pour agriculteurs à l'école d'agriculture de Viège |  | 1994-12-07 | 1994-12-07 |
 | [915.102](915.102%20R%C3%A8glement%20concernant%20l%27examen%20d%27apprentissage%20en%20viticulture.md) | Règlement concernant l'examen d'apprentissage en viticulture |  | 1983-05-18 | 1983-05-18 |
 | [916.110](916.110%20R%C3%A8glement%20relatif%20%C3%A0%20l%27organisation%20de%20la%20Centrale%20cantonale%20des%20bl%C3%A9s.md) | Règlement relatif à l'organisation de la Centrale cantonale des blés |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9limitation%20en%20zones%20du%20vignoble.md) | Arrêté concernant la délimitation en zones du vignoble |  | 1980-10-03 | 1980-10-03 |
