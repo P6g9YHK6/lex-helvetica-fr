@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Domaines
 
@@ -13,3 +13,4 @@
 | [93](93%20Industrie%20et%20Artisanat/) | Industrie et Artisanat | <details><summary>2 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20Artisanat/931%20Exploitation%20du%20sous-sol/">931</a> Exploitation du sous-sol (2)</details> |
 | [94](94%20Commerce/) | Commerce | <details><summary>4 actes, voir le contenu</summary>📂 <a href="94%20Commerce/940%20Dispositions%20g%C3%A9n%C3%A9rales/">940</a> Dispositions générales (1)<br>📂 <a href="94%20Commerce/941%20Publicit%C3%A9/">941</a> Publicité (1)<br>📂 <a href="94%20Commerce/947%20Commerce%20de%20certaines%20marchandises/">947</a> Commerce de certaines marchandises (2)</details> |
 | [95](95%20Services/) | Services | <details><summary>1 actes, voir le contenu</summary>📂 <a href="95%20Services/952%20Etablissements%20publics/">952</a> Etablissements publics (1)</details> |
+| [96](96%20Instituts%20de%20Cr%C3%A9dit/) | Instituts de Crédit | <details><summary>1 actes, voir le contenu</summary>📂 <a href="96%20Instituts%20de%20Cr%C3%A9dit/961%20Banque%20cantonale/">961</a> Banque cantonale (1)</details> |
