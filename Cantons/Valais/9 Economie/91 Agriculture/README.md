@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [915.102](915.102%20R%C3%A8glement%20concernant%20l%27examen%20d%27apprentissage%20en%20viticulture.md) | Règlement concernant l'examen d'apprentissage en viticulture |  | 1983-05-18 | 1983-05-18 |
 | [916.110](916.110%20R%C3%A8glement%20relatif%20%C3%A0%20l%27organisation%20de%20la%20Centrale%20cantonale%20des%20bl%C3%A9s.md) | Règlement relatif à l'organisation de la Centrale cantonale des blés |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9limitation%20en%20zones%20du%20vignoble.md) | Arrêté concernant la délimitation en zones du vignoble |  | 1980-10-03 | 1980-10-03 |
+| [916.148](916.148%20Ordonnance%20sur%20l%27authenticit%C3%A9%20du%20mat%C3%A9riel%20v%C3%A9g%C3%A9tal%20viticole%20valaisan.md) | Ordonnance sur l'authenticité du matériel végétal viticole valaisan |  | 1999-09-01 | 1999-09-01 |
 | [916.400](916.400%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20et%20de%20son%20ordonnance%20%281993%29.md) | Ordonnance d'exécution de la loi fédérale sur les épizooties et de son ordonnance |  | 1993-01-01 | 1993-01-01 |
 | [916.401](916.401%20Ordonnance%20concernant%20la%20lutte%20contre%20la%20rhinotrach%C3%A9ite%20infectieuse%20et%20la%20vulvovaginite%E2%80%A6%20%28IBR-IPV%29.md) | Ordonnance concernant la lutte contre la rhinotrachéite infectieuse et la vulvovaginite pustuleuse infectieuse des bovidés (IBR-IPV) |  | 1984-01-10 | 1984-01-10 |
 | [916.402](916.402%20Ordonnance%20concernant%20les%20mesures%20compl%C3%A9mentaires%20%C3%A0%20prendre%20dans%20la%20lutte%20contre%20la%20m%C3%A9trite%E2%80%A6%20%28MCE%29.md) | Ordonnance concernant les mesures complémentaires à prendre dans la lutte contre la métrite contagieuse équine (MCE) |  | 1989-03-15 | 1989-03-15 |
