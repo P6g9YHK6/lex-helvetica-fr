@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.632.293.141](0.632.293.141%20Protocole%20avec%20le%20Royaume%20du%20Danemark%20relatif%20aux%20droits%20de%20douane%20%281959%29.md) | Protocole du 28 février 1959 entre la Confédération Suisse et le Royaume du Danemark relatif aux droits de douane |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20des%20concessions%20que%20le%20Gouvernement%20du%20Danemark%20accorde%20au%20Gouvernement%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Gouvernement du Danemark accorde au Gouvernement suisse (avec échange de lettres) |  | 1958-10-31 | 1958-10-31 ([RO 1959 1969](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
 | [0.632.293.361](0.632.293.361%20Accord%20tarifaire%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281961%29.md) | Accord tarifaire du 20 novembre 1961 avec les États-Unis d'Amérique |  | 1963-01-01 | 1963-01-01 ([RO 1962 1697](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
+| [0.632.293.361.1](0.632.293.361.1%20Liste%20des%20concessions%20accord%C3%A9es%20par%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20aux%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281961%29.md) | Liste des concessions accordées par la Confédération suisse aux États-Unis d'Amérique |  | 1963-01-01 | 1963-01-01 ([RO 1962 1699](https://fedlex.data.admin.ch/eli/oc/1962/1641_1699_1721)) |
 | [0.632.293.451](0.632.293.451%20Avenant%20%C3%A0%20l%27accord%20commercial%20avec%20la%20Finlande%20%281958%29.md) | Avenant du 14 novembre 1958 à l'accord commercial du 24 juin 1927 entre la Suisse et la Finlande |  | 1960-01-01 | 1960-01-01 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.451.1](0.632.293.451.1%20Liste%20des%20concessions%20que%20la%20Finlande%20accorde%20%C3%A0%20la%20Suisse%20%281958%29.md) | Liste des concessions que la Finlande accorde à la Suisse |  | 1960-01-01 | 1960-01-01 ([RO 1959 1974](https://fedlex.data.admin.ch/eli/oc/1959/1912_1974_1989)) |
 | [0.632.293.671](0.632.293.671%20Liste%20des%20concessions%20que%20le%20Royaume-Uni%20accorde%20%C3%A0%20la%20Suisse%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Liste des concessions que le Royaume-Uni accorde à la Suisse (avec échange de lettres) |  | 1959-03-09 | 1959-03-09 ([RO 1959 1802](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
