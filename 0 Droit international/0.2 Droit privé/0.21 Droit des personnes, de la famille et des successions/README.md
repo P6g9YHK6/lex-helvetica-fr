@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.211.112.413.6](0.211.112.413.6%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20suppression%E2%80%A6%20%28avec%20prot.%20et%20annexe%29.md) | Accord du 4 novembre 1985 entre la Confédération suisse et la République fédérale d'Allemagne sur la suppression de la légalisation et l'échange des actes de l'état civil, ainsi que sur la délivrance de certificats de capacité matrimoniale (avec prot. et annexe) |  | 1988-07-01 | 1988-07-01 ([RO 1988 1179](https://fedlex.data.admin.ch/eli/oc/1988/1179_1179_1179)) |
 | [0.211.112.416.3](0.211.112.416.3%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20la%20suppression%20de%20la%20l%C3%A9galisation%20et%20sur%20l%27%C3%A9change%E2%80%A6%20%281962%29.md) | Accord du 26 avril 1962 entre la Confédération suisse et la République d'Autriche sur la suppression de la légalisation et sur l'échange des actes de l'état civil, ainsi que sur la délivrance de certificats de capacité matrimoniale (avec annexes) |  | 1963-02-01 | 1976-08-24 ([RO 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
 | [0.211.112.417.2](0.211.112.417.2%20D%C3%A9claration%20avec%20la%20Belgique%20concernant%20la%20l%C3%A9galisation%20d%27actes%20de%20l%27%C3%A9tat%20civil%20%281925%29.md) | Déclaration du 3 septembre 1925 entre la Suisse et la Belgique concernant la légalisation d'actes de l'état civil |  | 1925-11-01 | 1925-11-01 ([RO 41 655](https://fedlex.data.admin.ch/eli/oc/41/633_655_649)) |
 | [0.211.112.417.21](0.211.112.417.21%20D%C3%A9claration%20additionnelle%20avec%20la%20Belgique%20concernant%20la%20l%C3%A9galisation%20d%27actes%20de%20l%27%C3%A9tat%20civil%20%281935%29.md) | Déclaration additionnelle du 6 août 1935 entre la Suisse et la  Belgique concernant la légalisation d'actes de l'état civil |  | 1935-11-28 | 1935-11-28 ([RO 51 620](https://fedlex.data.admin.ch/eli/oc/51/608_620_712)) |
