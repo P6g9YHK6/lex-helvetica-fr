@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [930.1](930.1%20Loi%20sur%20la%20police%20du%20commerce.md) | Loi sur la police du commerce |  | 2002-11-01 | 2002-11-01 |
 | [930.100](930.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Règlement d'exécution de la loi sur la police du commerce |  | 1986-01-01 | 1986-01-01 |
 | [930.101](930.101%20R%C3%A8glement%20concernant%20les%20cas%20sp%C3%A9ciaux%20de%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Règlement concernant les cas spéciaux de la loi sur la police du commerce |  | 1991-07-03 | 1991-07-03 |
 | [930.102](930.102%20R%C3%A8glement%20concernant%20l%E2%80%99exploitation%20des%20jeux%20automatiques%20d%E2%80%99argent%E2%80%A6%20%28R%C3%A8glement%20sur%20les%20machines%20%C3%A0%20sous%29.md) | Règlement concernant l’exploitation des jeux automatiques d’argent dans les casinos | Règlement sur les machines à sous | 1999-01-01 | 1999-01-01 |
