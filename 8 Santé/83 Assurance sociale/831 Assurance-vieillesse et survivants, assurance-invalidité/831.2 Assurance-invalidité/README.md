@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [831.20](831.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9%20%28LAI%29.md) | Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI) | LAI | 1959-10-15 | 2001-01-01 ([RO 2000 2677](https://fedlex.data.admin.ch/eli/oc/2000/439)) |
-| [831.201](831.201%20R%C3%A8glement%20sur%20l%27assurance-invalidit%C3%A9%20%28RAI%29.md) | Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI) | RAI | 1961-01-01 | 2001-01-01 ([RO 2000 1199](https://fedlex.data.admin.ch/eli/oc/2000/193)) |
+| [831.201](831.201%20R%C3%A8glement%20sur%20l%27assurance-invalidit%C3%A9%20%28RAI%29.md) | Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI) | RAI | 1961-01-01 | 2002-01-01 ([RO 2002 200](https://fedlex.data.admin.ch/eli/oc/2002/35)) |
 | [831.201.813](831.201.813%20Ordonnance%20sur%20l%27encouragement%20de%20l%27aide%20aux%20invalides.md) | Ordonnance du 22 décembre 2000 sur l'encouragement de l'aide aux invalides |  | 2001-01-01 | 2001-01-01 ([RO 2001 294](https://fedlex.data.admin.ch/eli/oc/2001/60)) |
 | [831.232.21](831.232.21%20Ordonnance%20concernant%20les%20infirmit%C3%A9s%20cong%C3%A9nitales%20%28OIC%29.md) | Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC) | OIC | 1986-01-01 | 2001-01-01 ([RO 2000 2754](https://fedlex.data.admin.ch/eli/oc/2000/462)) |
 | [831.232.51](831.232.51%20Ordonnance%20concernant%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%E2%80%99assurance-invalidit%C3%A9%20%28OMAI%29.md) | Ordonnance concernant la remise de moyens auxiliaires par l’assurance-invalidité (OMAI) | OMAI | 1977-01-01 | 2001-01-01 ([RO 2000 3085](https://fedlex.data.admin.ch/eli/oc/2000/558)) |
