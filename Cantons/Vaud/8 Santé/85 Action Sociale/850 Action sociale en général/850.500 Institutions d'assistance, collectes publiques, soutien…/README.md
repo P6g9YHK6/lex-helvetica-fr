@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [850.509.1](850.509.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20%C2%ABFonds%20Henri%20Simon%C2%BB%20destin%C3%A9%20%C3%A0%20subvenir%20aux%20frais%20d%27hospitalisation%E2%80%A6%20%28AF-Simon%29.md) | Arrêté instituant un «Fonds Henri Simon» destiné à subvenir aux frais d'hospitalisation de malades tuberculeux, à Leysin | AF-Simon | 1933-01-01 | 1933-01-01 |
+| [850.515.1](850.515.1%20Arr%C3%AAt%C3%A9%20instituant%20une%20%C2%ABFondation%20Jaques%20et%20Charles%20Duc%C2%BB%2C%20%C3%A0%20Sassel%2C%20destin%C3%A9e%20%C3%A0%20une%20oeuvre%E2%80%A6%20%28Ain-Duc%29.md) | Arrêté instituant une «Fondation Jaques et Charles Duc», à Sassel, destinée à une oeuvre d'utilité publique | Ain-Duc | 1940-01-01 | 1940-01-01 |
 | [850.517](850.517%20D%C3%A9cret%20organisant%20l%27administration%20de%20la%20Fondation%20Bourgeois%20%28DO-Bourgeois%29.md) | Décret organisant l'administration de la Fondation Bourgeois | DO-Bourgeois | 1876-05-30 | 1876-05-30 |
 | [850.523.1](850.523.1%20Arr%C3%AAt%C3%A9%20instituant%20une%20Fondation%20Dr%20Ernest-Alfred%20Correvon%20en%20faveur%20de%20jeunes%20filles%E2%80%A6%20%28Ain-Correvon%29.md) | Arrêté instituant une "Fondation Dr Ernest-Alfred Correvon" en faveur de jeunes filles vaudoises habitant Lausanne | Ain-Correvon | 1929-02-18 | 1929-02-18 |
 | [850.527](850.527%20D%C3%A9cret%20instituant%20pour%20les%20jeunes%20orphelins%20pauvres%20du%20canton%20un%20%C3%A9tablissement%20rural%20dit%E2%80%A6%20%28Din-Desponds%29.md) | Décret instituant pour les jeunes orphelins pauvres du canton un établissement rural dit "Orphelinat Desponds-Montagnon", à Vufflens-la-Ville, et accordant dans ce but au Conseil d'Etat un crédit de 57 500 francs, pour construction d'une maison d'habitation avec dépendances | Din-Desponds | 1911-05-30 | 1911-05-30 |
