@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [417.105.1](417.105.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20suspension%20du%20subventionnement%20du%20sport%20scolaire%20facultatif.md) | Arrêté relatif à la suspension du subventionnement du sport scolaire facultatif |  | 1992-09-16 | 1992-09-16 |
 | [417.105.2](417.105.2%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20participation%20aux%20frais%20des%20cours%20de%20formation%20et%20de%20perfectionnement%E2%80%A6%20%28J%2BS%29.md) | Arrêté relatif à la participation aux frais des cours de formation et de perfectionnement Jeunesse et Sport (J+S) |  | 1992-11-15 | 1992-11-15 |
 | [417.106](417.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20proc%C3%A9dure%20relative%20aux%20demandes%20d%27autorisations%20de%20manifestations%20sportives.md) | Arrêté concernant la procédure relative aux demandes d'autorisations de manifestations sportives |  | 1996-06-21 | 1996-06-21 |
+| [417.110](417.110%20R%C3%A8glement%20du%20fonds%20des%20sports.md) | Règlement du fonds des sports |  | 1997-01-01 | 1997-01-01 |
