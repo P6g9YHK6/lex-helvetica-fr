@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [721.3.13](721.3.13%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20de%20La%20Souche%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière de La Souche, sur le territoire de la commune d'Arconciel |  | 2002-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [721.3.14](721.3.14%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20En%20Biff%C3%A9%2C%20sur%20le%20territoire%20des%20communes%20de%20Botterens%E2%80%A6.md) | Ordonnance concernant la réserve forestière En Biffé, sur le territoire des communes de Botterens, Châtel-sur-Montsalvens et Villarbeney |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [721.3.15](721.3.15%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20En%20Alli%C3%A8res%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière En Allières, sur le territoire de la commune de Hauteville |  | 2002-12-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [721.3.16](721.3.16%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20La%20Leyte%E2%80%93Mot%C3%A9lon%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière La Leyte–Motélon, sur le territoire de la commune de Charmey |  | 2003-11-01 | 2003-11-01 ([FR 2003_132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2949/pdf_file)) |
