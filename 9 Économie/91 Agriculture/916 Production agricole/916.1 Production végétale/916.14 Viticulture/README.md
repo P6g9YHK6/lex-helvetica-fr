@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [916.145.211](916.145.211%20Ordonnance%20de%20l%27OFAG%20concernant%20le%20contr%C3%B4le%20des%20mo%C3%BBts%20de%20raisin%2C%20jus%20de%20raisin%20et%20vins%20destin%C3%A9s%E2%80%A6.md) | Ordonnance de l'OFAG du 7 décembre 1998 concernant le contrôle des moûts de raisin, jus de raisin et vins destinés à l'exportation |  | 1999-01-01 | 2002-06-01 ([RO 2002 1381](https://fedlex.data.admin.ch/eli/oc/2002/213)) |
 | [916.146](916.146%20Ordonnance%20sur%20le%20contr%C3%B4le%20du%20commerce%20des%20vins.md) | Ordonnance du 28 mai 1997 sur le contrôle du commerce des vins |  | 1997-07-01 | 2002-06-01 ([RO 2002 1382](https://fedlex.data.admin.ch/eli/oc/2002/214)) |
 | [916.147.1](916.147.1%20Ordonnance%20sur%20l%27octroi%20de%20contributions%20pour%20l%27affectation%20d%27une%20partie%20de%20la%20r%C3%A9colte%20de%20raisin%E2%80%A6.md) | Ordonnance du 26 juin 2002 sur l'octroi de contributions pour l'affectation d'une partie de la récolte de raisin 2002 à l'élaboration de produits non alcooliques ou faiblement alcoolisés |  | 2002-08-01 | 2002-08-01 ([RO 2002 1940](https://fedlex.data.admin.ch/eli/oc/2002/292)) |
+| [916.147.2](916.147.2%20Ordonnance%20sur%20l%27octroi%20de%20contributions%20pour%20le%20maintien%20du%20vignoble%20suisse%20en%202003.md) | Ordonnance du 26 juin 2002 sur l'octroi de contributions pour le maintien du vignoble suisse en 2003 |  | 2002-08-01 | 2002-08-01 ([RO 2002 1943](https://fedlex.data.admin.ch/eli/oc/2002/293)) |
