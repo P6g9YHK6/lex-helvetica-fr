@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -24,5 +24,6 @@
 | [451.321](451.321%20D%C3%A9cision%20concernant%20la%20protection%20du%20lac%20de%20Morgins%20et%20de%20ses%20environs%20imm%C3%A9diats.md) | Décision concernant la protection du lac de Morgins et de ses environs immédiats |  | 1978-01-18 | 1978-01-18 |
 | [451.323](451.323%20D%C3%A9cision%20concernant%20la%20protection%20du%20marais%20des%20Rigoles%20%C3%A0%20Vionnaz.md) | Décision concernant la protection du marais des Rigoles à Vionnaz |  | 1991-09-11 | 1991-09-11 |
 | [451.324](451.324%20D%C3%A9cision%20concernant%20la%20protection%20des%20marais%20de%20Moosalpe%20%C3%A0%20T%C3%B6rbel.md) | Décision concernant la protection des marais de "Moosalpe" à Törbel |  | 1995-02-22 | 1995-02-22 |
+| [451.325](451.325%20D%C3%A9cision%20concernant%20la%20protection%20du%20haut-marais%20La%20Mara%C3%AEche%20de%20Plex%20%C3%A0%20Collonges.md) | Décision concernant la protection du haut-marais "La Maraîche de Plex" à Collonges |  | 1995-03-22 | 1995-03-22 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
