@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [E 1 13](E%201%2013%20Loi%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l’état civil | LEC | 2000-01-01 | 2000-01-01 |
+| [E 1 13.03](E%201%2013.03%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28REC%29.md) | Règlement sur l’état civil | REC | 2004-12-07 | 2004-12-07 |
 | [E 1 13.09](E%201%2013.09%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20changement%20de%20nom%20et%20de%20prononc%C3%A9%E2%80%A6%20%28REmNA%29.md) | Règlement fixant le tarif des émoluments en matière de changement de nom et de prononcé d'adoption | REmNA | 2001-09-27 | 2001-09-27 |
 | [E 1 16.03](E%201%2016.03%20R%C3%A8glement%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20membres%20du%20conseil%20d%E2%80%99administration%20de%20l%E2%80%99autorit%C3%A9%E2%80%A6%20%28RRSFIP%29.md) | Règlement fixant la rémunération des membres du conseil d’administration de l’autorité cantonale de surveillance des fondations et des institutions de prévoyance | RRSFIP | 2004-01-01 | 2004-01-01 |
 | [E 1 21.02](E%201%2021.02%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99activit%C3%A9%20%C3%A0%20titre%20professionnel%E2%80%A6%20%28ROAMCM%29.md) | Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant | ROAMCM | 2000-01-01 | 2000-01-01 |
