@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.193.413.32](0.193.413.32%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Espagne%20%281926%29.md) | Traité de conciliation et de règlement judiciaire du 20 avril 1926 entre la Suisse et l'Espagne |  | 1927-01-29 | 1927-01-29 ([RO 43 61](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
 | [0.193.413.36](0.193.413.36%20Trait%C3%A9%20d%27arbitrage%20et%20de%20conciliation%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20%281931%29.md) | Traité d'arbitrage et de conciliation du 16 février 1931 entre la Suisse et les États-Unis d'Amérique |  | 1932-05-23 | 1932-05-23 ([RO 48 298](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
 | [0.193.413.45](0.193.413.45%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Finlande%20%281927%29.md) | Traité de conciliation et de règlement judiciaire du 16 novembre 1927 entre la Suisse et la Finlande |  | 1928-06-11 | 1928-06-11 ([RO 44 418](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
+| [0.193.413.49](0.193.413.49%20Trait%C3%A9%20de%20conciliation%20et%20d%27arbitrage%20obligatoire%20avec%20la%20France%20%281925%29.md) | Traité de conciliation et d'arbitrage obligatoire du 6 avril 1925 entre la Suisse et la France |  | 1934-03-23 | 1934-03-23 ([RO 50 275](https://fedlex.data.admin.ch/eli/oc/50/266_275_314)) |
 | [0.193.413.72](0.193.413.72%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20la%20Gr%C3%A8ce%20%281925%29.md) | Traité de conciliation et de règlement judiciaire du 21 septembre 1925 entre la Suisse et la Grèce |  | 1929-02-28 | 1929-02-28 ([RO 45 60](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.54](0.193.414.54%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Italie%20%281924%29.md) | Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie |  | 1925-01-29 | 1925-01-29 ([RO 41 183](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Trait%C3%A9%20de%20r%C3%A8glement%20judiciaire%20avec%20le%20Japon%20%281924%29.md) | Traité de règlement judiciaire du 26 décembre 1924 entre la Suisse et le Japon |  | 1925-12-19 | 1925-12-19 ([RO 42 26](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
