@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
+![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [430](430%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>4 actes, voir le contenu</summary>📂 <a href="430%20Dispositions%20g%C3%A9n%C3%A9rales/430.1%20Organisation%20de%20l%27instruction%20publique/">430.1</a> Organisation de l&#x27;instruction publique (3)<br>📂 <a href="430%20Dispositions%20g%C3%A9n%C3%A9rales/430.2%20Corps%20enseignant/">430.2</a> Corps enseignant (1)</details> |
+| [430](430%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>5 actes, voir le contenu</summary>📂 <a href="430%20Dispositions%20g%C3%A9n%C3%A9rales/430.1%20Organisation%20de%20l%27instruction%20publique/">430.1</a> Organisation de l&#x27;instruction publique (4)<br>📂 <a href="430%20Dispositions%20g%C3%A9n%C3%A9rales/430.2%20Corps%20enseignant/">430.2</a> Corps enseignant (1)</details> |
 | [432](432%20Ecole%20obligatoire/) | Ecole obligatoire | <details><summary>3 actes, voir le contenu</summary>📂 <a href="432%20Ecole%20obligatoire/432.1%20%C3%89cole%20enfantine/">432.1</a> École enfantine (1)<br>📂 <a href="432%20Ecole%20obligatoire/432.2%20%C3%89cole%20obligatoire/">432.2</a> École obligatoire (2)</details> |
 | [433](433%20%C3%89cole%20moyenne%2C%20%C3%A9cole%20de%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%2C%20%C3%A9cole%20du%20degr%C3%A9%E2%80%A6/) | École moyenne, école de maturité spécialisée, école du degré diplôme | <details><summary>4 actes, voir le contenu</summary>📂 <a href="433%20%C3%89cole%20moyenne%2C%20%C3%A9cole%20de%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%2C%20%C3%A9cole%20du%20degr%C3%A9%E2%80%A6/433.1%20%C3%89cole%20moyenne/">433.1</a> École moyenne (2)<br>📂 <a href="433%20%C3%89cole%20moyenne%2C%20%C3%A9cole%20de%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%2C%20%C3%A9cole%20du%20degr%C3%A9%E2%80%A6/433.5%20%C3%89cole%20du%20degr%C3%A9%20dipl%C3%B4me%2C%20%C3%A9cole%20de%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e/">433.5</a> École du degré diplôme, école de maturité spécialisée (2)</details> |
 | [436](436%20Universit%C3%A9/) | Université | <details><summary>14 actes, voir le contenu</summary>📂 <a href="436%20Universit%C3%A9/436.1%20Dispositions%20g%C3%A9n%C3%A9rales/">436.1</a> Dispositions générales (1)<br>📂 <a href="436%20Universit%C3%A9/436.2%20Facult%C3%A9s%20particuli%C3%A8res/">436.2</a> Facultés particulières (5)<br>📂 <a href="436%20Universit%C3%A9/436.31%20Facult%C3%A9%20de%20th%C3%A9ologie%20catholique%20chr%C3%A9tienne%20et%20%C3%A9vang%C3%A9lique/">436.31</a> Faculté de théologie catholique chrétienne et évangélique (1)<br>📂 <a href="436%20Universit%C3%A9/436.4%20Droits%20de%20cours%20et%20%C3%A9moluments/">436.4</a> Droits de cours et émoluments (2)<br>📂 <a href="436%20Universit%C3%A9/436.5%20Pas%20de%20d%C3%A9signation/">436.5</a> Pas de désignation (2)<br>📂 <a href="436%20Universit%C3%A9/436.7%20Admission/">436.7</a> Admission (3)</details> |
