@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [0.193.414.54](0.193.414.54%20Trait%C3%A9%20de%20conciliation%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20l%27Italie%20%281924%29.md) | Traité de conciliation et de règlement judiciaire du 20 septembre 1924 entre la Suisse et l'Italie |  | 1925-01-29 | 1925-01-29 ([RO 41 183](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Trait%C3%A9%20de%20r%C3%A8glement%20judiciaire%20avec%20le%20Japon%20%281924%29.md) | Traité de règlement judiciaire du 26 décembre 1924 entre la Suisse et le Japon |  | 1925-12-19 | 1925-12-19 ([RO 42 26](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
 | [0.193.415.18](0.193.415.18%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20le%20Luxembourg%20%281929%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 16 septembre 1929 entre la Suisse et le Luxembourg |  | 1930-09-15 | 1930-09-15 ([RO 46 528](https://fedlex.data.admin.ch/eli/oc/46/520_528_534)) |
+| [0.193.415.23](0.193.415.23%20Trait%C3%A9%20de%20conciliation%2C%20d%27arbitrage%20et%20de%20r%C3%A8glement%20judiciaire%20avec%20Madagascar%20%281965%29.md) | Traité de conciliation, d'arbitrage et de règlement judiciaire du 11 mai 1965 entre la Suisse et Madagascar |  | 1967-02-04 | 1967-02-04 ([RO 1966 1591](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.415.98](0.193.415.98%20Trait%C3%A9%20de%20conciliation%20avec%20la%20Norv%C3%A8ge%20%281925%29.md) | Traité de conciliation du 21 août 1925 entre la Suisse et la Norvège |  | 1926-07-08 | 1926-07-08 ([RO 42 300](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
 | [0.193.416.36](0.193.416.36%20Trait%C3%A9%20de%20conciliation%20avec%20les%20Pays-Bas%20%281925%29.md) | Traité de conciliation du 12 décembre 1925 entre la Suisse et les Pays-Bas |  | 1927-06-11 | 1927-06-11 ([RO 43 154](https://fedlex.data.admin.ch/eli/oc/43/146_154_152)) |
 | [0.193.416.54](0.193.416.54%20Trait%C3%A9%20de%20conciliation%2C%20de%20r%C3%A8glement%20judiciaire%20et%20d%27arbitrage%20avec%20le%20Portugal%20%281928%29.md) | Traité de conciliation, de règlement judiciaire et d'arbitrage du 17 octobre 1928 entre la Suisse et le Portugal |  | 1929-11-09 | 1929-11-09 ([RO 45 532](https://fedlex.data.admin.ch/eli/oc/45/506_532_494)) |
