@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [0.946.291.541](0.946.291.541%20Accord%20de%20commerce%20et%20de%20paiements%20avec%20la%20R%C3%A9publique%20Argentine%20%281957%29.md) | Accord de commerce et de paiements du 25 novembre 1957 entre la Confédération Suisse et la République Argentine |  | 1957-11-26 | 1957-11-26 ([RO 1958 38](https://fedlex.data.admin.ch/eli/oc/1958/38_38_42)) |
 | [0.946.291.631](0.946.291.631%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20concernant%20les%20%C3%A9changes%20commerciaux%20et%20le%20service%E2%80%A6%20%281954%29.md) | Accord du 15 septembre 1954 entre la Confédération suisse et la République d'Autriche concernant les échanges commerciaux et le service des paiements |  | 1954-09-15 | 1954-09-15 ([RO 1954 1005](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
 | [0.946.291.721](0.946.291.721%20Trait%C3%A9%20de%20commerce%20avec%20l%27Union%20%C3%A9conomique%20belgo-luxembourgeoise%20%28avec%20protocole%20de%20signature%29.md) | Traité de commerce du 26 août 1929 entre la Suisse et l'Union économique belgo-luxembourgeoise (avec protocole de signature) |  | 1930-07-15 | 1947-12-21 |
+| [0.946.291.741](0.946.291.741%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281966%29.md) | Accord du 20 avril 1966 de commerce, de protection des investissements et de coopération technique entre la Confédération Suisse et la République du Dahomey |  | 1973-10-06 | 1973-10-06 ([RO 1973 1540](https://fedlex.data.admin.ch/eli/oc/1973/1540_1540_1540)) |
 | [0.946.291.981](0.946.291.981%20Accord%20commercial%20provisoire%20avec%20le%20Br%C3%A9sil%20%281936%29.md) | Accord commercial provisoire du 24 juillet 1936 entre la Suisse et le Brésil |  | 1936-08-01 | 1936-08-01 ([RO 52 671](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.161](0.946.292.161%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281969%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 6 mai 1969 entre la Confédération suisse et la République de Haute-Volta |  | 1969-09-15 | 1969-09-15 ([RO 1969 1084](https://fedlex.data.admin.ch/eli/oc/1969/1060_1084_1082)) |
 | [0.946.292.271](0.946.292.271%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281963%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 28 janvier 1963 entre la Confédération suisse et la République fédérale du Cameroun |  | 1964-04-06 | 1964-04-06 ([RO 1964 399](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
