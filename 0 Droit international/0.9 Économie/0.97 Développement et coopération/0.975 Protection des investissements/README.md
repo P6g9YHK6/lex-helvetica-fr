@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 64](https://img.shields.io/badge/Actes-64-A3261F)
+![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.975.212.3](0.975.212.3%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281992%29.md) | Accord du 22 septembre 1992 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie concernant la promotion et la protection réciproque des investissements |  | 1993-04-30 | 1993-04-30 ([RO 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.215.4](0.975.215.4%20Accord%20avec%20la%20R%C3%A9publique%20Argentine%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 12 avril 1991 entre la Confédération suisse et la République Argentine concernant la promotion et la protection réciproque des investissements |  | 1992-11-06 | 1992-11-06 ([RO 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
+| [0.975.216.7](0.975.216.7%20Accord%20avec%20la%20R%C3%A9publique%20populaire%20du%20Bangladesh%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%282000%29.md) | Accord du 14 octobre 2000 entre la Confédération suisse et la République populaire du Bangladesh concernant la promotion et la protection réciproque des investissements |  | 2001-09-03 | 2001-09-03 ([RO 2003 1629](https://fedlex.data.admin.ch/eli/oc/2003/254)) |
 | [0.975.216.8](0.975.216.8%20Accord%20avec%20la%20Barbade%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%20des%20investissements%20%281995%29.md) | Accord du 29 mars 1995 entre la Confédération suisse et la Barbade concernant la promotion et la protection réciproque des investissements |  | 1995-12-22 | 1995-12-22 ([RO 1999 637](https://fedlex.data.admin.ch/eli/oc/1999/94)) |
 | [0.975.216.9](0.975.216.9%20Accord%20avec%20la%20R%C3%A9publique%20de%20B%C3%A9larus%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281993%29.md) | Accord du 28 mai 1993 entre la Confédération suisse et la République de Bélarus concernant la promotion et la protection réciproque des investissements |  | 1994-07-13 | 1994-07-13 ([RO 1999 2067](https://fedlex.data.admin.ch/eli/oc/1999/322)) |
 | [0.975.219.4](0.975.219.4%20Accord%20avec%20la%20R%C3%A9publique%20du%20Botswana%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281998%29.md) | Accord du 26 juin 1998 entre la Confédération suisse et la République du Botswana concernant la promotion et la protection réciproque des investissements |  | 2000-04-13 | 2000-04-13 ([RO 2001 494](https://fedlex.data.admin.ch/eli/oc/2001/98)) |
