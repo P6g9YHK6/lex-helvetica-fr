@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.371](916.371%20Ordonnance%20sur%20le%20march%C3%A9%20des%20oeufs%20%28Ordonnance%20sur%20les%20oeufs%2C%20OO%29.md) | Ordonnance du 7 décembre 1998 sur le marché des oeufs (Ordonnance sur les oeufs, OO) | OO | 1999-01-01 | 2002-01-01 ([RO 2001 2513](https://fedlex.data.admin.ch/eli/oc/2001/372)) |
+| [916.371](916.371%20Ordonnance%20sur%20le%20march%C3%A9%20des%20%C5%93ufs%20%28Ordonnance%20sur%20les%20%C5%93ufs%2C%20OO%29.md) | Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO) | OO | 2004-01-01 | 2004-01-01 ([RO 2003 4947](https://fedlex.data.admin.ch/eli/oc/2003/735)) |
