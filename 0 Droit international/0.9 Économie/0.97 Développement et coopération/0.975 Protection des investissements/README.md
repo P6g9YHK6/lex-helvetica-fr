@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Actes
 
@@ -38,6 +38,7 @@
 | [0.975.252.7](0.975.252.7%20Convention%20avec%20le%20Gouvernement%20de%20Malaisie%20concernant%20l%27encouragement%E2%80%A6%20%28avec%20%C3%A9changes%20de%20lettres%29.md) | Convention du 1<sup>er</sup> mars 1978 entre le Gouvernement de la Confédération suisse et le Gouvernement de Malaisie concernant l'encouragement et la protection réciproque des investissements (avec échanges de lettres) |  | 1978-06-09 | 1978-06-09 ([RO 1978 1183](https://fedlex.data.admin.ch/eli/oc/1978/1183_1183_1183)) |
 | [0.975.254.1](0.975.254.1%20Accord%20avec%20la%20R%C3%A9publique%20du%20Mali%20concernant%20l%27encouragement%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281978%29.md) | Accord du 8 mars 1978 entre la Confédération suisse et la République du Mali concernant l'encouragement et la protection réciproque des investissements |  | 1978-12-08 | 1978-12-08 ([RO 1979 222](https://fedlex.data.admin.ch/eli/oc/1979/222_222_222)) |
 | [0.975.254.9](0.975.254.9%20Accord%20avec%20le%20Royaume%20du%20Maroc%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 17 décembre 1985 entre la Confédération suisse et le Royaume du Maroc concernant la promotion et la protection réciproques des investissements (avec prot.) |  | 1991-04-12 | 1991-04-12 ([RO 1991 1360](https://fedlex.data.admin.ch/eli/oc/1991/1360_1360_1360)) |
+| [0.975.255.4](0.975.255.4%20Accord%20avec%20la%20R%C3%A9publique%20de%20Maurice%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281998%29.md) | Accord du 26 novembre 1998 entre la Confédération suisse et la République de Maurice concernant la promotion et la protection réciproque des investissements |  | 2000-04-21 | 2000-04-21 ([RO 2002 41](https://fedlex.data.admin.ch/eli/oc/2002/9)) |
 | [0.975.256.3](0.975.256.3%20Accord%20avec%20les%20%C3%89tats-Unis%20Mexicains%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 10 juillet 1995 entre la Confédération suisse et les États-Unis Mexicains concernant la promotion et la protection réciproque des investissements (avec annexe et prot.) |  | 1996-03-14 | 1996-03-14 ([RO 2012 681](https://fedlex.data.admin.ch/eli/oc/2012/103)) |
 | [0.975.256.5](0.975.256.5%20Accord%20avec%20la%20R%C3%A9publique%20de%20Moldova%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281995%29.md) | Accord du 30 novembre 1995 entre la Confédération suisse et la République de Moldova concernant la promotion et la protection réciproque des investissements |  | 1996-11-29 | 1996-11-29 ([RO 1998 2595](https://fedlex.data.admin.ch/eli/oc/1998/2595_2595_2595)) |
 | [0.975.257.2](0.975.257.2%20Accord%20avec%20la%20Mongolie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%20des%20investissements%20%281997%29.md) | Accord du 29 janvier 1997 entre la Confédération suisse et la Mongolie concernant la promotion et la protection réciproque des investissements |  | 1999-09-09 | 1999-09-09 ([RO 2001 2475](https://fedlex.data.admin.ch/eli/oc/2001/363)) |
