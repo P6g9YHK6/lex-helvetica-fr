@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [837.101](837.101%20R%C3%A8glement%20fixant%20l%27organisation%20de%20la%20Caisse%20publique%20cantonale%20valaisanne%20de%20ch%C3%B4mage.md) | Règlement fixant l'organisation de la Caisse publique cantonale valaisanne de chômage |  | 1996-01-17 | 1996-01-17 |
 | [837.102](837.102%20R%C3%A8glement%20fixant%20les%20t%C3%A2ches%2C%20les%20comp%C3%A9tences%20et%20l%27organisation%20des%20commissions%20tripartites.md) | Règlement fixant les tâches, les compétences et l'organisation des commissions tripartites |  | 1996-05-01 | 1996-05-01 |
+| [837.105](837.105%20R%C3%A8glement%20sur%20la%20reconnaissance%20et%20la%20validation%20d%27acquis.md) | Règlement sur la reconnaissance et la validation d'acquis |  | 1997-04-09 | 1997-04-09 |
