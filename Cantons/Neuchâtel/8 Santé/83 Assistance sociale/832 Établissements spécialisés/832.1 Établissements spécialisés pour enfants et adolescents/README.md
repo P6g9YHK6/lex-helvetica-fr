@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [832.12](832.12%20D%C3%A9cret%20concernant%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Décret concernant la Fondation François-Louis Borel |  | 1968-01-12 | 1968-01-12 |
 | [832.121](832.121%20Acte%20constitutif%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Acte constitutif de la Fondation François-Louis Borel |  | 1968-12-06 | 1968-12-06 |
 | [832.122](832.122%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Arrêté concernant l'organisation de la Fondation François-Louis Borel |  | 1969-10-10 | 1969-10-10 |
+| [832.141](832.141%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20collective%20neuch%C3%A2teloise%20de%20travail%20pour%20le%20personnel%20%C3%A9ducatif%E2%80%A6.md) | Arrêté approuvant la convention collective neuchâteloise de travail pour le personnel éducatif et socio-professionnel et ses avenants Nos 2, 3, 4 et 5 |  | 1992-12-07 | 1992-12-07 |
 | [832.16](832.16%20Statuts%20de%20la%20fondation%20de%20la%20Maison%20des%20jeunes.md) | Statuts de la fondation de la Maison des jeunes |  | 1987-01-22 | 1987-01-22 |
