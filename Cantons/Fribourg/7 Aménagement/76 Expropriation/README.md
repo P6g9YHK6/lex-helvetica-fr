@@ -1,0 +1,11 @@
+# 📂 FR 76: Expropriation
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [76.61](76.61%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27expropriation.md) | Arrêté relatif à l'exécution de la loi fédérale du 20 juin 1930 sur l'expropriation |  | 1931-08-29 | 1931-08-29 |
