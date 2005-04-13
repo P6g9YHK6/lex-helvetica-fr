@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [L 2 05.18](L%202%2005.18%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20pour%20les%20contr%C3%B4les%20d%27assainissement%20relevant%20de%20la%20protection%E2%80%A6.md) | Règlement fixant les émoluments perçus pour les contrôles d'assainissement relevant de la protection des eaux |  | 1998-04-30 | 1998-04-30 |
 | [L 2 05.21](L%202%2005.21%20R%C3%A8glement%20relatif%20aux%20taxes%20d%27assainissement%20des%20eaux%20%28RTAss%29.md) | Règlement relatif aux taxes d'assainissement des eaux | RTAss | 2005-01-01 | 2005-01-01 |
 | [L 2 05.24](L%202%2005.24%20R%C3%A8glement%20instituant%20une%20commission%20des%20ports.md) | Règlement instituant une commission des ports |  | 1994-01-01 | 1994-01-01 |
+| [L 2 05.27](L%202%2005.27%20R%C3%A8glement%20relatif%20%C3%A0%20la%20renaturation%20des%20cours%20d%E2%80%99eau%20et%20des%20rives%20%28RRCER%29.md) | Règlement relatif à la renaturation des cours d’eau et des rives | RRCER | 2005-04-14 | 2005-04-14 |
 | [L 2 15](L%202%2015%20Acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%20de%20l%E2%80%99%C3%A9coulement%20des%20eaux%E2%80%A6%20%28AICRL%29.md) | Acte intercantonal concernant la correction et la régularisation de l’écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | AICRL | 1985-12-16 | 1985-12-16 |
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
 | [L 2 15.03](L%202%2015.03%20R%C3%A8glement%20sur%20la%20man%C5%93uvre%20de%20l%E2%80%99ouvrage%20de%20r%C3%A9gularisation%20du%20niveau%20du%20lac%20L%C3%A9man%20%C3%A0%20Gen%C3%A8ve%20%28RMORN%29.md) | Règlement sur la manœuvre de l’ouvrage de régularisation du niveau du lac Léman à Genève | RMORN | 1997-07-01 | 1997-07-01 |
