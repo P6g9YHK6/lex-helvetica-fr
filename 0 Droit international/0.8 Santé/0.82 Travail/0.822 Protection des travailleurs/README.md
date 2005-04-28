@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.822.711.6](0.822.711.6%20Convention%20no%206%20concernant%20le%20travail%20de%20nuit%20des%20enfants%20dans%20l%27industrie%20%281919%29.md) | Convention n<sup>o</sup> 6 du 28 novembre 1919 concernant le travail de nuit des enfants dans l'industrie |  | 1923-10-01 | 2005-04-29 ([RO 2005 2241](https://fedlex.data.admin.ch/eli/oc/2005/377)) |
 | [0.822.712.1](0.822.712.1%20Convention%20no%2011%20concernant%20les%20droits%20d%27association%20et%20de%20coalition%20des%20travailleurs%20agricoles%20%281921%29.md) | Convention n<sup>o</sup> 11 du 12 novembre 1921 concernant les droits d'association et de coalition des travailleurs agricoles |  | 1940-05-23 | 2004-08-27 ([RO 2005 1765](https://fedlex.data.admin.ch/eli/oc/2005/286)) |
 | [0.822.712.4](0.822.712.4%20Convention%20no%2014%20concernant%20l%27application%20du%20repos%20hebdomadaire%20dans%20les%20%C3%A9tablissements%E2%80%A6%20%281921%29.md) | Convention n<sup>o</sup> 14 du 17 novembre 1921 concernant l'application du repos hebdomadaire dans les établissements industriels |  | 1935-01-16 | 2005-01-28 ([RO 2005 1739](https://fedlex.data.admin.ch/eli/oc/2005/275)) |
 | [0.822.712.6](0.822.712.6%20Convention%20no%2016%20concernant%20l%27examen%20m%C3%A9dical%20obligatoire%20des%20enfants%20et%20des%20jeunes%20gens%20employ%C3%A9s%E2%80%A6%20%281921%29.md) | Convention n<sup>o</sup> 16 du 11 novembre 1921 concernant l'examen médical obligatoire des enfants et des jeunes gens employés à bord des bateaux |  | 1960-04-21 | 2004-11-03 ([RO 2005 1741](https://fedlex.data.admin.ch/eli/oc/2005/276)) |
