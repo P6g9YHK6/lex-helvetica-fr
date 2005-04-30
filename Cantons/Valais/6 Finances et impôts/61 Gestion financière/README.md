@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [611.1](611.1%20Loi%20sur%20la%20gestion%20et%20le%20contr%C3%B4le%20administratifs%20et%20financiers%20du%20canton%20%28LGCAF%29.md) | Loi sur la gestion et le contrôle administratifs et financiers du canton | LGCAF | 2005-05-01 | 2005-05-01 |
 | [611.102](611.102%20Ordonnance%20sur%20la%20gestion%20financi%C3%A8re%20des%20communes%20%28OGFCo%29.md) | Ordonnance sur la gestion financière des communes | OGFCo | 2004-07-01 | 2004-07-01 |
 | [611.103](611.103%20R%C3%A8glement%20concernant%20la%20repr%C3%A9sentation%20de%20l%27Etat%20devant%20les%20tribunaux.md) | Règlement concernant la représentation de l'Etat devant les tribunaux |  | 1989-06-09 | 1989-06-09 |
 | [612.1](612.1%20Loi%20sur%20le%20frein%20aux%20d%C3%A9penses%20et%20%C3%A0%20l%27endettement.md) | Loi sur le frein aux dépenses et à l'endettement |  | 2005-01-01 | 2005-01-01 |
