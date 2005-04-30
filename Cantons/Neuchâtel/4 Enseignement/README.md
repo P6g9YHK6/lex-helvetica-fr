@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 257](https://img.shields.io/badge/Actes-257-A3261F)
+![Actes: 258](https://img.shields.io/badge/Actes-258-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,4 @@
 | [41](41%20Enseignement/) | Enseignement | <details><summary>207 actes, voir le contenu</summary>📂 <a href="41%20Enseignement/410%20Scolarit%C3%A9%20obligatoire/">410</a> Scolarité obligatoire (56)<br>📂 <a href="41%20Enseignement/411%20Enseignement%20secondaire%20sup%C3%A9rieur/">411</a> Enseignement secondaire supérieur (10)<br>📂 <a href="41%20Enseignement/414%20Formation%20professionnelle/">414</a> Formation professionnelle (52)<br>📂 <a href="41%20Enseignement/415%20Formation%20du%20corps%20enseignant/">415</a> Formation du corps enseignant (13)<br>📂 <a href="41%20Enseignement/416%20Universit%C3%A9%20et%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/">416</a> Université et hautes écoles spécialisées (63)<br>📂 <a href="41%20Enseignement/417%20%C3%89ducation%20physique%20et%20sports/">417</a> Éducation physique et sports (6)<br>📂 <a href="41%20Enseignement/418%20Bourses/">418</a> Bourses (4)<br>📂 <a href="41%20Enseignement/419%20Constructions%20scolaires/">419</a> Constructions scolaires (3)</details> |
 | [44](44%20Science/) | Science | <details><summary>13 actes, voir le contenu</summary>📂 <a href="44%20Science/441%20Observatoire%20cantonal/">441</a> Observatoire cantonal (3)<br>📂 <a href="44%20Science/442%20Documentation/">442</a> Documentation (10)</details> |
 | [45](45%20Culture/) | Culture | <details><summary>7 actes, voir le contenu</summary>📂 <a href="45%20Culture/451.0%20Dispositions%20g%C3%A9n%C3%A9rales/">451.0</a> Dispositions générales (3)<br>📂 <a href="45%20Culture/451.2%20Musique/">451.2</a> Musique (4)</details> |
-| [46](46%20Environnement/) | Environnement | <details><summary>25 actes, voir le contenu</summary>📂 <a href="46%20Environnement/461%20Protection%20de%20la%20nature/">461</a> Protection de la nature (23)<br>📂 <a href="46%20Environnement/465%20Protection%20des%20animaux/">465</a> Protection des animaux (2)</details> |
+| [46](46%20Environnement/) | Environnement | <details><summary>26 actes, voir le contenu</summary>📂 <a href="46%20Environnement/461%20Protection%20de%20la%20nature/">461</a> Protection de la nature (24)<br>📂 <a href="46%20Environnement/465%20Protection%20des%20animaux/">465</a> Protection des animaux (2)</details> |
