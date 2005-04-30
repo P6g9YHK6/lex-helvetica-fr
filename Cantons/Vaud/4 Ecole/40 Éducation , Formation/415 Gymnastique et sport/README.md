@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [415.01](415.01%20LOI%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28LEPS%29.md) | LOI sur l'éducation physique et le sport | LEPS | 2005-05-01 | 2005-05-01 |
 | [415.01.1](415.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28RLEPS%29.md) | RÈGLEMENT d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport | RLEPS | 1991-07-01 | 1991-07-01 |
 | [415.01.2](415.01.2%20R%C3%88GLEMENT%20instituant%20un%20Fonds%20du%20sport%20%28RF-Sport%29.md) | RÈGLEMENT instituant un Fonds du sport | RF-Sport | 2002-06-01 | 2002-06-01 |
 | [415.11.1](415.11.1%20R%C3%88GLEMENT%20sur%20Jeunesse%20et%20Sport%20%28RJS%29.md) | RÈGLEMENT sur "Jeunesse et Sport" | RJS | 1977-09-01 | 1977-09-01 |

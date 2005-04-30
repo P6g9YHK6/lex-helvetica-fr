@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [173.01](173.01%20LOI%20d%27organisation%20judiciaire%20%28LOJV%29.md) | LOI d'organisation judiciaire | LOJV | 2005-05-01 | 2005-05-01 |
 | [173.01.1](173.01.1%20R%C3%88GLEMENT%20sur%20les%20offices%20judiciaires%20%28ROJ%29.md) | RÈGLEMENT sur les offices judiciaires | ROJ | 2004-03-10 | 2004-03-10 |
 | [173.01.2](173.01.2%20ARR%C3%8AT%C3%89%20sur%20les%20arrondissements%20judiciaires%20et%20le%20si%C3%A8ge%20des%20tribunaux%20d%27arrondissement%20%28AAJTJ%29.md) | ARRÊTÉ sur les arrondissements judiciaires et le siège des tribunaux d'arrondissement | AAJTJ | 2000-10-01 | 2000-10-01 |
 | [173.01.3](173.01.3%20R%C3%88GLEMENT%20d%27administration%20de%20l%27ordre%20judiciaire%20%28RAOJ%29.md) | RÈGLEMENT d'administration de l'ordre judiciaire | RAOJ | 2004-10-01 | 2004-10-01 |
