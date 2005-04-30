@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [831.2](831.2%20D%C3%A9cret%20portant%20cr%C3%A9ation%20d%27un%20fonds%20de%20d%C3%A9sendettement%20et%20de%20pr%C3%A9vention%20sociale%20en%20faveur%E2%80%A6.md) | Décret portant création d'un fonds de désendettement et de prévention sociale en faveur de la famille |  | 1994-05-01 | 1994-05-01 |
 | [831.3](831.3%20Loi%20sur%20l%27aide%20au%20d%C3%A9sendettement%20et%20%C3%A0%20la%20pr%C3%A9vention%20de%20l%27endettement%20%28LLPS%29.md) | Loi sur l'aide au désendettement et à la prévention de l'endettement | LLPS | 1999-01-01 | 1999-01-01 |
 | [831.30](831.30%20R%C3%A8glement%20du%20fonds%20de%20d%C3%A9sendettement%20et%20de%20pr%C3%A9vention%20%C3%A0%20l%27endettement%20%28RLLPS%29.md) | Règlement du fonds de désendettement et de prévention à l'endettement | RLLPS | 1999-08-11 | 1999-08-11 |
+| [831.4](831.4%20Loi%20sur%20l%27harmonisation%20et%20la%20coordination%20des%20prestations%20sociales%20%28LHaCoPS%29.md) | Loi sur l'harmonisation et la coordination des prestations sociales | LHaCoPS | 2005-05-01 | 2005-05-01 |
