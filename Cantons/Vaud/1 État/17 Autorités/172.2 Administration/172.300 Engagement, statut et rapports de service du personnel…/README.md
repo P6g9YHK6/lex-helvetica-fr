@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [172.31.8](172.31.8%20R%C3%A8glement%20sur%20le%2013e%20salaire%20%28R13%29.md) | Règlement sur le 13e salaire | R13 | 1990-01-01 | 1990-01-01 |
 | [172.312](172.312%20D%C3%A9cret%20instituant%2C%20pour%20les%20ann%C3%A9es%202005%2C%202006%20et%202007%2C%20un%20abattement%20sur%20les%20augmentations%E2%80%A6%20%28DCrise%29.md) | Décret instituant, pour les années 2005, 2006 et 2007, un abattement sur les augmentations annuelles du personnel de l'Etat et une contribution de crise | DCrise | 2005-01-01 | 2005-01-01 |
 | [172.312.1](172.312.1%20Arr%C3%AAt%C3%A9%20fixant%20les%20augmentations%20annuelles%20pour%20le%20personnel%20de%20l%27Etat%20de%20Vaud%20%28AAuPers%29.md) | Arrêté fixant les augmentations annuelles pour le personnel de l'Etat de Vaud | AAuPers | 2005-01-01 | 2005-01-01 |
+| [172.33](172.33%20Loi%20sur%20la%20dur%C3%A9e%20des%20fonctions%20publiques%20cantonales%20%28LDur%29.md) | Loi sur la durée des fonctions publiques cantonales | LDur | 2005-05-01 | 2005-05-01 |
