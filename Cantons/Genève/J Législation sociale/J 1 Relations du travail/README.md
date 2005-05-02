@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [J 1 20](J%201%2020%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20employ%C3%A9s%20%28LPGFE%29.md) | Loi protégeant les garanties fournies par les employés | LPGFE | 1959-04-01 | 1959-04-01 |
 | [J 1 30.04](J%201%2030.04%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20conditions%20d%27hygi%C3%A8ne%20et%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%28RComHyg%29.md) | Règlement de la commission consultative sur les conditions d'hygiène et de sécurité au travail | RComHyg | 2005-03-03 | 2005-03-03 |
 | [J 1 45](J%201%2045%20Loi%20sur%20les%20jours%20f%C3%A9ri%C3%A9s%20%28LJF%29.md) | Loi sur les jours fériés | LJF | 1991-01-01 | 1991-01-01 |
+| [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20pour%20les%20travailleurs%20de%20l%C3%82%C3%83%C2%A9conomie%20domestique%20%C3%83%20temps%20complet%E2%80%A6%20%28CTT-EDom%29.md) | Contrat-type de travail pour les travailleurs de lÂÃ©conomie domestique Ã temps complet et Ã temps partiel | CTT-EDom | 2005-05-03 | 2005-05-03 |
 | [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20r%C3%83%C2%A9glant%20les%20conditions%20de%20travail%20entre%20les%20employeurs%20agricoles%E2%80%A6%20%28CTT-Agri%29.md) | Contrat-type de travail rÃ©glant les conditions de travail entre les employeurs agricoles du canton de GenÃ ̈ve et les travailleurs agricoles | CTT-Agri | 2004-07-01 | 2004-07-01 |
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20r%C3%83%C2%A9glant%20les%20conditions%20de%20travail%20des%20travailleurs%E2%80%A6%20%28CTT-Flor%29.md) | Contrat-type de travail rÃ©glant les conditions de travail des travailleurs de la floriculture du canton de GenÃ ̈ve | CTT-Flor | 2004-07-01 | 2004-07-01 |
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20pour%20les%20travailleurs%20au%20pair%20%28CTT-TPMaj%29.md) | Contrat-type de travail pour les travailleurs au pair | CTT-TPMaj | 2004-07-01 | 2004-07-01 |
