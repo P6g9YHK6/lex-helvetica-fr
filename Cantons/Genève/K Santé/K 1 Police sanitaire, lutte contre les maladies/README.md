@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -45,6 +45,7 @@
 | [K 1 70.07](K%201%2070.07%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20des%20installations%20stationnaires%20%28RPRNI%29.md) | Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires | RPRNI | 2000-04-13 | 2000-04-13 |
 | [K 1 70.08](K%201%2070.08%20R%C3%A8glement%20sur%20la%20protection%20de%20l%27air%20%28RPAir%29.md) | Règlement sur la protection de l'air | RPAir | 2002-08-01 | 2002-08-01 |
 | [K 1 70.09](K%201%2070.09%20Arr%C3%AAt%C3%A9%20relatif%20au%20plan%20de%20mesures%20pr%C3%A9vu%20par%20les%20articles%2031%2C%2032%20et%2033%20de%20l%27ordonnance%E2%80%A6%20%28ArPMAir%29%20%282003%29.md) | Arrêté relatif au plan de mesures prévu par les articles 31, 32 et 33 de l'ordonnance fédérale sur la protection de l'air | ArPMAir | 2003-04-02 | 2003-04-02 |
+| [K 1 70.10](K%201%2070.10%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20bruit%20et%20les%20vibrations%20%28RPBV%29.md) | Règlement sur la protection contre le bruit et les vibrations | RPBV | 2005-05-05 | 2005-05-05 |
 | [K 1 70.11](K%201%2070.11%20R%C3%A8glement%20instituant%20une%20commission%20de%20protection%20contre%20les%20pollutions%20atmosph%C3%A9riques%E2%80%A6%20%28RComPASE%29.md) | Règlement instituant une commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog | RComPASE | 2002-08-29 | 2002-08-29 |
 | [K 1 70.12](K%201%2070.12%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20la%20r%C3%A9duction%20des%20risques%20li%C3%A9s%E2%80%A6%20%28RaORRChim%29.md) | Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques | RaORRChim | 2003-03-06 | 2003-03-06 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20sur%20les%20substances%20dangereuses%20dans%20l%27environnement%20b%C3%A2ti%20%28RSDEB%29.md) | Règlement sur les substances dangereuses dans l'environnement bâti | RSDEB | 1994-04-09 | 1994-04-09 |
