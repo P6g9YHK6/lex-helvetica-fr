@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [B 5 05.18](B%205%2005.18%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20personnel%20exer%C3%A7ant%20des%20fonctions%20manuelles%E2%80%A6%20%28RStFM%29.md) | Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des constructions et des technologies de l'information et du territoire | RStFM | 1998-11-12 | 1998-11-12 |
 | [B 5 15](B%205%2015%20Loi%20concernant%20le%20traitement%20et%20les%20diverses%20prestations%20allou%C3%A9s%20aux%20membres%20du%20personnel%E2%80%A6%20%28LTrait%29.md) | Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers | LTrait | 2005-01-01 | 2005-01-01 |
 | [B 5 15.01](B%205%2015.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20concernant%20le%20traitement%20et%20les%20diverses%20prestations%20allou%C3%A9s%E2%80%A6%20%28RTrait%29.md) | Règlement d'application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers | RTrait | 2004-10-07 | 2004-10-07 |
+| [B 5 15.04](B%205%2015.04%20R%C3%A8glement%20instituant%20une%20commission%20de%20r%C3%A9examen%20en%20mati%C3%A8re%20d%27%C3%A9valuation%20des%20fonctions%20%28RComEF%29.md) | Règlement instituant une commission de réexamen en matière d'évaluation des fonctions | RComEF | 2005-05-12 | 2005-05-12 |
 | [B 5 15.10](B%205%2015.10%20R%C3%A8glement%20relatif%20au%20traitement%20des%20charg%C3%A9es%20et%20charg%C3%A9s%20d%27enseignement%2C%20ma%C3%AEtresses%20et%20ma%C3%AEtres%E2%80%A6%20%28RTrEns%29.md) | Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, et suppléantes et suppléants | RTrEns | 2003-09-01 | 2003-09-01 |
 | [B 5 15.13](B%205%2015.13%20R%C3%A8glement%20relatif%20aux%20indemnit%C3%A9s%20du%20corps%20enseignant%20%28RICEPC%29.md) | Règlement relatif aux indemnités du corps enseignant | RICEPC | 2005-01-01 | 2005-01-01 |
 | [B 5 15.16](B%205%2015.16%20R%C3%A8glement%20sur%20les%20traitements%20du%20corps%20enseignant%20universitaire%20%28RTrCEU%29.md) | Règlement sur les traitements du corps enseignant universitaire | RTrCEU | 2005-01-01 | 2005-01-01 |
