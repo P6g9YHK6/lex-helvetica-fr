@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.916.051.41](0.916.051.41%20Arrangement%20sous%20forme%20d%27%C3%A9change%20de%20notes%20avec%20la%20Principaut%C3%A9%E2%80%A6%20%28avec%20appendice%20et%20annexes%29.md) | Arrangement sous forme d'échange de notes du 31 janvier 2003 entre la Confédération suisse et la Principauté de Liechtenstein concernant les modalités de la participation du Liechtenstein aux mesures de soutien du marché et des prix prises dans le cadre de la politique agricole (avec appendice et annexes) |  | 2003-12-23 | 2003-12-23 ([RO 2004 905](https://fedlex.data.admin.ch/eli/oc/2004/103)) |
 | [0.916.111.311](0.916.111.311%20Accord%20international%20sur%20les%20c%C3%A9r%C3%A9ales%20de%201995%20%281994%29.md) | Accord international sur les céréales de 1995 |  | 1995-07-01 | 2003-07-01 ([RO 2003 3232](https://fedlex.data.admin.ch/eli/oc/2003/438)) |
 | [0.916.113.1](0.916.113.1%20Accord%20international%20de%201992%20sur%20le%20sucre%20%281992%29.md) | Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe) |  | 1993-01-20 | 2003-06-24 ([RO 2003 2451](https://fedlex.data.admin.ch/eli/oc/2003/357)) |
+| [0.916.117.1](0.916.117.1%20Accord%20international%20de%202001%20sur%20le%20caf%C3%A9%20%282000%29.md) | Accord international de 2001 sur le café du 28 septembre 2000 (avec annexe) |  | 2005-05-17 | 2005-05-17 ([RO 2005 2647](https://fedlex.data.admin.ch/eli/oc/2005/460)) |
 | [0.916.118.1](0.916.118.1%20Accord%20international%20de%201993%20sur%20le%20cacao%20%281993%29.md) | Accord international de 1993 sur le cacao, du 16 juillet 1993 (avec annexes) |  | 1994-06-17 | 2001-10-01 ([RO 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
 | [0.916.125](0.916.125%20Accord%20portant%20mandat%20du%20Groupe%20d%27%C3%A9tude%20international%20du%20jute%202001%20%282001%29.md) | Accord du 13 mars 2001 portant mandat du Groupe d'étude international du jute 2001 (avec annexe) |  | 2002-01-01 | 2002-01-01 ([RO 2006 339](https://fedlex.data.admin.ch/eli/oc/2006/55)) |
 | [0.916.148](0.916.148%20Accord%20portant%20cr%C3%A9ation%20de%20l%27Organisation%20Internationale%20de%20la%20Vigne%20et%20du%20Vin%20%282001%29.md) | Accord du 3 avril 2001 portant création de l'Organisation Internationale de la Vigne et du Vin (avec annexes) |  | 2004-01-01 | 2004-01-01 ([RO 2004 4011](https://fedlex.data.admin.ch/eli/oc/2004/584)) |
