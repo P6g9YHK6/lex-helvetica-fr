@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [L 1 10.04](L%201%2010.04%20R%C3%A8glement%20portant%20sur%20l%27organisation%20du%20r%C3%A9seau%20routier%20%28RORR%29.md) | Règlement portant sur l'organisation du réseau routier | RORR | 2004-10-23 | 2004-10-23 |
 | [L 1 10.06](L%201%2010.06%20R%C3%A8glement%20sur%20les%20noms%20g%C3%A9ographiques%20et%20l%27adressage%20des%20b%C3%A2timents%20%28RNGAB%29.md) | Règlement sur les noms géographiques et l'adressage des bâtiments | RNGAB | 1998-03-01 | 1998-03-01 |
 | [L 1 10.09](L%201%2010.09%20R%C3%A8glement%20interdisant%20les%20travaux%20culturaux%20en%20dehors%20des%20limites%20des%20champs%20qui%20sont%E2%80%A6%20%28RITCLC%29.md) | Règlement interdisant les travaux culturaux en dehors des limites des champs qui sont en bordure des artères cantonales, communales ou privées ouvertes au public | RITCLC | 1967-06-24 | 1967-06-24 |
+| [L 1 10.15](L%201%2010.15%20R%C3%A8glement%20fixant%20le%20tarif%20des%20empi%C3%A9tements%20sur%20ou%20sous%20le%20domaine%20public%20%28RTEDP%29.md) | Règlement fixant le tarif des empiétements sur ou sous le domaine public | RTEDP | 2005-05-19 | 2005-05-19 |
 | [L 1 15](L%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LaLRN%29.md) | Loi d'application de la loi fédérale sur les routes nationales | LaLRN | 1994-06-25 | 1994-06-25 |
 | [L 1 20](L%201%2020%20Loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28LGD%29.md) | Loi sur la gestion des déchets | LGD | 2002-06-22 | 2002-06-22 |
 | [L 1 30.01](L%201%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99am%C3%A9nagement%E2%80%A6%20%28RaLAT%29.md) | Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire | RaLAT | 1994-01-01 | 1994-01-01 |
