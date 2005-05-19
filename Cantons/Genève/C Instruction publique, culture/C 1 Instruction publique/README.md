@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [C 1 05](C%201%2005%20Concordat%20intercantonal%20sur%20la%20coordination%20scolaire%20%28CICS%29.md) | Concordat intercantonal sur la coordination scolaire | CICS | 1971-06-09 | 1971-06-09 |
 | [C 1 05.0](C%201%2005.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20intercantonal%20sur%20la%20coordination%E2%80%A6%20%28L-CICS%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat intercantonal sur la coordination scolaire | L-CICS | 1971-06-19 | 1971-06-19 |
+| [C 1 10](C%201%2010%20Loi%20sur%20l%27instruction%20publique%20%28LIP%29.md) | Loi sur l'instruction publique | LIP | 2005-05-20 | 2005-05-20 |
 | [C 1 10.03](C%201%2010.03%20R%C3%A8glement%20d%27application%20de%20certaines%20dispositions%20de%20la%20loi%20sur%20l%27instruction%20publique%20%28RIP%29.md) | Règlement d'application de certaines dispositions de la loi sur l'instruction publique | RIP | 2001-04-05 | 2001-04-05 |
 | [C 1 10.04](C%201%2010.04%20R%C3%A8glement%20d%27application%20de%20l%27article%2016%20de%20la%20loi%20sur%20l%27instruction%20publique%20%28RLIP-16%29.md) | Règlement d'application de l'article 16 de la loi sur l'instruction publique | RLIP-16 | 2004-10-01 | 2004-10-01 |
 | [C 1 10.06](C%201%2010.06%20R%C3%A8glement%20fixant%20l%27%C3%A9molument%20pour%20l%27%C3%A9tablissement%20d%27attestations%20particuli%C3%A8res%20et%20de%20duplicatas.md) | Règlement fixant l'émolument pour l'établissement d'attestations particulières et de duplicatas |  | 1992-06-25 | 1992-06-25 |
