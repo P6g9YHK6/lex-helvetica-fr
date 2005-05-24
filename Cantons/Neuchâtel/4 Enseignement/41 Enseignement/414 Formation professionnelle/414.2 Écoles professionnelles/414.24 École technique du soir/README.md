@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,3 +18,5 @@
 | [414.250.3](414.250.3%20R%C3%A8glement%20de%20fili%C3%A8re%20de%20la%20formation%20d%27aide%20soignant%20et%20aide%20soignante%20en%20cours%20d%27emploi.md) | Règlement de filière de la formation d'aide soignant et aide soignante en cours d'emploi |  | 2003-08-15 | 2003-08-15 |
 | [414.250.4](414.250.4%20R%C3%A8glement%20de%20fili%C3%A8re%20de%20la%20formation%20d%27aide%20soignant%20et%20aide%20soignante%20en%20%C3%A9cole.md) | Règlement de filière de la formation d'aide soignant et aide soignante en école |  | 2003-08-01 | 2003-08-01 |
 | [414.250.5](414.250.5%20R%C3%A8glement%20de%20la%201re%20ann%C3%A9e%20en%20tronc%20commun%20de%20la%20formation%20d%27aide%20familiale%2C%20d%27assistant%E2%80%A6.md) | Règlement de la 1re année en tronc commun de la formation d'aide familiale, d'assistant et assistante en soins et santé communautaire et de gestionnaire en économie familiale |  | 2003-08-15 | 2003-08-15 |
+| [414.250.6](414.250.6%20R%C3%A8glement%20de%20fili%C3%A8re%20de%20la%20formation%20ES%20%C3%A0%20plein%20temps%20d%27%C3%A9ducateur%20et%20%C3%A9ducatrice%20de%20l%27enfance.md) | Règlement de filière de la formation ES à plein temps d'éducateur et éducatrice de l'enfance |  | 2005-05-25 | 2005-05-25 |
+| [414.250.61](414.250.61%20R%C3%A8glement%20de%20la%20fili%C3%A8re%20de%20formation%20ES%20en%20cours%20d%27emploi%20d%27%C3%A9ducateurs%20et%20%C3%A9ducatrices%20de%20l%27enfance.md) | Règlement de la filière de formation ES en cours d'emploi d'éducateurs et éducatrices de l'enfance |  | 2005-05-25 | 2005-05-25 |
