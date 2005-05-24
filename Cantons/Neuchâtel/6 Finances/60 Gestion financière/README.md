@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -22,5 +22,6 @@
 | [601.70](601.70%20Loi%20portant%20adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20sur%20les%20march%C3%A9s%20publics%20%28LAIMP%29.md) | Loi portant adhésion à l'Accord intercantonal sur les marchés publics | LAIMP | 2004-01-26 | 2004-01-26 |
 | [601.71](601.71%20Accord%20intercantonal%20sur%20les%20march%C3%A9s%20publics%20%28AIMP%29.md) | Accord intercantonal sur les marchés publics | AIMP | 2004-01-26 | 2004-01-26 |
 | [601.72](601.72%20Loi%20cantonale%20sur%20les%20march%C3%A9s%20publics%20%28LCMP%29.md) | Loi cantonale sur les marchés publics | LCMP | 2004-01-01 | 2004-01-01 |
+| [601.720](601.720%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20les%20march%C3%A9s%20publics%20%28RELCMP%29.md) | Règlement d'exécution de la loi cantonale sur les marchés publics | RELCMP | 2005-05-25 | 2005-05-25 |
 | [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 1999-04-01 |
 | [601.80](601.80%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20subventions%20%28RELSub%29.md) | Règlement d'exécution de la loi sur les subventions | RELSub | 2003-02-05 | 2003-02-05 |
