@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -16,6 +16,8 @@
 | [701.015](701.015%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la modification du plan directeur cantonal de l'aménagement du territoire |  | 1998-04-08 | 1998-04-08 |
 | [701.016](701.016%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire%20par%20la%20fiche%E2%80%A6.md) | Arrêté complétant le plan directeur cantonal de l'aménagement du territoire par la fiche de coordination "Planification cantonale pour l'implantation d'un relais routier à proximité de la jonction autoroutière de Perreux (A5 Treytel-Areuse)" |  | 2001-08-29 | 2001-08-29 |
 | [701.017](701.017%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire%20par%20la%20fiche%E2%80%A6.md) | Arrêté complétant le plan directeur cantonal de l'aménagement du territoire par la fiche de coordination "Planification cantonale pour l'implantation de deux parcs d'éoliennes en vue de la production d'énergie électrique" |  | 2001-08-29 | 2001-08-29 |
+| [701.018](701.018%20Arr%C3%AAt%C3%A9%20modifiant%20le%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté modifiant le plan directeur cantonal de l'aménagement du territoire |  | 2005-05-25 | 2005-05-25 |
+| [701.019](701.019%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire%20par%20la%20fiche%E2%80%A6.md) | Arrêté complétant le plan directeur cantonal de l'aménagement du territoire par la fiche de coordination "Zone de maintien de l'habitat rural" |  | 2005-05-25 | 2005-05-25 |
 | [701.03](701.03%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20provisoire%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20modifiant%20la%20loi%20sur%20l%27am%C3%A9nagement%E2%80%A6.md) | Arrêté concernant l'application provisoire de la loi fédérale modifiant la loi sur l'aménagement du territoire |  | 2001-10-17 | 2001-10-17 |
 | [701.05](701.05%20D%C3%A9cret%20concernant%20la%20protection%20des%20marais%2C%20des%20sites%20mar%C3%A9cageux%20et%20des%20zones%20alluviales%E2%80%A6.md) | Décret concernant la protection des marais, des sites marécageux et des zones alluviales d'importance nationale |  | 1990-08-29 | 1990-08-29 |
 | [701.06](701.06%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20le%20d%C3%A9partement%20charg%C3%A9%20de%20l%27application%20du%20d%C3%A9cret%20concernant%20la%20protection%E2%80%A6%20%281990%29.md) | Arrêté désignant le département chargé de l'application du décret concernant la protection des marais, des sites marécageux et des zones alluviales d'importance nationale |  | 1990-08-29 | 1990-08-29 |
