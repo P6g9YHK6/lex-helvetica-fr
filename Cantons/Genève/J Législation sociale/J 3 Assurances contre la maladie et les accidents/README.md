@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -23,4 +23,5 @@
 | [J 3 20.03](J%203%2020.03%20R%C3%A8glement%20concernant%20la%20caisse%20nationale%20suisse%20d%27assurance%20en%20cas%20d%27accidents%20%28RCNA%29.md) | Règlement concernant la caisse nationale suisse d'assurance en cas d'accidents | RCNA | 1959-04-01 | 1959-04-01 |
 | [J 3 20.06](J%203%2020.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20m%C3%A9dicales%20pour%20la%20caisse%20nationale%20suisse%E2%80%A6%20%28RTMCNA%29.md) | Règlement fixant le tarif des prestations médicales pour la caisse nationale suisse d'assurance en cas d'accidents | RTMCNA | 1994-01-01 | 1994-01-01 |
 | [J 3 20.09](J%203%2020.09%20R%C3%A8glement%20concernant%20les%20apprentis%20qui%20fr%C3%A9quentent%20%C3%A0%20temps%20plein%20un%20%C3%A9tablissement%20scolaire%20%28RAES%29.md) | Règlement concernant les apprentis qui fréquentent à temps plein un établissement scolaire | RAES | 1984-01-01 | 1984-01-01 |
+| [J 3 25.04](J%203%2025.04%20R%C3%A8glement%20concernant%20les%20prestations%20aux%20%C3%A9l%C3%A8ves%20et%20%C3%A9tudiants%20victimes%20d%27accidents%20%28RPEVA%29.md) | Règlement concernant les prestations aux élèves et étudiants victimes d'accidents | RPEVA | 2005-05-26 | 2005-05-26 |
 | [J 3 55.03](J%203%2055.03%20R%C3%A8glement%20relatif%20au%20subside%20compl%C3%A9mentaire%20accord%C3%A9%20pour%20l%27enseignement%20destin%C3%A9%20aux%20mineurs%E2%80%A6%20%28RSCEMI%29.md) | Règlement relatif au subside complémentaire accordé pour l'enseignement destiné aux mineurs invalides | RSCEMI | 2004-01-01 | 2004-01-01 |
