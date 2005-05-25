@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [K 3 05](K%203%2005%20Loi%20sur%20l%27exercice%20des%20professions%20de%20la%20sant%C3%A9%2C%20les%20%C3%A9tablissements%20m%C3%A9dicaux%20et%20diverses%E2%80%A6%20%28LPS%29.md) | Loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical | LPS | 2001-09-01 | 2001-09-01 |
+| [K 3 05.01](K%203%2005.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27exercice%20des%20professions%20de%20la%20sant%C3%A9%2C%20les%20%C3%A9tablissements%E2%80%A6.md) | Règlement d'exécution de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical |  | 2005-05-26 | 2005-05-26 |
 | [K 3 05.04](K%203%2005.04%20R%C3%A8glement%20concernant%20le%20fonctionnement%20des%20permanences%20m%C3%A9dico-chirurgicales%20et%20des%20permanences%E2%80%A6.md) | Règlement concernant le fonctionnement des permanences médico-chirurgicales et des permanences dentaires |  | 2005-03-03 | 2005-03-03 |
 | [K 3 05.12](K%203%2005.12%20R%C3%A8glement%20concernant%20les%20hygi%C3%A9nistes%20dentaires.md) | Règlement concernant les hygiénistes dentaires |  | 2004-03-04 | 2004-03-04 |
 | [K 3 05.16](K%203%2005.16%20R%C3%A8glement%20fixant%20les%20comp%C3%A9tences%20des%20d%C3%A9partements%20en%20mati%C3%A8re%20de%20professions%20de%20la%20sant%C3%A9%20%28RCDPS%29.md) | Règlement fixant les compétences des départements en matière de professions de la santé | RCDPS | 1994-01-01 | 1994-01-01 |
