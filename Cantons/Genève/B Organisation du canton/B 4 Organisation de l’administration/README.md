@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [B 4 05.10](B%204%2005.10%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27administration%20cantonale%20%28ROAC%29.md) | Règlement sur l'organisation de l'administration cantonale | ROAC | 2005-05-26 | 2005-05-26 |
 | [B 4 05.14](B%204%2005.14%20R%C3%A8glement%20fixant%20les%20attributions%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux%20des%20d%C3%A9partement%20%28RSGC%29.md) | Règlement fixant les attributions des secrétaires généraux des département | RSGC | 2004-01-29 | 2004-01-29 |
 | [B 4 05.20](B%204%2005.20%20R%C3%A8glement%20sur%20l%27ouverture%20des%20bureaux%20de%20l%27administration%20cantonale%20%28ROBAC%29.md) | Règlement sur l'ouverture des bureaux de l'administration cantonale | ROBAC | 1988-01-01 | 1988-01-01 |
 | [B 4 05.22](B%204%2005.22%20R%C3%A8glement%20de%20l%27office%20du%20personnel%20%28ROPE%29.md) | Règlement de l'office du personnel | ROPE | 1998-04-30 | 1998-04-30 |
@@ -24,3 +25,4 @@
 | [B 4 40](B%204%2040%20Loi%20sur%20la%20statistique%20publique%20cantonale%20%28LStat%29.md) | Loi sur la statistique publique cantonale | LStat | 2001-08-16 | 2001-08-16 |
 | [B 4 40.01](B%204%2040.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20statistique%20publique%20cantonale%20%28RStat%29.md) | Règlement d'exécution de la loi sur la statistique publique cantonale | RStat | 2002-03-01 | 2002-03-01 |
 | [B 4 40.05](B%204%2040.05%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20requis%20pour%20les%20prestations%20de%20l%27office%20cantonal%E2%80%A6%20%28REmStat%29.md) | Règlement sur les émoluments requis pour les prestations de l'office cantonal de la statistique | REmStat | 1993-07-01 | 1993-07-01 |
+| [B 4 40.09](B%204%2040.09%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20de%20statistique%20socio-sanitaire.md) | Règlement instituant une commission consultative de statistique socio-sanitaire |  | 2005-05-26 | 2005-05-26 |
