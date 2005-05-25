@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -15,6 +15,8 @@
 | [B 5 05.12](B%205%2005.12%20R%C3%A8glement%20d%E2%80%99application%20concernant%20l%E2%80%99horaire%20variable%20avec%20enregistrement%20m%C3%A9canique%20des%20temps%E2%80%A6%20%28RHV%29.md) | Règlement d’application concernant l’horaire variable avec enregistrement mécanique des temps de travail | RHV | 2001-08-01 | 2001-08-01 |
 | [B 5 05.15](B%205%2005.15%20R%C3%A8glement%20concernant%20la%20responsabilit%C3%A9%20des%20caissiers%20des%20services%20de%20l%E2%80%99administration%20cantonale%20%28RRCS%29.md) | Règlement concernant la responsabilité des caissiers des services de l’administration cantonale | RRCS | 1994-01-01 | 1994-01-01 |
 | [B 5 05.18](B%205%2005.18%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20personnel%20exer%C3%A7ant%20des%20fonctions%20manuelles%20%28RStFM%29.md) | Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles | RStFM | 1998-11-12 | 1998-11-12 |
+| [B 5 10.04](B%205%2010.04%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20corps%20enseignant%20primaire%2C%20secondaire%20et%20tertiaire%20B%20%28RStCE%29.md) | Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B | RStCE | 2005-05-26 | 2005-05-26 |
+| [B 5 10.12](B%205%2010.12%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20corps%20enseignant%20du%20centre%20de%20formation%E2%80%A6%20%28RSt-CEFOPS%29.md) | Règlement fixant le statut des membres du corps enseignant du centre de formation professionnelle santé-social | RSt-CEFOPS | 2005-05-26 | 2005-05-26 |
 | [B 5 15](B%205%2015%20Loi%20concernant%20le%20traitement%20et%20les%20diverses%20prestations%20allou%C3%A9s%20aux%20membres%20du%20personnel%E2%80%A6%20%28LTrait%29.md) | Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers | LTrait | 2005-01-01 | 2005-01-01 |
 | [B 5 15.01](B%205%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20le%20traitement%20et%20les%20diverses%20prestations%20allou%C3%A9s%E2%80%A6%20%28RTrait%29.md) | Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers | RTrait | 2004-10-07 | 2004-10-07 |
 | [B 5 15.04](B%205%2015.04%20R%C3%A8glement%20instituant%20une%20commission%20de%20r%C3%A9examen%20en%20mati%C3%A8re%20d%27%C3%A9valuation%20des%20fonctions%20%28RComEF%29.md) | Règlement instituant une commission de réexamen en matière d'évaluation des fonctions | RComEF | 2005-05-12 | 2005-05-12 |
