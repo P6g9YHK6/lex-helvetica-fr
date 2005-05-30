@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [761.10](761.10%20Loi%20d%27introduction%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20sur%20la%20circulation%20routi%C3%A8re%20%28LI-LCR%29.md) | Loi d'introduction des prescriptions fédérales sur la circulation routière | LI-LCR | 2005-05-31 | 2005-05-31 |
 | [761.100](761.100%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20sur%20la%20circulation%20routi%C3%A8re.md) | Arrêté d'exécution de la loi d'introduction des prescriptions fédérales sur la circulation routière |  | 2000-05-01 | 2000-05-01 |
 | [761.102](761.102%20Arr%C3%AAt%C3%A9%20sur%20l%27emploi%20des%20v%C3%A9hicules%20automobiles%20%C3%A0%20chenilles.md) | Arrêté sur l'emploi des véhicules automobiles à chenilles |  | 1990-10-08 | 1990-10-08 |
 | [761.104](761.104%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20aux%20directions%20de%20police%20locale%20des%20villes%20de%20Neuch%C3%A2tel%2C%20Le%20Locle%E2%80%A6.md) | Arrêté déléguant aux directions de police locale des villes de Neuchâtel, Le Locle et La Chaux-de-Fonds le droit d'intervenir à l'égard des détenteurs de cyclomoteurs |  | 1972-02-04 | 1972-02-04 |
