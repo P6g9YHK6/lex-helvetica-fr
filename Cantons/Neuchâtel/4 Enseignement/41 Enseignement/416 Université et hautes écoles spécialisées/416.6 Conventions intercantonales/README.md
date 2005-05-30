@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [416.633.1](416.633.1%20Accord%20visant%20%C3%A0%20la%20cr%C3%A9ation%20d%27une%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20commune%20aux%20cantons%20de%20Berne%E2%80%A6%20%28HEP-BEJUNE%29.md) | Accord visant à la création d'une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEP/BEJUNE) |  | 1998-03-02 | 1998-03-02 |
 | [416.633.10](416.633.10%20Arr%C3%AAt%C3%A9%20cr%C3%A9ant%20l%27Institut%20p%C3%A9dagogique%20neuch%C3%A2telois.md) | Arrêté créant l'Institut pédagogique neuchâtelois |  | 2001-01-01 | 2001-01-01 |
 | [416.633.2](416.633.2%20Concordat%20intercantonal%20instituant%20la%20Haute%20Ecole%20P%C3%A9dagogique%20commune%E2%80%A6%20%28Concordat%20HEP-BEJUNE%29.md) | Concordat intercantonal instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel | Concordat HEP-BEJUNE | 2000-08-31 | 2000-08-31 |
+| [416.633.3](416.633.3%20Loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28HEP-BEJUNE%29.md) | Loi sur la Haute école pédagogique (HEP-BEJUNE) |  | 2005-05-31 | 2005-05-31 |
 | [416.633.301](416.633.301%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20reconnaissance%20des%20titres%20d%C3%A9livr%C3%A9s%20par%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20BEJUNE.md) | Arrêté relatif à la reconnaissance des titres délivrés par la Haute école pédagogique BEJUNE |  | 2003-03-19 | 2003-03-19 |
 | [416.633.302](416.633.302%20Arr%C3%AAt%C3%A9%20fixant%20la%20classification%20de%20fonction%20des%20ma%C3%AEtres%20d%27%C3%A9ducation%20physique%20et%20sportive%20%28EPS%29%E2%80%A6.md) | Arrêté fixant la classification de fonction des maîtres d'éducation physique et sportive (EPS) en possession d'un titre universitaire ou HES |  | 2003-08-15 | 2003-08-15 |
 | [416.634](416.634%20Convention%20intercantonale%20sur%20la%20haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20suisse%20occidentale%20%28HES-SO%29.md) | Convention intercantonale sur la haute école spécialisée de suisse occidentale | HES-SO | 1998-04-01 | 1998-04-01 |

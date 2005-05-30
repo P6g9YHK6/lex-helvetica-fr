@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [561.1](561.1%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-05-31 | 2005-05-31 |
 | [561.100](561.100%20R%C3%A8glement%20sur%20l%27usage%20des%20armes%20par%20la%20police.md) | Règlement sur l'usage des armes par la police |  | 1988-12-05 | 1988-12-05 |
 | [561.13](561.13%20Arr%C3%AAt%C3%A9%20concernant%20les%20dispositifs%20d%27alarmes.md) | Arrêté concernant les dispositifs d'alarmes |  | 2004-03-10 | 2004-03-10 |
 | [561.130](561.130%20Directives%20concernant%20l%27application%20de%20l%27arr%C3%AAt%C3%A9%20du%20Conseil%20d%27Etat%20concernant%20les%20dispositifs%E2%80%A6.md) | Directives concernant l'application de l'arrêté du Conseil d'Etat concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol |  | 2004-03-10 | 2004-03-10 |

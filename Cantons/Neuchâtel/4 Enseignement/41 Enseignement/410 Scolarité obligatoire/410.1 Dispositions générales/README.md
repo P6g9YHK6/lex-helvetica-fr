@@ -2,16 +2,18 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2005-05-31 |
 | [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20ou%20la%20participation%20de%20l%E2%80%99Etat%E2%80%A6%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement ou la participation de l’Etat à des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2005-01-01 |
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20scolarisation%20des%20%C3%A9l%C3%A8ves%20relevant%20du%20domaine%20de%20l%E2%80%99asile%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté relatif à la scolarisation des élèves relevant du domaine de l’asile et des élèves sans-papiers dans la scolarité obligatoire |  | 1993-02-01 | 1993-02-01 |
 | [410.111](410.111%20Arr%C3%AAt%C3%A9%20fixant%20la%20participation%20de%20l%27Etat%20%C3%A0%20diverses%20d%C3%A9penses%20scolaires%20communales%20%282005%29.md) | Arrêté fixant la participation de l'Etat à diverses dépenses scolaires communales |  | 2005-01-01 | 2005-01-01 |
 | [410.115](410.115%20Arr%C3%AAt%C3%A9%20relatif%20aux%20droits%20d%27auteurs%20factur%C3%A9s%20%C3%A0%20l%27Etat.md) | Arrêté relatif aux droits d'auteurs facturés à l'Etat |  | 2005-01-01 | 2005-01-01 |
+| [410.131](410.131%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Loi sur l'enseignement secondaire supérieur |  | 2005-05-31 | 2005-05-31 |
 | [410.131.0](410.131.0%20D%C3%A9cret%20concernant%20la%20r%C3%A9organisation%20de%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Décret concernant la réorganisation de l'enseignement secondaire supérieur |  | 2005-01-01 | 2005-01-01 |
 | [410.132](410.132%20R%C3%A8glement%20de%20la%20CDIP%20sur%20la%20reconnaissance%20des%20certificats%20de%20maturit%C3%A9%20gymnasiale%20%28RRM%29.md) | Règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale | RRM | 1995-08-01 | 1995-08-01 |
 | [410.132.1](410.132.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20grilles%20horaires%20de%20la%20maturit%C3%A9%20gymnasiale.md) | Arrêté concernant les grilles horaires de la maturité gymnasiale |  | 1998-08-01 | 1998-08-01 |
