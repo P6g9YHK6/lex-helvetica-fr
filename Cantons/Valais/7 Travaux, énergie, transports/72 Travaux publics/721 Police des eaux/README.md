@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [721.1](721.1%20Loi%20sur%20les%20cours%20d%27eau%20%28LDNACE%29.md) | Loi sur les cours d'eau | LDNACE | 1996-05-01 | 1996-05-01 |
+| [721.8](721.8%20Loi%20sur%20l%27utilisation%20des%20forces%20hydrauliques%20%28LcFH%29.md) | Loi sur l'utilisation des forces hydrauliques | LcFH | 2005-06-01 | 2005-06-01 |
 | [721.800](721.800%20R%C3%A8glement%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27utilisation%20des%20forces%20hydrauliques%20%28RELcFH%29.md) | Règlement concernant l'exécution de la loi sur l'utilisation des forces hydrauliques | RELcFH | 1990-07-04 | 1990-07-04 |
 | [721.801](721.801%20R%C3%A8glement%20concernant%20l%27application%20de%20l%27article%2046%20de%20la%20loi%E2%80%A6%20%28R%C3%A8glement%20sur%20l%27assurance%20RC%29.md) | Règlement concernant l'application de l'article 46 de la loi sur l'utilisation des forces hydrauliques | Règlement sur l'assurance RC | 1990-11-23 | 1990-11-23 |
 | [721.802](721.802%20Arr%C3%AAt%C3%A9%20sur%20l%27utilisation%20des%20bisses%20d%C3%A9rivant%20l%27eau%20des%20rivi%C3%A8res%20concessionn%C3%A9es.md) | Arrêté sur l'utilisation des bisses dérivant l'eau des rivières concessionnées |  | 1924-10-17 | 1924-10-17 |
