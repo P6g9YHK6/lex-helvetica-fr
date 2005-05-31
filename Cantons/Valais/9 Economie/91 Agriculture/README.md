@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -28,5 +28,6 @@
 | [916.406](916.406%20Loi%20abrogeant%20la%20loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27exercice%20intercantonal%20du%20commerce%20de%20b%C3%A9tail.md) | Loi abrogeant la loi d'adhésion au concordat sur l'exercice intercantonal du commerce de bétail |  | 1925-01-01 | 1925-01-01 |
 | [916.407](916.407%20Loi%20d%27application%20concernant%20la%20destruction%20non%20dommageable%20des%20cadavres%20d%27animaux.md) | Loi d'application concernant la destruction non dommageable des cadavres d'animaux |  | 1996-05-01 | 1996-05-01 |
 | [916.471](916.471%20Arr%C3%AAt%C3%A9%20concernant%20la%20lutte%20contre%20les%20pneumonies%20porcines%20contagieuses.md) | Arrêté concernant la lutte contre les pneumonies porcines contagieuses |  | 2003-04-01 | 2003-04-01 |
+| [916.472](916.472%20R%C3%A8glement%20fixant%20les%20frais%20et%20les%20indemnit%C3%A9s%20dans%E2%80%A6%20%28R%C3%A8glement%20sur%20les%20frais%20v%C3%A9t%C3%A9rinaires%2C%20RFv%29.md) | Règlement fixant les frais et les indemnités dans le domaine vétérinaire | Règlement sur les frais vétérinaires, RFv | 2005-06-01 | 2005-06-01 |
 | [916.6](916.6%20Loi%20abrogeant%20la%20loi%20concernant%20l%27assurance%20du%20b%C3%A9tail.md) | Loi abrogeant la loi concernant l'assurance du bétail |  | 1996-03-15 | 1996-03-15 |
 | [917.100](917.100%20Ordonnance%20concernant%20l%27assurance%20contre%20les%20accidents%20professionnels%20et%20la%20pr%C3%A9vention%20des%20accidents%E2%80%A6.md) | Ordonnance concernant l'assurance contre les accidents professionnels et la prévention des accidents dans l'agriculture |  | 1972-01-01 | 1972-01-01 |
