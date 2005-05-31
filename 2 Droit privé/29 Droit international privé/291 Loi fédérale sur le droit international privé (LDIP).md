@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20040701/fr"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/fr"
+version_date: "2005-06-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 1er juin 2004)
+du 18 décembre 1987 (Etat le 3 mai 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -386,9 +386,9 @@ L’exercice des droits civils est régi par le droit du domicile. Un changement
 
 Un changement de nom intervenu à l’étranger est reconnu en Suisse s’il est valable dans l’Etat du domicile ou dans l’Etat national du requérant.
 
-#### 4. Transcription à l’état civil
+##### 4. Transcription à l’état civil
 
-##### Art. 40 <a id="art-40"></a>
+###### Art. 40 <a id="art-40"></a>
 
 La transcription du nom dans les registres de l’état civil a lieu conformément aux principes suisses sur la tenue des registres.
 
@@ -779,7 +779,7 @@ Sont compétentes pour prononcer l’adoption les autorités judiciaires ou admi
 
 Lorsque ni l’enfant ni le parent défendeur n’ont de domicile ou de résidence habituelle en Suisse et que l’un d’eux est suisse, les tribunaux du lieu d’origine sont compétents.
 
-##### 3. Prétentions de tiers
+###### 3. Prétentions de tiers
 
 ###### Art. 81 <a id="art-81"></a>
 
@@ -834,33 +834,33 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 ### I. Compétence
 
-#### 1. Principe
+### 1. Principe
 
-##### Art. 86 <a id="art-86"></a>
+#### Art. 86 <a id="art-86"></a>
 
 <sup>1</sup> Les autorités judiciaires ou administratives suisses du dernier domicile du défunt sont compétentes pour prendre les mesures nécessaires au règlement de la succession et connaître des litiges successoraux.
 
 <sup>2</sup> Est réservée la compétence exclusive revendiquée par l’Etat du lieu de situation des immeubles.
 
-#### 2. For d’origine
+### 2. For d’origine
 
-##### Art. 87 <a id="art-87"></a>
+#### Art. 87 <a id="art-87"></a>
 
 <sup>1</sup> Les autorités judiciaires ou administratives du lieu d’origine du défunt sont compétentes pour régler la succession d’un Suisse domicilié à l’étranger à son décès dans la mesure où les autorités étrangères ne s’en occupent pas.
 
 <sup>2</sup> Les autorités du lieu d’origine sont toujours compétentes lorsque, par un testament ou un pacte successoral, un Suisse ayant eu son dernier domicile à l’étranger soumet à la compétence ou au droit suisse l’ensemble de sa succession ou la part de celle-ci se trouvant en Suisse. L’art. 86, al. 2, est réservé.
 
-#### 3. For du lieu de situation
+### 3. For du lieu de situation
 
-##### Art. 88 <a id="art-88"></a>
+#### Art. 88 <a id="art-88"></a>
 
 <sup>1</sup> Si un étranger, domicilié à l’étranger à son décès, laisse des biens en Suisse, les autorités judiciaires ou administratives suisses du lieu de situation sont compétentes pour régler la part de succession sise en Suisse dans la mesure où les autorités étrangères ne s’en occupent pas.
 
 <sup>2</sup> S’il y a des biens en différents lieux, l’autorité suisse saisie la première est compétente.
 
-#### 4. Mesures conservatoires
+### 4. Mesures conservatoires
 
-##### Art. 89 <a id="art-89"></a>
+#### Art. 89 <a id="art-89"></a>
 
 Si le défunt avait son dernier domicile à l’étranger et laisse des biens en Suisse, les autorités suisses du lieu de situation de ces biens prennent les mesures nécessaires à la protection provisionnelle de ceux-ci.
 
@@ -948,6 +948,15 @@ Les tribunaux du lieu de situation des immeubles en Suisse sont exclusivement co
 <sup>1</sup> Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la résidence habituelle du défendeur sont compétents pour connaître des actions réelles mobilières.
 
 <sup>2</sup> Si le défendeur n’a ni domicile ni résidence habituelle en Suisse, les tribunaux suisses du lieu de situation des biens sont compétents.
+
+#### 3. Biens culturels
+
+##### Art. 98*a*[^art_98a-1] <a id="art-98a"></a>
+
+Le tribunal du domicile ou du siège du défendeur ou le tribunal du lieu où se trouve le bien culturel est compétent pour connaître des actions en retour au sens de l’art. 9 de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_98a-2].
+
+[^art_98a-1]: Introduit par l’art. 32 ch. 3 de la loi du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RS 444.1).
+[^art_98a-2]: RS 444.1
 
 ### II. Droit applicable
 
