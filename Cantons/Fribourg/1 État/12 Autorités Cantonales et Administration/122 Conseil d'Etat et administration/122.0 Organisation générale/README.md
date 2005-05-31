@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.0.1](122.0.1%20Loi%20sur%20l%27organisation%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20%28LOCEA%29.md) | Loi sur l'organisation du Conseil d'Etat et de l'administration | LOCEA | 2002-01-01 | 2004-09-01 ([FR 2004_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2471/pdf_file)) |
+| [122.0.1](122.0.1%20Loi%20sur%20l%27organisation%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20%28LOCEA%29.md) | Loi sur l'organisation du Conseil d'Etat et de l'administration | LOCEA | 2002-01-01 | 2005-06-01 ([FR 2004_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2605/pdf_file)) |
 | [122.0.12](122.0.12%20Ordonnance%20fixant%20les%20attributions%20des%20Directions%20du%20Conseil%20d%27Etat%20et%20de%20la%20Chancellerie%E2%80%A6%20%28OADir%29.md) | Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Chancellerie d'Etat | OADir | 2003-01-01 | 2005-01-01 ([FR 2004_166](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2655/pdf_file)) |
 | [122.0.13](122.0.13%20Ordonnance%20d%C3%A9signant%20les%20unit%C3%A9s%20administratives%20des%20Directions%20du%20Conseil%20d%27Etat%E2%80%A6.md) | Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat |  | 2003-01-01 | 2005-01-01 ([FR 2004_166](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2655/pdf_file)) |
 | [122.0.17](122.0.17%20Ordonnance%20sur%20la%20gestion%20des%20s%C3%A9ances%20du%20Conseil%20d%27Etat%20%28OGSCE%29.md) | Ordonnance sur la gestion des séances du Conseil d'Etat | OGSCE | 1996-07-01 | 1996-07-01 |
