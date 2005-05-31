@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [129.4.11](129.4.11%20Arr%C3%AAt%C3%A9%20concernant%20les%20cartes%20de%20l%C3%A9gitimation%20pour%20magistrats%20et%20collaborateurs%20de%20l%27Etat.md) | Arrêté concernant les cartes de légitimation pour magistrats et collaborateurs de l'Etat |  | 1987-01-01 | 2003-01-01 ([FR 2003_027](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2737/pdf_file)) |
+| [129.4.11](129.4.11%20Arr%C3%AAt%C3%A9%20concernant%20les%20cartes%20de%20l%C3%A9gitimation%20pour%20magistrats%20et%20collaborateurs%20de%20l%27Etat.md) | Arrêté concernant les cartes de légitimation pour magistrats et collaborateurs de l'Etat |  | 1987-01-01 | 2005-06-01 ([FR 2005_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2007/pdf_file)) |
