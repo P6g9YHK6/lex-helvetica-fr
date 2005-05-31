@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [412.101.220.08](412.101.220.08%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e%20en%20restauration-employ%C3%A9%E2%80%A6.md) | Ordonnance sur la formation professionnelle initiale d’employée en restauration/employé en restauration |  | 2005-01-01 | 2005-01-01 ([RO 2005 1039](https://fedlex.data.admin.ch/eli/oc/2005/129)) |
 | [412.101.220.09](412.101.220.09%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20de%20gestionnaire%20en%20intendance.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale de gestionnaire en intendance |  | 2005-01-01 | 2005-01-01 ([RO 2005 1097](https://fedlex.data.admin.ch/eli/oc/2005/144)) |
 | [412.101.220.10](412.101.220.10%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99informaticienne-informaticien.md) | Ordonnance sur la formation professionnelle initiale d’informaticienne/informaticien |  | 2005-01-01 | 2005-01-01 ([RO 2005 1589](https://fedlex.data.admin.ch/eli/oc/2005/242)) |
+| [412.101.220.15](412.101.220.15%20Ordonnance%20de%20l%27OFFT%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20podologie-assistant%E2%80%A6.md) | Ordonnance de l'OFFT du 13 mai 2005 sur la formation professionnelle initiale d'assistante en podologie/assistant en podologie |  | 2005-06-01 | 2005-06-01 ([RO 2005 2915](https://fedlex.data.admin.ch/eli/oc/2005/477)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordonnance%20concernant%20l%27Institut%20suisse%20de%20p%C3%A9dagogie%20pour%20la%20formation%20professionnelle.md) | Ordonnance du 7 septembre 1983 concernant l'Institut suisse de pédagogie pour la formation professionnelle |  | 1983-10-01 | 2001-04-01 ([RO 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
