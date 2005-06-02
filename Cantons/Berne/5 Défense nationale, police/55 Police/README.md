@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [551](551%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>2 actes, voir le contenu</summary>📄 <a href="551%20Dispositions%20g%C3%A9n%C3%A9rales/551.331%20Ordonnance%20concernant%20l%27identification%20judiciaire.md">551.331</a> Ordonnance concernant l&#x27;identification judiciaire<br>📄 <a href="551%20Dispositions%20g%C3%A9n%C3%A9rales/551.332%20Ordonnance%20sur%20l%27utilisation%20d%27appareils%E2%80%A6%20%28Ordonnance%20sur%20la%20vid%C3%A9osurveillance%2C%20OVid%29.md">551.332</a> Ordonnance sur l&#x27;utilisation d&#x27;appareils de vidéosurveillance lors de manifestations de masse et dans les lieux publics</details> |
+| [551](551%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>3 actes, voir le contenu</summary>📄 <a href="551%20Dispositions%20g%C3%A9n%C3%A9rales/551.1%20Loi%20sur%20la%20police%20%28LPol%29.md">551.1</a> Loi sur la police<br>📄 <a href="551%20Dispositions%20g%C3%A9n%C3%A9rales/551.331%20Ordonnance%20concernant%20l%27identification%20judiciaire.md">551.331</a> Ordonnance concernant l&#x27;identification judiciaire<br>📄 <a href="551%20Dispositions%20g%C3%A9n%C3%A9rales/551.332%20Ordonnance%20sur%20l%27utilisation%20d%27appareils%E2%80%A6%20%28Ordonnance%20sur%20la%20vid%C3%A9osurveillance%2C%20OVid%29.md">551.332</a> Ordonnance sur l&#x27;utilisation d&#x27;appareils de vidéosurveillance lors de manifestations de masse et dans les lieux publics</details> |
 | [552](552%20Police%20cantonale/) | Police cantonale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="552%20Police%20cantonale/552.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPC%29.md">552.1</a> Loi sur la Police cantonale</details> |
 | [555](555%20Repos%20dominical%20et%20jours%20f%C3%A9ri%C3%A9s/) | Repos dominical et jours fériés | <details><summary>1 actes, voir le contenu</summary>📄 <a href="555%20Repos%20dominical%20et%20jours%20f%C3%A9ri%C3%A9s/555.1%20Loi%20sur%20le%20repos%20pendant%20les%20jours%20f%C3%A9ri%C3%A9s%20officiels%20%28LRep%29.md">555.1</a> Loi sur le repos pendant les jours fériés officiels</details> |
 | [556](556%20Dispositions%20relatives%20aux%20fun%C3%A9railles/) | Dispositions relatives aux funérailles | <details><summary>2 actes, voir le contenu</summary>📄 <a href="556%20Dispositions%20relatives%20aux%20fun%C3%A9railles/556.1%20D%C3%A9cret%20concernant%20les%20inhumations.md">556.1</a> Décret concernant les inhumations<br>📄 <a href="556%20Dispositions%20relatives%20aux%20fun%C3%A9railles/556.2%20D%C3%A9cret%20concernant%20la%20cr%C3%A9mation.md">556.2</a> Décret concernant la crémation</details> |
