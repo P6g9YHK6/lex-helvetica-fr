@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2005-02-05 |
 | [F 1 05.03](F%201%2005.03%20R%C3%A8glement%20concernant%20le%20traitement%20des%20fonctionnaires%20de%20police%20%28RTFP%29.md) | Règlement concernant le traitement des fonctionnaires de police | RTFP | 2005-02-01 | 2005-02-01 |
+| [F 1 05.04](F%201%2005.04%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20des%20membres%20du%20corps%20de%20police%20%28RComPol%29.md) | Règlement instituant une commission paritaire des membres du corps de police | RComPol | 2005-06-07 | 2005-06-07 |
 | [F 1 05.05](F%201%2005.05%20R%C3%A8glement%20concernant%20l%27%C3%A9charpe%20du%20chef%20de%20la%20police%2C%20des%20commissaires%20et%20officiers%20de%20police.md) | Règlement concernant l'écharpe du chef de la police, des commissaires et officiers de police |  | 1993-12-09 | 1993-12-09 |
 | [F 1 05.06](F%201%2005.06%20R%C3%A8glement%20concernant%20les%20uniformes%20de%20la%20gendarmerie%20%28RUG%29.md) | Règlement concernant les uniformes de la gendarmerie | RUG | 1999-01-01 | 1999-01-01 |
 | [F 1 05.09](F%201%2005.09%20R%C3%A8glement%20fixant%20les%20cong%C3%A9s%20annuels%20des%20fonctionnaires%20de%20police%20%28RCAFP%29.md) | Règlement fixant les congés annuels des fonctionnaires de police | RCAFP | 1988-06-09 | 1988-06-09 |
