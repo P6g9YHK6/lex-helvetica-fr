@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -12,4 +12,3 @@
 | [152.141](152.141%20Ordonnance%20r%C3%A9gissant%20les%20indemnit%C3%A9s%20de%20frais%20des%20membres%20du%20gouvernement%20et%20le%20droit%20d%27utiliser%E2%80%A6%20%28OIG%29.md) | Ordonnance régissant les indemnités de frais des membres du gouvernement et le droit d'utiliser les infrastructures cantonales | OIG | 2003-01-01 | 2003-01-01 ([BE 20-105](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3725/pdf_file)) |
 | [152.191](152.191%20Vereinbarung%20%C3%BCber%20die%20gegenseitige%20Information%20und%20Zusammenarbeit%20der%20nordwestschweizerischen%E2%80%A6.md) | Vereinbarung über die gegenseitige Information und Zusammenarbeit der nordwestschweizerischen Kantone |  | 1972-01-21 | 1972-01-21 |
 | [152.191.1](152.191.1%20Reglement%20%C3%BCber%20die%20gegenseitige%20Information%20der%20Kantonsregierungen%E2%80%A6%20%28Informationsreglement%29.md) | Reglement über die gegenseitige Information der Kantonsregierungen der Nordwestschweiz | Informationsreglement | 1972-01-21 | 1972-01-21 |
-| [152.192](152.192%20Conf%C3%A9rence%20des%20Gouvernements%20des%20cantons%20de%20Suisse%20occidentale.md) | Conférence des Gouvernements des cantons de Suisse occidentale |  | 1993-12-09 | 1993-12-09 |
