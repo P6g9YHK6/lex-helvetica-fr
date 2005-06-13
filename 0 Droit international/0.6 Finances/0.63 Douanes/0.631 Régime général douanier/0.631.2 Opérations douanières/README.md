@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 120](https://img.shields.io/badge/Actes-120-A3261F)
+![Actes: 121](https://img.shields.io/badge/Actes-121-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.631.20](0.631.20%20Convention%20internationale%20pour%20la%20simplification%20et%20l%27harmonisation%20des%20r%C3%A9gimes%20douaniers%20%281973%29.md) | Convention internationale du 18 mai 1973 pour la simplification et l'harmonisation des régimes douaniers (avec annexes) |  | 1977-07-13 | 2005-04-26 ([RO 2005 2229](https://fedlex.data.admin.ch/eli/oc/2005/372)) |
 | [0.631.24](0.631.24%20Convention%20relative%20%C3%A0%20l%27admission%20temporaire%20%281990%29.md) | Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes) |  | 1995-08-11 | 2005-06-07 ([RO 2005 2621](https://fedlex.data.admin.ch/eli/oc/2005/455)) |
+| [0.631.242.011](0.631.242.011%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20de%20mat%C3%A9riel%20scientifique%20%281968%29.md) | Convention douanière du 11 juin 1968 relative à l'importation temporaire de matériel scientifique |  | 1974-02-14 | 2005-06-14 ([RO 1974 606](https://fedlex.data.admin.ch/eli/oc/1974/606_606_606)) |
 | [0.631.242.012](0.631.242.012%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20de%20mat%C3%A9riel%20p%C3%A9dagogique%20%281970%29.md) | Convention douanière du 8 juin 1970 relative à l'importation temporaire de matériel pédagogique (avec annexe) |  | 1974-02-14 | 1991-10-01 ([RO 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
 | [0.631.242.03](0.631.242.03%20Convention%20relative%20%C3%A0%20la%20simplification%20des%20formalit%C3%A9s%20dans%20les%20%C3%A9changes%20de%20marchandises%20%281987%29.md) | Convention du 20 mai 1987 relative à la simplification des formalités dans les échanges de marchandises (avec annexes) |  | 1988-01-01 | 2000-12-20 ([RO 2018 1193](https://fedlex.data.admin.ch/eli/oc/2018/183)) |
 | [0.631.242.031](0.631.242.031%20D%C3%A9cision%20no%201-95%20de%20la%20Commission%20mixte%2C%20concernant%20les%20invitations%20lanc%C3%A9es%E2%80%A6%20%28avec%20lettres%29.md) | Décision n<sup>o</sup> 1/95 de la Commission mixte du 26 octobre 1995, concernant les invitations lancées à la République de Pologne, la République de Hongrie, la République tchèque et  la République slovaque pour adhérer à la convention du 20 mai 1987 sur la simplification des formalités dans les échanges de marchandises (avec lettres) |  | 1996-01-01 | 1996-01-01 ([RO 1996 1053](https://fedlex.data.admin.ch/eli/oc/1996/1053_1053_1053)) |
