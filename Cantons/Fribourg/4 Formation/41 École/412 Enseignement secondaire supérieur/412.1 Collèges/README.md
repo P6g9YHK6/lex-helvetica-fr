@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [412.1.81](412.1.81%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20du%20Gymnase%20intercantonal%20de%20la%20Broye%20%28RGYB%29.md) | Règlement général du Gymnase intercantonal de la Broye | RGYB | 2004-12-02 | 2004-12-02 |
 | [412.1.82](412.1.82%20R%C3%A8glement%20du%20personnel%20et%20de%20la%20pr%C3%A9voyance%20professionnelle%20du%20Gymnase%20intercantonal%20de%20la%20Broye%20%28RPPP%29.md) | Règlement du personnel et de la prévoyance professionnelle du Gymnase intercantonal de la Broye | RPPP | 2005-03-22 | 2005-03-22 |
 | [412.1.83](412.1.83%20R%C3%A8glement%20de%20gestion%20financi%C3%A8re%20et%20du%20fonds%20de%20r%C3%A9serve%20du%20Gymnase%20intercantonal%20de%20la%20Broye%20%28RGFF%29.md) | Règlement de gestion financière et du fonds de réserve du Gymnase intercantonal de la Broye | RGFF | 2005-03-22 | 2005-03-22 |
+| [412.1.84](412.1.84%20R%C3%A8glement%20de%20la%20Commission%20de%20recours%20du%20Gymnase%20intercantonal%20de%20la%20Broye%20%28RCR%29.md) | Règlement de la Commission de recours du Gymnase intercantonal de la Broye | RCR | 2005-06-16 | 2005-06-16 |
