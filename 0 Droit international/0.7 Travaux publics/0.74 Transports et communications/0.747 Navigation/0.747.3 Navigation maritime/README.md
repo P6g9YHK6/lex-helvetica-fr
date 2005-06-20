@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [0.747.305.411](0.747.305.411%20Convention%20internationale%20sur%20les%20lignes%20de%20charge%20%281966%29.md) | Convention internationale du 5 avril 1966 sur les lignes de charge (avec annexes) |  | 1968-07-23 | 2005-03-11 ([RO 2005 1851](https://fedlex.data.admin.ch/eli/oc/2005/309)) |
 | [0.747.305.412](0.747.305.412%20Convention%20internationale%20de%201969%20sur%20le%20jaugeage%20des%20navires%20%281969%29.md) | Convention internationale de 1969 sur le jaugeage des navires, du 23 juin 1969 (avec annexes et appendices) |  | 1982-07-18 | 2004-11-08 ([RO 2005 1299](https://fedlex.data.admin.ch/eli/oc/2005/194)) |
 | [0.747.305.91](0.747.305.91%20Convention%20portant%20cr%C3%A9ation%20de%20l%27organisation%20maritime%20internationale%20%281948%29.md) | Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes) |  | 1958-03-17 | 2003-08-27 ([RO 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
+| [0.747.313.24](0.747.313.24%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20relatives%20%C3%A0%20la%20comp%C3%A9tence%E2%80%A6%20%281952%29.md) | Convention internationale du 10 mai 1952 pour l'unification de certaines règles relatives à la compétence civile en matière d'abordage |  | 1955-09-14 | 2005-06-21 ([RO 1954 767](https://fedlex.data.admin.ch/eli/oc/1954/749_767_663)) |
 | [0.747.323.1](0.747.323.1%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20sur%20la%20saisie%20conservatoire%E2%80%A6%20%281952%29.md) | Convention internationale du 10 mai 1952 pour l'unification de certaines règles sur la saisie conservatoire des navires de mer |  | 1956-02-24 | 2005-05-27 ([RO 2005 2337](https://fedlex.data.admin.ch/eli/oc/2005/399)) |
 | [0.747.331.52](0.747.331.52%20Convention%20internationale%20sur%20la%20limitation%20de%20la%20responsabilit%C3%A9%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention internationale du 10 octobre 1957 sur la limitation de la responsabilité des propriétaires de navires de mer (avec protocole de signature) |  | 1968-05-31 | 2005-02-10 ([RO 2005 1599](https://fedlex.data.admin.ch/eli/oc/2005/246)) |
 | [0.747.331.521](0.747.331.521%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20sur%20la%20limitation%E2%80%A6%20%281979%29.md) | Protocole du 21 décembre 1979 portant modification de la Convention internationale sur la limitation de la responsabilité des propriétaires de navires de mer du 10 octobre 1957 |  | 1988-04-20 | 2005-02-10 ([RO 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
