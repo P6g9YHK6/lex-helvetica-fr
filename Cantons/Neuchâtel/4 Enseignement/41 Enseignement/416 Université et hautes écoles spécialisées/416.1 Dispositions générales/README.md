@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2005-05-31 |
+| [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%2C%20extraordinaires%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires, extraordinaires, professeur-e-s assistant-e-s, directeurs de recherche et directrices de recherche |  | 2005-07-01 | 2005-07-01 |
 | [416.101.1](416.101.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20montant%20de%20la%20finance%20d%27inscription%20per%C3%A7ue%20par%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel |  | 2004-02-18 | 2004-02-18 |
 | [416.101.5](416.101.5%20R%C3%A8glement%20concernant%20l%27admission%20des%20personnes%20non%20titulaires%20d%27une%20maturit%C3%A9%20gymnasiale.md) | Règlement concernant l'admission des personnes non titulaires d'une maturité gymnasiale |  | 2001-01-01 | 2001-01-01 |
 | [416.103](416.103%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9mun%C3%A9ration%20des%20charg%C3%A9s%20de%20cours%20et%20des%20charg%C3%A9s%20d%27enseignement%20de%20l%27Universit%C3%A9.md) | Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université |  | 1995-08-30 | 1995-08-30 |
