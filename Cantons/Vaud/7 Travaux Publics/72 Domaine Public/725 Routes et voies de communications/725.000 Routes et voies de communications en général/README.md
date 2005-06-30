@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [725.01](725.01%20LOI%20sur%20les%20routes%20%28LRou%29.md) | LOI sur les routes | LRou | 2005-07-01 | 2005-07-01 |
 | [725.01.1](725.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20les%20routes%20%28RLRou%29.md) | RÈGLEMENT d'application de la loi du 10 décembre 1991 sur les routes | RLRou | 2004-12-24 | 2004-12-24 |
 | [725.01.2](725.01.2%20R%C3%88GLEMENT%20sur%20la%20classification%20des%20routes%20cantonales%20%28RCRC%29.md) | RÈGLEMENT sur la classification des routes cantonales | RCRC | 1998-03-25 | 1998-03-25 |
 | [725.01.3](725.01.3%20R%C3%88GLEMENT%20sur%20la%20hi%C3%A9rarchie%20des%20routes%20cantonales%20%28RHRC%29.md) | RÈGLEMENT sur la hiérarchie des routes cantonales | RHRC | 1998-02-25 | 1998-02-25 |
