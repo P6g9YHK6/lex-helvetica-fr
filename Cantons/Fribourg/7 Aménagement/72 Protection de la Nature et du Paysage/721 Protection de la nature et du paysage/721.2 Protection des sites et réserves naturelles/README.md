@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -11,6 +11,8 @@
 | [721.2.31](721.2.31%20R%C3%A8glement%20concernant%20la%20r%C3%A9serve%20naturelle%20du%20lac%20de%20P%C3%A9rolles.md) | Règlement concernant la réserve naturelle du lac de Pérolles |  | 1983-05-31 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [721.2.51](721.2.51%20R%C3%A8glement%20concernant%20la%20protection%20de%20la%20r%C3%A9serve%20du%20Vanil-Noir.md) | Règlement concernant la protection de la réserve du Vanil-Noir |  | 1983-01-11 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
 | [721.2.512](721.2.512%20R%C3%A8glement%20concernant%20les%20surveillants%20volontaires%20de%20la%20r%C3%A9serve%20naturelle%20du%20Vanil-Noir.md) | Règlement concernant les surveillants volontaires de la réserve naturelle du Vanil-Noir |  | 2004-01-01 | 2004-01-01 |
+| [721.2.82](721.2.82%20Convention%20relative%20%C3%A0%20la%20gestion%20des%20r%C3%A9serves%20naturelles%20de%20la%20rive%20sud%20du%20lac%20de%20Neuch%C3%A2tel.md) | Convention relative à la gestion des réserves naturelles de la rive sud du lac de Neuchâtel |  | 2005-07-01 | 2005-07-01 |
+| [721.2.92](721.2.92%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20des%20Vanils%20du%20Paradis%20et%20de%20la%20Fay%C3%A8re%2C%20sur%20le%20territoire%E2%80%A6.md) | Arrêté concernant la réserve forestière des Vanils du Paradis et de la Fayère, sur le territoire de la commune d'Estavannens --> 721.3.12 |  | 2005-07-01 | 2005-07-01 |
 | [721.2.93](721.2.93%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20de%20La%20Souche%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière de La Souche, sur le territoire de la commune d'Arconciel --> 721.3.13 |  | 2003-01-01 | 2003-01-01 |
 | [721.2.94](721.2.94%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20En%20Biff%C3%A9%2C%20sur%20le%20territoire%20des%20communes%20de%20Botterens%E2%80%A6.md) | Ordonnance concernant la réserve forestière En Biffé, sur le territoire des communes de Botterens, Châtel-sur-Montsalvens et Villarbeney --> 721.3.14 |  | 2003-01-01 | 2003-01-01 |
 | [721.2.95](721.2.95%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20En%20Alli%C3%A8res%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière En Allières, sur le territoire de la commune de Hauteville --> 721.3.15 |  | 2003-01-01 | 2003-01-01 |
