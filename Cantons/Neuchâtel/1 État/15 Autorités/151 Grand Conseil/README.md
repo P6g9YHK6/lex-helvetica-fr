@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [151.10](151.10%20Loi%20d%27organisation%20du%20Grand%20Conseil%20%28OGC%29.md) | Loi d'organisation du Grand Conseil | OGC | 2005-07-01 | 2005-07-01 |
 | [151.105](151.105%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20commission%20de%20gestion%20et%20des%20finances.md) | Règlement de fonctionnement de la commission de gestion et des finances |  | 2004-10-18 | 2004-10-18 |
 | [151.106](151.106%20R%C3%A8glement%20de%20la%20commission%20des%20affaires%20ext%C3%A9rieures%20concernant%20les%20d%C3%A9l%C3%A9gations.md) | Règlement de la commission des affaires extérieures concernant les délégations |  | 2003-05-01 | 2003-05-01 |
 | [151.107](151.107%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20commission%20des%20affaires%20ext%C3%A9rieures.md) | Règlement de fonctionnement de la commission des affaires extérieures |  | 2005-01-18 | 2005-01-18 |

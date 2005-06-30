@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [601](601%20Loi%20sur%20les%20finances%20%28LFinEC%29.md) | Loi sur les finances | LFinEC | 2005-07-01 | 2005-07-01 |
 | [601.01](601.01%20Arr%C3%AAt%C3%A9%20fixant%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitation%20accord%C3%A9s%20par%20l%27Etat.md) | Arrêté fixant des conditions pour le calcul des subsides d'exploitation accordés par l'Etat |  | 1994-01-01 | 1994-01-01 |
 | [601.02](601.02%20Arr%C3%AAt%C3%A9%20fixant%20provisoirement%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitations%20accord%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant provisoirement des conditions pour le calcul des subsides d'exploitations accordés par l'Etat |  | 1994-01-01 | 1994-01-01 |
 | [601.03](601.03%20R%C3%A8glement%20sur%20la%20r%C3%A9vision%20des%20comptes%20%C3%A0%20l%27Universit%C3%A9.md) | Règlement sur la révision des comptes à l'Université |  | 2003-01-01 | 2003-01-01 |
