@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.31.1](173.31.1%20R%C3%A8glement%20organique%20du%20Tribunal%20cantonal%20%28ROTC%29.md) | Règlement organique du Tribunal cantonal | ROTC | 2004-10-01 | 2004-10-01 |
+| [173.32](173.32%20Loi%20sur%20la%20juridiction%20constitutionnelle%20%28LJC%29.md) | Loi sur la juridiction constitutionnelle | LJC | 2005-07-01 | 2005-07-01 |
 | [173.33](173.33%20Loi%20sur%20la%20r%C3%A9mun%C3%A9ration%20et%20les%20pensions%20des%20juges%20cantonaux%20%28Lr-JC%29.md) | Loi sur la rémunération et les pensions des juges cantonaux | Lr-JC | 2005-03-01 | 2005-03-01 |
 | [173.36](173.36%20Loi%20sur%20la%20juridiction%20et%20la%20proc%C3%A9dure%20administratives%20%28LJPA%29.md) | Loi sur la juridiction et la procédure administratives | LJPA | 2005-05-01 | 2005-05-01 |
 | [173.36.1](173.36.1%20R%C3%A8glement%20organique%20du%20Tribunal%20administratif%20%28ROTA%29.md) | Règlement organique du Tribunal administratif | ROTA | 2005-03-01 | 2005-03-01 |
