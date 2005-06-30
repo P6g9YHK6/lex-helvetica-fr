@@ -3,21 +3,21 @@ sr: "661"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20040101/fr"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/fr"
+version_date: "2005-07-01"
 type: "Loi fédérale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
 source_format: "doc"
 ---
 
-¶[^preface-1]
+[^preface-1]¶
 
 # Loi fédérale sur la taxe d’exemption de l’obligation de servir
 
 (LTEO)
 
-du 12 juin 1959 (Etat le 4 novembre 2003)
+du 12 juin 1959 (Etat le 12 juillet 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,7 +25,7 @@ vu les art 18, al. 4, et 45bis, al. 2, de la constitution fédérale[^preamble-1
 
 arrête:
 
-[^preface-1]: RO 1959 2097
+[^preface-1]: ¶ RO 1959 2097
 [^preamble-1]: [RS 1 3; RO 1958 371, 1966 1730]. Aux dispositions mentionnées correspondent actuellement les art. 40, al. 2, et 59, al. 3, de la cst. du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 327; FF 1999 7145).
 [^preamble-3]: FF 1958 II 349
@@ -293,26 +293,27 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 - c. les autorités fiscales de la Confédération, des cantons, des districts, des cercles et des communes;
 - d. la Centrale de compensation AVS/AI;
 - e. les offices AI cantonaux;
-- f. l’Office fédéral de l’assurance militaire;
-- g. les institutions d’assurances sociales au sens de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^art_24assistance-1];
+- f. l’assurance militaire[^art_24assistance-1];
+- g. les institutions d’assurances sociales au sens de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^art_24assistance-2];
 - h. les services de la protection civile des communes;
 - i. les services cantonaux, régionaux et communaux de sapeurs-pompiers;
-- j. les offices cantonaux de poursuites et faillites.[^art_24assistance-2]
+- j. les offices cantonaux de poursuites et faillites.[^art_24assistance-3]
 
-<sup>3</sup> Le Conseil fédéral peut imposer à d’autres services l’assistance administrative prévue à l’al. 2.[^art_24assistance-3]
+<sup>3</sup> Le Conseil fédéral peut imposer à d’autres services l’assistance administrative prévue à l’al. 2.[^art_24assistance-4]
 
-<sup>4</sup> Les données dont la communication est obligatoire sont les indications nécessaires à la constatation de l’assujettissement et à l’exonération ainsi qu’à la perception, au recouvrement et au remboursement de la taxe, notamment l’identité des personnes concernées, les indications des contrôles militaires et du service civil, les données fiscales, les indications justifiant une réduction de la taxe et les indications sur la santé.[^art_24assistance-4]
+<sup>4</sup> Les données dont la communication est obligatoire sont les indications nécessaires à la constatation de l’assujettissement et à l’exonération ainsi qu’à la perception, au recouvrement et au remboursement de la taxe, notamment l’identité des personnes concernées, les indications des contrôles militaires et du service civil, les données fiscales, les indications justifiant une réduction de la taxe et les indications sur la santé.[^art_24assistance-5]
 
-<sup>5</sup> Les données peuvent être communiquées dans des cas d’espèce ou sous forme de listes ou encore sur des supports de données électroniques.[^art_24assistance-5]
+<sup>5</sup> Les données peuvent être communiquées dans des cas d’espèce ou sous forme de listes ou encore sur des supports de données électroniques.[^art_24assistance-6]
 
-<sup>6</sup> Les données personnelles et les équipements utilisés, tels que les supports de données, les programmes informatiques et la documentation concernant ces programmes, sont à protéger de toute manipulation, modification ou destruction non autorisées ainsi que du vol.[^art_24assistance-6]
+<sup>6</sup> Les données personnelles et les équipements utilisés, tels que les supports de données, les programmes informatiques et la documentation concernant ces programmes, sont à protéger de toute manipulation, modification ou destruction non autorisées ainsi que du vol.[^art_24assistance-7]
 
-[^art_24assistance-1]: RS 832.20
-[^art_24assistance-2]: Nouvelle teneur selon le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-[^art_24assistance-3]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+[^art_24assistance-1]: Nouvelle expression selon le ch. II al. 1 let. d de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881 2883; FF 2004 2659).
+[^art_24assistance-2]: RS 832.20
+[^art_24assistance-3]: Nouvelle teneur selon le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 [^art_24assistance-4]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 [^art_24assistance-5]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 [^art_24assistance-6]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+[^art_24assistance-7]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 
 ## Chapitre 5 Taxation et voies de droit
 
