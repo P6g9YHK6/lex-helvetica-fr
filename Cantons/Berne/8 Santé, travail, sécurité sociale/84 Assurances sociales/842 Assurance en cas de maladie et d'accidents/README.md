@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [842.1](842.1%20Dispositions%20particuli%C3%A8res%20pour%20l%27assurance-maladie/) | Dispositions particulières pour l'assurance-maladie | <details><summary>1 actes, voir le contenu</summary>📄 <a href="842.1%20Dispositions%20particuli%C3%A8res%20pour%20l%27assurance-maladie/842.111.1%20Ordonnance%20cantonale%20sur%20l%27assurance-maladie%20%28OCAMal%29.md">842.111.1</a> Ordonnance cantonale sur l&#x27;assurance-maladie</details> |
+| [842.1](842.1%20Dispositions%20particuli%C3%A8res%20pour%20l%27assurance-maladie/) | Dispositions particulières pour l'assurance-maladie | <details><summary>2 actes, voir le contenu</summary>📄 <a href="842.1%20Dispositions%20particuli%C3%A8res%20pour%20l%27assurance-maladie/842.111.1%20Ordonnance%20cantonale%20sur%20l%27assurance-maladie%20%28OCAMal%29.md">842.111.1</a> Ordonnance cantonale sur l&#x27;assurance-maladie<br>📄 <a href="842.1%20Dispositions%20particuli%C3%A8res%20pour%20l%27assurance-maladie/842.111.5%20Ordonnance%20sur%20l%E2%80%99admission%20%C3%A0%20pratiquer%20%C3%A0%20la%20charge%20de%20l%E2%80%99assurance%20obligatoire%20des%20soins%20%28OAP%29.md">842.111.5</a> Ordonnance sur l’admission à pratiquer à la charge de l’assurance obligatoire des soins</details> |
