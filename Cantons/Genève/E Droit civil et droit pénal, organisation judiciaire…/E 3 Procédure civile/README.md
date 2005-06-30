@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [E 3 05](E%203%2005%20Loi%20de%20proc%C3%A9dure%20civile%20%28LPC%29.md) | Loi de procédure civile | LPC | 2005-01-01 | 2005-01-01 |
+| [E 3 05.10](E%203%2005.10%20R%C3%A8glement%20fixant%20le%20tarif%20des%20greffes%20en%20mati%C3%A8re%20civile%20%28RTGMC%29.md) | Règlement fixant le tarif des greffes en matière civile | RTGMC | 2005-07-01 | 2005-07-01 |
 | [E 3 05.17](E%203%2005.17%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20d%27objets%20provenant%20d%27%C3%A9vacuation%20%28RSOE%29.md) | Règlement relatif à la surveillance d'objets provenant d'évacuation | RSOE | 1994-01-01 | 1994-01-01 |
 | [E 3 10](E%203%2010%20Loi%20sur%20la%20juridiction%20des%20prud%27hommes%20%28juridiction%20du%20travail%2C%20LTPH%29.md) | Loi sur la juridiction des prud'hommes (juridiction du travail) | LTPH | 2005-01-01 | 2005-01-01 |
 | [E 3 10.03](E%203%2010.03%20R%C3%A8glement%20relatif%20au%20brevet%20de%20pr%C3%A9sident%20ou%20conciliateur%20de%20la%20juridiction%20des%20prud%E2%80%99hommes%20%28RBTPH%29.md) | Règlement relatif au brevet de président ou conciliateur de la juridiction des prud’hommes | RBTPH | 2001-11-15 | 2001-11-15 |
