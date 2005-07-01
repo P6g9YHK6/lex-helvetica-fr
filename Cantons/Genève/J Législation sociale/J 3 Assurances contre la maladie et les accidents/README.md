@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [J 3 05](J%203%2005%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28LaLAMal%29.md) | Loi d’application de la loi fédérale sur l’assurance-maladie | LaLAMal | 2005-01-01 | 2005-01-01 |
 | [J 3 05.01](J%203%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28RaLAMal%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie | RaLAMal | 2005-01-01 | 2005-01-01 |
 | [J 3 05.04](J%203%2005.04%20R%C3%A8glement%20fixant%20les%20tarifs%20provisoires%20des%20prestations%20fournies%20par%20les%20%C3%A9tablissements%E2%80%A6%20%28RTPEH%29.md) | Règlement fixant les tarifs provisoires des prestations fournies par les établissements hospitaliers | RTPEH | 2005-01-01 | 2005-01-01 |
+| [J 3 05.08](J%203%2005.08%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20TARMED%20pour%20les%20prestations%20m%C3%A9dicales%20ambulatoires%E2%80%A6%20%28RTarmed%29.md) | Règlement fixant la valeur du point TARMED pour les prestations médicales ambulatoires à charge de l'assurance obligatoire des soins | RTarmed | 2005-07-02 | 2005-07-02 |
 | [J 3 05.16](J%203%2005.16%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20actes%20professionnels%20chiropratiques%20usuels%20%C3%A0%20la%20charge%E2%80%A6%20%28RTCAC%29.md) | Règlement fixant le tarif-cadre des actes professionnels chiropratiques usuels à la charge de l’assurance obligatoire des soins | RTCAC | 1998-01-01 | 1998-01-01 |
 | [J 3 05.18](J%203%2005.18%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20des%20prestations%20fournies%20par%20les%20physioth%C3%A9rapeutes%20%28RPPhysio%29.md) | Règlement fixant la valeur du point des prestations fournies par les physiothérapeutes | RPPhysio | 1999-01-01 | 1999-01-01 |
 | [J 3 05.20](J%203%2005.20%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20l%E2%80%99Institution%20genevoise%E2%80%A6%20%28RTCADom%29.md) | Règlement fixant le tarif-cadre des prestations fournies par l’Institution genevoise de maintien à domicile et Sitex SA en matière de soins aigus et de transition | RTCADom | 1996-01-01 | 1996-01-01 |
