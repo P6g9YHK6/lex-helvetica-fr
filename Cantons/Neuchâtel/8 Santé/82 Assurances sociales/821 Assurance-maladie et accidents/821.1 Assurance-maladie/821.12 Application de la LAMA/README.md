@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [821.121.2](821.121.2%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20admis%20%C3%A0%20pratiquer%20%C3%A0%20charge%20de%20l%27assurance%20obligatoire%20des%20soins%E2%80%A6.md) | Arrêté fixant la liste des hôpitaux admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal)) |  | 2003-01-01 | 2003-01-01 |
+| [821.121.20](821.121.20%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99admission%20des%20fournisseurs%20de%20prestations%20et%20la%20fixation%20de%20nombres%20maximaux%E2%80%A6.md) | Arrêté sur l’admission des fournisseurs de prestations et la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires |  | 2005-07-04 | 2005-07-04 |
 | [821.121.3](821.121.3%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20d%27admission%20des%20homes%20pour%20personnes%20%C3%A2g%C3%A9es%20sur%20la%20liste%20cantonale%E2%80%A6.md) | Arrêté fixant les conditions d'admission des homes pour personnes âgées sur la liste cantonale au sens de l'article 39 LAMal |  | 1998-01-01 | 1998-01-01 |
 | [821.121.4](821.121.4%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20hospitaliers%20applicables%20aux%20assur%C3%A9s%20des%20caisses%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les tarifs hospitaliers applicables aux assurés des caisses d'assurance-maladie reconnues, non bénéficiaires d'une convention d'hospitalisation |  | 1986-02-19 | 1986-02-19 |
 | [821.121.61](821.121.61%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20frais%20hospitaliers%20cons%C3%A9cutifs%20%C3%A0%20l%27ex%C3%A9cution%20d%27une%20mesure%E2%80%A6.md) | Arrêté concernant la prise en charge des frais hospitaliers consécutifs à l'exécution d'une mesure pénale |  | 1998-11-11 | 1998-11-11 |
