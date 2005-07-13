@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [0.631.122](0.631.122%20Convention%20internationale%20sur%20l%27harmonisation%20des%20contr%C3%B4les%20des%20marchandises%20aux%20fronti%C3%A8res%20%281982%29.md) | Convention internationale du 21 octobre 1982 sur l'harmonisation des contrôles des marchandises aux frontières (avec annexes) |  | 1986-04-21 | 2004-04-30 ([RO 2004 3609](https://fedlex.data.admin.ch/eli/oc/2004/489)) |
 | [0.631.145.149.454](0.631.145.149.454%20Accord%20avec%20l%27Italie%20exon%C3%A9rant%20des%20droits%20de%20douane%20le%20mat%C3%A9riel%20didactique%20import%C3%A9%20pour%E2%80%A6%20%281961%29.md) | Accord du 15 décembre 1961 entre la Suisse et l'Italie exonérant des droits de douane le matériel didactique importé pour les écoles suisses en Italie et les écoles italiennes en Suisse |  | 1963-10-19 | 1963-10-19 ([RO 1963 723](https://fedlex.data.admin.ch/eli/oc/1963/727_723_747)) |
 | [0.631.145.272](0.631.145.272%20Convention%20douani%C3%A8re%20relative%20aux%20pi%C3%A8ces%20de%20rechange%20utilis%C3%A9es%20pour%20la%20r%C3%A9paration%20des%20wagons%E2%80%A6%20%281958%29.md) | Convention douanière du 15 janvier 1958 relative aux pièces de rechange utilisées pour la réparation des wagons EUROP |  | 1961-01-01 | 1984-02-01 ([RO 1960 1085](https://fedlex.data.admin.ch/eli/oc/1960/1037_1085_1081)) |
+| [0.631.145.273](0.631.145.273%20Convention%20douani%C3%A8re%20relative%20au%20mat%C3%A9riel%20de%20bien-%C3%AAtre%20destin%C3%A9%20aux%20gens%20de%20mer%20%281964%29.md) | Convention douanière du 1<sup>er</sup> décembre 1964 relative au matériel de bien-être destiné aux gens de mer (avec annexe) |  | 1968-11-22 | 2005-07-14 ([RO 2005 3897](https://fedlex.data.admin.ch/eli/oc/2005/534)) |
