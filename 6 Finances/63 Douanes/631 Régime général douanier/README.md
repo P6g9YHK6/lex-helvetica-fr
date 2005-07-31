@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [631.0](631.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20douanes%20%28LD%29%20%281925%29.md) | Loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes (LD) | LD | 1926-10-01 | 2002-03-01 ([RO 2002 248](https://fedlex.data.admin.ch/eli/oc/2002/53)) |
+| [631.0](631.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20douanes%20%28LD%29%20%281925%29.md) | Loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes (LD) | LD | 1926-10-01 | 2005-08-01 ([RO 2005 2293](https://fedlex.data.admin.ch/eli/oc/2005/388)) |
 | [631.01](631.01%20Ordonnance%20relative%20%C3%A0%20la%20loi%20sur%20les%20douanes%20%28OLD%29%20%281926%29.md) | Ordonnance du 10 juillet 1926 relative à la loi sur les douanes (OLD) | OLD | 1926-10-01 | 2002-03-01 ([RO 2002 326](https://fedlex.data.admin.ch/eli/oc/2002/70)) |
 | [631.071](631.071%20Ordonnance%20relative%20au%20d%C3%A9douanement%20par%20transmission%20%C3%A9lectronique%20d%27informations%20%28ODTEI%29.md) | Ordonnance du 3 février 1999 relative au dédouanement par transmission électronique d'informations (ODTEI) | ODTEI | 1999-04-01 | 1999-04-01 ([RO 1999 1300](https://fedlex.data.admin.ch/eli/oc/1999/176)) |
 | [631.09](631.09%20Ordonnance%20r%C3%A9glant%20la%20surveillance%20de%20la%20fronti%C3%A8re%20verte%20au%20moyen%20d%27appareils%20vid%C3%A9o%20%281994%29.md) | Ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au moyen d'appareils vidéo |  | 1995-01-01 | 2005-03-01 ([RO 2005 1101](https://fedlex.data.admin.ch/eli/oc/2005/146)) |
