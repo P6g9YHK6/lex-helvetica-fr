@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,8 +10,7 @@
 |---|---|---|---|---|
 | [814.01](814.01%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%27environnement%20%28Loi%20sur%20la%20protection%20de%20l%27environnement%2C%20LPE%29.md) | Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE) | LPE | 1985-01-01 | 2005-08-01 ([RO 2005 2293](https://fedlex.data.admin.ch/eli/oc/2005/388)) |
 | [814.011](814.011%20Ordonnance%20relative%20%C3%A0%20l%27%C3%A9tude%20de%20l%27impact%20sur%20l%27environnement%20%28OEIE%29.md) | Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE) | OEIE | 1989-01-01 | 2005-02-01 ([RO 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
-| [814.012](814.012%20Ordonnance%20sur%20la%20protection%20contre%20les%20accidents%20majeurs%20%28Ordonnance%20sur%20les%20accidents%20majeurs%E2%80%A6.md) | Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM) | OPAM | 1991-04-01 | 2000-03-01 ([RO 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
-| [814.013](814.013%20Ordonnance%20sur%20les%20substances%20dangereuses%20pour%20l%27environnement%20%28Ordonnance%20sur%20les%20substances%2C%20Osubst%29.md) | Ordonnance du 9 juin 1986 sur les substances dangereuses pour l'environnement (Ordonnance sur les substances, Osubst) | Osubst | 1986-09-01 | 2004-09-01 ([RO 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
+| [814.012](814.012%20Ordonnance%20sur%20la%20protection%20contre%20les%20accidents%20majeurs%20%28Ordonnance%20sur%20les%20accidents%20majeurs%E2%80%A6.md) | Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM) | OPAM | 1991-04-01 | 2005-08-01 ([RO 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [814.014](814.014%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20l%27environnement%20%28Ordonnance%20sur%20les%20%C3%A9moluments%E2%80%A6.md) | Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV) | OEmol-OFEV | 2005-08-01 | 2005-08-01 ([RO 2005 2603](https://fedlex.data.admin.ch/eli/oc/2005/449)) |
 | [814.018](814.018%20Ordonnance%20sur%20la%20taxe%20d%27incitation%20sur%20les%20compos%C3%A9s%20organiques%20volatils%20%28OCOV%29.md) | Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV) | OCOV | 1998-01-01 | 2002-12-01 ([RO 2002 3117](https://fedlex.data.admin.ch/eli/oc/2002/457)) |
 | [814.018.21](814.018.21%20Ordonnance%20sur%20l%E2%80%99indemnisation%20des%20cantons%20pour%20leur%20contribution%20%C3%A0%20l%E2%80%99ex%C3%A9cution%20de%20l%E2%80%99ordonnance%E2%80%A6.md) | Ordonnance sur l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance sur la taxe d’incitation sur les composés organiques volatils |  | 2000-03-01 | 2000-03-01 ([RO 2000 986](https://fedlex.data.admin.ch/eli/oc/2000/149)) |
