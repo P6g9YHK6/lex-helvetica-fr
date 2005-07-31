@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -17,10 +17,14 @@
 | [172.15](172.15%20Loi%20sur%20l%27organisation%20et%20les%20attributions%20des%20conseils%20de%20districts.md) | Loi sur l'organisation et les attributions des conseils de districts |  | 1855-11-20 | 1855-12-23 |
 | [172.16](172.16%20Loi%20sur%20les%20attributions%20des%20pr%C3%A9fets.md) | Loi sur les attributions des préfets |  | 1850-05-24 | 1850-05-24 |
 | [172.2](172.2%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20du%20Valais%20%28LcPers%29.md) | Loi sur le personnel de l'Etat du Valais | LcPers | 2005-05-01 | 2005-05-01 |
+| [172.210](172.210%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20statut%20des%20fonctionnaires.md) | Règlement d'exécution de la loi sur le statut des fonctionnaires |  | 2005-08-01 | 2005-08-01 |
 | [172.211](172.211%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20dans%20l%27administration%20cantonale%20%28RTTr%29.md) | Règlement sur le temps de travail dans l'administration cantonale | RTTr | 2002-01-01 | 2002-01-01 |
+| [172.214](172.214%20R%C3%A8glement%20fixant%20le%20statut%20des%20auxiliaires%20et%20du%20personnel%20engag%C3%A9%20pour%20une%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e.md) | Règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée |  | 2005-08-01 | 2005-08-01 |
 | [172.216](172.216%20R%C3%A8glement%20sur%20les%20personnes%20en%20formation%20professionnelle%20initiale%20de%20l%27Administration%20cantonale.md) | Règlement sur les personnes en formation professionnelle initiale de l'Administration cantonale |  | 1982-05-19 | 1982-05-19 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des employés de l'Etat du Valais |  | 1999-01-01 | 1999-01-01 |
+| [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des employés de l'Etat du Valais | OTrait | 2005-08-01 | 2005-08-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
+| [172.431](172.431%20R%C3%A8glement%20sur%20les%20indemnit%C3%A9s%20de%20d%C3%A9placements.md) | Règlement sur les indemnités de déplacements |  | 2005-08-01 | 2005-08-01 |
 | [172.432](172.432%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20diverses%20et%20de%20d%C3%A9placement%20%C3%A0%20verser%20au%20personnel%20ouvrier%E2%80%A6.md) | Règlement fixant les indemnités diverses et de déplacement à verser au personnel ouvrier et aux cantonniers du Service de la mobilité |  | 2005-01-01 | 2005-01-01 |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 1999-07-01 |
 | [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2001-01-01 |
