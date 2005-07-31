@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [412.351.2](412.351.2%20Directives%20concernant%20les%20examens%20ordinaires%20de%20baccalaur%C3%A9at%20et%20de%20maturit%C3%A9%20dans%20les%20lyc%C3%A9es%E2%80%A6.md) | Directives concernant les examens ordinaires de baccalauréat et de maturité dans les lycées de la République et Canton du Jura |  | 2003-01-01 | 2003-01-01 |
 | [412.352](412.352%20Ordonnance%20concernant%20les%20examens%20de%20maturit%C3%A9%20commerciale%20et%20de%20maturit%C3%A9%20professionnelle%20commerciale%E2%80%A6.md) | Ordonnance concernant les examens de maturité commerciale et de maturité professionnelle commerciale dans les écoles supérieures de commerce de la République et Canton du Jura |  | 2004-08-01 | 2004-08-01 |
 | [412.353](412.353%20R%C3%A8glement%20concernant%20le%20compl%C3%A9ment%20de%20formation%20conduisant%20les%20d%C3%A9tenteurs%20de%20la%20maturit%C3%A9%20commerciale%E2%80%A6.md) | Règlement concernant le complément de formation conduisant les détenteurs de la maturité commerciale à l'obtention de la maturité professionnelle commerciale |  | 2004-08-01 | 2004-08-01 |
+| [412.354](412.354%20Ordonnance%20concernant%20les%20personnes%20associ%C3%A9es%20aux%20examens%20des%20%C3%A9coles%20moyennes.md) | Ordonnance concernant les personnes associées aux examens des écoles moyennes |  | 2005-08-01 | 2005-08-01 |
 | [412.511.1](412.511.1%20R%C3%A8glement%20concernant%20l%27organisation%20des%20%C3%A9tudes%2C%20l%27%C3%A9valuation%20et%20la%20promotion%20des%20%C3%A9l%C3%A8ves%20%C3%A0%20l%27Ecol%E2%80%A6.md) | Règlement concernant l'organisation des études, l'évaluation et la promotion des élèves à l'Ecol e de culture générale de Delémont |  | 2004-08-01 | 2004-08-01 |
 | [412.513](412.513%20Arr%C3%AAt%C3%A9%20cr%C3%A9ant%20un%20cycle%20de%20promotion%20%C3%A0%20l%27Ecole%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Arrêté créant un cycle de promotion à l'Ecole de culture générale |  | 1988-04-19 | 1988-04-19 |
 | [412.513.0](412.513.0%20Arr%C3%AAt%C3%A9%20portant%20sur%20le%20maintien%20du%20cycle%20de%20promotion%20de%20l%27Ecole%20de%20culture%20g%C3%A9n%C3%A9rale%20de%20Del%C3%A9mont%E2%80%A6.md) | Arrêté portant sur le maintien du cycle de promotion de l'Ecole de culture générale de Delémont jusqu'au terme de l'année scolaire 1995/1996 |  | 1996-08-01 | 1996-08-01 |
