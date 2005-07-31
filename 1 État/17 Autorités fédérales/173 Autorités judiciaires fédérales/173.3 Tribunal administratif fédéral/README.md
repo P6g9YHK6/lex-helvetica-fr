@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.31](173.31%20Ordonnance%20concernant%20l%27organisation%20et%20la%20proc%C3%A9dure%20des%20commissions%20f%C3%A9d%C3%A9rales%20de%20recours%E2%80%A6.md) | Ordonnance du 3 février 1993 concernant l'organisation et la procédure des commissions fédérales de recours et d'arbitrage |  | 1993-03-01 | 2005-01-01 ([RO 2004 5267](https://fedlex.data.admin.ch/eli/oc/2004/810)) |
+| [173.31](173.31%20Ordonnance%20concernant%20l%27organisation%20et%20la%20proc%C3%A9dure%20des%20commissions%20f%C3%A9d%C3%A9rales%20de%20recours%E2%80%A6.md) | Ordonnance du 3 février 1993 concernant l'organisation et la procédure des commissions fédérales de recours et d'arbitrage |  | 1993-03-01 | 2005-08-01 ([RO 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
