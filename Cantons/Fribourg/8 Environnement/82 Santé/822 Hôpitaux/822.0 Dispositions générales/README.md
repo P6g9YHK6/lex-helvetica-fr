@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [822.0.1](822.0.1%20Loi%20sur%20les%20h%C3%B4pitaux%20%28LHFR%29.md) | Loi sur les hôpitaux | LHFR | 2003-01-01 | 2003-01-01 |
 | [822.0.11](822.0.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20h%C3%B4pitaux.md) | Règlement d'exécution de la loi sur les hôpitaux |  | 2005-01-01 | 2005-01-01 |
+| [822.0.21](822.0.21%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20du%20canton%20de%20Fribourg.md) | Ordonnance fixant la liste des hôpitaux du canton de Fribourg |  | 2005-08-01 | 2005-08-01 |
 | [822.0.22](822.0.22%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20situ%C3%A9s%20hors%20du%20canton%20de%20Fribourg.md) | Ordonnance fixant la liste des hôpitaux situés hors du canton de Fribourg |  | 2005-01-01 | 2005-01-01 |
 | [822.0.42](822.0.42%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20des%20m%C3%A9decins%20assistants%20et%20assistantes%20des%20h%C3%B4pitaux%20et%20services%20cantonaux.md) | Arrêté fixant le statut des médecins assistants et assistantes des hôpitaux et services cantonaux |  | 2003-01-01 | 2003-01-01 |
 | [822.0.7](822.0.7%20Convention%20entre%20les%20cantons%20de%20Fribourg%20et%20de%20Vaud%20relative%20%C3%A0%20l%E2%80%99H%C3%B4pital%E2%80%A6%20%28h%C3%B4pital%20sur%20deux%20sites%29.md) | Convention entre les cantons de Fribourg et de Vaud relative à l’Hôpital intercantonal de la Broye à Estavayer-le-Lac et Payerne (hôpital sur deux sites) |  | 1999-04-01 | 1999-04-01 |
