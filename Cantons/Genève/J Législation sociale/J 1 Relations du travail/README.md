@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -33,3 +33,5 @@
 | [J 1 50.31](J%201%2050.31%20Convention%20collective%20de%20travail%20du%20deux%20roues%20%28CCT-DR%29.md) | Convention collective de travail du deux roues | CCT-DR | 2002-05-01 | 2002-05-01 |
 | [J 1 50.32](J%201%2050.32%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20du%20second%E2%80%A6%20%28ArCCT-MB%29.md) | Arrêté étendant le champ d'application de la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003 | ArCCT-MB | 2005-02-01 | 2005-02-01 |
 | [J 1 50.33](J%201%2050.33%20Convention%20collective%20de%20travail%20des%20m%C3%A9tiers%20du%20b%C3%A2timent%20%28second%20oeuvre%29%20Gen%C3%A8ve%202004-2006%20%28CCT-MB%29.md) | Convention collective de travail des métiers du bâtiment (second oeuvre) Genève 2004-2006 | CCT-MB | 2005-01-01 | 2005-01-01 |
+| [J 1 50.40](J%201%2050.40%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20cadre%20dans%E2%80%A6%20%28ArCCT-CD%29.md) | Arrêté étendant le champ d'application de la convention collective de travail cadre dans le commerce de détail conclue à Genève le 16 novembre 2004 | ArCCT-CD | 2005-08-01 | 2005-08-01 |
+| [J 1 50.41](J%201%2050.41%20Convention%20collective%20cadre%20dans%20le%20commerce%20de%20d%C3%A9tail%20%28CCT-CD%29.md) | Convention collective cadre dans le commerce de détail | CCT-CD | 2005-08-01 | 2005-08-01 |
