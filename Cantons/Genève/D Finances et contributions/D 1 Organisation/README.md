@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat | LGAF | 2005-08-04 | 2005-08-04 |
 | [D 1 05.03](D%201%2005.03%20R%C3%A8glement%20sur%20les%20taux%20et%20cat%C3%A9gories%20d%27amortissement%20%28RTxCA%29.md) | Règlement sur les taux et catégories d'amortissement | RTxCA | 2000-05-25 | 2000-05-25 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2002-07-01 |

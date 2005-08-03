@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [L 4 05](L%204%2005%20Loi%20sur%20la%20protection%20des%20monuments%2C%20de%20la%20nature%20et%20des%20sites%20%28LPMNS%29.md) | Loi sur la protection des monuments, de la nature et des sites | LPMNS | 2005-08-04 | 2005-08-04 |
 | [L 4 05.01](L%204%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20protection%20des%20monuments%2C%20de%20la%20nature%20et%20des%20sites%20%28RPMNS%29.md) | Règlement d’application de la loi sur la protection des monuments, de la nature et des sites | RPMNS | 2004-05-27 | 2004-05-27 |
 | [L 4 05.04](L%204%2005.04%20R%C3%A8glement%20sur%20la%20conservation%20de%20la%20v%C3%A9g%C3%A9tation%20arbor%C3%A9e%20%28RCVA%29.md) | Règlement sur la conservation de la végétation arborée | RCVA | 1999-11-04 | 1999-11-04 |
 | [L 4 05.08](L%204%2005.08%20R%C3%A8glement%20relatif%20%C3%A0%20la%20mise%20%C3%A0%20ban%20temporaire%20d%E2%80%99emplacements%20dignes%20d%E2%80%99int%C3%A9r%C3%AAt%20au%20titre%E2%80%A6%20%28RMABT%29.md) | Règlement relatif à la mise à ban temporaire d’emplacements dignes d’intérêt au titre de la protection de la nature | RMABT | 2003-07-03 | 2003-07-03 |
