@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
+![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [C 1 10.14](C%201%2010.14%20R%C3%A8glement%20concernant%20la%20formation%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%20de%20disciplines%20sp%C3%A9ciales%E2%80%A6%20%28RFMDS%29.md) | Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l'enseignement primaire | RFMDS | 2002-09-01 | 2002-09-01 |
 | [C 1 10.16](C%201%2010.16%20R%C3%A8glement%20concernant%20la%20formation%20professionnelle%20initiale%20en%20emploi%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%E2%80%A6%20%28RFMES%29.md) | Règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l'enseignement secondaire | RFMES | 2005-04-02 | 2005-04-02 |
 | [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%27enseignement%20secondaire%20%28RES%29.md) | Règlement de l'enseignement secondaire | RES | 2005-04-02 | 2005-04-02 |
+| [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2005-08-06 |
 | [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9-social%20%28RCFPSa%29.md) | Règlement du centre de formation professionnelle santé-social | RCFPSa | 2005-05-26 | 2005-05-26 |
 | [C 1 10.53](C%201%2010.53%20R%C3%A8glement%20du%20centre%20d%27enseignement%20professionnel%20technique%20et%20artisanal%20%28RCFPSo%29.md) | Règlement du centre d'enseignement professionnel technique et artisanal | RCFPSo | 2005-05-26 | 2005-05-26 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%27art%20%28REA%29.md) | Règlement des écoles d'art | REA | 1986-07-31 | 1986-07-31 |
