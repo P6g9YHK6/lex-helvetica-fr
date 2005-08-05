@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -33,6 +33,7 @@
 | [F 1 25.01](F%201%2025.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%E2%80%A6%20%28RCBVM%29.md) | Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | RCBVM | 2000-07-13 | 2000-07-13 |
 | [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28LOPP%29.md) | Loi sur l’organisation des établissements et le statut du personnel pénitentiaires | LOPP | 2001-12-22 | 2002-03-01 |
 | [F 1 50.01](F%201%2050.01%20R%C3%A8glement%20sur%20l%27organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28ROPP%29.md) | Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires | ROPP | 2002-05-09 | 2002-05-09 |
+| [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2005-08-06 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l’identification des détenus | RID | 1994-01-01 | 1994-01-01 |
 | [F 1 50.08](F%201%2050.08%20R%C3%A8glement%20relatif%20aux%20%C3%A9tablissements%20ouverts%20ou%20ferm%C3%A9s%20d%E2%80%99ex%C3%A9cution%20des%20peines%20et%20des%20sanctions%E2%80%A6%20%28REPSD%29.md) | Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires | REPSD | 1996-06-06 | 1996-06-06 |
 | [F 1 50.12](F%201%2050.12%20R%C3%A8glement%20de%20la%20maison%20d%27arr%C3%AAt%20de%20Favra.md) | Règlement de la maison d'arrêt de Favra |  | 1996-01-18 | 1996-01-18 |
