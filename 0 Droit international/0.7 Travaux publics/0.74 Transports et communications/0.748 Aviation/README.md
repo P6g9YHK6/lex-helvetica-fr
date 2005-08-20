@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 144](https://img.shields.io/badge/Actes-144-A3261F)
+![Actes: 145](https://img.shields.io/badge/Actes-145-A3261F)
 
 ## Actes
 
@@ -74,6 +74,7 @@
 | [0.748.127.194.87](0.748.127.194.87%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 21 mai 1993 entre la Confédération suisse et la République de Lettonie relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-16 | 1997-04-16 ([RO 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.89](0.748.127.194.89%20Accord%20de%20trafic%20a%C3%A9rien%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Liban%20%282003%29.md) | Accord du 10 juin 2003 de trafic aérien entre le Conseil fédéral suisse et le Gouvernement de la République du Liban (avec annexes) |  | 2004-12-22 | 2004-12-22 ([RO 2005 1649](https://fedlex.data.admin.ch/eli/oc/2005/265)) |
 | [0.748.127.194.94](0.748.127.194.94%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lib%C3%A9ria%20relatif%20%C3%A0%20l%27%C3%A9tablissement%20et%20%C3%A0%20l%27exploitation%20de%20services%E2%80%A6%20%281961%29.md) | Accord du 31 août 1961 entre la Confédération Suisse et la République de Libéria relatif à l'établissement et à l'exploitation de services aériens entre leurs territoires respectifs et au-delà |  | 1963-07-25 | 1963-07-25 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.194.98](0.748.127.194.98%20Accord%20avec%20la%20Jamahiriya%20Arabe%20Libyenne%20populaire%20socialiste%20relatif%20aux%20services%20a%C3%A9riens%E2%80%A6%20%282005%29.md) | Accord du 21 août 2005 entre la Confédération suisse et la Jamahiriya Arabe Libyenne populaire socialiste relatif aux services aériens de lignes (avec annexe) |  | 2005-08-21 | 2005-08-21 ([RO 2006 2151](https://fedlex.data.admin.ch/eli/oc/2006/347)) |
 | [0.748.127.195.16](0.748.127.195.16%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lituanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281994%29.md) | Accord du 8 juillet 1994 entre le Conseil fédéral suisse et le Gouvernement de la République de Lituanie relatif au trafic aérien de lignes (avec annexe) |  | 2001-06-05 | 2001-06-05 ([RO 2006 3843](https://fedlex.data.admin.ch/eli/oc/2006/573)) |
 | [0.748.127.195.18](0.748.127.195.18%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Grand-Duch%C3%A9%20de%20Luxembourg%20%281951%29.md) | Accord du 9 avril 1951 relatif aux transports aériens entre la Suisse et le Grand-Duché de Luxembourg |  | 1953-02-27 | 1953-02-27 ([RO 1953 1233](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.195.19](0.748.127.195.19%20Accord%20avec%20Macao%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281995%29.md) | Accord du 5 septembre 1995 entre la Confédération suisse et Macao relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-21 | 1997-04-21 ([RO 2005 2631](https://fedlex.data.admin.ch/eli/oc/2005/457)) |
