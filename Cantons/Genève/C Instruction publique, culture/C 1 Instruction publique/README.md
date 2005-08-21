@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 59](https://img.shields.io/badge/Actes-59-A3261F)
 
 ## Actes
 
@@ -18,7 +18,10 @@
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLEP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l'enseignement primaire | RCLEP | 1994-01-01 | 1994-01-01 |
 | [C 1 10.14](C%201%2010.14%20R%C3%A8glement%20concernant%20la%20formation%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%20de%20disciplines%20sp%C3%A9ciales%E2%80%A6%20%28RFMDS%29.md) | Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l'enseignement primaire | RFMDS | 2002-09-01 | 2002-09-01 |
 | [C 1 10.16](C%201%2010.16%20R%C3%A8glement%20concernant%20la%20formation%20professionnelle%20initiale%20en%20emploi%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%E2%80%A6%20%28RFMES%29.md) | Règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l'enseignement secondaire | RFMES | 2005-04-02 | 2005-04-02 |
+| [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%27%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d'âge | RDAge | 2005-08-22 | 2005-08-22 |
+| [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%27enseignement%20primaire%20%28REP%29.md) | Règlement de l'enseignement primaire | REP | 2005-08-22 | 2005-08-22 |
 | [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%27enseignement%20secondaire%20%28RES%29.md) | Règlement de l'enseignement secondaire | RES | 2005-04-02 | 2005-04-02 |
+| [C 1 10.27](C%201%2010.27%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO-2001%29.md) | Règlement du cycle d'orientation | RCO-2001 | 2005-08-22 | 2005-08-22 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2005-08-06 |
 | [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9-social%20%28RCFPSa%29.md) | Règlement du centre de formation professionnelle santé-social | RCFPSa | 2005-05-26 | 2005-05-26 |
 | [C 1 10.53](C%201%2010.53%20R%C3%A8glement%20du%20centre%20d%27enseignement%20professionnel%20technique%20et%20artisanal%20%28RCFPSo%29.md) | Règlement du centre d'enseignement professionnel technique et artisanal | RCFPSo | 2005-05-26 | 2005-05-26 |
