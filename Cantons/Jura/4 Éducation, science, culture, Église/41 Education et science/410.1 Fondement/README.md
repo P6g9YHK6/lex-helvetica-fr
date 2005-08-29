@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [410.100](410.100%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20au%20concordat%20sur%20la%20coordination%E2%80%A6.md) | Arrêté concernant l’adhésion de la République et Canton du Jura au concordat du 29 octobre 1970 sur la coordination scolaire |  | 1979-03-22 | 1979-03-22 |
 | [410.101](410.101%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20l%E2%80%99Accord%20intercantonal%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à l’Accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d’études |  | 1995-08-01 | 1995-08-01 |
+| [410.106](410.106%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20convention%20intercantonale%20r%C3%A9glant%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à la convention intercantonale réglant la fréquentation d’une école située dans un canton autre que celui de domicile |  | 2005-08-30 | 2005-08-30 |
 | [410.11](410.11%20Loi%20sur%20l%E2%80%99%C3%A9cole%20enfantine%2C%20l%E2%80%99%C3%A9cole%20primaire%20et%20l%E2%80%99%C3%A9cole%20secondaire%20%28Loi%20scolaire%29.md) | Loi sur l’école enfantine, l’école primaire et l’école secondaire | Loi scolaire | 2005-01-01 | 2005-01-01 |
 | [410.111](410.111%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20scolaire%20%28Ordonnance%20scolaire%29.md) | Ordonnance portant exécution de la loi scolaire | Ordonnance scolaire | 1999-08-01 | 1999-08-01 |
 | [410.111.0](410.111.0%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9ducation%20pr%C3%A9coce%20sp%C3%A9cialis%C3%A9e.md) | Arrêté concernant l'éducation précoce spécialisée |  | 2004-02-26 | 2004-02-26 |
