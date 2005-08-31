@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Domaines
 
@@ -39,6 +39,7 @@
 | [439.182.4](439.182.4%20R%C3%A8glement%20de%20la%20Croix-Rouge%20suisse%20%28CRS%29%20concernant%20la%20reconnaissance%20des%20titres%20cantonaux%20%28RRTC%29.md) | Règlement de la Croix-Rouge suisse (CRS) concernant la reconnaissance des titres cantonaux | RRTC | 1999-07-01 | 1999-07-01 |
 | [439.19](439.19%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20relatif%20%C3%A0%20la%20conclusion%20de%20la%20Convention%20intercantonale%20concernant%E2%80%A6.md) | Arrêté du Conseil-exécutif relatif à la conclusion de la Convention intercantonale concernant l'Ecole romande de psychomotricité |  | 1995-08-01 | 1995-08-01 |
 | [439.20](439.20%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20contributions%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires |  | 1998-01-01 | 1998-01-01 |
+| [439.21](439.21%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%E2%80%99Accord%20intercantonal%E2%80%A6%20%28AHES%29.md) | Arrêté du Grand Conseil concernant l’adhésion du canton de Berne à l’Accord intercantonal du 12 juin 2003 sur les hautes écoles spécialisées | AHES | 2005-09-01 | 2005-09-01 |
 | [439.22](439.22%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire |  | 1999-08-01 | 1999-08-01 |
 | [439.23](439.23%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Règlement concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées |  | 1999-08-01 | 1999-08-01 |
 | [439.24](439.24%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20hautes%20%C3%A9coles%20pour%20les%20enseignantes%E2%80%A6.md) | Règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I |  | 2000-01-01 | 2000-01-01 |
