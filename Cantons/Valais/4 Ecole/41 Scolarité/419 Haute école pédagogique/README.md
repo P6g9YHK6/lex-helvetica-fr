@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [419.1](419.1%20Loi%20concernant%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20du%20Valais%20%28LHEP%29.md) | Loi concernant la Haute école pédagogique du Valais | LHEP | 2001-01-01 | 2001-01-01 |
 | [419.101](419.101%20Ordonnance%20concernant%20l%27admission%20et%20la%20formation%20initiale%20%C3%A0%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28OHEP%29.md) | Ordonnance concernant l'admission et la formation initiale à la Haute école pédagogique | OHEP | 2003-09-01 | 2003-09-01 |
 | [419.102](419.102%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20du%20Valais.md) | Ordonnance concernant le statut du personnel de la Haute école pédagogique du Valais |  | 2001-03-01 | 2001-03-01 |
+| [419.103](419.103%20R%C3%A8glement%20concernant%20le%20statut%20du%20personnel%20de%20la%20haute%20%C3%A9cole%20p%C3%A9dagogique.md) | Règlement concernant le statut du personnel de la haute école pédagogique |  | 2005-09-01 | 2005-09-01 |
 | [419.105](419.105%20R%C3%A8glement%20concernant%20le%20plan%20d%27%C3%A9tudes%20cadres%20de%20la%20formation%20initiale%20de%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28HEP%29.md) | Règlement concernant le plan d'études cadres de la formation initiale de la Haute école pédagogique du Valais | HEP | 2001-08-01 | 2001-08-01 |
 | [419.106](419.106%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20concernant%20les%20formations%20compl%C3%A9mentaires.md) | Règlement général concernant les formations complémentaires |  | 2004-08-02 | 2004-08-02 |
 | [419.2](419.2%20Loi%20d%27adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20cr%C3%A9ant%20la%20HES%20sant%C3%A9-social%20de%20Suisse%20romande.md) | Loi d'adhésion à la Convention intercantonale créant la HES santé-social de Suisse romande |  | 2002-10-01 | 2002-10-01 |
