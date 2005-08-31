@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
+![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
 
 ## Domaines
 
@@ -46,6 +46,7 @@
 | [439.25](439.25%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20au%20Concordat%20intercantonal%20de%20coordination%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion au Concordat intercantonal de coordination universitaire |  | 2001-01-01 | 2001-01-01 |
 | [439.26](439.26%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la convention entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 |
 | [439.27](439.27%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20Convention%20scolaire%20r%C3%A9gionale%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à la Convention scolaire régionale sur la formation aux professions de la santé du Nord-Ouest de la Suisse |  | 2003-07-01 | 2003-07-01 |
+| [439.28](439.28%20Loi%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20au%20concordat%E2%80%A6%20%28HEP-BEJUNE%2C%20L%20Concordat%20HEP-BEJUNE%29.md) | Loi concernant l'adhésion du canton de Berne au concordat intercantonal créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (HEP-BEJUNE) | L Concordat HEP-BEJUNE | 2005-09-01 | 2005-09-01 |
 | [439.29](439.29%20Ordonnance%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20d%C3%A9livr%C3%A9s%20par%20les%20hautes%20%C3%A9coles%E2%80%A6.md) | Ordonnance concernant la reconnaissance des diplômes cantonaux délivrés par les hautes écoles spécialisées dans le domaine de la santé |  | 2001-10-25 | 2001-10-25 |
 | [439.30](439.30%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20BEJUNE%20relative%20%C3%A0%20la%20mobilit%C3%A9%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention BEJUNE relative à la mobilité des élèves des écoles de formation générale du niveau secondaire II dans l'espace défini par les trois cantons de Berne, du Jura et de Neuchâtel |  | 2001-08-01 | 2001-08-01 |
 | [439.31](439.31%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20de%20collaboration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
