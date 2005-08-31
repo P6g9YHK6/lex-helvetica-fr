@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.1](416.1%20Loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28LBPE%29.md) | Loi sur les bourses et prêts d'études | LBPE | 1996-05-01 | 1996-05-01 |
+| [416.100](416.100%20Ordonnance%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28OBPE%29.md) | Ordonnance sur les bourses et prêts d'études | OBPE | 2005-09-01 | 2005-09-01 |
