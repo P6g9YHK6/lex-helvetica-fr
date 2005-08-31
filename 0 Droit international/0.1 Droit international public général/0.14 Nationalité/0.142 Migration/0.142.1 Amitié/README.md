@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 149](https://img.shields.io/badge/Actes-149-A3261F)
+![Actes: 150](https://img.shields.io/badge/Actes-150-A3261F)
 
 ## Domaines
 
@@ -82,6 +82,7 @@
 | [0.142.113.497](0.142.113.497%20Accord%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20en%20France%20et%20en%20Suisse%20%281946%29.md) | Accord du 1<sup>er</sup> août 1946 relatif à l'admission de stagiaires en France et en Suisse |  | 1946-08-01 | 1946-08-01 ([RO 63 444](https://fedlex.data.admin.ch/eli/oc/63/442_444_446)) |
 | [0.142.113.498](0.142.113.498%20Accord%20avec%20la%20France%20relatif%20aux%20travailleurs%20frontaliers%20%281958%29.md) | Accord du 15 avril 1958 entre la Suisse et la France relatif aux travailleurs frontaliers |  | 1958-04-15 | 1958-04-15 ([RO 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.499](0.142.113.499%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Accord du 28 octobre 1998 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à la réadmission des personnes en situation irrégulière (avec prot. et annexes) |  | 2000-03-01 | 2000-03-01 ([RO 2003 2600](https://fedlex.data.admin.ch/eli/oc/2003/400)) |
+| [0.142.113.609](0.142.113.609%20Accord%20avec%20le%20Gouvernement%20de%20la%20G%C3%A9orgie%20relatif%20%C3%A0%20la%20r%C3%A9admission%20de%20personnes%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 8 avril 2005 entre le Conseil fédéral suisse et le Gouvernement de la Géorgie relatif à la réadmission de personnes en situation irrégulière (avec prot.) |  | 2005-09-01 | 2005-09-01 ([RO 2006 423](https://fedlex.data.admin.ch/eli/oc/2006/65)) |
 | [0.142.113.721](0.142.113.721%20Convention%20d%27%C3%A9tablissement%20et%20de%20protection%20juridique%20avec%20la%20Gr%C3%A8ce%20%281927%29.md) | Convention d'établissement et de protection juridique du 1<sup>er</sup> décembre 1927 entre la Suisse et la Grèce |  | 1928-11-30 | 1928-11-30 ([RO 44 866](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20%C3%89change%20de%20lettres%20avec%20la%20Gr%C3%A8ce%20concernant%20le%20traitement%20administratif%20des%20ressortissants%20d%27un%E2%80%A6%20%281992%29.md) | Échange de lettres du 12 mars 1992 entre la Suisse et la Grèce concernant le traitement administratif des ressortissants d'un pays dans l'autre après une résidence régulière et ininterrompue de cinq ans |  | 1992-07-01 | 1992-07-01 ([RO 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
 | [0.142.113.819](0.142.113.819%20Proc%C3%A8s-verbal%20du%20comit%C3%A9%20technique%20guin%C3%A9o-suisse%20en%20mati%C3%A8re%20de%20retour%20et%20de%20r%C3%A9int%C3%A9gration%E2%80%A6%20%282004%29.md) | Procès-verbal du comité technique guinéo-suisse du 4 novembre 2004 en matière de retour et de réintégration de ressortissants guinéens en situation illégale en Suisse |  | 2004-11-04 | 2004-11-04 ([RO 2006 1373](https://fedlex.data.admin.ch/eli/oc/2006/235)) |
