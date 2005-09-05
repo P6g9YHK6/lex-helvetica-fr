@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [161.1](161.1%20Loi%20sur%20les%20droits%20politiques.md) | Loi sur les droits politiques |  | 2001-01-01 | 2001-01-01 |
 | [161.15](161.15%20Ordonnance%20concernant%20le%20registre%20des%20%C3%A9lecteurs.md) | Ordonnance concernant le registre des électeurs |  | 1999-05-01 | 1999-05-01 |
+| [161.19](161.19%20Ordonnance%20concernant%20les%20%C3%A9lections%20communales.md) | Ordonnance concernant les élections communales |  | 2005-09-06 | 2005-09-06 |
