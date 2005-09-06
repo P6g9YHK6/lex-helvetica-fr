@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -37,5 +37,6 @@
 | [0.822.725.9](0.822.725.9%20Convention%20no%20159%20concernant%20la%20r%C3%A9adaptation%20professionnelle%20et%20l%27emploi%20des%20personnes%E2%80%A6%20%281983%29.md) | Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées |  | 1986-06-20 | 2005-06-29 ([RO 2005 4449](https://fedlex.data.admin.ch/eli/oc/2005/577)) |
 | [0.822.726.0](0.822.726.0%20Convention%20no%20160%20concernant%20les%20statistiques%20du%20travail%20%281985%29.md) | Convention n<sup>o</sup> 160 du 25 juin 1985 concernant les statistiques du travail |  | 1988-05-07 | 2005-03-24 ([RO 2005 2243](https://fedlex.data.admin.ch/eli/oc/2005/378)) |
 | [0.822.726.2](0.822.726.2%20Convention%20no%20162%20concernant%20la%20s%C3%A9curit%C3%A9%20dans%20l%27utilisation%20de%20l%27amiante%20%281986%29.md) | Convention n<sup>o</sup> 162 du 24 juin 1986 concernant la sécurité dans l'utilisation de l'amiante |  | 1993-06-16 | 2004-11-12 ([RO 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
+| [0.822.726.3](0.822.726.3%20Convention%20no%20163%20concernant%20le%20bien-%C3%AAtre%20des%20gens%20de%20mer%2C%20en%20mer%20et%20dans%20les%20ports%20%281987%29.md) | Convention n<sup>o</sup> 163 du 8 octobre 1987 concernant le bien-être des gens de mer, en mer et dans les ports |  | 1990-11-15 | 2005-09-07 ([RO 2005 5017](https://fedlex.data.admin.ch/eli/oc/2005/694)) |
 | [0.822.727.3](0.822.727.3%20Convention%20no%20173%20concernant%20la%20protection%20des%20cr%C3%A9ances%20des%20travailleurs%20en%20cas%20d%27insolvabilit%C3%A9%E2%80%A6%20%281992%29.md) | Convention n<sup>o</sup> 173 du 25 juin 1992 concernant la protection des créances des travailleurs en cas d'insolvabilité de leur employeur |  | 1996-06-16 | 2001-09-27 ([RO 2002 456](https://fedlex.data.admin.ch/eli/oc/2002/103)) |
 | [0.822.728.2](0.822.728.2%20Convention%20no%20182%20concernant%20l%27interdiction%20des%20pires%20formes%20de%20travail%20des%20enfants%20et%20l%27action%E2%80%A6%20%281999%29.md) | Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l'interdiction des pires formes de travail des enfants et l'action immédiate en vue de leur élimination |  | 2001-06-28 | 2004-09-01 ([RO 2005 1781](https://fedlex.data.admin.ch/eli/oc/2005/294)) |
