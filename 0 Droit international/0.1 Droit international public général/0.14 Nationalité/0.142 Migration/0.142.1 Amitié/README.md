@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 150](https://img.shields.io/badge/Actes-150-A3261F)
+![Actes: 151](https://img.shields.io/badge/Actes-151-A3261F)
 
 ## Domaines
 
@@ -123,6 +123,7 @@
 | [0.142.115.772](0.142.115.772%20%C3%89change%20de%20notes%20avec%20la%20Namibie%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%E2%80%A6%20%281995%29.md) | Échange de notes des 31 août/18 septembre 1995 entre la Suisse et la Namibie concernant la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-10-18 | 1995-10-18 ([RO 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.981](0.142.115.981%20Trait%C3%A9%20concernant%20le%20Spitzberg%20%28Norv%C3%A8ge%29.md) | Traité du 9 février 1920 concernant le Spitzberg (Norvège) (avec annexe) |  | 1925-06-30 | 2001-01-26 ([RO 2001 264](https://fedlex.data.admin.ch/eli/oc/2001/54)) |
 | [0.142.115.987](0.142.115.987%20Arrangement%20avec%20la%20Norv%C3%A8ge%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281986%29.md) | Arrangement du 14 août 1986 entre la Suisse et la Norvège relatif à l'échange de stagiaires |  | 1986-08-14 | 1986-08-14 ([RO 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
+| [0.142.115.989](0.142.115.989%20Accord%20avec%20le%20Royaume%20de%20Norv%C3%A8ge%20relatif%20%C3%A0%20la%20r%C3%A9admission%20de%20personnes%20en%20situation%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 16 juin 2005 entre la Confédération suisse et le Royaume de Norvège relatif à la réadmission de personnes en situation irrégulière (avec prot.) |  | 2005-09-22 | 2005-09-22 ([RO 2006 601](https://fedlex.data.admin.ch/eli/oc/2006/86)) |
 | [0.142.116.147](0.142.116.147%20Arrangement%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281984%29.md) | Arrangement du 28 juin 1984 réglant l'échange de stagiaires entre la Suisse et la Nouvelle-Zélande |  | 1984-05-01 | 1984-05-01 ([RO 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.211](0.142.116.211%20%C3%89change%20de%20notes%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20d%27Ouzb%C3%A9kistan%20concernant%20la%20libert%C3%A9%E2%80%A6%20%281996%29.md) | Échange de notes du 31 octobre 1996 entre le Conseil fédéral suisse et le gouvernement de la République d'Ouzbékistan concernant la liberté de voyage |  | 1996-12-14 | 1996-12-14 ([RO 1997 925](https://fedlex.data.admin.ch/eli/oc/1997/925_925_925)) |
 | [0.142.116.361](0.142.116.361%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20de%20commerce%20et%20d%27%C3%A9tablissement%20avec%20le%20Royaume%20des%20Pays-Bas%20%28avec%20prot.%20add.%29.md) | Traité d'amitié, de commerce et d'établissement du 19 août 1875 entre la Confédération suisse et le Royaume des Pays-Bas (avec prot. add.) |  | 1878-10-01 | 1997-01-10 ([RO 1998 2316](https://fedlex.data.admin.ch/eli/oc/1998/2316_2316_2316)) |
