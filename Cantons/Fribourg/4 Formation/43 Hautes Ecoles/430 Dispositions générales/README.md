@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [430.1](430.1%20Loi%20sur%20l%E2%80%99Universit%C3%A9%20--%20431.0.1%20%282003%29.md) | Loi sur l’Université --> 431.0.1 |  | 2003-01-01 | 2003-01-01 |
+| [430.11](430.11%20Statuts%20de%20l%27Universit%C3%A9%20de%20Fribourg%20--%20431.0.11%20%282005%29.md) | Statuts de l'Université de Fribourg --> 431.0.11 |  | 2005-09-27 | 2005-09-27 |
 | [430.141](430.141%20R%C3%A8glement%20sur%20l%27organisation%20et%20la%20proc%C3%A9dure%20de%20la%20Commission%20de%20recours%20de%20l%27Universit%C3%A9%20de%20Fribourg%E2%80%A6.md) | Règlement sur l'organisation et la procédure de la Commission de recours de l'Université de Fribourg --> 431.0.141 |  | 2001-04-27 | 2001-04-27 |
 | [430.16](430.16%20Ordonnance%20concernant%20la%20taxe%20d%27inscription%20des%20%C3%A9tudiants%20et%20%C3%A9tudiantes%20et%20des%20auditeurs%E2%80%A6.md) | Ordonnance concernant la taxe d'inscription des étudiants et étudiantes et des auditeurs et auditrices de l'Université de Fribourg --> 431.0.16 |  | 2002-01-01 | 2002-01-01 |
 | [430.18](430.18%20Convention%20entre%20les%20Ev%C3%AAques%20suisses%2C%20d%27une%20part%2C%20et%20le%20Conseil%20d%27Etat%20du%20canton%20de%20Fribourg%E2%80%A6.md) | Convention entre les Evêques suisses, d'une part, et le Conseil d'Etat du canton de Fribourg, d'autre part, relative au développement de l'Université de Fribourg et à sa consolidation financière --> 431.0.18 |  | 1978-06-20 | 1978-06-20 |
