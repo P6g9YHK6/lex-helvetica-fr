@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -25,3 +25,4 @@
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordonnance%20concernant%20l%27Institut%20suisse%20de%20p%C3%A9dagogie%20pour%20la%20formation%20professionnelle.md) | Ordonnance du 7 septembre 1983 concernant l'Institut suisse de pédagogie pour la formation professionnelle |  | 1983-10-01 | 2001-04-01 ([RO 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
+| [412.106.1](412.106.1%20Ordonnance%20sur%20l%27Institut%20f%C3%A9d%C3%A9ral%20des%20hautes%20%C3%A9tudes%20en%20formation%E2%80%A6%20%28Ordonnance%20sur%20l%27IFFP%29.md) | Ordonnance du 14 septembre 2005 sur l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur l'IFFP) |  | 2005-09-30 | 2005-09-30 ([RO 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
