@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [428.42](428.42%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20recherche%20appliqu%C3%A9e%20et%20de%20d%C3%A9veloppement%E2%80%A6.md) | Règlement fixant les conditions d'utilisation du Fonds de recherche appliquée et de développement de la Haute Ecole fribourgeoise de technique et de gestion --> 432.12.55 |  | 2004-01-01 | 2004-01-01 |
 | [428.5](428.5%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20Ecole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20Romande%20%28HETSR%29.md) | Convention intercantonale relative à la Haute Ecole de théâtre de Suisse Romande | HETSR | 2003-06-26 | 2003-06-26 |
 | [428.8](428.8%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20de%20Suisse%20romande%20%28HES-S2%29.md) | Convention intercantonale créant la Haute Ecole spécialisée santé-social de Suisse romande (HES-S2) |  | 2002-11-29 | 2002-11-29 |
+| [428.82](428.82%20Ordonnance%20concernant%20la%20finance%20d%E2%80%99inscription%20et%20les%20taxes%20de%20cours%20pour%20la%20formation%20initiale%E2%80%A6.md) | Ordonnance concernant la finance d’inscription et les taxes de cours pour la formation initiale à la Haute Ecole de santé Fribourg --> 432.12.56 |  | 2005-10-01 | 2005-10-01 |
