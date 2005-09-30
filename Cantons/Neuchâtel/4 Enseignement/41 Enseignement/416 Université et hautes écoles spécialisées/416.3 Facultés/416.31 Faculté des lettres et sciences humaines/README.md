@@ -2,11 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.310](416.310%20R%C3%A8glement%20des%20examens%20de%20la%20facult%C3%A9%20des%20lettres%20et%20sciences%20humaines.md) | Règlement des examens de la faculté des lettres et sciences humaines |  | 2003-10-01 | 2003-10-01 |
+| [416.310.1](416.310.1%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20Baccalaur%C3%A9at%20universitaire%20en%20lettres%20et%20sciences%E2%80%A6%20%28Bachelor%20of%20Arts%29.md) | Règlement d'études et d'examens du Baccalauréat universitaire en lettres et sciences humaines (Bachelor of Arts) |  | 2005-10-01 | 2005-10-01 |
 | [416.312.11](416.312.11%20R%C3%A8glement%20sp%C3%A9cial%20des%20cours%20pour%20la%20formation%20d%27orthophonistes.md) | Règlement spécial des cours pour la formation d'orthophonistes |  | 1992-05-08 | 1992-05-08 |
+| [416.315](416.315%20R%C3%A8glement%20de%20l%27institut%20de%20langue%20et%20civilisation%20fran%C3%A7aises%20%28ILCF%29de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement de l'institut de langue et civilisation françaises (ILCF)de l'Université de Neuchâtel |  | 2005-10-01 | 2005-10-01 |
+| [416.315.1](416.315.1%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20l%E2%80%99institut%20de%20langue%20et%20civilisation%20fran%C3%A7aises%20%28ILCF%29%E2%80%A6.md) | Règlement d’études et d’examens de l’institut de langue et civilisation françaises (ILCF) de l’Université de Neuchâtel |  | 2005-10-01 | 2005-10-01 |
+| [416.318](416.318%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20formation%20en%20sciences%20et%20pratique%20du%20sport%20%28SePS%29.md) | Règlement d'études et d'examens de la formation en sciences et pratique du sport (SePS) |  | 2005-10-01 | 2005-10-01 |
