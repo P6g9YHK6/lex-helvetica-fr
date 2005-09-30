@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [173.01.3](173.01.3%20R%C3%A8glement%20d%27administration%20de%20l%27ordre%20judiciaire%20%28RAOJ%29.md) | Règlement d'administration de l'ordre judiciaire | RAOJ | 2004-10-01 | 2004-10-01 |
 | [173.01.4](173.01.4%20R%C3%A8glement%20sur%20les%20activit%C3%A9s%20diverses%20des%20magistrats%20permanents%20de%20l%27ordre%20judiciaire%20%28RAMOJ%29.md) | Règlement sur les activités diverses des magistrats permanents de l'ordre judiciaire | RAMOJ | 1999-04-01 | 1999-04-01 |
 | [173.01.5](173.01.5%20Arr%C3%AAt%C3%A9%20sur%20les%20d%C3%A9placements%20en%20mati%C3%A8re%20judiciaire%20%28ADJ%29.md) | Arrêté sur les déplacements en matière judiciaire | ADJ | 2000-10-01 | 2000-10-01 |
+| [173.01.6](173.01.6%20R%C3%A8glement%20concernant%20l%27assermentation%20des%20collaborateurs%20de%20l%27ordre%20judiciaire%20%28RACJ%29.md) | Règlement concernant l'assermentation des collaborateurs de l'ordre judiciaire | RACJ | 2005-10-01 | 2005-10-01 |
 | [173.01.7](173.01.7%20R%C3%A8glement%20sur%20le%20port%20de%20la%20robe%20judiciaire%20%28RPR%29.md) | Règlement sur le port de la robe judiciaire | RPR | 2005-02-01 | 2005-02-01 |
 | [173.01.8](173.01.8%20R%C3%A8glement%20sur%20la%20suppl%C3%A9ance%20entre%20juges%20d%27instruction%20pour%20la%20garde%20commune%20des%20week-ends%E2%80%A6%20%28RSu%29.md) | Règlement sur la suppléance entre juges d'instruction pour la garde commune des week-ends et des jours fériés | RSu | 2002-11-01 | 2002-11-01 |
 | [173.05](173.05%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20comprenant%20un%20samedi%20%28LSam%29.md) | Loi sur la computation des délais comprenant un samedi | LSam | 1966-06-03 | 1966-06-03 |
