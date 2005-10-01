@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.916.118.1](0.916.118.1%20Accord%20international%20de%201993%20sur%20le%20cacao%20%281993%29.md) | Accord international de 1993 sur le cacao, du 16 juillet 1993 (avec annexes) |  | 1994-06-17 | 2001-10-01 ([RO 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
 | [0.916.125](0.916.125%20Accord%20portant%20mandat%20du%20Groupe%20d%27%C3%A9tude%20international%20du%20jute%202001%20%282001%29.md) | Accord du 13 mars 2001 portant mandat du Groupe d'étude international du jute 2001 (avec annexe) |  | 2002-01-01 | 2002-01-01 ([RO 2006 339](https://fedlex.data.admin.ch/eli/oc/2006/55)) |
 | [0.916.148](0.916.148%20Accord%20portant%20cr%C3%A9ation%20de%20l%27Organisation%20Internationale%20de%20la%20Vigne%20et%20du%20Vin%20%282001%29.md) | Accord du 3 avril 2001 portant création de l'Organisation Internationale de la Vigne et du Vin (avec annexes) |  | 2004-01-01 | 2004-01-01 ([RO 2004 4011](https://fedlex.data.admin.ch/eli/oc/2004/584)) |
+| [0.916.20](0.916.20%20Convention%20internationale%20pour%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%281951%29.md) | Convention internationale du 6 décembre 1951 pour la protection des végétaux (avec annexe) |  | 1996-09-26 | 2005-10-02 ([RO 2019 1869](https://fedlex.data.admin.ch/eli/oc/2019/345)) |
 | [0.916.202](0.916.202%20Convention%20pour%20l%27%C3%A9tablissement%20de%20l%27Organisation%20europ%C3%A9enne%20et%20m%C3%A9diterran%C3%A9enne%20pour%E2%80%A6%20%281951%29.md) | Convention du 18 avril 1951 pour l'établissement de l'Organisation européenne et méditerranéenne pour la protection des plantes (avec annexes) |  | 1951-04-18 | 1951-04-18 ([RO 2005 915](https://fedlex.data.admin.ch/eli/oc/2005/100)) |
 | [0.916.21](0.916.21%20Convention%20de%20Rotterdam%20sur%20la%20proc%C3%A9dure%20de%20consentement%20pr%C3%A9alable%20en%20connaissance%20de%20cause%E2%80%A6%20%281998%29.md) | Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes) |  | 2004-02-24 | 2005-06-17 ([RO 2005 4569](https://fedlex.data.admin.ch/eli/oc/2005/596)) |
 | [0.916.225.14](0.916.225.14%20Echange%20de%20notes%20avec%20le%20Liechtenstein%20relatif%20%C3%A0%20l%27autorisation%20de%20mise%20sur%20le%20march%C3%A9%E2%80%A6%20%282005%29.md) | Echange de notes du 22 avril 2005 entre la Suisse et le Liechtenstein relatif à l'autorisation de mise sur le marché des produits phytosanitaires contenant de nouvelles substances actives |  | 2005-06-01 | 2005-06-01 ([RO 2005 2245](https://fedlex.data.admin.ch/eli/oc/2005/379)) |
