@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [414.711.12](414.711.12%20Ordonnance%20du%20DFE%20sur%20les%20plans%20de%20d%C3%A9veloppement%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Ordonnance du DFE sur les plans de développement des hautes écoles spécialisées |  | 2002-06-01 | 2002-06-01 ([RO 2002 2066](https://fedlex.data.admin.ch/eli/oc/2002/307)) |
 | [414.711.5](414.711.5%20Ordonnance%20du%20DFE%20sur%20l%E2%80%99obtention%20a%20posteriori%20du%20titre%20d%E2%80%99une%20haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e.md) | Ordonnance du DFE sur l’obtention a posteriori du titre d’une haute école spécialisée |  | 2000-10-01 | 2005-10-05 ([RO 2005 4655](https://fedlex.data.admin.ch/eli/oc/2005/609)) |
 | [414.712](414.712%20Ordonnance%20du%20DFE%20concernant%20les%20fili%C3%A8res%20d%E2%80%99%C3%A9tudes%2C%20les%20%C3%A9tudes%20postgrades%20et%20les%20titres%20dans%E2%80%A6.md) | Ordonnance du DFE concernant les filières d’études, les études postgrades et les titres dans les hautes écoles spécialisées |  | 2005-10-05 | 2005-10-05 ([RO 2005 4659](https://fedlex.data.admin.ch/eli/oc/2005/610)) |
+| [414.715](414.715%20Ordonnance%20du%20DFE%20concernant%20l%E2%80%99admission%20aux%20%C3%A9tudes%20dans%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Ordonnance du DFE concernant l’admission aux études dans les hautes écoles spécialisées |  | 2005-10-05 | 2005-10-05 ([RO 2005 4665](https://fedlex.data.admin.ch/eli/oc/2005/611)) |
