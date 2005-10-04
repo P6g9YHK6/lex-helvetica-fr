@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [414.711](414.711%20Ordonnance%20relative%20%C3%A0%20la%20cr%C3%A9ation%20et%20%C3%A0%20la%20gestion%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 11 septembre 1996 relative à la création et à la gestion des hautes écoles spécialisées (Ordonnance sur les hautes écoles spécialisées, OHES) | OHES | 1996-10-01 | 2005-10-05 ([RO 2005 4645](https://fedlex.data.admin.ch/eli/oc/2005/608)) |
 | [414.711.12](414.711.12%20Ordonnance%20du%20DFE%20sur%20les%20plans%20de%20d%C3%A9veloppement%20des%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es.md) | Ordonnance du DFE sur les plans de développement des hautes écoles spécialisées |  | 2002-06-01 | 2002-06-01 ([RO 2002 2066](https://fedlex.data.admin.ch/eli/oc/2002/307)) |
 | [414.711.5](414.711.5%20Ordonnance%20du%20DFE%20sur%20l%E2%80%99obtention%20a%20posteriori%20du%20titre%20d%E2%80%99une%20haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e.md) | Ordonnance du DFE sur l’obtention a posteriori du titre d’une haute école spécialisée |  | 2000-10-01 | 2005-10-05 ([RO 2005 4655](https://fedlex.data.admin.ch/eli/oc/2005/609)) |
+| [414.712](414.712%20Ordonnance%20du%20DFE%20concernant%20les%20fili%C3%A8res%20d%E2%80%99%C3%A9tudes%2C%20les%20%C3%A9tudes%20postgrades%20et%20les%20titres%20dans%E2%80%A6.md) | Ordonnance du DFE concernant les filières d’études, les études postgrades et les titres dans les hautes écoles spécialisées |  | 2005-10-05 | 2005-10-05 ([RO 2005 4659](https://fedlex.data.admin.ch/eli/oc/2005/610)) |
