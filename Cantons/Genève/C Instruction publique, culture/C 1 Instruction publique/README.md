@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 59](https://img.shields.io/badge/Actes-59-A3261F)
+![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
 
 ## Actes
 
@@ -23,9 +23,12 @@
 | [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2005-04-02 |
 | [C 1 10.27](C%201%2010.27%20R%C3%A8glement%20du%20cycle%20d%27orientation%202001%20%28RCO-2001%29.md) | Règlement du cycle d'orientation 2001 | RCO-2001 | 2005-08-22 | 2005-08-22 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2005-08-06 |
+| [C 1 10.44](C%201%2010.44%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20d%E2%80%99ing%C3%A9nieurs%20de%20Gen%C3%A8ve%20%28REIG%29.md) | Règlement de l’école d’ingénieurs de Genève | REIG | 2005-10-15 | 2005-10-15 |
 | [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9%20%28RCFPSa%29.md) | Règlement du centre de formation professionnelle santé | RCFPSa | 2005-05-26 | 2005-05-26 |
 | [C 1 10.53](C%201%2010.53%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20social%20%28RCFPSo%29.md) | Règlement du centre de formation professionnelle social | RCFPSo | 2005-05-26 | 2005-05-26 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%E2%80%99art%20%28REA%29.md) | Règlement des écoles d’art | REA | 1986-07-31 | 1986-07-31 |
+| [C 1 10.62](C%201%2010.62%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20des%20arts%20d%C3%A9coratifs%20%28READ%29.md) | Règlement de l’école des arts décoratifs | READ | 2005-10-15 | 2005-10-15 |
+| [C 1 10.65](C%201%2010.65%20R%C3%A8glement%20du%20centre%20de%20Lullier%20%28RLullier%29.md) | Règlement du centre de Lullier | RLullier | 2005-10-15 | 2005-10-15 |
 | [C 1 10.70](C%201%2010.70%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20%28RECG%29.md) | Règlement relatif à l’école de culture générale | RECG | 2005-04-02 | 2005-04-02 |
 | [C 1 10.71](C%201%2010.71%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20de%20Gen%C3%A8ve%20%28RGymCG%29.md) | Règlement relatif à la formation gymnasiale au collège de Genève | RGymCG | 2005-04-02 | 2005-04-02 |
 | [C 1 10.72](C%201%2010.72%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20au%20coll%C3%A8ge%20pour%20adultes%20Alice-Rivaz%20%28RCAd%29.md) | Règlement relatif à la formation au collège pour adultes Alice-Rivaz | RCAd | 2003-06-26 | 2003-06-26 |
@@ -51,6 +54,7 @@
 | [C 1 25](C%201%2025%20Concordat%20concernant%20la%20Haute%20%C3%A9cole%20suisse%20d%27agronomie%20%28CHEA%29.md) | Concordat concernant la Haute école suisse d'agronomie | CHEA | 1993-03-16 | 1993-03-16 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%E2%80%99approbation%20du%20concordat%20concernant%20la%20Haute%20%C3%A9cole%20suisse%20d%E2%80%99agronomie%20%28L-CHEA%29.md) | Loi d’approbation du concordat concernant la Haute école suisse d’agronomie | L-CHEA | 1992-12-12 | 1992-12-12 |
 | [C 1 26](C%201%2026%20Loi%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%E2%80%93%20Gen%C3%A8ve%20%28LHES-SO-GE%29.md) | Loi sur la Haute école spécialisée de Suisse occidentale – Genève | LHES-SO-GE | 2005-01-01 | 2005-01-01 |
+| [C 1 26.01](C%201%2026.01%20R%C3%A8glement%20cantonal%20sur%20les%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%28RHES-GE%29.md) | Règlement cantonal sur les Hautes écoles spécialisées | RHES-GE | 2005-10-15 | 2005-10-15 |
 | [C 1 26.04](C%201%2026.04%20R%C3%A8glement%20d%27admission%20HES-SO%20%28RAdmHES-SO%29.md) | Règlement d'admission HES-SO | RAdmHES-SO | 1999-03-01 | 1999-03-01 |
 | [C 1 27](C%201%2027%20Convention%20intercantonale%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28CHES-SO%29.md) | Convention intercantonale sur la Haute école spécialisée de Suisse occidentale | CHES-SO | 1999-10-19 | 1999-10-19 |
 | [C 1 27.0](C%201%2027.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20Haute%E2%80%A6%20%28L-CHES-SO%29.md) | Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale sur la Haute école spécialisée de Suisse occidentale | L-CHES-SO | 1998-05-16 | 1998-05-16 |
