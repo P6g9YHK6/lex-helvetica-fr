@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [428.1](428.1%20Accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%28AHES%29%20%C3%A0%20partir%20de%202005.md) | Accord intercantonal sur les hautes écoles spécialisées (AHES) à partir de 2005 | AHES | 2005-11-01 | 2005-11-01 |
 | [428.2](428.2%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Concordat intercantonal créant une Haute Ecole spécialisée de Suisse occidentale | HES-SO | 2005-01-01 | 2005-01-01 |
 | [428.3](428.3%20Convention%20intercantonale%20relative%20au%20contr%C3%B4le%20parlementaire%20sur%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%29.md) | Convention intercantonale relative au contrôle parlementaire sur la Haute Ecole spécialisée de Suisse occidentale | HES-SO | 2005-01-01 | 2005-01-01 |
 | [428.4](428.4%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20technique%20et%20de%20gestion%20%28LHEF-TG%29.md) | Loi sur la Haute Ecole fribourgeoise de technique et de gestion | LHEF-TG | 2003-01-01 | 2003-01-01 |
