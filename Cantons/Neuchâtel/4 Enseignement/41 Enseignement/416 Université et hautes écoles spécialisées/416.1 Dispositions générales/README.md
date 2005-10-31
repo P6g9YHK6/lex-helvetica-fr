@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [416.101.1](416.101.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20montant%20de%20la%20finance%20d%27inscription%20per%C3%A7ue%20par%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel |  | 2004-02-18 | 2004-02-18 |
 | [416.101.5](416.101.5%20R%C3%A8glement%20concernant%20l%27admission%20des%20personnes%20non%20titulaires%20d%27une%20maturit%C3%A9%20gymnasiale.md) | Règlement concernant l'admission des personnes non titulaires d'une maturité gymnasiale |  | 2001-01-01 | 2001-01-01 |
 | [416.103](416.103%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9mun%C3%A9ration%20des%20charg%C3%A9s%20de%20cours%20et%20des%20charg%C3%A9s%20d%27enseignement%20de%20l%27Universit%C3%A9.md) | Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université |  | 1995-08-30 | 1995-08-30 |
+| [416.103.1](416.103.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9tribution%20des%20collaborateurs%20de%20l%27enseignement%20et%20de%20la%20recherche%E2%80%A6.md) | Arrêté concernant la rétribution des collaborateurs de l'enseignement et de la recherche à l'Université |  | 2005-11-01 | 2005-11-01 |
 | [416.105](416.105%20R%C3%A8glement%20concernant%20le%20personnel%20engag%C3%A9%20par%20contrat%20de%20travail%20de%20droit%20priv%C3%A9%20financ%C3%A9%20par%20des%20fonds%E2%80%A6.md) | Règlement concernant le personnel engagé par contrat de travail de droit privé financé par des fonds de tiers |  | 2004-10-01 | 2004-10-01 |
 | [416.182](416.182%20Arr%C3%AAt%C3%A9%20I%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%20de%20Bologne.md) | Arrêté I du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne |  | 2003-10-15 | 2003-10-15 |
 | [416.183](416.183%20Arr%C3%AAt%C3%A9%20II%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%E2%80%A6.md) | Arrêté II du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne (délivrance de titres de bachelor et master dès la fin de l'année académique 2003-2004) |  | 2004-07-01 | 2004-07-01 |
