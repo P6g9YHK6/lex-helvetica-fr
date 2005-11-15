@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
+![Actes: 73](https://img.shields.io/badge/Actes-73-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [821.123.002](821.123.002%20Arr%C3%AAt%C3%A9%20approuvant%20les%20annexes%20B%20et%20C%20%28avenants%20tarifaires%29%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27adh%C3%A9sion%E2%80%A6.md) | Arrêté approuvant les annexes B et C (avenants tarifaires) à la convention neuchâteloise d'adhésion à la convention-cadre TARMED |  | 2004-02-18 | 2004-02-18 |
 | [821.123.003](821.123.003%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%202%20%28convention%20relative%20%C3%A0%20la%20neutralit%C3%A9%20des%20co%C3%BBts%29%20des%20conventions-cadres%E2%80%A6.md) | Arrêté approuvant l'annexe 2 (convention relative à la neutralité des coûts) des conventions-cadres TARMED |  | 2004-08-30 | 2004-08-30 |
 | [821.123.004](821.123.004%20Arr%C3%AAt%C3%A9%20approuvant%20le%20contrat%20sur%20la%20valeur%20du%20point%20TARMED.md) | Arrêté approuvant le contrat sur la valeur du point TARMED |  | 2004-08-30 | 2004-08-30 |
+| [821.123.005](821.123.005%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20sur%20l%27application%20du%20TARMED%20entre%20sant%C3%A9suisse%20et%20la%20FNTPA.md) | Arrêté approuvant l'accord sur l'application du TARMED entre santésuisse et la FNTPA |  | 2005-11-16 | 2005-11-16 |
 | [821.125.10](821.125.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20entre%20chiropraticiens%20et%20caisses-maladie.md) | Arrêté approuvant la convention entre chiropraticiens et caisses-maladie |  | 1987-04-01 | 1987-04-01 |
 | [821.125.12](821.125.12%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20entre%20la%20F%C3%A9d%C3%A9ration%20neuch%C3%A2teloise%20des%20assureurs-maladie%20%28FNAM%29%E2%80%A6.md) | Arrêté approuvant l'accord tarifaire entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association neuchâteloise des chiropraticiens (ANC), fixant la valeur du point pour les prestations chiropratiques |  | 1998-09-02 | 1998-09-02 |
 | [821.125.15](821.125.15%20Arr%C3%AAt%C3%A9%20approuvant%20l%27accord%20tarifaire%20conclu%20entre%20la%20F%C3%A9d%C3%A9ration%20neuch%C3%A2teloise%E2%80%A6%20%28ARLD%29.md) | Arrêté approuvant l'accord tarifaire conclu entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association romande des logopédistes, section neuchâteloise (ARLD) |  | 1998-09-28 | 1998-09-28 |
