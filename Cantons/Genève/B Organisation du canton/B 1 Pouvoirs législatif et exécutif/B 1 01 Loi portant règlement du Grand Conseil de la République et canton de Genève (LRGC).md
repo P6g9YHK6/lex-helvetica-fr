@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2005-08-30"
+version_date: "2005-11-22"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -48,12 +48,13 @@ Le Grand Conseil a notamment les compétences suivantes :
 - j) statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n'ont pas été fixés par la constitution;
 - k) créer ou dissoudre des fondations de droit public;
 - l) élire les magistrats du pouvoir judiciaire, dans l'intervalle des élections générales, ainsi que les membres des commissions officielles;
-- m) recevoir le serment des conseillers d'Etat et des magistrats du pouvoir judiciaire;
+- m) recevoir le serment des conseillers d'Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes; (58)
 - n) se prononcer sur les demandes de réexamen en matière de naturalisation; (14)
 - o) se prononcer sur les pétitions;
 - p) se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d'autres personnes, à moins que la loi n'attribue cette compétence au bureau ou à une commission du Grand Conseil;(46)
 - q) exercer le droit d'initiative cantonal;(47)
-- r) se prononcer sur les demandes de levée d'immunité. (47)
+- r) se prononcer sur les demandes de levée d'immunité; (47)
+- s) saisir la Cour des comptes. Cette compétence peut également être exercée par la commission des finances ou la commission de contrôle de gestion. (58)
 
 #### Art. 3 Modes d'initiatives <a id="art-3"></a>
 
@@ -194,7 +195,8 @@ Est éligible tout citoyen qui remplit les conditions suivantes :
 - b) de collaborateur de l'entourage immédiat des conseillers d'Etat et du chancelier d'Etat;
 - c) de collaborateur du service du Grand Conseil;
 - d) de cadre supérieur de la fonction publique;
-- e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes.
+- e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes;
+- f) de magistrat de la Cour des comptes. (58)
 
 2 Les personnes concernées par l'alinéa 1 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
 
@@ -925,7 +927,7 @@ décider par vote d'ouvrir immédiatement le troisième débat. 4 Chaque article
 
 #### Art. 135 Renvoi du vote sur l'ensemble <a id="art-135"></a>
 
-1 Le vote sur l'ensemble peut être renvoyé à une session ultérieure si l'assemblée décide de faire vérifier la rédaction définitive par la commission législative du Grand Conseil. (58) 2 Dans ce cas, les modifications de pure forme et la rectification d'erreurs matérielles sont seules permises; elles doivent être soumises à l'approbation du Grand Conseil avant le vote définitif sur l'ensemble du projet.
+1 Le vote sur l'ensemble peut être renvoyé à une session ultérieure si l'assemblée décide de faire vérifier la rédaction définitive par la commission législative du Grand Conseil. (59) 2 Dans ce cas, les modifications de pure forme et la rectification d'erreurs matérielles sont seules permises; elles doivent être soumises à l'approbation du Grand Conseil avant le vote définitif sur l'ensemble du projet.
 
 #### Section 1 Loi comportant une annexe
 
@@ -1127,18 +1129,18 @@ Les responsables d'une pétition peuvent en tout temps la retirer.
 
 #### Art. 171 Procédure <a id="art-171"></a>
 
-1 Le président du Grand Conseil annonce les pétitions au cours de la séance qui suit leur réception. 2 Il n'en est donné lecture que sur demande de 20 députés. (47) 3 Elles sont renvoyées à la commission des pétitions sans discussion. Toutefois, cette dernière peut décider de les renvoyer à une autre commission saisie de l'objet auquel elles se rapportent.
+1 Le président du Grand Conseil annonce les pétitions au cours de la séance qui suit leur réception. 2 Il n'en est donné lecture que sur demande de 20 députés. (47) 3 Elles sont renvoyées à la commission des pétitions sans discussion. Toutefois, cette dernière peut décider de les renvoyer à une autre commission saisie de l'objet auquel elles se rapportent. A l'unanimité, la commission peut décider souverainement de ne pas auditionner les pétitionnaires.(60) 4 Le texte de la pétition est en principe joint au rapport. (60)
 
 #### Art. 172 Rapport de la commission <a id="art-172"></a>
 
-1 Après avoir délibéré sur le rapport de la commission, le Grand Conseil statue sur l'une des 4 propositions formulées par la commission :
+1 Après avoir délibéré sur le rapport de la commission, le Grand Conseil statue sur l'une des propositions formulées par la commission :
 
 - a) renvoi à une autre commission du Grand Conseil;
-- b) renvoi au Conseil d'Etat ou à une autre autorité compétente;
-- c) dépôt sur le bureau à titre de renseignement;
-- d) classement. Rapport du Conseil d'Etat
+- b) renvoi pour examen au Conseil d'Etat ou à une autre autorité compétente;
+- c) dépôt pour information sur le bureau;
+- d) classement.(60)
 
-2 Dans le cas de l'alinéa 1, lettre b, le Conseil d'Etat ou l'autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la décision de celui-ci, la suite qu'ils ont donnée à la pétition. 3 Le Grand Conseil prend acte de ce rapport. 4 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d'Etat ou à l'autorité compétente de lui fournir un rapport complémentaire.
+2 La proposition de classement qui n'est pas assortie d'un rapport de minorité ne donne pas lieu à un débat à moins que dix députés ne proposent l'un des trois autres modes de traitement de la pétition.(60) Rapport du Conseil d'Etat 3 Dans le cas de l'alinéa 1, lettre b, le Conseil d'Etat ou l'autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la décision de celui-ci, la suite qu'ils ont donnée à la pétition.(60) 4 Le Grand Conseil prend acte de ce rapport. (60) 5 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d'Etat ou à l'autorité compétente de lui fournir un rapport complémentaire. (60)
 
 ### Chapitre XIII Rapports divers
 
@@ -1406,7 +1408,8 @@ Lors de la dissolution d'une commission, son président doit remettre au sautier
 
 - a) des rapports de l'inspection cantonale des finances;
 - b) des rapports de la commission externe d'évaluation des politiques publiques; (53)
-- c) des demandes d'emprunts, sauf en cas de discussion immédiate. (53)
+- c) des demandes d'emprunts, sauf en cas de discussion immédiate; (53)
+- d) des rapports de la Cour des comptes. (58)
 
 ##### Section 4A(31) Commission de contrôle de gestion
 
@@ -1423,9 +1426,10 @@ Lors de la dissolution d'une commission, son président doit remettre au sautier
 
 - a) des rapports de l'inspection cantonale des finances;
 - b) des rapports d'audit;
-- c) des rapports de la commission externe d'évaluation des politiques publiques. (53)
+- c) des rapports de la commission externe d'évaluation des politiques publiques; (53)
+- d) des rapports de la Cour des comptes. (58)
 
-6 Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique. 7 La commission peut, en vertu de l'article 9 de la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu'elle juge utiles aux services et entités qu'elle est chargée de surveiller, sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.(45) 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d'Etat. Elle ne peut casser ou modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45) 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la commission et son procès-verbaliste, qui sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations constituées par elles sont confidentiels. Les déclarations faites par les personnes entendues par la commission et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour approbation.(45) 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45) 11 Les sous-commissions de la commission de contrôle de gestion ont, à l'égard des autorités, des services et des entités à contrôler, les mêmes droits que la commission plénière qui les a mises en œuvre.(45)
+6 Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique. 7 La commission peut, en vertu de l'article 24 de la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu'elle juge utiles aux services et entités qu'elle est chargée de surveiller, sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.(58) 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d'Etat. Elle ne peut casser ou modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45) 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la commission et son procès-verbaliste, qui sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations constituées par elles sont confidentiels. Les déclarations faites par les personnes entendues par la commission et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour approbation.(45) 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45) 11 Les sous-commissions de la commission de contrôle de gestion ont, à l'égard des autorités, des services et des entités à contrôler, les mêmes droits que la commission plénière qui les a mises en œuvre.(45)
 
 ###### Art. 201B(31) Mandats externes <a id="art-201b"></a>
 
@@ -1466,7 +1470,7 @@ Cette commission est instituée conformément à l'article 24 de la loi 8194, en
 - a) un président choisi par le président du Grand Conseil parmi les membres du bureau et qui n'a pas le droit de vote;
 - b) 15 autres membres.(19)
 
-3 A la première séance de la législature, le président tire au sort les membres visés à l'alinéa 2, lettre b, séparément pour chaque groupe, parmi tous les députés non membres du bureau.(19) 4 La commission est renouvelée au mois de novembre de chaque année. Tout membre titulaire sortant de charge est exclu du tirage au sort pour la durée de la législature. (19) 5 Des membres suppléants sont également tirés au sort pour chaque groupe, en nombre égal à celui des titulaires et d'un suppléant en plus quand un groupe n'a droit qu'à un seul titulaire. 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. Ils ne peuvent pas siéger à la commission des visiteurs officiels du Grand Conseil. (19) 7 Les députés qui exercent une fonction judiciaire au sein d'une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort. Il en va de même des députés qui sont membres de la commission des visiteurs officiels du Grand Conseil pour autant qu'il n'y ont pas siégé plus de deux ans d'affilée.(34)
+3 A la première séance de la législature, le président tire au sort les membres visés à l'alinéa 2, lettre b, séparément pour chaque groupe, parmi tous les députés non membres du bureau.(19) 4 La commission est renouvelée au mois de novembre de chaque année. Tout membre titulaire sortant de charge est exclu du tirage au sort pour une année, durant la législature. (61) 5 Des membres suppléants sont également tirés au sort pour chaque groupe, en nombre égal à celui des titulaires et d'un suppléant en plus quand un groupe n'a droit qu'à un seul titulaire. 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. (61) 7 Les députés qui exercent une fonction judiciaire au sein d'une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort.(61)
 
 ##### Art. 204 Modalités du recours <a id="art-204"></a>
 
@@ -1529,7 +1533,7 @@ Un tableau indiquant le nombre, la nature des recours en grâce et les décision
 
 1 Dès le début de la législature, le Grand Conseil nomme une commission législative composée de 9 membres. 2 Cette commission examine la validité de toute initiative populaire dont le Conseil d'Etat a constaté l'aboutissement. Elle peut être chargée de vérifier la constitutionnalité d'un projet, de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d'en rédiger un sur un objet déterminé à la demande du Grand Conseil ou d'une de ses commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l'interprétation du présent règlement.(17) 3 Tout objet peut lui être renvoyé par le Grand Conseil. 4 L'auteur du projet ou de la proposition en discussion est admis en surnombre dans la commission avec voix délibérative. 5 Lorsqu'une demande de levée d'immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à la commission législative, sans passer par le plénum. La commission législative siège à huis clos pour examiner les demandes de levée d'immunité.(46) 6 L'alinéa 5 s'applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil. (46)
 
-##### Art. 216A(58) Rectifications formelles et matérielles <a id="art-216a"></a>
+##### Art. 216A(59) Rectifications formelles et matérielles <a id="art-216a"></a>
 
 1 La Commission législative vérifie les rectifications formelles d'erreurs orthographiques, grammaticales, typographiques ou légistiques auxquelles le Service du Grand Conseil et la Chancellerie procèdent en vertu de la loi sur la forme, la publication et la promulgation des actes officiels. 2 La Commission législative peut être saisie par le Grand Conseil, le bureau, le sautier ou la Chancellerie pour examiner des textes votés par le plénum qui contiendraient des erreurs matérielles. 3 Lorsque la Commission législative constate une erreur matérielle, elle saisit le Grand Conseil d'une proposition de correction qui est formulée :
 
@@ -1710,7 +1714,7 @@ Toute proposition ayant pour objet de modifier le présent règlement doit, si e
 
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 9 octobre 1969, est abrogée.
 
-### Date Entrée en RSG Intitulé d’adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
 13.09.1985 21.06.1986
 
@@ -1718,9 +1722,8 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 Modifications :
 
-|  | 18.02.1988 16.04.1988 |
+| 1. n. : (d. : 205/9205/10) 205/9 | 18.02.1988 16.04.1988 |
 |---|---|
-| 1. n. : (d. : 205/9 205/10) 205/9 |  |
 | 2. n. : 11/3; n.t. : 11 (note) | 24.02.1989 22.04.1989 |
 | 3. n.t. : 227/2 | 16.03.1989 20.05.1989 |
 | 4. n.t. : section 13 du chap. II du titre IV, 221 | 12.05.1989 08.07.1989 |
@@ -1739,15 +1742,15 @@ Modifications :
 | 16. n.t. : 207/1 | 12.11.1992 16.01.1993 |
 | 17. n.: 119A-119B, 122A-122B, 123A, 180/1g; | 01.04.1993 22.05.1993 |
 | n.t.: 119, 120, 121, 122, 123, 216/2 |  |
-| 18. n.: 179/4 | 25.06.1993 04.11.1993 03.12.1993 29.01.1994 |
-| 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; |  |
+| 18. n.: 179/4 | 25.06.1993 04.11.1993 |
+| 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; | 03.12.1993 29.01.1994 |
 | n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158- |  |
 | 159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, |  |
-| (a. : 205/3, d. : 205/4-10 205/3-9) 205/4, |  |
+| (a. : 205/3, d. : 205/4-10205/3-9) 205/4, |  |
 | 225/1, section 18 du chap. II du titre IV, 230A/1; |  |
 | a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, |  |
-| 203/6 (d. : 203/7-8 203/6-7), |  |
-| 205/3 (d. : 205/4-10 205/3-9), section 8 du chap. II du titre IV, 213-215 |  |
+| 203/6 (d. : 203/7-8203/6-7), |  |
+| 205/3 (d. : 205/4-10205/3-9), section 8 du chap. II du titre IV, 213-215 |  |
 | 20. a.: 173/2i | 18.11.1994 01.01.1995 |
 | 21. n.t. : 198 | 08.12.1994 04.02.1995 |
 | 22. n. : 29A | 30.03.1995 01.01.1997 |
@@ -1759,7 +1762,7 @@ Modifications :
 | 27. n.t. : 223/2 | 23.04.1998 27.06.1998 |
 | 28. n. : 190/3-4, section 20 du chap. II du titre IV, 230C; | 14.05.1998 11.07.1998 |
 | n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A; |  |
-| a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B/3 |  |
+| a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4222/3), 230B/3 |  |
 | 29. n.t. : 29A/2b, 29A/5 | 05.11.1998 31.12.1998 |
 | 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 | 05.11.1998 31.12.1998 |
 | 31. n. : section 4A du chap. II du titre IV (201A-201C); | 26.03.1999 22.05.1999 |
@@ -1778,8 +1781,8 @@ Modifications :
 | 42. n. : 230A/3 | 14.06.2001 11.08.2001 |
 | 43. n. : 147A; n.t. : 143 phr. 1, 147 (note) | 28.06.2001 15.11.2001 |
 | 44. n. : 95/1a ch. 14; n.t. : 201D/2c | 21.09.2001 17.11.2001 |
-| 45. n. : 201A/7-11 | 04.10.2001 01.12.2001 05.10.2001 01.03.2002 |
-| 46. n. : (d. : 2/p-q 2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6; |  |
+| 45. n. : 201A/7-11 | 04.10.2001 01.12.2001 |
+| 46. n. : (d. : 2/p-q2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6; | 05.10.2001 01.03.2002 |
 | n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1 |  |
 | 47. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 162D/2, 186/2c; | 29.11.2001 26.01.2002 |
 | n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phrase 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, |  |
@@ -1789,12 +1792,15 @@ Modifications :
 | 49. a. : 32B | 20.09.2002 16.11.2002 |
 | 50. n.t. : 206/1c | 20.09.2002 16.11.2002 |
 | 51. n. : 230C/3 | 28.02.2003 26.04.2003 |
-| 52. n.t. : 143 phr. 1, 147 (note); a. : 147A | 02.05.2003 20.09.2003 01.10.2003 01.01.2004 |
-| 53. a. : 201/2b (d. : 201/2c-d 201/2b-c), 201A/5c (d. : 201A/5d 201A/5c) |  |
+| 52. n.t. : 143 phr. 1, 147 (note); a. : 147A | 02.05.2003 20.09.2003 |
+| 53. a. : 201/2b (d. : 201/2c-d201/2b-c), 201A/5c (d. : 201A/5d201A/5c) | 01.10.2003 01.01.2004 |
 | 54. n. : 126 (note), 126/2-4; a. : 130 | 23.10.2003 15.01.2004 |
 | 55. n.t. : 162A-162B, 162D-162E; a. : 162C | 24.10.2003 30.12.2003 |
-| 56. n. : 189A | 24.10.2003 30.12.2003 03.12.2004 05.02.2005 |
-| 57. n. : 95/3, (d. : 97/3 97/4) 97/3 |  |
-| 58. n. : 216A; n.t. : 135/1 | 23.06.2005 30.08.2005 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 56. n. : 189A | 24.10.2003 30.12.2003 |
+| 57. n. : 95/3, (d. : 97/397/4) 97/3 | 03.12.2004 05.02.2005 |
+| 58. n. : 2/s, 21/1f, 201/2d, 201A/5d; | 10.06.2005 26.01.2006 |
+| n.t. : 2/m, 201A/7 |  |
+| 59. n. : 216A; n.t. : 135/1 | 23.06.2005 30.08.2005 |
+| 60. n. : 171/4, (d. : 172/2-4172/3-5) 172/2; | 02.09.2005 01.12.2005 |
+| n.t. : 171/3, 172/1 |  |
+| 61. n.t. : 203/4, 203/6-7 | 16.09.2005 22.11.2005 |
