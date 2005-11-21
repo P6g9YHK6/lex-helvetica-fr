@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [436.91](436.91%20Loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20germanophone%20%28LHEP%29.md) | Loi sur la Haute école pédagogique germanophone | LHEP | 2005-09-01 | 2005-09-01 |
 | [436.911.0](436.911.0%20Reglemente%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHBern%29.md) | Reglemente der deutschsprachigen Pädagogischen Hochschule | PHBern | 2005-09-01 | 2005-09-01 |
 | [436.911.1](436.911.1%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%20%28Erg%C3%A4nzungspr%C3%BCfungsreglement%29.md) | Reglement über die Ergänzungsprüfung | Ergänzungsprüfungsreglement | 2005-04-26 | 2005-04-26 |
+| [436.911.11](436.911.11%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20das%20Fachdiplomstudium%20Sekundarstufe%20I.md) | Studien- und Prüfungsreglement vom 22. November 2005 für das Fachdiplomstudium Sekundarstufe I |  | 2005-11-22 | 2005-11-22 |
 | [436.911.2](436.911.2%20Reglement%20%C3%BCber%20den%20Lehrauftrag%20der%20Dozierenden%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über den Lehrauftrag der Dozierenden der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.3](436.911.3%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Dozierende%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Funktionszulagen für Dozierende der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.9](436.911.9%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Rekurskommission der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
