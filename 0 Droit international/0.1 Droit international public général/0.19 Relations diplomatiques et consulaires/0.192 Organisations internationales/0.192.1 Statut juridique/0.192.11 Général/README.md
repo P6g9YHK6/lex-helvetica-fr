@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.192.110.36](0.192.110.36%20Sixi%C3%A8me%20prot.%20add.%20%C3%A0%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20du%20Conseil%20de%20l%27Europe%20%281996%29.md) | Sixième prot. add. du 5 mars 1996 à l'Accord général sur les privilèges et immunités du Conseil de l'Europe |  | 1998-11-01 | 2003-07-28 ([RO 2003 2416](https://fedlex.data.admin.ch/eli/oc/2003/348)) |
 | [0.192.110.923.2](0.192.110.923.2%20Protocole%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20de%20l%27organisation%20europ%C3%A9enne%20des%20brevets%20%28protocole%E2%80%A6%20%281973%29.md) | Protocole du 5 octobre 1973 sur les privilèges et immunités de l'organisation européenne des brevets (protocole sur les privilèges et immunités) |  | 1977-10-07 | 1977-10-07 ([RO 1977 1834](https://fedlex.data.admin.ch/eli/oc/1977/1834_1834_1835)) |
 | [0.192.110.942.6](0.192.110.942.6%20Protocole%20relatif%20aux%20privil%C3%A8ges%20et%20immunit%C3%A9s%20de%20l%27Organisation%20europ%C3%A9enne%20pour%E2%80%A6%20%28EUMETSAT%29.md) | Protocole du 1<sup>er</sup> décembre 1986 relatif aux privilèges et  immunités de l'Organisation européenne pour l'exploitation de satellites météorologiques (EUMETSAT) | EUMETSAT | 1992-04-22 | 2004-01-01 ([RO 2005 107](https://fedlex.data.admin.ch/eli/oc/2005/22)) |
+| [0.192.110.951.5](0.192.110.951.5%20Accord%20avec%20l%27Organisation%20pour%20l%27interdiction%20des%20armes%20chimiques%20%28OIAC%29%20relatif%20aux%20privil%C3%A8ges%E2%80%A6%20%282005%29.md) | Accord du 20 juillet 2005 entre le Conseil fédéral suisse et l'Organisation pour l'interdiction des armes chimiques (OIAC) relatif aux privilèges et immunités de l'OIAC |  | 2005-11-22 | 2005-11-22 ([RO 2006 453](https://fedlex.data.admin.ch/eli/oc/2006/68)) |
 | [0.192.110.978.4](0.192.110.978.4%20Protocole%20relatif%20aux%20privil%C3%A8ges%2C%20exemptions%20et%20immunit%C3%A9s%20d%27INTELSAT%20%281978%29.md) | Protocole du 19 mai 1978 relatif aux privilèges, exemptions et immunités d'INTELSAT |  | 1981-02-28 | 2004-09-23 ([RO 2005 989](https://fedlex.data.admin.ch/eli/oc/2005/110)) |
 | [0.192.110.978.41](0.192.110.978.41%20Protocole%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20de%20l%27Organisation%20europ%C3%A9enne%20de%20t%C3%A9l%C3%A9communications%E2%80%A6%20%28EUTELSAT%29.md) | Protocole du 13 février 1987 sur les privilèges et immunités de l'Organisation européenne de télécommunications par satellite (EUTELSAT) | EUTELSAT | 1992-05-09 | 2004-10-13 ([RO 2004 4463](https://fedlex.data.admin.ch/eli/oc/2004/676)) |
 | [0.192.110.978.411](0.192.110.978.411%20Accord%20portant%20amendement%20au%20protocole%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20de%20l%27Organisation%E2%80%A6%20%28EUTELSAT%29.md) | Accord portant amendement du 12 juin 2001 au protocole sur les privilèges et immunités de l'Organisation européenne de télécommunications par satellite (EUTELSAT) |  | 2004-10-13 | 2004-10-13 ([RO 2004 4463](https://fedlex.data.admin.ch/eli/oc/2004/676)) |
