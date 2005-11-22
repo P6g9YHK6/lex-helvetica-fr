@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.747.206](0.747.206%20Convention%20de%20Strasbourg%20sur%20la%20limitation%20de%20la%20responsabilit%C3%A9%20en%20navigation%20int%C3%A9rieure%20%28CLNI%29.md) | Convention de Strasbourg du 4 novembre 1988 sur la limitation de la responsabilité en navigation intérieure (CLNI) |  | 1997-09-01 | 2005-11-23 ([RO 1998 998](https://fedlex.data.admin.ch/eli/oc/1998/998_998_998)) |
 | [0.747.207](0.747.207%20Accord%20europ%C3%A9en%20sur%20les%20grandes%20voies%20navigables%20d%27importance%20internationale%20%28AGN%29.md) | Accord européen du 19 janvier 1996 sur les grandes voies navigables d'importance internationale (AGN) (avec annexes) | AGN | 1999-07-26 | 1999-07-26 ([RO 2007 7147](https://fedlex.data.admin.ch/eli/oc/2007/938)) |
