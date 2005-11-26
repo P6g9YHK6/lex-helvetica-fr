@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [101](101%20Constitution%20f%C3%A9d%C3%A9rale%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%28Cst.%29.md) | Constitution fédérale de la Confédération suisse du 18 avril 1999 | Cst. | 2000-01-01 | 2005-03-02 ([RO 2005 1475](https://fedlex.data.admin.ch/eli/oc/2005/222)) |
+| [101](101%20Constitution%20f%C3%A9d%C3%A9rale%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%28Cst.%29.md) | Constitution fédérale de la Confédération suisse du 18 avril 1999 | Cst. | 2000-01-01 | 2005-11-27 ([RO 2006 89](https://fedlex.data.admin.ch/eli/oc/2006/23)) |
