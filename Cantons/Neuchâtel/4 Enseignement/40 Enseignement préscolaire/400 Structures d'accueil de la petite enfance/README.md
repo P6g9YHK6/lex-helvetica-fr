@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [400.1](400.1%20Loi%20sur%20l%27accueil%20des%20enfants%20%28LAE%29.md) | Loi sur l'accueil des enfants | LAE | 2002-01-01 | 2002-01-01 |
+| [400.10](400.10%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20l%E2%80%99accueil%20des%20enfants%20%28REGAE%29.md) | Règlement général sur l’accueil des enfants | REGAE | 2005-11-28 | 2005-11-28 |
 | [400.100](400.100%20Arr%C3%AAt%C3%A9%20fixant%20le%20prix%20de%20r%C3%A9f%C3%A9rence%20de%20la%20journ%C3%A9e%20pour%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20%282002%29.md) | Arrêté fixant le prix de référence de la journée pour les structures d'accueil de la petite enfance |  | 2002-01-01 | 2002-01-01 |
 | [400.100.1](400.100.1%20R%C3%A8glement%20concernant%20la%20formation%20d%27auxiliaire%20en%20espace%20de%20vie%20enfantine%20aboutissant%20%C3%A0%20l%27obtention%E2%80%A6%20%282003%29.md) | Règlement concernant la formation d'auxiliaire en espace de vie enfantine aboutissant à l'obtention d'une attestation cantonale |  | 2003-10-22 | 2003-10-22 |
