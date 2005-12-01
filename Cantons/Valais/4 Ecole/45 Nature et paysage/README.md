@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -49,6 +49,7 @@
 | [451.342](451.342%20D%C3%A9cision%20concernant%20la%20protection%20des%20biotopes%20de%20compensation%20Cleuson-Dixence%20sur%20le%20territoire%E2%80%A6.md) | Décision concernant la protection des biotopes de compensation Cleuson-Dixence sur le territoire de la commune de Nendaz, première série |  | 2000-07-28 | 2000-07-28 |
 | [451.343](451.343%20D%C3%A9cision%20concernant%20la%20protection%20du%20biotope%20humide%20de%20Brigerbad%2C%20commune%20de%20Brig-Glis.md) | Décision concernant la protection du biotope humide de Brigerbad, commune de Brig-Glis |  | 2005-07-01 | 2005-07-01 |
 | [451.344](451.344%20D%C3%A9cision%20concernant%20la%20protection%20du%20bas-marais%20L%27Echereuse%20%C3%A0%20Champ%C3%A9ry.md) | Décision concernant la protection du bas-marais "L'Echereuse" à Champéry |  | 2005-12-02 | 2005-12-02 |
+| [451.345](451.345%20D%C3%A9cision%20concernant%20la%20protection%20du%20marais%20Les%20Moilles%2C%20commune%20de%20Troistorrents.md) | Décision concernant la protection du marais "Les Moilles", commune de Troistorrents |  | 2005-12-02 | 2005-12-02 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
 | [455.1](455.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LALPA%29.md) | Loi d'application de la loi fédérale sur la protection des animaux | LALPA | 2004-01-01 | 2004-01-01 |
