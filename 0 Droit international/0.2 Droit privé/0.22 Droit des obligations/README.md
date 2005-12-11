@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,4 +16,5 @@
 | [0.221.554.3](0.221.554.3%20Convention%20relative%20au%20droit%20de%20timbre%20en%20mati%C3%A8re%20de%20lettres%20de%20change%20et%20de%20billets%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 7 juin 1930 relative au droit de timbre en matière de lettres de change et de billets à ordre (avec prot.) |  | 1937-07-01 | 2005-08-17 ([RO 2005 4945](https://fedlex.data.admin.ch/eli/oc/2005/671)) |
 | [0.221.554.4](0.221.554.4%20Acte%20final%20de%20la%20Conf%C3%A9rence%20de%20Gen%C3%A8ve%20pour%20l%27unification%20du%20droit%20en%20mati%C3%A8re%20de%20lettres%E2%80%A6%20%281930%29.md) | Acte final de la Conférence de Genève pour l'unification du droit en matière de lettres de change et de billets à ordre, du 7 juin 1930 |  | 1930-06-07 | 1930-06-07 ([RO 53 394](https://fedlex.data.admin.ch/eli/oc/53/391_394_405)) |
 | [0.221.555.1](0.221.555.1%20Convention%20portant%20loi%20uniforme%20sur%20les%20ch%C3%A8ques%20%281931%29.md) | Convention du 19 mars 1931 portant loi uniforme sur les chèques (avec annexes et prot.) |  | 1937-07-01 | 2005-12-12 ([RO 2006 753](https://fedlex.data.admin.ch/eli/oc/2006/104)) |
+| [0.221.555.2](0.221.555.2%20Convention%20destin%C3%A9e%20%C3%A0%20r%C3%A9gler%20certains%20conflits%20de%20lois%20en%20mati%C3%A8re%20de%20ch%C3%A8ques%20%28avec%20prot.%29.md) | Convention du 19 mars 1931 destinée à régler certains conflits de lois en matière de chèques (avec prot.) |  | 1937-07-01 | 2005-12-12 ([RO 2006 755](https://fedlex.data.admin.ch/eli/oc/2006/105)) |
 | [0.221.555.4](0.221.555.4%20Acte%20final%20de%20la%20Conf%C3%A9rence%20de%20Gen%C3%A8ve%20pour%20l%27unification%20du%20droit%20en%20mati%C3%A8re%20de%20ch%C3%A8ques%20%281931%29.md) | Acte final de la Conférence de Genève pour l'unification du droit en matière de chèques, du 19 mars 1931 |  | 1931-03-19 | 1931-03-19 ([RO 53 432](https://fedlex.data.admin.ch/eli/oc/53/428_432_443)) |
