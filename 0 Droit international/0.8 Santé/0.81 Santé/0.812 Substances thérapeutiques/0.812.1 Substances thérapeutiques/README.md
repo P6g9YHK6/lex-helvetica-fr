@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.812.101](0.812.101%20Convention%20pour%20la%20reconnaissance%20mutuelle%20des%20inspections%20concernant%20la%20fabrication%E2%80%A6%20%281970%29.md) | Convention du 8 octobre 1970 pour la reconnaissance mutuelle des inspections concernant la fabrication des produits pharmaceutiques |  | 1973-02-28 | 2005-12-15 ([RO 1973 755](https://fedlex.data.admin.ch/eli/oc/1973/754_755_755)) |
 | [0.812.101.945.4](0.812.101.945.4%20Accord%20avec%20l%27Italie%20concernant%20le%20commerce%20des%20produits%20m%C3%A9dicinaux%20%281936%29.md) | Accord du 20 juin 1936 entre la Suisse et l'Italie concernant le commerce des produits médicinaux |  | 1939-05-01 | 1939-05-01 ([RO 55 540](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20%C3%89change%20de%20notes%20avec%20le%20Liechtenstein%20concernant%20la%20validit%C3%A9%20de%20la%20l%C3%A9gislation%20suisse%E2%80%A6%20%282001%29.md) | Échange de notes du 11 décembre 2001 entre la Suisse et le Liechtenstein concernant la validité de la législation suisse sur les produits thérapeutiques au Liechtenstein |  | 2002-01-01 | 2005-06-01 ([RO 2005 2237](https://fedlex.data.admin.ch/eli/oc/2005/375)) |
 | [0.812.101.951.41](0.812.101.951.41%20Accord%20compl%C3%A9mentaire%20%C3%A0%20l%27%C3%A9change%20de%20notes%20concernant%20la%20validit%C3%A9%20de%20la%20l%C3%A9gislation%20suisse%E2%80%A6%20%282005%29.md) | Accord complémentaire du 22 avril 2005 à l'échange de notes du 11 décembre 2001 concernant la validité de la législation suisse sur les produits thérapeutiques au Liechtenstein, relatif à l'autorisation de mise sur le marché des médicaments contenant de nouvelles substances actives |  | 2005-06-01 | 2005-06-01 ([RO 2005 2237](https://fedlex.data.admin.ch/eli/oc/2005/375)) |
