@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2005-05-31 |
+| [410.105](410.105%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20des%20classes%20et%20le%20subventionnement%20des%20traitements%20dans%E2%80%A6.md) | Arrêté concernant l'organisation des classes et le subventionnement des traitements dans l'enseignement obligatoire |  | 2005-12-21 | 2005-12-21 |
 | [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20des%20d%C3%A9penses%20scolaires%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2005-01-01 |
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20fixant%20le%20forfait%20annuel%20vers%C3%A9%20aux%20%C3%A9coles%20pour%20les%20frais%20suppl%C3%A9mentaires%20occasionn%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant le forfait annuel versé aux écoles pour les frais supplémentaires occasionnés par les enfants de requérants d'asile ou de parents n'ayant pas encore droit au regroupement familial |  | 1993-02-01 | 1993-02-01 |
 | [410.111](410.111%20Arr%C3%AAt%C3%A9%20fixant%20la%20participation%20de%20l%27Etat%20%C3%A0%20diverses%20d%C3%A9penses%20scolaires%20communales.md) | Arrêté fixant la participation de l'Etat à diverses dépenses scolaires communales |  | 2005-01-01 | 2005-01-01 |
