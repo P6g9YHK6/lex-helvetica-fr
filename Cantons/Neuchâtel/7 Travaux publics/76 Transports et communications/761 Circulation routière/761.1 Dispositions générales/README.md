@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [761.106](761.106%20Arr%C3%AAt%C3%A9%20concernant%20les%20acc%C3%A8s%20aux%20voies%20publiques%20ouvertes%20%C3%A0%20la%20circulation.md) | Arrêté concernant les accès aux voies publiques ouvertes à la circulation |  | 1989-02-22 | 1989-02-22 |
 | [761.107](761.107%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20une%E2%80%A6%20%28ordonnance%20sur%20la%20vignette%20routi%C3%A8re%29.md) | Arrêté d'application de l'ordonnance fédérale relative à une redevance pour l'utilisation des routes nationales (ordonnance sur la vignette routière) |  | 1985-01-01 | 1985-01-01 |
 | [761.108](761.108%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20r%C3%A9glant%20la%20redevance%20sur%20le%20trafic%20des%20poids%20lourds.md) | Arrêté d'application de l'ordonnance fédérale réglant la redevance sur le trafic des poids lourds |  | 1985-01-01 | 1985-01-01 |
+| [761.109](761.109%20Arr%C3%AAt%C3%A9%20concernant%20la%20perception%20d%27%C3%A9moluments%20lors%20de%20la%20proc%C3%A9dure%20d%27autorisation%20de%20pose%20de%20r%C3%A9clames%E2%80%A6.md) | Arrêté concernant la perception d'émoluments lors de la procédure d'autorisation de pose de réclames routières sur les voies publiques ou à leurs abords, ainsi que le placement de signaux ou d'apposition de marques de fonds privé |  | 2005-12-21 | 2005-12-21 |
 | [761.110](761.110%20Arr%C3%AAt%C3%A9%20concernant%20l%27octroi%20des%20facilit%C3%A9s%20de%20stationnement%20pour%20les%20v%C3%A9hicules%20d%27infirmes%20moteurs%E2%80%A6.md) | Arrêté concernant l'octroi des facilités de stationnement pour les véhicules d'infirmes moteurs et pour les véhicules de médecins |  | 1989-01-01 | 1989-01-01 |
