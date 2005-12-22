@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [132.041](132.041%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27int%C3%A9gration%20des%20%C3%A9trangers.md) | Règlement d'exécution de la loi sur l'intégration des étrangers |  | 1998-09-01 | 1998-09-01 |
 | [132.07](132.07%20Arr%C3%AAt%C3%A9%20fixant%20les%20taxes%20per%C3%A7ues%20en%20mati%C3%A8re%20de%20police%20des%20%C3%A9trangers%20%28Aem-LEI%29.md) | Arrêté fixant les taxes perçues en matière de police des étrangers | Aem-LEI | 2003-01-01 | 2003-01-01 |
 | [132.09](132.09%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27asile%20%28ALAsi%29.md) | Arrêté concernant l'application de la législation fédérale sur l'asile | ALAsi | 2002-10-01 | 2002-10-01 |
+| [132.092](132.092%20Directive%20relative%20%C3%A0%20l%27assurance-maladie%20des%20requ%C3%A9rants%20d%27asile%2C%20des%20personnes%20admises%20%C3%A0%20titre%E2%80%A6.md) | Directive relative à l'assurance-maladie des requérants d'asile, des personnes admises à titre provisoire et des personnes à protéger |  | 2005-12-23 | 2005-12-23 |
