@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [J 6 20.04](J%206%2020.04%20R%C3%A8glement%20sur%20la%20surveillance%20des%20mineurs%20%28RSM%29.md) | Règlement sur la surveillance des mineurs | RSM | 1993-09-01 | 1993-09-01 |
 | [J 6 25](J%206%2025%20Loi%20sur%20l%27accueil%20et%20le%20placement%20d%27enfants%20hors%20du%20foyer%20familial%20%28LAPEF%29.md) | Loi sur l'accueil et le placement d'enfants hors du foyer familial | LAPEF | 2005-01-18 | 2005-01-18 |
 | [J 6 29](J%206%2029%20Loi%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%20%C3%A0%20la%20journ%C3%A9e%20%28LSAPE%29.md) | Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée | LSAPE | 2004-01-10 | 2004-01-10 |
+| [J 6 29.01](J%206%2029.01%20R%C3%A8glement%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%E2%80%A6%20%28RSAPE%29.md) | Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée | RSAPE | 2005-12-29 | 2005-12-29 |
 | [J 6 30](J%206%2030%20Loi%20concernant%20l%27attribution%20de%20subventions%20aux%20institutions%20recevant%20des%20enfants%20d%27%C3%A2ge%E2%80%A6%20%28LASIEP%29.md) | Loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire | LASIEP | 1989-04-01 | 1989-04-01 |
 | [J 6 30.01](J%206%2030.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20concernant%20l%27attribution%20de%20subventions%20aux%20institutions%E2%80%A6%20%28RASIEP%29.md) | Règlement d'application de la loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire | RASIEP | 1989-06-01 | 1989-06-01 |
 | [J 6 35](J%206%2035%20Loi%20sur%20la%20coordination%2C%20le%20contr%C3%B4le%20et%20l%27octroi%20de%20subventions%20aux%20institutions%20genevoises%E2%80%A6%20%28LCSIES%29.md) | Loi sur la coordination, le contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes | LCSIES | 1994-08-06 | 1994-08-06 |
