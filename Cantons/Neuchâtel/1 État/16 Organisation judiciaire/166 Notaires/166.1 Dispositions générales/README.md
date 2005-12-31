@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [166.101.2](166.101.2%20Arr%C3%AAt%C3%A9%20concernant%20l%27indemnisation%20des%20membres%20du%20Conseil%20notarial%20et%20de%20la%20commission%E2%80%A6.md) | Arrêté concernant l'indemnisation des membres du Conseil notarial et de la commission de surveillance du notariat |  | 1998-01-01 | 1998-01-01 |
 | [166.101.3](166.101.3%20R%C3%A8glement%20organique%20du%20Conseil%20notarial.md) | Règlement organique du Conseil notarial |  | 1999-02-10 | 1999-02-10 |
 | [166.101.30](166.101.30%20R%C3%A8glement%20organique%20du%20Conseil%20notarial%20--%20166.101.3.md) | Règlement organique du Conseil notarial --> 166.101.3 |  | 1999-01-13 | 1999-01-13 |
+| [166.102](166.102%20R%C3%A8glement%20sur%20la%20formation%20des%20stagiaires%20notaires.md) | Règlement sur la formation des stagiaires notaires |  | 2006-01-01 | 2006-01-01 |
