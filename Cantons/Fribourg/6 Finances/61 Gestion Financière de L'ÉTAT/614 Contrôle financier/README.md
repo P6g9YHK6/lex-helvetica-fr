@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [614.32](614.32%20Tarif%20des%20honoraires%20per%C3%A7us%20par%20l%27Inspection%20des%20finances.md) | Tarif des honoraires perçus par l'Inspection des finances |  | 1992-01-01 | 2002-01-01 ([FR BL/AGS 2001 f 510 / d 518](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9817/pdf_file)) |
+| [614.32](614.32%20Tarif%20des%20honoraires%20per%C3%A7us%20par%20l%27Inspection%20des%20finances.md) | Tarif des honoraires perçus par l'Inspection des finances |  | 1992-01-01 | 2006-01-01 ([FR 2005_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2309/pdf_file)) |
