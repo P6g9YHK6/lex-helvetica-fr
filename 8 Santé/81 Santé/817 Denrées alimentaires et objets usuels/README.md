@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [817.021.23](817.021.23%20Ordonnance%20du%20DFI%20sur%20les%20substances%20%C3%A9trang%C3%A8res%20et%20les%20composants%20dans%20les%20denr%C3%A9es%20alimentaires%E2%80%A6%20%281995%29.md) | Ordonnance du DFI du 26 juin 1995 sur les substances étrangères et  les composants dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC) | OSEC | 1995-07-01 | 2006-01-01 ([RO 2005 5749](https://fedlex.data.admin.ch/eli/oc/2005/793)) |
 | [817.021.24](817.021.24%20Ordonnance%20sur%20l%27emploi%20de%20m%C3%A9dicaments%20v%C3%A9t%C3%A9rinaires%20pour%20les%20animaux%20destin%C3%A9s%20%C3%A0%20l%27obtention%E2%80%A6.md) | Ordonnance du 22 décembre 2000 sur l'emploi de médicaments vétérinaires pour les animaux destinés à l'obtention de denrées alimentaires |  | 2001-01-15 | 2001-01-15 ([RO 2001 17](https://fedlex.data.admin.ch/eli/oc/2001/4)) |
 | [817.021.55](817.021.55%20Ordonnance%20du%20DFI%20sur%20la%20valeur%20nutritive%20%28ONutr%29.md) | Ordonnance du DFI du 26 juin 1995 sur la valeur nutritive (ONutr) | ONutr | 1995-07-01 | 2004-07-01 ([RO 2004 3043](https://fedlex.data.admin.ch/eli/oc/2004/392)) |
+| [817.022.101](817.022.101%20Ordonnance%20du%20DFI%20sur%20les%20sucres%2C%20les%20denr%C3%A9es%20alimentaires%20sucr%C3%A9es%20et%20les%20produits%20%C3%A0%20base%20de%20cacao.md) | Ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao |  | 2006-01-01 | 2006-01-01 ([RO 2005 5909](https://fedlex.data.admin.ch/eli/oc/2005/794)) |
 | [817.022.291](817.022.291%20Ordonnance%20du%20DFI%20sur%20les%20champignons%20%28Ordonnance%20sur%20les%20champignons%2C%20OCh%29.md) | Ordonnance du DFI du 26 juin 1995 sur les champignons (Ordonnance sur les champignons, OCh) | OCh | 1995-07-01 | 2004-05-01 ([RO 2004 1099](https://fedlex.data.admin.ch/eli/oc/2004/123)) |
 | [817.022.361](817.022.361%20Ordonnance%20du%20DFI%20sur%20les%20pratiques%20et%20traitements%20oenologiques%20autoris%C3%A9s.md) | Ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements oenologiques autorisés |  | 2002-05-01 | 2004-05-01 ([RO 2004 1107](https://fedlex.data.admin.ch/eli/oc/2004/124)) |
 | [817.041.1](817.041.1%20Ordonnance%20du%20DFI%20sur%20les%20mat%C3%A9riaux%20et%20objets%20en%20mati%C3%A8re%20plastique%20%28Ordonnance%20sur%20les%20mati%C3%A8res%E2%80%A6%20%281995%29.md) | Ordonnance du DFI du 26 juin 1995 sur les matériaux et objets en matière plastique (Ordonnance sur les matières plastiques, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
