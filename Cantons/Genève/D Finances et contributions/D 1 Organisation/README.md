@@ -2,20 +2,21 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%27Etat%20de%20Gen%C3%A8ve%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l'Etat de Genève | LGAF | 2005-08-04 | 2005-08-04 |
+| [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%27Etat%20de%20Gen%C3%A8ve%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l'Etat de Genève | LGAF | 2005-08-04 | 2006-01-01 |
 | [D 1 05.03](D%201%2005.03%20R%C3%A8glement%20sur%20les%20taux%20et%20cat%C3%A9gories%20d%27amortissement%20%28RTxCA%29.md) | Règlement sur les taux et catégories d'amortissement | RTxCA | 2000-05-25 | 2000-05-25 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2002-07-01 |
 | [D 1 08](D%201%2008%20Loi%20sur%20le%20retour%20%C3%A0%20l%27%C3%A9quilibre%20des%20finances%20de%20l%27Etat%20de%20Gen%C3%A8ve.md) | Loi sur le retour à l'équilibre des finances de l'Etat de Genève |  | 1994-03-17 | 1994-03-17 |
 | [D 1 10](D%201%2010%20Loi%20sur%20la%20surveillance%20de%20la%20gestion%20administrative%20et%20financi%C3%A8re%20et%20l%27%C3%A9valuation%E2%80%A6%20%28LSGAF%29.md) | Loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques | LSGAF | 2004-01-01 | 2004-01-01 |
+| [D 1 11](D%201%2011%20Loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28LIAF%29.md) | Loi sur les indemnités et les aides financières | LIAF | 2006-01-01 | 2006-01-01 |
 | [D 1 15](D%201%2015%20Loi%20sur%20la%20caisse%20des%20consignations%20de%20l%E2%80%99Etat%20%28LCCE%29.md) | Loi sur la caisse des consignations de l’Etat | LCCE | 1959-04-01 | 1959-04-01 |
-| [D 1 15.03](D%201%2015.03%20R%C3%A8glement%20relatif%20au%20taux%20d%27int%C3%A9r%C3%AAt%2C%20pour%202004%2C%20de%20la%20caisse%20des%20consignations%20%28RTICC%29.md) | Règlement relatif au taux d'intérêt, pour 2004, de la caisse des consignations | RTICC | 2004-01-01 | 2004-01-01 |
+| [D 1 15.03](D%201%2015.03%20R%C3%A8glement%20relatif%20au%20taux%20d%27int%C3%A9r%C3%AAt%2C%20pour%202006%2C%20de%20la%20caisse%20des%20consignations%20%28RTICC%29.md) | Règlement relatif au taux d'intérêt, pour 2006, de la caisse des consignations | RTICC | 2004-01-01 | 2006-01-01 |
 | [D 1 20.04](D%201%2020.04%20R%C3%A8glement%20concernant%20les%20rapports%20de%20la%20caisse%20d%27Etat%20avec%20les%20offices%20des%20poursuites%E2%80%A6%20%28RCEOPF%29.md) | Règlement concernant les rapports de la caisse d'Etat avec les offices des poursuites et des faillites | RCEOPF | 1959-04-01 | 1959-04-01 |
 | [D 1 25](D%201%2025%20Loi%20c%C3%A9dant%20aux%20%C3%A9tablissements%20publics%20m%C3%A9dicaux%20et%20%C3%A0%20l%27hospice%20g%C3%A9n%C3%A9ral%2C%20pour%20une%20dur%C3%A9e%E2%80%A6%20%28LPSu%29.md) | Loi cédant aux établissements publics médicaux et à l'hospice général, pour une durée indéterminée, le produit net des successions attribuées à l'Etat par l'article 466 du code civil | LPSu | 1984-01-01 | 1984-01-01 |
 | [D 1 30.04](D%201%2030.04%20R%C3%A8glement%20concernant%20la%20r%C3%A9partition%20des%20produits%20du%20monopole%20de%20l%27alcool%E2%80%A6%20%28RDPauvres%29.md) | Règlement concernant la répartition des produits du monopole de l'alcool et des naturalisations ainsi que de la part de l'Etat au droit des pauvres | RDPauvres | 1994-01-01 | 1994-01-01 |
