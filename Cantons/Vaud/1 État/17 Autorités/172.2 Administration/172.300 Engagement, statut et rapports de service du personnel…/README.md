@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [172.31.4](172.31.4%20R%C3%88GLEMENT%20sur%20les%20commissions%20du%20personnel%20%28RCPers%29.md) | RÈGLEMENT sur les commissions du personnel | RCPers | 2003-01-01 | 2003-01-01 |
 | [172.31.5](172.31.5%20R%C3%88GLEMENT%20sur%20l%27organe%20de%20conciliation%20et%20d%27arbitrage%20%28ROCA%29.md) | RÈGLEMENT sur l'organe de conciliation et d'arbitrage | ROCA | 2003-01-01 | 2003-01-01 |
 | [172.31.6](172.31.6%20R%C3%88GLEMENT%20sur%20le%20Tribunal%20de%20prud%27hommes%20de%20l%27Administration%20cantonale%20%28RTRIPAC%29.md) | RÈGLEMENT sur le Tribunal de prud'hommes de l'Administration cantonale | RTRIPAC | 2004-07-01 | 2004-07-01 |
+| [172.31.7](172.31.7%20R%C3%88GLEMENT%20relatif%20%C3%A0%20la%20protection%20de%20la%20personnalit%C3%A9%2C%20%C3%A0%20la%20gestion%20des%20conflits%20et%20%C3%A0%20la%20lutte%E2%80%A6%20%28RPCH%29.md) | RÈGLEMENT relatif à la protection de la personnalité, à la gestion des conflits et à la lutte contre le harcèlement dans les relations de travail au sein de l'Etat de Vaud | RPCH | 2006-01-01 | 2006-01-01 |
 | [172.31.8](172.31.8%20R%C3%88GLEMENT%20sur%20le%2013e%20salaire%20%28R13%29%20%281990%29.md) | RÈGLEMENT sur le 13e salaire | R13 | 1990-01-01 | 1990-01-01 |
 | [172.312](172.312%20D%C3%89CRET%20instituant%2C%20pour%20les%20ann%C3%A9es%202005%2C%202006%20et%202007%2C%20un%20abattement%20sur%20les%20augmentations%E2%80%A6%20%28DCrise%29.md) | DÉCRET instituant, pour les années 2005, 2006 et 2007, un abattement sur les augmentations annuelles du personnel de l'Etat et une contribution de crise | DCrise | 2005-01-01 | 2005-01-01 |
 | [172.312.1](172.312.1%20ARR%C3%8AT%C3%89%20fixant%20les%20augmentations%20annuelles%20pour%20le%20personnel%20de%20l%27Etat%20de%20Vaud%20%28AAuPers%29.md) | ARRÊTÉ fixant les augmentations annuelles pour le personnel de l'Etat de Vaud | AAuPers | 2005-01-01 | 2005-01-01 |

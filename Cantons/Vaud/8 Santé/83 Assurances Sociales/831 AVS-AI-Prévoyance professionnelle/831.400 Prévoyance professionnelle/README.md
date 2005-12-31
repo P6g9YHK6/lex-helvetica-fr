@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [831.41](831.41%20LOI%20sur%20les%20Retraites%20Populaires%20%28LRP%29.md) | LOI sur les Retraites Populaires | LRP | 2006-01-01 | 2006-01-01 |
 | [831.41.1](831.41.1%20ARR%C3%8AT%C3%89%20fixant%20la%20pension%20maximum%20qui%20peut%20%C3%AAtre%20constitu%C3%A9e%20aupr%C3%A8s%20de%20la%20Caisse%20cantonale%E2%80%A6%20%28APCRP%29.md) | ARRÊTÉ fixant la pension maximum qui peut être constituée auprès de la Caisse cantonale vaudoise des retraites populaires | APCRP | 1987-10-28 | 1987-10-28 |
 | [831.41.2](831.41.2%20R%C3%88GLEMENT%20d%27organisation%20des%20Retraites%20Populaires%20%28RO-RP%29.md) | RÈGLEMENT d'organisation des Retraites Populaires | RO-RP | 1990-01-01 | 1990-01-01 |
 | [831.451](831.451%20D%C3%89CRET%20reconnaissant%20comme%20institution%20de%20pr%C3%A9voyance%20de%20droit%20public%20la%20Caisse%E2%80%A6%20%28CIP%2C%20DCIP%29.md) | DÉCRET reconnaissant comme institution de prévoyance de droit public la Caisse intercommunale de pensions (CIP) | DCIP | 1987-01-01 | 1987-01-01 |
