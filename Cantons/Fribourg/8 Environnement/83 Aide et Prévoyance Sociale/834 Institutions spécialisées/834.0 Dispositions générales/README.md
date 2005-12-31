@@ -1,0 +1,11 @@
+# 📂 FR 834.0: Dispositions générales
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [834.0.4](834.0.4%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales | CIIS | 2006-01-01 | 2006-01-01 ([FR 2004_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2365/pdf_file)) |
