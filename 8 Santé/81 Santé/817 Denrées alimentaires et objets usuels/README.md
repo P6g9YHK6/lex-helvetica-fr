@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -12,7 +12,6 @@
 | [817.02](817.02%20Ordonnance%20sur%20les%20denr%C3%A9es%20alimentaires%20et%20les%20objets%20usuels%20%28ODAlOUs%29.md) | Ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs) | ODAlOUs | 2006-01-01 | 2006-01-01 ([RO 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.021.22](817.021.22%20Ordonnance%20du%20DFI%20sur%20les%20additifs%20autoris%C3%A9s%20dans%20les%20denr%C3%A9es%E2%80%A6%20%28Ordonnance%20sur%20les%20additifs%2C%20OAdd%29.md) | Ordonnance du DFI du 27 mars 2002 sur les additifs autorisés dans les denrées alimentaires (Ordonnance sur les additifs, OAdd) | OAdd | 2002-05-01 | 2005-03-01 ([RO 2005 1065](https://fedlex.data.admin.ch/eli/oc/2005/137)) |
 | [817.021.23](817.021.23%20Ordonnance%20du%20DFI%20sur%20les%20substances%20%C3%A9trang%C3%A8res%20et%20les%20composants%20dans%20les%20denr%C3%A9es%20alimentaires%E2%80%A6.md) | Ordonnance du DFI du 26 juin 1995 sur les substances étrangères et  les composants dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC) | OSEC | 1995-07-01 | 2006-01-01 ([RO 2005 5749](https://fedlex.data.admin.ch/eli/oc/2005/793)) |
-| [817.021.55](817.021.55%20Ordonnance%20du%20DFI%20sur%20la%20valeur%20nutritive%20%28ONutr%29.md) | Ordonnance du DFI du 26 juin 1995 sur la valeur nutritive (ONutr) | ONutr | 1995-07-01 | 2004-07-01 ([RO 2004 3043](https://fedlex.data.admin.ch/eli/oc/2004/392)) |
 | [817.022.101](817.022.101%20Ordonnance%20du%20DFI%20sur%20les%20sucres%2C%20les%20denr%C3%A9es%20alimentaires%20sucr%C3%A9es%20et%20les%20produits%20%C3%A0%20base%20de%20cacao.md) | Ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao |  | 2006-01-01 | 2006-01-01 ([RO 2005 5909](https://fedlex.data.admin.ch/eli/oc/2005/794)) |
 | [817.022.102](817.022.102%20Ordonnance%20du%20DFI%20sur%20l%27eau%20potable%2C%20l%27eau%20de%20source%20et%20l%27eau%20min%C3%A9rale.md) | Ordonnance du DFI du 23 novembre 2005 sur l'eau potable, l'eau de source et l'eau minérale |  | 2006-01-01 | 2006-01-01 ([RO 2005 5929](https://fedlex.data.admin.ch/eli/oc/2005/795)) |
 | [817.022.103](817.022.103%20Ordonnance%20du%20DFI%20sur%20les%20potages%2C%20les%20%C3%A9pices%20et%20le%20vinaigre.md) | Ordonnance du DFI du 23 novembre 2005 sur les potages, les épices et le vinaigre |  | 2006-01-01 | 2006-01-01 ([RO 2005 5941](https://fedlex.data.admin.ch/eli/oc/2005/796)) |
