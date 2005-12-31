@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [115.1](115.1%20Loi%20sur%20l%E2%80%99exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l’exercice des droits politiques | LEDP | 2001-08-01 | 2005-06-01 ([FR 2004_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2605/pdf_file)) |
+| [115.1](115.1%20Loi%20sur%20l%E2%80%99exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l’exercice des droits politiques | LEDP | 2001-08-01 | 2006-01-01 ([FR 2005_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1961/pdf_file)) |
 | [115.11](115.11%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20des%20droits%20politiques%20%28REDP%29.md) | Règlement sur l’exercice des droits politiques | REDP | 2001-08-01 | 2003-01-01 ([FR 2002_132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1827/pdf_file)) |
 | [115.4](115.4%20D%C3%A9cret%20permettant%20l%27utilisation%20de%20techniques%20nouvelles%20pour%20l%27%C3%A9tablissement%20des%20r%C3%A9sultats%E2%80%A6.md) | Décret permettant l'utilisation de techniques nouvelles pour l'établissement des résultats des votations |  | 2004-11-01 | 2004-11-01 |
 | [115.6](115.6%20Loi%20sur%20la%20participation%20de%20l%E2%80%99Etat%20aux%20frais%20de%20campagne%20%C3%A9lectorale%20%28LPFC%29.md) | Loi sur la participation de l’Etat aux frais de campagne électorale | LPFC | 2001-11-01 | 2001-11-01 |
