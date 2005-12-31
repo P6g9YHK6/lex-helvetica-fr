@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 73](https://img.shields.io/badge/Actes-73-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [173.112.1](173.112.1%20D%C3%A9cret%20sur%20l%27encouragement%20%C3%A0%20la%20prise%20de%20la%20retraite%20anticip%C3%A9e.md) | Décret sur l'encouragement à la prise de la retraite anticipée |  | 2002-02-01 | 2002-02-01 |
 | [173.113.1](173.113.1%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20gouvernementales%20en%20mati%C3%A8re%20de%20d%C3%A9mission%20au%20chef%E2%80%A6.md) | Ordonnance portant délégation des compétences gouvernementales en matière de démission au chef du Service du personnel |  | 1981-10-01 | 1981-10-01 |
 | [173.113.2](173.113.2%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20I%E2%80%99Economie%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de I’Economie et de la Coopération concernant l’engagement d’employés de I’Etat financé totalement par le Fonds de I’assurance-chômage |  | 1997-02-19 | 1997-02-19 |
+| [173.113.3](173.113.3%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20l%E2%80%99Education%20concernant%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de l’Education concernant l’engagement d’employés de l’Etat, rattachés à la section d’archéologie et de paléontologie de l’Office cantonal de la culture, dont le financement est assuré par la Confédération dans le cadre du projet A16 |  | 2006-01-01 | 2006-01-01 |
 | [173.114.1](173.114.1%20R%C3%A8glement%20de%20la%20commission%20du%20personnel%20de%20l%E2%80%99administration%20jurassienne.md) | Règlement de la commission du personnel de l’administration jurassienne |  | 1991-01-15 | 1991-01-15 |
 | [173.116.1](173.116.1%20Ordonnance%20fixant%20la%20comp%C3%A9tence%20d%E2%80%99autoriser%20les%20magistrats%20et%20fonctionnaires%20%C3%A0%20d%C3%A9poser%20en%20justice.md) | Ordonnance fixant la compétence d’autoriser les magistrats et fonctionnaires à déposer en justice |  | 1982-10-01 | 1982-10-01 |
 | [173.117.1](173.117.1%20Directives%20concernant%20la%20violation%20des%20droits%20de%20la%20personnalit%C3%A9%20et%20en%20particulier%20le%20harc%C3%A8lement%E2%80%A6.md) | Directives concernant la violation des droits de la personnalité et en particulier le harcèlement sur le lieu de travail |  | 2004-05-25 | 2004-05-25 |
@@ -66,6 +67,7 @@
 | [173.413.204](173.413.204%20Arr%C3%AAt%C3%A9%20concernant%20l%27adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l'adaptation des traitements au coût de la vie |  | 2003-01-01 | 2003-01-01 |
 | [173.413.205](173.413.205%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2004-01-01 | 2004-01-01 |
 | [173.413.206](173.413.206%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2005-01-01 | 2005-01-01 |
+| [173.413.207](173.413.207%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2006-01-01 | 2006-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20employ%C3%A9s%20dont%20l%E2%80%99activit%C3%A9%20ne%20figure%20pas%20dans%E2%80%A6.md) | Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions |  | 1981-06-09 | 1981-06-09 |
 | [173.461](173.461%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20du%20personnel%20de%20l%27Etat.md) | Ordonnance concernant le remboursement des dépenses du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
