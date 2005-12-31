@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [818.111.3](818.111.3%20Ordonnance%20sur%20le%20contr%C3%B4le%20transplants.md) | Ordonnance du 26 juin 1996 sur le contrôle transplants |  | 1996-08-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.123.1](818.123.1%20Ordonnance%20sur%20les%20laboratoires%20de%20microbiologie%20et%20de%20s%C3%A9rologie.md) | Ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie |  | 1996-08-01 | 2004-09-01 ([RO 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [818.125.1](818.125.1%20Ordonnance%20sur%20le%20Service%20sanitaire%20de%20fronti%C3%A8re.md) | Ordonnance du 17 juin 1974 sur le Service sanitaire de frontière |  | 1974-07-01 | 2004-01-01 ([RO 2003 4837](https://fedlex.data.admin.ch/eli/oc/2003/707)) |
+| [818.125.11](818.125.11%20Ordonnance%20du%20DFI%20sur%20les%20mesures%20%C3%A0%20prendre%20par%20le%20Service%20sanitaire%20de%20fronti%C3%A8re.md) | Ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière |  | 2006-01-01 | 2006-01-01 ([RO 2005 6643](https://fedlex.data.admin.ch/eli/oc/2005/818)) |
 | [818.125.12](818.125.12%20Ordonnance%20du%20DFI%20sur%20la%20pr%C3%A9vention%20de%20l%27introduction%20de%20nouvelles%20maladies%20infectieuses%20%C3%A9mergentes.md) | Ordonnance du DFI du 15 décembre 2003 sur la prévention de l'introduction de nouvelles maladies infectieuses émergentes |  | 2004-01-01 | 2004-01-01 ([RO 2003 4839](https://fedlex.data.admin.ch/eli/oc/2003/708)) |
 | [818.141.1](818.141.1%20Ordonnance%20sur%20la%20d%C3%A9claration%20des%20maladies%20transmissibles%20de%20l%27homme%20%28Ordonnance%20sur%20la%20d%C3%A9claration%29.md) | Ordonnance du 13 janvier 1999 sur la déclaration des maladies transmissibles de l'homme (Ordonnance sur la déclaration) |  | 1999-03-01 | 2004-01-01 ([RO 2003 4841](https://fedlex.data.admin.ch/eli/oc/2003/709)) |
 | [818.141.11](818.141.11%20Ordonnance%20du%20DFI%20sur%20les%20d%C3%A9clarations%20de%20m%C3%A9decin%20et%20de%20laboratoire.md) | Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire |  | 1999-03-01 | 2004-01-01 ([RO 2003 5205](https://fedlex.data.admin.ch/eli/oc/2003/768)) |
