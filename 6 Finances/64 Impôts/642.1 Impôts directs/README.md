@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [642.118.1](642.118.1%20Ordonnance%20sur%20la%20d%C3%A9duction%20des%20frais%20professionnels%20des%20personnes%20exer%C3%A7ant%20une%20activit%C3%A9%20lucrative%E2%80%A6.md) | Ordonnance sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct |  | 1995-01-01 | 2005-01-01 ([RO 2004 3559](https://fedlex.data.admin.ch/eli/oc/2004/483)) |
 | [642.118.2](642.118.2%20Ordonnance%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20dans%20le%20cadre%20de%20l%E2%80%99imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%20%28Ordonnance%E2%80%A6.md) | Ordonnance sur l’imposition à la source dans le cadre de l’impôt fédéral direct (Ordonnance sur l’imposition à la source, OIS) | OIS | 1995-01-01 | 2002-06-01 ([RO 2002 1621](https://fedlex.data.admin.ch/eli/oc/2002/247)) |
 | [642.118.3](642.118.3%20Ordonnance%20du%20DFF%20relative%20aux%20d%C3%A9ductions%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%2C%20de%20frais%E2%80%A6.md) | Ordonnance du DFF du 3 octobre 2000 relative aux déductions, en matière d'impôt fédéral direct, de frais professionnels particuliers des expatriés (Ordonnance concernant les expatriés, Oexpa) | Oexpa | 2001-01-01 | 2001-01-01 ([RO 2000 2792](https://fedlex.data.admin.ch/eli/oc/2000/471)) |
+| [642.119.2](642.119.2%20Ordonnance%20sur%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20pour%20les%20personnes%20physiques%E2%80%A6.md) | Ordonnance du 4 mars 1996 sur la compensation des effets de la progression à froid pour les personnes physiques en matière d'impôt fédéral direct (Ordonnance sur la progression à froid, OPFr) | OPFr | 1996-01-01 | 2006-01-01 ([RO 2005 1937](https://fedlex.data.admin.ch/eli/oc/2005/327)) |
 | [642.124](642.124%20Ordonnance%20sur%20l%E2%80%99%C3%A9ch%C3%A9ance%20et%20les%20int%C3%A9r%C3%AAtsen%20mati%C3%A8re%20d%E2%80%99imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct.md) | Ordonnance sur l’échéance et les intérêtsen matière d’impôt fédéral direct |  | 1995-01-01 | 2005-01-01 ([RO 2004 4621](https://fedlex.data.admin.ch/eli/oc/2004/705)) |
 | [642.132](642.132%20Ordonnance%20sur%20les%20mesures%20sp%C3%A9ciales%20d%27enqu%C3%AAte%20de%20l%27Administration%20f%C3%A9d%C3%A9rale%20des%20contributions.md) | Ordonnance du 31 août 1992 sur les mesures spéciales d'enquête de l'Administration fédérale des contributions |  | 1995-01-01 | 1995-01-01 ([RO 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
 | [642.14](642.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27harmonisation%20des%20imp%C3%B4ts%20directs%20des%20cantons%20et%20des%20communes%20%28LHID%29.md) | Loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes (LHID) | LHID | 1993-01-01 | 2005-03-01 ([RO 2005 1051](https://fedlex.data.admin.ch/eli/oc/2005/133)) |
