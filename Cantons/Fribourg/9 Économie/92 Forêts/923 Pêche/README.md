@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [923.52](923.52%20R%C3%A8glement%20sur%20l%27exercice%20de%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Neuch%C3%A2tel%20en%202013%2C%202014%20et%202015.md) | Règlement sur l'exercice de la pêche dans le lac de Neuchâtel en 2013, 2014 et 2015 |  | 2004-07-01 | 2004-07-01 |
 | [923.6](923.6%20Concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Morat.md) | Concordat sur la pêche dans le lac de Morat |  | 2004-01-01 | 2004-01-01 ([FR 2003_128](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2941/pdf_file)) |
 | [923.61](923.61%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20du%20concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Morat%20en%202025%2C%202026%20et%202027.md) | Règlement d’exécution du concordat sur la pêche dans le lac de Morat en 2025, 2026 et 2027 |  | 2004-01-01 | 2004-01-01 |
+| [923.62](923.62%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20de%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Morat%20en%202013%2C%202014%20et%202015.md) | Règlement sur l’exercice de la pêche dans le lac de Morat en 2013, 2014 et 2015 |  | 2006-01-01 | 2006-01-01 |
 | [923.7](923.7%20Convention%20entre%20les%20cantons%20de%20Berne%20et%20de%20Fribourg%20concernant%20la%20p%C3%AAche%20dans%20les%20eaux%20limitrophes%E2%80%A6.md) | Convention entre les cantons de Berne et de Fribourg concernant la pêche dans les eaux limitrophes de la Singine et de la Sarine |  | 1996-07-01 | 1996-07-01 |
