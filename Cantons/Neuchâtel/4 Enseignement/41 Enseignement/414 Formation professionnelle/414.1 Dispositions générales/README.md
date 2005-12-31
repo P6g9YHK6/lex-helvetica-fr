@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [414.110.16](414.110.16%20R%C3%A8glement%20des%20%C3%A9tudes%2C%20admission%2C%20promotion%2C%20examens%2C%20option%20sant%C3%A9%2C%20option%20socio-p%C3%A9dagogique%E2%80%A6.md) | Règlement des études, admission, promotion, examens, option santé, option socio-pédagogique de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises |  | 2005-08-01 | 2005-08-01 |
 | [414.111](414.111%20Loi%20sur%20le%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%20professionnels%20%28LFAPP%29.md) | Loi sur le fonds pour la formation et le perfectionnement professionnels | LFAPP | 2005-08-15 | 2005-08-15 |
 | [414.111.0](414.111.0%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20pour%20la%20formation%E2%80%A6%20%28RFAPP%29.md) | Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels | RFAPP | 2005-01-01 | 2005-01-01 |
+| [414.111.1](414.111.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20montant%20de%20la%20contribution%20au%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%E2%80%A6.md) | Arrêté concernant le montant de la contribution au fonds pour la formation et le perfectionnement professionnels |  | 2006-01-01 | 2006-01-01 |
 | [414.182](414.182%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20dans%20l%27industrie%20laiti%C3%A8re.md) | Arrêté concernant la formation professionnelle dans l'industrie laitière |  | 1958-07-01 | 1958-07-01 |
 | [414.183](414.183%20R%C3%A8glement%20provisoire%20de%20la%20formation%20pour%20adultes%20selon%20un%20syst%C3%A8me%20modulaire%20concernant%E2%80%A6.md) | Règlement provisoire de la formation pour adultes selon un système modulaire concernant le certificat cantonal d'opérateur |  | 2003-05-01 | 2003-05-01 |
 | [414.184](414.184%20R%C3%A8glement%20provisoire%20concernant%20le%20programme%20d%27enseignement%20professionnel%20selon%20un%20syst%C3%A8me%20modulaire%E2%80%A6.md) | Règlement provisoire concernant le programme d'enseignement professionnel selon un système modulaire pour opérateur |  | 2003-05-01 | 2003-05-01 |
