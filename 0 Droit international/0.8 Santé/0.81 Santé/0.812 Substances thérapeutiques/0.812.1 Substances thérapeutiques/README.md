@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.812.121.03](0.812.121.03%20Convention%20des%20Nations%20Unies%20contre%20le%20trafic%20illicite%20de%20stup%C3%A9fiants%20et%20de%20substances%E2%80%A6%20%281988%29.md) | Convention du 20 décembre 1988 des Nations Unies contre le trafic illicite de stupéfiants et de substances psychotropes (avec annexe) |  | 2005-12-13 | 2005-12-13 ([RO 2006 531](https://fedlex.data.admin.ch/eli/oc/2006/76)) |
 | [0.812.121.1](0.812.121.1%20Protocole%20mettant%20fin%20aux%20arrangements%20de%20Bruxelles%20pour%20l%27unification%20de%20la%20formule%E2%80%A6%20%281952%29.md) | Protocole du 20 mai 1952 mettant fin aux arrangements de Bruxelles pour l'unification de la formule des médicaments héroïques |  | 1953-03-10 | 1953-03-10 ([RO 1953 481](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Convention%20internationale%20de%20l%27opium%20%28avec%20protocole%29.md) | Convention internationale de l'opium du 23 janvier 1912 (avec protocole) |  | 1925-01-15 | 1971-09-01 ([RO 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
+| [0.812.121.21](0.812.121.21%20Protocole%20amendant%20les%20accords%2C%20conventions%20et%20protocoles%20sur%20les%20stup%C3%A9fiants%20%281946%29.md) | Protocole du 11 décembre 1946 amendant les accords, conventions et protocoles sur les stupéfiants |  | 1947-09-25 | 2006-01-01 ([RO 2006 839](https://fedlex.data.admin.ch/eli/oc/2006/141)) |
 | [0.812.121.3](0.812.121.3%20Protocole%20visant%20%C3%A0%20limiter%20et%20%C3%A0%20r%C3%A9glementer%20la%20culture%20du%20pavot%2C%20ainsi%20que%20la%20production%E2%80%A6%20%281953%29.md) | Protocole du 23 juin 1953 visant à limiter et à réglementer la culture du pavot, ainsi que la production, le commerce international, le commerce de gros et l'emploi de l'opium |  | 1963-03-08 | 2006-01-01 ([RO 1963 1107](https://fedlex.data.admin.ch/eli/oc/1963/1099_1107_1147)) |
 | [0.812.121.4](0.812.121.4%20Convention%20internationale%20relative%20aux%20stup%C3%A9fiants%20%281925%29.md) | Convention internationale du 19 février 1925 relative aux stupéfiants |  | 1929-07-02 | 1971-09-01 ([RO 1971 1611](https://fedlex.data.admin.ch/eli/oc/1971/1611_1611_1611)) |
 | [0.812.121.5](0.812.121.5%20Convention%20pour%20limiter%20la%20fabrication%20et%20r%C3%A9glementer%20la%20distribution%20des%20stup%C3%A9fiants%20%281931%29.md) | Convention du 13 juillet 1931 pour limiter la fabrication et réglementer la distribution des stupéfiants |  | 1933-07-09 | 2004-05-07 ([RO 2004 3691](https://fedlex.data.admin.ch/eli/oc/2004/510)) |
