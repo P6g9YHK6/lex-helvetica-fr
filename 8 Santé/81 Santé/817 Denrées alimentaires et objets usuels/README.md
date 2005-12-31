@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [817.022.104](817.022.104%20Ordonnance%20du%20DFI%20sur%20les%20aliments%20sp%C3%A9ciaux%20%282005%29.md) | Ordonnance du DFI du 23 novembre 2005 sur les aliments spéciaux |  | 2006-01-01 | 2006-01-01 ([RO 2005 5953](https://fedlex.data.admin.ch/eli/oc/2005/797)) |
 | [817.022.105](817.022.105%20Ordonnance%20du%20DFI%20sur%20les%20huiles%20et%20graisses%20comestibles%20et%20leurs%20d%C3%A9riv%C3%A9s.md) | Ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés |  | 2006-01-01 | 2006-01-01 ([RO 2005 6009](https://fedlex.data.admin.ch/eli/oc/2005/798)) |
 | [817.022.106](817.022.106%20Ordonnance%20du%20DFI%20sur%20les%20champignons%20comestibles%20et%20la%20levure.md) | Ordonnance du DFI du 23 novembre 2005 sur les champignons comestibles et la levure |  | 2006-01-01 | 2006-01-01 ([RO 2005 6017](https://fedlex.data.admin.ch/eli/oc/2005/799)) |
+| [817.022.107](817.022.107%20Ordonnance%20du%20DFI%20sur%20les%20fruits%2C%20les%20l%C3%A9gumes%2C%20les%20confitures%20et%20produits%20similaires.md) | Ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes, les confitures et produits similaires |  | 2006-01-01 | 2006-01-01 ([RO 2005 6033](https://fedlex.data.admin.ch/eli/oc/2005/800)) |
 | [817.022.361](817.022.361%20Ordonnance%20du%20DFI%20sur%20les%20pratiques%20et%20traitements%20oenologiques%20autoris%C3%A9s.md) | Ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements oenologiques autorisés |  | 2002-05-01 | 2004-05-01 ([RO 2004 1107](https://fedlex.data.admin.ch/eli/oc/2004/124)) |
 | [817.041.1](817.041.1%20Ordonnance%20du%20DFI%20sur%20les%20mat%C3%A9riaux%20et%20objets%20en%20mati%C3%A8re%20plastique%20%28Ordonnance%20sur%20les%20mati%C3%A8res%E2%80%A6%20%281995%29.md) | Ordonnance du DFI du 26 juin 1995 sur les matériaux et objets en matière plastique (Ordonnance sur les matières plastiques, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.042.1](817.042.1%20Ordonnance%20du%20DFI%20sur%20les%20cosm%C3%A9tiques%20%28OCos%29.md) | Ordonnance du DFI du 26 juin 1995 sur les cosmétiques (OCos) | OCos | 1995-07-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
