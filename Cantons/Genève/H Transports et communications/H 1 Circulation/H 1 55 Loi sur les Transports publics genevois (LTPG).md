@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2002-05-18"
+version_date: "2006-01-01"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -187,7 +187,7 @@ Le Conseil d'Etat peut aussi autoriser le conseil d'administration à faire proc
 
 #### Art. 28 Comptabilité - Amortissement - Déficit <a id="art-28"></a>
 
-1 Les TPG tiennent une comptabilité, établissent un bilan, un compte de profits et pertes et un compte d'exploitation annuels, conformes à la loi fédérale sur les chemins de fer, à la loi fédérale sur les entreprises de trolleybus, à leurs règlements d'exécution, à l'ordonnance sur la comptabilité des chemins de fer et au plan comptable qui y est inséré. 2 Les amortissements des aménagements, constructions, installations et du mobilier courent à partir du 1 er janvier de l'année qui suit la mise en service. Ils font l'objet d'un plan établi conformément aux dispositions de la législation fédérale et approuvé par le Conseil d'Etat. 3 L'Etat attribue aux TPG des subventions (enveloppe budgétaire pluriannuelle) dont les tranches annuelles sont fixées dans la loi relative à l'approbation du contrat de prestations sur la base du plan financier pluriannuel annexé au contrat de prestations. La loi relative à l'approbation du contrat de prestations constitue une loi spécifique au sens de l'article 37 de la loi sur la gestion administrative et financière de l'Etat, du 7 octobre 1993.(3)
+1 Les TPG tiennent une comptabilité, établissent un bilan, un compte de profits et pertes et un compte d'exploitation annuels, conformes à la loi fédérale sur les chemins de fer, à la loi fédérale sur les entreprises de trolleybus, à leurs règlements d'exécution, à l'ordonnance sur la comptabilité des chemins de fer et au plan comptable qui y est inséré. 2 Les amortissements des aménagements, constructions, installations et du mobilier courent à partir du 1 er janvier de l'année qui suit la mise en service. Ils font l'objet d'un plan établi conformément aux dispositions de la législation fédérale et approuvé par le Conseil d'Etat. 3 L'Etat attribue aux TPG des indemnités (enveloppe budgétaire pluriannuelle) dont les tranches annuelles sont fixées dans la loi relative à l'approbation du contrat de prestations sur la base du plan financier pluriannuel annexé au contrat de prestations. La loi relative à l'approbation du contrat de prestations constitue une loi spécifique au sens de l'article 25, alinéa 2, de la loi sur les indemnités et les aides financières, du 15 décembre 2005.(7)
 
 #### Art. 29(3) Budgets <a id="art-29"></a>
 
@@ -291,11 +291,8 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 1/1, 1/5 | 08.06.1995 | 29.07.1995 |
 | 3. a. : 30, 37/f-g; | 28.06.1996 | 24.08.1996 |
-| n. : (d. : 1/6-7 | 1/7-8) 1/6, |
-| (d. : 19/h-s | 19/i-t) 19/h, |
-| (d. : 37/b, d, e, h | 37/g-j) 37/b-f; |
 
-n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
+n. : (d. : 1/6-71/7-8) 1/6, (d. : 19/h-s19/i-t) 19/h, (d. : 37/b, d, e, h37/g-j) 37/b-f; n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
 
 | 4. n.t. : 9/1a | 19.12.1997 | 07.02.1998 |
 |---|---|---|
@@ -304,4 +301,5 @@ n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
 
 (d. : 19/2s-t19/2t-u) 19/2s
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 7. n.t. : 28/3 | 15.12.2005 | 01.01.2006 |
+|---|---|---|
