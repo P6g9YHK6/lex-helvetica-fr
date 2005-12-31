@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [172.220.111.310.2](172.220.111.310.2%20Ordonnance%20du%20DDPS%20sur%20le%20personnel%20militaire%20%28O%20pers%20mil%29%20%282003%29.md) | Ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil) | O pers mil | 2004-01-01 | 2005-07-15 ([RO 2005 2693](https://fedlex.data.admin.ch/eli/oc/2005/463)) |
 | [172.220.111.310.3](172.220.111.310.3%20Ordonnance%20du%20DFF%20sur%20les%20pr%C3%AAts%20hypoth%C3%A9caires%20octroy%C3%A9s%20au%20moyen%20de%20fonds%20de%20la%20PUBLICA%20%28Ordonnance%E2%80%A6.md) | Ordonnance du DFF du 10 décembre 2001 sur les prêts hypothécaires octroyés au moyen de fonds de la PUBLICA (Ordonnance du DFF sur les prêts hypothécaires) |  | 2002-01-01 | 2006-01-01 ([RO 2005 2321](https://fedlex.data.admin.ch/eli/oc/2005/392)) |
 | [172.220.111.342.1](172.220.111.342.1%20Ordonnance%20du%20DDPS%20sur%20les%20allocations%20dans%20le%20service%20de%20vol%20du%20DDPS%20%28Ordonnance%E2%80%A6%20%282003%29.md) | Ordonnance du DDPS du 15 mai 2003 sur les allocations dans le service de vol du DDPS (Ordonnance sur les allocations de vol du DDPS) |  | 2003-06-01 | 2005-01-01 ([RO 2004 5009](https://fedlex.data.admin.ch/eli/oc/2004/764)) |
+| [172.220.111.342.2](172.220.111.342.2%20Ordonnance%20du%20DDPS%20concernant%20les%20mesures%20salariales%20en%20faveur%20du%20personnel%20militaire%20durant%E2%80%A6.md) | Ordonnance du DDPS du 11 novembre 2005 concernant les mesures salariales en faveur du personnel militaire durant les années 2006 à 2010 |  | 2006-01-01 | 2006-01-01 ([RO 2005 5603](https://fedlex.data.admin.ch/eli/oc/2005/763)) |
 | [172.220.111.343.1](172.220.111.343.1%20Ordonnance%20du%20DDPS%20r%C3%A9gissant%20l%27%C3%A9valuation%20des%20fonctions%20particuli%C3%A8res%20du%20DDPS%20%28Ordonnance%E2%80%A6.md) | Ordonnance du DDPS du 21 juin 2005 régissant l'évaluation des fonctions particulières du DDPS (Ordonnance sur l'évaluation des fonctions du DDPS) |  | 2005-07-01 | 2005-07-01 ([RO 2005 2481](https://fedlex.data.admin.ch/eli/oc/2005/424)) |
 | [172.220.111.343.2](172.220.111.343.2%20Ordonnance%20du%20DFI%20sur%20l%27%C3%A9valuation%20des%20fonctions%20particuli%C3%A8res%20du%20DFI%20%28Ordonnance%20du%20DFI%E2%80%A6.md) | Ordonnance du DFI du 28 mars 2002 sur l'évaluation des fonctions particulières du DFI (Ordonnance du DFI sur l'évaluation des fonctions) |  | 2002-04-01 | 2003-07-01 ([RO 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Ordonnance%20du%20DFAE%20concernant%20l%27ordonnance%20sur%20le%20personnel%E2%80%A6%20%28O-OPers%20-%20DFAE%2C%20O-OPers-DFAE%29.md) | Ordonnance du DFAE du 20 septembre 2002 concernant l'ordonnance sur le personnel de la Confédération (O-OPers - DFAE) | O-OPers-DFAE | 2002-10-01 | 2005-11-01 ([RO 2005 4703](https://fedlex.data.admin.ch/eli/oc/2005/623)) |
