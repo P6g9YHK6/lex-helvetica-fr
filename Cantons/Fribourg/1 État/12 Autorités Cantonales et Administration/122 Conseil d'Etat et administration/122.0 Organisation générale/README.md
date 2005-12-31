@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [122.0.31](122.0.31%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md) | Règlement de la Conférence des secrétaires généraux |  | 1991-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.4](122.0.4%20Loi%20portant%20adaptation%20de%20la%20l%C3%A9gislation%20cantonale%20%C3%A0%20la%20LOCEA.md) | Loi portant adaptation de la législation cantonale à la LOCEA |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.52](122.0.52%20Ordonnance%20relative%20aux%20sites%20Internet%20de%20l%27Etat.md) | Ordonnance relative aux sites Internet de l'Etat |  | 2005-07-01 | 2005-07-01 |
+| [122.0.61](122.0.61%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20et%20le%20fonctionnement%20des%20commissions%20de%20l%E2%80%99Etat%20%28ROFC%29.md) | Règlement sur l’organisation et le fonctionnement des commissions de l’Etat | ROFC | 2006-01-01 | 2006-01-01 ([FR 2005_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2271/pdf_file)) |
