@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050601/fr"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/fr"
+version_date: "2006-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 17 mai 2005)
+du 10 décembre 1907 (Etat le 27 décembre 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -754,7 +754,9 @@ Le domicile des personnes morales est, sauf disposition contraire des statuts, a
 
 <sup>2</sup> La destination primitive des biens sera maintenue dans la mesure du possible.
 
-<sup>3</sup> La dévolution au profit d’une corporation publique aura lieu, nonobstant toute autre disposition, si la personne morale est dissoute judiciairement parce que son but était illicite ou contraire aux mœurs.
+<sup>3</sup> La dévolution au profit d’une corporation publique aura lieu, nonobstant toute autre disposition, si la personne morale est dissoute parce que son but était illicite ou contraire aux mœurs.[^art_57-1]
+
+[^art_57-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ###### II. Liquidation
 
@@ -880,9 +882,9 @@ La direction a le droit et le devoir de gérer les affaires de l’association e
 
 ###### Art. 71[^art_71-1] <a id="art-71"></a>
 
-Les membres de l'association peuvent être tenus de verser des cotisations si les statuts le prévoient.
+Les membres de l’association peuvent être tenus de verser des cotisations si les statuts le prévoient.
 
-[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d'associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
+[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
 
 ###### III. Exclusion
 
@@ -920,7 +922,7 @@ Tout sociétaire est autorisé de par la loi à attaquer en justice, dans le moi
 
 Sauf disposition contraire des statuts, l’association répond seule de ses dettes, qui sont garanties par sa fortune sociale.
 
-[^art_75a-1]: Introduit par le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d'associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
+[^art_75a-1]: Introduit par le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117 2118; FF 2004 4529 4537).
 
 ##### D. Dissolution
 
@@ -964,9 +966,14 @@ La fondation a pour objet l’affectation de biens en faveur d’un but spécial
 
 ###### Art. 81 <a id="art-81"></a>
 
-<sup>1</sup> La fondation est constituée par acte authentique ou par testament.
+<sup>1</sup> La fondation est constituée par acte authentique ou par disposition pour cause de mort.[^art_81-1]
 
 <sup>2</sup> L’inscription au registre du commerce s’opère à teneur de l’acte de fondation et, au besoin, suivant les instructions de l’autorité de surveillance; elle indique les noms des membres de la direction.
+
+<sup>3</sup> L’autorité qui procède à l’ouverture de la disposition pour cause de mort avise le préposé au registre du commerce de la constitution de la fondation.[^art_81-2]
+
+[^art_81-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+[^art_81-2]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ###### III. Action des héritiers et créanciers
 
@@ -976,13 +983,51 @@ La fondation peut être attaquée, comme une donation, par les héritiers ou par
 
 ##### B. Organisation
 
-###### Art. 83 <a id="art-83"></a>
+###### I. En général
+
+###### Art. 83[^art_83-1] <a id="art-83"></a>
 
 <sup>1</sup> L’acte de fondation indique les organes de celle-ci et le mode d’administration.
 
-<sup>2</sup> A défaut d’indications suffisantes, l’autorité de surveillance prend les mesures nécessaires.
+<sup>2</sup> Lorsque l’organisation prévue par l’acte de fondation n’est pas suffisante, que la fondation ne possède pas les organes prescrits ou qu’un de ces organes n’est pas composé conformément aux prescriptions, l’autorité de surveillance prend les mesures nécessaires. Elle peut notamment:
 
-<sup>3</sup> Lorsque la fondation ne peut être organisée conformément à son but, les biens sont remis par l’autorité de surveillance, si le fondateur ou une clause expresse de l’acte ne s’y oppose, à une autre fondation dont le but est aussi pareil que possible à celui qui avait été prévu.
+- 1. fixer un délai à la fondation pour se conformer aux dispositions légales;
+- 2. nommer l’organe qui fait défaut ou un commissaire.
+
+<sup>3</sup> Lorsque la fondation ne peut être organisée conformément à son but, l’autorité de surveillance remet les biens à une autre fondation dont le but se rapproche autant que possible de celui qui avait été prévu.
+
+<sup>4</sup> La fondation supporte les frais de ces mesures.
+
+[^art_83-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+###### II. Organe de révision
+
+###### 1. Désignation
+
+###### Art. 83*a*[^art_83a-1] <a id="art-83a"></a>
+
+<sup>1</sup> L’organe suprême de la fondation désigne un organe de révision.
+
+<sup>2</sup> Les personnes mandatées pour la révision doivent être indépendantes de la fondation. Elles ne peuvent en particulier:
+
+- 1. appartenir à un autre organe de la fondation;
+- 2. être liées à la fondation par des rapports de travail;
+- 3. avoir des liens de parenté étroits avec des membres des organes de la fondation;
+- 4. être bénéficiaires de la fondation.
+
+<sup>3</sup> Le Conseil fédéral peut déterminer à quelles conditions la fondation doit exceptionnellement faire appel à un réviseur particulièrement qualifié.
+
+<sup>4</sup> L’autorité de surveillance peut dispenser la fondation de l’obligation de désigner un organe de révision. Le Conseil fédéral fixe les conditions de la dispense.
+
+[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+###### 2. Attributions
+
+###### Art. 83*b*[^art_83b-1] <a id="art-83b"></a>
+
+L’organe de révision vérifie annuellement la comptabilité et la situation patrimoniale de la fondation et établit un rapport à l’attention de l’organe suprême de celle-ci.
+
+[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### C. Surveillance
 
@@ -990,27 +1035,82 @@ La fondation peut être attaquée, comme une donation, par les héritiers ou par
 
 <sup>1</sup> Les fondations sont placées sous la surveillance de la corporation publique (Confédération, canton, commune) dont elles relèvent par leur but.
 
+<sup>1bis</sup> Les cantons peuvent soumettre les fondations dont la surveillance relève des communes au contrôle de l’autorité cantonale de surveillance.[^art_84-1]
+
 <sup>2</sup> L’autorité de surveillance pourvoit à ce que les biens des fondations soient employés conformément à leur destination.
+
+[^art_84-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+##### Cbis. Mesures en cas de surendettement et d’insolvabilité
+
+###### Art. 84*a*[^art_84a-1] <a id="art-84a"></a>
+
+<sup>1</sup> Si des raisons sérieuses laissent craindre que la fondation est surendettée ou qu’elle est insolvable à long terme, l’organe suprême de la fondation dresse un bilan intermédiaire fondé sur la valeur vénale des biens et le soumet pour examen à l’organe de révision. Si la fondation n’a pas d’organe de révision, l’organe suprême de la fondation soumet le bilan intermédiaire à l’autorité de surveillance
+
+<sup>2</sup> Si l’organe de révision constate que la fondation est surendettée ou qu’elle est insolvable à long terme, il remet le bilan intermédiaire à l’autorité de surveillance.
+
+<sup>3</sup> L’autorité de surveillance ordonne à l’organe suprême de la fondation de prendre les mesures nécessaires. S’il ne le fait pas, l’autorité de surveillance prend elle-même les mesures qui s’imposent.
+
+<sup>4</sup> Au besoin, l’autorité de surveillance demande que des mesures d’exécution forcée soient prises; les dispositions du droit des sociétés anonymes relatives à l’ouverture ou l’ajournement de la faillite sont applicables par analogie.
+
+[^art_84a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+##### Cter. Comptabilité
+
+###### Art. 84*b*[^art_84b-1] <a id="art-84b"></a>
+
+<sup>1</sup> La fondation doit tenir une comptabilité. Les dispositions du code des obligations relatives à la comptabilité commerciale sont applicables par analogie.
+
+<sup>2</sup> Lorsque la fondation exploite une industrie en la forme commerciale, les dispositions du droit de la société anonyme relatives à l’établissement des comptes et à leur publication sont applicables par analogie.
+
+[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### D. Modification
 
 ###### I. De l’organisation
 
-###### Art. 85 <a id="art-85"></a>
+###### Art. 85[^art_85-1] <a id="art-85"></a>
 
-L’autorité cantonale compétente ou, si la fondation relève de la Confédération, le Conseil fédéral[^art_85-1] peut, sur la proposition de l’autorité de surveillance et après avoir entendu le pouvoir supérieur de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but du fondateur.
+L’autorité fédérale ou cantonale compétente peut, sur la proposition de l’autorité de surveillance et après avoir entendu l’organe suprême de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but de la fondation.
 
-[^art_85-1]: Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 ss OJ – RS 173.110).
+[^art_85-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ###### II. Du but
 
+###### 1. Sur requête de l’autorité de surveillance ou de l’organe suprême de la fondation
+
 ###### Art. 86 <a id="art-86"></a>
 
-<sup>1</sup> L’autorité cantonale compétente ou, si la fondation relève de la Confédération, le Conseil fédéral[^art_86-1] peut, sur la proposition de l’autorité de surveillance et après avoir entendu le pouvoir supérieur de la fondation, modifier le but de celle-ci, lorsque le caractère ou la portée du but primitif a varié au point que la fondation a manifestement cessé de répondre aux intentions du fondateur.
+<sup>1</sup> L’autorité fédérale ou cantonale compétente peut, sur requête de l’autorité de surveillance ou de l’organe suprême de la fondation, modifier le but de celle-ci, lorsque le caractère ou la portée du but primitif a varié au point que la fondation ne répond manifestement plus aux intentions du fondateur.[^art_86-1]
 
 <sup>2</sup> Peuvent être supprimées ou modifiées de la même manière et dans les mêmes circonstances les charges et conditions qui compromettent le but du fondateur.
 
-[^art_86-1]: Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit administratif au TF est recevable contre les décisions du dép. et contre celles des autorités cantonales de surveillance (art. 97 ss OJ – RS 173.110).
+[^art_86-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+
+###### 2. Sur requête ou en raison d’une disposition pour cause de mort du fondateur
+
+###### Art. 86*a*[^art_86a-1] <a id="art-86a"></a>
+
+<sup>1</sup> L’autorité fédérale ou cantonale compétente modifie, sur requête du fondateur ou en raison d’une disposition pour cause de mort prise par celui-ci, le but de la fondation lorsque l’acte de fondation réserve cette possibilité et que 10 ans au moins se sont écoulés depuis la constitution de la fondation ou depuis la dernière modification requise par le fondateur.
+
+<sup>2</sup> Si la fondation poursuit un but de service public ou d’utilité publique au sens de l’art. 56, let. g, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^art_86a-2], le nouveau but doit demeurer un but de service public ou d’utilité publique.
+
+<sup>3</sup> Le droit d’exiger la modification du but est incessible et ne passe pas aux héritiers. Lorsque le fondateur est une personne morale, ce droit s’éteint au plus tard 20 ans après la constitution de la fondation.
+
+<sup>4</sup> Lorsque la fondation a été constituée par plusieurs fondateurs, ceux-ci doivent requérir la modification du but conjointement.
+
+<sup>5</sup> L’autorité qui procède à l’ouverture de la disposition pour cause de mort avise l’autorité de surveillance compétente de la disposition prévoyant la modification du but de la fondation.
+
+[^art_86a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
+[^art_86a-2]: RS 642.11
+
+###### III. Modifications accessoires de l’acte de fondation
+
+###### Art. 86*b*[^art_86b-1] <a id="art-86b"></a>
+
+L’autorité de surveillance peut, après avoir entendu l’organe suprême de la fondation, apporter des modifications accessoires à l’acte de fondation lorsque celles-ci sont commandées par des motifs objectivement justifiés et qu’elles ne lèsent pas les droits de tiers.
+
+[^art_86b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### E. Fondations de famille et fondations ecclésiastiques
 
@@ -1018,25 +1118,36 @@ L’autorité cantonale compétente ou, si la fondation relève de la Confédér
 
 <sup>1</sup> Sous réserve des règles du droit public, les fondations de famille et les fondations ecclésiastiques ne sont pas soumises au contrôle de l’autorité de surveillance.
 
+<sup>1bis</sup> Elles sont déliées de l’obligation de désigner un organe de révision.[^art_87-1]
+
 <sup>2</sup> Les contestations de droit privé sont tranchées par le juge.
 
-##### F. Dissolution
+[^art_87-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
-###### I. De par la loi et par jugement
+##### F. Dissolution et radiation
 
-###### Art. 88 <a id="art-88"></a>
+###### I. Dissolution par l’autorité compétente
 
-<sup>1</sup> La fondation est dissoute de plein droit lorsque son but a cessé d’être réalisable.
+###### Art. 88[^art_88-1] <a id="art-88"></a>
 
-<sup>2</sup> La dissolution a lieu par jugement lorsque le but de la fondation est devenu illicite ou contraire aux mœurs.
+<sup>1</sup> L’autorité fédérale ou cantonale compétente prononce la dissolution de la fondation, sur requête ou d’office lorsque:
 
-###### II. Droit de la requérir et radiation
+- 1. le but de la fondation ne peut plus être atteint et que la fondation ne peut être maintenue par une modification de l’acte de fondation ou
+- 2. le but de la fondation est devenu illicite ou contraire aux mœurs.
 
-###### Art. 89 <a id="art-89"></a>
+<sup>2</sup> La dissolution de fondations de famille et de fondations ecclésiastiques est prononcée par le tribunal.
 
-<sup>1</sup> La dissolution peut être provoquée par l’autorité de surveillance et par tout intéressé.
+[^art_88-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
-<sup>2</sup> Elle est déclarée au préposé chargé de radier.
+###### II. Requête et action en dissolution, radiation de l’inscription
+
+###### Art. 89[^art_89-1] <a id="art-89"></a>
+
+<sup>1</sup> La requête ou l’action en dissolution de la fondation peut être intentée par toute personne intéressée.
+
+<sup>2</sup> La dissolution est communiquée au préposé au registre du commerce afin qu’il procède à la radiation de l’inscription.
+
+[^art_89-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 ##### G. Institutions de prévoyance en faveur du personnel
 
@@ -1142,16 +1253,15 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 ###### B. Empêchements
 
-###### I. Lien de parenté et lien d’alliance avec l’enfant du conjoint
+###### I. Lien de parenté
 
 ###### Art. 95 <a id="art-95"></a>
 
-<sup>1</sup> Le mariage est prohibé:
-
-- 1. entre parents en ligne directe, ainsi qu’entre frères et sœurs germains, consanguins ou utérins, que la parenté repose sur la descendance ou sur l’adoption;
-- 2. entre alliés, dans le cas particulier du lien unissant une personne et l’enfant de son conjoint; l’empêchement subsiste lorsque le mariage dont résulte l’alliance a été annulé ou dissous.
+<sup>1</sup> Le mariage est prohibé entre parents en ligne directe, ainsi qu’entre frères et sœurs germains, consanguins ou utérins, que la parenté repose sur la descendance ou sur l’adoption.[^art_95-1]
 
 <sup>2</sup> L’adoption ne supprime pas l’empêchement résultant de la parenté qui existe entre l’adopté et ses descendants, d’une part, et sa famille naturelle, d’autre part.
+
+[^art_95-1]: Nouvelle teneur selon le ch. 8 de l'annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
 
 ###### II. Mariage antérieur
 
@@ -1251,7 +1361,9 @@ Le mariage doit être annulé:
 
 - 1. lorsqu’un des époux était déjà marié au moment de la célébration et que le précédent mariage n’a pas été dissous par le divorce ou par le décès de son conjoint;
 - 2. lorsqu’un des époux était incapable de discernement au moment de la célébration et qu’il n’a pas recouvré la capacité de discernement depuis lors;
-- 3. lorsque le mariage était prohibé en raison de la nature d’un lien de parenté ou d’alliance avec l’enfant du conjoint.
+- 3. [^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté.
+
+[^art_105-1]: Nouvelle teneur selon le ch. 8 de l'annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
 
 ###### II. Action
 
@@ -11391,9 +11503,9 @@ Les concessions octroyées sur des eaux publiques pour trente ans au moins ou po
 
 #### F. à H. ...
 
-##### Art. 57[^art_57-1] <a id="art-57-2"></a>
+##### Art. 57[^art_57-2] <a id="art-57-2"></a>
 
-[^art_57-1]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne (RS 952.0).
+[^art_57-2]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne (RS 952.0).
 
 #### J. Poursuite pour dettes et faillite
 
