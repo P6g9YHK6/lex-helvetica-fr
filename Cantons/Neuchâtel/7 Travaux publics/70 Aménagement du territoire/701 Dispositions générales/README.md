@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [701.0](701.0%20Loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LCAT%29.md) | Loi cantonale sur l'aménagement du territoire | LCAT | 2006-01-01 | 2006-01-01 |
 | [701.01](701.01%20D%C3%A9cret%20sur%20la%20conception%20directrice%20cantonale%20de%20l%27am%C3%A9nagement%20du%20territoire%202004.md) | Décret sur la conception directrice cantonale de l'aménagement du territoire 2004 |  | 2005-03-21 | 2005-03-21 |
 | [701.011](701.011%20Arr%C3%AAt%C3%A9%20concernant%20l%27adoption%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant l'adoption du plan directeur cantonal de l'aménagement du territoire |  | 1987-08-26 | 1987-08-26 |
 | [701.012](701.012%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire%20%281989%29.md) | Arrêté concernant la modification du plan directeur cantonal de l'aménagement du territoire |  | 1989-10-02 | 1989-10-02 |

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [414.110.16](414.110.16%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20menant%20au%20certificat%20d%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20et%20%C3%A0%20la%20maturit%C3%A9%E2%80%A6.md) | Règlement concernant la filière menant au certificat d’école de culture générale et à la maturité spécialisée |  | 2005-08-01 | 2005-08-01 |
 | [414.111](414.111%20Loi%20instituant%20un%20fonds%20pour%20l%27apprentissage%20et%20le%20perfectionnement%20professionnel%20%28LFAPP%29.md) | Loi instituant un fonds pour l'apprentissage et le perfectionnement professionnel | LFAPP | 2005-08-15 | 2005-08-15 |
 | [414.111.0](414.111.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20un%20fonds%20pour%20l%E2%80%99apprentissage%E2%80%A6%20%28RFAPP%29.md) | Règlement d’application de la loi instituant un fonds pour l’apprentissage et le perfectionnement professionnel | RFAPP | 2005-01-01 | 2005-01-01 |
+| [414.111.1](414.111.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20au%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%E2%80%A6.md) | Arrêté fixant le montant de la contribution au fonds pour la formation et le perfectionnement professionnels |  | 2006-01-01 | 2006-01-01 |
 | [414.182](414.182%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20dans%20l%27industrie%20laiti%C3%A8re.md) | Arrêté concernant la formation professionnelle dans l'industrie laitière |  | 1958-07-01 | 1958-07-01 |
 | [414.183](414.183%20R%C3%A8glement%20concernant%20la%20formation%20pour%20adultes%20de%20m%C3%A9capraticien-m%C3%A9capraticienne%E2%80%A6.md) | Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2003-05-01 |
 | [414.184](414.184%20R%C3%A8glement%20concernant%20le%20programme%20d%27enseignement%20professionnel%20de%20la%20formation%20pour%20adultes%E2%80%A6.md) | Règlement concernant le programme d'enseignement professionnel de la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2003-05-01 |
