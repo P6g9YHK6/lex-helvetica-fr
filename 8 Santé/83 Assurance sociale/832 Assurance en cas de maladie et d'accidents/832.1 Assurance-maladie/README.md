@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.10](832.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LAMal%29.md) | Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) | LAMal | 1996-01-01 | 2005-01-01 ([RO 2004 4375](https://fedlex.data.admin.ch/eli/oc/2004/666)) |
+| [832.10](832.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LAMal%29.md) | Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) | LAMal | 1996-01-01 | 2006-01-01 ([RO 2005 3587](https://fedlex.data.admin.ch/eli/oc/2005/523)) |
 | [832.102](832.102%20Ordonnance%20sur%20l%27assurance-maladie%20%28OAMal%29.md) | Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal) | OAMal | 1996-01-01 | 2005-07-01 ([RO 2005 1251](https://fedlex.data.admin.ch/eli/oc/2005/187)) |
 | [832.102.4](832.102.4%20Ordonnance%20sur%20la%20garantie%20de%20la%20qualit%C3%A9%20des%20programmes%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20r%C3%A9alis%C3%A9%20par%E2%80%A6.md) | Ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein réalisé par mammographie |  | 1999-07-01 | 1999-07-01 ([RO 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.103](832.103%20Ordonnance%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%20de%20prestations%20%C3%A0%20pratiquer%E2%80%A6%20%28OLAF%29.md) | Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) | OLAF | 2002-07-04 | 2005-07-04 ([RO 2005 2353](https://fedlex.data.admin.ch/eli/oc/2005/407)) |
