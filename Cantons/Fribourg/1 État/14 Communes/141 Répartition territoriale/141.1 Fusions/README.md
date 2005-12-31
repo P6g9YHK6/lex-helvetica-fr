@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
 
 ## Actes
 
@@ -75,7 +75,13 @@
 | [141.1.74](141.1.74%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Aumont%2C%20Frasses%2C%20Granges-de-Vesin%20et%20Montet%20%28Broye%29.md) | Décret relatif à la fusion des communes d'Aumont, Frasses, Granges-de-Vesin et Montet (Broye) |  | 2004-01-01 | 2004-01-01 |
 | [141.1.75](141.1.75%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Cugy%20et%20Vesin.md) | Décret relatif à la fusion des communes de Cugy et Vesin |  | 2005-01-01 | 2005-01-01 |
 | [141.1.76](141.1.76%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Lussy%20et%20Villarimboud.md) | Décret relatif à la fusion des communes de Lussy et Villarimboud |  | 2005-01-01 | 2005-01-01 |
+| [141.1.77](141.1.77%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Botterens%20et%20Villarbeney.md) | Décret relatif à la fusion des communes de Botterens et Villarbeney |  | 2006-01-01 | 2006-01-01 |
+| [141.1.78](141.1.78%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bulle%20et%20La%20Tour-de-Tr%C3%AAme.md) | Décret relatif à la fusion des communes de Bulle et La Tour-de-Trême |  | 2006-01-01 | 2006-01-01 |
 | [141.1.79](141.1.79%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Cordast%20et%20Gurmels.md) | Décret relatif à la fusion des communes de Cordast et Gurmels |  | 2005-01-01 | 2005-01-01 |
 | [141.1.80](141.1.80%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Delley%20et%20Portalban.md) | Décret relatif à la fusion des communes de Delley et Portalban |  | 2005-01-01 | 2005-01-01 |
 | [141.1.81](141.1.81%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Chapelle%20%28Broye%29%20et%20Cheiry.md) | Décret relatif à la fusion des communes de Chapelle (Broye) et Cheiry |  | 2005-01-01 | 2005-01-01 |
 | [141.1.82](141.1.82%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Praratoud%20et%20Surpierre.md) | Décret relatif à la fusion des communes de Praratoud et Surpierre |  | 2005-01-01 | 2005-01-01 |
+| [141.1.83](141.1.83%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Esmonts%20et%20Vuarmarens.md) | Décret relatif à la fusion des communes d'Esmonts et Vuarmarens |  | 2006-01-01 | 2006-01-01 |
+| [141.1.84](141.1.84%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Autavaux%2C%20Forel%20et%20Montbrelloz.md) | Décret relatif à la fusion des communes d'Autavaux, Forel et Montbrelloz |  | 2006-01-01 | 2006-01-01 |
+| [141.1.85](141.1.85%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Agriswil%20et%20Ried%20bei%20Kerzers.md) | Décret relatif à la fusion des communes d'Agriswil et Ried bei Kerzers |  | 2006-01-01 | 2006-01-01 |
+| [141.1.86](141.1.86%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bollion%2C%20Lully%20et%20Seiry.md) | Décret relatif à la fusion des communes de Bollion, Lully et Seiry |  | 2006-01-01 | 2006-01-01 |
