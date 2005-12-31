@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [E 2 05.04](E%202%2005.04%20R%C3%A8glement%20sur%20l%27assistance%20juridique%20et%20l%27indemnisation%20des%20conseils%20juridiques%20et%20d%C3%A9fenseurs%E2%80%A6%20%28RAJ%29.md) | Règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale | RAJ | 2003-03-01 | 2003-03-01 |
 | [E 2 05.05](E%202%2005.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20sp%C3%A9cifique%20des%20juges%20assesseurs%20de%20la%20chambre%20des%20assurances%E2%80%A6%20%28RFCAS%29.md) | Règlement relatif à la formation spécifique des juges assesseurs de la chambre des assurances sociales de la Cour de justice | RFCAS | 2005-02-03 | 2005-02-03 |
 | [E 2 05.06](E%202%2005.06%20R%C3%A8glement%20relatif%20aux%20m%C3%A9diateurs%20p%C3%A9naux%20et%20civils%20%28RM%C3%A9d%29.md) | Règlement relatif aux médiateurs pénaux et civils | RMéd | 2005-01-01 | 2005-01-01 |
+| [E 2 05.07](E%202%2005.07%20R%C3%A8glement%20fixant%20le%20nombre%20de%20juges%20assesseurs%20%C3%A0%20%C3%A9lire%20au%20Tribunal%20administratif%20de%20premi%C3%A8re%E2%80%A6%20%28RNTAPI%29.md) | Règlement fixant le nombre de juges assesseurs à élire au Tribunal administratif de première instance | RNTAPI | 2006-01-01 | 2006-01-01 |
 | [E 2 10](E%202%2010%20Loi%20fixant%20le%20nombre%20de%20certains%20magistrats%20du%20pouvoir%20judiciaire.md) | Loi fixant le nombre de certains magistrats du pouvoir judiciaire |  | 2003-05-31 | 2003-05-31 |
 | [E 2 20](E%202%2020%20Loi%20instituant%20un%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20et%20une%20Cour%20d%E2%80%99appel%20de%20la%20magistrature%20%28LCSM%29.md) | Loi instituant un conseil supérieur de la magistrature et une Cour d’appel de la magistrature | LCSM | 2004-06-01 | 2004-06-01 |
 | [E 2 20.03](E%202%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99%C3%A9lection%20de%20certains%20membres%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28REMCSM%29.md) | Règlement relatif à l’élection de certains membres du conseil supérieur de la magistrature | REMCSM | 1998-06-27 | 1998-06-27 |
