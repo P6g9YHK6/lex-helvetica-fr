@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -30,6 +30,7 @@
 | [817.023.41](817.023.41%20Ordonnance%20du%20DFI%20sur%20les%20objets%20destin%C3%A9s%20%C3%A0%20entrer%20en%20contact%20avec%20les%20muqueuses%2C%20la%20peau%E2%80%A6.md) | Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH) |  | 2006-01-01 | 2006-01-01 ([RO 2005 6487](https://fedlex.data.admin.ch/eli/oc/2005/811)) |
 | [817.023.61](817.023.61%20Ordonnance%20du%20DFI%20sur%20les%20g%C3%A9n%C3%A9rateurs%20d%27a%C3%A9rosols.md) | Ordonnance du DFI du 23 novembre 2005 sur les générateurs d'aérosols |  | 2006-01-01 | 2006-01-01 ([RO 2005 6507](https://fedlex.data.admin.ch/eli/oc/2005/812)) |
 | [817.024.1](817.024.1%20Ordonnance%20du%20DFI%20sur%20l%27hygi%C3%A8ne%20%28OHyg%29.md) | Ordonnance du DFI du 23 novembre 2005 sur l'hygiène (OHyg) | OHyg | 2006-01-01 | 2006-01-01 ([RO 2005 6521](https://fedlex.data.admin.ch/eli/oc/2005/813)) |
+| [817.025.21](817.025.21%20Ordonnance%20du%20DFI%20sur%20l%27ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20sur%20les%20denr%C3%A9es%20alimentaires.md) | Ordonnance du DFI du 23 novembre 2005 sur l'exécution de la législation sur les denrées alimentaires |  | 2006-01-01 | 2006-01-01 ([RO 2005 6555](https://fedlex.data.admin.ch/eli/oc/2005/814)) |
 | [817.044.1](817.044.1%20Ordonnance%20du%20DFI%20sur%20la%20s%C3%A9curit%C3%A9%20des%20jouets%20%28Ordonnance%20sur%20les%20jouets%2C%20OSJo%29.md) | Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo) | OSJo | 2002-05-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.06](817.06%20Ordonnance%20sur%20les%20produits%20du%20tabac%20et%20les%20produits%20contenant%E2%80%A6%20%28Ordonnance%20sur%20le%20tabac%2C%20OTab%29.md) | Ordonnance du 27 octobre 2004 sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés (Ordonnance sur le tabac, OTab) | OTab | 2004-11-01 | 2006-01-01 ([RO 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.190](817.190%20Ordonnance%20concernant%20l%27abattage%20d%27animaux%20et%20le%20contr%C3%B4le%20des%20viandes%20%28OAbCV%29.md) | Ordonnance du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV) | OAbCV | 2006-01-01 | 2006-01-01 ([RO 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
