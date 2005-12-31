@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Domaines
 
@@ -18,5 +18,4 @@
 | [172.221.10](172.221.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20statut%20des%20fonctionnaires%20%28Statut%20des%20fonctionnaires%2C%20StF%29.md) | Loi fédérale du 30 juin 1927 sur le statut des fonctionnaires (Statut des fonctionnaires, StF) | StF | 1928-01-01 | 2002-01-01 ([RO 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.221.101.21](172.221.101.21%20Ordonnance%20concernant%20les%20augmentations%20individuelles%20de%20salaire%20dans%20l%27Administration%20g%C3%A9n%C3%A9rale%E2%80%A6.md) | Ordonnance du 7 décembre 2001 concernant les augmentations individuelles de salaire dans l'Administration générale de la Confédération en 2002 |  | 2002-01-01 | 2002-01-01 ([RO 2002 159](https://fedlex.data.admin.ch/eli/oc/2002/28)) |
 | [172.221.102.2](172.221.102.2%20R%C3%A8glement%20des%20fonctionnaires%20Swisscom%20%28RFS%29.md) | Règlement des fonctionnaires Swisscom (RFS) du 4 novembre 1998 | RFS | 1998-12-01 | 1998-12-01 ([RO 1999 162](https://fedlex.data.admin.ch/eli/oc/1999/25)) |
-| [172.221.104.4](172.221.104.4%20Ordonnance%20sur%20l%27engagement%20de%20personnel%20dans%20des%20actions%20de%20maintien%20de%20la%20paix%20et%20de%20bons%20offices.md) | Ordonnance du 24 avril 1996 sur l'engagement de personnel dans des actions de maintien de la paix et de bons offices |  | 1996-05-01 | 2001-02-01 ([RO 2001 121](https://fedlex.data.admin.ch/eli/oc/2001/23)) |
 | [172.221.110](172.221.110%20Ordonnance%20relative%20%C3%A0%20la%20conversion%20du%20syst%C3%A8me%20de%20traitement%20fond%C3%A9%20sur%20le%20statut%20des%20fonctionnaires%E2%80%A6.md) | Ordonnance du 30 novembre 2001 relative à la conversion du système de traitement fondé sur le statut des fonctionnaires en système salarial fondé sur l'ordonnance sur le personnel de la Confédération et à l'assurance du salaire (Ordonnance de conversion du système salarial) |  | 2002-01-01 | 2003-06-01 ([RO 2003 241](https://fedlex.data.admin.ch/eli/oc/2003/38)) |
