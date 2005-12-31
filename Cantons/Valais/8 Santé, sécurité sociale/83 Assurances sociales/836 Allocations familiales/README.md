@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -11,5 +11,6 @@
 | [836.1](836.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20allocations%20familiales%20%28LALAFam%29.md) | Loi d'application de la loi fédérale sur les allocations familiales | LALAFam | 2002-01-01 | 2002-01-01 |
 | [836.100](836.100%20Ordonnance%20cantonale%20sur%20les%20allocations%20familiales%20%28OcAFam%29.md) | Ordonnance cantonale sur les allocations familiales | OcAFam | 1988-01-01 | 1988-01-01 |
 | [836.2](836.2%20Loi%20sur%20les%20allocations%20familiales%20aux%20salari%C3%A9s%20et%20sur%20le%20fonds%20cantonal%20pour%20la%20famille.md) | Loi sur les allocations familiales aux salariés et sur le fonds cantonal pour la famille |  | 2002-01-01 | 2002-01-01 |
+| [836.200](836.200%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20allocations%20familiales%20aux%20salari%C3%A9s%20et%20sur%20le%20fonds%20cantonal%E2%80%A6.md) | Règlement d'exécution de la loi sur les allocations familiales aux salariés et sur le fonds cantonal pour la famille |  | 2006-01-01 | 2006-01-01 |
 | [836.201](836.201%20R%C3%A8glement%20sur%20le%20fonds%20cantonal%20pour%20la%20famille.md) | Règlement sur le fonds cantonal pour la famille |  | 2005-09-09 | 2005-09-09 |
 | [836.202](836.202%20R%C3%A8glement%20organisant%20le%20fonds%20de%20surcompensation.md) | Règlement organisant le fonds de surcompensation |  | 2003-01-01 | 2003-01-01 |

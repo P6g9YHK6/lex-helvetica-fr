@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [850.2](850.2%20Loi%20sur%20l%27harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%20socio-professionnelle%20%28LHarm%29.md) | Loi sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle | LHarm | 2005-01-01 | 2005-01-01 |
 | [850.200](850.200%20R%C3%A8glement%20sur%20l%27harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%E2%80%A6.md) | Règlement sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle |  | 2005-01-01 | 2005-01-01 |
 | [850.3](850.3%20Loi%20sur%20le%20recouvrement%20et%20les%20avances%20de%20contributions%20d%27entretien%20%28LRACE%29.md) | Loi sur le recouvrement et les avances de contributions d'entretien | LRACE | 2005-01-01 | 2005-01-01 |
+| [850.301](850.301%20Ordonnance%20sur%20le%20recouvrement%20et%20les%20avances%20de%20contributions%20d%E2%80%99entretien%20%28ORACE%29.md) | Ordonnance sur le recouvrement et les avances de contributions d’entretien | ORACE | 2006-01-01 | 2006-01-01 |
 | [850.4](850.4%20Loi%20en%20faveur%20de%20la%20jeunesse%20%28LJe%29.md) | Loi en faveur de la jeunesse | LJe | 2001-06-01 | 2001-06-01 |
 | [850.400](850.400%20Ordonnance%20sur%20les%20diff%C3%A9rentes%20structures%20en%20faveur%20de%20la%20jeunesse%20%28OJe%29.md) | Ordonnance sur les différentes structures en faveur de la jeunesse | OJe | 2003-06-01 | 2003-06-01 |
 | [850.402](850.402%20R%C3%A8glement%20sur%20les%20diff%C3%A9rentes%20structures%20en%20faveur%20de%20la%20jeunesse%20%28RDSJe%29.md) | Règlement sur les différentes structures en faveur de la jeunesse | RDSJe | 2001-06-01 | 2001-06-01 |
@@ -22,5 +23,6 @@
 | [850.60](850.60%20Ordonnance%20sur%20les%20droits%20et%20l%27inclusion%20des%20personnes%20en%20situation%20de%20handicap%20%28ODIPH%29.md) | Ordonnance sur les droits et l'inclusion des personnes en situation de handicap | ODIPH | 1996-05-01 | 1996-05-01 |
 | [850.600](850.600%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20aux%20investissements%20en%20vertu%20de%20la%20loi%E2%80%A6.md) | Règlement concernant l'octroi de subventions aux investissements en vertu de la loi sur l'intégration des personnes handicapées |  | 1994-01-19 | 1994-02-11 |
 | [850.601](850.601%20Arr%C3%AAt%C3%A9%20sur%20les%20aides%20financi%C3%A8res%20pour%20la%20suppression%20des%20barri%C3%A8res%20architecturales%20dans%E2%80%A6.md) | Arrêté sur les aides financières pour la suppression des barrières architecturales dans les constructions et installations existantes |  | 1994-01-01 | 1994-01-01 |
+| [850.9](850.9%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%5B1%5D%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales [1] | CIIS | 2006-01-01 | 2006-01-01 |
 | [857.1](857.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20centres%20de%20consultation%20en%20mati%C3%A8re%20de%20grossesse.md) | Loi d'application de la loi fédérale sur les centres de consultation en matière de grossesse |  | 1996-05-01 | 1996-05-01 |
 | [857.100](857.100%20R%C3%A8glement%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20et%20cantonale%20sur%20les%20centres%20de%20consultation%20en%20mati%C3%A8re%E2%80%A6.md) | Règlement de la législation fédérale et cantonale sur les centres de consultation en matière de grossesse |  | 2001-10-01 | 2001-10-01 |
