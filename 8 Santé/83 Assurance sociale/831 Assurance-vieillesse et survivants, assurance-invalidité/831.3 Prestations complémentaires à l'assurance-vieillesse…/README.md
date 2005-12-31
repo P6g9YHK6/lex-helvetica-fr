@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,5 +15,4 @@
 | [831.307](831.307%20Ordonnance%2001%20concernant%20les%20adaptations%20dans%20le%20r%C3%A9gime%20des%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI.md) | Ordonnance 01 du 18 septembre 2000 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI |  | 2001-01-01 | 2003-01-01 ([RO 2002 3348](https://fedlex.data.admin.ch/eli/oc/2002/505)) |
 | [831.308](831.308%20Ordonnance%2003%20concernant%20les%20adaptations%20dans%20le%20r%C3%A9gime%20des%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI.md) | Ordonnance 03 du 20 septembre 2002 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI |  | 2003-01-01 | 2005-01-01 ([RO 2004 4371](https://fedlex.data.admin.ch/eli/oc/2004/664)) |
 | [831.309](831.309%20Ordonnance%2005%20concernant%20les%20adaptations%20dans%20le%20r%C3%A9gime%20des%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI.md) | Ordonnance 05 du 24 septembre 2004 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI |  | 2005-01-01 | 2005-01-01 ([RO 2004 4371](https://fedlex.data.admin.ch/eli/oc/2004/664)) |
-| [831.309.1](831.309.1%20Ordonnance%20du%20DFI%20relative%20aux%20primes%20moyennes%20cantonales%20en%202005%20de%20l%27assurance%20obligatoire%E2%80%A6%20%282004%29.md) | Ordonnance du DFI du 20 octobre 2004 relative aux primes moyennes cantonales en 2005 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2005-01-01 | - |
 | [831.309.1](831.309.1%20Ordonnance%20du%20DFI%20relative%20aux%20primes%20moyennes%20cantonales%20en%202006%20de%20l%27assurance%20obligatoire%E2%80%A6.md) | Ordonnance du DFI du 25 octobre 2005 relative aux primes moyennes cantonales en 2006 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2006-01-01 | 2006-01-01 ([RO 2005 5197](https://fedlex.data.admin.ch/eli/oc/2005/715)) |
