@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [817.022.101](817.022.101%20Ordonnance%20du%20DFI%20sur%20les%20sucres%2C%20les%20denr%C3%A9es%20alimentaires%20sucr%C3%A9es%20et%20les%20produits%20%C3%A0%20base%20de%20cacao.md) | Ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao |  | 2006-01-01 | 2006-01-01 ([RO 2005 5909](https://fedlex.data.admin.ch/eli/oc/2005/794)) |
 | [817.022.102](817.022.102%20Ordonnance%20du%20DFI%20sur%20l%27eau%20potable%2C%20l%27eau%20de%20source%20et%20l%27eau%20min%C3%A9rale.md) | Ordonnance du DFI du 23 novembre 2005 sur l'eau potable, l'eau de source et l'eau minérale |  | 2006-01-01 | 2006-01-01 ([RO 2005 5929](https://fedlex.data.admin.ch/eli/oc/2005/795)) |
 | [817.022.103](817.022.103%20Ordonnance%20du%20DFI%20sur%20les%20potages%2C%20les%20%C3%A9pices%20et%20le%20vinaigre.md) | Ordonnance du DFI du 23 novembre 2005 sur les potages, les épices et le vinaigre |  | 2006-01-01 | 2006-01-01 ([RO 2005 5941](https://fedlex.data.admin.ch/eli/oc/2005/796)) |
+| [817.022.104](817.022.104%20Ordonnance%20du%20DFI%20sur%20les%20aliments%20sp%C3%A9ciaux%20%282005%29.md) | Ordonnance du DFI du 23 novembre 2005 sur les aliments spéciaux |  | 2006-01-01 | 2006-01-01 ([RO 2005 5953](https://fedlex.data.admin.ch/eli/oc/2005/797)) |
 | [817.022.291](817.022.291%20Ordonnance%20du%20DFI%20sur%20les%20champignons%20%28Ordonnance%20sur%20les%20champignons%2C%20OCh%29.md) | Ordonnance du DFI du 26 juin 1995 sur les champignons (Ordonnance sur les champignons, OCh) | OCh | 1995-07-01 | 2004-05-01 ([RO 2004 1099](https://fedlex.data.admin.ch/eli/oc/2004/123)) |
 | [817.022.361](817.022.361%20Ordonnance%20du%20DFI%20sur%20les%20pratiques%20et%20traitements%20oenologiques%20autoris%C3%A9s.md) | Ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements oenologiques autorisés |  | 2002-05-01 | 2004-05-01 ([RO 2004 1107](https://fedlex.data.admin.ch/eli/oc/2004/124)) |
 | [817.041.1](817.041.1%20Ordonnance%20du%20DFI%20sur%20les%20mat%C3%A9riaux%20et%20objets%20en%20mati%C3%A8re%20plastique%20%28Ordonnance%20sur%20les%20mati%C3%A8res%E2%80%A6%20%281995%29.md) | Ordonnance du DFI du 26 juin 1995 sur les matériaux et objets en matière plastique (Ordonnance sur les matières plastiques, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
