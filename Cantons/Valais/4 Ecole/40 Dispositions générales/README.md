@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [400.108](400.108%20R%C3%A8glement%20fixant%20le%20statut%20de%20la%20commission%20scolaire.md) | Règlement fixant le statut de la commission scolaire |  | 1991-01-09 | 1991-01-09 |
 | [400.109](400.109%20R%C3%A8glement%20concernant%20le%20Conseil%20de%20l%27instruction%20publique.md) | Règlement concernant le Conseil de l'instruction publique |  | 1985-12-27 | 1985-12-27 |
 | [400.110](400.110%20R%C3%A8glement%20sur%20l%27orientation%20scolaire%20et%20professionnelle.md) | Règlement sur l'orientation scolaire et professionnelle |  | 1985-03-08 | 1985-03-08 |
+| [400.200](400.200%20R%C3%A8glement%20fixant%20les%20normes%20et%20directives%20concernant%20les%20constructions%20scolaires%20%28RCS%29.md) | Règlement fixant les normes et directives concernant les constructions scolaires | RCS | 2006-01-01 | 2006-01-01 |
 | [400.9](400.9%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-05-12 | 1972-05-01 |
 | [400.90](400.90%20Loi%20sur%20la%20coordination%20scolaire.md) | Loi sur la coordination scolaire |  | 1991-09-01 | 1991-09-01 |
 | [405.1](405.1%20Loi%20concernant%20la%20contribution%20des%20communes%20au%20traitement%20du%20personnel%20enseignant%20dans%20les%20%C3%A9coles%E2%80%A6.md) | Loi concernant la contribution des communes au traitement du personnel enseignant dans les écoles primaires et les écoles du cycle d'orientation |  | 1996-05-01 | 1996-05-01 |
