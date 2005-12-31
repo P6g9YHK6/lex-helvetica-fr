@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [412.101.220.15](412.101.220.15%20Ordonnance%20de%20l%27OFFT%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20podologie-assistant%E2%80%A6%20%282005%29.md) | Ordonnance de l'OFFT du 13 mai 2005 sur la formation professionnelle initiale d'assistante en podologie/assistant en podologie |  | 2005-06-01 | 2005-06-01 ([RO 2005 2915](https://fedlex.data.admin.ch/eli/oc/2005/477)) |
 | [412.101.220.16](412.101.220.16%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossière-tôlière/carrossier-tôlier |  | 2006-01-01 | 2006-01-01 ([RO 2005 3351](https://fedlex.data.admin.ch/eli/oc/2005/487)) |
 | [412.101.220.17](412.101.220.17%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossière-peintre/carrossier-peintre |  | 2006-01-01 | 2006-01-01 ([RO 2005 3353](https://fedlex.data.admin.ch/eli/oc/2005/488)) |
+| [412.101.220.18](412.101.220.18%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20vernisseuse%20industrielle-vernisseur%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale de vernisseuse industrielle/vernisseur industriel |  | 2006-01-01 | 2006-01-01 ([RO 2006 367](https://fedlex.data.admin.ch/eli/oc/2006/58)) |
 | [412.101.220.19](412.101.220.19%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-menuisi%C3%A8re-aide-menuisier%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale d'aide-menuisière/aide-menuisier avec attestation fédérale de formation professionnelle (AFP) |  | 2006-01-01 | 2006-01-01 ([RO 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20%281998%29.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
