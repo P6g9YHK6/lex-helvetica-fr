@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -12,5 +12,6 @@
 | [133.11.1](133.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20police%20cantonale%20%28RLPol%29.md) | Règlement d'application de la loi du 17 novembre 1975 sur la police cantonale | RLPol | 2003-01-01 | 2003-01-01 |
 | [133.12.1](133.12.1%20R%C3%A8glement%20fixant%20les%20frais%20dus%20pour%20certaines%20interventions%20de%20la%20police%20cantonale%20%28RE-Pol%29.md) | Règlement fixant les frais dus pour certaines interventions de la police cantonale | RE-Pol | 2004-07-01 | 2004-07-01 |
 | [133.13.1](133.13.1%20R%C3%A8glement%20%C3%A9dictant%20des%20dispositions%20relevant%20du%20droit%20du%20travail%20pour%20les%20personnes%20participant%E2%80%A6%20%28RISe%29.md) | Règlement édictant des dispositions relevant du droit du travail pour les personnes participant à une investigation secrète | RISe | 2005-11-01 | 2005-11-01 |
+| [133.13.3](133.13.3%20R%C3%A8glement%20relatif%20%C3%A0%20l%27%C3%A2ge%20de%20retraite%20des%20fonctionnaires%20de%20police%20%28RARPol%29.md) | Règlement relatif à l'âge de retraite des fonctionnaires de police | RARPol | 2006-01-01 | 2006-01-01 |
 | [133.15](133.15%20Loi%20sur%20la%20police%20judiciaire%20%28LPJu%29.md) | Loi sur la police judiciaire | LPJu | 2005-05-01 | 2005-05-01 |
 | [133.17](133.17%20Loi%20sur%20les%20dossiers%20de%20police%20judiciaire%20%28LDPJu%29.md) | Loi sur les dossiers de police judiciaire | LDPJu | 2005-05-01 | 2005-05-01 |
