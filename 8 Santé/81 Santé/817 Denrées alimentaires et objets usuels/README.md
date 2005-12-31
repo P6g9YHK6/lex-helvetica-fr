@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [817.022.108](817.022.108%20Ordonnance%20du%20DFI%20sur%20les%20denr%C3%A9es%20alimentaires%20d%27origine%20animale%20%282005%29.md) | Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d'origine animale |  | 2006-01-01 | 2006-01-01 ([RO 2005 6043](https://fedlex.data.admin.ch/eli/oc/2005/801)) |
 | [817.022.109](817.022.109%20Ordonnance%20du%20DFI%20sur%20les%20c%C3%A9r%C3%A9ales%2C%20les%20l%C3%A9gumineuses%2C%20les%20prot%C3%A9ines%20v%C3%A9g%C3%A9tales%20et%20leurs%20d%C3%A9riv%C3%A9s.md) | Ordonnance du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés |  | 2006-01-01 | 2006-01-01 ([RO 2005 6087](https://fedlex.data.admin.ch/eli/oc/2005/802)) |
 | [817.022.110](817.022.110%20Ordonnance%20du%20DFI%20sur%20les%20boissons%20alcooliques%20%282005%29.md) | Ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques |  | 2006-01-01 | 2006-01-01 ([RO 2005 6097](https://fedlex.data.admin.ch/eli/oc/2005/803)) |
+| [817.022.111](817.022.111%20Ordonnance%20du%20DFI%20sur%20les%20boissons%20sans%20alcool%20%28en%20particulier%20th%C3%A9%2C%20infusions%2C%20caf%C3%A9%2C%20jus%2C%20sirops%E2%80%A6.md) | Ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades) |  | 2006-01-01 | 2006-01-01 ([RO 2005 6135](https://fedlex.data.admin.ch/eli/oc/2005/804)) |
 | [817.041.1](817.041.1%20Ordonnance%20du%20DFI%20sur%20les%20mat%C3%A9riaux%20et%20objets%20en%20mati%C3%A8re%20plastique%20%28Ordonnance%20sur%20les%20mati%C3%A8res%E2%80%A6%20%281995%29.md) | Ordonnance du DFI du 26 juin 1995 sur les matériaux et objets en matière plastique (Ordonnance sur les matières plastiques, OPla) | OPla | 1995-07-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.042.1](817.042.1%20Ordonnance%20du%20DFI%20sur%20les%20cosm%C3%A9tiques%20%28OCos%29.md) | Ordonnance du DFI du 26 juin 1995 sur les cosmétiques (OCos) | OCos | 1995-07-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.043.1](817.043.1%20Ordonnance%20sur%20la%20combustibilit%C3%A9%20des%20produits%20textiles%20%28Ordonnance%20sur%20la%20combustibilit%C3%A9%2C%20OComb%29.md) | Ordonnance du 26 juin 1995 sur la combustibilité des produits textiles (Ordonnance sur la combustibilité, OComb) | OComb | 1995-07-01 | 2005-08-01 ([RO 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
