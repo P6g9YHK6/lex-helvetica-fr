@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [901.1](901.1%20Loi%20sur%20le%20d%C3%A9veloppement%20de%20l%27%C3%A9conomie%20cantonale.md) | Loi sur le développement de l'économie cantonale |  | 2006-01-01 | 2006-01-01 |
 | [901.111](901.111%20Arr%C3%AAt%C3%A9%20relatif%20au%20programme%20de%20d%C3%A9veloppement%20%C3%A9conomique%202005-2010.md) | Arrêté relatif au programme de développement économique 2005-2010 |  | 2005-06-22 | 2005-06-22 |
 | [901.21](901.21%20D%C3%A9cret%20concernant%20les%20mesures%20d%E2%80%99organisation%20%C3%A0%20prendre%20en%20mati%C3%A8re%20de%20d%C3%A9veloppement%20de%20l%E2%80%99%C3%A9conomie.md) | Décret concernant les mesures d’organisation à prendre en matière de développement de l’économie |  | 1979-01-01 | 1979-01-01 |
 | [901.31](901.31%20Ordonnance%20sur%20le%20fonds%20pour%20l%E2%80%99acquisition%20et%20I%E2%80%99%C3%A9quipement%20de%20terrains.md) | Ordonnance sur le fonds pour l’acquisition et I’équipement de terrains |  | 1994-01-01 | 1994-01-01 |
