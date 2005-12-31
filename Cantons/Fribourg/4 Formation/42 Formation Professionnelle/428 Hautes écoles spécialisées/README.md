@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [428.5](428.5%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20Ecole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20Romande%20%28HETSR%29.md) | Convention intercantonale relative à la Haute Ecole de théâtre de Suisse Romande | HETSR | 2003-06-26 | 2003-06-26 |
 | [428.8](428.8%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20de%20Suisse%20romande%20%28HES-S2%29.md) | Convention intercantonale créant la Haute Ecole spécialisée santé-social de Suisse romande (HES-S2) |  | 2002-11-29 | 2002-11-29 |
 | [428.82](428.82%20Ordonnance%20concernant%20la%20finance%20d%E2%80%99inscription%20et%20les%20taxes%20de%20cours%20pour%20la%20formation%20initiale%E2%80%A6.md) | Ordonnance concernant la finance d’inscription et les taxes de cours pour la formation initiale à la Haute Ecole de santé Fribourg |  | 2005-10-01 | 2005-10-01 |
+| [428.9](428.9%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20travail%20social.md) | Loi sur la Haute Ecole fribourgeoise de travail social |  | 2006-01-01 | 2006-01-01 |
