@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [430.261](430.261%20Loi%20sur%20la%20Caisse%20d%27assurance%20du%20corps%20enseignant%20bernois%20%28LCACEB%29.md) | Loi sur la Caisse d'assurance du corps enseignant bernois | LCACEB | 2005-06-01 | 2005-06-01 |
 | [430.261.1](430.261.1%20Ordonnance%20pour%20l%27%C3%A9lection%20des%20d%C3%A9l%C3%A9gu%C3%A9s%20de%20la%20Caisse%20d%27assurance%20du%20corps%20enseignant%20bernois%20%28OE%20CACEB%29.md) | Ordonnance pour l'élection des délégués de la Caisse d'assurance du corps enseignant bernois | OE CACEB | 2005-06-01 | 2005-06-01 |
+| [430.261.11](430.261.11%20R%C3%A8glements%20de%20la%20Caisse%20d%27assurance%20du%20corps%20enseignant%20bernois%20%28CACEB%29.md) | Règlements de la Caisse d'assurance du corps enseignant bernois (CACEB) |  | 2006-01-01 | 2006-01-01 |
 | [430.261.12](430.261.12%20R%C3%A8glement%20d%27affiliation%20de%20la%20Caisse%20d%27assurance%20du%20corps%20enseignant%20bernois%20%28CACEB%29.md) | Règlement d'affiliation de la Caisse d'assurance du corps enseignant bernois (CACEB) |  | 2005-06-01 | 2005-06-01 |
