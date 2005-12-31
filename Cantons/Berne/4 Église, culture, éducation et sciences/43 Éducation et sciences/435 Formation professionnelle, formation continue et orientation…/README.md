@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [435.1](435.1%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>2 actes, voir le contenu</summary>📄 <a href="435.1%20Dispositions%20g%C3%A9n%C3%A9rales/435.11%20Loi%20sur%20la%20formation%20professionnelle%2C%20la%20formation%20continue%20et%20l%27orientation%20professionnelle%20%28LFOP%29.md">435.11</a> Loi sur la formation professionnelle, la formation continue et l&#x27;orientation professionnelle<br>📄 <a href="435.1%20Dispositions%20g%C3%A9n%C3%A9rales/435.111%20Ordonnance%20sur%20la%20formation%20professionnelle%2C%20la%20formation%20continue%20et%20l%27orientation%E2%80%A6%20%28OFOP%29.md">435.111</a> Ordonnance sur la formation professionnelle, la formation continue et l&#x27;orientation professionnelle</details> |
 | [435.4](435.4%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/) | Hautes écoles spécialisées | <details><summary>1 actes, voir le contenu</summary>📄 <a href="435.4%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/435.411%20Loi%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20bernoise%20%28LHESB%29.md">435.411</a> Loi sur la Haute école spécialisée bernoise</details> |
