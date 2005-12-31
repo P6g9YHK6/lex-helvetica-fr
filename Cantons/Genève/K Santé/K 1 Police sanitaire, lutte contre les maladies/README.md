@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [K 1 15.08](K%201%2015.08%20R%C3%A8glement%20concernant%20les%20vaccinations%20obligatoires%20et%20facultatives%20%28RVOF%29.md) | Règlement concernant les vaccinations obligatoires et facultatives | RVOF | 1994-01-01 | 1994-01-01 |
 | [K 1 15.12](K%201%2015.12%20R%C3%A8glement%20relatif%20au%20remboursement%20du%20prix%20du%20vaccin%20%28RRV%29.md) | Règlement relatif au remboursement du prix du vaccin | RRV | 1984-01-01 | 1984-01-01 |
 | [K 1 15.16](K%201%2015.16%20R%C3%A8glement%20relatif%20au%20d%C3%A9compte%20des%20frais%20pour%20les%20vaccinations%20publiques%20et%20gratuites%20%28RDFVG%29.md) | Règlement relatif au décompte des frais pour les vaccinations publiques et gratuites | RDFVG | 1986-02-13 | 1986-02-13 |
+| [K 1 15.17](K%201%2015.17%20R%C3%A8glement%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20%28RRMD%29.md) | Règlement relatif au remboursement des mammographies de dépistage du cancer du sein | RRMD | 2006-01-01 | 2006-01-01 |
 | [K 1 15.24](K%201%2015.24%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20sanitaire%20des%20bains%20publics%20%28RCSBP%29.md) | Règlement relatif au contrôle sanitaire des bains publics | RCSBP | 1994-01-01 | 1994-01-01 |
 | [K 1 15.28](K%201%2015.28%20R%C3%A8glement%20fixant%20le%20tarif%20applicable%20aux%20analyses%20effectu%C3%A9es%20par%20les%20services%20de%20bact%C3%A9riologie%E2%80%A6.md) | Règlement fixant le tarif applicable aux analyses effectuées par les services de bactériologie et de virologie |  | 1994-01-01 | 1994-01-01 |
 | [K 1 21](K%201%2021%20Loi%20sur%20les%20transports%20sanitaires%20urgents%20et%20l%E2%80%99aide%20sanitaire%20associ%C3%A9e%20%28LTSU%29.md) | Loi sur les transports sanitaires urgents et l’aide sanitaire associée | LTSU | 2001-09-01 | 2001-09-01 |

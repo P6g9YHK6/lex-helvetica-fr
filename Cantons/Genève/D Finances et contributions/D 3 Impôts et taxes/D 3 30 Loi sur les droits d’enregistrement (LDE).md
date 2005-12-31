@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2005-01-01"
+version_date: "2006-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -262,7 +262,7 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 1 Sont exemptes de tous droits les donations ultérieures à l'entrée en vigueur de la présente disposition faites par le donateur :
 
 - a) à son conjoint;
-- b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant. 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt - LIPP-I), du 22 septembre
+- b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant. 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt – LIPP-I), du 22 septembre
 - 2000.
 
 ### Art. 28 Exemptions <a id="art-28"></a>
@@ -325,7 +325,7 @@ Sous réserve des exceptions mentionnées à l'article 6, lettre r, les transfer
 
 1 La valeur de la propriété, de la nue-propriété et de l'usufruit de biens immobiliers est déterminée, pour les actes visés aux articles 33 et 34, par le prix indiqué dans l'acte ou par la valeur vénale, en y ajoutant la valeur de toutes les charges exprimées en capital et sans aucune déduction des dettes hypothécaires et chirographaires.(24) Transfert de la nue-propriété ou de l'usufruit 2 Pour le transfert de la nue-propriété ou de l'usufruit de biens immobiliers, la valeur taxable ne peut être inférieure à la valeur vénale de l'immeuble, diminuée, en appliquant les normes de l'article 26, de la valeur de l'usufruit s'il s'agit de la vente de la nue-propriété, ou de la valeur de la nue-propriété s'il s'agit du transfert de l'usufruit. Réserve d'usufruit en faveur du vendeur 3 Toutefois, le transfert de la propriété immobilière avec réserve d'usufruit en faveur du vendeur est taxée sans déduire la valeur de cet usufruit. Estimation des actions des sociétés immobilières 4 Le transfert d'actions de sociétés anonymes immobilières est régi par les dispositions ci-dessus, en prenant pour base la valeur vénale des biens immobiliers et autres actifs de ces sociétés.
 
-### Art. 35A(24) Exception - Immeubles ruraux <a id="art-35a"></a>
+### Art. 35A(24) Exception – Immeubles ruraux <a id="art-35a"></a>
 
 1 En cas de vente d'un immeuble rural, la valeur déterminante est la valeur de rendement, pour autant que l'acquéreur continue à exploiter ou à le faire exploiter à des fins exclusivement agricoles durant dix ans, au moins, dès l'acte de vente. 2 Si, dans cette période, l'acquéreur cesse partiellement ou totalement l'exploitation, sauf pour cause de décès, l'administration perçoit les droits d'enregistrement tels qu'ils auraient été dus si l'immeuble, ainsi désaffecté de sa vocation agricole, avait été estimé à sa valeur vénale lors de la vente. La reprise est calculée sur la différence entre la valeur de rendement retenue pour la perception des droits d'enregistrement et la valeur vénale qui doit être déclarée, pour mémoire, au jour de l'acte.
 
@@ -377,7 +377,7 @@ Les rectifications de limites de propriétés agricoles faites par voie de vente
 
 ### Art. 48 Fonds d'équipement communal <a id="art-48"></a>
 
-1 Dans tous les cas où le droit de vente de 3% est perçu, le tiers de ce droit est affecté au fonds d'équipement communal : ce dernier en est crédité à la fin de chaque trimestre civil. (a) 2 Pour la période du 1er janvier au 31 décembre 2005, la dotation est au maximum de 13 000 000 F.(45) 3 Les décaissements sont à fixer d'entente avec le conseil du fonds d'équipement communal. (41)
+1 Dans tous les cas où le droit de vente de 3% est perçu, le tiers de ce droit est affecté au fonds d'équipement communal : ce dernier en est crédité à la fin de chaque trimestre civil. (a) 2 La dotation est supprimée pour la période du 1 er janvier 2006 au 31 décembre 2007.(46)
 
 ### Art. 49 Non-perception de centimes additionnels <a id="art-49"></a>
 
@@ -479,7 +479,7 @@ Lorsque l'un des copartageants est désintéressé de ses droits au moyen d'une 
 
 1 La constitution d'une indivision de famille est soumise à un droit fixe de 10 F, si les biens de cette indivision proviennent aux indivis d'un héritage; les autres biens apportés à l'indivision par les membres de celle-ci sont soumis au droit de vente. Dissolution d'une indivision de famille 2 En cas de dissolution d'une indivision de famille, le droit de partage est seul perçu, à condition que les parts attribuées aux membres de l'indivision soient conformes aux droits que ces derniers ou ceux qu'ils représentent avaient au moment de la création de cette indivision.
 
-### Art. 69(43) Régime matrimonial - Modification dans l'attribution des biens <a id="art-69"></a>
+### Art. 69(43) Régime matrimonial – Modification dans l'attribution des biens <a id="art-69"></a>
 
 Lorsque le changement ou la liquidation du régime matrimonial attribue à l'un des époux des biens pour une valeur dépassant la quotité à laquelle il avait droit en application du régime matrimonial dissous, la différence de valeur est soumise au droit de donation à moins que l'époux ne bénéficie de l'exemption selon l'article 27A, alinéa 1.
 
@@ -1056,7 +1056,7 @@ Dans des cas exceptionnels, le directeur de l'administration de l'enregistrement
 
 En général 1 Les droits afférents à tous actes et opérations comportant translation de la propriété, de la nue-propriété ou de l'exercice de l'usufruit de biens meubles ou immeubles sont supportés par les nouveaux propriétaires ou titulaires. Les droits afférents à une soulte dans les actes d'échange sont à la charge du débiteur de celle-ci. 2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes et opérations profitent. 3 Aucune stipulation contraire n'est opposable à l'administration de l'enregistrement et du timbre.
 
-## Cas particuliers - Actes judiciaires
+## Cas particuliers – Actes judiciaires
 
 4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont supportés par les parties qui ont demandé les expéditions, les copies certifiées conformes, les attestations, les certificats et les extraits de jugement, de décisions, d'arrêts ou d'ordonnances. 5 Dans les cas autres que ceux visés à l'alinéa 4, notamment pour les actes établis par la Justice de paix et le Tribunal tutélaire, (31) ainsi que pour les actes et opérations mentionnés à l'article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l'article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1 et 2 cidessus. 6 Est réservée l'application de l'article 181, lettre a, de la loi de procédure civile. (17) Compromis et jugements arbitraux 7 Les droits afférents à toute convention valant compromis d'arbitrage défini à l'article 124, alinéa 1, sont supportés par les parties signataires de la convention. 8 Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l'article 124, alinéa 3, sont supportés en ce qui concerne les droits fixes et proportionnels visés audit article par les personnes condamnées au paiement de sommes ou de prestations. 9 Toutefois, les droits prévus à l'article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées aux alinéas 1 et 2 du présent article.
 
@@ -1213,7 +1213,7 @@ Modifications et commentaires :
 
 | 1. n.t. : 180/1; a. : 179/6-7 | 29.05.1970 | 21.06.1971 |
 |---|---|---|
-| 2. n.t. : 28/1d selon statuts approuvés par le Conseil d'Etat | 20.11.1970 | - |
+| 2. n.t. : 28/1d selon statuts approuvés par le Conseil d'Etat | 20.11.1970 | — |
 | 3. n.t. : 28/1o | 19.02.1971 | 03.04.1971 |
 | 4. a. : 28/1n | 01.12.1972 | 01.01.1973 |
 | 21.09.1973 | 03.11.1973 |
@@ -1248,7 +1248,7 @@ n. : 19/6; n.t. : 19/7
 | 20. n.t. : 48/2 dérogation temporaire (du 01.01.1990 au 31.12.1991) au taux de 48/1 | 02.03.1990 | 01.01.1990 |
 | 21. n.t. : 28/1e-h | 09.11.1990 | 12.01.1991 |
 | 22. n.t. : 48/2 dérogation temporaire (du 01.01.1992 au 31.12.1992) au taux de 48/1 | 19.09.1991 | 01.01.1992 |
-| a. Taux de 48/1 à nouveau applicable du fait de la caducité de 48/2 | - | 01.01.1993 |
+| a. Taux de 48/1 à nouveau applicable du fait de la caducité de 48/2 | — | 01.01.1993 |
 | 23. n. : 167A; | 12.02.1993 | 01.01.1995 |
 
 n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1; a. : 167/2, 174/3-4, 174/6-7, 178/5, 179/4, 180/5
@@ -1286,3 +1286,4 @@ n.t. : 6/t, 19/2, 19/4, 19/5, 24-25, 27/1a, 29/3, 30/1, 36, 62/4, 69; a. : 20
 | 44. n.t. : 48/2 | 26.06.2004 | 01.01.2004 |
 |---|---|---|
 | 45. n.t. : 48/2 | 17.12.2004 | 01.01.2005 |
+| 46. n.t. : 48/2; a. : 48/3 | 08.06.2006 | 01.01.2006 |

@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2005-08-04"
+version_date: "2006-01-01"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -56,7 +56,7 @@ Toute dépense ou toute contribution publique doit avoir sa justification dans u
 
 ### Art. 7 Equilibre budgétaire <a id="art-7"></a>
 
-Le compte de fonctionnement doit être équilibré à moyen terme.
+1 Le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève doit être équilibré. (14) 2 Toutefois, le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine administratif et de la variation nette des provisions.(14) 3 Lorsque le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève prévoit un excédent de charges dans les limites prévues à l'alinéa 2, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum. Le plan financier doit prévoir un excédent de charges en diminution régulière chaque année.(14) 4 Lorsque le compte de fonctionnement relatif aux opérations courantes de l'Etat de Genève affiche un excédent de charges supérieur à la limite prévue à l'alinéa 2, le prochain budget de fonctionnement en cours d'élaboration (année N+1) doit inclure l'amortissement du découvert du bilan correspondant à la différence entre l'excédent de charges observé lors des comptes de l'exercice N-1 et la limite prévue à l'alinéa 2. Par ailleurs, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum tel que prévu à l'alinéa 3.(14)
 
 ### Art. 8 Non-affectation des impôts <a id="art-8"></a>
 
@@ -88,15 +88,7 @@ Le budget et les comptes sont établis pour l'année civile.
 
 1 Le budget, les crédits supplémentaires, complémentaires et extraordinaires ainsi que les comptes doivent être publiés et examinés en séance publique. 2 La règle de l'alinéa 1 ne s'applique pas aux organes des établissements cantonaux et des fondations cantonales de droit public. 3 Les budget et compte des établissements et fondations peuvent être consultés par les contribuables genevois sur simple demande.
 
-### Art. 15(13) <a id="art-15"></a>
-
-### Art. 16(13) <a id="art-16"></a>
-
-### Art. 17(13) <a id="art-17"></a>
-
-### Art. 18(13) <a id="art-18"></a>
-
-### Art. 19(13) <a id="art-19"></a>
+## [Art. 15, 16, 17, 18, 19] (13)
 
 ### Art. 20 Spécialité qualitative <a id="art-20"></a>
 
@@ -170,40 +162,35 @@ Le budget d'investissement comprend les opérations financières qui créent le 
 
 ### Art. 35 Définition <a id="art-35"></a>
 
-1 Les subventions sont des aides financières, des indemnités, des allocations accordées à des tiers. 2 Elles prennent notamment les formes suivantes : prestations pécuniaires à fonds perdu, conditions préférentielles accordées lors de prêts, cautionnements, prestations en nature, services accordés à titre gracieux ou à des conditions avantageuses.
+1 Les subventions sont des aides financières, des indemnités, des allocations accordées à des tiers. 2 Les allocations à des tiers sont soumises à la présente loi. Les indemnités et les aides financières sont régies par la loi sur les indemnités et les aides financières, du 15 décembre 2005, ainsi que par la présente loi, à l'exception de ses articles 36 à 42 et, en ce qui concerne les aides financières, à l'exception de ses articles 49 et 55.(15) 3 Les allocations à des tiers prennent notamment les formes suivantes: prestations pécuniaires à fonds perdu, conditions préférentielles accordées lors de prêts, cautionnements, prestations en nature, services accordés à titre gracieux ou à des conditions avantageuses.(15)
 
-### Art. 36 Conditions <a id="art-36"></a>
+### Art. 36(15) Conditions <a id="art-36"></a>
 
-1 Les subventions versées par l'Etat sont subordonnées à l'existence d'une base légale. 2 Les aides financières et les indemnités sont en outre subordonnées aux conditions suivantes :
+1 Les allocations à des tiers versées par l'Etat sont subordonnées à l'existence d'une base légale. 2 L'inscription d'un montant au budget ne donne pas un droit automatique au versement d'une allocation à des tiers si les conditions fixées à son octroi ne sont pas réalisées. 3 Les montants non dépensés après détermination du résultat comptable établi selon les normes fixées à l'article 1 ne peuvent pas être thésaurisés par l'entité. Ils sont restituables à l'Etat selon des modalités à définir. Restent réservées des dispositions du droit cantonal ou un accord spécifique (contrat de prestations ou analogue) visant notamment à encourager la recherche de fonds privés, une répartition du résultat entre l'entité et l'Etat, la constitution d'une réserve pour déficits futurs.
 
-- a) la base légale détermine une durée de validité limitée dans le temps;
-- b) les objectifs visés correspondent à des buts d'utilité publique;
-- c) la tâche est effectuée de manière économique et efficace;
-- d) l'ayant droit tire pleinement parti de ses propres ressources et des autres sources de financement à sa disposition. 3 L'inscription d'un montant au budget ne donne pas un droit automatique au versement d'une subvention si les conditions fixées à son octroi ne sont pas réalisées. 4 Les montants non dépensés après détermination du résultat comptable établi selon les normes fixées à l'article 1 ne peuvent pas être thésaurisés par l'entité. Ils sont restituables à l'Etat selon des modalités à définir. Restent réservées des dispositions du droit cantonal ou un accord spécifique (contrat de prestations ou analogue) visant notamment à encourager la recherche de fonds privés, une répartition du résultat entre l'entité et l'Etat, la constitution d'une réserve pour déficits futurs.(4)
+### Art. 37(15) Montant de l'allocation à des tiers <a id="art-37"></a>
 
-### Art. 37 Montant de la subvention <a id="art-37"></a>
-
-A moins qu'une loi spécifique n'en dispose autrement, le montant de toute subvention peut être augmenté, diminué ou supprimé à l'occasion du vote du budget annuel.
+A moins qu'une loi spécifique n'en dispose autrement, le montant de toute allocation à des tiers peut être augmenté, diminué ou supprimé à l'occasion du vote du budget annuel.
 
 ### Art. 38(5) Contrôle <a id="art-38"></a>
 
 1 L'autorité compétente au niveau du département concerné s'assure que le bénéficiaire exécute la tâche conformément aux dispositions en la matière et que les conditions légales sont bien réunies. 2 Le Conseil d'Etat et le Grand Conseil peuvent en tout temps faire procéder à des vérifications et des contrôles de gestion.
 
-### Art. 39(5) Modifications <a id="art-39"></a>
+### Art. 39(15) Modifications <a id="art-39"></a>
 
-Des modifications importantes ou génératrices de frais supplémentaires ne peuvent être apportées aux projets subventionnés qu'avec l'accord de l'autorité compétente au niveau du département concerné.
+Des modifications importantes ou génératrices de frais supplémentaires ne peuvent être apportées aux projets d'allocations accordées à des tiers qu'avec l'accord de l'autorité compétente au niveau du département concerné.
 
-### Art. 40 Prescription <a id="art-40"></a>
+### Art. 40(15) Prescription <a id="art-40"></a>
 
-Les créances afférentes à des subventions se prescrivent par cinq ans.
+1 Les créances afférentes à des allocations à des tiers se prescrivent par cinq ans. 2 La prescription est interrompue par toute sommation de paiement formulée par écrit.
 
-### Art. 41 Intérêts <a id="art-41"></a>
+### Art. 41(15) Intérêts <a id="art-41"></a>
 
-Les subventions décalées dans le temps ne bénéficient pas d'intérêts moratoires.
+Les allocations à des tiers décalées dans le temps ne bénéficient pas d'intérêts moratoires.
 
-### Art. 42 Remboursement <a id="art-42"></a>
+### Art. 42(15) Remboursement <a id="art-42"></a>
 
-Lorsque l'objectif visé par l'octroi d'une subvention est modifié, l'Etat peut demander la rétrocession de tout ou partie de la subvention versée.
+Lorsque l'objectif visé par l'octroi d'une allocation à des tiers est modifié, l'Etat peut demander la rétrocession de tout ou partie de l'allocation versée.
 
 ## Section 4 L'établissement du budget
 
@@ -432,7 +419,7 @@ La présente loi entre en vigueur le 1 er janvier 1994.
 
 07.10.1993 01.01.1994
 
-## L sur la gestion administrative et financière de l’Etat de Genève
+## L sur la gestion administrative et financière de l'Etat de Genève
 
 Modifications :
 
@@ -461,3 +448,9 @@ n.t. : 1/2, 32/1-2, titre VI
 | 13. n. : (d. : 23/1-2 | 23/2-3) 23/1; |
 
 n.t. : 1, 1A, 11, 32/1-2, 43/1, 58, 66/1, 67A, 72; a. : 15-19, 33
+
+| 14. n.t. : 7/1-4 | 16.09.2005 | 22.11.2005 |
+|---|---|---|
+| 15. n. : 35/3; | 15.12.2005 | 01.01.2006 |
+
+n.t. : 35/2, 36, 37, 39, 40, 41, 42
