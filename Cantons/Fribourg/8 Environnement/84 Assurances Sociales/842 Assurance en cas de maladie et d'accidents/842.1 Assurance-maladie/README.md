@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [842.1.1](842.1.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LALAMal%29.md) | Loi d'application de la loi fédérale sur l'assurance-maladie | LALAMal | 1997-01-01 | 2005-01-01 ([FR 2004_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2567/pdf_file)) |
+| [842.1.1](842.1.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LALAMal%29.md) | Loi d'application de la loi fédérale sur l'assurance-maladie | LALAMal | 1997-01-01 | 2006-01-01 ([FR 2006_020](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1219/pdf_file)) |
 | [842.1.11](842.1.11%20Arr%C3%AAt%C3%A9%20relatif%20au%20contr%C3%B4le%20de%20l%27assurance-maladie%20et%20au%20paiement%20des%20primes.md) | Arrêté relatif au contrôle de l'assurance-maladie et au paiement des primes |  | 2003-01-01 | 2003-01-01 |
 | [842.1.112](842.1.112%20Ordonnance%20fixant%20les%20modalit%C3%A9s%20de%20remboursement%20aux%20communes%20des%20primes%20arri%C3%A9r%C3%A9es%20dans%E2%80%A6.md) | Ordonnance fixant les modalités de remboursement aux communes des primes arriérées dans l'assurance-maladie |  | 2006-01-01 | 2006-01-01 |
 | [842.1.12](842.1.12%20Convention%20d%27application%20de%20la%20loi%20sur%20l%27assurance-maladie.md) | Convention d'application de la loi sur l'assurance-maladie |  | 1984-01-01 | 1984-01-01 |
