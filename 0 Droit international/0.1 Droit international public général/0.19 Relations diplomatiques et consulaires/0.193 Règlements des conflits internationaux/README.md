@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.193.211](0.193.211%20Convention%20pour%20le%20r%C3%A8glement%20pacifique%20des%20conflits%20internationaux%20%28avec%20acte%20final%29.md) | Convention du 29 juillet 1899 pour le règlement pacifique des conflits internationaux (avec acte final) |  | 1900-12-29 | 2006-01-09 ([RO 2006 621](https://fedlex.data.admin.ch/eli/oc/2006/88)) |
 | [0.193.212](0.193.212%20Convention%20pour%20le%20r%C3%A8glement%20pacifique%20des%20conflits%20internationaux%20%28avec%20acte%20final%29.md) | Convention du 18 octobre 1907 pour le règlement pacifique des conflits internationaux (avec acte final) |  | 1910-07-11 | 2003-12-04 ([RO 2004 2009](https://fedlex.data.admin.ch/eli/oc/2004/223)) |
 | [0.193.235](0.193.235%20Convention%20relative%20%C3%A0%20la%20conciliation%20et%20%C3%A0%20l%27arbitrage%20au%20sein%20de%20la%20CSCE%20%28avec%20prot.%20financier%29.md) | Convention du 15 décembre 1992 relative à la conciliation et à l'arbitrage au sein de la CSCE (avec prot. financier) |  | 1994-12-05 | 2001-09-03 ([RO 2002 3682](https://fedlex.data.admin.ch/eli/oc/2002/566)) |
 | [0.193.235.1](0.193.235.1%20%C3%89change%20de%20lettres%20avec%20la%20Cour%20de%20conciliation%20et%20d%27arbitrage%20au%20sein%20de%20l%27OSCE%20portant%E2%80%A6%20%281997%29.md) | Échange de lettres des 23 octobre/12 novembre 1997 entre la Suisse et la Cour de conciliation et d'arbitrage au sein de l'OSCE portant sur les dépenses relatives aux locaux de la Cour et à leur équipement initial (avec annexe) |  | 1997-11-12 | 1997-11-12 ([RO 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
