@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [933.51](933.51%20Loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels%20%28LE-LFLot%29.md) | Loi concernant l'exécution de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels | LE-LFLot | 2001-01-01 | 2001-01-01 |
 | [933.511](933.511%20R%C3%A8glement%20concernant%20les%20loteries%20et%20le%20commerce%20professionnel%20des%20valeurs%20%C3%A0%20lots.md) | Règlement concernant les loteries et le commerce professionnel des valeurs à lots |  | 2002-08-14 | 2002-08-14 |
+| [933.515](933.515%20Convention%20intercantonale%20sur%20la%20surveillance%2C%20l%E2%80%99autorisation%20et%20la%20r%C3%A9partition%20du%20b%C3%A9n%C3%A9fice%E2%80%A6%20%28CJA%29.md) | Convention intercantonale sur la surveillance, l’autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l’ensemble de la Suisse | CJA | 2006-01-11 | 2006-01-11 |
 | [933.52](933.52%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20de%20hasard%20et%20les%20maisons%20de%20jeu%20%28LILJAr%29.md) | Loi d'introduction de la loi fédérale sur les jeux de hasard et les maisons de jeu | LILJAr | 2000-12-20 | 2000-12-20 |
