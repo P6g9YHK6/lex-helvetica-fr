@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [152.511.20](152.511.20%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27indemnit%C3%A9%20kilom%C3%A9trique%20vers%C3%A9e%20aux%20titulaires%20de%20fonctions%20publiques.md) | Arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de fonctions publiques |  | 2004-01-01 | 2004-01-01 |
 | [152.511.3](152.511.3%20R%C3%A8glement%20concernant%20les%20conditions%20de%20travail%20du%20personnel%20du%20garage%20de%20l%27Etat%2C%20du%20personnel%E2%80%A6.md) | Règlement concernant les conditions de travail du personnel du garage de l'Etat, du personnel du garage du centre d'entretien routier N 5 et des cantonniers de l'Etat |  | 1997-01-01 | 1997-01-01 |
 | [152.511.4](152.511.4%20R%C3%A8glement%20relatif%20aux%20obligations%20attach%C3%A9es%20%C3%A0%20certaines%20fonctions%20de%20l%27administration%20cantonale.md) | Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale |  | 2004-07-01 | 2004-07-01 |
+| [152.511.40](152.511.40%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27assermentation%20des%20agentes%20et%20agents%20de%20d%C3%A9tention%2C%20ainsi%20qu%27au%20personnel%E2%80%A6.md) | Arrêté relatif à l'assermentation des agentes et agents de détention, ainsi qu'au personnel administratif des établissements et du service pénitentiaires |  | 2006-01-23 | 2006-01-23 |
 | [152.512](152.512%20R%C3%A8glement%20des%20fonctionnaires%20%28RDF%29.md) | Règlement des fonctionnaires | RDF | 2005-01-01 | 2005-01-01 |
 | [152.512.01](152.512.01%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20r%C3%A8glement%20des%20fonctionnaires.md) | Arrêté complétant le règlement des fonctionnaires |  | 1998-01-01 | 1998-01-01 |
 | [152.512.02](152.512.02%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20r%C3%A8glement%20des%20fonctionnaires.md) | Arrêté complétant le règlement des fonctionnaires |  | 1998-07-01 | 1998-07-01 |
