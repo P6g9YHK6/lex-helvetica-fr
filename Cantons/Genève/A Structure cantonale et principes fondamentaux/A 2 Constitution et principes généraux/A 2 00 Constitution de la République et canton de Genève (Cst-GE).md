@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2005-06-02"
+version_date: "2006-01-26"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -117,7 +117,7 @@ Définition et conditions 1 Le mandat d'amener est l'acte par lequel un magistra
 
 - a) le procureur général;
 - b) le juge d'instruction;
-- c) le conseiller d'Etat chargé du département de justice, police et sécurité;
+- c) le conseiller d'Etat chargé du département des institutions;
 - d) le chef de la police et les officiers de police désignés par la loi.
 
 2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d'amener.
@@ -307,7 +307,7 @@ Le corps électoral, agissant collectivement, forme le Conseil général; il ne 
 
 ### Art. 47 Compétences <a id="art-47"></a>
 
-1 Le Conseil général nomme directement le pouvoir exécutif. 2 Il vote sur tous les changements et additions à la constitution, ainsi que sur les changements à la constitution fédérale.
+1 Le Conseil général élit directement le pouvoir législatif, le pouvoir exécutif, le pouvoir judiciaire et la Cour des comptes. (114) 2 Il vote sur tous les changements et additions à la constitution, ainsi que sur les changements à la constitution fédérale.
 
 ### Art. 48 Votations et élections <a id="art-48"></a>
 
@@ -315,7 +315,7 @@ Le corps électoral, agissant collectivement, forme le Conseil général; il ne 
 
 ### Art. 49(56) Entrée en fonctions <a id="art-49"></a>
 
-1 Les députés au Grand Conseil, les membres du Conseil d'Etat, les magistrats du pouvoir judiciaire, les conseillers municipaux et les magistrats communaux entrent en fonctions après avoir prêté serment. La prestation de serment a lieu au plus tard dans les 30 jours qui suivent la date de leur élection, sauf en cas d'impossibilité justifiée. Elections complémentaires 2 Les élections complémentaires doivent avoir lieu dans le plus bref délai. Votations 3 Les votations cantonales et communales doivent avoir lieu dans le plus bref délai, mais au plus tard dans celui d'un an :
+1 Les députés au Grand Conseil, les membres du Conseil d'Etat, les magistrats du pouvoir judiciaire, les magistrats de la Cour des comptes, les conseillers municipaux et les magistrats communaux entrent en fonctions après avoir prêté serment. La prestation de serment a lieu au plus tard dans les 30 jours qui suivent la date de leur élection, sauf en cas d'impossibilité justifiée.(114) Elections complémentaires 2 Les élections complémentaires doivent avoir lieu dans le plus bref délai. Votations 3 Les votations cantonales et communales doivent avoir lieu dans le plus bref délai, mais au plus tard dans celui d'un an :
 
 - a) après l'adoption d'une loi constitutionnelle par le Grand Conseil;
 - b) après le refus d'une initiative sans contreprojet ou l'adoption d'un contreprojet pour autant que l'initiative ne soit pas retirée;
@@ -324,7 +324,7 @@ Le corps électoral, agissant collectivement, forme le Conseil général; il ne 
 
 ### Art. 50(56) Candidats élus <a id="art-50"></a>
 
-1 Dans toutes les élections à système majoritaire, sont élus les candidats qui ont obtenu la majorité relative des suffrages, pourvu que cette majorité ne soit pas inférieure au tiers des bulletins valables. 2 Si un second tour de scrutin est nécessaire pour compléter l'élection, il a lieu à la majorité relative. 3 En cas d'égalité de suffrages, le candidat le plus âgé est élu. S'il y a égalité de suffrages entre candidats du même âge, c'est le sort qui décide. Election tacite 4 Si, dans une élection complémentaire, le nombre des candidats est égal à celui des sièges à pourvoir, le Conseil d'Etat proclame tous les candidats élus sans scrutin. 5 Lors des élections générales des magistrats du pouvoir judiciaire ou des tribunaux de prud'hommes, si le nombre de candidats inscrits pour une juridiction ou dans une catégorie d'un groupe ne dépasse pas celui des sièges à pourvoir, le Conseil d'Etat proclame tous ces candidats élus sans scrutin.(63)
+1 Dans toutes les élections à système majoritaire, sont élus les candidats qui ont obtenu la majorité relative des suffrages, pourvu que cette majorité ne soit pas inférieure au tiers des bulletins valables. 2 Si un second tour de scrutin est nécessaire pour compléter l'élection, il a lieu à la majorité relative. 3 En cas d'égalité de suffrages, le candidat le plus âgé est élu. S'il y a égalité de suffrages entre candidats du même âge, c'est le sort qui décide. Election tacite 4 Si, dans une élection complémentaire, le nombre des candidats est égal à celui des sièges à pourvoir, le Conseil d'Etat proclame tous les candidats élus sans scrutin. 5 Lors des élections générales des magistrats du pouvoir judiciaire ou des tribunaux de prud'hommes, si le nombre de candidats inscrits pour une juridiction ou dans une catégorie d'un groupe ne dépasse pas celui des sièges à pourvoir, le Conseil d'Etat proclame tous ces candidats élus sans scrutin.(63) 6 Lors de l'élection de la Cour des comptes, si le nombre des candidats inscrits ne dépasse pas celui des magistrats à élire, l'élection est tacite. Le Conseil d'Etat proclame tous ces candidats élus sans scrutin. En cas de vacance dans l'intervalle de la prochaine élection, il est procédé dans les trois mois à une élection partielle.(114)
 
 ### Art. 51 Election des députés au Conseil des Etats <a id="art-51"></a>
 
@@ -515,7 +515,8 @@ Sont éligibles tous les citoyens laïques jouissant de leurs droits électoraux
 - b) de collaborateur de l'entourage immédiat des conseillers d'Etat et du chancelier d'Etat;
 - c) de collaborateur du service du Grand Conseil;
 - d) de cadre supérieur de la fonction publique;
-- e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes.
+- e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes;
+- f) de magistrat de la Cour des comptes. (114)
 
 2 Les personnes concernées par l'alinéa 1 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
 
@@ -586,7 +587,9 @@ Le Grand Conseil s'assemble sur le territoire de la République.
 
 - a) soit après consultation du bureau;
 - b) soit sur la demande écrite de 30 députés;
-- c) soit sur la demande du Conseil d'Etat. (89) 2 Dans les séances extraordinaires, le Grand Conseil ne peut s'occuper que des objets pour lesquels il a été convoqué.
+- c) soit sur la demande du Conseil d'Etat. (89)
+
+2 Dans les séances extraordinaires, le Grand Conseil ne peut s'occuper que des objets pour lesquels il a été convoqué.
 
 #### Art. 87(102) Bureau <a id="art-87"></a>
 
@@ -835,7 +838,13 @@ La juridiction des prud'hommes (juridiction du travail) est compétente dans la 
 
 1 La loi fixe le nombre de groupes professionnels représentés dans la juridiction des prud'hommes ainsi que le nombre de juges prud'hommes émanant de chaque groupe professionnel. 2 Les juges prud'hommes sont élus pour une durée de six ans par le Grand Conseil, en nombre égal de prud'hommes employeurs et de prud'hommes salariés pour chaque groupe professionnel. Ils sont immédiatement rééligibles. 3 Pour être élu, un juge prud'homme doit recueillir les deux tiers des voix exprimées. A défaut, les postes non repourvus font l'objet d'une élection par les employeurs et les salariés de chaque groupe professionnel, qui élisent séparément leurs prud'hommes, l'élection se faisant au scrutin de liste à la majorité relative. 4 Les élections sont tacites s'il n'y a pas plus de candidats que de postes à repourvoir. 5 Sont électeurs et éligibles les employeurs et les salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le canton. Sont également éligibles les employeurs et les salariés étrangers ayant exercé pendant 10 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton. 6 La loi règle les modalités d'élection ainsi que les conditions à remplir pour être élu comme juge employeur ou salarié. Elle fixe également l'organisation de la juridiction des prud'hommes (juridiction du travail).
 
-#### [Art. 141, 142, 143](107) <a id="art-141"></a> <a id="art-142"></a> <a id="art-143"></a>
+#### Titre IXA(114) Cour des comptes
+
+##### Art. 141(114) Cour des comptes <a id="art-141"></a>
+
+1 Un contrôle indépendant et autonome de l'administration cantonale, des institutions cantonales de droit public et des organismes subventionnés est confié à une Cour des comptes. Les contrôles qu'elle opère relèvent du libre choix de la Cour et font l'objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au Conseil d'Etat, au Grand Conseil ainsi qu'à l'entité contrôlée. 2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire. 3 Sont éligibles à la Cour des comptes les électeurs laïques, jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d'éligibilité sont fixées dans la loi. 4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté serment devant le Grand Conseil. 5 La Cour des comptes établit chaque année son budget de fonctionnement, inscrit au budget de l'Etat dans une rubrique spécifique à cet effet, ainsi que ses comptes et un rapport de gestion qui sont soumis à l'approbation du Grand Conseil. 6 Le Grand Conseil exerce la haute surveillance de la Cour des comptes. 7 La loi fixe les compétences et le nombre des membres de la Cour des comptes, qui est composée d'au moins trois magistrats à plein temps et d'au moins un suppléant. Elle règle l'exécution du présent article.
+
+#### [Art. 142, 143](107) <a id="art-142"></a> <a id="art-143"></a>
 
 ## Titre X Organisation des communes
 
@@ -1159,11 +1168,11 @@ L'abrogation de l'article 156, alinéa 2, n'entre en vigueur qu'au moment où la
 
 Modifications et commentaires :
 
-### Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes. L’adoption, la modification et l’abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
+### Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes. L'adoption, la modification et l'abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
 
-| a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile | 21.03.1849 | 27.04.1849 |
+| a. n. : LC sur la liberté individuelle et sur l'inviolabilité du domicile | 21.03.1849 | 27.04.1849 |
 |---|---|---|
-| 1. n. : LC pour la création d’un hospice général; | 26.08.1868 | 28.09.1868 |
+| 1. n. : LC pour la création d'un hospice général; | 26.08.1868 | 28.09.1868 |
 
 a. : 10, 128-129, 131-132, 134, 145-148, 150-151
 
@@ -1179,96 +1188,96 @@ a. : 130, 133
 | 6. n.t. : 114-123, 126; a. : 124-125, 127 | 25.03.1874 | 27.04.1874 |
 | 7. n. : 30bis; a. : 28 | 26.04.1879 | 26.05.1879 |
 | b. n. : LC sur le référendum facultatif en matière cantonale | 26.04.1879 | 26.05.1879 |
-| c. n. : LC instituant des conseils de prud’hommes | 04.10.1882 | 30.10.1882 |
+| c. n. : LC instituant des conseils de prud'hommes | 04.10.1882 | 30.10.1882 |
 | 8. n.t. : 32-33 | 07.10.1882 | 30.10.1882 |
 | 9. n.t. : 27, 30, 30bis | 28.08.1886 | 27.09.1886 |
-| d. n.t. : 4-5 LC pour la création d’un hospice général | 06.11.1886 | 30.11.1886 |
-| e. n.t. : 1 LC instituant des conseils de prud’hommes | 24.10.1888 | 26.11.1888 |
-| 10. n. : LC sur le droit d’initiative en matière cantonale; | 06.06.1891 | 07.07.1891 |
+| d. n.t. : 4-5 LC pour la création d'un hospice général | 06.11.1886 | 30.11.1886 |
+| e. n.t. : 1 LC instituant des conseils de prud'hommes | 24.10.1888 | 26.11.1888 |
+| 10. n. : LC sur le droit d'initiative en matière cantonale; | 06.06.1891 | 07.07.1891 |
 
 a. : 49, 81
 
 | 11. n.t. : 39, 45, 66, 68 | 06.06.1891 | 07.07.1891 |
 |---|---|---|
-| 12. n. : LC concernant l’élection des députés au Grand Conseil | 06.07.1892 | 08.08.1892 |
+| 12. n. : LC concernant l'élection des députés au Grand Conseil | 06.07.1892 | 08.08.1892 |
 
 a. : 37-38
 
 | 13. n.t. : 117 | 06.07.1892 | 08.08.1892 |
 |---|---|---|
-| f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 17.06.1893 | 17.07.1893 |
+| f. n. : LC pour l'élection, par le peuple, des députés au Conseil des Etats | 17.06.1893 | 17.07.1893 |
 | g. n. : LC introduisant le référendum facultatif dans le domaine municipal | 12.01.1895 | 05.02.1895 |
 | 14. n.t. : 46 | 12.01.1895 | 05.02.1895 |
-| h. n. : LC modifiant l’organisation de l’assistance publique | 29.10.1898 | 28.11.1898 |
-| i. n. : LC concernant l’initiative populaire sur les incompatibilités | 12.03.1901 | 01.04.1901 |
+| h. n. : LC modifiant l'organisation de l'assistance publique | 29.10.1898 | 28.11.1898 |
+| i. n. : LC concernant l'initiative populaire sur les incompatibilités | 12.03.1901 | 01.04.1901 |
 | 15. n.t. : 19 | 21.09.1901 | 13.10.1901 |
 | 16. n.t. : 117, 123 | 21.09.1901 | 13.10.1901 |
 | 17. n.t. : 99 | 29.10.1904 | 28.11.1904 |
 | j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale | 18.02.1905 | 21.03.1905 |
 | 18. n.t. : 18-20 | 17.05.1905 | 01.01.1906 |
-| 19. n.t. : LC sur le droit d’initiative en matière cantonale | 17.05.1905 | 07.10.1905 |
+| 19. n.t. : LC sur le droit d'initiative en matière cantonale | 17.05.1905 | 07.10.1905 |
 | 20. n.t. : 27, 66 | 17.05.1905 | 07.10.1905 |
 | 21. n. : LC supprimant le budget des cultes; | 15.06.1907 | 01.01.1909 |
 
-a. : titre X (114-134), 138; a. : 2-3 LC pour la création d’un hospice général; a. : LC sur le culte catholique
+a. : titre X (114-134), 138; a. : 2-3 LC pour la création d'un hospice général; a. : LC sur le culte catholique
 
 | 22. n.t. : 152 | 27.10.1909 | 04.01.1910 |
 |---|---|---|
 | 23. n.t. : 80 | 27.10.1909 | 04.01.1910 |
 | 24. n.t. : 96/1, 101 | 26.01.1910 | 26.07.1910 |
-| k. n.t. : 4 LC instituant des conseils de prud’hommes | 26.01.1910 | 26.07.1910 |
+| k. n.t. : 4 LC instituant des conseils de prud'hommes | 26.01.1910 | 26.07.1910 |
 | 25. n.t. : 104 | 16.03.1912 | 09.07.1912 |
-| l. n.t. : LC concernant l’élection des députés au Grand Conseil | 16.10.1912 | 11.11.1912 |
-| m. n.t. : 4 LC instituant des conseils de prud’hommes | 26.07.1914 | 28.07.1914 |
-| n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire | 05.02.1916 | 15.03.1916 |
+| l. n.t. : LC concernant l'élection des députés au Grand Conseil | 16.10.1912 | 11.11.1912 |
+| m. n.t. : 4 LC instituant des conseils de prud'hommes | 26.07.1914 | 28.07.1914 |
+| n. n. : LC prorogeant les fonctions des magistrats de l'ordre judiciaire | 05.02.1916 | 15.03.1916 |
 | 26. n.t. : 109-110, 112 | 24.02.1917 | 28.03.1917 |
-| o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 13.09.1919 | 15.10.1919 |
+| o. n.t. : LC pour l'élection, par le peuple, des députés au Conseil des Etats | 13.09.1919 | 15.10.1919 |
 | 27. n.t. : 39, 45 | 13.09.1919 | 15.10.1919 |
 | 28. n.t. : 104 | 25.02.1922 | 27.03.1922 |
-| 29. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil; | 13.03.1926 | 12.04.1926 |
+| 29. n. : LC décrétant l'incompatibilité des fonctions de conseillers d'Etat et de celles de magistrats de l'ordre judiciaire avec le mandat de député au Grand Conseil; | 13.03.1926 | 12.04.1926 |
 
 a. : 69
 
-| 30. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat; | 20.03.1926 | 12.04.1926 |
+| 30. n. : LC concernant l'époque de l'élection ordinaire des membres du Grand Conseil et du Conseil d'Etat; | 20.03.1926 | 12.04.1926 |
 |---|---|---|
 
 a. : 45, 68
 
 | 31. n.t. : 108, 110 | 20.03.1926 | 12.04.1926 |
 |---|---|---|
-| p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile | 09.03.1927 | 25.04.1927 |
+| p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l'inviolabilité du domicile | 09.03.1927 | 25.04.1927 |
 | q. n. : LC sur le référendum obligatoire en matière financière | 09.03.1927 | 25.04.1927 |
 | 32. n.t. : 108, 110 | 26.03.1927 | 25.04.1927 |
 | 33. n. : 27bis; | 22.09.1928 | 29.10.1928 |
 
-a. : 75/2, 109/4, 152; a. : 4 LC sur le référendum facultatif en matière cantonale; a. : 5 LC sur le droit d’initiative en matière cantonale; a. : 4 LC sur le référendum facultatif dans le domaine municipal
+a. : 75/2, 109/4, 152; a. : 4 LC sur le référendum facultatif en matière cantonale; a. : 5 LC sur le droit d'initiative en matière cantonale; a. : 4 LC sur le référendum facultatif dans le domaine municipal
 
 | 34. n.t. : titre IX (102-120); | 22.03.1930 | 20.05.1930 |
 |---|---|---|
 
-n.t. : 7 LC modifiant l’organisation de l’assistance publique; n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
+n.t. : 7 LC modifiant l'organisation de l'assistance publique; n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
 
-| r. n.t. : 4 LC instituant des conseils de prud’hommes | 22.03.1930 | 20.05.1930 |
+| r. n.t. : 4 LC instituant des conseils de prud'hommes | 22.03.1930 | 20.05.1930 |
 |---|---|---|
 | s. n.t. : LC sur le référendum obligatoire en matière financière | 21.02.1931 | 16.03.1931 |
 | 35. n.t. : 106 | 28.02.1931 | 16.03.1931 |
-| t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 09.05.1931 | 15.06.1931 |
-| 36. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; | 01.07.1933 | 11.10.1933 |
+| t. n.t. : LC pour l'élection, par le peuple, des députés au Conseil des Etats | 09.05.1931 | 15.06.1931 |
+| 36. n. : LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat; | 01.07.1933 | 11.10.1933 |
 
 a. : 31-38
 
 | 37. n. : 97bis | 19.01.1935 | 18.04.1935 |
 |---|---|---|
 | 38. n. : 98/3 | 19.10.1935 | 05.07.1936 |
-| u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile | 01.02.1936 | 05.07.1936 |
+| u. n.t. : 19/3 LC sur la liberté individuelle et sur l'inviolabilité du domicile | 01.02.1936 | 05.07.1936 |
 | v. n.t. : 1, 4 LC sur le référendum facultatif cantonal; | 14.03.1936 | 30.06.1937 |
 
-n.t. : 2 LC sur le droit d’initiative
+n.t. : 2 LC sur le droit d'initiative
 
 | 39. n. : 61bis-61quinto | 01.07.1936 | 30.06.1937 |
 |---|---|---|
 | 40. n. : 14bis, 23/4 | 07.04.1937 | 30.06.1937 |
-| w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat | 16.12.1938 | 24.05.1939 |
+| w. n.t. : 2 LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat | 16.12.1938 | 24.05.1939 |
 | 41. n. : 99bis; n.t. : 85 | 27.06.1942 | 30.11.1942 |
 | 42. a. : 14bis, 23/4 | 29.12.1945 | 22.02.1946 |
 | 43. n.t. : 120/2 | 22.03.1947 | 20.07.1947 |
@@ -1276,11 +1285,11 @@ n.t. : 2 LC sur le droit d’initiative
 | 45. n.t. : 27 | 09.04.1949 |  |
 | x. n.t. : 4 LC sur le référendum facultatif cantonal; | 10.09.1949 |  |
 | n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal |  |  |
-| 46. n.t. : 29 | 15.10.1949 03.05.1952 | 20.07.1952 |
-| 47. n. : (d. : 96/2 96/3) 96/2 |  |  |
-| y. n. : 1/2 LC instituant des conseils de prud’hommes | 17.03.1956 | 25.05.1956 |
+| 46. n.t. : 29 | 15.10.1949 |  |
+| 47. n. : (d. : 96/296/3) 96/2 | 03.05.1952 | 20.07.1952 |
+| y. n. : 1/2 LC instituant des conseils de prud'hommes | 17.03.1956 | 25.05.1956 |
 | 48. n.t. : 58 | 07.07.1956 | 06.03.1957 |
-| 49. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; | 25.01.1957 | 01.11.1957 |
+| 49. a. : LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat; | 25.01.1957 | 01.11.1957 |
 | n. : 31, 68; |  |  |
 | n.t. : 39, 66 |  |  |
 | 50. n.t. : 106, 115; a. : 114 | 27.06.1958 | 07.11.1958 |
@@ -1302,10 +1311,10 @@ n.t. : 2 LC sur le droit d’initiative
 | 61. n.t. : 72 | 20.10.1967 | 31.12.1968 |
 | 62. n. : 85A; n.t. : 85 | 15.11.1968 | 21.05.1970 |
 | 63. n.t. : 50/5 | 20.06.1969 | 21.05.1970 |
-| 64. n.t. : 85A, 86 | 09.10.1969 27.02.1970 | 21.05.1970 21.05.1970 |
-| 65. n. : (d. : 131/2 131/4) 131/2-3 |  |  |
-| 66. n.t. : 159/1 phr. 1, 159/3 | 19.12.1970 23.02.1973 | 20.02.1971 06.10.1973 |
-| 67. n. : (d. : 40/e-f 40/f-g) 40/e; n.t. : 40/d |  |  |
+| 64. n.t. : 85A, 86 | 09.10.1969 | 21.05.1970 |
+| 65. n. : (d. : 131/2131/4) 131/2-3 | 27.02.1970 | 21.05.1970 |
+| 66. n.t. : 159/1 phr. 1, 159/3 | 19.12.1970 | 20.02.1971 |
+| 67. n. : (d. : 40/e-f40/f-g) 40/e; n.t. : 40/d | 23.02.1973 | 06.10.1973 |
 | 68. n. : titre XA (158, 158A-158C, 159-160) | 22.06.1973 | 27.09.1973 |
 | 69. n. : 178A | 19.05.1974 | 01.06.1974 |
 | 70. n. : 155/4-9; n.t. : 155/3 | 25.04.1974 28.06.1974 | 17.06.1975 |
@@ -1332,8 +1341,8 @@ n.t. : 2 LC sur le droit d’initiative
 | 87. n. : 80A | 10.03.1985 | 28.03.1985 |
 | 88. n.t. : 40/b, 40/d-e | 12.09.1985 | 22.02.1986 |
 | 89. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1 | 13.09.1985 | 08.03.1986 |
-| 90. n. : titre XD, 160C | 07.12.1986 18.09.1987 | 25.12.1986 24.12.1987 |
-| 91. n. : (d. : 2A 2B) 2A |  |  |
+| 90. n. : titre XD, 160C | 07.12.1986 | 25.12.1986 |
+| 91. n. : (d. : 2A2B) 2A | 18.09.1987 | 24.12.1987 |
 | 92. n. : 10A | 11.05.1989 | 07.03.1992 |
 | 93. n.t. : 133, 136 | 03.05.1991 | 25.01.1992 |
 | 94. n.t. : 40 | 13.03.1992 | 17.10.1992 |
@@ -1363,5 +1372,5 @@ n.t. : 2 LC sur le droit d’initiative
 | n.t. : titre XB |  |  |
 | z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal fédéral du 26.01.01 | — | — |
 | 113. n. : 42 | 24.04.2005 | 02.06.2005 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 114. n. : 50/6, titre IXA, 141; | 27.11.2005 | 26.01.2006 |
+| n.t. : 47/1, 49/1, 74/1 |  |  |
