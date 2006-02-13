@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [K 2 05](K%202%2005%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20m%C3%A9dicaux%20%28LEPM%29.md) | Loi sur les établissements publics médicaux | LEPM | 2006-02-14 | 2006-02-14 |
 | [K 2 05.04](K%202%2005.04%20R%C3%A8glement%20concernant%20l%27admission%20des%20malades%20dans%20les%20%C3%A9tablissements%20publics%20m%C3%A9dicaux%20%28RAMEPM%29.md) | Règlement concernant l'admission des malades dans les établissements publics médicaux | RAMEPM | 1994-01-01 | 1994-01-01 |
 | [K 2 05.08](K%202%2005.08%20R%C3%A8glement%20concernant%20l%27%C3%A9lection%20de%20la%20commission%20de%20surveillance%20des%20activit%C3%A9s%20m%C3%A9dicales.md) | Règlement concernant l'élection de la commission de surveillance des activités médicales |  | 1995-03-09 | 1995-03-09 |
 | [K 2 05.12](K%202%2005.12%20R%C3%A8glement%20relatif%20%C3%A0%20la%20commission%20de%20surveillance%20des%20activit%C3%A9s%20m%C3%A9dicales.md) | Règlement relatif à la commission de surveillance des activités médicales |  | 2001-09-01 | 2001-09-01 |
