@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [152.100.0](152.100.0%20Arr%C3%AAt%C3%A9%20fixant%20les%20attributions%20et%20l%27organisation%20des%20d%C3%A9partements%20et%20de%20la%20chancellerie%20d%27Etat.md) | Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat |  | 2006-01-01 | 2006-01-01 |
 | [152.100.00](152.100.00%20R%C3%A8glement%20protocolaire%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel.md) | Règlement protocolaire de la République et Canton de Neuchâtel |  | 2003-07-07 | 2003-07-07 |
 | [152.100.001](152.100.001%20R%C3%A8glement%20sur%20l%27organisation%20du%20Conseil%20d%27Etat.md) | Règlement sur l'organisation du Conseil d'Etat |  | 2005-03-16 | 2005-03-16 |
+| [152.100.01](152.100.01%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20la%20s%C3%A9curit%C3%A9%2C%20de%20la%20digitalisation%20et%20de%20la%20culture%20%28RO-DSDC%29.md) | Règlement d’organisation du Département de la sécurité, de la digitalisation et de la culture | RO-DSDC | 2006-02-20 | 2006-02-20 |
 | [152.100.010](152.100.010%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20justice%2C%20de%20la%20s%C3%A9curit%C3%A9%20et%20des%20finances%20comme%20autorit%C3%A9%E2%80%A6.md) | Arrêté instituant le Département de la justice, de la sécurité et des finances comme autorité cantonale de surveillance du contrôle des habitants |  | 2005-05-31 | 2005-05-31 |
 | [152.100.011](152.100.011%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20justice%2C%20de%20la%20s%C3%A9curit%C3%A9%20et%20des%20finances%20comme%20autorit%C3%A9%E2%80%A6.md) | Arrêté instituant le Département de la justice, de la sécurité et des finances comme autorité cantonale de surveillance de l'état civil |  | 2005-05-31 | 2005-05-31 |
 | [152.100.03](152.100.03%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20du%20d%C3%A9veloppement%20territorial%20et%20de%20l%E2%80%99environnement%20%28RO-DDTE%29.md) | Règlement d’organisation du Département du développement territorial et de l’environnement | RO-DDTE | 1995-01-01 | 1995-01-01 |
