@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.142.30](0.142.30%20Convention%20relative%20au%20statut%20des%20r%C3%A9fugi%C3%A9s%20%281951%29.md) | Convention du 28 juillet 1951 relative au statut des réfugiés (avec annexe) |  | 1955-04-21 | 2002-05-03 ([RO 2002 3978](https://fedlex.data.admin.ch/eli/oc/2002/636)) |
+| [0.142.30](0.142.30%20Convention%20relative%20au%20statut%20des%20r%C3%A9fugi%C3%A9s%20%281951%29.md) | Convention du 28 juillet 1951 relative au statut des réfugiés (avec annexe) |  | 1955-04-21 | 2006-02-22 ([RO 2006 1651](https://fedlex.data.admin.ch/eli/oc/2006/256)) |
 | [0.142.301](0.142.301%20Protocole%20relatif%20au%20statut%20des%20r%C3%A9fugi%C3%A9s%20%281967%29.md) | Protocole du 31 janvier 1967 relatif au statut des réfugiés |  | 1968-05-20 | 2002-05-06 ([RO 2002 4078](https://fedlex.data.admin.ch/eli/oc/2002/655)) |
 | [0.142.305](0.142.305%20Accord%20europ%C3%A9en%20sur%20le%20transfert%20de%20la%20responsabilit%C3%A9%20%C3%A0%20l%27%C3%A9gard%20des%20r%C3%A9fugi%C3%A9s%20%281980%29.md) | Accord européen du 16 octobre 1980 sur le transfert de la responsabilité à l'égard des réfugiés (avec annexe) |  | 1986-03-01 | 2002-04-29 ([RO 2002 3984](https://fedlex.data.admin.ch/eli/oc/2002/637)) |
 | [0.142.311](0.142.311%20Arrangement%20relatif%20aux%20marins%20r%C3%A9fugi%C3%A9s%20%281957%29.md) | Arrangement du 23 novembre 1957 relatif aux marins réfugiés |  | 1963-03-12 | 2004-06-30 ([RO 2004 4099](https://fedlex.data.admin.ch/eli/oc/2004/597)) |
