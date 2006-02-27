@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l'administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2003-09-20"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -425,7 +425,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-1 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d'Etat, des services de police municipale et rurale ainsi que de l'exécution des mesures de police administratives prises par le Conseil d'Etat ou le département des institutions. 2 Le maire exerce les fonctions qui lui sont dévolues par le code de procédure pénale, du 29 septembre 1977.
+1 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d'Etat, des services de police municipale et rurale ainsi que de l'exécution des mesures de police administratives prises par le Conseil d'Etat ou le département des institutions.(27) 2 Le maire exerce les fonctions qui lui sont dévolues par le code de procédure pénale, du 29 septembre 1977.
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -675,7 +675,7 @@ Le Conseil d'Etat fixe le délai dans lequel le règlement du conseil municipal 
 
 13.04.1984 01.01.1985
 
-### Lsur l'administration des communes
+### Lsur l’administration des communes
 
 Modifications :
 
@@ -684,8 +684,8 @@ Modifications :
 | 2. n.t. : 54/1 | 24.02.1989 | 22.04.1989 |
 | 3. n.t. : 30/1p, 30/1r | 07.06.1990 | 11.08.1990 |
 | 4. n.t. : 71 | 13.03.1992 | 21.07.1992 |
-| 5. n. : 30/1y, 36A-36G; n.t. : 29/2 | 01.04.1993 | 22.05.1993 |
-| 6. n. : (d. : 77/277/4) 77/2-3; n.t. : 73/1 | 01.04.1993 | 22.05.1993 |
+| 5. n. : 30/1y, 36A-36G; n.t. : 29/2 | 01.04.1993 01.04.1993 | 22.05.1993 22.05.1993 |
+| 6. n. : (d. : 77/2 77/4) 77/2-3; n.t. : 73/1 |  |  |
 | 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2 | 29.04.1993 | 26.06.1993 |
 | 8. n.t. : dénomination du département (48/d, 49/1) | 28.04.1994 | 25.06.1994 |
 | 9. n.t. : 30/1a, 30/1e-f, 30/1k, 30/1m, 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3-4, 75/1, 76, 77/1-2, 77/4 | 14.05.1998 | 11.07.1998 |
@@ -696,21 +696,17 @@ Modifications :
 | 14. n.t. : 28/1-2 | 20.05.1999 | 10.07.1999 |
 | 15. n. : 86A; n.t. : 85-86 | 11.06.1999 | 01.01.2000 |
 | 16. n.t. : 30/1r, 48/w | 28.10.1999 | 01.01.2000 |
-| 17. n. : 65A; n.t. : 65 | 01.12.2000 | 01.09.2001 |
-| 18. n. : 30/2, (d. : 48/w48/x) 48/w; | 22.03.2001 | 19.05.2001 |
-
-n.t. : 48/v
-
+| 17. n. : 65A; n.t. : 65 | 01.12.2000 22.03.2001 | 01.09.2001 19.05.2001 |
+| 18. n. : 30/2, (d. : 48/w 48/x) 48/w; |  |  |
+| n.t. : 48/v |  |  |
 | 19. n.t. : 47/1 | 23.03.2001 | 19.05.2001 |
-|---|---|---|
 | 20. n.t. : 10/2 | 05.04.2001 | 02.06.2003 |
 | 21. n.t. : 30/1k 3° | 06.04.2001 | 02.06.2001 |
-| 22. n. : 30/3, chap. VA, 37A | 28.06.2001 | 15.11.2001 |
-| 23. n. : 10/4, 25/5, (d. : 30/330/4) 30/3, 48/y; | 05.10.2001 | 01.03.2002 |
-
-n.t. : 8/2, 18, 29/2; a. : 27
-
-| 24. n. : 10/5; n.t. : 25 (note), 25/5 | 26.04.2002 | 01.03.2002 |
-|---|---|---|
-| 25. n. : (d. : 30A/230A/3) 30A/2 | 29.11.2002 | 25.01.2003 |
+| 22. n. : 30/3, chap. VA, 37A | 28.06.2001 05.10.2001 | 15.11.2001 01.03.2002 |
+| 23. n. : 10/4, 25/5, (d. : 30/3 30/4) 30/3, 48/y; |  |  |
+| n.t. : 8/2, 18, 29/2; |  |  |
+| a. : 27 |  |  |
+| 24. n. : 10/5; n.t. : 25 (note), 25/5 | 26.04.2002 29.11.2002 | 01.03.2002 25.01.2003 |
+| 25. n. : (d. : 30A/2 30A/3) 30A/2 |  |  |
 | 26. a. : 30/4, chap. VA du titre II, 37A | 02.05.2003 | 20.09.2003 |
+| 27. n.t. : rectification selon 7C/1, B 2 05 (49) | 28.02.2006 | 28.02.2006 |
