@@ -4,13 +4,13 @@ nr: "I 4 53"
 title: "Loi sur l’aide à la propriété individuelle"
 short: "LAPI"
 link: "https://www.lexfind.ch/fe/de/tol/30973"
-version_date: "1997-11-01"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "1997-11-01"
 source_format: "pdf"
 ---
 
-# Loi sur l'aide à la propriété individuelle
+# Loi sur l'aide à la propriété individuelle (LAPI)
 
 Tableau historique
 
@@ -36,7 +36,7 @@ Les aides instituées par la présente loi sont cumulables avec les aides prévu
 
 ### Art. 4 Autorité compétente <a id="art-4"></a>
 
-L'autorité compétente pour l'application de la présente loi est le département des constructions et des technologies de l'information (ci-après : le département).
+L'autorité compétente pour l'application de la présente loi est le département des constructions et des technologies de l'information (1) (ci-après : le département).
 
 ## Chapitre II Conditions relatives aux logements
 
@@ -104,6 +104,9 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 02.05.1997 01.11.1997
 
-## L sur la l'aide à la propriété individuelle
+## L sur la l’aide à la propriété individuelle
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (4) | 28.02.2006 | 28.02.2006 |
+|---|---|---|

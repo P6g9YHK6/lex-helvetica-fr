@@ -4,13 +4,13 @@ nr: "B 6 15"
 title: "Loi sur l’encouragement aux sports"
 short: "LESports"
 link: "https://www.lexfind.ch/fe/de/tol/31688"
-version_date: "1985-01-26"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "1985-01-26"
 source_format: "pdf"
 ---
 
-# Loi sur l'encouragement aux sports
+# Loi sur l'encouragement aux sports (LESports)
 
 Tableau historique
 
@@ -42,7 +42,7 @@ Composition 1 Le Conseil d'Etat nomme, au début de chaque législature, une com
 - c) le maître des sports pour l'enseignement universitaire;
 - d) l'inspecteur de gymnastique pour l'enseignement secondaire;
 - e) l'inspecteur d'éducation physique pour l'enseignement primaire;
-- f) 1 représentant du département des constructions et des technologies de l'information;
+- f) 1 représentant du département du territoire;(1)
 - g) 1 représentant du service des sports de la Ville de Genève;
 - h) 3 représentants des communes;
 - i) 5 représentants des milieux sportifs. 3 La commission est présidée par le chef du département compétent ou par son remplaçant.
@@ -75,6 +75,9 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 13.09.1984 26.01.1985
 
-## L sur l'encouragement aux sports
+## L sur l’encouragement aux sports
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (3) | 28.02.2006 | 28.02.2006 |
+|---|---|---|
