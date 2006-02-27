@@ -4,13 +4,13 @@ nr: "I 4 25"
 title: "Loi destinée à assurer la construction de logements salubres et économiques"
 short: "LCLSE"
 link: "https://www.lexfind.ch/fe/de/tol/31428"
-version_date: "2001-01-01"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Loi(4) destinée à assurer la construction de logements salubres et économiques(3)
+# Loi(4) destinée à assurer la construction de logements salubres et économiques(3) (LCLSE)
 
 Tableau historique
 
@@ -45,7 +45,7 @@ Le GRAND CONSEIL(3) de la République et canton de Genève décrète ce qui suit
 
 ### Art. 7 <a id="art-7"></a>
 
-1 En application de l'article 836 du code civil, de l'article 45 de l'arrêté fédéral du 6 août 1943 concernant l'exécution de l'arrêté qui règle la création des possibilités de travail pendant la crise consécutive à la guerre et des dispositions des ordonnances et arrêtés d'exécution fédéraux et cantonaux, il est accordé aux administrations publiques intéressées une hypothèque légale, en garantie du remboursement des subventions officielles versées par elles. 2 Dès que le montant des subventions a été arrêté, cette hypothèque légale doit être inscrite au registre foncier sur l'immeuble qui bénéficie des subventions, sur la seule réquisition du département des constructions et des technologies de l'information. 3 Elle est prise au profit de l'Etat de Genève seul, pour la totalité des subventions versées par les pouvoirs publics. 4 La créance éventuelle des administrations publiques n'est pas productive d'intérêts tant que les conditions entraînant l'obligation de rembourser ne sont pas réalisées. 5 Dès que ces conditions sont considérées comme réalisées, la créance garantie devient exigible et porte intérêt au taux de 5%. 6 Cette créance devient également exigible en cas d'inscription sur l'immeuble dont il s'agit d'une hypothèque légale d'entrepreneur provisoire ou définitive. 7 Cette hypothèque légale prend rang après les droits de gages garantissant les prêts destinés au financement des constructions nouvelles. 8 Elle profite des cases libres de rang préférable.
+1 En application de l'article 836 du code civil, de l'article 45 de l'arrêté fédéral du 6 août 1943 concernant l'exécution de l'arrêté qui règle la création des possibilités de travail pendant la crise consécutive à la guerre et des dispositions des ordonnances et arrêtés d'exécution fédéraux et cantonaux, il est accordé aux administrations publiques intéressées une hypothèque légale, en garantie du remboursement des subventions officielles versées par elles. 2 Dès que le montant des subventions a été arrêté, cette hypothèque légale doit être inscrite au registre foncier sur l'immeuble qui bénéficie des subventions, sur la seule réquisition du département des constructions et des technologies de l'information.(10) 3 Elle est prise au profit de l'Etat de Genève seul, pour la totalité des subventions versées par les pouvoirs publics. 4 La créance éventuelle des administrations publiques n'est pas productive d'intérêts tant que les conditions entraînant l'obligation de rembourser ne sont pas réalisées. 5 Dès que ces conditions sont considérées comme réalisées, la créance garantie devient exigible et porte intérêt au taux de 5%. 6 Cette créance devient également exigible en cas d'inscription sur l'immeuble dont il s'agit d'une hypothèque légale d'entrepreneur provisoire ou définitive. 7 Cette hypothèque légale prend rang après les droits de gages garantissant les prêts destinés au financement des constructions nouvelles. 8 Elle profite des cases libres de rang préférable.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -59,13 +59,13 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 3 | 16.11.1949 | 21.12.1949 |
 | 3. n. : 3/5; | 15.11.1958 | 01.04.1959 |
-
-n.t. : intitulé de la loi, préambule; a. : 1-2, 6 Création du RSG
-
-| 4. n.t. : «arrêté législatif»«loi» | 25.03.1960 | 06.05.1960 |
-|---|---|---|
-| 5. n. : 5/2, 6 | 05.10.1962 | 16.11.1962 |
-| 6. n. : (d. : 3/4-53/6-7) 3/4-5 | 26.09.1969 | 08.11.1969 |
+| n.t. : intitulé de la loi, préambule; |  |  |
+| a. : 1-2, 6 |  |  |
+| Création du RSG | 25.03.1960 | 06.05.1960 |
+| 4. n.t. : «arrêté législatif» «loi» |  |  |
+| 5. n. : 5/2, 6 | 05.10.1962 26.09.1969 | 16.11.1962 08.11.1969 |
+| 6. n. : (d. : 3/4-5 3/6-7) 3/4-5 |  |  |
 | 7. n.t. : 6/2 | 07.05.1981 | 01.01.1982 |
 | 8. n.t. : dénomination du département (7/2) | 28.04.1994 | 25.06.1994 |
 | 9. n.t. : 4/1 | 22.09.2000 | 01.01.2001 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (7) | 28.02.2006 | 28.02.2006 |
