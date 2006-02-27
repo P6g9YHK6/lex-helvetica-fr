@@ -4,13 +4,13 @@ nr: "E 1 47"
 title: "Loi sur les frais d'abornement en cas de révision cadastrale officielle"
 short: "LFARCO"
 link: "https://www.lexfind.ch/fe/de/tol/31694"
-version_date: "2000-01-01"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur les frais d'abornement en cas de révision cadastrale officielle
+# Loi sur les frais d'abornement en cas de révision cadastrale officielle (LFARCO)
 
 Tableau historique
 
@@ -56,7 +56,7 @@ La radiation de l'inscription de l'annotation appropriée prévue à l'article 5
 
 ### Art. 8 Bordereaux <a id="art-8"></a>
 
-1 Les bordereaux des frais d'abornement sont établis et notifiés aux personnes intéressées par le département du territoire (ci-après : département). 2 La créance de l'Etat est productive d'intérêts aux taux de 5% dès le 31 e jour après la notification du bordereau. (6)
+1 Les bordereaux des frais d'abornement sont établis et notifiés aux personnes intéressées par le département du territoire (7) (ci-après : département). 2 La créance de l'Etat est productive d'intérêts aux taux de 5% dès le 31 e jour après la notification du bordereau. (6)
 
 ## Chapitre II Recouvrement des frais
 
@@ -72,7 +72,7 @@ Conformément aux dispositions générales de la loi sur la procédure administr
 
 #### Art. 11(6) <a id="art-11"></a>
 
-## Chapitre IV Dispositions finales
+## Chapitre IV Dispositions finales et transitoires
 
 ### Art. 12 Clause abrogatoire <a id="art-12"></a>
 
@@ -86,7 +86,7 @@ La présente loi entre en vigueur le 27 octobre 1979.
 
 14.09.1979 27.10.1979
 
-### Lsur les frais d'abornement en cas de révision cadastrale officielle
+### Lsur les frais d’abornement en cas de révision cadastrale officielle
 
 Modifications :
 
@@ -96,4 +96,6 @@ Modifications :
 | 3. n.t. : dénomination du département (8/1) | 25.01.1990 | 24.03.1990 |
 | 4. n.t. : 2°cons. | 11.03.1993 | 08.05.1993 |
 | 5. n.t. : dénomination du département (8/1) | 28.04.1994 | 25.06.1994 |
-| 6. a. : 8/2 (d. : 8/38/2), chap. III, 11 | 11.06.1999 | 01.01.2000 |
+| 11.06.1999 | 01.01.2000 |
+| 6. a. : 8/2 (d. : 8/3 | 8/2), chap. III, 11 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (8) | 28.02.2006 | 28.02.2006 |
