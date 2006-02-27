@@ -4,7 +4,7 @@ nr: "F 2 15"
 title: "Loi d'application de la loi fédérale sur l'asile"
 short: "LaLAsi"
 link: "https://www.lexfind.ch/fe/de/tol/31102"
-version_date: "1994-06-25"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -36,14 +36,14 @@ La police est l'autorité compétente pour prendre les mesures nécessaires à l
 
 ### Art. 4 Commission de préavis <a id="art-4"></a>
 
-1 Il est institué une commission de préavis en matière de requérants d'asile. 2 Elle est chargée de préaviser les recours contre des décisions fédérales de renvoi prononcées par le délégué aux réfugiés, ainsi que les demandes de révision déclarées recevables par le département fédéral de justice et police. 3 Les membres de la commission sont nommés par le Conseil d'Etat pour une période de 4 ans. 4 Le Conseil d'Etat est fondé à lui attribuer d'autres tâches.
+1 Il est institué une commission de préavis en matière de requérants d'asile. 2 Elle est chargée de préaviser les recours contre des décisions fédérales de renvoi prononcées par le délégué aux réfugiés, ainsi que les demandes de révision déclarées recevables par le Département fédéral de justice et police. 3 Les membres de la commission sont nommés par le Conseil d'Etat pour une période de 4 ans. 4 Le Conseil d'Etat est fondé à lui attribuer d'autres tâches.
 
 ### Art. 5 Commission consultative <a id="art-5"></a>
 
 1 Il est institué une commission consultative des problèmes des réfugiés, formée :
 
 - a) de la délégation du Conseil d'Etat aux réfugiés;
-- b) d'un représentant du département de la solidarité et de l'emploi;
+- b) d'un représentant du département de la solidarité et de l'emploi;(4)
 - c) du secrétaire de la délégation du Conseil d'Etat au logement;
 - d) du directeur de l'office cantonal de la population; (2)
 - e) du directeur de l'office cantonal de l'emploi;
@@ -66,7 +66,7 @@ La police est l'autorité compétente pour prendre les mesures nécessaires à l
 
 1 Les requérants d'asile sont, en règle générale, placés dès leur arrivée à Genève dans un centre de premier accueil. 2 Lorsque le processus d'insertion est suffisamment avancé, ils sont, en règle générale, transférés dans un foyer de second accueil. 3 L'Hospice général veille à loger les requérants d'asile dans un centre de premier accueil ou un foyer de second accueil de préférence à un lieu d'hébergement privé, et à privilégier autant que possible les prestations en nature. 4 Les prestations d'assistance sont allouées aux réfugiés selon les principes appliqués aux Confédérés; s'agissant des requérants d'asile, elles sont adaptées à leur situation particulière. 5 La fixation, l'octroi et le remboursement des prestations d'assistance, de même que la procédure de réclamation, sont régis par la loi sur l'assistance publique.
 
-## Chapitre III Dispositions finales
+## Chapitre III Dispositions finales et transitoires
 
 ### Art. 9 Circonstances exceptionnelles <a id="art-9"></a>
 
@@ -92,7 +92,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 18.12.1987 20.02.1988
 
-### L d'application de la loi fédérale sur l'asile
+### L d’application de la loi fédérale sur l’asile
 
 Modifications :
 
@@ -100,3 +100,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 1 (note), 1/1, 3/3, 5/1d | 24.02.1993 | 25.05.1993 |
 | 3. n.t. : dénomination du département (5/1b) | 28.04.1994 | 25.06.1994 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (5) | 28.02.2006 | 28.02.2006 |

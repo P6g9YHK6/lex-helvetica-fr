@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2006-02-14"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -174,7 +174,7 @@ Les dispositions de la loi sur le régime des personnes atteintes d'affections m
 
 ##### Art. 17B(4) Secrétariat <a id="art-17b"></a>
 
-Le secrétariat est assuré par un juriste du département de l'action sociale et de la santé. (18)
+Le secrétariat est assuré par un juriste du département de l'économie et de la santé. (29)
 
 ##### Art. 17C(4) Compétences <a id="art-17c"></a>
 
@@ -211,7 +211,7 @@ Les Hôpitaux universitaires de Genève reçoivent :
 
 1 L'établissement est géré par un conseil d'administration composé de :
 
-- a) le conseiller d'Etat chargé du département compétent, qui le préside;
+- a) le conseiller d'Etat chargé du département compétent;(28)
 - b) 1 membre par parti politique représenté au Grand Conseil, désigné par celui-ci;
 - c) 6 membres désignés par le Conseil d'Etat;
 - d) 2 membres désignés par le Conseil d'Etat, sur proposition : 1° du département de la santé du canton de Vaud, 2° des présidents des Conseils généraux des départements français limitrophes;
@@ -219,7 +219,7 @@ Les Hôpitaux universitaires de Genève reçoivent :
 - f) le président de la Fédération genevoise des caisses-maladie;
 - g) 3 membres élus par le personnel.(19)
 
-2 Les administrateurs visés à l'alinéa 1, lettres a, b et c, doivent être de nationalité suisse. (19) 3 Les administrateurs désignés par le personnel ne sont pas soumis à l'obligation d'être suisses. Ils doivent être choisis au sein du personnel ayant droit de vote, conformément à l'alinéa 5. 4 Ils sont élus au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l'exception de la disposition concernant le cumul. 5 Ont le droit de vote pour élire ces 3 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli sans discontinuer leur période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction. 6 Les délégués du personnel et les médecins-chefs de services perdent leur qualité d'administrateur s'ils cessent leur activité dans les services de l'hôpital.
+2 Le conseil d'Etat désigne le président du conseil d'administration; il le choisit pour la durée de quatre ans parmi les membres de ce conseil. Il peut le reconduire deux fois. Un conseiller d'Etat ne peut occuper ce poste.(28) 3 Les administrateurs visés à l'alinéa 1, lettres a, b et c, doivent être de nationalité suisse. (28) 4 Les administrateurs désignés par le personnel ne sont pas soumis à l'obligation d'être suisses. Ils doivent être choisis au sein du personnel ayant droit de vote, conformément à l'alinéa 5.(28) 5 Ils sont élus au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l'exception de la disposition concernant le cumul.(28) 6 Ont le droit de vote pour élire ces 3 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli sans discontinuer leur période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction.(28) 7 Les délégués du personnel et les médecins-chefs de services perdent leur qualité d'administrateur s'ils cessent leur activité dans les services de l'hôpital. (28)
 
 #### Art. 20A(19) Comité de direction <a id="art-20a"></a>
 

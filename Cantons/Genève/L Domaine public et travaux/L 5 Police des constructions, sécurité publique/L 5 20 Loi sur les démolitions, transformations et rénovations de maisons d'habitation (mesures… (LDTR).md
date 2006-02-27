@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2003-11-29"
+version_date: "2006-02-28"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -59,7 +59,7 @@ Transformation 1 Par transformation, on entend tous les travaux qui ont pour obj
 
 ### Art. 4 Compétence <a id="art-4"></a>
 
-Le département des constructions et des technologies de l'information est l'autorité compétente pour l'application de la présente loi.
+Le département des constructions et des technologies de l'information(9) (ci-après : le département) est l'autorité compétente pour l'application de la présente loi.
 
 ## Chapitre II Démolitions
 
@@ -300,7 +300,7 @@ Les dispositions de la loi sur l'expropriation pour cause d'utilité publique, d
 - c) n'a jamais été loué;
 - d) a fait une fois au moins l'objet d'une autorisation d'aliéner en vertu de la présente loi.
 
-L'autorisation ne porte que sur un appartement à la fois. Une autorisation de vente en bloc peut toutefois être accordée en cas de mise en vente simultanée, pour des motifs d'assainissement financier, de plusieurs appartements à usage d'habitation ayant été mis en propriété par étages et jusqu'alors offerts en location, avec pour condition que l'acquéreur ne peut les revendre que sous la même forme, sous réserve de l'obtention d'une autorisation individualisée au sens du présent alinéa.(5) Relogement du locataire 5 Au cas où l'autorisation est délivrée, celle-ci peut être soumise à certaines conditions concernant le relogement du locataire. 6 (6)
+L'autorisation ne porte que sur un appartement à la fois. Une autorisation de vente en bloc peut toutefois être accordée en cas de mise en vente simultanée, pour des motifs d'assainissement financier, de plusieurs appartements à usage d'habitation ayant été mis en propriété par étages et jusqu'alors offerts en location, avec pour condition que l'acquéreur ne peut les revendre que sous la même forme, sous réserve de l'obtention d'une autorisation individualisée au sens du présent alinéa.(5) Relogement du locataire 5 Au cas où l'autorisation est délivrée, celle-ci peut être soumise à certaines conditions concernant le relogement du locataire.
 
 ## Chapitre VIII Dispositions générales
 
@@ -372,13 +372,14 @@ Le Conseil d'Etat édicte le règlement d'application de la présente loi.
 
 25.01.1996 23.03.1996
 
-### Lsur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi)
+### Lsur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)
 
 Modifications :
 
-| 1. n. : (d. : 17/5-717/6-8) 17/5 | 07.11.1997 | 10.01.1998 |
-|---|---|---|
+07.11.1997 10.01.1998 1. n. : (d. : 17/5-7 17/6-8) 17/5
+
 | 2. n. : 6/3, 8/2 phr. 3, 11/2-3, 15/6, 42A-43A, 50/3; | 25.03.1999 | 16.10.1999 |
+|---|---|---|
 
 n.t. : 3/1d, 3/2, 3/4, 6/2 phr. 1, 8/2 phr. 2, 9/1 phr. 1, 11/1 phr. 1, 12, 16/a, 25/3, 39/3, (ATF du 01.09.2000)
 
@@ -393,3 +394,4 @@ a. : 24/3, 47
 | 6. a. : 39/6 (ATF 128 I 206) | 19.06.2002 | 19.06.2002 |
 | 7. n. : 9/3-5, 11/1 phr. 1 | 02.05.2003 | 28.06.2003 |
 | 8. n.t. : 17/6-7 | 01.10.2003 | 29.11.2003 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (4) | 28.02.2006 | 28.02.2006 |

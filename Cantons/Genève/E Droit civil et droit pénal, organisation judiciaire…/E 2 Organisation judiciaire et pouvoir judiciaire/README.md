@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [E 2 05](E%202%2005%20Loi%20sur%20l%27organisation%20judiciaire%20%28LOJ%29.md) | Loi sur l'organisation judiciaire | LOJ | 2005-07-01 | 2005-11-22 |
 | [E 2 05.04](E%202%2005.04%20R%C3%A8glement%20sur%20l%27assistance%20juridique%20%28RAJ%29.md) | Règlement sur l'assistance juridique | RAJ | 2003-03-01 | 2003-03-01 |
-| [E 2 05.05](E%202%2005.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20sp%C3%A9cifique%20des%20juges%20assesseurs%20du%20Tribunal%20cantonal%E2%80%A6%20%28RFCAS%29.md) | Règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales | RFCAS | 2005-02-03 | 2005-02-03 |
+| [E 2 05.05](E%202%2005.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20sp%C3%A9cifique%20des%20juges%20assesseurs%20du%20Tribunal%20cantonal%E2%80%A6%20%28RFTCAS%29.md) | Règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales | RFTCAS | 2005-02-03 | 2006-02-28 |
 | [E 2 05.06](E%202%2005.06%20R%C3%A8glement%20relatif%20aux%20m%C3%A9diateurs%20p%C3%A9naux%20et%20civils%20%28RM%C3%A9d%29.md) | Règlement relatif aux médiateurs pénaux et civils | RMéd | 2005-01-01 | 2005-01-01 |
 | [E 2 05.07](E%202%2005.07%20Arr%C3%AAt%C3%A9%20approuvant%20le%20tableau%20de%20r%C3%A9partition%20des%20jur%C3%A9s%20des%20tribunaux%20pour%20l%27ann%C3%A9e%202006%20%28RNTAPI%29.md) | Arrêté approuvant le tableau de répartition des jurés des tribunaux pour l'année 2006 | RNTAPI | 2006-01-01 | 2006-01-01 |
 | [E 2 10](E%202%2010%20Loi%20fixant%20le%20nombre%20de%20certains%20magistrats%20du%20pouvoir%20judiciaire.md) | Loi fixant le nombre de certains magistrats du pouvoir judiciaire |  | 2003-05-31 | 2003-05-31 |
