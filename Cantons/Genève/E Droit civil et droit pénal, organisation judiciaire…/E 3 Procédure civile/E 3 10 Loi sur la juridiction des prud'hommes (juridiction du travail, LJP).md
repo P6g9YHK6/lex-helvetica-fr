@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "E 3 10"
-title: "Loi sur la juridiction des prud'hommes (juridiction du travail)"
-short: "LTPH"
+title: "Loi sur la juridiction des prud'hommes(juridiction du travail)"
+short: "LJP"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2005-01-01"
+version_date: "2006-03-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la juridiction des prud'hommes (juridiction du travail)
+# Loi sur la juridiction des prud'hommes (juridiction du travail) (LJP)
 
 Tableau historique
 
@@ -18,7 +18,7 @@ du 25 février 1999
 
 (Entrée en vigueur : 1er mars 2000)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 139 à 143 de la constitution genevoise, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 139 à 143 de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
 
 ## 1re partie Dispositions générales
 
@@ -71,7 +71,7 @@ Avant d'entrer en fonction, les juges prud'hommes prêtent, devant le Conseil d'
 
 #### Art. 6 Réunion constitutive <a id="art-6"></a>
 
-1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département de justice, police et sécurité, une réunion constitutive. Election du président et du vice-président du groupe 2 Un président et un vice-président sont élus au scrutin secret pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers du total des bulletins valables. Si cette majorité n'est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité absolue et le tour suivant à la majorité relative. Election des présidents suppléants du tribunal 3 En cas de surcharge, et si d'autres personnes que le président et le vice-président du groupe sont appelées à présider régulièrement le tribunal, elles sont élues selon le même mode de scrutin. Exigences de formation 4 Le président et le vice-président du groupe, de même que les présidents suppléants, doivent être titulaires d'une licence en droit ou au bénéfice d'une formation spécifique attestée par un brevet dont les modalités sont fixées par règlement. Répartition des fonctions 5 Chaque groupe désigne des juges pour siéger au tribunal de prud'hommes et à la Cour d'appel. Remplacement 6 Les prud'hommes qui n'ont pas une des fonctions déterminées aux articles 5 et 6 siègent en lieu et place de ceux qui en sont empêchés.
+1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département des institutions, (8) une réunion constitutive. Election du président et du vice-président du groupe 2 Un président et un vice-président sont élus au scrutin secret pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers du total des bulletins valables. Si cette majorité n'est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité absolue et le tour suivant à la majorité relative. Election des présidents suppléants du tribunal 3 En cas de surcharge, et si d'autres personnes que le président et le vice-président du groupe sont appelées à présider régulièrement le tribunal, elles sont élues selon le même mode de scrutin. Exigences de formation 4 Le président et le vice-président du groupe, de même que les présidents suppléants, doivent être titulaires d'une licence en droit ou au bénéfice d'une formation spécifique attestée par un brevet dont les modalités sont fixées par règlement. Répartition des fonctions 5 Chaque groupe désigne des juges pour siéger au tribunal de prud'hommes et à la Cour d'appel. Remplacement 6 Les prud'hommes qui n'ont pas une des fonctions déterminées aux articles 5 et 6 siègent en lieu et place de ceux qui en sont empêchés. 7 Un président d'un groupe professionnel peut assurer, à titre exceptionnel, la présidence du tribunal d'un autre groupe professionnel lorsque celui-ci vient à manquer de présidents répondant aux exigences de l'alinéa 4.(7)
 
 #### Art. 7 Nouvelle élection du président et du vice-président de groupe et des présidents suppléants <a id="art-7"></a>
 
@@ -443,13 +443,13 @@ La copie de toute pièce de procédure demandée par les parties peut être soum
 
 Les sommes perçues par le greffe sont versées à la caisse de l'Etat.
 
-## 4e partie Dispositions finales
+## 4e partie Dispositions finales et transitoires
 
 ### Art. 82 Clause abrogatoire <a id="art-82"></a>
 
 La loi sur la juridiction des prud'hommes, du 21 juin 1990 est abrogée.
 
-### Art. 83 Disposition transitoire <a id="art-83"></a>
+### Art. 83 Dispositions transitoires <a id="art-83"></a>
 
 1 Les prud'hommes élus lors des élections générales des 27 et 28 avril 1993 ainsi que lors d'élections complémentaires postérieures exercent leur charge jusqu'à l'entrée en fonction des nouveaux juges élus en vertu de l'article 120, alinéa 1, de la loi sur l'exercice des droits politiques. 2 Les causes pendantes devant les anciens groupes professionnels sont alors chacune attribuées au nouveau groupe compétent. 3 Les conditions de l'article 6, alinéa 4 ne sont pas applicables aux présidents et vice-présidents de groupe, ainsi qu'aux présidents suppléants, élus pour la première législature suivant l'entrée en vigueur de la présente loi.
 
@@ -468,5 +468,5 @@ Modifications :
 | 4. n.t. : 27/1, 60/1 | 30.11.2001 | 26.01.2002 |
 | 5. n.t. : 4 | 22.03.2002 | 18.05.2002 |
 | 6. n. : 11/2 | 28.10.2004 | 01.01.2005 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 7. n. : 6/7 | 20.05.2005 | 01.03.2006 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (6) | 28.02.2006 | 28.02.2006 |
