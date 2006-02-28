@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [720.0](720.0%20Loi%20sur%20les%20constructions%20%28LConstr.%29.md) | Loi sur les constructions | LConstr. | 2006-01-01 | 2006-01-01 |
+| [720.1](720.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20constructions%20%28RELConstr.%29.md) | Règlement d'exécution de la loi sur les constructions | RELConstr. | 2006-03-01 | 2006-03-01 |
 | [720.10](720.10%20Arr%C3%AAt%C3%A9%20dispensant%20les%20communes%20de%20La%20Chaux-de-Fonds%2C%20du%20Locle%20et%20de%20Neuch%C3%A2tel%20de%20l%27obligation%E2%80%A6.md) | Arrêté dispensant les communes de La Chaux-de-Fonds, du Locle et de Neuchâtel de l'obligation de solliciter le préavis des services concernés de l'Etat |  | 1997-11-01 | 1997-11-01 |
 | [720.200](720.200%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20%C3%A0%20la%20ville%20de%20Neuch%C3%A2tel%20diff%C3%A9rentes%20comp%C3%A9tences%20relatives%20%C3%A0%20l%27utilisation%E2%80%A6.md) | Arrêté déléguant à la ville de Neuchâtel différentes compétences relatives à l'utilisation rationnelle de l'énergie dans le bâtiment |  | 2003-01-01 | 2003-01-01 |
 | [720.201](720.201%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20%C3%A0%20la%20ville%20de%20La%20Chaux-de-Fonds%20diff%C3%A9rentes%20comp%C3%A9tences%20relatives%20%C3%A0%20l%27utilisation%E2%80%A6.md) | Arrêté déléguant à la ville de La Chaux-de-Fonds différentes compétences relatives à l'utilisation rationnelle de l'énergie dans le bâtiment |  | 2003-01-01 | 2003-01-01 |
