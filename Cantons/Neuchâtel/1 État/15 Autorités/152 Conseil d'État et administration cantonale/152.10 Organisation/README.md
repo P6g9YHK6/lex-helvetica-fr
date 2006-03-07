@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -12,10 +12,11 @@
 | [152.100.0](152.100.0%20Arr%C3%AAt%C3%A9%20fixant%20les%20attributions%20et%20l%27organisation%20des%20d%C3%A9partements%20et%20de%20la%20chancellerie%20d%27Etat.md) | Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat |  | 2006-01-01 | 2006-01-01 |
 | [152.100.00](152.100.00%20R%C3%A8glement%20protocolaire%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel.md) | Règlement protocolaire de la République et Canton de Neuchâtel |  | 2003-07-07 | 2003-07-07 |
 | [152.100.001](152.100.001%20R%C3%A8glement%20sur%20l%27organisation%20du%20Conseil%20d%27Etat.md) | Règlement sur l'organisation du Conseil d'Etat |  | 2005-03-16 | 2005-03-16 |
+| [152.100.002](152.100.002%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20de%20la%20r%C3%A9forme%20de%20l%27Etat.md) | Arrêté sur l'organisation de la réforme de l'Etat |  | 2006-03-08 | 2006-03-08 |
 | [152.100.01](152.100.01%20R%C3%A8glement%20d%27organisation%20du%20D%C3%A9partement%20de%20la%20justice%2C%20de%20la%20s%C3%A9curit%C3%A9%20et%20des%20finances%20%28RO-DSDC%29.md) | Règlement d'organisation du Département de la justice, de la sécurité et des finances | RO-DSDC | 2006-02-20 | 2006-02-20 |
 | [152.100.010](152.100.010%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20justice%2C%20de%20la%20s%C3%A9curit%C3%A9%20et%20des%20finances%20comme%20autorit%C3%A9%E2%80%A6.md) | Arrêté instituant le Département de la justice, de la sécurité et des finances comme autorité cantonale de surveillance du contrôle des habitants |  | 2005-05-31 | 2005-05-31 |
 | [152.100.011](152.100.011%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20justice%2C%20de%20la%20s%C3%A9curit%C3%A9%20et%20des%20finances%20comme%20autorit%C3%A9%E2%80%A6.md) | Arrêté instituant le Département de la justice, de la sécurité et des finances comme autorité cantonale de surveillance de l'état civil |  | 2005-05-31 | 2005-05-31 |
-| [152.100.03](152.100.03%20R%C3%A8glement%20d%27organisation%20du%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20%28RO-DDTE%29.md) | Règlement d'organisation du Département de la gestion du territoire | RO-DDTE | 1995-01-01 | 1995-01-01 |
+| [152.100.03](152.100.03%20R%C3%A8glement%20d%27organisation%20du%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20%28RO-DDTE%29.md) | Règlement d'organisation du Département de la gestion du territoire | RO-DDTE | 1995-01-01 | 2006-03-08 |
 | [152.100.030](152.100.030%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20comme%20autorit%C3%A9%20cantonale%E2%80%A6.md) | Arrêté instituant le Département de la gestion du territoire comme autorité cantonale de surveillance en matière d'exécution de la législation fédérale sur le droit foncier rural |  | 2005-05-31 | 2005-05-31 |
 | [152.100.031](152.100.031%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20comme%20autorit%C3%A9%20cantonale%E2%80%A6.md) | Arrêté instituant le Département de la gestion du territoire comme autorité cantonale de surveillance du registre foncier |  | 2005-05-31 | 2005-05-31 |
 | [152.100.04](152.100.04%20R%C3%A8glement%20d%27organisation%20du%20D%C3%A9partement%20de%20l%27%C3%A9conomie%20publique%20%28RO-DSJS%29.md) | Règlement d'organisation du Département de l'économie publique | RO-DSJS | 2002-01-01 | 2002-01-01 |
