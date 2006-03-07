@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -31,6 +31,7 @@
 | [0.747.356.11](0.747.356.11%20Protocole%20de%20la%20Convention%20d%27Ath%C3%A8nes%201974%20relative%20au%20transport%20par%20mer%20de%20passagers%20et%20de%20leurs%E2%80%A6%20%281976%29.md) | Protocole du 19 novembre 1976 de la Convention d'Athènes 1974 relative au transport par mer de passagers et de leurs bagages |  | 1989-04-30 | 2004-12-13 ([RO 2005 1309](https://fedlex.data.admin.ch/eli/oc/2005/197)) |
 | [0.747.363.1](0.747.363.1%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20en%20mati%C3%A8re%20d%27abordage%20%28avec%20art.%20add.%29.md) | Convention internationale du 23 septembre 1910 pour l'unification de certaines règles en matière d'abordage (avec art. add.) |  | 1954-08-15 | 2005-10-11 ([RO 2005 4999](https://fedlex.data.admin.ch/eli/oc/2005/685)) |
 | [0.747.363.2](0.747.363.2%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20en%20mati%C3%A8re%20d%27assistance%E2%80%A6%20%281910%29.md) | Convention internationale du 23 septembre 1910 pour l'unification de certaines règles en matière d'assistance et de sauvetage maritimes |  | 1954-08-15 | 2005-03-21 ([RO 2005 2233](https://fedlex.data.admin.ch/eli/oc/2005/374)) |
+| [0.747.363.32](0.747.363.32%20Convention%20internationale%20pour%20la%20Sauvegarde%20de%20la%20Vie%20Humaine%20en%20Mer%2C%201960%20%281960%29.md) | Convention internationale du 17 juin 1960 pour la Sauvegarde de la Vie Humaine en Mer, 1960 |  | 1966-04-12 | 2006-03-08 ([RO 1966 1001](https://fedlex.data.admin.ch/eli/oc/1966/975_1001_993)) |
 | [0.747.363.321](0.747.363.321%20Convention%20sur%20le%20r%C3%A8glement%20international%20de%201972%20pour%20pr%C3%A9venir%E2%80%A6%20%28avec%20r%C3%A8glement%20et%20annexes%29.md) | Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes) |  | 1977-07-15 | 2004-10-28 ([RO 2005 1311](https://fedlex.data.admin.ch/eli/oc/2005/198)) |
 | [0.747.363.33](0.747.363.33%20Convention%20internationale%20pour%20la%20sauvegarde%20de%20la%20vie%20humaine%20en%20mer%20%281974%29.md) | Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer |  | 1982-01-01 | 2004-11-18 ([RO 2005 1313](https://fedlex.data.admin.ch/eli/oc/2005/199)) |
 | [0.747.363.331](0.747.363.331%20Protocole%20de%201978%20relatif%20%C3%A0%20la%20Convention%20internationale%20de%201974%20pour%20la%20sauvegarde%20de%20la%20vie%E2%80%A6%20%281978%29.md) | Protocole de 1978 du 17 février 1978 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer |  | 1982-07-01 | 2004-11-17 ([RO 2005 1315](https://fedlex.data.admin.ch/eli/oc/2005/200)) |
