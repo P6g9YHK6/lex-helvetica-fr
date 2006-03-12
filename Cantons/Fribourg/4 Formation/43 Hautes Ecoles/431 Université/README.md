@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Domaines
 
@@ -17,3 +17,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [431.21](431.21%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20pour%20l%27obtention%20d%27un%20dipl%C3%B4me%20d%27enseignement%20primaire%20donnant%20droit%E2%80%A6.md) | Arrêté fixant les conditions pour l'obtention d'un diplôme d'enseignement primaire donnant droit au libre accès à la formation universitaire |  | 1996-07-01 | 1996-07-01 |
+| [431.62](431.62%20Ordonnance%20concernant%20la%20capacit%C3%A9%20d%E2%80%99accueil%20en%20section%20de%20m%C3%A9decine%20humaine%20et%20dentaire%E2%80%A6.md) | Ordonnance concernant la capacité d’accueil en section de médecine humaine et dentaire et l’introduction du test d’aptitudes aux études de médecine à l’Université de Fribourg pour l’année académique 2006/07 |  | 2006-03-13 | 2006-03-13 |
