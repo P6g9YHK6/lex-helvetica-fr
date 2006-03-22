@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 5 05](L%205%2005%20Loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28LCI%29.md) | Loi sur les constructions et les installations diverses | LCI | 2004-10-26 | 2004-10-26 |
-| [L 5 05.01](L%205%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28RCI%29.md) | Règlement d'application de la loi sur les constructions et les installations diverses | RCI | 2005-08-06 | 2005-08-06 |
+| [L 5 05.01](L%205%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28RCI%29.md) | Règlement d'application de la loi sur les constructions et les installations diverses | RCI | 2005-08-06 | 2006-03-23 |
 | [L 5 05.03](L%205%2005.03%20R%C3%A8glement%20sur%20les%20chantiers%20%28RChant%29.md) | Règlement sur les chantiers | RChant | 2002-09-12 | 2002-09-12 |
 | [L 5 05.06](L%205%2005.06%20R%C3%A8glement%20concernant%20les%20mesures%20en%20faveur%20des%20personnes%20handicap%C3%A9es%20dans%20le%20domaine%E2%80%A6%20%28RMPHC%29.md) | Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction | RMPHC | 1994-01-01 | 2006-02-28 |
 | [L 5 05.08](L%205%2005.08%20R%C3%A8glement%20concernant%20les%20ascenseurs%20et%20monte-charge%20%28RAsc%29.md) | Règlement concernant les ascenseurs et monte-charge | RAsc | 2003-05-08 | 2003-05-08 |
