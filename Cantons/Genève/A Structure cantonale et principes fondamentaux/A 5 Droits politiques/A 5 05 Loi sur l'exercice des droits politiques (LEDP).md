@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l'exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2003-12-30"
+version_date: "2006-03-25"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -33,9 +33,9 @@ Sont électeurs et électrices en matière fédérale et cantonale :
 
 #### Art. 2(9) <a id="art-2"></a>
 
-#### Art. 3(9) En matière communale <a id="art-3"></a>
+#### Art. 3(32) En matière communale <a id="art-3"></a>
 
-1 Sont électeurs et électrices en matière communale les citoyens et citoyennes jouissant de leurs droits politiques qui sont domiciliés dans la commune depuis 3 mois au moins; ce délai d'attente ne s'applique pas aux ressortissants de la commune. 2 Le délai court du jour de l'enregistrement à l'office cantonal de la population (ci-après : office).
+Sont électeurs et électrices en matière communale les citoyens et citoyennes suisses ainsi que les ressortissants étrangers, domiciliés dans la commune et jouissant de leurs droits politiques.
 
 #### Art. 4(9) <a id="art-4"></a>
 
@@ -269,7 +269,7 @@ Les citoyens candidats à une élection ne peuvent exercer la fonction de prési
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l'aide de la force publique. 2 Toute manifestation est interdite à l'intérieur du local de vote, ainsi qu'à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de justice, police et sécurité. (9)
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l'aide de la force publique. 2 Toute manifestation est interdite à l'intérieur du local de vote, ainsi qu'à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département des institutions. (9)
 
 #### [Art. 46, 47](9)
 
@@ -314,7 +314,7 @@ Les électeurs reçoivent, au plus tôt quatre semaines avant le jour de la vota
 
 ##### Art. 53(20) Votations cantonales et communales <a id="art-53"></a>
 
-1 Les électeurs reçoivent de l'Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt quinze jours avant le jour de la votation mais au plus tard dix jours avant cette date : - le bulletin de vote; - les textes soumis à la votation; - des explications qui comportent, s'il y a lieu, un commentaire des autorités d'une part et des auteurs du référendum ou de l'initiative d'autre part. 2 Les délais d'expédition fixés par la loi fédérale sur les droits politiques et figurant à l'article 52 s'appliquent également aux votations cantonales et communales organisées simultanément à un scrutin fédéral. 3 Les électeurs inscrits sur le rôle électoral des Suisses de l'étranger reçoivent de l'Etat pour les votations cantonales, au plus tôt quatre semaines avant le jour de la votation, les bulletins de vote, les textes soumis à la votation et les explications y relatives.
+1 Les électeurs reçoivent de l'Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt quinze jours avant le jour de la votation mais au plus tard dix jours avant cette date : – le bulletin de vote; – les textes soumis à la votation; – des explications qui comportent, s'il y a lieu, un commentaire des autorités d'une part et des auteurs du référendum ou de l'initiative d'autre part. 2 Les délais d'expédition fixés par la loi fédérale sur les droits politiques et figurant à l'article 52 s'appliquent également aux votations cantonales et communales organisées simultanément à un scrutin fédéral. 3 Les électeurs inscrits sur le rôle électoral des Suisses de l'étranger reçoivent de l'Etat pour les votations cantonales, au plus tôt quatre semaines avant le jour de la votation, les bulletins de vote, les textes soumis à la votation et les explications y relatives.
 
 ##### Art. 54(20) Elections <a id="art-54"></a>
 
@@ -748,7 +748,7 @@ Les enveloppes de vote doivent parvenir au service des votations et élections a
 
 ##### Art. 138(17) Publication des résultats <a id="art-138"></a>
 
-Le Conseil d'Etat publie dans la Feuille d'avis officielle les résultats de l'élection. Election complémentaire en cours de législature et fin de la fonction de prud'hommes (17)
+Le Conseil d'Etat publie dans la Feuille d'avis officielle les résultats de l'élection.
 
 ##### Art. 139(17) Election complémentaire en cours de législature <a id="art-139"></a>
 
@@ -761,9 +761,23 @@ Lorsque, dans un groupe professionnel, le nombre de juges s'avère insuffisant, 
 - a) lorsque le titulaire employeur ou salarié : 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l'honneur; 2° est tombé en faillite ou a été l'objet d'un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l'honneur;
 - b) lorsque le titulaire employeur devient salarié ou inversement.
 
-2 Tout prud'homme qui tombe sous le coup des dispositions de l'alinéa 1 est tenu d'en aviser immédiatement le département de justice, police et sécurité. 3 Le greffier des tribunaux de prud'hommes signale d'office et sans délai au département de justice, police et sécurité les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l'intéressé que sa fonction prend fin immédiatement.
+2 Tout prud'homme qui tombe sous le coup des dispositions de l'alinéa 1 est tenu d'en aviser immédiatement le département des institutions. 3 Le greffier des tribunaux de prud'hommes signale d'office et sans délai au département des institutions les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l'intéressé que sa fonction prend fin immédiatement.
 
-##### [Art. 141, 142, 143, 144, 145, 146, 147, 148] (17)
+##### § 7(31) Cour des comptes <a id="art-7-2"></a>
+
+##### Art. 141(31) Mode et date <a id="art-141"></a>
+
+L'élection des membres de la Cour des comptes a lieu conformément à l'article 141 de la constitution genevoise, au cours de la période allant du 15 avril au 31 mai.
+
+##### Art. 142(31) Conditions <a id="art-142"></a>
+
+1 Les candidats qui se présentent pour la première fois à l'une des fonctions proposées doivent justifier qu'ils remplissent les conditions prévues par la loi sur la Cour des comptes. L'article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat à la Cour des comptes. 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d'Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
+
+##### Art. 143(31) Acceptation <a id="art-143"></a>
+
+Les magistrats élus doivent faire connaître au Conseil d'Etat, dans les 8 jours qui suivent la publication des résultats de l'élection, s'ils acceptent les fonctions qui leur sont confiées.
+
+##### [Art. 144, 145, 146, 147, 148] (17)
 
 ### Chapitre III Elections proportionnelles
 
@@ -971,7 +985,7 @@ La dépense occasionnée par la prise en charge prévue à l'article 62, alinéa
 
 15.10.1982 01.07.1983
 
-### Lsur l’exercice des droits politiques
+### Lsur l'exercice des droits politiques
 
 a. approuvée par le Conseil fédéral le 17.03.1993
 
@@ -1034,6 +1048,12 @@ n.t. : 24/4, 54/4, 116
 
 a. : chap. IV du titre II, 178
 
-14.11.2003 30.12.2003 30. n. : 119/3 (d. : 119/3 119/4)
+14.11.2003 30.12.2003 30. n. : (d. : 119/3 119/4) 119/3
+
+| 31. n. : § 7, 141, 142, 143 | 10.06.2005 | 26.01.2006 |
+|---|---|---|
+| 32. n.t. : 3 | 27.01.2006 | 25.03.2006 |
+
+Election complémentaire en cours de législature et fin de la fonction de prud'hommes (17)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
