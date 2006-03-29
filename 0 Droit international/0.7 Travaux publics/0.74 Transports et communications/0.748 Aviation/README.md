@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 152](https://img.shields.io/badge/Actes-152-A3261F)
+![Actes: 153](https://img.shields.io/badge/Actes-153-A3261F)
 
 ## Actes
 
@@ -74,6 +74,7 @@
 | [0.748.127.194.67](0.748.127.194.67%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20Hach%C3%A9mite%20de%20Jordanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%282003%29.md) | Accord du 28 avril 2003 entre le Conseil fédéral suisse et le Gouvernement du Royaume Hachémite de Jordanie relatif au trafic aérien de lignes (avec annexe) |  | 2005-09-18 | 2005-09-18 ([RO 2006 1169](https://fedlex.data.admin.ch/eli/oc/2006/212)) |
 | [0.748.127.194.70](0.748.127.194.70%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kazakhstan%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 5 août 1993 entre le Conseil fédéral suisse et le Gouvernement de la République du Kazakhstan relatif au trafic aérien de lignes (avec annexe) |  | 1997-08-12 | 1997-08-12 ([RO 2001 1584](https://fedlex.data.admin.ch/eli/oc/2001/234)) |
 | [0.748.127.194.72](0.748.127.194.72%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kenya%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%282004%29.md) | Accord du 3 décembre 2004 entre le Conseil fédéral Suisse et le Gouvernement de la République du Kenya relatif au trafic aérien de lignes (avec annexe) |  | 2005-12-23 | 2005-12-23 ([RO 2006 497](https://fedlex.data.admin.ch/eli/oc/2006/73)) |
+| [0.748.127.194.74](0.748.127.194.74%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20kirghize%20relatif%20au%20trafic%20a%C3%A9rien%20%282002%29.md) | Accord du 25 octobre 2002 entre le Conseil fédéral suisse et le Gouvernement de la République kirghize relatif au trafic aérien (avec annexe) |  | 2006-07-03 | 2006-03-30 ([RO 2006 4455](https://fedlex.data.admin.ch/eli/oc/2006/683)) |
 | [0.748.127.194.76](0.748.127.194.76%20Accord%20avec%20le%20Kowe%C3%AFt%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281968%29.md) | Accord du 24 janvier 1968 entre la Suisse et le Koweït relatif aux transports aériens réguliers |  | 1970-08-27 | 1997-09-03 ([RO 2001 1691](https://fedlex.data.admin.ch/eli/oc/2001/263)) |
 | [0.748.127.194.81](0.748.127.194.81%20Accord%20entre%20la%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20Lao%20relatif%E2%80%A6%20%281999%29.md) | Accord du 15 décembre 1999 entre la Conseil fédéral suisse et le Gouvernement de la République populaire Lao relatif au trafic aérien de lignes (avec annexe) |  | 2004-12-27 | 2004-12-27 ([RO 2005 357](https://fedlex.data.admin.ch/eli/oc/2005/47)) |
 | [0.748.127.194.87](0.748.127.194.87%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 21 mai 1993 entre la Confédération suisse et la République de Lettonie relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-16 | 1997-04-16 ([RO 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
