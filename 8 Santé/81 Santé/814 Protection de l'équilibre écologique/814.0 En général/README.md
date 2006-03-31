@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,4 +17,5 @@
 | [814.018.22](814.018.22%20Ordonnance%20sur%20la%20commission%20d%27experts%20pour%20la%20taxe%20d%27incitation%20sur%20les%20COV.md) | Ordonnance du 15 février 2000 sur la commission d'experts pour la taxe d'incitation sur les COV |  | 2000-03-01 | 2000-03-01 ([RO 2000 988](https://fedlex.data.admin.ch/eli/oc/2000/150)) |
 | [814.019](814.019%20Ordonnance%20sur%20la%20taxe%20d%27incitation%20sur%20l%27huile%20de%20chauffage%20extra-l%C3%A9g%C3%A8re%20d%27une%20teneur%20en%20soufre%E2%80%A6%20%28OHEL%29.md) | Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur l'huile de chauffage extra-légère d'une teneur en soufre supérieure à 0,1 pour cent (OHEL) | OHEL | 1998-01-01 | 2004-01-01 ([RO 2003 4063](https://fedlex.data.admin.ch/eli/oc/2003/598)) |
 | [814.020](814.020%20Ordonnance%20sur%20la%20taxe%20d%27incitation%20sur%20l%27essence%20et%20l%27huile%20diesel%20d%27une%20teneur%20en%20soufre%E2%80%A6%20%28OEDS%29.md) | Ordonnance du 15 octobre 2003 sur la taxe d'incitation sur l'essence et l'huile diesel d'une teneur en soufre supérieure à 0,001 % (OEDS) | OEDS | 2004-01-01 | 2004-01-01 ([RO 2003 4065](https://fedlex.data.admin.ch/eli/oc/2003/599)) |
+| [814.031](814.031%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20de%20l%27accord%20bilat%C3%A9ral%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%E2%80%A6.md) | Arrêté fédéral du 17 décembre 2004 portant approbation de l'accord bilatéral entre la Suisse et la Communauté européenne sur la participation de la Suisse à l'Agence européenne pour l'environnement et au réseau EIONET |  | 2006-04-01 | 2006-04-01 ([RO 2006 1109](https://fedlex.data.admin.ch/eli/oc/2006/196)) |
 | [814.076](814.076%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9signation%20des%20organisations%20habilit%C3%A9es%20%C3%A0%20recourir%20dans%20les%20domaines%E2%80%A6%20%28ODO%29.md) | Ordonnance du 27 juin 1990 relative à la désignation des organisations habilitées à recourir dans les domaines de la protection de l'environnement ainsi que de la protection de la nature et du paysage (ODO) | ODO | 1990-08-01 | 2003-06-01 ([RO 2003 1142](https://fedlex.data.admin.ch/eli/oc/2003/195)) |
