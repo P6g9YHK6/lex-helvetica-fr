@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.10](831.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28LAVS%29.md) | Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS) | LAVS | 1948-01-01 | 2005-01-01 ([RO 2004 1633](https://fedlex.data.admin.ch/eli/oc/2004/200)) |
+| [831.10](831.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28LAVS%29.md) | Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS) | LAVS | 1948-01-01 | 2006-04-01 ([RO 2006 979](https://fedlex.data.admin.ch/eli/oc/2006/178)) |
 | [831.101](831.101%20R%C3%A8glement%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28RAVS%29.md) | Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS) | RAVS | 1947-11-01 | 2006-01-01 ([RO 2005 5631](https://fedlex.data.admin.ch/eli/oc/2005/767)) |
 | [831.108](831.108%20Ordonnance%2005%20sur%20les%20adaptations%20%C3%A0%20l%27%C3%A9volution%20des%20salaires%20et%20des%20prix%20dans%20le%20r%C3%A9gime%20de%20l%27AVS%E2%80%A6%20%282004%29.md) | Ordonnance 05 du 24 septembre 2004 sur les adaptations à l'évolution des salaires et des prix dans le régime de l'AVS, de l'AI et des APG |  | 2005-01-01 | 2005-01-01 ([RO 2004 4363](https://fedlex.data.admin.ch/eli/oc/2004/661)) |
 | [831.111](831.111%20Ordonnance%20concernant%20l%27assurance-vieillesse%2C%20survivants%20et%20invalidit%C3%A9%20facultative%20%28OAF%29.md) | Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF) | OAF | 1961-06-01 | 2006-04-01 ([RO 2006 923](https://fedlex.data.admin.ch/eli/oc/2006/163)) |
