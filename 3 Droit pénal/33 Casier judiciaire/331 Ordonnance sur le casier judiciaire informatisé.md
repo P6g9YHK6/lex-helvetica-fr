@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 sur le casier judiciaire informatisé"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20050101/fr"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20060401/fr"
+version_date: "2006-04-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordonnance sur le casier judiciaire informatisé 
 
-du 1<sup>er</sup> décembre 1999 (Etat le 7    décembre 2004)
+du 1<sup>er</sup> décembre 1999 (Etat le 28    mars 2006)
 
 Le Conseil fédéral suisse,
 
@@ -80,7 +80,7 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 
 - a.[^art_3-2] les autorités énumérées à l’al. 1 ainsi que le service INTERPOL de l’Office fédéral de la police;
 - b. le Ministère public de la Confédération;
-- c.[^art_3-3] l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire et de la prise ou de la levée de mesures d’éloignement;
+- c.[^art_3-3] l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire et de la prise ou de la levée de mesures d’éloignement, ainsi qu’aux fins de transmission de données à l’Office européen de police (Europol) lorsque celui-ci en a besoin dans le cadre d’une enquête de police judiciaire;
 - d. le Groupe du personnel de l’armée, dans le cadre d’une exclusion de l’armée, de l’avancement et des mutations militaires;
 - e. l’Office fédéral des migrations[^art_3-4];
 - f. ...[^art_3-5]
@@ -102,8 +102,8 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 
 [^art_3-1]: Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 26 sept. 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 172.220.117). 
 [^art_3-2]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
-[^art_3-3]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964). 
-[^art_3-4]: Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813). Abrogée par le ch. 9 de l'annexe à l'O du 3 nov. 2004, avec effet au 1er janv. 2005  
+[^art_3-3]: Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 939). 
+[^art_3-4]: Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813). Abrogée par le ch. 9 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005  
 [^art_3-5]: (RO 2004 4813). 
 [^art_3-6]: RS 120 
 [^art_3-7]: Introduite par le ch. 1 de l’annexe à l’O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016). 
@@ -129,8 +129,7 @@ Le casier judiciaire sert les autorités fédérales et cantonales dans l’acco
 
 - a. contrôlent périodiquement les délais d’épreuve des jugements selon les art. 41, ch. 4, 49, ch. 4, et 96, ch. 4, CP ainsi que selon les art. 32, ch. 4, ou 34, ch. 4, du code pénal militaire (CPM)[^art_6-1]; établissent les demandes de radiation et enregistrent ensuite les décisions correspondantes. Pour les jugements assortis d’un délai d’épreuve prononcés par une autorité fédérale, la gestion des délais d’épreuve incombe à l’office;
 - b. enregistrent les jugements et les décisions ultérieures au nom des autorités cantonales non raccordées au casier judiciaire (art. 3, al. 2);
-- c. établissent les extraits du casier judiciaire pour les autorités cantonales non raccordées au casier judiciaire (art. 3, al. 4);
-- d. assument la fonction de bureau de contact cantonal pour l’office en vue d’assurer le respect de l’ordonnance et des directives y relatives.
+- c. établissent les extraits du casier judiciaire pour les autorités cantonales non raccordées au casier judiciaire (art. 3, al. 4); d. assument la fonction de bureau de contact cantonal pour l’office en vue d’assurer le respect de l’ordonnance et des directives y relatives.
 
 <sup>2</sup> Les cantons peuvent déférer des tâches supplémentaires à leur service de coordination, notamment l’enregistrement des jugements et des décisions ultérieures de toutes ou partie des autorités cantonales ainsi que l’établissement, pour ces dernières, des extraits du casier judiciaire.
 
@@ -444,7 +443,7 @@ Abrogée
 
 ### A A A E E E E E E E
 
-### EP A A A A A A A A A A Cantons JP A A A E E E E E E E OESC Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).). A A A A A A A A A – DPIO A A A A A A A A A A ODM- ETR A A A A A A A A A – ODM- REF A A A A A A A A A A
+### EP A A A A A A A A A A Cantons JP A A A E E E E E E E OESC Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).). A A A A A A A A A – DPIO A A A A A A A A A A ODM- ETR A A A A A A A A A – ODM- REF A A A A A A A A A A
 
 ### GPA A A A A A A A A A A
 
