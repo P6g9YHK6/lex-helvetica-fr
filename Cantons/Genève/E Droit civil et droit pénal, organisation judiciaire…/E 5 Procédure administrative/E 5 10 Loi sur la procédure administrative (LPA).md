@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2005-03-31"
+version_date: "2006-04-04"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -92,7 +92,13 @@ Procédure non contentieuse 1 Ont qualité de parties les personnes dont les dro
 
 ## Titre II Règles générales de procédure
 
-### Chapitre I Compétence
+### Chapitre I(11) Ouverture d'une procédure
+
+#### Art. 10A(11) <a id="art-10a"></a>
+
+Toute personne peut porter à la connaissance des autorités des faits susceptibles d'entraîner l'ouverture d'une procédure administrative. Toutefois, l'autorité ne donne aucune suite aux dénonciations anonymes.
+
+### Chapitre IA Compétence
 
 #### Art. 11 Compétence <a id="art-11"></a>
 
@@ -121,7 +127,7 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 - a) s'ils ont un intérêt personnel dans l'affaire;
 - b) s'ils sont parents ou alliés d'une partie en ligne directe ou jusqu'au quatrième degré inclusivement, en ligne collatérale ou s'ils sont unis par mariage, fiançailles, adoption ou par des liens nourriciers;
 - c) s'ils représentent une partie ou ont agi pour une partie dans la même affaire;
-- d) s'il existe des circonstances de nature à faire suspecter leur impartialité.
+- d) s'il existe des circonstances de nature à faire suspecter leur partialité.
 
 3 La demande de récusation doit être présentée sans délai à l'autorité. La récusation des membres des juridictions administratives a lieu selon les règles des articles 96 à 101 de la loi sur l'organisation judiciaire. 4 La décision sur récusation d'un membre d'une autorité collégiale est prise par cette autorité en l'absence de ce membre. 5 Les membres du Conseil d'Etat ou d'un exécutif communal n'ont pas à se récuser dans les affaires non contentieuses concernant des personnes morales, organes ou autorités à l'administration desquelles ils appartiennent en qualité officielle. Dans le cadre des recours au Conseil d'Etat dirigés contre une décision d'un département, le conseiller d'Etat concerné conserve voix consultative au sein du gouvernement.
 
@@ -351,7 +357,7 @@ Une notification irrégulière ne peut entraîner aucun préjudice pour les part
 
 ### Chapitre IV Exécution des décisions
 
-#### Art. 53 Exécution des décisions - Conditions générales <a id="art-53"></a>
+#### Art. 53 Exécution des décisions – Conditions générales <a id="art-53"></a>
 
 1 Une décision est exécutoire lorsque :
 
@@ -647,5 +653,7 @@ n.t. : chap. III du titre III, 50/1, titre IVA, 89A-89H
 
 | 10. n. : 63/6, 69/4, 77/3 | 21.01.2005 | 31.03.2005 |
 |---|---|---|
+| 26.01.2006 | 04.04.2006 |
+| 11. n. : (d. : chap. I | chap. IA) chap. I, 10A |
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
