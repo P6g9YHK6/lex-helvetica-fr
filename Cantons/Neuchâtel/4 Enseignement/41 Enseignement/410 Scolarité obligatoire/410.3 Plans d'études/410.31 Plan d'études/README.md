@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [410.314](410.314%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20charge%20horaire%20des%20%C3%A9l%C3%A8ves%20et%20%C3%A0%20la%20r%C3%A9partition%20des%20branches%20dans%20l%27enseignement%E2%80%A6.md) | Arrêté relatif à la charge horaire des élèves et à la répartition des branches dans l'enseignement primaire |  | 1990-05-16 | 1990-05-16 |
 | [410.316](410.316%20Arr%C3%AAt%C3%A9%20modifiant%20le%20plan%20d%27%C3%A9tudes%20de%20l%27enseignement%20secondaire%20inf%C3%A9rieur.md) | Arrêté modifiant le plan d'études de l'enseignement secondaire inférieur |  | 2005-08-01 | 2005-08-01 |
 | [410.317](410.317%20Arr%C3%AAt%C3%A9%20concernant%20le%20plan%20d%27%C3%A9tudes%20du%20secondaire%201.md) | Arrêté concernant le plan d'études du secondaire 1 |  | 2005-08-01 | 2005-08-01 |
+| [410.318](410.318%20Arr%C3%AAt%C3%A9%20concernant%20le%20plan%20d%E2%80%99%C3%A9tudes%20du%20secondaire%201%20pour%20les%20degr%C3%A9s%207-8-9.md) | Arrêté concernant le plan d’études du secondaire 1 pour les degrés 7-8-9 |  | 2006-04-05 | 2006-04-05 |
