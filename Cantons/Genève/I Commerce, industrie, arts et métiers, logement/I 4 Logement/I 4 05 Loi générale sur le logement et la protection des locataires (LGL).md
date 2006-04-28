@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2004-03-20"
+version_date: "2006-04-29"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -163,7 +163,7 @@ La gestion de la fondation est placée sous la surveillance du Conseil d'Etat, l
 - 3. Fondation HBM Jean Dutoit,
 - 4.  Fondation HBM Emile Dupont,
 
-qui ont pour but principal la construction, l'acquisition et l'exploitation d'immeubles et de logements destinés aux personnes à revenus modestes. 2 Chaque fondation présente un rapport d'activités annuel au Conseil d'Etat
+qui ont pour but principal la construction, l'acquisition et l'exploitation d'immeubles et de logements destinés aux personnes à revenus modestes. 2 La fondation René et Kate Block, créée par la loi concernant la fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1, du présent article.(31) 3 Chaque fondation présente un rapport d'activités annuel au Conseil d'Etat.
 
 ##### Art. 14B(28) Fortune <a id="art-14b"></a>
 
@@ -204,7 +204,13 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 ##### Art. 14F(28) Secrétariat des fondations immobilières de droit public et commission administrative <a id="art-14f"></a>
 
-1 Un secrétariat commun, constitué sous forme d'un établissement public, dénommé le Secrétariat des fondations immobilières de droit public, doté d'un personnel salarié, est chargé d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières. Ce secrétariat est placé sous l'autorité d'une commission administrative nommée par le Conseil d'Etat et formée de : - un conseiller d'Etat ou son suppléant, - un représentant de l'office cantonal du logement avec voix consultative, - les présidents des fondations immobilières ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants supplémentaires des fondations, afin que le nombre des membres de la commission administrative (désignés par les fondations) corresponde au nombre de partis représentés au Grand Conseil et que chacun d'entre eux bénéficie ainsi d'un membre au sein de cette commission. 2 Le Conseil d'Etat nomme le président de la commission administrative. 3 La commission administrative se réunit au moins une fois par mois. Elle a notamment pour tâche de définir les critères communs en matière de construction, rénovation, financement et gestion d'immeubles. Elle gère et organise le secrétariat et les services qui en dépendent. Elle établit le budget de fonctionnement du secrétariat commun et son cahier des charges, qui sont soumis à l'approbation du Conseil d'Etat, autorité de surveillance du secrétariat. 4 Par ailleurs, la commission administrative a notamment les attributions et les compétences suivantes :
+1 Un secrétariat commun, constitué sous forme d'un établissement public, dénommé le Secrétariat des fondations immobilières de droit public, doté d'un personnel salarié, est chargé d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières et de la fondation René et Kate Block. Ce secrétariat est placé sous l'autorité d'une commission administrative nommée par le Conseil d'Etat et formée de :
+
+- a) un conseiller d'Etat ou son suppléant;
+- b) un représentant de l'office cantonal du logement avec voix consultative;
+- c) les présidents des fondations immobilières et de la fondation René et Kate Block ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants supplémentaires des fondations, afin que le nombre des membres de la commission administrative (désignés par les fondations) corresponde au nombre de partis représentés au Grand Conseil et que chacun d'entre eux bénéficie ainsi d'un membre au sein de cette commission.(31)
+
+2 Le Conseil d'Etat nomme le président de la commission administrative. 3 La commission administrative se réunit au moins une fois par mois. Elle a notamment pour tâche de définir les critères communs en matière de construction, rénovation, financement et gestion d'immeubles. Elle gère et organise le secrétariat et les services qui en dépendent. Elle établit le budget de fonctionnement du secrétariat commun et son cahier des charges, qui sont soumis à l'approbation du Conseil d'Etat, autorité de surveillance du secrétariat. 4 Par ailleurs, la commission administrative a notamment les attributions et les compétences suivantes :
 
 - a) le financement des projets, la gestion des crédits hypothécaires et les relations bancaires;
 - b) l'analyse des projets d'acquisition d'immeubles ainsi que des projets de construction et de rénovation;
@@ -231,7 +237,7 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 - 8. Fondation Genevoise de Construction immobilière;
 - 9. Fondation des Habitations à Bon Marché.
 
-2 Les actifs et les passifs des neuf fondations immobilières dissoutes sont intégralement transférés aux quatre fondations de droit public HBM créées conformément à l'article 14A selon une répartition fixée par le Conseil d'Etat. 3 Le Conseil d'Etat édictera les mesures et modalités nécessaires à la liquidation des fondations dissoutes et au transfert dans les meilleurs délais, des actifs et des passifs, ainsi que le cas échéant, de leur gestion aux nouvelles fondations. 4 Les conseils de fondation dont la dissolution est prévue à l'alinéa 1 nomment, d'ici au 31 janvier 2002, des liquidateurs; ces nominations sont soumises à l'approbation du Conseil d'Etat.
+2 Les actifs et les passifs des neuf fondations immobilières dissoutes sont intégralement transférés aux quatre fondations de droit public HBM créées conformément à l'article 14A selon une répartition fixée par le Conseil d'Etat. 3 Le Conseil d'Etat édictera les mesures et modalités nécessaires à la liquidation des fondations dissoutes et au transfert dans les meilleurs délais, des actifs et des passifs, ainsi que le cas échéant, de leur gestion aux nouvelles fondations. 4 Les conseils de fondation dont la dissolution est prévue à l'alinéa 1 nomment, d'ici au 31 janvier 2002, des liquidateurs; ces nominations sont soumises à l'approbation du Conseil d'Etat. 5 Les immeubles visés à l'alinéa 2, du présent article, destinés au logement des personnes âgées, sont transférés à la Fondation René et Kate Block au 31 décembre 2005. (31)
 
 ## Chapitre III Encouragement à la construction de logements d'utilité publique
 
@@ -421,7 +427,7 @@ Congé 1 Le propriétaire de l'immeuble peut être requis par le service compét
 
 #### Art. 34 Sanctions <a id="art-34"></a>
 
-1 En cas d'inobservation des conditions légales et réglementaires ou de violation des conditions particulières de mise au bénéfice de la présente loi, les dettes cautionnées et les prêts accordés par l'Etat deviennent de plein droit échus et exigibles, les avantages fiscaux sont rapportés avec effet rétroactif à la date de leur octroi et les subventions versées dès l'origine doivent être immédiatement remboursées.(25) 2 En outre, il est dû, par le propriétaire qui n'a pas observé ces conditions, une amende administrative dont le montant peut atteindre 20% du prix de revient total de l'immeuble. 3 Les créances de l'Etat découlant de l'application du présent article portent intérêt dès la date de mise au bénéfice de la présente loi.
+1 En cas d'inobservation des conditions légales et réglementaires ou de violation des conditions particulières de mise au bénéfice de la présente loi, les dettes cautionnées et les prêts accordés par l'Etat deviennent de plein droit échus et exigibles, les avantages fiscaux sont rapportés avec effet rétroactif à la date de leur octroi et les subventions versées dès l'origine doivent être immédiatement remboursées.(25) 2 En outre, il est dû, par le propriétaire qui n'a pas observé ces conditions, une amende administrative dont le montant peut atteindre 20% du prix de revient total de l'immeuble. 3 Les créances de l'Etat découlant de l'application du présent article portent intérêt dès la date de mise au bénéfice de la présente loi. 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables.(30)
 
 #### Art. 35 Sûretés <a id="art-35"></a>
 
@@ -473,7 +479,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 ##### Art. 39D(27) Prêts à terme consentis aux coopératives d'habitation <a id="art-39d"></a>
 
-1 Le Conseil d'Etat peut accorder des prêts avec intérêt, garantis par nantissement des parts sociales de coopératives d'habitation dont les statuts remplissent les conditions de l'article 13B et dont les fonds propres sont insuffisants pour couvrir ses frais dans le cadre d'un projet de construction de logements. 2 Le Conseil d'Etat fixe les conditions de prêt, notamment : - son taux, le taux de référence étant le taux moyen des emprunts de l'Etat; - son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu'agréé par l'office cantonal du logement; - les modalités de sa libération; - l'affectation des sommes prêtées. 3 Le prêt ne peut être accordé que sur la base d'un plan localisé de quartier ou d'une autorisation préalable ou définitive de construire entrés en force. Il doit être remboursé 6 mois au plus tard après la date moyenne de prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n'a pas été ouvert dans les cinq ans à compter de son octroi.
+1 Le Conseil d'Etat peut accorder des prêts avec intérêt, garantis par nantissement des parts sociales de coopératives d'habitation dont les statuts remplissent les conditions de l'article 13B et dont les fonds propres sont insuffisants pour couvrir ses frais dans le cadre d'un projet de construction de logements. 2 Le Conseil d'Etat fixe les conditions de prêt, notamment : – son taux, le taux de référence étant le taux moyen des emprunts de l'Etat; – son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu'agréé par l'office cantonal du logement; – les modalités de sa libération; – l'affectation des sommes prêtées. 3 Le prêt ne peut être accordé que sur la base d'un plan localisé de quartier ou d'une autorisation préalable ou définitive de construire entrés en force. Il doit être remboursé 6 mois au plus tard après la date moyenne de prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n'a pas été ouvert dans les cinq ans à compter de son octroi.
 
 ##### Art. 39E(27) Prêts à terme consentis aux coopérateurs <a id="art-39e"></a>
 
@@ -549,7 +555,7 @@ Immeubles 1 Les immeubles édifiés antérieurement au 1er janvier 1978, au bén
 - d) immeubles soumis à la loi autorisant le Conseil d'Etat à octroyer des exemptions fiscales en vue d'encourager la construction de logements à loyers réduits, du 8 février 1964;
 - e) immeubles soumis à la loi concernant l'encouragement à la construction de logements destinés à la classe moyenne, du 26 septembre 1969;
 - f) immeubles soumis à la loi générale d'encouragement à la construction de logements à caractère social, du 28 juin 1974;
-- g) immeubles appartenant aux fondations de droit public créées en vertu : 1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919; 2° de la loi créant une fondation sous le titre de « Cité-Jardin - Nouvel-Aïre », du 29 septembre 1923; 3° de la loi autorisant le Conseil d'Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948;
+- g) immeubles appartenant aux fondations de droit public créées en vertu : 1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919; 2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923; 3° de la loi autorisant le Conseil d'Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948;
 - h) immeubles soumis à la loi d'application de la loi fédérale du 19 mars 1965, concernant l'encouragement à la construction de logements, du 7 avril 1967.
 
 3 Les immeubles visés à l'alinéa 2, lettre h, ne sont pas soumis aux dispositions sur la surtaxe aussi longtemps qu'ils bénéficient d'une aide fédérale. 4 Les immeubles construits en vertu de la loi concernant l'attribution de subventions pour la construction et la transformation de maisons d'accueil pour personnes âgées, du 30 juin 1967, ne bénéficiant pas d'une autre aide de l'Etat en faveur du logement, ne sont pas soumis aux dispositions de la présente loi. Aide de l'Etat 5 Toutefois, si l'aide de l'Etat consiste notamment dans l'octroi de subventions ou d'une exonération fiscale, le Conseil d'Etat peut, avec l'accord du propriétaire, soit :
@@ -632,5 +638,8 @@ n.t. : 10-11, 12-13, 14; a. : section 5 du chap. II
 |---|---|---|
 | 28. n. : section 2 du chap. IIA, 14A-14G | 05.10.2001 | 01.12.2001 |
 | 29. n. : 10/2h, 11/4; n.t. : 13/1 | 23.01.200444 20.03.2004 |
+| 30. n. : 34/4 | 07.10.200551 10.12.2005 |
+
+17.02.200652 29.04.2006 31. n. : (d. : 14A/2 14A/3) 14A/2, 14G/5; n.t. : 14F/1
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
