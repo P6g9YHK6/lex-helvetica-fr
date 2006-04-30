@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
@@ -18,3 +18,4 @@
 | [432.41](432.41%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20la%20participation%20et%20l%27aide%20financi%C3%A8re%20%C3%A0%20la%20Fondation%20du%20Mus%C3%A9e%20international%E2%80%A6.md) | Loi fédérale du 5 octobre 2001 concernant la participation et l'aide financière à la Fondation du Musée international de la Croix-Rouge et du Croissant-Rouge |  | 2002-08-01 | 2002-08-01 ([RO 2002 1902](https://fedlex.data.admin.ch/eli/oc/2002/282)) |
 | [432.51](432.51%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20l%27octroi%20d%27une%20aide%20financi%C3%A8re%20au%20Mus%C3%A9e%20suisse%20des%20transports%20%281998%29.md) | Arrêté fédéral du 18 décembre 1998 concernant l'octroi d'une aide financière au Musée suisse des transports |  | 1999-07-01 | 1999-07-01 ([RO 1999 1703](https://fedlex.data.admin.ch/eli/oc/1999/261)) |
 | [432.51](432.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27octroi%20d%27aides%20financi%C3%A8res%20au%20Mus%C3%A9e%20suisse%20des%20transports%20%282003%29.md) | Loi fédérale du 19 décembre 2003 sur l'octroi d'aides financières au Musée suisse des transports |  | 2004-05-01 | 2004-05-01 ([RO 2004 2017](https://fedlex.data.admin.ch/eli/oc/2004/227)) |
+| [432.61](432.61%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27octroi%20d%27aides%20financi%C3%A8res%20%C3%A0%20l%27association%20Memoriav.md) | Loi fédérale du 16 décembre 2005 sur l'octroi d'aides financières à l'association Memoriav |  | 2006-05-01 | 2006-05-01 ([RO 2006 1255](https://fedlex.data.admin.ch/eli/oc/2006/219)) |
