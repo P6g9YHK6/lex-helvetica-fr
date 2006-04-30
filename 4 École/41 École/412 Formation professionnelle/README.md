@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [412.101.220.19](412.101.220.19%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99aide-menuisi%C3%A8re-aide-menuisier.md) | Ordonnance sur la formation professionnelle initiale d’aide-menuisière/aide-menuisier |  | 2006-01-01 | 2006-01-01 ([RO 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
 | [412.101.220.26](412.101.220.26%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20r%C3%A9alisatrice-r%C3%A9alisateur%20publicitaire%20avec%E2%80%A6.md) | Ordonnance sur la formation professionnelle initiale de réalisatrice/réalisateur publicitaire avec certificat fédéral de capacité |  | 2006-01-01 | 2006-01-01 ([RO 2006 581](https://fedlex.data.admin.ch/eli/oc/2006/79)) |
 | [412.101.220.27](412.101.220.27%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e-employ%C3%A9%20en%20intendance%20avec%E2%80%A6.md) | Ordonnance sur la formation professionnelle initiale d’employée/employé en intendance avec attestation fédérale de formation professionnelle |  | 2006-01-01 | 2006-01-01 ([RO 2006 583](https://fedlex.data.admin.ch/eli/oc/2006/80)) |
+| [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Ordonnance%20concernant%20l%27Institut%20suisse%20de%20p%C3%A9dagogie%20pour%20la%20formation%20professionnelle.md) | Ordonnance du 7 septembre 1983 concernant l'Institut suisse de pédagogie pour la formation professionnelle |  | 1983-10-01 | 2001-04-01 ([RO 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
