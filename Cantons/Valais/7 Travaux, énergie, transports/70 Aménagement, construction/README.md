@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -15,6 +15,8 @@
 | [701.110](701.110%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20relative%20%C3%A0%20la%20d%C3%A9limitation%20des%20zones%20de%20danger.md) | Règlement concernant la procédure relative à la délimitation des zones de danger |  | 2006-03-08 | 2006-03-08 |
 | [701.2](701.2%20Loi%20concernant%20le%20remembrement%20et%20la%20rectification%20de%20limites.md) | Loi concernant le remembrement et la rectification de limites |  | 1991-06-19 | 1991-06-19 |
 | [701.6](701.6%20Loi%20concernant%20la%20perception%20des%20contributions%E2%80%A6%20%28Loi%20sur%20les%20contributions%20des%20propi%C3%A9taires%20fonciers%29.md) | Loi concernant la perception des contributions de propriétaires fonciers aux frais d'équipements et aux frais d'autres ouvrages publics | Loi sur les contributions des propiétaires fonciers | 1989-01-01 | 1989-01-01 |
+| [704.1](704.1%20Loi%20sur%20les%20itin%C3%A9raires%20de%20mobilit%C3%A9%20de%20loisirs%20%28LIML%29.md) | Loi sur les itinéraires de mobilité de loisirs | LIML | 2006-05-01 | 2006-05-01 |
+| [704.100](704.100%20R%C3%A8glement%20sur%20les%20itin%C3%A9raires%20de%20mobilit%C3%A9%20de%20loisirs%20%28RIML%29.md) | Règlement sur les itinéraires de mobilité de loisirs | RIML | 2006-05-01 | 2006-05-01 |
 | [705.1](705.1%20Loi%20sur%20les%20constructions%20%28LC%29.md) | Loi sur les constructions | LC | 2004-07-01 | 2004-07-01 |
 | [705.100](705.100%20Ordonnance%20sur%20les%20constructions%20%28OC%29.md) | Ordonnance sur les constructions | OC | 2004-06-01 | 2004-06-01 |
 | [705.102](705.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20des%20constructions.md) | Arrêté fixant les indemnités dues aux membres de la Commission cantonale des constructions |  | 2003-01-01 | 2003-01-01 |
