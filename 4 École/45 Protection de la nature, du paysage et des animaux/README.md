@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [451.51](451.51%20Loi%20f%C3%A9d%C3%A9rale%20accordant%20une%20aide%20financi%C3%A8re%20en%20faveur%20de%20la%20sauvegarde%20et%20de%20la%20gestion%20de%20paysages%E2%80%A6.md) | Loi fédérale du 3 mai 1991 accordant une aide financière en faveur de la sauvegarde et de la gestion de paysages ruraux traditionnels |  | 1991-08-01 | 2001-08-01 ([RO 2000 935](https://fedlex.data.admin.ch/eli/oc/2000/141)) |
 | [453](453%20Ordonnance%20sur%20la%20conservation%20des%20esp%C3%A8ces%20%28OCE%29.md) | Ordonnance du 19 août 1981 sur la conservation des espèces (OCE) | OCE | 1981-09-01 | 2001-07-01 ([RO 2001 1191](https://fedlex.data.admin.ch/eli/oc/2001/174)) |
 | [453.1](453.1%20Ordonnance%20sur%20les%20contr%C3%B4les%20dans%20le%20cadre%20de%20la%20Convention%20sur%20la%20conservation%20des%20esp%C3%A8ces.md) | Ordonnance du 16 juin 1975 sur les contrôles dans le cadre de la Convention sur la conservation des espèces |  | 1975-07-01 | 2000-04-01 ([RO 1987 2602](https://fedlex.data.admin.ch/eli/oc/1987/2602_2602_2602)) |
-| [455](455%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LPA%29.md) | Loi fédérale du 9 mars 1978 sur la protection des animaux (LPA) | LPA | 1981-07-01 | 2004-01-01 ([RO 2003 4181](https://fedlex.data.admin.ch/eli/oc/2003/618)) |
+| [455](455%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LPA%29%20%281978%29.md) | Loi fédérale du 9 mars 1978 sur la protection des animaux (LPA) | LPA | 1981-07-01 | - |
+| [455](455%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LPA%29.md) | Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA) | LPA | 2008-09-01 | 2006-05-02 ([RO 2006 1423](https://fedlex.data.admin.ch/eli/oc/2006/240)) |
 | [455.1](455.1%20Ordonnance%20sur%20la%20protection%20des%20animaux%20%28OPAn%29.md) | Ordonnance du 27 mai 1981 sur la protection des animaux (OPAn) | OPAn | 1981-07-01 | 2001-09-01 ([RO 2001 2063](https://fedlex.data.admin.ch/eli/oc/2001/304)) |
 | [455.171.2](455.171.2%20Ordonnance%20sur%20la%20formation%20et%20le%20perfectionnement%20du%20personnel%20sp%C3%A9cialis%C3%A9%20dans%20le%20domaine%E2%80%A6.md) | Ordonnance du 12 octobre 1998 sur la formation et le perfectionnement du personnel spécialisé dans le domaine de l'expérimentation animale |  | 1999-07-01 | 1999-07-01 ([RO 1998 2716](https://fedlex.data.admin.ch/eli/oc/1998/2716_2716_2716)) |
