@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Domaines
 
@@ -35,6 +35,7 @@
 | [0.974.228.5](0.974.228.5%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20du%20Costa%20Rica%20%281971%29.md) | Accord de coopération technique et scientifique du 17 novembre 1971 entre la Confédération suisse et la République du Costa Rica |  | 1972-09-04 | 1972-09-04 ([RO 1972 3155](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
 | [0.974.232.3](0.974.232.3%20Accord%20cadre%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27El%20Salvador%20%281999%29.md) | Accord cadre du 23 juillet 1999 entre le Conseil fédéral et le Gouvernement de la République d'El Salvador |  | 1999-10-14 | 1999-10-14 ([RO 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%281969%29.md) | Accord de coopération technique et scientifique du 4 juillet 1969 entre la Confédération suisse et le Gouvernement de la République de l'Équateur |  | 1970-01-02 | 1977-11-25 ([RO 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
+| [0.974.236.0](0.974.236.0%20Accord%20avec%20le%20Gouvernement%20de%20la%20G%C3%A9orgie%20concernant%20la%20coop%C3%A9ration%20technique%2C%20financi%C3%A8re%E2%80%A6%20%282005%29.md) | Accord du 17 janvier 2005 entre le Gouvernement de la Confédération suisse et le Gouvernement de la Géorgie concernant la coopération technique, financière et humanitaire |  | 2006-05-10 | 2006-05-10 ([RO 2006 3907](https://fedlex.data.admin.ch/eli/oc/2006/584)) |
 | [0.974.241.4](0.974.241.4%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20du%20Honduras%20%281978%29.md) | Accord de coopération technique du 7 décembre 1978 entre la Confédération suisse et la République du Honduras |  | 1978-12-07 | 1978-12-07 ([RO 1979 1312](https://fedlex.data.admin.ch/eli/oc/1979/1312_1312_1312)) |
 | [0.974.242.3](0.974.242.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20l%27Inde%20%281966%29.md) | Accord de coopération technique et scientifique du 27 septembre 1966 entre la Confédération suisse et le Gouvernement de l'Inde |  | 1966-09-27 | 1966-09-27 ([RO 1966 1567](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.31](0.974.242.31%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20l%27Inde%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282003%29.md) | Accord du 10 novembre 2003 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Inde relatif à la coopération scientifique et technologique |  | 2004-09-08 | 2004-09-08 ([RO 2005 1009](https://fedlex.data.admin.ch/eli/oc/2005/120)) |
