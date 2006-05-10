@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [741.11](741.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20routes%20%28RELR%29.md) | Règlement d'exécution de la loi sur les routes | RELR | 2003-01-01 | 2003-01-01 |
 | [741.16](741.16%20Tarif%20concernant%20l%E2%80%99utilisation%20des%20canalisations%20des%20routes%20cantonales%20pour%20l%E2%80%99%C3%A9vacuation%20des%20eaux.md) | Tarif concernant l’utilisation des canalisations des routes cantonales pour l’évacuation des eaux |  | 1993-01-01 | 1993-01-01 |
 | [741.22](741.22%20Ordonnance%20concernant%20le%20personnel%20d%E2%80%99entretien%20des%20routes.md) | Ordonnance concernant le personnel d’entretien des routes |  | 2004-06-01 | 2004-06-01 ([FR 2004_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2509/pdf_file)) |
+| [741.56](741.56%20Emoluments%20du%20Service%20des%20ponts%20et%20chauss%C3%A9es.md) | Emoluments du Service des ponts et chaussées |  | 2006-05-11 | 2006-05-11 |
 | [741.62](741.62%20D%C3%A9cret%20relatif%20%C3%A0%20l%27application%20de%20l%27article%2066%20de%20la%20loi%20sur%20les%20routes%20%28subventions%29.md) | Décret relatif à l'application de l'article 66 de la loi du 15 décembre 1967 sur les routes (subventions) |  | 1988-10-04 | 1988-10-04 ([FR BL/AGS 1988 f 301 / d 306](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10487/pdf_file)) |
 | [741.8](741.8%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LARN%29.md) | Loi d'application de la loi fédérale du 8 mars 1960 sur les routes nationales | LARN | 2004-02-01 | 2004-02-01 |
 | [741.83](741.83%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27entretien%2C%20la%20r%C3%A9fection%20et%20la%20reconstruction%20des%20passages%20sup%C3%A9rieurs%E2%80%A6.md) | Arrêté relatif à l'entretien, la réfection et la reconstruction des passages supérieurs et inférieurs des routes nationales |  | 2003-01-01 | 2003-01-01 |
