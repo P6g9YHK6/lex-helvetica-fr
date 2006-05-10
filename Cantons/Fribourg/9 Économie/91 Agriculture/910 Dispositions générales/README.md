@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [910.21](910.21%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20des%20l%C3%A9gislations%20f%C3%A9d%C3%A9rale%20et%20cantonale%20instituant%20des%20mesures%20de%20politique%E2%80%A6.md) | Arrêté d'exécution des législations fédérale et cantonale instituant des mesures de politique agricole |  | 2003-01-01 | 2003-01-01 |
+| [910.28](910.28%20Entreposage%20des%20engrais%20de%20ferme.md) | Entreposage des engrais de ferme |  | 2006-05-11 | 2006-05-11 |
 | [910.3](910.3%20Loi%20instituant%20des%20pr%C3%A9pos%C3%A9s%20locaux%20de%20l%27agriculture.md) | Loi instituant des préposés locaux de l'agriculture |  | 2003-01-01 | 2003-01-01 |
 | [910.31](910.31%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20instituant%20des%20pr%C3%A9pos%C3%A9s%20locaux%20de%20l%27agriculture.md) | Règlement d'exécution de la loi instituant des préposés locaux de l'agriculture |  | 2005-01-01 | 2005-01-01 |
 | [910.4](910.4%20D%C3%A9cret%20portant%20cr%C3%A9ation%20d%27un%20Fonds%20rural%20cantonal.md) | Décret portant création d'un Fonds rural cantonal |  | 2003-01-01 | 2003-01-01 |

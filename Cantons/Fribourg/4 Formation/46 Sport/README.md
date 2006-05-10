@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -12,3 +12,4 @@
 | [461](461%20Education%20physique%20et%20sport%20dans%20les%20%C3%A9coles/) | Education physique et sport dans les écoles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="461%20Education%20physique%20et%20sport%20dans%20les%20%C3%A9coles/461.11%20R%C3%A8glement%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20encourageant%20l%27%C3%A9ducation%20physique%20et%20les%20sports%E2%80%A6.md">461.11</a> Règlement d&#x27;application de la législation fédérale encourageant l&#x27;éducation physique et les sports dans les écoles</details> |
 | [462](462%20Mouvement%20Jeunesse%20et%20Sport/) | Mouvement Jeunesse et Sport | <details><summary>1 actes, voir le contenu</summary>📄 <a href="462%20Mouvement%20Jeunesse%20et%20Sport/462.11%20Arr%C3%AAt%C3%A9%20relatif%20au%20mouvement%20Jeunesse%20et%20Sport.md">462.11</a> Arrêté relatif au mouvement Jeunesse et Sport</details> |
 | [463](463%20R%C3%A9partition%20des%20fonds%20du%20Sport-Toto/) | Répartition des fonds du Sport-Toto | <details><summary>1 actes, voir le contenu</summary>📄 <a href="463%20R%C3%A9partition%20des%20fonds%20du%20Sport-Toto/463.11%20R%C3%A8glement%20concernant%20la%20r%C3%A9partition%20des%20fonds%20du%20Sport-Toto.md">463.11</a> Règlement concernant la répartition des fonds du Sport-Toto</details> |
+| [464](464%20Constructions%20sportives/) | Constructions sportives | <details><summary>1 actes, voir le contenu</summary>📄 <a href="464%20Constructions%20sportives/464.4%20Constructions%20sportives%20scolaires.md">464.4</a> Constructions sportives scolaires</details> |
