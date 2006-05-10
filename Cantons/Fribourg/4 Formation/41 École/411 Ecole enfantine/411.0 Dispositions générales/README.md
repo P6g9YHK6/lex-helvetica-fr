@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [411.0.4](411.0.4%20Loi%20relative%20%C3%A0%20la%20prise%20en%20charge%20de%20certains%20frais%20scolaires%20sp%C3%A9ciaux.md) | Loi relative à la prise en charge de certains frais scolaires spéciaux |  | 2003-09-01 | 2003-09-01 |
 | [411.0.5](411.0.5%20D%C3%A9cret%20relatif%20au%20fonctionnement%20et%20au%20financement%20des%20classes%20relais%20et%20des%20mesures%20internes%E2%80%A6.md) | Décret relatif au fonctionnement et au financement des classes relais et des mesures internes aux établissements scolaires |  | 2006-01-01 | 2006-01-01 |
 | [411.0.71](411.0.71%20Arr%C3%AAt%C3%A9%20sur%20l%27%C3%A9ducation%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Arrêté sur l'éducation routière à l'école |  | 1996-07-01 | 2004-01-01 ([FR 2003_146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2977/pdf_file)) |
+| [411.0.81](411.0.81%20Organisation%20de%20la%20m%C3%A9decine%20scolaire.md) | Organisation de la médecine scolaire |  | 2006-05-11 | 2006-05-11 |
