@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -18,6 +18,8 @@
 | [420.18](420.18%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20d%E2%80%99examen%20vers%C3%A9s%20par%20les%20%C3%A9l%C3%A8ves%20suivant%20une%20formation%E2%80%A6%20%28post-CFC%29%20%282004%29.md) | Arrêté fixant les écolages et les taxes d’examen versés par les élèves suivant une formation de maturité professionnelle à plein-temps (post-CFC) |  | 2004-09-01 | 2004-09-01 |
 | [420.24](420.24%20R%C3%A8glement%20relatif%20au%20personnel%20enseignant%20d%C3%A9pendant%20de%20la%20Direction%20de%20l%27%C3%A9conomie%E2%80%A6%20%28RPEns%20DEEF%29.md) | Règlement relatif au personnel enseignant dépendant de la Direction de l'économie, de l'emploi et de la formation professionnelle | RPEns DEEF | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [420.4](420.4%20Orientation%20professionnelle.md) | Orientation professionnelle |  | 2006-05-11 | 2006-05-11 |
+| [420.5](420.5%20Convention%20scolaire%20r%C3%A9gionale%20concernant%20l%27accueil%20r%C3%A9ciproque%20d%27%C3%A9l%C3%A8ves.md) | Convention scolaire régionale concernant l'accueil réciproque d'élèves |  | 2006-05-12 | 2006-05-12 |
 | [420.6](420.6%20Reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%27%C3%A9tudes.md) | Reconnaissance des diplômes de fin d'études |  | 2006-05-11 | 2006-05-11 |
+| [420.71](420.71%20Education%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Education routière à l'école |  | 2006-05-12 | 2006-05-12 |
 | [420.8](420.8%20Accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6%20%28accord%20sur%20les%20%C3%A9coles%20professionnelles%2C%20AEPr%29.md) | Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale --> 427.1 | accord sur les écoles professionnelles, AEPr | 2002-08-01 | 2002-08-01 |
 | [420.9](420.9%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20des%20%C3%A9coles%20sup%C3%A9rieures%20--%20427.2%20%28AES%29.md) | Accord intercantonal sur les contributions dans le domaine des écoles supérieures --> 427.2 | AES | 2004-06-01 | 2004-06-01 |

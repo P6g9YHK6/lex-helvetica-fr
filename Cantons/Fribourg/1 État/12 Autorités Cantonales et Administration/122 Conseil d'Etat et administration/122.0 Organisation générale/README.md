@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [122.0.51](122.0.51%20Ordonnance%20relative%20%C3%A0%20l%27information%20sur%20les%20activit%C3%A9s%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20%28OInf%29.md) | Ordonnance relative à l'information sur les activités du Conseil d'Etat et de l'administration | OInf | 2006-01-01 | 2006-01-01 |
 | [122.0.52](122.0.52%20Ordonnance%20relative%20aux%20sites%20Internet%20de%20l%27Etat.md) | Ordonnance relative aux sites Internet de l'Etat |  | 2005-07-01 | 2005-07-01 |
 | [122.0.61](122.0.61%20R%C3%A8glement%20sur%20l%27organisation%20et%20le%20fonctionnement%20des%20commissions%20de%20l%27Etat%20%28ROFC%29.md) | Règlement sur l'organisation et le fonctionnement des commissions de l'Etat | ROFC | 2006-01-01 | 2006-01-01 ([FR 2005_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2271/pdf_file)) |
+| [122.0.62](122.0.62%20Indemnisation%20des%20membres%20des%20commissions%20de%20l%27Etat.md) | Indemnisation des membres des commissions de l'Etat |  | 2006-05-12 | 2006-05-12 |
