@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [631.411](631.411%20Ordonnance%20sur%20la%20d%C3%A9duction%20des%20frais%20professionnels%20des%20personnes%20exer%C3%A7ant%20une%20activit%C3%A9%20lucrative%E2%80%A6.md) | Ordonnance sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante |  | 2001-01-01 | 2001-01-01 |
 | [631.421](631.421%20Ordonnance%20sur%20la%20d%C3%A9duction%20des%20frais%20relatifs%20aux%20immeubles%20priv%C3%A9s%2C%20des%20investissements%20destin%C3%A9s%E2%80%A6.md) | Ordonnance sur la déduction des frais relatifs aux immeubles privés, des investissements destinés à économiser l’énergie et à ménager l’environnement ainsi que des frais de restauration de biens culturels immeubles |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 112 / d 114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9557/pdf_file)) |
 | [631.48](631.48%20Ordonnance%20concernant%20les%20primes%20d%E2%80%99assurance-maladie%20et%20accidents%20d%C3%A9ductibles%20pour%20la%20p%C3%A9riode%E2%80%A6.md) | Ordonnance concernant les primes d’assurance-maladie et accidents déductibles pour la période fiscale 2006 |  | 2006-01-01 | 2006-01-01 |
+| [631.8](631.8%20All%C3%A9gements%20fiscaux%20pour%20la%20constitution%20de%20r%C3%A9serves%20de%20crise.md) | Allégements fiscaux pour la constitution de réserves de crise |  | 2006-05-12 | 2006-05-12 |
