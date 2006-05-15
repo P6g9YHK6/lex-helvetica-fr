@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2003-08-01"
+version_date: "2006-05-16"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Champ d'application <a id="art-1"></a>
 
-1 La présente loi s'applique aux membres du personnel administratif, technique et manuel de l'administration cantonale, sous réserve des dispositions de l'article 120 de la constitution de la République et canton de Genève, du 24 mai 1847. 2 La présente loi s'applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux. 3 De même, la présente loi s'applique au personnel de l'Office cantonal des assurances sociales et des établissements qu'il regroupe. (5) 4 Les fonctions qui relèvent des lois :
+1 La présente loi s'applique aux membres du personnel administratif, technique et manuel de l'administration cantonale, sous réserve des dispositions de l'article 120 de la constitution de la République et canton de Genève, du 24 mai 1847. 2 La présente loi s'applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux. 3 De même, la présente loi s'applique au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général. (6) 4 Les fonctions qui relèvent des lois :
 
 - a) sur l'instruction publique, du 6 novembre 1940;
 - b) sur l'université, du 26 mai 1973;
@@ -35,13 +35,12 @@ font l'objet d'une réglementation particulière. (5)
 
 ### Art. 2(3) But - Autorité compétente <a id="art-2"></a>
 
-1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis. 2 Les membres du personnel de l'administration cantonale relèvent de l'autorité du Conseil d'Etat. 3 Les membres du personnel de chaque établissement public médical relèvent de l'autorité du conseil d'administration. 4 Sont réservées les exceptions résultant de la présente loi.
+1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis. 2 Les membres du personnel de l'administration cantonale relèvent de l'autorité du Conseil d'Etat. 3 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de l'Hospice général relèvent de l'autorité du conseil d'administration. (6) 4 Sont réservées les exceptions résultant de la présente loi.
 
 ### Art. 2A(3) Principes généraux <a id="art-2a"></a>
 
-Les principes suivants s'appliquent dans l'administration cantonale et les établissements publics médicaux :
+Les principes suivants s'appliquent dans l'administration cantonale, les établissements publics médicaux ainsi qu'à l'Hospice général : (6) a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l'origine, le sexe, l'orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
 
-- a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l'origine, le sexe, l'orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
 - b) veiller à réaliser l'égalité entre femmes et hommes dans les faits;
 - c) utiliser et développer le potentiel des collaboratrices et des collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
 - d) prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux services, les obligations familiales des collaboratrices et des collaborateurs en développant des moyens permettant de mieux concilier vie familiale et vie professionnelle.
@@ -56,7 +55,7 @@ Les principes suivants s'appliquent dans l'administration cantonale et les étab
 
 ### Art. 3 Fonctions permanentes et non permanentes - Rapports de service <a id="art-3"></a>
 
-1 Existent au sein de l'administration cantonale et des établissements publics médicaux des fonctions permanentes et des fonctions non permanentes. 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l'accomplissement des tâches dévolues de façon durable à l'administration ou aux établissements. 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre l'accomplissement de tâches dévolues occasionnellement à l'administration ou aux établissements, ou le remplacement temporaire du titulaire d'une fonction permanente. 4 Les rapports de service sont régis par des dispositions statutaires.
+1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général des fonctions permanentes et des fonctions non permanentes. (6) 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l'accomplissement des tâches dévolues de façon durable à l'administration ou aux établissements. 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre l'accomplissement de tâches dévolues occasionnellement à l'administration ou aux établissements, ou le remplacement temporaire du titulaire d'une fonction permanente. 4 Les rapports de service sont régis par des dispositions statutaires.
 
 ### Art. 4 Catégories <a id="art-4"></a>
 
@@ -87,7 +86,7 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est :
 
 - a) le Conseil d'Etat, soit pour lui le conseiller d'Etat en charge du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif, technique et manuel de l'administration cantonale;
-- b) le conseil d'administration des établissements publics médicaux, soit pour lui son président, pour les membres du personnel des établissements publics médicaux.
+- b) le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements publics médicaux ou de l'Hospice général.(6)
 
 ## Titre II Rapports de service
 
@@ -256,5 +255,4 @@ Modifications :
 | 3. n. : 2A-2C; n.t. : 2 | 04.10.2001 | 01.12.2001 |
 | 4. n. : 9A | 05.10.2001 20.09.2002 | 01.03.2002 01.08.2003 |
 | 5. n. : (d. : 1/3 1/4) 1/3 |  |  |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b | 17.03.2006 | 16.05.2006 |
