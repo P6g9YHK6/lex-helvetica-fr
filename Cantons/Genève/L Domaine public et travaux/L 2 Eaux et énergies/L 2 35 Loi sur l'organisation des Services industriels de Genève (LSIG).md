@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l'organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2005-02-22"
+version_date: "2006-05-16"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 158 à 
 
 ### Art. 1 But <a id="art-1"></a>
 
-1 Les Services industriels de Genève (ci-après : les Services industriels), établissement de droit public genevois fondé sur les articles 158 à 160 de la constitution genevoise, ont pour but de fournir dans le canton de Genève l'eau, le gaz, l'électricité, de l'énergie thermique, ainsi que de traiter des déchets. Les Services industriels ont également pour tâche d'évacuer et de traiter les eaux polluées dans le cadre fixé par la loi; cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l'extérieur du canton et fournir des prestations et des services en matière de télécommunications.(9) 2 Les Services industriels exercent leurs activités dans le respect de la législation applicable en matière d'énergie et conformément aux principes de la conservation de l'énergie, du développement prioritaire des énergies renouvelables et du respect de l'environnement, énoncés à l'article 160C de la constitution genevoise.(5) 3 Les Services industriels de Genève assurent l'exploitation de l'usine d'incinération des ordures ménagères et centre de traitement des déchets spéciaux des Cheneviers, ainsi que des installations accessoires de cette usine conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999.(7) 4 Les Services industriels assurent l'exploitation du réseau primaire au sens de la loi sur les eaux, du 5 juillet 1961, conformément à ladite loi. Cette activité qui leur est déléguée ne peut être supprimée sans l'accord du Grand Conseil.(9) 5 Les Services industriels peuvent créer, acquérir, louer, exploiter tout moyen de production, de transport, de distribution et de vente, assurer tout service se rapportant à la réalisation de leur but. Ils peuvent de même participer à toute entreprise suisse ou étrangère de fourniture d'eau, de gaz, d'électricité, d'énergie thermique, de télécommunications, et passer toute convention destinée à faciliter et garantir l'approvisionnement en eau et en énergie et proposer au Conseil d'Etat tout contrat concernant le traitement des déchets ou des eaux polluées provenant de l'extérieur du canton de Genève ou devant être traitées à l'extérieur de celui-ci.(9) 6 Ils sont tenus de reprendre l'énergie de réseau produite par les autoproducteurs, lorsque les conditions techniques ou de gestion du réseau le permettent. Les conditions de rachat sont fixées par contrat, conformément à l'article 21A, alinéas 2 et 3, de la loi sur l'énergie.(9) Siège 7 Les Services industriels ont leur siège à Genève. (9) Surveillance 8 Ils sont placés sous la surveillance du Conseil d'Etat. (9)
+1 Les Services industriels de Genève (ci-après : les Services industriels), établissement de droit public genevois fondé sur les articles 158 à 160 de la constitution genevoise, ont pour but de fournir dans le canton de Genève l'eau, le gaz, l'électricité, de l'énergie thermique, ainsi que de traiter des déchets. Les Services industriels ont également pour tâche d'évacuer et de traiter les eaux polluées dans le cadre fixé par la loi; cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l'extérieur du canton et fournir des prestations et des services en matière de télécommunications.(9) 2 Les prestations et services fournis par les Services industriels, en matière de télécommunications sont strictement limités à la fourniture de l'infrastructure et à la gestion de bandes passantes, ainsi qu'aux services y associés, à l'exclusion de toute activité liée à la création de contenu.(12) 3 Les Services industriels exercent leurs activités dans le respect de la législation applicable en matière d'énergie et conformément aux principes de la conservation de l'énergie, du développement prioritaire des énergies renouvelables et du respect de l'environnement, énoncés à l'article 160E de la constitution genevoise.(5) 4 Les Services industriels de Genève assurent l'exploitation de l'usine d'incinération des ordures ménagères et centre de traitement des déchets spéciaux des Cheneviers, ainsi que des installations accessoires de cette usine conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999.(7) 5 Les Services industriels assurent l'exploitation du réseau primaire au sens de la loi sur les eaux, du 5 juillet 1961, conformément à ladite loi. Cette activité qui leur est déléguée ne peut être supprimée sans l'accord du Grand Conseil.(9) 6 Les Services industriels peuvent créer, acquérir, louer, exploiter tout moyen de production, de transport, de distribution et de vente, assurer tout service se rapportant à la réalisation de leur but. Ils peuvent de même participer à toute entreprise suisse ou étrangère de fourniture d'eau, de gaz, d'électricité, d'énergie thermique, de télécommunications, et passer toute convention destinée à faciliter et garantir l'approvisionnement en eau et en énergie et proposer au Conseil d'Etat tout contrat concernant le traitement des déchets ou des eaux polluées provenant de l'extérieur du canton de Genève ou devant être traitées à l'extérieur de celui-ci.(9) 7 Ils sont tenus de reprendre l'énergie de réseau produite par les autoproducteurs, lorsque les conditions techniques ou de gestion du réseau le permettent. Les conditions de rachat sont fixées par contrat, conformément à l'article 21A, alinéas 2 et 3, de la loi sur l'énergie.(9) Siège 8 Les Services industriels ont leur siège à Genève. (9) Surveillance 9 Ils sont placés sous la surveillance du Conseil d'Etat. (9)
 
 ### Art. 2 Personnalité <a id="art-2"></a>
 
@@ -305,7 +305,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 05.10.1973 01.01.1974
 
-### Lsur l’organisation des Services industriels de Genève
+### Lsur l'organisation des Services industriels de Genève
 
 Modifications :
 
@@ -336,12 +336,12 @@ n.t. : 1/1, 1/4, 16/2i, 16/2q, 38/a
 | 8. n.t. : 30/1 | 30.08.2001 | 27.10.2001 |
 |---|---|---|
 | 04.10.2001 | 01.01.2003 |
-| 9. n. : (d. : 1/4-7 | 1/5-8) 1/4 |
+| 9. n. : (d. : 1/4-7 | 1/5-8) 1/4; |
 
 n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 
 | 10. n.t. : 16/2n, 18/1 | 24.10.2003 | 30.12.2003 |
 |---|---|---|
 | 11. n. : 42/8 | 17.12.2004 | 22.02.2005 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 16.03.2006 | 16.05.2006 |
+| 12. n. : (d. : 1/2-8 | 1/3-9) 1/2 |
