@@ -4,13 +4,13 @@ nr: "L 1 05"
 title: "Loi sur le domaine public"
 short: "LDPu"
 link: "https://www.lexfind.ch/fe/de/tol/30891"
-version_date: "2003-01-11"
+version_date: "2006-05-16"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
 ---
 
-# Loi sur le domaine public
+# Loi sur le domaine public (LDPu)
 
 Tableau historique
 
@@ -128,7 +128,7 @@ Les demandes de concession de la compétence du Grand Conseil sont soumises à u
 
 Les permissions et les concessions ne sont accordées ou octroyées que sous réserve des droits privés des tiers et aux risques et périls des bénéficiaires.
 
-## Chapitre V Dispositions finales
+## Chapitre V Dispositions finales et transitoires
 
 ### Art. 24 Règlement <a id="art-24"></a>
 
@@ -140,9 +140,9 @@ Demeurent réservées les dispositions particulières des lois et règlements f�
 
 ### Art. 26(6) Emoluments, taxes et redevances <a id="art-26"></a>
 
-1 Les permissions, concessions ou autorisations sont soumises aux émoluments, taxes et redevances calculés conformément aux tarifs fixés par la loi sur les routes et à ses règlements d'application. 2 Pour toute utilisation ou occupation des eaux du domaine public, les montants des taxes et des redevances annuelles varient entre 2 et 500 F au m 3 ou au ml pour les empiétements ou occupations du domaine public, tels que les constructions, et les installations sur les eaux publiques, l'aménagement et la construction de digues, ports, enrochements, brise-lames, jetées, éperons, escaliers, débarcadères, passerelles, terrasses, abris, garages, slips, glissières, palissades, grilles séparatives, mâts, installations d'éclairage, l'utilisation des eaux publiques pour des activités commerciales ou sportives tels que louage de bateaux exigeant un usage accru du domaine public, ski nautique, places d'amarrage (y compris corpsmorts) ou de dépôt sur les eaux publiques ou sur terre lorsqu'il y a empiétement sur le domaine public. 3 Les taxes d'amarrage des bateaux sont fixées dans la loi sur la navigation dans les eaux genevoises. 4 Les règlements d'application fixent le détail des taxes et redevances dans le cadre des montants prévus ci-dessus. 5 Le produit des émoluments, des taxes et redevances provenant des autorisations, concessions et permissions appartient aux communes, s'il s'agit du domaine public communal et à l'Etat dans tous les autres cas. 6 Le requérant et le propriétaire de l'ouvrage empiétant sur le domaine public ou l'utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et redevances.
+1 Les permissions, concessions ou autorisations sont soumises aux émoluments, taxes et redevances calculés conformément aux tarifs fixés par la loi sur les routes et à ses règlements d'application. 2 Pour toute utilisation ou occupation des eaux du domaine public, les montants des taxes et des redevances annuelles varient entre 2 et 500 F au m 3 ou au ml pour les empiétements ou occupations du domaine public, tels que les constructions, et les installations sur les eaux publiques, l'aménagement et la construction de digues, ports, enrochements, brise-lames, jetées, éperons, escaliers, débarcadères, passerelles, terrasses, abris, garages, slips, glissières, palissades, grilles séparatives, mâts, installations d'éclairage, l'utilisation des eaux publiques pour des activités commerciales ou sportives tels que louage de bateaux exigeant un usage accru du domaine public, ski nautique, places d'amarrage (y compris corpsmorts) ou de dépôt sur les eaux publiques ou sur terre lorsqu'il y a empiétement sur le domaine public. 3 Les redevances pour l'amarrage et le dépôt des bateaux sont fixées dans la loi sur la navigation dans les eaux genevoises. (7) 4 Les règlements d'application fixent le détail des taxes et redevances dans le cadre des montants prévus ci-dessus. 5 Le produit des émoluments, des taxes et redevances provenant des autorisations, concessions et permissions appartient aux communes, s'il s'agit du domaine public communal et à l'Etat dans tous les autres cas. 6 Le requérant et le propriétaire de l'ouvrage empiétant sur le domaine public ou l'utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et redevances.
 
-### Art. 27(2) Disposition transitoire <a id="art-27"></a>
+### Art. 27(2) Dispositions transitoires <a id="art-27"></a>
 
 En dérogation à l'article 18, les permissions ou concessions accordées ou octroyées antérieurement à la présente loi ne sont transmissibles qu'avec l'autorisation de l'autorité compétente en vertu de ladite loi, sous réserve des dispositions contractuelles en matière de concession.
 
@@ -169,5 +169,4 @@ a. : 14
 | 4. n. : 16/2 | 09.06.2000 | 20.10.2000 |
 | 5. a. : 15/2 | 06.04.2001 | 02.06.2001 |
 | 6. n.t. : 7, 26 | 15.11.2002 | 11.01.2003 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 7. n.t. : 26/3 | 17.03.2006 | 16.05.2006 |
