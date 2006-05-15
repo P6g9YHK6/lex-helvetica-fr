@@ -4,7 +4,7 @@ nr: "J 4 05"
 title: "Loi sur l'assistance publique"
 short: "LAP"
 link: "https://www.lexfind.ch/fe/de/tol/31255"
-version_date: "2004-04-15"
+version_date: "2006-05-16"
 type: "Loi"
 in_force_since: "2004-04-15"
 source_format: "pdf"
@@ -67,17 +67,13 @@ Les prestations d'assistance sont incessibles et insaisissables.
 
 1 Exceptionnellement, une aide financière peut être accordée à une personne propriétaire d'un bien immobilier, en particulier si ce bien lui sert de demeure permanente. L'immeuble peut être grevé d'une hypothèque au profit de l'organisme d'assistance. 2 Il est accordé à l'office et à l'Hospice général en garantie du remboursement des prestations accordées une hypothèque légale qui, en dérogation à l'article 836 du code civil, doit être inscrite au registre foncier; l'intéressé en est informé préalablement. 3 Peuvent être grevés de cette hypothèque les immeubles inscrits au registre foncier au nom de l'intéressé ou au nom de son conjoint non séparé de corps ni de fait. 4 L'inscription, de même que la radiation ont lieu sur réquisition de la direction de l'office ou du président du conseil d'administration de l'Hospice général. 5 Cette hypothèque prend rang après celles qui sont inscrites antérieurement; elle profite des cases libres. 6 Conformément à l'article 807 du code civil, l'inscription d'une hypothèque rend la dette d'assistance imprescriptible.
 
-### Art. 6 Couverture du déficit <a id="art-6"></a>
-
-Le déficit des organismes chargés de l'assistance publique est couvert par un crédit porté chaque année au budget de l'Etat.
+### Art. 6(11) <a id="art-6"></a>
 
 ### Art. 7 Obligation de renseigner <a id="art-7"></a>
 
-1 Les personnes qui sollicitent une aide sont tenues, sous peine de refus des prestations, de fournir aux organismes d'assistance tous les renseignements utiles sur leur situation personnelle et financière, ainsi que de leur communiquer tout changement de nature à modifier les prestations dont elles bénéficient. 2 Les fonctionnaires et employés des organismes chargés de l'assistance sont tenus de renseigner leurs supérieurs hiérarchiques et le département. 3 Les autorités administratives et judiciaires, les employeurs et les organismes s'occupant de la personne qui sollicite une aide sont tenus de fournir gratuitement aux organismes d'assistance les renseignements et pièces nécessaires à l'application de la présente loi.(5)
+1 Les personnes qui sollicitent une aide sont tenues, sous peine de refus des prestations, de fournir aux organismes d'assistance tous les renseignements utiles sur leur situation personnelle et financière, ainsi que de leur communiquer tout changement de nature à modifier les prestations dont elles bénéficient. 2 (11) 3 Les autorités administratives et judiciaires, les employeurs et les organismes s'occupant de la personne qui sollicite une aide sont tenus de fournir gratuitement aux organismes d'assistance les renseignements et pièces nécessaires à l'application de la présente loi.(5)
 
-### Art. 8(8) Secret de fonction <a id="art-8"></a>
-
-1 Les membres du personnel chargés de l'assistance sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel des organismes d'assistance chargés d'effectuer des enquêtes en lien avec l'octroi de prestations d'aide sociale sont assermentés par le Conseil d'Etat conformément à la loi sur la prestation des serments, du 24 septembre 1965.(9) 4 Les membres du personnel chargés d'appliquer la présente loi qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l'exercice de leurs fonctions doivent demander sans retard au conseil d'administration de l'Hospice général, par l'intermédiaire de leur direction, l'autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l'autorisation reçue.(9) 5 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. (9) 6 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. (9) 7 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le conseil d'administration de l'Hospice général, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d'Etat.(9)
+### Art. 8(11) <a id="art-8"></a>
 
 ## Chapitre II(5)
 
@@ -85,57 +81,7 @@ Le déficit des organismes chargés de l'assistance publique est couvert par un 
 
 ## Chapitre III Hospice général
 
-### Art. 14(5) Statut et mission <a id="art-14"></a>
-
-1 L'Hospice général est un établissement de droit public, doté de la personnalité juridique. Il est géré par un conseil d'administration. 2 L'Hospice général est chargé d'appliquer la politique sociale définie par le Grand Conseil et le Conseil d'Etat. 3 Il collabore avec les communes et les organismes privés actifs dans le domaine social. 4 L'Hospice général est responsable des unités d'action sociale des centres d'action sociale et de santé. Afin de garantir l'égalité de traitement de tous ses bénéficiaires, il veille à une juste répartition des effectifs.(7)
-
-### Art. 15(5) Composition <a id="art-15"></a>
-
-1 Le conseil d'administration de l'Hospice général est composé de la manière suivante :
-
-- a) un président, nommé par le Conseil d'Etat, qui ne peut être ni un conseiller d'Etat, ni un fonctionnaire de l'Etat;
-- b) un membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
-- c) 4 membres désignés par le Conseil d'Etat;
-- d) 3 membres désignés par les communes genevoises, dont l'un est désigné par la Ville de Genève et les deux autres par l'Association des communes genevoises;
-- e) 2 membres élus par le personnel. En outre, le directeur général assiste aux séances avec voix consultative. 2 Le conseil d'administration est élu pour une durée de 4 ans. Son mandat commence le 1 er mars de l'année qui suit celle du renouvellement du Grand Conseil et du Conseil d'Etat.
-
-### Art. 16(5) Administrateurs <a id="art-16"></a>
-
-1 Les administrateurs désignés par le Grand Conseil, le Conseil d'Etat et les communes sont de nationalité suisse. Ils doivent être choisis en fonction de leurs compétences et de leur expérience dans les domaines de la politique sociale et de la gestion. Ils représentent les diverses tendances de la vie économique, sociale et politique du canton. 2 Les administrateurs sont rééligibles deux fois. Toute vacance doit être repourvue. Les administrateurs ne peuvent pas se faire remplacer. 3 Les 2 administrateurs désignés par le personnel sont élus au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l'exception de la disposition concernant le cumul. N'étant pas soumis à l'obligation d'être Suisses, ils doivent être choisis au sein du personnel ayant droit de vote. 4 Ont droit de vote pour élire ces 2 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli sans discontinuer leur période probatoire et qui doivent au moins la moitié de leur temps à leur fonction. 5 Les délégués du personnel perdent leur qualité d'administrateur s'ils cessent leur activité à l'Hospice général. 6 Les administrateurs touchent une indemnité pour chaque séance à laquelle ils assistent. 7 Les administrateurs, quel que soit leur mode de nomination, ne doivent être ni directement ni indirectement fournisseurs de l'Hospice général ou chargés de travaux pour son compte. 8 Les administrateurs sont personnellement responsables envers l'établissement des dommages qu'ils causent en manquant, consciemment ou par négligence, aux devoirs de leur fonction. 9 L'administrateur qui n'assiste pas à la moitié des séances du conseil d'administration au cours d'un exercice est réputé démissionnaire de plein droit, sauf motif valable accepté par le Conseil d'Etat. 10 Quel que soit le mode de nomination, le Conseil d'Etat peut en tout temps révoquer un membre du conseil d'administration pour justes motifs. Est notamment considéré comme tel le fait que le membre du conseil d'administration s'est rendu coupable d'un acte grave, n'a pas respecté le secret des délibérations, a manqué à ses devoirs ou est devenu incapable de bien gérer.
-
-### Art. 17(5) Compétences générales <a id="art-17"></a>
-
-1 Le conseil d'administration est le pouvoir supérieur de l'Hospice général. 2 Sous réserve des compétences du Grand Conseil et du Conseil d'Etat, le conseil d'administration est investi des pouvoirs les plus étendus pour la gestion de l'Hospice général. Il a notamment les attributions suivantes :
-
-- a) il ordonne, par règlement, son mode de fonctionnement et de représentation ainsi que l'exercice de la surveillance sur l'Hospice général;
-- b) il fixe les compétences du conseil de direction et détermine les tâches qui lui sont déléguées;
-- c) il administre les biens de l'Hospice général conformément à la loi et fixe la politique immobilière;
-- d) il veille à l'organisation adéquate des départements et des services d'administration générale;
-- e) il détermine les attributions du directeur général et des cadres supérieurs;
-- f) il veille à l'élaboration d'une planification financière et adopte chaque année : 1° le budget d'exploitation et le budget d'investissement, 2° les comptes de clôture, soit bilan et comptes de profits et pertes, 3° le rapport de gestion qui sera présenté au Conseil d'Etat pour approbation;
-- g) il désigne l'organe de révision et se prononce sur son rapport annuel;
-- h) il arrête les programmes de travaux de sa compétence et contrôle l'emploi des sommes prévues pour leur exécution;
-- i) il établit le statut du personnel après concertation avec les organisations représentatives du personnel;
-- j) il nomme et révoque les fonctionnaires de l'Hospice général;
-- k) il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement de l'Hospice général;
-- l) il statue sur les questions de politique générale de l'Hospice général et prend toutes les dispositions pour l'exécution de la mission qui lui est assignée par la loi, ordonne toutes études et tous actes que requièrent la bonne administration de l'établissement et le développement de son activité.
-
-### Art. 18(5) Séances <a id="art-18"></a>
-
-1 Le conseil d'administration se réunit aussi souvent que l'exige l'intérêt de l'établissement. 2 Il est convoqué par le président ou, à défaut, par le vice-président. 3 Il est aussi convoqué si 4 administrateurs au moins ou le Conseil d'Etat le demandent. 4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d'administration peut alors délibérer valablement, quel que soit le nombre des administrateurs présents. 5 Les décisions sont prises à la majorité des membres présents, le président ne prenant pas part au vote. En cas d'égalité, le président départage. 6 Les délibérations du conseil d'administration sont constatées par des procès-verbaux, avec mention des membres présents.
-
-### Art. 19(5) Conseil de direction <a id="art-19"></a>
-
-1 Le conseil de direction se compose de 5 membres. Le président et le vice-président du conseil d'administration en font partie de droit. Les 3 membres sont élus pour 2 ans en son sein, par le conseil d'administration. Ils sont rééligibles. 2 Le conseil de direction est présidé par le président du conseil d'administration. 3 Les membres du conseil d'administration choisis parmi le personnel de l'établissement ne peuvent faire partie du conseil de direction. 4 Le secrétariat du conseil de direction est assumé par le secrétariat de la direction générale.
-
-### Art. 20(5) Approbation du Conseil d'Etat <a id="art-20"></a>
-
-Sont soumises à l'approbation du Conseil d'Etat les décisions du conseil d'administration relatives :
-
-- a) aux règlements internes;
-- b) au statut du personnel;
-- c) aux budgets et aux comptes;
-- d) à la nomination et à la révocation du directeur général.
+## [Art. 14, 15, 16, 17, 18, 19, 20] (11)
 
 ### Art. 21(5) Aide fournie par l'Hospice général <a id="art-21"></a>
 
@@ -154,15 +100,7 @@ Chaque centre d'action sociale et de santé comprend une unité d'action sociale
 - c) elle favorise la circulation de l'information entre les différents services, publics et privés, d'aide sociale et d'aide et de soins à domicile;
 - d) elle participe aux actions sociales communautaires décidées par le centre d'action sociale et de santé.
 
-### Art. 22(5) Biens et revenus <a id="art-22"></a>
-
-1 Les biens propres de l'Hospice général sont ceux qui figurent au bilan de l'institution lors de l'entrée en vigueur de la présente loi et ceux qui lui sont dévolus par la suite comme dons et legs ayant une affectation spéciale. 2 Ses revenus se composent :
-
-- a) du produit de ses biens propres;
-- b) des subventions fédérales et cantonales;
-- c) des dons et legs sans affectation spéciale;
-- d) de la part du produit du droit des pauvres revenant à l'Hospice général à teneur de l'article 443 de la loi générale sur les contributions publiques;
-- e) de toutes autres prestations en sa faveur prévues par les lois et règlements. 3 Les biens immobiliers de l'Hospice général peuvent être aliénés conformément aux dispositions de l'article 80A de la constitution genevoise et de l'article 41, alinéa 1, de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
+### Art. 22(11) <a id="art-22"></a>
 
 ## Chapitre IV Remboursement et prescription
 
@@ -269,3 +207,4 @@ n.t. : 1/5, 23, 24, chap. V, 26/1c
 
 | 10. n. : 2/2 | 13.02.2004 | 15.04.2004 |
 |---|---|---|
+| 11. a. : 6, 7/2, 8, 14-20, 22 | 17.03.2006 | 16.05.2006 |

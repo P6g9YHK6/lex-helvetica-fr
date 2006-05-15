@@ -4,13 +4,13 @@ nr: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 short: "LFPark"
 link: "https://www.lexfind.ch/fe/de/tol/31059"
-version_date: "2004-03-13"
+version_date: "2006-05-16"
 type: "Loi"
 in_force_since: "2004-03-13"
 source_format: "pdf"
 ---
 
-# Loi sur la Fondation des parkings(1)
+# Loi sur la Fondation des parkings(1) (LFPark)
 
 Tableau historique
 
@@ -54,7 +54,7 @@ Les ressources financières de la fondation sont constituées par :
 
 - a) l'octroi éventuel d'un appui financier de l'Etat alloué par le Grand Conseil sous forme de prêts, de subventions, d'enveloppe financière dans le cadre d'un accord de prestations, de dotations en capital;
 - b) ses recettes d'exploitation et le rendement de son capital;
-- c) le produit net des taxes provenant des macarons est versé à la fondation pour la construction et l'exploitation de parcs de stationnement destinés aux habitants et aux parcs relais (P+R) (loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, H 1 05, art. 7A);
+- c) le produit net des taxes provenant des macarons est versé à la fondation pour la construction et l'exploitation de parcs de stationnement destinés aux habitants et aux parcs relais (P+R) (loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, art. 7A);
 - d) les dons, legs et subventions accordés par des tiers.
 
 ## Art. 8 Garantie des emprunts <a id="art-8"></a>
@@ -90,7 +90,7 @@ Les organes de la fondation sont :
 
 La fondation est gérée par un Conseil de fondation formé de :
 
-- a) 3 représentants de l'Etat, dont le conseiller d'Etat chargé du département de l'intérieur, de l'agriculture et de l'environnement, désignés par le Conseil d'Etat;
+- a) 3 représentants de l'Etat, dont le conseiller d'Etat chargé du département du territoire, (2) désignés par le Conseil d'Etat;
 - b) 2 représentants du Conseil administratif de la Ville de Genève, désignés par ce conseil;
 - c) 1 représentant de l'association des communes genevoises, désigné par celle-ci;
 - d) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
@@ -106,7 +106,7 @@ Le conseiller d'Etat délégué, membre du conseil de fondation, est chargé de 
 
 ## Art. 14 Durée du mandat <a id="art-14"></a>
 
-1 Quel que soit leur mode de nomination les membres du Conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu'à la première séance du nouveau Conseil de fondation, convoqué par le Conseil d'Etat. 2 Le mandat de conseiller d'Etat et celui de conseiller administratif délégués prennent fin à l'expiration de leur charge publique. 3 La limite d'âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965 (A 2 20). Cette disposition ne s'applique pas au mandat de conseiller d'Etat et de conseiller administratif délégués. 4 En cas de décès, de démission ou d'exclusion d'un membre du Conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu'au renouvellement du conseil.
+1 Quel que soit leur mode de nomination les membres du Conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu'à la première séance du nouveau Conseil de fondation, convoqué par le Conseil d'Etat. 2 Le mandat de conseiller d'Etat et celui de conseiller administratif délégués prennent fin à l'expiration de leur charge publique. 3 La limite d'âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965. Cette disposition ne s'applique pas au mandat de conseiller d'Etat et de conseiller administratif délégués. 4 En cas de décès, de démission ou d'exclusion d'un membre du Conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu'au renouvellement du conseil.
 
 ## Art. 15 Indemnités <a id="art-15"></a>
 
@@ -122,15 +122,15 @@ Les membres du Conseil de fondation, quel que soit leur mode de désignation, ne
 
 ## Art. 18 Comptabilité <a id="art-18"></a>
 
-1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993 (D 1 05). 2 Elle tient une comptabilité adaptée à sa nature et à l'étendue de ses activités. 3 Les comptes de la fondation doivent contenir de manière distincte l'ensemble des charges financières et des amortissements de ses ouvrages et de ceux qui lui sont confiés par l'Etat. 4 La présentation des comptes doit notamment permettre d'identifier les charges et revenus par activité et/ou par type d'ouvrage.
+1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. 2 Elle tient une comptabilité adaptée à sa nature et à l'étendue de ses activités. 3 Les comptes de la fondation doivent contenir de manière distincte l'ensemble des charges financières et des amortissements de ses ouvrages et de ceux qui lui sont confiés par l'Etat. 4 La présentation des comptes doit notamment permettre d'identifier les charges et revenus par activité et/ou par type d'ouvrage.
 
 ## Art. 19 Surveillance <a id="art-19"></a>
 
 La fondation est placée sous la surveillance du Conseil d'Etat. Le budget d'exploitation et de construction, le bilan, les comptes et le rapport de gestion, acceptés par la fondation, sont soumis chaque année à son approbation.
 
-## Art. 20 Rapport au Grand Conseil <a id="art-20"></a>
+## Art. 20(3) Rapport au Grand Conseil <a id="art-20"></a>
 
-Le Conseil d'Etat soumet chaque année un rapport sur la gestion et la situation financière de la fondation à l'approbation du Grand Conseil.
+Le Conseil d'Etat soumet à l'approbation du Grand Conseil, chaque année, au plus tard le 30 septembre, un rapport sur la gestion et les comptes de la fondation de l'année précédente.
 
 ## Art. 21 Personnel <a id="art-21"></a>
 
@@ -150,7 +150,7 @@ Les statuts de la fondation sont annexés à la présente loi. Toute modificatio
 
 ## Art. 25 Clause abrogatoire <a id="art-25"></a>
 
-La loi sur la fondation pour la construction et l'exploitation des parcs de stationnement, du 25 octobre 1968 (PA 315.00), est abrogée.
+La loi sur la fondation pour la construction et l'exploitation des parcs de stationnement, du 25 octobre 1968, est abrogée.
 
 ## Art. 26 Entrée en vigueur <a id="art-26"></a>
 
@@ -168,3 +168,7 @@ Modifications :
 |---|---|---|
 
 n.t. : intitulé de la loi; a. : 13/2
+
+| 2. n.t. : rectification selon 7C/1, B 2 05 (13) | 28.02.2006 | 28.02.2006 |
+|---|---|---|
+| 3. n.t. : 20 | 16.03.2006 | 16.05.2006 |

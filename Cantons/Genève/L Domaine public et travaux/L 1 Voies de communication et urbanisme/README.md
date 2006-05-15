@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2003-01-11 |
+| [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2006-05-16 |
 | [L 1 05.04](L%201%2005.04%20R%C3%A8glement%20sur%20l%E2%80%99occupation%20des%20eaux%20publiques%20--%20L%202%2010.01%20%28ROEP%29.md) | Règlement sur l’occupation des eaux publiques --> L 2 10.01 | ROEP | 1998-12-29 | 2006-02-28 |
 | [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2003-10-25 |
 | [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 1999-11-04 |
