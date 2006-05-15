@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.420.454.1](0.420.454.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Italienne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282003%29.md) | Accord du 14 mai 2003 entre le Conseil fédéral suisse et le Gouvernement de la République Italienne relatif à la coopération scientifique et technologique (avec annexe) |  | 2006-05-16 | 2006-05-16 ([RO 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.513.1](0.420.513.1%20Accord%20de%20coop%C3%A9ration%20scientifique%20et%20technologique%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20d%27une%20part%E2%80%A6%20%282004%29.md) | Accord du 16 janvier 2004 de coopération scientifique et technologique entre la Confédération suisse d'une part, et la Communauté européenne et la Communauté européenne de l'énergie atomique, d'autre part (avec annexes) |  | 2006-05-16 | 2006-05-16 ([RO 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
 | [0.420.514.26](0.420.514.26%20Accord%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20terminologie%20sous%20forme%20d%27%C3%A9change%20de%20lettres%20avec%E2%80%A6%20%281987%29.md) | Accord de coopération du 13 novembre 1987 en matière de terminologie sous forme d'échange de lettres entre la Confédération suisse et la Communauté économique européenne, la Communauté européenne du charbon et de l'acier et la Communauté européenne de l'énergie atomique (avec annexes) |  | 1987-12-23 | 1987-12-23 ([RO 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
 | [0.420.518](0.420.518%20Accord-cadre%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20les%20Communaut%C3%A9s%20europ%C3%A9ennes%20%281986%29.md) | Accord-cadre du 8 janvier 1986 de coopération scientifique et technique entre la Confédération suisse et les Communautés européennes |  | 1987-07-17 | 1987-07-17 ([RO 1986 183](https://fedlex.data.admin.ch/eli/oc/1986/183_183_183)) |
