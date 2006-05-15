@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d'application du code pénal et d'autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2003-07-12"
+version_date: "2006-05-16"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -107,9 +107,9 @@ Le directeur du service de protection de la jeunesse et le Tribunal de la jeunes
 
 ## Chapitre II(1) Autres autorités
 
-### Art. 8(11) Chef du département de justice, police et sécurité <a id="art-8"></a>
+### Art. 8(11) Chef du département des institutions(17) <a id="art-8"></a>
 
-1 (16) 2 (16) 3 Le chef du département de justice, police et sécurité est compétent pour statuer sur la libération conditionnelle (art. 38, code pénal) des personnes condamnées à la réclusion pour trois ans au plus ou à l'emprisonnement. 4 Dans les cas visés par l'alinéa précédent, le chef du département de justice, police et sécurité est également compétent pour :
+1 (16) 2 (16) 3 Le chef du département des institutions(17) est compétent pour statuer sur la libération conditionnelle (art. 38, code pénal) des personnes condamnées à la réclusion pour trois ans au plus ou à l'emprisonnement. 4 Dans les cas visés par l'alinéa précédent, le chef du département des institutions (17) est également compétent pour :
 
 - a) fixer les conditions de la libération et les règles de conduite à imposer aux personnes libérées (art. 38, ch. 2 et 3, code pénal);
 - b) prendre les décisions concernant l'expulsion (art. 55, ch. 2 et 3, code pénal);
@@ -118,7 +118,7 @@ Le directeur du service de protection de la jeunesse et le Tribunal de la jeunes
 
 ### Art. 8A(11) Commission de libération conditionnelle <a id="art-8a"></a>
 
-1 La commission de libération conditionnelle est l'autorité compétente pour statuer sur la libération conditionnelle des délinquants d'habitude (art. 42, 45, code pénal), des jeunes adultes (art. 100 ter, code pénal), des personnes condamnées à la réclusion pour plus de trois ans (art. 38, code pénal) et, à la demande du chef du département de justice, police et sécurité, sur celle des condamnés à d'autres peines. 2 Dans les cas visés par l'alinéa précédent, la commission de libération conditionnelle est également compétente pour :
+1 La commission de libération conditionnelle est l'autorité compétente pour statuer sur la libération conditionnelle des délinquants d'habitude (art. 42, 45, code pénal), des jeunes adultes (art. 100 ter, code pénal), des personnes condamnées à la réclusion pour plus de trois ans (art. 38, code pénal) et, à la demande du chef du département des institutions,(17) sur celle des condamnés à d'autres peines. 2 Dans les cas visés par l'alinéa précédent, la commission de libération conditionnelle est également compétente pour :
 
 - a) fixer les conditions de la libération et les règles de conduite à imposer aux personnes libérées (art. 38, ch. 2 et 3, 42, ch. 4, 45, ch. 2 et 3, et 100 ter, code pénal);
 - b) prendre les décisions concernant l'expulsion (art. 55, ch. 2 et 3, code pénal);
@@ -164,8 +164,7 @@ Le Conseil d'Etat est l'autorité compétente :
 - e) pour décider du transfert des jeunes adultes condamnés dans un établissement particulier (art. 100 bis, ch. 4, code pénal);
 - f) pour autoriser un acte de procédure à faire dans le canton pour une autorité ou un tribunal d'un autre canton (art. 355, code pénal);
 - g) pour prendre toutes mesures utiles dans les cas d'extradition intercantonale ou internationale;
-- h) pour désigner les médecins spécialisés autorisés à donner leur avis conformément à l'article 120 du code pénal, et pour désigner l'autorité compétente pour recevoir les avis prévus à ce même article 120;
-- i) pour exercer la direction de l'office du casier judiciaire (art. 359, code pénal) et pour ordonner la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, et 49, ch. 4, al. 2, code pénal).
+- h) pour exercer la direction de l'office du casier judiciaire (art. 359, code pénal) et pour ordonner la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, et 49, ch. 4, al. 2, code pénal).(18)
 
 ### Art. 14 Délégation de pouvoir <a id="art-14"></a>
 
@@ -211,7 +210,7 @@ Conformément aux dispositions du code de procédure pénale, les jugements du T
 
 ### Art. 22(1) Exécution des peines et mesures <a id="art-22"></a>
 
-Le département de justice, police et sécurité pourvoit à l'exécution des peines et mesures (art. 90, al. 2, DPA).
+Le département des institutions(17) pourvoit à l'exécution des peines et mesures (art. 90, al. 2, DPA).
 
 ### Art. 23(1) Indemnisation <a id="art-23"></a>
 
@@ -249,7 +248,7 @@ En cas d'urgence, sont de la compétence du chef de la police et des officiers d
 
 ### Art. 30(4) Exécution de l'extradition <a id="art-30"></a>
 
-Le département de justice, police et sécurité exécute la décision d'extradition (art. 57, al. 1, EIMP).
+Le département des institutions(17) exécute la décision d'extradition (art. 57, al. 1, EIMP).
 
 ## Chapitre III(4) Entraide judiciaire
 
@@ -396,7 +395,8 @@ Modifications :
 | 4. n. : (d. : titre IV titre VI (25 49)) titre IV-V (25-48); |  |  |
 | n.t. : intitulé de la loi, 1 |  |  |
 | 5. n.t. : 5 | 10.05.1985 | 06.07.1985 |
-| 6. n. : 2/2 (sous-note), 6/d; n.t. : 2 (note); | 19.09.1986 | 15.11.1986 |
+| 6. n. : 2/2 (sous-note), 6/d; | 19.09.1986 | 15.11.1986 |
+| n.t. : 2 (note); |  |  |
 | a. : 3 |  |  |
 | 7. n. : 5/2 | 08.06.1990 | 11.08.1990 |
 | 8. n.t. : 4 ch. 24; a. : 4 ch. 22-23 | 18.02.1994 | 23.04.1994 |
@@ -412,5 +412,5 @@ Modifications :
 | 16. n. : (d. : titre VI titre VII) titre VI, 48A-48B; |  |  |
 | n.t. : 1/1; |  |  |
 | a. : 8/1-2 |  |  |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 17. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (8, 8A, 22, 30) | 28.02.2006 17.03.2006 | 28.02.2006 16.05.2006 |
+| 18. a. : 13/h (d. : 13/i 13/h) |  |  |
