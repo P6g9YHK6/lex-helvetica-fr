@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [E 4 05](E%204%2005%20Loi%20p%C3%A9nale%20genevoise%20%28LPG%29.md) | Loi pénale genevoise | LPG | 2005-01-01 | 2005-01-01 |
-| [E 4 10](E%204%2010%20Loi%20d%E2%80%99application%20du%20code%20p%C3%A9nal%20suisse%20et%20d%E2%80%99autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20p%C3%A9nale%20%28LaCP%29.md) | Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale | LaCP | 2003-07-12 | 2003-07-12 |
+| [E 4 10](E%204%2010%20Loi%20d%E2%80%99application%20du%20code%20p%C3%A9nal%20suisse%20et%20d%E2%80%99autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20p%C3%A9nale%20%28LaCP%29.md) | Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale | LaCP | 2003-07-12 | 2006-05-16 |
 | [E 4 10.04](E%204%2010.04%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20du%20code%20p%C3%A9nal%20suisse%20en%20mati%C3%A8re%20d%27interruption%20de%20grossesse%20non%E2%80%A6%20%28RCPIG%29.md) | Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse non punissable | RCPIG | 2003-04-03 | 2003-04-03 |
 | [E 4 10.08](E%204%2010.08%20R%C3%A8glement%20d%C3%A9signant%20les%20autorit%C3%A9s%20comp%C3%A9tentes%20en%20mati%C3%A8re%20d%E2%80%99application%20du%20code%20p%C3%A9nal%20%28RACP%29.md) | Règlement désignant les autorités compétentes en matière d’application du code pénal | RACP | 1994-01-01 | 2006-02-28 |
 | [E 4 10.12](E%204%2010.12%20R%C3%A8glement%20de%20l%E2%80%99office%20cantonal%20du%20casier%20judiciaire%20%28ROCCJ%29.md) | Règlement de l’office cantonal du casier judiciaire | ROCCJ | 1994-01-01 | 2006-02-28 |
