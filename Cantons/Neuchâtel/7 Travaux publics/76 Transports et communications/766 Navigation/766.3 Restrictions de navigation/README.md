@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [766.33](766.33%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20la%20navigation%20dans%20la%20r%C3%A9gion%20de%20la%20plage%20de%20Boudry.md) | Arrêté réglementant la navigation dans la région de la plage de Boudry |  | 1965-12-24 | 1965-12-24 |
 | [766.34](766.34%20Arr%C3%AAt%C3%A9%20concernant%20la%20police%20de%20la%20navigation%20dans%20les%20bassins%20du%20Doubs.md) | Arrêté concernant la police de la navigation dans les bassins du Doubs |  | 1969-07-22 | 1969-07-22 |
 | [766.35](766.35%20Arr%C3%AAt%C3%A9%20concernant%20la%20navigation%20dans%20les%20baies%20de%20Witzwil%20et%20de%20la%20T%C3%A8ne%20et%20dans%20la%20partie%E2%80%A6.md) | Arrêté concernant la navigation dans les baies de Witzwil et de la Tène et dans la partie neuchâteloise du canal de la Thielle |  | 1972-09-12 | 1972-09-12 |
+| [766.350](766.350%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20le%20canal%20de%20la%20Vieille%20Thielle.md) | Arrêté interdisant la navigation dans le canal de la Vieille Thielle |  | 2006-05-17 | 2006-05-17 |
 | [766.36](766.36%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20entre%20le%20quai%20de%20Champ-Bougin%E2%80%A6.md) | Arrêté interdisant la navigation dans les eaux bordant la rive entre le quai de Champ-Bougin et le port de Serrières |  | 1983-01-19 | 1983-01-19 |
 | [766.37](766.37%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20les%20piscines%20du%20Nid-du-Cr%C3%B4%2C%20territoire%20de%20la%20ville%E2%80%A6.md) | Arrêté interdisant la navigation devant les piscines du Nid-du-Crô, territoire de la ville de Neuchâtel |  | 1990-07-04 | 1990-07-04 |
 | [766.370](766.370%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20le%20port%20du%20service%20cantonal%20des%20automobiles%E2%80%A6.md) | Arrêté interdisant la navigation dans le port du service cantonal des automobiles et de la navigation, au Nid-du-Crô, à Neuchâtel |  | 1998-01-28 | 1998-01-28 |
