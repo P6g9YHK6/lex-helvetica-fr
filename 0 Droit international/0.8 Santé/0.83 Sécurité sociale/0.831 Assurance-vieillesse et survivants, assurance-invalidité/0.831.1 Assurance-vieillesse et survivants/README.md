@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 92](https://img.shields.io/badge/Actes-92-A3261F)
+![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.831.102](0.831.102%20Convention%20no%20102%20concernant%20la%20norme%20minimum%20de%20la%20s%C3%A9curit%C3%A9%20sociale%20%281952%29.md) | Convention n<sup>o</sup> 102 du 28 juin 1952 concernant la norme minimum de la sécurité sociale (avec annexe) |  | 1978-10-18 | 2002-01-21 ([RO 2002 2661](https://fedlex.data.admin.ch/eli/oc/2002/367)) |
 | [0.831.104](0.831.104%20Code%20Europ%C3%A9en%20de%20S%C3%A9curit%C3%A9%20sociale%20%281964%29.md) | Code Européen de Sécurité sociale du 16 avril 1964 (avec annexe et addenda) |  | 1978-09-17 | 2004-08-27 ([RO 1978 1491](https://fedlex.data.admin.ch/eli/oc/1978/1491_1491_1491)) |
+| [0.831.105](0.831.105%20Convention%20no%20128%20concernant%20les%20prestations%20d%27invalidit%C3%A9%2C%20de%20vieillesse%20et%20de%20survivants%20%281967%29.md) | Convention n<sup>o</sup> 128 du 29 juin 1967 concernant les prestations d'invalidité, de vieillesse et de survivants (avec annexe) |  | 1978-09-13 | 2006-05-18 ([RO 1978 1491](https://fedlex.data.admin.ch/eli/oc/1978/1491_1491_1491)) |
 | [0.831.107](0.831.107%20Accord%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%20des%20bateliers%20rh%C3%A9nans%20adopt%C3%A9%20par%20la%20Conf%C3%A9rence%E2%80%A6%20%28r%C3%A9vis%C3%A9%29.md) | Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans adopté par la Conférence gouvernementale chargée de réviser l'accord du 13 février 1961 concernant la sécurité sociale des bateliers rhénans (révisé) (avec annexes) |  | 1987-12-01 | 1993-04-14 ([RO 1988 419](https://fedlex.data.admin.ch/eli/oc/1988/419_419_419)) |
 | [0.831.107.1](0.831.107.1%20Arrangement%20administratif%20pour%20l%27application%20de%20l%27Accord%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%E2%80%A6%20%281987%29.md) | Arrangement administratif du 26 novembre 1987 pour l'application de l'Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans (avec annexes) |  | 1987-12-01 | 1987-12-01 ([RO 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Convention%20europ%C3%A9enne%20relative%20%C3%A0%20la%20protection%20sociale%20des%20agriculteurs%20%281974%29.md) | Convention européenne du 6 mai 1974 relative à la protection sociale des agriculteurs (avec annexe) |  | 1977-06-17 | 1989-07-01 ([RO 1975 2239](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
