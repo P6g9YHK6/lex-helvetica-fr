@@ -2,15 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [633.0](633.0%20Loi%20instituant%20un%20imp%C3%B4t%20sur%20les%20successions%20et%20sur%20les%20donations%20entre%20vifs%20%28LSucc%29.md) | Loi instituant un impôt sur les successions et sur les donations entre vifs | LSucc | 2004-07-01 | 2004-07-01 |
-| [633.11](633.11%20Arr%C3%AAt%C3%A9%20fixant%20les%20d%C3%A9lais%20pour%20l%27%C3%A9tablissement%20et%20le%20paiement%20des%20comptes%20d%27%C3%A9molument%20de%20d%C3%A9volution%E2%80%A6.md) | Arrêté fixant les délais pour l'établissement et le paiement des comptes d'émolument de dévolution d'hérédité |  | 1929-05-14 | 1929-05-14 |
-| [633.2](633.2%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20des%20articles%2041%20et%2042%20de%20la%20loi%20concernant%20la%20perception%20d%27un%20droit%E2%80%A6.md) | Arrêté d'exécution des articles 41 et 42 de la loi du 21 mai 1912 concernant la perception d'un droit sur les successions et sur les donations entre vifs et des articles 6 et 7 nouveaux de la loi du 10 novembre 1920 concernant l'application de l'article 551 du code civil suisse et la perception d'un émolument en cas de dévolution d'hérédité |  | 1984-04-01 | 1984-04-01 |
 | [633.401](633.401%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Zurich%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Zurich concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1960-02-01 | 1960-02-01 |
 | [633.402](633.402%20Convention%20entre%20les%20cantons%20d%27Appenzell%2C%20Rhodes%20Ext%C3%A9rieures%2C%20et%20de%20Neuch%C3%A2tel%20concernant%E2%80%A6.md) | Convention entre les cantons d'Appenzell, Rhodes Extérieures, et de Neuchâtel concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1969-05-09 | 1969-05-09 |
 | [633.403](633.403%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Fribourg%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Fribourg concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1970-01-01 | 1970-01-01 |

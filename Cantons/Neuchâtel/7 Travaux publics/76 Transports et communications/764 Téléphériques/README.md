@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [764.10](764.10%20Arr%C3%AAt%C3%A9%20concernant%20les%20installations%20m%C3%A9caniques%20destin%C3%A9es%20%C3%A0%20remorquer%20les%20skieurs.md) | Arrêté concernant les installations mécaniques destinées à remorquer les skieurs |  | 1951-01-12 | 1951-01-12 |
+| [764.10](764.10%20Arr%C3%AAt%C3%A9%20concernant%20les%20installations%20m%C3%A9caniques%20destin%C3%A9es%20%C3%A0%20remorquer%20les%20skieurs.md) | Arrêté concernant les installations mécaniques destinées à remorquer les skieurs |  | 1951-01-12 | 2006-05-24 |
 | [764.3](764.3%20Concordat%20concernant%20les%20t%C3%A9l%C3%A9ph%C3%A9riques%20et%20skilifts%20sans%20concession%20f%C3%A9d%C3%A9rale.md) | Concordat concernant les téléphériques et skilifts sans concession fédérale |  | 1954-01-09 | 1954-01-09 |

@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [807.201](807.201%20R%C3%A8glement%20sur%20les%20vaccinations%20et%20les%20revaccinations.md) | Règlement sur les vaccinations et les revaccinations |  | 1980-08-27 | 1980-08-27 |
+| [807.201](807.201%20R%C3%A8glement%20sur%20les%20vaccinations%20et%20les%20revaccinations.md) | Règlement sur les vaccinations et les revaccinations |  | 1980-08-27 | 2006-05-24 |
