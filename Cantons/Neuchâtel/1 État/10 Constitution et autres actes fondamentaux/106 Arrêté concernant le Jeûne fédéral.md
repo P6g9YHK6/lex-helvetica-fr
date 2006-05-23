@@ -3,13 +3,13 @@ canton: "NE"
 nr: "106"
 title: "Arrêté concernant le Jeûne fédéral"
 link: "https://www.lexfind.ch/fe/de/tol/11660"
-version_date: "1992-11-04"
+version_date: "2006-05-24"
 type: "Autre"
 in_force_since: "1992-11-04"
 source_format: "pdf"
 ---
 
-## Arrêté concernant le Jeûne fédéral 
+# Arrêté concernant le Jeûne fédéral 
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 
@@ -19,20 +19,22 @@ sur la proposition des conseillers d'Etat, chefs des départements de Police et 
 
 arrête:
 
-### Art. 1 <a id="art-1"></a>
+## Art. 1 <a id="art-1"></a>
 
 <sup>1</sup> Chaque année, le jour du Jeûne fédéral sera célébré dans tout le canton.
 
 <sup>2</sup> Le peuple neuchâtelois est invité à en faire une journée de recueillement et d'action de grâces à Dieu, qui a accordé jusqu'ici sa protection à notre patrie.
 
-### Art. 2[^art_2-1] <a id="art-2"></a>
+## Art. 2[^art_2-1] <a id="art-2"></a>
 
 [^art_2-1]: Abrogé par A du 4 novembre 1992 (RLN XVI 545)
 
-### Art. 3[^art_3-1] <a id="art-3"></a>
+## Art. 3[^art_3-1] <a id="art-3"></a>
 
 [^art_3-1]: Abrogé par A du 4 novembre 1992 (RLN XVI 545)
 
-### Art. 4 <a id="art-4"></a>
+## Art. 4[^art_4-1] <a id="art-4"></a>
 
-Le département de Police est chargé de veiller à l'exécution du présent arrêté qui entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Le Département de la justice, de la sécurité et des finances est chargé de veiller à l'exécution du présent arrêté qui entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^art_4-1]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)

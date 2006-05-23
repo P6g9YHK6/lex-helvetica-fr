@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [933.51](933.51%20Loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels%20%28LE-LFLot%29.md) | Loi concernant l'exécution de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels | LE-LFLot | 2001-01-01 | 2001-01-01 |
-| [933.511](933.511%20R%C3%A8glement%20concernant%20les%20loteries%20et%20le%20commerce%20professionnel%20des%20valeurs%20%C3%A0%20lots.md) | Règlement concernant les loteries et le commerce professionnel des valeurs à lots |  | 2002-08-14 | 2002-08-14 |
+| [933.511](933.511%20R%C3%A8glement%20concernant%20les%20loteries%20et%20le%20commerce%20professionnel%20des%20valeurs%20%C3%A0%20lots.md) | Règlement concernant les loteries et le commerce professionnel des valeurs à lots |  | 2002-08-14 | 2006-05-24 |
 | [933.515](933.515%20Concordat%20sur%20les%20jeux%20d%E2%80%99argent%20au%20niveau%20suisse%20%28CJA%29.md) | Concordat sur les jeux d’argent au niveau suisse | CJA | 2006-01-11 | 2006-01-11 |
 | [933.52](933.52%20Loi%20d%E2%80%99introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%E2%80%99argent%20%28LILJAr%29.md) | Loi d’introduction de la loi fédérale sur les jeux d’argent | LILJAr | 2000-12-20 | 2000-12-20 |
