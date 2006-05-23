@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [801.100](801.100%20R%C3%A8glement%20concernant%20l%27exercice%20des%20professions%20m%C3%A9dicales%20et%20des%20autres%20professions%20de%20la%20sant%C3%A9%20%28REPS%29.md) | Règlement concernant l'exercice des professions médicales et des autres professions de la santé | REPS | 1998-03-02 | 1998-03-02 |
+| [801.100](801.100%20R%C3%A8glement%20concernant%20l%27exercice%20des%20professions%20m%C3%A9dicales%20et%20des%20autres%20professions%20de%20la%20sant%C3%A9%20%28REPS%29.md) | Règlement concernant l'exercice des professions médicales et des autres professions de la santé | REPS | 1998-03-02 | 2006-05-24 |
