@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [823.31](823.31%20R%C3%A8glement%20relatif%20%C3%A0%20la%20Caisse%20cantonale%20neuch%C3%A2teloise%20d%27assurance-ch%C3%B4mage%20%28RCCNAC%29.md) | Règlement relatif à la Caisse cantonale neuchâteloise d'assurance-chômage | RCCNAC | 1997-01-01 | 1997-01-01 |
+| [823.31](823.31%20R%C3%A8glement%20relatif%20%C3%A0%20la%20Caisse%20cantonale%20neuch%C3%A2teloise%20d%27assurance-ch%C3%B4mage%20%28RCCNAC%29.md) | Règlement relatif à la Caisse cantonale neuchâteloise d'assurance-chômage | RCCNAC | 1997-01-01 | 2006-05-24 |

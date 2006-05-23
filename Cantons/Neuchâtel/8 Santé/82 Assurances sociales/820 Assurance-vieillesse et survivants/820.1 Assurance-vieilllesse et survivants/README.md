@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [820.10](820.10%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%20et%20survivants%E2%80%A6%20%28LA-LAVS-LAI%29.md) | Loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité | LA-LAVS/LAI | 2003-01-01 | 2003-01-01 |
-| [820.101](820.101%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%E2%80%A6.md) | Règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité |  | 1980-06-27 | 1980-06-27 |
+| [820.101](820.101%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%E2%80%A6.md) | Règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité |  | 1980-06-27 | 2006-05-24 |

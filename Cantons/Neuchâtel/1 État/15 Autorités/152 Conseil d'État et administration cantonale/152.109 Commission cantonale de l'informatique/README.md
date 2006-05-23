@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.109.10](152.109.10%20Arr%C3%AAt%C3%A9%20concernant%20la%20commission%20cantonale%20de%20l%27informatique.md) | Arrêté concernant la commission cantonale de l'informatique |  | 1981-02-11 | 1981-02-11 |
+| [152.109.10](152.109.10%20Arr%C3%AAt%C3%A9%20concernant%20la%20commission%20cantonale%20de%20l%27informatique.md) | Arrêté concernant la commission cantonale de l'informatique |  | 1981-02-11 | 2006-05-24 |
