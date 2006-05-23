@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.561](410.561%20R%C3%A8glement%20concernant%20les%20vacances%20dans%20les%20%C3%A9coles%20primaires%2C%20secondaires%20et%20professionnelles.md) | Règlement concernant les vacances dans les écoles primaires, secondaires et professionnelles |  | 1959-08-01 | 1959-08-01 |
+| [410.561](410.561%20R%C3%A8glement%20concernant%20les%20vacances%20dans%20les%20%C3%A9coles%20primaires%2C%20secondaires%20et%20professionnelles.md) | Règlement concernant les vacances dans les écoles primaires, secondaires et professionnelles |  | 1959-08-01 | 2006-05-24 |

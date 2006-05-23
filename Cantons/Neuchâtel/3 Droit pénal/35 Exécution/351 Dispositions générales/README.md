@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [351.1](351.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27ex%C3%A9cution%20facilit%C3%A9e%20des%20peines%20de%20courtes%20dur%C3%A9es.md) | Arrêté concernant l'exécution facilitée des peines de courtes durées |  | 1993-08-01 | 1993-08-01 |
+| [351.1](351.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27ex%C3%A9cution%20facilit%C3%A9e%20des%20peines%20de%20courtes%20dur%C3%A9es.md) | Arrêté concernant l'exécution facilitée des peines de courtes durées |  | 1993-08-01 | 2006-05-24 |
 | [351.10](351.10%20D%C3%A9cision%20fixant%20le%20bar%C3%A8me%20des%20prix%20de%20pension%20des%20peines%20privatives%20de%20libert%C3%A9%20ex%C3%A9cut%C3%A9es%20en%20r%C3%A9gime%E2%80%A6.md) | Décision fixant le barème des prix de pension des peines privatives de liberté exécutées en régime de semi-détention ou par journées séparées |  | 2002-09-01 | 2002-09-01 |
-| [351.2](351.2%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27ex%C3%A9cution%20des%20peines%20%C3%A0%20subir%20sous%20la%20forme%20des%20arr%C3%AAts%20r%C3%A9pressifs.md) | Arrêté relatif à l'exécution des peines à subir sous la forme des arrêts répressifs |  | 1983-02-01 | 1983-02-01 |
-| [351.3](351.3%20Arr%C3%AAt%C3%A9%20concernant%20l%27ex%C3%A9cution%20des%20peines%20sous%20forme%20de%20travail%20d%27int%C3%A9r%C3%AAt%20g%C3%A9n%C3%A9ral.md) | Arrêté concernant l'exécution des peines sous forme de travail d'intérêt général |  | 1997-09-01 | 1997-09-01 |
+| [351.2](351.2%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27ex%C3%A9cution%20des%20peines%20%C3%A0%20subir%20sous%20la%20forme%20des%20arr%C3%AAts%20r%C3%A9pressifs.md) | Arrêté relatif à l'exécution des peines à subir sous la forme des arrêts répressifs |  | 1983-02-01 | 2006-05-24 |
+| [351.3](351.3%20Arr%C3%AAt%C3%A9%20concernant%20l%27ex%C3%A9cution%20des%20peines%20sous%20forme%20de%20travail%20d%27int%C3%A9r%C3%AAt%20g%C3%A9n%C3%A9ral.md) | Arrêté concernant l'exécution des peines sous forme de travail d'intérêt général |  | 1997-09-01 | 2006-05-24 |
