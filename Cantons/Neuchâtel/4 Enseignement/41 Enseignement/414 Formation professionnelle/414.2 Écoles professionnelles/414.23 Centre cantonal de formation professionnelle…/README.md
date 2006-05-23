@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [414.231.01](414.231.01%20R%C3%A8glement%20du%20Centre%20neuch%C3%A2telois%20d%27int%C3%A9gration%20professionnelle%20%28CNIP%29.md) | Règlement du Centre neuchâtelois d'intégration professionnelle (CNIP) |  | 1994-08-15 | 1994-08-15 |
+| [414.231.01](414.231.01%20R%C3%A8glement%20du%20Centre%20neuch%C3%A2telois%20d%27int%C3%A9gration%20professionnelle%20%28CNIP%29.md) | Règlement du Centre neuchâtelois d'intégration professionnelle (CNIP) |  | 1994-08-15 | 2006-05-24 |
