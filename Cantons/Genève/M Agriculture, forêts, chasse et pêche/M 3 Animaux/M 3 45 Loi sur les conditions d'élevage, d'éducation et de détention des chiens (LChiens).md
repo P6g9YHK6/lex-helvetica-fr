@@ -4,7 +4,7 @@ nr: "M 3 45"
 title: "Loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 short: "LChiens"
 link: "https://www.lexfind.ch/fe/de/tol/31214"
-version_date: "2003-11-29"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -28,7 +28,7 @@ La présente loi a pour but de régir, en application de la loi fédérale, les 
 
 ### Art. 2 Autorités compétentes <a id="art-2"></a>
 
-Le département en charge de l'environnement et de l'agriculture (ci-après : le département) est compétent pour l'application de la présente loi, en collaboration avec le département en charge de la police et les communes.
+Le département du territoire(1) (ci-après : le département) est compétent pour l'application de la présente loi, en collaboration avec le département en charge de la police et les communes.
 
 ## Chapitre II Elevage, commerce et courtage
 
@@ -81,7 +81,7 @@ Le Conseil d'Etat, en collaboration avec les communes, et après consultation de
 
 #### Art. 12 Annonce obligatoire <a id="art-12"></a>
 
-Il appartient au département de justice, police et sécurité, de même qu'aux communes, au corps médical et aux vétérinaires, d'annoncer au département les cas de blessures dues à des morsures de chiens qui parviennent à leur connaissance.
+Il appartient au département des institutions(1), de même qu'aux communes, au corps médical et aux vétérinaires, d'annoncer au département les cas de blessures dues à des morsures de chiens qui parviennent à leur connaissance.
 
 ### Section 2 Chiens dangereux
 
@@ -189,6 +189,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Lsur les conditions d'élevage, d'éducation et de détention des chiens
 
-Modification : néant
+Modifications :
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 12) | 30.05.2006 | 30.05.2006 |
+|---|---|---|

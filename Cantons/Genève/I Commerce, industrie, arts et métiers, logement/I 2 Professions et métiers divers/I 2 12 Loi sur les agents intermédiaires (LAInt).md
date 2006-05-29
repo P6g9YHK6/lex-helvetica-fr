@@ -4,7 +4,7 @@ nr: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2000-01-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -29,7 +29,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a) agents en fonds de commerce;
 - b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
 
-2 Le Conseil d'Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu'il soit constamment tenu à jour et publié chaque année par les soins du département de justice, police et sécurité (ci-après : département).
+2 Le Conseil d'Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu'il soit constamment tenu à jour et publié chaque année par les soins du département des institutions(7) (ci-après : département).
 
 ### Art. 2 Principe de l'autorisation <a id="art-2"></a>
 
@@ -55,7 +55,7 @@ L'autorisation est refusée :
 
 - a) usurpe un titre désignant l'une de ces professions;
 - b) exerce en fait ou fait croire qu'il exerce l'une de ces professions;
-- c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon, des terme tendant à faire croire qu'il exerce l'une de ces professions,
+- c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon, des termes tendant à faire croire qu'il exerce l'une de ces professions,
 
 est passible de peines de police, c'est-à-dire des arrêts jusqu'à trois mois et de l'amende jusqu'à 20 000 F, ou de l'une de ces peines seulement. 2 Le juge peut ordonner la publication du jugement aux frais du condamné, dans la Feuille d'avis officielle. 3 La tentative et la complicité sont également punissables. 4 Si l'infraction a été commise dans la gestion d'une personne morale, celle-ci répond solidairement du paiement de l'amende et des frais. 5 Les organisations professionnelles intéressées peuvent se porter partie civile.
 
@@ -145,12 +145,11 @@ Le Conseil d'Etat est chargé d'édicter le règlement d'application de la prés
 
 Modifications :
 
-| 1. d.t. : 19 devenu sans objet | - | 28.06.1951 |
+| 1. d.t. : 19 devenu sans objet | — | 28.06.1951 |
 |---|---|---|
 | 2. n.t. : 10/3 phr. 1 | 16.05.1958 | 23.05.1958 |
 | 3. n.t. : 17/3; a. : 17/2 phr. 2 | 06.12.1968 | 01.03.1969 |
 | 4. n. : 12A, 16A | 29.05.1970 | 21.06.1971 |
 | 5. n.t. : dénomination du département (1/2, 16A) | 28.04.1994 | 25.06.1994 |
 | 6. n.t. : 17/2; a. : 12A, 16A | 11.06.1999 | 01.01.2000 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 7. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |
