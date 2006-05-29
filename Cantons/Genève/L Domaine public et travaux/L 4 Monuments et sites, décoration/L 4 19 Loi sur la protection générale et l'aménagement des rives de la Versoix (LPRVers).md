@@ -4,13 +4,13 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l'aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2004-01-31"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
 ---
 
-# Loi sur la protection générale et l'aménagement des rives de la Versoix
+# Loi sur la protection générale et l'aménagement des rives de la Versoix (LPRVers)
 
 Tableau historique
 
@@ -68,11 +68,11 @@ Les requêtes en autorisation de construire font l'objet d'un préavis, notammen
 
 ## Art. 8 Terres agricoles <a id="art-8"></a>
 
-Sauf dérogation accordée par le département de l'intérieur, de l'agriculture, de l'environnement ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
+Sauf dérogation accordée par le département du territoire (1) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
 
 ## Art. 9 Frondaisons <a id="art-9"></a>
 
-Le cadre végétal doit être sauvegardé. Au besoin, le service des forêts, de la protection de la nature et du paysage peut demander qu'il soit adapté ou complété par des plantations d'essences locales.
+Le cadre végétal doit être sauvegardé. Au besoin, le domaine de la nature et du paysage (1) peut demander qu'il soit adapté ou complété par des plantations d'essences locales.
 
 ## Art. 10 Zones alluviales <a id="art-10"></a>
 
@@ -80,7 +80,7 @@ Le cadre végétal doit être sauvegardé. Au besoin, le service des forêts, de
 
 ## Art. 11 Zones dangereuses <a id="art-11"></a>
 
-1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l'aménagement des cours d'eau, du 2 novembre 1994 (OACE) et la loi sur les eaux, du 5 juillet 1961. 2 La zone de glissement est régie par l'article 71A de la loi d'application du code civil et du code des obligations, du 7 mai 1981.
+1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l'aménagement des cours d'eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet 1961. 2 La zone de glissement est régie par l'article 71A de la loi d'application du code civil et du code des obligations, du 7 mai 1981.
 
 ## Art. 12 Restriction du droit de propriété <a id="art-12"></a>
 
@@ -88,7 +88,7 @@ Les restrictions du droit de propriété résultant de l'application de la prés
 
 ## Art. 13 Recours <a id="art-13"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l'aménagement, de l'équipement et du logement. Ont également qualité pour recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département des constructions et des technologies de l'information(1) prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information. (1) Ont également qualité pour recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
 
 ## Art. 14 Oppositions <a id="art-14"></a>
 
@@ -102,8 +102,9 @@ Un exemplaire du plan No 29206-A-514-541 visé à l'article 2, certifié conform
 
 05.12.2003 31.01.2004
 
-## Lsur la protection générale et l'aménagement des rives de la Versoix
+## Lsur la protection générale et l’aménagement des rives de la Versoix
 
-Modification : néant
+Modifications :
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13) | 30.05.2006 | 30.05.2006 |
+|---|---|---|
