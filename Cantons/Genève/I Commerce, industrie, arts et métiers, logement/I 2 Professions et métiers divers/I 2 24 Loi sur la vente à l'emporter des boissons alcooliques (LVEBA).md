@@ -4,7 +4,7 @@ nr: "I 2 24"
 title: "Loi sur la vente à l'emporter des boissons alcooliques"
 short: "LVEBA"
 link: "https://www.lexfind.ch/fe/de/tol/31564"
-version_date: "2005-02-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2005-02-01"
 source_format: "pdf"
@@ -47,7 +47,7 @@ Sont expressément réservées :
 
 ## Art. 5 Autorisation <a id="art-5"></a>
 
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de justice, police et sécurité (ci-après le département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'économie et de la santé (1) (ci-après le département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 
 ## Art. 6 Conditions personnelles <a id="art-6"></a>
 
@@ -124,6 +124,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ## Lsur la vente à l'emporter des boissons alcooliques
 
-Modification : néant
+Modification :
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (5) | 30.05.2006 | 30.05.2006 |
+|---|---|---|
