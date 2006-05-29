@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l'exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2000-01-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -42,7 +42,7 @@ Les formalités qui précèdent doivent être accomplies avant l'ouverture du co
 
 ### Art. 4(11) <a id="art-4"></a>
 
-L'exercice de toute profession ambulante ou temporaire est assujetti à l'obtention préalable d'une patente délivrée par le département de justice, police et sécurité (ci-après : le département).
+L'exercice de toute profession ambulante ou temporaire est assujetti à l'obtention préalable d'une patente délivrée par le département de l'économie et de la santé (12) (ci-après : le département).
 
 ### Section 1 Professions ambulantes
 
@@ -229,10 +229,10 @@ La taxe de toutes les patentes des trois catégories (art. 18 à 20), délivrée
 
 | Par | jour | 1,50 | à | 30 F |
 |---|---|---|---|---|
-| » | semaine | 6 | à | 40 F |
-| » | mois | 10 | à | 80 F |
-| » | trimestre | 20 | à | 150 F |
-| » | semestre | 30 | à | 250 F |
+| Par | semaine | 6 | à | 40 F |
+| Par | mois | 10 | à | 80 F |
+| Par | trimestre | 20 | à | 150 F |
+| Par | semestre | 30 | à | 250 F |
 
 1 La taxe est proportionnée à l'importance de l'industrie. Le paiement de la patente ne peut être fractionné. 2 Les patentes d'artisans ambulants et d'acheteurs à domicile ne donnent pas le droit de faire un commerce de vente. Tout contrevenant à cette disposition est passible des peines de police, sans préjudice des dispositions prévues à l'article 14 (retrait de la patente).
 
@@ -242,10 +242,10 @@ La taxe de toutes les patentes des trois catégories (art. 18 à 20), délivrée
 
 Première classe: Troupes d'opéras, troupes lyriques, troupes dramatiques, cirques d'un diamètre de 20 mètres et plus, trottoirs roulants, carrousels à tunnel, carrousels sur rails, montagnes russes, toboggans, carrousels à aéroplanes ou à chaînettes de plus 40 places, carrousels huit, ménageries de plus de 20 mètres de façade :
 
-| Par | jour | 12 | 300 F | |
+| Par | jour | 12 | à | 300 F |
 |---|---|---|---|---|
-| » | semaine | 40 | 800 F |
-| » | mois | 100 | à | 2 000 F |
+| Par | semaine | 40 | à | 800 F |
+| Par | mois | 100 | à | 2 000 F |
 
 #### Art. 24(4) <a id="art-24"></a>
 
@@ -253,8 +253,8 @@ Deuxième classe: Cirques d'un diamètre inférieur à 20 mètres, carrousels à
 
 | Par | jour | 6 | à | 150 F |
 |---|---|---|---|---|
-| » | semaine | 20 | à | 450 F |
-| » | mois | 50 | à | 900 F |
+| Par | semaine | 20 | à | 450 F |
+| Par | mois | 50 | à | 900 F |
 
 #### Art. 25(4) <a id="art-25"></a>
 
@@ -262,8 +262,8 @@ Troisième classe: Musées, panoramas, théâtres guignol (marionnettes), carrou
 
 | Par | jour | 1 | à | 75 F |
 |---|---|---|---|---|
-| » | semaine | 10 | à | 225 F |
-| » | mois | 25 | à | 375 F |
+| Par | semaine | 10 | à | 225 F |
+| Par | mois | 25 | à | 375 F |
 
 ### Section 4 Patente pour la vente de spiritueux
 
@@ -344,5 +344,6 @@ Création du RSG
 
 | 11. n.t. : 4 | 11.06.1999 | 01.01.2000 |
 |---|---|---|
+| 12. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
