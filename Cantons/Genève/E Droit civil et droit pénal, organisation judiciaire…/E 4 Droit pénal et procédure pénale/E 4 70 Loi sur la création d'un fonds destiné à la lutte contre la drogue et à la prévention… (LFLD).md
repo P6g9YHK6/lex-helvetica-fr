@@ -4,13 +4,13 @@ nr: "E 4 70"
 title: "Loi sur la création d'un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie"
 short: "LFLD"
 link: "https://www.lexfind.ch/fe/de/tol/31703"
-version_date: "1999-11-20"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "1999-11-20"
 source_format: "pdf"
 ---
 
-# Loi sur la création d'un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie
+# Loi sur la création d'un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie (LFLD)
 
 Tableau historique
 
@@ -34,7 +34,7 @@ Ce fonds est alimenté annuellement par la moitié des sommes :
 
 ## Art. 3 Affectation et utilisation <a id="art-3"></a>
 
-1 Le département de l'action sociale et de la santé est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l'utilité concerne la population genevoise. 2 Le département de l'économie, de l'emploi et des affaires extérieures est chargé de la gestion de l'autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
+1 Le département de la solidarité et de l'emploi (3) est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l'utilité concerne la population genevoise. 2 Le département des institutions(2) est chargé de la gestion de l'autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
 
 ## Art. 4 Surveillance <a id="art-4"></a>
 
@@ -48,11 +48,11 @@ La présente loi entre en vigueur le 1 er janvier 1995.
 
 26.05.1994 01.01.1995
 
-## Lsur la création d'un fonds destiné à la lutte contre la drogue et à la prévention de la
+## Lsur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la
 
-Modification :
+Modifications :
 
 | 1. n.t. : 3/2 | 24.09.1999 | 20.11.1999 |
 |---|---|---|
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 2. n.t. : rectification selon 7C/1, B 2 05 (3) | 28.02.2006 | 28.02.2006 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (3) | 30.05.2006 | 30.05.2006 |
