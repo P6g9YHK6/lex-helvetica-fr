@@ -4,13 +4,13 @@ nr: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 short: "LCCDB"
 link: "https://www.lexfind.ch/fe/de/tol/31691"
-version_date: "2000-01-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi instituant une commission consultative de la diversité biologique
+# Loi instituant une commission consultative de la diversité biologique (LCCDB)
 
 Tableau historique
 
@@ -55,11 +55,11 @@ La présente loi a pour but d'instituer une commission consultative de la divers
 
 ## Art. 5 Vice-présidence et secrétariat <a id="art-5"></a>
 
-1 La commission désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier. 2 Elle organise librement son bureau, dont elle fixe les attributions. 3 Le service des forêts, de la protection de la nature et du paysage assiste aux séances de la commission et des sous-commissions avec voix consultative. Il assure le secrétariat de la commission.
+1 La commission désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier. 2 Elle organise librement son bureau, dont elle fixe les attributions. 3 Le domaine de la nature et du paysage(1) assiste aux séances de la commission et des sous-commissions avec voix consultative. Il assure le secrétariat de la commission.
 
 ## Art. 6 Fonctionnement <a id="art-6"></a>
 
-1 La commission se réunit aussi souvent que nécessaire, mais, en principe, 5 fois par an, sur convocation de son président. 2 Elle peut faire appel à des experts, en cas de besoin, notamment au vétérinaire cantonal. 3 Elle tient un procès-verbal de ses séances. 4 Les préavis relatifs aux mesures régulatrices de la faune, visés à l'article 3, alinéa 2, lettre a, de la présente loi, mentionnent expressément la position adoptée par les membres de la commission constitutionnelle de la faune. Avec cette mention, ils valent préavis au sens de l'article 178A, alinéa 2, de la constitution genevoise. 5 La commission établit un rapport sur ses activités à la fin de chaque législature, qu'elle soumet au Conseil d'Etat. 6 Le Conseil d'Etat transmet ce rapport au Grand Conseil, qui en prend acte après l'avoir étudié.
+1 La commission se réunit aussi souvent que nécessaire, mais, en principe, 5 fois par an, sur convocation de son président. 2 Elle peut faire appel à des experts, en cas de besoin, notamment au vétérinaire cantonal. 3 Elle tient un procès-verbal de ses séances. 4 Les préavis relatifs aux mesures régulatrices de la faune, visés à l'article 3, alinéa 2, lettre a, de la présente loi, mentionnent expressément la position adoptée par les membres de la commission constitutionnelle de la faune. Avec cette mention, ils valent préavis au sens de l'article 178A, alinéa 2, de la constitution de la République et canton de Genève, du 24 mai 1847. 5 La commission établit un rapport sur ses activités à la fin de chaque législature, qu'elle soumet au Conseil d'Etat. 6 Le Conseil d'Etat transmet ce rapport au Grand Conseil, qui en prend acte après l'avoir étudié.
 
 ## Art. 7 Sous-commissions <a id="art-7"></a>
 
@@ -83,4 +83,7 @@ La présente loi entre en vigueur le 1 er janvier 2000.
 
 ## L instituant une commission consultative de la diversité biologique
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (5) | 30.05.2006 | 30.05.2006 |
+|---|---|---|

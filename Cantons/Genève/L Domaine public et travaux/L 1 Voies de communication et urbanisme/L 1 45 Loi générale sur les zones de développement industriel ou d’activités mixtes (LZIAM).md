@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2001-06-02"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -59,11 +59,11 @@ Le règlement directeur des zones de développement industriel fixe notamment :
 1 Dans les zones de développement industriel, le Conseil d'Etat peut, en vue de la délivrance de l'autorisation de construire, autoriser l'application des normes de la zone industrielle au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987. Cette décision est subordonnée à l'approbation préalable :
 
 - a) des plans et règlements directeurs au sens des articles 2 et 3 ou, le cas échéant, d'un plan localisé de quartier fixant tout ou partie des éléments énoncés dans l'article 3 de la loi générale sur les zones de développement, du 29 juin 1957;
-- b) des conditions particulières applicables au projet présenté, dont le prix du terrain agréé sur la base des prix admis dans la zone concernée. Constructions et installations de peu d'importance 2 Si la demande porte sur une construction ou une installation de peu d'importance ou provisoire, le département peut délivrer d'emblée l'autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
+- b) des conditions particulières applicables au projet présenté, dont le prix du terrain agréé sur la base des prix admis dans la zone concernée. Constructions et installations de peu d'importance 2 Si la demande porte sur une construction ou une installation de peu d'importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après : le département) peut délivrer d'emblée l'autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 
 ### Art. 5(1) Elaboration et approbation des plans et règlements <a id="art-5"></a>
 
-1 Le département de l'aménagement, de l'équipement et du logement établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de quartier. 2 L'adoption, la modification et l'abrogation des plans et règlement visés à l'alinéa 1 sont soumises à la procédure définie à l'article 6 de la loi générale sur les zones de développement, du 29 juin 1957, qui leur est applicable par analogie.
+1 Le département du territoire(7) établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de quartier. 2 L'adoption, la modification et l'abrogation des plans et règlement visés à l'alinéa 1 sont soumises à la procédure définie à l'article 6 de la loi générale sur les zones de développement, du 29 juin 1957, qui leur est applicable par analogie.
 
 ### Art. 6 Participation aux frais <a id="art-6"></a>
 
@@ -137,7 +137,7 @@ Les articles 140 et 141 de la loi sur les constructions et les installations div
 
 ### Art. 17 Garanties et hypothèque légale <a id="art-17"></a>
 
-1 Les restrictions au droit de la propriété découlant de la présente loi et de ses dispositions d'exécution existent sans inscription au registre foncier. Toutefois, il peut en être fait mention sur la seule réquisition du département de l'aménagement, de l'équipement et du logement dès l'approbation des plans et règlements directeurs par le Conseil d'Etat. 2 Le paiement des taxes d'équipement, des frais résultant des mesures d'office, des amendes et autres prestations prévues par la présente loi ou ses dispositions d'exécution est garanti par une hypothèque légale. L'article 142 de la loi sur les constructions et les installations diverses est applicable par analogie.(2)
+1 Les restrictions au droit de la propriété découlant de la présente loi et de ses dispositions d'exécution existent sans inscription au registre foncier. Toutefois, il peut en être fait mention sur la seule réquisition du département(7) dès l'approbation des plans et règlements directeurs par le Conseil d'Etat. 2 Le paiement des taxes d'équipement, des frais résultant des mesures d'office, des amendes et autres prestations prévues par la présente loi ou ses dispositions d'exécution est garanti par une hypothèque légale. L'article 142 de la loi sur les constructions et les installations diverses est applicable par analogie.(2)
 
 ### Art. 18 Recours <a id="art-18"></a>
 
@@ -168,3 +168,4 @@ Modifications :
 | 4. n.t. : dénomination du département (5/1, 17/1) | 28.04.1994 | 25.06.1994 |
 | 5. n.t. : 7 phr. 1 | 10.10.1996 | 07.12.1996 |
 | 6. n. : 4/2 | 06.04.2001 | 02.06.2001 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 17) | 30.05.2006 | 30.05.2006 |

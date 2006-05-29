@@ -4,7 +4,7 @@ nr: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 short: "LRDBH"
 link: "https://www.lexfind.ch/fe/de/tol/31228"
-version_date: "2001-09-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -49,7 +49,7 @@ La présente loi régit :
 
 ### Art. 4 Principe <a id="art-4"></a>
 
-1 L'exploitation de tout établissement régi par la présente loi est soumise à l'obtention préalable d'une autorisation d'exploiter délivrée par le département de justice, police et sécurité (ci-après : le département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d'établissement, changement d'exploitant ou modification des conditions de l'autorisation antérieure. 3 Elle doit également être requise pour l'exploitation, sur domaine public ou privé, d'une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement. L'accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
+1 L'exploitation de tout établissement régi par la présente loi est soumise à l'obtention préalable d'une autorisation d'exploiter délivrée par le département de l'économie et de la santé(10) (ci-après : le département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d'établissement, changement d'exploitant ou modification des conditions de l'autorisation antérieure. 3 Elle doit également être requise pour l'exploitation, sur domaine public ou privé, d'une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement. L'accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
 
 ### Art. 5 Conditions relatives à l'exploitant <a id="art-5"></a>
 
@@ -473,8 +473,12 @@ Modifications :
 | 1. n.t. : 3/1c | 27.01.1989 | 01.04.1989 |
 |---|---|---|
 | 2. n. : 49A; n.t. : 74/3 | 04.12.1992 | 01.09.1993 |
-| 3. n. : 29/3; n.t. : 17/1F-G, 18/F-G, 29/2, 37, 61/1, 64/1, 71/1b | 07.10.1993 | 16.12.1993 |
+| 3. n. : 29/3; | 07.10.1993 | 16.12.1993 |
+
+n.t. : 17/1F-G, 18/F-G, 29/2, 37, 61/1, 64/1, 71/1b
+
 | 4. n. : 85/7; | 03.12.1993 | 29.01.1994 |
+|---|---|---|
 
 n.t. : 43, 48; n. : 4/3, 8A, 20A; 01.01.1997 n.t. : 2, 6/1, 15/3, 27, 54, 67/1, 72, 76/1c, 78/2, 79/2; a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II, 50, 53, 76/1b, 85/4-5
 
@@ -484,3 +488,4 @@ n.t. : 43, 48; n. : 4/3, 8A, 20A; 01.01.1997 n.t. : 2, 6/1, 15/3, 27, 54, 67/1, 
 | 7. n.t. : 3/1d | 03.10.1997 | 01.01.1998 |
 | 8. a. : titre VII, 80-81 | 11.06.1999 | 01.01.2000 |
 | 9. n.t. : 3/1a | 11.05.2001 | 01.09.2001 |
+| 10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |

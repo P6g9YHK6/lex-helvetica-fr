@@ -4,13 +4,13 @@ nr: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 short: "LEx-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31630"
-version_date: "2003-01-25"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2003-01-25"
 source_format: "pdf"
 ---
 
-# Loi sur l'expropriation pour cause d'utilité publique(2)
+# Loi sur l'expropriation pour cause d'utilité publique(2) (LEx-GE)
 
 Tableau historique
 
@@ -18,7 +18,7 @@ du 10 juin 1933
 
 (Entrée en vigueur : 22 juillet 1933)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l'article 6 de la constitution genevoise, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l'article 6 de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
 
 ## Titre I Droit d'expropriation
 
@@ -156,7 +156,7 @@ Est déterminante la valeur au jour de l'arrêté d'expropriation.
 
 1 Le projet est soumis au Conseil d'Etat :
 
-- a) par le département chargé de l'aménagement, de l'équipement et du logement (ci-après : département), en ce qui concerne les travaux ou opérations d'aménagement qui sont dans l'intérêt de l'Etat;
+- a) par le département des constructions et des technologies de l'information(20) (ci-après : département), en ce qui concerne les travaux ou opérations d'aménagement qui sont dans l'intérêt de l'Etat;
 - b) par le département, en ce qui concerne les travaux ou opérations d'aménagement qui sont dans l'intérêt d'une commune, à la requête de la commune intéressée, à moins qu'une loi n'en dispose autrement;
 - c) par le cessionnaire, dans le cas prévu par l'article 5. 2 Le Conseil d'Etat ordonne que le dossier soit complété, si celui-ci ne contient pas les indications exigées par l'article 24.
 
@@ -436,7 +436,7 @@ Sont abrogés, dès l'entrée en vigueur de la présente loi, le chapitre X (art
 
 10.06.1933 22.07.1933
 
-## L sur l'expropriation pour cause d'utilité publique
+## L sur l’expropriation pour cause d’utilité publique
 
 Modifications :
 
@@ -478,3 +478,4 @@ n.t. : 38, 39/1, 39/3, 40/1, 40/3, 42, 45, titre VI, 81/1, 81B/b, 81C/1 phr. 2, 
 | 17. n.t. : 31/2a, 62/a | 25.09.1997 | 22.11.1997 |
 | 18. n. : 43/2; n.t. : 31/2, 62 | 11.06.1999 | 01.01.2000 |
 | 19. n.t. : 75/3 | 29.11.2002 | 25.01.2003 |
+| 20. n.t. : rectification selon 7C/1, B 2 05 (25) | 30.05.2006 | 30.05.2006 |

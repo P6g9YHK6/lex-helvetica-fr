@@ -4,13 +4,13 @@ nr: "L 1 15"
 title: "Loi d'application de la loi fédérale sur les routes nationales"
 short: "LaLRN"
 link: "https://www.lexfind.ch/fe/de/tol/31468"
-version_date: "1994-06-25"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
 ---
 
-# Loi d'application de la loi fédérale sur les routes nationales
+# Loi d'application de la loi fédérale sur les routes nationales (LaLRN)
 
 Tableau historique
 
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'article 61 de la l
 
 ### Art. 1 Compétences <a id="art-1"></a>
 
-Dans le cadre de l'application de la loi fédérale, le département de l'aménagement, de l'équipement et du logement (ci-après : département) est chargé :
+Dans le cadre de l'application de la loi fédérale, le département des constructions et des technologies de l'information (3) (ci-après : département) est chargé :
 
 - a) de surveiller la construction et l'entretien des routes nationales;
 - b) d'élaborer l'avis du canton au Département fédéral de l'intérieur en vue de la création de zones réservées (art. 14, al. 1, de la loi fédérale);
@@ -37,7 +37,7 @@ Dans le cadre de l'application de la loi fédérale, le département de l'aména
 - i) d'adjuger les travaux de construction, de transformation et d'entretien;
 - j) de prendre les mesures de protection nécessaires pendant la construction;
 - k) d'examiner les mesures nécessaires contre les nuisances engendrées par les routes nationales;
-- l) de décider, d'entente avec le département de l'intérieur, de l'agriculture et de l'environnement, l'ouverture des routes nationales à la circulation;
+- l) de décider, d'entente avec le département du territoire, (3) l'ouverture des routes nationales à la circulation;
 - m) de statuer, sous réserve de l'approbation du Département fédéral de l'intérieur, sur les demandes d'autorisation de construire à l'intérieur des zones réservées et des alignements.
 
 ## Chapitre II Procédure d'approbation des plans et de fixation d'indemnité
@@ -115,7 +115,7 @@ Le département acquiert les terrains nécessaires à la construction des routes
 
 Les crédits nécessaires au financement de la part cantonale à la construction des routes nationales sont inscrits au budget de l'Etat.
 
-## Chapitre VI Dispositions finales
+## Chapitre VI Dispositions finales et transitoires
 
 ### Art. 14 Dispositions transitoires <a id="art-14"></a>
 
@@ -125,10 +125,11 @@ En dérogation à l'article 4, alinéa 6, le Grand Conseil formule sous forme de
 
 03.03.1977 15.11.1977
 
-## L d'application de la loi fédérale sur les routes nationales
+## L d’application de la loi fédérale sur les routes nationales
 
 Modifications :
 
 | 1. n.t. : 9/2 | 05.06.1987 | 01.08.1987 |
 |---|---|---|
 | 2. n.t. : dénomination du département (1 phr. 1, 1/l) | 28.04.1994 | 25.06.1994 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |

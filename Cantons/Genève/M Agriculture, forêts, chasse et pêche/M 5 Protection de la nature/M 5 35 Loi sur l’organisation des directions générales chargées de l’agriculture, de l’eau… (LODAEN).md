@@ -4,13 +4,13 @@ nr: "M 5 35"
 title: "Loi sur l’organisation des directions générales chargées de l’agriculture, de l’eau et de la nature"
 short: "LODAEN"
 link: "https://www.lexfind.ch/fe/de/tol/30880"
-version_date: "1977-06-04"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "1977-06-04"
 source_format: "pdf"
 ---
 
-# Loi sur l'organisation du service des forêts, de la faune et de la protection de la nature
+# Loi sur l'organisation du domaine de la nature et du paysage(1) (LODNP)
 
 Tableau historique
 
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Tâches <a id="art-1"></a>
 
-Le service des forêts, de la faune et de la protection de la nature est chargé de :
+Le domaine de la nature et du paysage(1) est chargé de :
 
 - a) la conservation, l'aménagement et la police des forêts, haies, arbres isolés, flore, faune, pêche, sites et paysages naturels;
 - b) la gestion du domaine forestier de l'Etat, des installations piscicoles cantonales et du camping cantonal;
@@ -52,6 +52,9 @@ La loi sur l'organisation de l'inspection cantonale des forêts, de la chasse et
 
 22.04.1977 04.06.1977
 
-## L sur l'organisation du service des forêts, de la faune et de la protection de la nature
+## L sur l’organisation du domaine de la nature et du paysage
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1) | 30.05.2006 | 30.05.2006 |
+|---|---|---|
