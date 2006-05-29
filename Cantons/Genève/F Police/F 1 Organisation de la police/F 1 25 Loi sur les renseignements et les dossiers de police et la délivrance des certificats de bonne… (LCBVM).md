@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2002-03-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -36,7 +36,7 @@ Les données personnelles ne doivent être conservées que pour le temps nécess
 
 ### Art. 2 Consultation des dossiers <a id="art-2"></a>
 
-1 Les dossiers de police ne peuvent être remis en communication qu'aux fonctionnaires de police, qui doivent les consulter sur place, c'est-à-dire dans les locaux de la sûreté, au conseiller d'Etat chargé du département de justice, police et sécurité, au secrétaire général et aux secrétaires adjoints de ce département. 2 Ils peuvent aussi être communiqués au procureur général, aux procureurs, aux substituts, aux juges d'instruction, aux juges juristes présidant le Tribunal de la jeunesse, au juge des enfants, ainsi qu'au président de la Chambre d'accusation dans le cas prévu à l'article 1, alinéa 4.(4) 3 Le département de justice, police et sécurité, sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d'autorités de police ou judiciaires pénales d'autres cantons ou d'un Etat étranger.
+1 Les dossiers de police ne peuvent être remis en communication qu'aux fonctionnaires de police, qui doivent les consulter sur place, c'est-à-dire dans les locaux de la sûreté, au conseiller d'Etat chargé du département des institutions,(9) au secrétaire général et aux secrétaires adjoints de ce département. 2 Ils peuvent aussi être communiqués au procureur général, aux procureurs, aux substituts, aux juges d'instruction, aux juges juristes présidant le Tribunal de la jeunesse, au juge des enfants, ainsi qu'au président de la Chambre d'accusation dans le cas prévu à l'article 1, alinéa 4.(4) 3 Le département des institutions,(9) sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d'autorités de police ou judiciaires pénales d'autres cantons ou d'un Etat étranger.
 
 ### Art. 3 Formalités <a id="art-3"></a>
 
@@ -60,12 +60,12 @@ Droit aux renseignements, rectification et radiation des données inexactes 1 To
 
 1 Le service des dossiers est autorisé à renseigner par écrit les administrations suivantes :
 
-- a) la chancellerie d'Etat pour les recours en grâce au Grand Conseil ou lors de perte de passeport;
+- a) le service du Grand Conseil pour les recours en grâce au Grand Conseil; (10)
 - b) le service chargé des naturalisations;
 - c) la direction de l'office cantonal de la population; (5)
 - d) la direction du service des automobiles;
-- e) le service pénitentiaire;
-- f) le département militaire cantonal en exécution des prescriptions légales fédérales;
+- e) l'office pénitentiaire(10);
+- f) le service des affaires militaires cantonal (10) en exécution des prescriptions légales fédérales;
 - g) le service de l'Etat chargé des enquêtes pour les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 - h) les communes genevoises pour les naturalisations;
 - i) le service de la protection de la jeunesse et le tuteur général en vue de l'application du code civil.
@@ -78,7 +78,7 @@ Droit aux renseignements, rectification et radiation des données inexactes 1 To
 
 ### Art. 6 Communication à d'autres autorités <a id="art-6"></a>
 
-1 Est réservé au chef de la police et au chef de la sûreté le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d'un autre canton ou d'un Etat étranger. 2 Le conseiller d'Etat chargé du département de justice, police et sécurité examine toutes demandes de renseignements provenant d'autres autorités et y donne suite si nécessaire. 3 La transmission à l'étranger de données personnelles en vue de prévenir des infractions n'est autorisée que si, au vu des circonstances réelles, la commission d'un crime ou d'un délit est très probable.(2) 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s'ils respectent les prescriptions d'Interpol en matière de protection des données, notamment quant à l'inexactitude et à l'actualité des données obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
+1 Est réservé au chef de la police et au chef de la sûreté le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d'un autre canton ou d'un Etat étranger. 2 Le conseiller d'Etat chargé du département des institutions (9) examine toutes demandes de renseignements provenant d'autres autorités et y donne suite si nécessaire. 3 La transmission à l'étranger de données personnelles en vue de prévenir des infractions n'est autorisée que si, au vu des circonstances réelles, la commission d'un crime ou d'un délit est très probable.(2) 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s'ils respectent les prescriptions d'Interpol en matière de protection des données, notamment quant à l'inexactitude et à l'actualité des données obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
 
 ## Chapitre III Fiches de contravention
 
@@ -174,5 +174,5 @@ Modifications :
 | 6. n.t. : dénomination du département (2/1, 2/3, 6/2) | 28.04.1994 | 25.06.1994 |
 | 7. a. : 16 | 11.06.1999 | 01.01.2000 |
 | 8. n.t. : 17 | 05.10.2001 | 01.03.2002 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 9. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2) | 28.02.2006 | 28.02.2006 |
+| 10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |

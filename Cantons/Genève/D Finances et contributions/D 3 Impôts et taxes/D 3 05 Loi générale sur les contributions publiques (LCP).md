@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2005-01-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -40,7 +40,7 @@ Il est perçu, chaque année, dans le canton de Genève :
 
 ###### Art. 10(161) Imposition des époux <a id="art-10"></a>
 
-1 (203) [2  à 7 ](210) 8
+1 (203) [2  à 7 ](210) 8 (211)
 
 ###### Art. 11(204) <a id="art-11"></a>
 
@@ -58,7 +58,7 @@ Il est perçu, chaque année, dans le canton de Genève :
 
 ###### [Art. 24, 25, 26, 27, 28, 29] (206)
 
-###### [Art. 30, 31, 32,33](207)
+###### [Art. 30, 31, 32, 33](207)
 
 ###### [Art. 34, 35, 36, 37, 38, 39, 40, 41, 42] (205)
 
@@ -186,7 +186,7 @@ Toute aliénation ou prestation doit être déclarée au département par l'ali�
 
 ###### Art. 87(155) Perception <a id="art-87"></a>
 
-1 Il n'est pas perçu de centimes additionnels. 2 L'impôt est perçu par l'Etat, qui en verse 15% à la commune dans laquelle est situé l'immeuble. (193) 3 Si l'immeuble se trouve sur le territoire de plusieurs communes, la part leur revenant est répartie proportionnellement au gain imposable réalisé dans chaque commune.
+1 Il n'est pas perçu de centimes additionnels. 2 L'impôt est perçu par l'Etat, qui en verse 15% à la commune dans laquelle est situé l'immeuble. (193) 3 Si l'immeuble se trouve sur le territoire de plusieurs communes, la part leur revenant est répartie proportionnellement au gain imposable réalisé dans chaque commune. 4 L'attribution à la commune selon les alinéas 2 et 3 est supprimée pour la période du 1 er janvier 2006 au 31 décembre 2007. Le 15% de l'impôt perçu durant cette période est versée par l'Etat au fonds d'équipement communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(217) 5 Les alinéas 2 et 3 restent applicables pour tous les montants perçus sur la base de bordereaux notifiés jusqu'au 31 décembre 2005, y compris leur rectification éventuelle postérieure à cette date. L'alinéa 4, 2e phrase, est applicable pour tous les montants perçus sur la base de bordereaux notifiés et éventuellement rectifiés du 1er janvier 2006 au 31 décembre 2007.(217)
 
 ##### [Art. 88, 89, 90, 91](207)
 
@@ -248,15 +248,13 @@ Dans les constitutions de rentes viagères et pensions créées à titre gratuit
 
 8½ » de 60 à 64 ans
 
-7 » de 65 à 69 ans
+» de 65 à 69 ans
 
 5½ » de 70 à 74 ans
 
-4 » de 75 à 79 ans
+» de 75 à 79 ans
 
-3 » de 80 à 84 ans
-
-» dès 85 ans et au-dessus.
+» de 80 à 84 ans 2 » dès 85 ans et au-dessus.
 
 ###### Art. 98 Déclaration estimative <a id="art-98"></a>
 
@@ -338,16 +336,18 @@ Oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, pe
 
 | à | 8,00% de | 501 à | 2 000 F |
 |---|---|---|---|
-| à | 9,50% de | 2 001 à | 5 000 F |
-| à | 10,50% de | 5 001 à | 100 000 F |
-| à | 12,00% de | 100 001 | et au-dessus |
+| 9,50% de | 2 001 à | 5 000 F |
+| 10,50% de | 5 001 à | 100 000 F |
+| 12,00% de | 100 001 | et au-dessus |
+
+Autres cas
 
 - e) dans tous les autres cas :
 
-| 18,00% de | 501 à | 2 000 F | |
+| à | 18,00% de | 501 à | 2 000 F |
 |---|---|---|---|
-| 20,00% de | 2 001 à | 5 000 F |
-| 22,00% de | 5 001 à | 100 000 F |
+| à | 20,00% de | 2 001 à | 5 000 F |
+| à | 22,00% de | 5 001 à | 100 000 F |
 | à | 24,00% de | 100 001 | et au-dessus |
 
 2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont assimilés aux parents du sang, mais le droit est doublé. 3 Le droit est perçu sur les parts nettes ou legs. 4 Les parts nettes ou legs supérieurs à 2 000 F bénéficient du taux des catégories inférieures pour la part afférente à ces dernières. 5 Ainsi qu'il est dit à l'article 110, les legs et les parts héréditaires d'une valeur n'excédant pas 500 F sont exempts de tous droits. 6 Il n'est perçu, au profit exclusif de l'Etat, aucun centime additionnel sur les droits de succession en ligne directe.
@@ -1188,7 +1188,7 @@ La même prescription a lieu :
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département des institutions(215) fait l'avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département des institutions(216) fait l'avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1218,12 +1218,12 @@ Les droits sur le timbre fixe sont, en règle générale, déterminés d'après 
 
 Droit du timbre Désignation du papier Hauteur Largeur Superficie
 
-| 1,50 F | Petit papier (la demi-feuille) | 24 cm | 18 cm | 432 cm2 |
+| 1,50 F | Petit papier (la demi-feuille) | 18 cm | 432 cm2 | |
 |---|---|---|---|---|
 | 2,50 F | Moyen papier (la demi-feuille) 29,7 cm 21 cm | 623,7 cm2 |
-| 3,00 F | Petit papier (la feuille) | 24 cm | 36 cm | 864 cm2 |
+| 3,00 F | Petit papier (la feuille) | 864 cm2 |
 | 4,50 F | Moyen papier (la feuille) | 30 cm | 42 cm | 1260 cm2 |
-| 6,00 F | Grand papier (la feuille) | 36 cm | 48 cm | 1728 cm2 |
+| 6,00 F | Grand papier (la feuille) | 48 cm | 1728 cm2 |
 
 ###### Art. 272(132) Droit maximum <a id="art-272"></a>
 
@@ -1492,7 +1492,7 @@ Lorsqu'un contribuable assujetti à la taxe professionnelle communale dans une c
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l'intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d'office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l'on constate pour l'ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. 4 L'intensité de rendement moyen d'un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d'exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d'exploitation de chaque contribuable tient compte des charges ordinaires d'exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l'activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l'année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l'intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l'article 307A, alinéa 1. Règlement 8 Les modalités d'application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d'Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l'intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d'office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l'on constate pour l'ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L'intensité de rendement moyen d'un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d'exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d'exploitation de chaque contribuable tient compte des charges ordinaires d'exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l'activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l'année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l'intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l'article 307A, alinéa 1. Règlement 8 Les modalités d'application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d'Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
@@ -1561,7 +1561,7 @@ Sur demande du contribuable, le conseil administratif ou le maire peuvent étend
 - a) dans les communes de plus de 10 000 habitants, 2 membres sont nommés par le Conseil d'Etat, 2 par le conseil administratif et 5 par le conseil municipal;
 - b) dans les autres communes, 1 membre est nommé par le Conseil d'Etat, 1 par le conseil administratif ou le maire et ses adjoints et 3 par le conseil municipal.
 
-5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d'être éligible dans la commune prend fin après un délai de 3 mois. 6 Les membres sont nommés aussitôt après l'élection du conseil municipal. Ils désignent leur président et leur secrétaire lors de leur première séance. 7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d'un autre n'est élu que pour la période pendant laquelle le membre qu'il remplace devait exercer ses fonction.
+5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d'être éligible dans la commune prend fin après un délai de 3 mois. 6 Les membres sont nommés aussitôt après l'élection du conseil municipal. Ils désignent leur président et leur secrétaire lors de leur première séance. 7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d'un autre n'est élu que pour la période pendant laquelle le membre qu'il remplace devait exercer ses fonctions.
 
 ##### Art. 313(150) Secret fiscal et devoirs de fonction <a id="art-313"></a>
 
@@ -1667,19 +1667,17 @@ Les impôts doivent être acquittés dans les 30 jours suivant l'échéance.
 
 1 Le contribuable qui a payé pour ses impôts, taxes, majorations, frais et amendes des montants supérieurs à ceux qu'il doit finalement en vertu de taxations et décisions entrées en force a droit au remboursement du trop perçu. 2 Les montants perçus en trop et remboursables portent intérêt au taux légal à partir de la date de la perception, mais au plus tôt à partir de l'échéance de l'article 360, alinéa 1, ou de l'année qui suit la période fiscale s'il s'agit de retenues à la source. 3 Le montant résultant de la différence entre le total des acomptes provisionnels versés et l'impôt définitif, inférieur au total des acomptes provisionnels, porte intérêt dès le premier jour qui suit la période fiscale.
 
-#### Art. 368(210) <a id="art-368"></a>
+#### [Art. 368, 369](210)
 
-#### Art. 369(210) <a id="art-369"></a>
+##### Art. 370 Répartition aux communes et frais à leur charge <a id="art-370"></a>
 
-#### Art. 370 Répartition aux communes et frais à leur charge <a id="art-370"></a>
+1 Les impôts, taxes et centimes additionnels perçus par l'Etat pour le compte des communes sont répartis entre celles-ci et l'Etat par le département conformément à la loi. 2 Les communes participent aux frais de perception jusqu'à concurrence de 3% du montant perçu chaque année. (108) 3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier 2006 au 31 décembre 2007, à concurrence de 4,5% du montant perçu chaque année. Durant la même période, le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(217)
 
-1 Les impôts, taxes et centimes additionnels perçus par l'Etat pour le compte des communes sont répartis entre celles-ci et l'Etat par le département conformément à la loi. 2 Les communes participent aux frais de perception jusqu'à concurrence de 3% du montant perçu chaque année. (108)
-
-#### Art. 371(190) Hypothèque légale sans inscription <a id="art-371"></a>
+##### Art. 371(190) Hypothèque légale sans inscription <a id="art-371"></a>
 
 1 L'impôt immobilier complémentaire pour 2 années échues et l'année courante, ainsi que l'impôt sur les bénéfices et gains immobiliers sont au bénéfice d'une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l'article 80 de la loi d'application du code civil et du code des obligations. 2 Pour les personnes morales, la part de l'impôt afférent au bénéfice provenant de l'aliénation d'un immeuble ou part d'immeuble sis dans le canton est également au bénéfice d'une hypothèque légale sans inscription. Il en va de même pour la part de l'impôt relatif à tout gain ayant été généré par des actes assimilés à une aliénation.(199)
 
-#### Art. 371A(190) Défense de payer et séquestre <a id="art-371a"></a>
+##### Art. 371A(190) Défense de payer et séquestre <a id="art-371a"></a>
 
 1 Si le contribuable n'a pas de domicile en Suisse ou que les droits du fisc paraissent menacés, le département peut :
 
@@ -1688,7 +1686,7 @@ Les impôts doivent être acquittés dans les 30 jours suivant l'échéance.
 
 2 L'opposition à l'ordonnance de séquestre, prévue à l'article 278 de la loi fédérale sur la poursuite pour dettes et la faillite est irrecevable. (199)
 
-#### Art. 371B(190) Radiation au registre du commerce <a id="art-371b"></a>
+##### Art. 371B(190) Radiation au registre du commerce <a id="art-371b"></a>
 
 Une personne morale ne peut être radiée au registre du commerce que lorsque l'autorité fiscale cantonale compétente communique à l'office cantonal du registre du commerce que les impôts dus sont payés ou qu'ils ont fait l'objet de sûretés.
 
@@ -1756,7 +1754,7 @@ Sont exemptés du paiement de la taxe personnelle :
 - f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h) les catégories de chômeurs désignées par le Conseil d'Etat.
 
-#### Art. 378(212) Recouvrement <a id="art-378"></a>
+#### Art. 378(213) Recouvrement <a id="art-378"></a>
 
 La taxe est recouvrée par l'administration fiscale.
 
@@ -1784,13 +1782,13 @@ La taxe est recouvrée par l'administration fiscale.
 
 1 L'impôt doit être payé avant la fin de chaque année pour l'année suivante. 2 Dans le courant de décembre, les possesseurs de chiens sont informés par un avis publié dans la Feuille d'avis officielle et un avis affiché dans tout le canton, de l'époque de paiement de l'impôt, du délai dans lequel il doit être effectué et du lieu où doit s'opérer le retrait des marques numérotées.
 
-##### Art. 394(211) Puce électronique <a id="art-394"></a>
+##### Art. 394(212) Puce électronique <a id="art-394"></a>
 
 Tout chien doit être porteur, pour être identifié, d'une puce électronique compatible avec les systèmes de lecture en vigueur en Suisse.
 
 ##### Art. 395 Fourrière <a id="art-395"></a>
 
-1 Tout chien qui n'est pas porteur, à l'expiration du délai de paiement, de la puce électronique et de la marque est saisi, mis en fourrière et séquestré si, dans un délai de 6 jours, son propriétaire ne le réclame pas.(211) 2 Le Conseil d'Etat est autorisé à réduire ce délai de réclamation si les circonstances l'exigent. 3 La restitution du chien n'a lieu que sur le vu du récépissé de l'impôt et du paiement d'une amende qui peut s'élever à trois fois le montant de l'impôt. 4 Cette amende est perçue par le département des institutions (215).
+1 Tout chien qui n'est pas porteur, à l'expiration du délai de paiement, de la puce électronique et de la marque est saisi, mis en fourrière et séquestré si, dans un délai de 6 jours, son propriétaire ne le réclame pas.(212) 2 Le Conseil d'Etat est autorisé à réduire ce délai de réclamation si les circonstances l'exigent. 3 La restitution du chien n'a lieu que sur le vu du récépissé de l'impôt et du paiement d'une amende qui peut s'élever à trois fois le montant de l'impôt. 4 Cette amende est perçue par le département des institutions. (216)
 
 ##### Art. 396 Sanctions <a id="art-396"></a>
 
@@ -1836,7 +1834,7 @@ Il n'est perçu aucun centime additionnel sur l'impôt prévu par le présent ti
 
 ###### Art. 404(166) Perception <a id="art-404"></a>
 
-L'impôt est perçu par le département des institutions(215) à l'occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L'impôt est perçu par le département des institutions(216) à l'occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ###### Art. 405(166) Montant <a id="art-405"></a>
 
@@ -1982,7 +1980,7 @@ Pour les véhicules au bénéfice d'un permis de circulation à court terme, l'i
 
 1 Lorsqu'à l'échéance, l'impôt n'est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d'Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l'échéance du rappel. 2 Lorsqu'à l'échéance du rappel, l'impôt n'a pas été payé, le service des automobiles prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d'impôt est assimilé à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
 
-##### Art. 430(209) Réclamation - Recours <a id="art-430"></a>
+##### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s'opposer à la décision sur réclamation du service notificateur en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours.
 
@@ -2023,23 +2021,24 @@ Le barème est le suivant :
 | a) | bateau à rames et embarcations assimilées | 20 F |
 |---|---|---|
 | b) | bateau à moteur (hors-bord ou fixe) : |
-| 1° | jusqu'à 6 kW de puissance effective | 35 F |
-| 2° | en sus par kW ou fraction de kW | 6 F |
+| 1° jusqu'à 6 kW de puissance effective | 35 F |
+| 2° en sus par kW ou fraction de kW | 6 F |
 | c) | bateau à voile jusqu'à 15 m 2 de surface vélique | 35 F |
 | d) | bateau à voile de plus de 15 m 2 de surface vélique : |
-| 1° | jusqu'à 5 mètres de longueur | 50 F |
-| 2° | plus de 5 mètres et jusqu'à 8,5 mètres | 85 F |
-| 3° | plus de 8,5 mètres et jusqu'à 10,5 mètres | 125 F |
-| 4° | plus de 10,5 mètres : en sus par mètre ou fraction de mètre |
+| 1° jusqu'à 5 mètres de longueur | 50 F |
+| 2° plus de 5 mètres et jusqu'à 8,5 mètres | 85 F |
+| 3° plus de 8,5 mètres et jusqu'à 10,5 mètres | 125 F |
 
-35 F
+4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
 
 - e) chaland, barques à marchandises, engins de travail et assimilés :
 
-| 1° | jusqu'à 10 tonnes | 95 F |
-|---|---|---|
-| 2° | en sus par tonne ou fraction de tonne | 5 F |
+1° jusqu'à 10 tonnes 95 F
+
+2° en sus par tonne ou fraction de tonne 5 F
+
 | f) | plaque professionnelle | 150 F |
+|---|---|---|
 
 ###### Art. 435(115) Exemption, réduction de l'impôt <a id="art-435"></a>
 
@@ -2053,7 +2052,7 @@ Le barème est le suivant :
 
 Dans le cas de force majeure, l'impôt peut être remboursé pour la période non utilisée.
 
-###### Art. 437A(209) Réclamation - Recours <a id="art-437a"></a>
+###### Art. 437A(209) Réclamation – Recours <a id="art-437a"></a>
 
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s'opposer à la décision sur réclamation du service notificateur en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours.
 
@@ -2082,9 +2081,9 @@ Le Conseil d'Etat édicte les prescriptions nécessaires à l'exécution du pré
 
 #### Art. 444 Objet et perception <a id="art-444"></a>
 
-1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (214) 2 Elle est perçue par l'entreprise ou les organisateurs responsables pour le compte de l'Etat; elle est immédiatement exigible. 3 Le département de l'économie et de la santé(215) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes. (159) 4 Cette taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives constituées, en principe, depuis 2 ans. Le règlement d'application fixe le détail.(208) 5 Elle n'est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
+1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215) 2 Elle est perçue par l'entreprise ou les organisateurs responsables pour le compte de l'Etat; elle est immédiatement exigible. 3 Le département de l'économie et de la santé(216) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes. (159) 4 Cette taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives constituées, en principe, depuis 2 ans. Le règlement d'application fixe le détail.(208) 5 Elle n'est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
 
-#### Art. 445(214) Taux <a id="art-445"></a>
+#### Art. 445(215) Taux <a id="art-445"></a>
 
 La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs ou autres participants.
 
@@ -2092,13 +2091,13 @@ La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs 
 
 ##### Art. 448(159) Autorisation <a id="art-448"></a>
 
-1 Quiconque organise pour son compte ou pour le compte d'autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d'une autorisation du département de l'économie et de la santé(215), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d'en opérer le versement au département de l'économie et de la santé(215) dans le délai fixé.(208) 2 Si les organisateurs n'ont pas accompli ces formalités dans le délai fixé, s'ils ne les ont accomplies qu'en partie ou s'ils ont refusé de fournir les renseignements et justifications demandés, ils peuvent être taxés d'office par le département de l'économie et de la santé(215), d'après les indications dont il dispose, cela sans préjudice des mesures administratives ou pénales dont ils peuvent être l'objet. 3 S'il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
+1 Quiconque organise pour son compte ou pour le compte d'autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d'une autorisation du département de l'économie et de la santé(216), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d'en opérer le versement au département de l'économie et de la santé(216) dans le délai fixé.(208) 2 Si les organisateurs n'ont pas accompli ces formalités dans le délai fixé, s'ils ne les ont accomplies qu'en partie ou s'ils ont refusé de fournir les renseignements et justifications demandés, ils peuvent être taxés d'office par le département de l'économie et de la santé(216), d'après les indications dont il dispose, cela sans préjudice des mesures administratives ou pénales dont ils peuvent être l'objet. 3 S'il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
 
 ##### Art. 449(201) <a id="art-449"></a>
 
 ##### Art. 450 Sanctions <a id="art-450"></a>
 
-1 Les contrevenants aux dispositions du présent titre ou de ses règlements d'exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d'entraver le contrôle du droit des pauvres, notamment en refusant de fournir au département de l'économie et de la santé(215) ou à ses représentants les renseignements nécessaires, ou fournissent des renseignements incomplets ou inexacts, sont passibles de peines de police.(159) 2 Ceux qui, sciemment, frustrent ou tentent de frustrer en totalité ou en partie le droit des pauvres sont passibles de l'emprisonnement jusqu'à un an et de l'amende jusqu'à 10 000 F, ou de l'une de ces deux peines seulement, sans préjudice du paiement des droits éludés.
+1 Les contrevenants aux dispositions du présent titre ou de ses règlements d'exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d'entraver le contrôle du droit des pauvres, notamment en refusant de fournir au département de l'économie et de la santé(216) ou à ses représentants les renseignements nécessaires, ou fournissent des renseignements incomplets ou inexacts, sont passibles de peines de police.(159) 2 Ceux qui, sciemment, frustrent ou tentent de frustrer en totalité ou en partie le droit des pauvres sont passibles de l'emprisonnement jusqu'à un an et de l'amende jusqu'à 10 000 F, ou de l'une de ces deux peines seulement, sans préjudice du paiement des droits éludés.
 
 ##### Art. 451 Tribunal compétent <a id="art-451"></a>
 
@@ -2106,7 +2105,7 @@ Le Tribunal de police connaît des infractions prévues par l'article 450 de la 
 
 ##### Art. 452(159) Mesures administratives <a id="art-452"></a>
 
-Indépendamment des sanctions pénales ci-dessus, le département de l'économie et de la santé (215) peut ordonner la fermeture temporaire ou définitive de tout établissement qui refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département de l'économie et de la santé(215) dans le délai fixé, ou qui a contrevenu à réitérées reprises aux dispositions du présent titre ou de ses règlements d'exécution.
+Indépendamment des sanctions pénales ci-dessus, le département de l'économie et de la santé (216) peut ordonner la fermeture temporaire ou définitive de tout établissement qui refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département de l'économie et de la santé(216) dans le délai fixé, ou qui a contrevenu à réitérées reprises aux dispositions du présent titre ou de ses règlements d'exécution.
 
 ##### Art. 453(159) <a id="art-453"></a>
 
@@ -2591,12 +2590,18 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 
 210\. n. : 350/4, 367/5; 04.10.2001 01.01.2002 n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409; a. : 10/2-7, titre I de la troisième partie, 319-331A, titre II de la troisième partie, 332-339, titre III de la troisième partie, 340-345A, 346-349, titre V de la troisième partie, 351- 359, 368-369
 
-211\. n.t. : 394, 395/1 01.10.2003 29.11.2003
+211\. a. : 10/8 27.06.2003 01.01.2006
 
-212\. n.t. : 378 24.10.2003 10.06.2004
+212\. n.t. : 394, 395/1 01.10.2003 29.11.2003
 
-213\. n.t. : 445 12.03.2004 15.05.2004
+213\. n.t. : 378 24.10.2003 10.06.2004
 
-214\. n.t. : 444/1, 445 17.12.2004 01.01.2005
+214\. n.t. : 445 12.03.2004 15.05.2004
 
-215\. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (266, 395, 404, 444, 448, 450, 452) 30.05.2006 30.05.2006
+215\. n.t. : 444/1, 445 17.12.2004 01.01.2005
+
+216\. n.t. : rectification selon 7C/1, B 2 05 (266, 395, 404, 444, 448, 450, 452) 30.05.2006 30.05.2006
+
+217\. n. : 87/4-5, 370/3 08.06.2006 01.01.2006
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).

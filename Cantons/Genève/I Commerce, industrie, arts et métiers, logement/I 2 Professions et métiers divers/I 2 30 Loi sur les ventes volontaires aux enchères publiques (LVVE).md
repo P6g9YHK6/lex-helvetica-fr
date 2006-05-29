@@ -4,7 +4,7 @@ nr: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 short: "LVVE"
 link: "https://www.lexfind.ch/fe/de/tol/30909"
-version_date: "1994-06-25"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'article 236 du cod
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 Toute vente volontaire aux enchères publiques d'objets mobiliers doit être faite par l'intermédiaire d'un huissier judiciaire, agissant en qualité d'officier public. 2 L'huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de justice, police et sécurité (ci-après : le département).
+1 Toute vente volontaire aux enchères publiques d'objets mobiliers doit être faite par l'intermédiaire d'un huissier judiciaire, agissant en qualité d'officier public. 2 L'huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de l'économie et de la santé (2) (ci-après : le département).
 
 ### Art. 2 Exception <a id="art-2"></a>
 
@@ -141,9 +141,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Lsur les ventes volontaires aux enchères publiques
 
-Modification :
+Modifications :
 
 | 1. n.t. : dénomination du département (1/2) | 28.04.1994 | 25.06.1994 |
 |---|---|---|
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |

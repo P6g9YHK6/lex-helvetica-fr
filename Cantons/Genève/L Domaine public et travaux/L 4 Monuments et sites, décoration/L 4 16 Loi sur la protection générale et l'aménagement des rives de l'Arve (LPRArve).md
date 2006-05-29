@@ -4,13 +4,13 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l'aménagement des rives de l'Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2000-01-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la protection générale et l'aménagement des rives de l'Arve
+# Loi sur la protection générale et l'aménagement des rives de l'Arve (LPRArve)
 
 Tableau historique
 
@@ -26,7 +26,7 @@ La présente loi a pour but de protéger le site de l'Arve, de ses rives et de l
 
 ## Art. 2 Périmètres <a id="art-2"></a>
 
-1 Le périmètre du territoire à protéger, délimité par le plan n° 28616A-610-544-511-537-541 dressé par le département de l'aménagement, de l'équipement et du logement (ci-après : département) le 12 août 1993, modifié les 11 janvier et 29 mars 1995, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de l'article 17 de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, et de l'article 29 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987. Il indique notamment les secteurs accessibles ou destinés à être accessibles au public, les secteurs susceptibles de faire l'objet de plans de site ou d'une étude d'aménagement, les secteurs déclarés inconstructibles, sous réserve de constructions ou d'aménagement d'intérêt général dont l'emplacement est imposé par leur destination. 2 Les secteurs inconstructibles, propriétés des collectivités publiques, sont en principe accessibles au public selon les modalités fixées par elles. 3 Le Conseil d'Etat complète les plans annexés à la présente loi lorsque des secteurs ont été déclarés inconstructibles ou sont devenus accessibles au public.
+1 Le périmètre du territoire à protéger, délimité par le plan n° 28616A-610-544-511-537-541 dressé par le département de l'aménagement, de l'équipement et du logement le 12 août 1993, modifié les 11 janvier et 29 mars 1995, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de l'article 17 de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, et de l'article 29 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987. Il indique notamment les secteurs accessibles ou destinés à être accessibles au public, les secteurs susceptibles de faire l'objet de plans de site ou d'une étude d'aménagement, les secteurs déclarés inconstructibles, sous réserve de constructions ou d'aménagement d'intérêt général dont l'emplacement est imposé par leur destination. 2 Les secteurs inconstructibles, propriétés des collectivités publiques, sont en principe accessibles au public selon les modalités fixées par elles. 3 Le Conseil d'Etat complète les plans annexés à la présente loi lorsque des secteurs ont été déclarés inconstructibles ou sont devenus accessibles au public.
 
 ## Art. 3 Plans de site <a id="art-3"></a>
 
@@ -38,7 +38,7 @@ Les dispositions de l'article 26 de la loi sur les eaux, du 5 juillet 1961, sont
 
 ## Art. 5 Requêtes en autorisation de construire <a id="art-5"></a>
 
-Les requêtes en autorisation de construire font l'objet, notamment, d'un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant du service des forêts, de la protection de la nature et du paysage et de la commission consultative de la diversité biologique.(1)
+Les requêtes en autorisation de construire font l'objet, notamment, d'un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant du domaine de la nature et du paysage(2) et de la commission consultative de la diversité biologique. (1)
 
 ## Art. 6 Secteurs inconstructibles <a id="art-6"></a>
 
@@ -46,7 +46,7 @@ Les requêtes en autorisation de construire font l'objet, notamment, d'un préav
 
 ## Art. 7 Frondaisons <a id="art-7"></a>
 
-Le cadre végétal doit être sauvegardé. Au besoin, le service des forêts, de la protection de la nature et du paysage et la commission consultative de la diversité biologique peuvent demander qu'il soit adapté.(1) Les plantations nouvelles, d'essences locales, doivent s'intégrer au site tout en ménageant les vues. Un plan des aménagements paysagers doit être joint à la requête d'autorisation en cas de modification de l'état extérieur des lieux.
+Le cadre végétal doit être sauvegardé. Au besoin, le domaine de la nature et du paysage (2) et la commission consultative de la diversité biologique peuvent demander qu'il soit adapté.(1) Les plantations nouvelles, d'essences locales, doivent s'intégrer au site tout en ménageant les vues. Un plan des aménagements paysagers doit être joint à la requête d'autorisation en cas de modification de l'état extérieur des lieux.
 
 ## Art. 8 Mesures particulières <a id="art-8"></a>
 
@@ -58,7 +58,7 @@ Les restrictions du droit de propriété résultant de l'application de la prés
 
 ## Art. 10 Recours <a id="art-10"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département. Ont également qualité pour recourir les communes et les associations d'importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département des constructions et des technologies de l'information(2) prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information. (2) Ont également qualité pour recourir les communes et les associations d'importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
 
 ## Art. 11 <a id="art-11"></a>
 
@@ -72,11 +72,10 @@ Un exemplaire du plan n° 28616A-610-544-511-537-541 visé à l'article 2, certi
 
 04.05.1995 01.07.1995
 
-## Lsur la protection générale et l'aménagement des rives de l'Arve
+## Lsur la protection générale et l’aménagement des rives de l’Arve
 
 Modifications :
 
 | 1. n.t. : 5, 7 phr. 2, 8 | 20.05.1999 | 01.01.2000 |
 |---|---|---|
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 2. n.t. : rectification selon 7C/1, B 2 05 (5, 7, 10) | 30.05.2006 | 30.05.2006 |

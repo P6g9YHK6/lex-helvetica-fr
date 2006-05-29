@@ -4,13 +4,13 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2004-05-15"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
 ---
 
-# Loi sur la protection générale des rives du lac
+# Loi sur la protection générale des rives du lac (LPRLac)
 
 Tableau historique
 
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 3 Rapport de surface <a id="art-3"></a>
 
-1 A l'intérieur du périmètre à protéger, la surface des constructions exprimée en m 2 de plancher ne doit pas excéder 20% de la surface des terrains situés en 5 e zone. L'article 59, alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, n'est donc pas applicable. 2 L'octroi d'une autorisation de construire portant sur un bâtiment nouveau projeté à l'intérieur du périmètre à protéger peut être subordonné à l'accord du propriétaire que la partie de sa parcelle bordant le lac fasse l'objet d'aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d'enrochements ou de murs dont le maintien dans leur état actuel ne se justifie pas et dont la suppression ou la modification n'entraîne pas un coût disproportionné. Le département de l'aménagement, de l'équipement et du logement peut, toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n'est pas applicable à l'octroi d'une autorisation portant sur une construction de peu d'importance.
+1 A l'intérieur du périmètre à protéger, la surface des constructions exprimée en m 2 de plancher ne doit pas excéder 20% de la surface des terrains situés en 5 e zone. L'article 59, alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, n'est donc pas applicable. 2 L'octroi d'une autorisation de construire portant sur un bâtiment nouveau projeté à l'intérieur du périmètre à protéger peut être subordonné à l'accord du propriétaire que la partie de sa parcelle bordant le lac fasse l'objet d'aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d'enrochements ou de murs dont le maintien dans leur état actuel ne se justifie pas et dont la suppression ou la modification n'entraîne pas un coût disproportionné. Le département des constructions et des technologies de l'information(4) (ci-après : le département) peut, toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n'est pas applicable à l'octroi d'une autorisation portant sur une construction de peu d'importance.
 
 ## Art. 4 Plans de site <a id="art-4"></a>
 
@@ -42,7 +42,7 @@ Les dispositions de l'article 26 de la loi sur les eaux, du 5 juillet 1961, sont
 
 ## Art. 6 Constructions lacustres <a id="art-6"></a>
 
-1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac. 2 S'il n'en résulte pas d'atteinte au site, le département peut cependant autoriser des installations en rapport avec l'utilisation du lac ou des ouvrages de protection contre l'érosion. 3 La législation sur le domaine public, ainsi que l'application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département de l'intérieur, de l'agriculture et de l'environnement, assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu'à celle des lieux propices au frai.(2)
+1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac. 2 S'il n'en résulte pas d'atteinte au site, le département peut cependant autoriser des installations en rapport avec l'utilisation du lac ou des ouvrages de protection contre l'érosion. 3 La législation sur le domaine public, ainsi que l'application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département du territoire, (4) assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu'à celle des lieux propices au frai.(2)
 
 ## Art. 7 Normes de construction <a id="art-7"></a>
 
@@ -67,7 +67,7 @@ La hauteur des remblayages, terrasses, talus et murs est limitée à un mètre a
 
 ## Art. 11 Frondaisons <a id="art-11"></a>
 
-Le cadre végétal existant doit être sauvegardé. Au besoin, le service des forêts, de la protection de la nature et du paysage peut demander qu'il soit adapté. (2) Les plantations nouvelles doivent s'intégrer au site tout en ménageant les vues. Un plan d'aménagements paysagers doit être joint à la requête d'autorisation de construire en cas de modification de l'état extérieur des lieux.
+Le cadre végétal existant doit être sauvegardé. Au besoin, le domaine de la nature et du paysage (4) peut demander qu'il soit adapté.(2) Les plantations nouvelles doivent s'intégrer au site tout en ménageant les vues. Un plan d'aménagements paysagers doit être joint à la requête d'autorisation de construire en cas de modification de l'état extérieur des lieux.
 
 ## Art. 12 Morcellement <a id="art-12"></a>
 
@@ -80,7 +80,7 @@ Toute division parcellaire peut être subordonnée au dépôt d'une demande pré
 
 ## Art. 13 Dérogation <a id="art-13"></a>
 
-Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11 de la présente loi après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant du service des forêts, de la protection de la nature et du paysage et de la commission consultative de la diversité biologique.(2)
+Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11 de la présente loi après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant du domaine de la nature et du paysage(4) et de la commission consultative de la diversité biologique.(2)
 
 ## Art. 14 Restrictions du droit de propriété <a id="art-14"></a>
 
@@ -102,5 +102,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 6/3, 11 phr. 2, 13 | 20.05.1999 | 01.01.2000 |
 | 3. n.t. : 2/1 | 12.03.2004 | 15.05.2004 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 4. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 11, 13) | 30.05.2006 | 30.05.2006 |
