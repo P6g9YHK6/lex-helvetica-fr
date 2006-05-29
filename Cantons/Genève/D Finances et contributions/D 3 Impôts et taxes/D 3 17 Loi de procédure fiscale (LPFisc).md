@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2002-01-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -95,7 +95,7 @@ En faveur d'autres autorités cantonales 1 Le département est autorisé à comm
 - d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 - e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
 - f) au personnel du registre foncier et de la direction cantonale de la mensuration officielle;
-- g) au personnel de l'office cantonal de la statistique du département de l'économie, de l'emploi et des affaires extérieures chargé de l'élaboration des statistiques fiscales cantonales;
+- g) au personnel de l'office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
 - h) à la commission cantonale de recours en matière d'impôts cantonaux et communaux et à la commission cantonale de recours en matière d'impôt fédéral direct pour l'instruction des cas dont elles sont saisies;
 - i) au personnel de l'Hospice général chargé de l'application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur l'assistance publique, du 19 septembre 1980;
 - j) au personnel des caisses d'allocations familiales;
@@ -567,6 +567,7 @@ Les possibilités de recours et leurs modalités se déterminent en fonction des
 
 ### Lde procédure fiscale
 
-Modification : néant
+Modification :
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (12) | 30.05.2006 | 30.05.2006 |
+|---|---|---|

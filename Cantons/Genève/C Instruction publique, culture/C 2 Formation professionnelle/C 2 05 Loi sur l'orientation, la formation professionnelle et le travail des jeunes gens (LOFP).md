@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur l'orientation, la formation professionnelle et le travail des jeunes gens"
 short: "LOFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2003-08-01"
+version_date: "2006-05-30"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -33,9 +33,9 @@ La présente loi :
 
 1 Le Conseil d'Etat est l'autorité responsable de l'application de la présente loi. Il désigne le département de l'instruction publique (ci-après : le département) comme département compétent chargé de l'exécution de la loi et des dispositions de la loi fédérale. Le département est responsable de tout ce qui a trait à l'enseignement professionnel dans les écoles publiques. 2 Sont réservées les compétences dévolues par la loi à d'autres autorités ou aux associations professionnelles.
 
-### Art. 3(21) Office d'orientation et de formation professionnelle <a id="art-3"></a>
+### Art. 3(21) Office pour l'orientation, la formation professionnelle et continue <a id="art-3"></a>
 
-1 Par délégation du département, l'office d'orientation et de formation professionnelle (ci-après : office) est chargé, en collaboration avec les services de l'Etat, de l'application des dispositions de la présente loi. 2 Sont réservées les compétences dévolues par la loi au service des allocations d'études et d'apprentissage ainsi qu'à l'office cantonal de l'inspection et des relations du travail.
+1 Par délégation du département, l'office pour l'orientation, la formation professionnelle et continue (ci-après : office) est chargé, en collaboration avec les services de l'Etat, de l'application des dispositions de la présente loi. 2 Sont réservées les compétences dévolues par la loi au service des allocations d'études et d'apprentissage ainsi qu'à l'office cantonal de l'inspection et des relations du travail.
 
 ## 2e partie Dispositions d'application de la loi fédérale sur la formation professionnelle et de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce
 
@@ -46,7 +46,7 @@ La présente loi :
 Pour assurer l'orientation professionnelle, conçue comme une aide continue aux jeunes gens et aux adultes, et pour faciliter la réalisation du choix des études ou d'une profession, l'office collabore notamment avec :
 
 - a) les détenteurs de l'autorité parentale;
-- b) les départements de l'économie, de l'emploi et des affaires extérieures et de l'action sociale et de la santé; (19)
+- b) les départements de l'économie et de la santé et de la solidarité et de l'emploi;(19)
 - c) les associations professionnelles et les entreprises;
 - d) les instances intercantonales et fédérales compétentes.(19)
 
@@ -556,7 +556,7 @@ Sont astreints à la cotisation, au sens de l'article 88, alinéa 1, lettre a, l
 
 ###### Art. 88B(3) Fixation de la cotisation <a id="art-88b"></a>
 
-1 La cotisation est fixée chaque année par le Conseil d'Etat, en francs, par salarié. 2 Sont considérées comme salariés, au sens de l'alinéa 1, toutes les personnes occupées par un employeur visé à l'article 88A, alinéa 1, au mois de décembre de l'année déterminante pour le calcul du montant de la compensation prévue par l'article 34 de la loi sur les allocations familiales.(16) 3 Les modalités nécessaires pour la détermination de l'effectif des salariés occupés par les employeurs astreints au paiement de la cotisation sont fixées par le règlement.
+1 La cotisation est fixée chaque année par le Conseil d'Etat, en francs, par salarié. 2 Sont considérés comme salariés, au sens de l'alinéa 1, toutes les personnes occupées par un employeur visé à l'article 88A, alinéa 1, au mois de décembre de l'année précédant la fixation de la cotisation par le Conseil d'Etat.(26) 3 Les modalités nécessaires pour la détermination de l'effectif des salariés occupés par les employeurs astreints au paiement de la cotisation sont fixées par le règlement.
 
 ###### Art. 88C(3) Organes chargés de la perception <a id="art-88c"></a>
 
@@ -574,10 +574,7 @@ Les caisses d'allocations familiales, fonctionnant en tant qu'organes chargés d
 
 ###### Art. 88E(3) Recours et force exécutoire des décisions <a id="art-88e"></a>
 
-1 Les décisions prises en application de l'article 88D, lettres a, b et d, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales. (25) 2 Le délai de recours est de 30 jours à compter de la notification de la décision. 3 (16) 4 Sont assimilées à un jugement exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par :
-
-- a) les caisses d'allocations familiales qui n'ont pas fait l'objet d'un recours dans les 30 jours suivant leur notification;
-- b) (25)
+1 Les décisions prises en application de l'article 88D, lettres a, b et d, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales. (25) 2 Le délai de recours est de 30 jours à compter de la notification de la décision. 3 (16) 4 Sont assimilées à un jugement exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par les caisses d'allocations familiales qui n'ont pas fait l'objet d'un recours dans les 30 jours suivant leur notification.(25)
 
 ###### Art. 88F(3) Couverture des frais de perception <a id="art-88f"></a>
 
@@ -713,7 +710,9 @@ L'allocation d'apprentissage de base est remplacée par une allocation augmenté
 
 - a) lorsque les revenus du répondant de l'apprenti n'atteignent pas 85% de la limite du revenu déterminant;
 - b) lorsque l'apprenti ne vit pas chez son répondant;
-- c) lorsqu'il est orphelin de père et de mère, les conditions d'octroi et le montant de l'allocation augmentée sont fixés par le règlement.
+- c) lorsqu'il est orphelin de père et de mère,
+
+les conditions d'octroi et le montant de l'allocation augmentée sont fixés par le règlement.
 
 ###### Art. 104(16) <a id="art-104"></a>
 
@@ -964,8 +963,8 @@ L'office est dirigé par un directeur général ou une directrice générale.
 
 1 Il est institué un conseil central interprofessionnel chargé de donner des avis sur toutes les questions d'orientation, de formation et de perfectionnement professionnels et de formation continue des adultes, ainsi que de protection du travail des jeunes gens.(14) 2 Les compétences du conseil central interprofessionnel s'étendent à l'ensemble des professions, y compris celles relevant de la santé, du travail social, de l'éducation, de la science, des arts et de la culture.(21) 3 Le Conseil central interprofessionnel est composé de 42 membres et d'un nombre égal de suppléants nommés pour 4 ans par le Conseil d'Etat, soit :
 
-- a) 14 représentants des associations professionnelles d'employeurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
-- b) 14 représentants des associations professionnelles de travailleurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
+- a) 14 représentants des associations professionnelles d'employeurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation, siégeant avec voix délibérative;
+- b) 14 représentants des associations professionnelles de travailleurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation, siégeant avec voix délibérative;
 - c) 14 représentants de l'Etat choisis au sein des départements et des établissements de droit public concernés, siégeant avec voix consultative. (21)
 
 #### Art. 136(21) Bureau et secrétariat <a id="art-136"></a>
@@ -1195,7 +1194,7 @@ a. : 88D/b (d. : 88D/c-f 88D/b-e), 88E/3, 104
 
 | 17. a. : 126/2 | 29.05.1997 | 01.01.1998 |
 |---|---|---|
-| 18. a. : 109/2 | – 31.08.1997 |
+| 18. a. : 109/2 | — | 31.08.1997 |
 | 19. n. : 4/d, 153A-153B; | 20.02.1998 | 25.04.1998 |
 
 n.t. : 2-3, 4/b, 5/1, 29/1, 44/2, 45, 51/2-4, 54/1, 83/3, 86/a, 86/i, 94/1, 105/1-2, 106/1, 108/2, 111, 115/1, 118/3-4, 119/1, 119A/1, 122, 123/2, 124/5, 129, 130/1, 133-134, 135/2a, 139/1b, 142, 152/2
@@ -1211,5 +1210,5 @@ n.t. : 3, 75/2, 86 phr. 1, 115/1, 135/2-3, 136, 137/1b, 137/1d, 137/f
 | 23. n.t. : 120A/3b; a. : 120A/3c | 21.09.2001 | 01.01.2002 |
 | 24. n. : 109/2 | 28.06.2002 | 01.09.2002 |
 | 25. n.t. : 88E/1; a. : 88E/4b | 14.11.2002 | 01.08.2003 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 26. n.t. : 88B/2 | 07.10.2005 | 10.12.2005 |
+| 27. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
