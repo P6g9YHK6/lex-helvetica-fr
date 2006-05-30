@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2005-05-31 |
+| [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2006-05-31 |
 | [416.101](416.101%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Universit%C3%A9%20%28RGU%29%20%282005%29.md) | Règlement général de l'Université | RGU | 2005-10-01 | 2006-05-24 |
 | [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%20et%20professeur-e-s%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires et professeur-e-s assistant-e-s |  | 2005-07-01 | 2005-07-01 |
 | [416.101.01](416.101.01%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9valuation%20des%20professeur-e-s%20ordinaires%2C%20des%20professeur-e-s%20assistant-e-s%E2%80%A6.md) | Règlement concernant l’évaluation des professeur-e-s ordinaires, des professeur-e-s assistant-e-s et des chargé-e-s de cours |  | 2005-10-01 | 2005-10-01 |
