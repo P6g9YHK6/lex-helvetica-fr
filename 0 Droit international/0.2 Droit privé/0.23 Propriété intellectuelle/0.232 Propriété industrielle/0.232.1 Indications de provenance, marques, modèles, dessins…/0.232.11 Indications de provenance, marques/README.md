@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.232.111.11](0.232.111.11%20Arrangement%20de%20Madrid%20concernant%20la%20r%C3%A9pression%20des%20fausses%20indications%20de%20provenance%E2%80%A6%20%281925%29.md) | Arrangement de Madrid concernant la répression des fausses indications de provenance sur les marchandises révisé à La Haye le 6 novembre 1925 |  | 1928-06-01 | 1928-06-01 ([RO 44 305](https://fedlex.data.admin.ch/eli/oc/44/295_305_301)) |
+| [0.232.111.12](0.232.111.12%20Arrangement%20de%20Madrid%20concernant%20la%20r%C3%A9pression%20des%20fausses%20indications%20de%20provenance%E2%80%A6%20%281934%29.md) | Arrangement de Madrid concernant la répression des fausses indications de provenance sur les marchandises révisé à Londres le 2 juin 1934 |  | 1939-11-24 | 2006-06-07 ([RO 2006 3329](https://fedlex.data.admin.ch/eli/oc/2006/519)) |
 | [0.232.111.13](0.232.111.13%20Arrangement%20de%20Madrid%20concernant%20la%20r%C3%A9pression%20des%20indications%20de%20provenance%20fausses%E2%80%A6%20%281958%29.md) | Arrangement de Madrid concernant la répression des indications de provenance fausses ou fallacieuses, révisé à Lisbonne le 31 octobre 1958 |  | 1963-02-17 | 2003-12-03 ([RO 2004 2011](https://fedlex.data.admin.ch/eli/oc/2004/224)) |
 | [0.232.111.131](0.232.111.131%20Acte%20additionnel%20de%20Stockholm%20%C3%A0%20l%27Arrangement%20de%20Madrid%20concernant%20la%20r%C3%A9pression%20des%20indications%E2%80%A6%20%281967%29.md) | Acte additionnel de Stockholm du 14 juillet 1967 à l'Arrangement de Madrid concernant la répression des indications de provenance fausses ou fallacieuses |  | 1970-04-26 | 2004-06-22 ([RO 2004 4109](https://fedlex.data.admin.ch/eli/oc/2004/601)) |
 | [0.232.111.191.36](0.232.111.191.36%20Trait%C3%A9%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20sur%20la%20protection%20des%20indications%20de%20provenance%E2%80%A6%20%281967%29.md) | Traité du 7 mars 1967 entre la Confédération Suisse et la République fédérale d'Allemagne sur la protection des indications de provenance et d'autres dénominations géographiques (avec prot., annexes et échange de lettres) |  | 1969-08-30 | 1969-08-30 ([RO 1969 538](https://fedlex.data.admin.ch/eli/oc/1969/530_538_536)) |
