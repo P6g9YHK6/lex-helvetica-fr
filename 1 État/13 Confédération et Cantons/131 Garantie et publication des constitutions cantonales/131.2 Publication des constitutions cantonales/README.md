@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [131.212](131.212%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne, du 6 juin 1993 (ConstC) | ConstC | 1995-01-01 | 2003-09-24 |
+| [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2006-06-12 |
 | [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2002-09-23 ([fga/1989/3_873_833_773](https://fedlex.data.admin.ch/eli/fga/1989/3_873_833_773)) |
 | [131.231](131.231%20Constitution%20du%20Canton%20de%20Vaud.md) | Constitution du Canton de Vaud, du 14 avril 2003 |  | 2003-04-14 | 2003-04-14 ([fga/2003/1136](https://fedlex.data.admin.ch/eli/fga/2003/1136)) |
 | [131.232](131.232%20Constitution%20du%20canton%20du%20Valais.md) | Constitution du canton du Valais, du 8 mars 1907 |  | 1907-06-02 | 2005-10-06 |
