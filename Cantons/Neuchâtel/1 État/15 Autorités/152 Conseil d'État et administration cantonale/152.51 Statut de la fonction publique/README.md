@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2006-01-01 |
-| [152.510.01](152.510.01%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2002-01-01 | 2002-01-01 |
+| [152.510.01](152.510.01%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2002-01-01 | 2006-06-24 |
 | [152.510.02](152.510.02%20D%C3%A9cret%20relatif%20%C3%A0%20la%20prolongation%20du%20plafonnement%20de%20l%27indexation%20des%20salaires%20de%20la%20fonction%E2%80%A6.md) | Décret relatif à la prolongation du plafonnement de l'indexation des salaires de la fonction publique pour les années 2000 et 2001 |  | 2000-01-01 | 2000-01-01 |
 | [152.511](152.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28RSt%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique | RSt | 2006-01-01 | 2006-05-24 |
 | [152.511.10](152.511.10%20R%C3%A8glement%20concernant%20les%20traitements%20de%20la%20fonction%20publique%20%28RTFP%29.md) | Règlement concernant les traitements de la fonction publique | RTFP | 2005-01-01 | 2005-04-20 |
