@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [946.231.116.9](946.231.116.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20B%C3%A9larus.md) | Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus |  | 2006-06-29 | 2006-06-29 ([RO 2006 2749](https://fedlex.data.admin.ch/eli/oc/2006/428)) |
 | [946.231.12](946.231.12%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20du%20Congo.md) | Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo |  | 2005-06-23 | 2006-02-14 ([RO 2006 389](https://fedlex.data.admin.ch/eli/oc/2006/63)) |
 | [946.231.13](946.231.13%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20C%C3%B4te%20d%27Ivoire.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire |  | 2005-01-20 | 2006-06-20 ([RO 2006 2367](https://fedlex.data.admin.ch/eli/oc/2006/365)) |
+| [946.231.157.5](946.231.157.5%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar.md) | Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar |  | 2006-06-29 | 2006-06-29 ([RO 2006 2759](https://fedlex.data.admin.ch/eli/oc/2006/429)) |
 | [946.231.16](946.231.16%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Lib%C3%A9ria.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria |  | 2005-01-20 | 2006-04-25 ([RO 2006 1331](https://fedlex.data.admin.ch/eli/oc/2006/231)) |
 | [946.231.17](946.231.17%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20l%27Ouzb%C3%A9kistan.md) | Ordonnance du 18 janvier 2006 instituant des mesures à l'encontre de l'Ouzbékistan |  | 2006-01-31 | 2006-01-31 ([RO 2006 189](https://fedlex.data.admin.ch/eli/oc/2006/33)) |
 | [946.231.18](946.231.18%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Soudan.md) | Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan |  | 2005-05-26 | 2006-05-18 ([RO 2006 2001](https://fedlex.data.admin.ch/eli/oc/2006/309)) |
