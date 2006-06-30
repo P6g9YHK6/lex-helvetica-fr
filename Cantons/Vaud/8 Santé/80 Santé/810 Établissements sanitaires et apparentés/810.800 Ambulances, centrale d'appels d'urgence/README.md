@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [810.81.1](810.81.1%20R%C3%A8glement%20concernant%20l%27organisation%2C%20l%27exploitation%20et%20le%20financement%20des%20services%20assurant%E2%80%A6%20%28RUPH%29.md) | Règlement concernant l'organisation, l'exploitation et le financement des services assurant la prise en charge des urgences préhospitalières | RUPH | 2002-09-01 | 2002-09-01 |
+| [810.81.1](810.81.1%20R%C3%A8glement%20sur%20les%20urgences%20pr%C3%A9hospitali%C3%A8res%20et%20le%20transport%20des%20patients%20%28RUPH%29.md) | Règlement sur les urgences préhospitalières et le transport des patients | RUPH | 2002-09-01 | 2006-07-01 |
