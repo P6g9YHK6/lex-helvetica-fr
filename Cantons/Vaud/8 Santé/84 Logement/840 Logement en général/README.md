@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [840.11](840.11%20Loi%20sur%20le%20logement%20%28LL%29.md) | Loi sur le logement | LL | 2001-01-01 | 2001-01-01 |
+| [840.11](840.11%20Loi%20sur%20le%20logement%20%28LL%29.md) | Loi sur le logement | LL | 2001-01-01 | 2006-07-01 |
 | [840.11.1](840.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20logement%20%28RLL%29.md) | Règlement d'application de la loi du 9 septembre 1975 sur le logement | RLL | 2003-10-22 | 2003-10-22 |
 | [840.11.2](840.11.2%20R%C3%A8glement%20sur%20les%20conditions%20d%27occupation%20des%20logements%20construits%20ou%20r%C3%A9nov%C3%A9s%20avec%20l%27appui%E2%80%A6%20%28RCOL%29.md) | Règlement sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics | RCOL | 1991-07-24 | 1991-07-24 |
 | [840.11.3](840.11.3%20R%C3%A8glement%20sur%20les%20conditions%20de%20l%27octroi%20de%20l%27aide%20individuelle%20en%20mati%C3%A8re%20de%20logement%20%28RAIL%29.md) | Règlement sur les conditions de l'octroi de l'aide individuelle en matière de logement | RAIL | 1997-01-01 | 1997-01-01 |
