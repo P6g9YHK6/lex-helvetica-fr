@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [952.1](952.1%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20%28LEPu%29.md) | Loi sur les établissements publics | LEPu | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [952.1](952.1%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20%28LEPu%29.md) | Loi sur les établissements publics | LEPu | 1996-07-01 | 2006-07-01 ([FR 2006_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1225/pdf_file)) |
 | [952.11](952.11%20R%C3%A8glement%20sur%20les%20%C3%A9tablissements%20publics%20%28REPu%29.md) | Règlement sur les établissements publics | REPu | 1993-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [952.171](952.171%20Directives%20pour%20la%20construction%20et%20l%E2%80%99am%C3%A9nagement%20des%20%C3%A9tablissements%20publics.md) | Directives pour la construction et l’aménagement des établissements publics |  | 1998-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [952.5](952.5%20Appareils%20et%20maisons%20de%20jeu.md) | Appareils et maisons de jeu |  | 2006-05-12 | 2006-05-12 |
