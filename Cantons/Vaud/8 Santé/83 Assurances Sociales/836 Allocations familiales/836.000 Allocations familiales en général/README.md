@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [836.01](836.01%20Loi%20sur%20les%20allocations%20familiales%20%28LAlloc%29.md) | Loi sur les allocations familiales | LAlloc | 2005-01-01 | 2005-01-01 |
+| [836.01](836.01%20Loi%20sur%20les%20allocations%20familiales%20%28LAlloc%29.md) | Loi sur les allocations familiales | LAlloc | 2005-01-01 | 2006-07-01 |
 | [836.01.1](836.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20allocations%20familiales%20%28RLAlloc%29.md) | Règlement d'application de la loi du 30 novembre 1954 sur les allocations familiales | RLAlloc | 2004-06-01 | 2004-06-01 |
 | [836.01.5](836.01.5%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20minimum%20des%20allocations%20familiales%20%C3%A0%20partir%20du%201er%20janvier%202005%20%28A.Alloc%29.md) | Arrêté fixant le montant minimum des allocations familiales à partir du 1er janvier 2005 | A.Alloc | 2005-01-01 | 2005-01-01 |
 | [836.11](836.11%20Loi%20r%C3%A9glant%20le%20paiement%20des%20allocations%20familiales%20et%20encourageant%E2%80%A6%20%28Charte%20sociale%20agricole%2C%20LCSA%29.md) | Loi réglant le paiement des allocations familiales et encourageant d'autres mesures de prévoyance sociale dans l'agriculture et la viticulture (Charte sociale agricole) | LCSA | 1991-07-01 | 1991-07-01 |
