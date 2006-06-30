@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [721.0](721.0%20Loi%20sur%20les%20constructions%20%28LC%29.md) | Loi sur les constructions | LC | 2006-07-01 | 2006-07-01 |
 | [721.1](721.1%20Ordonnance%20sur%20les%20constructions%20%28OC%29.md) | Ordonnance sur les constructions | OC | 2006-01-01 | 2006-01-01 |
 | [721.119](721.119%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20d%C3%A9signation%20des%20rivi%C3%A8res%20au%20sens%20de%20l%27article%2011%2C%201%20er%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant la désignation des rivières au sens de l'article 11, 1 er alinéa de la loi du 9 juin 1985 sur les constructions |  | 1986-01-08 | 1986-01-08 |
 | [722.51](722.51%20Ordonnance%20sur%20la%20r%C3%A9clame%20ext%C3%A9rieure%20et%20la%20r%C3%A9clame%20routi%C3%A8re.md) | Ordonnance sur la réclame extérieure et la réclame routière | Ordonnance sur la réclame | 2001-01-01 | 2001-01-01 |
