@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [710.11](710.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28ReLATeC%29.md) | Règlement d'exécution de la loi sur l'aménagement du territoire et les constructions | ReLATeC | 2005-04-01 | 2005-04-01 |
 | [710.2](710.2%20D%C3%A9cret%20fixant%20les%20principes%20g%C3%A9n%C3%A9raux%20et%20les%20objectifs%20en%20mati%C3%A8re%20d%27am%C3%A9nagement%20du%20territoire.md) | Décret fixant les principes généraux et les objectifs en matière d'aménagement du territoire |  | 2000-01-01 | 2000-01-01 |
 | [710.31](710.31%20Ordonnance%20portant%20adoption%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption du plan directeur cantonal |  | 2002-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [710.32](710.32%20Ordonnances%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnances portant adoption de modifications du plan directeur cantonal |  | 2006-07-01 | 2006-07-01 |
