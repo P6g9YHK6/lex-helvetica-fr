@@ -3,21 +3,19 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20030101/fr"
-version_date: "2003-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20060701/fr"
+version_date: "2006-07-01"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
 source_format: "doc"
 ---
 
-¶[^preface-1]
-
 # Loi fédérale contre la concurrence déloyale
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 10 décembre 2002)
+du 19 décembre 1986 (Etat le 20 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,7 +23,6 @@ vu les art. 31bis, al. 2, 31sexies, 64 et 64bis de la constitution fédérale[^p
 
 arrête:
 
-[^preface-1]: RO 1988 223
 [^preamble-1]: [RS 1 3; RO 1981 1244]. Aux dispositions mentionnées correspondent actuellement les art. 95, 97, 122 et 123 de la cst. du 18 avril 1999 (RS 101)
 [^preamble-2]: Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 [^preamble-3]: FF 1983 II 1037
@@ -60,26 +57,36 @@ Agit de façon déloyale celui qui, notamment:
 - k. [^art_3m-2] omet, dans des annonces publiques en matière de crédit à la consommation, de désigner nettement sa raison de commerce, ou de donner des indications claires sur le montant net du crédit, le coût total du crédit et le taux annuel effectif global;
 - l. [^art_3m-3] omet, dans des annonces publiques en matière de crédit à la consommation portant sur des marchandises ou des services, de désigner nettement sa raison de commerce, ou de donner des indications claires sur le prix de vente au comptant, le prix de vente résultant du contrat de crédit et le taux annuel effectif global;
 - m. [^art_3m-4] offre ou conclut, dans le cadre d’une activité professionnelle, un contrat de crédit à la consommation ou une vente avec paiements préalables en utilisant des formules de contrat qui contiennent des indications incomplètes ou inexactes sur l’objet du contrat, le prix, les conditions de paiement, la durée du contrat, le droit de révocation ou de dénonciation du client ou sur le droit qu’a celui-ci de payer le solde par anticipation;
+- n. [^art_3m-5] omet dans des annonces publiques en matière de crédit à la consommation (let. k) ou en matière de crédit à la consommation portant sur des marchandises ou des services (let. l) de signaler que l’octroi d’un crédit est interdit s’il occasionne le surendettement du consommateur.
 
 [^art_3m-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er nov. 1995 (RO 1995 4086 4087; FF 1994 III 449).
-[^art_3m-2]: Nouvelle teneur selon le ch. II 2 de l'annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
-[^art_3m-3]: Nouvelle teneur selon le ch. II 2 de l'annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
-[^art_3m-4]: Nouvelle teneur selon le ch. II 2 de l'annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
-
-#### n.[^n_omet_dans_des_annonces_publiques_en_ma-1] omet dans des annonces publiques en matière de crédit à la consommation (let. k) ou en matière de crédit à la consommation portant sur des marchandises ou des services (let. l) de signaler que l’octroi d’un crédit est interdit s’il occasionne le surendettement du consommateur.
-
-[^n_omet_dans_des_annonces_publiques_en_ma-1]: Introduite par le ch. II 2 de l'annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_3m-2]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_3m-3]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_3m-4]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_3m-5]: Introduite par le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 
 #### Art. 4 Incitation à violer ou à résilier un contrat <a id="art-4"></a>
 
 Agit de façon déloyale celui qui, notamment:
 
 - a. Incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
-- b. Cherche à se procurer, ou à procurer à autrui, des profits, en accordant ou en offrant à des travailleurs, des mandataires ou des auxiliaires d’un tiers des avantages illégitimes qui sont de nature à inciter ces personnes à manquer à leurs devoirs dans l’accomplissement de leur travail;
+- b. ...[^art_4incitation-1]
 - c. Incite des travailleurs, mandataires ou auxiliaires à trahir ou à surprendre des secrets de fabrication ou d’affaires de leur employeur ou mandant;
-- d. [^art_4incitation-1] incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou un acheteur qui a conclu une vente avec paiements préalables à dénoncer celle-ci, pour conclure de son côté un tel contrat avec lui.
+- d. [^art_4incitation-2] incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou un acheteur qui a conclu une vente avec paiements préalables à dénoncer celle-ci, pour conclure de son côté un tel contrat avec lui.
 
-[^art_4incitation-1]: Nouvelle teneur selon le ch. II 2 de l'annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_4incitation-1]: Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., avec effet au 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
+[^art_4incitation-2]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+
+#### Art. 4*a*[^art_4acorruption-1] Corruption active et passive <a id="art-4a"></a>
+
+<sup>1</sup> Agit de façon déloyale celui qui:
+
+- a. aura offert, promis ou octroyé un avantage indu à un employé, un associé, un mandataire ou un autre auxiliaire d’un tiers du secteur privé, en faveur de cette personne ou en faveur d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation;
+- b. en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’un tiers du secteur privé, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation.
+
+<sup>2</sup> Ne constituent pas des avantages indus ceux qui sont convenus par contrat de même que ceux qui, de faible importance, sont conformes aux usages sociaux.
+
+[^art_4acorruption-1]: Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
 
 #### Art. 5 Exploitation d’une prestation d’autrui <a id="art-5"></a>
 
@@ -231,9 +238,13 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 
 [^art_21-1]: Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 4086; FF 1994 III 449).
 
-### Art. 23 Concurrence déloyale <a id="art-23"></a>
+### Art. 23[^art_23concurrence-1] Concurrence déloyale <a id="art-23"></a>
 
-Celui qui, intentionnellement, se sera rendu coupable de concurrence déloyale au sens des art. 3, 4, 5 ou 6, sera, sur plainte, puni de l’emprisonnement ou de l’amende jusqu’à 100 000 francs. Peut porter plainte celui qui a qualité pour intenter une action civile selon les art. 9 et 10.
+<sup>1</sup> Celui qui, intentionnellement, se sera rendu coupable de concurrence déloyale au sens des art. 3, 4, 4*a*, 5 ou 6 sera, sur plainte, puni de l’emprisonnement ou d’une amende de 100 000 francs au plus.
+
+<sup>2</sup> Peut porter plainte celui qui a qualité pour intenter une action civile selon les art. 9 et 10.
+
+[^art_23concurrence-1]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
 
 ### Art. 24 Violation de l’obligation d’indiquer les prix au consommateur <a id="art-24"></a>
 
