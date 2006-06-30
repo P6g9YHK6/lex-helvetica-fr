@@ -3,8 +3,8 @@ sr: "120"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20040401/fr"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20060701/fr"
+version_date: "2006-07-01"
 type: "Loi fédérale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,11 +15,11 @@ source_format: "doc"
 
 (LMSI)
 
-du 21 mars 1997 (Etat le 22 juillet 2003)
+du 21 mars 1997 (Etat le 20 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu la compétence de la Confédération relative au maintien de la sûreté intérieure et extérieure de la Confédération; <br>vu le message du Conseil fédéral du 7 mars 1994[^preamble-1],
+vu la compétence de la Confédération relative au maintien de la sûreté intérieure et extérieure de la Confédération, <br>vu le message du Conseil fédéral du 7 mars 1994[^preamble-1],
 
 arrête:
 
@@ -50,7 +50,7 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 <sup>1</sup> Les organes de sûreté de la Confédération et des cantons ne peuvent pas traiter des informations relatives à l’engagement politique ou à l’exercice des droits découlant de la liberté d’opinion, d’association et de réunion. Le traitement de telles informations est toutefois licite lorsqu’une présomption sérieuse permet de soupçonner une organisation ou des personnes qui en font partie de se servir de l’exercice des droits politiques ou des droits fondamentaux pour dissimuler la préparation ou l’exécution d’actes relevant du terrorisme, du service de renseignements ou de l’extrémisme violent.
 
-<sup>2</sup> Lorsque des informations sont recueillies sur la base du premier alinéa et que les soupçons relatifs à un comportement punissable ne sont pas corroborés par les activités observées, elles ne peuvent pas être enregistrées avec référence nominale. Les prises de vues et les enregistrements sonores doivent être détruits dans un délai de 30 jours.
+<sup>2</sup> Lorsque des informations sont recueillies sur la base de l’al. 1 et que les soupçons relatifs à un comportement punissable ne sont pas corroborés par les activités observées, elles ne peuvent pas être enregistrées avec référence nominale. Les prises de vues et les enregistrements sonores doivent être détruits dans un délai de 30 jours.
 
 <sup>3</sup> Le secret du vote, des pétitions et des statistiques demeure garanti.
 
@@ -213,7 +213,7 @@ Les cantons communiquent spontanément des renseignements à l’office fédéra
 - c. la communication est dans l’intérêt de la personne concernée et que celle-ci y a consenti ou que les circonstances permettent de présumer son accord;
 - d. la communication est indispensable à la sauvegarde d’intérêts importants liés à la sûreté de la Suisse ou de l’Etat destinataire.
 
-<sup>4</sup> La communication à l’étranger ne peut pas avoir lieu si la personne concernée risque une double condamnation ou des préjudices sérieux contre sa vie, son intégrité corporelle ou sa liberté au sens de la Convention de sauvegarde des droits de l’homme et des libertés fondamentales[^art_17communication-1] par suite de la transmission de ces données.
+<sup>4</sup> La communication à l’étranger ne peut pas avoir lieu si la personne concernée risque une double condamnation ou des préjudices sérieux contre sa vie, son intégrité corporelle ou sa liberté au sens de la Convention de sauvegarde des droits de l’homme et des libertés fondamentales, du 4 novembre 1950[^art_17communication-1] par suite de la transmission de ces données.
 
 <sup>5</sup> Si la communication des données personnelles est requise dans le cadre d’une procédure, les dispositions pertinentes relatives à l’entraide judiciaire sont applicables.
 
@@ -225,19 +225,21 @@ Les cantons communiquent spontanément des renseignements à l’office fédéra
 
 ### Art. 18 Droit d’être renseigné <a id="art-18"></a>
 
-<sup>1</sup> Toute personne peut demander au Préposé fédéral à la protection des données qu’il vérifie si des données la concernant sont traitées conformément au droit dans le système d’information de l’office fédéral. Le Préposé fédéral à la protection des données communique au requérant une réponse au libellé toujours identique selon laquelle aucune donnée le concernant n’a été traitée illégalement ou que, dans le cas d’une éventuelle erreur dans le traitement des données, il a adressé à l’office fédéral la recommandation d’y remédier.
+<sup>1</sup> Toute personne peut demander au Préposé fédéral à la protection des données et à la transparence[^art_18droit-1] qu’il vérifie si des données la concernant sont traitées conformément au droit dans le système d’information de l’office fédéral. Le Préposé fédéral à la protection des données et à la transparence communique au requérant une réponse au libellé toujours identique selon laquelle aucune donnée le concernant n’a été traitée illégalement ou que, dans le cas d’une éventuelle erreur dans le traitement des données, il a adressé à l’office fédéral la recommandation d’y remédier.
 
-<sup>2</sup> Cette communication n’est pas sujette à recours. La personne concernée peut demander que la Commission fédérale de la protection des données examine la communication du Préposé fédéral à la protection des données ou l’exécution de la recommandation qu’il a émise. La Commission fédérale de la protection des données communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.
+<sup>2</sup> Cette communication n’est pas sujette à recours. La personne concernée peut demander que la Commission fédérale de la protection des données et de la transparence[^art_18droit-2] examine la communication du Préposé fédéral à la protection des données et à la transparence ou l’exécution de la recommandation qu’il a émise. La Commission fédérale de la protection des données et de la transparence communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.
 
-<sup>3</sup> A titre exceptionnel, en vertu des dispositions de la loi fédérale du 19 juin 1992[^art_18droit-1] sur la protection des données (LPD), le préposé fédéral à la protection des données peut fournir de manière appropriée des renseignements aux personnes qui en font la demande, pour autant que cela ne constitue pas une menace pour la sûreté intérieure ou extérieure et qu’il n’existe pas d’autre moyen pour empêcher que ces personnes soient lésées gravement et de manière irréparable.
+<sup>3</sup> A titre exceptionnel, en vertu des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^art_18droit-3], le Préposé fédéral à la protection des données et à la transparence peut fournir de manière appropriée des renseignements aux personnes qui en font la demande, pour autant que cela ne constitue pas une menace pour la sûreté intérieure ou extérieure et qu’il n’existe pas d’autre moyen pour empêcher que ces personnes soient lésées gravement et de manière irréparable.
 
-<sup>4</sup> Les cantons transmettent au Préposé fédéral à la protection des données les demandes relatives à des documents de la Confédération.
+<sup>4</sup> Les cantons transmettent au Préposé fédéral à la protection des données et à la transparence les demandes relatives à des documents de la Confédération.
 
 <sup>5</sup> Après la demande de communication, l’office fédéral examine, indépendamment des échéances fixées à cet effet, si les informations existantes restent nécessaires. Toutes les données qui ne sont plus nécessaires sont effacées du système d’information.
 
 <sup>6</sup> Les personnes recensées ayant déposé une demande de renseignements seront renseignées dès lors que les intérêts liés au maintien de la sûreté intérieure n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la LPD, pour autant que cela n’entraîne pas un volume de travail excessif.
 
-[^art_18droit-1]: RS 235.1
+[^art_18droit-1]: Nouvelle dénomination selon le ch. 1 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_18droit-2]: Nouvelle dénomination selon le ch. 1 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_18droit-3]: RS 235.1
 
 ## Section 4 Contrôles de sécurité relatifs à des personnes
 
@@ -255,7 +257,7 @@ Les cantons communiquent spontanément des renseignements à l’office fédéra
 
 <sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat. La personne assujettie au contrôle doit consentir à l’exécution de celui-ci. Le Conseil fédéral peut, dans certains cas, prévoir la répétition périodique du contrôle.
 
-<sup>4</sup> Le Conseil fédéral arrête la liste des fonctions qui, au sein de l’administration fédérale et de l’armée, impliquent l’assujettissement de leur titulaire à un contrôle de sécurité. Les chefs des départements et le chancelier de la Confédération peuvent exceptionnellement faire contrôler des personnes dont la fonction correspond à la définition du 1er alinéa, même si elle ne figure pas encore sur la liste.
+<sup>4</sup> Le Conseil fédéral arrête la liste des fonctions qui, au sein de l’administration fédérale et de l’armée, impliquent l’assujettissement de leur titulaire à un contrôle de sécurité. Les chefs des départements et le chancelier de la Confédération peuvent exceptionnellement faire contrôler des personnes dont la fonction correspond à la définition de l’al. 1, même si elle ne figure pas encore sur la liste.
 
 ### Art. 20 Teneur du contrôle de sécurité <a id="art-20"></a>
 
@@ -265,7 +267,7 @@ Les cantons communiquent spontanément des renseignements à l’office fédéra
 
 - a. par l’entremise de l’office fédéral, à partir des registres des organes de sûreté et de poursuite pénale de la Confédération et des cantons, ainsi que du casier judiciaire;
 - b. à partir des registres des offices cantonaux des poursuites et des faillites, ainsi que des contrôles de l’habitant;
-- c. par des enquêtes sur les personnes soumises au contrôle effectuées par les polices cantonales compétentes sur mandat du service spécialisé (art. 21, 1er al.);
+- c. par des enquêtes sur les personnes soumises au contrôle effectuées par les polices cantonales compétentes sur mandat du service spécialisé (art. 21, al. 1);
 - d en demandant des renseignements relatifs à des procédures pénales en cours aux organes de poursuite pénale compétents;
 - e. par le biais de l’audition de tiers, si la personne concernée y a consenti;
 - f. par le biais de l’audition de la personne concernée.
@@ -302,7 +304,7 @@ Les cantons communiquent spontanément des renseignements à l’office fédéra
 - b. les bâtiments de la Confédération dans lesquels la protection des personnes et des installations est assurée par le personnel de l’office fédéral;
 - c. les bâtiments et les manifestations pour lesquels les tâches de protection sont confiées à d’autres services.
 
-<sup>2</sup> Dans tous les bâtiments qui abritent des autorités fédérales, le droit de police (art. 14 de la LF du 26 mars 1934[^art_23protection-1] sur les garanties politiques et de police en faveur de la Confédération, LGar) est exercé par les chefs des départements, groupements, offices ou autres autorités fédérales qui y sont installés. Ils prennent les mesures de protection adéquates après entente avec l’office fédéral.
+<sup>2</sup> Dans tous les bâtiments qui abritent des autorités fédérales, le droit de police (art. 14 de la LF du 26 mars 1934 sur les garanties politiques et de police en faveur de la Confédération, LGar[^art_23protection-1]) est exercé par les chefs des départements, groupements, offices ou autres autorités fédérales qui y sont installés. Ils prennent les mesures de protection adéquates après entente avec l’office fédéral.
 
 <sup>3</sup> Les cantons assurent la protection des autres biens de la Confédération dans la mesure prévue à l’art. 11 LGar.
 
@@ -310,7 +312,7 @@ Les cantons communiquent spontanément des renseignements à l’office fédéra
 
 <sup>5</sup> Le département institue un comité de coordination qui élabore le plan directeur prévu à l’art. 5, al. 1, let. b, coordonne les mesures importantes et soutient l’office fédéral dans l’exécution de ses tâches.
 
-[^art_23protection-1]: RS 170.21
+[^art_23protection-1]: [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. 1 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch I 1]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 
 ### Art. 24 Exécution des obligations de protection découlant du droit <br>international public <a id="art-24"></a>
 
@@ -322,7 +324,7 @@ Les cantons prennent sur leur territoire, après concertation avec l’office f�
 
 Le contrôle parlementaire est assuré par la Délégation des commissions de gestion conformément à la loi du 23 mars 1962 sur les rapports entre les conseils[^art_25contr-1].
 
-[^art_25contr-1]: RS 171.11
+[^art_25contr-1]: RS 171.11. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 
 ### Art. 26 Contrôle administratif <a id="art-26"></a>
 
@@ -360,7 +362,7 @@ Le Conseil fédéral est chargé de l’application de la présente loi. Il édi
 
 ### Art. 31 Modification du droit en vigueur <a id="art-31"></a>
 
-La loi fédérale du 19 juin 1992[^art_31modification-1] sur la protection des données est modifiée comme suit:
+La loi fédérale du 19 juin 1992 sur la protection des données[^art_31modification-1] <br>est modifiée comme suit:
 
 Art. 24
 
