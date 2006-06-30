@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 2005-01-01 |
+| [836.1](836.1%20Loi%20sur%20les%20allocations%20familiales%20%28LAFC%29.md) | Loi sur les allocations familiales | LAFC | 1991-03-01 | 2006-07-01 ([FR 2006_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1429/pdf_file)) |
 | [836.11](836.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20allocations%20familiales%20%28RAFC%29.md) | Règlement d'exécution de la loi du 26 septembre 1990 sur les allocations familiales | RAFC | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [836.13](836.13%20Ordonnance%20fixant%20le%20taux%20des%20cotisations%20dues%20%C3%A0%20la%20Caisse%20cantonale%20de%20compensation%20pour%E2%80%A6.md) | Ordonnance fixant le taux des cotisations dues à la Caisse cantonale de compensation pour allocations familiales |  | 2006-01-01 | 2006-01-01 |
 | [836.14](836.14%20Ordonnance%20fixant%20les%20montants%20des%20allocations%20familiales.md) | Ordonnance fixant les montants des allocations familiales |  | 2005-01-01 | 2005-01-01 |
