@@ -3,8 +3,8 @@ sr: "360"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/fr"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/fr"
+version_date: "2006-07-01"
 type: "Loi fédérale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LOC[^loc1-1]
 
-du 7 octobre 1994 (Etat le 22    juillet 2003)
+du 7 octobre 1994 (Etat le 20    juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -120,7 +120,7 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 <sup>2</sup> Il peut être chargé dans le cadre de l’exécution de demandes d’entraide judiciaire avec recherche de preuves conformément aux dispositions de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_9-1].
 
-<sup>3</sup> ... [^art_9-2]
+<sup>3</sup> …[^art_9-2]
 
 [^art_9-1]: RS 312.0 
 [^art_9-2]: Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique) (RO 2001 3071; FF 1998 1253). 
@@ -168,11 +168,14 @@ Information des personnes concernées et communication de renseignements
 
 <sup>1</sup> Les données personnelles peuvent être recueillies à l’insu de la personne concernée si cela est nécessaire pour ne pas compromettre l’aboutissement de la procédure pénale. Si des données sont recueillies à l’insu de la personne concernée, celle-ci doit en être informée ultérieurement, pour autant que ne s’y opposent pas des intérêts importants liés à la poursuite pénale et que cela n’entraîne pas un volume de travail excessif.
 
-<sup>2</sup> Toute personne peut exiger du préposé fédéral à la protection des données qu’il vérifie si des données la concernant sont traitées conformément au droit par un office central. Le préposé fédéral à la protection des données communique au requérant une réponse au libellé, toujours identique, selon laquelle aucune donnée le concernant n’a été traitée illégalement, ou qu’il a adressé à l’office central la recommandation de remédier à une erreur commise dans le traitement des données.
+<sup>2</sup> Toute personne peut exiger du Préposé fédéral à la protection des données et à la transparence[^art_14-1] qu’il vérifie si des données la concernant sont traitées conformément au droit par un office central. Le Préposé fédéral à la protection des données et à la transparence communique au requérant une réponse au libellé, toujours identique, selon laquelle aucune donnée le concernant n’a été traitée illégalement, ou qu’il a adressé à l’office central la recommandation de remédier à une erreur commise dans le traitement des données.
 
-<sup>3</sup> Il ne peut être fait usage d’aucune voie de droit envers cette communication. La personne concernée peut cependant exiger que la Commission fédérale de la protection des données examine la communication du préposé fédéral à la protection des données ou les modalités d’exécution de la recommandation qu’il a émises. La Commission fédérale de la protection des données communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.
+<sup>3</sup> Il ne peut être fait usage d’aucune voie de droit envers cette communication. La personne concernée peut cependant exiger que la Commission fédérale de la protection des données et de la transparence[^art_14-2] examine la communication du Préposé fédéral à la protection des données  et à la transparence ou les modalités d’exécution de la recommandation qu’il a émises. La Commission fédérale de la protection des données et de la transparence communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.
 
 <sup>4</sup> Les personnes recensées ayant déposé une demande de renseignements sont renseignées dès lors que les intérêts liés à la procédure pénale n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la loi sur la protection des données, pour autant que cela n’entraîne pas un volume de travail excessif.
+
+[^art_14-1]: Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte. 
+[^art_14-2]: Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte. 
 
 ## Section 5 Dispositions finales
 
@@ -190,6 +193,6 @@ Le Conseil fédéral règle par voie d’ordonnance:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 199517
+Date de l’entrée en vigueur: 15 mars 199519
 
-<sup>17</sup> ACF du 22 fév. 1995 (RO 1995 880) 
+<sup>19</sup> ACF du 22 fév. 1995 (RO 1995 880) 
