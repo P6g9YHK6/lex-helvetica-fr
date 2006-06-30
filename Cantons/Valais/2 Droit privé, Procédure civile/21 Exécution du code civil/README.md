@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [211.410](211.410%20R%C3%A8glement%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%A9tranger%20%28RAIE%29.md) | Règlement sur l'acquisition d'immeubles par des personnes à l'étranger | RAIE | 1991-08-01 | 1991-08-01 |
 | [211.412](211.412%20Loi%20concernant%20l%27application%20du%20droit%20foncier%20rural%20%28LALDFR%29.md) | Loi concernant l'application du droit foncier rural | LALDFR | 1996-01-01 | 1996-01-01 |
 | [211.6](211.6%20Loi%20sur%20la%20mensuration%20officielle.md) | Loi sur la mensuration officielle |  | 1996-05-01 | 1996-05-01 |
+| [211.600](211.600%20Ordonnance%20sur%20la%20mensuration%20officielle%20%28OcMO%29.md) | Ordonnance sur la mensuration officielle | OcMO | 2006-07-01 | 2006-07-01 |
 | [211.601](211.601%20Ordonnance%20sur%20la%20remise%20et%20l%27utilisation%20d%27extraits%20et%20de%20restitutions%20de%20la%20mensuration%20officielle.md) | Ordonnance sur la remise et l'utilisation d'extraits et de restitutions de la mensuration officielle |  | 2000-10-06 | 2000-10-06 |
 | [211.603](211.603%20R%C3%A8glement%20concernant%20l%27organisation%20du%20service%20technique%20cantonal%20du%20registre%20foncier.md) | Règlement concernant l'organisation du service technique cantonal du registre foncier |  | 1912-09-17 | 1912-09-17 |
 | [211.604](211.604%20Arr%C3%AAt%C3%A9%20concernant%20la%20perception%20de%20taxes%20pour%20la%20livraison%20de%20fiches%20signal%C3%A9tiques%20de%20points%E2%80%A6.md) | Arrêté concernant la perception de taxes pour la livraison de fiches signalétiques de points trigonométriques avec coordonnées, ainsi que de points de nivellement |  | 1989-09-18 | 1989-09-18 |
