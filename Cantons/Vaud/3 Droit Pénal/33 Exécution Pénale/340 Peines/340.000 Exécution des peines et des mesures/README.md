@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [340.01](340.01%20Loi%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20et%20de%20la%20d%C3%A9tention%20pr%C3%A9ventive%20%28LEP%29.md) | Loi sur l'exécution des condamnations pénales et de la détention préventive | LEP | 2003-01-01 | 2003-01-01 |
+| [340.01](340.01%20Loi%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20et%20de%20la%20d%C3%A9tention%20pr%C3%A9ventive%20%28LEP%29.md) | Loi sur l'exécution des condamnations pénales et de la détention préventive | LEP | 2003-01-01 | 2006-07-01 |
+| [340.01.0](340.01.0%20Loi%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20et%20de%20la%20d%C3%A9tention%20pr%C3%A9ventive%20%28LEP%29.md) | Loi sur l'exécution des condamnations pénales et de la détention préventive | LEP | 2006-07-01 | 2006-07-01 |
 | [340.01.1](340.01.1%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20de%20s%C3%A9curit%C3%A9%20renforc%C3%A9e%20aux%20Etablissements%20de%20la%20plaine%E2%80%A6%20%28RSR-EPO%29.md) | Règlement concernant le régime de sécurité renforcée aux Etablissements de la plaine de l'Orbe | RSR-EPO | 1999-09-29 | 1999-09-29 |
 | [340.01.2](340.01.2%20R%C3%A8glement%20sur%20la%20Commission%20interdisciplinaire%20consultative%20concernant%20les%20d%C3%A9linquants%E2%80%A6%20%28RCIC%29.md) | Règlement sur la Commission interdisciplinaire consultative concernant les délinquants nécessitant une prise en charge psychiatrique | RCIC | 1996-01-24 | 1996-01-24 |
 | [340.01.3](340.01.3%20R%C3%A8glement%20pour%20la%20Commission%20de%20lib%C3%A9ration%20%28RCL%29.md) | Règlement pour la Commission de libération | RCL | 1997-02-26 | 1997-02-26 |
