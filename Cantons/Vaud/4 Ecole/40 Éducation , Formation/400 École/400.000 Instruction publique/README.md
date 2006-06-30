@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [400.01](400.01%20LOI%20scolaire%20%28LS%29.md) | LOI scolaire | LS | 2005-08-01 | 2005-08-01 |
+| [400.01](400.01%20LOI%20scolaire%20%28LS%29.md) | LOI scolaire | LS | 2005-08-01 | 2006-07-01 |
 | [400.01.1](400.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20scolaire%20%28RLS%29.md) | RÈGLEMENT d'application de la loi scolaire du 12 juin 1984 | RLS | 2005-08-01 | 2005-08-01 |
 | [400.01.1.2](400.01.1.2%20ARR%C3%8AT%C3%89%20fixant%20la%20participation%20aux%20frais%20d%27enseignement%20entre%20les%20entit%C3%A9s%20scolaires%20%28APFES%29.md) | ARRÊTÉ fixant la participation aux frais d'enseignement entre les entités scolaires | APFES | 1995-03-23 | 1995-03-23 |
 | [400.01.1.3](400.01.1.3%20R%C3%88GLEMENT%20concernant%20les%20indemnit%C3%A9s%20pour%20frais%20de%20transport%20et%20de%20pension%20des%20%C3%A9l%C3%A8ves%E2%80%A6%20%28Ri-TP%29.md) | RÈGLEMENT concernant les indemnités pour frais de transport et de pension des élèves de la scolarité obligatoire | Ri-TP | 1986-08-01 | 1986-08-01 |

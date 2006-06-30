@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [340.01](340.01%20LOI%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20%28LEP%29.md) | LOI sur l'exécution des condamnations pénales | LEP | 2003-01-01 | 2003-01-01 |
+| [340.01](340.01%20LOI%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20%28LEP%29.md) | LOI sur l'exécution des condamnations pénales | LEP | 2003-01-01 | 2006-07-01 |
+| [340.01.0](340.01.0%20LOI%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20et%20de%20la%20d%C3%A9tention%20pr%C3%A9ventive%20--%20340.01%20%28LEP%29.md) | LOI sur l'exécution des condamnations pénales et de la détention préventive --> 340.01 | LEP | 2006-07-01 | 2006-07-01 |
 | [340.01.1](340.01.1%20R%C3%88GLEMENT%20sur%20le%20statut%20des%20personnes%20condamn%C3%A9es%20ex%C3%A9cutant%20une%20peine%20privative%20de%20libert%C3%A9%20ou%20une%E2%80%A6%20%28RSPC%29.md) | RÈGLEMENT sur le statut des personnes condamnées exécutant une peine privative de liberté ou une mesure | RSPC | 1999-09-29 | 1999-09-29 |
 | [340.01.2](340.01.2%20R%C3%88GLEMENT%20sur%20la%20Commission%20interdisciplinaire%20consultative%20concernant%20les%20d%C3%A9linquants%20dangereux%20%28RCIC%29.md) | RÈGLEMENT sur la Commission interdisciplinaire consultative concernant les délinquants dangereux | RCIC | 1996-01-24 | 1996-01-24 |
 | [340.01.3](340.01.3%20R%C3%88GLEMENT%20pour%20la%20Commission%20de%20lib%C3%A9ration%20%28RCL%29.md) | RÈGLEMENT pour la Commission de libération | RCL | 1997-02-26 | 1997-02-26 |
