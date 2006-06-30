@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [958.15](958.15%20Ordonnance%20relative%20%C3%A0%20la%20constitution%20du%20Fonds%20des%20taxes%20sur%20les%20loteries.md) | Ordonnance relative à la constitution du Fonds des taxes sur les loteries |  | 2003-11-01 | 2003-11-01 |
 | [958.31](958.31%20Ordonnance%20concernant%20la%20r%C3%A9partition%20des%20b%C3%A9n%C3%A9fices%20nets%20de%20la%20Soci%C3%A9t%C3%A9%20de%20la%20Loterie%20de%20la%20Suisse%E2%80%A6.md) | Ordonnance concernant la répartition des bénéfices nets de la Société de la Loterie de la Suisse romande |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [958.32](958.32%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9signation%20des%20membres%20fribourgeois%20de%20la%20Soci%C3%A9t%C3%A9%20de%20la%20loterie%20de%20la%20Suisse%E2%80%A6.md) | Arrêté concernant la désignation des membres fribourgeois de la Société de la loterie de la Suisse romande |  | 2004-01-01 | 2004-01-01 ([FR 2003_137](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2959/pdf_file)) |
+| [958.6](958.6%20Concordat%20sur%20les%20jeux%20d%E2%80%99argent%20au%20niveau%20suisse%20%28CJA%29.md) | Concordat sur les jeux d’argent au niveau suisse | CJA | 2006-07-01 | 2006-07-01 ([FR 2005_142](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2335/pdf_file)) |
