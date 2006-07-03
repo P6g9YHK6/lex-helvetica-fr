@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 154](https://img.shields.io/badge/Actes-154-A3261F)
+![Actes: 155](https://img.shields.io/badge/Actes-155-A3261F)
 
 ## Actes
 
@@ -72,6 +72,7 @@
 | [0.748.127.194.541](0.748.127.194.541%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Italie%20%281956%29.md) | Accord du 4 juin 1956 relatif aux services aériens entre la Suisse et l'Italie |  | 1958-05-31 | 1958-05-31 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.194.542](0.748.127.194.542%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20certains%20services%20a%C3%A9riens%20hors%20des%20lignes%20%281986%29.md) | Accord du 27 octobre 1986 entre la Confédération suisse et la République italienne concernant certains services aériens hors des lignes |  | 1990-03-23 | 1990-03-23 ([RO 1991 234](https://fedlex.data.admin.ch/eli/oc/1991/234_234_234)) |
 | [0.748.127.194.58](0.748.127.194.58%20Accord%20avec%20le%20Gouvernement%20de%20Jama%C3%AFque%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281974%29.md) | Accord du 7 novembre 1974 entre la Confédération Suisse et le Gouvernement de Jamaïque relatif aux transports aériens réguliers |  | 1976-05-03 | 1976-05-03 ([RO 1976 1466](https://fedlex.data.admin.ch/eli/oc/1976/1466_1466_1466)) |
+| [0.748.127.194.63](0.748.127.194.63%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20le%20Japon%20%281956%29.md) | Accord du 24 mai 1956 relatif aux services aériens entre la Suisse et le Japon |  | 1957-04-03 | 2006-07-04 ([RO 2008 297](https://fedlex.data.admin.ch/eli/oc/2008/72)) |
 | [0.748.127.194.67](0.748.127.194.67%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20Hach%C3%A9mite%20de%20Jordanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%282003%29.md) | Accord du 28 avril 2003 entre le Conseil fédéral suisse et le Gouvernement du Royaume Hachémite de Jordanie relatif au trafic aérien de lignes (avec annexe) |  | 2005-09-18 | 2005-09-18 ([RO 2006 1169](https://fedlex.data.admin.ch/eli/oc/2006/212)) |
 | [0.748.127.194.70](0.748.127.194.70%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kazakhstan%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 5 août 1993 entre le Conseil fédéral suisse et le Gouvernement de la République du Kazakhstan relatif au trafic aérien de lignes (avec annexe) |  | 1997-08-12 | 1997-08-12 ([RO 2001 1584](https://fedlex.data.admin.ch/eli/oc/2001/234)) |
 | [0.748.127.194.72](0.748.127.194.72%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kenya%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%282004%29.md) | Accord du 3 décembre 2004 entre le Conseil fédéral Suisse et le Gouvernement de la République du Kenya relatif au trafic aérien de lignes (avec annexe) |  | 2005-12-23 | 2005-12-23 ([RO 2006 497](https://fedlex.data.admin.ch/eli/oc/2006/73)) |
