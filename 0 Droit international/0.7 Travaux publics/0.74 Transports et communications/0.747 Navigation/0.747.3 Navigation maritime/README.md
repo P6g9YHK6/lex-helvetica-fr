@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [0.747.311.3](0.747.311.3%20D%C3%A9claration%20portant%20reconnaissance%20du%20droit%20au%20pavillon%20des%20%C3%89tats%20d%C3%A9pourvus%20de%20littoral%20maritime%20%281921%29.md) | Déclaration du 20 avril 1921 portant reconnaissance du droit au pavillon des États dépourvus de littoral maritime |  | 1924-07-14 | 2005-07-14 ([RO 1973 27](https://fedlex.data.admin.ch/eli/oc/1973/27_27_27)) |
 | [0.747.313.24](0.747.313.24%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20relatives%20%C3%A0%20la%20comp%C3%A9tence%E2%80%A6%20%281952%29.md) | Convention internationale du 10 mai 1952 pour l'unification de certaines règles relatives à la compétence civile en matière d'abordage |  | 1955-09-14 | 2005-06-21 ([RO 1954 767](https://fedlex.data.admin.ch/eli/oc/1954/749_767_663)) |
 | [0.747.313.34](0.747.313.34%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20relatives%20%C3%A0%20la%20comp%C3%A9tence%E2%80%A6%20%281952%29.md) | Convention internationale du 10 mai 1952 pour l'unification de certaines règles relatives à la compétence pénale en matière d'abordage et autres événements de navigation |  | 1955-11-20 | 2005-06-21 ([RO 2005 3903](https://fedlex.data.admin.ch/eli/oc/2005/537)) |
+| [0.747.322.2](0.747.322.2%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention internationale du 10 avril 1926 pour l'unification de certaines règles relatives aux privilèges et hypothèques maritimes (avec protocole de signature) |  | 1954-11-28 | 2006-07-04 ([RO 2006 3343](https://fedlex.data.admin.ch/eli/oc/2006/526)) |
 | [0.747.323.1](0.747.323.1%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20sur%20la%20saisie%20conservatoire%E2%80%A6%20%281952%29.md) | Convention internationale du 10 mai 1952 pour l'unification de certaines règles sur la saisie conservatoire des navires de mer |  | 1956-02-24 | 2005-05-27 ([RO 2005 2337](https://fedlex.data.admin.ch/eli/oc/2005/399)) |
 | [0.747.331.52](0.747.331.52%20Convention%20internationale%20sur%20la%20limitation%20de%20la%20responsabilit%C3%A9%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention internationale du 10 octobre 1957 sur la limitation de la responsabilité des propriétaires de navires de mer (avec protocole de signature) |  | 1968-05-31 | 2005-02-10 ([RO 2005 1599](https://fedlex.data.admin.ch/eli/oc/2005/246)) |
 | [0.747.331.521](0.747.331.521%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20sur%20la%20limitation%E2%80%A6%20%281979%29.md) | Protocole du 21 décembre 1979 portant modification de la Convention internationale sur la limitation de la responsabilité des propriétaires de navires de mer du 10 octobre 1957 |  | 1988-04-20 | 2005-02-10 ([RO 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
