@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [131.212](131.212%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne, du 6 juin 1993 (ConstC) | ConstC | 1995-01-01 | 2003-09-24 |
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2006-06-12 |
+| [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
 | [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2002-09-23 ([fga/1989/3_873_833_773](https://fedlex.data.admin.ch/eli/fga/1989/3_873_833_773)) |
 | [131.229](131.229%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20du%20Tessin.md) | Constitution de la République et canton du Tessin, du 14 décembre 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.231](131.231%20Constitution%20du%20Canton%20de%20Vaud.md) | Constitution du Canton de Vaud, du 14 avril 2003 |  | 2003-04-14 | 2003-04-14 ([fga/2003/1136](https://fedlex.data.admin.ch/eli/fga/2003/1136)) |
