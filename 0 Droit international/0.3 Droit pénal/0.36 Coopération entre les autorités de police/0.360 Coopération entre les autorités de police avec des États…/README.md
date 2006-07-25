@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -16,5 +16,6 @@
 | [0.360.418.1](0.360.418.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Hongrie%20sur%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20lutte%E2%80%A6%20%281999%29.md) | Accord du 5 février 1999 entre le Conseil fédéral suisse et le Gouvernement de la République de Hongrie sur la coopération en matière de lutte contre la criminalité |  | 2001-10-14 | 2001-10-14 ([RO 2003 1900](https://fedlex.data.admin.ch/eli/oc/2003/286)) |
 | [0.360.454.1](0.360.454.1%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police%E2%80%A6%20%281998%29.md) | Accord du 10 septembre 1998 entre la Confédération suisse et la République italienne relatif à la coopération entre les autorités de police et de douane |  | 2000-05-01 | 2000-05-01 ([RO 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.360.454.11](0.360.454.11%20Protocole%20avec%20la%20R%C3%A9publique%20italienne%20relatif%20%C3%A0%20l%27implantation%20de%20centres%20de%20coop%C3%A9ration%E2%80%A6%20%282002%29.md) | Protocole du 17 septembre 2002 entre la Confédération suisse et la République italienne relatif à l'implantation de centres de coopération policière et douanière |  | 2004-02-01 | 2004-02-01 ([RO 2004 1133](https://fedlex.data.admin.ch/eli/oc/2004/132)) |
+| [0.360.487.1](0.360.487.1%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lettonie%20sur%20la%20coop%C3%A9ration%20polici%C3%A8re%20en%20mati%C3%A8re%20de%20lutte%20contre%E2%80%A6%20%282005%29.md) | Accord du 23 mai 2005 entre la Confédération suisse et la République de Lettonie sur la coopération policière en matière de lutte contre la criminalité |  | 2006-07-26 | 2006-07-26 ([RO 2007 17](https://fedlex.data.admin.ch/eli/oc/2007/6)) |
 | [0.360.514.1](0.360.514.1%20Accord%20avec%20la%20Principaut%C3%A9%20du%20Liechtenstein%20concernant%20la%20coop%C3%A9ration%20dans%20le%20cadre%E2%80%A6%20%28avec%20appendice%29.md) | Accord du 15 décembre 2004 entre la Confédération suisse et la Principauté du Liechtenstein concernant la coopération dans le cadre des systèmes d'information suisses sur les empreintes digitales et les profils d'ADN (avec appendice) |  | 2006-05-01 | 2006-05-01 ([RO 2006 2031](https://fedlex.data.admin.ch/eli/oc/2006/322)) |
 | [0.360.691.1](0.360.691.1%20Accord%20avec%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20sur%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20lutte%20contre%E2%80%A6%20%282004%29.md) | Accord du 27 juillet 2004 entre la Confédération suisse et la République de Slovénie sur la coopération en matière de lutte contre la criminalité |  | 2006-05-11 | 2006-05-11 ([RO 2006 3055](https://fedlex.data.admin.ch/eli/oc/2006/477)) |
