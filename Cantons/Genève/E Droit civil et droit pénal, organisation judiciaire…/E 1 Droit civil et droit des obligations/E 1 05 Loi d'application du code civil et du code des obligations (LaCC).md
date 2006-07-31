@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil et du code des obligations"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2005-01-18"
+version_date: "2006-08-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -191,9 +191,9 @@ Dans tous les cas prévus par le code civil ou le code des obligations qui ne so
 
 ### Chapitre II Autres autorités
 
-#### Art. 11(11) Département des institutions <a id="art-11"></a>
+#### Art. 11(11) Département des institutions(37) <a id="art-11"></a>
 
-1 Le département des institutions est compétent pour les avis concernant les enfants trouvés (art. 46 du code civil); 2 Il est également compétent pour :
+1 Le département des institutions(37) est compétent pour les avis concernant les enfants trouvés (art. 46 du code civil); 2 Il est également compétent pour :
 
 - a) la défense de pénétrer, de circuler ou de stationner sur le fonds d'autrui (art. 641 et 699 du code civil);
 - b) les mesures concernant les choses trouvées (art. 720 à 722 du code civil).
@@ -202,11 +202,11 @@ Dans tous les cas prévus par le code civil ou le code des obligations qui ne so
 
 #### Art. 11A(3) Surveillance des fondations et des institutions de prévoyance <a id="art-11a"></a>
 
-1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances. (19) 2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance.
+1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances. (19) 2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance. 3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86 a du code civil), ainsi que pour prononcer leur dissolution (art. 88 du code civil). Il peut déléguer sa compétence au conseiller d'Etat en charge du département des finances.(38)
 
 #### Art. 11B(3) Emoluments <a id="art-11b"></a>
 
-1 L'autorité de surveillance perçoit des émoluments, de 30 F à 3 000 F au maximum par opération, fixés par le Conseil d'Etat selon l'importance du travail accompli et de la fortune des fondations ou institutions de prévoyance, pour les opérations usuelles ou extraordinaires de contrôle, pour celles relatives au registre de la prévoyance professionnelle et pour toutes les autres opérations relatives aux fondations, telles que modifications de statuts, transferts de capitaux, fusions, liquidations. 2 Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête, de publications ou de procédure, est perçu en sus. 3 En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance. Ils peuvent toutefois être mis à la charge des membres d'un organe, de l'un d'entre eux ou d'une autre personne déterminée, lorsque ces derniers ont rendu nécessaire l'intervention de l'autorité de surveillance par leur faute ou leur négligence ou qu'ils ont déposé une plainte ou formé un recours manifestement téméraires ou abusifs. 4 Le recouvrement des bordereaux d'émoluments et de frais a lieu conformément aux dispositions de l'article 365 de la loi générale sur les contributions publiques.
+1 L'autorité de surveillance perçoit des émoluments, de 30 F à 5 000 F au maximum par opération, fixés par le Conseil d'Etat selon l'importance du travail accompli et de la fortune des fondations ou institutions de prévoyance, pour les opérations usuelles ou extraordinaires de contrôle, pour celles relatives au registre de la prévoyance professionnelle et pour toutes les autres opérations relatives aux fondations ou institutions de prévoyance, telles que modifications de statuts, transferts de capitaux, fusions, liquidations.(38) 2 Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête, de publications ou de procédure, est perçu en sus. 3 En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance. Ils peuvent toutefois être mis à la charge des membres d'un organe, de l'un d'entre eux ou d'une autre personne déterminée, lorsque ces derniers ont rendu nécessaire l'intervention de l'autorité de surveillance par leur faute ou leur négligence ou qu'ils ont déposé une plainte ou formé un recours manifestement téméraires ou abusifs. 4 Le recouvrement des bordereaux d'émoluments et de frais a lieu conformément aux dispositions de l'article 365 de la loi générale sur les contributions publiques.
 
 #### Art. 12 Office de la jeunesse <a id="art-12"></a>
 
@@ -220,9 +220,9 @@ Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'
 
 1 Le département de l'instruction publique est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, code civil). 2 Le département de l'instruction publique est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, code civil). 3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268 c, al. 3, code civil).
 
-#### Art. 14 Conseil de surveillance psychiatrique <a id="art-14"></a>
+#### Art. 14(39) Privation de liberté à des fins d'assistance <a id="art-14"></a>
 
-Les autorités compétentes en vertu des articles 397 a et suivants du code civil pour ordonner les privations de liberté à des fins d'assistance en matière de personnes atteintes d'affections mentales sont désignées par la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques. La procédure est soumise aux dispositions des articles 397 d, 397 e et 397 f, du code civil, ainsi qu'aux règles prévues par la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques.
+Les autorités compétentes en vertu des articles 397a et suivants du code civil pour ordonner les privations de liberté à des fins d'assistance sont désignées par la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006.
 
 #### Art. 15 Délégation du Conseil d'Etat <a id="art-15"></a>
 
@@ -233,10 +233,10 @@ Un conseiller d'Etat délégué est l'autorité compétente dans les cas suivant
 
 #### Art. 16 Conseil d'Etat <a id="art-16"></a>
 
-Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
+1 Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
 
 - a) autorisation de changer de nom (art. 30 du code civil); (9)
-- b) modification de l'organisation ou du but des fondations (art. 85 et 86 du code civil), à l'exception des fondations de prévoyance professionnelle. (15)
+- b) (38)
 - c) (33)
 - d) (33)
 - e) autorisation de pratiquer le prêt sur gages (art. 907 du code civil);
@@ -263,7 +263,7 @@ Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
 
 1 Le préposé du registre du commerce est compétent pour infliger l'amende d'ordre dans les cas prévus à l'article 943 du code des obligations. 2 La décision est notifiée par lettre recommandée. Elle rappelle le délai de recours et l'autorité compétente.
 
-#### Art. 21(9) Régimes matrimoniaux - Déclarations <a id="art-21"></a>
+#### Art. 21(9) Régimes matrimoniaux – Déclarations <a id="art-21"></a>
 
 Le préposé reçoit :
 
@@ -280,7 +280,7 @@ Le préposé reçoit :
 
 - a) les actes spéciaux dressés selon les formes prévues par le droit fédéral;
 - b) les actes qui, en vertu de la loi, peuvent être dressés par le conservateur du registre foncier ou par un agent autorisé désigné par lui;
-- c) les actes qui, en vertu des articles 71A, alinéa 5, 100 et 114, alinéa 1, lettre b, de la présente loi, peuvent être dressés par un ingénieur géomètre officiel, lorsque la valeur des prestations, contre-prestations et soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat;
+- c) les actes qui, en vertu des articles 71A, alinéa 5, 100 et 114, alinéa 1, lettre b, de la présente loi, peuvent être dressés par un ingénieur géomètre officiel, lorsque la valeur des prestations, contre-prestations et soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat.
 
 4 L'acte authentique est dressé dans la forme et selon les conditions prescrites par la loi sur le notariat, quel que soit l'auteur de l'acte. 5 Si l'acte authentique a pour effet de créer, modifier ou supprimer une limite de propriété, il est accompagné d'un dossier de mutation. 6 Les décisions officielles, déclarations et consentements des titulaires de droits réels ne nécessitant pas la forme authentique sont annexés à l'acte.
 
@@ -451,7 +451,7 @@ Tout propriétaire doit établir les toits de manière que les eaux pluviales s'
 
 ##### Art. 63A(30) Droit public cantonal <a id="art-63a"></a>
 
-Demeurent réservées les restrictions de droit public, notamment celles résultant de la législation sur l'aménagement du territoire et la police des constructions, telles :
+Restrictions Demeurent réservées les restrictions de droit public, notamment celles résultant de la législation sur l'aménagement du territoire et la police des constructions, telles :
 
 - a) la loi sur les constructions et les installations diverses, du 14 avril 1988;
 - b) la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929;
@@ -473,7 +473,12 @@ Les jours et vues construits avant le 20 avril 1929 demeurent régis par l'ancie
 
 ##### Art. 64 Plantation des arbres et haies <a id="art-64"></a>
 
-1 Il ne peut être fait aucune plantation à souche ligneuse à moins de cinquante centimètres de la limite parcellaire. (30) a) principe 2 Entre la limite de propriété et deux mètres de celle-ci, aucune plantation ne peut dépasser la hauteur de deux mètres. (30) 3 Au-delà, leur hauteur doit s'inscrire dans un gabarit tracé à 60°. (30) 4 Les conventions contraires sont réservées.
+1 Il ne peut être fait aucune plantation à souche ligneuse à moins de cinquante centimètres de la limite parcellaire. (30) a) principe 2 Entre la limite de propriété et deux mètres de celle-ci, aucune plantation ne peut dépasser la hauteur de deux mètres. (30) 3 A partir de 2 mètres de la limite de propriété, leur hauteur ne doit pas dépasser :
+
+- a) 6 mètres, si la plante pousse entre 2 et 5 mètres de la limite parcellaire;
+- b) 12 mètres, si la plante pousse entre 5 et 10 mètres de cette limite.
+
+Demeurent réservées les dispositions relatives à la protection du patrimoine. (40) 4 Les conventions contraires sont réservées. 5 En zone agricole, les prescriptions résultant des articles 64, 64A, 64C, 65 et 65B de la présente section ne s'appliquent pas si celui qui procède à des plantations obtient l'accord de tous les propriétaires des parcelles voisines.(40)
 
 ##### Art. 64A(30)b) arbres fruitiers et plantes grimpantes <a id="art-64a"></a>
 
@@ -833,7 +838,7 @@ Sauf disposition légale contraire, l'amélioration de limites ne peut être eff
 
 1 Sont des régularisations, les modifications de limites de peu d'importance, effectuées dans la marge de tolérance de la mensuration d'origine. 2 L'ingénieur géomètre officiel procède d'office aux régularisations de limites. 3 Si la régularisation de limites a lieu en dehors d'une procédure de premier relevé ou de renouvellement et qu'elle entraîne une modification de l'état descriptif des immeubles concernés, les propriétaires en sont avisés par écrit. Toute réclamation doit être adressée par écrit au géomètre cantonal dans un délai de 30 jours à compter de la réception de l'avis. 4 Le géomètre cantonal instruit chaque réclamation, au besoin en faisant intervenir des tiers et en faisant procéder à des expertises; il rend une décision motivée, par pli recommandé qu'il notifie aux intéressés.
 
-##### Sous-section 4(26) Premier relevé - Renouvellement
+##### Sous-section 4(26) Premier relevé – Renouvellement
 
 ###### Art. 117(26) Cas d'application <a id="art-117"></a>
 
@@ -1112,7 +1117,17 @@ Modifications :
 
 25\. n.t. : 39 26.04.1996 01.02.1997
 
-26\. n. : (d. : 2423) 23, (d. : 94B24) 24, 71A, 77/2, 80/1f, 88A, 90A, 92/2e, 28.06.1996 01.01.1997 (d. : sous-section 3 de la section 1 du chap. V du titre IIsous-section 4 de la section 1 du chap. V du titre II) sous-section 3 de la section 1 du chap. V du titre II, (d. : 95-100146-151) 95-100, (d. : 101155) 101, sous-sections 1-8 de la section 2 du chap. V du titre II, chap. I-III du titre III, sections 1-3 du chap. I du titre III, 103-145, 152-154; n.t. : 4A/2, 22-23, section 6 du chap. IV du titre II, 76/1, §1 de la section 7 du chap. IV du titre II, 80/1d 8°-9°, 80/1d 11°-12°, 80/1e, 80/2-4, 84, chap. V du titre II, 87/1, 88/1-2, 89/2, 91/2, 93, 93A/1-2, 93B, 93D/1, 93D/3, 94, 102, section 2 du chap. V du titre II, titre III, 146 (note); a. : 83/2, 84A-84B, 93D/4, 93E-93I, 94A-94B, chap. VI du titre II
+28.06.1996 01.01.1997
+
+| 26. n. : (d. : 24 | 23) 23, (d. : 94B | 24) 24, 71A, 77/2, 80/1f, 88A, 90A, 92/2e, |
+|---|---|---|
+| (d. : sous-section 3 de la section 1 du chap. V du titre II | sous-section 4 de la section 1 du chap. V du titre II) sous-section 3 de la section 1 du chap. V du |
+
+titre II,
+
+(d. : 95-100 146-151) 95-100,
+
+(d. : 101 155) 101, sous-sections 1-8 de la section 2 du chap. V du titre II, chap. I-III du titre III, sections 1-3 du chap. I du titre III, 103-145, 152-154; n.t. : 4A/2, 22-23, section 6 du chap. IV du titre II, 76/1, §1 de la section 7 du chap. IV du titre II, 80/1d 8°-9°, 80/1d 11°-12°, 80/1e, 80/2-4, 84, chap. V du titre II, 87/1, 88/1-2, 89/2, 91/2, 93, 93A/1-2, 93B, 93D/1, 93D/3, 94, 102, section 2 du chap. V du titre II, titre III, 146 (note); a. : 83/2, 84A-84B, 93D/4, 93E-93I, 94A-94B, chap. VI du titre II
 
 27\. n. : 4D 12.09.1996 09.11.1996
 
@@ -1120,7 +1135,7 @@ Modifications :
 
 29\. n.t. : 80/1d 11° 03.10.1997 01.01.1998
 
-30\. n. : (d. : section 1 du chap. IV du titre II section 1A du chap. IV du titre II) section 1 du chap. IV du titre II, 47A, 63A, 63B, section 2A du chap. IV du titre II, 20.05.1999 10.07.1999 64A-64C, 65A, 65B; n.t. : section 2 du chap. IV du titre II, 64/1-3, 65, 66/1; a. : 55-62, section 4 du chap. IV du titre II, 69, 71
+20.05.1999 10.07.1999 30. n. : (d. : section 1 du chap. IV du titre II section 1A du chap. IV du titre II) section 1 du chap. IV du titre II, 47A, 63A, 63B, section 2A du chap. IV du titre II, 64A-64C, 65A, 65B; n.t. : section 2 du chap. IV du titre II, 64/1-3, 65, 66/1; a. : 55-62, section 4 du chap. IV du titre II, 69, 71
 
 31\. n. : 80/1d 15° 20.05.1999 05.08.1999
 
@@ -1133,3 +1148,11 @@ Modifications :
 35\. n. : 80/1d 17° 16.05.2003 01.01.2004
 
 36\. n.t. : 5/2, 13 19.11.2004 18.01.2005
+
+37\. n.t. : rectification selon 7C/1, B 2 05 (11) 28.02.2006 28.02.2006
+
+38\. n. : 11A/3; n.t. : 11B/1; a. : 16/1b 07.04.2006 08.06.2006
+
+39\. n.t. : 14 07.04.2006 01.09.2006
+
+40\. n. : 64/5; n.t. : 64/3 19.05.2006 01.08.2006
