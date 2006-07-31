@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [400.92](400.92%20Convention%20entre%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20et%20le%20Canton%20de%20Vaud%20relative%E2%80%A6%20%28C-GE-Ecoles%29%20%281993%29.md) | Convention entre la République et canton de Genève et le Canton de Vaud relative à l'admission dans leurs écoles publiques respectives d'élèves domiciliés sur le territoire de l'autre canton | C-GE-Ecoles | 1993-05-10 | - |
 | [400.93](400.93%20Convention%20entre%20la%20R%C3%A9publique%20et%20Canton%20de%20Gen%C3%A8ve%20et%20le%20Canton%20de%20Vaud%20relative%E2%80%A6%20%28C-GE-Chavannes%29.md) | Convention entre la République et Canton de Genève et le Canton de Vaud relative à la scolarisation des élèves domiciliés sur le territoire de la commune de Chavannes-des-Bois | C-GE-Chavannes | 1986-02-05 | 1986-02-05 |
 | [400.95](400.95%20Convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves%20%28C-CDE%29.md) | Convention concernant le changement de domicile des élèves | C-CDE | 1907-12-07 | 1907-12-07 |
+| [400.955](400.955%20Convention%20intercantonale%20r%C3%A9glant%20la%20fr%C3%A9quentation%20d%27une%20%C3%A9cole%20situ%C3%A9e%20dans%20le%20canton%20autre%20que%E2%80%A6%20%28C-FE%29.md) | Convention intercantonale réglant la fréquentation d'une école située dans le canton autre que celui de domicile | C-FE | 2006-08-01 | 2006-08-01 |
 | [400.97](400.97%20Convention%20sur%20la%20cr%C3%A9ation%20et%20l%27exploitation%20du%20Gymnase%20intercantonal%20de%20la%20Broye%20%28C-GIB%29.md) | Convention sur la création et l'exploitation du Gymnase intercantonal de la Broye | C-GIB | 2003-06-01 | 2003-06-01 |
