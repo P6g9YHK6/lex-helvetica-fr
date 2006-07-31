@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -10,4 +10,6 @@
 |---|---|---|---|---|
 | [430.250](430.250%20Loi%20sur%20le%20statut%20du%20corps%20enseignant%20%28LSE%29.md) | Loi sur le statut du corps enseignant | LSE | 2005-06-01 | 2005-06-01 |
 | [430.250.1](430.250.1%20D%C3%A9cret%20sur%20le%20statut%20du%20personnel%20enseignant%20%28DSE%29.md) | Décret sur le statut du personnel enseignant | DSE | 2005-08-01 | 2005-08-01 |
+| [430.251.0](430.251.0%20Ordonnance%20sur%20le%20statut%20du%20corps%20enseignant%20%28OSE%29.md) | Ordonnance sur le statut du corps enseignant | OSE | 2006-08-01 | 2006-08-01 |
+| [430.251.1](430.251.1%20Ordonnance%20de%20Direction%20sur%20le%20statut%20du%20corps%20enseignant%20%28ODSE%29.md) | Ordonnance de Direction sur le statut du corps enseignant | ODSE | 2006-08-01 | 2006-08-01 |
 | [430.255.1](430.255.1%20Ordonnance%20sur%20les%20conditions%20d%27engagement%20et%20de%20r%C3%A9mun%C3%A9ration%20dans%20les%20%C3%A9coles%20de%20musique%20%28OERM%29.md) | Ordonnance sur les conditions d'engagement et de rémunération dans les écoles de musique | OERM | 1997-08-01 | 1997-08-01 |
