@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [824.0](824.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20service%20civil%20%28LSC%29.md) | Loi fédérale du 6 octobre 1995 sur le service civil (LSC) | LSC | 1996-10-01 | 2005-07-01 ([RO 2005 2881](https://fedlex.data.admin.ch/eli/oc/2005/472)) |
-| [824.01](824.01%20Ordonnance%20sur%20le%20service%20civil%20%28OSCi%29.md) | Ordonnance du 11 septembre 1996 sur le service civil (OSCi) | OSCi | 1996-10-01 | 2004-01-01 ([RO 2003 5215](https://fedlex.data.admin.ch/eli/oc/2003/769)) |
+| [824.01](824.01%20Ordonnance%20sur%20le%20service%20civil%20%28OSCi%29.md) | Ordonnance du 11 septembre 1996 sur le service civil (OSCi) | OSCi | 1996-10-01 | 2006-08-01 ([RO 2006 2687](https://fedlex.data.admin.ch/eli/oc/2006/414)) |
 | [824.013](824.013%20Ordonnance%20sur%20les%20commissions%20du%20service%20civil%20%28OCSC%29.md) | Ordonnance du 5 décembre 2003 sur les commissions du service civil (OCSC) | OCSC | 2004-01-01 | 2004-01-01 ([RO 2003 5251](https://fedlex.data.admin.ch/eli/oc/2003/770)) |
 | [824.014](824.014%20Ordonnance%20du%20DFE%20sur%20les%20indemnit%C3%A9s%20des%20membres%20des%20commissions%20du%20service%20civil.md) | Ordonnance du DFE du 22 décembre 2003 sur les indemnités des membres des commissions du service civil |  | 2004-01-01 | 2006-01-01 ([RO 2006 1715](https://fedlex.data.admin.ch/eli/oc/2006/268)) |
 | [824.016](824.016%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27admission%20au%20service%20civil.md) | Ordonnance du 5 décembre 2003 sur la procédure d'admission au service civil |  | 2004-01-01 | 2004-01-01 ([RO 2003 5267](https://fedlex.data.admin.ch/eli/oc/2003/772)) |
