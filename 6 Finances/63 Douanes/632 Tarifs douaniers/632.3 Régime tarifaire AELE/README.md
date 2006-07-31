@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [632.319](632.319%20Ordonnance%20sur%20les%20droits%20de%20douane%20applicables%20aux%20marchandises%E2%80%A6%20%28Ordonnance%20sur%20le%20libre-%C3%A9change%202%29.md) | Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2) |  | 1995-07-01 | 2006-04-01 ([RO 2006 867](https://fedlex.data.admin.ch/eli/oc/2006/151)) |
+| [632.319](632.319%20Ordonnance%20sur%20les%20droits%20de%20douane%20applicables%20aux%20marchandises%E2%80%A6%20%28Ordonnance%20sur%20le%20libre-%C3%A9change%202%29.md) | Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2) |  | 1995-07-01 | 2006-08-01 ([RO 2006 2863](https://fedlex.data.admin.ch/eli/oc/2006/439)) |
