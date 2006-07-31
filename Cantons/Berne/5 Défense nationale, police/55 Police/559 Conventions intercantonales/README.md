@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [559.13](559.13%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20convention%20sur%20les%20engagements%20de%20police%E2%80%A6%20%28IKAPOL%29.md) | Arrêté du Conseil-exécutif concernant l’adhésion à la convention sur les engagements de police intercantonaux (IKAPOL) |  | 2006-08-01 | 2006-08-01 |
 | [559.11-1](559.11-1%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20entre%20les%20polices%20de%20la%20Suisse%20du%20Nord-Ouest.md) | Concordat réglant la coopération entre les polices de la Suisse du Nord-Ouest |  | 1999-04-01 | 1999-04-01 |
 | [559.12-1](559.12-1%20Concordat%20sur%20l%E2%80%99%C3%A9cole%20de%20police%20intercantonale%20de%20Hitzkirch.md) | Concordat sur l’école de police intercantonale de Hitzkirch |  | 2005-01-01 | 2005-01-01 |
+| [559.13-1](559.13-1%20Convention%20sur%20les%20engagements%20de%20police%20intercantonaux%20%28IKAPOL%29.md) | Convention sur les engagements de police intercantonaux | IKAPOL | 2006-08-01 | 2006-08-01 |
