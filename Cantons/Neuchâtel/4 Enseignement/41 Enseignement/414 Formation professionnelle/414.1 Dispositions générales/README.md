@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -18,6 +18,9 @@
 | [414.110.1](414.110.1%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20fili%C3%A8res%20de%20maturit%C3%A9%20professionnelle.md) | Règlement général des filières de maturité professionnelle |  | 1999-08-16 | 2006-05-24 |
 | [414.110.15](414.110.15%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20CFC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%20en%20%C3%A9cole%20%C3%A0%20plein%20temps.md) | Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps |  | 2005-08-01 | 2005-08-01 |
 | [414.110.16](414.110.16%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20menant%20au%20certificat%20d%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20et%20%C3%A0%20la%20maturit%C3%A9%E2%80%A6.md) | Règlement concernant la filière menant au certificat d’école de culture générale et à la maturité spécialisée |  | 2005-08-01 | 2005-08-01 |
+| [414.110.2](414.110.2%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Ecole%20d%27arts%20appliqu%C3%A9s%20%282006%29.md) | Règlement général de l'Ecole d'arts appliqués |  | 2006-08-01 | 2006-08-01 |
+| [414.110.21](414.110.21%20R%C3%A8glement%20concernant%20les%20formations%20CFC%20%C3%A0%20plein%20temps%20du%20p%C3%B4le%20Arts%20Appliqu%C3%A9s%20%28CPNE-AA%29%20%E2%80%93%20%C3%89cole%E2%80%A6.md) | Règlement concernant les formations CFC à plein temps du pôle Arts Appliqués (CPNE-AA) – École d’arts appliqués et du pôle Technologies et Industrie (CPNE-TI) du Centre de formation professionnelle neuchâtelois |  | 2006-08-01 | 2006-08-01 |
+| [414.110.22](414.110.22%20R%C3%A8glement%20concernant%20les%20fili%C3%A8res%20CFC%20%C3%A0%20plein%20temps%20en%20quatre%20ans%20du%20p%C3%B4le%20Arts%20Appliqu%C3%A9s.md) | Règlement concernant les filières CFC à plein temps en quatre ans du pôle Arts Appliqués |  | 2006-08-01 | 2006-08-01 |
 | [414.111](414.111%20Loi%20instituant%20un%20fonds%20pour%20l%27apprentissage%20et%20le%20perfectionnement%20professionnel%20%28LFAPP%29.md) | Loi instituant un fonds pour l'apprentissage et le perfectionnement professionnel | LFAPP | 2005-08-15 | 2005-08-15 |
 | [414.111.0](414.111.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20un%20fonds%20pour%20l%E2%80%99apprentissage%E2%80%A6%20%28RFAPP%29.md) | Règlement d’application de la loi instituant un fonds pour l’apprentissage et le perfectionnement professionnel | RFAPP | 2005-01-01 | 2006-05-24 |
 | [414.111.1](414.111.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20au%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%E2%80%A6.md) | Arrêté fixant le montant de la contribution au fonds pour la formation et le perfectionnement professionnels |  | 2006-01-01 | 2006-01-01 |
