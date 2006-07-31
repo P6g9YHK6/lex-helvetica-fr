@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -20,5 +20,6 @@
 | [152.221.141](152.221.141%20Ordonnance%20sur%20l%27organisation%20et%20les%20t%C3%A2ches%20de%20la%20Direction%E2%80%A6%20%28Ordonnance%20d%27organisation%20DSE%2C%20OO%20DSE%29.md) | Ordonnance sur l'organisation et les tâches de la Direction de la sécurité | Ordonnance d'organisation DSE, OO DSE | 2005-01-01 | 2005-01-01 |
 | [152.221.171](152.221.171%20Ordonnance%20sur%20l%27organisation%20et%20les%20t%C3%A2ches%20de%20la%20Direction%E2%80%A6%20%28Ordonnance%20d%27organisation%20FIN%2C%20OO%20FIN%29.md) | Ordonnance sur l'organisation et les tâches de la Direction des finances | Ordonnance d'organisation FIN, OO FIN | 2005-07-01 | 2005-07-01 |
 | [152.221.171.1](152.221.171.1%20Ordonnance%20de%20Direction%20sur%20la%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20de%20la%20Direction%20des%20finances%20%28OD%20D%C3%A9l%20FIN%29.md) | Ordonnance de Direction sur la délégation de compétences de la Direction des finances | OD Dél FIN | 2005-04-01 | 2005-04-01 |
+| [152.221.181](152.221.181%20Ordonnance%20sur%20l%27organisation%20et%20les%20t%C3%A2ches%20de%20la%20Direction%E2%80%A6%20%28Ordonnance%20d%27organisation%20INC%2C%20OO%20INC%29.md) | Ordonnance sur l'organisation et les tâches de la Direction de l'instruction publique et de la culture | Ordonnance d'organisation INC, OO INC | 2006-08-01 | 2006-08-01 |
 | [152.221.181.1](152.221.181.1%20Ordonnance%20de%20Direction%20sur%20la%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20de%20la%20Direction%20de%20l%27instruction%E2%80%A6%20%28ODD%C3%A9l%20INC%29.md) | Ordonnance de Direction sur la délégation de compétences de la Direction de l'instruction publique et de la culture | ODDél INC | 2005-01-01 | 2005-01-01 |
 | [152.221.191](152.221.191%20Ordonnance%20sur%20l%27organisation%20et%20les%20t%C3%A2ches%20de%20la%20Direction%E2%80%A6%20%28Ordonnance%20d%27organisation%20DTT%2C%20OO%20DTT%29.md) | Ordonnance sur l'organisation et les tâches de la Direction des travaux publics et des transports | Ordonnance d'organisation DTT, OO DTT | 2006-01-01 | 2006-01-01 |
