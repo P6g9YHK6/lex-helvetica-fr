@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [419.103](419.103%20R%C3%A8glement%20concernant%20le%20statut%20du%20personnel%20de%20la%20haute%20%C3%A9cole%20p%C3%A9dagogique.md) | Règlement concernant le statut du personnel de la haute école pédagogique |  | 2005-09-01 | 2005-09-01 |
 | [419.105](419.105%20R%C3%A8glement%20concernant%20le%20plan%20d%27%C3%A9tude%20de%20la%20formation%20initiale%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%E2%80%A6%20%28HEP%29.md) | Règlement concernant le plan d'étude de la formation initiale de la Haute école pédagogique du Valais (HEP) | HEP | 2001-08-01 | 2001-08-01 |
 | [419.106](419.106%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20concernant%20les%20formations%20compl%C3%A9mentaires.md) | Règlement général concernant les formations complémentaires |  | 2004-08-02 | 2004-08-02 |
+| [419.110](419.110%20R%C3%A8glement%20de%20l%E2%80%99ann%C3%A9e%20passerelle%20HEP%20du%20canton%20du%20Valais.md) | Règlement de l’année passerelle HEP du canton du Valais |  | 2006-08-17 | 2006-08-17 |
 | [419.2](419.2%20Loi%20d%27adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20cr%C3%A9ant%20la%20HES%20sant%C3%A9-social%20de%20Suisse%20romande.md) | Loi d'adhésion à la Convention intercantonale créant la HES santé-social de Suisse romande |  | 2002-10-01 | 2002-10-01 |
 | [419.20](419.20%20Loi%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Loi créant la Haute école spécialisée santé-social Valais (HEVs2) |  | 2002-10-01 | 2002-10-01 |
 | [419.200](419.200%20R%C3%A8glement%20d%27%C3%A9tudes%20concernant%20les%20fili%C3%A8res%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais.md) | Règlement d'études concernant les filières de la Haute école spécialisée santé-social Valais |  | 2006-08-01 | 2006-08-01 |
