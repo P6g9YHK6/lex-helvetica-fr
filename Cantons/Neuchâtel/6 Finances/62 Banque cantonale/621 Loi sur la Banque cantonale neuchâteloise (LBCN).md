@@ -4,13 +4,13 @@ nr: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 short: "LBCN"
 link: "https://www.lexfind.ch/fe/de/tol/10500"
-version_date: "1999-01-01"
+version_date: "2006-08-23"
 type: "Loi"
 in_force_since: "1999-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la Banque cantonale neuchâteloise 
+# Loi sur la Banque cantonale neuchâteloise (LBCN)[^preamble-1] 
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 
@@ -18,65 +18,67 @@ sur la proposition du Conseil d'Etat, du 12 août 1998,
 
 décrète:
 
-## Chapitre premier
+[^preamble-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) FO 1998 No 80 
 
-### Dispositions générales
+## Chapitre premier Dispositions générales 
 
-#### But
+### But
 
-##### Art. 1 <a id="art-1"></a>
+#### Art. 1 <a id="art-1"></a>
 
 La Banque cantonale neuchâteloise (ci-après: la banque) a pour but de contribuer au développement économique et social du canton en offrant, dans l'intérêt général, les services d'une banque universelle.
 
-#### Statut
+### Statut
 
-##### Art. 2 <a id="art-2"></a>
+#### Art. 2 <a id="art-2"></a>
 
 <sup>1</sup> La banque est un établissement de droit public, indépendant de l'Etat et doté de la personnalité juridique.
 
 <sup>2</sup> Sa durée est indéterminée.
 
-#### Siège
+### Siège
 
-##### Art. 3 <a id="art-3"></a>
+#### Art. 3 <a id="art-3"></a>
 
 <sup>1</sup> La banque a son siège à Neuchâtel.
 
 <sup>2</sup> Elle peut avoir des succursales et des agences.
 
-#### Garantie de l'Etat
+### Garantie de l'Etat
 
-##### Art. 4 <a id="art-4"></a>
+#### Art. 4 <a id="art-4"></a>
 
 L'Etat garantit les engagements de la banque.
 
-#### Surveillance
+### Surveillance
 
-##### Art. 5 <a id="art-5"></a>
+#### Art. 5[^art_5-1] <a id="art-5"></a>
 
-La banque est soumise à la surveillance de la Commission fédérale des banques.
+<sup>1</sup> La banque est soumise à la surveillance intégrale de la Commission fédérale des banques (ci-après: la commission).
 
-#### Féminisation des titres et des fonctions
+<sup>2</sup> Le Conseil d'Etat assiste la commission dans l'exécution de ses décisions.
 
-##### Art. 6 <a id="art-6"></a>
+[^art_5-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+
+### Féminisation des titres et des fonctions
+
+#### Art. 6 <a id="art-6"></a>
 
 Les titres et fonctions cités dans la présente loi s'entendent aussi bien au féminin qu'au masculin.
 
-## Chapitre 2
+## Chapitre 2 Dispositions financières 
 
-### Dispositions financières
+### Capital de dotation
 
-#### Capital de dotation
-
-##### Art. 7 <a id="art-7"></a>
+#### Art. 7 <a id="art-7"></a>
 
 <sup>1</sup> La banque est dotée d'un capital de 125 millions de francs mis à sa disposition par l'Etat.
 
 <sup>2</sup> L'augmentation du capital de dotation est du ressort du Grand Conseil.
 
-#### Bons de participation
+### Bons de participation
 
-##### Art. 8 <a id="art-8"></a>
+#### Art. 8 <a id="art-8"></a>
 
 <sup>1</sup> La banque peut émettre des bons de participation, dont les détenteurs ne bénéficient que de droits patrimoniaux et n'interviennent pas dans la gestion.
 
@@ -84,27 +86,28 @@ Les titres et fonctions cités dans la présente loi s'entendent aussi bien au f
 
 <sup>3</sup> Les bons de participation émis par la banque, avec les droits patrimoniaux qui s'y rattachent, ne sont pas couverts par la garantie de l'Etat.
 
-#### Exonération d'impôts
+### Exonération d'impôts
 
-##### Art. 9 <a id="art-9"></a>
+#### Art. 9 <a id="art-9"></a>
 
 La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complémentaire sur les immeubles, et de l'impôt communal direct.
 
-#### Comptes annuels
+### Comptes annuels
 
-##### Art. 10 <a id="art-10"></a>
+#### Art. 10[^art_10-1] <a id="art-10"></a>
 
-<sup>1</sup>Les comptes de la banque sont tenus conformément aux prescriptions de la loi fédérale sur les banques et les caisses d'épargne, du 8 mars 1934[^art_10-1].
+<sup>1</sup> Les comptes de la banque sont tenus conformément aux prescriptions de la loi fédérale sur les banques et les caisses d'épargne, du 8 mars 1934[^art_10-2] (RS 952.0; ci-après: la loi sur les banques).
 
 <sup>2</sup> Ils sont clos annuellement et soumis pour approbation au Conseil d'Etat accompagnés du rapport de gestion du conseil d'administration.
 
 <sup>3</sup> Le Conseil d'Etat en donne décharge au conseil d'administration.
 
-[^art_10-1]: RS 952.0
+[^art_10-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^art_10-2]: RS 952.0
 
-#### Répartition du bénéfice
+### Répartition du bénéfice
 
-##### Art. 11 <a id="art-11"></a>
+#### Art. 11 <a id="art-11"></a>
 
 <sup>1</sup> Le bénéfice net de la banque sert en premier lieu à payer l'intérêt du capital de dotation dû à l'Etat, ainsi que, le cas échéant, le dividende attribué aux détenteurs des bons de participation.
 
@@ -112,21 +115,19 @@ La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complé
 
 <sup>3</sup> Le reste du bénéfice est attribué à l'Etat.
 
-## Chapitre 3
+## Chapitre 3 Gestion de la banque 
 
-### Gestion de la banque
+### En général
 
-#### En général
-
-##### Art. 12 <a id="art-12"></a>
+#### Art. 12 <a id="art-12"></a>
 
 <sup>1</sup> La banque est gérée selon les principes de l'économie bancaire.
 
 <sup>2</sup> Elle exerce son activité en toute indépendance.
 
-#### Principes
+### Principes
 
-##### Art. 13 <a id="art-13"></a>
+#### Art. 13 <a id="art-13"></a>
 
 <sup>1</sup> La banque exerce et développe son activité en veillant à maintenir une répartition appropriée des risques.
 
@@ -136,9 +137,9 @@ La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complé
 
 <sup>4</sup> Elle facilite l'accès à ses prestations, notamment en maintenant des guichets dans ses principaux points bancaires.
 
-#### Domaines d'activité
+### Domaines d'activité
 
-##### Art. 14 <a id="art-14"></a>
+#### Art. 14 <a id="art-14"></a>
 
 <sup>1</sup> La banque exerce normalement son activité dans le canton.
 
@@ -150,36 +151,39 @@ La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complé
 
 <sup>5</sup> Elle peut participer au capital de sociétés financières, commerciales ou industrielles qui déploient leurs activités en Suisse ou à l'étranger.
 
-## Chapitre 4
+## Chapitre 4 Organisation 
 
-### Organisation
-
-Section 1: Organes de la banque
+### Section 1: Organes de la banque
 
 #### Enumération
 
-##### Art. 15 <a id="art-15"></a>
+##### Art. 15[^art_15-1] <a id="art-15"></a>
 
 Les organes de la banque sont:
 
 - a) le conseil d'administration;
 - b) le comité de banque;
 - c) la direction;
-- d) l'inspectorat;
-- e) les censeurs;
-- f) l'organe de révision.
+- d) abrogée;
+- e) les censeurs.
+
+[^art_15-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
 #### Conseil d'administration a) composition
 
-##### Art. 16 <a id="art-16"></a>
+##### Art. 16[^art_16-1] <a id="art-16"></a>
 
 <sup>1</sup> Le conseil d'administration se compose d'un président et de six administrateurs nommés par le Conseil d'Etat au début de chaque période administrative.
 
 <sup>2</sup> Son président et ses membres sont immédiatement rééligibles. L'âge limite est fixé à 70 ans.
 
+<sup>3</sup> Les membres du Conseil d’administration doivent disposer des compétences requises pour exercer leur mandat.
+
+[^art_16-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+
 #### b) compétences
 
-##### Art. 17 <a id="art-17"></a>
+##### Art. 17[^art_17-1] <a id="art-17"></a>
 
 <sup>1</sup> Le conseil d'administration est l'organe supérieur de la banque. Il en assure la surveillance et le contrôle.
 
@@ -187,17 +191,21 @@ Les organes de la banque sont:
 
 <sup>3</sup> Il nomme:
 
-– son vice-président; – les membres du comité de banque; – le directeur général et les membres de la direction; – le chef de l'inspectorat; – les fondés de pouvoirs;
+– son vice-président; – les membres du comité de banque; – le directeur général et les membres de la direction; – le chef de l'inspectorat; – les fondés de pouvoir.
 
-et il choisit l'organe de révision.
+<sup>4</sup> Il choisit l'organe de révision externe au sens de la loi sur les banques. Lorsqu’il en change, il soumet son choix à l’approbation de la commission.
 
-<sup>4</sup> Il détermine l'organisation de la banque et décide l'ouverture et la fermeture des succursales et des agences.
+<sup>5</sup> Il détermine l'organisation de la banque et décide l'ouverture et la fermeture des succursales et des agences.
 
-<sup>5</sup> Il règle les devoirs et les attributions du comité de banque, de la direction, de l'inspectorat, des succursales et des agences. Il fixe les conditions de travail et de salaire des employés.
+<sup>6</sup> Il règle les devoirs et les attributions du comité de banque, de la direction, de l'inspectorat, des succursales et des agences. Il fixe les conditions de travail et de salaire des employés.
 
-<sup>6</sup> Il édicte les règlements nécessaires.
+<sup>7</sup> Il édicte les règlements nécessaires.
 
-<sup>7</sup> Il peut confier des tâches particulières à certains de ses membres.
+<sup>8</sup> Il soumet au Conseil d’Etat le règlement général d’organisation de la banque avant de le transmettre pour ratification à la commission.
+
+<sup>9</sup> Il peut confier des tâches particulières à certains de ses membres.
+
+[^art_17-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
 #### c) délibérations
 
@@ -221,24 +229,27 @@ et il choisit l'organe de révision.
 
 #### e) actes soumis à la ratification du Conseil d'Etat
 
-##### Art. 20 <a id="art-20"></a>
+##### Art. 20[^art_20-1] <a id="art-20"></a>
 
 Sont soumis à la ratification du Conseil d'Etat:
 
 - a) la nomination du directeur général;
-- b) le règlement d'attribution des compétences et le règlement du personnel;
-- c) la rémunération des membres du conseil d'administration;
-- d) le choix de l'organe de révision.
+- b) abrogée;
+- c) la rémunération des membres du conseil d'administration.
+
+[^art_20-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
 #### Comité de banque
 
-##### Art. 21 <a id="art-21"></a>
+##### Art. 21[^art_21-1] <a id="art-21"></a>
 
 <sup>1</sup> Le comité de banque se compose du président, du vice-président et d'un autre membre du conseil d'administration.
 
-<sup>2</sup> Il prend les décisions et exerce les compétences que lui délègue le conseil d'administration.
+<sup>2</sup> Il dispose des compétences de crédits et d’investissements définies dans le règlement d’attribution des compétences et de celles que le conseil d’administration lui a déléguées.
 
 <sup>3</sup> Il préavise les affaires de crédit qui sont du ressort du conseil d'administration.
+
+[^art_21-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
 #### Direction
 
@@ -252,29 +263,37 @@ Sont soumis à la ratification du Conseil d'Etat:
 
 #### Inspectorat
 
-##### Art. 23 <a id="art-23"></a>
+##### Art. 23[^art_23-1] <a id="art-23"></a>
 
 <sup>1</sup> L'inspectorat se compose d'un ou de plusieurs inspecteurs et du personnel nécessaire. Il est dirigé par un spécialiste de la révision.
 
-<sup>2</sup> Il contrôle la gestion de la banque et en fait rapport au conseil d'administration et à l'organe de révision.
+<sup>2</sup> Il contrôle la gestion de la banque et en fait rapport au conseil d'administration et à l'organe de révision externe.
 
 <sup>3</sup> Il est indépendant de la direction.
 
 <sup>4</sup> Ses attributions et son organisation sont déterminées par le conseil d'administration.
 
+[^art_23-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+
 #### Censeurs a) nomination
 
-##### Art. 24 <a id="art-24"></a>
+##### Art. 24[^art_24-1] <a id="art-24"></a>
 
-Le Conseil d'Etat nomme, au début de chaque période administrative, deux censeurs et un suppléant, qui sont rééligibles.
+Le Conseil d'Etat nomme, au début de chaque période administrative, trois censeurs qui sont rééligibles. L'âge limite est fixé à 70 ans.
+
+[^art_24-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
 #### b) tâche
 
-##### Art. 25 <a id="art-25"></a>
+##### Art. 25[^art_25-1] <a id="art-25"></a>
 
-<sup>1</sup> Les censeurs ont pour tâche de veiller à l'observation des dispositions cantonales régissant l'activité de la banque. Ils examinent la politique de la banque en matière de crédits, d'engagements et de provisions, ainsi que la manière dont elle gère les risques du marché, et font rapport au Conseil d'Etat.
+<sup>1</sup> Les censeurs ont pour tâche de veiller à l'observation des dispositions cantonales régissant l'activité de la banque. Ils s'assurent de la bonne gestion de la banque. Ils font rapport au Conseil d'Etat.
 
-<sup>2</sup> A cet effet, ils ont accès aux procès-verbaux du conseil d'administration, ainsi qu'aux rapports de l'inspectorat et de l'organe de révision. Ils ont le droit de procéder à d'autres vérifications s'ils le jugent nécessaire.
+<sup>2</sup> Ils ont accès aux procès-verbaux du conseil d'administration, aux rapports de l'inspectorat et de l'organe de révision externe, ainsi qu'à tous les documents de la banque qu'ils estiment nécessaires à l'accomplissement de leur tâche.
+
+<sup>3</sup> En cas de besoin, les censeurs peuvent également entendre les auteurs de ces documents.
+
+[^art_25-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
 #### c) rétribution et organisation
 
@@ -286,11 +305,15 @@ Le Conseil d'Etat nomme, au début de chaque période administrative, deux cense
 
 #### Organe de révision
 
-##### Art. 27 <a id="art-27"></a>
+##### Art. 27[^art_27-1] <a id="art-27"></a>
 
-<sup>1</sup> L'organe de révision accomplit les tâches que lui réservent les dispositions de la loi fédérale sur les banques et les caisses d'épargne.
+<sup>1</sup> L'organe de révision externe accomplit les tâches que lui réservent les dispositions de la loi sur les banques.
 
-<sup>2</sup> Le Conseil d'Etat et le conseil d'administration peuvent le charger de vérifications complémentaires. Section 2: Personnel
+<sup>2</sup> Le Conseil d'Etat et le conseil d'administration peuvent le charger de vérifications complémentaires.
+
+[^art_27-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+
+### Section 2: Personnel
 
 #### Principe
 
@@ -304,7 +327,7 @@ Les relations entre la banque et son personnel sont régies par le droit privé.
 
 Les conditions de travail et de salaire font l'objet d'un règlement édicté par le conseil d'administration après consultation des représentants du personnel.
 
-Section 3: Autres dispositions
+### Section 3: Autres dispositions
 
 #### Pouvoirs de représentation
 
@@ -322,9 +345,15 @@ La banque est engagée à l'égard des tiers par les personnes auxquelles le con
 
 #### Incompatibilités
 
-##### Art. 32 <a id="art-32"></a>
+##### Art. 32[^art_32-1] <a id="art-32"></a>
 
-Les membres du conseil d'administration, du comité de banque, de la direction et de l'inspectorat ainsi que les censeurs ne peuvent faire partie des organes ou du personnel d'autres établissements soumis à la loi fédérale sur les banques et les caisses d'épargne.
+<sup>1</sup> Les membres du conseil d'administration, du comité de banque, de la direction et de l'inspectorat ainsi que les censeurs ne peuvent faire partie des organes ou du personnel d'autres établissements actifs dans le domaine financier ou soumis à la surveillance de la commission, sans l'autorisation du conseil d'administration.
+
+<sup>2</sup> L'acceptation de mandats d'administrateur de sociétés doit faire l'objet d'une information au conseil d'administration.
+
+<sup>3</sup> Ce dernier saisit le Conseil d'Etat s'il estime qu'il y a un conflit d'intérêt potentiel ou avéré.
+
+[^art_32-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
 #### Inhabilité
 
@@ -337,21 +366,21 @@ Les membres des organes de la banque ne peuvent assister à une discussion ni pr
 
 #### Responsabilité
 
-##### Art. 34 <a id="art-34"></a>
+##### Art. 34[^art_34-1] <a id="art-34"></a>
 
-<sup>1</sup> La banque est responsable des actes illicites commis par ses organes, à l'exclusion de l'organe de révision, par ses employés et par ses mandataires dans l'exercice de leurs fonctions.
+<sup>1</sup> La banque est responsable des actes illicites commis par ses organes, par ses employés et par ses mandataires dans l'exercice de leurs fonctions.
 
 <sup>2</sup> Elle a une action récursoire contre les personnes qui ont causé le dommage intentionnellement ou par négligence grave.
 
-<sup>3</sup> La responsabilité de l'organe de révision est régie par la loi fédérale sur les banques et les caisses d'épargne.
+<sup>3</sup> La responsabilité de l'organe de révision externe est régie par la loi sur les banques.
 
-## Chapitre 5
+[^art_34-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
-### Dispositions finales
+## Chapitre 5 Dispositions finales 
 
-#### Abrogation du droit antérieur
+### Abrogation du droit antérieur
 
-##### Art. 35 <a id="art-35"></a>
+#### Art. 35 <a id="art-35"></a>
 
 Sont abrogées:
 
@@ -365,12 +394,14 @@ Sont abrogées:
 [^art_35-3]: RLN II 817
 [^art_35-4]: FO 1994 No 12
 
-#### Promulgation
+### Promulgation
 
-##### Art. 36 <a id="art-36"></a>
+#### Art. 36 <a id="art-36"></a>
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
 
 <sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il fixe la date de son entrée en vigueur.
 
-Loi promulguée le 7 décembre 1998. L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 1999.
+Loi promulguée le 7 décembre 1998.
+
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 1999.
