@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -24,3 +24,4 @@
 | [601.720](601.720%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20les%20march%C3%A9s%20publics%20%28RELCMP%29.md) | Règlement d’exécution de la loi cantonale sur les marchés publics | RELCMP | 2005-05-25 | 2006-05-24 |
 | [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 1999-04-01 |
 | [601.80](601.80%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20subventions%20%28RELSub%29.md) | Règlement d'exécution de la loi sur les subventions | RELSub | 2003-02-05 | 2006-05-24 |
+| [601.9](601.9%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%E2%80%99accord-cadre%20pour%20la%20collaboration%E2%80%A6%20%28ACI%29.md) | Décret portant adhésion du canton de Neuchâtel à l’accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges (ACI) |  | 2006-08-23 | 2006-08-23 |
