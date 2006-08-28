@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d'application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2002-06-19"
+version_date: "2006-08-29"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -229,7 +229,7 @@ En cas de renvoi de vente, soit parce que les enchères n'ont pas atteint le pri
 
 Les préposés sont tenus, pour les ventes effectuées sous leur autorité, de se conformer aux obligations imposées aux notaires, en ce qui concerne les inscriptions au registre foncier.
 
-### Art. 37(22) <a id="art-37"></a>
+### Art. 37(23) Département des finances Le département des finances est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale sur la poursuite pour dettes et la faillite. <a id="art-37"></a>
 
 ### Art. 38 <a id="art-38"></a>
 
@@ -315,4 +315,4 @@ Modifications et commentaires :
 
 22\. a. : 37 (ATF 128 I 206) 19.06.2002 19.06.2002
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+23\. n. : 37 23.06.2006 29.08.2006
