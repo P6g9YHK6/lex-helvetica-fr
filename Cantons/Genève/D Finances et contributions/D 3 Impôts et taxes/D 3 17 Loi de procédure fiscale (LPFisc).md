@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2006-05-30"
+version_date: "2006-08-29"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 La présente loi est applicable aux impôts régis par les lois suivantes et forme avec ces dernières la législation désignée ci-après législation fiscale :
 
-- a) lois sur l'imposition des personnes physiques, à savoir : 1° loi sur l'imposition des personnes physiques (LIPP-I) - Objet de l'impôt - Assujettissement à l'impôt, du 22 septembre 2000, 2° loi sur l'imposition dans le temps des personnes physiques (LITPP-II), du 31 août 2000, 3° loi sur l'imposition des personnes physiques (LIPP-III) - Impôt sur la fortune, du 22 septembre 2000, 4° loi sur l'imposition des personnes physiques (LIPP‑IV) - Impôt sur le revenu (revenu imposable), du 22 septembre 2000, 5° loi sur l'imposition des personnes physiques (LIPP-V) - Détermination du revenu net - Calcul de l'impôt et rabais d'impôt - Compensation des effets de la progression à froid, du 22 septembre 2000;
+- a) lois sur l'imposition des personnes physiques, à savoir : 1° loi sur l'imposition des personnes physiques (LIPP-I) – Objet de l'impôt – Assujettissement à l'impôt, du 22 septembre 2000, 2° loi sur l'imposition dans le temps des personnes physiques (LITPP-II), du 31 août 2000, 3° loi sur l'imposition des personnes physiques (LIPP-III) – Impôt sur la fortune, du 22 septembre 2000, 4° loi sur l'imposition des personnes physiques (LIPP‑IV) – Impôt sur le revenu (revenu imposable), du 22 septembre 2000, 5° loi sur l'imposition des personnes physiques (LIPP-V) – Détermination du revenu net – Calcul de l'impôt et rabais d'impôt – Compensation des effets de la progression à froid, du 22 septembre 2000;
 - b) loi sur l'imposition des personnes morales, du 23 septembre 1994;
 - c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 ère partie (Titres I, II et IV) et 2 e partie (Titres I et II).
 
@@ -210,6 +210,10 @@ En faveur d'autres autorités cantonales 1 Le département est autorisé à comm
 - a) les certificats de salaire concernant tous les revenus provenant d'une activité lucrative dépendante;
 - b) les attestations concernant les prestations que le contribuable a obtenues en sa qualité de membre du conseil d'administration ou d'un autre organe d'une personne morale;
 - c) l'état complet des titres et des créances ainsi que celui des dettes. 2 Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d'une comptabilité tenue conformément à l'usage commercial, un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
+
+#### Art. 29A(2) Déclaration sur un autre support ou par des moyens électroniques <a id="art-29a"></a>
+
+1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle. 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 
 #### Art. 30 Obligations propres aux propriétaires d'immeubles <a id="art-30"></a>
 
@@ -537,7 +541,8 @@ Les possibilités de recours et leurs modalités se déterminent en fonction des
 
 ### L de procédure fiscale
 
-Modification :
+Modifications :
 
-| 1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (12) | 30.05.2006 | 30.05.2006 |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (12) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
+| 2. n. : 29A | 23.06.2006 | 29.08.2006 |
