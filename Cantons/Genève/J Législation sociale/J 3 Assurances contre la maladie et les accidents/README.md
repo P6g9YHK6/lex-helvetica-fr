@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 3 05](J%203%2005%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LaLAMal%29.md) | Loi d'application de la loi fédérale sur l'assurance-maladie | LaLAMal | 2005-01-01 | 2005-01-01 |
+| [J 3 05](J%203%2005%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LaLAMal%29.md) | Loi d'application de la loi fédérale sur l'assurance-maladie | LaLAMal | 2005-01-01 | 2006-09-01 |
 | [J 3 05.01](J%203%2005.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28LAMal%2C%20RaLAMal%29.md) | Règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-maladie (LAMal) | RaLAMal | 2005-01-01 | 2006-07-06 |
 | [J 3 05.04](J%203%2005.04%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20fournies%20par%20les%20H%C3%B4pitaux%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPEH%29.md) | Règlement fixant le tarif des prestations fournies par les Hôpitaux universitaires de Genève aux assurés selon la loi fédérale sur l'assurance-maladie en cas d'hospitalisation en division commune (régime sans convention) | RTPEH | 2005-01-01 | 2006-01-01 |
 | [J 3 05.08](J%203%2005.08%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20TARMED%20pour%20les%20prestations%20m%C3%A9dicales%20ambulatoires%E2%80%A6%20%28RTarmed%29.md) | Règlement fixant la valeur du point TARMED pour les prestations médicales ambulatoires à charge de l'assurance obligatoire des soins | RTarmed | 2005-07-02 | 2005-07-02 |
