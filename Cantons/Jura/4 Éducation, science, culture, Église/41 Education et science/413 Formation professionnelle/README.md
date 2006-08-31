@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [413.11](413.11%20Loi%20sur%20la%20formation%20professionnelle.md) | Loi sur la formation professionnelle |  | 2001-05-01 | 2001-05-01 |
+| [413.11](413.11%20Loi%20sur%20la%20formation%20professionnelle.md) | Loi sur la formation professionnelle |  | 2001-05-01 | 2006-09-01 |
 | [413.124](413.124%20R%C3%A8glement%20de%20la%20commission%20pour%20la%20formation%20professionnelle%20des%20travailleurs%20et%20jeunes%20%C3%A9trangers%E2%80%A6.md) | Règlement de la commission pour la formation professionnelle des travailleurs et jeunes étrangers dans le canton du Jura |  | 1979-01-01 | 1979-01-01 |
 | [413.161.1](413.161.1%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99octroi%20d%E2%80%99une%20aide%20financi%C3%A8re%20de%20I%E2%80%99Etat%20pour%20la%20pr%C3%A9sentation%20de%20travaux%E2%80%A6.md) | Règlement relatif à l’octroi d’une aide financière de I’Etat pour la présentation de travaux exécutés par des apprentis durant leur apprentissage |  | 1991-01-01 | 1991-01-01 |
 | [413.181](413.181%20Ordonnance%20sur%20l%E2%80%99orientation%20professionnelle%20g%C3%A9n%C3%A9rale%20concernant%20les%20%C3%A9coles%2C%20les%20professions%E2%80%A6.md) | Ordonnance sur l’orientation professionnelle générale concernant les écoles, les professions et les carrières |  | 1979-01-01 | 1979-01-01 |
