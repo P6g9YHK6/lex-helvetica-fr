@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l'instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2005-05-20"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -122,7 +122,7 @@ L'instruction publique comprend :
 
 - a) l'enseignement primaire,
 - b) l'enseignement secondaire,
-- c) l'enseignement tertiaire, soit : - l'université régie par la loi sur l'université, du 26 mai 1973; - les hautes écoles spécialisées régies par la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998; - le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
+- c) l'enseignement tertiaire, soit : – l'université régie par la loi sur l'université, du 26 mai 1973; – les hautes écoles spécialisées régies par la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998; – le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
 
 #### Art. 7A(93) Expérience et innovation pédagogique <a id="art-7a"></a>
 
@@ -203,7 +203,7 @@ Les contrevenants aux dispositions du présent chapitre ou de son règlement d'a
 
 11 Le règlement fixe les conditions d'exécution du présent article.(100)
 
-#### Art. 16A(101)Utilisation des nouvelles technologies de l'information et de la communication dans les écoles <a id="art-16a"></a>
+#### Art. 16A(101) Utilisation des nouvelles technologies de l'information et de la communication dans les écoles <a id="art-16a"></a>
 
 1 L'utilisation des nouvelles technologies de l'information et de la communication et leurs accès dans les écoles font l'objet d'objectifs généraux et de directives du département. 2 Le département prend toutes les mesures adéquates pour assurer la gestion du parc informatique et le contrôle de l'utilisation des nouvelles technologies de l'information et de la communication par les élèves. 3 Dans ce but, il actualise régulièrement les directives destinées aux enseignants et aux élèves et met en place des outils pour éviter des dérives d'utilisation des nouvelles technologies de l'information et de la communication et notamment l'accès à des sites Internet sans rapport avec l'activité scolaire. 4 Il organise des actions de formation pour les enseignants, de prévention pour les élèves, et d'information pour les parents.
 
@@ -217,7 +217,7 @@ L'enseignement religieux donné dans les locaux scolaires est facultatif. Il est
 
 #### Art. 19(21) Cours agricoles(47) <a id="art-19"></a>
 
-Le département du territoire peut organiser des cours agricoles.
+Le département du territoire(104) peut organiser des cours agricoles.
 
 #### Art. 20(47) Education routière <a id="art-20"></a>
 
@@ -231,7 +231,7 @@ Le département du territoire peut organiser des cours agricoles.
 - b) le directeur de l'enseignement primaire ou son représentant;
 - c) le directeur de l'enseignement secondaire ou son représentant;
 - d) 4 membres du corps enseignant, soit un appartenant à l'enseignement enfantin, un à l'enseignement primaire, un au cycle d'orientation, et un à l'enseignement secondaire supérieur, chaque corps enseignant désignant son délégué;
-- e) 4 représentants du département des institutions;
+- e) 4 représentants du département des institutions;(104)
 - f) 1 représentant des autorités communales désigné par l'Association des communes genevoises;
 - g) 2 spécialistes des problèmes de circulation désignés par le Conseil d'Etat;
 - h) 3 représentants des associations de parents à raison de : 1° 1 parent d'élève de l'enseignement primaire; 2° 1 parent d'élève du cycle d'orientation; 3° 1 parent d'élève de l'enseignement secondaire postobligatoire. (73)
@@ -415,9 +415,9 @@ Une allocation peut exceptionnellement être accordée aux communes rurales pour
 L'enseignement secondaire est organisé comme suit :
 
 - a) pour la scolarité secondaire I : le cycle d'orientation;
-- b) pour la scolarité secondaire II : - gymnases et école de degré diplôme : 1° le collège de Genève; 2° le collège pour adultes; 3° l'école de culture générale;
-- écoles professionnelles : 4° l'école de commerce; 5° l'école d'enseignement technique de l'école d'ingénieurs de Genève; 6° le centre d'enseignement professionnel technique et artisanal sous réserve del'enseignement dispensé par l'école technique; 7° l'école d'arts appliqués de l'école des arts décoratifs; 8° l'école d'horticulture et l'école pour fleuriste du centre de Lullier; 9° le centre de formation professionnelle santé-social, sous réserve de l'enseignement dispensé au niveau tertiaire; (102)
-- L'enseignement secondaire II postobligatoire organise en outre des classes d'accueil et des classes d'insertion scolaire et professionnelle destinées aux jeunes filles et jeunes gens non francophones, ainsi qu'à certains élèves libérés de la scolarité obligatoire.(103)
+- b) pour la scolarité secondaire II : – gymnases et école de degré diplôme : 1° le collège de Genève; 2° le collège pour adultes; 3° l'école de culture générale;
+
+– écoles professionnelles : 4° l'école de commerce; 5° l'école d'enseignement technique de l'école d'ingénieurs de Genève; 6° le centre d'enseignement professionnel technique et artisanal sous réserve del'enseignement dispensé par l'école technique; 7° l'école d'arts appliqués de l'école des arts décoratifs; 8° l'école d'horticulture et l'école pour fleuriste du centre de Lullier; 9° le centre de formation professionnelle santé-social, sous réserve de l'enseignement dispensé au niveau tertiaire; (102) – L'enseignement secondaire II postobligatoire organise en outre des classes d'accueil et des classes d'insertion scolaire et professionnelle destinées aux jeunes filles et jeunes gens non francophones, ainsi qu'à certains élèves libérés de la scolarité obligatoire.(103)
 
 #### Art. 44B(102) Enseignement tertiaire ne relevant pas d'une haute école <a id="art-44b"></a>
 
@@ -560,7 +560,7 @@ La direction de l'école de culture générale est confiée à un directeur qui 
 
 2 Le règlement définit, conformément aux dispositions fédérales et concordataires, les filières de formation qu'offre l'école d'ingénieurs HES et les diplômes auxquels elle prépare ses étudiants. 3 L'école d'enseignement technique offre les filières de formation suivantes, conduisant à la maturité technique :
 
-- a) mécanique - électricité;
+- a) mécanique – électricité;
 - b) génie civil; architecture.
 
 #### Art. 70(87) Durée de l'enseignement <a id="art-70"></a>
@@ -607,7 +607,7 @@ La direction de l'école d'ingénieurs de Genève est confiée à un directeur.
 
 Les dispositions de la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998, relatives aux travaux des étudiants HES, s'appliquent également aux élèves de l'école d'arts appliqués.
 
-#### Art. 73D(87) Direction - Commissions consultatives <a id="art-73d"></a>
+#### Art. 73D(87) Direction – Commissions consultatives <a id="art-73d"></a>
 
 La direction de l'école supérieure des beaux-arts d'une part, et la direction de l'école des arts décoratifs, d'autre part, sont confiées, chacune, à un directeur qui est notamment assisté :(93) a) pour l'école supérieure des beaux-arts, d'une commission consultative de 5 à 7 membres, nommés par le Conseil d'Etat, pour quatre ans, sur proposition du département; (93)
 
@@ -658,7 +658,7 @@ Les classes d'accueil et les classes d'insertion scolaire et professionnelle dé
 
 ##### Art. 74G(103) Coordination <a id="art-74g"></a>
 
-1 Une commission d'insertion scolaire et professionnelle est instituée au sein du département. Elle est chargée de coordonner les actions des classes d'accueil, des classes d'insertionscolaire et professionnelle des écoles, des services de l'office pour l'orientation, la formation professionnelleet continue et des institutions subventionnées concernées afin de trouver pour tous les jeunes en âge de formation une solution d'insertion scolaire ou professionnelle adéquate. Elle veille en outre à la collaboration des services, écoles et institutions privées subventionnées avec les entreprises offrant des stages. Elle veille aussi au respect de toutes les normes applicables au corps enseignant. 2 La commission est présidée par la conseillère ou le conseiller d'Etat chargé du département ou son représentant. Un règlement du Conseil d'Etat précise la composition et le fonctionnement de la commission.
+1 Une commission d'insertion scolaire et professionnelle est instituée au sein du département. Elle est chargée de coordonner les actions des classes d'accueil, des classes d'insertion scolaire et professionnelle des écoles, des services de l'office pour l'orientation, la formation professionnelleet continue et des institutions subventionnées concernées afin de trouver pour tous les jeunes en âge de formation une solution d'insertion scolaire ou professionnelle adéquate. Elle veille en outre à la collaboration des services, écoles et institutions privées subventionnées avec les entreprises offrant des stages. Elle veille aussi au respect de toutes les normes applicables au corps enseignant. 2 La commission est présidée par la conseillère ou le conseiller d'Etat chargé du département ou son représentant. Un règlement du Conseil d'Etat précise la composition et le fonctionnement de la commission.
 
 ##### Art. 74H(103) Bilan <a id="art-74h"></a>
 
@@ -705,19 +705,19 @@ Les différentes taxes et le prix de pension sont fixés par le règlement.
 
 1 Le centre de formation professionnelle santé-social (ci-après : centre) dispense la formation scientifique, clinique, technique et pratique, nécessaire à l'exercice des professions de la santé non médicales, et des professions sociales, de niveau tertiaire non HES. 2 De plus, il dispense l'enseignement professionnel, en principe en alternance avec l'institution de pratique, nécessaire à l'obtention des certificats fédéraux de capacité dans les domaines de la santé et du social. 3 En outre, il peut organiser des cours et/ou des stages de perfectionnement professionnel ou en faciliter l'organisation, notamment en collaboration avec les associations professionnelles intéressées.
 
-##### Art. 81(102) Filières de formation <a id="art-81"></a>
+##### Art. 81(105) Filières de formation <a id="art-81"></a>
 
-1 En application de l'article 80, alinéa 1, le centre prépare, en principe en école à plein temps, aux diplômes professionnels de niveau tertiaire non HES correspondant aux filières de formation suivantes :
+En application de l'article 80, alinéa 1, le centre comprend 2 divisions préparant, à plein-temps, aux professions suivantes, énumérées dans l'ordre alphabétique :
 
-- a) filière de formation des ambulancières et ambulanciers;
-- b) filière de formation des assistantes et assistants de médecin;
-- c) filière de formation des cytotechnicienennes et cytotechniciens;
-- d) filière de formation des éducatrices et éducateurs du jeune enfant;
-- e) filière de formation des hygiénistes dentaires;
-- f) filière de formation des laborantines et laborantins médicaux;
-- g) filière de formation des pédicures-podologues.
-
-2 Le règlement fixe l'organisation des filières de formation dans les différentes écoles du centre.
+- a) ambulancières et ambulanciers,
+- b) assistantes et assistants de médecin,
+- c) assistantes et assistants techniques en radiologie médicale,
+- d) diététiciennes et diététiciens,
+- e) éducatrices et éducateurs du jeune enfant,
+- f) hygiénistes dentaires,
+- g) laborantines et laborantins médicaux,
+- h) pédicures-podologues,
+- i) physiothérapeutes.
 
 ##### Art. 82(74) Admission et promotion <a id="art-82"></a>
 
@@ -764,7 +764,7 @@ La formation continue se définit comme l'ensemble des mesures dont peuvent bén
 
 ##### Art. 90(76) Organisation <a id="art-90"></a>
 
-1 Le département organise l'enseignement complémentaire nécessaire. 2 Demeurent réservées les compétences dévolues au département de la solidarité et de l'emploi, en application de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985.
+1 Le département organise l'enseignement complémentaire nécessaire. 2 Demeurent réservées les compétences dévolues au département de la solidarité et de l'emploi, (104) en application de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985.
 
 ##### Art. 91(76) Financement <a id="art-91"></a>
 
@@ -1007,93 +1007,123 @@ Les candidats entrés aux études pédagogiques avant le 1 er septembre 1992 et 
 
 Modifications :
 
-| 1. n.t. : 21, 24, 25, 27, chap. IV du titre II (28-29), 40, 42, 57/1, 59, 61/1, 63/1, 73, 127/1a, 135, 139, 143, 144/1, 147, 148/1, 149, 152/2 | 02.05.1945 10.06.1945 |
-|---|---|
-| 2. n.t. : 81/2 | 06.07.1946 15.08.1946 |
-| 3. n.t. : 49/1 | 09.11.1946 17.12.1946 |
-| 4. n. : chap. I bis du titre I (3bis-3quater) | 18.01.1947 26.02.1947 |
-| 5. a. : 43 | 25.06.1949 04.08.1949 |
-| 6. n.t. : 52-53 | 25.06.1949 04.08.1949 |
-| 7. n.t. : 107-108 | 16.12.1950 24.01.1951 |
-| 8. n. : 88bis; n.t. : 83, 95, 96/2, 117 | 04.04.1952 14.05.1952 |
-| 9. n.t. : 135, 145-147, 152 | 08.10.1955 01.01.1956 |
-| 10. n.t. : 44, 48, 69; | 25.02.1956 05.04.1956 |
-| n. : chap. VIIbis du titre III (72bis-72quinquies) |  |
-| 11.  n. : chap. VIIter du titre III (72sexties-72septies); | 12.01.1957 20.02.1957 |
-| n.t. : 69 phr. 1; |  |
-| a. : 69/e |  |
-| 12. n. : (d. : 44/h44/i) 44/h; n.t. : 44/a | 07.06.1957 19.07.1957 |
-| 13. n.t. : 49 | 29.06.1957 01.09.1957 |
-| 14. n. : 157bis; n.t. : 125/1, 157 | 26.10.1957 06.12.1957 |
-| 15. n. : 165; n.t. : 145-146, 152; a. : 147 | 26.10.1957 01.01.1958 |
-| 16. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1, 162 | 09.12.1957 01.12.1957 |
-| 17. n. : 91bis-91quinquies, 166-167; | 09.12.1957 17.01.1958 |
-| n.t. : 85, 91, 92, 106, 125/3 |  |
-| 18. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1 | 16.05.1958 23.05.1958 |
-| 19. n.t. : 61-62 | 05.07.1958 15.08.1958 |
-| 20. n.t. : 69 | 05.07.1958 15.08.1958 |
-| 21. n.t. : 1, 16, 18-19, 52, 59, 73/3, 122, 130, 155/2; | 15.11.1958 01.04.1959 |
-| a. : 20, 123 |  |
-| Création du RSG |  |
-| 22. n. : 24bis, 27bis-27ter, 124bis; n.t. : 10 | 18.02.1959 01.04.1959 |
-| 23. n. : 168; | 22.05.1959 03.07.1959 |
-| n.t. : 21/2, 29/2-3, 40, 148/1; |  |
-| a. : 42, 148/2, 149 |  |
-| 24. a. : 72, 72quinquies, 72septies | 04.07.1959 14.08.1959 |
-| 25. n. : 169; n.t. : 157/a | 13.11.1959 01.01.1960 |
-| 26. n.t. : 108 | 01.07.1960 12.08.1960 |
-| 27. n. : 72, 72quinquies | 15.07.1960 26.08.1960 |
-| 28. n. : (d. : 11/311/4) 11/3; n.t. : 11/1-2 | 14.01.1961 01.07.1961 |
-| 29. n. : 88ter; n.t. : 83 | 27.01.1961 10.03.1961 |
+1\. n.t. : 21, 24, 25, 27, chap. IV du titre II (28-29), 40, 42, 57/1, 59, 61/1, 63/1, 73, 127/1a, 135, 139, 143, 144/1, 147, 148/1, 149, 152/2 02.05.1945 10.06.1945
+
+2\. n.t. : 81/2 06.07.1946 15.08.1946
+
+3\. n.t. : 49/1 09.11.1946 17.12.1946
+
+4\. n. : chap. I bis du titre I (3bis-3quater) 18.01.1947 26.02.1947
+
+5\. a. : 43 25.06.1949 04.08.1949
+
+6\. n.t. : 52-53 25.06.1949 04.08.1949
+
+7\. n.t. : 107-108 16.12.1950 24.01.1951
+
+8\. n. : 88bis; n.t. : 83, 95, 96/2, 117 04.04.1952 14.05.1952
+
+9\. n.t. : 135, 145-147, 152 08.10.1955 01.01.1956
+
+10\. n.t. : 44, 48, 69; 25.02.1956 05.04.1956 n. : chap. VIIbis du titre III (72bis-72quinquies)
+
+11\.  n. : chap. VIIter du titre III (72sexties-72septies); 12.01.1957 20.02.1957 n.t. : 69 phr. 1; a. : 69/e
+
+07.06.1957 19.07.1957 12. n. : (d. : 44/h 44/i) 44/h; n.t. : 44/a
+
+13\. n.t. : 49 29.06.1957 01.09.1957
+
+14\. n. : 157bis; n.t. : 125/1, 157 26.10.1957 06.12.1957
+
+15\. n. : 165; n.t. : 145-146, 152; a. : 147 26.10.1957 01.01.1958
+
+16\. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1, 162 09.12.1957 01.12.1957
+
+17\. n. : 91bis-91quinquies, 166-167; 09.12.1957 17.01.1958 n.t. : 85, 91, 92, 106, 125/3
+
+18\. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1 16.05.1958 23.05.1958
+
+19\. n.t. : 61-62 05.07.1958 15.08.1958
+
+20\. n.t. : 69 05.07.1958 15.08.1958
+
+21\. n.t. : 1, 16, 18-19, 52, 59, 73/3, 122, 130, 155/2; 15.11.1958 01.04.1959 a. : 20, 123 Création du RSG
+
+22\. n. : 24bis, 27bis-27ter, 124bis; n.t. : 10 18.02.1959 01.04.1959
+
+| 23. n. : 168; |  | 22.05.1959 03.07.1959 |
+|---|---|---|
+| n.t. : 21/2, 29/2-3, 40, 148/1; |  |  |
+| a. : 42, 148/2, 149 |  |  |
+| 24. a. : 72, 72quinquies, 72septies |  | 04.07.1959 14.08.1959 |
+| 25. n. : 169; n.t. : 157/a |  | 13.11.1959 01.01.1960 |
+| 26. n.t. : 108 |  | 01.07.1960 12.08.1960 |
+| 27. n. : 72, 72quinquies |  | 15.07.1960 26.08.1960 14.01.1961 01.07.1961 |
+| 28. n. : (d. : 11/3 | 11/4) 11/3; n.t. : 11/1-2 |  |
+| 29. n. : 88ter; n.t. : 83 |  | 27.01.1961 10.03.1961 |
 | 30. n.t. : 91, 125, 146, 148, 150, 152, 156, 157/a-c, 157/e-f, 166/2; | 20.10.1961 01.05.1961 |
-| a. : 91quinquies; |  |
-| n. : 170; |  |
-| n.t. : 91bis, 145, 151, 157/d, 157/g, 159, 167/2 | 01.09.1961 |
-| 31. a. : 24bis, 27bis (d. : 27ter27bis) | 20.10.1961 01.12.1961 |
-| 32. n.t. : 145 | 08.09.1962 01.01.1963 |
-| 33. n. : 135A; n.t. : 146/1-2, 156-157, 157A | 22.05.1964 01.01.1964 |
-| 34. n. : chap. V A du titre III (66A-66B); | 19.06.1964 31.07.1964 |
-| n.t. : 44 |  |
-| 35. n. : 145A; n.t. : 135/2, 146/3-5 | 20.11.1964 01.01.1964 |
-| 36. n. : (d. : chap. IV du titre Vtitre VI) titre VI, 171; | 12.12.1964 22.01.1965 |
-| n.t. : 81/1e; |  |
-| a. : 86 |  |
+
+a. : 91quinquies; n. : 170; n.t. : 91bis, 145, 151, 157/d, 157/g, 159, 167/2 01.09.1961
+
+20.10.1961 01.12.1961 31. a. : 24bis, 27bis (d. : 27ter 27bis)
+
+32\. n.t. : 145 08.09.1962 01.01.1963
+
+33\. n. : 135A; n.t. : 146/1-2, 156-157, 157A 22.05.1964 01.01.1964
+
+34\. n. : chap. V A du titre III (66A-66B); 19.06.1964 31.07.1964 n.t. : 44
+
+| 35. n. : 145A; n.t. : 135/2, 146/3-5 |  | 20.11.1964 01.01.1964 12.12.1964 22.01.1965 |
+|---|---|---|
+| 36. n. : (d. : chap. IV du titre V | titre VI) titre VI, 171; |  |
+| n.t. : 81/1e; |  |  |
+| a. : 86 |  |  |
 | 37. n. : 118A, notes (95, 100-101, 109, | 26.06.1965 15.10.1964 |
-| 111-112, 119); |  |
-| n.t. : 96-99, 110, 118 |  |
-| 38. n.t. : 91/1, 125, 145, 145A, 146/1-4, 148, 151/1, 157, 165, 166/2 | 25.02.1966 01.01.1966 |
-| 39. n. : titre IV A (119A-119S); | 13.09.1966 01.09.1967 |
-| a. : 50, 52-56, 107-108, 117 phr. 3 |  |
-| 40. n. : notes (102-105, 113-115, 117, 120-122, 124, 124bis, 125-126, 128-132), 109A, 172-175; | 28.06.1968 01.09.1968 |
-| n.t. : section 1 du chap. II du titre IV (83-93), section 2 du chap. II du titre IV (94, 94A-94I), 106, 116, 127/1d; |  |
-| a. : 95/2 (d. : 95/395/2), 112 |  |
-| 41. n. : chap. II A du titre I, 8A; a. : 51 | 20.12.1968 01.09.1968 |
-| 42. n. : 63/2b-d; | 15.03.1969 20.05.1969 |
-| n.t. : 11/3-4, 13/2, 44/g, 44/i-k, 48/d-e, 49, 58/1, 60/2, 62/1, 64, 67, chap. VII du titre III, 69, 70/1, 72/1-2, 72A, chap. VIIB du titre III, 72E, 73/1, 73/3, 74, |  |
-| 119C/1a 4°-5°, 119K/1a 3°, 119K/1b 2°; |  |
-| a. : 66 (d. : 66A-66B66-66A) |  |
-| 43. n.t. : notes (9-10, 12, 45-47, 57-62, 64-65, 66A, 68, 71, 72B-72D, 73/1-3, 74, 75-79) | 18.04.1969 21.05.1969 |
-| 44. n. : 98A; n.t. : 96/1-3, 98 | 27.09.1969 04.10.1969 |
-| 45. n.t. : 94/1, 94A, 94B/1, 94C/1-2, 125, 145, 146/1-4, 148, 151/1, 157, 165 | 30.01.1970 01.01.1970 |
-| 46. n.t. : 119R (note), 119R/1-2; | 29.05.1970 21.06.1971 |
-| a. : 119Q, 119R/3, 119S |  |
-| 47. n. : notes (16-19), 20, 20A | 12.03.1971 24.04.1971 |
-| 48. n.t. : 145, 145A, 146, 148, 151/1, 157 | 04.06.1971 01.01.1971 |
-| 49. n. : 14A, 15A; n.t. : 14, 15 | 18.06.1971 31.07.1971 |
-| 50. n. : 119C/6; | 08.09.1972 01.09.1972 |
-| n.t. : 119C/2e, 119F/1; |  |
-| a. : 119G/2-3 |  |
-| 51. a. : titre IV A (119A-119P, 119R/1-2) | 25.05.1973 01.09.1973 |
-| 52. a. : titre IV (80-119), 125 in fine, 127/1d, 166-167, 169, 171-175 | 26.05.1973 01.10.1973 |
-| 53. n. : 69A, 71A, 73A-73C, 74A-74B, 79A; | 05.10.1973 01.11.1973 |
-| n.t. : 21-23, 27, titre III, chap. 1 du titre III (44-51), chap. II du titre III (52-55), chap. III du titre III (56-59), chap. IV du titre III (60-62), chap. V du titre III (63-66), chap. VI du titre |  |
-| III (67-68), chap. VII du titre III (69, 70-71, 72), chap. VIII du titre III, 73, chap. IX du titre III, 74, chap. X du titre III (75-79), 127/1a, 135/1b, 143/1; |  |
-| a. : chap. IV du titre II (28-29), 160, 168; |  |
-| d.t. : 176 |  |
-| 54. n.t. : 152/d, 161/1; a. : 125 | 21.12.1973 01.01.1974 |
-| 55. n. : 160; | 25.10.1974 01.01.1974 |
-| n.t. : section 4 du chap. II du titre V (145-152), 157, 165 phr. 1 |  |
+
+111-112, 119); n.t. : 96-99, 110, 118
+
+38\. n.t. : 91/1, 125, 145, 145A, 146/1-4, 148, 151/1, 157, 165, 166/2 25.02.1966 01.01.1966
+
+39\. n. : titre IV A (119A-119S); 13.09.1966 01.09.1967 a. : 50, 52-56, 107-108, 117 phr. 3
+
+40\. n. : notes (102-105, 113-115, 117, 120-122, 124, 124bis, 125-126, 128-132), 109A, 172-175; 28.06.1968 01.09.1968 n.t. : section 1 du chap. II du titre IV (83-93), section 2 du chap. II du titre IV (94, 94A-94I), 106, 116, 127/1d;
+
+a. : 95/2 (d. : 95/3 95/2), 112
+
+41\. n. : chap. II A du titre I, 8A; a. : 51 20.12.1968 01.09.1968
+
+42\. n. : 63/2b-d; 15.03.1969 20.05.1969 n.t. : 11/3-4, 13/2, 44/g, 44/i-k, 48/d-e, 49, 58/1, 60/2, 62/1, 64, 67, chap. VII du titre III, 69, 70/1, 72/1-2, 72A, chap. VIIB du titre III, 72E, 73/1, 73/3, 74, 119C/1a 4°-5°, 119K/1a 3°, 119K/1b 2°;
+
+a. : 66 (d. : 66A-66B 66-66A)
+
+43\. n.t. : notes (9-10, 12, 45-47, 57-62, 64-65, 66A, 68, 71, 72B-72D, 73/1-3, 74, 75-79) 18.04.1969 21.05.1969
+
+44\. n. : 98A; n.t. : 96/1-3, 98 27.09.1969 04.10.1969
+
+45\. n.t. : 94/1, 94A, 94B/1, 94C/1-2, 125, 145, 146/1-4, 148, 151/1, 157, 165 30.01.1970 01.01.1970
+
+46\. n.t. : 119R (note), 119R/1-2; 29.05.1970 21.06.1971 a. : 119Q, 119R/3, 119S
+
+47\. n. : notes (16-19), 20, 20A 12.03.1971 24.04.1971
+
+48\. n.t. : 145, 145A, 146, 148, 151/1, 157 04.06.1971 01.01.1971
+
+49\. n. : 14A, 15A; n.t. : 14, 15 18.06.1971 31.07.1971
+
+50\. n. : 119C/6; 08.09.1972 01.09.1972 n.t. : 119C/2e, 119F/1; a. : 119G/2-3
+
+51\. a. : titre IV A (119A-119P, 119R/1-2) 25.05.1973 01.09.1973
+
+52\. a. : titre IV (80-119), 125 in fine, 127/1d, 166-167, 169, 171-175 26.05.1973 01.10.1973
+
+53\. n. : 69A, 71A, 73A-73C, 74A-74B, 79A; 05.10.1973 01.11.1973 n.t. : 21-23, 27, titre III, chap. 1 du titre III (44-51), chap. II du titre III (52-55), chap. III du titre III (56-59), chap. IV du titre III (60-62), chap. V du titre III (63-66), chap. VI du titre III (67-68), chap. VII du titre III (69, 70-71, 72), chap. VIII du titre III, 73, chap. IX du titre III, 74, chap. X du titre III (75-79), 127/1a, 135/1b, 143/1; a. : chap. IV du titre II (28-29), 160, 168; d.t. : 176
+
+54\. n.t. : 152/d, 161/1; a. : 125 21.12.1973 01.01.1974
+
+55\. n. : 160; 25.10.1974 01.01.1974 n.t. : section 4 du chap. II du titre V (145-152), 157, 165 phr. 1
+
 | 56. a. : section 4 du chap. II du titre V (145-152), 157, 157A, 158-160, 165, 170 | 27.06.1975 01.07.1975 |
+|---|---|
 | 57. n. : 156/h; n.t. : 156/g | 19.03.1976 01.05.1976 |
 | 58. n.t. : 161/1 | 23.06.1977 01.01.1977 |
 | 59. n.t. : notes (1-3, 3bis, 3ter, 3quater, 7-8), 4, 5-6 | 23.06.1977 06.08.1977 |
@@ -1102,81 +1132,69 @@ Modifications :
 | 62. n.t. : 27A | 26.04.1979 03.07.1979 |
 | 63. a. : 176 | 14.09.1979 27.10.1979 |
 | 64. n.t. : 135A | 07.05.1981 20.06.1981 |
-| 65. n.t. : 27A | 10.05.1981 30.05.1981 |
-| 66. n. : (d. : 44/b 6°-8°44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G), | 14.05.1982 31.03.1982 |
-
-(d. : 76/276/3) 76/2; n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 73, 73A, 74/1, chap. X du titre III, 75, 76/1, 78/1
-
-67\. n. : 71B; n.t. : 66, 74B 21.06.1985 01.09.1985
-
-68\. n.t. : 131/4 12.09.1985 01.01.1986
-
-69\. n.t. : 51 19.09.1986 15.11.1986
-
-70\. n. : 4A-4C 16.10.1986 13.12.1986
-
-71\. n. : 6A; a. : 45/1d, 136 18.06.1987 15.08.1987
-
-72\. n.t. : 3A/1, 3B, 3C/3 18.06.1987 15.08.1987
-
-73\. n.t. : 20A/2h 18.06.1987 15.08.1987
-
-74\. n. : 44/b 10°, 49/1j, chap. XI du titre III (80-87), 156/i-j; 15.10.1987 12.12.1987 n.t. : 45/1 phr. 1
-
-75\. n. : 2A; n.t. : 3B/2 12.11.1987 09.01.1988
-
-76\. n. : titre IV, chap. I du titre IV (88-91); 22.01.1988 19.03.1988 a. : 16
-
-77\. n.t. : chap. IV du titre III, 60-62 18.02.1988 16.04.1988
-
-78\. n. : 16 05.10.1989 02.12.1989
-
-79\. n.t. : dénomination du département (19, 76/1 phr. 1, 76/2) 25.01.1990 24.03.1990
-
-80\. n.t. : 51/3 18.12.1992 01.09.1992
-
-81\. n.t. : 131 25.03.1994 02.06.1994
-
-82\. n. : chap. IV du titre II, 28-29; 25.03.1994 01.09.1994 n.t. : 30-33; a. : chap. V du titre II
-
-83\. n.t. : dénomination du département (20A/2e, 19, 76/1-2) 28.04.1994 25.06.1994
-
-84\. n. : 165; n.t. : 134 16.06.1994 06.08.1994
-
-85\. n. : 134A; 14.12.1995 10.02.1996 n.t. : section 1 du chap. II du titre V, 134, 135, 135A; a. : 133
-
-86\. n. : 74C; 01.03.1996 26.08.1996 n.t. : 44/b 6°, 49, chap. IX du titre III, 74, 74A-74B; a. : 44/b 7°, chap. VIIA du titre III (72A-72G)
-
-87\. n. : 73D, 78A; 19.03.1998 16.05.1998 n.t. : 44/b 9°, 69, 69A, 70-71, 72, 73, 73A-73C, chap. X du titre III, 75-78, 155/2 phr.3; a. : 71A/2, 71B
-
-88\. n.t. : 54 26.06.1998 22.08.1998
-
-89\. n. : chap. VI du titre I, 20B-20E, 32/4; 11.06.1999 01.01.2000 n.t. : 30/1, 30/3, 131/1
-
-90\. n.t. : 11/3 13.04.2000 10.06.2000
-
-91\. n.t. : section 1 du chap. III du titre V, 13.04.2000 10.06.2000 153-154
-
-92\. n. : 129A, 130A, 131/5; 27.10.2000 21.12.2000 n.t. : 130, 131/1 phr. 1; a. : 120/3-5
-
-93\. n. : (d. : 4/c-e4/d-f) 4/c, 7A, 7B, 44A-44B, 49A; 23.03.2001 19.05.2001 n.t. : 4/e, titre III, 44, 45, 46/1, 49, 56, 57, 60, 62, chap. VI du titre III, 67, 68, 73/1a, 73/2, 73B/1, 73D phr. 1, 73D/a; a. : 58-59, 61
-
-94\. n. : chap. VIA, 20F 05.04.2001 02.06.2001
-
-95\. n. : chap. IXA du titre III, 74D-74H 16.02.2001 27.08.2001
-
-96\. n.t. : 80/1-2, 81 11.05.2001 01.09.2001
-
-97\. n. : 120A 05.10.2001 01.03.2002
-
-98\. n. : (d. : 122/3122/4) 122/3, 123, 126A, 131/6-7; 13.12.2002 01.01.2003 n.t. : 122/1-2; a. : 126
-
-99\. n. : (d. : 127/3-4127/4-5) 127/3 13.12.2002 01.01.2003
-
-100\. n. : (d. : 16/6-1016/7-11) 16/6; 26.06.2003 01.08.2004 n.t. : 16/4-5, 16/7, 16/9
-
-101\. n. : 16A 12.03.2004 15.05.2004
-
-102\. n.t. : 7, 44A/b 9°, 44B, 49/1b 8°, 49A, 71, 73C, chap. XI, 80-81, 84/2, 86/4b, 154/5; 11.06.2004 24.08.2004 a. : 44A/b 10°, 49/1b 9°
-
-103\. n.t. : 44A/b, 50/2c, chap. IXA du titre III, 74D, 74F-H 19.11.2004 20.05.2005
+| 65. n.t. : 27A | 10.05.1981 30.05.1981 14.05.1982 31.03.1982 |
+| 66. n. : (d. : 44/b 6°-8° 44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G), |  |
+| (d. : 76/2 76/3) 76/2; |  |
+| n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 73, 73A, 74/1, chap. X du titre III, 75, 76/1, 78/1 |  |
+| 67. n. : 71B; n.t. : 66, 74B | 21.06.1985 01.09.1985 |
+| 68. n.t. : 131/4 | 12.09.1985 01.01.1986 |
+| 69. n.t. : 51 | 19.09.1986 15.11.1986 |
+| 70. n. : 4A-4C | 16.10.1986 13.12.1986 |
+| 71. n. : 6A; a. : 45/1d, 136 | 18.06.1987 15.08.1987 |
+| 72. n.t. : 3A/1, 3B, 3C/3 | 18.06.1987 15.08.1987 |
+| 73. n.t. : 20A/2h | 18.06.1987 15.08.1987 |
+| 74. n. : 44/b 10°, 49/1j, chap. XI du titre III (80-87), 156/i-j; | 15.10.1987 12.12.1987 |
+| n.t. : 45/1 phr. 1 |  |
+| 75. n. : 2A; n.t. : 3B/2 | 12.11.1987 09.01.1988 |
+| 76. n. : titre IV, chap. I du titre IV (88-91); | 22.01.1988 19.03.1988 |
+| a. : 16 |  |
+| 77. n.t. : chap. IV du titre III, 60-62 | 18.02.1988 16.04.1988 |
+| 78. n. : 16 | 05.10.1989 02.12.1989 |
+| 79. n.t. : dénomination du département (19, 76/1 phr. 1, 76/2) | 25.01.1990 24.03.1990 |
+| 80. n.t. : 51/3 | 18.12.1992 01.09.1992 |
+| 81. n.t. : 131 | 25.03.1994 02.06.1994 |
+| 82. n. : chap. IV du titre II, 28-29; | 25.03.1994 01.09.1994 |
+| n.t. : 30-33; |  |
+| a. : chap. V du titre II |  |
+| 83. n.t. : dénomination du département (20A/2e, 19, 76/1-2) | 28.04.1994 25.06.1994 |
+| 84. n. : 165; n.t. : 134 | 16.06.1994 06.08.1994 |
+| 85. n. : 134A; | 14.12.1995 10.02.1996 |
+| n.t. : section 1 du chap. II du titre V, |  |
+| 134, 135, 135A; |  |
+| a. : 133 |  |
+| 86. n. : 74C; | 01.03.1996 26.08.1996 |
+| n.t. : 44/b 6°, 49, chap. IX du titre III, 74, 74A-74B; |  |
+| a. : 44/b 7°, chap. VIIA du titre III (72A-72G) |  |
+| 87. n. : 73D, 78A; | 19.03.1998 16.05.1998 |
+| n.t. : 44/b 9°, 69, 69A, 70-71, 72, 73, |  |
+| 73A-73C, chap. X du titre III, 75-78, |  |
+| 155/2 phr.3; |  |
+| a. : 71A/2, 71B |  |
+| 88. n.t. : 54 | 26.06.1998 22.08.1998 |
+| 89. n. : chap. VI du titre I, 20B-20E, 32/4; | 11.06.1999 01.01.2000 |
+| n.t. : 30/1, 30/3, 131/1 |  |
+| 90. n.t. : 11/3 | 13.04.2000 10.06.2000 |
+| 91. n.t. : section 1 du chap. III du titre V, | 13.04.2000 10.06.2000 |
+| 153-154 |  |
+| 92. n. : 129A, 130A, 131/5; | 27.10.2000 21.12.2000 |
+| n.t. : 130, 131/1 phr. 1; |  |
+| a. : 120/3-5 | 23.03.2001 19.05.2001 |
+| 93. n. : (d. : 4/c-e 4/d-f) 4/c, 7A, 7B, 44A-44B, 49A; |  |
+| n.t. : 4/e, titre III, 44, 45, 46/1, 49, 56, 57, 60, 62, chap. VI du titre III, 67, 68, 73/1a, 73/2, 73B/1, 73D phr. 1, 73D/a; |  |
+| a. : 58-59, 61 |  |
+| 94. n. : chap. VIA, 20F | 05.04.2001 02.06.2001 |
+| 95. n. : chap. IXA du titre III, 74D-74H | 16.02.2001 27.08.2001 |
+| 96. n.t. : 80/1-2, 81 | 11.05.2001 01.09.2001 |
+| 97. n. : 120A | 05.10.2001 01.03.2002 13.12.2002 01.01.2003 |
+| 98. n. : (d. : 122/3 122/4) 122/3, 123, 126A, 131/6-7; |  |
+| n.t. : 122/1-2; |  |
+| a. : 126 | 13.12.2002 01.01.2003 |
+| 99. n. : (d. : 127/3-4 127/4-5) 127/3 | 26.06.2003 01.08.2004 |
+| 100. n. : (d. : 16/6-10 16/7-11) 16/6; |  |
+| n.t. : 16/4-5, 16/7, 16/9 |  |
+| 101. n. : 16A | 12.03.2004 15.05.2004 |
+| 102. n.t. : 7, 44A/b 9°, 44B, 49/1b 8°, 49A, 71, 73C, chap. XI, 80-81, 84/2, 86/4b, 154/5; | 11.06.2004 24.08.2004 |
+| a. : 44A/b 10°, 49/1b 9° |  |
+| 103. n.t. : 44A/b, 50/2c, chap. IXA du titre III, 74D, 74F-H | 19.11.2004 20.05.2005 |
+| 104. n.t. : rectification selon 7C/1, B 2 05 (19, 20A, 90) | 28.02.2006 28.02.2006 |
+| 105. n.t. : 81 | 07.04.2006 01.09.2006 |
