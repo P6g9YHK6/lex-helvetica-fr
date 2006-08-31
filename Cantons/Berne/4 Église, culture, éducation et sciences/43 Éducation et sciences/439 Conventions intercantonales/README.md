@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
+![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
 
 ## Domaines
 
@@ -55,6 +55,7 @@
 | [439.33](439.33%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à la convention intercantonale du 27 septembre 2001 relative à la production de l'information sur les études et les professions |  | 2003-04-01 | 2003-04-01 |
 | [439.34](439.34%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20la%20conclusion%20de%20l%27accord%20entre%20le%20canton%20de%20Berne%E2%80%A6%20%28HfH%29.md) | Arrêté du Grand Conseil concernant la conclusion de l'accord entre le canton de Berne et l'«Interkantonale Hochschule für Heilpädagogik» de Zurich (HfH) |  | 2004-09-01 | 2004-09-01 |
 | [439.35](439.35%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20convention%20relative%20%C3%A0%20la%20mobilit%C3%A9%20des%20%C3%A9l%C3%A8ves%20des%20r%C3%A9gions%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant la convention relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland |  | 2004-08-01 | 2004-08-01 |
+| [439.36](439.36%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Facult%C3%A9%E2%80%A6.md) | Arrêté du Grand Conseil concernant l’adhésion à la Convention intercantonale relative à la Faculté Vetsuisse des Universités de Berne et de Zurich |  | 2006-09-01 | 2006-09-01 |
 | [439.37](439.37%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28HETSR%29.md) | Arrêté du Grand Conseil concernant l’adhésion à la Convention intercantonale relative à la Haute Ecole de Théâtre de Suisse Romande (HETSR) |  | 2006-09-01 | 2006-09-01 |
 | [439.50](439.50%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%E2%80%99Accord%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%E2%80%A6%20%28CCIJ%29.md) | Arrêté du Conseil-exécutif concernant l’Accord entre le canton de Berne et la République et Canton du Jura instituant la Commission culturelle interjurassienne (CCIJ) |  | 2005-12-14 | 2005-12-14 |
 | [439.53](439.53%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27introduction%E2%80%A6%20%28ADEL%29.md) | Arrêté du Grand Conseil concernant l'adhésion à l'accord intercantonal sur l'introduction de l'enseignement du français à partir de la 3e et de l'anglais à partir de la 5e année scolaire ainsi que le développement commun de l'enseignement des langues étrangères (ADEL) |  | 2006-08-01 | 2006-08-01 |
