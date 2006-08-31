@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2005-01-01"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -57,7 +57,7 @@ Afin d'assurer à toutes les personnes âgées des conditions d'accueil de quali
 
 1 Dans l'accomplissement de ses tâches, le Conseil d'Etat est assisté par une commission cantonale des établissements médico-sociaux (ci-après : la commission). 2 La commission se compose de 16 membres, soit :
 
-- a) 2 représentants de l'administration cantonale (département de l'économie et de la santé et département des constructions et des technologies de l'information);
+- a) 2 représentants de l'administration cantonale (département de l'économie et de la santé et département des constructions et des technologies de l'information); (8)
 - b) 3 représentants de la Fédération genevoise des établissements médico-sociaux;
 - c) 3 représentants du personnel employé par les établissements médico-sociaux, élus en appliquant par analogie les dispositions relatives à l'élection des représentants du personnel au conseil d'administration des Hôpitaux universitaires de Genève;
 - d) 2 représentants des associations réunissant des personnes âgées ou leurs familles;
@@ -65,7 +65,7 @@ Afin d'assurer à toutes les personnes âgées des conditions d'accueil de quali
 - f) 1 représentant de la Fédération des services privés d'aide et de soins à domicile de Genève;
 - g) 1 représentant du comité de direction des Hôpitaux universitaires de Genève;
 - h) 1 représentant de la Fédération genevoise des assureurs-maladie;
-- i) 2 représentants des services sociaux, privés et publics, s'occupant de personnes âgées. 3 La commission est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé (ci-après : le département) ou son représentant. 4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature. 5 La commission élit un bureau, chargé des affaires courantes, formé, outre le président, d'un vice-président, d'un secrétaire et d'un membre. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts avec voix consultative. 6 Le secrétariat de la commission est assuré par le département.
+- i) 2 représentants des services sociaux, privés et publics, s'occupant de personnes âgées. 3 La commission est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé (8) (ci-après : le département) ou son représentant. 4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature. 5 La commission élit un bureau, chargé des affaires courantes, formé, outre le président, d'un vice-président, d'un secrétaire et d'un membre. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts avec voix consultative. 6 Le secrétariat de la commission est assuré par le département.
 
 ### Art. 7 Compétences <a id="art-7"></a>
 
@@ -79,15 +79,14 @@ La commission :
 
 ## Chapitre II Autorisation d'exploitation
 
-### Art. 8 Principe <a id="art-8"></a>
+### Art. 8(9) Principe <a id="art-8"></a>
 
-Tout établissement médico-social soumis à la présente loi doit être au bénéfice d'une autorisation d'exploitation.
+Tout établissement médico-social soumis à la présente loi doit être au bénéfice d'une autorisation d'exploitation et ce, conformément à l'article 101 de la loi sur la santé, du 7 avril 2006.
 
 ### Art. 9 Conditions <a id="art-9"></a>
 
-L'autorisation d'exploitation est délivrée au requérant qui, en conformité avec la planification sanitaire cantonale :
+L'autorisation d'exploitation est délivrée au requérant qui réunit les conditions énoncées à l'article 101 de la loi sur la santé, du 7 avril 2006, et qui, en conformité avec la planification sanitaire cantonale :(9) a) met à disposition des locaux appropriés, répondant aux conditions légales d'hygiène, de salubrité et de sécurité, permettant aussi bien de vivre dans la tranquillité que de participer à une vie communautaire;
 
-- a) met à disposition des locaux appropriés, répondant aux conditions légales d'hygiène, de salubrité et de sécurité, permettant aussi bien de vivre dans la tranquillité que de participer à une vie communautaire;
 - b) applique le contrat-type d'accueil des pensionnaires fixé selon les principes définis par la commission et approuvé par le département;
 - c) fournit une alimentation, saine et variée, et des prestations hôtelières correspondant à l'état de santé des pensionnaires;
 - d) offre aux pensionnaires, selon les nécessités, une surveillance, des soins et une aide aux actes de la vie quotidienne, comprenant un appui administratif, notamment pour l'obtention de toutes les prestations sociales auxquelles ils peuvent prétendre;
@@ -293,7 +292,7 @@ Dans le cadre de l'application de la présente loi, demeurent réservées :
 
 - a) la subvention n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée;
 - b) la maison d'accueil ou l'immeuble locatif avec encadrement médico-social change de destination ou cesse son activité;
-- c) la subvention a été obtenue sur la base d'allégations inexactes. 2 Les salaires dont le niveau excède de plus de 10% ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont réduits pour ne pas dépasser ce 10% et bloqués jusqu'à ce que les salaires de la fonction publique aient atteint ce niveau. Ensuite, ils suivent l'évolution des salaires accordés dans la fonction publique pour des fonctions similaires. 3 Les salaires dont le niveau excède de 10% ou moins ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont bloqués jusqu'à ce que les salaires de la fonction publique aient atteint ce niveau. Ensuite, ils suivent l'évolution des salaires accordés dans la fonction publique pour des fonctions similaires.
+- c) la subvention a été obtenue sur la base d'allégations inexactes. Modification du 27 juin 2003 2 Les salaires dont le niveau excède de plus de 10% ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont réduits pour ne pas dépasser ce 10% et bloqués jusqu'à ce que les salaires de la fonction publique aient atteint ce niveau. Ensuite, ils suivent l'évolution des salaires accordés dans la fonction publique pour des fonctions similaires. 3 Les salaires dont le niveau excède de 10% ou moins ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont bloqués jusqu'à ce que les salaires de la fonction publique aient atteint ce niveau. Ensuite, ils suivent l'évolution des salaires accordés dans la fonction publique pour des fonctions similaires.
 
 ### Art. 37 Autorisation d'exploitation <a id="art-37"></a>
 
@@ -334,3 +333,5 @@ n.t. : 14/2, 20/1a, chap. VII, 38 (note), 40; a. : 41
 | 6. n.t. : 19, 22 | 27.06.2003 | 23.08.2003 |
 |---|---|---|
 | 7. n.t. : 39 | 17.12.2004 | 01.01.2005 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (6) | 28.02.2006 | 28.02.2006 |
+| 9. n.t. : 8, 9 phr. 1 | 07.04.2006 | 01.09.2006 |

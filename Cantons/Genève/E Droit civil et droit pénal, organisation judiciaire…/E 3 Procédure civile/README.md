@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 3 05](E%203%2005%20Loi%20de%20proc%C3%A9dure%20civile%20%28LPC%29.md) | Loi de procédure civile | LPC | 2005-01-01 | 2005-01-01 |
+| [E 3 05](E%203%2005%20Loi%20de%20proc%C3%A9dure%20civile%20%28LPC%29.md) | Loi de procédure civile | LPC | 2005-01-01 | 2006-09-01 |
 | [E 3 05.10](E%203%2005.10%20R%C3%A8glement%20fixant%20le%20tarif%20des%20greffes%20en%20mati%C3%A8re%20civile%20%28RTGMC%29.md) | Règlement fixant le tarif des greffes en matière civile | RTGMC | 2005-07-01 | 2005-07-01 |
 | [E 3 05.17](E%203%2005.17%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20d%E2%80%99objets%20provenant%20d%E2%80%99%C3%A9vacuation%20%28RSOE%29.md) | Règlement relatif à la surveillance d’objets provenant d’évacuation | RSOE | 1994-01-01 | 2006-02-28 |
 | [E 3 10](E%203%2010%20Loi%20sur%20le%20Tribunal%20des%20prud%E2%80%99hommes%20%28LTPH%29.md) | Loi sur le Tribunal des prud’hommes | LTPH | 2005-01-01 | 2006-03-01 |

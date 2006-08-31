@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2005-11-22"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -376,7 +376,7 @@ Le Mémorial contient notamment :
 
 ### Art. 45B(26) Politique d'information du Grand Conseil <a id="art-45b"></a>
 
-1 Le Grand Conseil mène une politique active d'information relative à ses travaux et à ses décisions à l'égard de la population et de la presse. 2 A cette fin, - le bureau du Grand Conseil peut informer la presse des objets mis en discussion; - le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population; - le Grand Conseil peut recourir aux services de professionnels de la communication.
+1 Le Grand Conseil mène une politique active d'information relative à ses travaux et à ses décisions à l'égard de la population et de la presse. 2 A cette fin, – le bureau du Grand Conseil peut informer la presse des objets mis en discussion; – le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population; – le Grand Conseil peut recourir aux services de professionnels de la communication.
 
 ## Chapitre XII Indemnités
 
@@ -646,7 +646,7 @@ L'exclusion peut en outre être prononcée par le bureau pour une ou plusieurs s
 - 2. Personnes excusées
 - 3. Procès-verbal des précédentes séances
 - 4. Discussion et approbation de l'ordre du jour
-- 5. Démission et prestation de serment - de députés; - de conseillers d'Etat; - de magistrats ou d'autres personnes.
+- 5. Démission et prestation de serment – de députés; – de conseillers d'Etat; – de magistrats ou d'autres personnes.
 - 6. Déclarations du Conseil d'Etat
 - 7. Communications de la Présidence
 - 8. Correspondance
@@ -666,14 +666,14 @@ L'exclusion peut en outre être prononcée par le bureau pour une ou plusieurs s
 - 14. Interpellations urgentes
 - 15. Réponses du Conseil d'Etat aux interpellations urgentes
 - 16. Projets de lois portant sur des aliénations de biens immobiliers par la Fondation de valorisation des actifs de la Banque cantonale de Genève et rapports de commission sur ces projets de lois.(47)
-- b) objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département : (19) 1. Initiatives : - initiatives, - rapports de commissions sur les initiatives;
-- 2. Projets de lois : - projets de lois, - rapports de commissions sur les projets de lois;
-- 3. Motions : - motions, - rapports de commissions sur les motions, - rapports du Conseil d'Etat sur les motions;
-- 4. Résolutions : - résolutions, - rapports de commissions sur les résolutions;
-- 5. Pétitions : - rapports de la commission des pétitions, - rapports du Conseil d'Etat sur les pétitions;
-- 6. Rapports divers : - rapports divers, - rapports du Conseil d'Etat sur les divers objets;
-- 7. Interpellations : - réponses du Conseil d'Etat aux interpellations en suspens, - développement des interpellations, - répliques de députés à la suite de réponses écrites du Conseil d'Etat aux interpellations;
-- 8. Demande de réexamen en matière de naturalisation : - rapport à huis clos de la commission chargée d'examiner les demandes de réexamen en matière de naturalisation. (14) 2 Le bureau du Grand Conseil fixe l'ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance de procédure accélérée 3 Le bureau peut convoquer une séance de procédure accélérée, en principe le deuxième jour de la session à 14 heures. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(57)
+- b) objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département : (19) 1. Initiatives : – initiatives, – rapports de commissions sur les initiatives;
+- 2. Projets de lois : – projets de lois, – rapports de commissions sur les projets de lois;
+- 3. Motions : – motions, – rapports de commissions sur les motions, – rapports du Conseil d'Etat sur les motions;
+- 4. Résolutions : – résolutions, – rapports de commissions sur les résolutions;
+- 5. Pétitions : – rapports de la commission des pétitions, – rapports du Conseil d'Etat sur les pétitions;
+- 6. Rapports divers : – rapports divers, – rapports du Conseil d'Etat sur les divers objets;
+- 7. Interpellations : – réponses du Conseil d'Etat aux interpellations en suspens, – développement des interpellations, – répliques de députés à la suite de réponses écrites du Conseil d'Etat aux interpellations;
+- 8. Demande de réexamen en matière de naturalisation : – rapport à huis clos de la commission chargée d'examiner les demandes de réexamen en matière de naturalisation. (14) 2 Le bureau du Grand Conseil fixe l'ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance de procédure accélérée 3 Le bureau peut convoquer une séance de procédure accélérée, en principe le deuxième jour de la session à 14 heures. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(57)
 
 ### Art. 96 Publication dans la Feuille d'avis officielle <a id="art-96"></a>
 
@@ -1316,7 +1316,7 @@ Lors de la dissolution d'une commission, son président doit remettre au sautier
 
 ### Art. 200A(9) Composition et attributions <a id="art-200a"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission de la santé composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la santé publique en général, y inclus l'activité des établissements publics médicaux, au sens de la loi sur les établissements publics médicaux, du 19 septembre 1980, et la police sanitaire selon les dispositions de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001, ainsi que les questions relevant de la protection des consommateurs et de l'écotoxicologie.(41)
+1 Dès le début de la législature, le Grand Conseil nomme une commission de la santé composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la santé publique en général, y inclus l'activité des établissements publics médicaux, au sens de la loi sur les établissements publics médicaux, du 19 septembre 1980, et la police sanitaire selon les dispositions de la loi sur la santé, du 7 avril 2006, ainsi que les questions relevant de la protection des consommateurs et de l'écotoxicologie.(62)
 
 ## Section 3B(9) Commission des affaires sociales
 
@@ -1631,7 +1631,7 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 Modifications :
 
-1\. n. : (d. : 205/9205/10) 205/9 18.02.1988 16.04.1988
+18.02.1988 16.04.1988 1. n. : (d. : 205/9 205/10) 205/9
 
 2\. n. : 11/3; n.t. : 11 (note) 24.02.1989 22.04.1989
 
@@ -1667,7 +1667,13 @@ Modifications :
 
 18\. n.: 179/4 25.06.1993 04.11.1993
 
-19\. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4109/2-5) 109/1, 03.12.1993 29.01.1994 chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158- 159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1; a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8203/6-7), 205/3 (d. : 205/4-10205/3-9), section 8 du chap. II du titre IV, 213-215
+03.12.1993 29.01.1994 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158- 159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2,
+
+(a. : 205/3, d. : 205/4-10 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1; a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149,
+
+203/6 (d. : 203/7-8 203/6-7),
+
+205/3 (d. : 205/4-10 205/3-9), section 8 du chap. II du titre IV, 213-215
 
 20\. a.: 173/2i 18.11.1994 01.01.1995
 
@@ -1685,7 +1691,9 @@ Modifications :
 
 27\. n.t. : 223/2 23.04.1998 27.06.1998
 
-28\. n. : 190/3-4, section 20 du chap. II du titre IV, 230C; 14.05.1998 11.07.1998 n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A; a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4222/3), 230B/3
+28\. n. : 190/3-4, section 20 du chap. II du titre IV, 230C; 14.05.1998 11.07.1998 n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A;
+
+a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B/3
 
 29\. n.t. : 29A/2b, 29A/5 05.11.1998 31.12.1998
 
@@ -1721,9 +1729,9 @@ Modifications :
 
 45\. n. : 201A/7-11 04.10.2001 01.12.2001
 
-46\. n. : (d. : 2/p-q2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6; 05.10.2001 01.03.2002 n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1
+05.10.2001 01.03.2002 46. n. : (d. : 2/p-q 2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6; n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1
 
-47\. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 162D/2, 186/2c; 29.11.2001 26.01.2002 n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phrase 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3; a. : 76, 131
+47\. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 162D/2, 186/2c; 29.11.2001 26.01.2002 n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3; a. : 76, 131
 
 48\. n.t. : 189/5-6, 195/1 26.04.2002 01.03.2002
 
@@ -1735,20 +1743,22 @@ Modifications :
 
 52\. n.t. : 143 phr. 1, 147 (note); a. : 147A 02.05.2003 20.09.2003
 
-53\. a. : 201/2b (d. : 201/2c-d201/2b-c), 201A/5c (d. : 201A/5d201A/5c) 01.10.2003 01.01.2004
+01.10.2003 01.01.2004
 
-54\. n. : 126 (note), 126/2-4; a. : 130 23.10.2003 15.01.2004
+| 53. a. : 201/2b (d. : 201/2c-d | 201/2b-c), 201A/5c (d. : 201A/5d | 201A/5c) |
+|---|---|---|
+| 54. n. : 126 (note), 126/2-4; a. : 130 | 23.10.2003 15.01.2004 |
+| 55. n.t. : 162A-162B, 162D-162E; a. : 162C | 24.10.2003 30.12.2003 |
+| 56. n. : 189A | 24.10.2003 30.12.2003 |
 
-55\. n.t. : 162A-162B, 162D-162E; a. : 162C 24.10.2003 30.12.2003
-
-56\. n. : 189A 24.10.2003 30.12.2003
-
-57\. n. : 95/3, (d. : 97/397/4) 97/3 03.12.2004 05.02.2005
+03.12.2004 05.02.2005 57. n. : 95/3, (d. : 97/3 97/4) 97/3
 
 58\. n. : 2/s, 21/1f, 201/2d, 201A/5d; 10.06.2005 26.01.2006 n.t. : 2/m, 201A/7
 
 59\. n. : 216A; n.t. : 135/1 23.06.2005 30.08.2005
 
-60\. n. : 171/4, (d. : 172/2-4172/3-5) 172/2; 02.09.2005 01.12.2005 n.t. : 171/3, 172/1
+02.09.2005 01.12.2005 60. n. : 171/4, (d. : 172/2-4 172/3-5) 172/2; n.t. : 171/3, 172/1
 
 61\. n.t. : 203/4, 203/6-7 16.09.2005 22.11.2005
+
+62\. n.t. : 200A/2 07.04.2006 01.09.2006
