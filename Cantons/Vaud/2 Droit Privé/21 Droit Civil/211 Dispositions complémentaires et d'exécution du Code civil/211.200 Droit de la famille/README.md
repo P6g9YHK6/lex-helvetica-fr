@@ -1,0 +1,11 @@
+# 📂 VD 211.200: Droit de la famille
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [211.22](211.22%20Loi%20sur%20l%27accueil%20de%20jour%20des%20enfants%20%28LAJE%29.md) | Loi sur l'accueil de jour des enfants | LAJE | 2006-09-01 | 2006-09-01 |
