@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.211.1](172.211.1%20Ordonnance%20sur%20l%27organisation%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%20%C3%A9trang%C3%A8res%20%28Org%20DFAE%29.md) | Ordonnance du 29 mars 2000 sur l'organisation du Département fédéral des affaires étrangères (Org DFAE) | Org DFAE | 2000-06-01 | 2002-08-01 ([RO 2002 2056](https://fedlex.data.admin.ch/eli/oc/2002/304)) |
+| [172.211.1](172.211.1%20Ordonnance%20sur%20l%27organisation%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%20%C3%A9trang%C3%A8res%20%28Org%20DFAE%29.md) | Ordonnance du 29 mars 2000 sur l'organisation du Département fédéral des affaires étrangères (Org DFAE) | Org DFAE | 2000-06-01 | 2006-09-01 ([RO 2006 2625](https://fedlex.data.admin.ch/eli/oc/2006/399)) |
