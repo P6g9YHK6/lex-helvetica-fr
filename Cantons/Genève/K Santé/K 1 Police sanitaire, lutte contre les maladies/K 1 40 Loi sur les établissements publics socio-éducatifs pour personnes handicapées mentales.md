@@ -3,7 +3,7 @@ canton: "GE"
 nr: "K 1 40"
 title: "Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales"
 link: "https://www.lexfind.ch/fe/de/tol/31629"
-version_date: "1994-06-25"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -65,16 +65,13 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Les établissements sont gérés par une commission administrative nommée pour 4 ans; son mandat commence le 1 er mars de l'année qui suit celle du renouvellement du Grand Conseil et du Conseil d'Etat. Nomination 2 Ses membres sont rééligibles. Toute vacance doit être repourvue à bref délai. 3 Les commissaires ne peuvent se faire remplacer. 4 Elle nomme, pour la durée de leur mandat, son président, son vice-président et son secrétaire. La nomination du président doit être approuvée par le Conseil d'Etat.
 
-### Art. 7 Composition <a id="art-7"></a>
+### Art. 7(5) Composition <a id="art-7"></a>
 
 La composition de la commission administrative est la suivante :
 
-- a) le conseiller d'Etat chargé du département de la solidarité et de l'emploi ou son représentant;
-- b) 1 membre par parti représenté au Grand Conseil et élu par lui;(2)
-- c) 4 membres désignés par le Conseil d'Etat, dont 2 représentants des associations de parents de handicapés et dont 1 au moins est le parent ou le représentant légal d'une personne accueillie par les établissements;
-- d) du chef de l'office de coordination et d'information pour personnes handicapées;
-- e) du gérant de l'office régional de réadaptation professionnelle (assurance-invalidité fédérale);
-- f) 2 représentants du personnel des établissements.
+- a) 1 membre par parti représenté au Grand Conseil et élu par lui;
+- b) 5 membres désignés par le Conseil d'Etat, dont 2 représentants des associations de parents de personnes handicapées et dont un au moins est le parent ou le représentant légal d'une personne accueillie par les établissements;
+- c) 2 représentants du personnel des établissements.
 
 ### Art. 8 Attributions <a id="art-8"></a>
 
@@ -141,3 +138,5 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 7/b | 15.10.1992 | 01.01.1994 |
 | 3. n.t. : dénomination du département (7/a) | 28.04.1994 | 25.06.1994 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (7) | 28.02.2006 | 28.02.2006 |
+| 5. n.t. : 7 | 19.05.2006 | 01.09.2006 |
