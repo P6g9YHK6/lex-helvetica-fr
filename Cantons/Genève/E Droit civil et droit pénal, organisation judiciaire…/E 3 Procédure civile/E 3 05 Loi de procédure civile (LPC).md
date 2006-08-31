@@ -4,7 +4,7 @@ nr: "E 3 05"
 title: "Loi de procédure civile"
 short: "LPC"
 link: "https://www.lexfind.ch/fe/de/tol/30859"
-version_date: "2005-01-01"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -2214,7 +2214,7 @@ Les dispositions du présent chapitre sont applicables en matière de dation d'u
 
 1 Le Tribunal tutélaire(12) prend d'office les mesures prévues par l'article 397a du code civil. 2 Sont réservées les lois suivantes :
 
-- a) loi sur le régime des personnes atteintes d'affection mentale et sur la surveillance des établissements psychiatriques, du 7 décembre 1979;
+- a) loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006; (29)
 - b) loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies, du 18 décembre 1970, et les dispositions cantonales d'application).
 
 #### Art. 412(12) <a id="art-412"></a>
@@ -2243,17 +2243,17 @@ Le jugement complet est notifié à l'intéressé. Il porte en outre mention du 
 
 D'office 1 Le Tribunal tutélaire(12) peut, en tout temps, mettre fin à une mesure ordonnée ou suspendre l'exécution. 2 Il peut surseoir pendant 2 ans au plus à une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne sont pas observées. 3 Toute décision de placement non exécutée se prescrit par 2 ans dès son prononcé.
 
-#### Art. 419 Sur requête <a id="art-419"></a>
+#### Art. 419(29) Sur requête <a id="art-419"></a>
 
-L'intéressé, sa famille ou ses proches, le tuteur, le curateur, le conseil légal, l'avocat, le médecin responsable de l'établissement ou le directeur de celui-ci peuvent en tout temps adresser une requête au Tribunal tutélaire(12) visant à mettre fin au placement; cette autorité doit statuer dans les 3 jours ouvrables.
+Les personnes pouvant saisir le Tribunal tutélaire d'une requête visant à mettre fin à l'hospitalisation sont définies à l'article 18 de la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006.
 
-#### Art. 420 Recours <a id="art-420"></a>
+#### Art. 420(29) Recours <a id="art-420"></a>
 
-1 Les décisions prises par le Tribunal tutélaire (12) peuvent faire l'objet d'un recours à la Cour de justice par l'intéressé, sur simple requête écrite, dans le délai de 10 jours dès la communication de la décision. 2 La famille ou les proches de la personne concernée, le tuteur, le curateur ou le conseil légal ont également qualité pour recourir. 3 La Cour de justice doit convoquer les parties dans les 3 jours ouvrables et statuer à bref délai. Pour le surplus, les dispositions de l'article 416 s'appliquent par analogie. 4 Le recours n'a pas d'effet suspensif, sauf décision contraire de la Cour de justice. En cas de demande d'effet suspensif, la Cour de justice doit statuer dans les 3 jours ouvrables sur cette requête.
+La procédure de recours est décrite à l'article 19 de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006.
 
 #### Art. 421 Exécution des décisions <a id="art-421"></a>
 
-1 L'exécution des décisions est assurée par le département des institutions. 2 En cas de nécessité, le Tribunal tutélaire (12) peut requérir l'assistance de la force publique.
+1 L'exécution des décisions est assurée par le département des institutions. (28) 2 En cas de nécessité, le Tribunal tutélaire (12) peut requérir l'assistance de la force publique.
 
 #### Art. 422 Examen périodique <a id="art-422"></a>
 
@@ -2802,7 +2802,7 @@ Modifications :
 
 15\. n.t. : 353/2; a. : 358/2 12.09.1996 01.01.1997
 
-16\. n. : 225/3, (d. : 364/3-4364/4-5) 364/3, 389A 12.12.1996 19.04.1997
+12.12.1996 19.04.1997 16. n. : 225/3, (d. : 364/3-4 364/4-5) 364/3, 389A
 
 17\. n. : 306A-306D; 15.05.1998 01.09.1998 n.t. : 298/1, 300-301, 303-306, 315, 345/1; a. : 314
 
@@ -2814,7 +2814,12 @@ Modifications :
 
 21\. n.t. : 10, 59/1, 148, 199/2, 253/2, 259/2, 261/1, 317/2, 319/2, 326/2, 326/4, 361/2, 364/4, 436/2, 515/2; 15.12.2000 10.02.2001 a. : 12
 
-22\. n. : (d. : 361/2-3361/3-4) 361/2, 368B/4, (d. : 380/3380/4) 380/3, section 1A du chap. VII du titre XVI, 387A-387D; 05.10.2001 08.12.2001 n.t. : 364/2-3, 368B/3, 372/3, 380/2, 394/1; a. : 385
+05.10.2001 08.12.2001
+
+| 22. n. : (d. : 361/2-3 | 361/3-4) 361/2, 368B/4, (d. : 380/3 | 380/4) 380/3, section 1A du chap. VII du titre XVI, 387A-387D; |
+|---|---|---|
+
+n.t. : 364/2-3, 368B/3, 372/3, 380/2, 394/1; a. : 385
 
 23\. n. : 227/2; n.t. : 150 05.10.2001 01.03.2002
 
@@ -2822,6 +2827,12 @@ Modifications :
 
 25\. n. : 227A 16.05.2003 12.07.2003
 
-26\. n. : 78/2; 16.05.2003 12.07.2003 n.t. : 43/d, 122 (note), 128, 129 (note), 134-135, 306A/1, 356/1, 445; a. : 129/1 (d. : 129/2129), 130/2, 138/2, 300/2
+26\. n. : 78/2; 16.05.2003 12.07.2003 n.t. : 43/d, 122 (note), 128, 129 (note), 134-135, 306A/1, 356/1, 445;
+
+a. : 129/1 (d. : 129/2 129), 130/2, 138/2, 300/2
 
 27\. n. : titre IIIA, chap. I-III du titre IIIA, 71A-71J; 28.10.2004 01.01.2005 n.t. : 56/1, 58/1, 69
+
+28\. n.t. : rectification selon 7C/1, B 2 05 (421) 28.02.2006 28.02.2006
+
+29\. n.t. : 411/2a, 419, 420 07.04.2006 01.09.2006

@@ -4,7 +4,7 @@ nr: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l'hébergement"
 short: "LRDBH"
 link: "https://www.lexfind.ch/fe/de/tol/31228"
-version_date: "2006-05-30"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ La présente loi régit :
 
 1 Les activités visées à l'article 1 ne sont pas soumises à la présente loi dans la mesure où la législation fédérale les en exempte, de même que lorsqu'elles sont exercées :
 
-- a) dans des hôpitaux, cliniques, permanences médicales ou autres établissements médicaux analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001, conformément à la vocation de ces établissements et en faveur des personnes hospitalisées ou en traitement dans ces derniers;(9)
+- a) dans les établissements médicaux privés et publics ou autres établissements analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à la loi sur la santé, du 7 avril 2006, conformément à la vocation de ces établissements et en faveur des personnes hospitalisées ou en traitement dans ces derniers;(11)
 - b) dans des établissements socio-éducatifs soumis à la loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales, du 19 avril 1985, conformément à la vocation de ces établissements et en faveur des personnes qui y sont reçues ainsi que du personnel de ces établissements;
 - c) dans des maisons et foyers d'accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur le placement de mineurs hors du foyer familial, du 27 janvier 1989, conformément à la vocation de ces établissements et en faveur des enfants et adolescents qui y sont reçus ainsi que du personnel de ces établissements;(1)
 - d) dans des établissements médico-sociaux soumis à la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997, ainsi que dans des immeubles avec encadrement médico-social destinés aux personnes âgées, conformément à la vocation de ces établissements;(7)
@@ -500,4 +500,7 @@ n.t. : 43, 48; n. : 4/3, 8A, 20A; 01.01.1997 n.t. : 2, 6/1, 15/3, 27, 54, 67/1, 
 | 7. n.t. : 3/1d | 03.10.1997 | 01.01.1998 |
 | 8. a. : titre VII, 80-81 | 11.06.1999 | 01.01.2000 |
 | 9. n.t. : 3/1a | 11.05.2001 | 01.09.2001 |
-| 10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 11. n.t. : 3/1a | 07.04.2006 | 01.09.2006 |
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
