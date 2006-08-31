@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.11](412.11%20Loi%20sur%20les%20%C3%A9coles%20moyennes.md) | Loi sur les écoles moyennes |  | 2001-01-01 | 2001-01-01 |
+| [412.01](412.01%20Loi%20sur%20l%E2%80%99organisation%20de%20l%E2%80%99enseignement%20et%20de%20la%20formation%20des%20niveaux%20secondaire%20II%20et%20tertiaire.md) | Loi sur l’organisation de l’enseignement et de la formation des niveaux secondaire II et tertiaire |  | 2006-09-01 | 2006-09-01 |
+| [412.11](412.11%20Loi%20sur%20les%20%C3%A9coles%20moyennes.md) | Loi sur les écoles moyennes |  | 2001-01-01 | 2006-09-01 |
 | [412.111](412.111%20R%C3%A8glement%20des%20%C3%A9coles%20moyennes.md) | Règlement des écoles moyennes |  | 1993-08-01 | 1993-08-01 |
 | [412.112](412.112%20Directives%20relatives%20%C3%A0%20l%27admission%20des%20%C3%A9l%C3%A8ves%20dans%20les%20%C3%A9coles%20moyennes.md) | Directives relatives à l'admission des élèves dans les écoles moyennes |  | 1999-09-09 | 1999-09-09 |
 | [412.113](412.113%20Directives%20concernant%20les%20r%C3%A9orientations%20et%20les%20passerelles%20dans%20les%20%C3%A9coles%20moyennes.md) | Directives concernant les réorientations et les passerelles dans les écoles moyennes |  | 2000-06-05 | 2000-06-05 |
