@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -16,7 +16,9 @@
 | [428.43](428.43%20Ecole%20d%27ing%C3%A9nieurs%20et%20d%27architectes.md) | Ecole d'ingénieurs et d'architectes |  | 2006-05-12 | 2006-05-12 |
 | [428.44](428.44%20Haute%20Ecole%20de%20gestion.md) | Haute Ecole de gestion |  | 2006-05-11 | 2006-05-11 |
 | [428.5](428.5%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20Ecole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20Romande%20%28HETSR%29.md) | Convention intercantonale relative à la Haute Ecole de théâtre de Suisse Romande | HETSR | 2003-06-26 | 2003-06-26 |
+| [428.62](428.62%20Ordonnance%20concernant%20la%20d%C3%A9livrance%20d%27un%20Bachelor%20of%20Arts%20in%20Music%20par%20la%20Haute%20Ecole%20de%20musique%E2%80%A6.md) | Ordonnance concernant la délivrance d'un Bachelor of Arts in Music par la Haute Ecole de musique du Conservatoire |  | 2006-09-01 | 2006-09-01 |
 | [428.8](428.8%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20de%20Suisse%20romande%20%28HES-S2%29.md) | Convention intercantonale créant la Haute Ecole spécialisée santé-social de Suisse romande (HES-S2) |  | 2002-11-29 | 2002-11-29 |
 | [428.82](428.82%20Ordonnance%20concernant%20la%20finance%20d%E2%80%99inscription%20et%20les%20taxes%20de%20cours%20pour%20la%20formation%20initiale%E2%80%A6.md) | Ordonnance concernant la finance d’inscription et les taxes de cours pour la formation initiale à la Haute Ecole de santé Fribourg --> 432.12.56 |  | 2005-10-01 | 2005-10-01 |
+| [428.83](428.83%20Ordonnance%20sur%20la%20formation%20bachelor%20en%20soins%20infirmiers%20%C3%A0%20la%20Haute%20Ecole%20de%20sant%C3%A9%20Fribourg%20%E2%80%A6.md) | Ordonnance sur la formation bachelor en soins infirmiers à la Haute Ecole de santé Fribourg --> 432.12.57 |  | 2006-09-01 | 2006-09-01 |
 | [428.84](428.84%20Ecole%20du%20personnel%20soignant.md) | Ecole du personnel soignant |  | 2006-05-11 | 2006-05-11 |
 | [428.9](428.9%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20travail%20social.md) | Loi sur la Haute Ecole fribourgeoise de travail social |  | 2006-01-01 | 2006-01-01 |
