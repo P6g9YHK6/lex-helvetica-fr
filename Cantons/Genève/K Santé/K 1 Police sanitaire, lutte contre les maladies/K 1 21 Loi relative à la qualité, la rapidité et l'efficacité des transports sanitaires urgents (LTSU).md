@@ -4,7 +4,7 @@ nr: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents"
 short: "LTSU"
 link: "https://www.lexfind.ch/fe/de/tol/31627"
-version_date: "2001-09-01"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -51,7 +51,7 @@ Les transports sanitaires urgents sont effectués :
 
 Les services publics et les entreprises privées effectuant les transports sanitaires urgents doivent :
 
-- a) répondre aux exigences de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001; (1)
+- a) répondre aux exigences de la loi sur la santé, du 7 avril 2006; (3)
 - b) assurer une disponibilité 24 heures sur 24, 7 jours sur 7, y compris les jours fériés;
 - c) justifier de l'expérience professionnelle, qualitative et quantitative nécessaire afin d'assurer la sécurité des patients et la qualité des soins prodigués, selon les normes édictées par le Conseil d'Etat;
 - d) être techniquement raccordés à la centrale téléphonique définie à l'article 6 de la présente loi;
@@ -111,7 +111,7 @@ En cas d'infraction aux dispositions de la présente loi et de ses dispositions 
 
 ## Art. 14 Sanctions administratives pour les entreprises privées <a id="art-14"></a>
 
-1 En cas d'infraction aux dispositions de la présente loi et de ses dispositions d'application, les sanctions suivantes sont infligées par le département de l'économie et de la santé aux entreprises privées d'ambulances et à leur personnel :
+1 En cas d'infraction aux dispositions de la présente loi et de ses dispositions d'application, les sanctions suivantes sont infligées par le département de l'économie et de la santé (2) aux entreprises privées d'ambulances et à leur personnel :
 
 - a) l'avertissement;
 - b) le blâme;
@@ -148,9 +148,9 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ## Lrelative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents
 
-Modification :
+Modifications :
 
 | 1. n.t. : 4/a | 11.05.2001 | 01.09.2001 |
 |---|---|---|
-
-## .
+| 2. n.t. : rectification selon 7C/1, B 2 05 (14) | 28.02.2006 | 28.02.2006 |
+| 3. n.t. : 4/a | 07.04.2006 | 01.09.2006 |

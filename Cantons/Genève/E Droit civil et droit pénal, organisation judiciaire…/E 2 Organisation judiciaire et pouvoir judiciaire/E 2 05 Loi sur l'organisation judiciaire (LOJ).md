@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l'organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2005-11-22"
+version_date: "2006-09-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -101,7 +101,7 @@ Les juges de paix exercent, en matière de juridiction non contentieuse, toutes 
 
 #### Art. 11A(80) <a id="art-11a"></a>
 
-1 De même, le juge de paix tranche les contestations prévues à l'article 127 de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 16 septembre 1983. 2 Toutefois, si les faits sont contestés, il doit les élucider. Les articles 71, alinéas 1 et 2, 218 à 245, 255 à 260 de la loi sur la procédure civile, du 6 décembre 1987, sont applicables.
+1 Le juge de paix tranche les litiges entre les professionnels de la santé au sens de la loi sur la santé, du 7 avril 2006, et leurs patients, à propos de notes d'honoraires dont le montant n'excède pas 8 000 F, qui ne peuvent être traitées par les voies de droit instituées par la loi fédérale sur l'assurance-maladie, du 18 mars 1994.(132) 2 Toutefois, si les faits sont contestés, il doit les élucider. Les articles 71, alinéas 1 et 2, 218 à 245, 255 à 260 de la loi sur la procédure civile, du 6 décembre 1987, sont applicables.
 
 #### Art. 11B(130) <a id="art-11b"></a>
 
@@ -251,7 +251,7 @@ Une chambre fonctionne comme autorité de surveillance de l'autorité tutélaire
 1 Une chambre fonctionne comme autorité de recours :
 
 - a) du Tribunal de la jeunesse;
-- b) du Conseil de surveillance psychiatrique institué par la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques, du 7 décembre 1979;
+- b) de la commission de surveillance des professions de la santé et des droits des patients pour les décisions rendues en application de la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006;(133)
 - c) du Tribunal tutélaire en matière d'interdiction, de conseil légal et de privation de liberté à des fins d'assistance; (103)
 - d) du département de l'instruction publique en vertu de la loi sur le placement des mineurs hors du foyer familial. (85) (103)
 - e) de la Justice de paix, pour les décisions rendues en application de l'article 1, lettres e à j, de la loi d'application du code civil et du code des obligations.
@@ -326,7 +326,7 @@ Les fonctions de juré sont incompatibles avec celles :
 
 ##### Art. 37G(50) Procédure de nomination <a id="art-37g"></a>
 
-1 Chaque année, il est dressé une liste de présentation de 1 700 jurés au moins pour tous les conseils municipaux du canton. (88) 2 Chaque commune en fournit un nombre correspondant à 1% de ses habitants de nationalité suisse, toute fraction supérieure à 50 habitants comptant pour une centaine; toutefois, chaque commune désigne au moins 3 jurés. 3 Le tableau de répartition est arrêté par le Conseil d'Etat sur la base de la population au 31 décembre de l'année précédente. 4 Les jurés sont désignés, en séance publique, par chaque conseil municipal et choisis parmi les électeurs domiciliés dans la commune, compte tenu des articles 37C à 37F. Le Conseil peut faire préparer sa liste par une commission. 5 Cette désignation a lieu, pour l'année suivante, avant le 15 avril de chaque année. 6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l'autorité communale au Conseil d'Etat qui charge le chef du département des institutions de s'assurer qu'ils figurent sur le fichier de la population et qu'aucun n'est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil. 7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l'établissement de la liste définitive des 1 500 jurés.(88)
+1 Chaque année, il est dressé une liste de présentation de 1 700 jurés au moins pour tous les conseils municipaux du canton. (88) 2 Chaque commune en fournit un nombre correspondant à 1% de ses habitants de nationalité suisse, toute fraction supérieure à 50 habitants comptant pour une centaine; toutefois, chaque commune désigne au moins 3 jurés. 3 Le tableau de répartition est arrêté par le Conseil d'Etat sur la base de la population au 31 décembre de l'année précédente. 4 Les jurés sont désignés, en séance publique, par chaque conseil municipal et choisis parmi les électeurs domiciliés dans la commune, compte tenu des articles 37C à 37F. Le Conseil peut faire préparer sa liste par une commission. 5 Cette désignation a lieu, pour l'année suivante, avant le 15 avril de chaque année. 6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l'autorité communale au Conseil d'Etat qui charge le chef du département des institutions (131) de s'assurer qu'ils figurent sur le fichier de la population et qu'aucun n'est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil. 7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l'établissement de la liste définitive des 1 500 jurés.(88)
 
 ##### Art. 37H(50) Obligation <a id="art-37h"></a>
 
@@ -607,7 +607,7 @@ Le Tribunal cantonal des assurances sociales se compose de :
 
 #### Art. 57A(112) <a id="art-57a"></a>
 
-1 En matière civile, le juge connaît d'une requête en sauvegarde de la preuve, telle l'expertise provisionnelle ou l'audition provisoire d'un témoin, dans les deux cas suivants : - la preuve est située dans le canton; - l'instance sur le fond est de la compétence des autorités genevoises. 2 Le juge de l'action principale est également compétent pour connaître de l'intervention et de l'action en garantie dirigée par une des parties au procès principal contre le tiers garant (art. 8 LFors). 3 Il n'y a pas d'exception d'incompétence territoriale en matière de conclusions civiles prises devant le juge pénal (art. 28 LFors).
+1 En matière civile, le juge connaît d'une requête en sauvegarde de la preuve, telle l'expertise provisionnelle ou l'audition provisoire d'un témoin, dans les deux cas suivants : – la preuve est située dans le canton; – l'instance sur le fond est de la compétence des autorités genevoises. 2 Le juge de l'action principale est également compétent pour connaître de l'intervention et de l'action en garantie dirigée par une des parties au procès principal contre le tiers garant (art. 8 LFors). 3 Il n'y a pas d'exception d'incompétence territoriale en matière de conclusions civiles prises devant le juge pénal (art. 28 LFors).
 
 #### Art. 58 <a id="art-58"></a>
 
@@ -732,7 +732,7 @@ Sans préjudice des règles relatives à l'organisation intérieure et au foncti
 
 #### Art. 75A(111) <a id="art-75a"></a>
 
-1 L'organisation et la gestion des moyens administratifs dévolus au fonctionnement du Pouvoir judiciaire sont assurées par une Commission de gestion. 2 La Commission de gestion choisit le personnel des services centraux et des greffes. Ce personnel lui est rattaché hiérarchiquement, soit par délégation au secrétaire général du Pouvoir judiciaire. Il est géré administrativement par l'Office du personnel de l'Etat sur délégation de la Commission de gestion. Il lui est appliqué le statut de la fonction publique selon la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973. La Commission de gestion exerce les compétences conférées au chef du département en matière disciplinaire par la loi générale précitée. L'acte formel d'engagement et de nomination du personnel, le retour d'un fonctionnaire au statut d'employé en période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d'Etat, sur préavis de la Commission de gestion. 3 Les moyens financiers nécessaires au fonctionnement du Pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la Commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département des institutions. Si le Conseil d'Etat modifie la proposition de la Commission de gestion, la proposition initiale doit figurer en marge du projet de budget. 4 La Commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
+1 L'organisation et la gestion des moyens administratifs dévolus au fonctionnement du Pouvoir judiciaire sont assurées par une Commission de gestion. 2 La Commission de gestion choisit le personnel des services centraux et des greffes. Ce personnel lui est rattaché hiérarchiquement, soit par délégation au secrétaire général du Pouvoir judiciaire. Il est géré administrativement par l'Office du personnel de l'Etat sur délégation de la Commission de gestion. Il lui est appliqué le statut de la fonction publique selon la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973. La Commission de gestion exerce les compétences conférées au chef du département en matière disciplinaire par la loi générale précitée. L'acte formel d'engagement et de nomination du personnel, le retour d'un fonctionnaire au statut d'employé en période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d'Etat, sur préavis de la Commission de gestion. 3 Les moyens financiers nécessaires au fonctionnement du Pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la Commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département des institutions.(131) Si le Conseil d'Etat modifie la proposition de la Commission de gestion, la proposition initiale doit figurer en marge du projet de budget. 4 La Commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
 
 - a) coordonner l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
 - b) surveiller le fonctionnement des services centraux et des greffes;
@@ -1036,11 +1036,11 @@ Avant d'entrer en fonction, les huissiers prêtent devant le Conseil d'Etat le s
 
 #### Art. 148(25) Obligation de procéder personnellement <a id="art-148"></a>
 
-1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère. Exceptions 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président. 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé par le département des institutions sur le vu d'un certificat délivré par le procureur général.
+1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère. Exceptions 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président. 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé par le département des institutions(131) sur le vu d'un certificat délivré par le procureur général.
 
 #### Art. 149(25) Commission de surveillance <a id="art-149"></a>
 
-1 Les huissiers judiciaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d'une commission de 7 membres, comprenant :
+Composition 1 Les huissiers judiciaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d'une commission de 7 membres, comprenant :
 
 - a) le procureur général;
 - b) le président de la Cour de justice;
@@ -1148,7 +1148,7 @@ Le médiateur pénal est tenu de garder le secret sur les faits dont il a acquis
 
 ##### Art. 161A(128) Médiateur civil <a id="art-161a"></a>
 
-1 Les tribunaux civils peuvent proposer aux parties de recourir à un médiateur civil (ci-après : médiateur) ou une institution de médiation afin qu'elles puissent - avec le concours de celui-ci - rechercher une solution librement négociée et élaborée par elles. 2 Les médiateurs et institutions de médiation sont agréés par le Conseil d'Etat. 3 Pour être médiateur il faut :
+1 Les tribunaux civils peuvent proposer aux parties de recourir à un médiateur civil (ci-après : médiateur) ou une institution de médiation afin qu'elles puissent – avec le concours de celui-ci – rechercher une solution librement négociée et élaborée par elles. 2 Les médiateurs et institutions de médiation sont agréés par le Conseil d'Etat. 3 Pour être médiateur il faut :
 
 - a) être âgé de trente ans au moins;
 - b) être au bénéfice d'un diplôme universitaire ou d'une formation jugée adéquate;
@@ -1256,10 +1256,7 @@ Modifications :
 
 n.t. : 73/1 phr. 2, 73/3 phr. 2, 106-107, 114 phr. 2, 129 phr. 2, 146 phr. 2; a. : 7 Création du RSG
 
-| 17. n. : (d. : 47/1-247/2-3) 47/1; | 18.02.1959 | 01.04.1959 |
-|---|---|---|
-
-n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 41, 55
+18.02.1959 01.04.1959 17. n. : (d. : 47/1-2 47/2-3) 47/1; n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 41, 55
 
 | 18. n.t. : 14, 15/1 | 19.02.1960 | 01.04.1960 |
 |---|---|---|
@@ -1268,7 +1265,8 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 | 21. n.t. : 2/1-2, 5/1-2, 38, 47/1, 51/1 | 26.05.1962 | 06.07.1962 |
 | 22. n.t. : 14, 15/1 | 02.03.1963 | 12.04.1963 |
 | 23. n.t. : 12 | 02.03.1963 | 12.04.1963 |
-| 24. n. : (d. : 73/273/3) 73/2; | 30.03.1963 | 10.05.1963 |
+| 30.03.1963 | 10.05.1963 |
+| 24. n. : (d. : 73/2 | 73/3) 73/2; |
 
 n.t. : 4, 35; a. : 3
 
@@ -1293,7 +1291,8 @@ n.t. : 14, 15/1, 29/1, 30/1, 31/2b, 47/1; a. : 31/1, 32
 | 34. a. : 74 | 25.06.1971 | 01.01.1971 |
 | 35. n. : 31/6b; a. : 5/4 | 23.02.1973 | 01.04.1973 |
 | 36. n.t. : 1/l, titre IV de la première partie (12-13), 31/6a, 60A/2, 112 | 21.09.1973 | 01.01.1974 |
-| 37. n. : (d. : 87) 8 | 21.12.1973 | 02.02.1974 |
+| 21.12.1973 | 02.02.1974 |
+| 37. n. : (d. : 8 | 7) 8 |
 | 38. n. : 31/2d, 56D; | 31.01.1975 | 13.03.1975 |
 
 n.t. : 1/p, 31/2b, titre XI de la première partie, 56A, 56C, 60A/3
@@ -1317,7 +1316,9 @@ n.t. : 2A/1, 28, titre VI de la première partie, 29-37, 38, 50, 51/1, 60/d, 60C
 | 46. n.t. : 60D/1 | 23.06.1977 | 01.06.1978 |
 | 47. n. : 127A; | 15.09.1977 | 01.07.1978 |
 
-n.t. : 17, 34; a. : 19/1 (d. : 19/219)
+n.t. : 17, 34;
+
+a. : 19/1 (d. : 19/2 19)
 
 | 48. n.t. : 33/a 1°;a. : 87 | 29.09.1977 | 01.01.1978 |
 |---|---|---|
@@ -1331,14 +1332,12 @@ n.t. : 151
 
 n.t. : 131
 
-| 52. n. : (d. : titre XItitre XII) titre XI de la première partie; | 12.10.1978 | 25.11.1978 |
-|---|---|---|
-
-n.t. : 51-55, 56, 60D/2, 91/c
+12.10.1978 25.11.1978 52. n. : (d. : titre XI titre XII) titre XI de la première partie; n.t. : 51-55, 56, 60D/2, 91/c
 
 | 53. n.t. : 43/1 phr. 1 | 10.11.1978 | 23.12.1978 |
 |---|---|---|
-| 54. n. : (d. : 35/e35/g) 35/e-f | 07.12.1979 | 01.07.1980 |
+| 07.12.1979 | 01.07.1980 |
+| 54. n. : (d. : 35/e | 35/g) 35/e-f |
 | 55. n. : 33/b 3° | 17.04.1980 | 31.05.1980 |
 | 56. n.t. : 127A | 12.03.1981 | 25.04.1981 |
 | 57. n.t. : 12, 72/2, 82, 112-113, 118, 120-122; | 12.03.1981 | 25.04.1981 |
@@ -1347,13 +1346,15 @@ a. : 115, 117, 123
 
 | 58. n. : 60D/3 | 12.03.1981 | 01.07.1981 |
 |---|---|---|
-| 59. n. : (d. : 33/a 2°-4°33/a 3°-5°) 33/a 1°-2°; n.t. : 7, 35/a, 56B/2-3, 80; | 07.05.1981 | 01.01.1982 |
+| 07.05.1981 | 01.01.1982 |
+| 59. n. : (d. : 33/a 2°-4° | 33/a 3°-5°) 33/a 1°-2°; n.t. : 7, 35/a, 56B/2-3, 80; |
 
 a. : 31/b 4°
 
-| 60. n. : (d. : 33/b 3°33/b 4°) 33/b 3° | 25.06.1981 | 01.01.1982 |
-|---|---|---|
+25.06.1981 01.01.1982 60. n. : (d. : 33/b 3° 33/b 4°) 33/b 3°
+
 | 61. n.t. : 29/1 | 18.02.1982 | 03.04.1982 |
+|---|---|---|
 | 62. n.t. : 60D/2 | 18.03.1982 | 15.05.1982 |
 | 63. n.t. : 60D/3 | 15.10.1982 | 01.07.1983 |
 | 64. n. : 35A-35C; n.t. : 29-35, 37B, 78/1 | 11.11.1982 | 08.01.1983 |
@@ -1363,9 +1364,10 @@ a. : 31/b 4°
 | 68. n.t. : 34/a | 15.12.1983 |
 | 69. n.t. : 44 | 24.05.1984 | 03.09.1984 |
 | 70. n.t. : 29/1, 35B | 23.09.1984 | 01.02.1985 |
-| 71. n.t. : 60/a | 11.05.1985 |
-| 72. n.t. : 63/1, 124; a. : 125-143 | 01.09.1985 |
-| 73. n. : (d. : 31/1b 3°-4°31/1b 4°-5°) 31/1b3° | 10.05.1985 | 06.07.1985 |
+| 71. n.t. : 60/a | 15.03.1985 | 11.05.1985 |
+| 72. n.t. : 63/1, 124; a. : 125-143 | 15.03.1985 | 01.09.1985 |
+| 10.05.1985 | 06.07.1985 |
+| 73. n. : (d. : 31/1b 3°-4° | 31/1b 4°-5°) 31/1b3° |
 | 74. n.t. : 56 | 12.09.1985 | 01.01.1986 |
 | 75. n.t. : 37G/1, 37G/7 | 13.09.1985 | 21.06.1986 |
 | 76. n.t. : 60D/2d | 05.06.1986 | 02.08.1986 |
@@ -1403,7 +1405,8 @@ n.t. : 72/1, 72/2 phr. 1, 78/2, 79A/1, 106, 108, 109/1 phr. 1, 109/2, 110, 114 p
 
 | 98. n. : 30/1g, 50A/2; n.t. : 29/1; a. : 50 | 07.10.1993 | 01.09.1994 |
 |---|---|---|
-| 99. n. : 98/4, (d. : 99/2-399/3-4) 99/2; | 05.11.1993 | 15.01.1994 |
+| 05.11.1993 | 15.01.1994 |
+| 99. n. : 98/4, (d. : 99/2-3 | 99/3-4) 99/2; |
 
 n.t. : 101
 
@@ -1428,13 +1431,15 @@ n.t. : 2A, 63-65, 66/1, 73/1 phr. 4, 73/3 phr. 5, 76
 
 | 107. n.t. : 75A/2d, 113 | 04.12.1997 | 01.03.1998 |
 |---|---|---|
-| 108. n. : (d. : 56A-56D56K-56N) 56A-56G,  titre XI A de la première partie, 56H-56J; | 11.06.1999 | 01.01.2000 |
+| 11.06.1999 | 01.01.2000 |
+| 108. n. : (d. : 56A-56D | 56K-56N) 56A-56G,  titre XI A de la première partie, 56H-56J; |
 
 n.t. : titre XI de la première partie, 56,  112/1, 149D/4
 
-| 109. n. : (d. : 5/2-35/3-4) 5/2 | 16.12.1999 | 01.01.2000 |
-|---|---|---|
+16.12.1999 01.01.2000 109. n. : (d. : 5/2-3 5/3-4) 5/2
+
 | 110. n.t. : 35B/1, 60D/2d, 75B/1 | 25.02.1999 | 01.03.2000 |
+|---|---|---|
 | 111. n.t. : titre III de la deuxième partie, 75A,  75B/1-3, 75C-75D; | 27.10.2000 | 01.01.2001 |
 
 a. : 113
@@ -1446,9 +1451,11 @@ n.t. : 26-27, 56C/c, 57,
 
 | 113. n. : titre IX de la deuxième partie, 156- 161 | 16.02.2001 | 15.08.2001 |
 |---|---|---|
-| 114. n. : 2/4, (d. : 2A-2B2B-2C) 2A, 60E, | 30.08.2001 | 27.10.2001 |
+| 30.08.2001 | 27.10.2001 |
+| 114. n. : 2/4, (d. : 2A-2B | 2B-2C) 2A, 60E, |
+| (d. : 60D | 60F) 60D; |
 
-(d. : 60D60F) 60D; n.t. : 60C
+n.t. : 60C
 
 | 115. n. : 155A; | 21.09.2001 | 01.11.2002 |
 |---|---|---|
@@ -1456,10 +1463,9 @@ n.t. : 26-27, 56C/c, 57,
 
 (voir PL 8658)
 
-| 116. n. : (d. : 56E-56G56F-56H) 56E, | 05.10.2001 | 01.03.2002 |
-|---|---|---|
+05.10.2001 01.03.2002 116. n. : (d. : 56E-56G 56F-56H) 56E,
 
-(d. : 56H-56N56J-56P) 56I, 102/2, 114  in fine
+(d. : 56H-56N 56J-56P) 56I, 102/2, 114  in fine
 
 | 117. n. : 1/q, titre XIII de la première partie,  56Q-56S, 60A/4; | 21.02.2002 | 01.11.2002 |
 |---|---|---|
@@ -1471,7 +1477,9 @@ a. : 155A (voir PL 8621)
 |---|---|---|
 | 119. n. : 1/r, titre XIV de la première partie,  56T-56W, 60A/5; | 14.11.2002 | 01.08.2003 |
 
-n.t. : 2B/1, 56B/2e, 60C/1, 75B/1, 112/1; a. : 56B/2f-h (d. : 56B/2i56B/2f), 56/C
+n.t. : 2B/1, 56B/2e, 60C/1, 75B/1, 112/1;
+
+a. : 56B/2f-h (d. : 56B/2i 56B/2f), 56/C
 
 | 120. a. : titre III A de la deuxième partie,  111A-111D | 16.05.2003 | 12.07.2003 |
 |---|---|---|
@@ -1489,3 +1497,8 @@ n.t. : titre IX de la deuxième partie
 | 129. n.t. : 56V/2f | 21.04.2005 | 01.07.2005 |
 |---|---|---|
 | 130. n. : 11B | 16.09.2005 | 22.11.2005 |
+| 131. n.t. : rectification selon 7C/1, B 2 05  (37G, 75A, 148) | 28.02.2006 | 28.02.2006 |
+| 132. n.t. : 11A/1 | 07.04.2006 | 01.09.2006 |
+| 133. n.t. : 35A/1b | 07.04.2006 | 01.09.2006 |
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
