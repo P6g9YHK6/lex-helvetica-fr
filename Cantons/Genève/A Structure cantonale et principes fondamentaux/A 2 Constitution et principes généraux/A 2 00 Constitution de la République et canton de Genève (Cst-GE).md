@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2006-01-26"
+version_date: "2006-09-07"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -74,7 +74,7 @@ La confiscation générale des biens ne peut être établie; le séquestre des b
 
 ### Art. 10A(92) Droit au logement <a id="art-10a"></a>
 
-1 Le droit au logement est garanti. 2 L'Etat et les communes encouragent par des mesures appropriées la réalisation de logements - en location ou en propriété - répondant aux besoins reconnus de la population. 3 A cette fin, dans les limites du droit fédéral, ils mènent une politique sociale du logement, notamment par :
+1 Le droit au logement est garanti. 2 L'Etat et les communes encouragent par des mesures appropriées la réalisation de logements – en location ou en propriété – répondant aux besoins reconnus de la population. 3 A cette fin, dans les limites du droit fédéral, ils mènent une politique sociale du logement, notamment par :
 
 - a) la lutte contre la spéculation foncière;
 - b) la construction et le subventionnement de logements avec priorité aux habitations à bas loyers;
@@ -345,6 +345,10 @@ Les lois votées par le Grand Conseil sont soumises à la sanction du peuple lor
 #### Art. 53A(110) Référendum obligatoire en matière d'impôt <a id="art-53a"></a>
 
 Les lois qui ont pour objet un nouvel impôt ou la modification du taux ou de l'assiette d'un impôt sont soumises obligatoirement à l'approbation du Conseil général (corps électoral).
+
+#### Art. 53B(115) Référendum obligatoire en matière d'assainissement financier <a id="art-53b"></a>
+
+1 Les mesures d'assainissement financier qui nécessitent des modifications de rang législatif sont soumises obligatoirement à l'approbation du Conseil général (corps électoral). Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. 2 Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.
 
 #### Art. 54 Budget <a id="art-54"></a>
 
@@ -922,7 +926,7 @@ Les compétences du Conseil municipal et du Conseil administratif de la Ville so
 
 #### Titre XA(68) Services industriels de Genève
 
-##### Art. 158(68) But - Siège - Surveillance <a id="art-158"></a>
+##### Art. 158(68) But – Siège – Surveillance <a id="art-158"></a>
 
 1 Les Services industriels de Genève (ci-après : les Services industriels), établissement de droit public, doué de la personnalité juridique, autonome dans les limites des présentes dispositions constitutionnelles et de la loi qui en détermine le statut, ont pour but de fournir dans le canton de Genève l'eau, le gaz, l'électricité, de l'énergie thermique, ainsi que de traiter des déchets. Les Services industriels ont également pour tâches d'évacuer et de traiter les eaux polluées dans le cadre fixé par la loi: cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l'extérieur du canton et fournir des prestations et des services en matière de télécommunications.(111) 2 Leur siège est à Genève. 3 Ils sont placés sous la surveillance du Conseil d'Etat.
 
@@ -930,7 +934,7 @@ Les compétences du Conseil municipal et du Conseil administratif de la Ville so
 
 1 Un capital de dotation est affecté aux Services industriels. La loi en détermine le montant. 2 Le capital de dotation porte intérêt annuellement au taux fixé par la loi. 3 L'Etat de Genève participe à la constitution du capital de dotation pour 55%, la Ville de Genève pour 30% et les autres communes genevoises pour 15% répartis entre elles en proportion pour chacune d'elles du chiffre de sa population comparé à celui de la population totale de ces communes. 4 Les montants des participations de ces autres communes sont arrêtés par le Conseil d'Etat. 5 En cas d'augmentation du capital de dotation, il est procédé à sa nouvelle répartition selon les mêmes principes. Toutefois, en ce qui concerne les 15% attribués aux communes genevoises autres que la Ville de Genève, les participations ne peuvent être réduites.
 
-##### Art. 158B(68) Propriété - Responsabilité <a id="art-158b"></a>
+##### Art. 158B(68) Propriété – Responsabilité <a id="art-158b"></a>
 
 1 Les Services industriels sont propriétaires des biens et sont titulaires des droits affectés à leur but, sous réserve de l'usine des Cheneviers et du réseau primaire d'évacuation et du traitement des eaux polluées qui restent propriétés de l'Etat. Ils répondent personnellement et exclusivement de leurs dettes et engagements.(111) 2 En cas de cessation de cette affectation pour cause de dissolution des Services industriels, le produit net de la liquidation revient à l'Etat, à la Ville de Genève et aux autres communes genevoises en proportion de leur participation au capital de dotation.
 
@@ -1285,8 +1289,8 @@ n.t. : 2 LC sur le droit d'initiative
 | 45. n.t. : 27 | 09.04.1949 |  |
 | x. n.t. : 4 LC sur le référendum facultatif cantonal; | 10.09.1949 |  |
 | n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal |  |  |
-| 46. n.t. : 29 | 15.10.1949 |  |
-| 47. n. : (d. : 96/296/3) 96/2 | 03.05.1952 | 20.07.1952 |
+| 46. n.t. : 29 | 15.10.1949 03.05.1952 | 20.07.1952 |
+| 47. n. : (d. : 96/2 96/3) 96/2 |  |  |
 | y. n. : 1/2 LC instituant des conseils de prud'hommes | 17.03.1956 | 25.05.1956 |
 | 48. n.t. : 58 | 07.07.1956 | 06.03.1957 |
 | 49. a. : LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat; | 25.01.1957 | 01.11.1957 |
@@ -1311,10 +1315,10 @@ n.t. : 2 LC sur le droit d'initiative
 | 61. n.t. : 72 | 20.10.1967 | 31.12.1968 |
 | 62. n. : 85A; n.t. : 85 | 15.11.1968 | 21.05.1970 |
 | 63. n.t. : 50/5 | 20.06.1969 | 21.05.1970 |
-| 64. n.t. : 85A, 86 | 09.10.1969 | 21.05.1970 |
-| 65. n. : (d. : 131/2131/4) 131/2-3 | 27.02.1970 | 21.05.1970 |
-| 66. n.t. : 159/1 phr. 1, 159/3 | 19.12.1970 | 20.02.1971 |
-| 67. n. : (d. : 40/e-f40/f-g) 40/e; n.t. : 40/d | 23.02.1973 | 06.10.1973 |
+| 64. n.t. : 85A, 86 | 09.10.1969 27.02.1970 | 21.05.1970 21.05.1970 |
+| 65. n. : (d. : 131/2 131/4) 131/2-3 |  |  |
+| 66. n.t. : 159/1 phr. 1, 159/3 | 19.12.1970 23.02.1973 | 20.02.1971 06.10.1973 |
+| 67. n. : (d. : 40/e-f 40/f-g) 40/e; n.t. : 40/d |  |  |
 | 68. n. : titre XA (158, 158A-158C, 159-160) | 22.06.1973 | 27.09.1973 |
 | 69. n. : 178A | 19.05.1974 | 01.06.1974 |
 | 70. n. : 155/4-9; n.t. : 155/3 | 25.04.1974 28.06.1974 | 17.06.1975 |
@@ -1341,8 +1345,8 @@ n.t. : 2 LC sur le droit d'initiative
 | 87. n. : 80A | 10.03.1985 | 28.03.1985 |
 | 88. n.t. : 40/b, 40/d-e | 12.09.1985 | 22.02.1986 |
 | 89. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1 | 13.09.1985 | 08.03.1986 |
-| 90. n. : titre XD, 160C | 07.12.1986 | 25.12.1986 |
-| 91. n. : (d. : 2A2B) 2A | 18.09.1987 | 24.12.1987 |
+| 90. n. : titre XD, 160C | 07.12.1986 18.09.1987 | 25.12.1986 24.12.1987 |
+| 91. n. : (d. : 2A 2B) 2A |  |  |
 | 92. n. : 10A | 11.05.1989 | 07.03.1992 |
 | 93. n.t. : 133, 136 | 03.05.1991 | 25.01.1992 |
 | 94. n.t. : 40 | 13.03.1992 | 17.10.1992 |
@@ -1368,9 +1372,12 @@ n.t. : 2 LC sur le droit d'initiative
 | 110. n. : 53A; n.t. : 54/2a | 02.12.2001 | 01.01.2002 |
 | 111. n.t. :158/1, 158B/1 | 03.03.2002 | 27.04.2002 |
 | 112. n. : chap. I-III du titre XB, | 02.06.2002 | 29.06.2002 |
-| (d. : 160A-C160C-E) 160A-160B; |  |  |
+| (d. : 160A-C 160C-E) 160A-160B; |  |  |
 | n.t. : titre XB |  |  |
 | z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal fédéral du 26.01.01 | — | — |
 | 113. n. : 42 | 24.04.2005 | 02.06.2005 |
 | 114. n. : 50/6, titre IXA, 141; | 27.11.2005 | 26.01.2006 |
 | n.t. : 47/1, 49/1, 74/1 |  |  |
+| 115. n. : 53B | 21.05.2006 | 07.09.2006 |
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
