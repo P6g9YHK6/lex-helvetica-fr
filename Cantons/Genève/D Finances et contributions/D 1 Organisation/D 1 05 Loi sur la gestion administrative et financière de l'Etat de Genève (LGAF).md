@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l'Etat de Genève"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2006-01-01"
+version_date: "2006-09-07"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -56,7 +56,7 @@ Toute dépense ou toute contribution publique doit avoir sa justification dans u
 
 #### Art. 7 Equilibre budgétaire <a id="art-7"></a>
 
-1 Le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève doit être équilibré. (14) 2 Toutefois, le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine administratif et de la variation nette des provisions.(14) 3 Lorsque le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève prévoit un excédent de charges dans les limites prévues à l'alinéa 2, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum. Le plan financier doit prévoir un excédent de charges en diminution régulière chaque année.(14) 4 Lorsque le compte de fonctionnement relatif aux opérations courantes de l'Etat de Genève affiche un excédent de charges supérieur à la limite prévue à l'alinéa 2, le prochain budget de fonctionnement en cours d'élaboration (année N+1) doit inclure l'amortissement du découvert du bilan correspondant à la différence entre l'excédent de charges observé lors des comptes de l'exercice N-1 et la limite prévue à l'alinéa 2. Par ailleurs, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum tel que prévu à l'alinéa 3.(14)
+1 Le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève doit être équilibré. (14) 2 Toutefois, le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine administratif et de la variation nette des provisions.(14) 3 Lorsque le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève prévoit un excédent de charges dans les limites prévues à l'alinéa 2, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum. Le plan financier doit prévoir un excédent de charges en diminution régulière chaque année.(14) 4 Lorsque le compte de fonctionnement relatif aux opérations courantes de l'Etat de Genève affiche un excédent de charges supérieur à la limite prévue à l'alinéa 2, le prochain budget de fonctionnement en cours d'élaboration (année N+1) doit inclure l'amortissement du découvert du bilan correspondant à la différence entre l'excédent de charges observé lors des comptes de l'exercice N-1 et la limite prévue à l'alinéa 2. Par ailleurs, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum tel que prévu à l'alinéa 3.(14) 5 Si le compte de fonctionnement relatif aux opérations courantes de l'Etat de Genève n'est pas équilibré au bout d'une période maximale de quatre ans, des modifications de rang législatif sont soumises au vote du Conseil général. Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.(14)
 
 #### Art. 8 Non-affectation des impôts <a id="art-8"></a>
 
@@ -432,7 +432,7 @@ La présente loi entre en vigueur le 1 er janvier 1994.
 
 07.10.1993 01.01.1994
 
-### Lsur la gestion administrative et financière de l'Etat de Genève
+### Lsur la gestion administrative et financière de l’Etat de Genève
 
 Modifications :
 
@@ -454,6 +454,6 @@ Modifications :
 | 13. n. : (d. : 23/1-2 23/2-3) 23/1; |  |  |
 | n.t. : 1, 1A, 11, 32/1-2, 43/1, 58, 66/1, 67A, 72; |  |  |
 | a. : 15-19, 33 |  |  |
-| 14. n.t. : 7/1-4 | 16.09.2005 | 22.11.2005 |
-| 15. n. : 35/3; | 15.12.2005 | 01.01.2006 |
-| n.t. : 35/2, 36, 37, 39, 40, 41, 42 |  |  |
+| 14. n.t. : 7/1-4; | 16.09.2005 | 22.11.2005 |
+| n.t. : 7/5 |  | 07.09.2006 |
+| 15. n. : 35/3; n.t. : 35/2, 36, 37, 39, 40, 41, 42 | 15.12.2005 | 01.01.2006 |
