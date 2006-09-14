@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [172.111](172.111%20D%C3%A9cret%20d%27organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale%20%28DOGA%29.md) | Décret d'organisation du Gouvernement et de l'administration cantonale | DOGA | 2005-01-01 | 2006-09-01 |
 | [172.111.151](172.111.151%20Ordonnance%20concernant%20le%20Bureau%20de%20la%20condition%20f%C3%A9minine.md) | Ordonnance concernant le Bureau de la condition féminine |  | 1985-10-15 | 1985-10-15 |
 | [172.111.215](172.111.215%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20au%20D%C3%A9partement%20de%20l%27Environnement%20et%20de%20l%27Equipement%20de%20la%20conclusion%E2%80%A6.md) | Ordonnance portant délégation au Département de l'Environnement et de l'Equipement de la conclusion de mandats et d'accords de prestation avec la Confédération relatifs à la réalisation de la mensuration officielle |  | 2006-01-10 | 2006-01-10 |
+| [172.111.216](172.111.216%20Ordonnance%20concernant%20le%20r%C3%A8glement%20des%20sinistres%20relatifs%20%C3%A0%20la%20responsabilit%C3%A9%20civile%20de%20l%27Etat.md) | Ordonnance concernant le règlement des sinistres relatifs à la responsabilité civile de l'Etat |  | 2006-09-15 | 2006-09-15 |
 | [172.356](172.356%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20journali%C3%A8res%20et%20de%20d%C3%A9placement%20des%20membres%20de%20commissions%E2%80%A6.md) | Ordonnance concernant les indemnités journalières et de déplacement des membres de commissions cantonales |  | 1988-06-01 | 1988-06-01 |
 | [172.411](172.411%20Loi%20sur%20le%20Conseil%20consultatif%20des%20Jurassiens%20domicili%C3%A9s%20%C3%A0%20l%E2%80%99ext%C3%A9rieur%20de%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6.md) | Loi sur le Conseil consultatif des Jurassiens domiciliés à l’extérieur de la République et Canton du Jura |  | 1991-03-01 | 1991-03-01 |
 | [172.441](172.441%20Loi%20instituant%20le%20Conseil%20scolaire.md) | Loi instituant le Conseil scolaire |  | 1983-01-01 | 1983-01-01 |
