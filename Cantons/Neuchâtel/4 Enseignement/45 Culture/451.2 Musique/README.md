@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [451.201.020](451.201.020%20R%C3%A8glement%20concernant%20les%20frais%20d%E2%80%99immatriculation%2C%20les%20%C3%A9moluments%20administratifs%20et%20les%20%C3%A9colages%E2%80%A6.md) | Règlement concernant les frais d’immatriculation, les émoluments administratifs et les écolages du Conservatoire neuchâtelois |  | 2005-08-10 | 2006-08-01 |
 | [451.201.03](451.201.03%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27engagement%20de%20charg%C3%A9s%20de%20mission%20au%20Conservatoire%20neuch%C3%A2telois.md) | Arrêté relatif à l'engagement de chargés de mission au Conservatoire neuchâtelois |  | 1997-02-01 | 2006-05-24 |
 | [451.201.05](451.201.05%20R%C3%A8glement%20des%20%C3%A9tudes%20et%20des%20examens%20du%20Conservatoire%20neuch%C3%A2telois.md) | Règlement des études et des examens du Conservatoire neuchâtelois |  | 2005-08-10 | 2006-05-24 |
+| [451.201.06](451.201.06%20R%C3%A8glement%20transitoire%20des%20%C3%A9tudes%20Bachelor%20du%20Conservatoire%20de%20musique%20neuch%C3%A2telois.md) | Règlement transitoire des études Bachelor du Conservatoire de musique neuchâtelois |  | 2006-09-18 | 2006-09-18 |
