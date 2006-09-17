@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -20,4 +20,5 @@
 | [419.200](419.200%20R%C3%A8glement%20d%27%C3%A9tudes%20concernant%20les%20fili%C3%A8res%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais.md) | Règlement d'études concernant les filières de la Haute école spécialisée santé-social Valais |  | 2006-08-01 | 2006-08-01 |
 | [419.201](419.201%20R%C3%A8glement%20sur%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Règlement sur le statut du personnel de la Haute école spécialisée santé-social Valais (HEVs2) |  | 2004-10-01 | 2004-10-01 |
 | [419.202](419.202%20R%C3%A8glement%20fixant%20le%20traitement%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Règlement fixant le traitement du personnel de la Haute école spécialisée santé-social Valais (HEVs2) |  | 2004-10-01 | 2004-10-01 |
+| [419.205](419.205%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20d%27%C3%A9tudes%20%C3%A0%20percevoir%20des%20%C3%A9tudiants%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HEVs2%29.md) | Arrêté concernant les taxes d'études à percevoir des étudiants de la Haute école spécialisée santé-social Valais (HEVs2) |  | 2006-09-18 | 2006-09-18 |
 | [419.4](419.4%20Loi%20d%27adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20%C3%A9cole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20romande.md) | Loi d'adhésion à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande |  | 2003-09-15 | 2003-09-15 |
