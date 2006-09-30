@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [611.101](611.101%20Ordonnance%20concernant%20la%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20financi%C3%A8res%20du%20Conseil%20d%27Etat%20aux%20d%C3%A9partements%E2%80%A6.md) | Ordonnance concernant la délégation de compétences financières du Conseil d'Etat aux départements et aux services |  | 2005-08-01 | 2005-08-01 |
 | [611.102](611.102%20Ordonnance%20sur%20la%20gestion%20financi%C3%A8re%20des%20communes%20%28OGFCo%29.md) | Ordonnance sur la gestion financière des communes | OGFCo | 2004-07-01 | 2004-07-01 |
 | [611.103](611.103%20R%C3%A8glement%20concernant%20la%20repr%C3%A9sentation%20de%20l%27Etat%20devant%20les%20tribunaux.md) | Règlement concernant la représentation de l'Etat devant les tribunaux |  | 1989-06-09 | 1989-06-09 |
+| [611.104](611.104%20Ordonnance%20concernant%20les%20proc%C3%A9dures%20d%27encaissement%20et%20de%20recouvrement.md) | Ordonnance concernant les procédures d'encaissement et de recouvrement |  | 2006-10-01 | 2006-10-01 |
 | [611.105](611.105%20Ordonnance%20sur%20le%20controlling%20des%20finances%2C%20du%20personnel%20et%20des%20prestations.md) | Ordonnance sur le controlling des finances, du personnel et des prestations |  | 2005-08-01 | 2005-08-01 |
 | [611.20](611.20%20D%C3%A9cret%20concernant%20les%20mesures%20structurelles%202005-2009.md) | Décret concernant les mesures structurelles 2005-2009 |  | 2005-09-14 | 2005-09-14 |
 | [612.1](612.1%20Loi%20sur%20le%20frein%20aux%20d%C3%A9penses%20et%20%C3%A0%20l%27endettement.md) | Loi sur le frein aux dépenses et à l'endettement |  | 2005-01-01 | 2005-01-01 |
