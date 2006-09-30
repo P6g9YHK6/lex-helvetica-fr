@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [428.83](428.83%20Ordonnance%20sur%20la%20formation%20bachelor%20en%20soins%20infirmiers%20%C3%A0%20la%20Haute%20Ecole%20de%20sant%C3%A9%20Fribourg.md) | Ordonnance sur la formation bachelor en soins infirmiers à la Haute Ecole de santé Fribourg |  | 2006-09-01 | 2006-09-01 |
 | [428.84](428.84%20Ecole%20du%20personnel%20soignant.md) | Ecole du personnel soignant |  | 2006-05-11 | 2006-05-11 |
 | [428.9](428.9%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20travail%20social.md) | Loi sur la Haute Ecole fribourgeoise de travail social |  | 2006-01-01 | 2006-01-01 |
+| [428.92](428.92%20Ordonnance%20concernant%20la%20finance%20d%E2%80%99inscription%20et%20les%20taxes%20de%20cours%20pour%20la%20formation%20initiale%E2%80%A6.md) | Ordonnance concernant la finance d’inscription et les taxes de cours pour la formation initiale à la Haute Ecole fribourgeoise de travail social |  | 2006-10-01 | 2006-10-01 |
