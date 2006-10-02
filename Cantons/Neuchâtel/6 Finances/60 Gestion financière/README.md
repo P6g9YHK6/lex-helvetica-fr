@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20l%27engagement%20de%20d%C3%A9penses%20et%20les%20demandes%20de%20cr%C3%A9dits%20compl%C3%A9mentaires%E2%80%A6.md) | Arrêté concernant l'engagement de dépenses et les demandes de crédits complémentaires des départements |  | 1992-01-01 | 2006-05-24 |
 | [601.08](601.08%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20disponibilit%C3%A9s%20des%20fonds%20qui%20appartiennent%20%C3%A0%20l%27Etat%20ou%20qui%20sont%E2%80%A6.md) | Arrêté concernant le placement des disponibilités des fonds qui appartiennent à l'Etat ou qui sont gérés par l'Etat |  | 2004-01-01 | 2006-05-24 |
 | [601.10](601.10%20D%C3%A9cret%20concernant%20l%27amortissement%20des%20diff%C3%A9rents%20postes%20de%20l%27actif%20des%20bilans%20de%20l%27Etat%E2%80%A6.md) | Décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes |  | 1980-10-21 | 1980-10-21 |
+| [601.23](601.23%20D%C3%A9cret%20relatif%20%C3%A0%20l%E2%80%99utilisation%20du%20fonds%20destin%C3%A9%20aux%20r%C3%A9formes%20de%20structures%20de%20l%E2%80%99Etat.md) | Décret relatif à l’utilisation du fonds destiné aux réformes de structures de l’Etat |  | 2006-10-03 | 2006-10-03 |
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2006-05-24 |
 | [601.50](601.50%20R%C3%A8glement%20concernant%20l%27inspection%20des%20finances%20de%20l%27Etat.md) | Règlement concernant l'inspection des finances de l'Etat |  | 2005-01-01 | 2006-05-24 |
 | [601.60](601.60%20Arr%C3%AAt%C3%A9%20concernant%20les%20relocalisations%20et%20l%27am%C3%A9nagement%20des%20locaux%20des%20unit%C3%A9s%20de%20l%27administration%E2%80%A6.md) | Arrêté concernant les relocalisations et l'aménagement des locaux des unités de l'administration cantonale |  | 2000-06-28 | 2006-03-08 |
