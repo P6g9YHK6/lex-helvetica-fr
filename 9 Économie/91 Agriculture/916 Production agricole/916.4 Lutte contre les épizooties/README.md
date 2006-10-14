@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [916.443.11](916.443.11%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20et%20de%20produits%E2%80%A6%20%28OITE%29.md) | Ordonnance du 20 avril 1988 concernant l'importation, le transit et l'exportation d'animaux et de produits d'animaux (OITE) | OITE | 1988-06-01 | 2006-01-01 ([RO 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [916.443.40](916.443.40%20Ordonnance%20de%20l%27OVF%20%281-06%29%20instituant%20des%20mesures%20temporaires%20%C3%A0%20la%20fronti%C3%A8re%20pour%20lutter%20contre%E2%80%A6.md) | Ordonnance de l'OVF (1/06) du 16 mars 2006 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique |  | 2006-04-04 | 2006-09-26 ([RO 2006 3725](https://fedlex.data.admin.ch/eli/oc/2006/568)) |
 | [916.443.41](916.443.41%20Ordonnance%20de%20l%27OVF%20%282-06%29%20instituant%20des%20mesures%20temporaires%20applicables%20%C3%A0%20l%27importation%E2%80%A6.md) | Ordonnance de l'OVF (2/06) du 16 mars 2006 instituant des mesures temporaires applicables à l'importation et au transit de volailles de rente et de produits issus de ces volailles en provenance de France et des Pays-Bas |  | 2006-04-04 | 2006-04-04 ([RO 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
+| [916.443.42](916.443.42%20Ordonnance%20de%20l%27OVF%20%283-06%29%20fixant%20la%20liste%20des%20r%C3%A9gions%20o%C3%B9%20le%20risque%20d%27introduction%20de%20la%20peste%E2%80%A6.md) | Ordonnance de l'OVF (3/06) du 29 septembre 2006 fixant la liste des régions où le risque d'introduction de la peste aviaire classique est élevé |  | 2006-10-15 | 2006-10-15 ([RO 2006 4105](https://fedlex.data.admin.ch/eli/oc/2006/602)) |
 | [916.472](916.472%20Ordonnance%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20l%E2%80%99Office%20v%C3%A9t%C3%A9rinaire%20f%C3%A9d%C3%A9ral%20%28OEVET%29.md) | Ordonnance concernant les émoluments perçus par l’Office vétérinaire fédéral (OEVET) | OEVET | 1986-01-01 | 2006-08-01 ([RO 2006 2709](https://fedlex.data.admin.ch/eli/oc/2006/418)) |
