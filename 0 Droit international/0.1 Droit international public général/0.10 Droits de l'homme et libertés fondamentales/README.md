@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -26,4 +26,5 @@
 | [0.106](0.106%20Convention%20europ%C3%A9enne%20pour%20la%20pr%C3%A9vention%20de%20la%20torture%20et%20des%20peines%20ou%20traitements%20inhumains%E2%80%A6%20%281987%29.md) | Convention européenne du 26 novembre 1987 pour la prévention de la torture et des peines ou traitements inhumains ou dégradants (avec annexe) |  | 1989-02-01 | 2006-07-06 ([RO 2006 2969](https://fedlex.data.admin.ch/eli/oc/2006/454)) |
 | [0.107](0.107%20Convention%20relative%20aux%20droits%20de%20l%27enfant%20%281989%29.md) | Convention du 20 novembre 1989 relative aux droits de l'enfant |  | 1997-03-26 | 2004-04-08 ([RO 2004 3877](https://fedlex.data.admin.ch/eli/oc/2004/537)) |
 | [0.107.1](0.107.1%20Protocole%20facultatif%20%C3%A0%20la%20Convention%20relative%20aux%20droits%20de%20l%27enfant%2C%20concernant%20l%27implication%E2%80%A6%20%282000%29.md) | Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés |  | 2002-07-26 | 2006-01-18 ([RO 2006 593](https://fedlex.data.admin.ch/eli/oc/2006/84)) |
+| [0.107.2](0.107.2%20Protocole%20facultatif%20%C3%A0%20la%20Convention%20relative%20aux%20droits%20de%20l%27enfant%2C%20concernant%20la%20vente%E2%80%A6%20%282000%29.md) | Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants |  | 2006-10-19 | 2006-10-19 ([RO 2006 5441](https://fedlex.data.admin.ch/eli/oc/2006/824)) |
 | [0.108](0.108%20Convention%20sur%20l%27%C3%A9limination%20de%20toutes%20les%20formes%20de%20discrimination%20%C3%A0%20l%27%C3%A9gard%20des%20femmes%20%281979%29.md) | Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes |  | 1997-04-26 | 2006-01-25 ([RO 2006 1145](https://fedlex.data.admin.ch/eli/oc/2006/203)) |
