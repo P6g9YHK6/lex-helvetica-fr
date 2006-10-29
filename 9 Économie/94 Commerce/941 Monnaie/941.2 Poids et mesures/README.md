@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [941.214](941.214%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20pesage%20%C3%A0%20fonctionnement%20automatique%20%28OIPA%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de pesage à fonctionnement automatique (OIPA) |  | 2006-10-30 | 2006-10-30 ([RO 2006 1545](https://fedlex.data.admin.ch/eli/oc/2006/248)) |
 | [941.231](941.231%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20l%27%C3%A9nergie%20thermique.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de l'énergie thermique |  | 2006-10-30 | 2006-10-30 ([RO 2006 1569](https://fedlex.data.admin.ch/eli/oc/2006/249)) |
 | [941.241](941.241%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20quantit%C3%A9s%20de%20gaz.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de quantités de gaz |  | 2006-10-30 | 2006-10-30 ([RO 2006 1591](https://fedlex.data.admin.ch/eli/oc/2006/250)) |
+| [941.242](941.242%20Ordonnance%20du%20DFJP%20sur%20les%20appareils%20mesureurs%20des%20gaz%20d%E2%80%99%C3%A9chappement%20des%20moteurs%20%C3%A0%20combustion%20%28OAGE%29.md) | Ordonnance du DFJP sur les appareils mesureurs des gaz d’échappement des moteurs à combustion (OAGE) | OAGE | 2006-10-30 | 2006-10-30 ([RO 2006 1599](https://fedlex.data.admin.ch/eli/oc/2006/251)) |
 | [941.261](941.261%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20officielle%20de%20vitesse%20pour%20la%20circulation%E2%80%A6%20%28OIV%29.md) | Ordonnance du DFJP du 1<sup>er</sup> mars 1999 sur les instruments de mesure officielle de vitesse pour la circulation routière (OIV) | OIV | 1999-04-01 | 1999-04-01 ([RO 1999 1388](https://fedlex.data.admin.ch/eli/oc/1999/200)) |
 | [941.281.1](941.281.1%20Ordonnance%20sur%20les%20prescriptions%20techniques%20concernant%20les%20d%C3%A9clarations%20de%20quantit%C3%A9%20figurant%E2%80%A6.md) | Ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels |  | 1998-07-01 | 2003-08-03 ([RO 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.291.4](941.291.4%20Ordonnance%20du%20DFE%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20d%27accr%C3%A9ditation.md) | Ordonnance du DFE du 27 février 1992 sur la Commission fédérale d'accréditation |  | 1992-03-01 | 2006-04-01 ([RO 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
