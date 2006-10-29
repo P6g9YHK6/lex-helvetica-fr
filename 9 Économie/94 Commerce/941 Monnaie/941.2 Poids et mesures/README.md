@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [941.201](941.201%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20longueur%20%28OIMLo%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de longueur (OIMLo) | OIMLo | 2006-10-30 | 2006-10-30 ([RO 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Ordonnance%20sur%20les%20instruments%20de%20mesure%20%28OIMes%29.md) | Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes) | OIMes | 2006-10-30 | 2006-10-30 ([RO 2006 1453](https://fedlex.data.admin.ch/eli/oc/2006/245)) |
+| [941.211](941.211%20Ordonnance%20du%20DFJP%20sur%20les%20mesures%20de%20volume.md) | Ordonnance du DFJP du 19 mars 2006 sur les mesures de volume |  | 2006-10-30 | 2006-10-30 ([RO 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
 | [941.213](941.213%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20pesage%20%C3%A0%20fonctionnement%20non%20automatique%20%28OIPNA%29.md) | Ordonnance du DFJP du 16 avril 2004 sur les instruments de pesage à fonctionnement non automatique (OIPNA) |  | 2004-05-01 | 2004-05-01 ([RO 2004 2093](https://fedlex.data.admin.ch/eli/oc/2004/243)) |
 | [941.221.1](941.221.1%20Ordonnance%20sur%20les%20instruments%20de%20pesage.md) | Ordonnance du 15 août 1986 sur les instruments de pesage |  | 1987-01-01 | 2004-05-01 ([RO 2004 2119](https://fedlex.data.admin.ch/eli/oc/2004/244)) |
 | [941.261](941.261%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20officielle%20de%20vitesse%20pour%20la%20circulation%E2%80%A6%20%28OIV%29.md) | Ordonnance du DFJP du 1<sup>er</sup> mars 1999 sur les instruments de mesure officielle de vitesse pour la circulation routière (OIV) | OIV | 1999-04-01 | 1999-04-01 ([RO 1999 1388](https://fedlex.data.admin.ch/eli/oc/1999/200)) |
