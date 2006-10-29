@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [414.10](414.10%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-08-15 | 2005-08-15 |
-| [414.11](414.11%20D%C3%A9cret%20portant%20sur%20les%20%C3%A9tablissements%20scolaires%20de%20la%20formation%20professionnelle.md) | Décret portant sur les établissements scolaires de la formation professionnelle |  | 2005-08-15 | 2005-08-15 |
+| [414.11](414.11%20D%C3%A9cret%20portant%20sur%20les%20%C3%A9tablissements%20scolaires%20de%20la%20formation%20professionnelle.md) | Décret portant sur les établissements scolaires de la formation professionnelle |  | 2005-08-15 | 2006-10-30 |
 | [414.110](414.110%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle.md) | Règlement d'application de la loi sur la formation professionnelle |  | 2005-01-01 | 2006-08-21 |
 | [414.110.02](414.110.02%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20des%20cours%20interentreprises%20dans%20le%20canton%20et%20hors%20du%20canton.md) | Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton |  | 2003-08-01 | 2006-05-24 |
 | [414.110.05](414.110.05%20Arr%C3%AAt%C3%A9%20autorisant%20l%27adh%C3%A9sion%20%C3%A0%20la%20convention%20sur%20les%20contributions%20%C3%A9quitables%20des%20cantons%20aux%20%C3%A9coles%E2%80%A6%20%281991%29.md) | Arrêté autorisant l'adhésion à la convention sur les contributions équitables des cantons aux écoles professionnelles |  | 1991-09-30 | 2006-05-24 |
