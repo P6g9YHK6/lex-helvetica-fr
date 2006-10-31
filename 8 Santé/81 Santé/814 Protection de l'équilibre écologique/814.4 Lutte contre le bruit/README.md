@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.41](814.41%20Ordonnance%20sur%20la%20protection%20contre%20le%20bruit%20%28OPB%29.md) | Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB) | OPB | 1987-04-01 | 2004-10-01 ([RO 2004 4167](https://fedlex.data.admin.ch/eli/oc/2004/623)) |
+| [814.41](814.41%20Ordonnance%20sur%20la%20protection%20contre%20le%20bruit%20%28OPB%29.md) | Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB) | OPB | 1987-04-01 | 2006-11-01 ([RO 2006 3693](https://fedlex.data.admin.ch/eli/oc/2006/562)) |
