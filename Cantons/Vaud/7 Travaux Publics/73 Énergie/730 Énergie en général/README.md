@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [730.01](730.01%20Loi%20sur%20l%27%C3%A9nergie%20%28LVLEne%29.md) | Loi sur l'énergie | LVLEne | 2006-09-01 | 2006-09-01 |
-| [730.01.1](730.01.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9tablissement%20des%20lignes%20%C3%A9lectriques%20%C3%A0%20fort%20et%20%C3%A0%20faible%20courant%20%28ALEFF%29%20%281903%29.md) | Arrêté concernant l'établissement des lignes électriques à fort et à faible courant | ALEFF | 1903-01-13 | - |
 | [730.01.1](730.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | Règlement d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2006-11-01 |
 | [730.01.5](730.01.5%20R%C3%A8glement%20sur%20le%20Fonds%20pour%20l%27%C3%A9nergie%20%28RF-Ene%29.md) | Règlement sur le Fonds pour l'énergie | RF-Ene | 2006-11-01 | 2006-11-01 |
 | [730.05.1](730.05.1%20R%C3%A8glement%20sur%20l%27utilisation%20des%20pompes%20%C3%A0%20chaleur%20%28RPCh%29.md) | Règlement sur l'utilisation des pompes à chaleur | RPCh | 1999-05-26 | 1999-05-26 |
