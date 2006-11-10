@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 157](https://img.shields.io/badge/Actes-157-A3261F)
+![Actes: 158](https://img.shields.io/badge/Actes-158-A3261F)
 
 ## Domaines
 
@@ -167,4 +167,5 @@
 | [0.142.117.672](0.142.117.672%20Accord%20avec%20le%20Cabinet%20des%20ministres%20d%27Ukraine%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%E2%80%A6%20%282003%29.md) | Accord du 11 juillet 2003 entre le Conseil fédéral suisse et le Cabinet des ministres d'Ukraine sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 2004-01-01 | 2004-01-01 ([RO 2004 2417](https://fedlex.data.admin.ch/eli/oc/2004/280)) |
 | [0.142.117.679](0.142.117.679%20Accord%20avec%20le%20Cabinet%20des%20Ministres%20de%20l%27Ukraine%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%E2%80%A6%20%282003%29.md) | Accord du 11 juillet 2003 entre le Conseil fédéral suisse et le Cabinet des Ministres de l'Ukraine relatif à la réadmission des personnes en situation irrégulière (avec annexe) |  | 2004-10-01 | 2004-10-01 ([RO 2005 93](https://fedlex.data.admin.ch/eli/oc/2005/20)) |
 | [0.142.117.855](0.142.117.855%20%C3%89change%20de%20lettres%20avec%20le%20Venezuela%20concernant%20la%20suppression%20r%C3%A9ciproque%20des%20visas%20pour%E2%80%A6%20%281988%29.md) | Échange de lettres du 14 septembre 1988 entre la Suisse et le Venezuela concernant la suppression réciproque des visas pour les titulaires de passeports diplomatiques, de service ou spéciaux |  | 1988-10-14 | 1988-10-14 ([RO 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
+| [0.142.117.899](0.142.117.899%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20socialiste%20du%20Vietnam%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%282006%29.md) | Accord du 12 septembre 2006 entre le Conseil fédéral suisse et le Gouvernement de la République socialiste du Vietnam relatif à la réadmission de citoyens vietnamiens en situation irrégulière |  | 2006-11-11 | 2006-11-11 ([RO 2007 175](https://fedlex.data.admin.ch/eli/oc/2007/35)) |
 | [0.142.118.189](0.142.118.189%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20de%20Yougoslavie%20relatif%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Accord du 3 juillet 1997 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale de Yougoslavie relatif au rapatriement et à la réadmission de ressortissants suisses et yougoslaves sous obligation de départ (avec prot. et annexes) |  | 2004-04-29 | 2004-04-29 ([RO 2004 3579](https://fedlex.data.admin.ch/eli/oc/2004/487)) |
