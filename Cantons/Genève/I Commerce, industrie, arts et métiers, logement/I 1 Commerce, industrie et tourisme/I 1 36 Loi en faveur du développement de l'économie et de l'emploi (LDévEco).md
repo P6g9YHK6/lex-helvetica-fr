@@ -4,13 +4,13 @@ nr: "I 1 36"
 title: "Loi en faveur du développement de l'économie et de l'emploi"
 short: "LDévEco"
 link: "https://www.lexfind.ch/fe/de/tol/31223"
-version_date: "2006-03-11"
+version_date: "2006-11-14"
 type: "Loi"
 in_force_since: "2005-03-01"
 source_format: "pdf"
 ---
 
-# Loi en faveur du développement de l'économie et de l'emploi
+# Loi en faveur du développement de l'économie et de l'emploi (LDévEco)
 
 Tableau historique
 
@@ -49,7 +49,7 @@ La présente loi ne confère aucun droit automatique à une aide financière, à
 
 ### Art. 5(3) Office de la promotion économique <a id="art-5"></a>
 
-Missions générales 1 L'office de la promotion économique (ci-après : l'office), rattaché au département de l'économie et de la santé, met en œuvre les orientations arrêtées par le Conseil d'Etat en vertu de l'article 4 de la présente loi et veille à la cohérence des conditions-cadre appliquées aux entreprises. 2 L'office promeut l'économie genevoise à l'intérieur et à l'extérieur du canton et développe la diversité de son tissu économique en tenant compte des impératifs liés au développement durable, notamment en :
+Missions générales 1 L'office de la promotion économique (ci-après : l'office), rattaché au département de l'économie et de la santé, (4) met en œuvre les orientations arrêtées par le Conseil d'Etat en vertu de l'article 4 de la présente loi et veille à la cohérence des conditions-cadre appliquées aux entreprises. 2 L'office promeut l'économie genevoise à l'intérieur et à l'extérieur du canton et développe la diversité de son tissu économique en tenant compte des impératifs liés au développement durable, notamment en :
 
 - a) favorisant la création de nouvelles entreprises dans le canton;
 - b) facilitant le développement des entreprises qui y sont installées;
@@ -79,7 +79,7 @@ Missions 1 Un conseil stratégique de la promotion économique (ci-après : cons
 - b) 4 représentants issus de l'université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 - c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
 
-3 Le Conseil d'Etat veille à une représentation équitable des deux sexes. 4 Le directeur de l'office et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d'autres personnes en fonction des objets qu'il aborde. Périodicité 5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d'Etat chargé du département l'économie et de la santé ou du suppléant qu'il désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d'un ordre du jour qu'ils proposent.
+3 Le Conseil d'Etat veille à une représentation équitable des deux sexes. 4 Le directeur de l'office et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d'autres personnes en fonction des objets qu'il aborde. Périodicité 5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d'Etat chargé du département de l'économie et de la santé (4) ou du suppléant qu'il désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d'un ordre du jour qu'ils proposent.
 
 ### Art. 7 Information <a id="art-7"></a>
 
@@ -99,9 +99,7 @@ Missions 1 Un conseil stratégique de la promotion économique (ci-après : cons
 
 2 L'office effectue une première analyse des dossiers d'entreprise et des projets qui lui sont soumis puis les adresse aux organismes d'aide compétents. 3 L'office favorise le suivi des dossiers pour lesquels il est intervenu auprès des organismes compétents et s'assure d'une bonne coordination des aides.
 
-##### Art. 9(3) <a id="art-9"></a>
-
-##### Art. 10(3) <a id="art-10"></a>
+### [Art. 9, 10](3)
 
 ## Chapitre IV Autres mesures
 
@@ -125,7 +123,7 @@ Principe 1 Dans les limites de la législation fiscale, le Conseil d'Etat peut a
 
 L'Etat sollicite les aides fédérales en matière de promotion économique, de recherche et de développement et les coordonne avec les mesures prévues par la présente loi.
 
-## Chapitre V Dispositions finales
+## Chapitre V Dispositions finales et transitoires
 
 ### Art. 16 Dispositions d'application <a id="art-16"></a>
 
@@ -146,4 +144,5 @@ Modifications :
 | 1. n.t. : 9 | 28.02.2003 | 08.05.2003 |
 |---|---|---|
 | 2. n. : 5/2e | 02.12.2004 | 01.03.2005 |
-| 3. n.t. :5, chap. III, 8; a. :9, 10 | 01.12.2005 | 11.03.2006 |
+| 3. n.t. : 5, chap. III, 8; a. : 9, 10 | 01.12.2005 | 11.03.2006 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (5, 6) | 14.11.2006 | 14.11.2006 |
