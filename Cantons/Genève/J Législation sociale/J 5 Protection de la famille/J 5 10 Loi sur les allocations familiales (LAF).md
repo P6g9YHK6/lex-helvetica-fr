@@ -4,7 +4,7 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2004-10-01"
+version_date: "2006-11-14"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
@@ -162,7 +162,7 @@ Les associations qui veulent obtenir une autorisation de pratiquer pour une cais
 
 ### Chapitre III Caisses d'allocations familiales publiques
 
-#### Art. 18 Création - Service cantonal d'allocations familiales <a id="art-18"></a>
+#### Art. 18 Création – Service cantonal d'allocations familiales <a id="art-18"></a>
 
 1 Est créé un service cantonal d'allocations familiales, qui est un établissement autonome de droit public rattaché administrativement à la caisse cantonale genevoise de compensation instituée par la loi d'application, du 13 décembre 1947, de la loi fédérale sur l'assurance-vieillesse et survivants. Caisse d'allocations familiales des administrations et institutions cantonales 2 Est créée une caisse d'allocations familiales des administrations et institutions cantonales, qui est un établissement autonome de droit public rattaché administrativement au service cantonal d'allocations familiales, qui reçoit une indemnité pour couvrir les frais de gestion, fixée par le Conseil d'Etat. Caisse d'allocations familiales pour personnes sans activité 3 Est créée une caisse d'allocations familiales pour personnes sans activité, qui est un établissement autonome de droit public rattaché administrativement au service cantonal d'allocations familiales, qui reçoit une indemnité pour couvrir les frais de gestion, fixée par le Conseil d'Etat.
 
@@ -182,7 +182,7 @@ Les caisses calculent et perçoivent les contributions dues par leurs affiliés,
 
 1 Les caisses professionnelles ou interprofessionnelles appliquent la présente loi aux employeurs, aux salariés et aux personnes exerçant une activité indépendante. 2 La caisse d'allocations familiales des administrations et institutions cantonales applique la loi aux employeurs et aux salariés. 3 La caisse d'allocations familiales pour personnes sans activité applique la loi aux personnes sans activité lucrative ainsi qu'au personnel de maison. 4 Le service cantonal d'allocations familiales applique la loi aux employeurs, aux salariés et aux personnes exerçant une activité indépendante. Il veille en outre au respect de l'obligation de s'affilier à une caisse d'allocations familiales et tient un fichier central de tous les affiliés.
 
-#### Art. 23 Affiliation à une caisse d'allocations familiales - Employeurs <a id="art-23"></a>
+#### Art. 23 Affiliation à une caisse d'allocations familiales – Employeurs <a id="art-23"></a>
 
 1 Doit obligatoirement être affilié à une caisse quiconque a qualité d'employeur au sens de l'article 12 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, s'il possède un établissement stable dans le canton. L'alinéa 2 ainsi que les accords visés à l'article 45, alinéa 2, sont réservés. 2 L'alinéa 1 n'est pas applicable aux :
 
@@ -215,7 +215,7 @@ Les allocations familiales sont financées par :
 1 Les employeurs visés à l'article 23, alinéa 1, paient la contribution fixée en pour-cent des salaires soumis à cotisations dans l'assurance-vieillesse et survivants fédérale, versés aux personnes dépendantes de l'établissement stable qu'ils possèdent dans le canton. 2 Les personnes de condition indépendante et les salariés d'un employeur non tenu de cotiser à l'assurance-vieillesse et survivants paient la contribution fixée en pour-cent des revenus soumis à cotisations dans l'assurance-vieillesse et survivants jusqu'à un montant maximum de 243 000 F par année. 3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d'un employeur exempt de l'AVS, qu'ils soient affiliés auprès d'une caisse d'allocation familiale privée ou publique. Ce taux est fixé chaque année, en juillet, par le Conseil d'Etat de manière à couvrir, l'année suivante, les frais découlant de l'application de la présente loi. 4 Les contributions versées aux caisses d'allocations familiales sont affectées exclusivement :
 
 - a) au paiement des allocations familiales;
-- b) au financement des allocations d'encouragement à la formation prévues par l'article 120A de la loi sur l'orientation, la formation et le travail des jeunes gens, du 25 juin 1985, et par l'article 36A de la loi sur l'encouragement aux études, du 4 octobre 1989;
+- b) au financement des allocations d'encouragement à la formation prévues par l'article 120A de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, et par l'article 36A de la loi sur l'encouragement aux études, du 4 octobre 1989;
 - c) à la compensation des charges effectuée par le fonds cantonal de compensation des allocations familiales;
 - d) à la couverture des frais de gestion dont le taux maximal est fixé par le Conseil d'Etat;
 - e) à l'approvisionnement du fonds de réserve.
@@ -242,7 +242,7 @@ Les allocations familiales sont financées par :
 
 - a) 1 président désigné par le Conseil d'Etat;
 - b) 4 membres désignés par les partenaires sociaux en fonction de leurs compétences en matière d'assurances sociales et de gestion financières, à raison de deux pour l'Union des associations patronales genevoises et 2 pour la Communauté genevoise d'action syndicale;
-- c) 1 représentant du département de la solidarité et de l'emploi.
+- c) 1 représentant du département de la solidarité et de l'emploi. (10)
 
 5 Le fonds est exonéré des impôts cantonaux et communaux. 6 Le contrôle périodique du fonds est assuré par l'Inspection cantonale des finances. 7 Le Conseil d'Etat fixe par règlement les compétences et le fonctionnement du fonds de compensation et de son conseil d'administration.
 
@@ -338,7 +338,7 @@ est passible des arrêts ou d'une amende de 2 000 F au plus, ou des deux peines 
 
 ### Art. 45 Droit supplétif et dérogatoire <a id="art-45"></a>
 
-1 Pour tout ce qui n'est pas expressément réglé par la présente loi, il est fait renvoi, par analogie, à la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20 décembre 1946, ainsi qu'à la loi fédérale sur la partie générale des assurances sociales (LPGA), du 6 octobre 2000.(9) Renvoi à la LAVS - Conflits de loi et de compétence 2 A l'effet de coordonner la législation genevoise sur les allocations familiales avec celle des autres cantons, de la Confédération, des organisations internationales établies à Genève ou encore avec celle de pays étrangers et de régler des conflits de compétence, le Conseil d'Etat reçoit tous pouvoirs pour conclure des accords pouvant déroger aux règles de la présente loi ou pour proposer aux autorités fédérales compétentes la conclusion de conventions internationales ou leur modification. Statut des frontaliers 3 En dérogation à l'article 7, alinéa 1, l'enfant d'un travailleur frontalier a droit à l'allocation pour enfant jusqu'à la fin du mois au cours duquel il atteint l'âge de 18 ans. Statut des requérants d'asile 4 Les requérants d'asile au bénéfice de subsides de l'assistance publique fédérale n'ont pas droit aux allocations familiales prévues par la présente loi. Pour les requérants d'asile qui ne perçoivent pas ou plus de subsides de l'assistance publique fédérale, le droit aux allocations familiales pour leurs enfants vivant à l'étranger est régi par l'article 84 de la loi fédérale sur l'asile, du 26 juin 1998, et de ses dispositions d'exécution.(9)
+1 Pour tout ce qui n'est pas expressément réglé par la présente loi, il est fait renvoi, par analogie, à la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20 décembre 1946, ainsi qu'à la loi fédérale sur la partie générale des assurances sociales (LPGA), du 6 octobre 2000.(9) Renvoi à la LAVS – Conflits de loi et de compétence 2 A l'effet de coordonner la législation genevoise sur les allocations familiales avec celle des autres cantons, de la Confédération, des organisations internationales établies à Genève ou encore avec celle de pays étrangers et de régler des conflits de compétence, le Conseil d'Etat reçoit tous pouvoirs pour conclure des accords pouvant déroger aux règles de la présente loi ou pour proposer aux autorités fédérales compétentes la conclusion de conventions internationales ou leur modification. Statut des frontaliers 3 En dérogation à l'article 7, alinéa 1, l'enfant d'un travailleur frontalier a droit à l'allocation pour enfant jusqu'à la fin du mois au cours duquel il atteint l'âge de 18 ans. Statut des requérants d'asile 4 Les requérants d'asile au bénéfice de subsides de l'assistance publique fédérale n'ont pas droit aux allocations familiales prévues par la présente loi. Pour les requérants d'asile qui ne perçoivent pas ou plus de subsides de l'assistance publique fédérale, le droit aux allocations familiales pour leurs enfants vivant à l'étranger est régi par l'article 84 de la loi fédérale sur l'asile, du 26 juin 1998, et de ses dispositions d'exécution.(9)
 
 ### Art. 46 Obligation de collaborer <a id="art-46"></a>
 
@@ -388,3 +388,4 @@ n.t. : 8/3, 16/3, 17/3, 21, 26-27, 30/1, 31; a. : 19, 23/4, 24/4, 28-29, 30/2, 3
 |---|---|---|
 | 8. n.t. : 38; a. : 41 | 14.11.2002 | 01.08.2003 |
 | 9. n. : 38A-38D; n.t. : 30/1, 38, 45/1, 45/4 | 24.06.2004 | 01.10.2004 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (31) | 14.11.2006 | 14.11.2006 |
