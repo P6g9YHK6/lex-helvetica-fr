@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures de fermeture des magasins"
 short: "LHFM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2002-12-01"
+version_date: "2006-11-14"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ La présente loi s'applique à tous les magasins sis sur le territoire du canton
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-Le département de l'économie et de la santé (ci-après : département) est chargé de l'application de la présente loi.
+Le département de l'économie et de la santé(13) (ci-après : département) est chargé de l'application de la présente loi.
 
 ### Art. 3(7) Définitions <a id="art-3"></a>
 
@@ -76,7 +76,7 @@ Sauf dérogation prévue à l'article 7, les expositions commerciales, ainsi que
 Sur requête, le département peut autoriser à être ouverts en dehors des heures d'ouverture des magasins de la spécialité : Hôtels
 
 - a) les boutiques sises à l'intérieur d'hôtels, pour autant que pendant les heures et jours de fermeture imposés aux magasins de la même branche, leurs services soient réservés à la seule clientèle de l'hôtel; Défilés de mode et nouveaux modèles
-- b) les magasins qui désirent organiser des défilés de mode ou des présentations de nouveaux modèles, à la condition qu'il ne soit pratiqué ni vente ni prise de commandes; Inaugurations - Anniversaires
+- b) les magasins qui désirent organiser des défilés de mode ou des présentations de nouveaux modèles, à la condition qu'il ne soit pratiqué ni vente ni prise de commandes; Inaugurations – Anniversaires
 - c) les magasins qui procèdent à une inauguration ou fêtent un anniversaire, à la condition qu'il ne soit pratiqué ni vente ni prise de commandes; Librairies
 - d) les librairies qui organisent des séances de signature, à la condition que seul le ou les ouvrages faisant l'objet de la séance puissent être vendus ou commandés; Expositions d'art
 - e) les magasins, lors de l'inauguration d'une exposition d'art à l'intérieur de l'établissement, à la condition qu'il ne soit pratiqué ni vente ni prise de commandes.
@@ -101,7 +101,7 @@ Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi j
 
 #### Art. 12(5) Pharmacies <a id="art-12"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé.
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé. (13)
 
 #### Art. 13(12) <a id="art-13"></a>
 
@@ -139,7 +139,7 @@ Le département peut autoriser, dans les limites de la loi fédérale sur le tra
 
 #### Art. 19(5) Pharmacies <a id="art-19"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé.
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé. (13)
 
 #### Art. 20(7) Magasins sis dans le voisinage d'un établissement hospitalier <a id="art-20"></a>
 
@@ -238,7 +238,8 @@ Modifications :
 | 2. n.t. : 33 | 29.05.1970 | 21.06.1971 |
 | 3. n.t. : dénomination du département (2) | 21.03.1974 | 04.05.1974 |
 | 4. n. : 14/2, 18/2 | 04.12.1980 | 13.12.1980 |
-| 5. n. : (d. : 4/f-g4/g-h) 4/f, 31A; | 26.06.1981 | 01.09.1981 |
+| 26.06.1981 | 01.09.1981 |
+| 5. n. : (d. : 4/f-g | 4/g-h) 4/f, 31A; |
 
 n.t. : 4/e, 8/1, 12, 14, 16, 18-19, 22/2, 24
 
@@ -260,3 +261,8 @@ n.t. : 9/1, section 3 du chap. II, 14, 15
 | 12. n. : 6; | 24.01.2002 | 01.12.2002 |
 
 n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18; a. : 13
+
+| 13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 14.11.2006 | 14.11.2006 |
+|---|---|---|
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
