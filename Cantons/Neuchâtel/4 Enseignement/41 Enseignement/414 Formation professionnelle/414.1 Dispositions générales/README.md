@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [414.11](414.11%20D%C3%A9cret%20portant%20sur%20les%20%C3%A9tablissements%20scolaires%20de%20la%20formation%20professionnelle.md) | Décret portant sur les établissements scolaires de la formation professionnelle |  | 2005-08-15 | 2006-10-30 |
 | [414.110](414.110%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle.md) | Règlement d'application de la loi sur la formation professionnelle |  | 2005-01-01 | 2006-08-21 |
 | [414.110.02](414.110.02%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20des%20cours%20interentreprises%20du%20secteur%20commercial.md) | Arrêté relatif au subventionnement des cours interentreprises du secteur commercial |  | 2003-08-01 | 2006-05-24 |
+| [414.110.03](414.110.03%20Arr%C3%AAt%C3%A9%20concernant%20le%20portail%20d%E2%80%99entr%C3%A9e%20%28information%20et%20conseil%29%20pour%20la%20reconnaissance%20et%20validation%E2%80%A6.md) | Arrêté concernant le portail d’entrée (information et conseil) pour la reconnaissance et validation des acquis |  | 2006-11-15 | 2006-11-15 |
 | [414.110.05](414.110.05%20Arr%C3%AAt%C3%A9%20autorisant%20l%27adh%C3%A9sion%20%C3%A0%20la%20convention%20sur%20les%20contributions%20%C3%A9quitables%20des%20cantons%20aux%20%C3%A9coles%E2%80%A6.md) | Arrêté autorisant l'adhésion à la convention sur les contributions équitables des cantons aux écoles professionnelles |  | 1991-09-30 | 2006-05-24 |
 | [414.110.06](414.110.06%20Loi%20portant%20adh%C3%A9sion%20%C3%A0%20la%20r%C3%A9vision%20partielle%20du%20concordat%20concernant%20l%27Ecole%20suisse%20d%27ing%C3%A9nieurs%E2%80%A6.md) | Loi portant adhésion à la révision partielle du concordat du 30 juin 1964 concernant l'Ecole suisse d'ingénieurs en agriculture |  | 1991-03-25 | 1991-03-25 |
 | [414.110.1](414.110.1%20R%C3%A8glement%20organique%20des%20lyc%C3%A9es%20d%27enseignement%20professionnel.md) | Règlement organique des lycées d'enseignement professionnel |  | 1999-08-16 | 2006-05-24 |
