@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [0.311.53](0.311.53%20Convention%20relative%20au%20blanchiment%2C%20au%20d%C3%A9pistage%2C%20%C3%A0%20la%20saisie%20et%20%C3%A0%20la%20confiscation%20des%20produits%E2%80%A6%20%281990%29.md) | Convention du 8 novembre 1990 relative au blanchiment, au dépistage, à la saisie et à la confiscation des produits du crime |  | 1993-09-01 | 2005-11-30 ([RO 2006 763](https://fedlex.data.admin.ch/eli/oc/2006/109)) |
 | [0.311.54](0.311.54%20Convention%20des%20Nations%20Unies%20contre%20la%20criminalit%C3%A9%20transnationale%20organis%C3%A9e%20%282000%29.md) | Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée |  | 2006-11-26 | 2006-11-26 ([RO 2006 5861](https://fedlex.data.admin.ch/eli/oc/2006/862)) |
 | [0.311.541](0.311.541%20Protocole%20contre%20le%20trafic%20illicite%20de%20migrants%20par%20terre%2C%20air%20et%20mer%2C%20additionnel%E2%80%A6%20%282000%29.md) | Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée |  | 2006-11-26 | 2006-11-26 ([RO 2006 5899](https://fedlex.data.admin.ch/eli/oc/2006/863)) |
+| [0.311.542](0.311.542%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20des%20Nations%20Unies%20contre%20la%20criminalit%C3%A9%20transnationale%E2%80%A6%20%282000%29.md) | Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants |  | 2006-11-26 | 2006-11-26 ([RO 2006 5917](https://fedlex.data.admin.ch/eli/oc/2006/864)) |
 | [0.311.55](0.311.55%20Convention%20p%C3%A9nale%20sur%20la%20corruption%20%281999%29.md) | Convention pénale du 27 janvier 1999 sur la corruption |  | 2006-07-01 | 2006-07-01 ([RO 2006 2371](https://fedlex.data.admin.ch/eli/oc/2006/366)) |
 | [0.311.551](0.311.551%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20p%C3%A9nale%20sur%20la%20corruption%20%282003%29.md) | Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption |  | 2006-07-01 | 2006-07-01 ([RO 2006 2371](https://fedlex.data.admin.ch/eli/oc/2006/366)) |
 | [0.312.1](0.312.1%20Statut%20de%20Rome%20de%20la%20Cour%20p%C3%A9nale%20internationale%20%281998%29.md) | Statut de Rome de la Cour pénale internationale du 17 juillet 1998 |  | 2002-07-01 | 2006-11-09 ([RO 2007 15](https://fedlex.data.admin.ch/eli/oc/2007/5)) |
