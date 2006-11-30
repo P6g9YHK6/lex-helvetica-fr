@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [0.131.316.3](0.131.316.3%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20sur%20l%27assistance%20mutuelle%20en%20cas%20de%20catastrophe%E2%80%A6%20%282000%29.md) | Accord du 22 mars 2000 entre la Confédération suisse et la République d'Autriche sur l'assistance mutuelle en cas de catastrophe ou d'accident grave |  | 2002-03-01 | 2002-03-01 ([RO 2003 1891](https://fedlex.data.admin.ch/eli/oc/2003/284)) |
 | [0.131.334.9](0.131.334.9%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20sur%20l%27assistance%20mutuelle%20en%20cas%E2%80%A6%20%281987%29.md) | Accord du 14 janvier 1987 entre le Conseil fédéral suisse et le Gouvernement de la République française sur l'assistance mutuelle en cas de catastrophe ou d'accident grave |  | 1989-04-01 | 1989-04-01 ([RO 1989 521](https://fedlex.data.admin.ch/eli/oc/1989/521_521_521)) |
 | [0.131.345.4](0.131.345.4%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20sur%20la%20coop%C3%A9ration%20dans%20le%20domaine%20de%20la%20pr%C3%A9vision%E2%80%A6%20%281995%29.md) | Accord du 2 mai 1995 entre la Confédération suisse et la République italienne sur la coopération dans le domaine de la prévision et de la prévention des risques majeurs et de l'assistance mutuelle en cas de catastrophe naturelle ou imputable à l'activité humaine |  | 1998-05-26 | 1998-05-26 ([RO 2000 1795](https://fedlex.data.admin.ch/eli/oc/2000/274)) |
+| [0.131.351.4](0.131.351.4%20Accord%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20sur%20l%27assistance%20mutuelle%20en%20cas%20de%20catastrophe%E2%80%A6%20%282005%29.md) | Accord du 2 novembre 2005 entre la Confédération suisse et la Principauté de Liechtenstein sur l'assistance mutuelle en cas de catastrophe ou d'accident grave |  | 2006-12-01 | 2006-12-01 ([RO 2007 1](https://fedlex.data.admin.ch/eli/oc/2007/1)) |
