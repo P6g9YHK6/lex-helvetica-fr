@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [748.127.23](748.127.23%20Ordonnance%20sur%20les%20%C3%A9tablissements%20charg%C3%A9s%20de%20la%20formation%20du%20personnel%20d%27entretien%E2%80%A6%20%28OJAR-147%29.md) | Ordonnance du 25 août 2000 sur les établissements chargés de la formation du personnel d'entretien d'aéronefs (OJAR-147) | OJAR-147 | 2000-10-01 | 2000-10-01 ([RO 2000 2424](https://fedlex.data.admin.ch/eli/oc/2000/386)) |
 | [748.127.3](748.127.3%20Ordonnance%201%20sur%20les%20entreprises%20d%27entretien%20d%27a%C3%A9ronefs%20%28OJAR-145%29.md) | Ordonnance 1 du 20 octobre 1995 sur les entreprises d'entretien d'aéronefs (OJAR-145) | OJAR-145 | 1996-01-01 | 2004-04-01 ([RO 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
 | [748.127.4](748.127.4%20Ordonnance%202%20sur%20les%20entreprises%20d%E2%80%99entretien%20d%E2%80%99a%C3%A9ronefs%20%28O%202%20EEA%29.md) | Ordonnance 2 sur les entreprises d’entretien d’aéronefs (O 2 EEA) |  | 2004-04-01 | 2004-04-01 ([RO 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
+| [748.127.6](748.127.6%20Ordonnance%20du%20DETEC%20sur%20l%27applicabilit%C3%A9%20des%20prescriptions%20de%20la%20CE%20dans%20le%20domaine%20de%20la%20s%C3%A9curit%C3%A9%E2%80%A6.md) | Ordonnance du DETEC du 20 novembre 2006 sur l'applicabilité des prescriptions de la CE dans le domaine de la sécurité aérienne |  | 2006-12-01 | 2006-12-01 ([RO 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
 | [748.128](748.128%20Ordonnance%20sur%20la%20d%C3%A9limitation%20entre%20le%20trafic%20de%20lignes%20et%20les%20autres%20genres%20de%20trafic%20commercial.md) | Ordonnance du 11 août 1993 sur la délimitation entre le trafic de lignes et les autres genres de trafic commercial |  | 1993-09-01 | 1993-09-01 ([RO 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Ordonnance%20sur%20l%27infrastructure%20a%C3%A9ronautique%20%28OSIA%29.md) | Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA) | OSIA | 1995-01-01 | 2002-06-01 ([RO 2002 1186](https://fedlex.data.admin.ch/eli/oc/2002/197)) |
 | [748.131.2](748.131.2%20Ordonnance%20sur%20la%20coordination%20des%20cr%C3%A9neaux%20horaires%20dans%20les%20a%C3%A9roports%20%28Ordonnance%E2%80%A6.md) | Ordonnance sur la coordination des créneaux horaires dans les aéroports (Ordonnance sur la coordination des créneaux horaires) |  | 2005-10-01 | 2005-10-01 ([RO 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
