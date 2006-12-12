@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Domaines
 
@@ -19,4 +19,5 @@
 | [802.4](802.4%20Loi%20sur%20l%27Etablissement%20hospitalier%20multisite%20cantonal%20%28LEHM%29.md) | Loi sur l'Etablissement hospitalier multisite cantonal | LEHM | 2005-08-24 | 2006-04-24 |
 | [802.43](802.43%20Arr%C3%AAt%C3%A9%20approuvant%20les%20conventions%20d%E2%80%99int%C3%A9gration%20des%20sites%20hospitaliers%20conclues%20entre%20l%E2%80%99EHM%20et%20leurs%E2%80%A6.md) | Arrêté approuvant les conventions d’intégration des sites hospitaliers conclues entre l’EHM et leurs propriétaires |  | 2006-07-12 | 2006-07-12 |
 | [802.45](802.45%20Arr%C3%AAt%C3%A9%20approuvant%20la%20r%C3%A9mun%C3%A9ration%20des%20membres%20du%20Conseil%20d%27administration%20de%20l%27Etablissement%E2%80%A6.md) | Arrêté approuvant la rémunération des membres du Conseil d'administration de l'Etablissement hospitalier multisite cantonal |  | 2005-10-01 | 2005-10-01 |
+| [802.46](802.46%20Arr%C3%AAt%C3%A9%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20membres%20du%20Conseil%20des%20h%C3%B4pitaux.md) | Arrêté fixant la rémunération des membres du Conseil des hôpitaux |  | 2006-12-13 | 2006-12-13 |
 | [802.6](802.6%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20surveillance%20des%20institutions%20prenant%20en%20charge%20des%20personnes%20sujettes%E2%80%A6.md) | Arrêté relatif à la surveillance des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins |  | 1999-08-16 | 2006-05-24 |
