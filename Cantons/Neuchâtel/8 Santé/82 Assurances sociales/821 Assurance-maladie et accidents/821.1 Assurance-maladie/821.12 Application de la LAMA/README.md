@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 73](https://img.shields.io/badge/Actes-73-A3261F)
+![Actes: 74](https://img.shields.io/badge/Actes-74-A3261F)
 
 ## Actes
 
@@ -68,6 +68,7 @@
 | [821.127.102](821.127.102%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%208%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 8 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 1997-01-01 |
 | [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 1991-01-01 |
 | [821.127.26](821.127.26%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20sur%20les%20transports%20ambulanciers.md) | Arrêté approuvant la convention neuchâteloise sur les transports ambulanciers |  | 2003-01-22 | 2003-01-22 |
+| [821.127.27](821.127.27%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20sur%20les%20transports%20ambulanciers.md) | Arrêté approuvant l'annexe 1 à la convention neuchâteloise sur les transports ambulanciers |  | 2006-12-20 | 2006-12-20 |
 | [821.128](821.128%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20d%27hospitalisation%20hors%20du%20canton%E2%80%A6%20%28urgence%20ou%20n%C3%A9cessit%C3%A9%20m%C3%A9dicale%29.md) | Arrêté approuvant la convention d'hospitalisation hors du canton de domicile en cas de force majeure (urgence ou nécessité médicale) |  | 1994-11-16 | 1994-11-16 |
 | [821.128.01](821.128.01%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20sis%20en%20dehors%20du%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel |  | 1998-08-12 | 1998-08-12 |
 | [821.128.02](821.128.02%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20d%C3%A9coulant%20de%20l%27article%2041%2C%20alin%C3%A9a%203%2C%20LAMal.md) | Arrêté fixant la procédure découlant de l'article 41, alinéa 3, LAMal |  | 2001-08-15 | 2006-05-24 |
