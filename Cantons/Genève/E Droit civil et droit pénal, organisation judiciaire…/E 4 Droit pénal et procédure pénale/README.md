@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -25,7 +25,6 @@
 | [E 4 50.15](E%204%2050.15%20R%C3%A8glement%20du%20service%20du%20patronage%20%28RSP%29.md) | Règlement du service du patronage | RSP | 1994-01-01 | 2006-02-28 |
 | [E 4 55](E%204%2055%20Concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20concernant%20les%20adultes%20et%20les%20jeunes%20adultes%E2%80%A6%20%28CLDPA%29.md) | Concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin | CLDPA | 1989-01-01 | 1989-01-01 |
 | [E 4 55.0](E%204%2055.0%20Loi%20relative%20au%20concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20concernant%20les%20adultes%E2%80%A6%20%28L-CLDPA%29.md) | Loi relative au concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin | L-CLDPA | 1994-06-25 | 2006-02-28 |
-| [E 4 55.01](E%204%2055.01%20Arr%C3%AAt%C3%A9%20constatant%20l%27entr%C3%A9e%20en%20vigueur%20du%20r%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20de%20l%27ex%C3%A9cution%E2%80%A6.md) | Arrêté constatant l'entrée en vigueur du règlement sur le régime progressif de l'exécution des peines et de l'internement des délinquants d'habitude |  | 1989-01-12 | 1989-01-12 |
 | [E 4 55.03](E%204%2055.03%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20de%20l%27ex%C3%A9cution%20des%20peines%20et%20de%20l%27internement%E2%80%A6%20%28RRPEP%29.md) | Règlement sur le régime progressif de l'exécution des peines et de l'internement des délinquants d'habitude | RRPEP | 1989-01-01 | 2005-11-24 |
 | [E 4 55.06](E%204%2055.06%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20d%27une%20phase%20du%20r%C3%A9gime%20de%20fin%20de%20peine%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6%20%28REFPAD%29.md) | Règlement sur l'exécution d'une phase du régime de fin de peine sous forme des arrêts domiciliaires | REFPAD | 1999-09-01 | 1999-09-01 |
 | [E 4 55.08](E%204%2055.08%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20des%20courtes%20peines%20privatives%20de%20libert%C3%A9%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6%20%28RECPAD%29.md) | Règlement sur l'exécution des courtes peines privatives de liberté sous forme des arrêts domiciliaires | RECPAD | 2003-01-01 | 2003-01-01 |
