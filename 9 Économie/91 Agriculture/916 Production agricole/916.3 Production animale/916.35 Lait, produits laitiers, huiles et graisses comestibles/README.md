@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -14,8 +14,5 @@
 | [916.350.4](916.350.4%20Ordonnance%20sur%20l%27exemption%20du%20contingentement%20laitier%20%28OECL%29.md) | Ordonnance du 10 novembre 2004 sur l'exemption du contingentement laitier (OECL) | OECL | 2005-01-01 | 2006-04-01 ([RO 2006 895](https://fedlex.data.admin.ch/eli/oc/2006/159)) |
 | [916.351.0](916.351.0%20Ordonnance%20concernant%20l%27assurance%20et%20le%20contr%C3%B4le%20de%20la%20qualit%C3%A9%E2%80%A6%20%28Ordonnance%20sur%20la%20qualit%C3%A9%20du%20lait%2C%20OQL%29.md) | Ordonnance du 7 décembre 1998 concernant l'assurance et le contrôle de la qualité dans l'économie laitière (Ordonnance sur la qualité du lait, OQL) | OQL | 1999-05-01 | 2002-06-01 ([RO 2002 1409](https://fedlex.data.admin.ch/eli/oc/2002/220)) |
 | [916.351.021.1](916.351.021.1%20Ordonnance%20du%20DFI%20r%C3%A9glant%20l%27hygi%C3%A8ne%20dans%20la%20production%20laiti%C3%A8re%20%28OHyPL%29.md) | Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL) | OHyPL | 2006-01-01 | 2006-01-01 ([RO 2005 6667](https://fedlex.data.admin.ch/eli/oc/2005/824)) |
-| [916.351.021.2](916.351.021.2%20Ordonnance%20du%20DFE%20r%C3%A9glant%20%C3%A0%20l%27assurance%20de%20la%20qualit%C3%A9%20dans%20l%27entreprise%20industrielle%E2%80%A6.md) | Ordonnance du DFE du 13 avril 1999 réglant à l'assurance de la qualité dans l'entreprise industrielle de transformation du lait |  | 1999-05-01 | 2003-02-01 ([RO 2003 346](https://fedlex.data.admin.ch/eli/oc/2003/66)) |
-| [916.351.021.3](916.351.021.3%20Ordonnance%20du%20DFE%20r%C3%A9glant%20l%27assurance%20de%20la%20qualit%C3%A9%20pour%20la%20transformation%20artisanale%20du%20lait.md) | Ordonnance du DFE du 13 avril 1999 réglant l'assurance de la qualité pour la transformation artisanale du lait |  | 1999-05-01 | 2003-02-01 ([RO 2003 350](https://fedlex.data.admin.ch/eli/oc/2003/67)) |
-| [916.351.021.4](916.351.021.4%20Ordonnance%20du%20DFE%20r%C3%A9glant%20l%27assurance%20de%20la%20qualit%C3%A9%20pendant%20l%27affinage%20et%20le%20pr%C3%A9emballage%20du%20fromage.md) | Ordonnance du DFE du 13 avril 1999 réglant l'assurance de la qualité pendant l'affinage et le préemballage du fromage |  | 1999-05-01 | 2003-02-01 ([RO 2003 356](https://fedlex.data.admin.ch/eli/oc/2003/68)) |
 | [916.355.1](916.355.1%20Ordonnance%20sur%20l%27importation%20de%20lait%20et%20de%20produits%20laitiers%2C%20d%27huiles%20et%20de%20graisses%20comestibles%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur l'importation de lait et de produits laitiers, d'huiles et de graisses comestibles, ainsi que de caséines et de caséinates (Ordonnance sur l'importation de lait et d'huiles comestibles, OILHGC) | OILHGC | 1999-01-01 | 2005-02-01 ([RO 2005 503](https://fedlex.data.admin.ch/eli/oc/2005/62)) |
 | [916.357.1](916.357.1%20Ordonnance%20de%20l%27OFAG%20concernant%20l%27importation%20de%20beurre.md) | Ordonnance de l'OFAG du 30 mars 1999 concernant l'importation de beurre |  | 1999-05-01 | 2000-11-01 ([RO 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
