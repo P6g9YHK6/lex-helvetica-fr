@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [941.20](941.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20m%C3%A9trologie.md) | Loi fédérale du 9 juin 1977 sur la métrologie |  | 1978-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [941.201](941.201%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20longueur%20%28OIMLo%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de longueur (OIMLo) | OIMLo | 2006-10-30 | 2006-10-30 ([RO 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Ordonnance%20sur%20les%20instruments%20de%20mesure%20%28OIMes%29.md) | Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes) | OIMes | 2006-10-30 | 2006-10-30 ([RO 2006 1453](https://fedlex.data.admin.ch/eli/oc/2006/245)) |
 | [941.211](941.211%20Ordonnance%20du%20DFJP%20sur%20les%20mesures%20de%20volume.md) | Ordonnance du DFJP du 19 mars 2006 sur les mesures de volume |  | 2006-10-30 | 2006-10-30 ([RO 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
