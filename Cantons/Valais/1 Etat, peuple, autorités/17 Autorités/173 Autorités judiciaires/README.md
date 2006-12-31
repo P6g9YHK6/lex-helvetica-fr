@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.1](173.1%20Loi%20sur%20l%27organisation%20de%20la%20Justice%20%28LOJ%29.md) | Loi sur l'organisation de la Justice | LOJ | 2001-01-01 | 2001-01-01 |
+| [173.1](173.1%20Loi%20sur%20l%27organisation%20de%20la%20Justice%20%28LOJ%29.md) | Loi sur l'organisation de la Justice | LOJ | 2001-01-01 | 2007-01-01 |
 | [173.100](173.100%20R%C3%A8glement%20d%27organisation%20des%20tribunaux%20valaisans%20%28ROT%29.md) | Règlement d'organisation des tribunaux valaisans | ROT | 2003-06-01 | 2003-06-01 |
 | [173.102](173.102%20R%C3%A8glement%20sur%20l%27archivage%20des%20dossiers%20judiciaires.md) | Règlement sur l'archivage des dossiers judiciaires |  | 2002-02-01 | 2002-02-01 |
 | [173.104](173.104%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27organisation%20judiciaire%20%282002%29.md) | Règlement d'application de la loi d'organisation judiciaire |  | 2002-03-01 | 2002-03-01 |

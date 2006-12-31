@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [400.1](400.1%20Loi%20sur%20l%27instruction%20publique%20%28LIP%29.md) | Loi sur l'instruction publique | LIP | 1997-07-01 | 1997-07-01 |
+| [400.1](400.1%20Loi%20sur%20l%27instruction%20publique%20%28LIP%29.md) | Loi sur l'instruction publique | LIP | 1997-07-01 | 2007-01-01 |
 | [400.100](400.100%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20diverses%20en%20vertu%20de%20la%20loi%20sur%20l%27instruction%20publique.md) | Règlement concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique |  | 1988-01-01 | 1988-01-01 |
 | [400.102](400.102%20R%C3%A8glement%20concernant%20l%27%C3%A9ducation%20physique%20%C3%A0%20l%27%C3%A9cole.md) | Règlement concernant l'éducation physique à l'école |  | 1977-04-27 | 1977-04-27 |
 | [400.103](400.103%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9ducation%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Arrêté concernant l'éducation routière à l'école |  | 2000-07-07 | 2000-07-07 |

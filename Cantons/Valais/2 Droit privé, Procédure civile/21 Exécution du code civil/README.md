@@ -8,10 +8,10 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.1](211.1%20Loi%20d%27application%20du%20code%20civil%20suisse%20%28LACC%29.md) | Loi d'application du code civil suisse | LACC | 2003-09-01 | 2003-09-01 |
-| [211.100](211.100%20Ordonnance%20g%C3%A9n%C3%A9rale%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20du%20code%20civil%20suisse%20%28OELACC%29.md) | Ordonnance générale d'exécution de la loi d'application du code civil suisse | OELACC | 2006-01-01 | 2006-01-01 |
+| [211.1](211.1%20Loi%20d%27application%20du%20code%20civil%20suisse%20%28LACC%29.md) | Loi d'application du code civil suisse | LACC | 2003-09-01 | 2007-01-01 |
+| [211.100](211.100%20Ordonnance%20g%C3%A9n%C3%A9rale%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20du%20code%20civil%20suisse%20%28OELACC%29.md) | Ordonnance générale d'exécution de la loi d'application du code civil suisse | OELACC | 2006-01-01 | 2007-01-01 |
 | [211.113](211.113%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20pour%20l%27introduction%2C%20la%20formation%20et%20les%20inspections%20en%20mati%C3%A8re%20d%27%C3%A9tat%E2%80%A6.md) | Arrêté fixant les indemnités pour l'introduction, la formation et les inspections en matière d'état civil |  | 1984-01-01 | 1984-01-01 |
-| [211.250](211.250%20Ordonnance%20sur%20la%20protection%20de%20l%27enfant%20et%20de%20l%27adulte%20%28OPEA%29.md) | Ordonnance sur la protection de l'enfant et de l'adulte | OPEA | 2000-01-01 | 2000-01-01 |
+| [211.250](211.250%20Ordonnance%20sur%20la%20protection%20de%20l%27enfant%20et%20de%20l%27adulte%20%28OPEA%29.md) | Ordonnance sur la protection de l'enfant et de l'adulte | OPEA | 2000-01-01 | 2007-01-01 |
 | [211.41](211.41%20Loi%20r%C3%A9glant%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%E2%80%A6%20%28LALFAIE%29.md) | Loi réglant l'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger | LALFAIE | 1991-08-01 | 1991-08-01 |
 | [211.410](211.410%20R%C3%A8glement%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%A9tranger%20%28RAIE%29.md) | Règlement sur l'acquisition d'immeubles par des personnes à l'étranger | RAIE | 1991-08-01 | 1991-08-01 |
 | [211.412](211.412%20Loi%20concernant%20l%27application%20du%20droit%20foncier%20rural%20%28LALDFR%29.md) | Loi concernant l'application du droit foncier rural | LALDFR | 1996-01-01 | 1996-01-01 |
