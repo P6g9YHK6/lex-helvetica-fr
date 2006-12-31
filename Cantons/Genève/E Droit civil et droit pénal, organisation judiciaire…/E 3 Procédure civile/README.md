@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [E 3 05](E%203%2005%20Loi%20de%20proc%C3%A9dure%20civile%20%28LPC%29.md) | Loi de procédure civile | LPC | 2005-01-01 | 2006-09-01 |
-| [E 3 05.10](E%203%2005.10%20R%C3%A8glement%20fixant%20le%20tarif%20des%20greffes%20en%20mati%C3%A8re%20civile%20%28RTGMC%29.md) | Règlement fixant le tarif des greffes en matière civile | RTGMC | 2005-07-01 | 2005-07-01 |
+| [E 3 05.10](E%203%2005.10%20R%C3%A8glement%20fixant%20le%20tarif%20des%20greffes%20en%20mati%C3%A8re%20civile%20%28RTGMC%29.md) | Règlement fixant le tarif des greffes en matière civile | RTGMC | 2005-07-01 | 2007-01-01 |
 | [E 3 05.17](E%203%2005.17%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20d%E2%80%99objets%20provenant%20d%E2%80%99%C3%A9vacuation%20%28RSOE%29.md) | Règlement relatif à la surveillance d’objets provenant d’évacuation | RSOE | 1994-01-01 | 2006-02-28 |
 | [E 3 10](E%203%2010%20Loi%20sur%20le%20Tribunal%20des%20prud%E2%80%99hommes%20%28LTPH%29.md) | Loi sur le Tribunal des prud’hommes | LTPH | 2005-01-01 | 2006-03-01 |
 | [E 3 10.03](E%203%2010.03%20R%C3%A8glement%20sur%20la%20formation%20des%20juges%20et%20pr%C3%A9sidents%20du%20Tribunal%20des%20prud%27hommes%20%28RFTPH%29.md) | Règlement sur la formation des juges et présidents du Tribunal des prud'hommes | RFTPH | 2001-11-15 | 2001-11-15 |
@@ -26,4 +26,4 @@
 | [E 3 50](E%203%2050%20Concordat%20sur%20l%27ex%C3%A9cution%20des%20jugements%20civils%20%28CEJC%29.md) | Concordat sur l'exécution des jugements civils | CEJC | 1981-07-21 | 1981-07-21 |
 | [E 3 50.0](E%203%2050.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%C3%A0%20adh%C3%A9rer%20au%20concordat%E2%80%A6%20%28L-CEJC%29.md) | Loi autorisant le Conseil d'Etat de la République et canton de Genève à adhérer au concordat sur l'exécution des jugements civils | L-CEJC | 1981-06-20 | 1981-06-20 |
 | [E 3 60](E%203%2060%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20poursuite%20pour%20dettes%20et%20la%20faillite%20%28LaLP%29.md) | Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite | LaLP | 2002-06-19 | 2006-08-29 |
-| [E 3 60.04](E%203%2060.04%20Normes%20d%E2%80%99insaisissabilit%C3%A9%20pour%20l%E2%80%99ann%C3%A9e%202026%20%28NI-2026%29.md) | Normes d’insaisissabilité pour l’année 2026 | NI-2026 | 2005-01-01 | 2006-01-01 |
+| [E 3 60.04](E%203%2060.04%20Normes%20d%E2%80%99insaisissabilit%C3%A9%20pour%20l%E2%80%99ann%C3%A9e%202026%20%28NI-2026%29.md) | Normes d’insaisissabilité pour l’année 2026 | NI-2026 | 2005-01-01 | 2007-01-01 |
