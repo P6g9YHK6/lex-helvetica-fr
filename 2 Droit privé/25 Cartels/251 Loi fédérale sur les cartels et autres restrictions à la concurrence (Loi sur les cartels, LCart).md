@@ -3,8 +3,8 @@ sr: "251"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20040401/fr"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur les cartels, LCart)
 
-du 6 octobre 1995 (Etat le 23    mars 2004)
+du 6 octobre 1995 (Etat le 13    juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -54,7 +54,7 @@ La présente loi a pour but d’empêcher les conséquences nuisibles d’ordre 
 
 <sup>2</sup> La présente loi n’est pas applicable aux effets sur la concurrence qui découlent exclusivement de la législation sur la propriété intellectuelle. En revanche, les restrictions aux importations fondées sur des droits de propriété intellectuelle sont soumises à la présente loi.[^art_3-1]
 
-<sup>3</sup> Les procédures prévues par la présente loi en vue de l’appréciation des restrictions à la concurrence priment les procédures prévues par la loi fédérale du 20 décembre 1985[^art_3-2] concernant la surveillance des prix, sauf décision contraire prise d’un commun accord par la Commission de la concurrence et le Surveillant des prix.
+<sup>3</sup> Les procédures prévues par la présente loi en vue de l’appréciation des restrictions à la concurrence priment les procédures prévues par la loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^art_3-2], sauf décision contraire prise d’un commun accord par la Commission de la concurrence et le Surveillant des prix.
 
 [^art_3-1]: Phrase introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
 [^art_3-2]: RS 942.20 
@@ -335,13 +335,16 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 #### Art. 31 Autorisation exceptionnelle <a id="art-31"></a>
 
-<sup>1</sup> Lorsque la commission a rendu une décision reconnaissant le caractère illicite d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour interjeter recours auprès de la Commission de recours pour les questions de concurrence ne commence à courir qu’après la notification de la décision du Conseil fédéral.
+<sup>1</sup> Lorsque la commission a rendu une décision reconnaissant le caractère illicite d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^art_31-1]
 
-<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision de la Commission de recours pour les questions de concurrence ou de la décision du Tribunal fédéral à la suite d’un recours de droit administratif.
+<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^art_31-2]
 
 <sup>3</sup> L’autorisation exceptionnelle est de durée limitée et peut être assortie de conditions et de charges.
 
 <sup>4</sup> Le Conseil fédéral peut, à la demande des intéressés, prolonger l’autorisation exceptionnelle lorsque les conditions de son octroi demeurent remplies.
+
+[^art_31-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
+[^art_31-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
 
 ### Section 3 Examen des concentrations d’entreprises
 
@@ -369,11 +372,14 @@ Lorsqu’une concentration d’entreprises a été réalisée sans la notificati
 
 #### Art. 36 Procédure d’autorisation exceptionnelle <a id="art-36"></a>
 
-<sup>1</sup> Si la commission a interdit la concentration, les entreprises participantes peuvent présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour interjeter recours auprès de la Commission de recours pour les questions de concurrence ne commence à courir qu’après la notification de la décision du Conseil fédéral.
+<sup>1</sup> Si la commission a interdit la concentration, les entreprises participantes peuvent présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^art_36-1]
 
-<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force de la décision de la Commission de recours pour les questions de concurrence ou de la décision du Tribunal fédéral à la suite d’un recours de droit administratif.
+<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^art_36-2]
 
 <sup>3</sup> Le Conseil fédéral prend sa décision si possible dans les quatre mois suivant la réception de la demande.
+
+[^art_36-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
+[^art_36-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
 
 #### Art. 37 Rétablissement d’une concurrence efficace <a id="art-37"></a>
 
@@ -394,7 +400,8 @@ Lorsqu’une concentration d’entreprises a été réalisée sans la notificati
 <sup>1</sup> La commission peut rapporter une autorisation ou décider l’examen d’une concentration malgré l’écoulement du délai de l’art. 32, al. 1, lorsque:
 
 - a. les entreprises participantes ont fourni des indications inexactes;
-- b. l’autorisation a été obtenue frauduleusement; c. les entreprises participantes contreviennent gravement à une charge dont a été assortie l’autorisation.
+- b. l’autorisation a été obtenue frauduleusement;
+- c. les entreprises participantes contreviennent gravement à une charge dont a été assortie l’autorisation.
 
 <sup>2</sup> Le Conseil fédéral peut rapporter une autorisation exceptionnelle pour les mêmes motifs.
 
@@ -457,11 +464,7 @@ Enquêtes lors de procédures engagées au titre de l’accord sur le transport 
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
-Recours
-
-Les décisions de la commission ou de son secrétariat ainsi que les mesures de contrainte visées à l’art. 42, al. 2, peuvent faire l’objet d’un recours à la Commission de recours pour les questions de concurrence.
-
-[^art_44-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_44-1]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
 
 ### Section 5 Autres tâches et compétences des autorités en matière de concurrence 
 
@@ -497,9 +500,9 @@ Les décisions de la commission ou de son secrétariat ainsi que les mesures de 
 
 <sup>2</sup> La commission établit à l’intention du Conseil fédéral un rapport annuel d’activité.
 
-### Section 6 Sanctions administratives[^section_6_sanctions_administratives33-1]
+### Section 6 Sanctions administratives[^section_6_sanctions_administratives37-1]
 
-[^section_6_sanctions_administratives33-1]: Anciennement avant art. 50. 
+[^section_6_sanctions_administratives37-1]: Anciennement avant art. 50. 
 
 #### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -536,15 +539,18 @@ L’entreprise qui contrevient à son profit à un accord amiable, à une décis
 
 L’entreprise qui n’aura pas exécuté son obligation de renseigner ou de produire des documents, ou ne l’aura fait qu’en partie, sera tenue au paiement d’un montant de 100 000 francs au plus.
 
-#### Art. 53 Procédure et voies de droit <a id="art-53"></a>
+#### Art. 53 Procédure[^art_53-1] <a id="art-53"></a>
 
 <sup>1</sup> Les cas d’inobservation sont instruits par le secrétariat, d’entente avec un membre de la présidence. La commission statue.
 
-<sup>2</sup> Les décisions de la commission peuvent faire l’objet d’un recours à la Commission de recours pour les questions de concurrence.
+<sup>2</sup> …[^art_53-2]
 
-### Section 7[^section_737_emoluments-1] Emoluments
+[^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
+[^art_53-2]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
 
-[^section_737_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+### Section 7[^section_743_emoluments-1] Emoluments
+
+[^section_743_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
 
 #### Art. 53a <a id="art-53a"></a>
 
@@ -596,9 +602,9 @@ Quiconque, intentionnellement, n’aura pas exécuté, ou ne l’aura fait qu’
 
 <sup>2</sup> Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord inter-national menace de prendre des mesures à l’encontre de la Suisse, le département peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures nécessaires à la suppression de la restriction à la concurrence.
 
-### Chapitre 6a[^chapitre_6a39_evaluation-1] Evaluation
+### Chapitre 6a[^chapitre_6a45_evaluation-1] Evaluation
 
-[^chapitre_6a39_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^chapitre_6a45_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
 
 #### Art. 59a <a id="art-59a"></a>
 
@@ -649,54 +655,52 @@ Aucune sanction prévue à l’art. 49a n’est prise lorsqu’une restriction �
 
 ### Modification du droit en vigueur
 
-#### 1. Loi fédérale sur l’organisation de l’administration[^1_loi_fédérale_sur_l_organisation_de_l_a-1]
+#### 1. Loi fédérale du 19 septembre 1978 sur l’organisation de l’administration[^1_loi_fédérale_du_19_septembre_1978_sur_-1] 
 
-[^1_loi_fédérale_sur_l_organisation_de_l_a-1]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].  
+[^1_loi_fédérale_du_19_septembre_1978_sur_-1]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].  
 
 ##### Art. 58, al. 1, let. D <a id="art-58-2"></a>
 
 …
 
-#### 2. Loi fédérale sur la procédure administrative[^2_loi_fédérale_sur_la_procédure_administ-1]
+#### 2. Loi fédérale du 20 décembre 1968 sur la procédure administrative[^2_loi_fédérale_du_20_décembre_1968_sur_l-1]
 
-[^2_loi_fédérale_sur_la_procédure_administ-1]: RS 172.021. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+[^2_loi_fédérale_du_20_décembre_1968_sur_l-1]: RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi. 
 
 ##### Art. 14, al. 1, let. d et al. 2 <a id="art-14-2"></a>
 
 …
 
-#### 3. Loi fédérale du 20 décembre 1985[^3_loi_fédérale_du_20_décembre_198547_con-1] concernant la surveillance
+#### 3. Loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^3_loi_fédérale_du_20_décembre_1985_conce-1] 
 
-[^3_loi_fédérale_du_20_décembre_198547_con-1]: RS 942.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+[^3_loi_fédérale_du_20_décembre_1985_conce-1]: RS 942.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-### des prix
-
-#### Art. 5, al. 2, 3 et 4 ainsi que section 7 (titre) <a id="art-5-2"></a>
+##### Art. 5, al. 2, 3 et 4 ainsi que section 7 (titre) <a id="art-5-2"></a>
 
 …
 
-#### Art. 2 <a id="art-2-2"></a>
+##### Art. 2 <a id="art-2-2"></a>
 
 …
 
-#### Art. 6, première phrase <a id="art-6-2"></a>
+##### Art. 6, 1<sup>re</sup> phrase <a id="art-6-2"></a>
 
 …
 
-#### Art. 14, 1<sup>er</sup> al., première phrase <a id="art-14-3"></a>
+##### Art. 14, al. 1, 1<sup>re</sup> phrase <a id="art-14-3"></a>
 
 …
 
-#### Art. 15, al. 1 <a id="art-15-2"></a>
+##### Art. 15, al. 1 <a id="art-15-2"></a>
 
 ... Art. 16
 
 …
 
-#### Art. 17, première phrase <a id="art-17-2"></a>
+##### Art. 17, 1<sup>re</sup> phrase <a id="art-17-2"></a>
 
 …
 
-#### Art. 20, première phrase <a id="art-20-2"></a>
+##### Art. 20, 1<sup>re</sup> phrase <a id="art-20-2"></a>
 
 …

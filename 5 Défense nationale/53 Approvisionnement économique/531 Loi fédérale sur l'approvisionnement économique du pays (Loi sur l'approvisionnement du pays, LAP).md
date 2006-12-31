@@ -3,34 +3,34 @@ sr: "531"
 title: "Loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20010701/fr"
-version_date: "2001-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1982-10-08"
 in_force_since: "1983-09-01"
 source_format: "doc"
 ---
 
-¶[^preface-1]
+[^preface-1]¶
 
 # Loi fédérale sur l’approvisionnement économique du pays
 
 (Loi sur l’approvisionnement du pays [LAP])
 
-du 8 octobre 1982 (Etat le 5 juin 2001)
+du 8 octobre 1982 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 31bis, al. 3, let. e, et 32, de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 9 septembre 1981[^preamble-3],
+vu les art. 31bis, al. 3, let. e, et 32, de la constitution[^preamble-1],[^preamble-2] vu le message du Conseil fédéral du 9 septembre 1981[^preamble-3],
 
 arrête:
 
-[^preface-1]: RO 1983 931
-[^preamble-1]: [RS 1 3; RO 1980 380, 1996 2502]. Aux dispositions mentionnées correspondent actuellement les art. 45, 46, al. 1, 102 et 147 de la cst. du 18 avril 1999 (RS 101).
+[^preface-1]: ¶ RO 1983 931
+[^preamble-1]: [RS 1 3; RO 1980 380, 1996 2502]. Aux dispositions mentionnées correspondent actuellement les art. 45, 46, al. 1, 102 et 147 de la Constitution du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
 [^preamble-3]: FF 1981 III 377
 
-## Titre premier: Introduction
+## Titre 1 Introduction
 
 ### Art. 1 But <a id="art-1"></a>
 
@@ -42,13 +42,13 @@ La présente loi régit les mesures de précaution à prendre au titre de la dé
 
 <sup>2</sup> Sont en particulier d’importance vitale:
 
-- a. Les denrées alimentaires, les médicaments et les autres biens indispensables pour couvrir les besoins journaliers, ainsi que les matières premières et auxiliaires destinées à l’agriculture, à l’industrie et à l’artisanat, les sources d’énergie et tous les moyens nécessaires à leur production;
-- b. Les services de transports et de télécommunications;
-- c. Les installations d’entreposage et de stockage.
+- a. les denrées alimentaires, les médicaments et les autres biens indispensables pour couvrir les besoins journaliers, ainsi que les matières premières et auxiliaires destinées à l’agriculture, à l’industrie et à l’artisanat, les sources d’énergie et tous les moyens nécessaires à leur production;
+- b. les services de transports et de télécommunications;
+- c. les installations d’entreposage et de stockage.
 
-## Titre deuxième: Mesures de défense nationale économique
+## Titre 2 Mesures de défense nationale économique
 
-### Chapitre premier: Principe
+### Chapitre 1 Principe
 
 #### Art. 3 <a id="art-3"></a>
 
@@ -58,9 +58,9 @@ La présente loi régit les mesures de précaution à prendre au titre de la dé
 
 [^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
 
-### Chapitre 2: Etat de préparation permanent
+### Chapitre 2 Etat de préparation permanent
 
-#### Section 1: Constitution de stocks
+#### Section 1 Constitution de stocks
 
 ##### Art. 4 Généralités <a id="art-4"></a>
 
@@ -72,14 +72,14 @@ La présente loi régit les mesures de précaution à prendre au titre de la dé
 
 <sup>4</sup> Le Conseil fédéral veille à une information adéquate du public, notamment aux fins de promouvoir la constitution de réserves de ménage et de prévenir les achats d’accaparement.
 
-[^art_4g-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+[^art_4g-1]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC – RO 1974 1051].
 [^art_4g-2]: Abrogé par le ch. I de la LF du 24 mars 2000 (RO 2001 1439; FF 1999 8599).
 
 ##### Art. 5 Constitution de stocks minimaux <a id="art-5"></a>
 
 Les entreprises qui concourent à l’approvisionnement en biens d’importance vitale peuvent être contraintes de constituer des stocks minimaux dont le volume sera fixé selon leur capacité.
 
-#### Section 2: Réserves obligatoires
+#### Section 2 Réserves obligatoires
 
 ##### Art. 6 Contrat de stockage obligatoire <a id="art-6"></a>
 
@@ -87,17 +87,17 @@ Les entreprises qui concourent à l’approvisionnement en biens d’importance 
 
 <sup>2</sup> Seront notamment réglés dans ces contrats:
 
-- a. La nature et la quantité de la marchandise à stocker,
-- b. L’entreposage, le traitement, la surveillance, le contrôle et le renouvellement de la marchandise à stocker,
-- c. Le lieu d’entreposage,
-- d. Le financement et l’assurance,
-- e. La couverture des frais d’entreposage, ainsi que les pertes résultant de baisses des prix et de la diminution de poids ou de qualité qui peuvent se produire durant l’entreposage.
+- a. la nature et la quantité de la marchandise à stocker,
+- b. l’entreposage, le traitement, la surveillance, le contrôle et le renouvellement de la marchandise à stocker,
+- c. le lieu d’entreposage,
+- d. le financement et l’assurance,
+- e. la couverture des frais d’entreposage, ainsi que les pertes résultant de baisses des prix et de la diminution de poids ou de qualité qui peuvent se produire durant l’entreposage.
 
 <sup>3</sup> Le contrat de stockage obligatoire peut prévoir que le propriétaire de la réserve doit adhérer à une institution (art. 10) et détenir en permanence, à titre de réserve libre et en sus du volume stipulé dans le contrat, une quantité raisonnable de la marchandise à stocker.
 
 <sup>4</sup> Les contrats de stockage obligatoire ne peuvent porter que sur des marchandises dont la maison qui constitue la réserve[^art_6contrat-1] est propriétaire. Si des tiers ont, sur les réserves, des droits de propriété, ces marchandises ne peuvent faire l’objet d’un contrat de stockage obligatoire que si tous les ayants-droit s’obligent solidairement envers la Confédération et, le cas échéant, envers les banques qui financent la réserve obligatoire (art. 11).
 
-[^art_6contrat-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+[^art_6contrat-1]: Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC – RO 1974 1051].
 
 ##### Art. 7 Diminution ou suppression de réserves obligatoires. Titres représentatifs de marchandises <a id="art-7"></a>
 
@@ -207,7 +207,7 @@ Si les terrains nécessaires à la construction d’entrepôts ou d’installati
 
 [^art_17entrep-1]: RS 711
 
-#### Section 3: Stocks de la Confédération
+#### Section 3 Stocks de la Confédération
 
 ##### Art. 18 <a id="art-18"></a>
 
@@ -215,7 +215,7 @@ Si les terrains nécessaires à la construction d’entrepôts ou d’installati
 
 <sup>2</sup> Elle peut constituer elle-même des stocks pour compléter les réserves obligatoires lorsque les propriétaires de celles-ci ne sont pas en mesure de constituer eux-mêmes des réserves suffisantes conformément aux art. 6 et suivants.
 
-#### Section 4: Exploitation de ressources indigènes
+#### Section 4 Exploitation de ressources indigènes
 
 ##### Art. 19 Sylviculture <a id="art-19"></a>
 
@@ -233,7 +233,7 @@ Pour assurer l’approvisionnement en eau potable en temps de crise, le Conseil 
 
 Le Conseil fédéral peut encourager par une aide financière ou par d’autres moyens appropriés les études, recherches et autres préparatifs en vue de l’approvisionnement du pays.
 
-#### Section 5: Transports et autres prestations
+#### Section 5 Transports et autres prestations
 
 ##### Art. 22 <a id="art-22"></a>
 
@@ -241,21 +241,21 @@ Le Conseil fédéral peut encourager par une aide financière ou par d’autres 
 
 <sup>2</sup> Pour permettre l’exécution de certains transports en vue de l’approvisionnement du pays et pour assurer préalablement les moyens de transport nécessaires, la Confédération peut, sur requête motivée ou lorsqu’elle conclut elle-même un contrat de transport, faire bénéficier ces transports de l’assurance ou de la réassurance contre le risque de guerre et d’autres risques analogues.
 
-### Chapitre 3: Mesures en cas d’aggravation de la menace
+### Chapitre 3 Mesures en cas d’aggravation de la menace
 
 #### Art. 23 Mesures <a id="art-23"></a>
 
 <sup>1</sup> Lorsque l’approvisionnement en biens et en services d’importance vitale est sérieusement menacé ou perturbé en raison d’une guerre ou d’autres manifestations de force, le Conseil fédéral peut prendre des mesures dans le but:
 
-- a. D’intensifier et d’adapter la production indigène dans l’agriculture (telles qu’exécution de programmes d’extension et d’exploitation, instauration d’un régime de culture et de livraison obligatoire) ainsi que dans les domaines de l’économie énergétique et de la mise en valeur de gisements et de succédanés;
-- b. D’acquérir des marchandises (notamment par la voie d’actes juridiques ou de l’action commune des importateurs, y compris le financement de ces mesures, en couvrant les risques en matière de prix et les risques non assurables, ou encore par la voie de l’obligation de livrer);
-- c. De créer et de maintenir des lieux de production;
-- d. D’orienter la transformation, (notamment en fixant des procédés de production, des modes d’utilisation et des quantités);
-- e. De limiter les exportations;
-- f. D’intensifier la constitution de réserves et de déplacer des stocks;
-- g. D’assurer une répartition équitable (notamment en attribuant des marchandises, en instaurant un contingentement, un rationnement ou un blocage, en prévenant l’accaparement);
-- h. De réduire la consommation;
-- i. D’assurer la prestation de services, en particulier les transports (notamment en instaurant l’obligation d’accomplir des prestations, en assurant la disponibilité de moyens de transport, en modifiant ou supprimant des prescriptions concernant l’obligation d’assurer l’exploitation, les transports, l’horaire et le plan de vol, en soumettant à autorisation l’aliénation ou l’immobilisation de moyens de transport).
+- a. d’intensifier et d’adapter la production indigène dans l’agriculture (telles qu’exécution de programmes d’extension et d’exploitation, instauration d’un régime de culture et de livraison obligatoire) ainsi que dans les domaines de l’économie énergétique et de la mise en valeur de gisements et de succédanés;
+- b. d’acquérir des marchandises (notamment par la voie d’actes juridiques ou de l’action commune des importateurs, y compris le financement de ces mesures, en couvrant les risques en matière de prix et les risques non assurables, ou encore par la voie de l’obligation de livrer);
+- c. de créer et de maintenir des lieux de production;
+- d. d’orienter la transformation, (notamment en fixant des procédés de production, des modes d’utilisation et des quantités);
+- e. de limiter les exportations;
+- f. d’intensifier la constitution de réserves et de déplacer des stocks;
+- g. d’assurer une répartition équitable (notamment en attribuant des marchandises, en instaurant un contingentement, un rationnement ou un blocage, en prévenant l’accaparement);
+- h. de réduire la consommation;
+- i. d’assurer la prestation de services, en particulier les transports (notamment en instaurant l’obligation d’accomplir des prestations, en assurant la disponibilité de moyens de transport, en modifiant ou supprimant des prescriptions concernant l’obligation d’assurer l’exploitation, les transports, l’horaire et le plan de vol, en soumettant à autorisation l’aliénation ou l’immobilisation de moyens de transport).
 
 <sup>2</sup> Le Conseil fédéral règle en particulier l’utilisation des réserves obligatoires.
 
@@ -275,7 +275,7 @@ Le Conseil fédéral peut encourager par une aide financière ou par d’autres 
 
 <sup>4</sup> La réquisition de navires de haute mer, de chalands affectés au trafic international et de certains aéronefs fait l’objet d’une réglementation spéciale.
 
-## Titre troisième: Mesures contre les graves pénuries dues à des perturbations des marchés
+## Titre 3 Mesures contre les graves pénuries dues à des perturbations des marchés
 
 ### Art. 26 Mesures d’encouragement <a id="art-26"></a>
 
@@ -293,13 +293,13 @@ Les réserves obligatoires constituées dans le cadre des mesures de défense na
 
 <sup>1</sup> Si l’approvisionnement ne peut être assuré par l’économie privée et si les mesures d’encouragement prises par la Confédération ne suffisent pas, le Conseil fédéral peut s’il le faut édicter, édicter pour la durée des graves pénuries, des prescriptions régissant des biens d’importance vitale déterminés en ce qui concerne:[^art_28autres-1]
 
-- a. [^art_28autres-2] La libération de réserves obligatoires;
-- b. Les quantités destinées à la fabrication, la transformation, la distribution et la consommation;
-- c. La réduction de la consommation;
-- d. Les diverses utilisations des marchandises et leur répartition selon un ordre de priorité établi en fonction de leur importance pour l’approvisionnement;
-- e. La limitation des exportations;
-- f. La récupération et le recyclage de matériaux usagés;
-- g. Les succédanés.
+- a. [^art_28autres-2] la libération de réserves obligatoires;
+- b. les quantités destinées à la fabrication, la transformation, la distribution et la consommation;
+- c. la réduction de la consommation;
+- d. les diverses utilisations des marchandises et leur répartition selon un ordre de priorité établi en fonction de leur importance pour l’approvisionnement;
+- e. la limitation des exportations;
+- f. la récupération et le recyclage de matériaux usagés;
+- g. les succédanés.
 
 <sup>2</sup> Si les mêmes conditions sont remplies, le Conseil fédéral peut aussi édicter des prescriptions relatives aux services d’importance vitale en fonction de leur importance pour l’approvisionnement.
 
@@ -319,7 +319,7 @@ Lorsque l’approvisionnement ne peut être assuré par d’autres moyens, le Co
 
 Aussi longtemps que, du point de vue quantitatif, l’offre est suffisante, les mesures prévues au titre troisième de la présente loi ne peuvent être prises pour compenser des fluctuations de prix.
 
-## Titre quatrième: Mesures administratives et peines conventionnelles
+## Titre 4 Mesures administratives et peines conventionnelles
 
 ### Art. 31 Retrait d’avantages non patrimoniaux <a id="art-31"></a>
 
@@ -339,17 +339,17 @@ Des avantages non patrimoniaux résultant de mesures prises conformément à la 
 
 Les organes compétents de la Confédération peuvent ordonner des confiscations provisoires à titre de précaution, retirer ou refuser des autorisations, imposer des restrictions en matière de livraisons ou d’acquisitions, réduire des attributions et prendre des mesures d’exécution aux frais de l’obligé s’il y a eu violation de dispositions de la présente loi, de ses dispositions d’exécution ou de décisions dans les domaines ci-après:[^art_33mesures-1]
 
-- a. La constitution de réserves;
-- b. L’entreposage;
-- c. La fabrication;
-- d. La transformation;
-- e. La distribution;
-- f. L’utilisation;
-- g. La consommation;
-- h. Les limitations à l’exportation;
-- i. Les prix;
-- k. L’acquisition de biens;
-- l. Les services.
+- a. la constitution de réserves;
+- b. l’entreposage;
+- c. la fabrication;
+- d. la transformation;
+- e. la distribution;
+- f. l’utilisation;
+- g. la consommation;
+- h. les limitations à l’exportation;
+- i. les prix;
+- k. l’acquisition de biens;
+- l. les services.
 
 [^art_33mesures-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
 
@@ -357,11 +357,11 @@ Les organes compétents de la Confédération peuvent ordonner des confiscations
 
 <sup>1</sup> Des peines conventionnelles peuvent être stipulées dans les contrats de stockage obligatoire.
 
-<sup>2</sup> Les organes compétents de la Confédération fixent dans chaque cas particulier le montant à percevoir dans les limites de la peine stipulée. Si le principe même de la peine conventionnelle ou le montant requis est contesté, les organes compétents de la Confédération soumettent la cause à la commission pour les réserves obligatoires[^art_34peines-1](art. 39).
+<sup>2</sup> Les organes compétents de la Confédération fixent dans chaque cas particulier le montant à percevoir dans les limites de la peine stipulée. Si le principe même de la peine conventionnelle ou le montant requis est contesté, les organes compétents de la Confédération soumettent la cause au Tribunal administratif fédéral.[^art_34peines-1]
 
 <sup>3</sup> Le propriétaire de la réserve qui se voit infliger une peine conventionnelle n’est pas délié pour autant de ses obligations contractuelles.
 
-[^art_34peines-1]: Actuellement «Commission de recours DFE».
+[^art_34peines-1]: Nouvelle teneur de la phrase selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 ### Art. 35 Décisions en matière de mesures administratives <a id="art-35"></a>
 
@@ -383,44 +383,46 @@ Les organes compétents de la Confédération peuvent ordonner des confiscations
 
 <sup>2</sup> Les organes compétents mentionneront dans leurs dénonciations (art. 50, al. 2) les mesures administratives déjà prises et les peines conventionnelles déjà infligées.
 
-## Titre cinquième: Protection juridique
+### Art. 37*a*[^art_37aopposition-1] Opposition <a id="art-37a"></a>
 
-### Art. 38 Recours contre les décisions <a id="art-38"></a>
+Le Conseil fédéral peut prévoir une procédure d’opposition pour les décisions rendues par l’Office fédéral pour l’approvisionnement économique du pays (office fédéral) en cas de menace aggravée ou de pénurie grave (art. 23 à 28).
 
-Sont autorités de recours:
+[^art_37aopposition-1]: Introduit par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-- a. [^art_38recours-1] l’Office fédéral pour l’approvisionnement économique du pays (office fédéral), contre les décisions rendues par les unités des domaines de l’approvisionnement économique du pays (art. 53, al. 2) et par les organisations de l’économie privée qui sont appelées à prêter leur concours;
-- b. [^art_38recours-2] La commission de recours DFE, contre les décisions rendues en première instance ou sur recours par l’office fédéral ainsi que contre les décisions rendues en dernière instance cantonale;
-- c. [^art_38recours-3] Le Tribunal fédéral, contre les décisions de la commission de recours DFE, dans la mesure où le recours de droit administratif est ouvert; dans les cas visés aux art. 23 à 28, les décisions de la commission de recours DFE sont définitives.
-- d. ...[^art_38recours-4]
+## Titre 5 Protection juridique
 
-[^art_38recours-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_38recours-2]: Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-[^art_38recours-3]: Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-[^art_38recours-4]: Abrogée par le ch. 24 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+### Art. 38[^art_38recours-1] Recours <a id="art-38"></a>
+
+<sup>1</sup> Les décisions rendues par les unités de domaines (art. 53, al. 2) et par les organisations de l’économie privée qui sont appelées à prêter leur concours peuvent faire l’objet d’un recours devant l’office fédéral.
+
+<sup>2</sup> Les décisions rendues par les autorités cantonales de dernière instance peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
+
+<sup>3</sup> Au surplus, la procédure de recours est régie par les dispositions générales de la procédure fédérale.
+
+[^art_38recours-1]: Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 ### Art. 39[^art_39litiges-1] Litiges en matière de réserves obligatoires <a id="art-39"></a>
 
-La commission de recours DFE statue comme commission d’arbitrage sur les litiges entre:
+Le Tribunal administratif fédéral statue sur action en cas de litige entre:[^art_39litiges-2]
 
-- a. Les parties aux contrats de stockage obligatoire;
-- b. Les propriétaires de réserves obligatoires et des organisations de propriétaires de réserves obligatoires;
-- c. La Confédération et des organisations de propriétaires de réserves obligatoires.
+- a. les parties aux contrats de stockage obligatoire;
+- b. les propriétaires de réserves obligatoires et des organisations de propriétaires de réserves obligatoires;
+- c. la Confédération et des organisations de propriétaires de réserves obligatoires.
 
-[^art_39litiges-1]: Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+[^art_39litiges-1]: Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
+[^art_39litiges-2]: Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-### Art. 40 Procédure <a id="art-40"></a>
+### Art. 40[^art_40-1] <a id="art-40"></a>
 
-La procédure devant le Tribunal fédéral est réglée par la loi fédérale d’organisation judiciaire du 16 décembre 1943[^art_40proc-1], la procédure devant les autres autorités fédérales par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_40proc-2] et, devant les autorités cantonales, par le droit cantonal dans les limites du droit fédéral.
-
-[^art_40proc-1]: RS 173.110
-[^art_40proc-2]: RS 172.021
+[^art_40-1]: Abrogé par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 ### Art. 41 Tribunaux civils <a id="art-41"></a>
 
 Les tribunaux civils connaissent des litiges relatifs au droit de disjonction ou de gage de la Confédération sur les réserves obligatoires et à d’autres prétentions éventuelles de la Confédération, ainsi que des actions révocatoires (art. 13 à 15).
 
-## Titre sixième: Dispositions pénales
+## Titre 6 Dispositions pénales[^titre_6dispositions_pénales-1]
+
+[^titre_6dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 
 ### Art. 42 Violation de l’obligation de constituer des stocks <a id="art-42"></a>
 
@@ -495,8 +497,8 @@ encourra la peine applicable à l’auteur.
 
 <sup>2</sup> Encourra les mêmes peines celui qui, intentionnellement et après avoir été menacé des peines prévues par le présent article
 
-- a. N’aura pas obtempéré à une décision qui lui aura été notifiée ou
-- b. Aura violé un contrat qui le lie,
+- a. n’aura pas obtempéré à une décision qui lui aura été notifiée ou
+- b. aura violé un contrat qui le lie,
 
 lorsque la décision ou le contrat se fondent sur les art. 27 et 28 ou sur une disposition édictée en vertu de ces articles.
 
@@ -512,8 +514,8 @@ lorsque la décision ou le contrat se fondent sur les art. 27 et 28 ou sur une d
 
 <sup>2</sup> Encourra les mêmes peines celui qui, intentionnellement et après avoir été menacé des peines prévues par le présent article:
 
-- a. N’aura pas obtempéré à une décision qui lui aura été notifiée ou
-- b. Aura violé un contrat qui le lie,
+- a. n’aura pas obtempéré à une décision qui lui aura été notifiée ou
+- b. aura violé un contrat qui le lie,
 
 lorsque la décision ou le contrat se fondent sur les art. 23 à 25 ou sur une disposition édictée en vertu de ces articles.
 
@@ -547,7 +549,7 @@ Les infractions aux dispositions de la présente loi concernant le régime du pe
 
 [^art_51application-1]: RS 631.0
 
-## Titre septième: Dispositions d’exécution
+## Titre 7 Dispositions d’exécution
 
 ### Art. 52 Principe <a id="art-52"></a>
 
@@ -625,7 +627,7 @@ Quiconque collabore avec une unité de domaine ou avec une organisation de l’�
 
 [^art_58obligation-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
 
-## Titre huitième: Dispositions finales
+## Titre 8 Dispositions finales
 
 ### Art. 59 Modification du droit en vigueur <a id="art-59"></a>
 
@@ -635,7 +637,7 @@ Art. 42, al. 3
 
 …
 
-2\. La loi sur l’organisation de l’administration[^art_59modification-2] est modifiée comme il suit:
+2\. La loi du 19 septembre 1978 sur l’organisation de l’administration[^art_59modification-2] est modifiée comme il suit:
 
 Art. 58, al. 1, let. C
 
@@ -667,7 +669,7 @@ L’arrêté du Conseil fédéral du 12 avril 1957[^art_61protection-1] protége
 
 <sup>2</sup> Le Conseil fédéral fixe l’entrée en vigueur; il peut l’échelonner dans le temps.
 
-Date de l’entrée en vigueur: 1er septembre 1983[^art_62r-1] Art. 22, al. 2: 1er juin 1986[^art_62r-2] 
+Date de l’entrée en vigueur: 1er septembre 1983[^art_62r-1] Art. 22, al. 2: 1er juin 1986[^art_62r-2]
 
 [^art_62r-1]: Art. 2 de l’O du 6 juillet 1983 (RS 531.02).
 [^art_62r-2]: O du 7 mai 1986 (RS 531.03 art. 1 al. 1).

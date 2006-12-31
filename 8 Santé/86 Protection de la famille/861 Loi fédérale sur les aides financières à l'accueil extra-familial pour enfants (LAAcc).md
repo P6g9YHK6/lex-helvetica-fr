@@ -2,17 +2,17 @@
 sr: "861"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20030201/fr"
-version_date: "2003-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
 source_format: "pdf-a"
 ---
 
-# Loi fédérale sur les aides financières à l’accueil extra-familial pour enfants
+# Loi fédérale sur les aides financières à l’accueil extra-familial pour enfants 
 
-du 4 octobre 2002 (Etat le 28    janvier 2003)
+du 4 octobre 2002 (Etat le 13    juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -20,9 +20,9 @@ vu l’art. 116, al. 1, de la Constitution[^preamble-1], vu le rapport de la Com
 
 arrête:
 
-[^preamble-1]: RS 101
-[^preamble-2]: FF 2002 3925
-[^preamble-3]: FF 2002 3970
+[^preamble-1]: RS 101 
+[^preamble-2]: FF 2002 3925 
+[^preamble-3]: FF 2002 3970 
 
 ## Section 1 Principes
 
@@ -71,21 +71,21 @@ arrête:
 
 <sup>2</sup> Elles sont accordées pendant trois ans au plus.
 
-## Section 3 Procédure et voies de recours
+## Section 3 Procédure[^section_3_procédure4-1]
+
+[^section_3_procédure4-1]: Nouvelle teneur selon le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
 
 ### Art. 6 Demandes d’aides financières et décision <a id="art-6"></a>
 
 <sup>1</sup> Les demandes doivent être adressées à l’Office fédéral des assurances sociales (office).
 
-<sup>2</sup> Les structures d’accueil collectif de jour et d’accueil parascolaire doivent déposer leur demande avant l’ouverture de la structure ou l’augmentation de l’offre.
+<sup>2</sup> Les structures d’accueil collectif de jour et d’accueil parascolaire doivent déposer leur demande avant l’ouverture de la structure ou l’augmentation de l’offre. Accueil extra-familial pour enfants. Aides financières - LF
 
-<sup>3</sup> L’office statue sur la demande après consultation de l’autorité compétente du canton. Accueil extra-familial pour enfants. Aides financières - LF
+<sup>3</sup> L’office statue sur la demande après consultation de l’autorité compétente du canton.
 
-### Art. 7 Voies de recours <a id="art-7"></a>
+### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Les voies de recours sont régies par les dispositions générales sur la procédure fédérale.
-
-<sup>2</sup> Le recours au Conseil fédéral est exclu.
+[^art_7-1]: Abrogé par le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
 
 ## Section 4 Evaluation
 
@@ -107,6 +107,6 @@ Le Conseil fédéral édicte les dispositions d’exécution après avoir entend
 
 [^n3]: Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er février 20034
+Date de l’entrée en vigueur: 1er février 20036
 
-<sup>4</sup> ACF du 9 déc. 2002 (RO 2003 231). La présente loi a effet jusqu’au 31 janv. 2011.
+<sup>6</sup> ACF du 9 déc. 2002 (RO 2003 231). La présente loi a effet jusqu’au 31 janv. 2011. 
