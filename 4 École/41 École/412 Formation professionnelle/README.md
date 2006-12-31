@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Actes
 
@@ -45,4 +45,5 @@
 | [412.105.7](412.105.7%20Ordonnance%20concernant%20les%20examens%20externes%20pour%20%C3%A9conomistes%20d%27entreprise.md) | Ordonnance du 5 mai 1987 concernant les examens externes pour économistes d'entreprise |  | 1988-01-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [412.106.1](412.106.1%20Ordonnance%20sur%20l%27Institut%20f%C3%A9d%C3%A9ral%20des%20hautes%20%C3%A9tudes%20en%20formation%E2%80%A6%20%28Ordonnance%20sur%20l%27IFFP%29.md) | Ordonnance du 14 septembre 2005 sur l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur l'IFFP) |  | 2005-09-30 | 2006-10-01 ([RO 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
 | [412.106.12](412.106.12%20R%C3%A8glement%20du%20conseil%20de%20l%27institut%20concernant%20les%20offres%20de%20formation%E2%80%A6%20%28R%C3%A8glement%20des%20%C3%A9tudes%20%C3%A0%20l%27IFFP%29.md) | Règlement du conseil de l'institut du 22 septembre 2006 concernant les offres de formation, les diplômes et le régime disciplinaire à l'Institut fédéral des hautes études en formation professionnelle (Règlement des études à l'IFFP) |  | 2006-10-01 | 2006-10-01 ([RO 2006 4261](https://fedlex.data.admin.ch/eli/oc/2006/649)) |
+| [412.106.141](412.106.141%20R%C3%A8glement%20du%20conseil%20de%20l%27IFFP%20sur%20le%20personnel%20de%20l%27Institut%E2%80%A6%20%28R%C3%A8glement%20du%20personnel%20de%20l%27IFFP%29.md) | Règlement du conseil de l'IFFP du 22 septembre 2006 sur le personnel de l'Institut fédéral des hautes études en formation professionnelle (Règlement du personnel de l'IFFP) |  | 2007-01-01 | 2007-01-01 ([RO 2006 5689](https://fedlex.data.admin.ch/eli/oc/2006/845)) |
 | [412.109.3](412.109.3%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20dans%20le%20domaine%20du%20Secr%C3%A9tariat%20d%27%C3%89tat%20%C3%A0%20la%20formation%E2%80%A6.md) | Ordonnance du 16 juin 2006 sur les émoluments perçus dans le domaine du Secrétariat d'État à la formation, à la recherche et à l'innovation (Ordonnance sur les émoluments du SEFRI, OEmol-SEFRI) | OEmol-SEFRI | 2006-08-01 | 2006-08-01 ([RO 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
