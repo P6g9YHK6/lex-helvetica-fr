@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [173.110](173.110%20Loi%20sur%20le%20Tribunal%20f%C3%A9d%C3%A9ral%20%28LTF%29.md) | Loi du 17 juin 2005 sur le Tribunal fédéral (LTF) | LTF | 2007-01-01 | 2007-01-01 ([RO 2006 1069](https://fedlex.data.admin.ch/eli/oc/2006/188)) |
 | [173.110.1](173.110.1%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20les%20postes%20de%20juges%20au%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Ordonnance de l'Assemblée fédérale du 23 juin 2006 sur les postes de juges au Tribunal fédéral |  | 2007-01-01 | 2007-01-01 ([RO 2006 2739](https://fedlex.data.admin.ch/eli/oc/2006/424)) |
 | [173.110.3](173.110.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20supputation%20des%20d%C3%A9lais%20comprenant%20un%20samedi.md) | Loi fédérale du 21 juin 1963 sur la supputation des délais comprenant un samedi |  | 1963-10-03 | 1963-10-03 ([RO 1963 815](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
 | [173.110.47](173.110.47%20Ordonnance%20concernant%20la%20notification%20des%20d%C3%A9cisions%20cantonales%20de%20derni%C3%A8re%20instance%20en%20mati%C3%A8re%E2%80%A6.md) | Ordonnance du 8 novembre 2006 concernant la notification des décisions cantonales de dernière instance en matière de droit public |  | 2007-01-01 | 2007-01-01 ([RO 2006 4655](https://fedlex.data.admin.ch/eli/oc/2006/706)) |
