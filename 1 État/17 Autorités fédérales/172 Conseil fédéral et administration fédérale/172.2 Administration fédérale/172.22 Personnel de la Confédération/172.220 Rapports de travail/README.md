@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -16,7 +16,6 @@
 | [172.220.111.31](172.220.111.31%20Ordonnance%20du%20DFF%20concernant%20l%27ordonnance%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28O-OPers%29.md) | Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers) | O-OPers | 2002-01-01 | 2006-01-01 ([RO 2006 17](https://fedlex.data.admin.ch/eli/oc/2006/7)) |
 | [172.220.111.310.1](172.220.111.310.1%20Ordonnance%20du%20DFAE%20sur%20les%20prestations%20accord%C3%A9es%20aux%20employ%C3%A9s%20de%20l%27administration%20f%C3%A9d%C3%A9rale%20en%20vue%E2%80%A6.md) | Ordonnance du DFAE du 8 mars 2002 sur les prestations accordées aux employés de l'administration fédérale en vue de leur engagement par des organisations internationales |  | 2002-01-01 | 2002-01-01 ([RO 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Ordonnance%20du%20DDPS%20sur%20le%20personnel%20militaire%20%28O%20pers%20mil%29.md) | Ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil) | O pers mil | 2004-01-01 | 2007-01-01 ([RO 2006 5273](https://fedlex.data.admin.ch/eli/oc/2006/797)) |
-| [172.220.111.310.3](172.220.111.310.3%20Ordonnance%20du%20DFF%20sur%20les%20pr%C3%AAts%20hypoth%C3%A9caires%20octroy%C3%A9s%20au%20moyen%20de%20fonds%20de%20la%20PUBLICA%20%28Ordonnance%E2%80%A6.md) | Ordonnance du DFF du 10 décembre 2001 sur les prêts hypothécaires octroyés au moyen de fonds de la PUBLICA (Ordonnance du DFF sur les prêts hypothécaires) |  | 2002-01-01 | 2006-01-01 ([RO 2005 2321](https://fedlex.data.admin.ch/eli/oc/2005/392)) |
 | [172.220.111.342.1](172.220.111.342.1%20Ordonnance%20du%20DDPS%20sur%20les%20allocations%20dans%20le%20service%20de%20vol%20du%20DDPS%20%28Ordonnance%E2%80%A6.md) | Ordonnance du DDPS du 15 mai 2003 sur les allocations dans le service de vol du DDPS (Ordonnance sur les allocations de vol du DDPS) |  | 2003-06-01 | 2005-01-01 ([RO 2004 5009](https://fedlex.data.admin.ch/eli/oc/2004/764)) |
 | [172.220.111.342.2](172.220.111.342.2%20Ordonnance%20du%20DDPS%20concernant%20les%20mesures%20salariales%20en%20faveur%20du%20personnel%20militaire%20durant%E2%80%A6.md) | Ordonnance du DDPS du 11 novembre 2005 concernant les mesures salariales en faveur du personnel militaire durant les années 2006 à 2010 |  | 2006-01-01 | 2006-01-01 ([RO 2005 5603](https://fedlex.data.admin.ch/eli/oc/2005/763)) |
 | [172.220.111.342.3](172.220.111.342.3%20Ordonnance%20du%20DDPS%20sur%20l%27indemnisation%20des%20services%20des%20corps%20de%20sapeurs-pompiers%20d%27%C3%A9tablissement%E2%80%A6.md) | Ordonnance du DDPS du 5 septembre 2006 sur l'indemnisation des services des corps de sapeurs-pompiers d'établissement des employés du DDPS |  | 2006-10-01 | 2006-10-01 ([RO 2006 3855](https://fedlex.data.admin.ch/eli/oc/2006/574)) |
