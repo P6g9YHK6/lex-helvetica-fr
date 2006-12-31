@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/fr"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 3 mai 2005)
+du 18 décembre 1987 (Etat le 18 avril 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -236,14 +236,14 @@ La nationalité d’une personne physique se détermine d’après le droit de l
 
 ##### Art. 24 <a id="art-24"></a>
 
-<sup>1</sup> Une personne est réputée apatride lorsqu’elle est reconnue comme telle en vertu de la convention de New York du 28 septembre 1954[^art_24-1] relative au statut des apatrides ou lorsque les relations de cette personne avec son Etat national sont rompues au point que sa situation équivaut à celle d’un apatride.
+<sup>1</sup> Une personne est réputée apatride lorsqu’elle est reconnue comme telle en vertu de la convention de New York du 28 septembre 1954 relative au statut des apatrides[^art_24-1] ou lorsque les relations de cette personne avec son Etat national sont rompues au point que sa situation équivaut à celle d’un apatride.
 
-<sup>2</sup> Une personne est réputée réfugiée lorsqu’elle est reconnue comme telle en vertu de la loi du 5 octobre 1979[^art_24-2] sur l’asile.
+<sup>2</sup> Une personne est réputée réfugiée lorsqu’elle est reconnue comme telle en vertu de la loi du 5 octobre 1979 sur l’asile[^art_24-2].
 
 <sup>3</sup> Lorsque la présente loi s’applique aux apatrides et aux réfugiés, le domicile remplace la nationalité.
 
 [^art_24-1]: RS 0.142.40
-[^art_24-2]: [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262 art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31)
+[^art_24-2]: [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262 art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31).
 
 ### Section 5 Reconnaissance et exécution des décisions étrangères
 
@@ -442,7 +442,10 @@ Une déclaration d’absence ou de décès prononcée à l’étranger est recon
 
 <sup>2</sup> Si la fiancée ou le fiancé sont suisses ou si tous deux ont leur domicile en Suisse, le mariage célébré à l’étranger est reconnu, à moins qu’ils ne l’aient célébré à l’étranger dans l’intention manifeste d’éluder les dispositions sur l’annulation du mariage prévues par le droit suisse.[^art_45-1]
 
+<sup>3</sup> Un mariage valablement célébré à l’étranger entre personnes du même sexe est reconnu en Suisse en tant que partenariat enregistré.[^art_45-2]
+
 [^art_45-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+[^art_45-2]: Introduit par le ch. 17 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 #### IV. Majorité
 
@@ -484,7 +487,7 @@ Lorsque les époux n’ont ni domicile ni résidence habituelle en Suisse et que
 
 ###### Art. 49 <a id="art-49"></a>
 
-L’obligation alimentaire entre époux est régie par la convention de La Haye du 2 octobre 1973[^art_49-1] sur la loi applicable aux obligations alimentaires.
+L’obligation alimentaire entre époux est régie par la convention de La Haye du 2 octobre 1973 sur la loi applicable aux obligations alimentaires[^art_49-1].
 
 [^art_49-1]: RS 0.211.213.01
 
@@ -647,6 +650,39 @@ Lorsque les époux ne sont pas domiciliés en Suisse et que l’un d’eux est s
 - b. lorsque l’époux défendeur s’est soumis sans faire de réserve à la compétence du tribunal étranger, ou
 - c. lorsque l’époux défendeur a expressément consenti à la reconnaissance de la décision en Suisse.
 
+Chapitre 3*a*[^art_65-1] Partenariat enregistré
+
+[^art_65-1]: Introduit par le ch. 17 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
+#### I. Application du chap. 3
+
+##### Art. 65*a* <a id="art-65a"></a>
+
+Les dispositions du chap. 3 s’appliquent par analogie au partenariat enregistré, à l’exception des art. 43, al. 2, et 44, al. 2.
+
+#### II. For en cas de dissolution du partenariat enregistré
+
+##### Art. 65*b* <a id="art-65b"></a>
+
+Lorsque les partenaires ne sont pas domiciliés en Suisse et qu’aucun d’eux n’est Suisse, les tribunaux suisses du lieu d’enregistrement sont compétents pour connaître des actions ou des requêtes relatives à la dissolution du partenariat enregistré, si l’action ne peut être intentée ou la requête déposée devant le tribunal du domicile de l’un des partenaires, ou si l’on ne peut raisonnablement exiger qu’elles le soient.
+
+#### III. Droit applicable
+
+##### Art. 65*c* <a id="art-65c"></a>
+
+<sup>1</sup> Lorsque le droit applicable en vertu du chap. 3 ne connaît pas de dispositions applicables au partenariat enregistré, le droit suisse est applicable, sous réserve de l’art. 49.
+
+<sup>2</sup> En sus des droits désignés par l’art. 52, al. 2, les partenaires peuvent choisir le droit de l’Etat dans lequel le partenariat a été enregistré.
+
+#### IV. Décisions ou mesures de l’Etat d’enregistrement
+
+##### Art. 65*d* <a id="art-65d"></a>
+
+Les décisions ou mesures étrangères sont reconnues en Suisse:
+
+- a. lorsqu’elles ont été rendues dans l’Etat dans lequel le partenariat a été enregistré, et
+- b. si l’action ne pouvait être intentée ou la requête déposée dans un Etat étranger dont la compétence est reconnue en Suisse selon les dispositions du chap. 3, ou si l’on ne pouvait raisonnablement exiger qu’elles le soient.
+
 ## Chapitre 4 Filiation
 
 ### Section 1 Filiation par naissance
@@ -804,7 +840,7 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 ###### Art. 83 <a id="art-83"></a>
 
-<sup>1</sup> L’obligation alimentaire entre parents et enfant est régie par la convention de La Haye du 2 octobre 1973[^art_83-1] sur la loi applicable aux obligations alimentaires.
+<sup>1</sup> L’obligation alimentaire entre parents et enfant est régie par la convention de La Haye du 2 octobre 1973 sur la loi applicable aux obligations alimentaires[^art_83-1].
 
 <sup>2</sup> Dans la mesure où les droits à l’entretien de la mère et le remboursement des dépenses occasionnées par la naissance ne sont pas réglés par ladite convention, ses dispositions s’appliquent par analogie.
 
@@ -822,7 +858,7 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 ### Art. 85 <a id="art-85"></a>
 
-<sup>1</sup> En matière de protection des mineurs, la compétence des autorités judiciaires ou administratives suisses, la loi applicable et la reconnaissance des décisions ou mesures étrangères sont régies par la convention de La Haye du 5 octobre 1961[^art_85-1] concernant la compétence des autorités et la loi applicable en matière de protection des mineurs.
+<sup>1</sup> En matière de protection des mineurs, la compétence des autorités judiciaires ou administratives suisses, la loi applicable et la reconnaissance des décisions ou mesures étrangères sont régies par la convention de La Haye du 5 octobre 1961 concernant la compétence des autorités et la loi applicable en matière de protection des mineurs[^art_85-1].
 
 <sup>2</sup> La convention s’applique par analogie aux personnes qui sont majeures ou qui sont mineures au sens du seul droit suisse ou aux personnes qui n’ont pas leur résidence habituelle dans un Etat contractant.
 
@@ -894,7 +930,7 @@ Si le défunt avait son dernier domicile à l’étranger et laisse des biens en
 
 ##### Art. 93 <a id="art-93"></a>
 
-<sup>1</sup> La validité des testaments est régie quant à la forme par la convention de La Haye du 5 octobre 1961[^art_93-1] sur les conflits de lois en matière de forme des dispositions testamentaires.
+<sup>1</sup> La validité des testaments est régie quant à la forme par la convention de La Haye du 5 octobre 1961 sur les conflits de lois en matière de forme des dispositions testamentaires[^art_93-1].
 
 <sup>2</sup> Cette convention s’applique par analogie à la forme d’autres dispositions pour cause de mort.
 
@@ -1160,7 +1196,7 @@ Lorsque le défendeur n’a ni domicile ou résidence habituelle, ni établissem
 
 ###### Art. 118 <a id="art-118"></a>
 
-<sup>1</sup> Les ventes mobilières sont régies par la convention de La Haye du 15 juin 1955[^art_118-1] sur la loi applicable aux ventes à caractère international d’objets mobiliers corporels.
+<sup>1</sup> Les ventes mobilières sont régies par la convention de La Haye du 15 juin 1955 sur la loi applicable aux ventes à caractère international d’objets mobiliers corporels[^art_118-1].
 
 <sup>2</sup> L’art. 120 est réservé.
 
@@ -1232,7 +1268,7 @@ La partie qui ne répond pas à l’offre de conclure un contrat peut demander q
 
 Les modalités d’exécution ou de vérification sont régies par le droit de l’Etat dans lequel elles sont effectivement prises.
 
-###### d. Représen- tation
+###### d. Représentation
 
 ###### Art. 126 <a id="art-126"></a>
 
@@ -1321,7 +1357,7 @@ Les parties peuvent, après l’événement dommageable, convenir à tout moment
 
 ###### Art. 134 <a id="art-134"></a>
 
-Les prétentions résultant d’accidents de la circulation routière sont régies par la convention de La Haye du 4 mai 1971[^art_134-1] sur la loi applicable en matière d’accidents de la circulation routière.
+Les prétentions résultant d’accidents de la circulation routière sont régies par la convention de La Haye du 4 mai 1971 sur la loi applicable en matière d’accidents de la circulation routière[^art_134-1].
 
 [^art_134-1]: RS 0.741.31
 
@@ -1791,7 +1827,7 @@ L’action révocatoire est régie par les art. 285 à 292 de la loi fédérale 
 - a. les créanciers gagistes désignés à l’art. 219 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_172-1] et
 - b. [^art_172-2] les créanciers non-gagistes privilégiés qui ont leur domicile en Suisse.
 
-<sup>2</sup> Seuls les créanciers mentionnés à l’al. 1 peuvent intenter l’action en contestation de l’état de collocation prévue à l’art. 250 de la loi fédérale sur la poursuite pour dettes et la faillite.
+<sup>2</sup> Seuls les créanciers mentionnés à l’al. 1 peuvent intenter l’action en contestation de l’état de collocation prévue à l’art. 250 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
 
 <sup>3</sup> Lorsqu’un créancier a déjà été partiellement désintéressé dans une procédure étrangère liée à la faillite, le montant qu’il a obtenu est imputé, après déduction des frais encourus, sur le dividende qui lui revient dans la procédure suisse.
 
@@ -1979,13 +2015,12 @@ Sauf convention contraire, le tribunal arbitral peut rendre des sentences partie
 
 #### 2. Autorité de recours
 
-##### Art. 191 <a id="art-191"></a>
+##### Art. 191[^art_191-1] <a id="art-191"></a>
 
-<sup>1</sup> Le cours n’est ouvert que devant le Tribunal fédéral. La procédure est régie par les dispositions de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^art_191-1] relatives au recours de droit public.
+Le recours n’est ouvert que devant le Tribunal fédéral. La procédure est régie par l’art. 77 de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_191-2].
 
-<sup>2</sup> Toutefois, les parties peuvent convenir qu’en lieu et place du Tribunal fédéral, ce soit le juge du siège du tribunal arbitral qui statue définitivement. Les cantons désignent à cette fin une autorité cantonale unique.
-
-[^art_191-1]: RS 173.110
+[^art_191-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_191-2]: RS 173.110
 
 ### X. Renonciation au recours
 
@@ -1993,7 +2028,7 @@ Sauf convention contraire, le tribunal arbitral peut rendre des sentences partie
 
 <sup>1</sup> Si deux parties n’ont ni domicile, ni résidence habituelle, ni établissement en Suisse, elles peuvent, par une déclaration expresse dans la convention d’arbitrage ou un accord écrit ultérieur, exclure tout recours contre les sentences du tribunal arbitral; elles peuvent aussi n’exclure le recours que pour l’un ou l’autre des motifs énumérés à l’art. 190, al. 2.
 
-<sup>2</sup> Lorsque les parties ont exclu tout recours contre les sentences et que celles-ci doivent être exécutées en Suisse, la convention de New York du 10 juin 1958[^art_192-1] pour la reconnaissance et l’exécution des sentences arbitrales étrangères s’applique par analogie.
+<sup>2</sup> Lorsque les parties ont exclu tout recours contre les sentences et que celles-ci doivent être exécutées en Suisse, la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_192-1] s’applique par analogie.
 
 [^art_192-1]: RS 0.277.12
 
@@ -2011,7 +2046,7 @@ Sauf convention contraire, le tribunal arbitral peut rendre des sentences partie
 
 #### Art. 194 <a id="art-194"></a>
 
-La reconnaissance et l’exécution des sentences arbitrales étrangères sont régies par la convention de New York du 10 juin 1958[^art_194-1] pour la reconnaissance et l’exécution des sentences arbitrales étrangères.
+La reconnaissance et l’exécution des sentences arbitrales étrangères sont régies par la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_194-1].
 
 [^art_194-1]: RS 0.277.12
 
@@ -2083,7 +2118,7 @@ Sont abrogées dès l’entrée en vigueur de la présente loi:
 
 II. Modifications du droit en vigueur
 
-1\. Loi fédérale d’organisation judiciaire du 16 décembre 1943[^art_200-9]:
+1\. Loi fédérale d’organisation judiciaire du 16 décembre 1943[^art_200-9]
 
 Art. 43, titre marginal et al. 1
 
@@ -2109,11 +2144,11 @@ Art. 55, al. 1, let. c
 
 …
 
-Art. 60, al. 1, let c[^art_200-10]
+Art. 60, al. 1, let c
 
 …
 
-Art. 61, al. 1[^art_200-11]
+Art. 61, al. 1
 
 …
 
@@ -2125,13 +2160,13 @@ Art. 85, let. c
 
 …
 
-2\. Loi fédérale du 25 juin 1954 sur les brevets d’invention[^art_200-12]:
+2\. Loi fédérale du 25 juin 1954 sur les brevets d’invention[^art_200-10]
 
 Art. 75, al. 1, let. b
 
 …
 
-3\. Loi fédérale de procédure civile fédérale du 4 décembre 1947[^art_200-13]:
+3\. Loi fédérale de procédure civile fédérale du 4 décembre 1947[^art_200-11]
 
 Art. 2, al. 2
 
@@ -2145,8 +2180,6 @@ Art. 2, al. 2
 [^art_200-6]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1992 288 annexe ch. 8. RO 1993 274 art. 74]
 [^art_200-7]: [RS 2 866; RO 1956 861 art. 1, 1962 479, 1988 1776 annexe ch. 1 let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. I]
 [^art_200-8]: RS 232.16
-[^art_200-9]: RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^art_200-10]: Cet article est abrogé.
-[^art_200-11]: Cet article est abrogé.
-[^art_200-12]: RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[^art_200-13]: RS 273. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[^art_200-9]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1].
+[^art_200-10]: RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[^art_200-11]: RS 273. La modification mentionnée ci-dessous est insérée dans ladite loi.
