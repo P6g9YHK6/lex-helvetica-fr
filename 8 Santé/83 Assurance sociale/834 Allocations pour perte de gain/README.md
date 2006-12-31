@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [834.1](834.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20r%C3%A9gime%20des%20allocations%20pour%20perte%20de%20gain%20en%20faveur%20des%20personnes%20servant%20dans%E2%80%A6.md) | Loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l'armée, dans le service civil ou dans la protection civile |  | 1953-01-01 | 2006-04-01 ([RO 2006 979](https://fedlex.data.admin.ch/eli/oc/2006/178)) |
+| [834.1](834.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20r%C3%A9gime%20des%20allocations%20pour%20perte%20de%20gain%20en%20faveur%20des%20personnes%20servant%20dans%E2%80%A6.md) | Loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l'armée, dans le service civil ou dans la protection civile |  | 1953-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [834.11](834.11%20R%C3%A8glement%20sur%20les%20allocations%20pour%20perte%20de%20gain%20%28RAPG%29.md) | Règlement sur les allocations pour perte de gain (RAPG) | RAPG | 2005-07-01 | 2005-07-01 ([RO 2005 1251](https://fedlex.data.admin.ch/eli/oc/2005/187)) |
