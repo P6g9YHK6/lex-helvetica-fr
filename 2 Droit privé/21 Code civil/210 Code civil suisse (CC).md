@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20060101/fr"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 27 décembre 2005)
+du 10 décembre 1907 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,18 +23,18 @@ vu l’art. 64 de la constitution[^preamble-1];[^preamble-2] vu le message du Co
 
 décrète:
 
-Code civil suisse
-
 [^preface-1]: ¶ RO 24 245, 27 200 et RS 2 3
 [^preamble-1]: [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122 de la Constitution du 18 avril 1999 (RS 101)
 [^preamble-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 [^preamble-3]: FF 1904 IV 1, 1907 VI 402
 
-## Titre préliminaire
+## Code civil suisse
 
-### A. Application de la loi
+### Titre préliminaire
 
-#### Art. 1 <a id="art-1"></a>
+#### A. Application de la loi
+
+##### Art. 1 <a id="art-1"></a>
 
 <sup>1</sup> La loi régit toutes les matières auxquelles se rapportent la lettre ou l’esprit de l’une de ses dispositions.
 
@@ -42,73 +42,73 @@ Code civil suisse
 
 <sup>3</sup> Il s’inspire des solutions consacrées par la doctrine et la jurisprudence.
 
-### B. Etendue des droits civils
+#### B. Etendue des droits civils
 
-#### I. Devoirs généraux
+##### I. Devoirs généraux
 
-##### Art. 2 <a id="art-2"></a>
+###### Art. 2 <a id="art-2"></a>
 
 <sup>1</sup> Chacun est tenu d’exercer ses droits et d’exécuter ses obligations selon les règles de la bonne foi.
 
 <sup>2</sup> L’abus manifeste d’un droit n’est pas protégé par la loi.
 
-#### II. Bonne foi
+##### II. Bonne foi
 
-##### Art. 3 <a id="art-3"></a>
+###### Art. 3 <a id="art-3"></a>
 
 <sup>1</sup> La bonne foi est présumée, lorsque la loi en fait dépendre la naissance ou les effets d’un droit.
 
 <sup>2</sup> Nul ne peut invoquer sa bonne foi, si elle est incompatible avec l’attention que les circonstances permettaient d’exiger de lui.
 
-#### III. Pouvoir d’appréciation du juge
+##### III. Pouvoir d’appréciation du juge
 
-##### Art. 4 <a id="art-4"></a>
+###### Art. 4 <a id="art-4"></a>
 
 Le juge applique les règles du droit et de l’équité, lorsque la loi réserve son pouvoir d’appréciation ou qu’elle le charge de prononcer en tenant compte soit des circonstances, soit de justes motifs.
 
-### C. Droit fédéral et droit cantonal
+#### C. Droit fédéral et droit cantonal
 
-#### I. Droit civil et usages locaux
+##### I. Droit civil et usages locaux
 
-##### Art. 5 <a id="art-5"></a>
+###### Art. 5 <a id="art-5"></a>
 
 <sup>1</sup> Les cantons ont la faculté d’établir ou d’abroger des règles de droit civil dans les matières où leur compétence législative a été maintenue.
 
 <sup>2</sup> Le droit cantonal précédemment en vigueur est tenu pour l’expression de l’usage ou des usages locaux réservés par la loi, à moins que l’existence d’un usage contraire ne soit prouvée.
 
-#### II. Droit public des cantons
+##### II. Droit public des cantons
 
-##### Art. 6 <a id="art-6"></a>
+###### Art. 6 <a id="art-6"></a>
 
 <sup>1</sup> Les lois civiles de la Confédération laissent subsister les compétences des cantons en matière de droit public.
 
 <sup>2</sup> Les cantons peuvent, dans les limites de leur souveraineté, restreindre ou prohiber le commerce de certaines choses ou frapper de nullité les opérations qui s’y rapportent.
 
-### D. Dispositions générales du droit des obligations
+#### D. Dispositions générales du droit des obligations
 
-#### Art. 7 <a id="art-7"></a>
+##### Art. 7 <a id="art-7"></a>
 
 Les dispositions générales du droit des obligations relatives à la conclusion, aux effets et à l’extinction des contrats sont aussi applicables aux autres matières du droit civil.
 
-### E. De la preuve
+#### E. De la preuve
 
-#### I. Fardeau de la preuve
+##### I. Fardeau de la preuve
 
-##### Art. 8 <a id="art-8"></a>
+###### Art. 8 <a id="art-8"></a>
 
 Chaque partie doit, si la loi ne prescrit le contraire, prouver les faits qu’elle allègue pour en déduire son droit.
 
-#### II. Titres publics
+##### II. Titres publics
 
-##### Art. 9 <a id="art-9"></a>
+###### Art. 9 <a id="art-9"></a>
 
 <sup>1</sup> Les registres publics et les titres authentiques font foi des faits qu’ils constatent et dont l’inexactitude n’est pas prouvée.
 
 <sup>2</sup> La preuve que ces faits sont inexacts n’est soumise à aucune forme particulière.
 
-#### III. Règles de procédure
+##### III. Règles de procédure
 
-##### Art. 10 <a id="art-10"></a>
+###### Art. 10 <a id="art-10"></a>
 
 La loi cantonale ne peut faire dépendre de formes spéciales la preuve des droits et des obligations dont la validité n’est subordonnée à aucune forme par la législation fédérale.
 
@@ -200,11 +200,13 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 ###### 2. Alliance
 
-###### Art. 21 <a id="art-21"></a>
+###### Art. 21[^art_21-1] <a id="art-21"></a>
 
-<sup>1</sup> Les parents d’une personne sont dans la même ligne et au même degré les alliés de son conjoint.
+<sup>1</sup> Les parents d’une personne sont dans la même ligne et au même degré les alliés de son conjoint ou de son partenaire enregistré.
 
-<sup>2</sup> La dissolution du mariage ne fait pas cesser l’alliance.
+<sup>2</sup> La dissolution du mariage ou du partenariat enregistré ne fait pas cesser l’alliance.
+
+[^art_21-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### V. Droit de cité et domicile
 
@@ -578,13 +580,14 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 - 1. les autorités d’établissement au sens de la loi fédérale du 22 juin 2001 sur les documents d’identité des ressortissants suisses[^art_43a-2];
 - 2. le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 351bis du code pénal[^art_43a-3] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
-- 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal;
-- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-4].
+- 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-4];
+- 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-5].
 
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
 [^art_43a-2]: RS 143.1
-[^art_43a-3]: RS 311.0
-[^art_43a-4]: Office fédéral de la police
+[^art_43a-3]: RS 311.0. Actuellement "art. 349".
+[^art_43a-4]: RS 311.0. Actuellement "art. 365".
+[^art_43a-5]: Office fédéral de la police
 
 ##### B. Organisation
 
@@ -1261,7 +1264,7 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 <sup>2</sup> L’adoption ne supprime pas l’empêchement résultant de la parenté qui existe entre l’adopté et ses descendants, d’une part, et sa famille naturelle, d’autre part.
 
-[^art_95-1]: Nouvelle teneur selon le ch. 8 de l'annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
+[^art_95-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
 
 ###### II. Mariage antérieur
 
@@ -1363,7 +1366,7 @@ Le mariage doit être annulé:
 - 2. lorsqu’un des époux était incapable de discernement au moment de la célébration et qu’il n’a pas recouvré la capacité de discernement depuis lors;
 - 3. [^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté.
 
-[^art_105-1]: Nouvelle teneur selon le ch. 8 de l'annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
+[^art_105-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RS 211.231).
 
 ###### II. Action
 
@@ -3144,9 +3147,10 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 <sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution; il règle en outre, s’agissant des conditions d’autorisation et de la surveillance, la collaboration avec les autorités cantonales compétentes en matière de placement d’enfants en vue d’adoption.
 
-<sup>4</sup> Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours à la commission de recours en matière d’activité d’intermédiaire en vue d’adoption.
+<sup>4</sup> …[^art_269c-2]
 
 [^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+[^art_269c-2]: Abrogé par le ch. 15 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 #### Titre huitième: Des effets de la filiation[^titre_huitième_des_effets_de_la_filiatio-1]
 
@@ -3937,9 +3941,10 @@ Dès que l’autorité parentale ou l’administration des père et mère prend 
 
 <sup>1</sup> Chacun, pour autant qu’il vive dans l’aisance, est tenu de fournir des aliments à ses parents en ligne directe ascendante et descendante, lorsque, à défaut de cette assistance, ils tomberaient dans le besoin.
 
-<sup>2</sup> L’obligation d’entretien des père et mère et du conjoint est réservée.
+<sup>2</sup> L’obligation d’entretien des père et mère et du conjoint ou du partenaire enregistré est réservée.[^art_328-2]
 
 [^art_328-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+[^art_328-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### B. Demande d’aliments
 
@@ -4404,7 +4409,7 @@ Ne peuvent être tuteurs:
 - 3. celui qui a de sérieux conflits d’intérêts avec l’incapable ou qui vit en état d’inimitié personnelle avec lui;
 - 4. les membres des autorités de tutelle intéressées, s’il existe d’autres personnes capables de remplir la fonction de tuteur.
 
-[^art_384-1]: La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171 et 284 CP – RS 311.0 – et des art. 28 al. 2, 2e phrase, dans la teneur du 13 juin 1927 – RS 3 383 –, 29 al. 2, 2e phrase, dans la teneur du 13 juin 1941 – RS 3 383 –, 39 et 57, dans la teneur du 13 juin 1941, CPM – RS 321.0). Toutefois, les effets de cette privation, prononcée, selon le droit pénal ordinaire, dans des jugements antérieurs au 1er juillet 1971, ne cessent pas lorsqu’ils concernent l’éligibilité à une fonction publique (RS 311.0 in fine, disp. fin. mod. 18 mars 1971 ch. III 3 al. 3); il en est de même pour les effets d’une telle privation, prononcée, selon le droit pénal militaire, dans des jugements antérieurs au 1er fév. 1975 (RS 321.0 in fine, disp. fin. mod. 4 oct. 1974 ch. II 2).
+[^art_384-1]: La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171 et 284 CP, dans la teneur du 21 déc. 1937– RS 3 193; RS 311.0 – et des art. 28 al. 2, 2e phrase, dans la teneur du 13 juin 1927 – RS 3 383 –, 29 al. 2, 2e phrase, dans la teneur du 13 juin 1941 – RS 3 383 –, 39 et 57,dans la teneur du 13 juin 1941, CPM – RS 321.0). Toutefois, les effets de cette privation, prononcée, selon le droit pénal ordinaire, dans des jugements antérieurs au 1er juillet 1971, ne cessent pas lorsqu’ils concernent l’éligibilité à une fonction publique (RS 311.0 in fine, disp. fin. mod. 18 mars 1971 ch. III 3 al. 3); il en est de même pour les effets d’une telle privation, prononcée, selon le droit pénal militaire, dans des jugements antérieurs au 1er fév. 1975 (RS 321.0 in fine, disp. fin. mod. 4 oct. 1974 ch. II 2).
 
 ###### B. Procédure de la nomination
 
@@ -5237,17 +5242,18 @@ Parmi les parents, les derniers héritiers sont les grands-parents et leur post�
 
 [^art_461-1]: Abrogé par le ch. I 2 de la LF du 25 juin 1976 (RO 1977 237; FF 1974 II 1). Voir toutefois l’art. 12*a* du tit. fin.
 
-##### B. Le conjoint survivant
+##### B. Conjoint survivant, partenaire enregistré survivant
 
 ###### Art. 462[^art_462-1] <a id="art-462"></a>
 
-Le conjoint survivant a droit:
+Le conjoint ou le partenaire enregistré survivant a droit:[^art_462-2]
 
 - 1. en concours avec les descendants, à la moitié de la succession;
 - 2. en concours avec le père, la mère ou leur postérité, aux trois quarts;
 - 3. à défaut du père, de la mère ou de leur postérité, à la succession tout entière.
 
 [^art_462-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_462-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### Art. 463 et 464[^art_463-1] <a id="art-463"></a>
 
@@ -5301,11 +5307,11 @@ Pour conclure un pacte successoral, le disposant doit être majeur.
 
 ###### Art. 470 <a id="art-470"></a>
 
-<sup>1</sup> Celui qui laisse des descendants, ses père et mère ou son conjoint, a la faculté de disposer pour cause de mort de ce qui excède le montant de leur réserve.[^art_470-1]
+<sup>1</sup> Celui qui laisse des descendants, ses père et mère, son conjoint ou son partenaire enregistré, a la faculté de disposer pour cause de mort de ce qui excède le montant de leur réserve.[^art_470-1]
 
 <sup>2</sup> En dehors de ces cas, il peut disposer de toute la succession.
 
-[^art_470-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_470-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### II. Réserve
 
@@ -5315,9 +5321,10 @@ La réserve est:
 
 - 1. pour un descendant, des trois quarts de son droit de succession;
 - 2. pour le père ou la mère, de la moitié;
-- 3. pour le conjoint survivant, de la moitié.
+- 3. [^art_471-2] Pour le conjoint ou le partenaire enregistré survivant, de la moitié.
 
 [^art_471-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_471-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### III. ...
 
@@ -5624,7 +5631,7 @@ Le testament public est reçu, avec le concours de deux témoins, par un notaire
 
 <sup>2</sup> L’officier public instrumentant et les témoins, de même que leurs descendants, ascendants, frères et sœurs ou conjoints, ne peuvent recevoir de libéralités dans le testament.
 
-[^art_503-1]: La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171 et 284 CP – RS 311.0 – et des art. 28 al. 2, 2e phrase, dans la teneur du 13 juin 1927 – RS 3 383 –, 29 al. 2, 2e phrase, dans la teneur du 13 juin 1941 – RS 3 383 –, 39 et 57, dans la teneur du 13 juin 1941, CPM – RS 321.0). Toutefois, les effets de cette privation, prononcée, selon le droit pénal ordinaire, dans des jugements antérieurs au 1er juillet 1971, ne cessent pas lorsqu’ils concernent l’éligibilité à une fonction publique (RS 311.0 in fine, disp. fin. mod. 18 mars 1971 ch. III 3 al. 3); il en est de même pour les effets d’une telle privation, prononcée, selon le droit pénal militaire, dans des jugements antérieurs au 1er fév. 1975 (RS 321.0 in fine, disp. fin. mod. 4 oct. 1974 ch. II 2).
+[^art_503-1]: La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171 et 284 CP, dans la teneur du 21 déc. 1937– RS 3 193; RS 311.0 – et des art. 28 al. 2, 2e phrase, dans la teneur du 13 juin 1927 – RS 3 383 –, 29 al. 2, 2e phrase, dans la teneur du 13 juin 1941 – RS 3 383 –, 39 et 57, dans la teneur du 13 juin 1941, CPM – RS 321.0). Toutefois, les effets de cette privation, prononcée, selon le droit pénal ordinaire, dans des jugements antérieurs au 1er juillet 1971, ne cessent pas lorsqu’ils concernent l’éligibilité à une fonction publique (RS 311.0 in fine, disp. fin. mod. 18 mars 1971 ch. III 3 al. 3); il en est de même pour les effets d’une telle privation, prononcée, selon le droit pénal militaire, dans des jugements antérieurs au 1er fév. 1975 (RS 321.0 in fine, disp. fin. mod. 4 oct. 1974 ch. II 2).
 
 ###### f. Dépôt de l’acte
 
@@ -6680,7 +6687,10 @@ Les héritiers qui, à l’époque du décès, étaient logés et nourris dans l
 
 <sup>3</sup> Le conjoint survivant ne peut faire valoir ces droits sur les locaux dans lesquels le défunt exerçait une profession ou exploitait une entreprise s’ils sont nécessaires à un descendant pour continuer cette activité; les dispositions du droit successoral paysan sont réservées.
 
+<sup>4</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_612a-2]
+
 [^art_612a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+[^art_612a-2]: Introduit par le ch. 8 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 ###### D. Règles relatives à certains objets
 
@@ -11554,8 +11564,8 @@ La loi fédérale du 22 juin 1881[^art_60-4] sur la capacité civile; Le code f�
 [^art_60-2]: Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RS 220).
 [^art_60-3]: [RO 1 471]
 [^art_60-4]: [RO 5 504]
-[^art_60-5]: [RO 5 577, 11 449]
-[^art_60-6]: [RO 5 577, 11 449]
+[^art_60-5]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1]
+[^art_60-6]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1]
 
 #### M. Dispositions finales
 
