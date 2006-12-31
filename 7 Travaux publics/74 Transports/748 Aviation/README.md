@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2006-06-01 ([RO 2006 1989](https://fedlex.data.admin.ch/eli/oc/2006/305)) |
+| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [748.01](748.01%20Ordonnance%20sur%20l%27aviation%20%28OSAv%29.md) | Ordonnance du 14 novembre 1973 sur l'aviation (OSAv) | OSAv | 1974-01-01 | 2005-10-01 ([RO 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
 | [748.111.1](748.111.1%20Ordonnance%20sur%20la%20sauvegarde%20de%20la%20souverainet%C3%A9%20sur%20l%27espace%20a%C3%A9rien%20%28OSS%29.md) | Ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l'espace aérien (OSS) | OSS | 2005-05-01 | 2005-05-01 ([RO 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.112.11](748.112.11%20Ordonnance%20sur%20les%20taxes%20per%C3%A7ues%20par%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20l%27aviation%20civile%20%28OTA%29.md) | Ordonnance du 25 septembre 1989 sur les taxes perçues par l'Office fédéral de l'aviation civile (OTA) | OTA | 1990-01-01 | 2005-08-01 ([RO 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
