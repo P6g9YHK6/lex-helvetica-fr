@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.0.1](831.0.1%20Loi%20sur%20l%E2%80%99aide%20sociale%20%28LASoc%29.md) | Loi sur l’aide sociale | LASoc | 1992-04-07 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [831.0.1](831.0.1%20Loi%20sur%20l%E2%80%99aide%20sociale%20%28LASoc%29.md) | Loi sur l’aide sociale | LASoc | 1992-04-07 | 2007-01-01 ([FR 2006_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1533/pdf_file)) |
 | [831.0.11](831.0.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99aide%20sociale%20%28RELASoc%29.md) | Règlement d’exécution de la loi sur l’aide sociale | RELASoc | 2000-01-01 | 2007-01-01 ([FR 2006_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1421/pdf_file)) |
 | [831.0.12](831.0.12%20Ordonnance%20fixant%20les%20normes%20de%20calcul%20de%20l%E2%80%99aide%20mat%C3%A9rielle%20de%20la%20loi%20sur%20l%E2%80%99aide%20sociale.md) | Ordonnance fixant les normes de calcul de l’aide matérielle de la loi sur l’aide sociale |  | 2004-01-01 | 2007-01-01 ([FR 2006_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1421/pdf_file)) |
 | [831.0.4](831.0.4%20Aide%20aux%20victimes%20d%27infractions.md) | Aide aux victimes d'infractions |  | 2006-05-11 | 2006-05-11 |
