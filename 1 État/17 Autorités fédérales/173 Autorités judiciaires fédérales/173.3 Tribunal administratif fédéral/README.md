@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [173.30](173.30%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20la%20mise%20en%20place%20du%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral.md) | Loi fédérale du 18 mars 2005 concernant la mise en place du Tribunal administratif fédéral |  | 2005-10-01 | 2005-10-01 ([RO 2005 4603](https://fedlex.data.admin.ch/eli/oc/2005/599)) |
 | [173.32](173.32%20Loi%20sur%20le%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral%20%28LTAF%29.md) | Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF) | LTAF | 2007-01-01 | 2007-01-01 ([RO 2006 1069](https://fedlex.data.admin.ch/eli/oc/2006/188)) |
+| [173.320.1](173.320.1%20R%C3%A8glement%20du%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral%20%28RTAF%29.md) | Règlement du 11 décembre 2006 du Tribunal administratif fédéral (RTAF) | RTAF | 2007-01-01 | 2007-01-01 ([RO 2006 5287](https://fedlex.data.admin.ch/eli/oc/2006/799)) |
 | [173.321](173.321%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20relative%20aux%20postes%20de%20juge%20pr%C3%A8s%20le%20Tribunal%20administratif%E2%80%A6.md) | Ordonnance de l'Assemblée fédérale du 17 juin 2005 relative aux postes de juge près le Tribunal administratif fédéral |  | 2007-01-01 | 2007-01-01 ([RO 2006 2627](https://fedlex.data.admin.ch/eli/oc/2006/400)) |
