@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [835.1](835.1%20Loi%20sur%20les%20structures%20d%27accueil%20extrafamilial%20de%20jour%20%28LStE%29.md) | Loi sur les structures d'accueil extrafamilial de jour | LStE | 1997-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [835.11](835.11%20R%C3%A8glement%20sur%20les%20structures%20d%27accueil%20extrafamilial%20de%20jour%20%28RStE%29.md) | Règlement sur les structures d'accueil extrafamilial de jour | RStE | 1997-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [835.5](835.5%20Loi%20sur%20l%27enfance%20et%20la%20jeunesse%20%28LEJ%29.md) | Loi sur l'enfance et la jeunesse | LEJ | 2007-01-01 | 2007-01-01 ([FR 2006_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1441/pdf_file)) |
