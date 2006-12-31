@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2006-08-11"
+version_date: "2007-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,6 +19,8 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## Titre premier Dispositions générales 
+
+### 1er janvier 2007
 
 ### Champ d'application
 
@@ -82,9 +84,10 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 - a) les personnes sous tutelle;
 - b) les époux qui, avec l'accord de leur conjoint, parce que le juge le leur a ordonné ou que la loi les y autorise directement, résident, avec l'intention de s'y établir, ailleurs qu'au domicile du ménage commun;
-- c) les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants.
+- c) les partenaires enregistrés au sens de la loi fédérale sur le partenariat, qui, avec l’accord de leur partenaire, parce que le juge le leur a ordonné ou que la loi les y autorise directement, résident, avec l’intention de s’y établir, ailleurs qu’au domicile du ménage commun;
+- d) les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants.
 
-[^art_5-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_5-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 31 octobre 2006 (FO 2006 N° 85) 
 
 #### Registre des électrices et des électeurs
 
@@ -110,9 +113,13 @@ Avant chaque élection ou votation, la chancellerie d'Etat demande par écrit à
 
 [^art_6a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
+#### 2. Contenu
+
 ##### Art. 6b[^art_6b-1] <a id="art-6b"></a>
 
-Ce registre électoral doit contenir: A. Pour les élections au Conseil national et les votations fédérales:
+Ce registre électoral doit contenir:
+
+A. Pour les élections au Conseil national et les votations fédérales:
 
 - 1. les Suissesses et les Suisses inscrits sur le registre des électrices et des électeurs;
 - 2. les Suissesses et les Suisses de l'étranger inscrits sur le registre des électrices et des électeurs.
@@ -443,8 +450,6 @@ Le secret du vote doit être assuré.
 
 [^art_26-1]: Teneur selon L du 27 mars 1995 (FO 1995 No 27), L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
-#### Non-prise en compte d'un vote
-
 ##### Art. 26a[^art_26a-1] <a id="art-26a"></a>
 
 Ne sont pas pris en compte:
@@ -546,9 +551,14 @@ Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil r
 
 #### Incompatibilités tenant à la parenté
 
-##### Art. 34 <a id="art-34"></a>
+##### Art. 34[^art_34-1] <a id="art-34"></a>
 
-<sup>1</sup> Les époux, parents ou alliés jusqu'au troisième degré ne peuvent appartenir simultanément au Conseil d'Etat.
+<sup>1</sup> Les époux, partenaires enregistrés au sens de la loi fédérale ou cantonale sur le partenariat, personnes menant de fait une vie de couple,
+
+| parents | ou | alliés | jusqu’au | troisième | degré | ne | peuvent | appartenir |
+|---|---|---|---|---|---|---|---|---|
+
+simultanément au Conseil d’Etat.
 
 <sup>2</sup> Sauf accord différent intervenu dans les dix jours entre les élus, reste seul au bénéfice de son élection dans l'ordre des critères suivants:
 
@@ -556,6 +566,8 @@ Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil r
 - b) le conseiller d'Etat qui a obtenu le plus grand nombre de suffrages lors de l'élection entraînant l'incompatibilité;
 - c) en cas d'égalité de suffrages ou d'élection tacite, le conseiller d'Etat désigné par le sort;
 - d) en cas d'égalité de suffrages ou d'élection tacite au second tour, le conseiller d'Etat qui a obtenu le plus de suffrages au premier tour.
+
+[^art_34-1]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 #### Membre du Conseil d'Etat à l'Assemblée fédérale
 
@@ -1858,9 +1870,7 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 #### Art. 134 <a id="art-134"></a>
 
-<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
-
-– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
+<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat: – par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
 
 – par la voie du recours dans les autres cas.
 
@@ -1976,9 +1986,7 @@ Le règlement du Grand Conseil, du 6 novembre 1967[^art_143-1], est modifié com
 
 TITRE Ia[^art_143-2]
 
-Art. 10a[^art_143-3]
-
-Art. 10b[^art_143-4]
+Art. 10a[^art_143-3] Art. 10b[^art_143-4]
 
 Art. 10c[^art_143-5]
 
@@ -1997,7 +2005,9 @@ Art. 10d[^art_143-6]
 
 La loi d'organisation judiciaire neuchâteloise, du 27 juin 1979[^art_144-1], est modifiée comme il suit:
 
-TITRE II[^art_144-2] Art. 25, al. 1[^art_144-3]
+TITRE II[^art_144-2]
+
+Art. 25, al. 1[^art_144-3]
 
 Art. 25a[^art_144-4]
 
@@ -2054,19 +2064,21 @@ Sont abrogées toutes les dispositions contraires à la présente loi, notamment
 
 Loi promulguée par arrêté du 15 mai 1985.
 
-L'entrée en vigueur est fixée avec effet au 1<sup>er</sup>octobre 1985. Loi approuvée par le Conseil fédéral le 2 août 1985.
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup>octobre 1985.
+
+Loi approuvée par le Conseil fédéral le 2 août 1985.
 
 #### Annexe
 
 (art. 33, al. 3)
 
-#### Liste des fonctions de l'administration cantonale incompatibles avec la qualité de député-e ou de député-e suppléant-e du Grand Conseil 
+#### Liste des fonctions de l'administration cantonale incompatibles avec la qualité de député-e ou de député-e suppléant-e du Grand Conseil[^liste_des_fonctions_de_l_administration_-1] 
 
 1\. Les chef-fe-s de service, les chef-fe-s d'office, leurs adjoint-e-s, ainsi que les autres membres du personnel de l'administration cantonale ayant rang de chef-fe-s de service ou d'office.
 
 2\. Le personnel des secrétariats généraux des départements et de la chancellerie d'Etat.
 
-3\. Le personnel du service de l'inspection des finances.
+3\. Le personnel du contrôle cantonal des finances.
 
 4\. Le personnel du service du Grand Conseil.
 
@@ -2081,6 +2093,8 @@ L'entrée en vigueur est fixée avec effet au 1<sup>er</sup>octobre 1985. Loi ap
 9\. Le personnel de direction des établissements de détention.
 
 - 10. Les juristes du service juridique.
+
+[^liste_des_fonctions_de_l_administration_-1]: Teneur selon L du 3 octobre 2006 (FO 2006 N° 79)
 
 #### LOI SUR LES DROITS POLITIQUES
 
