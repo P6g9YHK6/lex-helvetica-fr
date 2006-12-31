@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [414.201](414.201%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20universit%C3%A9s%20%28OAU%29%20%282000%29.md) | Ordonnance du 13 mars 2000 relative à la loi fédérale sur l'aide aux universités (OAU) | OAU | 2000-04-01 | 2005-07-01 ([RO 2005 2599](https://fedlex.data.admin.ch/eli/oc/2005/447)) |
 | [414.205](414.205%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20universitaires%20sur%20la%20coop%C3%A9ration%20dans%20le%20domaine%E2%80%A6%20%282000%29.md) | Convention du 14 décembre 2000 entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 ([RO 2001 67](https://fedlex.data.admin.ch/eli/oc/2001/13)) |
 | [414.205.1](414.205.1%20Directives%20de%20la%20Conf%C3%A9rence%20universitaire%20suisse%20pour%20le%20renouvellement%E2%80%A6%20%28Directives%20de%20Bologne%29%20%282003%29.md) | Directives de la Conférence universitaire suisse du 4 décembre 2003 pour le renouvellement coordonné de l'enseignement des hautes écoles universitaires suisses dans le cadre du processus de Bologne (Directives de Bologne) |  | 2004-01-01 | 2006-02-01 ([RO 2006 1071](https://fedlex.data.admin.ch/eli/oc/2006/189)) |
+| [414.205.2](414.205.2%20Directives%20de%20la%20Conf%C3%A9rence%20universitaire%20suisse%20pour%20l%27assurance%E2%80%A6%20%28Directives%20pour%20l%27assurance%20qualit%C3%A9%29.md) | Directives de la Conférence universitaire suisse du 7 décembre 2006 pour l'assurance qualité dans les hautes écoles universitaires suisses (Directives pour l'assurance qualité) |  | 2007-01-01 | 2007-01-01 ([RO 2007 727](https://fedlex.data.admin.ch/eli/oc/2007/147)) |
