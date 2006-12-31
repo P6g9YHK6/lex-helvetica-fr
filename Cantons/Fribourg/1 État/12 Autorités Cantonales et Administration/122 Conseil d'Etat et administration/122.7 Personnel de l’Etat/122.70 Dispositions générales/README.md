@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [122.70.11](122.70.11%20R%C3%A8glement%20du%20personnel%20de%20l%E2%80%99Etat%20%28RPers%29.md) | Règlement du personnel de l’Etat | RPers | 2003-01-01 | 2006-05-01 ([FR 2006_032](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1413/pdf_file)) |
 | [122.70.12](122.70.12%20R%C3%A8glement%20sur%20l%E2%80%99horaire%20du%20personnel%20de%20l%E2%80%99Etat.md) | Règlement sur l’horaire du personnel de l’Etat |  | 2003-01-01 | 2003-01-01 |
 | [122.70.17](122.70.17%20Ordonnance%20relative%20%C3%A0%20la%20surveillance%20de%20l%E2%80%99utilisation%20d%E2%80%99Internet%20par%20le%20personnel%20de%20l%E2%80%99Etat.md) | Ordonnance relative à la surveillance de l’utilisation d’Internet par le personnel de l’Etat |  | 2002-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.70.18](122.70.18%20Ordonnance%20relative%20%C3%A0%20la%20contribution%20de%20soutien%20en%20faveur%20des%20associations%20de%20personnel.md) | Ordonnance relative à la contribution de soutien en faveur des associations de personnel |  | 2007-01-01 | 2007-01-01 ([FR 2006_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2135/pdf_file)) |
 | [122.70.22](122.70.22%20R%C3%A8glement%20sur%20les%20voies%20de%20droit%20relatives%20aux%20qualifications%20p%C3%A9riodiques%20du%20personnel%20de%20l%27Etat.md) | Règlement sur les voies de droit relatives aux qualifications périodiques du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
 | [122.70.31](122.70.31%20Egalit%C3%A9%20entre%20femmes%20et%20hommes%20%5BPersonnel%20de%20l%E2%80%99Etat%5D.md) | Egalité entre femmes et hommes [Personnel de l’Etat] |  | 2006-05-11 | 2006-05-11 |
 | [122.70.43](122.70.43%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27engagement%20de%20personnes%20invalides%20%28ORPS%29.md) | Arrêté relatif à l'engagement de personnes invalides | ORPS | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
