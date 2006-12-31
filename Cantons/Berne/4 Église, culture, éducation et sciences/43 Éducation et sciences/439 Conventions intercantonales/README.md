@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 60](https://img.shields.io/badge/Actes-60-A3261F)
+![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
 
 ## Domaines
 
@@ -73,3 +73,4 @@
 | [439.33-1](439.33-1%20Convention%20intercantonale%20relative%20%C3%A0%20la%20production%20de%20l%27information%20sur%20les%20%C3%A9tudes%E2%80%A6.md) | Convention intercantonale relative à la production de l'information sur les études et les professions, du 27 septembre 2001 |  | 2003-04-01 | 2003-04-01 |
 | [439.35-1](439.35-1%20Convention%20relative%20%C3%A0%20l%27%C3%A9change%20linguistique%20des%20%C3%A9l%C3%A8ves%20des%20r%C3%A9gions%20du%20Pays-d%27Enhaut%E2%80%A6.md) | Convention relative à l'échange linguistique des élèves des régions du Pays-d'Enhaut et Haut-Simmental et Gessenay |  | 2004-08-01 | 2004-08-01 |
 | [439.36-1](439.36-1%20Convention%20relative%20%C3%A0%20la%20Facult%C3%A9%20Vetsuisse%20des%20Universit%C3%A9s%20de%20Berne%20et%20de%20Zurich.md) | Convention relative à la Faculté Vetsuisse des Universités de Berne et de Zurich |  | 2006-09-01 | 2006-09-01 |
+| [439.51-1](439.51-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20instituant%E2%80%A6%20%28CIFPAEF%29.md) | Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
