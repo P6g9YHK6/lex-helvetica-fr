@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [781.1](781.1%20Loi%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LALCR%29.md) | Loi d’application de la législation fédérale sur la circulation routière | LALCR | 1982-09-01 | 2006-01-01 ([FR 2005_104](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2257/pdf_file)) |
+| [781.1](781.1%20Loi%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LALCR%29.md) | Loi d’application de la législation fédérale sur la circulation routière | LALCR | 1982-09-01 | 2007-01-01 ([FR 2006_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1767/pdf_file)) |
 | [781.11](781.11%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re.md) | Arrêté d'exécution de la loi d'application de la législation fédérale sur la circulation routière |  | 1999-09-01 | 2006-03-01 ([FR 2006_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1379/pdf_file)) |
 | [781.12](781.12%20R%C3%A8glement%20concernant%20la%20Commission%20des%20mesures%20administratives%20en%20mati%C3%A8re%20de%20circulation%20routi%C3%A8re.md) | Règlement concernant la Commission des mesures administratives en matière de circulation routière |  | 2003-01-01 | 2003-01-01 |
 | [781.14](781.14%20Education%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Education routière à l'école |  | 2006-05-11 | 2006-05-11 |
