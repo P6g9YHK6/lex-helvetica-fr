@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [732.11](732.11%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2005-08-01 | 2005-08-01 |
+| [732.11](732.11%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2005-08-01 | 2007-01-01 |
 | [732.120.1](732.120.1%20Ordonnance%20concernant%20la%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20en%20mati%C3%A8re%20d%27autorisation%20de%20d%C3%A9penses%20pour%E2%80%A6.md) | Ordonnance concernant la délégation des compétences en matière d'autorisation de dépenses pour l'élaboration de projets routiers |  | 1996-01-01 | 1996-01-01 |
 | [732.123.31](732.123.31%20Ordonnance%20concernant%20les%20routes%20d%27approvisionnement%20%C3%A0%20maintenir%20constamment%20ouvertes%E2%80%A6%20%28ORA%29.md) | Ordonnance concernant les routes d'approvisionnement à maintenir constamment ouvertes aux transports exceptionnels | ORA | 1993-01-01 | 1993-01-01 |
 | [732.123.42](732.123.42%20D%C3%A9cret%20sur%20le%20financement%20des%20routes%20%28DFR%29.md) | Décret sur le financement des routes | DFR | 2006-01-01 | 2006-01-01 |
