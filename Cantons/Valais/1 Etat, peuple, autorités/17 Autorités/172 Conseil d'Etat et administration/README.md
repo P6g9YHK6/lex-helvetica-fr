@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -12,21 +12,22 @@
 | [172.011](172.011%20R%C3%A8glement%20sur%20le%20Conseil%20d%27Etat.md) | Règlement sur le Conseil d'Etat |  | 1997-05-01 | 1997-05-01 |
 | [172.050](172.050%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27Administration%20cantonale.md) | Règlement sur l'organisation de l'Administration cantonale |  | 2004-01-01 | 2004-01-01 |
 | [172.12](172.12%20Loi%20concernant%20les%20traitements%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif.md) | Loi concernant les traitements des magistrats de l'ordre exécutif |  | 1996-01-01 | 1996-01-01 |
-| [172.13](172.13%20Loi%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif%2C%20judiciaire%E2%80%A6.md) | Loi sur la prévoyance professionnelle des magistrats de l'ordre exécutif, judiciaire, et du ministère public |  | 2000-01-01 | 2000-01-01 |
+| [172.13](172.13%20Loi%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif%2C%20judiciaire%E2%80%A6.md) | Loi sur la prévoyance professionnelle des magistrats de l'ordre exécutif, judiciaire, et du ministère public |  | 2000-01-01 | 2007-01-01 |
 | [172.130](172.130%20Ordonnance%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif%2C%20judiciaire%E2%80%A6.md) | Ordonnance sur la prévoyance professionnelle des magistrats de l'ordre exécutif, judiciaire et du ministère public |  | 2000-01-01 | 2000-01-01 |
 | [172.132](172.132%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20de%20pensions%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif%2C%20judiciaire%E2%80%A6.md) | Règlement concernant le régime de pensions des magistrats de l'ordre exécutif, judiciaire et du ministère public |  | 2000-01-01 | 2000-01-01 |
 | [172.15](172.15%20Loi%20sur%20l%27organisation%20et%20les%20attributions%20des%20conseils%20de%20districts.md) | Loi sur l'organisation et les attributions des conseils de districts |  | 1855-11-20 | 1855-12-23 |
 | [172.16](172.16%20Loi%20sur%20les%20attributions%20des%20pr%C3%A9fets.md) | Loi sur les attributions des préfets |  | 1850-05-24 | 1850-05-24 |
-| [172.2](172.2%20Loi%20fixant%20le%20statut%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%E2%80%99Etat%E2%80%A6%20%28loi%20sur%20le%20statut%20des%20fonctionnaires%29.md) | Loi fixant le statut des fonctionnaires et employés de l’Etat du Valais | loi sur le statut des fonctionnaires | 2005-05-01 | 2005-05-01 |
-| [172.210](172.210%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20statut%20des%20fonctionnaires.md) | Règlement d'exécution de la loi sur le statut des fonctionnaires |  | 2005-08-01 | 2005-08-01 |
-| [172.211](172.211%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20dans%20l%E2%80%99administration%20cantonale%20%28RTTr%29.md) | Règlement sur le temps de travail dans l’administration cantonale | RTTr | 2002-01-01 | 2002-01-01 |
+| [172.2](172.2%20Loi%20fixant%20le%20statut%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%E2%80%99Etat%E2%80%A6%20%28loi%20sur%20le%20statut%20des%20fonctionnaires%29.md) | Loi fixant le statut des fonctionnaires et employés de l’Etat du Valais | loi sur le statut des fonctionnaires | 2005-05-01 | 2007-01-01 |
+| [172.210](172.210%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20statut%20des%20fonctionnaires.md) | Règlement d'exécution de la loi sur le statut des fonctionnaires |  | 2005-08-01 | 2007-01-01 |
+| [172.211](172.211%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20dans%20l%E2%80%99administration%20cantonale%20%28RTTr%29.md) | Règlement sur le temps de travail dans l’administration cantonale | RTTr | 2002-01-01 | 2007-01-01 |
 | [172.214](172.214%20R%C3%A8glement%20fixant%20le%20statut%20des%20auxiliaires%20et%20du%20personnel%20engag%C3%A9%20pour%20une%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e.md) | Règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée |  | 2005-08-01 | 2005-08-01 |
 | [172.216](172.216%20R%C3%A8glement%20concernant%20les%20apprentis%20de%20l%27administration%20centrale%20et%20des%20%C3%A9tablissements%20cantonaux.md) | Règlement concernant les apprentis de l'administration centrale et des établissements cantonaux |  | 1982-05-19 | 1982-05-19 |
-| [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais |  | 1999-01-01 | 1999-01-01 |
-| [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des fonctionnaires et employés de l'Etat du Valais | OTrait | 2005-08-01 | 2005-08-01 |
+| [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais |  | 1999-01-01 | 2007-01-01 |
+| [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des fonctionnaires et employés de l'Etat du Valais | OTrait | 2005-08-01 | 2007-01-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
 | [172.431](172.431%20R%C3%A8glement%20sur%20les%20indemnit%C3%A9s%20de%20d%C3%A9placements.md) | Règlement sur les indemnités de déplacements |  | 2005-08-01 | 2005-08-01 |
 | [172.432](172.432%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20diverses%20et%20de%20d%C3%A9placement%C3%A0%20verser%20au%20personnel%20ouvrier%E2%80%A6.md) | Règlement fixant les indemnités diverses et de déplacementà verser au personnel ouvrier et aux cantonniers du Service des routes et des cours d’eau |  | 2005-01-01 | 2005-01-01 |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 1999-07-01 |
-| [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2001-01-01 |
+| [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2007-01-01 |
+| [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2007-01-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |
