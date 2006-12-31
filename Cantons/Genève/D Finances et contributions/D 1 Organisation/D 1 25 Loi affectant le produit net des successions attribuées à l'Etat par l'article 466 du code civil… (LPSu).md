@@ -4,42 +4,38 @@ nr: "D 1 25"
 title: "Loi affectant le produit net des successions attribuées à l'Etat par l'article 466 du code civil au désendettement de l'Etat"
 short: "LPSu"
 link: "https://www.lexfind.ch/fe/de/tol/31469"
-version_date: "1984-01-01"
+version_date: "2007-01-01"
 type: "Loi"
 in_force_since: "1984-01-01"
 source_format: "pdf"
 ---
 
-# Loi cédant aux établissements publics médicaux et à l'hospice général, pour une durée indéterminée, le produit net des successions attribuées à l'Etat par l'article 466 du code civil
+# Refonte
 
-Tableau historique
+## Loi affectant le produit net des successions attribuées à l'Etat par l'article 466 du code civil au désendettement de l'Etat (LPSu) 
 
-du 17 février 1984
+du 3 mai 2007
 
-(Entrée en vigueur : 1er janvier 1984)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2007)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-## Art. 1 Produit net <a id="art-1"></a>
+### Art. 1 Produit net <a id="art-1"></a>
 
-1 Le produit net des successions attribuées à l'Etat par l'article 466 du code civil est remis aux établissements publics médicaux et à l'hospice général. 2 Le Conseil d'Etat est chargé de répartir chaque année entre les bénéficiaires la somme reçue.
+Le produit net des successions attribuées à l’Etat par l’article 466 du code civil est inscrit en recettes extraordinaires au compte de fonctionnement et entre dans la trésorerie générale de l’Etat.
 
-## Art. 2 Durée <a id="art-2"></a>
+### Art. 2 Durée <a id="art-2"></a>
 
-Cette cession est faite pour une durée indéterminée.
+Cette attribution est faite pour une durée indéterminée.
 
-## Art. 3 Clause abrogatoire <a id="art-3"></a>
+### Art. 3 Clause abrogatoire <a id="art-3"></a>
 
-La loi cédant à l'hôpital cantonal, pour 10 ans, le produit net des successions attribuées à l'Etat par l'article 466 du code civil, du 3 décembre 1932, est abrogée.
+La loi cédant aux établissements publics médicaux et à l’Hospice général, pour une durée indéterminée, le produit net des successions attribuées à l’Etat par l’article 466 du code civil, du 17 février 1984, est abrogée.
 
-## Art. 4 Entrée en vigueur <a id="art-4"></a>
+### Art. 4 Entrée en vigueur <a id="art-4"></a>
 
-La présente loi entre en vigueur le 1 er janvier 1984.
+La présente loi entre en vigueur le 1<sup>er</sup> janvier 2007.
 
-## Date Entrée en RSG Intitulé d'adoption vigueur
+## Date Entrée en RSG Intitulé d'adoption vigueur D 1 25 L affectant le produit net des 03.05.2007 01.01.2007 successions attribuées à l’Etat par l’article 466 du code civil au désendettement de l’Etat 
 
-17.02.1984 01.01.1984
-
-## L cédant aux établissements publics médicaux et à l'hospice général, pour une durée indéterminée, le produit net des successions attribuées à l'Etat par l'article 466 du code civil
-
-Modification : néant
+Modification :  néant

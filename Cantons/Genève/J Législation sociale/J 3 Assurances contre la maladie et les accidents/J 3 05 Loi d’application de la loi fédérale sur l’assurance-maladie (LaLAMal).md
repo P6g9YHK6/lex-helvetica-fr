@@ -4,13 +4,13 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2006-09-01"
+version_date: "2007-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi d'application de la loi fédérale sur l'assurance-maladie (LaLAMal)
+# Loi d’application de la loi fédérale sur l’assurance-maladie (LaLAMal)
 
 Tableau historique
 
@@ -20,140 +20,140 @@ du 29 mai 1997
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-## Chapitre I But et champ d'application
+## Chapitre I But et champ d’application
 
-### Art. 1 But et champ d'application <a id="art-1"></a>
+### Art. 1 But et champ d’application <a id="art-1"></a>
 
-1 La présente loi régit l'application dans le canton de Genève de la loi fédérale sur l'assurance-maladie, du 18 mars 1994 (ci-après : « LAMal »). 2 Sont soumis à la présente loi :
+1 La présente loi régit l’application dans le canton de Genève de la loi fédérale sur l’assurance-maladie, du 18 mars 1994 (ci-après : « LAMal »). 2 Sont soumis à la présente loi :
 
 - a) toute personne tenue de s'assurer selon la loi fédérale ou en vertu d'un accord international; (8)
-- b) les assureurs pratiquant l'assurance-maladie sociale dans le canton et leurs associations;
+- b) les assureurs pratiquant l’assurance-maladie sociale dans le canton et leurs associations;
 - c) les fournisseurs de prestations pratiquant leur art dans le canton et leurs associations.
 
 ## Chapitre II Autorités compétentes
 
 ### Art. 2 Autorités compétentes et délégation <a id="art-2"></a>
 
-Sous réserve des compétences attribuées par la présente loi au Grand Conseil, l'application de la LAMal est confiée, dans le canton de Genève, au Conseil d'Etat, qui peut déléguer ses compétences au département responsable (ci-après : le département).
+Sous réserve des compétences attribuées par la présente loi au Grand Conseil, l’application de la LAMal est confiée, dans le canton de Genève, au Conseil d’Etat, qui peut déléguer ses compétences au département responsable (ci-après : le département).
 
 ### Art. 3 Compétences <a id="art-3"></a>
 
-1 Dans le cadre de la législation fédérale, l'approbation de la planification sanitaire est attribuée au Grand Conseil. 2 Relèvent de la compétence du Conseil d'Etat :
+1 Dans le cadre de la législation fédérale, l’approbation de la planification sanitaire est attribuée au Grand Conseil. 2 Relèvent de la compétence du Conseil d’Etat :
 
-- a) l'établissement de la liste fixant les catégories d'hôpitaux et d'établissements médico-sociaux;
-- b) l'admission des fournisseurs de prestations et la définition de leurs mandats de prestations;
-- c) l'approbation ou le refus d'approbation d'une convention tarifaire;
-- d) la fixation du tarif après consultation des intéressés, en cas d'absence de convention tarifaire;
-- e) la fixation d'un tarif-cadre;
+- a) l’établissement de la liste fixant les catégories d’hôpitaux et d’établissements médico-sociaux;
+- b) l’admission des fournisseurs de prestations et la définition de leurs mandats de prestations;
+- c) l’approbation ou le refus d’approbation d’une convention tarifaire;
+- d) la fixation du tarif après consultation des intéressés, en cas d’absence de convention tarifaire;
+- e) la fixation d’un tarif-cadre;
 - f) la réduction des tarifs des hôpitaux et des établissements médico-sociaux;
-- g) la fixation d'un budget global pour le financement des hôpitaux ou des établissements médico-sociaux;
+- g) la fixation d’un budget global pour le financement des hôpitaux ou des établissements médico-sociaux;
 - h) le blocage des tarifs et des prix pour les traitements ambulatoires ou hospitaliers;
 - i) la définition des assurés de condition économique modeste et la détermination du montant des subsides accordés à ces assurés.
 
-## Chapitre III Obligation d'assurance
+## Chapitre III Obligation d’assurance
 
 ## Section 1 Affiliation et contrôle
 
-### Art. 4 Contrôle de l'affiliation <a id="art-4"></a>
+### Art. 4 Contrôle de l’affiliation <a id="art-4"></a>
 
-1 Le service de l'assurance-maladie contrôle l'affiliation des assujettis. 2 Conformément à l'article 32 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, les autorités administratives et judiciaires ainsi que les assureurs et autres organes d'assurances sociales lui fournissent gratuitement, dans des cas particuliers et sur demande écrite et motivée, les données et pièces nécessaires à l'exécution de la LAMal et de la présente loi. Les articles 84 et 84a LAMal sont réservés.(9) 3 L'employeur d'un ressortissant étranger exerçant une activité dépendante et dont l'autorisation de séjour est valable pour moins de trois mois est tenu de l'affilier lorsque l'étranger ne bénéficie pas d'une couverture d'assurance équivalant à celle prévue par la LAMal. 4 Les assurés et les employeurs doivent collaborer gratuitement à l'exécution de la LAMal et de la présente loi. (9)
+1 Le service de l’assurance-maladie contrôle l’affiliation des assujettis. 2 Conformément à l'article 32 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, les autorités administratives et judiciaires ainsi que les assureurs et autres organes d'assurances sociales lui fournissent gratuitement, dans des cas particuliers et sur demande écrite et motivée, les données et pièces nécessaires à l'exécution de la LAMal et de la présente loi. Les articles 84 et 84a LAMal sont réservés.(9) 3 L’employeur d’un ressortissant étranger exerçant une activité dépendante et dont l’autorisation de séjour est valable pour moins de trois mois est tenu de l’affilier lorsque l’étranger ne bénéficie pas d’une couverture d’assurance équivalant à celle prévue par la LAMal. 4 Les assurés et les employeurs doivent collaborer gratuitement à l'exécution de la LAMal et de la présente loi. (9)
 
 ### Art. 5 Exceptions <a id="art-5"></a>
 
-Le service de l'assurance-maladie statue sur les exceptions à l'obligation d'assurance.
+Le service de l’assurance-maladie statue sur les exceptions à l’obligation d’assurance.
 
-### Art. 6 Affiliation d'office <a id="art-6"></a>
+### Art. 6 Affiliation d’office <a id="art-6"></a>
 
-1 Les personnes dont la demande d'affiliation n'a pas été déposée dans les conditions prévues aux articles 3 et 6a LAMal sont affiliées d'office. La sommation demeurée sans effet peut entraîner les sanctions prévues à l'article 92 LAMal.(8) 2 En cas d'affiliation d'office, la répartition des assujettis entre les divers assureurs est effectuée par le service de l'assurance-maladie selon une clé de répartition fixée par le règlement. Il est tenu compte, le cas échéant, de l'affiliation des membres de la famille. 3 L'affiliation d'office est annulée si elle se révèle injustifiée. L'assuré en supporte les frais s'il est en faute.
+1 Les personnes dont la demande d'affiliation n'a pas été déposée dans les conditions prévues aux articles 3 et 6a LAMal sont affiliées d'office. La sommation demeurée sans effet peut entraîner les sanctions prévues à l'article 92 LAMal.(8) 2 En cas d’affiliation d’office, la répartition des assujettis entre les divers assureurs est effectuée par le service de l’assurance-maladie selon une clé de répartition fixée par le règlement. Il est tenu compte, le cas échéant, de l’affiliation des membres de la famille. 3 L’affiliation d’office est annulée si elle se révèle injustifiée. L’assuré en supporte les frais s’il est en faute.
 
 ## Section 2 Information aux assurés
 
 ### Art. 7(6) Information périodique <a id="art-7"></a>
 
-1 Le service de l'assurance-maladie informe périodiquement toutes les personnes tenues de s'assurer en vertu de la LAMal des prestations offertes par l'assurance obligatoire des soins, des droits et obligations qui en résultent. 2 Il précise les conditions à remplir pour l'octroi des subsides cantonaux destinés à la réduction des primes. 3 Il informe le Grand Conseil et les assurés sur les modifications annuelles des primes, notamment sur la base des documents officiels qu'il obtient auprès des assureurs, sur lesquels se fonde l'autorité fédérale pour approuver les tarifs des primes.
+1 Le service de l’assurance-maladie informe périodiquement toutes les personnes tenues de s’assurer en vertu de la LAMal des prestations offertes par l’assurance obligatoire des soins, des droits et obligations qui en résultent. 2 Il précise les conditions à remplir pour l’octroi des subsides cantonaux destinés à la réduction des primes. 3 Il informe le Grand Conseil et les assurés sur les modifications annuelles des primes, notamment sur la base des documents officiels qu’il obtient auprès des assureurs, sur lesquels se fonde l’autorité fédérale pour approuver les tarifs des primes.
 
 ## Section 3 Assureurs
 
-### Art. 8 Obligation d'information <a id="art-8"></a>
+### Art. 8 Obligation d’information <a id="art-8"></a>
 
-1 Les assureurs adressent au service de l'assurance-maladie copie de leur reconnaissance par l'office fédéral des assurances sociales et de leur autorisation de pratiquer, ainsi qu'un exemplaire de leurs statuts et règlements rédigés en français. 2 Par convention, les assureurs peuvent être chargés par l'Etat de missions particulières.
+1 Les assureurs adressent au service de l’assurance-maladie copie de leur reconnaissance par l’office fédéral des assurances sociales et de leur autorisation de pratiquer, ainsi qu’un exemplaire de leurs statuts et règlements rédigés en français. 2 Par convention, les assureurs peuvent être chargés par l’Etat de missions particulières.
 
 ## Section 4 Surveillance et statistique
 
 ### Art. 9 Communication des comptes <a id="art-9"></a>
 
-1 En vue de la réduction des primes selon l'article 65 LAMal, les assureurs communiquent au service de l'assurance-maladie, les données statistiques concernant leurs effectifs dans le canton. 2 Chaque assureur doit en outre communiquer au service de l'assurance-maladie son compte d'exploitation et son bilan, sur les formules prescrites par le règlement, et lui remettre le rapport de l'organe de révision. 3 A la demande du service de l'assurance-maladie, les assureurs sont tenus de fournir tous autres renseignements utiles, y compris d'ordre statistique, sur leurs activités dans le canton.
+1 En vue de la réduction des primes selon l’article 65 LAMal, les assureurs communiquent au service de l’assurance-maladie, les données statistiques concernant leurs effectifs dans le canton. 2 Chaque assureur doit en outre communiquer au service de l’assurance-maladie son compte d’exploitation et son bilan, sur les formules prescrites par le règlement, et lui remettre le rapport de l’organe de révision. 3 A la demande du service de l’assurance-maladie, les assureurs sont tenus de fournir tous autres renseignements utiles, y compris d’ordre statistique, sur leurs activités dans le canton.
 
 ## Section 5 Primes
 
 ### Art. 10 Recouvrement <a id="art-10"></a>
 
-1 Les assurés sont tenus de payer régulièrement leurs primes. 2 Les assureurs informent le département de toute procédure entreprise auprès de leurs assurés domiciliés en Suisse pour le recouvrement de leurs primes ou participations. (8) 3 Le droit à des participations aux frais de maladie ou à des primes arriérées s'éteint cinq ans après la fin du mois pour lequel la participation était due et cinq ans après la fin de l'année civile pour laquelle la prime était due.(9) 4 Les primes et les participations échues, ainsi que les intérêts moratoires et les frais de poursuites sont payés par l'Etat dès la production d'un acte de défaut de biens par l'assureur. L'article 23A, alinéa 5, de la présente loi est réservé.(9) 5 Pour autant qu'il ait fait preuve de la diligence commandée par les circonstances et qu'il n'ait pas suspendu le versement des prestations, l'assureur peut demander à l'Etat le remboursement des primes et des participations échues, ainsi que des intérêts moratoires et des frais de poursuites, sous imputation des subsides déjà versés, dès la constatation par le service de l'assurance-maladie de l'insolvabilité notoire de l'assuré. L'article 23A, alinéa 5, de la présente loi est réservé.(9) 6 Dès qu'il perçoit les primes de l'Etat, l'assureur est tenu de rémunérer directement les fournisseurs de prestations. (9) 7 Les créances irrécouvrables remboursées aux assureurs sont imputées sur le budget global des subsides fédéraux et cantonaux, au sens de l'article 66 LAMal. (9)
+1 Les assurés sont tenus de payer régulièrement leurs primes. 2 Les assureurs informent le département de toute procédure entreprise auprès de leurs assurés domiciliés en Suisse pour le recouvrement de leurs primes ou participations. (8) 3 Le droit à des participations aux frais de maladie ou à des primes arriérées s'éteint cinq ans après la fin du mois pour lequel la participation était due et cinq ans après la fin de l'année civile pour laquelle la prime était due.(9) 4 Les primes et les participations échues, ainsi que les intérêts moratoires et les frais de poursuites sont payés par l'Etat dès la production d'un acte de défaut de biens par l'assureur. L'article 23A, alinéa 5, de la présente loi est réservé.(9) 5 Pour autant qu'il ait fait preuve de la diligence commandée par les circonstances et qu'il n'ait pas suspendu le versement des prestations, l'assureur peut demander à l'Etat le remboursement des primes et des participations échues, ainsi que des intérêts moratoires et des frais de poursuites, sous imputation des subsides déjà versés, dès la constatation par le service de l'assurance-maladie de l'insolvabilité notoire de l'assuré. L'article 23A, alinéa 5, de la présente loi est réservé.(9) 6 Dès qu’il perçoit les primes de l’Etat, l’assureur est tenu de rémunérer directement les fournisseurs de prestations. (9) 7 Les créances irrécouvrables remboursées aux assureurs sont imputées sur le budget global des subsides fédéraux et cantonaux, au sens de l’article 66 LAMal. (9)
 
 ### Art. 11 Action récursoire <a id="art-11"></a>
 
-1 L'Etat a une action récursoire contre l'assuré à raison des primes, franchises et participations versées en application de l'article 10. 2 Les décisions exécutoires de l'Etat, concernant cette action récursoire, sont assimilées aux jugements exécutoires prévus à l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
+1 L’Etat a une action récursoire contre l’assuré à raison des primes, franchises et participations versées en application de l’article 10. 2 Les décisions exécutoires de l’Etat, concernant cette action récursoire, sont assimilées aux jugements exécutoires prévus à l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 
 ## Chapitre IV Fournisseurs de prestations
 
-### Art. 12 Obligation d'information <a id="art-12"></a>
+### Art. 12 Obligation d’information <a id="art-12"></a>
 
-Les fournisseurs de prestations et leurs associations ont l'obligation de communiquer gratuitement au département toutes les données statistiques nécessaires à l'établissement de la planification sanitaire (art. 39 LAMal).
+Les fournisseurs de prestations et leurs associations ont l’obligation de communiquer gratuitement au département toutes les données statistiques nécessaires à l’établissement de la planification sanitaire (art. 39 LAMal).
 
-### Art. 13 Avis à l'autorité en cas de récusation <a id="art-13"></a>
+### Art. 13 Avis à l’autorité en cas de récusation <a id="art-13"></a>
 
-1 Le fournisseur de prestations qui refuse de fournir des prestations conformément à la loi fédérale (récusation) doit l'annoncer par courrier recommandé au département. 2 Le département publie périodiquement dans la Feuille d'avis officielle la liste des fournisseurs de prestations qui se sont récusés. La publication est renouvelée aussi longtemps que dure la récusation. 3 La récusation déploie ses effets dès le lendemain de sa première publication, pour autant que l'assuré en ait été informé dans les formes prévues par la présente loi.
+1 Le fournisseur de prestations qui refuse de fournir des prestations conformément à la loi fédérale (récusation) doit l’annoncer par courrier recommandé au département. 2 Le département publie périodiquement dans la Feuille d’avis officielle la liste des fournisseurs de prestations qui se sont récusés. La publication est renouvelée aussi longtemps que dure la récusation. 3 La récusation déploie ses effets dès le lendemain de sa première publication, pour autant que l’assuré en ait été informé dans les formes prévues par la présente loi.
 
-### Art. 14 Avis à l'assuré <a id="art-14"></a>
+### Art. 14 Avis à l’assuré <a id="art-14"></a>
 
-1 Le fournisseur de prestations qui s'est récusé doit, aussitôt que sa récusation déploie ses effets, en aviser par écrit les assurés qui recourent à ses services. 2 L'avis écrit doit être remis à l'assuré au plus tard au début de la première consultation qui suit la publication de la récusation. 3 Dans l'application de la présente disposition, toute personne domiciliée en Suisse ou y bénéficiant d'une autorisation de séjour est présumée assurée.
+1 Le fournisseur de prestations qui s’est récusé doit, aussitôt que sa récusation déploie ses effets, en aviser par écrit les assurés qui recourent à ses services. 2 L’avis écrit doit être remis à l’assuré au plus tard au début de la première consultation qui suit la publication de la récusation. 3 Dans l’application de la présente disposition, toute personne domiciliée en Suisse ou y bénéficiant d’une autorisation de séjour est présumée assurée.
 
 ### Art. 15 Récusation collective <a id="art-15"></a>
 
-1 Lorsqu'une association de fournisseurs de prestations recommande à ses membres de se récuser, ou lorsque plusieurs fournisseurs de prestations se concertent en vue d'une récusation collective, ils sont tenus d'adresser au département un préavis de 45 jours avant de procéder conformément aux articles 13 et 14. 2 Le département peut réunir les partenaires tarifaires ou convoquer les fournisseurs de prestations ou leurs associations en vue de tenter une conciliation.
+1 Lorsqu’une association de fournisseurs de prestations recommande à ses membres de se récuser, ou lorsque plusieurs fournisseurs de prestations se concertent en vue d’une récusation collective, ils sont tenus d’adresser au département un préavis de 45 jours avant de procéder conformément aux articles 13 et 14. 2 Le département peut réunir les partenaires tarifaires ou convoquer les fournisseurs de prestations ou leurs associations en vue de tenter une conciliation.
 
 ### Art. 16 Garantie de traitement <a id="art-16"></a>
 
-1 Lorsqu'aucun arrangement n'est trouvé avec les fournisseurs de prestations qui se sont récusés, le Conseil d'Etat prend les mesures nécessaires pour garantir le traitement de tous les assurés conformément à la LAMal. 2 Il peut arrêter à cette fin que tout ou partie des fournisseurs de prestations qui se sont récusés sont tenus de traiter les assurés conformément au tarif conventionnel ou officiel en vigueur. 3 Lorsqu'une convention tarifaire avec une ou plusieurs associations de médecins a expiré, la protection tarifaire est garantie au tarif de base du tarif-cadre. 4 Seuls les assurés soumis à la LAMal bénéficient de la protection tarifaire. Dans les autres cas, le fournisseur de prestations peut appliquer un tarif privé.
+1 Lorsqu’aucun arrangement n’est trouvé avec les fournisseurs de prestations qui se sont récusés, le Conseil d’Etat prend les mesures nécessaires pour garantir le traitement de tous les assurés conformément à la LAMal. 2 Il peut arrêter à cette fin que tout ou partie des fournisseurs de prestations qui se sont récusés sont tenus de traiter les assurés conformément au tarif conventionnel ou officiel en vigueur. 3 Lorsqu’une convention tarifaire avec une ou plusieurs associations de médecins a expiré, la protection tarifaire est garantie au tarif de base du tarif-cadre. 4 Seuls les assurés soumis à la LAMal bénéficient de la protection tarifaire. Dans les autres cas, le fournisseur de prestations peut appliquer un tarif privé.
 
 ## Chapitre V Conventions tarifaires
 
 ### Art. 17 Bons offices <a id="art-17"></a>
 
-Le département peut offrir ses bons offices aux associations de fournisseurs de prestations et d'assureurs, en vue de faciliter la conclusion de conventions tarifaires.
+Le département peut offrir ses bons offices aux associations de fournisseurs de prestations et d’assureurs, en vue de faciliter la conclusion de conventions tarifaires.
 
 ### Art. 18 Avis au département <a id="art-18"></a>
 
-1 Lorsqu'une partie à une convention tarifaire décide de la dénoncer ou de s'en retirer, elle est tenue d'envoyer au département copie de sa lettre de retrait ou de dénonciation, dans la mesure où l'autorité d'approbation est le Conseil d'Etat. 2 De même, lorsque les pourparlers en vue de la conclusion ou du renouvellement d'une convention tarifaire sont rompus, il appartient à la partie la plus diligente d'en aviser le département. 3 Dès réception de l'avis de dénonciation, de retrait ou de rupture par le département, le Conseil d'Etat entreprend les consultations en vue de la fixation d'un tarif conformément à l'article 47 LAMal. Il peut aussi charger le département de procéder conformément à l'article 15.
+1 Lorsqu’une partie à une convention tarifaire décide de la dénoncer ou de s’en retirer, elle est tenue d’envoyer au département copie de sa lettre de retrait ou de dénonciation, dans la mesure où l’autorité d’approbation est le Conseil d’Etat. 2 De même, lorsque les pourparlers en vue de la conclusion ou du renouvellement d’une convention tarifaire sont rompus, il appartient à la partie la plus diligente d’en aviser le département. 3 Dès réception de l’avis de dénonciation, de retrait ou de rupture par le département, le Conseil d’Etat entreprend les consultations en vue de la fixation d’un tarif conformément à l’article 47 LAMal. Il peut aussi charger le département de procéder conformément à l’article 15.
 
 ## Chapitre VI Subsides en faveur de certains assurés
 
 ### Art. 19 Principe <a id="art-19"></a>
 
-1 En vertu des articles 65 et 66 LAMal, l'Etat de Genève accorde des subsides destinés à la couverture totale ou partielle des primes de l'assurance-maladie des assurés de condition économique modeste (ci-après : « ayants droit »). 2 La participation du canton à la réduction des primes est inscrite au budget de l'Etat. Elle est fixée de manière à obtenir au moins la totalité des subsides alloués par la Confédération.
+1 En vertu des articles 65 et 66 LAMal, l’Etat de Genève accorde des subsides destinés à la couverture totale ou partielle des primes de l’assurance-maladie des assurés de condition économique modeste (ci-après : « ayants droit »). 2 La participation du canton à la réduction des primes est inscrite au budget de l’Etat. Elle est fixée de manière à obtenir au moins la totalité des subsides alloués par la Confédération.
 
 ### Art. 20 Ayants droit <a id="art-20"></a>
 
-1 Sous réserve des exceptions prévues par l'article 27, les subsides sont destinés :
+1 Sous réserve des exceptions prévues par l’article 27, les subsides sont destinés :
 
 - a) aux assurés de condition économique modeste;
-- b) aux assurés bénéficiaires des prestations complémentaires à l'AVS/AI accordées par l'office cantonal des personnes âgées (ci-après OCPA). (11) 2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montants considérés comme importants.(7) 3 Les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus sont également présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides. Le Conseil d'Etat fixe les revenus et la fortune qui doivent être pris en compte pour déterminer le droit aux subsides.(10)
+- b) aux assurés bénéficiaires des prestations complémentaires à l’AVS/AI accordées par l’office cantonal des personnes âgées (ci-après OCPA). (11) 2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montants considérés comme importants.(7) 3 Les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus sont également présumés n’étant pas de condition économique modeste, à moins qu’ils ne prouvent que leur situation justifie l’octroi de subsides. Le Conseil d’Etat fixe les revenus et la fortune qui doivent être pris en compte pour déterminer le droit aux subsides.(10)
 
 ### Art. 21 Limites de revenu <a id="art-21"></a>
 
-1 Sous réserve des assurés visés par l'article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil d'Etat.(10) 2 Le droit aux subsides s'étend au conjoint et aux enfants à charge de l'ayant droit. Une personne seule assumant une charge légale est assimilée à un couple. (7)
+1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil d’Etat.(10) 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. (13) 3 Le droit aux subsides s’étend au conjoint et aux enfants à charge de l’ayant droit. Une personne seule assumant une charge légale est assimilée à un couple. (13)
 
 ### Art. 22 Montant des subsides <a id="art-22"></a>
 
-1 Le montant des subsides est fixé par le Conseil d'Etat. 2 Le montant des subsides dépend du revenu au sens de l'article 21 et des charges de famille assumées par l'assuré. Il peut être différent pour les enfants et les adultes. 3 L'état civil de l'assuré ne peut être un critère d'attribution. 4 Trois paliers progressifs sont constitués. 5 Le montant des subsides ne peut être supérieur à la prime de l'assurance obligatoire des soins. 6 Les bénéficiaires des prestations de l'OCPA ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur.(11) 7 Pour le calcul et la distribution des subsides, le service de l'assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
+1 Le montant des subsides est fixé par le Conseil d’Etat. 2 Le montant des subsides dépend du revenu au sens de l’article 21 et des charges de famille assumées par l’assuré. Il peut être différent pour les enfants et les adultes. 3 L’état civil de l’assuré ne peut être un critère d’attribution. 4 Trois paliers progressifs sont constitués. 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins. 6 Les bénéficiaires des prestations de l’OCPA ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.(11) 7 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
 
 ### Art. 23(7) Procédure d'attribution des subsides et attestation <a id="art-23"></a>
 
-1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation. 2 Le droit aux subsides est ouvert pour l'année civile à venir, sous réserve des situations visées par l'article 28, alinéas 1 et 2, de la présente loi. En cas de taxation tardive, le droit aux subsides est ouvert avec effet rétroactif.(10) 3 Le service de l'assurance-maladie établit le fichier des ayants droit. Il fait parvenir à chaque assureur la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de leurs primes. 4 Il adresse une attestation à chaque bénéficiaire. Cette attestation présente le montant du subside accordé, la date à partir de laquelle le droit au subside prend naissance et le nom de l'assureur. Ce document doit être conservé par le bénéficiaire. 5 S'agissant des assurés visés par l'article 20, alinéas 2 et 3, lorsque leur situation économique justifie l'octroi de subsides, ils peuvent présenter une demande dûment motivée, accompagnée des pièces justificatives, au service de l'assurance-maladie.(10) 6 Il en va de même pour les taxés d'office et les assurés qui font l'objet d'une remise d'impôts. 7 Des subsides ne peuvent être octroyés que pour les demandes parvenues au service de l'assurance-maladie avant la fin de l'année civile en cours. (10)
+1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation. 2 Le droit aux subsides est ouvert pour l'année civile à venir. (14) 3 Le service de l'assurance-maladie établit le fichier des ayants droit. Il fait parvenir à chaque assureur la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de leurs primes. 4 Il adresse une attestation à chaque bénéficiaire. Cette attestation présente le montant du subside accordé, la date à partir de laquelle le droit au subside prend naissance et le nom de l'assureur. Ce document doit être conservé par le bénéficiaire. 5 S’agissant des assurés visés par l’article 20, alinéas 2 et 3, lorsque leur situation économique justifie l’octroi de subsides, ils peuvent présenter une demande dûment motivée, accompagnée des pièces justificatives, au service de l’assurance-maladie.(10) 6 Il en va de même pour les taxés d'office et les assurés qui font l'objet d'une remise d'impôts. 7 Des subsides ne peuvent être octroyés que pour les demandes parvenues au service de l'assurance-maladie avant la fin de l'année civile en cours. (10)
 
-### Art. 23A(11) Bénéficiaires des prestations de l'Office cantonal des personnes âgées <a id="art-23a"></a>
+### Art. 23A(11) Bénéficiaires des prestations de l’Office cantonal des personnes âgées <a id="art-23a"></a>
 
-1 L'OCPA communique régulièrement au service de l'assurance-maladie le nom des bénéficiaires de prestations complémentaires à l'AVS/AI, la date d'ouverture du droit aux subsides, et cas échéant, la date de fin du droit aux subsides. 2 Lorsqu'un subside est octroyé en cours d'année à un bénéficiaire des prestations complémentaires à l'AVS/AI, il peut exceptionnellement couvrir la prime effective facturée par l'assureur jusqu'au prochain terme de résiliation du contrat d'assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur. 3 Lorsqu'un subside est octroyé à un bénéficiaire des prestations complémentaires à l'AVS/AI avec effet rétroactif, le montant du subside rétroactif couvre la prime effective facturée par l'assureur. 4 Le service de l'assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de leurs primes. 5 En cas de remboursement de l'arriéré de primes par l'Etat, conformément à l'article 10, alinéas 4 et 5 de la présente loi, l'assureur, dont l'assuré est bénéficiaire des prestations complémentaires à l'AVS/AI et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l'intérieur et la prime effectivement versée, ne peut pas prétendre au remboursement de cette différence.
+1 L’OCPA communique régulièrement au service de l’assurance-maladie le nom des bénéficiaires de prestations complémentaires à l’AVS/AI, la date d’ouverture du droit aux subsides, et cas échéant, la date de fin du droit aux subsides. 2 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire des prestations complémentaires à l’AVS/AI, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. 3 Lorsqu’un subside est octroyé à un bénéficiaire des prestations complémentaires à l’AVS/AI avec effet rétroactif, le montant du subside rétroactif couvre la prime effective facturée par l’assureur. 4 Le service de l’assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d’un subside à déduire sur le montant de leurs primes. 5 En cas de remboursement de l’arriéré de primes par l’Etat, conformément à l’article 10, alinéas 4 et 5 de la présente loi, l’assureur, dont l’assuré est bénéficiaire des prestations complémentaires à l’AVS/AI et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l’intérieur et la prime effectivement versée, ne peut pas prétendre au remboursement de cette différence.
 
 ### Art. 24(8) Assuré imposé à la source domicilié en Suisse <a id="art-24"></a>
 
@@ -165,21 +165,19 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 ### Art. 25 Nouveaux contribuables <a id="art-25"></a>
 
-1 Les nouveaux contribuables ayant atteint leur majorité avant le 1 er janvier de l'année civile peuvent demander des subsides. La procédure applicable aux assurés imposés à la source est applicable. Etudiants 2 Sous réserve de l'article 27, lettre c, de la présente loi, les étudiants titulaires d'une autorisation de séjour, délivrée dans le but d'une formation, immatriculés à l'université de Genève ou inscrits dans une école publique postobligatoire du canton, titulaires d'une bourse d'études ou pouvant justifier d'un emploi leur procurant au moins le quart de leurs ressources, peuvent demander des subsides. Ils doivent démontrer au service de l'assurance-maladie que leur situation financière est modeste et qu'elle justifie l'octroi de ces subsides.(8)
+1 Les nouveaux contribuables ayant atteint leur majorité avant le 1 er janvier de l’année civile peuvent demander des subsides. La procédure applicable aux assurés imposés à la source est applicable. Etudiants 2 Sous réserve de l'article 27, lettre c, de la présente loi, les étudiants titulaires d'une autorisation de séjour, délivrée dans le but d'une formation, immatriculés à l'université de Genève ou inscrits dans une école publique postobligatoire du canton, titulaires d'une bourse d'études ou pouvant justifier d'un emploi leur procurant au moins le quart de leurs ressources, peuvent demander des subsides. Ils doivent démontrer au service de l'assurance-maladie que leur situation financière est modeste et qu'elle justifie l'octroi de ces subsides.(8)
 
 ### Art. 26(7) <a id="art-26"></a>
 
 ### Art. 27 Exceptions <a id="art-27"></a>
 
-N'ont pas droit aux subsides :
+N’ont pas droit aux subsides :
 
-- a) les assurés et leur conjoint, ainsi que ceux qui sont à leur charge, lorsqu'ils sont totalement ou partiellement exemptés d'impôt, en vertu des exemptions fiscales en matière internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt);(2)
+- a) les assurés et leur conjoint, ainsi que ceux qui sont à leur charge, lorsqu’ils sont totalement ou partiellement exemptés d’impôt, en vertu des exemptions fiscales en matière internationale visées à l’article 16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt);(2)
 - b) les assurés volontaires;
-- c) les ressortissants des Etats membres de l'Union européenne qui reçoivent un titre de séjour conformément à l'article 24, paragraphe 1 ou 4, de l'annexe I de l'Accord entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la convention instituant l'Association européenne de libre-échange.(8)
+- c) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la convention instituant l'Association européenne de libre-échange.(8)
 
-### Art. 28 Changement de situation <a id="art-28"></a>
-
-1 Les bénéficiaires des subsides dont la situation financière ou personnelle s'est améliorée entre l'exercice qui a servi à la taxation et celui où sont accordés les subsides, sont tenus de communiquer ces modifications au service de l'assurance-maladie lorsqu'elles ont une incidence sur l'attribution des subsides.(10) 2 Le droit au subside prend fin le dernier jour du mois au cours duquel le revenu déterminant dépasse les limites fixées par le Conseil d'Etat. (10) 3 Les subsides indûment touchés doivent être restitués conformément à l'article 33 de la présente loi. (10) 4 Les assurés dont la situation économique s'est durablement aggravée entre l'exercice qui a servi à la taxation et celui où sont accordés les subsides peuvent solliciter l'octroi de ces derniers par requête adressée au service de l'assurance-maladie.(10) 5 Dans ce cas, le droit aux subsides naît le premier jour du mois au cours duquel la situation économique s'est aggravée, mais au plus tôt le 1 er janvier de l'année en cours.(10) 6 Les règles instituées par la présente loi pour les assurés imposés à la source s'appliquent par analogie. (10)
+### Art. 28(14) <a id="art-28"></a>
 
 ### Art. 29 Paiement des subsides <a id="art-29"></a>
 
@@ -192,16 +190,16 @@ N'ont pas droit aux subsides :
 1 Pour recevoir les subsides, les assureurs doivent :
 
 - a) attester que les subsides sont entièrement déduits des cotisations des intéressés;
-- b) renoncer à suspendre ou à compenser leurs prestations avec les primes de l'assurance obligatoire des soins, lorsque les subsides les couvrent intégralement;
-- c) établir sur demande du service de l'assurance-maladie la liste des ayants droit. 2 Le montant des subsides accordés par l'Etat à l'assuré figure sur son certificat d'assurance ou sur les décomptes de primes.
+- b) renoncer à suspendre ou à compenser leurs prestations avec les primes de l’assurance obligatoire des soins, lorsque les subsides les couvrent intégralement;
+- c) établir sur demande du service de l’assurance-maladie la liste des ayants droit. 2 Le montant des subsides accordés par l’Etat à l’assuré figure sur son certificat d’assurance ou sur les décomptes de primes.
 
-### Art. 32(7) Changement d'assureur <a id="art-32"></a>
+### Art. 32(7) Changement d’assureur <a id="art-32"></a>
 
 En cas de changement d'assureur, l'assuré doit annoncer au service de l'assurance-maladie dans les meilleurs délais, mais au plus tard à la fin de l'année civile en cours, le nom de son nouvel assureur pour bénéficier du subside.
 
-### Art. 33 Subsides indûment touchés <a id="art-33"></a>
+### Art. 33(14) Subsides indûment touchés <a id="art-33"></a>
 
-1 Les subsides indûment touchés doivent être restitués. Toutefois, ceux-ci ne peuvent pas être exigés lorsque l'intéressé est de bonne foi et serait mis, du fait de cette restitution, dans une situation difficile. 2 Le droit de demander la restitution se prescrit par une année à compter du jour où le service de l'assurance-maladie a eu connaissance de l'irrégularité, mais au plus tard 5 ans après le versement.
+1 Les subsides indûment touchés doivent être restitués en appliquant par analogie l'article 25 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000. 2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations de l'office cantonal des personnes âgées, cet office peut en demander la restitution au nom et pour le compte du service de l'assurance-maladie.
 
 ### Art. 34(7) Incitation <a id="art-34"></a>
 
@@ -213,7 +211,7 @@ Les assurés, en particulier ceux recevant des subsides, sont incités à choisi
 
 ### Art. 35(5) Opposition <a id="art-35"></a>
 
-1 Les décisions prises par les organes d'exécution de la LAMal et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (9) 3 La procédure d'opposition est gratuite.(9) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut être formé recours.(9)
+1 Les décisions prises par les organes d'exécution de la LAMal et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (9) 3 La procédure d'opposition est gratuite.(9) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours.(9)
 
 ### Art. 36(5) Recours <a id="art-36"></a>
 
@@ -241,14 +239,14 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 ### Art. 39 Compétences, nominations <a id="art-39"></a>
 
-1 Un Tribunal arbitral (ci-après « le tribunal ») est chargé aux termes de l'article 26, alinéa 4, de la loi fédérale sur l'assurance-invalidité, de l'article 89 de la loi fédérale sur l'assurancemaladie et de l'article 57 de la loi fédérale sur l'assurance-accidents de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(4) 2 La compétence de ce tribunal s'étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
+1 Un Tribunal arbitral (ci-après « le tribunal ») est chargé aux termes de l'article 26, alinéa 4, de la loi fédérale sur l'assurance-invalidité, de l'article 89 de la loi fédérale sur l'assurancemaladie et de l'article 57 de la loi fédérale sur l'assurance-accidents de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(4) 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
 
 ### Art. 40 Membres <a id="art-40"></a>
 
 1 Le tribunal comprend :
 
 - a) un président et son suppléant qui sont choisis parmi les juges du Tribunal cantonal des assurances sociales; (5)
-- b) 3 représentants de la Caisse nationale suisse d'assurance en cas d'accidents (SUVA);
+- b) 3 représentants de la Caisse nationale suisse d’assurance en cas d’accidents (SUVA);
 - c) 3 représentants des assureurs-maladie;
 - d) 3 représentants des médecins;
 - e) 3 représentants des pharmaciens;
@@ -261,14 +259,14 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 - l) 3 représentants des établissements hospitaliers publics;
 - m) 3 représentants des cliniques privées;
 - n) 3 représentants des établissements médico-sociaux;
-- o) 3 représentants des autres assureurs au sens de l'article 13 LAMal et de l'article 68 de la loi fédérale sur l'assurance-accidents;
-- p) 3 représentants des organisations d'aide et de soins à domicile;
-- q) 3 représentants des organisations d'ergothérapie;
+- o) 3 représentants des autres assureurs au sens de l’article 13 LAMal et de l’article 68 de la loi fédérale sur l’assurance-accidents;
+- p) 3 représentants des organisations d’aide et de soins à domicile;
+- q) 3 représentants des organisations d’ergothérapie;
 - r) 3 représentants des logopédistes-orthophonistes. 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. La loi du 24 septembre 1965 concernant les membres des commissions officielles leur est applicable.
 
 ### Art. 41 Conciliation <a id="art-41"></a>
 
-Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation conformément aux dispositions de l'article 45.
+Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation conformément aux dispositions de l’article 45.
 
 ### Art. 42 Composition <a id="art-42"></a>
 
@@ -276,7 +274,7 @@ Le tribunal siège au nombre de 3 juges, y compris le président.
 
 ### Art. 43 Désignation des juges appelés à siéger <a id="art-43"></a>
 
-1 Sitôt la cause introduite, le président invite chacune des parties à choisir, dans un délai déterminé, parmi les juges de son groupe, celui qui est appelé à siéger. 2 Lorsque l'assuré lui-même est partie, il choisit un juge parmi les représentants des caisses-maladie. 3 Si une des parties n'a pas fait son choix dans le délai imparti, la désignation est faite par le président du tribunal.
+1 Sitôt la cause introduite, le président invite chacune des parties à choisir, dans un délai déterminé, parmi les juges de son groupe, celui qui est appelé à siéger. 2 Lorsque l’assuré lui-même est partie, il choisit un juge parmi les représentants des caisses-maladie. 3 Si une des parties n’a pas fait son choix dans le délai imparti, la désignation est faite par le président du tribunal.
 
 ### Art. 44 Audiences <a id="art-44"></a>
 
@@ -284,34 +282,34 @@ Le président fixe la date et le lieu des audiences du tribunal et désigne un g
 
 ### Art. 45 Procédure <a id="art-45"></a>
 
-1 Le tribunal est saisi par une requête adressée au greffe du Tribunal cantonal des assurances sociales. (5) 2 Si le cas n'a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente de concilier les parties. 3 En cas d'échec, le tribunal statue après avoir permis aux parties de s'expliquer, soit oralement, soit par un échange de mémoires si la nécessité s'en fait sentir, et après avoir procédé à toute mesure probatoire utile. Il établit les faits d'office et apprécie librement les preuves. 4 Les règles générales de procédure de la loi de procédure administrative, du 12 septembre 1989, s'appliquent pour le surplus, notamment en ce qui concerne la récusation des membres du tribunal et l'établissement des faits. 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu'à l'office fédéral des assurances sociales, avec indication des voies de recours prévues à l'article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l'assurance-accidents, ainsi que les noms des juges qui ont siégé.
+1 Le tribunal est saisi par une requête adressée au greffe du Tribunal cantonal des assurances sociales. (5) 2 Si le cas n’a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente de concilier les parties. 3 En cas d’échec, le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un échange de mémoires si la nécessité s’en fait sentir, et après avoir procédé à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves. 4 Les règles générales de procédure de la loi de procédure administrative, du 12 septembre 1989, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des membres du tribunal et l’établissement des faits. 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
 
 ### Art. 46 Frais <a id="art-46"></a>
 
-1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d'expertise, port, émoluments d'écriture), ainsi qu'une indemnité globale s'élevant de 30 à 300 F. 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter. 3 Lorsque le tribunal est saisi d'un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
+1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments d’écriture), ainsi qu’une indemnité globale s’élevant de 30 à 300 F. 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter. 3 Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
 
 ## Chapitre VIII Sanctions
 
 ### Art. 47 Amende administrative <a id="art-47"></a>
 
-1 Le département peut infliger une amende de 100 F à 50 000 F à toute personne qui a contrevenu intentionnellement ou par négligence à la présente loi et à ses dispositions d'exécution. 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l'entreprise individuelle répondent solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. 3 Le département peut ordonner la publication de sa décision dans la Feuille d'avis officielle ou selon d'autres modalités. 4 L'amende peut être cumulée avec les autres sanctions administratives prévues par la loi sur la santé, du 7 avril 2006. (12) 5 Les dispositions pénales de la LAMal sont réservées.
+1 Le département peut infliger une amende de 100 F à 50 000 F à toute personne qui a contrevenu intentionnellement ou par négligence à la présente loi et à ses dispositions d’exécution. 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables. 3 Le département peut ordonner la publication de sa décision dans la Feuille d’avis officielle ou selon d’autres modalités. 4 L’amende peut être cumulée avec les autres sanctions administratives prévues par la loi sur la santé, du 7 avril 2006. (12) 5 Les dispositions pénales de la LAMal sont réservées.
 
-## Chapitre IX Dispositions transitoires et finales
+## Chapitre IX Dispositions finales et transitoires
 
-### Art. 48 Règlement d'application <a id="art-48"></a>
+### Art. 48 Règlement d’application <a id="art-48"></a>
 
-Le Conseil d'Etat édicte le règlement nécessaire à l'application de la présente loi.
+Le Conseil d’Etat édicte le règlement nécessaire à l’application de la présente loi.
 
 ### Art. 49 Clause abrogatoire <a id="art-49"></a>
 
 Les lois suivantes sont abrogées :
 
-- a) la loi sur l'assurance-maladie obligatoire, le subventionnement des caisses-maladie et l'octroi de subsides en faveur de certains assurés des caisses-maladie, du 18 septembre 1992;
-- b) la loi concernant le Tribunal arbitral prévu par l'article 25 de la loi fédérale sur l'assurance-maladie et par l'article 57 de la loi fédérale sur l'assurance-accidents, du 16 décembre 1966.
+- a) la loi sur l’assurance-maladie obligatoire, le subventionnement des caisses-maladie et l’octroi de subsides en faveur de certains assurés des caisses-maladie, du 18 septembre 1992;
+- b) la loi concernant le Tribunal arbitral prévu par l’article 25 de la loi fédérale sur l’assurance-maladie et par l’article 57 de la loi fédérale sur l’assurance-accidents, du 16 décembre 1966.
 
 ### Art. 50 Entrée en vigueur <a id="art-50"></a>
 
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 51 Dispositions transitoires <a id="art-51"></a>
 
@@ -321,9 +319,9 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 29.05.1997 01.01.1998
 
-## L d'application de la loi fédérale sur l'assurance-maladie (LAMal)
+## L d’application de la loi fédérale sur l’assurance-maladie
 
-Modifications
+Modifications :
 
 | 1. n. : 23A; n.t. : 29/1; a. : 29/2-3 | 25.09.1998 | 01.01.1999 |
 |---|---|---|
@@ -356,3 +354,6 @@ n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
 | 11. n.t. : 20/1, 22/6, 23A | 19.05.2005 | 01.07.2006 |
 |---|---|---|
 | 12. n.t. : 47/4 | 07.04.2006 | 01.09.2006 |
+| 19.05.2005 | 01.01.2007 |
+| 13. n. : (d. : 21/2 | 21/3) 21/2 |
+| 14. n.t. : 23/2, 33; a. : 28 | 12.10.2006 | 01.01.2007 |

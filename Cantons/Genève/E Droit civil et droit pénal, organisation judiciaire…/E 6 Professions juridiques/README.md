@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [E 6 05](E%206%2005%20Loi%20sur%20le%20notariat%20%28LNot%29.md) | Loi sur le notariat | LNot | 2000-01-01 | 2000-01-01 |
-| [E 6 05.01](E%206%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat%20%28RNot%29.md) | Règlement d’exécution de la loi sur le notariat | RNot | 2000-03-23 | 2000-03-23 |
+| [E 6 05.01](E%206%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat%20%28RNot%29.md) | Règlement d’exécution de la loi sur le notariat | RNot | 2000-03-23 | 2007-01-01 |
 | [E 6 05.03](E%206%2005.03%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20des%20notaires%20%28REmNot%29.md) | Règlement sur les émoluments des notaires | REmNot | 2003-09-04 | 2003-09-04 |
 | [E 6 10](E%206%2010%20Loi%20sur%20la%20profession%20d%E2%80%99avocat%20%28LPAv%29.md) | Loi sur la profession d’avocat | LPAv | 2002-06-01 | 2002-06-01 |
 | [E 6 10.01](E%206%2010.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20profession%20d%E2%80%99avocat%20%28RPAv%29.md) | Règlement d’application de la loi sur la profession d’avocat | RPAv | 2003-01-01 | 2003-01-01 |
