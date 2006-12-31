@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [916.151](916.151%20Ordonnance%20sur%20la%20production%20et%20la%20mise%20en%20circulation%20du%20mat%C3%A9riel%20v%C3%A9g%C3%A9tal%20de%20multiplication%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur la production et la mise en circulation du matériel végétal de multiplication (Ordonnance sur le matériel de multiplication) |  | 1999-01-01 | 2004-01-01 ([RO 2003 4793](https://fedlex.data.admin.ch/eli/oc/2003/703)) |
 | [916.151.1](916.151.1%20Ordonnance%20du%20DFE%20sur%20les%20semences%20et%20les%20plants%20des%20esp%C3%A8ces%20de%20grandes%20cultures%20et%20de%20plantes%E2%80%A6.md) | Ordonnance du DFE sur les semences et les plants des espèces de grandes cultures et de plantes fourragères (Ordonnance du DFE sur les semences et plants) |  | 1999-01-01 | 2007-01-01 ([RO 2006 5179](https://fedlex.data.admin.ch/eli/oc/2006/787)) |
+| [916.151.2](916.151.2%20Ordonnance%20du%20DFE%20sur%20la%20production%20et%20la%20mise%20en%20circulation%20du%20mat%C3%A9riel%20de%20multiplication%E2%80%A6.md) | Ordonnance du DFE sur la production et la mise en circulation du matériel de multiplication et des plants d’espèces fruitières (Ordonnance du DFE sur les plantes fruitières) |  | 1999-07-01 | 2007-01-01 ([RO 2006 5189](https://fedlex.data.admin.ch/eli/oc/2006/788)) |
 | [916.151.6](916.151.6%20Ordonnance%20de%20l%27OFAG%20sur%20le%20catalogue%20des%20vari%C3%A9t%C3%A9s%E2%80%A6%20%28Ordonnance%20sur%20le%20catalogue%20des%20vari%C3%A9t%C3%A9s%29.md) | Ordonnance de l'OFAG du 7 décembre 1998 sur le catalogue des variétés de céréales, de pommes de terre, de plantes fourragères, de plantes oléagineuses et à fibres ainsi que de betteraves (Ordonnance sur le catalogue des variétés) |  | 1999-01-01 | 2006-06-01 ([RO 2006 2291](https://fedlex.data.admin.ch/eli/oc/2006/353)) |
