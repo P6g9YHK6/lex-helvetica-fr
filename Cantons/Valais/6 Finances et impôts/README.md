@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Domaines
 
@@ -14,4 +14,5 @@
 | [65](65%20Imp%C3%B4t%20sur%20les%20chiens%2C%20Imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct/) | Impôt sur les chiens, Impôt fédéral direct | <details><summary>2 actes, voir le contenu</summary>📄 <a href="65%20Imp%C3%B4t%20sur%20les%20chiens%2C%20Imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct/652.100%20R%C3%A8glement%20concernant%20la%20perception%20de%20l%E2%80%99imp%C3%B4t%20sur%20les%20chiens.md">652.100</a> Règlement concernant la perception de l’impôt sur les chiens<br>📄 <a href="65%20Imp%C3%B4t%20sur%20les%20chiens%2C%20Imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct/658.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%20%28LALIFD%29.md">658.1</a> Loi d&#x27;application de la loi fédérale sur l&#x27;impôt fédéral direct</details> |
 | [66](66%20Taxe%20d%27exemption%20de%20l%27obligation%20de%20servir/) | Taxe d'exemption de l'obligation de servir | <details><summary>1 actes, voir le contenu</summary>📄 <a href="66%20Taxe%20d%27exemption%20de%20l%27obligation%20de%20servir/660.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20taxe%20d%27exemption%20de%20l%27obligation%20de%20servir%20%28LALTEO%29.md">660.1</a> Loi d&#x27;application de la loi fédérale sur la taxe d&#x27;exemption de l&#x27;obligation de servir</details> |
 | [67](67%20Arrangements%20fiscaux/) | Arrangements fiscaux | <details><summary>1 actes, voir le contenu</summary>📄 <a href="67%20Arrangements%20fiscaux/671.1%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%27interdiction%20des%20arrangements%20fiscaux.md">671.1</a> Concordat entre les cantons de la Confédération suisse sur l&#x27;interdiction des arrangements fiscaux</details> |
+| [68](68%20Alcool/) | Alcool | <details><summary>1 actes, voir le contenu</summary>📄 <a href="68%20Alcool/681.105%20Directive%20concernant%20l%27attribution%20du%20Prix%20cantonal%20d%C3%AEme%20de%20l%27alcool%20de%20l%27Etat%20du%20Valais.md">681.105</a> Directive concernant l&#x27;attribution du Prix cantonal &quot;dîme de l&#x27;alcool&quot; de l&#x27;Etat du Valais</details> |
 | [69](69%20Sel/) | Sel | <details><summary>1 actes, voir le contenu</summary>📄 <a href="69%20Sel/691.1%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse.md">691.1</a> Convention intercantonale sur la vente du sel en Suisse</details> |
