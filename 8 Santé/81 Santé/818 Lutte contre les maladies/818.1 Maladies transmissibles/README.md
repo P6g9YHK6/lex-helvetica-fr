@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [818.125.12](818.125.12%20Ordonnance%20du%20DFI%20sur%20la%20pr%C3%A9vention%20de%20l%27introduction%20de%20nouvelles%20maladies%20infectieuses%20%C3%A9mergentes.md) | Ordonnance du DFI du 15 décembre 2003 sur la prévention de l'introduction de nouvelles maladies infectieuses émergentes |  | 2004-01-01 | 2004-01-01 ([RO 2003 4839](https://fedlex.data.admin.ch/eli/oc/2003/708)) |
 | [818.141.1](818.141.1%20Ordonnance%20sur%20la%20d%C3%A9claration%20des%20maladies%20transmissibles%20de%20l%27homme%20%28Ordonnance%20sur%20la%20d%C3%A9claration%29.md) | Ordonnance du 13 janvier 1999 sur la déclaration des maladies transmissibles de l'homme (Ordonnance sur la déclaration) |  | 1999-03-01 | 2004-01-01 ([RO 2003 4841](https://fedlex.data.admin.ch/eli/oc/2003/709)) |
 | [818.141.11](818.141.11%20Ordonnance%20du%20DFI%20sur%20les%20d%C3%A9clarations%20de%20m%C3%A9decin%20et%20de%20laboratoire.md) | Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire |  | 1999-03-01 | 2006-02-01 ([RO 2006 105](https://fedlex.data.admin.ch/eli/oc/2006/30)) |
+| [818.161](818.161%20Ordonnance%20sur%20l%27octroi%20de%20subventions%20pour%20la%20lutte%20contre%20les%20maladies.md) | Ordonnance du 2 décembre 1985 sur l'octroi de subventions pour la lutte contre les maladies |  | 1986-01-01 | 2007-01-01 ([RO 1986 326](https://fedlex.data.admin.ch/eli/oc/1986/326_326_326)) |
