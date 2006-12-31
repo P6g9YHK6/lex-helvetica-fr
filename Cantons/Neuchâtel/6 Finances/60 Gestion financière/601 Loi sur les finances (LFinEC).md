@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2005-07-01"
+version_date: "2007-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er juillet 2005
+### 1er janvier 2007
 
 ### Champ d'application
 
@@ -64,7 +64,7 @@ décrète:
 
 - a) une dépense nouvelle unique de plus de 5 millions de francs;
 - b) une dépense nouvelle renouvelable de plus de 500.000 francs par année;
-- c) e diminution ou une augmentation des recettes fiscales de plus de 5 millions de francs par année.
+- c) une diminution ou une augmentation des recettes fiscales de plus de 5 millions de francs par année.
 
 [^art_4-1]: Teneur selon L du 22 février 2005 (FO 2005 No 19) avec effet au 1er juillet 2005
 
@@ -497,110 +497,59 @@ Le Département de la justice, de la sécurité et des finances a notamment les 
 
 #### Art. 48[^art_48-1] <a id="art-48"></a>
 
-<sup>1</sup> L'inspection des finances est l'organe administratif supérieur de l'Etat en matière de surveillance financière.
-
-<sup>2</sup> Son chef et les fonctionnaires qui lui sont rattachés sont nommés par le Conseil d'Etat.
-
-<sup>3</sup> L'inspection des finances dépend administrativement de la chancellerie d'Etat et porte à la connaissance du ou de la chef-fe du Département de la justice, de la sécurité et des finances toutes les affaires qu'elle traite.
-
-<sup>4</sup> Elle n'exerce aucune tâche d'exécution étrangère à son activité de contrôle.
-
-[^art_48-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+[^art_48-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ### Critères de contrôle
 
-#### Art. 49 <a id="art-49"></a>
+#### Art. 49[^art_49-1] <a id="art-49"></a>
 
-<sup>1</sup> L'inspection des finances exerce son activité en s'assurant de la base légale des mouvements financiers, de l'emploi efficace et économe des fonds, de l'exactitude et du bien-fondé des écritures comptables.
-
-<sup>2</sup> Elle vérifie si les crédits sont utilisés conformément à leur destination.
+[^art_49-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ### Appel à des experts
 
 #### Art. 50[^art_50-1] <a id="art-50"></a>
 
-L'inspection des finances peut, avec l'accord du chef du Département de la justice, de la sécurité et des finances, faire appel à des experts si l'exécution d'une tâche requiert des connaissances spéciales.
-
-[^art_50-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+[^art_50-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ### Champ d'activité
 
-#### Art. 51 <a id="art-51"></a>
+#### Art. 51[^art_51-1] <a id="art-51"></a>
 
-L'inspection des finances exerce sa surveillance sur:
+[^art_51-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
-- a) l'administration cantonale, y compris l'administration judiciaire;
-- b) les établissements et les autres institutions dans la mesure où ils sont soumis à la présente loi.
+### Attributions
 
-#### Art. 52 <a id="art-52"></a>
+#### Art. 52[^art_52-1] <a id="art-52"></a>
 
-<sup>1</sup> L'inspection des finances examine notamment:
-
-- a) toutes les phases de l'exécution budgétaire, y compris l'établissement des comptes;
-- b) les attributions de travaux et les achats importants de matériel;
-- c) la comptabilité et les situations de caisse;
-- d) les livres que les départements de l'administration cantonale doivent tenir;
-- e) les valeurs patrimoniales et les inventaires d'un point de vue quantitatif et estimatif;
-- f) les encaissements et les facturations;
-- g) les contrôles que les départements de l'administration cantonale doivent tenir pour les crédits qui leur sont ouverts.
-
-<sup>2</sup> Elle coordonne son activité avec celle des organes de contrôle des établissements et autres institutions soumis à la présente loi.
-
-<sup>3</sup> Elle peut proposer des mesures de rationalisation ou attirer l'attention d'un chef de département de l'administration cantonale sur les dépenses qui lui paraissent évitables.
-
-<sup>4</sup> Elle participe à l'élaboration de prescriptions sur le service des paiements, l'établissement des inventaires, ainsi que sur les contrôles et les révisions. Les départements de l'administration cantonale ou les organes qui en dépendent doivent lui soumettre leurs projets.
+[^art_52-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ### Pouvoir d'investigation et obligation de renseigner
 
-#### Art. 53 <a id="art-53"></a>
+#### Art. 53[^art_53-1] <a id="art-53"></a>
 
-<sup>1</sup> L'inspection des finances dispose de tout pouvoir d'investigation.
-
-<sup>2</sup> Elle est en rapport direct avec les organes soumis à sa surveillance et peut intervenir en tout temps, sans devoir avertir au préalable le Conseil d'Etat, un chef de département de l'administration cantonale ou une autre autorité.
-
-<sup>3</sup> Les organes soumis à sa surveillance doivent lui fournir tous renseignements et toutes pièces nécessaires à l'accomplissement de sa tâche sans tenir compte d'une éventuelle obligation de garder le secret.
-
-### Rapports de contrôle
+[^art_53-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 #### Art. 54[^art_54-1] <a id="art-54"></a>
 
-<sup>1</sup> L'inspection des finances consigne le résultat de ses investigations dans un rapport qu'elle adresse au chef du département intéressé, au chef du Département de la justice, de la sécurité et des finances, et à l'organe contrôlé.
-
-<sup>2</sup> Lorsque l'inspection des finances constate une lacune ou une erreur, elle fixe à l'organe contrôlé un délai pour y remédier; elle peut formuler des propositions.
-
-<sup>3</sup> L'organe contrôlé doit prendre position par écrit, dans le délai d'un mois sur les observations et les propositions de l'inspection des finances; en cas de divergence, le chef du département intéressé ou le chef du Département de la justice, de la sécurité et des finances saisit le Conseil d'Etat qui statue définitivement.
-
-<sup>4</sup> Tant qu'une affaire faisant l'objet d'une contestation de l'inspection des finances n'est pas définitivement liquidée, aucun nouvel engagement ni paiement y relatif ne peut être effectué sans son autorisation.
-
-[^art_54-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+[^art_54-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ### Découverte d'irrégularités
 
 #### Art. 55[^art_55-1] <a id="art-55"></a>
 
-<sup>1</sup> Si l'inspection des finances découvre des irrégularités susceptibles de donner lieu à une poursuite pénale, elle prend immédiatement les mesures conservatoires nécessaires et avise sans tarder le chef du département intéressé et le chef du Département de la justice, de la sécurité et des finances.
-
-<sup>2</sup> Le Conseil d'Etat est informé dans le plus bref délai possible.
-
-[^art_55-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+[^art_55-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ### Commission financière du Grand Conseil
 
 #### Art. 56[^art_56-1] <a id="art-56"></a>
 
-La commission financière du Grand Conseil peut exiger de l'inspection des finances, par l'intermédiaire du Conseil d'Etat, tous les renseignements et toute la documentation nécessaires à l'exercice des compétences du Grand Conseil.
-
-[^art_56-1]: Teneur selon L du 24 mars 1998 (FO 1998 N° 26)
+[^art_56-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ### Rapport annuel
 
 #### Art. 57[^art_57-1] <a id="art-57"></a>
 
-<sup>1</sup> L'inspection des finances présente au Conseil d'Etat, par l'intermédiaire du Département de la justice, de la sécurité et des finances, un rapport annuel sur son activité.
-
-<sup>2</sup> Ce rapport est communiqué au Grand Conseil.
-
-[^art_57-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+[^art_57-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
 ## Titre VIII Dispositions transitoires et finales 
 
@@ -614,7 +563,7 @@ L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924[^ar
 
 [^art_58-1]: RSN 152.100; actuellement L du 22 mars 1983
 
-### Art. 44<sup>27</sup><sup>)</sup> <a id="art-44-2"></a>
+### Art. 44<sup>31</sup><sup>)</sup> <a id="art-44-2"></a>
 
 ### Art. 59 <a id="art-59"></a>
 
@@ -624,11 +573,13 @@ L'article 3 de la loi portant création d'un fonds de réserve destiné à parer
 
 [^art_59-1]: RSN 603
 
-### Art. 3<sup>29</sup><sup>)</sup> <a id="art-3-2"></a>
+### Art. 3<sup>33</sup><sup>)</sup> <a id="art-3-2"></a>
 
 ### Art. 60 <a id="art-60"></a>
 
-c) Décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes: Les articles 1, 2, 3, 5 et 6 du décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes, du 23 mars 1971[^art_60-1], sont abrogés et remplacés par les dispositions suivantes:
+c) Décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes:
+
+Les articles 1, 2, 3, 5 et 6 du décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes, du 23 mars 1971[^art_60-1], sont abrogés et remplacés par les dispositions suivantes:
 
 Article premier[^art_60-2] Art. 2[^art_60-3] Art. 3a[^art_60-4] Art. 5[^art_60-5] Art. 6[^art_60-6]
 
@@ -698,10 +649,12 @@ Loi promulguée par le Conseil d'Etat le 22 décembre 1980, avec effet immédiat
 
 ### Organe administratif de contrôle
 
+Abrogés ................................................................................................. 48 à 57
+
 ## Titre VIII
 
 ### Dispositions transitoires et finales
 
-<sup>27</sup> Texte inséré dans ladite L
+<sup>31</sup> Texte inséré dans ladite L
 
-<sup>29</sup> Texte inséré dans ladite L
+<sup>33</sup> Texte inséré dans ladite L
