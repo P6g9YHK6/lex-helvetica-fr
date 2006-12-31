@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [832.312.11](832.312.11%20Ordonnance%20concernant%20l%27%C3%A9tablissement%20et%20l%27exploitation%20des%20g%C3%A9n%C3%A9rateurs%20de%20vapeur%20et%20des%20r%C3%A9cipients%E2%80%A6.md) | Ordonnance du 9 avril 1925 concernant l'établissement et l'exploitation des générateurs de vapeur et des récipients de vapeur |  | 1925-07-01 | 2006-07-01 ([RO 2006 2437](https://fedlex.data.admin.ch/eli/oc/2006/376)) |
 | [832.312.12](832.312.12%20Ordonnance%20concernant%20l%27installation%20et%20l%27exploitation%20des%20r%C3%A9cipients%20sous%20pression%20%281938%29.md) | Ordonnance du 19 mars 1938 concernant l'installation et l'exploitation des récipients sous pression |  | 1938-04-01 | 2006-07-01 ([RO 2006 2437](https://fedlex.data.admin.ch/eli/oc/2006/376)) |
 | [832.312.15](832.312.15%20Ordonnance%20sur%20les%20conditions%20de%20s%C3%A9curit%C3%A9%20r%C3%A9gissant%20l%27utilisation%20des%20grues%20%28Ordonnance%20sur%20les%20grues%29.md) | Ordonnance du 27 septembre 1999 sur les conditions de sécurité régissant l'utilisation des grues (Ordonnance sur les grues) |  | 2000-01-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
-| [832.312.16](832.312.16%20Ordonnance%20concernant%20la%20pr%C3%A9vention%20des%20accidents%20lors%20de%20l%27installation%20et%20de%20l%27exploitation%E2%80%A6.md) | Ordonnance du 15 février 1957 concernant la prévention des accidents lors de l'installation et de l'exploitation de téléphériques et funiculaires servant au transport de personnes dans les chantiers et les entreprises artisanales et industrielles |  | 1957-03-01 | 2003-01-01 ([RO 2002 3933](https://fedlex.data.admin.ch/eli/oc/2002/615)) |
 | [832.312.17](832.312.17%20Ordonnance%20relative%20%C3%A0%20la%20pr%C3%A9vention%20des%20accidents%20et%20des%20maladies%20professionnelles%20lors%E2%80%A6.md) | Ordonnance du 5 avril 1966 relative à la prévention des accidents et des maladies professionnelles lors de l'installation et de l'exploitation de fours de séchage et de cuisson pour objets vernis |  | 1966-05-01 | 1966-05-01 ([RO 1966 602](https://fedlex.data.admin.ch/eli/oc/1966/582_602_598)) |
 | [832.313.11](832.313.11%20Ordonnance%20concernant%20la%20pr%C3%A9vention%20des%20accidents%20dus%20aux%20machines%20%C3%A0%20meuler.md) | Ordonnance du 21 décembre 1962 concernant la prévention des accidents dus aux machines à meuler |  | 1963-01-01 | 2003-01-01 ([RO 2002 3935](https://fedlex.data.admin.ch/eli/oc/2002/616)) |
 | [832.314.12](832.314.12%20Ordonnance%20relative%20%C3%A0%20la%20pr%C3%A9vention%20des%20accidents%20et%20des%20maladies%20professionnelles%20lors%20de%20travaux%E2%80%A6.md) | Ordonnance du 5 avril 1966 relative à la prévention des accidents et des maladies professionnelles lors de travaux de peinture par pulvérisation au pistolet |  | 1966-05-01 | 1966-05-01 ([RO 1966 607](https://fedlex.data.admin.ch/eli/oc/1966/587_607_603)) |
