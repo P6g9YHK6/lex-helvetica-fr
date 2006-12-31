@@ -3,8 +3,8 @@ sr: "842"
 title: "Loi fédérale du 21 mars 2003 encourageant le logement à loyer ou à prix modérés (Loi sur le logement, LOG) "
 short: "LOG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20050101/fr"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur le logement, LOG)
 
-du 21 mars 2003 (Etat le 6    avril 2004)
+du 21 mars 2003 (Etat le 13    juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -561,15 +561,15 @@ Voies de droit
 
 <sup>1</sup> Les décisions des établissements de cautionnement hypothécaire, des organisations faîtières et des autres institutions concernées peuvent faire l’objet d’un recours devant l’office.
 
-<sup>2</sup> Les décisions et les décisions sur recours de l’office peuvent faire l’objet d’un recours devant la Commission de recours du DFE.
+<sup>2</sup> …[^art_56-1]
 
 <sup>3</sup> Pour le reste, les dispositions générales de la procédure fédérale s’appliquent.
 
-### Art. 57 <a id="art-57"></a>
+[^art_56-1]: Abrogé par le ch. 116 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
 
-Contestations relatives aux mandats de prestations
+### Art. 57[^art_57-1] <a id="art-57"></a>
 
-La Commission de recours du DFE statue comme organe d’arbitrage sur les contestations relatives aux mandats de prestations qui opposent l’office et les organismes mandatés.
+[^art_57-1]: Abrogé par le ch. 116 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
 
 ## Section 9 Dispositions finales
 
