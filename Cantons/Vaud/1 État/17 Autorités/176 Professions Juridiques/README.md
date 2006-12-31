@@ -16,4 +16,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [176.11](176.11%20Loi%20sur%20la%20repr%C3%A9sentation%20des%20parties%20%28LReP%29.md) | Loi sur la représentation des parties | LReP | 1997-01-01 | 1997-01-01 |
+| [176.11](176.11%20Loi%20sur%20la%20repr%C3%A9sentation%20des%20parties%20%28LReP%29.md) | Loi sur la représentation des parties | LReP | 1997-01-01 | 2007-01-01 |

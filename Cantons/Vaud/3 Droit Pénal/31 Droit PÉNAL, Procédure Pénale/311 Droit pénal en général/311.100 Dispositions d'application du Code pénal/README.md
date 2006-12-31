@@ -2,11 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [311.11](311.11%20Loi%20d%27application%20du%20Code%20p%C3%A9nal%20suisse%20%28LVCP%29.md) | Loi d'application du Code pénal suisse | LVCP | 2002-04-19 | 2002-04-19 |
-| [311.15](311.15%20Loi%20p%C3%A9nale%20vaudoise%20%28LP%C3%A9n%29.md) | Loi pénale vaudoise | LPén | 2005-05-01 | 2005-05-01 |
+| [311.15](311.15%20Loi%20p%C3%A9nale%20vaudoise%20%28LP%C3%A9n%29.md) | Loi pénale vaudoise | LPén | 2005-05-01 | 2007-01-01 |
