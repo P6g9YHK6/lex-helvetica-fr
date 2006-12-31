@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.215.1](172.215.1%20Ordonnance%20sur%20l%27organisation%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20finances%20%28Org%20DFF%29.md) | Ordonnance du 11 décembre 2000 sur l'organisation du Département fédéral des finances (Org DFF) | Org DFF | 2001-02-01 | 2003-10-01 ([RO 2003 3687](https://fedlex.data.admin.ch/eli/oc/2003/525)) |
+| [172.215.1](172.215.1%20Ordonnance%20sur%20l%27organisation%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20finances%20%28Org%20DFF%29.md) | Ordonnance du 11 décembre 2000 sur l'organisation du Département fédéral des finances (Org DFF) | Org DFF | 2001-02-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
