@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [810.31.1](810.31.1%20R%C3%A8glement%20fixant%20les%20normes%20relatives%20%C3%A0%20la%20comptabilit%C3%A9%2C%20au%20contr%C3%B4le%20des%20comptes%20et%20%C3%A0%20l%27analyse%E2%80%A6%20%28RCCMS%29.md) | Règlement fixant les normes relatives à la comptabilité, au contrôle des comptes et à l'analyse des établissements médico-sociaux et des divisions pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation reconnus d'intérêt public | RCCMS | 2004-01-01 | 2004-01-01 |
+| [810.31.5](810.31.5%20R%C3%A8glement%20sur%20les%20charges%20d%27entretien%20et%20mobili%C3%A8res%20des%20%C3%A9tablissements%20m%C3%A9dico-sociaux%20reconnus%E2%80%A6%20%28RCEMMS%29.md) | Règlement sur les charges d'entretien et mobilières des établissements médico-sociaux reconnus d'intérêt public | RCEMMS | 2007-01-01 | 2007-01-01 |
 | [810.321](810.321%20D%C3%A9cret%20instituant%20un%20%C3%A9tablissement%20de%20charit%C3%A9%20publique%20destin%C3%A9%20%C3%A0%20recevoir%E2%80%A6%20%28Asile%20Cottier-Boys%2C%20Din-ACB%29.md) | Décret instituant un établissement de charité publique destiné à recevoir des vieillards pauvres, infirmes ou dont la maladie est déclarée incurable (Asile Cottier-Boys) | Din-ACB | 1889-09-14 | 1889-09-14 |
 | [810.321.1](810.321.1%20R%C3%A8glement%20organisant%20l%27Asile%20Cottier-Boys%20%28RO-ACB%29.md) | Règlement organisant l'Asile Cottier-Boys | RO-ACB | 1940-01-01 | 1940-01-01 |
 | [810.322](810.322%20D%C3%A9cret%20instituant%20une%20%C2%ABFondation%20Major%20Davel%C2%BB%20%28Din-FMD%29.md) | Décret instituant une «Fondation Major Davel» | Din-FMD | 1924-02-20 | 1924-02-20 |
