@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Actes
 
@@ -41,6 +41,7 @@
 | [412.101.220.36](412.101.220.36%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> décembre 2006 sur la formation professionnelle initiale de forestière-bûcheronne/forestier-bûcheron avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2006 5687](https://fedlex.data.admin.ch/eli/oc/2006/844)) |
 | [412.101.220.37](412.101.220.37%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agente%20d%27exploitation-d%27agent%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 décembre 2006 sur la formation professionnelle initiale d'agente d'exploitation/d'agent d'exploitation avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 215](https://fedlex.data.admin.ch/eli/oc/2007/40)) |
 | [412.101.220.38](412.101.220.38%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20textile%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 décembre 2006 sur la formation professionnelle initiale de technologue en textile avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 273](https://fedlex.data.admin.ch/eli/oc/2007/53)) |
+| [412.101.220.40](412.101.220.40%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20pharmacie-assistant%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 décembre 2006 sur la formation professionnelle initiale d'assistante en pharmacie/assistant en pharmacie avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 275](https://fedlex.data.admin.ch/eli/oc/2007/54)) |
 | [412.101.220.41](412.101.220.41%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de constructrice métallique/constructeur métallique avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 217](https://fedlex.data.admin.ch/eli/oc/2007/41)) |
 | [412.101.220.42](412.101.220.42%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20dessinatrice-constructrice%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de dessinatrice-constructrice sur métal/dessinateur-constructeur sur métal avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 219](https://fedlex.data.admin.ch/eli/oc/2007/42)) |
 | [412.101.220.43](412.101.220.43%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-constructrice%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale d'aide-constructrice métallique/aide-constructeur métallique avec attestation fédérale de formation professionnelle (AFP) |  | 2007-01-01 | 2007-01-01 ([RO 2007 221](https://fedlex.data.admin.ch/eli/oc/2007/43)) |
