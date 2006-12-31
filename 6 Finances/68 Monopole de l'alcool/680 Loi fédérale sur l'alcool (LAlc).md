@@ -3,8 +3,8 @@ sr: "680"
 title: "Loi fédérale du 21 juin 1932 sur l'alcool (LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20050301/fr"
-version_date: "2005-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,11 +15,11 @@ source_format: "doc"
 
 # Loi fédérale sur l’alcool
 
-du 21 juin 1932 (Etat le 15 février 2005)
+du 21 juin 1932 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 32bis de la constitution[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 1er juin 1931[^preamble-3],
+vu l’art. 32bis de la constitution[^preamble-1],[^preamble-2] vu le message du Conseil fédéral du 1er juin 1931[^preamble-3],
 
 arrête:
 
@@ -124,7 +124,7 @@ La fabrication, la rectification, l’importation, l’exportation, le transit, 
 
 <sup>4</sup> …[^art_6-1]
 
-[^art_6-1]: Abrogé par le ch. II al. 1 ch. 8 de la LF du 20 déc. 1968 modifiant l’OJ (RS 173.110 in fine, disp. fin. mod. 20 déc. 1968).
+[^art_6-1]: Abrogé par le ch. II al. 1 ch. 8 de la LF du 20 déc. 1968 modifiant l’OJ (RO 1969 787).
 
 #### 3. Contrôle
 
@@ -749,16 +749,11 @@ Les recettes provenant des taxes perçues annuellement au titre des autorisation
 
 ## Chapitre VII Recours
 
-### I. Recours à la Commission de recours de l’alcool
+### I. ...
 
 #### Art. 47[^art_47-1] <a id="art-47"></a>
 
-<sup>1</sup> Les décisions de la Régie fédérale des alcools sont susceptibles de recours à la Commission de recours de l’alcool, qui est indépendante de l’administration. Font exception les décisions qui, en raison de leur objet, ne peuvent pas être attaquées par la voie du recours de droit administratif (art. 99 de l’organisation judiciaire, du 16 déc. 1943[^art_47-2]), ainsi que les décisions relevant de la procédure pénale administrative.
-
-<sup>2</sup> Le Conseil fédéral règle l’organisation de la Commission de recours de l’alcool et en nomme les membres. Ceux-ci ne doivent pas faire partie de l’administration fédérale.
-
-[^art_47-1]: Nouvelle teneur selon le ch. II 4 de la LF du 24 juin 1977 (9e revision de l’AVS), en vigueur depuis le 1er mai 1978 (RO 1978 391 418; FF 1976 III 1).
-[^art_47-2]: RS 173.110
+[^art_47-1]: Abrogé par le ch. 63 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 #### Art. 48[^art_48-1] <a id="art-48"></a>
 
@@ -768,17 +763,14 @@ Les recettes provenant des taxes perçues annuellement au titre des autorisation
 
 #### Art. 49[^art_49-1] <a id="art-49"></a>
 
-<sup>1</sup> Les décisions de la Régie fédérale des alcools, qui ne sont pas susceptibles de recours de droit administratif, peuvent faire l’objet d’un recours au Département fédéral des finances.[^art_49-2]
+Les décisions que prennent les organes douaniers en vertu de la présente loi peuvent faire l’objet d’un recours devant la Régie fédérale des alcools.
 
-<sup>2</sup> Les prononcés pénaux rendus par l’Administration des douanes en vertu de l’art. 59, al. 3, sont soumises à la procédure de recours prévue par la loi fédérale du 1er octobre 1925 sur les douanes[^art_49-3] (art. 109). Au surplus, les décisions que prennent les organes douaniers en vertu de la loi fédérale sur l’alcool sont susceptibles de recours à la Régie fédérale des alcools.
+[^art_49-1]: Nouvelle teneur selon le ch. 63 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-[^art_49-1]: Nouvelle teneur selon le ch. II 4 de la LF du 24 juin 1977 (9e revision de l’AVS), en vigueur depuis le 1er mai 1978 (RO 1978 391 418; FF 1976 III 1).
-[^art_49-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389; FF 1996 I 341).
-[^art_49-3]: RS 631.0
-
-## Chapitre VIII Dispositions pénales[^chapitre_viiidispositions_pénales-1]
+## Chapitre VIII Dispositions pénales[^chapitre_viiidispositions_pénales-1][^chapitre_viiidispositions_pénales-2]
 
 [^chapitre_viiidispositions_pénales-1]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS 313.0).
+[^chapitre_viiidispositions_pénales-2]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 
 ### Art. 50 et 51[^art_50-1] <a id="art-50"></a>
 
@@ -986,7 +978,7 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 <sup>4</sup> La décision de la Régie fédérale des alcools concernant les sûretés est immédiatement exécutoire: elle est assimilée à un jugement dans le sens de l’art. 80 et à la réquisition de séquestre dans le sens de l’art. 271 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_67-3]. L’action en mainlevée du séquestre prévue par l’art. 279 de cette dernière loi n’est pas recevable.
 
 [^art_67-1]: RS 631.0
-[^art_67-2]: Dernière phrase abrogée par le ch. II al. 1 ch. 8 de la LF du 20 déc. 1968 modifiant l’OJ (RS 173.110 in fine, disp. fin. mod. 20 déc. 1968).
+[^art_67-2]: Dernière phrase abrogée par le ch. II al. 1 ch. 8 de la LF du 20 déc. 1968 modifiant l’OJ (RO 1969 787).
 [^art_67-3]: RS 281.1
 
 ### IV. ...
