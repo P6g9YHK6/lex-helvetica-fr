@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -86,4 +86,3 @@
 | [0.672.978.51](0.672.978.51%20Convention%20avec%20la%20R%C3%A9publique%20du%20Venezuela%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 20 décembre 1996 entre la Confédération suisse et la République du Venezuela en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 1997-12-23 | 1997-12-23 ([RO 2000 2156](https://fedlex.data.admin.ch/eli/oc/2000/335)) |
 | [0.672.978.55](0.672.978.55%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Venezuela%20en%20vue%20d%27%C3%A9viter%20la%20double%20imposition%E2%80%A6%20%281985%29.md) | Accord du 7 novembre 1985 entre le Conseil fédéral suisse et le Gouvernement de la République du Venezuela en vue d'éviter la double imposition en matière de transports aériens |  | 1986-03-17 | 1986-03-17 ([RO 1986 800](https://fedlex.data.admin.ch/eli/oc/1986/800_800_800)) |
 | [0.672.978.91](0.672.978.91%20Convention%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20socialiste%20du%20Vietnam%20en%20vue%20d%27%C3%A9viter%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 6 mai 1996 entre le Conseil fédéral suisse et le Gouvernement de la République socialiste du Vietnam en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 1997-10-12 | 1997-10-12 ([RO 2000 2121](https://fedlex.data.admin.ch/eli/oc/2000/324)) |
-| [0.672.981.85](0.672.981.85%20Echange%20de%20notes%20avec%20la%20Yougoslavie%20concernant%20l%27imposition%20des%20entreprises%20de%20navigation%E2%80%A6%20%281964%29.md) | Echange de notes des 4 novembre/29 décembre 1964 entre la Suisse et la Yougoslavie concernant l'imposition des entreprises de navigation maritime ou aérienne |  | 1964-12-29 | 2006-05-05 ([RO 2006 3067](https://fedlex.data.admin.ch/eli/oc/2006/480)) |
