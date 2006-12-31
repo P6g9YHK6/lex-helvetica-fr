@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2005-05-31 |
+| [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2007-01-01 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20sur%20le%20subventionnement%20des%20p%C3%A9riodes%20d%E2%80%99enseignement%20et%20le%20financement%20des%20mesures%20d%E2%80%99appui%E2%80%A6.md) | Arrêté sur le subventionnement des périodes d’enseignement et le financement des mesures d’appui dispensées par les cercles scolaires de la scolarité obligatoire |  | 2005-12-21 | 2005-12-21 |
 | [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20ou%20la%20participation%20de%20l%E2%80%99Etat%E2%80%A6%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement ou la participation de l’Etat à des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2006-05-24 |
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20scolarisation%20des%20%C3%A9l%C3%A8ves%20relevant%20du%20domaine%20de%20l%E2%80%99asile%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté relatif à la scolarisation des élèves relevant du domaine de l’asile et des élèves sans-papiers dans la scolarité obligatoire |  | 1993-02-01 | 1993-02-01 |
