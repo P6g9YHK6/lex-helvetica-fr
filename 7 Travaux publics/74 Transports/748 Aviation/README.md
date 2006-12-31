@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [748.215.1](748.215.1%20Ordonnance%20du%20DETEC%20sur%20la%20navigabilit%C3%A9%20des%20a%C3%A9ronefs%20%28ONAE%29.md) | Ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE) | ONAE | 1996-01-01 | 2005-09-05 ([RO 2005 4197](https://fedlex.data.admin.ch/eli/oc/2005/550)) |
 | [748.215.3](748.215.3%20Ordonnance%20du%20DETEC%20sur%20les%20%C3%A9missions%20des%20a%C3%A9ronefs%20%28OEmiA%29.md) | Ordonnance du DETEC du 10 janvier 1996 sur les émissions des aéronefs (OEmiA) | OEmiA | 1996-02-01 | 2005-07-01 ([RO 2005 2521](https://fedlex.data.admin.ch/eli/oc/2005/431)) |
 | [748.216.1](748.216.1%20Ordonnance%20de%20l%27OFAC%20sur%20les%20marques%20distinctives%20des%20a%C3%A9ronefs%20%28OMDA%29.md) | Ordonnance de l'OFAC du 6 septembre 1984 sur les marques distinctives des aéronefs (OMDA) | OMDA | 1984-11-01 | 2000-11-01 ([RO 2000 2488](https://fedlex.data.admin.ch/eli/oc/2000/396)) |
+| [748.217.1](748.217.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20des%20a%C3%A9ronefs%20%28LRA%29.md) | Loi fédérale du 7 octobre 1959 sur le registre des aéronefs | LRA | 1961-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [748.222.1](748.222.1%20Ordonnance%20du%20DETEC%20concernant%20les%20licences%20du%20personnel%20navigant%20de%20l%27a%C3%A9ronautique%20qui%20ne%20sont%20pas%E2%80%A6.md) | Ordonnance du DETEC du 25 mars 1975 concernant les licences du personnel navigant de l'aéronautique qui ne sont pas réglementées, ni harmonisées à l'échelon européen |  | 1975-05-01 | 2006-10-01 ([RO 2006 3935](https://fedlex.data.admin.ch/eli/oc/2006/591)) |
 | [748.222.2](748.222.2%20Ordonnance%20sur%20les%20titres%20de%20vol%20JAR-FCL%20pour%20pilotes%20d%E2%80%99avion%20et%20d%E2%80%99h%C3%A9licopt%C3%A8re%20%28OJAR-FCL%29.md) | Ordonnance sur les titres de vol JAR-FCL pour pilotes d’avion et d’hélicoptère (OJAR-FCL) | OJAR-FCL | 1999-05-01 | 2000-01-01 ([RO 2000 23](https://fedlex.data.admin.ch/eli/oc/2000/8)) |
 | [748.222.4](748.222.4%20Ordonnance%20sur%20la%20certification%20des%20entra%C3%AEneurs%20synth%C3%A9tiques%20de%20vol%20%28OJAR-STD%29.md) | Ordonnance sur la certification des entraîneurs synthétiques de vol (OJAR-STD) | OJAR-STD | 2003-05-15 | 2003-05-15 ([RO 2003 1139](https://fedlex.data.admin.ch/eli/oc/2003/194)) |
