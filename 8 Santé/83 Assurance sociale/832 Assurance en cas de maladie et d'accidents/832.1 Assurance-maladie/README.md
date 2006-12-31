@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,6 +17,5 @@
 | [832.112.31](832.112.31%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20dans%20l%27assurance%20obligatoire%20des%20soins%20en%20cas%20de%20maladie%E2%80%A6.md) | Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS) | OPAS | 1996-01-01 | 2006-08-01 ([RO 2006 2957](https://fedlex.data.admin.ch/eli/oc/2006/452)) |
 | [832.112.4](832.112.4%20Ordonnance%20sur%20les%20subsides%20f%C3%A9d%C3%A9raux%20destin%C3%A9s%20%C3%A0%20la%20r%C3%A9duction%20de%20primes%20dans%20l%27assurance-maladie%20%28ORPM%29.md) | Ordonnance du 12 avril 1995 sur les subsides fédéraux destinés à la réduction de primes dans l'assurance-maladie (ORPM) | ORPM | 1996-01-01 | 2006-05-29 ([RO 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
 | [832.112.5](832.112.5%20Ordonnance%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%E2%80%99assurance-maladie%20en%20faveur%20des%20rentiers%E2%80%A6%20%28ORPMCE%29.md) | Ordonnance concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège (ORPMCE) | ORPMCE | 2002-06-01 | 2006-01-01 ([RO 2005 6645](https://fedlex.data.admin.ch/eli/oc/2005/819)) |
-| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202006%20permettant%E2%80%A6%20%282006-229%29.md) | Ordonnance du DFI du 31 mars 2006 sur les indices du niveau des prix et sur les primes minimales 2006 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2006-04-01 | - |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202007%20permettant%E2%80%A6.md) | Ordonnance du DFI du 20 novembre 2006 sur les indices du niveau des prix et sur les primes minimales 2007 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2007-01-01 | 2007-01-01 ([RO 2006 5781](https://fedlex.data.admin.ch/eli/oc/2006/857)) |
 | [832.14](832.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27adaptation%20des%20participations%20cantonales%20aux%20co%C3%BBts%20des%20traitements%20hospitaliers%E2%80%A6.md) | Loi fédérale du 21 juin 2002 sur l'adaptation des participations cantonales aux coûts des traitements hospitaliers dispensés dans le canton selon la loi fédérale sur l'assurance-maladie |  | 2002-01-01 | 2007-01-01 ([RO 2006 5785](https://fedlex.data.admin.ch/eli/oc/2006/858)) |
