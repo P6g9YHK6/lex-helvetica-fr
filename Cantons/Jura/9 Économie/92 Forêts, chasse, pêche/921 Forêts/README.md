@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [921.11](921.11%20Loi%20sur%20les%20for%C3%AAts.md) | Loi sur les forêts |  | 2004-02-01 | 2004-02-01 |
+| [921.11](921.11%20Loi%20sur%20les%20for%C3%AAts.md) | Loi sur les forêts |  | 2004-02-01 | 2007-01-01 |
 | [921.111](921.111%20D%C3%A9cret%20sur%20les%20for%C3%AAts.md) | Décret sur les forêts |  | 1999-01-01 | 1999-01-01 |
 | [921.111.1](921.111.1%20Ordonnance%20sur%20les%20for%C3%AAts.md) | Ordonnance sur les forêts |  | 2000-08-01 | 2006-09-01 |
 | [921.111.14](921.111.14%20R%C3%A8glement%20d%27examen%20pour%20la%20formation%20minimale%20d%27ouvrier%20forestier%20et%20d%27ouvrier%20d%C3%A9bardeur.md) | Règlement d'examen pour la formation minimale d'ouvrier forestier et d'ouvrier débardeur |  | 2001-01-01 | 2001-01-01 |
