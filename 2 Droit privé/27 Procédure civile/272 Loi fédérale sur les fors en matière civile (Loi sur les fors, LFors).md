@@ -3,8 +3,8 @@ sr: "272"
 title: "Loi fédérale du 24 mars 2000 sur les fors en matière civile (Loi sur les fors, LFors)"
 short: "LFors"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20040701/fr"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "2000-03-24"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur les fors, LFors)
 
-du 24 mars 2000 (Etat le 1<sup>er</sup> juin 2004)
+du 24 mars 2000 (Etat le 19    décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -144,6 +144,19 @@ Le tribunal du lieu dans lequel est tenu le registre de l’état civil est imp�
 
 <sup>2</sup> Le tribunal du domicile du débiteur est impérativement compétent pour connaître de la requête de l’autorité de surveillance de la poursuite en vue d’obtenir la séparation de biens.
 
+#### Art. 15a[^art_15a-1] <a id="art-15a"></a>
+
+Prétentions et actions fondées sur le droit du partenariat enregistré
+
+Le tribunal du domicile de l’une des parties est impérativement compétent pour connaître:
+
+- a. des mesures judiciaires dans le cadre du partenariat enregistré;
+- b. des actions en annulation du partenariat enregistré;
+- c. des requêtes communes ou des demandes unilatérales visant la dissolution du partenariat enregistré;
+- d. des actions visant à compléter ou modifier un jugement de dissolution du partenariat enregistré.
+
+[^art_15a-1]: Introduit par le ch. 14 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231). 
+
 #### Art. 16 Constatation et contestation de la filiation <a id="art-16"></a>
 
 Le tribunal du domicile de l’une des parties au moment de la naissance, de l’adoption ou de l’action est impérativement compétent pour connaître de l’action en constatation ou en contestation de la filiation.
@@ -159,11 +172,12 @@ Le tribunal du domicile de l’une des parties est impérativement compétent po
 
 #### Art. 18 <a id="art-18"></a>
 
-<sup>1</sup> Le tribunal du dernier domicile du défunt est compétent pour connaître des actions successorales ainsi que des actions en liquidation du régime matrimonial faisant suite au décès de l’un des conjoints. Les actions relatives à l’attribution successorale d’une exploitation ou d’un immeuble agricole (art. 11 ss de la LF du 4 oct. 1991 sur le droit foncier rural[^art_18-1] peuvent aussi être portées devant le tribunal du lieu où l’objet est situé.
+<sup>1</sup> Le tribunal du dernier domicile du défunt est compétent pour connaître des actions successorales ainsi que des actions en liquidation des biens faisant suite au décès de l’un des conjoints ou de l’un des partenaires enregistrés.[^art_18-1] Les actions relatives à l’attribution successorale d’une exploitation ou d’un immeuble agricole (art. 11 ss de la LF du 4 oct. 1991 sur le droit foncier rural[^art_18-2] peuvent aussi être portées devant le tribunal du lieu où l’objet est situé.
 
 <sup>2</sup> Les autorités du dernier domicile du défunt sont compétentes pour prendre les mesures en rapport avec la dévolution; si le décès n’est pas survenu à ce domicile, l’autorité du lieu du décès communique le fait à l’autorité du domicile et prend les mesures nécessaires pour assurer la conservation des biens sis au lieu du décès.
 
-[^art_18-1]: RS 211.412.11 
+[^art_18-1]: Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231). 
+[^art_18-2]: RS 211.412.11 
 
 ### Section 4 Droits réels
 
@@ -266,9 +280,13 @@ Le tribunal du siège de l’un des sujets participants est compétent pour les 
 
 Le tribunal du domicile actuel ou du dernier domicile du débiteur ou, le cas échéant, celui du lieu de son établissement industriel ou commercial est compétent pour autoriser la convocation de l’assemblée des créanciers en cas d’emprunt par obligations.
 
-#### Art. 32 Fonds de placement <a id="art-32"></a>
+#### Art. 32[^art_32-1] <a id="art-32"></a>
 
-Le tribunal du siège de la direction du fonds est impérativement compétent pour connaître des actions des investisseurs contre la direction, la banque dépositaire, le distributeur, le réviseur, le liquidateur, les experts chargés des estimations, la représentation de la communauté des investisseurs, l’observateur ou le gérant d’un fonds de placement.
+Placements collectifs
+
+Le tribunal du siège de chaque titulaire d’une autorisation concerné est impérativement compétent pour connaître des actions des investisseurs contre la direction du fonds, la société en commandite de placements collectifs, la société d’investissement à capital variable ou fixe, la banque dépositaire, le gestionnaire de fortune, le distributeur, le représentant de placements collectifs étrangers de capitaux, le réviseur, le liquidateur, les experts chargés des estimations, le représentant des investisseurs, le chargé d’enquête et le gérant.
+
+[^art_32-1]: Nouvelle teneur selon le ch. II 2 de l'annexe à la loi du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31). 
 
 ## Chapitre 4 Mesures provisionnelles
 
@@ -322,25 +340,25 @@ La validité du choix d’un for se détermine d’après l’ancien droit si le
 
 ### Modification du droit en vigueur
 
-#### 1. Organisation judiciaire[^1_organisation_judiciaire12-1]
+#### 1. Organisation judiciaire du 16 décembre 1943[^1_organisation_judiciaire_du_16_décembre-1]
 
 Préambule
 
 …
 
-[^1_organisation_judiciaire12-1]: RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+[^1_organisation_judiciaire_du_16_décembre-1]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. 
 
 ##### Art. 41, al. 2 <a id="art-41"></a>
 
 …
 
-#### 2. Code civil[^2_code_civil13-1]
+#### 2. Code civil[^2_code_civil16-1]
 
 Préambule
 
 …
 
-[^2_code_civil13-1]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code. 
+[^2_code_civil16-1]: RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code. 
 
 ##### Art. 28b, 28f, al. 2, 28l, al. 2, et 35, al. 2 <a id="art-28b"></a>
 
@@ -352,15 +370,15 @@ Abrogés
 
 ##### Art. 180 et 186 <a id="art-180"></a>
 
-Abrogés
-
-##### Art. 190, titre marginal et al. 2 <a id="art-190"></a>
+Abrogés Art. 190, titre marginal et al. 2
 
 …
 
 <sup>2</sup> Abrogé
 
-##### Art. 194 Abrogé Art. 220, al. 3 <a id="art-194"></a>
+##### Art. 194 Abrogé <a id="art-194"></a>
+
+##### Art. 220, al. 3 <a id="art-220"></a>
 
 …
 
@@ -402,15 +420,17 @@ Préambule
 
 Préambule
 
-... Art. 27, al. 1, phrase introductive
-
 …
 
 [^4_loi_fédérale_du_16_décembre_1983_sur_l-1]: RS 211.412.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
 
-#### 5. Code des obligations[^5_code_des_obligations16-1]
+##### Art. 27, al. 1, phrase introductive <a id="art-27-2"></a>
 
-[^5_code_des_obligations16-1]: RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code. 
+…
+
+#### 5. Code des obligations[^5_code_des_obligations19-1]
+
+[^5_code_des_obligations19-1]: RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code. 
 
 ##### Art. 40g Abrogé <a id="art-40g"></a>
 
@@ -722,7 +742,7 @@ Chapitre 9 (Art. 68)
 
 Abrogé
 
-[^27_loi_fédérale_du_18_mars_1994_sur_les_-1]: RS 951.31. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+[^27_loi_fédérale_du_18_mars_1994_sur_les_-1]: [RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4,  2006 2197 annexe ch. 135. RO 2006 5379 annexe ch. I] 
 
 #### 28. Loi fédérale du 23 juin 1978 sur la surveillance des assurances[^28_loi_fédérale_du_23_juin_1978_sur_la_s-1]
 
@@ -734,12 +754,12 @@ Titre précédant l’art. 26
 
 …
 
-[^28_loi_fédérale_du_23_juin_1978_sur_la_s-1]: RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+[^28_loi_fédérale_du_23_juin_1978_sur_la_s-1]: [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3] 
 
 ##### Art. 28 et 29 <a id="art-28-2"></a>
 
 Abrogés
 
-Date de l’entrée en vigueur: 1er janvier 200111
+Date de l’entrée en vigueur: 1er janvier 200114
 
-<sup>11</sup> ACF du 7 sept. 2000 (RO 2000 2364) 
+<sup>14</sup> ACF du 7 sept. 2000 (RO 2000 2364) 
