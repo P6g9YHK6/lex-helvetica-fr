@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [173.320.1](173.320.1%20R%C3%A8glement%20du%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral%20%28RTAF%29.md) | Règlement du 11 décembre 2006 du Tribunal administratif fédéral (RTAF) | RTAF | 2007-01-01 | 2007-01-01 ([RO 2006 5287](https://fedlex.data.admin.ch/eli/oc/2006/799)) |
 | [173.320.2](173.320.2%20R%C3%A8glement%20concernant%20les%20frais%2C%20d%C3%A9pens%20et%20indemnit%C3%A9s%20fix%C3%A9s%20par%20le%20Tribunal%20administratif%E2%80%A6%20%28FITAF%29.md) | Règlement du 11 décembre 2006 concernant les frais, dépens et indemnités fixés par le Tribunal administratif fédéral (FITAF) | FITAF | 2007-01-01 | 2007-01-01 ([RO 2006 5305](https://fedlex.data.admin.ch/eli/oc/2006/800)) |
 | [173.320.3](173.320.3%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20administratifs%20du%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral%20%28REmol-TAF%29.md) | Règlement du 11 décembre 2006 sur les émoluments administratifs du Tribunal administratif fédéral (REmol-TAF) | REmol-TAF | 2007-01-01 | 2007-01-01 ([RO 2006 5311](https://fedlex.data.admin.ch/eli/oc/2006/801)) |
+| [173.320.4](173.320.4%20R%C3%A8glement%20du%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral%20relatif%20%C3%A0%20l%27information.md) | Règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l'information |  | 2007-01-01 | 2007-01-01 ([RO 2006 5315](https://fedlex.data.admin.ch/eli/oc/2006/802)) |
 | [173.321](173.321%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20relative%20aux%20postes%20de%20juge%20pr%C3%A8s%20le%20Tribunal%20administratif%E2%80%A6.md) | Ordonnance de l'Assemblée fédérale du 17 juin 2005 relative aux postes de juge près le Tribunal administratif fédéral |  | 2007-01-01 | 2007-01-01 ([RO 2006 2627](https://fedlex.data.admin.ch/eli/oc/2006/400)) |
