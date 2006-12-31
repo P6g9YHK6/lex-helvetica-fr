@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 158](https://img.shields.io/badge/Actes-158-A3261F)
+![Actes: 159](https://img.shields.io/badge/Actes-159-A3261F)
 
 ## Domaines
 
@@ -153,6 +153,7 @@
 | [0.142.116.859](0.142.116.859%20Proc%C3%A8s-verbal%20des%20entretiens%20sur%20la%20migration%20entre%20les%20repr%C3%A9sentants%20de%20la%20Suisse%20et%20de%20Sierra%E2%80%A6%20%282004%29.md) | Procès-verbal du 28 octobre 2004 des entretiens sur la migration entre les représentants de la Suisse et de Sierra Leone, du 26 au 28 octobre 2004, à Freetown |  | 2004-10-28 | 2004-10-28 ([RO 2006 1153](https://fedlex.data.admin.ch/eli/oc/2006/207)) |
 | [0.142.116.902](0.142.116.902%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Slovaque%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281998%29.md) | Accord du 2 juin 1998 entre le Conseil fédéral suisse et le Gouvernement de la République Slovaque sur la suppression réciproque de l'obligation du visa |  | 1998-07-02 | 1998-07-02 ([RO 2002 1146](https://fedlex.data.admin.ch/eli/oc/2002/189)) |
 | [0.142.116.907](0.142.116.907%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Slovaque%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281995%29.md) | Accord du 8 décembre 1995 entre le Conseil fédéral suisse et le Gouvernement de la République Slovaque relatif à l'échange de stagiaires |  | 1996-02-06 | 2000-09-18 ([RO 2004 665](https://fedlex.data.admin.ch/eli/oc/2004/62)) |
+| [0.142.116.909](0.142.116.909%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20slovaque%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 12 octobre 2006 entre le Conseil fédéral suisse et le Gouvernement de la République slovaque relatif à la réadmission de personnes en situation irrégulière (avec prot.) |  | 2007-01-01 | 2007-01-01 ([RO 2007 4157](https://fedlex.data.admin.ch/eli/oc/2007/556)) |
 | [0.142.116.912](0.142.116.912%20%C3%89change%20de%20notes%20avec%20la%20Slov%C3%A9nie%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20%281992%29.md) | Échange de notes des 3/5 août 1992 entre la Suisse et la Slovénie sur la suppression réciproque de l'obligation du visa |  | 1992-09-04 | 1992-09-04 ([RO 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
 | [0.142.116.919](0.142.116.919%20Accord%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 27 juillet 2004 entre le Conseil fédéral suisse et le gouvernement de la République de Slovénie relatif à la réadmission de personnes en situation irrégulière (avec prot.) |  | 2005-04-11 | 2005-04-11 ([RO 2005 2403](https://fedlex.data.admin.ch/eli/oc/2005/413)) |
 | [0.142.117.147](0.142.117.147%20Arrangement%20avec%20la%20Su%C3%A8de%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20%281948%29.md) | Arrangement du 16 mars 1948 entre la Suisse et la Suède relatif à l'admission de stagiaires |  | 1948-03-16 | 1948-03-16 ([RO 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
