@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [224.1](224.1%20Loi%20d%27introduction%20du%20code%20des%20obligations%20%28LI-CO%29.md) | Loi d'introduction du code des obligations | LI-CO | 2005-03-21 | 2005-03-21 |
+| [224.1](224.1%20Loi%20d%27introduction%20du%20code%20des%20obligations%20%28LI-CO%29.md) | Loi d'introduction du code des obligations | LI-CO | 2005-03-21 | 2007-01-01 |
 | [224.2](224.2%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20du%20code%20des%20obligations%20%28bail%20%C3%A0%20loyer%29.md) | Arrêté d'exécution de la loi d'introduction du code des obligations (bail à loyer) |  | 1993-11-01 | 2006-05-24 |
 | [224.20](224.20%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20l%27autorit%C3%A9%20comp%C3%A9tente%20pour%20agr%C3%A9er%20les%20formules%20officielles%20de%20cong%C3%A9%E2%80%A6.md) | Arrêté désignant l'autorité compétente pour agréer les formules officielles de congé et de majoration du loyer |  | 1993-12-06 | 2006-05-24 |
 | [224.21](224.21%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20des%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20repr%C3%A9sentent-e-s%20des%20autorit%C3%A9s%20r%C3%A9gionales%E2%80%A6.md) | Arrêté fixant le montant des indemnités versées aux représentent-e-s des autorités régionales de conciliation en matière de bail à loyer et à ferme |  | 2006-07-01 | 2006-07-01 |

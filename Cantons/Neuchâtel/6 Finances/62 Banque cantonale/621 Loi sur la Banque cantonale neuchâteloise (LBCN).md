@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 short: "LBCN"
 link: "https://www.lexfind.ch/fe/de/tol/10500"
-version_date: "2006-08-23"
+version_date: "2007-01-01"
 type: "Loi"
 in_force_since: "1999-01-01"
 source_format: "pdf"
@@ -21,6 +21,8 @@ décrète:
 [^preamble-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) FO 1998 No 80 
 
 ## CHAPITRE PREMIER Dispositions générales 
+
+### 1er janvier 2007
 
 ### But
 
@@ -357,12 +359,15 @@ La banque est engagée à l'égard des tiers par les personnes auxquelles le con
 
 ### Inhabilité
 
-#### Art. 33 <a id="art-33"></a>
+#### Art. 33[^art_33-1] <a id="art-33"></a>
 
 Les membres des organes de la banque ne peuvent assister à une discussion ni prendre part à une décision:
 
 - a) qui les concerne directement ou indirectement, à titre personnel, comme organe d'une personne morale ou comme membre de l'organe exécutif d'une collectivité publique;
-- b) qui concerne leur conjoint, même divorcé, l'un de leurs parents ou alliés jusqu'au troisième degré inclusivement, ou une personne dont ils sont les représentants légaux, les associés ou les mandataires.
+- b) qui concerne leur conjoint, même divorcé, leur partenaire enregistré au sens de la loi fédérale ou cantonale sur le partenariat, même après dissolution ou radiation du partenariat, l’un de leurs parents ou alliés jusqu’au troisième degré inclusivement;
+- c) qui concerne une personne dont ils sont les représentants légaux, les associés ou les mandataires.
+
+[^art_33-1]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 ### Responsabilité
 
