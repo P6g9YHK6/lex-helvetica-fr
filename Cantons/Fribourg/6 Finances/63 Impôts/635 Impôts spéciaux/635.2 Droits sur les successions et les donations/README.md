@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [635.2.1](635.2.1%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LISD%29.md) | Loi sur les droits d’enregistrement | LISD | 2003-01-01 | 2003-01-01 |
+| [635.2.1](635.2.1%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LISD%29.md) | Loi sur les droits d’enregistrement | LISD | 2003-01-01 | 2007-01-01 |
 | [635.2.10](635.2.10%20Tarif%20des%20droits%20d%27enregistrement.md) | Tarif des droits d'enregistrement |  | 2003-01-01 | 2003-01-01 |
 | [635.2.106](635.2.106%20Directive%20portant%20sur%20l%27application%20de%20l%27article%2016%20let.%20b%20du%20tarif%20des%20droits%20d%27enregistrement.md) | Directive portant sur l'application de l'article 16 let. b du tarif des droits d'enregistrement |  | 2003-01-01 | 2003-01-01 |
 | [635.2.11](635.2.11%20Arr%C3%AAt%C3%A9%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28OISD%29.md) | Arrêté d’application de la loi du 4 mai 1934 sur les droits d’enregistrement | OISD | 1997-02-01 | 1997-02-01 |
