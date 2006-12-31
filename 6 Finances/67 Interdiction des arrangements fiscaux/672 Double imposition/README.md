@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,4 +16,5 @@
 | [672.913.610](672.913.610%20Ordonnance%20relative%20%C3%A0%20la%20convention%20germano-suisse%20de%20double%20imposition.md) | Ordonnance du 30 avril 2003 relative à la convention germano-suisse de double imposition |  | 2003-07-01 | 2005-01-01 ([RO 2005 19](https://fedlex.data.admin.ch/eli/oc/2005/7)) |
 | [672.916.31](672.916.31%20Ordonnance%20relative%20%C3%A0%20la%20convention%20conclue%20avec%20la%20R%C3%A9publique%20d%27Autriche%E2%80%A6%20%28Imposition%20des%20frontaliers%29.md) | Ordonnance du 18 décembre 1974 relative à la convention conclue entre la Confédération suisse et la République d'Autriche en vue d'éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune (Imposition des frontaliers) |  | 1975-01-01 | 1975-01-01 ([RO 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.933.61](672.933.61%20Ordonnance%20concernant%20la%20convention%20de%20double%20imposition%20am%C3%A9ricano-suisse.md) | Ordonnance du 15 juin 1998 concernant la convention de double imposition américano-suisse du 2 octobre 1996 |  | 1998-02-01 | 2005-01-01 ([RO 2005 23](https://fedlex.data.admin.ch/eli/oc/2005/8)) |
+| [672.934.51](672.934.51%20Ordonnance%20relative%20%C3%A0%20la%20convention%20de%20double%20imposition%20conclue%20avec%20la%20Finlande.md) | Ordonnance du 23 août 2006 relative à la convention de double imposition conclue entre la Suisse et la Finlande |  | 2007-01-01 | 2007-01-01 ([RO 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
 | [672.959.81](672.959.81%20Ordonnance%20relative%20%C3%A0%20la%20convention%20de%20double%20imposition%20conclue%20avec%20la%20Norv%C3%A8ge.md) | Ordonnance du 19 octobre 2005 relative à la convention de double imposition conclue entre la Suisse et la Norvège |  | 2006-01-01 | 2006-01-01 ([RO 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
