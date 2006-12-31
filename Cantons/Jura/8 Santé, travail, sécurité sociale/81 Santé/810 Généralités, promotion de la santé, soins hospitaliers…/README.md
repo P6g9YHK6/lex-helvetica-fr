@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [810.01](810.01%20Loi%20sanitaire.md) | Loi sanitaire |  | 2005-03-01 | 2005-03-01 |
+| [810.01](810.01%20Loi%20sanitaire.md) | Loi sanitaire |  | 2005-03-01 | 2007-01-01 |
 | [810.011](810.011%20Arr%C3%AAt%C3%A9%20d%27approbation%20du%20plan%20sanitaire.md) | Arrêté d'approbation du plan sanitaire |  | 1998-12-09 | 1998-12-09 |
 | [810.016](810.016%20Arr%C3%AAt%C3%A9%20portant%20constitution%20du%20fonds%20de%20promotion%20de%20la%20sant%C3%A9.md) | Arrêté portant constitution du fonds de promotion de la santé |  | 1993-10-12 | 1993-10-12 |
 | [810.019.1](810.019.1%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20Fondation%20suisse%20pour%20la%20promotion%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à la Fondation suisse pour la promotion de la santé |  | 1989-11-23 | 1989-11-23 |
@@ -24,7 +24,7 @@
 | [810.23](810.23%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20de%20pathologie%20de%20I%E2%80%99H%C3%B4pital%20r%C3%A9gional%20de%20Del%C3%A9mont.md) | Arrêté concernant le service de pathologie de I’Hôpital régional de Delémont |  | 1979-01-01 | 1979-01-01 |
 | [810.31](810.31%20Ordonnance%20concernant%20la%20Fondation%20pour%20l%27Aide%20et%20les%20Soins%20%C3%A0%20domicile.md) | Ordonnance concernant la Fondation pour l'Aide et les Soins à domicile |  | 2005-01-01 | 2005-01-01 |
 | [810.41](810.41%20D%C3%A9cret%20relatif%20%C3%A0%20l%27organisation%20g%C3%A9rontologique%20cantonale.md) | Décret relatif à l'organisation gérontologique cantonale |  | 1995-01-01 | 1995-01-01 |
-| [810.420](810.420%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20R%C3%A9sidence%20les%20Cerisiers%20%C3%A0%20Miserez-Charmoille.md) | Ordonnance concernant le statut du personnel de la Résidence les Cerisiers à Miserez-Charmoille |  | 2006-01-01 | 2006-01-01 |
+| [810.420](810.420%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20R%C3%A9sidence%20les%20Cerisiers%20%C3%A0%20Miserez-Charmoille.md) | Ordonnance concernant le statut du personnel de la Résidence les Cerisiers à Miserez-Charmoille |  | 2006-01-01 | 2007-01-01 |
 | [810.511.1](810.511.1%20Ordonnance%20concernant%20les%20unit%C3%A9s%20de%20soins%20psychiatriques.md) | Ordonnance concernant les unités de soins psychiatriques |  | 2006-01-01 | 2006-01-01 |
 | [810.511.2](810.511.2%20Ordonnance%20sur%20le%20placement%20familial%20de%20patients%20des%20%C3%A9tablissements%20psychiatriques%20cantonaux.md) | Ordonnance sur le placement familial de patients des établissements psychiatriques cantonaux |  | 1981-01-01 | 1981-01-01 |
 | [810.512](810.512%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20et%20l%27organisation%20de%20l%27Unit%C3%A9%20d%27accueil%20psycho%C3%A9ducative%20de%20Saint-Ursanne.md) | Arrêté fixant le statut et l'organisation de l'Unité d'accueil psychoéducative de Saint-Ursanne |  | 1998-01-01 | 1998-01-01 |
