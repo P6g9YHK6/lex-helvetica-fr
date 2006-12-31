@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [32.1](32.1%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20%28CPP%29.md) | Code de procédure pénale | CPP | 2006-01-01 | 2006-01-01 |
+| [32.1](32.1%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20%28CPP%29.md) | Code de procédure pénale | CPP | 2006-01-01 | 2007-01-01 |
 | [32.12](32.12%20R%C3%A8glement%20sur%20l%27information%20du%20public%20en%20mati%C3%A8re%20p%C3%A9nale.md) | Règlement sur l'information du public en matière pénale |  | 2001-07-01 | 2001-07-01 |
 | [32.15](32.15%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20officiers%20de%20la%20Police%20cantonale%20charg%C3%A9s%20d%27exercer%20les%20fonctions%20d%27officiers%E2%80%A6.md) | Arrêté désignant les officiers de la Police cantonale chargés d'exercer les fonctions d'officiers de police judiciaire |  | 1998-12-01 | 1998-12-01 |
 | [32.16](32.16%20Tarif%20des%20indemnit%C3%A9s%20de%20partie%20en%20mati%C3%A8re%20p%C3%A9nale.md) | Tarif des indemnités de partie en matière pénale |  | 1998-12-01 | 1998-12-01 |
