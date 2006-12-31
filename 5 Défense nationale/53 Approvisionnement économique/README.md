@@ -17,5 +17,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531](531%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays%20%28Loi%20sur%20l%27approvisionnement%20du%20pays%2C%20LAP%29.md) | Loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP) | LAP | 1983-09-01 | 2001-07-01 ([RO 2001 1439](https://fedlex.data.admin.ch/eli/oc/2001/205)) |
+| [531](531%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays%20%28Loi%20sur%20l%27approvisionnement%20du%20pays%2C%20LAP%29.md) | Loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP) | LAP | 1983-09-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [531.711](531.711%20Ordonnance%20sur%20l%27assurance%20f%C3%A9d%C3%A9rale%20des%20transports%20contre%20les%20risques%20de%20guerre%20%28OARG%29.md) | Ordonnance du 7 mai 1986 sur l'assurance fédérale des transports contre les risques de guerre (OARG) | OARG | 1986-06-01 | 2003-08-01 ([RO 2003 2167](https://fedlex.data.admin.ch/eli/oc/2003/318)) |

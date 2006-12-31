@@ -3,8 +3,8 @@ sr: "844"
 title: "Loi fédérale du 20 mars 1970 concernant l'amélioration du logement dans les régions de montagne"
 short: "LALM"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/fr"
-version_date: "2006-04-18"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1970-03-20"
 in_force_since: "1971-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Loi fédérale concernant l’amélioration du logement dans les régions de montagne
 
-du 20 mars 1970 (Etat le 18 avril 2006)
+du 20 mars 1970 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -198,7 +198,7 @@ L’aide financière promise ou déjà allouée en vertu de la présente loi ne 
 [^art_13-1]: Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979 (RO 1979 149 151; FF 1977 III 73).
 [^art_13-2]: Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979 (RO 1979 149 151; FF 1977 III 73).
 [^art_13-3]: RS 210
-[^art_13-4]: RS 173.110
+[^art_13-4]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
 [^art_13-5]: Introduit par le ch. I de la LF du 9 mars 1978 (RO 1979 149; FF 1977 III 73). Nouvelle teneur selon le ch. 23 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances, en vigueur depuis le 1er janv. 1994 (RS 173.51).
 
 ### Prescription
@@ -259,16 +259,11 @@ Lorsque plusieurs droits de gage selon l’art. 15, al. 1 à 4, sont invoqués e
 
 [^art_18-1]: Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
 
-### Voies de recours
-
-#### Art. 18*a*[^art_18a-1] <a id="art-18a"></a>
-
-Les décisions de l’Office fédéral du logement peuvent être déférées à la commission de recours DFE[^art_18a-2]; les décisions de cette dernière sont définitives, dans la mesure où le recours de droit administratif devant le Tribunal fédéral n’est pas ouvert.
-
-[^art_18a-1]: Introduit par le ch. 42 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-[^art_18a-2]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
-
 ## V. Financement
+
+### Art. 18*a*[^art_18a-1] <a id="art-18a"></a>
+
+[^art_18a-1]: Introduit par le ch. 42 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par le ch. 118 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 ## VI. Dispositions transitoires et finales
 
