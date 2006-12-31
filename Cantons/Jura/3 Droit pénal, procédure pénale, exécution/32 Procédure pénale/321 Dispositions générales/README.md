@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [321.1](321.1%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%28LiCPP%29.md) | Code de procédure pénale de la République et Canton du Jura | LiCPP | 2003-04-01 | 2006-07-01 |
+| [321.1](321.1%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%28LiCPP%29.md) | Code de procédure pénale de la République et Canton du Jura | LiCPP | 2003-04-01 | 2007-01-01 |

@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [871.11](871.11%20D%C3%A9cret%20concernant%20la%20police%20du%20feu.md) | Décret concernant la police du feu |  | 1995-01-01 | 1995-01-01 |
+| [871.11](871.11%20D%C3%A9cret%20concernant%20la%20police%20du%20feu.md) | Décret concernant la police du feu |  | 1995-01-01 | 2007-01-01 |
 | [871.111](871.111%20Ordonnance%20concernant%20la%20police%20du%20feu.md) | Ordonnance concernant la police du feu |  | 2001-01-01 | 2001-01-01 |
 | [871.116](871.116%20Ordonnance%20sur%20la%20r%C3%A9tribution%20des%20inspecteurs%20du%20feu.md) | Ordonnance sur la rétribution des inspecteurs du feu |  | 1994-01-01 | 1994-01-01 |
 | [871.51](871.51%20Ordonnance%20concernant%20le%20ramonage.md) | Ordonnance concernant le ramonage |  | 2002-01-01 | 2002-01-01 |
