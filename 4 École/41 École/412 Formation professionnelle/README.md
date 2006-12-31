@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [412.101.220.09](412.101.220.09%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20gestionnaire%20en%20intendance.md) | Ordonnance du SEFRI du 20 décembre 2004 sur la formation professionnelle initiale de gestionnaire en intendance |  | 2005-01-01 | 2005-01-01 ([RO 2005 1097](https://fedlex.data.admin.ch/eli/oc/2005/144)) |
 | [412.101.220.10](412.101.220.10%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27informaticienne-informaticien.md) | Ordonnance du SEFRI du 13 décembre 2004 sur la formation professionnelle initiale d'informaticienne/informaticien |  | 2005-01-01 | 2005-01-01 ([RO 2005 1589](https://fedlex.data.admin.ch/eli/oc/2005/242)) |
 | [412.101.220.11](412.101.220.11%20Ordonnance%20de%20l%27OFFT%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance de l'OFFT du 30 mars 2005 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de maroquinier et du programme d'enseignement professionnel correspondant |  | 2006-01-01 | 2006-01-01 ([RO 2005 2249](https://fedlex.data.admin.ch/eli/oc/2005/381)) |
+| [412.101.220.12](412.101.220.12%20Ordonnance%20de%20l%27OFFT%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance de l'OFFT du 30 mars 2005 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage d'agent technique de la chaussure et du programme d'enseignement professionnel correspondant |  | 2007-01-01 | 2007-01-01 ([RO 2005 2251](https://fedlex.data.admin.ch/eli/oc/2005/382)) |
 | [412.101.220.14](412.101.220.14%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20socio-%C3%A9ducative-assistant%E2%80%A6.md) | Ordonnance du SEFRI du 16 juin 2005 sur la formation professionnelle initiale d'assistante socio-éducative/assistant socio-éducatif |  | 2005-07-01 | 2005-07-01 ([RO 2005 2913](https://fedlex.data.admin.ch/eli/oc/2005/476)) |
 | [412.101.220.15](412.101.220.15%20Ordonnance%20de%20l%27OFFT%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20podologie-assistant%E2%80%A6.md) | Ordonnance de l'OFFT du 13 mai 2005 sur la formation professionnelle initiale d'assistante en podologie/assistant en podologie |  | 2005-06-01 | 2005-06-01 ([RO 2005 2915](https://fedlex.data.admin.ch/eli/oc/2005/477)) |
 | [412.101.220.16](412.101.220.16%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6.md) | Ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossière-tôlière/carrossier-tôlier |  | 2006-01-01 | 2006-01-01 ([RO 2005 3351](https://fedlex.data.admin.ch/eli/oc/2005/487)) |
