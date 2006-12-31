@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [635.2.1](635.2.1%20Loi%20sur%20l%27imp%C3%B4t%20sur%20les%20successions%20et%20les%20donations%20%28LISD%29.md) | Loi sur l'impôt sur les successions et les donations | LISD | 2003-01-01 | 2003-01-01 |
+| [635.2.1](635.2.1%20Loi%20sur%20l%27imp%C3%B4t%20sur%20les%20successions%20et%20les%20donations%20%28LISD%29.md) | Loi sur l'impôt sur les successions et les donations | LISD | 2003-01-01 | 2007-01-01 |
 | [635.2.10](635.2.10%20Tarif%20des%20droits%20d%27enregistrement.md) | Tarif des droits d'enregistrement |  | 2003-01-01 | 2003-01-01 |
 | [635.2.106](635.2.106%20Directive%20portant%20sur%20l%27application%20de%20l%27article%2016%20let.%20b%20du%20tarif%20des%20droits%20d%27enregistrement.md) | Directive portant sur l'application de l'article 16 let. b du tarif des droits d'enregistrement |  | 2003-01-01 | 2003-01-01 |
 | [635.2.11](635.2.11%20Ordonnance%20sur%20l%27imp%C3%B4t%20sur%20les%20successions%20et%20les%20donations%20%28OISD%29.md) | Ordonnance sur l'impôt sur les successions et les donations | OISD | 1997-02-01 | 1997-02-01 |
