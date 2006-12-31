@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -25,4 +25,5 @@
 | [417.235](417.235%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20de%20l%27Ecole%20suisse%20de%20tourisme%20%28EST%29.md) | Règlement fixant le statut du corps enseignant de l'Ecole suisse de tourisme (EST) |  | 1993-01-01 | 1993-01-01 |
 | [417.4](417.4%20Loi%20sur%20la%20formation%20continue%20des%20adultes%20%28LFCA%29.md) | Loi sur la formation continue des adultes | LFCA | 2001-07-01 | 2001-07-01 |
 | [417.401](417.401%20R%C3%A8glement%20sur%20les%20reconnaissances%20et%20soutiens%20en%20mati%C3%A8re%20de%20formation%20continue%20des%20adultes.md) | Règlement sur les reconnaissances et soutiens en matière de formation continue des adultes |  | 2002-10-25 | 2002-10-25 |
+| [417.403](417.403%20R%C3%A8glement%20concernant%20la%20reconnaissance%20institutionnelle%20des%20acquis%20informels%20%28RRI%29.md) | Règlement concernant la reconnaissance institutionnelle des acquis informels | RRI | 2007-01-01 | 2007-01-01 |
 | [417.405](417.405%20R%C3%A8glement%20concernant%20l%27octroi%20d%27aides%20financi%C3%A8res%20dans%20le%20cadre%20du%20processus%20de%20validation%E2%80%A6.md) | Règlement concernant l'octroi d'aides financières dans le cadre du processus de validation des acquis |  | 2007-01-01 | 2007-01-01 |
