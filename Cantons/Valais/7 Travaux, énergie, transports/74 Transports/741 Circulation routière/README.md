@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [741.1](741.1%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LALCR%29.md) | Loi d'application de la législation fédérale sur la circulation routière | LALCR | 1996-05-01 | 1996-05-01 |
+| [741.1](741.1%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LALCR%29.md) | Loi d'application de la législation fédérale sur la circulation routière | LALCR | 1996-05-01 | 2007-01-01 |
 | [741.100](741.100%20R%C3%A8glement%20concernant%20la%20signalisation%20routi%C3%A8re%20et%20la%20publicit%C3%A9%20sur%20les%20routes%20%28RCCSR%29.md) | Règlement concernant la signalisation routière et la publicité sur les routes | RCCSR | 1999-02-08 | 1999-02-08 |
 | [741.102](741.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20d%C3%A9p%C3%B4t%20des%20plaques%20de%20contr%C3%B4le%20des%20v%C3%A9hicules%20%C3%A0%20moteur.md) | Arrêté concernant le dépôt des plaques de contrôle des véhicules à moteur |  | 1997-07-01 | 1997-07-01 |
 | [741.104](741.104%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20et%20des%20frais%20en%20mati%C3%A8re%20d%27admission%20des%20personnes%E2%80%A6%20%28RTarOAC%29.md) | Règlement fixant le tarif des émoluments et des frais en matière d'admission des personnes et des véhicules à la circulation routière | RTarOAC | 2003-04-01 | 2003-07-01 |
