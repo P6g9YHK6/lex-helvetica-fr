@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [B 3 05.03](B%203%2005.03%20R%C3%A8glement%20relatif%20aux%20documents%20d%27identit%C3%A9%20%28RDId%29.md) | Règlement relatif aux documents d'identité | RDId | 2003-01-01 | 2003-01-01 |
+| [B 3 05.03](B%203%2005.03%20R%C3%A8glement%20relatif%20aux%20documents%20d%27identit%C3%A9%20%28RDId%29.md) | Règlement relatif aux documents d'identité | RDId | 2003-01-01 | 2007-01-01 |
 | [B 3 10.07](B%203%2010.07%20R%C3%A8glement%20concernant%20la%20d%C3%A9livrance%20des%20cartes%20frontali%C3%A8res.md) | Règlement concernant la délivrance des cartes frontalières |  | 1959-04-01 | 1959-04-01 |
 | [B 3 15.04](B%203%2015.04%20R%C3%A8glement%20relatif%20%C3%A0%20la%20l%C3%A9galisation%20des%20signatures%20%28RLS%29.md) | Règlement relatif à la légalisation des signatures | RLS | 1994-01-01 | 1994-01-01 |
 | [B 3 20.03](B%203%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20signature%20des%20actes%20authentiques%20et%20autres%20actes%20concernant%20le%20domaine%E2%80%A6%20%28RSAA%29.md) | Règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier | RSAA | 1994-01-01 | 2006-02-28 |
