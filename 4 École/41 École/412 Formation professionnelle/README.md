@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -34,7 +34,6 @@
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
-| [412.104.7](412.104.7%20Ordonnance%20concernant%20l%27Institut%20suisse%20de%20p%C3%A9dagogie%20pour%20la%20formation%20professionnelle.md) | Ordonnance du 7 septembre 1983 concernant l'Institut suisse de pédagogie pour la formation professionnelle |  | 1983-10-01 | 2006-08-01 ([RO 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
 | [412.106.1](412.106.1%20Ordonnance%20sur%20l%27Institut%20f%C3%A9d%C3%A9ral%20des%20hautes%20%C3%A9tudes%20en%20formation%E2%80%A6%20%28Ordonnance%20sur%20l%27IFFP%29.md) | Ordonnance du 14 septembre 2005 sur l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur l'IFFP) |  | 2005-09-30 | 2006-10-01 ([RO 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
 | [412.106.12](412.106.12%20R%C3%A8glement%20du%20conseil%20de%20l%27institut%20concernant%20les%20offres%20de%20formation%E2%80%A6%20%28R%C3%A8glement%20des%20%C3%A9tudes%20%C3%A0%20l%27IFFP%29.md) | Règlement du conseil de l'institut du 22 septembre 2006 concernant les offres de formation, les diplômes et le régime disciplinaire à l'Institut fédéral des hautes études en formation professionnelle (Règlement des études à l'IFFP) |  | 2006-10-01 | 2006-10-01 ([RO 2006 4261](https://fedlex.data.admin.ch/eli/oc/2006/649)) |
 | [412.109.3](412.109.3%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20dans%20le%20domaine%20du%20Secr%C3%A9tariat%20d%27%C3%89tat%20%C3%A0%20la%20formation%E2%80%A6.md) | Ordonnance du 16 juin 2006 sur les émoluments perçus dans le domaine du Secrétariat d'État à la formation, à la recherche et à l'innovation (Ordonnance sur les émoluments du SEFRI, OEmol-SEFRI) | OEmol-SEFRI | 2006-08-01 | 2006-08-01 ([RO 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
