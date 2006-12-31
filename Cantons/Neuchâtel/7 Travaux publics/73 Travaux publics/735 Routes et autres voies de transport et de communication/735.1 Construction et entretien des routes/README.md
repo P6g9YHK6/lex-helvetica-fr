@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [735.10](735.10%20Loi%20sur%20les%20routes%20et%20voies%20publiques%20%28LRVP%29.md) | Loi sur les routes et voies publiques | LRVP | 2005-05-31 | 2005-05-31 |
+| [735.10](735.10%20Loi%20sur%20les%20routes%20et%20voies%20publiques%20%28LRVP%29.md) | Loi sur les routes et voies publiques | LRVP | 2005-05-31 | 2007-01-01 |
 | [735.103](735.103%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20les%20crit%C3%A8res%20de%20subventionnement%20par%20le%20fonds%20des%20routes%20communales.md) | Arrêté déterminant les critères de subventionnement par le fonds des routes communales |  | 1988-12-21 | 2006-05-24 |
 | [735.105.1](735.105.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20plantations%20d%27arbres%20sur%20les%20bords%20des%20routes%20cantonales.md) | Arrêté concernant les plantations d'arbres sur les bords des routes cantonales |  | 1900-10-24 | 2006-05-24 |
 | [735.15](735.15%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LRNRP%29.md) | Loi d'introduction de la loi fédérale sur les routes nationales | LRNRP | 1969-01-28 | 1969-01-28 |
