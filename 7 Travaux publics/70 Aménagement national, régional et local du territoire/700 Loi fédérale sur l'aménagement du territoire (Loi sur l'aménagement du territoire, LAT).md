@@ -3,21 +3,21 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20030601/fr"
-version_date: "2003-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
 source_format: "doc"
 ---
 
-¶[^preface-1]
+[^preface-1]¶
 
 # Loi fédérale sur l’aménagement du territoire
 
 (Loi sur l’aménagement du territoire, LAT)[^preface-2]
 
-du 22 juin 1979 (Etat le 13 mai 2003)
+du 22 juin 1979 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,7 +25,7 @@ vu les art. 22quater et 34sexies de la constitution fédérale[^preamble-1];[^pr
 
 arrête:
 
-[^preface-1]: RO 1979 1573
+[^preface-1]: ¶ RO 1979 1573
 [^preface-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059).
 [^preamble-1]: [RS 1 3; RO 1969 1265, 1972 1509]. Aux dispositions mentionnées correspondent actuellement les art. 41, 75, 108 et 147 de la cst. du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059).
@@ -376,35 +376,35 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>2</sup> Une zone réservée ne peut être prévue que pour cinq ans au plus; le droit cantonal peut prolonger ce délai.
 
-## Titre 3 Contributions fédérales
+### Titre 3 Contributions fédérales
 
-### Art. 28[^art_28-1] <a id="art-28"></a>
+#### Art. 28[^art_28-1] <a id="art-28"></a>
 
 [^art_28-1]: Abrogé par le ch. I de la LF du 13 déc. 2002 (RO 2003 1021; FF 2002 6482).
 
-### Art. 29 Contribution aux indemnisations pour des mesures de protection <a id="art-29"></a>
+#### Art. 29 Contribution aux indemnisations pour des mesures de protection <a id="art-29"></a>
 
 La Confédération peut contribuer au versement d’indemnités résultant de mesures de protection au sens de l’art. 17, lorsque ces mesures de protection présentent une importance particulière.
 
-### Art. 30 Condition à l’octroi d’autres subventions <a id="art-30"></a>
+#### Art. 30 Condition à l’octroi d’autres subventions <a id="art-30"></a>
 
 Lorsqu’en vertu d’autres lois fédérales, la Confédération alloue des subventions en faveur de mesures qui ont des effets sur l’organisation du territoire, elle exige que celles-ci soient conformes aux plans directeurs approuvés par le Conseil fédéral.
 
-## Titre 4 Organisation
+### Titre 4 Organisation
 
-### Art. 31 Services cantonaux <a id="art-31"></a>
+#### Art. 31 Services cantonaux <a id="art-31"></a>
 
 Les cantons désignent un service chargé de l’aménagement du territoire.
 
-### Art. 32 Service fédéral de l’aménagement du territoire <a id="art-32"></a>
+#### Art. 32 Service fédéral de l’aménagement du territoire <a id="art-32"></a>
 
 Le service compétent de la Confédération est l’Office fédéral du développement territorial[^art_32service-1].
 
 [^art_32service-1]: Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
 
-## Titre 5 Protection juridique
+### Titre 5 Protection juridique
 
-### Art. 33 Droit cantonal <a id="art-33"></a>
+#### Art. 33 Droit cantonal <a id="art-33"></a>
 
 <sup>1</sup> Les plans d’affectation sont mis à l’enquête publique.
 
@@ -412,22 +412,21 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>3</sup> Il prévoit
 
-- a. Que la qualité pour recourir est reconnue au moins dans les mêmes limites qu’en matière de recours de droit administratif devant le Tribunal fédéral;
+- a. [^art_33droit-1] que la qualité pour recourir est reconnue au moins dans les mêmes limites que pour le recours en matière de droit public devant le Tribunal fédéral;
 - b. Qu’une autorité de recours au moins ait un libre pouvoir d’examen.
 
-<sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^art_33droit-1]
+<sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^art_33droit-2]
 
-[^art_33droit-1]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
+[^art_33droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_33droit-2]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
 
-### Art. 34 Droit fédéral <a id="art-34"></a>
+#### Art. 34[^art_34droit-1] Droit fédéral <a id="art-34"></a>
 
-<sup>1</sup> Le recours de droit administratif au Tribunal fédéral est recevable contre les décisions prises par l’autorité cantonale de dernière instance sur des indemnisations résultant de restrictions apportées au droit de propriété (art. 5), sur la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir et sur des demandes de dérogation en vertu des art. 24 à 24*d*.[^art_34droit-1]
+<sup>1</sup> Les recours devant les autorités fédérales sont régis par les dispositions générales de la procédure fédérale.
 
-<sup>2</sup> Les cantons ou les communes ont qualité pour recourir.
+<sup>2</sup> Les cantons et les communes ont qualité pour recourir contre les décisions prises par l’autorité cantonale de dernière instance sur des indemnisations résultant de restrictions apportées au droit de propriété (art. 5), sur la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir et sur des demandes de dérogation en vertu des art. 24 à 24*d*.
 
-<sup>3</sup> Les autres décisions prises par les autorités cantonales de dernière instance sont définitives; le recours de droit public au Tribunal fédéral est réservé.
-
-[^art_34droit-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 ### Titre 6 Dispositions finales
 

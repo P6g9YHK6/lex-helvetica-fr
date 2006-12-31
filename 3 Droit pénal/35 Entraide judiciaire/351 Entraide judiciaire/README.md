@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [351.1](351.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27entraide%20internationale%20en%20mati%C3%A8re%20p%C3%A9nale%20%28Loi%20sur%20l%27entraide%20p%C3%A9nale%E2%80%A6.md) | Loi fédérale du 20 mars 1981 sur l'entraide internationale en matière pénale (Loi sur l'entraide pénale internationale, EIMP) | EIMP | 1983-01-01 | 2004-10-01 ([RO 2004 4161](https://fedlex.data.admin.ch/eli/oc/2004/621)) |
 | [351.11](351.11%20Ordonnance%20sur%20l%27entraide%20internationale%20en%20mati%C3%A8re%20p%C3%A9nale%20%28Ordonnance%20sur%20l%27entraide%20p%C3%A9nale%E2%80%A6.md) | Ordonnance du 24 février 1982 sur l'entraide internationale en matière pénale (Ordonnance sur l'entraide pénale internationale, OEIMP) | OEIMP | 1983-01-01 | 2004-04-01 ([RO 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
-| [351.20](351.20%20Loi%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20la%20coop%C3%A9ration%20avec%20les%20tribunaux%20internationaux%20charg%C3%A9s%20de%20poursuivre%E2%80%A6.md) | Loi fédérale du 21 décembre 1995 relative à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire |  | 1995-12-22 | 2004-04-01 ([RO 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
+| [351.20](351.20%20Loi%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20la%20coop%C3%A9ration%20avec%20les%20tribunaux%20internationaux%20charg%C3%A9s%20de%20poursuivre%E2%80%A6.md) | Loi fédérale du 21 décembre 1995 relative à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire |  | 1995-12-22 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [351.201.11](351.201.11%20Ordonnance%20sur%20l%27extension%20du%20champ%20d%27application%20de%20l%27arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20avec%E2%80%A6.md) | Ordonnance du 12 février 2003 sur l'extension du champ d'application de l'arrêté fédéral relatif à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire au Tribunal spécial pour la Sierra Leone |  | 2003-03-01 | 2003-03-01 ([RO 2003 361](https://fedlex.data.admin.ch/eli/oc/2003/70)) |
 | [351.21](351.21%20Ordonnance%20concernant%20le%20Bureau%20central%20national%20Interpol%20Bern%20%28Ordonnance%20Interpol%29.md) | Ordonnance du 1<sup>er</sup> décembre 1986 concernant le Bureau central national Interpol Bern (Ordonnance Interpol) |  | 1987-01-01 | 2005-04-01 ([RO 2005 1351](https://fedlex.data.admin.ch/eli/oc/2005/207)) |
-| [351.6](351.6%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20coop%C3%A9ration%20avec%20la%20Cour%20p%C3%A9nale%20internationale%20%28LCPI%29.md) | Loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale internationale (LCPI) | LCPI | 2002-07-01 | 2004-04-01 ([RO 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
+| [351.6](351.6%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20coop%C3%A9ration%20avec%20la%20Cour%20p%C3%A9nale%20internationale%20%28LCPI%29.md) | Loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale internationale (LCPI) | LCPI | 2002-07-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [351.93](351.93%20Loi%20f%C3%A9d%C3%A9rale%20relative%20au%20trait%C3%A9%20conclu%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20sur%20l%27entraide%E2%80%A6%20%28LTEJUS%29.md) | Loi fédérale du 3 octobre 1975 relative au traité conclu avec les États-Unis d'Amérique sur l'entraide judiciaire en matière pénale | LTEJUS | 1977-01-23 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |

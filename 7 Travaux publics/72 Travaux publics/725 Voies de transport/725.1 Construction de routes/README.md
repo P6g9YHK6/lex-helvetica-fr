@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [725.11](725.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LRN%29.md) | Loi fédérale du 8 mars 1960 sur les routes nationales (LRN) | LRN | 1960-06-21 | 2000-01-01 ([RO 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
+| [725.11](725.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LRN%29.md) | Loi fédérale du 8 mars 1960 sur les routes nationales (LRN) | LRN | 1960-06-21 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [725.111](725.111%20Ordonnance%20sur%20les%20routes%20nationales%20%28ORN%29.md) | Ordonnance du 18 décembre 1995 sur les routes nationales (ORN) | ORN | 1996-01-01 | 2005-01-01 ([RO 2004 5051](https://fedlex.data.admin.ch/eli/oc/2004/777)) |
 | [725.113.11](725.113.11%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20sur%20le%20r%C3%A9seau%20des%20routes%20nationales.md) | Arrêté fédéral du 21 juin 1960 sur le réseau des routes nationales |  | 1960-06-21 | 2002-01-01 ([RO 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20l%27utilisation%20de%20l%27imp%C3%B4t%20sur%20les%20huiles%20min%C3%A9rales%20%C3%A0%20affectation%E2%80%A6%20%28LUMin%29.md) | Loi fédérale du 22 mars 1985 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien (LUMin) | LUMin | 1985-01-01 | 2007-01-01 ([RO 2004 4625](https://fedlex.data.admin.ch/eli/oc/2004/707)) |

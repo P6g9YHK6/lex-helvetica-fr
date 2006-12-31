@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [730.0](730.0%20Loi%20sur%20l%27%C3%A9nergie%20%28LEne%29.md) | Loi du 26 juin 1998 sur l'énergie (LEne) | LEne | 1999-01-01 | 2005-01-01 ([RO 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
+| [730.0](730.0%20Loi%20sur%20l%27%C3%A9nergie%20%28LEne%29.md) | Loi du 26 juin 1998 sur l'énergie (LEne) | LEne | 1999-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [730.01](730.01%20Ordonnance%20sur%20l%27%C3%A9nergie%20%28OEne%29.md) | Ordonnance du 7 décembre 1998 sur l'énergie (OEne) | OEne | 1999-01-01 | 2006-07-01 ([RO 2006 2411](https://fedlex.data.admin.ch/eli/oc/2006/374)) |
 | [730.010.1](730.010.1%20Ordonnance%20du%20DETEC%20sur%20l%27attestation%20du%20type%20de%20production%20et%20de%20l%27origine%20de%20l%27%C3%A9lectricit%C3%A9%20%28OAOr%29.md) | Ordonnance du DETEC du 24 novembre 2006 sur l'attestation du type de production et de l'origine de l'électricité (OAOr) | OAOr | 2006-12-20 | 2006-12-20 ([RO 2006 5361](https://fedlex.data.admin.ch/eli/oc/2006/816)) |
 | [730.011.1](730.011.1%20Ordonnance%20du%20DETEC%20sur%20les%20donn%C3%A9es%20figurant%20sur%20l%27%C3%A9tiquette%20Energie%20des%20automobiles%20neuves%20%28OEEA%29.md) | Ordonnance du DETEC du 8 septembre 2004 sur les données figurant sur l'étiquette Energie des automobiles neuves (OEEA) | OEEA | 2004-10-01 | 2006-07-01 ([RO 2006 2435](https://fedlex.data.admin.ch/eli/oc/2006/375)) |
