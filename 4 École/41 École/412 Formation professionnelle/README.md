@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -33,6 +33,7 @@
 | [412.101.220.27](412.101.220.27%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27employ%C3%A9e-employ%C3%A9%20en%20intendance%20avec%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 20 décembre 2005 sur la formation professionnelle initiale d'employée/employé en intendance avec attestation fédérale de formation professionnelle |  | 2006-01-01 | 2006-01-01 ([RO 2006 583](https://fedlex.data.admin.ch/eli/oc/2006/80)) |
 | [412.101.220.29](412.101.220.29%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20flexographe%20avec%20certificat%E2%80%A6%20%28CFC%29%20%282006%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> novembre 2006 sur la formation professionnelle initiale de flexographe avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2006 4879](https://fedlex.data.admin.ch/eli/oc/2006/758)) |
 | [412.101.220.30](412.101.220.30%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20logisticienne-logisticien%20avec%E2%80%A6%20%28AFP%29%20%282006%29.md) | Ordonnance du SEFRI du 18 octobre 2006 sur la formation professionnelle initiale de logisticienne/logisticien avec attestation fédérale de formation professionnelle (AFP) |  | 2007-01-01 | 2007-01-01 ([RO 2006 5329](https://fedlex.data.admin.ch/eli/oc/2006/805)) |
+| [412.101.220.31](412.101.220.31%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20logisticienne-logisticien%20avec%E2%80%A6%20%28CFC%29%20%282006%29.md) | Ordonnance du SEFRI du 18 octobre 2006 sur la formation professionnelle initiale de logisticienne/logisticien avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2006 5331](https://fedlex.data.admin.ch/eli/oc/2006/806)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20%281998%29.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
