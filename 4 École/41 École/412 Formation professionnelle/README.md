@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
 
 ## Actes
 
@@ -41,6 +41,7 @@
 | [412.101.220.36](412.101.220.36%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20foresti%C3%A8re-b%C3%BBcheronne-forestier-b%C3%BBcheron%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale forestière-bûcheronne/forestier-bûcheron avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2006 5687](https://fedlex.data.admin.ch/eli/oc/2006/844)) |
 | [412.101.220.37](412.101.220.37%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agente%20d%E2%80%99exploitation-d%E2%80%99agent%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’agente d’exploitation/d’agent d’exploitation avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 215](https://fedlex.data.admin.ch/eli/oc/2007/40)) |
 | [412.101.220.38](412.101.220.38%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20technologue%20en%20textile%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale technologue en textile avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 273](https://fedlex.data.admin.ch/eli/oc/2007/53)) |
+| [412.101.220.39](412.101.220.39%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99esth%C3%A9ticienne-esth%C3%A9ticien%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’esthéticienne/esthéticien avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 353](https://fedlex.data.admin.ch/eli/oc/2007/68)) |
 | [412.101.220.40](412.101.220.40%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99assistante%20en%20pharmacie-assistant%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’assistante en pharmacie/assistant en pharmacie avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 275](https://fedlex.data.admin.ch/eli/oc/2007/54)) |
 | [412.101.220.41](412.101.220.41%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20constructrice%20m%C3%A9tallique-constructeur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale constructrice métallique/constructeur métallique avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 217](https://fedlex.data.admin.ch/eli/oc/2007/41)) |
 | [412.101.220.42](412.101.220.42%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20dessinatrice-constructrice%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale dessinatrice-constructrice sur métal/dessinateurconstructeur sur métal avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 219](https://fedlex.data.admin.ch/eli/oc/2007/42)) |
