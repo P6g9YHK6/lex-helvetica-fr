@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [862.51](862.51%20Ordonnance%20sur%20les%20foyers%20et%20les%20m%C3%A9nages%20priv%C3%A9s%20prenant%20en%20charge%E2%80%A6%20%28Ordonnance%20sur%20les%20foyers%2C%20OFoy%29.md) | Ordonnance sur les foyers et les ménages privés prenant en charge des personnes tributaires de soins | Ordonnance sur les foyers, OFoy | 2006-01-01 | 2006-01-01 |
+| [862.51](862.51%20Ordonnance%20sur%20les%20foyers%20et%20les%20m%C3%A9nages%20priv%C3%A9s%20prenant%20en%20charge%E2%80%A6%20%28Ordonnance%20sur%20les%20foyers%2C%20OFoy%29.md) | Ordonnance sur les foyers et les ménages privés prenant en charge des personnes tributaires de soins | Ordonnance sur les foyers, OFoy | 2006-01-01 | 2007-01-01 |
 | [862.61](862.61%20Ordonnance%20sur%20les%20institutions%20p%C3%A9dagogiques%E2%80%A6%20%28Ordonnance%20sur%20les%20institutions%20p%C3%A9dagogiques%2C%20OIPS%29.md) | Ordonnance sur les institutions pédagogiques et socio-pédagogiques cantonales de la Direction de la santé, des affaires sociales et de l’intégration | Ordonnance sur les institutions pédagogiques, OIPS | 2006-04-01 | 2006-04-01 |
 | [862.71](862.71%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20Convention%E2%80%A6%20%28CIIS%29.md) | Arrêté du Conseil-exécutif concernant l'adhésion du canton de Berne à la Convention intercantonale relative aux institutions sociales (CIIS) |  | 2006-01-01 | 2006-01-01 |
