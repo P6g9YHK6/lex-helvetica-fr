@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [172.056.11](172.056.11%20Ordonnance%20sur%20les%20march%C3%A9s%20publics%20%28OMP%29%20%281995%29.md) | Ordonnance du 11 décembre 1995 sur les marchés publics (OMP) | OMP | 1996-01-01 | 2007-01-01 ([RO 2006 5613](https://fedlex.data.admin.ch/eli/oc/2006/829)) |
 | [172.056.111](172.056.111%20Ordonnance%20du%20DETEC%20sur%20l%27exemption%20du%20droit%20des%20march%C3%A9s%20publics.md) | Ordonnance du DETEC du 18 juillet 2002 sur l'exemption du droit des marchés publics |  | 2002-09-01 | 2007-01-01 ([RO 2006 4777](https://fedlex.data.admin.ch/eli/oc/2006/728)) |
 | [172.056.12](172.056.12%20Ordonnance%20du%20DFE%20sur%20l%27adaptation%20des%20valeurs%20seuils%20des%20march%C3%A9s%20publics%20pour%20l%27ann%C3%A9e%202007%20%282006%29.md) | Ordonnance du DFE du 30 novembre 2006 sur l'adaptation des valeurs seuils des marchés publics pour l'année 2007 |  | 2007-01-01 | 2007-01-01 ([RO 2006 5611](https://fedlex.data.admin.ch/eli/oc/2006/828)) |
+| [172.056.15](172.056.15%20Ordonnance%20sur%20l%27organisation%20des%20march%C3%A9s%20publics%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28Org-OMP%29%20%282006%29.md) | Ordonnance du 22 novembre 2006 sur l'organisation des marchés publics de la Confédération (Org-OMP) | Org-OMP | 2007-01-01 | 2007-01-01 ([RO 2006 5613](https://fedlex.data.admin.ch/eli/oc/2006/829)) |
 | [172.058.41](172.058.41%20Ordonnance%20concernant%20l%27attribution%20de%20places%20de%20stationnement%20dans%20l%27administration%20f%C3%A9d%C3%A9rale.md) | Ordonnance du 20 mai 1992 concernant l'attribution de places de stationnement dans l'administration fédérale |  | 1992-09-01 | 2003-01-01 ([RO 2002 4149](https://fedlex.data.admin.ch/eli/oc/2002/667)) |
