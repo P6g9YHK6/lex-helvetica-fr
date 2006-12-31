@@ -2,8 +2,8 @@
 sr: "122"
 title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20060101/fr"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20070101/fr"
+version_date: "2007-01-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordonnance interdisant le groupe «Al-Qaïda» et les organisations apparentées[^preamble-1] 
 
-du 7 novembre 2001 (Etat le 13    décembre 2005)
+du 7 novembre 2001 (Etat le 1<sup>er</sup> janvier 2007)
 
 Le Conseil fédéral suisse,
 
@@ -33,22 +33,23 @@ arrête:
 
 ## Art. 2 Dispositions pénales <a id="art-2"></a>
 
-<sup>1</sup> Quiconque s’associe sur le territoire suisse à un groupe interdit au sens de l’art. 1, met à sa disposition des ressources humaines ou matérielles, organise des actions de propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière sera puni de l’emprisonnement ou de l’amende, sous réserve de dispositions pénales plus sévères.[^art_2-1]
+<sup>1</sup> Quiconque s’associe sur le territoire suisse à un groupe interdit au sens de l’art. 1, met à sa disposition des ressources humaines ou matérielles, organise des actions de propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, sous réserve de dispositions pénales plus sévères.[^art_2-1]
 
-<sup>2</sup> Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal[^art_2-2] est applicable.
+<sup>2</sup> Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’art. 7, al. 4 et 5, du code pénal[^art_2-2] est applicable.[^art_2-3]
 
-[^art_2-1]: RO 2002 376 
+[^art_2-1]: Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459). 
 [^art_2-2]: RS 311.0 
+[^art_2-3]: Nouvelle teneur de la phrase selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459). 
 
 ## Art. 3 Confiscation de valeurs patrimoniales <a id="art-3"></a>
 
-Les dispositions générales du code pénal[^art_3-1], en particulier l’art. 59, ch. 3 et 4, sont applicables.
+Les dispositions générales du code pénal[^art_3-1], en particulier l’art. 59, ch. 3 et 4, sont applicables. Sécurité de la Confédération
 
 [^art_3-1]: RS 311.0 
 
 ## Art. 4 Communication des décisions <a id="art-4"></a>
 
-Les autorités compétentes communiquent au Ministère public de la Confédération et à l’Office fédéral de la police, en expédition intégrale, sans retard ni frais, tous les jugements, prononcés administratifs et ordonnances de non-lieu. Sécurité de la Confédération
+Les autorités compétentes communiquent au Ministère public de la Confédération et à l’Office fédéral de la police, en expédition intégrale, sans retard ni frais, tous les jugements, prononcés administratifs et ordonnances de non-lieu.
 
 ## Art. 5 Entrée en vigueur et durée de validité <a id="art-5"></a>
 

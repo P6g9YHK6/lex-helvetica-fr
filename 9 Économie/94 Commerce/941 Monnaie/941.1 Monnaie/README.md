@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.10](941.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27unit%C3%A9%20mon%C3%A9taire%20et%20les%20moyens%20de%20paiement%20%28LUMMP%29.md) | Loi fédérale du 22 décembre 1999 sur l'unité monétaire et les moyens de paiement (LUMMP) | LUMMP | 2000-05-01 | 2000-05-01 ([RO 2000 1144](https://fedlex.data.admin.ch/eli/oc/2000/186)) |
+| [941.10](941.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27unit%C3%A9%20mon%C3%A9taire%20et%20les%20moyens%20de%20paiement%20%28LUMMP%29.md) | Loi fédérale du 22 décembre 1999 sur l'unité monétaire et les moyens de paiement (LUMMP) | LUMMP | 2000-05-01 | 2007-01-01 ([RO 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
 | [941.101](941.101%20Ordonnance%20sur%20la%20monnaie%20%28O%20sur%20la%20monnaie%29.md) | Ordonnance du 12 avril 2000 sur la monnaie (O sur la monnaie) |  | 2000-05-01 | 2007-01-01 ([RO 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
 | [941.102](941.102%20Ordonnance%20concernant%20l%27affectation%20des%20b%C3%A9n%C3%A9fices%20de%20la%20frappe%E2%80%A6%20%28Ordonnance%20sur%20les%20b%C3%A9n%C3%A9fices%20de%20frappe%29.md) | Ordonnance du 16 mars 2001 concernant l'affectation des bénéfices de la frappe de produits numismatiques de «swissmint» (Ordonnance sur les bénéfices de frappe) |  | 2001-04-01 | 2001-04-01 ([RO 2001 1026](https://fedlex.data.admin.ch/eli/oc/2001/149)) |
 | [941.103.1](941.103.1%20Tarif%20pour%20les%20monnaies%20mises%20hors%20cours.md) | Tarif du 7 avril 2006 pour les monnaies mises hors cours |  | 2007-01-01 | 2007-01-01 ([RO 2006 1797](https://fedlex.data.admin.ch/eli/oc/2006/282)) |
