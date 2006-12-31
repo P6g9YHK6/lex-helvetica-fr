@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [142.1](142.1%20Loi%20sur%20le%20calcul%20de%20la%20capacit%C3%A9%20financi%C3%A8re%20et%20la%20classification%20des%20communes%20%28LPFI%29.md) | Loi sur le calcul de la capacité financière et la classification des communes | LPFI | 2003-01-01 | 2003-01-01 |
-| [142.11](142.11%20Ordonnance%20relative%20%C3%A0%20la%20classification%20des%20communes%20pour%20les%20ann%C3%A9es%202005%20et%202006%20%28OPFI%202027%29.md) | Ordonnance relative à la classification des communes pour les années 2005 et 2006 | OPFI 2027 | 2006-01-01 | 2006-01-01 |
+| [142.11](142.11%20Ordonnance%20relative%20%C3%A0%20la%20classification%20des%20communes%20pour%20les%20ann%C3%A9es%202007%20et%202008%20%28OPFI%202027%29.md) | Ordonnance relative à la classification des communes pour les années 2007 et 2008 | OPFI 2027 | 2006-01-01 | 2007-01-01 |
