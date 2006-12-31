@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -15,4 +15,3 @@
 | [173.110.210.1](173.110.210.1%20Tarif%20des%20%C3%A9moluments%20judiciaires%20du%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Tarif du 31 mars 2006 des émoluments judiciaires du Tribunal fédéral |  | 2007-01-01 | 2007-01-01 ([RO 2006 5667](https://fedlex.data.admin.ch/eli/oc/2006/837)) |
 | [173.110.3](173.110.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20supputation%20des%20d%C3%A9lais%20comprenant%20un%20samedi.md) | Loi fédérale du 21 juin 1963 sur la supputation des délais comprenant un samedi |  | 1963-10-03 | 1963-10-03 ([RO 1963 815](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
 | [173.110.47](173.110.47%20Ordonnance%20concernant%20la%20notification%20des%20d%C3%A9cisions%20cantonales%20de%20derni%C3%A8re%20instance%20en%20mati%C3%A8re%E2%80%A6.md) | Ordonnance du 8 novembre 2006 concernant la notification des décisions cantonales de dernière instance en matière de droit public |  | 2007-01-01 | 2007-01-01 ([RO 2006 4655](https://fedlex.data.admin.ch/eli/oc/2006/706)) |
-| [173.118.2](173.118.2%20Ordonnance%20sur%20les%20%C3%A9moluments%20administratifs%20du%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Ordonnance du 24 août 1994 sur les émoluments administratifs du Tribunal fédéral |  | 1994-10-01 | 1999-10-01 ([RO 1999 3009](https://fedlex.data.admin.ch/eli/oc/1999/460)) |
