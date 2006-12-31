@@ -3,8 +3,8 @@ sr: "455"
 title: "Loi fédérale du 9 mars 1978 sur la protection des animaux (LPA)"
 short: "LPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20060502/fr"
-version_date: "2006-05-02"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1978-03-09"
 in_force_since: "1981-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LPA)
 
-du 9 mars 1978 (Etat le 2 mai 2006)
+du 9 mars 1978 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -35,7 +35,7 @@ arrête:
 
 <sup>2</sup> Elle s’applique aux vertébrés. Le Conseil fédéral détermine à quels invertébrés elle est applicable et dans quelle mesure.[^art_1but-1]
 
-<sup>3</sup> Sont réservées la loi fédérale du 10 juin 1925[^art_1but-2] sur la chasse et la protection des oiseaux, la loi fédérale du 1er juillet 1966[^art_1but-3] sur la protection de la nature et du paysage, la loi fédérale du 14 décembre 1973[^art_1but-4] sur la pêche, ainsi que la loi du 1er juillet 1966[^art_1but-5] sur les épizooties.
+<sup>3</sup> Sont réservées la loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux[^art_1but-2], la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage[^art_1but-3], la loi fédérale du 14 décembre 1973 sur la pêche[^art_1but-4], ainsi que la loi du 1er juillet 1966 sur les épizooties[^art_1but-5].
 
 [^art_1but-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 [^art_1but-2]: [RS 9 535; RO 1954 573 ch. 17, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907 art. 1, 2, 1981 497 art. 1. RO 1988 506 art. 27 ch. 1]. Actuellement «dans la loi du 20 juin 1986 sur la chasse» (RS 922.0).
@@ -53,7 +53,7 @@ arrête:
 
 ## Section 2 Détention d’animaux[^section_2détention_d_animaux-1]
 
-[^section_2détention_d_animaux-1]: Voir, à la fin du présent texte, la teneur de l'art. 6 al. 3 de la loi du 16 déc. 2005 sur la protection des animaux totalement révisée qui ne s’intègre pas correctement dans la systématique de la présente loi.
+[^section_2détention_d_animaux-1]: Voir, à la fin du présent texte, la teneur de l’art. 6 al. 3 de la loi du 16 déc. 2005 sur la protection des animaux totalement révisée qui ne s’intègre pas correctement dans la systématique de la présente loi.
 
 ### Art. 3 Dispositions communes <a id="art-3"></a>
 
@@ -87,9 +87,9 @@ arrête:
 
 Lorsqu’il est indiqué de prendre des mesures aux fins de protéger la vie et le bien-être des animaux, le Conseil fédéral peut subordonner l’exercice de la profession de gardien d’animaux à l’obtention d’un certificat de capacité et fixe les conditions attachées à la délivrance de ce certificat. Cette disposition ne s’applique pas à l’agriculture.
 
-Section 2*a*[^art_7profession-1] Elevage d’animaux et modifications obtenues par génie génétique
+## Section 2*a*[^section_2aelevage_d_animaux_et_modificat-1] Elevage d’animaux et modifications obtenues par génie génétique
 
-[^art_7profession-1]: Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en vigueur depuis le 2 mai 2006, à l'exception de l'art. 7*b*, pas encore en vigueur (RS 814.91; RO 2006 1425).
+[^section_2aelevage_d_animaux_et_modificat-1]: Introduite par le ch. 3 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, en vigueur depuis le 2 mai 2006, à l’exception de l’art. 7*b*, pas encore en vigueur (RS 814.91; RO 2006 1425).
 
 ### Art. 7*a* Elevage et production d’animaux <a id="art-7a"></a>
 
@@ -157,13 +157,13 @@ Par expérience sur animaux il faut entendre toute intervention au cours de laqu
 
 [^art_13limitation-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
-### Art. 13*a*[^art_13a-1] Régime de l’annonce et de l’autorisation <a id="art-13a"></a>
+### Art. 13*a*[^art_13ar-1] Régime de l’annonce et de l’autorisation <a id="art-13a"></a>
 
 <sup>1</sup> Quiconque a l’intention d’exécuter des expériences sur animaux doit en informer l’autorité cantonale.
 
 <sup>2</sup> Les expériences sur animaux visées à l’art. 13, al. 1, sont soumises à une autorisation dont la durée de validité est limitée.
 
-[^art_13a-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
+[^art_13ar-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
 ### Art. 14[^art_14autorisation-1] Autorisation <a id="art-14"></a>
 
@@ -227,7 +227,7 @@ Le Conseil fédéral désigne une commission de spécialistes qui conseille l’
 
 [^art_19commission-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
-### Art. 19*a*[^art_19a-1] Service de documentation et statistique <a id="art-19a"></a>
+### Art. 19*a*[^art_19aservice-1] Service de documentation et statistique <a id="art-19a"></a>
 
 <sup>1</sup> L’Office vétérinaire fédéral est doté d’un service de documentation pour les expériences sur animaux et les méthodes de substitution.
 
@@ -235,13 +235,13 @@ Le Conseil fédéral désigne une commission de spécialistes qui conseille l’
 
 <sup>3</sup> L’Office vétérinaire fédéral publie annuellement une statistique de toutes les expériences sur animaux. Y figurent les indications nécessaires pour apprécier l’application de la législation sur la protection des animaux.
 
-[^art_19a-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
+[^art_19aservice-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
-### Art. 19*b*[^art_19b-1] Reconnaissance internationale de méthodes alternatives <a id="art-19b"></a>
+### Art. 19*b*[^art_19breconnaissance-1] Reconnaissance internationale de méthodes alternatives <a id="art-19b"></a>
 
 La Confédération encourage et soutient la reconnaissance sur le plan international des tests qui permettent de renoncer à des expériences sur animaux ou de réduire le nombre des animaux de laboratoire utilisés et les contraintes qui leur sont imposées.
 
-[^art_19b-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
+[^art_19breconnaissance-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
 ## Section 7 Abattage d’animaux
 
@@ -303,24 +303,21 @@ Indépendamment de la peine dont est passible une personne, l’autorité peut i
 
 <sup>2</sup> Le produit de la mise en valeur de l’animal revient à son propriétaire, après déduction des frais de procédure.
 
-### Art. 26 Voies de droit <a id="art-26"></a>
+### Art. 26[^art_26-1] <a id="art-26"></a>
 
-<sup>1</sup> Les décisions de l’Office vétérinaire fédéral peuvent être déférées à la commission de recours DFE[^art_26voies-1].[^art_26voies-2]
+[^art_26-1]: Abrogé par le ch. 45 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
-<sup>2</sup> Pour le reste, les dispositions générales de la procédure fédérale sont applicables.
-
-[^art_26voies-1]: Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
-[^art_26voies-2]: Nouvelle teneur selon le ch. 19 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
-
-### Art. 26*a*[^art_26a-1] Droit de recours des autorités <a id="art-26a"></a>
+### Art. 26*a*[^art_26adroit-1] Droit de recours des autorités <a id="art-26a"></a>
 
 <sup>1</sup> L’Office vétérinaire fédéral est habilité à recourir contre les décisions des autorités cantonales autorisant des expériences sur animaux, en usant des voies de recours du droit cantonal et fédéral.
 
 <sup>2</sup> Les autorités cantonales notifient immédiatement leurs décisions à l’Office vétérinaire fédéral.
 
-[^art_26a-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
+[^art_26adroit-1]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
-## Section 11 Dispositions pénales
+## Section 11 Dispositions pénales[^section_11dispositions_pénales-1]
+
+[^section_11dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 
 ### Art. 27 Mauvais traitements envers les animaux <a id="art-27"></a>
 
@@ -338,7 +335,7 @@ sera puni de l’emprisonnement ou de l’amende.
 
 ### Art. 28 Infractions dans le commerce international <a id="art-28"></a>
 
-<sup>1</sup> Celui qui, ayant enfreint intentionnellement la convention du 3 mars 1973[^art_28infractions-1] sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction, aura importé, exporté, fait transiter des animaux ou des produits d’origine animale mentionnés aux annexes I à III de cette convention ou en aura pris possession, sera puni de l’emprisonnement ou de l’amende. Si l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de 20 000 francs au plus.
+<sup>1</sup> Celui qui, ayant enfreint intentionnellement la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^art_28infractions-1], aura importé, exporté, fait transiter des animaux ou des produits d’origine animale mentionnés aux annexes I à III de cette convention ou en aura pris possession, sera puni de l’emprisonnement ou de l’amende. Si l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de 20 000 francs au plus.
 
 <sup>2</sup> Celui qui, intentionnellement, aura contrevenu aux dispositions prises en vertu de l’art. 9, al. 1[^art_28infractions-2], de la présente loi concernant le commerce international d’animaux, sera puni des arrêts ou d’une amende de 20 000 francs au plus. La tentative et la complicité sont punissables.
 
@@ -364,9 +361,9 @@ sera puni des arrêts ou d’une amende de 20 000 francs au plus, à moins que l
 
 <sup>2</sup> Celui qui, intentionnellement ou par négligence, aura contrevenu d’une autre manière à la présente loi, à ses prescriptions d’exécution ou à une décision particulière qui lui aura été notifiée avec menace des sanctions pénales prévues par le présent article, sera puni de l’amende.
 
-[^art_29autres-1]: Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en vigueur depuis le 2 mai 2006 (RS 814.91; RO 2006 1425).
-[^art_29autres-2]: Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, pas encore en vigueur (RS 814.91; RO 2006 1425).
-[^art_29autres-3]: Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en vigueur depuis le 2 mai 2006 (RS 814.91; RO 2006 1425).
+[^art_29autres-1]: Introduite par le ch. 3 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, en vigueur depuis le 2 mai 2006 (RS 814.91; RO 2006 1425).
+[^art_29autres-2]: Introduite par le ch. 3 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, pas encore en vigueur (RS 814.91; RO 2006 1425).
+[^art_29autres-3]: Introduite par le ch. 3 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, en vigueur depuis le 2 mai 2006 (RS 814.91; RO 2006 1425).
 [^art_29autres-4]: RO 1981 1064
 
 ### Art. 30 Prescription <a id="art-30"></a>
@@ -385,7 +382,7 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 <sup>2</sup> L’Office vétérinaire fédéral poursuit et juge les infractions visées à l’art. 28, ainsi que celles commises lors de l’importation, du transit et de l’exportation. S’il y a simultanément infraction à la loi du 1<sup>er</sup> octobre 1925 sur les douanes[^art_32poursuite-2], l’enquête est menée par l’Administration des douanes qui décerne aussi le mandat de répression.[^art_32poursuite-3]
 
-<sup>2bis</sup> Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à la loi sur les douanes, à celle du 9 octobre 1992[^art_32poursuite-4] sur les denrées alimentaires, à celle du 1er juillet 1966[^art_32poursuite-5] sur les épizooties, à celle du 20 juin 1986[^art_32poursuite-6] sur la chasse ou à celle du 14 décembre 1973[^art_32poursuite-7] sur la pêche, poursuivie par la même autorité administrative de la Confédération, la peine encourue pour l’infraction la plus grave sera appliquée; cette peine pourra être augmentée de manière appropriée.[^art_32poursuite-8]
+<sup>2bis</sup> Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à la loi sur les douanes, à celle du 9 octobre 1992 sur les denrées alimentaires[^art_32poursuite-4], à celle du 1er juillet 1966 sur les épizooties[^art_32poursuite-5], à celle du 20 juin 1986 sur la chasse[^art_32poursuite-6] ou à celle du 14 décembre 1973 sur la pêche[^art_32poursuite-7], poursuivie par la même autorité administrative de la Confédération, la peine encourue pour l’infraction la plus grave sera appliquée; cette peine pourra être augmentée de manière appropriée.[^art_32poursuite-8]
 
 [^art_32poursuite-1]: RS 312.0
 [^art_32poursuite-2]: RS 631.0
@@ -422,7 +419,7 @@ Les autorités chargées de l’exécution de la présente loi ont accès aux lo
 
 Le Département fédéral de l’économie[^art_35haute-1] et l’Office vétérinaire fédéral exercent la haute surveillance de la Confédération sur l’exécution de la présente loi dans les cantons.
 
-[^art_35haute-1]: Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+[^art_35haute-1]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 ### Art. 36 Dispositions cantonales <a id="art-36"></a>
 

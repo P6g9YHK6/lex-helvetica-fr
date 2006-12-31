@@ -3,8 +3,8 @@ sr: "843"
 title: "Loi fédérale du 4 octobre 1974 encourageant la construction et l'accession à la propriété de logements (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20031001/fr"
-version_date: "2003-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCAP)[^preface-1]
 
-du 4 octobre 1974 (Etat le 2 septembre 2003)
+du 4 octobre 1974 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -48,9 +48,9 @@ arrête:
 
 <sup>4</sup> Seules s’appliquent aux foyers et maisons de retraite les dispositions de la loi qui visent à assurer les terrains nécessaires à la construction de logements et à permettre leur équipement, ainsi que celles qui concernent la recherche sur le marché du logement, la recherche en matière de construction et la rationalisation de la construction.
 
-## Première partie: Encouragement de la construction de logements en général
+## Partie 1 Encouragement de la construction de logements en général
 
-### Titre premier: Equipement et mise à disposition de terrains pour la construction de logements
+### Titre 1 Equipement et mise à disposition de terrains pour la construction de logements
 
 #### Art. 3 Relation avec l’aménagement du territoire et la protection de l’environnement <a id="art-3"></a>
 
@@ -58,9 +58,9 @@ La Confédération encourage l’équipement de terrains à bâtir dans le cadre
 
 [^art_3relation-1]: Nouvelle teneur de la 2e phrase selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
 
-#### Chapitre premier: Droit régissant l’équipement
+#### Chapitre 1 Droit régissant l’équipement
 
-##### Section I. Généralités
+##### Section 1 Généralités
 
 ###### Art. 4 Définition <a id="art-4"></a>
 
@@ -82,7 +82,7 @@ La Confédération encourage l’équipement de terrains à bâtir dans le cadre
 
 <sup>3</sup> Le Conseil fédéral édicte des dispositions-cadres sur les contributions exigibles, notamment en ce qui concerne leur montant et leur échéance. Il tient compte des cas de rigueur et des circonstances particulières.
 
-##### Section 2. Regroupement de terrains à bâtir et rectification de limites
+##### Section 2 Regroupement de terrains à bâtir et rectification de limites
 
 ###### Art. 7 Principe <a id="art-7"></a>
 
@@ -114,9 +114,9 @@ Si la dimension des parcelles et le tracé des limites rendent difficiles l’é
 
 <sup>2</sup> Il ne peut être perçu de droits de mutation ou de contributions semblables pour les regroupements de terrains à bâtir et les rectifications de limites selon les art. 8 à 10.
 
-#### Chapitre deuxième: Aide en matière d’équipement
+#### Chapitre 2 Aide en matière d’équipement
 
-##### Section I. Nature de l’aide
+##### Section 1 Nature de l’aide
 
 ###### Art. 12 <a id="art-12"></a>
 
@@ -124,7 +124,7 @@ La Confédération peut procurer aux collectivités de droit public ainsi qu’�
 
 [^art_12-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
 
-##### Section 2. Etendue de l’aide
+##### Section 2 Etendue de l’aide
 
 ###### Art. 13 <a id="art-13"></a>
 
@@ -132,7 +132,7 @@ La Confédération peut procurer aux collectivités de droit public ainsi qu’�
 
 <sup>2</sup> Il n’est accordé d’aide fédérale pour les frais de raccordement que dans la mesure où le terrain à équiper a été acquis avec l’aide des pouvoirs publics en vue de la construction de logements à prix réduit.
 
-##### Section 3. Conditions et charges
+##### Section 3 Conditions et charges
 
 ###### Art. 14 Aménagement du territoire <a id="art-14"></a>
 
@@ -148,7 +148,7 @@ L’aide fédérale est liée à la condition que les propriétaires fonciers so
 
 <sup>2</sup> Les installations d’équipement qui sont conformes aux aménagements local et régional ayant un caractère exécutoire sont considérées comme adéquates au sens de l’al. 1.
 
-##### Section 4. Prêts
+##### Section 4 Prêts
 
 ###### Art. 17 Montant <a id="art-17"></a>
 
@@ -172,7 +172,7 @@ Les prêts procurés et cautionnés par la Confédération sont assimilés, en c
 
 En cas d’inobservation des conditions générales ou des conditions et charges spéciales liées à l’assurance d’une aide fédérale, les prêts doivent porter intérêt au taux usuel pratiqué sur le marché. La différence d’intérêt qui résulte d’un taux plus avantageux obtenu sans droit doit être remboursée. L’office fédéral compétent peut en outre réduire la durée des prêts ou en ordonner le remboursement total ou partiel.
 
-#### Chapitre troisième: Acquisition de réserves de terrain
+#### Chapitre 3 Acquisition de réserves de terrain
 
 ##### Art. 21[^art_21g-1] Généralités <a id="art-21"></a>
 
@@ -216,9 +216,9 @@ L’aide de la Confédération pour l’acquisition de réserves de terrain peut
 
 <sup>7</sup> Le Conseil fédéral règle au surplus le détail.
 
-### Titre deuxième: Etude du marché, recherche et rationalisation dans le secteur de la construction de logements
+### Titre 2 Etude du marché, recherche et rationalisation dans le secteur de la construction de logements
 
-#### Chapitre premier: Etude du marché dans le domaine du logement
+#### Chapitre 1 Etude du marché dans le domaine du logement
 
 ##### Art. 25 Principe <a id="art-25"></a>
 
@@ -236,9 +236,9 @@ Lorsqu’elle ne procède pas elle-même aux études de marché dans le domaine 
 
 Chacun est tenu de mettre à disposition les données nécessaires pour les recherches et enquêtes prévues à l’art. 25. Le secret d’affaires est sauvegardé.
 
-#### Chapitre deuxième: Recherche et rationalisation en matière de construction
+#### Chapitre 2 Recherche et rationalisation en matière de construction
 
-##### Section I. Principe
+##### Section 1 Principe
 
 ###### Art. 28 <a id="art-28"></a>
 
@@ -251,7 +251,7 @@ Chacun est tenu de mettre à disposition les données nécessaires pour les rech
 [^art_28-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
 [^art_28-2]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
 
-##### Section 2. Exécution
+##### Section 2 Exécution
 
 ###### Art. 29 Encouragement en général <a id="art-29"></a>
 
@@ -269,7 +269,7 @@ Lorsqu’elle ne donne pas de mandats directs, la Confédération participe en r
 
 <sup>2</sup> Il tient compte de l’état le plus récent de la recherche, des particularités régionales, de la conservation des lieux et des paysages, ainsi que des divers modes de vie de la population.
 
-##### Section 3. Prescriptions sur la construction
+##### Section 3 Prescriptions sur la construction
 
 ###### Art. 32 <a id="art-32"></a>
 
@@ -279,7 +279,7 @@ Lorsqu’elle ne donne pas de mandats directs, la Confédération participe en r
 
 <sup>3</sup> Les cantons et les organisations intéressées seront préalablement entendus.
 
-### Titre troisième: Mise à disposition de capitaux
+### Titre 3 Mise à disposition de capitaux
 
 #### Art. 33 Principe <a id="art-33"></a>
 
@@ -293,9 +293,9 @@ Si le financement d’un nombre suffisant de logements n’est pas assuré, la C
 
 <sup>3</sup> Il règle les conditions auxquelles les fonds doivent être remis aux requérants.
 
-## Deuxième partie: Mesures spéciales destinées à abaisser les loyers (construction de logements d’utilité publique)
+## Partie 2 Mesures spéciales destinées à abaisser les loyers (construction de logements d’utilité publique)
 
-### Titre premier: Principe
+### Titre 1 Principe
 
 #### Art. 35 <a id="art-35"></a>
 
@@ -309,7 +309,7 @@ Si le financement d’un nombre suffisant de logements n’est pas assuré, la C
 
 <sup>3</sup> Le nombre de logements dont les loyers doivent être chaque année abaissés grâce à l’aide fédérale sera proportionné aux besoins du marché ainsi qu’aux fonds disponibles.
 
-### Titre deuxième: Abaissement de base
+### Titre 2 Abaissement de base
 
 #### Art. 36 Financement <a id="art-36"></a>
 
@@ -359,7 +359,7 @@ L’aide pour le financement complémentaire est accordée au propriétaire qui 
 
 Aux propriétaires de maison qui, en vue d’abaisser davantage les loyers, ont différé le service des intérêts sur leurs capitaux propres et qui sont pour des motifs importants contraints de vendre l’immeuble ou le logement, la Confédération garantit un prix de vente correspondant à celui auquel elle pourrait acquérir l’immeuble ou le logement en usant de son droit légal d’emption et de préemption selon l’art. 50, al. 2. Le montant du capital propre imputable est augmenté du montant des intérêts différés de ce capital.
 
-### Titre troisième: Abaissement supplémentaire des loyers
+### Titre 3 Abaissement supplémentaire des loyers
 
 #### Art. 42 <a id="art-42"></a>
 
@@ -371,7 +371,7 @@ Aux propriétaires de maison qui, en vue d’abaisser davantage les loyers, ont 
 
 <sup>4</sup> Le Conseil fédéral fixe les autres conditions de l’abaissement supplémentaire.
 
-### Titre quatrième: Autres dispositions
+### Titre 4 Autres dispositions
 
 #### Art. 43 Rénovation de logements <a id="art-43"></a>
 
@@ -404,7 +404,7 @@ Les projets de construction doivent être conformes aux exigences de l’aménag
 [^art_46maintien-1]: RS 843.1
 [^art_46maintien-2]: e et 3e phrases introduites par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 
-## Troisième partie: Encouragement de l’accession à la propriété d’appartements et de maisons familiales
+## Partie 3 Encouragement de l’accession à la propriété d’appartements et de maisons familiales
 
 ### Art. 47 Principe <a id="art-47"></a>
 
@@ -438,7 +438,7 @@ Les projets de construction doivent être conformes aux exigences de l’aménag
 
 <sup>4</sup> Au surplus, le Conseil fédéral règle le détail. En particulier, il définit les conditions auxquelles est donné le consentement à l’aliénation de gré à gré.
 
-## Quatrième partie: Mesures d’encouragement en faveur des maîtres d’ouvrage et des organisations s’occupant de la construction de logements d’utilité publique
+## Partie 4 Mesures d’encouragement en faveur des maîtres d’ouvrage et des organisations s’occupant de la construction de logements d’utilité publique
 
 ### Art. 51 Généralités <a id="art-51"></a>
 
@@ -450,7 +450,7 @@ Les projets de construction doivent être conformes aux exigences de l’aménag
 
 L’encouragement n’est accordé que si les maîtres d’ouvrage et les organisations répondent aux exigences minimales que le Conseil fédéral fixera en ce qui concerne l’affectation des logements et la garantie de son maintien, la gestion et les statuts.
 
-## Cinquième partie: Prescriptions diverses
+## Partie 5 Prescriptions diverses
 
 ### Art. 53 Mise à disposition des fonds nécessaires <a id="art-53"></a>
 
@@ -508,12 +508,9 @@ L’encouragement n’est accordé que si les maîtres d’ouvrage et les organi
 
 Un droit à l’aide fédérale ne prend naissance qu’avec l’entrée en force de la décision assurant cette aide.
 
-### Art. 59[^art_59voies-1] Voies de recours <a id="art-59"></a>
+### Art. 59[^art_59-1] <a id="art-59"></a>
 
-Les décisions de l’office fédéral peuvent être déférées à la commission de recours DFE[^art_59voies-2]; les décisions de cette dernière sont définitives, dans la mesure où le recours de droit administratif devant le Tribunal fédéral n’est pas ouvert.
-
-[^art_59voies-1]: Nouvelle teneur selon le ch. 41 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-[^art_59voies-2]: Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié).
+[^art_59-1]: Abrogé par le ch. 117 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 ### Art. 60 Règles supplétives <a id="art-60"></a>
 
@@ -522,7 +519,7 @@ Les dispositions de droit civil (CC[^art_60r-1] et CO[^art_60r-2] s’appliquent
 [^art_60r-1]: RS 210
 [^art_60r-2]: RS 220
 
-## Sixième partie: Dispositions finales
+## Partie 6 Dispositions finales
 
 ### Art. 61 Mentions au registre foncier <a id="art-61"></a>
 
@@ -578,7 +575,7 @@ Les mentions au registre foncier que prévoit la présente loi sont exemptes de 
 
 <sup>5</sup> A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement[^art_65dispositions-4], l’aide fédérale ne sera plus accordée que conformément au nouveau droit.[^art_65dispositions-5]
 
-[^art_65dispositions-1]: RS 842
+[^art_65dispositions-1]: [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415, 1992 288 annexe ch. 40. RO 2003 3083 art. 58 ch. 1]. Voir actuellement la loi du 21 mars 2003 sur le logement (RS 842).
 [^art_65dispositions-2]: RS 700
 [^art_65dispositions-3]: L’al. 3 est abrogé.
 [^art_65dispositions-4]: RS 842
