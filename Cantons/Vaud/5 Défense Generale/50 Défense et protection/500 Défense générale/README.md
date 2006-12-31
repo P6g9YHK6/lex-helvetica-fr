@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [500.01.1](500.01.1%20ARR%C3%8AT%C3%89%20instituant%20une%20Commission%20consultative%20militaire%20%28ACCM%29.md) | ARRÊTÉ instituant une Commission consultative militaire | ACCM | 1998-10-07 | 1998-10-07 |
-| [502.11](502.11%20LOI%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%2C%20les%20munitions%20et%20les%20substances%20explosibles%20%28LVLArm%29.md) | LOI sur les armes, les accessoires d'armes, les munitions et les substances explosibles | LVLArm | 2000-11-17 | 2000-11-17 |
+| [502.11](502.11%20LOI%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%2C%20les%20munitions%20et%20les%20substances%20explosibles%20%28LVLArm%29.md) | LOI sur les armes, les accessoires d'armes, les munitions et les substances explosibles | LVLArm | 2000-11-17 | 2007-01-01 |
 | [503.11.1](503.11.1%20R%C3%88GLEMENT%20sur%20les%20tirs%20%28RTirs%29.md) | RÈGLEMENT sur les tirs | RTirs | 1991-07-01 | 1991-07-01 |

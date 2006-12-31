@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,12 @@
 |---|---|---|
 | [180.100](180.100%20%C3%89glise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e/) | Église évangélique réformée | <details><summary>4 actes, voir le contenu</summary>📄 <a href="180.100%20%C3%89glise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e/180.11%20LOI%20sur%20l%27Eglise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e%20du%20Canton%20de%20Vaud%20%28LEERV%29.md">180.11</a> LOI sur l&#x27;Eglise évangélique réformée du Canton de Vaud<br>📄 <a href="180.100%20%C3%89glise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e/180.11.1%20ARR%C3%8AT%C3%89%20sur%20les%20mesures%20transitoires%20relatives%20%C3%A0%20la%20loi%20sur%20l%27Eglise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e%E2%80%A6%20%28Amt-LEccl%29.md">180.11.1</a> ARRÊTÉ sur les mesures transitoires relatives à la loi du 2 novembre 1999 sur l&#x27;Eglise évangélique réformée du canton de Vaud<br>📄 <a href="180.100%20%C3%89glise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e/180.11.2%20R%C3%88GLEMENT%20fixant%20le%20nombre%20de%20postes%20minist%C3%A9riels%20reconnus%20aux%20niveaux%20local%2C%20r%C3%A9gional%E2%80%A6%20%28RPM%29.md">180.11.2</a> RÈGLEMENT fixant le nombre de postes ministériels reconnus aux niveaux local, régional et cantonal<br>📄 <a href="180.100%20%C3%89glise%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9e/180.11.3%20R%C3%88GLEMENT%20sur%20les%20conditions%20de%20logement%20dans%20les%20cures%20propri%C3%A9t%C3%A9%20de%20l%27Etat%20%28RCLC%29.md">180.11.3</a> RÈGLEMENT sur les conditions de logement dans les cures propriété de l&#x27;Etat</details> |
 | [180.200](180.200%20%C3%89glise%20catholique/) | Église catholique | <details><summary>2 actes, voir le contenu</summary>📄 <a href="180.200%20%C3%89glise%20catholique/180.21%20LOI%20sur%20la%20F%C3%A9d%C3%A9ration%20eccl%C3%A9siastique%20catholique%20romaine%20du%20Canton%20de%20Vaud%20%28LF%C3%A9DEC-VD%29.md">180.21</a> LOI sur la Fédération ecclésiastique catholique romaine du Canton de Vaud<br>📄 <a href="180.200%20%C3%89glise%20catholique/180.21.1%20ARR%C3%8AT%C3%89%20d%27application%20de%20la%20loi%20sur%20l%27exercice%20de%20la%20religion%20catholique%20dans%20le%20Canton%20de%20Vaud%20%28ALERC%29.md">180.21.1</a> ARRÊTÉ d&#x27;application de la loi du 16 février 1970 sur l&#x27;exercice de la religion catholique dans le Canton de Vaud</details> |
+| [180.400](180.400%20Communaut%C3%A9%20isra%C3%A9lite/) | Communauté israélite | <details><summary>1 actes, voir le contenu</summary>📄 <a href="180.400%20Communaut%C3%A9%20isra%C3%A9lite/180.41%20LOI%20sur%20la%20Communaut%C3%A9%20isra%C3%A9lite%20de%20Lausanne%20et%20du%20Canton%20de%20Vaud%20%28LCILV%29.md">180.41</a> LOI sur la Communauté israélite de Lausanne et du Canton de Vaud</details> |
+| [180.500](180.500%20Autres%20communaut%C3%A9s%20religieuses/) | Autres communautés religieuses | <details><summary>1 actes, voir le contenu</summary>📄 <a href="180.500%20Autres%20communaut%C3%A9s%20religieuses/180.51%20LOI%20sur%20la%20reconnaissance%20des%20communaut%C3%A9s%20religieuses%20et%20sur%20les%20relations%20entre%20l%27Etat%E2%80%A6%20%28LRCR%29.md">180.51</a> LOI sur la reconnaissance des communautés religieuses et sur les relations entre l&#x27;Etat et les communautés religieuses reconnues d&#x27;intérêt public</details> |
 | [180.900](180.900%20Conventions%20%28%C3%89glise%29/) | Conventions (Église) | <details><summary>1 actes, voir le contenu</summary>📄 <a href="180.900%20Conventions%20%28%C3%89glise%29/180.911%20D%C3%89CRET%20ratifiant%20une%20convention%20avec%20la%20commune%20de%20l%27Abbaye%20pour%20la%20restauration%20du%20temple%20%28DAbbaye%29.md">180.911</a> DÉCRET ratifiant une convention avec la commune de l&#x27;Abbaye pour la restauration du temple</details> |
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [180.05](180.05%20LOI%20sur%20les%20relations%20entre%20l%27Etat%20et%20les%20Eglises%20reconnues%20de%20droit%20public%20%28LREEDP%29.md) | LOI sur les relations entre l'Etat et les Eglises reconnues de droit public | LREEDP | 2007-01-01 | 2007-01-01 |

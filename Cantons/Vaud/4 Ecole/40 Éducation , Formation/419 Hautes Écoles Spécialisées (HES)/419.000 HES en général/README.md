@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [419.01.1](419.01.1%20R%C3%88GLEMENT%20sur%20la%20Haute%20%C3%A9cole%20vaudoise%20%28RHEV%29.md) | RÈGLEMENT sur la Haute école vaudoise | RHEV | 2004-01-01 | 2004-01-01 |
-| [419.035.1](419.035.1%20ARR%C3%8AT%C3%89%20instituant%20un%20Fonds%20en%20faveur%20de%20l%27Ecole%20sup%C3%A9rieure%20de%20cadres%20pour%20l%27%C3%A9conomie%E2%80%A6%20%28AF-ESCEA%29.md) | ARRÊTÉ instituant un Fonds en faveur de l'Ecole supérieure de cadres pour l'économie et l'administration | AF-ESCEA | 1994-01-05 | 1994-01-05 |
+| [419.01.1](419.01.1%20R%C3%88GLEMENT%20sur%20la%20Haute%20%C3%A9cole%20vaudoise%20%28RHEV%29.md) | RÈGLEMENT sur la Haute école vaudoise | RHEV | 2004-01-01 | 2007-01-01 |
 | [419.045.1](419.045.1%20ARR%C3%8AT%C3%89%20instituant%20un%20Fonds%20en%20faveur%20de%20l%27Ecole%20sup%C3%A9rieure%20vaudoise%20d%27informatique%E2%80%A6%20%28AF-ESVIG%29.md) | ARRÊTÉ instituant un Fonds en faveur de l'Ecole supérieure vaudoise d'informatique de gestion --> 413.071.1 | AF-ESVIG | 1994-01-05 | 1994-01-05 |
 | [419.05.1](419.05.1%20R%C3%88GLEMENT%20sur%20le%20fonds%20pour%20le%20financement%20des%20prestations%20de%20service%20fournies%20par%20l%27Ecole%E2%80%A6%20%28RF-ECAL%29.md) | RÈGLEMENT sur le fonds pour le financement des prestations de service fournies par l'Ecole cantonale d'art de Lausanne | RF-ECAL | 2003-07-22 | 2003-07-22 |
+| [419.05.3](419.05.3%20R%C3%88GLEMENT%20instituant%20un%20Fonds%20pour%20le%20financement%20des%20prix%20de%20l%27Ecole%20cantonale%20d%27art%E2%80%A6%20%28RF-FinECAL%29.md) | RÈGLEMENT instituant un Fonds pour le financement des prix de l'Ecole cantonale d'art de Lausanne | RF-FinECAL | 2007-01-01 | 2007-01-01 |

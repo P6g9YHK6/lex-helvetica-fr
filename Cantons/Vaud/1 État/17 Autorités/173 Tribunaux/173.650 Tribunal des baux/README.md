@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.655](173.655%20LOI%20sur%20la%20juridiction%20en%20mati%C3%A8re%20de%20bail%20%28LJB%29.md) | LOI sur la juridiction en matière de bail | LJB | 2005-05-01 | 2005-05-01 |
+| [173.655](173.655%20LOI%20sur%20la%20juridiction%20en%20mati%C3%A8re%20de%20bail%20%28LJB%29.md) | LOI sur la juridiction en matière de bail | LJB | 2005-05-01 | 2007-01-01 |

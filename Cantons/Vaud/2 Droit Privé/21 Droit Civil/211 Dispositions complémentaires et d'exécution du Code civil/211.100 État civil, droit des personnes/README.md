@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.11](211.11%20LOI%20sur%20l%27%C3%A9tat%20civil%20%28LEC%29.md) | LOI sur l'état civil | LEC | 2004-04-01 | 2004-04-01 |
-| [211.11.1](211.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9tat%20civil%20%28RLEC%29.md) | RÈGLEMENT d'application de la loi du 25 novembre 1987 sur l'état civil | RLEC | 2004-06-01 | 2006-06-01 |
+| [211.11](211.11%20LOI%20sur%20l%27%C3%A9tat%20civil%20%28LEC%29.md) | LOI sur l'état civil | LEC | 2004-04-01 | 2007-01-01 |
+| [211.11.1](211.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9tat%20civil%20%28RLEC%29.md) | RÈGLEMENT d'application de la loi du 25 novembre 1987 sur l'état civil | RLEC | 2004-06-01 | 2007-01-01 |

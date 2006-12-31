@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [600](600%20Organisation%20financi%C3%A8re/) | Organisation financière | <details><summary>8 actes, voir le contenu</summary>📂 <a href="600%20Organisation%20financi%C3%A8re/600.000%20Organisation%20financi%C3%A8re%20en%20g%C3%A9n%C3%A9ral/">600.000</a> Organisation financière en général (4)<br>📂 <a href="600%20Organisation%20financi%C3%A8re/611.000%20Budget%20et%20comptes/">611.000</a> Budget et comptes (4)</details> |
-| [614](614%20Contr%C3%B4le%20des%20finances/) | Contrôle des finances | <details><summary>2 actes, voir le contenu</summary>📄 <a href="614%20Contr%C3%B4le%20des%20finances/614.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20le%20Contr%C3%B4le%20cantonal%20des%20finances%20%28RLCCF%29.md">614.11.1</a> RÈGLEMENT d&#x27;application de la loi du 12 mars 2013 sur le Contrôle cantonal des finances<br>📄 <a href="614%20Contr%C3%B4le%20des%20finances/614.11.1.1%20ARR%C3%8AT%C3%89%20sur%20la%20communication%20publique%20des%20rapports%20du%20Contr%C3%B4le%20cantonal%20des%20finances%20%28AComCCF%29.md">614.11.1.1</a> ARRÊTÉ sur la communication publique des rapports du Contrôle cantonal des finances</details> |
+| [600](600%20Organisation%20financi%C3%A8re/) | Organisation financière | <details><summary>9 actes, voir le contenu</summary>📂 <a href="600%20Organisation%20financi%C3%A8re/600.000%20Organisation%20financi%C3%A8re%20en%20g%C3%A9n%C3%A9ral/">600.000</a> Organisation financière en général (5)<br>📂 <a href="600%20Organisation%20financi%C3%A8re/611.000%20Budget%20et%20comptes/">611.000</a> Budget et comptes (4)</details> |
+| [614](614%20Contr%C3%B4le%20des%20finances/) | Contrôle des finances | <details><summary>3 actes, voir le contenu</summary>📄 <a href="614%20Contr%C3%B4le%20des%20finances/614.05%20LOI%20sur%20la%20Cour%20des%20comptes%20%28LCComptes%29.md">614.05</a> LOI sur la Cour des comptes<br>📄 <a href="614%20Contr%C3%B4le%20des%20finances/614.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20le%20Contr%C3%B4le%20cantonal%20des%20finances%20%28RLCCF%29.md">614.11.1</a> RÈGLEMENT d&#x27;application de la loi du 12 mars 2013 sur le Contrôle cantonal des finances<br>📄 <a href="614%20Contr%C3%B4le%20des%20finances/614.11.1.1%20ARR%C3%8AT%C3%89%20sur%20la%20communication%20publique%20des%20rapports%20du%20Contr%C3%B4le%20cantonal%20des%20finances%20%28AComCCF%29.md">614.11.1.1</a> ARRÊTÉ sur la communication publique des rapports du Contrôle cantonal des finances</details> |
