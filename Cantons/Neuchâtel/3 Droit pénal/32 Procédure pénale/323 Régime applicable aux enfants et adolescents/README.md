@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [323.0](323.0%20Loi%20sur%20la%20proc%C3%A9dure%20p%C3%A9nale%20applicable%20aux%20enfants%20et%20adolescents%20%28LPEA%29.md) | Loi sur la procédure pénale applicable aux enfants et adolescents | LPEA | 1975-02-07 | 1975-02-07 |
+| [323.0](323.0%20Loi%20sur%20la%20proc%C3%A9dure%20p%C3%A9nale%20applicable%20aux%20mineurs%20%28LPMin%29.md) | Loi sur la procédure pénale applicable aux mineurs | LPMin | 1975-02-07 | 2007-01-01 |
+| [323.1](323.1%20Concordat%20sur%20l%27ex%C3%A9cution%20de%20la%20d%C3%A9tention%20p%C3%A9nale%20des%20personnes%20mineures%E2%80%A6%20%28et%20partiellement%20du%20Tessin%29.md) | Concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin) |  | 2007-01-01 | 2007-01-01 |

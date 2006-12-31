@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.120](916.120%20Loi%20sur%20la%20viticulture%20%28LVit%29.md) | Loi sur la viticulture | LVit | 2005-05-31 | 2005-05-31 |
+| [916.120](916.120%20Loi%20sur%20la%20viticulture%20%28LVit%29.md) | Loi sur la viticulture | LVit | 2005-05-31 | 2007-01-01 |
 | [916.120.0](916.120.0%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20viticulture.md) | Règlement d'exécution de la loi sur la viticulture |  | 2006-01-01 | 2006-05-24 |
 | [916.120.1](916.120.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20appellations%20des%20vins%20de%20Neuch%C3%A2tel.md) | Arrêté concernant les appellations des vins de Neuchâtel |  | 2002-09-18 | 2006-05-24 |
 | [916.120.10](916.120.10%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20tenue%20du%20registre%20des%20vignes%20pour%20la%20gestion%20des%20droits%20de%20production.md) | Arrêté relatif à la tenue du registre des vignes pour la gestion des droits de production |  | 2004-09-27 | 2006-05-24 |
