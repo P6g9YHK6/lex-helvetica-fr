@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [510.11](510.11%20Loi%20sur%20la%20protection%20de%20la%20population%20%28LProP%29.md) | Loi sur la protection de la population | LProP | 2005-02-01 | 2005-02-01 |
+| [510.11](510.11%20Loi%20sur%20la%20protection%20de%20la%20population%20%28LProP%29.md) | Loi sur la protection de la population | LProP | 2005-02-01 | 2007-01-01 |
 | [510.21.1](510.21.1%20R%C3%A8glement%20sur%20l%27organisation%20et%20la%20coordination%20des%20secours%20en%20cas%20d%27accident%20majeur%E2%80%A6%20%28RORCA%29.md) | Règlement sur l'organisation et la coordination des secours en cas d'accident majeur ou de catastrophe | RORCA | 1996-10-23 | 2006-07-01 |
