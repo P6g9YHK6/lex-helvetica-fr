@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2004-07-01 ([RO 2004 3063](https://fedlex.data.admin.ch/eli/oc/2004/397)) |
+| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2006-08-15 ([RO 2006 1427](https://fedlex.data.admin.ch/eli/oc/2006/242)) |
 | [916.403.1](916.403.1%20Ordonnance%20instituant%20des%20mesures%20pr%C3%A9ventives%20urgentes%20destin%C3%A9es%20%C3%A0%20emp%C3%AAcher%20l%27introduction%E2%80%A6%20%282005%29.md) | Ordonnance du 21 octobre 2005 instituant des mesures préventives urgentes destinées à empêcher l'introduction de la peste aviaire classique |  | 2005-10-25 | 2005-10-25 ([RO 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20classique%20dans%20la%20population%E2%80%A6%20%282006-601%29.md) | Ordonnance du 29 septembre 2006 visant à prévenir l'introduction de la peste aviaire classique dans la population de volaille domestique |  | 2006-10-15 | 2006-10-15 ([RO 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
