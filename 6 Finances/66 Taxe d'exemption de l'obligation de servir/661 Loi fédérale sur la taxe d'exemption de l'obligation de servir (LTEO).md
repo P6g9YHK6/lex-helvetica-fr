@@ -3,8 +3,8 @@ sr: "661"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/fr"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (LTEO)
 
-du 12 juin 1959 (Etat le 9 août 2005)
+du 12 juin 1959 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -400,11 +400,11 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 <sup>2bis</sup> Le montant des émoluments de justice et de chancellerie, ainsi que des dépens est fixé selon le droit cantonal.[^art_31recours-2]
 
-<sup>3</sup> Les décisions des commissions cantonales de recours peuvent être attaquées dans les 30 jours suivant leur notification, conformément à la loi fédérale d’organisation judiciaire du 16 décembre 1943[^art_31recours-3], par la voie du recours de droit administratif au Tribunal fédéral.
+<sup>3</sup> La décision de la commission cantonale de recours peut faire l’objet d’un recours devant le Tribunal fédéral.[^art_31recours-3]
 
 [^art_31recours-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
 [^art_31recours-2]: Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
-[^art_31recours-3]: RS 173.110
+[^art_31recours-3]: Nouvelle teneur selon le ch. 62 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 ## Chapitre 6 Recouvrement de la taxe
 
@@ -437,13 +437,13 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 [^art_32aperception-1]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 
-### Art. 32*b*[^art_32b-1] Paiement <a id="art-32b"></a>
+### Art. 32*b*[^art_32bpaiement-1] Paiement <a id="art-32b"></a>
 
 <sup>1</sup> La taxe doit être acquittée dans les 30 jours suivant l’échéance.
 
 <sup>2</sup> Les versements anticipés effectués avant l’échéance portent un intérêt rémunératoire fixé selon les dispositions régissant l’impôt fédéral direct.
 
-[^art_32b-1]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
+[^art_32bpaiement-1]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 
 ### Art. 32*c*[^art_32cint-1] Intérêt moratoire <a id="art-32c"></a>
 
@@ -503,10 +503,14 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 <sup>2</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à garantir et l’office qui reçoit les sûretés. Elle est considérée comme une ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_36s-2] et elle est assimilée à un jugement exécutoire au sens de l’art. 80 de cette loi. L’action tendant à la mainlevée du séquestre ne peut être intentée.
 
-<sup>3</sup> La demande de sûretés peut, dans les 30 jours suivant sa notification, être déférée au Tribunal fédéral par la voie du recours de droit administratif. Le recours ne suspend pas l’exécution de la demande.
+<sup>3</sup> La demande de sûretés peut, dans les 30 jours qui suivent sa notification, faire l’objet d’un recours devant la commission cantonale de recours. L’art. 31, al. 3, est applicable.[^art_36s-3]
+
+<sup>4</sup> Le recours contre les demandes de sûretés n’a pas d’effet suspensif.[^art_36s-4]
 
 [^art_36s-1]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
 [^art_36s-2]: RS 281.1
+[^art_36s-3]: Nouvelle teneur selon le ch. 62 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_36s-4]: Introduit par le ch. 62 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 ### Art. 37[^art_37sursis-1] Sursis et remise <a id="art-37"></a>
 
@@ -556,7 +560,9 @@ A chaque interruption, un nouveau délai de prescription commence à courir.
 [^art_39-4]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
 [^art_39-5]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 
-## Chapitre 8 Dispositions pénales
+## Chapitre 8 Dispositions pénales[^chapitre_8dispositions_pénales-1]
+
+[^chapitre_8dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 
 ### Art. 40 Fraude en matière de taxe[^art_40fraude-1] <a id="art-40"></a>
 
