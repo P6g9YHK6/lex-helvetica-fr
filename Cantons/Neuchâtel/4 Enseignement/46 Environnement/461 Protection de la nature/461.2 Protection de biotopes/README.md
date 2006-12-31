@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [461.21](461.21%20D%C3%A9cret%20concernant%20la%20protection%20de%20biotopes.md) | Décret concernant la protection de biotopes |  | 1970-01-06 | 1970-01-06 |
+| [461.21](461.21%20D%C3%A9cret%20concernant%20la%20protection%20de%20biotopes.md) | Décret concernant la protection de biotopes |  | 1970-01-06 | 2007-01-01 |
