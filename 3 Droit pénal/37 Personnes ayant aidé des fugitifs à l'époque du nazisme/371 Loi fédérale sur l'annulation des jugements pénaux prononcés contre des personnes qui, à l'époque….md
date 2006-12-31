@@ -2,41 +2,37 @@
 sr: "371"
 title: "Loi fédérale du 20 juin 2003 sur l'annulation des jugements pénaux prononcés contre des personnes qui, à l'époque du nazisme, ont aidé des victimes des persécutions à fuir"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/633"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20040101/fr"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "2003-06-20"
 in_force_since: "2004-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur l’annulation des jugements pénaux prononcés contre des personnes qui, à l’époque du nazisme, ont aidé des victimes des persécutions à fuir 
+# Loi fédérale sur l’annulation des jugements pénaux prononcés contre des personnes qui, à l’époque du nazisme, ont aidé des victimes des persécutions à fuir
 
-du 20 juin 2003 (Etat le 1<sup>er</sup> janvier 2004)
+du 20 juin 2003 (État le 1<sup>er</sup> janvier 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 60, al. 1, et 121, al. 1, de la Constitution[^preamble-1], vu le rapport de la Commission des affaires juridiques du Conseil national du 29 octobre 2002[^preamble-2], vu l’avis du Conseil fédéral du 9 décembre 2002[^preamble-3],
+vu les art. 60, al. 1, et 121, al. 1, de la Constitution[^preamble-1], <br>vu le rapport de la Commission des affaires juridiques du Conseil national du 29 octobre 2002[^preamble-2], <br>vu l’avis du Conseil fédéral du 9 décembre 2002[^preamble-3],
 
 arrête:
 
-[^preamble-1]: RS 101 
-[^preamble-2]: FF 2002 7226 
-[^preamble-3]: FF 2003 440 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2002** 7226](https://fedlex.data.admin.ch/eli/fga/2002/1251)
+[^preamble-3]: [FF **2003** 440](https://fedlex.data.admin.ch/eli/fga/2003/92)
 
 ## Section 1 Dispositions générales
 
-### Art. 1 <a id="art-1"></a>
-
-Objet et but
+### Art. 1 Objet et but <a id="art-1"></a>
 
 <sup>1</sup> La présente loi règle l’annulation des jugements pénaux prononcés contre des personnes qui, à l’époque du nazisme, ont aidé des victimes des persécutions à fuir (personnes ayant aidé des fugitifs), ainsi que la réhabilitation de ces personnes.
 
 <sup>2</sup> Elle a pour but d’annuler les jugements pénaux ressentis aujourd’hui comme une violation grave de la justice.
 
-### Art. 2 <a id="art-2"></a>
-
-Définition
+### Art. 2 Définition <a id="art-2"></a>
 
 <sup>1</sup> Au sens de la présente loi, on entend par personnes ayant aidé des fugitifs celles qui ont été condamnées parce qu’à l’époque du nazisme elles ont aidé des victimes des persécutions à fuir ou ont hébergé des fugitifs sans les annoncer aux autorités.
 
@@ -44,76 +40,58 @@ Définition
 
 ## Section 2 Annulation des jugements pénaux et réhabilitation
 
-### Art. 3 <a id="art-3"></a>
-
-Annulation des jugements pénaux
+### Art. 3 Annulation des jugements pénaux <a id="art-3"></a>
 
 Les jugements entrés en force prononcés par la justice militaire ainsi que les tribunaux pénaux fédéraux ou cantonaux contre des personnes ayant aidé des fugitifs au sens des art. 1 et 2 sont annulés.
 
-### Art. 4 <a id="art-4"></a>
-
-Réhabilitation
+### Art. 4 Réhabilitation <a id="art-4"></a>
 
 Les personnes ayant aidé des fugitifs au sens des art. 1 et 2 sont réhabilitées de plein droit.
 
-### Art. 5 <a id="art-5"></a>
-
-Concours d’infractions
+### Art. 5 Concours d’infractions <a id="art-5"></a>
 
 En cas de condamnation pour d’autres infractions commises en concours, l’annulation porte également sur celles-ci si, sur la base d’une appréciation d’ensemble, elles semblent être subordonnées.
 
 ## Section 3 Commission de réhabilitation
 
-### Art. 6 <a id="art-6"></a>
-
-Commission des grâces[^art_6-1] en tant que commission de réhabilitation
+### Art. 6 Commission des grâces[^art_6-1] en tant que commission de réhabilitation <a id="art-6"></a>
 
 <sup>1</sup> La Commission des grâces de l’Assemblée fédérale[^art_6-2] (commission) examine et constate, sur demande ou d’office, en tant que commission de réhabilitation, si un jugement pénal concret tombe sous le coup des art. 1 et 2.
 
 <sup>2</sup> Si nécessaire, la commission peut régler d’autres modalités de la procédure.
 
-[^art_6-1]: Actuellement: Commission des grâces et des conflits de compétences. 
-[^art_6-2]: Actuellement: Commission des grâces et des conflits de compétences. 
+[^art_6-1]: Actuellement: Commission des grâces et des conflits de compétences.
+[^art_6-2]: Actuellement: Commission des grâces et des conflits de compétences.
 
-### Art. 7 <a id="art-7"></a>
-
-Demande
+### Art. 7 Demande <a id="art-7"></a>
 
 <sup>1</sup> Les demandes visant à faire constater l’annulation d’un jugement pénal concret doivent être adressées à la commission.
 
 <sup>2</sup> Peuvent déposer une demande:
 
 - a. les personnes condamnées ou, après leur mort, leurs proches (art. 110, ch. 1,[^art_7-1] CP[^art_7-2]);
-- b. les organisations sises en Suisse et sous contrôle suisse qui se consacrent à la défense des droits de l’homme ou à la mise à jour de l’histoire suisse à l’époque du nazisme. Annulation des jugements pénaux prononcés contre des personnes qui, à l’époque du nazisme, ont aidé des victimes des persécutions à fuir. LF
+- b. les organisations sises en Suisse et sous contrôle suisse qui se consacrent à la défense des droits de l’homme ou à la mise à jour de l’histoire suisse à l’époque du nazisme.
 
 <sup>3</sup> Les organisations visées à l’al. 2, let. b, n’ont pas qualité pour déposer une demande contre la volonté de la personne condamnée ou, après sa mort, contre la volonté de ses proches.
 
-[^art_7-1]: Nouvelle teneur selon l'art. 334 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459). 
-[^art_7-2]: RS 311.0 
+[^art_7-1]: Nouvelle teneur selon l’art. 334 du CP ([RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)).
+[^art_7-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-### Art. 8 <a id="art-8"></a>
-
-Délai
+### Art. 8 Délai <a id="art-8"></a>
 
 <sup>1</sup> Les demandes doivent être déposées dans les cinq ans à compter de l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> La commission peut entrer en matière sur des demandes déposées tardivement, si le retard est excusable, mais au plus tard, dans un délai de huit ans à compter de l’entrée en vigueur de la présente loi.
 
-### Art. 9 <a id="art-9"></a>
-
-Non-entrée en matière
+### Art. 9 Non-entrée en matière <a id="art-9"></a>
 
 Il n’est pas entré en matière sur une demande si le jugement ne peut être retrouvé sans engager des moyens disproportionnés.
 
-### Art. 10 <a id="art-10"></a>
-
-Etablissement des faits
+### Art. 10 Etablissement des faits <a id="art-10"></a>
 
 La commission collabore, si nécessaire, à l’établissement des faits.
 
-### Art. 11 <a id="art-11"></a>
-
-Décision
+### Art. 11 Décision <a id="art-11"></a>
 
 <sup>1</sup> La commission prend ses décisions selon les règles du droit et de l’équité et en tenant compte des circonstances du cas particulier.
 
@@ -121,9 +99,7 @@ Décision
 
 <sup>3</sup> Les décisions de la commission sont sans appel.
 
-### Art. 12 <a id="art-12"></a>
-
-Frais de procédure
+### Art. 12 Frais de procédure <a id="art-12"></a>
 
 La procédure devant la commission est gratuite.
 
@@ -140,3 +116,7 @@ La décision en constatation portant sur l’annulation des jugements pénaux n�
 <sup>1</sup> La présente loi est sujette au référendum.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^art_14-1]
+
+[^art_14-1]: ACF du 25 nov. 2003 (RO **2003** 4264).
