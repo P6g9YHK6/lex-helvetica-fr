@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Actes
 
@@ -49,6 +49,7 @@
 | [412.101.220.44](412.101.220.44%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20polygraphe%20avec%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale polygraphe avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 277](https://fedlex.data.admin.ch/eli/oc/2007/55)) |
 | [412.101.220.45](412.101.220.45%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’installatrice-électricienne/installateur-électricien avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 607](https://fedlex.data.admin.ch/eli/oc/2007/124)) |
 | [412.101.220.46](412.101.220.46%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale de planificatrice-électricienne/planificateur-électricien avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 609](https://fedlex.data.admin.ch/eli/oc/2007/125)) |
+| [412.101.220.47](412.101.220.47%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99%C3%A9lectricienne%20de%20montage-%C3%A9lectricien%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’électricienne de montage/électricien de montage avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2007 611](https://fedlex.data.admin.ch/eli/oc/2007/126)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
