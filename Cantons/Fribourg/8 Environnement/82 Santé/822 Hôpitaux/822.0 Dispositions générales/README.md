@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [822.0.1](822.0.1%20Loi%20sur%20les%20h%C3%B4pitaux%20%28LHFR%29.md) | Loi sur les hôpitaux | LHFR | 2003-01-01 | 2003-01-01 |
+| [822.0.1](822.0.1%20Loi%20sur%20l%27h%C3%B4pital%20fribourgeois%20%28LHFR%29.md) | Loi sur l'hôpital fribourgeois | LHFR | 2003-01-01 | 2007-01-01 ([FR 2006_060](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1541/pdf_file)) |
 | [822.0.11](822.0.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20h%C3%B4pitaux.md) | Règlement d'exécution de la loi sur les hôpitaux |  | 2005-01-01 | 2005-01-01 |
 | [822.0.21](822.0.21%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20du%20canton%20de%20Fribourg.md) | Ordonnance fixant la liste des hôpitaux du canton de Fribourg |  | 2005-08-01 | 2005-08-01 |
 | [822.0.22](822.0.22%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20situ%C3%A9s%20hors%20du%20canton%20de%20Fribourg.md) | Ordonnance fixant la liste des hôpitaux situés hors du canton de Fribourg |  | 2005-01-01 | 2005-01-01 |
