@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [510.30](510.30%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20l%27administration%20de%20l%27arm%C3%A9e%20%28OAdma%29.md) | Ordonnance de l'Assemblée fédérale du 30 mars 1949 concernant l'administration de l'armée (OAdma) | OAdma | 1950-01-01 | 2004-01-01 ([RO 2003 4005](https://fedlex.data.admin.ch/eli/oc/2003/582)) |
+| [510.30](510.30%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20l%27administration%20de%20l%27arm%C3%A9e%20%28OAdma%29.md) | Ordonnance de l'Assemblée fédérale du 30 mars 1949 concernant l'administration de l'armée (OAdma) | OAdma | 1950-01-01 | 2007-01-01 ([RO 2006 5599](https://fedlex.data.admin.ch/eli/oc/2006/826)) |
 | [510.301](510.301%20Ordonnance%20sur%20l%27administration%20de%20l%27arm%C3%A9e%20%28OAA%29%20%281995%29.md) | Ordonnance du 29 novembre 1995 sur l'administration de l'armée (OAA) | OAA | 1996-01-01 | 2007-01-01 ([RO 2006 4269](https://fedlex.data.admin.ch/eli/oc/2006/650)) |
 | [510.301.1](510.301.1%20Ordonnance%20du%20DDPS%20sur%20l%27administration%20de%20l%27arm%C3%A9e%20%28OAA-DDPS%29.md) | Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS) | OAA-DDPS | 1996-01-01 | 2007-01-01 ([RO 2006 4273](https://fedlex.data.admin.ch/eli/oc/2006/651)) |
 | [510.32](510.32%20Ordonnance%20concernant%20les%20pouvoirs%20de%20police%20de%20l%27arm%C3%A9e%20%28OPoA%29.md) | Ordonnance du 26 octobre 1994 concernant les pouvoirs de police de l'armée (OPoA) | OPoA | 1995-01-01 | 1999-05-01 ([RO 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |

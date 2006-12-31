@@ -3,8 +3,8 @@ sr: "360"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/fr"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/fr"
+version_date: "2007-01-01"
 type: "Loi fédérale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,11 +15,11 @@ source_format: "pdf-a"
 
 ## (LOC[^loc1-1])
 
-du 7 octobre 1994 (Etat le 20    juin 2006)
+du 7 octobre 1994 (Etat le 27    décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 64<sup>bis</sup> et 85, ch. 7, de la constitution[^loc1-2];[^loc1-3] vu le message du Conseil fédéral du 12 janvier 1994[^loc1-4],
+vu les art. 64<sup>bis</sup> et 85, ch. 7, de la constitution[^loc1-2],[^loc1-3] vu le message du Conseil fédéral du 12 janvier 1994[^loc1-4],
 
 arrête:
 
@@ -196,12 +196,12 @@ Information des personnes concernées et communication de renseignements
 
 <sup>2</sup> Toute personne peut exiger du Préposé fédéral à la protection des données et à la transparence[^art_14-1] qu’il vérifie si des données la concernant sont traitées conformément au droit par un office central. Le Préposé fédéral à la protection des données et à la transparence communique au requérant une réponse au libellé, toujours identique, selon laquelle aucune donnée le concernant n’a été traitée illégalement, ou qu’il a adressé à l’office central la recommandation de remédier à une erreur commise dans le traitement des données.
 
-<sup>3</sup> Il ne peut être fait usage d’aucune voie de droit envers cette communication. La personne concernée peut cependant exiger que la Commission fédérale de la protection des données et de la transparence[^art_14-2] examine la communication du Préposé fédéral à la protection des données  et à la transparence ou les modalités d’exécution de la recommandation qu’il a émises. La Commission fédérale de la protection des données et de la transparence communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.
+<sup>3</sup> Il ne peut être fait usage d’aucune voie de droit envers cette communication. La personne concernée peut cependant exiger que le président de la cour du Tribunal administratif fédéral qui est compétente en matière de protection des données examine la communication du Préposé fédéral à la protection des données et à la transparence ou les modalités d’exécution de la recommandation qu’il a émises. Le président communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.[^art_14-2]
 
 <sup>4</sup> Les personnes recensées ayant déposé une demande de renseignements sont renseignées dès lors que les intérêts liés à la procédure pénale n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la loi sur la protection des données, pour autant que cela n’entraîne pas un volume de travail excessif.
 
 [^art_14-1]: Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte. 
-[^art_14-2]: Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte. 
+[^art_14-2]: Nouvelle teneur selon le ch. I 7 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral  (RO 2006 5599; FF 2006 7351). 
 
 ## Section 5 Dispositions finales
 
