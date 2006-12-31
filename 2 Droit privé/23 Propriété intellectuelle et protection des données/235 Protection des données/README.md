@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [235.1](235.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LPD%29.md) | Loi fédérale du 19 juin 1992 sur la protection des données (LPD) | LPD | 1993-07-01 | 2006-12-15 ([RO 2006 4873](https://fedlex.data.admin.ch/eli/oc/2006/756)) |
+| [235.1](235.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LPD%29.md) | Loi fédérale du 19 juin 1992 sur la protection des données (LPD) | LPD | 1993-07-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [235.11](235.11%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28OLPD%29.md) | Ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD) | OLPD | 1993-07-01 | 2006-07-01 ([RO 2006 2331](https://fedlex.data.admin.ch/eli/oc/2006/356)) |
 | [235.12](235.12%20Ordonnance%20sur%20l%27exploitation%20pilote%20de%20l%27index%20national%20de%20police.md) | Ordonnance du 22 novembre 2006 sur l'exploitation pilote de l'index national de police |  | 2006-12-15 | 2006-12-15 ([RO 2006 4875](https://fedlex.data.admin.ch/eli/oc/2006/757)) |
 | [235.2](235.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20traitement%20des%20donn%C3%A9es%20personnelles%20au%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%E2%80%A6.md) | Loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères |  | 2000-09-01 | 2005-07-01 ([RO 2005 2881](https://fedlex.data.admin.ch/eli/oc/2005/472)) |
