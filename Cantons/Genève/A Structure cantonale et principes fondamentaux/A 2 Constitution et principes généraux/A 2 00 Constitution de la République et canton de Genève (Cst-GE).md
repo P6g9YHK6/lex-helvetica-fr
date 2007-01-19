@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2006-09-07"
+version_date: "2007-01-20"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -342,9 +342,9 @@ Les autres dispositions concernant les votations et les élections sont réglée
 
 Les lois votées par le Grand Conseil sont soumises à la sanction du peuple lorsque le référendum est demandé par 7 000 électeurs au moins dans le cours des 40 jours qui suivent celui de la publication de ces lois et sous les réserves ci-après.
 
-#### Art. 53A(110) Référendum obligatoire en matière d'impôt <a id="art-53a"></a>
+#### Art. 53A(110) Référendum obligatoire(117) <a id="art-53a"></a>
 
-Les lois qui ont pour objet un nouvel impôt ou la modification du taux ou de l'assiette d'un impôt sont soumises obligatoirement à l'approbation du Conseil général (corps électoral).
+1 Les lois qui ont pour objet un nouvel impôt ou la modification du taux ou de l'assiette d'un impôt sont soumises obligatoirement à l'approbation du Conseil général (corps électoral). 2 Est également soumise obligatoirement à l'approbation du Conseil général (corps électoral) toute modification à l'une des lois de protection des locataires et des habitants de quartier énumérées à l'article 160F.(117)
 
 #### Art. 53B(115) Référendum obligatoire en matière d'assainissement financier <a id="art-53b"></a>
 
@@ -519,7 +519,7 @@ Sont éligibles tous les citoyens laïques jouissant de leurs droits électoraux
 - b) de collaborateur de l'entourage immédiat des conseillers d'Etat et du chancelier d'Etat;
 - c) de collaborateur du service du Grand Conseil;
 - d) de cadre supérieur de la fonction publique;
-- e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes;
+- e) de magistrat du pouvoir judiciaire;(116)
 - f) de magistrat de la Cour des comptes. (114)
 
 2 Les personnes concernées par l'alinéa 1 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
@@ -1020,6 +1020,18 @@ La liberté individuelle du choix du mode de transport est garantie.
 
 5 Les autorités cantonales s'opposent par tous les moyens juridiques et politiques à leur disposition à l'installation de centrales nucléaires, de dépôts de déchets hautement et moyennement radioactifs et d'usines de retraitement sur le territoire du canton et au voisinage de celui-ci. Pour les installations ne répondant pas à ces conditions de localisation, le préavis du canton est donné par le Grand Conseil sous forme de loi. 6 Les investissements énergétiques des collectivités publiques s'inscrivent dans les objectifs du présent article. Les établissements publics sont liés par ces objectifs dans l'utilisation de leurs droits sociaux. 7 La loi règle tout ce qui concerne l'exécution du présent article.
 
+#### Titre XE(117) Logement et protection des locataires et des habitants
+
+##### Art. 160F(117) Référendum obligatoire <a id="art-160f"></a>
+
+Pour garantir la volonté populaire et les effets du droit d'initiative exercé par le passé, toute modification des lois ci-après qui ont été adoptées par le Peuple à la suite d'une initiative populaire ou qui ont été adoptées par le Grand Conseil en provoquant un retrait d'une initiative populaire, doit être soumise obligatoirement à votation populaire. Il s'agit des lois suivantes dans leur état exécutoire au jour du dépôt de l'initiative populaire à l'origine du présent article :
+
+- a) la loi modifiant diverses lois concernant le Tribunal des baux et loyers, à savoir les articles 29, 30, 35B et 56M à 56P de la loi d'organisation judiciaire et les articles 426 à 448 de la loi de procédure civile, du 4 décembre 1977;
+- b) la loi instituant la commission de conciliation en matière de baux et loyers, du 4 décembre 1977;
+- c) la loi générale sur le logement et la protection des locataires, du 4 décembre 1977;
+- d) la loi sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi), du 25 janvier 1996;
+- e) la loi sur les plans d'utilisation du sol, à savoir les articles 15A à 15G de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 26 juin 1983.
+
 ## Titre XI Instruction publique
 
 ### Art. 161 Généralités <a id="art-161"></a>
@@ -1140,7 +1152,7 @@ Aucune fondation de droit public ne peut être établie que par la loi.
 
 ### Art. 180(95) <a id="art-180"></a>
 
-## Titre XVI Dispositions finales
+## Titre XVI Dispositions finales et transitoires
 
 ### Art. 181 Clause abrogatoire <a id="art-181"></a>
 
@@ -1162,7 +1174,7 @@ Sont abrogées les lois constitutionnelles :
 
 ### Art. 182(106) Dispositions transitoires <a id="art-182"></a>
 
-L'abrogation de l'article 156, alinéa 2, n'entre en vigueur qu'au moment où la loi adoptée en application de l'article 125A, alinéa 3, a réglé les rapports entre l'Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités.
+1 L'abrogation de l'article 156, alinéa 2, n'entre en vigueur qu'au moment où la loi adoptée en application de l'article 125A, alinéa 3, a réglé les rapports entre l'Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités. 2 Les modifications des lois visées par l'article 160F adoptées entre le dépôt de l'initiative populaire à l'origine de l'article 160F et l'entrée en vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l'adoption de l'initiative. A défaut, elles sont annulées de plein droit.(117) 3 Si la votation populaire prévue à l'alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s'applique aux procédures pendantes devant l'autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d'annulation de plein droit d'une modification légale.(117)
 
 ## Historique
 
@@ -1172,11 +1184,11 @@ L'abrogation de l'article 156, alinéa 2, n'entre en vigueur qu'au moment où la
 
 Modifications et commentaires :
 
-### Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes. L'adoption, la modification et l'abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
+### Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes. L’adoption, la modification et l’abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
 
-| a. n. : LC sur la liberté individuelle et sur l'inviolabilité du domicile | 21.03.1849 | 27.04.1849 |
+| a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile | 21.03.1849 | 27.04.1849 |
 |---|---|---|
-| 1. n. : LC pour la création d'un hospice général; | 26.08.1868 | 28.09.1868 |
+| 1. n. : LC pour la création d’un hospice général; | 26.08.1868 | 28.09.1868 |
 
 a. : 10, 128-129, 131-132, 134, 145-148, 150-151
 
@@ -1192,96 +1204,96 @@ a. : 130, 133
 | 6. n.t. : 114-123, 126; a. : 124-125, 127 | 25.03.1874 | 27.04.1874 |
 | 7. n. : 30bis; a. : 28 | 26.04.1879 | 26.05.1879 |
 | b. n. : LC sur le référendum facultatif en matière cantonale | 26.04.1879 | 26.05.1879 |
-| c. n. : LC instituant des conseils de prud'hommes | 04.10.1882 | 30.10.1882 |
+| c. n. : LC instituant des conseils de prud’hommes | 04.10.1882 | 30.10.1882 |
 | 8. n.t. : 32-33 | 07.10.1882 | 30.10.1882 |
 | 9. n.t. : 27, 30, 30bis | 28.08.1886 | 27.09.1886 |
-| d. n.t. : 4-5 LC pour la création d'un hospice général | 06.11.1886 | 30.11.1886 |
-| e. n.t. : 1 LC instituant des conseils de prud'hommes | 24.10.1888 | 26.11.1888 |
-| 10. n. : LC sur le droit d'initiative en matière cantonale; | 06.06.1891 | 07.07.1891 |
+| d. n.t. : 4-5 LC pour la création d’un hospice général | 06.11.1886 | 30.11.1886 |
+| e. n.t. : 1 LC instituant des conseils de prud’hommes | 24.10.1888 | 26.11.1888 |
+| 10. n. : LC sur le droit d’initiative en matière cantonale; | 06.06.1891 | 07.07.1891 |
 
 a. : 49, 81
 
 | 11. n.t. : 39, 45, 66, 68 | 06.06.1891 | 07.07.1891 |
 |---|---|---|
-| 12. n. : LC concernant l'élection des députés au Grand Conseil | 06.07.1892 | 08.08.1892 |
+| 12. n. : LC concernant l’élection des députés au Grand Conseil | 06.07.1892 | 08.08.1892 |
 
 a. : 37-38
 
 | 13. n.t. : 117 | 06.07.1892 | 08.08.1892 |
 |---|---|---|
-| f. n. : LC pour l'élection, par le peuple, des députés au Conseil des Etats | 17.06.1893 | 17.07.1893 |
+| f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 17.06.1893 | 17.07.1893 |
 | g. n. : LC introduisant le référendum facultatif dans le domaine municipal | 12.01.1895 | 05.02.1895 |
 | 14. n.t. : 46 | 12.01.1895 | 05.02.1895 |
-| h. n. : LC modifiant l'organisation de l'assistance publique | 29.10.1898 | 28.11.1898 |
-| i. n. : LC concernant l'initiative populaire sur les incompatibilités | 12.03.1901 | 01.04.1901 |
+| h. n. : LC modifiant l’organisation de l’assistance publique | 29.10.1898 | 28.11.1898 |
+| i. n. : LC concernant l’initiative populaire sur les incompatibilités | 12.03.1901 | 01.04.1901 |
 | 15. n.t. : 19 | 21.09.1901 | 13.10.1901 |
 | 16. n.t. : 117, 123 | 21.09.1901 | 13.10.1901 |
 | 17. n.t. : 99 | 29.10.1904 | 28.11.1904 |
 | j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale | 18.02.1905 | 21.03.1905 |
 | 18. n.t. : 18-20 | 17.05.1905 | 01.01.1906 |
-| 19. n.t. : LC sur le droit d'initiative en matière cantonale | 17.05.1905 | 07.10.1905 |
+| 19. n.t. : LC sur le droit d’initiative en matière cantonale | 17.05.1905 | 07.10.1905 |
 | 20. n.t. : 27, 66 | 17.05.1905 | 07.10.1905 |
 | 21. n. : LC supprimant le budget des cultes; | 15.06.1907 | 01.01.1909 |
 
-a. : titre X (114-134), 138; a. : 2-3 LC pour la création d'un hospice général; a. : LC sur le culte catholique
+a. : titre X (114-134), 138; a. : 2-3 LC pour la création d’un hospice général; a. : LC sur le culte catholique
 
 | 22. n.t. : 152 | 27.10.1909 | 04.01.1910 |
 |---|---|---|
 | 23. n.t. : 80 | 27.10.1909 | 04.01.1910 |
 | 24. n.t. : 96/1, 101 | 26.01.1910 | 26.07.1910 |
-| k. n.t. : 4 LC instituant des conseils de prud'hommes | 26.01.1910 | 26.07.1910 |
+| k. n.t. : 4 LC instituant des conseils de prud’hommes | 26.01.1910 | 26.07.1910 |
 | 25. n.t. : 104 | 16.03.1912 | 09.07.1912 |
-| l. n.t. : LC concernant l'élection des députés au Grand Conseil | 16.10.1912 | 11.11.1912 |
-| m. n.t. : 4 LC instituant des conseils de prud'hommes | 26.07.1914 | 28.07.1914 |
-| n. n. : LC prorogeant les fonctions des magistrats de l'ordre judiciaire | 05.02.1916 | 15.03.1916 |
+| l. n.t. : LC concernant l’élection des députés au Grand Conseil | 16.10.1912 | 11.11.1912 |
+| m. n.t. : 4 LC instituant des conseils de prud’hommes | 26.07.1914 | 28.07.1914 |
+| n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire | 05.02.1916 | 15.03.1916 |
 | 26. n.t. : 109-110, 112 | 24.02.1917 | 28.03.1917 |
-| o. n.t. : LC pour l'élection, par le peuple, des députés au Conseil des Etats | 13.09.1919 | 15.10.1919 |
+| o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 13.09.1919 | 15.10.1919 |
 | 27. n.t. : 39, 45 | 13.09.1919 | 15.10.1919 |
 | 28. n.t. : 104 | 25.02.1922 | 27.03.1922 |
-| 29. n. : LC décrétant l'incompatibilité des fonctions de conseillers d'Etat et de celles de magistrats de l'ordre judiciaire avec le mandat de député au Grand Conseil; | 13.03.1926 | 12.04.1926 |
+| 29. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil; | 13.03.1926 | 12.04.1926 |
 
 a. : 69
 
-| 30. n. : LC concernant l'époque de l'élection ordinaire des membres du Grand Conseil et du Conseil d'Etat; | 20.03.1926 | 12.04.1926 |
+| 30. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat; | 20.03.1926 | 12.04.1926 |
 |---|---|---|
 
 a. : 45, 68
 
 | 31. n.t. : 108, 110 | 20.03.1926 | 12.04.1926 |
 |---|---|---|
-| p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l'inviolabilité du domicile | 09.03.1927 | 25.04.1927 |
+| p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile | 09.03.1927 | 25.04.1927 |
 | q. n. : LC sur le référendum obligatoire en matière financière | 09.03.1927 | 25.04.1927 |
 | 32. n.t. : 108, 110 | 26.03.1927 | 25.04.1927 |
 | 33. n. : 27bis; | 22.09.1928 | 29.10.1928 |
 
-a. : 75/2, 109/4, 152; a. : 4 LC sur le référendum facultatif en matière cantonale; a. : 5 LC sur le droit d'initiative en matière cantonale; a. : 4 LC sur le référendum facultatif dans le domaine municipal
+a. : 75/2, 109/4, 152; a. : 4 LC sur le référendum facultatif en matière cantonale; a. : 5 LC sur le droit d’initiative en matière cantonale; a. : 4 LC sur le référendum facultatif dans le domaine municipal
 
 | 34. n.t. : titre IX (102-120); | 22.03.1930 | 20.05.1930 |
 |---|---|---|
 
-n.t. : 7 LC modifiant l'organisation de l'assistance publique; n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
+n.t. : 7 LC modifiant l’organisation de l’assistance publique; n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
 
-| r. n.t. : 4 LC instituant des conseils de prud'hommes | 22.03.1930 | 20.05.1930 |
+| r. n.t. : 4 LC instituant des conseils de prud’hommes | 22.03.1930 | 20.05.1930 |
 |---|---|---|
 | s. n.t. : LC sur le référendum obligatoire en matière financière | 21.02.1931 | 16.03.1931 |
 | 35. n.t. : 106 | 28.02.1931 | 16.03.1931 |
-| t. n.t. : LC pour l'élection, par le peuple, des députés au Conseil des Etats | 09.05.1931 | 15.06.1931 |
-| 36. n. : LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat; | 01.07.1933 | 11.10.1933 |
+| t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 09.05.1931 | 15.06.1931 |
+| 36. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; | 01.07.1933 | 11.10.1933 |
 
 a. : 31-38
 
 | 37. n. : 97bis | 19.01.1935 | 18.04.1935 |
 |---|---|---|
 | 38. n. : 98/3 | 19.10.1935 | 05.07.1936 |
-| u. n.t. : 19/3 LC sur la liberté individuelle et sur l'inviolabilité du domicile | 01.02.1936 | 05.07.1936 |
+| u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile | 01.02.1936 | 05.07.1936 |
 | v. n.t. : 1, 4 LC sur le référendum facultatif cantonal; | 14.03.1936 | 30.06.1937 |
 
-n.t. : 2 LC sur le droit d'initiative
+n.t. : 2 LC sur le droit d’initiative
 
 | 39. n. : 61bis-61quinto | 01.07.1936 | 30.06.1937 |
 |---|---|---|
 | 40. n. : 14bis, 23/4 | 07.04.1937 | 30.06.1937 |
-| w. n.t. : 2 LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat | 16.12.1938 | 24.05.1939 |
+| w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat | 16.12.1938 | 24.05.1939 |
 | 41. n. : 99bis; n.t. : 85 | 27.06.1942 | 30.11.1942 |
 | 42. a. : 14bis, 23/4 | 29.12.1945 | 22.02.1946 |
 | 43. n.t. : 120/2 | 22.03.1947 | 20.07.1947 |
@@ -1295,10 +1307,10 @@ n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal
 
 03.05.1952 20.07.1952 47. n. : (d. : 96/2 96/3) 96/2
 
-| y. n. : 1/2 LC instituant des conseils de prud'hommes | 17.03.1956 | 25.05.1956 |
+| y. n. : 1/2 LC instituant des conseils de prud’hommes | 17.03.1956 | 25.05.1956 |
 |---|---|---|
 | 48. n.t. : 58 | 07.07.1956 | 06.03.1957 |
-| 49. a. : LC concernant l'élection des membres du Grand Conseil et du Conseil d'Etat; | 25.01.1957 | 01.11.1957 |
+| 49. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; | 25.01.1957 | 01.11.1957 |
 
 n. : 31, 68; n.t. : 39, 66
 
@@ -1422,5 +1434,9 @@ n.t. : 47/1, 49/1, 74/1
 
 | 115. n. : 53B | 21.05.2006 | 07.09.2006 |
 |---|---|---|
+| 116. n.t. : 74/1e | 23.11.2006 |
+| 117. n. : 53A/2, titre XE, 160F, 182/2-3; | 20.01.2007 |
+
+n.t. : 53A (note)
 
 LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
