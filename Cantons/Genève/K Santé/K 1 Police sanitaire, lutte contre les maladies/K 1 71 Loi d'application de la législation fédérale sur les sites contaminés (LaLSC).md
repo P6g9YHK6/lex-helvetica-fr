@@ -4,13 +4,13 @@ nr: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 short: "LaLSC"
 link: "https://www.lexfind.ch/fe/de/tol/31134"
-version_date: "2003-03-27"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2003-03-27"
 source_format: "pdf"
 ---
 
-# Loi d'application de la législation fédérale sur les sites contaminés
+# Loi d'application de la législation fédérale sur les sites contaminés (LaLSC)
 
 Tableau historique
 
@@ -24,11 +24,11 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 1 But <a id="art-1"></a>
 
-L'application dans le canton de la législation fédérale en matière de sites pollués, en particulier de l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998 (ciaprès l'ordonnance), est régie par les dispositions de la présente loi et de son règlement d'application.
+L'application dans le canton de la législation fédérale en matière de sites pollués, en particulier de l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998 (ciaprès : l'ordonnance), est régie par les dispositions de la présente loi et de son règlement d'application.
 
 ### Art. 2 Autorité <a id="art-2"></a>
 
-1 Le département responsable de la protection de l'environnement (ci-après le département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de sites pollués, de la présente loi et de son règlement d'application. 2 Il rend, notamment, les décisions en matière de répartition des coûts d'assainissement au sens de la loi fédérale sur la protection de l'environnement.
+1 Le département responsable de la protection de l'environnement (ci-après : le département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de sites pollués, de la présente loi et de son règlement d'application. 2 Il rend, notamment, les décisions en matière de répartition des coûts d'assainissement au sens de la loi fédérale sur la protection de l'environnement.
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
@@ -54,7 +54,7 @@ L'application dans le canton de la législation fédérale en matière de sites 
 - b) les buts et l'urgence de l'assainissement;
 - c) les mesures qu'il a prises ou prescrites en vue de protéger l'environnement.
 
-2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site. 3 Il supprime l'inscription d'un site pollué au cadastre : si les investigations démontrent qu'il n'est pas pollué par des substances dangereuses pour l'environnement, ousi les substances dangereuses pour l'environnement ont été éliminées.4 Les coûts liés aux investigations demandées par le département sont pris en charge par l'Etat si celles-ci démontrent que le site n'est pas pollué par des substances dangereuses pour l'environnement.
+2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site. 3 Il supprime l'inscription d'un site pollué au cadastre : si les investigations démontrent qu'il n'est pas pollué par des substances dangereuses pour l'environnement; ousi les substances dangereuses pour l'environnement ont été éliminées.4 Les coûts liés aux investigations demandées par le département sont pris en charge par l'Etat si celles-ci démontrent que le site n'est pas pollué par des substances dangereuses pour l'environnement.
 
 ### Art. 6 Mention « site contaminé » <a id="art-6"></a>
 
@@ -113,7 +113,7 @@ L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de 
 - b) au règlement d'application édicté en vertu de la présente loi;
 - c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
 
-2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction ou du cas de récidive. 3 En outre, les gains et avantages procurés par l'infraction sont confisqués conformément à l'article 58 du code pénal suisse. 4 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie, la prescription absolue étant de 7 ans et demi.
+2 L'action pénale se prescrit par 7 ans. (1)
 
 ### Art. 15 Procès-verbaux <a id="art-15"></a>
 
@@ -167,7 +167,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-### Art. 26 Disposition transitoire <a id="art-26"></a>
+### Art. 26 Dispositions transitoires <a id="art-26"></a>
 
 Une année après l'entrée en vigueur de la présente loi, le Conseil d'Etat rédige un rapport relatif à son application. Ce rapport rend compte de l'avancement des travaux d'élaboration du cadastre, de l'évolution de la législation fédérale relative aux sites pollués et propose, le cas échéant, les modifications législatives cantonales qui en découlent, notamment en ce qui concerne la prise en charge des investigations mentionnées à l'article 5.
 
@@ -177,4 +177,7 @@ Une année après l'entrée en vigueur de la présente loi, le Conseil d'Etat r�
 
 ### L d'application de la législation fédérale sur les sites contaminés
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 14/2; a. : 14/3-4 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

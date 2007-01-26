@@ -4,7 +4,7 @@ nr: "E 1 43"
 title: "Loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger"
 short: "LaLFAIE"
 link: "https://www.lexfind.ch/fe/de/tol/31556"
-version_date: "1997-12-06"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "1997-12-06"
 source_format: "pdf"
@@ -176,9 +176,7 @@ Le bénéficiaire d'une autorisation est tenu de requérir la mention des charge
 
 L'autorité cantonale compétente est tenue de porter à la connaissance du Ministère public les faits susceptibles de tomber sous le coup des articles 28, 29, 30, 31 et 34 de la loi fédérale.
 
-### Art. 26 Tribunal de police <a id="art-26"></a>
-
-Le Tribunal de police est la juridiction pénale compétente pour connaître des infractions à la loi fédérale.
+### Art. 26(4) <a id="art-26"></a>
 
 ### Art. 27(1) Statistiques <a id="art-27"></a>
 
@@ -202,7 +200,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 20.06.1986 02.03.1987
 
-### L d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger
+### L d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger
 
 Modifications :
 
@@ -216,3 +214,6 @@ n.t. : 3/b 2°, 4/1c, 4/2, 5/a, 7/b; a. : 4/1d
 |---|---|---|
 
 a. : 2/b, section 2 du chap. II, 5-7
+
+| 4. a. : 26 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

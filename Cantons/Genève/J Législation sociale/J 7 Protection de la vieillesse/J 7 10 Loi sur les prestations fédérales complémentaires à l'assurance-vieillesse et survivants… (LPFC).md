@@ -4,7 +4,7 @@ nr: "J 7 10"
 title: "Loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 short: "LPFC"
 link: "https://www.lexfind.ch/fe/de/tol/31567"
-version_date: "2005-04-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -104,9 +104,7 @@ Les délais en jours ou en mois fixés par la loi ou par l'office ne courent pas
 
 Les infractions à la présente loi sont passibles des peines prévues à l'article 16 de la loi fédérale.
 
-### Art. 14(17) Tribunal compétent <a id="art-14"></a>
-
-Le Tribunal de police est compétent pour connaître des infractions prévues à l'article 16 de la loi fédérale.
+### Art. 14(18) <a id="art-14"></a>
 
 ## Chapitre V Dispositions finales
 
@@ -149,3 +147,6 @@ n.t. : 4, 6/1b, 6/2, 8/d-f, 22A/1-2, 27; a. : 14-15, 22A/3
 | (d. : 11-13 | 13-15) 11, 12; |
 
 n.t. : 1/a, 3/1, 4/1, 5, 6, chap. III
+
+| 18. a. : 14 | 17.11.2006 | 27.01.2007 |
+|---|---|---|
