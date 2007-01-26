@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20et%20du%20code%20des%20obligations%20%28LaCC%29.md) | Loi d'application du code civil et du code des obligations | LaCC | 2005-01-18 | 2006-08-01 |
+| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20et%20du%20code%20des%20obligations%20%28LaCC%29.md) | Loi d'application du code civil et du code des obligations | LaCC | 2005-01-18 | 2007-01-27 |
 | [E 1 13](E%201%2013%20Loi%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l’état civil | LEC | 2000-01-01 | 2006-02-28 |
 | [E 1 13.03](E%201%2013.03%20R%C3%A8glement%20sur%20l%27%C3%A9tat%20civil%20%28REC%29.md) | Règlement sur l'état civil | REC | 2004-12-07 | 2004-12-07 |
 | [E 1 13.09](E%201%2013.09%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20changement%20de%20nom%20%28REmNom%29.md) | Règlement fixant le tarif des émoluments en matière de changement de nom | REmNom | 2001-09-27 | 2007-01-01 |
@@ -22,8 +22,8 @@
 | [E 1 40](E%201%2040%20Loi%20concernant%20la%20vente%20d%27objets%20abandonn%C3%A9s%20sur%20les%20terrains%20de%20l%27Etat%20%28LVOA%29.md) | Loi concernant la vente d'objets abandonnés sur les terrains de l'Etat | LVOA | 1959-04-01 | 1959-04-01 |
 | [E 1 40.03](E%201%2040.03%20R%C3%A8glement%20concernant%20les%20objets%20trouv%C3%A9s%20%28RObjT%29.md) | Règlement concernant les objets trouvés | RObjT | 1999-03-27 | 2007-01-01 |
 | [E 1 42](E%201%2042%20Loi%20limitant%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20%28LLAI%29.md) | Loi limitant l’acquisition d’immeubles | LLAI | 1959-04-01 | 1959-04-01 |
-| [E 1 43](E%201%2043%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%E2%80%A6%20%28LaLFAIE%29.md) | Loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger | LaLFAIE | 1997-12-06 | 1997-12-06 |
-| [E 1 46](E%201%2046%20Loi%20sur%20les%20rep%C3%A8res%20de%20la%20mensuration%20cadastrale%20%28LRMC%29.md) | Loi sur les repères de la mensuration cadastrale | LRMC | 2000-01-01 | 2000-01-01 |
+| [E 1 43](E%201%2043%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%E2%80%A6%20%28LaLFAIE%29.md) | Loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger | LaLFAIE | 1997-12-06 | 2007-01-27 |
+| [E 1 46](E%201%2046%20Loi%20sur%20les%20rep%C3%A8res%20de%20la%20mensuration%20cadastrale%20%28LRMC%29.md) | Loi sur les repères de la mensuration cadastrale | LRMC | 2000-01-01 | 2007-01-27 |
 | [E 1 46.03](E%201%2046.03%20R%C3%A8glement%20sur%20la%20direction%20cantonale%20de%20la%20mensuration%20officielle%20%28RDCMO%29.md) | Règlement sur la direction cantonale de la mensuration officielle | RDCMO | 2000-04-27 | 2006-02-28 |
 | [E 1 46.06](E%201%2046.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20de%20la%20direction%20cantonale%20de%20la%20mensuration%20officielle%20%28REmMO%29.md) | Règlement fixant le tarif des émoluments de la direction cantonale de la mensuration officielle | REmMO | 1997-06-19 | 2006-12-21 |
 | [E 1 47](E%201%2047%20Loi%20sur%20les%20frais%20d%27abornement%20en%20cas%20de%20r%C3%A9vision%20cadastrale%20officielle%20%28LFARCO%29.md) | Loi sur les frais d'abornement en cas de révision cadastrale officielle | LFARCO | 2000-01-01 | 2006-02-28 |

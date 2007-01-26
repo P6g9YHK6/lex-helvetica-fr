@@ -4,13 +4,13 @@ nr: "I 2 24"
 title: "Loi sur la vente à l'emporter des boissons alcooliques"
 short: "LVEBA"
 link: "https://www.lexfind.ch/fe/de/tol/31564"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-02-01"
 source_format: "pdf"
 ---
 
-# Loi sur la vente à l'emporter des boissons alcooliques
+# Loi sur la vente à l'emporter des boissons alcooliques (LVEBA)
 
 Tableau historique
 
@@ -47,7 +47,7 @@ Sont expressément réservées :
 
 ## Art. 5 Autorisation <a id="art-5"></a>
 
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'économie et de la santé (1) (ci-après le département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'économie et de la santé (1) (ci-après : le département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 
 ## Art. 6 Conditions personnelles <a id="art-6"></a>
 
@@ -63,7 +63,7 @@ L'autorisation est délivrée à condition que le requérant :
 L'autorisation d'exploiter est délivrée à condition que les locaux :
 
 - a) ne soient pas susceptibles de troubler concrètement l'ordre public, en particulier la tranquillité publique, du fait de leur construction, de leur aménagement et de leur implantation manifestement inappropriées;
-- b) fassent l'objet d'un préavis favorable du service de protection de la consommation.
+- b) fassent l'objet d'un préavis favorable du service de la consommation et des affaires vétérinaires.
 
 ## Art. 8 Caractéristiques de l'autorisation <a id="art-8"></a>
 
@@ -98,9 +98,9 @@ L'autorisation d'exploiter est délivrée à condition que les locaux :
 
 1 Si les circonstances le justifient, un officier de police peut procéder à la fermeture immédiate, avec apposition de scellés, pour une durée maximale de 4 jours, de tout commerce vendant des boissons distillées et fermentées à l'emporter, dans lequel survient une perturbation grave et flagrante de l'ordre public. Il fait rapport sans délai au département. 2 Le département peut en outre procéder à la fermeture, avec apposition de scellés, pour une durée maximum de 4 mois, de tout commerce vendant de boissons distillées et fermentées à l'emporter dont l'exploitation perturbe ou menace gravement l'ordre public, notamment la sécurité et la tranquillité publiques, ou, en dépit d'un avertissement, en cas de violation répétée des prescriptions. 3 La réouverture du commerce peut toutefois être autorisée par le département avant l'expiration de la durée pour laquelle la fermeture a été prononcée, si toutes les mesures ont été prises pour assainir l'établissement et en garantir une exploitation régulière.
 
-## Art. 15 Dispositions pénales <a id="art-15"></a>
+## Art. 15(2) Disposition pénale <a id="art-15"></a>
 
-Les contrevenants à la présente loi sont passibles des peines de police.
+Les contrevenants à la présente loi sont passibles de l'amende.
 
 ## Art. 16 Emoluments <a id="art-16"></a>
 
@@ -122,9 +122,10 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 22.01.2004 01.02.2005
 
-## Lsur la vente à l'emporter des boissons alcooliques
+## Lsur la vente à l’emporter des boissons alcooliques
 
-Modification :
+Modifications :
 
-| 1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (5) | 30.05.2006 | 30.05.2006 |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (5) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
+| 2. n.t. : 15 | 17.11.2006 | 27.01.2007 |
