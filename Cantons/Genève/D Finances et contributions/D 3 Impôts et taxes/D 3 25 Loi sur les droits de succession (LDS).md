@@ -4,13 +4,13 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2004-06-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
 ---
 
-# Loi sur les droits de succession
+# Loi sur les droits de succession (LDS)
 
 Tableau historique
 
@@ -27,9 +27,14 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 Les droits de succession sont un impôt perçu par l'administration de l'enregistrement, des droits de succession et du timbre, ci-après dénommée : administration de l'enregistrement et du timbre. 2 Cet impôt frappe :
 
 - a) toute transmission de biens résultant d'un décès ou d'une déclaration d'absence, à quelque titre que cette transmission ait lieu;
-- b) toute attribution de biens résultant de dispositions matrimoniales contractuelles déployant leur effet au moment du décès ou de la déclaration d'absence, et ayant pour conséquence d'accorder au conjoint survivant une quotité de biens supérieure à celle à laquelle il aurait eu droit si le partage s'était effectué en application des normes légales de liquidation du régime matrimonial adopté.
+- b) toute attribution de biens résultant de dispositions matrimoniales contractuelles déployant leur effet au moment du décès ou de la déclaration d'absence, et ayant pour conséquence d'accorder au conjoint survivant une quotité de biens supérieure à celle à laquelle il aurait eu droit si le partage s'était effectué en application des normes légales de liquidation du régime matrimonial adopté;
+- c) toute attribution de biens résultant d'une convention sur les biens, au sens de l'article 25, alinéa 1, de la loi fédérale sur le partenariat, du 18 juin 2004, déployant son effet au moment du décès ou de la déclaration d'absence et ayant pour conséquence d'accorder au partenaire enregistré survivant une quotité de biens supérieure à celle à laquelle il aurait eu droit en l'absence de toute convention.(29)
 
 3 Ces dispositions s'appliquent quels que soient le lieu et la date de la conclusion du contrat.
+
+### Art. 1A(29) Partenaires enregistrés <a id="art-1a"></a>
+
+1 Dans la présente loi, les partenaires enregistrés au sens de la loi fédérale sur le partenariat, du 18 juin 2004, ont le même statut que des conjoints. 2 Les dispositions de la présente loi relatives aux régimes matrimoniaux, à leurs aménagements contractuels et à leur liquidation sont applicables par analogie au régime des biens des partenaires enregistrés.
 
 ## Titre II Assujettissement
 
@@ -133,14 +138,12 @@ Principe Les immeubles et droits immobiliers sont estimés à leur valeur vénal
 - c) les rentes sur la tête du survivant des époux mariés sous le régime de la séparation de biens ou sous tout autre régime analogue, lorsque le capital constitutif de la rente a été payé des deniers du défunt;
 - d) les rentes réversibles en tout ou partie sur la tête de tout bénéficiaire.
 
-7 Les dispositions ci-dessus s'appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes. 8 Les primes payées par le bénéficiaire, de ses propres deniers, sont déduites à concurrence de la valeur capitalisée de la rente qui lui échoit. Conversion en capital 9 Pour le calcul des droits, la rente est convertie en capital, calculé d'après l'âge du ou des rentiers au moment de l'ouverture de leur droit, conformément au tableau de l'alinéa 12 du présent article. Réversibilité de l'exercice de l'usufruit - Cas analogues 10 Ces dispositions sont applicables au cas où l'exercice de l'usufruit est réversible et à toute autre transmission analogue, notamment aux institutions de fidéicommis et aux trusts. 11 Les assurances et rentes différées sont estimées à leur valeur de rachat. Capitalisation des rentes viagères et des pensions 12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
+7 Les dispositions ci-dessus s'appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes. 8 Les primes payées par le bénéficiaire, de ses propres deniers, sont déduites à concurrence de la valeur capitalisée de la rente qui lui échoit. Conversion en capital 9 Pour le calcul des droits, la rente est convertie en capital, calculé d'après l'âge du ou des rentiers au moment de l'ouverture de leur droit, conformément au tableau de l'alinéa 12 du présent article. Réversibilité de l'exercice de l'usufruit - Cas analogues 10 Ces dispositions sont applicables au cas où l'exercice de l'usufruit est réversible et à toute autre transmission analogue, notamment aux institutions de fidéicommis et aux trusts. Assurances et rentes différées 11 Les assurances et rentes différées sont estimées à leur valeur de rachat. Capitalisation des rentes viagères et des pensions 12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
 
-17 jusqu'à l'âge de 39 ans,
-
-15 de 40 à 44 ans,
-
-| 13 | fois la rente annuelle | de 45 à 49 ans, |
+| 17 | fois la rente annuelle | jusqu'à l'âge de 39 ans, |
 |---|---|---|
+| 15 | fois la rente annuelle | de 40 à 44 ans, |
+| 13 | fois la rente annuelle | de 45 à 49 ans, |
 | 11½ | fois la rente annuelle | de 50 à 54 ans, |
 | 10 | fois la rente annuelle | de 55 à 59 ans, |
 | 8½ | fois la rente annuelle | de 60 à 64 ans, |
@@ -180,7 +183,7 @@ Les droits de succession sont calculés :
 - b) sur les legs;
 - c) sur les assurances et rentes dévolues aux bénéficiaires et attributaires;
 - d) sur les avances d'hoirie et donations;
-- e) sur la part attribuée au conjoint, conformément à l'article 1, alinéa 2, lettre b.
+- e) sur la part attribuée au conjoint ou au partenaire enregistré, conformément à l'article 1, alinéa 2, lettres b et c. (29)
 
 ### Art. 17 1re catégorie : ligne directe, conjoint survivant et alliés(27) <a id="art-17"></a>
 
@@ -273,7 +276,7 @@ Lorsque la transmission a pour objet des biens grevés d'usufruit, a) l'usufruit
 - b) le détail des biens composant l'avoir brut du défunt; l'avoir des deux époux doit être déclaré intégralement, sauf en cas de séparation de biens;
 - c) les avances d'hoirie et donations résultant ou non d'actes enregistrés;
 - d) le régime matrimonial applicable et sa justification;
-- e) les reprises des époux et les attributions de biens résultant de dispositions matrimoniales contractuelles définies à l'article 1, alinéa 2, lettre b;
+- e) les reprises des époux ou des partenaires enregistrés et les attributions de biens résultant de dispositions contractuelles définies à l'article 1, alinéa 2, lettres b et c; (29)
 - f) les dettes du défunt dont il est justifié conformément à l'article 14;
 - g) l'actif net délaissé par le défunt;
 - h) la dévolution, c'est-à-dire l'état des parts héréditaires, des legs, des assurances et autres libéralités;
@@ -428,7 +431,7 @@ Celui qui, tenu par la présente loi de déposer une déclaration de succession,
 
 ### Art. 52 Poursuite pénale <a id="art-52"></a>
 
-1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut être en outre puni des arrêts et de l'amende. 2 Les arrêts sont d'un jour au moins et de trente jours au plus. 3 L'amende est au maximum de 2 000 F. 4 Les deux peines peuvent être cumulées. 5 Est passible des mêmes peines que l'auteur de la contravention, celui qui y incite ou qui, intentionnellement ou par négligence, y participe ou la favorise. 6 Ces dispositions s'appliquent également aux représentants mentionnés à l'article 53, alinéa 2. 7 Le Tribunal de police connaît des infractions prévues au présent article. 8 Le département des finances(21) adresse la plainte au procureur général qui décide de la poursuite pénale. 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours à la commission cantonale de recours ou à la Cour de justice, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés. 10 La prescription de l'action pénale ne court pas pendant la procédure de recours.
+1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut en outre être puni de l'amende. (28) 2 (28) 3 (28) 4 (28) 5 La complicité est punissable.(28) 6 Ces dispositions s'appliquent également aux représentants mentionnés à l'article 53, alinéa 2. 7 (28) 8 Le département des finances(21) adresse la plainte au procureur général qui décide de la poursuite pénale. 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours à la commission cantonale de recours ou à la Cour de justice, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés. 10 La prescription de l'action pénale ne court pas pendant la procédure de recours.
 
 ## Titre IX Paiement et recouvrement
 
@@ -539,11 +542,11 @@ Lieu 1 Les droits de succession sont payables à la caisse de l'Etat de Genève.
 - a) deux ans et trois mois à compter du jour du décès, en cas de perception insuffisante à la suite d'une estimation erronée d'un élément de la succession, d'une erreur de calcul ou de taxation ou de fausse indication sur les qualités et degrés de parenté des ayants droit;(14)
 - b) deux ans à compter du jour de la cessation d'exploitation en cas de reprise conformément à l'article 10A, alinéa 2; (13)
 - c) cinq ans à compter du jour du dépôt de la déclaration de succession à l'administration de l'enregistrement et du timbre, en cas d'omission ou de fausse déclaration des biens;(13)
-- d) dix ans à compter de la première présentation à l'administration de l'enregistrement et du timbre d'un acte constatant le décès, pour les successions non déclarées. (13) Prescription en matière pénale
+- d) dix ans à compter de la première présentation à l'administration de l'enregistrement et du timbre d'un acte constatant le décès, pour les successions non déclarées. (13)
 
-2 Sans préjudice des dispositions ci-dessus, les droits de succession, intérêts, amendes, frais, débours et émoluments se prescrivent par 5 ans à compter de l'envoi du bordereau. (4) 3 Les articles 129 à 142 du code des obligations sont applicables par analogie. (4) 4 L'action pénale pour fraude envers l'Etat se prescrit par un an à compter du jour du dépôt de la déclaration de succession. (4)
+2 Sans préjudice des dispositions ci-dessus, les droits de succession, intérêts, amendes, frais, débours et émoluments se prescrivent par 5 ans à compter de l'envoi du bordereau. (4) 3 Les articles 129 à 142 du code des obligations sont applicables par analogie. (4)
 
-## Titre XII Dispositions finales
+## Titre XII Dispositions finales et transitoires
 
 ### Art. 74(4) Clause abrogatoire <a id="art-74"></a>
 
@@ -582,7 +585,7 @@ Modifications et commentaire :
 
 a. : 67/4-5
 
-| a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d'Etat | 20.11.1970 | 20.11.1970 |
+| a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat | 20.11.1970 | 20.11.1970 |
 |---|---|---|
 | 7. n.t. : 6/1p | 19.02.1971 | 03.04.1971 |
 | 8. a. : 6/1o | 01.12.1972 | 01.01.1973 |
@@ -625,6 +628,10 @@ a. : 46, 50/6 (sous-note), 50/6
 
 08.02.2004 01.06.2004 27. n. : 6A, 12/13e, (d. : 17/1-8 17/2-9) 17/1; n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2; a. : 18
 
-Assurances et rentes différées
+| 28. n.t. : 52/1, 52/5; | 17.11.2006 | 27.01.2007 |
+|---|---|---|
 
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+a. : 52/2, 52/3, 52/4, 52/7, 73/4
+
+| 29. n. : 1/2c, 1A; n.t. : 16/e, 29/3e | 20.05.2007 | 01.01.2007 |
+|---|---|---|

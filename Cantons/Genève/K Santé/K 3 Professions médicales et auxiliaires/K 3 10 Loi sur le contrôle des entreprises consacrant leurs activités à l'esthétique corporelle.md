@@ -3,7 +3,7 @@ canton: "GE"
 nr: "K 3 10"
 title: "Loi sur le contrôle des entreprises consacrant leurs activités à l'esthétique corporelle"
 link: "https://www.lexfind.ch/fe/de/tol/31238"
-version_date: "2006-09-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -85,7 +85,7 @@ Les organes chargés par le Conseil d'Etat de l'exécution de la présente loi s
 - a) une sanction administrative sous forme d'une amende n'excédant pas 10 000 F;
 - b) une mesure de fermeture temporaire ou définitive de l'entreprise responsable de l'infraction.
 
-2 Le Conseil d'Etat est compétent pour infliger les sanctions prévues à l'alinéa 1. Toutefois, le département peut ordonner la fermeture temporaire en cas d'urgence. Sanctions pénales 3 Les dispositions de la loi pénale genevoise, du 20 septembre 1941, et du code pénal suisse, du 21 décembre 1937, sont réservées.
+2 Le Conseil d'Etat est compétent pour infliger les sanctions prévues à l'alinéa 1. Toutefois, le département peut ordonner la fermeture temporaire en cas d'urgence.
 
 ## Art. 10(3) <a id="art-10"></a>
 
@@ -101,7 +101,7 @@ Les personnes autorisées à pratiquer l'épilation esthétique par arrêté du 
 
 11.10.1984 01.04.1985
 
-## Lsur le contrôle des entreprises consacrant leurs activités à l'esthétique corporelle
+## Lsur le contrôle des entreprises consacrant leurs activités à l’esthétique corporelle
 
 Modifications :
 
@@ -111,3 +111,6 @@ Modifications :
 | 3. n. : 3/4; a. : 10 | 11.06.1999 | 01.01.2000 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (2) | 28.02.2006 | 28.02.2006 |
 | 5. n.t. : 7 | 07.04.2006 | 01.09.2006 |
+| 6. a. : 9 (sous-note), 9/3 | 17.11.2006 | 27.01.2007 |
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
