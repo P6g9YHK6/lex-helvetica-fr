@@ -4,13 +4,13 @@ nr: "E 6 20"
 title: "Loi réglementant la profession d'agent d'affaires"
 short: "LPAA"
 link: "https://www.lexfind.ch/fe/de/tol/31193"
-version_date: "2000-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi réglementant la profession d'agent d'affaires
+# Loi réglementant la profession d'agent d'affaires (LPAA)
 
 Tableau historique
 
@@ -37,7 +37,7 @@ La profession d'avocat et les fonctions de notaire et d'huissier judiciaire deme
 
 Est agent d'affaires soumis aux dispositions de la présente loi celui qui, par profession, agit en qualité de mandataire des parties auprès des offices des poursuites ou des faillites.
 
-## Art. 3bis(1) <a id="art-3bis"></a>
+## Art. 3A(1) <a id="art-3a"></a>
 
 Sont dispensés de l'obligation de solliciter l'autorisation prévue à l'article 1, lettre c :
 
@@ -61,9 +61,9 @@ Pour obtenir du Conseil d'Etat l'autorisation d'exercer la profession d'agent d'
 
 Les autorisations du Conseil d'Etat sont strictement personnelles et non transmissibles.
 
-## Art. 6 <a id="art-6"></a>
+## Art. 6(6) <a id="art-6"></a>
 
-1 Quiconque prend sans droit le titre d'agent d'affaires ou exerce cette profession est passible des arrêts de police jusqu'à trente jours et d'une amende pouvant s'élever jusqu'à 2 000 F ou de l'une de ces peines seulement. 2 La poursuite a lieu devant le Tribunal de police, conformément aux dispositions légales applicables en matière de contravention.
+Celui qui, sans droit, prend le titre d'agent d'affaires ou exerce cette profession sera puni de l'amende.
 
 ## Art. 7 <a id="art-7"></a>
 
@@ -77,7 +77,7 @@ Le Conseil d'Etat est chargé d'élaborer les règlements nécessaires à l'appl
 
 02.11.1927 14.12.1927
 
-## L réglementant la profession d'agent d'affaires
+## L réglementant la profession d’agent d’affaires
 
 Modifications :
 
@@ -87,3 +87,4 @@ Modifications :
 | 3. n.t. : 1/a | 15.03.1985 | 01.09.1985 |
 | 4. n. : 1/d; n.t. : 4/a | 12.09.1996 | 01.01.1997 |
 | 5. a. : 7/2 | 11.06.1999 | 01.01.2000 |
+| 6. n.t. : 6 | 17.11.2006 | 27.01.2007 |

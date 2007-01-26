@@ -4,7 +4,7 @@ nr: "M 3 45"
 title: "Loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 short: "LChiens"
 link: "https://www.lexfind.ch/fe/de/tol/31214"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -77,7 +77,7 @@ Le Conseil d'Etat, en collaboration avec les communes, et après consultation de
 
 #### Art. 11 Obligations du détenteur <a id="art-11"></a>
 
-1 Tout détenteur de chien est tenu de prendre les précautions nécessaires afin qu'il ne puisse pas lui échapper ou nuire au public ou aux animaux. 2 Il doit, en particulier, veiller à l'empêcher de mordre, menacer ou poursuivre le public - en particulier les enfants et les personnes âgées - ou les autres animaux.
+1 Tout détenteur de chien est tenu de prendre les précautions nécessaires afin qu'il ne puisse pas lui échapper ou nuire au public ou aux animaux. 2 Il doit, en particulier, veiller à l'empêcher de mordre, menacer ou poursuivre le public – en particulier les enfants et les personnes âgées – ou les autres animaux.
 
 #### Art. 12 Annonce obligatoire <a id="art-12"></a>
 
@@ -163,15 +163,13 @@ L'autorité compétente notifie aux intéressés les mesures qu'elle ordonne. El
 
 ### Art. 25 Amende administrative <a id="art-25"></a>
 
-1 Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 à 60 000 F. 2 La poursuite de ces contraventions se prescrit par 5 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie; la prescription absolue est de 7 ans et demi.
+1 Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 à 60 000 F. 2 Alors même qu'il n'en résulte aucun mal ni dommage, encourt la même peine celui qui, sans motif légitime, excite ou ne retient pas son chien lorsqu'il attaque, poursuit ou effraie les passants.(2) 3 L'action pénale se prescrit par 7 ans. (2)
 
 ### Art. 26 Constatation des infractions <a id="art-26"></a>
 
 1 Les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la loi et de son règlement d'application, notamment les agents de sécurité municipaux en ce qui concerne l'article 17, sont compétents pour prendre les dispositions nécessaires, afin de prévenir ou faire cesser les actes illicites et pour dresser des procès-verbaux de contravention. 2 Sous réserve des amendes infligées en vertu de l'article 17 par des agents de sécurité municipaux, les autres amendes sont infligées par le département, sans préjudice de plus fortes peines en cas de crimes, délits ou contraventions prévus, notamment, par la loi fédérale, et de tous dommages intérêts éventuels.
 
-### Art. 27 Dispositions pénales <a id="art-27"></a>
-
-Demeurent réservées les dispositions pénales prévues par la loi fédérale et la loi pénale genevoise, du 20 septembre 1941.
+### Art. 27(2) <a id="art-27"></a>
 
 ## Chapitre VII Dispositions finales
 
@@ -191,5 +189,6 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 Modifications :
 
-| 1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 12) | 30.05.2006 | 30.05.2006 |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (2, 12) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
+| 2. n. : 25/3; n.t. : 25/2; a. : 27 | 17.11.2006 | 27.01.2007 |

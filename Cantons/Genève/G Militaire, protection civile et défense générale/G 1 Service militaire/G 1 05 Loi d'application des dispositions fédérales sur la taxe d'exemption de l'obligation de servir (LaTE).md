@@ -4,13 +4,13 @@ nr: "G 1 05"
 title: "Loi d'application des dispositions fédérales sur la taxe d'exemption de l'obligation de servir"
 short: "LaTE"
 link: "https://www.lexfind.ch/fe/de/tol/31505"
-version_date: "1997-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
 ---
 
-# Loi d'application des dispositions fédérales sur la taxe d'exemption de l'obligation de servir(4)
+# Loi d'application des dispositions fédérales sur la taxe d'exemption de l'obligation de servir(4) (LaTE)
 
 Tableau historique
 
@@ -28,9 +28,9 @@ Le Conseil d'Etat est chargé de désigner l'autorité compétente en matière d
 
 Le Tribunal administratif est la juridiction compétente pour statuer sur les recours prévus par la loi.
 
-## Art. 3 Poursuite pénale et tribunal <a id="art-3"></a>
+## Art. 3(5) Poursuite pénale <a id="art-3"></a>
 
-1 Le procureur général est chargé de la poursuite pénale au sens de l'article 44, alinéa 2, 2 e phrase, de la loi. 2 Le Tribunal de police est compétent pour prononcer les peines privatives de liberté prévues à l'article 40 de la loi et statuer dans les cas visés à l'article 44, alinéa 4, de la loi. (3) 3 La transformation des amendes impayées en arrêts est régie par les dispositions du code de procédure pénale. (2)
+1 Le département chargé des affaires militaires est l'autorité cantonale chargée de la taxation au sens de l'article 44, alinéa 1, de la loi fédérale; il peut déléguer cette compétence à l'un de ses services. 2 Dans les limites de l'article 44, alinéa 3, de la loi fédérale, les articles 212 à 216 du code de procédure pénale s'appliquent. 3 Le procureur général est l'autorité chargée de la poursuite pénale au sens de l'article 44, alinéa 2, phrase 2, de la loi fédérale. 4 La loi sur l'organisation judiciaire détermine la juridiction de jugement compétente pour statuer lorsque le prévenu, conformément à l'article 44, alinéa 4, de la loi fédérale, demande à être jugé par un tribunal.
 
 ## Art. 4 Dispositions d'exécution <a id="art-4"></a>
 
@@ -44,7 +44,7 @@ La présente loi entre en vigueur avec effet rétroactif au 1 er janvier 1960.
 
 14.01.1961 01.01.1960
 
-## L d'application des dispositions fédérales sur la taxe d'exemption de l'obligation de servir
+## L d’application des dispositions fédérales sur la taxe d’exemption de l’obligation de servir
 
 Modifications :
 
@@ -53,3 +53,4 @@ Modifications :
 | 2. n. : 3/3; n.t. : 1°cons., 3/2 | 16.01.1976 | 28.02.1976 |
 | 3. n. : 2°cons.; n.t. : 1°cons., 3/2; a. : 5/2 | 19.01.1995 | 01.01.1995 |
 | 4. n.t. : intitulé de la loi, 1°-2°cons., 1 | 12.12.1996 | 01.01.1997 |
+| 5. n.t. : 3 | 17.11.2006 | 27.01.2007 |

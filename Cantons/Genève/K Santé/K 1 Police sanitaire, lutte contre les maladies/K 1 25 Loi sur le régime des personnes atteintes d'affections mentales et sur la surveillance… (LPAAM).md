@@ -4,13 +4,13 @@ nr: "K 1 25"
 title: "Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques"
 short: "LPAAM"
 link: "https://www.lexfind.ch/fe/de/tol/31220"
-version_date: "2006-09-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
 ---
 
-# Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques
+# Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques (LPAAM)
 
 Tableau historique
 
@@ -74,15 +74,19 @@ ainsi que 2 médecins-psychiatres suppléants et un suppléant pour chacune des 
 
 #### Art. 37(9) <a id="art-37"></a>
 
-### Chapitre IV(9)
+### Chapitre IV(10) Amende
 
-### [Art. 38, 39](9)
+#### Art. 38(10) Amende <a id="art-38"></a>
+
+1 Tout contrevenant à la présente loi sera puni de l'amende. 2 Dans les cas graves, l'amende peut être portée jusqu'à 20 000 F au plus.
+
+#### Art. 39(9) <a id="art-39"></a>
 
 ### Chapitre V(9)
 
 #### Art. 40(9) <a id="art-40"></a>
 
-## Chapitre VI Dispositions transitoires et finales
+## Chapitre VI Dispositions finales et transitoires
 
 ### Art. 41 Dispositions d'exécution <a id="art-41"></a>
 
@@ -96,7 +100,7 @@ La loi sur le régime des personnes atteintes d'affections mentales, du 14 mars 
 
 1 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 2 L'article 37 ne déploie ses effets qu'à l'entrée en vigueur du chapitre VI « de la privation de liberté à des fins d'assistance » du titre dixième du code civil.
 
-### Art. 44 Disposition transitoire <a id="art-44"></a>
+### Art. 44 Dispositions transitoires <a id="art-44"></a>
 
 Les délais prévus à l'article 15, alinéa 2, courent dès l'entrée en vigueur de la présente loi.
 
@@ -104,7 +108,7 @@ Les délais prévus à l'article 15, alinéa 2, courent dès l'entrée en vigueu
 
 07.12.1979 01.07.1980
 
-### Lsur le régime des personnes atteintes d'affections mentales et sur la surveillance des
+### Lsur le régime des personnes atteintes d’affections mentales et sur la surveillance des
 
 Modifications :
 
@@ -127,3 +131,4 @@ chap. III (24-35); n.t. : chap. III, 23/2, 33/1, 34; a. : 23/3-4
 |---|---|---|
 | 8. n. : 15A; a. : 15/7 | 05.10.2001 | 01.03.2002 |
 | 9. a. : 1-8, 9/1, 9/3, 10-14, 16/2, 16/5-6, 17, 18, 20-36, 37-40 | 07.04.2006 | 01.09.2006 |
+| 10. n. : chap. IV, 38 | 17.11.2006 | 27.01.2007 |

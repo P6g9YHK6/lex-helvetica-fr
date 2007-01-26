@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l'organisation et le personnel de la prison"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2006-02-28"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Champ d'application <a id="art-1"></a>
 
-1 La présente loi détermine l'organisation de la prison, ainsi que les droits et obligations du personnel. 2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et à son règlement d'application.(8) 3 Le Conseil d'Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. Il détermine le droit de recours de ces dernières conformément aux articles 12A et 12B de la loi sur l'exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941.(9) 4 Sont réservées en particulier les dispositions du droit fédéral, des concordats conclus entre l'Etat de Genève et d'autres cantons, ainsi que du code de procédure pénale, du 29 septembre 1977.
+1 La présente loi détermine l'organisation de la prison, ainsi que les droits et obligations du personnel. 2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et à son règlement d'application.(8) 3 Le Conseil d'Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. (13) 4 Sont réservées en particulier les dispositions du droit fédéral, des concordats conclus entre l'Etat de Genève et d'autres cantons, ainsi que du code de procédure pénale, du 29 septembre 1977.
 
 ## Chapitre II Organisation
 
@@ -169,11 +169,15 @@ Sous réserve des dispositions spéciales de la présente loi, les traitements d
 Les traitements sont fixés comme suit :
 
 - a) directeur, directeur adjoint et autres membres du conseil de direction: selon décision du Conseil d'Etat, en application des articles 4, alinéa 2, 11 et 12 de la loi sur le traitement du personnel de l'Etat;
-- b) autres fonctionnaires : 1° gardien sous-chef et surveillante-chef classe 17
+- b) autres fonctionnaires :
+
+| 1° | gardien sous-chef et surveillante-chef | classe 17 |
+|---|---|---|
 
 (pos. 8 à 11)
 
-2° gardien principal et surveillante principale classe 16
+| 2° | gardien principal et surveillante principale | classe 16 |
+|---|---|---|
 
 (pos. 8 à 12)
 
@@ -254,7 +258,7 @@ La loi concernant le personnel de la prison, du 5 juillet 1958, est abrogée.
 
 21.06.1984 25.08.1984
 
-### Lsur l'organisation et le personnel de la prison
+### Lsur l’organisation et le personnel de la prison
 
 Modifications :
 
@@ -273,3 +277,4 @@ Modifications :
 | 02.11.2001 | 22.12.2001 |
 | 11. n. : (d. : 8A | 8B) 8A; n.t. : 2, 4/1, 8/1 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (4) | 28.02.2006 | 28.02.2006 |
+| 13. a. : 1/3 phr. 2 | 17.11.2006 | 27.01.2007 |
