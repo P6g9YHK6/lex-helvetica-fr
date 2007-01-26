@@ -4,13 +4,13 @@ nr: "C 4 10"
 title: "Loi sur le culte extérieur"
 short: "LCExt"
 link: "https://www.lexfind.ch/fe/de/tol/31597"
-version_date: "1875-09-03"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "1875-09-03"
 source_format: "pdf"
 ---
 
-# Loi sur le culte extérieur
+# Loi sur le culte extérieur (LCExt)
 
 Tableau historique
 
@@ -32,9 +32,9 @@ Est excepté de cette interdiction le service divin prescrit, pour les troupes, 
 
 Le port de tout costume ecclésiastique ou appartenant à un ordre religieux est interdit sur la voie publique à toute personne ayant un domicile ou une résidence dans le canton.
 
-## Art. 4 <a id="art-4"></a>
+## Art. 4(1) <a id="art-4"></a>
 
-Les contrevenants sont passibles des peines d'un à dix jours d'arrêts de police et de 10 à 50 F d'amende.
+Les contrevenants seront punis de l'amende.
 
 ## Art. 5 <a id="art-5"></a>
 
@@ -50,6 +50,7 @@ Sont abrogées toutes les dispositions des lois et règlements contraires à la 
 
 ## Lsur le culte extérieur
 
-Modification : néant
+Modification :
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 1. n.t. : 4 | 17.11.2006 | 27.01.2007 |
+|---|---|---|
