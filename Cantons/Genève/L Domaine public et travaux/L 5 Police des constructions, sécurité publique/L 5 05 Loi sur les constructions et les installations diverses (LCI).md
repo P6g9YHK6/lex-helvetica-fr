@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -145,7 +145,9 @@ Le département peut refuser les autorisations prévues à l'article 1 lorsqu'un
 - a) l'adoption préalable d'un projet de division parcellaire et d'un plan localisé de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929;
 - b) l'équipement préalable des terrains, notamment à la construction de chemins et à l'établissement d'installations d'épuration des eaux usées, d'égouts et de canalisations industrielles;
 - c) l'exécution d'un remaniement parcellaire, si ce dernier est nécessaire à la réalisation du plan localisé de quartier;
-- d) la création d'emplacements couverts ou non pour véhicules à moteur et de garages pour bicyclettes ou voitures d'enfants. 2 Dans la cinquième zone résidentielle, le Conseil d'Etat sur proposition de la commune et après consultation des propriétaires intéressés, peut, en cas d'insuffisance des équipements socio-culturels communaux tels qu'écoles, délimiter, dans des secteurs se prêtant à des opérations de lotissement importantes, des périmètres à l'intérieur desquels le département est autorisé à surseoir, pendant une période déterminée, mais au maximum de 5 ans, à la délivrance d'autorisations de construire.
+- d) la création d'emplacements couverts ou non pour véhicules à moteur et de garages pour bicyclettes ou voitures d'enfants.
+
+2 Dans la cinquième zone résidentielle, le Conseil d'Etat sur proposition de la commune et après consultation des propriétaires intéressés, peut, en cas d'insuffisance des équipements socio-culturels communaux tels qu'écoles, délimiter, dans des secteurs se prêtant à des opérations de lotissement importantes, des périmètres à l'intérieur desquels le département est autorisé à surseoir, pendant une période déterminée, mais au maximum de 5 ans, à la délivrance d'autorisations de construire.
 
 ## Titre II Dispositions applicables dans les différentes zones
 
@@ -165,15 +167,7 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements
 
-(H ≤5 D + 3).
-
-4
-
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu'en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
-
-(H ≤5 D + 3 ≤ 18).
-
-3
 
 ## Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -185,14 +179,12 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m
 
-(D ≥H − 3 ).
-
-5
-
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 3 Sous réserve des dispositions des articles 20, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(7) 4 Les distances entre constructions et limites de propriétés ou entre 2 constructions doivent être également appliquées aux angles de ces constructions. 5 Toutefois, sur préavis de la commission d'architecture, le département peut déroger aux dispositions de l'alinéa précédent, aux conditions fixées par le règlement d'application, lorsqu'il s'agit :
 
 - a) d'achever un aménagement ou un groupe d'immeubles dont la construction a été autorisée avant le 1er mai 1940;
-- b) d'édifier, de manière ininterrompue, un groupe de bâtiments contigus sur une seule parcelle ou sur des parcelles formant un ensemble. L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
+- b) d'édifier, de manière ininterrompue, un groupe de bâtiments contigus sur une seule parcelle ou sur des parcelles formant un ensemble.
+
+L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
 
 ## Chapitre II Deuxième zone
 
@@ -216,8 +208,6 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
 
-(D ≥H − 3 ).
-
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 3 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≤ 4).(7) 4 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
 
 ## Chapitre III Troisième zone
@@ -232,15 +222,7 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les trois quarts de la distance fixée entre les alignements
 
-(H ≤3 D + 3).
-
-4
-
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29
-
-(H ≤5 D + 3).
-
-3
 
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 21).(7)
 
@@ -251,15 +233,13 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 1 Les constructions ne peuvent être édifiées au-dessus du sol, à la limite de propriétés privées, que sur une profondeur de 20 m mesurée :
 
 - a) soit de l'alignement de construction fixé le long des voies publiques ou privées;
-- b) soit de part et d'autre de l'axe des implantations fixé par les plans d'aménagement et d'extension. 2 Le département peut cependant autoriser des constructions à la limite de propriétés privées, au-delà des 20 m spécifiés ci-dessus, lorsque 2 propriétaires se sont mis d'accord pour édifier simultanément des constructions contiguës et de même hauteur, ou lorsqu'un propriétaire veut adosser une nouvelle construction à un mur en attente. 3 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai maximum de 10 ans.
+- b) soit de part et d'autre de l'axe des implantations fixé par les plans d'aménagement et d'extension.
+
+2 Le département peut cependant autoriser des constructions à la limite de propriétés privées, au-delà des 20 m spécifiés ci-dessus, lorsque 2 propriétaires se sont mis d'accord pour édifier simultanément des constructions contiguës et de même hauteur, ou lorsqu'un propriétaire veut adosser une nouvelle construction à un mur en attente. 3 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai maximum de 10 ans.
 
 ### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
-
-(D ≥3 [H − 3]).
-
-5
 
 2 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7) 3 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
 
@@ -278,10 +258,6 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 ### Art. 32 Dimensions du gabarit <a id="art-32"></a>
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements
-
-(H ≤1 D).
-
-2
 
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 34 (H ≤ D). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
 
@@ -427,7 +403,9 @@ Les immeubles d'habitation doivent être pourvus d'une installation de buanderie
 - c) des garages de dimensions modestes, lorsque ceux-ci font partie intégrante du bâtiment principal;
 - d) des serres, jardins d'hiver ou constructions analogues en matériaux légers et de dimensions modestes. 4 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l'harmonie et l'aménagement du quartier, le département :
 - a) peut autoriser, après consultation de la commune et de la commission d'architecture, un projet de construction en ordre contigu dont la surface de plancher habitable n'excède pas 25% de la surface du terrain, 27,5% lorsque la construction est de haut standard énergétique, reconnue comme telle par le service compétent;
-- b) peut autoriser exceptionnellement, avec l'accord de la commune, exprimé sous la forme d'une délibération municipale, et après consultation de la commission d'architecture, un projet de construction en ordre contigu ou sous forme d'habitat groupe dont la surface de plancher habitable n'excède pas 40% de la surface du terrain, 44% lorsque la construction est de haut standard énergétique, reconnue comme telle par le service compétent. Si le projet de construction est instruit sous forme de demande préalable, les préavis et la délibération municipale font expressément mention de la possibilité d'augmenter le taux d'utilisation du sol lorsque la construction est de haut standard énergétique.(35) 5 L'application de l'alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l'article 5 de la loi générale sur les zones de développement, du 29 juin 1957. 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu'une construction comprend plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la somme des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments. 7 Les constructions de peu d'importance ne sont pas prises en considération pour le calcul du rapport des surfaces.(7) 8 La surface des constructions en sous-sol, exprimée en m2 de plancher brut, ne doit pas excéder la surface de plancher hors sol qui peut être autorisée en application de l'alinéa 1.(3) 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu d'importance, ne peut excéder le 20% de la surface de la parcelle.(3) 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet de renoncer à l'édification de constructions de peu d'importance à destination de garages en surface.(3) 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu'aux bâtiments ou installations d'intérêt général dont l'emplacement est imposé par leur destination.(3)
+- b) peut autoriser exceptionnellement, avec l'accord de la commune, exprimé sous la forme d'une délibération municipale, et après consultation de la commission d'architecture, un projet de construction en ordre contigu ou sous forme d'habitat groupe dont la surface de plancher habitable n'excède pas 40% de la surface du terrain, 44% lorsque la construction est de haut standard énergétique, reconnue comme telle par le service compétent. Si le projet de construction est instruit sous forme de demande préalable, les préavis et la délibération municipale font expressément mention de la possibilité d'augmenter le taux d'utilisation du sol lorsque la construction est de haut standard énergétique.(35)
+
+5 L'application de l'alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l'article 5 de la loi générale sur les zones de développement, du 29 juin 1957. 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu'une construction comprend plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la somme des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments. 7 Les constructions de peu d'importance ne sont pas prises en considération pour le calcul du rapport des surfaces.(7) 8 La surface des constructions en sous-sol, exprimée en m2 de plancher brut, ne doit pas excéder la surface de plancher hors sol qui peut être autorisée en application de l'alinéa 1.(3) 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu d'importance, ne peut excéder le 20% de la surface de la parcelle.(3) 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet de renoncer à l'édification de constructions de peu d'importance à destination de garages en surface.(3) 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu'aux bâtiments ou installations d'intérêt général dont l'emplacement est imposé par leur destination.(3)
 
 ## Section 2 Gabarit de hauteur des constructions
 
@@ -438,10 +416,6 @@ Les immeubles d'habitation doivent être pourvus d'une installation de buanderie
 ### Art. 61 Dimensions du gabarit <a id="art-61"></a>
 
 1 Les dimensions verticales des constructions sont fonction du nombre d'étages, selon les dispositions de l'article 62. 2 Toutefois, à front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements
-
-(H ≤1 D).
-
-2
 
 3 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 69 (H ≤ D). 4 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 10 m au niveau supérieur de la dalle de couverture; restent toutefois réservées les dispositions des plans localisés de quartier et celles des articles 10 et 11 en ce qui concerne les constructions agricoles et les édifices d'utilité publique, notamment les églises, les salles de réunions et les cliniques.
 
@@ -637,7 +611,9 @@ Sous réserve de l'article 93A, les dispositions des articles 18 à 21 et 35 à 
 
 - a) 2 titulaires et 1 suppléant sur proposition de la commune de Carouge;
 - b) 2 titulaires et 1 suppléant sur proposition de la commission des monuments, de la nature et des sites;
-- c) 1 titulaire et 1 suppléant sur proposition de la commission d'architecture. 3 La durée de la fonction des membres titulaires et suppléants est en principe de 4 ans, coïncidant avec celle de chaque législature.
+- c) 1 titulaire et 1 suppléant sur proposition de la commission d'architecture.
+
+3 La durée de la fonction des membres titulaires et suppléants est en principe de 4 ans, coïncidant avec celle de chaque législature.
 
 ### § 2 Dispositions spéciales <a id="art-2"></a>
 
@@ -661,8 +637,6 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
 
-(D ≥2 H ≥ 4). 3
-
 2 Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.
 
 ### Art. 102 Vides d'étages <a id="art-102"></a>
@@ -685,7 +659,7 @@ L'Etat de Genève et la commune de Carouge peuvent, dans des cas et à des condi
 
 ### Art. 105 Limites de zone <a id="art-105"></a>
 
-Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d'Etat sur préavis du département du territoire(37), de la commune intéressée, de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
+Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d'Etat sur préavis du département du territoire,(37) de la commune intéressée, de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
 
 ### Art. 106 Dispositions spéciales <a id="art-106"></a>
 
@@ -841,7 +815,11 @@ Lorsqu'il a ordonné une des mesures prévues au présent titre V, le départeme
 
 - a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
-- c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci. 2 Le montant maximum de l'amende est de 20 000 F lorsqu'une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales. 3 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction, la violation des prescriptions susmentionnées par cupidité et les cas de récidive constituant notamment des circonstances aggravantes. 4 En outre, les gains et avantages procurés par l'infraction sont confisqués conformément à l'article 58 du code pénal suisse, sauf dans les cas visés à l'alinéa 2. 5 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. 6 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 3 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie, la prescription absolue étant de 5 ans.(7)
+- c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci. 2 Le montant maximum de l'amende est de 20 000 F lorsqu'une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales.
+
+## 3 (38) 4 (38)
+
+5 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. 6 L'action pénale se prescrit par 5 ans.(38)
 
 ### Art. 138 Procès-verbaux <a id="art-138"></a>
 
@@ -1004,3 +982,4 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 | 35. n.t. : 59/1, 59/4 | 27.08.2004 | 26.10.2004 |
 | 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 | 17.02.2006 | 29.04.2006 |
 | 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) | 30.05.2006 | 30.05.2006 |
+| 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 | 27.01.2007 |

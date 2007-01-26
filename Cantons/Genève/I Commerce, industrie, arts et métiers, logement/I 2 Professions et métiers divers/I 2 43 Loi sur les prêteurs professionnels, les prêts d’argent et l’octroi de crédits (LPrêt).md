@@ -4,13 +4,13 @@ nr: "I 2 43"
 title: "Loi sur les prêteurs professionnels, les prêts d’argent et l’octroi de crédits"
 short: "LPrêt"
 link: "https://www.lexfind.ch/fe/de/tol/31566"
-version_date: "2004-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits
+# Loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits (LPrêt)
 
 Tableau historique
 
@@ -18,7 +18,7 @@ du 24 octobre 2003
 
 (Entrée en vigueur : 1er janvier 2004)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur le crédit à la consommation, du 23 mars 2001, notamment son article 39; vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation, du 6 novembre 2002; vu l'article 99 de la Constitution de la République et canton de Genève, du 24 mai 1847; vu l'article 2, lettre f, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur le crédit à la consommation, du 23 mars 2001, notamment son article 39; vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation, du 6 novembre 2002; vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847; vu l'article 2, lettre f, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, décrète ce qui suit :
 
 ## Chapitre I Autorisation
 
@@ -36,15 +36,15 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ## Chapitre II Sanctions pénales
 
-### Art. 4 Peines de police <a id="art-4"></a>
+### Art. 4(1) Amende <a id="art-4"></a>
 
-Tout contrevenant aux dispositions de la présente loi ou de son règlement d'exécution est passible des peines de police au sens de l'article 37, chiffre 49, de la loi pénale genevoise, du 20 septembre 1941.
+Tout contrevenant aux dispositions de la présente loi ou de son règlement d'exécution est passible de l'amende.
 
 ### Art. 5 Personnes morales - Sociétés commerciales <a id="art-5"></a>
 
 1 Si l'infraction est commise dans la gestion d'une personne morale, la poursuite pénale est exercée contre les directeurs, fondés de pouvoir, membres de l'administration ou d'un organe de contrôle, liquidateurs ou gérants, qui ont commis l'infraction. 2 Si l'infraction est commise dans la gestion d'une société en nom collectif ou d'une société en commandite, la poursuite pénale est exercée contre les sociétaires, directeurs, fondés de pouvoir ou liquidateurs qui ont commis l'infraction. La société en nom collectif, la société en commandite ou la personne morale répond solidairement du paiement de l'amende et des frais.
 
-## Chapitre III Dispositions finales
+## Chapitre III Dispositions finales et transitoires
 
 ### Art. 6 Dispositions d'application <a id="art-6"></a>
 
@@ -65,6 +65,9 @@ La présente loi entre en vigueur le 1 er janvier 2004.
 
 24.10.2003 01.01.2004
 
-## L sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits
+## L sur les prêteurs professionnels, les prêts d’argent et l’octroi de crédits
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 4 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

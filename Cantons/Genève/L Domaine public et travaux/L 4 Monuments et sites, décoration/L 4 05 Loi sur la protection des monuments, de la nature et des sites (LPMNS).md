@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2005-08-04"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -141,7 +141,7 @@ Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20,
 
 ### Art. 24(11) Droit de préemption <a id="art-24"></a>
 
-1 La commune du lieu de situation, subsidiairement l'Etat, bénéficie d'un droit de préemption légal sur les immeubles classés lorsque leur propriétaire entend les aliéner à titre onéreux. Mention de ce droit est faite au registre foncier. Procédure - Avis 2 Le propriétaire qui aliène à titre onéreux ou promet d'aliéner avec octroi d'un droit d'emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le Conseil d'Etat, au plus tard dès le dépôt de l'acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte. 3 Lorsque la commune ou le Conseil d'Etat envisage d'exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens. Décision 4 Dans le délai de 60 jours à compter de la date du dépôt de l'acte au registre foncier, la commune notifie, de manière séparée, aux parties liées par l'acte, sa décision soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte. Elle avise simultanément le Conseil d'Etat de sa détermination. 5 Si l'avis et la copie de l'acte visés à l'alinéa 2 parviennent à la commune et au Conseil d'Etat postérieurement à la date du dépôt de l'acte au registre foncier, le délai de 60 jours ne commence à courir qu'après réception de cet avis et de la copie de l'acte. 6 Dans l'hypothèse où la commune renonce à exercer son droit de préemption, le Conseil d'Etat, dans le délai de 30 jours, notifie à son tour, de manière séparée, aux parties liées par l'acte, sa décision, soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte.
+1 La commune du lieu de situation, subsidiairement l'Etat, bénéficie d'un droit de préemption légal sur les immeubles classés lorsque leur propriétaire entend les aliéner à titre onéreux. Mention de ce droit est faite au registre foncier. Procédure – Avis 2 Le propriétaire qui aliène à titre onéreux ou promet d'aliéner avec octroi d'un droit d'emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le Conseil d'Etat, au plus tard dès le dépôt de l'acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte. 3 Lorsque la commune ou le Conseil d'Etat envisage d'exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens. Décision 4 Dans le délai de 60 jours à compter de la date du dépôt de l'acte au registre foncier, la commune notifie, de manière séparée, aux parties liées par l'acte, sa décision soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte. Elle avise simultanément le Conseil d'Etat de sa détermination. 5 Si l'avis et la copie de l'acte visés à l'alinéa 2 parviennent à la commune et au Conseil d'Etat postérieurement à la date du dépôt de l'acte au registre foncier, le délai de 60 jours ne commence à courir qu'après réception de cet avis et de la copie de l'acte. 6 Dans l'hypothèse où la commune renonce à exercer son droit de préemption, le Conseil d'Etat, dans le délai de 30 jours, notifie à son tour, de manière séparée, aux parties liées par l'acte, sa décision, soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte.
 
 ### Art. 25 Expropriation <a id="art-25"></a>
 
@@ -269,7 +269,7 @@ Les dispositions de la présente section ont pour but d'encourager la restaurati
 
 ### Art. 42C Bâtiments dignes d'intérêt(22) <a id="art-42c"></a>
 
-Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en principe entendre : - tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XXe siècle, qui de ce fait doit être maintenu; - tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine; - à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou historique.
+Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en principe entendre : – tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XXe siècle, qui de ce fait doit être maintenu; – tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine; – à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou historique.
 
 ### Art. 42D(26) Utilisation du crédit <a id="art-42d"></a>
 
@@ -370,7 +370,7 @@ L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de 
 
 - a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
-- c) aux ordres donnés par l'autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci. 2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. 3 Les amendes sont infligées par l'autorité compétente sans préjudice de plus fortes peines en cas de crimes ou délits ou de tous dommages-intérêts. 4 En dérogation à l'article 17 de la loi pénale genevoise, du 20 septembre 1941, la poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du code pénal suisse, du 21 décembre 1937, sont applicables par analogie, la prescription absolue étant de 7 ans et demi.(14)
+- c) aux ordres donnés par l'autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci. 2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. 3 Les amendes sont infligées par l'autorité compétente sans préjudice de plus fortes peines en cas de crimes ou délits ou de tous dommages-intérêts. 4 L'action pénale se prescrit par 7 ans. (28)
 
 ### Art. 57 Procès-verbaux <a id="art-57"></a>
 
@@ -529,3 +529,6 @@ n.t. : 10/3, 13/1
 | 27. n. : (d. : 7/4-9 | 7/5-10) 7/4, 39; |
 
 n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
+
+| 28. n.t. : 56/4 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

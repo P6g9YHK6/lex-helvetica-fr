@@ -4,13 +4,13 @@ nr: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 short: "LISP"
 link: "https://www.lexfind.ch/fe/de/tol/31309"
-version_date: "2002-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur l'imposition à la source des personnes physiques et morales
+# Loi sur l'imposition à la source des personnes physiques et morales (LISP)
 
 Tableau historique
 
@@ -66,8 +66,9 @@ Les travailleurs, y compris les enfants mineurs, qui, sans être domiciliés ni 
 |---|---|---|
 | 12,6% pour des recettes journalières de | 501 F à 1 000 F |
 | 15% | pour des recettes journalières de | 1 001 F à 3 000 F |
+| 18% | pour des recettes journalières supérieures à 3 000 F |
 
-18% pour des recettes journalières supérieures à 3 000 F 3 Les recettes journalières comprennent les recettes brutes, y compris tous les revenus accessoires et les indemnités, déduction faite des frais d'acquisition. 4 L'organisateur du spectacle dans le canton est solidairement responsable du paiement de l'impôt.
+3 Les recettes journalières comprennent les recettes brutes, y compris tous les revenus accessoires et les indemnités, déduction faite des frais d'acquisition. 4 L'organisateur du spectacle dans le canton est solidairement responsable du paiement de l'impôt.
 
 ### Art. 9 Administrateurs <a id="art-9"></a>
 
@@ -146,21 +147,21 @@ La procédure de recours est régie par les dispositions des articles 49 et 53 d
 
 ### Art. 25 Violation des obligations de procédure <a id="art-25"></a>
 
-Celui qui, malgré sommation, manque intentionnellement ou par négligence à une obligation qui lui incombe est puni d'une amende de 1000 F au plus; dans les cas graves ou de récidive, l'amende est de 10 000 F au plus.
+Celui qui, malgré sommation, manque intentionnellement ou par négligence à une obligation qui lui incombe est puni d'une amende de 1 000 F au plus; dans les cas graves ou de récidive, l'amende est de 10 000 F au plus.
 
 ### Art. 26(3) Soustraction d'impôt <a id="art-26"></a>
 
 1 Celui qui, tenu de percevoir l'impôt à la source, ne le retient pas ou ne retient qu'un montant insuffisant, que ce soit intentionnellement ou par négligence, est puni d'une amende. 2 En règle générale, l'amende est fixée au montant de l'impôt soustrait. Si la faute est légère, l'amende peut être réduite jusqu'au tiers de ce montant; si la faute est grave, elle peut au plus être triplée.
 
-### Art. 27 Détournement de l'impôt à la source <a id="art-27"></a>
+### Art. 27(4) Détournement de l'impôt à la source <a id="art-27"></a>
 
-Celui qui, tenu de percevoir l'impôt à la source, détourne à son profit ou à celui d'un tiers les montants perçus, est puni de l'emprisonnement ou d'une amende jusqu'à 30 000 F. 2 Le Tribunal de police est compétent.(1)
+Celui qui, tenu de percevoir l'impôt à la source, détourne à son profit ou à celui d'un tiers les montants perçus sera puni d'une peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.
 
 ### Art. 27A(3) Droit subsidiaire <a id="art-27a"></a>
 
 Dans la mesure où la présente loi ne contient pas de dispositions spéciales, les dispositions pertinentes de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie.
 
-## Chapitre V Dispositions finales
+## Chapitre V Dispositions finales et transitoires
 
 ### Art. 28 Règlement d'exécution <a id="art-28"></a>
 
@@ -174,7 +175,7 @@ La présente loi entre en vigueur le 1 er janvier 1995.
 
 23.09.1994 01.01.1995
 
-## L sur l'imposition à la source des personnes physiques et morales
+## L sur l’imposition à la source des personnes physiques et morales
 
 Modifications :
 
@@ -182,3 +183,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 10/3, 11/3 | 22.09.2000 | 01.01.2001 |
 | 3. n. : 27A; n.t. : 22, 24, 26 | 04.10.2001 | 01.01.2002 |
+| 4. n.t. : 27 | 17.11.2006 | 27.01.2007 |

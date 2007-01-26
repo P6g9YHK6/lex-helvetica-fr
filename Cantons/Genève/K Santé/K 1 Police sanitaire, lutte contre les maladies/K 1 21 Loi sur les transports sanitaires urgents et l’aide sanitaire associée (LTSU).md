@@ -4,13 +4,13 @@ nr: "K 1 21"
 title: "Loi sur les transports sanitaires urgents et l’aide sanitaire associée"
 short: "LTSU"
 link: "https://www.lexfind.ch/fe/de/tol/31627"
-version_date: "2006-09-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
 ---
 
-# Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents
+# Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents (LTSU)
 
 Tableau historique
 
@@ -112,9 +112,7 @@ En cas d'infraction aux dispositions de la présente loi et de ses dispositions 
 
 1 La loi sur la procédure administrative, du 12 septembre 1985, est applicable. 2 Le Tribunal administratif est compétent pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions d'exécution.
 
-## Art. 16 Sanctions pénales <a id="art-16"></a>
-
-Les contrevenants à la présente loi sont passibles des amendes ou des arrêts au sens de la loi pénale genevoise, du 20 décembre 1941, sous réserve des dispositions du code pénal suisse, du 21 décembre 1937.
+## Art. 16(4) <a id="art-16"></a>
 
 ## Art. 17 Entrée en vigueur <a id="art-17"></a>
 
@@ -141,3 +139,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (14) | 28.02.2006 | 28.02.2006 |
 | 3. n.t. : 4/a | 07.04.2006 | 01.09.2006 |
+| 4. a. : 16 | 17.11.2006 | 27.01.2007 |

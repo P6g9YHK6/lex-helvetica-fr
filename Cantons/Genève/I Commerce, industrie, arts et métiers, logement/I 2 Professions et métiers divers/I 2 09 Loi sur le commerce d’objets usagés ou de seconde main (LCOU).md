@@ -4,13 +4,13 @@ nr: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 short: "LCOU"
 link: "https://www.lexfind.ch/fe/de/tol/31152"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur le commerce d'objets usagés ou de seconde main
+# Loi sur le commerce d'objets usagés ou de seconde main (LCOU)
 
 Tableau historique
 
@@ -88,7 +88,7 @@ Le registre, ainsi que la marchandise, doivent être présentés aux services de
 
 - a) l'avertissement;
 - b) la suspension de l'autorisation pour 1 à 6 mois;
-- c) le retrait de l'autorisation. 2 Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne qui enfreint la loi ou ses dispositions d'application. 3 L'amende peut être infligée par un officier de police, lorsqu'elle n'excède pas 200 F. 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables.(1)
+- c) le retrait de l'autorisation. 2 Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne qui enfreint la loi ou ses dispositions d'application. 3 (5) 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables.(1)
 
 ## Art. 14(3) <a id="art-14"></a>
 
@@ -100,7 +100,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la l
 
 Le Conseil d'Etat fixe la date de l'entrée en vigueur de la loi.
 
-## Art. 17 Dispositions transitoires <a id="art-17"></a>
+## Art. 17 Dispositions finales et transitoires <a id="art-17"></a>
 
 1 Les personnes soumises à la loi ont un délai de 6 mois, à compter de son entrée en vigueur, pour requérir l'autorisation prévue à l'article 4. 2 Elles peuvent continuer à exercer leur commerce jusqu'à ce que le département ait statué sur leur requête. Elles sont tenues de respecter les obligations imposées par la loi dès son entrée en vigueur.
 
@@ -116,4 +116,5 @@ Modifications :
 |---|---|---|
 | 2. n.t. : dénomination du département (4/1) | 28.04.1994 | 25.06.1994 |
 | 3. a. : 14 | 11.06.1999 | 01.01.2000 |
-| 4. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 5. a. : 13/3 | 17.11.2006 | 27.01.2007 |

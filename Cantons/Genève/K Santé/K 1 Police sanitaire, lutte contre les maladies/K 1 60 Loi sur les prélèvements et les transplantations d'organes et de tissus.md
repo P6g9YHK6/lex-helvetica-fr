@@ -3,7 +3,7 @@ canton: "GE"
 nr: "K 1 60"
 title: "Loi sur les prélèvements et les transplantations d'organes et de tissus"
 link: "https://www.lexfind.ch/fe/de/tol/31130"
-version_date: "1996-05-18"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "1996-05-18"
 source_format: "pdf"
@@ -31,9 +31,9 @@ Le commerce d'organes et de tissus humains est interdit.
 
 1 Toute personne peut, de son vivant, s'opposer au prélèvement d'organes ou de tissus sur son corps, après décès. Elle peut faire inscrire son opposition dans un registre. Seul le corps médical d'un établissement agréé peut y avoir accès. L'absence d'inscription ne constitue pas une présomption d'accord à un prélèvement d'organes. 2 Les proches du défunt peuvent s'opposer à un tel prélèvement dans les six heures qui suivent le décès. La mort se détermine selon les dernières directives de l'Académie suisse des sciences médicales en la matière. 3 La présente disposition s'applique en cas de décès de toute personne ayant son domicile légal dans le canton au moment de sa mort. A défaut, la législation du lieu de domicile du défunt s'applique.
 
-## Art. 4 Contraventions <a id="art-4"></a>
+## Art. 4(1) Amende <a id="art-4"></a>
 
-Les contrevenants aux dispositions de la présente loi sont passibles des peines de police.
+Les contrevenants aux dispositions de la présente loi sont passibles de l'amende.
 
 ## Art. 5 <a id="art-5"></a>
 
@@ -43,6 +43,9 @@ Le Conseil d'Etat édicte le règlement d'application de la présente loi.
 
 28.03.1996 18.05.1996
 
-## L sur les prélèvements et les transplantations d'organes et de tissus
+## L sur les prélèvements et les transplantations d’organes et de tissus
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 4 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

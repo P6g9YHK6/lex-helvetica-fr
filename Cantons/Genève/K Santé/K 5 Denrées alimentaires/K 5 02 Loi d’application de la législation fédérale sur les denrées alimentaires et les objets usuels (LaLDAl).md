@@ -4,13 +4,13 @@ nr: "K 5 02"
 title: "Loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels"
 short: "LaLDAl"
 link: "https://www.lexfind.ch/fe/de/tol/31532"
-version_date: "2000-02-10"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-02-10"
 source_format: "pdf"
 ---
 
-# Loi d'application de la législation fédérale sur les denrées alimentaires et les objets usuels
+# Loi d'application de la législation fédérale sur les denrées alimentaires et les objets usuels (LaLDAl)
 
 Tableau historique
 
@@ -37,7 +37,7 @@ Les décisions sur opposition et les autres décisions administratives prises en
 
 ## Art. 4 Poursuite et sanctions pénales <a id="art-4"></a>
 
-1 Le chimiste cantonal, le vétérinaire désigné à l'article 1, lettre b, ainsi que les inspecteurs et contrôleurs des denrées alimentaires ou des viandes ont qualité de fonctionnaires de la police judiciaire pour la poursuite des infractions en application de la présente législation. Les articles 106, 106A, 107, 108, 109, 112 et 113 du Code de procédure pénale, du 29 septembre 1977, sont applicables par analogie. 2 En cas d'infraction aux prescriptions du droit sur les denrées alimentaires, le chimiste cantonal peut infliger une amende au responsable jusqu'au montant maximal fixé à l'article 48 de la loi fédérale. Les articles 212 à 216 du Code de procédure pénale, du 29 septembre 1977, sont applicables par analogie. 3 Lorsqu'une autre peine que l'amende lui paraît devoir être prononcée, le chimiste cantonal dénonce les infractions au procureur général.
+1 Le chimiste cantonal, le vétérinaire désigné à l'article 1, lettre b, ainsi que les inspecteurs et contrôleurs des denrées alimentaires ou des viandes ont qualité de fonctionnaires de la police judiciaire pour la poursuite des infractions en application de la présente législation. Les articles 106, 106A, 107, 108, 109, 112 et 113 du Code de procédure pénale, du 29 septembre 1977, sont applicables par analogie. 2 En cas d'infraction aux prescriptions du droit sur les denrées alimentaires, le chimiste cantonal peut infliger une amende au responsable jusqu'au montant maximal fixé à l'article 48 de la loi fédérale.(1) 3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (1)
 
 ## Art. 5 Exécution <a id="art-5"></a>
 
@@ -55,6 +55,9 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 16.12.1999 10.02.2000
 
-## L d'application de la législation fédérale sur les denrées alimentaires et les objets usuels
+## L d’application de la législation fédérale sur les denrées alimentaires et les objets usuels
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 4/3; a. : 4/2 phr. 2 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

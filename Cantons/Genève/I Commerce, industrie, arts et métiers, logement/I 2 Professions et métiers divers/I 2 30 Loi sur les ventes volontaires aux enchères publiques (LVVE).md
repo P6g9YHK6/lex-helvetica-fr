@@ -4,13 +4,13 @@ nr: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 short: "LVVE"
 link: "https://www.lexfind.ch/fe/de/tol/30909"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
 ---
 
-# Loi sur les ventes volontaires aux enchères publiques
+# Loi sur les ventes volontaires aux enchères publiques (LVVE)
 
 Tableau historique
 
@@ -113,11 +113,11 @@ L'autorisation peut être retirée en tout temps, provisoirement ou définitivem
 
 L'huissier répond à titre personnel de toute faute commise dans l'exercice de ses fonctions.
 
-### Art. 20 Peines de police et sanctions disciplinaires <a id="art-20"></a>
+### Art. 20 Sanctions pénales et disciplinaires(3) <a id="art-20"></a>
 
-1 Les contrevenants à la présente loi sont passibles des peines de police. 2 Ceux qui ont intentionnellement entravé ou faussé le libre jeu des enchères sont de même passibles des peines de police. 3 Les sanctions disciplinaires prévues par la loi sur l'organisation judiciaire, du 22 novembre 1941, sont réservées.
+1 Les contrevenants à la présente loi sont passibles de l'amende. (3) 2 Ceux qui ont entravé ou faussé le libre jeu des enchères sont également passibles de l'amende. (3) 3 Les sanctions disciplinaires prévues par la loi sur l'organisation judiciaire, du 22 novembre 1941, sont réservées.
 
-## Chapitre V Dispositions finales
+## Chapitre V Dispositions finales et transitoires
 
 ### Art. 21 Dispositions d'application <a id="art-21"></a>
 
@@ -141,4 +141,5 @@ Modifications :
 
 | 1. n.t. : dénomination du département (1/2) | 28.04.1994 | 25.06.1994 |
 |---|---|---|
-| 2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |
+| 3. n.t. : 20 (note), 20/1-2 | 17.11.2006 | 27.01.2007 |

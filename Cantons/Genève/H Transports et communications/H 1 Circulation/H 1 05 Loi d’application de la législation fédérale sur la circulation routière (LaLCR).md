@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2003-10-25"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -32,7 +32,7 @@ La présente loi régit l'application de la loi fédérale sur la circulation ro
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-1 Le département du territoire (ci-après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la circulation sur certaines routes. 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
+1 Le département du territoire(13) (ci-après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la circulation sur certaines routes. 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
 
 ## Section 2 Réglementation locale du trafic
 
@@ -46,7 +46,7 @@ Publication 1 Toute réglementation locale du trafic non limitée dans le temps 
 
 ### Art. 5 Préavis <a id="art-5"></a>
 
-1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés. 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d'intense activité commerciale font l'objet d'un préavis du département de l'économie et de la santé.
+1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés. 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d'intense activité commerciale font l'objet d'un préavis du département de l'économie et de la santé.(13)
 
 ### Art. 6 Décision <a id="art-6"></a>
 
@@ -74,7 +74,7 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 ### Art. 9 Compétence <a id="art-9"></a>
 
-Le département des institutions prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou la présente loi n'attribuent pas à une autre autorité.
+Le département des institutions(13) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou la présente loi n'attribuent pas à une autre autorité.
 
 ### Art. 9A(8) Obligation de renseigner <a id="art-9a"></a>
 
@@ -86,7 +86,7 @@ Lorsqu'il apparaît vraisemblable qu'un conducteur est sous l'effet de l'alcool 
 
 - a) le procureur général, les procureurs et les substituts; (1)
 - b) les juges d'instruction;
-- c) le conseiller d'Etat chargé du département des institutions;
+- c) le conseiller d'Etat chargé du département des institutions; (13)
 - d) le chef de la police;
 - e) les officiers et commissaires de police.
 
@@ -98,7 +98,7 @@ Lorsqu'il apparaît vraisemblable qu'un conducteur est sous l'effet de l'alcool 
 
 ### Art. 12 Gendarmerie <a id="art-12"></a>
 
-1 La gendarmerie est compétente pour infliger les amendes d'ordre prévues par la législation fédérale sur les amendes d'ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d'ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d'autorité et portant l'uniforme. Le Conseil d'Etat désigne dans le règlement d'exécution les catégories d'agents en uniforme habilités à infliger les amendes d'ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de sécurité municipaux et agents municipaux 3 Les agents de sécurité municipaux et les agents municipaux, dans les limites fixées par la loi, en application de l'article 4 de la loi sur la police, du 26 octobre 1957, sont également compétents pour infliger des amendes d'ordre.(7) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d'Etat et ladite fondation, sont également compétents pour infliger des amendes d'ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département des institutions et composée d'un responsable de chacun des corps d'agents habilités à infliger des amendes d'ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+1 La gendarmerie est compétente pour infliger les amendes d'ordre prévues par la législation fédérale sur les amendes d'ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d'ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d'autorité et portant l'uniforme. Le Conseil d'Etat désigne dans le règlement d'exécution les catégories d'agents en uniforme habilités à infliger les amendes d'ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de sécurité municipaux et agents municipaux 3 Les agents de sécurité municipaux et les agents municipaux, dans les limites fixées par la loi, en application de l'article 4 de la loi sur la police, du 26 octobre 1957, sont également compétents pour infliger des amendes d'ordre.(7) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d'Etat et ladite fondation, sont également compétents pour infliger des amendes d'ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département des institutions(13) et composée d'un responsable de chacun des corps d'agents habilités à infliger des amendes d'ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 ## Chapitre V Organismes consultatifs
 
@@ -106,7 +106,7 @@ Lorsqu'il apparaît vraisemblable qu'un conducteur est sous l'effet de l'alcool 
 
 ### Art. 13 Composition <a id="art-13"></a>
 
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements du territoire, des constructions et des technologies de l'information et des institutions, la Ville de Genève et les Transports publics genevois. Il peut s'adjoindre d'autres personnes, en particulier des représentants d'autres communes.
+Le groupe de travail interdépartemental est composé de représentants désignés par les départements du territoire, (13) des constructions et des technologies de l'information(13) et des institutions,(13) la Ville de Genève et les Transports publics genevois. Il peut s'adjoindre d'autres personnes, en particulier des représentants d'autres communes.
 
 ### Art. 14 Rôle <a id="art-14"></a>
 
@@ -130,7 +130,7 @@ Le Conseil des déplacements est associé aux travaux stratégiques liés au dom
 
 ### Art. 20 Disposition pénale <a id="art-20"></a>
 
-1 Les contrevenants aux dispositions de la présente loi sont passibles de peines de police. 2 La complicité est punissable.
+1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14) 2 La complicité est punissable.
 
 ## Chapitre VIII Dispositions finales et transitoires
 
@@ -154,11 +154,11 @@ Les recours interjetés avant le 1er janvier 2003 contre les réglementations lo
 
 18.12.1987 15.02.1989
 
-## L d'application de la législation fédérale sur la circulation routière
+## L d’application de la législation fédérale sur la circulation routière
 
 Modifications et commentaire :
 
-| a. ad 10 : (autre date d'entrée en vigueur) | 18.12.1987 | 16.05.1988 |
+| a. ad 10 : (autre date d’entrée en vigueur) | 18.12.1987 | 16.05.1988 |
 |---|---|---|
 | 1. n.t. : 10/a | 28.11.1991 | 25.01.1992 |
 | 2. n. : 7/2 phr. 3; n.t. : 3-4 | 01.04.1993 | 22.05.1993 |
@@ -172,3 +172,5 @@ Modifications et commentaire :
 | 10. n. : 12/4-5 | 17.05.2001 | 14.07.2001 |
 | 11. n. : 24; n.t. : 6A, chap. VIII | 25.10.2002 | 01.01.2003 |
 | 12. n.t. : section 2 du chapitre V, 15-16 | 29.08.2003 | 25.10.2003 |
+| 13. n.t. : rectification selon 7C/1, B 2 05 (2, 5, 9, 10, 12, 13) | 28.02.2006 | 28.02.2006 |
+| 14. n.t. : 20/1 | 17.11.2006 | 27.01.2007 |

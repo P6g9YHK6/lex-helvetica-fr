@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2005-02-05"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Autorité supérieure <a id="art-1"></a>
 
-Tous les services de police sont placés sous l'autorité du conseiller d'Etat chef du département des institutions (ci-après : département).
+Tous les services de police sont placés sous l'autorité du conseiller d'Etat chef du département des institutions (42) (ci-après : département).
 
 ### Art. 2 Attributions du secrétaire général du département <a id="art-2"></a>
 
@@ -34,7 +34,7 @@ Le secrétaire général du département, placé sous les ordres directs du cons
 - b) de veiller à l'exécution des décisions du conseiller d'Etat chargé du département et, en général, d'assurer la bonne marche du service, selon les instructions de ce magistrat;
 - c) de transmettre, s'il y a lieu, au chef de la police les ordres du département.
 
-### Art. 3 Unité du corps de police - Attributions <a id="art-3"></a>
+### Art. 3 Unité du corps de police – Attributions <a id="art-3"></a>
 
 1 La police est exercée dans tout le canton par un seul corps de police, qui est chargé :
 
@@ -55,10 +55,10 @@ Le secrétaire général du département, placé sous les ordres directs du cons
 - b) les conditions de sélection et de formation de ces agents;
 - c) les dispositions relatives à l'habillement et à l'équipement de ces agents;
 - d) les conditions et modalités de recouvrement, d'attribution et de répartition du produit des amendes relatives aux contraventions sanctionnées par ces agents; (40)
-- e) les dispositions transitoires du règlement d'exécution justifiées par l'abandon du régime conventionnel d'attributions de police conférées aux agents municipaux des communes. 5bis La conversion des amendes d'ordre en contraventions est de la compétence de la police, qui procède alors au recouvrement, à moins que le Conseil d'Etat, avec leur accord, ne délègue, en tout ou partie, ces tâches aux communes pour les amendes d'ordre infligées sur leur territoire par leurs agents de sécurité municipaux et leurs agents municipaux. Cette délégation de compétences peut être temporaire.(40) Compétence matérielle 6 Le Conseil d'Etat fixe, en accord avec chaque commune concernée :
+- e) les dispositions transitoires du règlement d'exécution justifiées par l'abandon du régime conventionnel d'attributions de police conférées aux agents municipaux des communes. Procédure ordinaire en matière d'amendes d'ordre (43) 5bis Si le contrevenant ne paie pas l'amende d'ordre, l'engagement de la procédure ordinaire est de la compétence du Service des contraventions, qui procède alors au recouvrement, à moins que le Conseil d'Etat ne délègue en tout ou partie ces tâches aux communes, avec l'accord de ces dernières, pour les amendes d'ordre infligées sur leur territoire par leurs agents de sécurité municipaux et leurs agents municipaux. Cette délégation de compétence peut être temporaire. Les articles 212 à 216 du code de procédure pénale s'appliquent(43). Compétence matérielle 6 Le Conseil d'Etat fixe, en accord avec chaque commune concernée :
 - a) les prescriptions cantonales de police que les agents de sécurité municipaux sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant de : 1° la tranquillité publique et l'exercice des libertés publiques; 2° l'affichage public; 3° la circulation routière; 4° l'exercice des professions permanentes, ambulantes et temporaires; 5° la propreté, la salubrité et la sécurité publiques; 6° les enseignes et les réclames; 7° la police rurale; 8° les mesures à prendre pour combattre les épizooties; 9° la surveillance des chiens;
 - b) les prescriptions fédérales sur la circulation routière que les agents de sécurité municipaux sont habilités à faire appliquer;
-- c) les prescriptions fédérales sur la circulation routière régissant les véhicules en stationnement que les agents municipaux sont habilités à faire appliquer. Contestation 7 Les formules relatives aux amendes d'ordre et aux contraventions doivent mentionner les modalités de contestation. Engagements mixtes 8 Le Conseil d'Etat fixe, en accord avec chaque commune concernée, les modalités d'accomplissement de missions des agents de sécurité municipaux en commun avec la police. Dans ce cas, la compétence territoriale de ces agents s'étend à l'ensemble du territoire cantonal. Contrôle d'identité 9 Les agents de sécurité municipaux sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des compétences qui leur sont attribuées. Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police.
+- c) les prescriptions fédérales sur la circulation routière régissant les véhicules en stationnement que les agents municipaux sont habilités à faire appliquer. Contestation 7 Les formules relatives aux amendes d'ordre et aux contraventions doivent mentionner les modalités de contestation. Engagements mixtes 8 Le Conseil d'Etat fixe, en accord avec chaque commune concernée, les modalités d'accomplissement de missions des agents de sécurité municipaux en commun avec la police. Dans ce cas, la compétence territoriale de ces agents s'étend à l'ensemble du territoire cantonal. Contrôle d'identité 9 Les agents de sécurité municipaux sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des compétences qui leur sont attribuées. Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. Les articles 114A et 114B du code de procédure pénale s'appliquent(43).
 
 ### Art. 5 Compétence des maires <a id="art-5"></a>
 
@@ -189,7 +189,7 @@ Toute personne placée aux violons est inscrite dans un registre sur lequel figu
 
 ### Art. 27(39) Promotions <a id="art-27"></a>
 
-1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus : - dès la 6e année : appointé; - dès la 12e année : sous-brigadier. 2 Les inspecteurs qui possèdent les aptitudes et les qualifications requises sont promus : - dès la 6e année : inspecteur principal adjoint; - dès la 12e année : inspecteur principal. 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus : - dès la 6e année : appointé; - dès la 12e année : caporal. 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet d'un recours auprès de la commission spéciale, conformément à l'article 40, alinéa 2, de la présente loi. La procédure est gratuite. 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des candidats et en tenant compte des besoins du service. 6 Les remplaçants chefs de poste et remplaçants chefs de brigade de la gendarmerie sont choisis parmi les brigadiers ayant au minimum 3 ans d'expérience dans la fonction de chef de groupe et qui satisfont aux critères de promotion. Les chefs de poste et les chefs de brigade de la gendarmerie sont choisis parmi les remplaçants chefs de poste et les remplaçants chefs de brigade ayant au minimum 3 ans d'expérience dans cette fonction et qui satisfont aux critères de promotion. Les remplaçants des chefs de brigade de la police judiciaire sont choisis parmi les chefs de groupe qui satisfont aux critères de promotion. Les officiers de gendarmerie issus du rang sont choisis parmi le personnel de la gendarmerie ayant suivi une formation adéquate, à partir du grade de sous-brigadier. Les chefs de section et les chefs de brigade sont choisis parmi le personnel de la police judiciaire ayant suivi une formation adéquate, à partir du grade d'inspecteur principal. 7 Les collaborateurs de la police genevoise sont évalués sur leurs prestations, leurs compétences et leur comportement au plus tard deux ans après le changement de grade et dans l'année qui précède l'obtention d'un nouveau grade. 8 La hiérarchie soumet les propositions de promotion au département.
+1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus : – dès la 6e année : appointé; – dès la 12e année : sous-brigadier. 2 Les inspecteurs qui possèdent les aptitudes et les qualifications requises sont promus : – dès la 6e année : inspecteur principal adjoint; – dès la 12e année : inspecteur principal. 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus : – dès la 6e année : appointé; – dès la 12e année : caporal. 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet d'un recours auprès de la commission spéciale, conformément à l'article 40, alinéa 2, de la présente loi. La procédure est gratuite. 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des candidats et en tenant compte des besoins du service. 6 Les remplaçants chefs de poste et remplaçants chefs de brigade de la gendarmerie sont choisis parmi les brigadiers ayant au minimum 3 ans d'expérience dans la fonction de chef de groupe et qui satisfont aux critères de promotion. Les chefs de poste et les chefs de brigade de la gendarmerie sont choisis parmi les remplaçants chefs de poste et les remplaçants chefs de brigade ayant au minimum 3 ans d'expérience dans cette fonction et qui satisfont aux critères de promotion. Les remplaçants des chefs de brigade de la police judiciaire sont choisis parmi les chefs de groupe qui satisfont aux critères de promotion. Les officiers de gendarmerie issus du rang sont choisis parmi le personnel de la gendarmerie ayant suivi une formation adéquate, à partir du grade de sous-brigadier. Les chefs de section et les chefs de brigade sont choisis parmi le personnel de la police judiciaire ayant suivi une formation adéquate, à partir du grade d'inspecteur principal. 7 Les collaborateurs de la police genevoise sont évalués sur leurs prestations, leurs compétences et leur comportement au plus tard deux ans après le changement de grade et dans l'année qui précède l'obtention d'un nouveau grade. 8 La hiérarchie soumet les propositions de promotion au département.
 
 ### Art. 28(28) Limite d'âge <a id="art-28"></a>
 
@@ -224,7 +224,7 @@ Les fonctionnaires de police prêtent serment avant d'entrer en fonctions.
 
 ### Art. 33(38) Secret de fonction <a id="art-33"></a>
 
-1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l'exercice de ses fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le Conseil d'Etat, soit pour lui le conseiller d'Etat en charge du département. 5 Tout fonctionnaire de police doit s'abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d'exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d'agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d'agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition est puni des arrêts ou de l'amende.
+1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l'exercice de ses fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le Conseil d'Etat, soit pour lui le conseiller d'Etat en charge du département. 5 Tout fonctionnaire de police doit s'abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d'exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d'agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d'agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l'amende.(43)
 
 ### Art. 34(28) Congés annuels et jours de repos <a id="art-34"></a>
 
@@ -249,9 +249,9 @@ Tout fonctionnaire de police a le droit de résigner sa fonction moyennant un av
 
 1 Avant le prononcé par écrit de l'avertissement, du blâme et des services hors tour, l'intéressé doit être entendu par l'autorité compétente au sens de l'article 36 et invité à se déterminer sur les faits qui lui sont reprochés. Il peut se faire assister d'un représentant de son association professionnelle. 2 Sauf les cas de crime ou de délit, la suspension pour une durée déterminée sans traitement, la dégradation et la révocation ne peuvent être prononcées sans qu'une enquête administrative, dont l'intéressé est immédiatement informé, ait été ordonnée par le chef du département et sans qu'il ait été entendu par ce magistrat. Les résultats de l'enquête et la sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire valoir ses observations éventuelles.(39) 3 Si la révocation est envisagée, le fonctionnaire de police a le droit de demander à être entendu par une délégation de 3 membres du Conseil d'Etat. 4 Dans les cas visés aux alinéas 2 et 3, l'intéressé est informé dès l'ouverture de l'enquête qu'il peut se faire assister d'un représentant de son association professionnelle ou d'un avocat. 5 Le prononcé d'une peine disciplinaire, autre que l'avertissement, le blâme et les services hors tour, fait l'objet d'un arrêté motivé notifié à l'intéressé, lequel indique les voies et délais de recours.
 
-### Art. 38(28) Procédure en cas d'allégations de mauvais traitements <a id="art-38"></a>
+### Art. 38(41) Commissariat à la déontologie <a id="art-38"></a>
 
-Une personne choisie par le Conseil d'Etat hors de l'administration est chargée d'examiner les dénonciations, rapports et constats en matière d'allégations de mauvais traitements. Elle procède, le cas échéant, à des enquêtes administratives préalables et donne son avis au chef du département.
+Composition 1 Le commissariat à la déontologie se compose du commissaire à la déontologie et de deux adjoints, choisis par le Conseil d'Etat hors de l'administration. Ses membres sont indemnisés et disposent d'un secrétariat. 2 Le Conseil d'Etat veille à ce que les membres du commissariat à la déontologie ne soient pas tous de même sexe, ni de même formation professionnelle. Mission 3 Le commissariat à la déontologie est chargé d'examiner les dénonciations, rapports et constats en matière d'usage de la force par la police et le personnel pénitentiaire; il donne, s'il le juge utile, son avis au chef du département. Il en va de même en cas d'allégations de mauvais traitements. 4 Il peut procéder à des investigations. Le secret de fonction ne lui est pas opposable. 5 Le rapport de gestion du Conseil d'Etat comprend un compte rendu du commissariat à la déontologie portant sur son activité et les recommandations qu'il a pu formuler.
 
 ### Art. 39(28) Suspension provisoire <a id="art-39"></a>
 
@@ -396,9 +396,7 @@ Les fonctionnaires de police qui ne sont pas membres de la caisse de prévoyance
 
 29% de son montant si la rente est servie dès l'âge de 51 ans révolus
 
-31% de son montant si la rente est servie dès l'âge de 52 ans révolus
-
-33% de son montant si la rente est servie dès l'âge de 53 ans révolus
+31% de son montant si la rente est servie dès l'âge de 52 ans révolus 33% de son montant si la rente est servie dès l'âge de 53 ans révolus
 
 36% de son montant si la rente est servie dès l'âge de 54 ans révolus
 
@@ -406,7 +404,9 @@ Les fonctionnaires de police qui ne sont pas membres de la caisse de prévoyance
 
 42% de son montant si la rente est servie dès l'âge de 56 ans révolus
 
-46% de son montant si la rente est servie dès l'âge de 57 ans révolus 50% de son montant si la rente est servie dès l'âge de 58 ans révolus
+46% de son montant si la rente est servie dès l'âge de 57 ans révolus
+
+50% de son montant si la rente est servie dès l'âge de 58 ans révolus
 
 55% de son montant si la rente est servie dès l'âge de 59 ans révolus
 
@@ -435,7 +435,7 @@ En général Lorsqu'un fonctionnaire de police décède, étant pensionné ou ay
 
 1 Tout fonctionnaire ayant accompli seize années de service qui, par suite d'infirmité ou de maladie prolongée, constatée par les rapports concordants de deux médecins désignés par le Conseil d'Etat, ne serait plus en état de continuer son service, peut être mis d'office à la retraite. 2 Il reçoit, dans ce cas, en lieu et place de l'indemnité prévue à l'article 65, une retraite proportionnelle à ses années de service, qui est calculée sur le traitement assuré défini par l'article 58, alinéas 1 et 2, majoré de 700 F, à raison de 2% par année de service sans toutefois que le taux de pension puisse dépasser 70%. 3 Dès le moment où est versée une rente AVS, la fraction de la rente de vieillesse simple acquise durant les années de service du bénéficiaire est déduite de la pension servie par l'Etat.
 
-### Art. 64(28) Incessibilité - Insaisissabilité - Incompatibilité <a id="art-64"></a>
+### Art. 64(28) Incessibilité – Insaisissabilité – Incompatibilité <a id="art-64"></a>
 
 1 Les pensions susmentionnées sont incessibles et insaisissables, sauf en ce qui concerne les obligations de famille. Elles sont incompatibles avec un nouvel emploi public salarié, fédéral, cantonal ou municipal. 2 Toutefois, il est loisible à celui qui bénéfice d'une pension viagère annuelle d'accepter un nouvel emploi public, à charge pour lui de renoncer, pendant la durée de cet emploi, au bénéfice de sa pension, sous réserve de rentrer postérieurement dans ses droits.
 
@@ -463,7 +463,7 @@ Les pensions ouvertes avant le 1er janvier 1958 demeurent régies par les dispos
 
 Modifications et commentaires :
 
-| a. ad 31/b-e : (autre date d'entrée en vigueur) | 26.10.1957 | 01.01.1957 |
+| a. ad 31/b-e : (autre date d’entrée en vigueur) | 26.10.1957 | 01.01.1957 |
 |---|---|---|
 | 1. n.t. : 31-32 | 15.03.1958 | 01.01.1958 |
 | 2. n.t. : 21 | 15.11.1958 | 01.04.1959 |
@@ -573,3 +573,6 @@ n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36,
 
 | 40. n. : 4/5bis; n.t. : 4/5d | 02.12.2004 | 05.02.2005 |
 |---|---|---|
+| 41. n.t. : 38 | 16.09.2005 | 02.04.2007 |
+| 42. n.t. : rectification selon 7C/1, B 2 05 (1) | 28.02.2006 | 28.02.2006 |
+| 43. n. : 4/9 phr. 3; n.t. : 4/5bis, 33/5 phr. 2 | 17.11.2006 | 27.01.2007 |

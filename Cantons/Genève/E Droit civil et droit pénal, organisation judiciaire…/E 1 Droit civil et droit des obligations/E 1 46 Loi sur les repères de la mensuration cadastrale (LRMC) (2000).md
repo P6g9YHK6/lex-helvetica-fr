@@ -4,13 +4,13 @@ nr: "E 1 46"
 title: "Loi sur les repères de la mensuration cadastrale"
 short: "LRMC"
 link: "https://www.lexfind.ch/fe/de/tol/31405"
-version_date: "2000-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur les repères de la mensuration cadastrale(1)
+# Loi sur les repères de la mensuration cadastrale(1) (LRMC)
 
 Tableau historique
 
@@ -26,7 +26,7 @@ Le GRAND CONSEIL(1) de la République et canton de Genève décrète ce qui suit
 
 ## Art. 2(4) Inscription au registre foncier <a id="art-2"></a>
 
-Mention de cette restriction du droit de propriété est inscrite au registre foncier, à la diligence du département des constructions et des technologies de l'information (ci-après : département).
+Mention de cette restriction du droit de propriété est inscrite au registre foncier, à la diligence du département des constructions et des technologies de l'information (8) (ci-après : département).
 
 ## Art. 3(7) Contestation <a id="art-3"></a>
 
@@ -36,9 +36,9 @@ Le propriétaire qui prétend à une indemnité, conteste l'emplacement des poin
 
 1 Les administrations fédérales, cantonales ou communales, ainsi que les sociétés ou particuliers, qui entreprennent des travaux susceptibles de porter atteinte sous quelque forme que ce soit aux points fixes et aux signes de repérage, sont tenus d'en informer préalablement le département et de suivre ses instructions.(4) 2 Ces administrations, sociétés ou particuliers sont responsables envers l'Etat de Genève des frais de rétablissement des repères indûment détruits, dégradés ou déplacés. 3 Les administrations et propriétaires intéressés peuvent demander au département le déplacement des repères particulièrement gênants.
 
-## Art. 5(4) Peines de police <a id="art-5"></a>
+## Art. 5(9) Amende <a id="art-5"></a>
 
-Est passible des peines de police quiconque dégrade, détruit ou déplace les points de repère nécessaires à l'établissement et à la conservation des mensurations cadastrales, à l'abornement et à la détermination des frontières du canton. (Art. 37, n° 46, de la loi pénale genevoise, du 20 septembre 1941.)
+Sera puni de l'amende celui qui aura supprimé, dégradé, détruit ou déplacé les signaux trigonométriques et les repères de nivellement placés par les soins des autorités fédérales, cantonales ou communales dans le territoire du canton, les bornes frontières, les repères polygonométriques, les signes de démarcation entre les propriétés privées et les domaines publics (bornes, chevilles, croix) et, d'une manière générale, tous les repères et signes de démarcation tant publique que privée, même provisoires, servant à la mensuration cadastrale, à l'abornement et à la détermination des frontières du canton.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -60,3 +60,5 @@ Création du RSG
 | 5. n.t. : dénomination du département (2) | 25.01.1990 | 24.03.1990 |
 | 6. n.t. : dénomination du département (2) | 28.04.1994 | 25.06.1994 |
 | 7. n.t. : 3 | 11.06.1999 | 01.01.2000 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (2) | 28.02.2006 | 28.02.2006 |
+| 9. n.t. : 5 | 17.11.2006 | 27.01.2007 |

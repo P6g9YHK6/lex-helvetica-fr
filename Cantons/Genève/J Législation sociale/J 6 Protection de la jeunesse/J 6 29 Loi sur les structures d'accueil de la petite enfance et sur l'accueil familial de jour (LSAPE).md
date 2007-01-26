@@ -4,7 +4,7 @@ nr: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 short: "LSAPE"
 link: "https://www.lexfind.ch/fe/de/tol/31676"
-version_date: "2004-01-10"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2004-01-10"
 source_format: "pdf"
@@ -87,9 +87,9 @@ Le canton veille à permettre la prise en charge en urgence des enfants lorsque 
 
 1 Le non-respect des lois et règlements ou des conditions des autorisations peut entraîner la suspension de ces dernières. 2 Si ces défauts ne sont pas corrigés au terme d'un délai donné par le département, les autorisations sont révoquées. 3 S'il y a péril en la demeure, le département prend immédiatement les mesures adéquates. L'exploitation est suspendue si nécessaire.
 
-## Art. 15 Sanctions pénales <a id="art-15"></a>
+## Art. 15(1) Amende <a id="art-15"></a>
 
-Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi ou ses dispositions d'application sera puni d'une amende de 500 F à 10 000 F.
+1 Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi ou ses dispositions d'application sera puni de l'amende. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ## Art. 16 Commission cantonale <a id="art-16"></a>
 
@@ -99,7 +99,7 @@ Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi
 
 Les décisions prises en application de la présente loi ou de son règlement d'application peuvent faire l'objet d'un recours auprès de la Cour de justice.
 
-## Art. 18 <a id="art-18"></a>
+## Art. 18 Rapport d'évaluation <a id="art-18"></a>
 
 Le Conseil d'Etat présente un rapport d'évaluation en termes qualitatif et quantitatif tous les 4 ans. Le premier rapport intervient fin 2005.
 
@@ -117,4 +117,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ## L sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 15 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

@@ -4,17 +4,17 @@ nr: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 short: "LaLBFA"
 link: "https://www.lexfind.ch/fe/de/tol/31430"
-version_date: "2005-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi d'application de la loi fédérale sur le bail à ferme agricole
+# Loi d'application de la loi fédérale sur le bail à ferme agricole (LaLBFA)
 
 Tableau historique
 
-du 6 mai 1988 (a)
+du 6 mai 1988(a)
 
 (Entrée en vigueur : 3 septembre 1988)
 
@@ -74,7 +74,7 @@ Le droit de préaffermage est tenu pour reconnu si le bailleur ne l'a pas contes
 
 ### Art. 11 Autorités compétentes <a id="art-11"></a>
 
-Département du territoire Le département du territoire (ci-après : département) est l'autorité compétente pour : (3) a) autoriser la conclusion ou la reconduction de baux à ferme d'une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
+Département du territoire(5) Le département du territoire(5) (ci-après : département) est l'autorité compétente pour :(3) a) autoriser la conclusion ou la reconduction de baux à ferme d'une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
 
 - b) autoriser l'affermage par parcelles, après avoir requis le préavis de la commission d'affermage agricole (art. 30 de la loi fédérale);
 - c) former opposition contre l'affermage complémentaire (art. 33 de la loi fédérale);
@@ -112,11 +112,9 @@ Les décisions du département et de la commission d'affermage agricole, prises 
 
 1 Le Tribunal de première instance et, en cas d'appel, la Cour de justice statuent par voie de procédure accélérée sur tous les litiges relatifs au bail à ferme autres que ceux expressément mentionnés dans les articles précédents. 2 Les faits sont établis d'office. 3 Pour le surplus, les articles 337 à 346 de la loi de procédure civile, du 10 avril 1987, relatifs à la procédure accélérée sont applicables.
 
-### Art. 17 Disposition pénale <a id="art-17"></a>
+### Art. 17(6) <a id="art-17"></a>
 
-Le Tribunal de police est la juridiction pénale compétente pour connaître des infractions à la loi fédérale.
-
-## Chapitre IV Dispositions finales
+## Chapitre IV Dispositions finales et transitoires
 
 ### Art. 18 Disposition d'exécution <a id="art-18"></a>
 
@@ -134,7 +132,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 06.05.1988 03.09.1988
 
-## L d'application de la loi fédérale sur le bail à ferme agricole
+## L d’application de la loi fédérale sur le bail à ferme agricole
 
 a. approuvée par le Conseil fédéral le 03.11.1988
 
@@ -153,3 +151,5 @@ Modifications :
 
 | 4. n.t. : 13/2c | 21.10.2004 | 01.01.2005 |
 |---|---|---|
+| 5. n.t. : rectification selon 7C/1, B 2 05 (11) | 28.02.2006 | 28.02.2006 |
+| 6. a. : 17 | 17.11.2006 | 27.01.2007 |

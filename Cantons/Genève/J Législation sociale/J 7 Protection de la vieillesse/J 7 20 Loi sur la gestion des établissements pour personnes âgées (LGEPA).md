@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2006-09-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -264,13 +264,7 @@ Le département peut prendre toutes les mesures propres à prévenir ou à faire
 
 ### Art. 31(2) <a id="art-31"></a>
 
-### Art. 32 Peines de police <a id="art-32"></a>
-
-Celui qui aura contrevenu à la présente loi et à ses règlements est passible des peines de police, au sens de la loi pénale genevoise du 20 septembre 1941.
-
-### Art. 33 Tribunal <a id="art-33"></a>
-
-Le Tribunal de police connaît des infractions à la présente loi.
+## [Art. 32, 33](10)
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -335,3 +329,4 @@ n.t. : 14/2, 20/1a, chap. VII, 38 (note), 40; a. : 41
 | 7. n.t. : 39 | 17.12.2004 | 01.01.2005 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (6) | 28.02.2006 | 28.02.2006 |
 | 9. n.t. : 8, 9 phr. 1 | 07.04.2006 | 01.09.2006 |
+| 10. a. : 32, 33 | 17.11.2006 | 27.01.2007 |

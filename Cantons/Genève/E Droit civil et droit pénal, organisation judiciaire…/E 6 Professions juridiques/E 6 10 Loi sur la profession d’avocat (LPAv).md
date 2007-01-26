@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2002-06-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -226,7 +226,7 @@ Il est interdit à l'avocat de devenir cessionnaire des droits litigieux ou de c
 
 ### Art. 42 Compétence <a id="art-42"></a>
 
-1 Les avocats inscrits au registre cantonal sont soumis, sans préjudice des règles de droit commun, à la surveillance de la commission du barreau. 2 La compétence de la commission du barreau s'étend également aux avocats d'un autre barreau autorisés à assister ou représenter une partie devant les tribunaux genevois, pour l'activité qu'ils exercent sur le territoire du canton, ainsi qu'aux avocats stagiaires inscrits au registre. 3 La commission dénonce d'office les contraventions prévues à l'article 37, alinéa 1, chiffres 39 et 39bis, de la loi pénale genevoise, du 20 septembre 1941.
+1 Les avocats inscrits au registre cantonal sont soumis, sans préjudice des règles de droit commun, à la surveillance de la commission du barreau. 2 La compétence de la commission du barreau s'étend également aux avocats d'un autre barreau autorisés à assister ou représenter une partie devant les tribunaux genevois, pour l'activité qu'ils exercent sur le territoire du canton, ainsi qu'aux avocats stagiaires inscrits au registre. 3 La commission dénonce d'office les contraventions prévues à l'article 51. (1)
 
 ### Art. 43 Manquements aux devoirs professionnels <a id="art-43"></a>
 
@@ -264,9 +264,12 @@ Le recours contre les décisions prises en application de la présente loi ou de
 
 ## Chapitre VIII Sanctions pénales
 
-### Art. 51 Peines de police <a id="art-51"></a>
+### Art. 51(1) Contraventions <a id="art-51"></a>
 
-Les contraventions à l'article 5 de la présente loi sont passibles des peines prévues à l'article 37, chiffres 39 et 39 bis, de la loi pénale genevoise, du 20 septembre 1941.
+Sera puni de l'amende :
+
+- a) celui qui aura contrevenu aux prescriptions protégeant le port du titre d'avocat;
+- b) celui qui aura exercé la profession d'avocat en contrevenant à l'obligation d'être inscrit au tableau.
 
 ## Chapitre IX Dispositions d'exécution, droit transitoire et entrée en vigueur
 
@@ -290,6 +293,9 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 26.04.2002 01.06.2002
 
-## L sur la profession d'avocat
+## L sur la profession d’avocat
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 42/3, 51 | 17.11.2006 | 27.01.2007 |
+|---|---|---|

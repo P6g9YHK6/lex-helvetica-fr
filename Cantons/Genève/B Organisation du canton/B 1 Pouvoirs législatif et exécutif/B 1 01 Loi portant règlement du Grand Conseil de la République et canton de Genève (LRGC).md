@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2006-09-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -184,7 +184,7 @@ Est éligible tout citoyen qui remplit les conditions suivantes :
 - b) de collaborateur de l'entourage immédiat des conseillers d'Etat et du chancelier d'Etat;
 - c) de collaborateur du service du Grand Conseil;
 - d) de cadre supérieur de la fonction publique;
-- e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes;
+- e) de magistrat du pouvoir judiciaire;(63)
 - f) de magistrat de la Cour des comptes. (58) 2 Les personnes concernées par l'alinéa 1 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
 
 ### Art. 22 Titre, décoration ou pension de l'étranger <a id="art-22"></a>
@@ -500,9 +500,7 @@ Avant que le Grand Conseil en ait été formellement saisi, le Conseil d'Etat pe
 - c) le budget et les comptes des Services industriels;
 - d) le budget et les comptes des Transports publics genevois.
 
-### Art. 68 Débat <a id="art-68"></a>
-
-Un débat est ouvert sur tout rapport et toute déclaration du Conseil d'Etat.
+### Art. 68(65) <a id="art-68"></a>
 
 ## Titre III Procédure
 
@@ -516,47 +514,56 @@ Un débat est ouvert sur tout rapport et toute déclaration du Conseil d'Etat.
 
 1 Chacun parle debout, sauf permission spéciale accordée par le président. 2 L'orateur ne doit adresser la parole qu'au président, à l'assemblée ou au Conseil d'Etat.
 
-### Art. 71 Ordre de parole <a id="art-71"></a>
+### Art. 71(65) Règles générales <a id="art-71"></a>
 
-Les députés et les conseillers d'Etat parlent dans l'ordre où ils ont demandé la parole.
+1 Pour chaque débat, nul ne peut prendre plus de trois fois la parole. 2 La durée d'une intervention ne doit pas dépasser sept minutes. Exceptions 3 L'auteur du projet ou de la proposition, les rapporteurs et les conseillers d'Etat ne sont pas soumis à l'alinéa 1. 4 La durée d'une intervention peut être prolongée exceptionnellement en vertu d'une décision du président. 5 Si un orateur estime que l'on s'est mépris sur ses propos, ou s'il a été mis en cause personnellement, le président peut lui accorder une nouvelle fois brièvement la parole.
 
-### Art. 72(19) Préconsultation <a id="art-72"></a>
+### Art. 72(65) Ordre de parole <a id="art-72"></a>
 
-En préconsultation, un seul député par groupe peut prendre la parole. Son intervention ne peut excéder 5 minutes au maximum. Un seul conseiller d'Etat intervient. Son temps de parole ne peut excéder 10 minutes.
+1 Les députés et les conseillers d'Etat parlent dans l'ordre où ils ont demandé la parole. 2 L'auteur de la proposition a le premier la parole. Si la proposition est signée par plusieurs députés, seul le premier signataire présent à la séance est considéré comme auteur au sens des articles 71 et 72 de la présente loi. 3 Les rapporteurs de commission prennent place à la table ad hoc pendant la discussion des rapports. Ils prennent les premiers la parole, en commençant par celui de la majorité.
 
-### Art. 73(47) Débats <a id="art-73"></a>
+### Art. 72A(65) Mode de traitement des objets <a id="art-72a"></a>
 
-1 Dans chaque débat, nul ne peut prendre plus de trois fois la parole sur le même sujet. 2 L'auteur de la proposition a le premier la parole. Exceptions 3 Les auteurs des projets, les rapporteurs et les conseillers d'Etat ne sont pas soumis à l'alinéa 1. 4 Si un orateur estime que l'on s'est mépris sur ses propos, ou s'il a été mis en cause, le président peut lui accorder une nouvelle fois la parole.
+1 Les objets donnantlieu à débatsont classés dans l'une des catégories suivantes: I:  débat libre II:  débat organisé III:  débat accéléré IV:  procédure sans débat 2 Lorsqu'il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération. 3 Pour les objets issus de commissions, le bureau prend en compte le préavis de la commission pour déterminer le mode de traitement de ces objets. 4 Par défaut, les objets sont traités en débat libre. Le classement d'un objet en débat organisé, en débat accéléré ou en procédure sans débat nécessite l'accord d'une majorité des deux tiers des membres du bureau. 5 Sur proposition d'un député, du bureau ou du Conseil d'Etat, le Grand Conseil peut changer de catégorie par un vote sans débat à la majorité des deux tiers. Ce changement ne peut intervenir qu'au début de la première séance de la journée.
 
-### Art. 74 Durée des interventions <a id="art-74"></a>
+### Art. 72B(65) Débat libre <a id="art-72b"></a>
 
-1 La durée d'une intervention ne doit pas dépasser 7 minutes. (47) 2 Elle peut être prolongée exceptionnellement en vertu d'une décision du Grand Conseil prise sans débat.
+En débat libre, les règles générales prévues aux articles 71 et 72 s'appliquent.
+
+### Art. 72C(65) Débat organisé <a id="art-72c"></a>
+
+1 En débat organisé, le temps de parole total est limité. 2 Le président répartit équitablement le temps de parole entre les rapporteurs des commissions, les groupes, l'auteur de la proposition et le représentant du Conseil d'Etat.Dans la règle, les groupes disposent d'au moins la moitié du temps total. 3 Le président s'assure que les députés n'appartenant à aucun groupe disposent d'un temps de parole équitable.
+
+### Art. 72D(65) Débat accéléré <a id="art-72d"></a>
+
+En débat accéléré, seuls ont droit à la parole les rapporteurs, un représentant par groupe et le représentant du Conseil d'Etat. Ils ne peuvent s'exprimer qu'une fois.
+
+### Art. 72E(65) Procédure sans débat <a id="art-72e"></a>
+
+1 En procédure sans débat, il n'y a pas de droit à la parole 2 Cette procédure ne peut être appliquée aux initiatives populaires, ni aux projets de loi.
+
+## [Art. 73, 74](65)
 
 ### Art. 75(19) <a id="art-75"></a>
 
 ### Art. 76(47) <a id="art-76"></a>
 
-### Art. 77 Rapporteurs <a id="art-77"></a>
+### Art. 77(65) <a id="art-77"></a>
 
-Les rapporteurs de commission prennent place à la table ad hoc pendant la discussion des rapports. Ils prennent les premiers la parole, en commençant par celui de la majorité.
+### Art. 78(65) Clôture de la liste des intervenants <a id="art-78"></a>
 
-### Art. 78(47) Renvoi et ajournement <a id="art-78"></a>
+1 En débat libre, si le débat est particulièrement long, le président peut, après consultation du bureau, décider de clore la liste des intervenants, en précisant le nom des députés restant à intervenir. 2 Cette décision peut être contestée par un vote sans débat à la majorité des deux tiers.
 
-1 Au cours de la délibération, les propositions suivantes peuvent être formulées :
+### Art. 78A(65) Renvoi en commission ou ajournement <a id="art-78a"></a>
 
-- a) le renvoi en commission;
-- b) l'ajournement à terme. 2 La discussion porte alors sur ces propositions. 3 Dès qu'une telle proposition est formulée, un seul député par groupe peut encore s'exprimer, ainsi que les rapporteurs et le Conseil d'Etat. Puis la proposition est mise aux voix dans l'ordre figurant à l'alinéa 1.
+1 Au cours de la délibération, la proposition de renvoi en commission ou d'ajournement d'un objet peut être formulée. 2 Dès qu'une telle proposition est formulée, la discussion porte alors uniquement sur celle-là. Un seul député par groupe peut s'exprimer – excepté le groupe du député ayant formulé la proposition –, ainsi que les rapporteurs et le représentant du Conseil d'Etat. La durée de chacune des interventions ne doit pas dépasser trois minutes. 3 Le renvoi en commission ou l'ajournement est ensuite mis aux voix par un vote à la majorité simple. 4 En cas de refus du renvoi en commission ou de l'ajournement, le débat se poursuit selon l'ordre des orateurs inscrits auparavant.
 
-### Art. 78A(47) Clôture de la liste des intervenants <a id="art-78a"></a>
+### Art. 79(65) Motions d'ordre <a id="art-79"></a>
 
-Lors d'un débat particulièrement long, le bureau propose de clore la liste des intervenants, en précisant le nom des députés restant à intervenir.
-
-### Art. 79(19) Clôture des débats <a id="art-79"></a>
-
-1 Le bureau ou un député peut proposer :
+1 Le bureau ou un député peut en tout temps proposer par une motion d'ordre :
 
 - a) d'interrompre immédiatement le débat et, le cas échéant, de passer au vote;
-- b) de ne plus donner la parole qu'aux députés qui l'avaient demandée avant cette proposition; ont toutefois le droit de prendre une ultime fois la parole l'auteur du projet, les rapporteurs et le représentant du Conseil d'Etat. 2 La motion d'ordre doit être immédiatement mise aux voix sans débat et ne peut être acceptée qu'à la majorité des deux tiers des députés présents.
+- b) de suspendre ou de lever la séance. 2 La motion d'ordre est mise aux voix sans débat et ne peut être acceptée qu'à la majorité des deux tiers des députés présents.
 
 ### Art. 79A(19) Rappel du règlement <a id="art-79a"></a>
 
@@ -673,7 +680,9 @@ L'exclusion peut en outre être prononcée par le bureau pour une ou plusieurs s
 - 5. Pétitions : – rapports de la commission des pétitions, – rapports du Conseil d'Etat sur les pétitions;
 - 6. Rapports divers : – rapports divers, – rapports du Conseil d'Etat sur les divers objets;
 - 7. Interpellations : – réponses du Conseil d'Etat aux interpellations en suspens, – développement des interpellations, – répliques de députés à la suite de réponses écrites du Conseil d'Etat aux interpellations;
-- 8. Demande de réexamen en matière de naturalisation : – rapport à huis clos de la commission chargée d'examiner les demandes de réexamen en matière de naturalisation. (14) 2 Le bureau du Grand Conseil fixe l'ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance de procédure accélérée 3 Le bureau peut convoquer une séance de procédure accélérée, en principe le deuxième jour de la session à 14 heures. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(57)
+- 8. Demande de réexamen en matière de naturalisation : – rapport à huis clos de la commission chargée d'examiner les demandes de réexamen en matière de naturalisation. (14) 2 Le bureau du Grand Conseil fixe l'ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits
+
+## 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à des objets traités en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(65)
 
 ### Art. 96 Publication dans la Feuille d'avis officielle <a id="art-96"></a>
 
@@ -681,7 +690,7 @@ Un extrait de l'ordre du jour est publié dans la Feuille d'avis officielle le l
 
 ### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu'au début de la première séance de la journée. 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l'ordre du jour ou de traiter en urgence un objet qui n'y figure pas. 3 Le bureau, après consultation des chefs de groupe, fixe les points qui seront traités en procédure accélérée; c'est-à-dire les objets ayant été votés à l'unanimité ou avec une très large majorité en commission, ainsi que les objets non controversés.(57) 4 Le bureau peut fixer l'heure du débat. (57)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu'au début de la première séance de la journée. 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l'ordre du jour ou de traiter en urgence un objet qui n'y figure pas. 3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(65)4 Le bureau peut fixer l'heure du débat. (57)
 
 ### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -876,11 +885,7 @@ Le texte du projet de loi, signé et accompagné d'un exposé des motifs, doit �
 
 ### Art. 134 Troisième débat <a id="art-134"></a>
 
-1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l'ordre du jour d'une session ultérieure. (47) 3 Toutefois, l'assemblée peut, sur proposition :
-
-- a) d'une commission unanime;
-- b) du Conseil d'Etat;
-- c) du bureau unanime, décider par vote d'ouvrir immédiatement le troisième débat. 4 Chaque article ou chaque chapitre est mis séparément en discussion et soumis au vote, puis il est procédé au vote sur l'ensemble.
+1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l'ordre du jour d'une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Chaque article ou chaque chapitre est mis séparément en discussion et soumis au vote, puis il est procédé au vote sur l'ensemble.
 
 ### Art. 135 Renvoi du vote sur l'ensemble <a id="art-135"></a>
 
@@ -951,9 +956,9 @@ La proposition de motion est inscrite à l'ordre du jour de la première session
 
 1 Les auteurs d'une proposition de motion peuvent en tout temps la retirer. 2 La proposition de motion peut toutefois être reprise immédiatement, dans l'état où elle se trouve, par un député. (19)
 
-### Art. 147 Procédure applicable à une motion (52) <a id="art-147"></a>
+### Art. 147(65) Procédure applicable à une motion (52) <a id="art-147"></a>
 
-1 Au moment fixé par le Grand Conseil, l'un des auteurs développe sa proposition de motion. 2 Il est ouvert un débat durant lequel nul ne peut prendre plus de 3 fois la parole. Aucune intervention ne peut excéder 7 minutes au maximum. (47) 3 A la fin du débat, le Grand Conseil vote sur la proposition de motion, à moins qu'il ne décide de la renvoyer à une commission.
+A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de motion, à moins qu'il ne décide de la renvoyer encommission.
 
 ### Art. 148 Conseil d'Etat <a id="art-148"></a>
 
@@ -979,9 +984,9 @@ La proposition de résolution est inscrite à l'ordre du jour de la première se
 
 1 Les auteurs d'une proposition de résolution peuvent en tout temps la retirer. 2 La proposition de résolution peut toutefois être reprise immédiatement, dans l'état où elle se trouve, par un député. (19)
 
-### Art. 154 Procédure <a id="art-154"></a>
+### Art. 154(65) Procédure applicable à une résolution <a id="art-154"></a>
 
-1 Au moment fixé par le Grand Conseil, l'un des auteurs développe sa proposition de résolution. 2 Il est ouvert un débat. 3 A la fin du débat, le Grand Conseil vote sur la proposition de la résolution, à moins qu'il ne décide de la renvoyer à une commission.
+A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de résolution, à moins qu'il ne décide de la renvoyer encommission.
 
 ### Art. 155 Envoi <a id="art-155"></a>
 
@@ -1115,9 +1120,9 @@ Les responsables d'une pétition peuvent en tout temps la retirer.
 
 Au début de chaque législature, le Conseil d'Etat présente au Grand Conseil un programme de législature. En fin de législature, il présente un rapport sur sa réalisation.
 
-### Art. 174 Procédure <a id="art-174"></a>
+### Art. 174(65) Procédure applicable à un rapport divers <a id="art-174"></a>
 
-Un débat est ouvert sur chaque rapport, puis le Grand Conseil en prend acte, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat.
+1 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil prend acte du rapport, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat 2 Les décisions spécifiques concernant certains rapports sont réservées.
 
 ## Chapitre XIV(14) Demande de réexamen en matière de naturalisation
 
@@ -1407,10 +1412,10 @@ Cette commission est instituée conformément à l'article 24 de la loi 8194, en
 
 1 La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s'il s'agit d'une nouvelle demande concernant la même condamnation, sur :
 
-- a) l'emprisonnement n'excédant pas 6 mois;
-- b) les arrêts, quelle qu'en soit la durée;
-- c) l'amende ne dépassant pas 5 000 F;(50)
-- d) les peines accessoires dont l'effet ne dépasse pas 2 ans. 2 Si l'une des peines au sujet desquelles il est recouru ou l'une des peines prononcées simultanément à celle qui fait l'objet du recours n'est pas comprise dans l'alinéa précédent, le cas est de la compétence du Grand Conseil.
+- a) la peine pécuniaire n'excédant pas 180 jours-amende;
+- b) le travail d'intérêt général;
+- c) la peine privative de liberté n'excédant pas 6 mois;
+- d) l'amende n'excédant pas 10 000 F. (66) 2 Si l'une des peines au sujet desquelles il est recouru ou l'une des peines prononcées simultanément à celle qui fait l'objet du recours n'est pas comprise dans l'alinéa précédent, le cas est de la compétence du Grand Conseil.
 
 ### Art. 207 Compétence du Grand Conseil <a id="art-207"></a>
 
@@ -1436,11 +1441,11 @@ Cette commission est instituée conformément à l'article 24 de la loi 8194, en
 
 Un tableau indiquant le nombre, la nature des recours en grâce et les décisions prises est publié chaque année dans le rapport de gestion du Conseil d'Etat, sous la rubrique Grand Conseil.
 
-## Section 7 Commission judiciaire
+## Section 7 Commission judiciaire et de la police (64)
 
-### Art. 212 Composition et attributions <a id="art-212"></a>
+### Art. 212(64) Composition et attributions <a id="art-212"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission judiciaire, comprenant 15 membres. 2 Cette commission est chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer à propos de tout ce qui concerne l'administration de la justice.
+1 Dès le début de la législature, le Grand Conseil nomme une commission judiciaire et de la police, comprenant 15 membres. 2 Cette commission est chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer à propos de tout ce qui concerne l'administration de la justice. Elle est également compétente dans les domaines touchant la police et la sécurité des personnes et des biens.
 
 ## Section 8(19)
 
@@ -1623,7 +1628,7 @@ Toute proposition ayant pour objet de modifier le présent règlement doit, si e
 
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 9 octobre 1969, est abrogée.
 
-## Date Entrée en RSG Intitulé d'adoption vigueur
+## Date Entrée en RSG Intitulé d’adoption vigueur
 
 13.09.1985 21.06.1986
 
@@ -1762,3 +1767,9 @@ a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B
 61\. n.t. : 203/4, 203/6-7 16.09.2005 22.11.2005
 
 62\. n.t. : 200A/2 07.04.2006 01.09.2006
+
+63\. n.t. : 21/1e 19.05.2006 23.11.2006
+
+64\. n.t. : section 7 du chap. II du titre IV, 212 22.09.2006 28.11.2006 65. n. : 72A, 72B, 72C, 72D, 72E; 12.10.2006 12.12.2006 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174; a. : 68, 73, 74, 77
+
+66\. n.t. : 206/1 17.11.2006 27.01.2007

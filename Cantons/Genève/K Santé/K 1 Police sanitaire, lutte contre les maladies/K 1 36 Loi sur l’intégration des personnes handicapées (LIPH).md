@@ -4,13 +4,13 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2005-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur l'intégration des personnes handicapées
+# Loi sur l’intégration des personnes handicapées (LIPH)
 
 Tableau historique
 
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 La présente loi a pour but de favoriser l'intégration des personnes handicapées. 2 Elle règle l'action de l'Etat, en complément des législations fédérales et cantonales existantes. 3 L'Etat, en collaboration avec les communes et les tiers intéressés, encourage l'intégration sociale, scolaire, professionnelle et culturelle (ci-après : l'intégration) des personnes handicapées et soutient les initiatives visant à prévenir leur exclusion et à assurer leur autonomie.
+1 La présente loi a pour but de favoriser l'intégration des personnes handicapées. 2 Elle règle l'action de l'Etat, en complément des législations fédérales et cantonales existantes. 3 L’Etat, en collaboration avec les communes et les tiers intéressés, encourage l'intégration sociale, scolaire, professionnelle et culturelle (ci-après : l'intégration) des personnes handicapées et soutient les initiatives visant à prévenir leur exclusion et à assurer leur autonomie.
 
 ### Art. 2 Définition <a id="art-2"></a>
 
@@ -57,7 +57,7 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 
 ### Art. 7 Affectation et utilisation <a id="art-7"></a>
 
-1 Le département de la solidarité et de l'emploi (ci-après : le département) est chargé de la coordination de la mise en œuvre de ces mesures. 2 Le Conseil d'Etat fixe la procédure d'attribution.
+1 Le département de la solidarité et de l’emploi (2) (ci-après : le département) est chargé de la coordination de la mise en œuvre de ces mesures. 2 Le Conseil d'Etat fixe la procédure d'attribution.
 
 ## Chapitre III Education et formation
 
@@ -211,7 +211,7 @@ Sur la base du budget et des comptes présentés, le Conseil d'Etat inscrit au b
 
 - a) la planification quantitative et qualitative des places offertes par les établissements;
 - b) la pluralité des offres d'accueil et d'occupation afin de répondre aux besoins spécifiques des personnes handicapées, notamment en prévoyant un encadrement socio-éducatif et des mesures d'intégration;
-- c) complémentarité et de la coordination des établissements entre eux ainsi qu'avec les autres modes de prise en charge ou d'accompagnement des personnes handicapées, qu'ils soient hospitaliers ou domiciliaires, publics ou privés. 2 De même, le Conseil d'Etat contribue par des subventions cantonales au bon fonctionnement des établissements; organise la surveillance et le contrôle des établissements et prend toute mesure utile à l'amélioration de la qualité des prestations fournies par les établissements.
+- c) complémentarité et de la coordination des établissements entre eux ainsi qu'avec les autres modes de prise en charge ou d'accompagnement des personnes handicapées, qu'ils soient hospitaliers ou domiciliaires, publics ou privés. 2 De même, le Conseil d’Etat contribue par des subventions cantonales au bon fonctionnement des établissements; organise la surveillance et le contrôle des établissements et prend toute mesure utile à l'amélioration de la qualité des prestations fournies par les établissements.
 
 ### Art. 30 Commission consultative <a id="art-30"></a>
 
@@ -222,8 +222,8 @@ Sur la base du budget et des comptes présentés, le Conseil d'Etat inscrit au b
 - c) 6 membres nommés par le Conseil d'Etat représentant notamment : 1° les associations réunissant les personnes handicapées, les parents ou les proches des personnes handicapées; 2° les associations actives dans le domaine du handicap; 3° la section genevoise de l'Association suisse des établissements pour personnes handicapées; 4° la Fondation des services privés d'aide et de soins à domicile;
 - d) 2 membres du personnel employé par les établissements, élus en appliquant par analogie les dispositions relatives à l'élection des représentants du personnel au conseil d'administration des Hôpitaux universitaires de Genève;
 - e) 1 représentant de la commission consultative de l'intégration scolaire des handicapés;
-- f) 1 représentant de la commission spécialisée pour la déficience mentale. 3 La commission est présidée par le conseiller d'Etat chargé du département de la solidarité et de l'emploi (ci-après : le département) ou son représentant. 4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature. 5 La commission élit un bureau, chargé des affaires courantes, composé :
-- a) d'un président;
+- f) 1 représentant de la commission spécialisée pour la déficience mentale. 3 La commission est présidée par le conseiller d'Etat chargé du département de la solidarité et de l’emploi (2) (ci-après : le département) ou son représentant. 4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature. 5 La commission élit un bureau, chargé des affaires courantes, composé :
+- a) d’un président;
 - b) d'un vice-président;
 - c) d'un secrétaire;
 - d) d'un membre. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts avec voix consultative. 6 Le secrétariat de la commission est assuré par le département.
@@ -257,13 +257,7 @@ Le département peut prendre toute mesure propre à prévenir ou faire cesser un
 
 1 Les décisions du département prises en application de la présente loi peuvent faire l'objet d'une réclamation adressée par écrit au département, dans les 30 jours qui suivent la notification. 2 Les décisions du département sur réclamation sont écrites et motivées. Elles sont rendues dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elles mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé recours.
 
-### Art. 35 Peines de police <a id="art-35"></a>
-
-Celui qui contrevient à la présente loi et à son règlement d'application est passible des peines de police, au sens de la loi pénale genevoise du 20 septembre 1941.
-
-### Art. 36 Tribunal <a id="art-36"></a>
-
-Le Tribunal de police connaît des infractions à la présente loi.
+## [Art. 35, 36](3)
 
 ## Chapitre VIII Dispositions finales et transitoires
 
@@ -296,7 +290,9 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 ## L sur l'intégration des personnes handicapées
 
-Modification :
+Modifications :
 
 | 1. n.t. : 39/1 | 17.12.2004 | 01.01.2005 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (7, 30) | 28.02.2006 | 28.02.2006 |
+| 3. a. : 35, 36 | 17.11.2006 | 27.01.2007 |

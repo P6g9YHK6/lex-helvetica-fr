@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2002-07-27"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -95,7 +95,7 @@ Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de 
 
 ### Art. 12 Analyse et évaluation <a id="art-12"></a>
 
-1 L'application des dispositions du présent chapitre doit faire l'objet d'une évaluation portant sur les rapports coût/fiabilité des prestations individuelles d'une part, dépenses consenties/effets généraux escomptés d'autre part au terme de quatre années d'application. L'évaluation porte notamment sur l'évolution du nombre de personnes en formation, sur la nature de la demande, sur l'effet de la loi sur l'employabilité, sur l'insertion professionnelle, en particulier des personnes peu qualifiées. 2 L'analyse de l'utilisation de chèques de formation fait l'objet d'un rapport annuel des institutions de formation au Grand Conseil par l'intermédiaire de l'office d'orientation et de formation professionnelle. 3 Le Conseil d'Etat mandate la commission externe d'évaluation des politiques publiques pour établir un rapport d'évaluation tous les quatre ans. Il le transmet au Grand Conseil.
+1 L'application des dispositions du présent chapitre doit faire l'objet d'une évaluation portant sur les rapports coût/fiabilité des prestations individuelles d'une part, dépenses consenties/effets généraux escomptés d'autre part au terme de quatre années d'application. L'évaluation porte notamment sur l'évolution du nombre de personnes en formation, sur la nature de la demande, sur l'effet de la loi sur l'employabilité, sur l'insertion professionnelle, en particulier des personnes peu qualifiées. 2 L'analyse de l'utilisation de chèques de formation fait l'objet d'un rapport annuel des institutions de formation au Grand Conseil par l'intermédiaire de l'office pour l'orientation, la formation professionnelle et continue. 3 Le Conseil d'Etat mandate la commission externe d'évaluation des politiques publiques pour établir un rapport d'évaluation tous les quatre ans. Il le transmet au Grand Conseil.
 
 ### Art. 13 Indexation <a id="art-13"></a>
 
@@ -109,9 +109,9 @@ La personne au bénéfice du chèque de formation doit déclarer au service tout
 
 1 Celui qui a reçu un chèque de formation auquel il n'avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l'instruction publique (ci-après : département) qui détermine l'étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l'Etat d'exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 
-### Art. 16 Sanctions <a id="art-16"></a>
+### Art. 16(2) Sanctions pénales <a id="art-16"></a>
 
-1 La personne qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir de manière illicite, pour lui-même ou pour autrui, une prestation indue peut être passible d'une amende de 2 000 F au plus. 2 Il appartient au département de prononcer l'amende, sous réserve du recours au Tribunal de police. 3 Les dispositions générales de la loi pénale genevoise, du 20 septembre 1941, sont applicables.
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ### Art. 17 Recours contre les décisions du service <a id="art-17"></a>
 
@@ -131,3 +131,4 @@ Modifications :
 
 | 1. n.t. : 4/2, 10/1 | 30.05.2002 | 27.07.2002 |
 |---|---|---|
+| 2. n.t. : 16 | 17.11.2006 | 27.01.2007 |

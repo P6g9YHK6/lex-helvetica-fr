@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2006-08-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -967,7 +967,7 @@ Le retrait du droit d'accès par connexion directe aux bases de données du regi
 1 Est passible d'une amende administrative de 200 F à 100 000 F tout contrevenant :
 
 - a) à la présente loi;
-- b) aux arrêtés édictés en vertu de la présente loi, aux autorisations délivrées et aux décisions prises en application de celle-ci. 2 Il est tenu compte dans la fixation du montant de l'amende, du degré de gravité de l'infraction et de la violation par cupidité des prescriptions susmentionnées. 3 En outre, les gains et avantages procurés par l'infraction sont confisqués conformément à l'article 58 du code pénal suisse. 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. 5 La poursuite des contraventions se prescrit par 3 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie, la prescription absolue étant de 5 ans. 6 Les amendes sont infligées par le chef du département concerné sans préjudice des sanctions prévues en cas de crimes ou de délits.
+- b) aux arrêtés édictés en vertu de la présente loi, aux autorisations délivrées et aux décisions prises en application de celle-ci. 2 (41) 3 (41) 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. 5 L'action pénale se prescrit par 5 ans. (41) 6 Les amendes sont infligées par le chef du département concerné sans préjudice des sanctions prévues en cas de crimes ou de délits.
 
 ### Art. 145(32) <a id="art-145"></a>
 
@@ -1019,7 +1019,7 @@ La loi d'application du code civil, du 3 mai 1911, est abrogée.
 
 07.05.1981 01.01.1982
 
-## L d'application du code civil et du code des obligations
+## L d’application du code civil et du code des obligations
 
 Modifications :
 
@@ -1112,3 +1112,5 @@ titre II,
 39\. n.t. : 14 07.04.2006 01.09.2006
 
 40\. n. : 64/5; n.t. : 64/3 19.05.2006 01.08.2006
+
+41\. n.t. : 144/5; a. : 144/2, 144/3 17.11.2006 27.01.2007

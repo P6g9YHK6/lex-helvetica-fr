@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2000-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -221,7 +221,7 @@ Le notaire doit, avant d'entrer en fonction, faire devant le Conseil d'Etat la p
 
 ### Art. 47 Port du titre <a id="art-47"></a>
 
-Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le Conseil d'Etat.
+1 Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le Conseil d'Etat. 2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende. (7)
 
 ### Art. 48 Privation de fonctions <a id="art-48"></a>
 
@@ -236,11 +236,11 @@ Le Conseil d'Etat peut priver un notaire de ses fonctions lorsqu'il constate, su
 
 ### Art. 49 Contrôle <a id="art-49"></a>
 
-1 Le notaire a l'obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le département des institutions (ci-après : département).(3) 2 Les conclusions du rapport de la fiduciaire ou de l'expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l'alinéa 1. Tout changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3) 3 Le règlement d'application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité des fonds confiés au notaire. 4 Le notaire est tenu de fournir à l'organe de contrôle et, le cas échéant, à la commission de surveillance, les renseignements et documents requis par eux. De plus, il doit confirmer à l'organe de contrôle, qui en fait mention dans les conclusions de son rapport, que toutes les dettes exigibles dues par lui, à titre professionnel et privé, en capital et intérêts, ont été acquittées à la date de la rédaction desdites conclusions.(3) 5 La commission de surveillance peut ordonner le contrôle d'une étude lorsqu'elle estime que les circonstances le justifient. Ce contrôle peut porter sur les actes, procédures, registres, répertoires et archives de l'étude.(3)
+1 Le notaire a l'obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le département des institutions(6) (ci-après : département).(3) 2 Les conclusions du rapport de la fiduciaire ou de l'expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l'alinéa 1. Tout changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3) 3 Le règlement d'application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité des fonds confiés au notaire. 4 Le notaire est tenu de fournir à l'organe de contrôle et, le cas échéant, à la commission de surveillance, les renseignements et documents requis par eux. De plus, il doit confirmer à l'organe de contrôle, qui en fait mention dans les conclusions de son rapport, que toutes les dettes exigibles dues par lui, à titre professionnel et privé, en capital et intérêts, ont été acquittées à la date de la rédaction desdites conclusions.(3) 5 La commission de surveillance peut ordonner le contrôle d'une étude lorsqu'elle estime que les circonstances le justifient. Ce contrôle peut porter sur les actes, procédures, registres, répertoires et archives de l'étude.(3)
 
 ### Art. 50 Sanctions disciplinaires <a id="art-50"></a>
 
-1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d'une sanction disciplinaire pouvant consister, selon la gravité de l'infraction, dans l'avertissement, le blâme, la suspension pour un an au plus ou la destitution. L'amende jusqu'à 20 000 F peut aussi être prononcée; elle peut être cumulée avec une autre sanction. 2 C'est sans préjudice des sanctions qui peuvent être encourues en cas d'infractions sanctionnées par la loi pénale genevoise, du 20 septembre 1941, ou ensuite de contraventions fiscales. 3 Les sanctions disciplinaires peuvent être encourues en raison d'un comportement extérieur à l'exercice de la profession, dans la mesure où il affecte l'honorabilité ou la dignité de l'intéressé.
+1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d'une sanction disciplinaire pouvant consister, selon la gravité de l'infraction, dans l'avertissement, le blâme, la suspension pour un an au plus ou la destitution. L'amende jusqu'à 20 000 F peut aussi être prononcée; elle peut être cumulée avec une autre sanction. 2 C'est sans préjudice des sanctions encourues en cas d'infractions pénales ou fiscales. (7) 3 Les sanctions disciplinaires peuvent être encourues en raison d'un comportement extérieur à l'exercice de la profession, dans la mesure où il affecte l'honorabilité ou la dignité de l'intéressé.
 
 ### Art. 51 Autorités de surveillance <a id="art-51"></a>
 
@@ -258,9 +258,9 @@ La récusation des membres de la commission est régie par les dispositions de l
 
 En cas d'empêchement, de demande de récusation ou de récusation admise, les membres de la commission sont remplacés par un suppléant, pris dans la catégorie à laquelle ils appartiennent.
 
-### Art. 55 Prescription <a id="art-55"></a>
+### Art. 55(7) Prescription <a id="art-55"></a>
 
-La poursuite disciplinaire se prescrit par 5 ans. Les articles 71 et 72 du code pénal sont applicables par analogie, la prescription absolue étant de 7 ans et demi.
+La poursuite disciplinaire se prescrit par 7 ans.
 
 ### Art. 56 Procédure <a id="art-56"></a>
 
@@ -312,3 +312,5 @@ Modifications :
 | 3. n. : 2/3-4, 49/5; n.t. : 49/1-2, 49/4, 52, 57/1 | 26.04.1996 | 22.06.1996 |
 | 4. n.t. : 12 | 28.06.1996 | 01.01.1997 |
 | 5. a. : 48/2, 60 | 11.06.1999 | 01.01.2000 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (49) | 28.02.2006 | 28.02.2006 |
+| 7. n. : 47/2; n.t. : 50/2, 55 | 17.11.2006 | 27.01.2007 |
