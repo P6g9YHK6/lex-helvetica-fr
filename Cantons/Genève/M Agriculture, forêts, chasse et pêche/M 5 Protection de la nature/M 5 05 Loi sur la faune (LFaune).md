@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -26,23 +26,23 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi a pour but :
 
-- a) de protéger et maintenir la faune indigène dans des proportions respectant l'équilibre naturel et l'activité humaine;
+- a) de protéger et maintenir la faune indigène dans des proportions respectant l’équilibre naturel et l’activité humaine;
 - b) de conserver et de créer les biotopes nécessaires à la faune et de favoriser la communication entre eux;
-- c) de déterminer les conditions de tir ou de capture d'animaux sauvages vivant en liberté ou d'animaux retournés à l'état sauvage;
-- d) de préciser les conditions pour le lâcher d'animaux sauvages appartenant à la faune indigène;
-- e) d'encourager l'étude de la faune indigène et de favoriser la diffusion des informations la concernant;
+- c) de déterminer les conditions de tir ou de capture d’animaux sauvages vivant en liberté ou d’animaux retournés à l’état sauvage;
+- d) de préciser les conditions pour le lâcher d’animaux sauvages appartenant à la faune indigène;
+- e) d’encourager l’étude de la faune indigène et de favoriser la diffusion des informations la concernant;
 - f) de promouvoir la connaissance et le respect de la faune indigène auprès du public.
 
-### Art. 2 Champ d'application <a id="art-2"></a>
+### Art. 2 Champ d’application <a id="art-2"></a>
 
-1 La présente loi s'applique à la faune indigène. Demeurent réservées les dispositions découlant de la loi sur la pêche. 2 L'autorité compétente peut étendre l'application de la présente loi aux espèces animales vivant initialement sous dépendance directe de l'homme, mais retournées à l'état sauvage.
+1 La présente loi s’applique à la faune indigène. Demeurent réservées les dispositions découlant de la loi sur la pêche. 2 L’autorité compétente peut étendre l’application de la présente loi aux espèces animales vivant initialement sous dépendance directe de l’homme, mais retournées à l’état sauvage.
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
-1 Par faune indigène, il faut entendre l'ensemble des espèces animales, indigènes ou migratrices, à tous les stades de leur développement, vivant à l'état sauvage dans le canton, ainsi que les espèces qui y apparaîtraient naturellement ou dont l'introduction serait autorisée. 2 Par espèces animales vivant initialement sous la dépendance directe de l'homme, il faut entendre les animaux de compagnie, de rente ou d'expérience qui ont échappé au contrôle régulier de l'homme et qui peuvent porter atteinte à la faune indigène ou être à la source de dangers et dommages. 3 Par biotopes, il faut entendre les milieux naturels qui offrent aux espèces animales, indigènes ou migratrices, les conditions de vie qui leur sont nécessaires. 4 Par secteurs protégés, il faut entendre :
+1 Par faune indigène, il faut entendre l’ensemble des espèces animales, indigènes ou migratrices, à tous les stades de leur développement, vivant à l’état sauvage dans le canton, ainsi que les espèces qui y apparaîtraient naturellement ou dont l’introduction serait autorisée. 2 Par espèces animales vivant initialement sous la dépendance directe de l’homme, il faut entendre les animaux de compagnie, de rente ou d’expérience qui ont échappé au contrôle régulier de l’homme et qui peuvent porter atteinte à la faune indigène ou être à la source de dangers et dommages. 3 Par biotopes, il faut entendre les milieux naturels qui offrent aux espèces animales, indigènes ou migratrices, les conditions de vie qui leur sont nécessaires. 4 Par secteurs protégés, il faut entendre :
 
-- a) les réserves naturelles et les réserves biologiques forestières dont le statut est fixé par arrêté d'approbation du Conseil d'Etat;
-- b) les mises à ban approuvées par arrêté du Conseil d'Etat;
+- a) les réserves naturelles et les réserves biologiques forestières dont le statut est fixé par arrêté d’approbation du Conseil d’Etat;
+- b) les mises à ban approuvées par arrêté du Conseil d’Etat;
 - c) les terrains agricoles qui sont momentanément soustraits à la culture sous la forme de surfaces de compensation écologique.
 
 ### Art. 4 Restrictions <a id="art-4"></a>
@@ -51,110 +51,110 @@ Demeurent réservées les dispositions en matière de police des épizooties.
 
 ### Art. 5 Autorité compétente <a id="art-5"></a>
 
-1 La haute surveillance appartient au Conseil d'Etat. 2 Le département du territoire(4) (ci-après : le département) est l'autorité compétente pour l'application de la présente loi. (2)
+1 La haute surveillance appartient au Conseil d’Etat. 2 Le département du territoire(4) (ci-après : le département) est l’autorité compétente pour l’application de la présente loi. (2)
 
 ## Chapitre II Protection des espèces animales
 
 ### Art. 6 Etendue de la protection <a id="art-6"></a>
 
-La protection s'applique à tous les stades du développement des espèces, de même qu'aux abris et à leurs abords immédiats, dans lesquels la faune se reproduit.
+La protection s’applique à tous les stades du développement des espèces, de même qu’aux abris et à leurs abords immédiats, dans lesquels la faune se reproduit.
 
 ### Art. 7 Principe <a id="art-7"></a>
 
-1 Nul ne peut, sans droit, s'approprier ou détruire un animal appartenant à une espèce définie à l'article 2. Dérogation 2 L'autorité compétente détermine par voie réglementaire, après consultation des milieux économiques concernés, les espèces occasionnant des perturbations qui peuvent être détruites ou capturées sans autorisation spéciale.
+1 Nul ne peut, sans droit, s’approprier ou détruire un animal appartenant à une espèce définie à l’article 2. Dérogation 2 L’autorité compétente détermine par voie réglementaire, après consultation des milieux économiques concernés, les espèces occasionnant des perturbations qui peuvent être détruites ou capturées sans autorisation spéciale.
 
-### Art. 8 Régale de l'Etat <a id="art-8"></a>
+### Art. 8 Régale de l’Etat <a id="art-8"></a>
 
-La régale de la chasse appartient à l'Etat. Conformément à l'article 178A de la constitution genevoise, l'exercice de ce droit n'est pas concédé.
+La régale de la chasse appartient à l’Etat. Conformément à l’article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, l’exercice de ce droit n’est pas concédé.
 
 ### Art. 9 Lâcher et abandon <a id="art-9"></a>
 
-1 Le lâcher et l'abandon d'espèces animales vivantes, sauvages ou domestiques, indigènes ou exotiques, sont interdits. 2 Le lâcher d'espèces qui faisaient autrefois partie de la faune de la région genevoise ou d'espèces présentes mais en voie d'extinction doit faire l'objet d'une autorisation officielle. Il est effectué sous contrôle du département après que celui-ci se sera assuré du bien-fondé de cette démarche par une étude préalable. 3 Le lâcher d'espèces destinées à rétablir un certain équilibre faunique ou à reconstituer des populations intéressantes est fait avec des animaux de souche génétique semblable.
+1 Le lâcher et l’abandon d’espèces animales vivantes, sauvages ou domestiques, indigènes ou exotiques, sont interdits. 2 Le lâcher d’espèces qui faisaient autrefois partie de la faune de la région genevoise ou d’espèces présentes mais en voie d’extinction doit faire l’objet d’une autorisation officielle. Il est effectué sous contrôle du département après que celui-ci se sera assuré du bien-fondé de cette démarche par une étude préalable. 3 Le lâcher d’espèces destinées à rétablir un certain équilibre faunique ou à reconstituer des populations intéressantes est fait avec des animaux de souche génétique semblable.
 
 ### Art. 10 Chiens <a id="art-10"></a>
 
-Les chiens ne doivent pas constituer une menace ou une perturbation pour la faune. Il appartient à leur propriétaire d'en garder la maîtrise et d'en limiter les ébats en fonction des lieux et moments.
+Les chiens ne doivent pas constituer une menace ou une perturbation pour la faune. Il appartient à leur propriétaire d’en garder la maîtrise et d’en limiter les ébats en fonction des lieux et moments.
 
 ## Chapitre III Conservation des biotopes
 
 ### Art. 11 Biotopes <a id="art-11"></a>
 
-Le département prend toutes mesures pour maintenir les biotopes des diverses espèces indigènes, notamment par la conservation d'un nombre suffisant de haies vives, de boqueteaux, buissons, rideaux de verdure, zones humides, rives de cours d'eau et prés secs. Dans la mesure où ce maintien s'avère impossible, il en exige le remplacement avant leur destruction.
+Le département prend toutes mesures pour maintenir les biotopes des diverses espèces indigènes, notamment par la conservation d’un nombre suffisant de haies vives, de boqueteaux, buissons, rideaux de verdure, zones humides, rives de cours d’eau et prés secs. Dans la mesure où ce maintien s’avère impossible, il en exige le remplacement avant leur destruction.
 
 ### Art. 12 Mesures conservatoires <a id="art-12"></a>
 
-1 Toute atteinte à un biotope qui risque de porter préjudice à la faune doit faire l'objet d'une autorisation du département. L'autorisation peut être assortie de conditions. 2 Lorsqu'un projet de construction est susceptible d'avoir une influence notable sur la faune, un descriptif détaillé de celui-ci peut être demandé au requérant. En fonction de ce descriptif, le département communique à l'autorité compétente, cas échéant, la nature des mesures conservatoires, correctives ou compensatoires qui doivent être prises dans le cadre de la réalisation du projet.
+1 Toute atteinte à un biotope qui risque de porter préjudice à la faune doit faire l’objet d’une autorisation du département. L’autorisation peut être assortie de conditions. 2 Lorsqu’un projet de construction est susceptible d’avoir une influence notable sur la faune, un descriptif détaillé de celui-ci peut être demandé au requérant. En fonction de ce descriptif, le département communique à l’autorité compétente, cas échéant, la nature des mesures conservatoires, correctives ou compensatoires qui doivent être prises dans le cadre de la réalisation du projet.
 
 ### Art. 13 Secteurs protégés <a id="art-13"></a>
 
 En accord avec les propriétaires concernés, le département crée ou encourage la création de secteurs protégés et la liaison entre ceux-ci par des mesures de protection à caractère permanent ou momentané.
 
-### Art. 14 Réserves et zones d'importance internationale, nationale et régionale <a id="art-14"></a>
+### Art. 14 Réserves et zones d’importance internationale, nationale et régionale <a id="art-14"></a>
 
-1 La réserve d'oiseaux d'eau et de migrateurs d'importance internationale comprenant la rade et le cours du Rhône, avec ses abords, jusqu'aux embouchures de l'Allondon et du nant des Crues, fait l'objet de mesures particulières de protection et d'observation dans l'esprit de l'article 6 de l'ordonnance fédérale sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale, du 21 janvier 1991. 2 Les zones alluviales d'importance nationale et les bas-marais d'importance nationale et régionale font l'objet de mesures de protection et d'aménagement en faveur de la faune indigène.
+1 La réserve d’oiseaux d’eau et de migrateurs d’importance internationale comprenant la rade et le cours du Rhône, avec ses abords, jusqu’aux embouchures de l’Allondon et du nant des Crues, fait l’objet de mesures particulières de protection et d’observation dans l’esprit de l’article 6 de l’ordonnance fédérale sur les réserves d’oiseaux d’eau et de migrateurs d’importance internationale et nationale, du 21 janvier 1991. 2 Les zones alluviales d’importance nationale et les bas-marais d’importance nationale et régionale font l’objet de mesures de protection et d’aménagement en faveur de la faune indigène.
 
-### Art. 15 Modalités d'utilisation <a id="art-15"></a>
+### Art. 15 Modalités d’utilisation <a id="art-15"></a>
 
-Le département fixe les restrictions liées à la fréquentation des emplacements mentionnés à l'article 14 ainsi que des autres réserves d'importance locale.
+Le département fixe les restrictions liées à la fréquentation des emplacements mentionnés à l’article 14 ainsi que des autres réserves d’importance locale.
 
 ## Chapitre IV Régulation, capture, détention
 
-### Art. 16 Levée de l'interdiction de chasse <a id="art-16"></a>
+### Art. 16 Levée de l’interdiction de chasse <a id="art-16"></a>
 
-1 Pour prévenir des dommages ou des nuisances excessifs, et pour diminuer des dangers manifestes, le Conseil d'Etat peut, après épuisement des mesures préventives, et sur préavis de la commission prévue à l'article 178A de la constitution genevoise, autoriser le département à prendre des mesures régulatrices pour assurer une sélection et un meilleur état sanitaire de la faune ou pour réduire les espèces occasionnant des perturbations. 2 Les missions régulatrices, limitées dans l'espace et le temps, sont confiées aux agents spécialisés du département. Au besoin, celui-ci peut remettre certaines de ces actions à de tierces personnes répondant aux conditions de sécurité qu'il fixe. 3 Les missions ne peuvent être exercées, sauf dérogation, qu'en dehors des secteurs protégés.
+1 Pour prévenir des dommages ou des nuisances excessifs, et pour diminuer des dangers manifestes, le Conseil d’Etat peut, après épuisement des mesures préventives, et sur préavis de la commission prévue à l’article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, autoriser le département à prendre des mesures régulatrices pour assurer une sélection et un meilleur état sanitaire de la faune ou pour réduire les espèces occasionnant des perturbations. 2 Les missions régulatrices, limitées dans l’espace et le temps, sont confiées aux agents spécialisés du département. Au besoin, celui-ci peut remettre certaines de ces actions à de tierces personnes répondant aux conditions de sécurité qu’il fixe. 3 Les missions ne peuvent être exercées, sauf dérogation, qu’en dehors des secteurs protégés.
 
 ### Art. 17 Capture <a id="art-17"></a>
 
-1 La capture d'animaux sauvages en vue de leur détention, de leur rétablissement, de leur déplacement ou de leur observation n'est autorisée qu'à des fins scientifiques ou de récupération d'individus blessés, ou menacés dans leur habitat, ou y occasionnant des dommages. Dans chaque cas une autorisation est nécessaire. 2 Les animaux capturés doivent être relâchés, en bon état de santé, dans les milieux appropriés à leur développement.
+1 La capture d’animaux sauvages en vue de leur détention, de leur rétablissement, de leur déplacement ou de leur observation n’est autorisée qu’à des fins scientifiques ou de récupération d’individus blessés, ou menacés dans leur habitat, ou y occasionnant des dommages. Dans chaque cas une autorisation est nécessaire. 2 Les animaux capturés doivent être relâchés, en bon état de santé, dans les milieux appropriés à leur développement.
 
 ### Art. 18 Détention <a id="art-18"></a>
 
-1 La détention ne doit pas excéder le temps nécessaire au but visé et doit s'effectuer dans les meilleures conditions possibles pour l'animal, selon les exigences minimales concernant la détention d'animaux sauvages définies à l'article 5, alinéa 5, et à l'annexe 2, de l'ordonnance fédérale sur la protection des animaux, du 27 mai 1981. 2 La détention de ces animaux est soumise à l'autorisation de l'office vétérinaire cantonal, conformément aux articles 38 à 40 de l'ordonnance fédérale précitée et aux articles 7 à 9 du règlement d'application de la loi fédérale sur la protection des animaux, du 4 juillet 1982. 3 Demeurent réservées les dispositions relatives aux parcs animaliers.
+1 La détention ne doit pas excéder le temps nécessaire au but visé et doit s’effectuer dans les meilleures conditions possibles pour l’animal, selon les exigences minimales concernant la détention d’animaux sauvages définies à l’article 5, alinéa 5, et à l’annexe 2, de l’ordonnance fédérale sur la protection des animaux, du 27 mai 1981. 2 La détention de ces animaux est soumise à l’autorisation de l’office vétérinaire cantonal, conformément aux articles 38 à 40 de l’ordonnance fédérale précitée et aux articles 7 à 9 du règlement d’application de la loi fédérale sur la protection des animaux, du 4 juillet 1982. 3 Demeurent réservées les dispositions relatives aux parcs animaliers.
 
 ### Art. 19 Taxidermistes <a id="art-19"></a>
 
-1 Les taxidermistes professionnels et amateurs doivent fournir chaque année au département la liste des animaux indigènes naturalisés, leur origine et leur destination. Ils sont soumis à un contrôle du département. 2 L'office vétérinaire cantonal assure leur surveillance en matière de police des épizooties.
+1 Les taxidermistes professionnels et amateurs doivent fournir chaque année au département la liste des animaux indigènes naturalisés, leur origine et leur destination. Ils sont soumis à un contrôle du département. 2 L’office vétérinaire cantonal assure leur surveillance en matière de police des épizooties.
 
 ### Art. 20 Prélèvements <a id="art-20"></a>
 
-Le ramassage d'oeufs d'espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
+Le ramassage d’oeufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
 
 ### Art. 21(2) Animaux blessés ou tués <a id="art-21"></a>
 
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, au domaine de la nature et du paysage (5) (ciaprès : le service) ou à l'office vétérinaire cantonal.
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, au domaine de la nature et du paysage (5) (ciaprès : le service) ou à l’office vétérinaire cantonal.
 
 ## Chapitre V Dégâts à la propriété
 
 ### Art. 22 Prévention <a id="art-22"></a>
 
-1 Les propriétaires, usufruitiers ou locataires sont tenus de prendre toutes les mesures utiles pour prévenir d'éventuels dommages commis par la faune indigène. 2 Dans les zones naturelles protégées et à leurs abords, il appartient à l'autorité compétente de fournir les aides nécessaires. 3 L'autorité compétente fixe par voie réglementaire dans quels cas le concours des agents du département peut être sollicité.
+1 Les propriétaires, usufruitiers ou locataires sont tenus de prendre toutes les mesures utiles pour prévenir d’éventuels dommages commis par la faune indigène. 2 Dans les zones naturelles protégées et à leurs abords, il appartient à l’autorité compétente de fournir les aides nécessaires. 3 L’autorité compétente fixe par voie réglementaire dans quels cas le concours des agents du département peut être sollicité.
 
 ### Art. 23 Autorisations spéciales <a id="art-23"></a>
 
-1 Lorsqu'un dommage ou un risque grave pour la sécurité ou la salubrité de personnes ou de biens est dûment constaté, et après épuisement des mesures préventives et régulatrices, une autorisation de tir ou de capture peut être délivrée au lésé, ou à son mandataire, par le département. Seules des espèces pouvant être chassées, au sens de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, peuvent faire l'objet de cette autorisation. 2 Le Conseil d'Etat détermine, sur préavis de la commission prévue à l'article 37, les espèces occasionnant des perturbations pouvant faire l'objet d'une autorisation au sens de l'alinéa 1. L'autorisation est nominative, localisée dans l'espace et dans le temps. Elle mentionne l'espèce visée, détermine les moyens autorisés pour son tir ou sa capture. Un émolument est perçu lors de sa délivrance. 3 Tout détenteur d'autorisation doit être au bénéfice d'une assurance en responsabilité civile couvrant les accidents et dommages qu'il peut occasionner. Le Conseil d'Etat fixe les couvertures minimales requises. 4 Les personnes qui peuvent être mises au bénéfice d'une autorisation pour le tir d'animaux occasionnant des dommages doivent subir un contrôle préalable pour déterminer leur maîtrise à utiliser une arme de chasse.
+1 Lorsqu’un dommage ou un risque grave pour la sécurité ou la salubrité de personnes ou de biens est dûment constaté, et après épuisement des mesures préventives et régulatrices, une autorisation de tir ou de capture peut être délivrée au lésé, ou à son mandataire, par le département. Seules des espèces pouvant être chassées, au sens de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, peuvent faire l’objet de cette autorisation. 2 Le Conseil d’Etat détermine, sur préavis de la commission prévue à l’article 37, les espèces occasionnant des perturbations pouvant faire l’objet d’une autorisation au sens de l’alinéa 1. L’autorisation est nominative, localisée dans l’espace et dans le temps. Elle mentionne l’espèce visée, détermine les moyens autorisés pour son tir ou sa capture. Un émolument est perçu lors de sa délivrance. 3 Tout détenteur d’autorisation doit être au bénéfice d’une assurance en responsabilité civile couvrant les accidents et dommages qu’il peut occasionner. Le Conseil d’Etat fixe les couvertures minimales requises. 4 Les personnes qui peuvent être mises au bénéfice d’une autorisation pour le tir d’animaux occasionnant des dommages doivent subir un contrôle préalable pour déterminer leur maîtrise à utiliser une arme de chasse.
 
 ### Art. 24 Accès <a id="art-24"></a>
 
-Les propriétaires, usufruitiers et locataires sont tenus de laisser les détenteurs d'autorisations spéciales accéder à leurs terrains pour y effectuer les interventions requises.
+Les propriétaires, usufruitiers et locataires sont tenus de laisser les détenteurs d’autorisations spéciales accéder à leurs terrains pour y effectuer les interventions requises.
 
 ### Art. 25 Dégâts causés par la faune sauvage <a id="art-25"></a>
 
-1 Les dégâts aux cultures, à la forêt et aux animaux de rente font l'objet d'un dédommagement, pour autant que :
+1 Les dégâts aux cultures, à la forêt et aux animaux de rente font l’objet d’un dédommagement, pour autant que :
 
-- a) le dommage soit le fait d'une espèce de gibier au sens de la loi fédérale, du castor et du lynx;
+- a) le dommage soit le fait d’une espèce de gibier au sens de la loi fédérale, du castor et du lynx;
 - b) le dommage ait été dûment constaté par un agent officiel;
 - c) les mesures préventives aient été correctement prises;
 - d) la personne lésée tire un revenu des produits de ses cultures, de ses installations, de ses élevages ou de sa forêt.
 
-2 Il peut être fait appel à des experts pour l'évaluation du dommage. 3 Les dégâts causés aux machines, immeubles, jardins d'agrément ou jardins, vergers et animaux dont les produits sont essentiellement destinés à la consommation familiale ne sont pas indemnisés.
+2 Il peut être fait appel à des experts pour l’évaluation du dommage. 3 Les dégâts causés aux machines, immeubles, jardins d’agrément ou jardins, vergers et animaux dont les produits sont essentiellement destinés à la consommation familiale ne sont pas indemnisés.
 
 ### Art. 26 Dommages <a id="art-26"></a>
 
-Le Conseil d'Etat peut restreindre ou interdire le nourrissage d'animaux sauvages causant des dommages à la propriété ou créant des perturbations pour leur entourage.
+Le Conseil d’Etat peut restreindre ou interdire le nourrissage d’animaux sauvages causant des dommages à la propriété ou créant des perturbations pour leur entourage.
 
 ### Art. 27 Accidents <a id="art-27"></a>
 
-Les conducteurs de véhicules doivent prendre toutes précautions utiles pour ne pas tuer ou blesser des animaux sauvages. En cas de collision, l'Etat n'assume aucune responsabilité pour les dommages causés ou subis.
+Les conducteurs de véhicules doivent prendre toutes précautions utiles pour ne pas tuer ou blesser des animaux sauvages. En cas de collision, l’Etat n’assume aucune responsabilité pour les dommages causés ou subis.
 
 ## Chapitre VI Surveillance
 
@@ -164,15 +164,15 @@ Les conducteurs de véhicules doivent prendre toutes précautions utiles pour ne
 
 ### Art. 29 Contrôle <a id="art-29"></a>
 
-1 Les propriétaires, usufruitiers ou locataires sont tenus de laisser les agents accéder à leurs terrains pour y effectuer les interventions requises et de leur fournir tous renseignements utiles. 2 Toute personne suspectée d'infraction à la présente loi a l'obligation de laisser les agents examiner le contenu de son sac ou du véhicule qu'elle utilise.
+1 Les propriétaires, usufruitiers ou locataires sont tenus de laisser les agents accéder à leurs terrains pour y effectuer les interventions requises et de leur fournir tous renseignements utiles. 2 Toute personne suspectée d’infraction à la présente loi a l’obligation de laisser les agents examiner le contenu de son sac ou du véhicule qu’elle utilise.
 
 ### Art. 30 Armes et engins prohibés <a id="art-30"></a>
 
-Les armes et engins prohibés au sens des articles 1 et 2 de l'ordonnance fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 29 février 1988, sont d'office confisqués.
+Les armes et engins prohibés au sens des articles 1 et 2 de l’ordonnance fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 29 février 1988, sont d’office confisqués.
 
 ### Art. 31 Armes et engins non prohibés illicitement utilisés <a id="art-31"></a>
 
-La confiscation des armes et engins non prohibés utilisés pour commettre une infraction est prononcée par décision de l'autorité de jugement.
+La confiscation des armes et engins non prohibés utilisés pour commettre une infraction est prononcée par décision de l’autorité de jugement.
 
 ### Art. 32 Gibier et animaux protégés tués illicitement <a id="art-32"></a>
 
@@ -186,23 +186,23 @@ Celui qui tue illicitement un gibier ou un animal protégé est tenu au paiement
 
 ### Art. 34(2) Commission consultative de la diversité biologique <a id="art-34"></a>
 
-1 La commission consultative de la diversité biologique assiste le département dans l'application de la présente loi. 2 Elle propose toute mesure utile appropriée à l'équilibre et au maintien de la faune indigène. 3 Elle préavise les mesures régulatrices jugées nécessaires, notamment en cas de dommages à la propriété, et examine leur exécution. 4 Elle est consultée pour tous les projets susceptibles d'avoir une incidence sur la faune.
+1 La commission consultative de la diversité biologique assiste le département dans l’application de la présente loi. 2 Elle propose toute mesure utile appropriée à l’équilibre et au maintien de la faune indigène. 3 Elle préavise les mesures régulatrices jugées nécessaires, notamment en cas de dommages à la propriété, et examine leur exécution. 4 Elle est consultée pour tous les projets susceptibles d’avoir une incidence sur la faune.
 
 ### [Art. 35, 36](2)
 
 #### Art. 37 Commission constitutionnelle <a id="art-37"></a>
 
-Compétence et composition 1 La commission prévue par l'article 178A de la constitution genevoise est chargée de donner au Conseil d'Etat tous préavis utiles quant à une levée partielle de l'interdiction de chasser. 2 La commission est formée de deux membres, dont un désigné par les milieux de protection de la nature et un par ceux de la protection des animaux. Ces représentants sont également membres de droit de la commission consultative de la diversité biologique.(2) 3 Un représentant du service assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au vétérinaire cantonal. (2)
+Compétence et composition 1 La commission prévue par l’article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, est chargée de donner au Conseil d’Etat tous préavis utiles quant à une levée partielle de l’interdiction de chasser. 2 La commission est formée de deux membres, dont un désigné par les milieux de protection de la nature et un par ceux de la protection des animaux. Ces représentants sont également membres de droit de la commission consultative de la diversité biologique.(2) 3 Un représentant du service assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au vétérinaire cantonal. (2)
 
 #### Art. 38 Rapport de gestion <a id="art-38"></a>
 
-1 Pour chaque législature, la commission consultative de la diversité biologique soumet au Grand Conseil un rapport sur son activité durant l'exercice écoulé. (2) 2 Le Grand Conseil en prend acte après l'avoir étudié.
+1 Pour chaque législature, la commission consultative de la diversité biologique soumet au Grand Conseil un rapport sur son activité durant l’exercice écoulé. (2) 2 Le Grand Conseil en prend acte après l’avoir étudié.
 
 ## Chapitre VIII Dispositions financières
 
 ### Art. 39 Fonds de compensation en faveur de la faune <a id="art-39"></a>
 
-Il est créé un fonds de compensation en faveur de la faune, destiné à financer les mesures d'aménagement compensatoires qui ne peuvent être couvertes directement par le projet visé à l'article 12, alinéa 2.
+Il est créé un fonds de compensation en faveur de la faune, destiné à financer les mesures d’aménagement compensatoires qui ne peuvent être couvertes directement par le projet visé à l’article 12, alinéa 2.
 
 ### Art. 40 Ressources <a id="art-40"></a>
 
@@ -218,16 +218,16 @@ Le fonds est géré par le département.
 
 ### Chapitre IX(3) Sanctions
 
-#### Art. 42 Dispositions pénales <a id="art-42"></a>
+#### Art. 42(6) Amende <a id="art-42"></a>
 
-Les infractions à la présente loi sont passibles des peines de police, sous réserve des dispositions pénales contenues dans les lois fédérales :
+Les infractions à la présente loi sont passibles de l'amende, sous réserve des dispositions pénales contenues dans les lois fédérales :
 
-- a) sur la protection de la nature et du paysage, du 1 er juillet 1966;
+- a) sur la protection de la nature et du paysage, du 1er juillet 1966;
 - b) sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986.
 
 #### Art. 43 Autres sanctions <a id="art-43"></a>
 
-1 En cas d'abus ou d'infraction, le département peut refuser ou retirer les permis et autorisations délivrés en vertu des articles 9, 16, 17, 18 et 23. 2 En cas d'atteinte à un biotope, au sens de l'article 3, alinéa 3, de la présente loi, le département peut exiger la remise en état des lieux.
+1 En cas d’abus ou d’infraction, le département peut refuser ou retirer les permis et autorisations délivrés en vertu des articles 9, 16, 17, 18 et 23. 2 En cas d’atteinte à un biotope, au sens de l’article 3, alinéa 3, de la présente loi, le département peut exiger la remise en état des lieux.
 
 #### Art. 44(3) <a id="art-44"></a>
 
@@ -249,5 +249,6 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 5/2, 21, 34, 37/3, 38/1; a. : 35-36 | 20.05.1999 | 01.01.2000 |
 | 3. n.t. : chap. IX; a. : 44 | 11.06.1999 | 01.01.2000 |
-| 4. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (5) | 28.02.2006 | 28.02.2006 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (5) | 28.02.2006 | 28.02.2006 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (21) | 30.05.2006 | 30.05.2006 |
+| 6. n.t. : 42 | 17.11.2006 | 27.01.2007 |

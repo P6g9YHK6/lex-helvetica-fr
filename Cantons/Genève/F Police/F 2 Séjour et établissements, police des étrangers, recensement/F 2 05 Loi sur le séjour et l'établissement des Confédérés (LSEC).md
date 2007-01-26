@@ -4,13 +4,13 @@ nr: "F 2 05"
 title: "Loi sur le séjour et l'établissement des Confédérés"
 short: "LSEC"
 link: "https://www.lexfind.ch/fe/de/tol/30906"
-version_date: "2003-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur le séjour et l'établissement des Confédérés
+# Loi sur le séjour et l'établissement des Confédérés (LSEC)
 
 Tableau historique
 
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Obligation de s'annoncer <a id="art-1"></a>
 
-Principe 1 Tout citoyen suisse peut s'établir en un lieu quelconque du pays. 2 Tout Confédéré non domicilié dans le canton, qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer au département des institutions (ci-après : le département) dans les 15 jours qui suivent son arrivée. 3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer au département avant son départ. (1)
+Principe 1 Tout citoyen suisse peut s'établir en un lieu quelconque du pays. 2 Tout Confédéré non domicilié dans le canton, qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer au département des institutions (5) (ci-après : le département) dans les 15 jours qui suivent son arrivée. 3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer au département avant son départ. (1)
 
 ## Art. 2 Exceptions <a id="art-2"></a>
 
@@ -89,6 +89,8 @@ Lorsque l'attestation est limitée dans le temps, son titulaire doit en demander
 - b) celui qui ne communique pas au département un changement dans son état personnel ou d'adresse;
 - c) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative.
 
+3 Le département des institutions prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (6) 4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (6)
+
 ## Art. 13(3) <a id="art-13"></a>
 
 ## Art. 14 Dispositions d'exécution et émoluments <a id="art-14"></a>
@@ -111,7 +113,7 @@ Les permis de séjour établis selon l'ancienne loi sont remplacés par une atte
 
 16.09.1983 01.01.1984
 
-## Lsur le séjour et l'établissement des Confédérés
+## Lsur le séjour et l’établissement des Confédérés
 
 Modifications :
 
@@ -120,3 +122,5 @@ Modifications :
 | 2. n.t. : dénomination du département (1/2) | 28.04.1994 | 25.06.1994 |
 | 3. a. : 13 | 11.06.1999 | 01.01.2000 |
 | 4. n.t. : 8/2 | 29.11.2002 | 01.01.2003 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (1) | 28.02.2006 | 28.02.2006 |
+| 6. n. : 12/3-4 | 17.11.2006 | 27.01.2007 |

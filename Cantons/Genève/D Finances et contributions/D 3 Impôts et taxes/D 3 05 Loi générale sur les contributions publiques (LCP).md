@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -354,7 +354,7 @@ Autres cas
 
 ###### Art. 108 Biens grevés d'usufruit <a id="art-108"></a>
 
-1 Lorsque la transmission a pour objet des biens grevés d'usufruit, l'usufruitier paie : s'il est âgé de 50 ans ou au-dessous, sur ½ de leur valeur, s'il est âgé de 50 à 60 ans ou au-dessous, sur ¹/3 de leur valeur, s'il est âgé de 60 à 70 ans ou au-dessous, sur ¼ de leur valeur, s'il est âgé de plus de 70 ans ou au-dessous, sur ¹/8 de leur valeur. 2 Le nu-propriétaire paie, dans le premier cas, sur la moitié; dans le second cas, sur les deux tiers; dans le troisième cas, sur les trois quarts et, dans le quatrième cas, sur les sept huitièmes de la valeur de ces biens.
+1 Lorsque la transmission a pour objet des biens grevés d'usufruit, l'usufruitier paie : s'il est âgé de 50 ans ou au-dessous, sur ½ de leur valeur, s'il est âgé de 50 à 60 ans ou au-dessous, sur ⅓ de leur valeur, s'il est âgé de 60 à 70 ans ou au-dessous, sur ¼ de leur valeur, s'il est âgé de plus de 70 ans ou au-dessous, sur ⅛ de leur valeur. 2 Le nu-propriétaire paie, dans le premier cas, sur la moitié; dans le second cas, sur les deux tiers; dans le troisième cas, sur les trois quarts et, dans le quatrième cas, sur les sept huitièmes de la valeur de ces biens.
 
 ###### Art. 109 Biens grevés de substitution <a id="art-109"></a>
 
@@ -380,7 +380,7 @@ Sont exempts de tous droits pour les successions ouvertes dans le canton :
 - a) aux Eglises, pour les besoins des cultes;
 - b) aux établissements à la charge de l'Etat;
 - c) aux communes et aux établissements qui en dépendent;
-- d) aux organismes d'assistance publique prévus par l'article 169 et aux établissements publics médicaux prévus par l'article 172 de la constitution genevoise; (122)
+- d) aux organismes d'assistance publique prévus par l'article 169 et aux établissements publics médicaux prévus par l'article 172 de la constitution de la République et canton de Genève, du 24 mai 1847;(122)
 - e) aux caisses de secours des sapeurs-pompiers, instituées par la loi du 22 mars 1899;
 - f) à la société de secours mutuels aux orphelins;
 - g) à la maison de retraite du Petit-Saconnex et à l'assurance pour la vieillesse de cette maison;
@@ -487,9 +487,9 @@ Les terrains séparés par un chemin ou une route sont considérés comme contig
 
 1 L'acte et toutes les opérations connexes (notamment transfert et constitution de droit réels, réquisition) ainsi que les plans, notamment ceux de division et de réunion, sont faits gratuitement par le bureau du registre foncier. Toutefois, si les parties se font délivrer des copies ou des extraits, elles doivent les payer conformément au tarif. 2 Les intéressés peuvent aussi, à leurs frais, s'adresser à des notaires ou à des géomètres de leur choix. 3 L'acte n'est pas publié.
 
-###### Art. 134 Fraude fiscales <a id="art-134"></a>
+###### Art. 134 Fraude fiscale <a id="art-134"></a>
 
-1 Quiconque, dans les ventes et échanges de terrains destinés à favoriser la concentration des exploitations agricoles, a dissimulé le prix des parcelles vendues ou la valeur des parcelles échangées, ou qui a divisé une parcelle pour en vendre successivement les différents lots au bénéfice des dispositions précitées, est passible d'une amende égale au double des droits éludés; dans tous les cas, l'amende s'élève au minimum à 20 F. 2 Il doit, en outre, payer le double des droits dont le fisc a été frustré. Juridiction 3 Le Tribunal de police connaît de ces infractions.
+1 Quiconque, dans les ventes et échanges de terrains destinés à favoriser la concentration des exploitations agricoles, a dissimulé le prix des parcelles vendues ou la valeur des parcelles échangées, ou qui a divisé une parcelle pour en vendre successivement les différents lots au bénéfice des dispositions précitées, est passible d'une amende égale au double des droits éludés; dans tous les cas, l'amende s'élève au minimum à 20 F. 2 Il doit, en outre, payer le double des droits dont le fisc a été frustré.
 
 ###### 2. Ventes de biens meubles
 
@@ -593,7 +593,7 @@ Ne sont soumises qu'à un droit fixe de 1 F :
 
 ###### Art. 156 Taux <a id="art-156"></a>
 
-Toute acte de cession, transport ou subrogation de créance est soumis au droit de 3/8 du prix de la cession, si la créance résulte d'un titre déjà enregistré et, dans le cas contraire, de ¾% (art. 195).
+Toute acte de cession, transport ou subrogation de créance est soumis au droit de ⅜ du prix de la cession, si la créance résulte d'un titre déjà enregistré et, dans le cas contraire, de ¾% (art. 195).
 
 ###### Art. 157 Subrogation de plein droit <a id="art-157"></a>
 
@@ -653,7 +653,7 @@ La prescription fixée par l'article 261 ne court que du jour de la présentatio
 
 ###### Art. 168 Délégation emportant libération <a id="art-168"></a>
 
-La délégation par laquelle le débiteur est libéré est soumise au droit de 3/8%, si la créance résulte d'un titre enregistré et, dans le cas contraire, au droit de ¾% (art. 195).
+La délégation par laquelle le débiteur est libéré est soumise au droit de ⅜%, si la créance résulte d'un titre enregistré et, dans le cas contraire, au droit de ¾% (art. 195).
 
 ###### Art. 169 Délégation sans libération <a id="art-169"></a>
 
@@ -1138,9 +1138,9 @@ Le receveur de l'enregistrement ne peut délivrer des extraits de ses registres 
 
 ###### § 4 Dispositions relatives aux parties <a id="art-4-2"></a>
 
-###### Art. 259 Infraction en matière de vente aux enchères <a id="art-259"></a>
+###### Art. 259(218) Infraction en matière de vente aux enchères <a id="art-259"></a>
 
-Toute personne qui, sans le ministère d'un officier judiciaire, fait une vente de meubles aux enchères, dans le cas où cette vente est prescrite par la loi, est passible des peines de simple police.
+Celui qui, sans le ministère d'un officier judiciaire, fait une vente de meubles aux enchères, dans le cas où cette vente est prescrite par la loi, sera puni de l'amende.
 
 ###### Art. 260 Amende en cas de fraude <a id="art-260"></a>
 
@@ -1218,10 +1218,10 @@ Les droits sur le timbre fixe sont, en règle générale, déterminés d'après 
 
 Droit du timbre Désignation du papier Hauteur Largeur Superficie
 
-| 1,50 F | Petit papier (la demi-feuille) | 18 cm | 432 cm2 | |
+| 1,50 F | Petit papier (la demi-feuille) | 24 cm | 18 cm | 432 cm2 |
 |---|---|---|---|---|
 | 2,50 F | Moyen papier (la demi-feuille) 29,7 cm 21 cm | 623,7 cm2 |
-| 3,00 F | Petit papier (la feuille) | 864 cm2 |
+| 3,00 F | Petit papier (la feuille) | 24 cm | 864 cm2 |
 | 4,50 F | Moyen papier (la feuille) | 30 cm | 42 cm | 1260 cm2 |
 | 6,00 F | Grand papier (la feuille) | 48 cm | 1728 cm2 |
 
@@ -1304,9 +1304,9 @@ Il est défendu à tous fonctionnaires publics d'enregistrer ou d'inscrire aucun
 
 Les écritures sous signature privée, qui ont été faites sur du papier non timbré, ne peuvent être produites en justice sans avoir été préalablement timbrées ou visées pour timbre.
 
-###### Art. 283(132) Contraventions <a id="art-283"></a>
+###### Art. 283(218) Contraventions <a id="art-283"></a>
 
-1 Tout contrevenant aux dispositions des articles 270 à 282 est passible d'une amende pouvant s'élever jusqu'à 200 F, outre le droit de timbre. 2 En cas de récidive, le maximum de l'amende peut être porté à 500 F.
+Tout contrevenant aux dispositions des articles 270 à 282 sera puni d'une amende de 1 000 F au plus, outre le droit timbre.
 
 ###### Art. 284 Droit de rétention <a id="art-284"></a>
 
@@ -1492,7 +1492,7 @@ Lorsqu'un contribuable assujetti à la taxe professionnelle communale dans une c
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l'intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d'office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l'on constate pour l'ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L'intensité de rendement moyen d'un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d'exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d'exploitation de chaque contribuable tient compte des charges ordinaires d'exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l'activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l'année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l'intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l'article 307A, alinéa 1. Règlement 8 Les modalités d'application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d'Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l'intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d'office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l'on constate pour l'ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L'intensité de rendement moyen d'un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d'exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d'exploitation de chaque contribuable tient compte des charges ordinaires d'exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l'activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l'année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l'intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l'article 307A, alinéa 1. Règlement 8 Les modalités d'application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d'Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
@@ -1792,7 +1792,7 @@ Tout chien doit être porteur, pour être identifié, d'une puce électronique c
 
 ##### Art. 396 Sanctions <a id="art-396"></a>
 
-1 Le propriétaire ou le détenteur dont le chien porte une marque appartenant à un tiers est passible des peines de police. Disparition de la marque 2 Le propriétaire ou le détenteur du chien a l'obligation de déclarer au département des finances (184) toute disparition de la marque, dans un délai de 3 jours, sous peine d'amende de 10 à 250 F. Remplacement de la marque 3 Les marques disparues sont annulées et ne sont remplacées gratuitement, sous réserve d'un émolument administratif pour formalités, que sur le vu du reçu de l'impôt. L'avis d'annulation de la marque est publié 2 fois dans la Feuille d'avis officielle, à 8 jours d'intervalle, aux frais du propriétaire ou du détenteur du chien.
+1 Le propriétaire ou le détenteur dont le chien porte une marque appartenant à un tiers sera puni de l'amende. (218) Disparition de la marque 2 Le propriétaire ou le détenteur du chien a l'obligation de déclarer au département des finances (184) toute disparition de la marque, dans un délai de 3 jours, sous peine d'amende de 10 à 250 F. Remplacement de la marque 3 Les marques disparues sont annulées et ne sont remplacées gratuitement, sous réserve d'un émolument administratif pour formalités, que sur le vu du reçu de l'impôt. L'avis d'annulation de la marque est publié 2 fois dans la Feuille d'avis officielle, à 8 jours d'intervalle, aux frais du propriétaire ou du détenteur du chien.
 
 ##### Art. 397 Allocation <a id="art-397"></a>
 
@@ -1954,7 +1954,7 @@ L'impôt sur les taxis et les ambulances est de 128 F.
 
 ##### Art. 424 Dégrèvement <a id="art-424"></a>
 
-Dès que les plaques de contrôle sont déposées en mains du service des automobiles, l'impôt cesse d'être dû et le montant correspondant à la période non courue est restitué au détenteur.
+Dès que les plaques de contrôle sont déposées en mains du service des automobiles et de la navigation, l'impôt cesse d'être dû et le montant correspondant à la période non courue est restitué au détenteur.
 
 ##### Art. 425 Divisibilité <a id="art-425"></a>
 
@@ -1978,7 +1978,7 @@ Pour les véhicules au bénéfice d'un permis de circulation à court terme, l'i
 
 ##### Art. 429(209) Non-paiement de l'impôt <a id="art-429"></a>
 
-1 Lorsqu'à l'échéance, l'impôt n'est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d'Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l'échéance du rappel. 2 Lorsqu'à l'échéance du rappel, l'impôt n'a pas été payé, le service des automobiles prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d'impôt est assimilé à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
+1 Lorsqu'à l'échéance, l'impôt n'est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d'Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l'échéance du rappel. 2 Lorsqu'à l'échéance du rappel, l'impôt n'a pas été payé, le service des automobiles et de la navigation prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d'impôt est assimilé à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
 
 ##### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
@@ -2095,13 +2095,11 @@ La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs 
 
 ##### Art. 449(201) <a id="art-449"></a>
 
-##### Art. 450 Sanctions <a id="art-450"></a>
+##### Art. 450(218) Sanctions <a id="art-450"></a>
 
-1 Les contrevenants aux dispositions du présent titre ou de ses règlements d'exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d'entraver le contrôle du droit des pauvres, notamment en refusant de fournir au département de l'économie et de la santé(216) ou à ses représentants les renseignements nécessaires, ou fournissent des renseignements incomplets ou inexacts, sont passibles de peines de police.(159) 2 Ceux qui, sciemment, frustrent ou tentent de frustrer en totalité ou en partie le droit des pauvres sont passibles de l'emprisonnement jusqu'à un an et de l'amende jusqu'à 10 000 F, ou de l'une de ces deux peines seulement, sans préjudice du paiement des droits éludés.
+1 Les contrevenants aux dispositions du présent titre ou de ses règlements d'exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d'entraver le contrôle du droit des pauvres, notamment en refusant de fournir au département de l'économie et de la santé ou à ses représentants les renseignements nécessaires, ou fournissent des renseignements incomplets ou inexacts, seront punis de l'amende. 2 Celui qui frustre en totalité ou en partie le droit des pauvres sera puni d'une peine privative de liberté d'un an au plus ou d'une peine pécuniaire, sans préjudice du paiement des droits éludés.
 
-##### Art. 451 Tribunal compétent <a id="art-451"></a>
-
-Le Tribunal de police connaît des infractions prévues par l'article 450 de la présente loi.
+##### Art. 451(218) <a id="art-451"></a>
 
 ##### Art. 452(159) Mesures administratives <a id="art-452"></a>
 
@@ -2151,43 +2149,43 @@ Le produit de la taxe, sous déduction des frais de perception de l'Etat, jusqu'
 
 #### L générale sur les contributions publiques
 
-a. les modifications n° 1 à 51, qui sont antérieures à la parution de la première édition du recueil systématique, se réfèrent à une ancienne numérotation; leur énumé-ration n'est pas nécessairement exhaustive
+a. les modifications n° 1 à 51, qui sont antérieures à la parution de la première édition du recueil systématique, se réfèrent à une ancienne numérotation; leur énumé-ration n’est pas nécessairement exhaustive
 
 Modifications et commentaires :
 
-1\. Collationnement et coordination de la loi générale sur les contributions publiques avec les autres lois d'impôts 13.05.1908 24.06.1908
+1\. Collationnement et coordination de la loi générale sur les contributions publiques avec les autres lois d’impôts 13.05.1908 24.06.1908
 
 2\. n.t. : titre I de la quatrième partie 29.05.1912 01.01.1913
 
-3\. n.t. : titre X de la quatrième partie 455-457 (articles de l'annexe 1958 correspondant à ceux du ROLG 1922) 07.10.1922 01.01.1923
+3\. n.t. : titre X de la quatrième partie 455-457 (articles de l’annexe 1958 correspondant à ceux du ROLG 1922) 07.10.1922 01.01.1923
 
 4\. n. : 14/2, 337bis; 24.12.1924 01.01.1925 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357; a. : 30, 38;
 
-d. : 351 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l'annexe 1958)
+d. : 351 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe 1958)
 
-5\. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l'annexe 1958 correspondant à ceux du ROLG 1926)
+5\. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926)
 
-6\. Collationnement et coordination de la loi générale sur les contributions publiques avec les autres lois d'impôts et de taxes 20.10.1928 28.11.1928
+6\. Collationnement et coordination de la loi générale sur les contributions publiques avec les autres lois d’impôts et de taxes 20.10.1928 28.11.1928
 
 7\. n.t. : 266-268 17.11.1928 01.01.1929
 
-8\. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la troisième partie (319-371) 01.12.1928 12.01.1929 (articles de l'annexe 1958 correspondant à ceux du ROLG 1928)
+8\. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la troisième partie (319-371) 01.12.1928 12.01.1929 (articles de l’annexe 1958 correspondant à ceux du ROLG 1928)
 
 9\. n.t. : 292/2 22.03.1930 19.05.1930
 
-10\. n.t. : titre IX de la quatrième partie (443-454) 28.06.1930 15.09.1930 (articles de l'annexe 1958 correspondant à ceux du ROLG 1930)
+10\. n.t. : titre IX de la quatrième partie (443-454) 28.06.1930 15.09.1930 (articles de l’annexe 1958 correspondant à ceux du ROLG 1930)
 
 11\. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933
 
 12\. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288
 
-13\. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l'annexe 1958 correspondant à ceux du ROLG 1933)
+13\. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933)
 
-14\. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l'annexe 1958 correspondant à ceux du ROLG 1933)
+14\. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933)
 
 15\. n.t. : 302, 313-315 21.02.1934 30.03.1934
 
-16\. n.t. : 433 14.12.1934 24.01.1935 (article de l'annexe 1958 correspondant à celui du ROLG 1934)
+16\. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934)
 
 01.02.1936 12.03.1936 17. n. : (d. : 316/2 316/3) 316/2
 
@@ -2195,29 +2193,29 @@ d. : 351 353; (les articles 331-357 ne correspondent pas aux mêmes articles de 
 
 19\. n. : 110bis 06.03.1937 10.04.1937
 
-20\. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; (l'article 377 de l'annexe 1958 correspond à celui du ROLG 1937) 01.01.1938
+20\. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 01.01.1938
 
-21\. n. : 426 12.11.1938 21.12.1938 (article de l'annexe 1958 correspondant à celui du ROLG 1938)
+21\. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938)
 
 22\. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938
 
-23\. n.t. : 395 02.10.1941 03.10.1941 (article de l'annexe 1958 correspondant à celui du ROLG 1941)
+23\. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941)
 
-24\. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l'annexe 1958 correspondant à ceux du ROLG 1941)
+24\. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941)
 
 25\. n.t. : 111/1 27.11.1943 05.01.1944
 
-26\. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l'annexe 1958 correspondant à ceux du ROLG 1943)
+26\. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943)
 
-27\. n.t. : 457 03.02.1945 01.01.1945 (article de l'annexe 1958 correspondant à celui du ROLG 1945)
+27\. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945)
 
-28\. n.t. : 443/1 11.09.1946 01.11.1946 (article de l'annexe 1958 correspondant à celui du ROLG 1946)
+28\. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946)
 
 29\. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947
 
-30\. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l'article 377 de l'annexe 1958 correspond à celui du ROLG 1948)
+30\. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948)
 
-31\. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l'annexe 1958 correspondant à ceux du ROLG 1948)
+31\. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948)
 
 32\. n.t. : 112, 214, 217-219, 221, 224, 227, 261, 263-265, 285 10.06.1950 01.08.1950
 
@@ -2225,13 +2223,13 @@ d. : 351 353; (les articles 331-357 ne correspondent pas aux mêmes articles de 
 
 34\. n.t. : 33 31.10.1953 01.01.1954
 
-35\. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l'annexe 1958 correspondant à ceux du ROLG 1953)
+35\. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953)
 
-36\. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430; a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l'annexe 1958 correspondant à ceux du ROLG 1954)
+36\. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430; a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
 
-37\. n.t. : titre II de la quatrième partie, 379-385 (articles de l'annexe 1958 correspondant à ceux du ROLG 1954) 22.12.1954 01.01.1955
+37\. n.t. : titre II de la quatrième partie, 379-385 (articles de l’annexe 1958 correspondant à ceux du ROLG 1954) 22.12.1954 01.01.1955
 
-38\. n. : 21/14°-15°, 21bis/5°-7°, 32ter, 26.11.1955 01.01.1956 36/5°-6°; n.t. : 19, 21/8°, 21/11°, 21bis/2°, 31-32, 32bis, 50, 73, 74, 377/c (l'article 377 de l'annexe 1958 correspond à celui du ROLG 1955)
+38\. n. : 21/14°-15°, 21bis/5°-7°, 32ter, 26.11.1955 01.01.1956 36/5°-6°; n.t. : 19, 21/8°, 21/11°, 21bis/2°, 31-32, 32bis, 50, 73, 74, 377/c (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1955)
 
 39\. n.t. : 312 17.03.1956 01.01.1956
 
@@ -2247,11 +2245,11 @@ d. : 351 353; (les articles 331-357 ne correspondent pas aux mêmes articles de 
 
 45\. n.t. : 353/3 16.05.1958 23.05.1958
 
-46\. n.t. : 276/p 28.06.1958 08.08.1958 (article de l'annexe 1958 correspondant à celui du ROLG 1958)
+46\. n.t. : 276/p 28.06.1958 08.08.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958)
 
-47\. n.t. : 386 in fine 15.11.1958 28.12.1958 (article de l'annexe 1958 correspondant à celui du ROLG 1958) 15.11.1958 01.04.1959 48. n. : (d. : 355/2 355/3) 355/2, 372; n.t. : 111/1d Création du RSG
+47\. n.t. : 386 in fine 15.11.1958 28.12.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 15.11.1958 01.04.1959 48. n. : (d. : 355/2 355/3) 355/2, 372; n.t. : 111/1d Création du RSG
 
-49\. n. : 424; n.t. : 423/1 23.12.1958 01.01.1959 (articles de l'annexe 1958 correspondant à ceux du ROLG 1958)
+49\. n. : 424; n.t. : 423/1 23.12.1958 01.01.1959 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958)
 
 50\. n. : 21/16° 18.02.1959 01.01.1959
 
@@ -2341,7 +2339,7 @@ a. : 4/1 (d. : 4/2-4 4/1-3)
 
 91\. n.t. : 316, 347/2c, 359/1; a. : 351/2-3 29.05.1970 21.06.1971
 
-92\. n.t. : 111/1j statuts du bureau central d'aide sociale approuvés par le Conseil d'Etat 20.11.1970 —
+92\. n.t. : 111/1j statuts du bureau central d’aide sociale approuvés par le Conseil d’Etat 20.11.1970 —
 
 93\. n. : 21/t; n.t. : 21/h, 21/n-p, 30, 31/1, 32/2 18.12.1970 01.01.1971
 
@@ -2358,7 +2356,7 @@ a. : 85/2 (d. : 85/3 85/2)
 
 04.02.1972 01.01.1973 97. n. : (d. : 30 30A) 30; n.t. : 21/n-p, 21/t, 30A, 31/1, 32/2; a. : 426
 
-b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s'appliquent ni aux droits de succession selon l'article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d'enregistrement selon l'article 186 de la loi sur les droits d'enregistrement (D 3 30)
+b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30)
 
 98\. a. : 111/h 01.12.1972 01.01.1973
 
@@ -2449,11 +2447,11 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 
 138\. n.t. : 21/h 2° 11.11.1983 01.01.1984
 
-139\. d.t. : 21/h 2° (pour l'année 1985) 11.11.1983 01.01.1985
+139\. d.t. : 21/h 2° (pour l’année 1985) 11.11.1983 01.01.1985
 
 | 140. d.t. : 21/h 2° devenu sans objet | — | 01.01.1986 |
 |---|---|---|
-| 141. d.t. : 21/h 2° (pour l'année 1986) | 11.11.1983 01.01.1986 |
+| 141. d.t. : 21/h 2° (pour l’année 1986) | 11.11.1983 01.01.1986 |
 | 142. d.t. : 21/h 2° devenu sans objet | — | 01.01.1987 |
 | 143. n.t. : 21/h 2° | 11.11.1983 01.01.1987 |
 | 144. n. : 31A | 01.12.1983 01.01.1984 |
@@ -2603,5 +2601,7 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 216\. n.t. : rectification selon 7C/1, B 2 05 (266, 395, 404, 444, 448, 450, 452) 30.05.2006 30.05.2006
 
 217\. n. : 87/4-5, 370/3 08.06.2006 01.01.2006
+
+218\. n.t. : 259, 283, 396/1, 450; 17.11.2006 27.01.2007 a. : 134/3, 451
 
 LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
