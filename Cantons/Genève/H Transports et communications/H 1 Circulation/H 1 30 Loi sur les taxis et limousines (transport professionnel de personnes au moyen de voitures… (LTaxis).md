@@ -4,7 +4,7 @@ nr: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 short: "LTaxis"
 link: "https://www.lexfind.ch/fe/de/tol/31348"
-version_date: "2006-01-26"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-05-15"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Champ d'application <a id="art-2"></a>
 
-1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève. 2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l'activité est soumise à l'autorisation préalable du département de l'économie et de la santé(2) (ci-après le département). 3 Le transport est réputé professionnel et soumis à la loi, notamment lorsque :
+1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève. 2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l'activité est soumise à l'autorisation préalable du département de l'économie et de la santé(2) (ci-après : le département). 3 Le transport est réputé professionnel et soumis à la loi, notamment lorsque :
 
 - a) le transporteur ou son auxiliaire reçoit ou sollicite une rémunération pour l'activité de conduite du véhicule;
 - b) le détenteur du véhicule servant au transport loue le véhicule à d'autres fins que d'être conduit par le locataire ou son employé, pour l'usage personnel de ces derniers ou de celui des personnes de leur famille ou faisant ménage commun avec eux;
@@ -46,7 +46,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
-1 Sont considérés comme des « voitures automobiles » au sens de l'article 11 de l'Ordonnance fédérale concernant les exigences techniques requises pour les véhicules routiers (OETV) :
+1 Sont considérés comme des « voitures automobiles » au sens de l'article 11 de l'ordonnance fédérale concernant les exigences techniques requises pour les véhicules routiers (OETV) :
 
 - a) les « voitures de tourisme », affectées au transport de personnes comptant neuf places assises, conducteur compris, au maximum (catégorie M1);
 - b) les « minibus » dont le poids total n'excède pas 3500 kg, affectées au transport de personnes comptant plus de neuf places assises, conducteur compris (catégorie M2 jusqu'à 3,50 t).
@@ -471,7 +471,7 @@ La disposition de l'article 19, alinéa 1, ne s'applique aux exploitants d'un ta
 
 #### Art. 61 Mesures et sanctions administratives <a id="art-61"></a>
 
-Les dispositions des articles 28 à 31 de la loi du 26 mars 1999 restent applicables aux infractions commises avant l'entrée en vigueur de la présente loi.
+1 Les dispositions des articles 28 à 31 de la loi du 26 mars 1999 restent applicables aux infractions commises avant l'entrée en vigueur de la présente loi. 2 Sous réserve de l'article 31, alinéa 2, les dispositions des articles 28 à 31 de la loi du 26 mars 1999 restent applicables aux infractions commises avant l'entrée en vigueur de la présente loi.(3)
 
 #### Art. 62 Rapport au Grand Conseil <a id="art-62"></a>
 
@@ -481,7 +481,7 @@ Le Conseil d'Etat adresse au Grand Conseil un rapport sur l'application de la lo
 
 21.01.2005 15.05.2005
 
-#### Lsur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles) (LTaxis)
+#### Lsur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)
 
 Modifications :
 
@@ -490,5 +490,6 @@ Modifications :
 
 a. : 22/8 (ATF du 26.01.2006)
 
-| 2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2) | 30.05.2006 | 30.05.2006 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (2) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
+| 3. n.t. : 61/2 | 17.11.2006 | 27.01.2007 |

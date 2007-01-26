@@ -4,13 +4,13 @@ nr: "J 2 05"
 title: "Loi sur le service de l'emploi et la location de services"
 short: "LSELS"
 link: "https://www.lexfind.ch/fe/de/tol/31129"
-version_date: "2004-05-15"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
 ---
 
-# Loi sur le service de l'emploi et la location de services
+# Loi sur le service de l'emploi et la location de services (LSELS)
 
 Tableau historique
 
@@ -82,7 +82,7 @@ Compétence 1 Il est institué un conseil de surveillance du marché de l'emploi
 
 3 Font partie du conseil :
 
-- a) 5 représentants de l'Etat, dont le président du département compétent, qui le préside, ou leurs suppléants;
+- a) 5 représentants de l'Etat, dont le conseiller d'Etat en charge du département compétent, qui le préside, ou leurs suppléants;
 - b) 5 représentants des employeurs et 5 représentants des travailleurs, ou leurs suppléants, nommés par le Conseil d'Etat, sur proposition de l'Union des associations patronales genevoises et de la Communauté genevoise d'action syndicale.
 
 4 La durée du mandat des membres du conseil est de 4 ans.
@@ -173,15 +173,15 @@ En cas de non-respect de la procédure, notamment en l'absence de consultation d
 
 ##### Art. 26(4) <a id="art-26"></a>
 
-##### Art. 27 Sanctions pénales <a id="art-27"></a>
+##### Art. 27(7) Infractions au droit fédéral <a id="art-27"></a>
 
-1 Le Tribunal de police est compétent pour connaître des infractions prévues à l'article 39 de la loi fédérale. 2 La procédure pénale est régie par le code de procédure pénale genevois, du 29 septembre 1977.
+1 L'autorité compétente prononce l'amende prévue à l'article 39 de la loi fédérale. 2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ##### Art. 28 Infractions au droit cantonal <a id="art-28"></a>
 
-1 Tout contrevenant à la présente loi ou à ses dispositions d'exécution est passible d'une amende de 5 000 F au maximum. 2 Les articles 212 à 216 du code de procédure pénale genevois sont applicables aux infractions visées à l'alinéa 1.
+1 Tout contrevenant à la présente loi ou à ses dispositions d'exécution est passible d'une amende de 5 000 F au maximum. 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.(7) 3 L'autorité compétente prononce l'amende.(7) 4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (7)
 
-## Chapitre V Dispositions finales
+## Chapitre V Dispositions finales et transitoires
 
 ### Art. 29 Règlement d'exécution <a id="art-29"></a>
 
@@ -203,7 +203,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 18.09.1992 22.12.1992
 
-### Lsur le service de l'emploi et la location de services
+### Lsur le service de l’emploi et la location de services
 
 Modifications :
 
@@ -222,5 +222,4 @@ chap. III en 3 sections du nouveau chap. IIIA; n. : 12/1 phr. 3, 12/2f, chap. II
 |---|---|---|
 | 5. n.t. : 10, 16/2b | 29.11.2002 | 01.06.2002 |
 | 6. n.t. : 12 | 12.03.2004 | 15.05.2004 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 7. n. : 28/3-4; n.t. : 27, 28/2 | 17.11.2006 | 27.01.2007 |
