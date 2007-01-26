@@ -4,13 +4,13 @@ nr: "I 1 51"
 title: "Loi sur la vente du sel"
 short: "LVS"
 link: "https://www.lexfind.ch/fe/de/tol/31485"
-version_date: "1978-12-23"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "1978-12-23"
 source_format: "pdf"
 ---
 
-# Loi sur la vente du sel
+# Loi sur la vente du sel (LVS)
 
 Tableau historique
 
@@ -22,27 +22,23 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Monopole <a id="art-1"></a>
 
-La vente du sel a lieu au profit de l'Etat, par les débitants qui en obtiennent l'autorisation du département l'économie et de la santé (ci-après : département).
+La vente du sel a lieu au profit de l'Etat, par les débitants qui en obtiennent l'autorisation du département l'économie et de la santé (3) (ci-après : département).
 
 ## Art. 2 Prix <a id="art-2"></a>
 
 Le Conseil d'Etat détermine par règlement le prix de vente du sel.
 
-## Art. 3 Sanctions <a id="art-3"></a>
+## Art. 3(4) Sanctions <a id="art-3"></a>
 
-1 Toute personne non autorisée par le département qui importe ou vend du sel dans le canton est passible d'une amende fixe de 50 F, d'une amende proportionnelle pouvant s'élever de 5 à 10 fois la valeur du bénéfice que réalise l'Etat sur la vente de cette denrée et d'un emprisonnement d'un jour à 3 mois, ou d'une partie de ces peines seulement. 2 La confiscation de la marchandise importée peut, en outre, être ordonnée par le tribunal, si elle n'a déjà été opérée par le département. 3 Tout acheteur, vendeur ou dépositaire de sels autres que ceux de la régie cantonale est passible des mêmes peines.
+1 Toute personne non autorisée par le département qui importe ou vend du sel dans le canton sera punie d'une peine pécuniaire de 180 jours-amende au plus. 2 Tout acheteur, vendeur ou dépositaire de sels autres que ceux de la régie cantonale encourt la même peine. 3 La confiscation de la marchandise importée est ordonnée, si elle n'a déjà été opérée par le département.
 
-## Art. 4 Récidive <a id="art-4"></a>
-
-En cas de récidive, les peines prévues par l'article précédent sont doublées, sans préjudice de la confiscation de la marchandise importée.
+## Art. 4(4) <a id="art-4"></a>
 
 ## Art. 5 Transaction avant poursuite <a id="art-5"></a>
 
-1 Le département peut, conformément aux dispositions du code de procédure pénale, transiger avec le contrevenant, moyennant le paiement d'une amende. Poursuite pénale 2 A défaut du paiement de cette amende, les délits ci-dessus sont, à la requête du procureur général, poursuivis devant le tribunal compétent.
+1 Le département peut transiger avec le contrevenant, moyennant le paiement d'une amende. (4) Poursuite pénale 2 A défaut du paiement de cette amende, les délits ci-dessus sont, à la requête du procureur général, poursuivis devant le tribunal compétent.
 
-## Art. 6 Transaction après poursuite <a id="art-6"></a>
-
-Le département, dans le cas d'une première contravention, peut transiger avec le délinquant sur la confiscation et l'amende.
+## Art. 6(4) <a id="art-6"></a>
 
 ## Art. 7 Clause abrogatoire <a id="art-7"></a>
 
@@ -59,3 +55,5 @@ Modifications :
 | 1. n.t. : dénomination du département (1) | 21.03.1974 | 04.05.1974 |
 |---|---|---|
 | 2. n.t. : 5/1 | 10.11.1978 | 23.12.1978 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (1) | 28.02.2006 | 28.02.2006 |
+| 4. n.t. : 3, 5/1; a. : 4, 6 | 17.11.2006 | 27.01.2007 |

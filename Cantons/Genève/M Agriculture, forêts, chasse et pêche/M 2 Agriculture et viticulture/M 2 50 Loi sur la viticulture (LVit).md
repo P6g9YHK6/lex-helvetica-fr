@@ -4,7 +4,7 @@ nr: "M 2 50"
 title: "Loi sur la viticulture"
 short: "LVit"
 link: "https://www.lexfind.ch/fe/de/tol/31692"
-version_date: "2005-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -32,7 +32,7 @@ La présente loi a pour but :
 
 ### Art. 2 Autorités compétentes <a id="art-2"></a>
 
-1 Le département en charge de l'agriculture (ci-après le département) applique la présente loi sous réserve des compétences du département chargé de la santé. (1) 2 Le département est assisté dans sa tâche par diverses commissions nommées par le Conseil d'Etat, ainsi que par la communauté interprofessionnelle des vins de Genève (ci-après : l'Interprofession).
+1 Le département en charge de l'agriculture (ci-après : le département) applique la présente loi sous réserve des compétences du département chargé de la santé. (1) 2 Le département est assisté dans sa tâche par diverses commissions nommées par le Conseil d'Etat, ainsi que par la communauté interprofessionnelle des vins de Genève (ci-après : l'Interprofession).
 
 ### Art. 3 Compétences du département <a id="art-3"></a>
 
@@ -195,11 +195,11 @@ L'exécution des décisions est régie par les articles 53 à 56 de la loi sur l
 
 ### Art. 32 Amende administrative <a id="art-32"></a>
 
-1 Sous réserve des infractions aux dispositions pénales fédérales, les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 à 60 000 F. 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes responsables. 3 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie; la prescription absolue est de 7 ans et demi.
+1 Sous réserve des infractions aux dispositions pénales fédérales, les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 à 60 000 F. 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes responsables. 3 L'action pénale se prescrit par 7 ans. (2)
 
 ### Art. 33 Dispositions pénales <a id="art-33"></a>
 
-1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au procureur général les infractions aux dispositions pénales fédérales. 2 Ces infractions relèvent de la compétence du Tribunal de police. 3 La confiscation des gains et avantages procurés par l'infraction est réservée.
+1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au procureur général les infractions aux dispositions pénales fédérales. 2 (2) 3 La confiscation des gains et avantages procurés par l'infraction est réservée.
 
 ## Chapitre VI Dispositions finales
 
@@ -228,4 +228,5 @@ Modifications :
 
 n.t. : 2/1, 23/1, 24/1, 25, 27; a. : 5
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 2. n.t. : 32/3; a. : 33/2 | 17.11.2006 | 27.01.2007 |
+|---|---|---|
