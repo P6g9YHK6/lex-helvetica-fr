@@ -4,7 +4,7 @@ nr: "J 6 05"
 title: "Loi sur l'office de la jeunesse"
 short: "LOJeun"
 link: "https://www.lexfind.ch/fe/de/tol/31222"
-version_date: "2000-01-01"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -46,7 +46,7 @@ La direction de l'office de la jeunesse est confiée à un directeur dont les fo
 - f) service des loisirs de la jeunesse;
 - g) service d'études, de documentation et d'information.(2)
 
-2 En outre, l'office d'orientation et de formation professionnelle, régi par la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, collabore avec les services de l'office de la jeunesse.(6)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, collabore avec les services de l'office de la jeunesse.(6)
 
 ### Art. 3 Appartenance <a id="art-3"></a>
 
@@ -54,7 +54,7 @@ La direction de l'office de la jeunesse est confiée à un directeur dont les fo
 
 ### Art. 4 Conférence des chefs de service <a id="art-4"></a>
 
-1 Les chefs de service de l'office se réunissent régulièrement en conférence sous la présidence du chef du département. 2 Le directeur général de l'office d'orientation et de formation professionnelle assiste avec voix délibérative à la conférence des chefs de service. (6) 3 La conférence délibère sur les objets présentant un intérêt commun à tous les services ou à certains d'entre eux. Elle facilite entre les services une collaboration favorable au développement harmonieux de leur activité.
+1 Les chefs de service de l'office se réunissent régulièrement en conférence sous la présidence du chef du département. 2 Le directeur général de l'office pour l'orientation, la formation professionnelle et continue assiste avec voix délibérative à la conférence des chefs de service. (6) 3 La conférence délibère sur les objets présentant un intérêt commun à tous les services ou à certains d'entre eux. Elle facilite entre les services une collaboration favorable au développement harmonieux de leur activité.
 
 ### Art. 5 Nominations <a id="art-5"></a>
 
@@ -116,9 +116,9 @@ Les enfants et leurs représentants légaux sont tenus de se rendre aux convocat
 
 Pour compléter leur action, les services sociaux peuvent faire appel à des organisations privées.
 
-### Art. 17 Pénalités <a id="art-17"></a>
+### Art. 17(11) Amende <a id="art-17"></a>
 
-Quiconque, par faute, négligence ou mauvaise volonté entrave l'action des fonctionnaires de l'office dans l'exercice de leur mandat est passible des peines de police.
+1 Celui qui, intentionnellement ou par négligence, entrave l'action des fonctionnaires de l'office dans l'exercice de leur mandat sera puni de l'amende. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ### Art. 18 Règlement d'application <a id="art-18"></a>
 
@@ -132,7 +132,7 @@ La loi du 2 juillet 1937 sur l'office de l'enfance est abrogée.
 
 28.06.1958 07.08.1958
 
-### Lsur l'office de la jeunesse
+### Lsur l’office de la jeunesse
 
 Modifications :
 
@@ -147,5 +147,6 @@ Modifications :
 | 8. n.t. : 13A | 15.05.1998 | 11.07.1998 |
 | 9. n. : 9/5 | 26.06.1998 | 22.08.1998 |
 | 10. n. : 13/7; n.t. : 12/3 | 16.12.1999 | 01.01.2000 |
+| 11. n.t. : 17 | 17.11.2006 | 27.01.2007 |
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).

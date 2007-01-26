@@ -4,13 +4,13 @@ nr: "M 2 60"
 title: "Loi concernant la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture"
 short: "LRFCE"
 link: "https://www.lexfind.ch/fe/de/tol/30863"
-version_date: "1973-04-28"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "1973-04-28"
 source_format: "pdf"
 ---
 
-# Loi concernant la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture
+# Loi concernant la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture (LRFCE)
 
 Tableau historique
 
@@ -43,9 +43,9 @@ Le bulletin de livraison de produits destinés à l'alimentation du bétail ou d
 
 ## Art. 4(2) <a id="art-4"></a>
 
-## Art. 5 Sanctions pénales <a id="art-5"></a>
+## Art. 5(3) Amende <a id="art-5"></a>
 
-Les contrevenants aux dispositions de la présente loi sont passibles des peines de police.
+Les contrevenants aux dispositions de la présente loi sont passibles de l'amende.
 
 ## Art. 6 Dispositions d'application <a id="art-6"></a>
 
@@ -66,5 +66,4 @@ Création du RSG
 
 | 2. a. : 4 | 16.03.1973 | 28.04.1973 |
 |---|---|---|
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 3. n.t. : 5 | 17.11.2006 | 27.01.2007 |
