@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [G 1 05](G%201%2005%20Loi%20d%E2%80%99application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20taxe%20d%E2%80%99exemption%20de%20l%E2%80%99obligation%20de%20servir%20%28LaTE%29.md) | Loi d’application des dispositions fédérales sur la taxe d’exemption de l’obligation de servir | LaTE | 1997-01-01 | 1997-01-01 |
+| [G 1 05](G%201%2005%20Loi%20d%E2%80%99application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20taxe%20d%E2%80%99exemption%20de%20l%E2%80%99obligation%20de%20servir%20%28LaTE%29.md) | Loi d’application des dispositions fédérales sur la taxe d’exemption de l’obligation de servir | LaTE | 1997-01-01 | 2007-01-27 |
 | [G 1 05.03](G%201%2005.03%20R%C3%A8glement%20concernant%20l%E2%80%99application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20et%20cantonales%20sur%20la%20taxe%E2%80%A6%20%28RaTE%29.md) | Règlement concernant l’application des prescriptions fédérales et cantonales sur la taxe d’exemption de l’obligation de servir | RaTE | 1997-01-01 | 2006-02-28 |
 | [G 1 10.02](G%201%2010.02%20R%C3%A8glement%20d%E2%80%99application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20sur%20le%20tir%20hors%20du%20service%20%28RaTHS%29.md) | Règlement d’application des prescriptions fédérales sur le tir hors du service | RaTHS | 2005-01-01 | 2007-01-01 |
 | [G 1 15.03](G%201%2015.03%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20militaire%20%28RComMil%29.md) | Règlement instituant une commission consultative militaire | RComMil | 2005-01-01 | 2006-02-28 |

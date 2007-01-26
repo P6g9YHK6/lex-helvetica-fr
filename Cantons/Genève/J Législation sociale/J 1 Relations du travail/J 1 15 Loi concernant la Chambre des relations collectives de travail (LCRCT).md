@@ -4,13 +4,13 @@ nr: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 short: "LCRCT"
 link: "https://www.lexfind.ch/fe/de/tol/31218"
-version_date: "2004-05-15"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
 ---
 
-# Loi concernant la Chambre des relations collectives de travail
+# Loi concernant la Chambre des relations collectives de travail (LCRCT)
 
 Tableau historique
 
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 30, 31,
 
 ### Art. 1 Constitution et tâches <a id="art-1"></a>
 
-1 La présente loi institue une Chambre des relations collectives de travail (ci-après : la chambre) qui a les compétences suivantes :
+1 La présente loi institue une Chambre des relations collectives de travail (ci‑après : la chambre) qui a les compétences suivantes :
 
 - a) prévenir et concilier, dans la mesure du possible, les différends d'ordre collectif concernant les conditions de travail, y compris l'application de la loi fédérale sur l'égalité, du 24 mars 1995; la chambre remplit la fonction d'office cantonal de conciliation au sens de l'article 30 de la loi fédérale sur les fabriques, du 18 juin 1914;
 - b) susciter la conclusion de conventions collectives de travail (art. 356 CO);
@@ -102,7 +102,7 @@ Les débats devant la chambre, en tant qu'instance de conciliation, ont lieu à 
 
 ### Art. 12 Interdiction de médiatisation et de mesures de combat <a id="art-12"></a>
 
-1 Jusqu'à la fin de la procédure de conciliation, les parties doivent s'abstenir de toute médiatisation et de toutes mesures de combat telles que suspension générale ou partielle du travail, grève, lock-out, boycottage. 2 Celui qui enfreint l'interdiction statuée à l'alinéa premier est passible d'une amende de 1 000 F au maximum et de 5 000 F au maximum en cas de récidive, sans préjudice des autres peines prévues par les lois pour des infractions déterminées. Cette amende est prononcée par la chambre.
+1 Jusqu'à la fin de la procédure de conciliation, les parties doivent s'abstenir de toute médiatisation et de toutes mesures de combat telles que suspension générale ou partielle du travail, grève, lock-out, boycottage. 2 Celui qui enfreint l'interdiction statuée à l'alinéa premier sera puni d'une amende de 5 000 F au plus. (2) 3 La chambre prononce l'amende.(2) 4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (2)
 
 ### Art. 13 Information du public <a id="art-13"></a>
 
@@ -124,11 +124,11 @@ Les personnes désignées à l'article 3 de la présente loi, ainsi que le médi
 
 Les membres de la chambre reçoivent des jetons de présence suivant, par analogie, le tarif fixé par le Conseil d'Etat pour les juges prud'hommes, respectivement les présidents de la Cour d'appel.
 
-### Art. 18 Personnes citées et pénalités <a id="art-18"></a>
+### Art. 18(2) Citation à comparaître <a id="art-18"></a>
 
-1 Les personnes citées par la chambre sont tenues, sous peine d'amende, de comparaître, de prendre part aux débats et de fournir tous renseignements. 2 En cas d'infraction, elles sont passibles d'une amende pouvant s'élever à 1 000 F et 5 000 F en cas de récidive. Cette amende est prononcée par la chambre.
+1 Les personnes citées par la chambre sont tenues de prendre part aux débats et de fournir tous renseignements. 2 En cas d'infraction à l'alinéa premier, elles sont passibles d'une amende de 5 000 F au plus. 3 La chambre prononce l'amende. 4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
-## Chapitre IV Dispositions finales
+## Chapitre IV Dispositions finales et transitoires
 
 ### Art. 19 Règlement d'exécution <a id="art-19"></a>
 
@@ -142,7 +142,7 @@ Sont abrogées :
 - b) la loi instituant à titre temporaire une commission de conciliation en matière de salaires, du 23 janvier 1915;
 - c) la loi concernant l'institution d'un office permanent de conciliation et suspendant provisoirement l'application de la loi du 26 mars 1904 sur les salaires et les conflits collectifs, du 21 septembre 1918.
 
-### Art. 21 Disposition transitoire <a id="art-21"></a>
+### Art. 21 Dispositions transitoires <a id="art-21"></a>
 
 La loi s'applique aux requêtes dont l'office cantonal de conciliation était saisi au moment de son entrée en vigueur.
 
@@ -156,3 +156,4 @@ Modifications :
 
 | 1. n. : 1/1f; n.t. : 1/1c, 7 | 12.03.2004 | 15.05.2004 |
 |---|---|---|
+| 2. n. : 12/3-4; n.t. : 12/2, 18 | 17.11.2006 | 27.01.2007 |

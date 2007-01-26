@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2006-05-30"
+version_date: "2007-01-27"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -186,15 +186,7 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements
 
-(H ≤5 D + 3).
-
-4
-
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu'en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
-
-(H ≤5 D + 3 ≤ 18).
-
-3
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -205,10 +197,6 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m
-
-(D ≥H − 3 ).
-
-5
 
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 3 Sous réserve des dispositions des articles 20, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(7) 4 Les distances entre constructions et limites de propriétés ou entre 2 constructions doivent être également appliquées aux angles de ces constructions. 5 Toutefois, sur préavis de la commission d'architecture, le département peut déroger aux dispositions de l'alinéa précédent, aux conditions fixées par le règlement d'application, lorsqu'il s'agit :
 
@@ -239,8 +227,6 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
 
-(D ≥H − 3 ).
-
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 3 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≤ 4).(7) 4 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
 
 ### Chapitre III Troisième zone
@@ -255,15 +241,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les trois quarts de la distance fixée entre les alignements
 
-(H ≤3 D + 3).
-
-4
-
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29
-
-(H ≤5 D + 3).
-
-3
 
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 21).(7)
 
@@ -282,10 +260,6 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
 
-(D ≥3 [H − 3]).
-
-5
-
 2 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7) 3 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
 
 ### Chapitre IV Quatrième zone
@@ -303,10 +277,6 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 ##### Art. 32 Dimensions du gabarit <a id="art-32"></a>
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements
-
-(H ≤1 D).
-
-2
 
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 34 (H ≤ D). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
 
@@ -470,10 +440,6 @@ Les immeubles d'habitation doivent être pourvus d'une installation de buanderie
 ##### Art. 61 Dimensions du gabarit <a id="art-61"></a>
 
 1 Les dimensions verticales des constructions sont fonction du nombre d'étages, selon les dispositions de l'article 62. 2 Toutefois, à front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements
-
-(H ≤1 D).
-
-2
 
 3 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 69 (H ≤ D). 4 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 10 m au niveau supérieur de la dalle de couverture; restent toutefois réservées les dispositions des plans localisés de quartier et celles des articles 10 et 11 en ce qui concerne les constructions agricoles et les édifices d'utilité publique, notamment les églises, les salles de réunions et les cliniques.
 
@@ -701,8 +667,6 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
 
-(D ≥2 H ≥ 4). 3
-
 2 Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.
 
 ##### Art. 102 Vides d'étages <a id="art-102"></a>
@@ -727,7 +691,7 @@ L'Etat de Genève et la commune de Carouge peuvent, dans des cas et à des condi
 
 ##### Art. 105 Limites de zone <a id="art-105"></a>
 
-Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d'Etat sur préavis du département du territoire(37), de la commune intéressée, de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
+Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d'Etat sur préavis du département du territoire,(37) de la commune intéressée, de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
 
 ##### Art. 106 Dispositions spéciales <a id="art-106"></a>
 
@@ -892,13 +856,19 @@ Lorsqu'il a ordonné une des mesures prévues au présent titre V, le départeme
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
 - c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
 
-2 Le montant maximum de l'amende est de 20 000 F lorsqu'une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales. 3 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction, la violation des prescriptions susmentionnées par cupidité et les cas de récidive constituant notamment des circonstances aggravantes. 4 En outre, les gains et avantages procurés par l'infraction sont confisqués conformément à l'article 58 du code pénal suisse, sauf dans les cas visés à l'alinéa 2. 5 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. 6 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 3 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie, la prescription absolue étant de 5 ans.(7)
+2 Le montant maximum de l'amende est de 20 000 F lorsqu'une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales.
 
-#### Art. 138 Procès-verbaux <a id="art-138"></a>
+#### 3 (38)
+
+#### 4 (38)
+
+5 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. 6 L'action pénale se prescrit par 5 ans.(38)
+
+##### Art. 138 Procès-verbaux <a id="art-138"></a>
 
 1 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes ou délits. 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la loi.
 
-#### Art. 139 Redevance <a id="art-139"></a>
+##### Art. 139 Redevance <a id="art-139"></a>
 
 1 Lorsqu'une construction ou une installation n'est pas conforme à l'autorisation donnée ou si, entreprise sans autorisation, elle n'est pas conforme aux prescriptions légales, le Conseil d'Etat peut la laisser subsister, à titre précaire, si elle ne nuit pas à la sécurité, à la salubrité ou à l'esthétique, moyennant le paiement, en plus de l'amende, d'une redevance annuelle dont il fixe le montant et la durée selon la gravité de l'infraction. 2 Cette redevance doit être au moins égale au bénéfice annuel résultant de l'infraction et sa durée ne peut être supérieure à 30 ans. En cas de vente, le nouveau propriétaire est tenu du paiement de cette redevance. 3 En cas de retard dans le paiement, la redevance est productive d'intérêts au taux de 5% l'an dès son exigibilité.
 
@@ -1055,3 +1025,4 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 | 35. n.t. : 59/1, 59/4 | 27.08.2004 | 26.10.2004 |
 | 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 | 17.02.2006 | 29.04.2006 |
 | 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) | 30.05.2006 | 30.05.2006 |
+| 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 | 27.01.2007 |
