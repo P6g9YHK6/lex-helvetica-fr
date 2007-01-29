@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l'instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2006-09-01"
+version_date: "2007-01-30"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -172,7 +172,7 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants ainsi que l
 
 #### Art. 13 Contraventions <a id="art-13"></a>
 
-1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, sont passibles des peines de police. 2 Les contrevenants aux prescriptions sur l'enseignement professionnel sont passibles des peines prévues par la loi fédérale sur la formation professionnelle. (42)
+1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, seront punies de l'amende. (106) 2 Les contrevenants aux prescriptions sur l'enseignement professionnel, y compris l'abus d'un titre, sont passibles des peines prévues par la loi fédérale sur la formation professionnelle.(106) 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (106) 4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (106)
 
 ### Chapitre IV Enseignement privé
 
@@ -188,9 +188,9 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants ainsi que l
 
 1 Le département vérifie en tout temps que l'instruction obligatoire dans les écoles privées est conforme aux dispositions légales et réglementaires. 2 L'enseignement obligatoire, lorsqu'il a lieu à domicile, est également contrôlé. 3 Si le département constate que l'instruction donnée dans une école privée ou à domicile est insuffisante, il prend les mesures qui s'imposent; il met notamment en demeure les parents ou les tuteurs des enfants de les envoyer dans une autre école ou de les confier à d'autres professeurs.
 
-#### Art. 15A(49) Sanctions pénales <a id="art-15a"></a>
+#### Art. 15A(106) Sanctions pénales <a id="art-15a"></a>
 
-Les contrevenants aux dispositions du présent chapitre ou de son règlement d'application sont passibles des arrêts et de l'amende, ou de l'une de ces peines seulement.
+1 Les contrevenants aux dispositions du présent chapitre ou de son règlement d'application seront punis de l'amende. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ### Chapitre V Enseignements divers
 
@@ -725,11 +725,7 @@ En application de l'article 80, alinéa 1, le centre comprend 2 divisions prépa
 
 ##### Art. 83(74) Durée de formation <a id="art-83"></a>
 
-1 La durée des études varie de 2 à 4 ans selon les formations.
-
-#### Stages
-
-2 La formation comporte des stages organisés dans des institutions publiques, privées et auprès de professionnels privés. Le stage est soumis à contrat.
+1 La durée des études varie de 2 à 4 ans selon les formations. Stages 2 La formation comporte des stages organisés dans des institutions publiques, privées et auprès de professionnels privés. Le stage est soumis à contrat.
 
 ##### Art. 84(74) Directions <a id="art-84"></a>
 
@@ -784,9 +780,7 @@ Les dépenses affectées à la formation continue figurent au budget de l'Etat. 
 
 1 Les membres du personnel de l'instruction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le Conseil d'Etat, soit pour lui le conseiller d'Etat en charge du département.
 
-#### Art. 121 Domicile(40) <a id="art-121"></a>
-
-Les fonctionnaires ont l'obligation d'avoir leur domicile et de résider effectivement dans le canton de Genève. Le Conseil d'Etat peut exceptionnellement en dispenser les professeurs de l'université qui, lors de leur engagement, donnent déjà un enseignement dans une autre université.
+#### Art. 121(107) <a id="art-121"></a>
 
 #### Art. 122 Nomination <a id="art-122"></a>
 
@@ -860,9 +854,7 @@ Le Conseil d'Etat peut licencier moyennant une indemnité équitable un fonction
 1 Dans les cas prévus par les articles 128, 129, 129A, 130, alinéa 1, lettres c et d et 130A, le ou la fonctionnaire intéressé a le droit de recourir dans les 30 jours contre la décision prise à son égard auprès d'une commission de 5 membres composée comme suit :(92) a) trois juges du Tribunal administratif désignés par son président;
 
 - b) un membre désigné par le Conseil d'Etat et choisi en dehors de ce corps;
-- c) un membre choisi par le recourant parmi les membres du corps enseignant de l'ordre d'enseignement concerné. (89)
-
-2 L'un des juges du Tribunal administratif préside la commission de recours. 3 Le recours est déposé au greffe du Tribunal administratif. 4 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985. 5 Le membre du personnel qui fait l'objet d'un avertissement ou d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d'Etat chargé du département, qui statue définitivement.(92) 6 Pour les membres du corps enseignant en formation, le non-renouvellement et la fin définitive de la formation en emploi sont de la compétence du tribunal administratif. (98) 7 Le Conseil d'Etat peut instaurer par règlement un recours hiérarchique pour les décisions du département qui ne sont pas visées aux alinéas 5 et 6 du présent article. (98)
+- c) un membre choisi par le recourant parmi les membres du corps enseignant de l'ordre d'enseignement concerné. (89) 2 L'un des juges du Tribunal administratif préside la commission de recours. 3 Le recours est déposé au greffe du Tribunal administratif. 4 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985. 5 Le membre du personnel qui fait l'objet d'un avertissement ou d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d'Etat chargé du département, qui statue définitivement.(92) 6 Pour les membres du corps enseignant en formation, le non-renouvellement et la fin définitive de la formation en emploi sont de la compétence du tribunal administratif. (98) 7 Le Conseil d'Etat peut instaurer par règlement un recours hiérarchique pour les décisions du département qui ne sont pas visées aux alinéas 5 et 6 du présent article. (98)
 
 #### Art. 132 Droit à la retraite(40) <a id="art-132"></a>
 
@@ -916,9 +908,7 @@ Une commission nommée par le département lui présente un préavis motivé sur
 
 Le Conseil d'Etat a toujours le droit de permuter sans indemnité un fonctionnaire d'une commune dans une autre. Il en avise préalablement les communes intéressées.
 
-##### Art. 141 <a id="art-141"></a>
-
-1 Les fonctionnaires (sauf ceux de Genève et de Carouge) doivent, dans la règle, habiter la commune où est située l'école ou la classe qu'ils dirigent. 2 Si le fonctionnaire se trouve dans l'impossibilité de se procurer un logement suffisant dans la commune, le département peut l'autoriser à habiter ailleurs.
+##### Art. 141(107) <a id="art-141"></a>
 
 ##### Art. 142 <a id="art-142"></a>
 
@@ -942,7 +932,7 @@ Les instituteurs ne peuvent, sans l'autorisation du Conseil d'Etat, remplir les 
 
 ##### Art. 153(91) Exigences de titres et d'expérience professionnelle <a id="art-153"></a>
 
-Enseignement général ou technique et enseignement spécial 1 Les candidats et candidates à un poste de maître ou maîtresse secondaire d'enseignement général ou technique doivent avoir un grade universitaire attestant leur maîtrise des disciplines d'enseignement et un certificat d'aptitude à l'enseignement secondaire attestant de leurs compétences professionnelles, ou des titres équivalents. 2 L'exigence du certificat d'aptitude à l'enseignement secondaire est également requise pour les candidats et candidates à un poste de maître ou maîtresse d'enseignement spécial (éducation physique, économie familiale, travaux manuels), titulaires d'un diplôme professionnel et du diplôme de culture générale. Enseignements professionnels 3 Les candidats et les candidates à un poste de maître ou maîtresse secondaire d'enseignement professionnel doivent avoir un titre professionnel reconnu (ingénieur EPF, ingénieur HES, maîtrise fédérale ou un autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un titre jugé équivalent) ainsi qu'une expérience professionnelle et des compétences pédagogiques certifiées.
+Enseignement général ou technique et enseignement spécial 1 Les candidats et candidates à un poste de maître ou maîtresse secondaire d'enseignement général ou technique doivent avoir un grade universitaire attestant leur maîtrise des disciplines d'enseignement et un certificat d'aptitude à l'enseignement secondaire attestant de leurs compétences professionnelles, ou des titres équivalents. 2 L'exigence du certificat d'aptitude à l'enseignement secondaire est également requise pour les candidats et candidates à un poste de maître ou maîtresse d'enseignement spécial (éducation physique, économie familiale, travaux manuels), titulaires d'un diplôme professionnel et du diplôme de culture générale. 3 Les candidats et les candidates à un poste de maître ou maîtresse secondaire d'enseignement professionnel doivent avoir un titre professionnel reconnu (ingénieur EPF, ingénieur HES, maîtrise fédérale ou un autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un titre jugé équivalent) ainsi qu'une expérience professionnelle et des compétences pédagogiques certifiées.
 
 ##### Art. 154(91) Formation professionnelle initiale d'enseignant ou d'enseignante en emploi <a id="art-154"></a>
 
@@ -985,7 +975,7 @@ Les sous-directeurs et les doyens des écoles ou sections d'école sont nommés 
 
 La direction de chaque école est pourvue du personnel administratif nécessaire.
 
-##### Titre VI(36) Dispositions finales
+##### Titre VI(36) Dispositions finales et transitoires
 
 ### Chapitre I Clause abrogatoire
 
@@ -1003,7 +993,7 @@ Les candidats entrés aux études pédagogiques avant le 1 er septembre 1992 et 
 
 06.11.1940 14.12.1940
 
-#### Lsur l'instruction publique
+#### Lsur l’instruction publique
 
 Modifications :
 
@@ -1220,3 +1210,9 @@ a. : 66 (d. : 66A-66B 66-66A)
 104\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A, 90) 28.02.2006 28.02.2006
 
 105\. n.t. : 81 07.04.2006 01.09.2006
+
+106\. n. : 13/3-4; n.t. : 13/1-2, 15A 17.11.2006 27.01.2007
+
+107\. a. : 121, 141 01.12.2006 30.01.2007
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
