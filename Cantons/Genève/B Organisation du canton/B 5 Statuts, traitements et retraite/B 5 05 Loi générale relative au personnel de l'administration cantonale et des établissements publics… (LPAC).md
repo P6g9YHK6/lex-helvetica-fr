@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2006-08-29"
+version_date: "2007-01-30"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -114,9 +114,9 @@ Chaque membre du personnel n'ayant pas le statut de fonctionnaire fait l'objet d
 
 Aux fins d'améliorer le bon fonctionnement des services et la qualité des prestations, il est mis en place un processus d'évaluation prévoyant des entretiens individuels et de service.
 
-### Art. 15 Domicile <a id="art-15"></a>
+### Art. 15(8) Domicile <a id="art-15"></a>
 
-1 Les membres du personnel occupant une fonction permanente et qui sont au bénéfice d'un engagement de durée indéterminée doivent avoir leur domicile et leur résidence effective dans le canton de Genève. 2 A la condition que l'éloignement de leur domicile ne porte pas préjudice à l'accomplissement de leurs devoirs de service, le Conseil d'Etat ou le conseil d'administration peut accorder aux fonctionnaires des dérogations pour tenir compte de la propriété d'immeubles antérieure à l'engagement, de contraintes familiales graves, de la nationalité, du taux d'activité réduit ou de la fin prochaine des rapports de fonction d'un membre du personnel. 3 Le Conseil d'Etat peut déléguer cette compétence à l'office du personnel, agissant d'entente avec un département, ou aux services administratifs et financiers du département de l'instruction publique dans le cas de membres du personnel qui ne sont pas fonctionnaires. 4 Le conseil d'administration peut déléguer cette compétence à la direction générale de l'établissement dans le cas de membres du personnel qui ne sont pas fonctionnaires. 5 Sont réservés les cas des fonctionnaires exerçant leur activité dans un établissement situé hors du canton.
+Le Conseil d'Etat ou le conseil d'administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d'un engagement de durée indéterminée, l'obligation de résidence dans le canton de Genève, si l'éloignement de leur domicile porte préjudice à l'accomplissement de leurs devoirs de service.
 
 ## Titre III Sanctions disciplinaires et fin des rapports de service
 
@@ -245,7 +245,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 04.12.1997 01.03.1998
 
-### L générale relative au personnel de l'administration cantonale et des établissements publics médicaux
+### L générale relative au personnel de l’administration cantonale et des établissements publics médicaux
 
 Modifications :
 
@@ -258,3 +258,4 @@ Modifications :
 | 5. n. : (d. : 1/3 | 1/4) 1/3 |
 | 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b | 17.03.2006 | 16.05.2006 |
 | 7. n. : 36/3 | 09.06.2006 | 29.08.2006 |
+| 8. n.t. : 15 | 01.12.2006 | 30.01.2007 |
