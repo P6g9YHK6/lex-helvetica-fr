@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -31,8 +31,9 @@
 | [J 1 50.29](J%201%2050.29%20Convention%20collective%20de%20travail%20pour%20les%20m%C3%A9tiers%20de%20la%20serrurerie%20et%20constructions%E2%80%A6%20%28CCT-SC%29.md) | Convention collective de travail pour les métiers de la serrurerie et constructions métalliques dans le canton de Genève | CCT-SC | 2005-01-01 | 2007-01-01 |
 | [J 1 50.30](J%201%2050.30%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20du%20deux-roues%E2%80%A6%20%28ArCCT-DR%29.md) | Arrêté étendant le champ d'application de la convention collective de travail du deux-roues conclue à Genève le 14 novembre 2000 | ArCCT-DR | 2002-05-01 | 2006-11-01 |
 | [J 1 50.31](J%201%2050.31%20Convention%20collective%20de%20travail%20du%20deux-roues%20%28CCT-DR%29.md) | Convention collective de travail du deux-roues | CCT-DR | 2002-05-01 | 2007-01-01 |
-| [J 1 50.32](J%201%2050.32%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20du%20second%E2%80%A6%20%28ArCCT-MB%29.md) | Arrêté étendant le champ d'application de la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003 | ArCCT-MB | 2005-02-01 | 2006-01-01 |
-| [J 1 50.33](J%201%2050.33%20Convention%20collective%20de%20travail%20des%20m%C3%A9tiers%20du%20b%C3%A2timent%20%28second%20%C5%93uvre%29%20Gen%C3%A8ve%202004-2006%20%28CCT-MB%29.md) | Convention collective de travail des métiers du bâtiment (second œuvre) Genève 2004-2006 | CCT-MB | 2005-01-01 | 2006-01-01 |
+| [J 1 50.32](J%201%2050.32%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20du%20second%E2%80%A6%20%28ArCCT-MB%29.md) | Arrêté étendant le champ d'application de la convention collective de travail du second œuvre conclue à Genève le 27 janvier 2003 | ArCCT-MB | 2005-02-01 | 2007-02-01 |
+| [J 1 50.33](J%201%2050.33%20Convention%20collective%20de%20travail%20des%20m%C3%A9tiers%20du%20b%C3%A2timent%20%28second%20%C5%93uvre%29%20Gen%C3%A8ve%202004-2006%20%28CCT-MB%29.md) | Convention collective de travail des métiers du bâtiment (second œuvre) Genève 2004-2006 | CCT-MB | 2005-01-01 | 2007-02-01 |
+| [J 1 50.34](J%201%2050.34%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20du%20nettoyage%E2%80%A6%20%28ArCCT-SN%29.md) | Arrêté étendant le champ d’application de la convention collective de travail du nettoyage conclue à Genève le 19 janvier 2010 | ArCCT-SN | 2007-02-01 | 2007-02-01 |
 | [J 1 50.35](J%201%2050.35%20Convention%20collective%20de%20travail%20pour%20le%20secteur%20du%20nettoyage%20dans%20le%20canton%20de%20Gen%C3%A8ve%202011%20%E2%80%93%E2%80%A6%20%28CCT-SN%29.md) | Convention collective de travail pour le secteur du nettoyage dans le canton de Genève 2011 – 2013 | CCT-SN | 2006-01-01 | 2007-01-01 |
 | [J 1 50.40](J%201%2050.40%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%2C%20selon%20l%27article%201a%20LECCT%2C%20le%20champ%20d%27application%20de%20la%20convention%E2%80%A6%20%28ArCCT-CD%29.md) | Arrêté étendant, selon l'article 1a LECCT, le champ d'application de la convention collective de travail cadre du commerce de détail conclue à Genève le 1er juin 2014 | ArCCT-CD | 2005-08-01 | 2007-01-01 |
 | [J 1 50.41](J%201%2050.41%20Convention%20collective%20de%20travail%20cadre%20du%20commerce%20de%20d%C3%A9tail%20%28CCT-CD%29.md) | Convention collective de travail cadre du commerce de détail | CCT-CD | 2005-08-01 | 2007-01-01 |
