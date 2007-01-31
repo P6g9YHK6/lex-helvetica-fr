@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [901.1](901.1%20Loi%20sur%20la%20promotion%20%C3%A9conomique.md) | Loi sur la promotion économique |  | 2006-01-01 | 2006-01-01 |
 | [901.111](901.111%20Arr%C3%AAt%C3%A9%20relatif%20au%20sixi%C3%A8me%20programme%20de%20d%C3%A9veloppement%20%C3%A9conomique%202013-2022%20%28%C3%A9tape%202%20-%202018-2022%29.md) | Arrêté relatif au sixième programme de développement économique 2013-2022 (étape 2 : 2018-2022) |  | 2005-06-22 | 2005-06-22 |
+| [901.112](901.112%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27am%C3%A9nagement%20de%20structures%20immobili%C3%A8re%2C%20financi%C3%A8re%20et%20promotionnelle%20propres%E2%80%A6.md) | Arrêté relatif à l'aménagement de structures immobilière, financière et promotionnelle propres à favoriser la création d'activités économiques |  | 2007-02-01 | 2007-02-01 |
 | [901.21](901.21%20D%C3%A9cret%20concernant%20les%20mesures%20d%E2%80%99organisation%20%C3%A0%20prendre%20en%20mati%C3%A8re%20de%20d%C3%A9veloppement%20de%20l%E2%80%99%C3%A9conomie.md) | Décret concernant les mesures d’organisation à prendre en matière de développement de l’économie |  | 1979-01-01 | 1979-01-01 |
 | [901.31](901.31%20Ordonnance%20sur%20le%20fonds%20pour%20l%E2%80%99acquisition%20et%20I%E2%80%99%C3%A9quipement%20de%20terrains.md) | Ordonnance sur le fonds pour l’acquisition et I’équipement de terrains |  | 1994-01-01 | 1994-01-01 |
 | [901.42](901.42%20Ordonnance%20sur%20le%20fonds%20pour%20l%E2%80%99encouragement%20de%20l%E2%80%99%C3%A9conomie%E2%80%A6%20%28Fonds%20de%20d%C3%A9veloppement%20%C3%A9conomique%29.md) | Ordonnance sur le fonds pour l’encouragement de l’économie jurassienne (Fonds de développement économique) |  | 1979-01-01 | 1979-01-01 |
