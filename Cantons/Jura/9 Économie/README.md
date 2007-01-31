@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 151](https://img.shields.io/badge/Actes-151-A3261F)
+![Actes: 152](https://img.shields.io/badge/Actes-152-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [90](90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/) | Développement général de l'économie | <details><summary>11 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/901%20En%20g%C3%A9n%C3%A9ral/">901</a> En général (9)<br>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/902%20Dans%20les%20r%C3%A9gions%20de%20montagne/">902</a> Dans les régions de montagne (2)</details> |
+| [90](90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/) | Développement général de l'économie | <details><summary>12 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/901%20En%20g%C3%A9n%C3%A9ral/">901</a> En général (10)<br>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/902%20Dans%20les%20r%C3%A9gions%20de%20montagne/">902</a> Dans les régions de montagne (2)</details> |
 | [91](91%20Agriculture/) | Agriculture | <details><summary>35 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/910%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral/">910</a> Développement général (4)<br>📂 <a href="91%20Agriculture/913%20Am%C3%A9liorations%20fonci%C3%A8res/">913</a> Améliorations foncières (3)<br>📂 <a href="91%20Agriculture/914%20Cr%C3%A9dit%20agricole/">914</a> Crédit agricole (3)<br>📂 <a href="91%20Agriculture/915%20Formation%20agricole/">915</a> Formation agricole (5)<br>📂 <a href="91%20Agriculture/916%20Production%20et%20vente/">916</a> Production et vente (18)<br>📂 <a href="91%20Agriculture/917%20S%C3%A9curit%C3%A9%20sociale/">917</a> Sécurité sociale (2)</details> |
 | [92](92%20For%C3%AAts%2C%20chasse%2C%20p%C3%AAche/) | Forêts, chasse, pêche | <details><summary>25 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts%2C%20chasse%2C%20p%C3%AAche/921%20For%C3%AAts/">921</a> Forêts (8)<br>📂 <a href="92%20For%C3%AAts%2C%20chasse%2C%20p%C3%AAche/922%20Chasse%2C%20protection%20du%20gibier%20et%20des%20oiseaux/">922</a> Chasse, protection du gibier et des oiseaux (8)<br>📂 <a href="92%20For%C3%AAts%2C%20chasse%2C%20p%C3%AAche/923%20P%C3%AAche/">923</a> Pêche (9)</details> |
 | [93](93%20Industrie%20et%20artisanat/) | Industrie et artisanat | <details><summary>36 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20artisanat/930%20Dispositions%20g%C3%A9n%C3%A9rales/">930</a> Dispositions générales (2)<br>📂 <a href="93%20Industrie%20et%20artisanat/931%20Mines/">931</a> Mines (3)<br>📂 <a href="93%20Industrie%20et%20artisanat/935%20Services/">935</a> Services (31)</details> |
