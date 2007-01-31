@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
+![Actes: 87](https://img.shields.io/badge/Actes-87-A3261F)
 
 ## Actes
 
@@ -59,6 +59,7 @@
 | [0.741.619.332](0.741.619.332%20Accord%20avec%20l%27Espagne%20relatif%20aux%20transports%20internationaux%20par%20route%20%281963%29.md) | Accord du 23 janvier 1963 entre la Suisse et l'Espagne relatif aux transports internationaux par route |  | 1963-08-21 | 1963-08-21 ([RO 1963 759](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.334](0.741.619.334%20Accord%20entre%20la%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Estonie%20relatif%E2%80%A6%20%281997%29.md) | Accord du 25 juin 1997 entre la Conseil fédéral suisse et le Gouvernement de la République d'Estonie relatif aux transports internationaux par route de personnes et de marchandises |  | 1997-08-27 | 1997-08-27 ([RO 2003 2429](https://fedlex.data.admin.ch/eli/oc/2003/352)) |
 | [0.741.619.345](0.741.619.345%20Accord%20avec%20le%20Gouvernement%20de%20la%20Finlande%20relatif%20aux%20transports%20internationaux%20par%20route%20%281980%29.md) | Accord du 16 janvier 1980 entre le Conseil fédéral suisse et le Gouvernement de la Finlande relatif aux transports internationaux par route |  | 1981-05-28 | 1991-01-01 ([RO 1991 620](https://fedlex.data.admin.ch/eli/oc/1991/620_620_620)) |
+| [0.741.619.349.1](0.741.619.349.1%20Accord%20relatif%20aux%20transports%20de%20personnes%20et%20de%20marchandises%20par%20route%20avec%20la%20France%20%281951%29.md) | Accord du 20 novembre 1951 relatif aux transports de personnes et de marchandises par route entre la Suisse et la France |  | 1952-04-01 | 2007-02-01 ([RO 2007 6081](https://fedlex.data.admin.ch/eli/oc/2007/808)) |
 | [0.741.619.349.6](0.741.619.349.6%20%C3%89change%20de%20lettres%20avec%20la%20France%20au%20sujet%20de%20la%20suppression%20du%20chemin%20de%20fer%E2%80%A6%20%281965%29.md) | Échange de lettres du 24 juillet 1965 entre la Suisse et la France au sujet de la suppression du chemin de fer Nyon-Crassier-Divonne et son remplacement par un service automobile |  | 1965-07-24 | 1965-07-24 ([RO 1965 819](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Accord%20avec%20la%20France%20sur%20le%20r%C3%A9gime%20de%20la%20route%20internationale%20de%20Grand%20Lucelle%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Accord du 29 janvier 1937 entre la Suisse et la France sur le régime de la route internationale de Grand Lucelle à Klösterli (avec prot. fin.) |  | 1938-02-05 | 1938-02-05 ([RO 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
 | [0.741.619.360](0.741.619.360%20Accord%20avec%20le%20Gouvernement%20de%20la%20G%C3%A9orgie%20relatif%20aux%20transports%20internationaux%20par%20route%E2%80%A6%20%282001%29.md) | Accord du 5 juillet 2001 entre le Conseil fédéral suisse et le Gouvernement de la Géorgie relatif aux transports internationaux par route de personnes et de marchandises |  | 2003-07-09 | 2003-07-09 ([RO 2004 1161](https://fedlex.data.admin.ch/eli/oc/2004/136)) |
