@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [0.311.11](0.311.11%20Convention%20pour%20la%20pr%C3%A9vention%20et%20la%20r%C3%A9pression%20du%20crime%20de%20g%C3%A9nocide%20%281948%29.md) | Convention du 9 décembre 1948 pour la prévention et la répression du crime de génocide |  | 2000-12-06 | 2006-02-24 ([RO 2006 1853](https://fedlex.data.admin.ch/eli/oc/2006/289)) |
 | [0.311.21](0.311.21%20Convention%20sur%20la%20lutte%20contre%20la%20corruption%20d%27agents%20publics%20%C3%A9trangers%20dans%20les%20transactions%E2%80%A6%20%281997%29.md) | Convention du 17 décembre 1997 sur la lutte contre la corruption d'agents publics étrangers dans les transactions commerciales internationales (avec annexe) |  | 2000-07-30 | 2000-07-30 ([RO 2003 4243](https://fedlex.data.admin.ch/eli/oc/2003/629)) |
 | [0.311.31](0.311.31%20Arrangement%20international%20en%20vue%20d%27assurer%20une%20protection%20efficace%E2%80%A6%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Arrangement international du 18 mai 1904 en vue d'assurer une protection efficace contre le trafic criminel connu sous le nom de traite des blanches (avec procès-verbal de signature) |  | 1905-07-18 | 2007-02-06 ([RO 2007 1341](https://fedlex.data.admin.ch/eli/oc/2007/222)) |
+| [0.311.32](0.311.32%20Convention%20internationale%20relative%20%C3%A0%20la%20r%C3%A9pression%20de%20la%20traite%20des%20blanches%20%28avec%20prot.%20de%20cl%C3%B4ture%29.md) | Convention internationale du 4 mai 1910 relative à la répression de la traite des blanches (avec prot. de clôture) |  | 1926-02-01 | 2007-02-06 ([RO 2007 1343](https://fedlex.data.admin.ch/eli/oc/2007/223)) |
 | [0.311.33](0.311.33%20Convention%20internationale%20pour%20la%20suppression%20de%20la%20traite%20des%20femmes%20et%20des%20enfants%20%28avec%20acte%20final%29.md) | Convention internationale du 30 septembre 1921 pour la suppression de la traite des femmes et des enfants (avec acte final) |  | 1926-02-01 | 2007-01-31 ([RO 2007 593](https://fedlex.data.admin.ch/eli/oc/2007/119)) |
 | [0.311.34](0.311.34%20Convention%20relative%20%C3%A0%20la%20r%C3%A9pression%20de%20la%20traite%20des%20femmes%20majeures%20%281933%29.md) | Convention du 11 octobre 1933 relative à la répression de la traite des femmes majeures |  | 1934-09-15 | 2005-10-31 ([RO 2006 761](https://fedlex.data.admin.ch/eli/oc/2006/108)) |
 | [0.311.37](0.311.37%20Convention%20relative%20%C3%A0%20l%27esclavage%20%281926%29.md) | Convention du 25 septembre 1926 relative à l'esclavage |  | 1930-11-01 | 2004-08-25 ([RO 2005 1145](https://fedlex.data.admin.ch/eli/oc/2005/152)) |
