@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 159](https://img.shields.io/badge/Actes-159-A3261F)
+![Actes: 160](https://img.shields.io/badge/Actes-160-A3261F)
 
 ## Domaines
 
@@ -52,6 +52,7 @@
 | [0.142.112.142](0.142.112.142%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Bulgarie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282003%29.md) | Accord du 30 octobre 2003 entre le Conseil fédéral suisse et le Gouvernement de la République de Bulgarie sur la suppression réciproque de l'obligation du visa (avec annexe) |  | 2003-11-29 | 2003-11-29 ([RO 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.142.1](0.142.112.142.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Bulgarie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281994%29.md) | Accord du 18 juillet 1994 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République de Bulgarie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique de service ou spécial |  | 1994-09-01 | 2003-11-29 ([RO 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Bulgarie%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281995%29.md) | Accord du 5 avril 1995 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République de Bulgarie relatif à l'échange de stagiaires |  | 1995-07-10 | 2002-01-07 ([RO 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
+| [0.142.112.327](0.142.112.327%20Protocole%20d%27entente%20entre%2C%20d%27une%20part%2C%20le%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%2C%20d%27autre%20part%2C%20le%20minist%C3%A8re%E2%80%A6%20%282007%29.md) | Protocole d'entente du 6 février 2007 entre, d'une part, le Conseil fédéral suisse et, d'autre part, le ministère des Affaires étrangères et du Commerce international du Canada relatif à un programme de mobilité des jeunes |  | 2007-02-06 | 2007-02-06 ([RO 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20%C3%89change%20de%20lettres%20avec%20le%20Chili%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281948%29.md) | Échange de lettres du 17 novembre 1948 entre la Suisse et le Chili concernant la suppression réciproque du visa |  | 1949-01-01 | 1990-07-01 ([RO 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20%C3%89change%20de%20notes%20concernant%20la%20renonciation%20aux%20droits%20d%27exterritorialit%C3%A9%20en%20Chine%20%281946%29.md) | Échange de notes du 13 mars 1946 concernant la renonciation aux droits d'exterritorialité en Chine |  | 1946-03-13 | 1946-03-13 ([RO 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
