@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -32,4 +32,3 @@
 | [414.196](414.196%20Arr%C3%AAt%C3%A9%20concernant%20l%27apprentissage%20et%20l%27examen%20d%27apprentissage%20de%20la%20profession%20d%27agriculteur.md) | Arrêté concernant l'apprentissage et l'examen d'apprentissage de la profession d'agriculteur |  | 1998-04-29 | 1998-04-29 |
 | [414.197](414.197%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%E2%80%A6.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de viticulteur |  | 1999-04-14 | 1999-04-14 |
 | [414.198](414.198%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%20de%20caviste.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de caviste |  | 1999-04-14 | 1999-04-14 |
-| [414.199](414.199%20R%C3%A8glement%20concernant%20les%20conditions%20de%20promotion%20des%20professions%20de%20la%20restauration%E2%80%A6.md) | Règlement concernant les conditions de promotion des professions de la restauration et de l'hôtellerie |  | 2002-08-15 | 2006-05-24 |
