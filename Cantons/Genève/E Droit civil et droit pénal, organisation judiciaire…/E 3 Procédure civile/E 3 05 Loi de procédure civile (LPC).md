@@ -4,13 +4,13 @@ nr: "E 3 05"
 title: "Loi de procédure civile"
 short: "LPC"
 link: "https://www.lexfind.ch/fe/de/tol/30859"
-version_date: "2006-09-01"
+version_date: "2007-02-20"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi de procédure civile
+# Loi de procédure civile (LPC)
 
 Tableau historique
 
@@ -1911,7 +1911,7 @@ Le greffier de la cour informe le greffier du tribunal des appels contre les jug
 
 #### Art. 361 Requête <a id="art-361"></a>
 
-1 Le Tribunal de première instance est saisi par une requête. 2 Si les époux ont un enfant mineur, une copie de la requête est adressée par le greffe au Service de protection de la jeunesse (ci-après : SPDJ), en vue de l'établissement d'un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22) 3 Les parties sont convoquées par écrit. (22) 4 Toutefois, les mesures permises par l'article 178 du code civil sont ordonnées et exécutées conformément aux articles 326, alinéas 1, 2 et 3 et 327. (22)
+1 Le Tribunal de première instance est saisi par une requête. 2 Si les époux ont un enfant mineur, une copie de la requête est adressée par le greffe au service de protection des mineurs (30), en vue de l'établissement d'un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22) 3 Les parties sont convoquées par écrit. (22) 4 Toutefois, les mesures permises par l'article 178 du code civil sont ordonnées et exécutées conformément aux articles 326, alinéas 1, 2 et 3 et 327. (22)
 
 #### Art. 362(19) Comparution des parties <a id="art-362"></a>
 
@@ -1954,7 +1954,7 @@ Le Tribunal tutélaire est saisi de l'action concernant l'enfant mineur par une 
 
 ##### Art. 368B(19) Etablissement des faits <a id="art-368b"></a>
 
-1 Le Tribunal tutélaire établit d'office les faits. 2 Il peut procéder à toutes mesures probatoires utiles. 3 Il entend les père et mère et le mineur intéressé, à moins que son âge ou d'autres motifs importants ne s'opposent à son audition. Les articles 387A à 387D sont applicables par analogie.(22) 4 Le Tribunal peut également charger le SPDJ d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22)
+1 Le Tribunal tutélaire établit d'office les faits. 2 Il peut procéder à toutes mesures probatoires utiles. 3 Il entend les père et mère et le mineur intéressé, à moins que son âge ou d'autres motifs importants ne s'opposent à son audition. Les articles 387A à 387D sont applicables par analogie.(22) 4 Le Tribunal peut également charger le service de protection des mineurs (30) d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22)
 
 ##### Art. 368C(19) Recours <a id="art-368c"></a>
 
@@ -2012,7 +2012,7 @@ Les dispositions du présent chapitre s'appliquent par analogie à la protection
 
 ##### Art. 380(19) Dépôt des requêtes ou demandes <a id="art-380"></a>
 
-1 Le juge est saisi par une requête ou une demande en double exemplaire, accompagnée des pièces d'état civil avec une traduction officielle, si elles ne sont pas rédigées dans l'une des langues nationales. En cas d'urgence, il suffit de justifier avoir requis lesdites pièces ou traductions. 2 Si les époux ont un enfant mineur, une copie supplémentaire de la requête ou de la demande est adressée par le greffe au SPDJ en vue de l'établissement d'un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22) 3 Le juge peut d'emblée, le cas échéant dans la suite de la procédure, décider de confier une expertise psychologique soit de la situation de l'enfant, soit du fonctionnement familial, à un psychologue ou pédopsychiatre ayant la formation et l'expérience professionnelle requises.(22) 4 Le dépôt au greffe de la requête ou de la demande crée la litispendance. (22)
+1 Le juge est saisi par une requête ou une demande en double exemplaire, accompagnée des pièces d'état civil avec une traduction officielle, si elles ne sont pas rédigées dans l'une des langues nationales. En cas d'urgence, il suffit de justifier avoir requis lesdites pièces ou traductions. 2 Si les époux ont un enfant mineur, une copie supplémentaire de la requête ou de la demande est adressée par le greffe au service de protection des mineurs (30) en vue de l'établissement d'un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22) 3 Le juge peut d'emblée, le cas échéant dans la suite de la procédure, décider de confier une expertise psychologique soit de la situation de l'enfant, soit du fonctionnement familial, à un psychologue ou pédopsychiatre ayant la formation et l'expérience professionnelle requises.(22) 4 Le dépôt au greffe de la requête ou de la demande crée la litispendance. (22)
 
 ##### Art. 380A(19) Mesures provisionnelles <a id="art-380a"></a>
 
@@ -2062,16 +2062,16 @@ Si une requête commune ou une demande déploie des effets à l'égard d'enfants
 
 ##### Art. 387C(22) Audition déléguée <a id="art-387c"></a>
 
-1 Lorsque le juge renonce à entendre lui-même l'enfant, il peut déléguer l'audition au Service de protection de la jeunesse (ci-après : SPDJ) ou à une tierce personne ayant la formation et l'expérience professionnelles requises. Audition déléguée au SPDJ 2 En cas d'audition déléguée au SPDJ, ce service est tenu, dans le cadre de la mission conférée par le juge :
+1 Lorsque le juge renonce à entendre lui-même l'enfant, il peut déléguer l'audition au service de protection des mineurs (30) ou à une tierce personne ayant la formation et l'expérience professionnelles requises. Audition déléguée au service de protection des mineurs (30) 2 En cas d'audition déléguée au service de protection des mineurs (30), ce service est tenu, dans le cadre de la mission conférée par le juge :
 
-- a) d'aviser les parents qu'un de ses collaborateurs doit rencontrer leur enfant hors de leur présence et de leurs avocats, afin notamment : 1° de lui expliquer l'objet de la demande, ses conséquences en ce qui le concerne, ainsi que ses droits; 2° de l'entendre et de recueillir son opinion quant aux solutions envisagées dans le cadre de l'attribution de la garde et de l'autorité parentale, ainsi que de l'aménagement de ses relations personnelles avec ses parents; 3° de lui signaler qu'il peut demander en tout temps à être entendu par le juge ou par un collaborateur du SPDJ;
-- b) de charger un de ses collaborateurs de rencontrer l'enfant en un lieu approprié en fonction de son âge, afin notamment : 1° de lui donner les explications relevant du paragraphe a) ci-dessus; 2° de l'écouter et recueillir son opinion sur les mesures envisagées qui le concernent; 3° de consigner l'opinion exprimée par l'enfant de la manière qu'il estime la plus appropriée en obtenant explicitement son accord pour que ses déclarations soient transmises au juge; 4° d'indiquer à l'enfant qu'il peut demander en tout temps à être entendu par le juge pour lui communiquer toute déclaration dont il n'a pas souhaité la transcription dans le rapport du SPDJ destiné au juge; 5° de communiquer au juge le compte-rendu de l'audition de l'enfant, en complément du rapport d'évaluation prévu à l'article 380, alinéa 2. Audition déléguée à une tierce personne
+- a) d'aviser les parents qu'un de ses collaborateurs doit rencontrer leur enfant hors de leur présence et de leurs avocats, afin notamment : 1° de lui expliquer l'objet de la demande, ses conséquences en ce qui le concerne, ainsi que ses droits; 2° de l'entendre et de recueillir son opinion quant aux solutions envisagées dans le cadre de l'attribution de la garde et de l'autorité parentale, ainsi que de l'aménagement de ses relations personnelles avec ses parents; 3° de lui signaler qu'il peut demander en tout temps à être entendu par le juge ou par un collaborateur du service de protection des mineurs (30);
+- b) de charger un de ses collaborateurs de rencontrer l'enfant en un lieu approprié en fonction de son âge, afin notamment : 1° de lui donner les explications relevant du paragraphe a) ci-dessus; 2° de l'écouter et recueillir son opinion sur les mesures envisagées qui le concernent; 3° de consigner l'opinion exprimée par l'enfant de la manière qu'il estime la plus appropriée en obtenant explicitement son accord pour que ses déclarations soient transmises au juge; 4° d'indiquer à l'enfant qu'il peut demander en tout temps à être entendu par le juge pour lui communiquer toute déclaration dont il n'a pas souhaité la transcription dans le rapport du service de protection des mineurs(30) destiné au juge; 5° de communiquer au juge le compte-rendu de l'audition de l'enfant, en complément du rapport d'évaluation prévu à l'article 380, alinéa 2. Audition déléguée à une tierce personne
 
 3 Lorsque le juge délègue l'audition de l'enfant à une tierce personne, l'alinéa 2 est applicable par analogie.
 
 ##### Art. 387D(22) Procédure en cas d'appel <a id="art-387d"></a>
 
-En cas d'appel contre le jugement portant sur des décisions touchant l'enfant, la Cour de justice charge le SPDJ d'en informer ce dernier, ainsi que de la réouverture d'une nouvelle procédure. Le SPDJ demande à l'enfant s'il a des observations à transmettre à la Cour de justice ou s'il demande à être entendu par un juge. Dans ce dernier cas, les articles 387A à 387C sont applicables par analogie.
+(30) d'en informer ce dernier, ainsi que de la En cas d'appel contre le jugement portant sur des décisions touchant l'enfant, la Cour de justice charge le service de protection des mineurs réouverture d'une nouvelle procédure. Le service de protection des mineurs(30) demande à l'enfant s'il a des observations à transmettre à la Cour de justice ou s'il demande à être entendu par un juge. Dans ce dernier cas, les articles 387A à 387C sont applicables par analogie.
 
 #### Section 2(19) Requête commune
 
@@ -2836,3 +2836,5 @@ a. : 129/1 (d. : 129/2 129), 130/2, 138/2, 300/2
 28\. n.t. : rectification selon 7C/1, B 2 05 (421) 28.02.2006 28.02.2006
 
 29\. n.t. : 411/2a, 419, 420 07.04.2006 01.09.2006
+
+30\. n.t. : rectification selon 7C/1, B 2 05 (361/2, 368B/4, 380/2, 387C/1, 387C/2 (sous-note), 387C/2 phr. 1, 387C/2a-b, 387D) 20.02.2007 20.02.2007
