@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [C 2 05](C%202%2005%20Loi%20sur%20l%27orientation%2C%20la%20formation%20professionnelle%20et%20le%20travail%20des%20jeunes%20gens%20%28LOFP%29.md) | Loi sur l'orientation, la formation professionnelle et le travail des jeunes gens | LOFP | 2003-08-01 | 2006-05-30 |
+| [C 2 05](C%202%2005%20Loi%20sur%20l%27orientation%2C%20la%20formation%20professionnelle%20et%20le%20travail%20des%20jeunes%20gens%20%28LOFP%29.md) | Loi sur l'orientation, la formation professionnelle et le travail des jeunes gens | LOFP | 2003-08-01 | 2007-02-20 |
 | [C 2 05.01](C%202%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27orientation%2C%20la%20formation%20professionnelle%20et%20le%20travail%E2%80%A6%20%28ROFP%29.md) | Règlement d'application de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens | ROFP | 2005-04-02 | 2007-01-01 |
 | [C 2 05.04](C%202%2005.04%20R%C3%A8glement%20fixant%20l%27%C3%A9molument%20pour%20l%27%C3%A9tablissement%20de%20duplicata%20en%20mati%C3%A8re%20d%27apprentissage%20%28REmDA%29.md) | Règlement fixant l'émolument pour l'établissement de duplicata en matière d'apprentissage | REmDA | 1967-05-25 | 1967-05-25 |
 | [C 2 05.08](C%202%2005.08%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20d%27apprentissage%20de%20viticulteur%20%28RAEV%29.md) | Règlement concernant l'apprentissage et l'examen d'apprentissage de viticulteur | RAEV | 1996-07-11 | 1996-07-11 |
