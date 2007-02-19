@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur l'encouragement aux études"
 short: "LEE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2004-08-24"
+version_date: "2007-02-20"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -195,7 +195,7 @@ Le revenu déterminant du groupe familial se compose de la somme :
 
 ##### Art. 18 Limite du revenu déterminant du groupe familial <a id="art-18"></a>
 
-Etudiant de moins de 20 ans suivant un 1ercycle de formation(7) 1 Lors de la détermination du droit à une allocation complète d'un étudiant de moins de 20 ans qui suit un premier cycle de formation postobligatoire, la limite du revenu déterminant de son groupe familial se compose d'une somme de 36 710 F(3) augmentée de 7 460 F(3) par membre du groupe familial. Etudiant de plus de 20 ans suivant un 2e cycle de formation(7) 2 Dans le cas d'un étudiant de plus de 20 ans ou d'un étudiant qui suit un second cycle de formation postobligatoire, de niveau secondaire ou universitaire, la limite du revenu déterminant défini à l'alinéa 1 est augmentée :
+Etudiant de moins de 20 ans suivant un 1er cycle de formation(7) 1 Lors de la détermination du droit à une allocation complète d'un étudiant de moins de 20 ans qui suit un premier cycle de formation postobligatoire, la limite du revenu déterminant de son groupe familial se compose d'une somme de 36 710 F(3) augmentée de 7 460 F(3) par membre du groupe familial. Etudiant de plus de 20 ans suivant un 2e cycle de formation(7) 2 Dans le cas d'un étudiant de plus de 20 ans ou d'un étudiant qui suit un second cycle de formation postobligatoire, de niveau secondaire ou universitaire, la limite du revenu déterminant défini à l'alinéa 1 est augmentée :
 
 - a) de 5 160 F(3) lorsqu'il poursuit ses études à Genève, ou lorsqu'il poursuit ses études hors de Genève alors qu'il existe un établissement dispensant une formation équivalente dans le canton;
 - b) de 10 320 F(3) lorsqu'il poursuit ses études hors de Genève parce qu'il n'existe pas d'établissement dispensant une formation équivalente dans le canton. Il en va de même d'un étudiant qui suit un perfectionnement linguistique.
@@ -220,7 +220,7 @@ Pour les étudiants qui ont obtenu un certificat de maturité au collège pour a
 2 Un arrêt d'activité rémunérée de moins de 4 mois ne constitue pas une interruption au sens de l'alinéa 1, lettre a, du présent article. Le règlement fixe les autres situations dans lesquelles l'activité n'est pas réputée interrompue, telles que les périodes de maternité, de service militaire, de maladie, de chômage. 3 Est également considéré comme économiquement indépendant :
 
 - a) l'orphelin de père et de mère;
-- b) l'étudiant majeur pour lequel le service de protection de la jeunesse ou le service du tuteur général apporte la preuve du défaut de groupe familial, au sens social et économique du terme, état découlant d'une rupture totale et durable des rapports avec ses parents ou son répondant intervenue avant la majorité;
+- b) l'étudiant majeur pour lequel le service de protection des mineurs (16) ou le service des tutelles d'adultes (16) apporte la preuve du défaut de groupe familial, au sens social et économique du terme, état découlant d'une rupture totale et durable des rapports avec ses parents ou son répondant intervenue avant la majorité;
 - c) l'étudiant qui s'est vu octroyer le statut de réfugié par l'autorité fédérale compétente après avoir été demandeur d'asile dans le canton, et dont le répondant n'est pas domicilié en Suisse;
 - d) l'étudiant veuf, divorcé ou séparé de corps.
 
@@ -449,13 +449,13 @@ L'allocataire ainsi que le bénéficiaire d'une exonération ou d'un rembourseme
 
 #### Art. 50 Sanctions pénales <a id="art-50"></a>
 
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue est passible d'une amende de 10 000 F au plus et, en outre, dans les cas graves, des arrêts de police pour 3 mois au plus. 2 Les dispositions générales de la loi pénale genevoise, du 20 septembre 1941, sont, par ailleurs, applicables.
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse.(15) 2 Le département de l'instruction publique prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15) 3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
 
 #### Art. 51 Secret fiscal <a id="art-51"></a>
 
 Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d'études sont tenus au secret de fonction. Ils prêtent le serment prévu pour le personnel de l'administration des contributions publiques.
 
-### Titre II Dispositions finales
+### Titre II Dispositions finales et transitoires
 
 #### Art. 52 Règlement <a id="art-52"></a>
 
@@ -477,7 +477,7 @@ Les montants en francs énoncés dans la présente loi sont indexés au 1 er mai
 
 04.10.1989 01.09.1991
 
-#### Lsur l'encouragement aux études
+#### Lsur l’encouragement aux études
 
 Modifications :
 
@@ -485,7 +485,7 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE) | 10.06.1991 | 01.09.1991 |
 | 3. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE) | 02.09.1992 | 01.09.1992 |
-| 4. n. : 46/2 ne déploie ses effets que jusqu'au 31.08.1997 | 17.12.1993 | 01.09.1993 |
+| 4. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997 | 17.12.1993 | 01.09.1993 |
 | 5. n.t. : 11 | 15.12.1994 | 01.09.1995 |
 | 6. n. : 36A; | 01.03.1996 | 01.01.1997 |
 
@@ -493,7 +493,7 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 
 | 7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note) | 26.04.1996 | 01.01.1996 |
 |---|---|---|
-| 8. a. : 46/2 | – 31.08.1997 |
+| 8. a. : 46/2 | — | 31.08.1997 |
 | 19.03.1998 | 16.05.1998 |
 | 9. n. : (d. : 6/1b-e | 6/1c-f) 6/1b |
 | 10. a. : titre III de la quatrième partie, 44 | 11.06.1999 | 01.01.2000 |
@@ -501,5 +501,5 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 | 12. n.t. : 36A/3b; a. : 36A/3c | 21.09.2001 | 01.01.2002 |
 | 13. n. : 46/2 | 28.06.2002 | 01.09.2002 |
 | 14. n.t. : 4/1b, 6/1b | 11.06.2004 | 24.08.2004 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 15. n.: 50/3; n.t. : 50/1-2 | 17.11.2006 | 27.01.2007 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (19/3b) | 20.02.2007 | 20.02.2007 |

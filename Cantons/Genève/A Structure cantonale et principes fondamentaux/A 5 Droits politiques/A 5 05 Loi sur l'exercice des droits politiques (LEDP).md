@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l'exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2006-03-25"
+version_date: "2007-02-20"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 15 octobre 1982 (a)
 
 (Entrée en vigueur : 1er juillet 1983)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les droits politiques, du 17 décembre 1976; vu l'ordonnance sur les droits politiques, du 24 mai 1978; vu la loi fédérale sur les droits politiques des Suisses de l'étranger, du 19 décembre 1975; vu l'ordonnance sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29) vu la constitution genevoise, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les droits politiques, du 17 décembre 1976; vu l'ordonnance sur les droits politiques, du 24 mai 1978; vu la loi fédérale sur les droits politiques des Suisses de l'étranger, du 19 décembre 1975; vu l'ordonnance sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29) vu la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -84,7 +84,7 @@ Sont radiés des rôles électoraux, sur demande des intéressés et moyennant l
 
 #### Art. 14(9) Clôture <a id="art-14"></a>
 
-1 Les rôles électoraux sont clos 6 jours avant le dernier jour du scrutin, sous réserve de modifications éventuelles qui pourraient leur être apportées en vertu de l'article 13. 2 La chancellerie d'Etat indique, pour chaque arrondissement électoral, le nombre des électeurs et électrices appelés à participer à l'opération électorale.
+1 Les rôles électoraux sont clos 6 jours avant le dernier jour du scrutin, sous réserve de modifications éventuelles qui pourraient leur être apportées en vertu de l'article 13. 2 Le service des votations et élections(34) indique, pour chaque arrondissement électoral, le nombre des électeurs et électrices appelés à participer à l'opération électorale.
 
 ### Chapitre II Domicile politique
 
@@ -102,7 +102,7 @@ Sont radiés des rôles électoraux, sur demande des intéressés et moyennant l
 
 #### Art. 18(9) Arrondissements <a id="art-18"></a>
 
-1 Le Conseil d'Etat, en accord avec l'autorité communale, fixe la subdivision des communes en arrondissements électoraux. Locaux 2 La chancellerie d'Etat, sur proposition de l'autorité communale, désigne un local de vote dans chaque arrondissement électoral.
+1 Le Conseil d'Etat, en accord avec l'autorité communale, fixe la subdivision des communes en arrondissements électoraux. Locaux 2 Le service des votations et élections(34), sur proposition de l'autorité communale, désigne un local de vote dans chaque arrondissement électoral.
 
 ### Chapitre IV Date des scrutins
 
@@ -112,7 +112,7 @@ Sont radiés des rôles électoraux, sur demande des intéressés et moyennant l
 
 #### Art. 20(9) Convocation des électeurs <a id="art-20"></a>
 
-La chancellerie d'Etat fait procéder à l'affichage de la convocation des électeurs sur les panneaux officiels au moins 11 jours avant le dernier jour de scrutin.
+Le service des votations et élections(34) fait procéder à l'affichage de la convocation des électeurs sur les panneaux officiels au moins 11 jours avant le dernier jour de scrutin.
 
 #### Art. 21(9) Jours et heures du scrutin <a id="art-21"></a>
 
@@ -206,7 +206,7 @@ La chancellerie d'Etat vérifie si les prises de position et les listes de candi
 
 - a) pour les bulletins de vote et les bulletins électoraux;
 - b) pour les journaux et périodiques soumis au règlement sur les éditeurs et imprimeurs, du 8 juillet 1942;
-- c) pour les imprimés relatifs à une opération électorale fédérale imprimés dans un autre canton. Toutefois, ces imprimés ne peuvent être diffusés dans le canton tant qu'une personne majeure, de nationalité suisse, domiciliée dans le canton, jouissant de ses droits politiques et déclarant en prendre la responsabilité, ne s'est pas annoncée à la chancellerie d'Etat.
+- c) pour les imprimés relatifs à une opération électorale fédérale imprimés dans un autre canton. Toutefois, ces imprimés ne peuvent être diffusés dans le canton tant qu'une personne majeure, de nationalité suisse, domiciliée dans le canton, jouissant de ses droits politiques et déclarant en prendre la responsabilité, ne s'est pas annoncée au service des votations et élections(34).
 
 3 L'utilisation des armoiries publiques est interdite sauf pour les affiches officielles. (9)
 
@@ -214,25 +214,25 @@ La chancellerie d'Etat vérifie si les prises de position et les listes de candi
 
 #### Art. 32(9) Désignation des présidents et vice-présidents <a id="art-32"></a>
 
-Lors de la session d'automne, le conseil municipal, sur proposition du conseil administratif ou du maire, désigne pour l'année à venir et selon les directives de la chancellerie d'Etat, les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
+Lors de la session d'automne, le conseil municipal, sur proposition du conseil administratif ou du maire, désigne pour l'année à venir et selon les directives du service des votations et élections(34), les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
 
 #### Art. 33(9) Choix <a id="art-33"></a>
 
 1 Les personnes proposées sont désignées parmi les électeurs et électrices de la commune; les conseillers municipaux peuvent être désignés, sous réserve de l'article 39. 2 Le choix doit s'opérer en respectant autant que possible une juste répartition entre les diverses tendances politiques. 3 Les propositions doivent être munies de l'acceptation écrite des personnes désignées. 4 Tout citoyen peut faire acte de candidature auprès de la mairie pour les fonctions de président et vice-président des locaux de vote de sa commune.
 
-#### Art. 34(9) Décision de la chancellerie d'Etat <a id="art-34"></a>
+#### Art. 34(9) Décision du service des votations et élections(34) <a id="art-34"></a>
 
-1 La chancellerie d'Etat nomme, selon les propositions des autorités communales pour chaque scrutin et par arrondissement électoral un président et un vice-président chargés de la direction et de la surveillance des opérations électorales. 2 Le règlement d'application fixe le montant des indemnités pour les présidents, vice-présidents et secrétaires de locaux de vote.
+1 Le service des votations et élections(34) nomme, selon les propositions des autorités communales pour chaque scrutin et par arrondissement électoral un président et un vice-président chargés de la direction et de la surveillance des opérations électorales. 2 Le règlement d'application fixe le montant des indemnités pour les présidents, vice-présidents et secrétaires de locaux de vote.
 
 #### Art. 35(9) <a id="art-35"></a>
 
 #### Art. 36 Local des votes anticipés <a id="art-36"></a>
 
-La présidence du ou des locaux affectés aux votes anticipés est exercée par la chancellerie d'Etat.
+La présidence du ou des locaux affectés aux votes anticipés est exercée par le service des votations et élections (34).
 
 #### Art. 37 Jurés électoraux <a id="art-37"></a>
 
-1 Les jurés électoraux sont désignés par les présidents et vice-présidents parmi les électeurs inscrits sur les listes des rôles électoraux de l'arrondissement électoral. La chancellerie d'Etat fixe le nombre des jurés pour chaque scrutin. 2 En cas de nécessité, la chancellerie d'Etat est autorisée à désigner et à convoquer directement les jurés. 3 Les jurés électoraux doivent collaborer au bon déroulement du scrutin.
+1 Les jurés électoraux sont désignés par les présidents et vice-présidents parmi les électeurs inscrits sur les listes des rôles électoraux de l'arrondissement électoral. Le service des votations et élections(34) fixe le nombre des jurés pour chaque scrutin. 2 En cas de nécessité, le service des votations et élections (34) est autorisée à désigner et à convoquer directement les jurés. 3 Les jurés électoraux doivent collaborer au bon déroulement du scrutin.
 
 #### Art. 38 Inscription volontaire <a id="art-38"></a>
 
@@ -269,13 +269,13 @@ Les citoyens candidats à une élection ne peuvent exercer la fonction de prési
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l'aide de la force publique. 2 Toute manifestation est interdite à l'intérieur du local de vote, ainsi qu'à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département des institutions. (9)
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l'aide de la force publique. 2 Toute manifestation est interdite à l'intérieur du local de vote, ainsi qu'à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de justice, police et sécurité. (9)
 
 #### [Art. 46, 47](9)
 
 ##### Art. 48(9) Matériel <a id="art-48"></a>
 
-La chancellerie d'Etat fournit à tous les locaux de vote le matériel nécessaire au scrutin.
+Le service des votations et élections(34) fournit à tous les locaux de vote le matériel nécessaire au scrutin.
 
 ##### Art. 49 Retour du matériel électoral <a id="art-49"></a>
 
@@ -296,12 +296,12 @@ Par bulletins, il faut comprendre :
 
 Bulletins de vote 1 Les bulletins de vote sont imprimés :
 
-- a) par la chancellerie d'Etat pour les votations fédérales et cantonales;
+- a) par le service des votations et élections(34) pour les votations fédérales et cantonales;
 - b) par les communes pour les votations communales. Bulletins électoraux
 
 2 Les bulletins électoraux sont imprimés :
 
-- a) par la chancellerie d'Etat pour les élections fédérales et cantonales;
+- a) par le service des votations et élections(34) pour les élections fédérales et cantonales;
 - b) par les communes pour les élections communales, selon les instructions du service. (21)
 
 #### Section 2 Expédition
@@ -392,7 +392,7 @@ Les bulletins sont nuls :
 
 #### Art. 66 Opérations de dépouillement <a id="art-66"></a>
 
-1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes et au dépouillement des bulletins. (9) 2 Ces opérations sont publiques. 3 La chancellerie d'Etat peut nommer un délégué pour assister la présidence. (9) 4 La procédure du dépouillement est fixée dans le règlement. (9) 5 L'article 67 demeure réservé.(22)
+1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes et au dépouillement des bulletins. (9) 2 Ces opérations sont publiques. 3 Le service des votations et élections peut nommer un délégué pour assister la présidence (34).(9) 4 La procédure du dépouillement est fixée dans le règlement. (9) 5 L'article 67 demeure réservé.(22)
 
 #### Art. 67 Dépouillement centralisé <a id="art-67"></a>
 
@@ -440,7 +440,7 @@ Le Conseil d'Etat peut procéder aux études statistiques qu'il juge utiles, sur
 
 #### Art. 79 Destruction des documents <a id="art-79"></a>
 
-1 Les registres et les bulletins sont détruits en présence d'un délégué de la chancellerie d'Etat :
+1 Les registres et les bulletins sont détruits en présence d'un délégué du service des votations et élections (34) :
 
 - a) à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
 - b) le cas échéant : 1° après le prononcé de l'autorité de recours; 2° après l'achèvement des travaux de statistique qui peuvent être ordonnés.
@@ -677,14 +677,14 @@ Dispositions générales et élection par le Grand Conseil (17)
 
 ##### Art. 123(17) Liste de candidats <a id="art-123"></a>
 
-1 Les organisations professionnelles qui désirent participer à l'élection, déposent en chancellerie d'Etat leur liste de candidats. 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins avant le jour du scrutin. 3 Les listes de candidats doivent porter le nom d'un candidat au moins et être accompagnées de l'acceptation écrite de chaque candidat. 4 Les listes sont pourvues d'un numéro d'ordre selon la date de leur dépôt. 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, la chancellerie d'Etat, au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
+1 Les organisations professionnelles qui désirent participer à l'élection, déposent au service des votations et élections (34) leur liste de candidats. 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins avant le jour du scrutin. 3 Les listes de candidats doivent porter le nom d'un candidat au moins et être accompagnées de l'acceptation écrite de chaque candidat. 4 Les listes sont pourvues d'un numéro d'ordre selon la date de leur dépôt. 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
 
 ##### Art. 124(17) Bulletins <a id="art-124"></a>
 
 Par bulletins, il faut comprendre :
 
 - a) les bulletins officiels comptant autant de lignes blanches numérotées qu'il y a de candidats à élire;
-- b) les bulletins des organisations professionnelles reproduisant les listes des candidats déposés en chancellerie d'Etat conformément à l'article 123.
+- b) les bulletins des organisations professionnelles reproduisant les listes des candidats déposés au service des votations et élections (34) conformément à l'article 123.
 
 ##### Art. 125(17) Composition <a id="art-125"></a>
 
@@ -692,7 +692,7 @@ Les bulletins peuvent contenir moins de noms qu'il n'y a de personnes à élire;
 
 ##### Art. 126(17) Impression <a id="art-126"></a>
 
-1 Les bulletins officiels sont imprimés par la chancellerie d'Etat. 2 Les bulletins imprimés par les organisations professionnelles doivent être du même format que les bulletins officiels. 3 Ils peuvent porter un signe distinctif. 4 L'utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.
+1 Les bulletins officiels sont imprimés par le service des votations et élections (34). 2 Les bulletins imprimés par les organisations professionnelles doivent être du même format que les bulletins officiels. 3 Ils peuvent porter un signe distinctif. 4 L'utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.
 
 ##### Art. 127(17) Exercice du droit de vote <a id="art-127"></a>
 
@@ -728,11 +728,11 @@ Election complémentaire par les employeurs et salariés (17)
 
 L'Etat fait parvenir à chaque électeur, 10 jours avant le jour officiel du scrutin :
 
-- a) un bulletin officiel, imprimé par la chancellerie d'Etat;
+- a) un bulletin officiel, imprimé par le service des votations et élections (34);
 - b) les bulletins des organisations professionnelles, imprimés par celles-ci;
 - c) une carte de vote mentionnant le groupe professionnel de l'électeur;
 - d) une enveloppe de vote;
-- e) la propagande des organisations professionnelles imprimée selon les instructions de la chancellerie d'Etat.
+- e) la propagande des organisations professionnelles imprimée selon les instructions du service des votations et élections(34).
 
 ##### Art. 135(17) Nouveau matériel de vote <a id="art-135"></a>
 
@@ -749,6 +749,8 @@ Les enveloppes de vote doivent parvenir au service des votations et élections a
 ##### Art. 138(17) Publication des résultats <a id="art-138"></a>
 
 Le Conseil d'Etat publie dans la Feuille d'avis officielle les résultats de l'élection.
+
+Election complémentaire en cours de législature et fin de la fonction de prud'hommes (17)
 
 ##### Art. 139(17) Election complémentaire en cours de législature <a id="art-139"></a>
 
@@ -934,28 +936,25 @@ Si, à la suite d'un recours, un second scrutin est nécessaire, le Conseil d'Et
 
 #### Art. 183 Dispositions générales <a id="art-183"></a>
 
-Est passible des peines de police, s'il n'y a pas lieu à application des articles 279 à 283 du code pénal, quiconque :
+Sera puni de l'amende, s'il n'y a pas lieu à application des articles 279 à 283 du code pénal suisse, celui qui : (33) a) concernant l'exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l'identité d'un autre électeur; 2° biffe frauduleusement le nom d'un électeur sur les registres électoraux; (9) 3° obtient ou tente d'obtenir l'inscription d'un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l'allégation de faits dont il connaît la fausseté; 4° (9) 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d'infirmité; 6° vote plus d'une fois dans une même opération électorale;
 
-- a) concernant l'exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l'identité d'un autre électeur; 2° biffe frauduleusement le nom d'un électeur sur les registres électoraux; (9) 3° obtient ou tente d'obtenir l'inscription d'un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l'allégation de faits dont il connaît la fausseté; 4° (9) 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d'infirmité; 6° vote plus d'une fois dans une même opération électorale;
 - b) (9)
 - c) concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin; 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait; 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l'urne; (9) 4° distribue des bulletins de vote dans les locaux de vote; 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
 - d) concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne; 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, registres ou pièces destinés à établir le résultat du vote; 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d'initiative; 4° participe à une manifestation de caractère politique à l'intérieur du local de vote ainsi qu'à ses abords; 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d'une prise de position, d'une liste de candidats, d'un référendum ou d'une initiative.(9)
 
 #### Art. 184 Jurés électoraux <a id="art-184"></a>
 
-1 Les jurés qui, sans justification, ne se présentent pas ou arrivent en retard et ceux qui, pendant le cours des opérations, s'éloignent sans autorisation de la présidence sont passibles d'une amende de 50 à 500 F. En cas de récidive, le maximum de l'amende est doublé. Affichage 2 Les dispositions de l'alinéa 1 sont affichées dans les locaux de vote et reproduites dans les citations adressées aux intéressés.
+1 Les jurés qui, sans justification, ne se présentent pas ou arrivent en retard et ceux qui, pendant le cours des opérations, s'éloignent sans autorisation de la présidence sont passibles d'une amende de 100 à 1 000 F.(33) Affichage 2 Les dispositions de l'alinéa 1 sont affichées dans les locaux de vote et reproduites dans les citations adressées aux intéressés.
 
 #### Art. 185 Contrevenant à l'article 31 <a id="art-185"></a>
 
-1 Tout contrevenant aux dispositions de l'article 31 est passible d'une peine d'arrêt d'un jour à un mois et d'une amende de 100 F à 5 000 F ou de l'une de ces deux peines seulement. Dispositions réservées 2 Demeurent réservées les dispositions des articles 322 du code pénal et 7 du règlement sur les éditeurs et imprimeurs, du 8 juillet 1942.
+1 Tout contrevenant aux dispositions de l'article 31 sera puni de l'amende. (33) Dispositions réservées 2 Demeurent réservées les dispositions des articles 322 du code pénal et 7 du règlement sur les éditeurs et imprimeurs, du 8 juillet 1942.
 
 #### Art. 186 Complicité <a id="art-186"></a>
 
-Les complices sont passibles des mêmes peines que les auteurs principaux.
+La complicité est punissable.(33)
 
-#### Art. 187 Tribunal compétent <a id="art-187"></a>
-
-Le Tribunal de police connaît des infractions à la présente loi.
+#### Art. 187(33) <a id="art-187"></a>
 
 ## Titre IV Dispositions finales
 
@@ -985,7 +984,7 @@ La dépense occasionnée par la prise en charge prévue à l'article 62, alinéa
 
 15.10.1982 01.07.1983
 
-### Lsur l'exercice des droits politiques
+### Lsur l’exercice des droits politiques
 
 a. approuvée par le Conseil fédéral le 17.03.1993
 
@@ -1053,7 +1052,11 @@ a. : chap. IV du titre II, 178
 | 31. n. : § 7, 141, 142, 143 | 10.06.2005 | 26.01.2006 |
 |---|---|---|
 | 32. n.t. : 3 | 27.01.2006 | 25.03.2006 |
+| 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; | 17.11.2006 | 27.01.2007 |
 
-Election complémentaire en cours de législature et fin de la fonction de prud'hommes (17)
+a. : 187
+
+| 34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) | 20.02.2007 | 20.02.2007 |
+|---|---|---|
 
 LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
