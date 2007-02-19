@@ -4,13 +4,13 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2006-05-30"
+version_date: "2007-02-20"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
 ---
 
-# Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs
+# Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs (LCBVM)
 
 Tableau historique
 
@@ -63,12 +63,12 @@ Droit aux renseignements, rectification et radiation des données inexactes 1 To
 - a) le service du Grand Conseil pour les recours en grâce au Grand Conseil; (10)
 - b) le service chargé des naturalisations;
 - c) la direction de l'office cantonal de la population; (5)
-- d) la direction du service des automobiles;
-- e) l'office pénitentiaire(10);
+- d) la direction du service des automobiles et de la navigation;
+- e) l'office pénitentiaire;(10)
 - f) le service des affaires militaires cantonal (10) en exécution des prescriptions légales fédérales;
 - g) le service de l'Etat chargé des enquêtes pour les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 - h) les communes genevoises pour les naturalisations;
-- i) le service de la protection de la jeunesse et le tuteur général en vue de l'application du code civil.
+- i) le service de protection des mineurs et des tutelles d'adultes (12) en vue de l'application du code civil.
 
 2 Ne peuvent être communiquées aux autorités citées à l'alinéa 1 que les données nécessaires à l'exécution des tâches qui leur sont confiées par la loi. (2) 3 La fiche de renseignements doit rester au dossier ouvert par l'administration qui a sollicité la communication de renseignements. (2)
 
@@ -105,24 +105,16 @@ Le certificat de bonne vie et moeurs atteste de la bonne réputation du requéra
 
 1 Le certificat de bonne vie et mœurs est refusé :
 
-- a) à celui dont le casier judiciaire contient une condamnation non radiée à une peine privative de liberté. L'autorité compétente apprécie librement, eu égard aux circonstances, si certaines condamnations de peu de gravité peuvent ne pas être retenues. Il peut en être de même des condamnations en raison d'une infraction non intentionnelle;
+- a) à celui dont le casier judiciaire contient une condamnation à une peine privative de liberté. (11) L'autorité compétente apprécie librement, eu égard aux circonstances, si certaines condamnations de peu de gravité peuvent ne pas être retenues. Il peut en être de même des condamnations en raison d'une infraction non intentionnelle;
 - b) à celui dont l'honorabilité peut être déniée avec certitude en raison soit d'une ou plusieurs plaintes fondées concernant son comportement, soit de contraventions encourues par lui à réitérées reprises, notamment pour ivrognerie ou toxicomanie, ou encore s'il s'agit d'un failli inexcusable.(3)
 
 2 Les faits de peu d'importance ou ceux qui sont contestés et non établis ne sont pas pris en considération.
 
 ### Art. 11 Délai d'attente <a id="art-11"></a>
 
-1 Celui qui tombe sous le coup de l'article 10, alinéa 1, lettre a, peut néanmoins recevoir un certificat de bonne vie et mœurs à l'expiration d'un délai de :
+1 Celui qui tombe sous le coup de l'article 10, alinéa 1, lettre a, peut néanmoins recevoir un certificat de bonne vie et mœurs si la moitié de la durée déterminante pour l'élimination de l'inscription en vertu de l'article 369 du code pénal suisse est écoulée.(11) 2 Celui qui tombe sous le coup de l'article 10, alinéa 1, lettre b, peut recevoir un certificat de bonne vie et mœurs si dans les 2 ans qui précèdent la demande, sa conduite n'a donné lieu à aucun fait pouvant porter atteinte à son honorabilité.(3)
 
-- a) 10 ans après l'exécution d'une peine de réclusion;
-- b) 5 ans après l'exécution d'une peine d'emprisonnement ou d'arrêts;
-- c) 1 an après l'échéance du délai d'épreuve en cas de condamnation avec sursis, si au moment de sa demande aucun fait nouveau au sens de l'article 10, alinéa 1, lettre b, ne peut lui être reproché.
-
-2 Celui qui tombe sous le coup de l'article 10, alinéa 1, lettre b, peut recevoir un certificat de bonne vie et mœurs si dans les 2 ans qui précèdent la demande, sa conduite n'a donné lieu à aucun fait pouvant porter atteinte à son honorabilité.(3)
-
-### Art. 12 Adolescents <a id="art-12"></a>
-
-1 Si les faits entrant en ligne de compte sont antérieurs à la majorité pénale de l'intéressé, le certificat de bonne vie et mœurs est refusé lorsque son casier judiciaire porte mention d'un jugement le condamnant à une peine rendue par une juridiction pour mineurs.(3) 2 Toutefois, il est accordé lorsque celle-ci a mis fin à la mesure qu'elle avait ordonnée. 3 L'autorité compétente apprécie librement, eu égard aux circonstances, si certaines infractions de peu de gravité peuvent ne pas être retenues. Il en est de même pour les jugements relatifs à une infraction non intentionnelle.
+### Art. 12(11) <a id="art-12"></a>
 
 ### Art. 13(3) Conduite méritoire <a id="art-13"></a>
 
@@ -130,7 +122,7 @@ Les délais prévus à l'article 11 peuvent être abrégés si la conduite méri
 
 ### Art. 14 Attestation <a id="art-14"></a>
 
-1 Sur demande écrite de celui à qui un certificat de bonne vie et mœurs a été refusé en vertu des articles 10 et 12, l'autorité compétente peut lui délivrer une attestation rédigée selon une formule adaptée aux faits qui résultent du dossier. 2 Lorsque cette attestation mentionne des condamnations, les prescriptions concernant le casier judiciaire doivent être respectées. 3 Concernant les adolescents (15 à 18 ans révolus), seules peuvent être mentionnées dans l'attestation les mesures prises et les peines prononcées en raison d'un crime.
+1 Sur demande écrite de celui à qui un certificat de bonne vie et mœurs a été refusé en vertu de l'article 10, l'autorité compétente peut lui délivrer une attestation rédigée selon une formule adaptée aux faits qui résultent du dossier.(11) 2 Lorsque cette attestation mentionne des condamnations, les prescriptions concernant le casier judiciaire doivent être respectées.
 
 ### Art. 15 Autorité compétente <a id="art-15"></a>
 
@@ -174,5 +166,7 @@ Modifications :
 | 6. n.t. : dénomination du département (2/1, 2/3, 6/2) | 28.04.1994 | 25.06.1994 |
 | 7. a. : 16 | 11.06.1999 | 01.01.2000 |
 | 8. n.t. : 17 | 05.10.2001 | 01.03.2002 |
-| 9. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2) | 28.02.2006 | 28.02.2006 |
-| 10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (2) | 28.02.2006 | 28.02.2006 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 11. n.t. : 10/1a phr.1, 11/1, 14/1; a. : 12, 14/3 | 17.11.2006 | 27.01.2007 |
+| 12. n.t. : rectification selon 7C/1, B 2 05 (4/1i) | 20.02.2007 | 20.02.2007 |
