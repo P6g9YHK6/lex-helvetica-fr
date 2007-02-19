@@ -4,13 +4,13 @@ nr: "J 6 30"
 title: "Loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire"
 short: "LASIEP"
 link: "https://www.lexfind.ch/fe/de/tol/31014"
-version_date: "1989-04-01"
+version_date: "2007-02-20"
 type: "Loi"
 in_force_since: "1989-04-01"
 source_format: "pdf"
 ---
 
-# Loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire
+# Loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire (LASIEP)
 
 Tableau historique
 
@@ -42,7 +42,7 @@ Pour bénéficier de la subvention, l'institution doit :
 
 ## Art. 5 Principe <a id="art-5"></a>
 
-1 L'autorité communale prend sa décision après consultation du service de protection de la jeunesse. 2 Le subventionnement est basé sur le principe de l'encouragement aux conditions optima. 3 Le montant de la subvention est fixé par la commune.
+1 L'autorité communale prend sa décision après consultation du service de protection des mineurs (2). 2 Le subventionnement est basé sur le principe de l'encouragement aux conditions optima. 3 Le montant de la subvention est fixé par la commune.
 
 ## Art. 6 Nature du subventionnement <a id="art-6"></a>
 
@@ -63,11 +63,10 @@ La présente loi entre en vigueur le 1 er janvier 1972.
 
 17.12.1971 01.01.1972
 
-## Lconcernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire
+## Lconcernant l’attribution de subventions aux institutions recevant des enfants d’âge
 
-Modification :
+Modifications :
 
 | 1. n.t. : 4/b | 27.01.1989 | 01.04.1989 |
 |---|---|---|
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 2. n.t.: rectification selon 7C/1, B 2 05 (5/1) | 20.02.2007 | 20.02.2007 |

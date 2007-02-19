@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur l'orientation, la formation professionnelle et le travail des jeunes gens"
 short: "LOFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2006-05-30"
+version_date: "2007-02-20"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -46,7 +46,7 @@ La présente loi :
 Pour assurer l'orientation professionnelle, conçue comme une aide continue aux jeunes gens et aux adultes, et pour faciliter la réalisation du choix des études ou d'une profession, l'office collabore notamment avec :
 
 - a) les détenteurs de l'autorité parentale;
-- b) les départements de l'économie et de la santé et de la solidarité et de l'emploi;(19)
+- b) les départements de l'économie et de la santé et de la solidarité et de l'emploi;(27)
 - c) les associations professionnelles et les entreprises;
 - d) les instances intercantonales et fédérales compétentes.(19)
 
@@ -658,7 +658,7 @@ Répondant 1 Par répondant, il faut entendre :
 2 En l'absence d'un répondant au sens de l'alinéa 1, est considéré comme son propre répondant :
 
 - a) l'orphelin de père et de mère;
-- b) l'apprenti dont le service de protection de la jeunesse ou le service du tuteur général apporte la preuve qu'il n'a plus, au sens social et économique, de groupe familial à la suite d'une rupture durable des rapports avec ses parents ou ses répondants.
+- b) l'apprenti dont le service de protection des mineurs (29) ou le service des tutelles d'adultes (29) apporte la preuve qu'il n'a plus, au sens social et économique, de groupe familial à la suite d'une rupture durable des rapports avec ses parents ou ses répondants.
 
 3 Est considéré également comme son propre répondant, l'apprenti, dont les parents ne sont pas domiciliés en Suisse, qui jouit d'un statut de réfugié accordé par l'autorité fédérale compétente et qui a obtenu le droit d'asile dans notre canton. Groupe familial 4 Par groupe familial, il faut entendre :
 
@@ -693,7 +693,7 @@ L'apprenti visé à l'article 97 a droit à l'allocation pour autant :
 
 - a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant défini à l'article 99;
 - b) qu'il poursuive normalement son apprentissage selon la législation fédérale et cantonale en la matière;
-- c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt);(22)
+- c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt);(22)
 - d) que lui-même ou son répondant n'ait pas été taxé d'office.
 
 ###### Art. 101(7) Montant de l'allocation d'apprentissage <a id="art-101"></a>
@@ -758,9 +758,9 @@ L'allocataire ou son répondant légal doit déclarer au service tout fait nouve
 
 1 Celui qui a reçu des allocations d'apprentissage auxquelles il n'avait pas droit peut être obligé de les restituer totalement ou partiellement. 2 La décision appartient au département qui détermine l'étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu ces allocations. 3 Le droit pour l'Etat d'exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution, mais au plus par 5 ans dès le paiement des allocations.
 
-###### Art. 113 Sanctions pénales <a id="art-113"></a>
+###### Art. 113(28) Sanctions pénales <a id="art-113"></a>
 
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir de manière illicite, pour lui-même ou pour autrui, une allocation d'apprentissage indue, est passible d'une amende de 10 000 F au plus et, en outre, dans les cas graves, des arrêts de police pour 3 mois au plus. 2 Les dispositions générales de la loi pénale genevoise, du 20 septembre 1941, sont applicables.
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'apprentissage indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ###### Art. 114 Secret fiscal <a id="art-114"></a>
 
@@ -794,7 +794,7 @@ Le personnel qui administre les allocations d'apprentissage est tenu au secret d
 
 - a) qui peuvent bénéficier de prestations pour le perfectionnement professionnel en vertu d'autres dispositions légales;
 - b) qui suivent un perfectionnement professionnel en Suisse ou à l'étranger alors qu'il existe une formation équivalente à Genève;
-- c) qui sont exemptés des impôts sur le revenu et la fortune en vertu de l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt).(22)
+- c) qui sont exemptés des impôts sur le revenu et la fortune en vertu de l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt).(22)
 
 2 Les exonérations de taxes, les prêts ainsi que les allocations ne sont accordés que si la formation préalable du candidat permet de penser qu'il doit pouvoir tirer profit du perfectionnement envisagé. 3 Seules peuvent bénéficier d'une allocation les personnes qui entreprennent un perfectionnement après l'âge de 25 ans révolus. 4 En outre, les remboursements de taxes ne sont accordés que si le candidat peut présenter un document attestant qu'il a suivi régulièrement le cours ou le stage. 5 Les autres conditions et modalités d'octroi sont fixées par le règlement.
 
@@ -963,8 +963,8 @@ L'office est dirigé par un directeur général ou une directrice générale.
 
 1 Il est institué un conseil central interprofessionnel chargé de donner des avis sur toutes les questions d'orientation, de formation et de perfectionnement professionnels et de formation continue des adultes, ainsi que de protection du travail des jeunes gens.(14) 2 Les compétences du conseil central interprofessionnel s'étendent à l'ensemble des professions, y compris celles relevant de la santé, du travail social, de l'éducation, de la science, des arts et de la culture.(21) 3 Le Conseil central interprofessionnel est composé de 42 membres et d'un nombre égal de suppléants nommés pour 4 ans par le Conseil d'Etat, soit :
 
-- a) 14 représentants des associations professionnelles d'employeurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation, siégeant avec voix délibérative;
-- b) 14 représentants des associations professionnelles de travailleurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation, siégeant avec voix délibérative;
+- a) 14 représentants des associations professionnelles d'employeurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
+- b) 14 représentants des associations professionnelles de travailleurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
 - c) 14 représentants de l'Etat choisis au sein des départements et des établissements de droit public concernés, siégeant avec voix consultative. (21)
 
 #### Art. 136(21) Bureau et secrétariat <a id="art-136"></a>
@@ -1126,13 +1126,13 @@ Sous réserve des cas dans lesquels les dispositions sur l'office cantonal de co
 
 ### Chapitre II Dispositions pénales
 
-#### Art. 155 Infractions aux dispositions du droit fédéral <a id="art-155"></a>
+#### Art. 155(28) Infractions aux dispositions du droit fédéral <a id="art-155"></a>
 
-1 Le Tribunal de police connaît des infractions à la loi fédérale ainsi qu'à son ordonnance d'exécution. 2 Toutefois, le département peut prononcer l'avertissement ou l'amende sous réserve du recours au Tribunal de police.
+1 Le département prononce l'avertissement et l'amende prévus par les articles 62 et 63 de la loi fédérale sur la formation professionnelle, du 13 décembre 2002; il peut déléguer cette compétence à l'un de ses services. 2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
-#### Art. 156 Infractions aux dispositions du droit cantonal <a id="art-156"></a>
+#### Art. 156(28) Infractions aux dispositions du droit cantonal <a id="art-156"></a>
 
-1 Sont passibles de l'avertissement ou de l'amende, les contrevenants aux dispositions des troisième et quatrième parties de la présente loi. 2 Le Tribunal de police connaît de ces contraventions; toutefois, l'office peut prononcer l'avertissement et le département l'amende sous réserve du recours au Tribunal de police.
+1 Les contrevenants aux dispositions des troisième et quatrième parties de la présente loi seront punis de l'avertissement ou de l'amende. 2 Le département prononce l'avertissement et l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 #### Art. 157 Compétence du Tribunal de la jeunesse <a id="art-157"></a>
 
@@ -1162,7 +1162,7 @@ La présente loi entre en vigueur le 1 er septembre 1985.
 
 21.06.1985 01.09.1985
 
-#### Lsur l'orientation, la formation professionnelle et le travail des jeunes gens
+#### Lsur l’orientation, la formation professionnelle et le travail des jeunes gens
 
 Modifications :
 
@@ -1179,7 +1179,7 @@ Modifications :
 | 10. n.t. : indexation des montants: 98/5b, 99/1, 99/1a-c, 99/2a-b, 118/1 | 02.09.1992 | 01.09.1992 |
 | 11. n.t. : 126/2 | 18.09.1992 | 01.01.1993 |
 | 12. n.t. : 42 | 18.12.1992 | 01.09.1992 |
-| 13. n. : 109/2 ne déploie ses effets que jusqu'au 31.08.1997 | 17.12.1993 | 01.09.1993 |
+| 13. n. : 109/2 ne déploie ses effets que jusqu’au 31.08.1997 | 17.12.1993 | 01.09.1993 |
 | 14. n.t. : 135/1 | 12.10.1995 | 09.12.1995 |
 | 15. n.t. : 92/2, 98/4c-d, 98/5b, 99/1 phr. 1, | 26.04.1996 | 01.01.1996 |
 
@@ -1211,4 +1211,8 @@ n.t. : 3, 75/2, 86 phr. 1, 115/1, 135/2-3, 136, 137/1b, 137/1d, 137/f
 | 24. n. : 109/2 | 28.06.2002 | 01.09.2002 |
 | 25. n.t. : 88E/1; a. : 88E/4b | 14.11.2002 | 01.08.2003 |
 | 26. n.t. : 88B/2 | 07.10.2005 | 10.12.2005 |
-| 27. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 27. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
+| 28. n.t. : 113, 155, 156 | 17.11.2006 | 27.01.2007 |
+| 29. n.t. : rectification selon 7C/1, B 2 05 (98/2b) | 20.02.2007 | 20.02.2007 |
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
