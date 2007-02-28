@@ -4,7 +4,7 @@ nr: "651"
 title: "Loi concernant la péréquation financière"
 short: "LPF"
 link: "https://www.lexfind.ch/fe/de/tol/9241"
-version_date: "2007-02-01"
+version_date: "2007-03-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -289,21 +289,29 @@ objectifs :
 
 ### Domaines et clés de répartition
 
-### %
+### Communes %
 
 #### Art. 30 La péréquation financière indirecte régit la répartition des charges <a id="art-30"></a>
 
 entre l’Etat et les communes dans les domaines et selon les clés suivants :
 
-| Domaine | Etat | Communes |
+Domaine Etat %
+
+| 1. | Action sociale | 60 | 40 |
+|---|---|---|---|
+| 1.1 | Service dentaire scolaire<sup>25)</sup> | 50 | 50 |
+| 2. | Assurances sociales | 66,66 (deux tiers) | 33,33 (un tiers) |
+| 3. | Allocations familiales dans |
+|  | l'agriculture après couverture par les contributions de l'agriculture | 100 | 0 |
+| 4. | Santé | 100 | 0 |
+| 5. | Enseignement (dépenses dites |
+
+générales selon les articles 152 et 153 de la loi scolaire[^art_30-1] et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40
+
+| de la loi scolaire)<sup>24)</sup> | 31 | 69 |
 |---|---|---|
-|  | % |  |
-| 1. Action sociale | 60 | 40 |
-| 2. Assurances sociales 66,66 | (deux tiers) 33,33 | (un tiers) |
-| 3. Allocations familiales dans l'agriculture après couverture par les contributions de l'agriculture | 100 | 0 |
-| 4. Santé | 100 | 0 |
-| 5. Enseignement (dépenses dites générales selon les articles 152 et 153 de la loi scolaire[^art_30-1] et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)<sup>24)</sup> | 31 | 69 |
-| 6. Mesures en faveur des demandeurs d'emploi | 50 | 50 |
+| 6. | Mesures en faveur des |
+| demandeurs d'emploi | 50 | 50 |
 
 [^art_30-1]: RSJU 410.11
 
@@ -624,4 +632,6 @@ AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
 Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon 17) RSJU 831.20 18) RSJU 831.30 19) RSJU 837.0 20) RSJU 850.1 21) RSJU 857.1 22) RSJU 917.14 23)<sup>1</sup><sup>er</sup> janvier 2005 24) Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
 
-<sup>1</sup> <sup>er</sup>février 2007
+<sup>1</sup> <sup>er</sup>février 2007 25) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1<sup>er</sup>mars
+
+<sup>2007</sup>
