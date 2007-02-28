@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -13,14 +13,14 @@
 | [J 1 15](J%201%2015%20Loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28LCRCT%29.md) | Loi concernant la Chambre des relations collectives de travail | LCRCT | 2004-05-15 | 2007-01-27 |
 | [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d’application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2006-02-28 |
 | [J 1 20](J%201%2020%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20employ%C3%A9s%20%28LPGFE%29.md) | Loi protégeant les garanties fournies par les employés | LPGFE | 1959-04-01 | 2007-01-27 |
-| [J 1 30.04](J%201%2030.04%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20conditions%20d%27hygi%C3%A8ne%20et%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%28RComHyg%29.md) | Règlement de la commission consultative sur les conditions d'hygiène et de sécurité au travail | RComHyg | 2005-03-03 | 2005-03-03 |
+| [J 1 30.04](J%201%2030.04%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20conditions%20d%27hygi%C3%A8ne%20et%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%28RComHyg%29.md) | Règlement de la commission consultative sur les conditions d'hygiène et de sécurité au travail | RComHyg | 2005-03-03 | 2007-03-01 |
 | [J 1 45](J%201%2045%20Loi%20sur%20les%20jours%20f%C3%A9ri%C3%A9s%20%28LJF%29.md) | Loi sur les jours fériés | LJF | 1991-01-01 | 1991-01-01 |
 | [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20de%20l%E2%80%99%C3%A9conomie%20domestique%20%28CTT-EDom%29.md) | Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique | CTT-EDom | 2005-05-03 | 2006-01-01 |
 | [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2006-01-01 |
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2006-01-01 |
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2006-01-01 |
 | [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2006-01-01 |
-| [J 1 50.19](J%201%2050.19%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%E2%80%99application%20de%20l%E2%80%99accord%20salarial%20genevois%20dans%20le%20secteur%E2%80%A6%20%28ArASHR%29%20%282005%29.md) | Arrêté étendant le champ d’application de l’accord salarial genevois dans le secteur de l’hôtellerie-restauration conclu à Genève le 31 janvier 2006 | ArASHR | 2005-04-01 | 2005-04-01 |
+| [J 1 50.19](J%201%2050.19%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%E2%80%99application%20de%20l%E2%80%99accord%20salarial%20genevois%20dans%20le%20secteur%E2%80%A6%20%28ArASHR%29%20%282005%29.md) | Arrêté étendant le champ d’application de l’accord salarial genevois dans le secteur de l’hôtellerie-restauration conclu à Genève le 31 janvier 2006 | ArASHR | 2005-04-01 | 2007-03-01 |
 | [J 1 50.20](J%201%2050.20%20Accord%20salarial%20genevois%20dans%20le%20secteur%20de%20l%E2%80%99h%C3%B4tellerie-restauration%20%28ASHR%29%20%282005%29.md) | Accord salarial genevois dans le secteur de l’hôtellerie-restauration | ASHR | 2005-01-01 | 2006-11-01 |
 | [J 1 50.23](J%201%2050.23%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20pour%20la%20retraite%E2%80%A6%20%28ArCCRAMB%29.md) | Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004 | ArCCRAMB | 2005-07-01 | 2005-07-01 |
 | [J 1 50.24](J%201%2050.24%20Convention%20collective%20pour%20la%20retraite%20anticip%C3%A9e%20dans%20la%20m%C3%A9tallurgie%20du%20b%C3%A2timent%20%28CCRAMB%29.md) | Convention collective pour la retraite anticipée dans la métallurgie du bâtiment | CCRAMB | 2005-07-01 | 2005-07-01 |
@@ -37,4 +37,5 @@
 | [J 1 50.35](J%201%2050.35%20Convention%20collective%20de%20travail%20pour%20le%20secteur%20du%20nettoyage%20dans%20le%20canton%20de%20Gen%C3%A8ve%202011%20%E2%80%93%E2%80%A6%20%28CCT-SN%29.md) | Convention collective de travail pour le secteur du nettoyage dans le canton de Genève 2011 – 2013 | CCT-SN | 2006-01-01 | 2007-01-01 |
 | [J 1 50.40](J%201%2050.40%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%2C%20selon%20l%27article%201a%20LECCT%2C%20le%20champ%20d%27application%20de%20la%20convention%E2%80%A6%20%28ArCCT-CD%29.md) | Arrêté étendant, selon l'article 1a LECCT, le champ d'application de la convention collective de travail cadre du commerce de détail conclue à Genève le 1er juin 2014 | ArCCT-CD | 2005-08-01 | 2007-01-01 |
 | [J 1 50.41](J%201%2050.41%20Convention%20collective%20de%20travail%20cadre%20du%20commerce%20de%20d%C3%A9tail%20%28CCT-CD%29.md) | Convention collective de travail cadre du commerce de détail | CCT-CD | 2005-08-01 | 2007-01-01 |
+| [J 1 50.45](J%201%2050.45%20Arr%C3%AAt%C3%A9%20%C3%A0%20fin%20d%E2%80%99extension%20du%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20pour%E2%80%A6%20%28ArCCT-IG%29.md) | Arrêté à fin d’extension du champ d’application de la convention collective de travail pour les travailleurs de l’industrie des garages conclue à Genève le 10 avril 2014 | ArCCT-IG | 2007-03-01 | 2007-03-01 |
 | [J 1 50.46](J%201%2050.46%20Convention%20collective%20de%20travail%20pour%20les%20travailleurs%20de%20l%E2%80%99industrie%20des%20garages%20du%20canton%E2%80%A6%20%28CCT-IG%29.md) | Convention collective de travail pour les travailleurs de l’industrie des garages du canton de Genève | CCT-IG | 2006-01-01 | 2006-01-01 |
