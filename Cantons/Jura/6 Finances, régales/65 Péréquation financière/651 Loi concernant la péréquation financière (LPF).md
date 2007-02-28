@@ -4,7 +4,7 @@ nr: "651"
 title: "Loi concernant la péréquation financière"
 short: "LPF"
 link: "https://www.lexfind.ch/fe/de/tol/9241"
-version_date: "2007-02-01"
+version_date: "2007-03-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -289,7 +289,7 @@ objectifs :
 
 ### Domaines et clés de répartition
 
-### % 40
+### Communes % 40 50
 
 ### 0 0
 
@@ -301,21 +301,24 @@ objectifs :
 
 entre l’Etat et les communes dans les domaines et selon les clés suivants :
 
-| Domaine | Etat | Communes |
+Domaine Etat %
+
+| 1. | Action sociale | 60 |
 |---|---|---|
 
-%
+Service dentaire scolaire<sup>25)</sup> 1.1 50
 
-1\. Action sociale 60
+| 2. | Assurances sociales | 66,66 (deux tiers) | 33,33 (un tiers) |
+|---|---|---|---|
+| 3. | Allocations familiales dans |
 
-| 2. Assurances sociales | 66,66 (deux tiers) | 33,33 (un tiers) |
+l'agriculture après couverture par les contributions de l'agriculture 100
+
+| 4. | Santé | 100 |
 |---|---|---|
+| 5. | Enseignement (dépenses dites |
 
-<sup>3.</sup> Allocations familiales dans l'agriculture après couverture par les contributions de l'agriculture 100
-
-4\. Santé 100
-
-5\. Enseignement (dépenses dites générales selon les articles 152 et 153 de la loi scolaire[^art_30-1] et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)<sup>24)</sup> 31
+générales selon les articles 152 et 153 de la loi scolaire[^art_30-1] et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)<sup>24)</sup> 31
 
 6\. Mesures en faveur des demandeurs d'emploi 50
 
@@ -638,4 +641,6 @@ AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
 Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon 17)<sup>RSJU 831.20</sup> 18)<sup>RSJU 831.30</sup> 19)<sup>RSJU 837.0</sup> 20)<sup>RSJU 850.1</sup> 21)<sup>RSJU 857.1</sup> 22)<sup>RSJU 917.14</sup> 23)<sup>1</sup><sup>er</sup><sup>janvier 2005</sup> 24) <sup>Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le</sup>
 
-<sup>1</sup> <sup>er</sup><sup>février 2007</sup>
+<sup>1</sup> <sup>er</sup><sup>février 2007</sup> 25) <sup>Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1</sup><sup>er</sup><sup>mars</sup>
+
+<sup>2007</sup>
