@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [428.84](428.84%20Ecole%20du%20personnel%20soignant.md) | Ecole du personnel soignant |  | 2006-05-11 | 2006-05-11 |
 | [428.9](428.9%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20travail%20social.md) | Loi sur la Haute Ecole fribourgeoise de travail social |  | 2006-01-01 | 2006-01-01 |
 | [428.92](428.92%20Ordonnance%20concernant%20la%20finance%20d%E2%80%99inscription%20et%20les%20taxes%20de%20cours%20pour%20la%20formation%20initiale%E2%80%A6.md) | Ordonnance concernant la finance d’inscription et les taxes de cours pour la formation initiale à la Haute Ecole fribourgeoise de travail social |  | 2006-10-01 | 2006-10-01 |
+| [428.93](428.93%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20recherche%20appliqu%C3%A9e%20et%20de%20d%C3%A9veloppement%E2%80%A6.md) | Règlement fixant les conditions d'utilisation du Fonds de recherche appliquée et de développement de la Haute Ecole fribourgeoise de travail social |  | 2007-03-01 | 2007-03-01 |
