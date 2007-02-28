@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
+![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
 
 ## Domaines
 
@@ -75,3 +75,4 @@
 | [439.35-1](439.35-1%20Convention%20relative%20%C3%A0%20la%20mobilit%C3%A9%20des%20%C3%A9l%C3%A8ves%20des%20r%C3%A9gions%20du%20Pays-d%E2%80%99Enhaut%20et%20du%20Saanenland.md) | Convention relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland |  | 2004-08-01 | 2004-08-01 |
 | [439.36-1](439.36-1%20Convention%20relative%20%C3%A0%20la%20Facult%C3%A9%20Vetsuisse%20des%20Universit%C3%A9s%20de%20Berne%20et%20de%20Zurich.md) | Convention relative à la Faculté Vetsuisse des Universités de Berne et de Zurich |  | 2006-09-01 | 2006-09-01 |
 | [439.51-1](439.51-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20instituant%E2%80%A6%20%28CIFPAEF%29.md) | Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
+| [439.52-1](439.52-1%20Contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%20de%20Berne%20concernant%20le%20Centre%20MITIC%E2%80%A6.md) | Contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
