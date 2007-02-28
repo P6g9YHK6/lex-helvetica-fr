@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/fr"
+version_date: "2007-03-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 18 avril 2006)
+du 18 décembre 1987 (Etat le 20 février 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1761,7 +1761,7 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 <sup>1</sup> Une décision de faillite étrangère rendue dans l’Etat du domicile du débiteur est reconnue en Suisse à la réquisition de l’administration de la faillite ou d’un créancier:
 
 - a. si la décision est exécutoire dans l’Etat où elle a été rendue;
-- b. s’il n’y a pas de motif de refus au sens de l’art. 27, et
+- b. s’il n’y a pas de motif de refus au sens de l’art. 27; et
 - c. si la réciprocité est accordée dans l’Etat où la décision a été rendue.
 
 <sup>2</sup> Si le débiteur a une succursale en Suisse, la procédure prévue à l’art. 50, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_166-1] est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la présente loi est définitif.
@@ -1967,9 +1967,13 @@ Si l’aide de l’autorité judiciaire est nécessaire dans d’autres cas, on 
 
 <sup>1</sup> Le tribunal arbitral statue sur sa propre compétence.
 
+<sup>1bis</sup> Il statue sur sa compétence sans égard à une action ayant le même objet déjà pendante entre les mêmes parties devant un autre tribunal étatique ou arbitral, sauf si des motifs sérieux commandent de suspendre la procédure.[^art_186-1]
+
 <sup>2</sup> L’exception d’incompétence doit être soulevée préalablement à toute défense sur le fond.
 
 <sup>3</sup> En général, le tribunal arbitral statue sur sa compétence par une décision incidente.
+
+[^art_186-1]: Introduit par le ch. I de la LF du 6 oct. 2006 (Arbitrage. Compétence), en vigueur depuis le 1er mars 2007 (RO 2007 387 388; FF 2006 4469 4481).
 
 ### VIII. Décision au fond
 
