@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
+![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
 
 ## Domaines
 
@@ -61,6 +61,7 @@
 | [439.37](439.37%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28HETSR%29.md) | Arrêté du Grand Conseil concernant l’adhésion à la Convention intercantonale relative à la Haute Ecole de Théâtre de Suisse Romande (HETSR) |  | 2006-09-01 | 2006-09-01 |
 | [439.50](439.50%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%E2%80%99Accord%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%E2%80%A6%20%28CCIJ%29.md) | Arrêté du Conseil-exécutif concernant l’Accord entre le canton de Berne et la République et Canton du Jura instituant la Commission culturelle interjurassienne (CCIJ) |  | 2005-12-14 | 2005-12-14 |
 | [439.51](439.51%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20entre%20le%20canton%20de%20Berne%E2%80%A6%20%28CIFPAEF%29.md) | Arrêté du Conseil-exécutif concernant l’adhésion à la Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
+| [439.52](439.52%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20le%20contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant le contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
 | [439.53](439.53%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27introduction%E2%80%A6%20%28ADEL%29.md) | Arrêté du Grand Conseil concernant l'adhésion à l'accord intercantonal sur l'introduction de l'enseignement du français à partir de la 3e et de l'anglais à partir de la 5e année scolaire ainsi que le développement commun de l'enseignement des langues étrangères (ADEL) |  | 2006-08-01 | 2006-08-01 |
 | [439.12-1](439.12-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20l%27Ecole%20secondaire%E2%80%A6.md) | Convention entre le canton de Berne et la République et Canton du Jura concernant l'Ecole secondaire de La Courtine sise à Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
