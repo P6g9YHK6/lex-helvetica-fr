@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -39,6 +39,7 @@
 | [416.644](416.644%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%E2%80%A6%20%28DAHES%29.md) | Décret portant adhésion du canton de Neuchâtel à l'accord intercantonal sur les hautes écoles spécialisées | DAHES | 2000-06-19 | 2000-06-19 |
 | [416.65](416.65%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%E2%80%A6%20%28HES-S2%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande (HES-S2) |  | 2001-11-28 | 2001-11-28 |
 | [416.650](416.650%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20intercantonale%20amend%C3%A9e%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-S2%29.md) | Arrêté approuvant la convention intercantonale amendée créant la Haute école spécialisée santé-social de Suisse romande (HES-S2) |  | 2001-08-15 | 2001-08-15 |
+| [416.651.0](416.651.0%20R%C3%A8glement%20intercantonal%20des%20compl%C3%A9ments%20de%20formation%20requis%20en%20vue%20de%20l%27admission%20dans%20les%20fili%C3%A8res%E2%80%A6.md) | Règlement intercantonal des compléments de formation requis en vue de l'admission dans les filières des domaines de la santé et du social HES-SO |  | 2007-03-15 | 2007-03-15 |
 | [416.66](416.66%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28HETSR%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention intercantonale relative à la création de la Haute école de théâtre de Suisse romande (HETSR) |  | 2003-09-01 | 2003-09-01 |
 | [416.660](416.660%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Haute%20%C3%A9cole%20de%20th%C3%A9%C3%A2tre%20de%20Suisse%20romande%20%28HETSR%29.md) | Convention intercantonale relative à la Haute école de théâtre de Suisse romande (HETSR) |  | 2003-09-01 | 2003-09-01 |
 | [416.67](416.67%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20la%20convention%20visant%20%C3%A0%20la%20cr%C3%A9ation%20de%20la%20Haute%E2%80%A6%20%28HEN%29.md) | Décret portant adhésion du canton de Neuchâtel à la convention visant à la création de la Haute école ARC Neuchâtel-Berne-Jura et portant abrogation des dispositions légales relatives à la Haute école neuchâteloise (HEN) |  | 2004-08-01 | 2007-01-01 |
