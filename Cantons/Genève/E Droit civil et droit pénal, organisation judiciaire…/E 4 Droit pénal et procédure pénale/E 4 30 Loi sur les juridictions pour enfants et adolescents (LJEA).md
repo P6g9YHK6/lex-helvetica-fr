@@ -4,13 +4,13 @@ nr: "E 4 30"
 title: "Loi sur les juridictions pour enfants et adolescents"
 short: "LJEA"
 link: "https://www.lexfind.ch/fe/de/tol/31268"
-version_date: "2007-02-20"
+version_date: "2007-03-27"
 type: "Loi"
 in_force_since: "2001-02-10"
 source_format: "pdf"
 ---
 
-# Loi sur les juridictions pour enfants et adolescents
+# Loi sur les juridictions pour enfants et adolescents (LJEA)
 
 Tableau historique
 
