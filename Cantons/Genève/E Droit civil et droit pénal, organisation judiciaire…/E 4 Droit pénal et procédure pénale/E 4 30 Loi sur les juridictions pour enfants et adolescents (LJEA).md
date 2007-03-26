@@ -4,13 +4,13 @@ nr: "E 4 30"
 title: "Loi sur les juridictions pour enfants et adolescents"
 short: "LJEA"
 link: "https://www.lexfind.ch/fe/de/tol/31268"
-version_date: "2007-02-20"
+version_date: "2007-03-27"
 type: "Loi"
 in_force_since: "2001-02-10"
 source_format: "pdf"
 ---
 
-# Loi sur les juridictions pour enfants et adolescents
+# Loi sur les juridictions pour enfants et adolescents (LJEA)
 
 Tableau historique
 
@@ -325,5 +325,3 @@ n.t. : 1/2 phr. 1, 6/2, 11, chap. II du titre II, section 1 du chap. II du titre
 
 | 7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 38/2, 42/1, 43/1) | 20.02.2007 | 20.02.2007 |
 |---|---|---|
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
