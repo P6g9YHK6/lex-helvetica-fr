@@ -3,8 +3,8 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20060701/fr"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20070401/fr"
+version_date: "2007-04-01"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 20 juin 2006)
+du 19 décembre 1986 (Etat le 1er avril 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -57,13 +57,15 @@ Agit de façon déloyale celui qui, notamment:
 - k. [^art_3m-2] omet, dans des annonces publiques en matière de crédit à la consommation, de désigner nettement sa raison de commerce, ou de donner des indications claires sur le montant net du crédit, le coût total du crédit et le taux annuel effectif global;
 - l. [^art_3m-3] omet, dans des annonces publiques en matière de crédit à la consommation portant sur des marchandises ou des services, de désigner nettement sa raison de commerce, ou de donner des indications claires sur le prix de vente au comptant, le prix de vente résultant du contrat de crédit et le taux annuel effectif global;
 - m. [^art_3m-4] offre ou conclut, dans le cadre d’une activité professionnelle, un contrat de crédit à la consommation ou une vente avec paiements préalables en utilisant des formules de contrat qui contiennent des indications incomplètes ou inexactes sur l’objet du contrat, le prix, les conditions de paiement, la durée du contrat, le droit de révocation ou de dénonciation du client ou sur le droit qu’a celui-ci de payer le solde par anticipation;
-- n. [^art_3m-5] omet dans des annonces publiques en matière de crédit à la consommation (let. k) ou en matière de crédit à la consommation portant sur des marchandises ou des services (let. l) de signaler que l’octroi d’un crédit est interdit s’il occasionne le surendettement du consommateur.
+- n. [^art_3m-5] omet dans des annonces publiques en matière de crédit à la consommation (let. k) ou en matière de crédit à la consommation portant sur des marchandises ou des services (let. l) de signaler que l’octroi d’un crédit est interdit s’il occasionne le surendettement du consommateur;
+- o. [^art_3m-6] envoie ou fait envoyer, par voie de télécommunication, de la publicité de masse n’ayant aucun lien direct avec une information demandée et omet de requérir préalablement le consentement des clients, de mentionner correctement l’émetteur ou de les informer de leur droit à s’y opposer gratuitement et facilement; celui qui a obtenu les coordonnées de ses clients lors de la vente de marchandises, d’œuvres ou de prestations et leur a indiqué qu’ils pouvaient s’opposer à l’envoi de publicité de masse par voie de télécommunication n’agit pas de façon déloyale s’il leur adresse une telle publicité sans leur consentement, pour autant que cette publicité concerne des marchandises, œuvres et prestations propres analogues.
 
 [^art_3m-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er nov. 1995 (RO 1995 4086 4087; FF 1994 III 449).
 [^art_3m-2]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 [^art_3m-3]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 [^art_3m-4]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 [^art_3m-5]: Introduite par le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+[^art_3m-6]: Introduite par le ch. 1 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007 (RO 2007 921 940; FF 2003 7245).
 
 #### Art. 4 Incitation à violer ou à résilier un contrat <a id="art-4"></a>
 
@@ -232,7 +234,9 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 
 ### Section 2 Liquidations et opérations analogues
 
-## Chapitre 4 Dispositions pénales
+## Chapitre 4 Dispositions pénales[^chapitre_4dispositions_pénales-1]
+
+[^chapitre_4dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 
 ### Art. 21 et 22[^art_21-1] <a id="art-21"></a>
 
