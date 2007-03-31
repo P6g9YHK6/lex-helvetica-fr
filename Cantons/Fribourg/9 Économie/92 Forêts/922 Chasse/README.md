@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [922.1](922.1%20Loi%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%20biotopes%20%28LCha%29.md) | Loi sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | LCha | 1997-07-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.11](922.11%20R%C3%A8glement%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%E2%80%A6%20%28RCha%29.md) | Règlement sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | RCha | 2000-08-01 | 2006-07-01 ([FR 2006_042](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1453/pdf_file)) |
 | [922.112](922.112%20Ordonnance%20DIAF%20concernant%20les%20limites%20des%20secteurs%20de%20faune.md) | Ordonnance DIAF concernant les limites des secteurs de faune |  | 2004-01-01 | 2004-01-01 ([FR 2004_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2389/pdf_file)) |
+| [922.113](922.113%20Ordonnance%20concernant%20la%20pr%C3%A9vention%20et%20l%27indemnisation%20des%20dommages%20caus%C3%A9s%20par%20les%20sangliers.md) | Ordonnance concernant la prévention et l'indemnisation des dommages causés par les sangliers |  | 2007-04-01 | 2007-04-01 |
 | [922.12](922.12%20R%C3%A8glement%20concernant%20l%E2%80%99examen%20d%E2%80%99aptitude%20pour%20chasseurs.md) | Règlement concernant l’examen d’aptitude pour chasseurs |  | 1999-05-10 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.121](922.121%20Ordonnance%20concernant%20les%20%C3%A9preuves%20et%20les%20conditions%20de%20r%C3%A9ussite%20de%20l%E2%80%99examen%20d%E2%80%99aptitude%20pour%E2%80%A6.md) | Ordonnance concernant les épreuves et les conditions de réussite de l’examen d’aptitude pour chasseurs |  | 1999-06-01 | 2006-05-01 ([FR 2006_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1405/pdf_file)) |
 | [922.14](922.14%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20de%20la%20chasse%20%28RExCha%29%20%282000%29.md) | Règlement sur l’exercice de la chasse | RExCha | 2000-08-01 | 2006-07-01 ([FR 2006_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1457/pdf_file)) |
