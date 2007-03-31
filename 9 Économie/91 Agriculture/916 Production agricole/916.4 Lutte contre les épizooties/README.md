@@ -2,14 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2007-01-01 ([RO 2005 5647](https://fedlex.data.admin.ch/eli/oc/2005/774)) |
+| [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2007-04-01 ([RO 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
+| [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6.md) | Ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public |  | 2007-04-01 | 2007-04-01 ([RO 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20classique%20dans%20la%20population%E2%80%A6.md) | Ordonnance du 29 septembre 2006 visant à prévenir l'introduction de la peste aviaire classique dans la population de volaille domestique |  | 2006-10-15 | 2006-10-15 ([RO 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
 | [916.404](916.404%20Ordonnance%20concernant%20la%20banque%20de%20donn%C3%A9es%20sur%20le%20trafic%20des%20animaux%20%28Ordonnance%20sur%20la%20BDTA%29.md) | Ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic des animaux (Ordonnance sur la BDTA) |  | 2006-01-01 | 2006-01-01 ([RO 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
 | [916.404.2](916.404.2%20Ordonnance%20relative%20aux%20%C3%A9moluments%20li%C3%A9s%20au%20trafic%20des%20animaux%20%28OEmol-TA%29.md) | Ordonnance du 16 juin 2006 relative aux émoluments liés au trafic des animaux (OEmol-TA) | OEmol-TA | 2006-08-01 | 2006-08-01 ([RO 2006 2705](https://fedlex.data.admin.ch/eli/oc/2006/417)) |
@@ -19,4 +20,4 @@
 | [916.443.11](916.443.11%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20et%20de%20produits%E2%80%A6%20%28OITE%29.md) | Ordonnance du 20 avril 1988 concernant l'importation, le transit et l'exportation d'animaux et de produits d'animaux (OITE) | OITE | 1988-06-01 | 2007-01-01 ([RO 2006 3951](https://fedlex.data.admin.ch/eli/oc/2006/595)) |
 | [916.443.40](916.443.40%20Ordonnance%20de%20l%27OVF%20%281-06%29%20instituant%20des%20mesures%20temporaires%20%C3%A0%20la%20fronti%C3%A8re%20pour%20lutter%20contre%E2%80%A6.md) | Ordonnance de l'OVF (1/06) du 16 mars 2006 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique |  | 2006-04-04 | 2007-03-06 ([RO 2007 583](https://fedlex.data.admin.ch/eli/oc/2007/114)) |
 | [916.443.41](916.443.41%20Ordonnance%20de%20l%27OVF%20%282-06%29%20instituant%20des%20mesures%20temporaires%20applicables%20%C3%A0%20l%27importation%E2%80%A6.md) | Ordonnance de l'OVF (2/06) du 16 mars 2006 instituant des mesures temporaires applicables à l'importation et au transit de volailles de rente et de produits issus de ces volailles en provenance de France et des Pays-Bas |  | 2006-04-04 | 2006-04-04 ([RO 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
-| [916.472](916.472%20Ordonnance%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20l%27Office%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27OSAV%29.md) | Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV) |  | 1986-01-01 | 2007-01-01 ([RO 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
+| [916.472](916.472%20Ordonnance%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20l%27Office%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27OSAV%29.md) | Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV) |  | 1986-01-01 | 2007-04-01 ([RO 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
