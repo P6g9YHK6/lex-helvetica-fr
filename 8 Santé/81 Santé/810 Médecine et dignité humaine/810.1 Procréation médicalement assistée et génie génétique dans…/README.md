@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [810.12](810.12%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27analyse%20g%C3%A9n%C3%A9tique%20humaine%20%28LAGH%29%20%282004%29.md) | Loi fédérale du 8 octobre 2004 sur l'analyse génétique humaine (LAGH) | LAGH | 2007-04-01 | 2007-04-01 ([RO 2007 635](https://fedlex.data.admin.ch/eli/oc/2007/131)) |
 | [810.122.1](810.122.1%20Ordonnance%20sur%20l%27analyse%20g%C3%A9n%C3%A9tique%20humaine%20%28OAGH%29%20%282007%29.md) | Ordonnance du 14 février 2007 sur l'analyse génétique humaine (OAGH) | OAGH | 2007-04-01 | 2007-04-01 ([RO 2007 651](https://fedlex.data.admin.ch/eli/oc/2007/132)) |
 | [810.122.122](810.122.122%20Ordonnance%20du%20DFI%20sur%20l%27analyse%20g%C3%A9n%C3%A9tique%20humaine%20%28OAGH-DFI%29.md) | Ordonnance du DFI du 14 février 2007 sur l'analyse génétique humaine (OAGH-DFI) | OAGH-DFI | 2007-04-01 | 2007-04-01 ([RO 2007 665](https://fedlex.data.admin.ch/eli/oc/2007/133)) |
+| [810.122.2](810.122.2%20Ordonnance%20sur%20l%27%C3%A9tablissement%20de%20profils%20d%27ADN%20en%20mati%C3%A8re%20civile%20et%20administrative%20%28OACA%29.md) | Ordonnance du 14 février 2007 sur l'établissement de profils d'ADN en matière civile et administrative (OACA) | OACA | 2007-04-01 | 2007-04-01 ([RO 2007 669](https://fedlex.data.admin.ch/eli/oc/2007/134)) |
