@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [942.20](942.20%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20la%20surveillance%20des%20prix%20%28LSPr%29.md) | Loi fédérale du 20 décembre 1985 concernant la surveillance des prix (LSPr) | LSPr | 1986-07-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [942.211](942.211%20Ordonnance%20sur%20l%27indication%20des%20prix%20%28OIP%29.md) | Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP) | OIP | 1979-01-01 | 2005-06-01 ([RO 2004 827](https://fedlex.data.admin.ch/eli/oc/2004/94)) |
+| [942.211](942.211%20Ordonnance%20sur%20l%27indication%20des%20prix%20%28OIP%29.md) | Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP) | OIP | 1979-01-01 | 2007-04-01 ([RO 2007 945](https://fedlex.data.admin.ch/eli/oc/2007/166)) |
