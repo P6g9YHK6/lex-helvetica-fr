@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.812.101.945.4](0.812.101.945.4%20Accord%20avec%20l%27Italie%20concernant%20le%20commerce%20des%20produits%20m%C3%A9dicinaux%20%281936%29.md) | Accord du 20 juin 1936 entre la Suisse et l'Italie concernant le commerce des produits médicinaux |  | 1939-05-01 | 1939-05-01 ([RO 55 540](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20%C3%89change%20de%20notes%20avec%20le%20Liechtenstein%20concernant%20la%20validit%C3%A9%20de%20la%20l%C3%A9gislation%20suisse%E2%80%A6%20%282001%29.md) | Échange de notes du 11 décembre 2001 entre la Suisse et le Liechtenstein concernant la validité de la législation suisse sur les produits thérapeutiques au Liechtenstein |  | 2002-01-01 | 2006-06-01 ([RO 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
 | [0.812.101.951.41](0.812.101.951.41%20Accord%20compl%C3%A9mentaire%20%C3%A0%20l%27%C3%A9change%20de%20notes%20concernant%20la%20validit%C3%A9%20de%20la%20l%C3%A9gislation%20suisse%E2%80%A6%20%282006%29.md) | Accord complémentaire du 23 mai 2006 à l'échange de notes du 11 décembre 2001 concernant la validité de la législation suisse sur les produits thérapeutiques au Liechtenstein, relatif à l'autorisation de mise sur le marché des médicaments contenant de nouvelles substances actives |  | 2006-06-01 | 2006-06-01 ([RO 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
+| [0.812.121](0.812.121%20Convention%20unique%20sur%20les%20stup%C3%A9fiants%20de%201961%20telle%20que%20modifi%C3%A9e%20par%20le%20Protocole%E2%80%A6%20%28avec%20tableaux%29.md) | Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961 (avec tableaux) |  | 1996-05-22 | 2007-04-17 ([RO 2007 3763](https://fedlex.data.admin.ch/eli/oc/2007/485)) |
 | [0.812.121.0](0.812.121.0%20Convention%20unique%20sur%20les%20stup%C3%A9fiants%20de%201961%2C%20conclue%20le%2030%20mars%201961%20%281961%29.md) | Convention unique sur les stupéfiants de 1961, conclue le 30 mars 1961 |  | 1970-02-22 | 2004-03-15 ([RO 2004 3407](https://fedlex.data.admin.ch/eli/oc/2004/442)) |
 | [0.812.121.01](0.812.121.01%20Protocole%20portant%20amendement%20de%20la%20Convention%20unique%20sur%20les%20stup%C3%A9fiants%20de%201961%20%281972%29.md) | Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961 |  | 1996-05-22 | 2004-04-15 ([RO 2004 3413](https://fedlex.data.admin.ch/eli/oc/2004/443)) |
 | [0.812.121.03](0.812.121.03%20Convention%20des%20Nations%20Unies%20contre%20le%20trafic%20illicite%20de%20stup%C3%A9fiants%20et%20de%20substances%E2%80%A6%20%281988%29.md) | Convention du 20 décembre 1988 des Nations Unies contre le trafic illicite de stupéfiants et de substances psychotropes (avec annexe) |  | 2005-12-13 | 2005-12-13 ([RO 2006 531](https://fedlex.data.admin.ch/eli/oc/2006/76)) |
