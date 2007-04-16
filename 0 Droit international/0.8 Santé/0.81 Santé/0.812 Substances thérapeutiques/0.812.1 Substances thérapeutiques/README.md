@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [0.812.121](0.812.121%20Convention%20unique%20sur%20les%20stup%C3%A9fiants%20de%201961%20telle%20que%20modifi%C3%A9e%20par%20le%20Protocole%E2%80%A6%20%28avec%20tableaux%29.md) | Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961 (avec tableaux) |  | 1996-05-22 | 2007-04-17 ([RO 2007 3763](https://fedlex.data.admin.ch/eli/oc/2007/485)) |
 | [0.812.121.0](0.812.121.0%20Convention%20unique%20sur%20les%20stup%C3%A9fiants%20de%201961%2C%20conclue%20le%2030%20mars%201961%20%281961%29.md) | Convention unique sur les stupéfiants de 1961, conclue le 30 mars 1961 |  | 1970-02-22 | 2004-03-15 ([RO 2004 3407](https://fedlex.data.admin.ch/eli/oc/2004/442)) |
 | [0.812.121.01](0.812.121.01%20Protocole%20portant%20amendement%20de%20la%20Convention%20unique%20sur%20les%20stup%C3%A9fiants%20de%201961%20%281972%29.md) | Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961 |  | 1996-05-22 | 2004-04-15 ([RO 2004 3413](https://fedlex.data.admin.ch/eli/oc/2004/443)) |
+| [0.812.121.02](0.812.121.02%20Convention%20sur%20les%20substances%20psychotropes%20%28avec%20appendice%29.md) | Convention du 21 février 1971 sur les substances psychotropes (avec appendice) |  | 1996-07-21 | 2007-04-17 ([RO 2007 3765](https://fedlex.data.admin.ch/eli/oc/2007/486)) |
 | [0.812.121.03](0.812.121.03%20Convention%20des%20Nations%20Unies%20contre%20le%20trafic%20illicite%20de%20stup%C3%A9fiants%20et%20de%20substances%E2%80%A6%20%281988%29.md) | Convention du 20 décembre 1988 des Nations Unies contre le trafic illicite de stupéfiants et de substances psychotropes (avec annexe) |  | 2005-12-13 | 2005-12-13 ([RO 2006 531](https://fedlex.data.admin.ch/eli/oc/2006/76)) |
 | [0.812.121.1](0.812.121.1%20Protocole%20mettant%20fin%20aux%20arrangements%20de%20Bruxelles%20pour%20l%27unification%20de%20la%20formule%E2%80%A6%20%281952%29.md) | Protocole du 20 mai 1952 mettant fin aux arrangements de Bruxelles pour l'unification de la formule des médicaments héroïques |  | 1953-03-10 | 1953-03-10 ([RO 1953 481](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Convention%20internationale%20de%20l%27opium%20%28avec%20protocole%29.md) | Convention internationale de l'opium du 23 janvier 1912 (avec protocole) |  | 1925-01-15 | 1971-09-01 ([RO 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
