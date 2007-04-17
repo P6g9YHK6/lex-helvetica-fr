@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
+![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
 
 ## Domaines
 
@@ -25,7 +25,8 @@
 | [821.135](821.135%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation%20dans%20un%20h%C3%B4pital%20de%20transition.md) | Arrêté approuvant la convention neuchâteloise d'hospitalisation dans un hôpital de transition |  | 2003-07-07 | 2003-07-07 |
 | [821.135.01](821.135.01%20Arr%C3%AAt%C3%A9%20approuvant%20l%E2%80%99annexe%201%20%28tarifs%29%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%E2%80%99hospitalisation%20dans%20un%E2%80%A6.md) | Arrêté approuvant l’annexe 1 (tarifs) à la convention neuchâteloise d’hospitalisation dans un hôpital de transition |  | 2004-06-28 | 2006-11-29 |
 | [821.135.02](821.135.02%20Arr%C3%AAt%C3%A9%20approuvant%20l%E2%80%99avenant%201%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%E2%80%99hospitalisation%20dans%20un%20h%C3%B4pital%E2%80%A6.md) | Arrêté approuvant l’avenant 1 à la convention neuchâteloise d’hospitalisation dans un hôpital de transition |  | 2006-11-29 | 2006-11-29 |
-| [821.136](821.136%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation%20pour%20soins%20somatiques%20aigus%202007%E2%80%A6.md) | Arrêté approuvant la convention neuchâteloise d'hospitalisation pour soins somatiques aigus 2007 et ses annexes 2 à 10 |  | 2004-06-28 | 2006-11-22 |
+| [821.136](821.136%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation%20pour%20soins%20somatiques%20aigus%202007%E2%80%A6.md) | Arrêté approuvant la convention neuchâteloise d'hospitalisation pour soins somatiques aigus 2007 et ses annexes 2 à 10 |  | 2004-06-28 | 2007-04-18 |
+| [821.136.01](821.136.01%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%28tarif%202007-2009%29%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation%20pour%E2%80%A6.md) | Arrêté approuvant l'annexe 1 (tarif 2007-2009) à la convention neuchâteloise d'hospitalisation pour soins somatiques aigus |  | 2007-04-18 | 2007-04-18 |
 | [821.136.02](821.136.02%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20d%C3%A9terminant%20le%20forfait%20finan%C3%A7ant%20les%20s%C3%A9jours%20en%20attente%20de%20placement.md) | Arrêté approuvant la convention déterminant le forfait finançant les séjours en attente de placement |  | 2006-11-29 | 2006-11-29 |
 | [821.137](821.137%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation%20en%20soins%20psychiatriques.md) | Arrêté approuvant la convention neuchâteloise d'hospitalisation en soins psychiatriques |  | 2003-07-07 | 2003-07-07 |
 | [821.137.01](821.137.01%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%28tarifs%29%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation%20en%20soins%E2%80%A6.md) | Arrêté approuvant l'annexe 1 (tarifs) à la convention neuchâteloise d'hospitalisation en soins psychiatriques |  | 2004-06-28 | 2004-06-28 |
@@ -33,3 +34,5 @@
 | [821.138.10](821.138.10%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20pour%20les%20traitements%20param%C3%A9dicaux%20ambulatoires%E2%80%A6.md) | Arrêté approuvant la convention neuchâteloise pour les traitements paramédicaux ambulatoires pratiqués en milieu hospitalier |  | 2003-07-07 | 2003-07-07 |
 | [821.139](821.139%20Arr%C3%AAt%C3%A9%20approuvant%20le%20contrat%20sur%20la%20valeur%20du%20point%20des%20prestations%20non%20m%C3%A9dicales%20de%20conseils%E2%80%A6.md) | Arrêté approuvant le contrat sur la valeur du point des prestations non médicales de conseils et de soins en milieu hospitalier ainsi que la convention tarifaire sur la rémunération des prestations non médicales de conseils et de soins en milieu hospitalier |  | 2004-10-27 | 2004-10-27 |
 | [821.140](821.140%20Arr%C3%AAt%C3%A9%20approuvant%20le%20contrat-cadre%20relatif%20%C3%A0%20l%27application%20de%20la%20m%C3%A9thode%20PLAISIR.md) | Arrêté approuvant le contrat-cadre relatif à l'application de la méthode PLAISIR |  | 1999-02-01 | 1999-02-01 |
+| [821.141](821.141%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20pour%20la%20r%C3%A9adaptation.md) | Arrêté approuvant la convention pour la réadaptation |  | 2007-04-18 | 2007-04-18 |
+| [821.141.01](821.141.01%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%C3%A0%20la%20convention%20pour%20la%20r%C3%A9adaptation.md) | Arrêté approuvant l'annexe 1 à la convention pour la réadaptation |  | 2007-04-18 | 2007-04-18 |
