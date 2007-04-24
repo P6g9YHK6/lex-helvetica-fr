@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [812.11](812.11%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à la convention intercantonale du 3 juin 1971 sur le contrôle des médicaments |  | 1979-01-01 | 2007-01-01 |
 | [812.111](812.111%20D%C3%A9cret%20sur%20la%20fabrication%20et%20le%20commerce%20de%20gros%20des%20m%C3%A9dicaments.md) | Décret sur la fabrication et le commerce de gros des médicaments |  | 1979-01-01 | 1979-01-01 |
 | [812.21](812.21%20Loi%20sur%20la%20vente%20des%20m%C3%A9dicaments.md) | Loi sur la vente des médicaments |  | 1993-07-01 | 1993-07-01 |
 | [812.41](812.41%20Ordonnance%20sur%20les%20pharmacies%2C%20les%20produits%20th%C3%A9rapeutiques%20et%20les%20stup%C3%A9fiants.md) | Ordonnance sur les pharmacies, les produits thérapeutiques et les stupéfiants |  | 2000-01-01 | 2007-01-01 |
