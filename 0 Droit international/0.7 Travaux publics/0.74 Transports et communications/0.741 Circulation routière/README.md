@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 88](https://img.shields.io/badge/Actes-88-A3261F)
+![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
 
 ## Actes
 
@@ -40,6 +40,7 @@
 | [0.741.531.941.8](0.741.531.941.8%20%C3%89change%20de%20notes%20avec%20la%20Hongrie%20sur%20la%20reconnaissance%20r%C3%A9ciproque%20des%20permis%20de%20conduire%20pour%E2%80%A6%20%281971%29.md) | Échange de notes du 10 septembre 1971 entre la Suisse et la Hongrie sur la reconnaissance réciproque des permis de conduire pour véhicules automobiles |  | 1971-09-30 | 1971-09-30 ([RO 1972 775](https://fedlex.data.admin.ch/eli/oc/1972/767_775_699)) |
 | [0.741.531.951.8](0.741.531.951.8%20Arrangement%20entre%20le%20Minist%C3%A8re%20des%20Transports%20et%20de%20l%27%C3%89nergie%20du%20Grand-Duch%C3%A9%20de%20Luxembourg%E2%80%A6%20%281973%29.md) | Arrangement du 15 février 1973 entre le Ministère des Transports et de l'Énergie du Grand-Duché de Luxembourg et le Département fédéral suisse de justice et police relatif à la reconnaissance réciproque de permis de conduire nationaux |  | 1973-03-01 | 1973-03-01 ([RO 1973 638](https://fedlex.data.admin.ch/eli/oc/1973/638_638_638)) |
 | [0.741.531.971.4](0.741.531.971.4%20%C3%89change%20de%20lettres%20avec%20la%20Su%C3%A8de%20sur%20la%20reconnaissance%20r%C3%A9ciproque%20des%20permis%20de%20circulation%E2%80%A6%20%281958%29.md) | Échange de lettres du 30 avril 1958 entre la Suisse et la Suède sur la reconnaissance réciproque des permis de circulation et de conduire dans le trafic automobile |  | 1958-06-01 | 1958-06-01 ([RO 1972 779](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
+| [0.741.583](0.741.583%20Convention%20sur%20le%20r%C3%A9gime%20fiscal%20des%20v%C3%A9hicules%20automobiles%20%C3%A9trangers%20%28avec%20prot.%20et%20annexe%29.md) | Convention du 30 mars 1931 sur le régime fiscal des véhicules automobiles étrangers (avec prot. et annexe) |  | 1935-04-19 | 2007-04-26 ([RO 2007 3759](https://fedlex.data.admin.ch/eli/oc/2007/483)) |
 | [0.741.583.913.6](0.741.583.913.6%20Accord%20avec%20l%27Allemagne%20ayant%20pour%20but%20d%27%C3%A9carter%20les%20difficult%C3%A9s%20r%C3%A9sultant%20de%20l%27imposition%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 20 juin 1928 entre la Suisse et l'Allemagne ayant pour but d'écarter les difficultés résultant de l'imposition et de la circulation des véhicules automobiles (avec prot.) |  | 1928-07-15 | 1928-07-15 ([RO 13 600](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20Accord%20entre%20le%20Gouvernement%20suisse%20et%20le%20Gouvernement%20belge%20concernant%20le%20r%C3%A9gime%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Accord du 30 août 1935 entre le Gouvernement suisse et le Gouvernement belge concernant le régime fiscal des véhicules à moteur (avec prot. fin.) |  | 1935-10-01 | 1935-10-01 ([RO 13 610](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
 | [0.741.611](0.741.611%20Convention%20relative%20au%20contrat%20de%20transport%20international%20de%20marchandises%20par%E2%80%A6%20%28avec%20prot.%20de%20signature%29.md) | Convention du 19 mai 1956 relative au contrat de transport international de marchandises par route (CMR) (avec prot. de signature) | CMR | 1970-05-28 | 2007-03-27 ([RO 2007 4403](https://fedlex.data.admin.ch/eli/oc/2007/604)) |
