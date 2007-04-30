@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [734.26](734.26%20Ordonnance%20sur%20les%20mat%C3%A9riels%20%C3%A9lectriques%20%C3%A0%20basse%20tension%20%28OMBT%29.md) | Ordonnance du 9 avril 1997 sur les matériels électriques à basse tension (OMBT) | OMBT | 1997-05-01 | 2000-03-01 ([RO 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
 | [734.27](734.27%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20basse%20tension%20%28Ordonnance%20sur%20les%20installations%E2%80%A6.md) | Ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT) | OIBT | 2002-01-01 | 2002-01-01 ([RO 2002 128](https://fedlex.data.admin.ch/eli/oc/2002/22)) |
 | [734.272.3](734.272.3%20Ordonnance%20du%20DETEC%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20basse%20tension.md) | Ordonnance du DETEC du 15 mai 2002 sur les installations électriques à basse tension |  | 2002-06-01 | 2002-06-01 ([RO 2002 1367](https://fedlex.data.admin.ch/eli/oc/2002/207)) |
+| [734.31](734.31%20Ordonnance%20sur%20les%20lignes%20%C3%A9lectriques%20%28OLEI%2C%20OLEl%29.md) | Ordonnance du 30 mars 1994 sur les lignes électriques (OLEI) | OLEl | 1994-06-01 | 2007-05-01 ([RO 2007 1823](https://fedlex.data.admin.ch/eli/oc/2007/266)) |
 | [734.42](734.42%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20des%20chemins%20de%20fer%20%28OIEC%29.md) | Ordonnance du 5 décembre 1994 sur les installations électriques des chemins de fer (OIEC) | OIEC | 1995-01-01 | 2000-03-01 ([RO 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
 | [734.5](734.5%20Ordonnance%20sur%20la%20compatibilit%C3%A9%20%C3%A9lectromagn%C3%A9tique%20%28OCEM%29.md) | Ordonnance du 9 avril 1997 sur la compatibilité électromagnétique (OCEM) | OCEM | 1997-05-01 | 2001-01-01 ([RO 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
 | [734.6](734.6%20Ordonnance%20sur%20les%20appareils%20et%20les%20syst%C3%A8mes%20de%20protection%20destin%C3%A9s%20%C3%A0%20%C3%AAtre%20utilis%C3%A9s%E2%80%A6%20%28OSPEX%29.md) | Ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (OSPEX) | OSPEX | 1998-04-01 | 2000-03-01 ([RO 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
