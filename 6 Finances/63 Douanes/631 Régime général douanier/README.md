@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -22,6 +22,5 @@
 | [631.144.0](631.144.0%20Ordonnance%20concernant%20les%20privil%C3%A8ges%20douaniers%20des%20missions%20diplomatiques%20%C3%A0%20Berne%20et%20des%20postes%E2%80%A6.md) | Ordonnance du 23 août 1989 concernant les privilèges douaniers des missions diplomatiques à Berne et des postes consulaires en Suisse |  | 1990-01-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [631.145.0](631.145.0%20Ordonnance%20concernant%20les%20privil%C3%A8ges%20douaniers%20des%20organisations%20internationales%20des%20%C3%89tats%20dans%E2%80%A6.md) | Ordonnance du 13 novembre 1985 concernant les privilèges douaniers des organisations internationales des États dans leurs relations avec ces organisations et des Missions spéciales d'États étrangers |  | 1985-12-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [631.146.31](631.146.31%20Ordonnance%20sur%20l%27all%C3%A9gement%20douanier%20selon%20l%27emploi%20%28Ordonnance%20sur%20les%20all%C3%A9gements%20douaniers%E2%80%A6.md) | Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou) | OAD | 1999-10-01 | 2007-04-01 ([RO 2007 1301](https://fedlex.data.admin.ch/eli/oc/2007/208)) |
-| [631.147.1](631.147.1%20Ordonnance%20concernant%20le%20remboursement%20de%20droits%20de%20douane%20sur%20les%20fourrages%20pour%20animaux%20de%20jardins%E2%80%A6.md) | Ordonnance du 20 mai 1996 concernant le remboursement de droits de douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire et autres |  | 1996-01-01 | 1999-01-01 ([RO 1999 1068](https://fedlex.data.admin.ch/eli/oc/1999/141)) |
 | [631.253.4](631.253.4%20R%C3%A8glement%20de%20la%20Commission%20centrale%20du%20Rhin%20relatif%20%C3%A0%20la%20cl%C3%B4ture%20douani%C3%A8re%20des%20b%C3%A2timents%20du%20Rhin.md) | Règlement de la Commission centrale du Rhin du 21 novembre 1963 relatif à la clôture douanière des bâtiments du Rhin |  | 1965-04-01 | 1966-10-01 ([RO 1966 1341](https://fedlex.data.admin.ch/eli/oc/1966/1295_1341_1333)) |
 | [631.253.41](631.253.41%20Ordonnance%20mettant%20en%20vigueur%20le%20r%C3%A8glement%20relatif%20%C3%A0%20la%20cl%C3%B4ture%20douani%C3%A8re%20des%20b%C3%A2timents%20du%20Rhin.md) | Ordonnance du 26 mars 1965 mettant en vigueur le règlement relatif à la clôture douanière des bâtiments du Rhin |  | 1965-04-01 | 1965-04-01 ([RO 1965 238](https://fedlex.data.admin.ch/eli/oc/1965/234_238_234)) |
