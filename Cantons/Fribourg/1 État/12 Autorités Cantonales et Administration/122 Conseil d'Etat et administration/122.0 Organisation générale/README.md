@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [122.0.52](122.0.52%20Ordonnance%20relative%20aux%20sites%20Internet%20de%20l%27Etat.md) | Ordonnance relative aux sites Internet de l'Etat |  | 2005-07-01 | 2005-07-01 |
 | [122.0.61](122.0.61%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20et%20le%20fonctionnement%20des%20commissions%20de%20l%E2%80%99Etat%20%28ROFC%29.md) | Règlement sur l’organisation et le fonctionnement des commissions de l’Etat | ROFC | 2006-01-01 | 2006-01-01 ([FR 2005_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2271/pdf_file)) |
 | [122.0.62](122.0.62%20Indemnisation%20des%20membres%20des%20commissions%20de%20l%27Etat.md) | Indemnisation des membres des commissions de l'Etat |  | 2006-05-12 | 2006-05-12 |
+| [122.0.81](122.0.81%20Ordonnance%20relative%20%C3%A0%20la%20s%C3%A9curit%C3%A9%20et%20%C3%A0%20la%20protection%20de%20la%20sant%C3%A9%20au%20travail%20dans%20l%E2%80%99administration%E2%80%A6.md) | Ordonnance relative à la sécurité et à la protection de la santé au travail dans l’administration cantonale |  | 2007-05-01 | 2007-05-01 ([FR 2007_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/925/pdf_file)) |
