@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [810.019.1](810.019.1%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20Fondation%20suisse%20pour%20la%20promotion%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à la Fondation suisse pour la promotion de la santé |  | 1989-11-23 | 1989-11-23 |
 | [810.019.2](810.019.2%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20pass%C3%A9e%20avec%20la%20Ligue%20jurassienne%20contre%20les%20toxicomanies.md) | Arrêté portant approbation de la convention passée avec la Ligue jurassienne contre les toxicomanies |  | 1990-04-26 | 1990-04-26 |
 | [810.02](810.02%20Loi%20sur%20les%20droits%20des%20patients.md) | Loi sur les droits des patients |  | 2007-04-01 | 2007-04-01 |
+| [810.021](810.021%20Ordonnance%20concernant%20les%20droits%20des%20patients.md) | Ordonnance concernant les droits des patients |  | 2007-05-01 | 2007-05-01 |
 | [810.05](810.05%20Ordonnance%20concernant%20les%20recherches%20sur%20l%27%C3%AAtre%20humain.md) | Ordonnance concernant les recherches sur l'être humain |  | 1996-02-01 | 1996-02-01 |
 | [810.06](810.06%20Loi%20sur%20l%27acquisition%2C%20la%20mise%20en%20service%2C%20l%27utilisation%20et%20le%20renouvellement%20de%20certains%E2%80%A6.md) | Loi sur l'acquisition, la mise en service, l'utilisation et le renouvellement de certains équipements médicaux |  | 2005-04-01 | 2005-04-01 |
 | [810.11](810.11%20Loi%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Loi sur les établissements hospitaliers |  | 2005-01-01 | 2007-04-01 |
