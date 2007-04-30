@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [172.222.034.2](172.222.034.2%20Ordonnance%20relative%20%C3%A0%20l%27assurance%20dans%20le%20plan%20compl%C3%A9mentaire%20de%20la%20Caisse%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28OCFP%202%29.md) | Ordonnance du 25 avril 2001 relative à l'assurance dans le plan complémentaire de la Caisse fédérale de pensions (OCFP 2) | OCFP 2 | 2002-01-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [172.222.034.3](172.222.034.3%20Statuts%20de%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20PUBLICA%20%28Statuts%20de%20PUBLICA%29.md) | Statuts du 29 août 2001 de la Caisse fédérale de pensions PUBLICA (Statuts de PUBLICA) |  | 2001-10-01 | 2005-01-01 ([RO 2004 5017](https://fedlex.data.admin.ch/eli/oc/2004/767)) |
 | [172.222.044.1](172.222.044.1%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9l%C3%A9gation%20des%20comp%C3%A9tences%20pour%20d%C3%A9terminer%20la%20date%20du%20transfert%E2%80%A6.md) | Ordonnance du 26 juin 2002 relative à la délégation des compétences pour déterminer la date du transfert des personnes assurées à la Caisse fédérale de pensions PUBLICA |  | 2002-08-01 | 2002-08-01 ([RO 2002 2670](https://fedlex.data.admin.ch/eli/oc/2002/373)) |
+| [172.222.1](172.222.1%20Loi%20f%C3%A9d%C3%A9rale%20r%C3%A9gissant%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28Loi%20relative%20%C3%A0%20Publica%2C%20LPublica%29.md) | Loi fédérale du 20 décembre 2006 régissant la Caisse fédérale de pensions (Loi relative à Publica, LPublica) | LPublica | 2007-05-01 | 2007-05-01 ([RO 2007 2239](https://fedlex.data.admin.ch/eli/oc/2007/313)) |
 | [172.222.11](172.222.11%20Ordonnance%20sur%20l%27ex%C3%A9cution%20des%20statuts%20de%20la%20Caisse%20f%C3%A9d%C3%A9rale%20de%20pensions%20%28O%20sur%20la%20CFP%29.md) | Ordonnance du 21 décembre 1994 sur l'exécution des statuts de la Caisse fédérale de pensions (O sur la CFP) |  | 1995-01-01 | 2000-06-01 ([RO 2000 1421](https://fedlex.data.admin.ch/eli/oc/2000/221)) |
