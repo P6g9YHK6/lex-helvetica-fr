@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [172.211](172.211%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20dans%20l%E2%80%99administration%20cantonale%20%28RTTr%29.md) | Règlement sur le temps de travail dans l’administration cantonale | RTTr | 2002-01-01 | 2007-01-01 |
 | [172.214](172.214%20R%C3%A8glement%20fixant%20le%20statut%20des%20auxiliaires%20et%20du%20personnel%20engag%C3%A9%20pour%20une%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e.md) | Règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée |  | 2005-08-01 | 2005-08-01 |
 | [172.216](172.216%20R%C3%A8glement%20concernant%20les%20apprentis%20de%20l%27administration%20centrale%20et%20des%20%C3%A9tablissements%20cantonaux.md) | Règlement concernant les apprentis de l'administration centrale et des établissements cantonaux |  | 1982-05-19 | 1982-05-19 |
+| [172.218](172.218%20R%C3%A8glement%20fixant%20le%20statut%20et%20le%20traitement%20du%20personnel%20auxiliaire%20des%20domaines%20agricoles%20pay%C3%A9%E2%80%A6%20%28RIHDA%29.md) | Règlement fixant le statut et le traitement du personnel auxiliaire des domaines agricoles payé à l'heure | RIHDA | 2007-05-01 | 2007-05-01 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais |  | 1999-01-01 | 2007-01-01 |
 | [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des fonctionnaires et employés de l'Etat du Valais | OTrait | 2005-08-01 | 2007-01-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
