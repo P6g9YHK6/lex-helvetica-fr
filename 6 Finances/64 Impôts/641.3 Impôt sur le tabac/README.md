@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.31](641.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20du%20tabac%20%28LTab%29.md) | Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab) | LTab | 1970-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [641.31](641.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20du%20tabac%20%28LTab%29.md) | Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab) | LTab | 1970-01-01 | 2007-05-01 ([RO 2007 1411](https://fedlex.data.admin.ch/eli/oc/2007/249)) |
 | [641.310](641.310%20Ordonnance%20modifiant%20les%20tarifs%20d%27imp%C3%B4t%20pour%20le%20tabac%20coup%C3%A9%20ainsi%20que%20pour%20les%20cigarettes%E2%80%A6%20%282004%29.md) | Ordonnance du 24 septembre 2004 modifiant les tarifs d'impôt pour le tabac coupé ainsi que pour les cigarettes et le papier à cigarettes |  | 2004-10-01 | 2006-10-01 ([RO 2006 3721](https://fedlex.data.admin.ch/eli/oc/2006/566)) |
 | [641.311](641.311%20Ordonnance%20sur%20l%27imposition%20du%20tabac%20%281969%29.md) | Ordonnance du 15 décembre 1969 sur l'imposition du tabac |  | 1970-01-01 | 2003-08-01 ([RO 2003 2465](https://fedlex.data.admin.ch/eli/oc/2003/363)) |
 | [641.316](641.316%20Ordonnance%20sur%20le%20fonds%20de%20pr%C3%A9vention%20du%20tabagisme%20%28OFPT%29%20%282004%29.md) | Ordonnance du 5 mars 2004 sur le fonds de prévention du tabagisme (OFPT) | OFPT | 2004-01-01 | 2004-01-01 ([RO 2004 1591](https://fedlex.data.admin.ch/eli/oc/2004/192)) |
