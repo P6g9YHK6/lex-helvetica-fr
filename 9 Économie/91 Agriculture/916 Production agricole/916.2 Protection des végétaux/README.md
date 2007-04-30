@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.20](916.20%20Ordonnance%20sur%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%28OPV%29%20%282001%29.md) | Ordonnance du 28 février 2001 sur la protection des végétaux (OPV) | OPV | 2001-07-01 | 2006-07-01 ([RO 2006 2531](https://fedlex.data.admin.ch/eli/oc/2006/392)) |
+| [916.20](916.20%20Ordonnance%20sur%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%28OPV%29%20%282001%29.md) | Ordonnance du 28 février 2001 sur la protection des végétaux (OPV) | OPV | 2001-07-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [916.202.1](916.202.1%20Ordonnance%20de%20l%27OFAG%20sur%20les%20mesures%20phytosanitaires%20%C3%A0%20caract%C3%A8re%20temporaire%20%28OMPT%29%20%282004%29.md) | Ordonnance de l'OFAG du 25 février 2004 sur les mesures phytosanitaires à caractère temporaire (OMPT) | OMPT | 2004-04-01 | 2005-03-01 ([RO 2005 1121](https://fedlex.data.admin.ch/eli/oc/2005/148)) |
 | [916.205.1](916.205.1%20Ordonnance%20du%20DEFR%20sur%20les%20v%C3%A9g%C3%A9taux%20interdits.md) | Ordonnance du DEFR du 15 avril 2002 sur les végétaux interdits |  | 2002-05-01 | 2002-05-01 ([RO 2002 1098](https://fedlex.data.admin.ch/eli/oc/2002/176)) |
 | [916.225](916.225%20Ordonnance%20du%20DFE%20sur%20les%20contributions%20f%C3%A9d%C3%A9rales%20aux%20indemnit%C3%A9s%20vers%C3%A9es%20%C3%A0%20la%20suite%20de%20l%27application%E2%80%A6.md) | Ordonnance du DFE du 22 janvier 2001 sur les contributions fédérales aux indemnités versées à la suite de l'application de mesures phytosanitaires officielles à l'intérieur du pays |  | 2001-02-01 | 2001-02-01 ([RO 2001 454](https://fedlex.data.admin.ch/eli/oc/2001/90)) |
