@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [171.01](171.01%20LOI%20sur%20le%20Grand%20Conseil%20%28LGC%29.md) | LOI sur le Grand Conseil | LGC | 2006-01-01 | 2007-01-01 |
+| [171.01.0](171.01.0%20LOI%20sur%20le%20Grand%20Conseil%20--%20171.01%20%28LGC%29.md) | LOI sur le Grand Conseil --> 171.01 | LGC | 2007-05-08 | 2007-05-08 |
 | [171.01.1](171.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20le%20Grand%20Conseil%20%28RLGC%29.md) | RÈGLEMENT d'application de la loi du 8 mai 2007 sur le Grand Conseil | RLGC | 1999-03-10 | 1999-03-10 |
 | [171.05.1](171.05.1%20ARR%C3%8AT%C3%89%20fixant%20le%20nombre%20de%20mandats%20de%20d%C3%A9put%C3%A9%20attribu%C3%A9s%20aux%20arrondissements%E2%80%A6%20%28ANMD%29.md) | ARRÊTÉ fixant le nombre de mandats de député attribués aux arrondissements et aux sous-arrondissements pour la législature 2017 - 2022 | ANMD | 1997-11-01 | 2006-10-01 |
