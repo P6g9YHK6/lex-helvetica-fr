@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [F 3 10.03](F%203%2010.03%20R%C3%A8glement%20concernant%20la%20tranquillit%C3%A9%20publique%20et%20l%27exercice%20des%20libert%C3%A9s%20publiques%20%28RTP%29.md) | Règlement concernant la tranquillité publique et l'exercice des libertés publiques | RTP | 2001-10-01 | 2006-02-28 |
-| [F 3 15.04](F%203%2015.04%20R%C3%A8glement%20sur%20la%20propret%C3%A9%2C%20la%20salubrit%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20publiques%20%28RPSS%29.md) | Règlement sur la propreté, la salubrité et la sécurité publiques | RPSS | 2004-12-14 | 2004-12-14 |
+| [F 3 15.04](F%203%2015.04%20R%C3%A8glement%20sur%20la%20propret%C3%A9%2C%20la%20salubrit%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20publiques%20%28RPSS%29.md) | Règlement sur la propreté, la salubrité et la sécurité publiques | RPSS | 2004-12-14 | 2007-05-17 |
 | [F 3 18.02](F%203%2018.02%20R%C3%A8glement%20d%27application%20des%20dispositions%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20visant%E2%80%A6%20%28RMVMS%29.md) | Règlement d'application des dispositions de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure en matière de violence lors de manifestations sportives | RMVMS | 2007-01-01 | 2007-01-01 |
 | [F 3 20](F%203%2020%20Loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28LPR%29.md) | Loi sur les procédés de réclame | LPR | 2000-10-20 | 2007-04-12 |
 | [F 3 20.01](F%203%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RPR%29.md) | Règlement d'application de la loi sur les procédés de réclame | RPR | 2000-10-20 | 2006-02-28 |
