@@ -4,13 +4,13 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2005-01-01"
+version_date: "2007-05-22"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers(2)
+# Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers(2) (LTrait)
 
 Tableau historique
 
@@ -125,21 +125,21 @@ Position
 
 2 77188 80662 84290 88085 92048 96191 100519
 
-3 79026 82583 86297 90183 94240 98482 102913
+79026 82583 86297 90183 94240 98482 102913
 
-4 80864 84504 88304 92281 96432 100773 105307
+80864 84504 88304 92281 96432 100773 105307
 
-5 82702 86425 90311 94379 98624 103064 107701
+82702 86425 90311 94379 98624 103064 107701
 
 84540 88346 92318 96477 100816 105355 110095
 
-86378 90267 94325 98575 103008 107646 112489
+86378 90267 94325 98575 103008 107646 112489 8 88216 92188 96332 100673 105200 109937 114883
 
-88216 92188 96332 100673 105200 109937 114883
+9 90054 94109 98339 102771 107392 112228 117277
 
-90054 94109 98339 102771 107392 112228 117277
+10 91892 96030 100346 104869 109584 114519 119671
 
-91892 96030 100346 104869 109584 114519 119671 11 93730 97951 102353 106967 111776 116810 122065
+11 93730 97951 102353 106967 111776 116810 122065
 
 12 95568 99872 104360 109065 113968 119101 124459
 
@@ -244,7 +244,7 @@ Augmentations annuelles 3 Sous réserve de l'alinéa 4, le traitement maximum de
 
 #### Art. 3 Traitements « hors classes » <a id="art-3"></a>
 
-1 Le Conseil d'Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu'il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums prévus à l'article 2. 2 Il ne peut prendre une telle décision que sous réserve de l'article 119 de la constitution genevoise. 3 Les autres autorités ou organes de nomination doivent préalablement requérir l'approbation du Conseil d'Etat agissant en sa qualité d'autorité de surveillance sur l'application de la présente loi.
+1 Le Conseil d'Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu'il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums prévus à l'article 2. 2 Il ne peut prendre une telle décision que sous réserve de l'article 119 de la constitution de la République et canton de Genève, du 24 mai 1847. 3 Les autres autorités ou organes de nomination doivent préalablement requérir l'approbation du Conseil d'Etat agissant en sa qualité d'autorité de surveillance sur l'application de la présente loi.
 
 #### Art. 4 Classement des fonctions <a id="art-4"></a>
 
@@ -463,25 +463,26 @@ ainsi que les maîtresses et maîtres chargés de toute autre activité spécial
 
 ### Art. 38(2) Annuités <a id="art-38"></a>
 
-1 Le traitement maximal est atteint par des augmentations annuelles, au nombre de 6 au maximum, versées dès la nomination; les augmentations fixées à l'article 2 sont doublées. Postes partiels 2 Les traitements des postes partiels sont proportionnels à ceux des postes à plein temps. Traitement initial 3 L'autorité de nomination peut ajouter au traitement initial une ou plusieurs annuités pour tenir compte de l'activité de l'intéressé, antérieure à son engagement par l'Etat, dans une fonction similaire.
+1 Le traitement maximal est atteint par des augmentations annuelles. Elles sont versées dès la nomination. Les six premières augmentations annuelles sont doublées. Les augmentations supplémentaires sont accordées conformément à l'article 2.(25) Postes partiels 2 Les traitements des postes partiels sont proportionnels à ceux des postes à plein temps. Traitement initial 3 L'autorité de nomination peut ajouter au traitement initial une ou plusieurs annuités pour tenir compte de l'activité de l'intéressé, antérieure à son engagement par l'Etat, dans une fonction similaire.
 
 ### Art. 39(2) Compétence du Conseil d'Etat <a id="art-39"></a>
 
-1 Le Conseil d'Etat fixe les traitements des professeurs invités, des professeurs associés, des chargés de cours, des suppléants et, d'une manière générale, des enseignants payés à l'heure.(5) 2 De même, il fixe, en accord avec les établissements hospitaliers, les traitements des médecins qui exercent, outre leurs fonctions hospitalières, des fonctions universitaires. 3 Le Conseil d'Etat fixe, selon l'importance des responsabilités assumées, les indemnités annuelles allouées au recteur, aux vice-recteurs, aux doyens, aux vice-doyens, aux présidents d'école ou de section et aux directeurs de département; aucun professeur ne peut cumuler 2 indemnités. 4 Le Conseil d'Etat est autorisé, à titre exceptionnel, à dépasser le traitement maximum des professeurs ordinaires dans l'intérêt de l'enseignement et de la recherche, sur préavis du collège des recteurs et doyens, pour s'assurer ou pour conserver la collaboration d'un professeur éminent.(11) 5 Les indemnités prévues aux alinéas 3 et 4 ne peuvent excéder 25% du traitement de la classe 30, position 12.
+1 Le Conseil d'Etat fixe les traitements des professeurs invités, des professeurs associés, des chargés de cours, des suppléants et, d'une manière générale, des enseignants payés à l'heure.(5) 2 De même, il fixe, en accord avec les établissements hospitaliers, les traitements des médecins qui exercent, outre leurs fonctions hospitalières, des fonctions universitaires. 3 Le Conseil d'Etat fixe, selon l'importance des responsabilités assumées, les indemnités annuelles allouées au recteur, aux vice-recteurs, aux doyens, aux vice-doyens, aux présidents d'école ou de section et aux directeurs de département; aucun professeur ne peut cumuler 2 indemnités. 4 Le Conseil d'Etat est autorisé, à titre exceptionnel, à dépasser le traitement maximum des professeurs ordinaires dans l'intérêt de l'enseignement et de la recherche, sur préavis du collège des recteurs et doyens, pour s'assurer ou pour conserver la collaboration d'un professeur éminent.(11) 5 Les indemnités prévues aux alinéas 3 et 4 ne peuvent excéder 25% du traitement de la classe 30, position 15. (25)
 
 ## Chapitre II Corps professoral
 
-### Art. 40(11) Traitements <a id="art-40"></a>
+### Art. 40(25) Traitements <a id="art-40"></a>
 
 Les traitements des membres du corps professoral sont fixés selon les dispositions suivantes :
 
 Classe Position
 
-| a) professeurs ordinaires | 30 | 0 à 12 |
+| a) professeurs ordinaires | 30 | 0 à 15 |
 |---|---|---|
-| b) professeurs d'école | 27 | 0 à 12 |
-| c) professeurs adjoints | 25 | 0 à 12 |
-| d) professeurs titulaires | 23 | 0 à 12 |
+| b) professeurs d'école | 27 | 0 à 15 |
+| c) professeurs adjoints | 25 | 0 à 15 |
+| d) professeurs titulaires | 23 | 0 à 15 |
+| e) professeurs assistants avec prétitularisation conditionnelle | 23 | 0 à 15 |
 
 ## Chapitre III Corps des collaborateurs de l'enseignement et de la recherche
 
@@ -509,7 +510,7 @@ Classe Position
 
 2 Le Conseil d'Etat fixe les traitements des différentes catégories d'assistants en tenant compte des grades qu'ils ont obtenus et de la durée des études.
 
-### Titre VI(2) Dispositions finales
+### Titre VI(2) Dispositions finales et transitoires
 
 #### Art. 42(18) <a id="art-42"></a>
 
@@ -529,7 +530,9 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 #### Art. 47(5) Dispositions transitoires propres au corps enseignant de l'université <a id="art-47"></a>
 
-Les traitements des membres du corps enseignant exerçant, à titre transitoire, une fonction abolie par la révision partielle de la loi sur l'université, du 8 octobre 1981, sont fixés selon les dispositions prévues par l'ancien droit : Classe Position
+Les traitements des membres du corps enseignant exerçant, à titre transitoire, une fonction abolie par la révision partielle de la loi sur l'université, du 8 octobre 1981, sont fixés selon les dispositions prévues par l'ancien droit :
+
+Classe Position
 
 | a) professeurs assistants | 25 | 0 à 10 |
 |---|---|---|
@@ -540,7 +543,7 @@ Les traitements des membres du corps enseignant exerçant, à titre transitoire,
 
 21.12.1973 01.01.1974
 
-### Lconcernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers
+### Lconcernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers
 
 Modifications :
 
@@ -561,8 +564,12 @@ Modifications :
 | 10. n.t. : 2/1, 14/1 | 26.11.1987 | 01.01.1988 |
 | 11. n.t. : 39/4, 40, 41/1a | 24.11.1988 | 21.01.1989 |
 | 12. n.t. : 30/b; a. : 31 | 22.06.1989 | 01.09.1989 |
-| 13. n. : 16/3, 20/3; n.t. : 2/3, 16/2, 20/1; a. : 2A | 22.06.1989 | 01.01.1990 |
+| 13. n. : 16/3, 20/3; | 22.06.1989 | 01.01.1990 |
+
+n.t. : 2/3, 16/2, 20/1; a. : 2A
+
 | 14. n.t. : chap. II du titre II, 14/1; | 02.11.1990 | 01.01.1991 |
+|---|---|---|
 | a. : 14/3 (d. : 14/4 | 14/3) |
 | 15. n. : 14/4-8, 14A; | 13.09.1991 | 01.01.1991 |
 
@@ -579,5 +586,4 @@ n.t. : chap. II du titre II, 14/1-3
 | 22. n.t. : 2/1, 14/3 | 16.05.2003 | 12.07.2003 |
 | 23. n.t. : 14/2 | 26.06.2004 | 24.08.2004 |
 | 24. n.t. : 1 | 27.08.2004 | 01.01.2005 |
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+| 25. n.t. : 38/1, 39/5, 40 | 23.03.2007 | 22.05.2007 |
