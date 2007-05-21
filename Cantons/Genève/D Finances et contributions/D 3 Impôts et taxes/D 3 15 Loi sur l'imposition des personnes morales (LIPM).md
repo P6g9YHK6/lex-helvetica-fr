@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l'imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2004-12-16"
+version_date: "2007-05-22"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -334,7 +334,7 @@ Sont applicables les taux d'imposition en vigueur à la fin de la période fisca
 
 ### Art. 42 Liquidation de sociétés immobilières <a id="art-42"></a>
 
-1 L'impôt sur le bénéfice en capital réalisé lors du transfert d'un immeuble à l'actionnaire par une société immobilière fondée avant le 1 er janvier 1995 est réduit de 75% si la société est dissoute. 2 L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par la réserve sur l'immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même proportion. L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par les bénéfices d'exploitation non distribués des exercices 2000 à 2003 n'est pas réduit.(4) 3 La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard le 31 décembre 2003. (4) 4 La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le département peut, dans les 60 jours, déterminer une autre valeur. En cas de désaccord, la société peut, dans les 30 jours, faire évaluer l'immeuble par la commission d'experts désignée par le Conseil d'Etat. 5 Lorsque l'actionnaire acquiert d'une société immobilière d'actionnaires-locataires, en propriété par étage et contre cession de ses droits de participation, la part de l'immeuble dont l'usage est lié aux droits cédés, l'impôt sur le bénéfice en capital réalisé par la société est réduit de 75% si la société a été fondée avant le 1er janvier 1995. En outre, le transfert de l'immeuble à l'actionnaire doit être inscrit au Registre foncier au plus tard le 31 décembre 2003. A ces conditions, l'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par la réserve sur l'immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même proportion. L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par les bénéfices d'exploitation non distribués des exercices 2000 à 2003 n'est pas réduit.(4)
+1 L'impôt sur le bénéfice en capital réalisé lors du transfert d'un immeuble à l'actionnaire par une société immobilière fondée avant le 1 er janvier 1995 est réduit de 75% si la société est dissoute. 2 L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par la réserve sur l'immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même proportion. L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par les bénéfices d'exploitation non distribués des exercices 2000 à 2003 n'est pas réduit.(4) 3 La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard le 31 décembre 2003. (4) 4 La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le département peut, dans les 60 jours, déterminer une autre valeur. (6) 5 Lorsque l'actionnaire acquiert d'une société immobilière d'actionnaires-locataires, en propriété par étage et contre cession de ses droits de participation, la part de l'immeuble dont l'usage est lié aux droits cédés, l'impôt sur le bénéfice en capital réalisé par la société est réduit de 75% si la société a été fondée avant le 1er janvier 1995. En outre, le transfert de l'immeuble à l'actionnaire doit être inscrit au Registre foncier au plus tard le 31 décembre 2003. A ces conditions, l'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par la réserve sur l'immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même proportion. L'impôt dû par l'actionnaire sur l'excédent de liquidation constitué par les bénéfices d'exploitation non distribués des exercices 2000 à 2003 n'est pas réduit.(4)
 
 ### Art. 43 Sociétés auxiliaires et de participations financières <a id="art-43"></a>
 
@@ -360,7 +360,7 @@ La présente loi entre en vigueur le 1 er janvier 1995.
 
 23.09.1994 01.01.1995
 
-### Lsur l'imposition des personnes morales
+### Lsur l’imposition des personnes morales
 
 Modifications :
 
@@ -373,3 +373,6 @@ Modifications :
 | 5. n. : 21/5-6, 45A; | 28.11.2004 | 16.12.2004 |
 
 n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c; a. : 21/3a
+
+| 6. n.t. : 42/4 | 23.03.2007 | 22.05.2007 |
+|---|---|---|
