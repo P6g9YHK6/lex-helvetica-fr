@@ -2,15 +2,15 @@
 canton: "GE"
 nr: "C 1 26"
 title: "Loi cantonale sur les Hautes écoles spécialisées"
-short: "LHES-SO-GE"
+short: "LHES-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2007-01-27"
+version_date: "2007-05-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi cantonale sur les Hautes écoles spécialisées(2)
+# Loi cantonale sur les Hautes écoles spécialisées(2) (LHES-GE)
 
 Tableau historique
 
@@ -226,13 +226,13 @@ La conseillère ou le conseiller d'Etat chargé du département de l'instruction
 
 1 La fondation a pour but d'exploiter la Haute école de gestion et d'information documentaire. 2 Ses statuts définissent les filières de formation au sens de la LHES qu'elle offre dans le domaine de l'économie et des services. 3 La fondation reprend l'ensemble des activités :
 
-- a) de l'Association pour une Haute école de gestion – Genève qui poursuivait le même but jusqu'à la constitution par le Grand Conseil d'une fondation de droit public entraînant sa dissolution;
+- a) de l'Association pour une Haute école de gestion - Genève qui poursuivait le même but jusqu'à la constitution par le Grand Conseil d'une fondation de droit public entraînant sa dissolution;
 - b) de l'école supérieure d'information documentaire précédemment rattachée à la Fondation de l'institut d'études sociales;
 - c) de l'école supérieure d'informatique de gestion précédemment rattachée à l'école supérieure de commerce.
 
 ### Art. 18 Reprise d'actifs et de passifs <a id="art-18"></a>
 
-La fondation s'engage à reprendre à sa charge l'ensemble des biens actifs et passifs, l'ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés par l'Association pour une Haute école de gestion – Genève.
+La fondation s'engage à reprendre à sa charge l'ensemble des biens actifs et passifs, l'ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés par l'Association pour une Haute école de gestion - Genève.
 
 ### Art. 19 Financement <a id="art-19"></a>
 
@@ -248,6 +248,14 @@ Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont
 
 1 Le corps enseignant des écoles HES est soumis au statut de droit public des fonctionnaires de l'instruction publique genevoise. (2) 2 Leur personnel administratif et technique est soumis à la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(2) 3 Les conditions de rémunération sont celles définies par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973. 4 Pour le personnel administratif et technique, les mesures disciplinaires et les voies de recours sont celles instituées par la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(2)
 
+### Art. 21A(5) Domicile <a id="art-21a"></a>
+
+1 Le Conseil d'Etat peut exiger des membres du corps professoral occupant une fonction permanente l'obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand l'éloignement de leur domicile porte préjudice à l'accomplissement de leurs devoirs de service ou de fonction. 2 Le Conseil d'Etat peut déléguer cette compétence au département de l'instruction publique agissant d'entente avec l'office du personnel de l'Etat.
+
+### Art. 21B(5) Protection de la personnalité <a id="art-21b"></a>
+
+1 Il est veillé à la protection de la personnalité des membre du corps enseignant des écoles HES, notamment en matière de harcèlement psychologique et de harcèlement sexuel. 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité. 3 Les modalités sont fixées par règlement.
+
 ### Art. 22(2) Corps enseignant <a id="art-22"></a>
 
 1 Le corps enseignant se compose :
@@ -259,23 +267,23 @@ Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont
 
 ### Art. 22A(2) Engagement du corps enseignant <a id="art-22a"></a>
 
-1 La direction d'école est compétente pour engager les membres du corps enseignant, conformément aux conditions-cadre intercantonales de la HES-SO ou au statut-cadre de la HES- S2 et au règlement du Conseil d'Etat. 2 Lors de l'ouverture de l'inscription et de l'appréciation des candidatures, la direction se préoccupe en particulier de l'équilibre de la représentation des deux sexes au sein du corps enseignant. 3 Sous réserve des dispositions de l'article 23, l'engagement des membres du corps enseignant correspond en règle générale à une année académique, renouvelable ; il peut être d'une durée inférieure dûment précisée. 4 Le règlement du Conseil d'Etat fixe les conditions de renouvellement de l'engagement du corps enseignant.
+1 La direction d'école est compétente pour engager les membres du corps enseignant, d'entente avec le service du personnel compétent du département, conformément aux conditions-cadres intercantonales de la HES-SO ou au statut-cadre de la HES-S2 et au règlement du Conseil d'Etat.(5) 2 Lors de l'ouverture de l'inscription et de l'appréciation des candidatures, la direction se préoccupe en particulier de l'équilibre de la représentation des deux sexes au sein du corps enseignant. 3 Sous réserve des dispositions de l'article 23, l'engagement des membres du corps enseignant correspond en règle générale à une année académique, renouvelable ; il peut être d'une durée inférieure dûment précisée. 4 Le règlement du Conseil d'Etat fixe les conditions de renouvellement de l'engagement du corps enseignant.
 
 ### Art. 22B(2) Fin des rapports de service du corps professoral en période probatoire et du corps intermédiaire <a id="art-22b"></a>
 
-1 Le règlement du Conseil d'Etat fixe les conditions de non-renouvellement du corps professoral en période probatoire. 2 Il en va de même des conditions de résiliation des rapports de services du corps professoral en période probatoire et du corps intermédiaire avant l'échéance prévue dans l'engagement.
+1 Le règlement du Conseil d'Etat fixe les conditions de non-renouvellement du corps professoral en période probatoire. 2 Il en va de même des conditions de résiliation des rapports de services du corps professoral en période probatoire et du corps intermédiaire avant l'échéance prévue dans l'engagement. 3 Les articles 126A, alinéa 2, et 131A de la loi sur l'instruction publique, du 6 novembre 1940, s'appliquent au non-renouvellement et à la résiliation des rapports de service. (5)
 
 ### Art. 23(2) Nomination des membres du corps professoral <a id="art-23"></a>
 
-1 Le Conseil d'Etat est l'autorité de nomination. 2 En principe, la nomination intervient après trois années passées au service de l'école HES et dans la mesure où les résultats de l'analyse des prestations portant notamment sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat sont jugés satisfaisants. 3 En cas de prestations insuffisantes, la période probatoire peut être prolongée d'une année au plus. 4 Une commission de 5 membres au plus, nommée par le DIP sur proposition de la direction générale, émet un préavis sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat à la nomination. Cette commission doit comprendre au moins la directrice ou le directeur de l'école concernée, une experte ou un expert du domaine d'enseignement extérieur aux écoles HES ainsi qu'une représentante ou un représentant de l'association professionnelle de l'école ou des écoles concernées. La commission comprend en principe au moins une personne appartenant au sexe sous-représenté.
+1 Le Conseil d'Etat est l'autorité de nomination. Il peut déléguer cette compétence au conseiller ou à la conseillère d'Etat en charge du département agissant d'entente avec l'office du personnel de l'Etat.(5) 2 En principe, la nomination intervient après deux années passées au service de l'école HES et dans la mesure où les résultats de l'analyse des prestations portant notamment sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat sont jugés satisfaisants.(5) 3 En cas de prestations insuffisantes, la période probatoire peut être prolongée d'une année au plus. 4 Une commission de 5 membres au plus, nommée par le DIP sur proposition de la direction générale, émet un préavis sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat à la nomination. Cette commission doit comprendre au moins la directrice ou le directeur de l'école concernée, une experte ou un expert du domaine d'enseignement extérieur aux écoles HES ainsi qu'une représentante ou un représentant de l'association professionnelle de l'école ou des écoles concernées. La commission comprend en principe au moins une personne appartenant au sexe sous-représenté.
 
 ### Art. 23A(2) Sanctions disciplinaires et fin des rapports de services du corps professoral nommé <a id="art-23a"></a>
 
 Pour le corps professoral nommé, les articles 127 à 132 de la loi sur l'instruction publique, du 6 novembre 1940, relatifs à la fin des rapports de services et aux sanctions disciplinaires s'appliquent par analogie.
 
-### Art. 23B(2) Sanctions disciplinaires du corps professoral en période probatoire et du corps intermédiaire <a id="art-23b"></a>
+### Art. 23B(5) Sanctions disciplinaires du corps professoral en période probatoire et du corps intermédiaire <a id="art-23b"></a>
 
-Pour le corps professoral en période probatoire et le corps intermédiaire, l'avertissement et le blâme peuvent être infligés selon les articles 130 et 131, alinéa 2, de la loi sur l'instruction publique, du 6 novembre 1940, appliqués par analogie.
+Pour le corps professoral en période probatoire et le corps intermédiaire, le blâme peut être infligé selon les articles 130, 130A, alinéa 1, et 131, alinéa 5, de la loi sur l'instruction publique, du 6 novembre 1940.
 
 ### Art. 24(2) Propriété intellectuelle et droit d'usage <a id="art-24"></a>
 
@@ -386,7 +394,7 @@ Le Conseil d'Etat est notamment compétent pour :
 
 ### Art. 40(2) Règlements d'application <a id="art-40"></a>
 
-Le Conseil d'Etat est chargé d'édicter les règlements d'application de la présente loi.
+1 Le Conseil d'Etat est chargé d'édicter les règlements d'application de la présente loi. 2 La délégation des articles 21A, alinéa 2, et 23, alinéa 1, est fixée par règlement. (5)
 
 ### Art. 41 Entrée en vigueur <a id="art-41"></a>
 
@@ -413,3 +421,6 @@ n.t. : intitulé de la loi, 1°-10° cons., 1, 2-5, 5A, 6, 8-9, chap. III, 10-12
 | 3. n. : 7/2 | 23.01.2004 | 01.01.2005 |
 |---|---|---|
 | 4. n. : 39A; n.t. : chap. XII | 17.11.2006 | 27.01.2007 |
+| 5. n. : 21A, 21B, 22B/3, 40/2; | 23.03.2007 | 31.05.2007 |
+
+n.t. : 22A/1, 23/1, 23/2, 23B
