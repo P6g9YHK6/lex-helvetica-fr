@@ -4,13 +4,13 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2007-05-22"
+version_date: "2007-05-31"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
 ---
 
-# Loi sur l'université
+# Loi sur l'université (LU)
 
 Tableau historique
 
@@ -304,6 +304,10 @@ Les dispositions relatives aux activités privées des médecins des établissem
 
 1 Les membres du corps enseignant sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal. 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le rectorat, et, en ce qui concerne les membres du rectorat, le Conseil d'Etat.
 
+#### Art. 32B(27) Protection de la personnalité <a id="art-32b"></a>
+
+1 Il est veillé à la protection de la personnalité des membres du corps enseignant, notamment en matière de harcèlement psychologique et de harcèlement sexuel. 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité. 3 Les modalités sont fixées par règlement.
+
 #### Art. 33 Droit de recours <a id="art-33"></a>
 
 1 Sous réserve des dispositions des articles 128 à 132 de la loi sur l'instruction publique, le règlement de l'université détermine les conditions et les modalités du droit d'opposition et de recours des membres du corps enseignant contre les décisions individuelles les concernant. 2 Toute décision doit être motivée et indiquer le délai et l'instance de recours.
@@ -364,7 +368,7 @@ Les dispositions relatives aux activités privées des médecins des établissem
 
 1 Préalablement à l'ouverture d'une procédure de nomination d'un professeur ordinaire, d'un professeur d'école, d'un professeur adjoint ou d'un professeur assistant avec prétitularisation conditionnelle, le collège des professeurs ordinaires ou d'école de la subdivision concernée nomme une commission de structure de 5 membres. Cette commission consulte un ou deux experts extérieurs.(26) 2 Lors de son enquête préalable, la commission de structure établit, notamment, la nécessité de restructurer la subdivision concernée, de maintenir, de transformer ou de supprimer le poste, de redéfinir le cahier des charges du poste. Elle s'assure également de la coordination régionale. 3 Par ailleurs, si la commission de structure l'estime opportun, elle peut procéder à un appel d'offres, par voie d'annonce, dont le but est de déterminer l'intérêt suscité par l'ouverture d'une procédure de nomination. 4 Dans la règle, la commission de structure commence ses travaux trois ans avant le départ à la retraite d'un professeur ou dès l'annonce du départ d'une autre nature d'un professeur. Elle soumet neuf mois après le début de ses travaux un rapport circonstancié sur son enquête préalable au collège des professeurs ordinaires ou d'école.
 
-##### Art. 40A(23) Enquête préalable (commission de structure) – Dispositions particulières pour la faculté de médecine <a id="art-40a"></a>
+##### Art. 40A(23) Enquête préalable (commission de structure) - Dispositions particulières pour la faculté de médecine <a id="art-40a"></a>
 
 1 Pour les postes de professeurs de la faculté de médecine qui impliquent l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, la commission de structure chargée de l'enquête préalable est composée de huit à dix membres, dont au moins :
 
@@ -395,7 +399,7 @@ Elle veille à la coordination régionale. 4 Par ailleurs, si la commission de s
 
 1 Lors de l'ouverture d'une procédure de nomination d'un membre du corps professoral, le collège des professeurs ordinaires ou d'école crée une commission de nomination. 2 La commission de nomination est composée en principe de 7 membres, dont 2 experts extérieurs à l'université, désignés par le département de l'instruction publique. L'un des 5 membres de l'université appartient à une autre faculté, école ou institut directement rattaché à l'université que ceux concernés par la nomination. La commission comprend au moins une femme membre du corps professoral.(23) 3 La commission est présidée par le doyen ou le président de la faculté ou de l'école ou par une personne désignée par lui. Le ou la représentant(e) de la délégation aux questions féminines a le droit de participer en tout temps à l'examen des candidatures et un observateur du département de l'instruction publique à la phase finale des travaux de la commission.(21) 4 La commission examine tous les dossiers de candidature remplissant les conditions formelles de l'inscription. Dans la règle, le rapport final de la commission propose deux candidatures rangées par ordre de préférence. La proposition d'une seule candidature n'est autorisée qu'à titre exceptionnel et si de justes motifs le justifient. Un candidat qui ne remplit pas les conditions formelles posées par l'inscription est informé, dans les meilleurs délais, du motif de son irrecevabilité. Celle-ci ne produit pas d'effet si elle peut être immédiatement levée.(23) 5 Les experts ne participent pas au vote mais rédigent un rapport indépendant. La commission soumet le rapport final, accompagné des rapports des experts, au collège des professeurs ordinaires ou d'école de la faculté, de l'école ou de l'institut directement rattaché à l'université.(23) 6 La commission peut associer à ses travaux d'autres membres du corps professoral; dans la mesure du possible, elle sollicite l'avis des collaborateurs de l'enseignement et des étudiants sur les aptitudes pédagogiques des candidats. 7 La prise en compte des publications est déterminée par les directives émises par la faculté ou l'école concernant leur type et leur nombre. 8 Dans l'appréciation du volume de la production scientifique, il est aussi tenu compte du temps consacré à d'autres activités qu'à la recherche, soit en particulier à des charges familiales, supportées par la personne qui appartient au sexe sous-représenté dans la subdivision concernée. 9 Le collège des professeurs ordinaires ou d'école préavise la proposition. Ce préavis est sanctionné par un vote.
 
-##### Art. 42A(23) Commission de nomination – Dispositions particulières pour la faculté de médecine <a id="art-42a"></a>
+##### Art. 42A(23) Commission de nomination - Dispositions particulières pour la faculté de médecine <a id="art-42a"></a>
 
 1 Pour les postes de professeurs de la faculté de médecine qui impliquent l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, la commission est composée de huit à dix membres, dont au moins :
 
@@ -474,7 +478,7 @@ Les professeurs associés sont nommés par voie d'appel, conformément à l'arti
 - c) l'accompagnement des doctorants et chercheurs et la qualité de gestion du groupe;
 - d) l'intégration dans l'institution.
 
-3 D'autres critères spécifiques au domaine d'activité peuvent être pris en compte, d'entente avec le rectorat. 4 Le responsable de la subdivision auquel appartient le professeur assistant avec prétitularisation conditionnelle (département – section) s'entretient annuellement avec lui de l'avancement de son dossier académique. Il en résulte un rapport succinct qui est transmis au rectorat.
+3 D'autres critères spécifiques au domaine d'activité peuvent être pris en compte, d'entente avec le rectorat. 4 Le responsable de la subdivision auquel appartient le professeur assistant avec prétitularisation conditionnelle (département - section) s'entretient annuellement avec lui de l'avancement de son dossier académique. Il en résulte un rapport succinct qui est transmis au rectorat.
 
 ###### Art. 47F(26) Chargés de cours <a id="art-47f"></a>
 
@@ -759,7 +763,7 @@ Dans les conseils délibératifs des subdivisions, la participation des professe
 
 1 Sous réserve des compétences des autorités cantonales, le conseil de l'université :
 
-- a) constitue notamment les commissions suivantes : – commission d'éthique, – commission de la liberté académique, – commission de suivi de la convention d'objectifs;
+- a) constitue notamment les commissions suivantes : - commission d'éthique, - commission de la liberté académique, - commission de suivi de la convention d'objectifs;
 - b) approuve, amende ou rejette les propositions de modification du règlement de l'université déposées par un ou plusieurs de ses membres ou par le rectorat;
 - c) approuve ou rejette le projet de convention d'objectifs et le plan financier qui lui est annexé;
 - d) approuve ou rejette le budget annuel de l'université après le vote du budget de l'Etat par le Grand Conseil;
@@ -925,7 +929,7 @@ Le personnel administratif et technique de l'université est soumis aux disposit
 - b) les règlements d'organisation des facultés, écoles ou instituts directement rattachés à l'université;
 - c) les autres règles internes nécessaires. (23)
 
-4 Dans le but de favoriser la mise sur pied de filières de formation communes à plusieurs institutions universitaires, le département de l'instruction publique peut approuver, sur proposition de l'université, des règlements y relatifs ou particuliers contenant des dispositions qui dérogent – pour des raisons d'harmonisation interuniversitaire – aux règlements d'études des facultés.(23)
+4 Dans le but de favoriser la mise sur pied de filières de formation communes à plusieurs institutions universitaires, le département de l'instruction publique peut approuver, sur proposition de l'université, des règlements y relatifs ou particuliers contenant des dispositions qui dérogent - pour des raisons d'harmonisation interuniversitaire - aux règlements d'études des facultés.(23)
 
 ### Art. 100(24) Mise en œuvre provisoire des Directives de la Conférence universitaire suisse du 4 décembre 2003 (Déclaration de Bologne) <a id="art-100"></a>
 
@@ -1006,3 +1010,6 @@ Modifications :
 23.03.2007 22.05.2007 26. n. : (d.: 24/2g-h 24/2h-i) 24/2g, 38A,
 
 (d.: 47E-G 47F-H) 47E, section 2B du chap. II du titre II, 47I, 47J, 47K, 52A; n.t. : 40/1, 41/2, 41/3
+
+| 27. n. : 32B | 23.03.2007 | 31.05.2007 |
+|---|---|---|
