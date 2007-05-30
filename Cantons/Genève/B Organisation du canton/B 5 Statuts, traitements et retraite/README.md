@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [B 5 05](B%205%2005%20Loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%2C%20du%20pouvoir%20judiciaire%E2%80%A6%20%28LPAC%29.md) | Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | LPAC | 2003-08-01 | 2007-01-30 |
+| [B 5 05](B%205%2005%20Loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%2C%20du%20pouvoir%20judiciaire%E2%80%A6%20%28LPAC%29.md) | Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | LPAC | 2003-08-01 | 2007-05-31 |
 | [B 5 05.01](B%205%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%E2%80%A6%20%28RPAC%29.md) | Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | RPAC | 2005-07-01 | 2007-01-01 |
 | [B 5 05.03](B%205%2005.03%20R%C3%A8glement%20sur%20les%20cadres%20sup%C3%A9rieurs%20de%20l%E2%80%99administration%20cantonale%20%28RCSAC%29.md) | Règlement sur les cadres supérieurs de l’administration cantonale | RCSAC | 2001-11-22 | 2001-11-22 |
 | [B 5 05.06](B%205%2005.06%20R%C3%A8glement%20sur%20les%20cadres%20interm%C3%A9diaires%20de%20l%E2%80%99administration%20cantonale%20%28RCIAC%29.md) | Règlement sur les cadres intermédiaires de l’administration cantonale | RCIAC | 1988-01-01 | 1988-01-01 |
