@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2007-01-30"
+version_date: "2007-05-31"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -33,7 +33,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 font l'objet d'une réglementation particulière. (5)
 
-### Art. 2(3) But – Autorité compétente <a id="art-2"></a>
+### Art. 2(3) But - Autorité compétente <a id="art-2"></a>
 
 1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis. 2 Les membres du personnel de l'administration cantonale relèvent de l'autorité du Conseil d'Etat. 3 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de l'Hospice général relèvent de l'autorité du conseil d'administration. (6) 4 Sont réservées les exceptions résultant de la présente loi.
 
@@ -45,15 +45,15 @@ Les principes suivants s'appliquent dans l'administration cantonale, les établi
 - c) utiliser et développer le potentiel des collaboratrices et des collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
 - d) prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux services, les obligations familiales des collaboratrices et des collaborateurs en développant des moyens permettant de mieux concilier vie familiale et vie professionnelle.
 
-### Art. 2B(3) Protection de la personnalité <a id="art-2b"></a>
+### Art. 2B(9) Protection de la personnalité <a id="art-2b"></a>
 
-1 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de harcèlement psychologique et de harcèlement sexuel, par des mesures de prévention et d'information. 2 Les litiges concernant la protection de la personnalité, en particulier le harcèlement psychologique et le harcèlement sexuel, qui n'ont pas été réglés au sein d'un département peuvent faire l'objet d'une plainte auprès de la direction générale de l'office du personnel de l'Etat. Pour les cas concernant le département de l'instruction publique, l'office du personnel de l'Etat transmet le dossier aux services administratifs et financiers du département de l'instruction publique pour le traitement de la plainte. 3 La direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique font toute proposition propre à résoudre le litige. A défaut et sur demande du plaignant, ils confient à une personne formée en matière de protection de la personnalité et n'appartenant pas à la fonction publique le soin de procéder à une enquête interne, qui, en principe, ne doit pas dépasser 30 jours. La loi de procédure administrative s'applique pour le surplus. Le plaignant et la personne mise en cause ont qualité de parties à la procédure d'enquête et à la suite donnée à celle-ci. 4 La direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique sont tenus de donner suite à la requête du plaignant, d'ouvrir l'enquête demandée et de veiller à ce qu'elle soit poursuivie avec célérité jusqu'à son terme, même si une autre procédure – de quelque nature qu'elle soit – concernant le plaignant et la personne mise en cause a été ouverte. 5 L'enquêteur rend son rapport à la direction générale de l'office du personnel de l'Etat ou aux services administratifs et financiers du département de l'instruction publique et en communique copie au plaignant et à la personne mise en cause. 6 A l'issue de l'enquête interne, la direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique communiquent, à bref délai, leur décision à la personne plaignante et à la personne mise en cause. 7 Cette décision est susceptible de recours au Conseil d'Etat dans un délai de 30 jours. 8 Le Conseil d'Etat rend une décision définitive dans les litiges qui ne sont pas relatifs au harcèlement sexuel, sous réserve des voies de recours ouvertes au Tribunal administratif contre les sanctions prévues par l'article 16, alinéa 1, lettres b et c, de la loi ou contre une décision de licenciement. 9 La direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique dressent, après consultation des associations du personnel, une liste paritaire des personnes susceptibles d'être désignées comme enquêteurs. Lorsqu'ils désignent un enquêteur pour mener une enquête en vertu de l'alinéa 2, ils communiquent aussitôt son nom aux parties, qui disposent d'un délai de 10 jours pour formuler une éventuelle demande de récusation à l'autorité de désignation, si l'enquêteur a des liens de parenté directe ou des intérêts économiques directs avec l'une ou l'autre d'entre elles.L'autorité de désignation statue en instance unique. 10 Les dispositions du présent article s'appliquent par analogie aux établissements publics qui doivent modifier leur réglementation en conséquence.
+1 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de harcèlement psychologique et de harcèlement sexuel. 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité. 3 Les modalités sont fixées par règlement.
 
 ### Art. 2C(3) Egalité entre femmes et hommes <a id="art-2c"></a>
 
-1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l'essai préalable de conciliation conformément à la loi d'application de la loi fédérale sur l'égalité entre femmes et hommes, du 28 mai 1998. 2 Les dispositions de la loi d'application de la loi cantonale sur l'égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus. 3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation.
+1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l'essai préalable de conciliation conformément à la loi d'application de la loi fédérale sur l'égalité entre femmes et hommes, du 28 mai 1998. 2 Les dispositions de la loi d'application de la loi fédérale sur l'égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus. 3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation.
 
-### Art. 3 Fonctions permanentes et non permanentes – Rapports de service <a id="art-3"></a>
+### Art. 3 Fonctions permanentes et non permanentes - Rapports de service <a id="art-3"></a>
 
 1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général des fonctions permanentes et des fonctions non permanentes. (6) 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l'accomplissement des tâches dévolues de façon durable à l'administration ou aux établissements. 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre l'accomplissement de tâches dévolues occasionnellement à l'administration ou aux établissements, ou le remplacement temporaire du titulaire d'une fonction permanente. 4 Les rapports de service sont régis par des dispositions statutaires.
 
@@ -83,7 +83,7 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 
 ### Art. 9A(4) Secret de fonction <a id="art-9a"></a>
 
-1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est :
+1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L'obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l'article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2, du code pénal est :
 
 - a) le Conseil d'Etat, soit pour lui le conseiller d'Etat en charge du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif, technique et manuel de l'administration cantonale;
 - b) le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements publics médicaux ou de l'Hospice général.(6)
@@ -94,13 +94,13 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 
 1 Le Conseil d'Etat ou le conseil d'administration est l'autorité d'engagement et de nomination. 2 Le Conseil d'Etat ou le conseil d'administration nomme les fonctionnaires par un acte administratif soumis à l'accord de l'intéressé ou sollicité par lui.
 
-### Art. 11 Délégation <a id="art-11"></a>
+### Art. 11(9) Délégation <a id="art-11"></a>
 
-1 Le Conseil d'Etat peut déléguer à l'office du personnel, agissant d'entente avec un département, ou aux services administratifs et financiers du département de l'instruction publique, la compétence de procéder à l'engagement de membres du personnel n'ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes fixées dans la loi concernant le traitement et les diverses prestations allouées aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi sur les traitements). 2 Le conseil d'administration peut déléguer à la direction générale de l'établissement la compétence de procéder à l'engagement de membres du personnel n'ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 Le Conseil d'Etat peut déléguer à l'office du personnel, agissant d'entente avec un département, ou aux services administratifs et financiers du département de l'instruction publique, la compétence de prendre toute décision, conformément à la loi, ayant fait l'objet d'un accord préalable avec le fonctionnaire. 4 Le conseil d'administration peut déléguer à la direction générale de l'établissement la compétence de prendre toute décision, conformément à la loi, ayant fait l'objet d'un accord préalable avec le fonctionnaire. 5 L'engagement d'agents spécialisés est réservé au Conseil d'Etat ou au conseil d'administration.
+1 Le Conseil d'Etat peut déléguer aux chefs de département et au chancelier d'Etat la compétence de procéder, d'entente avec l'office du personnel de l'Etat, à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi sur les traitements). 2 Le Conseil d'Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d'Etat, de la compétence de procéder, d'entente avec l'office du personnel de l'Etat, à l'engagement de membres du personnel n'ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 Le conseil d'administration peut déléguer à la direction générale de l'établissement la compétence de procéder à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 4 Le conseil d'administration peut autoriser la sous-délégation, en faveur des services de l'établissement, de la compétence de procéder à l'engagement de membres du personnel n'ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.
 
 ### Art. 12 Affectation <a id="art-12"></a>
 
-1 L'affectation d'un membre du personnel dépend des besoins de l'administration ou de l'établissement et peut être modifiée en tout temps. 2 Un changement d'affectation ne peut entraîner de diminution de salaire. 3 Sont réservés les cas individuels de changements d'affectation à caractère exceptionnel.
+1 L'affectation d'un membre du personnel dépend des besoins de l'administration ou de l'établissement et peut être modifiée en tout temps. 2 Un changement d'affectation ne peut entraîner de diminution de salaire. 3 Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service au sens de l'article 21, alinéa 3. (9)
 
 ### Art. 13 Appréciation <a id="art-13"></a>
 
@@ -114,23 +114,23 @@ Chaque membre du personnel n'ayant pas le statut de fonctionnaire fait l'objet d
 
 Aux fins d'améliorer le bon fonctionnement des services et la qualité des prestations, il est mis en place un processus d'évaluation prévoyant des entretiens individuels et de service.
 
-### Art. 15(8) Domicile <a id="art-15"></a>
+### Art. 15(9) Domicile <a id="art-15"></a>
 
-Le Conseil d'Etat ou le conseil d'administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d'un engagement de durée indéterminée, l'obligation de résidence dans le canton de Genève, si l'éloignement de leur domicile porte préjudice à l'accomplissement de leurs devoirs de service.
+1 Le Conseil d'Etat ou le conseil d'administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d'un engagement de durée indéterminée l'obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand l'éloignement de leur domicile porte préjudice à l'accomplissement de leurs devoirs de service. 2 Le Conseil d'Etat peut déléguer cette compétence aux départements et à la chancellerie d'Etat agissant d'entente avec l'office du personnel de l'Etat. 3 Le conseil d'administration peut déléguer cette compétence à la direction générale de l'établissement.
 
 ## Titre III Sanctions disciplinaires et fin des rapports de service
 
 ### Chapitre I Sanctions disciplinaires
 
-#### Art. 16 Autorités compétentes et sanctions disciplinaires <a id="art-16"></a>
+#### Art. 16(9) Autorités compétentes et sanctions disciplinaires <a id="art-16"></a>
 
-1 Les fonctionnaires et les employés qui enfreignent leursdevoirs de service, soit intentionnellement, soit par négligence ou imprudence, peuvent faire l'objet, selon la gravité de la violation, des sanctions suivantes :
+1 Les fonctionnaires et les employés qui enfreignent leurs devoirs de service, soit intentionnellement, soit par négligence, peuvent faire l'objet, selon la gravité de la violation, des sanctions suivantes :
 
-- a) prononcées, au sein de l'administration cantonale, par le chef de service; au sein de l'établissement, par le supérieur hiérarchique : 1° l'avertissement; 2° le blâme;
-- b) prononcées, au sein de l'administration cantonale, par le chef du département ou le chancelier d'Etat d'entente avec l'office du personnel ou les services administratifs et financiers du département de l'instruction publique; au sein de l'établissement, par le directeur général : 3° la suspension d'augmentation de traitement pendant une durée déterminée; 4° la réduction du traitement à l'intérieur de la classe;
-- c) prononcées, à l'encontre d'un fonctionnaire, au sein de l'administration cantonale, par le Conseil d'Etat; au sein de l'établissement par le conseil d'administration : 5° le retour au statut d'employé en période probatoire pour une durée maximale de 3 ans.
+- a) prononcé par le supérieur hiérarchique, en accord avec sa hiérarchie : 1° le blâme;
+- b) prononcées, au sein de l'administration cantonale, par le chef du département ou le chancelier d'Etat, d'entente avec l'office du personnel de l'Etat; au sein de l'établissement, par le directeur général : 2° la suspension d'augmentation du traitement pendant une durée déterminée; 3° la réduction de traitement à l'intérieur de la classe;
+- c) prononcés, à l'encontre d'un fonctionnaire, au sein de l'administration cantonale, par le Conseil d'Etat; au sein de l'établissement par le conseil d'administration : 4° le retour au statut d'employé en période probatoire pour une durée maximale de 3 ans; 5° la révocation.
 
-2 Demeurent réservées les dispositions sur la résiliation des rapports de service pour un motif objectivement fondé.
+2 Lorsqu'il prononce la révocation, le Conseil d'Etat, respectivement le conseil d'administration de l'établissement, peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande.
 
 ### Chapitre II Fin des rapports de service
 
@@ -138,40 +138,37 @@ Le Conseil d'Etat ou le conseil d'administration peut exiger des membres du pers
 
 ##### Art. 17 Autorité compétente <a id="art-17"></a>
 
-1 Le Conseil d'Etat ou le conseil d'administration est l'autorité compétente pour prononcer la fin des rapports de service. 2 Le Conseil d'Etat peut déléguer cette compétence à l'office du personnel, agissant d'entente avec un département, ou aux services administratifs et financiers du département de l'instruction publique, pour toutes les catégories de membres du personnel n'ayant pas qualité de fonctionnaire. 3 Le conseil d'administration peut déléguer cette compétence à la direction générale de l'établissement pour toutes les catégories de membres du personnel n'ayant pas qualité de fonctionnaire.
+1 Le Conseil d'Etat ou le conseil d'administration est l'autorité compétente pour prononcer la fin des rapports de service. 2 Le Conseil d'Etat peut déléguer cette compétence aux chefs de département et au chancelier d'Etat agissant d'entente avec l'office du personnel de l'Etat. (9) 3 Le conseil d'administration peut déléguer cette compétence à la direction générale de l'établissement. (9) 4 Le Conseil d'Etat peut autoriser la sous-délégation de cette compétence en faveur des services des départements et de la chancellerie d'Etat agissant d'entente avec l'office du personnel de l'Etat pour les membres du personnel n'ayant pas la qualité de fonctionnaire.(9) 5 Le conseil d'administration peut autoriser la sous-délégation de cette compétence en faveur des services de l'établissement pour les membres du personnel n'ayant pas la qualité de fonctionnaire.(9)
 
 ##### Art. 18 Non-licenciement d'une femme enceinte <a id="art-18"></a>
 
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l'accouchement, période portée à 20 semaines en cas d'allaitement. 2 Les cas de licenciement avec effet immédiat sont réservés.
 
-##### Art. 19 Non-licencement pour fait syndical <a id="art-19"></a>
+##### Art. 19 Non-licenciement pour fait syndical <a id="art-19"></a>
 
 Nul ne peut être licencié pour activité syndicale.
 
 ##### Art. 20 Délais de résiliation <a id="art-20"></a>
 
-1 Pendant le temps d'essai, d'une durée de 3 mois au plus, le délai de résiliation est de 15 jours pour la fin d'une semaine. 2 Après le temps d'essai et pendant la 1ère année d'activité, le délai de résiliation est d'un mois pour la fin d'un mois. 3 Lorsque les rapports de service ont duré plus d'une année, le délai de résiliation est de 3 mois pour la fin d'un mois. 4 Les cas de résiliation des rapports de service avec effet immédiat sont réservés.
+1 Pendant le temps d'essai, d'une durée de 3 mois au plus, le délai de résiliation est de 15 jours pour la fin d'une semaine. 2 Après le temps d'essai et pendant la 1ère année d'activité, le délai de résiliation est d'un mois pour la fin d'un mois. 3 Lorsque les rapports de service ont duré plus d'une année, le délai de résiliation est de 3 mois pour la fin d'un mois. 4 En cas de résiliation pour suppression d'un poste selon l'article 23, le délai de résiliation est de quatre mois pour la fin d'un mois. (9) 5 Les cas de résiliation des rapports de service avec effet immédiat sont réservés. (9)
 
 #### Section 2 Fonctionnaires et employés
 
-##### Art. 21 Résiliation <a id="art-21"></a>
+##### Art. 21(9) Résiliation <a id="art-21"></a>
 
-1 Pendant le temps d'essai et la période probatoire, chacune des parties peut mettre fin aux rapports de service en respectant le délai de résiliation; l'employé est entendu par l'autorité compétente; il peut demander que le motif de la résiliation lui soit communiqué. 2 Après la période probatoire :
+1 Pendant le temps d'essai et la période probatoire, chacune des parties peut mettre fin aux rapports de service; le membre du personnel n'ayant pas qualité de fonctionnaire est entendu par l'autorité compétente; il peut demander que le motif de résiliation lui soit communiqué. 2 Le fonctionnaire peut mettre fin aux rapports de service en respectant le délai de résiliation. 3 L'autorité compétente peut résilier les rapports de service du fonctionnaire pour un motif fondé. Elle motive sa décision. Elle est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein de l'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont fixées par règlement.
 
-- a) le fonctionnaire peut mettre fin aux rapports de service en respectant le délai de résiliation;
-- b) le Conseil d'Etat ou le conseil d'administration peut, pour un motif objectivement fondé, mettre fin aux rapports de service du fonctionnaire en respectant le délai de résiliation.
+##### Art. 22(9) Motif fondé <a id="art-22"></a>
 
-##### Art. 22 Motif objectivement fondé <a id="art-22"></a>
+Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration, soit notamment en raison de :
 
-Est considéré comme objectivement fondé tout motif dûment constaté démontrant que la poursuite des rapports de service est rendue difficile en raison soit :
+- a) l'insuffisance des prestations;
+- b) l'inaptitude à remplir les exigences du poste;
+- c) la disparition durable d'un motif d'engagement.
 
-- a) de l'insuffisance des prestations;
-- b) du manquement grave ou répété aux devoirs de service;
-- c) de l'inaptitude à remplir les exigences du poste.
+##### Art. 23(9) Suppression d'un poste <a id="art-23"></a>
 
-##### Art. 23 Suppression d'un poste <a id="art-23"></a>
-
-1 Lorsque, pour des motifs d'organisation du service, un poste occupé par un membre du personnel régulier est supprimé, le Conseil d'Etat ou le conseil d'administration peut résilier les rapports de service. 2 Le délai de résiliation est de 4 mois pour la fin d'un mois. 3 Un telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel régulier un autre poste correspondant à ses capacités. 4 Au sein de l'administration, l'office du personnel ou les services administratifs et financiers du département de l'instruction public, au sein de l'établissement la direction générale, entend préalablement le membre du personnel régulier. 5 En cas de résiliation des rapports de service, seul le fonctionnaire reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire. 6 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois ou dans une fondation de droit public genevoise.
+1 Lorsque, pour des motifs de réorganisation ou de restructuration du service, un poste occupé par un membre du personnel régulier est supprimé, le Conseil d'Etat ou le conseil d'administration peut résilier les rapports de service. 2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel régulier un autre poste correspondant à ses capacités. 3 Le membre du personnel régulier est entendu. 4 En cas de résiliation, seul le fonctionnaire reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire. 5 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise ou toute autre entité qui se réfère, pour son personnel, à la présente loi.
 
 #### Section 3 Autres membres du personnel
 
@@ -191,15 +188,15 @@ Est considéré comme objectivement fondé tout motif dûment constaté démontr
 
 ### Chapitre III Disposition de procédure et contentieux
 
-#### Section 1 Procédure pour sanctions disciplinaires et résiliation des rapports de service
+#### Section 1 Procédure pour sanctions disciplinaires (9)
 
 ##### Art. 27 Etablissement des faits <a id="art-27"></a>
 
-1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants). 2 Le Conseil d'Etat ou le conseil d'administration peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à un ou plusieurs magistrats ou fonctionnaires, en fonction ou retraités. Il doit le faire dans les hypothèses visées aux articles 16, alinéa 1, lettre c (retour au statut d'employé en période probatoire), 21, alinéa 2, lettre b, et 22 (résiliation pour un motif objectivement fondé). 3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix. 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès son ouverture. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. 6 Le Conseil d'Etat ou le conseil d'administration statue à bref délai.
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants). 2 Le Conseil d'Etat ou le conseil d'administration peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l'article 16, alinéa 1, lettre c.(9) 3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix. 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9) 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (9) 6 Le Conseil d'Etat ou le conseil d'administration statue à bref délai. 7 La responsabilité disciplinaire des membres du personnel se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.(9)
 
 ##### Art. 28 Suspension provisoire pour enquête <a id="art-28"></a>
 
-1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat ou le conseil d'administration peut, de son propre chef ou à la demande de l'intéressé, suspendre provisoirement le membre du personnel auquel il est reproché une faute de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction. Au sein de l'établissements, le président du conseil d'administration peut procéder, à titre provisionnel et sans délai, à la suspension de l'intéressé. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l'Etat ou de l'établissement. 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de résiliation des rapports de service avec effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.
+1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat ou le conseil d'administration peut, de son propre chef ou à la demande de l'intéressé, suspendre provisoirement le membre du personnel auquel il est reproché une faute de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction. Au sein de l'établissement, le président du conseil d'administration peut procéder, à titre provisionnel et sans délai, à la suspension de l'intéressé. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l'Etat ou de l'établissement. 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
 
 ##### Art. 29 Coordination avec d'autres procédures administrative, civile et pénale <a id="art-29"></a>
 
@@ -207,13 +204,13 @@ Est considéré comme objectivement fondé tout motif dûment constaté démontr
 
 #### Section 2 Contentieux
 
-##### Art. 30 Recours contre une sanction disciplinaire <a id="art-30"></a>
+##### Art. 30(9) Recours contre une sanction disciplinaire <a id="art-30"></a>
 
-1 Le membre du personnel régulier qui fait l'objet d'un avertissement ou d'un blâme peut porter l'affaire dans un délai de 10 jours devant le chef du département ou le directeur général de l'établissement. 2 Il peut recourir au Tribunal administratif dans les autres cas de sanctions disciplinaires.
+1 Le membre du personnel qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d'Etat en charge du département ou la direction générale de l'établissement. 2 Le membre du personnel qui fait l'objet d'une sanction disciplinaire peut recourir au Tribunal administratif. 3 En cas de révocation, l'article 31 s'applique, sauf si le Tribunal administratif constate l'absence de violation des devoirs de service.
 
 ##### Art. 31 Recours contre une décision de résiliation des rapports de service <a id="art-31"></a>
 
-1 Peut recourir au Tribunal administratif pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés. 2 Si le tribunal retient que la résiliation des rapports de service est contraire au droit, il peut proposer à l'autorité compétente la réintégration. 3 En cas de décision négative de l'autorité compétente concernant un fonctionnaire, le tribunal fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération.
+1 Peut recourir au Tribunal administratif pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés. 2 Si le tribunal retient que la résiliation des rapports de service est contraire au droit, il peut proposer à l'autorité compétente la réintégration. 3 En cas de décision négative de l'autorité compétente, le tribunal fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois.(9)
 
 ##### Art. 31A(1) Recours en matière de certificat de travail <a id="art-31a"></a>
 
@@ -223,11 +220,11 @@ Tout membre du personnel peut recourir au Tribunal administratif contre les déc
 
 1 Le recours au Tribunal administratif contre une sanction disciplinaire doit être exercé par une requête écrite, motivée sommairement et accompagnée des pièces justificatives pertinentes. 2 Un échange d'écriture n'est autorisé qu'exceptionnellement. 3 Le tribunal ordonne d'entrée de cause et à bref délai la comparution personnelle des parties. Il peut ordonner préalablement la production de pièces. 4 Les parties font citer leurs témoins par le tribunal. Les enquêtes suivent immédiatement la comparution personnelle. 5 Le tribunal statue à bref délai. 6 Le recours au Tribunal administratif contre une décision de licenciement s'instruit dans les formes prévues par la loi sur la procédure administrative, du 12 septembre 1985. 7 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables pour le surplus.
 
-## Titre IV Dispositions finales
+## Titre IV Dispositions finales et transitoires
 
 ### Art. 33 Dispositions d'exécution <a id="art-33"></a>
 
-Le Conseil d'Etat prend, par voie de règlements, les dispositions d'exécution de la présente loi.
+1 Le Conseil d'Etat prend, par voie de règlements, les dispositions d'exécution de la présente loi. 2 La délégation des articles 11, alinéa 1 et alinéa 2, 15, alinéa 2, 17, alinéa 2 et alinéa 4, est fixée par règlement. (9)
 
 ### Art. 34 Clause abrogatoire <a id="art-34"></a>
 
@@ -259,5 +256,7 @@ Modifications :
 | 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b | 17.03.2006 | 16.05.2006 |
 | 7. n. : 36/3 | 09.06.2006 | 29.08.2006 |
 | 8. n.t. : 15 | 01.12.2006 | 30.01.2007 |
+| 23.03.2007 | 31.05.2007 |
+| 9. n. : 17/4, 17/5, (d. : 20/4 | 20/5) 20/4, 27/7, 33/2; |
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3
