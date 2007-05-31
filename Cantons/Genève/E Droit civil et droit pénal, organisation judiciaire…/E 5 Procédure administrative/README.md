@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 5 10](E%205%2010%20Loi%20sur%20la%20proc%C3%A9dure%20administrative%20%28LPA%29.md) | Loi sur la procédure administrative | LPA | 2005-03-31 | 2006-04-04 |
+| [E 5 10](E%205%2010%20Loi%20sur%20la%20proc%C3%A9dure%20administrative%20%28LPA%29.md) | Loi sur la procédure administrative | LPA | 2005-03-31 | 2007-06-01 |
 | [E 5 10.03](E%205%2010.03%20R%C3%A8glement%20sur%20les%20frais%2C%20%C3%A9moluments%20et%20indemnit%C3%A9s%20en%20proc%C3%A9dure%20administrative%20%28RFPA%29.md) | Règlement sur les frais, émoluments et indemnités en procédure administrative | RFPA | 1992-04-16 | 1992-04-16 |
