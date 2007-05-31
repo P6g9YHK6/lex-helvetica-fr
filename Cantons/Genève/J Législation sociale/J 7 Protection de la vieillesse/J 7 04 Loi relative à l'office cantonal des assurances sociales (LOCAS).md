@@ -4,13 +4,13 @@ nr: "J 7 04"
 title: "Loi relative à l'office cantonal des assurances sociales"
 short: "LOCAS"
 link: "https://www.lexfind.ch/fe/de/tol/30875"
-version_date: "2005-07-01"
+version_date: "2007-06-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
 ---
 
-# Loi relative à l'office cantonal des assurances sociales
+# Loi relative à l'office cantonal des assurances sociales (LOCAS)
 
 Tableau historique
 
@@ -33,8 +33,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Le but de l'OCAS, dans le domaine des assurances sociales, est de coordonner les institutions qu'il est appelé à organiser en vertu des dispositions fédérales ou cantonales et d'assurer leur administration rationnelle. 2 En particulier, l'OCAS veille à respecter les intérêts des assurés et à faciliter leurs relations avec les établissements régis par la présente loi . 3 L'OCAS assume l'administration des institutions qu'il regroupe, en mettant le cas échéant à leur disposition le personnel, les locaux et les moyens techniques nécessaires. Le patrimoine, et les ressources financières et matérielles propres de la caisse restent acquis à cette dernière. 4 L'OCAS exerce son activité dans le respect des accords de droit international public et du droit fédéral, notamment en matière de surveillance des assurances sociales. 5 D'autres tâches peuvent être confiées à l'OCAS par le Grand Conseil ou le Conseil d'Etat, le cas échéant avec l'approbation préalable de la Confédération. 6 L'OCAS couvre par ses propres moyens les dépenses qu'il occasionne. Certaines dépenses de l'OCAS sont proportionnellement mises à la charge des établissements qu'il regroupe et sont couvertes de la manière suivante :
 
-- a) pour la caisse de compensation, pour autant que ces dépenses ne résultent pas de l'exécution de tâches relevant du canton, par les contributions et subventions selon la loi fédérale sur l'assurance vieillesse et survivants du 20 décembre 1946 (ci-après : LAVS);
-- b) pour l'office AI, par des imputations de frais de fonctionnement sur les comptes de l'AI; ces frais ne sont admis que dans la mesure où ils sont justifiés par une gestion rationnelle de l'AI et ont été reconnus par l'autorité fédérale de surveillance selon les articles 67 de la loi fédérale sur l'assurance invalidité du 19 juin 1959 (ci-après : LAI) et 93bis RAI;
+- a) pour la caisse de compensation, pour autant que ces dépenses ne résultent pas de l'exécution de tâches relevant du canton, par les contributions et subventions selon la loi fédérale sur l'assurance vieillesse et survivants, du 20 décembre 1946 (ci-après : LAVS);
+- b) pour l'office AI, par des imputations de frais de fonctionnement sur les comptes de l'AI; ces frais ne sont admis que dans la mesure où ils sont justifiés par une gestion rationnelle de l'AI et ont été reconnus par l'autorité fédérale de surveillance selon les articles 67 de la loi fédérale sur l'assurance invalidité, du 19 juin 1959 (ci-après : LAI), et 93bis RAI;
 - c) par la rémunération des mandataires pour des tâches qui lui sont confiées.
 
 ### Art. 3 Organes <a id="art-3"></a>
@@ -183,7 +183,7 @@ Conformément à l'article 32 LPGA, les autorités administratives et judiciaire
 
 ### Art. 27(2) Opposition <a id="art-27"></a>
 
-1 Les décisions prises par la caisse ou par l'office peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. 3 La procédure d'opposition est gratuite. 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut être formé recours.
+1 Les décisions prises par la caisse peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure.(5) 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. 3 La procédure d'opposition est gratuite. 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut être formé recours.
 
 ### Art. 27A(2) Recours <a id="art-27a"></a>
 
@@ -267,3 +267,4 @@ n.t. : 11/1, 21, 25, 27, 29/2-3, 30/2, 31; a. : 20
 | 3. n.t. : 34/1 | 17.12.2004 | 01.01.2005 |
 |---|---|---|
 | 4. n.t. : 13/f | 21.04.2005 | 01.07.2005 |
+| 5. n.t. : 27/1 | 23.02.2007 | 01.06.2007 |
