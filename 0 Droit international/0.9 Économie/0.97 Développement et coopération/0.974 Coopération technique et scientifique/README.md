@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Domaines
 
@@ -22,6 +22,7 @@
 | [0.974.19](0.974.19%20Statuts%20du%20Secr%C3%A9tariat%20international%20du%20service%20volontaire%20%28ISVS%29.md) | Statuts du Secrétariat international du service volontaire (ISVS), du 19 février 1965 |  | 1968-06-01 | 1968-06-01 ([RO 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.212.3](0.974.212.3%20Accord%20avec%20le%20Gouvernement%20de%20l%27Albanie%20concernant%20la%20coop%C3%A9ration%20technique%2C%20financi%C3%A8re%E2%80%A6%20%28Accord-cadre%29%20%282001%29.md) | Accord du 20 février 2001 entre le Gouvernement de la Confédération suisse et le Gouvernement de l'Albanie concernant la coopération technique, financière et humanitaire (Accord-cadre) |  | 2001-06-28 | 2001-06-28 ([RO 2003 2661](https://fedlex.data.admin.ch/eli/oc/2003/407)) |
 | [0.974.215.6](0.974.215.6%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282004%29.md) | Accord du 3 avril 2004 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République d'Arménie concernant la coopération technique et financière et l'aide humanitaire |  | 2004-11-25 | 2004-11-25 ([RO 2005 2469](https://fedlex.data.admin.ch/eli/oc/2005/421)) |
+| [0.974.216.4](0.974.216.4%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Azerba%C3%AFdjan%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282006%29.md) | Accord du 23 février 2006 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République d'Azerbaïdjan concernant la coopération technique, financière et humanitaire |  | 2007-06-01 | 2007-06-01 ([RO 2006 3899](https://fedlex.data.admin.ch/eli/oc/2006/583)) |
 | [0.974.216.7](0.974.216.7%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20Populaire%20du%20Bangladesh%20%281976%29.md) | Accord de coopération technique du 7 avril 1976 entre la Confédération Suisse et la République Populaire du Bangladesh |  | 1976-04-07 | 1976-04-07 ([RO 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
 | [0.974.217.4](0.974.217.4%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20populaire%20du%20B%C3%A9nin%20%281981%29.md) | Accord de coopération technique du 23 janvier 1981 entre la Confédération suisse et la République populaire du Bénin |  | 1981-01-23 | 1981-01-23 ([RO 1981 252](https://fedlex.data.admin.ch/eli/oc/1981/252_252_252)) |
 | [0.974.218.9](0.974.218.9%20Accord%20de%20Coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20de%20Bolivie%20%281973%29.md) | Accord de Coopération technique et scientifique du 30 novembre 1973 entre la Confédération suisse et la République de Bolivie |  | 1975-09-15 | 1975-09-15 ([RO 1975 2448](https://fedlex.data.admin.ch/eli/oc/1975/2448_2448_2448)) |
