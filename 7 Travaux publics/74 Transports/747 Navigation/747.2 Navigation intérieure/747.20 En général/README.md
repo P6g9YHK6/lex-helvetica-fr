@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [747.201.5](747.201.5%20Ordonnance%20sur%20l%27expertise%20des%20types%20de%20bateaux.md) | Ordonnance du 23 janvier 1985 sur l'expertise des types de bateaux |  | 1985-04-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [747.201.55](747.201.55%20Ordonnance%20sur%20la%20perception%20d%E2%80%99%C3%A9moluments%20de%20l%E2%80%99organe%20d%E2%80%99homologation%20de%20bateaux.md) | Ordonnance sur la perception d’émoluments de l’organe d’homologation de bateaux |  | 2001-07-16 | 2001-07-16 ([RO 2001 1900](https://fedlex.data.admin.ch/eli/oc/2001/290)) |
 | [747.201.7](747.201.7%20Ordonnance%20sur%20la%20construction%20et%20l%E2%80%99exploitation%20des%20bateaux%20et%20des%20installations%20des%20entreprises%E2%80%A6.md) | Ordonnance sur la construction et l’exploitation des bateaux et des installations des entreprises publiques de navigation (Ordonnance sur la construction des bateaux, OCB) | OCB | 1994-05-01 | 2007-04-01 ([RO 2007 911](https://fedlex.data.admin.ch/eli/oc/2007/161)) |
+| [747.201.71](747.201.71%20Dispositions%20d%27ex%C3%A9cution%20du%20DETEC%20sur%20l%27ordonnance%20concernant%20la%20construction%20des%20bateaux%20%28DE-OCB%29.md) | Dispositions d'exécution du DETEC du 23 avril 2007 sur l'ordonnance concernant la construction des bateaux (DE-OCB) | DE-OCB | 2007-06-01 | 2007-06-01 ([RO 2007 2261](https://fedlex.data.admin.ch/eli/oc/2007/315)) |
