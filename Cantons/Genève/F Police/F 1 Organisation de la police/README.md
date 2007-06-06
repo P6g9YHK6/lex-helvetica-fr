@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [F 1 25](F%201%2025%20Loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%20et%20la%20d%C3%A9livrance%20des%20certificats%20de%20bonne%E2%80%A6%20%28LCBVM%29.md) | Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | LCBVM | 2002-03-01 | 2007-02-20 |
 | [F 1 25.01](F%201%2025.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%E2%80%A6%20%28RCBVM%29.md) | Règlement d'application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | RCBVM | 2000-07-13 | 2006-05-30 |
 | [F 1 30](F%201%2030%20Loi%20sur%20les%20violences%20domestiques%20%28LVD%29.md) | Loi sur les violences domestiques | LVD | 2005-11-22 | 2005-11-22 |
+| [F 1 30.03](F%201%2030.03%20R%C3%A8glement%20concernant%20la%20commission%20consultative%20sur%20les%20violences%20domestiques%20%28RComVD%29.md) | Règlement concernant la commission consultative sur les violences domestiques | RComVD | 2007-06-07 | 2007-06-07 |
 | [F 1 50](F%201%2050%20Loi%20sur%20l%27organisation%20et%20le%20personnel%20de%20la%20prison%20%28LOPP%29.md) | Loi sur l'organisation et le personnel de la prison | LOPP | 2001-12-22 | 2007-05-31 |
 | [F 1 50.01](F%201%2050.01%20R%C3%A8glement%20sur%20l%27organisation%20et%20le%20personnel%20de%20la%20prison%20%28ROPP%29.md) | Règlement sur l'organisation et le personnel de la prison | ROPP | 2002-05-09 | 2002-05-09 |
 | [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2005-08-06 |
