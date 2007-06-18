@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 4 05](J%204%2005%20Loi%20sur%20l%27assistance%20publique%20%28LAP%29.md) | Loi sur l'assistance publique | LAP | 2004-04-15 | 2007-02-01 |
+| [J 4 04](J%204%2004%20Loi%20sur%20l%27aide%20sociale%20individuelle%20%28LASI%29.md) | Loi sur l'aide sociale individuelle | LASI | 2007-06-19 | 2007-06-19 |
 | [J 4 05.03](J%204%2005.03%20Arr%C3%AAt%C3%A9%20relatif%20aux%20directives%202002%20en%20mati%C3%A8re%20d%27assistance.md) | Arrêté relatif aux directives 2002 en matière d'assistance |  | 2002-01-01 | 2002-01-01 |
 | [J 4 05.06](J%204%2005.06%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27aide%20financi%C3%A8re%20aux%20%C3%A9trangers%20non%20titulaires%20d%27une%20autorisation%20de%20s%C3%A9jour%E2%80%A6.md) | Arrêté relatif à l'aide financière aux étrangers non titulaires d'une autorisation de séjour régulière |  | 2002-10-29 | 2002-10-29 |
 | [J 4 05.09](J%204%2005.09%20R%C3%A8glement%20sur%20les%20prestations%20d%27aide%20d%27urgence%20accord%C3%A9es%20aux%20personnes%20dont%20la%20demande%20d%27asile%E2%80%A6.md) | Règlement sur les prestations d'aide d'urgence accordées aux personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée en matière |  | 2007-02-01 | 2007-02-01 |
