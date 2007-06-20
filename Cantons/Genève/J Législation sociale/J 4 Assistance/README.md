@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,5 +16,4 @@
 | [J 4 06.01](J%204%2006.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20revenu%20d%C3%A9terminant%20unifi%C3%A9%20%28RRDU%29.md) | Règlement d'exécution de la loi sur le revenu déterminant unifié | RRDU | 2007-01-01 | 2007-01-01 |
 | [J 4 07](J%204%2007%20Loi%20sur%20l%27Hospice%20g%C3%A9n%C3%A9ral%20%28LHG%29.md) | Loi sur l'Hospice général | LHG | 2006-05-16 | 2006-05-16 |
 | [J 4 10.02](J%204%2010.02%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99instance%20d%E2%80%99indemnisation%20pr%C3%A9vue%20par%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99aide%E2%80%A6%20%28RILAVI%29.md) | Règlement relatif à l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux victimes d’infractions | RILAVI | 1998-11-12 | 1998-11-12 |
-| [J 4 10.04](J%204%2010.04%20R%C3%A8glement%20relatif%20au%20fonds%20de%20pr%C3%A9vention%20de%20la%20violence.md) | Règlement relatif au fonds de prévention de la violence |  | 2004-01-01 | 2006-05-30 |
 | [J 4 15.04](J%204%2015.04%20R%C3%A8glement%20sur%20les%20collectes%20%28RCollectes%29.md) | Règlement sur les collectes | RCollectes | 1994-01-01 | 2006-12-01 |
