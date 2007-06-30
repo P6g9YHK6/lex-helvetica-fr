@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [725.1](725.1%20Loi%20sur%20la%20protection%20des%20animaux%20%28LCPA%29.md) | Loi sur la protection des animaux | LCPA | 1996-07-01 | 2007-07-01 ([FR 2006_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2081/pdf_file)) |
 | [725.3](725.3%20Loi%20sur%20la%20d%C3%A9tention%20des%20chiens%20%28LDCh%29.md) | Loi sur la détention des chiens | LDCh | 2007-07-01 | 2007-07-01 ([FR 2006_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2081/pdf_file)) |
+| [725.31](725.31%20R%C3%A8glement%20sur%20la%20d%C3%A9tention%20des%20chiens%20%28RDCh%29.md) | Règlement sur la détention des chiens | RDCh | 2007-07-01 | 2007-07-01 |
