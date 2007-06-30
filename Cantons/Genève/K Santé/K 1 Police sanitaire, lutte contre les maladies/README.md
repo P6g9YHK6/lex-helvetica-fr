@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2006-09-01 |
+| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2007-07-01 |
 | [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20de%20l%27%C3%A9conomie%20et%20de%20la%20sant%C3%A9%E2%80%A6%20%28REmSant%C3%A9%29.md) | Règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services | REmSanté | 2006-09-01 | 2007-01-01 |
 | [K 1 05](K%201%2005%20Loi%20sur%20l%E2%80%99aide%20%C3%A0%20domicile%20%28LADom%29.md) | Loi sur l’aide à domicile | LADom | 2002-01-01 | 2006-09-01 |
 | [K 1 07](K%201%2007%20Loi%20sur%20les%20centres%20d%27action%20sociale%20et%20de%20sant%C3%A9%20%28LCASS%29.md) | Loi sur les centres d'action sociale et de santé | LCASS | 2005-01-01 | 2006-11-14 |
@@ -34,8 +34,6 @@
 | [K 1 40](K%201%2040%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20socio-%C3%A9ducatifs%20pour%20personnes%20handicap%C3%A9es%20mentales.md) | Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales |  | 1994-06-25 | 2006-09-01 |
 | [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20de%20l%27institut%20universitaire%20de%20m%C3%A9decine%20l%C3%A9gale%20%28RIUML%29.md) | Règlement de l'institut universitaire de médecine légale | RIUML | 1999-01-01 | 2006-08-03 |
 | [K 1 55.08](K%201%2055.08%20R%C3%A8glement%20sur%20le%20sort%20du%20cadavre%20et%20la%20s%C3%A9pulture%20%28RS%C3%A9p%29.md) | Règlement sur le sort du cadavre et la sépulture | RSép | 2006-09-01 | 2006-09-01 |
-| [K 1 60](K%201%2060%20Loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%20et%20de%20tissus.md) | Loi sur les prélèvements et les transplantations d'organes et de tissus |  | 1996-05-18 | 2007-01-27 |
-| [K 1 60.01](K%201%2060.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20pr%C3%A9l%C3%A8vements%20et%20les%20transplantations%20d%27organes%E2%80%A6.md) | Règlement d'application de la loi sur les prélèvements et les transplantations d'organes et de tissus |  | 2003-01-01 | 2003-01-01 |
 | [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 1999-03-20 |
 | [K 1 65.01](K%201%2065.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20cimeti%C3%A8res%20%28RCim%29.md) | Règlement d’exécution de la loi sur les cimetières | RCim | 2005-02-03 | 2006-02-28 |
 | [K 1 70](K%201%2070%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%27environnement%20%28LaLPE%29.md) | Loi d'application de la loi fédérale sur la protection de l'environnement | LaLPE | 2002-03-01 | 2007-01-27 |
