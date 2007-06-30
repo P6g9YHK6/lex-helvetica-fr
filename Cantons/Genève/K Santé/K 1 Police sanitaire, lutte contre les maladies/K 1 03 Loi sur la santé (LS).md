@@ -4,13 +4,13 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2006-09-01"
+version_date: "2007-07-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
 ---
 
-# Loi sur la santé
+# Loi sur la santé (LS)
 
 Tableau historique
 
@@ -732,7 +732,7 @@ Sont abrogées:
 
 - a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 - b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
-- c) la loi sur les prélèvements et les transplantations d'organes et de tissus, du 28 mars 1996;
+- c) la loi sur les prélèvements et les transplantations d'organes et de tissus, du 28 mars 1996; (a)
 - d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 - e) la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
 
@@ -743,3 +743,14 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 ### Art. 138 Dispositions transitoires <a id="art-138"></a>
 
 1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci dès l'entrée en vigueur de la présente loi. 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession.
+
+## RSG Intitulé Date d'adoption Entrée en vigueur
+
+07.04.2006 01.09.2006
+
+## L sur la santé
+
+Modifications et commentaires :
+
+| a. ad 59, 136/c : (autre date d’entrée en vigueur) | 07.04.2006 | 01.07.2007 |
+|---|---|---|
