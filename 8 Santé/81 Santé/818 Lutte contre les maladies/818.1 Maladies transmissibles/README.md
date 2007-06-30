@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [818.101.22](818.101.22%20Ordonnance%20concernant%20les%20mesures%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20sant%C3%A9%20publique%E2%80%A6%20%28SRAS-Ordonnance%29.md) | Ordonnance du 1<sup>er</sup> avril 2003 concernant les mesures de l'Office fédéral de la santé publique sur la prévention du Syndrome Respiratoire Aigu Sévère (SRAS) (SRAS-Ordonnance) |  | 2003-04-01 | 2003-07-01 ([RO 2003 1882](https://fedlex.data.admin.ch/eli/oc/2003/281)) |
 | [818.101.23](818.101.23%20Ordonnance%20sur%20les%20mesures%20de%20lutte%20contre%20une%20pand%C3%A9mie%20d%27influenza%20%28Ordonnance%20sur%20la%20pand%C3%A9mie%E2%80%A6.md) | Ordonnance du 27 avril 2005 sur les mesures de lutte contre une pandémie d'influenza (Ordonnance sur la pandémie d'influenza, OPI) | OPI | 2005-06-01 | 2005-06-01 ([RO 2005 2137](https://fedlex.data.admin.ch/eli/oc/2005/349)) |
 | [818.102](818.102%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20la%20tuberculose%20%281928%29.md) | Loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose |  | 1929-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [818.111](818.111%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20sur%20le%20contr%C3%B4le%20des%20transplants.md) | Arrêté fédéral du 22 mars 1996 sur le contrôle des transplants |  | 1996-08-01 | 2006-01-01 ([RO 2005 4779](https://fedlex.data.admin.ch/eli/oc/2005/638)) |
 | [818.111.3](818.111.3%20Ordonnance%20sur%20le%20contr%C3%B4le%20transplants.md) | Ordonnance du 26 juin 1996 sur le contrôle transplants |  | 1996-08-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.123.1](818.123.1%20Ordonnance%20sur%20les%20laboratoires%20de%20microbiologie%20et%20de%20s%C3%A9rologie.md) | Ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie |  | 1996-08-01 | 2004-09-01 ([RO 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [818.125.1](818.125.1%20Ordonnance%20sur%20le%20Service%20sanitaire%20de%20fronti%C3%A8re.md) | Ordonnance du 17 juin 1974 sur le Service sanitaire de frontière |  | 1974-07-01 | 2004-01-01 ([RO 2003 4837](https://fedlex.data.admin.ch/eli/oc/2003/707)) |
