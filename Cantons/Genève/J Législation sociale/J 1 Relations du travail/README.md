@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -39,3 +39,4 @@
 | [J 1 50.41](J%201%2050.41%20Convention%20collective%20de%20travail%20cadre%20du%20commerce%20de%20d%C3%A9tail%20%28CCT-CD%29.md) | Convention collective de travail cadre du commerce de détail | CCT-CD | 2005-08-01 | 2007-01-01 |
 | [J 1 50.45](J%201%2050.45%20Arr%C3%AAt%C3%A9%20%C3%A0%20fin%20d%E2%80%99extension%20du%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20pour%E2%80%A6%20%28ArCCT-IG%29.md) | Arrêté à fin d’extension du champ d’application de la convention collective de travail pour les travailleurs de l’industrie des garages conclue à Genève le 10 avril 2014 | ArCCT-IG | 2007-03-01 | 2007-03-01 |
 | [J 1 50.46](J%201%2050.46%20Convention%20collective%20de%20travail%20pour%20les%20travailleurs%20de%20l%E2%80%99industrie%20des%20garages%20du%20canton%E2%80%A6%20%28CCT-IG%29.md) | Convention collective de travail pour les travailleurs de l’industrie des garages du canton de Genève | CCT-IG | 2006-01-01 | 2006-01-01 |
+| [J 1 50.67](J%201%2050.67%20Convention%20collective%20de%20travail%20pour%20les%20entreprises%20d%27entretien%20des%20textiles%20conclue%E2%80%A6%20%28CCT-EET%29.md) | Convention collective de travail pour les entreprises d'entretien des textiles conclue à Genève le 26 juin 2007 | CCT-EET | 2007-07-01 | 2007-07-01 |
