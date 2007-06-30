@@ -3,8 +3,8 @@ sr: "451"
 title: "Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/fr"
+version_date: "2007-07-01"
 type: "Loi fédérale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (LPN)[^preface-2]
 
-du 1er juillet 1966 (Etat le 13 juin 2006)
+du 1er juillet 1966 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -171,52 +171,103 @@ Pour les constructions et ouvrages militaires qui ne sont pas soumis à autorisa
 [^art_11-1]: RS 510.10
 [^art_11-2]: Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
 
-### Voies de droit des communes et des organisations reconnues
+### Droit de recours des communes et des organisations reconnues
+
+### 1. Qualité pour recourir
 
 #### Art. 12[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> Les communes et les organisations d’importance nationale à but non lucratif qui existent depuis dix ans au moins et se vouent à la protection de la nature, à la protection du paysage, à la conservation des monuments historiques ou à des tâches semblables ont qualité pour recourir contre les décisions du canton ou des autorités fédérales si ces décisions peuvent, en dernière instance, faire l’objet d’un recours devant le Tribunal administratif fédéral ou devant le Tribunal fédéral.[^art_12-2]
+<sup>1</sup> Ont qualité pour recourir contre les décisions des autorités cantonales ou fédérales:
 
-<sup>2</sup> Le Conseil fédéral désigne les organisations qui ont qualité pour recourir.
+- a. les communes;
+- b. les organisations qui se vouent à la protection de la nature, à la protection du paysage, à la conservation des monuments historiques ou à des tâches semblables, aux conditions suivantes:
+  - 1. l’organisation est active au niveau national,
+  - 2. l’organisation poursuit un but non lucratif; les éventuelles activités économiques servent le but non lucratif.
 
-<sup>3</sup> Les communes et les organisations reconnues sont en outre habilitées:
+<sup>2</sup> L’organisation a le droit de recourir uniquement dans les domaines du droit visés depuis dix ans au moins par ses statuts.
 
-- a. à faire usage des voies de droit cantonales;
-- b. à faire opposition et à formuler des demandes en vertu des art. 9, 35 et 55 de la loi fédérale du 20 juin 1930 sur l’expropriation[^art_12-3].
+<sup>3</sup> Le Conseil fédéral désigne les organisations qui ont qualité pour recourir.
 
-<sup>4</sup> Le recours contre une décision portant octroi d’une subvention fédérale n’est pas recevable lorsque les mesures de planification, les ouvrages ou les installations ont par ailleurs fait l’objet, dans l’accomplissement d’une tâche de la Confédération, d’une décision au sens de l’al. 1.
+<sup>4</sup> L’organe exécutif supérieur de l’organisation est compétent pour décider d’un recours.
 
-<sup>5</sup> Le recours contre une décision portant octroi d’une subvention fédérale n’est en outre pas recevable lorsque les communes et les organisations qui avaient qualité pour recourir n’ont pas formé de recours contre la première décision notifiée conformément à l’art. 12*a*, al. 1, et qui ne répondait pas à leurs demandes dans une procédure cantonale relative aux mesures de planification, aux ouvrages et aux installations.
+<sup>5</sup> Les organisations peuvent habiliter leurs structures cantonales et régionales, lorsqu’elles sont indépendantes sur le plan juridique, à faire opposition de manière générale et à faire recours dans des cas particuliers, pour leur champ d’activité local.
 
-[^art_12-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
-[^art_12-2]: Nouvelle teneur selon le ch. 43 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^art_12-3]: RS 711
+[^art_12-1]: Nouvelle teneur selon le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081) et depuis le 1er juillet 2010 pour les activités économiques mentionnées à la let. b ch. 2 (ch. III al. 3 de ladite modification).
 
-### Communication de la décision et intervention
+### 2. Irrecevabilité des recours contre les décisions portant octroi <br>d’une subvention fédérale
 
 #### Art. 12*a*[^art_12a-1] <a id="art-12a"></a>
 
-<sup>1</sup> Lorsque la procédure comporte un droit de recours au sens de l’art. 12, al. 1, l’autorité communique sa décision aux communes et aux organisations reconnues par une notification écrite ou par une publication dans la Feuille fédérale ou dans l’organe officiel du canton. En règle générale, la durée de l’enquête publique est de 30 jours.[^art_12a-2]
+Le recours contre une décision portant octroi d’une subvention fédérale est irrecevable lorsque les mesures de planification, les ouvrages ou les installations ont par ailleurs fait l’objet, dans l’accomplissement d’une tâche de la Confédération, d’une décision au sens de l’art. 12, al. 1.
 
-<sup>2</sup> Lorsque le droit fédéral ou cantonal prévoit une procédure d’opposition antérieure à la prise de décision, les communes et les organisations n’ont qualité pour recourir que si elles sont intervenues dans la procédure d’opposition à titre de partie. Dans ce cas, la demande doit être publiée conformément aux règles énoncées à l’al. 1.
+[^art_12a-1]: Introduit par le ch. I de la LF du 24 mars 1995 (RO 1996 214; FF 1991 III 1137). Nouvelle teneur selon le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
 
-<sup>3</sup> Les communes et les organisations qui n’ont pas formé de recours ne peuvent intervenir comme partie dans la suite de la procédure que si la décision est modifiée en faveur d’une autre partie et qu’elle leur porte atteinte.
-
-<sup>4</sup> Les al. 1 et 3 ne sont pas applicables lorsque la décision sur le projet est rendue dans la procédure prévue par la loi fédérale du 20 juin 1930 sur l’expropriation[^art_12a-3].
-
-[^art_12a-1]: Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
-[^art_12a-2]: Phrase introduite par le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF 1998 2221).
-[^art_12a-3]: RS 711
-
-### Voies de droit des cantons et de l’office fédéral compétent
+### 3. Notification <br>de la décision
 
 #### Art. 12*b*[^art_12b-1] <a id="art-12b"></a>
 
-<sup>1</sup> Les cantons ont qualité pour recourir contre les décisions d’autorités fédérales au sens de l’art. 12, al. 1.
+<sup>1</sup> L’autorité notifie ses décisions au sens de l’art. 12, al. 1, aux communes et aux organisations par écrit ou les publie dans la Feuille fédérale ou dans l’organe officiel du canton. En règle générale, la durée de la mise à l’enquête publique est de 30 jours.
 
-<sup>2</sup> L’office fédéral compétent a qualité pour recourir contre les décisions cantonales au sens de l’art. 12, al. 1; il peut faire usage des voies de droit fédérales et cantonales.
+<sup>2</sup> Lorsque le droit fédéral ou cantonal prévoit une procédure d’oppo-sition, la demande doit également être publiée conformément à l’al. 1.
 
-[^art_12b-1]: Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+Art. 12c[^art_12b-2]
+
+[^art_12b-1]: Introduit par le ch. I de la LF du 24 mars 1995 (RO 1996 214; FF 1991 III 1137). Nouvelle teneur selon le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+[^art_12b-2]: Introduit par le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+
+### 4. Perte de la qualité pour recourir
+
+1 Les communes et les organisations qui n’ont pas formé de recours ne peuvent intervenir comme partie dans la suite de la procédure que si une modification de la décision leur porte atteinte. En cas d’expro-priation, la loi fédérale du 20 juin 1930 sur l’expropriation[^4_perte_de_la_qualité_pour_recourir-1] est applicable.
+
+2 Si une commune ou une organisation n’a pas participé à une procédure d’opposition prévue par le droit fédéral ou le droit cantonal, elle ne peut plus former de recours.
+
+3 Si une organisation a omis de formuler des griefs recevables contre un plan d’affectation à caractère décisionnel, ou si ces griefs ont été rejetés définitivement, l’organisation ne peut plus les faire valoir dans une procédure ultérieure.
+
+4 Les al. 2 et 3 s’appliquent également aux oppositions et recours formés contre des plans d’affectation en vertu du droit cantonal.
+
+Art. 12d[^4_perte_de_la_qualité_pour_recourir-2]
+
+[^4_perte_de_la_qualité_pour_recourir-1]: RS 711
+[^4_perte_de_la_qualité_pour_recourir-2]: Introduit par le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+
+### 5. Accords entre requérants et organisations
+
+1 Un accord conclu entre un requérant et une organisation concernant des engagements relevant du droit public a uniquement valeur de proposition commune à l’endroit de l’autorité. Celle-ci le prend en considération dans sa décision pour autant qu’aucun vice ne soit constaté au sens de l’art. 49 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5_accords_entre_requérants_et_organisati-1].
+
+2 Les accords entre requérants et organisations qui portent sur des prestations, financières ou autres, sont illicites lorsqu’ils:
+
+- a. imposent des obligations de droit public, notamment des conditions posées par les pouvoirs publics;
+- b. visent à réaliser des mesures qui ne sont pas prévues par le droit public ou qui ne sont pas liées au projet;
+- c. prévoient d’indemniser la renonciation à un recours ou un autre comportement influençant la procédure.
+
+3 L’autorité de recours n’entre pas en matière sur un recours si celui-ci est abusif ou si l’organisation a émis des prétentions à des prestations illicites au sens de l’al. 2.
+
+Art. 12e[^5_accords_entre_requérants_et_organisati-2]
+
+[^5_accords_entre_requérants_et_organisati-1]: RS 172.021
+[^5_accords_entre_requérants_et_organisati-2]: Introduit par le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+
+### 6. Début des travaux avant la fin de la procédure
+
+Les travaux peuvent être entrepris avant la fin de la procédure, pour autant que l’issue de cette dernière ne puisse avoir d’incidence sur ces travaux.
+
+Art. 12f[^6_début_des_travaux_avant_la_fin_de_la_p-1]
+
+[^6_début_des_travaux_avant_la_fin_de_la_p-1]: Introduit par le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+
+### 7. Frais de <br>procédure
+
+L’organisation qui succombe supporte les frais de la procédure de recours auprès des autorités fédérales.
+
+Art. 12g[^7_frais_de_procédure-1]
+
+[^7_frais_de_procédure-1]: Introduit par le ch. II 1 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+
+### Recours des cantons et de l’office fédéral compétent
+
+1 Les cantons ont qualité pour recourir contre les décisions d’autorités fédérales au sens de l’art. 12, al. 1.
+
+2 L’office fédéral compétent a qualité pour recourir contre les décisions cantonales au sens de l’art. 12, al. 1; il peut faire usage des voies de droit fédérales et cantonales.
 
 ## Chapitre 2 <br>Soutien accordé par la Confédération à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques, et mesures de la Confédération[^chapitre_2_soutien_accordé_par_la_conféd-1]
 
@@ -604,7 +655,7 @@ Indépendamment d’une procédure pénale, celui qui porte atteinte à une curi
 [^art_25b-1]: Anciennement art. 25*a*.
 [^art_25b-2]: Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 [^art_25b-3]: RS 700
-[^art_25b-4]: [RS 1 3; RO 1962 783, 1988 352]. Actuellement "l’art. 78 al. 5 de la Constitution du 18 avril 1999" (RS 101).
+[^art_25b-4]: [RS 1 3; RO 1962 783, 1988 352]. Actuellement «l’art. 78 al. 5 de la Constitution du 18 avril 1999» (RS 101).
 
 #### Art. 25*c*[^art_25c-1] <a id="art-25c"></a>
 
