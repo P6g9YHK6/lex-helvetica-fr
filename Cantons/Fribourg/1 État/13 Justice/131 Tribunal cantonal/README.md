@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [131.0.1](131.0.1%20Loi%20d%27organisation%20judiciaire.md) | Loi d'organisation judiciaire |  | 2005-09-01 | 2007-01-01 |
 | [131.0.12](131.0.12%20R%C3%A8glement%20du%20Coll%C3%A8ge%20%C3%A9lectoral.md) | Règlement du Collège électoral |  | 2003-01-01 | 2003-01-01 |
 | [131.0.16](131.0.16%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20des%20membres%20des%20autorit%C3%A9s%20judiciaires.md) | Arrêté fixant les indemnités des membres des autorités judiciaires |  | 2003-01-01 | 2003-01-01 |
+| [131.0.2](131.0.2%20Loi%20sur%20l%27%C3%A9lection%20et%20la%20surveillance%20des%20juges%20%28LESJ%29.md) | Loi sur l'élection et la surveillance des juges | LESJ | 2007-07-01 | 2007-07-01 |
 | [131.0.421](131.0.421%20Directives%20sur%20le%20pr%C3%A9archivage%20des%20dossiers%20judiciaires%20et%20leur%20versement%20aux%20Archives.md) | Directives sur le préarchivage des dossiers judiciaires et leur versement aux Archives |  | 2001-01-01 | 2001-01-01 |
 | [131.0.5](131.0.5%20Loi%20concernant%20les%20magistrats%20de%20l%27ordre%20judiciaire%20se%20trouvant%20dans%20l%27impossibilit%C3%A9%20de%20remplir%E2%80%A6.md) | Loi concernant les magistrats de l'ordre judiciaire se trouvant dans l'impossibilité de remplir leurs fonctions |  | 2003-01-01 | 2003-01-01 |
 | [131.1.11](131.1.11%20R%C3%A8glement%20provisoire%20du%20Tribunal%20cantonal%20--%20131.11.md) | Règlement provisoire du Tribunal cantonal --> 131.11 |  | 2003-01-01 | 2003-01-01 |
