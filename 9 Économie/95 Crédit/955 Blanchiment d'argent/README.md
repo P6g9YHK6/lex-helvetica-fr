@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [955.0](955.0%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20la%20lutte%20contre%20le%20blanchiment%20d%27argent%E2%80%A6%20%28Loi%20sur%20le%20blanchiment%20d%27argent%2C%20LBA%29.md) | Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA) | LBA | 1998-04-01 | 2007-01-01 ([RO 2006 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)) |
+| [955.021](955.021%20Ordonnance%20de%20la%20Commission%20f%C3%A9d%C3%A9rale%20des%20maisons%20de%20jeu%20concernant%20les%20obligations%20de%20diligence%E2%80%A6%20%282007%29.md) | Ordonnance de la Commission fédérale des maisons de jeu du 12 juin 2007 concernant les obligations de diligence des maisons de jeu en matière de lutte contre le blanchiment d'argent (Ordonnance de la CFMJ sur le blanchiment d'argent, OBA CFMJ) | OBA CFMJ | 2007-07-01 | 2007-07-01 ([RO 2007 2955](https://fedlex.data.admin.ch/eli/oc/2007/397)) |
 | [955.022](955.022%20Ordonnance%20de%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%20financiers%20sur%20la%20pr%C3%A9vention%E2%80%A6%20%282002%29.md) | Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 18 décembre 2002 sur la prévention du blanchiment d'argent et du financement du terrorisme dans le domaine des banques, des négociants en valeurs mobilières et des placements collectifs (Ordonnance 1 de la FINMA sur le blanchiment d'argent, OBA-FINMA 1) | OBA-FINMA | 2003-07-01 | 2003-07-01 ([RO 2003 554](https://fedlex.data.admin.ch/eli/oc/2003/121)) |
 | [955.032](955.032%20Ordonnance%20de%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%20financiers%20sur%20la%20pr%C3%A9vention%E2%80%A6.md) | Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 24 octobre 2006 sur la prévention du blanchiment d'argent et du financement du terrorisme dans le domaine des assurances privées (Ordonnance 2 de la FINMA sur le blanchiment d'argent, OBA-FINMA 2) | OBA-FINMA | 2007-01-01 | 2007-01-01 ([RO 2006 4413](https://fedlex.data.admin.ch/eli/oc/2006/670)) |
 | [955.033.1](955.033.1%20Ordonnance%20de%20l%27Autorit%C3%A9%20de%20contr%C3%B4le%20en%20mati%C3%A8re%20de%20lutte%20contre%20le%20blanchiment%20d%27argent%20concernant%E2%80%A6.md) | Ordonnance du 1<sup>er</sup> juillet 2005 de l'Autorité de contrôle en matière de lutte contre le blanchiment d'argent concernant le traitement des données (Ordonnance AdC LBA sur le traitement des données, ODon AdC LBA) | ODon AdC L | 2005-11-01 | 2005-11-01 ([RO 2005 4735](https://fedlex.data.admin.ch/eli/oc/2005/628)) |
