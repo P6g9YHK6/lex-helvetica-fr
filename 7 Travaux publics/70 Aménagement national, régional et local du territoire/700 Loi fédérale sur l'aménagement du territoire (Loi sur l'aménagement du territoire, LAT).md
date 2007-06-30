@@ -3,8 +3,8 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070701/fr"
+version_date: "2007-07-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -17,17 +17,17 @@ source_format: "doc"
 
 (Loi sur l’aménagement du territoire, LAT)[^preface-2]
 
-du 22 juin 1979 (Etat le 13 juin 2006)
+du 22 juin 1979 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 22quater et 34sexies de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 27 février 1978[^preamble-3],
+vu les art. 22quater et 34sexies de la constitution[^preamble-1],[^preamble-2] vu le message du Conseil fédéral du 27 février 1978[^preamble-3],
 
 arrête:
 
 [^preface-1]: ¶ RO 1979 1573
 [^preface-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059).
-[^preamble-1]: [RS 1 3; RO 1969 1265, 1972 1509]. Aux dispositions mentionnées correspondent actuellement les art. 41, 75, 108 et 147 de la cst. du 18 avril 1999 (RS 101).
+[^preamble-1]: [RS 1 3; RO 1969 1265, 1972 1509]. Aux dispositions mentionnées correspondent actuellement les art. 41, 75, 108 et 147 de la Constitution du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059).
 [^preamble-3]: FF 1978 I 1007
 
@@ -39,11 +39,11 @@ arrête:
 
 <sup>2</sup> Ils soutiennent par des mesures d’aménagement les efforts qui sont entrepris notamment aux fins:
 
-- a. De protéger les bases naturelles de la vie, telles que le sol, l’air, l’eau, la forêt et le paysage;
-- b. De créer et de maintenir un milieu bâti harmonieusement aménagé et favorable à l’habitat et à l’exercice des activités économiques;
-- c. De favoriser la vie sociale, économique et culturelle des diverses régions du pays et de promouvoir une décentralisation judicieuse de l’urbanisation et de l’économie;
-- d. De garantir des sources d’approvisionnement suffisantes dans le pays;
-- e. D’assurer la défense générale du pays.
+- a. de protéger les bases naturelles de la vie, telles que le sol, l’air, l’eau, la forêt et le paysage;
+- b. de créer et de maintenir un milieu bâti harmonieusement aménagé et favorable à l’habitat et à l’exercice des activités économiques;
+- c. de favoriser la vie sociale, économique et culturelle des diverses régions du pays et de promouvoir une décentralisation judicieuse de l’urbanisation et de l’économie;
+- d. de garantir des sources d’approvisionnement suffisantes dans le pays;
+- e. d’assurer la défense générale du pays.
 
 ### Art. 2 Obligation d’aménager le territoire <a id="art-2"></a>
 
@@ -59,25 +59,25 @@ arrête:
 
 <sup>2</sup> Le paysage doit être préservé. Il convient notamment:
 
-- a. De réserver à l’agriculture suffisamment de bonnes terres cultivables;
-- b. De veiller à ce que les constructions prises isolément ou dans leur ensemble ainsi que les installations s’intègrent dans le paysage;
-- c. De tenir libres les bords des lacs et des cours d’eau et de faciliter au public l’accès aux rives et le passage le long de celles-ci;
-- d. De conserver les sites naturels et les territoires servant au délassement;
-- e. De maintenir la forêt dans ses diverses fonctions.
+- a. de réserver à l’agriculture suffisamment de bonnes terres cultivables;
+- b. de veiller à ce que les constructions prises isolément ou dans leur ensemble ainsi que les installations s’intègrent dans le paysage;
+- c. de tenir libres les bords des lacs et des cours d’eau et de faciliter au public l’accès aux rives et le passage le long de celles-ci;
+- d. de conserver les sites naturels et les territoires servant au délassement;
+- e. de maintenir la forêt dans ses diverses fonctions.
 
 <sup>3</sup> Les territoires réservés à l’habitat et à l’exercice des activités économiques seront aménagés selon les besoins de la population et leur étendue limitée. Il convient notamment:
 
-- a. De répartir judicieusement les lieux d’habitation et les lieux de travail, et de les doter d’un réseau de transports suffisant;
-- b. De préserver autant que possible les lieux d’habitation des atteintes nuisibles ou incommodantes, telles que la pollution de l’air, le bruit et les trépidations;
-- c. De maintenir ou de créer des voies cyclables et des chemins pour piétons;
-- d. D’assurer les conditions dont dépend un approvisionnement suffisant en biens et services;
-- e. De ménager dans le milieu bâti de nombreux aires de verdure et espaces plantés d’arbres.
+- a. de répartir judicieusement les lieux d’habitation et les lieux de travail, et de les doter d’un réseau de transports suffisant;
+- b. de préserver autant que possible les lieux d’habitation des atteintes nuisibles ou incommodantes, telles que la pollution de l’air, le bruit et les trépidations;
+- c. de maintenir ou de créer des voies cyclables et des chemins pour piétons;
+- d. d’assurer les conditions dont dépend un approvisionnement suffisant en biens et services;
+- e. de ménager dans le milieu bâti de nombreux aires de verdure et espaces plantés d’arbres.
 
 <sup>4</sup> Il importe de déterminer selon des critères rationnels l’implantation des constructions et installations publiques ou d’intérêt public. Il convient notamment:
 
-- a. De tenir compte des besoins spécifiques des régions et de réduire les disparités choquantes entre celles-ci;
-- b. De faciliter l’accès de la population aux établissements tels qu’écoles, centres de loisirs et services publics;
-- c. D’éviter ou de maintenir dans leur ensemble à un minimum les effets défavorables qu’exercent de telles implantations sur le milieu naturel, la population et l’économie.
+- a. de tenir compte des besoins spécifiques des régions et de réduire les disparités choquantes entre celles-ci;
+- b. de faciliter l’accès de la population aux établissements tels qu’écoles, centres de loisirs et services publics;
+- c. d’éviter ou de maintenir dans leur ensemble à un minimum les effets défavorables qu’exercent de telles implantations sur le milieu naturel, la population et l’économie.
 
 ### Art. 4 Information et participation <a id="art-4"></a>
 
@@ -105,14 +105,14 @@ arrête:
 
 <sup>2</sup> Ils désignent les parties du territoire qui:
 
-- a. Se prêtent à l’agriculture;
-- b. Se distinguent par leur beauté ou leur valeur, ont une importance pour le délassement ou exercent une fonction écologique marquante;
-- c. Sont gravement menacées par des forces naturelles ou par des nuisances.
+- a. se prêtent à l’agriculture;
+- b. se distinguent par leur beauté ou leur valeur, ont une importance pour le délassement ou exercent une fonction écologique marquante;
+- c. sont gravement menacées par des forces naturelles ou par des nuisances.
 
 <sup>3</sup> Ils définissent l’état et le développement souhaité:
 
-- a. De l’urbanisation;
-- b. Des transports et communications, de l’approvisionnement ainsi que des constructions et installations publiques.
+- a. de l’urbanisation;
+- b. des transports et communications, de l’approvisionnement ainsi que des constructions et installations publiques.
 
 <sup>4</sup> Ils tiennent compte des conceptions et plans sectoriels de la Confédération, des plans directeurs des cantons voisins, ainsi que des programmes de développement régional et des plans d’aménagement régional.
 
@@ -128,8 +128,8 @@ arrête:
 
 Les plans directeurs définissent au moins:
 
-- a. La façon de coordonner les activités qui ont des effets sur l’organisation du territoire, compte tenu du développement souhaité;
-- b. L’ordre dans lequel il est envisagé d’exercer ces activités et les moyens à mettre en œuvre.
+- a. la façon de coordonner les activités qui ont des effets sur l’organisation du territoire, compte tenu du développement souhaité;
+- b. l’ordre dans lequel il est envisagé d’exercer ces activités et les moyens à mettre en œuvre.
 
 #### Art. 9 Force obligatoire et adaptation <a id="art-9"></a>
 
@@ -143,7 +143,11 @@ Les plans directeurs définissent au moins:
 
 <sup>1</sup> Les cantons règlent la compétence et la procédure.
 
-<sup>2</sup> Ils règlent la manière dont les communes et les autres organismes qui exercent des activités ayant des effets sur l’organisation du territoire sont appelés à coopérer à l’élaboration des plans directeurs.
+<sup>2</sup> Ils règlent la manière dont les communes, les autres organismes qui exercent des activités ayant des effets sur l’organisation du territoire et les organisations de protection de l’environnement, de la nature ou du paysage ayant qualité pour recourir au sens de l’art. 55 de la loi du 7 octobre 1983 sur la protection de l’environnement[^art_10comp-1] et de l’art. 12 de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage[^art_10comp-2] sont appelés à coopérer à l’élaboration des plans directeurs.[^art_10comp-3]
+
+[^art_10comp-1]: RS 814.01
+[^art_10comp-2]: RS 451
+[^art_10comp-3]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
 
 #### Art. 11 Approbation par le Conseil fédéral <a id="art-11"></a>
 
@@ -181,8 +185,8 @@ Les plans directeurs définissent au moins:
 
 Les zones à bâtir comprennent les terrains propres à la construction qui:
 
-- a. Sont déjà largement bâtis, ou
-- b. Seront probablement nécessaires à la construction dans les quinze ans à venir et seront équipés dans ce laps de temps.
+- a. sont déjà largement bâtis, ou
+- b. seront probablement nécessaires à la construction dans les quinze ans à venir et seront équipés dans ce laps de temps.
 
 ##### Art. 16[^art_16zones-1] Zones agricoles <a id="art-16"></a>
 
@@ -217,10 +221,10 @@ Les constructions et les installations qui ne sont plus utilisées conformément
 
 <sup>1</sup> Les zones à protéger comprennent:
 
-- a. Les cours d’eau, les lacs et leurs rives;
-- b. Les paysages d’une beauté particulière, d’un grand intérêt pour les sciences naturelles ou d’une grande valeur en tant qu’éléments du patrimoine culturel;
-- c. Les localités typiques, les lieux historiques, les monuments naturels ou culturels;
-- d. Les biotopes des animaux et des plantes dignes d’être protégés.
+- a. les cours d’eau, les lacs et leurs rives;
+- b. les paysages d’une beauté particulière, d’un grand intérêt pour les sciences naturelles ou d’une grande valeur en tant qu’éléments du patrimoine culturel;
+- c. les localités typiques, les lieux historiques, les monuments naturels ou culturels;
+- d. les biotopes des animaux et des plantes dignes d’être protégés.
 
 <sup>2</sup> Au lieu de délimiter des zones à protéger, le droit cantonal peut prescrire d’autres mesures adéquates.
 
@@ -261,8 +265,8 @@ Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut
 
 <sup>2</sup> L’autorisation est délivrée si:
 
-- a. La construction ou l’installation est conforme à l’affectation de la zone;
-- b. Le terrain est équipé.
+- a. la construction ou l’installation est conforme à l’affectation de la zone;
+- b. le terrain est équipé.
 
 <sup>3</sup> Le droit fédéral et le droit cantonal peuvent poser d’autres conditions.
 
@@ -413,7 +417,7 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 <sup>3</sup> Il prévoit
 
 - a. [^art_33droit-1] que la qualité pour recourir est reconnue au moins dans les mêmes limites que pour le recours en matière de droit public devant le Tribunal fédéral;
-- b. Qu’une autorité de recours au moins ait un libre pouvoir d’examen.
+- b. qu’une autorité de recours au moins ait un libre pouvoir d’examen.
 
 <sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^art_33droit-2]
 
@@ -434,8 +438,8 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>1</sup> Les cantons veillent à ce que:
 
-- a. Les plans directeurs soient établis au plus tard dans un délai de cinq ans à compter de l’entrée en vigueur de la présente loi;
-- b. Les plans d’affectation soient établis à temps, mais au plus tard dans un délai de huit ans à compter de l’entrée en vigueur de la présente loi.
+- a. les plans directeurs soient établis au plus tard dans un délai de cinq ans à compter de l’entrée en vigueur de la présente loi;
+- b. les plans d’affectation soient établis à temps, mais au plus tard dans un délai de huit ans à compter de l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Le Conseil fédéral peut exceptionnellement prolonger le délai imparti pour l’établissement des plans directeurs.
 
