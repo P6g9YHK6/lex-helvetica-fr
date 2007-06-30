@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [632](632%20Compensation%20des%20charges/) | Compensation des charges | <details><summary>1 actes, voir le contenu</summary>📄 <a href="632%20Compensation%20des%20charges/632.1%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20l%E2%80%99Accord-cadre%20pour%E2%80%A6%20%28Accord-cadre%2C%20ACI%29.md">632.1</a> Arrêté du Grand Conseil concernant l’adhésion à l’Accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges (Accord-cadre, ACI)</details> |
+| [632](632%20Compensation%20des%20charges/) | Compensation des charges | <details><summary>2 actes, voir le contenu</summary>📄 <a href="632%20Compensation%20des%20charges/632.1%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20l%E2%80%99Accord-cadre%20pour%E2%80%A6%20%28Accord-cadre%2C%20ACI%29.md">632.1</a> Arrêté du Grand Conseil concernant l’adhésion à l’Accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges (Accord-cadre, ACI)<br>📄 <a href="632%20Compensation%20des%20charges/632.1-1%20Accord-cadre%20pour%20la%20collaboration%20intercantonale%20assortie%20d%E2%80%99une%20compensation%E2%80%A6%20%28Accord-cadre%2C%20ACI%29.md">632.1-1</a> Accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges</details> |
 
 ## Actes
 
