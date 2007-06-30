@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [614.100](614.100%20R%C3%A8glement%20concernant%20l%27Inspection%20cantonale%20des%20finances%20%28RICF%29.md) | Règlement concernant l'Inspection cantonale des finances | RICF | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1996-05-01 | 1996-05-01 |
 | [616.100](616.100%20Ordonnance%20sur%20les%20subventions.md) | Ordonnance sur les subventions |  | 1996-05-01 | 1996-05-01 |
+| [616.200](616.200%20R%C3%A8glement%20de%20base%20fixant%20le%20mode%20de%20calcul%20de%20la%20subvention%20diff%C3%A9rentielle.md) | Règlement de base fixant le mode de calcul de la subvention différentielle |  | 2007-07-01 | 2007-07-01 |
