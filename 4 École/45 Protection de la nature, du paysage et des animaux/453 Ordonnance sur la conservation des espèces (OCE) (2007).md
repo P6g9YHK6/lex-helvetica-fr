@@ -1,0 +1,552 @@
+---
+sr: "453"
+title: "Ordonnance du 18 avril 2007 sur la conservation des espèces (OCE)"
+short: "OCE"
+eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20070701/fr"
+version_date: "2007-07-01"
+type: "Ordonnance du Conseil fédéral"
+adopted: "2007-04-18"
+in_force_since: "2007-07-01"
+source_format: "pdf-a"
+---
+
+# Ordonnance sur la conservation des espèces 
+
+## (OCE)
+
+du 18 avril 2007 (Etat le 1<sup>er</sup> juillet 2007)
+
+Le Conseil fédéral suisse,
+
+vu l’art. 9, al. 2, de la loi fédérale du 9 mars 1978 sur la protection des animaux (LPA)[^oce-1], vu l’art. 9, al. 2, de la loi du 20 juin 1986 sur la chasse[^oce-2], vu l’art. 6, al. 3, de la loi fédérale du 21 juin 1991 sur la pêche[^oce-3], vu l’art. 20, al. 3, de la loi du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^oce-4], en application de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (convention)[^oce-5],
+
+arrête:
+
+[^oce-1]: RS 455 
+[^oce-2]: RS 922.0 
+[^oce-3]: RS 923.0 
+[^oce-4]: RS 451 
+[^oce-5]: RS 0.453 
+
+## Section 1 Dispositions générales
+
+### Art. 1 <a id="art-1"></a>
+
+Champ d’application
+
+<sup>1</sup> La présente ordonnance s’applique à l’importation, au transit et à l’exportation:
+
+- a. de tous les animaux vivants ou morts d’espèces non domestiquées et de plantes inscrites aux annexes I à III de la convention;
+- b. de parties facilement identifiables de ces animaux et de ces plantes, ainsi que de produits obtenus à partir de ceux-ci;
+- c. d’autres produits dont on peut conclure d’après une pièce justificative, l’emballage, la marque ou une inscription qu’il s’agit de parties d’animaux et de plantes ou de produits tirés d’animaux et de plantes figurant aux annexes I à III de la convention;
+- d. d’animaux, de plantes et de produits pour lesquels des mesures spéciales de conservation des espèces sont exigées par la loi du 20 juin 1986 sur la chasse, la loi du 21 juin 1991 sur la pêche et la loi du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage;
+- e. d’animaux, de plantes et de produits qui sont importés en des quantités telles qu’une exploitation durable des populations naturelles semble compromise;
+- f. d’animaux, de plantes et de produits qui peuvent être facilement confondus avec des animaux, des plantes et des produits visés aux let. a à d;
+- g. d’hybrides jusqu’à la quatrième génération de descendants (F4) d’animaux figurant aux annexes I à III de la convention.
+
+<sup>2</sup> Le Département fédéral de l’économie (DFE) établit la liste des animaux, plantes et produits visés à l’al. 1.
+
+### Art. 2 <a id="art-2"></a>
+
+Restrictions du champ d’application
+
+<sup>1</sup> La présente ordonnance ne s’applique pas au prêt non professionnel, à la remise comme cadeau ou à l’échange de matériel animal ou végétal conservé ou de plantes vivantes figurant aux annexes I à III de la convention entre savants et institutions scientifiques au sens de l’art. VII, par. 6, de la convention:
+
+- a. si les savants ou les institutions scientifiques concernés ont été agréés à ce titre par l’Office vétérinaire fédéral (OVF);
+- b. si les spécimens sont pourvus d’une étiquette émise par l’autorité compétente.
+
+<sup>2</sup> Le DFE détermine à quelles conditions les savants et les institutions scientifiques sont considérés comme agréés selon l’al. 1, let. a.
+
+### Art. 3 <a id="art-3"></a>
+
+Définitions
+
+<sup>1</sup> Au sens de la présente ordonnance, on entend par:
+
+- a. Service phytosanitaire: le Service phytosanitaire fédéral (art. 43 de l’O du 28 fév. 2001 sur la protection des végétaux[^art_3-1]);
+- b. Service des contrôles CITES: l’organe de l’OVF compétent pour effectuer les contrôles prévus par la convention;
+- c. Commission technique: l’autorité scientifique au sens de l’art. IX, par. 1, let. b, de la convention;
+- d. Centre de protection: une institution désignée par l’OVF, où des animaux vivants ou des plantes séquestrés ou confisqués sont gardés provisoirement ou durablement;
+- e. Personne assujettie à l’obligation de déclarer: toute personne qui a l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^art_3-2];
+- f. Importation: le transport de spécimens dans le territoire suisse, y compris les enclaves douanières suisses (Samnaun et Sampuoir) et les enclaves douanières étrangères (Principauté de Liechtenstein, Büsingen et Campione);
+- g. Transit: le transport de spécimens à travers le territoire douanier suisse; h. Exportation: le transport d’animaux et de produits animaux vers le territoire douanier étranger;
+- i. Bureau de douane: le bureau de douane fixé par l’OVF d’entente avec l’Administration fédérale des douanes.
+
+<sup>2</sup> Au surplus, la présente ordonnance utilise les termes mentionnés à l’art. I de la convention.
+
+[^art_3-1]: RS 916.20 
+[^art_3-2]: RS 631.0 
+
+### Art. 4 <a id="art-4"></a>
+
+Personne responsable des documents
+
+Quiconque importe, fait transiter ou exporte des spécimens répond de l’intégrité des documents requis.
+
+### Art. 5 <a id="art-5"></a>
+
+Devoirs de la personne assujettie à l’obligation de déclarer
+
+<sup>1</sup> La personne assujettie à l’obligation de déclarer:
+
+- a. répond de la déclaration au bureau de douane des animaux, des plantes et des produits selon l’art. 22;
+- b. présente les documents requis;
+- c. présente les lots au Service des contrôles CITES en dehors d’un bureau de douane si l’OVF l’exige;
+- d. veille, en cas de contrôle physique, à déballer, préparer, présenter au contrôle, puis emballer de nouveau et charger les lots contrôlés;
+- e. met gratuitement à la disposition des organes de contrôle qui en font la demande les aides ou les moyens techniques nécessaires au travail desdits organes, notamment pour l’examen des animaux dangereux;
+- f. communique aux organes de contrôle qui en font la demande: 1. la désignation scientifique des animaux et des plantes,
+- 2. la désignation scientifique des animaux et des plantes utilisés pour la fabrication des produits, et
+- 3. le pays d’origine.
+
+<sup>2</sup> Les services postaux et les services de courrier rapide sont considérés comme des personnes assujetties à l’obligation de déclarer.
+
+### Art. 6 <a id="art-6"></a>
+
+Entreprises commerciales
+
+<sup>1</sup> Quiconque pratique le commerce professionnel (art. I, let. c, de la conv.) de spécimens d’espèces inscrites aux annexes I à III de la convention doit tenir un contrôle de ses effectifs. Ce contrôle des effectifs doit contenir toutes les indications permettant d’établir que les spécimens mis dans le commerce ont été importés ou acquis conformément aux dispositions de la convention.
+
+<sup>2</sup> Le contrôle des effectifs n’est pas requis pour le matériel végétal vivant qui a été reproduit artificiellement conformément aux dispositions de la convention, y compris les semences et les bulbes et tubercules dormants.
+
+<sup>3</sup> L’OVF peut obliger les entreprises commerciales professionnelles visées à l’al. 1 qui exportent souvent des spécimens:
+
+- a. de se faire enregistrer auprès de l’OVF, et
+- b. de saisir leurs effectifs dans un système d’information électronique et de demander leurs certificats d’exportation au moyen de ce système.
+
+<sup>4</sup> Il peut obliger les entreprises commerciales professionnelles qui importent de grandes quantités de matériel végétal visé à l’al. 2, d’enregistrer dans le système d’information électronique visé à l’al. 3, let. b, les lots importés.
+
+## Section 2 Conditions d’importation, de transit et d’exportation
+
+### Art. 7 <a id="art-7"></a>
+
+Documents exigés par la convention
+
+<sup>1</sup> Les spécimens des espèces inscrites aux annexes I à III de la convention ne peuvent être importés ou admis au transit que sur présentation des permis et certificats requis par la convention et la présente ordonnance.
+
+<sup>2</sup> Les permis et certificats doivent répondre aux exigences de la convention et leur contenu doit attester sans lacune l’origine du lot qu’ils accompagnent. L’original ou une traduction officiellement légalisée doit être libellé dans l’une des langues officielles suisses, en anglais ou en espagnol.
+
+<sup>3</sup> Les spécimens des espèces inscrites aux annexes I à III de la convention produits ou prélevés dans la nature en Suisse ne peuvent être exportés que sur présentation des permis ou certificats de l’OVF requis.
+
+### Art. 8 <a id="art-8"></a>
+
+Régime des permis
+
+<sup>1</sup> Un permis de l’OVF est requis pour:
+
+- a. importer, faire transiter et exporter des spécimens des espèces animales inscrites aux annexes I à III de la convention;
+- b. importer, faire transiter et exporter des spécimens des espèces végétales inscrites à l’annexe I de la convention;
+- c. exporter des spécimens des espèces végétales inscrites aux annexes II et III de la convention;
+- d. importer, faire transiter et exporter des spécimens des espèces d’oiseaux et de mammifères protégés en vertu de la loi du 20 juin 1986 sur la chasse;
+- e. importer des animaux vivants des espèces non domestiquées de mammifères, d’oiseaux, de reptiles et d’amphibiens visées à l’art. 1, al. 1, let. f; f. importer des poissons et des écrevisses, y compris leurs oeufs, considérés comme étrangers au pays ou étrangers à la région au sens de l’art. 6 de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)[^art_8-1], à moins que l’art. 8 OLFP ne prévoie une exemption d’autorisation.
+
+<sup>2</sup> Le DFE peut:
+
+- a. prévoir un permis d’importation pour les spécimens des espèces végétales inscrites aux annexes II et III de la convention, si l’identification de ces spécimens pose des problèmes aux organes d’exécution;
+- b. renoncer à exiger le permis d’importation pour les spécimens des espèces animales inscrites aux annexes II et III de la convention si les contrôles requis peuvent être effectués dans le pays.
+
+[^art_8-1]: RS 923.01 
+
+### Art. 9 <a id="art-9"></a>
+
+Dérogations applicables aux effets de déménagements et en cas d’usage personnel
+
+<sup>1</sup> Les documents visés à l’art. 7, les permis requis à l’art. 8 et les déclarations visées à l’art. 22 ne sont pas nécessaires pour les spécimens non vivants déclarés, preuve à l’appui, comme:
+
+- a. objets destinés à un usage personnel ou effets de déménagement;
+- b. ayant été acquis dans le pays où leur propriétaire séjourne habituellement;
+- c. n’ayant pas été acquis dans un pays susceptible d’être un pays d’origine de l’espèce concernée s’il s’agit de spécimens des espèces inscrites à l’annexe II de la convention.
+
+<sup>2</sup> Sur recommandation de la Conférence des Parties visée à l’art. XI de la convention, le DFE peut renoncer à exiger le document visé à l’art. 7, les permis visés à l’art. 8 ou la déclaration visée à l’art. 22 pour certains spécimens non vivants importés en trafic voyageurs à usage personnel. Le DFE fixe les quantités maximales.
+
+### Art. 10 <a id="art-10"></a>
+
+Demandes
+
+Les demandes de permis doivent être adressées à l’OVF.
+
+### Art. 11 <a id="art-11"></a>
+
+Conditions générales d’obtention d’un permis
+
+Les permis requis en vertu de l’art. 8, al. 1, let. a à d, et 2, let. a, sont délivrés si les conditions fixées aux art. III à VI de la convention sont remplies et si les dispositions des art. 18 et 19 sont respectées.
+
+### Art. 12 <a id="art-12"></a>
+
+Permis d’importation
+
+<sup>1</sup> Le permis d’importation requis en vertu de l’art. 8, al. 1, let. f, est délivré si l’autorité fédérale compétente pour la pêche confirme que les exigences fixées à l’art. 6 de la loi du 21 juin 1991 sur la pêche sont remplies.
+
+<sup>2</sup> Le permis d’importation pour les animaux vivants des espèces inscrites à l’annexe I capturés dans la nature est délivré si les conditions fixées dans la convention sont remplies et si les installations pour héberger les animaux satisfont aux recommandations de la commission technique.
+
+<sup>3</sup> L’OVF fixe le lieu du contrôle dans les permis d’importation.
+
+### Art. 13 <a id="art-13"></a>
+
+Permis d’importation pour les animaux vivants non protégés
+
+Le permis d’importation pour les animaux vivants requis à l’art. 8, al. 1, let. e, est délivré si les conditions prévues à l’art. 18, al. 3, sont remplies.
+
+### Art. 14 <a id="art-14"></a>
+
+Permis d’exportation et certificat de réexportation
+
+Quiconque veut exporter ou réexporter des spécimens auxquels la convention est applicable doit:
+
+- a. confirmer qu’il connaît les dispositions de la convention;
+- b. apporter la preuve que les spécimens n’ont pas été acquis en infraction à la convention;
+- c. en cas de réexportation: apporter la preuve que les spécimens ont été importés dans le respect des dispositions de la convention.
+
+### Art. 15 <a id="art-15"></a>
+
+Spécimens dits «pré-Convention»
+
+<sup>1</sup> Lorsque les spécimens ont été acquis avant que la convention ne leur soit applicable (spécimens dits «pré-Convention»), le permis d’importation est délivré sur présentation d’un certificat pré-Convention émis par l’autorité compétente du pays de provenance.
+
+<sup>2</sup> Le certificat permettant de réexporter de tels spécimens est délivré si la preuve est apportée que lors de leur importation, les spécimens étaient accompagnés d’un certificat pré-Convention émis par l’autorité compétente du pays de provenance.
+
+<sup>3</sup> Pour l’exportation de tels spécimens, le certificat pré-Convention est délivré si le requérant apporte une preuve suffisante que les spécimens ont été acquis avant que les dispositions de la convention ne leur soient applicables.
+
+### Art. 16 <a id="art-16"></a>
+
+Permis de longue durée
+
+<sup>1</sup> L’OVF peut délivrer des permis de longue durée pour l’importation de certaines catégories de spécimens.
+
+<sup>2</sup> Les requérants doivent:
+
+- a. posséder un siège commercial sur le territoire douanier;
+- b. offrir toutes les garanties quant au respect des dispositions de la convention.
+
+### Art. 17 <a id="art-17"></a>
+
+Certificats spéciaux
+
+<sup>1</sup> Si les conditions de l’art. VII, par. 3, de la convention sont remplies, l’OVF peut délivrer, pour des passages transfrontaliers répétés, des certificats pour:
+
+- a. les animaux vivants détenus en propriété personnelle (certificate of ownership);
+- b. les animaux de cirque;
+- c. les plantes vivantes présentées à des expositions.
+
+<sup>2</sup> Les spécimens ne doivent pas avoir été acquis en infraction à la convention.
+
+<sup>3</sup> Les animaux vivants doivent être enregistrés à l’OVF.
+
+<sup>4</sup> Les certificats ne sont pas transmissibles.
+
+### Art. 18 <a id="art-18"></a>
+
+Conditions spéciales
+
+<sup>1</sup> Si la survie d’une espèce animale, protégée par inscription à l’annexe I dépend essentiellement de la détention de spécimens en captivité, les conditions à l’octroi d’un permis selon l’art. III de la convention s’appliquent également lorsque les animaux sont nés en captivité. L’OVF dresse la liste des espèces concernées dans une ordonnance de l’office en prenant l’avis de la commission technique.
+
+<sup>2</sup> L’importation, le transit et l’exportation de spécimens visés à l’art. 8, al. 1, let. d, requièrent un certificat de l’autorité de la chasse ou de la protection de la nature du pays d’origine attestant leur acquisition légale.
+
+<sup>3</sup> L’importation des animaux vivants, dont la détention est soumise à autorisation au sens de l’art. 6 de la loi du 9 mars 1978 sur la protection des animaux ou au sens de l’art. 10 de la loi du 20 juin 1986 sur la chasse, n’est admise que sur présentation d’une telle autorisation de détention.
+
+### Art. 19 <a id="art-19"></a>
+
+Importation de gibier en vue de son lâcher
+
+L’OVF autorise l’importation, en vue de leur lâcher, d’animaux pouvant être chassés si l’Office fédéral de l’environnement confirme:
+
+- a. l’accord des autorités compétentes pour la chasse et la protection de la nature et du paysage dans le canton auquel ils sont destinés;
+- b. l’identité, garantie à l’appui, entre la sous-espèce et l’écotype des animaux à importer et les représentants indigènes de l’espèce;
+- c. le fait que les animaux sont capturés, détenus, transportés et préparés au lâcher de manière à pouvoir survivre sur un territoire de chasse non clôturé;
+- d. l’existence, dans la zone du lâcher, de conditions de vie et de mesures de protection telles qu’une population pouvant être chassée soit à même de s’y former et s’y maintenir;
+- e. l’innocuité de l’opération pour le maintien de la biodiversité.
+
+### Art. 20 <a id="art-20"></a>
+
+Caviar
+
+<sup>1</sup> Quiconque pratique le commerce professionnel de caviar doit être enregistré auprès de l’OVF.
+
+<sup>2</sup> Les récipients du caviar doivent être pourvus d’une étiquette à usage unique permettant une traçabilité sans faille du caviar.
+
+<sup>3</sup> Le DFE peut définir sous quelle forme l’étiquette et l’inscription doivent se présenter.
+
+<sup>4</sup> Les dispositions de la législation alimentaire sont réservées.
+
+<sup>5</sup> L’OVF délivre les permis d’importation et les certificats de réexportation pour du caviar à condition que l’exportation de celui-ci de son pays d’origine ne remonte pas à plus de 18 mois.
+
+### Art. 21 <a id="art-21"></a>
+
+Restrictions ou interdictions d’importation
+
+<sup>1</sup> Le DFE peut limiter l’importation d’animaux vivants à certaines classes d’âge et à certaines saisons si ces restrictions contribuent au maintien de l’espèce.
+
+<sup>2</sup> Sur recommandation du Comité permanent de la convention et au motif de violations avérées de la convention, le DFE peut interdire provisoirement l’importation:
+
+- a. de spécimens de certaines espèces en provenance de certains pays;
+- b. de tous les spécimens en provenance de certains pays;
+- c. de certains spécimens en provenance de tous les pays.
+
+### Art. 22 <a id="art-22"></a>
+
+Déclaration au bureau de douane
+
+<sup>1</sup> Quiconque importe ou exporte des spécimens figurant sur la liste du DFE (art. 1, al. 2) doit les déclarer au bureau de douane.
+
+<sup>2</sup> Lors de la déclaration au bureau de douane, les documents requis à l’art. 7 doivent être présentés et mentionnés dans la déclaration en douane.
+
+<sup>3</sup> La déclaration est aussi obligatoire en trafic voyageurs sous réserve de l’art. 9, al. 2.
+
+<sup>4</sup> La déclaration n’est pas obligatoire pour les poissons, les écrevisses et leurs oeufs, s’il ne sont pas protégés par une inscription aux annexes I à III de la convention.
+
+## Section 3 Organisation de l’exécution
+
+### Art. 23 <a id="art-23"></a>
+
+OVF
+
+<sup>1</sup> L’organe de gestion au sens de l’art. IX, par. 1, let. a, de la convention est l’OVF.
+
+<sup>2</sup> L’OVF:
+
+- a. traite avec les autres Etats contractants et avec le Secrétariat de la convention (art. IX, par. 2, de la conv.);
+- b. fixe d’entente avec l’Administration des douanes les bureaux de douane par lesquels peuvent être importés ou exportés les animaux, les plantes et les produits visés à l’art. 1, al. 2, et fixe les heures de présence des organes de contrôle;
+- c. peut désigner des experts auxquels les organes de contrôle peuvent faire appel au cas par cas;
+- d. organise des cours d’instruction pour les organes de contrôle et, au besoin, fait appel à d’autres services;
+- e. émet des directives techniques sur: 1. les modalités du contrôle documentaire, du contrôle d’identité et du contrôle physique,
+- 2. les formulaires à utiliser,
+- 3. la transmission des informations et des dossiers,
+- 4. l’archivage, et
+- 5. les rapports à fournir à l’OVF.
+
+<sup>3</sup> L’OVF donne les instructions au Service phytosanitaire d’entente avec l’Office fédéral de l’agriculture.
+
+### Art. 24 <a id="art-24"></a>
+
+Organes de contrôle
+
+<sup>1</sup> Les organes de contrôle sont:
+
+- a. le Service vétérinaire de frontière;
+- b. le Service des contrôles CITES;
+- c. le Service phytosanitaire;
+- d. l’Administration des douanes;
+- e. les organes d’exécution cantonaux de la législation sur la chasse, la nature et de la protection du paysage, la pêche, la protection des animaux, les épizooties et les denrées alimentaires, dans la mesure où l’OVF leur confie des missions d’exécution au cas par cas.
+
+<sup>2</sup> L’Administration des douanes peut demander aux autres organes de contrôle cités à l’al. 1 de la seconder dans l’exécution de ses tâches.
+
+### Art. 25 <a id="art-25"></a>
+
+Organes de police
+
+Les organes des polices cantonales et locales secondent l’OVF et les autorités chargées de l’exécution dans leurs tâches.
+
+### Art. 26 <a id="art-26"></a>
+
+Commission technique
+
+<sup>1</sup> Le Conseil fédéral nomme une Commission technique qui comprend sept à neuf membres. La commission se compose d’experts en zoologie, en botanique, en détention d’animaux sauvages et d’experts en protection de la nature dans les matières zoologiques et botaniques. Le Conseil fédéral nomme le président.
+
+<sup>2</sup> La commission technique conseille l’OVF pour toutes les questions liées à la convention et peut en tout temps lui faire des suggestions quant à l’exécution de celle-ci.
+
+## Section 4 Contrôles et mesures prises aux bureaux de douane
+
+### Art. 27 <a id="art-27"></a>
+
+Contrôles
+
+<sup>1</sup> Les types de contrôle sont:
+
+- a. le contrôle documentaire permettant de vérifier la validité formelle des documents prescrits qui accompagnent un lot;
+- b. le contrôle d’identité et le contrôle physique permettant de vérifier la correspondance entre les documents requis et les spécimens dont se compose le lot;
+- c. en cas de doute, le prélèvement d’échantillons permettant d’identifier les spécimens.
+
+<sup>2</sup> Si l’identification entraîne des frais, l’OVF:
+
+- a. peut facturer ceux-ci à l’importateur lorsque les indications données lors de la déclaration en douane ou figurant sur les documents étaient fausses, incomplètes ou trompeuses, et
+- b. peut exiger de la personne assujettie à l’obligation de déclarer le dépôt d’une caution en cas de soupçon de désignation incorrecte de l’espèce animale ou végétale.
+
+### Art. 28 <a id="art-28"></a>
+
+Tâches des bureaux de douane
+
+<sup>1</sup> Le bureau de douane appose le sceau de la douane sur les documents originaux et les copies accompagnant les lots de spécimens importés soumis à déclaration et fait parvenir les originaux au service désigné par l’OVF. Les copies sont remises à la personne assujettie à l’obligation de déclarer.
+
+<sup>2</sup> Le bureau de douane veille à ce que les lots déclarés:
+
+- a. soient acheminés vers les organes de contrôle désignés par l’OVF dans la mesure où l’art. 29, al. 1, le prévoit, et b. ne quittent l’emplacement officiel, que: 1. si les émoluments visés à l’art. 40 sont payés ou si leur paiement est assuré, et
+- 2. si le contrôle ordonné par le bureau de douane a été effectué et si les lots ont été libérés.
+
+### Art. 29 <a id="art-29"></a>
+
+Contrôle des lots à l’importation
+
+<sup>1</sup> Le DFE détermine les animaux, les plantes et les produits qui sont soumis systématiquement au contrôle documentaire, au contrôle d’identité et au contrôle physique. Dans tous les autres cas, l’OVF ou l’un des organes de contrôle mandaté par lui effectue un contrôle documentaire.
+
+<sup>2</sup> Dans certains cas, l’OVF peut ordonner au Service des contrôles CITES de ne contrôler les spécimens d’animaux non vivants figurant aux annexes II et III que par sondage, à condition:
+
+- a. que les lots soient régulièrement expédiés à des entreprises commerciales visées à l’art. 6, et
+- b. que ces entreprises contrôlent de manière réglementaire leurs effectifs de spécimens.
+
+<sup>3</sup> L’OVF détermine dans une directive technique les plantes qui doivent subir un contrôle et le type de contrôle qu’elles doivent subir ainsi que la fréquence de ces contrôles.
+
+<sup>4</sup> Lorsque les lots doivent être présentés au Service des contrôles CITES en dehors de l’emplacement officiel, ils sont acheminés dans les deux jours ouvrables vers ce service. Les lots ne doivent pas être modifiés avant le contrôle.
+
+<sup>5</sup> L’OVF peut convenir d’un lieu de contrôle dans un accord avec les destinataires agréés au sens de l’art. 101 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^art_29-1] et avec un entreposeur au sens de l’art. 52 de la loi du 18 mars 2005 sur les douanes[^art_29-2]. L’accord doit préciser les modalités du stockage des spécimens jusqu’au contrôle et spécifier les inscriptions requises.
+
+<sup>6</sup> D’entente avec l’Administration des douanes, l’OVF peut déléguer le contrôle des documents et des lots aux organes des douanes.
+
+<sup>7</sup> Si le lot ne donne pas lieu à contestation, il est libéré par les organes de contrôle compétents.
+
+[^art_29-1]: RS 631.01 
+[^art_29-2]: RS 631.0 
+
+### Art. 30 <a id="art-30"></a>
+
+Transit
+
+En cas de suspicion, les organes de contrôle peuvent contrôler les lots en transit par sondage.
+
+### Art. 31 <a id="art-31"></a>
+
+Dépôt franc sous douane
+
+<sup>1</sup> Si des lots de spécimens inscrits aux annexes I à III de la convention sont entreposés dans un dépôt franc sous douane, ils sont contrôlés conformément aux dispositions applicables en cas d’importation.
+
+<sup>2</sup> La personne assujettie à l’obligation de déclarer doit déclarer au bureau de douane les envois au moment de leur entreposage en lui présentant les permis et certificats requis.
+
+<sup>3</sup> Lorsqu’un lot est sorti de l’entrepôt à des fins d’exportation, l’art. 32 est applicable.
+
+<sup>4</sup> En cas de suspicion, les organes de contrôle peuvent effectuer des contrôles par sondage dans les entrepôts ou lors des sorties d’entrepôts.
+
+### Art. 32 <a id="art-32"></a>
+
+Exportation
+
+<sup>1</sup> Les bureaux de douane effectuent un contrôle documentaire et attestent l’exportation avec un sceau officiel si elle est jugée régulière.
+
+<sup>2</sup> Les organes de contrôle peuvent effectuer un contrôle d’identité et un contrôle physique.
+
+### Art. 33 <a id="art-33"></a>
+
+Contestation de lots
+
+<sup>1</sup> Les organes de contrôle contestent les lots:
+
+- a. qui ne répondent pas aux exigences;
+- b. dont on soupçonne qu’ils contiennent des spécimens illégalement mis dans le commerce, ou
+- c. dont il s’avère qu’ils n’ont pas été déclarés.
+
+<sup>2</sup> Ils ordonnent selon les circonstances une des mesures suivantes:
+
+- a. le séquestre;
+- b. la libération sous réserve;
+- c. le refoulement, ou
+- d. la confiscation.
+
+<sup>3</sup> Tant que le lot n’est pas confisqué ou tant qu’une déclaration de renonciation de la personne assujettie à l’obligation de déclarer ou de son mandant n’a pas été présentée, les coûts afférents à l’hébergement des animaux ou à l’entreposage des lots contestés de même que les coûts d’élimination sont à la charge de la personne assujettie à l’obligation de déclarer.
+
+### Art. 34 <a id="art-34"></a>
+
+Séquestre
+
+<sup>1</sup> Les organes de contrôle séquestrent les lots:
+
+- a. lorsque leur renvoi à l’expéditeur est impossible;
+- b. lorsque leur renvoi ne saurait être exigé en vertu des prescriptions régissant la protection des animaux;
+- c. lorsqu’il y a lieu de soupçonner qu’ils font l’objet d’un commerce illégal, ou
+- d. lorsque les permis ou certificats exigés par la convention ne sont pas présentés lors du transit ou de l’exportation.
+
+<sup>2</sup> En cas de transit aux aéroports nationaux, ils séquestrent les lots si des spécimens inscrits à l’annexe I de la convention ou des animaux vivants ont été contestés.
+
+<sup>3</sup> Tant que la décision concernant l’une des mesures prévues à l’art. 33, al. 2, let. b à d, n’est pas tombée ou tant que le lot n’a pas été libéré, les organes d’exécution hébergent ou entreposent les spécimens séquestrés, aux frais et aux risques de la personne assujettie à l’obligation de déclarer. Ils peuvent exiger le versement d’une caution à cet effet.
+
+<sup>4</sup> Les organes de contrôle statuent, selon le cas, au sens de l’art. 35 ou 36 ou libèrent le lot.
+
+### Art. 35 <a id="art-35"></a>
+
+Refoulement, libération sous réserve
+
+Si les lots ou les documents ne s’écartent que de manière marginale de leur état réglementaire, les organes de contrôle peuvent prononcer un refoulement ou une libération sous réserve.
+
+### Art. 36 <a id="art-36"></a>
+
+Confiscation
+
+<sup>1</sup> L’OVF confisque les lots:
+
+- a. si l’émission de permis et de certificats n’est pas possible au regard des dispositions de la convention, ou
+- b. si les documents manquants ne sont pas présentés dans le délai imparti par les organes de contrôle.
+
+<sup>2</sup> Les spécimens confisqués sont renvoyés au pays exportateur après l’avoir consulté et aux frais de celui-ci ou transportés dans un centre de protection ou dans un autre endroit que l’OVF juge approprié et conforme aux buts visés par la convention.
+
+<sup>3</sup> Lorsque l’élimination de spécimens confisqués s’impose, les dispositions de l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux[^art_36-1] sont applicables.
+
+[^art_36-1]: RS 916.441.22  
+
+### Art. 37 <a id="art-37"></a>
+
+Mise en vente
+
+L’OVF peut mettre en vente les spécimens confisqués si la convention le permet et pour autant que le bénéfice serve à soutenir des projets de recherche et d’application visant à atteindre les objectifs de la convention, si possible dans les pays d’origine des spécimens confisqués.
+
+## Section 5 Contrôles et mesures en Suisse
+
+### Art. 38 <a id="art-38"></a>
+
+Contrôles
+
+<sup>1</sup> L’OVF ou les organes de contrôle qu’il a mandatés peuvent vérifier la légalité de l’acquisition des spécimens inscrits aux annexes I à III et consulter les registres de contrôle des effectifs.
+
+<sup>2</sup> Ils peuvent prélever des échantillons aux fins d’identifier des spécimens. Si les indications données étaient fausses, incomplètes ou trompeuses, l’OVF peut facturer les coûts de l’identification au propriétaire.
+
+<sup>3</sup> Si l’OVF ou les organes de contrôle constatent que le contrôle des effectifs n’est pas effectué de manière réglementaire, alors qu’il est requis, ils peuvent, sous menace de sanction, fixer un délai pour l’instauration d’un contrôle réglementaire des effectifs.
+
+<sup>4</sup> Pour exercer leur fonction, l’OVF et les organes de contrôle ont accès à tous les locaux et installations hébergeant des animaux ou contenant des plantes et des produits.
+
+### Art. 39 <a id="art-39"></a>
+
+Mesures suite aux contrôles
+
+<sup>1</sup> Si les documents valables ne sont pas présentés ou si la preuve de la légalité de leur acquisition n’est pas apportée, les spécimens figurant aux annexes I à III sont séquestrés par les organes de contrôle.
+
+<sup>2</sup> Un délai d’un mois peut être accordé au propriétaire des spécimens séquestrés pour présenter les documents manquants ou apporter la preuve de la légalité de leur acquisition.
+
+<sup>3</sup> Si les documents prescrits n’ont pas été produits ou si la preuve de l’acquisition légale n’a pas été apportée dans ce délai, l’OVF confisque les spécimens. Dans des cas motivés, le délai peut être prolongé sur demande écrite du propriétaire.
+
+## Section 6 Emoluments
+
+### Art. 40 <a id="art-40"></a>
+
+<sup>1</sup> Les émoluments perçus pour les décisions et prestations de l’OVF sont fixés par l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office vétérinaire fédéral[^art_40-1].
+
+<sup>2</sup> Les coûts afférents aux mesures prises suite à des contestations doivent être supportés par la personne assujettie à l’obligation de déclarer.
+
+<sup>3</sup> Pour les décisions et les prestations liées à l’exécution de la présente ordonnance, les cantons peuvent percevoir des émoluments selon le droit cantonal.
+
+[^art_40-1]: RS 916.472 
+
+## Section 7 Procédure pénale
+
+### Art. 41 <a id="art-41"></a>
+
+L’Administration des douanes décerne et exécute sur mandat de l’OVF les mandats de répression et les prononcés pénaux sanctionnant les infractions pour lesquelles elle a mené l’enquête.
+
+## Section 8 Dispositions finales
+
+### Art. 42 <a id="art-42"></a>
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 19 août 1981 sur la conservation des espèces est abrogée[^art_42-1].
+
+[^art_42-1]: [RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635, 1998 708 ch. II 1822 art. 27, 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33, 2007 1469 annexe 4 ch. 8] 
+
+### Art. 43 <a id="art-43"></a>
+
+Dispositions transitoires
+
+<sup>1</sup> Les spécimens visés à l’art. 8, al. 1, let. a à d, qui se trouvent dans des entrepôts ouverts ou dans des dépôts francs sous douane, peuvent être exportés jusqu’au 31 décembre 2007 sans permis.
+
+<sup>2</sup> Pour les spécimens visés à l’art. 8, al. 1, let. a à d stockés avant mais restant après le 31 décembre 2007 dans des entrepôts ouverts ou des dépôts francs sous douane, une demande de permis d’importation doit être déposée à l’OVF avant cette date.
+
+### Art. 44 <a id="art-44"></a>
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2007.
