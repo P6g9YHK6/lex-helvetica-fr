@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [810.21](810.21%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20transplantation%20d%27organes%2C%20de%20tissus%20et%20de%20cellules%20%28Loi%20sur%20la%20transplantation%29.md) | Loi fédérale du 8 octobre 2004 sur la transplantation d'organes, de tissus et de cellules (Loi sur la transplantation) |  | 2007-07-01 | 2007-07-01 ([RO 2007 1935](https://fedlex.data.admin.ch/eli/oc/2007/279)) |
+| [810.211](810.211%20Ordonnance%20sur%20la%20transplantation%20d%27organes%2C%20de%20tissus%E2%80%A6%20%28Ordonnance%20sur%20la%20transplantation%29.md) | Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation) |  | 2007-07-01 | 2007-07-01 ([RO 2007 1961](https://fedlex.data.admin.ch/eli/oc/2007/280)) |
