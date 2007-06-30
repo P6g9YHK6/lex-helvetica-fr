@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/fr"
-version_date: "2007-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070701/fr"
+version_date: "2007-07-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 20 février 2007)
+du 18 décembre 1987 (Etat le 1er juillet 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -206,15 +206,19 @@ Sont réservées les dispositions impératives du droit suisse qui, en raison de
 
 [^art_20-1]: RS 210
 
-#### II. Siège et établissement des sociétés
+#### II. Siège et établissement des sociétés et des trusts
 
-##### Art. 21 <a id="art-21"></a>
+##### Art. 21[^art_21-1] <a id="art-21"></a>
 
-<sup>1</sup> Pour les sociétés, le siège vaut domicile.
+<sup>1</sup> Pour les sociétés et pour les trusts au sens de l’art. 149*a*, le siège vaut domicile.
 
 <sup>2</sup> Le siège d’une société est réputé se trouver au lieu désigné dans les statuts ou dans le contrat de société. A défaut de désignation, le siège d’une société se trouve au lieu où la société est administrée en fait.
 
-<sup>3</sup> L’établissement d’une société se trouve dans l’Etat dans lequel elle a son siège ou une succursale.
+<sup>3</sup> Le siège d’un trust est réputé se trouver au lieu de son administration désigné dans les termes du trust par écrit ou sous une autre forme qui permet d’en établir la preuve par un texte. A défaut de désignation, le siège se trouve au lieu où le trust est administré en fait.
+
+<sup>4</sup> L’établissement d’une société ou d’un trust se trouve dans l’Etat dans lequel se trouve son siège ou dans un Etat dans lequel se trouve une de ses succursales.
+
+[^art_21-1]: Nouvelle teneur selon l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juillet 2007 (RO 2007 2849 2853; FF 2006 561).
 
 #### III. Nationalité
 
@@ -1513,6 +1517,71 @@ Lorsque le créancier peut faire valoir sa créance contre plusieurs débiteurs,
 - d. lorsque la décision porte sur une prétention résultant de l’exploitation d’un établissement et qu’elle a été rendue au siège de l’établissement;
 - e. lorsque la décision porte sur un enrichissement illégitime, qu’elle a été rendue au lieu de l’acte ou au lieu du résultat et que le défendeur n’était pas domicilié en Suisse, ou
 - f. lorsque la décision porte sur une obligation délictuelle, qu’elle a été rendue au lieu de l’acte ou au lieu du résultat et que le défendeur n’était pas domicilié en Suisse.
+
+Chapitre 9*a*[^art_149-1] Trusts
+
+[^art_149-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juillet 2007 (RO 2007 2849 2853; FF 2006 561).
+
+#### I. Définition
+
+##### Art. 149*a* <a id="art-149a"></a>
+
+On entend par trusts les trusts constitués par acte juridique au sens de la Convention de La Haye du 1er juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^art_149a-1], indépendamment du fait que la preuve de ces trusts est apportée ou non par écrit au sens de l’art. 3 de ladite convention.
+
+[^art_149a-1]: RS 0.221.371
+
+#### II. Compétence
+
+##### Art. 149b <a id="art-149b"></a>
+
+<sup>1</sup> Dans les affaires relevant du droit des trusts, l’élection de for selon les termes du trust est déterminante. L’élection de for ou l’autorisation d’élire le for prévue dans les termes du trust ne doit être observée que si elle a eu lieu par écrit ou sous une autre forme qui permet d’en établir la preuve par un texte. Sauf stipulation contraire, l’élection de for est exclusive. L’art. 5, al. 2, s’applique par analogie.
+
+<sup>2</sup> Le tribunal élu ne peut décliner sa compétence:
+
+- a. si l’une des parties, le trust ou un trustee est domicilié, a sa résidence habituelle ou un établissement dans le canton où ce tribunal siège, ou
+- b. si une grande partie du patrimoine du trust se trouve en Suisse.
+
+<sup>3</sup> A défaut d’une élection de for valable ou lorsque l’élection de for n’est pas exclusive, un des tribunaux suisses suivants est compétent:
+
+- a. le tribunal du domicile ou, à défaut de domicile, celui de la résidence habituelle de la partie défenderesse;
+- b. le tribunal du siège du trust;
+- c. pour les actions découlant de l’exploitation d’un établissement en Suisse, le tribunal du lieu de cet établissement.
+
+<sup>4</sup> En cas de litige portant sur la responsabilité suite à l’émission publique de titres de participation et d’emprunts, une action peut en outre être intentée devant les tribunaux suisses du lieu d’émission. Cette compétence ne peut être exclue par une élection de for.
+
+#### III. Droit applicable
+
+##### Art. 149*c* <a id="art-149c"></a>
+
+<sup>1</sup> Le droit applicable aux trusts est régi par la Convention de La Haye du 1er juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^art_149c-1].
+
+<sup>2</sup> Le droit désigné par ladite convention est également déterminant dans les cas où, conformément à son art. 5, elle n’est pas applicable, et où, conformément à son art. 13, l’Etat n’est pas tenu de reconnaître un trust.
+
+[^art_149c-1]: RS 0.221.371
+
+#### IV. Dispositions spéciales concernant la publicité
+
+##### Art. 149*d* <a id="art-149d"></a>
+
+<sup>1</sup> Lorsque les biens d’un trust sont inscrits au nom d’un trustee dans le registre foncier, le registre des bateaux ou le registre des aéronefs, le lien avec un trust peut faire l’objet d’une mention.
+
+<sup>2</sup> Le lien avec un trust portant sur des droits de propriété intellectuelle enregistrés en Suisse est, sur demande, inscrit dans le registre pertinent.
+
+<sup>3</sup> Le lien avec un trust qui n’a pas fait l’objet d’une mention ou qui n’a pas été inscrit n’est pas opposable aux tiers de bonne foi.
+
+#### V. Décisions étrangères
+
+##### Art. 149*e* <a id="art-149e"></a>
+
+<sup>1</sup> Les décisions étrangères dans des affaires relevant du droit des trusts sont reconnues en Suisse lorsque:
+
+- a. elles ont été rendues par un tribunal valablement désigné selon l’art. 149*b*, al. 1;
+- b. elles ont été rendues dans l’Etat du domicile, de la résidence habituelle ou de l’établissement de la partie défenderesse;
+- c. elles ont été rendues dans l’Etat du siège du trust;
+- d. elles ont été rendues dans l’Etat dont le droit régit le trust, ou
+- e. elles sont reconnues dans l’Etat du siège du trust et la partie défenderesse n’était pas domiciliée en Suisse.
+
+<sup>2</sup> L’art. 165, al. 2, est applicable par analogie aux décisions étrangères relatives aux prétentions liées à l’émission publique de titres de participation et d’emprunts au moyen de prospectus, circulaires ou autres publications analogues.
 
 ## Chapitre 10 Sociétés
 
