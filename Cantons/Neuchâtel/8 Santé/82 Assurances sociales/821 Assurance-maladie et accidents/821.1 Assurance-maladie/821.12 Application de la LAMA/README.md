@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
+![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
 
 ## Actes
 
@@ -42,7 +42,9 @@
 | [821.125.60](821.125.60%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20section%20neuch%C3%A2teloise%20de%20l%27Association%20suisse%E2%80%A6.md) | Arrêté approuvant la convention conclue entre la section neuchâteloise de l'Association suisse des infirmières et infirmiers diplômés et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1992-02-12 | 1992-02-12 |
 | [821.125.61](821.125.61%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%202%20%C3%A0%20la%20convention%20conclue%20entre%20la%20section%20neuch%C3%A2teloise%E2%80%A6.md) | Arrêté approuvant l'avenant N° 2 à la convention conclue entre la section neuchâteloise de l'Association des infirmières et infirmiers diplômés et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1992-02-12 | 1992-02-12 |
 | [821.125.62](821.125.62%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20pour%20les%20homes.md) | Arrêté approuvant la convention neuchâteloise pour les homes |  | 2001-01-01 | 2001-01-01 |
-| [821.125.620](821.125.620%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%206%20%28tarifs%202007-2008%29%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20pour%20les%20homes%E2%80%A6.md) | Arrêté approuvant l'avenant N° 6 (tarifs 2007-2008) à la convention neuchâteloise pour les homes privés |  | 2005-03-09 | 2005-03-09 |
+| [821.125.620](821.125.620%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%206%20%28tarifs%202007-2008%29%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20pour%20les%20homes%E2%80%A6.md) | Arrêté approuvant l'avenant N° 6 (tarifs 2007-2008) à la convention neuchâteloise pour les homes privés |  | 2005-03-09 | 2007-07-04 |
+| [821.125.621](821.125.621%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20de%20prorogation%20%28tarifs%202007-2008%29%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20pour%E2%80%A6.md) | Arrêté approuvant l'avenant de prorogation (tarifs 2007-2008) à la convention neuchâteloise pour les homes publics |  | 2007-07-04 | 2007-07-04 |
+| [821.125.622](821.125.622%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20pour%20les%20homes.md) | Arrêté approuvant l'avenant à la convention neuchâteloise pour les homes |  | 2007-07-04 | 2007-07-04 |
 | [821.125.630](821.125.630%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20applicable%20dans%20les%20homes%20m%C3%A9dicalis%C3%A9s%20pour%20les%20assureurs-maladie%E2%80%A6.md) | Arrêté concernant le tarif applicable dans les homes médicalisés pour les assureurs-maladie non-signataires des conventions existantes |  | 1998-01-01 | 1998-01-01 |
 | [821.125.65](821.125.65%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20conclue%20entre%20la%20section%20Vaud-Neuch%C3%A2tel%20de%20l%27Association%20suisse%E2%80%A6.md) | Arrêté approuvant la convention conclue entre la section Vaud-Neuchâtel de l'Association suisse des sages-femmes et la Fédération cantonale neuchâteloise des sociétés de secours mutuels |  | 1989-05-10 | 1989-05-10 |
 | [821.125.66](821.125.66%20Arr%C3%AAt%C3%A9%20approuvant%20le%20tarif%20des%20sages-femmes.md) | Arrêté approuvant le tarif des sages-femmes |  | 1989-05-10 | 1989-05-10 |
@@ -74,4 +76,5 @@
 | [821.128.13](821.128.13%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20intercantonale%20d%27hospitalisation%20hors%20canton%20conclue%E2%80%A6.md) | Arrêté approuvant la convention intercantonale d'hospitalisation hors canton conclue entre les cantons de Fribourg, Genève, Jura, Neuchâtel, Tessin, Valais et Vaud |  | 2001-11-07 | 2001-11-07 |
 | [821.129](821.129%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20des%20soins%20%C3%A0%20domicile.md) | Arrêté approuvant la convention neuchâteloise des soins à domicile |  | 2005-01-01 | 2005-01-01 |
 | [821.129.01](821.129.01%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20des%20soins%20%C3%A0%20domicile.md) | Arrêté approuvant l'annexe 1 à la convention neuchâteloise des soins à domicile |  | 2005-01-01 | 2005-01-01 |
+| [821.129.02](821.129.02%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20de%20prorogation%20%28tarifs%202007-2008%29%20de%20l%27annexe%20%C3%A0%20la%20convention%E2%80%A6.md) | Arrêté approuvant l'avenant de prorogation (tarifs 2007-2008) de l'annexe à la convention neuchâteloise de soins à domicile |  | 2007-07-04 | 2007-07-04 |
 | [821.129.1](821.129.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20applicable%20par%20les%20services%20de%20soins%20%C3%A0%20domicile%20pour%E2%80%A6.md) | Arrêté concernant le tarif applicable par les services de soins à domicile pour les assureurs-maladie non-signataires de la convention neuchâteloise des soins à domicile |  | 1999-01-01 | 1999-01-01 |
