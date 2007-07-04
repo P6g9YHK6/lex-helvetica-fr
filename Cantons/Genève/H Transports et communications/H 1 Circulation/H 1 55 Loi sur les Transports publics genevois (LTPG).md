@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2006-01-01"
+version_date: "2007-07-05"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -30,9 +30,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Les TPG sont dotés de la personnalité juridique et sont autonomes dans les limites fixées par la présente loi. Siège 2 Leur siège est à Genève. Surveillance 3 Ils sont placés sous la surveillance du Conseil d'Etat et de l'autorité fédérale compétente.
 
-### Art. 3 Capital de dotation <a id="art-3"></a>
+### Art. 3(8) Capital de dotation <a id="art-3"></a>
 
-1 Le capital de dotation des TPG est de 20 millions de francs, fournis par l'Etat de Genève. 2 Cette dotation, nominative et inaliénable, est inscrite au bilan des TPG sous rubrique : « Etat de Genève, capital de dotation 20 000 000 F ». 3 Le capital de dotation porte intérêt annuellement au taux fixe de 5%.
+1 Le capital de dotation des TPG est de 44 000 000 F, fournis par l'Etat de Genève. 2 Cette dotation, nominative et inaliénable, est inscrite au bilan des TPG sous rubrique « Etat de Genève, capital de dotation 44 000 000 F ». 3 Le capital de dotation porte intérêt annuellement selon des conditions fixées par le Conseil d'Etat.
 
 ### Art. 4 Patrimoine <a id="art-4"></a>
 
@@ -258,7 +258,7 @@ Sont soumis à l'approbation du Conseil d'Etat :
 
 2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d'Etat. 3 Le rapport annuel sur la réalisation de l'offre contient, la dernière et l'avant-dernière année du contrat de prestations, une synthèse relative à la période du contrat de prestations déjà écoulée.
 
-## Titre IV Dispositions transitoires et entrée en vigueur
+## Titre IV Dispositions finales et transitoires
 
 ### Art. 39 Reprise des biens de la CGTE - Conditions <a id="art-39"></a>
 
@@ -291,8 +291,11 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 1/1, 1/5 | 08.06.1995 | 29.07.1995 |
 | 3. a. : 30, 37/f-g; | 28.06.1996 | 24.08.1996 |
+| n. : (d. : 1/6-7 | 1/7-8) 1/6, |
+| (d. : 19/h-s | 19/i-t) 19/h, |
+| (d. : 37/b, d, e, h | 37/g-j) 37/b-f; |
 
-n. : (d. : 1/6-71/7-8) 1/6, (d. : 19/h-s19/i-t) 19/h, (d. : 37/b, d, e, h37/g-j) 37/b-f; n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
+n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
 
 | 4. n.t. : 9/1a | 19.12.1997 | 07.02.1998 |
 |---|---|---|
@@ -303,3 +306,4 @@ n. : (d. : 1/6-71/7-8) 1/6, (d. : 19/h-s19/i-t) 19/h, (d. : 37/b, d, e, h37/g-j)
 
 | 7. n.t. : 28/3 | 15.12.2005 | 01.01.2006 |
 |---|---|---|
+| 8. n.t. : 3 | 17.11.2006 | 05.07.2007 |
