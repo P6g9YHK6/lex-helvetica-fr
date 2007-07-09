@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 109](https://img.shields.io/badge/Actes-109-A3261F)
+![Actes: 110](https://img.shields.io/badge/Actes-110-A3261F)
 
 ## Actes
 
@@ -84,6 +84,7 @@
 | [0.946.295.581](0.946.295.581%20Accord%20de%20commerce%2C%20de%20promotion%20et%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%E2%80%A6%20%281976%29.md) | Accord de commerce, de promotion et protection des investissements et de coopération économique et technique du 9 septembre 1976 entre la Confédération suisse et la République islamique de Mauritanie |  | 1978-05-30 | 1978-05-30 ([RO 1978 1197](https://fedlex.data.admin.ch/eli/oc/1978/1197_1197_1197)) |
 | [0.946.295.631](0.946.295.631%20Accord%20commercial%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%281950%29.md) | Accord commercial du 2 septembre 1950 entre la Confédération suisse et les États-Unis du Mexique |  | 1950-09-02 | 1950-09-02 ([RO 1950 915](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.295.651](0.946.295.651%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20la%20R%C3%A9publique%20de%20Moldova%20%281995%29.md) | Accord de commerce et de coopération économique du 30 novembre 1995 entre la Confédération suisse et la République de Moldova |  | 1996-09-01 | 1996-09-01 ([RO 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
+| [0.946.295.734](0.946.295.734%20%C3%89change%20de%20notes%20confirmant%20la%20validit%C3%A9%20avec%20le%20Mont%C3%A9n%C3%A9gro%20de%20l%27accord%20de%20commerce%E2%80%A6%20%282007%29.md) | Échange de notes des 29 juin/10 juillet 2007 confirmant la validité entre la Suisse et le Monténégro de l'accord du 21 novembre 2001 de commerce et de coopération économique entre la Confédération suisse et la République fédérale de Yougoslavie |  | 2007-07-10 | 2007-07-10 ([RO 2008 1755](https://fedlex.data.admin.ch/eli/oc/2008/258)) |
 | [0.946.295.741](0.946.295.741%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20la%20R%C3%A9publique%20populaire%20du%20Mozambique%20%281979%29.md) | Accord de commerce et de coopération économique du 22 octobre 1979 entre la Confédération suisse et la République populaire du Mozambique |  | 1980-09-30 | 1980-09-30 ([RO 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
 | [0.946.295.891](0.946.295.891%20Accord%20de%20commerce%2C%20d%27investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord de commerce, d'investissements et de coopération technique du 28 mars 1962 entre la Confédération Suisse et la République du Niger (avec échange de lettres) |  | 1962-11-17 | 1962-11-17 ([RO 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
 | [0.946.296.142](0.946.296.142%20Arrangement%20commercial%20avec%20la%20Nouvelle-Z%C3%A9lande%20%281938%29.md) | Arrangement commercial du 5 mai 1938 entre la Suisse et la Nouvelle-Zélande |  | 1938-05-05 | 1938-05-05 ([RO 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
