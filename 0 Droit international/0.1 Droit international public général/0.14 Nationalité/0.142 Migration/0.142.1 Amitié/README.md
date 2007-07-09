@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 163](https://img.shields.io/badge/Actes-163-A3261F)
+![Actes: 164](https://img.shields.io/badge/Actes-164-A3261F)
 
 ## Domaines
 
@@ -127,6 +127,7 @@
 | [0.142.115.659](0.142.115.659%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Moldova%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%E2%80%A6%20%282003%29.md) | Accord du 6 novembre 2003 entre le Conseil fédéral suisse et le Gouvernement de la République de Moldova relatif à la réadmission des personnes en situation irrégulière |  | 2004-06-01 | 2004-06-01 ([RO 2004 2783](https://fedlex.data.admin.ch/eli/oc/2004/344)) |
 | [0.142.115.677](0.142.115.677%20Accord%20avec%20le%20Gouvernement%20de%20S.A.S.%20le%20Prince%20Souverain%20de%20Monaco%20r%C3%A9glant%20l%27%C3%A9change%E2%80%A6%20%281996%29.md) | Accord du 25 mars 1996 entre le Conseil fédéral suisse et le Gouvernement de S.A.S. le Prince Souverain de Monaco réglant l'échange de stagiaires |  | 1996-03-25 | 1996-03-25 ([RO 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.731](0.142.115.731%20%C3%89change%20de%20notes%20confirmant%20la%20validit%C3%A9%20avec%20le%20Mont%C3%A9n%C3%A9gro%20de%20la%20convention%20d%27%C3%A9tablissement%E2%80%A6%20%282007%29.md) | Échange de notes des 29 juin/10 juillet 2007 confirmant la validité entre la Suisse et le Monténégro de la convention d'établissement et consulaire du 16 février 1888 entre la Suisse et la Serbie |  | 2007-07-10 | 2007-07-10 ([RO 2008 1735](https://fedlex.data.admin.ch/eli/oc/2008/249)) |
+| [0.142.115.739](0.142.115.739%20Echange%20de%20notes%20confirmant%20la%20validit%C3%A9%20avec%20le%20Mont%C3%A9n%C3%A9gro%20de%20l%27accord%20avec%20le%20Gouvernement%E2%80%A6%20%282007%29.md) | Echange de notes des 29 juin/10 juillet 2007 confirmant la validité entre la Suisse et le Monténégro de l'accord du 3 juillet 1997 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale de Yougoslavie relatif au rapatriement et à la réadmission de ressortissants suisses et yougoslaves sous obligation de départ |  | 2007-07-10 | 2007-07-10 ([RO 2008 1737](https://fedlex.data.admin.ch/eli/oc/2008/250)) |
 | [0.142.115.772](0.142.115.772%20%C3%89change%20de%20notes%20avec%20la%20Namibie%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%E2%80%A6%20%281995%29.md) | Échange de notes des 31 août/18 septembre 1995 entre la Suisse et la Namibie concernant la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-10-18 | 1995-10-18 ([RO 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.981](0.142.115.981%20Trait%C3%A9%20concernant%20le%20Spitzberg%20%28Norv%C3%A8ge%29.md) | Traité du 9 février 1920 concernant le Spitzberg (Norvège) (avec annexe) |  | 1925-06-30 | 2001-01-26 ([RO 2001 264](https://fedlex.data.admin.ch/eli/oc/2001/54)) |
 | [0.142.115.987](0.142.115.987%20Arrangement%20avec%20la%20Norv%C3%A8ge%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281986%29.md) | Arrangement du 14 août 1986 entre la Suisse et la Norvège relatif à l'échange de stagiaires |  | 1986-08-14 | 1986-08-14 ([RO 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
