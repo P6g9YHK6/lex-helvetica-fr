@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [0.443.2](0.443.2%20Convention%20europ%C3%A9enne%20sur%20la%20coproduction%20cin%C3%A9matographique%20%281992%29.md) | Convention européenne du 2 octobre 1992 sur la coproduction cinématographique (avec annexes) |  | 1994-04-01 | 2007-03-14 ([RO 2007 1397](https://fedlex.data.admin.ch/eli/oc/2007/242)) |
 | [0.443.923.2](0.443.923.2%20Accord%20avec%20le%20Gouvernement%20du%20Canada%20sur%20les%20relations%20cin%C3%A9matographiques%20et%20audiovisuelles%20%281987%29.md) | Accord du 22 octobre 1987 entre le Conseil fédéral suisse et le Gouvernement du Canada sur les relations cinématographiques et audiovisuelles (avec annexe) |  | 1988-04-07 | 1988-04-07 ([RO 1988 1351](https://fedlex.data.admin.ch/eli/oc/1988/1351_1351_1351)) |
 | [0.443.934.9](0.443.934.9%20Accord%20cin%C3%A9matographique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20%282004%29.md) | Accord cinématographique du 7 décembre 2004 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République française (avec annexes) |  | 2005-10-01 | 2005-10-01 ([RO 2005 4671](https://fedlex.data.admin.ch/eli/oc/2005/613)) |
+| [0.443.945.4](0.443.945.4%20Accord%20de%20coproduction%20cin%C3%A9matographique%20avec%20l%27Italie%20%281990%29.md) | Accord de coproduction cinématographique du 15 mai 1990 entre la Suisse et l'Italie |  | 1993-12-23 | 2007-07-10 ([RO 2007 4109](https://fedlex.data.admin.ch/eli/oc/2007/546)) |
