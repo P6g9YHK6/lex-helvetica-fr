@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.360.123.1](0.360.123.1%20Accord%20avec%20le%20Conseil%20des%20ministres%20de%20la%20R%C3%A9publique%20d%27Albanie%20sur%20la%20coop%C3%A9ration%20polici%C3%A8re%E2%80%A6%20%282005%29.md) | Accord du 21 septembre 2005 entre le Conseil fédéral suisse et le Conseil des ministres de la République d'Albanie sur la coopération policière en matière de lutte contre la criminalité |  | 2007-07-18 | 2007-07-18 ([RO 2007 3911](https://fedlex.data.admin.ch/eli/oc/2007/518)) |
 | [0.360.136.1](0.360.136.1%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20transfrontali%C3%A8re%E2%80%A6%20%281999%29.md) | Accord du 27 avril 1999 entre la Confédération suisse et la République fédérale d'Allemagne relatif à la coopération transfrontalière en matière policière et judiciaire (Ac. entre la Suisse et l'Allemagne en matière de police) |  | 2002-03-01 | 2002-03-01 ([RO 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
 | [0.360.163.1](0.360.163.1%20Accord%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20la%20R%C3%A9publique%20d%27Autriche%20et%20la%20Principaut%C3%A9%E2%80%A6%20%281999%29.md) | Accord du 27 avril 1999 entre la Confédération suisse, la République d'Autriche et la Principauté de Liechtenstein concernant la coopération transfrontalière des autorités compétentes en matière de sécurité et de douane |  | 2001-07-01 | 2001-07-01 ([RO 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
 | [0.360.349.1](0.360.349.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%20%C3%A0%20la%20coop%C3%A9ration%E2%80%A6%20%28avec%20d%C3%A9cl.%20commune%29.md) | Accord du 11 mai 1998 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière (avec décl. commune) |  | 2000-09-01 | 2000-09-01 ([RO 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
