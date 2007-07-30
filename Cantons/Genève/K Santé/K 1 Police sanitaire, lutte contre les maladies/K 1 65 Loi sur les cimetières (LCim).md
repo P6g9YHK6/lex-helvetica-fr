@@ -4,13 +4,13 @@ nr: "K 1 65"
 title: "Loi sur les cimetières"
 short: "LCim"
 link: "https://www.lexfind.ch/fe/de/tol/31386"
-version_date: "1999-03-20"
+version_date: "2007-07-31"
 type: "Loi"
 in_force_since: "1999-03-20"
 source_format: "pdf"
 ---
 
-# Loi sur les cimetières
+# Loi sur les cimetières (LCim)
 
 Tableau historique
 
@@ -22,11 +22,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 <a id="art-1"></a>
 
-1 Les cimetières sont des propriétés communales. 2 Ils sont soumis à l'autorité, police et surveillance des administrations municipales. 3 Les cimetières actuellement existants qui n'appartiennent pas aux communes ne peuvent continuer à être utilisés qu'avec l'autorisation du Conseil d'Etat.
+1 Les cimetières sont des propriétés communales. 2 Ils sont soumis à l'autorité, police et surveillance des administrations municipales. 3 Les cimetières transfrontaliers déjà utilisés sur territoire étranger au jour de l'entrée en vigueur de la présente disposition peuvent bénéficier, pour leur extension sur le territoire du canton, d'une autorisation accordée par le Conseil d'Etat.(6)
 
 ## Art. 2 <a id="art-2"></a>
 
-Tous les lieux de sépulture sont soumis à la surveillance du département des institutions (ci-après : département), pour tout ce qui concerne la police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département des institutions (5) (ci-après : département), pour tout ce qui concerne la police des inhumations.
 
 ## Art. 3 <a id="art-3"></a>
 
@@ -72,14 +72,17 @@ Aucun corps ne peut être inhumé ou incinéré avant la déclaration du décès
 
 Lorsque l'inhumation se fait dans un cimetière autre que celui de la commune où le décès a eu lieu, le corps ne peut être transporté qu'avec l'autorisation du département.
 
-## Art. 7(3) <a id="art-7"></a>
+## Art. 7(6) <a id="art-7"></a>
+
+Toute personne, et notamment les ministres des cultes, sont libres de faire, dans l'enceinte des cimetières ou à sa proximité immédiate, lors de l'inhumation d'un corps, les cérémonies, offices ou discours qui leur sont demandés par les parents ou amis du défunt dans le cadre des prescriptions légales relatives à l'ordre public.
 
 ## Art. 8 <a id="art-8"></a>
 
 1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre régulier et déterminé d'avance, sans aucune distinction de culte ou autre. 2 Ne sont pas compris dans cette règle :
 
 - a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par l'autorité municipale;
-- b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le Conseil d'Etat.
+- b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le Conseil d'Etat;
+- c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui peuvent être autorisés par le Conseil d'Etat, à l'initiative de la commune concernée, dans un ou plusieurs quartiers réservés aux concessions.(6) 3 Les cimetières, y compris les quartiers visés à l'alinéa 2, lettre c, sont aménagés sans aucune délimitation particulière entre les différents quartiers qui doivent rester libres d'accès à tous les visiteurs et ne comporter aucune construction ou signe distinctif autre que les décorations usuellement admises par l'autorité municipale.(6)
 
 ## Art. 9 <a id="art-9"></a>
 
@@ -110,3 +113,5 @@ Création du RSG
 |---|---|---|
 | 3. n. : 4A; n.t. : 4; a. : 7 | 19.06.1997 | 23.08.1997 |
 | 4. n. : 3A-3C, 11 | 22.01.1999 | 20.03.1999 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (2) | 28.02.2006 | 28.02.2006 |
+| 6. n. : 7, 8/2c, 8/3; n.t. : 1/3 | 25.05.2007 | 31.07.2007 |
