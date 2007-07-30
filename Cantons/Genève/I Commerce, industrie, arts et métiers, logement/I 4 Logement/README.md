@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [I 4 05](I%204%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20le%20logement%20et%20la%20protection%20des%20locataires%20%28LGL%29.md) | Loi générale sur le logement et la protection des locataires | LGL | 2004-03-20 | 2007-06-19 |
 | [I 4 05.01](I%204%2005.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20le%20logement%20et%20la%20protection%20des%20locataires%20%28RGL%29.md) | Règlement d'exécution de la loi générale sur le logement et la protection des locataires | RGL | 2005-02-24 | 2006-05-04 |
+| [I 4 06](I%204%2006%20Loi%20pour%20la%20construction%20de%20logements%20d%27utilit%C3%A9%20publique%20%28LUP%29.md) | Loi pour la construction de logements d'utilité publique | LUP | 2007-07-31 | 2007-07-31 |
 | [I 4 07](I%204%2007%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20contrats-cadres%20de%20baux%20%C3%A0%20loyer%20et%20leur%E2%80%A6%20%28LaLCBL%29.md) | Loi d'application de la loi fédérale sur les contrats-cadres de baux à loyer et leur déclaration de force obligatoire générale | LaLCBL | 1997-11-15 | 1997-11-15 |
 | [I 4 10](I%204%2010%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28LGFL%29.md) | Loi protégeant les garanties fournies par les locataires | LGFL | 1994-01-01 | 2007-01-27 |
 | [I 4 10.01](I%204%2010.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28RGFL%29.md) | Règlement d’exécution de la loi protégeant les garanties fournies par les locataires | RGFL | 1986-10-23 | 1986-10-23 |
