@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [431.841](431.841%20Ordonnance%20sur%20le%20Registre%20f%C3%A9d%C3%A9ral%20des%20b%C3%A2timents%20et%20des%20logements.md) | Ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements |  | 2000-07-01 | 2005-08-01 ([RO 2005 3381](https://fedlex.data.admin.ch/eli/oc/2005/490)) |
+| [431.841](431.841%20Ordonnance%20sur%20le%20Registre%20f%C3%A9d%C3%A9ral%20des%20b%C3%A2timents%20et%20des%20logements.md) | Ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements |  | 2000-07-01 | 2007-08-01 ([RO 2007 3399](https://fedlex.data.admin.ch/eli/oc/2007/413)) |
