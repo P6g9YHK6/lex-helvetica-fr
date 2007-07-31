@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [C 2 05.32](C%202%2005.32%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20d%27encadreur%20%28RAEE%29.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage d'encadreur | RAEE | 2005-04-02 | 2005-04-02 |
 | [C 2 05.35](C%202%2005.35%20R%C3%A8glement%20concernant%20l%E2%80%99apprentissage%20et%20l%E2%80%99examen%20de%20fin%20d%E2%80%99apprentissage%20de%20la%20profession%E2%80%A6%20%28RAEPP%29.md) | Règlement concernant l’apprentissage et l’examen de fin d’apprentissage de la profession de préparateur et préparatrice en pharmacie | RAEPP | 2005-04-02 | 2006-09-01 |
 | [C 2 05.37](C%202%2005.37%20R%C3%A8glement%20concernant%20la%20formation%20en%20emploi%20menant%20au%20dipl%C3%B4me%20cantonal%20de%20conceptrice%E2%80%A6%20%28RFCW%29.md) | Règlement concernant la formation en emploi menant au diplôme cantonal de conceptrice ou concepteur en communication WEB | RFCW | 2003-03-27 | 2003-03-27 |
+| [C 2 06](C%202%2006%20Accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6%20%28accord%20sur%20les%20%C3%A9coles%20professionnelles%2C%20AEPr%29.md) | Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles) | AEPr | 2007-08-01 | 2007-08-01 |
 | [C 2 06.0](C%202%2006.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%E2%80%A6%20%28accord%20sur%20les%20%C3%A9coles%20professionnelles%2C%20L-AEPr%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles) | L-AEPr | 2007-07-31 | 2007-07-31 |
 | [C 2 08](C%202%2008%20Loi%20sur%20la%20formation%20continue%20des%20adultes%20%28LFCA%29.md) | Loi sur la formation continue des adultes | LFCA | 2002-07-27 | 2007-01-27 |
 | [C 2 08.01](C%202%2008.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20formation%20continue%20des%20adultes%20%28RFCA%29.md) | Règlement d’application de la loi sur la formation continue des adultes | RFCA | 2005-04-02 | 2005-04-02 |
