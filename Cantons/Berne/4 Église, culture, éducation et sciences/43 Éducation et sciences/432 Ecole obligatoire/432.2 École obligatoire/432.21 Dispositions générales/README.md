@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [432.210](432.210%20Loi%20sur%20l%27%C3%A9cole%20obligatoire%20%28LEO%29.md) | Loi sur l'école obligatoire | LEO | 2005-09-01 | 2007-01-01 |
-| [432.211.1](432.211.1%20Ordonnance%20sur%20l%27%C3%A9cole%20obligatoire%20%28OEO%29.md) | Ordonnance sur l'école obligatoire | OEO | 2005-08-01 | 2005-08-01 |
-| [432.213.11](432.213.11%20Ordonnance%20de%20Direction%20concernant%20l%E2%80%99%C3%A9valuation%20et%20les%20d%C3%A9cisions%20d%E2%80%99orientation%20%C3%A0%20l%E2%80%99%C3%A9cole%E2%80%A6%20%28ODED%29.md) | Ordonnance de Direction concernant l’évaluation et les décisions d’orientation à l’école obligatoire | ODED | 2004-08-01 | 2004-08-01 |
+| [432.210](432.210%20Loi%20sur%20l%27%C3%A9cole%20obligatoire%20%28LEO%29.md) | Loi sur l'école obligatoire | LEO | 2005-09-01 | 2007-08-01 |
+| [432.211.1](432.211.1%20Ordonnance%20sur%20l%27%C3%A9cole%20obligatoire%20%28OEO%29.md) | Ordonnance sur l'école obligatoire | OEO | 2005-08-01 | 2007-08-01 |
+| [432.213.11](432.213.11%20Ordonnance%20de%20Direction%20concernant%20l%E2%80%99%C3%A9valuation%20et%20les%20d%C3%A9cisions%20d%E2%80%99orientation%20%C3%A0%20l%E2%80%99%C3%A9cole%E2%80%A6%20%28ODED%29.md) | Ordonnance de Direction concernant l’évaluation et les décisions d’orientation à l’école obligatoire | ODED | 2004-08-01 | 2007-08-01 |
+| [432.213.12](432.213.12%20Ordonnance%20de%20Direction%20sur%20les%20absences%20et%20les%20dispenses%20%C3%A0%20l%27%C3%A9cole%20obligatoire%20%28ODAD%29.md) | Ordonnance de Direction sur les absences et les dispenses à l'école obligatoire | ODAD | 2007-08-01 | 2007-08-01 |
