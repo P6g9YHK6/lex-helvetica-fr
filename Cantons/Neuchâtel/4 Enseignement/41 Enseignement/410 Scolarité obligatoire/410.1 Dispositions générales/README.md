@@ -16,7 +16,7 @@
 | [410.115](410.115%20Arr%C3%AAt%C3%A9%20relatif%20aux%20droits%20d%27auteurs%20factur%C3%A9s%20%C3%A0%20l%27Etat.md) | Arrêté relatif aux droits d'auteurs facturés à l'Etat |  | 2005-01-01 | 2005-01-01 |
 | [410.131](410.131%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Loi sur l'enseignement secondaire supérieur |  | 2005-05-31 | 2005-05-31 |
 | [410.131.0](410.131.0%20D%C3%A9cret%20concernant%20la%20r%C3%A9organisation%20de%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Décret concernant la réorganisation de l'enseignement secondaire supérieur |  | 2005-01-01 | 2005-01-01 |
-| [410.132](410.132%20R%C3%A8glement%20de%20la%20CDIP%20sur%20la%20reconnaissance%20des%20certificats%20de%20maturit%C3%A9%20gymnasiale%20%28RRM%29.md) | Règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale | RRM | 1995-08-01 | 1995-08-01 |
+| [410.132](410.132%20R%C3%A8glement%20de%20la%20CDIP%20sur%20la%20reconnaissance%20des%20certificats%20de%20maturit%C3%A9%20gymnasiale%20%28RRM%29.md) | Règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale | RRM | 1995-08-01 | 2007-08-01 |
 | [410.132.1](410.132.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20grilles%20horaires%20de%20la%20maturit%C3%A9%20gymnasiale.md) | Arrêté concernant les grilles horaires de la maturité gymnasiale |  | 1998-08-01 | 2006-05-24 |
 | [410.180](410.180%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20intercantonal%20sur%20la%20coordination%20scolaire.md) | Loi portant adhésion au concordat intercantonal sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
 | [410.181](410.181%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
