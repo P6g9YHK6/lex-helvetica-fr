@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [432.1](432.1%20%C3%89cole%20enfantine/) | École enfantine | <details><summary>2 actes, voir le contenu</summary>📄 <a href="432.1%20%C3%89cole%20enfantine/432.11%20Loi%20sur%20l%27%C3%A9cole%20enfantine%20%28LEE%29.md">432.11</a> Loi sur l&#x27;école enfantine<br>📄 <a href="432.1%20%C3%89cole%20enfantine/432.111%20Ordonnance%20sur%20les%20%C3%A9coles%20enfantines%20%28OJE%29.md">432.111</a> Ordonnance sur les écoles enfantines</details> |
-| [432.2](432.2%20%C3%89cole%20obligatoire/) | École obligatoire | <details><summary>5 actes, voir le contenu</summary>📂 <a href="432.2%20%C3%89cole%20obligatoire/432.21%20Dispositions%20g%C3%A9n%C3%A9rales/">432.21</a> Dispositions générales (3)<br>📂 <a href="432.2%20%C3%89cole%20obligatoire/432.27%20Mesures%20de%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20ordinaire/">432.27</a> Mesures de pédagogie spécialisée ordinaire (2)</details> |
+| [432.2](432.2%20%C3%89cole%20obligatoire/) | École obligatoire | <details><summary>6 actes, voir le contenu</summary>📂 <a href="432.2%20%C3%89cole%20obligatoire/432.21%20Dispositions%20g%C3%A9n%C3%A9rales/">432.21</a> Dispositions générales (4)<br>📂 <a href="432.2%20%C3%89cole%20obligatoire/432.27%20Mesures%20de%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20ordinaire/">432.27</a> Mesures de pédagogie spécialisée ordinaire (2)</details> |
