@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [820.22](820.22%20Loi%20sur%20l%E2%80%99inclusion%20et%20l%E2%80%99accompagnement%20des%20personnes%20vivant%20avec%20un%20handicap%20%28LIncA%29.md) | Loi sur l’inclusion et l’accompagnement des personnes vivant avec un handicap | LIncA | 2005-01-01 | 2005-01-01 |
-| [820.221](820.221%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99inclusion%20et%20l%E2%80%99accompagnement%20des%20personnes%20vivant%20avec%E2%80%A6%20%28ReLIncA%29.md) | Règlement d’exécution de la loi sur l’inclusion et l’accompagnement des personnes vivant avec un handicap | ReLIncA | 2006-02-20 | 2006-02-20 |
+| [820.221](820.221%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99inclusion%20et%20l%E2%80%99accompagnement%20des%20personnes%20vivant%20avec%E2%80%A6%20%28ReLIncA%29.md) | Règlement d’exécution de la loi sur l’inclusion et l’accompagnement des personnes vivant avec un handicap | ReLIncA | 2006-02-20 | 2007-08-15 |
