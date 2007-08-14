@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2005-07-01"
+version_date: "2007-08-15"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -25,8 +25,6 @@ se donne la Constitution qui suit:
 TITRE PREMIER
 
 ## Dispositions générales
-
-### 1er juillet 2005
 
 ### La République et Canton de Neuchâtel
 
@@ -387,15 +385,17 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 ### Initiative populaire
 
-#### Art. 40 <a id="art-40"></a>
+#### Art. 40[^art_40-1] <a id="art-40"></a>
 
-<sup>1</sup> L’initiative populaire appartient à 6000 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de six mois.
+<sup>1</sup> L’initiative populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de six mois.
 
 <sup>2</sup> L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil qui est lui-même exposé à un référendum populaire facultatif en vertu de l'article 42, alinéa 2, lettres a à c.
 
 <sup>3</sup> L'initiative revêt la forme d’un projet rédigé ou celle d’une proposition générale. Elle doit respecter le principe de l'unité de la matière.
 
 <sup>4</sup> Sont réservées les dispositions sur la révision de la Constitution.
+
+[^art_40-1]: Modifié par  D accepté en votation popuiaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
 
 ### Motion populaire
 
@@ -405,11 +405,13 @@ Cent électrices ou électeurs peuvent adresser une motion au Grand Conseil. Le 
 
 ### Référendum populaire facultatif
 
-#### Art. 42 <a id="art-42"></a>
+#### Art. 42[^art_42-1] <a id="art-42"></a>
 
-<sup>1</sup> La faculté de demander le vote populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de quarante jours à compter de la publication de l’acte attaqué.
+<sup>1</sup> La faculté de demander le vote populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de nonante jours à compter de la publication de l'acte attaqué.
 
-<sup>2</sup> La demande de vote populaire peut avoir pour objet un acte du Grand Conseil parmi les suivants:
+<sup>2</sup> La demande de vote populaire doit faire l'objet d'une annonce préalable dans les vingt jours à compter de la publication de l'acte attaqué; la loi règle la procédure d’annonce.
+
+<sup>3</sup> La demande de vote populaire peut avoir pour objet un acte du Grand Conseil parmi les suivants:
 
 - a) les lois;
 - b) les décrets qui entraînent des dépenses;
@@ -419,7 +421,9 @@ Cent électrices ou électeurs peuvent adresser une motion au Grand Conseil. Le 
 - f) les décrets d’approbation des concordats conclus avec les Eglises et les autres communautés religieuses reconnues;
 - g) d’autres actes du Grand Conseil, si trente-cinq de ses membres en décident ainsi.
 
-<sup>3</sup> Sont toutefois exclus du référendum le budget, les comptes, les élections, l’amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de procédure.
+<sup>4</sup> Sont toutefois exclus du référendum le budget, les comptes, les élections, l’amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de procédure.
+
+[^art_42-1]: Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
 
 ### Clause d’urgence
 
@@ -557,7 +561,7 @@ Le Grand Conseil adopte les lois.
 
 <sup>4</sup> La même majorité est requise pour l'adoption de tout budget annuel dérogeant aux dispositions prévues par la loi en matière de limite de l'endettement.
 
-[^art_57-1]: Accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005
+[^art_57-1]: Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO 2005 N°34) 
 
 ### Planification
 
@@ -657,8 +661,6 @@ Le Conseil d’Etat est élu pour quatre ans, en même temps que le Grand Consei
 #### Art. 68 <a id="art-68"></a>
 
 Le Conseil d’Etat conduit la politique du canton, sous la réserve des compétences du Grand Conseil et du peuple.
-
-### Législation
 
 #### Art. 69 <a id="art-69"></a>
 
@@ -800,7 +802,7 @@ CHAPITRE 5
 
 <sup>2</sup> Dans l’exercice de leur charge, les juges doivent se comporter de manière impartiale.
 
-### Publicité des audiences,
+### Publicité des audiences, motivation des jugements
 
 #### Art. 85 <a id="art-85"></a>
 
