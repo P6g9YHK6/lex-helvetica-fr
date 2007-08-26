@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [0.425.09](0.425.09%20Convention%20portant%20cr%C3%A9ation%20d%27une%20Agence%20spatiale%20europ%C3%A9enne%20%28ESA%29.md) | Convention du 30 mai 1975 portant création d'une Agence spatiale européenne (ESA)  (avec annexes) |  | 1980-10-30 | 2006-01-17 ([RO 2006 787](https://fedlex.data.admin.ch/eli/oc/2006/115)) |
 | [0.425.11](0.425.11%20Accord%20r%C3%A9vis%C3%A9%20relatif%20au%20projet%20sp%C3%A9cial%20Esrange%20et%20And%C3%B8ya%20entre%20certains%20%C3%89tats%20membres%E2%80%A6%20%282004%29.md) | Accord révisé du 17 juin 2004 relatif au projet spécial Esrange et Andøya entre certains États membres de l'Agence spatiale européenne et l'Agence spatiale européenne concernant le lancement de fusées-sondes et de ballons (avec annexes) |  | 2006-01-01 | 2007-05-29 ([RO 2007 3857](https://fedlex.data.admin.ch/eli/oc/2007/505)) |
 | [0.425.12](0.425.12%20Arrangement%20entre%20certains%20Gouvernements%20europ%C3%A9ens%20et%20l%27Organisation%20Europ%C3%A9enne%20de%20Recherches%E2%80%A6%20%281973%29.md) | Arrangement du 21 septembre 1973 entre certains Gouvernements européens et l'Organisation Européenne de Recherches Spatiales concernant l'exécution du programme de lanceur ARIANE (avec annexes A et B) |  | 1975-04-29 | 1980-06-01 ([RO 1975 2125](https://fedlex.data.admin.ch/eli/oc/1975/2125_2125_2125)) |
+| [0.425.122](0.425.122%20D%C3%A9claration%20de%20certains%20gouvernements%20europ%C3%A9ens%20relative%20%C3%A0%20la%20phase%20de%20production%20des%20lanceurs%E2%80%A6%20%281990%29.md) | Déclaration de certains gouvernements européens du 4 octobre 1990 relative à la phase de production des lanceurs Ariane, |  | 1992-05-21 | 2007-08-27 ([RO 1993 1686](https://fedlex.data.admin.ch/eli/oc/1993/1686_1686_1686)) |
 | [0.425.123](0.425.123%20D%C3%A9claration%20de%20certains%20gouvernements%20europ%C3%A9ens%20sur%20la%20phase%20de%20production%20des%20lanceurs%20Ariane%20%282001%29.md) | Déclaration de certains gouvernements européens du 7 juin 2001 sur la phase de production des lanceurs Ariane |  | 2001-12-20 | 2001-12-20 ([RO 2007 7135](https://fedlex.data.admin.ch/eli/oc/2007/937)) |
 | [0.425.41](0.425.41%20Arrangement%20entre%20certains%20%C3%89tats%20membres%20de%20l%27Organisation%20europ%C3%A9enne%20de%20recherches%20spatiales%E2%80%A6%20%281972%29.md) | Arrangement du 12 juillet 1972 entre certains États membres de l'Organisation européenne de recherches spatiales et l'Organisation européenne de recherches spatiales concernant l'exécution d'un programme de satellite météorologique (avec annexes A et B) |  | 1975-04-29 | 1983-04-01 ([RO 1975 2061](https://fedlex.data.admin.ch/eli/oc/1975/2062_2061_2061)) |
 | [0.425.42](0.425.42%20Protocole%2C%20amend%C3%A9%20%C3%A0%20Paris%20le%2024%20octobre%201980%2C%20portant%20sur%20l%27exploitation%20d%27un%20satellite%E2%80%A6%20%281975%29.md) | Protocole du 17 décembre 1975, amendé à Paris le 24 octobre 1980, portant sur l'exploitation d'un satellite préopérationnel météorologique (avec annexes A et B) |  | 1982-03-16 | 1985-11-01 ([RO 1982 643](https://fedlex.data.admin.ch/eli/oc/1982/643_643_643)) |
