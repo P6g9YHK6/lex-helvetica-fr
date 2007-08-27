@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [923.12](923.12%20R%C3%A8glement%20concernant%20l%E2%80%99exercice%20de%20la%20p%C3%AAche%20conc%C3%A9d%C3%A9%20par%20permis%20en%202007%2C%202008%20et%202009%20%28OP%C3%AAche%29.md) | Règlement concernant l’exercice de la pêche concédé par permis en 2007, 2008 et 2009 | OPêche | 2004-01-01 | 2007-01-01 |
+| [923.13](923.13%20Ordonnance%20interdisant%2C%20au%20titre%20de%20mesure%20d%27urgence%2C%20l%27exercice%20de%20la%20p%C3%AAche%20sur%20le%20trac%C3%A9%E2%80%A6.md) | Ordonnance interdisant, au titre de mesure d'urgence, l'exercice de la pêche sur le tracé de la Sarine entre les barrages de Rossens et de Schiffenen, ainsi que dans la Gérine inférieure |  | 2007-08-28 | 2007-08-28 |
 | [923.15](923.15%20Ordonnance%20fixant%20les%20conditions%20de%20mise%20aux%20ench%C3%A8res%20et%20d%E2%80%99affermage%20des%20lots%20de%20p%C3%AAche%20pour%E2%80%A6%20%28OAff%29.md) | Ordonnance fixant les conditions de mise aux enchères et d’affermage des lots de pêche pour la période 2004–2009 | OAff | 2004-01-01 | 2007-01-01 |
 | [923.17](923.17%20Ordonnance%20d%C3%A9terminant%20les%20cours%20d%E2%80%99eau%20affect%C3%A9s%20%C3%A0%20l%E2%80%99%C3%A9levage%20pour%20la%20p%C3%A9riode%202004%E2%80%932009%20%28OElevage%29.md) | Ordonnance déterminant les cours d’eau affectés à l’élevage pour la période 2004–2009 | OElevage | 2004-01-01 | 2004-01-01 |
 | [923.171](923.171%20Ordonnance%20concernant%20les%20cours%20d%E2%80%99eau%20mis%20%C3%A0%20la%20disposition%20de%20la%20F%C3%A9d%C3%A9ration%20fribourgeoise%E2%80%A6.md) | Ordonnance concernant les cours d’eau mis à la disposition de la Fédération fribourgeoise des sociétés de pêche pour l’élevage durant les années 2004 à 2009 |  | 2004-01-01 | 2004-01-01 |
