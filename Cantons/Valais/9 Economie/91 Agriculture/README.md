@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [910.1](910.1%20Loi%20sur%20l%27agriculture%20et%20le%20d%C3%A9veloppement%20rural%20%28loi%20sur%20l%27agriculture%3B%20LcADR%29.md) | Loi sur l'agriculture et le développement rural | loi sur l'agriculture; LcADR | 1996-01-01 | 2007-07-01 |
 | [910.100](910.100%20Ordonnance%20sur%20l%E2%80%99agriculture%20et%20le%20d%C3%A9veloppement%20rural%20%28OcADR%29.md) | Ordonnance sur l’agriculture et le développement rural | OcADR | 1999-01-01 | 2007-07-01 |
-| [916.130](916.130%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%E2%80%99application%20des%20mesures%20de%20reconversion%20des%20cultures%20fruiti%C3%A8res%20pour%20les%20ann%C3%A9es%E2%80%A6.md) | Arrêté relatif à l’application des mesures de reconversion des cultures fruitières pour les années 2006 à 2009 |  | 2005-12-07 | 2005-12-07 |
 | [916.140](916.140%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9limitation%20en%20zones%20du%20vignoble.md) | Arrêté concernant la délimitation en zones du vignoble |  | 1980-10-03 | 1980-10-03 |
 | [916.142](916.142%20Ordonnance%20sur%20la%20vigne%20et%20le%20vin%20%28OVV%29.md) | Ordonnance sur la vigne et le vin | OVV | 2004-05-01 | 2007-07-01 |
 | [916.148](916.148%20Ordonnance%20sur%20l%27authenticit%C3%A9%20du%20mat%C3%A9riel%20v%C3%A9g%C3%A9tal%20viticole%20valaisan.md) | Ordonnance sur l'authenticité du matériel végétal viticole valaisan |  | 1999-09-01 | 1999-09-01 |
