@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.747.305.11](0.747.305.11%20Convention%20internationale%20sur%20la%20mer%20territoriale%20et%20la%20zone%20contigu%C3%AB%20%281958%29.md) | Convention internationale du 29 avril 1958 sur la mer territoriale et la zone contiguë |  | 1966-06-17 | 2004-04-26 ([RO 2004 3619](https://fedlex.data.admin.ch/eli/oc/2004/492)) |
 | [0.747.305.12](0.747.305.12%20Convention%20internationale%20sur%20la%20haute%20mer%20%281958%29.md) | Convention internationale du 29 avril 1958 sur la haute mer (avec annexes) |  | 1966-06-17 | 2004-06-24 ([RO 2005 1293](https://fedlex.data.admin.ch/eli/oc/2005/191)) |
+| [0.747.305.13](0.747.305.13%20Convention%20internationale%20sur%20le%20plateau%20continental%20%281958%29.md) | Convention internationale du 29 avril 1958 sur le plateau continental |  | 1966-06-17 | 2007-08-29 ([RO 2007 4453](https://fedlex.data.admin.ch/eli/oc/2007/621)) |
 | [0.747.305.14](0.747.305.14%20Protocole%20de%20signature%20facultative%20concernant%20le%20r%C3%A8glement%20obligatoire%20des%20diff%C3%A9rends%20%281958%29.md) | Protocole de signature facultative du 29 avril 1958 concernant le règlement obligatoire des différends |  | 1966-06-17 | 2006-06-16 ([RO 2006 3341](https://fedlex.data.admin.ch/eli/oc/2006/525)) |
 | [0.747.305.21](0.747.305.21%20Convention%20sur%20le%20r%C3%A9gime%20international%20des%20ports%20maritimes%20e%20de%20signature%29%20%281923%29.md) | Convention du 9 décembre 1923 sur le régime international des ports maritimes (avec annexe et protocole de signature) |  | 1927-01-21 | 2004-06-25 ([RO 2005 1295](https://fedlex.data.admin.ch/eli/oc/2005/192)) |
 | [0.747.305.31](0.747.305.31%20Convention%20visant%20%C3%A0%20faciliter%20le%20trafic%20maritime%20international%20%281965%29.md) | Convention du 9 avril 1965 visant à faciliter le trafic maritime international (avec annexe) |  | 1968-06-22 | 2004-09-01 ([RO 2005 1297](https://fedlex.data.admin.ch/eli/oc/2005/193)) |
