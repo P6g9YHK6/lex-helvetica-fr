@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [414.205](414.205%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20universitaires%20sur%20la%20coop%C3%A9ration%20dans%20le%20domaine%E2%80%A6.md) | Convention du 14 décembre 2000 entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 ([RO 2001 67](https://fedlex.data.admin.ch/eli/oc/2001/13)) |
 | [414.205.1](414.205.1%20Directives%20de%20la%20Conf%C3%A9rence%20universitaire%20suisse%20pour%20le%20renouvellement%E2%80%A6%20%28Directives%20de%20Bologne%29.md) | Directives de la Conférence universitaire suisse du 4 décembre 2003 pour le renouvellement coordonné de l'enseignement des hautes écoles universitaires suisses dans le cadre du processus de Bologne (Directives de Bologne) |  | 2004-01-01 | 2006-02-01 ([RO 2006 1071](https://fedlex.data.admin.ch/eli/oc/2006/189)) |
 | [414.205.2](414.205.2%20Directives%20de%20la%20Conf%C3%A9rence%20universitaire%20suisse%20pour%20l%27assurance%E2%80%A6%20%28Directives%20pour%20l%27assurance%20qualit%C3%A9%29.md) | Directives de la Conférence universitaire suisse du 7 décembre 2006 pour l'assurance qualité dans les hautes écoles universitaires suisses (Directives pour l'assurance qualité) |  | 2007-01-01 | 2007-01-01 ([RO 2007 727](https://fedlex.data.admin.ch/eli/oc/2007/147)) |
+| [414.205.3](414.205.3%20Directives%20de%20la%20Conf%C3%A9rence%20universitaire%20suisse%20pour%20l%27accr%C3%A9ditation%E2%80%A6%20%28Directives%20pour%20l%27accr%C3%A9ditation%29.md) | Directives de la Conférence universitaire suisse du 28 juin 2007 pour l'accréditation dans le domaine des hautes écoles universitaires en Suisse (Directives pour l'accréditation) |  | 2007-09-01 | 2007-09-01 ([RO 2007 4011](https://fedlex.data.admin.ch/eli/oc/2007/535)) |
