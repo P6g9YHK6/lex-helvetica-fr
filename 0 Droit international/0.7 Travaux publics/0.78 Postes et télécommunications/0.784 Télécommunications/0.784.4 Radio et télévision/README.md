@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Domaines
 
@@ -26,4 +26,3 @@
 | [0.784.404](0.784.404%20Accord%20europ%C3%A9en%20pour%20la%20r%C3%A9pression%20des%20%C3%A9missions%20de%20radiodiffusion%20effectu%C3%A9es%20par%20des%20stations%E2%80%A6%20%281965%29.md) | Accord européen du 22 janvier 1965 pour la répression des émissions de radiodiffusion effectuées par des stations hors des territoires nationaux |  | 1976-09-19 | 2005-10-07 ([RO 1976 1948](https://fedlex.data.admin.ch/eli/oc/1976/1948_1948_1948)) |
 | [0.784.405](0.784.405%20Convention%20europ%C3%A9enne%20sur%20la%20t%C3%A9l%C3%A9vision%20transfronti%C3%A8re%20%281989%29.md) | Convention européenne du 5 mai 1989 sur la télévision transfrontière (avec annexe) |  | 1989-05-05 | 2007-05-03 ([RO 2007 4461](https://fedlex.data.admin.ch/eli/oc/2007/625)) |
 | [0.784.405.1](0.784.405.1%20Protocole%20amendant%20la%20Convention%20europ%C3%A9enne%20sur%20la%20T%C3%A9l%C3%A9vision%20Transfronti%C3%A8re%20%281998%29.md) | Protocole du 1<sup>er</sup> octobre 1998 amendant la Convention européenne sur la Télévision Transfrontière |  | 2002-03-01 | 2002-03-01 ([RO 2002 3130](https://fedlex.data.admin.ch/eli/oc/2002/464)) |
-| [0.784.405.226.8](0.784.405.226.8%20Accord%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20dans%20le%20domaine%20de%20l%27audiovisuel%2C%20%C3%A9tablissant%20les%20termes%E2%80%A6%20%282004%29.md) | Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne dans le domaine de l'audiovisuel, établissant les termes et conditions pour la participation de la Confédération suisse aux programmes communautaires MEDIA Plus et MEDIA-Formation (avec annexes et acte final) |  | 2006-04-01 | 2006-04-01 ([RO 2006 1039](https://fedlex.data.admin.ch/eli/oc/2006/182)) |
