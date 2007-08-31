@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -30,3 +30,4 @@
 | [811.112.58](811.112.58%20Ordonnance%20du%20DFI%20sur%20l%27exp%C3%A9rimentation%20d%27un%20mod%C3%A8le%20sp%C3%A9cial%20d%27enseignement%20et%20d%27examens%20applicable%E2%80%A6.md) | Ordonnance du DFI du 3 septembre 2003 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens applicable au premier cycle du cursus en sciences pharmaceutiques de l'Université de Neuchâtel |  | 2003-10-01 | 2003-10-01 ([RO 2003 3413](https://fedlex.data.admin.ch/eli/oc/2003/479)) |
 | [811.114](811.114%20R%C3%A8glement%20du%20Comit%C3%A9%20de%20la%20formation%20postgrade%20pour%20les%20professions%20m%C3%A9dicales.md) | Règlement du 26 mars 2002 du Comité de la formation postgrade pour les professions médicales |  | 2002-09-24 | 2004-01-01 ([RO 2003 4791](https://fedlex.data.admin.ch/eli/oc/2003/702)) |
 | [811.115.4](811.115.4%20Ordonnance%20du%20DFI%20sur%20les%20fili%C3%A8res%20d%27%C3%A9tudes%20de%20chiropratique%20reconnues%20offertes%20par%20des%20hautes%E2%80%A6%20%282007%29.md) | Ordonnance du DFI du 20 août 2007 sur les filières d'études de chiropratique reconnues offertes par des hautes écoles universitaires étrangères |  | 2007-09-01 | 2007-09-01 ([RO 2007 4085](https://fedlex.data.admin.ch/eli/oc/2007/542)) |
+| [811.117.2](811.117.2%20R%C3%A8glement%20de%20la%20Commission%20des%20professions%20m%C3%A9dicales%20%28MEBEKO%29.md) | Règlement du 19 avril 2007 de la Commission des professions médicales (MEBEKO) |  | 2007-09-01 | 2007-09-01 ([RO 2007 4087](https://fedlex.data.admin.ch/eli/oc/2007/543)) |
