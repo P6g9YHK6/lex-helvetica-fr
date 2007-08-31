@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [800.1](800.1%20Loi%20de%20sant%C3%A9%20%28LS%29.md) | Loi de santé | LS | 2005-09-21 | 2007-01-01 |
+| [800.1](800.1%20Loi%20de%20sant%C3%A9%20%28LS%29.md) | Loi de santé | LS | 2005-09-21 | 2007-09-01 |
 | [800.10](800.10%20R%C3%A8glement%20sur%20les%20autorit%C3%A9s%20sanitaires%20cantonales%20%281988%29.md) | Règlement sur les autorités sanitaires cantonales |  | 1988-05-04 | 2006-05-24 |
 | [800.100](800.100%20R%C3%A8glement%20provisoire%20d%27ex%C3%A9cution%20de%20la%20loi%20de%20sant%C3%A9.md) | Règlement provisoire d'exécution de la loi de santé |  | 2002-09-01 | 2006-05-24 |
 | [800.100.01](800.100.01%20R%C3%A8glement%20sur%20l%27autorisation%20d%27exploitation%20et%20la%20surveillance%20des%20institutions%20%28RASI%29.md) | Règlement sur l'autorisation d'exploitation et la surveillance des institutions | RASI | 2002-08-21 | 2006-09-27 |
