@@ -3,8 +3,8 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070701/fr"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070901/fr"
+version_date: "2007-09-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (Loi sur l’aménagement du territoire, LAT)[^preface-2]
 
-du 22 juin 1979 (Etat le 1er juillet 2007)
+du 22 juin 1979 (Etat le 1er septembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -205,17 +205,25 @@ Les zones à bâtir comprennent les terrains propres à la construction qui:
 
 <sup>1</sup> Sont conformes à l’affectation de la zone agricole les constructions et installations qui sont nécessaires à l’exploitation agricole ou à l’horticulture productrice. Cette notion de conformité peut être restreinte en vertu de l’art. 16, al. 3.
 
-<sup>2</sup> Les constructions et installations qui servent au développement interne d’une exploitation agricole ou d’une exploitation pratiquant l’horticulture productrice restent conformes à l’affectation de la zone.
+<sup>1bis</sup> Les constructions et installations nécessaires à la production d’énergie à partir de biomasse ou aux installations de compost qui leur sont liées peuvent être déclarées conformes à l’affectation de la zone et autorisées dans une exploitation agricole si la biomasse utilisée est en rapport étroit avec l’agriculture et avec l’exploitation. Les autorisations doivent être liées à la condition que ces constructions et installations ne serviront qu’à l’usage autorisé. Le Conseil fédéral règle les modalités.[^art_16aconstructions-2]
+
+<sup>2</sup> Les constructions et installations qui servent au développement interne d’une exploitation agricole ou d’une exploitation pratiquant l’horticulture productrice sont conformes à l’affectation de la zone. Le Conseil fédéral règle les modalités.[^art_16aconstructions-3]
 
 <sup>3</sup> Les constructions et installations dépassant le cadre de ce qui peut être admis au titre du développement interne peuvent être déclarées conformes à l’affectation de la zone et autorisées lorsqu’elles seront implantées dans une partie de la zone agricole que le canton a désignée à cet effet moyennant une procédure de planification.
 
 [^art_16aconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_16aconstructions-2]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_16aconstructions-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
 
-##### Art. 16*b*[^art_16binterdiction-1] Interdiction d’utilisation <a id="art-16b"></a>
+##### Art. 16*b*[^art_16binterdiction-1] Interdiction d’utilisation et démolition[^art_16binterdiction-2] <a id="art-16b"></a>
 
-Les constructions et les installations qui ne sont plus utilisées conformément à l’affectation de la zone et qui ne peuvent pas être affectées à un autre usage en vertu des art. 24 à 24*d* doivent cesser d’être utilisées. Cette interdiction est levée dès que ces constructions ou installations peuvent être réaffectées à un usage conforme à l’affectation de la zone.
+<sup>1</sup> Les constructions et les installations qui ne sont plus utilisées conformément à l’affectation de la zone et qui ne peuvent pas être affectées à un autre usage en vertu des art. 24 à 24*d* doivent cesser d’être utilisées. Cette interdiction est levée dès que ces constructions ou installations peuvent être réaffectées à un usage conforme à l’affectation de la zone.
+
+<sup>2</sup> Si l’autorisation est limitée dans le temps ou assortie d’une condition résolutoire, les constructions ou installations doivent être démolies et l’état antérieur rétabli dès que l’autorisation devient caduque.[^art_16binterdiction-3]
 
 [^art_16binterdiction-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_16binterdiction-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_16binterdiction-3]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
 
 ##### Art. 17 Zones à protéger <a id="art-17"></a>
 
@@ -296,18 +304,30 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 ##### Art. 24*b*[^art_24bactivit-1] Activités accessoires non agricoles hors de la zone à bâtir <a id="art-24b"></a>
 
-<sup>1</sup> Lorsqu’une entreprise agricole ne peut subsister sans un revenu complémentaire, les travaux de transformation destinés à l’exercice d’une activité accessoire non agricole proche de l’exploitation dans des constructions et installations existantes peuvent être autorisés. L’exigence découlant de l’art. 24, let. a, ne doit pas être satisfaite.
+<sup>1</sup> Lorsqu’une entreprise agricole au sens de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_24bactivit-2] ne peut subsister sans un revenu complémentaire, les travaux de transformation destinés à l’exercice d’une activité accessoire non agricole proche de l’exploitation dans des constructions et installations existantes peuvent être autorisés.[^art_24bactivit-3] L’exigence découlant de l’art. 24, let. a, ne doit pas être satisfaite.
 
-<sup>2</sup> L’activité accessoire ne peut être exercée que par l’exploitant de l’entreprise agricole.
+<sup>1bis</sup> Les activités accessoires qui sont, par leur nature, étroitement liées à l’entreprise agricole peuvent être autorisées indépendamment de la nécessité d’un revenu complémentaire; des agrandissements mesurés sont admissibles lorsque les constructions et installations existantes sont trop petites.[^art_24bactivit-4]
+
+<sup>1ter</sup> Dans les centres d’exploitation temporaires, les travaux de transformation ne peuvent être autorisés qu’à l’intérieur des constructions et installations existantes et uniquement pour des activités accessoires de restauration ou d’hébergement.[^art_24bactivit-5]
+
+<sup>1quater</sup> Pour éviter les distorsions de concurrence, les activités accessoires non agricoles doivent satisfaire aux mêmes exigences légales et conditions cadres que les entreprises commerciales ou artisanales en situation comparable dans la zone à bâtir.[^art_24bactivit-6]
+
+<sup>2</sup> L’activité accessoire ne peut être exercée que par l’exploitant de l’entreprise agricole ou la personne avec laquelle il vit en couple. L’engagement de personnel affecté de façon prépondérante ou exclusive à l’activité accessoire n’est autorisé que pour les activités accessoires au sens de l’al. 1bis. Dans tous les cas, le travail dans ce secteur d’exploitation doit être accompli de manière prépondérante par la famille de l’exploitant de l’entreprise agricole.[^art_24bactivit-7]
 
 <sup>3</sup> L’activité accessoire doit être mentionnée au registre foncier.
 
-<sup>4</sup> De telles activités accessoires font partie de l’entreprise agricole et sont soumises à l’interdiction de partage matériel et de morcellement au sens des art. 58 à 60 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_24bactivit-2].
+<sup>4</sup> De telles activités accessoires font partie de l’entreprise agricole et sont soumises à l’interdiction de partage matériel et de morcellement au sens des art. 58 à 60 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_24bactivit-8].
 
 <sup>5</sup> Les dispositions de la loi fédérale sur le droit foncier rural concernant les entreprises accessoires non agricoles ne s’appliquent pas aux activités accessoires.
 
 [^art_24bactivit-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 [^art_24bactivit-2]: RS 211.412.11
+[^art_24bactivit-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24bactivit-4]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24bactivit-5]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24bactivit-6]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24bactivit-7]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24bactivit-8]: RS 211.412.11
 
 ##### Art. 24*c*[^art_24cconstructions-1] Constructions et installations existantes sises hors de la zone à bâtir et non conformes à l’affectation de la zone <a id="art-24c"></a>
 
@@ -317,16 +337,18 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 [^art_24cconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 
-##### Art. 24*d*[^art_24dexceptions-1] Exceptions de droit cantonal hors zone à bâtir <a id="art-24d"></a>
+##### Art. 24*d*[^art_24dhabitations-1] Habitations sans rapport avec l’agriculture, détention d’animaux à titre de loisir, constructions et installations dignes de protection[^art_24dhabitations-2] <a id="art-24d"></a>
 
-<sup>1</sup> Le droit cantonal peut autoriser l’utilisation de bâtiments d’habitation agricoles conservés dans leur substance à des fins d’habitation sans rapport avec l’agriculture.
+<sup>1</sup> L’utilisation de bâtiments d’habitation agricoles conservés dans leur substance peut être autorisée à des fins d’habitation sans rapport avec l’agriculture.[^art_24dhabitations-3]
 
-<sup>2</sup> En outre, le droit cantonal peut autoriser le changement complet d’affectation de constructions ou d’installations jugées dignes d’être protégées à condition que:
+<sup>1bis</sup> Des travaux de transformation peuvent être autorisés dans les bâtiments et les parties de bâtiments inhabités s’ils permettent aux personnes qui habitent à proximité d’y détenir des animaux à titre de loisir dans des conditions particulièrement respectueuses. Les nouvelles installations extérieures peuvent être autorisées dans la mesure où la détention convenable des animaux l’exige. Le Conseil fédéral définit le rapport entre les possibilités de transformation prévues par le présent alinéa et celles prévues à l’al.1 et à l’art. 24*c*.[^art_24dhabitations-4]
+
+<sup>2</sup> Le changement complet d’affectation de constructions et d’installations jugées dignes d’être protégées peut être autorisé à condition que:[^art_24dhabitations-5]
 
 - a. celles-ci aient été placées sous protection par l’autorité compétente;
 - b. leur conservation à long terme ne puisse être assurée d’une autre manière.
 
-<sup>3</sup> Les autorisations prévues aux al. 1 et 2 ne peuvent être délivrées que si:
+<sup>3</sup> Les autorisations prévues par le présent article ne peuvent être délivrées que si:[^art_24dhabitations-6]
 
 - a. la construction ou l’installation n’est plus nécessaire à son usage antérieur, qu’elle se prête à l’utilisation envisagée et qu’elle n’implique pas une construction de remplacement que n’imposerait aucune nécessité;
 - b. l’aspect extérieur et la structure architecturale du bâtiment demeurent pour l’essentiel inchangés;
@@ -334,7 +356,12 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 - d. l’exploitation agricole des terrains environnants n’est pas menacée;
 - e. aucun intérêt prépondérant ne s’y oppose.
 
-[^art_24dexceptions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_24dhabitations-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_24dhabitations-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24dhabitations-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24dhabitations-4]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24dhabitations-5]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24dhabitations-6]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
 
 #### Section 3 Compétence et procédure
 
@@ -379,6 +406,12 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 <sup>1</sup> S’il n’existe pas de plan d’affectation ou que l’adaptation d’un tel plan s’impose, l’autorité compétente peut prévoir des zones réservées dans des territoires exactement délimités. A l’intérieur de ces zones, rien ne doit être entrepris qui puisse entraver l’établissement du plan d’affectation.
 
 <sup>2</sup> Une zone réservée ne peut être prévue que pour cinq ans au plus; le droit cantonal peut prolonger ce délai.
+
+##### Art. 27*a*[^art_27arestrictions-1] Restrictions des cantons concernant les constructions hors de la zone à bâtir <a id="art-27a"></a>
+
+La législation cantonale peut prévoir des restrictions aux art.16*a*, al. 2, 24*b*, 24*c*, al. 2, et 24*d*.
+
+[^art_27arestrictions-1]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
 
 ### Titre 3 Contributions fédérales
 
@@ -428,9 +461,14 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>1</sup> Les recours devant les autorités fédérales sont régis par les dispositions générales de la procédure fédérale.
 
-<sup>2</sup> Les cantons et les communes ont qualité pour recourir contre les décisions prises par l’autorité cantonale de dernière instance sur des indemnisations résultant de restrictions apportées au droit de propriété (art. 5), sur la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir et sur des demandes de dérogation en vertu des art. 24 à 24*d*.
+<sup>2</sup> Les cantons et les communes ont qualité pour recourir contre les décisions prises par l’autorité cantonale de dernière instance et portant sur:
+
+- a. des indemnisations résultant de restrictions apportées au droit de propriété (art. 5);
+- b. la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir;
+- c. des autorisations visées aux art. 24 à 24*d* et 37*a*.[^art_34droit-2]
 
 [^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_34droit-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
 
 ### Titre 6 Dispositions finales
 
@@ -449,9 +487,11 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>1</sup> Les cantons édictent les prescriptions nécessaires à l’application de la présente loi.
 
-<sup>2</sup> Aussi longtemps que le droit cantonal n’aura pas désigné d’autres autorités compétentes, les gouvernements cantonaux sont autorisés à prendre des mesures provisionnelles, en particulier à prévoir des zones réservées (art. 27).
+<sup>2</sup> Aussi longtemps que le droit cantonal n’a pas désigné d’autres autorités compétentes, les gouvernements cantonaux sont autorisés à prendre des mesures provisionnelles, en particulier à prévoir des zones réservées (art. 27), et à édicter des restrictions concernant les constructions hors de la zone à bâtir (art. 27*a*).[^art_36mesures-1]
 
 <sup>3</sup> Tant que le plan d’affectation n’a pas délimité des zones à bâtir, est réputée zone à bâtir provisoire la partie de l’agglomération qui est déjà largement bâtie, sauf disposition contraire du droit cantonal.
+
+[^art_36mesures-1]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
 
 #### Art. 37 Zones d’affectation de caractère temporaire <a id="art-37"></a>
 
