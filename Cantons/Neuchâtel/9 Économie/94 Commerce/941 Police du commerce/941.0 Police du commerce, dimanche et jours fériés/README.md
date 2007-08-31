@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.01](941.01%20Loi%20sur%20la%20police%20du%20commerce%20%28LPCom%29.md) | Loi sur la police du commerce | LPCom | 2004-01-01 | 2007-01-01 |
+| [941.01](941.01%20Loi%20sur%20la%20police%20du%20commerce%20%28LPCom%29.md) | Loi sur la police du commerce | LPCom | 2004-01-01 | 2007-09-01 |
 | [941.010](941.010%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20du%20commerce%20%28RCom%29.md) | Règlement d'exécution de la loi sur la police du commerce | RCom | 2004-01-01 | 2006-05-24 |
 | [941.012](941.012%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20autorit%C3%A9s%20comp%C3%A9tentes%20en%20mati%C3%A8re%20de%20commerce%20itin%C3%A9rant.md) | Arrêté désignant les autorités compétentes en matière de commerce itinérant |  | 2003-01-01 | 2006-05-24 |
 | [941.012.1](941.012.1%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20l%27autorit%C3%A9%20comp%C3%A9tente%20en%20mati%C3%A8re%20de%20cr%C3%A9dit%20%C3%A0%20la%20consommation.md) | Arrêté désignant l'autorité compétente en matière de crédit à la consommation |  | 2004-01-01 | 2006-05-24 |
