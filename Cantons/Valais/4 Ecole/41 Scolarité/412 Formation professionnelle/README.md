@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [412.310](412.310%20Ordonnance%20concernant%20l%27organisation%20et%20les%20directions%20des%20%C3%A9coles%20cantonales%20du%20secondaire%E2%80%A6%20%28OODESP%29.md) | Ordonnance concernant l'organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel | OODESP | 2000-09-01 | 2000-09-01 |
 | [412.5](412.5%20Loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle%20%28LFFP%29.md) | Loi sur le fonds cantonal en faveur de la formation professionnelle | LFFP | 2006-01-01 | 2006-01-01 |
 | [412.500](412.500%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle.md) | Règlement d'exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle |  | 2006-01-01 | 2006-01-01 |
+| [412.6](412.6%20Accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6%20%28Accord%20sur%20les%20%C3%A9coles%20professionnelles%2C%20AEPr%29.md) | Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale [1] | Accord sur les écoles professionnelles, AEPr | 2007-09-01 | 2007-09-01 |
