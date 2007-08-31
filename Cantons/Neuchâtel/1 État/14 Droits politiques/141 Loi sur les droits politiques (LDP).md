@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2007-01-01"
+version_date: "2007-09-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er janvier 2007
+### 1er septembre 2007
 
 ### Champ d'application
 
@@ -505,21 +505,25 @@ La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feui
 
 #### Durée des mandats
 
-##### Art. 30 <a id="art-30"></a>
+##### Art. 30[^art_30-1] <a id="art-30"></a>
 
 <sup>1</sup> Tous les mandats durent quatre ans et sont renouvelables.
 
-<sup>2</sup> En cas d'élection complémentaire, les mandats prennent fin avec la législature.
+<sup>2</sup> Demeure réservée une durée différente due à l'avance ou au retard de l'élection générale en relation avec une fusion de communes.
+
+<sup>3</sup> En cas d'élection complémentaire, les mandats prennent fin avec la législature.
+
+[^art_30-1]: Teneur selon L du 21 février 2007 (FO 2007 N° 18)
 
 #### Eligibilité
 
 ##### Art. 31[^art_31-1] <a id="art-31"></a>
 
-<sup>1</sup> Sauf incapacité de revêtir une charge ou une fonction officielle prononcée en application de l'article 51 du code pénal suisse, les électrices et les électeurs de nationalité suisse sont éligibles dans la circonscription électorale où ils sont électeurs.
+<sup>1</sup> Sauf incapacité de revêtir une charge ou une fonction officielle prononcée en application de l'article 51 du code pénal suisse, les électrices et les électeurs de nationalité suisse sont éligibles dans la circonscription électorale où ils sont électeurs. Sont également éligibles, en matière communale, les électrices et électeurs étrangers.
 
 <sup>2</sup> Sont également éligibles au Conseil d'Etat les Suissesses et les Suisses domiciliés dans un autre canton suisse qui ont l'exercice des droits civils et ne sont pas frappés d'inéligibilité par jugement.
 
-[^art_31-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_31-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 31 janvier 2007 (FO 2007 N° 11) avec effet au 15 août 2007 
 
 #### Domicile des élus
 
@@ -600,9 +604,11 @@ La loi sur les communes fixe les incompatibilités en matière communale.
 
 <sup>3</sup> L'élection des Conseils généraux et celle des Conseils communaux par le peuple ont lieu simultanément dans tout le canton, en principe dans le courant du mois de mai.
 
-<sup>4</sup> Le Conseil d’Etat arrête la date des élections cantonales et des élections communales.
+<sup>4</sup> En cas de fusion de communes, ces élections peuvent être avancées ou retardées, pour les communes concernées, de manière à permettre l'entrée en fonction des autorités de la nouvelle commune au 1<sup>er</sup> janvier qui précède ou qui suit.
 
-[^art_37-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
+<sup>5</sup> Le Conseil d’Etat arrête la date des élections cantonales et des élections communales.
+
+[^art_37-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 21 février 2007 (FO 2007 N°
 
 #### Circonscription électorale
 
@@ -1293,7 +1299,7 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 ##### Art. 95e[^art_95e-1] <a id="art-95e"></a>
 
-<sup>1</sup> En cas de fusion de communes, le Conseil général et le Conseil communal de la nouvelle commune sont élus pour la fin de la législature en cours.
+<sup>1</sup> En cas de fusion de communes, le Conseil général et le Conseil communal de la nouvelle commune sont élus pour la fin de la législature, sous réserve de l'article 37, alinéa 4.
 
 <sup>2</sup> Les personnes candidates représentent l'ancienne commune sur le territoire de laquelle elles résident.
 
@@ -1301,7 +1307,7 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 <sup>4</sup> Les dispositions qui régissent les élections communales sont applicables sous réserve des dispositions particulières du présent chapitre.
 
-[^art_95e-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70)
+[^art_95e-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 février 2007 (FO 2007 N° 18) 
 
 #### Garantie d'un siège aux anciennes communes
 
@@ -1389,7 +1395,7 @@ La révision totale de la Constitution peut être demandée par dix mille élect
 
 ###### Art. 98[^art_98-1] <a id="art-98"></a>
 
-<sup>1</sup> Six mille électrices ou électeurs peuvent demander au Grand Conseil l'adoption, la modification ou l'abrogation:
+<sup>1</sup> Quatre mille cinq cents électrices ou électeurs peuvent demander au Grand Conseil l'adoption, la modification ou l'abrogation:
 
 - a) d'une loi;
 - b) d'un décret qui entraîne une dépense;
@@ -1397,7 +1403,7 @@ La révision totale de la Constitution peut être demandée par dix mille élect
 
 <sup>2</sup> La demande d'initiative revêt la forme d'un projet rédigé ou celle d'une proposition générale. Elle doit respecter le principe de l'unité de la matière.
 
-[^art_98-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_98-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007 
 
 #### Section 3: Procédure
 
@@ -1571,9 +1577,7 @@ Sont nulles:
 
 <sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil?
 
-Question subsidiaire:
-
-Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
+Question subsidiaire: Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
 
 <sup>2</sup> La majorité absolue est déterminée séparément pour chacune des questions.
 
@@ -1721,19 +1725,37 @@ Quatre mille cinq cents électrices ou électeurs peuvent demander que soient so
 
 [^art_119-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
+##### Annonce préalable
+
+###### Art. 119a[^art_119a-1] <a id="art-119a"></a>
+
+<sup>1</sup> L'annonce préalable du référendum, signée par cinq électrices ou électeurs, doit être déposée à la chancellerie d'Etat dans les vingt jours à compter de la publication de l'acte attaqué.
+
+<sup>2</sup> La chancellerie d'Etat contrôle sans délai que les noms des signataires figurent sur le registre des électrices et électeurs au niveau cantonal le jour où l'annonce a été déposée.
+
+<sup>3</sup> L'article 120, alinéa 3, est applicable par analogie au dépôt de l'annonce à la chancellerie d'Etat.
+
+[^art_119a-1]: Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+
+##### Promulgation de la loi ou du décret
+
+###### Art. 119b[^art_119b-1] <a id="art-119b"></a>
+
+Si aucune demande de référendum n'a été annoncée dans le délai imparti ou si l'annonce préalable de référendum ne comporte pas cinq signatures valables d'électrices ou d'électeurs, le Conseil d'Etat pourvoit à la promulgation de la loi ou du décret.
+
+[^art_119b-1]: Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+
 ##### Délai pour la demande de référendum
 
 ###### Art. 120[^art_120-1] <a id="art-120"></a>
 
-<sup>1</sup> La demande doit être déposée dans les quarante jours qui suivent la publication de l'acte dans la Feuille officielle.
+<sup>1</sup> La demande doit être déposée dans les nonante jours qui suivent la publication de l'acte dans la Feuille officielle.
 
 <sup>2</sup> La demande doit être déposée dans le même délai lorsque le texte de l'acte n'est pas susceptible d'une publication intégrale. Dans cette éventualité, seul l'intitulé est publié dans la Feuille officielle, accompagné de la mention indiquant que des exemplaires déposés à la chancellerie d'Etat sont gratuitement à la disposition des électeurs.
 
 <sup>3</sup> Les listes de signatures doivent être déposées à la chancellerie d'Etat au plus tard le dernier jour du délai avant 17 heures. Si le dernier jour est un samedi, un dimanche ou un jour férié légal, les listes peuvent encore être déposées le premier jour ouvrable qui suit avant 17 heures.
 
-<sup>4</sup> Lorsque le délai référendaire expire entre le 15 juillet et le 15 août ou entre le 20 décembre et le 10 janvier, il est prolongé de dix jours.
-
-[^art_120-1]: Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991
+[^art_120-1]: Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007 
 
 ##### Listes de signatures
 
@@ -1870,7 +1892,9 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 #### Art. 134 <a id="art-134"></a>
 
-<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat: – par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
+<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
+
+– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
 
 – par la voie du recours dans les autres cas.
 
@@ -1986,7 +2010,9 @@ Le règlement du Grand Conseil, du 6 novembre 1967[^art_143-1], est modifié com
 
 TITRE Ia[^art_143-2]
 
-Art. 10a[^art_143-3] Art. 10b[^art_143-4]
+Art. 10a[^art_143-3]
+
+Art. 10b[^art_143-4]
 
 Art. 10c[^art_143-5]
 
@@ -2011,9 +2037,7 @@ Art. 25, al. 1[^art_144-3]
 
 Art. 25a[^art_144-4]
 
-Art. 44a[^art_144-5]
-
-Art. 44b[^art_144-6]
+Art. 44a[^art_144-5] Art. 44b[^art_144-6]
 
 Art. 44c[^art_144-7]
 
@@ -2086,7 +2110,7 @@ Loi approuvée par le Conseil fédéral le 2 août 1985.
 
 6\. Le personnel des offices de poursuite et de faillite, à l'exception des employé-e-s d'administration.
 
-7\. Les officiers de la police cantonale et les membres de la police cantonale auxquels la loi reconnaît la qualité d'agent-e-s de la police judiciaire.
+7\. Les officiers de la police neuchâteloise et les membres de la police neuchâteloise auxquels la loi reconnaît la qualité d'agent-e-s de la police judiciaire.
 
 8\. Les autres membres du personnel de l'administration cantonale auxquels la loi reconnaît la qualité d'agent-e-s de la police judiciaire.
 
@@ -2094,7 +2118,7 @@ Loi approuvée par le Conseil fédéral le 2 août 1985.
 
 - 10. Les juristes du service juridique.
 
-[^liste_des_fonctions_de_l_administration_-1]: Teneur selon L du 3 octobre 2006 (FO 2006 N° 79)
+[^liste_des_fonctions_de_l_administration_-1]: Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 
 
 #### LOI SUR LES DROITS POLITIQUES
 
@@ -2178,7 +2202,7 @@ Délai 118
 
 #### Section 2: Référendum facultatif
 
-Principe et objet 119 Délai pour la demande de référendum 120 Listes de signatures 121 Renvoi 122 Exclusion du retrait 123 Aboutissement 124 Organisation du vote populaire 125 Mesures de publicité 126
+Principe et objet 119 Annonce préalable 119a Promulgation de la loi ou du décret 119b Délai pour la demande de référendum 120 Listes de signatures 121 Renvoi 122 Exclusion du retrait 123 Aboutissement 124 Organisation du vote populaire 125 Mesures de publicité 126
 
 ### Chapitre 2 Référendum en matière communale Section 1: Référendum obligatoire 
 
@@ -2204,7 +2228,7 @@ Objet et autorités 134 Qualité pour recourir ou déposer une réclamation 135 
 
 Code pénal neuchâtelois 139 Code de procédure pénale neuchâtelois 140 Loi sur la juridiction des prud'hommes 141 Loi sur les communes 142 Règlement du Grand Conseil 143 Loi d'organisation judiciaire neuchâteloise (OJN) 144
 
-### Chapitre 2 Abrogation du droit antérieur 145
+### Chapitre 2 145 Abrogation du droit antérieur 
 
 ### Chapitre 3 Entrée en vigueur 146
 
