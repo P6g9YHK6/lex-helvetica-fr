@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [861.10](861.10%20Loi%20sur%20la%20police%20du%20feu%20%28LPF%29.md) | Loi sur la police du feu | LPF | 2001-01-01 | 2007-01-01 |
+| [861.10](861.10%20Loi%20sur%20la%20police%20du%20feu%20%28LPF%29.md) | Loi sur la police du feu | LPF | 2001-01-01 | 2007-09-01 |
 | [861.100](861.100%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20police%20du%20feu%20%28RALPF%29.md) | Règlement d'application de la loi sur la police du feu | RALPF | 2005-01-01 | 2006-05-24 |
 | [861.102](861.102%20R%C3%A8glement%20concernant%20le%20service%20de%20ramonage%20%28RSR%29.md) | Règlement concernant le service de ramonage | RSR | 2005-01-01 | 2006-05-24 |
 | [861.105](861.105%20Arr%C3%AAt%C3%A9%20concernant%20l%27obligation%20d%27%C3%A9tiqueter%20les%20sapins%20de%20No%C3%ABl%20d%27esp%C3%A8ce%20nordique%20dont%20le%20sapin%E2%80%A6.md) | Arrêté concernant l'obligation d'étiqueter les sapins de Noël d'espèce nordique dont le sapin "Nordmann" |  | 2002-10-01 | 2006-05-24 |

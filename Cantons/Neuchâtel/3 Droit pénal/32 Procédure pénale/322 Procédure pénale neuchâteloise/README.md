@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [322.0](322.0%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20neuch%C3%A2telois%20%28CPPN%29.md) | Code de procédure pénale neuchâtelois | CPPN | 2006-01-01 | 2007-01-01 |
+| [322.0](322.0%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20neuch%C3%A2telois%20%28CPPN%29.md) | Code de procédure pénale neuchâtelois | CPPN | 2006-01-01 | 2007-09-01 |
 | [322.00](322.00%20Arr%C3%AAt%C3%A9%20concernant%20les%20infractions%20pouvant%20%C3%AAtre%20sanctionn%C3%A9es%20selon%20un%20tarif.md) | Arrêté concernant les infractions pouvant être sanctionnées selon un tarif |  | 2005-01-01 | 2007-05-01 |
 | [322.001](322.001%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20le%20service%20de%20l%27administration%20cantonale%20comp%C3%A9tent%20pour%20d%C3%A9cerner%20les%20mandats%E2%80%A6.md) | Arrêté désignant le service de l'administration cantonale compétent pour décerner les mandats de répression |  | 2004-11-01 | 2004-11-01 |
 | [322.002](322.002%20Arr%C3%AAt%C3%A9%20concernant%20l%27effacement%20de%20profils%20d%27ADN.md) | Arrêté concernant l'effacement de profils d'ADN |  | 2006-01-01 | 2006-01-01 |
