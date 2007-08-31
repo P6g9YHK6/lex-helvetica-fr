@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [413.91](413.91%20CONVENTION%20concernant%20la%20formation%20aux%20professions%20de%20la%20sant%C3%A9%20%28professions%20m%C3%A9dicales%E2%80%A6%20%28C-FPS%29.md) | CONVENTION concernant la formation aux professions de la santé (professions médicales exceptées) et son financement | C-FPS | 1996-01-01 | 1996-01-01 |
+| [413.925](413.925%20ACCORD%20INTERCANTONAL%20sur%20les%20contributions%20dans%E2%80%A6%20%28accord%20sur%20les%20%C3%A9coles%20professionnelles%2C%20A-EPr%29.md) | ACCORD INTERCANTONAL sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles) | A-EPr | 2007-09-01 | 2007-09-01 |
