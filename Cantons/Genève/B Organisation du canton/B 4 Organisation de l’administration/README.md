@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -26,4 +26,3 @@
 | [B 4 40](B%204%2040%20Loi%20sur%20la%20statistique%20publique%20cantonale%20%28LStat%29.md) | Loi sur la statistique publique cantonale | LStat | 2001-08-16 | 2001-08-16 |
 | [B 4 40.01](B%204%2040.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20statistique%20publique%20cantonale%20%28RStat%29.md) | Règlement d’exécution de la loi sur la statistique publique cantonale | RStat | 2002-03-01 | 2006-02-28 |
 | [B 4 40.05](B%204%2040.05%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20requis%20pour%20les%20prestations%20de%20l%E2%80%99office%20cantonal%E2%80%A6%20%28REmStat%29.md) | Règlement sur les émoluments requis pour les prestations de l’office cantonal de la statistique | REmStat | 1993-07-01 | 2006-02-28 |
-| [B 4 40.09](B%204%2040.09%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20de%20statistique%20socio-sanitaire.md) | Règlement instituant une commission consultative de statistique socio-sanitaire |  | 2005-05-26 | 2006-02-28 |
