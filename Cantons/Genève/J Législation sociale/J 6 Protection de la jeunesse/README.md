@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [J 6 15](J%206%2015%20Loi%20sur%20la%20Fondation%20officielle%20de%20la%20jeunesse%20%28LFOJ%29.md) | Loi sur la Fondation officielle de la jeunesse | LFOJ | 1994-01-01 | 1994-01-01 |
 | [J 6 20.04](J%206%2020.04%20R%C3%A8glement%20sur%20la%20surveillance%20des%20mineurs%20%28RSM%29.md) | Règlement sur la surveillance des mineurs | RSM | 1993-09-01 | 1993-09-01 |
 | [J 6 25](J%206%2025%20Loi%20sur%20l%27accueil%20et%20le%20placement%20d%E2%80%99enfants%20hors%20du%20foyer%20familial%20%28LAPEF%29.md) | Loi sur l'accueil et le placement d’enfants hors du foyer familial | LAPEF | 2005-01-18 | 2005-01-18 |
+| [J 6 25.01](J%206%2025.01%20R%C3%A8glement%20sur%20l%27accueil%20et%20le%20placement%20d%27enfants%20hors%20du%20foyer%20familial%20%28RAPEF%29.md) | Règlement sur l'accueil et le placement d'enfants hors du foyer familial | RAPEF | 2007-09-13 | 2007-09-13 |
 | [J 6 29](J%206%2029%20Loi%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%20de%20jour%20%28LSAPE%29.md) | Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour | LSAPE | 2004-01-10 | 2007-01-27 |
 | [J 6 29.01](J%206%2029.01%20R%C3%A8glement%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%20de%20jour%20%28RSAPE%29.md) | Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour | RSAPE | 2005-12-29 | 2007-02-20 |
 | [J 6 30](J%206%2030%20Loi%20concernant%20l%27attribution%20de%20subventions%20aux%20institutions%20recevant%20des%20enfants%20d%27%C3%A2ge%E2%80%A6%20%28LASIEP%29.md) | Loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire | LASIEP | 1989-04-01 | 2007-02-20 |
