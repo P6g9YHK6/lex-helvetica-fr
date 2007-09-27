@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 123](https://img.shields.io/badge/Actes-123-A3261F)
+![Actes: 124](https://img.shields.io/badge/Actes-124-A3261F)
 
 ## Actes
 
@@ -36,6 +36,7 @@
 | [0.631.250.12](0.631.250.12%20Convention%20europ%C3%A9enne%20relative%20au%20r%C3%A9gime%20douanier%20des%20palettes%20utilis%C3%A9es%20dans%20les%20transports%E2%80%A6%20%281960%29.md) | Convention européenne du 9 décembre 1960 relative au régime douanier des palettes utilisées dans les transports internationaux |  | 1963-07-23 | 2004-08-13 ([RO 2005 1221](https://fedlex.data.admin.ch/eli/oc/2005/174)) |
 | [0.631.251.4](0.631.251.4%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20de%20v%C3%A9hicules%20routiers%20priv%C3%A9s%20%28avec%20acte%20final%29.md) | Convention douanière du 4 juin 1954 relative à l'importation temporaire de véhicules routiers privés (avec acte final) |  | 1957-12-15 | 1958-06-05 ([RO 2004 3669](https://fedlex.data.admin.ch/eli/oc/2004/503)) |
 | [0.631.251.7](0.631.251.7%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20pour%20usage%20priv%C3%A9%20des%20embarcations%E2%80%A6%20%281956%29.md) | Convention douanière du 18 mai 1956 relative à l'importation temporaire pour usage privé des embarcations de plaisance et des aéronefs (avec annexes et protocole de signature) |  | 1960-10-05 | 1960-10-25 ([RO 2004 3671](https://fedlex.data.admin.ch/eli/oc/2004/504)) |
+| [0.631.252.511](0.631.252.511%20Convention%20douani%C3%A8re%20relative%20au%20transport%20international%20de%20marchandises%20sous%20le%20couvert%E2%80%A6%20%281959%29.md) | Convention douanière du 15 janvier 1959 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes et protocole de signature) |  | 1960-10-05 | 2007-09-28 ([RO 1960 1085](https://fedlex.data.admin.ch/eli/oc/1960/1037_1085_1081)) |
 | [0.631.252.512](0.631.252.512%20Convention%20douani%C3%A8re%20relative%20au%20transport%20international%20de%20marchandises%20sous%E2%80%A6%20%28Convention%20TIR%29.md) | Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes) |  | 1978-08-03 | 2007-01-10 ([RO 2007 595](https://fedlex.data.admin.ch/eli/oc/2007/120)) |
 | [0.631.252.52](0.631.252.52%20Convention%20douani%C3%A8re%20relative%20%C3%A0%20l%27importation%20temporaire%20de%20v%C3%A9hicules%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention douanière du 18 mai 1956 relative à l'importation temporaire de véhicules routiers commerciaux (avec protocole de signature) |  | 1960-10-05 | 1960-10-05 ([RO 1960 1087](https://fedlex.data.admin.ch/eli/oc/1960/1039_1087_1083)) |
 | [0.631.252.55](0.631.252.55%20Convention%20internationale%20pour%20faciliter%20le%20franchissement%20des%20fronti%C3%A8res%20aux%20voyageurs%E2%80%A6%20%281952%29.md) | Convention internationale du 10 janvier 1952 pour faciliter le franchissement des frontières aux voyageurs et aux bagages transportés par voie ferrée |  | 1957-06-05 | 1975-04-01 ([RO 1957 801](https://fedlex.data.admin.ch/eli/oc/1957/795_801_821)) |
