@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2006-01-01 |
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2006-01-01 |
 | [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2006-01-01 |
+| [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20des%20esth%C3%A9ticiennes%20%28CTT-Esth%C3%A9%29.md) | Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes | CTT-Esthé | 2007-10-01 | 2007-10-01 |
 | [J 1 50.19](J%201%2050.19%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%E2%80%99application%20de%20l%E2%80%99accord%20salarial%20genevois%20dans%20le%20secteur%E2%80%A6%20%28ArASHR%29%20%282005%29.md) | Arrêté étendant le champ d’application de l’accord salarial genevois dans le secteur de l’hôtellerie-restauration conclu à Genève le 31 janvier 2006 | ArASHR | 2005-04-01 | 2007-03-01 |
 | [J 1 50.20](J%201%2050.20%20Accord%20salarial%20genevois%20dans%20le%20secteur%20de%20l%E2%80%99h%C3%B4tellerie-restauration%20%28ASHR%29%20%282005%29.md) | Accord salarial genevois dans le secteur de l’hôtellerie-restauration | ASHR | 2005-01-01 | 2006-11-01 |
 | [J 1 50.23](J%201%2050.23%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20pour%20la%20retraite%E2%80%A6%20%28ArCCRAMB%29.md) | Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004 | ArCCRAMB | 2005-07-01 | 2005-07-01 |
