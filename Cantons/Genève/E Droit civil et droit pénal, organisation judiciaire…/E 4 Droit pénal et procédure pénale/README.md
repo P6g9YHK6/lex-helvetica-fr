@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -19,7 +19,6 @@
 | [E 4 25](E%204%2025%20Concordat%20sur%20l%27entraide%20judiciaire%20et%20la%20coop%C3%A9ration%20intercantonale%20en%20mati%C3%A8re%20p%C3%A9nale%20%28CEJP%29.md) | Concordat sur l'entraide judiciaire et la coopération intercantonale en matière pénale | CEJP | 1993-11-02 | 1993-11-02 |
 | [E 4 25.0](E%204%2025.0%20Loi%20relative%20au%20concordat%20sur%20l%27entraide%20judiciaire%20et%20la%20coop%C3%A9ration%20intercantonale%E2%80%A6%20%28L-CEJP%29.md) | Loi relative au concordat sur l'entraide judiciaire et la coopération intercantonale en matière pénale | L-CEJP | 1993-07-31 | 1993-07-31 |
 | [E 4 30](E%204%2030%20Loi%20sur%20les%20juridictions%20pour%20enfants%20et%20adolescents%20%28LJEA%29.md) | Loi sur les juridictions pour enfants et adolescents | LJEA | 2001-02-10 | 2007-03-27 |
-| [E 4 50](E%204%2050%20Loi%20sur%20l%27ex%C3%A9cution%20des%20peines%2C%20la%20lib%C3%A9ration%20conditionnelle%20et%20le%20patronage%20des%20d%C3%A9tenus%20lib%C3%A9r%C3%A9s.md) | Loi sur l'exécution des peines, la libération conditionnelle et le patronage des détenus libérés |  | 2001-01-27 | 2001-01-27 |
 | [E 4 50.06](E%204%2050.06%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20du%20travail%20d%27int%C3%A9r%C3%AAt%20g%C3%A9n%C3%A9ral%20%28RTIG%29.md) | Règlement sur l'exécution du travail d'intérêt général | RTIG | 1996-10-01 | 2007-07-31 |
 | [E 4 50.12](E%204%2050.12%20R%C3%A8glement%20sur%20la%20lib%C3%A9ration%2C%20la%20r%C3%A9int%C3%A9gration%20et%20le%20patronage%20des%20condamn%C3%A9s%20et%20des%20intern%C3%A9s%20%28RLPCI%29.md) | Règlement sur la libération, la réintégration et le patronage des condamnés et des internés | RLPCI | 1998-01-31 | 2006-02-28 |
 | [E 4 50.15](E%204%2050.15%20R%C3%A8glement%20du%20service%20du%20patronage%20%28RSP%29.md) | Règlement du service du patronage | RSP | 1994-01-01 | 2006-02-28 |
