@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [340.01.7](340.01.7%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20d%27une%20phase%20du%20r%C3%A9gime%20de%20fin%20de%20peine%20sous%20forme%20d%27arr%C3%AAts%E2%80%A6%20%28Rad2%29.md) | Règlement sur l'exécution d'une phase du régime de fin de peine sous forme d'arrêts domiciliaires | Rad2 | 2003-07-01 | 2003-07-01 |
 | [340.01.8](340.01.8%20R%C3%A8glement%20sur%20le%20patronage%20%28RPatr%29.md) | Règlement sur le patronage | RPatr | 1993-11-26 | 1993-11-26 |
 | [340.05.4](340.05.4%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20progressif%20applicable%20aux%20jeunes%20adultes%20plac%C3%A9s%20dans%20une%20maison%E2%80%A6%20%28RMET%29.md) | Règlement concernant le régime progressif applicable aux jeunes adultes placés dans une maison d'éducation au travail | RMET | 1989-09-01 | 1989-09-01 |
+| [340.07.1](340.07.1%20R%C3%A8glement%20sur%20le%20droit%20disciplinaire%20applicable%20aux%20d%C3%A9tenus%20avant%20jugement%20et%20aux%20condamn%C3%A9s%20%28RDD%29.md) | Règlement sur le droit disciplinaire applicable aux détenus avant jugement et aux condamnés | RDD | 2007-10-05 | 2007-10-05 |
