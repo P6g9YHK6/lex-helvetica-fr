@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2007-09-01"
+version_date: "2007-10-05"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,8 +19,6 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## Titre premier Dispositions générales 
-
-### 1er septembre 2007
 
 ### Champ d'application
 
@@ -237,11 +235,13 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 - a) pour les élections fédérales, cantonales et communales: 10 jours au plus tard avant le scrutin;
 - b) pour les votations fédérales, cantonales et communales: au plus tôt quatre semaines mais au plus tard trois semaines avant le scrutin.
 
-<sup>3</sup> Ni l'Etat ni les communes ne peuvent être tenus responsables pour les envois arrivés tardivement.
+<sup>3</sup> Le délai prévu pour les votations s'applique aussi aux élections lorsqu'elles ont lieu le même jour que des votations.
 
-<sup>4</sup> Les bulletins électoraux ou de vote fournis par la chancellerie d'Etat sont également mis à disposition des électrices et des électeurs par les communes dans les administrations communales et les locaux de vote.
+<sup>4</sup> Ni l'Etat ni les communes ne peuvent être tenus responsables pour les envois arrivés tardivement.
 
-[^art_9a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+<sup>5</sup> Les bulletins électoraux ou de vote fournis par la chancellerie d'Etat sont également mis à disposition des électrices et des électeurs par les communes dans les administrations communales et les locaux de vote.
+
+[^art_9a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié par L du 4 septembre 2007 (FO 2007 N° 68) 
 
 #### Frais du scrutin
 
@@ -403,15 +403,15 @@ Un membre du bureau contrôle le dépôt par l'électrice ou l'électeur de l'en
 
 <sup>2</sup> L'électrice ou l'électeur introduit les bulletins électoraux ou de vote dans les enveloppes de vote correspondantes et les met, avec la carte de vote, dans l'enveloppe de transmission.
 
-<sup>3</sup> L'enveloppe de transmission est adressée au bureau communal.
+<sup>3</sup> L'enveloppe de transmission est adressée au bureau communal, qui met à la disposition des électrices et des électeurs une boîte aux lettres de taille appropriée pour le dépôt des enveloppes de transmission, accessible à toute heure.
 
 <sup>4</sup> En cas d'envoi par la poste, l'électrice ou l'électeur affranchit l'enveloppe de transmission selon les tarifs postaux en vigueur. Le bureau communal refuse les enveloppes de transmission renvoyées par la poste et qui ne sont pas ou pas suffisamment affranchies.
 
-<sup>5</sup> L'enveloppe de transmission doit parvenir au bureau communal au plus tard le samedi précédant le jour du scrutin à 12 heures, heure de clôture du vote par correspondance et son enregistrement doit intervenir au plus tard avant l'ouverture du bureau de vote.
+<sup>5</sup> L'enveloppe de transmission doit parvenir au bureau communal avant l'ouverture du bureau de vote et son enregistrement doit intervenir avant la clôture du scrutin.
 
-<sup>6</sup> Le bureau communal ouvre l'enveloppe de transmission. Il atteste alors la qualité d'électrice ou d'électeur du votant et dépose les enveloppes de vote, après les avoir timbrées, dans une urne spécialement destinée au vote par correspondance.
+<sup>6</sup> Le bureau communal ouvre l'enveloppe de transmission. Il atteste alors la qualité d'électrice ou d'électeur du votant et dépose les enveloppes de vote, après les avoir timbrées, dans une urne scellée spécialement destinée au vote par correspondance.
 
-[^art_23-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 4 novembre 2003 (FO 2003 N° 87) et L du 30 mai 2006 (FO 2006 N° 42) 
+[^art_23-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 30 mai 2006 (FO 2006 N° 42) et L du 4 septembre 2007 (FO 2007 N° 68) 
 
 #### Vote des électeurs âgés, malades ou handicapés
 
@@ -450,19 +450,40 @@ Le secret du vote doit être assuré.
 
 [^art_26-1]: Teneur selon L du 27 mars 1995 (FO 1995 No 27), L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
+#### Non-prise en compte d'un vote
+
+#### 1. En général
+
 ##### Art. 26a[^art_26a-1] <a id="art-26a"></a>
 
-Ne sont pas pris en compte:
+Ne sont pas pris en compte les bulletins électoraux ou de vote non contenus dans une enveloppe et tous autres documents étrangers au vote trouvés dans les urnes.
 
-- a) les enveloppes de vote accompagnées d’une carte de vote ne contenant pas la signature et/ou la date de naissance;
-- b) les enveloppes de vote non timbrées découvertes dans l’urne du local de vote;
-- c) les bulletins électoraux ou de vote non contenus dans une enveloppe de vote ainsi que tous autres documents étrangers au vote trouvés dans les urnes.
+[^art_26a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié par L du 4 septembre 2007 (FO 2007 N° 68) 
 
-[^art_26a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+#### 2. Dans le vote par correspondance
 
-#### Procès-verbal du scrutin
+##### Art. 26b[^art_26b-1] <a id="art-26b"></a>
 
-##### Art. 27[^art_27-1] <a id="art-27"></a>
+Ne sont pas prises en compte:
+
+- a) les enveloppes de vote qui ne sont pas accompagnées d'une carte de vote;
+- b) les enveloppes de vote accompagnées d'une carte de vote ne contenant pas la signature et/ou la date de naissance;
+- c) les enveloppes de vote contenues dans une enveloppe de transmission contenant un nombre de cartes de vote dûment complétées (signature et date de naissance) inférieur au nombre d'enveloppes de vote correspondantes;
+- d) les enveloppes de transmission qui parviennent au bureau communal après l'ouverture du bureau de vote.
+
+[^art_26b-1]: Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
+
+#### 3. Dans le vote au bureau de vote
+
+##### Art. 26c[^art_26c-1] <a id="art-26c"></a>
+
+Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes dans l'urne du bureau de vote.
+
+[^art_26c-1]: Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
+
+##### Procès-verbal du scrutin
+
+###### Art. 27[^art_27-1] <a id="art-27"></a>
 
 <sup>1</sup> Après la clôture du scrutin d'une votation, les bureaux de dépouillement établissent et la chancellerie d'Etat récapitule pour chaque circonscription électorale:
 
@@ -479,15 +500,15 @@ Ne sont pas pris en compte:
 
 [^art_27-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-#### Publication du résultat des scrutins
+##### Publication du résultat des scrutins
 
-##### Art. 28 <a id="art-28"></a>
+###### Art. 28 <a id="art-28"></a>
 
 La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feuille officielle. Elle rappelle la teneur de l'article 136, alinéa 1.
 
-#### Validation du résultat des scrutins
+##### Validation du résultat des
 
-##### Art. 29[^art_29-1] <a id="art-29"></a>
+###### Art. 29[^art_29-1] <a id="art-29"></a>
 
 <sup>1</sup> Le Grand Conseil valide le résultat de son élection et celui de l'élection des membres du Conseil d'Etat.
 
@@ -519,11 +540,11 @@ La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feui
 
 ##### Art. 31[^art_31-1] <a id="art-31"></a>
 
-<sup>1</sup> Sauf incapacité de revêtir une charge ou une fonction officielle prononcée en application de l'article 51 du code pénal suisse, les électrices et les électeurs de nationalité suisse sont éligibles dans la circonscription électorale où ils sont électeurs. Sont également éligibles, en matière communale, les électrices et électeurs étrangers.
+<sup>1</sup> Les électrices et les électeurs de nationalité suisse sont éligibles dans la circonscription électorale où ils sont électeurs. Sont également éligibles, en matière communale, les électrices et électeurs étrangers.
 
 <sup>2</sup> Sont également éligibles au Conseil d'Etat les Suissesses et les Suisses domiciliés dans un autre canton suisse qui ont l'exercice des droits civils et ne sont pas frappés d'inéligibilité par jugement.
 
-[^art_31-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 31 janvier 2007 (FO 2007 N° 11) avec effet au 15 août 2007 
+[^art_31-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, L du 31 janvier 2007 (FO 2007 N° 11) avec effet au 15 août 2007 et L du 4 septembre 2007 (FO 2007 N° 68) 
 
 #### Domicile des élus
 
@@ -871,9 +892,7 @@ Si une liste obtient plus de sièges qu'elle n'a de candidats, il est procédé 
 
 Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont élus sans vote.
 
-#### Election des député-e-s suppléant-e-s:
-
-#### 1. Principe
+#### Election des député-e-s
 
 ##### Art. 63a[^art_63a-1] <a id="art-63a"></a>
 
@@ -1105,13 +1124,15 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 ##### Art. 82[^art_82-1] <a id="art-82"></a>
 
-<sup>1</sup> La candidature d'une personne qui n'a pas participé au premier tour n'est admise que pour remplacer un candidat devenu inéligible entre-temps.
+<sup>1</sup> Seul-e-s les candidat-e-s ayant obtenu au moins 5% des suffrages au premier tour de scrutin peuvent participer au second tour.
 
-<sup>2</sup> Les candidatures doivent être remises à la chancellerie d'Etat, par le mandataire de la liste sur laquelle elles figurent, au plus tard jusqu'au mardi à midi qui suit le premier tour. Si elles figurent sur une nouvelle liste, celle-ci doit être signée par trois électeurs au moins, conformément aux articles 69 et 70.
+<sup>2</sup> La candidature d'une personne qui n'a pas participé au premier tour n'est admise que pour remplacer un candidat devenu inéligible entre-temps.
 
-<sup>3</sup> Lorsque le nombre des candidats est inférieur au nombre des sièges à pourvoir pour l'élection au second tour, l'article 86 s'applique par analogie pour le siège resté vacant.
+<sup>3</sup> Les candidatures doivent être remises à la chancellerie d'Etat, par le mandataire de la liste sur laquelle elles figurent, au plus tard jusqu'au mardi à midi qui suit le premier tour. Si elles figurent sur une nouvelle liste, celle-ci doit être signée par trois électeurs au moins, conformément aux articles 69 et 70.
 
-[^art_82-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 30 mai 2006 (FO 2006 N° 42)
+<sup>4</sup> Lorsque le nombre des candidats est inférieur au nombre des sièges à pourvoir pour l'élection au second tour, l'article 86 s'applique par analogie pour le siège resté vacant.
+
+[^art_82-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49), L du 30 mai 2006 (FO 2006 N° 42) et L du 26 juin 2007 (FO 2007 N° 49) 
 
 #### Manière de voter
 
@@ -1425,13 +1446,15 @@ Les listes de signatures de l'initiative doivent être établies par commune et 
 
 ##### Manière de signer
 
-###### Art. 101 <a id="art-101"></a>
+###### Art. 101[^art_101-1] <a id="art-101"></a>
 
-<sup>1</sup> L'électeur doit apposer de sa main lisiblement sur la liste ses nom, prénoms, année de naissance et adresse, et signer.
+<sup>1</sup> L'électeur doit apposer de sa main lisiblement sur la liste ses nom, prénoms, date de naissance et adresse, et signer.
 
 <sup>2</sup> Il ne peut signer qu'une fois la même initiative.
 
 <sup>3</sup> Celui qui appose une signature autre que la sienne, qui signe pour un tiers ou qui, intentionnellement, signe plus d'une fois est punissable (art. 282 du code pénal suisse).
+
+[^art_101-1]: Teneur selon L du 4 septembre 2007 (FO 2007 N° 68)
 
 ##### Attestation
 
@@ -1560,9 +1583,9 @@ Sont nulles:
 
 <sup>1</sup> Le Conseil d'Etat assure à l'initiative et, le cas échéant, au contre-projet une publicité objective suffisante. L'avis du comité d'initiative doit être exposé.
 
-<sup>2</sup> Des exemplaires de l'initiative et, le cas échéant, du contre-projet sont mis à la disposition des électeurs à la chancellerie d'Etat et dans les communes huit jours au moins avant celui fixé pour la votation.
+<sup>2</sup> Le texte de l'initiative et, le cas échéant, du contre-projet sont envoyés aux électrices et électeurs avec le matériel de vote.
 
-[^art_112-1]: Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et  L du 4 novembre 2003 (FO 2003 N° 87) 
+[^art_112-1]: Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4 novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68) 
 
 ##### Votation sur une initiative et un contre-projet
 
@@ -1797,9 +1820,9 @@ Lorsque la demande de référendum a abouti, le Conseil d'Etat soumet l'acte con
 
 <sup>1</sup> Le Conseil d'Etat assure à l'acte soumis au vote populaire une publicité objective suffisante. L'avis du comité référendaire doit être exposé.
 
-<sup>2</sup> Des exemplaires de l'acte soumis au vote populaire sont mis à la disposition des électeurs à la chancellerie d'Etat, et dans les communes huit jours au moins avant celui fixé pour la votation.
+<sup>2</sup> Le texte de l'acte soumis au vote populaire est envoyé aux électrices et électeurs avec le matériel de vote.
 
-[^art_126-1]: Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et  L du 4 novembre 2003 (FO 2003 N° 87) 
+[^art_126-1]: Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4 novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68) 
 
 ### Chapitre 2 Référendum en matière communale 
 
@@ -2032,9 +2055,9 @@ Art. 25, al. 1[^art_144-3]
 
 Art. 25a[^art_144-4]
 
-Art. 44a[^art_144-5] Art. 44b[^art_144-6]
+Art. 44a[^art_144-5]
 
-Art. 44c[^art_144-7]
+Art. 44b[^art_144-6] Art. 44c[^art_144-7]
 
 Art. 44d[^art_144-8]
 
@@ -2111,7 +2134,7 @@ Loi approuvée par le Conseil fédéral le 2 août 1985.
 
 9\. Le personnel de direction des établissements de détention.
 
-- 10. Les juristes du service juridique.
+10\. Les juristes du service juridique.
 
 [^liste_des_fonctions_de_l_administration_-1]: Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 
 
@@ -2139,7 +2162,7 @@ Lieu du scrutin 17 Jour du scrutin 18 Heures d'ouverture du scrutin 19 Formalit�
 
 ### Chapitre 4 Résultats
 
-Bulletins blancs et bulletins nuls 26 Non-prise en compte d'un vote 26a Procès-verbal du scrutin 27 Publication du résultat des scrutins 28 Validation du résultat des scrutins 29
+Bulletins blancs et bulletins nuls 26 Non-prise en compte d'un vote 1. En général 26a 2. Dans le vote par correspondance 26b 3. Dans le vote au bureau de vote 26c Procès-verbal du scrutin 27 Publication du résultat des scrutins 28 Validation du résultat des scrutins 29
 
 ## Titre II Elections
 
@@ -2225,7 +2248,7 @@ Code pénal neuchâtelois 139 Code de procédure pénale neuchâtelois 140 Loi s
 
 ### Chapitre 2 145 Abrogation du droit antérieur 
 
-### Chapitre 3 Entrée en vigueur 146
+### Chapitre 3 146 Entrée en vigueur 
 
 ### Chapitre 4 Référendum, promulgation et exécution 147
 
