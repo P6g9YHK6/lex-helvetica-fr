@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d’application du code civil et du code des obligations"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2007-06-19"
+version_date: "2007-10-12"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -510,7 +510,10 @@ Les législations sur les routes, du 28 avril 1967, la protection générale des
 
 ##### Art. 65B(30) IV. Disposition transitoire <a id="art-65b"></a>
 
-1 Sous réserve de l’alinéa 2, les plantations existantes à l’entrée en vigueur de la présente section 2A demeurent régies par l’ancien droit dans sa teneur au 1 er janvier 1998. 2 L’article 64, alinéa 3, est applicable aux plantations existantes situées à plus de deux mètres de la limite parcellaire et dont la hauteur, lors de l’entrée en vigueur de la présente loi, s’inscrit dans un gabarit tracé à 60°.
+1 Sous réserve de l’alinéa 2, les plantations existantes à l’entrée en vigueur de la présente section 2A demeurent régies par l’ancien droit dans sa teneur au 1 er janvier 1998. 2 L’article 64, alinéa 3, est applicable aux plantations existantes situées à plus de deux mètres de la limite parcellaire et dont la hauteur, lors de l'entrée en vigueur du présent article, ne dépasse pas :
+
+- a) 8 mètres, entre 2 et 5 mètres de la limite parcellaire;
+- b) 16 mètres, entre 5 et 10 mètres de cette limite. (43)
 
 ##### Art. 66 B. Clôtures <a id="art-66"></a>
 
@@ -1160,3 +1163,5 @@ titre II,
 41\. n.t. : 144/5; a. : 144/2, 144/3 17.11.2006 27.01.2007
 
 42\. n.t. : 80/1d 13° 22.03.2007 19.06.2007
+
+43\. n.t. : rectification selon 216A/3a, B 1 01 (65B/2) 12.10.2007 12.10.2007
