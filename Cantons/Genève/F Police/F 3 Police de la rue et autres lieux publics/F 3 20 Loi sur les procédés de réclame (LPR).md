@@ -4,13 +4,13 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2007-04-12"
+version_date: "2007-10-12"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
 ---
 
-# Loi sur les procédés de réclame
+# Loi sur les procédés de réclame (LPR)
 
 Tableau historique
 
@@ -181,9 +181,8 @@ L'exécution des mesures prescrites par la commune ne dégage en rien la respons
 
 ### Art. 32(2) Dispositions pénales <a id="art-32"></a>
 
-1 Est passible des peines de police tout contrevenant :
+1 Est passible de l'amende tout contrevenant :(3) a) à la présente loi;
 
-- a) à la présente loi;
 - b) aux règlements édictés en vertu de la présente loi;
 - c) aux ordres ou autorisations donnés par la commune dans les limites de la présente loi et de ses règlements d'application. 2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 F.
 
@@ -219,7 +218,7 @@ Toute décision ou sanction prise par l'autorité compétente, en application de
 
 Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
 
-## Titre IV Dispositions finales
+## Titre IV Dispositions finales et transitoires
 
 ### Art. 40 Règlements <a id="art-40"></a>
 
@@ -229,7 +228,7 @@ Au surplus, le recours au Tribunal administratif est régi par les articles 56A 
 
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
-### Art. 42 Disposition transitoire <a id="art-42"></a>
+### Art. 42 Dispositions transitoires <a id="art-42"></a>
 
 1 Les procédés de réclame installés selon la législation antérieure, mais non conformes à la présente loi, doivent être supprimés dans un délai maximum de deux ans, sous réserve de l'obtention d'une autorisation. 2 Les procédés de réclame non conformes à la présente loi, mais au bénéfice d'un contrat d'une durée supérieure à deux ans au moment de l'adoption de la présente loi peuvent être maintenus jusqu'à l'échéance du contrat, mais pour cinq ans au plus.
 
@@ -246,3 +245,6 @@ Modifications :
 | 2. n. : 23A, 29/2; | 11.03.2007 | 12.04.2007 |
 
 n.t. : 23/2, 32, 34/1, 35, 36
+
+| 3. n.t. : rectification selon 216A/3a, B 1 01 (32/1 phr. 1) | 12.10.2007 | 12.10.2007 |
+|---|---|---|
