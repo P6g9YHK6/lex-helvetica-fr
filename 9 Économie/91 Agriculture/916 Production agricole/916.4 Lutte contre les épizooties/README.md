@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2007-07-01 ([RO 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6.md) | Ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public |  | 2007-04-01 | 2007-04-01 ([RO 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
-| [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20classique%20dans%20la%20population%E2%80%A6%20%282006-601%29.md) | Ordonnance du 29 septembre 2006 visant à prévenir l'introduction de la peste aviaire classique dans la population de volaille domestique |  | 2006-10-15 | - |
 | [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20dans%20la%20population%20de%20volaille%E2%80%A6.md) | Ordonnance du 28 septembre 2007 visant à prévenir l'introduction de la peste aviaire dans la population de volaille domestique |  | 2007-10-15 | 2007-10-15 ([RO 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
 | [916.403.11](916.403.11%20Ordonnance%20de%20l%27OVF%20%282-07%29%20fixant%20la%20liste%20des%20r%C3%A9gions%20o%C3%B9%20le%20risque%20d%27introduction%20de%20la%20peste%E2%80%A6.md) | Ordonnance de l'OVF (2/07) du 28 septembre 2007 fixant la liste des régions où le risque d'introduction de la peste aviaire est élevé |  | 2007-10-15 | 2007-10-15 ([RO 2007 4551](https://fedlex.data.admin.ch/eli/oc/2007/643)) |
 | [916.404](916.404%20Ordonnance%20concernant%20la%20banque%20de%20donn%C3%A9es%20sur%20le%20trafic%20des%20animaux%20%28Ordonnance%20sur%20la%20BDTA%29.md) | Ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic des animaux (Ordonnance sur la BDTA) |  | 2006-01-01 | 2006-01-01 ([RO 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
