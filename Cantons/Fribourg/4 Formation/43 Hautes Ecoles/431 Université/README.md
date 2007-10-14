@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -17,4 +17,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [431.21](431.21%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20pour%20l%27obtention%20d%27un%20dipl%C3%B4me%20d%27enseignement%20primaire%20donnant%20droit%E2%80%A6.md) | Arrêté fixant les conditions pour l'obtention d'un diplôme d'enseignement primaire donnant droit au libre accès à la formation universitaire |  | 1996-07-01 | 1996-07-01 |
+| [431.41](431.41%20Ordonnance%20limitant%20le%20nombre%20d%27admissions%20%C3%A0%20la%20formation%20francophone%20%C3%A0%20l%27enseignement%20au%20secondaire%E2%80%A6.md) | Ordonnance limitant le nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2015/16 --> 431.1.12 |  | 2007-10-15 | 2007-10-15 |
 | [431.62](431.62%20Ordonnance%20concernant%20la%20capacit%C3%A9%20d%27accueil%20et%20le%20test%20d%27aptitudes%20pour%20les%20voies%20d%27%C3%A9tudes%E2%80%A6.md) | Ordonnance concernant la capacité d'accueil et le test d'aptitudes pour les voies d'études de médecine humaine et dentaire à l'Université de Fribourg pour l'année académique 2015/16 --> 431.1.13 |  | 2006-03-13 | 2007-03-19 |
