@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [641.71](641.71%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20r%C3%A9duction%20des%20%C3%A9missions%20de%20CO2%20%28Loi%20sur%20le%20CO2%29%20%281999%29.md) | Loi fédérale du 8 octobre 1999 sur la réduction des émissions de CO<sub>2</sub> (Loi sur le CO<sub>2</sub>) |  | 2000-05-01 | 2007-05-01 ([RO 2007 1411](https://fedlex.data.admin.ch/eli/oc/2007/249)) |
 | [641.711.1](641.711.1%20Ordonnance%20r%C3%A9gissant%20l%27imputation%20des%20r%C3%A9ductions%20d%27%C3%A9missions%20op%C3%A9r%C3%A9es%20%C3%A0%20l%27%C3%A9tranger%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 22 juin 2005 régissant l'imputation des réductions d'émissions opérées à l'étranger (Ordonnance sur l'imputation du CO<sub>2</sub>) |  | 2006-01-01 | 2007-07-01 ([RO 2007 2915](https://fedlex.data.admin.ch/eli/oc/2007/387)) |
 | [641.712](641.712%20Ordonnance%20sur%20la%20taxe%20sur%20le%20CO2%20%28Ordonnance%20sur%20le%20CO2%29.md) | Ordonnance du 8 juin 2007 sur la taxe sur le CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>) |  | 2007-07-01 | 2007-07-01 ([RO 2007 2915](https://fedlex.data.admin.ch/eli/oc/2007/387)) |
+| [641.712.2](641.712.2%20Ordonnance%20du%20DETEC%20sur%20le%20registre%20national%20des%20%C3%A9changes%20de%20quotas%20d%27%C3%A9mission.md) | Ordonnance du DETEC du 27 septembre 2007 sur le registre national des échanges de quotas d'émission |  | 2007-10-15 | 2007-10-15 ([RO 2007 4531](https://fedlex.data.admin.ch/eli/oc/2007/638)) |
