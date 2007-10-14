@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6%20%282007%29.md) | Ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public |  | 2007-04-01 | 2007-04-01 ([RO 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Ordonnance%20instituant%20des%20mesures%20pr%C3%A9ventives%20urgentes%20destin%C3%A9es%20%C3%A0%20emp%C3%AAcher%20l%27introduction%E2%80%A6%20%282005%29.md) | Ordonnance du 21 octobre 2005 instituant des mesures préventives urgentes destinées à empêcher l'introduction de la peste aviaire classique |  | 2005-10-25 | 2005-10-25 ([RO 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20classique%20dans%20la%20population%E2%80%A6%20%282006-601%29.md) | Ordonnance du 29 septembre 2006 visant à prévenir l'introduction de la peste aviaire classique dans la population de volaille domestique |  | 2006-10-15 | 2006-10-15 ([RO 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
+| [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20dans%20la%20population%20de%20volaille%E2%80%A6%20%282007%29.md) | Ordonnance du 28 septembre 2007 visant à prévenir l'introduction de la peste aviaire dans la population de volaille domestique |  | 2007-10-15 | 2007-10-15 ([RO 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
 | [916.404](916.404%20Ordonnance%20concernant%20la%20banque%20de%20donn%C3%A9es%20sur%20le%20trafic%20des%20animaux%20%28Ordonnance%20sur%20la%20BDTA%29.md) | Ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic des animaux (Ordonnance sur la BDTA) |  | 2006-01-01 | 2006-01-01 ([RO 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
 | [916.404.2](916.404.2%20Ordonnance%20relative%20aux%20%C3%A9moluments%20li%C3%A9s%20au%20trafic%20des%20animaux%20%28OEmol-TA%29%20%282006%29.md) | Ordonnance du 16 juin 2006 relative aux émoluments liés au trafic des animaux (OEmol-TA) | OEmol-TA | 2006-08-01 | 2006-08-01 ([RO 2006 2705](https://fedlex.data.admin.ch/eli/oc/2006/417)) |
 | [916.405.4](916.405.4%20Ordonnance%20sur%20l%27aide%20au%20Service%20consultatif%20et%20sanitaire%20en%20mati%C3%A8re%20d%27%C3%A9levage%20de%20petits%E2%80%A6%20%28OSSPR%29.md) | Ordonnance du 13 janvier 1999 sur l'aide au Service consultatif et sanitaire en matière d'élevage de petits ruminants (OSSPR) | OSSPR | 1999-02-01 | 2003-05-01 ([RO 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
