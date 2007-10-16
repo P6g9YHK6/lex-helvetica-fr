@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [414.110.15](414.110.15%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20CFC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%20en%20%C3%A9cole%20%C3%A0%20plein%20temps.md) | Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps |  | 2005-08-01 | 2005-08-01 |
 | [414.110.16](414.110.16%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20menant%20au%20certificat%20d%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20et%20%C3%A0%20la%20maturit%C3%A9%E2%80%A6.md) | Règlement concernant la filière menant au certificat d’école de culture générale et à la maturité spécialisée |  | 2005-08-01 | 2007-08-01 |
 | [414.110.17](414.110.17%20Arr%C3%AAt%C3%A9%20ratifiant%20le%20r%C3%A8glement%20intercantonal%20d%27une%20fili%C3%A8re%20de%20passerelle%20de%20la%20maturit%C3%A9%E2%80%A6%20%282007%29.md) | Arrêté ratifiant le règlement intercantonal d'une filière de passerelle de la maturité professionnelle à l'université (passerelle Dubs) pour l'espace BEJUNE |  | 2007-08-01 | 2007-08-01 |
+| [414.110.170](414.110.170%20R%C3%A8glement%20intercantonal%20d%27une%20fili%C3%A8re%20de%20passerelle%20de%20la%20maturit%C3%A9%20professionnelle%20%C3%A0%20l%27universit%C3%A9%E2%80%A6.md) | Règlement intercantonal d'une filière de passerelle de la maturité professionnelle à l'université (passerelle Dubs) pour l'espace BEJUNE |  | 2007-10-17 | 2007-10-17 |
 | [414.110.18](414.110.18%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20d%27assistante%20et%20assistant%20en%20gestion.md) | Règlement concernant la filière d'assistante et assistant en gestion |  | 2007-08-01 | 2007-08-01 |
 | [414.110.2](414.110.2%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Ecole%20d%27arts%20appliqu%C3%A9s%20%282006%29.md) | Règlement général de l'Ecole d'arts appliqués |  | 2006-08-01 | 2006-08-01 |
 | [414.110.21](414.110.21%20R%C3%A8glement%20concernant%20les%20formations%20CFC%20%C3%A0%20plein%20temps%20du%20p%C3%B4le%20Arts%20Appliqu%C3%A9s%20%28CPNE-AA%29%20%E2%80%93%20%C3%89cole%E2%80%A6.md) | Règlement concernant les formations CFC à plein temps du pôle Arts Appliqués (CPNE-AA) – École d’arts appliqués et du pôle Technologies et Industrie (CPNE-TI) du Centre de formation professionnelle neuchâtelois |  | 2006-08-01 | 2006-08-01 |
