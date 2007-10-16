@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [414.110.15](414.110.15%20R%C3%A8glement%20des%20%C3%A9tudes%2C%20admission%2C%20promotion%2C%20examens%2C%20option%20dipl%C3%B4me%20de%20commerce%20%28%C3%A9quivalent%20CFC%29%E2%80%A6.md) | Règlement des études, admission, promotion, examens, option diplôme de commerce (équivalent CFC) de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises |  | 2005-08-01 | 2005-08-01 |
 | [414.110.16](414.110.16%20R%C3%A8glement%20des%20%C3%A9tudes%2C%20admission%2C%20promotion%2C%20examens%2C%20option%20sant%C3%A9%2C%20option%20socio-p%C3%A9dagogique%E2%80%A6.md) | Règlement des études, admission, promotion, examens, option santé, option socio-pédagogique de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises |  | 2005-08-01 | 2007-08-01 |
 | [414.110.17](414.110.17%20Arr%C3%AAt%C3%A9%20ratifiant%20le%20r%C3%A8glement%20intercantonal%20d%27une%20fili%C3%A8re%20de%20passerelle%20de%20la%20maturit%C3%A9%E2%80%A6.md) | Arrêté ratifiant le règlement intercantonal d'une filière de passerelle de la maturité professionnelle à l'université (passerelle Dubs) pour l'espace BEJUNE |  | 2007-08-01 | 2007-08-01 |
+| [414.110.170](414.110.170%20R%C3%A8glement%20intercantonal%20d%27une%20fili%C3%A8re%20de%20passerelle%20de%20la%20maturit%C3%A9%20professionnelle%20%C3%A0%20l%27universit%C3%A9%E2%80%A6.md) | Règlement intercantonal d'une filière de passerelle de la maturité professionnelle à l'université (passerelle Dubs) pour l'espace BEJUNE |  | 2007-10-17 | 2007-10-17 |
 | [414.110.18](414.110.18%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20d%27assistant-e%20en%20administration.md) | Règlement concernant la filière d'assistant-e en administration |  | 2007-08-01 | 2007-08-01 |
 | [414.110.2](414.110.2%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Ecole%20d%27arts%20appliqu%C3%A9s.md) | Règlement général de l'Ecole d'arts appliqués |  | 2006-08-01 | 2006-08-01 |
 | [414.110.21](414.110.21%20R%C3%A8glement%20des%20%C3%A9tudes%20pour%20la%20formation%20%C3%A0%20plein%20temps%20%28trois%20ans%2C%20voie%20CFC%2C%20cr%C3%A9ateur-cr%C3%A9atrice%E2%80%A6.md) | Règlement des études pour la formation à plein temps (trois ans, voie CFC, créateur-créatrice de vêtements) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises |  | 2006-08-01 | 2006-08-01 |
