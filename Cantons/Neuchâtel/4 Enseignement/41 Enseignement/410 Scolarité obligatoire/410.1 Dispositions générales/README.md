@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2007-01-01 |
+| [410.102](410.102%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2007-10-25 | 2007-10-25 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20des%20classes%20et%20le%20subventionnement%20des%20traitements%20dans%E2%80%A6.md) | Arrêté concernant l'organisation des classes et le subventionnement des traitements dans l'enseignement obligatoire |  | 2005-12-21 | 2005-12-21 |
 | [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20des%20d%C3%A9penses%20scolaires%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2006-05-24 |
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20fixant%20le%20forfait%20annuel%20vers%C3%A9%20aux%20%C3%A9coles%20pour%20les%20frais%20suppl%C3%A9mentaires%20occasionn%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant le forfait annuel versé aux écoles pour les frais supplémentaires occasionnés par les enfants de requérants d'asile ou de parents n'ayant pas encore droit au regroupement familial |  | 1993-02-01 | 1993-02-01 |
