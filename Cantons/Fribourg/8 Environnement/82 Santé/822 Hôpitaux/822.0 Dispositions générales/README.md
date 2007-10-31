@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [822.0.1](822.0.1%20Loi%20sur%20l%27h%C3%B4pital%20fribourgeois%20%28LHFR%29.md) | Loi sur l'hôpital fribourgeois | LHFR | 2003-01-01 | 2007-01-01 ([FR 2006_060](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1541/pdf_file)) |
 | [822.0.11](822.0.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20h%C3%B4pitaux.md) | Règlement d'exécution de la loi sur les hôpitaux |  | 2005-01-01 | 2005-01-01 |
+| [822.0.13](822.0.13%20Ordonnance%20relative%20au%20versement%20d%27une%20indemnit%C3%A9%20pour%20la%20reprise%2C%20par%20le%20R%C3%A9seau%20hospitalier%E2%80%A6.md) | Ordonnance relative au versement d'une indemnité pour la reprise, par le Réseau hospitalier fribourgeois, des biens hospitaliers |  | 2007-11-01 | 2007-11-01 |
 | [822.0.17](822.0.17%20Ordonnance%20fixant%20le%20r%C3%A9gime%20transitoire%20applicable%20au%20personnel%20du%20R%C3%A9seau%20hospitalier%20fribourgeois.md) | Ordonnance fixant le régime transitoire applicable au personnel du Réseau hospitalier fribourgeois |  | 2007-01-01 | 2007-01-01 |
 | [822.0.21](822.0.21%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance.md) | Ordonnance fixant la liste des hôpitaux et des maisons de naissance |  | 2005-08-01 | 2007-01-01 |
 | [822.0.22](822.0.22%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20situ%C3%A9s%20hors%20du%20canton%20de%20Fribourg.md) | Ordonnance fixant la liste des hôpitaux situés hors du canton de Fribourg |  | 2005-01-01 | 2005-01-01 |
