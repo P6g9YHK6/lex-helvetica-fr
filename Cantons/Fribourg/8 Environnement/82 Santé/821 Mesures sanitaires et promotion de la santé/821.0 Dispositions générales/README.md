@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [821.0.142](821.0.142%20Ordonnance%20relative%20aux%20conditions%20d%27utilisation%20du%20m%C3%A9dicament%20Mifegyne%20%28RU%20486%29.md) | Ordonnance relative aux conditions d'utilisation du médicament Mifegyne (RU 486) |  | 2004-05-01 | 2004-05-01 |
 | [821.0.17](821.0.17%20R%C3%A8glement%20sur%20les%20services%20d%27ambulance%20et%20les%20transports%20de%20patients%20et%20patientes.md) | Règlement sur les services d'ambulance et les transports de patients et patientes |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.18](821.0.18%20Ordonnance%20concernant%20les%20mesures%20sanitaires%20d%27urgence%20en%20cas%20de%20catastrophe%20restreinte%20%28ORCAF%E2%80%A6.md) | Ordonnance concernant les mesures sanitaires d'urgence en cas de catastrophe restreinte (ORCAF restreinte) à appliquer dans le cadre des hôpitaux du canton de Fribourg |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [821.0.21](821.0.21%20Ordonnance%20concernant%20la%20communication%20de%20donn%C3%A9es%20personnelles%20au%20registre%20fribourgeois%20des%20tumeurs.md) | Ordonnance concernant la communication de données personnelles au registre fribourgeois des tumeurs |  | 2007-11-01 | 2007-11-01 |
 | [821.0.22](821.0.22%20Ordonnance%20concernant%20le%20registre%20servant%20au%20programme%20cantonal%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%E2%80%A6.md) | Ordonnance concernant le registre servant au programme cantonal de dépistage du cancer du sein réalisé par mammographie |  | 2003-11-01 | 2003-11-01 |
 | [821.0.4](821.0.4%20D%C3%A9cret%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20d%E2%80%99une%20centrale%20144%20d%E2%80%99appels%20d%E2%80%99urgence%20sanitaire.md) | Décret relatif à la création d’une centrale 144 d’appels d’urgence sanitaire |  | 2004-01-01 | 2007-01-01 |
 | [821.0.81](821.0.81%20Ordonnance%20fixant%20l%E2%80%99organisation%20de%20la%20m%C3%A9decine%20scolaire%20%C3%A0%20l%E2%80%99%C3%A9cole%20enfantine.md) | Ordonnance fixant l’organisation de la médecine scolaire à l’école enfantine |  | 2004-09-01 | 2006-09-01 ([FR 2006_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1551/pdf_file)) |
