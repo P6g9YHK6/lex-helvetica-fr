@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -26,5 +26,6 @@
 | [D 1 30.04](D%201%2030.04%20R%C3%A8glement%20concernant%20la%20r%C3%A9partition%20des%20produits%20du%20monopole%20de%20l%E2%80%99alcool%E2%80%A6%20%28RDPauvres%29.md) | Règlement concernant la répartition des produits du monopole de l’alcool et des naturalisations ainsi que de la part de l’Etat au droit des pauvres | RDPauvres | 1994-01-01 | 2006-02-28 |
 | [D 1 35.05](D%201%2035.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20r%C3%A9partition%20du%20produit%20des%20amendes%20%28RRPA%29.md) | Règlement relatif à la répartition du produit des amendes | RRPA | 1994-01-01 | 2006-02-28 |
 | [D 1 40](D%201%2040%20Accord-cadre%20pour%20la%20collaboration%20intercantonale%20assortie%20d%27une%20compensation%20des%20charges%20%28ACI%29.md) | Accord-cadre pour la collaboration intercantonale assortie d'une compensation des charges | ACI | 2007-05-11 | 2007-05-11 |
+| [D 1 40.0](D%201%2040.0%20Loi%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%C3%A0%20l%27Accord-cadre%20pour%E2%80%A6%20%28L-ACI%29.md) | Loi portant adhésion de la République et canton de Genève à l'Accord-cadre pour la collaboration intercantonale assortie d'une compensation des charges | L-ACI | 2007-11-01 | 2007-11-01 |
 | [D 1 45](D%201%2045%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20sur%20la%20compensation%20financi%C3%A8re%20relative%E2%80%A6%20%28ACFF%29.md) | Accord entre le Conseil fédéral suisse et le Gouvernement de la République française sur la compensation financière relative aux frontaliers travaillant à Genève | ACFF | 1973-11-20 | 1973-11-20 |
 | [D 1 45.0](D%201%2045.0%20Loi%20approuvant%20l%27accord%20franco-suisse%2C%20conclu%20le%2029%20janvier%201973%2C%20relatif%20%C3%A0%20la%20compensation%E2%80%A6%20%28L-ACFF%29.md) | Loi approuvant l'accord franco-suisse, conclu le 29 janvier 1973, relatif à la compensation financière en faveur des communes frontalières françaises | L-ACFF | 1973-11-17 | 1973-11-17 |
