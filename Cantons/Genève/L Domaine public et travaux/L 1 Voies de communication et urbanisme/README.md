@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [L 1 10.12](L%201%2010.12%20R%C3%A8glement%20concernant%20l%E2%80%99utilisation%20du%20domaine%20public%20%28RUDP%29.md) | Règlement concernant l’utilisation du domaine public | RUDP | 2005-09-15 | 2006-05-30 |
 | [L 1 10.15](L%201%2010.15%20R%C3%A8glement%20fixant%20le%20tarif%20des%20empi%C3%A9tements%20sur%20ou%20sous%20le%20domaine%20public%20%28RTEDP%29.md) | Règlement fixant le tarif des empiétements sur ou sous le domaine public | RTEDP | 2005-05-19 | 2005-05-19 |
 | [L 1 10.18](L%201%2010.18%20R%C3%A8glement%20sur%20la%20location%20de%20canalisations%20destin%C3%A9es%20%C3%A0%20la%20t%C3%A9l%C3%A9communication%2C%20propri%C3%A9t%C3%A9%E2%80%A6%20%28RLCan%29.md) | Règlement sur la location de canalisations destinées à la télécommunication, propriété de l'Etat de Genève | RLCan | 2006-12-30 | 2006-12-30 |
+| [L 1 11](L%201%2011%20Loi%20sur%20les%20zones%2030%20et%20les%20zones%20de%20rencontre%20%28LZ30%29.md) | Loi sur les zones 30 et les zones de rencontre | LZ30 | 2007-11-20 | 2007-11-20 |
 | [L 1 15](L%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LaLRN%29.md) | Loi d'application de la loi fédérale sur les routes nationales | LaLRN | 1994-06-25 | 2006-05-30 |
 | [L 1 20](L%201%2020%20Loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28LGD%29.md) | Loi sur la gestion des déchets | LGD | 2002-06-22 | 2007-01-27 |
 | [L 1 20.01](L%201%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28RGD%29.md) | Règlement d’application de la loi sur la gestion des déchets | RGD | 2005-09-22 | 2007-05-31 |
