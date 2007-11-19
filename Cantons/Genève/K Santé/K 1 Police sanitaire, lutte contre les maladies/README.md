@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
 
 ## Actes
 
@@ -31,6 +31,7 @@
 | [K 1 35](K%201%2035%20Loi%20sur%20le%20centre%20d%E2%80%99int%C3%A9gration%20professionnelle.md) | Loi sur le centre d’intégration professionnelle |  | 2005-03-31 | 2006-09-01 |
 | [K 1 36](K%201%2036%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LIPH%29.md) | Loi sur l’intégration des personnes handicapées | LIPH | 2005-01-01 | 2007-01-27 |
 | [K 1 36.01](K%201%2036.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28RIPH%29.md) | Règlement d’application de la loi sur l’intégration des personnes handicapées | RIPH | 2004-01-01 | 2006-02-28 |
+| [K 1 37.0](K%201%2037.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28L-CIIS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative aux institutions sociales | L-CIIS | 2007-11-20 | 2007-11-20 |
 | [K 1 40](K%201%2040%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20socio-%C3%A9ducatifs%20pour%20personnes%20handicap%C3%A9es%20mentales.md) | Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales |  | 1994-06-25 | 2006-09-01 |
 | [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20du%20Centre%20universitaire%20romand%20de%20m%C3%A9decine%20l%C3%A9gale%2C%20site%20de%20Gen%C3%A8ve%20%28RCURML%29.md) | Règlement du Centre universitaire romand de médecine légale, site de Genève | RCURML | 1999-01-01 | 2006-08-03 |
 | [K 1 55.08](K%201%2055.08%20R%C3%A8glement%20sur%20le%20sort%20du%20cadavre%20et%20la%20s%C3%A9pulture%20%28RS%C3%A9p%29.md) | Règlement sur le sort du cadavre et la sépulture | RSép | 2006-09-01 | 2006-09-01 |
