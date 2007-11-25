@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 164](https://img.shields.io/badge/Actes-164-A3261F)
+![Actes: 165](https://img.shields.io/badge/Actes-165-A3261F)
 
 ## Domaines
 
@@ -24,6 +24,7 @@
 | [0.142.111.239](0.142.111.239%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 29 février 2000 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie relatif à la réadmission de personnes en situation irrégulière (avec prot.) |  | 2000-09-01 | 2002-07-03 ([RO 2004 1275](https://fedlex.data.admin.ch/eli/oc/2004/149)) |
 | [0.142.111.272](0.142.111.272%20%C3%89change%20de%20notes%20avec%20l%27Alg%C3%A9rie%20concernant%20la%20dispense%20r%C3%A9ciproque%20du%20visa%20envers%20certains%E2%80%A6%20%281991%29.md) | Échange de notes des 15 janvier/28 mai 1991 entre la Suisse et l'Algérie concernant la dispense réciproque du visa envers certains ressortissants de l'autre État |  | 1991-05-28 | 1991-05-28 ([RO 1991 1890](https://fedlex.data.admin.ch/eli/oc/1991/1890_1890_1890)) |
 | [0.142.111.272.1](0.142.111.272.1%20%C3%89change%20de%20lettres%20avec%20l%27Alg%C3%A9rie%20compl%C3%A9tant%20l%27accord%20concernant%20la%20dispense%20r%C3%A9ciproque%20du%20visa%E2%80%A6%20%281992%29.md) | Échange de lettres des 15/21 juin 1992 entre la Suisse et l'Algérie complétant l'accord des 15 janvier/28 mai 1991 concernant la dispense réciproque du visa envers certains ressortissants de l'autre État |  | 1992-09-21 | 1992-09-21 ([RO 1993 2895](https://fedlex.data.admin.ch/eli/oc/1993/2895_2895_2895)) |
+| [0.142.111.279](0.142.111.279%20Accord%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%282006%29.md) | Accord du 3 juin 2006 entre le Conseil fédéral de la Confédération suisse et le Gouvernement de la République algérienne démocratique et populaire sur la circulation des personnes |  | 2007-11-26 | 2007-11-26 ([RO 2007 6909](https://fedlex.data.admin.ch/eli/oc/2007/893)) |
 | [0.142.111.361](0.142.111.361%20Trait%C3%A9%20d%27%C3%A9tablissement%20avec%20l%27Empire%20allemand%20%281909%29.md) | Traité d'établissement du 13 novembre 1909 entre la Confédération suisse et l'Empire allemand |  | 1911-10-01 | 1911-10-01 ([RO 27 677](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
 | [0.142.111.361.1](0.142.111.361.1%20D%C3%A9claration%20concernant%20la%20reprise%20des%20personnes%20sans%20papiers%20%281916%29.md) | Déclaration du 15 octobre 1916 concernant la reprise des personnes sans papiers |  | 1916-11-01 | 1916-11-01 ([RO 32 466](https://fedlex.data.admin.ch/eli/oc/32/462_466_468)) |
 | [0.142.111.363](0.142.111.363%20Trait%C3%A9%20avec%20l%27Empire%20allemand%20r%C3%A9glant%20certains%20droits%20des%20ressortissants%20de%20chacune%20des%20parties%E2%80%A6%20%281910%29.md) | Traité du 31 octobre 1910 entre la Confédération suisse et l'Empire allemand réglant certains droits des ressortissants de chacune des parties contractantes sur le territoire de l'autre partie |  | 1911-10-01 | 1911-10-01 ([RO 27 688](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
