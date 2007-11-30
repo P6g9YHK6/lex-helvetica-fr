@@ -3,8 +3,8 @@ sr: "451"
 title: "Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/fr"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/fr"
+version_date: "2007-12-01"
 type: "Loi fédérale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (LPN)[^preface-2]
 
-du 1er juillet 1966 (Etat le 1er juillet 2007)
+du 1er juillet 1966 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -530,6 +530,119 @@ Les art. 18*a*, 18*c* et 18*d* s’appliquent à la protection des marais d’un
 - b. l’entretien et la rénovation de bâtiments et d’installations réalisés légalement;
 - c. les mesures visant à protéger l’homme contre les catastrophes naturelles;
 - d. les installations d’infrastructure nécessaires à l’application des let. a à c ci-dessus.
+
+## Chapitre 3*b*[^chapitre_3bparcs_d_importance_nationale-1] Parcs d’importance nationale
+
+[^chapitre_3bparcs_d_importance_nationale-1]: Introduit par le ch. I de la LF du 6 oct. 2006, en vigueur depuis le 1er déc. 2007 (RO 2007 5237 5240; FF 2005 2021).
+
+### Définition et catégories
+
+#### Art. 23*e* <a id="art-23e"></a>
+
+<sup>1</sup> Les parcs d’importance nationale sont des territoires à forte valeur naturelle et paysagère.
+
+<sup>2</sup> Ils sont subdivisés en trois catégories:
+
+- a. les parcs nationaux;
+- b. les parcs naturels régionaux;
+- c. les parcs naturels périurbains.
+
+### Parc national
+
+#### Art. 23*f* <a id="art-23f"></a>
+
+<sup>1</sup> Un parc national est un vaste territoire qui offre un milieu naturel préservé à la faune et à la flore indigènes et qui favorise l’évolution naturelle du paysage.
+
+<sup>2</sup> Dans ce cadre, il a pour objet:
+
+- a. d’offrir un espace de délassement;
+- b. de promouvoir l’éducation à l’environnement;
+- c. de permettre la recherche scientifique, en particulier sur la faune et la flore indigènes et sur l’évolution naturelle du paysage.
+
+<sup>3</sup> Il comprend:
+
+- a. une zone centrale où la nature est livrée à elle-même et à laquelle le public a un accès limité;
+- b. une zone périphérique où le paysage rural est exploité dans le respect de la nature et protégé de toute intervention dommageable.
+
+### Parc naturel régional
+
+#### Art. 23*g* <a id="art-23g"></a>
+
+<sup>1</sup> Un parc naturel régional est un vaste territoire à faible densité d’occupation qui se distingue par un riche patrimoine naturel et culturel et où constructions et installations s’intègrent dans le paysage rural et dans la physionomie des localités.
+
+<sup>2</sup> Il a pour objet:
+
+- a. de conserver et de mettre en valeur la qualité de la nature et du paysage;
+- b. de renforcer les activités économiques axées sur le développement durable, qui sont exercées sur son territoire et d’encourager la commercialisation des biens et des services qu’elles produisent.
+
+### Parc naturel périurbain
+
+#### Art. 23*h* <a id="art-23h"></a>
+
+<sup>1</sup> Un parc naturel périurbain est un territoire situé à proximité d’une région très urbanisée, qui offre un milieu naturel préservé à la faune et à la flore indigènes et des activités de découverte de la nature au public.
+
+<sup>2</sup> Dans ce cadre, il sert aussi à promouvoir l’éducation à l’environnement.
+
+<sup>3</sup> Il comprend:
+
+- a. une zone centrale où la nature est livrée à elle-même et à laquelle le public a un accès limité;
+- b. une zone de transition qui permet des activités de découverte de la nature et qui sert de tampon contre les atteintes pouvant nuire à la zone centrale.
+
+### Soutien d’initiatives régionales
+
+#### Art. 23*i* <a id="art-23i"></a>
+
+<sup>1</sup> Les cantons soutiennent les initiatives régionales visant à aménager et à gérer des parcs d’importance nationale.
+
+<sup>2</sup> Ils veillent à ce que la population des communes concernées puisse participer de manière adéquate.
+
+### Label «Parc» et label «Produit»
+
+#### Art. 23*j* <a id="art-23j"></a>
+
+<sup>1</sup> La Confédération décerne, à la demande du canton, un label «Parc» lorsque:
+
+- a. l’existence du parc est assurée à long terme au moyen de mesures appropriées;
+- b. le parc est conforme aux exigences des art. 23*f*, 23*g* ou 23*h* ainsi que des art. 23*e*, 23*i*, al. 2, et 23*l*, let. a et b.
+
+<sup>2</sup> Les organes responsables d’un parc labellisé attribuent, sur demande, un label «Produit» aux personnes et entreprises qui produisent des biens ou fournissent des services dans le parc selon les principes du développement durable.
+
+<sup>3</sup> Les labels «Parc» et «Produit» sont attribués pour une durée limitée.
+
+### Aides financières
+
+#### Art. 23*k* <a id="art-23k"></a>
+
+<sup>1</sup> La Confédération accorde aux cantons, dans la limite des crédits qui lui sont alloués et sur la base de conventions-programme, des aides financières globales pour la création, la gestion et l’assurance de la qualité de parcs d’importance nationale aux conditions suivantes:
+
+- a. les parcs remplissent les exigences posées à l’art. 23*j*, al. 1, let. a et b;
+- b. les efforts d’autofinancement qu’on peut attendre du requérant ont été accomplis et toutes les autres possibilités de financement ont été épuisées;
+- c. les mesures sont exécutées dans les règles de l’art et de manière économique.
+
+<sup>2</sup> Le montant des aides financières est fixé en fonction de l’efficacité des mesures.
+
+### Exécution
+
+#### Art. 23*l* <a id="art-23l"></a>
+
+Le Conseil fédéral édicte des dispositions d’exécution portant sur:
+
+- a. les exigences auxquelles doit satisfaire tout parc d’importance nationale en vue d’obtenir les labels «Parc» et «Produit», notamment en ce qui concerne la taille du territoire, les utilisations admises, les mesures de protection et la garantie de l’existence du parc à long terme;
+- b. les conditions d’attribution et l’emploi du label «Parc» et du label «Produit»;
+- c. la conclusion de conventions-programme et le contrôle de l’efficacité des aides financières globales accordées par la Confédération;
+- d. le soutien de la recherche scientifique sur les parcs d’importance nationale.
+
+### Parc national des Grisons
+
+#### Art. 23*m* <a id="art-23m"></a>
+
+<sup>1</sup> Le Parc national des Grisons est régi par la loi du 19 décembre 1980 sur le Parc national[^art_23m-1].
+
+<sup>2</sup> La Confédération peut décerner un label «Parc» à la Fondation «Parc National Suisse» avant l’adjonction éventuelle d’une zone périphérique au sens de l’art. 23*f*, al. 3, let. b.
+
+<sup>3</sup> L’éventuelle adjonction d’une zone périphérique est encouragée conformément à l’art. 23*k*.
+
+[^art_23m-1]: RS 454
 
 ## Chapitre 4 Dispositions pénales[^chapitre_4dispositions_pénales-1]
 
