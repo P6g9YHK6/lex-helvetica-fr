@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 95](https://img.shields.io/badge/Actes-95-A3261F)
+![Actes: 96](https://img.shields.io/badge/Actes-96-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.831.109.163.15](0.831.109.163.15%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281968%29.md) | Arrangement administratif du 1<sup>er</sup> octobre 1968 concernant les modalités d'application de la convention de sécurité sociale conclue entre la Confédération suisse et la République d'Autriche |  | 1969-01-01 | 1990-01-01 ([RO 1990 369](https://fedlex.data.admin.ch/eli/oc/1990/369_369_369)) |
 | [0.831.109.172.1](0.831.109.172.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Royaume%20de%20Belgique%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 24 septembre 1975 entre la Confédération suisse et le Royaume de Belgique (avec protocole final) |  | 1977-05-01 | 1977-05-01 ([RO 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281978%29.md) | Arrangement administratif du 30 novembre 1978 concernant les modalités d'application de la Convention de sécurité sociale du 24 septembre 1975 conclue entre la Confédération suisse et le Royaume de Belgique |  | 1977-05-01 | 1977-05-01 ([RO 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
+| [0.831.109.214.1](0.831.109.214.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Bulgarie%20%282006%29.md) | Convention de sécurité sociale du 15 mars 2006 entre la Confédération suisse et la République de Bulgarie |  | 2007-12-01 | 2007-12-01 ([RO 2007 6967](https://fedlex.data.admin.ch/eli/oc/2007/903)) |
 | [0.831.109.232.1](0.831.109.232.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Canada%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 24 février 1994 entre la Confédération suisse et le Canada (avec protocole final) |  | 1995-10-01 | 1995-10-01 ([RO 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.12](0.831.109.232.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281994%29.md) | Arrangement administratif du 24 février 1994 concernant les modalités d'application de la Convention de sécurité sociale du 24 février 1994 entre la Confédération suisse et le Canada |  | 1995-10-01 | 1995-10-01 ([RO 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
 | [0.831.109.232.2](0.831.109.232.2%20Entente%20en%20mati%C3%A8re%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Qu%C3%A9bec%20%28avec%20protocole%20final%29.md) | Entente du 25 février 1994 en matière de sécurité sociale entre la Confédération suisse et le Québec (avec protocole final) |  | 1995-10-01 | 1995-10-01 ([RO 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
