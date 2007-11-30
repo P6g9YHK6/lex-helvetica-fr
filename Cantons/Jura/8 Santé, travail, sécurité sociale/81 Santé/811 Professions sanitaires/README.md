@@ -2,29 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [811.111](811.111%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20m%C3%A9decine.md) | Ordonnance concernant l’exercice de la médecine |  | 1994-01-01 | 1994-01-01 |
-| [811.121](811.121%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20m%C3%A9decine%20v%C3%A9t%C3%A9rinaire.md) | Ordonnance concernant l’exercice de la médecine vétérinaire |  | 1994-01-01 | 1994-01-01 |
-| [811.131](811.131%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20m%C3%A9decine%20dentaire.md) | Ordonnance concernant l’exercice de la médecine dentaire |  | 1994-01-01 | 1994-01-01 |
+| [811.111](811.111%20Ordonnance%20concernant%20l%27exercice%20des%20professions%20de%20m%C3%A9decin%2C%20de%20dentiste%2C%20de%20chiropraticien%E2%80%A6.md) | Ordonnance concernant l'exercice des professions de médecin, de dentiste, de chiropraticien et de vétérinaire |  | 1994-01-01 | 2007-12-01 |
 | [811.211](811.211%20Ordonnance%20concernant%20le%20service%20ambulancier.md) | Ordonnance concernant le service ambulancier |  | 1994-01-01 | 1994-01-01 |
 | [811.212](811.212%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20chef%20de%20laboratoire%20d%27analyses%20m%C3%A9dicales.md) | Ordonnance concernant l'exercice de la profession de chef de laboratoire d'analyses médicales |  | 1997-01-01 | 1997-01-01 |
-| [811.213](811.213%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20chiropraticien.md) | Ordonnance concernant l’exercice de la profession de chiropraticien |  | 1995-01-01 | 1995-01-01 |
-| [811.214](811.214%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20di%C3%A9t%C3%A9ticienne.md) | Ordonnance concernant l’exercice de la profession de diététicienne |  | 1995-01-01 | 1995-01-01 |
-| [811.216](811.216%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99ergoth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession d’ergothérapeute |  | 1994-01-01 | 1994-01-01 |
-| [811.217](811.217%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99infirmi%C3%A8re%20et%20infirmier.md) | Ordonnance concernant l’exercice de la profession d’infirmière et infirmier |  | 1994-01-01 | 1994-01-01 |
-| [811.218](811.218%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20logop%C3%A9diste.md) | Ordonnance concernant l'exercice de la profession de logopédiste |  | 1996-07-01 | 1996-07-01 |
-| [811.219](811.219%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20d%27opticien.md) | Ordonnance concernant l'exercice de la profession d'opticien |  | 1996-01-01 | 1996-01-01 |
-| [811.220](811.220%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20p%C3%A9dicure-podologue.md) | Ordonnance concernant l’exercice de la profession de pédicure-podologue |  | 1994-01-01 | 1994-01-01 |
-| [811.221](811.221%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20physioth%C3%A9rapeute.md) | Ordonnance concernant l’exercice de la profession de physiothérapeute |  | 1994-01-01 | 1994-01-01 |
-| [811.222](811.222%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20psychomotricien.md) | Ordonnance concernant l'exercice de la profession de psychomotricien |  | 1995-01-01 | 1995-01-01 |
-| [811.223](811.223%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20psychoth%C3%A9rapeute%20non-m%C3%A9decin.md) | Ordonnance concernant l’exercice de la profession de psychothérapeute non-médecin |  | 2002-08-20 | 2002-08-20 |
-| [811.224](811.224%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20profession%20de%20sage-femme.md) | Ordonnance concernant l’exercice de la profession de sage-femme |  | 1994-01-01 | 1994-01-01 |
-| [811.225](811.225%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20technicien-dentiste.md) | Ordonnance concernant l'exercice de la profession de technicien-dentiste |  | 1995-07-01 | 1995-07-01 |
+| [811.213](811.213%20Ordonnance%20concernant%20l%27exercice%20des%20professions%20de%20la%20sant%C3%A9.md) | Ordonnance concernant l'exercice des professions de la santé |  | 1995-01-01 | 2007-12-01 |
 | [811.821](811.821%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20de%20I%E2%80%99Ecole%20de%20soins%20infirmiers%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Arrêté portant création de I’Ecole de soins infirmiers de la République et Canton du Jura |  | 2005-01-01 | 2006-09-01 |
 | [811.89](811.89%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20intercantonale%20concernant%20la%20formation%20aux%20professions%E2%80%A6.md) | Arrêté portant approbation de la convention intercantonale concernant la formation aux professions de la santé (professions médicales exceptées) et son financement |  | 1996-01-01 | 1996-01-01 |
 | [811.891](811.891%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20convention%20entre%20les%20cantons%20et%20la%20Croix-Rouge%20suisse%20concernant%E2%80%A6.md) | Arrêté concernant l’adhésion à la convention du 20 mai 1976 entre les cantons et la Croix-Rouge suisse concernant la formation professionnelle du personnel infirmier, médico-technique et médico-thérapeutique |  | 1979-01-01 | 1979-01-01 |
