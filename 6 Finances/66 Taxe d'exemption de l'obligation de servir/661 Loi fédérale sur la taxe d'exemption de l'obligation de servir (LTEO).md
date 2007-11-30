@@ -3,8 +3,8 @@ sr: "661"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20071201/fr"
+version_date: "2007-12-01"
 type: "Loi fédérale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (LTEO)
 
-du 12 juin 1959 (Etat le 13 juin 2006)
+du 12 juin 1959 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -272,8 +272,12 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 <sup>5</sup> Plusieurs cantons peuvent décider de percevoir la taxe en commun. Ils règlent la procédure applicable, l’organisation de la perception ainsi que la composition de la commission de recours. Lorsqu’une telle réglementation fait défaut, la procédure du canton compétent en vertu de l’art. 23 est applicable.[^art_22organisation-2]
 
+<sup>6</sup> Les autorités chargées d’appliquer la présente loi sont habilitées à utiliser systématiquement le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_22organisation-3].[^art_22organisation-4]
+
 [^art_22organisation-1]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 [^art_22organisation-2]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
+[^art_22organisation-3]: RS 831.10
+[^art_22organisation-4]: Introduit par le ch. 7 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 
 ### Art. 23[^art_23comp-1] Compétence <a id="art-23"></a>
 
@@ -562,7 +566,7 @@ A chaque interruption, un nouveau délai de prescription commence à courir.
 
 ## Chapitre 8 Dispositions pénales[^chapitre_8dispositions_pénales-1]
 
-[^chapitre_8dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+[^chapitre_8dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 
 ### Art. 40 Fraude en matière de taxe[^art_40fraude-1] <a id="art-40"></a>
 
