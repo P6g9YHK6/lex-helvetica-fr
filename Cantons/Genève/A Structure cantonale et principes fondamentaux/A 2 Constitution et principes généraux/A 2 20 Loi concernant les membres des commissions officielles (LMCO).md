@@ -2,15 +2,15 @@
 canton: "GE"
 nr: "A 2 20"
 title: "Loi concernant les membres des commissions officielles"
-short: "LCOf"
+short: "LMCO"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2002-03-01"
+version_date: "2007-12-11"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
 ---
 
-# Loi concernant les membres des commissions officielles
+# Loi concernant les membres des commissions officielles (LMCO)
 
 Tableau historique
 
@@ -26,9 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi s'applique aux commissions dépendant de l'Etat et des communes et aux commissions ou conseils des fondations et établissements de droit public.
 
-### Art. 2 Limite d'âge <a id="art-2"></a>
-
-1 La limite d'âge est fixée à 75 ans. 2 Ces dispositions s'appliquent également aux membres des organes des institutions de droit privé désignés ou proposés par les pouvoirs publics.
+### Art. 2(6) <a id="art-2"></a>
 
 ### Art. 2A(2) Durée <a id="art-2a"></a>
 
@@ -62,7 +60,7 @@ Lors de l'entrée en fonction des commissaires, le président doit attirer expre
 
 1 En constituant les commissions, les autorités de nomination s'assurent de la présence de personnalités compétentes susceptibles de contribuer effectivement au bon fonctionnement des entités concernées. 2 Elles veillent à une équitable représentation des sexes et des forces politiques. En outre, les critères présidant à la nomination des membres des commissions officielles ne peuvent reposer sur des considérations liées à la nationalité des candidats.(4) 3 Compte tenu des missions dévolues à chacune de ces entités, les autorités de nomination sollicitent, chaque fois que cela est possible, des représentants de la vie associative du canton pour compléter ces commissions. 4 Sauf situation particulière, les commissions comptent des représentants élus du personnel des entités concernées.
 
-## Chapitre III Dispositions finales
+## Chapitre III Dispositions finales et transitoires
 
 ### Art. 6 Clause abrogatoire <a id="art-6"></a>
 
@@ -85,5 +83,4 @@ Modifications :
 | 3. n. : chap. IIA, 5A | 05.11.1998 | 31.12.1998 |
 | 4. n.t. : 5A/2 | 23.03.2001 | 19.05.2001 |
 | 5. n. : 3A; n.t. : 3 | 05.10.2001 | 01.03.2002 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 6. a. : 2 | 12.10.2007 | 11.12.2007 |
