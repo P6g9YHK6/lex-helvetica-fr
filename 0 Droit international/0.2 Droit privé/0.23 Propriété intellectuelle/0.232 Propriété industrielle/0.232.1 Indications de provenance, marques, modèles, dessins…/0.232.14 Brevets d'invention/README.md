@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [0.232.141.1](0.232.141.1%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%28PCT%29.md) | Traité de coopération du 19 juin 1970 en matière de brevets (PCT) | PCT | 1978-01-24 | 2007-03-06 ([RO 2007 1335](https://fedlex.data.admin.ch/eli/oc/2007/219)) |
 | [0.232.142.1](0.232.142.1%20Convention%20sur%20l%27unification%20de%20certains%20%C3%A9l%C3%A9ments%20du%20droit%20des%20brevets%20d%27invention%20%281963%29.md) | Convention du 27 novembre 1963 sur l'unification de certains éléments du droit des brevets d'invention |  | 1980-08-01 | 2006-06-02 ([RO 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
-| [0.232.142.2](0.232.142.2%20Convention%20sur%20la%20d%C3%A9livrance%20de%20brevets%20europ%C3%A9ens%20%28Convention%20sur%20le%20brevet%20europ%C3%A9en%29.md) | Convention du 5 octobre 1973 sur la délivrance de brevets européens (Convention sur le brevet européen) |  | 1977-10-07 | 2006-06-23 ([RO 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.142.21](0.232.142.21%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20convention%20sur%20la%20d%C3%A9livrance%20de%20brevets%20europ%C3%A9ens%20%281973%29.md) | Règlement d'exécution du 5 octobre 1973 de la convention sur la délivrance de brevets européens |  | 1977-10-07 | 2005-04-01 ([RO 2007 3905](https://fedlex.data.admin.ch/eli/oc/2007/515)) |
 | [0.232.142.22](0.232.142.22%20Protocole%20sur%20la%20comp%C3%A9tence%20judiciaire%20et%20la%20reconnaissance%E2%80%A6%20%28protocole%20sur%20la%20reconnaissance%29.md) | Protocole du 5 octobre 1973 sur la compétence judiciaire et la reconnaissance de décisions portant sur le droit à l'obtention du brevet européen (protocole sur la reconnaissance) |  | 1977-10-07 | 1977-10-07 ([RO 1977 1831](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.142.24](0.232.142.24%20Protocole%20sur%20la%20centralisation%20et%20l%27introduction%20du%20syst%C3%A8me%20europ%C3%A9en%E2%80%A6%20%28Protocole%20sur%20la%20centralisation%29.md) | Protocole du 29 novembre 2000 sur la centralisation et l'introduction du système européen des brevets (Protocole sur la centralisation) |  | 2007-12-13 | 2007-12-13 ([RO 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
