@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [0.232.142.22](0.232.142.22%20Protocole%20sur%20la%20comp%C3%A9tence%20judiciaire%20et%20la%20reconnaissance%E2%80%A6%20%28protocole%20sur%20la%20reconnaissance%29.md) | Protocole du 5 octobre 1973 sur la compétence judiciaire et la reconnaissance de décisions portant sur le droit à l'obtention du brevet européen (protocole sur la reconnaissance) |  | 1977-10-07 | 1977-10-07 ([RO 1977 1831](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.142.24](0.232.142.24%20Protocole%20sur%20la%20centralisation%20et%20l%27introduction%20du%20syst%C3%A8me%20europ%C3%A9en%E2%80%A6%20%28Protocole%20sur%20la%20centralisation%29.md) | Protocole du 29 novembre 2000 sur la centralisation et l'introduction du système européen des brevets (Protocole sur la centralisation) |  | 2007-12-13 | 2007-12-13 ([RO 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.142.25](0.232.142.25%20Protocole%20interpr%C3%A9tatif%20de%20l%27art.%2069%20de%20la%20convention%20de%20brevet%20europ%C3%A9en%20%282000%29.md) | Protocole du 29 novembre 2000 interprétatif de l'art. 69 de la convention de brevet européen |  | 2007-12-13 | 2007-12-13 ([RO 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
+| [0.232.142.26](0.232.142.26%20Protocole%20sur%20les%20effectifs%20de%20l%27Office%20europ%C3%A9en%20des%20brevets%20%C3%A0%20La%20Haye%20%28Protocole%20sur%20les%20effectifs%29.md) | Protocole du 29 novembre 2000 sur les effectifs de l'Office européen des brevets à La Haye (Protocole sur les effectifs) |  | 2007-12-13 | 2007-12-13 ([RO 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.143.1](0.232.143.1%20Arrangement%20de%20Strasbourg%20concernant%20la%20classification%20internationale%20des%20brevets%20%281971%29.md) | Arrangement de Strasbourg du 24 mars 1971 concernant la classification internationale des brevets |  | 1975-10-07 | 2006-09-19 ([RO 2006 4437](https://fedlex.data.admin.ch/eli/oc/2006/677)) |
 | [0.232.145.1](0.232.145.1%20Trait%C3%A9%20de%20Budapest%20sur%20la%20reconnaissance%20internationale%20du%20d%C3%A9p%C3%B4t%20des%20micro-organismes%20aux%20fins%E2%80%A6%20%281977%29.md) | Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets |  | 1981-08-19 | 2007-03-07 ([RO 2007 1337](https://fedlex.data.admin.ch/eli/oc/2007/220)) |
 | [0.232.145.11](0.232.145.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20Trait%C3%A9%20de%20Budapest%20sur%20la%20reconnaissance%20internationale%20du%20d%C3%A9p%C3%B4t%E2%80%A6%20%281977%29.md) | Règlement d'exécution du 28 avril 1977 du Traité de Budapest sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets |  | 1981-01-31 | 2002-10-02 ([RO 2004 1297](https://fedlex.data.admin.ch/eli/oc/2004/153)) |
