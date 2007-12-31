@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [420.1](420.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi d’application de la loi fédérale sur la formation professionnelle | LFP | 2005-01-01 | 2005-01-01 |
+| [420.1](420.1%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-01-01 | 2008-01-01 ([FR 2007_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1891/pdf_file)) |
 | [420.11](420.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28RFP%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur la formation professionnelle | RFP | 2004-01-01 | 2004-01-01 |
 | [420.13](420.13%20R%C3%A8glement%20concernant%20les%20examens%20finals%20des%20maturit%C3%A9s%20professionnelles%20dans%20les%20%C3%A9coles%E2%80%A6.md) | Règlement concernant les examens finals des maturités professionnelles dans les écoles professionnelles et de métiers |  | 2003-01-01 | 2003-01-01 |
 | [420.14](420.14%20Statuts%20de%20l%27Association%20%C2%AB%20Orientation%20-%20Formation%20-%20Emploi%20%C2%BB.md) | Statuts de l'Association « Orientation - Formation - Emploi » |  | 2006-05-11 | 2006-05-11 |
