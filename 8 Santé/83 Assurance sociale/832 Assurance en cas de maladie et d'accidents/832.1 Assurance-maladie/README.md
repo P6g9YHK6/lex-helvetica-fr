@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -24,4 +24,5 @@
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202005%20permettant%E2%80%A6%20%282004%29.md) | Ordonnance du DFI du 22 décembre 2004 sur les indices du niveau des prix et sur les primes minimales 2005 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2005-01-01 | 2005-01-01 ([RO 2004 5441](https://fedlex.data.admin.ch/eli/oc/2004/828)) |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202006%20permettant%E2%80%A6%20%282006-229%29.md) | Ordonnance du DFI du 31 mars 2006 sur les indices du niveau des prix et sur les primes minimales 2006 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2006-04-01 | 2006-04-01 ([RO 2006 1325](https://fedlex.data.admin.ch/eli/oc/2006/229)) |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202007%20permettant%E2%80%A6%20%282006-857%29.md) | Ordonnance du DFI du 20 novembre 2006 sur les indices du niveau des prix et sur les primes minimales 2007 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2007-01-01 | 2007-01-01 ([RO 2006 5781](https://fedlex.data.admin.ch/eli/oc/2006/857)) |
+| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202008%20permettant%E2%80%A6%20%282007%29.md) | Ordonnance du DFI du 22 novembre 2007 sur les indices du niveau des prix et sur les primes minimales 2008 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2008-01-01 | 2008-01-01 ([RO 2007 6857](https://fedlex.data.admin.ch/eli/oc/2007/883)) |
 | [832.14](832.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27adaptation%20des%20participations%20cantonales%20aux%20co%C3%BBts%20des%20traitements%20hospitaliers%E2%80%A6.md) | Loi fédérale du 21 juin 2002 sur l'adaptation des participations cantonales aux coûts des traitements hospitaliers dispensés dans le canton selon la loi fédérale sur l'assurance-maladie |  | 2002-01-01 | 2007-01-01 ([RO 2006 5785](https://fedlex.data.admin.ch/eli/oc/2006/858)) |
