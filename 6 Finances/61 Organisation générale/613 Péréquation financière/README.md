@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [613.2](613.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20et%20la%20compensation%20des%20charges%20%28PFCC%29.md) | Loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation des charges (PFCC) | PFCC | 2005-04-01 | 2005-04-01 ([RO 2005 1481](https://fedlex.data.admin.ch/eli/oc/2005/225)) |
 | [613.21](613.21%20Ordonnance%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20et%20la%20compensation%20des%20charges%20%28OPFCC%29.md) | Ordonnance du 7 novembre 2007 sur la péréquation financière et la compensation des charges (OPFCC) | OPFCC | 2008-01-01 | 2008-01-01 ([RO 2007 5887](https://fedlex.data.admin.ch/eli/oc/2007/792)) |
 | [613.22](613.22%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20d%C3%A9termination%20des%20contributions%20de%20base%20%C3%A0%20la%20p%C3%A9r%C3%A9quation%20des%20ressources%E2%80%A6.md) | Arrêté fédéral du 22 juin 2007 concernant la détermination des contributions de base à la péréquation des ressources et à la compensation des charges |  | 2008-01-01 | 2008-01-01 ([RO 2007 5947](https://fedlex.data.admin.ch/eli/oc/2007/793)) |
+| [613.26](613.26%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20compensation%20des%20cas%20de%20rigueur.md) | Arrêté fédéral du 22 juin 2007 concernant la compensation des cas de rigueur |  | 2008-01-01 | 2008-01-01 ([RO 2007 5949](https://fedlex.data.admin.ch/eli/oc/2007/794)) |
