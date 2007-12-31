@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [142.201](142.201%20Ordonnance%20relative%20%C3%A0%20l%27admission%2C%20au%20s%C3%A9jour%20et%20%C3%A0%20l%27exercice%20d%27une%20activit%C3%A9%20lucrative%20%28OASA%29.md) | Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA) | OASA | 2008-01-01 | 2008-01-01 ([RO 2007 5497](https://fedlex.data.admin.ch/eli/oc/2007/759)) |
-| [142.202](142.202%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27approbation%20en%20droit%20des%20%C3%A9trangers.md) | Ordonnance du 20 avril 1983 sur la procédure d'approbation en droit des étrangers |  | 1983-07-01 | 2006-05-29 ([RO 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
 | [142.203](142.203%20Ordonnance%20sur%20la%20libre%20circulation%20des%20personnes%20avec%20l%27Union%20europ%C3%A9enne%20et%20ses%20%C3%89tats%20membres%2C%20avec%E2%80%A6.md) | Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP) | OLCP | 2002-06-01 | 2008-01-01 ([RO 2007 5533](https://fedlex.data.admin.ch/eli/oc/2007/760)) |
 | [142.204](142.204%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27entr%C3%A9e%20et%20de%20visas%20%28OPEV%29.md) | Ordonnance du 24 octobre 2007 sur la procédure d'entrée et de visas (OPEV) | OPEV | 2008-01-01 | 2008-01-01 ([RO 2007 5537](https://fedlex.data.admin.ch/eli/oc/2007/761)) |
 | [142.205](142.205%20Ordonnance%20sur%20l%27int%C3%A9gration%20des%20%C3%A9trangers%20%28OIE%29.md) | Ordonnance du 24 octobre 2007 sur l'intégration des étrangers (OIE) | OIE | 2008-01-01 | 2008-01-01 ([RO 2007 5551](https://fedlex.data.admin.ch/eli/oc/2007/762)) |
