@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [513.1](513.1%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20taxe%20d%27exemption%20du%20service%20militaire.md) | Loi d'application de la législation fédérale sur la taxe d'exemption du service militaire |  | 2003-01-01 | 2003-01-01 |
+| [513.1](513.1%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20taxe%20d%27exemption%20du%20service%20militaire.md) | Loi d'application de la législation fédérale sur la taxe d'exemption du service militaire |  | 2003-01-01 | 2008-01-01 |
