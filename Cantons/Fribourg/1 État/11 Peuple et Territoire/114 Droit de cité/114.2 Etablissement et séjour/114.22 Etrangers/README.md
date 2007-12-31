@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [114.22.1](114.22.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%E2%80%99%C3%A9tablissement%20des%20%C3%A9trangers%20%28LALEI%29.md) | Loi d’application de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers | LALEI | 2003-01-01 | 2003-01-01 |
+| [114.22.1](114.22.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9trangers%20%28LALEtr%29.md) | Loi d’application de la loi fédérale sur les étrangers | LALEtr | 2003-01-01 | 2008-01-01 ([FR 2007_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1079/pdf_file)) |
 | [114.22.12](114.22.12%20Ordonnance%20instituant%20une%20Commission%20pour%20l%27int%C3%A9gration%20des%20migrants%20et%20contre%20le%20racisme.md) | Ordonnance instituant une Commission pour l'intégration des migrants et contre le racisme |  | 2004-01-01 | 2004-01-01 |
 | [114.22.13](114.22.13%20R%C3%A8glement%20concernant%20la%20d%C3%A9tention%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Règlement concernant la détention en matière de droit des étrangers |  | 1997-05-01 | 2007-07-01 ([FR 2007_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1007/pdf_file)) |
 | [114.22.16](114.22.16%20Ordonnance%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20police%20des%20%C3%A9trangers.md) | Ordonnance fixant les émoluments en matière de police des étrangers |  | 2004-01-01 | 2004-01-01 |
