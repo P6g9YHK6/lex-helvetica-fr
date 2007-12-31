@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2007-06-19"
+version_date: "2008-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -184,9 +184,9 @@ Toute aliénation ou prestation doit être déclarée au département par l’al
 
 4 Si la provision n’est pas utilisée ou n’est que partiellement utilisée dans un délai de cinq ans, elle doit être dissoute et portée au crédit du compte de résultat.
 
-###### Art. 87(155) Perception <a id="art-87"></a>
+###### Art. 87(221) Perception <a id="art-87"></a>
 
-1 Il n’est pas perçu de centimes additionnels. 2 L’impôt est perçu par l’Etat, qui en verse 15% à la commune dans laquelle est situé l’immeuble. (193) 3 Si l’immeuble se trouve sur le territoire de plusieurs communes, la part leur revenant est répartie proportionnellement au gain imposable réalisé dans chaque commune. 4 L'attribution à la commune selon les alinéas 2 et 3 est supprimée pour la période du 1 er janvier 2006 au 31 décembre 2007. Le 15% de l'impôt perçu durant cette période est versée par l'Etat au fonds d'équipement communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(217) 5 Les alinéas 2 et 3 restent applicables pour tous les montants perçus sur la base de bordereaux notifiés jusqu'au 31 décembre 2005, y compris leur rectification éventuelle postérieure à cette date. L'alinéa 4, 2e phrase, est applicable pour tous les montants perçus sur la base de bordereaux notifiés et éventuellement rectifiés du 1er janvier 2006 au 31 décembre 2007.(217)
+Il n'est pas perçu de centimes additionnels.
 
 ##### [Art. 88, 89, 90, 91](207) <a id="art-88"></a> <a id="art-89"></a> <a id="art-90"></a> <a id="art-91"></a>
 
@@ -236,15 +236,27 @@ La valeur de la propriété, de l’usufruit et de la jouissance des biens immeu
 
 Dans les constitutions de rentes viagères et pensions créées à titre gratuit, le capital est évalué à raison de :
 
-| 17 | fois la rente annuelle jusqu’à l’âge  de 39 ans |
-|---|---|
-| 15 | » de 40 à 44 ans |
-| 13 | » de 45 à 49 ans |
-| 11½ | » de 50 à 54 ans |
-| 10 | » de 55 à 59 ans |
-| 8½ | » de 60 à 64 ans » de 65 à 69 ans |
-| 5½ | » de 70 à 74 ans » de 75 à 79 ans » de 80 à 84 ans |
-| 2 | » dès 85 ans et au-dessus. |
+17 fois la rente annuelle jusqu’à l’âge  de 39 ans
+
+15 » de 40 à 44 ans
+
+13 » de 45 à 49 ans
+
+11½ » de 50 à 54 ans
+
+10 » de 55 à 59 ans
+
+8½ » de 60 à 64 ans
+
+7 » de 65 à 69 ans
+
+5½ » de 70 à 74 ans
+
+4 » de 75 à 79 ans
+
+3 » de 80 à 84 ans
+
+2 » dès 85 ans et au-dessus.
 
 ###### Art. 98 Déclaration estimative <a id="art-98"></a>
 
@@ -320,20 +332,20 @@ Oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, pe
 
 - d) entre oncle et tante, grands-oncles ou grands-tantes et neveux ou nièces ou petits-neveux ou petites-nièces :
 
-| à | 8,00% de | à | 2 000 F |
-|---|---|---|---|
-| 9,50% de | 2 001 | 5 000 F |
-| 10,50% de | 5 001 | à 100 000 F |
-| 12,00% de 100 001 | et au-dessus |
+| à à | 8,00% de 9,50% de | 501 2 001 | à à | 2 000 F 5 000 F |
+|---|---|---|---|---|
+| à | 10,50% de | 5 001 | à 100 000 F |
+| à | 12,00% de 100 001 | et au-dessus |
 
 Autres cas
 
 - e) dans tous les autres cas :
 
-| à à | 18,00% de 20,00% de | 501 2 001 | à à | 2 000 F 5 000 F |
-|---|---|---|---|---|
-| à | 22,00% de | 5 001 | à 100 000 F |
-| à | 24,00% de 100 001 | et au-dessus |
+| 18,00% de | 501 | 2 000 F |
+|---|---|---|
+| 20,00% de | 2 001 | 5 000 F |
+| 22,00% de | 5 001 | à 100 000 F |
+| 24,00% de 100 001 | et au-dessus |
 
 2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont assimilés aux parents du sang, mais le droit est doublé. 3 Le droit est perçu sur les parts nettes ou legs. 4 Les parts nettes ou legs supérieurs à 2 000 F bénéficient du taux des catégories inférieures pour la part afférente à ces dernières. 5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 F sont exempts de tous droits. 6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne directe.
 
@@ -1206,9 +1218,9 @@ Droit du timbre Désignation du papier Hauteur Largeur Superficie
 | 1,50 F | Petit papier (la demi-feuille) | 24 cm | 18 cm | 432 cm2 |
 |---|---|---|---|---|
 | 2,50 F | Moyen papier (la demi-feuille) 29,7 cm 21 cm | 623,7 cm2 |
-| 3,00 F | Petit papier (la feuille) | 24 cm | 864 cm2 |
+| 3,00 F | Petit papier (la feuille) | 24 cm | 36 cm | 864 cm2 |
 | 4,50 F | Moyen papier (la feuille) | 30 cm | 42 cm | 1260 cm2 |
-| 6,00 F | Grand papier (la feuille) | 48 cm | 1728 cm2 |
+| 6,00 F | Grand papier (la feuille) | 36 cm | 48 cm | 1728 cm2 |
 
 ###### Art. 272(132) Droit maximum <a id="art-272"></a>
 
@@ -1330,7 +1342,7 @@ Chaque année, la loi budgétaire décrète s’il y a lieu de percevoir des cen
 
 #### Art. 291 Droit fiscal des communes <a id="art-291"></a>
 
-Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir les impôts suivants : Centimes additionnels
+Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir les impôts suivants :
 
 - a) un impôt communal, sous forme de centimes additionnels applicables en supplément : 1° aux impôts cantonaux sur le revenu et la fortune des personnes physiques et sur le bénéfice net et le capital des personnes morales; 2° aux taxes cantonales mentionnées à l’article 293, lettre C; Taxe professionnelle communale
 - b) une taxe professionnelle communale.(90)
@@ -1656,7 +1668,7 @@ Les impôts doivent être acquittés dans les 30 jours suivant l’échéance.
 
 ##### Art. 370 Répartition aux communes et frais à leur charge <a id="art-370"></a>
 
-1 Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre celles-ci et l’Etat par le département conformément à la loi. 2 Les communes participent aux frais de perception jusqu’à concurrence de 3% du montant perçu chaque année. (108) 3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier 2006 au 31 décembre 2007, à concurrence de 4,5% du montant perçu chaque année. Durant la même période, le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(217)
+1 Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre celles-ci et l’Etat par le département conformément à la loi. 2 Les communes participent aux frais de perception jusqu’à concurrence de 3% du montant perçu chaque année. (108) 3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier 2008 au 31 décembre 2009, à concurrence de 4,5% du montant perçu chaque année. Durant la même période, le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(221)
 
 ##### Art. 371(190) Hypothèque légale sans inscription <a id="art-371"></a>
 
@@ -1756,15 +1768,21 @@ La taxe est recouvrée par l'administration fiscale.
 
 ##### Art. 391 Principe <a id="art-391"></a>
 
-1 Tout propriétaire ou détenteur de chiens dans le canton est soumis à un impôt annuel de 33 F par chien, dont 8 F pour la couverture des dépenses de la fourrière cantonale. (84) 2 L’impôt est dû dès le trimestre dans lequel le chien atteint l’âge de 6 mois. 3 Pour toute marque rendue dans le courant de l’exercice, il est accordé sur présentation du reçu un remboursement correspondant aux trimestres restant à courir, tout trimestre entamé restant dû. 4 Les propriétaires, possesseurs ou gardiens de chiens sont responsables du paiement de l’impôt. 5 Les chiens d’aveugles sont exonérés de l’impôt. 6 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l’Etat.
+1 Tout propriétaire ou détenteur de chiens dans le canton est soumis à un impôt dont les montants sont les suivants :
+
+- a) 50 F pour le premier chien;
+- b) 70 F pour le deuxième chien;
+- c) 100 F dès le troisième chien. (220)
+
+2 L’impôt est dû dès le trimestre dans lequel le chien atteint l’âge de 6 mois. 3 Pour toute marque rendue dans le courant de l’exercice, il est accordé sur présentation du reçu un remboursement correspondant aux trimestres restant à courir, tout trimestre entamé restant dû. 4 Les propriétaires, possesseurs ou gardiens de chiens sont responsables du paiement de l’impôt. 5 Les chiens d’aveugles sont exonérés de l’impôt. 6 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l’Etat. 7 L'Etat peut déléguer la perception de l'impôt aux communes. (220)
 
 ##### Art. 392 Marque de contrôle <a id="art-392"></a>
 
 1 Tout chien doit porter à son collier une marque officielle de contrôle, annuelle et numérotée. Cette marque est délivrée par le département des finances. (184) Elle est distincte d’une année à l’autre. 2 Tout propriétaire ou tout détenteur de chien a l’obligation de le munir de cette marque, même lorsque la propriété ou la détention ne commence qu’au cours de l’année. 3 Tout contrevenant au présent article est passible des pénalités prévues à l’article 395.
 
-##### Art. 393 Date du paiement <a id="art-393"></a>
+##### Art. 393(220) Date du paiement <a id="art-393"></a>
 
-1 L’impôt doit être payé avant la fin de chaque année pour l’année suivante. 2 Dans le courant de décembre, les possesseurs de chiens sont informés par un avis publié dans la Feuille d’avis officielle et un avis affiché dans tout le canton, de l’époque de paiement de l’impôt, du délai dans lequel il doit être effectué et du lieu où doit s’opérer le retrait des marques numérotées.
+La date du paiement de l'impôt est fixée par voie réglementaire.
 
 ##### Art. 394(212) Puce électronique <a id="art-394"></a>
 
@@ -1880,13 +1898,16 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 1 Les véhicules automobiles destinés au transport de choses sont taxés d’après leur poids total. (209) 2 Le barème est le suivant :
 
-| a) | jusqu’à 200 kg | 102 F |
-|---|---|---|
-| b) | de 201 à 600 kg | 153 F |
-| c) | de 601 à 1 000 kg | 204 F |
-| d) | en sus, par tranche ou fraction de tranche de 500 kg | 51 F(95) |
+- a) jusqu'à 600 kg 180 F
+- b) de 601 à 1 500 kg 220 F
+- c) de 1 501 à 2 000 kg 260 F
+- d) de 2 001 à 2 500 kg 300 F
+- e) de 2 501 à 3 000 kg 320 F
+- f) de 3 001 à 3 500 kg 340 F
+- g) de 3 501 à 4 000 kg 631 F
+- h) en sus, par tranche ou fraction de tranche de 500 kg 63 F(222)
 
-3 Toutefois, l’impôt ne peut pas excéder 1 400 F. (95)
+3 Toutefois, l'impôt ne peut pas excéder 1 780 F. (222)
 
 ##### Art. 417(95) Autocars <a id="art-417"></a>
 
@@ -1907,9 +1928,9 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 F. 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
 
-| a) | pour un poids total jusqu’à 3500 kg | 300 F |
+| a) | pour un poids total jusqu’à 3 500 kg | 300 F |
 |---|---|---|
-| b) | pour un poids total supérieur à 3500 kg | 750 F |
+| b) | pour un poids total supérieur à 3 500 kg 750 F |
 
 ##### Art. 420 Chariots et machines de travail <a id="art-420"></a>
 
@@ -1917,7 +1938,7 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 | a) | jusqu’à 3 500 kg | 77 F |
 |---|---|---|
-| b) | plus de 3 500 kg | 153 F(95) |
+| b) | plus de 3 500 kg 153 F(95) |
 
 ##### Art. 421(95) Taxis, ambulances <a id="art-421"></a>
 
@@ -1999,13 +2020,13 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 Le barème est le suivant :
 
-| a) bateau à rames et embarcations assimilées | 20 F |  |
-|---|---|---|
-| b) bateau à moteur (hors-bord ou fixe) : 1° jusqu’à 6 kW de puissance effective 2° en sus par kW ou fraction de kW |  | 35 F 6 F |
-| c) bateau à voile jusqu’à 15 m 2 de surface vélique | 35 F |  |
-| d) bateau à voile de plus de 15 m 2 de surface vélique : 1° jusqu’à 5 mètres de longueur 2° plus de 5 mètres et jusqu’à 8,5 mètres 3° plus de 8,5 mètres et jusqu’à 10,5 mètres 4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre |  | 50 F 85 F 125 F 35 F |
-| e) chaland, barques à marchandises, engins de travail et assimilés : 1° jusqu’à 10 tonnes 2° en sus par tonne ou fraction de tonne |  | 95 F 5 F |
-| f) | plaque professionnelle | 150 F |
+| a) bateau à rames et embarcations assimilées | 20 F |
+|---|---|
+| b) bateau à moteur (hors-bord ou fixe) : 1° jusqu’à 6 kW de puissance effective 2° en sus par kW ou fraction de kW | 35 F 6 F |
+| c) bateau à voile jusqu’à 15 m 2 de surface vélique | 35 F |
+| d) bateau à voile de plus de 15 m 2 de surface vélique : 1° jusqu’à 5 mètres de longueur 2° plus de 5 mètres et jusqu’à 8,5 mètres 3° plus de 8,5 mètres et jusqu’à 10,5 mètres 4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre | 50 F 85 F 125 F 35 F |
+| e) chaland, barques à marchandises, engins de travail et assimilés : 1° jusqu’à 10 tonnes 2° en sus par tonne ou fraction de tonne | 95 F 5 F |
+| f) plaque professionnelle | 150 F |
 
 ###### Art. 435(115) Exemption, réduction de l’impôt <a id="art-435"></a>
 
@@ -2536,3 +2557,6 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 | 218. n.t. : 259, 283, 396/1, 450; | 17.11.2006 27.01.2007 |
 | a. : 134/3, 451 |  |
 | 219. n.t. : 377/d | 22.03.2007 19.06.2007 |
+| 220. n. : 391/7; n.t. : 391/1, 393 | 17.06.2007 01.01.2008 |
+| 221. n.t. : 87, 370/3 | 30.11.2007 01.01.2008 |
+| 222. n.t. : 416/2, 416/3 | 16.12.2007 01.01.2008 |

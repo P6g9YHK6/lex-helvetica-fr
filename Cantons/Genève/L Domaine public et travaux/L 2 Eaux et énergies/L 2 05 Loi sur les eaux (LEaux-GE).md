@@ -4,13 +4,13 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2006-05-30"
+version_date: "2008-01-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
 ---
 
-# Loi sur les eaux
+# Loi sur les eaux (LEaux-GE)
 
 Tableau historique
 
@@ -90,6 +90,10 @@ Les cours d'eau et leurs rives doivent être protégés afin de préserver et de
 - d) des fonctions écologiques du cours d'eau.
 
 2 Les surfaces agricoles sises dans l’espace minimal du cours d’eau ne sont pas soumises à des restrictions d’exploitation particulières, autres que celles déjà prévues dans la législation fédérale, notamment celles régissant les normes PER (Prestations Ecologiques Requises), sous réserve de la signature d’une convention expresse entre les deux parties (Etat et exploitant). 3 En cas d’altération de la stabilité ou de la qualité d’une parcelle, demeurent réservées les indemnités auxquelles pourra avoir légitimement droit le propriétaire. 4 Les surfaces inondables ne peuvent être réduites sauf si ces réductions ne portent pas atteinte aux fonctions du cours d'eau et à la sécurité des personnes et des biens.
+
+### Art. 11A(26) Conventions-programmes <a id="art-11a"></a>
+
+Le canton assure la protection contre les crues au sens de l'article 6 de la loi fédérale sur l'aménagement des cours d'eau, du 21 juin 1991, au moyen notamment des subventions fédérales allouées sur la base de conventions-programmes.
 
 ### Art. 12(21) Etudes de base <a id="art-12"></a>
 
@@ -235,9 +239,9 @@ Les bénéficiaires d’autorisations ou de concessions sont responsables du dom
 
 5 Le département peut renoncer à prélever des redevances annuelles pour des autorisations ou concessions concernant des projets d’intérêt général présentés par le canton, les communes ou la Confédération ou pour le prélèvement d’eau dans les eaux superficielles destiné à la production d’eau potable ainsi que pour des usages agricoles, pour autant que ce prélèvement soit accompagné de mesures d'utilisation parcimonieuse de l'eau. 6 Le règlement d’application fixe les modalités de perception des émoluments et redevances dans le cadre des montants prévus à l’alinéa 4.
 
-### Art. 34(21) Financement spécial de la nappe du Genevois <a id="art-34"></a>
+### Art. 34(21) Nappe du Genevois(25) <a id="art-34"></a>
 
-1 La nappe du Genevois fait l'objet d'opérations de réalimentation artificielle. 2 Le financement spécial assure la couverture des coûts de la réalimentation artificielle au moyen d'une taxe spéciale qui est adaptée chaque année en fonction des charges comptabilisées dans l'exercice de l'année hydrologique (1er novembre de l'année précédente au 31 octobre de l'année suivante). 3 La répartition des frais de réalimentation s'effectue en fonction des m 3 d'eau prélevés dans l'exercice de l'année hydrologique. 4 Le budget de financement spécial est soumis chaque année à l'approbation du Grand Conseil, en même temps que le budget de l'Etat. 5 Les mouvements du financement spécial doivent figurer chaque année au rapport annuel de gestion du Conseil d'Etat.
+1 La nappe du Genevois fait l'objet d'opérations de réalimentation artificielle. 2 Afin d’assurer la couverture des coûts de réalimentation artificielle de la nappe, une taxe spéciale est perçue. Elle est adaptée chaque année en fonction des charges comptabilisées par les Services industriels de Genève (ci-après : Services industriels) dans l'exercice de l'année hydrologique (1er novembre de l'année précédente au 31 octobre de l'année suivante).(25) 3 La répartition des frais de réalimentation s'effectue en fonction des m 3 d'eau prélevés dans l'exercice de l'année hydrologique. 4 Les Services industriels sont propriétaires de l'installation de réalimentation artificielle de la nappe et de son laboratoire, à l'exception des terrains qui restent propriété de l'Etat. (25)
 
 ### Art. 35(21) Restrictions <a id="art-35"></a>
 
@@ -315,7 +319,7 @@ L’extraction de matériaux du lit des cours d’eau au moyen d’installations
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi que celui de l’assistance à maîtrise d’œuvre, au moyen :
 
 - a) des contributions de l’Etat inscrites au budget annuel;
-- b) des subventions éventuelles de la Confédération;
+- b) des subventions fédérales allouées sur la base de conventions-programmes; (26)
 - c) des redevances perçues en vertu de l’article 32, alinéa 5, de la présente loi;
 - d) des contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 - e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
@@ -345,17 +349,17 @@ Les systèmes d’assainissement doivent notamment répondre aux objectifs suiva
 
 ### Art. 55(19) Plans régionaux d’évacuation des eaux <a id="art-55"></a>
 
-1 Le département établit, en collaboration avec les communes et les autres partenaires concernés, des plans régionaux d’évacuation des eaux pour l’ensemble du territoire cantonal. 2 Les plans régionaux d’évacuation des eaux contribuent à harmoniser les mesures de protection des eaux dans la région considérée. Le cas échéant, ils peuvent dépasser les limites géographiques cantonales. 3 Ils déterminent notamment :
+1 Le département établit, en collaboration avec les communes, l’exploitant du réseau primaire et les autres partenaires concernés, des plans régionaux d’évacuation des eaux pour l’ensemble du territoire cantonal.(25) 2 Les plans régionaux d’évacuation des eaux contribuent à harmoniser les mesures de protection des eaux dans la région considérée. Le cas échéant, ils peuvent dépasser les limites géographiques cantonales. 3 Ils déterminent notamment :
 
 - a) le concept d’assainissement et de gestion des eaux à évacuer à l’échelle régionale et en fonction des objectifs quantitatifs et qualitatifs à atteindre pour les milieux récepteurs;
 - b) les bassins versants des systèmes d’assainissement;
 - c) l’emplacement des stations centrales d’épuration et les normes de rejet à atteindre pour ces dernières;
 - d) les ouvrages du réseau primaire;
 - e) toutes les autres mesures de protection des eaux nécessitant une coordination régionale pour le domaine bâti et les surfaces imperméabilisées ou urbanisées;
-- f) les éléments nécessaires à la gestion technique et financière du réseau primaire;
+- f) (25)
 - g) les priorités d’action au niveau régional.
 
-4 Le découpage géographique des plans régionaux d’évacuation des eaux est fixé pour tenir compte au mieux des limites des bassins versants hydrologiques et de celles des systèmes d’assainissement ; il fait abstraction des limites des communes. 5 Les plans régionaux d’évacuation des eaux sont approuvés par le Conseil d’Etat. 6 L’élaboration, la mise en œuvre et le suivi de chaque plan régional d’évacuation des eaux sont assurés par le département en collaboration avec les communes et les autres partenaires concernés.
+4 Le découpage géographique des plans régionaux d’évacuation des eaux est fixé pour tenir compte au mieux des limites des bassins versants hydrologiques et de celles des systèmes d’assainissement ; il fait abstraction des limites des communes. 5 Les plans régionaux d’évacuation des eaux sont approuvés par le Conseil d’Etat. 6 L’élaboration, la mise en œuvre et le suivi de chaque plan régional d’évacuation des eaux sont assurés par le département en collaboration avec les communes, l’exploitant du réseau primaire et les autres partenaires concernés.(25)
 
 ### Art. 56(19) Plans généraux d’évacuation des eaux <a id="art-56"></a>
 
@@ -374,7 +378,7 @@ Les systèmes d’assainissement doivent notamment répondre aux objectifs suiva
 
 ### Art. 57(20) Réseau primaire <a id="art-57"></a>
 
-1 Le réseau primaire comprend toutes les installations publiques des systèmes d’assainissement (canalisations, stations d’épuration et de pompage) déclarées d’intérêt général par le Conseil d’Etat. 2 Le réseau primaire est propriété de l’Etat, lequel approuve, sur proposition de l’exploitant, sa planification, sa réalisation, son adaptation, son exploitation et son entretien.
+1 Le réseau primaire comprend toutes les installations publiques des systèmes d’assainissement (canalisations, stations d’épuration et de pompage) déclarées d’intérêt général par le Conseil d’Etat. 2 Les installations et bâtiments du réseau primaire sont propriété des Services industriels, à l'exception des terrains qui restent propriété de l'Etat. L'Etat approuve, sur proposition de l'exploitant, la planification opérationnelle, la réalisation, l’adaptation, l’exploitation et l’entretien du réseau primaire.(25)
 
 ### Art. 58(19) Réseau secondaire <a id="art-58"></a>
 
@@ -473,25 +477,11 @@ Les propriétaires des installations privées sont responsables vis-à-vis des p
 
 ### § 1 Financement (Fonds cantonal d’assainissement des eaux)(15) <a id="art-1-3"></a>
 
-### Art. 84(19) Principe <a id="art-84"></a>
+### Art. 84(25) Principe <a id="art-84"></a>
 
-1 L’établissement, la transformation, l’entretien et l’exploitation du réseau primaire tel que défini à l’article 57 sont à la charge de l’Etat. Le financement est assuré par des taxes annuelles d’épuration, perçues auprès des propriétaires d’immeubles et versées au Fonds cantonal d’assainissement des eaux. 2 L’établissement, la transformation, l’entretien et l’extension du réseau secondaire tel que défini à l’article 58 sont financés par les communes qui, à ce titre, bénéficient de la contribution que constitue le produit des taxes d’écoulement. Les communes peuvent également recevoir une subvention versée par le Fonds cantonal d’assainissement des eaux selon le taux fixé par le Conseil d’Etat en fonction de la capacité financière des communes.
+1 L'établissement, la transformation, l'entretien et l'exploitation du réseau primaire tels que définis à l'article 57, sont à la charge des Services industriels. Le financement est assuré par des taxes annuelles d'épuration, perçues auprès des propriétaires d'immeubles. 2 L'établissement, la transformation, l'entretien et l'extension du réseau secondaire tels que définis à l'article 58, sont financés par les communes qui, à ce titre, bénéficient de la contribution que constitue le produit des taxes d'écoulement. Les communes peuvent également recevoir une subvention de l'Etat selon le taux fixé par le Conseil d'Etat en fonction de la capacité financière des communes.
 
-### Art. 85(15) Fonds cantonal d’assainissement des eaux <a id="art-85"></a>
-
-Afin notamment de gérer les taxes annuelles d’épuration, il est créé un fonds spécial dénommé Fonds cantonal d’assainissement des eaux. Celui-ci est géré par le département.
-
-### Art. 86(15) Financement du réseau primaire <a id="art-86"></a>
-
-Ce fonds assure le financement du réseau primaire, notamment les frais d’exploitation et d’investissement du réseau ainsi que du service d’assainissement des eaux, au moyen :
-
-- a) des taxes annuelles d’épuration;
-- b) des contributions de l’Etat inscrites aux budgets annuels ou résultant de lois spéciales;
-- c) des subventions éventuelles de la Confédération.
-
-### Art. 87(15) Budget <a id="art-87"></a>
-
-1 Le budget du fonds est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat. Rapport annuel 2 Les mouvements du fonds doivent figurer chaque année au rapport de gestion du Conseil d’Etat.
+## [Art. 85, 86, 87](25) <a id="art-85"></a> <a id="art-86"></a> <a id="art-87"></a>
 
 ### Art. 88(15) Financement du réseau secondaire des communes <a id="art-88"></a>
 
@@ -500,7 +490,7 @@ Les communes assurent le financement de l’établissement, la transformation, l
 - a) des crédits budgétaires ou extraordinaires votés par leur conseil municipal;
 - b)  des taxes d’écoulement;
 - c) de la participation d’autres communes évacuant leurs eaux dans le réseau concerné;
-- d) des subventions éventuelles du Fonds cantonal d’assainissement des eaux;
+- d) des subventions éventuelles de l'Etat;(25)
 - e) des subventions éventuelles de la Confédération.
 
 ### § 2 Contributions des particuliers(15) <a id="art-2-3"></a>
@@ -538,7 +528,7 @@ Le Conseil d’Etat est l’autorité compétente pour présenter à la Conféd�
 
 1 L’exploitation du réseau primaire a pour but l’évacuation et le traitement des eaux polluées ainsi que la valorisation dudit traitement, des installations et du savoir-faire du personnel affecté à ces tâches. 2 L’exploitation du réseau primaire remplit des tâches relevant d’un service public et exécutées dans le respect :
 
-- a) de l’article 160B de la constitution de la République et canton de Genève, du 24 mai 1847;
+- a) de l’article 160D de la constitution de la République et canton de Genève, du 24 mai 1847; (25)
 - b) de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
 - c) de la législation applicable en matière de protection de l’eau;
 - d) d’une gestion intégrée de l’environnement, conformément aux plans régionaux et généraux d’évacuation des eaux.
@@ -562,23 +552,19 @@ Le Conseil d’Etat est l’autorité compétente pour présenter à la Conféd�
 
 1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent le réseau primaire sous leur responsabilité et dans le cadre de leur organisation. Ils ne peuvent pas déléguer à des tiers les tâches qui leur sont confiées sous réserve des autorisations délivrées à des tiers. Les compétences communales en matière de réseau secondaire sont réservées. 2 Le personnel affecté à l’exploitation et à l’entretien du réseau primaire ainsi que le chef d’exploitation forment une entité dans l’organisation des Services industriels. 3 Les Services industriels tiennent une comptabilité séparée des frais d’exploitation et d’investissement du réseau primaire comportant notamment les recettes, les coûts afférents aux différentes prestations et les amortissements. Cette comptabilité séparée est intégrée aux comptes généraux des Services industriels. 4 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation du réseau primaire comprenant un bilan environnemental, lequel est inclus dans le rapport de gestion des Services industriels. Les comptes annuels d’exploitation du réseau primaire ainsi que le rapport d’exploitation sont communiqués pour information à la commission interne du personnel instituée à l’alinéa 6 ci-après. 5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département compétent. 6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend sept représentants du personnel concerné élus tous les quatre ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef d’exploitation. La commission se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins dix fois par an. Elle adresse au chef d’exploitation, le cas échéant à d’autres autorités, tout rapport qu’elle estime utile sur le fonctionnement du réseau primaire. La Commission rencontre régulièrement le chef d’exploitation. Elle nomme son Président et adopte son règlement interne.
 
-### Art. 96(20) Entretien et renouvellement <a id="art-96"></a>
-
-1 Dans le cadre de leur gestion, les Services industriels sont responsables de l’entretien et du renouvellement des installations et des bâtiments faisant partie du réseau primaire et de contracter les emprunts nécessaires pour financer l’adaptation et le renouvellement de celui-ci. Le Conseil d’Etat accorde, si nécessaire, la garantie de l’Etat à ces emprunts. 2 Lorsque les travaux de renouvellement, d’adaptation ou d’acquisition nécessitent des emprunts d’un montant supérieur à 5 000 000 F, ces emprunts sont contractés par l’Etat et doivent être approuvés sous forme de lois adoptées par le Grand Conseil. 3 Les Services industriels assurent le paiement des intérêts, amortissements et frais relatifs aux emprunts contractés par l’Etat. 4 Les nouveaux bâtiments et les nouvelles installations sont inscrits au Registre foncier au nom de l’Etat.
+### Art. 96(25) <a id="art-96"></a>
 
 ### Art. 97(20) Tarifs <a id="art-97"></a>
 
 La taxe annuelle d’épuration des eaux est fixée par l’exploitant et doit être approuvée par le Conseil d’Etat. Elle est calculée de manière à couvrir notamment :
 
-- a) les coûts d’exploitation du réseau primaire comprenant notamment les frais d’entretien et de renouvellement au sens de l’article 96;
+- a) les coûts d’exploitation du réseau primaire comprenant les frais d’entretien et de renouvellement; (25)
 - b) les frais financiers qui comprennent, entre autres, les intérêts et les amortissements;
 - c) les frais de l’Etat pour le contrôle et la surveillance ainsi que toutes autres activités liées à l’élimination des eaux à évacuer;
 - d) les redevances ainsi que les indemnités pour prestations de l’Etat fixées par le Conseil d’Etat d’entente avec l’exploitant;
 - e) la part de subventions octroyées aux communes par l’Etat.
 
-### Art. 98(20) Transfert des droits et obligations <a id="art-98"></a>
-
-1 A l’exception de sa qualité de propriétaire des terrains, des bâtiments et des installations dont l’exploitation est confiée aux Services industriels, les droits et obligations de l’Etat y relatifs, tels que notamment contrats, tarifs et taxes à percevoir ou à payer, sont transférés de plein droit aux Services industriels au moment de l’entrée en vigueur de la présente loi. 2 L’Etat demeure responsable, à l’exclusion des Services industriels, d’éventuelles contaminations du sous-sol sur les terrains propriété de l’Etat, à la date de remise des installations.
+### Art. 98(25) <a id="art-98"></a>
 
 ## [Art. 99, 100, 101, 102, 103, 104, 105, 106](19) <a id="art-99"></a> <a id="art-100"></a> <a id="art-101"></a> <a id="art-102"></a> <a id="art-103"></a> <a id="art-104"></a> <a id="art-105"></a> <a id="art-106"></a>
 
@@ -830,3 +816,7 @@ Modifications :
 | 22. n.t. : 44/1 | 05.12.2003 31.01.2004 |
 | 23. a. : 155/b | 17.03.2006 16.05.2006 |
 | 24. n.t. : rectification selon 7C/1, B 2 05 (15) | 30.05.2006 30.05.2006 |
+| 25. n. : 34 (note); | 25.01.2007 01.01.2008 |
+| n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a |  |
+| a. : 34/5, 55/3f, 85, 86, 87, 96, 98 |  |
+| 26. n. : 11A; n.t. : 47/b | 23.03.2007 01.01.2008 |
