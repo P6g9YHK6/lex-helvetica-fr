@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
+![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
 
 ## Actes
 
@@ -67,6 +67,7 @@
 | [412.101.220.66](412.101.220.66%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20fleuriste%20avec%20attestation%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28AFP%29.md) | Ordonnance sur la formation professionnelle initiale de fleuriste avec attestation fédérale de formation professionnelle (AFP) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7035](https://fedlex.data.admin.ch/eli/oc/2007/915)) |
 | [412.101.220.67](412.101.220.67%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20polyb%C3%A2tisseuse-polyb%C3%A2tisseur%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale polybâtisseuse/polybâtisseur avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7037](https://fedlex.data.admin.ch/eli/oc/2007/916)) |
 | [412.101.220.68](412.101.220.68%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99aide-polyb%C3%A2tisseuse-aide-polyb%C3%A2tisseur%E2%80%A6%20%28AFP%29.md) | Ordonnance sur la formation professionnelle initiale d’aide-polybâtisseuse/aide-polybâtisseur avec attestation fédérale de formation professionnelle (AFP) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7039](https://fedlex.data.admin.ch/eli/oc/2007/917)) |
+| [412.101.220.69](412.101.220.69%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20scieuse%20de%20l%E2%80%99industrie%20du%20bois-scieur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale scieuse de l’industrie du bois/scieur de l’industrie du bois avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7041](https://fedlex.data.admin.ch/eli/oc/2007/918)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
