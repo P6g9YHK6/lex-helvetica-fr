@@ -20,4 +20,4 @@
 | [215.341](215.341%20Loi%20sur%20les%20lev%C3%A9es%20topographiques%20et%20cadastrales%20%28LG%C3%A9o%29.md) | Loi sur les levées topographiques et cadastrales | LGéo | 1979-01-01 | 1979-01-01 |
 | [215.342.1](215.342.1%20D%C3%A9cret%20relatif%20%C3%A0%20la%20mise%20%C3%A0%20jour%20des%20documents%20cadastraux.md) | Décret relatif à la mise à jour des documents cadastraux |  | 1979-01-01 | 1979-01-01 |
 | [215.342.6](215.342.6%20Ordonnance%20sur%20le%20tarif%20des%20honoraires%20pour%20la%20conservation%20des%20documents%20cadastraux.md) | Ordonnance sur le tarif des honoraires pour la conservation des documents cadastraux |  | 1989-06-01 | 1989-06-01 |
-| [215.346.1](215.346.1%20D%C3%A9cret%20sur%20les%20mensurations%20cadastrales.md) | Décret sur les mensurations cadastrales |  | 2000-03-01 | 2000-03-01 |
+| [215.346.1](215.346.1%20D%C3%A9cret%20sur%20les%20mensurations%20cadastrales.md) | Décret sur les mensurations cadastrales |  | 2000-03-01 | 2008-01-01 |
