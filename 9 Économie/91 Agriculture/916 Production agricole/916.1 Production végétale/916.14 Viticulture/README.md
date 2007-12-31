@@ -2,11 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.140](916.140%20Ordonnance%20sur%20la%20viticulture%20et%20l%27importation%20de%20vin%20%28Ordonnance%20sur%20le%20vin%29.md) | Ordonnance du 7 décembre 1998 sur la viticulture et l'importation de vin (Ordonnance sur le vin) |  | 1999-01-01 | 2005-06-01 ([RO 2005 2159](https://fedlex.data.admin.ch/eli/oc/2005/352)) |
 | [916.145.211](916.145.211%20Ordonnance%20de%20l%27OFAG%20concernant%20le%20contr%C3%B4le%20des%20mo%C3%BBts%20de%20raisin%2C%20jus%20de%20raisin%20et%20vins%20destin%C3%A9s%E2%80%A6.md) | Ordonnance de l'OFAG du 7 décembre 1998 concernant le contrôle des moûts de raisin, jus de raisin et vins destinés à l'exportation |  | 1999-01-01 | 2002-06-01 ([RO 2002 1381](https://fedlex.data.admin.ch/eli/oc/2002/213)) |
