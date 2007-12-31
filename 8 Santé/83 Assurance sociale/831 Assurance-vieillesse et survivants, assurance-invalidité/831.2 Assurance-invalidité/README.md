@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [831.203](831.203%20Ordonnance%20sur%20le%20projet%20pilote%20%C2%ABBudget%20d%27assistance%C2%BB.md) | Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance» |  | 2005-08-01 | 2005-08-01 ([RO 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.232.21](831.232.21%20Ordonnance%20concernant%20les%20infirmit%C3%A9s%20cong%C3%A9nitales%20%28OIC%29.md) | Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC) | OIC | 1986-01-01 | 2005-01-01 ([RO 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Ordonnance%20concernant%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%E2%80%99assurance-invalidit%C3%A9.md) | Ordonnance concernant la remise de moyens auxiliaires par l’assurance-invalidité |  | 1977-01-01 | 2008-01-01 ([RO 2007 6039](https://fedlex.data.admin.ch/eli/oc/2007/801)) |
+| [831.26](831.26%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20institutions%20destin%C3%A9es%20%C3%A0%20promouvoir%20l%27int%C3%A9gration%20des%20personnes%20invalides%20%28LIPPI%29.md) | Loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir l'intégration des personnes invalides (LIPPI) | LIPPI | 2008-01-01 | 2008-01-01 ([RO 2007 6049](https://fedlex.data.admin.ch/eli/oc/2007/802)) |
