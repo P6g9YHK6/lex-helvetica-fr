@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [635.2.1](635.2.1%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LISD%29.md) | Loi sur les droits d’enregistrement | LISD | 2003-01-01 | 2007-01-01 |
+| [635.2.1](635.2.1%20Loi%20sur%20l%E2%80%99imp%C3%B4t%20sur%20les%20successions%20et%20les%20donations%20%28LISD%29.md) | Loi sur l’impôt sur les successions et les donations | LISD | 2003-01-01 | 2008-01-01 ([FR 2007_090a](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3077/pdf_file)) |
 | [635.2.11](635.2.11%20Arr%C3%AAt%C3%A9%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28OISD%29.md) | Arrêté d’application de la loi du 4 mai 1934 sur les droits d’enregistrement | OISD | 1997-02-01 | 1997-02-01 |
 | [635.2.15](635.2.15%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9duction%20des%20frais%20mortuaires%20pour%20le%20calcul%20des%20droits%20d%E2%80%99enregistrement.md) | Arrêté concernant la déduction des frais mortuaires pour le calcul des droits d’enregistrement |  | 1997-01-01 | 1997-01-01 |
 | [635.2.6](635.2.6%20Liste%20chronologique%20des%20conventions%20de%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droits%20sur%20les%20successions%E2%80%A6.md) | Liste chronologique des conventions de réciprocité en matière de droits sur les successions et les donations |  | 1991-07-02 | 1991-07-31 |
