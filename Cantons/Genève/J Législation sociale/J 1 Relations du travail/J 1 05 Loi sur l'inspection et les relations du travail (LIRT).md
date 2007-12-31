@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2007-01-27"
+version_date: "2008-01-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral
 
 ### Art. 1 But et champ d'application <a id="art-1"></a>
 
-1 La présente loi définit le rôle du département de la solidarité et de l’emploi (1) (ci-après : le département) dans les domaines suivants :
+1 La présente loi définit le rôle du département de la solidarité et de l'emploi (1) (ci-après : le département) dans les domaines suivants :
 
 - a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 - b) la protection de l'environnement en relation avec l'activité des entreprises en matière de contrôle des émissions gazeuses et sonores de leurs installations, la gestion des risques industriels, ainsi que l'utilisation des organismes en milieu confiné;
@@ -86,7 +86,33 @@ Les jours fériés, au sens de l'article 20a, alinéa 1, de la loi sur le travai
 
 #### Art. 12 Protection des jeunes travailleurs <a id="art-12"></a>
 
-1 Les jeunes travailleurs font l'objet d'une protection accrue. 2 L'occupation des jeunes gens de moins de 15 ans est en principe interdite. L'office est compétent pour délivrer une autorisation si une des exceptions prévues par le droit fédéral est réalisée. 3 Les dispositions de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, sont également applicables aux jeunes gens occupés dans les entreprises soumises à la loi sur le travail.
+1 Les jeunes travailleurs font l'objet d'une protection accrue. 2 L'occupation des jeunes gens de moins de 15 ans est en principe interdite. L'office est compétent pour délivrer une autorisation si une des exceptions prévues par le droit fédéral est réalisée.
+
+#### Art. 12A(3) Jeunes gens libérés de la scolarité obligatoire <a id="art-12a"></a>
+
+1 L'office accorde un permis au jeune homme ou à la jeune fille autorisé à prendre un emploi en application de l'article 11, alinéas 2 et 3, de la loi sur l'instruction publique, du 6 novembre 1940. 2 Le permis est délivré sur préavis de l'autorité scolaire et des services intéressés de l'office de la jeunesse à la suite d'une visite médicale. 3 Le permis peut être retiré en tout temps si l'intérêt du jeune homme ou de la jeune fille l'exige et si son emploi est préjudiciable à sa santé physique ou morale ou à son travail scolaire.
+
+#### Art. 12B(3) Contrôle des conditions de travail des jeunes gens <a id="art-12b"></a>
+
+L'office prend les dispositions tendant à :
+
+- a) assurer aux jeunes gens des mesures de protection à l'engagement;
+- b) s'assurer de l'application des dispositions fédérales de protection des travailleurs et travailleuses, applicables aux jeunes gens;
+- c) contrôler les conditions de travail des jeunes gens non soumis aux dispositions fédérales précitées.
+
+#### Art. 12C(3) Engagement et retrait du droit d'occuper des jeunes gens <a id="art-12c"></a>
+
+1 Au moment de l'engagement du jeune travailleur ou de la jeune travailleuse, l'employeur ou l'employeuse doit :
+
+- a) se faire remettre l'attestation d'âge certifiant que le jeune travailleur ou la jeune travailleuse est libéré de la scolarité obligatoire au sens de la loi sur l'instruction publique, du 6 novembre 1940;
+- b) exiger le certificat médical prévu à l'article 18 de la loi sur la formation professionnelle, du 15 juin 2007;
+- c) s'il s'agit d'une personne ressortissante d'un pays étranger, s'assurer et, le cas échéant, faire le nécessaire pour que les conditions particulières soient remplies.
+
+2 L'office peut retirer à l'employeur ou à l'employeuse le droit d'engager ou d'occuper des jeunes travailleurs ou jeunes travailleuses dans la mesure où il ou elle contrevient à ses obligations légales.
+
+#### Art. 12D(3) Contrôle des conditions de travail des personnes en formation <a id="art-12d"></a>
+
+1 L'office s'assure, en collaboration avec l'office pour l'orientation, la formation professionnelle et continue, des conditions de travail des personnes en formation soumises à la loi sur la formation professionnelle, du 15 juin 2007. 2 Le jour de l'enseignement professionnel, la personne en formation ne doit pas avoir été occupée par l'entreprise formatrice avant 8 heures et doit avoir bénéficié d'un repos de 12 heures consécutives. 3 Si l'enseignement professionnel ou les examens ont lieu en dehors de l'horaire normal de la personne en formation, l'entreprise formatrice doit accorder à la personne en formation un congé équivalent sans retenue de salaire, ni compensation des heures manquées.
 
 ### Section 5 Autres compétences de l'office
 
@@ -285,11 +311,11 @@ Recours à des tiers 1 En cas de nécessité, l'office peut mandater des tiers, 
 
 - a) l'article 61, alinéa 2, de la loi fédérale sur le travail;
 - b) l'article 61 de la loi fédérale sur la protection de l'environnement, sous réserve des compétences dévolues par la loi à une autre autorité cantonale;
-- c) l'article 13 de la loi fédérale sur la sécurité d’installations et d’appareils techniques;
+- c) l'article 13 de la loi fédérale sur la sécurité d'installations et d'appareils techniques;
 - d) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés;
 - e) l'article 292 du code pénal suisse, pour les décisions que le département a assorties de la menace des peines prévues par cet article.
 
-2 Le département peut déléguer ces compétences à l’office. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+2 Le département peut déléguer ces compétences à l'office. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -317,15 +343,16 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 - f) article 1, alinéa 1, lettre c de l'article 52, alinéa 1 souligné; (a)
 - g) article 12, alinéa 2, lettre b de l'article 52, alinéa 2 souligné. (b)
 
-### Date Entrée en RSG Intitulé d'adoption vigueur
+## Historique
 
 12.03.2004 15.05.2004
 
 ### Lsur l’inspection et les relations du travail
 
-|  | 01.06.2004 |
-|---|---|
-| (a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992 |  |
-| Modifications : |  |
-| 1. n.t. : rectification selon 7C/1, B 2 05 (1) 30.05.2006 | 30.05.2006 |
-| 2. n.t. : 46, 48 17.11.2006 | 27.01.2007 |
+|  |  | 01.06.2004 |
+|---|---|---|
+| (a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992 |  |  |
+| Modifications : |  |  |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |
+| 2. n.t. : 46, 48 | 17.11.2006 | 27.01.2007 |
+| 3. n. : 12A, 12B, 12C, 12D; a. : 12/3 | 15.06.2007 | 01.01.2008 |
