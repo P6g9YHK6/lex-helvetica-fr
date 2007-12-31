@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.30](831.30%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%E2%80%A6%20%28LPC%29.md) | Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPC) | LPC | 1966-01-01 | 2007-12-01 ([RO 2007 5259](https://fedlex.data.admin.ch/eli/oc/2007/747)) |
+| [831.30](831.30%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS%20et%20%C3%A0%20l%27AI%20%28Loi%20sur%20les%20prestations%E2%80%A6.md) | Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC) | LPC | 2008-01-01 | 2008-01-01 ([RO 2007 5129](https://fedlex.data.admin.ch/eli/oc/2007/722)) |
+| [831.30](831.30%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%E2%80%A6%20%28LPC%29%20%281965%29.md) | Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPC) | LPC | 1966-01-01 | - |
 | [831.301](831.301%20Ordonnance%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%E2%80%A6%20%28OPC-AVS-AI%29.md) | Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI) | OPC-AVS/AI | 1971-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.301.1](831.301.1%20Ordonnance%20relative%20au%20remboursement%20des%20frais%20de%20maladie%20et%20des%20frais%20r%C3%A9sultant%20de%20l%27invalidit%C3%A9%E2%80%A6%20%28OMPC%29.md) | Ordonnance du 29 décembre 1997 relative au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires (OMPC) | OMPC | 1998-01-01 | 2005-01-01 ([RO 2004 5399](https://fedlex.data.admin.ch/eli/oc/2004/826)) |
 | [831.305](831.305%20Ordonnance%2093%20concernant%20les%20adaptations%20dans%20le%20r%C3%A9gime%20des%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI.md) | Ordonnance 93 du 31 août 1992 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI |  | 1993-01-01 | 2003-01-01 ([RO 1992 2030](https://fedlex.data.admin.ch/eli/oc/1992/2030_2030_2030)) |
