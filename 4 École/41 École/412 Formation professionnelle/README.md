@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 60](https://img.shields.io/badge/Actes-60-A3261F)
+![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
 
 ## Actes
 
@@ -60,6 +60,7 @@
 | [412.101.220.59](412.101.220.59%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99assistante%20de%20bureau-assistant%20de%20bureau%E2%80%A6%20%28AFP%29.md) | Ordonnance sur la formation professionnelle initiale d’assistante de bureau/assistant de bureau avec attestation fédérale de formation professionnelle (AFP) |  | 2008-01-01 | 2008-01-01 ([RO 2007 4683](https://fedlex.data.admin.ch/eli/oc/2007/666)) |
 | [412.101.220.60](412.101.220.60%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20factrice%20d%E2%80%99instruments%20de%20musique-facteur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale factrice d’instruments de musique/facteur d’instruments de musique avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2007 4939](https://fedlex.data.admin.ch/eli/oc/2007/687)) |
 | [412.101.220.61](412.101.220.61%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20boucherie%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 22 août 2007 sur la formation professionnelle initiale d'assistante en boucherie et charcuterie/assistant en boucherie et charcuterie avec attestation fédérale de formation professionnelle (AFP) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7025](https://fedlex.data.admin.ch/eli/oc/2007/910)) |
+| [412.101.220.62](412.101.220.62%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20bouch%C3%A8re-charcuti%C3%A8re-de%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale de bouchère-charcutière/de boucher-charcutier avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7027](https://fedlex.data.admin.ch/eli/oc/2007/911)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
