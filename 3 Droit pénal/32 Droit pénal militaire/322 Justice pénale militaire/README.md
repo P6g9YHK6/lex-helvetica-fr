@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [322.1](322.1%20Proc%C3%A9dure%20p%C3%A9nale%20militaire%20%28PPM%29.md) | Procédure pénale militaire du 23 mars 1979 (PPM) | PPM | 1980-01-01 | 2007-01-01 ([RO 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
-| [322.2](322.2%20Ordonnance%20concernant%20la%20justice%20p%C3%A9nale%20militaire%20%28OJPM%29.md) | Ordonnance du 24 octobre 1979 concernant la justice pénale militaire (OJPM) | OJPM | 1980-01-01 | 2005-07-01 ([RO 2005 2885](https://fedlex.data.admin.ch/eli/oc/2005/473)) |
+| [322.2](322.2%20Ordonnance%20concernant%20la%20justice%20p%C3%A9nale%20militaire%20%28OJPM%29.md) | Ordonnance du 24 octobre 1979 concernant la justice pénale militaire (OJPM) | OJPM | 1980-01-01 | 2008-01-01 ([RO 2007 5631](https://fedlex.data.admin.ch/eli/oc/2007/774)) |
