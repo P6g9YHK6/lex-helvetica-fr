@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.12.4](821.12.4%20Loi%20sur%20l%27Ecole%20du%20personnel%20soignant%20%28LEPS%29.md) | Loi sur l'Ecole du personnel soignant | LEPS | 2003-06-01 | 2003-06-01 |
+| [821.12.4](821.12.4%20Loi%20sur%20l%27Ecole%20du%20personnel%20soignant%20%28LEPS%29.md) | Loi sur l'Ecole du personnel soignant | LEPS | 2003-06-01 | 2008-01-01 |
 | [821.12.40](821.12.40%20Arr%C3%AAt%C3%A9%20relatif%20aux%20compl%C3%A9ments%20d%27admission%20%C3%A0%20l%27Ecole%20du%20personnel%20soignant.md) | Arrêté relatif aux compléments d'admission à l'Ecole du personnel soignant |  | 2003-01-01 | 2003-01-01 |
 | [821.12.41](821.12.41%20Ordonnance%20sur%20la%20formation%20initiale%20d%27infirmier%20et%20d%27infirmi%C3%A8re%20%C3%A0%20la%20Haute%20Ecole%20de%20sant%C3%A9%20Fribourg.md) | Ordonnance sur la formation initiale d'infirmier et d'infirmière à la Haute Ecole de santé Fribourg |  | 2005-06-01 | 2006-09-01 |
 | [821.12.46](821.12.46%20Arr%C3%AAt%C3%A9%20fixant%20les%20taxes%20d%27%C3%A9colage%20pour%20l%27Ecole%20du%20personnel%20soignant.md) | Arrêté fixant les taxes d'écolage pour l'Ecole du personnel soignant |  | 1994-11-01 | 1994-11-01 |
