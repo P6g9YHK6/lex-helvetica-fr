@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [836.01](836.01%20Loi%20sur%20les%20allocations%20familiales%20%28LAlloc%29.md) | Loi sur les allocations familiales | LAlloc | 2005-01-01 | 2007-01-01 |
+| [836.01](836.01%20Loi%20sur%20les%20allocations%20familiales%20%28LAlloc%29.md) | Loi sur les allocations familiales | LAlloc | 2005-01-01 | 2008-01-01 |
 | [836.01.1](836.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20allocations%20familiales%20%28RLAlloc%29.md) | Règlement d'application de la loi du 30 novembre 1954 sur les allocations familiales | RLAlloc | 2004-06-01 | 2007-01-01 |
 | [836.11](836.11%20Loi%20r%C3%A9glant%20le%20paiement%20des%20allocations%20familiales%20et%20encourageant%E2%80%A6%20%28Charte%20sociale%20agricole%2C%20LCSA%29.md) | Loi réglant le paiement des allocations familiales et encourageant d'autres mesures de prévoyance sociale dans l'agriculture et la viticulture (Charte sociale agricole) | LCSA | 1991-07-01 | 1991-07-01 |
 | [836.11.1](836.11.1%20Arr%C3%AAt%C3%A9%20appliquant%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20fixant%20le%20r%C3%A9gime%20des%20allocations%20familiales%E2%80%A6%20%28AVLFA%29.md) | Arrêté appliquant la législation fédérale fixant le régime des allocations familiales aux travailleurs agricoles et aux petits paysans | AVLFA | 1962-07-01 | 1962-07-01 |
