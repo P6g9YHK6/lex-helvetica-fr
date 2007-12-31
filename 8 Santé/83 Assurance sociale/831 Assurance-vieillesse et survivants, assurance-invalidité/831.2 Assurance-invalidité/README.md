@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -13,4 +13,3 @@
 | [831.203](831.203%20Ordonnance%20sur%20le%20projet%20pilote%20%C2%ABBudget%20d%27assistance%C2%BB.md) | Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance» |  | 2005-08-01 | 2005-08-01 ([RO 2005 3529](https://fedlex.data.admin.ch/eli/oc/2005/506)) |
 | [831.232.21](831.232.21%20Ordonnance%20concernant%20les%20infirmit%C3%A9s%20cong%C3%A9nitales%20%28OIC%29.md) | Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC) | OIC | 1986-01-01 | 2005-01-01 ([RO 2004 4977](https://fedlex.data.admin.ch/eli/oc/2004/753)) |
 | [831.232.51](831.232.51%20Ordonnance%20concernant%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%E2%80%99assurance-invalidit%C3%A9%20%28OMAI%29.md) | Ordonnance concernant la remise de moyens auxiliaires par l’assurance-invalidité (OMAI) | OMAI | 1977-01-01 | 2004-01-01 ([RO 2003 4069](https://fedlex.data.admin.ch/eli/oc/2003/600)) |
-| [831.272.1](831.272.1%20Ordonnance%20concernant%20les%20contributions%20des%20cantons%20%C3%A0%20l%27assurance-invalidit%C3%A9.md) | Ordonnance du 2 décembre 1985 concernant les contributions des cantons à l'assurance-invalidité |  | 1986-01-01 | 1999-01-01 ([RO 1999 2387](https://fedlex.data.admin.ch/eli/oc/1999/364)) |
