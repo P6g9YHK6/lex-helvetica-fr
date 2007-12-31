@@ -3,8 +3,8 @@ sr: "120"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/fr"
+version_date: "2008-01-01"
 type: "Loi fédérale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-du 21 mars 1997 (Etat le 19 septembre 2006)
+du 21 mars 1997 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -79,14 +79,16 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 <sup>1</sup> Pour assumer la direction en matière de sûreté intérieure, le Conseil fédéral:
 
 - a. évalue périodiquement la menace, fixe les droits et les devoirs en matière d’information et adapte les mandats;
-- b. établit un plan directeur des mesures visant à protéger les autorités fédérales, les personnes jouissant d’une protection en vertu du droit international ainsi que les missions diplomatiques permanentes, les postes consulaires et les organisations internationales;
+- b. [^art_5tâches_exécutées_par_la_confédérati-1] établit un plan directeur des mesures visant à protéger les autorités fédérales, les personnes jouissant d’une protection en vertu du droit international public, ainsi que les bénéficiaires de privilèges, d’immunités et de facilités visés à l’art. 2 de la loi du 22 juin 2007 sur l’Etat hôte[^art_5tâches_exécutées_par_la_confédérati-2].
 - c. ordonne des mesures spécifiques en cas de menaces particulières.
 
-<sup>2</sup> Il règle la répartition des tâches entre l’Office fédéral de la police (office fédéral) et les organes de la sécurité militaire en période de service d’appui ou de service actif.[^art_5tâches_exécutées_par_la_confédérati-1]
+<sup>2</sup> Il règle la répartition des tâches entre l’Office fédéral de la police (office fédéral) et les organes de la sécurité militaire en période de service d’appui ou de service actif.[^art_5tâches_exécutées_par_la_confédérati-3]
 
 <sup>3</sup> L’office fédéral accomplit les tâches fédérales définies par la présente loi, dans la mesure où elles ne sont pas attribuées à un autre organe.
 
-[^art_5tâches_exécutées_par_la_confédérati-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
+[^art_5tâches_exécutées_par_la_confédérati-1]: Nouvelle teneur selon le ch. II 1 de l'annexe à la loi du 22 juin 2007 sur l'Etat hôte, en vigueur depuis le 1er janv. 2008 (RS 192.12).
+[^art_5tâches_exécutées_par_la_confédérati-2]: RS 192.12
+[^art_5tâches_exécutées_par_la_confédérati-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
 
 ### Art. 6 Tâches exécutées par les cantons <a id="art-6"></a>
 
