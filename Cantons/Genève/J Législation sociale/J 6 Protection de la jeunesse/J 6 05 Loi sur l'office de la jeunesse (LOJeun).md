@@ -4,13 +4,13 @@ nr: "J 6 05"
 title: "Loi sur l'office de la jeunesse"
 short: "LOJeun"
 link: "https://www.lexfind.ch/fe/de/tol/31222"
-version_date: "2007-01-27"
+version_date: "2008-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur l'office de la jeunesse
+# Loi sur l'office de la jeunesse (LOJeun)
 
 Tableau historique
 
@@ -46,7 +46,7 @@ La direction de l'office de la jeunesse est confiée à un directeur dont les fo
 - f) service des loisirs de la jeunesse;
 - g) service d'études, de documentation et d'information.(2)
 
-2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, collabore avec les services de l'office de la jeunesse.(6)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la jeunesse.(12)
 
 ### Art. 3 Appartenance <a id="art-3"></a>
 
@@ -72,7 +72,7 @@ La direction de l'office de la jeunesse est confiée à un directeur dont les fo
 
 ### Art. 8 Service de santé de la jeunesse <a id="art-8"></a>
 
-1 Le service de santé de la jeunesse, sous la direction du médecin-chef, est compétent dans toutes les questions concernant l'hygiène et la santé des mineurs, en particulier de ceux qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l'exception de sa section « clinique dentaire de la jeunesse », dirigée par un médecin-dentiste. 2 Le service de santé de la jeunesse constitue le service médical scolaire au sens de l'article 27, alinéa 4, de la loi fédérale sur la formation professionnelle, du 19 avril 1978. (6)
+1 Le service de santé de la jeunesse, sous la direction du médecin-chef, est compétent dans toutes les questions concernant l'hygiène et la santé des mineurs, en particulier de ceux qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l'exception de sa section « clinique dentaire de la jeunesse », dirigée par un médecin-dentiste. 2 Le service de santé de la jeunesse constitue le service médical scolaire au sens de l'article 18, alinéas 2 et 3, de la loi sur la formation professionnelle, du 15 juin 2007. (12)
 
 ### Art. 9 Service médico-pédagogique <a id="art-9"></a>
 
@@ -148,5 +148,4 @@ Modifications :
 | 9. n. : 9/5 | 26.06.1998 | 22.08.1998 |
 | 10. n. : 13/7; n.t. : 12/3 | 16.12.1999 | 01.01.2000 |
 | 11. n.t. : 17 | 17.11.2006 | 27.01.2007 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 12. n.t. : 2/2, 8/2 | 15.06.2007 | 01.01.2008 |
