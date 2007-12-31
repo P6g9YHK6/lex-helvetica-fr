@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [734.5](734.5%20Ordonnance%20sur%20la%20compatibilit%C3%A9%20%C3%A9lectromagn%C3%A9tique%20%28OCEM%29.md) | Ordonnance du 9 avril 1997 sur la compatibilité électromagnétique (OCEM) | OCEM | 1997-05-01 | 2001-01-01 ([RO 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
 | [734.6](734.6%20Ordonnance%20sur%20les%20appareils%20et%20les%20syst%C3%A8mes%20de%20protection%20destin%C3%A9s%20%C3%A0%20%C3%AAtre%20utilis%C3%A9s%E2%80%A6%20%28OSPEX%29.md) | Ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (OSPEX) | OSPEX | 1998-04-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [734.7](734.7%20Loi%20sur%20l%27approvisionnement%20en%20%C3%A9lectricit%C3%A9%20%28LApEl%29.md) | Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl) | LApEl | 2007-07-15 | 2007-07-15 ([RO 2007 3425](https://fedlex.data.admin.ch/eli/oc/2007/418)) |
+| [734.74](734.74%20R%C3%A8glement%20interne%20de%20la%20Commission%20de%20l%27%C3%A9lectricit%C3%A9.md) | Règlement interne du 12 septembre 2007 de la Commission de l'électricité |  | 2008-01-01 | 2008-01-01 ([RO 2007 7063](https://fedlex.data.admin.ch/eli/oc/2007/923)) |
