@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [172.220.111.7](172.220.111.7%20Ordonnance%20sur%20le%20personnel%20des%20services%20de%20nettoyage.md) | Ordonnance sur le personnel des services de nettoyage |  | 2002-01-01 | 2007-01-01 ([RO 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.111.71](172.220.111.71%20Ordonnance%20du%20DFF%20sur%20l%E2%80%99%C3%A9valuation%20personnelle%20et%20le%20salaire%20du%20personnel%20des%20services%20de%20nettoyage%E2%80%A6.md) | Ordonnance du DFF sur l’évaluation personnelle et le salaire du personnel des services de nettoyage (Ordonnance du DFF sur le personnel des services de nettoyage) |  | 2002-07-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [172.220.111.8](172.220.111.8%20Ordonnance%20concernant%20l%27allocation%20assur%C3%A9e%20vers%C3%A9e%20au%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20en%202008.md) | Ordonnance du 7 décembre 2007 concernant l'allocation assurée versée au personnel de la Confédération en 2008 |  | 2008-01-01 | 2008-01-01 ([RO 2007 7017](https://fedlex.data.admin.ch/eli/oc/2007/908)) |
-| [172.220.111.8](172.220.111.8%20Ordonnance%20concernant%20l%27allocation%20vers%C3%A9e%20au%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20en%202007%20%282004%29.md) | Ordonnance du 10 décembre 2004 concernant l'allocation versée au personnel de la Confédération en 2007 |  | 2005-01-01 | - |
 | [172.220.111.82](172.220.111.82%20Ordonnance%20du%20Conseil%20des%20EPF%20concernant%20le%20versement%20d%27une%20allocation%20en%202007%20au%20personnel%E2%80%A6.md) | Ordonnance du Conseil des EPF du 14 décembre 2006 concernant le versement d'une allocation en 2007 au personnel du domaine des EPF |  | 2007-01-01 | 2007-01-01 ([RO 2007 463](https://fedlex.data.admin.ch/eli/oc/2007/94)) |
 | [172.220.111.9](172.220.111.9%20Ordonnance%20sur%20le%20personnel%20affect%C3%A9%20%C3%A0%20la%20promotion%20de%20la%20paix%2C%20au%20renforcement%20des%20droits%E2%80%A6%20%28OPers-PDHH%29.md) | Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH) | OPers-PDHH | 2006-01-01 | 2006-01-01 ([RO 2005 5607](https://fedlex.data.admin.ch/eli/oc/2005/764)) |
 | [172.220.113](172.220.113%20Ordonnance%20du%20Conseil%20des%20EPF%20sur%20le%20personnel%20du%20domaine%20des%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%E2%80%A6.md) | Ordonnance du Conseil des EPF du 15 mars 2001 sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF, OPers-EPF) | OPers-EPF | 2002-01-01 | 2007-01-01 ([RO 2007 463](https://fedlex.data.admin.ch/eli/oc/2007/94)) |
