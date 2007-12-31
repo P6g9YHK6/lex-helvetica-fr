@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.10](412.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28LFPr%29.md) | Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr) | LFPr | 2004-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [412.10](412.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28LFPr%29.md) | Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr) | LFPr | 2004-01-01 | 2008-01-01 ([RO 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [412.101](412.101%20Ordonnance%20sur%20la%20formation%20professionnelle%20%28OFPr%29.md) | Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr) | OFPr | 2004-01-01 | 2008-01-01 ([RO 2007 5651](https://fedlex.data.admin.ch/eli/oc/2007/778)) |
 | [412.101.220.01](412.101.220.01%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20sp%C3%A9cialiste%20en%20photographie.md) | Ordonnance sur la formation professionnelle initiale de spécialiste en photographie |  | 2005-01-01 | 2005-01-01 ([RO 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99assistante%20du%20commerce%20de%20d%C3%A9tail-assistant%E2%80%A6.md) | Ordonnance sur la formation professionnelle initiale d’assistante du commerce de détail/assistant du commerce de détail |  | 2005-01-01 | 2005-01-01 ([RO 2005 719](https://fedlex.data.admin.ch/eli/oc/2005/85)) |
