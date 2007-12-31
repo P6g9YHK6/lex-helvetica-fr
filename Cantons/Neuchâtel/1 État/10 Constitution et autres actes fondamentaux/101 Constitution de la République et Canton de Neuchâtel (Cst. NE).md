@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2007-08-15"
+version_date: "2008-01-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -25,6 +25,8 @@ se donne la Constitution qui suit:
 ## Titre premier
 
 ### Dispositions générales
+
+#### 1er janvier 2008
 
 #### La République et Canton de Neuchâtel
 
@@ -387,7 +389,7 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 <sup>4</sup> Sont réservées les dispositions sur la révision de la Constitution.
 
-[^art_40-1]: Modifié par  D accepté en votation popuiaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
+[^art_40-1]: Modifié par  D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
 
 #### Motion populaire
 
@@ -553,7 +555,7 @@ Le Grand Conseil adopte les lois.
 
 <sup>4</sup> La même majorité est requise pour l'adoption de tout budget annuel dérogeant aux dispositions prévues par la loi en matière de limite de l'endettement.
 
-[^art_57-1]: Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO 2005 N°34) 
+[^art_57-1]: Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO 2005 N° 34) 
 
 ##### Planification
 
@@ -563,9 +565,13 @@ Le Grand Conseil exerce les compétences de planification que la loi lui attribu
 
 ##### Haute surveillance
 
-###### Art. 59 <a id="art-59"></a>
+###### Art. 59[^art_59-1] <a id="art-59"></a>
 
-Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil d’Etat et de l’administration. Il exerce également la haute surveillance sur la gestion du Tribunal cantonal.
+<sup>1</sup> Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil d’Etat et de l’administration.
+
+<sup>2</sup> Il exerce également la haute surveillance sur la gestion des autorités judiciaires.
+
+[^art_59-1]: Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007 (FO 2007 N° 86) 
 
 ##### Elections
 
@@ -653,6 +659,8 @@ Le Conseil d’Etat est élu pour quatre ans, en même temps que le Grand Consei
 ###### Art. 68 <a id="art-68"></a>
 
 Le Conseil d’Etat conduit la politique du canton, sous la réserve des compétences du Grand Conseil et du peuple.
+
+##### Législation
 
 ###### Art. 69 <a id="art-69"></a>
 
@@ -778,13 +786,15 @@ Les membres du Conseil d’Etat peuvent participer aux séances du Grand Conseil
 
 ##### Organisation judiciaire et tribunaux
 
-###### Art. 83 <a id="art-83"></a>
+###### Art. 83[^art_83-1] <a id="art-83"></a>
 
 <sup>1</sup> L’organisation judiciaire est réglée par la loi.
 
 <sup>2</sup> Les litiges civils, pénaux et administratifs sont tranchés par des tribunaux.
 
-<sup>3</sup> Le Tribunal cantonal exerce la surveillance sur les autorités judiciaires.
+<sup>3</sup> La loi règle la surveillance sur les autorités judiciaires.
+
+[^art_83-1]: Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007 (FO 2007 N° 86) 
 
 ##### Magistrats de l’ordre judiciaire
 
