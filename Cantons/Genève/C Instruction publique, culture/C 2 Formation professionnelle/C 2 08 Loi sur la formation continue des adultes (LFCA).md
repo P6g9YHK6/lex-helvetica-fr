@@ -4,13 +4,13 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2007-01-27"
+version_date: "2008-01-01"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
 ---
 
-# Loi sur la formation continue des adultes
+# Loi sur la formation continue des adultes (LFCA)
 
 Tableau historique
 
@@ -50,7 +50,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a) les établissements de l'enseignement public postobligatoire;
 - b) les collectivités publiques qui dépendent de l'Etat et les établissements de droit public;
 - c) les établissements subventionnés ou privés reconnus au sens de l'article 6, alinéa 2, de la loi sur l'encouragement;
-- d) les institutions réputées d'utilité publique, définies dans le règlement d'application de la loi sur la formation du 1 er juillet 1987;
+- d) les institutions réputées d'utilité publique, définies dans le règlement d'application de la loi sur la formation ,du 1 er juillet 1987;
 - e) les associations professionnelles représentatives de professions et/ou formations réglementées au plan fédéral, intercantonal ou cantonal;
 - f) d'autres institutions pour les formations agréées par la commission de réinsertion professionnelle instituée par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, article 16, alinéa 2, lettre d.
 
@@ -73,9 +73,9 @@ L'Etat institue un système de certification de la formation continue par unité
 
 L'Etat assure une information systématique à la population sur les mesures d'encouragement à la formation des adultes. Il fournit la documentation, ainsi que des conseils et coordonne les actions d'information sur la formation continue.
 
-### Art. 8 Budget extraordinaire en cas de chômage élevé <a id="art-8"></a>
+### Art. 8(3) Budget extraordinaire en cas de chômage élevé <a id="art-8"></a>
 
-Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de soutien à la formation continue en allouant au budget annuel du fonds en faveur de la formation et du perfectionnement professionnels un montant extraordinaire équivalent à la somme que le fonds a allouée l'année précédente à la formation des adultes.
+Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de soutien à la formation continue en allouant au budget annuel du fonds en faveur de la formation professionnelle et continue un montant extraordinaire équivalent à la somme que le fonds a allouée l'année précédente à la formation des adultes.
 
 ## Chapitre II Chèques annuels de formation
 
@@ -146,5 +146,4 @@ Modifications :
 | 1. n.t. : 4/2, 10/1 | 30.05.2002 | 27.07.2002 |
 |---|---|---|
 | 2. n.t. : 16 | 17.11.2006 | 27.01.2007 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 3. n.t. : 8 | 15.06.2007 | 01.01.2008 |
