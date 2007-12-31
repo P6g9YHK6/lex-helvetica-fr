@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Domaines
 
@@ -15,11 +15,12 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.1](831.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-vieillesse%20et%20survivants%20%28LALAVS%29.md) | Loi d’application de la loi fédérale sur l’assurance-vieillesse et survivants | LALAVS | 2005-01-01 | 2005-01-01 |
+| [831.1](831.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-vieillesse%20et%20survivants%20%28LALAVS%29.md) | Loi d’application de la loi fédérale sur l’assurance-vieillesse et survivants | LALAVS | 2005-01-01 | 2008-01-01 |
 | [831.103](831.103%20R%C3%A8glement%20concernant%20la%20Caisse%20de%20compensation%20du%20canton%20du%20Valais%20et%20les%20agences%20locales%20AVS.md) | Règlement concernant la Caisse de compensation du canton du Valais et les agences locales AVS |  | 2001-01-01 | 2001-01-01 |
-| [831.2](831.2%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20invalidit%C3%A9.md) | Loi d'application de la loi fédérale sur l'assurance invalidité |  | 1994-01-20 | 1994-01-20 |
-| [831.3](831.3%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%E2%80%99AVS-AI%20%28LALPC%29.md) | Loi d’application de la loi fédérale sur les prestations complémentaires à l’AVS/AI | LALPC | 2005-01-01 | 2005-01-01 |
-| [831.300](831.300%20R%C3%A8glement%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI%20%28RPC%29.md) | Règlement sur les prestations complémentaires à l'AVS/AI | RPC | 2004-01-01 | 2004-01-01 |
+| [831.2](831.2%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20invalidit%C3%A9.md) | Loi d'application de la loi fédérale sur l'assurance invalidité |  | 1994-01-20 | 2008-01-01 |
+| [831.3](831.3%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%E2%80%99AVS-AI%20%28LALPC%29.md) | Loi d’application de la loi fédérale sur les prestations complémentaires à l’AVS/AI | LALPC | 2005-01-01 | 2008-01-01 |
+| [831.300](831.300%20R%C3%A8glement%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI%20%28RPC%29.md) | Règlement sur les prestations complémentaires à l'AVS/AI | RPC | 2004-01-01 | 2008-01-01 |
+| [831.305](831.305%20R%C3%A8glement%20relatif%20au%20remboursement%20des%20frais%20de%20maladie%20et%20des%20frais%20r%C3%A9sultant%20de%20l%27invalidit%C3%A9%E2%80%A6%20%28RMPC%29.md) | Règlement relatif au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires | RMPC | 2008-01-01 | 2008-01-01 |
 | [831.4](831.4%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20pr%C3%A9voyance%20professionnelle%20vieillesse%2C%20survivants%E2%80%A6.md) | Loi d'application de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité |  | 1988-11-14 | 1988-11-14 |
 | [832.1](832.1%20Loi%20sur%20l%27assurance%20maladie.md) | Loi sur l'assurance maladie |  | 1996-01-01 | 1996-01-01 ([VS 2020-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/894/pdf_file)) |
 | [832.100](832.100%20Ordonnance%20d%C3%A9signant%20les%20autorit%C3%A9s%20et%20les%20proc%C3%A9dures%20en%20mati%C3%A8re%20d%27assurance%20maladie.md) | Ordonnance désignant les autorités et les procédures en matière d'assurance maladie |  | 1996-03-13 | 1996-03-13 |

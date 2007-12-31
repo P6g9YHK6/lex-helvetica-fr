@@ -2,17 +2,18 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2007-02-01 |
+| [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2008-01-01 |
 | [800.10](800.10%20Loi%20sur%20les%20%C3%A9tablissements%20et%20institutions%20sanitaires%20%28LEIS%29.md) | Loi sur les établissements et institutions sanitaires | LEIS | 2004-07-16 | 2007-02-01 |
 | [800.102](800.102%20R%C3%A8glement%20sur%20le%20Conseil%20de%20sant%C3%A9.md) | Règlement sur le Conseil de santé |  | 1996-12-01 | 1996-12-01 |
 | [800.104](800.104%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20et%20%C3%A9moluments%20relatifs%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20sant%C3%A9.md) | Arrêté sur les frais et émoluments relatifs à l'application de la loi sur la santé |  | 2001-06-15 | 2001-06-15 |
 | [800.11](800.11%20Ordonnance%20sur%20les%20%C3%A9carts%20d%27activit%C3%A9%20du%20R%C3%A9seau%20Sant%C3%A9%20Valais%20%28subventionnement%29.md) | Ordonnance sur les écarts d'activité du Réseau Santé Valais (subventionnement) |  | 2007-02-01 | 2007-02-01 |
+| [800.12](800.12%20Ordonnance%20sur%20le%20subventionnement%20des%20honoraires%20des%20m%C3%A9decins%20cadres%20du%20R%C3%A9seau%20Sant%C3%A9%20Valais%20%28RSV%29.md) | Ordonnance sur le subventionnement des honoraires des médecins cadres du Réseau Santé Valais (RSV) |  | 2008-01-01 | 2008-01-01 |
 | [800.15](800.15%20Ordonnance%20sur%20les%20conditions%20salariales%2C%20sociales%E2%80%A6%20%28%C3%A9tablissements%20sanitaires%20cantonaux%29.md) | Ordonnance sur les conditions salariales, sociales et de prévoyance professionnelle du personnel des institutions psychiatriques du Valais romand et du Centre valaisan de pneumologie (établissements sanitaires cantonaux) | établissements sanitaires cantonaux | 2007-02-01 | 2007-02-01 |
 | [800.16](800.16%20Ordonnance%20sur%20le%20transfert%20des%20infrastructures%20hospitali%C3%A8res.md) | Ordonnance sur le transfert des infrastructures hospitalières |  | 2004-01-01 | 2007-02-01 |
 | [800.18](800.18%20Ordonnance%20sur%20la%20mise%20%C3%A0%20disposition%20du%20RSV%20des%20infrastructures%20hospitali%C3%A8res%20et%20des%20instituts%E2%80%A6.md) | Ordonnance sur la mise à disposition du RSV des infrastructures hospitalières et des instituts médico-techniques |  | 2007-02-01 | 2007-02-01 |
