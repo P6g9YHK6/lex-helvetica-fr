@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -11,12 +11,14 @@
 | [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2007-01-01 |
 | [410.102](410.102%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2007-10-25 | 2007-10-25 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20des%20classes%20et%20le%20subventionnement%20des%20traitements%20dans%E2%80%A6.md) | Arrêté concernant l'organisation des classes et le subventionnement des traitements dans l'enseignement obligatoire |  | 2005-12-21 | 2005-12-21 |
-| [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20des%20d%C3%A9penses%20scolaires%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2006-05-24 |
+| [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20des%20d%C3%A9penses%20scolaires%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2008-01-01 |
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20fixant%20le%20forfait%20annuel%20vers%C3%A9%20aux%20%C3%A9coles%20pour%20les%20frais%20suppl%C3%A9mentaires%20occasionn%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant le forfait annuel versé aux écoles pour les frais supplémentaires occasionnés par les enfants de requérants d'asile ou de parents n'ayant pas encore droit au regroupement familial |  | 1993-02-01 | 1993-02-01 |
 | [410.111](410.111%20Arr%C3%AAt%C3%A9%20fixant%20la%20participation%20de%20l%27Etat%20%C3%A0%20diverses%20d%C3%A9penses%20scolaires%20communales.md) | Arrêté fixant la participation de l'Etat à diverses dépenses scolaires communales |  | 2005-01-01 | 2006-05-24 |
 | [410.115](410.115%20Arr%C3%AAt%C3%A9%20relatif%20aux%20droits%20d%27auteurs%20factur%C3%A9s%20%C3%A0%20l%27Etat.md) | Arrêté relatif aux droits d'auteurs facturés à l'Etat |  | 2005-01-01 | 2005-01-01 |
 | [410.131](410.131%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Loi sur l'enseignement secondaire supérieur |  | 2005-05-31 | 2005-05-31 |
 | [410.131.0](410.131.0%20D%C3%A9cret%20concernant%20la%20r%C3%A9organisation%20de%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Décret concernant la réorganisation de l'enseignement secondaire supérieur |  | 2005-01-01 | 2005-01-01 |
+| [410.131.5](410.131.5%20Arr%C3%AAt%C3%A9%20relatif%20aux%20apprenant-e-s%20ayant%20des%20besoins%20particuliers%20li%C3%A9s%20%C3%A0%20un%20handicap%20durant%E2%80%A6.md) | Arrêté relatif aux apprenant-e-s ayant des besoins particuliers liés à un handicap durant la scolarité post-obligatoire |  | 2008-01-01 | 2008-01-01 |
+| [410.131.6](410.131.6%20R%C3%A8glement%20transitoire%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20concernant%20l%E2%80%99adoption%E2%80%A6%20%28REFOSCOS%29.md) | Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale | REFOSCOS | 2008-01-01 | 2008-01-01 |
 | [410.132](410.132%20R%C3%A8glement%20sur%20la%20reconnaissance%20des%20certificats%20de%20maturit%C3%A9%20gymnasiale%20%28RRM%29.md) | Règlement sur la reconnaissance des certificats de maturité gymnasiale | RRM | 1995-08-01 | 2007-08-01 |
 | [410.132.1](410.132.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20grilles%20horaires%20de%20la%20nouvelle%20maturit%C3%A9%20gymnasiale.md) | Arrêté concernant les grilles horaires de la nouvelle maturité gymnasiale |  | 1998-08-01 | 2006-05-24 |
 | [410.180](410.180%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20intercantonal%20sur%20la%20coordination%20scolaire.md) | Loi portant adhésion au concordat intercantonal sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
