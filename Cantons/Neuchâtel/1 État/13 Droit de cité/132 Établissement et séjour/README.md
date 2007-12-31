@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -10,8 +10,9 @@
 |---|---|---|---|---|
 | [132.0](132.0%20Loi%20sur%20le%20contr%C3%B4le%20des%20habitants%20%28LCdH%29.md) | Loi sur le contrôle des habitants | LCdH | 1999-01-01 | 2007-09-01 |
 | [132.01](132.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20contr%C3%B4le%20des%20habitants%20%28RLCdH%29.md) | Règlement d'exécution de la loi sur le contrôle des habitants | RLCdH | 1999-01-01 | 2006-05-24 |
-| [132.02](132.02%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28LILSEE%29.md) | Loi d'introduction de la loi fédérale sur le séjour et l'établissement des étrangers | LILSEE | 2005-09-01 | 2007-01-01 |
+| [132.02](132.02%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28LILSEE%29.md) | Loi d'introduction de la loi fédérale sur le séjour et l'établissement des étrangers | LILSEE | 2005-09-01 | 2008-01-01 |
 | [132.020](132.020%20Concordat%20sur%20l%E2%80%99ex%C3%A9cution%20de%20la%20d%C3%A9tention%20administrative%20%C3%A0%20l%E2%80%99%C3%A9gard%20des%20%C3%A9trangers%20%28CEDA%29.md) | Concordat sur l’exécution de la détention administrative à l’égard des étrangers | CEDA | 1997-04-23 | 1997-04-23 |
+| [132.021](132.021%20Arr%C3%AAt%C3%A9%20temporaire%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9trangers%20%28ALEtr%29.md) | Arrêté temporaire d'application de la loi fédérale sur les étrangers | ALEtr | 2008-01-01 | 2008-01-01 |
 | [132.025](132.025%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers.md) | Arrêté d'exécution de la loi d'introduction de la loi sur le séjour et l'établissement des étrangers |  | 2001-05-09 | 2006-05-24 |
 | [132.026](132.026%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20sur%20l%27ex%C3%A9cution%20de%20la%20d%C3%A9tention%20administrative%20%C3%A0%20l%27%C3%A9gard%E2%80%A6.md) | Loi portant adhésion au concordat sur l'exécution de la détention administrative à l'égard des étrangers |  | 1996-10-02 | 1996-10-02 |
 | [132.031](132.031%20Arr%C3%AAt%C3%A9%20instituant%20le%20prix%20Salut%20l%27%C3%A9tranger%20%21.md) | Arrêté instituant le prix "Salut l'étranger !" |  | 1995-05-01 | 2006-05-24 |
