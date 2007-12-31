@@ -2,11 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [915.1](915.1%20Ordonnance%20sur%20la%20vulgarisation%20agricole%20et%20la%20vulgarisation%E2%80%A6%20%28Ordonnance%20sur%20la%20vulgarisation%20agricole%29.md) | Ordonnance du 26 novembre 2003 sur la vulgarisation agricole et la vulgarisation en économie familiale rurale (Ordonnance sur la vulgarisation agricole) |  | 2004-01-01 | 2006-01-01 ([RO 2006 2497](https://fedlex.data.admin.ch/eli/oc/2006/385)) |
 | [915.7](915.7%20Ordonnance%20sur%20la%20recherche%20agronomique%20%28ORAgr%29.md) | Ordonnance du 9 juin 2006 sur la recherche agronomique (ORAgr) | ORAgr | 2006-07-01 | 2006-07-01 ([RO 2006 2499](https://fedlex.data.admin.ch/eli/oc/2006/386)) |
