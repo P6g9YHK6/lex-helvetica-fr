@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
+![Actes: 92](https://img.shields.io/badge/Actes-92-A3261F)
 
 ## Domaines
 
@@ -14,10 +14,10 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.10](821.10%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LILAMal%29.md) | Loi d'introduction de la loi fédérale sur l'assurance-maladie | LILAMal | 2003-07-01 | 2007-01-01 |
+| [821.10](821.10%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LILAMal%29.md) | Loi d'introduction de la loi fédérale sur l'assurance-maladie | LILAMal | 2003-07-01 | 2008-01-01 |
 | [821.100.02](821.100.02%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20d%27application%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28LILAMal%29.md) | Arrêté approuvant la convention d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal) |  | 1997-12-17 | 1997-12-17 |
 | [821.101](821.101%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28RALILAMal%29.md) | Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie | RALILAMal | 2004-04-26 | 2007-01-01 |
-| [821.102](821.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20de%20classification%20et%20le%20montant%20des%20subsides%20en%20mati%C3%A8re%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2006 |  | 2006-01-01 | 2007-01-01 |
+| [821.102](821.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20de%20classification%20et%20le%20montant%20des%20subsides%20en%20mati%C3%A8re%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2006 |  | 2006-01-01 | 2008-01-01 |
 | [821.102.10](821.102.10%20Arr%C3%AAt%C3%A9%20fixant%20le%20contr%C3%B4le%20de%20l%27affiliation%20et%20le%20droit%20%C3%A0%20la%20r%C3%A9duction%20des%20subsides%20des%20assur%C3%A9s%E2%80%A6.md) | Arrêté fixant le contrôle de l'affiliation et le droit à la réduction des subsides des assurés résidant dans un Etat membre de la Communauté européenne, en Islande ou en Norvège |  | 2002-06-01 | 2002-06-01 |
 | [821.105](821.105%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20en%20mati%C3%A8re%20de%20contestations%20relative%20%C3%A0%20l%27assurance-maladie%20sociale%E2%80%A6.md) | Arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires |  | 2005-04-13 | 2006-05-24 |
 | [821.106](821.106%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20relative%20au%20rel%C3%A8vement%20des%20limites%20de%20revenu%20introduit%E2%80%A6.md) | Arrêté d'application de l'ordonnance fédérale relative au relèvement des limites de revenu introduit dans la LAMal |  | 1997-01-01 | 1997-01-01 |
@@ -36,4 +36,3 @@
 | [821.139](821.139%20Arr%C3%AAt%C3%A9%20approuvant%20le%20contrat%20sur%20la%20valeur%20du%20point%20des%20prestations%20non%20m%C3%A9dicales%20de%20conseils%E2%80%A6.md) | Arrêté approuvant le contrat sur la valeur du point des prestations non médicales de conseils et de soins en milieu hospitalier ainsi que la convention tarifaire sur la rémunération des prestations non médicales de conseils et de soins en milieu hospitalier |  | 2004-10-27 | 2004-10-27 |
 | [821.140](821.140%20Arr%C3%AAt%C3%A9%20approuvant%20le%20contrat-cadre%20relatif%20%C3%A0%20l%27application%20de%20la%20m%C3%A9thode%20PLAISIR.md) | Arrêté approuvant le contrat-cadre relatif à l'application de la méthode PLAISIR |  | 1999-02-01 | 1999-02-01 |
 | [821.141](821.141%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20pour%20la%20r%C3%A9adaptation.md) | Arrêté approuvant la convention pour la réadaptation |  | 2007-04-18 | 2007-04-18 |
-| [821.141.01](821.141.01%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%C3%A0%20la%20convention%20pour%20la%20r%C3%A9adaptation.md) | Arrêté approuvant l'annexe 1 à la convention pour la réadaptation |  | 2007-04-18 | 2007-04-18 |
