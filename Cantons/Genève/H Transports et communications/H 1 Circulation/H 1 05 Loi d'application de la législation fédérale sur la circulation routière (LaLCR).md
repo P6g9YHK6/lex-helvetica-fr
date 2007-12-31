@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d'application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2007-01-27"
+version_date: "2008-01-01"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -40,9 +40,14 @@ La présente loi régit l'application de la loi fédérale sur la circulation ro
 
 Le placement de signaux de prescription ou de priorité ou d'autres signaux ayant un caractère de prescription pour une durée supérieure à 8 jours fait l'objet d'une réglementation locale du trafic dans les cas prévus par le droit fédéral.
 
-#### Art. 4(2) Enquête publique <a id="art-4"></a>
+#### Art. 4(15) Enquête publique <a id="art-4"></a>
 
-Publication 1 Toute réglementation locale du trafic non limitée dans le temps est précédée d'une enquête publique; une nouvelle enquête publique n'est toutefois pas nécessaire lorsque le département modifie, sur le même objet, une réglementation locale du trafic édictée depuis moins d'un an par une mesure d'un contenu et d'une portée similaires. Observations 2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter le dossier et transmettre au département ses observations par une déclaration écrite.
+Publication 1 Toute réglementation locale du trafic non limitée dans le temps est précédée d'une enquête publique. L'enquête publique est publiée dans la Feuille d'avis officielle :
+
+- a) pour les voies publiques communales, par les communes ou le département sur demande de celles-ci ou de son propre chef;
+- b) pour les voies publiques cantonales, par le département.
+
+Une nouvelle enquête publique n'est toutefois pas nécessaire lorsque la commune ou le département modifie, sur le même objet, une réglementation locale du trafic édictée depuis moins d'un an par une mesure d'un contenu et d'une portée similaires. Observations 2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter le dossier et transmettre à l'autorité compétente selon l'alinéa 1 ci-dessus ses observations par une déclaration écrite.
 
 #### Art. 5 Préavis <a id="art-5"></a>
 
@@ -174,5 +179,4 @@ Modifications et commentaire :
 | 12. n.t. : section 2 du chapitre V, 15-16 | 29.08.2003 | 25.10.2003 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (2, 5, 9, 10, 12, 13) | 28.02.2006 | 28.02.2006 |
 | 14. n.t. : 20/1 | 17.11.2006 | 27.01.2007 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 15. n.t. : 4 | 30.11.2007 | 01.01.2008 |
