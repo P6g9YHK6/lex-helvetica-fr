@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [930.1](930.1%20Loi%20sur%20la%20police%20du%20commerce.md) | Loi sur la police du commerce |  | 2002-11-01 | 2008-01-01 |
 | [930.100](930.100%20Ordonnance%20concernant%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Ordonnance concernant la loi sur la police du commerce |  | 1986-01-01 | 2008-01-01 |
-| [930.102](930.102%20R%C3%A8glement%20concernant%20l%E2%80%99exploitation%20des%20jeux%20automatiques%20d%E2%80%99argent%E2%80%A6%20%28R%C3%A8glement%20sur%20les%20machines%20%C3%A0%20sous%29.md) | Règlement concernant l’exploitation des jeux automatiques d’argent dans les casinos | Règlement sur les machines à sous | 1999-01-01 | 1999-01-01 |
 | [930.106](930.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20participation%20de%20l%27Etat%20%C3%A0%20l%27aide%20des%20coop%C3%A9ratives%20de%20cautionnement%20des%20arts%E2%80%A6.md) | Arrêté concernant la participation de l'Etat à l'aide des coopératives de cautionnement des arts et métiers aux artisans et commerçants |  | 1950-12-23 | 1950-12-23 |
 | [931.1](931.1%20Loi%20sur%20les%20mines%20et%20carri%C3%A8res.md) | Loi sur les mines et carrières |  | 1997-01-01 | 1997-01-01 |
 | [935.1](935.1%20Loi%20sur%20le%20tourisme.md) | Loi sur le tourisme |  | 1996-11-01 | 1996-11-01 |
