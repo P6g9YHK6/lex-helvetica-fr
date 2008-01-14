@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [641.712](641.712%20Ordonnance%20sur%20la%20taxe%20sur%20le%20CO2%20%28Ordonnance%20sur%20le%20CO2%29.md) | Ordonnance du 8 juin 2007 sur la taxe sur le CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>) |  | 2007-07-01 | 2007-07-01 ([RO 2007 2915](https://fedlex.data.admin.ch/eli/oc/2007/387)) |
 | [641.712.2](641.712.2%20Ordonnance%20du%20DETEC%20sur%20le%20registre%20national%20des%20%C3%A9changes%20de%20quotas%20d%27%C3%A9mission.md) | Ordonnance du DETEC du 27 septembre 2007 sur le registre national des échanges de quotas d'émission |  | 2007-10-15 | 2007-10-15 ([RO 2007 4531](https://fedlex.data.admin.ch/eli/oc/2007/638)) |
 | [641.72](641.72%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20la%20compensation%20des%20%C3%A9missions%20de%20CO2%20des%20centrales%20%C3%A0%20cycles%20combin%C3%A9s%E2%80%A6.md) | Arrêté fédéral du 23 mars 2007 concernant la compensation des émissions de CO<sub>2</sub> des centrales à cycles combinés alimentées au gaz |  | 2008-01-15 | 2008-01-15 ([RO 2008 5](https://fedlex.data.admin.ch/eli/oc/2008/3)) |
+| [641.721](641.721%20Ordonnance%20sur%20la%20compensation%20des%20%C3%A9missions%20de%20CO2%20des%20centrales%20%C3%A0%20cycles%20combin%C3%A9s%20aliment%C3%A9es%E2%80%A6.md) | Ordonnance du 21 décembre 2007 sur la compensation des émissions de CO<sub>2</sub> des centrales à cycles combinés alimentées au gaz |  | 2008-01-15 | 2008-01-15 ([RO 2008 7](https://fedlex.data.admin.ch/eli/oc/2008/4)) |
