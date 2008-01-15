@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [416.331](416.331%20R%C3%A8glement%20du%20doctorat%20en%20facult%C3%A9%20des%20sciences%20%C3%A9conomiques.md) | Règlement du doctorat en faculté des sciences économiques |  | 2006-07-01 | 2007-09-18 |
 | [416.331.1](416.331.1%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20Ma%C3%AEtrise%20universitaire%20en%20sciences%20%C3%A9conomiques%2C%20orientation%E2%80%A6.md) | Règlement d'études et d'examens de la Maîtrise universitaire en sciences économiques, orientation économie publique (Master of Science in Economics, major in Public Economics) de l'Université de Neuchâtel |  | 2007-09-01 | 2007-09-01 |
 | [416.331.2](416.331.2%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20Ma%C3%AEtrise%20universitaire%E2%80%A6%20%28Master%20of%20Science%20in%20Statistics%29.md) | Règlement d'études et d'examens de la Maîtrise universitaire en statistique (Master of Science in Statistics) |  | 2007-09-01 | 2007-09-01 |
+| [416.331.3](416.331.3%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20ma%C3%AEtrise%20universitaire%E2%80%A6%20%28Master%20of%20Arts%20in%20Journalism%29.md) | Règlement d'études et d'examens de la maîtrise universitaire en journalisme (Master of Arts in Journalism) |  | 2008-01-16 | 2008-01-16 |
 | [416.335](416.335%20R%C3%A8glement%20de%20la%20licence%20interfacultaire%20en%20sciences%20humaines%20et%20sociales.md) | Règlement de la licence interfacultaire en sciences humaines et sociales |  | 2003-10-01 | 2003-10-01 |
