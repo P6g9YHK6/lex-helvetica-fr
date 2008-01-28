@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2007-06-19"
+version_date: "2008-01-29"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -161,7 +161,7 @@ La gestion de la fondation est placée sous la surveillance du Conseil d’Etat,
 
 - 2. Fondation HBM Emma Kammacher,
 - 3. Fondation HBM Jean Dutoit,
-- 4.  Fondation HBM Emile Dupont,
+- 4. Fondation HBM Emile Dupont,
 
 qui ont pour but principal la construction, l’acquisition et l’exploitation d’immeubles et de logements destinés aux personnes à revenus modestes. 2 La fondation René et Kate Block, créée par la loi concernant la fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1, du présent article.(31) 3 Chaque fondation présente un rapport d’activités annuel au Conseil d’Etat.
 
@@ -243,7 +243,7 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 ### Art. 15 Modalités de l’aide <a id="art-15"></a>
 
-1 En application de l’article 1, alinéa 2, lettre b, le Conseil d’Etat détermine, dans chaque cas et dans le cadre des dispositions de la présente loi, la nature et la mesure de l’encouragement à la construction de logements d’utilité publique. Il peut octroyer chaque forme d’aide partiellement ou totalement, séparément ou cumulativement, avec une ou plusieurs autres, en tenant compte notamment de la catégorie de logements considérés. 2 L’aide de l’Etat est subordonnée à des critères d’économie des coûts de production et d’exploitation, de qualité des logements et de leur environnement. (25) 3 Les aides de l’Etat, telles que définies à l’article 1, alinéa 2, lettre b, sont destinées en priorité à des logements d’utilité publique construits par des collectivités publiques, des corporations de droit public, des coopératives d’habitations et des organismes à but non lucratif.(25)
+1 En application de l’article 1, alinéa 2, lettre b, le Conseil d’Etat détermine, dans chaque cas et dans le cadre des dispositions de la présente loi, la nature et la mesure de l’encouragement à la construction de logements d’utilité publique. Il peut octroyer chaque forme d’aide partiellement ou totalement, séparément ou cumulativement, avec une ou plusieurs autres, en tenant compte notamment de la catégorie de logements considérés. 2 L’aide de l’Etat est subordonnée à des critères d’économie des coûts de production et d’exploitation, de qualité des logements et de leur environnement et en matière d’énergie, à des économies d’énergie et à une minimisation du recours aux énergies non renouvelables conformément aux exigences de la législation en la matière.(33) 3 Les aides de l’Etat, telles que définies à l’article 1, alinéa 2, lettre b, sont destinées en priorité à des logements d’utilité publique construits par des collectivités publiques, des corporations de droit public, des coopératives d’habitations et des organismes à but non lucratif.(25)
 
 ### Art. 16(21) Catégories d’immeubles <a id="art-16"></a>
 
@@ -532,7 +532,7 @@ Le Conseil d’Etat, après consultation des milieux intéressés, établit un b
 
 Le présent chapitre règle également le régime du contrôle des loyers et de la protection des locataires, pour les immeubles soumis à d’autres lois instaurant une telle protection des locataires, notamment la loi générale sur les zones de développement, du 29 juin 1957,(1) pendant la durée du contrôle des loyers telle que fixée par ces lois.
 
-## Chapitre VII Dispositions finales
+## Chapitre VII Dispositions finales et transitoires
 
 ### Art. 49 Clause abrogatoire <a id="art-49"></a>
 
@@ -628,3 +628,5 @@ Modifications et commentaires:
 17.02.200652 29.04.2006 31. n. : (d. : 14A/2 14A/3) 14A/2, 14G/5; n.t. : 14F/1
 
 32\. n.t. : 4/3 20.05.200757 19.06.2007
+
+33\. n.t. : 15/2 16.12.200759 29.01.2008
