@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2007-01-27"
+version_date: "2008-01-29"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -719,7 +719,7 @@ Dans la mesure où il n'y est pas dérogé par l'article 106, les dispositions a
 - b) dans les nouveaux bâtiments offrant un certain nombre de places de travail ou les nouveaux bâtiments industriels;
 - c) dans les nouveaux immeubles collectifs de logements.
 
-2 L'alinéa 1 s'applique aux bâtiments faisant l'objet de transformations importantes, de même qu'aux constructions provisoires, ceci pour autant que les aménagements en faveur des personnes handicapées n'entraînent pas de frais disproportionnés. 3 Dans les nouveaux immeubles de logements bénéficiant de l'aide des pouvoirs publics, mis au bénéfice des normes de la zone de développement, il peut être exigé qu'un certain nombre de logements soient conçus pour des utilisateurs handicapés – notamment pour des personnes qui se déplacent en fauteuil roulant – ou soient facilement adaptables à leurs besoins. 4 En outre, le département peut ordonner l'adaptation de bâtiments ou d'installations existants, plus particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût et à leur utilité. 5 Le département peut déroger aux dispositions de la présente loi lorsque les mesures ordonnées :
+2 L'alinéa 1 s'applique aux bâtiments faisant l'objet de transformations importantes, de même qu'aux constructions provisoires, ceci pour autant que les aménagements en faveur des personnes handicapées n'entraînent pas de frais disproportionnés. 3 Dans les nouveaux immeubles de logements bénéficiant de l'aide des pouvoirs publics, mis au bénéfice des normes de la zone de développement, il peut être exigé qu'un certain nombre de logements soient conçus pour des utilisateurs handicapés - notamment pour des personnes qui se déplacent en fauteuil roulant - ou soient facilement adaptables à leurs besoins. 4 En outre, le département peut ordonner l'adaptation de bâtiments ou d'installations existants, plus particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût et à leur utilité. 5 Le département peut déroger aux dispositions de la présente loi lorsque les mesures ordonnées :
 
 - a) sont disproportionnées par rapport à leur coût ou à leur utilité;
 - b) se heurtent à des difficultés techniques majeures;
@@ -741,9 +741,9 @@ Les murs en bordure d'une voie publique ou privée, ou entre deux propriétés n
 
 ## Titre III Economies d'énergie
 
-### Art. 113 Principe <a id="art-113"></a>
+### Art. 113 Principes(40) <a id="art-113"></a>
 
-1 Les constructions doivent être conçues et maintenues de manière que l'énergie nécessaire à leur fonction soit utilisée économiquement et rationnellement. Réduction des déperditions d'énergie 2 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d'énergie. Isolation thermique 3 A cet effet, l'enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une isolation et une inertie adéquates selon des normes fixées dans le règlement d'application. Des exigences peuvent également être imposées pour les bâtiments existants, telles notamment l'isolation des embrasures et fenêtres.(8)
+1 Les constructions doivent être conçues et maintenues de manière que l'énergie nécessaire à leur fonction soit utilisée économiquement et rationnellement. 2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un standard de haute performance énergétique arrêté par le Conseil d'Etat.(40) Réduction des déperditions d'énergie 3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d'énergie.(40) Isolation thermique 4 A cet effet, l'enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une isolation et une inertie adéquates selon des normes fixées dans le règlement d'application. Des exigences peuvent également être imposées pour les bâtiments existants, telles notamment l'isolation des embrasures et fenêtres.(40)
 
 ### Art. 114 Transformation et rénovation d'immeubles existants <a id="art-114"></a>
 
@@ -908,9 +908,9 @@ en général 1 Toute décision prise par le département en application de la pr
 
 1 Le recours dirigé contre une autorisation définitive, précédée d'une autorisation préalable en force au sens de l'article 5, alinéa 1, ou d'un plan localisé de quartier en force, ne peut porter sur les objets tels qu'agréés par ceux-ci. 2 Lorsqu'il est dirigé contre une autorisation définitive précédée d'une autorisation préalable ou d'un plan localisé de quartier en force, le recours n'a pas d'effet suspensif à moins qu'il ne soit restitué sur requête du recourant.
 
-##### Art. 147(17) Publication des recours <a id="art-147"></a>
+##### Art. 147(39) Publication des recours <a id="art-147"></a>
 
-1 La commission de recours publie, à deux reprises, dans la Feuille d'avis officielle, tous les recours dont elle est saisie contre les autorisations délivrées par le département ou les refus. 2 Les avis publiés par la commission de recours mentionnent que les tiers disposent d'un délai de 30 jours, dès la deuxième parution, pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
+1 La commission de recours publie dans la Feuille d'avis officielle tous les recours dont elle est saisie contre les autorisations délivrées par le département ou les refus. 2 L'avis publié par la commission de recours mentionne que les tiers disposent d'un délai de 30 jours pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
 
 ##### Art. 148 Ouvrage d'utilité publique <a id="art-148"></a>
 
@@ -1013,3 +1013,6 @@ Modifications :
 | 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 | 17.02.2006 | 29.04.2006 |
 | 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) | 30.05.2006 | 30.05.2006 |
 | 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 | 27.01.2007 |
+| 39. n.t. : 147 | 20.09.2007 16.12.2007 | 20.11.2007 29.01.2008 |
+| 40. n. : (d. : 113/2-3 113/3-4) 113/2; |  |  |
+| n.t. : 113 (note) |  |  |
