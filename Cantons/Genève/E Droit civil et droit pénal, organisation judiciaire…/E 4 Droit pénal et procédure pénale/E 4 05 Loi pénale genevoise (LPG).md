@@ -4,7 +4,7 @@ nr: "E 4 05"
 title: "Loi pénale genevoise"
 short: "LPG"
 link: "https://www.lexfind.ch/fe/de/tol/31323"
-version_date: "2007-01-27"
+version_date: "2008-01-29"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -27,7 +27,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Sauf prescription contraire de la loi, les dispositions suivantes s'appliquent à titre de droit cantonal supplétif aux infractions prévues par la législation genevoise :
 
 - a) les articles 1 à 110 du code pénal suisse;
-- b) les articles 1 à 43 de la loi fédérale régissant la condition pénale des mineurs, hormis l’article 1, alinéa 2, lettres m à o.
+- b) les articles 1 à 43 de la loi fédérale régissant la condition pénale des mineurs, hormis l'article 1, alinéa 2, lettres m à o.
+
+### Art. 1A(1) Paiement immédiat des amendes et sûretés <a id="art-1a"></a>
+
+1 Lorsqu'une amende est infligée par un fonctionnaire de police ou un agent de sécurité municipal, le contrevenant peut la payer immédiatement en mains de celui-ci, contre quittance et sans frais administratifs. 2 Lorsqu'il y a de sérieuses raisons de penser que le contrevenant qui ne paie pas l'amende immédiatement entend se soustraire au paiement de celle-ci, notamment s'il n'est pas domicilié dans le canton de Genève ou n'est pas au bénéfice d'une autorisation de séjour ou d'établissement, le fonctionnaire de police ou l'agent de sécurité municipal peut exiger qu'il en consigne tout de suite le montant ou fournisse d'autres sûretés, en ses mains, contre quittance et sans frais administratifs. 3 Les montants encaissés en application des alinéas 1 et 2 sont transmis au service compétent pour procéder au recouvrement des amendes.
 
 ### Art. 2 Conditions de lieu <a id="art-2"></a>
 
@@ -41,27 +45,27 @@ La présente loi s'applique également aux infractions commises dans un autre ca
 
 ### Art. 3 Refus d'un service légalement dû <a id="art-3"></a>
 
-1 Le membre d’une autorité et le fonctionnaire qui, après en avoir été régulièrement requis, aura refusé d’accomplir un acte auquel ses fonctions l'astreignent, sera puni d'une peine pécuniaire de 180 jours-amende au plus. 2 Est passible de la même peine tout commandant de la force publique qui, après en avoir été requis, aura refusé de faire agir la force à ses ordres.
+1 Le membre d'une autorité et le fonctionnaire qui, après en avoir été régulièrement requis, aura refusé d'accomplir un acte auquel ses fonctions l'astreignent, sera puni d'une peine pécuniaire de 180 jours-amende au plus. 2 Est passible de la même peine tout commandant de la force publique qui, après en avoir été requis, aura refusé de faire agir la force à ses ordres.
 
 ### Art. 4 Provocation à la désobéissance <a id="art-4"></a>
 
-Le membre d’une autorité et le fonctionnaire qui aura, verbalement ou par l’écriture, l’image, le geste ou tout autre moyen, directement provoqué à la désobéissance aux lois ou à tout acte de l’autorité publique, sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+Le membre d'une autorité et le fonctionnaire qui aura, verbalement ou par l'écriture, l'image, le geste ou tout autre moyen, directement provoqué à la désobéissance aux lois ou à tout acte de l'autorité publique, sera puni d'une peine pécuniaire de 180 jours-amende au plus.
 
 ### Art. 5 Exercice anticipé d'une fonction <a id="art-5"></a>
 
-Le membre d’une autorité et le fonctionnaire qui, astreint au serment, aura commencé l’exercice de ses fonctions sans avoir prêté ce serment, sera puni de l'amende.
+Le membre d'une autorité et le fonctionnaire qui, astreint au serment, aura commencé l'exercice de ses fonctions sans avoir prêté ce serment, sera puni de l'amende.
 
 ### Art. 6 Exercice illégalement prolongé d'une fonction <a id="art-6"></a>
 
-Le membre d’une autorité et le fonctionnaire révoqué, destitué, suspendu ou interdit légalement qui, après en avoir eu la connaissance officielle, aura continué l’exercice de ses fonctions ou qui, étant électif ou temporaire, les aura exercées après avoir été remplacé, sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+Le membre d'une autorité et le fonctionnaire révoqué, destitué, suspendu ou interdit légalement qui, après en avoir eu la connaissance officielle, aura continué l'exercice de ses fonctions ou qui, étant électif ou temporaire, les aura exercées après avoir été remplacé, sera puni d'une peine pécuniaire de 180 jours-amende au plus.
 
 ### Art. 7 Négligence en cas d'évasion <a id="art-7"></a>
 
-Le fonctionnaire qui, par négligence, aura laissé s’évader une personne arrêtée, détenue ou renvoyée dans un établissement par décision de justice sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+Le fonctionnaire qui, par négligence, aura laissé s'évader une personne arrêtée, détenue ou renvoyée dans un établissement par décision de justice sera puni d'une peine pécuniaire de 180 jours-amende au plus.
 
 ### Art. 8 Falsification de sceaux officiels <a id="art-8"></a>
 
-Celui qui aura contrefait le sceau de l’Etat, d’une commune ou d’une autorité publique quelconque, ou qui aura fait usage d’un tel sceau contrefait, sera puni d'une peine privative de liberté de 3 ans au plus ou d'une peine pécuniaire.
+Celui qui aura contrefait le sceau de l'Etat, d'une commune ou d'une autorité publique quelconque, ou qui aura fait usage d'un tel sceau contrefait, sera puni d'une peine privative de liberté de 3 ans au plus ou d'une peine pécuniaire.
 
 ### Art. 9 Suppression de pièces <a id="art-9"></a>
 
@@ -74,6 +78,10 @@ Celui qui aura violé une interdiction, dûment signalée, de circuler ou de sta
 ### Art. 11 Usurpation d'un titre universitaire <a id="art-11"></a>
 
 Celui qui fait usage d'un titre universitaire dont il n'est pas titulaire, ou d'un titre propre à donner l'impression fausse qu'il détient un diplôme universitaire, sera puni de l'amende
+
+### Art. 11A(1) Mendicité <a id="art-11a"></a>
+
+1 Celui qui aura mendié sera puni de l'amende. 2 Si l'auteur organise la mendicité d'autrui ou s'il est accompagné d'une ou plusieurs personnes mineures ou dépendantes, l'amende sera de 2 000 F au moins.
 
 ## Titre III Dispositions finales et transitoires
 
@@ -101,14 +109,11 @@ Les dispositions suivantes s'appliquent à titre de droit cantonal supplétif au
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
-17.11.20062005-2006 /VIII A, 27.01.20072006 1169
+17.11.2006 27.01.2007
 
 ### L pénale genevoise
 
-D/35,
+Modifications :
 
-### 2006-2007 /I A,
-
-D/3
-
-Modification : néant
+| 1. n. : 1A, 11A | 30.11.2007 | 29.01.2008 |
+|---|---|---|
