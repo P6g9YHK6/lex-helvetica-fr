@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -76,6 +76,7 @@
 | [412.101.220.75](412.101.220.75%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice-constructeur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale de constructrice/constructeur d’installations de ventilation avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2008-02-01 ([RO 2008 113](https://fedlex.data.admin.ch/eli/oc/2008/45)) |
 | [412.101.220.76](412.101.220.76%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20technique%20du%20b%C3%A2timent%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d'aide en technique du bâtiment avec attestation fédérale de formation professionnelle (AFP) |  | 2008-02-01 | 2008-02-01 ([RO 2008 115](https://fedlex.data.admin.ch/eli/oc/2008/46)) |
 | [412.101.220.77](412.101.220.77%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20professionnelle%20du%20cheval-professionnel%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale de professionnelle du cheval/professionnel du cheval avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2008-02-01 ([RO 2008 117](https://fedlex.data.admin.ch/eli/oc/2008/47)) |
+| [412.101.220.78](412.101.220.78%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20gardienne%20de%20cheval-gardien%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de gardienne de cheval/gardien de cheval avec attestation fédérale de formation professionnelle (AFP) |  | 2008-02-01 | 2008-02-01 ([RO 2008 119](https://fedlex.data.admin.ch/eli/oc/2008/48)) |
 | [412.101.220.79](412.101.220.79%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 12 décembre 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de ferblantier-installateur sanitaire et du programme d'enseignement professionnel correspondant |  | 2008-01-01 | 2008-01-01 ([RO 2008 197](https://fedlex.data.admin.ch/eli/oc/2008/61)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
