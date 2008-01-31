@@ -2,16 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [732.013](732.013%20Ordonnance%20concernant%20le%20fonds%20pour%20la%20d%C3%A9saffectation%20d%27installations%20nucl%C3%A9aires%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 5 décembre 1983 concernant le fonds pour la désaffectation d'installations nucléaires (Ordonnance sur le fonds de désaffectation, ODIN) | ODIN | 1984-01-01 | 2001-01-01 ([RO 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
-| [732.013.3](732.013.3%20R%C3%A8glement%20du%20DETEC%20sur%20le%20fonds%20pour%20la%20d%C3%A9saffectation%20d%27installations%20nucl%C3%A9aires.md) | Règlement du DETEC du 21 février 1985 sur le fonds pour la désaffectation d'installations nucléaires |  | 1984-01-01 | 2004-01-01 ([RO 1985 586](https://fedlex.data.admin.ch/eli/oc/1985/586_586_586)) |
-| [732.014](732.014%20Ordonnance%20sur%20le%20Fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20provenant%20des%20centrales%20nucl%C3%A9aires%E2%80%A6.md) | Ordonnance du 6 mars 2000 sur le Fonds de gestion des déchets radioactifs provenant des centrales nucléaires (Ordonnance sur le fonds de gestion, OFGes) | OFGes | 2000-04-01 | 2001-01-01 ([RO 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
-| [732.014.1](732.014.1%20R%C3%A8glement%20du%20DETEC%20sur%20le%20fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20provenant%20des%20centrales%E2%80%A6.md) | Règlement du DETEC du 15 octobre 2001 sur le fonds de gestion des déchets radioactifs provenant des centrales nucléaires |  | 2001-01-01 | 2004-01-01 ([RO 2004 645](https://fedlex.data.admin.ch/eli/oc/2004/55)) |
 | [732.1](732.1%20Loi%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28LENu%29.md) | Loi du 21 mars 2003 sur l'énergie nucléaire (LENu) | LENu | 2005-01-01 | 2008-01-01 ([RO 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.11](732.11%20Ordonnance%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28OENu%29.md) | Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu) | OENu | 2005-02-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [732.12](732.12%20Ordonnance%20sur%20l%27application%20de%20garanties.md) | Ordonnance du 18 août 2004 sur l'application de garanties |  | 2005-02-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
@@ -19,6 +15,7 @@
 | [732.143.1](732.143.1%20Ordonnance%20sur%20les%20qualifications%20du%20personnel%20des%20installations%20nucl%C3%A9aires%20%28OQPN%29.md) | Ordonnance du 9 juin 2006 sur les qualifications du personnel des installations nucléaires (OQPN) | OQPN | 2006-07-01 | 2006-07-01 ([RO 2006 2451](https://fedlex.data.admin.ch/eli/oc/2006/377)) |
 | [732.143.2](732.143.2%20Ordonnance%20sur%20les%20%C3%A9quipes%20de%20surveillance%20des%20installations%20nucl%C3%A9aires%20%28OESN%29.md) | Ordonnance du 9 juin 2006 sur les équipes de surveillance des installations nucléaires (OESN) | OESN | 2006-07-01 | 2006-07-01 ([RO 2006 2471](https://fedlex.data.admin.ch/eli/oc/2006/378)) |
 | [732.143.3](732.143.3%20Ordonnance%20sur%20les%20contr%C3%B4les%20de%20s%C3%A9curit%C3%A9%20relatifs%20aux%20personnes%20dans%20le%20domaine%E2%80%A6%20%28OCSPN%29.md) | Ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires (OCSPN) | OCSPN | 2006-07-01 | 2006-07-01 ([RO 2006 2481](https://fedlex.data.admin.ch/eli/oc/2006/379)) |
+| [732.17](732.17%20Ordonnance%20sur%20le%20fonds%20de%20d%C3%A9saffectation%20et%20sur%20le%20fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20pour%E2%80%A6.md) | Ordonnance du 7 décembre 2007 sur le fonds de désaffectation et sur le fonds de gestion des déchets radioactifs pour les installations nucléaires (Ordonnance sur le fonds de désaffectation et sur le fonds de gestion, OFDG) | OFDG | 2008-02-01 | 2008-02-01 ([RO 2008 241](https://fedlex.data.admin.ch/eli/oc/2008/64)) |
 | [732.2](732.2%20Loi%20sur%20l%27Inspection%20f%C3%A9d%C3%A9rale%20de%20la%20s%C3%A9curit%C3%A9%20nucl%C3%A9aire%20%28LIFSN%29.md) | Loi du 22 juin 2007 sur l'Inspection fédérale de la sécurité nucléaire (LIFSN) | LIFSN | 2008-01-01 | 2008-01-01 ([RO 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.21](732.21%20Ordonnance%20concernant%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20la%20s%C3%A9curit%C3%A9%20des%20installations%20nucl%C3%A9aires.md) | Ordonnance du 14 mars 1983 concernant la Commission fédérale de la sécurité des installations nucléaires |  | 1983-04-01 | 2005-02-01 ([RO 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.33](732.33%20Ordonnance%20sur%20la%20protection%20en%20cas%20d%27urgence%20au%20voisinage%20des%20installations%20nucl%C3%A9aires.md) | Ordonnance du 28 novembre 1983 sur la protection en cas d'urgence au voisinage des installations nucléaires |  | 1984-01-01 | 2006-01-01 ([RO 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
