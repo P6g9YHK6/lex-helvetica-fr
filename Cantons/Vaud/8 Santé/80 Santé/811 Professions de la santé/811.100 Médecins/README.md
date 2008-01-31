@@ -1,0 +1,11 @@
+# 📂 VD 811.100: Médecins
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [811.13.1](811.13.1%20R%C3%A8glement%20sur%20les%20m%C3%A9decins%20chefs%20de%20d%C3%A9partement%2C%20les%20m%C3%A9decins%20chefs%20de%20service%2C%20les%20m%C3%A9decins%E2%80%A6%20%28R.Med%29.md) | Règlement sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV | R.Med | 2003-01-01 | 2008-02-01 |
