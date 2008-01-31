@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 74](https://img.shields.io/badge/Actes-74-A3261F)
+![Actes: 75](https://img.shields.io/badge/Actes-75-A3261F)
 
 ## Actes
 
@@ -73,6 +73,7 @@
 | [412.101.220.72](412.101.220.72%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20ferblanti%C3%A8re-ferblantier%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2008-02-01 ([RO 2008 107](https://fedlex.data.admin.ch/eli/oc/2008/42)) |
 | [412.101.220.73](412.101.220.73%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99installatrice%20sanitaire-installateur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’installatrice sanitaire/installateur sanitaire avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2008-02-01 ([RO 2008 109](https://fedlex.data.admin.ch/eli/oc/2008/43)) |
 | [412.101.220.74](412.101.220.74%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99installatrice%20en%20chauffage-installateur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’installatrice en chauffage/installateur en chauffage avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2008-02-01 ([RO 2008 111](https://fedlex.data.admin.ch/eli/oc/2008/44)) |
+| [412.101.220.75](412.101.220.75%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice-constructeur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale de constructrice/constructeur d’installations de ventilation avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2008-02-01 ([RO 2008 113](https://fedlex.data.admin.ch/eli/oc/2008/45)) |
 | [412.101.220.79](412.101.220.79%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 12 décembre 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de ferblantier-installateur sanitaire et du programme d'enseignement professionnel correspondant |  | 2008-01-01 | 2008-01-01 ([RO 2008 197](https://fedlex.data.admin.ch/eli/oc/2008/61)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
