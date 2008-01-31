@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Actes
 
@@ -68,6 +68,7 @@
 | [412.101.220.67](412.101.220.67%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20polyb%C3%A2tisseuse-polyb%C3%A2tisseur%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale polybâtisseuse/polybâtisseur avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7037](https://fedlex.data.admin.ch/eli/oc/2007/916)) |
 | [412.101.220.68](412.101.220.68%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99aide-polyb%C3%A2tisseuse-aide-polyb%C3%A2tisseur%E2%80%A6%20%28AFP%29.md) | Ordonnance sur la formation professionnelle initiale d’aide-polybâtisseuse/aide-polybâtisseur avec attestation fédérale de formation professionnelle (AFP) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7039](https://fedlex.data.admin.ch/eli/oc/2007/917)) |
 | [412.101.220.69](412.101.220.69%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20scieuse%20de%20l%E2%80%99industrie%20du%20bois-scieur%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale scieuse de l’industrie du bois/scieur de l’industrie du bois avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7041](https://fedlex.data.admin.ch/eli/oc/2007/918)) |
+| [412.101.220.70](412.101.220.70%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20de%20technicienne-dentiste-technicien-dentiste%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale de technicienne-dentiste/technicien-dentiste avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2008-02-01 ([RO 2008 105](https://fedlex.data.admin.ch/eli/oc/2008/41)) |
 | [412.101.220.71](412.101.220.71%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agente-agent%20technique%20des%20mati%C3%A8res%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’agente/agent technique des matières synthétiques avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2008 1](https://fedlex.data.admin.ch/eli/oc/2008/1)) |
 | [412.101.220.79](412.101.220.79%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 12 décembre 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de ferblantier-installateur sanitaire et du programme d'enseignement professionnel correspondant |  | 2008-01-01 | 2008-01-01 ([RO 2008 197](https://fedlex.data.admin.ch/eli/oc/2008/61)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
