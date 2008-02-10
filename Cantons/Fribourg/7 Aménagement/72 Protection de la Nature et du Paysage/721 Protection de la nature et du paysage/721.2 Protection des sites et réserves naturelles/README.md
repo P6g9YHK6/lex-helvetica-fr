@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [721.2.96](721.2.96%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20La%20Leyte-Mot%C3%A9lon%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière La Leyte-Motélon, sur le territoire de la commune de Charmey |  | 2003-11-01 | 2003-11-01 |
 | [721.2.97](721.2.97%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Grand-Paine-Auta-Chia%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Grand-Paine-Auta-Chia, sur le territoire de la commune de Cerniat |  | 2003-12-01 | 2003-12-01 |
 | [721.2.98](721.2.98%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Galm%20Sud%2C%20sur%20le%20territoire%20des%20communes%20de%20Gurmels%E2%80%A6.md) | Ordonnance concernant la réserve forestière Galm Sud, sur le territoire des communes de Gurmels et de Jeuss et sur celui du Staatswald Galm |  | 2003-12-16 | 2003-12-16 |
+| [721.2.99](721.2.99%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Tannholz-Remlitswilholz%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Tannholz-Remlitswilholz, sur le territoire de la commune de St. Ursen |  | 2008-02-11 | 2008-02-11 |
