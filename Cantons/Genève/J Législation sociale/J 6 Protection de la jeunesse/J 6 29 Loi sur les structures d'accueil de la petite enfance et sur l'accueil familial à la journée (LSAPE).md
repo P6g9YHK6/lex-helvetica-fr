@@ -4,13 +4,13 @@ nr: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 short: "LSAPE"
 link: "https://www.lexfind.ch/fe/de/tol/31676"
-version_date: "2007-01-27"
+version_date: "2008-02-12"
 type: "Loi"
 in_force_since: "2004-01-10"
 source_format: "pdf"
 ---
 
-# Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée
+# Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée (LSAPE)
 
 Tableau historique
 
@@ -34,11 +34,11 @@ La présente loi a pour but de :
 
 ## Art. 3 Rôle du canton <a id="art-3"></a>
 
-1 Le canton autorise et surveille les structures d'accueil, les structures de coordination de l'accueil familial à la journée ainsi que les familles d'accueil. 2 Il subventionne la création de nouvelles places d'accueil et le fonctionnement des structures existantes. 3 Il établit en étroite collaboration avec les communes les éléments de la planification afin d'identifier les besoins pour l'ensemble du canton. Un observatoire cantonal de la petite enfance est institué à cet effet. 4 Il coordonne une politique d'information sur les différents modes de garde possibles ainsi que sur les places disponibles en travaillant en réseau avec les communes et tous les organismes publics ou privés concernés.
+1 Le canton autorise et surveille les structures d'accueil, les structures de coordination de l'accueil familial à la journée ainsi que les familles d'accueil. 2 (2) 3 Il établit en étroite collaboration avec les communes les éléments de la planification afin d'identifier les besoins pour l'ensemble du canton. Un observatoire cantonal de la petite enfance est institué à cet effet. 4 Il coordonne une politique d'information sur les différents modes de garde possibles ainsi que sur les places disponibles en travaillant en réseau avec les communes et tous les organismes publics ou privés concernés.
 
 ## Art. 4 Rôle des communes <a id="art-4"></a>
 
-1 Les communes ou groupements de communes s'efforcent de maintenir et de créer des places d'accueil répondant à la demande dans les différents modes de garde pour les enfants de 0 à 4 ans, limite portée à 12 ans pour les familles d'accueil. 2 Elles en assurent le financement après déduction de la participation des parents, des subventions cantonales ainsi que des éventuelles autres recettes.
+1 Les communes ou groupements de communes s'efforcent de maintenir et de créer des places d'accueil répondant à la demande dans les différents modes de garde pour les enfants de 0 à 4 ans, limite portée à 12 ans pour les familles d'accueil. 2 Elles en assurent le financement après déduction de la participation des parents et d'éventuelles autres recettes. (2)
 
 ## Art. 5 Accès aux modes de garde <a id="art-5"></a>
 
@@ -69,15 +69,13 @@ La présente loi a pour but de :
 
 ## Art. 10 Structures de coordination de l'accueil familial à la journée <a id="art-10"></a>
 
-1 La coordination de l'accueil familial à la journée est confiée à une commune ou à une structure (associationou fondation). Elles sont soumises à l'autorisation du département. 2 La délivrance de l'autorisation est subordonnée au respect des normes réglementaires relatives aux qualifications professionnelles et personnelles des responsables de la structure. 3 Les structures de coordination proposent aux parents des places dans les familles d'accueil autorisées, gèrent les montants payés par les parents ainsi que les subventions. Elles collaborent avec les autorités et mettent en place toutes les dispositions favorisant l'activité des familles d'accueil à la journée. 4 Le canton et les communes établissent ensemble un contrat-cadre régissant le statut des familles d'accueil à la journée.
+1 La coordination de l'accueil familial à la journée est confiée à une commune ou à une structure (association ou fondation). Elles sont soumises à l'autorisation du département. 2 La délivrance de l'autorisation est subordonnée au respect des normes réglementaires relatives aux qualifications professionnelles et personnelles des responsables de la structure. 3 Les structures de coordination proposent aux parents des places dans les familles d'accueil autorisées, gèrent les montants payés par les parents ainsi que les subventions. Elles collaborent avec les autorités et mettent en place toutes les dispositions favorisant l'activité des familles d'accueil à la journée. 4 Le canton et les communes établissent ensemble un contrat-cadre régissant le statut des familles d'accueil à la journée.
 
 ## Art. 11 Formation <a id="art-11"></a>
 
 1 Le canton a la charge de la formation initiale à plein temps et en cours d'emploi ainsi que de la formation continue du personnel de la petite enfance, y compris les responsables de structures d'accueil. 2 Il veille à assurer la formation d'un nombre suffisant d'étudiants pour répondre aux besoins des structures d'accueil. 3 Il met en place et finance la formation spécifique des personnes chargées de la coordination de l'accueil familial à la journée. 4 Le règlement détermine les exigences de formation des parents d'accueil.
 
-## Art. 12 Subventions cantonales <a id="art-12"></a>
-
-1 Le canton contribue au financement des structures d'accueil de la petite enfance. 2 A cette fin, il verse à toutes les communes une contribution ordinaire d'exploitation composée d'un forfait annuel par place offerte et aux communes financièrement faibles un supplément péréquatif. Le Conseil d'Etat établit la liste des communes bénéficiant du supplément péréquatif en tenant compte de l'indice de leur capacité financière. 3 Pendant 10 ans après l'entrée en vigueur de la présente loi, le canton verse à leur demande aux communes bénéficiant du supplément péréquatif une contribution extraordinaire d'exploitation lorsque le nombre de places d'accueil est augmenté. Cette contribution tient compte du nombre de places créées au début de l'année scolaire et s'exprime en pour-cent du forfait annuel par place offerte. Elle est dégressive sur une période de 5 ans après la création des nouvelles places d'accueil. Le canton verse aux autres communes, à leur demande, une unique contribution extraordinaire d'exploitation lors de la création de nouvelles places d'accueil. Elle tient compte du nombre de places créées au début de l'année scolaire et s'exprime en pour-cent du forfait annuel par place offerte. 4 Dans les 10 ans suivant l'entrée en vigueur de la présente loi, le canton verse aux communes bénéficiant du supplément péréquatif, une subvention d'investissement à la construction, à la rénovation ou à la transformation des structures d'accueil lorsque les travaux visent à une augmentation du nombre de places offertes. Le montant de la subvention est déterminé autour d'un projet précis sur la base de coûts standardisés établis d'entente entre le canton et les communes. Il est modulé en fonction de la capacité financière de la commune et plafonné à 40 % des coûts standardisés.
+## Art. 12(2) <a id="art-12"></a>
 
 ## Art. 13 Urgences ou besoins particuliers <a id="art-13"></a>
 
@@ -121,5 +119,4 @@ Modification :
 
 | 1. n.t. : 15 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 2. n.t. : 4/2; a. : 3/2, 12 | 13.12.2007 | 12.02.2008 |
