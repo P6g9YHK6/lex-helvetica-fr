@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2007-01-27"
+version_date: "2008-02-12"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -133,7 +133,7 @@ Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20,
 
 #### Art. 22 Participation financière de l'Etat <a id="art-22"></a>
 
-1 L'Etat peut participer financièrement aux frais de conservation, d'entretien et de restauration des immeubles classés. 2 Les subsides alloués peuvent être réduits ou supprimés lorsque les travaux ont été exécutés de manière non conforme aux conditions prescrites.
+1 L'Etat peut participer financièrement aux frais de conservation, d'entretien et de restauration des immeubles classés, inscrits à l'inventaire ou dont le maintien est imposé par un plan de site au sens des articles 35 et suivants de la présente loi ou en vertu d'autres prescriptions légales.(30) 2 Les subsides alloués peuvent être réduits ou supprimés lorsque les travaux ont été exécutés de manière non conforme aux conditions prescrites.
 
 #### Art. 23 Délégation de compétence <a id="art-23"></a>
 
@@ -143,7 +143,7 @@ Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20,
 
 #### Art. 24(11) Droit de préemption <a id="art-24"></a>
 
-1 La commune du lieu de situation, subsidiairement l'Etat, bénéficie d'un droit de préemption légal sur les immeubles classés lorsque leur propriétaire entend les aliéner à titre onéreux. Mention de ce droit est faite au registre foncier. Procédure – Avis 2 Le propriétaire qui aliène à titre onéreux ou promet d'aliéner avec octroi d'un droit d'emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le Conseil d'Etat, au plus tard dès le dépôt de l'acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte. 3 Lorsque la commune ou le Conseil d'Etat envisage d'exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens. Décision 4 Dans le délai de 60 jours à compter de la date du dépôt de l'acte au registre foncier, la commune notifie, de manière séparée, aux parties liées par l'acte, sa décision soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte. Elle avise simultanément le Conseil d'Etat de sa détermination. 5 Si l'avis et la copie de l'acte visés à l'alinéa 2 parviennent à la commune et au Conseil d'Etat postérieurement à la date du dépôt de l'acte au registre foncier, le délai de 60 jours ne commence à courir qu'après réception de cet avis et de la copie de l'acte. 6 Dans l'hypothèse où la commune renonce à exercer son droit de préemption, le Conseil d'Etat, dans le délai de 30 jours, notifie à son tour, de manière séparée, aux parties liées par l'acte, sa décision, soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte.
+1 La commune du lieu de situation, subsidiairement l'Etat, bénéficie d'un droit de préemption légal sur les immeubles classés lorsque leur propriétaire entend les aliéner à titre onéreux. Mention de ce droit est faite au registre foncier. Procédure - Avis 2 Le propriétaire qui aliène à titre onéreux ou promet d'aliéner avec octroi d'un droit d'emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le Conseil d'Etat, au plus tard dès le dépôt de l'acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte. Droit d'être entendu 3 Lorsque la commune ou le Conseil d'Etat envisage d'exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens. Décision 4 Dans le délai de 60 jours à compter de la date du dépôt de l'acte au registre foncier, la commune notifie, de manière séparée, aux parties liées par l'acte, sa décision soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte. Elle avise simultanément le Conseil d'Etat de sa détermination. 5 Si l'avis et la copie de l'acte visés à l'alinéa 2 parviennent à la commune et au Conseil d'Etat postérieurement à la date du dépôt de l'acte au registre foncier, le délai de 60 jours ne commence à courir qu'après réception de cet avis et de la copie de l'acte. 6 Dans l'hypothèse où la commune renonce à exercer son droit de préemption, le Conseil d'Etat, dans le délai de 30 jours, notifie à son tour, de manière séparée, aux parties liées par l'acte, sa décision, soit de renoncer à l'exercice du droit de préemption, soit d'acquérir aux prix et conditions fixés dans l'acte.
 
 #### Art. 25 Expropriation <a id="art-25"></a>
 
@@ -262,7 +262,7 @@ Enquête publique 1 Le projet de plan de site est soumis à une enquête publiqu
 1 La couverture financière des mesures prises par l'Etat pour la protection des monuments, de la nature et des sites est assurée par un « Fonds cantonal des monuments, de la nature et des sites ». Financement 2 Ce fonds est alimenté par :
 
 - a) un crédit annuel prévu au budget de l'Etat;
-- b) des subventions, libéralités et autres prestations;
+- b) des subventions, libéralités et autres prestations, notamment les subventions fédérales en matière de protection des monuments, de la nature et des sites, du paysage, ainsi que dans le domaine de l'archéologie, allouées directement à des projets individuels ou sur la base de conventions-programmes;(29)
 - c) le produit des amendes prononcées et des contributions perçues en vertu de la présente loi. Gestion
 
 3 Le Conseil d'Etat fixe, par voie réglementaire, les modalités de gestion du fonds.
@@ -279,7 +279,7 @@ Les dispositions de la présente section ont pour but d'encourager la restaurati
 
 ##### Art. 42C Bâtiments dignes d'intérêt(22) <a id="art-42c"></a>
 
-Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en principe entendre : – tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XXe siècle, qui de ce fait doit être maintenu; – tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine; – à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou historique.
+Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en principe entendre : - tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XXe siècle, qui de ce fait doit être maintenu; - tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine; - à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou historique.
 
 ##### Art. 42D(26) Utilisation du crédit <a id="art-42d"></a>
 
@@ -538,7 +538,5 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 
 | 28. n.t. : 56/4 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
-
-Droit d'être entendu
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 29. n.t. : 42/2b | 21.09.2007 | 01.01.2008 |
+| 30. n.t. : 22/1 | 13.12.2007 | 12.02.2008 |
