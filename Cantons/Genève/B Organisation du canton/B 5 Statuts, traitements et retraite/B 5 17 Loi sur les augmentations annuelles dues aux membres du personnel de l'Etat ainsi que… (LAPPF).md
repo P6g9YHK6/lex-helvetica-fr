@@ -2,15 +2,15 @@
 canton: "GE"
 nr: "B 5 17"
 title: "Loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité"
-short: "LAMPE"
+short: "LAPPF"
 link: "https://www.lexfind.ch/fe/de/tol/31487"
-version_date: "2007-02-13"
+version_date: "2008-02-12"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité
+# Loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité (LAPPF)
 
 Tableau historique
 
@@ -28,15 +28,15 @@ La présente loi s'applique aux magistrats et aux membres du personnel de l'Etat
 
 ## Chapitre II Traitements et prime de fidélité
 
-### Art. 2(3) Annuités <a id="art-2"></a>
+### Art. 2(4) Annuités <a id="art-2"></a>
 
-Pour l'année 2007, les augmentations annuelles dues selon l'article 12 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973, sont versées au 1er juillet, à l'exception du corps enseignant pour lequel celles-ci seront versées dès le 1 er janvier 2008 et ce sans aucune compensation rétroactive.
+Pour l'année 2008, les augmentations annuelles dues selon l'article 12 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973, sont versées au 1er juillet, à l'exception du corps enseignant pour lequel celles-ci seront versées dès le 1 er janvier 2009 et ce sans aucune compensation rétroactive.
 
-### Art. 3(3) Primes de fidélité <a id="art-3"></a>
+### Art. 3(4) Primes de fidélité <a id="art-3"></a>
 
-1 Pour l'année 2007, la progression de la prime de fidélité est suspendue sous réserve de l'alinéa 2. 2 Pour l'année 2007, la prime de fidélité perçue pour la première fois par un membre du personnel est versée au taux de l'article 16, alinéa 2, de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
+Pour l'année 2008, les articles 16 à 18 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973, s'appliquent.
 
-## Chapitre III Dispositions finales
+## Chapitre III Dispositions finales et transitoires
 
 ### Art. 4 Clause abrogatoire <a id="art-4"></a>
 
@@ -61,5 +61,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 2, 3 | 23.06.2006 | 29.08.2006 |
 | 3. n.t. : 2, 3 | 15.12.2006 | 13.02.2007 |
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+| 4. n.t. : 2, 3 | 14.12.2007 | 12.02.2008 |
