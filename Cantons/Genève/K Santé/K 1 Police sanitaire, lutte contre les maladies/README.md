@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [K 1 36.01](K%201%2036.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28RIPH%29.md) | Règlement d'application de la loi sur l'intégration des personnes handicapées | RIPH | 2004-01-01 | 2006-02-28 |
 | [K 1 37](K%201%2037%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales | CIIS | 2008-01-01 | 2008-01-01 |
 | [K 1 37.0](K%201%2037.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28L-CIIS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative aux institutions sociales | L-CIIS | 2007-11-20 | 2007-11-20 |
+| [K 1 37.01](K%201%2037.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28RaCIIS%29.md) | Règlement d'exécution de la convention intercantonale relative aux institutions sociales | RaCIIS | 2008-02-14 | 2008-02-14 |
 | [K 1 40](K%201%2040%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20socio-%C3%A9ducatifs%20pour%20personnes%20handicap%C3%A9es%20mentales.md) | Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales |  | 1994-06-25 | 2006-09-01 |
 | [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20de%20l%27institut%20universitaire%20de%20m%C3%A9decine%20l%C3%A9gale%20%28RIUML%29.md) | Règlement de l'institut universitaire de médecine légale | RIUML | 1999-01-01 | 2006-08-03 |
 | [K 1 55.08](K%201%2055.08%20R%C3%A8glement%20sur%20le%20sort%20du%20cadavre%20et%20la%20s%C3%A9pulture%20%28RS%C3%A9p%29.md) | Règlement sur le sort du cadavre et la sépulture | RSép | 2006-09-01 | 2006-09-01 |
