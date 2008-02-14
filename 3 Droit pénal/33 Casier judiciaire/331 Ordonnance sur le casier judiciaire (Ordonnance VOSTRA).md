@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20080215/fr"
+version_date: "2008-02-15"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordonnance VOSTRA)
 
-du 29 septembre 2006 (Etat le 21    novembre 2006)
+du 29 septembre 2006 (Etat le 15    février 2008)
 
 Le Conseil fédéral suisse,
 
@@ -300,9 +300,12 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 - h. transmission d’informations à l’Office européen de police en vertu de l’art. 355a CP, dans la mesure où Europol doit pouvoir disposer de ces données à des fins prévues aux let. a et b;
 - i. transmission d’informations à des autorités étrangères responsables de la sécurité dans le cadre de demandes de conformité (demandes de clearing); les données dont la transmission ne répond pas à l’intérêt de la personne concernée ne peuvent être communiquées à d’autres destinataires qu’avec le consentement de cette personne.
 
+<sup>3</sup> Au surplus, les autorités cantonales chargées des naturalisations au niveau du canton peuvent consulter en ligne les données relatives à des jugements et à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement d’une procédure de naturalisation (art. 367, al. 3, CP).[^art_21-4]
+
 [^art_21-1]: RS 120 
 [^art_21-2]: RS 142.20 
 [^art_21-3]: RS 101 
+[^art_21-4]: Introduit par le ch. I de l’O du 14 déc. 2007, en vigueur depuis le 15 fév. 2008 (RO 2008 51). 
 
 ### Art. 22 Extraits établis à la demande écrite destinés aux autorités suisses <a id="art-22"></a>
 
@@ -329,8 +332,7 @@ de la Confédération et des cantons qui rendent des décisions pénales en vue 
 | g. | les autorités fédérales ou cantonales |
 | compétentes pour exercer le droit | en vue de la conduite de procédures de |
 | de grâce: | grâce; |
-| h. | les autorités cantonales compétentes  en vue de la conduite de procédures de |
-| en matière de naturalisation: | naturalisation; |
+| h. | ...[^art_22-2] |
 | i. | le service de la Confédération | en vue de l’appréciation du risque |
 | compétent pour la protection | émanant de personnes susceptibles de |
 | des personnes au sens de l’art. 22, | représenter un danger pour des |
@@ -341,6 +343,7 @@ l’art. 22, al. 1, LMSI.
 <sup>2</sup> Elles adressent leur demande écrite à l’OFJ ou au service de coordination du canton.
 
 [^art_22-1]: RS 120 
+[^art_22-2]: Abrogée par le ch. I de l’O du 14 déc. 2007, avec effet au 15 fév. 2008 (RO 2008 51). 
 
 ### Art. 23 Extraits destinés aux autorités étrangères <a id="art-23"></a>
 
@@ -373,11 +376,11 @@ l’art. 22, al. 1, LMSI.
 - 4. infraction et mode de commission (ch. 4.8);
 - 5. genre, durée ou montant et forme de l’exécution (sans ou avec sursis ou sursis partiel) de la peine principale (ch. 4.11);
 - 6. pour les peines pécuniaires, le nombre de jours-amendes ainsi que le montant et la monnaie du jour-amende (ch. 4.12);
-- 7. en cas de peine avec sursis partiel, la durée totale de la peine, ainsi que la durée de la partie de la peine avec sursis (ch. 4.13);
-- 8. montant de l’amende, monnaie, peine privative de liberté de substitution (ch. 4.14);
+- 7. en cas de peine avec sursis partiel, la durée totale de la peine, ainsi que la durée de la partie de la peine avec sursis (ch. 4.13); 8. montant de l’amende, monnaie, peine privative de liberté de substitution (ch. 4.14);
 - 9. durée du délai d’épreuve (ch. 4.15);
 - 10. sorte de mesure (ch. 4.16);
-- 11. en cas d’interdiction d’exercer une profession, la durée de l’interdiction et l’espèce de l’activité interdite ainsi que l’étendue de l’interdiction (interdiction d’exercer l’activité de façon indépendante ou interdiction complète) (ch. 4.17); 12. mention d’une éventuelle règle de conduite, d’une assistance de probation (ch. 4.19);
+- 11. en cas d’interdiction d’exercer une profession, la durée de l’interdiction et l’espèce de l’activité interdite ainsi que l’étendue de l’interdiction (interdiction d’exercer l’activité de façon indépendante ou interdiction complète) (ch. 4.17);
+- 12. mention d’une éventuelle règle de conduite, d’une assistance de probation (ch. 4.19);
 - 13. peines accessoires (ch. 4.20);
 - 14. date de la décision (ch. 5.2);
 - 15. autorité qui a statué (ch. 5.3);
@@ -697,12 +700,12 @@ fédéral de la police Office avec accès direct (en ligne)
 |---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup> Ordonnance VOSTRA
+la justice Office <sup>Casier</sup>
 
 | C | E | E  E | E |
 |---|---|---|---|
 
-\= Consultation personnes (n<sup>o</sup> de Numéro attribué Date, lieu, pays concernant les Anciens noms de naissance,
+\= Consultation personnes (n<sup>o</sup> de Numéro attribué Casier judiciaire Date, lieu, pays concernant les Anciens noms de naissance,
 
 | Nom du champ | aux données | de naissance |
 |---|---|---|
@@ -774,15 +777,12 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup>
+la justice Office <sup>Casier</sup> Ordonnance VOSTRA
 
 | E | E  E | E | E | E | C |
 |---|---|---|---|---|---|
-| Casier judiciaire | mations supplé- |
-| Lieu d’origine, | l’identification |
-| Adresse, domi- | Titre de séjour |
 
-(ressortissants
+mations supplé- Lieu d’origine, l’identification Adresse, domi- Titre de séjour (ressortissants
 
 | sans domicile | de personnes) | Mention d’un  éventuel juge- |
 |---|---|---|
@@ -861,15 +861,12 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup> Ordonnance VOSTRA
+la justice Office <sup>Casier</sup>
 
 | C | C | C | E  E |
 |---|---|---|---|
-
-pénale en cours
-
+| Casier judiciaire | pénale en cours |
 | Mention d’une | Mention d’une | suspens auprès |
-|---|---|---|
 
 Nom, prénom de la dernière inscription et Nom du champ demande en d’un casier  judiciaire à Dates de la éventuelle éventuelle
 
@@ -946,15 +943,14 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup>
+la justice Office <sup>Casier</sup> Ordonnance VOSTRA
 
 | C | E | E | E | E |
 |---|---|---|---|---|
 | Numéro attribué | référence utilisé |
 | personnes selon | Date de l’ouver- |
-| Casier judiciaire | de la procédure |
 
-par la direction concernant les reprochées au
+de la procédure par la direction concernant les reprochées au
 
 | Nom du champ | aux données | Direction de  la procédure |
 |---|---|---|
@@ -1034,13 +1030,13 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup> Ordonnance VOSTRA
+la justice Office <sup>Casier</sup>
 
 | C | E | E | E |
 |---|---|---|---|
 | et de l’entrée en | référence utilisé |
 
-jugement (n<sup>o</sup> de
+jugement (n<sup>o</sup> de Casier judiciaire
 
 | la notification | force, autorité | qui a rendu le |
 |---|---|---|
@@ -1114,13 +1110,13 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup>
+la justice Office <sup>Casier</sup> Ordonnance VOSTRA
 
 | E | E | E | E | E | E |
 |---|---|---|---|---|---|
 | Jugement initial, | complémentaire, |
 
-Date de l’infrac- Casier judiciaire Contradictoire, jugement com-
+Date de l’infrac- Contradictoire, jugement com-
 
 | mandat pénal | partiellement | d’alcoolémie |
 |---|---|---|
@@ -1199,12 +1195,12 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup> Ordonnance VOSTRA
+la justice Office <sup>Casier</sup>
 
 | E | E | E |
 |---|---|---|
 
-peine avec sursis du jour-amende  En cas de peine
+peine avec sursis du jour-amende Casier judiciaire En cas de peine
 
 | cution (sans ou | Pour les peines | tant et monnaie |
 |---|---|---|
@@ -1289,12 +1285,12 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup>
+la justice Office <sup>Casier</sup> Ordonnance VOSTRA
 
 | E | E | Sorte de mesure E  E |
 |---|---|---|
 
-diction d’exercer Casier judiciaire l’interdiction et monnaie, peine une profession,
+diction d’exercer l’interdiction et monnaie, peine une profession,
 
 | Durée du délai | l’activité inter- | façon indépen- |
 |---|---|---|
@@ -1377,17 +1373,18 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup> Ordonnance VOSTRA
+la justice Office <sup>Casier</sup>
 
 | E | E | E | E | C | E |
 |---|---|---|---|---|---|
 | Durée (en jours) | l’entrée en force |
 | d’une assistance | notification et de |
 
-éventuelle règle système succes- Date de la déci-
+éventuelle règle
 
-| Mention d’une | décision (no de | sion, date de la |
+| Casier judiciaire | système succes- | Date de la déci- |
 |---|---|---|
+| Mention d’une | décision (no de | sion, date de la |
 
 de la détention imputée sur la Numéro de la fixation de la Nom du champ de probation de conduite, Règles de la accessoires préventive de données Peines peine peine sif) matière de compéten- Autorités tes en  <sup>grâce</sup>
 
@@ -1456,17 +1453,15 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup>
+la justice Office <sup>Casier</sup> Ordonnance VOSTRA
 
 | E | E | E | E | E | E | E |
 |---|---|---|---|---|---|---|
 
-d’une assistance éventuelle règle
+d’une assistance éventuelle règle Peine exécutée, changement ou Mesure (levée, Mention d’une
 
-| Casier judiciaire | Peine exécutée, | changement ou |
-|---|---|---|
-| Mesure (levée, | Mention d’une |
 | Durée du délai | de conduite ou | Avertissement |
+|---|---|---|
 
 Autorité qui a non exécutée Nom du champ de probation Type de la Date de la d’épreuve libération nouvelle de données prolongé décision mesure) statué matière de compéten- Autorités tes en  <sup>grâce</sup>
 
@@ -1535,12 +1530,17 @@ Autorités  <sup>de justice</sup> pénale
 |---|---|---|---|---|
 | fédéral de | judiciaire |
 
-la justice Office <sup>Casier</sup> Ordonnance VOSTRA
+la justice Office <sup>Casier</sup>
 
 | Reste de la peine E  E | E | E | E | E |
 |---|---|---|---|---|
 
-pas de réintégra- Sursis révoqué, peine prononcé Mention d’une ultérieurement Réintégration, Sursis à l’exé- les personnes Nom du champ non révoqué cution de la Motif de la concernant selon ch. 1 éventuelle détention
+pas de réintégra-
+
+| Casier judiciaire | Sursis révoqué, | peine prononcé |
+|---|---|---|
+
+Mention d’une ultérieurement Réintégration, Sursis à l’exé- les personnes Nom du champ non révoqué cution de la Motif de la concernant selon ch. 1 éventuelle détention
 
 | de données | Grâce et | demande |
 |---|---|---|
@@ -1589,406 +1589,319 @@ fédéral de la police Office avec accès direct (en ligne)
 
 Autorités  <sup>de justice</sup> pénale E E
 
-fédéral de <sup>judiciaire</sup> la justice Office <sup>Casier</sup> E E
+fédéral de <sup>judiciaire</sup> la justice Office <sup>Casier</sup> Ordonnance VOSTRA E E
 
-requérante, date Casier judiciaire de la demande Nom du champ étrangère de données sollicitée Autorité Autorité Annexe 3
+requérante, date de la demande Nom du champ étrangère de données sollicitée Autorité Autorité Annexe 3<sup>26</sup>
 
-| – – | – – | – |
-|---|---|---|
+- – – –
 
 compétentes en matière Autorités de grâce
 
 ### Autorisations de traitement des données dans le casier judiciaire accordées aux autorités cantonales
 
-| C | C | C  C | C |
+| C | C | C  C |
+|---|---|---|
+
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
+
+| C | C | C  C |
+|---|---|---|
+| compétentes | d’assistance |
+
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
+
+| C | C | C  C |
+|---|---|---|
+
+par la voie écrite Autorités  <sup>de tutelle</sup> Nouvelle teneur selon le ch. II de l’O du 14 déc. 2007, en vigueur depuis le 15 fév. 2008 (RO 2008 51).
+
+| C | C | C  C |
+|---|---|---|
+
+circulation cantonal routière Office de la
+
+| C | C | C  C |
+|---|---|---|
+
+chargées des naturalisa- <sup>niveau du</sup> Autorités tions au canton
+
+| = Enregistrement (enregistrement initial ou mutation) y compris consultation | C | C | C  C |
 |---|---|---|---|
 
-cantonales de natura- Autorités lisation
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
 
-| C | C | C  C | C |
-|---|---|---|---|
-| compétentes en | les contrôles de sécurité relatifs |
+| C | C | C  C |
+|---|---|---|
 
-aux personnes LMSI<sup>24</sup><sup>pour</sup> vertu de la Autorités
+cantonale de l’exécution des peines Autorité C C C C
 
-| C | C | C  C | C |
-|---|---|---|---|
+avec accès direct (en ligne) <sup>de la justice</sup> cantonale Autorité pénale C C E E
 
-pour la privation fins d’assistance de liberté à des compétentes Autorités
+de coordina- 1. Données concernant les personnes = Notification sans consultation <sup>Service</sup> tion
 
-| C | C | C  C | C |
-|---|---|---|---|
+| C | E | E  E |
+|---|---|---|
 
-par la voie écrite Autorités de tutelle
+personnes (n<sup>o</sup> de système Nom, nom de naissance, données concernant les Nom du champ de données Numéro attribué aux = Consultation Date, lieu, pays de Casier judiciaire Anciens noms RS 120 successif) naissance prénom C N E
 
-| C | C | C  C | C |
-|---|---|---|---|
-
-la circulation cantonal de = Enregistrement (enregistrement initial ou mutation) y compris consultation routière Office
-
-| C | C | C  C | C |
-|---|---|---|---|
-
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
-
-| C | C | C  C | C |
-|---|---|---|---|
-
-cantonale de l’exécution des peines Autorité
-
-| C | C | C  C | C |
-|---|---|---|---|
-
-de la justice avec accès direct (en ligne) cantonale Autorité pénale 1. Données concernant les personnes
-
-| C | E | C  E | E |
-|---|---|---|---|
-
-\= Notification sans consultation coordination Service de
-
-| C | E | E  E | E |
-|---|---|---|---|
-
-Ordonnance VOSTRA Numéro attribué aux données concernant = Consultation naissance, prénom Date, lieu, pays (n<sup>o</sup> de système Anciens noms Nom, nom de les personnes de naissance Nom du champ RS 120 successif) de données Sexe C N E
-
-| – – | – – | – | – – | – |
+| – – | – – | – – | – – | – – |
 |---|---|---|---|---|
 
 compétentes en matière Autorités de grâce
 
-| C | C  C | C | C | C | C | – |
-|---|---|---|---|---|---|---|
+| C  C  C  C  C | C | C | C | – C |
+|---|---|---|---|---|
 
-cantonales de natura- Autorités lisation
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
 
-| C | C  C | C | C | C | C | – |
-|---|---|---|---|---|---|---|
+| C  C  C  C  C | C | C | C | C | C |
+|---|---|---|---|---|---|
+| compétentes | d’assistance |
 
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
 
-| C | C  C | C | C | C | C | C |
-|---|---|---|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
-
-| C | C  C | C | C | C | C | – |
-|---|---|---|---|---|---|---|
+| C  C  C  C  C | C | C | C | – C |
+|---|---|---|---|---|
 
 par la voie écrite Autorités  <sup>de tutelle</sup>
 
-| C | C  C | C | C | C | C | – |
-|---|---|---|---|---|---|---|
+| C  C  C  C  C | C | C | C | – C |
+|---|---|---|---|---|
 
-la circulation cantonal de routière Office
+circulation cantonal routière Office de la
 
-| C | C  C | C | C | – C | – |
+| C  C  C  C  C | C | – C | – – |
+|---|---|---|---|
+
+chargées des naturalisa- <sup>niveau du</sup> Autorités tions au canton
+
+| C  C  C  C  C | C | C | C | C | C |
 |---|---|---|---|---|---|
 
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
 
-| C | C  C | C | C | C | C | – |
-|---|---|---|---|---|---|---|
+| C  C  C  C  C | C | C | C | – C |
+|---|---|---|---|---|
 
 cantonale de l’exécution des peines Autorité
 
-| C | C  C | C | C | C | C | C |
-|---|---|---|---|---|---|---|
+| C | C  C | C | C |
+|---|---|---|---|
+| C | C | C | C | C |
+| avec accès direct (en ligne) | de la justice |
 
-de la justice avec accès direct (en ligne) cantonale Autorité pénale
+cantonale Autorité pénale
 
-| E | E  E | E | C | E | C | C |
-|---|---|---|---|---|---|---|
+| C | C | C | C |
+|---|---|---|---|
+| E  E  E  E  E | E |
 
-coordination Service de
+de coordina- Service tion
 
-| C | C | C |
-|---|---|---|
-| E | E  E | E | E |
+| E  E  E  E  E | C | E | C | C | C |
+|---|---|---|---|---|---|
 
-éventuelle procédure Note à usage interne Etat civil, conjoint éventuel jugement Adresse, domicile l’identification de supplémentaires Casier judiciaire pénale en cours Lieu d’origine, Mention d’une Titre de séjour  (ressortissants
+Adresse, domicile inconnu, Lieu d’origine, nationalité procédure pénale en cours Mention d’une éventuelle Mention d’une éventuelle (informations supplémen- taires destinées à l’identi- Titre de séjour (ressortis- Mention d’un éventuel Nom du champ de données fication de personnes) Ordonnance VOSTRA judiciaire à l’étranger Note à usage interne demande en suspens Etat civil, conjoint sans domicile fixe auprès d’un casier sants étrangers) jugement Parents Sexe
 
-| inconnu, sans | (informations | Mention d’un |
-|---|---|---|
-
-domicile fixe Nom du champ ou conjointe destinées à personnes) nationalité étrangers) de données Parents
-
-| – – | – – | – – | – |
+| – – | – – | – – | – – |
 |---|---|---|---|
 
 compétentes en matière Autorités de grâce
 
-| C | C | C  C | – – | – |
+| C | C  C | – – | – – | – |
 |---|---|---|---|---|
 
-cantonales de natura- Autorités lisation
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
 
-| C | C | C  C | – – | – |
-|---|---|---|---|---|
+| C | C  C | C | C | C | C | C |
+|---|---|---|---|---|---|---|
+| compétentes | d’assistance |
 
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
 
-| C | C | C  C | C | C | C |
-|---|---|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
-
-| C | C | C  C | – – | – |
+| C | C  C | – – | – – | – |
 |---|---|---|---|---|
 
 par la voie écrite Autorités  <sup>de tutelle</sup>
 
-| C | C | C  C | – – | – |
+| C | C  C | – – | – – | – |
 |---|---|---|---|---|
 
-la circulation cantonal de routière Office
+circulation cantonal routière Office de la
 
-| – C | C  C | – – | – |
-|---|---|---|---|
-
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
-
-| C | C | C  C | – – | – |
+| C | C  C | – – | – – | – |
 |---|---|---|---|---|
 
-cantonale de 3. Données concernant les procédures pénales en cours l’exécution des peines Autorité
+chargées des naturalisa- <sup>niveau du</sup> Autorités tions au canton
+
+| C | C  C | C | C | C | C | C |
+|---|---|---|---|---|---|---|
+
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+
+| C | C  C | – – | – – | – |
+|---|---|---|---|---|
+
+cantonale de l’exécution des peines Autorité 3. Données concernant les procédures pénales en cours
 
 | C | C | C | C | C |
 |---|---|---|---|---|
+| C | E  E |
+| avec accès direct (en ligne) | de la justice |
 
-E  E
+cantonale Autorité pénale 2. Données concernant les fausses identités C C
 
-de la justice 2. Données concernant les fausses identités avec accès direct (en ligne) cantonale Autorité pénale
+| E  E | E | E | E | E |
+|---|---|---|---|---|
 
-| C | C | E  E | C | E | E |
-|---|---|---|---|---|---|
+de coordina- Service tion
 
-coordination Service de
+| C | E  E | C | E | E | E | E |
+|---|---|---|---|---|---|---|
 
-| C | C | C |
+Numéro de référence utilisé Direction de la procédure personnes selon ch. 1.1 données concernant les Infractions reprochées Nom du champ de données procédure compétente
+
+| Dates de la première | Numéro attribué aux | par la direction de la |
 |---|---|---|
-| E  E | E | E |
+| inscription et de la | Date de l’ouverture |
 
-Ordonnance VOSTRA d’un casier judiciaire Numéro attribué aux Dates de la première
+Date de naissance dernière mutation Casier judiciaire de la procédure Nom, prénom compétente au prévenu
 
-| éventuelle demande | données concernant | Date de l’ouverture |
-|---|---|---|
-
-les personnes selon inscription et de la en suspens auprès Date de naissance dernière mutation de la procédure Mention d’une Nom, prénom Nom du champ Direction de  la procédure à l’étranger compétente de données ch. 1.1
-
-| – – | – – | – – |
-|---|---|---|
+| – – | – – | – – | – – |
+|---|---|---|---|
 
 compétentes en matière Autorités de grâce
 
-| C | C | C | C |
-|---|---|---|---|
+| C | C | C | C | C | C | C | C |
+|---|---|---|---|---|---|---|---|
 
-- –
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
 
-cantonales de natura- Autorités lisation
+| C | C | C | C | C | C | C | C |
+|---|---|---|---|---|---|---|---|
+| compétentes | d’assistance |
 
-| C | C | C | C |
-|---|---|---|---|
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
 
-- –
-
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
-
-| C | C | C | C | C | C |
-|---|---|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
-
-| C | C | C | C |
-|---|---|---|---|
-
-- –
+| C | C | C | C | C | C | C | C |
+|---|---|---|---|---|---|---|---|
 
 par la voie écrite Autorités  <sup>de tutelle</sup>
 
-| C | C | C | C |
-|---|---|---|---|
+| C | C | C | C | C | C | C | C |
+|---|---|---|---|---|---|---|---|
 
-- –
+circulation cantonal routière Office de la
 
-la circulation cantonal de routière Office
+| C | C | C | C | C | C | C | C |
+|---|---|---|---|---|---|---|---|
 
-| C | C | C | C |
-|---|---|---|---|
+chargées des naturalisa- <sup>niveau du</sup> Autorités tions au canton
 
-- –
+| C | C | C | C | C | C | C | C |
+|---|---|---|---|---|---|---|---|
 
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
 
-| C | C | C | C |
-|---|---|---|---|
-
-- –
+| C | C | C | C | C | C | C | C |
+|---|---|---|---|---|---|---|---|
 
 cantonale de l’exécution des peines Autorité
 
 | C | C | C | C | C | C |
 |---|---|---|---|---|---|
+| C | C |
+| avec accès direct (en ligne) | de la justice |
 
-de la justice avec accès direct (en ligne) cantonale Autorité pénale 4. Données concernant les jugements
+cantonale Autorité pénale C C
 
-| E | E | C | E | E | E |
+| E | E | E | E | E | E |
 |---|---|---|---|---|---|
 
-coordination Service de C
+- 4. Données concernant les jugements
 
-| E | E | E | E | E |
-|---|---|---|---|---|
-| Numéro de référence | Numéro de référence |
+de coordina- Service tion
 
-ment (n<sup>o</sup> de système
+| C | E | E | E | C | E | E | E |
+|---|---|---|---|---|---|---|---|
 
-| tion de la procédure | force, autorité qui a | utilisé par l’autorité |
-|---|---|---|
-| de l’instance précé- | qui a rendu le juge- |
-| utilisé par la direc- | Date du jugement,  date de la notifica- |
-| tion et l’entrée en | Date du jugement |
-| Infractions repro- chées au prévenu | Numéro du juge- |
+la notification et l’entrée en complémentaire, jugement Contradictoire, par défaut, Jugement initial, jugement Date du jugement, date de force, autorité qui a statué partiellement complémen- (n<sup>o</sup> de système successif) utilisé par l’autorité qui taire, peine d’ensemble Nom du champ de données (jugements militaires) Ordonnance VOSTRA l’instance précédente, Numéro du jugement Numéro de référence Date du jugement de Canton d’exécution a rendu le jugement instance précédente Infraction et mode de commission mandat pénal
 
-Casier judiciaire dente, instance Nom du champ compétente précédente successif) de données statue ment
-
-| – – | – | – – | – – |
+| – – | – – | – – | – – |
 |---|---|---|---|
 
 compétentes en matière Autorités de grâce
 
-| C | C | C | C | C  C | C |
+| C  C | C | C | C | C | C  C |
 |---|---|---|---|---|---|
 
-cantonales de natura- Autorités lisation
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
 
-| C | C | C | C | C  C | C |
+| C  C | C | C | C | C | C  C |
 |---|---|---|---|---|---|
+| compétentes | d’assistance |
 
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
 
-| C | C | C | C | C  C | C |
-|---|---|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
-
-| C | C | C | C | C  C | C |
+| C  C | C | C | C | C | C  C |
 |---|---|---|---|---|---|
 
 par la voie écrite Autorités  <sup>de tutelle</sup>
 
-| C | C | C | C | C  C | C |
+| C  C | C | C | C | C | C  C |
 |---|---|---|---|---|---|
 
-la circulation cantonal de routière Office
+circulation cantonal routière Office de la
 
-| C | C | C | C | C  C | C |
+| C  C | C | C | C | C | C  C |
 |---|---|---|---|---|---|
 
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+chargées des naturalisa- <sup>niveau du</sup> Autorités tions au canton
 
-| C | C | C | C | C  C | C |
+| C  C | C | C | C | C | C  C |
+|---|---|---|---|---|---|
+
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+
+| C  C | C | C | C | C | C  C |
 |---|---|---|---|---|---|
 
 cantonale de l’exécution des peines Autorité
 
-| C | C | C | C | C  C | C |
+| C  C | C | C | C | C | C  C |
+|---|---|---|---|---|---|
+| avec accès direct (en ligne) | de la justice |
+
+cantonale Autorité pénale
+
+| E  E | E | E | E | E | E  E |
 |---|---|---|---|---|---|
 
-de la justice avec accès direct (en ligne) cantonale Autorité pénale
+de coordina- Service tion
 
-| C | E | E | E | E  E | E |
+| E  E | E | E | E | E | E  E |
 |---|---|---|---|---|---|
 
-coordination Service de
+Pour les peines pécuniaires, Durée du délai d’épreuve
 
-| C | E | E | E | E  E | E |
-|---|---|---|---|---|---|
-
-Ordonnance VOSTRA défaut, mandat pénal avec sursis ou sursis montant et forme de  l’exécution (sans ou Canton d’exécution Date de l’infraction mentaire, jugement
-
-| Contradictoire, par | Taux d’alcoolémie | partiel) de la peine |
+| Genre, durée ou montant | sursis partiel) de la peine | monnaie, peine privative |
 |---|---|---|
+| montant du jour-amende | de liberté de substitution |
 
-Infraction et mode peine d’ensemble jugement complé- (date ou période) Jugement initial, complémentaire, Genre, durée ou de commission partiellement Nom du champ (jugements militaires) principale de données
-
-| – | – | – – | – |
-|---|---|---|---|
-
-compétentes en matière Autorités de grâce
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-cantonales de natura- Autorités lisation
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-par la voie écrite Autorités  <sup>de tutelle</sup>
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-la circulation cantonal de routière Office
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-cantonale de l’exécution des peines Autorité
-
-| C | C | C | C | C |
-|---|---|---|---|---|
-
-de la justice avec accès direct (en ligne) cantonale Autorité pénale
-
-| E | E | E | E | E |
-|---|---|---|---|---|
-
-coordination Service de
-
-| E | E | E | E | E |
-|---|---|---|---|---|
-
-En cas de peine avec durée de la partie de l’amende, monnaie, le montant du jour- la peine avec sursis
-
-| amendes ainsi que | peine, ainsi que la | peine privative de  liberté de substitu- |
-|---|---|---|
-| nombre des jours- | durée totale de la |
-
-Sorte de mesure Casier judiciaire sursis partiel, la Pour les peines Durée du délai pécuniaires, le amende et la Nom du champ Montant de d’épreuve de données monnaie tion – – – –
+que la durée de la partie et forme de l’exécution  (sans ou avec sursis ou totale de la peine, ainsi de la peine avec sursis Nom du champ de données Montant de l’amende, sursis partiel, la durée amendes ainsi que le En cas de peine avec le nombre des jours- Date de l’infraction Taux d’alcoolémie (date ou période) Sorte de mesure Casier judiciaire et la monnaie principale – – – –
 
 compétentes en matière Autorités de grâce
 
 | C | C | C | C  C |
 |---|---|---|---|
 
-cantonales de natura- Autorités lisation
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
 
 | C | C | C | C  C |
 |---|---|---|---|
+| compétentes | d’assistance |
 
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
-
-| C | C | C | C  C |
-|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
 
 | C | C | C | C  C |
 |---|---|---|---|
@@ -1998,158 +1911,166 @@ par la voie écrite Autorités  <sup>de tutelle</sup>
 | C | C | C | C  C |
 |---|---|---|---|
 
-la circulation cantonal de routière Office
+circulation cantonal routière Office de la
 
 | C | C | C | C  C |
 |---|---|---|---|
 
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+chargées des naturalisa- <sup>niveau du</sup> Autorités tions au canton
+
+| C | C | C | C  C |
+|---|---|---|---|
+
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
 
 | C | C | C | C  C |
 |---|---|---|---|
 
 cantonale de l’exécution des peines Autorité
 
-| C | C | C | C  C |
-|---|---|---|---|
+| C | C | C  C |
+|---|---|---|
 
-de la justice avec accès direct (en ligne) cantonale Autorité pénale
+C
+
+avec accès direct (en ligne) <sup>de la justice</sup> cantonale Autorité pénale
 
 | E | E | E | E  E |
 |---|---|---|---|
 
-coordination Service de
+de coordina- Service tion
 
 | E | E | E | E  E |
 |---|---|---|---|
 
-Ordonnance VOSTRA
+tion (interdiction d’exercer  l’activité de façon indépenque l’étendue de l’interdic- Mention d’une éventuelle d’exercer une profession, règle de conduite, d’une l’activité interdite ainsi assistance de probation Nom du champ de données la durée et l’espèce de Ordonnance VOSTRA Durée (en jours) de la
 
-| En cas d’interdiction  d’exercer une profes- | l’espèce de l’activité | dante ou interdiction | Règles de la fixation |
+| En cas d’interdiction | dante ou interdiction | détention préventive | Règles de la fixation |
 |---|---|---|---|
+| imputée à la peine | Peines accessoires |
 
-diction (interdiction l’étendue de l’inter- Durée (en jours) de  la détention prévend’exercer l’activité de conduite, d’une Peines accessoires interdite ainsi que de façon indépentive imputée à la sion, la durée et éventuelle règle Mention d’une assistance de Nom du champ de la peine complète) probation de données peine
+de la peine complète)
 
-| N | N  N  N  N | N | N | N |
-|---|---|---|---|---|
+| N | N  N  N  N | N | N | N | N  N |
+|---|---|---|---|---|---|
 
 –
 
 compétentes en matière Autorités de grâce
 
-| C | E | E  E  E  E | E | E | E |
+| C | E | E  E  E  E | E | E | E | E  E |
+|---|---|---|---|---|---|---|
+
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
+
+| C | C | C  C  C  C | C | C | C | C  C |
+|---|---|---|---|---|---|---|
+| compétentes | d’assistance |
+
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
+
+| C | C | C  C  C  C | C | C | C | C  C |
+|---|---|---|---|---|---|---|
+
+par la voie écrite Autorités  <sup>de tutelle</sup>
+
+| C | C | C  C  C  C | C | C | C | C  C |
+|---|---|---|---|---|---|---|
+
+circulation cantonal routière Office de la
+
+| C | C | C  C  C  C | C | C | C | C  C |
+|---|---|---|---|---|---|---|
+
+chargées des naturalisa- <sup>niveau du</sup> Autorités tions au canton
+
+| C | C | C  C  C  C | C | C | C | C  C |
+|---|---|---|---|---|---|---|
+
+- 5. Données concernant les décisions ultérieures et les décisions d’exécution
+
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+
+| C | C | C  C  C  C | C | C | C | C  C |
+|---|---|---|---|---|---|---|
+
+cantonale de l’exécution des peines Autorité
+
+| C | E | E  E  E  E | E | E | E | E  E |
+|---|---|---|---|---|---|---|
+| avec accès direct (en ligne) | de la justice |
+
+cantonale Autorité pénale
+
+| C | E | E  E  E  E | E | E | E | E  E |
+|---|---|---|---|---|---|---|
+
+de coordina- Service tion
+
+| C | E | E  E  E  E | E | E | E | E  E |
+|---|---|---|---|---|---|---|
+
+Mesure (levée, changement règle de conduite ou d’une Mention d’une éventuelle (n<sup>o</sup> de système successif) Durée du délai d’épreuve Date de la décision, date Numéro de la décision assistance de probation Nom du champ de données et de l’entrée en force ou nouvelle mesure) Autorité qui a statué Type de la décision  Date de la décision de la notification
+
+| Casier judiciaire | Peine exécutée, | Sursis révoqué, |
+|---|---|---|
+
+Avertissement non exécutée non révoqué prolongé
+
+| N | N  N | N |
+|---|---|---|
+| – – | – – | – |
+
+compétentes en matière Autorités de grâce
+
+| E | E  E | E | – – | – – | – |
 |---|---|---|---|---|---|
 
-cantonales de natura- Autorités lisation
+en vertu de la LMSI<sup>27</sup><sup>pour</sup> <sup>les contrôles</sup> compétentes relatifs aux de sécurité personnes Autorités
 
-| C | C | C  C  C  C | C | C | C |
+| C | C  C | C | – – | – – | – |
 |---|---|---|---|---|---|
+| compétentes | d’assistance |
 
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
+de liberté  <sup>à des fins</sup> Autorités <sup>privation</sup> pour la
 
-| C | C | C  C  C  C | C | C | C |
-|---|---|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
-
-| C | C | C  C  C  C | C | C | C |
+| C | C  C | C | – – | – – | – |
 |---|---|---|---|---|---|
 
 par la voie écrite Autorités  <sup>de tutelle</sup>
 
-| C | C | C  C  C  C | C | C | C |
+| C | C  C | C | – – | – – | – |
 |---|---|---|---|---|---|
 
-la circulation cantonal de routière 5. Données concernant les décisions ultérieures et les décisions d’exécution Office
+circulation cantonal routière Office de la
 
-| C | C | C  C  C  C | C | C | C |
+| C | C  C | C | – – | – – | – |
 |---|---|---|---|---|---|
 
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
+chargées des 6. Données concernant les demandes adressées à des casiers judiciaires à l’étranger naturalisa- <sup>niveau du</sup> Autorités tions au canton
 
-| C | C | C  C  C  C | C | C | C |
+| C | C  C | C | – – | – – | – |
 |---|---|---|---|---|---|
 
-cantonale de l’exécution des peines Autorité
+relatives aux chargées des cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
 
-| C | E | E  E  E  E | E | E | E |
+| C | C  C | C | E | E  E | E | E |
+|---|---|---|---|---|---|---|
+
+cantonale de l’exécution des peines Autorité C
+
+| E | E  C | E | E  E | E | E |
+|---|---|---|---|---|---|
+| avec accès direct (en ligne) | de la justice |
+
+cantonale Autorité pénale C
+
+| E | E  E | E | E  E | E | E |
 |---|---|---|---|---|---|
 
-de la justice avec accès direct (en ligne) cantonale Autorité pénale
+de coordina- Service tion
 
-| C | E | E  E  E  E | E | E | E |
-|---|---|---|---|---|---|
+| E | E  E | E | E | E  E | E | E |
+|---|---|---|---|---|---|---|
 
-coordination Service de
-
-| C | E | Autorité qui a statué E  E  E  E | E | E | E |
-|---|---|---|---|---|---|
-
-tion et de l’entrée en Peine exécutée, non
-
-| sion (no de système | Date de la décision, | Type de la décision | d’épreuve prolongé |
-|---|---|---|---|
-| Date de la décision | éventuelle règle de |
-
-Numéro de la décidate de la notifica- conduite ou d’une nouvelle mesure) Casier judiciaire changement ou
-
-| Mesure (levée, | Durée du délai | Mention d’une |
-|---|---|---|
-
-assistance de Nom du champ successif) probation de données exécutée force N  N N
-
-| – – | – – | – |
-|---|---|---|
-
-compétentes en matière Autorités de grâce
-
-| E  E | E | – – | – – | – |
-|---|---|---|---|---|
-
-cantonales de natura- Autorités lisation
-
-| C  C | C | – – | – – | – |
-|---|---|---|---|---|
-
-vertu de la LMSI compétentes en  <sup>pour les contrô-</sup> les de sécurité relatifs aux personnes Autorités
-
-| C  C | C | – – | – – | – |
-|---|---|---|---|---|
-
-pour la privation fins d’assistance de liberté à des compétentes Autorités
-
-| C  C | C | – – | – – | – |
-|---|---|---|---|---|
-
-par la voie écrite Autorités  <sup>de tutelle</sup> 6. Données concernant les demandes adressées à des casiers judiciaires à l’étranger
-
-| C  C | C | – – | – – | – |
-|---|---|---|---|---|
-
-la circulation cantonal de routière Office
-
-| C  C | C | – – | – – | – |
-|---|---|---|---|---|
-
-chargées des  <sup>relatives aux</sup> cantonales Autorités <sup>questions</sup> <sup>étrangers</sup>
-
-| C  C | C | E | E  E | E | E |
-|---|---|---|---|---|---|
-
-cantonale de l’exécution des peines Autorité
-
-| C | C | E |
-|---|---|---|
-| E | E | E | E | E |
-
-de la justice avec accès direct (en ligne) cantonale Autorité pénale
-
-| E  E | C | E | E  E | E | E |
-|---|---|---|---|---|---|
-
-coordination Service de
-
-| E  E | E | E | Motif de la demande E  E | E | E |
-|---|---|---|---|---|---|
-
-Ordonnance VOSTRA de la peine prononcé Données concernant éventuelle détention  Autorité requérante, Sursis révoqué, non Sursis à l’exécution les personnes selon date de la demande Réintégration, pas Autorité étrangère Grâce et amnistie Reste de la peine de réintégration Mention d’une Avertissement ultérieurement Nom du champ de données sollicitée révoqué ch. 1 Casier judiciaire
+Mention d’une éventuelle Données concernant les Nom du champ de données Ordonnance VOSTRA personnes selon ch. 1 de la peine prononcé Motif de la demande Autorité requérante, pas de réintégration Sursis à l’exécution date de la demande Autorité étrangère Grâce et amnistie Reste de la peine Réintégration, ultérieurement détention sollicitée Casier judiciaire
