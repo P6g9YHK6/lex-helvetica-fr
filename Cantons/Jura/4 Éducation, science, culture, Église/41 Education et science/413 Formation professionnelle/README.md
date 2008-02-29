@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -18,9 +18,7 @@
 | [413.213.1](413.213.1%20Ordonnance%20portant%20reconnaissance%20du%20Centre%20de%20formation%20du%20Foyer%20jurassien%20%C3%A0%20Del%C3%A9mont%20en%20tant%E2%80%A6.md) | Ordonnance portant reconnaissance du Centre de formation du Foyer jurassien à Delémont en tant qu’atelier de préapprentissage |  | 1993-08-01 | 1993-08-01 |
 | [413.241](413.241%20D%C3%A9cret%20fixant%20le%20mandat%20et%20les%20comp%C3%A9tences%20de%20la%20commission%20cantonale%20d%E2%80%99apprentissage%E2%80%A6.md) | Décret fixant le mandat et les compétences de la commission cantonale d’apprentissage et des surveillants |  | 1993-08-01 | 1993-08-01 |
 | [413.241.1](413.241.1%20Ordonnance%20sur%20les%20surveillants%20et%20l%E2%80%99indemnisation%20de%20la%20commission%20cantonale%20d%E2%80%99apprentissage%E2%80%A6.md) | Ordonnance sur les surveillants et l’indemnisation de la commission cantonale d’apprentissage et des surveillants |  | 2005-01-01 | 2005-01-01 |
-| [413.251](413.251%20Ordonnance%20sur%20les%20commissions%20de%20surveillance%20des%20%C3%A9cole%20et%20centres%20professionnels%E2%80%A6.md) | Ordonnance sur les commissions de surveillance des école et centres professionnels et sur la commission cantonale de coordination de la formation professionnelle |  | 2001-05-01 | 2001-05-01 |
 | [413.251.1](413.251.1%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20%C3%A9coles%20et%20centres%20professionnels%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Règlement général des écoles et centres professionnels de la République et Canton du Jura |  | 1994-07-01 | 1994-07-01 |
-| [413.251.3](413.251.3%20R%C3%A8glement%20concernant%20les%20attributions%20de%20l%E2%80%99inspecteur%20des%20%C3%A9coles%20professionnelles.md) | Règlement concernant les attributions de l’inspecteur des écoles professionnelles |  | 1979-01-01 | 1979-01-01 |
 | [413.252.4](413.252.4%20Ordonnance%20concernant%20le%20r%C3%A9gime%20des%20absences%20dans%20les%20%C3%A9coles%20professionnelles%20artisanales%E2%80%A6.md) | Ordonnance concernant le régime des absences dans les écoles professionnelles artisanales et commerciales, ainsi que dans les ateliers d’apprentissage |  | 1979-01-01 | 1979-01-01 |
 | [413.254](413.254%20Ordonnance%20sur%20les%20conditions%20d%E2%80%99engagement%20et%20de%20r%C3%A9mun%C3%A9ration%20des%20ma%C3%AEtres%20aux%20%C3%A9coles%E2%80%A6.md) | Ordonnance sur les conditions d’engagement et de rémunération des maîtres aux écoles professionnelles |  | 2002-08-01 | 2002-08-01 |
 | [413.254.2](413.254.2%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20le%20statut%20du%20ma%C3%AEtre%20de%20pratique%20en%20%C3%A9cole%20de%20m%C3%A9tiers%20et%20d%E2%80%99arts%20appliqu%C3%A9s.md) | Arrêté définissant le statut du maître de pratique en école de métiers et d’arts appliqués |  | 1992-08-01 | 1992-08-01 |
