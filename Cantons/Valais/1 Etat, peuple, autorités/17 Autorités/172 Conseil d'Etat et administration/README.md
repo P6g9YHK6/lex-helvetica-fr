@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [172.2](172.2%20Loi%20fixant%20le%20statut%20des%20fonctionnaires%20et%20employ%C3%A9s%20de%20l%E2%80%99Etat%E2%80%A6%20%28loi%20sur%20le%20statut%20des%20fonctionnaires%29.md) | Loi fixant le statut des fonctionnaires et employés de l’Etat du Valais | loi sur le statut des fonctionnaires | 2005-05-01 | 2007-01-01 |
 | [172.210](172.210%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20statut%20des%20fonctionnaires.md) | Règlement d'exécution de la loi sur le statut des fonctionnaires |  | 2005-08-01 | 2007-01-01 |
 | [172.211](172.211%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20dans%20l%E2%80%99administration%20cantonale%20%28RTTr%29.md) | Règlement sur le temps de travail dans l’administration cantonale | RTTr | 2002-01-01 | 2007-01-01 |
+| [172.212](172.212%20R%C3%A8glement%20r%C3%A9gissant%20l%27organisation%20et%20la%20gestion%20de%20la%20s%C3%A9curit%C3%A9%20et%20de%20la%20protection%E2%80%A6%20%28RSS-Pers%29.md) | Règlement régissant l'organisation et la gestion de la sécurité et de la protection de la santé au travail pour le personnel de l'Etat du Valais | RSS-Pers | 2008-03-01 | 2008-03-01 |
 | [172.214](172.214%20R%C3%A8glement%20fixant%20le%20statut%20des%20auxiliaires%20et%20du%20personnel%20engag%C3%A9%20pour%20une%20dur%C3%A9e%20ind%C3%A9termin%C3%A9e.md) | Règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée |  | 2005-08-01 | 2005-08-01 |
 | [172.216](172.216%20R%C3%A8glement%20sur%20les%20apprentis%20de%20l%27Administration%20cantonale.md) | Règlement sur les apprentis de l'Administration cantonale |  | 1982-05-19 | 2007-08-01 |
 | [172.218](172.218%20R%C3%A8glement%20fixant%20le%20statut%20et%20le%20traitement%20du%20personnel%20auxiliaire%20des%20domaines%20agricoles%20pay%C3%A9%E2%80%A6%20%28RIHDA%29.md) | Règlement fixant le statut et le traitement du personnel auxiliaire des domaines agricoles payé à l'heure | RIHDA | 2007-05-01 | 2007-05-01 |
