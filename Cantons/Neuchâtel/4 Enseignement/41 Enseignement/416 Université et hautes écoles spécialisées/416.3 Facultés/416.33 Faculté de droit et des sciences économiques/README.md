@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -14,4 +14,5 @@
 | [416.331.1](416.331.1%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20des%20Bachelors%20of%20Science%20de%20la%20Facult%C3%A9%20des%20sciences%20%C3%A9conomiques.md) | Règlement d’études et d’examens des Bachelors of Science de la Faculté des sciences économiques |  | 2007-09-01 | 2007-09-01 |
 | [416.331.2](416.331.2%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20Ma%C3%AEtrise%20universitaire%E2%80%A6%20%28Master%20of%20Science%20in%20Statistics%29.md) | Règlement d'études et d'examens de la Maîtrise universitaire en statistique (Master of Science in Statistics) |  | 2007-09-01 | 2007-09-01 |
 | [416.331.3](416.331.3%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20du%20Master%20of%20Arts%20en%20journalisme%20et%20communication%20%28Master%20of%20Arts%E2%80%A6.md) | Règlement d’études et d’examens du Master of Arts en journalisme et communication (Master of Arts in Journalism and Communication) |  | 2008-01-16 | 2008-01-16 |
+| [416.331.30](416.331.30%20R%C3%A8glement%20concernant%20les%20finances%20d%27inscription%20de%20la%20Ma%C3%AEtrise%20universitaire%20en%20journalisme.md) | Règlement concernant les finances d'inscription de la Maîtrise universitaire en journalisme |  | 2008-03-03 | 2008-03-03 |
 | [416.335](416.335%20R%C3%A8glement%20de%20la%20licence%20interfacultaire%20en%20sciences%20humaines%20et%20sociales.md) | Règlement de la licence interfacultaire en sciences humaines et sociales |  | 2003-10-01 | 2003-10-01 |
