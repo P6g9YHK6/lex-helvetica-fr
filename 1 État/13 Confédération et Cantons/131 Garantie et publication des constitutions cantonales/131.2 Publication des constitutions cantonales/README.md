@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [131.218](131.218%20Constitution%20du%20canton%20de%20Zoug.md) | Constitution du canton de Zoug, du 31 janvier 1894 |  | 1894-07-28 | 2008-03-06 |
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2006-06-12 |
 | [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
+| [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2008-03-06 |
 | [131.227](131.227%20Constitution%20du%20canton%20d%27Argovie.md) | Constitution du canton d'Argovie, du 25 juin 1980 |  | 1982-01-01 | 2008-03-06 |
 | [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2002-09-23 ([fga/1989/3_873_833_773](https://fedlex.data.admin.ch/eli/fga/1989/3_873_833_773)) |
 | [131.229](131.229%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20du%20Tessin.md) | Constitution de la République et canton du Tessin, du 14 décembre 1997 |  | 1998-01-01 | 2006-06-12 |
