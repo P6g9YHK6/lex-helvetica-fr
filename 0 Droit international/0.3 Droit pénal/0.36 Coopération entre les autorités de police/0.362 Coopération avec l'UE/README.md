@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [0.362.31](0.362.31%20Accord%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20l%27Union%20europ%C3%A9enne%20et%20la%20Communaut%C3%A9%20europ%C3%A9enne%E2%80%A6%20%282004%29.md) | Accord du 26 octobre 2004 entre la Confédération suisse, l'Union européenne et la Communauté européenne sur l'association de la Confédération suisse à la mise en uvre, à l'application et au développement de l'acquis de Schengen (avec annexes et acte final) |  | 2008-03-01 | 2008-03-01 ([RO 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.362.32](0.362.32%20Accord%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20la%20R%C3%A9publique%20d%27Islande%20et%20le%20Royaume%E2%80%A6%20%28avec%20acte%20final%29.md) | Accord du 17 décembre 2004 entre la Confédération suisse, la République d'Islande et le Royaume de Norvège sur la mise en uvre, l'application et le développement de l'acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l'État responsable de l'examen d'une demande d'asile introduite en Suisse, en Islande ou en Norvège (avec acte final) |  | 2008-03-01 | 2008-03-01 ([RO 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.362.33](0.362.33%20Accord%20avec%20le%20Royaume%20du%20Danemark%20sur%20la%20mise%20en%20%C5%93uvre%2C%20l%27application%20et%20le%20d%C3%A9veloppement%E2%80%A6%20%282005%29.md) | Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en uvre, l'application et le développement des parties de l'acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne |  | 2008-03-01 | 2008-03-01 ([RO 2008 513](https://fedlex.data.admin.ch/eli/oc/2008/114)) |
+| [0.362.380.001](0.362.380.001%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 851/2005 du Conseil du 2 juin 2005 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa (Développement de l'acquis Schengen) |  | 2008-03-28 | 2008-03-28 ([RO 2008 1201](https://fedlex.data.admin.ch/eli/oc/2008/216)) |
