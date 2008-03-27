@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [0.362.33](0.362.33%20Accord%20avec%20le%20Royaume%20du%20Danemark%20sur%20la%20mise%20en%20%C5%93uvre%2C%20l%27application%20et%20le%20d%C3%A9veloppement%E2%80%A6%20%282005%29.md) | Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en uvre, l'application et le développement des parties de l'acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne |  | 2008-03-01 | 2008-03-01 ([RO 2008 513](https://fedlex.data.admin.ch/eli/oc/2008/114)) |
 | [0.362.380.001](0.362.380.001%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 851/2005 du Conseil du 2 juin 2005 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa (Développement de l'acquis Schengen) |  | 2008-03-28 | 2008-03-28 ([RO 2008 1201](https://fedlex.data.admin.ch/eli/oc/2008/216)) |
 | [0.362.380.002](0.362.380.002%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision 2006/440/CE du Conseil du 1<sup>er</sup> juin 2006 modifiant l'annexe 12 des instructions consulaires communes ainsi que l'annexe 14a du manuel commun en ce qui concerne les droits à percevoir, correspondant aux frais administratifs de traitement de la demande de visa (Développement de l'acquis Schengen) |  | 2008-03-28 | 2008-03-28 ([RO 2008 1203](https://fedlex.data.admin.ch/eli/oc/2008/217)) |
+| [0.362.380.003](0.362.380.003%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision 2006/684/CE du Conseil du 5 octobre 2006 modifiant l'annexe 2, inventaire A, des instructions consulaires communes en ce qui concerne l'obligation de visa pour les titulaires de passeports diplomatiques et de passeports de service indonésiens (Développement de l'acquis Schengen) |  | 2008-03-28 | 2008-03-28 ([RO 2008 1205](https://fedlex.data.admin.ch/eli/oc/2008/218)) |
