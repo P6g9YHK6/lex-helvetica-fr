@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [832.103](832.103%20Ordonnance%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%20de%20prestations%20%C3%A0%20pratiquer%E2%80%A6%20%28OLAF%29.md) | Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) | OLAF | 2002-07-04 | 2006-05-10 ([RO 2006 1727](https://fedlex.data.admin.ch/eli/oc/2006/270)) |
 | [832.104](832.104%20Ordonnance%20sur%20le%20calcul%20des%20co%C3%BBts%20et%20le%20classement%20des%20prestations%20par%20les%20h%C3%B4pitaux%E2%80%A6%20%28OCP%29.md) | Ordonnance sur le calcul des coûts et le classement des prestations par les hôpitaux et les établissements médico-sociaux dans l’assurance-maladie (OCP) | OCP | 2003-01-01 | 2003-01-01 ([RO 2002 2835](https://fedlex.data.admin.ch/eli/oc/2002/418)) |
 | [832.105](832.105%20Ordonnance%20sur%20la%20carte%20d%27assur%C3%A9%20pour%20l%27assurance%20obligatoire%20des%20soins%20%28OCA%29.md) | Ordonnance du 14 février 2007 sur la carte d'assuré pour l'assurance obligatoire des soins (OCA) | OCA | 2007-03-01 | 2007-12-01 ([RO 2007 5271](https://fedlex.data.admin.ch/eli/oc/2007/748)) |
+| [832.105.1](832.105.1%20Ordonnance%20du%20DFI%20concernant%20les%20exigences%20techniques%20et%20graphiques%20relatives%20%C3%A0%20la%20carte%E2%80%A6%20%28OCA-DFI%29.md) | Ordonnance du DFI du 20 mars 2008 concernant les exigences techniques et graphiques relatives à la carte d'assuré pour l'assurance obligatoire des soins (OCA-DFI) | OCA-DFI | 2008-04-01 | 2008-04-01 ([RO 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.112.1](832.112.1%20Ordonnance%20sur%20la%20compensation%20des%20risques%20dans%20l%27assurance-maladie%20%28OCoR%29.md) | Ordonnance du 12 avril 1995 sur la compensation des risques dans l'assurance-maladie (OCoR) | OCoR | 1996-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [832.112.31](832.112.31%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20dans%20l%27assurance%20obligatoire%20des%20soins%20en%20cas%20de%20maladie%E2%80%A6.md) | Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS) | OPAS | 1996-01-01 | 2008-01-01 ([RO 2007 3581](https://fedlex.data.admin.ch/eli/oc/2007/440)) |
 | [832.112.4](832.112.4%20Ordonnance%20sur%20les%20subsides%20f%C3%A9d%C3%A9raux%20destin%C3%A9s%20%C3%A0%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance%20maladie%20%28ORPM%29.md) | Ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction des primes dans l'assurance maladie (ORPM) | ORPM | 2008-01-01 | 2008-01-01 ([RO 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
