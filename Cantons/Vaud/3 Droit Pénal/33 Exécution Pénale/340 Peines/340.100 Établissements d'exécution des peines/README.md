@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,5 +14,4 @@
 | [340.11.4](340.11.4%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20dans%20la%20prison%E2%80%A6%20%28RIS-Tuill%C3%A8re%29.md) | Règlement sur le régime intérieur et le statut des personnes incarcérées dans la prison de La Tuilière | RIS-Tuillère | 1992-06-12 | 2008-03-18 |
 | [340.11.5](340.11.5%20R%C3%A8glement%20sur%20l%27organisation%20et%20le%20personnel%20de%20la%20prison%20de%20La%20Tuili%C3%A8re%20%28ROP-Tuill%C3%A8re%29.md) | Règlement sur l'organisation et le personnel de la prison de La Tuilière | ROP-Tuillère | 1992-06-12 | 1992-06-12 |
 | [340.11.7](340.11.7%20R%C3%A8glement%20sur%20l%27infirmerie%20cellulaire%20des%20prisons%20de%20la%20Chaux-de-Fonds%20%28RIC-LCF%29.md) | Règlement sur l'infirmerie cellulaire des prisons de la Chaux-de-Fonds | RIC-LCF | 1989-01-01 | 1989-01-01 |
-| [340.11.8](340.11.8%20R%C3%A8glement%20pour%20le%20Conseil%20de%20surveillance%20des%20Maisons%20d%27arr%C3%AAts%20et%20de%20d%C3%A9tention%20pr%C3%A9ventive%E2%80%A6%20%28RCs-MATO%29.md) | Règlement pour le Conseil de surveillance des Maisons d'arrêts et de détention préventive, de la prison de La Tuilière et des Etablissements de la plaine de l'Orbe | RCs-MATO | 1999-05-12 | 1999-05-12 |
 | [340.11.9.1](340.11.9.1%20R%C3%A8glement%20concernant%20la%20Fondation%20pour%20toxicomanes%20intern%C3%A9s%20et%20condamn%C3%A9s%20%28Rin-Toxic%29.md) | Règlement concernant la Fondation pour toxicomanes internés et condamnés | Rin-Toxic | 1991-10-16 | 1991-10-16 |
