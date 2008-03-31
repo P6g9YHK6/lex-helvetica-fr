@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [101.1](101.1%20Constitution%20du%20canton%20du%20Valais%20%28Cst.%20cant.%29.md) | Constitution du canton du Valais | Cst. cant. | 2006-02-01 | 2006-02-01 |
+| [101.1](101.1%20Constitution%20du%20canton%20du%20Valais%20%28Cst.%20cant.%29.md) | Constitution du canton du Valais | Cst. cant. | 2006-02-01 | 2008-04-01 |
