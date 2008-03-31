@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [710.2](710.2%20D%C3%A9cret%20fixant%20les%20id%C3%A9es%20directrices%20et%20les%20objectifs%20en%20mati%C3%A8re%20d%E2%80%99am%C3%A9nagement%20du%20territoire.md) | Décret fixant les idées directrices et les objectifs en matière d’aménagement du territoire |  | 2000-01-01 | 2000-01-01 |
 | [710.31](710.31%20Ordonnance%20portant%20adoption%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption du plan directeur cantonal |  | 2002-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [710.32](710.32%20Ordonnance%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption de modifications du plan directeur cantonal |  | 2006-07-01 | 2006-07-01 |
+| [710.33](710.33%20Ordonnance%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption de modifications du plan directeur cantonal |  | 2008-04-01 | 2008-04-01 |
