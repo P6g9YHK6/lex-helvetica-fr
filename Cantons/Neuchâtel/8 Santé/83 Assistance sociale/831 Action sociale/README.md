@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,3 +16,5 @@
 | [831.3](831.3%20Loi%20sur%20la%20lutte%20et%20la%20pr%C3%A9vention%20contre%20le%20surendettement%20%28LLPS%29.md) | Loi sur la lutte et la prévention contre le surendettement | LLPS | 1999-01-01 | 1999-01-01 |
 | [831.30](831.30%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20lutte%20et%20la%20pr%C3%A9vention%20contre%20le%20surendettement%20%28RLLPS%29.md) | Règlement d’exécution de la loi sur la lutte et la prévention contre le surendettement | RLLPS | 1999-08-11 | 2006-05-24 |
 | [831.4](831.4%20Loi%20sur%20l%27harmonisation%20et%20la%20coordination%20des%20prestations%20sociales%20%28LHaCoPS%29.md) | Loi sur l'harmonisation et la coordination des prestations sociales | LHaCoPS | 2005-05-01 | 2007-01-01 |
+| [831.40](831.40%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27harmonisation%20et%20la%20coordination%20des%20prestations%E2%80%A6%20%28RELHaCoPS%29.md) | Règlement d'exécution de la loi sur l'harmonisation et la coordination des prestations sociales | RELHaCoPS | 2008-04-02 | 2008-04-02 |
+| [831.41](831.41%20R%C3%A8glement%20relatif%20au%20revenu%20d%C3%A9terminant%20unifi%C3%A9.md) | Règlement relatif au revenu déterminant unifié |  | 2008-04-02 | 2008-04-02 |
