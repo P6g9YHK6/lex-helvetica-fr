@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,3 +16,5 @@
 | [831.3](831.3%20Loi%20sur%20l%27aide%20au%20d%C3%A9sendettement%20et%20%C3%A0%20la%20pr%C3%A9vention%20de%20l%27endettement%20%28LLPS%29.md) | Loi sur l'aide au désendettement et à la prévention de l'endettement | LLPS | 1999-01-01 | 1999-01-01 |
 | [831.30](831.30%20R%C3%A8glement%20du%20fonds%20de%20d%C3%A9sendettement%20et%20de%20pr%C3%A9vention%20%C3%A0%20l%27endettement%20%28RLLPS%29.md) | Règlement du fonds de désendettement et de prévention à l'endettement | RLLPS | 1999-08-11 | 2006-05-24 |
 | [831.4](831.4%20Loi%20sur%20l%27harmonisation%20et%20la%20coordination%20des%20prestations%20sociales%20%28LHaCoPS%29.md) | Loi sur l'harmonisation et la coordination des prestations sociales | LHaCoPS | 2005-05-01 | 2007-01-01 |
+| [831.40](831.40%20R%C3%A8glement%20relatif%20%C3%A0%20l%27unit%C3%A9%20%C3%A9conomique%20de%20r%C3%A9f%C3%A9rence%20%28RELHaCoPS%29.md) | Règlement relatif à l'unité économique de référence | RELHaCoPS | 2008-04-02 | 2008-04-02 |
+| [831.41](831.41%20R%C3%A8glement%20relatif%20au%20revenu%20d%C3%A9terminant%20unifi%C3%A9.md) | Règlement relatif au revenu déterminant unifié |  | 2008-04-02 | 2008-04-02 |
