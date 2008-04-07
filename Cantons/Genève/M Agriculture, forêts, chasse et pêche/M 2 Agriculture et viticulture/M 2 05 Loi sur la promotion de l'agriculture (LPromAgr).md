@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2005-01-01"
+version_date: "2008-04-08"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -18,20 +18,20 @@ du 21 octobre 2004
 
 (Entrée en vigueur : 1er janvier 2005)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l'agriculture, du 29 avril 1998 (ci-après la loi fédérale), décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l'agriculture, du 29 avril 1998 (ci-après : la loi fédérale), décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
 ### Art. 1 But <a id="art-1"></a>
 
-1 La présente loi s'inscrit dans les principes du développement durable. Elle a pour but de promouvoir, dans le canton de Genève, une agriculture productrice, rémunératrice, concurrentielle, respectueuse de l'environnement et répondant aux normes sociales et aux besoins du marché et de la population. 2 Elle vise, en particulier, à :
+1 La présente loi s'inscrit dans les principes du développement durable. Elle a pour but de promouvoir, dans le canton de Genève, une agriculture productrice, rémunératrice, concurrentielle, respectueuse de l’environnement et répondant aux normes sociales et aux besoins du marché et de la population. 2 Elle vise, en particulier, à :
 
 - a) promouvoir une production diversifiée, saine et de qualité;
 - b) améliorer les bases de production;
-- c) améliorer les conditions d'existence de la population paysanne, ainsi que les conditions de travail des ouvriers agricoles;
-- d) assurer et soutenir la promotion et l'écoulement des produits agricoles genevois;
+- c) améliorer les conditions d’existence de la population paysanne, ainsi que les conditions de travail des ouvriers agricoles;
+- d) assurer et soutenir la promotion et l’écoulement des produits agricoles genevois;
 - e) sauvegarder la viabilité des espaces ruraux;
-- f) favoriser la préservation et l'entretien des ressources naturelles et du paysage;
+- f) favoriser la préservation et l’entretien des ressources naturelles et du paysage;
 - g) garantir une formation et une vulgarisation agricoles de qualité;
 - h) favoriser les liens entre la ville et la campagne, dans une perspective de plus grande proximité.
 
@@ -43,25 +43,25 @@ Le canton prend des mesures pour maintenir une population paysanne et une surfac
 
 ### Art. 3 Mise en œuvre <a id="art-3"></a>
 
-Sont, en particulier favorisés, dans le cadre de la réalisation des buts de la présente loi, le développement durable de l'agriculture genevoise, ainsi que l'esprit d'entreprise des agriculteurs et de leurs organisations professionnelles.
+Sont, en particulier favorisés, dans le cadre de la réalisation des buts de la présente loi, le développement durable de l’agriculture genevoise, ainsi que l’esprit d’entreprise des agriculteurs et de leurs organisations professionnelles.
 
-### Art. 4 Champ d'application <a id="art-4"></a>
+### Art. 4 Champ d’application <a id="art-4"></a>
 
-La présente loi s'applique à tous les secteurs de l'agriculture, au sens de la loi fédérale, en tant qu'ils ne sont pas régis par une législation spéciale.
+La présente loi s’applique à tous les secteurs de l’agriculture, au sens de la loi fédérale, en tant qu’ils ne sont pas régis par une législation spéciale.
 
 ### Art. 5 Autorité compétente <a id="art-5"></a>
 
-Le département en charge de l'agriculture (ci-après le département) est compétent pour l'application de la présente loi et de ses dispositions d'exécution.
+Le département chargé de l’agriculture (ci-après : département) est compétent pour l’application de la présente loi et de ses dispositions d’exécution.
 
 ## Chapitre II Production
 
 ### Art. 6 Qualité de la production <a id="art-6"></a>
 
-1 La production agricole doit se réaliser dans le respect de la santé, de l'environnement, et des espèces animales. 2 Les filières agroalimentaires fournissent les indications utiles quant au mode de production et à la traçabilité des produits.
+1 La production agricole doit se réaliser dans le respect de la santé, de l’environnement, et des espèces animales. 2 Les filières agroalimentaires fournissent les indications utiles quant au mode de production et à la traçabilité des produits.
 
 ### Art. 7 Matières premières renouvelables <a id="art-7"></a>
 
-La culture et l'utilisation locale de matières premières renouvelables issues de l'agriculture genevoise sont encouragées.
+La culture et l’utilisation locale de matières premières renouvelables issues de l’agriculture genevoise sont encouragées.
 
 ### Art. 8 Modes de production <a id="art-8"></a>
 
@@ -71,11 +71,11 @@ La culture et l'utilisation locale de matières premières renouvelables issues 
 
 ### Art. 9 Communication <a id="art-9"></a>
 
-1 Les mesures visant à favoriser les connaissances et l'éducation de la population en matière d'agriculture genevoise, ainsi que ses produits et services sont soutenues. 2 Les initiatives visant à un rapprochement entre la ville et la campagne sont encouragées.
+1 Les mesures visant à favoriser les connaissances et l’éducation de la population en matière d'agriculture genevoise, ainsi que ses produits et services sont soutenues. 2 Les initiatives visant à un rapprochement entre la ville et la campagne sont encouragées.
 
 ### Art. 10 Promotion <a id="art-10"></a>
 
-1 Le canton soutient toute initiative pertinente visant à promouvoir et faciliter la mise en valeur des produits agricoles genevois. 2 Sont en particulier favorisées les mesures promotionnelles et d'information en faveur de l'agriculture genevoise qui s'inscrivent dans une démarche collective et d'intérêt général. 3 De même, est encouragée la participation de l'agriculture genevoise à des foires et manifestations. 4 Le canton veille à ce que la consommation de produits agricoles genevois soit favorisée, notamment dans les manifestations locales.
+1 Le canton soutient toute initiative pertinente visant à promouvoir et faciliter la mise en valeur des produits agricoles genevois. 2 Sont en particulier favorisées les mesures promotionnelles et d’information en faveur de l’agriculture genevoise qui s’inscrivent dans une démarche collective et d’intérêt général. 3 De même, est encouragée la participation de l’agriculture genevoise à des foires et manifestations. 4 Le canton veille à ce que la consommation de produits agricoles genevois soit favorisée, notamment dans les manifestations locales.
 
 ### Art. 11 Observation du marché <a id="art-11"></a>
 
@@ -83,15 +83,15 @@ Le canton collabore à la mise en place d'observatoires des marchés et veille �
 
 ### Art. 12 Marques de garantie et appellations <a id="art-12"></a>
 
-Le développement de marques de garantie et d'appellations d'origine et de provenance pour les produits de l'agriculture genevoise est soutenu par le canton.
+Le développement de marques de garantie et d’appellations d’origine et de provenance pour les produits de l’agriculture genevoise est soutenu par le canton.
 
 ### Art. 13 Commercialisation <a id="art-13"></a>
 
-1 Le canton favorise le placement et l'écoulement des produits agricoles genevois, lesquels doivent être distinctement identifiés, notamment en vue de l'obtention de prix équitables. 2 La consommation de produits agricoles genevois dans la restauration est encouragée. Le canton veille, en particulier, à ce que ces derniers soient proposés prioritairement par les collectivités publiques, ainsi que lors de manifestations ayant bénéficié de subventions cantonales.
+1 Le canton favorise le placement et l’écoulement des produits agricoles genevois, lesquels doivent être distinctement identifiés, notamment en vue de l'obtention de prix équitables. 2 La consommation de produits agricoles genevois dans la restauration est encouragée. Le canton veille, en particulier, à ce que ces derniers soient proposés prioritairement par les collectivités publiques, ainsi que lors de manifestations ayant bénéficié de subventions cantonales.
 
 ### Art. 14 Projets innovateurs et prestations de services <a id="art-14"></a>
 
-1 Les projets ayant pour but la culture, la fabrication, la transformation ou la commercialisation de produits agricoles et agroalimentaires innovants, ainsi que le développement de prestations de services, contribuant à la création d'une valeur ajoutée à l'agriculture, sont encouragés. 2 En particulier, doit être favorisée l'adoption de nouveaux procédés de production, de transformation et de commercialisation.
+1 Les projets ayant pour but la culture, la fabrication, la transformation ou la commercialisation de produits agricoles et agroalimentaires innovants, ainsi que le développement de prestations de services, contribuant à la création d'une valeur ajoutée à l’agriculture, sont encouragés. 2 En particulier, doit être favorisée l’adoption de nouveaux procédés de production, de transformation et de commercialisation.
 
 ### Art. 15 Relations avec la région <a id="art-15"></a>
 
@@ -105,15 +105,15 @@ Le canton veille à favoriser les synergies entre la promotion de l'agriculture 
 
 ### Art. 17 Principe <a id="art-17"></a>
 
-Le canton favorise les améliorations structurelles et les mesures à caractère social par l'application des dispositions fédérales en la matière et l'octroi de subventions et de prêts.
+Le canton favorise les améliorations structurelles et les mesures à caractère social par l’application des dispositions fédérales en la matière et l’octroi de subventions et de prêts.
 
 ### Section 1 Amélioration des structures
 
-#### Art. 18 Crédits d'investissements fédéraux <a id="art-18"></a>
+#### Art. 18 Crédits d’investissements fédéraux <a id="art-18"></a>
 
 Le canton est autorisé à recevoir de la Confédération des fonds destinés à financer des crédits d'investissements au sens de la loi fédérale.
 
-#### Art. 19 Crédits d'investissements cantonaux <a id="art-19"></a>
+#### Art. 19 Crédits d’investissements cantonaux <a id="art-19"></a>
 
 1 Des prêts ou des subventions destinés à soutenir des investissements peuvent être accordés en vue :
 
@@ -127,13 +127,13 @@ Le canton est autorisé à recevoir de la Confédération des fonds destinés à
 
 #### Art. 20 Désendettement <a id="art-20"></a>
 
-Le canton peut accorder des prêts visant à diminuer l'endettement des exploitations agricoles. A ce titre, il est, en particulier, autorisé à recevoir la part de la Confédération en application des mesures d'accompagnement sociales prévues par la loi fédérale.
+Le canton peut accorder des prêts visant à diminuer l’endettement des exploitations agricoles. A ce titre, il est, en particulier, autorisé à recevoir la part de la Confédération en application des mesures d’accompagnement sociales prévues par la loi fédérale.
 
 #### Art. 21 Ouvriers agricoles <a id="art-21"></a>
 
 1 Une attention particulière est portée aux conditions de travail des ouvriers agricoles œuvrant sur le territoire genevois. 2 A cet effet, et dans les limites de ses compétences, le canton met tout en œuvre en vue de l'harmonisation des conditions de travail des ouvriers agricoles au niveau fédéral et de leur soumission à la législation fédérale sur le travail.
 
-## Chapitre V Préservation de l'espace rural et des ressources naturelles
+## Chapitre V Préservation de l’espace rural et des ressources naturelles
 
 ### Art. 22 Préservation de l'espace rural <a id="art-22"></a>
 
@@ -141,7 +141,7 @@ Les mesures d'aménagement du territoire touchant les terrains appropriés à un
 
 ### Art. 23 Protection des ressources naturelles et gestion du paysage <a id="art-23"></a>
 
-1 Les projets agricoles visant à préserver particulièrement les ressources naturelles sont soutenus. 2 Peuvent également être favorisées des activités agricoles contribuant au maintien ou à l'amélioration du paysage.
+1 Les projets agricoles visant à préserver particulièrement les ressources naturelles sont soutenus. 2 Peuvent également être favorisées des activités agricoles contribuant au maintien ou à l’amélioration du paysage.
 
 ### Art. 24 Protection des sols <a id="art-24"></a>
 
@@ -153,7 +153,7 @@ La conservation et l'amélioration du patrimoine génétique végétal et animal
 
 ### Art. 26 Protection des cultures <a id="art-26"></a>
 
-1 Le canton veille à la surveillance de l'état sanitaire des cultures agricoles et horticoles productrices. 2 Il peut adopter des mesures de lutte contre les maladies, ravageurs et autres organismes nuisibles. 3 Il peut déléguer certaines tâches aux communes et aux organisations professionnelles reconnues.
+1 Le canton veille à la surveillance de l’état sanitaire des cultures agricoles et horticoles productrices. 2 Il peut adopter des mesures de lutte contre les maladies, ravageurs et autres organismes nuisibles. 3 Il peut déléguer certaines tâches aux communes et aux organisations professionnelles reconnues.
 
 ### Art. 27 Dommages exceptionnels <a id="art-27"></a>
 
@@ -163,7 +163,7 @@ Le canton peut venir en aide aux exploitants victimes de dommages naturels non p
 
 ### Art. 28 Principes <a id="art-28"></a>
 
-1 La formation professionnelle et la formation continue dans tous les secteurs de l'agriculture sont encouragées, conformément aux dispositions fédérales et cantonales en la matière. 2 A cet effet, les institutions et associations professionnelles reconnues par le département en charge de l'instruction publique peuvent se voir confier des tâches liées aux deux types de formation visés à l'alinéa 1. 3 La vulgarisation agricole est favorisée, notamment dans les domaines techniques, de gestion d'entreprise et d'économie familiale. 4 Il en va de même des essais et études agricoles, notamment dans le cadre des structures publiques existantes.
+1 La formation professionnelle et la formation continue dans tous les secteurs de l’agriculture sont encouragées, conformément aux dispositions fédérales et cantonales en la matière. 2 A cet effet, les institutions et associations professionnelles reconnues par le département chargé de l'instruction publique peuvent se voir confier des tâches liées aux deux types de formation visés à l'alinéa 1. 3 La vulgarisation agricole est favorisée, notamment dans les domaines techniques, de gestion d’entreprise et d’économie familiale. 4 Il en va de même des essais et études agricoles, notamment dans le cadre des structures publiques existantes.
 
 ## Chapitre VII Mesures financières
 
@@ -176,10 +176,10 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 1 Le fonds de promotion agricole est alimenté par :
 
 - a) les contributions annuelles des exploitants;
-- b) les contributions de l'Etat inscrites aux budgets;
+- b) les contributions de l’Etat inscrites aux budgets;
 - c) les subventions éventuelles de la Confédération;
-- d) les contributions éventuelles issues d'action de partenariat avec des communes et autres collectivités publiques;
-- e) les contributions éventuelles issues d'action de partenariat avec le secteur privé;
+- d) les contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
+- e) les contributions éventuelles issues d’action de partenariat avec le secteur privé;
 - f) les dons et les legs.
 
 2 Le fonds de promotion agricole peut également être alimenté par les compensations financières visées à l'article 22 de la présente loi.
@@ -200,11 +200,11 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 ### Art. 34 Octroi des prestations <a id="art-34"></a>
 
-1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
+1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la solidarité et de l'emploi.(1)
 
 ### Art. 35 Délégation de compétences <a id="art-35"></a>
 
-Le canton peut déléguer certaines tâches d'exécution de la présente loi à des organisations professionnelles reconnues.
+Le canton peut déléguer certaines tâches d’exécution de la présente loi à des organisations professionnelles reconnues.
 
 ## Chapitre IX Mesures et sanctions
 
@@ -235,7 +235,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 Sont abrogées :
 
 - a) la loi autorisant le Conseil d'Etat à faire des avances aux caisses locales de crédit agricole (système Raiffeisen), du 22 février 1930;
-- b) la loi autorisant le Conseil d'Etat à recevoir de la Confédération des prêts, au titre de crédits d'investissements destinés à l'agriculture, du 16 juin 1972;
+- b) la loi autorisant le Conseil d’Etat à recevoir de la Confédération des prêts, au titre de crédits d’investissements destinés à l’agriculture, du 16 juin 1972;
 - c) la loi concernant la protection des cultures et des fonds ruraux, du 21 mai 1913;
 - d) la loi sur les biens et usages ruraux, du 6 octobre 1791;
 - e) la loi autorisant le Conseil d'Etat à emprunter 3 500 000 F destinés à lui permettre d'octroyer des prêts aux entreprises maraîchères et horticoles sinistrées, du 7 juin 1985;
@@ -255,4 +255,7 @@ Organismes génétiquement modifiés 1 Seuls ont droit aux prestations cantonale
 
 ### Lsur la promotion de l’agriculture
 
-Modification : néant
+Modification :
+
+| 1. n. : 34/3 | 25.01.2008 | 08.04.2008 |
+|---|---|---|
