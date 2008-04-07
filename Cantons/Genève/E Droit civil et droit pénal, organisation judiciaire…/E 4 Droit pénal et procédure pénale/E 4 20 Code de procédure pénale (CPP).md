@@ -4,7 +4,7 @@ nr: "E 4 20"
 title: "Code de procédure pénale"
 short: "CPP"
 link: "https://www.lexfind.ch/fe/de/tol/31462"
-version_date: "2007-02-13"
+version_date: "2008-04-08"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -22,15 +22,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
-### Chapitre I Objet du code et dispositions relatives à l'action publique et à l'action civile
+### Chapitre I Objet du code et dispositions relatives à l’action publique et à l’action civile
 
 #### Art. 1 Objet du code <a id="art-1"></a>
 
-Le présent code fixe la procédure à suivre pour constater les infractions, en rechercher les auteurs et prononcer, s'il y a lieu, les sanctions et les mesures prévues par la loi.
+Le présent code fixe la procédure à suivre pour constater les infractions, en rechercher les auteurs et prononcer, s’il y a lieu, les sanctions et les mesures prévues par la loi.
 
 #### Art. 2 Application aux mineurs de moins de 18 ans <a id="art-2"></a>
 
-Ses dispositions ne sont applicables aux personnes âgées de moins de 18 ans au moment de l'acte punissable que dans la mesure prévue par la loi sur les juridictions pour enfants et adolescents.
+Ses dispositions ne sont applicables aux personnes âgées de moins de 18 ans au moment de l’acte punissable que dans la mesure prévue par la loi sur les juridictions pour enfants et adolescents.
 
 #### Art. 3 Infractions relevant des tribunaux genevois <a id="art-3"></a>
 
@@ -40,47 +40,47 @@ Les autorités et les tribunaux genevois connaissent dans les limites de leur co
 - b) des infractions dont la poursuite est déléguée par les autorités fédérales aux autorités cantonales;
 - c) des infractions prévues par la législation cantonale.
 
-#### Art. 4 Exercice de l'action publique <a id="art-4"></a>
+#### Art. 4 Exercice de l’action publique <a id="art-4"></a>
 
-1 L'action publique est exercée par le procureur général. 2 Le procureur général traite des questions de compétence surgissant avec la Confédération ou avec un autre canton. Sa décision de reconnaître la compétence genevoise lie les autres juridictions du canton.(31) 3 Sont réservés les cas dans lesquels la loi confie l'exercice de l'action publique à une autorité ou à une administration publique. (9)
+1 L’action publique est exercée par le procureur général. 2 Le procureur général traite des questions de compétence surgissant avec la Confédération ou avec un autre canton. Sa décision de reconnaître la compétence genevoise lie les autres juridictions du canton.(31) 3 Sont réservés les cas dans lesquels la loi confie l’exercice de l’action publique à une autorité ou à une administration publique. (9)
 
-#### Art. 5 Présomption d'innocence <a id="art-5"></a>
+#### Art. 5 Présomption d’innocence <a id="art-5"></a>
 
-Toute personne accusée d'un acte délictueux est présumée innocente jusqu'à ce que sa culpabilité ait été légalement établie.
+Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie.
 
-#### Art. 6 Extinction de l'action <a id="art-6"></a>
+#### Art. 6 Extinction de l’action <a id="art-6"></a>
 
-L'action publique s'éteint par la mort de l'auteur de l'infraction ou par la prescription.
+L’action publique s’éteint par la mort de l’auteur de l’infraction ou par la prescription.
 
-#### Art. 7 Exercice de l'action civile <a id="art-7"></a>
+#### Art. 7 Exercice de l’action civile <a id="art-7"></a>
 
-1 L'action civile, en réparation du dommage causé par une infraction, peut être intentée en même temps et devant le même tribunal que l'action publique. 2 Elle peut l'être séparément. Dans ce cas, l'action publique, commencée avant ou pendant la poursuite de l'action civile, suspend l'instruction de cette dernière jusqu'à jugement pénal définitif, ordonnance de non-lieu ou classement.
+1 L’action civile, en réparation du dommage causé par une infraction, peut être intentée en même temps et devant le même tribunal que l’action publique. 2 Elle peut l’être séparément. Dans ce cas, l’action publique, commencée avant ou pendant la poursuite de l’action civile, suspend l’instruction de cette dernière jusqu’à jugement pénal définitif, ordonnance de non-lieu ou classement.
 
-#### Art. 8 Renonciation à l'action civile <a id="art-8"></a>
+#### Art. 8 Renonciation à l’action civile <a id="art-8"></a>
 
-La renonciation à l'action civile n'arrête pas le cours de l'action publique.
+La renonciation à l’action civile n’arrête pas le cours de l’action publique.
 
 ### Chapitre II Dénonciations et plaintes
 
 #### Art. 9 Dénonciation <a id="art-9"></a>
 
-Toute personne ayant connaissance d'une infraction peut la dénoncer en vue de l'ouverture d'une poursuite publique.
+Toute personne ayant connaissance d’une infraction peut la dénoncer en vue de l’ouverture d’une poursuite publique.
 
 #### Art. 10 Dénonciation obligatoire <a id="art-10"></a>
 
-Particuliers 1 La dénonciation est obligatoire pour toute personne qui a connaissance d'un crime contre la vie et l'intégrité corporelle, le patrimoine, la liberté, les moeurs, l'Etat et la défense nationale, ou créant un danger collectif, sauf s'il s'agit d'infractions poursuivies seulement sur plainte. 2 Les dispositions sur le secret professionnel demeurent réservées.
+Particuliers 1 La dénonciation est obligatoire pour toute personne qui a connaissance d’un crime contre la vie et l’intégrité corporelle, le patrimoine, la liberté, les moeurs, l’Etat et la défense nationale, ou créant un danger collectif, sauf s’il s’agit d’infractions poursuivies seulement sur plainte. 2 Les dispositions sur le secret professionnel demeurent réservées.
 
 #### Art. 11 Autorités <a id="art-11"></a>
 
-Toute autorité, tout fonctionnaire ou officier public acquérant, dans l'exercice de ses fonctions, connaissance d'un crime ou d'un délit devant être poursuivi d'office est tenu d'en aviser sur-le-champ le procureur général.
+Toute autorité, tout fonctionnaire ou officier public acquérant, dans l’exercice de ses fonctions, connaissance d’un crime ou d’un délit devant être poursuivi d’office est tenu d’en aviser sur-le-champ le procureur général.
 
 #### Art. 12 Qualité pour déposer plainte <a id="art-12"></a>
 
-1 Toute personne lésée par une infraction peut porter plainte. 2 Outre le lésé, le Tribunal tutélaire ou toute personne investie par elle d'une fonction tutélaire, de même que le service cantonal d'avance et de recouvrement des pensions alimentaires, ont qualité pour porter plainte en matière de violation d'une obligation d'entretien.(18)
+1 Toute personne lésée par une infraction peut porter plainte. 2 Outre le lésé, le Tribunal tutélaire ou toute personne investie par elle d’une fonction tutélaire, de même que le service cantonal d’avance et de recouvrement des pensions alimentaires, ont qualité pour porter plainte en matière de violation d’une obligation d’entretien.(18)
 
 #### Art. 13 Autorités compétentes pour recevoir les dénonciations et les plaintes <a id="art-13"></a>
 
-1 Les dénonciations et les plaintes sont adressées ou remises au procureur général, aux maires, ou à tout fonctionnaire de la police. Elles sont enregistrées. 2 Lorsque les dénonciations ou les plaintes ont été reçues par un maire ou par un fonctionnaire de la police, ceux-ci les font suivre au procureur général, après enquête s'il y a lieu. 3 Si une instruction préparatoire a déjà été ordonnée, la plainte peut être déclarée au juge d'instruction, qui en fait mention au procès-verbal.
+1 Les dénonciations et les plaintes sont adressées ou remises au procureur général, aux maires, ou à tout fonctionnaire de la police. Elles sont enregistrées. 2 Lorsque les dénonciations ou les plaintes ont été reçues par un maire ou par un fonctionnaire de la police, ceux-ci les font suivre au procureur général, après enquête s’il y a lieu. 3 Si une instruction préparatoire a déjà été ordonnée, la plainte peut être déclarée au juge d’instruction, qui en fait mention au procès-verbal.
 
 #### Art. 14 Forme <a id="art-14"></a>
 
@@ -90,11 +90,11 @@ Toute autorité, tout fonctionnaire ou officier public acquérant, dans l'exerci
 
 #### Art. 15 Personnes tenues au secret <a id="art-15"></a>
 
-Les magistrats, les fonctionnaires, les experts commis par l'autorité et les interprètes sont tenus de garder le secret sur les opérations auxquelles ils ont procédé, participé ou assisté, ou dont ils ont eu connaissance dans l'exercice de leurs fonctions ou attributions.
+Les magistrats, les fonctionnaires, les experts commis par l’autorité et les interprètes sont tenus de garder le secret sur les opérations auxquelles ils ont procédé, participé ou assisté, ou dont ils ont eu connaissance dans l’exercice de leurs fonctions ou attributions.
 
 #### Art. 16 Exceptions <a id="art-16"></a>
 
-1 Le procureur général, le chef de la police et les officiers de police peuvent, si la recherche de la vérité ou l'intérêt public l'exigent, donner à des tiers les indications qu'ils jugent utiles. 2 Au cours de l'instruction préparatoire, cette faculté n'appartient qu'au juge d'instruction.
+1 Le procureur général, le chef de la police et les officiers de police peuvent, si la recherche de la vérité ou l’intérêt public l’exigent, donner à des tiers les indications qu’ils jugent utiles. 2 Au cours de l’instruction préparatoire, cette faculté n’appartient qu’au juge d’instruction.
 
 #### Art. 17 Secret des délibérations <a id="art-17"></a>
 
@@ -102,13 +102,13 @@ Les délibérations et les votes des juridictions pénales sont secrets.
 
 ### Chapitre IV Audiences et jugements
 
-#### Art. 18 Police de l'audience <a id="art-18"></a>
+#### Art. 18 Police de l’audience <a id="art-18"></a>
 
-1 Le juge d'instruction, le président de la Chambre d'accusation et les présidents des tribunaux ont la police de l'audience qu'ils exercent conformément aux dispositions de la loi sur l'organisation judiciaire. 2 S'il y a trouble ou tumulte à l'audience, les présidents des tribunaux et le président de la Chambre d'accusation peuvent faire évacuer la salle.
+1 Le juge d’instruction, le président de la Chambre d’accusation et les présidents des tribunaux ont la police de l’audience qu’ils exercent conformément aux dispositions de la loi sur l’organisation judiciaire. 2 S’il y a trouble ou tumulte à l’audience, les présidents des tribunaux et le président de la Chambre d’accusation peuvent faire évacuer la salle.
 
 #### Art. 19 Pouvoir discrétionnaire des présidents des tribunaux <a id="art-19"></a>
 
-Les présidents des tribunaux sont investis d'un pouvoir discrétionnaire en vertu duquel ils peuvent prendre toute mesure qu'ils jugent utile à la découverte de la vérité.
+Les présidents des tribunaux sont investis d’un pouvoir discrétionnaire en vertu duquel ils peuvent prendre toute mesure qu’ils jugent utile à la découverte de la vérité.
 
 #### Art. 20(31) Expulsion de l'inculpé, de l'accusé ou du condamné <a id="art-20"></a>
 
@@ -116,15 +116,15 @@ Les présidents des tribunaux sont investis d'un pouvoir discrétionnaire en ver
 
 #### Art. 21 Publicité des audiences <a id="art-21"></a>
 
-1 Les audiences des tribunaux sont publiques; tout jugement doit être rendu en audience publique. 2 Les tribunaux et la cour, dans le cas de la compétence de la Cour d'assises et de la Cour correctionnelle avec jury, peuvent ordonner le huis clos lorsque l'intérêt d'une partie ou d'une personne en cause l'exige. Huis clos(14) 3 Lorsqu'il s'agit d'une infraction contre l'intégrité sexuelle, le huis clos est prononcé à la demande de la victime. (14) 4 Le huis clos doit être levé dès que les circonstances qui l'ont motivé ne sont plus réalisées et, en tout cas, avant le prononcé du jugement ou de l'ordonnance; demeurent réservés les articles 153A, 186A, 188, 196 et 201A.(31) 5 L'accès à la tribune publique est interdit aux mineurs de moins de 18 ans. (14)
+1 Les audiences des tribunaux sont publiques; tout jugement doit être rendu en audience publique. 2 Les tribunaux et la cour, dans le cas de la compétence de la Cour d’assises et de la Cour correctionnelle avec jury, peuvent ordonner le huis clos lorsque l’intérêt d’une partie ou d’une personne en cause l’exige. Huis clos(14) 3 Lorsqu’il s’agit d’une infraction contre l’intégrité sexuelle, le huis clos est prononcé à la demande de la victime. (14) 4 Le huis clos doit être levé dès que les circonstances qui l’ont motivé ne sont plus réalisées et, en tout cas, avant le prononcé du jugement ou de l’ordonnance; demeurent réservés les articles 153A, 186A, 188, 196 et 201A.(31) 5 L’accès à la tribune publique est interdit aux mineurs de moins de 18 ans. (14)
 
-#### Art. 21A(14) Composition de l'autorité de jugement <a id="art-21a"></a>
+#### Art. 21A(14) Composition de l’autorité de jugement <a id="art-21a"></a>
 
-La victime d'une infraction contre l'intégrité sexuelle peut exiger que le tribunal appelé à juger comprenne au moins une personne du même sexe qu'elle.
+La victime d’une infraction contre l’intégrité sexuelle peut exiger que le tribunal appelé à juger comprenne au moins une personne du même sexe qu’elle.
 
 #### Art. 22(4) Motivation et communication des décisions <a id="art-22"></a>
 
-1 Tous les jugements, toutes les ordonnances de condamnation et les ordonnances de la Chambre d'accusation sont motivés. 2 Toute décision notifiée doit mentionner le délai de recours, sa forme et l'autorité auprès de laquelle il doit être formé. 3 Une copie de tout jugement ou ordonnance dont la présente loi ne prévoit pas la notification est remise sans frais aux intéressés. 4 En cas de recours, la copie est délivrée dès qu'il en est fait la demande.
+1 Tous les jugements, toutes les ordonnances de condamnation et les ordonnances de la Chambre d’accusation sont motivés. 2 Toute décision notifiée doit mentionner le délai de recours, sa forme et l’autorité auprès de laquelle il doit être formé. 3 Une copie de tout jugement ou ordonnance dont la présente loi ne prévoit pas la notification est remise sans frais aux intéressés. 4 En cas de recours, la copie est délivrée dès qu’il en est fait la demande.
 
 ### Chapitre V Parties
 
@@ -134,15 +134,15 @@ La victime d'une infraction contre l'intégrité sexuelle peut exiger que le tri
 
 #### Art. 24 Ministère public <a id="art-24"></a>
 
-1 Le procureur général soutient l'accusation au cours de l'instruction et devant les juridictions pénales. 2 Il peut prendre en tout temps connaissance des procédures instruites par le juge d'instruction.
+1 Le procureur général soutient l’accusation au cours de l’instruction et devant les juridictions pénales. 2 Il peut prendre en tout temps connaissance des procédures instruites par le juge d’instruction.
 
 #### Art. 25 Partie civile <a id="art-25"></a>
 
-Constitution 1 Le plaignant et toute personne lésée par une infraction poursuivie d'office peuvent se constituer partie civile jusqu'à l'ouverture des débats. 2 En matière de poursuites pénales pour négation, minimisation ou justification d'un génocide selon l'article 261bis, alinéa 4, du Code pénal suisse, du 21 décembre 1937, les survivants d'un génocide et leurs proches au sens de l'article 110, chiffre 2, CPS ont qualité pour se constituer partie civile. Le même droit appartient aux associations, constituées depuis 3 ans au moins, qui ont pour but statutaire la lutte contre la discrimination raciale ou la représentation des victimes d'un génocide.(25)
+Constitution 1 Le plaignant et toute personne lésée par une infraction poursuivie d’office peuvent se constituer partie civile jusqu’à l’ouverture des débats. 2 En matière de poursuites pénales pour négation, minimisation ou justification d’un génocide selon l’article 261bis, alinéa 4, du Code pénal suisse, du 21 décembre 1937, les survivants d’un génocide et leurs proches au sens de l’article 110, chiffre 2, CPS ont qualité pour se constituer partie civile. Le même droit appartient aux associations, constituées depuis 3 ans au moins, qui ont pour but statutaire la lutte contre la discrimination raciale ou la représentation des victimes d’un génocide.(25)
 
 #### Art. 26 Election de domicile <a id="art-26"></a>
 
-1 La partie civile qui ne réside pas dans le canton doit y faire élection de domicile. 2 Si cette élection de domicile est révoquée, toutes les notifications continuent cependant à être valablement faites au domicile primitivement élu, jusqu'à nouvelle élection de domicile dans le canton.
+1 La partie civile qui ne réside pas dans le canton doit y faire élection de domicile. 2 Si cette élection de domicile est révoquée, toutes les notifications continuent cependant à être valablement faites au domicile primitivement élu, jusqu’à nouvelle élection de domicile dans le canton.
 
 #### Art. 27 Désistement <a id="art-27"></a>
 
@@ -163,75 +163,75 @@ La partie civile peut se faire assister ou représenter par un ou plusieurs avoc
 
 L'inculpé, l'accusé ou le condamné sans ressources suffisantes peut requérir l'assistance juridique auprès du président du Tribunal de première instance.
 
-### Chapitre VI Dispositions générales applicables à la procédure d'instruction et de jugement
+### Chapitre VI Dispositions générales applicables à la procédure d’instruction et de jugement
 
 #### Section 1 Mandats
 
 ##### Art. 31 Mandat de comparution <a id="art-31"></a>
 
-1 Le mandat de comparution est l'ordre écrit décerné par le magistrat compétent pour convoquer et, au besoin, faire conduire devant lui une personne qu'il doit entendre. 2 Le mandat prend fin dès que la personne convoquée a été entendue. 3 L'ordre mentionne en quelle qualité la personne est convoquée ainsi que les conséquences du défaut de comparution.
+1 Le mandat de comparution est l’ordre écrit décerné par le magistrat compétent pour convoquer et, au besoin, faire conduire devant lui une personne qu’il doit entendre. 2 Le mandat prend fin dès que la personne convoquée a été entendue. 3 L’ordre mentionne en quelle qualité la personne est convoquée ainsi que les conséquences du défaut de comparution.
 
-##### Art. 32 Mandat d'amener <a id="art-32"></a>
+##### Art. 32 Mandat d’amener <a id="art-32"></a>
 
-1 Le mandat d'amener est l'acte par lequel un magistrat ou un fonctionnaire compétent ordonne d'appréhender la personne prévenue d'un crime ou d'un délit et de la faire détenir provisoirement en vue d'un interrogatoire. 2 Toute personne arrêtée en vertu d'un mandat d'amener doit être interrogée au plus vite par l'autorité qui a décerné le mandat. 3 Au plus tard 24 heures après l'exécution du mandat, elle doit, si elle n'est pas déjà relaxée, être mise à la disposition du juge d'instruction. Celui-ci dispose de 24 heures au plus pour l'interroger et la relaxer ou décerner le mandat d'arrêt.
+1 Le mandat d’amener est l’acte par lequel un magistrat ou un fonctionnaire compétent ordonne d’appréhender la personne prévenue d’un crime ou d’un délit et de la faire détenir provisoirement en vue d’un interrogatoire. 2 Toute personne arrêtée en vertu d’un mandat d’amener doit être interrogée au plus vite par l’autorité qui a décerné le mandat. 3 Au plus tard 24 heures après l’exécution du mandat, elle doit, si elle n’est pas déjà relaxée, être mise à la disposition du juge d’instruction. Celui-ci dispose de 24 heures au plus pour l’interroger et la relaxer ou décerner le mandat d’arrêt.
 
-##### Art. 33 Mandat d'arrêt <a id="art-33"></a>
+##### Art. 33 Mandat d’arrêt <a id="art-33"></a>
 
-Définition Le mandat d'arrêt est l'acte par lequel le juge d'instruction ordonne d'arrêter et de garder en détention une personne inculpée d'un crime ou d'un délit.
+Définition Le mandat d’arrêt est l’acte par lequel le juge d’instruction ordonne d’arrêter et de garder en détention une personne inculpée d’un crime ou d’un délit.
 
 ##### Art. 34 Conditions <a id="art-34"></a>
 
-Il ne peut être décerné que s'il existe contre l'inculpé des charges suffisantes et si, en outre, l'une des conditions suivantes est remplie :
+Il ne peut être décerné que s’il existe contre l’inculpé des charges suffisantes et si, en outre, l’une des conditions suivantes est remplie :
 
-- a) la gravité de l'infraction l'exige;
-- b) les circonstances font penser qu'il y a danger de fuite, de collusion, de nouvelle infraction;
-- c) l'intérêt de l'instruction l'exige.
+- a) la gravité de l’infraction l’exige;
+- b) les circonstances font penser qu’il y a danger de fuite, de collusion, de nouvelle infraction;
+- c) l’intérêt de l’instruction l’exige.
 
 ##### Art. 35 Durée <a id="art-35"></a>
 
-1 La durée du mandat d'arrêt est de 8 jours. 2 La Chambre d'accusation peut, à la demande du juge d'instruction, ou du procureur général lorsque le dossier a déjà été communiqué au Ministère public, autoriser que la détention soit prolongée, lorsque les circonstances font apparaître cette mesure comme indispensable. L'inculpé doit être préalablement entendu. 3 Cette autorisation ne peut être donnée que pour 3 mois au maximum; elle peut être renouvelée aux mêmes conditions.
+1 La durée du mandat d’arrêt est de 8 jours. 2 La Chambre d’accusation peut, à la demande du juge d’instruction, ou du procureur général lorsque le dossier a déjà été communiqué au Ministère public, autoriser que la détention soit prolongée, lorsque les circonstances font apparaître cette mesure comme indispensable. L’inculpé doit être préalablement entendu. 3 Cette autorisation ne peut être donnée que pour 3 mois au maximum; elle peut être renouvelée aux mêmes conditions.
 
 ##### Art. 36 Forme des mandats <a id="art-36"></a>
 
-1 Les mandats désignent aussi clairement que possible la personne qu'ils visent et énoncent le fait pour lequel ils sont décernés. Ils sont datés et signés par l'autorité qui les décerne. 2 Le mandat d'arrêt doit, en outre, citer la disposition légale réprimant le fait qui le motive.
+1 Les mandats désignent aussi clairement que possible la personne qu’ils visent et énoncent le fait pour lequel ils sont décernés. Ils sont datés et signés par l’autorité qui les décerne. 2 Le mandat d’arrêt doit, en outre, citer la disposition légale réprimant le fait qui le motive.
 
 ##### Art. 37 Signification <a id="art-37"></a>
 
-1 Le mandat de comparution, d'amener ou d'arrêt est signifié par un huissier ou par un agent de la force publique qui l'exhibe à la personne visée et lui en délivre copie. 2 La date et l'heure de la signification doivent figurer sur le mandat. Si la personne visée refuse d'apposer sa signature pour en accuser réception, mention en est faite. (21) 3 Ces formalités sont obligatoires, même lorsque la personne visée est détenue. (21) 4 Toutefois, le mandat de comparution peut être signifié par le greffe. (23)
+1 Le mandat de comparution, d’amener ou d’arrêt est signifié par un huissier ou par un agent de la force publique qui l’exhibe à la personne visée et lui en délivre copie. 2 La date et l’heure de la signification doivent figurer sur le mandat. Si la personne visée refuse d’apposer sa signature pour en accuser réception, mention en est faite. (21) 3 Ces formalités sont obligatoires, même lorsque la personne visée est détenue. (21) 4 Toutefois, le mandat de comparution peut être signifié par le greffe. (23)
 
 ##### Art. 38 Arrestation <a id="art-38"></a>
 
-Toute personne appréhendée en vertu d'un mandat d'amener ou d'arrêt doit être conduite sans retard à la maison de détention préventive, sauf si, dans le cas du mandat d'amener exclusivement, le juge d'instruction décide de ne pas l'écrouer immédiatement.
+Toute personne appréhendée en vertu d’un mandat d’amener ou d’arrêt doit être conduite sans retard à la maison de détention préventive, sauf si, dans le cas du mandat d’amener exclusivement, le juge d’instruction décide de ne pas l’écrouer immédiatement.
 
-##### Art. 39 Inscription sur le registre d'écrou <a id="art-39"></a>
+##### Art. 39 Inscription sur le registre d’écrou <a id="art-39"></a>
 
-1 Tout exécuteur de mandat d'amener ou d'arrêt est tenu, avant de remettre au directeur la personne qu'il conduit, de faire inscrire sur le registre d'écrou l'ordre dont il est porteur. 2 L'acte est écrit en sa présence. Il est signé par lui et par le gardien.
+1 Tout exécuteur de mandat d’amener ou d’arrêt est tenu, avant de remettre au directeur la personne qu’il conduit, de faire inscrire sur le registre d’écrou l’ordre dont il est porteur. 2 L’acte est écrit en sa présence. Il est signé par lui et par le gardien.
 
 ##### Art. 40 Détention préventive <a id="art-40"></a>
 
-Les inculpés contre lesquels a été décerné un mandat d'amener ou d'arrêt sont détenus dans une partie de la prison distincte de celle réservée aux condamnés.
+Les inculpés contre lesquels a été décerné un mandat d’amener ou d’arrêt sont détenus dans une partie de la prison distincte de celle réservée aux condamnés.
 
-##### Art. 41 Droits de l'inculpé <a id="art-41"></a>
+##### Art. 41 Droits de l’inculpé <a id="art-41"></a>
 
-1 Au début de la première comparution devant le juge d'instruction, tout inculpé doit être expressément informé de son droit :
+1 Au début de la première comparution devant le juge d’instruction, tout inculpé doit être expressément informé de son droit :
 
-- a) de choisir son ou ses défenseurs ou de s'en faire désigner d'office, de conférer et de correspondre librement avec eux, sous réserve des dispositions relatives à la mise au secret, et de ne pas être interrogé, lors de sa première comparution, hors la présence de l'un d'eux, sauf sur son identité;
-- b) de demander le bénéfice de l'assistance juridique;(9)
-- c) de demander en tout état de cause sa mise en liberté provisoire sous condition de se représenter à tous les actes de la procédure et pour l'exécution du jugement, aussitôt qu'il en sera requis;
-- d) de recourir à la Chambre d'accusation contre toute décision du juge d'instruction dans la mesure où la loi le prévoit; (9)
-- e) de demander le huis clos à toutes les audiences de la Chambre d'accusation. (15)
+- a) de choisir son ou ses défenseurs ou de s’en faire désigner d’office, de conférer et de correspondre librement avec eux, sous réserve des dispositions relatives à la mise au secret, et de ne pas être interrogé, lors de sa première comparution, hors la présence de l’un d’eux, sauf sur son identité;
+- b) de demander le bénéfice de l’assistance juridique; (9)
+- c) de demander en tout état de cause sa mise en liberté provisoire sous condition de se représenter à tous les actes de la procédure et pour l’exécution du jugement, aussitôt qu’il en sera requis;
+- d) de recourir à la Chambre d’accusation contre toute décision du juge d’instruction dans la mesure où la loi le prévoit; (9)
+- e) de demander le huis clos à toutes les audiences de la Chambre d’accusation. (15)
 
-2 Mention est faite de cette communication au procès-verbal signé par l'inculpé. 3 Copie du texte du présent article est, en outre, remise à l'inculpé.
+2 Mention est faite de cette communication au procès-verbal signé par l’inculpé. 3 Copie du texte du présent article est, en outre, remise à l’inculpé.
 
 #### Section 2 Témoignage
 
 ##### Art. 42 Obligation de témoigner <a id="art-42"></a>
 
-Sauf les exceptions prévues par la loi, chacun est tenu de témoigner en justice lorsqu'il est régulièrement cité.
+Sauf les exceptions prévues par la loi, chacun est tenu de témoigner en justice lorsqu’il est régulièrement cité.
 
 ##### Art. 43 Partie civile <a id="art-43"></a>
 
-La partie civile ne peut être entendue qu'à titre de renseignements.
+La partie civile ne peut être entendue qu’à titre de renseignements.
 
 ##### Art. 44 Mineurs de moins de 18 ans <a id="art-44"></a>
 
@@ -250,11 +250,11 @@ La partie civile ne peut être entendue qu'à titre de renseignements.
 
 ##### Art. 46(26) Secret de fonction <a id="art-46"></a>
 
-1 La personne astreinte au secret de fonction ne peut être entendue, à quelque titre que ce soit, si elle n'est pas déliée de son secret de fonction par l'autorité supérieure compétente ou, à défaut d'autorité désignée à cette fin par la loi, par l'autorité dont elle dépend ou à laquelle elle appartient. 2 Si elle l'est, elle est tenue de déposer, à moins qu'elle ne puisse ou ne doive s'en abstenir au regard d'un autre secret protégé par la loi.
+1 La personne astreinte au secret de fonction ne peut être entendue, à quelque titre que ce soit, si elle n’est pas déliée de son secret de fonction par l’autorité supérieure compétente ou, à défaut d’autorité désignée à cette fin par la loi, par l’autorité dont elle dépend ou à laquelle elle appartient. 2 Si elle l’est, elle est tenue de déposer, à moins qu’elle ne puisse ou ne doive s’en abstenir au regard d’un autre secret protégé par la loi.
 
 ##### Art. 47 Secret professionnel <a id="art-47"></a>
 
-1 Les ecclésiastiques, avocats, défenseurs en justice, notaires, médecins, dentistes, pharmaciens, sages-femmes, et leurs auxiliaires, ainsi que les personnes dispensées de témoigner en vertu du droit fédéral, ne peuvent être entendus, à quelque titre que ce soit. 2 Toutefois, si une telle personne est déliée du secret par celui qui le lui a confié ou si l'autorité de surveillance dont elle dépend lui en a donné, sur sa demande, l'autorisation par écrit, elle peut déposer comme témoin. 3 Les personnes visées à l'alinéa 1 sont dans l'obligation de témoigner sur les faits constatés par un acte authentique auquel elles ont été parties ou auquel elles ont participé comme notaire ou témoin instrumentaire si l'exactitude de ces faits est contestée.(26)
+1 Les ecclésiastiques, avocats, défenseurs en justice, notaires, médecins, dentistes, pharmaciens, sages-femmes, et leurs auxiliaires, ainsi que les personnes dispensées de témoigner en vertu du droit fédéral, ne peuvent être entendus, à quelque titre que ce soit. 2 Toutefois, si une telle personne est déliée du secret par celui qui le lui a confié ou si l’autorité de surveillance dont elle dépend lui en a donné, sur sa demande, l’autorisation par écrit, elle peut déposer comme témoin. 3 Les personnes visées à l’alinéa 1 sont dans l’obligation de témoigner sur les faits constatés par un acte authentique auquel elles ont été parties ou auquel elles ont participé comme notaire ou témoin instrumentaire si l’exactitude de ces faits est contestée.(26)
 
 ##### Art. 47A(31) Secret rédactionnel <a id="art-47a"></a>
 
@@ -262,7 +262,7 @@ Les personnes visées à l'article 28 a du code pénal suisse, du 21 décembre 1
 
 ##### Art. 48(9) Refus de donner certains renseignements <a id="art-48"></a>
 
-1 Le témoin peut refuser de donner des renseignements qui l'exposent personnellement ou qui exposent à des poursuites pénales ou à un grave déshonneur :
+1 Le témoin peut refuser de donner des renseignements qui l’exposent personnellement ou qui exposent à des poursuites pénales ou à un grave déshonneur :
 
 - a) ses ascendants, descendants et leurs conjoints;
 - b) son conjoint;
@@ -270,13 +270,13 @@ Les personnes visées à l'article 28 a du code pénal suisse, du 21 décembre 1
 
 2 Les ex-conjoints sont assimilés aux conjoints. 3 Le témoin doit être informé de ses droits.(14)
 
-##### Art. 48A(14) Atteintes à l'intégrité corporelle, sexuelle ou psychique <a id="art-48a"></a>
+##### Art. 48A(14) Atteintes à l’intégrité corporelle, sexuelle ou psychique <a id="art-48a"></a>
 
-1 En cas d'atteinte directe à son intégrité corporelle, sexuelle ou psychique, la victime peut refuser de déposer sur des faits qui concernent sa sphère intime. 2 Elle peut toujours se faire accompagner d'une personne de confiance lorsqu'elle est interrogée en tant que témoin, personne appelée à fournir des renseignements ou dans le cadre d'une médiation pénale.(24)
+1 En cas d’atteinte directe à son intégrité corporelle, sexuelle ou psychique, la victime peut refuser de déposer sur des faits qui concernent sa sphère intime. 2 Elle peut toujours se faire accompagner d’une personne de confiance lorsqu’elle est interrogée en tant que témoin, personne appelée à fournir des renseignements ou dans le cadre d’une médiation pénale.(24)
 
 ##### Art. 48B(31) Victimes de moins de 18 ans <a id="art-48b"></a>
 
-En cas d'audition d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale, l'article 10 c de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, s'applique.
+En cas d'audition d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale, l’article 10 c de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, s'applique.
 
 ##### Art. 49 Dénonciateur et plaignant <a id="art-49"></a>
 
@@ -284,15 +284,15 @@ Lorsque le dénonciateur ou le plaignant est entendu, sa qualité doit être ind
 
 ##### Art. 50 Obligation de se présenter <a id="art-50"></a>
 
-1 Les témoins cités conformément aux dispositions de la loi ont l'obligation de se présenter, alors même qu'ils ne sont pas tenus de déposer. 2 La citation doit mentionner les conséquences légales du défaut de comparution.
+1 Les témoins cités conformément aux dispositions de la loi ont l’obligation de se présenter, alors même qu’ils ne sont pas tenus de déposer. 2 La citation doit mentionner les conséquences légales du défaut de comparution.
 
 ##### Art. 51 Audition en vertu du pouvoir discrétionnaire <a id="art-51"></a>
 
-1 Les présidents des tribunaux peuvent, en vertu de leur pouvoir discrétionnaire, faire entendre à l'audience, d'office ou sur requête, toute personne dont le témoignage leur paraît utile à la manifestation de la vérité. 2 Ils peuvent au besoin décerner contre elle un mandat de comparution.
+1 Les présidents des tribunaux peuvent, en vertu de leur pouvoir discrétionnaire, faire entendre à l’audience, d’office ou sur requête, toute personne dont le témoignage leur paraît utile à la manifestation de la vérité. 2 Ils peuvent au besoin décerner contre elle un mandat de comparution.
 
-##### Art. 52(9) Défaut de comparution ou refus d'un témoin Sanction <a id="art-52"></a>
+##### Art. 52(9) Défaut de comparution ou refus d’un témoin Sanction <a id="art-52"></a>
 
-1 Tout témoin cité qui, sans excuse légitime, ne comparaît pas, est condamné à une amende de 20 à 1 000 F. 2 La même peine est prononcée contre le témoin qui refuse de prêter serment ou de faire sa déclaration. 3 Le juge peut décerner un mandat de comparution contre tout témoin régulièrement cité qui n'a pas comparu.
+1 Tout témoin cité qui, sans excuse légitime, ne comparaît pas, est condamné à une amende de 20 à 1 000 F. 2 La même peine est prononcée contre le témoin qui refuse de prêter serment ou de faire sa déclaration. 3 Le juge peut décerner un mandat de comparution contre tout témoin régulièrement cité qui n’a pas comparu.
 
 ##### Art. 53(31) Opposition <a id="art-53"></a>
 
@@ -300,11 +300,11 @@ Le témoin condamné pour n'avoir pas comparu peut, dans les 10 jours à partir 
 
 ##### Art. 54(31) Recours <a id="art-54"></a>
 
-1 La décision condamnant le témoin qui refuse de prêter serment ou de faire sa déclaration et la décision rendue sur opposition du témoin qui n'avait pas comparu peuvent faire l'objet d'un recours devant un juge à la Cour de justice, désigné par cette juridiction. 2 Le délai de recours est de 10 jours à partir de la notification de la décision. 3 Le recours est formé par des conclusions brièvement motivées, adressées au greffe de la Cour de justice.
+1 La décision condamnant le témoin qui refuse de prêter serment ou de faire sa déclaration et la décision rendue sur opposition du témoin qui n'avait pas comparu peuvent faire l’objet d’un recours devant un juge à la Cour de justice, désigné par cette juridiction. 2 Le délai de recours est de 10 jours à partir de la notification de la décision. 3 Le recours est formé par des conclusions brièvement motivées, adressées au greffe de la Cour de justice.
 
-##### Art. 55 Renvoi de l'audience <a id="art-55"></a>
+##### Art. 55 Renvoi de l’audience <a id="art-55"></a>
 
-1 Lorsqu'un témoin dont l'audition paraît indispensable à la recherche de la vérité ne comparaît pas et ne peut être atteint, la cause est renvoyée à une audience ultérieure. 2 Si l'absence est due à sa faute, le témoin peut être condamné aux frais causés par le renvoi. La procédure de recours est réglée par l'article 54.
+1 Lorsqu’un témoin dont l’audition paraît indispensable à la recherche de la vérité ne comparaît pas et ne peut être atteint, la cause est renvoyée à une audience ultérieure. 2 Si l’absence est due à sa faute, le témoin peut être condamné aux frais causés par le renvoi. La procédure de recours est réglée par l’article 54.
 
 ##### Art. 56 Isolement des témoins <a id="art-56"></a>
 
@@ -312,11 +312,11 @@ Le juge peut prendre les dispositions nécessaires pour isoler les témoins et l
 
 ##### Art. 57 Indemnisation <a id="art-57"></a>
 
-Le juge fixe, conformément au règlement et sur la demande du témoin qui a comparu, l'indemnité due à ce dernier.
+Le juge fixe, conformément au règlement et sur la demande du témoin qui a comparu, l’indemnité due à ce dernier.
 
 ##### Art. 58 Comparution <a id="art-58"></a>
 
-1 Les témoins comparaissent individuellement. 2 Devant les tribunaux, les témoins comparaissent dans l'ordre établi par l'accusation, la partie civile, et la défense. 3 Le juge demande au témoin ses nom et prénoms, son âge, sa profession, son domicile ou sa résidence; s'il est parent ou allié, soit de l'accusé, de la partie civile, et à quel degré.
+1 Les témoins comparaissent individuellement. 2 Devant les tribunaux, les témoins comparaissent dans l’ordre établi par l’accusation, la partie civile, et la défense. 3 Le juge demande au témoin ses nom et prénoms, son âge, sa profession, son domicile ou sa résidence; s’il est parent ou allié, soit de l’accusé, de la partie civile, et à quel degré.
 
 ##### Art. 59 Serment <a id="art-59"></a>
 
@@ -324,19 +324,19 @@ Le juge fixe, conformément au règlement et sur la demande du témoin qui a com
 
 ##### Art. 60 Forme de la déposition <a id="art-60"></a>
 
-1 Le témoin dépose sans s'aider de notes écrites. 2 Il peut néanmoins être autorisé à faire usage de documents lorsque la nature ou l'intérêt de la cause l'exige.
+1 Le témoin dépose sans s’aider de notes écrites. 2 Il peut néanmoins être autorisé à faire usage de documents lorsque la nature ou l’intérêt de la cause l’exige.
 
 ##### Art. 61 Questions <a id="art-61"></a>
 
-1 Le juge pose au témoin les questions qu'il estime utiles. Le témoin s'exprime librement. 2 Les parties et leurs conseils peuvent poser au témoin toutes questions utiles à l'accusation et à la défense.
+1 Le juge pose au témoin les questions qu’il estime utiles. Le témoin s’exprime librement. 2 Les parties et leurs conseils peuvent poser au témoin toutes questions utiles à l’accusation et à la défense.
 
 ##### Art. 62 Refus du juge de laisser poser une question <a id="art-62"></a>
 
-En cas de refus du juge de laisser poser une question, les parties peuvent demander qu'il en soit fait mention au procès-verbal.
+En cas de refus du juge de laisser poser une question, les parties peuvent demander qu’il en soit fait mention au procès-verbal.
 
 ##### Art. 63 Confrontations <a id="art-63"></a>
 
-1 Le juge peut ordonner toute confrontation utile. 2 Après la déposition, il décide si le témoin peut se retirer ou s'il doit rester en vue d'une confrontation éventuelle. 3 Dans ce dernier cas, le juge peut faire isoler le témoin en attendant sa confrontation.
+1 Le juge peut ordonner toute confrontation utile. 2 Après la déposition, il décide si le témoin peut se retirer ou s’il doit rester en vue d’une confrontation éventuelle. 3 Dans ce dernier cas, le juge peut faire isoler le témoin en attendant sa confrontation.
 
 ##### Art. 63A(31) Confrontation de la victime et de la personne poursuivie <a id="art-63a"></a>
 
@@ -344,25 +344,25 @@ En cas de refus du juge de laisser poser une question, les parties peuvent deman
 
 ##### Art. 63B(31) Confrontation de la victime de moins de 18 ans et de la personne poursuivie <a id="art-63b"></a>
 
-La confrontation d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale et de la personne poursuivie est régie par l'article 10 b de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991.
+La confrontation d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale et de la personne poursuivie est régie par l’article 10 b de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991.
 
 ##### Art. 64 Faux témoignage <a id="art-64"></a>
 
-1 Lorsque la déposition d'un témoin paraît fausse, le juge peut ordonner son arrestation immédiate. Il avise aussitôt le procureur général. 2 S'il l'estime nécessaire, il peut ordonner le renvoi de la cause à une prochaine audience.
+1 Lorsque la déposition d’un témoin paraît fausse, le juge peut ordonner son arrestation immédiate. Il avise aussitôt le procureur général. 2 S’il l’estime nécessaire, il peut ordonner le renvoi de la cause à une prochaine audience.
 
 #### Section 3 Expertise
 
-##### Art. 65 Désignation d'experts <a id="art-65"></a>
+##### Art. 65 Désignation d’experts <a id="art-65"></a>
 
-1 Toutes les fois que se posent des questions de fait qui revêtent un caractère technique ou exigent des recherches particulières, le juge peut, d'office ou à la demande des parties, prendre l'avis d'experts. 2 Il commet alors un ou plusieurs experts et détermine leur mission. 3 Il communique aux parties, par écrit, les noms des experts ainsi que le contenu de leur mission.
+1 Toutes les fois que se posent des questions de fait qui revêtent un caractère technique ou exigent des recherches particulières, le juge peut, d’office ou à la demande des parties, prendre l’avis d’experts. 2 Il commet alors un ou plusieurs experts et détermine leur mission. 3 Il communique aux parties, par écrit, les noms des experts ainsi que le contenu de leur mission.
 
 ##### Art. 66 Récusation <a id="art-66"></a>
 
-1 Les experts peuvent être récusés pour les mêmes motifs que les juges. 2 Si l'expertise a été ordonnée par le juge d'instruction, celui-ci statue sur la demande de récusation. 3 Si l'expertise a été ordonnée par un tribunal, celui-ci statue sur la demande de récusation.
+1 Les experts peuvent être récusés pour les mêmes motifs que les juges. 2 Si l’expertise a été ordonnée par le juge d’instruction, celui-ci statue sur la demande de récusation. 3 Si l’expertise a été ordonnée par un tribunal, celui-ci statue sur la demande de récusation.
 
 ##### Art. 67 Avance de frais <a id="art-67"></a>
 
-1 Si l'infraction n'est poursuivie que sur plainte, le juge d'instruction, avant d'ordonner l'expertise, peut exiger du plaignant l'avance des frais présumés. 2 Dans les autres cas, la partie civile qui requiert une expertise peut être tenue de faire l'avance des frais.
+1 Si l’infraction n’est poursuivie que sur plainte, le juge d’instruction, avant d’ordonner l’expertise, peut exiger du plaignant l’avance des frais présumés. 2 Dans les autres cas, la partie civile qui requiert une expertise peut être tenue de faire l’avance des frais.
 
 ##### Art. 68 Serment <a id="art-68"></a>
 
@@ -370,27 +370,27 @@ Les experts prêtent le serment de bien et fidèlement remplir leur mission.
 
 ##### Art. 69 Exécution de la mission <a id="art-69"></a>
 
-Le juge remet aux experts les objets, pièces et documents nécessaires à l'exécution de leur mission. Il peut autoriser les experts à prendre connaissance du dossier et à poser des questions aux témoins et aux parties.
+Le juge remet aux experts les objets, pièces et documents nécessaires à l’exécution de leur mission. Il peut autoriser les experts à prendre connaissance du dossier et à poser des questions aux témoins et aux parties.
 
-##### Art. 70 Demande d'audition, dépôt de pièces <a id="art-70"></a>
+##### Art. 70 Demande d’audition, dépôt de pièces <a id="art-70"></a>
 
 1 Les parties peuvent demander à être entendues et à déposer tous objets, pièces et documents utiles. 2 Le juge statue par une décision motivée qui est communiquée immédiatement aux parties.
 
-##### Art. 70A(7) Exhumation et examen d'un cadavre <a id="art-70a"></a>
+##### Art. 70A(7) Exhumation et examen d’un cadavre <a id="art-70a"></a>
 
-Le juge peut ordonner l'exhumation et l'examen d'un cadavre et charger l'institut universitaire de médecine légale de procéder aux constatations utiles.
+Le juge peut ordonner l’exhumation et l’examen d’un cadavre et charger l’institut universitaire de médecine légale de procéder aux constatations utiles.
 
-##### Art. 71 Rapport d'expertise <a id="art-71"></a>
+##### Art. 71 Rapport d’expertise <a id="art-71"></a>
 
-1 Le rapport d'expertise énonce l'opinion motivée des experts et, s'il y a divergence, celle de chacun d'eux. Il est daté et signé par tous les experts et déposé dans le plus bref délai. 2 Les parties sont immédiatement informées par écrit du dépôt du rapport.
+1 Le rapport d’expertise énonce l’opinion motivée des experts et, s’il y a divergence, celle de chacun d’eux. Il est daté et signé par tous les experts et déposé dans le plus bref délai. 2 Les parties sont immédiatement informées par écrit du dépôt du rapport.
 
 ##### Art. 72 Rapport écrit <a id="art-72"></a>
 
-Devant le juge d'instruction 1 Si l'expertise est ordonnée par le juge d'instruction et que les experts ne peuvent donner immédiatement leur avis, le juge d'instruction ajourne la cause à une audience ultérieure. 2 A cette audience, le juge d'instruction fait confirmer le rapport par les experts. Il en donne connaissance aux parties. 3 Le rapport peut être discuté contradictoirement avec les experts par les parties.
+Devant le juge d’instruction 1 Si l’expertise est ordonnée par le juge d’instruction et que les experts ne peuvent donner immédiatement leur avis, le juge d’instruction ajourne la cause à une audience ultérieure. 2 A cette audience, le juge d’instruction fait confirmer le rapport par les experts. Il en donne connaissance aux parties. 3 Le rapport peut être discuté contradictoirement avec les experts par les parties.
 
 ##### Art. 73 Devant un tribunal <a id="art-73"></a>
 
-1 Si l'expertise est donnée par un tribunal et que les experts ne peuvent donner immédiatement leur avis, la cause est ajournée. Un délai est fixé aux experts pour déposer leur rapport. 2 Une fois le rapport déposé, le président avise par écrit les parties qu'elles peuvent en prendre connaissance. Il fixe la date de l'audience. 3 Lors de celle-ci, la procédure de jugement est reprise dès le commencement.
+1 Si l’expertise est donnée par un tribunal et que les experts ne peuvent donner immédiatement leur avis, la cause est ajournée. Un délai est fixé aux experts pour déposer leur rapport. 2 Une fois le rapport déposé, le président avise par écrit les parties qu’elles peuvent en prendre connaissance. Il fixe la date de l’audience. 3 Lors de celle-ci, la procédure de jugement est reprise dès le commencement.
 
 ##### Art. 74 Rapport oral <a id="art-74"></a>
 
@@ -398,11 +398,11 @@ Si les experts peuvent donner immédiatement leur avis, leurs déclarations sont
 
 ##### Art. 75 Audition des experts devant un tribunal <a id="art-75"></a>
 
-Sauf cas de force majeure, les experts sont entendus à l'audience pour confirmer et, s'il y a lieu, préciser leur rapport.
+Sauf cas de force majeure, les experts sont entendus à l’audience pour confirmer et, s’il y a lieu, préciser leur rapport.
 
-##### Art. 76 Complément d'expertise <a id="art-76"></a>
+##### Art. 76 Complément d’expertise <a id="art-76"></a>
 
-Le juge peut, lorsque les experts ne sont pas d'accord dans leurs constatations ou dans leurs conclusions, ou lorsque les unes ou les autres sont incomplètes, ordonner, d'office ou sur requête d'une des parties, un nouvel examen par les mêmes experts ou par d'autres.
+Le juge peut, lorsque les experts ne sont pas d’accord dans leurs constatations ou dans leurs conclusions, ou lorsque les unes ou les autres sont incomplètes, ordonner, d’office ou sur requête d’une des parties, un nouvel examen par les mêmes experts ou par d’autres.
 
 ##### Art. 77 Indemnité <a id="art-77"></a>
 
@@ -410,21 +410,21 @@ Les experts ont droit à une indemnité dont le montant est fixé par le juge qu
 
 #### Section 4 Examen mental
 
-##### Art. 78 Expertise ordonnée par le juge d'instruction <a id="art-78"></a>
+##### Art. 78 Expertise ordonnée par le juge d’instruction <a id="art-78"></a>
 
-Une expertise doit être ordonnée s'il y a doute quant à la responsabilité de l'inculpé ou si une information sur son état physique ou mental est nécessaire pour décider une mesure de sûreté.
+Une expertise doit être ordonnée s’il y a doute quant à la responsabilité de l’inculpé ou si une information sur son état physique ou mental est nécessaire pour décider une mesure de sûreté.
 
-##### Art. 79 Renvoi de la cause à l'instruction <a id="art-79"></a>
+##### Art. 79 Renvoi de la cause à l’instruction <a id="art-79"></a>
 
-Lorsque la Chambre d'accusation est appelée à statuer sur le renvoi d'un inculpé devant un tribunal de jugement et qu'elle a des doutes sur sa responsabilité, elle doit renvoyer la cause au juge d'instruction en l'invitant à procéder conformément à l'article 78.
+Lorsque la Chambre d’accusation est appelée à statuer sur le renvoi d’un inculpé devant un tribunal de jugement et qu’elle a des doutes sur sa responsabilité, elle doit renvoyer la cause au juge d’instruction en l’invitant à procéder conformément à l’article 78.
 
 ##### Art. 80 Expertise ordonnée par le président <a id="art-80"></a>
 
-1 Si, après avoir pris connaissance du dossier, le président du tribunal de jugement a des doutes sur la responsabilité de l'accusé, il ordonne une expertise et l'affaire reste en suspens jusqu'au dépôt du rapport. 2 Une fois le rapport déposé, le président avise par écrit les parties qu'elles peuvent en prendre connaissance. Il fixe la date de l'audience.
+1 Si, après avoir pris connaissance du dossier, le président du tribunal de jugement a des doutes sur la responsabilité de l’accusé, il ordonne une expertise et l’affaire reste en suspens jusqu’au dépôt du rapport. 2 Une fois le rapport déposé, le président avise par écrit les parties qu’elles peuvent en prendre connaissance. Il fixe la date de l’audience.
 
 ##### Art. 81 Expertise ordonnée par le tribunal de jugement <a id="art-81"></a>
 
-1 Si l'examen mental prévu par l'article 78 n'a pas été fait antérieurement, le procureur général, l'accusé ou son conseil peuvent en faire la demande à l'ouverture des débats. 2 Le tribunal de jugement statue sur cette demande après avoir entendu les parties et, s'il y a lieu, des témoins. 3 Toutefois, si, au cours des débats, il apparaît qu'un examen mental de l'accusé est nécessaire, le tribunal de jugement peut encore l'ordonner jusqu'à la clôture des débats.
+1 Si l’examen mental prévu par l’article 78 n’a pas été fait antérieurement, le procureur général, l’accusé ou son conseil peuvent en faire la demande à l’ouverture des débats. 2 Le tribunal de jugement statue sur cette demande après avoir entendu les parties et, s’il y a lieu, des témoins. 3 Toutefois, si, au cours des débats, il apparaît qu’un examen mental de l’accusé est nécessaire, le tribunal de jugement peut encore l’ordonner jusqu’à la clôture des débats.
 
 ##### Art. 82 Procédure <a id="art-82"></a>
 
@@ -442,7 +442,7 @@ Si l'inculpé, l'accusé ou le condamné, le plaignant, la partie civile, un exp
 
 ##### Art. 85 Choix <a id="art-85"></a>
 
-L'interprète ne peut être désigné parmi les magistrats, jurés ou greffiers siégeant, les témoins, les parties ou leurs conseils.
+L’interprète ne peut être désigné parmi les magistrats, jurés ou greffiers siégeant, les témoins, les parties ou leurs conseils.
 
 ##### Art. 86 Indemnité <a id="art-86"></a>
 
@@ -452,15 +452,15 @@ Les interprètes ont droit à une indemnité dont le montant est fixé par le ju
 
 ##### Art. 87 Suspension <a id="art-87"></a>
 
-Poursuite pénale 1 La poursuite pénale qui dépend du résultat d'une autre poursuite pénale peut être suspendue jusqu'à solution de cette dernière. Procédure civile et administrative 2 La poursuite pénale qui dépend du résultat d'une procédure civile ou administrative en cours ou à introduire peut être suspendue jusqu'à droit connu sur cette procédure. 3 La poursuite peut être reprise en tout temps et notamment lorsque cela est nécessaire pour éviter la péremption de l'action publique.
+Poursuite pénale 1 La poursuite pénale qui dépend du résultat d’une autre poursuite pénale peut être suspendue jusqu’à solution de cette dernière. Procédure civile et administrative 2 La poursuite pénale qui dépend du résultat d’une procédure civile ou administrative en cours ou à introduire peut être suspendue jusqu’à droit connu sur cette procédure. 3 La poursuite peut être reprise en tout temps et notamment lorsque cela est nécessaire pour éviter la péremption de l’action publique.
 
 ##### Art. 88 Actes nécessaires <a id="art-88"></a>
 
-La suspension de la poursuite pénale ne fait pas obstacle aux actes nécessaires de la police judiciaire ou de l'instruction préparatoire.
+La suspension de la poursuite pénale ne fait pas obstacle aux actes nécessaires de la police judiciaire ou de l’instruction préparatoire.
 
 ##### Art. 89(9) Jonction et disjonction des causes <a id="art-89"></a>
 
-1 Lorsqu'une bonne administration de la justice le commande, la jonction ou la disjonction des causes est ordonnée. 2 La jonction a pour effet de proroger la compétence en faveur de la juridiction supérieure.
+1 Lorsqu’une bonne administration de la justice le commande, la jonction ou la disjonction des causes est ordonnée. 2 La jonction a pour effet de proroger la compétence en faveur de la juridiction supérieure.
 
 ##### Art. 90(31) Compétence <a id="art-90"></a>
 
@@ -476,11 +476,11 @@ La suspension de la poursuite pénale, la jonction et la disjonction des causes 
 
 ##### Art. 91 Notifications <a id="art-91"></a>
 
-1 La date de notification des ordonnances, décisions ou jugements doit être constatée; pour les notifications effectuées par voie postale, elle s'apprécie en application des dispositions fédérales. 2 Cette date est déterminante pour la supputation des délais de recours.
+1 La date de notification des ordonnances, décisions ou jugements doit être constatée; pour les notifications effectuées par voie postale, elle s’apprécie en application des dispositions fédérales. 2 Cette date est déterminante pour la supputation des délais de recours.
 
 ##### Art. 92 Délai fixé par heures <a id="art-92"></a>
 
-Le délai fixé par heures se compte d'heure à heure. S'il échoit un samedi, un dimanche ou un jour férié, il est prolongé jusqu'à la même heure du premier jour utile.
+Le délai fixé par heures se compte d’heure à heure. S’il échoit un samedi, un dimanche ou un jour férié, il est prolongé jusqu’à la même heure du premier jour utile.
 
 ##### Art. 93 Délai fixé par jours <a id="art-93"></a>
 
@@ -488,11 +488,11 @@ Le délai fixé par jours ne comprend pas celui à partir duquel il court.
 
 ##### Art. 94 Délai fixé par mois ou années <a id="art-94"></a>
 
-Le délai fixé par mois ou années se compte de quantième à quantième. S'il n'y a pas dans le dernier mois du délai de quantième correspondant, le délai expire le dernier jour du mois.
+Le délai fixé par mois ou années se compte de quantième à quantième. S’il n’y a pas dans le dernier mois du délai de quantième correspondant, le délai expire le dernier jour du mois.
 
 ##### Art. 95 Expiration <a id="art-95"></a>
 
-1 Si le délai échoit un samedi, un dimanche ou un jour férié, il est prolongé jusqu'au premier jour utile. 2 Les délais qui ne sont pas fixés par heures expirent le dernier jour à minuit. 3 Les dispositions sur la prolongation des délais ne sont pas applicables aux durées fixées au titre III de la constitution. 4 Les écrits doivent parvenir à l'autorité compétente pour les recevoir ou avoir été remis à son adresse à un bureau de poste suisse le dernier jour du délai au plus tard. (9) 5 Toutefois, l'acte adressé à une autorité incompétente est transmis d'office à l'autorité compétente. Il est réputé déposé à la date à laquelle il a été adressé à la première autorité. (9)
+1 Si le délai échoit un samedi, un dimanche ou un jour férié, il est prolongé jusqu’au premier jour utile. 2 Les délais qui ne sont pas fixés par heures expirent le dernier jour à minuit. 3 Les dispositions sur la prolongation des délais ne sont pas applicables aux durées fixées au titre III de la constitution. 4 Les écrits doivent parvenir à l’autorité compétente pour les recevoir ou avoir été remis à son adresse à un bureau de poste suisse le dernier jour du délai au plus tard. (9) 5 Toutefois, l’acte adressé à une autorité incompétente est transmis d’office à l’autorité compétente. Il est réputé déposé à la date à laquelle il a été adressé à la première autorité. (9)
 
 #### Section 8 Frais et dépens
 
@@ -509,15 +509,15 @@ En cas de non-lieu prononcé par la Chambre d'accusation, la partie civile peut 
 
 ##### Art. 97 En cas de jugement, de condamnation ou d'acquittement (31) <a id="art-97"></a>
 
-1 Devant les juridictions de jugement, les frais de l'Etat et les dépens de la partie civile sont mis à la charge du condamné. 2 En cas d'acquittement, les frais de l'Etat et les dépens de l'accusé sont mis à la charge de la partie civile. 3 Toutefois, si les circonstances le justifient, la partie civile peut être exonérée de tout ou partie des frais et dépens.
+1 Devant les juridictions de jugement, les frais de l’Etat et les dépens de la partie civile sont mis à la charge du condamné. 2 En cas d’acquittement, les frais de l’Etat et les dépens de l’accusé sont mis à la charge de la partie civile. 3 Toutefois, si les circonstances le justifient, la partie civile peut être exonérée de tout ou partie des frais et dépens.
 
 ##### Art. 98(31) En procédure postérieure au jugement <a id="art-98"></a>
 
 Devant les juridictions statuant dans une procédure postérieure au jugement, les frais de l'Etat peuvent être mis à la charge de la partie qui succombe, hormis le procureur général.
 
-##### Art. 98A(4) En cas d'ordonnance de condamnation <a id="art-98a"></a>
+##### Art. 98A(4) En cas d’ordonnance de condamnation <a id="art-98a"></a>
 
-1 Les frais de l'Etat et les dépens de la partie civile sont mis à la charge du condamné. 2 Les frais et dépens causés par l'opposition retirée peuvent être mis à la charge de l'opposant.
+1 Les frais de l’Etat et les dépens de la partie civile sont mis à la charge du condamné. 2 Les frais et dépens causés par l’opposition retirée peuvent être mis à la charge de l’opposant.
 
 ##### Art. 98B(31) En cas de cautionnement préventif <a id="art-98b"></a>
 
@@ -525,7 +525,7 @@ Devant les juridictions statuant dans une procédure postérieure au jugement, l
 
 ##### Art. 99 Pluralité de condamnés <a id="art-99"></a>
 
-1 Si plusieurs individus sont condamnés comme auteurs, coauteurs, instigateurs ou complices d'une même infraction, ou comme receleurs, les frais de l'Etat et les dépens de la partie civile sont répartis équitablement entre eux. 2 Toutefois, si les circonstances le justifient, ils peuvent être condamnés solidairement.
+1 Si plusieurs individus sont condamnés comme auteurs, coauteurs, instigateurs ou complices d’une même infraction, ou comme receleurs, les frais de l’Etat et les dépens de la partie civile sont répartis équitablement entre eux. 2 Toutefois, si les circonstances le justifient, ils peuvent être condamnés solidairement.
 
 ##### Art. 100 Défaut <a id="art-100"></a>
 
@@ -533,7 +533,7 @@ Les frais et dépens causés par le défaut peuvent être mis à la charge du d�
 
 ##### Art. 101 Poursuite sur plainte <a id="art-101"></a>
 
-En matière d'infractions qui ne sont poursuivies que sur plainte, tout ou partie des frais et dépens peuvent, si les circonstances le justifient, être mis à la charge du plaignant.
+En matière d’infractions qui ne sont poursuivies que sur plainte, tout ou partie des frais et dépens peuvent, si les circonstances le justifient, être mis à la charge du plaignant.
 
 ##### Art. 101A(31) Recours <a id="art-101a"></a>
 
@@ -549,25 +549,25 @@ En matière d'infractions qui ne sont poursuivies que sur plainte, tout ou parti
 
 ##### Art. 104 Tarif des dépens <a id="art-104"></a>
 
-1 Les dépens de la partie civile et ceux de l'inculpé ou de l'accusé sont calculés en conformité du tarif établi par le règlement du Conseil d'Etat. 2 Il en est de même lorsque la demande de dommages-intérêts formée par la partie civile nécessite une instruction séparée.
+1 Les dépens de la partie civile et ceux de l’inculpé ou de l’accusé sont calculés en conformité du tarif établi par le règlement du Conseil d’Etat. 2 Il en est de même lorsque la demande de dommages-intérêts formée par la partie civile nécessite une instruction séparée.
 
 ##### Art. 105 Calcul des frais <a id="art-105"></a>
 
-Le Conseil d'Etat fixe par règlement le mode de calcul des frais de l'Etat et la procédure d'opposition à taxe.
+Le Conseil d’Etat fixe par règlement le mode de calcul des frais de l’Etat et la procédure d’opposition à taxe.
 
 ##### Section 9(13) Réalisation ou restitution des biens saisis ou confisqués
 
-###### Art. 105A(5) Ordre de vendre <a id="art-105a"></a>
+###### Art. 105A(5) Ordre de vente et de destruction(32) <a id="art-105a"></a>
 
-1 Les objets, saisis ou confisqués, sujets à dépréciation rapide ou de nature périssable ou ceux dont la conservation s'avère onéreuse, peuvent être vendus aux enchères ou, s'il y a urgence, de gré à gré, sur ordre de l'autorité judiciaire saisie du dossier ou qui a ordonné la confiscation. 2 Si les circonstances le permettent, les ayants droit sont invités à se déterminer.
+1 Les objets, saisis ou confisqués, sujets à dépréciation rapide ou de nature périssable, ou ceux dont la conservation s’avère onéreuse, peuvent être vendus aux enchères ou, s’il y a urgence, de gré à gré, sur ordre de l’autorité judiciaire saisie du dossier ou qui a ordonné la confiscation. Ils peuvent être détruits si la vente est illicite; une indemnisation selon les dispositions de la loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est réservée.(32) 2 Si les circonstances le permettent, les ayants droit sont invités à se déterminer.
 
 ###### Art. 105B(5) Biens non confisqués <a id="art-105b"></a>
 
-Restitution 1 A moins qu'ils ne doivent être réalisés pour couvrir la créance de l'Etat contre le condamné, les biens saisis qui n'ont été ni confisqués, ni dévolus à l'Etat sont restitués à l'ayant droit. Si celui-ci est inconnu, et que la valeur des objets le justifie, il est procédé à une publication dans la Feuille d'avis officielle.(13) Vente 2 Si aucun ayant droit ne s'annonce dans les 30 jours, la dernière autorité judiciaire qui a été saisie du dossier peut faire vendre les biens aux enchères. Si l'ayant droit s'annonce après la réalisation, le produit de celle-ci lui est remis sous déduction des frais.(13) 3 Le droit à la restitution de la chose ou à la remise du produit s'éteint 5 ans après la publication officielle. 4 Le Conseil d'Etat fixe la procédure par laquelle il est disposé des objets de peu de valeur non repris ou dont les ayants droit sont restés inconnus.
+Restitution 1 A moins qu’ils ne doivent être réalisés pour couvrir la créance de l’Etat contre le condamné, les biens saisis qui n’ont été ni confisqués, ni dévolus à l’Etat sont restitués à l’ayant droit. Si celui-ci est inconnu, et que la valeur des objets le justifie, il est procédé à une publication dans la Feuille d’avis officielle.(13) Vente 2 Si aucun ayant droit ne s’annonce dans les 30 jours, la dernière autorité judiciaire qui a été saisie du dossier peut faire vendre les biens aux enchères. Si l’ayant droit s’annonce après la réalisation, le produit de celle-ci lui est remis sous déduction des frais.(13) 3 Le droit à la restitution de la chose ou à la remise du produit s’éteint 5 ans après la publication officielle. 4 Le Conseil d’Etat fixe la procédure par laquelle il est disposé des objets de peu de valeur non repris ou dont les ayants droit sont restés inconnus.
 
-###### Art. 105C(13) Réalisation en faveur de l'Etat <a id="art-105c"></a>
+###### Art. 105C(13) Réalisation en faveur de l’Etat <a id="art-105c"></a>
 
-1 La réalisation des biens du condamné saisis en garantie du paiement des frais de l'Etat s'opère par les soins de l'office des poursuites et faillites. 2 L'office applique par analogie la procédure relative à la réalisation des biens du failli. 3 Le produit de la réalisation est affecté en priorité au paiement de la créance de l'Etat.
+1 La réalisation des biens du condamné saisis en garantie du paiement des frais de l’Etat s’opère par les soins de l’office des poursuites et faillites. 2 L’office applique par analogie la procédure relative à la réalisation des biens du failli. 3 Le produit de la réalisation est affecté en priorité au paiement de la créance de l’Etat.
 
 ## Titre II Recherche des infractions et de leurs auteurs
 
@@ -575,93 +575,93 @@ Restitution 1 A moins qu'ils ne doivent être réalisés pour couvrir la créanc
 
 #### Art. 106(3) Subordination <a id="art-106"></a>
 
-Pour tous les actes de police judiciaire qu'ils accomplissent, le chef de la police et ses subordonnés sont soumis à l'autorité et à la surveillance du procureur général.
+Pour tous les actes de police judiciaire qu’ils accomplissent, le chef de la police et ses subordonnés sont soumis à l’autorité et à la surveillance du procureur général.
 
 #### Art. 106A(3) Activité <a id="art-106a"></a>
 
-1 La police judiciaire recherche et signale immédiatement à l'autorité compétente les infractions poursuivies d'office. 2 Elle peut aussi être mise en oeuvre par une dénonciation ou par une plainte. 3 Elle procède au contrôle d'identité, à la fouille des personnes, des véhicules et des contenants en conformité de la loi sur la police, du 26 octobre 1957.
+1 La police judiciaire recherche et signale immédiatement à l’autorité compétente les infractions poursuivies d’office. 2 Elle peut aussi être mise en oeuvre par une dénonciation ou par une plainte. 3 Elle procède au contrôle d’identité, à la fouille des personnes, des véhicules et des contenants en conformité de la loi sur la police, du 26 octobre 1957.
 
 #### Art. 107 Recherches et constatations <a id="art-107"></a>
 
-1 Lorsque la police judiciaire apprend qu'une infraction a été commise, elle procède aux premières recherches. Elle relève les traces de l'infraction et prend toutes les mesures utiles pour la conservation du corps du délit et la découverte de l'auteur. 2 Elle s'assure des pièces à conviction et des objets provenant de l'infraction, qui en sont le produit ou qui ont servi à la commettre. Elle en dresse un inventaire détaillé. 3 Elle entend et l'auteur présumé de l'infraction et les autres personnes, ces dernières à titre de renseignements. (21)
+1 Lorsque la police judiciaire apprend qu’une infraction a été commise, elle procède aux premières recherches. Elle relève les traces de l’infraction et prend toutes les mesures utiles pour la conservation du corps du délit et la découverte de l’auteur. 2 Elle s’assure des pièces à conviction et des objets provenant de l’infraction, qui en sont le produit ou qui ont servi à la commettre. Elle en dresse un inventaire détaillé. 3 Elle entend et l’auteur présumé de l’infraction et les autres personnes, ces dernières à titre de renseignements. (21)
 
 #### Art. 107A(21) Droits de la personne entendue par la police <a id="art-107a"></a>
 
-1 Dans le cadre de ses auditions, la police indique à la personne entendue qu'elle doit se soumettre aux mesures nécessaires au contrôle de son identité. Elle doit porter à sa connaissance sans délai si elle est entendue à titre de renseignements ou d'auteur présumé de l'infraction. 2 Lorsqu'une personne est entendue à titre de renseignements, les articles 46 à 49 sont applicables par analogie. 3 Lorsqu'une personne est entendue comme auteur présumé d'une infraction elle est rendue attentive, sans délai, par la remise d'une copie du présent article dans une langue comprise par elle, à ce :
+1 Dans le cadre de ses auditions, la police indique à la personne entendue qu’elle doit se soumettre aux mesures nécessaires au contrôle de son identité. Elle doit porter à sa connaissance sans délai si elle est entendue à titre de renseignements ou d’auteur présumé de l’infraction. 2 Lorsqu’une personne est entendue à titre de renseignements, les articles 46 à 49 sont applicables par analogie. 3 Lorsqu’une personne est entendue comme auteur présumé d’une infraction elle est rendue attentive, sans délai, par la remise d’une copie du présent article dans une langue comprise par elle, à ce :
 
-- a) qu'elle doit, dans les 24 heures au plus, si elle n'est pas relaxée, être mise à la disposition du juge d'instruction et que celui-ci dispose de 24 heures au plus pour l'interroger et la relaxer ou décerner contre elle un mandat d'arrêt;
-- b) qu'elle peut demander à tout moment pendant la durée de son interrogatoire et au moment de quitter les locaux de police à faire l'objet d'un examen médical et qu'un tel examen a également lieu sur demande de la police;
-- c) qu'elle peut prendre connaissance des charges dirigées contre elle et des faits qui lui sont reprochés;
-- d) qu'elle ne peut être forcée de déposer contre elle-même ou de s'avouer coupable;
-- e) qu'elle peut informer de sa détention un proche, un familier ou son employeur, sauf risque de collusion ou de danger pour le cours de l'enquête, ainsi que faire prévenir son avocat;
-- f) qu'elle peut informer de sa détention son consulat, si elle est étrangère;
-- g) qu'elle a le droit d'obtenir la visite d'un avocat et de conférer librement avec lui, dès la fin de son interrogatoire par l'officier de police, mais au plus tard à la première heure ouvrable à l'issue des 24 heures suivant le début de son audition par la police, sauf risque de collusion ou de danger pour le cours de l'enquête, les horaires de visites des avocats à la prison pouvant toutefois être limités à deux heures le samedi, le dimanche et les jours fériés;
-- h) qu'elle peut, si elle ne connaît pas d'avocat, s'en faire désigner un;
-- i) qu'elle peut, le cas échéant, faire appel à l'assistance juridique, aux conditions prévues par la loi.
+- a) qu’elle doit, dans les 24 heures au plus, si elle n’est pas relaxée, être mise à la disposition du juge d’instruction et que celui-ci dispose de 24 heures au plus pour l’interroger et la relaxer ou décerner contre elle un mandat d’arrêt;
+- b) qu’elle peut demander à tout moment pendant la durée de son interrogatoire et au moment de quitter les locaux de police à faire l’objet d’un examen médical et qu’un tel examen a également lieu sur demande de la police;
+- c) qu’elle peut prendre connaissance des charges dirigées contre elle et des faits qui lui sont reprochés;
+- d) qu’elle ne peut être forcée de déposer contre elle-même ou de s’avouer coupable;
+- e) qu’elle peut informer de sa détention un proche, un familier ou son employeur, sauf risque de collusion ou de danger pour le cours de l’enquête, ainsi que faire prévenir son avocat;
+- f) qu’elle peut informer de sa détention son consulat, si elle est étrangère;
+- g) qu’elle a le droit d’obtenir la visite d’un avocat et de conférer librement avec lui, dès la fin de son interrogatoire par l’officier de police, mais au plus tard à la première heure ouvrable à l’issue des 24 heures suivant le début de son audition par la police, sauf risque de collusion ou de danger pour le cours de l’enquête, les horaires de visites des avocats à la prison pouvant toutefois être limités à deux heures le samedi, le dimanche et les jours fériés;
+- h) qu’elle peut, si elle ne connaît pas d’avocat, s’en faire désigner un;
+- i) qu’elle peut, le cas échéant, faire appel à l’assistance juridique, aux conditions prévues par la loi.
 
 4 Mention est faite de ces communications au rapport de police.
 
-#### Art. 107B(21) Atteintes à l'intégrité corporelle, sexuelle ou psychique <a id="art-107b"></a>
+#### Art. 107B(21) Atteintes à l’intégrité corporelle, sexuelle ou psychique <a id="art-107b"></a>
 
-1 La police informe la victime, lors de sa première audition, de l'existence de centres de consultation. 2 Elle transmet à un centre de consultation les nom et adresse de la victime, si cette dernière y consent. 3 La victime peut refuser de déposer sur des faits qui concernent sa sphère intime. 4 Elle peut se faire accompagner d'une personne de confiance. L'article 10c, alinéa 4, de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, est réservé. (31) 5 La victime d'une infraction contre l'intégrité sexuelle peut exiger d'être entendue par une personne du même sexe qu'elle. 6 La police informe la victime de ses droits.
+1 La police informe la victime, lors de sa première audition, de l’existence de centres de consultation. 2 Elle transmet à un centre de consultation les nom et adresse de la victime, si cette dernière y consent. 3 La victime peut refuser de déposer sur des faits qui concernent sa sphère intime. 4 Elle peut se faire accompagner d’une personne de confiance. L’article 10c, alinéa 4, de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, est réservé. (31) 5 La victime d’une infraction contre l’intégrité sexuelle peut exiger d’être entendue par une personne du même sexe qu’elle. 6 La police informe la victime de ses droits.
 
 #### Art. 108 Mesures conservatoires <a id="art-108"></a>
 
-En matière d'infractions qui ne sont poursuivies que sur plainte, les agents de la police judiciaire peuvent prendre, même avant le dépôt de la plainte, les mesures conservatoires nécessaires.
+En matière d’infractions qui ne sont poursuivies que sur plainte, les agents de la police judiciaire peuvent prendre, même avant le dépôt de la plainte, les mesures conservatoires nécessaires.
 
 #### Art. 109 Constatations <a id="art-109"></a>
 
-par expert en général La police judiciaire peut, lorsque les circonstances et l'établissement des faits l'exigent, recourir aux avis d'un spécialiste pour faire les constatations qui ne souffrent pas de retard.
+par expert en général La police judiciaire peut, lorsque les circonstances et l’établissement des faits l’exigent, recourir aux avis d’un spécialiste pour faire les constatations qui ne souffrent pas de retard.
 
 #### Art. 110(9) Prise de sang, autres prélèvements et examens médicaux <a id="art-110"></a>
 
-1 L'autorité compétente pour décerner un mandat d'amener peut décider :
+1 L’autorité compétente pour décerner un mandat d’amener peut décider :
 
-- a) la prise de sang, le prélèvement d'urine, d'une autre substance et tout examen médical d'une personne soupçonnée ou victime d'un crime ou d'un délit;
-- b) la fouille du corps de toute personne recherchée pour un crime ou un délit, lorsque de fortes présomptions font penser qu'elle a dissimulé dans son corps des objets ou substances qui sont le produit ou le résultat d'une infraction, qui ont été l'objet d'une infraction ou qui ont servi à la commettre ou qui étaient destinés à la commettre et ce aux conditions suivantes : 1° la fouille du corps et les actes propres à la saisie de tout objet ou substance destinés à l'établissement des faits doivent être confiés à un médecin; 2° la fouille ou l'acte médical envisagé ne peut avoir comme conséquence une atteinte durable à la santé ou à l'intégrité corporelle de la personne impliquée.
+- a) la prise de sang, le prélèvement d’urine, d’une autre substance et tout examen médical d’une personne soupçonnée ou victime d’un crime ou d’un délit;
+- b) la fouille du corps de toute personne recherchée pour un crime ou un délit, lorsque de fortes présomptions font penser qu’elle a dissimulé dans son corps des objets ou substances qui sont le produit ou le résultat d’une infraction, qui ont été l’objet d’une infraction ou qui ont servi à la commettre ou qui étaient destinés à la commettre et ce aux conditions suivantes : 1° la fouille du corps et les actes propres à la saisie de tout objet ou substance destinés à l’établissement des faits doivent être confiés à un médecin; 2° la fouille ou l’acte médical envisagé ne peut avoir comme conséquence une atteinte durable à la santé ou à l’intégrité corporelle de la personne impliquée.
 
-2 L'éthique professionnelle du médecin mis en oeuvre est réservée, en particulier lorsque le consentement de la personne impliquée n'a pas été acquis.
+2 L’éthique professionnelle du médecin mis en oeuvre est réservée, en particulier lorsque le consentement de la personne impliquée n’a pas été acquis.
 
 #### Art. 110A(21) Visites médicales à la police <a id="art-110a"></a>
 
-1 Toute personne retenue par la police comme auteur présumé d'une infraction peut demander à tout moment pendant la durée de son interrogatoire et au moment de quitter les locaux de police à faire l'objet d'un examen médical; un tel examen a également lieu sur demande de la police. 2 Si la personne s'oppose à l'examen demandé par la police, mention en est faite dans le rapport de police. 3 Tout constat relatif à des allégations de mauvais traitements est joint au rapport de police. 4 Est réservé l'article 110.
+1 Toute personne retenue par la police comme auteur présumé d’une infraction peut demander à tout moment pendant la durée de son interrogatoire et au moment de quitter les locaux de police à faire l’objet d’un examen médical; un tel examen a également lieu sur demande de la police. 2 Si la personne s’oppose à l’examen demandé par la police, mention en est faite dans le rapport de police. 3 Tout constat relatif à des allégations de mauvais traitements est joint au rapport de police. 4 Est réservé l’article 110.
 
-#### Art. 111 Mandat d'amener <a id="art-111"></a>
+#### Art. 111 Mandat d’amener <a id="art-111"></a>
 
-1 Sont compétents pour décerner des mandats d'amener contre celui qui est soupçonné d'un crime ou d'un délit :
+1 Sont compétents pour décerner des mandats d’amener contre celui qui est soupçonné d’un crime ou d’un délit :
 
 - a) le procureur général;
-- b) le juge d'instruction;
-- c) le conseiller d'Etat chargé du département des institutions; (30)
+- b) le juge d’instruction;
+- c) le conseiller d’Etat chargé du département des institutions; (30)
 - d) le chef de la police et les officiers de police désignés par la loi.
 
-2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d'amener.
+2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d’amener.
 
 #### Art. 111A(21) Informations à des tiers <a id="art-111a"></a>
 
-1 Sauf risque de collusion ou danger de compromettre le cours de l'enquête, toute personne retenue par la police comme auteur présumé d'une infraction est autorisée à prendre contact, par téléphone et sous contrôle d'un fonctionnaire de police, avec un proche, un familier ou son employeur, ou de faire informer l'un de ceux-ci. Une personne étrangère peut en outre demander que sa détention soit signalée à son consulat. 2 Les autorisations et les refus d'informer des tiers sont consignés dans les rapports de police. Les refus sont motivés de façon succincte.
+1 Sauf risque de collusion ou danger de compromettre le cours de l’enquête, toute personne retenue par la police comme auteur présumé d’une infraction est autorisée à prendre contact, par téléphone et sous contrôle d’un fonctionnaire de police, avec un proche, un familier ou son employeur, ou de faire informer l’un de ceux-ci. Une personne étrangère peut en outre demander que sa détention soit signalée à son consulat. 2 Les autorisations et les refus d’informer des tiers sont consignés dans les rapports de police. Les refus sont motivés de façon succincte.
 
 #### Art. 112 Rapport écrit <a id="art-112"></a>
 
-La police judiciaire dresse un rapport écrit des opérations auxquelles elle a procédé et l'adresse sans retard au procureur général. Ce rapport doit être accompagné du procès-verbal des opérations et de l'inventaire détaillé des objets saisis.
+La police judiciaire dresse un rapport écrit des opérations auxquelles elle a procédé et l’adresse sans retard au procureur général. Ce rapport doit être accompagné du procès-verbal des opérations et de l’inventaire détaillé des objets saisis.
 
 #### Art. 112A(7) Autopsie <a id="art-112a"></a>
 
-Le procureur général ou un officier de police peut charger l'institut universitaire de médecine légale de procéder à l'autopsie d'un cadavre et de faire rapport sur les circonstances et les causes du décès.
+Le procureur général ou un officier de police peut charger l’institut universitaire de médecine légale de procéder à l’autopsie d’un cadavre et de faire rapport sur les circonstances et les causes du décès.
 
 #### Art. 113 Mise en oeuvre <a id="art-113"></a>
 
 1 La police judiciaire peut être requise par :
 
 - a) le procureur général;
-- b) le juge d'instruction;
-- c) le conseiller d'Etat chargé du département des institutions. (30)
+- b) le juge d’instruction;
+- c) le conseiller d’Etat chargé du département des institutions. (30)
 
-2 Elle peut l'être également par toute autorité à qui la loi en donne le pouvoir pour l'exécution de tâches déterminées. Communication directe 3 Lorsque les investigations de la police judiciaire ont été faites à la demande d'une autorité autre que le procureur général, le rapport est adressé directement à cette autorité.
+2 Elle peut l’être également par toute autorité à qui la loi en donne le pouvoir pour l’exécution de tâches déterminées. Communication directe 3 Lorsque les investigations de la police judiciaire ont été faites à la demande d’une autorité autre que le procureur général, le rapport est adressé directement à cette autorité.
 
 #### Art. 114 Procès-verbaux établis par les maires <a id="art-114"></a>
 
-Les maires transmettent au chef de la police, à l'intention du procureur général, les procès-verbaux et les rapports dressés par eux ou à leur requête, relatifs à une infraction.
+Les maires transmettent au chef de la police, à l’intention du procureur général, les procès-verbaux et les rapports dressés par eux ou à leur requête, relatifs à une infraction.
 
 #### Art. 114A(3) Plainte contre les interventions de la police <a id="art-114a"></a>
 
@@ -674,21 +674,21 @@ peut se plaindre, par écrit, d'une violation de la loi auprès du procureur gé
 
 #### Art. 114B(3) Décision <a id="art-114b"></a>
 
-1 Le procureur général rend une décision succinctement motivée et notifiée aux parties. 2 Si une disposition de la loi a été violée, le procureur général le constate. (31) 3 Il ordonne les mesures propres à assurer le respect de la loi. 4 Il peut allouer une indemnité équitable en observant les limites fixées par l'article 379. (20)
+1 Le procureur général rend une décision succinctement motivée et notifiée aux parties. 2 Si une disposition de la loi a été violée, le procureur général le constate. (31) 3 Il ordonne les mesures propres à assurer le respect de la loi. 4 Il peut allouer une indemnité équitable en observant les limites fixées par l’article 379. (20)
 
 #### Chapitre II(4) Intervention du procureur général
 
 ##### Art. 115(4) Ouverture de la procédure <a id="art-115"></a>
 
-1 Lorsqu'il est avisé qu'une infraction a été commise, le procureur général vérifie si les faits qui lui sont signalés constituent un crime, un délit ou une contravention. 2 Il peut requérir tant une enquête préliminaire de la police que l'ouverture d'une instruction préparatoire, laquelle est cependant obligatoire lorsque l'infraction est de la compétence de la Cour d'assises. 3 Lorsqu'il s'agit d'infractions relevant de la compétence du Tribunal de police, le procureur général peut saisir directement cette juridiction.
+1 Lorsqu’il est avisé qu’une infraction a été commise, le procureur général vérifie si les faits qui lui sont signalés constituent un crime, un délit ou une contravention. 2 Il peut requérir tant une enquête préliminaire de la police que l’ouverture d’une instruction préparatoire, laquelle est cependant obligatoire lorsque l’infraction est de la compétence de la Cour d’assises. 3 Lorsqu’il s’agit d’infractions relevant de la compétence du Tribunal de police, le procureur général peut saisir directement cette juridiction.
 
 ##### Art. 115A(31) Saisie et ordre de production <a id="art-115a"></a>
 
-1 Le procureur général peut ordonner la saisie et la production des objets et des valeurs susceptibles d'être confisqués ou réalisés en exécution d'une créance compensatrice. 2 Il peut également ordonner la saisie et la production des objets et des documents utiles à la manifestation de la vérité. 3 Le procureur général veille à ce que le secret professionnel visé à l'article 47 et le secret rédactionnel visé à l'article 47A soient sauvegardés. 4 Il dresse un inventaire des objets, des documents et des valeurs saisis et les conserve, s'il y a lieu, pour être mis à la disposition de la justice jusqu'à droit jugé. 5 Les mesures définies aux alinéas 1 et 2 peuvent, sous la menace de la peine prévue à l'article 292 du code pénal suisse, du 21 décembre 1937, être assorties de l'injonction d'en taire l'existence pour une durée de trois mois au plus, renouvelable.
+1 Le procureur général peut ordonner la saisie et la production des objets et des valeurs susceptibles d'être confisqués ou réalisés en exécution d’une créance compensatrice. 2 Il peut également ordonner la saisie et la production des objets et des documents utiles à la manifestation de la vérité. 3 Le procureur général veille à ce que le secret professionnel visé à l'article 47 et le secret rédactionnel visé à l'article 47A soient sauvegardés. 4 Il dresse un inventaire des objets, des documents et des valeurs saisis et les conserve, s’il y a lieu, pour être mis à la disposition de la justice jusqu’à droit jugé. 5 Les mesures définies aux alinéas 1 et 2 peuvent, sous la menace de la peine prévue à l'article 292 du code pénal suisse, du 21 décembre 1937, être assorties de l'injonction d'en taire l'existence pour une durée de trois mois au plus, renouvelable.
 
 ##### Art. 115B(24) Médiation <a id="art-115b"></a>
 
-1 Le procureur général peut requérir une médiation en faisant appel à un médiateur pénal au sens des articles 156 et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941. Il en informe les parties en cause ou leur conseil par écrit, en précisant la portée de la médiation. 2 Le procureur général transmet au médiateur pénal une copie du dossier. Pendant la médiation, il reste maître de l'action pénale. 3 Le médiateur pénal convoque les personnes en litige, en rappelant le caractère volontaire de leur participation. Elles peuvent, si elles le désirent, se faire assister de leur conseil. Une copie du présent article est en outre jointe à la convocation. 4 Le procureur général peut en tout temps s'enquérir de l'état d'avancement de la médiation. 5 Lorsqu'il estime que sa mission est achevée, le médiateur pénal porte à la connaissance du procureur général le résultat de la médiation. Si celle-ci a abouti, il lui communique les termes de l'accord intervenu entre les personnes en litige et lui remet, le cas échéant, les preuves de son exécution. Dans le cas contraire, il se borne à en constater l'échec. 6 Il n'y a pas de retour de la procédure au médiateur pénal. 7 Quelle que soit l'issue de la médiation, nul ne peut ultérieurement se prévaloir devant une autorité pénale de ce qui a été déclaré devant le médiateur pénal.
+1 Le procureur général peut requérir une médiation en faisant appel à un médiateur pénal au sens des articles 156 et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941. Il en informe les parties en cause ou leur conseil par écrit, en précisant la portée de la médiation. 2 Le procureur général transmet au médiateur pénal une copie du dossier. Pendant la médiation, il reste maître de l’action pénale. 3 Le médiateur pénal convoque les personnes en litige, en rappelant le caractère volontaire de leur participation. Elles peuvent, si elles le désirent, se faire assister de leur conseil. Une copie du présent article est en outre jointe à la convocation. 4 Le procureur général peut en tout temps s’enquérir de l’état d’avancement de la médiation. 5 Lorsqu’il estime que sa mission est achevée, le médiateur pénal porte à la connaissance du procureur général le résultat de la médiation. Si celle-ci a abouti, il lui communique les termes de l’accord intervenu entre les personnes en litige et lui remet, le cas échéant, les preuves de son exécution. Dans le cas contraire, il se borne à en constater l’échec. 6 Il n’y a pas de retour de la procédure au médiateur pénal. 7 Quelle que soit l’issue de la médiation, nul ne peut ultérieurement se prévaloir devant une autorité pénale de ce qui a été déclaré devant le médiateur pénal.
 
 ##### Art. 115C(31) <a id="art-115c"></a>
 
@@ -702,7 +702,7 @@ Le procureur général peut rendre une ordonnance de condamnation conformément 
 
 ##### Art. 117 Réquisition nécessaire du procureur général <a id="art-117"></a>
 
-Sous réserve des dispositions relatives au flagrant délit, le juge d'instruction ne peut procéder à une instruction préparatoire sans en être requis par le procureur général.
+Sous réserve des dispositions relatives au flagrant délit, le juge d’instruction ne peut procéder à une instruction préparatoire sans en être requis par le procureur général.
 
 ### Chapitre III Instruction préparatoire
 
@@ -710,182 +710,182 @@ Sous réserve des dispositions relatives au flagrant délit, le juge d'instructi
 
 ##### Art. 118 En général <a id="art-118"></a>
 
-1 L'instruction préparatoire a pour but de recueillir les indices, de rassembler les preuves à charge et à décharge et de faire toutes les recherches qui peuvent conduire à la découverte de la vérité. 2 Elle élucide également les circonstances qui peuvent conduire à l'application d'une des mesures de sûreté prévues par le code pénal.
+1 L’instruction préparatoire a pour but de recueillir les indices, de rassembler les preuves à charge et à décharge et de faire toutes les recherches qui peuvent conduire à la découverte de la vérité. 2 Elle élucide également les circonstances qui peuvent conduire à l’application d’une des mesures de sûreté prévues par le code pénal.
 
 ##### Art. 119 Infractions connexes <a id="art-119"></a>
 
-1 Le juge d'instruction peut faire porter l'instruction non seulement sur les infractions visées lors de l'ouverture de l'instruction, mais encore sur celles qui leur sont connexes. 2 Il peut étendre ses recherches à tous ceux qui, à quelque titre que ce soit, ont pu participer à ces infractions.
+1 Le juge d’instruction peut faire porter l’instruction non seulement sur les infractions visées lors de l’ouverture de l’instruction, mais encore sur celles qui leur sont connexes. 2 Il peut étendre ses recherches à tous ceux qui, à quelque titre que ce soit, ont pu participer à ces infractions.
 
-##### Art. 120 Découverte d'autres infractions <a id="art-120"></a>
+##### Art. 120 Découverte d’autres infractions <a id="art-120"></a>
 
-Lorsqu'au cours de ses investigations, il constate l'existence d'autres infractions, il les signale au procureur général, qui ordonne, s'il y a lieu, l'ouverture d'une instruction.
+Lorsqu’au cours de ses investigations, il constate l’existence d’autres infractions, il les signale au procureur général, qui ordonne, s’il y a lieu, l’ouverture d’une instruction.
 
 #### Section 2 Flagrant délit
 
 ##### Art. 121 Définition <a id="art-121"></a>
 
-1 Est réputée flagrant délit l'infraction qui est en train de se commettre. 2 Sont assimilés au flagrant délit les cas où l'auteur ou le complice présumés de l'infraction sont poursuivis par la clameur publique ou sont trouvés, dans un temps voisin de l'infraction, en possession d'armes, d'instruments, d'effets ou de tous objets faisant présumer qu'ils ont participé à celle-ci.
+1 Est réputée flagrant délit l’infraction qui est en train de se commettre. 2 Sont assimilés au flagrant délit les cas où l’auteur ou le complice présumés de l’infraction sont poursuivis par la clameur publique ou sont trouvés, dans un temps voisin de l’infraction, en possession d’armes, d’instruments, d’effets ou de tous objets faisant présumer qu’ils ont participé à celle-ci.
 
-##### Art. 122 Droit d'appréhender <a id="art-122"></a>
+##### Art. 122 Droit d’appréhender <a id="art-122"></a>
 
-1 Dans les cas de flagrant délit, les organes de la police judiciaire ont le droit d'appréhender les participants présumés. Toute personne présente a le même droit. 2 Dans ces cas, la personne appréhendée doit être immédiatement remise à l'un des magistrats ou fonctionnaires ayant le pouvoir de décerner le mandat d'amener.
+1 Dans les cas de flagrant délit, les organes de la police judiciaire ont le droit d’appréhender les participants présumés. Toute personne présente a le même droit. 2 Dans ces cas, la personne appréhendée doit être immédiatement remise à l’un des magistrats ou fonctionnaires ayant le pouvoir de décerner le mandat d’amener.
 
 ##### Art. 123 Transport sur place <a id="art-123"></a>
 
-En cas de flagrant délit, le juge d'instruction, avant l'ouverture d'une instruction préparatoire, peut se transporter sur place pour faire les constatations nécessaires et recevoir les déclarations des personnes pouvant donner des renseignements.
+En cas de flagrant délit, le juge d’instruction, avant l’ouverture d’une instruction préparatoire, peut se transporter sur place pour faire les constatations nécessaires et recevoir les déclarations des personnes pouvant donner des renseignements.
 
 ##### Art. 123A(7) Autopsie <a id="art-123a"></a>
 
-Le juge d'instruction peut charger l'institut universitaire de médecine légale de procéder à l'autopsie d'un cadavre et de faire rapport sur les circonstances et les causes du décès.
+Le juge d’instruction peut charger l’institut universitaire de médecine légale de procéder à l’autopsie d’un cadavre et de faire rapport sur les circonstances et les causes du décès.
 
 ##### Art. 124 Avis au procureur général <a id="art-124"></a>
 
-1 Le juge d'instruction avertit le plus rapidement possible le procureur général et lui transmet le résultat de ses opérations. 2 Le procureur général procède alors conformément à l'article 115.
+1 Le juge d’instruction avertit le plus rapidement possible le procureur général et lui transmet le résultat de ses opérations. 2 Le procureur général procède alors conformément à l’article 115.
 
 ##### Art. 125 Pouvoirs du procureur général <a id="art-125"></a>
 
-En cas de flagrant délit, le procureur général peut accomplir lui-même, au besoin, tous les actes d'enquête et d'instruction provisoire nécessaires, dans les mêmes formes et limites légales que le juge d'instruction.
+En cas de flagrant délit, le procureur général peut accomplir lui-même, au besoin, tous les actes d’enquête et d’instruction provisoire nécessaires, dans les mêmes formes et limites légales que le juge d’instruction.
 
 ##### Art. 126 Procès-verbal <a id="art-126"></a>
 
-Le procureur général transmet sans retard le procès-verbal de ses opérations au juge d'instruction, en l'invitant à procéder à l'information régulière.
+Le procureur général transmet sans retard le procès-verbal de ses opérations au juge d’instruction, en l’invitant à procéder à l’information régulière.
 
-#### Section 3 Premières opérations du juge d'instruction
+#### Section 3 Premières opérations du juge d’instruction
 
 ##### Art. 127 Répartition des causes <a id="art-127"></a>
 
-Le président du collège des juges d'instruction répartit sans retard entre les juges d'instruction les causes qui lui sont soumises.
+Le président du collège des juges d’instruction répartit sans retard entre les juges d’instruction les causes qui lui sont soumises.
 
 ##### Art. 128 Etude de la procédure <a id="art-128"></a>
 
-Le juge d'instruction commis doit prendre connaissance sans retard de la procédure.
+Le juge d’instruction commis doit prendre connaissance sans retard de la procédure.
 
-##### Art. 129 Ordonnance d'incompétence <a id="art-129"></a>
+##### Art. 129 Ordonnance d’incompétence <a id="art-129"></a>
 
-1 Si le juge estime être incompétent, il le constate par une ordonnance motivée. Questions préjudicielles 2 Lorsqu'une question préjudicielle se pose, il rend, s'il y a lieu, une ordonnance motivée de suspension totale ou partielle.
+1 Si le juge estime être incompétent, il le constate par une ordonnance motivée. Questions préjudicielles 2 Lorsqu’une question préjudicielle se pose, il rend, s’il y a lieu, une ordonnance motivée de suspension totale ou partielle.
 
 ##### Art. 130 Communication et recours <a id="art-130"></a>
 
-1 Ces ordonnances sont communiquées par écrit aux parties et aux personnes qui font l'objet de l'instruction. (9) 2 La procédure de recours à la Chambre d'accusation est réglée par les articles 190 à 196.
+1 Ces ordonnances sont communiquées par écrit aux parties et aux personnes qui font l’objet de l’instruction. (9) 2 La procédure de recours à la Chambre d’accusation est réglée par les articles 190 à 196.
 
 ##### Art. 131 Actes préliminaires <a id="art-131"></a>
 
-Les actes préliminaires de l'instruction sont secrets.
+Les actes préliminaires de l’instruction sont secrets.
 
 ##### Art. 132 Audition du dénonciateur ou du plaignant <a id="art-132"></a>
 
-Le juge d'instruction entend le dénonciateur ou le plaignant. Il les invite à lui fournir toutes les précisions utiles sur les circonstances de l'infraction, les indices de culpabilité et les éléments de preuve.
+Le juge d’instruction entend le dénonciateur ou le plaignant. Il les invite à lui fournir toutes les précisions utiles sur les circonstances de l’infraction, les indices de culpabilité et les éléments de preuve.
 
-##### Art. 132A(14) Atteinte à l'intégrité corporelle, sexuelle ou psychique <a id="art-132a"></a>
+##### Art. 132A(14) Atteinte à l’intégrité corporelle, sexuelle ou psychique <a id="art-132a"></a>
 
-1 Le juge d'instruction s'assure que la victime est informée de l'existence de centres de consultation. 2 Le juge d'instruction transmet à un centre de consultation les nom et adresse de la victime, si cette dernière y consent. 3 La victime peut refuser de déposer sur des faits qui concernent sa sphère intime. 4 Elle peut se faire accompagner d'une personne de confiance. L'article 10c, alinéa 4, de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, est réservé. (31) 5 La victime d'une atteinte directe à son intégrité sexuelle peut exiger d'être entendue par une personne du même sexe qu'elle. 6 Le juge d'instruction informe la victime de ses droits au début de sa première comparution. 7 Copie du texte du présent article est, en outre, remise à la victime.
+1 Le juge d’instruction s’assure que la victime est informée de l’existence de centres de consultation. 2 Le juge d’instruction transmet à un centre de consultation les nom et adresse de la victime, si cette dernière y consent. 3 La victime peut refuser de déposer sur des faits qui concernent sa sphère intime. 4 Elle peut se faire accompagner d’une personne de confiance. L’article 10c, alinéa 4, de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, est réservé. (31) 5 La victime d’une atteinte directe à son intégrité sexuelle peut exiger d’être entendue par une personne du même sexe qu’elle. 6 Le juge d’instruction informe la victime de ses droits au début de sa première comparution. 7 Copie du texte du présent article est, en outre, remise à la victime.
 
 ##### Art. 133 Premières investigations <a id="art-133"></a>
 
-1 Le juge procède aux investigations préliminaires nécessaires pour établir s'il y a infraction et pour en déterminer les auteurs et complices. 2 Il entend les témoins qui peuvent l'éclairer.
+1 Le juge procède aux investigations préliminaires nécessaires pour établir s’il y a infraction et pour en déterminer les auteurs et complices. 2 Il entend les témoins qui peuvent l’éclairer.
 
 ##### Art. 134 Inculpation <a id="art-134"></a>
 
-1 Dès que l'enquête révèle des charges suffisantes, le juge d'instruction inculpe la personne faisant l'objet de son instruction. 2 Cette décision est inscrite au procès-verbal.
+1 Dès que l’enquête révèle des charges suffisantes, le juge d’instruction inculpe la personne faisant l’objet de son instruction. 2 Cette décision est inscrite au procès-verbal.
 
-##### Art. 135 Interrogatoire de l'inculpé <a id="art-135"></a>
+##### Art. 135 Interrogatoire de l’inculpé <a id="art-135"></a>
 
-1 Le juge d'instruction s'assure de l'identité de l'inculpé et procède à son interrogatoire. 2 Au début de l'interrogatoire, le juge d'instruction informe l'inculpé des charges retenues contre lui.
+1 Le juge d’instruction s’assure de l’identité de l’inculpé et procède à son interrogatoire. 2 Au début de l’interrogatoire, le juge d’instruction informe l’inculpé des charges retenues contre lui.
 
 ##### Art. 136 Election de domicile <a id="art-136"></a>
 
-1 Le juge d'instruction signifie à l'inculpé qu'il doit faire élection de domicile sur territoire suisse. 2 Si cette élection de domicile est révoquée, toutes les notifications continuent cependant à être valablement faites au domicile primitivement élu jusqu'à nouvelle élection de domicile sur territoire suisse.
+1 Le juge d’instruction signifie à l’inculpé qu’il doit faire élection de domicile sur territoire suisse. 2 Si cette élection de domicile est révoquée, toutes les notifications continuent cependant à être valablement faites au domicile primitivement élu jusqu’à nouvelle élection de domicile sur territoire suisse.
 
-##### Art. 137 Refus d'inculpation <a id="art-137"></a>
+##### Art. 137 Refus d’inculpation <a id="art-137"></a>
 
-Lorsque le juge d'instruction requis d'inculper une personne s'y refuse, il rend une ordonnance écrite, motivée et communiquée aux parties.
+Lorsque le juge d’instruction requis d’inculper une personne s’y refuse, il rend une ordonnance écrite, motivée et communiquée aux parties.
 
-#### Section 4 Suite de l'instruction
+#### Section 4 Suite de l’instruction
 
 ##### Art. 138 Instruction contradictoire <a id="art-138"></a>
 
-Dès que le juge d'instruction a procédé à l'inculpation, l'instruction devient contradictoire et l'inculpé a le droit de se faire assister d'un avocat.
+Dès que le juge d’instruction a procédé à l’inculpation, l’instruction devient contradictoire et l’inculpé a le droit de se faire assister d’un avocat.
 
-##### Art. 139 Suspension de l'instruction contradictoire <a id="art-139"></a>
+##### Art. 139 Suspension de l’instruction contradictoire <a id="art-139"></a>
 
-1 Toutefois, lorsque l'intérêt de l'instruction l'exige, le juge d'instruction peut, par ordonnance motivée - notifiée aux parties à bref délai - suspendre l'instruction contradictoire pour un temps déterminé.(9) 2 Nonobstant la suspension de l'information contradictoire, le procureur général et les conseils ont le droit d'assister à tous les actes de l'instruction. 3 Lorsque des raisons sérieuses l'exigent, le juge d'instruction peut, par ordonnance motivée - notifiée aux parties à bref délai - suspendre l'exercice de ce droit pour un temps déterminé.(9)
+1 Toutefois, lorsque l’intérêt de l’instruction l’exige, le juge d’instruction peut, par ordonnance motivée – notifiée aux parties à bref délai – suspendre l’instruction contradictoire pour un temps déterminé.(9) 2 Nonobstant la suspension de l’information contradictoire, le procureur général et les conseils ont le droit d’assister à tous les actes de l’instruction. 3 Lorsque des raisons sérieuses l’exigent, le juge d’instruction peut, par ordonnance motivée – notifiée aux parties à bref délai – suspendre l’exercice de ce droit pour un temps déterminé.(9)
 
-##### Art. 140 Reprise de l'instruction contradictoire <a id="art-140"></a>
+##### Art. 140 Reprise de l’instruction contradictoire <a id="art-140"></a>
 
-Le juge d'instruction ordonne la reprise de l'instruction contradictoire dès que la suspension n'est plus justifiée.
+Le juge d’instruction ordonne la reprise de l’instruction contradictoire dès que la suspension n’est plus justifiée.
 
 ##### Art. 141 A la demande des parties <a id="art-141"></a>
 
-1 Les parties peuvent en tout temps demander par écrit la reprise de l'instruction contradictoire. 2 Le juge d'instruction statue sur cette demande à bref délai et notifie aux parties immédiatement, par écrit, sa décision motivée. (9)
+1 Les parties peuvent en tout temps demander par écrit la reprise de l’instruction contradictoire. 2 Le juge d’instruction statue sur cette demande à bref délai et notifie aux parties immédiatement, par écrit, sa décision motivée. (9)
 
 ##### Art. 142 Consultation du dossier <a id="art-142"></a>
 
-1 Dès que le juge a procédé à l'inculpation, l'inculpé, la partie civile et leurs conseils sont admis à prendre connaissance de la procédure et à en lever copie. 2 La copie des procès-verbaux d'audience est délivrée sans frais à la partie qui en fait la demande, au fur et à mesure de leur établissement. La copie des pièces du dossier est délivrée à leurs frais et à leur demande à l'inculpé et à la partie civile; cependant, l'inculpé ou la partie civile bénéficiant de l'assistance juridique a le droit de la recevoir sans frais.(9) 3 Lorsque l'intérêt de l'instruction l'exige, le juge d'instruction peut, par ordonnance motivée - notifiée aux parties à bref délai - suspendre la communication du dossier pour un temps déterminé.(9) 4 Le procureur général et les conseils ont cependant le droit de prendre en tout temps connaissance du dossier. Lorsque des raisons sérieuses l'exigent, le juge d'instruction peut, par ordonnance motivée - notifiée aux parties à bref délai - suspendre l'exercice de ce droit pour un temps déterminé.(9) 5 Les parties peuvent en tout temps demander par écrit que le dossier soit de nouveau mis à leur disposition. Le juge d'instruction statue sur cette demande à bref délai et notifie aux parties immédiatement, par écrit, sa décision motivée.(9)
+1 Dès que le juge a procédé à l’inculpation, l’inculpé, la partie civile et leurs conseils sont admis à prendre connaissance de la procédure et à en lever copie. 2 La copie des procès-verbaux d’audience est délivrée sans frais à la partie qui en fait la demande, au fur et à mesure de leur établissement. La copie des pièces du dossier est délivrée à leurs frais et à leur demande à l’inculpé et à la partie civile; cependant, l’inculpé ou la partie civile bénéficiant de l’assistance juridique a le droit de la recevoir sans frais.(9) 3 Lorsque l’intérêt de l’instruction l’exige, le juge d’instruction peut, par ordonnance motivée – notifiée aux parties à bref délai – suspendre la communication du dossier pour un temps déterminé.(9) 4 Le procureur général et les conseils ont cependant le droit de prendre en tout temps connaissance du dossier. Lorsque des raisons sérieuses l’exigent, le juge d’instruction peut, par ordonnance motivée – notifiée aux parties à bref délai – suspendre l’exercice de ce droit pour un temps déterminé.(9) 5 Les parties peuvent en tout temps demander par écrit que le dossier soit de nouveau mis à leur disposition. Le juge d’instruction statue sur cette demande à bref délai et notifie aux parties immédiatement, par écrit, sa décision motivée.(9)
 
 ##### Art. 143 Convocation des parties <a id="art-143"></a>
 
-1 Lorsque l'information est contradictoire, les parties et leurs conseils sont convoqués à tous les actes de la procédure. 2 Les articles 63A et 63B sont réservés. (31)
+1 Lorsque l’information est contradictoire, les parties et leurs conseils sont convoqués à tous les actes de la procédure. 2 Les articles 63A et 63B sont réservés. (31)
 
 ##### Art. 144 Questions des parties <a id="art-144"></a>
 
-1 Les parties et leurs conseils peuvent poser toutes questions utiles à l'instruction de la cause et peuvent demander des compléments d'information. 2 Tout refus du juge d'instruction est, sur demande, mentionné au procès-verbal.
+1 Les parties et leurs conseils peuvent poser toutes questions utiles à l’instruction de la cause et peuvent demander des compléments d’information. 2 Tout refus du juge d’instruction est, sur demande, mentionné au procès-verbal.
 
 #### Section 5 Détention préventive et secret
 
-##### Art. 145 Mandat d'arrêt <a id="art-145"></a>
+##### Art. 145 Mandat d’arrêt <a id="art-145"></a>
 
-Si les conditions de l'article 34 sont remplies, le juge d'instruction décerne un mandat d'arrêt.
+Si les conditions de l’article 34 sont remplies, le juge d’instruction décerne un mandat d’arrêt.
 
 ##### Art. 146 Prolongation <a id="art-146"></a>
 
-1 S'il estime que la détention préventive doit être maintenue au-delà de 8 jours, le juge demande à la Chambre d'accusation l'autorisation de la prolonger et lui transmet la procédure. 2 L'inculpé doit être entendu par la Chambre d'accusation et peut présenter ses objections.
+1 S’il estime que la détention préventive doit être maintenue au-delà de 8 jours, le juge demande à la Chambre d’accusation l’autorisation de la prolonger et lui transmet la procédure. 2 L’inculpé doit être entendu par la Chambre d’accusation et peut présenter ses objections.
 
 ##### Art. 147 Formalités <a id="art-147"></a>
 
-1 Les formalités relatives à l'arrestation sont réglées par les articles 36 à 39. 2 Dans les 24 heures, les pièces relatives à l'arrestation doivent être remises au juge d'instruction.
+1 Les formalités relatives à l’arrestation sont réglées par les articles 36 à 39. 2 Dans les 24 heures, les pièces relatives à l’arrestation doivent être remises au juge d’instruction.
 
 ##### Art. 148 Interrogatoire périodique et visite <a id="art-148"></a>
 
-1 Le juge d'instruction doit entendre au moins une fois par mois les inculpés détenus dont il instruit la cause. 2 En outre, un juge d'instruction doit visiter, au moins une fois par mois, toutes les personnes détenues préventivement.
+1 Le juge d’instruction doit entendre au moins une fois par mois les inculpés détenus dont il instruit la cause. 2 En outre, un juge d’instruction doit visiter, au moins une fois par mois, toutes les personnes détenues préventivement.
 
 ##### Art. 149 Mise au secret <a id="art-149"></a>
 
-1 Si la gravité de l'affaire et l'intérêt de l'instruction l'exigent, le juge d'instruction peut, par ordonnance motivée, communiquée aux parties immédiatement et par écrit, ordonner que l'inculpé soit mis au secret pendant 8 jours au plus. 2 La Chambre d'accusation peut, à la demande du juge d'instruction, autoriser que la mise au secret soit prolongée. 3 L'autorisation est valable pour 8 jours au maximum; elle peut être renouvelée dans les mêmes conditions.
+1 Si la gravité de l’affaire et l’intérêt de l’instruction l’exigent, le juge d’instruction peut, par ordonnance motivée, communiquée aux parties immédiatement et par écrit, ordonner que l’inculpé soit mis au secret pendant 8 jours au plus. 2 La Chambre d’accusation peut, à la demande du juge d’instruction, autoriser que la mise au secret soit prolongée. 3 L’autorisation est valable pour 8 jours au maximum; elle peut être renouvelée dans les mêmes conditions.
 
 ##### Art. 150 Effets du secret <a id="art-150"></a>
 
-1 L'inculpé mis au secret ne peut communiquer avec personne, sauf conférer avec son conseil. 2 La mise au secret suspend, d'office, l'information contradictoire et la consultation du dossier.
+1 L’inculpé mis au secret ne peut communiquer avec personne, sauf conférer avec son conseil. 2 La mise au secret suspend, d’office, l’information contradictoire et la consultation du dossier.
 
 #### Section 6 Mise en liberté
 
 ##### Art. 151 Mise en liberté <a id="art-151"></a>
 
-Principe 1 Dès que les conditions posées à la délivrance d'un mandat d'arrêt par les articles 33 et 34 ne sont plus réalisées, l'inculpé doit être remis en liberté sans sûretés ni caution. 2 En tout état de cause, l'inculpé peut, par requête écrite, demander sa mise en liberté, en s'adressant soit au juge d'instruction, soit directement à la Chambre d'accusation.
+Principe 1 Dès que les conditions posées à la délivrance d’un mandat d’arrêt par les articles 33 et 34 ne sont plus réalisées, l’inculpé doit être remis en liberté sans sûretés ni caution. 2 En tout état de cause, l’inculpé peut, par requête écrite, demander sa mise en liberté, en s’adressant soit au juge d’instruction, soit directement à la Chambre d’accusation.
 
-##### Art. 152 Par le juge d'instruction <a id="art-152"></a>
+##### Art. 152 Par le juge d’instruction <a id="art-152"></a>
 
-1 Le juge d'instruction statue dans les 24 heures sur la demande de mise en liberté. En cas de refus, il transmet immédiatement le dossier à la Chambre d'accusation. 2 Dans le cas où le mandat d'arrêt a été prolongé, le juge d'instruction transmet immédiatement sa décision de mise en liberté au procureur général et l'invite à se déterminer. 3 En cas d'opposition du procureur général après la prolongation du mandat d'arrêt, le dossier est transmis immédiatement à la Chambre d'accusation.
+1 Le juge d’instruction statue dans les 24 heures sur la demande de mise en liberté. En cas de refus, il transmet immédiatement le dossier à la Chambre d’accusation. 2 Dans le cas où le mandat d’arrêt a été prolongé, le juge d’instruction transmet immédiatement sa décision de mise en liberté au procureur général et l’invite à se déterminer. 3 En cas d’opposition du procureur général après la prolongation du mandat d’arrêt, le dossier est transmis immédiatement à la Chambre d’accusation.
 
-##### Art. 153 Par la Chambre d'accusation <a id="art-153"></a>
+##### Art. 153 Par la Chambre d’accusation <a id="art-153"></a>
 
-1 La Chambre d'accusation est toujours compétente pour prononcer la mise en liberté. 2 La Chambre d'accusation entend les parties et les conseils qui comparaissent. En cas d'absence de l'une ou l'autre des parties, elle entend les conseils. (9) 3 La Chambre statue dans sa plus prochaine audience utile. (9)
+1 La Chambre d’accusation est toujours compétente pour prononcer la mise en liberté. 2 La Chambre d’accusation entend les parties et les conseils qui comparaissent. En cas d’absence de l’une ou l’autre des parties, elle entend les conseils. (9) 3 La Chambre statue dans sa plus prochaine audience utile. (9)
 
 ##### Art. 153A(15) Audiences et décisions <a id="art-153a"></a>
 
-1 La Chambre d'accusation siège et statue en Chambre du conseil si la demande en est faite :
+1 La Chambre d’accusation siège et statue en Chambre du conseil si la demande en est faite :
 
-- a) par l'inculpé;
-- b) par la victime d'une infraction contre l'intégrité sexuelle.
+- a) par l’inculpé;
+- b) par la victime d’une infraction contre l’intégrité sexuelle.
 
-2 Préalablement à l'audience, elle informe de ce droit les personnes visées à l'alinéa 1.
+2 Préalablement à l’audience, elle informe de ce droit les personnes visées à l’alinéa 1.
 
 ##### Art. 154 Conditions de refus <a id="art-154"></a>
 
 La mise en liberté ne peut être refusée que si :
 
-- a) la gravité de l'infraction l'exige;
-- b) les circonstances font penser qu'il y a danger de fuite, de collusion, de nouvelle infraction;
-- c) l'intérêt de l'instruction l'exige.
+- a) la gravité de l’infraction l’exige;
+- b) les circonstances font penser qu’il y a danger de fuite, de collusion, de nouvelle infraction;
+- c) l’intérêt de l’instruction l’exige.
 
 ##### Art. 155 Moyennant sûretés ou obligations <a id="art-155"></a>
 
@@ -893,181 +893,181 @@ Néanmoins, la mise en liberté provisoire peut être accordée moyennant sûret
 
 ##### Art. 156 Nature des sûretés <a id="art-156"></a>
 
-1 Les sûretés ont pour but de garantir la présence de l'inculpé aux actes de la procédure et sa soumission au jugement. 2 Elles peuvent être déposées en espèces. 3 Les sûretés peuvent également consister en titres, valeurs, gages, ou autres formes de garanties acceptées par le juge d'instruction ou par la Chambre d'accusation. 4 Elles sont établies en faveur de l'Etat et reçues par le greffe. 5 Le juge d'instruction ou la chambre peut, à la requête de l'inculpé, revoir en tout temps le montant et la forme des sûretés.
+1 Les sûretés ont pour but de garantir la présence de l’inculpé aux actes de la procédure et sa soumission au jugement. 2 Elles peuvent être déposées en espèces. 3 Les sûretés peuvent également consister en titres, valeurs, gages, ou autres formes de garanties acceptées par le juge d’instruction ou par la Chambre d’accusation. 4 Elles sont établies en faveur de l’Etat et reçues par le greffe. 5 Le juge d’instruction ou la chambre peut, à la requête de l’inculpé, revoir en tout temps le montant et la forme des sûretés.
 
 ##### Art. 157 Obligations et assistance <a id="art-157"></a>
 
-1 L'inculpé peut être astreint à des obligations telles que résider en un lieu déterminé, se présenter régulièrement à un office déterminé, s'abstenir de certains actes, suivre un traitement médical. 2 Un service officiel ou privé peut être chargé d'apporter son assistance à l'inculpé. 3 Le juge d'instruction ou la Chambre d'accusation peut, à la requête de l'inculpé, revoir en tout temps ces obligations.
+1 L’inculpé peut être astreint à des obligations telles que résider en un lieu déterminé, se présenter régulièrement à un office déterminé, s’abstenir de certains actes, suivre un traitement médical. 2 Un service officiel ou privé peut être chargé d’apporter son assistance à l’inculpé. 3 Le juge d’instruction ou la Chambre d’accusation peut, à la requête de l’inculpé, revoir en tout temps ces obligations.
 
 ##### Art. 158 Exécution de la décision de mise en liberté <a id="art-158"></a>
 
-1 Le procureur général pourvoit à l'exécution de la décision de mise en liberté prise par la Chambre d'accusation. 2 L'inculpé doit prendre l'engagement de se présenter à toute convocation.
+1 Le procureur général pourvoit à l’exécution de la décision de mise en liberté prise par la Chambre d’accusation. 2 L’inculpé doit prendre l’engagement de se présenter à toute convocation.
 
 ##### Art. 159 Fin de la liberté provisoire <a id="art-159"></a>
 
-1 Une fois la cause appelée à l'audience de jugement, les tribunaux peuvent, après avoir entendu les parties, mettre fin à la liberté provisoire par une décision motivée rendue en audience publique. 2 Devant les juridictions siégeant avec le concours du jury, cette compétence est réservée à la cour.
+1 Une fois la cause appelée à l’audience de jugement, les tribunaux peuvent, après avoir entendu les parties, mettre fin à la liberté provisoire par une décision motivée rendue en audience publique. 2 Devant les juridictions siégeant avec le concours du jury, cette compétence est réservée à la cour.
 
 ##### Art. 160 Réincarcération <a id="art-160"></a>
 
-Lorsque apparaissent des faits nouveaux, des charges nouvelles de nature à justifier la mise en détention, ou lorsque des besoins nouveaux de l'information l'exigent, le juge d'instruction, en application des articles 33 et 34, peut faire réincarcérer l'inculpé.
+Lorsque apparaissent des faits nouveaux, des charges nouvelles de nature à justifier la mise en détention, ou lorsque des besoins nouveaux de l’information l’exigent, le juge d’instruction, en application des articles 33 et 34, peut faire réincarcérer l’inculpé.
 
 ##### Art. 161(9) Libération des sûretés <a id="art-161"></a>
 
-Les sûretés sont dégagées si la liberté provisoire prend fin, ou en cas de classement, de non-lieu, d'acquittement, de prescription, d'irresponsabilité constatée selon l'article 315, de décès, ou lorsque l'inculpé s'est présenté aux actes de procédure et pour l'exécution du jugement.
+Les sûretés sont dégagées si la liberté provisoire prend fin, ou en cas de classement, de non-lieu, d’acquittement, de prescription, d’irresponsabilité constatée selon l’article 315, de décès, ou lorsque l’inculpé s’est présenté aux actes de procédure et pour l’exécution du jugement.
 
 ##### Art. 162 Exécution des sûretés <a id="art-162"></a>
 
-1 Si l'inculpé mis en liberté moyennant sûretés se soustrait systématiquement aux actes de la procédure ou à l'exécution du jugement, les sûretés, sur décision du procureur général, sont échues et les engagements prévus à l'article 156 sont exécutoires. 2 La décision du procureur général est sommairement motivée. Elle est communiquée par écrit aux parties et, cas échéant, au tiers qui a déposé les sûretés en son nom propre. (31) 3 La procédure de recours est réglée par les articles 190 à 196.
+1 Si l’inculpé mis en liberté moyennant sûretés se soustrait systématiquement aux actes de la procédure ou à l’exécution du jugement, les sûretés, sur décision du procureur général, sont échues et les engagements prévus à l’article 156 sont exécutoires. 2 La décision du procureur général est sommairement motivée. Elle est communiquée par écrit aux parties et, cas échéant, au tiers qui a déposé les sûretés en son nom propre. (31) 3 La procédure de recours est réglée par les articles 190 à 196.
 
 ##### Art. 163 Garde et affectation des sûretés <a id="art-163"></a>
 
-1 Le procureur général affecte les sûretés, en règle générale, dans l'ordre suivant, au paiement :
+1 Le procureur général affecte les sûretés, en règle générale, dans l’ordre suivant, au paiement :
 
-- a) des frais d'expertise avancés par la partie civile;
+- a) des frais d’expertise avancés par la partie civile;
 - b) des frais de justice;
 - c) des honoraires taxés du défenseur;
 - d) des réparations allouées par un jugement à la partie civile;
 - e) des amendes.
 
-2 Le surplus reste acquis à l'Etat. 3 La décision du procureur général est sommairement motivée et communiquée par écrit aux parties. 4 La procédure de recours est réglée par les articles 190 à 196.
+2 Le surplus reste acquis à l’Etat. 3 La décision du procureur général est sommairement motivée et communiquée par écrit aux parties. 4 La procédure de recours est réglée par les articles 190 à 196.
 
-### Chapitre IV Administration des preuves au cours de l'instruction préparatoire
+### Chapitre IV Administration des preuves au cours de l’instruction préparatoire
 
-#### Section 1 Pouvoirs d'investigation du juge d'instruction
+#### Section 1 Pouvoirs d’investigation du juge d’instruction
 
 ##### Art. 164 Règle générale <a id="art-164"></a>
 
-Le juge d'instruction recourt à tous les moyens de preuve prévus par le présent code, dans la mesure où ils paraissent utiles à la découverte de la vérité.
+Le juge d’instruction recourt à tous les moyens de preuve prévus par le présent code, dans la mesure où ils paraissent utiles à la découverte de la vérité.
 
 ##### Art. 165 Moyens prohibés <a id="art-165"></a>
 
-Le juge d'instruction ne doit utiliser aucun moyen coercitif, menaces, promesses, ni aucun autre moyen déloyal pour obtenir des aveux ou des déclarations.
+Le juge d’instruction ne doit utiliser aucun moyen coercitif, menaces, promesses, ni aucun autre moyen déloyal pour obtenir des aveux ou des déclarations.
 
-#### Section 2 Interrogatoire de l'inculpé
+#### Section 2 Interrogatoire de l’inculpé
 
-##### Art. 166 Droits de l'inculpé <a id="art-166"></a>
+##### Art. 166 Droits de l’inculpé <a id="art-166"></a>
 
-1 Le juge d'instruction attire l'attention de l'inculpé sur les dispositions des articles 29, 30 et 41. 2 Cet avis est inscrit au procès-verbal.
+1 Le juge d’instruction attire l’attention de l’inculpé sur les dispositions des articles 29, 30 et 41. 2 Cet avis est inscrit au procès-verbal.
 
-##### Art. 167 Etendue de l'interrogatoire <a id="art-167"></a>
+##### Art. 167 Etendue de l’interrogatoire <a id="art-167"></a>
 
-Le juge d'instruction interroge l'inculpé sur tous les faits à charge et à décharge, sur les circonstances et les mobiles de l'acte, sur ses antécédents et sa situation personnelle, ainsi que sur les participants à l'infraction.
+Le juge d’instruction interroge l’inculpé sur tous les faits à charge et à décharge, sur les circonstances et les mobiles de l’acte, sur ses antécédents et sa situation personnelle, ainsi que sur les participants à l’infraction.
 
 ##### Art. 168 Fréquence des interrogatoires <a id="art-168"></a>
 
-Le juge d'instruction peut interroger l'inculpé aussi souvent que cela est nécessaire ou l'entendre sur sa demande.
+Le juge d’instruction peut interroger l’inculpé aussi souvent que cela est nécessaire ou l’entendre sur sa demande.
 
 #### Section 3 Audition des témoins
 
 ##### Art. 169 Dispositions générales <a id="art-169"></a>
 
-Les dispositions des articles 42 à 64, à l'exception des articles 51 et 58, alinéa 2, sont applicables à l'audition des témoins devant le juge d'instruction.
+Les dispositions des articles 42 à 64, à l’exception des articles 51 et 58, alinéa 2, sont applicables à l’audition des témoins devant le juge d’instruction.
 
 ##### Art. 170 Citation <a id="art-170"></a>
 
-1 Toute personne citée devant le juge d'instruction doit l'être par lettre ou par mandat de comparution. 2 Exceptionnellement, la citation peut être faite par tout autre moyen permettant d'atteindre le témoin.
+1 Toute personne citée devant le juge d’instruction doit l’être par lettre ou par mandat de comparution. 2 Exceptionnellement, la citation peut être faite par tout autre moyen permettant d’atteindre le témoin.
 
 ##### Art. 171 Audition hors du canton <a id="art-171"></a>
 
-Si la personne est domiciliée ou réside hors du canton, le juge peut renoncer à la citer, et décerner une commission rogatoire pour qu'il soit procédé à son audition ou, si des circonstances particulières le justifient, se transporter auprès d'elle pour l'entendre.
+Si la personne est domiciliée ou réside hors du canton, le juge peut renoncer à la citer, et décerner une commission rogatoire pour qu’il soit procédé à son audition ou, si des circonstances particulières le justifient, se transporter auprès d’elle pour l’entendre.
 
 ##### Art. 172 Témoin empêché de comparaître <a id="art-172"></a>
 
-S'il est établi que la personne citée ne peut comparaître pour des raisons impérieuses, le juge peut se transporter en sa demeure pour recueillir sa déposition.
+S’il est établi que la personne citée ne peut comparaître pour des raisons impérieuses, le juge peut se transporter en sa demeure pour recueillir sa déposition.
 
-##### Art. 173 Forme de l'interrogatoire <a id="art-173"></a>
+##### Art. 173 Forme de l’interrogatoire <a id="art-173"></a>
 
-1 Le juge interroge le témoin et fait enregistrer par écrit sa déposition par le greffier. 2 La personne entendue signe le procès-verbal après l'avoir lu. Si elle ne veut ou ne peut lire ou signer, mention en est faite avec indication des motifs. 3 Chaque page du procès-verbal est signée par le juge, le greffier, le témoin et l'interprète.
+1 Le juge interroge le témoin et fait enregistrer par écrit sa déposition par le greffier. 2 La personne entendue signe le procès-verbal après l’avoir lu. Si elle ne veut ou ne peut lire ou signer, mention en est faite avec indication des motifs. 3 Chaque page du procès-verbal est signée par le juge, le greffier, le témoin et l’interprète.
 
 ##### Art. 174 Autres auditions <a id="art-174"></a>
 
-1 Les parties et leurs conseils peuvent demander au juge l'audition de nouveaux témoins, de témoins déjà entendus ou de toute autre personne dont l'audition peut être utile. 2 La requête précise les points sur lesquels l'audition ou la réaudition est demandée. 3 En cas de refus, la décision du juge est mentionnée au procès-verbal.
+1 Les parties et leurs conseils peuvent demander au juge l’audition de nouveaux témoins, de témoins déjà entendus ou de toute autre personne dont l’audition peut être utile. 2 La requête précise les points sur lesquels l’audition ou la réaudition est demandée. 3 En cas de refus, la décision du juge est mentionnée au procès-verbal.
 
 #### Section 4 Transport sur place
 
 ##### Art. 175 Principe <a id="art-175"></a>
 
-1 Le juge d'instruction peut se transporter sur les lieux pour y effectuer toutes constatations utiles. 2 Il dresse procès-verbal de ses opérations.
+1 Le juge d’instruction peut se transporter sur les lieux pour y effectuer toutes constatations utiles. 2 Il dresse procès-verbal de ses opérations.
 
 ##### Art. 176 Nouveau transport sur place <a id="art-176"></a>
 
-Si le juge d'instruction s'est rendu sur place avant l'information contradictoire, ou lorsque celle-ci est suspendue, il doit, à la demande d'une des parties, s'y transporter à nouveau après les avoir dûment convoquées.
+Si le juge d’instruction s’est rendu sur place avant l’information contradictoire, ou lorsque celle-ci est suspendue, il doit, à la demande d’une des parties, s’y transporter à nouveau après les avoir dûment convoquées.
 
-##### Art. 177 Présence de témoins ou d'experts <a id="art-177"></a>
+##### Art. 177 Présence de témoins ou d’experts <a id="art-177"></a>
 
-Lorsqu'il se transporte sur les lieux, le juge d'instruction peut se faire accompagner d'experts ou convoquer ceux des témoins qui peuvent utilement être entendus sur place.
+Lorsqu’il se transporte sur les lieux, le juge d’instruction peut se faire accompagner d’experts ou convoquer ceux des témoins qui peuvent utilement être entendus sur place.
 
 #### Section 5 Visites domiciliaires, perquisitions et saisies
 
 ##### Art. 178 Principe et autorité compétente <a id="art-178"></a>
 
-1 Toutes les fois que, pour assurer l'instruction d'une procédure pénale, une visite domiciliaire ou une perquisition est indispensable, le juge d'instruction peut y procéder en tous lieux où la recherche de la vérité l'exige. 2 Il veille à ce que le secret professionnel visé à l'article 47 et le secret rédactionnel visé à l'article 47A soient sauvegardés. (27) 3 Le juge d'instruction peut exceptionnellement déléguer par écrit le pouvoir de pratiquer ces mesures au chef de la police ou à un officier de police. (9) 4 Le magistrat ou le fonctionnaire qualifié pour procéder à une visite domiciliaire ou à une perquisition peut se faire accompagner d'agents de la police. (9) 5 Les mesures définies au premier alinéa peuvent, sous la menace de la peine prévue à l'article 292 du code pénal suisse, du 21 décembre 1937, être assorties de l'injonction d'en taire l'existence pour une durée de trois mois au plus, renouvelable.(31)
+1 Toutes les fois que, pour assurer l’instruction d’une procédure pénale, une visite domiciliaire ou une perquisition est indispensable, le juge d’instruction peut y procéder en tous lieux où la recherche de la vérité l’exige. 2 Il veille à ce que le secret professionnel visé à l'article 47 et le secret rédactionnel visé à l'article 47A soient sauvegardés. (27) 3 Le juge d’instruction peut exceptionnellement déléguer par écrit le pouvoir de pratiquer ces mesures au chef de la police ou à un officier de police. (9) 4 Le magistrat ou le fonctionnaire qualifié pour procéder à une visite domiciliaire ou à une perquisition peut se faire accompagner d’agents de la police. (9) 5 Les mesures définies au premier alinéa peuvent, sous la menace de la peine prévue à l'article 292 du code pénal suisse, du 21 décembre 1937, être assorties de l'injonction d'en taire l'existence pour une durée de trois mois au plus, renouvelable.(31)
 
 ##### Art. 179 Conditions de temps <a id="art-179"></a>
 
 1 La visite domiciliaire et la perquisition doivent être faites de jour, et peuvent être poursuivies de nuit. 2 Toutefois, elles peuvent être faites de nuit :
 
-- a) en cas de flagrant délit, de sinistre, d'appel parti de l'intérieur ou de réquisition de celui qui occupe le domicile;
-- b) lorsqu'il s'agit d'un lieu servant à une activité délictueuse ou d'un lieu public.
+- a) en cas de flagrant délit, de sinistre, d’appel parti de l’intérieur ou de réquisition de celui qui occupe le domicile;
+- b) lorsqu’il s’agit d’un lieu servant à une activité délictueuse ou d’un lieu public.
 
-3 Dans les cas énumérés à l'alinéa 2, la visite domiciliaire ou la perquisition peut être opérée par tout magistrat ou fonctionnaire à qui le présent titre confère le pouvoir de décerner le mandat d'amener.
+3 Dans les cas énumérés à l’alinéa 2, la visite domiciliaire ou la perquisition peut être opérée par tout magistrat ou fonctionnaire à qui le présent titre confère le pouvoir de décerner le mandat d’amener.
 
 ##### Art. 180 Conditions et forme <a id="art-180"></a>
 
-La visite domiciliaire et la perquisition doivent être faites en présence de celui qui occupe le domicile ou de son représentant; en cas d‘absence ou en cas de refus d'accompagner le magistrat ou de désigner un représentant, il est passé outre.
+La visite domiciliaire et la perquisition doivent être faites en présence de celui qui occupe le domicile ou de son représentant; en cas d‘absence ou en cas de refus d’accompagner le magistrat ou de désigner un représentant, il est passé outre.
 
 ##### Art. 181(9) Saisie <a id="art-181"></a>
 
-Par le juge d'instruction 1 Le juge d'instruction saisit les objets et les valeurs susceptibles d'être confisqués ou réalisés en exécution d'une créance compensatrice. Il saisit en outre les objets et les documents utiles à la manifestation de la vérité.(31) 2 Il veille à ce que le secret professionnel visé à l'article 47 et le secret rédactionnel visé à l'article 47A soient sauvegardés. (27) 3 Le juge d'instruction dresse un inventaire des objets, des documents et des valeurs saisis et les conserve, s'il y a lieu, pour être mis à la disposition de la justice jusqu'à droit jugé. (31) 4 Les mesures définies au premier alinéa peuvent, sous la menace de la peine prévue à l'article 292 du code pénal suisse, du 21 décembre 1937, être assorties de l'injonction d'en taire l'existence pour une durée de trois mois au plus, renouvelable.(31)
+Par le juge d’instruction 1 Le juge d’instruction saisit les objets et les valeurs susceptibles d'être confisqués ou réalisés en exécution d’une créance compensatrice. Il saisit en outre les objets et les documents utiles à la manifestation de la vérité.(31) 2 Il veille à ce que le secret professionnel visé à l'article 47 et le secret rédactionnel visé à l'article 47A soient sauvegardés. (27) 3 Le juge d'instruction dresse un inventaire des objets, des documents et des valeurs saisis et les conserve, s’il y a lieu, pour être mis à la disposition de la justice jusqu’à droit jugé. (31) 4 Les mesures définies au premier alinéa peuvent, sous la menace de la peine prévue à l'article 292 du code pénal suisse, du 21 décembre 1937, être assorties de l'injonction d'en taire l'existence pour une durée de trois mois au plus, renouvelable.(31)
 
 ##### Art. 181A(13) Garantie du paiement des frais <a id="art-181a"></a>
 
-1 Pour garantir le paiement des frais de l'Etat, le juge d'instruction peut saisir les biens de l'inculpé à concurrence de leur montant présumé lorsque ce dernier dépasse 10 000 F. 2 Toutefois, la saisie n'est possible qu'à hauteur de 100 000 F au maximum. 3 Elle ne peut porter que sur des biens saisissables au sens de la loi fédérale sur la poursuite pour dettes et la faillite. 4 Le procès-verbal de saisie est notifié à l'inculpé conformément à l'article 22, alinéa 2. Les tiers en reçoivent copie dans la mesure où ils sont concernés. 5 Lorsqu'un tiers établit son droit de propriété sur un bien saisi, ce dernier ou, le cas échéant, le produit de sa réalisation moins les frais, lui est restitué. La revendication doit intervenir au plus tard dans l'année qui suit la réalisation.
+1 Pour garantir le paiement des frais de l’Etat, le juge d’instruction peut saisir les biens de l’inculpé à concurrence de leur montant présumé lorsque ce dernier dépasse 10 000 F. 2 Toutefois, la saisie n’est possible qu’à hauteur de 100 000 F au maximum. 3 Elle ne peut porter que sur des biens saisissables au sens de la loi fédérale sur la poursuite pour dettes et la faillite. 4 Le procès-verbal de saisie est notifié à l’inculpé conformément à l’article 22, alinéa 2. Les tiers en reçoivent copie dans la mesure où ils sont concernés. 5 Lorsqu’un tiers établit son droit de propriété sur un bien saisi, ce dernier ou, le cas échéant, le produit de sa réalisation moins les frais, lui est restitué. La revendication doit intervenir au plus tard dans l’année qui suit la réalisation.
 
-##### Art. 182 Par d'autres personnes <a id="art-182"></a>
+##### Art. 182 Par d’autres personnes <a id="art-182"></a>
 
-Celui qui est autorisé à effectuer une visite domiciliaire ou une perquisition a le droit, à l'occasion de celles-ci, de procéder aux saisies nécessaires dans les cas et selon les formes prévues par la loi.
+Celui qui est autorisé à effectuer une visite domiciliaire ou une perquisition a le droit, à l’occasion de celles-ci, de procéder aux saisies nécessaires dans les cas et selon les formes prévues par la loi.
 
-#### Section 6 Vérification d'écriture
+#### Section 6 Vérification d’écriture
 
 ##### Art. 183 Saisie de la pièce arguée de faux <a id="art-183"></a>
 
-Lorsqu'une pièce est arguée de faux, le juge d'instruction la saisit.
+Lorsqu’une pièce est arguée de faux, le juge d’instruction la saisit.
 
 ##### Art. 184 Pièces de comparaison <a id="art-184"></a>
 
-1 L'inculpé peut être requis par le juge d'instruction de former un corps d'écriture. En cas de refus, il en est fait mention. 2 Le juge d'instruction peut également inviter toute autre personne à former un corps d'écriture pouvant servir à établir si la pièce est fausse et à identifier l'auteur du faux. En cas de refus sans motif légitime, la personne est passible des peines prévues à l'article 52. Le recours prévu par l'article 54 lui est ouvert.(31)
+1 L’inculpé peut être requis par le juge d’instruction de former un corps d’écriture. En cas de refus, il en est fait mention. 2 Le juge d’instruction peut également inviter toute autre personne à former un corps d’écriture pouvant servir à établir si la pièce est fausse et à identifier l’auteur du faux. En cas de refus sans motif légitime, la personne est passible des peines prévues à l’article 52. Le recours prévu par l'article 54 lui est ouvert.(31)
 
 ##### Section 7(31)
 
 ##### [Art. 184A, 184B](31) <a id="art-184a"></a>
 
-### Chapitre V Clôture de l'instruction préparatoire
+### Chapitre V Clôture de l’instruction préparatoire
 
 #### Art. 185(4) Communication de la procédure ou ordonnance de condamnation <a id="art-185"></a>
 
-1 Dès que l'instruction préparatoire lui paraît terminée, le juge d'instruction communique le dossier au procureur général et avertit par écrit les autres parties de cette décision. 2 Le juge d'instruction peut rendre une ordonnance de condamnation conformément aux dispositions des articles 218 à 218F. (31)
+1 Dès que l’instruction préparatoire lui paraît terminée, le juge d’instruction communique le dossier au procureur général et avertit par écrit les autres parties de cette décision. 2 Le juge d'instruction peut rendre une ordonnance de condamnation conformément aux dispositions des articles 218 à 218F. (31)
 
-### Chapitre VI Chambre d'accusation
+### Chapitre VI Chambre d’accusation
 
-#### Section 1 Prolongation du mandat d'arrêt
+#### Section 1 Prolongation du mandat d’arrêt
 
 ##### Art. 186 Demande <a id="art-186"></a>
 
-1 Lorsque la Chambre d'accusation est saisie d'une demande de prolongation de la détention, elle l'examine dans sa plus prochaine audience. 2 La Chambre d'accusation entend les parties et les conseils qui comparaissent. En cas d'absence de l'une ou l'autre des parties, elle entend les conseils. (9)
+1 Lorsque la Chambre d’accusation est saisie d’une demande de prolongation de la détention, elle l’examine dans sa plus prochaine audience. 2 La Chambre d’accusation entend les parties et les conseils qui comparaissent. En cas d’absence de l’une ou l’autre des parties, elle entend les conseils. (9)
 
 ##### Art. 186A(15) Huis clos <a id="art-186a"></a>
 
-1 La Chambre d'accusation siège et statue en Chambre du conseil si la demande en est faite :
+1 La Chambre d’accusation siège et statue en Chambre du conseil si la demande en est faite :
 
-- a) par l'inculpé;
-- b) par la victime d'une infraction contre l'intégrité sexuelle.
+- a) par l’inculpé;
+- b) par la victime d’une infraction contre l’intégrité sexuelle.
 
-2 Préalablement à l'audience, elle informe de ce droit les personnes visées à l'alinéa 1.
+2 Préalablement à l’audience, elle informe de ce droit les personnes visées à l’alinéa 1.
 
 ##### Art. 187 Décision de la chambre <a id="art-187"></a>
 
-1 Si les conditions posées par l'article 35 sont réunies, la Chambre d'accusation autorise la prolongation de la détention. 2 En cas de refus, elle ordonne que l'inculpé soit remis immédiatement en liberté.
+1 Si les conditions posées par l’article 35 sont réunies, la Chambre d’accusation autorise la prolongation de la détention. 2 En cas de refus, elle ordonne que l’inculpé soit remis immédiatement en liberté.
 
 #### Section 2 Procédure en cas de secret ou de suspension des droits des parties (31)
 
@@ -1080,21 +1080,21 @@ La Chambre d'accusation siège et statue en Chambre du conseil :
 
 ##### Art. 189 Débats <a id="art-189"></a>
 
-La Chambre d'accusation entend le Ministère public, la partie civile et la défense.
+La Chambre d’accusation entend le Ministère public, la partie civile et la défense.
 
-#### Section 3 Procédure de recours contre les décisions du procureur général et les ordonnances du juge d'instruction
+#### Section 3 Procédure de recours contre les décisions du procureur général et les ordonnances du juge d’instruction
 
 ##### Art. 190(9) Recours <a id="art-190"></a>
 
-Contre les décisions du juge d'instruction 1 Les parties peuvent recourir à la Chambre d'accusation contre les décisions du juge d'instruction. Le silence prolongé ou le refus de statuer, sans droit, est assimilé à une décision. 2 Toutefois, le recours dirigé contre les actes d'instruction ordonnés en application des articles 63, 65, 76, 78, 168, 169, 171, 172, 175, 177, 183 et 184 n'est pas recevable avant la communication du dossier au procureur général.(31) 3 Dans tous les cas, le recours est immédiatement recevable contre le refus d'un acte d'instruction ou si l'ordonnance a été notifiée aux parties conformément à l'article 22, alinéa 2.
+Contre les décisions du juge d’instruction 1 Les parties peuvent recourir à la Chambre d’accusation contre les décisions du juge d’instruction. Le silence prolongé ou le refus de statuer, sans droit, est assimilé à une décision. 2 Toutefois, le recours dirigé contre les actes d'instruction ordonnés en application des articles 63, 65, 76, 78, 168, 169, 171, 172, 175, 177, 183 et 184 n'est pas recevable avant la communication du dossier au procureur général.(31) 3 Dans tous les cas, le recours est immédiatement recevable contre le refus d’un acte d’instruction ou si l’ordonnance a été notifiée aux parties conformément à l’article 22, alinéa 2.
 
 ##### Art. 190A(31)Contre les décisions du procureur général <a id="art-190a"></a>
 
 1 Les parties peuvent recourir à la Chambre d'accusation contre les décisions du procureur général fondées sur les articles 32, 90, 96, 110, alinéa 1, 112A, 114B, 115A, 116, 161 à 163, 179, alinéa 3, 182 et 198. 2 Dans le cas visé par l'article 10 d de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, les parties peuvent également recourir contre les décisions du procureur général fondées sur les articles 115, alinéa 3, 199 et 200.
 
-##### Art. 190B(9) En matière d'ordonnance de condamnation <a id="art-190b"></a>
+##### Art. 190B(9) En matière d’ordonnance de condamnation <a id="art-190b"></a>
 
-1 Lorsqu'une ordonnance de condamnation est rendue, le recours n'est plus ouvert pour les infractions qu'elle concerne, l'opposition seule étant possible. 2 Demeure réservé le cas visé par l'article 10 d de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991. (31)
+1 Lorsqu’une ordonnance de condamnation est rendue, le recours n’est plus ouvert pour les infractions qu’elle concerne, l’opposition seule étant possible. 2 Demeure réservé le cas visé par l'article 10 d de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991. (31)
 
 ##### Art. 190C(31) <a id="art-190c"></a>
 
@@ -1116,19 +1116,19 @@ Contre les décisions du juge d'instruction 1 Les parties peuvent recourir à la
 
 ##### Art. 193(9) Effet suspensif <a id="art-193"></a>
 
-Le recours, sauf dans le cas de l'article 163, n'a d'effet suspensif que si le président de la Chambre d'accusation le décide.
+Le recours, sauf dans le cas de l’article 163, n’a d’effet suspensif que si le président de la Chambre d’accusation le décide.
 
 ##### Art. 193A(15) Recours tardif <a id="art-193a"></a>
 
-1 Le président de la Chambre d'accusation vérifie si le recours a été formé en temps utile. 2 Si tel n'est pas le cas, il déclare le recours irrecevable.
+1 Le président de la Chambre d’accusation vérifie si le recours a été formé en temps utile. 2 Si tel n’est pas le cas, il déclare le recours irrecevable.
 
 ##### Art. 193B(15) Recours irrecevables ou manifestement mal fondés <a id="art-193b"></a>
 
-1 La Chambre d'accusation peut, à l'unanimité, décider d'emblée de ne pas examiner le fond des recours manifestement irrecevables, ou rejeter ceux qu'elle considère, sans hésiter, comme mal fondés, sans échange d'écritures ni débat. 2 L'ordonnance est motivée sommairement.
+1 La Chambre d’accusation peut, à l’unanimité, décider d’emblée de ne pas examiner le fond des recours manifestement irrecevables, ou rejeter ceux qu’elle considère, sans hésiter, comme mal fondés, sans échange d’écritures ni débat. 2 L’ordonnance est motivée sommairement.
 
-##### Art. 194(15) Echange d'écritures <a id="art-194"></a>
+##### Art. 194(15) Echange d’écritures <a id="art-194"></a>
 
-1 Si le recours ne paraît pas manifestement irrecevable ou mal fondé, le président de la Chambre d'accusation le communique aux autres parties ainsi qu'au magistrat qui a rendu la décision attaquée, en leur fixant un délai de 10 jours pour présenter leurs observations écrites. 2 Les pièces invoquées à l'appui des observations sont jointes. (31)
+1 Si le recours ne paraît pas manifestement irrecevable ou mal fondé, le président de la Chambre d’accusation le communique aux autres parties ainsi qu’au magistrat qui a rendu la décision attaquée, en leur fixant un délai de 10 jours pour présenter leurs observations écrites. 2 Les pièces invoquées à l'appui des observations sont jointes. (31)
 
 ##### Art. 194A(15) Ecritures à refaire <a id="art-194a"></a>
 
@@ -1136,25 +1136,25 @@ Les écritures illisibles, inconvenantes ou prolixes sont renvoyées à la parti
 
 ##### Art. 195(15) Plaidoiries <a id="art-195"></a>
 
-1 A l'issue de l'échange d'écritures, la Chambre d'accusation demande aux parties si elles entendent plaider. 2 Si l'une des parties en fait la demande, les parties et leurs conseils sont convoqués par écrit pour une prochaine audience. 3 Les parties ne sont pas tenues de comparaître en personne à l'audience de plaidoiries.
+1 A l’issue de l’échange d’écritures, la Chambre d’accusation demande aux parties si elles entendent plaider. 2 Si l’une des parties en fait la demande, les parties et leurs conseils sont convoqués par écrit pour une prochaine audience. 3 Les parties ne sont pas tenues de comparaître en personne à l’audience de plaidoiries.
 
 ##### Art. 196(15) Audiences et décisions <a id="art-196"></a>
 
-1 Lorsque la procédure n'est pas devenue contradictoire ou lorsque le recours vise une personne qui n'est pas inculpée, la Chambre d'accusation siège et statue en Chambre du conseil. 2 Dans les cas des articles 116, 130, 137 et 198, la personne qui fait l'objet de dénonciation, de la plainte ou de l'instruction peut requérir que l'audience soit publique, sous réserve de l'alinéa 3. 3 Si la victime d'une infraction contre l'intégrité sexuelle ou un inculpé en fait la demande, la Chambre d'accusation siège et statue en Chambre du conseil. 4 Dans le cas de l'article 114B, elle siège en Chambre du conseil et statue en dernier ressort en audience publique. 5 Une copie de l'ordonnance de la Chambre d'accusation est jointe à la procédure.
+1 Lorsque la procédure n’est pas devenue contradictoire ou lorsque le recours vise une personne qui n’est pas inculpée, la Chambre d’accusation siège et statue en Chambre du conseil. 2 Dans les cas des articles 116, 130, 137 et 198, la personne qui fait l’objet de dénonciation, de la plainte ou de l’instruction peut requérir que l’audience soit publique, sous réserve de l’alinéa 3. 3 Si la victime d’une infraction contre l’intégrité sexuelle ou un inculpé en fait la demande, la Chambre d’accusation siège et statue en Chambre du conseil. 4 Dans le cas de l’article 114B, elle siège en Chambre du conseil et statue en dernier ressort en audience publique. 5 Une copie de l’ordonnance de la Chambre d’accusation est jointe à la procédure.
 
 ##### Section 4(9) Décision du procureur général quand la procédure est terminée
 
 ###### Art. 197 Examen du dossier par le procureur général <a id="art-197"></a>
 
-Le procureur général examine le dossier qui lui a été communiqué par le juge d'instruction. Il peut requérir un complément d'enquête.
+Le procureur général examine le dossier qui lui a été communiqué par le juge d’instruction. Il peut requérir un complément d’enquête.
 
 ###### Art. 197A(24) Médiation pénale <a id="art-197a"></a>
 
-1 Le procureur général peut requérir une médiation en faisant appel à un médiateur pénal au sens des articles 156 et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941. Il en informe les parties en cause ou leur conseil par écrit, en précisant la portée de la médiation. 2 L'article 115B, alinéas 2 à 7, est applicable.
+1 Le procureur général peut requérir une médiation en faisant appel à un médiateur pénal au sens des articles 156 et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941. Il en informe les parties en cause ou leur conseil par écrit, en précisant la portée de la médiation. 2 L’article 115B, alinéas 2 à 7, est applicable.
 
 ###### Art. 198(4) Classement <a id="art-198"></a>
 
-1 Lorsqu'il existe un obstacle à l'exercice de l'action publique, que les faits ne sont pas constitutifs d'une infraction ou que les circonstances ne justifient pas l'exercice de l'action publique, le procureur général classe l'affaire, sous réserve de faits nouveaux ou de circonstances nouvelles.(31) 2 En cas de recours, la chambre peut renvoyer la procédure au juge d'instruction, maintenir le classement ou ordonner au procureur général de prendre des réquisitions motivées.
+1 Lorsqu'il existe un obstacle à l'exercice de l'action publique, que les faits ne sont pas constitutifs d'une infraction ou que les circonstances ne justifient pas l'exercice de l'action publique, le procureur général classe l'affaire, sous réserve de faits nouveaux ou de circonstances nouvelles.(31) 2 En cas de recours, la chambre peut renvoyer la procédure au juge d’instruction, maintenir le classement ou ordonner au procureur général de prendre des réquisitions motivées.
 
 ###### Art. 198A(31) Ordonnance de condamnation <a id="art-198a"></a>
 
@@ -1162,42 +1162,42 @@ Le procureur général peut rendre une ordonnance de condamnation conformément 
 
 ###### Art. 199 Renvoi au Tribunal de police <a id="art-199"></a>
 
-Lorsqu'il s'agit d'infractions relevant de la compétence du Tribunal de police et que le procureur général estime devoir poursuivre la procédure, il saisit ce tribunal.
+Lorsqu’il s’agit d’infractions relevant de la compétence du Tribunal de police et que le procureur général estime devoir poursuivre la procédure, il saisit ce tribunal.
 
 ###### Art. 200 Réquisitions du procureur général <a id="art-200"></a>
 
-1 S'il s'agit d'autres infractions, et sous réserve de l'article 335, le procureur général rédige ses réquisitions et saisit la Chambre d'accusation. 2 Les réquisitions du procureur général contiennent :
+1 S’il s’agit d’autres infractions, et sous réserve de l’article 335, le procureur général rédige ses réquisitions et saisit la Chambre d’accusation. 2 Les réquisitions du procureur général contiennent :
 
-- a) l'identité de l'accusé;
-- b) les faits retenus contre l'accusé et leur qualification juridique;
+- a) l’identité de l’accusé;
+- b) les faits retenus contre l’accusé et leur qualification juridique;
 - c) les dispositions légales réprimant ces faits. (19)
 
-##### Section 5(9) Ordonnance de la Chambre d'accusation saisie des réquisitions du procureur général
+##### Section 5(9) Ordonnance de la Chambre d’accusation saisie des réquisitions du procureur général
 
 ###### Art. 201 Procédure <a id="art-201"></a>
 
-1 La Chambre d'accusation convoque par écrit les parties et leurs conseils pour une prochaine audience en les informant qu'elles peuvent prendre connaissance des réquisitions du procureur général au greffe de la Chambre d'accusation. 2 La partie civile n'est pas tenue de comparaître en personne. 3 L'inculpé doit comparaître personnellement, mais la chambre peut autoriser son conseil à le représenter s'il en est fait la demande. 4 La chambre doit renvoyer la cause à une séance ultérieure pour que l'inculpé justifie d'un empêchement légitime, si cet empêchement a été allégué et que le conseil n'a pas été autorisé à représenter l'inculpé. 5 Après la lecture des réquisitions, la chambre entend les parties et les conseils qui comparaissent. En cas d'absence de l'une ou l'autre des parties, elle entend les conseils. (9)
+1 La Chambre d’accusation convoque par écrit les parties et leurs conseils pour une prochaine audience en les informant qu’elles peuvent prendre connaissance des réquisitions du procureur général au greffe de la Chambre d’accusation. 2 La partie civile n’est pas tenue de comparaître en personne. 3 L’inculpé doit comparaître personnellement, mais la chambre peut autoriser son conseil à le représenter s’il en est fait la demande. 4 La chambre doit renvoyer la cause à une séance ultérieure pour que l’inculpé justifie d’un empêchement légitime, si cet empêchement a été allégué et que le conseil n’a pas été autorisé à représenter l’inculpé. 5 Après la lecture des réquisitions, la chambre entend les parties et les conseils qui comparaissent. En cas d’absence de l’une ou l’autre des parties, elle entend les conseils. (9)
 
 ###### Art. 201A(15) Audiences et décisions <a id="art-201a"></a>
 
-1 La Chambre d'accusation siège et statue en Chambre du conseil si la demande en est faite :
+1 La Chambre d’accusation siège et statue en Chambre du conseil si la demande en est faite :
 
-- a) par l'inculpé;
-- b) par la victime d'une infraction contre l'intégrité sexuelle.
+- a) par l’inculpé;
+- b) par la victime d’une infraction contre l’intégrité sexuelle.
 
-2 En cas de pluralité d'inculpés, la demande de l'un d'eux suffit. 3 Préalablement à l'audience, elle informe de ce droit les personnes visées à l'alinéa 1.
+2 En cas de pluralité d’inculpés, la demande de l’un d’eux suffit. 3 Préalablement à l’audience, elle informe de ce droit les personnes visées à l’alinéa 1.
 
 ###### Art. 202 Ordonnance <a id="art-202"></a>
 
-Délai 1 L'ordonnance de la Chambre d'accusation doit être rendue dans le plus bref délai possible et au maximum dans les 14 jours qui suivent la clôture des débats. 2 Après lecture de l'ordonnance et s'il y a lieu, le président avertit les parties qu'elles peuvent se pourvoir en cassation dans le délai de 30 jours suivant la notification de la décision. (31)
+Délai 1 L’ordonnance de la Chambre d’accusation doit être rendue dans le plus bref délai possible et au maximum dans les 14 jours qui suivent la clôture des débats. 2 Après lecture de l'ordonnance et s'il y a lieu, le président avertit les parties qu'elles peuvent se pourvoir en cassation dans le délai de 30 jours suivant la notification de la décision. (31)
 
-###### Art. 203(4) Renvoi au procureur général ou au juge d'instruction <a id="art-203"></a>
+###### Art. 203(4) Renvoi au procureur général ou au juge d’instruction <a id="art-203"></a>
 
-1 Lorsqu'elle retient qu'une instruction préparatoire est nécessaire, la Chambre d'accusation renvoie la procédure au procureur général pour qu'il en requière l'ouverture. 2 Si elle estime que l'instruction doit être complétée, la chambre ordonne le renvoi de la procédure au juge d'instruction.
+1 Lorsqu’elle retient qu’une instruction préparatoire est nécessaire, la Chambre d’accusation renvoie la procédure au procureur général pour qu’il en requière l’ouverture. 2 Si elle estime que l’instruction doit être complétée, la chambre ordonne le renvoi de la procédure au juge d’instruction.
 
 ###### Art. 204 Non-lieu <a id="art-204"></a>
 
-1 Lorsque la Chambre d'accusation ne trouve pas des indices suffisants de culpabilité, ou lorsqu'elle estime que les faits ne peuvent constituer une infraction, elle rend une ordonnance de non-lieu. 2 Si l'inculpé est détenu, elle ordonne qu'il soit immédiatement remis en liberté, s'il n'est retenu pour une autre cause.
+1 Lorsque la Chambre d’accusation ne trouve pas des indices suffisants de culpabilité, ou lorsqu’elle estime que les faits ne peuvent constituer une infraction, elle rend une ordonnance de non-lieu. 2 Si l’inculpé est détenu, elle ordonne qu’il soit immédiatement remis en liberté, s’il n’est retenu pour une autre cause.
 
 ###### Art. 205(31)Inculpé irresponsable <a id="art-205"></a>
 
@@ -1205,27 +1205,27 @@ Si l'ordonnance de non-lieu est fondée sur l'irresponsabilité de l'inculpé, l
 
 ###### Art. 206 Conséquences du non-lieu <a id="art-206"></a>
 
-1 La partie en faveur de laquelle la Chambre d'accusation a rendu une ordonnance de non-lieu ne peut plus être traduite pour le même fait devant la Cour d'assises, la Cour correctionnelle ou le Tribunal de police.(9) 2 Toutefois, si de nouvelles charges se révèlent, l'information peut être reprise. 3 Les dispositions du titre VII règlent le principe et la procédure en matière d'indemnité pouvant être demandée par la partie qui a bénéficié d'un non-lieu. (9)
+1 La partie en faveur de laquelle la Chambre d’accusation a rendu une ordonnance de non-lieu ne peut plus être traduite pour le même fait devant la Cour d’assises, la Cour correctionnelle ou le Tribunal de police.(9) 2 Toutefois, si de nouvelles charges se révèlent, l’information peut être reprise. 3 Les dispositions du titre VII règlent le principe et la procédure en matière d’indemnité pouvant être demandée par la partie qui a bénéficié d’un non-lieu. (9)
 
 ###### Art. 207 Ordonnance de renvoi <a id="art-207"></a>
 
-Si la Chambre d'accusation retient qu'il y a prévention suffisante, elle renvoie l'inculpé devant la juridiction compétente.
+Si la Chambre d’accusation retient qu’il y a prévention suffisante, elle renvoie l’inculpé devant la juridiction compétente.
 
-###### Art. 208 Connexité d'infractions ou pluralité d'inculpés <a id="art-208"></a>
+###### Art. 208 Connexité d’infractions ou pluralité d’inculpés <a id="art-208"></a>
 
-1 La Chambre d'accusation statue par une seule et même ordonnance sur les infractions connexes pour lesquelles le Ministère public présente simultanément des réquisitions. 2 En cas de défaut d'un ou de plusieurs inculpés, la chambre peut disjoindre la procédure en ce qui les concerne.
+1 La Chambre d’accusation statue par une seule et même ordonnance sur les infractions connexes pour lesquelles le Ministère public présente simultanément des réquisitions. 2 En cas de défaut d’un ou de plusieurs inculpés, la chambre peut disjoindre la procédure en ce qui les concerne.
 
 ###### Art. 209(9) Infractions relevant de juridictions différentes <a id="art-209"></a>
 
-Lorsque les infractions connexes relèvent de la compétence de la Cour correctionnelle, la Chambre d'accusation peut renvoyer tous les inculpés devant la Cour correctionnelle avec jury, si l'un d'eux a fait choix de cette juridiction.
+Lorsque les infractions connexes relèvent de la compétence de la Cour correctionnelle, la Chambre d’accusation peut renvoyer tous les inculpés devant la Cour correctionnelle avec jury, si l’un d’eux a fait choix de cette juridiction.
 
-###### Art. 210 Contenu de l'ordonnance de renvoi <a id="art-210"></a>
+###### Art. 210 Contenu de l’ordonnance de renvoi <a id="art-210"></a>
 
-1 L'ordonnance de renvoi doit indiquer dans son dispositif les faits retenus contre l'accusé, leur qualification juridique, ainsi que les dispositions légales justifiant le renvoi. (19) 2 Les réquisitions du Ministère public et les conclusions des parties sont annexées à l'ordonnance.
+1 L’ordonnance de renvoi doit indiquer dans son dispositif les faits retenus contre l’accusé, leur qualification juridique, ainsi que les dispositions légales justifiant le renvoi. (19) 2 Les réquisitions du Ministère public et les conclusions des parties sont annexées à l’ordonnance.
 
 ###### Art. 211 Charges nouvelles <a id="art-211"></a>
 
-Lorsque de nouvelles charges sont découvertes entre l'ordonnance de renvoi et la citation devant le tribunal de jugement, le procureur général peut ordonner un supplément d'information, puis requérir une ordonnance complémentaire.
+Lorsque de nouvelles charges sont découvertes entre l’ordonnance de renvoi et la citation devant le tribunal de jugement, le procureur général peut ordonner un supplément d’information, puis requérir une ordonnance complémentaire.
 
 ## Titre III Instruction définitive et jugement
 
@@ -1241,13 +1241,15 @@ Lorsque de nouvelles charges sont découvertes entre l'ordonnance de renvoi et l
 - b) la ou les dispositions applicables;
 - c) les sanctions prononcées.(31)
 
-3 L'avis indique en outre :
+3 L’avis indique en outre :
 
-- a) que le contrevenant peut payer l'amende dans les 30 jours à compter de la notification;
+- a) que le contrevenant peut payer l’amende dans les 30 jours à compter de la notification;
 - b) qu'il peut comparaître dans le même délai devant l'autorité qui a statué pour présenter ses observations, demander à accomplir un travail d'intérêt général en lieu et place de l'amende, contester la sanction ou contester l'infraction;(31)
 - c) qu'il peut, dans le même délai, s'adresser par lettre à l'autorité qui a statué pour contester la sanction ou contester l'infraction; (31)
 - d) qu'en cas de contestation de la sanction ou de l'infraction, l'affaire est de la compétence du Tribunal de police; (31)
-- e) qu'à défaut de paiement de l'amende, de comparution devant l'autorité suivie d'accord, de demande tendant à accomplir un travail d'intérêt général, de contestation de la sanction ou de contestation de l'infraction dans les délais prescrits, l'avis de contravention a force de jugement exécutoire.(31) 4 Demeure réservé le droit du procureur général d'évoquer la cause aux fins d'application de la procédure ordinaire. (31)
+- e) qu'à défaut de paiement de l'amende, de comparution devant l'autorité suivie d'accord, de demande tendant à accomplir un travail d'intérêt général, de contestation de la sanction ou de contestation de l'infraction dans les délais prescrits, l'avis de contravention a force de jugement exécutoire.(31)
+
+4 Demeure réservé le droit du procureur général d'évoquer la cause aux fins d'application de la procédure ordinaire. (31)
 
 #### Art. 213(31) Comparution <a id="art-213"></a>
 
@@ -1265,11 +1267,11 @@ Si, dans le délai imparti, le contrevenant a contesté par écrit la sanction o
 
 #### Art. 216 Opposition <a id="art-216"></a>
 
-1 Le contrevenant qui, sans sa faute, n'a pas eu connaissance de la sanction prononcée ou a été empêché de comparaître ou de contester par écrit la contravention en temps utile est admis à faire opposition devant le Tribunal de police.(31) 2 L'opposition est formée par écrit au greffe du Tribunal de police dans les 14 jours à compter de celui où le contrevenant a eu connaissance de l'amende ou de celui où l'empêchement a pris fin. 3 S'il reçoit l'opposition, le Tribunal de police statue sur la contravention. 4 Les articles 220 à 238 s'appliquent. (31)
+1 Le contrevenant qui, sans sa faute, n'a pas eu connaissance de la sanction prononcée ou a été empêché de comparaître ou de contester par écrit la contravention en temps utile est admis à faire opposition devant le Tribunal de police.(31) 2 L’opposition est formée par écrit au greffe du Tribunal de police dans les 14 jours à compter de celui où le contrevenant a eu connaissance de l’amende ou de celui où l’empêchement a pris fin. 3 S’il reçoit l’opposition, le Tribunal de police statue sur la contravention. 4 Les articles 220 à 238 s'appliquent. (31)
 
-#### Art. 217 Amende d'ordre <a id="art-217"></a>
+#### Art. 217 Amende d’ordre <a id="art-217"></a>
 
-1 Les amendes d'ordre sont perçues conformément à la loi fédérale sur les amendes d'ordre infligées aux usagers de la route. 2 Si le contrevenant ne paie pas l'amende d'ordre, la procédure prévue aux articles 212 à 216 est applicable.
+1 Les amendes d’ordre sont perçues conformément à la loi fédérale sur les amendes d’ordre infligées aux usagers de la route. 2 Si le contrevenant ne paie pas l’amende d’ordre, la procédure prévue aux articles 212 à 216 est applicable.
 
 #### Art. 217A(31) <a id="art-217a"></a>
 
@@ -1277,36 +1279,36 @@ Si, dans le délai imparti, le contrevenant a contesté par écrit la sanction o
 
 #### Art. 218(4) Conditions <a id="art-218"></a>
 
-1 Une ordonnance de condamnation peut être prononcée par le procureur général ou le juge d'instruction, aux conditions suivantes :
+1 Une ordonnance de condamnation peut être prononcée par le procureur général ou le juge d’instruction, aux conditions suivantes :
 
 - a) les faits sont établis;
 - b) la peine privative de liberté, la peine pécuniaire et le travail d'intérêt général ne dépassent pas 360 unités journalières au total, révocation de sursis et réintégration éventuelles comprises; le cumul avec une amende est possible.(31)
 
-2 En cas de participation de plusieurs personnes, une ordonnance doit être rendue séparément pour chacune d'elles.
+2 En cas de participation de plusieurs personnes, une ordonnance doit être rendue séparément pour chacune d’elles.
 
 #### Art. 218A(4) Motifs et dispositif <a id="art-218a"></a>
 
-1 Le procureur général ou le juge d'instruction motive sommairement l'ordonnance en fait et en droit. 2 Il prononce les sanctions prévues par la loi, à l'exclusion des mesures thérapeutiques et de l'internement. (31) 3 Il statue sur les demandes de la partie civile, sauf à réserver les droits de celle-ci, et sur les frais. L'article 229, alinéas 2 et 3, est applicable par analogie. (14)
+1 Le procureur général ou le juge d’instruction motive sommairement l’ordonnance en fait et en droit. 2 Il prononce les sanctions prévues par la loi, à l'exclusion des mesures thérapeutiques et de l'internement. (31) 3 Il statue sur les demandes de la partie civile, sauf à réserver les droits de celle-ci, et sur les frais. L’article 229, alinéas 2 et 3, est applicable par analogie. (14)
 
 #### Art. 218B(4) Notification et publication(5) <a id="art-218b"></a>
 
-1 L'ordonnance est signée par le magistrat qui l'a rendue et par le greffier, puis notifiée aux parties. (14) 2 L'ordonnance mentionne le délai d'opposition, la forme, la juridiction compétente et précise qu'elle deviendra exécutoire à défaut d'opposition. Si le condamné n'est pas assisté d'un avocat, son attention est expressément attirée sur son droit de choisir son ou ses défenseurs ou de s'en faire désigner un d'office.(14) 3 Le greffier communique à l'autorité fédérale compétente toute ordonnance prise en application du droit fédéral lorsque cette communication est obligatoire. 4 Un extrait de l'ordonnance définitive comportant confiscation d'objets ou valeurs dont la destruction n'est pas ordonnée, est publiée dans la Feuille d'avis officielle. (5)
+1 L’ordonnance est signée par le magistrat qui l’a rendue et par le greffier, puis notifiée aux parties. (14) 2 L’ordonnance mentionne le délai d’opposition, la forme, la juridiction compétente et précise qu’elle deviendra exécutoire à défaut d’opposition. Si le condamné n’est pas assisté d’un avocat, son attention est expressément attirée sur son droit de choisir son ou ses défenseurs ou de s’en faire désigner un d’office.(14) 3 Le greffier communique à l’autorité fédérale compétente toute ordonnance prise en application du droit fédéral lorsque cette communication est obligatoire. 4 Un extrait de l’ordonnance définitive comportant confiscation d’objets ou valeurs dont la destruction n’est pas ordonnée, est publiée dans la Feuille d’avis officielle. (5)
 
 #### Art. 218C(4) Opposition <a id="art-218c"></a>
 
-1 Dans le délai de 14 jours à compter de la notification, les parties peuvent chacune faire opposition à l'ordonnance de condamnation par déclaration non motivée au greffe du Tribunal de police. 2 La partie civile n'est toutefois pas recevable à contester les peines et les mesures prononcées, hormis la décision concernant la restitution de valeurs patrimoniales, l'allocation au lésé, le cautionnement préventif et la publication du jugement.(31) 3 Le procureur général peut, au lieu de l'opposition, demander dans le même délai la communication du dossier aux fins de poursuite devant la juridiction compétente.
+1 Dans le délai de 14 jours à compter de la notification, les parties peuvent chacune faire opposition à l’ordonnance de condamnation par déclaration non motivée au greffe du Tribunal de police. 2 La partie civile n'est toutefois pas recevable à contester les peines et les mesures prononcées, hormis la décision concernant la restitution de valeurs patrimoniales, l'allocation au lésé, le cautionnement préventif et la publication du jugement.(31) 3 Le procureur général peut, au lieu de l’opposition, demander dans le même délai la communication du dossier aux fins de poursuite devant la juridiction compétente.
 
 #### Art. 218D(4) Opposition hors délai <a id="art-218d"></a>
 
-1 Nonobstant l'expiration de ce délai, l'opposition peut être admise si l'opposant justifie que sans sa faute il n'a pu connaître l'ordonnance ou former opposition en temps utile. 2 Si l'opposant a laissé s'écouler plus de 14 jours à partir du moment où l'empêchement a cessé ou de celui où il a eu connaissance de l'ordonnance, son opposition n'est pas recevable.
+1 Nonobstant l’expiration de ce délai, l’opposition peut être admise si l’opposant justifie que sans sa faute il n’a pu connaître l’ordonnance ou former opposition en temps utile. 2 Si l’opposant a laissé s’écouler plus de 14 jours à partir du moment où l’empêchement a cessé ou de celui où il a eu connaissance de l’ordonnance, son opposition n’est pas recevable.
 
 #### Art. 218E(4) Procédure devant le Tribunal de police <a id="art-218e"></a>
 
-1 S'il reçoit l'opposition, le Tribunal de police statue sur les faits retenus dans l'ordonnance de condamnation. Les articles 220 à 238 sont applicables. 2 En cas d'opposition limitée au prononcé civil, le tribunal réserve les droits de la partie civile. (31)
+1 S’il reçoit l’opposition, le Tribunal de police statue sur les faits retenus dans l’ordonnance de condamnation. Les articles 220 à 238 sont applicables. 2 En cas d'opposition limitée au prononcé civil, le tribunal réserve les droits de la partie civile. (31)
 
-#### Art. 218F(4) Retrait de l'opposition <a id="art-218f"></a>
+#### Art. 218F(4) Retrait de l’opposition <a id="art-218f"></a>
 
-L'opposition peut être retirée jusqu'à clôture des débats du Tribunal de police.
+L’opposition peut être retirée jusqu’à clôture des débats du Tribunal de police.
 
 ### Section 3(5) Ordonnance de confiscation(31)
 
@@ -1342,17 +1344,17 @@ Lorsque la personne prévenue d'avoir menacé de commettre une infraction n'est 
 
 Le procureur général saisit le Tribunal de police en précisant les faits qui sont à la base de la poursuite et en indiquant les dispositions légales applicables.
 
-#### Art. 220 Citation de l'accusé <a id="art-220"></a>
+#### Art. 220 Citation de l’accusé <a id="art-220"></a>
 
-1 Le président du Tribunal de police cite l'accusé à comparaître au jour et à l'heure qu'il a fixés; son conseil en est informé par écrit. 2 La citation contient le nom, les prénoms, l'année de naissance, la profession et le domicile ou le lieu de résidence de l'accusé. Elle doit contenir en outre la mention des faits reprochés et les dispositions légales invoquées. Elle est datée et signée. 3 21(31) jours au moins avant l'audience du tribunal, elle doit être notifiée au domicile réel ou, s'il y en a un, au domicile élu, ou encore au lieu de résidence, soit par le greffe, soit par un huissier, soit par un agent de la force publique. L'huissier ou l'agent de la force publique laisse copie de la citation et fait mention sur l'original de la remise de la copie.(23) 4 Avec le consentement de l'accusé, ce délai peut être réduit à 24 heures. La notification peut être faite par le greffe du Tribunal de police. (9)
+1 Le président du Tribunal de police cite l’accusé à comparaître au jour et à l’heure qu’il a fixés; son conseil en est informé par écrit. 2 La citation contient le nom, les prénoms, l’année de naissance, la profession et le domicile ou le lieu de résidence de l’accusé. Elle doit contenir en outre la mention des faits reprochés et les dispositions légales invoquées. Elle est datée et signée. 3 21(31) jours au moins avant l’audience du tribunal, elle doit être notifiée au domicile réel ou, s’il y en a un, au domicile élu, ou encore au lieu de résidence, soit par le greffe, soit par un huissier, soit par un agent de la force publique. L’huissier ou l’agent de la force publique laisse copie de la citation et fait mention sur l’original de la remise de la copie.(23) 4 Avec le consentement de l’accusé, ce délai peut être réduit à 24 heures. La notification peut être faite par le greffe du Tribunal de police. (9)
 
 #### Art. 221 Citation par publication <a id="art-221"></a>
 
-Lorsque l'accusé ne peut être atteint, le président du tribunal le fait citer en publiant dans la Feuille d'avis officielle la sommation d'avoir à comparaître devant le Tribunal de police.
+Lorsque l’accusé ne peut être atteint, le président du tribunal le fait citer en publiant dans la Feuille d’avis officielle la sommation d’avoir à comparaître devant le Tribunal de police.
 
 #### Art. 222 Convocation de la partie civile <a id="art-222"></a>
 
-En même temps qu'il cite l'accusé, le président convoque la partie civile ainsi que son conseil et leur adresse une copie de la citation.
+En même temps qu’il cite l’accusé, le président convoque la partie civile ainsi que son conseil et leur adresse une copie de la citation.
 
 #### Art. 223 Assignation de témoins <a id="art-223"></a>
 
@@ -1360,7 +1362,7 @@ En même temps qu'il cite l'accusé, le président convoque la partie civile ain
 
 #### Art. 224 Comparution des parties <a id="art-224"></a>
 
-1 L'accusé et la partie civile comparaissent en personne ou par leurs avocats. 2 Si une partie comparaît par avocat, le tribunal peut ordonner sa comparution personnelle.
+1 L’accusé et la partie civile comparaissent en personne ou par leurs avocats. 2 Si une partie comparaît par avocat, le tribunal peut ordonner sa comparution personnelle.
 
 #### Art. 225(31) Administration des preuves <a id="art-225"></a>
 
@@ -1368,23 +1370,23 @@ En même temps qu'il cite l'accusé, le président convoque la partie civile ain
 
 #### Art. 226 Procès-verbal <a id="art-226"></a>
 
-1 Le greffier dresse un procès-verbal sommaire des débats, résume les déclarations des témoins et des parties et mentionne les conclusions de celles-ci. 2 Le procès-verbal relate les incidents survenus en cours d'audience. 3 Lecture est faite du procès-verbal après chaque audition.
+1 Le greffier dresse un procès-verbal sommaire des débats, résume les déclarations des témoins et des parties et mentionne les conclusions de celles-ci. 2 Le procès-verbal relate les incidents survenus en cours d’audience. 3 Lecture est faite du procès-verbal après chaque audition.
 
 #### Art. 227 Plaidoiries <a id="art-227"></a>
 
-1 Après avoir entendu les témoins, le président donne la parole à la partie civile ou à son conseil, au procureur général, enfin à l'accusé et à son conseil. 2 L'accusé a la parole en dernier.
+1 Après avoir entendu les témoins, le président donne la parole à la partie civile ou à son conseil, au procureur général, enfin à l’accusé et à son conseil. 2 L’accusé a la parole en dernier.
 
 #### Art. 228 Prononcé du jugement <a id="art-228"></a>
 
-1 Le tribunal prononce le jugement soit séance tenante, soit dans la huitaine, soit, si l'importance de la cause l'exige, à une audience ultérieure. 2 Si le jugement n'est pas rendu séance tenante, le tribunal informe les parties par écrit de la date du prononcé. Avec l'accord des parties, il peut renoncer à cette formalité et leur notifier le jugement par voie postale.(31)
+1 Le tribunal prononce le jugement soit séance tenante, soit dans la huitaine, soit, si l’importance de la cause l’exige, à une audience ultérieure. 2 Si le jugement n'est pas rendu séance tenante, le tribunal informe les parties par écrit de la date du prononcé. Avec l'accord des parties, il peut renoncer à cette formalité et leur notifier le jugement par voie postale.(31)
 
 #### Art. 229(13) Motifs et dispositif du jugement <a id="art-229"></a>
 
-1 Le tribunal motive son jugement en fait et en droit. 2 Il prononce les peines et les mesures prévues par la loi et statue sur les frais, ainsi que sur le sort des biens saisis en garantie du paiement des frais qui ne sont ni confisqués, ni dévolus à l'Etat. 3 La saisie en garantie de la créance de l'Etat peut être levée en tout ou partie nonobstant condamnation, si l'équité l'exige, notamment pour tenir compte de la situation des personnes lésées. 4 En cas de condamnation à une peine privative de liberté sans sursis ou à une mesure privative de liberté, le tribunal, après avoir constaté que le procureur général, l'accusé et son conseil ont pu s'exprimer à ce sujet, peut, par une décision motivée, prononcer l'arrestation immédiate du condamné s'il y a danger de fuite ou si le condamné risque de commettre une nouvelle infraction.(31) 5 L'ordre d'arrestation désigne la personne contre laquelle il est décerné et les motifs qui le justifient. Il est daté et signé que le président. Il tient lieu de mandat et déploie ses effets tant que la condamnation n'est pas devenue définitive et exécutoire, sous réserve d'une mise en liberté provisoire conformément aux dispositions des articles 151 à 163. 6 S'il y a condamnation ou constatation de l'irresponsabilité, le tribunal statue sur les demandes de la partie civile. Dans le cas où le jugement complet des prétentions civiles exigerait un travail disproportionné, le tribunal peut se limiter à adjuger l'action civile dans son principe et renvoyer la partie civile pour le reste devant les tribunaux civils. Dans la mesure du possible, il doit cependant juger complètement les prétentions de faible importance.(14)
+1 Le tribunal motive son jugement en fait et en droit. 2 Il prononce les peines et les mesures prévues par la loi et statue sur les frais, ainsi que sur le sort des biens saisis en garantie du paiement des frais qui ne sont ni confisqués, ni dévolus à l’Etat. 3 La saisie en garantie de la créance de l’Etat peut être levée en tout ou partie nonobstant condamnation, si l’équité l’exige, notamment pour tenir compte de la situation des personnes lésées. 4 En cas de condamnation à une peine privative de liberté sans sursis ou à une mesure privative de liberté, le tribunal, après avoir constaté que le procureur général, l'accusé et son conseil ont pu s'exprimer à ce sujet, peut, par une décision motivée, prononcer l'arrestation immédiate du condamné s'il y a danger de fuite ou si le condamné risque de commettre une nouvelle infraction.(31) 5 L’ordre d’arrestation désigne la personne contre laquelle il est décerné et les motifs qui le justifient. Il est daté et signé que le président. Il tient lieu de mandat et déploie ses effets tant que la condamnation n’est pas devenue définitive et exécutoire, sous réserve d’une mise en liberté provisoire conformément aux dispositions des articles 151 à 163. 6 S’il y a condamnation ou constatation de l’irresponsabilité, le tribunal statue sur les demandes de la partie civile. Dans le cas où le jugement complet des prétentions civiles exigerait un travail disproportionné, le tribunal peut se limiter à adjuger l’action civile dans son principe et renvoyer la partie civile pour le reste devant les tribunaux civils. Dans la mesure du possible, il doit cependant juger complètement les prétentions de faible importance.(14)
 
 #### Art. 230 Incompétence du tribunal <a id="art-230"></a>
 
-Si le tribunal s'estime incompétent, il le constate par un jugement et renvoie la cause au procureur général.
+Si le tribunal s’estime incompétent, il le constate par un jugement et renvoie la cause au procureur général.
 
 #### Art. 231 Signatures <a id="art-231"></a>
 
@@ -1392,17 +1394,17 @@ Le procès-verbal et la minute du jugement sont signés par le président et le 
 
 #### Art. 232 Communication aux parties <a id="art-232"></a>
 
-1 Le greffier communique aux parties le jugement motivé dans un délai maximum de 10 jours. 2 L'avis de jugement mentionne le délai de recours ou d'opposition, la forme et la juridiction compétente.
+1 Le greffier communique aux parties le jugement motivé dans un délai maximum de 10 jours. 2 L’avis de jugement mentionne le délai de recours ou d’opposition, la forme et la juridiction compétente.
 
 #### Art. 233(5) Communication aux autorités et publication(31) <a id="art-233"></a>
 
-1 Le greffier communique à l'autorité fédérale compétente toute décision prise en application du droit fédéral lorsque cette communication est obligatoire. 2 Il communique le jugement rendu sur contestation d'un avis de contravention à l'autorité qui a statué selon les articles 212 ou 213. (31) 3 Un extrait de tout jugement définitif comportant confiscation d'objets ou valeurs dont la destruction n'est pas ordonnée est publié dans la Feuille d'avis officielle. (31)
+1 Le greffier communique à l’autorité fédérale compétente toute décision prise en application du droit fédéral lorsque cette communication est obligatoire. 2 Il communique le jugement rendu sur contestation d'un avis de contravention à l'autorité qui a statué selon les articles 212 ou 213. (31) 3 Un extrait de tout jugement définitif comportant confiscation d’objets ou valeurs dont la destruction n’est pas ordonnée est publié dans la Feuille d’avis officielle. (31)
 
 ### Section 2(4) Défaut
 
 #### Art. 234 Jugement par défaut <a id="art-234"></a>
 
-1 L'accusé régulièrement cité qui ne comparaît pas en personne ou par avocat est jugé par défaut. 2 L'article 232 est applicable.
+1 L’accusé régulièrement cité qui ne comparaît pas en personne ou par avocat est jugé par défaut. 2 L’article 232 est applicable.
 
 #### Art. 235(9) Opposition(31) <a id="art-235"></a>
 
@@ -1410,17 +1412,15 @@ Le défaillant peut faire opposition au jugement, dans le délai de 14 jours à 
 
 #### Art. 236 Opposition hors délai <a id="art-236"></a>
 
-1 Nonobstant l'expiration de ce délai, l'opposition peut être admise si le défaillant justifie que sans sa faute il n'a pu connaître ni la citation, ni le jugement, ou former opposition en temps
-
-2 Si le défaillant a laissé s'écouler plus de 14 jours à partir du moment où l'empêchement a cessé ou de celui où il a eu connaissance du jugement, son opposition n'est pas recevable.
+1 Nonobstant l’expiration de ce délai, l’opposition peut être admise si le défaillant justifie que sans sa faute il n’a pu connaître ni la citation, ni le jugement, ou former opposition en temps utile. 2 Si le défaillant a laissé s’écouler plus de 14 jours à partir du moment où l’empêchement a cessé ou de celui où il a eu connaissance du jugement, son opposition n’est pas recevable.
 
 #### Art. 237 Nouvelle audience <a id="art-237"></a>
 
-1 Le président du Tribunal de police cite l'opposant à comparaître à une audience de ce tribunal. 2 La citation doit attirer l'attention de l'opposant sur l'alinéa 3 du présent article. 3 Si l'opposant ne comparaît pas à cette audience, à moins qu'il ne justifie avoir été empêché sans sa faute, son opposition est réputée non avenue; le jugement de condamnation devient définitif.
+1 Le président du Tribunal de police cite l’opposant à comparaître à une audience de ce tribunal. 2 La citation doit attirer l’attention de l’opposant sur l’alinéa 3 du présent article. 3 Si l’opposant ne comparaît pas à cette audience, à moins qu’il ne justifie avoir été empêché sans sa faute, son opposition est réputée non avenue; le jugement de condamnation devient définitif.
 
 #### Art. 238 Nouveaux débats <a id="art-238"></a>
 
-Si l'opposition est recevable, le jugement est mis à néant et il est procédé à de nouveaux débats.
+Si l’opposition est recevable, le jugement est mis à néant et il est procédé à de nouveaux débats.
 
 ### Section 3(4) Appel des jugements
 
@@ -1439,19 +1439,19 @@ L'appel est recevable contre les jugements du Tribunal de police, réputés rend
 
 #### Art. 241 Délai <a id="art-241"></a>
 
-Le délai d'appel est de 14 jours à partir de la notification du jugement.
+Le délai d’appel est de 14 jours à partir de la notification du jugement.
 
 #### Art. 242 Forme <a id="art-242"></a>
 
-L'appel se fait par déclaration écrite non motivée au greffe du Tribunal de police, qui la communique sans délai au greffe de la Cour de justice.
+L’appel se fait par déclaration écrite non motivée au greffe du Tribunal de police, qui la communique sans délai au greffe de la Cour de justice.
 
 #### Art. 243 Citation <a id="art-243"></a>
 
-1 Au moins 7 jours avant la première audience utile, la cour cite les parties et en informe les conseils par écrit. 2 Lorsque l'accusé est détenu, le délai ci-dessus peut, avec son consentement, être réduit à 3 jours.
+1 Au moins 7 jours avant la première audience utile, la cour cite les parties et en informe les conseils par écrit. 2 Lorsque l’accusé est détenu, le délai ci-dessus peut, avec son consentement, être réduit à 3 jours.
 
 #### Art. 244 Réouverture des enquêtes <a id="art-244"></a>
 
-1 Quand l'une des parties le requiert, les témoins sont entendus de nouveau et il peut en être cité d'autres. 2 La cour peut ordonner d'office de nouvelles enquêtes.
+1 Quand l’une des parties le requiert, les témoins sont entendus de nouveau et il peut en être cité d’autres. 2 La cour peut ordonner d’office de nouvelles enquêtes.
 
 #### Art. 245 Dispositions applicables <a id="art-245"></a>
 
@@ -1459,7 +1459,7 @@ L'appel se fait par déclaration écrite non motivée au greffe du Tribunal de p
 
 #### Art. 246 Arrêt <a id="art-246"></a>
 
-1 La cour confirme, réforme ou modifie le jugement. 2 Elle ne peut, sur le seul appel du condamné, aggraver le sort de l'appelant.
+1 La cour confirme, réforme ou modifie le jugement. 2 Elle ne peut, sur le seul appel du condamné, aggraver le sort de l’appelant.
 
 #### Art. 247(31) Appel limité au prononcé civil <a id="art-247"></a>
 
@@ -1467,15 +1467,15 @@ Lorsqu'il est limité au prononcé civil du Tribunal de police, l'appel du conda
 
 #### Art. 248 Notification <a id="art-248"></a>
 
-1 Le greffier notifie l'arrêt motivé aux parties dans un délai de 10 jours. 2 L'arrêt mentionne le délai de recours, la forme et la juridiction compétente.
+1 Le greffier notifie l’arrêt motivé aux parties dans un délai de 10 jours. 2 L’arrêt mentionne le délai de recours, la forme et la juridiction compétente.
 
-### Chapitre III(4) Cour correctionnelle et Cour d'assises
+### Chapitre III(4) Cour correctionnelle et Cour d’assises
 
-### Section 1 Procédure préliminaire à l'audience de la Cour correctionnelle
+### Section 1 Procédure préliminaire à l’audience de la Cour correctionnelle
 
 #### Art. 249(19) Tirage au sort des jurés <a id="art-249"></a>
 
-1 Au moins 21 jours avant l'ouverture d'une session, le président tire au sort, en audience publique, les noms de 35 jurés pris sur la liste des jurés choisis par le Grand Conseil. 2 Il communique au procureur général les noms des jurés désignés par le tirage au sort.
+1 Au moins 21 jours avant l’ouverture d’une session, le président tire au sort, en audience publique, les noms de 35 jurés pris sur la liste des jurés choisis par le Grand Conseil. 2 Il communique au procureur général les noms des jurés désignés par le tirage au sort.
 
 #### Art. 250 Vérification <a id="art-250"></a>
 
@@ -1483,7 +1483,7 @@ Si un ou plusieurs jurés sont décédés ou ne remplissent pas les conditions l
 
 #### Art. 251 Avis et sommations aux jurés <a id="art-251"></a>
 
-1 Dans les 7 jours qui suivent le tirage au sort, le président avise chacun des jurés qu'il figure sur la liste des jurés de la session. (23) 2 En même temps, il somme le juré de se trouver à l'audience au jour et à l'heure indiqués. La sommation rappelle les peines qui peuvent frapper le juré défaillant.
+1 Dans les 7 jours qui suivent le tirage au sort, le président avise chacun des jurés qu’il figure sur la liste des jurés de la session. (23) 2 En même temps, il somme le juré de se trouver à l’audience au jour et à l’heure indiqués. La sommation rappelle les peines qui peuvent frapper le juré défaillant.
 
 #### Art. 252 Procès-verbal <a id="art-252"></a>
 
@@ -1495,105 +1495,105 @@ Ces formalités accomplies, le président remet au procureur général la liste 
 
 #### Art. 254 Citation <a id="art-254"></a>
 
-1 Au moins 21 jours avant la session, le président fait citer l'accusé pour le jour et l'heure fixés. Son conseil en est informé par écrit. Avec le consentement de l'accusé, ce délai peut être réduit à 3 jours. La citation indique en outre le jour et l'heure auxquels il sera procédé à la formation du jury et la dernière date utile pour le dépôt des listes de témoins au greffe de la cour.(19) 2 La copie de l'ordonnance de la Chambre d'accusation et celle de la liste des jurés de la session sont jointes à la citation. La copie de la liste des jurés signale le droit de récusation appartenant à l'accusé et en précise les conditions et les modalités. 3 Cette citation peut être faite par huissier, par un agent de la force publique ou par écrit par le greffe. Elle doit être remise à l'accusé, en personne ou à son domicile élu. (23) 4 En même temps qu'il cite l'accusé, le président convoque la partie civile ainsi que son conseil.
+1 Au moins 21 jours avant la session, le président fait citer l’accusé pour le jour et l’heure fixés. Son conseil en est informé par écrit. Avec le consentement de l’accusé, ce délai peut être réduit à 3 jours. La citation indique en outre le jour et l’heure auxquels il sera procédé à la formation du jury et la dernière date utile pour le dépôt des listes de témoins au greffe de la cour.(19) 2 La copie de l’ordonnance de la Chambre d’accusation et celle de la liste des jurés de la session sont jointes à la citation. La copie de la liste des jurés signale le droit de récusation appartenant à l’accusé et en précise les conditions et les modalités. 3 Cette citation peut être faite par huissier, par un agent de la force publique ou par écrit par le greffe. Elle doit être remise à l’accusé, en personne ou à son domicile élu. (23) 4 En même temps qu’il cite l’accusé, le président convoque la partie civile ainsi que son conseil.
 
 #### Art. 255 Citation par publication <a id="art-255"></a>
 
-Si l'accusé ne peut être atteint en personne et s'il n'a pas de domicile élu, la citation a lieu par publication dans la Feuille d'avis officielle 14 jours au moins avant la session. La publication mentionne que les pièces visées à l'article 254 sont à la disposition de l'accusé au Parquet du procureur général.
+Si l’accusé ne peut être atteint en personne et s’il n’a pas de domicile élu, la citation a lieu par publication dans la Feuille d’avis officielle 14 jours au moins avant la session. La publication mentionne que les pièces visées à l’article 254 sont à la disposition de l’accusé au Parquet du procureur général.
 
 #### Art. 256(19) Dépôt des listes de témoins <a id="art-256"></a>
 
-1 Sauf dans le cas de l'article 335, dans les 10 jours dès la notification de l'ordonnance de renvoi par la Chambre d'accusation, les parties communiquent par écrit au président de la cour le nombre approximatif des témoins qu'elles désirent faire entendre. 2 Les listes des témoins que les parties désirent faire entendre doivent être déposées au greffe de la cour 10 jours au moins avant l'ouverture de la session, en autant d'exemplaires qu'il y a de parties. Ce délai est abrégé en cas de réduction du délai de citation conformément à l'article 254, alinéa 1. 3 Le président cite les témoins par huissier, par un agent de l'ordre public ou par écrit par le greffe. (23)
+1 Sauf dans le cas de l’article 335, dans les 10 jours dès la notification de l’ordonnance de renvoi par la Chambre d’accusation, les parties communiquent par écrit au président de la cour le nombre approximatif des témoins qu’elles désirent faire entendre. 2 Les listes des témoins que les parties désirent faire entendre doivent être déposées au greffe de la cour 10 jours au moins avant l’ouverture de la session, en autant d’exemplaires qu’il y a de parties. Ce délai est abrégé en cas de réduction du délai de citation conformément à l’article 254, alinéa 1. 3 Le président cite les témoins par huissier, par un agent de l’ordre public ou par écrit par le greffe. (23)
 
-### Section 2 Procédure préliminaire à l'audience de la Cour d'assises
+### Section 2 Procédure préliminaire à l’audience de la Cour d’assises
 
 #### Art. 257 Fixation de la date de la session <a id="art-257"></a>
 
-Dès qu'une ou plusieurs affaires sont en état d'être jugées, le président de la Cour d'assises, d'accord avec le procureur général, fixe la date de la session.
+Dès qu’une ou plusieurs affaires sont en état d’être jugées, le président de la Cour d’assises, d’accord avec le procureur général, fixe la date de la session.
 
 #### Art. 258(19) Tirage au sort des jurés <a id="art-258"></a>
 
-1 Au moins 21 jours avant l'ouverture d'une session, le président tire au sort, en audience publique, les noms de 70 jurés pris sur la liste des jurés choisis par le Grand Conseil. 2 Pour l'élaboration de la liste des jurés appelés à siéger, il procède selon les règles des articles 249, alinéa 2, à 253.
+1 Au moins 21 jours avant l’ouverture d’une session, le président tire au sort, en audience publique, les noms de 70 jurés pris sur la liste des jurés choisis par le Grand Conseil. 2 Pour l’élaboration de la liste des jurés appelés à siéger, il procède selon les règles des articles 249, alinéa 2, à 253.
 
 #### Art. 259 Citation <a id="art-259"></a>
 
-Pour la citation des accusés et des témoins, la Cour d'assises, le procureur général et les parties se conforment aux articles 254 à 256.
+Pour la citation des accusés et des témoins, la Cour d’assises, le procureur général et les parties se conforment aux articles 254 à 256.
 
 #### Art. 260(9) Défenseur <a id="art-260"></a>
 
-Au moins 21 jours avant l'ouverture de la session, le président s'assure qu'un avocat est constitué pour la défense de l'accusé.
+Au moins 21 jours avant l’ouverture de la session, le président s’assure qu’un avocat est constitué pour la défense de l’accusé.
 
 ### Section 3 Formation du jury
 
 #### Art. 261 Ouverture de la session <a id="art-261"></a>
 
-Au jour fixé pour l'ouverture de la session, la cour prend séance. Le président ouvre l'audience.
+Au jour fixé pour l’ouverture de la session, la cour prend séance. Le président ouvre l’audience.
 
-#### Art. 262 Présence de l'accusé <a id="art-262"></a>
+#### Art. 262 Présence de l’accusé <a id="art-262"></a>
 
-Le président ordonne que l'accusé soit introduit. Il comparaît libre de tous liens.
+Le président ordonne que l’accusé soit introduit. Il comparaît libre de tous liens.
 
 #### Art. 263 Appel des jurés <a id="art-263"></a>
 
-Sur l'ordre du président, le greffier procède à l'appel des jurés en précisant leur âge et profession.
+Sur l’ordre du président, le greffier procède à l’appel des jurés en précisant leur âge et profession.
 
 #### Art. 264 Excuses légitimes <a id="art-264"></a>
 
 1 Sont considérées comme excuses légitimes :
 
-- a) l'obligation de remplir un service fédéral imposé par l'autorité compétente;
-- b) l'obligation pour un député d'assister à une séance du Grand Conseil ou des Chambres fédérales ou de l'une de leurs commissions;
-- c) un état de santé de nature à empêcher l'exercice des fonctions de juré, constaté par un certificat médical;
+- a) l’obligation de remplir un service fédéral imposé par l’autorité compétente;
+- b) l’obligation pour un député d’assister à une séance du Grand Conseil ou des Chambres fédérales ou de l’une de leurs commissions;
+- c) un état de santé de nature à empêcher l’exercice des fonctions de juré, constaté par un certificat médical;
 - d) un cas de force majeure.
 
-2 Aucun service public autre que ceux mentionnés à l'alinéa 1, lettres a et b, ne peut être opposé comme excuse légitime, à moins que l'importance et l'urgence n'en soient constatées par une lettre du Conseil d'Etat.
+2 Aucun service public autre que ceux mentionnés à l’alinéa 1, lettres a et b, ne peut être opposé comme excuse légitime, à moins que l’importance et l’urgence n’en soient constatées par une lettre du Conseil d’Etat.
 
 #### Art. 265 Récusation obligatoire <a id="art-265"></a>
 
-Parenté ou alliance Tout juré doit se récuser, s'il est parent ou allié d'un juge siégeant, de l'une des parties ou de son avocat jusqu'au quatrième degré inclusivement.
+Parenté ou alliance Tout juré doit se récuser, s’il est parent ou allié d’un juge siégeant, de l’une des parties ou de son avocat jusqu’au quatrième degré inclusivement.
 
 #### Art. 266 Autres causes <a id="art-266"></a>
 
-Tout juré doit se récuser s'il est apparu dans la procédure comme fonctionnaire de police, témoin, interprète, expert, partie ou défenseur.
+Tout juré doit se récuser s’il est apparu dans la procédure comme fonctionnaire de police, témoin, interprète, expert, partie ou défenseur.
 
 #### Art. 267 Interpellation du président <a id="art-267"></a>
 
-Le président demande aux jurés, au procureur général et à l'accusé s'ils ont des causes d'incapacité ou de récusation à invoquer.
+Le président demande aux jurés, au procureur général et à l’accusé s’ils ont des causes d’incapacité ou de récusation à invoquer.
 
 #### Art. 268 Décision de la cour <a id="art-268"></a>
 
-La cour statue souverainement sur toutes les questions relatives à la formation du jury, après avoir entendu le procureur général, l'accusé et son conseil.
+La cour statue souverainement sur toutes les questions relatives à la formation du jury, après avoir entendu le procureur général, l’accusé et son conseil.
 
 #### Art. 269 Récusation ultérieure <a id="art-269"></a>
 
-Lorsqu'une cause d'incapacité ou de récusation n'apparaît qu'après la formation du jury, elle doit être immédiatement signalée. Si la cour admet la cause de récusation, elle fait appel aux jurés suppléants.
+Lorsqu’une cause d’incapacité ou de récusation n’apparaît qu’après la formation du jury, elle doit être immédiatement signalée. Si la cour admet la cause de récusation, elle fait appel aux jurés suppléants.
 
 #### Art. 270 Jurés rayés de la liste <a id="art-270"></a>
 
 Le président raye de la liste le nom :
 
 - a) des jurés décédés;
-- b) des jurés qui n'ont pas été atteints par la citation;
-- c) des jurés qui n'ont pas répondu à l'appel;
-- d) des jurés dont l'absence est reconnue légitime;
+- b) des jurés qui n’ont pas été atteints par la citation;
+- c) des jurés qui n’ont pas répondu à l’appel;
+- d) des jurés dont l’absence est reconnue légitime;
 - e) des jurés qui ne présentent pas la capacité légale requise pour siéger;
 - f) des jurés récusés.
 
 #### Art. 271 Liste complémentaire <a id="art-271"></a>
 
-1 Lorsque le nombre des jurés retenus est inférieur à 17 pour la Cour correctionnelle et à 31 pour la Cour d'assises, le président interpelle le procureur général et l'accusé pour savoir s'ils acceptent la liste ainsi réduite.(9) 2 Si l'un ou l'autre refuse, le président complète la liste en désignant d'office des jurés inscrits sur la liste établie par le Grand Conseil.
+1 Lorsque le nombre des jurés retenus est inférieur à 17 pour la Cour correctionnelle et à 31 pour la Cour d’assises, le président interpelle le procureur général et l’accusé pour savoir s’ils acceptent la liste ainsi réduite.(9) 2 Si l’un ou l’autre refuse, le président complète la liste en désignant d’office des jurés inscrits sur la liste établie par le Grand Conseil.
 
 #### Art. 272 Libre récusation <a id="art-272"></a>
 
-1 Le procureur général a le droit de récuser librement 4 jurés devant la Cour correctionnelle et 8 devant la Cour d'assises. 2 Ensuite, les accusés ou leurs conseils, après entente, peuvent également en récuser au total 4 devant la Cour correctionnelle et 8 devant la Cour d'assises. Si une entente ne peut intervenir, le président tire au sort 4 ou 8 des noms proposés.
+1 Le procureur général a le droit de récuser librement 4 jurés devant la Cour correctionnelle et 8 devant la Cour d’assises. 2 Ensuite, les accusés ou leurs conseils, après entente, peuvent également en récuser au total 4 devant la Cour correctionnelle et 8 devant la Cour d’assises. Si une entente ne peut intervenir, le président tire au sort 4 ou 8 des noms proposés.
 
-#### Art. 273 Tirage au sort du jury d'audience <a id="art-273"></a>
+#### Art. 273 Tirage au sort du jury d’audience <a id="art-273"></a>
 
-1 Après avoir mis les noms des jurés non récusés dans l'urne, le président procède au tirage au sort de 6 jurés pour la Cour correctionnelle ou de 12 jurés pour la Cour d'assises, ainsi que de 1 à 3 jurés suppléants, suivant le nombre et l'importance des causes. 2 Les jurés suppléants assistent aux débats et, comme les autres, ont le droit de poser des questions. Ils ne participent à la délibération et au jugement que si un ou plusieurs jurés se trouvent dans l'impossibilité de siéger. Ils les remplacent dans l'ordre du tirage au sort.
+1 Après avoir mis les noms des jurés non récusés dans l’urne, le président procède au tirage au sort de 6 jurés pour la Cour correctionnelle ou de 12 jurés pour la Cour d’assises, ainsi que de 1 à 3 jurés suppléants, suivant le nombre et l’importance des causes. 2 Les jurés suppléants assistent aux débats et, comme les autres, ont le droit de poser des questions. Ils ne participent à la délibération et au jugement que si un ou plusieurs jurés se trouvent dans l’impossibilité de siéger. Ils les remplacent dans l’ordre du tirage au sort.
 
 #### Art. 274 Serment <a id="art-274"></a>
 
-1 Le président assermente les jurés et les suppléants désignés par le sort. Il leur lit la formule du serment ainsi conçue : « Nous jurons ou promettons solennellement de prêter l'attention la plus consciencieuse aux débats qui vont s'ouvrir devant nous; de ne communiquer avec personne sur le sujet du procès jusqu'à la déclaration du jury; de ne point fléchir dans l'exercice de nos fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine; de nous décider uniquement d'après les charges et les moyens de défense, suivant notre conscience et notre intime conviction, sans aucune acception de personnes, à l'égard du pauvre comme du riche, du faible comme du puissant, de l'étranger comme du citoyen; enfin, de garder le secret sur les délibérations et le vote des jurés. » 2 Les jurés sont invités l'un après l'autre à répondre, en levant la main : « Je le jure », ou « Je le promets ». 3 Après leur serment, le président invite les jurés à prendre séance. 4 Le juré qui refuse de prêter serment est remplacé au moyen d'un tirage au sort supplémentaire.
+1 Le président assermente les jurés et les suppléants désignés par le sort. Il leur lit la formule du serment ainsi conçue : « Nous jurons ou promettons solennellement de prêter l’attention la plus consciencieuse aux débats qui vont s’ouvrir devant nous; de ne communiquer avec personne sur le sujet du procès jusqu’à la déclaration du jury; de ne point fléchir dans l’exercice de nos fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine; de nous décider uniquement d’après les charges et les moyens de défense, suivant notre conscience et notre intime conviction, sans aucune acception de personnes, à l’égard du pauvre comme du riche, du faible comme du puissant, de l’étranger comme du citoyen; enfin, de garder le secret sur les délibérations et le vote des jurés. » 2 Les jurés sont invités l’un après l’autre à répondre, en levant la main : « Je le jure », ou « Je le promets ». 3 Après leur serment, le président invite les jurés à prendre séance. 4 Le juré qui refuse de prêter serment est remplacé au moyen d’un tirage au sort supplémentaire.
 
 #### Art. 275(31) Amende <a id="art-275"></a>
 
@@ -1601,7 +1601,7 @@ Le président raye de la liste le nom :
 
 #### Art. 276 Opposition <a id="art-276"></a>
 
-1 Le juré défaillant peut former opposition à la condamnation prononcée contre lui. 2 Pendant la durée de la session, il peut le faire par déclaration à l'une des audiences de la cour. 3 Après la clôture de la session, l'opposition est faite par déclaration au greffe de la cour, dans les 10 jours de la réception de l'avis qui indique le délai d'opposition et l'autorité de recours. Passé ce délai, elle n'est recevable que si le juré prouve qu'en raison d'une absence, d'une maladie ou d'une autre circonstance de force majeure, il n'a pu connaître ni le jugement ni sa signification, ou qu'il n'a pu former opposition dans le délai fixé. 4 L'opposition est suspensive.
+1 Le juré défaillant peut former opposition à la condamnation prononcée contre lui. 2 Pendant la durée de la session, il peut le faire par déclaration à l’une des audiences de la cour. 3 Après la clôture de la session, l’opposition est faite par déclaration au greffe de la cour, dans les 10 jours de la réception de l’avis qui indique le délai d’opposition et l’autorité de recours. Passé ce délai, elle n’est recevable que si le juré prouve qu’en raison d’une absence, d’une maladie ou d’une autre circonstance de force majeure, il n’a pu connaître ni le jugement ni sa signification, ou qu’il n’a pu former opposition dans le délai fixé. 4 L’opposition est suspensive.
 
 #### Art. 276A(31) Recours <a id="art-276a"></a>
 
@@ -1609,25 +1609,25 @@ Le président raye de la liste le nom :
 
 #### Art. 277 Licenciement des jurés non appelés à siéger <a id="art-277"></a>
 
-Le président licencie les jurés qui n'ont pas été appelés à siéger, en les avertissant que leur nom est maintenu sur la liste des jurés.
+Le président licencie les jurés qui n’ont pas été appelés à siéger, en les avertissant que leur nom est maintenu sur la liste des jurés.
 
-#### Art. 278(1) Jurés rayés de la liste pour l'année <a id="art-278"></a>
+#### Art. 278(1) Jurés rayés de la liste pour l’année <a id="art-278"></a>
 
-1 Les noms des jurés qui ont siégé au moins une fois dans la session cessent de figurer sur la liste des jurés de l'année courante. 2 Les noms des jurés tirés au sort pour une session et qui ont répondu à tous les appels mais n'ont pas siégé sont retirés provisoirement de la liste de l'année courante. Ils ne participent à un nouveau tirage au sort en vue d'une autre session qu'après épuisement de la liste.
+1 Les noms des jurés qui ont siégé au moins une fois dans la session cessent de figurer sur la liste des jurés de l’année courante. 2 Les noms des jurés tirés au sort pour une session et qui ont répondu à tous les appels mais n’ont pas siégé sont retirés provisoirement de la liste de l’année courante. Ils ne participent à un nouveau tirage au sort en vue d’une autre session qu’après épuisement de la liste.
 
 #### Art. 279 Election du chef du jury <a id="art-279"></a>
 
-1 Tous les jurés ayant prêté serment, le président les invite à procéder à l'élection du chef du jury. 2 Cette élection se fait au scrutin secret et à la majorité simple des suffrages. Le président dépouille le scrutin et proclame le nom du chef du jury. En cas d'égalité de voix, le juré le plus âgé est élu.
+1 Tous les jurés ayant prêté serment, le président les invite à procéder à l’élection du chef du jury. 2 Cette élection se fait au scrutin secret et à la majorité simple des suffrages. Le président dépouille le scrutin et proclame le nom du chef du jury. En cas d’égalité de voix, le juré le plus âgé est élu.
 
-### Section 4 Débats devant la Cour correctionnelle et la Cour d'assises
+### Section 4 Débats devant la Cour correctionnelle et la Cour d’assises
 
 #### Art. 280 Demande de renvoi <a id="art-280"></a>
 
-1 La requête de l'accusé ou du procureur général tendant au renvoi d'une cause à une session ultérieure doit être présentée, oralement ou par écrit, avant l'ouverture des débats, pour tous les motifs antérieurs à celle-ci. 2 La cour statue après avoir entendu les parties et leurs conseils.
+1 La requête de l’accusé ou du procureur général tendant au renvoi d’une cause à une session ultérieure doit être présentée, oralement ou par écrit, avant l’ouverture des débats, pour tous les motifs antérieurs à celle-ci. 2 La cour statue après avoir entendu les parties et leurs conseils.
 
 #### Art. 281 Ouverture des débats <a id="art-281"></a>
 
-1 Le président ouvre les débats; il procède à l'interrogatoire d'identité de l'accusé, puis appelle la partie civile. 2 Il demande aux parties si elles ont une question préjudicielle à proposer. 3 La cour statue après avoir entendu les parties et leurs conseils.
+1 Le président ouvre les débats; il procède à l’interrogatoire d’identité de l’accusé, puis appelle la partie civile. 2 Il demande aux parties si elles ont une question préjudicielle à proposer. 3 La cour statue après avoir entendu les parties et leurs conseils.
 
 #### Art. 282 Suspension <a id="art-282"></a>
 
@@ -1639,59 +1639,59 @@ Les débats ne peuvent être suspendus que pendant les intervalles nécessaires 
 
 #### Art. 284 Appel des témoins <a id="art-284"></a>
 
-1 Le président invite le greffier à faire l'appel des témoins de l'accusation, de la partie civile et de la défense. 2 Il veille à ce qu'ils soient introduits dans la salle qui leur est réservée.
+1 Le président invite le greffier à faire l’appel des témoins de l’accusation, de la partie civile et de la défense. 2 Il veille à ce qu’ils soient introduits dans la salle qui leur est réservée.
 
-#### Art. 285 Ajournement de l'audition des témoins <a id="art-285"></a>
+#### Art. 285 Ajournement de l’audition des témoins <a id="art-285"></a>
 
-1 Au cas où l'audition de certains témoins n'est pas immédiate, le président peut les inviter à se présenter ultérieurement. Il fixe alors le moment de leur audition en leur enjoignant de ne point assister aux débats avant d'avoir été entendus. 2 Le témoin qui, malgré cette défense, est convaincu d'avoir assisté à tout ou partie des débats qui ont précédé son audition est condamné par la cour à une amende de 20 à 1 000 F. Le recours prévu par l'article 54 lui est ouvert.(31)
+1 Au cas où l’audition de certains témoins n’est pas immédiate, le président peut les inviter à se présenter ultérieurement. Il fixe alors le moment de leur audition en leur enjoignant de ne point assister aux débats avant d’avoir été entendus. 2 Le témoin qui, malgré cette défense, est convaincu d’avoir assisté à tout ou partie des débats qui ont précédé son audition est condamné par la cour à une amende de 20 à 1 000 F. Le recours prévu par l'article 54 lui est ouvert.(31)
 
-#### Art. 286 Lecture de l'ordonnance de renvoi <a id="art-286"></a>
+#### Art. 286 Lecture de l’ordonnance de renvoi <a id="art-286"></a>
 
-1 Le président invite le greffier à donner lecture du dispositif de l'ordonnance de renvoi. (9) 2 Il peut, avec le consentement des parties, remplacer cette lecture par un bref exposé sur les charges retenues contre l'accusé. (9) 3 Le président dit ensuite à l'accusé : « Voilà ce qui vous est reproché. Vous allez entendre les charges recueillies contre vous et vous pourrez faire valoir vos moyens de défense. » 4 Les parties sont autorisées à présenter brièvement leur position. (19)
+1 Le président invite le greffier à donner lecture du dispositif de l’ordonnance de renvoi. (9) 2 Il peut, avec le consentement des parties, remplacer cette lecture par un bref exposé sur les charges retenues contre l’accusé. (9) 3 Le président dit ensuite à l’accusé : « Voilà ce qui vous est reproché. Vous allez entendre les charges recueillies contre vous et vous pourrez faire valoir vos moyens de défense. » 4 Les parties sont autorisées à présenter brièvement leur position. (19)
 
 #### Art. 287 Avis aux jurés <a id="art-287"></a>
 
-Le président informe les jurés qu'ils ont la faculté de poser des questions aux parties, aux experts et aux témoins, au cour des débats.
+Le président informe les jurés qu’ils ont la faculté de poser des questions aux parties, aux experts et aux témoins, au cour des débats.
 
 #### Art. 288 Audition de la partie civile <a id="art-288"></a>
 
-1 Le président procède à l'audition de la partie civile. Elle ne peut être assermentée; néanmoins, le président l'invite à dire toute la vérité. 2 Les jurés, les parties et leurs conseils peuvent poser à la partie civile toutes les questions utiles à la découverte de la vérité.
+1 Le président procède à l’audition de la partie civile. Elle ne peut être assermentée; néanmoins, le président l’invite à dire toute la vérité. 2 Les jurés, les parties et leurs conseils peuvent poser à la partie civile toutes les questions utiles à la découverte de la vérité.
 
 #### Art. 289 Audition des témoins et des experts <a id="art-289"></a>
 
-1 Le président procède à l'audition des témoins et des experts. 2 Les jurés, les parties et leurs conseils peuvent poser aux témoins et aux experts toutes questions utiles à la découverte de la vérité. 3 Le président peut faire retirer un accusé avant ou pendant l'audition d'un expert déposant sur l'état de santé de l'accusé. 4 Avec l'accord de l'accusé, le président a la même faculté lors de la déposition d'un témoin. 5 La suite des débats n'est reprise qu'après que le président a instruit l'accusé sur ce qui s'est fait ou dit en son absence.
+1 Le président procède à l’audition des témoins et des experts. 2 Les jurés, les parties et leurs conseils peuvent poser aux témoins et aux experts toutes questions utiles à la découverte de la vérité. 3 Le président peut faire retirer un accusé avant ou pendant l’audition d’un expert déposant sur l’état de santé de l’accusé. 4 Avec l’accord de l’accusé, le président a la même faculté lors de la déposition d’un témoin. 5 La suite des débats n’est reprise qu’après que le président a instruit l’accusé sur ce qui s’est fait ou dit en son absence.
 
 #### Art. 290 Dépositions consignées au procès-verbal <a id="art-290"></a>
 
-1 Les parties peuvent requérir le président, si ce dernier ne le décide pas d'office, de faire noter les additions, les changements et les variations qui existent entre la déclaration de l'accusé, la déposition d'un témoin ou d'un expert, et leurs précédentes déclarations. 2 Les parties peuvent également faire noter les dépositions de témoins non entendus au cours de l'information lorsque ces dépositions présentent un intérêt évident pour la découverte de la vérité. 3 Dans tous les cas, le greffier mentionne les conclusions des parties. (9)
+1 Les parties peuvent requérir le président, si ce dernier ne le décide pas d’office, de faire noter les additions, les changements et les variations qui existent entre la déclaration de l’accusé, la déposition d’un témoin ou d’un expert, et leurs précédentes déclarations. 2 Les parties peuvent également faire noter les dépositions de témoins non entendus au cours de l’information lorsque ces dépositions présentent un intérêt évident pour la découverte de la vérité. 3 Dans tous les cas, le greffier mentionne les conclusions des parties. (9)
 
-#### Art. 291 Questions à l'accusé <a id="art-291"></a>
+#### Art. 291 Questions à l’accusé <a id="art-291"></a>
 
-1 Le président interroge l'accusé toutes les fois que cet interrogatoire est utile. 2 Les jurés, les parties et leurs conseils peuvent également l'interroger.
+1 Le président interroge l’accusé toutes les fois que cet interrogatoire est utile. 2 Les jurés, les parties et leurs conseils peuvent également l’interroger.
 
 #### Art. 292 Pièces à conviction <a id="art-292"></a>
 
-Au cours des débats, le président fait présenter les pièces à conviction à l'accusé et aux témoins s'il y a lieu.
+Au cours des débats, le président fait présenter les pièces à conviction à l’accusé et aux témoins s’il y a lieu.
 
 #### Art. 293 Incident <a id="art-293"></a>
 
-1 S'il est fait incident au cours des débats, la cour statue après avoir entendu les parties et leurs conseils. 2 L'incident est relaté au procès-verbal.(9)
+1 S’il est fait incident au cours des débats, la cour statue après avoir entendu les parties et leurs conseils. 2 L’incident est relaté au procès-verbal.(9)
 
 #### Art. 294 Nouvelles mesures probatoires <a id="art-294"></a>
 
-1 D'office ou à la demande des parties, la cour peut ordonner, s'il y a lieu, toute nouvelle mesure probatoire utile à la découverte de la vérité. Renvoi des débats 2 En cas de nécessité, elle peut renvoyer les débats à une audience ou à une session ultérieure.
+1 D’office ou à la demande des parties, la cour peut ordonner, s’il y a lieu, toute nouvelle mesure probatoire utile à la découverte de la vérité. Renvoi des débats 2 En cas de nécessité, elle peut renvoyer les débats à une audience ou à une session ultérieure.
 
-#### Art. 295 Interrogatoire final de l'accusé <a id="art-295"></a>
+#### Art. 295 Interrogatoire final de l’accusé <a id="art-295"></a>
 
-L'administration des preuves terminée, le président procède à un dernier interrogatoire de l'accusé.
+L’administration des preuves terminée, le président procède à un dernier interrogatoire de l’accusé.
 
 #### Art. 296 Réquisitoire et plaidoiries <a id="art-296"></a>
 
-1 La parole est ensuite donnée à la partie civile ou à son conseil, au procureur général, puis à l'accusé ou à son conseil pour prendre leurs conclusions et développer leurs moyens. 2 La réplique est permise à la partie civile et au procureur général, mais l'accusé et son conseil parlent toujours les derniers. 3 Le président ne prononce la clôture des débats qu'après avoir demandé à l'accusé s'il a quelque chose à ajouter et attiré son attention sur les dispositions de l'article 301.
+1 La parole est ensuite donnée à la partie civile ou à son conseil, au procureur général, puis à l’accusé ou à son conseil pour prendre leurs conclusions et développer leurs moyens. 2 La réplique est permise à la partie civile et au procureur général, mais l’accusé et son conseil parlent toujours les derniers. 3 Le président ne prononce la clôture des débats qu’après avoir demandé à l’accusé s’il a quelque chose à ajouter et attiré son attention sur les dispositions de l’article 301.
 
-#### Art. 297 Questions résultant de l'ordonnance de renvoi <a id="art-297"></a>
+#### Art. 297 Questions résultant de l’ordonnance de renvoi <a id="art-297"></a>
 
-1 Le président donne lecture des questions telles qu'elles résultent de l'ordonnance de renvoi et des jugements rendus par la cour pendant les débats. 2 Elles doivent comprendre tous les faits en raison desquels l'accusé a été renvoyé devant le jury. 3 S'il y a plusieurs accusés, les questions doivent être distinctes pour chacun d'eux. 4 S'il y a plusieurs chefs d'accusation, les questions doivent être distinctes pour chacun d'eux. 5 Si un chef d'accusation est qualifié, dans l'ordonnance de renvoi, par une ou plusieurs circonstances aggravantes, une question spéciale est posée pour chacune de ces circonstances. 6 La forme dans laquelle sont posées les questions principales est la suivante : « N... est-il coupable d'avoir commis telle infraction dans telles circonstances de fait? ».
+1 Le président donne lecture des questions telles qu’elles résultent de l’ordonnance de renvoi et des jugements rendus par la cour pendant les débats. 2 Elles doivent comprendre tous les faits en raison desquels l’accusé a été renvoyé devant le jury. 3 S’il y a plusieurs accusés, les questions doivent être distinctes pour chacun d’eux. 4 S’il y a plusieurs chefs d’accusation, les questions doivent être distinctes pour chacun d’eux. 5 Si un chef d’accusation est qualifié, dans l’ordonnance de renvoi, par une ou plusieurs circonstances aggravantes, une question spéciale est posée pour chacune de ces circonstances. 6 La forme dans laquelle sont posées les questions principales est la suivante : « N... est-il coupable d’avoir commis telle infraction dans telles circonstances de fait? ».
 
 #### Art. 298(31) Circonstances atténuantes <a id="art-298"></a>
 
@@ -1721,21 +1721,21 @@ D'office ou à la requête des parties, la cour pose en outre au jury toute ques
 
 #### Art. 303 Remise du dossier au jury <a id="art-303"></a>
 
-1 Le président remet ensuite les questions et la procédure écrite au chef du jury. 2 Il fait retirer l'accusé de la salle des débats.
+1 Le président remet ensuite les questions et la procédure écrite au chef du jury. 2 Il fait retirer l’accusé de la salle des débats.
 
 ### Section 5 Délibération du jury
 
 #### Art. 304 Entrée en délibération <a id="art-304"></a>
 
-1 Le jury se retire immédiatement pour délibérer sur toutes les questions. 2 Le président assiste à cette délibération; il n'y participe que pour renseigner le jury, sans formuler d'appréciation sur la culpabilité. (9) 3 Le greffier assiste également à la délibération pour dresser le procès-verbal des décisions prises et de leur motivation. (19)
+1 Le jury se retire immédiatement pour délibérer sur toutes les questions. 2 Le président assiste à cette délibération; il n’y participe que pour renseigner le jury, sans formuler d’appréciation sur la culpabilité. (9) 3 Le greffier assiste également à la délibération pour dresser le procès-verbal des décisions prises et de leur motivation. (19)
 
 #### Art. 305(19) Mode de délibération et vote <a id="art-305"></a>
 
-1 Le chef du jury lit successivement toutes les questions. Chacune d'elles fait l'objet d'une délibération spéciale au cours de laquelle les jurés donnent leur opinion. Au terme de la délibération, le chef du jury met au vote à main levée la réponse des jurés. Nul ne peut s'abstenir. 2 Toute décision est prise à la majorité des membres du jury. Toutefois, en cas d'égalité des voix, l'avis favorable à l'accusé prévaut.
+1 Le chef du jury lit successivement toutes les questions. Chacune d’elles fait l’objet d’une délibération spéciale au cours de laquelle les jurés donnent leur opinion. Au terme de la délibération, le chef du jury met au vote à main levée la réponse des jurés. Nul ne peut s’abstenir. 2 Toute décision est prise à la majorité des membres du jury. Toutefois, en cas d’égalité des voix, l’avis favorable à l’accusé prévaut.
 
 #### Art. 306(19) Constatation des réponses et motivation <a id="art-306"></a>
 
-1 Le greffier prend note de chaque décision du jury et de sa motivation. 2 Si le jury décide de résoudre une partie de la question affirmativement et l'autre négativement, la réponse à chaque question partielle obéit aux mêmes règles. 3 Si le jury répond négativement à une question principale touchant l'un des chefs d'accusation, il n'a pas à s'occuper des questions accessoires relatives à ce fait. 4 Le jury est libre de demander au greffier de noter toutes indications qu'il estime utiles pour motiver son verdict.
+1 Le greffier prend note de chaque décision du jury et de sa motivation. 2 Si le jury décide de résoudre une partie de la question affirmativement et l’autre négativement, la réponse à chaque question partielle obéit aux mêmes règles. 3 Si le jury répond négativement à une question principale touchant l’un des chefs d’accusation, il n’a pas à s’occuper des questions accessoires relatives à ce fait. 4 Le jury est libre de demander au greffier de noter toutes indications qu’il estime utiles pour motiver son verdict.
 
 #### Art. 307(19) Procès-verbal du verdict <a id="art-307"></a>
 
@@ -1749,15 +1749,15 @@ Si le jury veut poser une question complémentaire en cours de délibération, l
 
 #### Art. 310 Isolement <a id="art-310"></a>
 
-1 Les membres du jury ne doivent sortir de leur chambre qu'après avoir formulé leur verdict, sous réserve de l'article 308. (19) 2 Personne, sauf les huissiers de service, ne peut entrer dans la chambre où délibère le jury sans une autorisation écrite du président de la cour.
+1 Les membres du jury ne doivent sortir de leur chambre qu’après avoir formulé leur verdict, sous réserve de l’article 308. (19) 2 Personne, sauf les huissiers de service, ne peut entrer dans la chambre où délibère le jury sans une autorisation écrite du président de la cour.
 
 #### Art. 311 Ordre de garde <a id="art-311"></a>
 
-Le président est tenu de délivrer, au chef de la gendarmerie de service, l'ordre spécial et par écrit de faire garder la chambre des jurés pendant leur délibération. L'ordre dénomme et qualifie ce chef.
+Le président est tenu de délivrer, au chef de la gendarmerie de service, l’ordre spécial et par écrit de faire garder la chambre des jurés pendant leur délibération. L’ordre dénomme et qualifie ce chef.
 
 #### Art. 312(31) Sanctions <a id="art-312"></a>
 
-1 Tout juré qui contrevient à la défense prescrite à l'article 310, alinéa 1, est passible d'une amende de 20 à 1 000 F. 2 Toute personne qui contrevient à la défense prescrite à l'article 310, alinéa 2, de même que tout agent de la force publique qui ne la fait pas respecter, est passible d'une peine pécuniaire de 8 jours-amende au plus. 3 La cour prononce immédiatement la sanction. 4 Le recours prévu par l'article 276A est ouvert au condamné.
+1 Tout juré qui contrevient à la défense prescrite à l’article 310, alinéa 1, est passible d’une amende de 20 à 1 000 F. 2 Toute personne qui contrevient à la défense prescrite à l'article 310, alinéa 2, de même que tout agent de la force publique qui ne la fait pas respecter, est passible d'une peine pécuniaire de 8 jours-amende au plus. 3 La cour prononce immédiatement la sanction. 4 Le recours prévu par l'article 276A est ouvert au condamné.
 
 ### Section 6 Verdict du jury
 
@@ -1769,11 +1769,11 @@ Le président est tenu de délivrer, au chef de la gendarmerie de service, l'ord
 
 #### Art. 314 Acquittement <a id="art-314"></a>
 
-1 Lorsque l'accusé a été déclaré non coupable, la cour prononce son acquittement de l'accusation et ordonne qu'il soit mis en liberté, s'il n'est retenu pour une autre cause. 2 Toute personne acquittée ne peut être reprise ni accusée en raison du même fait.
+1 Lorsque l’accusé a été déclaré non coupable, la cour prononce son acquittement de l’accusation et ordonne qu’il soit mis en liberté, s’il n’est retenu pour une autre cause. 2 Toute personne acquittée ne peut être reprise ni accusée en raison du même fait.
 
 #### Art. 315(9) Irresponsabilité <a id="art-315"></a>
 
-1 Lorsque l'accusé a été reconnu irresponsable, la cour le déclare non punissable, sans préjudice des droits de la partie civile. 2 Elle ordonne, en même temps, après avoir entendu le procureur général et la défense, les mesures prévues par le code pénal.
+1 Lorsque l’accusé a été reconnu irresponsable, la cour le déclare non punissable, sans préjudice des droits de la partie civile. 2 Elle ordonne, en même temps, après avoir entendu le procureur général et la défense, les mesures prévues par le code pénal.
 
 #### Art. 316(31) Confiscation, restitution et allocation <a id="art-316"></a>
 
@@ -1781,44 +1781,44 @@ Alors même que l'accusé est acquitté ou déclaré irresponsable, la cour pron
 
 #### Art. 317 Réquisitoire et plaidoiries <a id="art-317"></a>
 
-1 Lorsque l'accusé a été déclaré coupable, le procureur général requiert l'application de la loi. 2 La partie civile présente des conclusions qui ne peuvent être que d'ordre civil; demeure réservé son droit de requérir la restitution de valeurs patrimoniales, une allocation au lésé, un cautionnement préventif et la publication du jugement.(31) 3 L'accusé ou son conseil s'expriment ensuite sur l'application de la peine et sur les conclusions de la partie civile. 4 La réplique est permise au procureur général et à la partie civile, mais l'accusé et son conseil parlent toujours les derniers. 5 Le président n'entre en délibération avec le jury qu'après avoir demandé à l'accusé s'il a quelque chose à ajouter.
+1 Lorsque l’accusé a été déclaré coupable, le procureur général requiert l’application de la loi. 2 La partie civile présente des conclusions qui ne peuvent être que d’ordre civil; demeure réservé son droit de requérir la restitution de valeurs patrimoniales, une allocation au lésé, un cautionnement préventif et la publication du jugement.(31) 3 L’accusé ou son conseil s’expriment ensuite sur l’application de la peine et sur les conclusions de la partie civile. 4 La réplique est permise au procureur général et à la partie civile, mais l’accusé et son conseil parlent toujours les derniers. 5 Le président n’entre en délibération avec le jury qu’après avoir demandé à l’accusé s’il a quelque chose à ajouter.
 
-#### Art. 318 Délibération sur l'application de la peine <a id="art-318"></a>
+#### Art. 318 Délibération sur l’application de la peine <a id="art-318"></a>
 
 1 La cour et le jury se retirent pour délibérer. Le greffier assiste à cette délibération. (19) 2 La cour et le jury statuent sur les peines et les mesures prévues par la loi. (31) 3 En cas de condamnation à une peine privative de liberté sans sursis ou à une mesure privative de liberté, la cour, après avoir constaté que le procureur général, l'accusé et son conseil ont pu s'exprimer à ce sujet, peut, par une décision motivée, prononcer l'arrestation immédiate du condamné s'il y a danger de fuite ou si le condamné risque de commettre une nouvelle infraction.(31) 4 L'ordre d'arrestation désigne la personne contre laquelle il est décerné et les motifs qui le justifient. Il est daté et signé par le président. Il tient lieu de mandat et déploie ses effets tant que la condamnation n'est pas devenue définitive et exécutoire, sous réserve d'une mise en liberté provisoire conformément aux dispositions des articles 151 à 163.(31)
 
 #### [Art. 319, 320, 321, 322, 323](19) <a id="art-319"></a> <a id="art-320"></a> <a id="art-321"></a> <a id="art-322"></a> <a id="art-323"></a>
 
-##### Art. 324 Indemnité à l'accusé acquitté <a id="art-324"></a>
+##### Art. 324 Indemnité à l’accusé acquitté <a id="art-324"></a>
 
-Les dispositions du titre VII règlent le principe et la procédure en matière d'indemnité pouvant être demandée par l'accusé qui a bénéficié d'un acquittement.
+Les dispositions du titre VII règlent le principe et la procédure en matière d’indemnité pouvant être demandée par l’accusé qui a bénéficié d’un acquittement.
 
 ##### Art. 325(19) <a id="art-325"></a>
 
-##### Art. 326(19) Prononcé de l'arrêt <a id="art-326"></a>
+##### Art. 326(19) Prononcé de l’arrêt <a id="art-326"></a>
 
-1 En présence de l'accusé, le président, en se référant aux articles de loi sur lesquels l'arrêt est fondé, prononce celui-ci en audience publique. 2 Il expose sommairement les circonstances qui ont déterminé la quotité de la peine, le prononcé de toute mesure, l'octroi ou le refus du sursis. 3 Si le condamné est mis au bénéfice du sursis, le président l'avertit des conséquences qu'entraînerait pour lui une nouvelle condamnation ou l'inobservation des conditions mises à l'octroi du sursis. 4 Le président avertit les parties qu'elles peuvent se pourvoir en cassation dans les 30 jours dès la notification de l'arrêt, en déposant ou en adressant au greffe de la Cour de cassation un mémoire conforme aux exigences de l'article 344. Le président avertit en outre le condamné qu'il peut demander en tout temps sa grâce auprès du Grand Conseil. Le procès-verbal fait mention de ces avertissements.(31)
+1 En présence de l’accusé, le président, en se référant aux articles de loi sur lesquels l’arrêt est fondé, prononce celui-ci en audience publique. 2 Il expose sommairement les circonstances qui ont déterminé la quotité de la peine, le prononcé de toute mesure, l’octroi ou le refus du sursis. 3 Si le condamné est mis au bénéfice du sursis, le président l’avertit des conséquences qu’entraînerait pour lui une nouvelle condamnation ou l’inobservation des conditions mises à l’octroi du sursis. 4 Le président avertit les parties qu'elles peuvent se pourvoir en cassation dans les 30 jours dès la notification de l'arrêt, en déposant ou en adressant au greffe de la Cour de cassation un mémoire conforme aux exigences de l'article 344. Le président avertit en outre le condamné qu'il peut demander en tout temps sa grâce auprès du Grand Conseil. Le procès-verbal fait mention de ces avertissements.(31)
 
-##### Art. 327(19) Forme et contenu de l'arrêt <a id="art-327"></a>
+##### Art. 327(19) Forme et contenu de l’arrêt <a id="art-327"></a>
 
-1 L'arrêt est rendu en la forme écrite. Il contient :
+1 L’arrêt est rendu en la forme écrite. Il contient :
 
-- a) l'ordonnance de renvoi et, le cas échéant, les questions complémentaires;
+- a) l’ordonnance de renvoi et, le cas échéant, les questions complémentaires;
 - b) les faits retenus;
 - c) les motifs quant aux principaux moyens de preuve retenus et écartés;
-- d) les motifs en droit du verdict du jury et de la décision de la cour et du jury relative à la peine ou au prononcé d'une mesure.
+- d) les motifs en droit du verdict du jury et de la décision de la cour et du jury relative à la peine ou au prononcé d’une mesure.
 
-2 La cour procède à l'imputation de la détention avant jugement et détermine la durée de la peine qui reste à subir. (31) 3 La cour ordonne que les biens enlevés ou saisis soient restitués à leur propriétaire lorsque l'arrêt est devenu définitif. 4 Lorsque des actes authentiques ont été déclarés faux, en tout ou en partie, la cour ordonne qu'ils soient rétablis, rayés ou réformés. Elle ordonne également que les pièces de comparaison soient sur-le-champ renvoyées d'où elles ont été tirées ou qu'elles soient remises aux personnes qui en ont fait la communication. 5 La cour statue sur les dommages-intérêts réclamés par la partie civile, s'il y a condamnation ou constatation de l'irresponsabilité, après que les parties ont fait valoir leurs moyens et que le procureur général a été entendu. La cour peut, si elle le juge convenable, renvoyer l'examen de la demande à une audience ultérieure pour prendre connaissance des pièces, recevoir les observations des parties et entendre le procureur général. Il est procédé alors conformément aux règles de la procédure civile. 6 La cour, dans son arrêt, statue sur les frais et les dépens, ainsi que sur le sort des biens saisis en garantie du paiement des frais qui ne sont pas confisqués par l'Etat. La saisie peut être levée nonobstant condamnation, si l'équité l'exige, notamment pour tenir compte de la situation des personnes lésées. 7 Le président, le chef du jury ou son suppléant et le greffier signent la minute de l'arrêt. 8 L'arrêt est notifié aux parties par le greffier au plus tard 15 jours après l'audience. En cas de jugement par défaut, l'avis de jugement mentionne le délai de l'opposition, la forme et la juridiction compétente.
+2 La cour procède à l'imputation de la détention avant jugement et détermine la durée de la peine qui reste à subir. (31) 3 La cour ordonne que les biens enlevés ou saisis soient restitués à leur propriétaire lorsque l’arrêt est devenu définitif. 4 Lorsque des actes authentiques ont été déclarés faux, en tout ou en partie, la cour ordonne qu’ils soient rétablis, rayés ou réformés. Elle ordonne également que les pièces de comparaison soient sur-le-champ renvoyées d’où elles ont été tirées ou qu’elles soient remises aux personnes qui en ont fait la communication. 5 La cour statue sur les dommages-intérêts réclamés par la partie civile, s’il y a condamnation ou constatation de l’irresponsabilité, après que les parties ont fait valoir leurs moyens et que le procureur général a été entendu. La cour peut, si elle le juge convenable, renvoyer l’examen de la demande à une audience ultérieure pour prendre connaissance des pièces, recevoir les observations des parties et entendre le procureur général. Il est procédé alors conformément aux règles de la procédure civile. 6 La cour, dans son arrêt, statue sur les frais et les dépens, ainsi que sur le sort des biens saisis en garantie du paiement des frais qui ne sont pas confisqués par l’Etat. La saisie peut être levée nonobstant condamnation, si l’équité l’exige, notamment pour tenir compte de la situation des personnes lésées. 7 Le président, le chef du jury ou son suppléant et le greffier signent la minute de l’arrêt. 8 L’arrêt est notifié aux parties par le greffier au plus tard 15 jours après l’audience. En cas de jugement par défaut, l’avis de jugement mentionne le délai de l’opposition, la forme et la juridiction compétente.
 
 ##### Art. 328(19) Enregistrement des débats <a id="art-328"></a>
 
-1 Les débats sont enregistrés. 2 L'enregistrement est versé à la procédure et accessible aux parties en cas de recours. 3 Il n'est pas accessible au jury pendant les délibérations. 4 Un enregistrement défaillant pour des raisons techniques n'affecte pas la validité des débats.
+1 Les débats sont enregistrés. 2 L’enregistrement est versé à la procédure et accessible aux parties en cas de recours. 3 Il n’est pas accessible au jury pendant les délibérations. 4 Un enregistrement défaillant pour des raisons techniques n’affecte pas la validité des débats.
 
-##### Art. 329(9) Procès-verbal, communication à l'autorité fédérale et publication <a id="art-329"></a>
+##### Art. 329(9) Procès-verbal, communication à l’autorité fédérale et publication <a id="art-329"></a>
 
-1 Le greffier rédige le procès-verbal de l'audience, qui mentionne les diverses opérations de la procédure. (19) 2 Le procès-verbal est signé par le président et le greffier.(9) 3 Le greffier communique à l'autorité fédérale compétente toute décision prise en application du droit fédéral lorsque cette communication est obligatoire. (9) 4 Un extrait de tout arrêté définitif comportant confiscation d'objets ou valeurs dont la destruction n'est pas ordonnée est publié dans la Feuille d'avis officielle. (9)
+1 Le greffier rédige le procès-verbal de l’audience, qui mentionne les diverses opérations de la procédure. (19) 2 Le procès-verbal est signé par le président et le greffier.(9) 3 Le greffier communique à l’autorité fédérale compétente toute décision prise en application du droit fédéral lorsque cette communication est obligatoire. (9) 4 Un extrait de tout arrêté définitif comportant confiscation d’objets ou valeurs dont la destruction n’est pas ordonnée est publié dans la Feuille d’avis officielle. (9)
 
-### Section 8 Défaut devant la Cour d'assises et devant la Cour correctionnelle
+### Section 8 Défaut devant la Cour d’assises et devant la Cour correctionnelle
 
 #### Art. 330 Dispositions applicables <a id="art-330"></a>
 
@@ -1826,35 +1826,33 @@ Les dispositions du titre VII règlent le principe et la procédure en matière 
 
 #### Art. 331 Opposition <a id="art-331"></a>
 
-1 Le condamné par défaut peut faire opposition au jugement, s'il justifie que sans sa faute il n'a pu connaître la citation ou se présenter aux débats. 2 La requête doit être adressée au président de la Cour de justice dans le délai de 14 jours à compter de la notification. Elle n'a pas d'effet suspensif, sous réserve de l'article 332, alinéa 2.(9) 3 Nonobstant l'expiration de ce délai, l'opposition peut être admise si le défaillant justifie que sans sa faute il n'a pu connaître ni la citation ni le jugement ou former opposition en temps
-
-4 Si le défaillant a laissé s'écouler plus de 14 jours à partir du moment où l'empêchement a cessé ou de celui où il a eu connaissance du jugement, son opposition n'est pas recevable. 5 La requête doit indiquer les motifs invoqués et contenir une élection de domicile en Suisse pour toutes les citations ultérieures; les pièces justificatives sont jointes. (31)
+1 Le condamné par défaut peut faire opposition au jugement, s’il justifie que sans sa faute il n’a pu connaître la citation ou se présenter aux débats. 2 La requête doit être adressée au président de la Cour de justice dans le délai de 14 jours à compter de la notification. Elle n’a pas d’effet suspensif, sous réserve de l’article 332, alinéa 2.(9) 3 Nonobstant l’expiration de ce délai, l’opposition peut être admise si le défaillant justifie que sans sa faute il n’a pu connaître ni la citation ni le jugement ou former opposition en temps utile. 4 Si le défaillant a laissé s’écouler plus de 14 jours à partir du moment où l’empêchement a cessé ou de celui où il a eu connaissance du jugement, son opposition n’est pas recevable. 5 La requête doit indiquer les motifs invoqués et contenir une élection de domicile en Suisse pour toutes les citations ultérieures; les pièces justificatives sont jointes. (31)
 
 #### Art. 332 Juridiction compétente <a id="art-332"></a>
 
-Effet suspensif 1 La Cour de justice statue sur la recevabilité de la demande d'annulation. (9) 2 Elle peut suspendre l'exécution du jugement visé. 3 Si la demande d'annulation est admise, elle transmet l'affaire à la juridiction de jugement.
+Effet suspensif 1 La Cour de justice statue sur la recevabilité de la demande d’annulation. (9) 2 Elle peut suspendre l’exécution du jugement visé. 3 Si la demande d’annulation est admise, elle transmet l’affaire à la juridiction de jugement.
 
 #### Art. 333 Nouveaux débats <a id="art-333"></a>
 
-Si la recevabilité de la demande d'annulation a été admise et si l'accusé est présent, le jugement est mis à néant et il est procédé à de nouveaux débats.
+Si la recevabilité de la demande d’annulation a été admise et si l’accusé est présent, le jugement est mis à néant et il est procédé à de nouveaux débats.
 
 ### Section 9 Cour correctionnelle sans jury
 
 #### Art. 334 Choix <a id="art-334"></a>
 
-1 Tout inculpé d'une infraction qui peut être de la compétence de la Cour correctionnelle a, jusqu'à l'ordonnance de la Chambre d'accusation, la faculté de demander à être jugé par la Cour correctionnelle sans jury. 2 Le juge d'instruction ou, à défaut, le procureur général, doit interpeller formellement l'inculpé à cet égard. (9) 3 L'article 209 est réservé.(9)
+1 Tout inculpé d’une infraction qui peut être de la compétence de la Cour correctionnelle a, jusqu’à l’ordonnance de la Chambre d’accusation, la faculté de demander à être jugé par la Cour correctionnelle sans jury. 2 Le juge d’instruction ou, à défaut, le procureur général, doit interpeller formellement l’inculpé à cet égard. (9) 3 L’article 209 est réservé.(9)
 
 #### Art. 335 Saisine directe <a id="art-335"></a>
 
-1 L'inculpé qui reconnaît les faits peut, sur sa demande, être traduit directement et à bref délai devant la Cour correctionnelle sans jury. (9) 2 L'article 209 est réservé.(9)
+1 L’inculpé qui reconnaît les faits peut, sur sa demande, être traduit directement et à bref délai devant la Cour correctionnelle sans jury. (9) 2 L’article 209 est réservé.(9)
 
 #### Art. 336 Renvoi <a id="art-336"></a>
 
-Dans le cas où l'inculpé ne reconnaît pas les faits, le renvoi devant la Cour correctionnelle sans jury est prononcé par la Chambre d'accusation, en conformité des articles 197 à 211.
+Dans le cas où l’inculpé ne reconnaît pas les faits, le renvoi devant la Cour correctionnelle sans jury est prononcé par la Chambre d’accusation, en conformité des articles 197 à 211.
 
 #### Art. 337 Autres dispositions applicables <a id="art-337"></a>
 
-1 Les dispositions des sections 1 et 4 à 8 du présent chapitre s'appliquent par analogie devant la Cour correctionnelle sans jury. (31) 2 Toutefois, avec l'accord des parties, la Cour correctionnelle sans jury peut ne procéder qu'à une seule délibération. (9)
+1 Les dispositions des sections 1 et 4 à 8 du présent chapitre s'appliquent par analogie devant la Cour correctionnelle sans jury. (31) 2 Toutefois, avec l’accord des parties, la Cour correctionnelle sans jury peut ne procéder qu’à une seule délibération. (9)
 
 ## Titre IV Voies de recours extraordinaires
 
@@ -1870,7 +1868,7 @@ Dans le cas où l'inculpé ne reconnaît pas les faits, le renvoi devant la Cour
 
 - a) contre les ordonnances de non-lieu;
 - b) contre les jugements rendus en dernier ressort par le Tribunal de police;
-- c) contre les arrêts de la Cour correctionnelle et de la Cour d'assises;
+- c) contre les arrêts de la Cour correctionnelle et de la Cour d’assises;
 - d) contre les arrêts de la Cour de justice rendus en application de l'article 332. (31)
 
 2 Une décision incidente ne peut être attaquée qu'à l'occasion du pourvoi dirigé contre la décision finale. (31)
@@ -1880,15 +1878,15 @@ Dans le cas où l'inculpé ne reconnaît pas les faits, le renvoi devant la Cour
 La voie de la cassation est ouverte :
 
 - a) lorsque la décision a violé la loi pénale ou la loi civile; (31)
-- b) lorsque la juridiction qui a statué s'est déclarée à tort compétente ou incompétente;
-- c) lorsque la juridiction n'était pas composée conformément à la loi;
-- d) lorsque des dispositions essentielles de la procédure ont été violées et qu'il a pu en résulter un préjudice pour le recourant;
+- b) lorsque la juridiction qui a statué s’est déclarée à tort compétente ou incompétente;
+- c) lorsque la juridiction n’était pas composée conformément à la loi;
+- d) lorsque des dispositions essentielles de la procédure ont été violées et qu’il a pu en résulter un préjudice pour le recourant;
 - e) lorsque les droits des parties ont été violés.
 - f) lorsque la décision repose sur des faits établis de façon manifestement inexacte. (31)
 
 #### Art. 341 Recevabilité <a id="art-341"></a>
 
-Dans les cas de l'article 340, lettres d et e, le pourvoi en cassation n'est recevable que si, au cours de l'instruction préparatoire, devant la Chambre d'accusation ou au cours des débats devant le tribunal de jugement, le recourant a déjà présenté des conclusions ou s'est fait donner acte de l'irrégularité prétendue, à moins que la violation n'ait eu lieu dans la décision attaquée.
+Dans les cas de l’article 340, lettres d et e, le pourvoi en cassation n’est recevable que si, au cours de l’instruction préparatoire, devant la Chambre d’accusation ou au cours des débats devant le tribunal de jugement, le recourant a déjà présenté des conclusions ou s’est fait donner acte de l’irrégularité prétendue, à moins que la violation n’ait eu lieu dans la décision attaquée.
 
 #### Art. 342(9) <a id="art-342"></a>
 
@@ -1907,15 +1905,15 @@ Le délai de pourvoi en cassation est de 30 jours à partir de la notification d
 
 #### Art. 345(9) Recours tardif <a id="art-345"></a>
 
-1 Le président de la Cour de cassation vérifie si le mémoire du recourant a été déposé en temps utile. (31) 2 Si tel n'est pas le cas, il déclare le pourvoi irrecevable.
+1 Le président de la Cour de cassation vérifie si le mémoire du recourant a été déposé en temps utile. (31) 2 Si tel n’est pas le cas, il déclare le pourvoi irrecevable.
 
 #### Art. 346(31) <a id="art-346"></a>
 
 #### Art. 346A(9) Recours irrecevable ou manifestement mal fondé <a id="art-346a"></a>
 
-1 La Cour de cassation peut, à l'unanimité, sans échange d'écritures ni débats, décider de ne pas examiner le fond des recours manifestement irrecevables, ou rejeter ceux qu'elle considère sans hésitation comme mal fondés. 2 L'arrêt est motivé sommairement.
+1 La Cour de cassation peut, à l’unanimité, sans échange d’écritures ni débats, décider de ne pas examiner le fond des recours manifestement irrecevables, ou rejeter ceux qu’elle considère sans hésitation comme mal fondés. 2 L’arrêt est motivé sommairement.
 
-#### Art. 347(9) Echange d'écritures <a id="art-347"></a>
+#### Art. 347(9) Echange d’écritures <a id="art-347"></a>
 
 Si le recours ne paraît pas manifestement irrecevable ou mal fondé, le président de la Cour de cassation communique aux autres parties le mémoire du recourant en leur impartissant un délai suffisant pour présenter leurs observations écrites.
 
@@ -1925,7 +1923,7 @@ Les écritures illisibles, inconvenantes ou prolixes sont renvoyées à la parti
 
 #### Art. 348 Audience de la cour <a id="art-348"></a>
 
-1 La Cour de cassation se réunit aussitôt que possible pour les débats. 2 Le recourant n'est pas tenu de comparaître en personne.
+1 La Cour de cassation se réunit aussitôt que possible pour les débats. 2 Le recourant n’est pas tenu de comparaître en personne.
 
 #### Art. 349 Plaidoiries <a id="art-349"></a>
 
@@ -1933,62 +1931,62 @@ Les écritures illisibles, inconvenantes ou prolixes sont renvoyées à la parti
 
 #### Art. 350 Recours fondé <a id="art-350"></a>
 
-La cour examine si les motifs de cassation invoqués sont fondés. S'ils le sont, la cour annule la décision attaquée dans la mesure où elle le juge nécessaire.
+La cour examine si les motifs de cassation invoqués sont fondés. S’ils le sont, la cour annule la décision attaquée dans la mesure où elle le juge nécessaire.
 
 #### Art. 351 Arrêt sur la compétence <a id="art-351"></a>
 
-1 Si la juridiction qui a rendu la décision attaquée n'était pas compétente, la Cour de cassation renvoie la cause au procureur général pour qu'il saisisse la juridiction compétente. 2 Si la juridiction qui a statué s'est, à tort, déclarée incompétente, la Cour de cassation lui renvoie la cause.
+1 Si la juridiction qui a rendu la décision attaquée n’était pas compétente, la Cour de cassation renvoie la cause au procureur général pour qu’il saisisse la juridiction compétente. 2 Si la juridiction qui a statué s’est, à tort, déclarée incompétente, la Cour de cassation lui renvoie la cause.
 
 #### Art. 352 Renvoi <a id="art-352"></a>
 
-1 La Cour de cassation, si elle annule la décision attaquée et s'il y a lieu à nouvelle décision, renvoie la cause :
+1 La Cour de cassation, si elle annule la décision attaquée et s’il y a lieu à nouvelle décision, renvoie la cause :
 
-- a) au procureur général si la décision attaquée émane de la Chambre d'accusation;
-- b) à la juridiction dont la décision est annulée pour qu'elle statue à nouveau si cette décision émane d'une juridiction de jugement.
+- a) au procureur général si la décision attaquée émane de la Chambre d’accusation;
+- b) à la juridiction dont la décision est annulée pour qu’elle statue à nouveau si cette décision émane d’une juridiction de jugement.
 
 2 Elle se prononce sans renvoi :
 
-- a) s'il y a lieu à acquittement;
+- a) s’il y a lieu à acquittement;
 - b) si l'action pénale doit être déclarée irrecevable en raison d'un obstacle à son exercice; (31)
 - c) si la personne condamnée est irresponsable et doit être déclarée non punissable, sans préjudice des droits de la partie civile; dans ce cas, elle peut ordonner en même temps, après audition des parties, les mesures prévues par le code pénal ou renvoyer la cause à la juridiction compétente;(31)
 - d) si seule la décision sur l'action civile est viciée. (31)
 
 #### Art. 353 Arrêt annulé par le Tribunal fédéral <a id="art-353"></a>
 
-Lorsqu'un arrêt de la Cour de cassation du Tribunal fédéral annule un arrêt de la Cour de cassation cantonale, celle-ci prend les mesures suivantes :
+Lorsqu’un arrêt de la Cour de cassation du Tribunal fédéral annule un arrêt de la Cour de cassation cantonale, celle-ci prend les mesures suivantes :
 
-- a) s'il résulte de l'arrêt de la Cour de cassation du Tribunal fédéral qu'une libération doit être prononcée, la Cour de cassation cantonale la prononce;
-- b) si la décision cantonale annulée émane de la Chambre d'accusation, la cause est renvoyée au procureur général;
+- a) s’il résulte de l’arrêt de la Cour de cassation du Tribunal fédéral qu’une libération doit être prononcée, la Cour de cassation cantonale la prononce;
+- b) si la décision cantonale annulée émane de la Chambre d’accusation, la cause est renvoyée au procureur général;
 - c) dans tous les autres cas, la cause est renvoyée à la juridiction cantonale de laquelle émane la décision attaquée.
 
-#### Art. 354(9) Contenu de l'arrêt et communication à l'autorité fédérale <a id="art-354"></a>
+#### Art. 354(9) Contenu de l’arrêt et communication à l’autorité fédérale <a id="art-354"></a>
 
 1 Tout arrêt de la Cour de cassation doit contenir :
 
 - a) les conclusions prises par les parties;
 - b) les considérants sur chacun des moyens invoqués;
-- c) le dispositif, avec l'indication du délai et de l'autorité de recours.
+- c) le dispositif, avec l’indication du délai et de l’autorité de recours.
 
-2 La minute est signée par le président et par le greffier. 3 Le greffier communique à l'autorité fédérale compétente tout arrêt pris en application du droit fédéral lorsque cette communication est obligatoire. (9)
+2 La minute est signée par le président et par le greffier. 3 Le greffier communique à l’autorité fédérale compétente tout arrêt pris en application du droit fédéral lorsque cette communication est obligatoire. (9)
 
 #### Art. 355 Composition des juridictions compétentes <a id="art-355"></a>
 
 Lorsque la cause est renvoyée après cassation à la juridiction qui a statué, celle-ci doit être composée de nouveaux juges et jurés.
 
-#### Art. 356 Portée de l'arrêt <a id="art-356"></a>
+#### Art. 356 Portée de l’arrêt <a id="art-356"></a>
 
-1 Les considérants de droit à l'arrêt rendu par la Cour de cassation lient la juridiction à laquelle la cause est renvoyée. 2 Lorsque l'arrêt a été rendu sur le seul pourvoi du condamné, la nouvelle décision ne peut aggraver son sort.
+1 Les considérants de droit à l’arrêt rendu par la Cour de cassation lient la juridiction à laquelle la cause est renvoyée. 2 Lorsque l’arrêt a été rendu sur le seul pourvoi du condamné, la nouvelle décision ne peut aggraver son sort.
 
 ### Chapitre II Révision
 
 #### Art. 357 Cas de révision <a id="art-357"></a>
 
-1 La voie de la révision n'est ouverte contre un jugement de condamnation définitif que lorsqu'un des cas suivants est invoqué :
+1 La voie de la révision n’est ouverte contre un jugement de condamnation définitif que lorsqu’un des cas suivants est invoqué :
 
 - a) 2 accusés ont été successivement condamnés en raison de la même infraction par des jugements inconciliables;
 - b) le jugement a pu être influencé, au préjudice du condamné, par un faux témoignage ou une pièce fausse;
-- c) des faits ou des moyens de preuve sérieux de l'innocence du condamné ou de nature à faire douter de la légitimité de la condamnation, et dont le juge n'avait pas eu connaissance, sont apportés;
-- d) une identité qui n'est pas la sienne a été attribuée au condamné.
+- c) des faits ou des moyens de preuve sérieux de l’innocence du condamné ou de nature à faire douter de la légitimité de la condamnation, et dont le juge n’avait pas eu connaissance, sont apportés;
+- d) une identité qui n’est pas la sienne a été attribuée au condamné.
 
 2 La voie de la révision est ouverte contre un jugement définitif d'irrecevabilité de l'action pénale, d'acquittement ou de condamnation :
 
@@ -1997,33 +1995,33 @@ Lorsque la cause est renvoyée après cassation à la juridiction qui a statué,
 
 #### Art. 358 Qualité pour agir en révision <a id="art-358"></a>
 
-1 Dans les cas prévus à l'alinéa 1, lettres a, b et c de l'article 357, la demande de révision est adressée à la Cour de cassation par le condamné ou par le procureur général. (14) 2 Si le condamné est incapable, la demande est adressée par son représentant légal; s'il est décédé, elle peut l'être par son conjoint ou par un parent, un héritier ou un ami. 3 Dans le cas prévu à l'article 357, alinéa 1, lettre d, la demande peut être déposée par tout intéressé. (14) 4 Dans les cas prévus à l'article 357, alinéa 2, la demande en révision est adressée à la Cour de cassation par le procureur général ou par la partie civile. Cette dernière n'est toutefois pas recevable à contester les peines et les mesures prononcées, hormis la décision concernant la restitution de valeurs patrimoniales, l'allocation au lésé, le cautionnement préventif et la publication du jugement.(31)
+1 Dans les cas prévus à l’alinéa 1, lettres a, b et c de l’article 357, la demande de révision est adressée à la Cour de cassation par le condamné ou par le procureur général. (14) 2 Si le condamné est incapable, la demande est adressée par son représentant légal; s’il est décédé, elle peut l’être par son conjoint ou par un parent, un héritier ou un ami. 3 Dans le cas prévu à l’article 357, alinéa 1, lettre d, la demande peut être déposée par tout intéressé. (14) 4 Dans les cas prévus à l'article 357, alinéa 2, la demande en révision est adressée à la Cour de cassation par le procureur général ou par la partie civile. Cette dernière n'est toutefois pas recevable à contester les peines et les mesures prononcées, hormis la décision concernant la restitution de valeurs patrimoniales, l'allocation au lésé, le cautionnement préventif et la publication du jugement.(31)
 
 #### Art. 359 Dépôt de la demande <a id="art-359"></a>
 
-1 La demande, motivée et accompagnée des pièces justificatives, doit être déposée ou adressée au greffe de la Cour de cassation, qui la communique aux autres parties en leur fixant un délai pour la réponse.(31) 2 La demande n'a pas d'effet suspensif. (9)
+1 La demande, motivée et accompagnée des pièces justificatives, doit être déposée ou adressée au greffe de la Cour de cassation, qui la communique aux autres parties en leur fixant un délai pour la réponse.(31) 2 La demande n’a pas d’effet suspensif.(9)
 
 #### Art. 360(31) <a id="art-360"></a>
 
 #### Art. 361 Audience <a id="art-361"></a>
 
-1 La demande de révision est soutenue en audience publique. 2 Le recourant n'est pas tenu de comparaître en personne aux débats. 3 L'article 349 est applicable.
+1 La demande de révision est soutenue en audience publique. 2 Le recourant n’est pas tenu de comparaître en personne aux débats. 3 L’article 349 est applicable.
 
 #### Art. 362 Instruction <a id="art-362"></a>
 
-1 Si des mesures d'information sont nécessaires pour établir des faits pertinents articulés à l'appui de la demande, la Cour de cassation ordonne l'ouverture d'une instruction. 2 Celle-ci est menée par un des juges d'instruction qui ne doit pas être celui qui a procédé à la première instruction. 3 Elle a lieu sous le contrôle de la Cour de cassation. 4 Le juge d'instruction observe les règles ordinaires de la procédure. 5 Une fois l'instruction close, la procédure est transmise à la Cour de cassation.
+1 Si des mesures d’information sont nécessaires pour établir des faits pertinents articulés à l’appui de la demande, la Cour de cassation ordonne l’ouverture d’une instruction. 2 Celle-ci est menée par un des juges d’instruction qui ne doit pas être celui qui a procédé à la première instruction. 3 Elle a lieu sous le contrôle de la Cour de cassation. 4 Le juge d’instruction observe les règles ordinaires de la procédure. 5 Une fois l’instruction close, la procédure est transmise à la Cour de cassation.
 
 #### Art. 363 Instruction complémentaire <a id="art-363"></a>
 
-Si la cour ne s'estime pas suffisamment renseignée, elle peut ordonner une instruction complémentaire.
+Si la cour ne s’estime pas suffisamment renseignée, elle peut ordonner une instruction complémentaire.
 
 #### Art. 364 Annulation <a id="art-364"></a>
 
-1 Si l'existence d'un des cas prévus à l'article 357 est constatée, la Cour de cassation annule l'arrêt ou le jugement et, au besoin, l'ordonnance de renvoi. 2 Dans les cas prévus aux alinéas 1, lettre a, b, c, et 2 de l'article 357, elle renvoie l'affaire devant la juridiction compétente, qui doit être composée de nouveaux juges et jurés, pour qu'elle statue à nouveau.(14) 3 Dans le cas prévu à l'alinéa 1, lettre d, de l'article 357, la Cour de cassation ordonne les rectifications d'identité nécessaires à l'état civil, au jugement ou à l'arrêt de condamnation et au casier judiciaire.(14)
+1 Si l’existence d’un des cas prévus à l’article 357 est constatée, la Cour de cassation annule l’arrêt ou le jugement et, au besoin, l’ordonnance de renvoi. 2 Dans les cas prévus aux alinéas 1, lettre a, b, c, et 2 de l’article 357, elle renvoie l’affaire devant la juridiction compétente, qui doit être composée de nouveaux juges et jurés, pour qu’elle statue à nouveau.(14) 3 Dans le cas prévu à l’alinéa 1, lettre d, de l’article 357, la Cour de cassation ordonne les rectifications d’identité nécessaires à l’état civil, au jugement ou à l’arrêt de condamnation et au casier judiciaire.(14)
 
 #### Art. 365 Libération <a id="art-365"></a>
 
-1 Si la preuve de l'innocence est rapportée, ou si l'irresponsabilité est établie, la Cour de cassation peut statuer définitivement, sans renvoi devant la juridiction compétente. (9) 2 Dans ce cas, les intérêts civils restent réservés.
+1 Si la preuve de l’innocence est rapportée, ou si l’irresponsabilité est établie, la Cour de cassation peut statuer définitivement, sans renvoi devant la juridiction compétente. (9) 2 Dans ce cas, les intérêts civils restent réservés.
 
 #### Art. 366(31) Nouvelle condamnation <a id="art-366"></a>
 
@@ -2031,17 +2029,17 @@ Si la cour ne s'estime pas suffisamment renseignée, elle peut ordonner une inst
 
 #### Art. 367 Indemnité <a id="art-367"></a>
 
-Les dispositions du titre VII règlent le principe et la procédure en matière d'indemnité pouvant être demandée par l'accusé qui a bénéficié d'un acquittement après révision.
+Les dispositions du titre VII règlent le principe et la procédure en matière d’indemnité pouvant être demandée par l’accusé qui a bénéficié d’un acquittement après révision.
 
-#### Art. 368(9) Transcription, publication et communication à l'autorité fédérale <a id="art-368"></a>
+#### Art. 368(9) Transcription, publication et communication à l’autorité fédérale <a id="art-368"></a>
 
-1 L'arrêt ou le jugement est transcrit en marge du jugement de condamnation et au casier judiciaire. 2 L'arrêt ou le jugement constatant l'innocence du condamné est publié, aux frais de l'Etat, dans la Feuille d'avis officielle et dans trois journaux au choix de l'intéressé, si celui-ci le requiert. 3 Le greffier communique à l'autorité fédérale compétente tout arrêt pris en application du droit fédéral lorsque cette communication est obligatoire. (9)
+1 L’arrêt ou le jugement est transcrit en marge du jugement de condamnation et au casier judiciaire. 2 L’arrêt ou le jugement constatant l’innocence du condamné est publié, aux frais de l’Etat, dans la Feuille d’avis officielle et dans trois journaux au choix de l’intéressé, si celui-ci le requiert. 3 Le greffier communique à l’autorité fédérale compétente tout arrêt pris en application du droit fédéral lorsque cette communication est obligatoire. (9)
 
 #### Titre V(9) Mise à exécution des ordonnances et des jugements(31)
 
 ##### Art. 369(9) Autorité compétente, effet suspensif et détention provisoire <a id="art-369"></a>
 
-1 Les ordonnances de condamnation et de confiscation, les ordonnances de la Chambre d'accusation, les jugements des tribunaux et les arrêts des juridictions de recours sont exécutés sur l'ordre du procureur général.(31) 2 Le délai d'opposition et de recours cantonal et l'exercice de ceux-ci ont effet suspensif jusqu'à droit jugé, sauf si la loi en dispose autrement. 3 Pour les personnes déjà écrouées sous mandat d'arrêt, le jugement ou l'ordonnance les condamnant à une peine ferme ou à une mesure privative de liberté tient lieu de mandat et déploie ses effets tant que la condamnation n'est pas devenue définitive et exécutoire, sous réserve d'une mise en liberté provisoire conformément aux dispositions des articles 151 à 163.
+1 Les ordonnances de condamnation et de confiscation, les ordonnances de la Chambre d'accusation, les jugements des tribunaux et les arrêts des juridictions de recours sont exécutés sur l'ordre du procureur général.(31) 2 Le délai d’opposition et de recours cantonal et l’exercice de ceux-ci ont effet suspensif jusqu’à droit jugé, sauf si la loi en dispose autrement. 3 Pour les personnes déjà écrouées sous mandat d’arrêt, le jugement ou l’ordonnance les condamnant à une peine ferme ou à une mesure privative de liberté tient lieu de mandat et déploie ses effets tant que la condamnation n’est pas devenue définitive et exécutoire, sous réserve d’une mise en liberté provisoire conformément aux dispositions des articles 151 à 163.
 
 ##### Art. 370(31) Recours à la force publique <a id="art-370"></a>
 
@@ -2143,11 +2141,11 @@ Les articles 193A à 195 s'appliquent par analogie.
 
 ### Art. 379 Principe <a id="art-379"></a>
 
-1 Une indemnité peut être attribuée, sur demande, pour préjudice résultant de la détention ou d'autres actes de l'instruction, à l'accusé qui a bénéficié d'un non-lieu ou d'un acquittement dans la procédure de jugement ou après révision. 2 Le juge détermine l'indemnité dont le montant ne peut pas dépasser 10 000 F. Si des circonstances particulières l'exigent, notamment en raison d'une détention prolongée, d'une instruction compliquée ou de l'ampleur des débats, l'autorité de jugement peut - dans les cas de détention - allouer à titre exceptionnel une indemnité supplémentaire. Le juge peut décider d'un autre mode de réparation du préjudice subi ou de tout autre appui nécessaire au requérant.(20) 3 L'indemnité est à la charge de l'Etat. 4 Sur requête de l'accusé, l'ordonnance de non-lieu ou le jugement d'acquittement est publié dans la Feuille d'avis officielle, aux frais de l'Etat, et dans d'autres journaux s'il y a lieu. 5 L'indemnité peut être refusée ou réduite si la conduite répréhensible de l'accusé a provoqué ou entravé les opérations de l'instruction. 6 Si la poursuite a été provoquée par dol ou négligence grave du dénonciateur, du plaignant ou du lésé, ceux-ci peuvent être condamnés à rembourser, en tout ou partie, l'indemnité à l'Etat. 7 Est réservé le droit d'obtenir réparation civile du préjudice subi.
+1 Une indemnité peut être attribuée, sur demande, pour préjudice résultant de la détention ou d’autres actes de l’instruction, à l’accusé qui a bénéficié d’un non-lieu ou d’un acquittement dans la procédure de jugement ou après révision. 2 Le juge détermine l’indemnité dont le montant ne peut pas dépasser 10 000 F. Si des circonstances particulières l’exigent, notamment en raison d’une détention prolongée, d’une instruction compliquée ou de l’ampleur des débats, l’autorité de jugement peut – dans les cas de détention – allouer à titre exceptionnel une indemnité supplémentaire. Le juge peut décider d’un autre mode de réparation du préjudice subi ou de tout autre appui nécessaire au requérant.(20) 3 L’indemnité est à la charge de l’Etat. 4 Sur requête de l’accusé, l’ordonnance de non-lieu ou le jugement d’acquittement est publié dans la Feuille d’avis officielle, aux frais de l’Etat, et dans d’autres journaux s’il y a lieu. 5 L’indemnité peut être refusée ou réduite si la conduite répréhensible de l’accusé a provoqué ou entravé les opérations de l’instruction. 6 Si la poursuite a été provoquée par dol ou négligence grave du dénonciateur, du plaignant ou du lésé, ceux-ci peuvent être condamnés à rembourser, en tout ou partie, l’indemnité à l’Etat. 7 Est réservé le droit d’obtenir réparation civile du préjudice subi.
 
 ### Art. 380 Procédure <a id="art-380"></a>
 
-1 Le Tribunal d'application des peines et des mesures connaît des demandes d'indemnisation. (31) 2 La demande est instruite selon les règles de la procédure civile accélérée. Le tribunal établit d'office les faits. (31) 3 La demande est formée par une requête déposée au greffe, en double exemplaire, par l'accusé ou ses ayants droit. (20) 4 La demande doit être présentée dans le délai d'un an à compter de la notification de la décision de non-lieu ou d'acquittement. 5 Le procureur général est partie à la procédure en qualité de cité. (31)
+1 Le Tribunal d'application des peines et des mesures connaît des demandes d'indemnisation. (31) 2 La demande est instruite selon les règles de la procédure civile accélérée. Le tribunal établit d'office les faits. (31) 3 La demande est formée par une requête déposée au greffe, en double exemplaire, par l’accusé ou ses ayants droit. (20) 4 La demande doit être présentée dans le délai d’un an à compter de la notification de la décision de non-lieu ou d’acquittement. 5 Le procureur général est partie à la procédure en qualité de cité. (31)
 
 ### Art. 380A(31) Appel <a id="art-380a"></a>
 
@@ -2160,7 +2158,7 @@ Les articles 193A à 195 s'appliquent par analogie.
 Sont abrogés :
 
 - a) le code de procédure pénale du 7 décembre 1940;
-- b) la loi du 28 mars 1942 concernant le renvoi des causes pénales à l'autorité cantonale par la Cour de cassation du Tribunal fédéral.
+- b) la loi du 28 mars 1942 concernant le renvoi des causes pénales à l’autorité cantonale par la Cour de cassation du Tribunal fédéral.
 
 ### Art. 382 Entrée en vigueur <a id="art-382"></a>
 
@@ -2168,7 +2166,7 @@ Le présent code entre en vigueur le 3 avril 1978.
 
 ### Art. 383 Dispositions transitoires <a id="art-383"></a>
 
-1 Dès son entrée en vigueur, les dispositions du présent code sont applicables aux procédures non encore jugées. 2 Les actes régulièrement accomplis selon les formes de l'ancien code restent valables. 3 La recevabilité, l'instruction et le jugement des oppositions et des recours cantonaux dirigés contre les décisions rendues avant l'entrée en vigueur de la révision du 15 décembre 2006 demeurent soumis aux règles d'organisation judiciaire et de procédure de l'ancien droit. Pour le surplus, le nouveau droit s'applique aux procédures en cours.(31)
+1 Dès son entrée en vigueur, les dispositions du présent code sont applicables aux procédures non encore jugées. 2 Les actes régulièrement accomplis selon les formes de l’ancien code restent valables. 3 La recevabilité, l'instruction et le jugement des oppositions et des recours cantonaux dirigés contre les décisions rendues avant l'entrée en vigueur de la révision du 15 décembre 2006 demeurent soumis aux règles d'organisation judiciaire et de procédure de l'ancien droit. Pour le surplus, le nouveau droit s'applique aux procédures en cours.(31)
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -2248,3 +2246,5 @@ n.t. : 30, 41/1b, 41/1d, 45 (note), 45/1a, 48, 52 (note), 89, 90/2, 96, 102, 110
 31\. n. : 48B, 63B, 96A, 98, 98B, 101A, 107B/4 phr. 2, 116A, 132A/4 phr. 2, 178/5, 181/4, 184/2 phr. 3, 190B/2, 194/2, 198A, 218G, section 4 du chap. I du titre III, ( d. : 14.12.2006 13.02.2007
 
 233/2 233/3) 233/2, 240, 276A, 317/2 phr. 2, 331/5 phr. 2, 340/f, 352/2d, titre VI, chap. I du titre VI, 372A, 375F, 375G, 375H, 375I, chap. II du titre VI, 380/5, 380A, 383/3; n.t. : 4/2, 20, 21/4 phr. 2, 23, 29, 30, 47A, 53, 54, 63A, 83, 84/1 (note), 84/1, 90, 96, 97 (note), 102, 103, 114A/1, 114B/2, 115A, 116/1, 143/2, 162/2, 181/1, 181/3, 185/2, section 2 du chap. VI du titre II (note), 188, 190/2, 190A, 191, 192/1, 198/1, 202/2, 205, 212/1, 212/2c, 212/3b, 212/3c, 212/3d, 212/3e, 212/4, 213, 214, 216/1, 216/4, 218/1b, 218A/2, 218C/2, 218E/2, section 3 du chap. I du titre III (note), 218H, 218I, 218J, 220/3 phr. 1, 223/1, 225, 228/2, 229/4, 233 (note), 235 (note), 239, 247, 275, 283, 285/2, 298, 299, 301/1, 302, 308, 312, 313, 316, 318/2, 318/3, 318/4, 326/4, 327/2, 337/1, 338, 339/1d, 339/2, 340/a, 343, 344, 345/1, 352/2b, 352/2c, 357/2, 358/4, 359/1, 366, titre V, 369/1, 370, 371, 372, 373, 374, 375, 375A, 375B, 375C, 375D, 375E, 376, 377, 378, 380/1, 380/2 phr. 2; a. : 97 (sous-note), 115 (sous-note), 115/4, 115C, section 7 du chap. IV du titre II, 184A, 184B, 189/2, 189/3, 189/4, 190C, 198/3, 209/2, 215, 217A, 218/1c, 218/3, 218A/4, 300, 346, 360, chap. I du titre V, chap. II du titre V, titre VI
+
+32\. n.t. : 105A (note), 105A/1 25.01.2008 08.04.2008
