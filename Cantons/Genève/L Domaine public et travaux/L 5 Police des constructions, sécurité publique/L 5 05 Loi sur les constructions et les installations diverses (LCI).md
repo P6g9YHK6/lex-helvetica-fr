@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2008-01-29"
+version_date: "2008-04-22"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -215,19 +215,23 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 23 Dimensions du gabarit <a id="art-23"></a>
 
-1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m la distance fixée entre alignements (H ≤ D + 3). 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25 (H ≤ 2D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7)
+1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m la distance fixée entre alignements (H ≤ D + 3).(41) 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤ 2D + 3).(41) 3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Après consultation de la commune et de la commission des monuments, de la nature et des sites, le département établit des cartes indicatives, par quartier, des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m la distance fixée entre alignements (H ≤ D + 6). La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41) 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 30 m (H ≤ 30).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
 ##### Art. 24 Constructions à la limite de propriétés <a id="art-24"></a>
 
-1 Les constructions peuvent être édifiées à la limite de deux propriétés privées. 2 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai maximum de 10 ans.
+1 Les constructions peuvent être édifiées à la limite de deux propriétés privées. 2 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai
 
 ##### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
 
-2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 3 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≤ 4).(7) 4 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
+2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
+
+##### (41)
+
+3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.(41) 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≤ 4).(41) 5 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.(41)
 
 ### Chapitre III Troisième zone
 
@@ -241,9 +245,17 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les trois quarts de la distance fixée entre les alignements
 
-2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29
+2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 1
 
-3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 21).(7)
+##### (41)
+
+3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Pour les quartiers de Sécheron-est, Grand-Pré/Servette/Prairie, Saint-Jean/Les Délices, La Jonction, Arve/Acacias, Carouge-est, Malagnou, Les Vollandes et avenue de la Roseraie/avenue de Champel, le département établit, après consultation de la commune et de la commission des monuments, de la nature et des sites, des cartes indicatives des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements
+
+La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2
+
+##### (41)
+
+6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -260,7 +272,11 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
 
-2 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7) 3 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
+2 Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m
+
+##### (41)
+
+3 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(41) 4 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.(41)
 
 ### Chapitre IV Quatrième zone
 
@@ -289,7 +305,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 - a) soit de l'alignement de construction fixé le long des voies publiques ou privées;
 - b) soit de part et d'autre de l'axe des implantations fixé par les plans d'aménagement et d'extension.
 
-2 Le département peut cependant autoriser des constructions à la limite de propriétés privées, au-delà des 20 m spécifiés ci-dessus, lorsque 2 propriétaires se sont mis d'accord pour édifier simultanément des constructions contiguës et de même hauteur, ou lorsqu'un propriétaire veut adosser une nouvelle construction à un mur en attente. 3 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai maximum de 10 ans. 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
+2 Le département peut cependant autoriser des constructions à la limite de propriétés privées, au-delà des 20 m spécifiés ci-dessus, lorsque 2 propriétaires se sont mis d'accord pour édifier simultanément des constructions contiguës et de même hauteur, ou lorsqu'un propriétaire veut adosser une nouvelle construction à un mur en attente. 3 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
 
 ##### Art. 34 Distances aux limites de propriétés <a id="art-34"></a>
 
@@ -1015,4 +1031,7 @@ Modifications :
 | 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 | 27.01.2007 |
 | 39. n.t. : 147 | 20.09.2007 16.12.2007 | 20.11.2007 29.01.2008 |
 | 40. n. : (d. : 113/2-3 113/3-4) 113/2; |  |  |
-| n.t. : 113 (note) |  |  |
+| n.t. : 113 (note) | 22.02.2008 | 22.04.2008 |
+| 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, |  |  |
+| (d. : 29/2-3 29/3-4) 29/2; |  |  |
+| n.t. : 23/2, 23/3, 27/2, 27/3 |  |  |
