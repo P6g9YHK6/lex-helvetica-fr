@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.1](173.1%20Loi%20d%27organisation%20judiciaire%20%28LOJ%29.md) | Loi d'organisation judiciaire | LOJ | 2001-01-01 | 2007-07-01 |
-| [173.100](173.100%20R%C3%A8glement%20d%E2%80%99organisation%20des%20tribunaux%20valaisans%20%28ROT%29.md) | Règlement d’organisation des tribunaux valaisans | ROT | 2003-06-01 | 2003-06-01 |
+| [173.100](173.100%20R%C3%A8glement%20d%E2%80%99organisation%20des%20tribunaux%20valaisans%20%28ROT%29.md) | Règlement d’organisation des tribunaux valaisans | ROT | 2003-06-01 | 2008-05-01 |
 | [173.102](173.102%20R%C3%A8glement%20sur%20l%27archivage%20des%20dossiers%20judiciaires.md) | Règlement sur l'archivage des dossiers judiciaires |  | 2002-02-01 | 2002-02-01 |
 | [173.104](173.104%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27organisation%20judiciaire.md) | Règlement d'application de la loi d'organisation judiciaire |  | 2002-03-01 | 2002-03-01 |
 | [173.105](173.105%20Arr%C3%AAt%C3%A9%20fixant%20la%20r%C3%A9partition%20entre%20l%27Etat%20et%20les%20communes%20des%20frais%20relatifs%20%C3%A0%20la%20fourniture%E2%80%A6%20%28ReCC%29.md) | Arrêté fixant la répartition entre l'Etat et les communes des frais relatifs à la fourniture et à l'aménagement des locaux, ainsi qu'au matériel de bureau nécessaire aux autorités judiciaires et aux représentants du ministère public | ReCC | 1980-09-05 | 1980-09-05 |
