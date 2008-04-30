@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [732.1](732.1%20Loi%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28LENu%29.md) | Loi du 21 mars 2003 sur l'énergie nucléaire (LENu) | LENu | 2005-01-01 | 2008-01-01 ([RO 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.11](732.11%20Ordonnance%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28OENu%29.md) | Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu) | OENu | 2005-02-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [732.112.1](732.112.1%20Ordonnance%20du%20DETEC%20sur%20les%20hypoth%C3%A8ses%20de%20risque%20et%20sur%20les%20mesures%20de%20s%C3%BBret%C3%A9%20pour%20les%20installations%E2%80%A6.md) | Ordonnance du DETEC du 16 avril 2008 sur les hypothèses de risque et sur les mesures de sûreté pour les installations et les matières nucléaires |  | 2008-05-01 | 2008-05-01 ([RO 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
 | [732.12](732.12%20Ordonnance%20sur%20l%27application%20de%20garanties.md) | Ordonnance du 18 août 2004 sur l'application de garanties |  | 2005-02-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [732.13](732.13%20Ordonnance%20sur%20les%20r%C3%A9cipients%20et%20conduites%20class%C3%A9s%20pour%20la%20s%C3%A9curit%C3%A9%20des%20installations%E2%80%A6%20%28ORCSN%29.md) | Ordonnance du 9 juin 2006 sur les récipients et conduites classés pour la sécurité des installations nucléaires (ORCSN) | ORCSN | 2006-07-01 | 2006-07-01 ([RO 2006 2437](https://fedlex.data.admin.ch/eli/oc/2006/376)) |
 | [732.143.1](732.143.1%20Ordonnance%20sur%20les%20qualifications%20du%20personnel%20des%20installations%20nucl%C3%A9aires%20%28OQPN%29.md) | Ordonnance du 9 juin 2006 sur les qualifications du personnel des installations nucléaires (OQPN) | OQPN | 2006-07-01 | 2006-07-01 ([RO 2006 2451](https://fedlex.data.admin.ch/eli/oc/2006/377)) |
