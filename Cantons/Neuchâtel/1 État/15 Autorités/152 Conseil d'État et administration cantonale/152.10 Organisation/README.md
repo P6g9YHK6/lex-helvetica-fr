@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -19,7 +19,6 @@
 | [152.100.03](152.100.03%20R%C3%A8glement%20d%27organisation%20du%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20%28RO-DDTE%29.md) | Règlement d'organisation du Département de la gestion du territoire | RO-DDTE | 1995-01-01 | 2008-03-05 |
 | [152.100.030](152.100.030%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20comme%20autorit%C3%A9%20cantonale%E2%80%A6.md) | Arrêté instituant le Département de la gestion du territoire comme autorité cantonale de surveillance en matière d'exécution de la législation fédérale sur le droit foncier rural |  | 2005-05-31 | 2005-05-31 |
 | [152.100.031](152.100.031%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20la%20gestion%20du%20territoire%20comme%20autorit%C3%A9%20cantonale%E2%80%A6.md) | Arrêté instituant le Département de la gestion du territoire comme autorité cantonale de surveillance du registre foncier |  | 2005-05-31 | 2005-05-31 |
-| [152.100.032](152.100.032%20Arr%C3%AAt%C3%A9%20modifiant%20l%27autorit%C3%A9%20comp%C3%A9tente%20pour%20agr%C3%A9er%20des%20formules%20officielles%20de%20cong%C3%A9%20et%20majoration%E2%80%A6.md) | Arrêté modifiant l'autorité compétente pour agréer des formules officielles de congé et majoration du loyer |  | 2008-01-01 | 2008-01-01 |
 | [152.100.04](152.100.04%20R%C3%A8glement%20d%27organisation%20du%20D%C3%A9partement%20de%20l%27%C3%A9conomie%20publique%20%28RO-DSJS%29.md) | Règlement d'organisation du Département de l'économie publique | RO-DSJS | 2002-01-01 | 2008-01-01 |
 | [152.100.040](152.100.040%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20l%27%C3%A9conomie%20comme%20autorit%C3%A9%20cantonale%20inf%C3%A9rieure%20de%20surveillance%E2%80%A6.md) | Arrêté instituant le Département de l'économie comme autorité cantonale inférieure de surveillance des offices des poursuites et des faillites |  | 2005-05-31 | 2005-05-31 |
 | [152.100.041](152.100.041%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20l%27%C3%A9conomie%20comme%20autorit%C3%A9%20cantonale%20de%20surveillance%20du%20registre%E2%80%A6.md) | Arrêté instituant le Département de l'économie comme autorité cantonale de surveillance du registre du commerce |  | 2005-05-31 | 2005-05-31 |
