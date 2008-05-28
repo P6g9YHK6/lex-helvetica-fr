@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -19,7 +19,6 @@
 | [I 1 35.02](I%201%2035.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20itin%C3%A9rant%20%28RaLFCI%29.md) | Règlement d'application de la loi fédérale sur le commerce itinérant | RaLFCI | 2003-01-01 | 2007-12-01 |
 | [I 1 36](I%201%2036%20Loi%20en%20faveur%20du%20d%C3%A9veloppement%20de%20l%27%C3%A9conomie%20et%20de%20l%27emploi%20%28LD%C3%A9vEco%29.md) | Loi en faveur du développement de l'économie et de l'emploi | LDévEco | 2005-03-01 | 2006-11-14 |
 | [I 1 37](I%201%2037%20Loi%20sur%20l%27aide%20aux%20entreprises%20%28LAE%29.md) | Loi sur l'aide aux entreprises | LAE | 2003-05-08 | 2008-04-08 |
-| [I 1 37.01](I%201%2037.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27aide%20aux%20entreprises%20%28RAE%29.md) | Règlement d'application de la loi sur l'aide aux entreprises | RAE | 2003-05-08 | 2006-03-11 |
 | [I 1 50](I%201%2050%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28CISel%29.md) | Convention intercantonale sur la vente du sel en Suisse | CISel | 1975-10-01 | 1975-10-01 |
 | [I 1 50.0](I%201%2050.0%20Loi%20concernant%20la%20convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28L-CISel%29.md) | Loi concernant la convention intercantonale sur la vente du sel en Suisse | L-CISel | 1975-02-01 | 1975-02-01 |
 | [I 1 51](I%201%2051%20Loi%20sur%20la%20vente%20du%20sel%20%28LVS%29.md) | Loi sur la vente du sel | LVS | 1978-12-23 | 2007-01-27 |
