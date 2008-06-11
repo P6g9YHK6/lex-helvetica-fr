@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [131.212](131.212%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne, du 6 juin 1993 (ConstC) | ConstC | 1995-01-01 | 2007-06-18 |
 | [131.213](131.213%20Constitution%20du%20canton%20de%20Lucerne.md) | Constitution du canton de Lucerne, du 17 juin 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
 | [131.214](131.214%20Constitution%20du%20canton%20d%27Uri.md) | Constitution du canton d'Uri, du 28 octobre 1984 |  | 1985-01-01 | 2008-03-06 |
+| [131.217](131.217%20Constitution%20du%20canton%20de%20Glaris.md) | Constitution du canton de Glaris, du 1<sup>er</sup> mai 1988 |  | 1988-05-01 | 2008-06-12 |
 | [131.218](131.218%20Constitution%20du%20canton%20de%20Zoug.md) | Constitution du canton de Zoug, du 31 janvier 1894 |  | 1894-07-28 | 2008-03-06 |
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2006-06-12 |
 | [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
