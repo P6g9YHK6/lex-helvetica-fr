@@ -2,13 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
-
-## Domaines
-
-| RS | Domaine | Actes |
-|---|---|---|
-| [510.11](510.11%20Centrale%20nationale%20d%27alarme/) | Centrale nationale d'alarme | <details><summary>1 actes, voir le contenu</summary>📄 <a href="510.11%20Centrale%20nationale%20d%27alarme/510.110%20Ordonnance%20relative%20%C3%A0%20l%27%C3%A9tat-major%20Centrale%20nationale%20d%27alarme%20du%20Conseil%20f%C3%A9d%C3%A9ral.md">510.110</a> Ordonnance du 27 novembre 2000 relative à l&#x27;état-major Centrale nationale d&#x27;alarme du Conseil fédéral</details> |
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
