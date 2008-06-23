@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2008-05-15"
+version_date: "2008-06-24"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -187,7 +187,7 @@ Le Tribunal de police se compose d’une ou plusieurs chambres formées chacune 
 
 ##### Art. 28(134) <a id="art-28"></a>
 
-1 Le Tribunal de police connaît des infractions à propos desquelles le procureur général entend requérir l'amende, une peine pécuniaire, un travail d'intérêt général ou une peine privative de liberté ne dépassant pas 3 ans.(141) 2 Le Tribunal de police est lié par ce maximum de peine. Cependant, lorsqu'il estime qu'une peine supérieure devrait être prononcée, il renvoie la cause au procureur général. Cette décision n'est pas susceptible de recours.
+1 Le Tribunal de police connaît des infractions à propos desquelles le procureur général entend requérir l'amende, une peine pécuniaire, un travail d'intérêt général ou une peine privative de liberté ne dépassant pas 3 ans.(142) 2 Le Tribunal de police est lié par ce maximum de peine. Cependant, lorsqu'il estime qu'une peine supérieure devrait être prononcée, il renvoie la cause au procureur général. Cette décision n'est pas susceptible de recours.
 
 #### Titre VI(39) Cour de justice, Cour d’assises et Cour correctionnelle
 
@@ -284,7 +284,7 @@ La Chambre pénale connaît :
 
 ##### Art. 37A(134) <a id="art-37a"></a>
 
-1 La Cour correctionnelle connaît des infractions à propos desquelles le procureur général entend requérir une peine privative de liberté supérieure à 3 ans mais ne dépassant pas 8 ans.(141) 2 La Cour correctionnelle est liée par ce maximum de peine. Cependant, lorsqu'elle estime qu'une peine supérieure devrait être prononcée, elle renvoie la cause au procureur général. Cette décision n'est pas susceptible de recours.
+1 La Cour correctionnelle connaît des infractions à propos desquelles le procureur général entend requérir une peine privative de liberté supérieure à 3 ans mais ne dépassant pas 8 ans.(142) 2 La Cour correctionnelle est liée par ce maximum de peine. Cependant, lorsqu'elle estime qu'une peine supérieure devrait être prononcée, elle renvoie la cause au procureur général. Cette décision n'est pas susceptible de recours.
 
 ##### Art. 37B(134) <a id="art-37b"></a>
 
@@ -451,8 +451,7 @@ Le Tribunal administratif se compose de 5 juges, dont un président et un vice-p
 
 - a) la commission de recours des fonctionnaires de l’instruction publique;
 - b) la commission de recours de l’université;
-- c) la commission de recours des fonctionnaires de police et de la prison;
-- d) la commission cantonale de recours de police des étrangers, sauf lorsqu’elle statue en matière de mesures de contrainte en vertu du chapitre II de la loi d’application de la loi fédérale sur le séjour et l’établissement des étrangers, du 16 juin 1988;
+- c) la commission de recours des fonctionnaires de police et de la prison; la commission cantonale de recours de police des étrangers, sauf lorsqu'elle statue en matière de mesures de contrainte en vertu du chapitre II de la loi d'application de la loi fédérale sur les étrangers, du 16 juin 1988;(143)
 - e) le Tribunal cantonal des assurances sociales;(119)
 - f) la commission centrale des améliorations foncières. (119)
 
@@ -585,7 +584,7 @@ Le Tribunal cantonal des assurances sociales se compose de :
 1 Le Tribunal cantonal des assurances sociales connaît en instance unique :
 
 - a) des contestations prévues à l'article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, qui sont relatives à : 1° la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, du 6 octobre 2006, (140) 4° la loi fédérale sur l'assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l'assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l'assurance-militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l'armée, dans le service civil ou dans la protection civile, du 25 septembre 1952, 8° la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin 1952;
-- b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce, ainsi qu'aux prétentions en responsabilité (articles 331 à 331e du code des obligations; articles 52, 56a, alinéa 1, et article 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; article 142 code civil);
+- b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (articles 331 à 331e du code des obligations; articles 52, 56a, alinéa 1, et article 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; article 142 du code civil);(141)
 - c) des contestations relatives aux assurances complémentaires à l'assurance-maladie sociale prévue par la loi fédérale sur l'assurance-maladie, du 18 mars 1994, et à l'assurance-accidents obligatoire prévue par la loi fédérale sur l'assurance-accidents, du 20 mars 1981.
 
 2 Le Tribunal cantonal des assurances sociales connaît également :
@@ -791,7 +790,7 @@ Le président de chaque tribunal a la police des audiences.
 
 #### Art. 82(57) <a id="art-82"></a>
 
-Tout individu qui, dans une séance publique, se rend coupable d’un manque de respect aux tribunaux ou cause quelque désordre ou tumulte, peut être expulsé de la salle ou arrêté surle-champ et conduit en prison pour 24 heures au plus, sur l’ordre du président (art. 20 dela constitution de la République et canton de Genève, du 24 mai 1847).
+Tout individu qui, dans une séance publique, se rend coupable d’un manque de respect aux tribunaux ou cause quelque désordre ou tumulte, peut être expulsé de la salle ou arrêté surle-champ et conduit en prison pour 24 heures au plus, sur l’ordre du président (art. 20 de la constitution de la République et canton de Genève, du 24 mai 1847).
 
 #### Art. 83 <a id="art-83"></a>
 
@@ -806,9 +805,9 @@ Nul ne peut être juge dans sa propre cause.
 1 Tout juge est récusable :
 
 - a) s’il est parent ou allié des parties ou de l’une d’elles jusqu’au sixième degré inclusivement;
-- b) si la femme du juge est parente ou alliée de l’une des parties ou si le juge est parent ou allié de la femme d’une des parties au degré ci-dessus, lorsque la femme est vivante ou qu’étant décédée il en existe des enfants.
+- b) si le conjoint ou le partenaire enregistré du juge est parent ou allié de l’une des parties ou si le juge est parent ou allié du conjoint ou du partenaire enregistré d’une des parties au degré ci-dessus, lorsque le conjoint ou le partenaire enregistré est vivant ou, étant décédé, il en existe des enfants.(142)
 
-2 Si la femme est décédée, divorcée et s’il n’y a pas d’enfants, la récusation ne s’étend que jusqu’au second degré inclusivement. 3 Tout juge et tout magistrat du Ministère public doit se récuser s’il est parent ou allié jusqu’au quatrième degré de l’avocat plaidant.
+2 En cas de décès ou de divorce du conjoint ou en cas de décès du partenaire enregistré ou de dissolution du partenariat et s’il n’y a pas d’enfant, la récusation ne s’étend que jusqu’au second degré inclusivement.(141) 3 Tout juge et tout magistrat du Ministère public doit se récuser s’il est parent ou allié jusqu’au quatrième degré de l’avocat plaidant.
 
 #### Art. 86 <a id="art-86"></a>
 
@@ -824,16 +823,16 @@ Ne sont pas récusables les parents ou alliés de ceux qui sont en cause en qual
 
 Tout juge est récusable :
 
-- a) si lui, sa femme, leurs ascendants ou descendants, ou leurs alliés dans la même ligne, ont un différend sur pareille question que celle dont il s’agit entre les parties;
+- a) si lui, son conjoint ou son partenaire enregistré, leurs ascendants ou descendants, ou leurs alliés dans la même ligne, ont un différend sur pareille question que celle dont il s’agit entre les parties;(141)
 - b) s’ils ont un procès, en leur nom, devant un tribunal où l’une des parties soit juge;
-- c) si, dans les cinq ans qui ont précédé la récusation, il y a eu procès pénal entre eux et l’une des parties, son conjoint, ses parents ou alliés en ligne directe;
+- c) si, dans les cinq ans qui ont précédé la récusation, il y a eu procès pénal entre eux et l’une des parties, son conjoint ou son partenaire enregistré, ses parents ou alliés en ligne directe;(141)
 - d) si, entre les mêmes personnes, il y a eu procès civil qui n’ait été terminé que dans les six mois précédant la récusation, ou s’il y a encore pendant entre elles un procès civil pourvu que, s’il a été intenté par la partie, il l’ait été avant l’instance dans laquelle la récusation est proposée.
 
 #### Art. 90 <a id="art-90"></a>
 
 Tout juge est récusable :
 
-- a) si lui, sa femme ou ses enfants mineurs, sont créanciers, débiteurs ou cautions de l’une des parties;
+- a) si lui, son conjoint ou son partenaire enregistré, ou encore ses enfants mineurs, sont créanciers, débiteurs ou cautions de l’une des parties; (141)
 - b) s’il est héritier présomptif ou donataire de l’une des parties, ou si l’une des parties est sa présomptive héritière;
 - c) s’il est maître, associé ou commensal de l’une des parties ou s’il existe entre eux un bail à ferme;
 - d) s’il est tuteur, subrogé-tuteur, curateur, conseiller judiciaire, conseiller tutélaire ou curatélaire de l’une des parties;
@@ -937,7 +936,7 @@ Les expéditions des jugements sont revêtues du sceau du tribunal qui les a ren
 - c) le nombre de celles qui ont été jugées par défaut, contradictoirement en premier ou en dernier ressort;
 - d) le nombre des affaires restant à juger.
 
-2 Ce rapport indique de plus, séparément, selon les attributions de chaque tribunal, le nombre des divorces, des séparations de corps, des séparations de biens, des faillites et des réhabilitations qui ont eu lieu dans l’année.(97) 3 Le tableau des opérations de chaque tribunal est rendu public par la voie de l’impression.
+2 Ce rapport indique de plus, séparément, selon les attributions de chaque tribunal, le nombre des divorces, des séparations de corps, des séparations de biens, des dissolutions judiciaires de partenariats enregistrés, des faillites et des réhabilitations qui ont eu lieu dans l’année.(141) 3 Le tableau des opérations de chaque tribunal est rendu public par la voie de l’impression.
 
 #### Art. 110(97) <a id="art-110"></a>
 
@@ -948,7 +947,7 @@ Le rapport des juges de paix contient notamment l’indication :
 
 #### Art. 111(19) <a id="art-111"></a>
 
-Le Conseil d’Etat donne connaissance au Grand Conseil des tableaux et des rapports qui lui ont été adressés par les tribunaux et les juges de paix, en même temps qu’il lui présente le compte rendu visé à l’alinéa 2 de l’article 117 de la constitution.
+Le Conseil d’Etat donne connaissance au Grand Conseil des tableaux et des rapports qui lui ont été adressés par les tribunaux et les juges de paix, en même temps qu’il lui présente le compte rendu visé à l’alinéa 2 de l’article 117 de la constitution de la République et canton de Genève, du 24 mai 1847.
 
 ### Titre IV Greffiers
 
@@ -1224,9 +1223,9 @@ Le Conseil d'Etat édicte les dispositions réglementaires nécessaires à l'ex�
 
 ### Titre X Dispositions finales et transitoires(139)
 
-#### Art. 162(124) Dispositions transitoires(141) <a id="art-162"></a>
+#### Art. 162(124) Dispositions transitoires(142) <a id="art-162"></a>
 
-Modification du 13 février 2004 1 En dérogation à l’article 56U, alinéa 1, le Tribunal cantonal des assurances sociales siège au nombre de 3 juges, sans assesseur, jusqu’à l’entrée en fonction des juges assesseurs élus conformément à l’article 56T, lettre c (loi 9078 du 14 novembre 2003, entrée en vigueur le 10 janvier 2004); l’instruction des causes peut être conduite par un juge. Modification du 25 janvier 2008 2 La modification du 25 janvier 2008 s'applique exclusivement aux causes dans lesquelles la saisine de la juridiction de jugement intervient postérieurement à son entrée en vigueur. Avec l'accord de toutes les parties, la Cour correctionnelle peut toutefois se dessaisir en faveur du Tribunal de police des causes dans lesquelles le Ministère public entend requérir une peine privative de liberté ne dépassant pas 3 ans et qui n'ont pas encore été convoquées pour l'instruction définitive.(141)
+Modification du 13 février 2004 1 En dérogation à l’article 56U, alinéa 1, le Tribunal cantonal des assurances sociales siège au nombre de 3 juges, sans assesseur, jusqu’à l’entrée en fonction des juges assesseurs élus conformément à l’article 56T, lettre c (loi 9078 du 14 novembre 2003, entrée en vigueur le 10 janvier 2004); l’instruction des causes peut être conduite par un juge. Modification du 25 janvier 2008 2 La modification du 25 janvier 2008 s'applique exclusivement aux causes dans lesquelles la saisine de la juridiction de jugement intervient postérieurement à son entrée en vigueur. Avec l'accord de toutes les parties, la Cour correctionnelle peut toutefois se dessaisir en faveur du Tribunal de police des causes dans lesquelles le Ministère public entend requérir une peine privative de liberté ne dépassant pas 3 ans et qui n'ont pas encore été convoquées pour l'instruction définitive.(142)
 
 #### Art. 163(139) Clause abrogatoire <a id="art-163"></a>
 
@@ -1505,4 +1504,6 @@ n.t. : 2/4, 2A/1, 5/1, 14/1, 29/1, 38/1, 47/1, 51/1, titre X de la deuxième par
 
 | 140. n.t. : 56V/1a 3° | 13.12.2007 | 01.01.2008 |
 |---|---|---|
-| 141. n. : 162/2; n.t. : 28/1, 37A/1, 162 (note) | 25.01.2008 | 15.05.2008 |
+| 141. n.t. : 56V/1b, 85/1b, 85/2, 89/a, 89/c, 90/a, 109/2 | 24.01.2008 | 01.07.2008 |
+| 142. n. : 162/2; n.t. : 28/1, 37A/1, 162 (note) | 25.01.2008 | 15.05.2008 |
+| 143. n.t. : 56B/2d | 25.04.2008 | 24.06.2008 |
