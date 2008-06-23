@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -25,7 +25,6 @@
 | [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%E2%80%99efficacit%C3%A9%E2%80%A6%20%28RTSU%29.md) | Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents | RTSU | 2001-07-01 | 2001-07-01 |
 | [K 1 21.03](K%201%2021.03%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20renforcement%20m%C3%A9dical%20des%20services%20d%E2%80%99ambulances%20effectu%C3%A9%E2%80%A6%20%28RTRSA%29.md) | Règlement fixant le tarif relatif au renforcement médical des services d’ambulances effectué par les services mobiles d’urgence et de réanimation de la brigade sanitaire cantonale | RTRSA | 2005-01-01 | 2005-01-01 |
 | [K 1 24](K%201%2024%20Loi%20concernant%20la%20privation%20de%20libert%C3%A9%20%C3%A0%20des%20fins%20d%27assistance%20%28LPLA%29.md) | Loi concernant la privation de liberté à des fins d'assistance | LPLA | 2006-09-01 | 2006-09-01 |
-| [K 1 25](K%201%2025%20Loi%20sur%20le%20r%C3%A9gime%20des%20personnes%20atteintes%20d%27affections%20mentales%20et%20sur%20la%20surveillance%E2%80%A6%20%28LPAAM%29.md) | Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques | LPAAM | 2002-03-01 | 2007-01-27 |
 | [K 1 36](K%201%2036%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LIPH%29.md) | Loi sur l’intégration des personnes handicapées | LIPH | 2005-01-01 | 2008-02-15 |
 | [K 1 36.01](K%201%2036.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28RIPH%29.md) | Règlement d’application de la loi sur l’intégration des personnes handicapées | RIPH | 2004-01-01 | 2008-02-15 |
 | [K 1 37](K%201%2037%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales | CIIS | 2008-01-01 | 2008-01-01 |
