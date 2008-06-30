@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [211.61](211.61%20LOI%20sur%20le%20registre%20foncier%20%28LRF%29.md) | LOI sur le registre foncier | LRF | 2006-01-01 | 2007-01-01 |
 | [211.61.1](211.61.1%20R%C3%88GLEMENT%20fixant%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier%20%28RE-RF%29.md) | RÈGLEMENT fixant le tarif des émoluments du registre foncier | RE-RF | 2001-08-13 | 2001-08-13 |
+| [211.65](211.65%20LOI%20sur%20le%20cadastre%20g%C3%A9ologique%20%28LCG%29.md) | LOI sur le cadastre géologique | LCG | 2008-07-01 | 2008-07-01 |
