@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -14,10 +14,11 @@
 | [E 1 13.09](E%201%2013.09%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20changement%20de%20nom%20%28REmNom%29.md) | Règlement fixant le tarif des émoluments en matière de changement de nom | REmNom | 2001-09-27 | 2007-01-01 |
 | [E 1 16.03](E%201%2016.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20des%20fondations%20de%20droit%20civil%20et%20des%20institutions%E2%80%A6%20%28RSFIP%29.md) | Règlement relatif à la surveillance des fondations de droit civil et des institutions de prévoyance | RSFIP | 2004-01-01 | 2006-06-15 |
 | [E 1 21.02](E%201%2021.02%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99activit%C3%A9%20%C3%A0%20titre%20professionnel%E2%80%A6%20%28ROAMCM%29.md) | Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant | ROAMCM | 2000-01-01 | 2007-12-01 |
-| [E 1 25](E%201%2025%20Loi%20sur%20l%27avance%20et%20le%20recouvrement%20des%20pensions%20alimentaires%20%28LARPA%29.md) | Loi sur l'avance et le recouvrement des pensions alimentaires | LARPA | 2002-01-01 | 2007-01-01 |
+| [E 1 25](E%201%2025%20Loi%20sur%20l%E2%80%99avance%20et%20le%20recouvrement%20des%20pensions%20alimentaires%20%28LARPA%29.md) | Loi sur l’avance et le recouvrement des pensions alimentaires | LARPA | 2002-01-01 | 2008-07-01 |
 | [E 1 25.01](E%201%2025.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27avance%20et%20le%20recouvrement%20des%20pensions%20alimentaires%20%28RARPA%29.md) | Règlement d'application de la loi sur l'avance et le recouvrement des pensions alimentaires | RARPA | 1993-01-01 | 2007-01-01 |
+| [E 1 26](E%201%2026%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20partenariat%20enregistr%C3%A9%20%28LaLPart%29.md) | Loi d'application de la loi fédérale sur le partenariat enregistré | LaLPart | 2008-07-01 | 2008-07-01 |
 | [E 1 26.01](E%201%2026.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20sur%20le%20partenariat%20enregistr%C3%A9%20%28RaLPart%29.md) | Règlement d'exécution de la loi d'application sur le partenariat enregistré | RaLPart | 2007-01-01 | 2007-01-01 |
-| [E 1 27](E%201%2027%20Loi%20sur%20le%20partenariat%20%28LPart-GE%29.md) | Loi sur le partenariat | LPart-GE | 2001-05-05 | 2001-05-05 |
+| [E 1 27](E%201%2027%20Loi%20sur%20le%20partenariat%20%28LPart-GE%29.md) | Loi sur le partenariat | LPart-GE | 2001-05-05 | 2008-07-01 |
 | [E 1 27.01](E%201%2027.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20partenariat%20%28RPart-GE%29.md) | Règlement d'application de la loi sur le partenariat | RPart-GE | 2001-05-05 | 2007-01-18 |
 | [E 1 40](E%201%2040%20Loi%20concernant%20la%20vente%20d%27objets%20abandonn%C3%A9s%20sur%20les%20terrains%20de%20l%27Etat%20%28LVOA%29.md) | Loi concernant la vente d'objets abandonnés sur les terrains de l'Etat | LVOA | 1959-04-01 | 1959-04-01 |
 | [E 1 40.03](E%201%2040.03%20R%C3%A8glement%20concernant%20les%20objets%20trouv%C3%A9s%20%28RObjT%29.md) | Règlement concernant les objets trouvés | RObjT | 1999-03-27 | 2007-01-01 |

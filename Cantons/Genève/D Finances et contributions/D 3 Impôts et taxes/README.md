@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2008-01-01 |
+| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2008-07-01 |
 | [D 3 05.04](D%203%2005.04%20R%C3%A8glement%20d%27application%20de%20diverses%20dispositions%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%E2%80%A6%20%28RDLCP%29.md) | Règlement d'application de diverses dispositions de la loi générale sur les contributions publiques | RDLCP | 2005-01-01 | 2008-01-01 |
 | [D 3 05.05](D%203%2005.05%20R%C3%A8glement%20transitoire%20relatif%20%C3%A0%20la%20perception%20des%20acomptes%20provisionnels%20%28RTAP%29.md) | Règlement transitoire relatif à la perception des acomptes provisionnels | RTAP | 2001-12-06 | 2001-12-06 |
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
