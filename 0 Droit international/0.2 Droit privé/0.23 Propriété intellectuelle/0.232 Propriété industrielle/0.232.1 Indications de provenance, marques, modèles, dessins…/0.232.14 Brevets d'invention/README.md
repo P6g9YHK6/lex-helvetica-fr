@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.232.141.1](0.232.141.1%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%28PCT%29.md) | Traité de coopération du 19 juin 1970 en matière de brevets (PCT) | PCT | 1978-01-24 | 2007-03-06 ([RO 2007 1335](https://fedlex.data.admin.ch/eli/oc/2007/219)) |
 | [0.232.141.2](0.232.141.2%20Trait%C3%A9%20sur%20le%20droit%20des%20brevets%20%282000%29.md) | Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets |  | 2008-07-01 | 2008-07-01 ([RO 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
+| [0.232.141.21](0.232.141.21%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20trait%C3%A9%20sur%20le%20droit%20des%20brevets%20%282000%29.md) | Règlement d'exécution du 1<sup>er</sup> juin 2000 du traité sur le droit des brevets |  | 2008-07-01 | 2008-07-01 ([RO 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
 | [0.232.142.1](0.232.142.1%20Convention%20sur%20l%27unification%20de%20certains%20%C3%A9l%C3%A9ments%20du%20droit%20des%20brevets%20d%27invention%20%281963%29.md) | Convention du 27 novembre 1963 sur l'unification de certains éléments du droit des brevets d'invention |  | 1980-08-01 | 2006-06-02 ([RO 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
 | [0.232.142.2](0.232.142.2%20Convention%20sur%20le%20brevet%20europ%C3%A9en%2C%20revis%C3%A9e%20%C3%A0%20Munich%20le%2029%20novembre%202000%20%28CBE%202000%29.md) | Convention du 5 octobre 1973 sur le brevet européen, revisée à Munich le 29 novembre 2000 (CBE 2000) | CBE 2000 | 2007-12-13 | 2007-12-13 ([RO 2007 6479](https://fedlex.data.admin.ch/eli/oc/2007/848)) |
 | [0.232.142.202](0.232.142.202%20Accord%20sur%20l%27application%20de%20l%27article%2065%20de%20la%20Convention%20sur%20la%20d%C3%A9livrance%E2%80%A6%20%28Accord%20sur%20les%20langues%29.md) | Accord du 17 octobre 2000 sur l'application de l'article 65 de la Convention sur la délivrance de brevets européens (Accord sur les langues) |  | 2008-05-01 | 2008-05-01 ([RO 2008 1739](https://fedlex.data.admin.ch/eli/oc/2008/251)) |
