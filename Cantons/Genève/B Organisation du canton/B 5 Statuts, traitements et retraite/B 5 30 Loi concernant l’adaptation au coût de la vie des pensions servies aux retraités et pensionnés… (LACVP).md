@@ -4,7 +4,7 @@ nr: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 short: "LACVP"
 link: "https://www.lexfind.ch/fe/de/tol/30987"
-version_date: "2006-02-28"
+version_date: "2008-07-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -89,7 +89,9 @@ moins 18% de la pension de base
 
 9 et 10 255% moins 22% de la pension de base, jusqu’à 21 818 F
 
-- b) Bénéficiaires de pensions de veuve Les normes ci-après ne sont valables que si la pension de veuve n’excède pas 50% de la pension maximale à laquelle aurait eu droit l’époux décédé.
+- b) Bénéficiaires de pensions de conjoint ou partenaire enregistré survivant (4)
+
+Les normes ci-après ne sont valables que si la pension n’excède pas 50% de la pension maximale à laquelle aurait eu droit l’époux ou le partenaire enregistré décédé.
 
 | Catégories Pourcentage de la pension de base | Montant fixe | Maximum (sur pension de base) | |
 |---|---|---|---|
@@ -188,3 +190,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : dénomination du département (1/a) | 28.04.1994 | 25.06.1994 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (1) | 28.02.2006 | 28.02.2006 |
+| 4. n.t. : 5/2b phr. 1 | 24.01.2008 | 01.07.2008 |
