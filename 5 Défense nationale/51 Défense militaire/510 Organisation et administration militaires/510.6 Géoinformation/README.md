@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [510.624.1](510.624.1%20Ordonnance%20du%20DDPS%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20g%C3%A9ologie%20%28OCFG%29.md) | Ordonnance du DDPS du 5 juin 2008 sur la Commission fédérale de géologie (OCFG) | OCFG | 2008-07-01 | 2008-07-01 ([RO 2008 2857](https://fedlex.data.admin.ch/eli/oc/2008/392)) |
 | [510.625](510.625%20Ordonnance%20sur%20les%20noms%20g%C3%A9ographiques%20%28ONG%C3%A9o%29.md) | Ordonnance du 21 mai 2008 sur les noms géographiques (ONGéo) | ONGéo | 2008-07-01 | 2008-07-01 ([RO 2008 2861](https://fedlex.data.admin.ch/eli/oc/2008/393)) |
 | [510.626](510.626%20Ordonnance%20sur%20la%20mensuration%20nationale%20%28OMN%29.md) | Ordonnance du 21 mai 2008 sur la mensuration nationale (OMN) | OMN | 2008-07-01 | 2008-07-01 ([RO 2008 2871](https://fedlex.data.admin.ch/eli/oc/2008/394)) |
+| [510.626.1](510.626.1%20Ordonnance%20du%20DDPS%20sur%20la%20mensuration%20nationale%20%28OMN-DDPS%29.md) | Ordonnance du DDPS du 5 juin 2008 sur la mensuration nationale (OMN-DDPS) | OMN-DDPS | 2008-07-01 | 2008-07-01 ([RO 2008 2883](https://fedlex.data.admin.ch/eli/oc/2008/395)) |
