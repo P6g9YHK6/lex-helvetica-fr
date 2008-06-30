@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [510.620.1](510.620.1%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20topographie%20sur%20la%20g%C3%A9oinformation%20%28OG%C3%A9o-swisstopo%29.md) | Ordonnance de l'Office fédéral de topographie du 26 mai 2008 sur la géoinformation (OGéo-swisstopo) | OGéo-swisstopo | 2008-07-01 | 2008-07-01 ([RO 2008 2845](https://fedlex.data.admin.ch/eli/oc/2008/390)) |
 | [510.622.1](510.622.1%20Ordonnance%20r%C3%A9glant%20l%27utilisation%20des%20cartes%20f%C3%A9d%C3%A9rales.md) | Ordonnance du 24 mai 1995 réglant l'utilisation des cartes fédérales |  | 1995-07-01 | 2004-01-01 ([RO 2003 4183](https://fedlex.data.admin.ch/eli/oc/2003/619)) |
 | [510.624](510.624%20Ordonnance%20sur%20la%20g%C3%A9ologie%20nationale%20%28OGN%29.md) | Ordonnance du 21 mai 2008 sur la géologie nationale (OGN) | OGN | 2008-07-01 | 2008-07-01 ([RO 2008 2849](https://fedlex.data.admin.ch/eli/oc/2008/391)) |
+| [510.624.1](510.624.1%20Ordonnance%20du%20DDPS%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20g%C3%A9ologie%20%28OCFG%29.md) | Ordonnance du DDPS du 5 juin 2008 sur la Commission fédérale de géologie (OCFG) | OCFG | 2008-07-01 | 2008-07-01 ([RO 2008 2857](https://fedlex.data.admin.ch/eli/oc/2008/392)) |
 | [510.625](510.625%20Ordonnance%20concernant%20les%20noms%20des%20lieux%2C%20des%20communes%20et%20des%20gares.md) | Ordonnance du 30 décembre 1970 concernant les noms des lieux, des communes et des gares |  | 1971-01-01 | 1999-01-01 ([RO 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
