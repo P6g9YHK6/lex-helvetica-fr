@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -19,5 +19,6 @@
 | [561.15](561.15%20R%C3%A8glement%20d%27application%20des%20dispositions%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20visant%E2%80%A6.md) | Règlement d'application des dispositions de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure en matière de violence lors de manifestations sportives |  | 2007-03-01 | 2007-03-01 |
 | [561.16](561.16%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20visant%20au%20maintien%20de%20la%20s%C3%BBret%C3%A9%E2%80%A6%20%28LI-LMSI%29.md) | Loi d'introduction de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure | LI-LMSI | 2008-06-06 | 2008-06-06 |
 | [561.160](561.160%20R%C3%A8glement%20d%27application%20des%20dispositions%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20visant%E2%80%A6%20%28RE-CVMS%29.md) | Règlement d'application des dispositions de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure en matière de violence lors de manifestations sportives | RE-CVMS | 2008-03-01 | 2008-03-01 |
+| [561.161](561.161%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20facturation%20des%20frais%20de%20s%C3%A9curit%C3%A9%20publique%20des%20manifestations%20sportives%E2%80%A6%20%28RELViSpo%29.md) | Arrêté relatif à la facturation des frais de sécurité publique des manifestations sportives exposées à la violence | RELViSpo | 2008-07-01 | 2008-07-01 |
 | [561.162](561.162%20Arr%C3%AAt%C3%A9%20concernant%20le%20p%C3%A9rim%C3%A8tre%20des%20zones%20sujettes%20%C3%A0%20interdiction.md) | Arrêté concernant le périmètre des zones sujettes à interdiction |  | 2007-07-04 | 2007-07-04 |
 | [561.3](561.3%20D%C3%A9cret%20portant%20adh%C3%A9sion%20au%20concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Décret portant adhésion au concordat réglant la coopération en matière de police en Suisse romande |  | 1989-03-20 | 1989-03-20 |
