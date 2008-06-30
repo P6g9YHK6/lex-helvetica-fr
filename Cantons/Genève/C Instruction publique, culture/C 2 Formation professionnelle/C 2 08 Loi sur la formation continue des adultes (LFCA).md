@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2008-01-01"
+version_date: "2008-07-01"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -24,54 +24,54 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 L'Etat encourage la formation continue des adultes dans tous les domaines d'activités. En règle générale, son action est subsidiaire. 2 L'adulte qui suit cette formation y participe de son plein gré et sous sa propre responsabilité.
+1 L’Etat encourage la formation continue des adultes dans tous les domaines d’activités. En règle générale, son action est subsidiaire. 2 L’adulte qui suit cette formation y participe de son plein gré et sous sa propre responsabilité.
 
 ### Art. 2 Définition <a id="art-2"></a>
 
-1 La formation continue se définit comme l'ensemble des mesures utiles professionnellement dont peuvent bénéficier les personnes désireuses d'améliorer leur niveau de formation, de développer leur culture générale ou leurs qualifications professionnelles. 2 Elle tient compte de la volonté de mieux développer les activités économiques, sociales, culturelles et environnementales de la cité, dans le cadre du développement durable.
+1 La formation continue se définit comme l’ensemble des mesures utiles professionnellement dont peuvent bénéficier les personnes désireuses d’améliorer leur niveau de formation, de développer leur culture générale ou leurs qualifications professionnelles. 2 Elle tient compte de la volonté de mieux développer les activités économiques, sociales, culturelles et environnementales de la cité, dans le cadre du développement durable.
 
 ### Art. 3 Moyens <a id="art-3"></a>
 
-1 L'Etat encourage la formation continue :
+1 L’Etat encourage la formation continue :
 
-- a) par l'aide aux personnes sous forme d'exonération de taxes, d'allocations, de prêts, de remboursement de frais et subsides;
+- a) par l’aide aux personnes sous forme d’exonération de taxes, d’allocations, de prêts, de remboursement de frais et subsides;
 - b) par des chèques annuels de formation continue;
-- c) par des subventions à des actions de formation dispensée dans le cadre d'institutions de formation à but non lucratif;
-- d) par des actions de promotion et l'encouragement à tout établissement d'enseignement public à ouvrir ces formations aux adultes actifs professionnellement ou à la recherche d'un emploi;
+- c) par des subventions à des actions de formation dispensée dans le cadre d’institutions de formation à but non lucratif;
+- d) par des actions de promotion et l’encouragement à tout établissement d’enseignement public à ouvrir ces formations aux adultes actifs professionnellement ou à la recherche d’un emploi;
 - e) par un encouragement aux partenaires sociaux à convenir de congés payés, permettant aux salariés de participer à la formation continue pendant les jours ouvrables;
-- f) par le développement de formation pour formateurs d'adultes.
+- f) par le développement de formation pour formateurs d’adultes.
 
-2 Les montants ainsi que les conditions et modalités d'octroi des aides financières individuelles mentionnées à la lettre a de l'alinéa 1 sont fixés par la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), ainsi que par la loi sur l'encouragement aux études, du 4 octobre 1989 (ciaprès : loi sur l'encouragement). 3 Les conditions et modalités d'octroi de la subvention prévue à la lettre c de l'alinéa 1 sont précisées dans la loi sur la formation professionnelle ainsi que dans les autres lois et règlements applicables en la matière.
+2 Les montants ainsi que les conditions et modalités d’octroi des aides financières individuelles mentionnées à la lettre a de l’alinéa 1 sont fixés par la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), ainsi que par la loi sur l’encouragement aux études, du 4 octobre 1989 (ciaprès : loi sur l’encouragement). 3 Les conditions et modalités d’octroi de la subvention prévue à la lettre c de l’alinéa 1 sont précisées dans la loi sur la formation professionnelle ainsi que dans les autres lois et règlements applicables en la matière.
 
 ### Art. 4 Etablissements et institutions de formation <a id="art-4"></a>
 
-1 Dans la règle, la formation continue au sens de l'article 2 de la présente loi est dispensée par :
+1 Dans la règle, la formation continue au sens de l’article 2 de la présente loi est dispensée par :
 
-- a) les établissements de l'enseignement public postobligatoire;
-- b) les collectivités publiques qui dépendent de l'Etat et les établissements de droit public;
-- c) les établissements subventionnés ou privés reconnus au sens de l'article 6, alinéa 2, de la loi sur l'encouragement;
-- d) les institutions réputées d'utilité publique, définies dans le règlement d'application de la loi sur la formation ,du 1 er juillet 1987;
+- a) les établissements de l’enseignement public postobligatoire;
+- b) les collectivités publiques qui dépendent de l’Etat et les établissements de droit public;
+- c) les établissements subventionnés ou privés reconnus au sens de l’article 6, alinéa 2, de la loi sur l’encouragement;
+- d) les institutions réputées d’utilité publique, définies dans le règlement d’application de la loi sur la formation ,du 1 er juillet 1987;
 - e) les associations professionnelles représentatives de professions et/ou formations réglementées au plan fédéral, intercantonal ou cantonal;
-- f) d'autres institutions pour les formations agréées par la commission de réinsertion professionnelle instituée par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, article 16, alinéa 2, lettre d.
+- f) d’autres institutions pour les formations agréées par la commission de réinsertion professionnelle instituée par la loi sur le service de l’emploi et la location de services, du 18 septembre 1992, article 16, alinéa 2, lettre d.
 
 2 Une formation continue dispensée par un établissement ou une institution ne figurant pas à l'alinéa 1 du présent article peut être prise en considération pour autant que :
 
 - a) l'enseignement proposé s'inscrive dans les buts définis par la loi;
 - b) l'établissement ou l'institution soit au bénéfice : 1° d'une autorisation préalable selon les dispositions légales et réglementaires sur l'enseignement privé; 2° d'une autorisation délivrée par l'Etat en application de la présente loi et de sa réglementation d'application. (1)
 
-3 L'ensemble des établissements mentionnés aux alinéas 1 et 2 ont l'obligation de respecter les conditions de travail en usage dans la branche.
+3 L’ensemble des établissements mentionnés aux alinéas 1 et 2 ont l’obligation de respecter les conditions de travail en usage dans la branche.
 
-### Art. 5 Qualité de l'enseignement et accès aux cours <a id="art-5"></a>
+### Art. 5 Qualité de l’enseignement et accès aux cours <a id="art-5"></a>
 
-1 L'Etat veille à ce que les établissements et institutions qui participent à la formation continue et perçoivent à cette fin une aide directe ou indirecte de l'Etat offrent des cours et des activités de qualité, dispensés par des personnes qualifiées. 2 Il s'assure que tout établissement d'enseignement public postobligatoire soit à même de répondre à la demande de formation continue dans les domaines d'enseignement qui sont les siens. 3 Les cours et les activités sont ouverts à toute personne capable de les suivre, sans distinction d'appartenance politique, syndicale ou religieuse. Demeurent réservées les conditions particulières d'admission fixées par d'autres lois ou règlements. 4 L'Etat encourage particulièrement la formation de femmes qui désirent reprendre l'exercice d'une profession.
+1 L’Etat veille à ce que les établissements et institutions qui participent à la formation continue et perçoivent à cette fin une aide directe ou indirecte de l’Etat offrent des cours et des activités de qualité, dispensés par des personnes qualifiées. 2 Il s’assure que tout établissement d’enseignement public postobligatoire soit à même de répondre à la demande de formation continue dans les domaines d’enseignement qui sont les siens. 3 Les cours et les activités sont ouverts à toute personne capable de les suivre, sans distinction d’appartenance politique, syndicale ou religieuse. Demeurent réservées les conditions particulières d’admission fixées par d’autres lois ou règlements. 4 L’Etat encourage particulièrement la formation de femmes qui désirent reprendre l’exercice d’une profession.
 
 ### Art. 6 Certification <a id="art-6"></a>
 
-L'Etat institue un système de certification de la formation continue par unités capitalisables qui conduit dans la règle à l'obtention d'un titre officiel.
+L’Etat institue un système de certification de la formation continue par unités capitalisables qui conduit dans la règle à l’obtention d’un titre officiel.
 
 ### Art. 7 Information <a id="art-7"></a>
 
-L'Etat assure une information systématique à la population sur les mesures d'encouragement à la formation des adultes. Il fournit la documentation, ainsi que des conseils et coordonne les actions d'information sur la formation continue.
+L’Etat assure une information systématique à la population sur les mesures d’encouragement à la formation des adultes. Il fournit la documentation, ainsi que des conseils et coordonne les actions d’information sur la formation continue.
 
 ### Art. 8(3) Budget extraordinaire en cas de chômage élevé <a id="art-8"></a>
 
@@ -81,7 +81,7 @@ Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de 
 
 ### Art. 9 Nature et montant du chèque annuel de formation <a id="art-9"></a>
 
-1 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d'activités. 2 Il est octroyé en vue de l'acquisition de connaissances de base, y compris la culture générale, et de connaissances professionnelles qualifiées, le développement des possibilités de perfectionnement et de recyclage professionnels, ainsi que l'acquisition de nouvelles formations. 3 Le montant du chèque annuel de formation ne peut être supérieur à 750 F.
+1 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d’activités. 2 Il est octroyé en vue de l’acquisition de connaissances de base, y compris la culture générale, et de connaissances professionnelles qualifiées, le développement des possibilités de perfectionnement et de recyclage professionnels, ainsi que l’acquisition de nouvelles formations. 3 Le montant du chèque annuel de formation ne peut être supérieur à 750 F.
 
 ### Art. 10 Bénéficiaires <a id="art-10"></a>
 
@@ -91,29 +91,29 @@ Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de 
 - b) aux personnes majeures qui sont au bénéfice d'un permis de travailleur frontalier depuis 1 an au moins au moment de la demande;
 - c) aux Confédérés majeurs domiciliés en zone frontalière et qui travaillent dans le canton depuis 1 an au moins au moment de la demande. (1)
 
-2 Le chèque annuel de formation est en principe cumulable d'un an à l'autre pendant 3 ans au maximum. A chaque nouvelle demande, il est examiné si les conditions d'octroi demeurent remplies.
+2 Le chèque annuel de formation est en principe cumulable d’un an à l’autre pendant 3 ans au maximum. A chaque nouvelle demande, il est examiné si les conditions d’octroi demeurent remplies.
 
-### Art. 11 Limite de revenu et autres conditions et modalités d'octroi <a id="art-11"></a>
+### Art. 11 Limite de revenu et autres conditions et modalités d’octroi <a id="art-11"></a>
 
-1 Pour l'octroi du chèque annuel de formation, la limite du revenu brut annuel, au sens de l'alinéa 3, s'élève à :
+1 Pour l’octroi du chèque annuel de formation, la limite du revenu brut annuel, au sens de l’alinéa 3, s’élève à :
 
 - a)  88 340 F pour la personne célibataire;
-- b) 103 260 F pour la personne mariée.
+- b) 103 260 F pour la personne mariée ou liée par un partenariat enregistré. (4)
 
-2 La limite du revenu selon l'alinéa 1 est augmentée d'un montant de 7 460 F pour chaque enfant à charge, selon la législation cantonale en matière fiscale. 3 Le revenu annuel pris en considération, à concurrence des limites fixées à l'alinéa 1, se compose ainsi :
+2 La limite du revenu selon l’alinéa 1 est augmentée d’un montant de 7 460 F pour chaque enfant à charge, selon la législation cantonale en matière fiscale. 3 Le revenu annuel pris en considération, à concurrence des limites fixées à l’alinéa 1, se compose ainsi :
 
-- a) revenu annuel brut déclaré à l'administration fiscale cantonale par la personne qui sollicite le chèque de formation, y compris celui de son conjoint, à l'exclusion toutefois des éventuelles allocations familiales comprises dans ce revenu brut;
-- b) fortune nette déclarée à l'administration fiscale cantonale, après déduction d'une franchise de 30 000 F. Une franchise supplémentaire de 30 000 F par enfant à charge est en outre déduite de la fortune du groupe familial.
+- a) revenu annuel brut déclaré à l’administration fiscale cantonale par la personne qui sollicite le chèque de formation, y compris celui de son conjoint ou partenaire enregistré, à l’exclusion toutefois des éventuelles allocations familiales comprises dans ce revenu brut;(4)
+- b) fortune nette déclarée à l’administration fiscale cantonale, après déduction d’une franchise de 30 000 F. Une franchise supplémentaire de 30 000 F par enfant à charge est en outre déduite de la fortune du groupe familial.
 
-4 Le règlement précise les modalités d'octroi.
+4 Le règlement précise les modalités d’octroi.
 
 ### Art. 12 Analyse et évaluation <a id="art-12"></a>
 
-1 L'application des dispositions du présent chapitre doit faire l'objet d'une évaluation portant sur les rapports coût/fiabilité des prestations individuelles d'une part, dépenses consenties/effets généraux escomptés d'autre part au terme de quatre années d'application. L'évaluation porte notamment sur l'évolution du nombre de personnes en formation, sur la nature de la demande, sur l'effet de la loi sur l'employabilité, sur l'insertion professionnelle, en particulier des personnes peu qualifiées. 2 L'analyse de l'utilisation de chèques de formation fait l'objet d'un rapport annuel des institutions de formation au Grand Conseil par l'intermédiaire de l'office pour l'orientation, la formation professionnelle et continue. 3 Le Conseil d'Etat mandate la commission externe d'évaluation des politiques publiques pour établir un rapport d'évaluation tous les quatre ans. Il le transmet au Grand Conseil.
+1 L’application des dispositions du présent chapitre doit faire l’objet d’une évaluation portant sur les rapports coût/fiabilité des prestations individuelles d’une part, dépenses consenties/effets généraux escomptés d’autre part au terme de quatre années d’application. L’évaluation porte notamment sur l’évolution du nombre de personnes en formation, sur la nature de la demande, sur l’effet de la loi sur l’employabilité, sur l’insertion professionnelle, en particulier des personnes peu qualifiées. 2 L’analyse de l’utilisation de chèques de formation fait l’objet d’un rapport annuel des institutions de formation au Grand Conseil par l’intermédiaire de l'office pour l’orientation, la formation professionnelle et continue. 3 Le Conseil d’Etat mandate la commission externe d’évaluation des politiques publiques pour établir un rapport d’évaluation tous les quatre ans. Il le transmet au Grand Conseil.
 
 ### Art. 13 Indexation <a id="art-13"></a>
 
-1 Les montants en francs mentionnés aux articles 9, alinéa 3, et 11, alinéas 1 et 2, de la présente loi sont indexés sur l'indice genevois des prix à la consommation calculé au 1 er mai, pour autant que l'indice ait varié de plus de 1,5% depuis la précédente indexation. L'indexation déploie ses effets au 1er septembre. Les montants sont arrondis à la dizaine inférieure ou supérieure la plus proche. 2 Le Conseil d'Etat assure l'indexation prévue à l'alinéa 1. Toutefois, il peut y renoncer en tout ou en partie et pour une ou plusieurs périodes annuelles lorsque des motifs impérieux d'ordre budgétaire le commandent. En cas de reprise de l'indexation, le montant de celle-ci est déterminé en fonction d'une variation de l'indice de plus de 1,5%, calculé depuis le 1er mai de l'année précédant celle où intervient la nouvelle décision d'indexation.
+1 Les montants en francs mentionnés aux articles 9, alinéa 3, et 11, alinéas 1 et 2, de la présente loi sont indexés sur l’indice genevois des prix à la consommation calculé au 1 er mai, pour autant que l’indice ait varié de plus de 1,5% depuis la précédente indexation. L’indexation déploie ses effets au 1er septembre. Les montants sont arrondis à la dizaine inférieure ou supérieure la plus proche. 2 Le Conseil d’Etat assure l’indexation prévue à l’alinéa 1. Toutefois, il peut y renoncer en tout ou en partie et pour une ou plusieurs périodes annuelles lorsque des motifs impérieux d’ordre budgétaire le commandent. En cas de reprise de l’indexation, le montant de celle-ci est déterminé en fonction d’une variation de l’indice de plus de 1,5%, calculé depuis le 1er mai de l’année précédant celle où intervient la nouvelle décision d’indexation.
 
 ### Art. 14 Changement de situation <a id="art-14"></a>
 
@@ -121,15 +121,15 @@ La personne au bénéfice du chèque de formation doit déclarer au service tout
 
 ### Art. 15 Prestation indûment reçue <a id="art-15"></a>
 
-1 Celui qui a reçu un chèque de formation auquel il n'avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l'instruction publique (ci-après : département) qui détermine l'étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l'Etat d'exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
+1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 
 ### Art. 16(2) Sanctions pénales <a id="art-16"></a>
 
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d’obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ### Art. 17 Recours contre les décisions du service <a id="art-17"></a>
 
-1 Les décisions prises par le service, en application du présent chapitre, peuvent faire l'objet d'une réclamation qui doit être formée dans les 30 jours dès la notification de la décision. 2 Le Tribunal administratif connaît des recours contre les décisions prises sur réclamation par le service. 3 Le délai de recours est de 30 jours à compter de la notification de la décision.
+1 Les décisions prises par le service, en application du présent chapitre, peuvent faire l’objet d’une réclamation qui doit être formée dans les 30 jours dès la notification de la décision. 2 Le Tribunal administratif connaît des recours contre les décisions prises sur réclamation par le service. 3 Le délai de recours est de 30 jours à compter de la notification de la décision.
 
 ### Art. 18 Entrée en vigueur <a id="art-18"></a>
 
@@ -147,3 +147,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 16 | 17.11.2006 | 27.01.2007 |
 | 3. n.t. : 8 | 15.06.2007 | 01.01.2008 |
+| 4. n.t. : 11/1b, 11/3a | 24.01.2008 | 01.07.2008 |
