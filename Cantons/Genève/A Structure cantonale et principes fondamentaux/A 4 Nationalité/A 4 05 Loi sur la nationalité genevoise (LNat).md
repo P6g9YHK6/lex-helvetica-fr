@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2000-10-28"
+version_date: "2008-07-01"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -62,11 +62,11 @@ Le mineur confédéré ou étranger adopté par un Genevois acquiert la national
 
 ##### Art. 5(6) Conditions <a id="art-5"></a>
 
-1 Le Confédéré peut, à titre individuel ou avec son conjoint, demander la qualité de citoyen genevois s’il a résidé d’une manière effective sur le territoire du canton pendant 2 ans, dont les 12 mois précédant le dépôt de sa requête. 2 Il doit indiquer la commune dont il veut obtenir le droit de cité. 3 Il a le choix entre sa commune de domicile, l’une de celles où il a résidé précédemment ou la commune d’origine de son conjoint genevois.
+1 Le Confédéré peut, à titre individuel ou avec son conjoint ou son partenaire enregistré, demander la qualité de citoyen genevois s’il a résidé d’une manière effective sur le territoire du canton pendant 2 ans, dont les 12 mois précédant le dépôt de sa requête.(7) 2 Il doit indiquer la commune dont il veut obtenir le droit de cité. 3 Il a le choix entre sa commune de domicile, l’une de celles où il a résidé précédemment ou la commune d’origine de son conjoint, respectivement de son partenaire enregistré, genevois.(7)
 
-##### Art. 6(6) Conjoint et enfants <a id="art-6"></a>
+##### Art. 6(6) Conjoint, partenaire enregistré et enfants(7) <a id="art-6"></a>
 
-1 Lorsque la requête émane d’un Confédéré marié, celle-ci n’inclut le conjoint que si ce dernier y consent par écrit. 2 Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité parentale. 3 Le Confédéré mineur qui présente une demande de nationalité genevoise à titre individuel doit produire l’assentiment de son ou de ses représentants légaux.
+1 Lorsque la requête émane d’un Confédéré marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint, respectivement le partenaire enregistré, que si ce dernier y consent par écrit.(7) 2 Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité parentale. 3 Le Confédéré mineur qui présente une demande de nationalité genevoise à titre individuel doit produire l’assentiment de son ou de ses représentants légaux.
 
 ##### Art. 7(6) Procédure et émolument <a id="art-7"></a>
 
@@ -78,7 +78,7 @@ Le Conseil d’Etat examine la demande et statue par arrêté.
 
 ##### Art. 9(6) Lettre d’engagement solennel <a id="art-9"></a>
 
-Après que la demande a été acceptée, le Confédéré majeur et son conjoint, compris dans sa demande, signent la lettre d’engagement solennel dont la teneur est la suivante : « Je m’engage solennellement : à être fidèle à la République et canton de Genève; à en observer scrupuleusement la constitution et les lois; à en respecter les traditions; à justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; à contribuer de tout mon pouvoir à la maintenir libre et prospère. »
+Après que la demande a été acceptée, le Confédéré majeur et son conjoint ou son partenaire enregistré, compris dans sa demande, signent la lettre d’engagement solennel dont la teneur est la suivante :(7) « Je m’engage solennellement : à être fidèle à la République et canton de Genève; à en observer scrupuleusement la constitution et les lois; à en respecter les traditions; à justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; à contribuer de tout mon pouvoir à la maintenir libre et prospère. »
 
 ##### Art. 10 Effet de la naturalisation <a id="art-10"></a>
 
@@ -148,7 +148,7 @@ Si le Grand Conseil confirme la décision de refus, l’étranger peut demander 
 
 ##### Art. 24 Prestation de serment <a id="art-24"></a>
 
-L’étranger majeur et, le cas échéant son conjoint, admis à la naturalisation prêtent publiquement, devant le Conseil d’Etat, le serment suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève comme à la Confédération suisse; d’en observer scrupuleusement la constitution et les lois; d’en respecter les traditions; de justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; de contribuer de tout mon pouvoir à la maintenir libre et prospère. »
+L’étranger majeur et, le cas échéant, son conjoint ou son partenaire enregistré admis à la naturalisation prêtent publiquement, devant le Conseil d’Etat, le serment suivant : (7) « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève comme à la Confédération suisse; d’en observer scrupuleusement la constitution et les lois; d’en respecter les traditions; de justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; de contribuer de tout mon pouvoir à la maintenir libre et prospère. »
 
 ##### Art. 25 Effets <a id="art-25"></a>
 
@@ -263,11 +263,11 @@ La perte de la nationalité genevoise prend effet :
 Le citoyen genevois peut demander d’acquérir :
 
 - a) le droit de cité de sa commune de domicile s’il y a résidé d’une manière effective pendant 2 ans dont les 12 mois qui précèdent sa requête;
-- b) le droit de cité de son conjoint lorsqu’il était célibataire.
+- b) le droit de cité de son conjoint ou de son partenaire enregistré lorsqu’il était célibataire. (7)
 
-#### Art. 41 Conjoint et enfants <a id="art-41"></a>
+#### Art. 41 Conjoint, partenaire enregistré et enfants(7) <a id="art-41"></a>
 
-1 Lorsque la requête émane d’un citoyen marié, celle-ci n’inclut le conjoint que si ce dernier y consent par écrit. 2 Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité parentale. 3 Le mineur genevois qui présente une demande de droit de cité communal à titre individuel doit produire l’assentiment de son représentant légal.
+1 Lorsque la requête émane d’un citoyen marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint ou le partenaire enregistré que si ce dernier y consent par écrit. (7) 2 Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité parentale. 3 Le mineur genevois qui présente une demande de droit de cité communal à titre individuel doit produire l’assentiment de son représentant légal.
 
 #### Art. 42 Procédure <a id="art-42"></a>
 
@@ -309,7 +309,7 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 #### Art. 51 Décision <a id="art-51"></a>
 
-1 Le conseil administratif ou le maire libère le requérant, de même que ses enfants mineurs et son conjoint, sous réserve de l’accord formel de celui-ci, de son droit de cité communal. 2 Aucune taxe n’est perçue.
+1 Le conseil administratif ou le maire libère le requérant, de même que ses enfants mineurs et son conjoint ou son partenaire enregistré, sous réserve de l’accord formel de celui-ci, de son droit de cité communal.(7) 2 Aucune taxe n’est perçue.
 
 #### Art. 52 Communication et effets <a id="art-52"></a>
 
@@ -321,10 +321,11 @@ La décision de libération du droit de cité communal est communiquée par le c
 
 #### Art. 53 Termes <a id="art-53"></a>
 
-1 Les termes « Confédéré », « étranger », « conjoint », « Genevois », « citoyen suisse », « citoyen genevois », « mineur », « candidat », désignent les personnes des deux sexes. Majorité et minorité 2 Dans la présente loi, la majorité et la minorité sont déterminées par l’article 14 du code civil. Etranger 3 Dans la présente loi, le terme étranger désigne :
+1 Les termes « Confédéré », « étranger », « conjoint », « partenaire enregistré » « Genevois », « citoyen suisse », « citoyen genevois », « mineur », « candidat », désignent les personnes des deux sexes.(7) Majorité et minorité 2 Dans la présente loi, la majorité et la minorité sont déterminées par l’article 14 du code civil. Etranger 3 Dans la présente loi, le terme étranger désigne :
 
 - a) la personne qui n’a pas la nationalité suisse mais possède une nationalité étrangère;
-- b) la personne sans nationalité; la personne dont la nationalité est inconnue.
+- b) la personne sans nationalité;
+- c) la personne dont la nationalité est inconnue.
 
 #### Art. 53A(5) Contentieux <a id="art-53a"></a>
 
@@ -366,3 +367,4 @@ Modifications :
 | 5. n. : 53A, chap. II du titre V titre VI; |  |  |
 | n.t. : titre V | 31.08.2000 | 28.10.2000 |
 | 6. n. : (d. : 8 9) 8; n.t. : 5-7, 11/2, 22; a. : 9 |  |  |
+| 7. n.t. : 5/1, 5/3, 6 (note), 6/1, 9 phr. 1, 24 phr. 1, 40/b, 41 (note), 41/1, 51/1, 53/1 | 24.01.2008 | 01.07.2008 |

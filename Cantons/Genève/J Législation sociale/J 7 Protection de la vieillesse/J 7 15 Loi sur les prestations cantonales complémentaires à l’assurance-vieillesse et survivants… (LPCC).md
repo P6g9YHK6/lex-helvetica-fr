@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "J 7 15"
-title: "Loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
+title: "Loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 short: "LPCC"
 link: "https://www.lexfind.ch/fe/de/tol/30952"
-version_date: "2008-01-01"
+version_date: "2008-07-01"
 type: "Loi"
 in_force_since: "2004-11-30"
 source_format: "pdf"
 ---
 
-# Loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité (LPCC)
+# Loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité (LPCC)
 
 Tableau historique
 
@@ -20,11 +20,11 @@ du 25 octobre 1968 (33)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-## Titre I Revenu minimum cantonal d'aide sociale
+## Titre I Revenu minimum cantonal d’aide sociale
 
 ### Art. 1 But <a id="art-1"></a>
 
-Les personnes âgées, les veuves, les orphelins et les invalides ont droit à un revenu minimum cantonal d'aide sociale, qui leur est garanti par le versement de prestations cantonales complémentaires à l'assurance-vieillesse, survivants et invalidité (ci-après : prestations complémentaires cantonales).
+Les personnes âgées, les conjoints ou partenaires enregistrés survivants, les orphelins et les invalides ont droit à un revenu minimum cantonal d’aide sociale, qui leur est garanti par le versement de prestations cantonales complémentaires à l’assurance-vieillesse, survivants et invalidité (ci-après : prestations complémentaires cantonales).(44)
 
 ### Art. 1A(43) Droit applicable <a id="art-1a"></a>
 
@@ -39,10 +39,10 @@ En cas de silence de la présente loi, les prestations complémentaires cantonal
 
 - a) qui ont leur domicile et leur résidence habituelle sur le territoire de la République et canton de Genève; (40)
 - b) et qui sont au bénéfice d'une rente de l'assurance vieillesse et survivants, d'une rente de l'assurance invalidité, d'une allocation pour impotent de l'assurance invalidité ou reçoivent sans interruption pendant au moins 6 mois une indemnité journalière de l'assurance invalidité;(41)
-- c) ou qui ont droit à des prestations complémentaires fédérales sans être au bénéfice d'une rente de l'assurance-vieillesse et survivants ou de l'assurance-invalidité;
+- c) ou qui ont droit à des prestations complémentaires fédérales sans être au bénéfice d’une rente de l’assurance-vieillesse et survivants ou de l’assurance-invalidité;
 - d) et qui répondent aux autres conditions de la présente loi. (35)
 
-2 Le requérant suisse, le requérant ressortissant de l'un des Etats membres de l'Association européenne de libre-échange ou de l'Union européenne, auquel l'Accord sur la libre circulation des personnes, conclu entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, (ci-après : ALCP) s'applique, doit avoir été domicilié en Suisse ou sur le territoire d'un Etat membre de l'Association européenne de libre-échange ou de l'Union européenne auquel l'ALCP s'applique et y avoir résidé effectivement cinq ans durant les sept années précédant la demande prévue à l'article 10.(43) 3 Le requérant étranger, le réfugié ou l'apatride doit avoir été domicilié dans le canton de Genève et y avoir résidé effectivement, sans interruption, durant les 10 années précédant la demande prévue à l'article 10.(36) 4 Les personnes qui ont choisi au moment de la retraite un capital de prévoyance professionnelle en lieu et place d'une rente et qui l'ont consacré à un autre but que celui de la prévoyance ne peuvent bénéficier des prestations accordées en application de la présente loi. 5 Les caisses de retraite sont tenues d'informer leurs membres de ces dispositions en temps utile. 6 Peuvent également bénéficier des prestations, les personnes qui, après avoir effectivement résidé dans le canton de Genève, ont été placées hors du canton par l'autorité compétente, lorsqu'il est établi que le placement dans le canton était inapproprié.
+2 Le requérant suisse, le requérant ressortissant de l'un des Etats membres de l'Association européenne de libre-échange ou de l'Union européenne, auquel l'Accord sur la libre circulation des personnes, conclu entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, (ci-après : ALCP) s'applique, doit avoir été domicilié en Suisse ou sur le territoire d'un Etat membre de l'Association européenne de libre-échange ou de l'Union européenne auquel l'ALCP s'applique et y avoir résidé effectivement cinq ans durant les sept années précédant la demande prévue à l'article 10.(43) 3 Le requérant étranger, le réfugié ou l’apatride doit avoir été domicilié dans le canton de Genève et y avoir résidé effectivement, sans interruption, durant les 10 années précédant la demande prévue à l’article 10.(36) 4 Les personnes qui ont choisi au moment de la retraite un capital de prévoyance professionnelle en lieu et place d’une rente et qui l’ont consacré à un autre but que celui de la prévoyance ne peuvent bénéficier des prestations accordées en application de la présente loi. 5 Les caisses de retraite sont tenues d’informer leurs membres de ces dispositions en temps utile. 6 Peuvent également bénéficier des prestations, les personnes qui, après avoir effectivement résidé dans le canton de Genève, ont été placées hors du canton par l’autorité compétente, lorsqu’il est établi que le placement dans le canton était inapproprié.
 
 ### Art. 2A(43) Bénéficiaires vivant dans un home <a id="art-2a"></a>
 
@@ -55,16 +55,16 @@ En cas de silence de la présente loi, les prestations complémentaires cantonal
 
 ### Art. 3 Bénéficiaires vivant à domicile(43) <a id="art-3"></a>
 
-1 Pour les personnes vivant à domicile, le revenu minimum cantonal d'aide sociale garanti s'élève, au 1 er janvier 1998, à 21 727 F par année s'il s'agit d'une personne célibataire, veuve, divorcée, séparée de corps ou de fait.(36) 2 Le revenu minimum cantonal d'aide sociale est fixé :
+1 Pour les personnes vivant à domicile, le revenu minimum cantonal d’aide sociale garanti s’élève, au 1 er janvier 1998, à 21 727 F par année s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous ou qui vit séparée de son conjoint ou de son partenaire enregistré.(44) 2 Le revenu minimum cantonal d’aide sociale est fixé :
 
-- a) à 150% de ce montant s'il s'agit d'un couple dont l'un des conjoints a atteint l'âge de la retraite;
-- b) à 50% de ce montant s'il s'agit d'un orphelin;
-- c) de 100% à 175% de ce montant s'il s'agit d'un invalide, en fonction de son degré d'invalidité et, cas échéant, de la situation de son conjoint;
+- a) à 150% de ce montant s’il s’agit d’un couple dont l’un des conjoints ou partenaires enregistrés a atteint l’âge de la retraite; (44)
+- b) à 50% de ce montant s’il s’agit d’un orphelin; (44)
+- c) de 100% à 175% de ce montant s’il s’agit d’un invalide, en fonction de son degré d’invalidité et, cas échéant, de la situation de son conjoint ou de son partenaire enregistré;
 - d) à 50% de ce montant pour le 1 er et le 2e enfant à charge;
 - e) à 33% de ce montant pour les 3 e et 4 e enfants;
 - f) à 16,5% de ce montant à partir du 5 e enfant et pour les suivants.(36)
 
-3 Le Conseil d'Etat indexe par règlement le revenu minimum cantonal d'aide sociale au taux décidé par le Conseil fédéral pour les prestations complémentaires fédérales. Il en est de même pour les autres montants en francs énumérés dans la présente loi. 4 Les bénéficiaires du revenu minimum cantonal d'aide sociale ont droit au remboursement des frais de maladie et d'invalidité dans les limites définies par la législation fédérale, mais seulement jusqu'à concurrence du solde non remboursé au titre des prestations complémentaires fédérales.(36) 5 Le Conseil d'Etat est autorisé à mettre les bénéficiaires du revenu minimal cantonal d'aide sociale au bénéfice du remboursement d'autres frais de maladie ou d'invalidité que ceux reconnus au sens de la législation fédérale, tels que des frais de lunettes médicales ou de pédicure.(41)
+3 Le Conseil d’Etat indexe par règlement le revenu minimum cantonal d’aide sociale au taux décidé par le Conseil fédéral pour les prestations complémentaires fédérales. Il en est de même pour les autres montants en francs énumérés dans la présente loi. 4 Les bénéficiaires du revenu minimum cantonal d’aide sociale ont droit au remboursement des frais de maladie et d’invalidité dans les limites définies par la législation fédérale, mais seulement jusqu’à concurrence du solde non remboursé au titre des prestations complémentaires fédérales.(36) 5 Le Conseil d'Etat est autorisé à mettre les bénéficiaires du revenu minimal cantonal d'aide sociale au bénéfice du remboursement d'autres frais de maladie ou d'invalidité que ceux reconnus au sens de la législation fédérale, tels que des frais de lunettes médicales ou de pédicure.(41)
 
 ## Titre II Prestations complémentaires cantonales
 
@@ -72,7 +72,7 @@ En cas de silence de la présente loi, les prestations complémentaires cantonal
 
 #### Art. 4 Conditions <a id="art-4"></a>
 
-Ont droit aux prestations complémentaires cantonales les personnes dont le revenu annuel déterminant n'atteint pas le revenu minimum cantonal d'aide sociale applicable.
+Ont droit aux prestations complémentaires cantonales les personnes dont le revenu annuel déterminant n’atteint pas le revenu minimum cantonal d’aide sociale applicable.
 
 #### Art. 5(43) Revenu déterminant <a id="art-5"></a>
 
@@ -88,7 +88,7 @@ Les dépenses reconnues sont celles énumérées par la loi fédérale et ses di
 
 #### Art. 7(43) Fortune <a id="art-7"></a>
 
-1 La fortune comprend la fortune mobilière et immobilière définie par la loi fédérale et ses dispositions d'exécution. 2 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques - Impôt sur la fortune (LIPP III), du 22 septembre 2000, à l'exception des règles concernant les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 7, lettre e, et 15 de ladite loi, qui ne sont pas applicables. Les règles d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
+1 La fortune comprend la fortune mobilière et immobilière définie par la loi fédérale et ses dispositions d'exécution. 2 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP III), du 22 septembre 2000, à l'exception des règles concernant les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 7, lettre e, et 15 de ladite loi, qui ne sont pas applicables. Les règles d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
 
 #### Art. 8(43) <a id="art-8"></a>
 
@@ -96,8 +96,8 @@ Les dépenses reconnues sont celles énumérées par la loi fédérale et ses di
 
 1 Pour la fixation de la prestation sont déterminantes :
 
-- a) les rentes, pensions et autres prestations périodiques de l'année civile en cours;
-- b) la fortune au 1er janvier de l'année pour laquelle la prestation est demandée.
+- a) les rentes, pensions et autres prestations périodiques de l’année civile en cours;
+- b) la fortune au 1er janvier de l’année pour laquelle la prestation est demandée.
 
 2 (43) 3 En cas de modification importante des ressources ou de la fortune du bénéficiaire, la prestation est fixée conformément à la situation nouvelle.
 
@@ -105,14 +105,14 @@ Les dépenses reconnues sont celles énumérées par la loi fédérale et ses di
 
 #### Art. 10 Demande <a id="art-10"></a>
 
-1 Les prestations sont allouées sur demande écrite de l'intéressé ou de son représentant légal. 2 Cette demande doit être remise à l'office. 3 Toutes pièces utiles concernant l'état civil, le domicile, la résidence, les enfants à charge, les ressources et la fortune de l'intéressé doivent être fournies. 4 L'intéressé doit s'engager par écrit à :
+1 Les prestations sont allouées sur demande écrite de l’intéressé ou de son représentant légal. 2 Cette demande doit être remise à l’office. 3 Toutes pièces utiles concernant l’état civil, le domicile, la résidence, les enfants à charge, les ressources et la fortune de l’intéressé doivent être fournies. 4 L’intéressé doit s’engager par écrit à :
 
-- a) autoriser le propriétaire ou son représentant à communiquer à l'office toute notification de hausse de loyer;
-- b) donner mandat à l'office, en cas d'octroi de prestations, de le représenter en cas de procédure. L'office se réserve le droit d'engager la procédure.
+- a) autoriser le propriétaire ou son représentant à communiquer à l’office toute notification de hausse de loyer;
+- b) donner mandat à l’office, en cas d’octroi de prestations, de le représenter en cas de procédure. L’office se réserve le droit d’engager la procédure.
 
 #### Art. 11 Déclarations ultérieures <a id="art-11"></a>
 
-1 Le bénéficiaire ou son représentant légal doit déclarer à l'office tout fait nouveau de nature à entraîner la modification du montant des prestations qui lui sont allouées ou leur suppression. 2 En outre, il doit signaler à l'office les droits qui peuvent lui échoir par une part de succession, même non liquidée. La même obligation s'applique à tous les legs ou donations. 3 L'office peut suspendre ou supprimer le versement de la prestation lorsque le bénéficiaire refuse de fournir ou tarde à remettre les renseignements demandés.
+1 Le bénéficiaire ou son représentant légal doit déclarer à l’office tout fait nouveau de nature à entraîner la modification du montant des prestations qui lui sont allouées ou leur suppression. 2 En outre, il doit signaler à l’office les droits qui peuvent lui échoir par une part de succession, même non liquidée. La même obligation s’applique à tous les legs ou donations. 3 L’office peut suspendre ou supprimer le versement de la prestation lorsque le bénéficiaire refuse de fournir ou tarde à remettre les renseignements demandés.
 
 #### Art. 12(40) Refus de la prestation <a id="art-12"></a>
 
@@ -124,11 +124,11 @@ Tous les quatre ans, le bénéficiaire ou son représentant légal doit remplir 
 
 #### Art. 14 Exclusion du cumul <a id="art-14"></a>
 
-1 Lorsqu'une personne réunit les conditions d'obtention des prestations de 2 catégories, une seule prestation lui est allouée. 2 La prestation allouée en raison de l'âge exclut toutes les autres. 3 La prestation pécuniaire allouée en raison de l'invalidité exclut celle qui est prévue au titre de veuve, ou d'enfant à charge ou orphelins majeurs. 4 La prestation allouée au titre d'enfant à charge ou d'orphelin exclut celle qui est prévue pour l'invalide mineur. 5 La prestation allouée au titre d'enfant à charge exclut celle qui est prévue au titre d'orphelin.
+1 Lorsqu’une personne réunit les conditions d’obtention des prestations de 2 catégories, une seule prestation lui est allouée. 2 La prestation allouée en raison de l’âge exclut toutes les autres. 3 La prestation pécuniaire allouée en raison de l’invalidité exclut celle qui est prévue au titre de veuve, ou d’enfant à charge ou orphelins majeurs. 4 La prestation allouée au titre d’enfant à charge ou d’orphelin exclut celle qui est prévue pour l’invalide mineur. 5 La prestation allouée au titre d’enfant à charge exclut celle qui est prévue au titre d’orphelin.
 
 #### Art. 15 Montant <a id="art-15"></a>
 
-1 Le montant annuel de la prestation complémentaire cantonale correspond à la part des dépenses reconnues qui excède le revenu annuel déterminant de l'intéressé. (43) 2 Pour les personnes vivant à domicile, le montant annuel de la prestation ne peut dépasser, dans l'année civile, le quintuple du montant annuel minimum de la rente simple de vieillesse fixée à l'article 34, alinéa 5, de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, sous déduction du montant des prestations fédérales complémentaires à l'assurance-vieillesse, survivants et invalidité déjà versées.(36) 3 Si le bénéficiaire n'a pas droit au revenu minimum cantonal d'aide sociale durant toute l'année, celui-ci est réduit en proportion de la durée du droit. (36)
+1 Le montant annuel de la prestation complémentaire cantonale correspond à la part des dépenses reconnues qui excède le revenu annuel déterminant de l'intéressé. (43) 2 Pour les personnes vivant à domicile, le montant annuel de la prestation ne peut dépasser, dans l’année civile, le quintuple du montant annuel minimum de la rente simple de vieillesse fixée à l’article 34, alinéa 5, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, sous déduction du montant des prestations fédérales complémentaires à l’assurance-vieillesse, survivants et invalidité déjà versées.(36) 3 Si le bénéficiaire n’a pas droit au revenu minimum cantonal d’aide sociale durant toute l’année, celui-ci est réduit en proportion de la durée du droit. (36)
 
 #### Art. 16 Prestations mensuelles <a id="art-16"></a>
 
@@ -142,15 +142,15 @@ La prestation annuelle se divise en 12 prestations mensuelles.
 
 ##### Art. 18 Début et fin des prestations <a id="art-18"></a>
 
-1 Le droit à une prestation prend naissance le premier jour du mois où la demande est déposée et où sont remplies toutes les conditions légales auxquelles il est subordonné. 2 Si la demande d'une prestation est faite dans les 6 mois à compter de la notification d'une décision de rente de l'AVS ou de l'AI, le droit prend naissance le mois au cours duquel la formule de demande de rente a été déposée, mais au plus tôt dès le début du droit à la rente. 3 Le droit à une prestation s'éteint à la fin du mois où l'une des conditions dont il dépend n'est plus remplie.
+1 Le droit à une prestation prend naissance le premier jour du mois où la demande est déposée et où sont remplies toutes les conditions légales auxquelles il est subordonné. 2 Si la demande d’une prestation est faite dans les 6 mois à compter de la notification d’une décision de rente de l’AVS ou de l’AI, le droit prend naissance le mois au cours duquel la formule de demande de rente a été déposée, mais au plus tôt dès le début du droit à la rente. 3 Le droit à une prestation s’éteint à la fin du mois où l’une des conditions dont il dépend n’est plus remplie.
 
 ##### Art. 19 Modification des prestations <a id="art-19"></a>
 
-La prestation est modifiée selon les règles prévues en matière de prestations complémentaires fédérales à l'assurance-vieillesse, survivants et invalidité.
+La prestation est modifiée selon les règles prévues en matière de prestations complémentaires fédérales à l’assurance-vieillesse, survivants et invalidité.
 
 ##### Art. 20 Modalités de calcul; prestations minimales <a id="art-20"></a>
 
-1 A chaque stade des calculs prévus par la présente loi, les fractions de franc sont arrondies au franc supérieur pour la fixation des prestations. 2 Les prestations mensuelles minimales s'élèvent à 50 F. 3 Lorsque leur montant est inférieur à 50 F, les prestations mensuelles et les remboursements uniques de frais de maladie ou de moyens auxiliaires sont portés en compte et font l'objet d'un versement annuel unique.
+1 A chaque stade des calculs prévus par la présente loi, les fractions de franc sont arrondies au franc supérieur pour la fixation des prestations. 2 Les prestations mensuelles minimales s’élèvent à 50 F. 3 Lorsque leur montant est inférieur à 50 F, les prestations mensuelles et les remboursements uniques de frais de maladie ou de moyens auxiliaires sont portés en compte et font l’objet d’un versement annuel unique.
 
 ##### Art. 21 Incessibilité et insaisissabilité <a id="art-21"></a>
 
@@ -158,14 +158,14 @@ Les prestations sont incessibles et insaisissables.
 
 ##### Art. 22 Paiement à un tiers <a id="art-22"></a>
 
-1 Si l'ayant droit n'emploie pas les prestations pour son entretien et pour celui des personnes à sa charge ou s'il est prouvé qu'il n'est pas capable de les affecter à ce but, les prestations sont versées à un tiers qualifié ayant envers l'ayant droit un devoir d'assistance ou s'occupant de ses affaires en permanence. 2 Les prestations versées à un tiers ne peuvent être compensées avec des créances à l'égard de l'ayant droit. Elles doivent être utilisées exclusivement pour l'entretien de l'ayant droit et des personnes à sa charge. 3 Le tiers qui reçoit les prestations doit, à la demande de l'office, lui faire rapport sur leur emploi. 4 Le conjoint est assimilé à un tiers.
+1 Si l’ayant droit n’emploie pas les prestations pour son entretien et pour celui des personnes à sa charge ou s’il est prouvé qu’il n’est pas capable de les affecter à ce but, les prestations sont versées à un tiers qualifié ayant envers l’ayant droit un devoir d’assistance ou s’occupant de ses affaires en permanence. 2 Les prestations versées à un tiers ne peuvent être compensées avec des créances à l’égard de l’ayant droit. Elles doivent être utilisées exclusivement pour l’entretien de l’ayant droit et des personnes à sa charge. 3 Le tiers qui reçoit les prestations doit, à la demande de l’office, lui faire rapport sur leur emploi. 4 Le conjoint ou le partenaire enregistré est assimilé à un tiers. (44)
 
-##### Art. 23 Cession de droit ou obligation d'agir <a id="art-23"></a>
+##### Art. 23 Cession de droit ou obligation d’agir <a id="art-23"></a>
 
-L'attribution des prestations est subordonnée au choix de l'office :
+L’attribution des prestations est subordonnée au choix de l’office :
 
-- a) soit à la cession à l'Etat des droits nés en faveur de l'intéressé par le fait de l'âge, d'un accident, d'une maladie, d'un décès ou de toute autre cause, s'il ne s'agit pas de droits légalement incessibles;
-- b) soit à la condition que l'intéressé fasse valoir lui-même les droits visés à la lettre a.
+- a) soit à la cession à l’Etat des droits nés en faveur de l’intéressé par le fait de l’âge, d’un accident, d’une maladie, d’un décès ou de toute autre cause, s’il ne s’agit pas de droits légalement incessibles;
+- b) soit à la condition que l’intéressé fasse valoir lui-même les droits visés à la lettre a.
 
 ##### Art. 24(40) Restitution des prestations indues et remise <a id="art-24"></a>
 
@@ -173,13 +173,13 @@ L'attribution des prestations est subordonnée au choix de l'office :
 
 ##### Art. 25 Mainmise <a id="art-25"></a>
 
-1 L'office peut bloquer par écrit en main de toutes personnes, de tous établissements et de toutes administrations publics, les fonds, les valeurs et tous autres biens meubles, appartenant à celui qui est personnellement ou solidairement responsable des sommes dues lorsqu'il y a lieu de craindre la non-restitution de prestations touchées indûment. 2 Tout paiement fait au mépris de cette défense n'est pas opposable à l'office et rend ceux qui l'ont fait solidairement responsables des sommes dues.
+1 L’office peut bloquer par écrit en main de toutes personnes, de tous établissements et de toutes administrations publics, les fonds, les valeurs et tous autres biens meubles, appartenant à celui qui est personnellement ou solidairement responsable des sommes dues lorsqu’il y a lieu de craindre la non-restitution de prestations touchées indûment. 2 Tout paiement fait au mépris de cette défense n’est pas opposable à l’office et rend ceux qui l’ont fait solidairement responsables des sommes dues.
 
 ##### Art. 26(43) <a id="art-26"></a>
 
 ##### Art. 27 Compensation <a id="art-27"></a>
 
-Les créances de l'Etat découlant de la présente loi peuvent être compensées, à due concurrence, avec des prestations échues.
+Les créances de l’Etat découlant de la présente loi peuvent être compensées, à due concurrence, avec des prestations échues.
 
 ##### Art. 28(43) Prescription <a id="art-28"></a>
 
@@ -189,15 +189,15 @@ Les restitutions prévues à l'article 24 peuvent être demandées par l'Etat da
 
 ##### Art. 30 Force exécutoire <a id="art-30"></a>
 
-Est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, toute décision de l'office ou d'une autorité de recours quand elle n'est plus ou pas susceptible de réclamation ou de recours.
+Est assimilée à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, toute décision de l’office ou d’une autorité de recours quand elle n’est plus ou pas susceptible de réclamation ou de recours.
 
 ### Chapitre III Prestations aux invalides
 
 #### Art. 31(40) <a id="art-31"></a>
 
-#### Art. 32 Cause, degré et survenance de l'invalidité <a id="art-32"></a>
+#### Art. 32 Cause, degré et survenance de l’invalidité <a id="art-32"></a>
 
-La décision de l'assurance-invalidité fédérale lie l'office en ce qui concerne la cause de l'invalidité, le degré de l'incapacité de gain et la date de survenance de l'invalidité.
+La décision de l’assurance-invalidité fédérale lie l’office en ce qui concerne la cause de l’invalidité, le degré de l’incapacité de gain et la date de survenance de l’invalidité.
 
 #### Art. 33(40) Communication de renseignements <a id="art-33"></a>
 
@@ -207,23 +207,23 @@ L'office doit informer immédiatement l'office cantonal de l'assurance-invalidit
 
 Lorsque l'assurance-invalidité fédérale réduit ou refuse temporairement ou définitivement ses prestations en application de l'article 21, alinéa 4, LPGA, l'office peut réduire ou refuser temporairement ou définitivement ses prestations.
 
-#### Art. 35(40) Prestation de personne âgée succédant à une prestation d'invalidité <a id="art-35"></a>
+#### Art. 35(40) Prestation de personne âgée succédant à une prestation d’invalidité <a id="art-35"></a>
 
 Lorsque le bénéficiaire d'une prestation d'invalidité atteint l'âge lui permettant d'obtenir une prestation de personne âgée, celle-ci est calculée selon les normes prévues pour les invalides, conformément à l'article 3, alinéa 2, lettre c.
 
-#### Art. 36(40) Prestation à la personne âgée dont l'épouse est invalide <a id="art-36"></a>
+#### Art. 36(44) Prestation à la personne âgée dont le conjoint ou le partenaire enregistré est invalide <a id="art-36"></a>
 
-Lorsque le conjoint d'une personne au bénéfice des prestations d'invalidité atteint l'âge AVS, la prestation maximale du couple est égale au revenu minimum cantonal d'aide sociale pour une personne seule, majoré de 50% ou de 60% en fonction du degré d'invalidité du conjoint.
+Lorsque le conjoint ou le partenaire enregistré d’une personne au bénéfice des prestations d’invalidité atteint l’âge de l’AVS, la prestation maximale du couple est égale au revenu minimum cantonal d’aide sociale pour une personne seule, majoré de 50% ou de 60% en fonction du degré d’invalidité du conjoint ou du partenaire enregistré.
 
 ## Titre III Organisation
 
 ### Art. 37 Office <a id="art-37"></a>
 
-1 L'office cantonal des personnes âgées (OCPA) (ci-après : l'office) est l'organe d'exécution de la présente loi. (40) 2 Il reçoit et examine les demandes. Il fixe et verse les prestations. 3 Il procède à l'information la plus large possible auprès des intéressés.
+1 L'office cantonal des personnes âgées (OCPA) (ci-après : l'office) est l'organe d'exécution de la présente loi. (40) 2 Il reçoit et examine les demandes. Il fixe et verse les prestations. 3 Il procède à l’information la plus large possible auprès des intéressés.
 
-### Art. 38 Décisions de l'office <a id="art-38"></a>
+### Art. 38 Décisions de l’office <a id="art-38"></a>
 
-1 Les décisions de l'office sont écrites et motivées. Elles mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé une opposition. (40) 2 Les décisions de l'office sont rendues dans un délai d'un mois au maximum à partir du dépôt de la requête, dûment remplie et documentée. Si, en raison des difficultés de l'enquête ou pour toute autre cause, l'office n'est pas en mesure de rendre sa décision dans le délai, il peut accorder, sur demande écrite de l'intéressé, des avances sur prestations, remboursables en cas de décision négative. 3 Le droit aux prestations mensuelles et le droit au remboursement des frais de maladie font l'objet de décisions séparées.
+1 Les décisions de l'office sont écrites et motivées. Elles mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé une opposition. (40) 2 Les décisions de l’office sont rendues dans un délai d’un mois au maximum à partir du dépôt de la requête, dûment remplie et documentée. Si, en raison des difficultés de l’enquête ou pour toute autre cause, l’office n’est pas en mesure de rendre sa décision dans le délai, il peut accorder, sur demande écrite de l’intéressé, des avances sur prestations, remboursables en cas de décision négative. 3 Le droit aux prestations mensuelles et le droit au remboursement des frais de maladie font l’objet de décisions séparées.
 
 ### Art. 39(40) Assistance administrative <a id="art-39"></a>
 
@@ -235,17 +235,17 @@ Conformément à l'article 32 LPGA, les autorités administratives et judiciaire
 
 ### Art. 40 Secret <a id="art-40"></a>
 
-Les fonctionnaires, les employés et les auxiliaires chargés de l'application de la présente loi sont assermentés par le Conseil d'Etat. Ils sont tenus de garder le secret à l'égard des tiers sur leurs constatations et observations.
+Les fonctionnaires, les employés et les auxiliaires chargés de l’application de la présente loi sont assermentés par le Conseil d’Etat. Ils sont tenus de garder le secret à l’égard des tiers sur leurs constatations et observations.
 
 ### Art. 41(41) Ressources <a id="art-41"></a>
 
-Les ressources nécessaires au versement des prestations et subventions allouées en vertu de la présente loi et de la loi sur les prestations fédérales complémentaires à l'assurance vieillesse et survivants et à l'assurance invalidité, du 14 octobre 1965, sont portées chaque année au budget de l'Etat.
+Les ressources nécessaires au versement des prestations et subventions allouées en vertu de la présente loi et de la loi sur les prestations fédérales complémentaires à l’assurance vieillesse et survivants et à l'assurance invalidité, du 14 octobre 1965, sont portées chaque année au budget de l’Etat.
 
 ### Titre IV(40) Voies de droit, remise, assistance juridique gratuite, suspension des délais
 
 #### Art. 42(38) Opposition <a id="art-42"></a>
 
-1 Les décisions prises par l'office peuvent être attaquées, dans un délai de 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (40) 3 La procédure d'opposition est gratuite.(40) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut être formé recours.(40)
+1 Les décisions prises par l'office peuvent être attaquées, dans un délai de 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (40) 3 La procédure d'opposition est gratuite.(40) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours.(40)
 
 #### Art. 43(38) Recours <a id="art-43"></a>
 
@@ -279,13 +279,13 @@ Les infractions à la présente loi sont passibles des peines prévues à l'arti
 
 ## Titre VI Dispositions finales et transitoires(43)
 
-### Art. 47 Règlement d'application <a id="art-47"></a>
+### Art. 47 Règlement d’application <a id="art-47"></a>
 
-Le Conseil d'Etat édicte le règlement d'application.
+Le Conseil d’Etat édicte le règlement d’application.
 
 ### Art. 48(36) Dispositions transitoires(43) <a id="art-48"></a>
 
-1 Une prestation en cours ne peut être réduite du fait du délai de séjour introduit pour les Genevois à partir du 1 er janvier 1999. Modification du 13 décembre 2007 - Hypothèques grevant un immeuble 2 Au décès d'une personne qui a bénéficié de prestations moyennant une hypothèque grevant, au profit de l'Etat en garantie du remboursement des prestations accordées, un immeuble ayant servi de demeure permanente, l'Etat réclame à sa succession ou aux héritiers qui l'ont acceptée le remboursement des prestations versées dans la mesure où celles-ci ne l'ont été que moyennant cette hypothèque.(43) 3 Les héritiers sont solidairement responsables, mais seulement jusqu'à concurrence du montant de la succession. (43) 4 Toutefois, sur les biens dont le conjoint survivant conserve la jouissance tout en demeurant personnellement au bénéfice de prestations, le remboursement ne peut être demandé qu'au décès dudit survivant.(43) 5 Le remboursement des prestations versées est également exigible en cas d'aliénation de l'immeuble. (43)
+1 Une prestation en cours ne peut être réduite du fait du délai de séjour introduit pour les Genevois à partir du 1 er janvier 1999. Modification du 13 décembre 2007 – Hypothèques grevant un immeuble 2 Au décès d'une personne qui a bénéficié de prestations moyennant une hypothèque grevant, au profit de l'Etat en garantie du remboursement des prestations accordées, un immeuble ayant servi de demeure permanente, l'Etat réclame à sa succession ou aux héritiers qui l'ont acceptée le remboursement des prestations versées dans la mesure où celles-ci ne l'ont été que moyennant cette hypothèque.(43) 3 Les héritiers sont solidairement responsables, mais seulement jusqu'à concurrence du montant de la succession. (43) 4 Toutefois, sur les biens dont le conjoint survivant conserve la jouissance tout en demeurant personnellement au bénéfice de prestations, le remboursement ne peut être demandé qu'au décès dudit survivant.(43) 5 Le remboursement des prestations versées est également exigible en cas d'aliénation de l'immeuble. (43)
 
 ## Historique
 
@@ -367,3 +367,4 @@ Modifications :
 | 43. n. : 2A, 48/2, 48/3, 48/4, 48/5; | 13.12.2007 | 01.01.2008 |
 | n.t. : 1A, 2/2, 3 (note), 5, 6, 7, 15/1, 28, 43B/c, 45, titre VI, 48 (note); |  |  |
 | a. : 3/6, 8, 9/2, 26, 35 phr. 2, 36 phr. 2 |  |  |
+| 44. n.t. : 1, 3/1, 3/2a, 3/2c, 22/4, 36 | 24.01.2008 | 01.07.2008 |

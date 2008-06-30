@@ -2,15 +2,15 @@
 canton: "GE"
 nr: "E 4 20"
 title: "Code de procédure pénale"
-short: "CPP"
+short: "CPP-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31462"
-version_date: "2008-04-08"
+version_date: "2008-07-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
 ---
 
-# Code de procédure pénale (CPP)
+# Code de procédure pénale (CPP-GE)
 
 Tableau historique
 
@@ -241,12 +241,12 @@ La partie civile ne peut être entendue qu’à titre de renseignements.
 
 1 Ne peuvent être entendus comme témoins :
 
-- a) les ascendants et descendants de la personne poursuivie et leurs conjoints; (9)
-- b) son conjoint;
-- c) ses frères et soeurs et leurs conjoints;
+- a) les ascendants et descendants de la personne poursuivie et leurs conjoints ou partenaires enregistrés; (32)
+- b) son conjoint ou partenaire enregistré;(32)
+- c) ses frères et sœurs et leurs conjoints ou partenaires enregistrés; (32)
 - d) les personnes poursuivies dans une procédure connexe. (9)
 
-2 Les ex-conjoints sont assimilés aux conjoints. 3 Ces personnes peuvent toutefois être entendues à titre de renseignements.
+2 Les ex-conjoints ou ex-partenaires enregistrés sont assimilés aux conjoints ou partenaires enregistrés. (32) 3 Ces personnes peuvent toutefois être entendues à titre de renseignements.
 
 ##### Art. 46(26) Secret de fonction <a id="art-46"></a>
 
@@ -264,11 +264,11 @@ Les personnes visées à l'article 28 a du code pénal suisse, du 21 décembre 1
 
 1 Le témoin peut refuser de donner des renseignements qui l’exposent personnellement ou qui exposent à des poursuites pénales ou à un grave déshonneur :
 
-- a) ses ascendants, descendants et leurs conjoints;
-- b) son conjoint;
-- c) ses frères et soeurs et leurs conjoints.
+- a) ses ascendants, descendants et leurs conjoints ou leurs partenaires enregistrés;
+- b) son conjoint ou partenaire enregistré;
+- c) ses frères et sœurs et leurs conjoints ou leurs partenaires enregistrés. (32)
 
-2 Les ex-conjoints sont assimilés aux conjoints. 3 Le témoin doit être informé de ses droits.(14)
+2 Les ex-conjoints ou les ex-partenaires enregistrés sont assimilés aux conjoints ou partenaires enregistrés. (32) 3 Le témoin doit être informé de ses droits.(14)
 
 ##### Art. 48A(14) Atteintes à l’intégrité corporelle, sexuelle ou psychique <a id="art-48a"></a>
 
@@ -557,9 +557,9 @@ Le Conseil d’Etat fixe par règlement le mode de calcul des frais de l’Etat 
 
 ##### Section 9(13) Réalisation ou restitution des biens saisis ou confisqués
 
-###### Art. 105A(5) Ordre de vente et de destruction(32) <a id="art-105a"></a>
+###### Art. 105A(5) Ordre de vente et de destruction (33) <a id="art-105a"></a>
 
-1 Les objets, saisis ou confisqués, sujets à dépréciation rapide ou de nature périssable, ou ceux dont la conservation s’avère onéreuse, peuvent être vendus aux enchères ou, s’il y a urgence, de gré à gré, sur ordre de l’autorité judiciaire saisie du dossier ou qui a ordonné la confiscation. Ils peuvent être détruits si la vente est illicite; une indemnisation selon les dispositions de la loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est réservée.(32) 2 Si les circonstances le permettent, les ayants droit sont invités à se déterminer.
+1 Les objets, saisis ou confisqués, sujets à dépréciation rapide ou de nature périssable, ou ceux dont la conservation s’avère onéreuse, peuvent être vendus aux enchères ou, s’il y a urgence, de gré à gré, sur ordre de l’autorité judiciaire saisie du dossier ou qui a ordonné la confiscation. Ils peuvent être détruits si la vente est illicite; une indemnisation selon les dispositions de la loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est réservée.(33) 2 Si les circonstances le permettent, les ayants droit sont invités à se déterminer.
 
 ###### Art. 105B(5) Biens non confisqués <a id="art-105b"></a>
 
@@ -1995,7 +1995,7 @@ Lorsque la cause est renvoyée après cassation à la juridiction qui a statué,
 
 #### Art. 358 Qualité pour agir en révision <a id="art-358"></a>
 
-1 Dans les cas prévus à l’alinéa 1, lettres a, b et c de l’article 357, la demande de révision est adressée à la Cour de cassation par le condamné ou par le procureur général. (14) 2 Si le condamné est incapable, la demande est adressée par son représentant légal; s’il est décédé, elle peut l’être par son conjoint ou par un parent, un héritier ou un ami. 3 Dans le cas prévu à l’article 357, alinéa 1, lettre d, la demande peut être déposée par tout intéressé. (14) 4 Dans les cas prévus à l'article 357, alinéa 2, la demande en révision est adressée à la Cour de cassation par le procureur général ou par la partie civile. Cette dernière n'est toutefois pas recevable à contester les peines et les mesures prononcées, hormis la décision concernant la restitution de valeurs patrimoniales, l'allocation au lésé, le cautionnement préventif et la publication du jugement.(31)
+1 Dans les cas prévus à l’alinéa 1, lettres a, b et c de l’article 357, la demande de révision est adressée à la Cour de cassation par le condamné ou par le procureur général. (14) 2 Si le condamné est incapable, la demande est adressée par son représentant légal; s’il est décédé, elle peut l’être par son conjoint, par son partenaire enregistré ou par un parent, un héritier ou un ami.(32) 3 Dans le cas prévu à l’article 357, alinéa 1, lettre d, la demande peut être déposée par tout intéressé. (14) 4 Dans les cas prévus à l'article 357, alinéa 2, la demande en révision est adressée à la Cour de cassation par le procureur général ou par la partie civile. Cette dernière n'est toutefois pas recevable à contester les peines et les mesures prononcées, hormis la décision concernant la restitution de valeurs patrimoniales, l'allocation au lésé, le cautionnement préventif et la publication du jugement.(31)
 
 #### Art. 359 Dépôt de la demande <a id="art-359"></a>
 
@@ -2247,4 +2247,6 @@ n.t. : 30, 41/1b, 41/1d, 45 (note), 45/1a, 48, 52 (note), 89, 90/2, 96, 102, 110
 
 233/2 233/3) 233/2, 240, 276A, 317/2 phr. 2, 331/5 phr. 2, 340/f, 352/2d, titre VI, chap. I du titre VI, 372A, 375F, 375G, 375H, 375I, chap. II du titre VI, 380/5, 380A, 383/3; n.t. : 4/2, 20, 21/4 phr. 2, 23, 29, 30, 47A, 53, 54, 63A, 83, 84/1 (note), 84/1, 90, 96, 97 (note), 102, 103, 114A/1, 114B/2, 115A, 116/1, 143/2, 162/2, 181/1, 181/3, 185/2, section 2 du chap. VI du titre II (note), 188, 190/2, 190A, 191, 192/1, 198/1, 202/2, 205, 212/1, 212/2c, 212/3b, 212/3c, 212/3d, 212/3e, 212/4, 213, 214, 216/1, 216/4, 218/1b, 218A/2, 218C/2, 218E/2, section 3 du chap. I du titre III (note), 218H, 218I, 218J, 220/3 phr. 1, 223/1, 225, 228/2, 229/4, 233 (note), 235 (note), 239, 247, 275, 283, 285/2, 298, 299, 301/1, 302, 308, 312, 313, 316, 318/2, 318/3, 318/4, 326/4, 327/2, 337/1, 338, 339/1d, 339/2, 340/a, 343, 344, 345/1, 352/2b, 352/2c, 357/2, 358/4, 359/1, 366, titre V, 369/1, 370, 371, 372, 373, 374, 375, 375A, 375B, 375C, 375D, 375E, 376, 377, 378, 380/1, 380/2 phr. 2; a. : 97 (sous-note), 115 (sous-note), 115/4, 115C, section 7 du chap. IV du titre II, 184A, 184B, 189/2, 189/3, 189/4, 190C, 198/3, 209/2, 215, 217A, 218/1c, 218/3, 218A/4, 300, 346, 360, chap. I du titre V, chap. II du titre V, titre VI
 
-32\. n.t. : 105A (note), 105A/1 25.01.2008 08.04.2008
+32\. n.t. : 45/1a, 45/1b, 45/1c, 45/2, 48/1, 48/2, 358/2 24.01.2008 01.07.2008
+
+33\. n.t. : 105A (note), 105A/1 25.01.2008 08.04.2008
