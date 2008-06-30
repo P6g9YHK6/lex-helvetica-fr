@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -14,12 +14,13 @@
 | [922.113](922.113%20Ordonnance%20concernant%20la%20pr%C3%A9vention%20et%20l%27indemnisation%20des%20dommages%20caus%C3%A9s%20par%20les%20sangliers.md) | Ordonnance concernant la prévention et l'indemnisation des dommages causés par les sangliers |  | 2007-04-01 | 2007-04-01 |
 | [922.12](922.12%20R%C3%A8glement%20concernant%20l%E2%80%99examen%20d%E2%80%99aptitude%20pour%20chasseurs.md) | Règlement concernant l’examen d’aptitude pour chasseurs |  | 1999-05-10 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.121](922.121%20Ordonnance%20concernant%20les%20%C3%A9preuves%20et%20les%20conditions%20de%20r%C3%A9ussite%20de%20l%E2%80%99examen%20d%E2%80%99aptitude%20pour%E2%80%A6.md) | Ordonnance concernant les épreuves et les conditions de réussite de l’examen d’aptitude pour chasseurs |  | 1999-06-01 | 2007-06-01 ([FR 2007_062](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/965/pdf_file)) |
+| [922.13](922.13%20Ordonnance%20concernant%20l%E2%80%99exercice%20p%C3%A9riodique%20de%20tir%20pour%20chasseurs.md) | Ordonnance concernant l’exercice périodique de tir pour chasseurs |  | 2008-07-01 | 2008-07-01 |
 | [922.14](922.14%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20de%20la%20chasse%20%28RExCha%29%20%282000%29.md) | Règlement sur l’exercice de la chasse | RExCha | 2000-08-01 | 2007-08-01 ([FR 2007_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1011/pdf_file)) |
 | [922.14](922.14%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20de%20la%20chasse%20%28RExCha%29.md) | Règlement sur l’exercice de la chasse | RExCha | 2004-07-01 | 2007-08-01 |
 | [922.142](922.142%20Ordonnance%20sur%20les%20droits%20sp%C3%A9ciaux%20des%20conducteurs%20de%20chiens%20de%20rouge.md) | Ordonnance sur les droits spéciaux des conducteurs de chiens de rouge |  | 2004-07-01 | 2004-07-01 |
 | [922.15](922.15%20Ordonnance%20sur%20l%E2%80%99exercice%20de%20la%20chasse%20en%202006%2C%202007%20et%202008.md) | Ordonnance sur l’exercice de la chasse en 2006, 2007 et 2008 |  | 2006-01-01 | 2007-08-01 |
 | [922.17](922.17%20Ordonnance%20concernant%20les%20zones%20prot%C3%A9g%C3%A9es%20pour%20les%20animaux%20sauvages.md) | Ordonnance concernant les zones protégées pour les animaux sauvages |  | 2004-07-01 | 2006-07-01 |
-| [922.171](922.171%20Ordonnance%20concernant%20la%20r%C3%A9gulation%20du%20cheptel%20des%20bouquetins%20en%202006.md) | Ordonnance concernant la régulation du cheptel des bouquetins en 2006 |  | 2005-07-01 | 2006-07-01 |
+| [922.171](922.171%20Ordonnance%20concernant%20la%20r%C3%A9gulation%20du%20cheptel%20des%20bouquetins%20en%202008.md) | Ordonnance concernant la régulation du cheptel des bouquetins en 2008 |  | 2005-07-01 | 2008-07-01 |
 | [922.181](922.181%20Ordonnance%20concernant%20l%27emploi%20des%20v%C3%A9hicules%20par%20les%20chasseurs.md) | Ordonnance concernant l'emploi des véhicules par les chasseurs |  | 2003-01-01 | 2006-07-01 |
 | [922.21](922.21%20Ordonnance%20sur%20la%20surveillance%20de%20la%20faune%20et%20de%20la%20flore%2C%20de%20la%20chasse%20et%20de%20la%20p%C3%AAche%20%28OSurv%29.md) | Ordonnance sur la surveillance de la faune et de la flore, de la chasse et de la pêche | OSurv | 2004-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.212](922.212%20Ordonnance%20concernant%20la%20division%20du%20canton%20en%20r%C3%A9gions%20de%20surveillance%20de%20la%20faune%2C%20de%20la%20flore%E2%80%A6.md) | Ordonnance concernant la division du canton en régions de surveillance de la faune, de la flore, de la chasse et de la pêche |  | 2005-01-01 | 2005-01-01 |
