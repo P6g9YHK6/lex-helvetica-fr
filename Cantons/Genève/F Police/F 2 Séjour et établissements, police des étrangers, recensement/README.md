@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 2 05](F%202%2005%20Loi%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20Conf%C3%A9d%C3%A9r%C3%A9s%20%28LSEC%29.md) | Loi sur le séjour et l'établissement des Confédérés | LSEC | 2003-01-01 | 2007-01-27 |
+| [F 2 05](F%202%2005%20Loi%20sur%20le%20s%C3%A9jour%20et%20l%E2%80%99%C3%A9tablissement%20des%20Conf%C3%A9d%C3%A9r%C3%A9s%20%28LSEC%29.md) | Loi sur le séjour et l’établissement des Confédérés | LSEC | 2003-01-01 | 2008-07-01 |
 | [F 2 05.01](F%202%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20Conf%C3%A9d%C3%A9r%C3%A9s%20%28RSEC%29.md) | Règlement d'application de la loi sur le séjour et l'établissement des Confédérés | RSEC | 1993-05-25 | 2007-01-01 |
 | [F 2 10](F%202%2010%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28LaLEtr%29.md) | Loi d'application de la loi fédérale sur le séjour et l'établissement des étrangers | LaLEtr | 2002-06-01 | 2008-06-24 |
 | [F 2 10.03](F%202%2010.03%20R%C3%A8glement%20d%27application%20des%20dispositions%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers%20%28RDSEE%29.md) | Règlement d'application des dispositions sur le séjour et l'établissement des étrangers | RDSEE | 2004-06-03 | 2007-02-20 |
