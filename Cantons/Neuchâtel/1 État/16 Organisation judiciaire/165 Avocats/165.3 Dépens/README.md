@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [165.31](165.31%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20frais%20entre%20plaideurs.md) | Arrêté concernant le tarif des frais entre plaideurs |  | 1980-07-01 | 1980-07-01 |
+| [165.31](165.31%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20frais%20entre%20plaideurs.md) | Arrêté concernant le tarif des frais entre plaideurs |  | 1980-07-01 | 2008-07-01 |
