@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2008-01-01"
+version_date: "2008-07-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1337,9 +1337,9 @@ Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encou
 
 ### Titre IV Centimes additionnels cantonaux
 
-#### Art. 289 Fixation annuelle <a id="art-289"></a>
+#### Art. 289(223) Fixation annuelle <a id="art-289"></a>
 
-Chaque année, la loi budgétaire décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus et en fixe la quotité.
+1 Chaque année, la loi budgétaire décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus et en fixe la quotité. 2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa 2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans. 3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
 ## 2e partie Impôts communaux
 
@@ -1347,7 +1347,7 @@ Chaque année, la loi budgétaire décrète s’il y a lieu de percevoir des cen
 
 #### Art. 291 Droit fiscal des communes <a id="art-291"></a>
 
-Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir les impôts suivants :
+Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir les impôts suivants : Centimes additionnels
 
 - a) un impôt communal, sous forme de centimes additionnels applicables en supplément : 1° aux impôts cantonaux sur le revenu et la fortune des personnes physiques et sur le bénéfice net et le capital des personnes morales; 2° aux taxes cantonales mentionnées à l’article 293, lettre C; Taxe professionnelle communale
 - b) une taxe professionnelle communale.(90)
@@ -2615,3 +2615,5 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 221\. n.t. : 87, 370/3 30.11.2007 01.01.2008
 
 222\. n.t. : 416/2, 416/3 16.12.2007 01.01.2008
+
+223\. n.t. : 289 16.12.2007 01.07.2008

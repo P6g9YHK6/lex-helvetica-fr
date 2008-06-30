@@ -4,7 +4,7 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2007-01-27"
+version_date: "2008-07-01"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
@@ -224,7 +224,7 @@ Les allocations familiales sont financées par :
 
 #### Art. 30 Procédure de fixation et de perception des contributions <a id="art-30"></a>
 
-1 Sous réserve des exceptions prévues par la présente loi et ses dispositions d'exécution, la loi fédérale sur l'assurance-vieillesse et survivants du 20 décembre 1946, ainsi que la loi fédérale sur la partie générale du droit des assurances sociales (LPGA) du 6 octobre 2000, s'appliquent par analogie à la procédure de fixation et de perception des contributions, à leur réduction, ainsi qu'à la péremption du droit de réclamer des contributions arriérées dues par les employeurs et les personnes visées à l'article 27, alinéa 2.(9) 2 (6) Dommage causé par l’employeur 3 L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des prescriptions et cause ainsi un dommage à la caisse d’allocations familiales est tenu de le réparer. L’article 52 de la loi fédérale sur l’assurance-vieillesse et survivants s’applique par analogie.
+1 Sous réserve des exceptions prévues par la présente loi et ses dispositions d'exécution, la loi fédérale sur l'assurance-vieillesse et survivants du 20 décembre 1946, ainsi que la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, s'appliquent par analogie à la procédure de fixation et de perception des contributions, à leur réduction, ainsi qu'à la péremption du droit de réclamer des contributions arriérées dues par les employeurs et les personnes visées à l'article 27, alinéa 2.(9) 2 (6) Dommage causé par l’employeur 3 L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des prescriptions et cause ainsi un dommage à la caisse d’allocations familiales est tenu de le réparer. L’article 52 de la loi fédérale sur l’assurance-vieillesse et survivants s’applique par analogie.
 
 #### Art. 31(6) Fonds cantonal de compensation des allocations familiales <a id="art-31"></a>
 
@@ -256,7 +256,7 @@ Les caisses d’allocations familiales mentionnées aux articles 14 et 18, alin�
 
 #### Art. 35 Exercice du droit à l’allocation <a id="art-35"></a>
 
-1 Le droit de demander les allocations familiales appartient au bénéficiaire au sens de l’article 3 ou à son représentant légal, à son conjoint, à ses parents ou grands-parents ainsi qu’à la personne ou à l’autorité pouvant exiger, conformément à l’article 11, que les allocations familiales lui soient versées. 2 La demande doit être faite par écrit, sur une formule officielle, auprès de la caisse compétente pour le bénéficiaire, soit :
+1 Le droit de demander les allocations familiales appartient au bénéficiaire au sens de l’article 3 ou à son représentant légal, à son conjoint ou à son partenaire enregistré, à ses parents ou grands-parents ainsi qu’à la personne ou à l’autorité pouvant exiger, conformément à l’article 11, que les allocations familiales lui soient versées.(12) 2 La demande doit être faite par écrit, sur une formule officielle, auprès de la caisse compétente pour le bénéficiaire, soit :
 
 - a) s’il est salarié, la caisse à laquelle est affilié son employeur;
 - b) s’il est de condition indépendante ou salarié d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants, la caisse à laquelle il est affilié;
@@ -386,3 +386,4 @@ n.t. : 8/3, 16/3, 17/3, 21, 26-27, 30/1, 31; a. : 19, 23/4, 24/4, 28-29, 30/2, 3
 | 9. n. : 38A-38D; n.t. : 30/1, 38, 45/1, 45/4 | 24.06.2004 | 01.10.2004 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (31) | 14.11.2006 | 14.11.2006 |
 | 11. n.t. : 43 | 17.11.2006 | 27.01.2007 |
+| 12. n.t. : 35/1 | 24.01.2008 | 01.07.2008 |
