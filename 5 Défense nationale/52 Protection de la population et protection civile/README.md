@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -21,3 +21,4 @@
 | [520.3](520.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9.md) | Loi fédérale du 6 octobre 1966 sur la protection des biens culturels en cas de conflit armé |  | 1968-10-01 | 2008-01-01 ([RO 2007 5779](https://fedlex.data.admin.ch/eli/oc/2007/787)) |
 | [520.31](520.31%20Ordonnance%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 17 octobre 1984 sur la protection des biens culturels en cas de conflit armé (Ordonnance sur la protection des biens culturels, OPBC) | OPBC | 1985-01-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [523.51](523.51%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20protection%20de%20la%20population%20concernant%20la%20formation%E2%80%A6.md) | Ordonnance de l'Office fédéral de la protection de la population du 12 décembre 2002 concernant la formation du personnel enseignant |  | 2003-01-01 | 2004-01-01 ([RO 2003 5187](https://fedlex.data.admin.ch/eli/oc/2003/763)) |
+| [528.11](528.11%20Ordonnance%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20pour%20la%20protection%20ABC%20%28OComABC%29.md) | Ordonnance du 18 juin 2008 sur la Commission fédérale pour la protection ABC (OComABC) | OComABC | 2008-07-15 | 2008-07-15 ([RO 2008 3153](https://fedlex.data.admin.ch/eli/oc/2008/417)) |
