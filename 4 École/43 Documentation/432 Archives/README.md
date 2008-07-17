@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -15,4 +15,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [432.51](432.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27octroi%20d%27aides%20financi%C3%A8res%20au%20Mus%C3%A9e%20suisse%20des%20transports.md) | Loi fédérale du 20 mars 2008 sur l'octroi d'aides financières au Musée suisse des transports |  | 2008-07-18 | 2008-07-18 ([RO 2008 3517](https://fedlex.data.admin.ch/eli/oc/2008/454)) |
 | [432.61](432.61%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27octroi%20d%27aides%20financi%C3%A8res%20%C3%A0%20l%27association%20Memoriav.md) | Loi fédérale du 16 décembre 2005 sur l'octroi d'aides financières à l'association Memoriav |  | 2006-05-01 | 2006-05-01 ([RO 2006 1255](https://fedlex.data.admin.ch/eli/oc/2006/219)) |
