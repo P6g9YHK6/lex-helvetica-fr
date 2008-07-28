@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat de Genève"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2008-05-15"
+version_date: "2008-07-29"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -54,9 +54,9 @@ Toute dépense ou toute contribution publique doit avoir sa justification dans u
 
 1 Les dépenses doivent être nécessaires et supportables. 2 Toute autorité qui élabore un projet de loi doit en apprécier l’incidence et la portée financières selon un ordre de priorité.
 
-#### Art. 7 Equilibre budgétaire <a id="art-7"></a>
+#### Art. 7(17) Equilibre budgétaire <a id="art-7"></a>
 
-1 Le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève doit être équilibré. (14) 2 Toutefois, le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine administratif et de la variation nette des provisions.(14) 3 Lorsque le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève prévoit un excédent de charges dans les limites prévues à l'alinéa 2, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum. Le plan financier doit prévoir un excédent de charges en diminution régulière chaque année.(14) 4 Lorsque le compte de fonctionnement relatif aux opérations courantes de l’Etat de Genève affiche un excédent de charges supérieur à la limite prévue à l’alinéa 2, le prochain budget de fonctionnement en cours d’élaboration (année N+1) doit inclure l’amortissement du découvert du bilan correspondant à la différence entre l’excédent de charges observé lors des comptes de l’exercice N-1 et la limite prévue à l’alinéa 2. Par ailleurs, le Conseil d’Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l’équilibre dans un délai de quatre ans au maximum tel que prévu à l’alinéa 3.(14) 5 Si le compte de fonctionnement relatif aux opérations courantes de l’Etat de Genève n’est pas équilibré au bout d'une période maximale de quatre ans, des modifications de rang législatif sont soumises au vote du Conseil général. Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.(14)
+1 Le budget de fonctionnement de l'Etat de Genève doit être équilibré. 2 Toutefois, le budget de fonctionnement de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine administratif et de la variation nette des provisions. 3 Lorsque le budget de fonctionnement de l'Etat de Genève prévoit un excédent de charges, dans la limite prévue à l'alinéa 2, le Conseil d'Etat doit soumettre au Grand Conseil les mesures assurant le retour à l'équilibre pour l'exercice suivant. 4 Si le compte de fonctionnement de l'Etat de Genève n'est pas équilibré deux années consécutives, des modifications de rang législatif sont soumises au vote du Conseil général. Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée. 5 Le Grand Conseil, sur proposition du Conseil d'Etat, peut, à la majorité absolue des membres le composant, déroger à la mise en œuvre du mécanisme, prévu à l'alinéa 4, s'il apparaît très probable que l'exercice qui suit les deux exercices déficitaires présentera un compte de fonctionnement équilibré.
 
 #### Art. 8 Non-affectation des impôts <a id="art-8"></a>
 
@@ -106,13 +106,13 @@ Un crédit budgétaire non engagé est périmé à la fin de l’exercice sous r
 
 1 Les comptes sont tenus selon la méthode de la comptabilité d'engagement. (13) 2 Les dépenses sont comptabilisées au moment où elles sont engagées et les recettes lorsqu’elles sont exigibles. (13) Délimitation des exercices 3 L’usage des comptes transitoires doit assurer une délimitation correcte des exercices comptables. (13)
 
-## Titre III La planification financière et le budget
+## Titre III Le plan financier quadriennal et le budget(18)
 
-### Chapitre I Les modalités de la planification financière
+### Chapitre I Les modalités du plan financier quadriennal(18)
 
 #### Art. 24 Définition <a id="art-24"></a>
 
-1 La planification financière pluriannuelle comprend une estimation des besoins financiers, établis selon un ordre de priorités et une évaluation des moyens financiers y relatifs. 2 Actualisée tous les deux ans, la planification financière sert de cadre à l’élaboration des projets de budgets annuels. 3 Son établissement suit les mêmes règles que celles de l’élaboration du budget.
+1 Le plan financier quadriennal comprend une estimation des besoins financiers, établis selon un ordre de priorités et une évaluation des moyens financiers y relatifs. (18) 2 Actualisé chaque année, le plan financier quadriennal sert de cadre à l'élaboration des projets de budgets annuels. (18) 3 Son établissement suit les mêmes règles que celles de l’élaboration du budget.
 
 ### Chapitre II Les principes et les modalités d’établissement du budget
 
@@ -304,12 +304,12 @@ Le Conseil d’Etat soumet à l’examen du Grand Conseil, par un projet de loi,
 
 1 Les comptes comprennent au minimum :
 
-- a) un bilan ;
-- b) un compte de fonctionnement ;
-- c) un compte d'investissement ;
-- d) un tableau de financement
-- e) un tableau de variation des capitaux propres ;
-- f) un tableau de flux de trésorerie ;
+- a) un bilan;
+- b) un compte de fonctionnement;
+- c) un compte d'investissement;
+- d) un tableau de financement;
+- e) un tableau de variation des capitaux propres;
+- f) un tableau de flux de trésorerie;
 - g) les notes annexes.
 
 2 Les annexes aux comptes de l'Etat de Genève comprennent :
@@ -329,9 +329,9 @@ Lors du bouclement des comptes, il convient de présenter les soldes suivants :
 - a) compte de fonctionnement : excédent de revenus ou de charges;
 - b) compte d’investissement : 1° accroissement ou diminution de l’investissement net, 2° besoin ou excédent de financement, 3° variation de la fortune nette ou du découvert.
 
-#### Art. 60(16) Délai <a id="art-60"></a>
+#### Art. 60(18) Délai <a id="art-60"></a>
 
-Les comptes révisés, accompagnés du rapport de gestion sont transmis par le Conseil d'Etat au Grand Conseil au plus tard le 31 mars de l’année suivante.
+1 Les comptes, accompagnés du rapport de gestion, sont présentés par les départements au Conseil d'Etat au plus tard à la fin du mois de février de l'année suivante. 2 Le Conseil d'Etat transmet ces documents au Grand Conseil au plus tard le 31 mars.
 
 ### Chapitre II Le bilan
 
@@ -437,25 +437,35 @@ Modifications :
 |---|---|---|
 | 2. a. : 72 | 19.01.1995 | 18.03.1995 |
 | 3. n. : 52/6-7, 55/4, 55A; | 18.09.1997 | 15.11.1997 |
-| n.t. : 51/1a, 51/4, 52/5 |  |  |
+
+n.t. : 51/1a, 51/4, 52/5
+
 | 4. n. : 1/3-5, 1A, 25/4, 32/3, 36/4, 58/2h, 72; | 17.12.1998 | 27.02.1999 |
-| n.t. : 1/2, 32/1-2, titre VI |  |  |
+|---|---|---|
+
+n.t. : 1/2, 32/1-2, titre VI
+
 | 5. n.t. : 38-39 | 26.03.1999 | 22.05.1999 |
+|---|---|---|
 | 6. n. : 55/5 | 20.05.1999 | 10.07.1999 |
 | 7. n.t. : 49/6 | 17.12.1999 | 12.02.2000 |
 | 8. n. : 67A | 17.11.2000 | 01.03.2001 |
 | 9. n. : 65/2 | 15.12.2000 | 22.12.2001 |
 | 10. n. : 70/3 | 23.03.2001 | 19.05.2001 |
 | 11. n.t. : 66/1 | 29.06.2001 | 18.08.2001 |
-| 12. n. : 71/e | 21.09.2001 20.05.2005 | 17.11.2001 04.08.2005 |
-| 13. n. : (d. : 23/1-2 23/2-3) 23/1; |  |  |
-| n.t. : 1, 1A, 11, 32/1-2, 43/1, 58, 66/1, 67A, 72; |  |  |
-| a. : 15-19, 33 |  |  |
+| 12. n. : 71/e | 21.09.2001 | 17.11.2001 |
+| 13. n. : (d. : 23/1-2 >> 23/2-3) 23/1; | 20.05.2005 | 04.08.2005 |
+
+n.t. : 1, 1A, 11, 32/1-2, 43/1, 58, 66/1, 67A, 72; a. : 15-19, 33
+
 | 14. n.t. : 7/1-4; | 16.09.2005 | 22.11.2005 |
-| n.t. : 7/5 |  | 07.09.2006 |
-| 15. n. : 35/3; n.t. : 35/2, 36, 37, 39, 40, 41, 42 | 15.12.2005 14.03.2008 | 01.01.2006 15.05.2008 |
-| 16. n. : (d. : 49/7 49/8) 49/7, 63/4; |  |  |
-| n.t. : 27/1, 49/6, 51, 60, 62/1, 63/1, |  |  |
-| 67A (note); |  |  |
-| a. : 25/3, 57, 62/4, 64/2, 64/3, 64/5 |  |  |
-| (d. : 64/4, 64/6 64/2-3), 66, 67 |  |  |
+|---|---|---|
+| n.t. : 7/5 | 07.09.2006 |
+| 15. n. : 35/3; n.t. : 35/2, 36, 37, 39, 40, 41, 42 | 15.12.2005 | 01.01.2006 |
+| 16. n. : (d. : 49/7 >> 49/8) 49/7, 63/4; | 14.03.2008 | 15.05.2008 |
+
+n.t. : 27/1, 49/6, 51, 60, 62/1, 63/1, 67A (note); a. : 25/3, 57, 62/4, 64/2, 64/3, 64/5 (d. : 64/4, 64/6 >> 64/2-3), 66, 67
+
+| 17. n.t. : 7 | 29.04.2008 | 01.07.2008 |
+|---|---|---|
+| 18. n.t. : titre III, chap. I du titre III, 24/1, 24/2, 60 | 23.05.2008 | 29.07.2008 |
