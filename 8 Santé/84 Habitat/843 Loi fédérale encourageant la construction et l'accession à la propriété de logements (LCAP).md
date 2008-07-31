@@ -3,8 +3,8 @@ sr: "843"
 title: "Loi fédérale du 4 octobre 1974 encourageant la construction et l'accession à la propriété de logements (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/fr"
+version_date: "2008-08-01"
 type: "Loi fédérale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCAP)[^preface-1]
 
-du 4 octobre 1974 (Etat le 13 juin 2006)
+du 4 octobre 1974 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -474,15 +474,9 @@ L’encouragement n’est accordé que si les maîtres d’ouvrage et les organi
 
 <sup>3</sup> Il coordonne les mesures d’exécution fédérales et cantonales.
 
-### Art. 55 Commission fédérale du logement Tâches <a id="art-55"></a>
+### Art. 55[^art_55-1] <a id="art-55"></a>
 
-<sup>1</sup> La Commission fédérale du logement est l’organe consultatif de la Confédération dans ce domaine.
-
-<sup>2</sup> La commission surveille les effets de la présente loi, observe l’évolution du marché du logement et soumet au Conseil fédéral et aux départements compétents des propositions relatives aux modifications de la loi et aux mesures d’exécution.
-
-<sup>3</sup> La commission se compose de quinze à vingt et un membres désignés par le Conseil fédéral et représentant les cantons ainsi que l’économie, la science, les locataires et les bailleurs.
-
-<sup>4</sup> Le secrétariat de la commission est assuré par l’office fédéral.
+[^art_55-1]: Abrogé par le ch. II 47 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 ### Art. 56 Compétence et procédure pour les demandes de crédit <a id="art-56"></a>
 
@@ -571,15 +565,14 @@ Les mentions au registre foncier que prévoit la présente loi sont exemptes de 
 
 <sup>3</sup> Jusqu’à l’entrée en vigueur de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^art_65dispositions-2], la Confédération accorde en vertu de la présente loi des contributions aux frais de l’aménagement du territoire sur le plan national ainsi qu’à ceux des planifications régionales et locales dans la mesure où elles favorisent une urbanisation judicieuse à longue échéance.
 
-<sup>4</sup> Une aide fédérale pourra être assurée en vertu de la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements aussi longtemps que les cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet effet, un montant supplémentaire de 50 millions de francs sera mis à disposition pour des contributions selon les art. 7, al. 1, 2 et 3[^art_65dispositions-3], et 9, al. 3, de ladite loi.
+<sup>4</sup> Une aide fédérale pourra être assurée en vertu de la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements aussi longtemps que les cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet effet, un montant supplémentaire de 50 millions de francs sera mis à disposition pour des contributions selon les art. 7, al. 1, 2 et 3, et 9, al. 3, de ladite loi.
 
-<sup>5</sup> A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement[^art_65dispositions-4], l’aide fédérale ne sera plus accordée que conformément au nouveau droit.[^art_65dispositions-5]
+<sup>5</sup> A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement[^art_65dispositions-3], l’aide fédérale ne sera plus accordée que conformément au nouveau droit.[^art_65dispositions-4]
 
 [^art_65dispositions-1]: [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415, 1992 288 annexe ch. 40. RO 2003 3083 art. 58 ch. 1]. Voir actuellement la loi du 21 mars 2003 sur le logement (RS 842).
 [^art_65dispositions-2]: RS 700
-[^art_65dispositions-3]: L’al. 3 est abrogé.
-[^art_65dispositions-4]: RS 842
-[^art_65dispositions-5]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
+[^art_65dispositions-3]: RS 842
+[^art_65dispositions-4]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 
 ### Art. 66 Coopération des cantons <a id="art-66"></a>
 
