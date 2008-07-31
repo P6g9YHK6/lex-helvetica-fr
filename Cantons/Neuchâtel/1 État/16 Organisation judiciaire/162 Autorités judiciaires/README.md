@@ -16,4 +16,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [162.7](162.7%20Loi%20instituant%20un%20Conseil%20de%20la%20magistrature%20%28LCM%29.md) | Loi instituant un Conseil de la magistrature | LCM | 2008-01-01 | 2008-01-01 |
+| [162.7](162.7%20Loi%20instituant%20un%20Conseil%20de%20la%20magistrature%20%28LCM%29.md) | Loi instituant un Conseil de la magistrature | LCM | 2008-01-01 | 2008-08-01 |
