@@ -3,8 +3,8 @@ sr: "120"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/fr"
-version_date: "2008-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080801/fr"
+version_date: "2008-08-01"
 type: "Loi fédérale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-du 21 mars 1997 (Etat le 1er janvier 2008)
+du 21 mars 1997 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -70,7 +70,7 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 <sup>1</sup> Chaque canton est responsable au premier chef de la sûreté intérieure sur son territoire.
 
-<sup>2</sup> Dans la mesure où aux termes de la Constitution fédérale[^art_4principe-1] et de la loi, la Confédération est responsable de la sûreté intérieure, les cantons l’assistent sur les plans de l’administration et de l’exécution.
+<sup>2</sup> Dans la mesure où aux termes de la Constitution[^art_4principe-1] et de la loi, la Confédération est responsable de la sûreté intérieure, les cantons l’assistent sur les plans de l’administration et de l’exécution.
 
 [^art_4principe-1]: RS 101
 
@@ -86,7 +86,7 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 <sup>3</sup> L’office fédéral accomplit les tâches fédérales définies par la présente loi, dans la mesure où elles ne sont pas attribuées à un autre organe.
 
-[^art_5tâches_exécutées_par_la_confédérati-1]: Nouvelle teneur selon le ch. II 1 de l'annexe à la loi du 22 juin 2007 sur l'Etat hôte, en vigueur depuis le 1er janv. 2008 (RS 192.12).
+[^art_5tâches_exécutées_par_la_confédérati-1]: Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis le 1er janv. 2008 (RS 192.12).
 [^art_5tâches_exécutées_par_la_confédérati-2]: RS 192.12
 [^art_5tâches_exécutées_par_la_confédérati-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
 
@@ -309,13 +309,15 @@ Les cantons communiquent spontanément des renseignements à l’office fédéra
 
 <sup>2</sup> Le service spécialisé informe la personne contrôlée du résultat des investigations et de l’appréciation du risque pour la sécurité. La personne contrôlée peut, dans les dix jours, prendre connaissance du dossier de contrôle et demander la rectification des données erronées; s’agissant de documents de la Confédération, elle peut en outre exiger la suppression de données obsolètes ou l’apposition d’une remarque de contestation. L’art. 9 LPD[^art_2-1] est applicable à la restriction de la communication de renseignements.
 
-<sup>3</sup> Lorsque la déclaration de sécurité n’est pas délivrée ou qu’elle est assortie de réserves, la personne concernée peut se pourvoir auprès d’une autorité de recours indépendante de l’administration.
+<sup>3</sup> Lorsque la déclaration de sécurité n’est pas délivrée ou qu’elle est assortie de réserves, la personne concernée peut se pourvoir auprès du Tribunal administratif fédéral.[^art_2-2]
 
 <sup>4</sup> Le service spécialisé soumet par écrit son appréciation du risque pour la sécurité à l’autorité qui nomme ou attribue la fonction ou le mandat. L’autorité compétente à cet effet n’est pas liée par l’appréciation du service spécialisé. Le Conseil fédéral fixe les compétences pour les contrôles de sécurité effectués selon l’art. 19, al. 1, let. d.
 
-<sup>5</sup> Le Conseil fédéral fixe les modalités du contrôle de sécurité, notamment les droits de consultation des personnes concernées et de l’autorité de nomination ainsi que la conservation, l’utilisation ultérieure et l’élimination des données. Il nomme l’autorité de recours et arrête la procédure.
+<sup>5</sup> Le Conseil fédéral fixe les modalités du contrôle de sécurité, notamment les droits de consultation des personnes concernées et de l’autorité de nomination ainsi que la conservation, l’utilisation ultérieure et l’élimination des données. …[^art_2-3]
 
 [^art_2-1]: RS 235.1
+[^art_2-2]: Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+[^art_2-3]: Phrase abrogée par le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 ## Section 5 Tâches relatives à la protection des personnes et des bâtiments
 
@@ -379,7 +381,7 @@ Les cantons prennent sur leur territoire, après concertation avec l’office f�
 
 <sup>10</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_24ainformations-1]. L’office fédéral informe la personne visée de l’enregistrement et de l’effacement des données la concernant dans le système d’information.
 
-[^art_24ainformations-1]: RS 235.1; FF 2006 3421
+[^art_24ainformations-1]: RS 235.1
 
 ### Art. 24*b*[^art_24binterdiction-1] Interdiction de périmètre <a id="art-24b"></a>
 
@@ -455,7 +457,7 @@ Le recours contre une décision portant sur les mesures visées aux art. 24*b* �
 
 <sup>1</sup> Les cantons désignent l’autorité compétente pour ordonner les mesures visées aux art. 24*b*, 24*d* et 24*e*.
 
-<sup>2</sup> Toute décision portant sur des mesures prises en vertu de la présente section doit mentionner la teneur de l’art. 292 du code pénal[^art_2-2].
+<sup>2</sup> Toute décision portant sur des mesures prises en vertu de la présente section doit mentionner la teneur de l’art. 292 du code pénal[^art_2-4].
 
 <sup>3</sup> Les cantons informent l’office fédéral:
 
@@ -463,15 +465,15 @@ Le recours contre une décision portant sur les mesures visées aux art. 24*b* �
 - b. des infractions aux mesures prévues aux art. 24*b*, 24*d* et 24*e* et des décisions pénales en résultant;
 - c. des périmètres qu’ils ont délimités.
 
-[^art_2-2]: RS 311.0
+[^art_2-4]: RS 311.0
 
 ## Section 6 Dispositions relatives à l’organisation
 
 ### Art. 25 Contrôle parlementaire <a id="art-25"></a>
 
-Le contrôle parlementaire est assuré par la Délégation des commissions de gestion conformément à la loi du 23 mars 1962 sur les rapports entre les conseils[^art_2-3].
+Le contrôle parlementaire est assuré par la Délégation des commissions de gestion conformément à la loi du 23 mars 1962 sur les rapports entre les conseils[^art_2-5].
 
-[^art_2-3]: RS 171.11. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
+[^art_2-5]: [RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642, 1992 2344, 2000 273. RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 
 ### Art. 26 Contrôle administratif <a id="art-26"></a>
 
