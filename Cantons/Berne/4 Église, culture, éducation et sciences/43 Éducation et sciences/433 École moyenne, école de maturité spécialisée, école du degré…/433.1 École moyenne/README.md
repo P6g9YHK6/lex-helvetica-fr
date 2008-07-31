@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [433.11](433.11%20Loi%20sur%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28LEMa%29.md) | Loi sur les écoles de maturité | LEMa | 2002-04-01 | 2007-08-01 |
-| [433.111](433.111%20Ordonnance%20sur%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28OEMa%29.md) | Ordonnance sur les écoles de maturité | OEMa | 2005-08-01 | 2007-08-01 |
-| [433.111.1](433.111.1%20Ordonnance%20de%20Direction%20concernant%20l%27acc%C3%A8s%20%C3%A0%20la%20formation%20gymnasiale%20et%20l%27enseignement%20dans%E2%80%A6%20%28ODEMa%29.md) | Ordonnance de Direction concernant l'accès à la formation gymnasiale et l'enseignement dans les écoles de maturité | ODEMa | 2006-08-01 | 2007-08-01 |
+| [433.12](433.12%20Loi%20sur%20les%20%C3%A9coles%20moyennes%20%28LEM%29.md) | Loi sur les écoles moyennes | LEM | 2008-08-01 | 2008-08-01 |
+| [433.121](433.121%20Ordonnance%20sur%20les%20%C3%A9coles%20moyennes%20%28OEM%29.md) | Ordonnance sur les écoles moyennes | OEM | 2008-08-01 | 2008-08-01 |
+| [433.121.1](433.121.1%20Ordonnance%20de%20Direction%20sur%20les%20%C3%A9coles%20moyennes%20%28ODEM%29.md) | Ordonnance de Direction sur les écoles moyennes | ODEM | 2008-08-01 | 2008-08-01 |
