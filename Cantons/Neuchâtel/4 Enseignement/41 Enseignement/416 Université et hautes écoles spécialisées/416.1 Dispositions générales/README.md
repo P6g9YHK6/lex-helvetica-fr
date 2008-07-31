@@ -2,18 +2,20 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2006-05-31 |
-| [416.101](416.101%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Universit%C3%A9%20%28RGU%29.md) | Règlement général de l'Université | RGU | 2005-10-01 | 2006-05-24 |
+| [416.101](416.101%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Universit%C3%A9%20%28RGU%29.md) | Règlement général de l'Université | RGU | 2005-10-01 | 2008-08-01 |
 | [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%2C%20extraordinaires%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires, extraordinaires, professeur-e-s assistant-e-s, directeurs de recherche et directrices de recherche |  | 2005-07-01 | 2007-05-07 |
+| [416.101.00](416.101.00%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20confirmation%20de%20l%27engagement%20des%20professeurs%20ordinaires%E2%80%A6.md) | Règlement concernant la procédure de confirmation de l'engagement des professeurs ordinaires, extraordinaires et des directeurs de recherche |  | 2008-08-01 | 2008-08-01 |
 | [416.101.01](416.101.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27organisation%20de%20l%27Universit%C3%A9%20%28RGOU%29.md) | Règlement général d'organisation de l'Université | RGOU | 2005-10-01 | 2005-10-01 |
 | [416.101.010](416.101.010%20R%C3%A8glement%20sur%20les%20pouvoirs%20de%20repr%C3%A9sentation%20et%20de%20signature%E2%80%A6%20%28r%C3%A8glement%20sur%20les%20signatures%29.md) | Règlement sur les pouvoirs de représentation et de signature de l'Université de Neuchâtel | règlement sur les signatures | 2006-09-11 | 2006-09-11 |
 | [416.101.1](416.101.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20montant%20de%20la%20finance%20d%27inscription%20per%C3%A7ue%20par%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel |  | 2004-02-18 | 2006-05-24 |
+| [416.101.2](416.101.2%20R%C3%A8glement%20d%27admission%20%C3%A0%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel%20%28RAUN%29.md) | Règlement d'admission à l'Université de Neuchâtel | RAUN | 2008-08-01 | 2008-08-01 |
 | [416.101.5](416.101.5%20R%C3%A8glement%20concernant%20l%27admission%20des%20personnes%20non%20titulaires%20d%27une%20maturit%C3%A9%20gymnasiale.md) | Règlement concernant l'admission des personnes non titulaires d'une maturité gymnasiale |  | 2001-01-01 | 2006-05-24 |
 | [416.101.6](416.101.6%20D%C3%A9cret%20concernant%20l%27admission%20des%20candidats%20et%20candidates%20%C3%A0%20des%20formations%20professionnalisantes%E2%80%A6.md) | Décret concernant l'admission des candidats et candidates à des formations professionnalisantes à l'Université de Neuchâtel |  | 2008-05-27 | 2008-05-27 |
 | [416.103](416.103%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9mun%C3%A9ration%20des%20charg%C3%A9s%20de%20cours%20et%20des%20charg%C3%A9s%20d%27enseignement%20de%20l%27Universit%C3%A9.md) | Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université |  | 1995-08-30 | 2006-05-24 |
