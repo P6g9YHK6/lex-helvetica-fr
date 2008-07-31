@@ -3,8 +3,8 @@ sr: "711"
 title: "Loi fédérale du 20 juin 1930 sur l'expropriation (LEx)"
 short: "LEx"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20080801/fr"
+version_date: "2008-08-01"
 type: "Loi fédérale"
 adopted: "1930-06-20"
 in_force_since: "1932-01-01"
@@ -19,7 +19,7 @@ source_format: "doc"
 
 (LEx[^preface-2])
 
-du 20 juin 1930 (Etat le 13 juin 2006)
+du 20 juin 1930 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -586,7 +586,7 @@ Si la procédure de conciliation n’aboutit pas à la liquidation amiable d’u
 
 <sup>1</sup> Le département compétent en l’espèce statue, le cas échéant après avoir fait compléter le dossier, sur les oppositions et les réclamations fondées sur les art. 7 à 10, qui sont encore litigieuses à l’issue de la procédure de conciliation.
 
-<sup>2</sup> Dans l’expropriation au profit d’ouvrages hydrauliques, il appartient à l’autorité cantonale compétente en vertu de l’art. 46, al. 2, de la loi fédérale du 22 décembre 1916[^art_55-2] sur l’utilisation des forces hydrauliques, ou au département fédéral compétent en l’espèce de statuer.
+<sup>2</sup> Dans l’expropriation au profit d’ouvrages hydrauliques, il appartient à l’autorité cantonale compétente en vertu de l’art. 46, al. 2, de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques[^art_55-2], ou au département fédéral compétent en l’espèce de statuer.
 
 [^art_55-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
 [^art_55-2]: RS 721.80
@@ -998,11 +998,11 @@ Il ne peut être réclamé des droits de mutation pour le transfert de la propri
 
 <sup>2</sup> Les gouvernements cantonaux sont autorisés, moyennant avis donné au Conseil fédéral, à confier la répartition à d’autres offices pour la totalité ou une partie de leur territoire.
 
-<sup>3</sup> Les décisions des offices de répartition sont susceptibles de recours auprès de l’autorité de surveillance désignée par le canton et, en dernière instance, de recours de droit administratif.[^art_95-1]
+<sup>3</sup> Les décisions des offices de répartition peuvent faire l’objet d’un recours devant l’autorité de surveillance désignée par le canton et, en dernière instance, d’un recours devant le Tribunal fédéral.[^art_95-1]
 
 <sup>4</sup> Les cantons répondent vis-à-vis des lésés, en conformité de l’art. 955 du code civil suisse[^art_95-2], du dommage résultant de la violation des prescriptions légales.
 
-[^art_95-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_95-1]: Nouvelle teneur selon le ch. II 28 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 [^art_95-2]: RS 210
 
 ##### b. Sommation de produire
@@ -1257,7 +1257,7 @@ Sont abrogés à partir de l’entrée en vigueur de la présente loi:
 
 #### Art. 121 <a id="art-121"></a>
 
-Dès l’entrée en vigueur de la présente loi, la loi fédérale du 24 juin 1902[^art_121-1] concernant les installations électriques à faible et à fort courant est modifiée comme il suit:
+Dès l’entrée en vigueur de la présente loi, la loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant[^art_121-1] est modifiée comme il suit:
 
 - a. l’art. 43 est ainsi complété:[^art_121-2]
 - 2 ...
