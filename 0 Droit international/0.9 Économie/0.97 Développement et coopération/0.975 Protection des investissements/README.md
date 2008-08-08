@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 88](https://img.shields.io/badge/Actes-88-A3261F)
+![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.975.2](0.975.2%20Convention%20pour%20le%20R%C3%A8glement%20des%20Diff%C3%A9rends%20relatifs%20aux%20Investissements%20entre%20%C3%89tats%E2%80%A6%20%281965%29.md) | Convention du 18 mars 1965 pour le Règlement des Différends relatifs aux Investissements entre États et Ressortissants d'autres États |  | 1968-06-14 | 2007-05-18 ([RO 2008 43](https://fedlex.data.admin.ch/eli/oc/2008/19)) |
 | [0.975.212.3](0.975.212.3%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281992%29.md) | Accord du 22 septembre 1992 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie concernant la promotion et la protection réciproque des investissements |  | 1993-04-30 | 1993-04-30 ([RO 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.212.7](0.975.212.7%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Alg%C3%A9rienne%20D%C3%A9mocratique%20et%20Populaire%20concernant%E2%80%A6%20%282004%29.md) | Accord du 30 novembre 2004 entre le Conseil fédéral suisse et le Gouvernement de la République Algérienne Démocratique et Populaire concernant la promotion et la protection réciproque des investissements |  | 2005-08-15 | 2005-08-15 ([RO 2006 1911](https://fedlex.data.admin.ch/eli/oc/2006/298)) |
+| [0.975.214.9](0.975.214.9%20Accord%20avec%20le%20Royaume%20d%27Arabie%20saoudite%20concernant%20l%27encouragement%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%282006%29.md) | Accord du 1<sup>er</sup> avril 2006 entre la Confédération suisse et le Royaume d'Arabie saoudite concernant l'encouragement et la protection réciproque des investissements |  | 2008-08-09 | 2008-08-09 ([RO 2008 3709](https://fedlex.data.admin.ch/eli/oc/2008/492)) |
 | [0.975.215.4](0.975.215.4%20Accord%20avec%20la%20R%C3%A9publique%20Argentine%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281991%29.md) | Accord du 12 avril 1991 entre la Confédération suisse et la République Argentine concernant la promotion et la protection réciproque des investissements |  | 1992-11-06 | 1992-11-06 ([RO 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.215.6](0.975.215.6%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%281998%29.md) | Accord du 19 novembre 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Arménie concernant la promotion et la protection réciproque des investissements |  | 2002-11-04 | 2002-11-04 ([RO 2003 2453](https://fedlex.data.admin.ch/eli/oc/2003/359)) |
 | [0.975.216.4](0.975.216.4%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Azerba%C3%AFdjan%20concernant%20la%20promotion%E2%80%A6%20%282006%29.md) | Accord du 23 février 2006 entre le Conseil fédéral suisse et le Gouvernement de la République d'Azerbaïdjan concernant la promotion et la protection réciproque des investissements |  | 2007-06-25 | 2007-06-25 ([RO 2007 4371](https://fedlex.data.admin.ch/eli/oc/2007/590)) |
