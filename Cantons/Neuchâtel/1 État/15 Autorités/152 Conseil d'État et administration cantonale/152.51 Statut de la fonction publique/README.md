@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2008-04-15 |
+| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2008-08-13 |
 | [152.510.0](152.510.0%20Loi%20d%27encouragement%20temporaire%20%C3%A0%20la%20retraite%20anticip%C3%A9e%20pour%20le%20personnel%20soumis%20au%20statut%E2%80%A6.md) | Loi d'encouragement temporaire à la retraite anticipée pour le personnel soumis au statut de la fonction publique |  | 2007-01-01 | 2007-01-01 |
 | [152.510.01](152.510.01%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2002-01-01 | 2006-06-24 |
 | [152.510.02](152.510.02%20D%C3%A9cret%20relatif%20%C3%A0%20la%20prolongation%20du%20plafonnement%20de%20l%27indexation%20des%20salaires%20de%20la%20fonction%E2%80%A6.md) | Décret relatif à la prolongation du plafonnement de l'indexation des salaires de la fonction publique pour les années 2000 et 2001 |  | 2000-01-01 | 2000-01-01 |
