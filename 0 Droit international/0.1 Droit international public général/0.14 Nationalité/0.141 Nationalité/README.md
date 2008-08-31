@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [0.141.133.6](0.141.133.6%20Convention%20avec%20les%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20relative%20aux%20obligations%20militaires%20de%20certains%E2%80%A6%20%281937%29.md) | Convention du 11 novembre 1937 entre la Suisse et les États-Unis d'Amérique relative aux obligations militaires de certains doubles nationaux |  | 1938-12-07 | 1938-12-07 ([RO 54 878](https://fedlex.data.admin.ch/eli/oc/54/854_878_896)) |
 | [0.141.134.921](0.141.134.921%20Echange%20de%20notes%20avec%20la%20France%20portant%20sur%20l%27interpr%C3%A9tation%20commune%20de%20la%20Convention%20de%201995%E2%80%A6%20%281999%29.md) | Echange de notes des 28/29 décembre 1999 entre la Suisse et la France portant sur l'interprétation commune de la Convention de 1995 relative au service militaire des double-nationaux |  | 2002-01-29 | 2002-01-29 ([RO 2002 4076](https://fedlex.data.admin.ch/eli/oc/2002/654)) |
 | [0.141.145.4](0.141.145.4%20%C3%89change%20de%20notes%20avec%20l%27Italie%20facilitant%20l%27acc%C3%A8s%20%C3%A0%20la%20double%20nationalit%C3%A9%20%281998%29.md) | Échange de notes des 24 avril/1<sup>er</sup> mai 1998 entre la Suisse et l'Italie facilitant l'accès à la double nationalité |  | 1998-05-01 | 1998-05-01 ([RO 2000 1804](https://fedlex.data.admin.ch/eli/oc/2000/276)) |
+| [0.141.145.42](0.141.145.42%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20relative%20au%20service%20militaire%E2%80%A6%20%28avec%20formulaires%29.md) | Convention du 26 février 2007 entre la Confédération suisse et la République italienne relative au service militaire des doubles-nationaux (avec formulaires) |  | 2008-09-01 | 2008-09-01 ([RO 2008 3943](https://fedlex.data.admin.ch/eli/oc/2008/532)) |
