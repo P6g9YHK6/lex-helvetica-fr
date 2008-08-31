@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.71.1](211.71.1%20R%C3%A8glement%20sur%20la%20surveillance%20des%20fondations%20%28RSF%29.md) | Règlement sur la surveillance des fondations | RSF | 2004-07-01 | 2004-07-01 |
+| [211.71.1](211.71.1%20R%C3%A8glement%20sur%20la%20surveillance%20des%20fondations%20%28RSF%29.md) | Règlement sur la surveillance des fondations | RSF | 2004-07-01 | 2008-09-01 |
