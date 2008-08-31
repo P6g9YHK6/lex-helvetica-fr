@@ -14,6 +14,6 @@
 | [411.108](411.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27enseignement%20%C3%A0%20temps%20partiel%20dans%20les%20%C3%A9coles%20primaires%20du%20canton%20du%20Valais.md) | Arrêté relatif à l'enseignement à temps partiel dans les écoles primaires du canton du Valais |  | 1985-02-08 | 1985-02-08 |
 | [411.2](411.2%20Loi%20sur%20le%20cycle%20d%27orientation%20%28LCO%29.md) | Loi sur le cycle d'orientation | LCO | 1987-07-24 | 1987-07-24 |
 | [411.200](411.200%20Ordonnance%20concernant%20les%20structures%20suprar%C3%A9gionales%20du%20cycle%20d%27orientation.md) | Ordonnance concernant les structures suprarégionales du cycle d'orientation |  | 2004-09-03 | 2004-09-03 |
-| [411.3](411.3%20Loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28LES%29.md) | Loi sur l'enseignement spécialisé | LES | 2001-06-01 | 2008-01-01 |
+| [411.3](411.3%20Loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28LES%29.md) | Loi sur l'enseignement spécialisé | LES | 2001-06-01 | 2008-09-01 |
 | [411.300](411.300%20Ordonnance%20concernant%20la%20loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28OLES%29.md) | Ordonnance concernant la loi sur l'enseignement spécialisé | OLES | 2001-06-01 | 2001-06-01 |
 | [411.301](411.301%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20des%20pouvoirs%20publics%20aux%20frais%20journaliers%20d%27%C3%A9cole%E2%80%A6.md) | Arrêté fixant le montant de la contribution des pouvoirs publics aux frais journaliers d'école en institution spécialisée |  | 1993-01-01 | 1993-01-01 |
