@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.01](211.01%20LOI%20d%27introduction%20dans%20le%20Canton%20de%20Vaud%20du%20Code%20civil%20suisse%20%28LVCC%29.md) | LOI d'introduction dans le Canton de Vaud du Code civil suisse | LVCC | 2006-01-01 | 2008-01-01 |
+| [211.01](211.01%20LOI%20d%27introduction%20dans%20le%20Canton%20de%20Vaud%20du%20Code%20civil%20suisse%20%28LVCC%29.md) | LOI d'introduction dans le Canton de Vaud du Code civil suisse | LVCC | 2006-01-01 | 2008-09-01 |
