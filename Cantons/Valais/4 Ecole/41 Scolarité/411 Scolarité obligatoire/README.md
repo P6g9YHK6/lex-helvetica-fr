@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [411.300](411.300%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28OLES%29.md) | Règlement d'exécution de la loi sur l'enseignement spécialisé | OLES | 2001-06-01 | 2001-06-01 |
 | [411.301](411.301%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20des%20pouvoirs%20publics%20aux%20frais%20journaliers%20d%27%C3%A9cole%E2%80%A6.md) | Arrêté fixant le montant de la contribution des pouvoirs publics aux frais journaliers d'école en institution spécialisée |  | 1993-01-01 | 1993-01-01 |
 | [411.4](411.4%20Accord%20intercantonal%20sur%20l%27harmonisation%20de%20la%20scolarit%C3%A9%20obligatoire%20%28Concordat%20HarmoS%29.md) | Accord intercantonal sur l'harmonisation de la scolarité obligatoire | Concordat HarmoS | 2008-10-01 | 2008-10-01 |
+| [411.5](411.5%20Loi%20d%27adh%C3%A9sion%20%C3%A0%20la%20Convention%20Scolaire%20Romande.md) | Loi d'adhésion à la Convention Scolaire Romande |  | 2008-10-01 | 2008-10-01 |
