@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [411.3](411.3%20Loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28LES%29.md) | Loi sur l'enseignement spécialisé | LES | 2001-06-01 | 2008-09-01 |
 | [411.300](411.300%20Ordonnance%20concernant%20la%20loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28OLES%29.md) | Ordonnance concernant la loi sur l'enseignement spécialisé | OLES | 2001-06-01 | 2001-06-01 |
 | [411.301](411.301%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20des%20pouvoirs%20publics%20aux%20frais%20journaliers%20d%27%C3%A9cole%E2%80%A6.md) | Arrêté fixant le montant de la contribution des pouvoirs publics aux frais journaliers d'école en institution spécialisée |  | 1993-01-01 | 1993-01-01 |
+| [411.4](411.4%20Accord%20intercantonal%20sur%20l%27harmonisation%20de%20la%20scolarit%C3%A9%20obligatoire%20%5B1%5D%20%28Concordat%20HarmoS%29.md) | Accord intercantonal sur l'harmonisation de la scolarité obligatoire [1] | Concordat HarmoS | 2008-10-01 | 2008-10-01 |
