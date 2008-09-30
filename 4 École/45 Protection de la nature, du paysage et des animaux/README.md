@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -26,3 +26,4 @@
 | [455](455%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LPA%29.md) | Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA) | LPA | 2008-09-01 | 2008-09-01 ([RO 2008 2965](https://fedlex.data.admin.ch/eli/oc/2008/414)) |
 | [455.1](455.1%20Ordonnance%20sur%20la%20protection%20des%20animaux%20%28OPAn%29.md) | Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn) | OPAn | 2008-09-01 | 2008-09-01 ([RO 2008 2979](https://fedlex.data.admin.ch/eli/oc/2008/415)) |
 | [455.109.1](455.109.1%20Ordonnance%20du%20DFE%20sur%20les%20formations%20%C3%A0%20la%20d%C3%A9tention%20d%E2%80%99animaux%20et%20%C3%A0%20la%20mani%C3%A8re%20de%20les%20traiter.md) | Ordonnance du DFE sur les formations à la détention d’animaux et à la manière de les traiter |  | 2008-10-01 | 2008-10-01 ([RO 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
+| [455.110.1](455.110.1%20Ordonnance%20de%20l%E2%80%99OVF%20sur%20la%20d%C3%A9tention%20des%20animaux%20de%20rente%20et%20des%20animaux%20domestiques.md) | Ordonnance de l’OVF sur la détention des animaux de rente et des animaux domestiques |  | 2008-10-01 | 2008-10-01 ([RO 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
