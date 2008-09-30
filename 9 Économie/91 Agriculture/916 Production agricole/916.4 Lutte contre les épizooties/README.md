@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -21,6 +21,5 @@
 | [916.443.10](916.443.10%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20et%20de%20produits%E2%80%A6%20%28OITE%29.md) | Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE) | OITE | 2007-05-01 | 2008-10-01 ([RO 2008 4157](https://fedlex.data.admin.ch/eli/oc/2008/592)) |
 | [916.443.106](916.443.106%20Ordonnance%20du%20DFE%20sur%20le%20contr%C3%B4le%20de%20l%E2%80%99importation%20et%20du%20transit%E2%80%A6%20%28Ordonnance%20sur%20les%20contr%C3%B4les%20OITE%29.md) | Ordonnance du DFE sur le contrôle de l’importation et du transit d’animaux et de produits animaux (Ordonnance sur les contrôles OITE) |  | 2007-07-01 | 2008-08-01 ([RO 2008 3849](https://fedlex.data.admin.ch/eli/oc/2008/523)) |
 | [916.443.12](916.443.12%20Ordonnance%20concernant%20l%27importation%20et%20le%20transit%20d%27animaux%20par%20voie%20a%C3%A9rienne%20en%20provenance%E2%80%A6%20%28OITA%29.md) | Ordonnance du 18 avril 2007 concernant l'importation et le transit d'animaux par voie aérienne en provenance de pays tiers (OITA) | OITA | 2007-07-01 | 2008-06-01 ([RO 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
-| [916.443.13](916.443.13%20Ordonnance%20concernant%20l%27importation%20et%20le%20transit%20de%20produits%20animaux%20par%20voie%20a%C3%A9rienne%E2%80%A6%20%28OITPA%29.md) | Ordonnance du 18 avril 2007 concernant l'importation et le transit de produits animaux par voie aérienne en provenance de pays tiers (OITPA) | OITPA | 2007-07-01 | 2008-06-01 ([RO 2008 2275](https://fedlex.data.admin.ch/eli/oc/2008/329)) |
 | [916.443.14](916.443.14%20Ordonnance%20concernant%20l%27importation%20d%27animaux%20de%20compagnie%20%28OIAC%29.md) | Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC) | OIAC | 2007-07-01 | 2008-09-01 ([RO 2008 2985](https://fedlex.data.admin.ch/eli/oc/2008/416)) |
 | [916.472](916.472%20Ordonnance%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20l%E2%80%99Office%20v%C3%A9t%C3%A9rinaire%20f%C3%A9d%C3%A9ral%20%28OEVET%29.md) | Ordonnance concernant les émoluments perçus par l’Office vétérinaire fédéral (OEVET) | OEVET | 1986-01-01 | 2007-07-01 ([RO 2007 2785](https://fedlex.data.admin.ch/eli/oc/2007/365)) |
