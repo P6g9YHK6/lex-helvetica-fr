@@ -19,6 +19,6 @@
 | [M 3 25.03](M%203%2025.03%20R%C3%A8glement%20relatif%20au%20fonds%20cantonal%20des%20%C3%A9pizooties%20%28RFCE%29.md) | Règlement relatif au fonds cantonal des épizooties | RFCE | 2005-01-01 | 2006-02-28 |
 | [M 3 45](M%203%2045%20Loi%20sur%20les%20chiens%20%28LChiens%29.md) | Loi sur les chiens | LChiens | 2003-11-29 | 2007-07-31 |
 | [M 3 45.01](M%203%2045.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20chiens%20%28RChiens%29.md) | Règlement d'application de la loi sur les chiens | RChiens | 2004-12-14 | 2008-01-01 |
-| [M 3 45.05](M%203%2045.05%20R%C3%A8glement%20d%27ex%C3%A9cution%20sur%20l%27interdiction%20des%20chiens%20dangereux%20%28RIChD%29.md) | Règlement d'exécution sur l'interdiction des chiens dangereux | RIChD | 2008-02-25 | 2008-02-25 |
+| [M 3 45.05](M%203%2045.05%20R%C3%A8glement%20d%27ex%C3%A9cution%20sur%20l%27interdiction%20des%20chiens%20dangereux%20%28RIChD%29.md) | Règlement d'exécution sur l'interdiction des chiens dangereux | RIChD | 2008-02-25 | 2008-10-01 |
 | [M 3 50.02](M%203%2050.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28RaLPA%29.md) | Règlement d'application de la loi fédérale sur la protection des animaux | RaLPA | 2002-10-17 | 2008-01-01 |
 | [M 3 50.07](M%203%2050.07%20R%C3%A8glement%20de%20la%20fourri%C3%A8re%20cantonale%20%28RFour%29.md) | Règlement de la fourrière cantonale | RFour | 1991-01-31 | 2008-01-01 |
