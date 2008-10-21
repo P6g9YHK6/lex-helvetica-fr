@@ -15,4 +15,4 @@
 | [142.25](142.25%20Ordonnance%20concernant%20la%20garantie%20exig%C3%A9e%20des%20%C3%A9trangers.md) | Ordonnance concernant la garantie exigée des étrangers |  | 1979-01-01 | 1979-01-01 |
 | [142.31](142.31%20Ordonnance%20fixant%20les%20comp%C3%A9tences%20et%20la%20proc%C3%A9dure%20en%20mati%C3%A8re%20d%27asile.md) | Ordonnance fixant les compétences et la procédure en matière d'asile |  | 1998-04-01 | 1998-04-01 |
 | [142.41](142.41%20Loi%20d%27application%20des%20mesures%20de%20contrainte%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Loi d'application des mesures de contrainte en matière de droit des étrangers |  | 1998-08-01 | 2008-08-01 |
-| [142.411](142.411%20Ordonnance%20concernant%20la%20d%C3%A9tention%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Ordonnance concernant la détention en matière de droit des étrangers |  | 1999-09-01 | 1999-09-01 |
+| [142.411](142.411%20Ordonnance%20concernant%20la%20d%C3%A9tention%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Ordonnance concernant la détention en matière de droit des étrangers |  | 1999-09-01 | 2008-10-22 |
