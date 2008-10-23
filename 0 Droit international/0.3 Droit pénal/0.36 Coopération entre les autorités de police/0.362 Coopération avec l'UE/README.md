@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -26,3 +26,4 @@
 | [0.362.380.010](0.362.380.010%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 562/2006 du Parlement européen et du Conseil du 15 mars 2006 établissant un code communautaire relatif au régime de franchissement des frontières par les personnes (Code frontières Schengen) (Développement de l'acquis Schengen) |  | 2008-10-17 | 2008-10-17 ([RO 2008 5629](https://fedlex.data.admin.ch/eli/oc/2008/779)) |
 | [0.362.380.011](0.362.380.011%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 28 mars 2008 entre la Suisse et l'Union européenne concernant la reprise de la décision 2006/560/JAI du Conseil du 24 juillet 2006 modifiant la décision 2003/170/JAI relative à l'utilisation commune des officiers de liaison détachés par les autorités répressives des États membres (Développement de l'acquis Schengen) |  | 2008-03-28 | 2008-03-28 ([RO 2008 5635](https://fedlex.data.admin.ch/eli/oc/2008/781)) |
 | [0.362.380.012](0.362.380.012%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 21 août 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 856/2008 du Conseil du 24 juillet 2008 modifiant le règlement (CE) n<sup>o</sup> 1683/95 établissant un modèle type de visa en ce qui concerne la numérotation des visas (Développement de l'acquis Schengen) |  | 2008-08-21 | 2008-08-21 ([RO 2008 5637](https://fedlex.data.admin.ch/eli/oc/2008/782)) |
+| [0.362.380.013](0.362.380.013%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 24 octobre 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 296/2008 du Parlement européen et du Conseil du 11 mars 2008 modifiant le code frontières Schengen (Développement de l'acquis Schengen) |  | 2008-10-24 | 2008-10-24 ([RO 2008 5639](https://fedlex.data.admin.ch/eli/oc/2008/783)) |
