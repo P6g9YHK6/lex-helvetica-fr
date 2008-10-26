@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -31,6 +31,7 @@
 | [0.747.354.11](0.747.354.11%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention internationale du 25 août 1924 pour l'unification de certaines règles en matière de connaissement (avec protocole de signature) |  | 1954-11-28 | 2005-10-18 ([RO 2006 821](https://fedlex.data.admin.ch/eli/oc/2006/132)) |
 | [0.747.354.111](0.747.354.111%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%E2%80%A6%20%281968%29.md) | Protocole du 23 février 1968 portant modification de la Convention internationale pour l'unification de certaines règles en matière de connaissement, signée à Bruxelles le 25 août 1924 |  | 1977-06-23 | 2005-10-18 ([RO 2006 823](https://fedlex.data.admin.ch/eli/oc/2006/133)) |
 | [0.747.354.112](0.747.354.112%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%E2%80%A6%20%281979%29.md) | Protocole du 21 décembre 1979 portant modification de la Convention internationale pour l'unification de certaines règles en matière de connaissement du 25 août 1924, telle qu'amendée par le protocole de modification du 23 février 1968 |  | 1988-04-20 | 2006-03-08 ([RO 2006 1883](https://fedlex.data.admin.ch/eli/oc/2006/294)) |
+| [0.747.355.1](0.747.355.1%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20en%20mati%C3%A8re%E2%80%A6%20%28avec%20protocole%29.md) | Convention internationale du 29 avril 1961 pour l'unification de certaines règles en matière de transport de passagers par mer (avec protocole) |  | 1966-04-21 | 2008-10-27 ([RO 1966 1001](https://fedlex.data.admin.ch/eli/oc/1966/975_1001_993)) |
 | [0.747.356.1](0.747.356.1%20Convention%20d%27Ath%C3%A8nes%20de%201974%20relative%20au%20transport%20par%20mer%20de%20passagers%20et%20de%20leurs%20bagages%20%281974%29.md) | Convention d'Athènes de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974 |  | 1988-03-14 | 2007-07-26 ([RO 2007 4409](https://fedlex.data.admin.ch/eli/oc/2007/607)) |
 | [0.747.356.11](0.747.356.11%20Protocole%20de%20la%20Convention%20d%27Ath%C3%A8nes%201974%20relative%20au%20transport%20par%20mer%20de%20passagers%20et%20de%20leurs%E2%80%A6%20%281976%29.md) | Protocole du 19 novembre 1976 de la Convention d'Athènes 1974 relative au transport par mer de passagers et de leurs bagages |  | 1989-04-30 | 2007-07-26 ([RO 2007 4411](https://fedlex.data.admin.ch/eli/oc/2007/608)) |
 | [0.747.363.1](0.747.363.1%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%20en%20mati%C3%A8re%20d%27abordage%20%28avec%20art.%20add.%29.md) | Convention internationale du 23 septembre 1910 pour l'unification de certaines règles en matière d'abordage (avec art. add.) |  | 1954-08-15 | 2005-10-11 ([RO 2005 4999](https://fedlex.data.admin.ch/eli/oc/2005/685)) |
