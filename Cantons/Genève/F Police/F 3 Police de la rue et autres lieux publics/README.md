@@ -2,14 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 3 10.03](F%203%2010.03%20R%C3%A8glement%20concernant%20la%20tranquillit%C3%A9%20publique%20%28RTP%29.md) | Règlement concernant la tranquillité publique | RTP | 2001-10-01 | 2007-12-01 |
-| [F 3 15.04](F%203%2015.04%20R%C3%A8glement%20sur%20la%20propret%C3%A9%2C%20la%20salubrit%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20publiques%20%28RPSS%29.md) | Règlement sur la propreté, la salubrité et la sécurité publiques | RPSS | 2004-12-14 | 2007-05-17 |
+| [F 3 10](F%203%2010%20Loi%20sur%20les%20manifestations%20sur%20le%20domaine%20public%20%28LMDPu%29.md) | Loi sur les manifestations sur le domaine public | LMDPu | 2008-11-01 | 2008-11-01 |
+| [F 3 10.01](F%203%2010.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20manifestations%20sur%20le%20domaine%20public%20%28RMDPu%29.md) | Règlement d'exécution de la loi sur les manifestations sur le domaine public | RMDPu | 2008-11-01 | 2008-11-01 |
+| [F 3 10.03](F%203%2010.03%20R%C3%A8glement%20concernant%20la%20tranquillit%C3%A9%20publique%20%28RTP%29.md) | Règlement concernant la tranquillité publique | RTP | 2001-10-01 | 2008-11-01 |
+| [F 3 15.04](F%203%2015.04%20R%C3%A8glement%20sur%20la%20propret%C3%A9%2C%20la%20salubrit%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20publiques%20%28RPSS%29.md) | Règlement sur la propreté, la salubrité et la sécurité publiques | RPSS | 2004-12-14 | 2008-11-01 |
 | [F 3 18.02](F%203%2018.02%20R%C3%A8glement%20d%27application%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6%20%28R-CMVMS%29.md) | Règlement d'application du concordat instituant des mesures contre la violence lors de manifestations sportives | R-CMVMS | 2007-01-01 | 2008-05-29 |
 | [F 3 20](F%203%2020%20Loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28LPR%29.md) | Loi sur les procédés de réclame | LPR | 2000-10-20 | 2007-10-12 |
 | [F 3 20.01](F%203%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RPR%29.md) | Règlement d'application de la loi sur les procédés de réclame | RPR | 2000-10-20 | 2008-01-31 |
