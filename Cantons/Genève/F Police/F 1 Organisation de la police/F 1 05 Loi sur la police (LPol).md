@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2007-05-31"
+version_date: "2008-11-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -169,9 +169,7 @@ Dans l’exercice de leurs fonctions au sens de l’article 3 les fonctionnaires
 
 Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, elle peut être placée dans les locaux de la police sur ordre d’un officier, pour la durée la plus brève possible. Lorsqu’elle présente un danger, pour elle-même ou pour autrui, elle est examinée sans délai par un médecin.
 
-#### Art. 22(28) Identification lors de manifestations <a id="art-22"></a>
-
-1 La police peut photographier ou filmer les participants à une manifestation se déroulant dans la légalité s’il ressort des circonstances concrètes que certaines de ces personnes envisagent de commettre un crime ou un délit dont la gravité ou la particularité justifient cette mesure. 2 Le matériel photographique ou les films ainsi recueillis seront détruits à l’expiration d’une période de 3 mois après la manifestation si celle-ci n’a donné lieu à aucun désordre, ni à aucune plainte.
+#### Art. 22(47) <a id="art-22"></a>
 
 ### Chapitre V(28) Rétention policière
 
@@ -413,8 +411,7 @@ n.t. : 6/d, 6/f, 8/2, 20/1, 31, 32
 |---|---|---|
 | 6. n. : 30A; n.t. : 9, 20/1, 26/1, 26/4, 28/1 | 25.09.1964 | 06.11.1964 |
 | 7. n.t. : 21 | 24.09.1965 | 06.11.1965 |
-| 08.10.1965 | 01.01.1966 |
-| 8. n. : (d. : 31B-31C | 31C-31D) 31B; |
+| 8. n. : (d. : 31B-31C >> 31C-31D) 31B; | 08.10.1965 | 01.01.1966 |
 
 n.t. : 31
 
@@ -445,8 +442,7 @@ n.t. : 6/1d, 8/2, 19/1, 26/1 phr. 1, 31/c, 31C/2
 | 21. n. : 17F | 16.12.1988 | 11.02.1989 |
 |---|---|---|
 | 22. n.t. : 6/1c 3°, 30B, 31, 31B, 31D/2 | 24.02.1989 | 01.01.1989 |
-| 21.06.1990 | 18.08.1990 |
-| 23. n. : (d. : 6/1g | 6/1h) 6/1g, 31/e |
+| 23. n. : (d. : 6/1g >> 6/1h) 6/1g, 31/e | 21.06.1990 | 18.08.1990 |
 | 24. n. : 22A; | 17.09.1993 | 01.01.1994 |
 
 n.t. : 3/1e, 3/3, 6/1, 14, 16/1, 20/2-3, 22/2, 24/2, 26/1 phr. 1, 30, 34-35
@@ -454,49 +450,27 @@ n.t. : 3/1e, 3/3, 6/1, 14, 16/1, 20/2-3, 22/2, 24/2, 26/1 phr. 1, 30, 34-35
 | 25. n.t. : 28/2c | 25.03.1994 | 02.06.1994 |
 |---|---|---|
 | 26. n.t. : dénomination du département (1) | 28.04.1994 | 25.06.1994 |
-| 20.01.1995 | 18.03.1995 |
-| 27. n. : (d. : 6/1k-l | 6/1m-n) 6/1k-l; |
+| 27. n. : (d. : 6/1k-l >> 6/1m-n) 6/1k-l; | 20.01.1995 | 18.03.1995 |
 
 n.t. : 6/1d 5°, 19/1, 31/e
 
-26.04.1996 22.06.1996 28. n. : (d. : 11-12 9-10) 9-10; n.t. : 21, 23-25, 38, chap. V; Renumérotation des articles et chapitres :
+| 28. n. : (d. : 11-12 >> 9-10) 9-10; | 26.04.1996 | 22.06.1996 |
+|---|---|---|
 
-(d. : 13-17E 11-20),
-
-(d. : 17F 22),
-
-(d. : 18-22A 26-31),
-
-(d. : 23-25A 32-35),
-
-(d. : 26-26A 36-37),
-
-(d. : 27-30B 39-44),
-
-(d. : 31-31D 45-49),
-
-(d. : 33-39 50-56),
-
-(d. : 41-52 57-68),
-
-(d. : chap. IIIA chap. IV),
-
-(d. : chap. IV-VII chap. VI-IX)
+n.t. : 21, 23-25, 38, chap. V; Renumérotation des articles et chapitres : (d. : 13-17E >> 11-20), (d. : 17F >> 22), (d. : 18-22A >> 26-31), (d. : 23-25A >> 32-35), (d. : 26-26A >> 36-37), (d. : 27-30B >> 39-44), (d. : 31-31D >> 45-49), (d. : 33-39 >> 50-56), (d. : 41-52 >> 57-68), (d. : chap. IIIA >> chap. IV), (d. : chap. IV-VII >> chap. VI-IX)
 
 | 29. n.t. : 6/1d-e, 27/1, 33/2, 36/1, 45/c-d, 49/3, 54 | 12.12.1996 | 08.02.1997 |
 |---|---|---|
 | 30. n.t. : 17/3, 20/3 | 19.06.1997 | 23.08.1997 |
 | 31. n. : 25A | 23.01.1998 | 21.03.1998 |
 | 32. n. : 4A; n.t. : 4 (note), 4/1, 4/3 | 05.11.1998 | 01.06.1999 |
-| 03.12.1998 | 06.02.1999 |
-| 33. n. : (d. : 6/1m-n | 6/1o-p) 6/1m-n; |
+| 33. n. : (d. : 6/1m-n >> 6/1o-p) 6/1m-n; | 03.12.1998 | 06.02.1999 |
 
 n.t. : 36/1, 45/a, 45/e
 
-11.06.1999 01.01.2000 34. n. : (d. : 40/6-7 40/7-8) 40/6
-
-| 35. n.t. : 4; a. : 4A | 17.03.2000 | 13.05.2000 |
+| 34. n. : (d. : 40/6-7 >> 40/7-8) 40/6 | 11.06.1999 | 01.01.2000 |
 |---|---|---|
+| 35. n.t. : 4; a. : 4A | 17.03.2000 | 13.05.2000 |
 | 36. n. : 30A; n.t. : 30/1 | 14.04.2000 | 10.06.2000 |
 | 37. n. : 5A; a. : 4/10 | 17.05.2001 | 14.07.2001 |
 | 38. n.t. : 33 | 05.10.2001 | 01.03.2002 |
@@ -509,11 +483,11 @@ n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36,
 | 41. n.t. : 38 | 16.09.2005 | 02.04.2007 |
 | 42. n.t. : rectification selon 7C/1, B 2 05 (1) | 28.02.2006 | 28.02.2006 |
 | 43. n. : 4/9 phr. 3; n.t. : 4/5bis, 33/5 phr. 2 | 17.11.2006 | 27.01.2007 |
-| 23.03.2007 | 31.05.2007 |
-| 44. n. : (d. : 26/2-3 | 26/3-4) 26/2, 26B, 26C, 35A, 37/6, 40A, 42/3, 43/2, 54/2; |
+| 44. n. : (d. : 26/2-3 >> 26/3-4) 26/2, 26B, 26C, 35A, 37/6, 40A, 42/3, 43/2, 54/2; | 23.03.2007 | 31.05.2007 |
 
 n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 
 | 45. a. : chap. IX, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68 | 24.01.2008 | 01.07.2008 |
 |---|---|---|
 | 46. n.t. : 27/6 | 25.04.2008 | 24.06.2008 |
+| 47. a. : 22 | 26.06.2008 | 01.11.2008 |
