@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2008-09-02"
+version_date: "2008-11-04"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -556,7 +556,7 @@ En débat accéléré, seuls ont droit à la parole les rapporteurs, un représe
 
 ### Art. 78A(65) Renvoi en commission ou ajournement <a id="art-78a"></a>
 
-1 Au cours de la délibération, la proposition de renvoi en commission ou d’ajournement d'un objet peut être formulée. 2 Dès qu'une telle proposition est formulée, la discussion porte alors uniquement sur celle-là. Un seul député par groupe peut s'exprimer – excepté le groupe du député ayant formulé la proposition –, ainsi que les rapporteurs et le représentant du Conseil d'Etat. La durée de chacune des interventions ne doit pas dépasser trois minutes. 3 Le renvoi en commission ou l’ajournement est ensuite mis aux voix par un vote à la majorité simple. 4 En cas de refus du renvoi en commission ou de l’ajournement, le débat se poursuit selon l’ordre des orateurs inscrits auparavant.
+1 Au cours de la délibération, la proposition de renvoi en commission ou d’ajournement d'un objet peut être formulée. 2 Dès qu’une telle proposition est formulée, la discussion porte alors uniquement sur celle-là. Seuls les rapporteurs et le représentant du Conseil d'Etat peuvent s’exprimer. La durée de chacune des interventions ne doit pas dépasser trois minutes.(79) 3 Le renvoi en commission ou l’ajournement est ensuite mis aux voix par un vote à la majorité simple. 4 En cas de refus du renvoi en commission ou de l’ajournement, le débat se poursuit selon l’ordre des orateurs inscrits auparavant.
 
 ### Art. 79(65) Motions d’ordre <a id="art-79"></a>
 
@@ -688,7 +688,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 ### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de la première séance de la journée. 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(65)4 Le bureau peut fixer l’heure du débat.(57)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (78) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(65)4 Le bureau peut fixer l’heure du débat.(57)
 
 ### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -1532,23 +1532,23 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 ### Art. 227(34) Compétences <a id="art-227"></a>
 
-1 La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du droit pénal ou administratif, situés dans le canton. 2 Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d’un jugement pénal rendu par les tribunaux genevois. 3 La commission visite les établissements où sont placés des adolescents par une autorité pénale genevoise. 4 La commission entend les personnes privées de liberté qui en font la demande. L’audition a lieu en présence de deux commissaires au moins. Elle se déroule à huis clos et hors procès-verbal. 5 La commission n’est pas compétente pour examiner les demandes ou griefs relatifs à des procédures pénales ou administratives, que ce soit au sujet de l’instruction de celles-ci ou au sujet des décisions ou jugements rendus. 6 Les commissaires sont tenus au secret sur toutes les informations relatives à des procédures pénales et aux dispositifs de sécurité des établissements dont ils ont connaissance.
+1 La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du droit pénal ou administratif, situés dans le canton. 2 Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d'un jugement pénal rendu par les tribunaux genevois.(77) 3 La commission visite les établissements où sont placés des adolescents par une autorité pénale genevoise. 4 La commission entend les personnes privées de liberté qui en font la demande. Elle peut proposer à d’autres détenus d’être entendus. L’audition a lieu en présence de deux commissaires au moins. Elle se déroule à huis clos et hors procès-verbal.(77) 5 La commission n’est pas compétente pour examiner les demandes ou griefs relatifs à des procédures pénales ou administratives, que ce soit au sujet de l’instruction de celles-ci ou au sujet des décisions ou jugements rendus. 6 Les commissaires sont tenus au secret sur toutes les informations relatives à des procédures pénales et aux dispositifs de sécurité des établissements dont ils ont connaissance.
 
 ### Art. 228(34) Visite d’établissements <a id="art-228"></a>
 
-1 La commission ou une délégation de celle-ci, composée de 3 membres au moins de partis différents, procède, 2 fois par année au moins, à la visite de la prison. La commission visite si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de condamnations prononcées par les juridictions genevoises. Elle procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son gré à la visite d’autres établissements. 2 La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le président de la commission, qui indique la date de la visite et mentionne les compétences de la commission. 3 Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
+1 La commission ou une délégation de celle-ci, composée de trois membres au moins, si possible de partis différents, procède, deux fois par année au moins, à la visite des prisons situées sur le territoire du canton de Genève. La commission visite, si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de condamnations prononcées par les juridictions genevoises. Elle procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son gré à la visite d'autres établissements.(77) 2 La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le président de la commission, qui indique la date de la visite et mentionne les compétences de la commission. 3 Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
 
 ### Art. 228A(34) Visites inopinées <a id="art-228a"></a>
 
-1 En plus des visites annoncées, prévues par l’article 228, la commission peut procéder à des visites inopinées des lieux de privation de liberté situés dans le canton. 2 Pour chaque visite le président de la commission réunit une délégation composée au minimum de 3 députés titulaires de la commission, de partis différents. Etablissements 3 La délégation peut se rendre en tout temps dans les établissements suivants, après avoir avisé :
+1 En plus des visites annoncées, prévues par l’article 228, la commission peut procéder à des visites inopinées des lieux de privation de liberté situés dans le canton. 2 Pour chaque visite le président de la commission réunit une délégation composée de trois membres au moins, si possible de partis différents. (77) Etablissements 3 La délégation peut se rendre en tout temps dans les établissements suivants, après avoir avisé :
 
 - a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
-- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du tribunal de la jeunesse. 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Violons des postes de police 7 La délégation peut se rendre en tout temps dans les postes de police et y visiter les violons. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes mises aux violons. 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du tribunal de la jeunesse. 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(77) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ### Art. 228B(34) Experts <a id="art-228b"></a>
 
-1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil. 2 Les experts sont tenus au secret de fonction. 3 Les experts font partie d’une liste agréée par le Conseil d’Etat.
+1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil. 2 Les experts sont tenus au secret de fonction. 3 Les experts font partie d'une liste établie par la commission et agréée par le Conseil d'Etat. (77)
 
 ### Art. 229 Demandes écrites <a id="art-229"></a>
 
@@ -1649,7 +1649,7 @@ L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission ap
 
 Modifications :
 
-18.02.1988 16.04.1988 1. n. : (d. : 205/9 205/10) 205/9
+1\. n. : (d. : 205/9 >> 205/10) 205/9 18.02.1988 16.04.1988
 
 2\. n. : 11/3; n.t. : 11 (note) 24.02.1989 22.04.1989
 
@@ -1685,13 +1685,7 @@ Modifications :
 
 18\. n.: 179/4 25.06.1993 04.11.1993
 
-03.12.1993 29.01.1994 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158- 159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2,
-
-(a. : 205/3, d. : 205/4-10 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1; a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149,
-
-203/6 (d. : 203/7-8 203/6-7),
-
-205/3 (d. : 205/4-10 205/3-9), section 8 du chap. II du titre IV, 213-215
+19\. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; 03.12.1993 29.01.1994 n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158- 159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1; a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213-215
 
 20\. a.: 173/2i 18.11.1994 01.01.1995
 
@@ -1709,9 +1703,7 @@ Modifications :
 
 27\. n.t. : 223/2 23.04.1998 27.06.1998
 
-28\. n. : 190/3-4, section 20 du chap. II du titre IV, 230C; 14.05.1998 11.07.1998 n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A;
-
-a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B/3
+28\. n. : 190/3-4, section 20 du chap. II du titre IV, 230C; 14.05.1998 11.07.1998 n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A; a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 >> 222/3), 230B/3
 
 29\. n.t. : 29A/2b, 29A/5 05.11.1998 31.12.1998
 
@@ -1747,7 +1739,7 @@ a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B
 
 45\. n. : 201A/7-11 04.10.2001 01.12.2001
 
-05.10.2001 01.03.2002 46. n. : (d. : 2/p-q 2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6; n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1
+46\. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6; 05.10.2001 01.03.2002 n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1
 
 47\. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 162D/2, 186/2c; 29.11.2001 26.01.2002 n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3; a. : 76, 131
 
@@ -1761,21 +1753,21 @@ a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B
 
 52\. n.t. : 143 phr. 1, 147 (note); a. : 147A 02.05.2003 20.09.2003
 
-01.10.2003 01.01.2004
+53\. a. : 201/2b (d. : 201/2c-d >> 201/2b-c), 201A/5c ( d. : 201A/5d >> 201A/5c) 01.10.2003 01.01.2004
 
-| 53. a. : 201/2b (d. : 201/2c-d | 201/2b-c), 201A/5c (d. : 201A/5d | 201A/5c) |
-|---|---|---|
-| 54. n. : 126 (note), 126/2-4; a. : 130 | 23.10.2003 15.01.2004 |
-| 55. n.t. : 162A-162B, 162D-162E; a. : 162C | 24.10.2003 30.12.2003 |
-| 56. n. : 189A | 24.10.2003 30.12.2003 |
+54\. n. : 126 (note), 126/2-4; a. : 130 23.10.2003 15.01.2004
 
-03.12.2004 05.02.2005 57. n. : 95/3, (d. : 97/3 97/4) 97/3
+55\. n.t. : 162A-162B, 162D-162E; a. : 162C 24.10.2003 30.12.2003
+
+56\. n. : 189A 24.10.2003 30.12.2003
+
+57\. n. : 95/3, (d. : 97/3 >> 97/4) 97/3 03.12.2004 05.02.2005
 
 58\. n. : 2/s, 21/1f, 201/2d, 201A/5d; 10.06.2005 26.01.2006 n.t. : 2/m, 201A/7
 
 59\. n. : 216A; n.t. : 135/1 23.06.2005 30.08.2005
 
-02.09.2005 01.12.2005 60. n. : 171/4, (d. : 172/2-4 172/3-5) 172/2; n.t. : 171/3, 172/1
+60\. n. : 171/4, (d. : 172/2-4 >> 172/3-5) 172/2; 02.09.2005 01.12.2005 n.t. : 171/3, 172/1
 
 61\. n.t. : 203/4, 203/6-7 16.09.2005 22.11.2005
 
@@ -1783,13 +1775,13 @@ a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B
 
 63\. n.t. : 21/1e 19.05.2006 23.11.2006
 
-64\. n.t. : section 7 du chap. II du titre IV, 212 22.09.2006 28.11.2006 65. n. : 72A, 72B, 72C, 72D, 72E; 12.10.2006 12.12.2006 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174; a. : 68, 73, 74, 77
+64\. n.t. : section 7 du chap. II du titre IV, 212 22.09.2006 28.11.2006
+
+65\. n. : 72A, 72B, 72C, 72D, 72E; 12.10.2006 12.12.2006 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174; a. : 68, 73, 74, 77
 
 66\. n.t. : 206/1 17.11.2006 27.01.2007
 
-67\. n.t. : 200B/2b 22.03.2007 19.06.2007
-
-14.06.2007 28.08.2007 68. n. : (d. : 119B 120A) 120A; n.t. : 119; a. : 119A, 119B
+67\. n.t. : 200B/2b 22.03.2007 19.06.2007 68. n. : (d. : 119B >> 120A) 120A; 14.06.2007 28.08.2007 n.t. : 119; a. : 119A, 119B
 
 69\. n. : 230A/2c, 230A/4, 230A/5; 12.10.2007 11.12.2007 n.t. : 230A/3
 
@@ -1805,6 +1797,10 @@ a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 222/3), 230B
 
 75\. n.t. : 29/1d, chap. VII du titre I, 37/1, 39/1, 176/1 26.06.2008 02.09.2008
 
-27.06.2008 02.09.2008 76. n. : 186A, (d. : 189A/4g 189A/4i) 189A/4g, 189A/4h, 189A/4j,
+76\. n. : 186A, (d. : 189A/4g >> 189A/4i) 189A/4g, 189A/4h, 189A/4j, 27.06.2008 02.09.2008 (d. : 194/2-3 >> 194/4-5) 194/2, 194/3, 234; n.t. : 189A/4d, 194/1
 
-(d. : 194/2-3 194/4-5) 194/2, 194/3, 234; n.t. : 189A/4d, 194/1
+77\. n.t. : 227/2, 227/4, 228/1, 228A/2, 228A/7, 228B/3 28.08.2008 04.11.2008
+
+78\. n.t. : 97/1 28.08.2008 04.11.2008
+
+79\. n.t. : 78A/2 28.08.2008 04.11.2008
