@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -21,3 +21,4 @@
 | [F 2 20](F%202%2020%20Loi%20concernant%20le%20contr%C3%B4le%20de%20la%20population%20%28LCPop%29.md) | Loi concernant le contrôle de la population | LCPop | 1993-05-25 | 2007-01-27 |
 | [F 2 20.04](F%202%2020.04%20R%C3%A8glement%20relatif%20aux%20taxes%20per%C3%A7ues%20par%20l%E2%80%99office%20cantonal%20de%20la%20population%20pour%20fourniture%E2%80%A6%20%28RTOCP%29.md) | Règlement relatif aux taxes perçues par l’office cantonal de la population pour fourniture de listes de données personnelles et statistiques | RTOCP | 1994-01-01 | 2006-02-28 |
 | [F 2 20.08](F%202%2020.08%20R%C3%A8glement%20relatif%20%C3%A0%20la%20d%C3%A9livrance%20de%20renseignements%20et%20de%20documents%2C%20ainsi%20qu%27%C3%A0%E2%80%A6%20%28RDROCPMC%29.md) | Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes | RDROCPMC | 2004-06-03 | 2008-02-14 |
+| [F 2 25.02](F%202%2025.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27harmonisation%20des%20registres%20des%20habitants%E2%80%A6%20%28RaLHR%29.md) | Règlement d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes | RaLHR | 2008-11-06 | 2008-11-06 |
