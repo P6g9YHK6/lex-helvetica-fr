@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.1](211.1%20Loi%20d%27application%20du%20code%20civil%20suisse%20%28LACC%29.md) | Loi d'application du code civil suisse | LACC | 2003-09-01 | 2008-01-01 |
+| [211.1](211.1%20Loi%20d%27application%20du%20code%20civil%20suisse%20%28LACC%29.md) | Loi d'application du code civil suisse | LACC | 2003-09-01 | 2008-11-07 |
 | [211.100](211.100%20Ordonnance%20g%C3%A9n%C3%A9rale%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20du%20code%20civil%20suisse%20%28OELACC%29.md) | Ordonnance générale d'exécution de la loi d'application du code civil suisse | OELACC | 2006-01-01 | 2008-01-01 |
 | [211.113](211.113%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20pour%20l%27introduction%2C%20la%20formation%20et%20les%20inspections%20en%20mati%C3%A8re%20d%27%C3%A9tat%E2%80%A6.md) | Arrêté fixant les indemnités pour l'introduction, la formation et les inspections en matière d'état civil |  | 1984-01-01 | 1984-01-01 |
 | [211.130](211.130%20Ordonnance%20sur%20l%27%C3%A9tat%20civil.md) | Ordonnance sur l'état civil |  | 2008-01-01 | 2008-01-01 |
