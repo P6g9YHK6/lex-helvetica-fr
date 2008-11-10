@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2008-02-15"
+version_date: "2008-11-11"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ La présente loi a pour buts de définir :
 - c) les conditions de délivrance des autorisations d'exploitation;
 - d) les conditions d'octroi des subventions d'investissements et de fonctionnement;
 - e) les moyens par lesquels l'Etat informe sur la politique du handicap, son développement et les possibilités du réseau institutionnel;
-- f) la composition et les compétences de la commission d'indication. (6)
+- f) la composition et les compétences de la commission d'indication; (6)
 - g) les principes de fonctionnement des établissements publics pour l’intégration (ci-après : EPI). (4)
 
 ## Chapitre II Intégration
@@ -68,7 +68,7 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 
 ## Chapitre IV Etablissements accueillant des personnes handicapées adultes(4)
 
-### Section I Généralités
+### Section 1 Généralités
 
 #### Art. 9(6) Principe <a id="art-9"></a>
 
@@ -94,7 +94,7 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 
 2 Les dispositions spéciales en matière d’intégration des mineurs handicapés sont réservées.
 
-### Section II Autorisation d'exploitation et reconnaissance (6)
+### Section 2 Autorisation d'exploitation et reconnaissance (6)
 
 #### Art. 11 Principe <a id="art-11"></a>
 
@@ -144,7 +144,7 @@ L'autorisation d'exploitation peut être suspendue, retirée ou modifiée par le
 
 1 Le département s’assure régulièrement que les conditions dont dépend l’autorisation d’exploitation sont respectées. Pour cela, il se fonde notamment sur les processus de contrôle interne des établissements, dans le domaine financier et de la qualité des prestations. 2 Il se renseigne sur la marche des établissements, l’état des personnes qu’ils accueillent et l’accompagnement dont elles bénéficient. 3 Il statue sur les réclamations écrites qui lui sont adressées.
 
-### Section III Financement et principes de subventionnement
+### Section 3 Financement et principes de subventionnement
 
 #### Art. 18(4) Financement <a id="art-18"></a>
 
@@ -178,7 +178,7 @@ Pour bénéficier de l'aide financière de l'Etat, les titulaires de l'autorisat
 - d) exercer tous leurs droits en vue d'obtenir les subventions prévues par d'autres législations; (6)
 - e) soumettre annuellement au département leurs budgets, leurs comptes et leurs tableaux d'effectifs du personnel;
 - f) tenir leur comptabilité et leurs statistiques conformément aux directives du département;
-- g)(6)
+- g) (6)
 - h) appliquer les prix agréés par le département;
 - i) assurer aux personnes handicapées, occupées dans les ateliers de production, un statut et une rémunération conformes aux normes fixées par le département;
 - j) fournir au département tous les renseignements nécessaires à l'application de la loi;
@@ -186,7 +186,7 @@ Pour bénéficier de l'aide financière de l'Etat, les titulaires de l'autorisat
 - l) affecter à l'encadrement et à l'accompagnement des personnes accueillies un personnel suffisant en nombre et en qualification, dont le statut et la rémunération sont conformes aux conventions collectives ou aux usages;
 - m) assurer au personnel les possibilités de formation continue, de perfectionnement et de recyclage adéquats.
 
-### Section IV Subventions d'investissement
+### Section 4 Subventions d'investissement
 
 #### Art. 22 Conditions <a id="art-22"></a>
 
@@ -199,7 +199,13 @@ Afin d'encourager toute forme d'investissement en faveur des personnes handicap�
 
 #### Art. 23(6) Modalités d'octroi <a id="art-23"></a>
 
-1 Sur la base d'un programme d'investissement, le Conseil d'Etat peut proposer au Grand Conseil d'accorder des subventions d'investissement selon les modalités suivantes : une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses servant au remplacement ou au renouvellement d'un objet déjà existant sans en modifier la fonctionnalité et la nature; une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses qui ont pour but l'acquisition ou la construction d'actifs nouveaux; une loi d'investissement est nécessaire pour chaque projet qui n'est pas visé par les lettres a ou b. 2 Le montant versé à titre de subventions pour les dépenses mentionnées aux lettres a et b ci-dessus ne peut pas dépasser 60 000 F par demande de subvention. 3 Le montant des enveloppes pluriannuelles visées à l'alinéa 1 est fixé de façon globale pour l'ensemble des établissements soumis à la présente loi.
+1 Sur la base d'un programme d'investissement, le Conseil d'Etat peut proposer au Grand Conseil d'accorder des subventions d'investissement selon les modalités suivantes :
+
+- a) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses servant au remplacement ou au renouvellement d'un objet déjà existant sans en modifier la fonctionnalité et la nature;
+- b) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses qui ont pour but l'acquisition ou la construction d'actifs nouveaux;
+- c) une loi d'investissement est nécessaire pour chaque projet qui n'est pas visé par les lettres a ou b.
+
+2 Le montant versé à titre de subventions pour les dépenses mentionnées aux lettres a et b ci-dessus ne peut pas dépasser 60 000 F par demande de subvention. 3 Le montant des enveloppes pluriannuelles visées à l'alinéa 1 est fixé de façon globale pour l'ensemble des établissements soumis à la présente loi.
 
 #### Art. 24 Déductions et restitutions <a id="art-24"></a>
 
@@ -209,7 +215,7 @@ Afin d'encourager toute forme d'investissement en faveur des personnes handicap�
 
 Le Conseil d'Etat fixe la procédure en matière de subvention d'investissement.
 
-### Section V Subventions d’exploitation(4)
+### Section 5 Subventions d’exploitation(4)
 
 #### Art. 26 Conditions <a id="art-26"></a>
 
@@ -396,12 +402,12 @@ Les membres du conseil d’administration, quel que soit le mode de leur nominat
 1 La commission d'indication examine :
 
 - a) les demandes d'admission, présentées par les personnes handicapées, leur représentant légal ou les établissements : 1° dans les établissements définis aux articles 9A et 10, 2° dans les établissements situés hors du canton;
-- b) les demandes d'évaluation du besoin de soins et de tâches d'assistance à domicile pour les bénéficiaires de prestations de l'office cantonal des personnes âgées (ci-après : OCPA), au sens de la législation dans le domaine des prestations complémentaires à l'AVS et à l'AI.
+- b) les demandes d'évaluation du besoin de soins et de tâches d'assistance à domicile pour les bénéficiaires de prestations du service des prestations complémentaires (7), au sens de la législation dans le domaine des prestations complémentaires à l'AVS et à l'AI.
 
 2 La commission d'indication évalue les demandes et :
 
 - a) notifie sa décision d'indication, après validation par le département, s'il s'agit d'une demande au sens de l'alinéa 1, lettre a, ci-dessus;
-- b) établit un rapport d'évaluation des besoins d'encadrement à l'intention de l'OCPA, qui émet une décision en application de la législation dans le domaine des prestations complémentaires à l'AVS et à l'AI, s'il s'agit d'une demande au sens de l'alinéa 1, lettre b, ci-dessus.
+- b) établit un rapport d'évaluation des besoins d'encadrement à l'intention du service des prestations complémentaires (7), qui émet une décision en application de la législation dans le domaine des prestations complémentaires à l'AVS et à l'AI, s'il s'agit d'une demande au sens de l'alinéa 1, lettre b, ci-dessus.
 
 ##### Art. 49A(6) Fonctionnement de la commission d'indication <a id="art-49a"></a>
 
@@ -479,7 +485,7 @@ Sont abrogées :
 - a) la loi sur le centre d’intégration professionnelle, du 13 avril 1984;
 - b) la loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales, du 19 avril 1985.
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur
+## Historique
 
 16.05.2003 01.01.2004
 
@@ -487,14 +493,19 @@ Sont abrogées :
 
 Modifications :
 
-| 1. n.t. : 39/1 | 17.12.2004 01.01.2005 |
-|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (7, 30) | 28.02.2006 28.02.2006 |
-| 3. a. : 35, 36 | 17.11.2006 27.01.2007 04.05.2007 01.01.2008 |
-| 4. n. : 3/g, (d. : 13/d-i 13/e-j) 13/d, 20/2, (d. : chap. V-VIII chap. VI-IX) chap. V, (d. : 28-40 46-58) 28, 29, 30, 31, |  |
-| 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47/3, 59, 60; |  |
-| n.t. : 3/f, chap. IV, 9, 10, 12, 13/e, 16/2, 17, 18, 20/1a, 21/c, section V du chap. IV, 27, , 47/1c, 48, 49 |  |
-| 5. n. : 13/2 | 21.09.2007 01.01.2008 |
-| 6. n. : 9A, 11/2, 13/1k, 13/1l, 13/1m, 13/1n, 13/1o, 13/1p, 13/1q, 22/d, 48A, 49A, 59A, 59B; | 13.12.2007 15.02.2008 |
-| n.t. : 3/f, 9, section II du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1, 55 (note); |  |
-| a. : 10/1b (d. : 10/1c 10/1b), 21/g |  |
+| 1. n.t. : 39/1 | 17.12.2004 | 01.01.2005 |
+|---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (7, 30) | 28.02.2006 | 28.02.2006 |
+| 3. a. : 35, 36 | 17.11.2006 | 27.01.2007 |
+| 4. n. : 3/g, (d. : 13/d-i >> 13/e-j) 13/d, 20/2, ( d. : chap. V-VIII >> chap. VI-IX) chap. V, (d. : 28-40 >> 46-58) 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, | 04.05.2007 | 01.01.2008 |
+
+43, 44, 45, 47/3, 59, 60; n.t. : 3/f, chap. IV, 9, 10, 12, 13/e, 16/2, 17, 18, 20/1a, 21/c, section 5 du chap. IV, 27, , 47/1c, 48, 49
+
+| 5. n. : 13/2 | 21.09.2007 | 01.01.2008 |
+|---|---|---|
+| 6. n. : 9A, 11/2, 13/1k, 13/1l, 13/1m, 13/1n, 13/1o, 13/1p, 13/1q, 22/d, 48A, 49A, 59A, 59B; | 13.12.2007 | 15.02.2008 |
+
+n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1, 55 (note); a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
+
+| 7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b) | 11.11.2008 | 11.11.2008 |
+|---|---|---|
