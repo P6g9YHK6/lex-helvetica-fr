@@ -4,7 +4,7 @@ nr: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 short: "LTaxis"
 link: "https://www.lexfind.ch/fe/de/tol/31348"
-version_date: "2008-07-01"
+version_date: "2008-11-11"
 type: "Loi"
 in_force_since: "2005-05-15"
 source_format: "pdf"
@@ -406,7 +406,7 @@ Il détermine également les conditions d’installation, d’utilisation et de 
 
 ### Art. 48 Commission de discipline <a id="art-48"></a>
 
-1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et du service des automobiles et de la navigation, est appelée à donner son préavis sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département. 2 Le Conseil d’Etat fixe les conditions de représentation des milieux professionnels et nomme les membres de la commission.
+1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et de l’office cantonal des automobiles et de la navigation (5), est appelée à donner son préavis sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département. 2 Le Conseil d’Etat fixe les conditions de représentation des milieux professionnels et nomme les membres de la commission.
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -432,7 +432,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la loi.
 
 #### Art. 53 Chauffeurs de taxis employés ou indépendants <a id="art-53"></a>
 
-1 Les chauffeurs de taxis titulaires de la carte professionnelle de chauffeur employé ou de chauffeur indépendant sans employé au sens de l’article 4 ou de l’article 5 de la loi sur les services de taxis du 26 mars 1999 (ci-après : « la loi du 26 mars 1999 ») qui, lors de l’entrée en vigueur de la loi, exercent de manière effective leur profession, se voient délivrer la carte professionnelle de chauffeur de taxi en vertu de l’article 6. 2 La mention prévue à l’article 6, alinéa 3, est apposée sur la carte professionnelle après que le département a contrôlé si le chauffeur est autorisé à travailler en Suisse comme employé ou indépendant. 3 Les chauffeurs de taxis qui, lors de l’entrée en vigueur de la loi, exercent de manière effective leur profession en qualité d’indépendants, sont autorisés à poursuivre leur activité durant une année. 4 A l’échéance du délai, l’exploitant doit avoir satisfait aux conditions de l’article 10, alinéa 1, ou de l’article 11, alinéa 1, et sollicité du département la délivrance d’une nouvelle autorisation d’exploiter au sens de l’article 10 ou de l’article 11. Si le département constate que l’exploitant ne remplit pas les conditions de renouvellement de l’autorisation, il lui impartit un ultime délai pour satisfaire à celles-ci et l’avertit qu’à défaut et à l’échéance dudit délai, l’autorisation d’exploiter sera révoquée. 5 Les chauffeurs indépendants qui occupent des employés disposent, dès l’entrée en vigueur de la loi, d’un délai de trois mois pour satisfaire aux conditions de l’article 37.
+1 Les chauffeurs de taxis titulaires de la carte professionnelle de chauffeur employé ou de chauffeur indépendant sans employé au sens de l’article 4 ou de l’article 5 de la loi sur les services de taxis, du 26 mars 1999 (ci-après : la loi du 26 mars 1999), qui, lors de l’entrée en vigueur de la loi, exercent de manière effective leur profession, se voient délivrer la carte professionnelle de chauffeur de taxi en vertu de l’article 6. 2 La mention prévue à l’article 6, alinéa 3, est apposée sur la carte professionnelle après que le département a contrôlé si le chauffeur est autorisé à travailler en Suisse comme employé ou indépendant. 3 Les chauffeurs de taxis qui, lors de l’entrée en vigueur de la loi, exercent de manière effective leur profession en qualité d’indépendants, sont autorisés à poursuivre leur activité durant une année. 4 A l’échéance du délai, l’exploitant doit avoir satisfait aux conditions de l’article 10, alinéa 1, ou de l’article 11, alinéa 1, et sollicité du département la délivrance d’une nouvelle autorisation d’exploiter au sens de l’article 10 ou de l’article 11. Si le département constate que l’exploitant ne remplit pas les conditions de renouvellement de l’autorisation, il lui impartit un ultime délai pour satisfaire à celles-ci et l’avertit qu’à défaut et à l’échéance dudit délai, l’autorisation d’exploiter sera révoquée. 5 Les chauffeurs indépendants qui occupent des employés disposent, dès l’entrée en vigueur de la loi, d’un délai de trois mois pour satisfaire aux conditions de l’article 37.
 
 #### Art. 54 Exploitants d'une entreprise de taxis avec permis de stationnement <a id="art-54"></a>
 
@@ -452,7 +452,7 @@ Le titulaire de plusieurs autorisations d’exploiter dispose d’un délai de t
 
 #### Art. 58 Permis de service public <a id="art-58"></a>
 
-1 Les permis de stationnement délivrés au sens des articles 8 et suivants de la loi du 16 mars 1999 sont d’office considérés comme des permis de service public au sens de la loi. Ils sont renouvelés, pour autant que les titulaires remplissent les conditions de leur maintien, en même temps que les autorisations d’exploiter en vertu des articles 53 ou 54. 2 Durant la première année après l’entrée en vigueur de la loi, les personnes suivantes ont droit à bénéficier d’un permis de service public, pour autant qu’elles exercent de manière effective leur profession et ne sont pas déjà au bénéfice d’un tel permis, sans qu’il ne soit tenu compte de la limite prévue à l’article 20 :
+1 Les permis de stationnement délivrés au sens des articles 8 et suivants de la loi du 26 mars 1999 sont d’office considérés comme des permis de service public au sens de la loi. Ils sont renouvelés, pour autant que les titulaires remplissent les conditions de leur maintien, en même temps que les autorisations d’exploiter en vertu des articles 53 ou 54. 2 Durant la première année après l’entrée en vigueur de la loi, les personnes suivantes ont droit à bénéficier d’un permis de service public, pour autant qu’elles exercent de manière effective leur profession et ne sont pas déjà au bénéfice d’un tel permis, sans qu’il ne soit tenu compte de la limite prévue à l’article 20 :
 
 - a) les exploitants d’un taxi sans permis de stationnement, titulaires du brevet d’exploitant avant le 1 er janvier 2004;
 - b) les exploitants d’un taxi sans permis de stationnement, exerçant leur activité en vertu de l’article 58 du règlement d’exécution de la loi du 26 mars 1999;
@@ -494,3 +494,4 @@ a. : 22/8 (ATF du 26.01.2006)
 |---|---|---|
 | 3. n.t. : 61/2 | 17.11.2006 | 27.01.2007 |
 | 4. n.t. : 24/1 | 24.01.2008 | 01.07.2008 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (48/1) | 11.11.2008 | 11.11.2008 |
