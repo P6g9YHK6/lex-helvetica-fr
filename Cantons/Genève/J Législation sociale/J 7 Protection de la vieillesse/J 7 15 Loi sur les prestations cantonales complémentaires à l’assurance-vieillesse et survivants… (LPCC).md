@@ -4,7 +4,7 @@ nr: "J 7 15"
 title: "Loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 short: "LPCC"
 link: "https://www.lexfind.ch/fe/de/tol/30952"
-version_date: "2008-07-01"
+version_date: "2008-11-11"
 type: "Loi"
 in_force_since: "2004-11-30"
 source_format: "pdf"
@@ -105,14 +105,14 @@ Les dépenses reconnues sont celles énumérées par la loi fédérale et ses di
 
 #### Art. 10 Demande <a id="art-10"></a>
 
-1 Les prestations sont allouées sur demande écrite de l’intéressé ou de son représentant légal. 2 Cette demande doit être remise à l’office. 3 Toutes pièces utiles concernant l’état civil, le domicile, la résidence, les enfants à charge, les ressources et la fortune de l’intéressé doivent être fournies. 4 L’intéressé doit s’engager par écrit à :
+1 Les prestations sont allouées sur demande écrite de l’intéressé ou de son représentant légal. 2 Cette demande doit être remise au service des prestations complémentaires (45) (ci-après : service(45)). 3 Toutes pièces utiles concernant l’état civil, le domicile, la résidence, les enfants à charge, les ressources et la fortune de l’intéressé doivent être fournies. 4 L’intéressé doit s’engager par écrit à :
 
-- a) autoriser le propriétaire ou son représentant à communiquer à l’office toute notification de hausse de loyer;
-- b) donner mandat à l’office, en cas d’octroi de prestations, de le représenter en cas de procédure. L’office se réserve le droit d’engager la procédure.
+- a) autoriser le propriétaire ou son représentant à communiquer au service(45) toute notification de hausse de loyer;
+- b) donner mandat au service(45), en cas d’octroi de prestations, de le représenter en cas de procédure. Le service (45) se réserve le droit d’engager la procédure.
 
 #### Art. 11 Déclarations ultérieures <a id="art-11"></a>
 
-1 Le bénéficiaire ou son représentant légal doit déclarer à l’office tout fait nouveau de nature à entraîner la modification du montant des prestations qui lui sont allouées ou leur suppression. 2 En outre, il doit signaler à l’office les droits qui peuvent lui échoir par une part de succession, même non liquidée. La même obligation s’applique à tous les legs ou donations. 3 L’office peut suspendre ou supprimer le versement de la prestation lorsque le bénéficiaire refuse de fournir ou tarde à remettre les renseignements demandés.
+1 Le bénéficiaire ou son représentant légal doit déclarer au service (45) tout fait nouveau de nature à entraîner la modification du montant des prestations qui lui sont allouées ou leur suppression. 2 En outre, il doit signaler au service (45) les droits qui peuvent lui échoir par une part de succession, même non liquidée. La même obligation s’applique à tous les legs ou donations. 3 Le service(45) peut suspendre ou supprimer le versement de la prestation lorsque le bénéficiaire refuse de fournir ou tarde à remettre les renseignements demandés.
 
 #### Art. 12(40) Refus de la prestation <a id="art-12"></a>
 
@@ -136,60 +136,58 @@ La prestation annuelle se divise en 12 prestations mensuelles.
 
 #### Art. 17(41) Autres avantages sociaux <a id="art-17"></a>
 
-1 Les bénéficiaires de prestations versées par l'office ont la possibilité de recevoir, moyennant participation financière au coût, un abonnement annuel UNIRESO des Transports publics genevois, valable sur le territoire du canton. Le Conseil d'Etat fixe le montant forfaitaire annuel de la participation et les modalités pour la remise de cet abonnement. 2 La valeur de cet abonnement ne fait pas partie du revenu déterminant des bénéficiaires.
+1 Les bénéficiaires de prestations versées par le service (45) ont la possibilité de recevoir, moyennant participation financière au coût, un abonnement annuel UNIRESO des Transports publics genevois, valable sur le territoire du canton. Le Conseil d'Etat fixe le montant forfaitaire annuel de la participation et les modalités pour la remise de cet abonnement. 2 La valeur de cet abonnement ne fait pas partie du revenu déterminant des bénéficiaires. 3 Les dépenses résultant de la remise de ces abonnements sont prélevées sur les ressources du service (45).
 
-#### 3 Les dépenses résultant de la remise de ces abonnements sont prélevées sur les ressources de l'office.
-
-##### Art. 18 Début et fin des prestations <a id="art-18"></a>
+#### Art. 18 Début et fin des prestations <a id="art-18"></a>
 
 1 Le droit à une prestation prend naissance le premier jour du mois où la demande est déposée et où sont remplies toutes les conditions légales auxquelles il est subordonné. 2 Si la demande d’une prestation est faite dans les 6 mois à compter de la notification d’une décision de rente de l’AVS ou de l’AI, le droit prend naissance le mois au cours duquel la formule de demande de rente a été déposée, mais au plus tôt dès le début du droit à la rente. 3 Le droit à une prestation s’éteint à la fin du mois où l’une des conditions dont il dépend n’est plus remplie.
 
-##### Art. 19 Modification des prestations <a id="art-19"></a>
+#### Art. 19 Modification des prestations <a id="art-19"></a>
 
 La prestation est modifiée selon les règles prévues en matière de prestations complémentaires fédérales à l’assurance-vieillesse, survivants et invalidité.
 
-##### Art. 20 Modalités de calcul; prestations minimales <a id="art-20"></a>
+#### Art. 20 Modalités de calcul; prestations minimales <a id="art-20"></a>
 
 1 A chaque stade des calculs prévus par la présente loi, les fractions de franc sont arrondies au franc supérieur pour la fixation des prestations. 2 Les prestations mensuelles minimales s’élèvent à 50 F. 3 Lorsque leur montant est inférieur à 50 F, les prestations mensuelles et les remboursements uniques de frais de maladie ou de moyens auxiliaires sont portés en compte et font l’objet d’un versement annuel unique.
 
-##### Art. 21 Incessibilité et insaisissabilité <a id="art-21"></a>
+#### Art. 21 Incessibilité et insaisissabilité <a id="art-21"></a>
 
 Les prestations sont incessibles et insaisissables.
 
-##### Art. 22 Paiement à un tiers <a id="art-22"></a>
+#### Art. 22 Paiement à un tiers <a id="art-22"></a>
 
-1 Si l’ayant droit n’emploie pas les prestations pour son entretien et pour celui des personnes à sa charge ou s’il est prouvé qu’il n’est pas capable de les affecter à ce but, les prestations sont versées à un tiers qualifié ayant envers l’ayant droit un devoir d’assistance ou s’occupant de ses affaires en permanence. 2 Les prestations versées à un tiers ne peuvent être compensées avec des créances à l’égard de l’ayant droit. Elles doivent être utilisées exclusivement pour l’entretien de l’ayant droit et des personnes à sa charge. 3 Le tiers qui reçoit les prestations doit, à la demande de l’office, lui faire rapport sur leur emploi. 4 Le conjoint ou le partenaire enregistré est assimilé à un tiers. (44)
+1 Si l’ayant droit n’emploie pas les prestations pour son entretien et pour celui des personnes à sa charge ou s’il est prouvé qu’il n’est pas capable de les affecter à ce but, les prestations sont versées à un tiers qualifié ayant envers l’ayant droit un devoir d’assistance ou s’occupant de ses affaires en permanence. 2 Les prestations versées à un tiers ne peuvent être compensées avec des créances à l’égard de l’ayant droit. Elles doivent être utilisées exclusivement pour l’entretien de l’ayant droit et des personnes à sa charge. 3 Le tiers qui reçoit les prestations doit, à la demande du service (45), lui faire rapport sur leur emploi. 4 Le conjoint ou le partenaire enregistré est assimilé à un tiers. (44)
 
-##### Art. 23 Cession de droit ou obligation d’agir <a id="art-23"></a>
+#### Art. 23 Cession de droit ou obligation d’agir <a id="art-23"></a>
 
-L’attribution des prestations est subordonnée au choix de l’office :
+L’attribution des prestations est subordonnée au choix du service (45) :
 
 - a) soit à la cession à l’Etat des droits nés en faveur de l’intéressé par le fait de l’âge, d’un accident, d’une maladie, d’un décès ou de toute autre cause, s’il ne s’agit pas de droits légalement incessibles;
 - b) soit à la condition que l’intéressé fasse valoir lui-même les droits visés à la lettre a.
 
-##### Art. 24(40) Restitution des prestations indues et remise <a id="art-24"></a>
+#### Art. 24(40) Restitution des prestations indues et remise <a id="art-24"></a>
 
 1 Les prestations indûment touchées doivent être restituées. La restitution ne peut être exigée lorsque l'intéressé était de bonne foi et qu'elle le mettrait dans une situation difficile. 2 Le règlement fixe la procédure de la demande de remise ainsi que les conditions de la situation difficile. 3 Les héritiers sont solidairement responsables, à concurrence de l'actif net recueilli, avant calcul des droits de succession.
 
-##### Art. 25 Mainmise <a id="art-25"></a>
+#### Art. 25 Mainmise <a id="art-25"></a>
 
-1 L’office peut bloquer par écrit en main de toutes personnes, de tous établissements et de toutes administrations publics, les fonds, les valeurs et tous autres biens meubles, appartenant à celui qui est personnellement ou solidairement responsable des sommes dues lorsqu’il y a lieu de craindre la non-restitution de prestations touchées indûment. 2 Tout paiement fait au mépris de cette défense n’est pas opposable à l’office et rend ceux qui l’ont fait solidairement responsables des sommes dues.
+1 Le service(45) peut bloquer par écrit en main de toutes personnes, de tous établissements et de toutes administrations publics, les fonds, les valeurs et tous autres biens meubles, appartenant à celui qui est personnellement ou solidairement responsable des sommes dues lorsqu’il y a lieu de craindre la non-restitution de prestations touchées indûment. 2 Tout paiement fait au mépris de cette défense n’est pas opposable au service (45) et rend ceux qui l’ont fait solidairement responsables des sommes dues.
 
-##### Art. 26(43) <a id="art-26"></a>
+#### Art. 26(43) <a id="art-26"></a>
 
-##### Art. 27 Compensation <a id="art-27"></a>
+#### Art. 27 Compensation <a id="art-27"></a>
 
 Les créances de l’Etat découlant de la présente loi peuvent être compensées, à due concurrence, avec des prestations échues.
 
-##### Art. 28(43) Prescription <a id="art-28"></a>
+#### Art. 28(43) Prescription <a id="art-28"></a>
 
 Les restitutions prévues à l'article 24 peuvent être demandées par l'Etat dans un délai d'une année à compter de la connaissance du fait qui ouvre le droit à la restitution, mais au plus tard cinq ans après le versement de la prestation.
 
-##### Art. 29(36) <a id="art-29"></a>
+#### Art. 29(36) <a id="art-29"></a>
 
-##### Art. 30 Force exécutoire <a id="art-30"></a>
+#### Art. 30 Force exécutoire <a id="art-30"></a>
 
-Est assimilée à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, toute décision de l’office ou d’une autorité de recours quand elle n’est plus ou pas susceptible de réclamation ou de recours.
+Est assimilée à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, toute décision du service (45) ou d’une autorité de recours quand elle n’est plus ou pas susceptible de réclamation ou de recours.
 
 ### Chapitre III Prestations aux invalides
 
@@ -197,15 +195,15 @@ Est assimilée à un jugement exécutoire au sens de l’article 80 de la loi f�
 
 #### Art. 32 Cause, degré et survenance de l’invalidité <a id="art-32"></a>
 
-La décision de l’assurance-invalidité fédérale lie l’office en ce qui concerne la cause de l’invalidité, le degré de l’incapacité de gain et la date de survenance de l’invalidité.
+La décision de l’assurance-invalidité fédérale lie le service (45) en ce qui concerne la cause de l’invalidité, le degré de l’incapacité de gain et la date de survenance de l’invalidité.
 
 #### Art. 33(40) Communication de renseignements <a id="art-33"></a>
 
-L'office doit informer immédiatement l'office cantonal de l'assurance-invalidité compétent de tout fait de nature à modifier le degré de l'incapacité de gain.
+Le service(45) doit informer immédiatement l'office cantonal de l'assurance-invalidité compétent de tout fait de nature à modifier le degré de l'incapacité de gain.
 
 #### Art. 34(40) Suspension, réduction, refus de prestations <a id="art-34"></a>
 
-Lorsque l'assurance-invalidité fédérale réduit ou refuse temporairement ou définitivement ses prestations en application de l'article 21, alinéa 4, LPGA, l'office peut réduire ou refuser temporairement ou définitivement ses prestations.
+Lorsque l'assurance-invalidité fédérale réduit ou refuse temporairement ou définitivement ses prestations en application de l'article 21, alinéa 4, LPGA, le service (45) peut réduire ou refuser temporairement ou définitivement ses prestations.
 
 #### Art. 35(40) Prestation de personne âgée succédant à une prestation d’invalidité <a id="art-35"></a>
 
@@ -217,13 +215,13 @@ Lorsque le conjoint ou le partenaire enregistré d’une personne au bénéfice 
 
 ## Titre III Organisation
 
-### Art. 37 Office <a id="art-37"></a>
+### Art. 37 Service(45) <a id="art-37"></a>
 
-1 L'office cantonal des personnes âgées (OCPA) (ci-après : l'office) est l'organe d'exécution de la présente loi. (40) 2 Il reçoit et examine les demandes. Il fixe et verse les prestations. 3 Il procède à l’information la plus large possible auprès des intéressés.
+1 Le service(45) est l'organe d'exécution de la présente loi. (40) 2 Il reçoit et examine les demandes. Il fixe et verse les prestations. 3 Il procède à l’information la plus large possible auprès des intéressés.
 
-### Art. 38 Décisions de l’office <a id="art-38"></a>
+### Art. 38 Décisions du service(45) <a id="art-38"></a>
 
-1 Les décisions de l'office sont écrites et motivées. Elles mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé une opposition. (40) 2 Les décisions de l’office sont rendues dans un délai d’un mois au maximum à partir du dépôt de la requête, dûment remplie et documentée. Si, en raison des difficultés de l’enquête ou pour toute autre cause, l’office n’est pas en mesure de rendre sa décision dans le délai, il peut accorder, sur demande écrite de l’intéressé, des avances sur prestations, remboursables en cas de décision négative. 3 Le droit aux prestations mensuelles et le droit au remboursement des frais de maladie font l’objet de décisions séparées.
+1 Les décisions du service (45) sont écrites et motivées. Elles mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé une opposition.(40) 2 Les décisions du service (45) sont rendues dans un délai d’un mois au maximum à partir du dépôt de la requête, dûment remplie et documentée. Si, en raison des difficultés de l’enquête ou pour toute autre cause, le service(45) n’est pas en mesure de rendre sa décision dans le délai, il peut accorder, sur demande écrite de l’intéressé, des avances sur prestations, remboursables en cas de décision négative. 3 Le droit aux prestations mensuelles et le droit au remboursement des frais de maladie font l’objet de décisions séparées.
 
 ### Art. 39(40) Assistance administrative <a id="art-39"></a>
 
@@ -245,7 +243,7 @@ Les ressources nécessaires au versement des prestations et subventions allouée
 
 #### Art. 42(38) Opposition <a id="art-42"></a>
 
-1 Les décisions prises par l'office peuvent être attaquées, dans un délai de 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (40) 3 La procédure d'opposition est gratuite.(40) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours.(40)
+1 Les décisions prises par le service (45) peuvent être attaquées, dans un délai de 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (40) 3 La procédure d'opposition est gratuite.(40) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours.(40)
 
 #### Art. 43(38) Recours <a id="art-43"></a>
 
@@ -253,11 +251,11 @@ Les décisions sur opposition, et celles contre lesquelles la voie de l'oppositi
 
 #### Art. 43A(40) Révision et reconsidération <a id="art-43a"></a>
 
-1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou l'office découvre subséquemment des faits nouveaux importants ou trouve des nouveaux moyens de preuve qui ne pouvaient être produits avant. 2 L'office peut revenir sur les décisions ou les décisions sur opposition formellement passées en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une importance notable. 3 Jusqu'à l'envoi de son préavis à l'autorité de recours, l'office peut reconsidérer une décision ou une décision sur opposition contre laquelle un recours a été formé.
+1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou le service (45) découvre subséquemment des faits nouveaux importants ou trouve des nouveaux moyens de preuve qui ne pouvaient être produits avant. 2 Le service(45) peut revenir sur les décisions ou les décisions sur opposition formellement passées en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une importance notable. 3 Jusqu'à l'envoi de son préavis à l'autorité de recours, le service (45) peut reconsidérer une décision ou une décision sur opposition contre laquelle un recours a été formé.
 
 #### Art. 43B(40) Suspension des délais <a id="art-43b"></a>
 
-Les délais en jours ou en mois fixés par la loi ou par l'office ne courent pas :
+Les délais en jours ou en mois fixés par la loi ou par le service (45) ne courent pas :
 
 - a) du 7e jour avant Pâques au 7 e jour après Pâques inclusivement;
 - b) du 15 juillet au 15 août inclusivement;
@@ -265,7 +263,7 @@ Les délais en jours ou en mois fixés par la loi ou par l'office ne courent pas
 
 #### Art. 43C(40) Assistance juridique gratuite <a id="art-43c"></a>
 
-1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant l'office. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l'article 43 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant le service (45). 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l'article 43 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
 
 #### Art. 44(40) <a id="art-44"></a>
 
@@ -301,14 +299,9 @@ a. 81 01.01.1970
 |---|---|---|
 | 2. n.t. : 79/1, 79 (note) | 29.05.1970 | 21.06.1971 |
 | 3. n.t. : 76/3 | 20.11.1970 | 20.11.1970 |
-| 27.11.1970 | 01.01.1971 |
-| 4. n. : 6/g, 8/3, ( d. : 19/2 | 19/3) 19/2, 22A; |
+| 4. n. : 6/g, 8/3, ( d. : 19/2 >> 19/3) 19/2, 22A; | 27.11.1970 | 01.01.1971 |
 
-a. : 2/3, 37/3, 48/3, 50/2,
-
-61/3 (d. : 61/4 61/3),
-
-72/2 (d. : 72/3-4 72/2-3), 79; n.t. : 2/2, 5/1b, 5/4, 5/6, 6/d-f, 7/4, 9/1-2, 13/3, 14/1, 14/3, 16/1-3, 19 (note), 35/1, 36, 37/1, 41/1, 42, 44, 46/a, 47, 48/1, 49/1, 59/1, 60/b, 61/3, 68/1, 69, 72/3, 78 (note), 78/1, 90/1, 90/3
+a. : 2/3, 37/3, 48/3, 50/2, 61/3 (d. : 61/4 >> 61/3), 72/2 (d. : 72/3-4 >> 72/2-3), 79; n.t. : 2/2, 5/1b, 5/4, 5/6, 6/d-f, 7/4, 9/1-2, 13/3, 14/1, 14/3, 16/1-3, 19 (note), 35/1, 36, 37/1, 41/1, 42, 44, 46/a, 47, 48/1, 49/1, 59/1, 60/b, 61/3, 68/1, 69, 72/3, 78 (note), 78/1, 90/1, 90/3
 
 | 5. n. : 90A-90B | 16.06.1972 | 01.09.1972 |
 |---|---|---|
@@ -333,8 +326,7 @@ a. : 90D-90E
 | 12. n. : 73A | 21.05.1976 | 03.07.1976 |
 | 13. n.t. : 6/f 1°, 13/3, 37/1 | 10.12.1976 | 01.01.1977 |
 | 14. n.t. : 13/3, 37/1 | 04.11.1977 | 01.01.1978 |
-| 14.12.1978 | 01.01.1979 |
-| 15. n. : (d. : 5/5-7 | 5/6-8) 5/5, 27A; |
+| 15. n. : (d. : 5/5-7 >> 5/6-8) 5/5, 27A; | 14.12.1978 | 01.01.1979 |
 
 n.t. : 5/1g, 6/d-e, 19/2-3, 60/1, 61/3, 64/1a; a. : 22/1, 90/1, 90/3, 91
 
@@ -356,8 +348,7 @@ n.t. : 18, 27A/1, 31/5, 44/2, 73, 76/1, 77-78, 80, 84; a. : titre III, 73A, 74, 
 | 23. n.t. : 36/2, 42/2b, 47/2b, 60/2b 2° | 19.04.1985 | 15.06.1985 |
 | 24. n.t. : 6/d | 04.10.1985 | 30.11.1985 |
 | 25. n.t. : 6 | 15.05.1986 | 12.07.1986 |
-| 05.06.1986 | 02.08.1986 |
-| 26. n. : 11/3, (d. : 27/3 | 27/4) 27/3 |
+| 26. n. : 11/3, (d. : 27/3 >> 27/4) 27/3 | 05.06.1986 | 02.08.1986 |
 | 27. n. : 11B, 37/3; | 14.11.1986 | 01.01.1987 |
 
 n.t. : 2/2, 5/1b, 5/1g, 5/2-3, 5/6, 6/1-2, 7/1d, 7/3, 11, 14/1, 16, 19/3, 22/2, 35-36, 37/1, 40/1a, 41-42, 44/1, 46/a, 47, 49, 59-60, 61/2, 64/1, 68/1, 76, 78A/1-2, 90; a. : 5/8f, 18, 21, 88/2, 90A
@@ -366,8 +357,7 @@ n.t. : 2/2, 5/1b, 5/1g, 5/2-3, 5/6, 6/1-2, 7/1d, 7/3, 11, 14/1, 16, 19/3, 22/2, 
 |---|---|---|
 | 29. a. : 24 | 15.04.1988 | 11.06.1988 |
 | 30. n. : 90/3 | 05.05.1988 | 01.07.1988 |
-| 06.10.1989 | 01.01.1990 |
-| 31. n. : (d. : 5/1c-h | 5/d-i) 5/c; |
+| 31. n. : (d. : 5/1c-h >> 5/d-i) 5/c; | 06.10.1989 | 01.01.1990 |
 
 n.t. : 5/1b, 6/1e; a. : 35/1, 41/1, 49/1, 59/1, 68/1
 
@@ -388,12 +378,14 @@ n.t. : 2/2-3, 3/1-2, 3/4, 6, 7/1a, 8, 12, 15/2, 28, 48; a. : 29
 |---|---|---|
 | 38. n.t. : 42-43 | 14.11.2002 | 01.08.2003 |
 | 39. n.t. : 2/2 | 13.02.2004 | 15.04.2004 |
-| 24.06.2004 | 01.10.2004 |
-| 40. n. : 1A, 39A, (d. : 42/2 | 42/4) 42/2-3, 43A-43C; |
+| 40. n. : 1A, 39A, (d. : 42/2 >> 42/4) 42/2-3, 43A-43C; | 24.06.2004 | 01.10.2004 |
 
 n.t. : 2/1a, 5/6b, 12, 24, 28, 33-36, 37/1, 38/1, 39, 41, titre IV; a. : 31, 44
 
-24.09.2004 30.11.2004 41. n. : (d. : 3/5 3/6) 3/5; n.t. : 2/1b, 17, 41
+| 41. n. : (d. : 3/5 >> 3/6) 3/5; | 24.09.2004 | 30.11.2004 |
+|---|---|---|
+
+n.t. : 2/1b, 17, 41
 
 | 42. a. : 46 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
@@ -403,3 +395,6 @@ n.t. : 1A, 2/2, 3 (note), 5, 6, 7, 15/1, 28, 43B/c, 45, titre VI, 48 (note); a. 
 
 | 44. n.t. : 1, 3/1, 3/2a, 3/2c, 22/4, 36 | 24.01.2008 | 01.07.2008 |
 |---|---|---|
+| 45. n.t. : rectification selon 7C/1, B 2 05 (10/2, 10/4a, 10/4b, 11/1, 11/2, 11/3, 17/1, 17/3, 22/3, 23, 25/1, 25/2, 30, 32, 33, 34, | 11.11.2008 | 11.11.2008 |
+
+37 (note), 37/1, 38 (note), 38/1, 38/2, 42/1, 43A/1, 43A/2, 43A/3, 43B, 43C/1)
