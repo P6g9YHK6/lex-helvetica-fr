@@ -4,7 +4,7 @@ nr: "J 6 05"
 title: "Loi sur l’office de la jeunesse"
 short: "LOJeun"
 link: "https://www.lexfind.ch/fe/de/tol/31222"
-version_date: "2008-07-01"
+version_date: "2008-11-11"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ L’office de la jeunesse a pour but de favoriser l’éducation des enfants et 
 
 ### Art. 1A(3) Direction <a id="art-1a"></a>
 
-La direction de l’office de la jeunesse est confiée à un directeur dont les fonctions consistent principalement :
+La direction générale de l’office de la jeunesse (14) est confiée à un directeur dont les fonctions consistent principalement :
 
 - a) à étudier les problèmes intéressant l’ensemble de l’office ou plusieurs de ses services;
 - b) à coordonner et à encourager l’activité des divers services;
@@ -43,7 +43,7 @@ La direction de l’office de la jeunesse est confiée à un directeur dont les 
 - c) service social de la jeunesse;
 - d) service de protection de la jeunesse;
 - e) service du tuteur général et d’entraide de la jeunesse;
-- f) service des loisirs de la jeunesse;
+- f) service des loisirs(14);
 - g) service d’études, de documentation et d’information.(2)
 
 2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la jeunesse.(12)
@@ -92,9 +92,9 @@ La direction de l’office de la jeunesse est confiée à un directeur dont les 
 
 1 Le tuteur général et ses collaborateurs spécialisés exercent, dans les limites de leur mandat, un rôle d’ordre essentiellement éducatif et social. Ils s’inspirent dans leur action des méthodes individualisées du travail social et cherchent en particulier à réintégrer les mineurs qui leur sont confiés dans le cadre familial et social qui leur est le plus favorable. 2 Par leur collaboration avec des organisations officielles et privées, ils stimulent le développement de l’équipement éducatif et social pour mineurs inadaptés. 3 Le tuteur général et ses adjoints facilitent à l’autorité tutélaire l’application des décisions légales concernant la nomination des tuteurs et curateurs. Ils peuvent être désignés dans tous les cas de tutelle, de garde ou de curatelle prévus par le code civil lorsque les dispositions des articles 380 et 381 de ce code ne peuvent être appliquées. Ils peuvent être également nommés par le Tribunal de la jeunesse pour assister ce dernier dans l’application de ses décisions.(5) 4 Le tuteur général et ses adjoints n’ont pas le droit d’invoquer les motifs de dispense prévus par l’article 383, chiffres 1, 3 et 4, du code civil. 5 Leur responsabilité, sous réserve des règles administratives, est régie par le code civil. 6 Le Tribunal tutélaire(7) peut, avec l’accord du tuteur général, confier nominativement des mandats tutélaires aux tuteurs généraux adjoints. 7 En cas de péril pour un enfant sur lequel le Tuteur général exerce un mandat, ce dernier ou son suppléant ordonne le déplacement immédiat du mineur ou s’oppose à son enlèvement. Il peut ordonner le retrait de la garde et la suspension d’un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des mesures prises. Le Tuteur général reste compétent pour toute mesure à prendre en ce domaine jusqu’à la décision du Tribunal tutélaire.(10)
 
-### Art. 13A(8) Service des loisirs de la jeunesse <a id="art-13a"></a>
+### Art. 13A(8) Service des loisirs(14) <a id="art-13a"></a>
 
-1 Le service des loisirs de la jeunesse participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs. 2 En outre, il est chargé :
+1 Le service des loisirs(14) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs. 2 En outre, il est chargé :
 
 - a) de l’organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d’enseignement concernés;
 - b) de l’aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des mineurs;
@@ -150,3 +150,4 @@ Modifications :
 | 11. n.t. : 17 | 17.11.2006 | 27.01.2007 |
 | 12. n.t. : 2/2, 8/2 | 15.06.2007 | 01.01.2008 |
 | 13. a. : 12/2 | 24.01.2008 | 01.07.2008 |
+| 14. n.t. : rectification selon 7C/1, B 2 05 (1A, 2/1f, 13A (note), 13A/1) | 11.11.2008 | 11.11.2008 |

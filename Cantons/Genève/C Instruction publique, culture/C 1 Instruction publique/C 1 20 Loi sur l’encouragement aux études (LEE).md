@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur l’encouragement aux études"
 short: "LEE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2008-07-01"
+version_date: "2008-11-11"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -133,7 +133,7 @@ Les dispositions de la présente partie s’appliquent :
 - a) qu’il ait le statut d’allocataire au sens de la présente loi;
 - b) que, sans être allocataire, le revenu déterminant du groupe familial du répondant ne dépasse pas la limite fixée pour l’octroi d’une allocation complète augmentée de la somme de base prévue à l’article 18, alinéa 1. Modalité de remboursement
 
-5 Le service des allocations d’études effectue le remboursement des taxes sur présentation des pièces justificatives.
+5 Le service des allocations d’études et d’apprentissage(18) effectue le remboursement des taxes sur présentation des pièces justificatives.
 
 #### Art. 12 Limites <a id="art-12"></a>
 
@@ -148,7 +148,7 @@ Les dispositions de la présente partie s’appliquent :
 - a) qu’il ait le statut d’allocataire;
 - b) que, s’il n’est pas allocataire, le revenu déterminant du groupe familial de son répondant ne dépasse pas le double de la limite fixée pour l’octroi d’une allocation complète.
 
-2 Le service des allocations d’études effectue le remboursement des taxes sur présentation des pièces justificatives.
+2 Le service des allocations d’études et d’apprentissage(18) effectue le remboursement des taxes sur présentation des pièces justificatives.
 
 ## 3e partie Allocations et prêts
 
@@ -365,21 +365,21 @@ La somme totale prêtée à l’étudiant par année scolaire ou universitaire n
 - a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant définie à l’article 18, alinéa 1 ou 2;
 - b) qu’il poursuive normalement sa formation dans les conditions fixées par le règlement.
 
-2 Les modalités d’application de cette procédure d’office sont fixées par le règlement. Cette procédure peut s’étendre à d’autres catégories d’étudiants. Allocation sur demande 3 L’étudiant qui a droit à une allocation sans que la procédure d’office lui soit applicable présente une demande accompagnée des pièces justificatives au service des allocations d’études.
+2 Les modalités d’application de cette procédure d’office sont fixées par le règlement. Cette procédure peut s’étendre à d’autres catégories d’étudiants. Allocation sur demande 3 L’étudiant qui a droit à une allocation sans que la procédure d’office lui soit applicable présente une demande accompagnée des pièces justificatives au service des allocations d’études et d’apprentissage(18).
 
 #### Chapitre II Examen par la commission des allocations spéciales
 
 ##### Art. 39 Examen des demandes <a id="art-39"></a>
 
-La commission des allocations spéciales examine les demandes en vue de l’octroi d’une allocation ou d’un prêt en se fondant sur les documents qui lui sont communiqués par le demandeur, par le service des allocations d’études et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que l’état de santé, la langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se satisfaire de déclarations faites sous serment et sur l’honneur.
+La commission des allocations spéciales examine les demandes en vue de l’octroi d’une allocation ou d’un prêt en se fondant sur les documents qui lui sont communiqués par le demandeur, par le service des allocations d’études et d’apprentissage(18) et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que l’état de santé, la langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se satisfaire de déclarations faites sous serment et sur l’honneur.
 
 ## 4e partie Organes d’exécution
 
-### Titre I Service des allocations d’études
+### Titre I Service des allocations d’études et d’apprentissage(18)
 
 #### Art. 40 Compétences <a id="art-40"></a>
 
-1 Le service des allocations d’études est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1. 2 En outre, il convoque la commission des allocations spéciales et participe, avec voix consultative, aux séances de la commission.
+1 Le service des allocations d’études et d’apprentissage(18) est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1. 2 En outre, il convoque la commission des allocations spéciales et participe, avec voix consultative, aux séances de la commission.
 
 ### Titre II Commission des allocations spéciales
 
@@ -444,12 +444,12 @@ Tout droit à la réclamation d’une allocation ou d’un remboursement de taxe
 
 L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un remboursement de taxes, ou leurs représentants légaux :
 
-- a) doivent déclarer au service des allocations d’études tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont accordées;
-- b) doivent déclarer au service des allocations d’études tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
+- a) doivent déclarer au service des allocations d’études et d’apprentissage (18) tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont accordées;
+- b) doivent déclarer au service des allocations d’études et d’apprentissage (18) tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
 
 #### Art. 49 Aide indûment reçue <a id="art-49"></a>
 
-1 Celui qui a bénéficié d’une allocation, d’une exonération ou d’un remboursement de taxes auquel il n’avait pas droit peut être obligé, par décision de la commission des allocations spéciales, de les restituer totalement ou partiellement. 2 La commission détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu l’aide financière. 3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études a eu connaissance des faits qui justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
+1 Celui qui a bénéficié d’une allocation, d’une exonération ou d’un remboursement de taxes auquel il n’avait pas droit peut être obligé, par décision de la commission des allocations spéciales, de les restituer totalement ou partiellement. 2 La commission détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu l’aide financière. 3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études et d’apprentissage (18) a eu connaissance des faits qui justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
 
 #### Art. 50 Sanctions pénales <a id="art-50"></a>
 
@@ -457,7 +457,7 @@ L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un rembo
 
 #### Art. 51 Secret fiscal <a id="art-51"></a>
 
-Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études sont tenus au secret de fonction. Ils prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
+Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (18) sont tenus au secret de fonction. Ils prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
 
 ### Titre II Dispositions finales et transitoires
 
@@ -492,17 +492,23 @@ Modifications :
 | 4. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997 | 17.12.1993 | 01.09.1993 |
 | 5. n.t. : 11 | 15.12.1994 | 01.09.1995 |
 | 6. n. : 36A; | 01.03.1996 | 01.01.1997 |
-| n.t. : chap. IV du titre II de la troisième partie, 36 |  |  |
+
+n.t. : chap. IV du titre II de la troisième partie, 36
+
 | 7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note) | 26.04.1996 | 01.01.1996 |
-| 8. a. : 46/2 | — 19.03.1998 | 31.08.1997 16.05.1998 |
-| 9. n. : (d. : 6/1b-e 6/1c-f) 6/1b |  |  |
+|---|---|---|
+| 8. a. : 46/2 | — | 31.08.1997 |
+| 9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b | 19.03.1998 | 16.05.1998 |
 | 10. a. : titre III de la quatrième partie, 44 | 11.06.1999 | 01.01.2000 |
 | 11. n.t. : 21/2, 23/2, 24/1-2, 29/1 | 22.09.2000 | 01.01.2001 |
 | 12. n.t. : 36A/3b; a. : 36A/3c | 21.09.2001 | 01.01.2002 |
 | 13. n. : 46/2 | 28.06.2002 | 01.09.2002 |
 | 14. n.t. : 4/1b, 6/1b | 11.06.2004 | 24.08.2004 |
 | 15. n.: 50/3; n.t. : 50/1-2 | 17.11.2006 | 27.01.2007 |
-| 16. n.t. : rectification selon 7C/1, B 2 05 (19/3b) | 20.02.2007 24.01.2008 | 20.02.2007 01.07.2008 |
-| 17. n. : (d. : 16/2b-d 16/2c-e) 16/2b; |  |  |
-| n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d; |  |  |
-| a. : 24 (sous-note) |  |  |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (19/3b) | 20.02.2007 | 20.02.2007 |
+| 17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b; | 24.01.2008 | 01.07.2008 |
+
+n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d; a. : 24 (sous-note)
+
+| 18. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51) | 11.11.2008 | 11.11.2008 |
+|---|---|---|
