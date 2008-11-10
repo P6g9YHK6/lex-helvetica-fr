@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2008-06-24"
+version_date: "2008-11-11"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -91,7 +91,7 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
 - d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 - e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
-- f) au personnel du registre foncier et de la direction cantonale de la mensuration officielle;
+- f) au personnel du registre foncier et du service de la mensuration officielle (10);
 - g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
 - h) à la commission cantonale de recours en matière d’impôts cantonaux et communaux et à la commission cantonale de recours en matière d’impôt fédéral direct pour l’instruction des cas dont elles sont saisies;
 - i) au personnel de l’Hospice général chargé de l’application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur l’aide sociale individuelle, du 22 mars 2007;(6)
@@ -99,9 +99,9 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - k) aux magistrats communaux qui ont accès au rôle des contribuables domiciliés ou exerçant une activité sur le territoire de leur commune ainsi qu’au personnel désigné par eux;
 - l) (8)
 - m) au personnel de la caisse cantonale genevoise de compensation;
-- n) au personnel de l’office cantonal des personnes âgées (OCPA) chargé d’appliquer la législation sur les prestations fédérales et cantonales complémentaires à l’AVS-AI;
-- o) au personnel de l’office cantonal de l’assurance-invalidité (OCAI) chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
-- p) à l’office cantonal de l’inspection et des relations du travail;(5)
+- n) au personnel du service des prestations complémentaires (10) chargé d’appliquer la législation sur les prestations fédérales et cantonales complémentaires à l’AVS-AI;
+- o) au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
+- p) à l’office cantonal de l’inspection et des relations du travail (5);
 - q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
 - r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
 - s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 et son ordonnance d'application, du 6 septembre 2006.(8) 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article. En cas de poursuite pénale 3 Le département fournit au Ministère public et aux juges d’instruction tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre d’une poursuite pénale. 4 Les demandes de renseignements sont adressées par écrit au chef du département. Elles précisent la nature des renseignements demandés. 5 Tout document qui s’avère inutile est restitué immédiatement au département. En faveur de tiers 6 Des renseignements peuvent être communiqués à des tiers, par le département, uniquement si le contribuable délivre une autorisation écrite, ou si une base légale fédérale ou cantonale le prévoit expressément et que le demandeur fait une requête écrite accompagnée du texte de la disposition légale formelle dont il entend se prévaloir.
@@ -554,3 +554,4 @@ Modifications :
 | 7. n.t. : 12/1 phr. 1 | 15.06.2007 | 01.01.2008 |
 | 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l | 25.01.2008 | 08.04.2008 |
 | 9. n.t. : 12/1 phr. 1 | 25.04.2008 | 24.06.2008 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n) | 11.11.2008 | 11.11.2008 |

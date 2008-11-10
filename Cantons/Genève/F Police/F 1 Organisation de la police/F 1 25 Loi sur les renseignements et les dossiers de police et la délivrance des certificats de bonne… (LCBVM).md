@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2008-09-02"
+version_date: "2008-11-11"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -63,7 +63,7 @@ Droit aux renseignements, rectification et radiation des données inexactes 1 To
 - a) le secrétariat général du Grand Conseil pour les recours en grâce au Grand Conseil; (13)
 - b) le service chargé des naturalisations;
 - c) la direction de l’office cantonal de la population; (5)
-- d) la direction du service des automobiles et de la navigation;
+- d) la direction de l’office cantonal des automobiles et de la navigation (14);
 - e) l'office pénitentiaire;(10)
 - f) le service des affaires militaires cantonal (10) en exécution des prescriptions légales fédérales;
 - g) le service de l’Etat chargé des enquêtes pour les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
@@ -150,8 +150,7 @@ Modifications :
 
 | 1. n.t. : 1, 2/2 | 17.12.1981 | 01.02.1983 |
 |---|---|---|
-| 16.12.1988 | 11.02.1989 |
-| 2. n. : 1A-1B, 3A-3C, ( d. : 4/2 | 4/3) 4/2, |
+| 2. n. : 1A-1B, 3A-3C, ( d. : 4/2 >> 4/3) 4/2, | 16.12.1988 | 11.02.1989 |
 
 6/3-4; n.t. : 1
 
@@ -167,3 +166,4 @@ Modifications :
 | 11. n.t. : 10/1a phr.1, 11/1, 14/1; a. : 12, 14/3 | 17.11.2006 | 27.01.2007 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (4/1i) | 20.02.2007 | 20.02.2007 |
 | 13. n.t. : 4/1a | 26.06.2008 | 02.09.2008 |
+| 14. n.t. : rectification selon 7C/1, B 2 05 (4/1d) | 11.11.2008 | 11.11.2008 |
