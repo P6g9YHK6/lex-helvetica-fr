@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [871.111](871.111%20Ordonnance%20concernant%20la%20police%20du%20feu.md) | Ordonnance concernant la police du feu |  | 2001-01-01 | 2001-01-01 |
 | [871.116](871.116%20Ordonnance%20sur%20la%20r%C3%A9tribution%20des%20inspecteurs%20du%20feu.md) | Ordonnance sur la rétribution des inspecteurs du feu |  | 1994-01-01 | 1994-01-01 |
 | [871.51](871.51%20Ordonnance%20concernant%20le%20ramonage.md) | Ordonnance concernant le ramonage |  | 2002-01-01 | 2002-01-01 |
 | [871.56](871.56%20Ordonnance%20fixant%20le%20tarif%20des%20ramoneurs.md) | Ordonnance fixant le tarif des ramoneurs |  | 2003-04-01 | 2003-04-01 |
