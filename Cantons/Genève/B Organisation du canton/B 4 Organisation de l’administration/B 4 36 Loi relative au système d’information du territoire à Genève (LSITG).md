@@ -4,7 +4,7 @@ nr: "B 4 36"
 title: "Loi relative au système d’information du territoire à Genève"
 short: "LSITG"
 link: "https://www.lexfind.ch/fe/de/tol/30957"
-version_date: "2001-09-01"
+version_date: "2008-11-25"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -48,12 +48,17 @@ Les notions particulières utilisées dans la présente loi sont définies comme
 
 Le SITG se constitue lui-même par adhésion à une charte formulant les droits et obligations conférés à chaque partenaire et aux autres entités, ainsi que les autres dispositions d’organisation qui complètent la présente loi.
 
-## Art. 5 Comité directeur <a id="art-5"></a>
+## Art. 5(1) Comité directeur <a id="art-5"></a>
 
-1 La charte institue un Comité directeur du SITG formé de deux représentants de l’Etat, désignés par le Conseil d’Etat, et d’un représentant désigné par chacun des autres partenaires. Le Comité directeur est une autorité administrative au sens de l’article 5, lettre g, de la loi sur la procédure administrative, du 12 septembre 1985. 2 Le Comité directeur a notamment pour fonction d’adopter la charte, dont toute modification requiert la majorité des deux tiers de ses membres, et de tenir à jour la liste des partenaires qui y adhèrent; à la majorité des deux tiers de ses membres, le Comité directeur peut refuser une adhésion ou y mettre fin. 3 Le Comité directeur :
+1 La charte institue un Comité directeur du SITG formé de deux représentants de l'Etat, désignés par le Conseil d'Etat, et d'un représentant désigné par chacun des autres partenaires. Le Comité directeur est une autorité administrative au sens de l'article 5, lettre g, de la loi sur la procédure administrative, du 12 septembre 1985. 2 Le Comité directeur a notamment pour fonction :
 
-- a) remet chaque année au Conseil d’Etat, en temps utile pour publication avec le rapport de gestion de l’Etat, un rapport d’activité;
-- b) assure la mise à disposition permanente et actualisée sur Internet de toutes informations utiles, mais au moins : 1o la charte, qui est en outre publiée dans la Feuille d’avis officielle et le Recueil authentique des lois et actes du gouvernement de la République et canton de Genève, 2o la liste des partenaires, des membres du Comité directeur et des prestations, 3o les comptes rendus des séances du Comité directeur, 4o la description des projets communs aux partenaires, 5o le rapport d’activité du Comité directeur (art. 5, al. 3, lettre a), les lettres et le rapport d’activité de l’organe de supervision (art. 8), et le rapport du mandataire chargé de l’évaluation (art. 10).
+- a) d'adopter et d'actualiser régulièrement la charte. Toute modification requiert la majorité des deux tiers de ses membres;
+- b) à la majorité des deux tiers de ses membres : 1o d'accepter ou de refuser l'adhésion de nouveaux partenaires, 2o d'exclure un partenaire.
+
+3 Le Comité directeur :
+
+- a) remet chaque année au Conseil d'Etat un rapport d'activité;
+- b) assure la mise à disposition permanente et actualisée sur Internet de toutes informations utiles, mais au moins : 1o la charte, qui est en outre publiée dans la Feuille d'avis officielle et le Recueil authentique des lois et actes du gouvernement de la République et canton de Genève, 2o la liste des partenaires, des membres du Comité directeur et des prestations offertes, 3o les comptes rendus des séances du Comité directeur, 4o la description des projets communs aux partenaires, 5o le rapport d'activité du Comité directeur.
 
 ## Art. 6 Dispositions financières <a id="art-6"></a>
 
@@ -63,9 +68,7 @@ Le SITG se constitue lui-même par adhésion à une charte formulant les droits 
 
 1 D’entente avec le Comité directeur, le Conseil d’Etat désigne un service de l’Etat qui est chargé du support technique du SITG. 2 Dans l’exercice de cette fonction, ce service est soumis hiérarchiquement au Comité directeur.
 
-## Art. 8 Supervision <a id="art-8"></a>
-
-1 D’entente avec le Comité directeur, le Conseil d’Etat désigne un mandataire ou un service rattaché à l’un des partenaires du SITG et sans autre relation directe avec ce dernier, qui est chargé de veiller au respect du but de la présente loi et des obligations conférées au Comité directeur. 2 L’organe de supervision invite le Comité directeur à prendre toute mesure qu’il estime nécessaire et en informe chaque partenaire. Il leur adresse chaque année, sous forme de lettre, un bref rapport d’activité qui est rendu public.
+## Art. 8(1) <a id="art-8"></a>
 
 ## Art. 9 Procédure <a id="art-9"></a>
 
@@ -73,7 +76,7 @@ Le SITG se constitue lui-même par adhésion à une charte formulant les droits 
 
 ## Art. 10 Dispositions finales <a id="art-10"></a>
 
-1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 2 Après trois ans, il confie à une instance extérieure le mandat d’évaluer le fonctionnement de la présente loi et du SITG. 3 Le rapport de ce mandataire est rendu public.
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -81,4 +84,7 @@ Le SITG se constitue lui-même par adhésion à une charte formulant les droits 
 
 ## Lrelative au système d'information du territoire à Genève
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 5; a. : 8, 10/2, 10/3 | 19.09.2008 | 25.11.2008 |
+|---|---|---|
