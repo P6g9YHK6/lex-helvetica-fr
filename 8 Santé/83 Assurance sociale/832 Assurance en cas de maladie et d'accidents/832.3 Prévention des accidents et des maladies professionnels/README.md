@@ -15,4 +15,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.30](832.30%20Ordonnance%20sur%20la%20pr%C3%A9vention%20des%20accidents%20et%20des%20maladies%20professionnelles%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA) | OPA | 1984-01-01 | 2007-07-01 ([RO 2007 2943](https://fedlex.data.admin.ch/eli/oc/2007/393)) |
+| [832.30](832.30%20Ordonnance%20sur%20la%20pr%C3%A9vention%20des%20accidents%20et%20des%20maladies%20professionnelles%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA) | OPA | 1984-01-01 | 2008-12-01 ([RO 2008 5183](https://fedlex.data.admin.ch/eli/oc/2008/726)) |
