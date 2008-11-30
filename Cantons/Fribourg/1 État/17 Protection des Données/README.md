@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [17.1](17.1%20Loi%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LPrD%29.md) | Loi sur la protection des données | LPrD | 1995-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [17.1](17.1%20Loi%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LPrD%29.md) | Loi sur la protection des données | LPrD | 1995-07-01 | 2008-12-01 ([FR 2008_053](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/861/pdf_file)) |
 | [17.15](17.15%20R%C3%A8glement%20sur%20la%20s%C3%A9curit%C3%A9%20des%20donn%C3%A9es%20personnelles%20%28RSD%29.md) | Règlement sur la sécurité des données personnelles | RSD | 2000-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [17.53](17.53%20R%C3%A8glement%20sur%20l%E2%80%99information%20du%20public%20en%20mati%C3%A8re%20p%C3%A9nale%20%28RTCInf%29.md) | Règlement sur l’information du public en matière pénale | RTCInf | 2001-07-01 | 2008-02-01 ([FR 2011_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/17/pdf_file)) |
