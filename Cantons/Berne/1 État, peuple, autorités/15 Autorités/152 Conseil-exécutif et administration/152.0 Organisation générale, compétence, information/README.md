@@ -8,11 +8,11 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.01](152.01%20Loi%20sur%20l%27organisation%20du%20Conseil-ex%C3%A9cutif%20et%20de%20l%27administration%20%28Loi%20d%27organisation%2C%20LOCA%29.md) | Loi sur l'organisation du Conseil-exécutif et de l'administration | Loi d'organisation, LOCA | 2006-01-01 | 2008-01-01 |
+| [152.01](152.01%20Loi%20sur%20l%27organisation%20du%20Conseil-ex%C3%A9cutif%20et%20de%20l%27administration%20%28Loi%20d%27organisation%2C%20LOCA%29.md) | Loi sur l'organisation du Conseil-exécutif et de l'administration | Loi d'organisation, LOCA | 2006-01-01 | 2008-12-01 |
 | [152.021](152.021%20Ordonnance%20sur%20la%20l%C3%A9galisation%20de%20signatures%20%28OLeg%29.md) | Ordonnance sur la légalisation de signatures | OLeg | 2000-01-01 | 2000-01-01 |
 | [152.025](152.025%20Ordonnance%20sur%20les%20proc%C3%A9dures%20de%20consultation%20et%20de%20corapport%20%28OPC%29.md) | Ordonnance sur les procédures de consultation et de corapport | OPC | 2006-08-01 | 2008-08-01 |
 | [152.031.2](152.031.2%20Loi%20sur%20la%20soci%C3%A9t%C3%A9%20anonyme%20Bedag%20Informatique%20%28Loi%20sur%20la%20Bedag%2C%20LBI%29.md) | Loi sur la société anonyme Bedag Informatique | Loi sur la Bedag, LBI | 2003-01-01 | 2003-01-01 |
-| [152.04](152.04%20Loi%20cantonale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LCPD%29.md) | Loi cantonale sur la protection des données | LCPD | 2003-01-01 | 2007-07-01 |
+| [152.04](152.04%20Loi%20cantonale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LCPD%29.md) | Loi cantonale sur la protection des données | LCPD | 2003-01-01 | 2008-12-01 |
 | [152.041.1](152.041.1%20Ordonnance%20sur%20la%20communication%20de%20donn%C3%A9es%20personnelles%20%28OCDP%29.md) | Ordonnance sur la communication de données personnelles | OCDP | 2006-02-01 | 2006-02-01 |
 | [152.05](152.05%20Loi%20sur%20les%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%20personnelles%20%28LFDP%29.md) | Loi sur les fichiers centralisés de données personnelles | LFDP | 2007-07-01 | 2007-07-01 |
 | [152.051](152.051%20Ordonnance%20sur%20la%20plate-forme%20des%20syst%C3%A8mes%20des%20registres%20communaux%20%28O%20GERES%29.md) | Ordonnance sur la plate-forme des systèmes des registres communaux | O GERES | 2008-06-01 | 2008-06-01 |
