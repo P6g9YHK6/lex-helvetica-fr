@@ -3,8 +3,8 @@ sr: "453"
 title: "Ordonnance du 18 avril 2007 sur la conservation des espèces (OCE)"
 short: "OCE"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20070701/fr"
-version_date: "2007-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20081201/fr"
+version_date: "2008-12-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2007-04-18"
 in_force_since: "2007-07-01"
@@ -15,19 +15,20 @@ source_format: "pdf-a"
 
 ## (OCE)
 
-du 18 avril 2007 (Etat le 1<sup>er</sup> juillet 2007)
+du 18 avril 2007 (Etat le 1<sup>er</sup> décembre 2008)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 9, al. 2, de la loi fédérale du 9 mars 1978 sur la protection des animaux (LPA)[^oce-1], vu l’art. 9, al. 2, de la loi du 20 juin 1986 sur la chasse[^oce-2], vu l’art. 6, al. 3, de la loi fédérale du 21 juin 1991 sur la pêche[^oce-3], vu l’art. 20, al. 3, de la loi du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^oce-4], en application de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (convention)[^oce-5],
+vu l’art. 14, al. 1, de la loi fédérale du 16 décembre 2005 sur la protection des animaux[^oce-1],[^oce-2] vu l’art. 9, al. 2, de la loi du 20 juin 1986 sur la chasse[^oce-3], vu l’art. 6, al. 3, de la loi fédérale du 21 juin 1991 sur la pêche[^oce-4], vu l’art. 20, al. 3, de la loi du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^oce-5], en application de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (convention)[^oce-6],
 
 arrête:
 
 [^oce-1]: RS 455 
-[^oce-2]: RS 922.0 
-[^oce-3]: RS 923.0 
-[^oce-4]: RS 451 
-[^oce-5]: RS 0.453 
+[^oce-2]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4619). 
+[^oce-3]: RS 922.0 
+[^oce-4]: RS 923.0 
+[^oce-5]: RS 451 
+[^oce-6]: RS 0.453 
 
 ## Section 1 Dispositions générales
 
@@ -69,8 +70,8 @@ Définitions
 - c. Commission technique: l’autorité scientifique au sens de l’art. IX, par. 1, let. b, de la convention;
 - d. Centre de protection: une institution désignée par l’OVF, où des animaux vivants ou des plantes séquestrés ou confisqués sont gardés provisoirement ou durablement;
 - e. Personne assujettie à l’obligation de déclarer: toute personne qui a l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^art_3-2];
-- f. Importation: le transport de spécimens dans le territoire suisse, y compris les enclaves douanières suisses (Samnaun et Sampuoir) et les enclaves douanières étrangères (Principauté de Liechtenstein, Büsingen et Campione);
-- g. Transit: le transport de spécimens à travers le territoire douanier suisse; h. Exportation: le transport d’animaux et de produits animaux vers le territoire douanier étranger;
+- f. Importation: le transport de spécimens dans le territoire suisse, y compris les enclaves douanières suisses (Samnaun et Sampuoir) et les enclaves douanières étrangères (Principauté de Liechtenstein, Büsingen et Campione); g. Transit: le transport de spécimens à travers le territoire douanier suisse;
+- h. Exportation: le transport d’animaux et de produits animaux vers le territoire douanier étranger;
 - i. Bureau de douane: le bureau de douane fixé par l’OVF d’entente avec l’Administration fédérale des douanes.
 
 <sup>2</sup> Au surplus, la présente ordonnance utilise les termes mentionnés à l’art. I de la convention.
@@ -242,7 +243,9 @@ Conditions spéciales
 
 <sup>2</sup> L’importation, le transit et l’exportation de spécimens visés à l’art. 8, al. 1, let. d, requièrent un certificat de l’autorité de la chasse ou de la protection de la nature du pays d’origine attestant leur acquisition légale.
 
-<sup>3</sup> L’importation des animaux vivants, dont la détention est soumise à autorisation au sens de l’art. 6 de la loi du 9 mars 1978 sur la protection des animaux ou au sens de l’art. 10 de la loi du 20 juin 1986 sur la chasse, n’est admise que sur présentation d’une telle autorisation de détention.
+<sup>3</sup> L’importation d’animaux vivants qui ne peuvent être détenus que moyennant une autorisation selon l’art. 7, al. 3, de la loi fédérale du 16 décembre 2005 sur la protection des animaux ou l’art. 10 de la loi du 20 juin 1986 sur la chasse, n’est autorisée que si ladite autorisation de détention est présentée.[^art_18-1]
+
+[^art_18-1]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4619). 
 
 ### Art. 19 <a id="art-19"></a>
 
@@ -296,6 +299,14 @@ Déclaration au bureau de douane
 
 ## Section 3 Organisation de l’exécution
 
+### Art. 22a[^art_22a-1] <a id="art-22a"></a>
+
+DFE
+
+Le DFE décide des modifications des annexes I et II de la Convention ainsi que du dépôt, du retrait ou de la modification de réserves au sujet d’espèces inscrites aux annexes I et II de la Convention.
+
+[^art_22a-1]: Introduit par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4619). 
+
 ### Art. 23 <a id="art-23"></a>
 
 OVF
@@ -322,13 +333,16 @@ Organes de contrôle
 
 <sup>1</sup> Les organes de contrôle sont:
 
-- a. le Service vétérinaire de frontière;
-- b. le Service des contrôles CITES;
+- a.[^art_24-1] l'OVF;
+- b. …[^art_24-2]
 - c. le Service phytosanitaire;
 - d. l’Administration des douanes;
 - e. les organes d’exécution cantonaux de la législation sur la chasse, la nature et de la protection du paysage, la pêche, la protection des animaux, les épizooties et les denrées alimentaires, dans la mesure où l’OVF leur confie des missions d’exécution au cas par cas.
 
 <sup>2</sup> L’Administration des douanes peut demander aux autres organes de contrôle cités à l’al. 1 de la seconder dans l’exécution de ses tâches.
+
+[^art_24-1]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4619). 
+[^art_24-2]: Abrogée par le ch. I de l’O du 26 sept. 2008, avec effet au 1er déc. 2008 (RO 2008 4619). 
 
 ### Art. 25 <a id="art-25"></a>
 
@@ -369,7 +383,8 @@ Tâches des bureaux de douane
 
 <sup>2</sup> Le bureau de douane veille à ce que les lots déclarés:
 
-- a. soient acheminés vers les organes de contrôle désignés par l’OVF dans la mesure où l’art. 29, al. 1, le prévoit, et b. ne quittent l’emplacement officiel, que: 1. si les émoluments visés à l’art. 40 sont payés ou si leur paiement est assuré, et
+- a. soient acheminés vers les organes de contrôle désignés par l’OVF dans la mesure où l’art. 29, al. 1, le prévoit, et
+- b. ne quittent l’emplacement officiel, que: 1. si les émoluments visés à l’art. 40 sont payés ou si leur paiement est assuré, et
 - 2. si le contrôle ordonné par le bureau de douane a été effectué et si les lots ont été libérés.
 
 ### Art. 29 <a id="art-29"></a>
@@ -471,13 +486,15 @@ Confiscation
 <sup>1</sup> L’OVF confisque les lots:
 
 - a. si l’émission de permis et de certificats n’est pas possible au regard des dispositions de la convention, ou
-- b. si les documents manquants ne sont pas présentés dans le délai imparti par les organes de contrôle.
+- b. si les documents manquants ne sont pas présentés dans le délai imparti par les organes de contrôle;
+- c.[^art_36-1] s’il s’agit d’un bien sans maître.
 
 <sup>2</sup> Les spécimens confisqués sont renvoyés au pays exportateur après l’avoir consulté et aux frais de celui-ci ou transportés dans un centre de protection ou dans un autre endroit que l’OVF juge approprié et conforme aux buts visés par la convention.
 
-<sup>3</sup> Lorsque l’élimination de spécimens confisqués s’impose, les dispositions de l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux[^art_36-1] sont applicables.
+<sup>3</sup> Lorsque l’élimination de spécimens confisqués s’impose, les dispositions de l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux[^art_36-2] sont applicables.
 
-[^art_36-1]: RS 916.441.22  
+[^art_36-1]: Introduite par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4619). 
+[^art_36-2]: RS 916.441.22  
 
 ### Art. 37 <a id="art-37"></a>
 
