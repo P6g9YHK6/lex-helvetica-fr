@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [173.32.5](173.32.5%20Tarif%20des%20frais%20judiciaires%20per%C3%A7us%20par%20la%20Cour%20constitutionnelle%20%28TCCstelle%29.md) | Tarif des frais judiciaires perçus par la Cour constitutionnelle | TCCstelle | 2005-01-01 | 2008-01-01 |
 | [173.33](173.33%20Loi%20sur%20la%20r%C3%A9mun%C3%A9ration%20et%20les%20pensions%20des%20juges%20cantonaux%20%28Lr-JC%29.md) | Loi sur la rémunération et les pensions des juges cantonaux | Lr-JC | 2005-03-01 | 2008-01-01 |
 | [173.36](173.36%20Loi%20sur%20la%20juridiction%20et%20la%20proc%C3%A9dure%20administratives%20%28LJPA%29.md) | Loi sur la juridiction et la procédure administratives | LJPA | 2005-05-01 | 2008-01-01 |
-| [173.36.1.1](173.36.1.1%20Tarif%20des%20frais%20judiciaires%20en%20mati%C3%A8re%20de%20droit%20administratif%20et%20public%20%28TFJAP%29.md) | Tarif des frais judiciaires en matière de droit administratif et public | TFJAP | 1998-08-01 | 2008-01-01 |
 | [173.36.5.1](173.36.5.1%20Tarif%20des%20frais%20judiciaires%20en%20mati%C3%A8re%20de%20droit%20administratif%20et%20public%20%28TFJAP%29.md) | Tarif des frais judiciaires en matière de droit administratif et public | TFJAP | 2008-01-01 | 2008-01-01 |
 | [173.38.1](173.38.1%20R%C3%A8glement%20organique%20du%20Tribunal%20neutre%20%28ROTN%29.md) | Règlement organique du Tribunal neutre | ROTN | 2006-03-01 | 2006-03-01 |
 | [173.38.1.1](173.38.1.1%20Tarif%20des%20frais%20judiciaires%20per%C3%A7us%20par%20le%20Tribunal%20neutre%20%28TFTN%29.md) | Tarif des frais judiciaires perçus par le Tribunal neutre | TFTN | 2008-04-15 | 2008-04-15 |
