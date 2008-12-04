@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [360.1](360.1%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20t%C3%A2ches%20de%20police%20judiciaire%20au%20sein%20de%20l%27Office%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 30 novembre 2001 concernant l'exécution de tâches de police judiciaire au sein de l'Office fédéral de la police |  | 2002-01-01 | 2008-12-05 ([RO 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [360.2](360.2%20Ordonnance%20sur%20le%20Syst%C3%A8me%20national%20d%E2%80%99enqu%C3%AAte%20%28Ordonnance%20SNE%29.md) | Ordonnance du 15 octobre 2008 sur le Système national d’enquête (Ordonnance SNE) |  | 2008-12-05 | 2008-12-05 ([RO 2008 4971](https://fedlex.data.admin.ch/eli/oc/2008/697)) |
 | [361](361%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20syst%C3%A8mes%20d%27information%20de%20police%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28LSIP%29.md) | Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP) | LSIP | 2008-12-05 | 2008-12-05 ([RO 2008 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)) |
+| [361.0](361.0%20Ordonnance%20sur%20le%20syst%C3%A8me%20de%20recherches%20informatis%C3%A9es%20de%20police%20%28Ordonnance%20RIPOL%29.md) | Ordonnance du 15 octobre 2008 sur le système de recherches informatisées de police (Ordonnance RIPOL) |  | 2008-12-05 | 2008-12-05 ([RO 2008 5013](https://fedlex.data.admin.ch/eli/oc/2008/699)) |
 | [361.2](361.2%20Ordonnance%20sur%20le%20syst%C3%A8me%20informatis%C3%A9%20de%20gestion%20et%20d%27indexation%20de%20dossiers%E2%80%A6%20%28Ordonnance%20IPAS%29.md) | Ordonnance du 21 novembre 2001 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS) |  | 2002-01-01 | 2006-04-01 ([RO 2006 945](https://fedlex.data.admin.ch/eli/oc/2006/170)) |
 | [361.3](361.3%20Ordonnance%20sur%20le%20traitement%20des%20donn%C3%A9es%20signal%C3%A9tiques%20biom%C3%A9triques.md) | Ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques |  | 2002-01-01 | 2008-12-05 ([RO 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [362](362%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20et%20mise%20en%20%C5%93uvre%20des%20accords%20bilat%C3%A9raux%20d%27association%20%C3%A0%20l%27Espace%E2%80%A6.md) | Arrêté fédéral du 17 décembre 2004 portant approbation et mise en uvre des accords bilatéraux d'association à l'Espace Schengen et à l'Espace Dublin |  | 2008-03-01 | 2008-06-01 ([RO 2008 2179](https://fedlex.data.admin.ch/eli/oc/2008/318)) |
