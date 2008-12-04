@@ -3,8 +3,8 @@ sr: "360"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20081205/fr"
+version_date: "2008-12-05"
 type: "Loi fédérale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LOC[^loc1-1]
 
-du 7 octobre 1994 (Etat le 27    décembre 2006)
+du 7 octobre 1994 (Etat le 5    décembre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -94,7 +94,7 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 <sup>1</sup> L’Office central de lutte contre le crime organisé est notamment chargé de démasquer les organisations criminelles telles qu’elles sont définies à l’art. 260<sup>ter</sup> du code pénal[^art_7-1]et de lutter contre les infractions commises par ces organisations.
 
-<sup>2</sup> Il a également pour tâche de découvrir et de combattre les infractions économiques sur lesquelles le procureur général peut enquêter en vertu de l’art. 340<sup>bis</sup> du code pénal.[^art_7-2]
+<sup>2</sup> Il a également pour tâche de découvrir et de combattre les infractions économiques sur lesquelles le procureur général peut enquêter en vertu de l’art. 340<sup>bis 7</sup> du code pénal.[^art_7-2]
 
 <sup>3</sup> Dans le cadre de l’exécution de demandes d’entraide judiciaire impliquant la recherche de preuves, il peut être chargé de l’administration des preuves, conformément à la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_7-3].[^art_7-4]
 
@@ -133,24 +133,9 @@ Les cantons doivent signaler à temps à l’office central toute poursuite pén
 
 ## Section 4 Traitement de données personnelles
 
-### Art. 11 Systèmes de traitement des données <a id="art-11"></a>
+### Art. 11 et 12[^art_11-1] <a id="art-11"></a>
 
-<sup>1</sup> Les Offices centraux de police criminelle de la Confédération gèrent un système informatisé commun en vue d’accomplir les tâches qui leur sont confiées. Dans ce système, les données sont répertoriées en fonction de différentes catégories criminologiques. Le droit d’accès à chacune de ces catégories doit être octroyé en fonction du degré de nécessité qui fonde la collaboration entre les différents offices centraux au sens de la présente loi.[^art_11-1]
-
-<sup>2</sup> A l’aide de ce système, des données sensibles et des profils de la personnalité au sens de la loi fédérale du 19 juin 1992[^art_11-2] sur la protection des données (LPD) peuvent être exploitées, à condition et aussi longtemps qu’ils s’avèrent nécessaires à l’exécution des tâches incombant à celui-ci.
-
-<sup>3</sup> Dans le système de traitement des données, les informations recueillies avant l’ouverture d’une enquête de police judiciaire et les données de la police judiciaire de la Confédération et des cantons doivent être exploitées séparément. Ce système de traitement des données doit être géré séparément des autres systèmes de la police et de l’administration.
-
-<sup>4</sup> Le traitement par l’office central de données personnelles résultant d’enquêtes pénales en cours est régi par le droit fédéral sur la protection des données.
-
-[^art_11-1]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367 1368; FF 1997 IV 1149). 
-[^art_11-2]: RS 235.1 
-
-### Art. 12 Participation des cantons <a id="art-12"></a>
-
-<sup>1</sup> Les services cantonaux qui, dans le cadre de leurs attributions, collaborent avec l’office, sont autorisés à accéder directement, par une procédure d’appel, au système de traitement des données de ce dernier pour autant que soient prises les mesures de protection et de sécurité nécessaires.
-
-<sup>2</sup> Le Conseil fédéral peut prévoir que les services cantonaux introduisent eux-mêmes des données.
+[^art_11-1]: Abrogés par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361). 
 
 ### Art. 13 Communication de données personnelles <a id="art-13"></a>
 
@@ -162,20 +147,9 @@ Les cantons doivent signaler à temps à l’office central toute poursuite pén
 - b. qu’une demande suisse de renseignements doit être motivée;
 - c. que la communication est dans l’intérêt de la personne concernée et que celle-ci y a consenti ou que les circonstances permettent de présumer son accord.
 
-### Art. 14 <a id="art-14"></a>
+### Art. 14[^art_14-1] <a id="art-14"></a>
 
-Information des personnes concernées et communication de renseignements
-
-<sup>1</sup> Les données personnelles peuvent être recueillies à l’insu de la personne concernée si cela est nécessaire pour ne pas compromettre l’aboutissement de la procédure pénale. Si des données sont recueillies à l’insu de la personne concernée, celle-ci doit en être informée ultérieurement, pour autant que ne s’y opposent pas des intérêts importants liés à la poursuite pénale et que cela n’entraîne pas un volume de travail excessif.
-
-<sup>2</sup> Toute personne peut exiger du Préposé fédéral à la protection des données et à la transparence[^art_14-1] qu’il vérifie si des données la concernant sont traitées conformément au droit par un office central. Le Préposé fédéral à la protection des données et à la transparence communique au requérant une réponse au libellé, toujours identique, selon laquelle aucune donnée le concernant n’a été traitée illégalement, ou qu’il a adressé à l’office central la recommandation de remédier à une erreur commise dans le traitement des données.
-
-<sup>3</sup> Il ne peut être fait usage d’aucune voie de droit envers cette communication. La personne concernée peut cependant exiger que le président de la cour du Tribunal administratif fédéral qui est compétente en matière de protection des données examine la communication du Préposé fédéral à la protection des données et à la transparence ou les modalités d’exécution de la recommandation qu’il a émises. Le président communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.[^art_14-2]
-
-<sup>4</sup> Les personnes recensées ayant déposé une demande de renseignements sont renseignées dès lors que les intérêts liés à la procédure pénale n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la loi sur la protection des données, pour autant que cela n’entraîne pas un volume de travail excessif.
-
-[^art_14-1]: Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte. 
-[^art_14-2]: Nouvelle teneur selon le ch. I 7 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral  (RO 2006 5599; FF 2006 7351). 
+[^art_14-1]: Abrogé par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361). 
 
 ## Section 5 Dispositions finales
 
@@ -193,6 +167,8 @@ Le Conseil fédéral règle par voie d’ordonnance:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 199519
+<sup>7</sup> Actuellement «art. 337» 
 
-<sup>19</sup> ACF du 22 fév. 1995 (RO 1995 880) 
+Date de l’entrée en vigueur: 15 mars 199518
+
+<sup>18</sup> ACF du 22 fév. 1995 (RO 1995 880) 
