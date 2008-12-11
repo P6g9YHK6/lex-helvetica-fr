@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [514.51](514.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20mat%C3%A9riel%20de%20guerre%20%28LFMG%29.md) | Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG) | LFMG | 1998-04-01 | 2008-08-01 ([RO 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
+| [514.51](514.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20mat%C3%A9riel%20de%20guerre%20%28LFMG%29.md) | Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG) | LFMG | 1998-04-01 | 2008-12-12 ([RO 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [514.511](514.511%20Ordonnance%20sur%20le%20mat%C3%A9riel%20de%20guerre%20%28OMG%29.md) | Ordonnance du 25 février 1998 sur le matériel de guerre (OMG) | OMG | 1998-04-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [514.54](514.54%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%20et%20les%20munitions%20%28Loi%20sur%20les%20armes%2C%20LArm%29.md) | Loi fédérale du 20 juin 1997 sur les armes, les accessoires d'armes et les munitions (Loi sur les armes, LArm) | LArm | 1999-01-01 | 2008-12-12 ([RO 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [514.541](514.541%20Ordonnance%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%20et%20les%20munitions%20%28Ordonnance%20sur%20les%20armes%2C%20OArm%29%20%281998%29.md) | Ordonnance du 21 septembre 1998 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm) | OArm | 1999-01-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
