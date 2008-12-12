@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -14,10 +14,7 @@
 | [I 4 07](I%204%2007%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20contrats-cadres%20de%20baux%20%C3%A0%20loyer%20et%20leur%E2%80%A6%20%28LaLCBL%29.md) | Loi d'application de la loi fédérale sur les contrats-cadres de baux à loyer et leur déclaration de force obligatoire générale | LaLCBL | 1997-11-15 | 1997-11-15 |
 | [I 4 10](I%204%2010%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28LGFL%29.md) | Loi protégeant les garanties fournies par les locataires | LGFL | 1994-01-01 | 2007-01-27 |
 | [I 4 10.01](I%204%2010.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20locataires%20%28RGFL%29.md) | Règlement d’exécution de la loi protégeant les garanties fournies par les locataires | RGFL | 1986-10-23 | 1986-10-23 |
-| [I 4 25](I%204%2025%20Loi%20destin%C3%A9e%20%C3%A0%20assurer%20la%20construction%20de%20logements%20salubres%20et%20%C3%A9conomiques%20%28LCLSE%29.md) | Loi destinée à assurer la construction de logements salubres et économiques | LCLSE | 2001-01-01 | 2006-02-28 |
 | [I 4 25.04](I%204%2025.04%20R%C3%A8glement%20concernant%20l%27exemption%20d%27imp%C3%B4ts%20des%20capitaux%20investis%20dans%20la%20construction%20d%27immeubles.md) | Règlement concernant l'exemption d'impôts des capitaux investis dans la construction d'immeubles |  | 1960-05-06 | 1960-05-06 |
-| [I 4 30](I%204%2030%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%20de%20logements%20%28LaLECL%29.md) | Loi d'application de la loi fédérale concernant l'encouragement à la construction de logements | LaLECL | 1983-01-01 | 1983-01-01 |
-| [I 4 35](I%204%2035%20Loi%20d%27application%20de%20l%27arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%E2%80%A6%20%28LaAECL%29.md) | Loi d'application de l'arrêté fédéral concernant l'encouragement à la construction de logements à caractère social | LaAECL | 1982-01-01 | 1982-01-01 |
 | [I 4 35.04](I%204%2035.04%20R%C3%A8glement%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%20de%20logements%20%C3%A0%20caract%C3%A8re%20social%20%28RECL%29.md) | Règlement concernant l'encouragement à la construction de logements à caractère social | RECL | 1994-01-01 | 2007-01-01 |
 | [I 4 40](I%204%2040%20Loi%20pour%20un%20plan%20d%27urgence-logements%20%28LPUL%29.md) | Loi pour un plan d'urgence-logements | LPUL | 1991-08-17 | 1991-08-17 |
 | [I 4 45.03](I%204%2045.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20consignation%20du%20loyer%20%28RConsign%29.md) | Règlement relatif à la consignation du loyer | RConsign | 1990-07-01 | 1990-07-01 |
