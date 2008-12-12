@@ -4,99 +4,160 @@ nr: "G 2 05"
 title: "Loi d’application des dispositions fédérales en matière de protection civile"
 short: "LProCi"
 link: "https://www.lexfind.ch/fe/de/tol/31024"
-version_date: "1996-07-20"
+version_date: "2008-12-13"
 type: "Loi"
 in_force_since: "1996-07-20"
 source_format: "pdf"
 ---
 
-# Loi d'application des dispositions fédérales sur la protection civile (LaLPCi)
+# Loi d’application des dispositions fédérales en matière de protection civile (LProCi)
 
 Tableau historique
 
-du 23 mai 1996
+du 9 octobre 2008
 
-(Entrée en vigueur : 20 juillet 1996)
+(Entrée en vigueur : 13 décembre 2008)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection civile, du 17 juin 1994 (ci-après : loi fédérale); vu la loi fédérale sur les constructions de protection civile, du 4 octobre 1963, modifiée le 17 juin 1994, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002 (ci-après : loi fédérale), et ses ordonnances d’exécution, décrète ce qui suit :
 
-## Chapitre I Généralités
+## Chapitre I Dispositions générales
 
-### Art. 1 Autorités compétentes <a id="art-1"></a>
+### Art. 1 But <a id="art-1"></a>
 
-Le Conseil d'Etat est chargé d'exécuter les dispositions fédérales en matière de protection civile et désigne le département compétent (ci-après : le département).
+La présente loi a pour but de régler les modalités d'exécution des compétences du canton en matière de protection civile, conformément à la loi fédérale.
 
 ### Art. 2 Obligations des communes <a id="art-2"></a>
 
-1 Les communes doivent organiser la protection civile. 2 Le département peut constituer une seule organisation groupant plusieurs communes.
+1 Les communes doivent mettre en place leurs organisations de protection civile. 2 Le département peut constituer des organisations régionales de protection civile regroupant plusieurs communes, après consultation de celles-ci.
 
 ## Chapitre II Organisation générale
 
 ### Art. 3 Structures <a id="art-3"></a>
 
-Sont constitués :
+La protection civile sur le territoire du canton comprend une organisation cantonale de protection civile, des organisations régionales et communales de protection civile et, si nécessaire, des organisations de protection civile dans des établissements d'importance stratégique.
 
-- a) un premier échelon composé d'une organisation de protection civile cantonale;
-- b) un deuxième échelon composé des organisations de protection civile des communes et groupements de communes. Les établissements d'une importance particulière peuvent, sous réserve de l'approbation du Conseil d'Etat, se doter d'une organisation de protection civile qui sera assimilée à celle d'une commune.
+### Art. 4 Organisation cantonale <a id="art-4"></a>
 
-### Art. 4 Premier échelon <a id="art-4"></a>
+1 L’organisation cantonale de protection civile comprend un état-major et des formations particulières. 2 Sa direction est assumée par un chef cantonal assisté de suppléants.
 
-1 L'organisation de protection civile cantonale comprend des moyens de sauvetage, de secours, d'assistance et de logistique. 2 Sa direction est assumée par un chef cantonal assisté de suppléants et d'un état-major.
+### Art. 5 Organisations régionales et communales <a id="art-5"></a>
 
-### Art. 5 Deuxième échelon <a id="art-5"></a>
+1 Les organisations régionales et communales de protection civile comprennent plusieurs domaines d’activité et doivent constituer des détachements d’engagement rapide. 2 Leur direction est assumée par un commandant de l’organisation de protection civile assisté d’un suppléant.
 
-1 L'organisation de protection civile des communes et des groupements de communes comprend divers services. 2 Sa direction est assumée par un chef de l'organisation de protection civile assisté de suppléants et d'un état-major.
+### Art. 6 Office <a id="art-6"></a>
 
-### Art. 6 Nominations <a id="art-6"></a>
+1 Les communes instituent un office de la protection civile pour chaque organisation de protection civile. 2 Cet office est l’organe administratif de l’organisation de protection civile.
 
-1 Le Conseil d'Etat nomme le chef cantonal et ses suppléants. 2 Les autorités exécutives de la commune ou du groupement de communes nomment le chef de l'organisation de protection civile et ses suppléants en fonction de leurs compétences et veillent à une bonne représentativité des différentes composantes des communes. 3 Les directions des établissements d'une importance particulière nomment le chef de l'organisation de protection civile et ses suppléants.
+### Art. 7 Etablissements d’importance stratégique <a id="art-7"></a>
 
-## Chapitre III Instruction
+1 Le Conseil d’Etat décide de la création d’organisations de protection civile dans des établissements d’importance stratégique. 2 Ces organisations de protection civile ont le même statut que les organisations communales de protection civile.
 
-### Art. 7 Généralités <a id="art-7"></a>
+## Chapitre III Personnel
 
-1 Le service cantonal de la protection civile (ci-après : le service) organise tous les cours prescrits par la législation fédérale pour l'organisation cantonale. 2 Le service organise pour toutes les communes ou groupements de communes, excepté la Ville de Genève, tous les cours prescrits par la législation fédérale sauf les rapports d'incorporation, les cours de répétition et les rapports annuels.
+### Art. 8 Nomination <a id="art-8"></a>
 
-## Chapitre IV Intervention
+1 Le Conseil d’Etat nomme le chef cantonal et ses suppléants. 2 Le chef du département nomme, sur proposition des autorités communales et après consultation du chef cantonal, les commandants des organisations régionales et communales de protection civile et leurs suppléants. 3 Le chef du département nomme, sur proposition de la direction de l’établissement concerné et après consultation du chef cantonal, les commandants des organisations de protection civile des établissements d’importance stratégique.
 
-### Art. 8 Intervention <a id="art-8"></a>
+### Art. 9 Effectifs <a id="art-9"></a>
 
-1 La direction de l'intervention des éléments de la protection civile incombe aux chefs des organisations de protection civile, lorsqu'une commune ou un seul groupement de communes est engagé. 2 Dès que l'ampleur de l'événement implique l'engagement de plusieurs communes ou groupements de communes, le chef cantonal assume la coordination et la direction de l'ensemble des éléments de la protection civile. 3 En cas d'application du plan ISIS, l'intervention des éléments de la protection civile sera coordonnée avec les responsables de ce plan, respectivement le chef de l'état-major cantonal de crise.
+Le département définit les effectifs réglementaires des organisations de protection civile, conformément aux directives fédérales.
 
-### Art. 9 Mise sur pied <a id="art-9"></a>
+### Art. 10 Tenue des contrôles <a id="art-10"></a>
 
-1 Il appartient au département de mettre sur pied l'organisation de protection civile cantonale et celle des communes et groupements de communes, au sens de l'article 13, alinéa 1, lettre b, de la loi fédérale. 2 Les autorités exécutives communales sont compétentes pour mettre sur pied les organisations communales de protection civile, au sens de l'article 13, alinéa 1, lettre c, de la loi fédérale.
+Le département et les organisations de protection civile assurent la tenue des contrôles qui leur incombent, en application de la législation fédérale et cantonale en la matière.
 
-## Chapitre V Subventions et frais
+### Art. 11 Instruction <a id="art-11"></a>
 
-### Art. 10 Subventions <a id="art-10"></a>
+1 Le département organise et dispense l’instruction de base ainsi que l'instruction des cadres et spécialistes. Il peut participer à l’organisation et exceptionnellement assurer des cours de répétition. 2 Les organisations de protection civile organisent et assurent leurs cours de répétition respectifs.
 
-1 Le Conseil d'Etat fixe annuellement les subventions cantonales en matière de protection civile, sous réserve de l'approbation du Grand Conseil. 2 En cas de lacune du droit cantonal régissant ces aides financières, le droit fédéral s'applique à titre supplétif. 3 Le calcul des subventions cantonales est fondé sur les frais retenus pour déterminer les subventions fédérales.
+## Chapitre IV Mise sur pied et intervention
 
-## Chapitre VI Responsabilité civile et voies de recours
+### Art. 12 Engagement <a id="art-12"></a>
 
-### Art. 11 Prétentions pécuniaires <a id="art-11"></a>
+Les organisations de protection civile sont engagées en cas de catastrophe ou de situation d’urgence, pour des travaux de remise en état, pour des interventions au profit de la collectivité et en cas de conflit armé.
 
-1 Le Tribunal administratif connaît en instance unique des prétentions fondées sur l'article 65, alinéa 1, de la loi fédérale. 2 Il connaît également des prétentions de nature pécuniaire fondées sur l'article 15 de la loi fédérale sur les constructions de protection civile, du 4 octobre 1963.
+### Art. 13 Compétences de mise sur pied <a id="art-13"></a>
 
-### Art. 12 Recours <a id="art-12"></a>
+1 Le département est compétent pour mettre sur pied les organisations de protection civile en vue d’interventions sur le territoire du canton, d’un autre canton ou dans une région frontalière. 2 Les autorités exécutives communales peuvent mettre sur pied leur organisation de protection civile en vue d’interventions sur le territoire de leur commune. 3 Les dispositions fédérales en matière de conflit armé et d’aide en cas de catastrophe à l’étranger sont réservées.
 
-1 Le service statue en dernier ressort sur les recours concernant la procédure d'incorporation, de libération et d'exclusion (art. 19 de la loi fédérale), ainsi que sur les exemptions. 2 Le Tribunal administratif est l'autorité compétente pour connaître de tous les autres recours contre les décisions prises en application de l'article 64 de la loi fédérale et celles du département compétent, du chef cantonal de la protection civile, sauf dans les cas mentionnés à l'alinéa 1. 3 Le Tribunal administratif est l'autorité compétente pour connaître des recours contre les décisions prises en application de la loi fédérale sur les constructions de protection civile, du 4 octobre 1963, qui ne concernent pas des prétentions pécuniaires.
+### Art. 14 Direction de l’intervention <a id="art-14"></a>
 
-## Chapitre VII Dispositions finales et transitoires
+1 La direction de l’intervention des éléments de la protection civile incombe aux commandants des organisations de protection civile lorsque leur organisation est engagée. 2 Dès que l’ampleur de l’événement implique l’engagement de plusieurs organisations de protection civile, le chef cantonal assume la coordination et la direction de l’ensemble des éléments de la protection civile.
 
-### Art. 13 Règlement d'application <a id="art-13"></a>
+### Art. 15 Plan cantonal de crise <a id="art-15"></a>
 
-Le Conseil d'Etat édicte le règlement d'application de la présente loi.
+En cas de mise en œuvre du plan cantonal de crise, la coordination des éléments de la protection civile est réglée conformément à ce plan.
 
-### Art. 14 Clause abrogatoire <a id="art-14"></a>
+### Art. 16 Intervention au profit de la collectivité <a id="art-16"></a>
 
-La loi d'application des dispositions fédérales sur la protection civile, du 17 avril 1980, est abrogée.
+1 Le département est compétent pour statuer sur les demandes d’intervention au profit de la collectivité au niveau cantonal et communal. 2 Sauf circonstances imprévisibles, ces demandes doivent lui parvenir 6 mois avant l’intervention envisagée.
+
+## Chapitre V Matériel
+
+### Art. 17 Matériel cantonal standardisé <a id="art-17"></a>
+
+1 Le département fixe des normes uniformes pour les équipements et le matériel utilisés par les organisations de protection civile et, à cet effet, établit une liste du matériel cantonal standardisé. 2 Un groupe technique est chargé d'assister le département dans l'accomplissement des tâches mentionnées à l'alinéa 1. Ce groupe technique dont la composition est fixée par règlement, comprend des représentants du département, des communes et des organisations de protection civile genevoises. Ses membres sont désignés par le chef du département. 3 Les organisations de protection civile doivent disposer de ce matériel. 4 Le département assure la planification et la coordination d’achats centralisés du matériel cantonal standardisé.
+
+### Art. 18 Entretien <a id="art-18"></a>
+
+Les organisations de protection civile assurent l’entretien et le stockage de leur matériel respectif, selon les prescriptions fédérales et cantonales.
+
+## Chapitre VI Mesures administratives
+
+### Art. 19 Remise en état et réparation des abris <a id="art-19"></a>
+
+1 Si des défauts sont constatés dans un ouvrage, le département notifie aux intéressés, par lettre recommandée, les mesures qu’il ordonne et fixe un délai pour l’exécution. 2 En cas de non respect des mesures prescrites, des travaux d’office sont exécutés aux frais du propriétaire de l’ouvrage. 3 Si l’adaptation aux mesures prescrites entraîne des dépenses disproportionnées, le département notifie au propriétaire une décision l’astreignant à verser une contribution de remplacement pour chaque place protégée faisant défaut.
+
+### Art. 20 Défaut de places protégées <a id="art-20"></a>
+
+Si des places protégées font défaut, en violation de l’autorisation de construire délivrée, une contribution de remplacement est mise à la charge du propriétaire.
+
+## Chapitre VII Dispositions financières
+
+### Art. 21 Emoluments <a id="art-21"></a>
+
+Le Conseil d’Etat fixe le montant de l’émolument dû par les propriétaires pour les contrôles des ouvrages de protection induits par leur carence et effectués par le département.
+
+### Art. 22 Contributions de remplacement <a id="art-22"></a>
+
+Le montant des contributions de remplacement dues par des propriétaires qui n’ont pas construit des places protégées ou qui en ont été dispensés, au sens des dispositions fédérales et cantonales, est fixé forfaitairement par le département, conformément aux prescriptions de la Confédération.
+
+### Art. 23 Répartition entre l'Etat et les communes <a id="art-23"></a>
+
+La répartition des frais en matière de protection civile entre le canton et les communes est fixée comme suit : ⅓ pour le canton et ⅔ pour les communes.
+
+## Chapitre VIII Responsabilité civile et voies de recours
+
+### Art. 24 Prétentions pécuniaires <a id="art-24"></a>
+
+1 Le Tribunal administratif connaît en instance unique des prétentions visées par l’article 67, alinéa 1, de la loi fédérale. 2 Il est également l’autorité compétente pour connaître des recours en matière de contributions de remplacement.
+
+### Art. 25 Recours <a id="art-25"></a>
+
+1 Les décisions en matière d’incorporation, libération anticipée, exclusion et réintégration peuvent faire l’objet d’une opposition au département dans un délai de 10 jours. 2 Le Tribunal administratif est l’autorité compétente pour connaître de tous les autres recours en matière de protection civile et notamment contre les décisions prises sur opposition.
+
+### Art. 26 Répartition du dommage <a id="art-26"></a>
+
+Le canton et les communes supportent chacun la moitié des coûts des dommages dont ils sont responsables solidairement.
+
+## Chapitre IX Dispositions finales et transitoires
+
+### Art. 27 Règlement d’application <a id="art-27"></a>
+
+1 Le Conseil d’Etat édicte le règlement d’application de la présente loi. Il désigne le département chargé de l'application des dispositions fédérales et cantonales en matière de protection civile. 2 Il peut, par voie réglementaire, déléguer aux communes, consultées préalablement, des compétences opérationnelles de nature logistique, informatique ou administrative.
+
+### Art. 28 Clause abrogatoire <a id="art-28"></a>
+
+La loi d’application des dispositions fédérales sur la protection civile, du 23 mai 1996, est abrogée.
+
+### Art. 29 Entrée en vigueur <a id="art-29"></a>
+
+La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
-23.05.1996 20.07.1996
+09.10.2008 13.12.2008
 
-## L d’application des dispositions fédérales sur la protection civile
+## L d’application des dispositions fédérales en matière de protection civile
 
 Modification : néant
