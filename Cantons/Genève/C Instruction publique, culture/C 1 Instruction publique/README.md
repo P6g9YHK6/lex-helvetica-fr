@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 65](https://img.shields.io/badge/Actes-65-A3261F)
+![Actes: 64](https://img.shields.io/badge/Actes-64-A3261F)
 
 ## Actes
 
@@ -40,7 +40,6 @@
 | [C 1 12.03](C%201%2012.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20reprise%20des%20mesures%20de%20formation%20scolaire%20sp%C3%A9ciale%E2%80%A6%20%28RFSAI%29.md) | Règlement relatif à la reprise des mesures de formation scolaire spéciale de l'assurance-invalidité | RFSAI | 2008-01-01 | 2008-01-01 |
 | [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%E2%80%99%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d’études | AIRD | 1997-04-01 | 2008-01-01 |
 | [C 1 15.0](C%201%2015.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20la%20reconnaissance%E2%80%A6%20%28L-AIRD%29.md) | Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études | L-AIRD | 1995-01-01 | 2007-07-31 |
-| [C 1 15.04](C%201%2015.04%20Ordonnance%20du%20Conseil%20f%C3%A9d%C3%A9ral-R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directeurs%20cantonaux%E2%80%A6.md) | Ordonnance du Conseil fédéral/Règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique sur la reconnaissance des certificats de maturité gymnasiale |  | 1998-08-31 | 1998-08-31 |
 | [C 1 15.06](C%201%2015.06%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20en%20art%20visuel%20%28RRAV%29.md) | Règlement concernant la reconnaissance des diplômes en art visuel | RRAV | 1997-01-01 | 1997-01-01 |
 | [C 1 15.09](C%201%2015.09%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20travail%20social%20%28RRTS%29.md) | Règlement concernant la reconnaissance des diplômes des écoles supérieures de travail social | RRTS | 1997-07-01 | 1997-07-01 |
 | [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
