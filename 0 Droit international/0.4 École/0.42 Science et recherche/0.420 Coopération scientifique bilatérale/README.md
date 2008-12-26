@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.420.118](0.420.118%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Afrique%20du%20Sud%20relatif%20%C3%A0%20la%20coop%C3%A9ration%E2%80%A6%20%282007%29.md) | Accord du 7 décembre 2007 entre le Conseil fédéral suisse et le Gouvernement de la République d'Afrique du Sud relatif à la coopération scientifique et technologique |  | 2007-12-07 | 2007-12-07 ([RO 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
 | [0.420.281.1](0.420.281.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Cor%C3%A9e%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282008%29.md) | Accord du 6 mai 2008 entre le Conseil fédéral suisse et le Gouvernement de la République de Corée relatif à la coopération scientifique et technologique |  | 2008-05-26 | 2008-05-26 ([RO 2008 3671](https://fedlex.data.admin.ch/eli/oc/2008/478)) |
+| [0.420.341.1](0.420.341.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20et%20d%C3%A9mocratique%20d%27%C3%89thiopie%20relatif%E2%80%A6%20%282008%29.md) | Accord du 27 novembre 2008 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale et démocratique d'Éthiopie relatif au renforcement des capacités et aux partenariats de recherche entre institutions suisses et éthiopiennes dans le champ de la science et de la technologie |  | 2008-12-27 | 2008-12-27 ([RO 2009 291](https://fedlex.data.admin.ch/eli/oc/2009/50)) |
 | [0.420.454.1](0.420.454.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Italienne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282003%29.md) | Accord du 14 mai 2003 entre le Conseil fédéral suisse et le Gouvernement de la République Italienne relatif à la coopération scientifique et technologique (avec annexe) |  | 2006-05-16 | 2006-05-16 ([RO 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.463.1](0.420.463.1%20Accord%20avec%20le%20Gouvernement%20du%20Japon%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%20et%20technologique%20%282007%29.md) | Accord du 10 juillet 2007 entre le Conseil fédéral suisse et le Gouvernement du Japon relatif à la coopération scientifique et technologique |  | 2007-07-10 | 2007-07-10 ([RO 2007 3851](https://fedlex.data.admin.ch/eli/oc/2007/503)) |
 | [0.420.513.1](0.420.513.1%20Accord%20de%20coop%C3%A9ration%20scientifique%20et%20technologique%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20d%27une%20part%E2%80%A6%20%282007%29.md) | Accord du 25 juin 2007 de coopération scientifique et technologique entre la Confédération suisse d'une part, et la Communauté européenne et la Communauté européenne de l'énergie atomique, d'autre part (avec annexes et acte fin.) |  | 2008-02-28 | 2008-02-28 ([RO 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
