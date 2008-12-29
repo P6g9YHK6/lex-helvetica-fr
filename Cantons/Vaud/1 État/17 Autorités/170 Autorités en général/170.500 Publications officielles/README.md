@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [170.50](170.50%20ARR%C3%8AT%C3%89%20de%20mise%20en%20vigueur.md) | ARRÊTÉ de mise en vigueur |  | 2008-12-30 | 2008-12-30 |
 | [170.51](170.51%20LOI%20sur%20la%20l%C3%A9gislation%20vaudoise%20%28LLV%29.md) | LOI sur la législation vaudoise | LLV | 1977-06-07 | 1977-06-07 |
 | [170.52](170.52%20LOI%20sur%20la%20forme%20des%20lois%20et%20d%C3%A9crets%20%28LLD%29.md) | LOI sur la forme des lois et décrets | LLD | 1831-12-06 | 1831-12-06 |
 | [170.53](170.53%20LOI%20sur%20la%20promulgation%20des%20lois%2C%20d%C3%A9crets%20et%20arr%C3%AAt%C3%A9s%20%28LPLDA%29.md) | LOI sur la promulgation des lois, décrets et arrêtés | LPLDA | 1922-12-01 | 1922-12-01 |
