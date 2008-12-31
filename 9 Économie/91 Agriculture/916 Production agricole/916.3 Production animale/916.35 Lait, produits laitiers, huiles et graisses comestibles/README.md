@@ -2,15 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [916.350.1](916.350.1%20Ordonnance%20concernant%20le%20contingentement%20de%20la%20production%20laiti%C3%A8re%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant le contingentement de la production laitière (Ordonnance sur le contingentement laitier, OCL) | OCL | 1999-05-01 | 2008-05-01 ([RO 2008 371](https://fedlex.data.admin.ch/eli/oc/2008/97)) |
-| [916.350.2](916.350.2%20Ordonnance%20concernant%20les%20suppl%C3%A9ments%20et%20les%20aides%20dans%20le%20domaine%20du%20lait%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL) | OSL | 1999-05-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
-| [916.350.21](916.350.21%20Ordonnance%20du%20DFE%20concernant%20le%20montant%20des%20aides%20pour%20les%20produits%20laitiers%20et%20les%20dispositions%E2%80%A6.md) | Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier |  | 1999-05-01 | 2008-01-01 ([RO 2003 5495](https://fedlex.data.admin.ch/eli/oc/2003/793)) |
+| [916.350.2](916.350.2%20Ordonnance%20concernant%20les%20suppl%C3%A9ments%20et%20l%27enregistrement%20des%20donn%C3%A9es%20dans%20le%20domaine%20du%20lait%E2%80%A6.md) | Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL) | OSL | 2009-01-01 | 2009-01-01 ([RO 2008 3839](https://fedlex.data.admin.ch/eli/oc/2008/521)) |
 | [916.350.4](916.350.4%20Ordonnance%20sur%20l%27exemption%20du%20contingentement%20laitier%20%28OECL%29.md) | Ordonnance du 10 novembre 2004 sur l'exemption du contingentement laitier (OECL) | OECL | 2005-01-01 | 2008-05-01 ([RO 2008 373](https://fedlex.data.admin.ch/eli/oc/2008/98)) |
 | [916.351.0](916.351.0%20Ordonnance%20sur%20la%20qualit%C3%A9%20du%20lait%20%28OQL%29.md) | Ordonnance du 23 novembre 2005 sur la qualité du lait (OQL) | OQL | 2007-01-01 | 2008-03-01 ([RO 2008 565](https://fedlex.data.admin.ch/eli/oc/2008/125)) |
 | [916.351.021.1](916.351.021.1%20Ordonnance%20du%20DFI%20r%C3%A9glant%20l%27hygi%C3%A8ne%20dans%20la%20production%20laiti%C3%A8re%20%28OHyPL%29.md) | Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL) | OHyPL | 2006-01-01 | 2008-03-01 ([RO 2008 567](https://fedlex.data.admin.ch/eli/oc/2008/126)) |
