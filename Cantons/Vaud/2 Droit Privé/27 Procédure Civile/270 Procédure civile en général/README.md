@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [270.11](270.11%20Code%20de%20proc%C3%A9dure%20civile%20%28CPC%29.md) | Code de procédure civile | CPC | 2006-01-01 | 2007-01-01 |
+| [270.11](270.11%20Code%20de%20proc%C3%A9dure%20civile%20%28CPC%29.md) | Code de procédure civile | CPC | 2006-01-01 | 2009-01-01 |
 | [270.11.5](270.11.5%20Tarif%20des%20frais%20judiciaires%20en%20mati%C3%A8re%20civile%20%28TFJC%29.md) | Tarif des frais judiciaires en matière civile | TFJC | 2005-04-01 | 2008-07-01 |
