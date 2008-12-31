@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2008-08-13 |
+| [410.100](410.100%20R%C3%A8glement%20concernant%20les%20fonds%20sp%C3%A9ciaux%20existant%20dans%20les%20lyc%C3%A9es%20et%20les%20%C3%A9tablissements%E2%80%A6.md) | Règlement concernant les fonds spéciaux existant dans les lycées et les établissements de la formation professionnelle |  | 2009-01-01 | 2009-01-01 |
 | [410.102](410.102%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2007-10-25 | 2007-10-25 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20sur%20le%20subventionnement%20des%20p%C3%A9riodes%20d%E2%80%99enseignement%20et%20le%20financement%20des%20mesures%20d%E2%80%99appui%E2%80%A6.md) | Arrêté sur le subventionnement des périodes d’enseignement et le financement des mesures d’appui dispensées par les cercles scolaires de la scolarité obligatoire |  | 2005-12-21 | 2005-12-21 |
 | [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20ou%20la%20participation%20de%20l%E2%80%99Etat%E2%80%A6%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement ou la participation de l’Etat à des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2008-08-18 |
