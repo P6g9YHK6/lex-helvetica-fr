@@ -2,12 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [871.116](871.116%20Ordonnance%20sur%20la%20r%C3%A9tribution%20des%20inspecteurs%20du%20feu.md) | Ordonnance sur la rétribution des inspecteurs du feu |  | 1994-01-01 | 1994-01-01 |
-| [871.51](871.51%20Ordonnance%20concernant%20le%20ramonage.md) | Ordonnance concernant le ramonage |  | 2002-01-01 | 2002-01-01 |
-| [871.56](871.56%20Ordonnance%20fixant%20le%20tarif%20des%20ramoneurs.md) | Ordonnance fixant le tarif des ramoneurs |  | 2003-04-01 | 2003-04-01 |
+| [871.1](871.1%20Loi%20sur%20la%20protection%20contre%20les%20incendies%20et%20les%20dangers%20naturels.md) | Loi sur la protection contre les incendies et les dangers naturels |  | 2009-01-01 | 2009-01-01 |
+| [871.11](871.11%20Ordonnance%20sur%20la%20protection%20contre%20les%20incendies%20et%20les%20dangers%20naturels%20et%20sur%20le%20ramonage.md) | Ordonnance sur la protection contre les incendies et les dangers naturels et sur le ramonage |  | 2009-01-01 | 2009-01-01 |
