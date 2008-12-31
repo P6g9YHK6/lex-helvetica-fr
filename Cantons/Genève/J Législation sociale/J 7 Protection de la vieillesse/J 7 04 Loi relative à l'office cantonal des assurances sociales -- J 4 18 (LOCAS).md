@@ -4,7 +4,7 @@ nr: "J 7 04"
 title: "Loi relative à l'office cantonal des assurances sociales --> J 4 18"
 short: "LOCAS"
 link: "https://www.lexfind.ch/fe/de/tol/30875"
-version_date: "2008-04-08"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -112,11 +112,12 @@ Le conseil d’administration est investi des pouvoirs les plus étendus pour la
 Indépendamment des autres tâches qui peuvent lui être confiées par les autorités fédérales ou cantonales en vertu de l’article 63, alinéas 3 et 4, LAVS, la caisse a pour attributions principales :
 
 - a) d’appliquer l’assurance-vieillesse et survivants (art. 49 LAVS);
-- b) d’appliquer le régime des allocations aux militaires pour perte de gain (art. 33, loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou la protection civile);
-- c) d’appliquer l’assurance-chômage (art. 86, loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité);
-- d) de contrôler l’affiliation des employeurs dans l’assurance-accidents et dans la prévoyance professionnelle (art. 80, loi fédérale sur l’assurance-accidents; art. 11, loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité);
-- e) de surveiller, sur délégation du conseil d'administration de l'OCAS , les caisses cantonales publiques d’allocations familiales (art. 20, loi cantonale sur les allocations familiales);
-- f) d'appliquer l'assurance cantonale en cas de maternité et d'adoption (art. 14, loi cantonale instituant une assurance en cas de maternité et d'adoption). (4)
+- b) d’appliquer le régime des allocations pour perte de gain en cas de service et de maternité (art. 33, loi fédérale sur les allocations pour perte de gain en cas de service et de maternité);
+- c) d'appliquer la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin 1952 (art. 13 LFA); (7)
+- d) d’appliquer l’assurance-chômage (art. 86, loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité); (7)
+- e) de contrôler l’affiliation des employeurs dans l’assurance-accidents et dans la prévoyance professionnelle (art. 80, loi fédérale sur l’assurance-accidents; art. 11, loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité);(7)
+- f) de surveiller, sur délégation du conseil d'administration de l'OCAS , les caisses cantonales publiques d’allocations familiales (art. 20, loi cantonale sur les allocations familiales);(7)
+- g) d'appliquer l'assurance cantonale en cas de maternité et d'adoption (art. 14, loi cantonale instituant une assurance en cas de maternité et d'adoption). (7)
 
 ### Art. 14 Membres et cotisants <a id="art-14"></a>
 
@@ -128,7 +129,7 @@ La caisse groupe toutes les personnes soumises à cotisations domiciliées dans 
 
 ### Art. 16 Couverture des frais d'administration <a id="art-16"></a>
 
-1 Pour couvrir ses frais d’administration découlant de l’application de l’assurance-vieillesse et survivants, y compris ceux qui résultent des révisions et des contrôles, la caisse – indépendamment des subsides qui lui reviennent en vertu de l’article 69, alinéa 2 LAVS – perçoit de ses affiliés (employeurs, personnes exerçant une activité lucrative indépendante et personnes n’exerçant aucune activité lucrative) des contributions dont le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse par le conseil d’administration selon les normes établies par le Conseil fédéral et, compte tenu des subsides, calculé de manière à éviter tout déficit. 2 Les contributions sont échues et exigibles en même temps que les cotisations.
+1 Pour couvrir ses frais d’administration découlant de l’application de l’assurance-vieillesse et survivants, y compris ceux qui résultent des révisions et des contrôles, la caisse – indépendamment des subsides qui lui reviennent en vertu de l’article 69, alinéa 2 LAVS – perçoit de ses affiliés (employeurs, personnes exerçant une activité lucrative indépendante et personnes n’exerçant aucune activité lucrative) des contributions dont le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse par le conseil d’administration selon les normes établies par le Conseil fédéral et, compte tenu des subsides, calculé de manière à éviter tout déficit. 2 Les contributions aux frais d'administration doivent aussi être prélevées sur les contributions des employeurs agricoles au sens de l'article 18, alinéa 1, de la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin 1952. Le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse, par le conseil d'administration selon les normes établies par le Conseil fédéral.(7) 3 Les contributions sont échues et exigibles en même temps que les cotisations. (7)
 
 ### Art. 17 Contrôle des employeurs <a id="art-17"></a>
 
@@ -268,5 +269,7 @@ n.t. : 11/1, 21, 25, 27, 29/2-3, 30/2, 31; a. : 20
 |---|---|---|
 | 4. n.t. : 13/f | 21.04.2005 | 01.07.2005 |
 | 5. n.t. : 27/1 | 23.02.2007 | 01.06.2007 |
-| 25.01.2008 | 08.04.2008 |
-| 6. n. : (d. : 11/2-6 | 11/3-7) 11/2, 21/2, 25/2 |
+| 6. n. : (d. : 11/2-6 >> 11/3-7) 11/2, 21/2, 25/2 | 25.01.2008 | 08.04.2008 |
+| 7. n. : (d. : 13/c-f >> 13/d-g) 13/c, | 19.09.2008 | 01.01.2009 |
+
+(d. : 16/2 >> 16/3) 16/2
