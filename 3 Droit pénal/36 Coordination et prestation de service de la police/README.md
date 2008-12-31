@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [363](363%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27utilisation%20de%20profils%20d%27ADN%20dans%20les%20proc%C3%A9dures%20p%C3%A9nales%E2%80%A6%20%28Loi%20sur%20les%20profils%20d%27ADN%29.md) | Loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Loi sur les profils d'ADN) |  | 2005-01-01 | 2005-01-01 ([RO 2004 5269](https://fedlex.data.admin.ch/eli/oc/2004/811)) |
 | [363.1](363.1%20Ordonnance%20sur%20l%27utilisation%20de%20profils%20d%27ADN%20dans%20les%20proc%C3%A9dures%E2%80%A6%20%28Ordonnance%20sur%20les%20profils%20d%27ADN%29.md) | Ordonnance du 3 décembre 2004 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Ordonnance sur les profils d'ADN) |  | 2005-01-01 | 2008-12-05 ([RO 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
 | [363.11](363.11%20Ordonnance%20du%20DFJP%20sur%20les%20exigences%20de%20prestations%20et%20de%20qualit%C3%A9%20requises%20pour%20les%20laboratoires%E2%80%A6%20%282005%29.md) | Ordonnance du DFJP du 29 juin 2005 sur les exigences de prestations et de qualité requises pour les laboratoires forensiques d'analyse d'ADN (Ordonnance du DFJP sur les laboratoires d'analyse d'ADN) |  | 2005-08-01 | 2005-08-01 ([RO 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
+| [364](364%20Loi%20sur%20l%27usage%20de%20la%20contrainte%20et%20de%20mesures%20polici%C3%A8res%20dans%E2%80%A6%20%28Loi%20sur%20l%27usage%20de%20la%20contrainte%2C%20LUsC%29.md) | Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC) | LUsC | 2009-01-01 | 2009-01-01 ([RO 2008 5463](https://fedlex.data.admin.ch/eli/oc/2008/759)) |
