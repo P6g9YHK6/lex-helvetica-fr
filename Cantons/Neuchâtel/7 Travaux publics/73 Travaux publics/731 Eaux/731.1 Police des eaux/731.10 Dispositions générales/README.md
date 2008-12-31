@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [731.101](731.101%20Loi%20sur%20les%20eaux%20%28LEaux%29.md) | Loi sur les eaux | LEaux | 2005-05-31 | 2008-01-01 |
+| [731.101](731.101%20Loi%20sur%20les%20eaux%20%28LEaux%29.md) | Loi sur les eaux | LEaux | 2005-05-31 | 2009-01-01 |
