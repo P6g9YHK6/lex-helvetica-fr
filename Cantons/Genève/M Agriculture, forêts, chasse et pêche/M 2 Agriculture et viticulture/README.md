@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -12,7 +12,6 @@
 | [M 2 05.01](M%202%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20promotion%20de%20l%E2%80%99agriculture%20%28RPromAgr%29.md) | Règlement d’application de la loi sur la promotion de l’agriculture | RPromAgr | 2005-01-01 | 2008-11-11 |
 | [M 2 15.06](M%202%2015.06%20R%C3%A8glement%20sur%20la%20lutte%20contre%20le%20feu%20bact%C3%A9rien%20%28RLFB%29.md) | Règlement sur la lutte contre le feu bactérien | RLFB | 2002-10-10 | 2008-11-11 |
 | [M 2 25.03](M%202%2025.03%20R%C3%A8glement%20sur%20la%20police%20rurale%20%28RPRur%29.md) | Règlement sur la police rurale | RPRur | 1955-12-30 | 1955-12-30 |
-| [M 2 30](M%202%2030%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27agriculture%20%28LaLAgr%29.md) | Loi d'application de la législation fédérale sur l'agriculture | LaLAgr | 2000-01-01 | 2000-01-01 |
 | [M 2 30.02](M%202%2030.02%20R%C3%A8glement%20d%E2%80%99application%20des%20ordonnances%20f%C3%A9d%C3%A9rales%20sur%20les%20paiements%20directs%E2%80%A6%20%28RaOPD%29.md) | Règlement d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs | RaOPD | 2002-01-17 | 2008-11-11 |
 | [M 2 36](M%202%2036%20Loi%20ouvrant%20un%20cr%C3%A9dit%20d%27investissement%20et%20un%20cr%C3%A9dit%20de%20fonctionnement%20au%20titre%20de%20mesures%E2%80%A6%20%28LCMUA%29.md) | Loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre de mesures d'urgence en faveur de l'agriculture | LCMUA | 2002-08-24 | 2002-08-24 |
 | [M 2 36.01](M%202%2036.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20ouvrant%20un%20cr%C3%A9dit%20d%27investissement%20et%20un%20cr%C3%A9dit%E2%80%A6%20%28RCMUA%29.md) | Règlement d'application de la loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre de mesures d'urgence en faveur de l'agriculture | RCMUA | 2002-11-07 | 2006-05-30 |

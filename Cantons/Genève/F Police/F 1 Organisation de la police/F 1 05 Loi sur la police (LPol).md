@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2008-11-01"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -187,7 +187,7 @@ Toute personne placée aux violons est inscrite dans un registre sur lequel figu
 
 #### Art. 25A(31) Rétention à l’aéroport <a id="art-25a"></a>
 
-1 Lorsqu’un étranger demande l’asile, sous quelque forme que ce soit, à la frontière de l’aéroport de Genève, son cas est immédiatement signalé à l’office fédéral des réfugiés. L’aide d’un traducteur est requise si nécessaire. S’il n’est pas autorisé à entrer immédiatement en Suisse, il est alors retenu dans la zone de transit de l’aéroport dans l’attente d’une décision. 2 L'étranger est informé qu'il a le droit de faire appel à un mandataire. Dans ce but la police met à sa disposition une liste de mandataires ou avocats, un appareil téléphonique et un fax et, en cas de besoin, un traducteur.(39) 3 Le mandataire pressenti ou confirmé doit pouvoir s’entretenir librement et sans délai avec son mandant, le cas échéant avec l’aide d’un traducteur. 4 L’audition du requérant se fait en présence de son mandataire et d’un traducteur, s’il est de langue étrangère. 5 Dès la rétention, l'étranger et ses biens peuvent faire l'objet de mesures de fouille aux conditions prévues à l'article 9 de la loi fédérale sur l'asile, du 26 juin 1998. La fouille n'est réitérée que si les circonstances le justifient.(39) 6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l’office fédéral des réfugiés ou de la commission suisse de recours en matière d’asile. Cette décision doit être notifiée à l’intéressé et à son mandataire. 7 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
+1 Lorsqu’un étranger demande l’asile, sous quelque forme que ce soit, à la frontière de l’aéroport de Genève, son cas est immédiatement signalé à l’office fédéral des réfugiés. L’aide d’un traducteur est requise si nécessaire. S’il n’est pas autorisé à entrer immédiatement en Suisse, il est alors retenu dans la zone de transit de l’aéroport dans l’attente d’une décision. 2 L'étranger est informé qu'il a le droit de faire appel à un mandataire. Dans ce but la police met à sa disposition une liste de mandataires ou avocats, un appareil téléphonique et un fax et, en cas de besoin, un traducteur.(39) 3 Le mandataire pressenti ou confirmé doit pouvoir s’entretenir librement et sans délai avec son mandant, le cas échéant avec l’aide d’un traducteur. 4 L’audition du requérant se fait en présence de son mandataire et d’un traducteur, s’il est de langue étrangère. 5 Dès la rétention, l'étranger et ses biens peuvent faire l'objet de mesures de fouille aux conditions prévues à l'article 9 de la loi fédérale sur l'asile, du 26 juin 1998. La fouille n'est réitérée que si les circonstances le justifient.(39) 6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l'office fédéral des migrations ou du Tribunal administratif fédéral. Cette décision doit être notifiée à l'intéressé et à son mandataire.(48) 7 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
 
 ### Chapitre VI(28) Statut des fonctionnaires de police
 
@@ -209,7 +209,7 @@ Toute personne placée aux violons est inscrite dans un registre sur lequel figu
 
 #### Art. 27(39) Promotions <a id="art-27"></a>
 
-1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus : – dès la 6e année : appointé; – dès la 12e année : sous-brigadier. 2 Les inspecteurs qui possèdent les aptitudes et les qualifications requises sont promus : – dès la 6e année : inspecteur principal adjoint; – dès la 12e année : inspecteur principal. 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus : – dès la 6e année : appointé; – dès la 12e année : caporal. 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet d'un recours auprès de la commission spéciale, conformément à l'article 40, alinéa 2, de la présente loi. La procédure est gratuite. 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des candidats et en tenant compte des besoins du service. 6 Les chefs de poste et les chefs de brigade de la gendarmerie sont choisis parmi les remplaçants chefs de poste et les remplaçants chefs de brigade ayant au minimum 1 an d'expérience dans cette fonction et qui satisfont aux critères de promotion.(46) 7 Les collaborateurs de la police genevoise sont évalués sur leurs prestations, leurs compétences et leur comportement au plus tard deux ans après le changement de grade et dans l'année qui précède l'obtention d'un nouveau grade. 8 La hiérarchie soumet les propositions de promotion au département.
+1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus : – dès la 6e année : appointé; – dès la 12e année : sous-brigadier. 2 Les inspecteurs qui possèdent les aptitudes et les qualifications requises sont promus : – dès la 6e année : inspecteur principal adjoint; – dès la 12e année : inspecteur principal. 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus : – dès la 6e année : appointé; – dès la 12e année : caporal. 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet d'un recours au Tribunal administratif.(48) 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des candidats et en tenant compte des besoins du service. 6 Les chefs de poste et les chefs de brigade de la gendarmerie sont choisis parmi les remplaçants chefs de poste et les remplaçants chefs de brigade ayant au minimum 1 an d'expérience dans cette fonction et qui satisfont aux critères de promotion.(46) 7 Les collaborateurs de la police genevoise sont évalués sur leurs prestations, leurs compétences et leur comportement au plus tard deux ans après le changement de grade et dans l'année qui précède l'obtention d'un nouveau grade. 8 La hiérarchie soumet les propositions de promotion au département.
 
 #### Art. 28(28) Limite d’âge <a id="art-28"></a>
 
@@ -284,19 +284,13 @@ Composition 1 Le commissariat à la déontologie se compose du commissaire à la
 
 1 Dans l’attente du résultat de l’enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d’un agent assermenté, ou susceptible de nuire à son autorité. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat. 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine. 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève (CIA) sont réservés.(39)
 
-#### Art. 40(28) Recours <a id="art-40"></a>
+#### Art. 40(48) Recours <a id="art-40"></a>
 
-1 Le fonctionnaire de police a, pendant 10 jours après notification de la décision, le droit de recourir auprès du chef du département en cas de blâme ou de services hors tour. (44) 2 En cas de résiliation des rapports de service, de réduction du traitement pour une durée déterminée, de dégradation, de révocation ou de refus de promotion (art. 27, al. 4), le fonctionnaire de police a, pendant 30 jours après notification de la décision, le droit de recourir devant une commission spéciale composée de 3 membres désignés :
+Le Conseil d'Etat peut prévoir des recours préalables hiérarchiques pour les décisions concernant les fonctionnaires soumis à la présente loi.
 
-- a) 1 par le Conseil d'Etat;
-- b) 1 par les fonctionnaires du corps de police;
-- c) 1 par le Tribunal administratif, parmi les membres de cette juridiction. (44)
+#### Art. 40A(48) Proposition de réintégration par le Tribunal administratif <a id="art-40a"></a>
 
-3 Les causes de récusation des membres de la commission spéciale sont les mêmes que celles fixées pour les juges par les articles 85 à 92 et 94 de la loi sur l’organisation judiciaire, du 22 novembre 1941. 4 Le Conseil d’Etat fixe, par voie réglementaire, le mode de nomination des membres titulaires et suppléants de cette commission. 5 Dans les cas prévus à l'alinéa 1, le recours à la commission spéciale est également ouvert contre les décisions du chef du département. (44) 6 Le recours à la commission visée à l’alinéa 2 est également ouvert contre les décisions relatives à un certificat de travail et contre les décisions prises en application de l’article 5, alinéa 1, de la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes.(34) 7 Le recours a effet suspensif, à moins que l’autorité qui a pris la décision attaquée n’ait ordonné l’exécution nonobstant recours. (34) 8 Dans ce cas, la commission peut, sur demande du recourant, accorder l’effet suspensif. (34)
-
-#### Art. 40A(44) Proposition de réintégration faite par l'autorité de recours <a id="art-40a"></a>
-
-1 Lorsque l'autorité de recours retient que la résiliation des rapports de service ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, l'autorité de recours fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois. 3 L'autorité compétente ne peut refuser la réintégration lorsque l'autorité de recours a constaté l'absence de violation des devoirs de service.
+1 Le Tribunal administratif qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, le Tribunal administratif fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service.
 
 #### Art. 41(28) Réserve en faveur du droit commun <a id="art-41"></a>
 
@@ -322,7 +316,7 @@ Le Conseil d'Etat fixe par règlement les missions et l'organisation de la polic
 
 #### Art. 43C(39) Traitements et autres prestations <a id="art-43c"></a>
 
-1 Sous réserve des alinéas 2 et 3, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973. 2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale. 3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent.
+1 Sous réserve des alinéas 2 et 3, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973. 2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale. 3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent, à l’exclusion du 13e salaire.(49)
 
 #### Art. 43D(39) Affiliation à la Caisse de pension <a id="art-43d"></a>
 
@@ -340,9 +334,9 @@ Le Conseil d'Etat détermine par règlement le montant des indemnités prévues 
 
 #### Art. 46(39) <a id="art-46"></a>
 
-#### Art. 47(28) Indemnité pour inconvénients de service <a id="art-47"></a>
+#### Art. 47(49) Indemnité pour inconvénients de service <a id="art-47"></a>
 
-Les fonctionnaires de police reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d’un gendarme.
+Les fonctionnaires de police reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un gendarme, à l’exclusion du 13 e salaire.
 
 #### Art. 48(28) Indemnité d’habillement <a id="art-48"></a>
 
@@ -491,3 +485,5 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 |---|---|---|
 | 46. n.t. : 27/6 | 25.04.2008 | 24.06.2008 |
 | 47. a. : 22 | 26.06.2008 | 01.11.2008 |
+| 48. n.t. : 25A/6, 27/4, 40, 40A | 18.09.2008 | 01.01.2009 |
+| 49. n.t. : 43C/3, 47 | 13.11.2008 | 01.01.2009 |

@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi cantonale sur les Hautes écoles spécialisées"
 short: "LHES-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2008-04-08"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 19 mars 1998
 
 (Entrée en vigueur : 16 mai 1998)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 68, 99 et 161 de la constitution de la République et canton de Genève, du 24 mai 1847; (2) vu la loi fédérale sur les Hautes écoles spécialisées (LHES), du 6 octobre 1995, et ses ordonnances d’exécution; (2) vu la loi autorisant le Conseil d’Etat à adhérer à la convention relative à la négociation, à la ratification, à l’exécution et à la modification des conventions intercantonales et des traités des cantons avec l’étranger, du 14 juin 2001;(2) vu le Concordat intercantonal créant une Haute école spécialisée de Suisse occidentale, du 9 janvier 1997 (ci-après : le concordat); (2) vu l’acceptation par le Conseil général le 8 juin 1997 du contreprojet « Offrir aux jeunes une meilleure chance de formation et d’emploi » à l’initiative 106 « Pour le maintien et le développement des formations professionnelles supérieures à Genève »;(2) vu la Convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande (HES-S2), du 6 juillet 2001 (ci-après : convention); (2) (2) vu la loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande, du 5 octobre 2001; vu le règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) concernant la reconnaissance des diplômes cantonaux des Hautes écoles spécialisées, du 10 juin 1999;(2) vu l’ordonnance de la Conférence suisse des directeurs cantonaux des affaires sanitaires (CDS), du 17 mai 2001; (2) vu la décision de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) approuvant le Profil des Hautes écoles d’arts visuels et d’arts appliqués (HEAA), du 10 juin 1999,(2) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 68, 99 et 161 de la constitution de la République et canton de Genève, du 24 mai 1847; (2) vu la loi fédérale sur les Hautes écoles spécialisées (LHES), du 6 octobre 1995, et ses ordonnances d’exécution; (2) vu la loi autorisant le Conseil d’Etat à adhérer à la convention relative à la négociation, à la ratification, à l’exécution et à la modification des conventions intercantonales et des traités des cantons avec l’étranger, du 14 juin 2001;(2) vu le Concordat intercantonal créant une Haute école spécialisée de Suisse occidentale, du 9 janvier 1997 (ci-après : le concordat); (2) vu l’acceptation par le Conseil général le 8 juin 1997 du contreprojet « Offrir aux jeunes une meilleure chance de formation et d’emploi » à l’initiative 106 « Pour le maintien et le développement des formations professionnelles supérieures à Genève »;(2) vu la Convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande (HES-S2), du 6 juillet 2001 (ci-après : convention); (2) (2) vu la loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande, du 5 octobre 2001; vu le règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) concernant la reconnaissance des diplômes cantonaux des Hautes écoles spécialisées, du 10 juin 1999;(2) vu l’ordonnance de la Conférence suisse des directeurs cantonaux des affaires sanitaires (CDS), du 17 mai 2001; (2) vu la décision de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) approuvant le Profil des Hautes écoles d’arts visuels et d’arts appliqués (HEAA), du 10 juin 1999;(2) (7) vu la décision de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) approuvant le Profil des hautes écoles de musique (HEM), du 10 juin 1999, décrète ce qui suit :
 
 ## Chapitre I Buts et généralités
 
@@ -40,7 +40,8 @@ Au sens de la présente loi, on entend par école de formation HES :
 
 - a) les écoles au sens du Concordat intercantonal créant une Haute école spécialisée de Suisse occidentale (HES-SO);
 - b) les sites de formations au sens de la Convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande (HES-S2);
-- c) la Haute école d'art et de design : filière arts visuels. (6)
+- c) la Haute école d'art et de design : filière arts visuels; (6)
+- d) la Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG). (7)
 
 ### Art. 2(2) Statut des écoles de formation HES <a id="art-2"></a>
 
@@ -85,7 +86,7 @@ Les écoles de formation HES proposent des possibilités de perfectionnement pro
 
 ### Art. 7 Autorisation <a id="art-7"></a>
 
-1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au Concordat intercantonal créant une HES-SO, du 9 janvier 1997 (ci-après : le concordat). 2 Le Conseil d'Etat est autorisé à approuver l'adhésion du canton de Berne au Concordat créant une HES-SO, du 9 janvier 1997, formulée par avenant, du 29 novembre 2002, dont le texte est joint à la présente loi.(3)
+1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au Concordat intercantonal créant une HES-SO, du 9 janvier 1997 (ci-après : concordat). 2 Le Conseil d'Etat est autorisé à approuver l'adhésion du canton de Berne au Concordat créant une HES-SO, du 9 janvier 1997, formulée par avenant, du 29 novembre 2002, dont le texte est joint à la présente loi.(3)
 
 ### Art. 8(2) Ecoles participant à la HES-SO <a id="art-8"></a>
 
@@ -127,23 +128,27 @@ La conseillère ou le conseiller d’Etat chargé du département de l’instruc
 
 1 La Haute école d'art et de design dispense également une formation en arts visuels qui peut être complétée par une formation à l'enseignement et à l'éducation dans ces domaines. Ces formations de niveau HES sont axées sur la pratique et impliquent des activités de recherche et développement, ainsi que des projets artistiques. Elles répondent à la réglementation intercantonale sur la reconnaissance des diplômes de fin d'études et satisfont au profil des Hautes écoles d'arts visuels et d'arts appliqués (HEAA), du 10 juin 1999, édicté par la Conférence suisse des directeurs cantonaux de l'instruction publique. 2 L'Etat porte chaque année à son budget une subvention destinée à la filière arts visuels de la Haute école d'art et de design.
 
+#### Art. 9E(7) Haute école de musique – Conservatoire supérieur de musique de Genève <a id="art-9e"></a>
+
+1 La Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) dispense une formation en musique dans les filières reconnues par les autorités fédérales compétentes. Ces formations, de niveau HES, sont axées sur la pratique et impliquent notamment de la création artistique, des activités de recherche et développement et des prestations de service à des tiers. Elles répondent à la législation fédérale ainsi qu'à la réglementation intercantonale sur la reconnaissance des diplômes de fin d'études et satisfont au Profil des hautes écoles de musique (HEM), du 10 juin 1999, édicté par la Conférence suisse des directeurs cantonaux de l’instruction publique et reconnu par l'instance fédérale compétente. Elles sont soumises à la présente loi et ses règlements d'application, ainsi qu'à la réglementation intercantonale de la HES-SO dès le rattachement du domaine musique, au sens de l'article 1, alinéa 1, lettre i, de la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 1995, à cette institution. 2 La Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) est rattachée à la direction générale HES et participe au conseil de direction cantonal HES. 3 L'Etat porte chaque année à son budget une subvention destinée à la HEM-CSMG, jusqu'au rattachement du domaine musique à l'institution intercantonale HES.
+
 ### Chapitre III(2) Organisation de l'établissement HES Genève
 
 #### Art. 10(2) Haute école de Genève <a id="art-10"></a>
 
-1 Conformément à l'article 4 du concordat HES-SO et à l'article 26 de la convention HES-S2, il est créé un regroupement des écoles genevoises de formation HES sous le nom de Haute école de Genève. 2 La Haute école de Genève regroupe les écoles mentionnées aux articles 8, 9A et 9D de la présente loi. 3 Les organes de la Haute école de Genève sont : 1° le conseil de la Haute école de Genève (ci-après : le conseil); 2° le conseil de direction de la Haute école de Genève (ci-après : le conseil de direction); 3° la direction générale de la Haute école de Genève (ci-après : la direction générale).
+1 Conformément à l'article 4 du concordat HES-SO et à l'article 26 de la convention HES-S2, il est créé un regroupement des écoles genevoises de formation HES sous le nom de Haute école de Genève. 2 La Haute école de Genève regroupe les écoles mentionnées aux articles 8, 9A, 9D et 9E. (7) 3 Les organes de la Haute école de Genève sont : 1° le conseil de la Haute école de Genève (ci-après : le conseil); 2° le conseil de direction de la Haute école de Genève (ci-après : le conseil de direction); 3° la direction générale de la Haute école de Genève (ci-après : la direction générale).
 
 #### Art. 11(2) Conseil de la Haute école de Genève <a id="art-11"></a>
 
-1 En application de l’article 24 du concordat et de l'article 27 de la convention, il est institué un conseil de la Haute école de Genève. 2 Ce conseil est composé de 26 membres. Il comprend : (6) a) 1 président, nommé par le Conseil d'Etat;
+1 En application de l’article 24 du concordat et de l'article 27 de la convention, il est institué un conseil de la Haute école de Genève. 2 Ce conseil est composé de 30 membres. Il comprend : (7) a) 1 président, nommé par le Conseil d'Etat;
 
 - b) 5 personnalités issues des milieux professionnels et des Hautes écoles, nommées par le Conseil d'Etat;
 - c) 2 membres désignés par les milieux professionnels employeurs;
 - d) 2 membres désignés par les syndicats d'employés;
-- e) 6 représentants du corps professoral, élus par leurs pairs et provenant d'écoles différentes;(6)
+- e) 8 représentants du corps professoral, élus par leurs pairs et provenant d'écoles différentes;(7)
 - f) 2 représentants du corps intermédiaires, élus par leurs pairs et provenant d’écoles différentes;
 - g) 2 représentants du corps administratif, élus par leurs pairs et provenant d’écoles différentes;
-- h) 6 représentants des étudiants et étudiantes, élus par leurs pairs et provenant d'écoles différentes, ainsi que 2 suppléants ou suppléantes. (6)
+- h) 8 représentants des étudiantes et étudiants, élus par leurs pairs et provenant d'écoles différentes, ainsi que deux suppléantes ou suppléants. (7)
 
 3 La directrice générale ou le directeur général assiste aux séances avec voix consultative. Il est accompagné des membres du conseil de direction. 4 Sous réserve des compétences attribuées aux organes de la HES-SO, à ceux de la HES-S2 et aux autorités cantonales, le conseil a notamment la compétence de :
 
@@ -171,7 +176,8 @@ La conseillère ou le conseiller d’Etat chargé du département de l’instruc
 - f) la directrice ou le directeur de la Haute école d'art et de design; (6)
 - g) (6)
 - h) la directrice ou le directeur de la Haute école de travail social;
-- i) la directrice ou le directeur de la Haute école de santé.
+- i) la directrice ou le directeur de la Haute école de santé;
+- j) la directrice ou le directeur de la Haute école de musique – Conservatoire supérieur de musique de Genève. (7)
 
 2 En fonction de l’ordre du jour, les responsables des services communs de la Haute école de Genève participent aux séances du conseil de direction, avec voix consultative. 3 Sous réserve des compétences des organes de la HES-SO, de ceux de la HES-S2, du conseil de la Haute école de Genève et des autorités cantonales, le conseil de direction a notamment la compétence de :
 
@@ -241,6 +247,33 @@ La fondation s’engage à reprendre à sa charge l’ensemble des biens actifs 
 
 Les statuts de la fondation, tels qu’ils sont annexés à la présente loi, sont approuvés.
 
+### Chapitre IVA(7) Haute école de musique – Conservatoire supérieur de musique de Genève
+
+#### Art. 20A(7) Création d'une fondation de droit public <a id="art-20a"></a>
+
+1 Sous le nom de « Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) », il est créé une fondation de droit public dotée de la personnalité juridique. 2 La fondation est placée sous le contrôle du Conseil d'Etat.
+
+#### Art. 20B(7) But de la fondation <a id="art-20b"></a>
+
+1 La fondation a pour but l'exploitation d'une Haute école de musique, conformément à la législation fédérale, intercantonale et cantonale relative aux Hautes écoles spécialisées, ainsi qu'à la réglementation intercantonale de la HES-SO dès rattachement du domaine musique à cette institution. 2 La fondation reprend l’ensemble des activités de l’enseignement professionnel HEM :
+
+- a) de la fondation « Le Conservatoire de musique de Genève »;
+- b) de la fondation de « l’Institut Jaques-Dalcroze ».
+
+3 Elle peut exploiter un site de formation HEM dans un autre canton de la HES-SO. Dans ce cas, le Conseil d'Etat fixe les conditions d'exploitations spécifiques, en liaison avec le canton du site.
+
+#### Art. 20C(7) Reprise d'actifs et de passifs <a id="art-20c"></a>
+
+La fondation s'engage à reprendre à sa charge l'ensemble des biens actifs et passifs, l'ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés, découlant de la séparation entre la partie de l'enseignement non professionnel (école de musique) et la partie professionnelle (HEM) du Conservatoire de musique de Genève, selon accord convenu d'entente entre ces parties.
+
+#### Art. 20D(7) Financement <a id="art-20d"></a>
+
+1 L'Etat porte chaque année à son budget une subvention destinée à la Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG), sous réserve de l'alinéa suivant. 2 Dès le rattachement du domaine musique à l'institution intercantonale HES (HES-SO), la Haute école de musique – Conservatoire supérieur de musique de Genève (HEM-CSMG) est financée conformément à la réglementation intercantonale de l'institution HES-SO.
+
+#### Art. 20E(7) Approbation des statuts <a id="art-20e"></a>
+
+Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont approuvés.
+
 ## Chapitre V Personnel
 
 ### Art. 21 Statut <a id="art-21"></a>
@@ -259,7 +292,7 @@ Les statuts de la fondation, tels qu’ils sont annexés à la présente loi, so
 
 1 Le corps enseignant se compose :
 
-- a) des membres du corps professoral,
+- a) des membres du corps professoral;
 - b) des membres du corps intermédiaire.
 
 2 Les membres du corps professoral sont responsables de l’enseignement et de la recherche. 3 Les membres du corps intermédiaire collaborent à l’enseignement et à la recherche. 4 Le règlement du Conseil d’Etat fixe les différentes catégories et précise notamment leurs responsabilités respectives.
@@ -308,7 +341,7 @@ Pour le corps professoral en période probatoire et le corps intermédiaire, le 
 
 #### Art. 28A(2) Voies de recours <a id="art-28a"></a>
 
-1 Les recours des candidates et candidats et des étudiantes et étudiants des filières de formation HES sont soumis, en première instance, à la direction générale HES. Ils sont régis par l’article 20D de la loi sur l’instruction publique, du 6 novembre 1940. 2 Pour les étudiants et étudiantes des écoles genevoises de la HES-SO et de la Haute école d'art et de design : filière arts visuels, le recours au Tribunal administratif est ouvert contre les décisions prises en première instance par la direction générale HES. Cette voie de recours est régie par les articles 20C et 20D de la loi sur l'instruction publique, du 6 novembre 1940.(6) 3 Pour les candidates et candidats et les étudiantes et étudiants des filières de formation genevoises de la HES-S2 les décisions prises par la direction générale HES peuvent être soumises, en seconde instance, à la commission de recours instituée conformément à l'article 52 de la convention.
+1 Les recours des candidates et candidats et des étudiantes et étudiants des filières de formation HES sont soumis, en première instance, à la direction générale HES. (8) 2 Pour les candidates et candidats et les étudiantes et étudiants des filières de formation genevoises de la HES-S2 les décisions prises par la direction générale HES peuvent être soumises, en seconde instance, à la commission de recours instituée conformément à l'article 52 de la convention.(8)
 
 ### Chapitre VII(2) Soutien à l'économie et aux institutions locales et régionales
 
@@ -426,3 +459,13 @@ n.t. : 22A/1, 23/1, 23/2, 23B
 |---|---|---|
 
 a. : 12/1g, 27
+
+| 7. n. : 11° cons., 1A/d, 9E, 12/1j, chap. IVA, 20A, 20B, 20C, 20D, 20E; | 22.05.2008 | 01.01.2009 |
+|---|---|---|
+
+n.t. : 10/2, 11/2 phr. 1, 11/2e, 11/2h
+
+| 8. n.t. : 28A/1; | 18.09.2008 | 01.01.2009 |
+|---|---|---|
+
+a. : 28A/2 (d. : 28A/3 >> 28A/2)

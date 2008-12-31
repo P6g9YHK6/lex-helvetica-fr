@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [K 1 15.12](K%201%2015.12%20R%C3%A8glement%20relatif%20au%20remboursement%20du%20prix%20du%20vaccin%20%28RRV%29.md) | Règlement relatif au remboursement du prix du vaccin | RRV | 1984-01-01 | 1984-01-01 |
 | [K 1 15.16](K%201%2015.16%20R%C3%A8glement%20relatif%20au%20d%C3%A9compte%20des%20frais%20pour%20les%20vaccinations%20publiques%20et%20gratuites%20%28RDFVG%29.md) | Règlement relatif au décompte des frais pour les vaccinations publiques et gratuites | RDFVG | 1986-02-13 | 1986-02-13 |
 | [K 1 15.17](K%201%2015.17%20R%C3%A8glement%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20%28RRMD%29.md) | Règlement relatif au remboursement des mammographies de dépistage du cancer du sein | RRMD | 2006-01-01 | 2006-01-01 |
+| [K 1 15.18](K%201%2015.18%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%E2%80%A6%20%28RTRM%29.md) | Règlement fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein | RTRM | 2009-01-01 | 2009-01-01 |
 | [K 1 15.24](K%201%2015.24%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20sanitaire%20des%20piscines%20et%20bains%20publics%20%28RCSPB%29.md) | Règlement relatif au contrôle sanitaire des piscines et bains publics | RCSPB | 1994-01-01 | 2008-01-24 |
 | [K 1 18.01](K%201%2018.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28RIF%29.md) | Règlement d'exécution relatif à l'interdiction de fumer dans les lieux publics | RIF | 2008-07-01 | 2008-07-01 |
 | [K 1 21](K%201%2021%20Loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%27efficacit%C3%A9%20des%20transports%20sanitaires%20urgents%20%28LTSU%29.md) | Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents | LTSU | 2001-09-01 | 2007-01-27 |
@@ -51,6 +52,6 @@
 | [K 1 70.20](K%201%2070.20%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20protection%20de%20l%27air%20%28REmAir%29.md) | Règlement sur les émoluments du service de protection de l'air | REmAir | 2007-05-31 | 2008-11-11 |
 | [K 1 70.21](K%201%2070.21%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20protection%20contre%20le%20bruit%20et%20les%20rayonnements%E2%80%A6%20%28REmBruit%29.md) | Règlement sur les émoluments du service de protection contre le bruit et les rayonnements non ionisants | REmBruit | 2007-05-31 | 2008-11-11 |
 | [K 1 70.22](K%201%2070.22%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20toxicologie%20de%20l%E2%80%99environnement%20b%C3%A2ti%20%28REmTox%29.md) | Règlement sur les émoluments du service de toxicologie de l’environnement bâti | REmTox | 2007-05-31 | 2008-09-18 |
-| [K 1 71](K%201%2071%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20sites%20contamin%C3%A9s%20%28LaLSC%29.md) | Loi d'application de la législation fédérale sur les sites contaminés | LaLSC | 2003-03-27 | 2007-01-27 |
+| [K 1 71](K%201%2071%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20sites%20contamin%C3%A9s%20%28LaLSC%29.md) | Loi d'application de la législation fédérale sur les sites contaminés | LaLSC | 2003-03-27 | 2009-01-01 |
 | [K 1 71.03](K%201%2071.03%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20pour%20les%20prestations%20du%20service%20de%20g%C3%A9ologie%2C%20sols%20et%20d%C3%A9chets%E2%80%A6%20%28REmG%C3%A9ol%29.md) | Règlement fixant les émoluments pour les prestations du service de géologie, sols et déchets liées à la gestion du cadastre des sites pollués | REmGéol | 2005-09-22 | 2008-01-01 |
 | [K 1 75.03](K%201%2075.03%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20en%20mati%C3%A8re%20d%27addictions%20%28RComAdd%29.md) | Règlement instituant une commission consultative en matière d'addictions | RComAdd | 2005-04-02 | 2006-03-09 |
