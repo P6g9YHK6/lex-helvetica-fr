@@ -4,7 +4,7 @@ nr: "B 1 20"
 title: "Loi concernant le traitement et la retraite des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat"
 short: "LTRCE"
 link: "https://www.lexfind.ch/fe/de/tol/30910"
-version_date: "2008-07-01"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "1989-11-11"
 source_format: "pdf"
@@ -64,9 +64,13 @@ Le traitement du chancelier correspond à la classe 33, position 11, de l’éch
 
 1 Chacun des enfants mineurs d’un conseiller d’Etat décédé en charge ou pensionné a droit, dès le décès de son père et jusqu’à l’âge de 20 ans révolus, à une pension annuelle calculée à raison de 10% du dernier traitement annuel. 2 L’enfant issu d’un mariage postérieur à la cessation des fonctions du conseiller d’Etat n’a pas droit à la pension d’orphelin. 3 L’enfant légitimé, reconnu ou adopté avant la cessation des fonctions du conseiller d’Etat, a droit à la pension d’orphelin. 4 L’enfant orphelin de père et de mère a droit au double de la pension d’orphelin visée à l’alinéa 1. 5 Les pensions de veuve et d’orphelin ne peuvent, au total, excéder 64% du dernier traitement annuel du conseiller d’Etat décédé.
 
-### Art. 11 Retenue sur le traitement <a id="art-11"></a>
+### Art. 10A(5) Traitement déterminant pour le calcul des prestations <a id="art-10a"></a>
 
-Le traitement des conseillers d’Etat et du chancelier d’Etat subit une retenue de 4,5% à titre de contribution à la constitution des pensions.
+Le traitement déterminant pour le calcul des prestations prévues par le présent chapitre s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi.
+
+### Art. 11(5) Retenue sur le traitement <a id="art-11"></a>
+
+Le traitement des conseillers d'Etat et du chancelier d'Etat subit une retenue de 6,5% à titre de contribution à la constitution des pensions.
 
 ### Art. 12 Paiement des pensions <a id="art-12"></a>
 
@@ -93,7 +97,7 @@ La présente loi entre en vigueur le 1 er janvier 1977.
 
 ### Art. 17 Dispositions transitoires <a id="art-17"></a>
 
-Lorsque le droit à la pension est né avant le 1 er janvier 1977, les prestations sont fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu des dispositions de la loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963.
+1 Lorsque le droit à la pension est né avant le 1 er janvier 1977, les prestations sont fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu des dispositions de la loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963. Modification du 13 novembre 2008 2 Le traitement des conseillers d'Etat et du chancelier d'Etat, en fonction au 31 décembre 2008, est fixé selon l'échelle prévue par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.(5) 3 Toutefois, s'agissant du chancelier d'Etat, dans l'hypothèse où le montant de son traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime de fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel.(5) 4 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. (5) 5 Pour le chancelier d'Etat en fonction au 31 décembre 2008, le traitement déterminant pour le calcul des prestations et la contribution prévus au chapitre II de la présente loi restent fixés selon la législation en vigueur à cette date.(5)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -108,3 +112,4 @@ Modifications :
 | 2. n.t. : 5 | 22.04.1983 | 01.04.1983 |
 | 3. n.t. : 5 | 14.09.1989 | 11.11.1989 |
 | 4. n.t. : 9 | 24.01.2008 | 01.07.2008 |
+| 5. n. : 10A, 17/2, 17/3, 17/4, 17/5; n.t. : 11 | 13.11.2008 | 01.01.2009 |

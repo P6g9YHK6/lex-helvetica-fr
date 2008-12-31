@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 64](https://img.shields.io/badge/Actes-64-A3261F)
+![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
 
 ## Actes
 
@@ -10,9 +10,9 @@
 |---|---|---|---|---|
 | [C 1 05](C%201%2005%20Concordat%20intercantonal%20sur%20la%20coordination%20scolaire%20%28CICS%29.md) | Concordat intercantonal sur la coordination scolaire | CICS | 1971-06-09 | 1971-06-09 |
 | [C 1 05.0](C%201%2005.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20intercantonal%20sur%20la%20coordination%E2%80%A6%20%28L-CICS%29.md) | Loi autorisant le Conseil d’Etat à adhérer au concordat intercantonal sur la coordination scolaire | L-CICS | 1971-06-19 | 1971-06-19 |
-| [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2008-04-08 |
+| [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2009-01-01 |
 | [C 1 10.03](C%201%2010.03%20R%C3%A8glement%20d%E2%80%99application%20de%20certaines%20dispositions%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP%29.md) | Règlement d’application de certaines dispositions de la loi sur l’instruction publique | RIP | 2001-04-05 | 2008-09-11 |
-| [C 1 10.04](C%201%2010.04%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99article%20106%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP-106%29.md) | Règlement d’application de l’article 106 de la loi sur l’instruction publique | RIP-106 | 2004-10-01 | 2008-11-11 |
+| [C 1 10.04](C%201%2010.04%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99article%20106%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP-106%29.md) | Règlement d’application de l’article 106 de la loi sur l’instruction publique | RIP-106 | 2004-10-01 | 2009-01-01 |
 | [C 1 10.06](C%201%2010.06%20R%C3%A8glement%20fixant%20l%E2%80%99%C3%A9molument%20pour%20l%E2%80%99%C3%A9tablissement%20d%E2%80%99attestations%20particuli%C3%A8res%20et%20de%20duplicatas.md) | Règlement fixant l’émolument pour l’établissement d’attestations particulières et de duplicatas |  | 1992-06-25 | 1992-06-25 |
 | [C 1 10.09](C%201%2010.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20simplification%20de%20l%E2%80%99enseignement%20de%20la%20syntaxe%20fran%C3%A7aise.md) | Règlement relatif à la simplification de l’enseignement de la syntaxe française |  | 1901-12-11 | 1901-12-11 |
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLEP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux de l’enseignement primaire régulier et spécialisé | RCLEP | 1994-01-01 | 2006-02-28 |
@@ -44,9 +44,8 @@
 | [C 1 15.09](C%201%2015.09%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20travail%20social%20%28RRTS%29.md) | Règlement concernant la reconnaissance des diplômes des écoles supérieures de travail social | RRTS | 1997-07-01 | 1997-07-01 |
 | [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
 | [C 1 15.15](C%201%2015.15%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28RREM%29.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité | RREM | 1998-08-30 | 1998-08-30 |
-| [C 1 20](C%201%2020%20Loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28LBPE%29.md) | Loi sur les bourses et prêts d'études | LBPE | 2004-08-24 | 2008-11-11 |
-| [C 1 20.01](C%201%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28RBPE%29.md) | Règlement d'application de la loi sur les bourses et prêts d'études | RBPE | 2005-05-26 | 2008-11-11 |
-| [C 1 20.04](C%201%2020.04%20R%C3%A8glement%20concernant%20l%27allocation%20d%27encouragement%20%C3%A0%20la%20formation%20%28RAEF%29.md) | Règlement concernant l'allocation d'encouragement à la formation | RAEF | 2005-04-02 | 2007-02-20 |
+| [C 1 20](C%201%2020%20Loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28LBPE%29.md) | Loi sur les bourses et prêts d'études | LBPE | 2004-08-24 | 2009-01-01 |
+| [C 1 20.01](C%201%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28RBPE%29.md) | Règlement d'application de la loi sur les bourses et prêts d'études | RBPE | 2005-05-26 | 2009-01-01 |
 | [C 1 20.08](C%201%2020.08%20R%C3%A8glement%20concernant%20l%27exon%C3%A9ration%20partielle%20des%20%C3%A9colages%20aux%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20accr%C3%A9dit%C3%A9es%E2%80%A6%20%28REPEM%29.md) | Règlement concernant l'exonération partielle des écolages aux élèves des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre | REPEM | 2002-09-01 | 2008-11-11 |
 | [C 1 21](C%201%2021%20Accord%20intercantonal%20sur%20les%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les Hautes écoles spécialisées à partir de 2005 | AHES | 2005-08-01 | 2005-08-01 |
 | [C 1 21.0](C%201%2021.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20les%20Hautes%20%C3%A9coles%E2%80%A6%20%28L-AHES%29.md) | Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les Hautes écoles spécialisées à partir de 2005 | L-AHES | 2005-05-26 | 2005-05-26 |
@@ -54,7 +53,7 @@
 | [C 1 23.0](C%201%2023.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28L-CHETSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande | L-CHETSR | 2004-08-01 | 2004-08-01 |
 | [C 1 25](C%201%2025%20Concordat%20concernant%20la%20Haute%20%C3%A9cole%20suisse%20d%27agronomie%20%28CHEA%29.md) | Concordat concernant la Haute école suisse d'agronomie | CHEA | 1993-03-16 | 2006-02-07 |
 | [C 1 25.0](C%201%2025.0%20Loi%20d%E2%80%99approbation%20du%20concordat%20concernant%20la%20Haute%20%C3%A9cole%20suisse%20d%E2%80%99agronomie%20%28L-CHEA%29.md) | Loi d’approbation du concordat concernant la Haute école suisse d’agronomie | L-CHEA | 1992-12-12 | 2006-02-07 |
-| [C 1 26](C%201%2026%20Loi%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%E2%80%93%20Gen%C3%A8ve%20%28LHES-SO-GE%29.md) | Loi sur la Haute école spécialisée de Suisse occidentale – Genève | LHES-SO-GE | 2005-01-01 | 2008-04-08 |
+| [C 1 26](C%201%2026%20Loi%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%E2%80%93%20Gen%C3%A8ve%20%28LHES-SO-GE%29.md) | Loi sur la Haute école spécialisée de Suisse occidentale – Genève | LHES-SO-GE | 2005-01-01 | 2009-01-01 |
 | [C 1 26.01](C%201%2026.01%20R%C3%A8glement%20cantonal%20sur%20les%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%28RHES-GE%29.md) | Règlement cantonal sur les Hautes écoles spécialisées | RHES-GE | 2005-10-15 | 2005-10-15 |
 | [C 1 26.04](C%201%2026.04%20R%C3%A8glement%20d%27admission%20HES-SO%20%28RAdmHES-SO%29.md) | Règlement d'admission HES-SO | RAdmHES-SO | 1999-03-01 | 1999-03-01 |
 | [C 1 27](C%201%2027%20Convention%20intercantonale%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28CHES-SO%29.md) | Convention intercantonale sur la Haute école spécialisée de Suisse occidentale | CHES-SO | 1999-10-19 | 1999-10-19 |
@@ -63,7 +62,7 @@
 | [C 1 28.0](C%201%2028.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28L-CCPHES-SO%29.md) | Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale | L-CCPHES-SO | 2003-04-26 | 2003-04-26 |
 | [C 1 29](C%201%2029%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20de%20Suisse%20romande%20%28CHES-S2%29.md) | Convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande | CHES-S2 | 2002-11-29 | 2002-11-29 |
 | [C 1 29.0](C%201%2029.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%E2%80%A6%20%28L-CHES-S2%29.md) | Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande | L-CHES-S2 | 2001-12-01 | 2001-12-01 |
-| [C 1 30](C%201%2030%20Loi%20sur%20l%27universit%C3%A9%20%28LU%29.md) | Loi sur l'université | LU | 2004-10-26 | 2007-05-31 |
+| [C 1 30](C%201%2030%20Loi%20sur%20l%27universit%C3%A9%20%28LU%29.md) | Loi sur l'université | LU | 2004-10-26 | 2009-01-01 |
 | [C 1 30.01](C%201%2030.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27universit%C3%A9%20%28RALU%29.md) | Règlement d'application de la loi sur l'université | RALU | 2003-01-01 | 2007-03-22 |
 | [C 1 30.06](C%201%2030.06%20R%C3%A8glement%20de%20l%E2%80%99universit%C3%A9%20%28RU%29.md) | Règlement de l’université | RU | 2005-02-24 | 2007-12-13 |
 | [C 1 32](C%201%2032%20Accord%20intercantonal%20sur%20les%20contributions%20aux%20co%C3%BBts%E2%80%A6%20%28accord%20intercantonal%20universitaire%2C%20AIU%29.md) | Accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires (accord intercantonal universitaire) | AIU | 1999-01-01 | 1999-01-01 |

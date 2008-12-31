@@ -4,7 +4,7 @@ nr: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 short: "LaLEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31431"
-version_date: "2008-06-24"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -34,13 +34,13 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 1 Dans les limites fixées à l'article 1, alinéa 2, le département peut déléguer à l'office cantonal de la population la compétence de prendre toutes les mesures de police des étrangers, à l'exception des décisions de révocation de permis d'établissement.(13) 2 Le département de la solidarité et de l’emploi peut déléguer tout ou partie de ses compétences à l'office cantonal de l'inspection et des relations du travail. (11)
 
-### Art. 3(3) Recours <a id="art-3"></a>
+### Art. 3(14) Recours <a id="art-3"></a>
 
-1 Les décisions que le département ou l’office cantonal de la population prennent en matière de police des étrangers sont susceptibles de faire l’objet d’un recours à la commission cantonale de recours de police des étrangers, qui statue en instance unique. 2 Les dispositions des chapitres II et IIA sont réservées. (11) 3 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail peuvent faire l'objet d'un recours au Conseil d'Etat, dont la décision est définitive. Toutefois, lorsqu'un recours en matière de droit public au Tribunal fédéral est ouvert contre la décision cantonale de dernière instance, le Conseil d'Etat se dessaisit de la cause et la transmet à la commission cantonale de recours de police des étrangers pour contrôle de la légalité de la décision attaquée, à moins qu'il n'admette le recours pour des motifs d'opportunité.(13)
+1 Les décisions que le département ou l'office cantonal de la population prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative. 2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à reconsidérer la décision entreprise. 3 Le recours au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative n'a pas d'effet suspensif. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
 
-### Art. 4(3) Commission cantonale de recours de police des étrangers <a id="art-4"></a>
+### Art. 4(14) Autorité de recours <a id="art-4"></a>
 
-1 La commission instituée à l’article 3 est nommée pour quatre ans au début de chaque législature. Elle siège dans la composition suivante : un président, juge ou ancien juge, et deux assesseurs de formation juridique.(5) 2 La Cour de justice désigne un président titulaire et trois présidents suppléants. Le Grand Conseil nomme un nombre d'assesseurs correspondant à deux assesseurs par parti représenté au Grand Conseil. Les assesseurs siègent à tour de rôle.(8) 3 (5) 4 Le président et ses suppléants ne peuvent être choisis parmi les juges en exercice du Tribunal administratif. (4) 5 La commission est soumise pour le surplus à la loi concernant les membres des commissions officielles, du 24 septembre 1965. 6 Sous réserve des dérogations prévues par la présente loi, elle applique la loi sur la procédure administrative, du 12 septembre 1985. (9) 7 Elle est compétente pour apprécier l'opportunité des décisions portées devant elle, sauf lorsque la décision entreprise émane de l’office cantonal de l’inspection et des relations du travail(12). 8 Elle statue sur les recours dont elle est saisie dans les 6 mois qui suivent le dépôt du recours, sous réserve d'une part des périodes durant lesquelles l'instruction du recours est suspendue et d'autre part de délais plus courts, mais pas inférieurs à 2 mois, que le Conseil d'Etat est habilité à fixer par voie réglementaire pour certaines catégories de recours de police des étrangers.(8) 9 La commission dispose d’un greffe.(8)
+Lorsqu’elle est compétente pour statuer en matière de police des étrangers, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de première instance, qui la préside, et de deux juges assesseurs de formation juridique.
 
 ## Chapitre II(4) Dispositions particulières
 
@@ -76,7 +76,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - d) examiner d'office la légalité et l'adéquation de la détention (art. 80, al. 2, de la loi fédérale);
 - e) prolonger la détention en vue de renvoi ou d'expulsion au-delà de 3 mois et la détention pour insoumission de 2 mois puis à nouveau de 2 mois tous les 2 mois (art. 76, al. 3, et 78, al. 2, de la loi fédérale);
 - f) contrôler sur requête, a posteriori, la légalité de la rétention (art. 73, al. 5, de la loi fédérale);
-- g) statuer sur les demandes de levée de détention que l'étranger peut déposer en tout temps. (13) 5 Le Tribunal administratif est compétent pour connaître, sur recours, des décisions que la commission prend en vertu de l’alinéa 4.
+- g) statuer sur les demandes de levée de détention que l'étranger peut déposer en tout temps. (13)
 
 ### Art. 7A(4) Procédure devant l’officier de police <a id="art-7a"></a>
 
@@ -171,9 +171,9 @@ n.t. : 4/3-4, 5-6, 7, 8-12
 |---|---|---|
 | 6. n. : 1/3, 3/3; n.t. : 1 (note) | 11.06.1999 | 01.01.2000 |
 | 7. n. : 3/3 phr. 2; n.t. : 4/6 | 05.10.2001 | 01.12.2001 |
-| 8. n. : (d. : 4/74/9) 4/7, 4/8, | 22.03.2002 | 18.05.2002 |
+| 8. n. : (d. : 4/7 >> 4/9) 4/7, 4/8, | 22.03.2002 | 18.05.2002 |
 
-(d. : 7A/3-57A/4-6) 7A/3; n.t. : 4/2, 4/6, 6/2, 6A/1, 7/1c, 7/2b, 7/2c-d, 7/3, 7/4a, 7/4d, 8/1, 9/1
+(d. : 7A/3-5 >> 7A/4-6) 7A/3; n.t. : 4/2, 4/6, 6/2, 6A/1, 7/1c, 7/2b, 7/2c-d, 7/3, 7/4a, 7/4d, 8/1, 9/1
 
 | 9. n. : 16; n.t. : 1/3, 3/3 phr. 1, 4/6-7 | 29.11.2002 | 01.06.2002 |
 |---|---|---|
@@ -187,3 +187,6 @@ n.t. : 1/3, 3/2
 | 13. n. : 16/2; | 25.04.2008 | 24.06.2008 |
 
 n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/3, 6A/1, 6A/2, 7/1, 7/2, 7/3, 7/4, 7A/1, 7A/2, 7A/3, 7A/5, 8/1, 8/4, 9/1a, 9/2, 9/3, 12/1, 12A (note), 12A/1, 12B, 12D/1; a. : 12C, 12D/2
+
+| 14. n.t. : 3, 4; a. : 7/5 | 18.09.2008 | 01.01.2009 |
+|---|---|---|

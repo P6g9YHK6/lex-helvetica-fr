@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2008-07-01"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -49,6 +49,14 @@ Sont réservées les dispositions de procédure du droit fédéral. Sont égalem
 - b) de constater l’existence, l’inexistence ou l’étendue de droits, d’obligations ou de faits;
 - c) de rejeter ou de déclarer irrecevables des demandes tendant à créer, modifier, annuler ou constater des droits ou obligations. 2 Sont également considérées comme décisions les décisions incidentes, les décisions sur réclamation ou recours, les décisions prises en matière de révision et d’interprétation. 3 Lorsqu’une autorité rejette ou invoque des prétentions à faire valoir par voie d’action judiciaire, sa déclaration n’est pas considérée comme une décision. 4 Lorsqu’une autorité mise en demeure refuse sans droit de statuer ou tarde à se prononcer, son silence est assimilé à une décision.
 
+### Art. 4A(15) Droit à un acte attaquable <a id="art-4a"></a>
+
+1 Toute personne qui a un intérêt digne de protection peut exiger que l'autorité compétente pour des actes fondés sur le droit fédéral, cantonal ou communal et touchant à des droits ou des obligations :
+
+- a) s'abstienne d'actes illicites, cesse de les accomplir, ou les révoque;
+- b) élimine les conséquences d'actes illicites;
+- c) constate le caractère illicite de tels actes. 2 L'autorité statue par décision. 3 Lorsqu'elle n'est pas désignée, l'autorité compétente est celle dont relève directement l'intervention étatique en question.
+
 ### Art. 5 Autorités administratives <a id="art-5"></a>
 
 Sont réputées autorités administratives au sens de l’article 1 :
@@ -70,9 +78,9 @@ Sont réputées autorités administratives au sens de l’article 1 :
 - c) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (9)
 - d) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (9) 2 Les tribunaux civils et pénaux chargés de trancher des contestations de droit administratif ne sont pas réputés juridictions administratives.
 
-### Art. 7 Parties <a id="art-7"></a>
+### Art. 7(15) Parties <a id="art-7"></a>
 
-Procédure non contentieuse 1 Ont qualité de parties les personnes dont les droits et obligations peuvent être directement touchés par la décision à prendre par l’autorité administrative. Procédure contentieuse 2 En procédure devant les juridictions administratives, ont également qualité de parties les autres personnes, organisations, autorités qui disposent d’un moyen de droit contre la décision attaquée.
+Ont qualité de partie les personnes dont les droits ou les obligations pourraient être touchés par la décision à prendre, ainsi que les autres personnes, organisations ou autorités qui disposent d'un moyen de droit contre cette décision.
 
 ### Art. 8 Capacité d’ester <a id="art-8"></a>
 
@@ -121,7 +129,7 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 1 Les dispositions de la loi sur l’organisation judiciaire, du 22 novembre 1941, concernant les causes de récusation des juges sont applicables par analogie aux membres des juridictions administratives. 2 Les membres des autorités administratives appelés à rendre ou à préparer une décision doivent se récuser :
 
 - a) s’ils ont un intérêt personnel dans l’affaire;
-- b) s’ils sont parents ou alliés d’une partie en ligne directe ou jusqu’au quatrième degré inclusivement, en ligne collatérale ou s’ils sont unis par mariage, par partenariat enregistré, fiançailles, adoption ou par des liens nourriciers;(14)
+- b) s'ils sont parents ou alliés d'une partie en ligne directe ou jusqu'au quatrième degré inclusivement, en ligne collatérale ou s'ils sont unis par mariage, fiançailles, partenariat enregistré, ou mènent de fait une vie de couple avec elle;(15)
 - c) s’ils représentent une partie ou ont agi pour une partie dans la même affaire;
 - d) s’il existe des circonstances de nature à faire suspecter leur partialité. 3 La demande de récusation doit être présentée sans délai à l’autorité. La récusation des membres des juridictions administratives a lieu selon les règles des articles 96 à 101 de la loi sur l’organisation judiciaire, du 22 novembre 1941. 4 La décision sur récusation d’un membre d’une autorité collégiale est prise par cette autorité en l’absence de ce membre. 5 Les membres du Conseil d’Etat ou d’un exécutif communal n’ont pas à se récuser dans les affaires non contentieuses concernant des personnes morales, organes ou autorités à l’administration desquelles ils appartiennent en qualité officielle. Dans le cadre des recours au Conseil d’Etat dirigés contre une décision d’un département, le conseiller d’Etat concerné conserve voix consultative au sein du gouvernement.
 
@@ -379,11 +387,9 @@ Sont susceptibles d’un recours :
 
 - a) les décisions finales;
 - b) les décisions par lesquelles l’autorité admet ou décline sa compétence;
-- c) les décisions incidentes qui, si elles étaient exécutées, causeraient un préjudice irréparable à l’une des parties.
+- c) les décisions incidentes, si elles peuvent causer un préjudice irréparable ou si l'admission du recours peut conduire immédiatement à une décision finale qui permet d'éviter une procédure probatoire longue et coûteuse.(15)
 
-### Art. 58(5) Décisions du Grand Conseil <a id="art-58"></a>
-
-Hormis les cas prévus par la loi, les décisions du Grand Conseil ne peuvent faire l’objet d’un recours auprès d’une instance cantonale.
+### Art. 58(15) <a id="art-58"></a>
 
 ### Art. 59 Autres exceptions(5) <a id="art-59"></a>
 
@@ -419,7 +425,7 @@ Ont qualité pour recourir :
 
 - a) 30 jours s’il s’agit d’une décision finale ou d’une décision en matière de compétence;
 - b) 10 jours s’il s’agit d’une autre décision;
-- c) 6 jours en matière de votations et d’élections. 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué. 3 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. 4 A l’égard des parties à la procédure qui a abouti à la décision attaquée, le délai court dès la notification de la décision; à l’égard des autres personnes il court du jour de la publication ou, à défaut de publication, du jour où elles ont eu connaissance de la décision. 5 Une décision ne peut être attaquée que par les parties à la procédure lorsqu’il s’est écoulé plus de 6 mois depuis la date à laquelle elle a été rendue ou, si elle a été publiée, depuis la date de sa publication. 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa 4.(10)
+- c) 6 jours en matière de votations et d’élections. 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué. 3 Le délai court dès le lendemain de la notification de la décision. (15) 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de distribution.(15) 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15) 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa 4.(10)
 
 ### Art. 64 Acte de recours <a id="art-64"></a>
 
@@ -530,9 +536,9 @@ La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédac
 
 ## Chapitre V Dispositions diverses
 
-### Art. 86 Avances et sûretés <a id="art-86"></a>
+### Art. 86(15) Avances et sûretés <a id="art-86"></a>
 
-Si les circonstances l’exigent, la juridiction peut obliger le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables, et en faire dépendre l’examen du recours.
+1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables, et en fait dépendre l'examen du recours. Elle fixe à cet effet un délai suffisant. 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
 
 ### Art. 87 Frais et émoluments <a id="art-87"></a>
 
@@ -566,7 +572,7 @@ Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent 
 
 - a) du 7e jour avant Pâques au 7 e jour après Pâques inclusivement;
 - b) du 15 juillet au 15 août inclusivement;
-- c) du 18 décembre au 1er janvier inclusivement.
+- c) du 18 décembre au 2 janvier inclusivement.(15)
 
 ### Art. 89D(9) Huis clos <a id="art-89d"></a>
 
@@ -623,18 +629,20 @@ Modifications :
 | 6. n.t. : 28/2 | 15.12.2000 | 10.02.2001 |
 | 7. n. : 12A | 17.05.2001 | 10.11.2001 |
 | 8. n.t. : 32, 44/3 | 05.10.2001 | 01.03.2002 |
-| 14.11.2002 | 01.08.2003 |
-| 9. n. : (d. : 6/1b-c | 6/1c-d) 6/1b, 89I; |
+| 9. n. : (d. : 6/1b-c >> 6/1c-d) 6/1b, 89I; | 14.11.2002 | 01.08.2003 |
 
 n.t. : chap. III du titre III, 50/1, titre IVA, 89A-89H
 
 | 10. n. : 63/6, 69/4, 77/3 | 21.01.2005 | 31.03.2005 |
 |---|---|---|
-| 26.01.2006 | 04.04.2006 |
-| 11. n. : (d. : chap. I | chap. IA) chap. I, 10A |
+| 11. n. : (d. : chap. I >> chap. IA) chap. I, 10A | 26.01.2006 | 04.04.2006 |
 | 12. n. : 89H/4, 92/2; n.t. : 89H/1 phr. 1 | 23.02.2007 | 01.06.2007 |
 | 13. n.t. : 89G/1 | 13.12.2007 | 01.01.2008 |
-| 24.01.2008 | 01.07.2008 |
-| 14. n. : (d. : 31/g-h | 31/h-i) 31/g; |
+| 14. n. : (d. : 31/g-h >> 31/h-i) 31/g; | 24.01.2008 | 01.07.2008 |
 
 n.t. : 9/1, 15/2b
+
+| 15. n. : 4A; | 18.09.2008 | 01.01.2009 |
+|---|---|---|
+
+n.t. : 7, 15/2b, 57/c, 63/3, 63/4, 63/5, 86, 89C/c; a. : 58

@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2008-07-01 |
 | [A 2 01](A%202%2001%20Loi%20constitutionnelle%20compl%C3%A9tant%20la%20constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28LCCst-GE%29.md) | Loi constitutionnelle complétant la constitution de la République et canton de Genève | LCCst-GE | 2008-04-08 | 2008-04-08 |
-| [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2002-03-01 |
+| [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2009-01-01 |
 | [A 2 10](A%202%2010%20Loi%20sur%20les%20effets%20et%20l%27application%20des%20lois%20%28LEAL%29.md) | Loi sur les effets et l'application des lois | LEAL | 1959-04-01 | 1959-04-01 |
 | [A 2 15](A%202%2015%20Loi%20sur%20la%20prestation%20des%20serments%20%28LSer%29.md) | Loi sur la prestation des serments | LSer | 2002-03-01 | 2002-03-01 |
 | [A 2 20](A%202%2020%20Loi%20sur%20les%20commissions%20officielles%20%28LCOf%29.md) | Loi sur les commissions officielles | LCOf | 2002-03-01 | 2007-12-11 |

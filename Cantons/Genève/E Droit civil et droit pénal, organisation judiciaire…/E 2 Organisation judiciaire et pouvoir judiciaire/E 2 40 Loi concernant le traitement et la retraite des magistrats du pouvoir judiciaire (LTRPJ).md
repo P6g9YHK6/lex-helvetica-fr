@@ -4,7 +4,7 @@ nr: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 short: "LTRPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31475"
-version_date: "2008-07-01"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Les traitements sont fixés comme suit :
 
-- a) procureur général : classe 33, position 13;
+- a) procureur général : classe 33, position 17;(35)
 - b) juges à la Cour de justice, juges au Tribunal administratif, juges au Tribunal cantonal des assurances sociales, juges à la commission de surveillance des offices des poursuites et des faillites, procureurs, juges d’instruction, juges au Tribunal de première instance et de police, juges juristes au Tribunal de la jeunesse, juges de paix, substituts du procureur général : classe 31.(32) 2 L'article 11, alinéa 2, phrase 2, de la loi sur les traitements s'applique. (33) 3 L'article 13 de la loi sur les traitements s'applique pour les magistrats issus de la fonction publique. (33)
 
 ### Art. 3(31) <a id="art-3"></a>
@@ -39,8 +39,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Les magistrats qui exercent une des charges désignées ci-après ont droit, en plus de leur traitement, à une indemnité annuelle fixée à :
 
-- a) 5% du minimum de la classe 31 pour le président de la Cour de justice, le président du Tribunal administratif, le président du Tribunal cantonal des assurances sociales, le président du Tribunal de première instance et de police, le président du collège des juges d’instruction et le président du Tribunal tutélaire et de la Justice de paix;
-- b) 3% du minimum de la classe 31 pour le président du Tribunal de la jeunesse, le président de la commission de surveillance des offices des poursuites et des faillites, le viceprésident de la Cour de justice, le vice-président du Tribunal administratif, le vice-président du Tribunal cantonal des assurances sociales, le vice-président du Tribunal de première instance, le vice-président du collège des juges d’instruction et le vice-président du Tribunal tutélaire et de la Justice de paix.(32) 2 Il n’est pas tenu compte de ces indemnités dans le calcul de la pension de retraite.
+- a) 5% du minimum de la classe 31, à l'exclusion du 13 e salaire, pour le président de la Cour de justice, le président du Tribunal administratif, le président du Tribunal cantonal des assurances sociales, le président du Tribunal de première instance et de police, le président du collège des juges d'instruction et le président du Tribunal tutélaire et de la Justice de paix;
+- b) 3% du minimum de la classe 31, à l'exclusion du 13 e salaire, pour le président du Tribunal de la jeunesse, le président de la commission de surveillance des offices des poursuites et des faillites, le vice-président de la Cour de justice, le vice-président du Tribunal administratif, le vice-président du Tribunal cantonal des assurances sociales, le vice-président du Tribunal de première instance, le vice-président du collège des juges d'instruction et le vice-président du Tribunal tutélaire et de la Justice de paix.(35) 2 Il n’est pas tenu compte de ces indemnités dans le calcul de la pension de retraite.
 
 ### Art. 5(22) Indemnités aux membres de la Cour de cassation, au président du Tribunal des conflits, aux suppléants des divers tribunaux, aux juges assesseurs et à leurs suppléants <a id="art-5"></a>
 
@@ -71,7 +71,7 @@ Les contrôles annuels prévus par la loi sont effectués par une société fidu
 
 ### Art. 9(26) Affiliation et contributions <a id="art-9"></a>
 
-1 Le magistrat du pouvoir judiciaire (ci-après : magistrat) est affilié à la caisse de prévoyance dès le début de sa magistrature. 2 Le traitement assuré par la caisse de prévoyance correspond au dernier traitement de base selon l’échelle des traitements à l’exclusion de toute autre prime ou indemnité. Le traitement assuré tient compte du taux d’activité du magistrat et sert de base au calcul des cotisations fixées par équivalence avec le taux du personnel de l’Etat (CIA).(31) 3 Le traitement assuré déterminant (ci-après : le traitement déterminant) sert de base pour le calcul des prestations et des rachats. Il correspond au dernier traitement assuré, ramené à 100%, multiplié par le taux moyen d’activité. Le taux moyen d’activité correspond à la moyenne arithmétique des taux d’activité enregistrés chaque mois à dater de l’affiliation à la caisse de prévoyance.(30) 4 Le traitement assuré déterminant projeté (ci-après : le traitement déterminant projeté) sert de base au calcul des pensions d’invalidité; il correspond au dernier traitement assuré, ramené à 100%, multiplié par le taux moyen d’activité acquis à l’ouverture de la pension et projeté jusqu’à l’âge de 65 ans.(30) 5 L’Etat de Genève garantissant le paiement des prestations dues, aucune fortune n’est constituée. La retenue effectuée sur le traitement assuré du magistrat, à titre de contribution à la constitution des pensions, entre dans les recettes de l’Etat de même que les éventuels rachats.(31)
+1 Le magistrat du pouvoir judiciaire (ci-après : magistrat) est affilié à la caisse de prévoyance dès le début de sa magistrature. 2 Le traitement assuré par la caisse de prévoyance correspond à 12,26/13 du dernier traitement de base selon l'échelle des traitements à l'exclusion de toute autre prime ou indemnité. Le traitement assuré tient compte du taux d'activité du magistrat et sert de base au calcul des cotisations fixées par équivalence avec le taux du personnel de l'Etat (CIA).(35) 3 Le traitement assuré déterminant (ci-après : le traitement déterminant) sert de base pour le calcul des prestations et des rachats. Il correspond au dernier traitement assuré, ramené à 100%, multiplié par le taux moyen d’activité. Le taux moyen d’activité correspond à la moyenne arithmétique des taux d’activité enregistrés chaque mois à dater de l’affiliation à la caisse de prévoyance.(30) 4 Le traitement assuré déterminant projeté (ci-après : le traitement déterminant projeté) sert de base au calcul des pensions d’invalidité; il correspond au dernier traitement assuré, ramené à 100%, multiplié par le taux moyen d’activité acquis à l’ouverture de la pension et projeté jusqu’à l’âge de 65 ans.(30) 5 L’Etat de Genève garantissant le paiement des prestations dues, aucune fortune n’est constituée. La retenue effectuée sur le traitement assuré du magistrat, à titre de contribution à la constitution des pensions, entre dans les recettes de l’Etat de même que les éventuels rachats.(31)
 
 ### Art. 10(26) Pension de retraite <a id="art-10"></a>
 
@@ -102,11 +102,11 @@ Lorsqu’un événement assuré engage la responsabilité d’un tiers, le membr
 
 ### Art. 16(26) Prestation de libre-passage <a id="art-16"></a>
 
-1 Le magistrat qui cesse son activité sans avoir droit à une pension a droit, sans préjudice de l’indemnité prévue à l’article 15 de la présente loi, à une prestation de libre-passage égale à 2 mois de traitement par année de magistrature; les fractions d’années sont calculées proportionnellement. 2 La prestation de libre-passage est versée aux conditions prévues par la loi fédérale. 3 Les rachats éventuels sont remboursés avec intérêts composés à 4,5% l’an.
+1 Le magistrat qui cesse son activité sans avoir droit à une pension a droit, sans préjudice de l'indemnité prévue à l'article 15 de la présente loi, à une prestation de libre-passage égale à 2 mois de traitement déterminant par année de magistrature; les fractions d'années sont calculées proportionnellement.(35) 2 La prestation de libre-passage est versée aux conditions prévues par la loi fédérale. 3 Les rachats éventuels sont remboursés avec intérêts composés à 4,5% l’an.
 
 ### Art. 16A(26) Capital décès <a id="art-16a"></a>
 
-1 Lorsqu’un magistrat décède sans que cela entraîne le versement d’une pension de conjoint ou de partenaire enregistré survivant ou d’une indemnité au sens de l’article 12, alinéa 4, la caisse de prévoyance verse le capital.(34) 2 Ce capital correspond à 4,5% du dernier traitement annuel du magistrat, multiplié par le nombre d’années ou fractions d’années de magistrature sous déduction des créances de la caisse de prévoyance et de l’Etat. 3 Le capital-décès revient en premier lieu :
+1 Lorsqu’un magistrat décède sans que cela entraîne le versement d’une pension de conjoint ou de partenaire enregistré survivant ou d’une indemnité au sens de l’article 12, alinéa 4, la caisse de prévoyance verse le capital.(34) 2 Ce capital correspond à 4,5% du dernier traitement déterminant du magistrat, multiplié par le nombre d'années ou fractions d'années de magistrature sous déduction des créances de la caisse de prévoyance et de l'Etat.(35) 3 Le capital-décès revient en premier lieu :
 
 - a) aux enfants du défunt ou à leurs descendants lorsque ceux-ci les représentent en vertu du droit successoral;
 - b) à leur défaut, au père et/ou mère du défunt.(28) 4 En l’absence de tout ayant droit au sens de l’alinéa 3, cette qualité revient aux personnes à même d’établir que l’assuré contribuait de façon substantielle à leur entretien avant son décès.(28) 5 En cas de pluralité d’ayants droit, et sous réserve de la représentation d’un enfant par plus d’un descendant, le capital-décès est attribué par parts égales. (28) 6 En dérogation aux règles énoncées ci-dessus, l’assuré affilié avant le 1er janvier 1993 conserve la faculté d’attribuer par testament tout ou partie du capital-décès à une ou plusieurs personnes librement désignées par lui. La disposition pour cause de mort ne peut toutefois être exécutée que sur présentation d’un acte notarié attestant que les droits des héritiers réservataires éventuels sont sauvegardés ou que ceux-ci renoncent à les faire valoir.(28) 7 Les bénéficiaires désignés ou les héritiers doivent faire valoir leur droit au capital dans un délai de 10 ans à partir du décès. Ce capital ne porte pas intérêts. Passé ce délai, le capital reste acquis à la caisse de prévoyance.(28) 8 Lorsqu’un magistrat pensionné décède, un capital est dû dans les mêmes conditions que pour le magistrat actif; toutefois, les aréages de pensions versés jusqu’au moment du décès sont déduits du capital. Le solde éventuel est soumis aux dispositions des alinéas 3 à 7.(28)
@@ -117,7 +117,7 @@ Lorsqu’un événement assuré engage la responsabilité d’un tiers, le membr
 
 ### Art. 18(26) Dispositions transitoires <a id="art-18"></a>
 
-Disposition du 14 septembre 1989(33) 1 Lorsque le droit à la pension est né avant le 1 er janvier 1990, les prestations déjà allouées restent fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu des dispositions de la loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance, du 26 avril 1979. 2 En dérogation à l’article 10, alinéa 5, le magistrat en fonction le 31 décembre 1989 peut présenter une demande de rachat jusqu’au 30 juin 1990. Modification du 29 août 2003 3 Le traitement des magistrats situés en classe 29 en vertu de l’article 2, alinéa 3, dans sa teneur issue de la loi n° 8083 du 17 novembre 2000, ainsi que celui des nouveaux magistrats entrant en fonction durant l’année 2003 est fixé, jusqu’au 31 décembre 2003, une classe en dessous de la classe prévue à l’article 2, alinéa 1, lettre b; le coulissement s'effectue de la même manière que pour l'ensemble de la fonction publique.(33) 4 La prise en compte de l'expérience professionnelle pour la fixation du traitement initial concerne exclusivement les nouveaux magistrats élus depuis le 1 er janvier 2002.(33)
+Disposition du 14 septembre 1989(33) 1 Lorsque le droit à la pension est né avant le 1 er janvier 1990, les prestations déjà allouées restent fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu des dispositions de la loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance, du 26 avril 1979. 2 En dérogation à l’article 10, alinéa 5, le magistrat en fonction le 31 décembre 1989 peut présenter une demande de rachat jusqu’au 30 juin 1990. Modification du 29 août 2003 3 Le traitement des magistrats situés en classe 29 en vertu de l’article 2, alinéa 3, dans sa teneur issue de la loi n° 8083 du 17 novembre 2000, ainsi que celui des nouveaux magistrats entrant en fonction durant l’année 2003 est fixé, jusqu’au 31 décembre 2003, une classe en dessous de la classe prévue à l’article 2, alinéa 1, lettre b; le coulissement s'effectue de la même manière que pour l'ensemble de la fonction publique.(33) 4 La prise en compte de l'expérience professionnelle pour la fixation du traitement initial concerne exclusivement les nouveaux magistrats élus depuis le 1 er janvier 2002.(33) Modification du 13 novembre 2008 5 Le traitement des magistrats qui sont déjà membres du pouvoir judiciaire au 31 décembre 2008 est fixé selon l'échelle prévue par la loi sur les traitements. (35) 6 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel.(35) 7 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. (35)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -154,8 +154,7 @@ Création du RSG
 | 19. n.t. : 1/b, 2/1a, 4 (note), 4/a | 29.05.1970 | 21.06.1971 |
 | 20. n.t. : 1, 2/1, 3/1, 3/3, 4, 17/4; a. : 17/5 | 25.06.1971 | 01.01.1971 |
 | 21. n.t. : 1/c, 3/1 | 21.09.1973 | 01.01.1974 |
-| 23.06.1977 | 01.01.1977 |
-| 22. n. : (d. : 1-17 | 2-18) 1; |
+| 22. n. : (d. : 1-17 >> 2-18) 1; | 23.06.1977 | 01.01.1977 |
 
 n.t. : intitulé de la loi, restructuration de la loi en chapitres et remaniement des articles 1-17 devenus 2-18
 
@@ -177,3 +176,6 @@ n.t. : 3/2, 7/1, 9/2, 10/1, 10/5, 11/2, 12/3, 13/2, 13/5, 17/3
 | 32. n.t. : 2/1b, 4/1 | 14.11.2002 | 01.08.2003 |
 | 33. n. : 18/1 (sous-note), 18/3-4; n.t. : 1, 2/2-3 | 29.08.2003 | 01.01.2003 |
 | 34. n.t. : 12 (note), 12/1 phr. 1, 12/1a, 12/2, 12/3, 12/4, 12/5, 13/5, 16A/1, 17/3 | 24.01.2008 | 01.07.2008 |
+| 35. n. : 18/5, 18/6, 18/7; | 13.11.2008 | 01.01.2009 |
+
+n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2

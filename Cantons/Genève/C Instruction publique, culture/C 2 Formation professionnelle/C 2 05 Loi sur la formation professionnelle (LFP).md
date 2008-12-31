@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2008-04-08"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -301,9 +301,9 @@ La personne en formation est tenue de se présenter à l’examen de fin de form
 
 1 L’office collabore avec la Confédération et les organisations du monde du travail à la mise en place des cours pour experts et expertes. 2 Il incombe à la Confédération de convoquer les experts et expertes aux cours.
 
-### Art. 48 Opposition et recours <a id="art-48"></a>
+### Art. 48(3) Opposition <a id="art-48"></a>
 
-1 La décision relative au résultat de la procédure de qualification peut faire l’objet d’une opposition écrite auprès de l’office dans un délai de 30 jours à compter de la communication du résultat. 2 Le recours au Tribunal administratif contre la décision de l’office n’est recevable qu’en cas d’échec à la procédure de qualification. 3 L’opposition et le recours ne sont recevables que pour violation d’une prescription formelle de la loi ou du règlement.
+La décision relative au résultat de la procédure de qualification peut faire l'objet d'une opposition écrite dans un délai de 30 jours à compter de la communication du résultat.
 
 ## Titre VI Qualité et surveillance
 
@@ -540,11 +540,11 @@ Afin de promouvoir une formation professionnelle de qualité et de renforcer la 
 
 ## Titre IX Dispositions finales
 
-## Chapitre I Recours et différends de droit privé
+## Chapitre I Oppositions et différends de droit privé(3)
 
-### Art. 83 Recours <a id="art-83"></a>
+### Art. 83(3) Opposition <a id="art-83"></a>
 
-1 Les décisions de l’office peuvent faire l’objet d’un recours auprès du département, sous réserve de la voie de recours prévue à l’article 48. 2 Le délai de recours est de 30 jours à compter de la notification de la décision.
+Les décisions de l'office peuvent faire l'objet d'une opposition écrite dans un délai de 30 jours à compter de leur communication.
 
 ### Art. 84 Différends de droit privé <a id="art-84"></a>
 
@@ -828,15 +828,6 @@ Le personnel qui administre les allocations d’apprentissage est tenu au secret
 - a) lorsqu’il a été induit en erreur par des déclarations incomplètes ou inexactes;
 - b) lorsque le bénéficiaire ne remplit pas les obligations que lui impose son stage. 2 Les dispositions prévues aux articles 111 et 113 sont applicables par analogie.
 
-### Section 7 Encouragement à la formation
-
-#### Art. 120A Allocation d’encouragement à la formation <a id="art-120a"></a>
-
-1 En vue de promouvoir la formation professionnelle au sens de l’article 96, les personnes visées à l’article 97 ont droit à une allocation d’encouragement à la formation si le revenu du groupe familial pris en considération conformément aux articles 98 et 99 ne dépasse pas de plus de 10 000 F celui donnant droit à l’allocation minimale selon l’article 102. 2 L’allocation d’encouragement à la formation, qui est servie dès le mois qui suit le 18 e anniversaire du bénéficiaire mais au plus tard jusqu’à ce qu’il ait atteint 25 ans, correspond au maximum au montant annuel de l’allocation pour enfant de plus de 15 ans prévue à l’article 8 de la loi sur les allocations familiales, du 1er mars 1996. Elle est réduite selon les critères fixés à l’article 102 et elle est supprimée si elle n’atteint pas 250 F. 3 L’allocation d’encouragement à la formation est financée par :
-
-- a) le budget de l’Etat jusqu’à concurrence des dépenses, indexées au coût de la vie, occasionnées, en 1996, par l’application de l’ancien article 104;
-- b) le fonds cantonal de compensation des allocations familiales. 4 Dans la mesure où les alinéas précédents n’y dérogent pas, les articles 96 à 119 sont applicables par analogie.
-
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
 15.06.2007 01.01.2008
@@ -845,6 +836,8 @@ Le personnel qui administre les allocations d’apprentissage est tenu au secret
 
 Modifications :
 
-| 1. n.t. : 98/5a, 99/1b, 118/1 | 24.01.2008 | 01.07.2008 |
+| 1. n.t. : annexe : 98/5a, 99/1b, 118/1 | 24.01.2008 | 01.07.2008 |
 |---|---|---|
 | 2. n. : 60/5 | 25.01.2008 | 08.04.2008 |
+| 3. n.t. : 48, chap. I du titre IX, 83 | 18.09.2008 | 01.01.2009 |
+| 4. a. : annexe : section 7 du chap. II du titre I de la 3 e partie, 120A | 19.09.2008 | 01.01.2009 |

@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2008-11-11"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -84,7 +84,10 @@ Il est perçu, chaque année, dans le canton de Genève :
 
 #### Art. 76 Généralités <a id="art-76"></a>
 
-1 Il est perçu un impôt annuel de 1‰ sur la valeur de tous les immeubles situés dans le canton et qui ne sont pas exonérés des impôts par des dispositions de la présente loi. 2 Cet impôt est perçu sur la valeur des immeubles, telle qu’elle résulte des estimations faites conformément à l’article 48, sans la diminution fixée à la lettre e de cet article et sans défalcation d’aucune dette.(156) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 F. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. Débiteur de l’impôt 5 L’impôt est dû par la personne inscrite comme propriétaire ou usufruitier au registre foncier à la date du 31 décembre de la période fiscale. (203) Valeur déterminante 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
+1 Il est perçu un impôt annuel de 1‰ sur la valeur de tous les immeubles situés dans le canton, à l'exception :
+
+- a) des immeubles propriété du canton, des communes et de leurs établissements; toutefois, les communes et les fondations de droit public doivent l'impôt sur les immeubles locatifs ou loués qu'elles possèdent;
+- b) des immeubles des personnes morales exonérées selon l'article 9, alinéa 1, lettres f et g, de la loi sur l'imposition des personnes morales, du 23 septembre 1994, qui sont directement affectés à leur but de service public, d'utilité publique ou cultuel.(224) 2 Cet impôt est perçu sur la valeur des immeubles, telle qu’elle résulte des estimations faites conformément à l’article 48, sans la diminution fixée à la lettre e de cet article et sans défalcation d’aucune dette.(156) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 F. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. Débiteur de l’impôt 5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier au registre foncier à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.(225) 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
 
 #### Art. 77 Immeubles appartenant à des personnes morales <a id="art-77"></a>
 
@@ -159,7 +162,7 @@ Toute aliénation ou prestation doit être déclarée au département par l’al
 
 #### Art. 86A(187) Consignation et sûretés <a id="art-86a"></a>
 
-1 Lors de la passation d’un acte translatif de la propriété d’un immeuble ou de tout autre droit immobilier réel ou personnel, l’aliénateur est tenu de consigner entre les mains du notaire qui instrumente ou du préposé à l’office des poursuites et des faillites la partie du bénéfice résultant de l’opération correspondant en pour-cent au taux de l’impôt, ou des sûretés équivalentes. 2 Sauf accord du département, le notaire doit refuser d’instrumenter tant que la consignation n’a pas été effectuée. Les fonds destinés à la part de l’impôt sont consignés chez le notaire, sans intérêts. 3 En cas de doute sur la somme à consigner, le département fixe cette somme dans les huit jours à compter de la réception de la requête de l’aliénateur. 4 Lorsque le bénéfice lors de l’aliénation d’immeubles est soumis à un impôt annuel entier sur le revenu, l’aliénateur peut, à sa demande, être dispensé du versement de l’impôt sur les bénéfices et gains immobiliers moyennant remise d’une garantie bancaire dont les termes et conditions sont fixés par le département. 5 Lorsque l’aliénation de l’immeuble intervient dans le cadre de la poursuite en réalisation de gage intentée contre une personne morale, la somme à consigner correspond à la partie du bénéfice résultant de l’opération multipliée par le taux maximum de l’impôt sur le bénéfice de la personne morale, compte tenu des centimes additionnels cantonaux et communaux.(199)
+1 Lors de la passation d’un acte translatif de la propriété d’un immeuble ou de tout autre droit immobilier réel ou personnel, l’aliénateur est tenu de consigner entre les mains du notaire qui instrumente ou du préposé à l’office des poursuites et des faillites la partie du bénéfice résultant de l’opération correspondant en pour-cent au taux de l’impôt mentionné à l’article 84 de la présente loi, ou des sûretés équivalentes.(225) 2 Sauf accord du département, le notaire doit refuser d’instrumenter tant que la consignation n’a pas été effectuée. Les fonds destinés à la part de l’impôt sont consignés chez le notaire, sans intérêts. 3 En cas de doute sur la somme à consigner, le département fixe cette somme dans les huit jours à compter de la réception de la requête de l’aliénateur. 4 Lorsque le bénéfice résultant de l’opération est soumis à un impôt annuel entier sur le revenu des personnes physiques ou le bénéfice des personnes morales, la somme à consigner correspond au montant du bénéfice résultant de l’opération multiplié par le taux maximum de l’impôt sur le revenu ou le bénéfice, compte tenu des centimes additionnels cantonaux et communaux. L’aliénateur peut être dispensé de la consignation moyennant remise d’une garantie bancaire dont les termes et conditions sont fixés par le département.(225)
 
 #### Art. 86B(187) Provision <a id="art-86b"></a>
 
@@ -239,9 +242,9 @@ Dans les constitutions de rentes viagères et pensions créées à titre gratuit
 
 4 » de 75 à 79 ans
 
-3 » de 80 à 84 ans
+» de 80 à 84 ans
 
-2 » dès 85 ans et au-dessus.
+» dès 85 ans et au-dessus.
 
 #### Art. 98 Déclaration estimative <a id="art-98"></a>
 
@@ -325,7 +328,7 @@ Oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, pe
 |---|---|---|---|---|
 | à | 9,50% de | 2 001 | à | 5 000 F |
 | à | 10,50% de | 5 001 | à 100 000 F |
-| à | 12,00% de 100 001 | et au-dessus |
+| 12,00% de 100 001 | et au-dessus |
 
 Autres cas
 
@@ -334,8 +337,8 @@ Autres cas
 | 18,00% de | 501 | 2 000 F |
 |---|---|---|
 | 20,00% de | 2 001 | 5 000 F |
-| 22,00% de | 5 001 | à 100 000 F |
-| 24,00% de 100 001 | et au-dessus |
+| à | 22,00% de | 5 001 | à 100 000 F |
+| à | 24,00% de 100 001 | et au-dessus |
 
 2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont assimilés aux parents du sang, mais le droit est doublé. 3 Le droit est perçu sur les parts nettes ou legs. 4 Les parts nettes ou legs supérieurs à 2 000 F bénéficient du taux des catégories inférieures pour la part afférente à ces dernières. 5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 F sont exempts de tous droits. 6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne directe.
 
@@ -925,7 +928,7 @@ Le délai pour effectuer le paiement des droits est d’un mois en sus des déla
 
 #### Art. 219 Taxation d’office <a id="art-219"></a>
 
-1 L’administration de l’enregistrement et du timbre peut procéder à la taxation d’office de la succession si l’ayant droit ou son mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai imparti. 2 Dans ce cas, la taxation n’est pas susceptible de réclamation ou de recours, à moins que le contribuable ne prouve qu’il a été empêché de faire sa déclaration pour cause de force majeure. 3 L’administration de l’enregistrement et du timbre procède à la taxation d’office d’après les renseignements et indications dont elle dispose.
+1 L’administration de l’enregistrement et du timbre peut procéder à la taxation d’office de la succession si l’ayant droit ou son mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai imparti. 2 (226) 3 L’administration de l’enregistrement et du timbre procède à la taxation d’office d’après les renseignements et indications dont elle dispose.
 
 #### Art. 220 Mesures conservatoires <a id="art-220"></a>
 
@@ -1130,7 +1133,7 @@ Celui qui, sans le ministère d'un officier judiciaire, fait une vente de meuble
 
 #### Art. 261 Deux ans <a id="art-261"></a>
 
-1 Après deux années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de succession, il y a prescription pour la demande des droits s’il s’agit d’un droit non perçu sur une disposition particulière dans un acte ou d’un supplément de perception insuffisamment faite, ou d’une fausse évaluation dans une déclaration de succession. 2 L’action de l’ayant droit en restitution des droits de succession et d’enregistrement perçus se prescrit par deux années dès le jour du dépôt de la déclaration de succession ou de l’enregistrement. 3 L’ayant droit doit justifier qu’au moment du paiement des droits, il était en état d’erreur essentielle telle qu’elle est définie aux articles 23 et suivants du code des obligations. 4 La procédure prévue aux articles 349 et 351 à 359 de la présente loi est applicable par analogie.
+1 Après deux années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de succession, il y a prescription pour la demande des droits s’il s’agit d’un droit non perçu sur une disposition particulière dans un acte ou d’un supplément de perception insuffisamment faite, ou d’une fausse évaluation dans une déclaration de succession. 2 L’action de l’ayant droit en restitution des droits de succession et d’enregistrement perçus se prescrit par deux années dès le jour du dépôt de la déclaration de succession ou de l’enregistrement. 3 L’ayant droit doit justifier qu’au moment du paiement des droits, il était en état d’erreur essentielle telle qu’elle est définie aux articles 23 et suivants du code des obligations.
 
 #### Art. 262 Cinq ans <a id="art-262"></a>
 
@@ -1158,7 +1161,7 @@ La même prescription a lieu :
 
 #### Art. 265 Recours <a id="art-265"></a>
 
-1 Le débiteur des droits de succession et d’enregistrement peut recourir à la commission cantonale de recours en matière d’impôts contre la décision du département dans le délai de trente jours dès la notification qui lui en est faite par lettre ordinaire. 2 Au surplus, les dispositions des articles 351 à 359 de la présente loi sont applicables en matière de droits de succession, d’enregistrement et de timbre.
+Le débiteur des droits de succession et d’enregistrement peut recourir à la commission cantonale de recours en matière d’impôts contre la décision du département dans le délai de trente jours dès la notification qui lui en est faite par lettre ordinaire.
 
 ### Section 4 Avances et recouvrement des frais de justice et des amendes
 
@@ -1341,7 +1344,7 @@ Les communes peuvent percevoir des centimes additionnels : A) sur l’impôt can
 - c) du revenu provenant d’une profession que le contribuable exerce exclusivement dans une autre commune; Personnes physiques domiciliées hors de la commune 2° des personnes physiques domiciliées hors de leur territoire :
 - a) sur les immeubles qu’elles possèdent dans la commune et sur le revenu qu’elles en retirent;
 - b) sur le capital et le revenu des commerces, industries et entreprises qu’elles exploitent dans la commune et sur la partie du capital et du revenu pour laquelle elles y sont intéressées, comme associées, participantes ou commanditaires;
-- c) sur le revenu des professions, fonctions ou emplois qu’elles exercent dans la commune; Personnes morales B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital : (101) 1° des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A; 2° des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune; 3° des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune; Chiens C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune. (159)
+- c) sur le revenu des professions, fonctions ou emplois qu’elles exercent dans la commune; Personnes morales B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital : (101) 1° des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A, 2° des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune, 3° des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune; Chiens C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune. (159)
 
 #### Art. 294 Uniformité d’application des centimes additionnels <a id="art-294"></a>
 
@@ -1406,7 +1409,7 @@ La taxe professionnelle communale de chaque contribuable est établie sur la bas
 
 #### Art. 303(150) Répartition des éléments de taxation <a id="art-303"></a>
 
-1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles. 2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. La décision du département peut faire l’objet d’un recours à la commission cantonale de recours, conformément à l’article 315.
+1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles. 2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. La décision du département peut faire l’objet d’un recours à la commission cantonale de recours en matière administrative, conformément à l’article 315.(226)
 
 #### Art. 303A(150) Double imposition <a id="art-303a"></a>
 
@@ -1481,7 +1484,7 @@ Principes 1 Les principes de taxation sont les suivants :
 
 - a) les périodes de taxation et de calcul sont de 2 ans chacune. La période de calcul précède la période de taxation. La période de taxation comprend une année de révision et une année de reconduction;
 - b) la taxe est établie en année de révision, sur la moyenne annuelle des éléments ressortant de la période de calcul. Elle est reconduite l’année suivante pour le même montant. Déclaration 2 Les bordereaux sont établis sur la base des déclarations des contribuables. Ceux-ci sont tenus de joindre à leur déclaration les documents nécessaires à la taxation et, notamment, leurs bilans, leurs comptes d’exploitation et leurs comptes de pertes et profits. Bordereaux 3 Les bordereaux sont traités de la manière suivante :
-- a) leur notification est annuelle. Ils doivent être acquittés dans les délais prévus à l’article 362, alinéa 1;
+- a) leur notification est annuelle. Ils doivent être acquittés dans le délai prévu à l'article 24 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;(225)
 - b) lorsqu’un contribuable possède dans une commune plusieurs établissements ou locaux distincts, il reçoit un bordereau unique établi sur les éléments afférents à l’ensemble de ses activités dans cette commune.
 
 #### Art. 310A(150) Cas particuliers <a id="art-310a"></a>
@@ -1495,9 +1498,9 @@ Début d’assujettissement 1 Lorsque la période de calcul ne comprend pas enco
 
 L’autorité de taxation peut établir des taxations d’office selon les modalités définies à l’article 37 de la loi de procédure fiscale, du 4 octobre 2001.
 
-#### Art. 310C(150) Entreprises nouvelles ou en cours de restructuration <a id="art-310c"></a>
+#### Art. 310C(226) Entreprises nouvelles ou en cours de restructuration <a id="art-310c"></a>
 
-Sur demande du contribuable, le conseil administratif ou le maire peuvent étendre à la taxe professionnelle communale les allégements fiscaux accordés par le Conseil d’Etat en application des articles 14A ou 65A et selon les même modalités.
+Sur demande du contribuable, le conseil administratif ou le maire peuvent étendre à la taxe professionnelle communale les allègements fiscaux accordés par le Conseil d'Etat en application des articles 15 de la loi sur l'imposition des personnes physiques – Objet de l’impôt – Assujettissement à l’impôt, du 22 septembre 2000, ou 10 de la loi sur l'imposition des personnes morales, du 23 septembre 1994, et selon les mêmes modalités. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, ces décisions ne sont pas sujettes à recours.
 
 #### Art. 310D(150) Renseignements <a id="art-310d"></a>
 
@@ -1524,17 +1527,17 @@ Sur demande du contribuable, le conseil administratif ou le maire peuvent étend
 
 1 Tout contribuable peut présenter une réclamation au sujet de sa taxation. 2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation à l’intention de la commission de réclamation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion. 3 L’autorité de taxation soumet les réclamations à la commission qui se prononce à la majorité absolue des membres présents. Ses décisions sont immédiatement transmises au département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale. 4 Il doit être tenu un procès-verbal des délibérations et des décisions prises lors de chaque séance.
 
-#### Art. 315(150) Recours à la commission cantonale <a id="art-315"></a>
+#### Art. 315(226) Recours à la commission cantonale de recours en matière administrative <a id="art-315"></a>
 
-1 Le contribuable ou l’autorité de taxation peuvent recourir à la commission cantonale de recours contre la décision de la commission de réclamation, dans les 30 jours dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.(210) 2 Sur leur demande, la commission doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée. 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis à la commission cantonale de recours, ils ne peuvent être communiqués au contribuable recourant.
+1 Le contribuable ou l’autorité de taxation peuvent recourir à la commission cantonale de recours en matière administrative contre la décision de la commission de réclamation, dans les 30 jours dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. 2 Sur leur demande, la commission cantonale de recours en matière administrative doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée. 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis à la commission cantonale de recours en matière administrative, ils ne peuvent être communiqués au contribuable recourant.
 
-#### Art. 316(210) Recours au Tribunal administratif <a id="art-316"></a>
+#### Art. 316(226) Recours au Tribunal administratif <a id="art-316"></a>
 
-En cas de recours du contribuable ou de l’autorité de taxation au Tribunal administratif contre la décision de la commission cantonale de recours, les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
+En cas de recours du contribuable ou de l’autorité de taxation au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative, les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
 
 #### Art. 317(150) Remises <a id="art-317"></a>
 
-1 L’autorité communale de taxation peut accorder des remises partielles ou totales de taxe aux contribuables qui se trouvent, par suite de circonstances indépendantes de leur volonté, dans une situation telle que le paiement intégral de la somme due aurait pour eux des conséquences particulièrement dures ou qui ont eu recours à des mesures d’assainissement dans l’année de notification du bordereau. 2 Les demandes de remise doivent être formulées dans un délai de 6 mois, dès la notification du bordereau ou dès la prise des mesures d’assainissement. 3 En cas de réclamation ou de recours, le contribuable peut encore formuler cette demande dans les 30 jours de la date où le bordereau litigieux est devenu définitif. 4 La décision de l’autorité de taxation statuant sur une demande de remise n’est pas susceptible de réclamation.
+1 L’autorité communale de taxation peut accorder des remises partielles ou totales de taxe aux contribuables qui se trouvent, par suite de circonstances indépendantes de leur volonté, dans une situation telle que le paiement intégral de la somme due aurait pour eux des conséquences particulièrement dures ou qui ont eu recours à des mesures d’assainissement dans l’année de notification du bordereau. 2 Les demandes de remise doivent être formulées dans un délai de 6 mois, dès la notification du bordereau ou dès la prise des mesures d’assainissement. 3 En cas de réclamation ou de recours, le contribuable peut encore formuler cette demande dans les 30 jours de la date où le bordereau litigieux est devenu définitif. 4 Les décisions de l'autorité de taxation statuant sur une demande de remise ouvrent les mêmes voies de droit que des décisions de taxation. (225)
 
 #### Art. 318(150) Autorisation de perception et de recouvrement <a id="art-318"></a>
 
@@ -1548,9 +1551,9 @@ En cas de recours du contribuable ou de l’autorité de taxation au Tribunal ad
 
 Les frais occasionnés par la tenue du rôle des contribuables, leur taxation et la perception de la taxe professionnelle communale, ainsi que par l’organisation et le fonctionnement des commissions de réclamation, sont à la charge des communes.
 
-#### Art. 318C(210) Troisième partie de la loi <a id="art-318c"></a>
+#### Art. 318C(225) Troisième partie de la loi <a id="art-318c"></a>
 
-Les dispositions de la troisième partie de la loi (articles 360 à 367A et 370 à 373) ainsi que les dispositions de la loi de procédure fiscale, du 4 octobre 2001, sont applicables par analogie à la taxe professionnelle communale.
+L'article 370 de la présente loi ainsi que les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie à la taxe professionnelle communale.
 
 ## 3e partie Perception des impôts(210)
 
@@ -1570,55 +1573,15 @@ Les dispositions de la troisième partie de la loi (articles 360 à 367A et 370 
 
 ### [Art. 346, 347, 348, 349](210)
 
-#### Art. 350 Remise d’impôt <a id="art-350"></a>
-
-1 Des remises partielles d’impôt peuvent être accordées par le chef du département aux contribuables qui se trouvent, par suite de circonstances indépendantes de leur volonté, dans une situation telle que le paiement intégral de la somme due aurait pour eux des conséquences particulièrement dures. 2 Les demandes de remise d’impôt doivent être formulées dans le délai de 6 mois dès la réception du bordereau. 3 En cas de réclamation ou de recours, le contribuable peut encore formuler cette demande dans les 30 jours de la date où le bordereau est devenu définitif. (82) 4 Demeure réservé l’article 69, alinéa 1, de la loi de procédure fiscale, du 4 octobre 2001. (210)
+#### Art. 350(225) <a id="art-350"></a>
 
 ### Titre V(210)
 
 ### [Art. 351, 352, 353, 354, 355, 356, 357, 358, 359](210)
 
-### Titre VI Perception et prescription
+### Titre VI Perception(225)
 
-#### Art. 360(190) Echéance <a id="art-360"></a>
-
-1 L’impôt est échu dès la notification de la décision de taxation. 2 Le terme d’échéance est maintenu même si le contribuable a déposé une réclamation ou un recours contre la taxation.
-
-#### Art. 361(190) Autorité et modalités de perception <a id="art-361"></a>
-
-1 Tous les impôts cantonaux et communaux sont perçus par le département, qui prend les mesures nécessaires pour que les bordereaux de perception soient remis gratuitement et sous enveloppe fermée à chaque contribuable. 2 Il doit être fourni aux contribuables la faculté de payer leurs impôts au moyen de chèques postaux. 3 Il peut être perçu en cours d’année des acomptes provisionnels, calculés sur la base des impôts de l’année précédente, ainsi que des majorations ne dépassant pas 3% en cas de retard dans le versement de ces acomptes; le Conseil d’Etat en fixe les modalités par règlement. 4 Le montant résultant de la différence entre le total des acomptes provisionnels versés et l’impôt échu, supérieur au total des acomptes provisionnels, porte intérêt au taux légal dès le premier jour qui suit la période fiscale.
-
-#### Art. 362(190) Contenu des bordereaux <a id="art-362"></a>
-
-Les bordereaux de perception doivent être datés. Ils contiennent notamment l’énumération des taxes, impôts, majorations, amendes, intérêts et centimes additionnels à payer par le contribuable et portent l’avertissement d’avoir à effectuer le paiement dans un délai qui y est indiqué.
-
-#### Art. 363(190) Paiement <a id="art-363"></a>
-
-Les impôts doivent être acquittés dans les 30 jours suivant l’échéance.
-
-#### Art. 363A(190) Paiement de l’impôt dû par les personnes physiques <a id="art-363a"></a>
-
-1 Pour les impôts annuels dus par les personnes physiques qui donnent lieu à la perception d’acomptes provisionnels selon l’article 361, alinéa 3, le contribuable qui a versé régulièrement ses acomptes peut s’acquitter de l’impôt en continuant à verser les acomptes restant aux dates prévues, même après la notification du bordereau; le solde éventuel est payable au plus tard à la fin de l’année et porte intérêt au taux légal dès l’année suivante. 2 Le contribuable peut aussi demander, lorsqu’il reçoit le bordereau, de s’acquitter par mensualités régulières de l’impôt restant dû, qui est alors réparti sur les mois restant de l’année. 3 Si l’un des acomptes restant ou l’une des mensualités ne sont pas versés à leur échéance, la totalité de l’impôt non encore versé est payable dans les 30 jours qui suivent cette échéance et porte intérêt au taux légal dès cette date. 4 Le présent article ne s’applique que dans la mesure où l’impôt est prélevé selon le système praenumerando (imposition selon le revenu présumé).
-
-#### Art. 364(190) Intérêts moratoires <a id="art-364"></a>
-
-1 Les montants des impôts, taxes, majorations, frais et amendes portent intérêt au taux légal après l’expiration d’un délai de 30 jours à compter de la notification de la décision. 2 Le montant de l’impôt retenu à la source ou taxé d’office qui n’a pas été versé par le débiteur de la prestation imposable porte intérêt dès l’expiration du délai de 30 jours à compter du début de la période fiscale qui suit celle pour laquelle l’impôt est dû. 3 En cas de rappel d’impôts à la suite de déclarations inexactes ou incomplètes, de fraude, ou de soustraction de l’impôt à la source, l’intérêt est calculé dès l’expiration du délai de paiement du bordereau initial, mais au plus tard dès le début de la période fiscale qui suit celle pour laquelle l’impôt est dû. 4 L’intérêt se calcule sur tous les montants impayés pour quelque raison que ce soit dans la mesure où ils sont finalement dus.
-
-#### Art. 365(190) Sommation de payer avec surtaxe <a id="art-365"></a>
-
-1 Les contribuables qui ne se sont pas libérés de leurs impôts, taxes, majorations, frais et amendes selon décision entrée en force dans le délai de paiement imparti sont astreints à une surtaxe d’un vingtième du montant dû sans qu’il soit besoin d’un rappel préalable. 2 L’alinéa 1 s’applique par analogie aux débiteurs de prestations imposables à la source. 3 Le département leur adresse une sommation de payer les montants dus, y compris la surtaxe et les intérêts, dans un délai de 30 jours, précisant qu’à défaut de paiement il procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite. 4 Cette sommation est assimilée à un jugement exécutoire selon l’article 80 de cette loi.
-
-#### Art. 366(190) Facilité de paiement <a id="art-366"></a>
-
-1 Si le paiement dans le délai prescrit des montants dus devait avoir des conséquences très dures pour le débiteur, l’autorité de perception peut prolonger le délai de paiement ou autoriser un paiement échelonné. Elle peut renoncer à prélever l’intérêt dû sur les montants dont le paiement est différé. 2 Les facilités de paiement peuvent être subordonnées à l’obtention de garanties appropriées. 3 Les facilités de paiement qui ont été accordées sont révoquées lorsque les circonstances qui justifiaient leur octroi n’existent plus ou que les conditions auxquelles elles sont subordonnées ne sont pas remplies.
-
-#### Art. 367(190) Restitution de l’impôt <a id="art-367"></a>
-
-1 Le contribuable peut demander la restitution d’un montant d’impôt payé par erreur, s’il ne devait pas l’impôt ou ne le devait qu’en partie. 2 En matière d’impôt à la source, ce droit appartient aussi au débiteur de la prestation imposable. 3 La restitution doit être demandée dans les 5 ans suivant le paiement mais au plus tard 10 ans après la notification du bordereau. 4 L’article 367A, alinéa 2, s’applique par analogie. 5 Demeure réservé l’article 69, alinéa 1, de la loi de procédure fiscale, du 4 octobre 2001. (210)
-
-#### Art. 367A(190) Remboursement du trop perçu et intérêts rémunératoires <a id="art-367a"></a>
-
-1 Le contribuable qui a payé pour ses impôts, taxes, majorations, frais et amendes des montants supérieurs à ceux qu’il doit finalement en vertu de taxations et décisions entrées en force a droit au remboursement du trop perçu. 2 Les montants perçus en trop et remboursables portent intérêt au taux légal à partir de la date de la perception, mais au plus tôt à partir de l’échéance de l’article 360, alinéa 1, ou de l’année qui suit la période fiscale s’il s’agit de retenues à la source. 3 Le montant résultant de la différence entre le total des acomptes provisionnels versés et l’impôt définitif, inférieur au total des acomptes provisionnels, porte intérêt dès le premier jour qui suit la période fiscale.
+### [Art. 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A](225)
 
 ### [Art. 368, 369](210)
 
@@ -1626,26 +1589,13 @@ Les impôts doivent être acquittés dans les 30 jours suivant l’échéance.
 
 1 Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre celles-ci et l’Etat par le département conformément à la loi. 2 Les communes participent aux frais de perception jusqu’à concurrence de 3% du montant perçu chaque année. (108) 3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier 2008 au 31 décembre 2009, à concurrence de 4,5% du montant perçu chaque année. Durant la même période, le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(221)
 
-#### Art. 371(190) Hypothèque légale sans inscription <a id="art-371"></a>
-
-1 L’impôt immobilier complémentaire pour 2 années échues et l’année courante, ainsi que l’impôt sur les bénéfices et gains immobiliers sont au bénéfice d’une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l’article 80 de la loi d’application du code civil et du code des obligations. 2 Pour les personnes morales, la part de l’impôt afférent au bénéfice provenant de l’aliénation d’un immeuble ou part d’immeuble sis dans le canton est également au bénéfice d’une hypothèque légale sans inscription. Il en va de même pour la part de l’impôt relatif à tout gain ayant été généré par des actes assimilés à une aliénation.(199)
-
-#### Art. 371A(190) Défense de payer et séquestre <a id="art-371a"></a>
-
-1 Si le contribuable n’a pas de domicile en Suisse ou que les droits du fisc paraissent menacés, le département peut :
-
-- a) arrêter en mains de toutes personnes et tous établissements les fonds et valeurs appartenant ou ayant appartenu au contribuable. Tout paiement fait au mépris de ces retenues n’est pas opposable à l’administration fiscale et engage la responsabilité de ceux qui l’ont fait;
-- b) exiger des sûretés en tout temps et même avant que le montant de l’impôt ne soit fixé par une décision entrée en force. La demande de sûreté indique le montant à garantir; elle est immédiatement exécutoire. Dans la procédure de poursuite, elle produit les mêmes effets qu’un jugement exécutoire. La demande de sûretés est assimilée à l’ordonnance de séquestre, au sens de l’article 274 de la loi fédérale sur la poursuite pour dettes et la faillite. Le séquestre est opéré par l’office des poursuites compétent.(199) 2 L’opposition à l’ordonnance de séquestre, prévue à l’article 278 de la loi fédérale sur la poursuite pour dettes et la faillite est irrecevable. (199)
-
-#### Art. 371B(190) Radiation au registre du commerce <a id="art-371b"></a>
-
-Une personne morale ne peut être radiée au registre du commerce que lorsque l’autorité fiscale cantonale compétente communique à l’office cantonal du registre du commerce que les impôts dus sont payés ou qu’ils ont fait l’objet de sûretés.
+### [Art. 371, 371A, 371B](225)
 
 ### Titre VII Recouvrement d’avances
 
 #### Art. 372 Recouvrement d’avances <a id="art-372"></a>
 
-1 Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fixé par le recouvrement des contributions directes. 2 Les frais faits d’office par les communes pour l’entretien ou la correction des chemins privés sont privilégiés sur l’immeuble et recouvrés conformément à l’article 365.
+1 Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fixé par le recouvrement des contributions directes. 2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés sur l'immeuble et recouvrés conformément à l'article 36 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008.(225)
 
 ### Titre VIII Dispositions abrogatoires
 
@@ -1808,9 +1758,9 @@ L’impôt n’est pas perçu :
 
 Le Conseil d’Etat est chargé de conclure l’assurance collective prévue à l’article 35 de l’ordonnance du Conseil fédéral sur l’assurance des véhicules, du 20 novembre 1959.
 
-#### Art. 409(210) Autres dispositions applicables <a id="art-409"></a>
+#### Art. 409(225) Autres dispositions applicables <a id="art-409"></a>
 
-Les dispositions de la présente loi (articles 361 et 365 à 367A) et de la loi de procédure fiscale, du 4 octobre 2001 (articles 4, 11 et 12, 22 et 23, 39 à 54, 59 à 61, 69, 75, 77 à 79), relatives aux rappels d’impôts, aux pénalités, aux réclamations et aux recours sont applicables à l’impôt sur les cyclomoteurs sauf dérogations prévues par le présent titre.
+Les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001 (articles 4, 11 et 12, 22, 39 à 54, 59 à 61, 69, 75, 77 à 79), sont applicables directement ou par analogie à l'impôt sur les cyclomoteurs, sauf dérogations prévues par le présent titre.
 
 #### Art. 410(60) <a id="art-410"></a>
 
@@ -1907,7 +1857,7 @@ L’impôt sur les taxis et les ambulances est de 128 F.
 
 #### Art. 424 Dégrèvement <a id="art-424"></a>
 
-Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des automobiles et de la navigation (224), l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
+Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des automobiles et de la navigation (227), l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
 
 #### Art. 425 Divisibilité <a id="art-425"></a>
 
@@ -1931,11 +1881,11 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 
 #### Art. 429(209) Non-paiement de l’impôt <a id="art-429"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (224) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
 
 #### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours.
+1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours en matière administrative.(226)
 
 #### Art. 430A(209) Prescription <a id="art-430a"></a>
 
@@ -1979,9 +1929,7 @@ Le barème est le suivant :
 2° en sus par kW ou fraction de kW 6 F
 
 - c) bateau à voile jusqu’à 15 m 2 de surface vélique 35 F
-- d) bateau à voile de plus de 15 m 2 de surface vélique :
-
-1° jusqu’à 5 mètres de longueur 50 F
+- d) bateau à voile de plus de 15 m 2 de surface vélique : 1° jusqu’à 5 mètres de longueur 50 F
 
 2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F
 
@@ -2003,7 +1951,7 @@ Le barème est le suivant :
 
 #### Art. 436(209) Non-paiement de l’impôt <a id="art-436"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (224) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
 
 #### Art. 437(115) Remboursement de l’impôt <a id="art-437"></a>
 
@@ -2011,7 +1959,7 @@ Dans le cas de force majeure, l’impôt peut être remboursé pour la période 
 
 #### Art. 437A(209) Réclamation – Recours <a id="art-437a"></a>
 
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours.
+1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours en matière administrative.(226)
 
 #### Art. 437B(209) Prescription <a id="art-437b"></a>
 
@@ -2555,4 +2503,10 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3;
 
 223\. n.t. : 289 16.12.2007 01.07.2008
 
-224\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 11.11.2008 11.11.2008
+224\. n.t. : 76/1 01.06.2008 01.01.2009
+
+225\. n.t. :76/5, 86A/1, 86A/4, 310/3a, 317/4 318C, titre VI de la 3 e partie, 372/2, 409; 26.06.2008 01.01.2009 a. : 86A/5, 261/4, 265/2, 350, 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A, 371, 371A, 371B
+
+226\. n.t. : 303/2, 310C, 315, 316, 430/2, 437A/2; 18.09.2008 01.01.2009 a. : 219/2
+
+227\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 11.11.2008 11.11.2008
