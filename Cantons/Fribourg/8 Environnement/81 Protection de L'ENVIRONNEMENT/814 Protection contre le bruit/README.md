@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.11](814.11%20Ordonnance%20sur%20la%20protection%20contre%20le%20bruit%20et%20les%20dangers%20li%C3%A9s%20au%20son%20%28OPBS%29.md) | Ordonnance sur la protection contre le bruit et les dangers liés au son | OPBS | 2003-01-01 | 2003-01-01 |
+| [814.11](814.11%20Ordonnance%20sur%20la%20protection%20contre%20le%20bruit%20et%20les%20dangers%20li%C3%A9s%20au%20son%20%28OPBS%29.md) | Ordonnance sur la protection contre le bruit et les dangers liés au son | OPBS | 2003-01-01 | 2009-01-01 ([FR 2009_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/209/pdf_file)) |
