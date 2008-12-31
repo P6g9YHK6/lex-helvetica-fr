@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [450.11](450.11%20Loi%20sur%20la%20protection%20du%20patrimoine%20naturel%20et%20paysager%20%28LPrPNP%29.md) | Loi sur la protection du patrimoine naturel et paysager | LPrPNP | 2005-07-01 | 2005-07-01 |
+| [450.11](450.11%20Loi%20sur%20la%20protection%20du%20patrimoine%20naturel%20et%20paysager%20%28LPrPNP%29.md) | Loi sur la protection du patrimoine naturel et paysager | LPrPNP | 2005-07-01 | 2009-01-01 |
 | [450.11.1](450.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20protection%20du%20patrimoine%20naturel%20et%20paysager%20%28RLPNS%29.md) | Règlement d'application de la loi du 30 août 2022 sur la protection du patrimoine naturel et paysager | RLPNS | 1996-06-26 | 1996-06-26 |
 | [450.21.1](450.21.1%20Arr%C3%AAt%C3%A9%20sur%20l%27exploitation%20et%20la%20conservation%20du%20Ch%C3%A2teau%20de%20Chillon%20%28AChillon%29.md) | Arrêté sur l'exploitation et la conservation du Château de Chillon | AChillon | 2003-06-17 | 2003-06-17 |
 | [450.31.1](450.31.1%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20les%20r%C3%A9gions%20arch%C3%A9ologiques%20et%20les%20mus%C3%A9es%20locaux%20reconnus%20%28ARArch%29.md) | Arrêté déterminant les régions archéologiques et les musées locaux reconnus | ARArch | 1971-12-24 | 1971-12-24 |

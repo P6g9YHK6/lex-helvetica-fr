@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [175.11](175.11%20Loi%20sur%20les%20communes%20%28LC%29.md) | Loi sur les communes | LC | 2006-01-01 | 2008-09-01 |
-| [175.12.1](175.12.1%20Arr%C3%AAt%C3%A9%20sur%20les%20armoiries%20communales%20%28AAC%29.md) | Arrêté sur les armoiries communales | AAC | 2005-01-01 | 2007-11-01 |
+| [175.12.1](175.12.1%20Arr%C3%AAt%C3%A9%20sur%20les%20armoiries%20communales%20%28AAC%29.md) | Arrêté sur les armoiries communales | AAC | 2005-01-01 | 2009-01-01 |

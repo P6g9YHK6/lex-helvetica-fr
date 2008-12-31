@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.61](211.61%20Loi%20sur%20le%20registre%20foncier%20%28LRF%29.md) | Loi sur le registre foncier | LRF | 2006-01-01 | 2007-01-01 |
+| [211.61](211.61%20Loi%20sur%20le%20registre%20foncier%20%28LRF%29.md) | Loi sur le registre foncier | LRF | 2006-01-01 | 2009-01-01 |
 | [211.61.1](211.61.1%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier%20%28RE-RF%29.md) | Règlement fixant le tarif des émoluments du registre foncier | RE-RF | 2001-08-13 | 2001-08-13 |
 | [211.65](211.65%20Loi%20sur%20le%20cadastre%20g%C3%A9ologique%20%28LCG%29.md) | Loi sur le cadastre géologique | LCG | 2008-07-01 | 2008-07-01 |
