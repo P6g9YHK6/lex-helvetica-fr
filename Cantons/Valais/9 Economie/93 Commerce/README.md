@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -30,3 +30,4 @@
 | [935.700](935.700%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9partition%20et%20l%27utilisation%20du%20fonds%20du%20Sport-Toto%20%28RFdS%29.md) | Arrêté concernant la répartition et l'utilisation du fonds du Sport-Toto | RFdS | 1998-06-10 | 2009-01-01 |
 | [935.701](935.701%20R%C3%A8glement%20concernant%20l%27utilisation%20des%20fonds%20mis%20%C3%A0%20disposition%20par%20la%20Loterie%20de%20la%20Suisse%E2%80%A6%20%28RFdna%29.md) | Règlement concernant l'utilisation des fonds mis à disposition par la Loterie de la Suisse romande en vue de venir en aide aux victimes de dommages non assurables causés par les forces de la nature | RFdna | 2006-04-28 | 2006-04-28 |
 | [935.702](935.702%20R%C3%A8glement%20fixant%20la%20r%C3%A9partition%20du%20montant%20mis%20%C3%A0%20disposition%20par%20la%20Loterie%20romande%20en%20vue%20de%20venir%E2%80%A6.md) | Règlement fixant la répartition du montant mis à disposition par la Loterie romande en vue de venir en aide aux fondations et autres institutions au service des personnes âgées |  | 1992-06-10 | 1992-06-10 |
+| [935.703](935.703%20R%C3%A8glement%20fixant%20les%20modalit%C3%A9s%20d%27attribution%20d%27aides%20financi%C3%A8re%20du%20fonds%20du%20sport%20aux%20centres%E2%80%A6.md) | Règlement fixant les modalités d'attribution d'aides financière du fonds du sport aux centres de sports à caractère national |  | 2009-01-01 | 2009-01-01 |
