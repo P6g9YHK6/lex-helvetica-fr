@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,5 +14,4 @@
 | [916.350.4](916.350.4%20Ordonnance%20sur%20l%27exemption%20du%20contingentement%20laitier%20%28OECL%29.md) | Ordonnance du 10 novembre 2004 sur l'exemption du contingentement laitier (OECL) | OECL | 2005-01-01 | 2008-05-01 ([RO 2008 373](https://fedlex.data.admin.ch/eli/oc/2008/98)) |
 | [916.351.0](916.351.0%20Ordonnance%20sur%20la%20qualit%C3%A9%20du%20lait%20%28OQL%29.md) | Ordonnance du 23 novembre 2005 sur la qualité du lait (OQL) | OQL | 2007-01-01 | 2008-03-01 ([RO 2008 565](https://fedlex.data.admin.ch/eli/oc/2008/125)) |
 | [916.351.021.1](916.351.021.1%20Ordonnance%20du%20DFE%20r%C3%A9glant%20l%E2%80%99hygi%C3%A8ne%20dans%20la%20production%20laiti%C3%A8re%20%28OHyPL%29.md) | Ordonnance du DFE réglant l’hygiène dans la production laitière (OHyPL) | OHyPL | 2006-01-01 | 2008-03-01 ([RO 2008 567](https://fedlex.data.admin.ch/eli/oc/2008/126)) |
-| [916.355.1](916.355.1%20Ordonnance%20sur%20l%27importation%20de%20lait%20et%20de%20produits%20laitiers%2C%20d%27huiles%20et%20de%20graisses%20comestibles%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur l'importation de lait et de produits laitiers, d'huiles et de graisses comestibles, ainsi que de caséines et de caséinates (Ordonnance sur l'importation de lait et d'huiles comestibles, OILHGC) | OILHGC | 1999-01-01 | 2007-06-01 ([RO 2007 2379](https://fedlex.data.admin.ch/eli/oc/2007/330)) |
 | [916.357.1](916.357.1%20Ordonnance%20de%20l%27OFAG%20concernant%20l%27importation%20de%20beurre.md) | Ordonnance de l'OFAG du 30 mars 1999 concernant l'importation de beurre |  | 1999-05-01 | 2000-11-01 ([RO 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
