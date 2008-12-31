@@ -3,8 +3,8 @@ sr: "251"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/fr"
+version_date: "2009-01-01"
 type: "Loi fédérale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,11 +15,11 @@ source_format: "pdf-a"
 
 ## (Loi sur les cartels, LCart)
 
-du 6 octobre 1995 (Etat le 13    juin 2006)
+du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 27, al. 1, 96[^loi_sur_les_cartels_lcart-1], 97, al. 2, et 122[^loi_sur_les_cartels_lcart-2] de la Constitution[^loi_sur_les_cartels_lcart-3],[^loi_sur_les_cartels_lcart-4] en application des dispositions du droit de la concurrence des accords internationaux; vu le message du Conseil fédéral du 23 novembre 1994[^loi_sur_les_cartels_lcart-5],
+vu les art. 27, al. 1, 96[^loi_sur_les_cartels_lcart-1], 97, al. 2, et 122[^loi_sur_les_cartels_lcart-2] de la Constitution[^loi_sur_les_cartels_lcart-3],[^loi_sur_les_cartels_lcart-4] en application des dispositions du droit de la concurrence des accords internationaux, vu le message du Conseil fédéral du 23 novembre 1994[^loi_sur_les_cartels_lcart-5],
 
 arrête:
 
@@ -139,7 +139,7 @@ Les accords en matière de concurrence et les pratiques d’entreprises ayant un
 
 <sup>2</sup> …[^art_9-1]
 
-<sup>3</sup> Pour les sociétés d’assurances, il est tenu compte, au lieu du chiffre d’affaires, du montant total des primes brutes annuelles; pour les banques et les autres intermédiaires financiers soumis aux dispositions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^art_9-2] relatives à l’établissement des comptes, il est tenu compte du produit brut.[^art_9-3]
+<sup>3</sup> Pour les sociétés d’assurances, il est tenu compte, au lieu du chiffre d’affaires, du montant total des primes brutes annuelles; pour les banques et les autres intermédiaires financiers soumis aux dispositions de la loi du 8 novembre 1934 sur les banques[^art_9-2] relatives à l’établissement des comptes, il est tenu compte du produit brut.[^art_9-3]
 
 <sup>4</sup> Nonobstant les al. 1 à 3, la notification est obligatoire lorsque, au terme d’une procédure engagée en vertu de la présente loi, une décision passée en force établit qu’une entreprise participante occupe en Suisse une position dominante sur un marché, et lorsque la concentration concerne soit ce marché, soit un marché voisin ou situé en amont ou en aval.
 
@@ -161,11 +161,12 @@ Les accords en matière de concurrence et les pratiques d’entreprises ayant un
 - a. crée ou renforce une position dominante capable de supprimer une concurrence efficace, et
 - b. ne provoque pas une amélioration des conditions de concurrence sur un autre marché, qui l’emporte sur les inconvénients de la position dominante.
 
-<sup>3</sup> Lorsqu’une concentration de banques au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^art_10-1] est jugée nécessaire par la Commission fédérale des banques pour protéger les créanciers, il peut être tenu compte en priorité des intérêts de ces derniers. Dans ce cas, la Commission fédérale des banques se substitue à la Commission de la concurrence, qu’elle invite à donner son avis.
+<sup>3</sup> Lorsqu’une concentration de banques au sens de la loi du 8 novembre 1934 sur les banques[^art_10-1] est jugée nécessaire par l’Autorité fédérale de surveillance des marchés financiers (FINMA) pour protéger les créanciers, il peut être tenu compte en priorité des intérêts de ces derniers. Dans ce cas, la FINMA se substitue à la Commission de la concurrence, qu’elle invite à donner son avis.[^art_10-2]
 
 <sup>4</sup> En évaluant les effets d’une concentration d’entreprises sur l’efficacité de la concurrence, la Commission de la concurrence tient aussi compte de l’évolution du marché ainsi que de la position des entreprises dans la concurrence internationale.
 
 [^art_10-1]: RS 952.0 
+[^art_10-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1). 
 
 ### Art. 11 Autorisation exceptionnelle fondée sur des intérêts publics <a id="art-11"></a>
 
@@ -191,9 +192,8 @@ Une concentration d’entreprises qui a été interdite en vertu de l’art. 10 
 
 ### Art. 13 Exercice des actions en suppression ou en cessation de l’entrave <a id="art-13"></a>
 
-Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence, le juge, à la requête du demandeur, peut notamment décider que:
+Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence, le juge, à la requête du demandeur, peut notamment décider que: a. des contrats sont nuls en tout ou en partie;
 
-- a. des contrats sont nuls en tout ou en partie;
 - b. celui qui est à l’origine de l’entrave à la concurrence doit conclure avec celui qui la subit des contrats conformes au marché et aux conditions usuelles de la branche.
 
 ### Art. 14 For <a id="art-14"></a>
@@ -411,7 +411,7 @@ La loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_39-
 
 ### Art. 40 Obligation de renseigner <a id="art-40"></a>
 
-Les parties à des ententes, les entreprises puissantes sur le marché, celles qui participent à des concentrations d’entreprises ainsi que les tiers concernés sont tenus de fournir aux autorités en matière de concurrence tous les renseignements utiles et de produire toutes les pièces nécessaires. Le droit de refuser de fournir des renseignements est régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_40-1]
+Les parties à des ententes, les entreprises puissantes sur le marché, celles qui participent à des concentrations d’entreprises ainsi que les tiers concernés sont tenus de fournir aux autorités en matière de concurrence tous les renseignements utiles et de produire toutes les pièces nécessaires. Le droit de refuser de fournir des renseignements est régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_40-1].
 
 [^art_40-1]: RS 172.021 
 
@@ -494,9 +494,9 @@ sur le transport aérien entre la Suisse et la CE
 
 <sup>2</sup> La commission établit à l’intention du Conseil fédéral un rapport annuel d’activité.
 
-## Section 6 Sanctions administratives[^section_6_sanctions_administratives37-1]
+## Section 6 Sanctions administratives[^section_6_sanctions_administratives38-1]
 
-[^section_6_sanctions_administratives37-1]: Anciennement avant art. 50. 
+[^section_6_sanctions_administratives38-1]: Anciennement avant art. 50. 
 
 ### Art. 49a[^art_49a-1] Sanction en cas de restrictions illicites à la concurrence <a id="art-49a"></a>
 
@@ -538,9 +538,9 @@ L’entreprise qui n’aura pas exécuté son obligation de renseigner ou de pro
 [^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
 [^art_53-2]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
 
-## Section 7[^section_743_emoluments-1] Emoluments
+## Section 7[^section_744_emoluments-1] Emoluments
 
-[^section_743_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^section_744_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
 
 ### Art. 53a <a id="art-53a"></a>
 
@@ -592,9 +592,9 @@ Quiconque, intentionnellement, n’aura pas exécuté, ou ne l’aura fait qu’
 
 <sup>2</sup> Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord international menace de prendre des mesures à l’encontre de la Suisse, le département peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures nécessaires à la suppression de la restriction à la concurrence.
 
-## Chapitre 6a[^chapitre_6a45_evaluation-1] Evaluation
+## Chapitre 6a[^chapitre_6a46_evaluation-1] Evaluation
 
-[^chapitre_6a45_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^chapitre_6a46_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -681,7 +681,7 @@ Art. 14, al. 1, 1<sup>re</sup> phrase
 
 Art. 15, al. 1
 
-... Art. 16
+… Art. 16
 
 …
 
