@@ -2,8 +2,8 @@
 sr: "122"
 title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20090101/fr"
+version_date: "2009-01-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordonnance interdisant le groupe «Al-Qaïda» et les organisations apparentées[^preamble-1] 
 
-du 7 novembre 2001 (Etat le 1<sup>er</sup> janvier 2007)
+du 7 novembre 2001 (Etat le 1<sup>er</sup> janvier 2009)
 
 Le Conseil fédéral suisse,
 
@@ -37,9 +37,9 @@ arrête:
 
 <sup>2</sup> Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’art. 7, al. 4 et 5, du code pénal[^art_2-2] est applicable.[^art_2-3]
 
-[^art_2-1]: Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459). 
+[^art_2-1]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459). 
 [^art_2-2]: RS 311.0 
-[^art_2-3]: Nouvelle teneur de la phrase selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459). 
+[^art_2-3]: Nouvelle teneur de la phrase selon l’art. 334 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459). 
 
 ## Art. 3 Confiscation de valeurs patrimoniales <a id="art-3"></a>
 
@@ -47,9 +47,13 @@ Les dispositions générales du code pénal[^art_3-1], en particulier l’art. 5
 
 [^art_3-1]: RS 311.0 
 
-## Art. 4 Communication des décisions <a id="art-4"></a>
+## Art. 4[^art_4-1] <a id="art-4"></a>
 
-Les autorités compétentes communiquent au Ministère public de la Confédération et à l’Office fédéral de la police, en expédition intégrale, sans retard ni frais, tous les jugements, prononcés administratifs et ordonnances de non-lieu.
+Communication des décisions
+
+Les autorités compétentes communiquent au Ministère public de la Confédération, au Service d’analyse et de prévention et à l’Office fédéral de la police, en expédition intégrale, sans retard ni frais, tous les jugements, prononcés administratifs et ordonnances de non-lieu.
+
+[^art_4-1]: Nouvelle teneur selon le ch. 7 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
 
 ## Art. 5 Entrée en vigueur et durée de validité <a id="art-5"></a>
 
@@ -59,5 +63,8 @@ Les autorités compétentes communiquent au Ministère public de la Confédérat
 
 <sup>3</sup> Sa durée de validité est prorogée jusqu’au 31 décembre 2008.[^art_5-2]
 
+<sup>4</sup> Sa durée de validité est prorogée jusqu’au 31 décembre 2011.[^art_5-3]
+
 [^art_5-1]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 4485). 
 [^art_5-2]: Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5425). 
+[^art_5-3]: Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6271). 
