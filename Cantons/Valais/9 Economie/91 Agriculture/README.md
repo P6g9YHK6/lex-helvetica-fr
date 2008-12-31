@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -15,13 +15,8 @@
 | [916.142](916.142%20Ordonnance%20sur%20la%20vigne%20et%20le%20vin%20%28OVV%29.md) | Ordonnance sur la vigne et le vin | OVV | 2004-05-01 | 2007-07-01 |
 | [916.148](916.148%20Ordonnance%20sur%20l%27authenticit%C3%A9%20du%20mat%C3%A9riel%20v%C3%A9g%C3%A9tal%20viticole%20valaisan.md) | Ordonnance sur l'authenticité du matériel végétal viticole valaisan |  | 1999-09-01 | 1999-09-01 |
 | [916.340](916.340%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27abattage%20d%27animaux%20et%20le%20contr%C3%B4le%E2%80%A6.md) | Ordonnance portant exécution de la législation fédérale sur l'abattage d'animaux et le contrôle des viandes |  | 2005-06-01 | 2005-06-01 |
-| [916.373](916.373%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20les%20indemnit%C3%A9s%20dans%20la%20lutte%20contre%20les%20maladies%20des%20abeilles%20et%20fixant%E2%80%A6.md) | Arrêté réglant les indemnités dans la lutte contre les maladies des abeilles et fixant les contributions des apiculteurs au Fonds cantonal des épizooties |  | 2005-07-01 | 2005-07-01 |
-| [916.400](916.400%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20et%20de%20son%20ordonnance%20%281993%29.md) | Ordonnance d'exécution de la loi fédérale sur les épizooties et de son ordonnance |  | 1993-01-01 | 1993-01-01 |
-| [916.401](916.401%20Ordonnance%20concernant%20la%20lutte%20contre%20la%20rhinotrach%C3%A9ite%20infectieuse%20et%20la%20vulvovaginite%E2%80%A6%20%28IBR-IPV%29.md) | Ordonnance concernant la lutte contre la rhinotrachéite infectieuse et la vulvovaginite pustuleuse infectieuse des bovidés (IBR-IPV) |  | 1984-01-10 | 1984-01-10 |
-| [916.402](916.402%20Ordonnance%20concernant%20les%20mesures%20compl%C3%A9mentaires%20%C3%A0%20prendre%20dans%20la%20lutte%20contre%20la%20m%C3%A9trite%E2%80%A6%20%28MCE%29.md) | Ordonnance concernant les mesures complémentaires à prendre dans la lutte contre la métrite contagieuse équine (MCE) |  | 1989-03-15 | 1989-03-15 |
-| [916.403](916.403%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9quipe%20d%27intervention%20en%20cas%20d%27%C3%A9pizootie%20hautement%20contagieuse.md) | Arrêté concernant l'équipe d'intervention en cas d'épizootie hautement contagieuse |  | 2001-05-18 | 2001-05-18 |
+| [916.403](916.403%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9quipe%20d%27intervention%20en%20cas%20d%27%C3%A9pizootie%20hautement%20contagieuse.md) | Arrêté concernant l'équipe d'intervention en cas d'épizootie hautement contagieuse |  | 2001-05-18 | 2009-01-01 |
 | [916.406](916.406%20Loi%20abrogeant%20la%20loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27exercice%20intercantonal%20du%20commerce%20de%20b%C3%A9tail.md) | Loi abrogeant la loi d'adhésion au concordat sur l'exercice intercantonal du commerce de bétail |  | 1925-01-01 | 1925-01-01 |
 | [916.407](916.407%20Loi%20d%27application%20concernant%20la%20destruction%20non%20dommageable%20des%20cadavres%20d%27animaux.md) | Loi d'application concernant la destruction non dommageable des cadavres d'animaux |  | 1996-05-01 | 1996-05-01 |
-| [916.471](916.471%20Arr%C3%AAt%C3%A9%20concernant%20la%20lutte%20contre%20les%20pneumonies%20porcines%20contagieuses.md) | Arrêté concernant la lutte contre les pneumonies porcines contagieuses |  | 2003-04-01 | 2003-04-01 |
 | [916.472](916.472%20R%C3%A8glement%20fixant%20les%20frais%20et%20les%20indemnit%C3%A9s%20dans%E2%80%A6%20%28R%C3%A8glement%20sur%20les%20frais%20v%C3%A9t%C3%A9rinaires%2C%20RFv%29.md) | Règlement fixant les frais et les indemnités dans le domaine vétérinaire | Règlement sur les frais vétérinaires, RFv | 2005-06-01 | 2005-06-01 |
 | [916.6](916.6%20Loi%20abrogeant%20la%20loi%20concernant%20l%27assurance%20du%20b%C3%A9tail.md) | Loi abrogeant la loi concernant l'assurance du bétail |  | 1996-03-15 | 1996-03-15 |
