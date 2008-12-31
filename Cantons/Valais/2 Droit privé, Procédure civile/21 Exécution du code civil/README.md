@@ -21,6 +21,6 @@
 | [211.600](211.600%20Ordonnance%20sur%20la%20mensuration%20officielle%20%28OcMO%29.md) | Ordonnance sur la mensuration officielle | OcMO | 2006-07-01 | 2006-07-01 |
 | [211.605](211.605%20Ordonnance%20sur%20l%27information%20g%C3%A9ographique.md) | Ordonnance sur l'information géographique |  | 2006-07-01 | 2006-07-01 |
 | [211.610](211.610%20Ordonnance%20pour%20l%27introduction%20du%20registre%20foncier%20en%20Valais.md) | Ordonnance pour l'introduction du registre foncier en Valais |  | 1966-11-01 | 1966-11-01 |
-| [211.611](211.611%20Ordonnance%20concernant%20la%20tenue%20du%20registre%20foncier%20cantonal%20%28OcRF%29.md) | Ordonnance concernant la tenue du registre foncier cantonal | OcRF | 2006-01-01 | 2006-01-01 |
+| [211.611](211.611%20Ordonnance%20concernant%20la%20tenue%20du%20registre%20foncier%20cantonal%20%28OcRF%29.md) | Ordonnance concernant la tenue du registre foncier cantonal | OcRF | 2006-01-01 | 2009-01-01 |
 | [211.612](211.612%20Arr%C3%AAt%C3%A9%20concernant%20la%20proc%C3%A9dure%20%C3%A0%20suivre%20en%20vue%20de%20l%27%C3%A9puration%20des%20droits%20r%C3%A9els%2C%20lors%E2%80%A6.md) | Arrêté concernant la procédure à suivre en vue de l'épuration des droits réels, lors de l'introduction du registre foncier |  | 1929-12-27 | 1929-12-27 |
 | [211.613](211.613%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages.md) | Arrêté relatif à la propriété par étages |  | 1966-11-01 | 1966-11-01 |

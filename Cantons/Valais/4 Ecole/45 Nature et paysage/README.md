@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [451.1](451.1%20Loi%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28LcPN%29.md) | Loi sur la protection de la nature, du paysage et des sites | LcPN | 2000-10-01 | 2008-01-01 |
+| [451.1](451.1%20Loi%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28LcPN%29.md) | Loi sur la protection de la nature, du paysage et des sites | LcPN | 2000-10-01 | 2009-01-01 |
 | [451.100](451.100%20Ordonnance%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28OcPN%29.md) | Ordonnance sur la protection de la nature, du paysage et des sites | OcPN | 2000-10-01 | 2000-10-01 |
 | [451.102](451.102%20Ordonnance%20sur%20l%27octroi%20de%20contributions%20%C3%A0%20l%27exploitation%20agricole%20du%20sol%20pour%20des%20prestations%E2%80%A6.md) | Ordonnance sur l'octroi de contributions à l'exploitation agricole du sol pour des prestations en faveur de la nature et du paysage |  | 2000-10-01 | 2000-10-01 |
 | [451.111](451.111%20D%C3%A9cision%20d%C3%A9clarant%20la%20for%C3%AAt%20d%27Aletsch%20%C2%ABr%C3%A9serve%20foresti%C3%A8re%20absolue%C2%BB%20et%20%C2%ABsite%20%C3%A0%20prot%C3%A9ger%C2%BB.md) | Décision déclarant la forêt d'Aletsch «réserve forestière absolue» et «site à protéger» |  | 1933-05-05 | 1933-05-05 |
