@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [725.1](725.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2006-05-01 | 2008-01-01 |
+| [725.1](725.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2006-05-01 | 2009-01-01 |
 | [725.100](725.100%20D%C3%A9cision%20concernant%20le%20d%C3%A9classement%20et%20le%20classement%20de%20routes.md) | Décision concernant le déclassement et le classement de routes |  | 1999-07-02 | 1999-07-02 |
 | [725.101](725.101%20D%C3%A9cision%20concernant%20les%20crit%C3%A8res%20d%27%C3%A9tablissement%20des%20priorit%C3%A9s%20pour%20la%20construction%2C%20la%20correction%E2%80%A6.md) | Décision concernant les critères d'établissement des priorités pour la construction, la correction et la réfection des routes et des voies publiques |  | 1994-04-01 | 1994-04-01 |
 | [725.104](725.104%20R%C3%A8glement%20fixant%20les%20taxes%20annuelles%20relatives%20%C3%A0%20l%27utilisation%20du%20domaine%20public%20en%20bordure%20du%20lac%E2%80%A6.md) | Règlement fixant les taxes annuelles relatives à l'utilisation du domaine public en bordure du lac Léman, sur territoire des communes de Saint-Gingolph et de Port-Valais |  | 1996-01-01 | 1996-01-01 |
