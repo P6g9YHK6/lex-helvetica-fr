@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [221.229.1](221.229.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20contrat%20d%27assurance%20%28Loi%20sur%20le%20contrat%20d%27assurance%2C%20LCA%29.md) | Loi fédérale du 2 avril 1908 sur le contrat d'assurance (Loi sur le contrat d'assurance, LCA) | LCA | 1910-01-01 | 2008-01-01 ([RO 2007 5129](https://fedlex.data.admin.ch/eli/oc/2007/722)) |
+| [221.229.1](221.229.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20contrat%20d%27assurance%20%28Loi%20sur%20le%20contrat%20d%27assurance%2C%20LCA%29.md) | Loi fédérale du 2 avril 1908 sur le contrat d'assurance (Loi sur le contrat d'assurance, LCA) | LCA | 1910-01-01 | 2009-01-01 ([RO 2008 5207](https://fedlex.data.admin.ch/eli/oc/2008/736)) |
 | [221.229.11](221.229.11%20Ordonnance%20supprimant%20des%20restrictions%20relatives%20%C3%A0%20la%20libert%C3%A9%20des%20conventions%20pour%20les%20contrats%E2%80%A6.md) | Ordonnance du 1<sup>er</sup> mars 1966 supprimant des restrictions relatives à  la liberté des conventions pour les contrats d'assurance |  | 1966-04-01 | 1987-01-01 ([RO 1987 310](https://fedlex.data.admin.ch/eli/oc/1987/310_310_310)) |
