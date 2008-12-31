@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
+![Actes: 94](https://img.shields.io/badge/Actes-94-A3261F)
 
 ## Actes
 
@@ -91,6 +91,7 @@
 | [412.101.220.90](412.101.220.90%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27%C3%A9lectronicienne-%C3%A9lectronicien%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale d'électronicienne/électronicien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6425](https://fedlex.data.admin.ch/eli/oc/2008/866)) |
 | [412.101.220.91](412.101.220.91%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27automaticienne-automaticien%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale d'automaticienne/automaticien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6427](https://fedlex.data.admin.ch/eli/oc/2008/867)) |
 | [412.101.220.92](412.101.220.92%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale de monteuse-automaticienne/monteur-automaticien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6429](https://fedlex.data.admin.ch/eli/oc/2008/868)) |
+| [412.101.220.93](412.101.220.93%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 11 novembre 2008 sur la formation professionnelle initiale de maréchale-ferrante/maréchal-ferrant avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6431](https://fedlex.data.admin.ch/eli/oc/2008/869)) |
 | [412.101.220.95](412.101.220.95%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agropraticienne-agropraticien%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale d'agropraticienne/agropraticien avec attestation fédérale de formation professionnelle (AFP) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5961](https://fedlex.data.admin.ch/eli/oc/2008/823)) |
 | [412.101.220.96](412.101.220.96%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante-assistant%20en%20soins%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 13 novembre 2008 sur la formation professionnelle initiale d'assistante/assistant en soins et santé communautaire avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5963](https://fedlex.data.admin.ch/eli/oc/2008/824)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
