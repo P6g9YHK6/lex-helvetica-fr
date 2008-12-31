@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [824.761](824.761%20Ordonnance%20cantonale%20sur%20la%20protection%20contre%20le%20bruit%20%28OCPB%29.md) | Ordonnance cantonale sur la protection contre le bruit | OCPB | 2006-01-01 | 2006-01-01 |
+| [824.761](824.761%20Ordonnance%20cantonale%20sur%20la%20protection%20contre%20le%20bruit%20%28OCPB%29.md) | Ordonnance cantonale sur la protection contre le bruit | OCPB | 2006-01-01 | 2009-01-01 |

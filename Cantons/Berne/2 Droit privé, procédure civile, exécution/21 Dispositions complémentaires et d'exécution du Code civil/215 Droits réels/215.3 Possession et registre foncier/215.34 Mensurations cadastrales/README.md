@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [215.341](215.341%20Loi%20cantonale%20sur%20la%20g%C3%A9oinformation%20%28LCG%C3%A9o%29.md) | Loi cantonale sur la géoinformation | LCGéo | 1996-09-01 | 2008-01-01 |
-| [215.341.1](215.341.1%20Ordonnance%20cantonale%20sur%20la%20mensuration%20officielle%20%28OCMO%29.md) | Ordonnance cantonale sur la mensuration officielle | OCMO | 2005-04-01 | 2005-04-01 |
-| [215.341.2](215.341.2%20Ordonnance%20cantonale%20sur%20la%20g%C3%A9oinformation%20%28OCG%C3%A9o%29.md) | Ordonnance cantonale sur la géoinformation | OCGéo | 2005-07-01 | 2008-01-01 |
+| [215.341](215.341%20Loi%20cantonale%20sur%20la%20g%C3%A9oinformation%20%28LCG%C3%A9o%29.md) | Loi cantonale sur la géoinformation | LCGéo | 1996-09-01 | 2009-01-01 |
+| [215.341.1](215.341.1%20Ordonnance%20cantonale%20sur%20la%20mensuration%20officielle%20%28OCMO%29.md) | Ordonnance cantonale sur la mensuration officielle | OCMO | 2005-04-01 | 2009-01-01 |
+| [215.341.2](215.341.2%20Ordonnance%20cantonale%20sur%20la%20g%C3%A9oinformation%20%28OCG%C3%A9o%29.md) | Ordonnance cantonale sur la géoinformation | OCGéo | 2005-07-01 | 2009-01-01 |

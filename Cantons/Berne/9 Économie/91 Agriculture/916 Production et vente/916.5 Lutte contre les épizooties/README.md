@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.51](916.51%20Ordonnance%20cantonale%20sur%20les%20%C3%A9pizooties%20%28OCE%29.md) | Ordonnance cantonale sur les épizooties | OCE | 2006-08-15 | 2006-08-15 |
+| [916.51](916.51%20Ordonnance%20cantonale%20sur%20les%20%C3%A9pizooties%20%28OCE%29.md) | Ordonnance cantonale sur les épizooties | OCE | 2006-08-15 | 2009-01-01 |
