@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [732.17](732.17%20Ordonnance%20sur%20le%20fonds%20de%20d%C3%A9saffectation%20et%20sur%20le%20fonds%20de%20gestion%20des%20d%C3%A9chets%20radioactifs%20pour%E2%80%A6.md) | Ordonnance du 7 décembre 2007 sur le fonds de désaffectation et sur le fonds de gestion des déchets radioactifs pour les installations nucléaires (Ordonnance sur le fonds de désaffectation et sur le fonds de gestion, OFDG) | OFDG | 2008-02-01 | 2008-02-01 ([RO 2008 241](https://fedlex.data.admin.ch/eli/oc/2008/64)) |
 | [732.2](732.2%20Loi%20sur%20l%27Inspection%20f%C3%A9d%C3%A9rale%20de%20la%20s%C3%A9curit%C3%A9%20nucl%C3%A9aire%20%28LIFSN%29.md) | Loi du 22 juin 2007 sur l'Inspection fédérale de la sécurité nucléaire (LIFSN) | LIFSN | 2008-01-01 | 2009-01-01 ([RO 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.21](732.21%20Ordonnance%20sur%20l%27Inspection%20f%C3%A9d%C3%A9rale%20de%20la%20s%C3%A9curit%C3%A9%20nucl%C3%A9aire%20%28OIFSN%29.md) | Ordonnance du 12 novembre 2008 sur l'Inspection fédérale de la sécurité nucléaire (OIFSN) | OIFSN | 2009-01-01 | 2009-01-01 ([RO 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
+| [732.221](732.221%20R%C3%A8glement%20du%20personnel%20de%20l%27Inspection%20f%C3%A9d%C3%A9rale%20de%20la%20s%C3%A9curit%C3%A9%E2%80%A6%20%28R%C3%A8glement%20du%20personnel%20de%20l%27IFSN%29.md) | Règlement du personnel de l'Inspection fédérale de la sécurité nucléaire du 17 octobre 2008(Règlement du personnel de l'IFSN) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5785](https://fedlex.data.admin.ch/eli/oc/2008/795)) |
 | [732.33](732.33%20Ordonnance%20sur%20la%20protection%20en%20cas%20d%27urgence%20au%20voisinage%20des%20installations%20nucl%C3%A9aires.md) | Ordonnance du 28 novembre 1983 sur la protection en cas d'urgence au voisinage des installations nucléaires |  | 1984-01-01 | 2009-01-01 ([RO 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.44](732.44%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20responsabilit%C3%A9%20civile%20en%20mati%C3%A8re%20nucl%C3%A9aire%20%28LRCN%29.md) | Loi fédérale du 18 mars 1983 sur la responsabilité civile en matière nucléaire (LRCN) | LRCN | 1984-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [732.441](732.441%20Ordonnance%20sur%20la%20responsabilit%C3%A9%20civile%20en%20mati%C3%A8re%20nucl%C3%A9aire%20%28ORCN%29.md) | Ordonnance du 5 décembre 1983 sur la responsabilité civile en matière nucléaire (ORCN) | ORCN | 1984-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
