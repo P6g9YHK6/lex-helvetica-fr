@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [701.106](701.106%20Arr%C3%AAt%C3%A9%20concernant%20le%20maintien%20du%20patrimoine%20b%C3%A2ti%20hors%20de%20la%20zone%20%C3%A0%20b%C3%A2tir.md) | Arrêté concernant le maintien du patrimoine bâti hors de la zone à bâtir |  | 1993-12-31 | 1993-12-31 |
 | [701.110](701.110%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20relative%20%C3%A0%20la%20d%C3%A9limitation%20des%20zones%20de%20danger.md) | Règlement concernant la procédure relative à la délimitation des zones de danger |  | 2006-03-08 | 2006-03-08 |
 | [701.2](701.2%20Loi%20concernant%20le%20remembrement%20et%20la%20rectification%20de%20limites.md) | Loi concernant le remembrement et la rectification de limites |  | 1991-06-19 | 2007-07-01 |
+| [701.201](701.201%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20cantonales%20en%20mati%C3%A8re%20de%20remembrement%20parcellaire%20urbain.md) | Règlement fixant le tarif des prestations cantonales en matière de remembrement parcellaire urbain |  | 2009-01-01 | 2009-01-01 |
 | [701.6](701.6%20Loi%20concernant%20la%20perception%20des%20contributions%20de%20propri%C3%A9taires%20fonciers%20aux%20frais%20d%27%C3%A9quipements%E2%80%A6.md) | Loi concernant la perception des contributions de propriétaires fonciers aux frais d'équipements et aux frais d'autres ouvrages publics | Loi sur les contributions des propiétaires fonciers | 1989-01-01 | 1989-01-01 |
 | [704.1](704.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%20de%20randonn%C3%A9e%E2%80%A6%20%28LALCPR%29.md) | Loi d'application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre | LALCPR | 2006-05-01 | 2006-05-01 |
 | [704.100](704.100%20R%C3%A8glement%20de%20la%20loi%20d%27application%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%20de%20randonn%C3%A9e%E2%80%A6%20%28RLCPR%29.md) | Règlement de la loi d'application sur les chemins pour piétons et les chemins de randonnée pédestre | RLCPR | 2006-05-01 | 2006-05-01 |
