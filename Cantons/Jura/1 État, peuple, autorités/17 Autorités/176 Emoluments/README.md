@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [176.210.3](176.210.3%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 1993-07-01 | 1993-07-01 |
 | [176.210.4](176.210.4%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 2000-01-01 | 2000-01-01 |
 | [176.210.5](176.210.5%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99indexation%20des%20%C3%A9moluments%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant l’indexation des émoluments de l’administration cantonale |  | 2005-03-01 | 2005-03-01 |
+| [176.210.6](176.210.6%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99indexation%20des%20%C3%A9moluments%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant l’indexation des émoluments de l’administration cantonale |  | 2009-01-01 | 2009-01-01 |
 | [176.213](176.213%20D%C3%A9cret%20fixant%20les%20taxes%20per%C3%A7ues%20en%20mati%C3%A8re%20de%20police%20des%20%C3%A9trangers.md) | Décret fixant les taxes perçues en matière de police des étrangers |  | 1985-01-01 | 2007-01-01 |
 | [176.214](176.214%20Directives%20fixant%20les%20%C3%A9moluments%20%C3%A0%20percevoir%20en%20vertu%20de%20la%20modification%20du%20Code%20civil%20suisse.md) | Directives fixant les émoluments à percevoir en vertu de la modification du 5 octobre 1984 du Code civil suisse |  | 1988-01-01 | 1988-01-01 |
 | [176.215](176.215%20R%C3%A8glement%20concernant%20les%20%C3%A9moluments%20de%20naturalisation%20pour%20%C3%A9trangers.md) | Règlement concernant les émoluments de naturalisation pour étrangers |  | 1989-10-01 | 1989-10-01 |
