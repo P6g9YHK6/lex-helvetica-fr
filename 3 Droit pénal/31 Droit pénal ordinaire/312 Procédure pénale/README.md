@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -18,6 +18,5 @@
 | [312.015](312.015%20Ordonnance%20sur%20l%27indemnisation%20des%20frais%20extraordinaires%20occasionn%C3%A9s%20aux%20organes%20cantonaux%20par%E2%80%A6.md) | Ordonnance du 21 novembre 2007 sur l'indemnisation des frais extraordinaires occasionnés aux organes cantonaux par l'accomplissement de tâches de police judiciaire de la Confédération |  | 2008-01-01 | 2008-01-01 ([RO 2007 6089](https://fedlex.data.admin.ch/eli/oc/2007/812)) |
 | [312.3](312.3%20Ordonnance%20r%C3%A9glant%20la%20communication%20des%20d%C3%A9cisions%20p%C3%A9nales%20prises%20par%20les%20autorit%C3%A9s%20cantonales.md) | Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales |  | 2005-01-01 | 2007-09-01 ([RO 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
 | [312.4](312.4%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20partage%20des%20valeurs%20patrimoniales%20confisqu%C3%A9es%20%28LVPC%29.md) | Loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées (LVPC) | LVPC | 2004-08-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [312.5](312.5%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28LAVI%29.md) | Loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI) | LAVI | 1993-01-01 | 2007-01-01 ([RO 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
 | [312.8](312.8%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27investigation%20secr%C3%A8te%20%28LFIS%29.md) | Loi fédérale du 20 juin 2003 sur l'investigation secrète (LFIS) | LFIS | 2005-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [312.81](312.81%20Ordonnance%20sur%20l%27investigation%20secr%C3%A8te%20%28OISec%29.md) | Ordonnance du 10 novembre 2004 sur l'investigation secrète (OISec) | OISec | 2005-01-01 | 2005-01-01 ([RO 2004 4589](https://fedlex.data.admin.ch/eli/oc/2004/702)) |
