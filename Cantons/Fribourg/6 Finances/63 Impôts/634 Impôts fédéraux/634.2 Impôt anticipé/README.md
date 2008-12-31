@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [634.2.11](634.2.11%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20anticip%C3%A9.md) | Ordonnance d'exécution de la loi fédérale sur l'impôt anticipé |  | 2001-04-25 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
+| [634.2.11](634.2.11%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20anticip%C3%A9.md) | Ordonnance d'exécution de la loi fédérale sur l'impôt anticipé |  | 2001-04-25 | 2009-01-01 ([FR 2008_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1275/pdf_file)) |
