@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2008-11-25 |
 | [L 1 05.04](L%201%2005.04%20R%C3%A8glement%20sur%20l%E2%80%99occupation%20des%20eaux%20publiques%20--%20L%202%2010.01%20%28ROEP%29.md) | Règlement sur l’occupation des eaux publiques --> L 2 10.01 | ROEP | 1998-12-29 | 2008-11-11 |
-| [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2008-04-08 |
+| [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2009-01-01 |
 | [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 2008-11-11 |
 | [L 1 10.04](L%201%2010.04%20R%C3%A8glement%20portant%20sur%20l%27organisation%20du%20r%C3%A9seau%20routier%20%28RORR%29.md) | Règlement portant sur l'organisation du réseau routier | RORR | 2004-10-23 | 2006-02-28 |
 | [L 1 10.06](L%201%2010.06%20R%C3%A8glement%20sur%20la%20d%C3%A9signation%20des%20art%C3%A8res%20et%20la%20num%C3%A9rotation%20des%20b%C3%A2timents%20%28RANB%29.md) | Règlement sur la désignation des artères et la numérotation des bâtiments | RANB | 1998-03-01 | 2008-11-11 |
@@ -20,8 +20,8 @@
 | [L 1 10.18](L%201%2010.18%20R%C3%A8glement%20sur%20la%20location%20de%20canalisations%20destin%C3%A9es%20%C3%A0%20la%20t%C3%A9l%C3%A9communication%2C%20propri%C3%A9t%C3%A9%E2%80%A6%20%28RLCan%29.md) | Règlement sur la location de canalisations destinées à la télécommunication, propriété de l'Etat de Genève | RLCan | 2006-12-30 | 2006-12-30 |
 | [L 1 11](L%201%2011%20Loi%20sur%20les%20zones%2030%20et%20les%20zones%20de%20rencontre%20%28LZ30%29.md) | Loi sur les zones 30 et les zones de rencontre | LZ30 | 2007-11-20 | 2007-11-20 |
 | [L 1 15](L%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LaLRN%29.md) | Loi d'application de la loi fédérale sur les routes nationales | LaLRN | 1994-06-25 | 2008-04-08 |
-| [L 1 20](L%201%2020%20Loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28LGD%29.md) | Loi sur la gestion des déchets | LGD | 2002-06-22 | 2008-01-01 |
-| [L 1 20.01](L%201%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28RGD%29.md) | Règlement d’application de la loi sur la gestion des déchets | RGD | 2005-09-22 | 2008-11-11 |
+| [L 1 20](L%201%2020%20Loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28LGD%29.md) | Loi sur la gestion des déchets | LGD | 2002-06-22 | 2009-01-01 |
+| [L 1 20.01](L%201%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28RGD%29.md) | Règlement d’application de la loi sur la gestion des déchets | RGD | 2005-09-22 | 2009-01-01 |
 | [L 1 30](L%201%2030%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99am%C3%A9nagement%20du%20territoire%20%28LaLAT%29.md) | Loi d’application de la loi fédérale sur l’aménagement du territoire | LaLAT | 2005-06-28 | 2008-11-11 |
 | [L 1 30.01](L%201%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99am%C3%A9nagement%E2%80%A6%20%28RaLAT%29.md) | Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire | RaLAT | 1994-01-01 | 2008-09-04 |
 | [L 1 35](L%201%2035%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20zones%20de%20d%C3%A9veloppement%20%28LGZD%29.md) | Loi générale sur les zones de développement | LGZD | 2004-10-26 | 2007-07-31 |

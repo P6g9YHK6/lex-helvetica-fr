@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2008-11-11"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -137,25 +137,30 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 1 Sous réserve des exceptions prévues par l’article 27, les subsides sont destinés :
 
 - a) aux assurés de condition économique modeste;
-- b) aux assurés bénéficiaires des prestations complémentaires à l’AVS/AI accordées par le service des prestations complémentaires (17) (ci-après : service(17)).(11)
+- b) aux assurés bénéficiaires des prestations complémentaires à l’AVS/AI accordées par le service des prestations complémentaires (19) (ci-après : service(19)).(11)
 
-2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montants considérés comme importants.(7) 3 Les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus sont également présumés n’étant pas de condition économique modeste, à moins qu’ils ne prouvent que leur situation justifie l’octroi de subsides. Le Conseil d’Etat fixe les revenus et la fortune qui doivent être pris en compte pour déterminer le droit aux subsides.(10)
+2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montants considérés comme importants.(7) 3 Sont également présumés ne pas être de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides :
+
+- a) les assurés majeurs dont le revenu déterminant n'atteint pas la limite fixée par le Conseil d'Etat, mais qui ne sont pas au bénéfice de prestations d'aide sociale;
+- b) les assurés ayant atteint leur majorité avant le 1er janvier de l'année civile et jusqu'à 25 ans révolus. (17)
+
+4 Le Conseil d'Etat détermine les conditions d'application des alinéas 2 et 3. (17)
 
 ### Art. 21 Limites de revenu <a id="art-21"></a>
 
-1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil d’Etat.(10) 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. (13) 3 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple. (16)
+1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil d’Etat.(10) 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. (13) 3 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple. (16) 4 Le Conseil d’Etat peut prévoir des limites de revenus permettant aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 de bénéficier de subsides pour réduire la prime de leurs enfants à charge.(18)
 
 ### Art. 22 Montant des subsides <a id="art-22"></a>
 
-1 Le montant des subsides est fixé par le Conseil d’Etat. 2 Le montant des subsides dépend du revenu au sens de l’article 21 et des charges de famille assumées par l’assuré. Il peut être différent pour les enfants et les adultes. 3 L’état civil de l’assuré ne peut être un critère d’attribution. 4 Trois paliers progressifs sont constitués. 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins. 6 Les bénéficiaires des prestations du service (17) ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.(11) 7 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
+1 Le montant des subsides est fixé par le Conseil d’Etat. 2 Le montant des subsides dépend du revenu au sens de l’article 21 et des charges de famille assumées par l’assuré. Il peut être différent pour les enfants et les adultes. 3 L’état civil de l’assuré ne peut être un critère d’attribution. 4 Plusieurs paliers progressifs sont constitués.(18) 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins. 6 Les bénéficiaires des prestations du service (19) ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.(11) 7 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
 
 ### Art. 23(7) Procédure d'attribution des subsides et attestation <a id="art-23"></a>
 
-1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation. 2 Le droit aux subsides est ouvert pour l'année civile à venir. (14) 3 Le service de l'assurance-maladie établit le fichier des ayants droit. Il fait parvenir à chaque assureur la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de leurs primes. 4 Il adresse une attestation à chaque bénéficiaire. Cette attestation présente le montant du subside accordé, la date à partir de laquelle le droit au subside prend naissance et le nom de l'assureur. Ce document doit être conservé par le bénéficiaire. 5 S’agissant des assurés visés par l’article 20, alinéas 2 et 3, lorsque leur situation économique justifie l’octroi de subsides, ils peuvent présenter une demande dûment motivée, accompagnée des pièces justificatives, au service de l’assurance-maladie.(10) 6 Il en va de même pour les taxés d'office et les assurés qui font l'objet d'une remise d'impôts. 7 Des subsides ne peuvent être octroyés que pour les demandes parvenues au service de l'assurance-maladie avant la fin de l'année civile en cours. (10)
+1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation. 2 Le droit aux subsides est ouvert pour l'année civile à venir. (14) 3 Le service de l'assurance-maladie établit le fichier des ayants droit. Il fait parvenir à chaque assureur la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de leurs primes. 4 Il adresse une attestation à chaque bénéficiaire. Cette attestation présente le montant du subside accordé, la date à partir de laquelle le droit au subside prend naissance et le nom de l'assureur. Ce document doit être conservé par le bénéficiaire. 5 S’agissant des assurés visés par l’article 20, alinéas 2 et 3, lorsque leur situation économique justifie l’octroi de subsides, ils peuvent présenter une demande dûment motivée, accompagnée des pièces justificatives, au service de l’assurance-maladie.(10) 6 Il en va de même pour les assurés qui font l'objet d'une remise d'impôts. (17) 7 Le non-respect des délais fixés par le Conseil d'Etat entraîne la péremption du droit aux subsides pour l'année concernée. (17)
 
-### Art. 23A(11) Bénéficiaires des prestations du service(17) <a id="art-23a"></a>
+### Art. 23A(11) Bénéficiaires des prestations du service(19) <a id="art-23a"></a>
 
-1 Le service(17) communique régulièrement au service de l’assurance-maladie le nom des bénéficiaires de prestations complémentaires à l’AVS/AI, la date d’ouverture du droit aux subsides et, cas échéant, la date de fin du droit aux subsides. 2 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire des prestations complémentaires à l’AVS/AI, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. 3 Lorsqu’un subside est octroyé à un bénéficiaire des prestations complémentaires à l’AVS/AI avec effet rétroactif, le montant du subside rétroactif couvre la prime effective facturée par l’assureur. 4 Le service de l’assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d’un subside à déduire sur le montant de leurs primes. 5 En cas de remboursement de l’arriéré de primes par l’Etat, conformément à l’article 10, alinéas 4 et 5, de la présente loi, l’assureur, dont l’assuré est bénéficiaire des prestations complémentaires à l’AVS/AI et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l’intérieur et la prime effectivement versée, ne peut pas prétendre au remboursement de cette différence.
+1 Le service(19) communique régulièrement au service de l’assurance-maladie le nom des bénéficiaires de prestations complémentaires à l’AVS/AI, la date d’ouverture du droit aux subsides et, cas échéant, la date de fin du droit aux subsides. 2 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire des prestations complémentaires à l’AVS/AI, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. 3 Lorsqu’un subside est octroyé à un bénéficiaire des prestations complémentaires à l’AVS/AI avec effet rétroactif, le montant du subside rétroactif couvre la prime effective facturée par l’assureur. 4 Le service de l’assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d’un subside à déduire sur le montant de leurs primes. 5 En cas de remboursement de l’arriéré de primes par l’Etat, conformément à l’article 10, alinéas 4 et 5, de la présente loi, l’assureur, dont l’assuré est bénéficiaire des prestations complémentaires à l’AVS/AI et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l’intérieur et la prime effectivement versée, ne peut pas prétendre au remboursement de cette différence.
 
 ### Art. 24(8) Assuré imposé à la source domicilié en Suisse <a id="art-24"></a>
 
@@ -176,8 +181,9 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 N’ont pas droit aux subsides :
 
 - a) les assurés et leur conjoint ou leur partenaire enregistré, ainsi que ceux qui sont à leur charge, lorsqu’ils sont totalement ou partiellement exemptés d’impôt, en vertu des exemptions fiscales en matière internationale visée à l’article 16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000;(16)
-- b) les assurés volontaires;
-- c) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la convention instituant l'Association européenne de libre-échange.(8)
+- b) les assurés qui font l'objet d'une taxation d'office;(17)
+- c) les assurés volontaires;(17)
+- d) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la convention instituant l'Association européenne de libre-échange.(17)
 
 ### Art. 28(14) <a id="art-28"></a>
 
@@ -203,7 +209,7 @@ En cas de changement d'assureur, l'assuré doit annoncer au service de l'assuran
 
 ### Art. 33(14) Subsides indûment touchés <a id="art-33"></a>
 
-1 Les subsides indûment touchés doivent être restitués en appliquant par analogie l'article 25 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000. 2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations du service (17), ce service peut en demander la restitution au nom et pour le compte du service de l'assurance-maladie.
+1 Les subsides indûment touchés doivent être restitués en appliquant par analogie l'article 25 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000. 2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations du service (19), ce service peut en demander la restitution au nom et pour le compte du service de l'assurance-maladie.
 
 ### Art. 34(7) Incitation <a id="art-34"></a>
 
@@ -233,7 +239,7 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 - a) du 7e jour avant Pâques au 7 e jour après Pâques inclusivement;
 - b) du 15 juillet au 15 août inclusivement;
-- c) du 18 décembre au 1er janvier inclusivement.
+- c) du 18 décembre au 2 janvier inclusivement.(17)
 
 #### Art. 38(9) Assistance juridique gratuite <a id="art-38"></a>
 
@@ -243,7 +249,7 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 #### Art. 39 Compétences, nominations <a id="art-39"></a>
 
-1 Un Tribunal arbitral (ci-après « le tribunal ») est chargé aux termes de l'article 26, alinéa 4, de la loi fédérale sur l'assurance-invalidité, de l'article 89 de la loi fédérale sur l'assurance-maladie et de l'article 57 de la loi fédérale sur l'assurance-accidents de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(4) 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
+1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 26, alinéa 4, de la loi fédérale sur l'assurance-invalidité, de l'article 89 de la loi fédérale sur l'assurance-maladie et de l'article 57 de la loi fédérale sur l'assurance-accidents de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(4) 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
 
 #### Art. 40 Membres <a id="art-40"></a>
 
@@ -366,4 +372,10 @@ n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
 | 14. n.t. : 23/2, 33; a. : 28 | 12.10.2006 | 01.01.2007 |
 | 15. n.t. : 9/1, 19 | 25.05.2007 | 01.01.2008 |
 | 16. n.t. : 21/3, 27/a | 24.01.2008 | 01.07.2008 |
-| 17. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2) | 11.11.2008 | 11.11.2008 |
+| 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b; | 25.01.2008 | 01.01.2009 |
+
+n.t. : 20/3, 23/6, 23/7, 37/c
+
+| 18. n. : 21/4; n.t. : 22/4 | 10.10.2008 | 01.01.2009 |
+|---|---|---|
+| 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2) | 11.11.2008 | 11.11.2008 |
