@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2008-01-01"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -673,11 +673,11 @@ Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont soli
 
 ## Chapitre IV Voies de recours
 
-### Section 1 Recours à la commission
+### Section 1 Recours à la commission cantonale de recours en matière administrative (27)
 
-#### Art. 130(18) Recours <a id="art-130"></a>
+#### Art. 130(27) Recours <a id="art-130"></a>
 
-A l’exception des cas où la loi prévoit une procédure d’opposition, toute décision ou sanction prise par le département ou une commune en application de la présente loi ou de ses règlements d’exécution peut faire l’objet d’un recours à la commission cantonale de recours en matière de constructions.
+A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le département ou une commune en application de la présente loi ou de ses règlements d'exécution peut faire l'objet d'un recours à la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
 #### [Art. 131, 132](2) <a id="art-131"></a> <a id="art-132"></a>
 
@@ -765,7 +765,7 @@ Sont abrogés :
 - d) les articles 78 et 79 de la loi d’application du code civil, du 3 mai 1911;
 - e) la loi pour l'entretien des cours d'eau, du 26 novembre 1949.(21)
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur
+#### RSG Intitulé Date d'adoption Entrée en vigueur
 
 05.07.1961 18.08.1961
 
@@ -775,63 +775,67 @@ a. approuvée par le Conseil fédéral le 08.01.1962
 
 Modifications :
 
-1\. n.t. : 8/2 phr. 1; 108/2 phr. 2 19.04.1963 31.05.1963
+| 1. n.t. : 8/2 phr. 1; 108/2 phr. 2 | 19.04.1963 | 31.05.1963 |
+|---|---|---|
+| 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 134-135, 138-142, 144-147 | 06.12.1968 | 01.03.1969 |
+| 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 149; | 09.10.1969 | 22.11.1969 |
 
-06.12.1968 01.03.1969 2. a. : 131-132, 133/1-2 (d. : 133/3 133), 134-135, 138-142, 144-147
+a. : 150
 
-3\. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 149; 09.10.1969 22.11.1969 a. : 150
+| 4. n.t. : section 2 du chap. IV du titre V, 137/1; | 29.05.1970 | 21.06.1971 |
+|---|---|---|
 
-4\. n.t. : section 2 du chap. IV du titre V, 137/1; 29.05.1970 21.06.1971 a. : 137/3, section 3 du chap IV du titre V, 143, 148
+a. : 137/3, section 3 du chap IV du titre V, 143, 148
 
-5\. n.t. : 78, 114; a. : 80 11.01.1974 23.02.1974
+| 5. n.t. : 78, 114; a. : 80 | 11.01.1974 | 23.02.1974 |
+|---|---|---|
+| 6. n.t. : 26 | 12.12.1975 | 24.01.1976 |
+| 7. n.t. : 122/1 phr. 1 | 04.06.1976 | 01.01.1977 |
+| 8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 >> 71/2-3) | 24.06.1977 | 06.08.1977 |
+| 9. n.t. : 49/2, 59/2, 60 | 06.12.1979 | 19.01.1980 |
+| 10. n.t. : 122/1 phr. 1, 122/2 | 21.04.1983 | 18.06.1983 |
+| 11. n.t. : 25 | 05.06.1987 | 01.08.1987 |
+| 12. n.t. : 108/2 | 14.04.1988 | 11.06.1988 |
+| 13. n. : 32A-32B; | 17.06.1988 | 13.08.1988 |
 
-6\. n.t. : 26 12.12.1975 24.01.1976
+n.t. : 3, chap. III du titre I, 5, 26/2, 30-32, 33/2, 36, 37/1, 47/2, 72, 108-109, 113/2; a. : 39, titre III, 52, 107/2
 
-7\. n.t. : 122/1 phr. 1 04.06.1976 01.01.1977
+| 14. n.t. : dénomination du département (3/2, 49/2, 59/2, 60/1) | 25.01.1990 | 24.03.1990 |
+|---|---|---|
+| 15. n.t. : section 3 du chap. II du titre IV, | 12.03.1993 | 01.01.1994 |
 
-24.06.1977 06.08.1977 8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 71/2-3)
+§1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du chap. II du titre IV, 92, section 4 du chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, ( d. : 84-97 >> 93-106); a. : 107-114
 
-9\. n.t. : 49/2, 59/2, 60 06.12.1979 19.01.1980
+| 16. n.t. : dénomination du département (3/2-3, 49/2, 59/2, 60/1) | 28.04.1994 | 25.06.1994 |
+|---|---|---|
+| 17. n. : 6/2, 22/3, (d. : 26/5 >> 26/6) 26/5, | 25.04.1997 | 21.06.1997 |
 
-10\. n.t. : 122/1 phr. 1, 122/2 21.04.1983 18.06.1983
+titre IVA (107-113)
 
-11\. n.t. : 25 05.06.1987 01.08.1987
+| 18. n.t. : 130, 137; a. : 133, 136 | 11.06.1999 | 01.01.2000 |
+|---|---|---|
+| 19. n. : chap. IV du titre IV | 23.03.2001 | 19.05.2001 |
 
-12\. n.t. : 108/2 14.04.1988 11.06.1988
+n.t. : 3, 31/1, titre IV, chap. I du titre IV, 53-56, chap. II du titre IV, 57-63, chap. III du titre IV, 64-78, 84 a. : 79-83, section 4 du chap. II du titre IV, 93-106
 
-13\. n. : 32A-32B; 17.06.1988 13.08.1988 n.t. : 3, chap. III du titre I, 5, 26/2, 30-32, 33/2, 36, 37/1, 47/2, 72, 108-109, 113/2; a. : 39, titre III, 52, 107/2
+| 20. n. : chap. V du titre IV, 93-98; | 04.10.2001 | 01.01.2003 |
+|---|---|---|
 
-14\. n.t. : dénomination du département (3/2, 49/2, 59/2, 60/1) 25.01.1990 24.03.1990
+n.t. : 57, 60/1
 
-15\. n.t. : section 3 du chap. II du titre IV, 12.03.1993 01.01.1994 §1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du chap. II du titre IV, 92, section 4 du
+| 21. n. : 1°-3°con., section 1-2 du chap. III du titre II, titre III, 39 , chap. I A, 121A-121B, 154A-154B, 157/e; | 15.11.2002 | 11.01.2003 |
+|---|---|---|
 
-chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, ( d. : 84-97 93-106); a. : 107-114
+n.t. : titre I, 1-9, titre II, chap. I du titre II, 10-15, chap. II du titre II, 16-18, chap. III du titre II, 19-25, 26, 27-38, 40-42, titre IV, § 1-2 du titre IV , (d. : 107 >> 43), (d. : 109-113 >> 44-48), (d. : titre IV >> titre V), ( d. : titre V >> titre VI); a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149
 
-16\. n.t. : dénomination du département (3/2-3, 49/2, 59/2, 60/1) 28.04.1994 25.06.1994
+| 22. n.t. : 44/1 | 05.12.2003 | 31.01.2004 |
+|---|---|---|
+| 23. a. : 155/b | 17.03.2006 | 16.05.2006 |
+| 24. n.t. : rectification selon 7C/1, B 2 05 (15) | 30.05.2006 | 30.05.2006 |
+| 25. n. : 34 (note); | 25.01.2007 | 01.01.2008 |
 
-25.04.1997 21.06.1997 17. n. : 6/2, 22/3, (d. : 26/5 26/6) 26/5, titre IVA (107-113)
+n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a a. : 34/5, 55/3f, 85, 86, 87, 96, 98
 
-18\. n.t. : 130, 137; a. : 133, 136 11.06.1999 01.01.2000
-
-19\. n. : chap. IV du titre IV 23.03.2001 19.05.2001 n.t. : 3, 31/1, titre IV, chap. I du titre IV, 53-56, chap. II du titre IV, 57-63, chap. III du titre IV, 64-78, 84 a. : 79-83, section 4 du chap. II du titre IV, 93-106
-
-20\. n. : chap. V du titre IV, 93-98; 04.10.2001 01.01.2003 n.t. : 57, 60/1
-
-21\. n. : 1°-3°con., section 1-2 du chap. III du titre II, titre III, 39 , chap. I A, 121A-121B, 154A-154B, 157/e; 15.11.2002 11.01.2003
-
-n.t. : titre I, 1-9, titre II, chap. I du titre II, 10-15, chap. II du titre II, 16-18, chap. III du titre II, 19-25, 26, 27-38, 40-42, titre IV, § 1-2 du titre IV , (d. : 107 43),
-
-| (d. : 109-113 | 44-48), (d. : titre IV | titre V), (d. : titre V | titre VI); |
-|---|---|---|---|
-
-a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149
-
-22\. n.t. : 44/1 05.12.2003 31.01.2004
-
-23\. a. : 155/b 17.03.2006 16.05.2006
-
-24\. n.t. : rectification selon 7C/1, B 2 05 (15) 30.05.2006 30.05.2006
-
-25\. n. : 34 (note); 25.01.2007 01.01.2008 n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a a. : 34/5, 55/3f, 85, 86, 87, 96, 98
-
-26\. n. : 11A; n.t. : 47/b 23.03.2007 01.01.2008
+| 26. n. : 11A; n.t. : 47/b | 23.03.2007 | 01.01.2008 |
+|---|---|---|
+| 27. n.t. : section 1 du chap. IV du titre VI, 130 | 18.09.2008 | 01.01.2009 |

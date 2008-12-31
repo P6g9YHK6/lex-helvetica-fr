@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2008-04-22"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -57,11 +57,11 @@ Publication 1 Toutes les demandes d'autorisation sont rendues publiques par une 
 
 #### Art. 4 Délais de réponse <a id="art-4"></a>
 
-1 Le délai de réponse à toute demande d'autorisation est de 60 jours à compter de la date d'enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d'application des dispositions régissant les zones de développement, si l'importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l'échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu'à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n'a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu'il va procéder à l'exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L'autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d'avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l'autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu'à l'échéance de validité reportée de l'autorisation de construire. Le présent alinéa s'applique par analogie aux autorisations énergétiques et aux autorisations d'abattage d'arbres délivrées par le département du territoire(37) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa précédent, le département peut prolonger d'une année la validité de l'autorisation de construire; dans ce cas, la présentation des pièces prévues à l'article 2, alinéa 2, n'est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois. La décision refusant une deuxième prolongation n'est pas susceptible de recours.(24) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle; elle n'est pas susceptible de recours.(7)
+1 Le délai de réponse à toute demande d'autorisation est de 60 jours à compter de la date d'enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d'application des dispositions régissant les zones de développement, si l'importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l'échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu'à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n'a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu'il va procéder à l'exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L'autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d'avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l'autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu'à l'échéance de validité reportée de l'autorisation de construire. Le présent alinéa s'applique par analogie aux autorisations énergétiques et aux autorisations d'abattage d'arbres délivrées par le département du territoire(37) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa précédent, le département peut prolonger d'une année la validité de l'autorisation de construire; dans ce cas, la présentation des pièces prévues à l'article 2, alinéa 2, n'est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 
 #### Art. 5 Demande préalable <a id="art-5"></a>
 
-1 La demande préalable tend à obtenir du département une réponse sur l'implantation, la destination, le gabarit, le volume et la dévestiture du projet présenté. Conversion 2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou l'importance du projet justifient cette mesure. Le requérant en est avisé par écrit. Procédure ordinaire 3 L'article 2, alinéas 1, 2 et 3, l'article 3, alinéas 1 à 5, ainsi que l'article 4, alinéas 1, 2 et 3, sont applicables, par analogie, à la demande préalable.(7) Demandes de renseignement 4 Toutefois, si le département en est requis expressément, la demande préalable n'est pas publiée, à moins qu'elle ne vise à l'élaboration d'un projet de plan d'affectation du sol. Dans ce cas, elle fait l'objet d'une publication spéciale dans la Feuille d'avis officielle. L'avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n'ouvre pas de voie d'oppositions. La réponse à une demande non publiée ainsi qu'à une demande portant sur un périmètre soumis ou destiné à l'adoption du plan d'affectation du sol intervient dans le délai fixé par l'article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d'avis officielle.(34) Effets 5 La réponse à la demande préalable régulièrement publiée vaut décision et déploie les effets prévus aux articles 3, 5, alinéa 1, et 146 de la loi. Caducité 6 L'autorisation préalable est caduque si la demande définitive n'est pas présentée dans le délai de 2 ans à compter de sa publication dans la Feuille d'avis officielle. L'article 4, alinéas 7, 8 et 9 est applicable par analogie.(7)
+Objet 1 La demande préalable tend à obtenir du département une réponse sur l'implantation, la destination, le gabarit, le volume et la dévestiture du projet présenté. 2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou l'importance du projet justifient cette mesure. Le requérant en est avisé par écrit. Procédure ordinaire 3 L'article 2, alinéas 1, 2 et 3, l'article 3, alinéas 1 à 5, ainsi que l'article 4, alinéas 1, 2 et 3, sont applicables, par analogie, à la demande préalable.(7) Demandes de renseignement 4 Toutefois, si le département en est requis expressément, la demande préalable n'est pas publiée, à moins qu'elle ne vise à l'élaboration d'un projet de plan d'affectation du sol. Dans ce cas, elle fait l'objet d'une publication spéciale dans la Feuille d'avis officielle. L'avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n'ouvre pas de voie d'oppositions. La réponse à une demande non publiée ainsi qu'à une demande portant sur un périmètre soumis ou destiné à l'adoption du plan d'affectation du sol intervient dans le délai fixé par l'article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d'avis officielle.(34) Effets 5 La réponse à la demande préalable régulièrement publiée vaut décision et déploie les effets prévus aux articles 3, 5, alinéa 1, et 146 de la loi. Caducité 6 L'autorisation préalable est caduque si la demande définitive n'est pas présentée dans le délai de 2 ans à compter de sa publication dans la Feuille d'avis officielle. L'article 4, alinéas 7, 8 et 9 est applicable par analogie.(7)
 
 #### Art. 6 Direction des travaux <a id="art-6"></a>
 
@@ -221,11 +221,11 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 24 Constructions à la limite de propriétés <a id="art-24"></a>
 
-1 Les constructions peuvent être édifiées à la limite de deux propriétés privées. 2 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai
+1 Les constructions peuvent être édifiées à la limite de deux propriétés privées. 2 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai maximum de 10 ans.
 
 ##### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
-1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
+construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
 
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
 
@@ -305,11 +305,11 @@ La hauteur du gabarit est calculée, par rapport aux limites de propriétés pri
 - a) soit de l'alignement de construction fixé le long des voies publiques ou privées;
 - b) soit de part et d'autre de l'axe des implantations fixé par les plans d'aménagement et d'extension.
 
-2 Le département peut cependant autoriser des constructions à la limite de propriétés privées, au-delà des 20 m spécifiés ci-dessus, lorsque 2 propriétaires se sont mis d'accord pour édifier simultanément des constructions contiguës et de même hauteur, ou lorsqu'un propriétaire veut adosser une nouvelle construction à un mur en attente. 3 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
+2 Le département peut cependant autoriser des constructions à la limite de propriétés privées, au-delà des 20 m spécifiés ci-dessus, lorsque 2 propriétaires se sont mis d'accord pour édifier simultanément des constructions contiguës et de même hauteur, ou lorsqu'un propriétaire veut adosser une nouvelle construction à un mur en attente. 3 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai maximum de 10 ans. 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
 
 ##### Art. 34 Distances aux limites de propriétés <a id="art-34"></a>
 
-1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la hauteur du gabarit (D ≥ H). 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7) 3 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
+construction et la limite doit être au moins égale à la hauteur du gabarit (D ≥ H). 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7) 3 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
 
 ### Chapitre V Dispositions communes aux quatre premières zones de construction
 
@@ -500,7 +500,7 @@ Des constructions de peu d'importance peuvent être édifiées à la limite de p
 
 ##### Art. 69 Distances aux limites de propriétés <a id="art-69"></a>
 
-1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la hauteur du gabarit (D ≥ H). 2 Sous réserve des dispositions des articles 67 et 68, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6). 3 Les distances entre constructions et limites de propriétés ou entre 2 constructions doivent être également appliquées aux angles de ces constructions.
+construction et la limite doit être au moins égale à la hauteur du gabarit (D ≥ H). 2 Sous réserve des dispositions des articles 67 et 68, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6). 3 Les distances entre constructions et limites de propriétés ou entre 2 constructions doivent être également appliquées aux angles de ces constructions.
 
 ##### Art. 70 Distances entre constructions <a id="art-70"></a>
 
@@ -896,7 +896,7 @@ Lorsqu'il a ordonné une des mesures prévues au présent titre V, le départeme
 
 #### Art. 141 Poursuites <a id="art-141"></a>
 
-1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende ou imposant le paiement d'une redevance, ainsi que les bordereaux définitifs relatifs aux émoluments administratifs et aux frais des travaux d'office sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. Légitimation 2 Le recouvrement est poursuivi à la requête du conseiller d'Etat chargé du département, représentant l'Etat de Genève, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite. For de la poursuite 3 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur. Garantie 4 Afin de garantir les créances de l'Etat, le demandeur peut être tenu de fournir des sûretés suffisantes lors de la délivrance des autorisations accordées en vertu de la présente loi et des règlements qu'elle prévoit.
+1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende ou imposant le paiement d'une redevance, ainsi que les bordereaux définitifs relatifs aux émoluments administratifs et aux frais des travaux d'office sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. Légitimation 2 Le recouvrement est poursuivi à la requête du conseiller d'Etat chargé du département, représentant l'Etat de Genève, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite. 3 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur. Garantie 4 Afin de garantir les créances de l'Etat, le demandeur peut être tenu de fournir des sûretés suffisantes lors de la délivrance des autorisations accordées en vertu de la présente loi et des règlements qu'elle prévoit.
 
 #### Art. 142 Hypothèque légale <a id="art-142"></a>
 
@@ -904,11 +904,11 @@ Lorsqu'il a ordonné une des mesures prévues au présent titre V, le départeme
 
 ### Chapitre III Voies de recours
 
-#### Section 1(26) Composition de la commission cantonale de recours en matière de constructions
+#### Section 1(26) Composition de la commission cantonale de recours en matière administrative(42)
 
-##### Art. 143 Composition de la commission <a id="art-143"></a>
+##### Art. 143(42) Composition <a id="art-143"></a>
 
-1 La commission cantonale de recours en matière de constructions comprend 2 sections de 3 membres. Les sections ne peuvent siéger que lorsqu'elles sont complètes.(26) 2 Chaque section est présidée par un juge au Tribunal de première instance; les 2 autres membres titulaires sont choisis en dehors de l'administration. Sont désignés en outre 2 juges et 4 membres suppléants. 3 Les 4 juges, soit les présidents et leurs 2 suppléants, sont désignés par le Tribunal de première instance. 4 Les 4 autres membres titulaires et leurs 4 suppléants sont nommés par le Conseil d'Etat pour la durée de la législature du Grand Conseil ou pour la fin de la période en cours et peuvent être reconduits dans leurs fonctions. Ils doivent être choisis parmi les personnes ayant des compétences spéciales en matière de construction, d'urbanisme et d'hygiène publique. 5 La fonction de président de la commission de recours est exercée pour la période de 2 ans par chaque président de section à tour de rôle. 6 Les causes de récusation des membres sont les mêmes que celles fixées pour les juges par les articles 85 à 92 et 94 de la loi sur l'organisation judiciaire, du 22 novembre 1941. Le président de chaque section ou, s'il est lui-même en cause, le président de l'autre section, statue sur ces demandes de récusation. 7 La commission dispose du secrétariat nécessaire.
+Lorsqu'elle est compétente pour statuer en matière de constructions, la commission cantonale de recours en matière administrative est composée d'un juge du Tribunal de première instance, qui la préside, et de deux juges assesseurs spécialisés en matière de construction, d'urbanisme et d'hygiène publique.
 
 ##### Art. 144 Fonctionnement <a id="art-144"></a>
 
@@ -938,9 +938,7 @@ Le recours dirigé contre une autorisation définitive concernant un ouvrage dé
 
 1 En cas de recours au Tribunal administratif contre les décisions de la commission de recours, l'article 146 est applicable par analogie.(26) 2 Lorsque le recours porte sur une autorisation de construire confirmée par la commission de recours, le recourant n'est pas autorisé à répliquer aux réponses au recours.
 
-##### Art. 150(6) Travaux sans autorisation <a id="art-150"></a>
-
-Lorsque des travaux sont entrepris sans autorisation, le recours contre la mesure ou la sanction doit être formé au Tribunal administratif.
+##### Art. 150(42) <a id="art-150"></a>
 
 ## Titre VII Dispositions finales
 
@@ -985,18 +983,15 @@ Modifications :
 | 1. n. : 108A | 23.06.1989 | 19.08.1989 |
 |---|---|---|
 | 2. n.t. : 117 | 15.09.1989 | 11.11.1989 |
-| 05.10.1989 | 02.12.1989 |
-| 3. n. : 11/6, (d. : 49/2-4 | 49/3-5) 49/2, |
-| (d. : 59/8 | 59/11) 59/8-10; |
+| 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, | 05.10.1989 | 02.12.1989 |
 
-n.t. : 15/2, 36, 42, 59/2, 77/2
+(d. : 59/8 >> 59/11) 59/8-10; n.t. : 15/2, 36, 42, 59/2, 77/2
 
 | 4. n.t. : 145/4 | 25.01.1990 | 24.03.1990 |
 |---|---|---|
 | 5. n.t. : dénomination du département (105) | 25.01.1990 | 24.03.1990 |
 | 6. n.t. : 150 | 09.04.1992 | 13.06.1992 |
-| 18.09.1992 | 14.11.1992 |
-| 7. n. : (d. : 4/6-8 | 4/7-9) 4/6, 137/6; |
+| 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; | 18.09.1992 | 14.11.1992 |
 
 n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c, 42 (note), 59/7
 
@@ -1014,13 +1009,11 @@ section 2 du chap. II du titre III (119D-119H), section 3 du chap. II du titre I
 | 14. n. : section 2B du chap. IX du titre II (93A-93B) | 21.10.1994 | 01.04.1995 |
 | 15. n.t. : 59/4b, 75/1, 75/3 | 17.11.1994 | 14.01.1995 |
 | 16. n. : 3/7 | 18.11.1994 | 14.01.1995 |
-| 24.03.1995 | 20.05.1995 |
-| 17. n. : (d. : 3/4-7 | 3/5-8) 3/4; n.t. : 147 |
+| 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 | 24.03.1995 | 20.05.1995 |
 | 18. n. : 12A-12C | 14.12.1995 | 10.02.1996 |
 | 19. n.t. : 145/4 | 25.01.1996 | 23.03.1996 |
 | 20. n. : titre IIIA, 118A | 25.04.1997 | 21.06.1997 |
-| 12.06.1997 | 09.08.1997 |
-| 21. n. : 108/2, (d. : 121/2 | 121/3) 121/2 |
+| 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 | 12.06.1997 | 09.08.1997 |
 | 22. n. : 125A | 26.06.1997 | 30.08.1997 |
 | 23. n.t. : 5/4 | 05.11.1998 | 31.12.1998 |
 | 24. n.t. : 4/5 phr. 1, 4/8 | 30.04.1999 | 26.06.1999 |
@@ -1033,21 +1026,26 @@ section 2 du chap. II du titre III (119D-119H), section 3 du chap. II du titre I
 
 a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
 
-| 31. n. : (d. : 1/21/5) 1/2, 1/3-4 | 30.05.2002 | 27.07.2002 |
+| 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 | 30.05.2002 | 27.07.2002 |
 |---|---|---|
 | 32. n. : 82/2 | 28.03.2003 | 24.05.2003 |
-| 33. n. : (d. : 1/51/6) 1/5 | 02.05.2003 | 28.06.2003 |
+| 33. n. : (d. : 1/5 >> 1/6) 1/5 | 02.05.2003 | 28.06.2003 |
 | 34. n.t. : 5/4 | 01.04.2004 | 29.05.2004 |
 | 35. n.t. : 59/1, 59/4 | 27.08.2004 | 26.10.2004 |
 | 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 | 17.02.2006 | 29.04.2006 |
 | 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) | 30.05.2006 | 30.05.2006 |
 | 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 | 27.01.2007 |
 | 39. n.t. : 147 | 20.09.2007 | 20.11.2007 |
-| 16.12.2007 | 29.01.2008 |
-| 40. n. : (d. : 113/2-3 | 113/3-4) 113/2; |
+| 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; | 16.12.2007 | 29.01.2008 |
 
 n.t. : 113 (note)
 
-22.02.2008 22.04.2008 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7,
+| 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, | 22.02.2008 | 22.04.2008 |
+|---|---|---|
 
-(d. : 29/2-3 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3
+(d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3
+
+| 42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143; | 18.09.2008 | 01.01.2009 |
+|---|---|---|
+
+a. : 150

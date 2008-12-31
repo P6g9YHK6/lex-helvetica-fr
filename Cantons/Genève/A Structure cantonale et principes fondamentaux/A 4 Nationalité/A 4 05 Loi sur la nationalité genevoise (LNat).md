@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2008-07-01"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -112,45 +112,37 @@ Le candidat étranger doit en outre remplir les conditions suivantes :
 
 1 Le Conseil d’Etat délègue au département chargé d’appliquer la présente loi la compétence de procéder à une enquête sur la personnalité du candidat et sur celle des membres de sa famille; il s’assure notamment que les conditions fixées à l’article 12 de la présente loi sont remplies. 2 Il peut déléguer cette tâche à la commune dans laquelle la demande de naturalisation est présentée si celle-ci le souhaite. 3 Il ne peut être effectué plus d’une enquête sur le même candidat, la commune n’étant habilitée à procéder à une enquête que dans la seule mesure où cette faculté lui est déléguée par le Conseil d’Etat. Devoirs du candidat 4 Le candidat doit fournir les renseignements utiles sur les faits qui motivent sa demande et produire les pièces y relatives qui sont en sa possession. 5 A cet effet, et exclusivement pour faciliter l’enquête prévue, il délie toute administration du secret de fonction et du secret fiscal. 6 Le candidat est tenu d’informer le service compétent de tout changement survenant dans sa situation économique et familiale pendant la procédure. 7 Le Conseil d’Etat peut déclarer irrecevable une requête lorsque le candidat ne prête pas le concours nécessaire que l’on peut attendre de lui.
 
-##### Art. 15 Préavis du conseil administratif ou du maire <a id="art-15"></a>
+##### Art. 15(8) Préavis du conseil administratif ou du maire <a id="art-15"></a>
 
-L’étranger âgé de moins de 25 ans doit obtenir, sous la forme d’un préavis sommairement motivé en cas de refus, le consentement du conseil administratif ou du maire de la commune qu’il a choisie.(3)
+L'étranger âgé de moins de 25 ans doit obtenir, sous forme de préavis, le consentement du conseil administratif ou du maire de la commune qu'il a choisie. En cas de préavis négatif, celui-ci est motivé.
 
 ##### Art. 16 Décision du conseil municipal <a id="art-16"></a>
 
 1 L’étranger âgé de plus de 25 ans doit obtenir, sous forme de consentement, le préavis de la commune qu’il a choisie. (4) 2 Ce préavis doit être donné par le conseil municipal ou, sur délégation, par le conseil administratif ou le maire, conformément à l’article 30, alinéa 1, lettre x, de la loi sur l’administration des communes, du 13 avril 1984.(4) 3 Le cas échéant, la délibération du conseil municipal a lieu à huis clos et en présence de la majorité des membres du conseil; chaque conseiller municipal doit être informé, au moins 5 jours ouvrables d’avance, des noms des candidats et de la date à laquelle la séance a lieu.(4) 4 Le conseil municipal transmet au Conseil d’Etat le contenu de sa délibération. En cas de refus, il motive sa décision sur la base de l’article 12 de la présente loi et en informe le candidat.(4)
 
-##### Art. 17 Renouvellement d’une requête refusée <a id="art-17"></a>
-
-1 L’étranger dont la requête a fait l’objet d’un préavis défavorable par le conseil administratif ou le maire, ou a été refusée par le conseil municipal, peut présenter une nouvelle requête, au plus tôt un an après la décision, s’il démontre que les circonstances se sont notablement modifiées, conformément aux dispositions de l’article 48 de la loi. 2 Il peut déposer sa requête dans la même commune ou dans une des communes qui répond aux conditions de l’article 13, alinéa 2, de la présente loi.
+##### Art. 17(8) <a id="art-17"></a>
 
 ##### Art. 18 Décision du Conseil d’Etat <a id="art-18"></a>
 
-1 Dans tous les cas, le Conseil d’Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée également à la commune concernée, est sommairement motivée en cas de refus.(3) 2 Il peut suspendre sa décision si l’étranger entend présenter une nouvelle requête conformément à l’article 17 de la présente loi. 3 S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive. 4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive et il fixe la taxe d’admission prévue à l’article 22 de la présente loi.
+1 Dans tous les cas, le Conseil d'Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée également à la commune concernée, est motivée en cas de refus.(8) 2 Il peut suspendre sa décision si l’étranger entend présenter une nouvelle requête conformément à l’article 17 de la présente loi. 3 S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive. 4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive et il fixe la taxe d’admission prévue à l’article 22 de la présente loi.
 
-##### Art. 19(3) Réexamen par le Grand Conseil <a id="art-19"></a>
+##### Art. 19(8) Recours de la commune <a id="art-19"></a>
 
-1 L’étranger dont la requête est refusée par le Conseil d’Etat peut demander au Grand Conseil qu’il se prononce sur ce refus. 2 Lorsque le Conseil d’Etat admet une demande malgré une délibération négative du conseil municipal, la commune peut demander au Grand Conseil qu’il se prononce sur ce refus. 3 La demande de réexamen, motivée, doit être adressée au Conseil d’Etat, par écrit, dans un délai de 30 jours à compter de la notification de la décision de refus. 4 A réception de la demande de réexamen, le Conseil d’Etat transmet le dossier au Grand Conseil.
+La commune dont le préavis n'a pas été suivi par le Conseil d'Etat peut recourir contre sa décision.
 
-##### Art. 20 Procédure devant le Grand Conseil <a id="art-20"></a>
+##### [Art. 20, 21](8) <a id="art-20"></a> <a id="art-21"></a>
 
-1 Le Grand Conseil statue à huis clos sur préavis de la commission de réexamen en matière de naturalisation. (3) 2 Il se prononce sur les demandes de réexamens et s’il estime que la demande doit être acceptée, il transmet le dossier au Conseil d’Etat. 3 Le Conseil d’Etat entérine la décision par arrêté et fixe la taxe d’admission prévue à l’article 22 de la présente loi.
-
-##### Art. 21(3) Refus par le Grand Conseil <a id="art-21"></a>
-
-Si le Grand Conseil confirme la décision de refus, l’étranger peut demander au Conseil d’Etat un nouvel examen de sa demande, au plus tôt un an après la décision, s’il démontre que les circonstances se sont notablement modifiées, conformément aux dispositions de l’article 48 de la loi.
-
-##### Art. 22(6) Taxes <a id="art-22"></a>
+###### Art. 22(6) Taxes <a id="art-22"></a>
 
 1 L’étranger doit verser une taxe destinée à couvrir les frais de procédure, dont le montant est fixé dans le règlement d’application de la présente loi. 2 Cette taxe est exigible au moment de l’introduction de la demande et reste acquise à l’Etat, quelle que soit la décision prise au sujet de la requête. 3 Le règlement d’application fixe le tarif des taxes en tenant compte de l’âge et de la situation financière du requérant. Le montant maximum exigé ne peut dépasser de plus de quatre fois le montant de la taxe ordinaire.
 
-##### Art. 23(1) <a id="art-23"></a>
+###### Art. 23(1) <a id="art-23"></a>
 
-##### Art. 24 Prestation de serment <a id="art-24"></a>
+###### Art. 24 Prestation de serment <a id="art-24"></a>
 
 L’étranger majeur et, le cas échéant, son conjoint ou son partenaire enregistré admis à la naturalisation prêtent publiquement, devant le Conseil d’Etat, le serment suivant : (7) « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève comme à la Confédération suisse; d’en observer scrupuleusement la constitution et les lois; d’en respecter les traditions; de justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; de contribuer de tout mon pouvoir à la maintenir libre et prospère. »
 
-##### Art. 25 Effets <a id="art-25"></a>
+###### Art. 25 Effets <a id="art-25"></a>
 
 1 La naturalisation d’un étranger s’étend aux membres de sa famille qui bénéficient de l’autorisation fédérale. 2 Est toutefois exclu de la naturalisation l’enfant qui atteint sa majorité avant la date de naturalisation de ses parents. 3 L’acquisition de la nationalité genevoise prend effet :
 
@@ -287,7 +279,7 @@ La décision de l’octroi du droit de cité communal est communiquée par le co
 
 #### Art. 46 Refus <a id="art-46"></a>
 
-1 Le conseil administratif ou le maire qui refuse le droit de cité communique sa décision à l’intéressé. 2 Le candidat peut demander un nouvel examen de sa requête, au plus tôt un an après la décision, s’il démontre que les circonstances se sont notablement modifiées, conformément aux dispositions de l’article 48 de la loi.
+Le conseil administratif ou le maire qui refuse le droit de cité communique sa décision à l’intéressé.
 
 #### Art. 47 Réintégration <a id="art-47"></a>
 
@@ -315,11 +307,9 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire à la direction cantonale de l’état civil et prend effet à cette date.
 
-## Titre V Définitions et contentieux(5)
+## Titre V Définitions(8)
 
-### Chapitre I Définitions
-
-#### Art. 53 Termes <a id="art-53"></a>
+### Art. 53 Termes <a id="art-53"></a>
 
 1 Les termes « Confédéré », « étranger », « conjoint », « partenaire enregistré » « Genevois », « citoyen suisse », « citoyen genevois », « mineur », « candidat », désignent les personnes des deux sexes.(7) Majorité et minorité 2 Dans la présente loi, la majorité et la minorité sont déterminées par l’article 14 du code civil. Etranger 3 Dans la présente loi, le terme étranger désigne :
 
@@ -327,33 +317,31 @@ La décision de libération du droit de cité communal est communiquée par le c
 - b) la personne sans nationalité;
 - c) la personne dont la nationalité est inconnue.
 
-#### Art. 53A(5) Contentieux <a id="art-53a"></a>
+### Art. 53A(8) <a id="art-53a"></a>
 
-1 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985. 2 Les décisions fondées sur l’article 6, alinéas 3 et 4, l’article 7 et les articles 15 à 21 de la présente loi ne sont pas sujettes à recours.
+### Titre VI(5) Dispositions finales et transitoires
 
-#### Titre VI(5) Dispositions finales et transitoires
-
-##### Art. 54 Règlement d’application <a id="art-54"></a>
+#### Art. 54 Règlement d’application <a id="art-54"></a>
 
 1 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi. 2 Le Conseil d’Etat désigne le département compétent en matière d’acquisition et de perte de la nationalité genevoise.
 
-##### Art. 55 Clause abrogatoire <a id="art-55"></a>
+#### Art. 55 Clause abrogatoire <a id="art-55"></a>
 
 La loi sur la nationalité genevoise, du 16 décembre 1955, est abrogée.
 
-##### Art. 56 Entrée en vigueur <a id="art-56"></a>
+#### Art. 56 Entrée en vigueur <a id="art-56"></a>
 
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-##### Art. 57 Dispositions transitoires <a id="art-57"></a>
+#### Art. 57 Dispositions transitoires <a id="art-57"></a>
 
 1 La présente loi s’applique à toutes les demandes pendantes lors de son entrée en vigueur. 2 Elle n’est néanmoins pas applicable aux demandes de naturalisation dont le Grand Conseil est déjà saisi lors de son entrée en vigueur, lesquelles restent régies par l’ancien droit.
 
-#### RSG Intitulé Date d'adoption Entrée en vigueur
+### RSG Intitulé Date d'adoption Entrée en vigueur
 
 13.03.1992 21.07.1992
 
-#### Lsur la nationalité genevoise
+### Lsur la nationalité genevoise
 
 Modifications :
 
@@ -364,11 +352,23 @@ Modifications :
 
 a. : 16/4
 
-14.05.1998 11.07.1998 4. n. : (d. : 16/2-4 16/3-5) 16/2; n.t. : 16/1, 16/3
+| 4. n. : (d. : 16/2-4 >> 16/3-5) 16/2; | 14.05.1998 | 11.07.1998 |
+|---|---|---|
 
-11.06.1999 01.01.2000 5. n. : 53A, chap. II du titre V titre VI; n.t. : titre V
+n.t. : 16/1, 16/3
 
-31.08.2000 28.10.2000 6. n. : (d. : 8 9) 8; n.t. : 5-7, 11/2, 22; a. : 9
+| 5. n. : 53A, chap. II du titre V >> titre VI; | 11.06.1999 | 01.01.2000 |
+|---|---|---|
+
+n.t. : titre V
+
+| 6. n. : (d. : 8 >> 9) 8; | 31.08.2000 | 28.10.2000 |
+|---|---|---|
+
+n.t. : 5-7, 11/2, 22; a. : 9
 
 | 7. n.t. : 5/1, 5/3, 6 (note), 6/1, 9 phr. 1, 24 phr. 1, 40/b, 41 (note), 41/1, 51/1, 53/1 | 24.01.2008 | 01.07.2008 |
 |---|---|---|
+| 8. n.t. : 15, 18/1, 19, titre V; | 18.09.2008 | 01.01.2009 |
+
+a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
