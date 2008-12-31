@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [141.11](141.11%20LOI%20sur%20le%20droit%20de%20cit%C3%A9%20vaudois%20%28LDCV%29.md) | LOI sur le droit de cité vaudois | LDCV | 2005-05-01 | 2008-01-01 |
+| [141.11](141.11%20LOI%20sur%20le%20droit%20de%20cit%C3%A9%20vaudois%20%28LDCV%29.md) | LOI sur le droit de cité vaudois | LDCV | 2005-05-01 | 2009-01-01 |

@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [179.11](179.11%20LOI%20sur%20la%20profession%20d%27agent%20d%27affaires%20brevet%C3%A9%20%28LPAg%29.md) | LOI sur la profession d'agent d'affaires breveté | LPAg | 2002-06-01 | 2007-01-01 |
+| [179.11](179.11%20LOI%20sur%20la%20profession%20d%27agent%20d%27affaires%20brevet%C3%A9%20%28LPAg%29.md) | LOI sur la profession d'agent d'affaires breveté | LPAg | 2002-06-01 | 2009-01-01 |
 | [179.11.1](179.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20profession%20d%27agent%20d%27affaires%20brevet%C3%A9%20%28RLPAg%29.md) | RÈGLEMENT d'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté | RLPAg | 1982-07-05 | 1982-07-05 |
 | [179.11.2](179.11.2%20R%C3%88GLEMENT%20concernant%20la%20garantie%20des%20agents%20d%27affaires%20brevet%C3%A9s%20%28RGAg%29.md) | RÈGLEMENT concernant la garantie des agents d'affaires brevetés | RGAg | 2003-06-24 | 2003-06-24 |
 | [179.11.3](179.11.3%20TARIF%20des%20honoraires%20d%27agent%20d%27affaires%20brevet%C3%A9%20dus%20%C3%A0%20titre%20de%20d%C3%A9pens%20%28TAg%29.md) | TARIF des honoraires d'agent d'affaires breveté dus à titre de dépens | TAg | 2000-10-01 | 2007-10-01 |

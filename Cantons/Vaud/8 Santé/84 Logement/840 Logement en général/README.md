@@ -8,10 +8,10 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [840.11](840.11%20LOI%20sur%20le%20logement%20%28LL%29.md) | LOI sur le logement | LL | 2001-01-01 | 2006-10-01 |
-| [840.11.1](840.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20le%20logement%20%28RLL%29.md) | RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975 | RLL | 2003-10-22 | 2007-03-01 |
+| [840.11](840.11%20LOI%20sur%20le%20logement%20%28LL%29.md) | LOI sur le logement | LL | 2001-01-01 | 2009-01-01 |
+| [840.11.1](840.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20le%20logement%20%28RLL%29.md) | RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975 | RLL | 2003-10-22 | 2009-01-01 |
 | [840.11.2](840.11.2%20R%C3%88GLEMENT%20sur%20les%20conditions%20d%27occupation%20des%20logements%20construits%20ou%20r%C3%A9nov%C3%A9s%20avec%20l%27appui%E2%80%A6%20%28RCOL%29.md) | RÈGLEMENT sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics | RCOL | 1991-07-24 | 2007-03-01 |
-| [840.11.2.5](840.11.2.5%20R%C3%88GLEMENT%20sur%20les%20conditions%20d%27occupation%20des%20logements%20%C3%A0%20loyers%20mod%C3%A9r%C3%A9s%20%28RCOLLM%29.md) | RÈGLEMENT sur les conditions d'occupation des logements à loyers modérés | RCOLLM | 2007-03-01 | 2007-03-01 |
+| [840.11.2.5](840.11.2.5%20R%C3%88GLEMENT%20sur%20les%20conditions%20d%27occupation%20des%20logements%20%C3%A0%20loyers%20mod%C3%A9r%C3%A9s%20%28RCOLLM%29.md) | RÈGLEMENT sur les conditions d'occupation des logements à loyers modérés | RCOLLM | 2007-03-01 | 2009-01-01 |
 | [840.11.3](840.11.3%20R%C3%88GLEMENT%20sur%20l%27aide%20individuelle%20au%20logement%20%28RAIL%29.md) | RÈGLEMENT sur l'aide individuelle au logement | RAIL | 1997-01-01 | 2008-01-01 |
 | [840.11.3.1](840.11.3.1%20ARR%C3%8AT%C3%89%20fixant%20le%20mod%C3%A8le%20cantonal%20pour%20l%27octroi%20de%20l%27aide%20individuelle%20au%20logement%20%28AMCAIL%29.md) | ARRÊTÉ fixant le modèle cantonal pour l'octroi de l'aide individuelle au logement | AMCAIL | 2008-01-01 | 2008-01-01 |
 | [840.11.4](840.11.4%20R%C3%88GLEMENT%20compl%C3%A9tant%20les%20dispositions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20l%27encouragement%20de%20la%20construction%E2%80%A6%20%28RCLF%29.md) | RÈGLEMENT complétant les dispositions fédérales relatives à l'encouragement de la construction de logements mis en location | RCLF | 1996-05-22 | 1996-05-22 |

@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.125](916.125%20LOI%20sur%20la%20viticulture%20%28LV%29.md) | LOI sur la viticulture | LV | 2004-06-01 | 2004-06-01 |
+| [916.125](916.125%20LOI%20sur%20la%20viticulture%20%28LV%29.md) | LOI sur la viticulture | LV | 2004-06-01 | 2009-01-01 |
 | [916.125.1](916.125.1%20R%C3%88GLEMENT%20sur%20la%20limitation%20de%20la%20production%20et%20le%20contr%C3%B4le%20officiel%20de%20la%20vendange%20%28RLPV%29.md) | RÈGLEMENT sur la limitation de la production et le contrôle officiel de la vendange | RLPV | 2001-06-18 | 2007-05-01 |
 | [916.125.2](916.125.2%20R%C3%88GLEMENT%20sur%20les%20vins%20vaudois%20%28RVV%29.md) | RÈGLEMENT sur les vins vaudois | RVV | 2000-06-16 | 2000-06-16 |
 | [916.125.2.1](916.125.2.1%20R%C3%88GLEMENT%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20Service%20de%20la%20viticulture%20et%20la%20Commission%E2%80%A6%20%28RE-OCV%29.md) | RÈGLEMENT fixant les émoluments perçus par le Service de la viticulture et la Commission de dégustation des vins d'appellation d'origine contrôlée | RE-OCV | 1996-03-06 | 1996-03-06 |

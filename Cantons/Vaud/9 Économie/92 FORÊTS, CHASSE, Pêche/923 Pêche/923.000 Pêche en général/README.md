@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [923.01](923.01%20LOI%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | LOI sur la pêche | LPêche | 1994-01-01 | 2007-01-01 |
+| [923.01](923.01%20LOI%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | LOI sur la pêche | LPêche | 1994-01-01 | 2009-01-01 |
 | [923.01.1](923.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20p%C3%AAche%20%28RLP%C3%AAche%29.md) | RÈGLEMENT d'application de la loi du 29 novembre 1978 sur la pêche | RLPêche | 2004-03-01 | 2008-01-01 |
