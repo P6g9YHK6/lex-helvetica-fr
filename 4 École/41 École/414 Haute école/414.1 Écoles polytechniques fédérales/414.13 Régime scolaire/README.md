@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [414.134.2](414.134.2%20Ordonnance%20de%20la%20direction%20de%20l%27EPFL%20sur%20la%20formation%20continue%20et%20la%20formation%20approfondie%20%C3%A0%20l%27%C3%89cole%E2%80%A6%20%282005%29.md) | Ordonnance de la direction de l'EPFL du 27 juin 2005 sur la formation continue et la formation approfondie à l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation continue à l'EPFL) |  | 2005-09-01 | 2005-09-01 ([RO 2005 4229](https://fedlex.data.admin.ch/eli/oc/2005/553)) |
 | [414.135.1](414.135.1%20Ordonnance%20g%C3%A9n%C3%A9rale%20concernant%20le%20contr%C3%B4le%20des%20acquis%20%C3%A0%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Zurich%E2%80%A6%20%282002%29.md) | Ordonnance générale du 10 septembre 2002 concernant le contrôle des acquis à l'Ecole polytechnique fédérale de Zurich (Ordonnance sur le contrôle des acquis à l'EPFZ) |  | 2002-10-01 | 2002-10-01 ([RO 2003 3069](https://fedlex.data.admin.ch/eli/oc/2003/421)) |
 | [414.138.1](414.138.1%20R%C3%A8glement%20disciplinaire%20de%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Zurich%20%28R%C3%A8glement%20disciplinaire%E2%80%A6%20%282004%29.md) | Règlement disciplinaire du 2 novembre 2004 de l'Ecole polytechnique fédérale de Zurich (Règlement disciplinaire de l'EPF de Zurich) |  | 2005-01-01 | 2005-01-01 ([RO 2004 5287](https://fedlex.data.admin.ch/eli/oc/2004/813)) |
+| [414.138.2](414.138.2%20R%C3%A8glement%20disciplinaire%20concernant%20les%20%C3%A9tudiants%20de%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Lausanne%20%282008%29.md) | Règlement disciplinaire du 15 décembre 2008 concernant les étudiants de l'Ecole polytechnique fédérale de Lausanne |  | 2009-01-01 | 2009-01-01 ([RO 2009 825](https://fedlex.data.admin.ch/eli/oc/2009/136)) |
