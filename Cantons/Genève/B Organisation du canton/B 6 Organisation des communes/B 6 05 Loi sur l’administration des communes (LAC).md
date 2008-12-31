@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2008-07-01"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -234,7 +234,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - h) la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
 - i) les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
 - j) l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
-- k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant : 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines; 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement; 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci; (21) 4° les changements d’assiettes de voies publiques communales; à condition que les opérations visées sous chiffres 1°, 2°, 3° et 4° résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
+- k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant : 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci, (21) 4° les changements d’assiettes de voies publiques communales, à condition que les opérations visées sous chiffres 1°, 2°, 3° et 4° résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
 - l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 - m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics, à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus;(9)
 - n) l’expropriation pour cause d’utilité publique communale;
@@ -264,7 +264,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - e) le projet de plan de site élaboré par la commune en vertu de l’article 39A, alinéas 2 et 3, de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 - f) les projets de plans directeurs des chemins pour piétons et de randonnée pédestre en vertu des articles 8, alinéa 2, et 9, alinéa 1, de la loi d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 1998.(13)
 
-2 Le conseil municipal statue, sous forme de résolution, sur les plans directeurs localisés. (25) 3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
+2 Le conseil municipal statue, sous forme de résolution, sur le projet de concept de l’aménagement cantonal, le projet de schéma directeur cantonal ainsi que sur les plans directeurs localisés.(30) 3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
 
 - a) les nominations et mutations d’officiers, de sapeurs-pompiers volontaires;
 - b) la nomination des inspecteurs de bétail.(25)
@@ -583,7 +583,7 @@ La création de fondations d’intérêt public communal ne peut être autorisé
 
 #### Art. 75 Approbation des comptes <a id="art-75"></a>
 
-1 Le compte de fonctionnement, le compte d’investissements, le financement des investissement, le compte de variation de la fortune, le bilan et le compte rendu financier doivent être approuvés par le conseil municipal le 15 mai au plus tard.(9) 2 Ce délai est fixé au 30 septembre pour la Ville de Genève.
+1 Le compte de fonctionnement, le compte d’investissements, le financement des investissements, le compte de variation de la fortune, le bilan et le compte rendu financier doivent être approuvés par le conseil municipal le 15 mai au plus tard.(9) 2 Ce délai est fixé au 30 septembre pour la Ville de Genève.
 
 #### Art. 76(9) Inscription d’office <a id="art-76"></a>
 
@@ -655,9 +655,9 @@ Les recours contre les décisions administratives des autorités communales sont
 
 ### Art. 86A(15) Personnel communal <a id="art-86a"></a>
 
-1 Sous réserve de l’alinéa 4 du présent article, le recours au Tribunal administratif est ouvert contre les décisions d’une autorité communale en matière de mesures disciplinaires prises envers un membre du personnel communal, de certificat de travail, de résiliation des rapports de service, de mise à la retraite anticipée et d’application de l’article 5, alinéa 1, de la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes. 2 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997. 3 Le statut du personnel peut étendre la possibilité de recourir à d’autres cas que ceux visés à l’alinéa 1. 4 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges visés aux alinéas 1 et 3. Il peut déclarer définitives les décisions de cette instance, pour autant que cette dernière présente les caractéristiques d’un tribunal indépendant et impartial; à défaut, ses décisions sont susceptibles de recours au Tribunal administratif.
+1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(29) 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
-## Titre VII Dispositions transitoires et finales
+## Titre VII Dispositions finales et transitoires
 
 ### Art. 87 Clause abrogatoire <a id="art-87"></a>
 
@@ -684,8 +684,8 @@ Modifications :
 | 2. n.t. : 54/1 | 24.02.1989 | 22.04.1989 |
 | 3. n.t. : 30/1p, 30/1r | 07.06.1990 | 11.08.1990 |
 | 4. n.t. : 71 | 13.03.1992 | 21.07.1992 |
-| 5. n. : 30/1y, 36A-36G; n.t. : 29/2 | 01.04.1993 01.04.1993 | 22.05.1993 22.05.1993 |
-| 6. n. : (d. : 77/2 77/4) 77/2-3; n.t. : 73/1 |  |  |
+| 5. n. : 30/1y, 36A-36G; n.t. : 29/2 | 01.04.1993 | 22.05.1993 |
+| 6. n. : (d. : 77/2 >> 77/4) 77/2-3; n.t. : 73/1 | 01.04.1993 | 22.05.1993 |
 | 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2 | 29.04.1993 | 26.06.1993 |
 | 8. n.t. : dénomination du département (48/d, 49/1) | 28.04.1994 | 25.06.1994 |
 | 9. n.t. : 30/1a, 30/1e-f, 30/1k, 30/1m, 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3-4, 75/1, 76, 77/1-2, 77/4 | 14.05.1998 | 11.07.1998 |
@@ -696,18 +696,26 @@ Modifications :
 | 14. n.t. : 28/1-2 | 20.05.1999 | 10.07.1999 |
 | 15. n. : 86A; n.t. : 85-86 | 11.06.1999 | 01.01.2000 |
 | 16. n.t. : 30/1r, 48/w | 28.10.1999 | 01.01.2000 |
-| 17. n. : 65A; n.t. : 65 | 01.12.2000 22.03.2001 | 01.09.2001 19.05.2001 |
-| 18. n. : 30/2, (d. : 48/w 48/x) 48/w; |  |  |
-| n.t. : 48/v |  |  |
+| 17. n. : 65A; n.t. : 65 | 01.12.2000 | 01.09.2001 |
+| 18. n. : 30/2, (d. : 48/w >> 48/x) 48/w; | 22.03.2001 | 19.05.2001 |
+
+n.t. : 48/v
+
 | 19. n.t. : 47/1 | 23.03.2001 | 19.05.2001 |
+|---|---|---|
 | 20. n.t. : 10/2 | 05.04.2001 | 02.06.2003 |
 | 21. n.t. : 30/1k 3° | 06.04.2001 | 02.06.2001 |
-| 22. n. : 30/3, chap. VA, 37A | 28.06.2001 05.10.2001 | 15.11.2001 01.03.2002 |
-| 23. n. : 10/4, 25/5, (d. : 30/3 30/4) 30/3, 48/y; |  |  |
-| n.t. : 8/2, 18, 29/2; |  |  |
-| a. : 27 |  |  |
-| 24. n. : 10/5; n.t. : 25 (note), 25/5 | 26.04.2002 29.11.2002 | 01.03.2002 25.01.2003 |
-| 25. n. : (d. : 30A/2 30A/3) 30A/2 |  |  |
+| 22. n. : 30/3, chap. VA, 37A | 28.06.2001 | 15.11.2001 |
+| 23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 48/y; | 05.10.2001 | 01.03.2002 |
+
+n.t. : 8/2, 18, 29/2; a. : 27
+
+| 24. n. : 10/5; n.t. : 25 (note), 25/5 | 26.04.2002 | 01.03.2002 |
+|---|---|---|
+| 25. n. : (d. : 30A/2 >> 30A/3) 30A/2 | 29.11.2002 | 25.01.2003 |
 | 26. a. : 30/4, chap. VA du titre II, 37A | 02.05.2003 | 20.09.2003 |
 | 27. n.t. : rectification selon 7C/1, B 2 05 (49) | 28.02.2006 | 28.02.2006 |
 | 28. n.t. : 23 | 24.01.2008 | 01.07.2008 |
+| 29. n. : (d. : 86A/2 >> 86A/1) 86A/2; | 18.09.2008 | 01.01.2009 |
+
+a. : 86A/1, 86A/3, 86A/4
