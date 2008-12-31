@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [K 2 05.20](K%202%2005.20%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%20divers%20repr%C3%A9sentants%20au%20sein%20de%20conseils%20et%20commissions%E2%80%A6%20%28RERCC%29.md) | Règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de la solidarité et de l'emploi et du département des affaires régionales, de l'économie et de la santé | RERCC | 1993-12-30 | 2006-05-30 |
 | [K 2 10](K%202%2010%20Loi%20relative%20au%20financement%20de%20la%20collaboration%20entre%20les%20cantons%20de%20Vaud%20et%20de%20Gen%C3%A8ve%20dans%E2%80%A6%20%28LFCSP%29.md) | Loi relative au financement de la collaboration entre les cantons de Vaud et de Genève dans le domaine de la santé publique et des hôpitaux | LFCSP | 1993-01-01 | 1993-01-01 |
 | [K 2 16](K%202%2016%20Loi%20exp%C3%A9rimentale%20concernant%20la%20cr%C3%A9ation%20d%27un%20centre%20romand%20de%20neurochirurgie%20%28LECRN%29.md) | Loi expérimentale concernant la création d'un centre romand de neurochirurgie | LECRN | 2007-10-01 | 2007-10-01 |
+| [K 2 20](K%202%2020%20Convention%20intercantonale%20relative%20%C3%A0%20la%20coordination%20et%20%C3%A0%20la%20concentration%20de%20la%20m%C3%A9decine%E2%80%A6%20%28CIMHS%29.md) | Convention intercantonale relative à la coordination et à la concentration de la médecine hautement spécialisée | CIMHS | 2009-01-01 | 2009-01-01 |
