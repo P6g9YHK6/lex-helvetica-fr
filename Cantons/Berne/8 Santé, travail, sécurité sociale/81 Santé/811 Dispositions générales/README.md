@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
@@ -20,3 +20,4 @@
 | [811.05](811.05%20Ordonnance%20sur%20la%20Commission%20cantonale%20d%E2%80%99%C3%A9thique%20de%20la%20recherche%20%28OCCER%29.md) | Ordonnance sur la Commission cantonale d’éthique de la recherche | OCCER | 2003-08-01 | 2003-08-01 |
 | [811.06](811.06%20Ordonnance%20sur%20l%27euthanasie%20et%20le%20diagnostic%20de%20la%20mort.md) | Ordonnance sur l'euthanasie et le diagnostic de la mort |  | 1997-09-01 | 1997-09-01 |
 | [811.07](811.07%20Ordonnance%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20transplantation%E2%80%A6%20%28OiLTransplantation%29.md) | Ordonnance portant introduction de la loi fédérale sur la transplantation d'organes, de tissus et de cellules | OiLTransplantation | 2007-07-01 | 2007-07-01 |
+| [811.08](811.08%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28CIMHS%29.md) | Arrêté du Grand Conseil concernant l’adhésion à la Convention intercantonale relative à la médecine hautement spécialisée (CIMHS) |  | 2009-01-01 | 2009-01-01 |
