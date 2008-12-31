@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2007-01-27"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) à développer un tourisme de qualité correspondant à la demande, mettant en valeur les richesses naturelles et historiques, les événements culturels et sportifs ainsi que les traditions du canton de Genève;
 - b) à stimuler la promotion du tourisme pour Genève;
-- c) à soutenir l'économie par le développement du tourisme.
+- c) à soutenir l’économie par le développement du tourisme.
 
 #### Art. 2 Organismes en charge du tourisme <a id="art-2"></a>
 
@@ -43,7 +43,7 @@ Les organismes en charge du tourisme sont :
 
 #### Art. 3 Principes <a id="art-3"></a>
 
-1 La fondation est organisée conformément aux articles 80 à 89 du code civil suisse, du 10 décembre 1907. Elle est déclarée d'utilité publique. 2 Ses statuts sont soumis à l'approbation du Conseil d'Etat. 3 L'Etat, la Ville de Genève, les communes genevoises intéressées, les milieux du tourisme ainsi que les milieux économiques concernés sont représentés au sein des instances dirigeantes de la fondation. 4 La fondation soumet chaque année un rapport de gestion au Conseil d'Etat. 5 L'application de l'article 84 du code civil suisse demeure réservée.
+1 La fondation est organisée conformément aux articles 80 à 89 du code civil suisse, du 10 décembre 1907. Elle est déclarée d’utilité publique. 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 L’Etat, la Ville de Genève, les communes genevoises intéressées, les milieux du tourisme ainsi que les milieux économiques concernés sont représentés au sein des instances dirigeantes de la fondation. 4 La fondation soumet chaque année un rapport de gestion au Conseil d’Etat. 5 L’application de l’article 84 du code civil suisse demeure réservée.
 
 #### Art. 4 Tâches <a id="art-4"></a>
 
@@ -52,15 +52,15 @@ Les organismes en charge du tourisme sont :
 - a) recevoir et gérer le produit des taxes de séjour et de tourisme après déduction des frais de perception, ainsi que les subventions des collectivités publiques;
 - b) recevoir et gérer tous les dons, legs ou autres contributions volontaires;
 - c) conclure avec Genève Tourisme un contrat de prestations précisant les tâches et les objectifs à réaliser, ainsi que les droits et obligations de chacune des parties; lui attribuer, sur cette base, les fonds nécessaires à son activité après examen et approbation du concept touristique, de son budget et de ses résultats.(5)
-- d) décider, après consultation de Genève Tourisme, de l'octroi d'une aide financière à des projets privés ou publics en faveur du développement du tourisme. (5)
+- d) décider, après consultation de Genève Tourisme, de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme. (5)
 
-2 Les décisions de la fondation prises en application de l'alinéa 1, lettres c et d sont définitives. (3)
+2 Les décisions de la fondation prises en application de l’alinéa 1, lettres c et d sont définitives. (3)
 
 #### Art. 5 Ressources <a id="art-5"></a>
 
 1 Les ressources gérées par la fondation sont constituées par :
 
-- a) les subventions de l'Etat, de la Ville de Genève et des autres communes concernées;
+- a) les subventions de l’Etat, de la Ville de Genève et des autres communes concernées;
 - b) le produit de la taxe de séjour;
 - c) le produit des taxes de tourisme;
 - d) les dons, legs, contributions volontaires et autres ressources propres.
@@ -71,19 +71,19 @@ Les organismes en charge du tourisme sont :
 
 #### Art. 6(5) Principes <a id="art-6"></a>
 
-1 Genève Tourisme est une association au sens des articles 60 à 79 du code civil suisse. Elle est déclarée d'utilité publique. 2 Ses statuts sont soumis à l'approbation du Conseil d'Etat. 3 Genève Tourisme soumet chaque année à l'approbation de la fondation son budget, ses comptes et son rapport d'activité, sous la forme prévue par le contrat de prestations conclu avec cette dernière. Genève Tourisme est soumis au contrôle de l'Inspection cantonale des finances (ICF). 4 Indépendamment des revenus que Genève Tourisme se constitue par sa propre activité, elle reçoit de la fondation les fonds nécessaires à l'exécution de ses tâches, conformément au contrat de prestations visé à l'article 4, alinéa 1, lettre c. 5 Genève Tourisme veille à une utilisation rationnelle et efficace des ressources mises à sa disposition.
+1 Genève Tourisme est une association au sens des articles 60 à 79 du code civil suisse. Elle est déclarée d’utilité publique. 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 Genève Tourisme soumet chaque année à l'approbation de la fondation son budget, ses comptes et son rapport d'activité, sous la forme prévue par le contrat de prestations conclu avec cette dernière. Genève Tourisme est soumis au contrôle de l’Inspection cantonale des finances (ICF). 4 Indépendamment des revenus que Genève Tourisme se constitue par sa propre activité, elle reçoit de la fondation les fonds nécessaires à l’exécution de ses tâches, conformément au contrat de prestations visé à l’article 4, alinéa 1, lettre c. 5 Genève Tourisme veille à une utilisation rationnelle et efficace des ressources mises à sa disposition.
 
 #### Art. 7(5) Tâches <a id="art-7"></a>
 
 1 Genève Tourisme est chargée de promouvoir et développer le tourisme pour Genève. 2 A cet effet, elle a notamment pour tâche :
 
-- a) de proposer à la fondation le concept touristique de Genève, de l'appliquer et de l'actualiser si nécessaire;
-- b) d'assurer l'accueil, l'information et l'assistance touristiques;
-- c) d'assurer l'organisation d'animations d'intérêt touristique;
-- d) d'encourager et coordonner toutes les actions de développement et de promotion du tourisme, qu'elles émanent d'entités publiques ou privées;
+- a) de proposer à la fondation le concept touristique de Genève, de l’appliquer et de l’actualiser si nécessaire;
+- b) d’assurer l’accueil, l’information et l’assistance touristiques;
+- c) d’assurer l’organisation d’animations d’intérêt touristique;
+- d) d’encourager et coordonner toutes les actions de développement et de promotion du tourisme, qu’elles émanent d’entités publiques ou privées;
 - e) de mettre en œuvre une politique active de promotion touristique de Genève, en Suisse et à l'étranger;
-- f) de veiller au développement coordonné des activités et de la promotion touristique à l'échelle régionale, nationale et internationale;
-- g) de donner son préavis à la fondation sur l'octroi d'une aide financière à des projets privés ou publics en faveur du développement du tourisme.
+- f) de veiller au développement coordonné des activités et de la promotion touristique à l’échelle régionale, nationale et internationale;
+- g) de donner son préavis à la fondation sur l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme.
 
 3 Genève Tourisme tient compte, dans l'accomplissement de ses tâches, des exigences liées au développement durable. (5)
 
@@ -95,16 +95,16 @@ Il est perçu une taxe de séjour, dont le produit est affecté au financement d
 
 ### Art. 9 Assujettissement <a id="art-9"></a>
 
-Sont assujettis à la taxe de séjour tous les hôtes de passage ou en séjour, qui n'ont pas leur domicile fiscal dans le canton et qui bénéficient, sur une base volontaire, d'une prestation d'hébergement à titre onéreux.
+Sont assujettis à la taxe de séjour tous les hôtes de passage ou en séjour, qui n’ont pas leur domicile fiscal dans le canton et qui bénéficient, sur une base volontaire, d’une prestation d’hébergement à titre onéreux.
 
 ### Art. 10 Exonération <a id="art-10"></a>
 
 Sont exonérés de cette taxe :
 
-- a) les personnes qui ont leur domicile fiscal dans le canton au sens de l'article 2 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt);(4)
-- b) les personnes incorporées dans l'armée et la protection civile, lorsqu'elles sont en service commandé;
-- c) les patients et pensionnaires d'hôpitaux, de cliniques, de homes et d'établissements pour personnes âgées ou handicapées;
-- d) les personnes qui séjournent de manière durable dans le canton pour y fréquenter un établissement public d'instruction, un institut ou un pensionnat, ou encore pour y faire un apprentissage.
+- a) les personnes qui ont leur domicile fiscal dans le canton au sens de l’article 2 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt);(4)
+- b) les personnes incorporées dans l’armée et la protection civile, lorsqu’elles sont en service commandé;
+- c) les patients et pensionnaires d’hôpitaux, de cliniques, de homes et d’établissements pour personnes âgées ou handicapées;
+- d) les personnes qui séjournent de manière durable dans le canton pour y fréquenter un établissement public d’instruction, un institut ou un pensionnat, ou encore pour y faire un apprentissage.
 
 ### Art. 11 Mode de perception <a id="art-11"></a>
 
@@ -116,19 +116,19 @@ La taxe de séjour est perçue par personne et par nuitée ou par forfait.
 
 ### Art. 13 Taxes forfaitaires <a id="art-13"></a>
 
-Assujettissement Sont assujettis au paiement d'une taxe annuelle forfaitaire les propriétaires et les locataires à long terme de résidences secondaires, de logements de vacances ou de places de camping, ainsi que les membres de leur famille, indépendamment de la durée totale de leur séjour.
+Assujettissement Sont assujettis au paiement d’une taxe annuelle forfaitaire les propriétaires et les locataires à long terme de résidences secondaires, de logements de vacances ou de places de camping, ainsi que les membres de leur famille, indépendamment de la durée totale de leur séjour.
 
 ### Art. 14(5) Montant <a id="art-14"></a>
 
-Toute personne assujettie au paiement d'une taxe de séjour forfaitaire s'acquitte d'un montant compris entre 60 F et 200 F. Le Conseil d'Etat fixe les modalités.
+Toute personne assujettie au paiement d’une taxe de séjour forfaitaire s’acquitte d’un montant compris entre 60 F et 200 F. Le Conseil d'Etat fixe les modalités.
 
 ### Art. 15 Débiteurs de la taxe <a id="art-15"></a>
 
-1 Est débiteur de la taxe celui qui exploite un établissement hôtelier ou para-hôtelier, une place de camping, une auberge de jeunesse ou toute autre forme d'établissement d'hébergement, ou qui tire profit d'une chose louée. 2 Le débiteur de la taxe de séjour est responsable de son encaissement auprès des hôtes ou des locataires et de son versement à l'autorité de perception. 3 Est en outre débiteur de la taxe, pour lui-même ainsi que pour les membres de sa famille, le propriétaire visé à l'article 13. Il est également responsable du versement de la taxe forfaitaire annuelle à l'autorité de perception.
+1 Est débiteur de la taxe celui qui exploite un établissement hôtelier ou para-hôtelier, une place de camping, une auberge de jeunesse ou toute autre forme d’établissement d’hébergement, ou qui tire profit d’une chose louée. 2 Le débiteur de la taxe de séjour est responsable de son encaissement auprès des hôtes ou des locataires et de son versement à l’autorité de perception. 3 Est en outre débiteur de la taxe, pour lui-même ainsi que pour les membres de sa famille, le propriétaire visé à l’article 13. Il est également responsable du versement de la taxe forfaitaire annuelle à l’autorité de perception.
 
 ### Art. 16 Perception <a id="art-16"></a>
 
-1 Le débiteur de la taxe au sens de l'article 15, alinéa 1, doit verser une fois par trimestre à l'autorité de perception les montants correspondant au nombre de nuitées enregistrées avec un relevé de celles-ci et des taxes perçues. 2 Il établit la liste récapitulative des nuitées enregistrées et des taxes perçues durant l'année civile et la remet à l'autorité de perception jusqu'au 31 janvier de l'année suivante au plus tard. 3 L'autorité de perception contrôle la liste récapitulative. Elle rend une décision de taxation motivée lorsqu'elle s'écarte des indications fournies par le débiteur de la taxe. 4 Le débiteur de la taxe forfaitaire au sens de l'article 15, alinéa 3, remplit chaque année une formule de déclaration. Sur la base de cette formule, l'autorité de perception établit et notifie un bordereau de taxation.
+1 Le débiteur de la taxe au sens de l’article 15, alinéa 1, doit verser une fois par trimestre à l’autorité de perception les montants correspondant au nombre de nuitées enregistrées avec un relevé de celles-ci et des taxes perçues. 2 Il établit la liste récapitulative des nuitées enregistrées et des taxes perçues durant l’année civile et la remet à l’autorité de perception jusqu’au 31 janvier de l’année suivante au plus tard. 3 L’autorité de perception contrôle la liste récapitulative. Elle rend une décision de taxation motivée lorsqu’elle s’écarte des indications fournies par le débiteur de la taxe. 4 Le débiteur de la taxe forfaitaire au sens de l’article 15, alinéa 3, remplit chaque année une formule de déclaration. Sur la base de cette formule, l’autorité de perception établit et notifie un bordereau de taxation.
 
 ## Titre III Taxes de tourisme
 
@@ -144,7 +144,7 @@ Toute personne assujettie au paiement d'une taxe de séjour forfaitaire s'acquit
 
 #### Art. 18(5) Affectation <a id="art-18"></a>
 
-Le produit des taxes de tourisme est affecté au développement et à la promotion du tourisme, qui comprend notamment le renforcement de la promotion de Genève à l'étranger ainsi que le renforcement de la collaboration avec d'autres organismes chargés de tâches similaires, au sens de l'article 7, alinéa 2, lettre f.
+Le produit des taxes de tourisme est affecté au développement et à la promotion du tourisme, qui comprend notamment le renforcement de la promotion de Genève à l'étranger ainsi que le renforcement de la collaboration avec d’autres organismes chargés de tâches similaires, au sens de l'article 7, alinéa 2, lettre f.
 
 #### Art. 19(5) Assujettissement <a id="art-19"></a>
 
@@ -162,22 +162,23 @@ Sont assujettis au paiement des taxes de tourisme les bénéficiaires économiqu
 
 #### Art. 25(5) Principes <a id="art-25"></a>
 
-1 Il est perçu une taxe de promotion du tourisme auprès des entreprises qui exercent une activité économique ou commerciale bénéficiant des retombées directes ou indirectes du tourisme. Par entreprise, on entend tant le siège ou établissement principal que la succursale ou tout autre établissement secondaire. 2 L'assujettissement à la taxe ainsi que le montant de la taxe de base applicable à chaque activité économique sont déterminés par le règlement d'application en fonction des critères suivants :
+1 Il est perçu une taxe de promotion du tourisme auprès des entreprises qui exercent une activité économique ou commerciale bénéficiant des retombées directes ou indirectes du tourisme. Par entreprise, on entend tant le siège ou établissement principal que la succursale ou tout autre établissement secondaire. 2 L’assujettissement à la taxe ainsi que le montant de la taxe de base applicable à chaque activité économique sont déterminés par le règlement d’application en fonction des critères suivants :
 
-- a) importance des retombées du tourisme et rentabilité des affaires pour l'activité économique considérée;
-- b) importance touristique du secteur géographique où s'exerce l'activité en question.
+- a) importance des retombées du tourisme et rentabilité des affaires pour l’activité économique considérée;
+- b) importance touristique du secteur géographique où s’exerce l’activité en question.
 
-3 La taxe de base ne peut être inférieure à 100 F et supérieure à 5000 F. 4 La taxe de base est pondérée en fonction de l'importance de l'établissement concerné, sur la base du nombre d'employés de celui-ci (coefficient de pondération). 5 Les coefficients de pondération sont fixés par le Conseil d'Etat. Le coefficient maximum ne peut toutefois excéder 6 fois la taxe de base.
+3 La taxe de base ne peut être inférieure à 100 F et supérieure à 5000 F. 4 La taxe de base est pondérée en fonction de l'importance de l'établissement concerné, sur la base du nombre d'employés de celui-ci (coefficient de pondération). 5 Les coefficients de pondération sont fixés par le Conseil d’Etat. Le coefficient maximum ne peut toutefois excéder 6 fois la taxe de base.
 
 #### Art. 25A(5) Etablissements d'hébergement <a id="art-25a"></a>
 
 1 La taxe de promotion du tourisme due par les établissements d'hébergement appartenant aux catégories K, L et M définies à l'article 51 de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, est déterminée en fonction de la catégorie de l'établissement concerné. 2 Le Conseil d'Etat fixe le montant de la taxe de base dans les limites suivantes :
 
-- a) 1 étoile entre 20 et 40 F
-- b) 2 étoiles entre 40 et 60 F
-- c) 3 étoiles entre 60 et 80 F
-- d) 4 étoiles entre 80 et 130 F
-- e) 5 étoiles entre 130 et 180 F
+| a) | 1 étoile | entre 20 et 40 F |
+|---|---|---|
+| b) | 2 étoiles | entre 40 et 60 F |
+| c) | 3 étoiles | entre 60 et 80 F |
+| d) | 4 étoiles | entre 80 et 130 F |
+| e) | 5 étoiles | entre 130 et 180 F |
 
 3 Le Conseil d'Etat détermine les modalités de classification des établissements d'hébergement. 4 La taxe annuelle est calculée en multipliant la taxe de base par le nombre de lits de l'établissement concerné.
 
@@ -191,25 +192,25 @@ L'autorité de perception établit et notifie les bordereaux de taxation sur la 
 
 #### Art. 27 Réclamation <a id="art-27"></a>
 
-1 Les décisions de taxation rendues conformément à l'article 26 peuvent faire l'objet d'une réclamation motivée auprès de l'autorité de perception. Exonération 2 Sur réclamation motivée du débiteur de la taxe, l'autorité de perception peut en outre l'exonérer s'il n'est manifestement pas en relation avec le tourisme. 3 La décision d'exonération peut être reconsidérée en tout temps.
+1 Les décisions de taxation rendues conformément à l’article 26 peuvent faire l’objet d’une réclamation motivée auprès de l’autorité de perception. Exonération 2 Sur réclamation motivée du débiteur de la taxe, l’autorité de perception peut en outre l’exonérer s’il n’est manifestement pas en relation avec le tourisme. 3 La décision d’exonération peut être reconsidérée en tout temps.
 
 ## Titre IV Dispositions communes
 
-### Art. 28 Rôles des débiteurs de taxes - Renseignements <a id="art-28"></a>
+### Art. 28 Rôles des débiteurs de taxes – Renseignements <a id="art-28"></a>
 
-1 Les rôles des débiteurs de taxes sont établis et mis à jour par les autorités de perception. 2 Les autorités communales de taxation en matière de taxe professionnelle sont tenues de fournir gratuitement à l'autorité de perception tous les renseignements nécessaires à la création et à la tenue des rôles des débiteurs de taxes, au sens des articles 15, alinéa 1, et 25.
+1 Les rôles des débiteurs de taxes sont établis et mis à jour par les autorités de perception. 2 Les autorités communales de taxation en matière de taxe professionnelle sont tenues de fournir gratuitement à l’autorité de perception tous les renseignements nécessaires à la création et à la tenue des rôles des débiteurs de taxes, au sens des articles 15, alinéa 1, et 25.
 
-### Art. 29 Taxation d'office <a id="art-29"></a>
+### Art. 29 Taxation d’office <a id="art-29"></a>
 
-1 Lorsque le débiteur de la taxe ne fournit pas en temps voulu les indications nécessaires pour la taxation, ou donne des indications fausses ou incomplètes, l'autorité de perception procède, après une sommation infructueuse, à une taxation d'office. 2 Un émolument de 100 F à 1000 F est perçu.
+1 Lorsque le débiteur de la taxe ne fournit pas en temps voulu les indications nécessaires pour la taxation, ou donne des indications fausses ou incomplètes, l’autorité de perception procède, après une sommation infructueuse, à une taxation d’office. 2 Un émolument de 100 F à 1000 F est perçu.
 
 ### Art. 30 Contrôle <a id="art-30"></a>
 
-1 Les autorités de perception peuvent procéder, en tout temps, à des contrôles auprès des débiteurs de la taxe. 2 L'autorité de perception de la taxe de séjour peut consulter le livre de police, tenu en application de l'article 57 de la loi sur la restauration, le débit de boissons et l'hébergement.
+1 Les autorités de perception peuvent procéder, en tout temps, à des contrôles auprès des débiteurs de la taxe. 2 L’autorité de perception de la taxe de séjour peut consulter le livre de police, tenu en application de l’article 57 de la loi sur la restauration, le débit de boissons et l’hébergement.
 
 ### Art. 31 Prescription <a id="art-31"></a>
 
-Taxation 1 Les débiteurs des taxes de séjour et de tourisme qui n'ont pas versé les montants dus pour une année déterminée peuvent encore être taxés dans un délai de 5 ans, non compris l'année courante. Créances échues 2 Les taxes de séjour et de tourisme, dont le montant est échu, se prescrivent par un délai de 5 ans courant dès l'année civile suivant celle pour laquelle elles sont dues ou, le cas échéant, dès le jour où la décision de taxation a été adressée au débiteur de la taxe. Les articles 129 à 142 du code des obligations, du 30 mars 1911, sont applicables par analogie.
+Taxation 1 Les débiteurs des taxes de séjour et de tourisme qui n’ont pas versé les montants dus pour une année déterminée peuvent encore être taxés dans un délai de 5 ans, non compris l’année courante. Créances échues 2 Les taxes de séjour et de tourisme, dont le montant est échu, se prescrivent par un délai de 5 ans courant dès l’année civile suivant celle pour laquelle elles sont dues ou, le cas échéant, dès le jour où la décision de taxation a été adressée au débiteur de la taxe. Les articles 129 à 142 du code des obligations, du 30 mars 1911, sont applicables par analogie.
 
 ### Art. 31A(5) Sommation de payer <a id="art-31a"></a>
 
@@ -217,7 +218,7 @@ Taxation 1 Les débiteurs des taxes de séjour et de tourisme qui n'ont pas vers
 
 ### Art. 32(5) Intérêt <a id="art-32"></a>
 
-1 Le montant des taxes porte intérêt au taux légal, conformément à la loi sur le taux d'intérêt légal applicable aux créances et aux dettes fiscales, du 17 décembre 2004, dès le 1er janvier de l'année qui suit celle pour laquelle la taxe est due. 2 Le montant des émoluments, frais et amendes porte intérêt au taux légal dès l'expiration du délai de 30 jours à compter de la notification de la décision. 3 Les montants des taxes arriérées au sens de l'article 31, alinéa 1, portent également intérêt au taux légal dès le 1 er janvier de l'année qui suit celle pour laquelle la taxe est due. 4 L'intérêt se calcule sur tous les montants impayés pour quelque raison que ce soit dans la mesure où ils sont finalement dus.
+1 Le montant des taxes porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, dès le 1er janvier de l’année qui suit celle pour laquelle la taxe est due. (7) 2 Le montant des émoluments, frais et amendes porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, dès l’expiration du délai de 30 jours à compter de la notification de la décision.(7) 3 Les montants des taxes arriérées au sens de l’article 31, alinéa 1, portent également intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, dès le 1er janvier de l’année qui suit celle pour laquelle la taxe est due. (7) 4 L'intérêt se calcule sur tous les montants impayés pour quelque raison que ce soit dans la mesure où ils sont finalement dus.
 
 ### Art. 33 Versement à la fondation <a id="art-33"></a>
 
@@ -229,7 +230,7 @@ Le Conseil d'Etat peut indexer les montants mentionnés dans la présente loi et
 
 ### Art. 34 Amende administrative <a id="art-34"></a>
 
-Principes 1 Est passible d'une amende pouvant s'élever jusqu'à 60 000 F au maximum toute personne physique ou morale qui contrevient aux dispositions de la présente loi et de son règlement d'exécution. 2 L'autorité de perception est compétente pour prononcer l'amende. 3 Le paiement d'une amende ne dispense pas du versement des taxes éludées. 4 Les décisions définitives infligeant une amende administrative sont assimilées à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+Principes 1 Est passible d’une amende pouvant s’élever jusqu’à 60 000 F au maximum toute personne physique ou morale qui contrevient aux dispositions de la présente loi et de son règlement d’exécution. 2 L’autorité de perception est compétente pour prononcer l’amende. 3 Le paiement d’une amende ne dispense pas du versement des taxes éludées. 4 Les décisions définitives infligeant une amende administrative sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ### Art. 35(6) Prescription <a id="art-35"></a>
 
@@ -239,11 +240,11 @@ L'action pénale et la peine se prescrivent par 5 ans.
 
 Les décisions de l'autorité de perception prises en application de la présente loi peuvent faire l'objet d'un recours au Tribunal administratif.
 
-### Titre V(5) Dispositions finales
+### Titre V(5) Dispositions finales et transitoires
 
-#### Art. 37 Disposition d'exécution <a id="art-37"></a>
+#### Art. 37 Disposition d’exécution <a id="art-37"></a>
 
-1 Le Conseil d'Etat édicte les dispositions d'application de la loi. 2 Il désigne en particulier l'autorité compétente en matière de tourisme ainsi que les organes de perception.
+1 Le Conseil d’Etat édicte les dispositions d’application de la loi. 2 Il désigne en particulier l’autorité compétente en matière de tourisme ainsi que les organes de perception.
 
 #### Art. 38 Entrée en vigueur <a id="art-38"></a>
 
@@ -264,9 +265,8 @@ Modifications :
 | 4. n.t. : 10/a | 22.09.2000 | 01.01.2001 |
 | 5. n. : 8 phr. 2, 25A, 25B, 31A, 33A, 36; | 21.05.2006 | 01.01.2007 |
 
-n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6, 7, 12, 14, 17/1d, 18, 19, chap. IV du titre III, 25, 26, 32;
-
-a. : 17/1a, 17/1b, 17/1c, chap. II du titre III 20-21, chap. III du titre III 22, 23, 24, titre V ( d. : titre VI titre V)
+n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6, 7, 12, 14, 17/1d, 18, 19, chap. IV du titre III, 25, 26, 32; a. : 17/1a, 17/1b, 17/1c, chap. II du titre III 20-21, chap. III du titre III 22, 23, 24, titre V ( d. : titre VI >> titre V)
 
 | 6. n.t. : 35 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
+| 7. n.t. : 32/1, 32/2, 32/3 | 26.06.2008 | 01.01.2009 |
