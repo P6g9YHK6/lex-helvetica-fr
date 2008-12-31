@@ -2,11 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [432.12.5](432.12.5%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20technique%20et%20de%20gestion%20%28LHEF-TG%29.md) | Loi sur la Haute Ecole fribourgeoise de technique et de gestion | LHEF-TG | 2009-01-01 | 2009-01-01 |
 | [432.12.51](432.12.51%20Ordonnance%20sur%20l%27organisation%20de%20l%27Ecole%20d%27ing%C3%A9nieurs%20et%20d%27architectes%20de%20Fribourg%20en%20d%C3%A9partements%E2%80%A6.md) | Ordonnance sur l'organisation de l'Ecole d'ingénieurs et d'architectes de Fribourg en départements et filières |  | 2003-09-01 | 2003-09-01 |
+| [432.12.53](432.12.53%20R%C3%A8glement%20de%20la%20Haute%20Ecole%20de%20gestion%20de%20Fribourg.md) | Règlement de la Haute Ecole de gestion de Fribourg |  | 2009-01-01 | 2009-01-01 |
 | [432.12.54](432.12.54%20R%C3%A8glement%20d%27admission%2C%20de%20promotion%20et%20d%27examens%20%C3%A0%20la%20Haute%20Ecole%20de%20gestion%20de%20Fribourg.md) | Règlement d'admission, de promotion et d'examens à la Haute Ecole de gestion de Fribourg |  | 2003-01-01 | 2003-01-01 |
+| [432.12.55](432.12.55%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20recherche%20appliqu%C3%A9e%20et%20de%20d%C3%A9veloppement%E2%80%A6.md) | Règlement fixant les conditions d'utilisation du Fonds de recherche appliquée et de développement de la Haute Ecole fribourgeoise de technique et de gestion |  | 2009-01-01 | 2009-01-01 |
+| [432.12.59](432.12.59%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20recherche%20appliqu%C3%A9e%20et%20de%20d%C3%A9veloppement%E2%80%A6.md) | Règlement fixant les conditions d'utilisation du Fonds de recherche appliquée et de développement de la Haute Ecole fribourgeoise de travail social |  | 2009-01-01 | 2009-01-01 |
