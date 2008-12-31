@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [873.11](873.11%20Loi%20sur%20l%E2%80%99assurance%20immobili%C3%A8re.md) | Loi sur l’assurance immobilière |  | 1991-06-01 | 1991-06-01 |
-| [873.111](873.111%20D%C3%A9cret%20concernant%20l%E2%80%99assurance%20immobili%C3%A8re.md) | Décret concernant l’assurance immobilière |  | 1979-01-01 | 1979-01-01 |
+| [873.11](873.11%20Loi%20sur%20l%E2%80%99assurance%20immobili%C3%A8re.md) | Loi sur l’assurance immobilière |  | 1991-06-01 | 2009-01-01 |
+| [873.111](873.111%20D%C3%A9cret%20concernant%20l%E2%80%99assurance%20immobili%C3%A8re.md) | Décret concernant l’assurance immobilière |  | 1979-01-01 | 2009-01-01 |
 | [873.112.1](873.112.1%20Ordonnance%20relative%20%C3%A0%20la%20commission%20de%20I%E2%80%99Etablissement%20d%E2%80%99assurance%20immobili%C3%A8re.md) | Ordonnance relative à la commission de I’Etablissement d’assurance immobilière |  | 1979-03-15 | 1979-03-15 |
 | [873.21](873.21%20Loi%20sur%20l%E2%80%99assurance%20mobili%C3%A8re%20contre%20l%E2%80%99incendie.md) | Loi sur l’assurance mobilière contre l’incendie |  | 1993-01-01 | 2008-01-01 |
 | [873.211](873.211%20Ordonnance%20concernant%20l%E2%80%99assurance%20mobili%C3%A8re%20contre%20l%E2%80%99incendie.md) | Ordonnance concernant l’assurance mobilière contre l’incendie |  | 1979-01-01 | 1979-01-01 |
