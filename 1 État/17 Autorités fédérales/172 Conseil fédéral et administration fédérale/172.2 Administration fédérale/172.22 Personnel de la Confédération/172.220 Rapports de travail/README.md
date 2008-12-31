@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [172.220.111.6](172.220.111.6%20Ordonnance%20concernant%20les%20employ%C3%A9s%20nomm%C3%A9s%20pour%20une%20dur%C3%A9e%E2%80%A6%20%28Ordonnance%20sur%20la%20dur%C3%A9e%20de%20fonction%29.md) | Ordonnance du 17 octobre 2001 concernant les employés nommés pour une durée de fonction (Ordonnance sur la durée de fonction) |  | 2002-01-01 | 2007-01-01 ([RO 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.111.7](172.220.111.7%20Ordonnance%20sur%20le%20personnel%20charg%C3%A9%20des%20nettoyages%20d%27entretien.md) | Ordonnance du 30 novembre 2001 sur le personnel chargé des nettoyages d'entretien |  | 2002-01-01 | 2007-01-01 ([RO 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.111.71](172.220.111.71%20Ordonnance%20du%20DFF%20sur%20le%20personnel%20charg%C3%A9%20des%20nettoyages%20d%27entretien.md) | Ordonnance du DFF du 22 mai 2002 sur le personnel chargé des nettoyages d'entretien |  | 2002-07-01 | 2008-07-01 ([RO 2008 2739](https://fedlex.data.admin.ch/eli/oc/2008/382)) |
-| [172.220.111.82](172.220.111.82%20Ordonnance%20du%20Conseil%20des%20EPF%20concernant%20le%20versement%20d%27une%20allocation%20en%202008%20au%20personnel%E2%80%A6.md) | Ordonnance du Conseil des EPF du 3 avril 2008 concernant le versement d'une allocation en 2008 au personnel du domaine des EPF |  | 2008-07-01 | 2008-07-01 ([RO 2008 2281](https://fedlex.data.admin.ch/eli/oc/2008/330)) |
 | [172.220.111.9](172.220.111.9%20Ordonnance%20sur%20le%20personnel%20affect%C3%A9%20%C3%A0%20la%20promotion%20de%20la%20paix%2C%20au%20renforcement%20des%20droits%E2%80%A6%20%28OPers-PDHH%29.md) | Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH) | OPers-PDHH | 2006-01-01 | 2008-07-01 ([RO 2008 577](https://fedlex.data.admin.ch/eli/oc/2008/131)) |
 | [172.220.113](172.220.113%20Ordonnance%20du%20Conseil%20des%20EPF%20sur%20le%20personnel%20du%20domaine%20des%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%E2%80%A6.md) | Ordonnance du Conseil des EPF du 15 mars 2001 sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF, OPers-EPF) | OPers-EPF | 2002-01-01 | 2008-07-01 ([RO 2008 2281](https://fedlex.data.admin.ch/eli/oc/2008/330)) |
 | [172.220.113.11](172.220.113.11%20Ordonnance%20sur%20le%20personnel%20scientifique%20de%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Zurich.md) | Ordonnance du 12 décembre 2005 sur le personnel scientifique de l'Ecole polytechnique fédérale de Zurich |  | 2006-01-01 | 2008-08-01 ([RO 2008 4297](https://fedlex.data.admin.ch/eli/oc/2008/607)) |
