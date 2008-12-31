@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [270.1](270.1%20Code%20de%20proc%C3%A9dure%20civile.md) | Code de procédure civile |  | 2003-07-01 | 2007-01-01 |
+| [270.1](270.1%20Code%20de%20proc%C3%A9dure%20civile.md) | Code de procédure civile |  | 2003-07-01 | 2009-01-01 |
 | [270.3](270.3%20Loi%20relative%20%C3%A0%20l%27expiration%20des%20d%C3%A9lais.md) | Loi relative à l'expiration des délais |  | 1996-07-01 | 1996-07-01 |
 | [270.51](270.51%20Proc%C3%A9dure%20simple%20et%20rapide%20en%20mati%C3%A8re%20de%20protection%20des%20consommateurs%20et%20de%20concurrence%20d%C3%A9loyale.md) | Procédure simple et rapide en matière de protection des consommateurs et de concurrence déloyale |  | 2006-05-11 | 2006-05-11 |
 | [270.52](270.52%20Proc%C3%A9dure%20devant%20la%20juridiction%20des%20prud%27hommes.md) | Procédure devant la juridiction des prud'hommes |  | 2006-05-11 | 2006-05-11 |
