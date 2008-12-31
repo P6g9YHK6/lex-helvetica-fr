@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [331](331%20Ordonnance%20sur%20le%20casier%20judiciaire%20%28Ordonnance%20VOSTRA%29.md) | Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA) |  | 2007-01-01 | 2008-02-15 ([RO 2008 51](https://fedlex.data.admin.ch/eli/oc/2008/23)) |
+| [331](331%20Ordonnance%20sur%20le%20casier%20judiciaire%20%28Ordonnance%20VOSTRA%29.md) | Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA) |  | 2007-01-01 | 2009-01-01 ([RO 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
