@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [916.142](916.142%20Ordonnance%20sur%20la%20vigne%20et%20le%20vin%20%28OVV%29.md) | Ordonnance sur la vigne et le vin | OVV | 2004-05-01 | 2007-07-01 |
 | [916.148](916.148%20Ordonnance%20sur%20l%27authenticit%C3%A9%20du%20mat%C3%A9riel%20v%C3%A9g%C3%A9tal%20viticole%20valaisan.md) | Ordonnance sur l'authenticité du matériel végétal viticole valaisan |  | 1999-09-01 | 1999-09-01 |
 | [916.340](916.340%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27abattage%20d%27animaux%20et%20le%20contr%C3%B4le%E2%80%A6.md) | Ordonnance portant exécution de la législation fédérale sur l'abattage d'animaux et le contrôle des viandes |  | 2005-06-01 | 2005-06-01 |
+| [916.4](916.4%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties.md) | Loi d'application de la loi fédérale sur les épizooties |  | 2009-01-01 | 2009-01-01 |
 | [916.403](916.403%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9quipe%20d%27intervention%20en%20cas%20d%27%C3%A9pizootie%20hautement%20contagieuse.md) | Arrêté concernant l'équipe d'intervention en cas d'épizootie hautement contagieuse |  | 2001-05-18 | 2009-01-01 |
 | [916.406](916.406%20Loi%20abrogeant%20la%20loi%20d%27adh%C3%A9sion%20au%20concordat%20sur%20l%27exercice%20intercantonal%20du%20commerce%20de%20b%C3%A9tail.md) | Loi abrogeant la loi d'adhésion au concordat sur l'exercice intercantonal du commerce de bétail |  | 1925-01-01 | 1925-01-01 |
 | [916.407](916.407%20Loi%20d%27application%20concernant%20la%20destruction%20non%20dommageable%20des%20cadavres%20d%27animaux.md) | Loi d'application concernant la destruction non dommageable des cadavres d'animaux |  | 1996-05-01 | 1996-05-01 |
