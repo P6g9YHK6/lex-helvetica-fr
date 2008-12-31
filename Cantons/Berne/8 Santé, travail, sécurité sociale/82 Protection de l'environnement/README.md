@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
@@ -13,4 +13,3 @@
 | [822](822%20%C3%89limination%20des%20d%C3%A9chets/) | Élimination des déchets | <details><summary>2 actes, voir le contenu</summary>📄 <a href="822%20%C3%89limination%20des%20d%C3%A9chets/822.1%20Loi%20sur%20les%20d%C3%A9chets%20%28LD%29.md">822.1</a> Loi sur les déchets<br>📄 <a href="822%20%C3%89limination%20des%20d%C3%A9chets/822.111%20Ordonnance%20sur%20les%20d%C3%A9chets%20%28OD%29.md">822.111</a> Ordonnance sur les déchets</details> |
 | [823](823%20Salubrit%C3%A9%20de%20l%27air/) | Salubrité de l'air | <details><summary>3 actes, voir le contenu</summary>📄 <a href="823%20Salubrit%C3%A9%20de%20l%27air/823.1%20Loi%20sur%20la%20protection%20de%20l%27air%20%28LPAir%29.md">823.1</a> Loi sur la protection de l&#x27;air<br>📄 <a href="823%20Salubrit%C3%A9%20de%20l%27air/823.111%20Ordonnance%20cantonale%20sur%20la%20protection%20de%20l%27air%20%28OCPAir%29.md">823.111</a> Ordonnance cantonale sur la protection de l&#x27;air<br>📄 <a href="823%20Salubrit%C3%A9%20de%20l%27air/823.215.1%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20installations%20de%20combustion%20aliment%C3%A9es%20%C3%A0%20l%27huile%20%C2%ABextra-l%C3%A9g%C3%A8re%C2%BB%E2%80%A6%20%28OCIC%29.md">823.215.1</a> Ordonnance sur le contrôle des installations de combustion alimentées à l&#x27;huile «extra-légère» et au gaz</details> |
 | [824](824%20Lutte%20contre%20le%20bruit/) | Lutte contre le bruit | <details><summary>1 actes, voir le contenu</summary>📄 <a href="824%20Lutte%20contre%20le%20bruit/824.761%20Ordonnance%20cantonale%20sur%20la%20protection%20contre%20le%20bruit%20%28OCPB%29.md">824.761</a> Ordonnance cantonale sur la protection contre le bruit</details> |
-| [825](825%20Protection%20du%20sol/) | Protection du sol | <details><summary>1 actes, voir le contenu</summary>📄 <a href="825%20Protection%20du%20sol/825.111%20Ordonnance%20sur%20la%20protection%20du%20sol%20%28OPS%29.md">825.111</a> Ordonnance sur la protection du sol</details> |
