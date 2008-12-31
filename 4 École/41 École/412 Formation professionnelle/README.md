@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 92](https://img.shields.io/badge/Actes-92-A3261F)
+![Actes: 93](https://img.shields.io/badge/Actes-93-A3261F)
 
 ## Actes
 
@@ -90,6 +90,7 @@
 | [412.101.220.89](412.101.220.89%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20m%C3%A9canicienne%20de%20production-m%C3%A9canicien%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale mécanicienne de production/mécanicien de production avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6423](https://fedlex.data.admin.ch/eli/oc/2008/865)) |
 | [412.101.220.90](412.101.220.90%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99%C3%A9lectronicienne-%C3%A9lectronicien%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’électronicienne/électronicien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6425](https://fedlex.data.admin.ch/eli/oc/2008/866)) |
 | [412.101.220.91](412.101.220.91%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99automaticienne-automaticien%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’automaticienne/automaticien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6427](https://fedlex.data.admin.ch/eli/oc/2008/867)) |
+| [412.101.220.92](412.101.220.92%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20monteuse-automaticienne-monteur-automaticien%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale monteuse-automaticienne/monteur-automaticien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6429](https://fedlex.data.admin.ch/eli/oc/2008/868)) |
 | [412.101.220.95](412.101.220.95%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agropraticienne-agropraticien%20avec%E2%80%A6%20%28AFP%29.md) | Ordonnance sur la formation professionnelle initiale d’agropraticienne/agropraticien avec attestation fédérale de formation professionnelle (AFP) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5961](https://fedlex.data.admin.ch/eli/oc/2008/823)) |
 | [412.101.220.96](412.101.220.96%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99assistante-assistant%20en%20soins%20et%20sant%C3%A9%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’assistante/assistant en soins et santé communautaire avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5963](https://fedlex.data.admin.ch/eli/oc/2008/824)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
