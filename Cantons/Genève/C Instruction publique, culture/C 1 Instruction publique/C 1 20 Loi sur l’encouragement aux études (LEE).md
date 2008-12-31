@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur l’encouragement aux études"
 short: "LEE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2008-11-11"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -69,7 +69,7 @@ Afin d’encourager les personnes, désireuses de s’instruire, à acquérir un
 1 Par établissements de l’instruction publique au sens de l’article 1, alinéa 1, il faut entendre :
 
 - a) les établissements de la division postobligatoire de l’enseignement secondaire genevois;
-- b) les écoles appartenant à la Haute école spécialisée de Suisse occidentale et les sites de formation de la Haute école spécialisée santé-social de Suisse romande; (14)
+- b) les écoles et filières de formation rattachées à la Haute école de Genève; (18)
 - c) l’université de Genève ainsi que les écoles qui lui sont rattachées et les instituts universitaires qui sont en relation avec elle; (9)
 - d) les établissements universitaires situés dans un autre canton suisse ou, le cas échéant, à l’étranger, lorsqu’il n’existe pas d’établissement dispensant une formation équivalente à Genève;(9)
 - e) les établissements d’enseignement publics non universitaires, en particulier du domaine paramédical, social et artistique, situés dans un autre canton suisse ou, le cas échéant, à l’étranger, lorsqu’il n’existe pas d’établissement dispensant une formation équivalente à Genève;(9)
@@ -133,7 +133,7 @@ Les dispositions de la présente partie s’appliquent :
 - a) qu’il ait le statut d’allocataire au sens de la présente loi;
 - b) que, sans être allocataire, le revenu déterminant du groupe familial du répondant ne dépasse pas la limite fixée pour l’octroi d’une allocation complète augmentée de la somme de base prévue à l’article 18, alinéa 1. Modalité de remboursement
 
-5 Le service des allocations d’études et d’apprentissage(18) effectue le remboursement des taxes sur présentation des pièces justificatives.
+5 Le service des allocations d’études et d’apprentissage(20) effectue le remboursement des taxes sur présentation des pièces justificatives.
 
 #### Art. 12 Limites <a id="art-12"></a>
 
@@ -148,7 +148,7 @@ Les dispositions de la présente partie s’appliquent :
 - a) qu’il ait le statut d’allocataire;
 - b) que, s’il n’est pas allocataire, le revenu déterminant du groupe familial de son répondant ne dépasse pas le double de la limite fixée pour l’octroi d’une allocation complète.
 
-2 Le service des allocations d’études et d’apprentissage(18) effectue le remboursement des taxes sur présentation des pièces justificatives.
+2 Le service des allocations d’études et d’apprentissage(20) effectue le remboursement des taxes sur présentation des pièces justificatives.
 
 ## 3e partie Allocations et prêts
 
@@ -333,20 +333,13 @@ L’étudiant majeur qui répond aux conditions posées à l’article 14, sans 
 
 1 L’étudiant qui poursuit ses études à Genève mais qui ne vit pas chez son répondant reçoit l’allocation à laquelle il a droit, augmentée de 10% s’il peut justifier qu’il a pris effectivement un logement séparé. 2 L’étudiant qui poursuit sa formation dans un établissement en Suisse ou le cas échéant à l’étranger, parce qu’il n’existe pas d’établissement dispensant une formation équivalente à Genève, reçoit l’allocation à laquelle il a droit, augmentée de 20% s’il vit chez son répondant, ou de 30% s’il peut justifier qu’il a pris un logement sur le lieu de ses études. 3 L’étudiant qui poursuit en tout ou partie sa formation dans un établissement en Suisse, alors qu’il existe un établissement dispensant une formation équivalente à Genève, reçoit l’allocation à laquelle il a droit, augmentée de 10% s’il peut justifier qu’il a pris un logement sur le lieu de ses études. 4 L’étudiant de moins de 25 ans révolus, orphelin de père et de mère, reçoit l’allocation à laquelle il a droit, augmentée de 30%. L’étudiant qui remplit les conditions de l’article 19, alinéa 3, lettre b ou c, peut être assimilé à un orphelin de père et de mère. 5 L’étudiant célibataire dépendant a droit à une allocation augmentée de 20% lorsque le revenu déterminant du groupe familial de son répondant n’atteint pas 85% de la limite fixée à l’article 18. 6 Les dispositions ci-dessus ne sont pas cumulatives.
 
-##### Chapitre IV(6) Allocations pour frais de matériel et allocations d’encouragement à la formation
+##### Chapitre IV(6) Allocations pour frais de matériel(19)
 
 ###### Art. 36(6) Allocation pour frais de matériel <a id="art-36"></a>
 
 Tout allocataire a droit à une allocation annuelle pour frais de matériel fixée à 440 F pour des études au niveau de l’enseignement secondaire et à 710 F pour des études au niveau de l’enseignement universitaire.
 
-###### Art. 36A(6) Allocation d’encouragement à la formation <a id="art-36a"></a>
-
-1 En vue d’inciter les jeunes adultes à développer leurs connaissances au sens de l’article 1, ils ont droit à une allocation d’encouragement à la formation s’ils remplissent les conditions de l’article 14 et si le revenu du groupe familial pris en considération conformément aux articles 17 à 26 ne dépasse pas de plus de 10 000 F celui donnant droit à l’allocation minimale selon l’article 34. 2 L’allocation d’encouragement à la formation, qui est servie dès le mois qui suit le 18 e anniversaire du bénéficiaire mais au plus tard jusqu’à ce qu’il ait atteint 25 ans, correspond au maximum au montant annuel de l’allocation pour enfant de plus de 15 ans prévue à l’article 8 de la loi sur les allocations familiales, du 1er mars 1996. Elle est réduite selon les critères fixés à l’article 34 et elle est supprimée si elle n’atteint pas 250 F. 3 L’allocation d’encouragement à la formation est financée par :
-
-- a) le budget de l’Etat jusqu’à concurrence des dépenses, indexées au coût de la vie, occasionnées, en 1996, par l’application de l’ancien article 36, alinéa 1;
-- b) le fonds cantonal de compensation des allocations familiales.(12)
-
-4 Dans la mesure où les alinéas précédents n’y dérogent pas, les dispositions de la troisième partie sont applicables par analogie.
+###### Art. 36A(19) <a id="art-36a"></a>
 
 ### Titre III Montants des prêts
 
@@ -365,21 +358,21 @@ La somme totale prêtée à l’étudiant par année scolaire ou universitaire n
 - a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant définie à l’article 18, alinéa 1 ou 2;
 - b) qu’il poursuive normalement sa formation dans les conditions fixées par le règlement.
 
-2 Les modalités d’application de cette procédure d’office sont fixées par le règlement. Cette procédure peut s’étendre à d’autres catégories d’étudiants. Allocation sur demande 3 L’étudiant qui a droit à une allocation sans que la procédure d’office lui soit applicable présente une demande accompagnée des pièces justificatives au service des allocations d’études et d’apprentissage(18).
+2 Les modalités d’application de cette procédure d’office sont fixées par le règlement. Cette procédure peut s’étendre à d’autres catégories d’étudiants. Allocation sur demande 3 L’étudiant qui a droit à une allocation sans que la procédure d’office lui soit applicable présente une demande accompagnée des pièces justificatives au service des allocations d’études et d’apprentissage(20).
 
 #### Chapitre II Examen par la commission des allocations spéciales
 
 ##### Art. 39 Examen des demandes <a id="art-39"></a>
 
-La commission des allocations spéciales examine les demandes en vue de l’octroi d’une allocation ou d’un prêt en se fondant sur les documents qui lui sont communiqués par le demandeur, par le service des allocations d’études et d’apprentissage(18) et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que l’état de santé, la langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se satisfaire de déclarations faites sous serment et sur l’honneur.
+La commission des allocations spéciales examine les demandes en vue de l’octroi d’une allocation ou d’un prêt en se fondant sur les documents qui lui sont communiqués par le demandeur, par le service des allocations d’études et d’apprentissage(20) et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que l’état de santé, la langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se satisfaire de déclarations faites sous serment et sur l’honneur.
 
 ## 4e partie Organes d’exécution
 
-### Titre I Service des allocations d’études et d’apprentissage(18)
+### Titre I Service des allocations d’études et d’apprentissage(20)
 
 #### Art. 40 Compétences <a id="art-40"></a>
 
-1 Le service des allocations d’études et d’apprentissage(18) est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1. 2 En outre, il convoque la commission des allocations spéciales et participe, avec voix consultative, aux séances de la commission.
+1 Le service des allocations d’études et d’apprentissage(20) est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1. 2 En outre, il convoque la commission des allocations spéciales et participe, avec voix consultative, aux séances de la commission.
 
 ### Titre II Commission des allocations spéciales
 
@@ -444,12 +437,12 @@ Tout droit à la réclamation d’une allocation ou d’un remboursement de taxe
 
 L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un remboursement de taxes, ou leurs représentants légaux :
 
-- a) doivent déclarer au service des allocations d’études et d’apprentissage (18) tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont accordées;
-- b) doivent déclarer au service des allocations d’études et d’apprentissage (18) tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
+- a) doivent déclarer au service des allocations d’études et d’apprentissage (20) tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont accordées;
+- b) doivent déclarer au service des allocations d’études et d’apprentissage (20) tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
 
 #### Art. 49 Aide indûment reçue <a id="art-49"></a>
 
-1 Celui qui a bénéficié d’une allocation, d’une exonération ou d’un remboursement de taxes auquel il n’avait pas droit peut être obligé, par décision de la commission des allocations spéciales, de les restituer totalement ou partiellement. 2 La commission détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu l’aide financière. 3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études et d’apprentissage (18) a eu connaissance des faits qui justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
+1 Celui qui a bénéficié d’une allocation, d’une exonération ou d’un remboursement de taxes auquel il n’avait pas droit peut être obligé, par décision de la commission des allocations spéciales, de les restituer totalement ou partiellement. 2 La commission détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu l’aide financière. 3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études et d’apprentissage (20) a eu connaissance des faits qui justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
 
 #### Art. 50 Sanctions pénales <a id="art-50"></a>
 
@@ -457,7 +450,7 @@ L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un rembo
 
 #### Art. 51 Secret fiscal <a id="art-51"></a>
 
-Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (18) sont tenus au secret de fonction. Ils prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
+Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (20) sont tenus au secret de fonction. Ils prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
 
 ### Titre II Dispositions finales et transitoires
 
@@ -510,5 +503,11 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 
 n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d; a. : 24 (sous-note)
 
-| 18. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51) | 11.11.2008 | 11.11.2008 |
+| 18. n.t. : 6/1b | 22.05.2008 | 01.01.2009 |
+|---|---|---|
+| 19. n.t. : chap. IV du titre II de la 3 e partie; | 19.09.2008 | 01.01.2009 |
+
+a. : 36A
+
+| 20. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51) | 11.11.2008 | 11.11.2008 |
 |---|---|---|

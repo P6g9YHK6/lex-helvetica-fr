@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2008-04-08"
+version_date: "2009-01-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -200,7 +200,7 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus,
 
 #### Art. 16(78) Enseignement dans les domaines de la musique, de la danse et de l’art dramatique <a id="art-16"></a>
 
-1 Le département peut déléguer à des écoles ou instituts non rattachés à lui et à but non lucratif, relevant en principe de fondations de droit privé, la réalisation de certaines tâches d’enseignement ou de formation culturelle qui lui incombent dans les domaines de la musique, de la danse et de l’art dramatique. 2 Il permet l’accomplissement de ce mandat au moyen de subventions figurant au budget. 3 Le département confie au Conservatoire de musique de Genève, à l’Institut Jaques-Dalcroze et au Conservatoire populaire de musique des formations musicales non professionnelles, des formations non professionnelles de danse et d’art dramatique ainsi que la mission de dispenser une culture artistique dans ces trois domaines, au sens de l’article 4 de la présente loi. 4 Le Conservatoire de musique de Genève a en outre pour tâche d’assurer des formations de type professionnel de musiciens et de maîtres de musique. (100) 5 L'Institut Jaques-Dalcroze a pour tâche particulière d'assurer une formation en rythmique Jaques-Dalcroze ainsi qu'une formation HEM de professeurs dans ce domaine. (100) 6 La formation professionnelle des comédiens et metteurs en scène est assurée exclusivement par la Haute Ecole de Théâtre de Suisse Romande, conformément à la Convention intercantonale relative à la Haute Ecole de Théâtre de Suisse Romande (HETSR) des 31 mai et 27 septembre 2001.(100) 7 Le Conservatoire populaire de musique a en outre pour mission d'assurer la formation continue non professionnelle des adultes dans les domaines de la musique, de la danse et de l'art dramatique.(100) 8 Ces institutions sont régies par leurs statuts et établissent leur propre règlement d’organisation. Le département doit être officiellement représenté au sein de leur organe directeur.(100) 9 Un conseil des écoles genevoises de musique est l'organisme fédératif qui réunit le Conservatoire de musique, le Conservatoire populaire de musique et l'Institut Jaques-Dalcroze. Il a pour but de coordonner, rationaliser et orienter l'activité des institutions dans les domaines non professionnels qui leur sont communs, dans le sens du mandat qui leur est confié. Le règlement en fixe la composition et les modalités de fonctionnement. Le département y est officiellement représenté.(100) 10 Le département peut également attribuer des subventions à d’autres organismes de formation dans les domaines de la musique, de la danse et de l’art dramatique :
+1 Le département peut déléguer à des écoles ou instituts non rattachés à lui et à but non lucratif, relevant en principe de fondations de droit privé, la réalisation de certaines tâches d’enseignement ou de formation culturelle qui lui incombent dans les domaines de la musique, de la danse et de l’art dramatique. 2 Il permet l’accomplissement de ce mandat au moyen de subventions figurant au budget. 3 Le département confie au Conservatoire de musique de Genève, à l’Institut Jaques-Dalcroze et au Conservatoire populaire de musique des formations musicales non professionnelles, des formations non professionnelles de danse et d’art dramatique ainsi que la mission de dispenser une culture artistique dans ces trois domaines, au sens de l’article 4 de la présente loi. 4 (113) 5 L'Institut Jaques-Dalcroze a pour tâche particulière d'assurer une formation non professionnelle en rythmique Jaques-Dalcroze. (113) 6 La formation professionnelle des comédiens et metteurs en scène est assurée exclusivement par la Haute Ecole de Théâtre de Suisse Romande, conformément à la Convention intercantonale relative à la Haute Ecole de Théâtre de Suisse Romande (HETSR) des 31 mai et 27 septembre 2001.(100) 7 Le Conservatoire populaire de musique a en outre pour mission d'assurer la formation continue non professionnelle des adultes dans les domaines de la musique, de la danse et de l'art dramatique.(100) 8 Ces institutions sont régies par leurs statuts et établissent leur propre règlement d’organisation. Le département doit être officiellement représenté au sein de leur organe directeur.(100) 9 Un conseil des écoles genevoises de musique est l'organisme fédératif qui réunit le Conservatoire de musique, le Conservatoire populaire de musique et l'Institut Jaques-Dalcroze. Il a pour but de coordonner, rationaliser et orienter l'activité des institutions dans les domaines non professionnels qui leur sont communs, dans le sens du mandat qui leur est confié. Le règlement en fixe la composition et les modalités de fonctionnement. Le département y est officiellement représenté.(100) 10 Le département peut également attribuer des subventions à d’autres organismes de formation dans les domaines de la musique, de la danse et de l’art dramatique :
 
 - a) aux écoles de musique « Les Cadets » et « L’Ondine » qui, relevant d’associations de parents, ont exclusivement pour tâche la formation de jeunes musiciens de fanfare et d’harmonie;
 - b) sous réserve de l’approbation du Grand Conseil, lorsqu’il s’agit, dans les trois domaines considérés, de types de formation répondant à des besoins avérés, dont la qualité est reconnue et qui ne figurent pas au programme des trois écoles mentionnées à l’alinéa 3.(100)
@@ -246,22 +246,9 @@ Le département du territoire(104) peut organiser des cours agricoles.
 
 ##### Art. 20B(89) Recours hiérarchique <a id="art-20b"></a>
 
-1 Le Conseil d’Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves et étudiants de l’enseignement public. Il peut, par voie réglementaire, déclarer certaines décisions définitives, sous réserve de l’article 20C. 2 La même compétence appartient à l’organe supérieur des établissements d’enseignement autonomes en ce qui concerne les décisions affectant les élèves et étudiants de ces établissements.
+1 Le Conseil d'Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves et étudiants de l'enseignement public. (114) 2 La même compétence appartient à l’organe supérieur des établissements d’enseignement autonomes en ce qui concerne les décisions affectant les élèves et étudiants de ces établissements.
 
-##### Art. 20C(89) Recours au Tribunal administratif <a id="art-20c"></a>
-
-Le recours au Tribunal administratif est en tout cas ouvert, le cas échéant après épuisement des voies de recours hiérarchiques, contre les décisions portant sur :
-
-- a) l’admission dans une voie ou une filière d’enseignement;
-- b) l’exclusion définitive d’une voie ou d’une filière d’enseignement;
-- c) la promotion dans un degré supérieur;
-- d) le refus d’un diplôme, d’un certificat ou d’une mention;
-- e) le prononcé d’une sanction supérieure à un renvoi de 3 jours scolaires;
-- f) l’admission aux activités parascolaires et l’exclusion de ces activités.
-
-##### Art. 20D(89) Evaluations <a id="art-20d"></a>
-
-1 Le résultat d’une évaluation scolaire ou d’aptitude, exprimé ou non sous forme de note, ne peut être revu que lorsqu’il constitue le fondement direct d’une décision visée à l’article 20C, lettres a à d de la présente loi. 2 L’instance de recours ne peut contrôler que la légalité du résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
+#### [Art. 20C, 20D](114) <a id="art-20c"></a>
 
 ##### Art. 20E(89) Université <a id="art-20e"></a>
 
@@ -698,8 +685,8 @@ Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des 
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions suivantes dans l'ordre croissant de gravité :
 
 - a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie : 1° le blâme;
-- b) prononcées par le conseiller ou la conseillère d'Etat en charge du département : 2° la suspension d'augmentation de traitement pendant une durée déterminée; 3° la réduction du traitement à l'intérieur de la classe de fonction;
-- c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé : 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et personnelles requises pour occuper le nouveau poste; 5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
+- b) prononcées par le conseiller ou la conseillère d'Etat en charge du département : 2° la suspension d'augmentation de traitement pendant une durée déterminée, 3° la réduction du traitement à l'intérieur de la classe de fonction;
+- c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé : 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et personnelles requises pour occuper le nouveau poste, 5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
 
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de trois mois pour la fin d'un mois.
 
@@ -711,18 +698,13 @@ Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des 
 
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le membre du personnel auquel une faute, de nature à compromettre la confiance ou l’autorité qu’implique l’exercice de sa fonction, est reprochée. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat. 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.(109)
 
-#### Art. 131(81) Recours <a id="art-131"></a>
+#### Art. 131(114) Recours <a id="art-131"></a>
 
-1 Dans les cas prévus par les articles 128, 129, 129A, 130, alinéa 1, et 130B, le ou la fonctionnaire intéressé a le droit de recourir dans les 30 jours contre la décision prise à son égard auprès d’une commission de 5 membres composée comme suit :(109) a) trois juges du Tribunal administratif désignés par son président;
+Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
 
-- b) un membre désigné par le Conseil d’Etat et choisi en dehors de ce corps;
-- c) un membre choisi par le recourant parmi les membres du corps enseignant de l’ordre d’enseignement concerné. (89)
+#### Art. 131A(114) Proposition de réintégration par le Tribunal administratif <a id="art-131a"></a>
 
-2 L’un des juges du Tribunal administratif préside la commission de recours. 3 Le recours est déposé au greffe du Tribunal administratif. 4 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985. 5 Le membre du personnel qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d'Etat en charge du département. (109) 6 Pour les membres du corps enseignant en formation, le non-renouvellement et la fin définitive de la formation en emploi sont de la compétence du tribunal administratif. (98) 7 Le Conseil d'Etat peut instaurer par règlement un recours hiérarchique pour les décisions du département qui ne sont pas visées aux alinéas 5 et 6 du présent article. (98)
-
-#### Art. 131A(109) Proposition de réintégration faite par l'autorité de recours <a id="art-131a"></a>
-
-1 Lorsque l'autorité de recours retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, l'autorité de recours fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois. 3 L'autorité compétente ne peut refuser la réintégration lorsque l'autorité de recours a constaté l'absence de violation des devoirs de service ou de fonction.
+1 Le Tribunal administratif qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, le Tribunal administratif fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service ou de fonction.
 
 #### Art. 132 Droit à la retraite(40) <a id="art-132"></a>
 
@@ -804,7 +786,7 @@ Enseignement général ou technique et enseignement spécial 1 Les candidats et 
 
 ##### Art. 154(91) Formation professionnelle initiale d’enseignant ou d’enseignante en emploi <a id="art-154"></a>
 
-Enseignement général ou technique et enseignement spécial 1 Les compétences professionnelles pédagogiques d’un candidat ou d’une candidate à un poste de maître ou maîtresse d’enseignement général ou technique, ou d’enseignement spécial, sont acquises dans le cadre d’une formation professionnelle initiale en emploi. Elles doivent répondre aux exigences intercantonales concernant la reconnaissance de diplôme d’enseignement pour les écoles de maturité. 2 L’institut de formation des maîtres et maîtresses de l’enseignement secondaire et les directions d’établissements scolaires secondaires ont la responsabilité conjointe de la certification de la formation professionnelle initiale. 3 Les conditions d’octroi du certificat d’aptitude à l’enseignement secondaire sont fixées dans un règlement du Conseil d’Etat. Enseignements professionnels 4 Les compétences pédagogiques d’un candidat ou d’une candidate à un poste de maître ou maîtresse d’enseignement professionnel, sont acquises dans le cadre d’une formation pédagogique en emploi. Elles doivent répondre aux exigences définies par la législation fédérale sur la formation professionnelle. 5 L’institut de formation des maîtresses et maîtres de l’enseignement secondaire, les directions d’établissements scolaires secondaires d’enseignements professionnels ainsi que le centre de formation professionnelle santé-social, ont la responsabilité conjointe de la certification de la formation pédagogique.(102) 6 Les conditions d’octroi du certificat de formation pédagogique sont fixées dans un règlement du Conseil d’Etat conforme aux prescriptions de la Confédération.
+Enseignement général ou technique et enseignement spécial 1 Les compétences professionnelles pédagogiques d’un candidat ou d’une candidate à un poste de maître ou maîtresse d’enseignement général ou technique, ou d’enseignement spécial, sont acquises dans le cadre d’une formation professionnelle initiale en emploi. Elles doivent répondre aux exigences intercantonales concernant la reconnaissance de diplôme d’enseignement pour les écoles de maturité. 2 L’institut de formation des maîtres et maîtresses de l’enseignement secondaire et les directions d’établissements scolaires secondaires ont la responsabilité conjointe de la certification de la formation professionnelle initiale. 3 Les conditions d’octroi du certificat d’aptitude à l’enseignement secondaire sont fixées dans un règlement du Conseil d’Etat. Enseignements professionnels 4 Les compétences pédagogiques d’un candidat ou d’une candidate à un poste de maître ou maîtresse d’enseignement professionnel, sont acquises dans le cadre d’une formation pédagogique en emploi. Elles doivent répondre aux exigences définies par la législation fédérale sur la formation professionnelle. 5 L’institut de formation des maîtres et maîtresses de l’enseignement secondaire, les directions d’établissements scolaires secondaires d’enseignements professionnels ainsi que le centre de formation professionnelle santé-social, ont la responsabilité conjointe de la certification de la formation pédagogique.(102) 6 Les conditions d’octroi du certificat de formation pédagogique sont fixées dans un règlement du Conseil d’Etat conforme aux prescriptions de la Confédération.
 
 ##### Art. 155 <a id="art-155"></a>
 
@@ -869,125 +851,94 @@ Les titres professionnels sont délivrés selon l'ancienne loi fédérale sur la
 
 Modifications :
 
-1\. n.t. : 21, 24, 25, 27, chap. IV du titre II (28-29), 40, 42, 57/1, 59, 61/1, 63/1, 73, 127/1a, 135, 139, 143, 144/1, 147, 148/1, 149, 152/2 02.05.1945 10.06.1945
-
-2\. n.t. : 81/2 06.07.1946 15.08.1946
-
-3\. n.t. : 49/1 09.11.1946 17.12.1946
-
-4\. n. : chap. I bis du titre I (3bis-3quater) 18.01.1947 26.02.1947
-
-5\. a. : 43 25.06.1949 04.08.1949
-
-6\. n.t. : 52-53 25.06.1949 04.08.1949
-
-7\. n.t. : 107-108 16.12.1950 24.01.1951
-
-8\. n. : 88bis; n.t. : 83, 95, 96/2, 117 04.04.1952 14.05.1952
-
-9\. n.t. : 135, 145-147, 152 08.10.1955 01.01.1956
-
-10\. n.t. : 44, 48, 69; 25.02.1956 05.04.1956 n. : chap. VIIbis du titre III (72bis-72quinquies)
-
-11\.  n. : chap. VIIter du titre III (72sexties-72septies); 12.01.1957 20.02.1957 n.t. : 69 phr. 1; a. : 69/e
-
-07.06.1957 19.07.1957 12. n. : (d. : 44/h 44/i) 44/h; n.t. : 44/a
-
-13\. n.t. : 49 29.06.1957 01.09.1957
-
-14\. n. : 157bis; n.t. : 125/1, 157 26.10.1957 06.12.1957
-
-15\. n. : 165; n.t. : 145-146, 152; a. : 147 26.10.1957 01.01.1958
-
-16\. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1, 162 09.12.1957 01.12.1957
-
-17\. n. : 91bis-91quinquies, 166-167; 09.12.1957 17.01.1958 n.t. : 85, 91, 92, 106, 125/3
-
-18\. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1 16.05.1958 23.05.1958
-
-19\. n.t. : 61-62 05.07.1958 15.08.1958
-
-20\. n.t. : 69 05.07.1958 15.08.1958
-
-21\. n.t. : 1, 16, 18-19, 52, 59, 73/3, 122, 130, 155/2; 15.11.1958 01.04.1959 a. : 20, 123 Création du RSG
-
-22\. n. : 24bis, 27bis-27ter, 124bis; n.t. : 10 18.02.1959 01.04.1959
-
-| 23. n. : 168; |  | 22.05.1959 03.07.1959 |
-|---|---|---|
-| n.t. : 21/2, 29/2-3, 40, 148/1; |  |  |
-| a. : 42, 148/2, 149 |  |  |
-| 24. a. : 72, 72quinquies, 72septies |  | 04.07.1959 14.08.1959 |
-| 25. n. : 169; n.t. : 157/a |  | 13.11.1959 01.01.1960 |
-| 26. n.t. : 108 |  | 01.07.1960 12.08.1960 |
-| 27. n. : 72, 72quinquies |  | 15.07.1960 26.08.1960 14.01.1961 01.07.1961 |
-| 28. n. : (d. : 11/3 | 11/4) 11/3; n.t. : 11/1-2 |  |
-| 29. n. : 88ter; n.t. : 83 |  | 27.01.1961 10.03.1961 |
-| 30. n.t. : 91, 125, 146, 148, 150, 152, 156, 157/a-c, 157/e-f, 166/2; | 20.10.1961 01.05.1961 |
-
-a. : 91quinquies; n. : 170; n.t. : 91bis, 145, 151, 157/d, 157/g, 159, 167/2 01.09.1961
-
-20.10.1961 01.12.1961 31. a. : 24bis, 27bis (d. : 27ter 27bis)
-
-32\. n.t. : 145 08.09.1962 01.01.1963
-
-33\. n. : 135A; n.t. : 146/1-2, 156-157, 157A 22.05.1964 01.01.1964
-
-34\. n. : chap. V A du titre III (66A-66B); 19.06.1964 31.07.1964 n.t. : 44
-
-| 35. n. : 145A; n.t. : 135/2, 146/3-5 |  | 20.11.1964 01.01.1964 12.12.1964 22.01.1965 |
-|---|---|---|
-| 36. n. : (d. : chap. IV du titre V | titre VI) titre VI, 171; |  |
-| n.t. : 81/1e; |  |  |
-| a. : 86 |  |  |
-| 37. n. : 118A, notes (95, 100-101, 109, | 26.06.1965 15.10.1964 |
-
-111-112, 119); n.t. : 96-99, 110, 118
-
-38\. n.t. : 91/1, 125, 145, 145A, 146/1-4, 148, 151/1, 157, 165, 166/2 25.02.1966 01.01.1966
-
-39\. n. : titre IV A (119A-119S); 13.09.1966 01.09.1967 a. : 50, 52-56, 107-108, 117 phr. 3
-
-40\. n. : notes (102-105, 113-115, 117, 120-122, 124, 124bis, 125-126, 128-132), 109A, 172-175; 28.06.1968 01.09.1968 n.t. : section 1 du chap. II du titre IV (83-93), section 2 du chap. II du titre IV (94, 94A-94I), 106, 116, 127/1d;
-
-a. : 95/2 (d. : 95/3 95/2), 112
-
-41\. n. : chap. II A du titre I, 8A; a. : 51 20.12.1968 01.09.1968
-
-42\. n. : 63/2b-d; 15.03.1969 20.05.1969 n.t. : 11/3-4, 13/2, 44/g, 44/i-k, 48/d-e, 49, 58/1, 60/2, 62/1, 64, 67, chap. VII du titre III, 69, 70/1, 72/1-2, 72A, chap. VIIB du titre III, 72E, 73/1, 73/3, 74, 119C/1a 4°-5°, 119K/1a 3°, 119K/1b 2°;
-
-a. : 66 (d. : 66A-66B 66-66A)
-
-43\. n.t. : notes (9-10, 12, 45-47, 57-62, 64-65, 66A, 68, 71, 72B-72D, 73/1-3, 74, 75-79) 18.04.1969 21.05.1969
-
-44\. n. : 98A; n.t. : 96/1-3, 98 27.09.1969 04.10.1969
-
-45\. n.t. : 94/1, 94A, 94B/1, 94C/1-2, 125, 145, 146/1-4, 148, 151/1, 157, 165 30.01.1970 01.01.1970
-
-46\. n.t. : 119R (note), 119R/1-2; 29.05.1970 21.06.1971 a. : 119Q, 119R/3, 119S
-
-47\. n. : notes (16-19), 20, 20A 12.03.1971 24.04.1971
-
-48\. n.t. : 145, 145A, 146, 148, 151/1, 157 04.06.1971 01.01.1971
-
-49\. n. : 14A, 15A; n.t. : 14, 15 18.06.1971 31.07.1971
-
-50\. n. : 119C/6; 08.09.1972 01.09.1972 n.t. : 119C/2e, 119F/1; a. : 119G/2-3
-
-51\. a. : titre IV A (119A-119P, 119R/1-2) 25.05.1973 01.09.1973
-
-52\. a. : titre IV (80-119), 125 in fine, 127/1d, 166-167, 169, 171-175 26.05.1973 01.10.1973
-
-53\. n. : 69A, 71A, 73A-73C, 74A-74B, 79A; 05.10.1973 01.11.1973 n.t. : 21-23, 27, titre III, chap. 1 du titre III (44-51), chap. II du titre III (52-55), chap. III du titre III (56-59), chap. IV du titre III (60-62), chap. V du titre III (63-66), chap. VI du titre III (67-68), chap. VII du titre III (69, 70-71, 72), chap. VIII du titre III, 73, chap. IX du titre III, 74, chap. X du titre III (75-79), 127/1a, 135/1b, 143/1; a. : chap. IV du titre II (28-29), 160, 168; d.t. : 176
-
-54\. n.t. : 152/d, 161/1; a. : 125 21.12.1973 01.01.1974
-
-55\. n. : 160; 25.10.1974 01.01.1974 n.t. : section 4 du chap. II du titre V (145-152), 157, 165 phr. 1
-
-56\. a. : section 4 du chap. II du titre V (145-152), 157, 157A, 158-160, 165, 170 27.06.1975 01.07.1975
-
-| 57. n. : 156/h; n.t. : 156/g | 19.03.1976 01.05.1976 |
+| 1. n.t. : 21, 24, 25, 27, chap. IV du titre II (28-29), 40, 42, 57/1, 59, 61/1, 63/1, 73, 127/1a, 135, 139, 143, 144/1, 147, 148/1, 149, 152/2 | 02.05.1945 10.06.1945 |
 |---|---|
+| 2. n.t. : 81/2 | 06.07.1946 15.08.1946 |
+| 3. n.t. : 49/1 | 09.11.1946 17.12.1946 |
+| 4. n. : chap. I bis du titre I (3bis-3quater) | 18.01.1947 26.02.1947 |
+| 5. a. : 43 | 25.06.1949 04.08.1949 |
+| 6. n.t. : 52-53 | 25.06.1949 04.08.1949 |
+| 7. n.t. : 107-108 | 16.12.1950 24.01.1951 |
+| 8. n. : 88bis; n.t. : 83, 95, 96/2, 117 | 04.04.1952 14.05.1952 |
+| 9. n.t. : 135, 145-147, 152 | 08.10.1955 01.01.1956 |
+| 10. n.t. : 44, 48, 69; | 25.02.1956 05.04.1956 |
+| n. : chap. VIIbis du titre III (72bis-72quinquies) |  |
+| 11.  n. : chap. VIIter du titre III (72sexties-72septies); | 12.01.1957 20.02.1957 |
+| n.t. : 69 phr. 1; |  |
+| a. : 69/e |  |
+| 12. n. : (d. : 44/h >> 44/i) 44/h; n.t. : 44/a | 07.06.1957 19.07.1957 |
+| 13. n.t. : 49 | 29.06.1957 01.09.1957 |
+| 14. n. : 157bis; n.t. : 125/1, 157 | 26.10.1957 06.12.1957 |
+| 15. n. : 165; n.t. : 145-146, 152; a. : 147 | 26.10.1957 01.01.1958 |
+| 16. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1, 162 | 09.12.1957 01.12.1957 |
+| 17. n. : 91bis-91quinquies, 166-167; | 09.12.1957 17.01.1958 |
+| n.t. : 85, 91, 92, 106, 125/3 |  |
+| 18. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1 | 16.05.1958 23.05.1958 |
+| 19. n.t. : 61-62 | 05.07.1958 15.08.1958 |
+| 20. n.t. : 69 | 05.07.1958 15.08.1958 |
+| 21. n.t. : 1, 16, 18-19, 52, 59, 73/3, 122, 130, 155/2; | 15.11.1958 01.04.1959 |
+| a. : 20, 123 |  |
+| Création du RSG |  |
+| 22. n. : 24bis, 27bis-27ter, 124bis; n.t. : 10 | 18.02.1959 01.04.1959 |
+| 23. n. : 168; | 22.05.1959 03.07.1959 |
+| n.t. : 21/2, 29/2-3, 40, 148/1; |  |
+| a. : 42, 148/2, 149 |  |
+| 24. a. : 72, 72quinquies, 72septies | 04.07.1959 14.08.1959 |
+| 25. n. : 169; n.t. : 157/a | 13.11.1959 01.01.1960 |
+| 26. n.t. : 108 | 01.07.1960 12.08.1960 |
+| 27. n. : 72, 72quinquies | 15.07.1960 26.08.1960 |
+| 28. n. : (d. : 11/3 >> 11/4) 11/3; n.t. : 11/1-2 | 14.01.1961 01.07.1961 |
+| 29. n. : 88ter; n.t. : 83 | 27.01.1961 10.03.1961 |
+| 30. n.t. : 91, 125, 146, 148, 150, 152, 156, 157/a-c, 157/e-f, 166/2; | 20.10.1961 01.05.1961 |
+| a. : 91quinquies; |  |
+| n. : 170; |  |
+| n.t. : 91bis, 145, 151, 157/d, 157/g, 159, 167/2 | 01.09.1961 |
+| 31. a. : 24bis, 27bis (d. : 27ter >> 27bis) | 20.10.1961 01.12.1961 |
+| 32. n.t. : 145 | 08.09.1962 01.01.1963 |
+| 33. n. : 135A; n.t. : 146/1-2, 156-157, 157A | 22.05.1964 01.01.1964 |
+| 34. n. : chap. V A du titre III (66A-66B); | 19.06.1964 31.07.1964 |
+| n.t. : 44 |  |
+| 35. n. : 145A; n.t. : 135/2, 146/3-5 | 20.11.1964 01.01.1964 |
+| 36. n. : (d. : chap. IV du titre V >> titre VI) titre VI, 171; | 12.12.1964 22.01.1965 |
+| n.t. : 81/1e; |  |
+| a. : 86 |  |
+| 37. n. : 118A, notes (95, 100-101, 109, | 26.06.1965 15.10.1964 |
+| 111-112, 119); |  |
+| n.t. : 96-99, 110, 118 |  |
+| 38. n.t. : 91/1, 125, 145, 145A, 146/1-4, 148, 151/1, 157, 165, 166/2 | 25.02.1966 01.01.1966 |
+| 39. n. : titre IV A (119A-119S); | 13.09.1966 01.09.1967 |
+| a. : 50, 52-56, 107-108, 117 phr. 3 |  |
+| 40. n. : notes (102-105, 113-115, 117, 120-122, 124, 124bis, 125-126, 128-132), 109A, 172-175; | 28.06.1968 01.09.1968 |
+| n.t. : section 1 du chap. II du titre IV (83-93), section 2 du chap. II du titre IV (94, 94A-94I), 106, 116, 127/1d; |  |
+| a. : 95/2 (d. : 95/3 >> 95/2), 112 |  |
+| 41. n. : chap. II A du titre I, 8A; a. : 51 | 20.12.1968 01.09.1968 |
+| 42. n. : 63/2b-d; | 15.03.1969 20.05.1969 |
+| n.t. : 11/3-4, 13/2, 44/g, 44/i-k, 48/d-e, 49, 58/1, 60/2, 62/1, 64, 67, chap. VII du titre III, 69, 70/1, 72/1-2, 72A, chap. VIIB du titre III, 72E, 73/1, 73/3, 74, |  |
+| 119C/1a 4°-5°, 119K/1a 3°, 119K/1b 2°; |  |
+| a. : 66 (d. : 66A-66B >> 66-66A) |  |
+| 43. n.t. : notes (9-10, 12, 45-47, 57-62, 64-65, 66A, 68, 71, 72B-72D, 73/1-3, 74, 75-79) | 18.04.1969 21.05.1969 |
+| 44. n. : 98A; n.t. : 96/1-3, 98 | 27.09.1969 04.10.1969 |
+| 45. n.t. : 94/1, 94A, 94B/1, 94C/1-2, 125, 145, 146/1-4, 148, 151/1, 157, 165 | 30.01.1970 01.01.1970 |
+| 46. n.t. : 119R (note), 119R/1-2; | 29.05.1970 21.06.1971 |
+| a. : 119Q, 119R/3, 119S |  |
+| 47. n. : notes (16-19), 20, 20A | 12.03.1971 24.04.1971 |
+| 48. n.t. : 145, 145A, 146, 148, 151/1, 157 | 04.06.1971 01.01.1971 |
+| 49. n. : 14A, 15A; n.t. : 14, 15 | 18.06.1971 31.07.1971 |
+| 50. n. : 119C/6; | 08.09.1972 01.09.1972 |
+| n.t. : 119C/2e, 119F/1; |  |
+| a. : 119G/2-3 |  |
+| 51. a. : titre IV A (119A-119P, 119R/1-2) | 25.05.1973 01.09.1973 |
+| 52. a. : titre IV (80-119), 125 in fine, 127/1d, 166-167, 169, 171-175 | 26.05.1973 01.10.1973 |
+| 53. n. : 69A, 71A, 73A-73C, 74A-74B, 79A; | 05.10.1973 01.11.1973 |
+| n.t. : 21-23, 27, titre III, chap. 1 du titre III (44-51), chap. II du titre III (52-55), chap. III du titre III (56-59), chap. IV du titre III (60-62), chap. V du titre III (63-66), chap. VI du titre |  |
+| III (67-68), chap. VII du titre III (69, 70-71, 72), chap. VIII du titre III, 73, chap. IX du titre III, 74, chap. X du titre III (75-79), 127/1a, 135/1b, 143/1; |  |
+| a. : chap. IV du titre II (28-29), 160, 168; |  |
+| d.t. : 176 |  |
+| 54. n.t. : 152/d, 161/1; a. : 125 | 21.12.1973 01.01.1974 |
+| 55. n. : 160; | 25.10.1974 01.01.1974 |
+| n.t. : section 4 du chap. II du titre V (145-152), 157, 165 phr. 1 |  |
+| 56. a. : section 4 du chap. II du titre V (145-152), 157, 157A, 158-160, 165, 170 | 27.06.1975 01.07.1975 |
+| 57. n. : 156/h; n.t. : 156/g | 19.03.1976 01.05.1976 |
 | 58. n.t. : 161/1 | 23.06.1977 01.01.1977 |
 | 59. n.t. : notes (1-3, 3bis, 3ter, 3quater, 7-8), 4, 5-6 | 23.06.1977 06.08.1977 |
 | 60. n.t. : 49/e, 69/2, 69A/a-b, 72/1-3, 156/b | 19.01.1978 01.09.1977 |
@@ -995,9 +946,9 @@ a. : 66 (d. : 66A-66B 66-66A)
 | 62. n.t. : 27A | 26.04.1979 03.07.1979 |
 | 63. a. : 176 | 14.09.1979 27.10.1979 |
 | 64. n.t. : 135A | 07.05.1981 20.06.1981 |
-| 65. n.t. : 27A | 10.05.1981 30.05.1981 14.05.1982 31.03.1982 |
-| 66. n. : (d. : 44/b 6°-8° 44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G), |  |
-| (d. : 76/2 76/3) 76/2; |  |
+| 65. n.t. : 27A | 10.05.1981 30.05.1981 |
+| 66. n. : (d. : 44/b 6°-8° >> 44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G), | 14.05.1982 31.03.1982 |
+| (d. : 76/2 >> 76/3) 76/2; |  |
 | n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 73, 73A, 74/1, chap. X du titre III, 75, 76/1, 78/1 |  |
 | 67. n. : 71B; n.t. : 66, 74B | 21.06.1985 01.09.1985 |
 | 68. n.t. : 131/4 | 12.09.1985 01.01.1986 |
@@ -1041,19 +992,19 @@ a. : 66 (d. : 66A-66B 66-66A)
 | 153-154 |  |
 | 92. n. : 129A, 130A, 131/5; | 27.10.2000 21.12.2000 |
 | n.t. : 130, 131/1 phr. 1; |  |
-| a. : 120/3-5 | 23.03.2001 19.05.2001 |
-| 93. n. : (d. : 4/c-e 4/d-f) 4/c, 7A, 7B, 44A-44B, 49A; |  |
+| a. : 120/3-5 |  |
+| 93. n. : (d. : 4/c-e >> 4/d-f) 4/c, 7A, 7B, 44A-44B, 49A; | 23.03.2001 19.05.2001 |
 | n.t. : 4/e, titre III, 44, 45, 46/1, 49, 56, 57, 60, 62, chap. VI du titre III, 67, 68, 73/1a, 73/2, 73B/1, 73D phr. 1, 73D/a; |  |
 | a. : 58-59, 61 |  |
 | 94. n. : chap. VIA, 20F | 05.04.2001 02.06.2001 |
 | 95. n. : chap. IXA du titre III, 74D-74H | 16.02.2001 27.08.2001 |
 | 96. n.t. : 80/1-2, 81 | 11.05.2001 01.09.2001 |
-| 97. n. : 120A | 05.10.2001 01.03.2002 13.12.2002 01.01.2003 |
-| 98. n. : (d. : 122/3 122/4) 122/3, 123, 126A, 131/6-7; |  |
+| 97. n. : 120A | 05.10.2001 01.03.2002 |
+| 98. n. : (d. : 122/3 >> 122/4) 122/3, 123, 126A, 131/6-7; | 13.12.2002 01.01.2003 |
 | n.t. : 122/1-2; |  |
-| a. : 126 | 13.12.2002 01.01.2003 |
-| 99. n. : (d. : 127/3-4 127/4-5) 127/3 | 26.06.2003 01.08.2004 |
-| 100. n. : (d. : 16/6-10 16/7-11) 16/6; |  |
+| a. : 126 |  |
+| 99. n. : (d. : 127/3-4 >> 127/4-5) 127/3 | 13.12.2002 01.01.2003 |
+| 100. n. : (d. : 16/6-10 >> 16/7-11) 16/6; | 26.06.2003 01.08.2004 |
 | n.t. : 16/4-5, 16/7, 16/9 |  |
 | 101. n. : 16A | 12.03.2004 15.05.2004 |
 | 102. n.t. : 7, 44A/b 9°, 44B, 49/1b 8°, 49A, 71, 73C, chap. XI, 80-81, 84/2, 86/4b, 154/5; | 11.06.2004 24.08.2004 |
@@ -1075,3 +1026,5 @@ a. : 66 (d. : 66A-66B 66-66A)
 | a. : 11/4, 49A, 56/3 (d. : 56/4 56/3), chap. IV du titre III, chap. V du titre III, 64, 65, chap. VI du titre III, chap. VII du titre III, 69A, 71A, chap. VIII du titre III, |  |
 | 73, 73A, 73B, 73C, 73D, chap. IX du titre III, 74, 74A, 74B, chap. IXA du titre III, chap. X du titre III, 75, 76, 77, 78, 78A, 79, 79A, chap. XI du titre III, 80, 81, 82, 83, 84, 85, 86, |  |
 | 87 |  |
+| 113. n.t. : 16/5; a. : 16/4 | 22.05.2008 01.01.2009 |
+| 114. n.t. : 20B/1, 131, 131A; a. : 20C, 20D | 18.09.2008 01.01.2009 |
