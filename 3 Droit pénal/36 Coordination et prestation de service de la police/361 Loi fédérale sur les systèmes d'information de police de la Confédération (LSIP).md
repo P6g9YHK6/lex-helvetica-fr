@@ -3,8 +3,8 @@ sr: "361"
 title: "Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20081205/fr"
-version_date: "2008-12-05"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20090101/fr"
+version_date: "2009-01-01"
 type: "Loi fédérale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LSIP)
 
-du 13 juin 2008 (Etat le 5    décembre 2008)
+du 13 juin 2008 (Etat le 1<sup>er</sup> janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -158,14 +158,16 @@ Système d’appui aux enquêtes de police judiciaire de la Confédération
 
 <sup>4</sup> Ont accès en ligne à ces données:
 
-- a. la PJF;
+- a.[^art_10-2] la PJF, les divisions Engagement et recherches ainsi que Coopération policière opérationnelle de la division principale Coopération policière internationale et la section Systèmes de police de la division principale Services;
 - b. le Ministère public de la Confédération;
 - c. les autorités cantonales de police et de poursuite pénale;
-- d. le Service d’analyse et de prévention, pour élaborer des analyses criminelles et pour prononcer et lever des mesures d’éloignement contre des étrangers qui menacent la sûreté intérieure ou extérieure de la Suisse.
+- d.[^art_10-3] fedpol et le Service d’analyse et de prévention (SAP), pour élaborer des analyses et pour prononcer et lever des mesures d’éloignement contre des étrangers qui menacent la sûreté intérieure ou extérieure de la Suisse.
 
 <sup>5</sup> L’accès aux données relatives à une procédure pénale déterminée peut être restreint sur décision du Ministère public de la Confédération.
 
 [^art_10-1]: RS 312.0 
+[^art_10-2]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_10-3]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
 
 ### Art. 11 <a id="art-11"></a>
 
@@ -186,10 +188,10 @@ Système de traitement des données relatives aux infractions fédérales
 
 <sup>5</sup> Ont accès en ligne à ces données:
 
-- a. la PJF;
-- b. le Bureau central national Interpol Berne, le Bureau SIRENE, le point de contact national Europol et l’Office fédéral de la justice, dans le cadre de l’accomplissement des tâches incombant à ce dernier en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_11-2];
+- a.[^art_11-2] la PJF, les divisions Engagement et recherches ainsi que Coopération policière opérationnelle de la division principale Coopération policière internationale et la section Systèmes de police de la division principale Services;
+- b. le Bureau central national Interpol Berne, le Bureau SIRENE, le point de contact national Europol et l’Office fédéral de la justice, dans le cadre de l’accomplissement des tâches incombant à ce dernier en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_11-3];
 - c. les services cantonaux de police et les services fédéraux désignés par le Conseil fédéral qui, dans le cadre de leurs tâches légales, collaborent avec la PJF;
-- d. le Service d’analyse et de prévention, pour l’élaboration d’analyses criminelles et pour la prise et la levée de mesures d’éloignement contre des étrangers qui menacent la sûreté intérieure ou extérieure de la Suisse.
+- d.[^art_11-4] fedpol et le SAP, pour élaborer des analyses et pour prononcer et lever des mesures d’éloignement contre des étrangers qui menacent la sûreté intérieure ou extérieure de la Suisse.
 
 <sup>6</sup> Les données personnelles peuvent être collectées par la PJF à l’insu de la personne concernée si la protection d’intérêts importants liés à la poursuite pénale l’exige. Le cas échéant, la personne concernée doit être informée dès que le motif de maintien du secret a disparu, pour autant que cela n’entraîne pas un volume de travail excessif. Il est possible de différer cette information ou d’y renoncer dans les cas suivants:
 
@@ -198,7 +200,9 @@ Système de traitement des données relatives aux infractions fédérales
 - c. la personne concernée ne peut être jointe.
 
 [^art_11-1]: RS 360 
-[^art_11-2]: RS 351.1 
+[^art_11-2]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_11-3]: RS 351.1 
+[^art_11-4]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
 
 ### Art. 12 <a id="art-12"></a>
 
@@ -229,12 +233,13 @@ Système de traitement des données relatives à la coopération policière inte
 
 <sup>6</sup> Ont accès en ligne à ces données:
 
-- a. la PJF;
-- b. le Bureau central national Interpol Berne, le Bureau SIRENE, le point de contact national Europol et l’Office fédéral de la justice, dans le cadre de l’accomplissement des tâches incombant à ce dernier en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_12-2];
+- a.[^art_12-2] la PJF, les divisions Engagement et recherches ainsi que Coopération policière opérationnelle de la division principale Coopération policière internationale et la section Systèmes de police de la division principale Services;
+- b. le Bureau central national Interpol Berne, le Bureau SIRENE, le point de contact national Europol et l’Office fédéral de la justice, dans le cadre de l’accomplissement des tâches incombant à ce dernier en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_12-3];
 - c. les services cantonaux de police et les services fédéraux désignés par le Conseil fédéral qui, dans le cadre de leurs tâches, collaborent avec la PJF.
 
 [^art_12-1]: RS 360 
-[^art_12-2]: RS 351.1 
+[^art_12-2]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_12-3]: RS 351.1 
 
 ### Art. 13 <a id="art-13"></a>
 
@@ -258,12 +263,14 @@ Système visant à l’identification de personnes dans le cadre de poursuites p
 
 <sup>3</sup> Seul le personnel de fedpol spécialisé en matière d’identification peut traiter les données du système d’information. Ont accès en ligne à ces données:
 
-- a. la PJF;
-- b. l’Office fédéral de la justice, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_14-3]; c. le service chargé de l’exploitation du système de recherches informatisées de police, pour la vérification de l’identité des personnes faisant l’objet d’une recherche.
+- a.[^art_14-3] la PJF, les divisions Engagement et recherches ainsi que Coopération policière opérationnelle de la division principale Coopération policière internationale et la section Systèmes de police de la division principale Services;
+- b. l’Office fédéral de la justice, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_14-4];
+- c. le service chargé de l’exploitation du système de recherches informatisées de police, pour la vérification de l’identité des personnes faisant l’objet d’une recherche.
 
 [^art_14-1]: RS 363 
 [^art_14-2]: RS 311.0 
-[^art_14-3]: RS 351.1 
+[^art_14-3]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_14-4]: RS 351.1 
 
 ## Section 3 Autres systèmes d’information de police
 
@@ -294,8 +301,7 @@ Système de recherches informatisées de police
 - c. le Ministère public de la Confédération, pour l’accomplissement des tâches visées à l’al. 1, let. a;
 - d. l’autorité centrale chargée de la lutte contre les enlèvements internationaux d’enfants en vertu de la Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^art_15-5], pour l’accomplissement des tâches visées à l’al. 1, let. c et i;
 - e. l’Office fédéral de la justice, dans le cadre de la mise en œuvre de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_15-6], pour l’accomplissement des tâches visées à l’al. 1, let. a et g;
-- f. l’Office fédéral des migrations, pour l’accomplissement des tâches visées à l’al. 1, let. d;
-- g. la Direction générale des douanes, pour l’accomplissement des tâches visées à l’al. 1, let. a et g;
+- f. l’Office fédéral des migrations, pour l’accomplissement des tâches visées à l’al. 1, let. d; g. la Direction générale des douanes, pour l’accomplissement des tâches visées à l’al. 1, let. a et g;
 - h. les autorités de justice militaire, pour l’accomplissement des tâches visées à l’al. 1, let. a;
 - i. les autorités cantonales de police, pour l’accomplissement des tâches visées à l’al. 1;
 - j. les autres autorités cantonales civiles désignées par le Conseil fédéral par voie d’ordonnance, pour l’accomplissement des tâches visées à l’al. 1, let. b, c, e, f, g et i.
@@ -304,12 +310,13 @@ Système de recherches informatisées de police
 
 - a. les autorités mentionnées à l’al. 3;
 - b. le Corps des gardes-frontière et les bureaux de douane;
-- c. les représentations suisses à l’étranger et le service de protection consulaire du Département fédéral des affaires étrangères; d. le Secrétariat général d’Interpol et les Bureaux centraux nationaux Interpol d’autres pays, en ce qui concerne la recherche de véhicules et d’objets, à l’exclusion des données se rapportant à des personnes;
+- c. les représentations suisses à l’étranger et le service de protection consulaire du Département fédéral des affaires étrangères;
+- d. le Secrétariat général d’Interpol et les Bureaux centraux nationaux Interpol d’autres pays, en ce qui concerne la recherche de véhicules et d’objets, à l’exclusion des données se rapportant à des personnes;
 - e. les offices de circulation routière, en ce qui concerne les véhicules;
 - f. l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1, LMSI;
 - g. le Secrétariat d’Etat à l’Economie et les autorités cantonales et communales compétentes en matière de migrations et d’emploi, afin de vérifier si un étranger est inscrit dans le système d’information;
 - h. les autorités visées à l’art. 4 de la loi du 22 juin 2001 sur les documents d’identité[^art_15-7], afin de déterminer s’il existe des motifs empêchant l’établissement de documents d’identité;
-- i. le Service d’analyse et de prévention, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la LMSI;
+- i.[^art_15-8] le SAP, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la LMSI;
 - j. les autres autorités judiciaires et administratives désignées par le Conseil fédéral par voie d’ordonnance.
 
 <sup>5</sup> Le système informatisé de recherche de personnes et d’objets et d’autres systèmes d’information peuvent être interconnectés de manière à donner aux utilisateurs mentionnés à l’al. 4 la possibilité de consulter les autres systèmes au moyen d’une seule interrogation, lorsqu’ils disposent des autorisations d’accès nécessaires.
@@ -321,6 +328,7 @@ Système de recherches informatisées de police
 [^art_15-5]: RS 0.211.230.02 
 [^art_15-6]: RS 351.1 
 [^art_15-7]: RS 143.1 
+[^art_15-8]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
 
 ### Art. 16 <a id="art-16"></a>
 
@@ -344,25 +352,25 @@ Partie nationale du Système d’information Schengen
 <sup>4</sup> Afin d’accomplir les tâches visées à l’al. 2, les services suivants peuvent annoncer des signalements en vue de leur enregistrement dans le N-SIS:
 
 - a. fedpol;
-- b. Ministère public de la Confédération;
-- c. Office fédéral de la justice;
+- b. Ministère public de la Confédération; c. Office fédéral de la justice;
 - d. autorités cantonales de police et de poursuite pénale;
 - e. autorités d’exécution des peines;
-- f. autorités de justice militaire;
+- f.[^art_16-2] autorités de justice militaire et SAP;
 - g. Office fédéral des migrations;
 - h. représentations suisses à l’étranger;
-- i. autorités cantonales et communales compétentes en matière de migrations; j. offices cantonaux de circulation routière;
+- i. autorités cantonales et communales compétentes en matière de migrations;
+- j. offices cantonaux de circulation routière;
 - k. autres autorités cantonales désignées par le Conseil fédéral par voie d’ordonnance, pour l’accomplissement des tâches visées à l’al. 2, let. c et d.
 
 <sup>5</sup> Les services suivants ont accès en ligne aux données figurant dans le N-SIS pour l’accomplissement des tâches visées à l’al. 2:
 
-- a. fedpol, Ministère public de la Confédération, Office fédéral de la justice, autorités cantonales de police et de poursuite pénale, autorités douanières et de police des frontières;
+- a.[^art_16-3] fedpol, SAP, Ministère public de la Confédération, Office fédéral de la justice, autorités cantonales de police et de poursuite pénale, autorités douanières et de police des frontières;
 - b. Office fédéral des migrations, représentations suisses à l’étranger et autorités cantonales et communales compétentes en matière de migrations, pour autant que ces données leur soient nécessaires pour contrôler les signalements dans l’accomplissement des tâches visées à l’al. 2, let. b;
 - c. offices cantonaux de circulation routière.
 
 <sup>6</sup> Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les données du N-SIS par le biais d’une interface commune à d’autres systèmes d’information de police.
 
-<sup>7</sup> Les données contenues dans le système de recherches informatisées de police et le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines de l’étranger et de l’asile[^art_16-2] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
+<sup>7</sup> Les données contenues dans le système de recherches informatisées de police et le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines de l’étranger et de l’asile[^art_16-4] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
 
 <sup>8</sup> Le Conseil fédéral se fonde sur les accords d’association à Schengen pour régler les points suivants:
 
@@ -377,11 +385,13 @@ Partie nationale du Système d’information Schengen
 - 3. il n’en résulte pas un surcroît de travail disproportionné;
 - g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.
 
-<sup>9</sup> S’agissant des droits visés à l’al. 8, let. e et f, l’art. 18 LMSI[^art_16-3]et l’art. 8 de la présente loi sont réservés.
+<sup>9</sup> S’agissant des droits visés à l’al. 8, let. e et f, l’art. 18 LMSI[^art_16-5]et l’art. 8 de la présente loi sont réservés.
 
 [^art_16-1]: Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.360.598.1). 
-[^art_16-2]: RS 142.51 
-[^art_16-3]: RS 120 
+[^art_16-2]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_16-3]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_16-4]: RS 142.51 
+[^art_16-5]: RS 120 
 
 ### Art. 17 <a id="art-17"></a>
 
@@ -400,23 +410,23 @@ Index national de police
 
 - a. l’identité complète de la personne dont les données sont traitées (notamment nom, prénom, nom d’emprunt, nom(s) d’alliance, nom des parents, lieu et date de naissance, numéro de contrôle de processus);
 - b. la date de l’inscription;
-- c. s’agissant des personnes ayant fait l’objet d’un relevé signalétique, le motif de l’inscription;
-- d. l’autorité auprès de laquelle des informations supplémentaires peuvent être demandées en application des principes de l’entraide judiciaire et de l’assistance administrative;
+- c. s’agissant des personnes ayant fait l’objet d’un relevé signalétique, le motif de l’inscription; d. l’autorité auprès de laquelle des informations supplémentaires peuvent être demandées en application des principes de l’entraide judiciaire et de l’assistance administrative;
 - e. le système d’information ou le type de système dont proviennent les données.
 
 <sup>4</sup> Ont accès en ligne à ces données:
 
 - a. la PJF;
 - b. le Ministère public de la Confédération et les autorités cantonales de poursuite pénale;
-- c. le Service d’analyse et de prévention;
+- c.[^art_17-1] le SAP;
 - d. le Service fédéral de sécurité;
-- e. le Bureau de communication en matière de blanchiment d’argent; f. les autorités cantonales de police;
+- e. le Bureau de communication en matière de blanchiment d’argent;
+- f. les autorités cantonales de police;
 - g. le service chargé de l’exploitation du système de recherches informatisées de police;
-- h. l’Office fédéral de la justice, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^art_17-1];
+- h. l’Office fédéral de la justice, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^art_17-2];
 - i. le Corps des gardes-frontière et le service antifraude douanier;
 - j. la sécurité militaire;
 - k. les autorités de la justice militaire;
-- l. l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1, LMSI[^art_17-2].
+- l. l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1, LMSI[^art_17-3].
 
 <sup>5</sup> Le Conseil fédéral est habilité à restreindre l’accès à l’index des utilisateurs mentionnés à l’al. 4. Ces restrictions peuvent porter tant sur les données énumérées à l’al. 3 que sur les systèmes visés à l’al. 1.
 
@@ -429,8 +439,9 @@ Index national de police
 - a. les critères édictés par la Confédération pour le type d’infractions à inclure dans l’index;
 - b. les normes informatiques arrêtées par la Confédération pour faciliter l’échange de données.
 
-[^art_17-1]: RS 351.1 
-[^art_17-2]: RS 120 
+[^art_17-1]: Nouvelle teneur selon le ch. I 4 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_17-2]: RS 351.1 
+[^art_17-3]: RS 120 
 
 ### Art. 18 <a id="art-18"></a>
 
@@ -462,8 +473,7 @@ Pour chaque système d’information de police, le Conseil fédéral détermine:
 - b. le catalogue des données saisies;
 - c. la portée des autorisations d’accès en ligne;
 - d. la durée de conservation des données et la procédure de leur effacement;
-- e. la collaboration avec les cantons;
-- f. la communication ponctuelle de données à des tiers lorsque ceux-ci en ont besoin pour l’accomplissement de leurs tâches;
+- e. la collaboration avec les cantons; f. la communication ponctuelle de données à des tiers lorsque ceux-ci en ont besoin pour l’accomplissement de leurs tâches;
 - g. les modalités régissant la sécurité des données.
 
 ### Art. 20 <a id="art-20"></a>
@@ -518,13 +528,13 @@ Ne concerne que les textes allemand et italien.
 
 [^3_loi_du_22_juin_2001_sur_les_documents_-1]: RS 143.1 
 
-## 4. Code civil[^4_code_civil32-1]
+## 4. Code civil[^4_code_civil42-1]
 
 Art. 43a, al. 4, ch. 2
 
-[^4_code_civil32-1]: RS 210. La modification mentionnée ci-dessous est insérée dans ledit code. 
+[^4_code_civil42-1]: RS 210. La modification mentionnée ci-dessous est insérée dans ledit code. 
 
-## 5. Code pénal[^5_code_pénal33-1]
+## 5. Code pénal[^5_code_pénal43-1]
 
 Art. 349
 
@@ -538,7 +548,7 @@ Art. 355
 
 Abrogé
 
-[^5_code_pénal33-1]: RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code. 
+[^5_code_pénal43-1]: RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code. 
 
 ## 6. Loi fédérale du 15 juin 1934 sur la procédure pénale[^6_loi_fédérale_du_15_juin_1934_sur_la_pr-1]
 
