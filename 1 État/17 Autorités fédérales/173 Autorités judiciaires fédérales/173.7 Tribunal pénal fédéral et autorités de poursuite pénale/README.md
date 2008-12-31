@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.71](173.71%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral%20%28LTPF%29.md) | Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral (LTPF) | LTPF | 2003-08-01 | 2007-01-01 ([RO 2006 1205](https://fedlex.data.admin.ch/eli/oc/2006/218)) |
+| [173.71](173.71%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral%20%28LTPF%29.md) | Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral (LTPF) | LTPF | 2003-08-01 | 2009-01-01 ([RO 2008 5207](https://fedlex.data.admin.ch/eli/oc/2008/736)) |
 | [173.710](173.710%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral.md) | Règlement du 20 juin 2006 du Tribunal pénal fédéral |  | 2007-01-01 | 2008-01-01 ([RO 2008 2115](https://fedlex.data.admin.ch/eli/oc/2008/304)) |
 | [173.711.2](173.711.2%20Ordonnance%20de%20l%E2%80%99Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20les%20rapports%20de%20travail%E2%80%A6%20%28Ordonnance%20sur%20les%20juges%29.md) | Ordonnance de l’Assemblée fédérale concernant les rapports de travail et le traitement des juges du Tribunal pénal fédéral (Ordonnance sur les juges) |  | 2003-08-01 | 2007-01-01 ([RO 2006 2627](https://fedlex.data.admin.ch/eli/oc/2006/400)) |
 | [173.711.31](173.711.31%20R%C3%A8glement%20sur%20les%20d%C3%A9pens%20et%20indemnit%C3%A9s%20allou%C3%A9s%20devant%20le%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral.md) | Règlement du 26 septembre 2006 sur les dépens et indemnités alloués devant le Tribunal pénal fédéral |  | 2007-01-01 | 2007-01-01 ([RO 2006 4467](https://fedlex.data.admin.ch/eli/oc/2006/686)) |
