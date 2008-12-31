@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [414.312](414.312%20Ordonnance%E2%80%A6%20%28Ordonnance%20sur%20les%20rapports%20de%20travail%20des%20stagiaires%20au%20sein%20de%20l%E2%80%99Eglise%2C%20ORSE%29.md) | Ordonnance sur les rapports de travail des stagiaires de l’Eglise réformée évangélique et de l’Eglise catholique chrétienne | Ordonnance sur les rapports de travail des stagiaires au sein de l’Eglise, ORSE | 1997-01-01 | 1997-01-01 |
+| [414.312](414.312%20Ordonnance%E2%80%A6%20%28Ordonnance%20sur%20les%20rapports%20de%20travail%20des%20stagiaires%20au%20sein%20de%20l%E2%80%99Eglise%2C%20ORSE%29.md) | Ordonnance sur les rapports de travail des stagiaires de l’Eglise réformée évangélique et de l’Eglise catholique chrétienne | Ordonnance sur les rapports de travail des stagiaires au sein de l’Eglise, ORSE | 1997-01-01 | 2009-01-01 |
