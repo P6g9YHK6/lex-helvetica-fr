@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2008-08-13 |
+| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2009-01-01 |
 | [152.510.0](152.510.0%20Loi%20d%27encouragement%20temporaire%20%C3%A0%20la%20retraite%20anticip%C3%A9e%20pour%20le%20personnel%20soumis%20au%20statut%E2%80%A6.md) | Loi d'encouragement temporaire à la retraite anticipée pour le personnel soumis au statut de la fonction publique |  | 2007-01-01 | 2007-01-01 |
 | [152.510.01](152.510.01%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire%20--%20152.511.104.md) | Arrêté fixant le montant de l'allocation complémentaire --> 152.511.104 |  | 2002-01-01 | 2006-06-24 |
 | [152.510.02](152.510.02%20D%C3%A9cret%20relatif%20%C3%A0%20la%20prolongation%20du%20plafonnement%20de%20l%27indexation%20des%20salaires%20de%20la%20fonction%E2%80%A6.md) | Décret relatif à la prolongation du plafonnement de l'indexation des salaires de la fonction publique pour les années 2000 et 2001 |  | 2000-01-01 | 2000-01-01 |
@@ -26,7 +26,6 @@
 | [152.511.40](152.511.40%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27assermentation%20des%20agentes%20et%20agents%20de%20d%C3%A9tention%2C%20ainsi%20qu%27au%20personnel%E2%80%A6.md) | Arrêté relatif à l'assermentation des agentes et agents de détention, ainsi qu'au personnel administratif des établissements et du service pénitentiaires |  | 2006-01-23 | 2006-01-23 |
 | [152.511.5](152.511.5%20R%C3%A8glement%20relatif%20%C3%A0%20l%27interdiction%20de%20fumer%20dans%20les%20locaux%20de%20l%27administration%20de%20la%20R%C3%A9publique%E2%80%A6.md) | Règlement relatif à l'interdiction de fumer dans les locaux de l'administration de la République et Canton de Neuchâtel |  | 2007-10-01 | 2007-10-01 |
 | [152.512](152.512%20R%C3%A8glement%20des%20fonctionnaires%20%28RDF%29.md) | Règlement des fonctionnaires | RDF | 2005-01-01 | 2008-01-01 |
-| [152.512.01](152.512.01%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20r%C3%A8glement%20des%20fonctionnaires.md) | Arrêté complétant le règlement des fonctionnaires |  | 1998-01-01 | 2006-05-24 |
 | [152.512.02](152.512.02%20Arr%C3%AAt%C3%A9%20compl%C3%A9tant%20le%20r%C3%A8glement%20des%20fonctionnaires.md) | Arrêté complétant le règlement des fonctionnaires |  | 1998-07-01 | 2006-05-24 |
 | [152.512.05](152.512.05%20Arr%C3%AAt%C3%A9%20concernant%20le%20groupe%20de%20confiance%20de%20l%27Etat%20de%20Neuch%C3%A2tel.md) | Arrêté concernant le groupe de confiance de l'Etat de Neuchâtel |  | 1999-02-24 | 2006-05-24 |
 | [152.513](152.513%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20dans%E2%80%A6%20%28RSten%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement | RSten | 2006-01-01 | 2008-01-01 |
