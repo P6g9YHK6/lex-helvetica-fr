@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -26,7 +26,7 @@
 | [810.23](810.23%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20de%20pathologie%20de%20I%E2%80%99H%C3%B4pital%20r%C3%A9gional%20de%20Del%C3%A9mont.md) | Arrêté concernant le service de pathologie de I’Hôpital régional de Delémont |  | 1979-01-01 | 1979-01-01 |
 | [810.31](810.31%20Ordonnance%20concernant%20la%20Fondation%20pour%20l%27Aide%20et%20les%20Soins%20%C3%A0%20domicile.md) | Ordonnance concernant la Fondation pour l'Aide et les Soins à domicile |  | 2005-01-01 | 2005-01-01 |
 | [810.41](810.41%20Loi%20sur%20l%27organisation%20g%C3%A9rontologique.md) | Loi sur l'organisation gérontologique |  | 1995-01-01 | 1995-01-01 |
-| [810.420](810.420%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20R%C3%A9sidence%20les%20Cerisiers%20%C3%A0%20Miserez-Charmoille.md) | Ordonnance concernant le statut du personnel de la Résidence les Cerisiers à Miserez-Charmoille |  | 2006-01-01 | 2007-01-01 |
+| [810.420](810.420%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20R%C3%A9sidence%20les%20Cerisiers%20%C3%A0%20Miserez-Charmoille.md) | Ordonnance concernant le statut du personnel de la Résidence les Cerisiers à Miserez-Charmoille |  | 2006-01-01 | 2009-01-01 |
 | [810.511.1](810.511.1%20Ordonnance%20concernant%20les%20unit%C3%A9s%20de%20soins%20psychiatriques.md) | Ordonnance concernant les unités de soins psychiatriques |  | 2006-01-01 | 2006-01-01 |
 | [810.511.2](810.511.2%20Ordonnance%20sur%20le%20placement%20familial%20de%20patients%20des%20%C3%A9tablissements%20psychiatriques%20cantonaux.md) | Ordonnance sur le placement familial de patients des établissements psychiatriques cantonaux |  | 1981-01-01 | 1981-01-01 |
 | [810.512](810.512%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20et%20l%27organisation%20de%20l%27Unit%C3%A9%20d%27accueil%20psycho%C3%A9ducative%20de%20Saint-Ursanne.md) | Arrêté fixant le statut et l'organisation de l'Unité d'accueil psychoéducative de Saint-Ursanne |  | 1998-01-01 | 1998-01-01 |
@@ -39,3 +39,4 @@
 | [810.961](810.961%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%27une%20convention%20hospitali%C3%A8re%20avec%20le%20canton%20de%20B%C3%A2le-Ville.md) | Arrêté concernant la conclusion d'une convention hospitalière avec le canton de Bâle-Ville |  | 1996-07-01 | 1996-07-01 |
 | [810.962](810.962%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%27une%20convention%20avec%20le%20Centre%20b%C3%A2lois%20de%20r%C3%A9adaptation%E2%80%A6%20%28REHAB%29.md) | Arrêté concernant la conclusion d'une convention avec le Centre bâlois de réadaptation des personnes traumatisées médullaires et cérébro-lésées (REHAB) |  | 1994-01-01 | 1994-01-01 |
 | [810.971](810.971%20Arr%C3%AAt%C3%A9%20concernant%20la%20conclusion%20d%27une%20convention%20avec%20l%27H%C3%B4pital%20de%20la%20Ville%20de%20La%20Chaux-de-Fonds.md) | Arrêté concernant la conclusion d'une convention avec l'Hôpital de la Ville de La Chaux-de-Fonds |  | 1998-04-21 | 1998-04-21 |
+| [810.98](810.98%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20m%C3%A9decine%20hautement%20sp%C3%A9cialis%C3%A9e%20%28CIMHS%29.md) | Arrêté portant adhésion de la République et Canton du Jura à la médecine hautement spécialisée (CIMHS) |  | 2009-01-01 | 2009-01-01 |

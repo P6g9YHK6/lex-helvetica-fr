@@ -2,15 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 76](https://img.shields.io/badge/Actes-76-A3261F)
+![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2001-01-01 |
-| [173.110](173.110%20Arr%C3%AAt%C3%A9%20dressant%20la%20liste%20des%20emplois%20dont%20les%20titulaires%20ont%20qualit%C3%A9%20de%20fonctionnaire.md) | Arrêté dressant la liste des emplois dont les titulaires ont qualité de fonctionnaire |  | 2004-08-01 | 2004-08-01 |
-| [173.111](173.111%20D%C3%A9cret%20portant%20application%20de%20la%20loi%20sur%20le%20statut%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%E2%80%A6%20%28OPer%29%20%281996%29.md) | Décret portant application de la loi sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura | OPer | 1996-01-01 | 2007-01-01 |
+| [173.110](173.110%20Arr%C3%AAt%C3%A9%20dressant%20la%20liste%20des%20emplois%20dont%20les%20titulaires%20ont%20qualit%C3%A9%20de%20fonctionnaire.md) | Arrêté dressant la liste des emplois dont les titulaires ont qualité de fonctionnaire |  | 2004-08-01 | 2009-01-01 |
+| [173.111](173.111%20D%C3%A9cret%20portant%20application%20de%20la%20loi%20sur%20le%20statut%20des%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%E2%80%A6%20%28OPer%29%20%281996%29.md) | Décret portant application de la loi sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura | OPer | 1996-01-01 | 2009-01-01 |
 | [173.111.2](173.111.2%20Ordonnance%20concernant%20les%20traitements%2C%20les%20vacances%20et%20les%20fonctions%20accessoires%20autoris%C3%A9es%E2%80%A6%20%282000%29.md) | Ordonnance concernant les traitements, les vacances et les fonctions accessoires autorisées du personnel de l'Etat |  | 2000-01-01 | 2000-01-01 |
 | [173.111.21](173.111.21%20Directive%20relative%20aux%20cong%C3%A9s%20pay%C3%A9s%20octroy%C3%A9s%20aux%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20assumant%20une%E2%80%A6.md) | Directive relative aux congés payés octroyés aux magistrats, fonctionnaires et employés assumant une charge publique autre que celle de parlementaire fédéral ou cantonal |  | 1999-02-09 | 1999-02-09 |
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
@@ -29,7 +29,7 @@
 | [173.12](173.12%20Loi%20concernant%20le%20statut%20des%20membres%20de%20la%20fonction%20publique%20exer%C3%A7ant%20un%20mandat%20de%20parlementaire%E2%80%A6.md) | Loi concernant le statut des membres de la fonction publique exerçant un mandat de parlementaire fédéral |  | 1990-09-01 | 1990-09-01 |
 | [173.21](173.21%20Ordonnance%20concernant%20l%27occupation%20de%20logements%20de%20fonction.md) | Ordonnance concernant l'occupation de logements de fonction |  | 2005-01-01 | 2005-01-01 |
 | [173.31](173.31%20Ordonnance%20sur%20la%20promesse%20solennelle.md) | Ordonnance sur la promesse solennelle |  | 1983-11-01 | 2007-01-01 |
-| [173.411](173.411%20D%C3%A9cret%20sur%20les%20traitements%20du%20personnel%20de%20l%27Etat.md) | Décret sur les traitements du personnel de l'Etat |  | 1996-01-01 | 2008-05-01 |
+| [173.411](173.411%20D%C3%A9cret%20sur%20les%20traitements%20du%20personnel%20de%20l%27Etat.md) | Décret sur les traitements du personnel de l'Etat |  | 1996-01-01 | 2009-01-01 |
 | [173.411.011](173.411.011%20Arr%C3%AAt%C3%A9%20fixant%20l%E2%80%99%C3%A9chelle%20des%20salaires%20des%20agents%20de%20poursuite%20engag%C3%A9s%20%C3%A0%20salaire%20fixe.md) | Arrêté fixant l’échelle des salaires des agents de poursuite engagés à salaire fixe |  | 1998-01-01 | 1998-01-01 |
 | [173.411.012](173.411.012%20Arr%C3%AAt%C3%A9%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20agents%20de%20poursuite%20engag%C3%A9s%20%C3%A0%20la%20t%C3%A2che.md) | Arrêté fixant la rémunération des agents de poursuite engagés à la tâche |  | 2003-01-01 | 2003-01-01 |
 | [173.411.02](173.411.02%20Ordonnance%20concernant%20la%20commission%20paritaire%20d%E2%80%99%C3%A9valuation%20et%20de%20classification%20des%20fonctions.md) | Ordonnance concernant la commission paritaire d’évaluation et de classification des fonctions |  | 1991-09-24 | 1991-09-24 |
@@ -71,9 +71,10 @@
 | [173.413.207](173.413.207%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2006-01-01 | 2006-01-01 |
 | [173.413.208](173.413.208%20Arr%C3%AAt%C3%A9%20concernant%20l%27adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l'adaptation des traitements au coût de la vie |  | 2007-01-01 | 2007-01-01 |
 | [173.413.209](173.413.209%20Arr%C3%AAt%C3%A9%20concernant%20l%27adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l'adaptation des traitements au coût de la vie |  | 2008-01-01 | 2008-01-01 |
+| [173.413.210](173.413.210%20Arr%C3%AAt%C3%A9%20concernant%20l%27adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l'adaptation des traitements au coût de la vie |  | 2009-01-01 | 2009-01-01 |
 | [173.414](173.414%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20dans%20l%27administration%20cantonale%20jurassienne.md) | Règlement relatif à la classification des fonctions dans l'administration cantonale jurassienne |  | 1979-01-01 | 1979-01-01 |
 | [173.441](173.441%20Ordonnance%20concernant%20la%20r%C3%A9tribution%20des%20employ%C3%A9s%20dont%20l%E2%80%99activit%C3%A9%20ne%20figure%20pas%20dans%E2%80%A6.md) | Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions |  | 1981-06-09 | 1981-06-09 |
-| [173.461](173.461%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20du%20personnel%20de%20l%27Etat.md) | Ordonnance concernant le remboursement des dépenses du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
+| [173.461](173.461%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20du%20personnel%20de%20l%27Etat.md) | Ordonnance concernant le remboursement des dépenses du personnel de l'Etat |  | 2003-01-01 | 2009-01-01 |
 | [173.461.111](173.461.111%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20vers%C3%A9es%20en%20cas%20de%20changement%20du%20lieu%20de%20service.md) | Ordonnance concernant les indemnités versées en cas de changement du lieu de service |  | 2000-01-01 | 2000-01-01 |
 | [173.461.151](173.461.151%20Ordonnance%20concernant%20l%27habillement%20des%20huissiers.md) | Ordonnance concernant l'habillement des huissiers |  | 1988-01-01 | 1988-01-01 |
 | [173.461.551](173.461.551%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20sp%C3%A9ciales%20des%20employ%C3%A9s%20de%20la%20police%20cantonale.md) | Ordonnance concernant le remboursement des dépenses spéciales des employés de la police cantonale |  | 1993-06-01 | 1993-06-01 |
