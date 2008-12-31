@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.0.1](412.0.1%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur%20%28LESS%29.md) | Loi sur l'enseignement secondaire supérieur | LESS | 1992-09-01 | 2008-07-01 ([FR 2008_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/977/pdf_file)) |
+| [412.0.1](412.0.1%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur%20%28LESS%29.md) | Loi sur l'enseignement secondaire supérieur | LESS | 1992-09-01 | 2009-01-01 ([FR 2008_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1265/pdf_file)) |
 | [412.0.11](412.0.11%20R%C3%A8glement%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur%20%28RESS%29.md) | Règlement sur l'enseignement secondaire supérieur | RESS | 1996-07-01 | 2008-07-01 ([FR 2008_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/977/pdf_file)) |
 | [412.0.16](412.0.16%20Ordonnance%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20d%27inscription%20des%20%C3%A9coles%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9.md) | Ordonnance fixant les écolages et les taxes d'inscription des écoles du secondaire du deuxième degré |  | 1996-07-01 | 2008-07-01 ([FR 2008_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/977/pdf_file)) |
 | [412.0.17](412.0.17%20Arr%C3%AAt%C3%A9%20fixant%20les%20taxes%20d%27examens%20finals%20des%20%C3%A9coles%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9.md) | Arrêté fixant les taxes d'examens finals des écoles du secondaire du deuxième degré |  | 1991-01-01 | 2004-09-01 ([FR 2003_187](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3059/pdf_file)) |
