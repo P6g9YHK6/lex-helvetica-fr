@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,5 +18,6 @@
 | [800.16](800.16%20Ordonnance%20sur%20le%20transfert%20des%20infrastructures%20hospitali%C3%A8res.md) | Ordonnance sur le transfert des infrastructures hospitalières |  | 2004-01-01 | 2007-02-01 |
 | [800.18](800.18%20Ordonnance%20sur%20la%20mise%20%C3%A0%20disposition%20du%20RSV%20des%20infrastructures%20hospitali%C3%A8res%20et%20des%20instituts%E2%80%A6.md) | Ordonnance sur la mise à disposition du RSV des infrastructures hospitalières et des instituts médico-techniques |  | 2007-02-01 | 2007-02-01 |
 | [800.200](800.200%20Ordonnance%20sur%20la%20recherche%20biom%C3%A9dicale%20impliquant%20des%20%C3%AAtres%20humains%20%281995%29.md) | Ordonnance sur la recherche biomédicale impliquant des êtres humains |  | 1995-07-05 | 1995-07-05 |
+| [800.9](800.9%20Convention%20intercantonale%20relative%20%C3%A0%20la%20m%C3%A9decine%20hautement%20sp%C3%A9cialis%C3%A9e%20%5B1%5D%20%28CIMHS%29.md) | Convention intercantonale relative à la médecine hautement spécialisée [1] | CIMHS | 2009-01-01 | 2009-01-01 |
 | [801.10](801.10%20Ordonnance%20sur%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%20des%20maladies%20et%20des%20accidents.md) | Ordonnance sur la promotion de la santé et la prévention des maladies et des accidents |  | 1996-12-01 | 1996-12-01 |
 | [801.20](801.20%20Ordonnance%20concernant%20les%20structures%20de%20la%20sant%C3%A9%20mentale%20du%20canton%20du%20Valais.md) | Ordonnance concernant les structures de la santé mentale du canton du Valais |  | 1996-12-01 | 1996-12-01 |
