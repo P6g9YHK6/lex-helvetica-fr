@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 83](https://img.shields.io/badge/Actes-83-A3261F)
+![Actes: 84](https://img.shields.io/badge/Actes-84-A3261F)
 
 ## Actes
 
@@ -83,6 +83,7 @@
 | [412.101.220.82](412.101.220.82%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 23 avril 2008 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage d'employé de transports aériens et du programme d'enseignement professionnel correspondant |  | 2009-01-01 | 2009-01-01 ([RO 2008 3719](https://fedlex.data.admin.ch/eli/oc/2008/494)) |
 | [412.101.220.83](412.101.220.83%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20dans%20le%20champ%20professionnel%E2%80%A6.md) | Ordonnance du SEFRI du 8 mai 2008 sur la formation professionnelle initiale dans le champ professionnel de l'agriculture et de ses professions |  | 2009-01-01 | 2009-01-01 ([RO 2008 4027](https://fedlex.data.admin.ch/eli/oc/2008/547)) |
 | [412.101.220.84](412.101.220.84%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27orthop%C3%A9diste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 12 juin 2008 sur la formation professionnelle initiale d'orthopédiste avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 4029](https://fedlex.data.admin.ch/eli/oc/2008/548)) |
+| [412.101.220.85](412.101.220.85%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agente-agent%20en%20information%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 19 septembre 2008 sur la formation professionnelle initiale d'agente/agent en information documentaire avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5487](https://fedlex.data.admin.ch/eli/oc/2008/761)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance du 30 novembre 1998 sur la maturité professionnelle |  | 1999-01-01 | 2005-01-01 ([RO 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
