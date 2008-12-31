@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [931.11](931.11%20Loi%20sur%20les%20mines%20%28LMines%29.md) | Loi sur les mines | LMines | 1968-01-01 | 1968-01-01 |
+| [931.11](931.11%20Loi%20sur%20les%20mines%20%28LMines%29.md) | Loi sur les mines | LMines | 1968-01-01 | 2009-01-01 |
 | [931.11.1](931.11.1%20R%C3%A8glement%20sur%20les%20mines%20%28RLMines%29.md) | Règlement sur les mines | RLMines | 1891-03-21 | 1891-03-21 |
 | [931.15](931.15%20Loi%20sur%20les%20carri%C3%A8res%20%28LCar%29.md) | Loi sur les carrières | LCar | 2005-05-01 | 2005-05-01 |
 | [931.15.1](931.15.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20carri%C3%A8res%20%28RLCar%29.md) | Règlement d'application de la loi du 24 mai 1988 sur les carrières | RLCar | 2004-07-01 | 2004-07-01 |
