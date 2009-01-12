@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2008-11-11"
+version_date: "2009-01-13"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -209,7 +209,7 @@ Afin d'encourager toute forme d'investissement en faveur des personnes handicap�
 
 #### Art. 24 Déductions et restitutions <a id="art-24"></a>
 
-1 Au cas où certains frais font, après le vote de la loi d'investissement, l'objet de subventions en vertu d'autres législations, ces montants sont portés en déduction de la subvention cantonale. 2 Le Conseil d'Etat peut ordonner, dans les 25 ans, le remboursement de toute subvention, déduction faite de 4% de son montant par année d'activité, lorsque l'établissement cesse son activité ou change de destination ou encore lorsque le nombre de places d'accueil se réduit de manière significative. 3 Si la subvention a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être remboursée immédiatement. 4 En garantie des restitutions prévues ci-dessus, l'Etat est au bénéfice d'une hypothèque légale prévue à l'article 80, alinéa 1, lettre d, chiffre 16, de la loi d'application du code civil et du code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l'exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l'immeuble à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif.
+1 Au cas où certains frais font, après le vote de la loi d'investissement, l'objet de subventions en vertu d'autres législations, ces montants sont portés en déduction de la subvention cantonale. 2 Le département peut ordonner, dans les 50 ans, le remboursement de tout ou partie de la subvention lorsque l'établissement cesse son activité ou change de destination ou encore lorsque le nombre de places se réduit de manière significative, ainsi qu'en cas de vente du bien ayant fait l'objet de la subvention. Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer.(8) 3 Si la subvention a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être remboursée immédiatement. 4 En garantie des restitutions prévues ci-dessus, l'Etat est au bénéfice d'une hypothèque légale prévue à l'article 80, alinéa 1, lettre d, chiffre 16, de la loi d'application du code civil et du code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l'exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l'immeuble à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif. 5 Toute constitution, pendant la durée mentionnée à l'alinéa 2, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département.(8)
 
 #### Art. 25 Procédure <a id="art-25"></a>
 
@@ -478,6 +478,10 @@ Subventions d'investissement 1 Dès l'entrée en vigueur de la réforme de la p�
 
 Lors de la constitution initiale de la commission d'indication, ses membres sont nommés par le Conseil d'Etat jusqu'au 28 février 2010.
 
+##### Art. 59C(8) Disposition transitoire relative au remboursement des subventions d'investissement <a id="art-59c"></a>
+
+Modification du 14 novembre 2008 Les subventions d'investissement, octroyées avant l'entrée en vigueur de la modification de l'article 24, alinéa 2, du 14 novembre 2008, sont régies par la nouvelle teneur de cette disposition pour la partie de la subvention non encore acquise au bénéficiaire selon les anciennes règles.
+
 ##### Art. 60(4) Clause abrogatoire <a id="art-60"></a>
 
 Sont abrogées :
@@ -509,3 +513,4 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 
 | 7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b) | 11.11.2008 | 11.11.2008 |
 |---|---|---|
+| 8. n. : 24/5, 59C; n.t. : 24/2 | 14.11.2008 | 13.01.2009 |
