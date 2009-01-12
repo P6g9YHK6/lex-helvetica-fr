@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [A 1 10](A%201%2010%20Convention%20avec%20la%20France%20sur%20la%20d%C3%A9termination%20de%20la%20fronti%C3%A8re%20dans%20le%20lac%20L%C3%A9man%20%28CDFL%C3%A9man%29.md) | Convention entre la Suisse et la France sur la détermination de la frontière dans le lac Léman | CDFLéman | 1957-09-10 | 1957-09-10 |
 | [A 1 11](A%201%2011%20Accord%20de%20Karlsruhe%20sur%20la%20coop%C3%A9ration%20transfrontali%C3%A8re%20entre%20les%20collectivit%C3%A9s%20territoriales%E2%80%A6%20%28AKCT%29.md) | Accord de Karlsruhe sur la coopération transfrontalière entre les collectivités territoriales et organismes publics locaux | AKCT | 2004-07-01 | 2004-07-01 |
 | [A 1 11.0](A%201%2011.0%20Loi%20ratifiant%20l%E2%80%99extension%20au%20canton%20de%20Gen%C3%A8ve%20de%20l%E2%80%99Accord%20de%20Karlsruhe%20sur%20la%20coop%C3%A9ration%E2%80%A6%20%28L-AKCT%29.md) | Loi ratifiant l’extension au canton de Genève de l’Accord de Karlsruhe sur la coopération transfrontalière entre les collectivités territoriales et organismes publics locaux, signé le 23 janvier 1996 | L-AKCT | 2004-07-01 | 2004-07-01 |
+| [A 1 12](A%201%2012%20Loi%20relative%20aux%20organismes%20de%20coop%C3%A9ration%20transfrontali%C3%A8re%20%28LOCT%29.md) | Loi relative aux organismes de coopération transfrontalière | LOCT | 2009-01-13 | 2009-01-13 |
