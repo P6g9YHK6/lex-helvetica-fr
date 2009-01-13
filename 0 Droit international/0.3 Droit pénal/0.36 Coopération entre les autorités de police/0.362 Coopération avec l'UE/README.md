@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -28,3 +28,4 @@
 | [0.362.380.012](0.362.380.012%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 21 août 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 856/2008 du Conseil du 24 juillet 2008 modifiant le règlement (CE) n<sup>o</sup> 1683/95 établissant un modèle type de visa en ce qui concerne la numérotation des visas (Développement de l'acquis Schengen) |  | 2008-08-21 | 2008-08-21 ([RO 2008 5637](https://fedlex.data.admin.ch/eli/oc/2008/782)) |
 | [0.362.380.013](0.362.380.013%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 24 octobre 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 296/2008 du Parlement européen et du Conseil du 11 mars 2008 modifiant le code frontières Schengen (Développement de l'acquis Schengen) |  | 2008-10-24 | 2008-10-24 ([RO 2008 5639](https://fedlex.data.admin.ch/eli/oc/2008/783)) |
 | [0.362.380.014](0.362.380.014%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 19 décembre 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision 2008/859/CE du Conseil du 4 novembre 2008 modifiant l'annexe 3, partie I, des instructions consulaires communes relatives aux ressortissants de pays tiers soumis à l'obligation de visa de transit aéroportuaire (Développement de l'acquis Schengen) |  | 2008-12-19 | 2008-12-19 ([RO 2009 289](https://fedlex.data.admin.ch/eli/oc/2009/49)) |
+| [0.362.380.015](0.362.380.015%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 14 janvier 2009 entre la Suisse et la Communauté européenne concernant la reprise de la décision du Conseil 2008/905/CE du 27 novembre 2008 modifiant l'annexe 13 des instructions consulaires communes relative au remplissage de la vignette-visa (Développement de l'acquis Schengen) |  | 2009-01-14 | 2009-01-14 ([RO 2009 511](https://fedlex.data.admin.ch/eli/oc/2009/91)) |
