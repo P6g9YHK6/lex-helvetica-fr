@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [730.101](730.101%20Ordonnance%20sur%20les%20mesures%20de%20promotion%20dans%20le%20domaine%20de%20l%27%C3%A9nergie%20%28OPromEn%29.md) | Ordonnance sur les mesures de promotion dans le domaine de l'énergie | OPromEn | 2004-11-05 | 2008-02-01 |
 | [730.102](730.102%20Arr%C3%AAt%C3%A9%20concernant%20les%20conditions%20d%27utilisation%20des%20eaux%20souterraines%2C%20des%20lacs%20et%20des%20cours%20d%27eau%E2%80%A6.md) | Arrêté concernant les conditions d'utilisation des eaux souterraines, des lacs et des cours d'eau à des fins thermo-énergétiques |  | 1982-08-01 | 1982-08-01 |
 | [731.1](731.1%20Loi%20sur%20les%20Forces%20Motrices%20Valaisannes%20%28LFMV%29.md) | Loi sur les Forces Motrices Valaisannes | LFMV | 2005-06-01 | 2005-06-01 |
+| [734.1](734.1%20Loi%20cantonale%20sur%20l%27approvisionnement%20en%20%C3%A9lectricit%C3%A9%20%28LcApEl%29.md) | Loi cantonale sur l'approvisionnement en électricité | LcApEl | 2009-01-16 | 2009-01-16 |
