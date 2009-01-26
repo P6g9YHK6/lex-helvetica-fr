@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 85](https://img.shields.io/badge/Actes-85-A3261F)
+![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.672.911.82](0.672.911.82%20Convention%20avec%20la%20R%C3%A9publique%20d%27Afrique%20du%20Sud%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 8 mai 2007 entre la Confédération suisse et la République d'Afrique du Sud en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec prot.) |  | 2009-01-27 | 2009-01-27 ([RO 2009 991](https://fedlex.data.admin.ch/eli/oc/2009/152)) |
 | [0.672.912.31](0.672.912.31%20Convention%20avec%20la%20R%C3%A9publique%20d%27Albanie%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 12 novembre 1999 entre la Confédération suisse et la République d'Albanie en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 2000-12-21 | 2000-12-21 ([RO 2001 2518](https://fedlex.data.admin.ch/eli/oc/2001/375)) |
 | [0.672.913.61](0.672.913.61%20Convention%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%E2%80%A6%20%281978%29.md) | Convention du 30 novembre 1978 entre la Confédération suisse et la République fédérale d'Allemagne en vue d'éviter les doubles impositions en matière d'impôts sur les successions |  | 1980-09-28 | 1980-09-28 ([RO 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.913.62](0.672.913.62%20Convention%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%E2%80%A6%20%281971%29.md) | Convention du 11 août 1971 entre la Confédération suisse et la République fédérale d'Allemagne en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec échange de lettres, échange de notes, protocoles et ac. amiable) |  | 1972-12-29 | 2003-03-24 ([RO 2003 2530](https://fedlex.data.admin.ch/eli/oc/2003/387)) |
