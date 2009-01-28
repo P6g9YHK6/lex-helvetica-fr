@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [H 2 05](H%202%2005%20Loi%20sur%20la%20navigation%20dans%20les%20eaux%20genevoises%20%28LNav%29.md) | Loi sur la navigation dans les eaux genevoises | LNav | 2000-01-01 | 2007-01-27 |
-| [H 2 05.01](H%202%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20navigation%20dans%20les%20eaux%20genevoises%20%28RNav%29.md) | Règlement d’application de la loi sur la navigation dans les eaux genevoises | RNav | 1994-01-01 | 2008-11-11 |
+| [H 2 05.01](H%202%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20navigation%20dans%20les%20eaux%20genevoises%20%28RNav%29.md) | Règlement d’application de la loi sur la navigation dans les eaux genevoises | RNav | 1994-01-01 | 2009-01-29 |
 | [H 2 15.03](H%202%2015.03%20R%C3%A8glement%20concernant%20l%27indication%20du%20poids%20sur%20les%20gros%20colis%20destin%C3%A9s%20%C3%A0%20%C3%AAtre%20transport%C3%A9s%20par%E2%80%A6%20%28RPGCTB%29.md) | Règlement concernant l'indication du poids sur les gros colis destinés à être transportés par bateaux | RPGCTB | 1994-01-01 | 2006-02-28 |
