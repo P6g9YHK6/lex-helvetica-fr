@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2008-06-01 ([RO 2008 2269](https://fedlex.data.admin.ch/eli/oc/2008/328)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2009-01-01 ([RO 2008 5587](https://fedlex.data.admin.ch/eli/oc/2008/774)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20%28maladie%E2%80%A6%20%282008%29.md) | Ordonnance de l'OVF du 23 mai 2008 concernant la vaccination contre la fièvre catarrhale du mouton (maladie de la langue bleue) en 2008 |  | 2008-06-01 | 2008-06-01 ([RO 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
+| [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202009.md) | Ordonnance de l'OVF du 14 janvier 2009 concernant la vaccination contre la fièvre catarrhale du mouton en 2009 |  | 2009-02-01 | 2009-02-01 ([RO 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6%20%282007%29.md) | Ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public |  | 2007-04-01 | 2007-04-01 ([RO 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Ordonnance%20instituant%20des%20mesures%20pr%C3%A9ventives%20urgentes%20destin%C3%A9es%20%C3%A0%20emp%C3%AAcher%20l%27introduction%E2%80%A6%20%282005%29.md) | Ordonnance du 21 octobre 2005 instituant des mesures préventives urgentes destinées à empêcher l'introduction de la peste aviaire classique |  | 2005-10-25 | 2005-10-25 ([RO 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20classique%20dans%20la%20population%E2%80%A6%20%282006-601%29.md) | Ordonnance du 29 septembre 2006 visant à prévenir l'introduction de la peste aviaire classique dans la population de volaille domestique |  | 2006-10-15 | 2006-10-15 ([RO 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
