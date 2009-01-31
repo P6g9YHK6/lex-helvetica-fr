@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2008-06-01 ([RO 2008 2269](https://fedlex.data.admin.ch/eli/oc/2008/328)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2009-01-01 ([RO 2008 5587](https://fedlex.data.admin.ch/eli/oc/2008/774)) |
+| [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202009.md) | Ordonnance de l'OVF du 14 janvier 2009 concernant la vaccination contre la fièvre catarrhale du mouton en 2009 |  | 2009-02-01 | 2009-02-01 ([RO 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6.md) | Ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public |  | 2007-04-01 | 2007-04-01 ([RO 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Ordonnance%20visant%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20aviaire%20dans%20la%20population%20de%20volaille%E2%80%A6.md) | Ordonnance du 28 septembre 2007 visant à prévenir l'introduction de la peste aviaire dans la population de volaille domestique |  | 2007-10-15 | 2007-10-15 ([RO 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
 | [916.404](916.404%20Ordonnance%20concernant%20la%20banque%20de%20donn%C3%A9es%20sur%20le%20trafic%20des%20animaux%20%28Ordonnance%20sur%20la%20BDTA%29.md) | Ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic des animaux (Ordonnance sur la BDTA) |  | 2006-01-01 | 2009-01-01 ([RO 2008 3579](https://fedlex.data.admin.ch/eli/oc/2008/461)) |
