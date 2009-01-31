@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 100](https://img.shields.io/badge/Actes-100-A3261F)
+![Actes: 101](https://img.shields.io/badge/Actes-101-A3261F)
 
 ## Actes
 
@@ -97,6 +97,7 @@
 | [412.101.220.96](412.101.220.96%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante-assistant%20en%20soins%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 13 novembre 2008 sur la formation professionnelle initiale d'assistante/assistant en soins et santé communautaire avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5963](https://fedlex.data.admin.ch/eli/oc/2008/824)) |
 | [412.101.220.97](412.101.220.97%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20des%20mati%C3%A8res%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 24 novembre 2008 sur la formation professionnelle initiale de praticienne des matières synthétiques AFP/praticien des matières synthétiques AFP avec attestation fédérale de formation professionnelle (AFP) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6435](https://fedlex.data.admin.ch/eli/oc/2008/871)) |
 | [412.101.220.98](412.101.220.98%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20sculptrice%20sur%20bois-sculpteur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale de sculptrice sur bois/sculpteur sur bois avec certificat fédéral de capacité (CFC) |  | 2009-02-01 | 2009-02-01 ([RO 2009 237](https://fedlex.data.admin.ch/eli/oc/2009/40)) |
+| [412.101.220.99](412.101.220.99%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27artisane%20du%20bois-artisan%20du%20bois%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale d'artisane du bois/artisan du bois avec certificat fédéral de capacité (CFC) |  | 2009-02-01 | 2009-02-01 ([RO 2009 239](https://fedlex.data.admin.ch/eli/oc/2009/41)) |
 | [412.101.221.00](412.101.221.00%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20vanni%C3%A8re%20cr%C3%A9atrice-vannier%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale de vannière créatrice/vannier créateur avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2009 369](https://fedlex.data.admin.ch/eli/oc/2009/65)) |
 | [412.101.221.01](412.101.221.01%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20tonneli%C3%A8re-tonnelier%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale de tonnelière/tonnelier avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2009 371](https://fedlex.data.admin.ch/eli/oc/2009/66)) |
 | [412.101.221.03](412.101.221.03%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20impression%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 28 novembre 2008 sur la formation professionnelle initiale de technologue en impression avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2009-01-01 ([RO 2009 375](https://fedlex.data.admin.ch/eli/oc/2009/68)) |
