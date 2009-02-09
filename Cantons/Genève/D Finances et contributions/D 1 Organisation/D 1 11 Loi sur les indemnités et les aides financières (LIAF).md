@@ -4,7 +4,7 @@ nr: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 short: "LIAF"
 link: "https://www.lexfind.ch/fe/de/tol/31715"
-version_date: "2008-04-08"
+version_date: "2009-02-10"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -69,7 +69,7 @@ La présente loi s’applique à toutes les indemnités et les aides financière
 
 ### Art. 6 Légalité <a id="art-6"></a>
 
-1 La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales. 2 Toutefois, les aides financières uniques, égales ou inférieures à 200 000 francs ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas quatre ans, peuvent être accordées par le Conseil d'Etat par voie d'arrêté.
+1 La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales. 2 Toutefois, les aides financières uniques, égales ou inférieures à 200 000 F ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 4 ans, peuvent être accordées par le Conseil d'Etat par voie d'arrêté.
 
 ### Art. 7 Opportunité <a id="art-7"></a>
 
@@ -219,27 +219,25 @@ La prescription est interrompue par toute sommation de paiement formulée par é
 
 ### Art. 30 Dispositions pénales : amendes <a id="art-30"></a>
 
-1 Celui qui, intentionnellement ou par négligence grave, donne sur des faits importants des indications inexactes ou incomplètes, ou tait de tels faits, en vue d’obtenir une indemnité ou une aide financière, est puni d’une amende pouvant aller jusqu’à 50 000 francs. 2 Si l’auteur du délit agit à son profit, l’amende peut s’élever à 100 000 francs au plus. 3 La restitution de toute ou partie de l'indemnité ou de l'aide financière sera en outre exigée. 4 L’instigation et la complicité sont punissables.
+1 Celui qui, intentionnellement ou par négligence grave, donne sur des faits importants des indications inexactes ou incomplètes, ou tait de tels faits, en vue d’obtenir une indemnité ou une aide financière, est puni d’une amende pouvant aller jusqu’à 50 000 F. 2 Si l’auteur du délit agit à son profit, l’amende peut s’élever à 100 000 F au plus. 3 La restitution de toute ou partie de l'indemnité ou de l'aide financière sera en outre exigée. 4 L’instigation et la complicité sont punissables.
 
 ### Art. 31 Dénonciation <a id="art-31"></a>
 
 En outre, les autorités compétentes dénoncent à la juridiction pénale ordinaire les actes qui leur paraissent constituer une infraction au code pénal suisse.
 
-## Chapitre IX Autorités compétentes et voies de droit
+## Chapitre IX Autorités compétentes(3)
 
 ### Art. 32 Autorités compétentes <a id="art-32"></a>
 
 1 Le Conseil d'Etat est compétent pour résilier les contrats de droit public par voie d'arrêté. La révocation des décisions appartient aux départements. Chacune de ces autorités ordonnera la restitution des indemnités et des aides financières. 2 Les départements sont compétents pour prononcer les sanctions relevant du droit pénal administratif.
 
-### Art. 33 Voies de droit <a id="art-33"></a>
-
-1 Les décisions des départements sont susceptibles de recours conformément aux dispositions de la loi sur la procédure administrative. 2 Lorsque le recours au Tribunal administratif n’est pas recevable, conformément à l’article 56B, alinéa 3, lettre a, de la loi sur l’organisation judiciaire, du 22 novembre 1941, les décisions des départements sont définitives.
+### Art. 33(3) <a id="art-33"></a>
 
 ## Chapitre X Dispositions finales et transitoires
 
 ### Art. 34 Rapport avec les dispositions spéciales <a id="art-34"></a>
 
-1 Dès son entrée en vigueur, la présente loi s’applique à l’ensemble des indemnités et des aides financières cantonales existantes. 2 Les dispositions légales qui sont en contradiction avec la présente loi doivent être adaptées d'ici au 31 décembre 2008. (1)
+1 Dès son entrée en vigueur, la présente loi s’applique à l’ensemble des indemnités et des aides financières cantonales existantes. 2 Les dispositions légales qui sont en contradiction avec la présente loi, lors de son entrée en vigueur, doivent être adaptées d'ici au 31 décembre 2009. Le Conseil d'Etat est toutefois tenu de transmettre au Grand Conseil les projets de loi nécessaires d'ici au 31 décembre 2008, le Grand Conseil disposant alors d'un an au maximum pour les traiter.(4)
 
 ### Art. 35 Dispositions transitoires <a id="art-35"></a>
 
@@ -260,3 +258,5 @@ Modifications :
 | 1. n.t. : 11/4, 12/3 phr. 1, 12/3a, 34/2 | 16.11.2007 | 15.01.2008 |
 |---|---|---|
 | 2. n. : 23/1d | 25.01.2008 | 08.04.2008 |
+| 3. n.t. : chap. IX; a. : 33 | 18.09.2008 | 01.01.2009 |
+| 4. n.t. : 34/2 | 05.12.2008 | 10.02.2009 |
