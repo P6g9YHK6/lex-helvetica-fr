@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [K 2 10](K%202%2010%20Loi%20relative%20au%20financement%20de%20la%20collaboration%20entre%20les%20cantons%20de%20Vaud%20et%20de%20Gen%C3%A8ve%20dans%E2%80%A6%20%28LFCSP%29.md) | Loi relative au financement de la collaboration entre les cantons de Vaud et de Genève dans le domaine de la santé publique et des hôpitaux | LFCSP | 1993-01-01 | 1993-01-01 |
 | [K 2 16](K%202%2016%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20centre%20romand%20de%20neurochirurgie%20%28LCRN%29.md) | Loi concernant la création d'un centre romand de neurochirurgie | LCRN | 2007-10-01 | 2007-10-01 |
 | [K 2 20](K%202%2020%20Convention%20intercantonale%20relative%20%C3%A0%20la%20coordination%20et%20%C3%A0%20la%20concentration%20de%20la%20m%C3%A9decine%E2%80%A6%20%28CIMHS%29.md) | Convention intercantonale relative à la coordination et à la concentration de la médecine hautement spécialisée | CIMHS | 2009-01-01 | 2009-01-01 |
+| [K 2 20.0](K%202%2020.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28L-CIMHS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative à la médecine hautement spécialisée | L-CIMHS | 2009-02-10 | 2009-02-10 |
