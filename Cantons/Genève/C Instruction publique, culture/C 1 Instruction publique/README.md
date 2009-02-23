@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
+![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
 
 ## Actes
 
@@ -10,6 +10,9 @@
 |---|---|---|---|---|
 | [C 1 05](C%201%2005%20Concordat%20intercantonal%20sur%20la%20coordination%20scolaire%20%28CICS%29.md) | Concordat intercantonal sur la coordination scolaire | CICS | 1971-06-09 | 1971-06-09 |
 | [C 1 05.0](C%201%2005.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20intercantonal%20sur%20la%20coordination%E2%80%A6%20%28L-CICS%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat intercantonal sur la coordination scolaire | L-CICS | 1971-06-19 | 1971-06-19 |
+| [C 1 06.0](C%201%2006.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27harmonisation%E2%80%A6%20%28L-HarmoS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur l'harmonisation de la scolarité obligatoire | L-HarmoS | 2009-02-24 | 2009-02-24 |
+| [C 1 07.0](C%201%2007.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20scolaire%20romande%20%28L-CSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention scolaire romande | L-CSR | 2009-02-24 | 2009-02-24 |
+| [C 1 08.0](C%201%2008.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20collaboration%20dans%E2%80%A6%20%28L-AICPS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée | L-AICPS | 2009-02-24 | 2009-02-24 |
 | [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2009-01-01 |
 | [C 1 10.03](C%201%2010.03%20R%C3%A8glement%20d%E2%80%99application%20de%20certaines%20dispositions%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP%29.md) | Règlement d’application de certaines dispositions de la loi sur l’instruction publique | RIP | 2001-04-05 | 2008-09-11 |
 | [C 1 10.04](C%201%2010.04%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99article%2016%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP-16%29.md) | Règlement d’application de l’article 16 de la loi sur l’instruction publique | RIP-16 | 2004-10-01 | 2009-01-01 |
