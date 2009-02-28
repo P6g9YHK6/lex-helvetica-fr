@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [670.911](670.911%20D%C3%89CRET%20sur%20la%20ratification%20par%20le%20Canton%20de%20Vaud%20de%20l%27Accord%20avec%20le%20Gouvernement%E2%80%A6%20%28DAIRT%29.md) | DÉCRET sur la ratification par le Canton de Vaud de l'Accord du 11 avril 1983 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l'imposition des rémunérations des travailleurs frontaliers | DAIRT | 1991-01-01 | 2008-01-01 |
 | [670.92](670.92%20ACCORD%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%20%C3%A0%20l%27imposition%20des%20r%C3%A9mun%C3%A9rations%E2%80%A6%20%28A-IRT%29.md) | ACCORD entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l'imposition des rémunérations des travailleurs frontaliers | A-IRT | 1983-01-01 | 1983-01-01 |
 | [670.93](670.93%20ACCORD%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20cantons%20de%20Vaud%20et%20B%C3%A2le-Ville%20en%20mati%C3%A8re%20d%27exon%C3%A9ration%E2%80%A6%20%28A-rR-BS%29.md) | ACCORD de réciprocité entre les cantons de Vaud et Bâle-Ville en matière d'exonération de l'impôt sur le revenu et la fortune | A-rR-BS | 1959-06-30 | 1959-06-30 |
-| [670.94](670.94%20ACCORD%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20cantons%20de%20Vaud%20et%20Berne%20en%20mati%C3%A8re%20d%27exon%C3%A9ration%20de%20l%27imp%C3%B4t%E2%80%A6%20%28A-rR-BE%29.md) | ACCORD de réciprocité entre les cantons de Vaud et Berne en matière d'exonération de l'impôt sur le revenu et la fortune | A-rR-BE | 1960-02-12 | 1960-02-12 |
 | [670.95.1](670.95.1%20ARR%C3%8AT%C3%89%20accordant%20au%20Canton%20de%20Berne%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-BE%29.md) | ARRÊTÉ accordant au Canton de Berne la réciprocité en matière de droit de mutation | ArMut-BE | 1925-04-28 | 1925-04-28 |
 | [670.95.2](670.95.2%20ARR%C3%8AT%C3%89%20accordant%20au%20Canton%20de%20Saint-Gall%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-SG%29.md) | ARRÊTÉ accordant au Canton de Saint-Gall la réciprocité en matière de droit de mutation | ArMut-SG | 1930-12-08 | 1930-12-08 |
 | [670.95.3](670.95.3%20ARR%C3%8AT%C3%89%20accordant%20au%20Canton%20de%20Glaris%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20de%20droit%20de%20mutation%20%28ArMut-GL%29.md) | ARRÊTÉ accordant au Canton de Glaris la réciprocité en matière de droit de mutation | ArMut-GL | 1930-12-08 | 1930-12-08 |
