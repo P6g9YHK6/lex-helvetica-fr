@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [311.1](311.1%20Loi%20d%27application%20du%20Code%20p%C3%A9nal%20suisse%20%28LACP%29.md) | Loi d'application du Code pénal suisse | LACP | 2001-01-01 | 2007-01-01 |
+| [311.1](311.1%20Loi%20d%27application%20du%20Code%20p%C3%A9nal%20suisse%20%28LACP%29.md) | Loi d'application du Code pénal suisse | LACP | 2001-01-01 | 2009-03-01 |
 | [311.100](311.100%20R%C3%A8glement%20sur%20la%20fonction%20et%20l%27organisation%20des%20juges%20d%27instruction%20p%C3%A9nale%20%28RJIP%29.md) | Règlement sur la fonction et l'organisation des juges d'instruction pénale | RJIP | 1993-01-01 | 1993-01-01 |
 | [311.200](311.200%20Ordonnance%20g%C3%A9n%C3%A9rale%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20du%20code%20p%C3%A9nal%20suisse%20%28OELACP%29.md) | Ordonnance générale d'exécution de la loi d'application du code pénal suisse | OELACP | 2007-01-01 | 2007-01-01 |
 | [312.0](312.0%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20du%20canton%20du%20Valais%20%28LACPP%29.md) | Code de procédure pénale du canton du Valais | LACPP | 2005-01-01 | 2009-01-01 |
