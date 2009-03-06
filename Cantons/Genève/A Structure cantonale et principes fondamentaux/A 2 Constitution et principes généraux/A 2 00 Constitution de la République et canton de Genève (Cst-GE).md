@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2008-07-01"
+version_date: "2009-03-07"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -17,8 +17,6 @@ Tableau historique
 du 24 mai 1847(51)
 
 (Entrée en vigueur : 25 mai 1847)
-
-## Etat à ce jour
 
 Le peuple genevois a décrété la constitution suivante :
 
@@ -471,9 +469,7 @@ Le Grand Conseil se prononce sur l’initiative. S’il la refuse, il peut lui o
 
 ##### Art. 68C(95) Invalidation <a id="art-68c"></a>
 
-1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre. 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
-
-3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
+1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre. 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare l’initiative nulle. 3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare l’initiative nulle.
 
 ##### Art. 68D(95) Prise en considération <a id="art-68d"></a>
 
@@ -688,9 +684,10 @@ Ne peuvent siéger ensemble au Conseil d’Etat des conjoints, des parents en li
 1 La charge de conseiller d’Etat est incompatible :
 
 - a) avec toute autre fonction publique salariée;
-- b) avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative.
+- b) avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative;
+- c) avec le mandat de conseiller national ou conseiller aux Etats. (123)
 
-2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans laquelle il exerce, soit directement, soit par personne interposée, une influence prépondérante, ne peut être en relations d’affaires, directes ou indirectes, avec l’Etat. 3 Les conseillers d’Etat peuvent cependant appartenir, à titre de délégués des pouvoirs publics, aux conseils d’institutions de droit public, de sociétés ou de fondations auxquelles la Confédération, l’Etat ou les communes sont intéressés, au sens de l’article 762 du code des obligations. 4 Ils peuvent être également conseiller national ou conseiller aux Etats. Toutefois, seuls deux d’entre eux au plus peuvent être conseiller national ou conseiller aux Etats. 5 Si le nombre fixé à l’alinéa 4 est dépassé et à défaut de renonciation volontaire à l’un ou l’autre des mandats, la priorité appartient, lors d’une élection au Conseil d’Etat, aux plus anciens conseillers d’Etat, et lors d’une élection à l’Assemblée fédérale, aux conseillers nationaux ou aux Etats sortants, puis aux plus anciens conseillers d’Etat. A ancienneté égale, le plus âgé a la préséance. 6 Les conseillers d’Etat doivent, dans les 6 mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article. 7 Les fonctionnaires cantonaux ou municipaux élus conseillers d’Etat doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
+2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans laquelle il exerce, soit directement, soit par personne interposée, une influence prépondérante, ne peut être en relations d’affaires, directes ou indirectes, avec l’Etat. 3 Les conseillers d’Etat peuvent cependant appartenir, à titre de délégués des pouvoirs publics, aux conseils d’institutions de droit public, de sociétés ou de fondations auxquelles la Confédération, l’Etat ou les communes sont intéressés, au sens de l’article 762 du code des obligations. 4 (123) 5 (123) 6 Les conseillers d’Etat doivent, dans les 6 mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article. 7 Les fonctionnaires cantonaux ou municipaux élus conseillers d’Etat doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
 
 #### Art. 107 Décorations et pensions étrangères <a id="art-107"></a>
 
@@ -1117,7 +1114,11 @@ La loi règle tout ce qui concerne l’application du présent titre.
 
 ## Titre XIV Dispositions diverses
 
-### Art. 174A(99) Organisation administrative <a id="art-174a"></a>
+### Art. 174A(122) Gestion de l'Etat <a id="art-174a"></a>
+
+1 La gestion de l’Etat doit être économe et efficace; elle respecte le principe de subsidiarité, notamment à l’égard des communes et des particuliers. 2 L’Etat se dote d’une planification financière quadriennale. 3 L'approbation d'un budget de fonctionnement déficitaire requiert la majorité absolue des membres composant le Grand Conseil. 4 Toute prestation ou subvention doit reposer sur une base légale. 5 L’Etat vérifie périodiquement que les prestations qu’il fournit et les subventions qu’il octroie sont efficaces, nécessaires et supportables financièrement. Il renonce aux prestations et subventions qui ne répondent pas à ces conditions.
+
+### Art. 174B(122) Organisation administrative <a id="art-174b"></a>
 
 1 L’administration de l’Etat de Genève et des communes doit être fonctionnelle, efficace et structurée de manière à éviter des lenteurs, des travaux faits à double et, d’une manière générale, des dépenses sans relation avec le résultat recherché. 2 A cet effet et chaque fois qu’il l’estime nécessaire, le Conseil d’Etat mandate une fiduciaire pour procéder à un audit général ou sectoriel afin de :
 
@@ -1160,7 +1161,7 @@ Fumée passive 1 Vu l'intérêt public que constitue le respect de l'hygiène pu
 
 ### Art. 178C(120) Chiens dangereux <a id="art-178c"></a>
 
-Interdictions et mesures de sécurité 1 En vue de garantir la sécurité publique, les chiens appartenant à des races dites d'attaque ou jugées dangereuses, dont le Conseil d'Etat dresse la liste, ainsi que les croisements issus de l'une de ces races, sont interdits sur l'ensemble du territoire du canton. 2 Cette interdiction s'applique à tout autre chien dressé à l'attaque ou ayant un comportement agressif ou dangereux ainsi qu'aux chiens provenant de toute lignée présentant des caractéristiques génétiques d'agressivité et de dangerosité. 3 Les chiens de grande taille, d'un poids supérieur à 25 kilos, pouvant de ce fait présenter un danger potentiel, doivent être déclarés et faire l'objet d'une éducation adéquate et d'une autorisation de détention délivrée par l'autorité compétente. Celle-ci est délivrée sur la base d'un examen destiné à évaluer le comportement de l'animal et la capacité du détenteur à le maîtriser en toutes circonstances. 4 Les agents de la force publique ainsi que les gardes-frontière ayant une formation adéquate sont autorisés à utiliser des chiens de races dites d'attaque. Le Conseil d'Etat adopte des règles quant à l'utilisation de chiens par la force publique. 5 Toute violation des alinéas 1 et 2 ainsi que de l'article 182, alinéa 2, est passible d'une peine pénale de police et entraîne le séquestre ainsi que, le cas échéant, l'euthanasie de l'animal. L'autorité compétente peut retirer l'effet suspensif aux recours interjetés contre ces mesures, qui sont également applicables aux chiens de grande taille, au sens de l'alinéa 3, n'ayant pas fait l'objet d'une autorisation de détention. 6 L'application des dispositions du présent article est confiée à une autorité désignée par le Conseil d'Etat, laquelle doit présenter chaque année au Grand Conseil un rapport sur ses activités.
+Interdictions et mesures de sécurité 1 En vue de garantir la sécurité publique, les chiens appartenant à des races dites d'attaque ou jugées dangereuses, dont le Conseil d'Etat dresse la liste, ainsi que les croisements issus de l'une de ces races, sont interdits sur l'ensemble du territoire du canton. 2 Cette interdiction s'applique à tout autre chien dressé à l'attaque ou ayant un comportement agressif ou dangereux ainsi qu'aux chiens provenant de toute lignée présentant des caractéristiques génétiques d'agressivité et de dangerosité. 3 Les chiens de grande taille, d'un poids supérieur à 25 kilos, pouvant de ce fait présenter un danger potentiel, doivent être déclarés et faire l'objet d'une éducation adéquate et d'une autorisation de détention délivrée par l'autorité compétente. Celle-ci est délivrée sur la base d'un examen destiné à évaluer le comportement de l'animal et la capacité du détenteur à le maîtriser en toutes circonstances. 4 Les agents de la force publique ainsi que les gardes-frontière ayant une formation adéquate sont autorisés à utiliser des chiens de races dites d'attaque. Le Conseil d'Etat adopte des règles quant à l'utilisation de chiens par la force publique. 5 Toute violation des alinéas 1 et 2 ainsi que de l'article 182, alinéa 4, est passible d'une peine pénale de police et entraîne le séquestre ainsi que, le cas échéant, l'euthanasie de l'animal. L'autorité compétente peut retirer l'effet suspensif aux recours interjetés contre ces mesures, qui sont également applicables aux chiens de grande taille, au sens de l'alinéa 3, n'ayant pas fait l'objet d'une autorisation de détention. 6 L'application des dispositions du présent article est confiée à une autorité désignée par le Conseil d'Etat, laquelle doit présenter chaque année au Grand Conseil un rapport sur ses activités.
 
 ## Titre XV Mode de révision
 
@@ -1186,13 +1187,13 @@ Sont abrogées les lois constitutionnelles :
 - h) abrogeant et remplaçant la loi constitutionnelle du 6 juin 1891 sur le droit d’initiative, du 17 juin 1905;
 - i) supprimant le budget des cultes, du 15 juin 1907;
 - j) décrétant l’incompatibilité des fonctions de conseiller d’Etat et de celles des magistrats de l’ordre judiciaire (à l’exception des juges à la Cour de cassation, des juges suppléants, des juges assesseurs et des juges de conseils de prud’hommes) avec le mandat de député au Grand Conseil et abrogeant l’article 69 de la constitution du 24 mai 1847, du 13 mars 1926;
-- k) abrogeant la loi constitutionnelle sur le référendum obligatoire en matière financière du 9 mars 1927 et la remplaçant par d’autres dispositions, du 21 février 1931;
+- k) abrogeant la loi constitutionnelle sur le référendum obligatoire en matière financière, du 9 mars 1927, et la remplaçant par d’autres dispositions, du 21 février 1931;
 - l) abrogeant la loi constitutionnelle du 13 septembre 1919 pour l’élection par le peuple des députés au Conseil des Etats et la remplaçant par des dispositions nouvelles, du 9 mai
 - 1931.
 
 ### Art. 182(106) Dispositions transitoires <a id="art-182"></a>
 
-1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités. 2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A défaut, elles sont annulées de plein droit.(117) 3 Si la votation populaire prévue à l’alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s’applique aux procédures pendantes devant l’autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d’annulation de plein droit d’une modification légale.(117) 4 L'interdiction des chiens dangereux, au sens de l'article 178C, alinéas 1 et 2, n'est pas applicable aux animaux qui se trouvent légalement sur le territoire du canton avant son adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120)
+1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités. 2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A défaut, elles sont annulées de plein droit.(117) 3 Si la votation populaire prévue à l’alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s’applique aux procédures pendantes devant l’autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d’annulation de plein droit d’une modification légale.(117) 4 L'interdiction des chiens dangereux, au sens de l'article 178C, alinéas 1 et 2, n'est pas applicable aux animaux qui se trouvent légalement sur le territoire du canton avant son adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120) 5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123)
 
 ## Historique
 
@@ -1248,9 +1249,9 @@ a. : 37-38
 | 16. n.t. : 117, 123 | 21.09.1901 | 13.10.1901 |
 | 17. n.t. : 99 | 29.10.1904 | 28.11.1904 |
 | j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale | 18.02.1905 | 21.03.1905 |
-| 18. n.t. : 18-20 | 17.05.1905 | 01.01.1906 |
-| 19. n.t. : LC sur le droit d’initiative en matière cantonale | 17.05.1905 | 07.10.1905 |
-| 20. n.t. : 27, 66 | 17.05.1905 | 07.10.1905 |
+| 18. n.t. : LC sur le droit d’initiative en matière cantonale | 17.05.1905 | 07.10.1905 |
+| 19. n.t. : 27, 66 | 17.05.1905 | 07.10.1905 |
+| 20. n.t. : 18-20 | 17.05.1905 | 01.01.1906 |
 | 21. n. : LC supprimant le budget des cultes; | 15.06.1907 | 01.01.1909 |
 
 a. : titre X (114-134), 138; a. : 2-3 LC pour la création d’un hospice général; a. : LC sur le culte catholique
@@ -1323,10 +1324,9 @@ n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal
 
 46\. n.t. : 29 15.10.1949
 
-03.05.1952 20.07.1952 47. n. : (d. : 96/2 96/3) 96/2
-
-| y. n. : 1/2 LC instituant des conseils de prud’hommes | 17.03.1956 | 25.05.1956 |
+| 47. n. : (d. : 96/2 >> 96/3) 96/2 | 03.05.1952 | 20.07.1952 |
 |---|---|---|
+| y. n. : 1/2 LC instituant des conseils de prud’hommes | 17.03.1956 | 25.05.1956 |
 | 48. n.t. : 58 | 07.07.1956 | 06.03.1957 |
 | 49. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; | 25.01.1957 | 01.11.1957 |
 
@@ -1360,11 +1360,9 @@ a. : 103, 108
 | 62. n. : 85A; n.t. : 85 | 15.11.1968 | 21.05.1970 |
 | 63. n.t. : 50/5 | 20.06.1969 | 21.05.1970 |
 | 64. n.t. : 85A, 86 | 09.10.1969 | 21.05.1970 |
-| 27.02.1970 | 21.05.1970 |
-| 65. n. : (d. : 131/2 | 131/4) 131/2-3 |
+| 65. n. : (d. : 131/2 >> 131/4) 131/2-3 | 27.02.1970 | 21.05.1970 |
 | 66. n.t. : 159/1 phr. 1, 159/3 | 19.12.1970 | 20.02.1971 |
-| 23.02.1973 | 06.10.1973 |
-| 67. n. : (d. : 40/e-f | 40/f-g) 40/e; n.t. : 40/d |
+| 67. n. : (d. : 40/e-f >> 40/f-g) 40/e; n.t. : 40/d | 23.02.1973 | 06.10.1973 |
 | 68. n. : titre XA (158, 158A-158C, 159-160) | 22.06.1973 | 27.09.1973 |
 | 69. n. : 178A | 19.05.1974 | 01.06.1974 |
 | 70. n. : 155/4-9; n.t. : 155/3 | 25.04.1974 | 17.06.1975 |
@@ -1404,8 +1402,7 @@ n.t. : chap. III du titre VI
 | 88. n.t. : 40/b, 40/d-e | 12.09.1985 | 22.02.1986 |
 | 89. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1 | 13.09.1985 | 08.03.1986 |
 | 90. n. : titre XD, 160C | 07.12.1986 | 25.12.1986 |
-| 18.09.1987 | 24.12.1987 |
-| 91. n. : (d. : 2A | 2B) 2A |
+| 91. n. : (d. : 2A >> 2B) 2A | 18.09.1987 | 24.12.1987 |
 | 92. n. : 10A | 11.05.1989 | 07.03.1992 |
 | 93. n.t. : 133, 136 | 03.05.1991 | 25.01.1992 |
 | 94. n.t. : 40 | 13.03.1992 | 17.10.1992 |
@@ -1435,9 +1432,8 @@ a. : 141-143
 | 110. n. : 53A; n.t. : 54/2a | 02.12.2001 | 01.01.2002 |
 | 111. n.t. :158/1, 158B/1 | 03.03.2002 | 27.04.2002 |
 | 112. n. : chap. I-III du titre XB, | 02.06.2002 | 29.06.2002 |
-| (d. : 160A-C | 160C-E) 160A-160B; |
 
-n.t. : titre XB
+(d. : 160A-C >> 160C-E) 160A-160B; n.t. : titre XB
 
 | z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal | — | — |
 |---|---|---|
@@ -1453,7 +1449,7 @@ n.t. : 47/1, 49/1, 74/1
 | 115. n. : 53B | 21.05.2006 | 07.09.2006 |
 |---|---|---|
 | 116. n.t. : 74/1e | 23.11.2006 |
-| 117. n. : 53A/2, titre XE, 160F, 182/2-3; | 20.01.2007 |
+| 117. n. : 53A/2, titre XE, 160F, 182/2, 182/3; | 20.01.2007 |
 
 n.t. : 53A (note)
 
@@ -1464,3 +1460,5 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 | 119. n.t. : 158 | 16.12.2007 | 29.01.2008 |
 | 120. n. : 178C, 182/4 | 24.02.2008 | 08.04.2008 |
 | 121. n. : 178B | 24.02.2008 | 01.07.2008 |
+| 122. n. : (d. : 174A >> 174B) 174A | 30.11.2008 | 13.01.2009 |
+| 123. n. : 106/1c, 182/5; a. : 106/4, 106/5 | 08.02.2009 | 07.03.2009 |
