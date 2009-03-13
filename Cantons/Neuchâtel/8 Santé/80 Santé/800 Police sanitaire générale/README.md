@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [800.100.02](800.100.02%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20service%20d%27%C3%A9quipements%20techniques%20lourds%20et%20d%27autres%20%C3%A9quipements%E2%80%A6.md) | Arrêté concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe |  | 1998-04-01 | 2006-08-30 |
 | [800.100.03](800.100.03%20Directive%20aux%20organes%20de%20contr%C3%B4le%20des%20institutions%20du%20secteur%20neuch%C3%A2telois%20de%20la%20sant%C3%A9%20publique.md) | Directive aux organes de contrôle des institutions du secteur neuchâtelois de la santé publique |  | 2001-01-01 | 2008-01-01 |
 | [800.100.04](800.100.04%20Arr%C3%AAt%C3%A9%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20la%20convention%20intercantonale%20relative%20%C3%A0%20la%20m%C3%A9decine%20hautement%E2%80%A6%20%28CIMHS%29.md) | Arrêté concernant l'adhésion à la convention intercantonale relative à la médecine hautement spécialisée (CIMHS) |  | 2008-10-06 | 2008-10-06 |
+| [800.100.040](800.100.040%20Convention%20intercantonale%20relative%20%C3%A0%20la%20m%C3%A9decine%20hautement%20sp%C3%A9cialis%C3%A9e%20%28CIMHS%29.md) | Convention intercantonale relative à la médecine hautement spécialisée | CIMHS | 2009-03-14 | 2009-03-14 |
 | [800.101](800.101%20Loi%20portant%20constitution%20d%E2%80%99un%20%C3%A9tablissement%20de%20droit%20public%20pour%20le%20maintien%20%C3%A0%20domicile%20%28NOMAD%E2%80%A6%20%28LNomad%29.md) | Loi portant constitution d’un établissement de droit public pour le maintien à domicile (NOMAD – Neuchâtel organise le maintien à domicile) | LNomad | 2006-10-30 | 2006-10-30 |
 | [800.101.1](800.101.1%20Arr%C3%AAt%C3%A9%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20membres%20du%20Conseil%20d%27administration%20de%20NOMAD%20%E2%80%93%20Neuch%C3%A2tel%20organise%E2%80%A6.md) | Arrêté fixant la rémunération des membres du Conseil d'administration de NOMAD – Neuchâtel organise le maintien à domicile |  | 2006-12-01 | 2006-12-01 |
 | [800.101.2](800.101.2%20Arr%C3%AAt%C3%A9%20approuvant%20les%20conventions%20d%27int%C3%A9gration%20conclues%20entre%20les%20fondations%20et%20associations%20d%27aide%E2%80%A6.md) | Arrêté approuvant les conventions d'intégration conclues entre les fondations et associations d'aide et de soins à domicile et NOMAD |  | 2007-12-19 | 2007-12-19 |
