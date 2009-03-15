@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [0.232.111.196.54](0.232.111.196.54%20Trait%C3%A9%20avec%20la%20R%C3%A9publique%20portugaise%20sur%20la%20protection%20des%20indications%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Traité du 16 septembre 1977 entre la Confédération suisse et la République portugaise sur la protection des indications de provenance, des appellations d'origine et des dénominations similaires (avec prot. et annexes) |  | 1980-05-14 | 1980-05-14 ([RO 1980 477](https://fedlex.data.admin.ch/eli/oc/1980/477_477_477)) |
 | [0.232.111.197.41](0.232.111.197.41%20Trait%C3%A9%20avec%20la%20R%C3%A9publique%20Socialiste%20Tch%C3%A9coslovaque%20sur%20la%20protection%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Traité du 16 novembre 1973 entre la Confédération Suisse et la République Socialiste Tchécoslovaque sur la protection des indications de provenance, des appellations d'origine et d'autres dénominations géographiques (avec prot. et annexes) |  | 1976-01-14 | 1976-01-14 ([RO 1975 1657](https://fedlex.data.admin.ch/eli/oc/1975/1657_1657_1657)) |
 | [0.232.112.1](0.232.112.1%20Trait%C3%A9%20sur%20le%20droit%20des%20marques%20%28avec%20R%20d%27ex.%29.md) | Traité du 27 octobre 1994 sur le droit des marques (avec R d'ex.) |  | 1997-05-01 | 2007-09-12 ([RO 2007 4671](https://fedlex.data.admin.ch/eli/oc/2007/661)) |
+| [0.232.112.11](0.232.112.11%20Trait%C3%A9%20de%20Singapour%20sur%20le%20droit%20des%20marques%20%28avec%20R%20d%27ex.%29.md) | Traité de Singapour du 27 mars 2006 sur le droit des marques (avec R d'ex.) |  | 2009-03-16 | 2009-03-16 ([RO 2009 887](https://fedlex.data.admin.ch/eli/oc/2009/150)) |
 | [0.232.112.2](0.232.112.2%20Arrangement%20de%20Madrid%20concernant%20l%27enregistrement%20international%20des%20marques%20de%20fabrique%E2%80%A6%20%281957%29.md) | Arrangement de Madrid concernant l'enregistrement international des marques de fabrique ou de commerce, révisé à Nice le 15 juin 1957 |  | 1966-12-15 | 1988-04-01 ([RO 1962 1018](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
 | [0.232.112.21](0.232.112.21%20R%C3%A8glement%20d%27ex%C3%A9cution%20commun%20de%20l%27Arrangement%20de%20Madrid%20concernant%E2%80%A6%20%28avec%20bar%C3%A8me%20et%20instr.%29.md) | Règlement d'exécution commun du 18 janvier 1996 de l'Arrangement de Madrid concernant  l'enregistrement international des marques et au protocole relatif à cet arrangement (avec barème et instr.) |  | 1996-04-01 | 2008-09-01 ([RO 2009 591](https://fedlex.data.admin.ch/eli/oc/2009/104)) |
 | [0.232.112.3](0.232.112.3%20Arrangement%20de%20Madrid%20concernant%20l%27enregistrement%20international%20des%20marques%20r%C3%A9vis%C3%A9%20%C3%A0%20Stockholm%E2%80%A6%20%281967%29.md) | Arrangement de Madrid concernant l'enregistrement international des marques révisé à Stockholm le 14 juillet 1967 |  | 1970-09-19 | 2006-09-20 ([RO 2006 4433](https://fedlex.data.admin.ch/eli/oc/2006/675)) |
