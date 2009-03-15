@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [800.10](800.10%20R%C3%A8glement%20sur%20les%20autorit%C3%A9s%20sanitaires%20cantonales.md) | Règlement sur les autorités sanitaires cantonales |  | 1988-05-04 | 2006-05-24 |
 | [800.100](800.100%20R%C3%A8glement%20provisoire%20d%27ex%C3%A9cution%20de%20la%20loi%20de%20sant%C3%A9.md) | Règlement provisoire d'exécution de la loi de santé |  | 2002-09-01 | 2006-05-24 |
 | [800.100.01](800.100.01%20R%C3%A8glement%20sur%20l%27autorisation%20d%27exploitation%20et%20la%20surveillance%20des%20institutions%20%28RASI%29.md) | Règlement sur l'autorisation d'exploitation et la surveillance des institutions | RASI | 2002-08-21 | 2006-09-27 |
+| [800.100.010](800.100.010%20Directive%20relative%20%C3%A0%20la%20reconnaissance%20des%20formations%20pour%20les%20directions%20de%20homes%20et%20de%20homes%E2%80%A6.md) | Directive relative à la reconnaissance des formations pour les directions de homes et de homes médicalisés |  | 2009-03-16 | 2009-03-16 |
 | [800.100.02](800.100.02%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20service%20d%27%C3%A9quipements%20techniques%20lourds%20et%20d%27autres%20%C3%A9quipements%E2%80%A6.md) | Arrêté concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe |  | 1998-04-01 | 2006-08-30 |
 | [800.100.03](800.100.03%20Directive%20aux%20organes%20de%20contr%C3%B4le%20des%20institutions%20du%20secteur%20neuch%C3%A2telois%20de%20la%20sant%C3%A9%20publique.md) | Directive aux organes de contrôle des institutions du secteur neuchâtelois de la santé publique |  | 2001-01-01 | 2008-01-01 |
 | [800.100.04](800.100.04%20Arr%C3%AAt%C3%A9%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20la%20convention%20intercantonale%20relative%20%C3%A0%20la%20m%C3%A9decine%20hautement%E2%80%A6%20%28CIMHS%29.md) | Arrêté concernant l'adhésion à la convention intercantonale relative à la médecine hautement spécialisée (CIMHS) |  | 2008-10-06 | 2008-10-06 |
