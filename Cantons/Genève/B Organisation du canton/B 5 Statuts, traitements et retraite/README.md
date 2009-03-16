@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [B 5 05](B%205%2005%20Loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%2C%20du%20pouvoir%20judiciaire%E2%80%A6%20%28LPAC%29.md) | Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | LPAC | 2003-08-01 | 2007-05-31 |
+| [B 5 05](B%205%2005%20Loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%2C%20du%20pouvoir%20judiciaire%E2%80%A6%20%28LPAC%29.md) | Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | LPAC | 2003-08-01 | 2009-03-17 |
 | [B 5 05.01](B%205%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%E2%80%A6%20%28RPAC%29.md) | Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | RPAC | 2005-07-01 | 2009-01-01 |
 | [B 5 05.03](B%205%2005.03%20R%C3%A8glement%20sur%20les%20cadres%20sup%C3%A9rieurs%20de%20l%E2%80%99administration%20cantonale%20%28RCSAC%29.md) | Règlement sur les cadres supérieurs de l’administration cantonale | RCSAC | 2001-11-22 | 2008-10-01 |
 | [B 5 05.06](B%205%2005.06%20R%C3%A8glement%20sur%20les%20cadres%20interm%C3%A9diaires%20de%20l%E2%80%99administration%20cantonale%20%28RCIAC%29.md) | Règlement sur les cadres intermédiaires de l’administration cantonale | RCIAC | 1988-01-01 | 2008-10-01 |
@@ -24,7 +24,6 @@
 | [B 5 15.04](B%205%2015.04%20R%C3%A8glement%20instituant%20une%20commission%20de%20r%C3%A9examen%20en%20mati%C3%A8re%20d%27%C3%A9valuation%20des%20fonctions%20%28RComEF%29.md) | Règlement instituant une commission de réexamen en matière d'évaluation des fonctions | RComEF | 2005-05-12 | 2005-05-12 |
 | [B 5 15.10](B%205%2015.10%20R%C3%A8glement%20relatif%20au%20traitement%20des%20membres%20du%20personnel%20enseignant%20non%20nomm%C3%A9%20%28RTrEns%29.md) | Règlement relatif au traitement des membres du personnel enseignant non nommé | RTrEns | 2003-09-01 | 2009-01-01 |
 | [B 5 15.13](B%205%2015.13%20R%C3%A8glement%20relatif%20aux%20indemnit%C3%A9s%20du%20corps%20enseignant%20et%20des%20pr%C3%A9sidents%20de%20conf%C3%A9rence%20%28RICEPC%29.md) | Règlement relatif aux indemnités du corps enseignant et des présidents de conférence | RICEPC | 2005-01-01 | 2009-01-01 |
-| [B 5 15.16](B%205%2015.16%20R%C3%A8glement%20sur%20les%20traitements%20du%20corps%20enseignant%20universitaire%20%28RTrCEU%29.md) | Règlement sur les traitements du corps enseignant universitaire | RTrCEU | 2005-01-01 | 2006-01-01 |
 | [B 5 15.20](B%205%2015.20%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie%20%28RATCV%29.md) | Règlement relatif à l’adaptation des traitements au coût de la vie | RATCV | 2005-01-01 | 2009-02-12 |
 | [B 5 15.22](B%205%2015.22%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99allocation%20unique%20de%20vie%20ch%C3%A8re%20%28RAUVC%29.md) | Règlement relatif à l’allocation unique de vie chère | RAUVC | 1992-01-01 | 2009-02-12 |
 | [B 5 15.24](B%205%2015.24%20R%C3%A8glement%20fixant%20les%20d%C3%A9bours%2C%20frais%20de%20repr%C3%A9sentation%20et%20de%20d%C3%A9placement%20et%20autres%20d%C3%A9penses%E2%80%A6%20%28RD%C3%A9bours%29.md) | Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale | RDébours | 1997-01-01 | 2009-02-01 |
