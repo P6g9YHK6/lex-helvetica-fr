@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2009-01-01"
+version_date: "2009-03-17"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -120,9 +120,9 @@ But 1 Le recyclage et la formation continue visent à permettre aux enseignants 
 
 L’instruction publique comprend :
 
-- a) l’enseignement primaire,
-- b) l’enseignement secondaire,
-- c) l’enseignement tertiaire, soit : – l’université régie par la loi sur l’université, du 26 mai 1973; – les hautes écoles spécialisées régies par la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998; – le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
+- a) l’enseignement primaire;
+- b) l’enseignement secondaire;
+- c) l’enseignement tertiaire, soit : – l’université, régie par la loi sur l’université, du 13 juin 2008, (114) – les hautes écoles spécialisées régies par la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998, – le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
 
 #### Art. 7A(112) Fréquentation scolaire obligatoire <a id="art-7a"></a>
 
@@ -238,7 +238,7 @@ Le département du territoire(104) peut organiser des cours agricoles.
 - e) 4 représentants du département des institutions;(104)
 - f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 - g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
-- h) 3 représentants des associations de parents à raison de : 1° 1 parent d’élève de l’enseignement primaire; 2° 1 parent d’élève du cycle d’orientation; 3° 1 parent d’élève de l’enseignement secondaire postobligatoire. (73)
+- h) 3 représentants des associations de parents à raison de : 1° 1 parent d’élève de l’enseignement primaire, 2° 1 parent d’élève du cycle d’orientation, 3° 1 parent d’élève de l’enseignement secondaire postobligatoire. (73)
 
 3 La commission peut prendre l’avis de personnes capables de la renseigner sur un objet spécial.
 
@@ -246,9 +246,9 @@ Le département du territoire(104) peut organiser des cours agricoles.
 
 ##### Art. 20B(89) Recours hiérarchique <a id="art-20b"></a>
 
-1 Le Conseil d'Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves et étudiants de l'enseignement public. (114) 2 La même compétence appartient à l’organe supérieur des établissements d’enseignement autonomes en ce qui concerne les décisions affectant les élèves et étudiants de ces établissements.
+1 Le Conseil d'Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves et étudiants de l'enseignement public. (115) 2 La même compétence appartient à l’organe supérieur des établissements d’enseignement autonomes en ce qui concerne les décisions affectant les élèves et étudiants de ces établissements.
 
-#### [Art. 20C, 20D](114) <a id="art-20c"></a>
+#### [Art. 20C, 20D](115) <a id="art-20c"></a>
 
 ##### Art. 20E(89) Université <a id="art-20e"></a>
 
@@ -264,7 +264,7 @@ Les dispositions du présent chapitre ne sont pas applicables à l’université
 - b) d’échanges entre élèves d’établissements différents;
 - c) de manifestations et de rencontres (contacts, conférences, etc.) entre élèves et représentants de diverses catégories socioprofessionnelles.
 
-Au bout de cinq ans, le réseau de proximité fait l’objet d’une évaluation.
+Au bout de 5 ans, le réseau de proximité fait l’objet d’une évaluation.
 
 ## Titre II Enseignement primaire
 
@@ -304,7 +304,7 @@ L’enseignement primaire a pour but d’assurer le développement physique, int
 
 #### Art. 27(106) Durée, degrés et évaluation <a id="art-27"></a>
 
-1 L’école primaire comprend six degrés ou années d’étude. 2 Le passage d’un degré à l’autre n’est pas automatique. 3 Les conditions de promotion annuelle des élèves sont déterminées, à partir de la 3 e année primaire, par une évaluation continue, chiffrée (de 1 à 6) et certificative. 4 Les normes de promotion et les conditions d’admission des élèves sont fixées par le règlement.
+1 L’école primaire comprend 6 degrés ou années d’étude. 2 Le passage d’un degré à l’autre n’est pas automatique. 3 Les conditions de promotion annuelle des élèves sont déterminées, à partir de la 3 e année primaire, par une évaluation continue, chiffrée (de 1 à 6) et certificative. 4 Les normes de promotion et les conditions d’admission des élèves sont fixées par le règlement.
 
 #### Art. 27A(65) Fête des promotions <a id="art-27a"></a>
 
@@ -692,17 +692,17 @@ Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des 
 
 #### Art. 130A(109) Procédure pour sanctions disciplinaires <a id="art-130a"></a>
 
-1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants). 2 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l'article 130, alinéa 1, lettre c. 3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix. 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration. 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. 6 Le Conseil d'Etat statue à bref délai. 7 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service ou de fonction et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants). 2 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l'article 130, alinéa 1, lettre c. 3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix. 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration. 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. 6 Le Conseil d'Etat statue à bref délai. 7 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service ou de fonction et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.
 
 #### Art. 130B(109) Suspension provisoire pour enquête <a id="art-130b"></a>
 
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le membre du personnel auquel une faute, de nature à compromettre la confiance ou l’autorité qu’implique l’exercice de sa fonction, est reprochée. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat. 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.(109)
 
-#### Art. 131(114) Recours <a id="art-131"></a>
+#### Art. 131(115) Recours <a id="art-131"></a>
 
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
 
-#### Art. 131A(114) Proposition de réintégration par le Tribunal administratif <a id="art-131a"></a>
+#### Art. 131A(115) Proposition de réintégration par le Tribunal administratif <a id="art-131a"></a>
 
 1 Le Tribunal administratif qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, le Tribunal administratif fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service ou de fonction.
 
@@ -790,7 +790,7 @@ Enseignement général ou technique et enseignement spécial 1 Les compétences 
 
 ##### Art. 155 <a id="art-155"></a>
 
-1 Lorsque le département envisage une nomination, il ouvre une inscription de quinze jours au moins. 2 Une commission de cinq membres nommés par le département préavise sur les titres des candidats. Elle comprend entre autres le directeur et un représentant du corps enseignant secondaire. Au centre de Lullier, la commission de préavis est constituée par la commission consultative.(87) 3 Le département peut, même après le préavis, instituer un concours entre les candidats ou certains d’entre eux.
+1 Lorsque le département envisage une nomination, il ouvre une inscription de 15 jours au moins. 2 Une commission de 5 membres nommés par le département préavise sur les titres des candidats. Elle comprend entre autres le directeur et un représentant du corps enseignant secondaire. Au centre de Lullier, la commission de préavis est constituée par la commission consultative.(87) 3 Le département peut, même après le préavis, instituer un concours entre les candidats ou certains d’entre eux.
 
 #### Section 2 Corps enseignant
 
@@ -948,83 +948,103 @@ Modifications :
 | 64. n.t. : 135A | 07.05.1981 20.06.1981 |
 | 65. n.t. : 27A | 10.05.1981 30.05.1981 |
 | 66. n. : (d. : 44/b 6°-8° >> 44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G), | 14.05.1982 31.03.1982 |
-| (d. : 76/2 >> 76/3) 76/2; |  |
-| n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 73, 73A, 74/1, chap. X du titre III, 75, 76/1, 78/1 |  |
-| 67. n. : 71B; n.t. : 66, 74B | 21.06.1985 01.09.1985 |
-| 68. n.t. : 131/4 | 12.09.1985 01.01.1986 |
-| 69. n.t. : 51 | 19.09.1986 15.11.1986 |
-| 70. n. : 4A-4C | 16.10.1986 13.12.1986 |
-| 71. n. : 6A; a. : 45/1d, 136 | 18.06.1987 15.08.1987 |
-| 72. n.t. : 3A/1, 3B, 3C/3 | 18.06.1987 15.08.1987 |
-| 73. n.t. : 20A/2h | 18.06.1987 15.08.1987 |
-| 74. n. : 44/b 10°, 49/1j, chap. XI du titre III (80-87), 156/i-j; | 15.10.1987 12.12.1987 |
-| n.t. : 45/1 phr. 1 |  |
-| 75. n. : 2A; n.t. : 3B/2 | 12.11.1987 09.01.1988 |
-| 76. n. : titre IV, chap. I du titre IV (88-91); | 22.01.1988 19.03.1988 |
-| a. : 16 |  |
-| 77. n.t. : chap. IV du titre III, 60-62 | 18.02.1988 16.04.1988 |
-| 78. n. : 16 | 05.10.1989 02.12.1989 |
-| 79. n.t. : dénomination du département (19, 76/1 phr. 1, 76/2) | 25.01.1990 24.03.1990 |
-| 80. n.t. : 51/3 | 18.12.1992 01.09.1992 |
-| 81. n.t. : 131 | 25.03.1994 02.06.1994 |
-| 82. n. : chap. IV du titre II, 28-29; | 25.03.1994 01.09.1994 |
-| n.t. : 30-33; |  |
-| a. : chap. V du titre II |  |
-| 83. n.t. : dénomination du département (20A/2e, 19, 76/1-2) | 28.04.1994 25.06.1994 |
-| 84. n. : 165; n.t. : 134 | 16.06.1994 06.08.1994 |
-| 85. n. : 134A; | 14.12.1995 10.02.1996 |
-| n.t. : section 1 du chap. II du titre V, |  |
-| 134, 135, 135A; |  |
-| a. : 133 |  |
-| 86. n. : 74C; | 01.03.1996 26.08.1996 |
-| n.t. : 44/b 6°, 49, chap. IX du titre III, 74, 74A-74B; |  |
-| a. : 44/b 7°, chap. VIIA du titre III (72A-72G) |  |
-| 87. n. : 73D, 78A; | 19.03.1998 16.05.1998 |
-| n.t. : 44/b 9°, 69, 69A, 70-71, 72, 73, |  |
-| 73A-73C, chap. X du titre III, 75-78, |  |
-| 155/2 phr.3; |  |
-| a. : 71A/2, 71B |  |
-| 88. n.t. : 54 | 26.06.1998 22.08.1998 |
-| 89. n. : chap. VI du titre I, 20B-20E, 32/4; | 11.06.1999 01.01.2000 |
-| n.t. : 30/1, 30/3, 131/1 |  |
-| 90. n.t. : 11/3 | 13.04.2000 10.06.2000 |
-| 91. n.t. : section 1 du chap. III du titre V, | 13.04.2000 10.06.2000 |
-| 153-154 |  |
-| 92. n. : 129A, 130A, 131/5; | 27.10.2000 21.12.2000 |
-| n.t. : 130, 131/1 phr. 1; |  |
-| a. : 120/3-5 |  |
-| 93. n. : (d. : 4/c-e >> 4/d-f) 4/c, 7A, 7B, 44A-44B, 49A; | 23.03.2001 19.05.2001 |
-| n.t. : 4/e, titre III, 44, 45, 46/1, 49, 56, 57, 60, 62, chap. VI du titre III, 67, 68, 73/1a, 73/2, 73B/1, 73D phr. 1, 73D/a; |  |
-| a. : 58-59, 61 |  |
-| 94. n. : chap. VIA, 20F | 05.04.2001 02.06.2001 |
-| 95. n. : chap. IXA du titre III, 74D-74H | 16.02.2001 27.08.2001 |
-| 96. n.t. : 80/1-2, 81 | 11.05.2001 01.09.2001 |
-| 97. n. : 120A | 05.10.2001 01.03.2002 |
-| 98. n. : (d. : 122/3 >> 122/4) 122/3, 123, 126A, 131/6-7; | 13.12.2002 01.01.2003 |
-| n.t. : 122/1-2; |  |
-| a. : 126 |  |
-| 99. n. : (d. : 127/3-4 >> 127/4-5) 127/3 | 13.12.2002 01.01.2003 |
-| 100. n. : (d. : 16/6-10 >> 16/7-11) 16/6; | 26.06.2003 01.08.2004 |
-| n.t. : 16/4-5, 16/7, 16/9 |  |
-| 101. n. : 16A | 12.03.2004 15.05.2004 |
-| 102. n.t. : 7, 44A/b 9°, 44B, 49/1b 8°, 49A, 71, 73C, chap. XI, 80-81, 84/2, 86/4b, 154/5; | 11.06.2004 24.08.2004 |
-| a. : 44A/b 10°, 49/1b 9° |  |
-| 103. n.t. : 44A/b, 50/2c, chap. IXA du titre III, 74D, 74F-H | 19.11.2004 20.05.2005 |
-| 104. n.t. : rectification selon 7C/1, B 2 05 (19, 20A, 90) | 28.02.2006 28.02.2006 |
-| 105. n.t. : 81 | 07.04.2006 01.09.2006 |
-| 106. n.t. : 27 | 24.09.2006 27.08.2007 |
-| 107. n. : 13/3-4; n.t. : 13/1-2, 15A | 17.11.2006 27.01.2007 |
-| 108. a. : 121, 141 | 01.12.2006 30.01.2007 |
-| 109. n. : 2/2, 120B, 121, | 23.03.2007 31.05.2007 |
-| (d. : 126A/2 126A/3) 126A/2, |  |
-| (d. : 130A 130B) 130A, 131A; |  |
-| n.t. : 122/2, 122/3, 123 (note), 123/1, 124, 126A (note), 126A/1, 128, 129, 129A, 130, 130B/4, 131/1 phr. 1, 131/5 |  |
-| 110. n.t. : 66, 90/2; a. : 72/3, 73D/c, 74C | 15.06.2007 01.01.2008 |
-| 111. n.t. : 33/4 | 13.12.2007 12.02.2008 25.01.2008 08.04.2008 |
-| 112. n. : (d. : 7A-7B 7B-7C) 7A, 50/3, section 1 du chap. III du titre III, sous-section 1 de la section 1 du chap. III du titre III (56-57), sous-section 2 de la section 1 du chap. III du titre III (60-62), sous-section 3 de la section 1 du chap. III du titre III (63-66), section 2 du chap. III du titre III, sous-section 1 de la section 2 du chap. III du titre III (67-72), chap. IV du titre III (74D-74H), 166; |  |
-| n.t. : 11/2, 12, titre III, 44/2, 44/3, 44A, 44B, 45, 46/1, 47, 49, chap. II du titre III, chap. III du titre III, 56/1, 60/2, 63, 66, 67, 68, 69, 70, 71, 72; |  |
-| a. : 11/4, 49A, 56/3 (d. : 56/4 56/3), chap. IV du titre III, chap. V du titre III, 64, 65, chap. VI du titre III, chap. VII du titre III, 69A, 71A, chap. VIII du titre III, |  |
-| 73, 73A, 73B, 73C, 73D, chap. IX du titre III, 74, 74A, 74B, chap. IXA du titre III, chap. X du titre III, 75, 76, 77, 78, 78A, 79, 79A, chap. XI du titre III, 80, 81, 82, 83, 84, 85, 86, |  |
-| 87 |  |
-| 113. n.t. : 16/5; a. : 16/4 | 22.05.2008 01.01.2009 |
-| 114. n.t. : 20B/1, 131, 131A; a. : 20C, 20D | 18.09.2008 01.01.2009 |
+
+(d. : 76/2 >> 76/3) 76/2; n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 73, 73A, 74/1, chap. X du titre III, 75, 76/1, 78/1
+
+67\. n. : 71B; n.t. : 66, 74B 21.06.1985 01.09.1985
+
+68\. n.t. : 131/4 12.09.1985 01.01.1986
+
+69\. n.t. : 51 19.09.1986 15.11.1986
+
+70\. n. : 4A-4C 16.10.1986 13.12.1986
+
+71\. n. : 6A; a. : 45/1d, 136 18.06.1987 15.08.1987
+
+72\. n.t. : 3A/1, 3B, 3C/3 18.06.1987 15.08.1987
+
+73\. n.t. : 20A/2h 18.06.1987 15.08.1987
+
+74\. n. : 44/b 10°, 49/1j, chap. XI du titre III (80-87), 156/i-j; 15.10.1987 12.12.1987 n.t. : 45/1 phr. 1
+
+75\. n. : 2A; n.t. : 3B/2 12.11.1987 09.01.1988
+
+76\. n. : titre IV, chap. I du titre IV (88-91); 22.01.1988 19.03.1988 a. : 16
+
+77\. n.t. : chap. IV du titre III, 60-62 18.02.1988 16.04.1988
+
+78\. n. : 16 05.10.1989 02.12.1989
+
+79\. n.t. : dénomination du département (19, 76/1 phr. 1, 76/2) 25.01.1990 24.03.1990
+
+80\. n.t. : 51/3 18.12.1992 01.09.1992
+
+81\. n.t. : 131 25.03.1994 02.06.1994
+
+82\. n. : chap. IV du titre II, 28-29; 25.03.1994 01.09.1994 n.t. : 30-33; a. : chap. V du titre II
+
+83\. n.t. : dénomination du département (20A/2e, 19, 76/1-2) 28.04.1994 25.06.1994
+
+84\. n. : 165; n.t. : 134 16.06.1994 06.08.1994
+
+85\. n. : 134A; 14.12.1995 10.02.1996 n.t. : section 1 du chap. II du titre V, 134, 135, 135A; a. : 133
+
+86\. n. : 74C; 01.03.1996 26.08.1996 n.t. : 44/b 6°, 49, chap. IX du titre III, 74, 74A-74B; a. : 44/b 7°, chap. VIIA du titre III (72A-72G)
+
+87\. n. : 73D, 78A; 19.03.1998 16.05.1998 n.t. : 44/b 9°, 69, 69A, 70-71, 72, 73, 73A-73C, chap. X du titre III, 75-78, 155/2 phr.3; a. : 71A/2, 71B
+
+88\. n.t. : 54 26.06.1998 22.08.1998
+
+89\. n. : chap. VI du titre I, 20B-20E, 32/4; 11.06.1999 01.01.2000 n.t. : 30/1, 30/3, 131/1
+
+90\. n.t. : 11/3 13.04.2000 10.06.2000
+
+91\. n.t. : section 1 du chap. III du titre V, 13.04.2000 10.06.2000 153-154
+
+92\. n. : 129A, 130A, 131/5; 27.10.2000 21.12.2000 n.t. : 130, 131/1 phr. 1; a. : 120/3-5
+
+93\. n. : (d. : 4/c-e >> 4/d-f) 4/c, 7A, 7B, 44A-44B, 49A; 23.03.2001 19.05.2001 n.t. : 4/e, titre III, 44, 45, 46/1, 49, 56, 57, 60, 62, chap. VI du titre III, 67, 68, 73/1a, 73/2, 73B/1, 73D phr. 1, 73D/a; a. : 58-59, 61
+
+94\. n. : chap. VIA, 20F 05.04.2001 02.06.2001
+
+95\. n. : chap. IXA du titre III, 74D-74H 16.02.2001 27.08.2001
+
+96\. n.t. : 80/1-2, 81 11.05.2001 01.09.2001
+
+97\. n. : 120A 05.10.2001 01.03.2002
+
+98\. n. : (d. : 122/3 >> 122/4) 122/3, 123, 126A, 131/6-7; 13.12.2002 01.01.2003 n.t. : 122/1-2; a. : 126
+
+99\. n. : (d. : 127/3-4 >> 127/4-5) 127/3 13.12.2002 01.01.2003
+
+100\. n. : (d. : 16/6-10 >> 16/7-11) 16/6; 26.06.2003 01.08.2004 n.t. : 16/4-5, 16/7, 16/9
+
+101\. n. : 16A 12.03.2004 15.05.2004
+
+102\. n.t. : 7, 44A/b 9°, 44B, 49/1b 8°, 49A, 71, 73C, chap. XI, 80-81, 84/2, 86/4b, 154/5; 11.06.2004 24.08.2004 a. : 44A/b 10°, 49/1b 9°
+
+103\. n.t. : 44A/b, 50/2c, chap. IXA du titre III, 74D, 74F-H 19.11.2004 20.05.2005
+
+104\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A, 90) 28.02.2006 28.02.2006
+
+105\. n.t. : 81 07.04.2006 01.09.2006
+
+106\. n.t. : 27 24.09.2006 27.08.2007
+
+107\. n. : 13/3-4; n.t. : 13/1-2, 15A 17.11.2006 27.01.2007
+
+108\. a. : 121, 141 01.12.2006 30.01.2007
+
+109\. n. : 2/2, 120B, 121, 23.03.2007 31.05.2007 (d. : 126A/2 >> 126A/3) 126A/2, (d. : 130A >> 130B) 130A, 131A; n.t. : 122/2, 122/3, 123 (note), 123/1, 124, 126A (note), 126A/1, 128, 129, 129A, 130, 130B/4, 131/1 phr. 1, 131/5
+
+110\. n.t. : 66, 90/2; a. : 72/3, 73D/c, 74C 15.06.2007 01.01.2008
+
+111\. n.t. : 33/4 13.12.2007 12.02.2008
+
+112\. n. : (d. : 7A-7B >> 7B-7C) 7A, 50/3, section 1 du chap. III du titre III, sous-section 1 de la section 1 du chap. III du titre III (56-57), sous-section 2 de la section 1 du chap. 25.01.2008 08.04.2008 III du titre III (60-62), sous-section 3 de la section 1 du chap. III du titre III (63-66), section 2 du chap. III du titre III, sous-section 1 de la section 2 du chap. III du titre III (67-72), chap. IV du titre III (74D-74H), 166; n.t. : 11/2, 12, titre III, 44/2, 44/3, 44A, 44B, 45, 46/1, 47, 49, chap. II du titre III, chap. III du titre III, 56/1, 60/2, 63, 66, 67, 68, 69, 70, 71, 72; a. : 11/4, 49A, 56/3 (d. : 56/4 >> 56/3), chap. IV du titre III, chap. V du titre III, 64, 65, chap. VI du titre III, chap. VII du titre III, 69A, 71A, chap. VIII du titre III, 73, 73A, 73B, 73C, 73D, chap. IX du titre III, 74, 74A, 74B, chap. IXA du titre III, chap. X du titre III, 75, 76, 77, 78, 78A, 79, 79A, chap. XI du titre III, 80, 81, 82, 83, 84, 85, 86, 87
+
+113\. n.t. : 16/5; a. : 16/4 22.05.2008 01.01.2009
+
+114\. n.t. : 7/c 13.06.2008 17.03.2009
+
+115\. n.t. : 20B/1, 131, 131A; a. : 20C, 20D 18.09.2008 01.01.2009
