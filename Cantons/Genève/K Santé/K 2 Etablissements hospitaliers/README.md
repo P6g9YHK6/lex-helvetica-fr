@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 2 05](K%202%2005%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20m%C3%A9dicaux%20%28LEPM%29.md) | Loi sur les établissements publics médicaux | LEPM | 2006-02-14 | 2006-09-01 |
+| [K 2 05](K%202%2005%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20m%C3%A9dicaux%20%28LEPM%29.md) | Loi sur les établissements publics médicaux | LEPM | 2006-02-14 | 2009-03-17 |
 | [K 2 05.04](K%202%2005.04%20R%C3%A8glement%20concernant%20l%E2%80%99admission%20des%20malades%20dans%20les%20%C3%A9tablissements%20publics%20m%C3%A9dicaux%20%28RAMEPM%29.md) | Règlement concernant l’admission des malades dans les établissements publics médicaux | RAMEPM | 1994-01-01 | 2007-01-01 |
 | [K 2 05.06](K%202%2005.06%20R%C3%A8glement%20sur%20les%20institutions%20de%20sant%C3%A9%20%28RISant%C3%A9%29.md) | Règlement sur les institutions de santé | RISanté | 2006-09-01 | 2008-11-11 |
 | [K 2 05.20](K%202%2005.20%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%20divers%20repr%C3%A9sentants%20au%20sein%20de%20conseils%20et%20commissions%E2%80%A6%20%28RERCC%29.md) | Règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de l’emploi, des affaires sociales et de la santé | RERCC | 1993-12-30 | 2006-05-30 |

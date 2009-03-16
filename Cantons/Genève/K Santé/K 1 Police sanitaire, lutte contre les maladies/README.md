@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2008-11-25 |
+| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2009-03-17 |
 | [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20charg%C3%A9%20de%20la%20sant%C3%A9%20%28REmSant%C3%A9%29.md) | Règlement fixant les émoluments perçus par le département chargé de la santé | REmSanté | 2006-09-01 | 2008-01-01 |
 | [K 1 05](K%201%2005%20Loi%20sur%20l%E2%80%99aide%20%C3%A0%20domicile%20%28LADom%29.md) | Loi sur l’aide à domicile | LADom | 2002-01-01 | 2006-09-01 |
 | [K 1 07](K%201%2007%20Loi%20sur%20l%E2%80%99Institution%20genevoise%20de%20maintien%20%C3%A0%20domicile%20%28LIMAD%29.md) | Loi sur l’Institution genevoise de maintien à domicile | LIMAD | 2005-01-01 | 2008-11-11 |

@@ -4,17 +4,13 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2006-09-01"
+version_date: "2009-03-17"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
 ---
 
-# Loi sur les établissements publics médicaux
-
-## (a)
-
-## (LEPM)
+# Loi sur les établissements publics médicaux(a) (LEPM)
 
 Tableau historique
 
@@ -30,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1(19) Désignation <a id="art-1"></a>
 
-Les établissements publics médicaux (ci-après : les établissements) sont les suivants :
+Les établissements publics médicaux (ci-après : établissements) sont les suivants :
 
 - a) les Hôpitaux universitaires de Genève;
 - b) la clinique de Joli-Mont et la clinique de Montana.
@@ -96,7 +92,7 @@ Les établissements publics médicaux (ci-après : les établissements) sont les
 
 ### Art. 9(25) Secret de fonction <a id="art-9"></a>
 
-1 Les conseils d’administration, les directeurs et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal.(30) 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les limites nécessaires à l’administration des soins et à leur facturation. 4 L’obligation de garder le secret subsiste après la cessation des rapports de service. 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 9 L’accès des personnes soignées dans un établissement public médical aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006.(30)
+1 Les conseils d’administration, les directeurs et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal.(30) 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les limites nécessaires à l’administration des soins et à leur facturation. 4 L’obligation de garder le secret subsiste après la cessation des rapports de service. 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 9 L’accès des personnes soignées dans un établissement public médical aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006.(30)
 
 ### Art. 9A(30) Secret professionnel <a id="art-9a"></a>
 
@@ -114,7 +110,7 @@ Les établissements publics médicaux appliquent les dispositions de la loi sur 
 
 ### Art. 11 Limite d’âge <a id="art-11"></a>
 
-1 La limite d’âge des membres du personnel des établissements est fixée à 65 ans. 2 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, du département chargé de l’instruction publique et sont soumis aux dispositions de la loi sur l’université, du 26 mai 1973.
+1 La limite d’âge des membres du personnel des établissements est fixée à 65 ans. 2 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, de l’Université de Genève et sont soumis aux dispositions de la loi sur l’université, du 13 juin 2008.(31)
 
 ### Art. 11A(3) Pratique privée <a id="art-11a"></a>
 
@@ -217,7 +213,7 @@ La responsabilité des questions médicales incombe, sous l’autorité du direc
 
 ### Art. 21A bis(26) Médecins chefs de service <a id="art-21abis"></a>
 
-1 Les médecins chefs de service sont engagés par le Conseil d'administration avec l'approbation du Conseil d'Etat, sous réserve des alinéas 3, 4, 5 et 6 ci-dessous. 2 Le règlement des services médicaux règle les modalités d'engagement en cas de promotion interne. 3 Les médecins chefs de service exerçant simultanément une fonction universitaire sont également soumis aux dispositions de la loi sur l'université; la commission de coordination et d'arbitrage, telle qu'instituée par l'article 44 de la loi sur l'université, détermine, en cas de divergence entre le rectorat et le Conseil d'administration, la proposition de nomination transmise au Conseil d'Etat. 4 A titre exceptionnel et sur proposition du Conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université n'envisage pas la création d'un poste professoral. 5 Les médecins chefs de service sont engagés pour un premier mandat de trois ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un préavis de six mois pour la fin d'un mois. La loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux est applicable pour le surplus. 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie conjointement par les Hôpitaux universitaires de Genève et par l'université. 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. 8 L'université est consultée par les Hôpitaux universitaires de Genève avant toute résiliation de rapports de service d'un médecin chef de service exerçant simultanément une fonction universitaire. 9 La cessation de l'activité professorale entraîne d'office celle de l'exercice des fonctions hospitalières correspondantes. 10 La cessation des fonctions hospitalières entraîne d'office celle de l'exercice des fonctions professorales correspondantes.
+1 Les médecins chefs de service sont engagés par le conseil d'administration avec l'approbation du Conseil d'Etat, sous réserve des alinéas 3, 4, 5 et 6 ci-dessous. 2 Le règlement des services médicaux règle les modalités d'engagement en cas de promotion interne. 3 Les médecins chefs de service exerçant simultanément une fonction universitaire sont également soumis aux dispositions de la loi sur l’université, du 13 juin 2008; le règlement du Conseil d’Etat prévu par l’article 38 de cette loi institue une commission de coordination et d’arbitrage en cas de divergence entre le rectorat et le conseil d’administration.(31) 4 A titre exceptionnel et sur proposition du conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université n'envisage pas la création d'un poste professoral. 5 Les médecins chefs de service sont engagés pour un premier mandat de trois ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 14 décembre 1997, est applicable pour le surplus. 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie conjointement par les Hôpitaux universitaires de Genève et par l'université. 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. 8 L'université est consultée par les Hôpitaux universitaires de Genève avant toute résiliation de rapports de service d'un médecin chef de service exerçant simultanément une fonction universitaire. 9 La cessation de l'activité professorale entraîne d'office celle de l'exercice des fonctions hospitalières correspondantes. 10 La cessation des fonctions hospitalières entraîne d'office celle de l'exercice des fonctions professorales correspondantes.
 
 ### Art. 21B(19) Services d’appui <a id="art-21b"></a>
 
@@ -245,12 +241,12 @@ Les cliniques genevoises de Joli-Mont et de Montana constituent un établissemen
 
 1 L’administration de l’établissement est confiée à un conseil d’administration composé de :
 
-- a) un président nommé par le Conseil d’Etat;(19)
+- a) 1 président nommé par le Conseil d’Etat;(19)
 - b) 1 membre par parti représenté au Grand Conseil et élu par lui;
 - c) 4 membres désignés par le Conseil d’Etat;
 - d) 1 membre désigné par l’Association des médecins du canton de Genève;
 - e) 1 membre désigné par la Fédération genevoise des caisses-maladie;
-- f) 2 membres désignés par le personnel, dont l’un désigné par le personnel de la clinique de Joli-Mont et l’autre par le personnel de la clinique de Montana. (17) 2 Les administrateurs visés à l’alinéa 1, lettres a à e ci-dessus, doivent être de nationalité suisse. 3 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant le droit de vote, conformément à l’alinéa 5. 4 Ils sont élus au bulletin secret par l’ensemble du personnel de chaque clinique, séparément, selon le système majoritaire appliqué à l’élection du Conseil d’Etat. 5 Ont le droit de vote pour élire ces 2 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction. 6 Les délégués du personnel perdent leur qualité d’administrateur s’ils cessent leur activité dans les services des cliniques de Joli-Mont et de Montana.
+- f) 2 membres désignés par le personnel, dont l’un désigné par le personnel de la clinique de Joli-Mont et l’autre par le personnel de la clinique de Montana. (17) 2 Les administrateurs visés à l’alinéa 1, lettres a à e, doivent être de nationalité suisse. 3 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant le droit de vote, conformément à l’alinéa 5. 4 Ils sont élus au bulletin secret par l’ensemble du personnel de chaque clinique, séparément, selon le système majoritaire appliqué à l’élection du Conseil d’Etat. 5 Ont le droit de vote pour élire ces 2 administrateurs les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction. 6 Les délégués du personnel perdent leur qualité d’administrateur s’ils cessent leur activité dans les services des cliniques de Joli-Mont et de Montana.
 
 ### Art. 35(6) Direction <a id="art-35"></a>
 
@@ -264,7 +260,7 @@ Les cliniques genevoises de Joli-Mont et de Montana constituent un établissemen
 
 ## [Art. 36, 37](19)
 
-## Titre IV(9) Dispositions transitoires et finales
+## Titre IV(9) Dispositions finales et transitoires
 
 ## [Art. 38, 39](19)
 
@@ -286,7 +282,7 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 20/1d | 21.01.1982 | 13.03.1982 |
 | 3. n. : 11A; n.t. : 10 | 11.11.1983 | 01.01.1984 |
-| 4. n. : chap VIII du titre I (17A-17E) | 11.11.1983 | 01.01.1984 |
+| 4. n. : chap. VIII du titre I (17A-17E) | 11.11.1983 | 01.01.1984 |
 | 5. n.t. : 1/c, 13/1, chap. III du titre II, 26, 28/1, 28/5, 29/1 | 24.05.1984 | 21.07.1984 |
 | 6. n. : 35A, 35B; | 14.12.1984 | 01.01.1985 |
 
@@ -298,9 +294,10 @@ n.t. : 1/e, chap. V du titre II, 33-35
 
 n.t. : 3, 5/2, 5/4, chap. IV du titre I, 12, 19, 20/2, 23, 24/1-2, 25/1, 27, 28/2, 31/2, 34/2; n.t. : 13/1; a. : 13/3-4; 01.01.1988 n.t. : 20/4, 24/4, 28/4, 31/4, 34/4 31.12.1989
 
-15.09.1988 12.11.1988 9. n. : (d. : 35B-36 39-40) 36, 37,
+| 9. n. : (d. : 35B-36 >> 39-40) 36, 37, | 15.09.1988 | 12.11.1988 |
+|---|---|---|
 
-(d. : titre III titre IV) titre III, 38; n.t. : titre IV
+(d. : titre III >> titre IV) titre III, 38; n.t. : titre IV
 
 | 10. n.t. : 9/6 | 16.09.1988 | 12.11.1988 |
 |---|---|---|
@@ -333,9 +330,15 @@ n.t. : 10A, 17A/1c, 17C/1, 17C/6; a. : 11A/4
 |---|---|---|
 | 26. n. : 21A bis; a. : 21A/2 | 25.10.2002 | 01.01.2003 |
 | 27. n.t. : 6/4 | 18.03.200548 | 14.05.2005 |
-| 15.12.200551 | 14.02.2006 |
-| 28. n. : (d. : 20/2-6 | 20/3-7) 20/2; n.t. : 20/1a |
+| 28. n. : (d. : 20/2-6 >> 20/3-7) 20/2; | 15.12.200551 | 14.02.2006 |
+
+n.t. : 20/1a
+
 | 29. n.t. : rectification selon 7C/1, B 2 05 (17B) | 28.02.200652 | 28.02.2006 |
+|---|---|---|
 | 30. n. : 9A; | 07.04.200653 | 01.09.2006 |
 
 n.t. : 9/1, 9/9, 10A, 17; a. : chap. VIII, 17A-17E
+
+| 31. n.t. : 11/2, 21A bis/3 | 13.06.200865 | 17.03.2009 |
+|---|---|---|
