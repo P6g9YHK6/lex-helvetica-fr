@@ -3,30 +3,31 @@ sr: "843"
 title: "Loi fédérale du 4 octobre 1974 encourageant la construction et l'accession à la propriété de logements (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/fr"
-version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20090321/fr"
+version_date: "2009-03-21"
 type: "Loi fédérale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
 # Loi fédérale encourageant la construction et l’accession à la propriété de logements
 
 (LCAP)[^preface-1]
 
-du 4 octobre 1974 (Etat le 1er août 2008)
+du 4 octobre 1974 (Etat le 21 mars 2009)
+
+[^preface-1]: Abréviation introduite par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 ([RO **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 3054).
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 34sexies de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 17 septembre 1973[^preamble-3],
+vu l’art. 34<sup>sexies</sup> de la constitution fédérale[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 17 septembre 1973[^preamble-3],
 
 arrête:
 
-[^preface-1]: Abréviation introduite par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 (RO 2000 618 619; FF 1999 3054).
-[^preamble-1]: [RS 1 3; RO 1972 1509]. A la disposition mentionnée correspond actuellement l’art. 108 de la cst. du 18 avril 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 (RO 2000 618 619; FF 1999 3054).
-[^preamble-3]: FF 1973 II 663
+[^preamble-1]: [RS **1** 3; [RO **1972** 1509](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)]. A la disposition mentionnée correspond actuellement l’art. 108 de la cst. du 18 avril 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 ([RO **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 3054).
+[^preamble-3]: [FF **1973** II 663](https://fedlex.data.admin.ch/eli/fga/1973/2_679_663_533)
 
 ## Introduction
 
@@ -54,9 +55,9 @@ arrête:
 
 #### Art. 3 Relation avec l’aménagement du territoire et la protection de l’environnement <a id="art-3"></a>
 
-La Confédération encourage l’équipement de terrains à bâtir dans le cadre des prescriptions sur l’aménagement du territoire et la protection de l’environnement. Elle prend, conformément aux dispositions ci-après, des mesures complémentaires en vue d’améliorer et d’assurer cet équipement, ainsi que d’acquérir les terrains nécessaires à la construction de logements et peut accorder à ces fins une aide spéciale.[^art_3relation-1]
+La Confédération encourage l’équipement de terrains à bâtir dans le cadre des prescriptions sur l’aménagement du territoire et la protection de l’environnement. Elle prend, conformément aux dispositions ci-après, des mesures complémentaires en vue d’améliorer et d’assurer cet équipement, ainsi que d’acquérir les terrains nécessaires à la construction de logements et peut accorder à ces fins une aide spéciale.[^art_3-1]
 
-[^art_3relation-1]: Nouvelle teneur de la 2e phrase selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_3-1]: Nouvelle teneur de la 2<sup>e</sup> phrase selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 #### Chapitre 1 Droit régissant l’équipement
 
@@ -122,7 +123,7 @@ Si la dimension des parcelles et le tracé des limites rendent difficiles l’é
 
 La Confédération peut procurer aux collectivités de droit public ainsi qu’à des maîtres d’ouvrage et à des organisations s’occupant de la construction de logements, des prêts pour l’équipement de terrains destinés à ces fins; elle peut également se porter caution à cette fin.[^art_12-1] Lorsqu’un resserrement du marché des capitaux rend le financement difficile, elle peut aussi accorder elle-même des prêts.
 
-[^art_12-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_12-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 ##### Section 2 Etendue de l’aide
 
@@ -174,15 +175,15 @@ En cas d’inobservation des conditions générales ou des conditions et charges
 
 #### Chapitre 3 Acquisition de réserves de terrain
 
-##### Art. 21[^art_2-1] Généralités <a id="art-21"></a>
+##### Art. 21[^art_21-1] Généralités <a id="art-21"></a>
 
 La Confédération peut encourager l’acquisition de réserves de terrain pour la construction de logements.
 
-[^art_2-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_21-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 ##### Art. 22 Nature et étendue de l’encouragement <a id="art-22"></a>
 
-<sup>1</sup> La Confédération peut procurer à des collectivités de droit public ainsi qu’à des maîtres d’ouvrage et à des organisations s’occupant de la construction de logements d’utilité publique des prêts destinés à l’acquisition de réserves de terrain; elle peut également se porter caution à cette fin.[^art_22nature-1] Lorsqu’un resserrement du marché des capitaux rend le financement difficile, elle peut aussi accorder elle-même des prêts.
+<sup>1</sup> La Confédération peut procurer à des collectivités de droit public ainsi qu’à des maîtres d’ouvrage et à des organisations s’occupant de la construction de logements d’utilité publique des prêts destinés à l’acquisition de réserves de terrain; elle peut également se porter caution à cette fin.[^art_22-1] Lorsqu’un resserrement du marché des capitaux rend le financement difficile, elle peut aussi accorder elle-même des prêts.
 
 <sup>2</sup> Les prêts peuvent également comprendre les intérêts des frais d’acquisition de terrain.
 
@@ -190,7 +191,7 @@ La Confédération peut encourager l’acquisition de réserves de terrain pour 
 
 <sup>4</sup> Le Conseil fédéral arrête les conditions générales dont dépend l’octroi de l’aide et définit les charges et conditions qui peuvent y être liées.
 
-[^art_22nature-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_22-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 ##### Art. 23 Droit de superficie <a id="art-23"></a>
 
@@ -222,11 +223,11 @@ L’aide de la Confédération pour l’acquisition de réserves de terrain peut
 
 ##### Art. 25 Principe <a id="art-25"></a>
 
-<sup>1</sup> La Confédération peut encourager les études de marché dans le domaine du logement.[^art_25principe-1] Celles-ci doivent en particulier permettre d’obtenir une meilleure vue d’ensemble sur les conditions du marché, déterminer les tendances de l’offre et de la demande et préciser les besoins de logements.
+<sup>1</sup> La Confédération peut encourager les études de marché dans le domaine du logement.[^art_25-1] Celles-ci doivent en particulier permettre d’obtenir une meilleure vue d’ensemble sur les conditions du marché, déterminer les tendances de l’offre et de la demande et préciser les besoins de logements.
 
 <sup>2</sup> La Confédération coordonne les travaux de recherche et les enquêtes statistiques.
 
-[^art_25principe-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_25-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 ##### Art. 26 Exécution <a id="art-26"></a>
 
@@ -248,8 +249,8 @@ Chacun est tenu de mettre à disposition les données nécessaires pour les rech
 
 <sup>3</sup> La Confédération peut encourager l’application de procédés de construction et de méthodes de travail rationnels.
 
-[^art_28-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
-[^art_28-2]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_28-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
+[^art_28-2]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 ##### Section 2 Exécution
 
@@ -323,9 +324,9 @@ Pour assurer l’abaissement de base, la Confédération procure ou cautionne de
 
 <sup>3</sup> L’abaissement de base doit assurer un loyer permettant, compte tenu de l’augmentation annuelle du loyer, de couvrir pendant vingt-cinq ans les charges du propriétaire au sens de l’al. 2. Les charges du propriétaire qui ne sont pas mentionnées à l’al, 2 sont considérées comme frais accessoires.
 
-<sup>4</sup> Les avances doivent au maximum porter intérêt au taux usuel de l’hypothèque de deuxième rang. En cas de remboursement des avances ou de paiement des intérêts hors délai, des intérêts de retard au taux usuel du marché sont facturés en sus.[^art_37avances-1]
+<sup>4</sup> Les avances doivent au maximum porter intérêt au taux usuel de l’hypothèque de deuxième rang. En cas de remboursement des avances ou de paiement des intérêts hors délai, des intérêts de retard au taux usuel du marché sont facturés en sus.[^art_37-1]
 
-[^art_37avances-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 (RO 2000 618 619; FF 1999 3054).
+[^art_37-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 ([RO **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 3054).
 
 #### Art. 38 Frais d’entretien et d’administration, frais accessoires <a id="art-38"></a>
 
@@ -346,14 +347,17 @@ L’aide pour le financement complémentaire est accordée au propriétaire qui 
 <sup>2</sup> Les avances et les intérêts encore dus après 30 ans sont remis par la Confédération:
 
 - a. si, jusqu’à ce terme, ils ne sont pas devenus exigibles selon le plan de financement et d’amortissement, et
-- b. à condition que les tranches exigibles d’avances et d’intérêts soient remboursées.[^art_40pertes-1]
+- b. à condition que les tranches exigibles d’avances et d’intérêts soient remboursées.[^art_40-1]
 
-<sup>2bis</sup> Une remise avant l’expiration de la période de 30 ans est possible si les conditions du marché l’exigent et que des pertes au titre des cautionnements ou des engagements peuvent être réduites ou évitées, ou en cas de réalisation forcée de biens immobiliers.[^art_40pertes-2]
+<sup>2bis</sup> Une remise avant l’expiration de la période de 30 ans est possible si les conditions du marché l’exigent et que des pertes au titre des cautionnements ou des engagements peuvent être réduites ou évitées, ou en cas de réalisation forcée de biens immobiliers.[^art_40-2]
+
+<sup>2ter</sup> Une remise avant l’expiration de la période de 30 ans est également possible en cas d’assainissement énergétique substantiel de bâtiments de plus de 20 ans.[^art_40-3]
 
 <sup>3</sup> Le Conseil fédéral règle le détail.
 
-[^art_40pertes-1]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
-[^art_40pertes-2]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
+[^art_40-1]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1<sup>er</sup> oct. 2003 ([RO **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2649](https://fedlex.data.admin.ch/eli/fga/2002/399)).
+[^art_40-2]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1<sup>er</sup> oct. 2003 ([RO **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2649](https://fedlex.data.admin.ch/eli/fga/2002/399)).
+[^art_40-3]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur du 21 mars 2009 au 31 déc. 2012 ([RO **2009** 1171](https://fedlex.data.admin.ch/eli/oc/2009/190); [FF **2009** 891](https://fedlex.data.admin.ch/eli/fga/2009/226)).
 
 #### Art. 41 Garantie en cas de perception différée des intérêts des capitaux propres <a id="art-41"></a>
 
@@ -381,17 +385,17 @@ Le Conseil fédéral règle les conditions auxquelles la Confédération accorde
 
 Les projets de construction doivent être conformes aux exigences de l’aménagement du territoire sur les plans national, régional et local, aux prescriptions minimales concernant les dimensions et l’aménagement ainsi qu’aux exigences de la rationalisation de la construction. Ils doivent en outre rester dans les limites des coûts du terrain et de la construction à l’époque où ils sont établis et tenir compte des besoins de logements dans la région; au besoin. ils doivent comprendre en particulier des logements pour personnes âgées, pour invalides, familles nombreuses et personnes disposant de revenus modestes.
 
-#### Art. 45[^art_45surveillance-1] Surveillance des loyers <a id="art-45"></a>
+#### Art. 45[^art_45-1] Surveillance des loyers <a id="art-45"></a>
 
 <sup>1</sup> Les loyers abaissés en vertu de la présente loi sont soumis à une surveillance officielle jusqu’au remboursement complet des avances de la Confédération et de leurs intérêts et au minimum pendant 25 ans. Cette surveillance officielle peut prendre fin avant terme, à la remise des avances et des intérêts (art. 40) ou à la conclusion d’un contrat d’annulation de droit public.
 
 <sup>2</sup> Pendant la durée de la surveillance officielle, les loyers initiaux fixés par les autorités compétentes ne peuvent être modifiés que dans les limites des adaptations autorisées par le Conseil fédéral.
 
-[^art_45surveillance-1]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
+[^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1<sup>er</sup> oct. 2003 ([RO **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2649](https://fedlex.data.admin.ch/eli/fga/2002/399)).
 
 #### Art. 46 Maintien du but <a id="art-46"></a>
 
-<sup>1</sup> Les logements construits ou rénovés grâce aux mesures spéciales d’abaissement des loyers ne doivent être utilisés que pour l’habitation jusqu’au remboursement complet des avances de la Confédération et des intérêts y afférents, mais au minimum pendant vingt-cinq ans, ou jusqu’à la remise desdites avances et intérêts (art. 40). L’aide fédérale et l’obligation du maintien de l’affectation peuvent prendre fin avant terme par un contrat d’annulation de droit public au plus tôt après une période de 15 ans. La condition en est que, à cette date, plus aucun ménage n’ait droit à l’abaissement supplémentaire II en vertu de l’ordonnance du 30 novembre 1981 relative à la loi encourageant la construction et l’accession à la propriété de logements[^art_46maintien-1], que les avances et les intérêts soient remboursés et que la Confédération soit libérée en tant que caution.[^art_46maintien-2]
+<sup>1</sup> Les logements construits ou rénovés grâce aux mesures spéciales d’abaissement des loyers ne doivent être utilisés que pour l’habitation jusqu’au remboursement complet des avances de la Confédération et des intérêts y afférents, mais au minimum pendant vingt-cinq ans, ou jusqu’à la remise desdites avances et intérêts (art. 40). L’aide fédérale et l’obligation du maintien de l’affectation peuvent prendre fin avant terme par un contrat d’annulation de droit public au plus tôt après une période de 15 ans. La condition en est que, à cette date, plus aucun ménage n’ait droit à l’abaissement supplémentaire II en vertu de l’ordonnance du 30 novembre 1981 relative à la loi encourageant la construction et l’accession à la propriété de logements[^art_46-1], que les avances et les intérêts soient remboursés et que la Confédération soit libérée en tant que caution.[^art_46-2]
 
 <sup>2</sup> Pour empêcher que ces logements ne soient utilisés à d’autres fins, la Confédération jouit, jusqu’au remboursement complet de ses avances et des intérêts, mais au moins pendant vingt-cinq ans, ou jusqu’à la remise des avances et intérêts (art. 40), d’un droit légal d’emption et de préemption au prix de revient.
 
@@ -401,20 +405,20 @@ Les projets de construction doivent être conformes aux exigences de l’aménag
 
 <sup>5</sup> Au surplus, le Conseil fédéral règle le détail.
 
-[^art_46maintien-1]: RS 843.1
-[^art_46maintien-2]: e et 3e phrases introduites par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
+[^art_46-1]: [RS **843.1**](https://fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088)
+[^art_46-2]: 2<sup>e</sup> et 3<sup>e</sup> phrases introduites par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1<sup>er</sup> oct. 2003 ([RO **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2649](https://fedlex.data.admin.ch/eli/fga/2002/399)).
 
 ## Partie 3 Encouragement de l’accession à la propriété d’appartements et de maisons familiales
 
 ### Art. 47 Principe <a id="art-47"></a>
 
-<sup>1</sup> La Confédération peut encourager l’acquisition en propriété d’appartements ou de maisons familiales destinés aux besoins propres de personnes physiques qui, faute de fortune personnelle ou de revenus suffisants, ne sont pas en mesure d’investir les fonds propres nécessaires.[^art_47principe-1]
+<sup>1</sup> La Confédération peut encourager l’acquisition en propriété d’appartements ou de maisons familiales destinés aux besoins propres de personnes physiques qui, faute de fortune personnelle ou de revenus suffisants, ne sont pas en mesure d’investir les fonds propres nécessaires.[^art_47-1]
 
 <sup>2</sup> L’encouragement s’étend à d’autres droits réels ou personnels qui confèrent des prétentions semblables à celles qui découlent du droit de propriété, ainsi qu’à la propriété collective.
 
 <sup>3</sup> Il est subordonné à la condition que le propriétaire garantisse le service des intérêts et l’amortissement des hypothèques de rang inférieur en fournissant des sûretés convenables.
 
-[^art_47principe-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_47-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
 ### Art. 48 Nature de l’aide <a id="art-48"></a>
 
@@ -454,17 +458,17 @@ L’encouragement n’est accordé que si les maîtres d’ouvrage et les organi
 
 ### Art. 53 Mise à disposition des fonds nécessaires <a id="art-53"></a>
 
-<sup>1</sup> L’Assemblée fédérale vote, à la charge du compte financier, les crédits d’engagement pluriannuels destinés à assurer les moyens nécessaires.[^art_53mise-1]
+<sup>1</sup> L’Assemblée fédérale vote, à la charge du compte financier, les crédits d’engagement pluriannuels destinés à assurer les moyens nécessaires.[^art_53-1]
 
 <sup>2</sup> Le Conseil fédéral fixe les limites dans lesquelles sont mis à disposition les moyens grevant le compte capital.
 
-<sup>3</sup> L’Assemblée fédérale peut prévoir, par un arrêté fédéral simple, que les prestations de la Confédération visées à l’art. 37 soient inscrites directement au bilan.[^art_53mise-2]
+<sup>3</sup> L’Assemblée fédérale peut prévoir, par un arrêté fédéral simple, que les prestations de la Confédération visées à l’art. 37 soient inscrites directement au bilan.[^art_53-2]
 
-<sup>4</sup> L’Assemblée fédérale accorde des crédits de paiement annuels à partir de l’an 2001 pour verser les avances de l’abaissement de base.[^art_53mise-3]
+<sup>4</sup> L’Assemblée fédérale accorde des crédits de paiement annuels à partir de l’an 2001 pour verser les avances de l’abaissement de base.[^art_53-3]
 
-[^art_53mise-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
-[^art_53mise-2]: Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 (RO 2000 618 619; FF 1999 3054).
-[^art_53mise-3]: Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 (RO 2000 618 619; FF 1999 3054).
+[^art_53-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
+[^art_53-2]: Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 ([RO **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 3054).
+[^art_53-3]: Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 ([RO **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 3054).
 
 ### Art. 54 Office fédéral du logement <a id="art-54"></a>
 
@@ -476,7 +480,7 @@ L’encouragement n’est accordé que si les maîtres d’ouvrage et les organi
 
 ### Art. 55[^art_55-1] <a id="art-55"></a>
 
-[^art_55-1]: Abrogé par le ch. II 47 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+[^art_55-1]: Abrogé par le ch. II 47 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1<sup>er</sup> août 2008 ([RO **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)3452; [FF **2007** 5789](https://fedlex.data.admin.ch/eli/fga/2007/885)).
 
 ### Art. 56 Compétence et procédure pour les demandes de crédit <a id="art-56"></a>
 
@@ -504,14 +508,14 @@ Un droit à l’aide fédérale ne prend naissance qu’avec l’entrée en forc
 
 ### Art. 59[^art_59-1] <a id="art-59"></a>
 
-[^art_59-1]: Abrogé par le ch. 117 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+[^art_59-1]: Abrogé par le ch. 117 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1<sup>er</sup> janv. 2007 ([RS **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)).
 
 ### Art. 60 Règles supplétives <a id="art-60"></a>
 
-Les dispositions de droit civil (CC[^art_6-1] et CO[^art_6-2] s’appliquent à titre supplétif aux questions laissées ouvertes par la présente loi ou ses dispositions d’exécution en ce qui concerne la réglementation des rapports de droit entre la Confédération, les requérants et des tiers, tels que prêts, cautionnements et constitutions de gage.
+Les dispositions de droit civil (CC[^art_60-1] et CO[^art_60-2] s’appliquent à titre supplétif aux questions laissées ouvertes par la présente loi ou ses dispositions d’exécution en ce qui concerne la réglementation des rapports de droit entre la Confédération, les requérants et des tiers, tels que prêts, cautionnements et constitutions de gage.
 
-[^art_6-1]: RS 210
-[^art_6-2]: RS 220
+[^art_60-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_60-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## Partie 6 Dispositions finales
 
@@ -527,11 +531,11 @@ Les mentions au registre foncier que prévoit la présente loi sont exemptes de 
 
 <sup>3</sup> En cas de violation de l’obligation de donner des renseignements, l’administration compétente peut refuser de garantir ou d’acquitter l’aide fédérale ou exiger le remboursement des prestations déjà faites.
 
-<sup>4</sup> L’application de l’art. 292 du code pénal suisse[^art_62obligation-1] est réservée.
+<sup>4</sup> L’application de l’art. 292 du code pénal suisse[^art_62-1] est réservée.
 
-[^art_62obligation-1]: RS 311.0
+[^art_62-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-### Art. 62*a*[^art_62atraitement-1] Traitement des données <a id="art-62a"></a>
+### Art. 62*a*[^art_62a-1] Traitement des données <a id="art-62a"></a>
 
 <sup>1</sup> L’office fédéral gère un système d’information. Ce système peut contenir des données sensibles concernant la santé ou des mesures d’aide sociale. Les données servent à l’examen du droit à l’aide fédérale.
 
@@ -541,7 +545,7 @@ Les mentions au registre foncier que prévoit la présente loi sont exemptes de 
 
 <sup>4</sup> Le Conseil fédéral règle notamment l’exploitation du système d’information, la responsabilité du traitement des données, les catégories de données à saisir, leur durée de conservation, l’accès aux données, les autorisations de traitement et la sécurité des données.
 
-[^art_62atraitement-1]: Introduit par le chiffre VII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
+[^art_62a-1]: Introduit par le chiffre VII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1<sup>er</sup> sept. 2000 ([RO **2000** 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)1914; [FF **1999** 8381](https://fedlex.data.admin.ch/eli/fga/1999/1_9005_8381_7979)).
 
 ### Art. 63 Induction en erreur <a id="art-63"></a>
 
@@ -559,28 +563,28 @@ Les mentions au registre foncier que prévoit la présente loi sont exemptes de 
 
 ### Art. 65 Dispositions transitoires <a id="art-65"></a>
 
-<sup>1</sup> L’aide fédérale prévue par la présente loi peut, sur requête, être également accordée pour des travaux de construction de logements déjà commencés ou exécutés et pour lesquels des contributions et prestations fédérales ont été assurées après le 1er janvier 1972 en vertu de la loi fédérale du 19 mars 1965[^art_65dispositions-1] concernant l’encouragement à la construction de logements.
+<sup>1</sup> L’aide fédérale prévue par la présente loi peut, sur requête, être également accordée pour des travaux de construction de logements déjà commencés ou exécutés et pour lesquels des contributions et prestations fédérales ont été assurées après le 1<sup>er</sup> janvier 1972 en vertu de la loi fédérale du 19 mars 1965[^art_65-1] concernant l’encouragement à la construction de logements.
 
 <sup>2</sup> Il en va de même pour les projets de construction bénéficiant d’une assurance d’aide fédérale en vertu de la loi précitée.
 
-<sup>3</sup> Jusqu’à l’entrée en vigueur de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^art_65dispositions-2], la Confédération accorde en vertu de la présente loi des contributions aux frais de l’aménagement du territoire sur le plan national ainsi qu’à ceux des planifications régionales et locales dans la mesure où elles favorisent une urbanisation judicieuse à longue échéance.
+<sup>3</sup> Jusqu’à l’entrée en vigueur de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^art_65-2], la Confédération accorde en vertu de la présente loi des contributions aux frais de l’aménagement du territoire sur le plan national ainsi qu’à ceux des planifications régionales et locales dans la mesure où elles favorisent une urbanisation judicieuse à longue échéance.
 
 <sup>4</sup> Une aide fédérale pourra être assurée en vertu de la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements aussi longtemps que les cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet effet, un montant supplémentaire de 50 millions de francs sera mis à disposition pour des contributions selon les art. 7, al. 1, 2 et 3, et 9, al. 3, de ladite loi.
 
-<sup>5</sup> A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement[^art_65dispositions-3], l’aide fédérale ne sera plus accordée que conformément au nouveau droit.[^art_65dispositions-4]
+<sup>5</sup> A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement[^art_65-3], l’aide fédérale ne sera plus accordée que conformément au nouveau droit.[^art_65-4]
 
-[^art_65dispositions-1]: [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415, 1992 288 annexe ch. 40. RO 2003 3083 art. 58 ch. 1]. Voir actuellement la loi du 21 mars 2003 sur le logement (RS 842).
-[^art_65dispositions-2]: RS 700
-[^art_65dispositions-3]: RS 842
-[^art_65dispositions-4]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
+[^art_65-1]: [[RO **1966** 449](https://fedlex.data.admin.ch/eli/oc/1966/433_449_449), [**1970** 891](https://fedlex.data.admin.ch/eli/oc/1970/891_891_891), [**1973** 448](https://fedlex.data.admin.ch/eli/oc/1973/448_448_448)[1116](https://fedlex.data.admin.ch/eli/oc/1973/1116_1116_1115), [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)ch. I 622, [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)ch. 2 415, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 40. [RO **2003** 3083](https://fedlex.data.admin.ch/eli/oc/2003/423)art. 58 ch. 1]. Voir actuellement la loi du 21 mars 2003 sur le logement ([RS **842**](https://fedlex.data.admin.ch/eli/cc/2003/423)).
+[^art_65-2]: [RS **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
+[^art_65-3]: [RS **842**](https://fedlex.data.admin.ch/eli/cc/2003/423)
+[^art_65-4]: Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1<sup>er</sup> oct. 2003 ([RO **2003** 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)3099; [FF **2002** 2649](https://fedlex.data.admin.ch/eli/fga/2002/399)).
 
 ### Art. 66 Coopération des cantons <a id="art-66"></a>
 
 <sup>1</sup> Les cantons seront appelés à coopérer à l’exécution de la présente loi.
 
-<sup>2</sup> …[^art_6-3]
+<sup>2</sup> …[^art_66-1]
 
-[^art_6-3]: Abrogé par le ch. II 416 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
+[^art_66-1]: Abrogé par le ch. II 416 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
 
 ### Art. 67 Exécution <a id="art-67"></a>
 
@@ -592,6 +596,6 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>2</sup> Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1975[^art_6-4]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1975[^art_68-1]
 
-[^art_6-4]: ACF du 10 mars 1975 (RO 1975 518)
+[^art_68-1]: ACF du 10 mars 1975 (RO **1975** 518)
