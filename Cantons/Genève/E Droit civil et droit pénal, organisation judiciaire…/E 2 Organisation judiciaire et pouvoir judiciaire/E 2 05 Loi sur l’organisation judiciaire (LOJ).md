@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2009-01-01"
+version_date: "2009-03-31"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -652,6 +652,10 @@ La fonction de juge de paix est incompatible avec celle de membre de la fondatio
 #### Art. 65(106) <a id="art-65"></a>
 
 Les articles 60C et 63 ne sont pas applicables aux fonctions de juge à la Cour de cassation, président du Tribunal des conflits, juge assesseur, juge suppléant et membre des Tribunaux des prud’hommes.
+
+#### Art. 65A(147) <a id="art-65a"></a>
+
+La fonction de juge suppléant est incompatible avec l’exercice d’une activité lucrative salariée, à l’exception des personnes portant le titre de professeur à la faculté de droit de l’Université de Genève et des avocats.
 
 #### Art. 66(84) <a id="art-66"></a>
 
@@ -1483,3 +1487,4 @@ n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a; a. :
 
 | 146. n.t. : 56D | 09.10.2008 | 13.12.2008 |
 |---|---|---|
+| 147. n. : 65A | 23.01.2009 | 31.03.2009 |
