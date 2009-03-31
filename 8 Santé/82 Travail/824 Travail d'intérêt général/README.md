@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [824.0](824.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20service%20civil%20%28LSC%29.md) | Loi fédérale du 6 octobre 1995 sur le service civil (LSC) | LSC | 1996-10-01 | 2009-04-01 ([RO 2009 1093](https://fedlex.data.admin.ch/eli/oc/2009/172)) |
 | [824.01](824.01%20Ordonnance%20sur%20le%20service%20civil%20%28OSCi%29.md) | Ordonnance du 11 septembre 1996 sur le service civil (OSCi) | OSCi | 1996-10-01 | 2009-04-01 ([RO 2009 1101](https://fedlex.data.admin.ch/eli/oc/2009/173)) |
-| [824.013](824.013%20Ordonnance%20sur%20les%20commissions%20du%20service%20civil%20%28OCSC%29.md) | Ordonnance du 5 décembre 2003 sur les commissions du service civil (OCSC) | OCSC | 2004-01-01 | 2007-08-01 ([RO 2007 3465](https://fedlex.data.admin.ch/eli/oc/2007/425)) |
 | [824.014](824.014%20Ordonnance%20du%20DFE%20sur%20les%20indemnit%C3%A9s%20des%20membres%20des%20commissions%20du%20service%20civil.md) | Ordonnance du DFE du 22 décembre 2003 sur les indemnités des membres des commissions du service civil |  | 2004-01-01 | 2008-05-01 ([RO 2008 1795](https://fedlex.data.admin.ch/eli/oc/2008/264)) |
 | [824.016](824.016%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27admission%20au%20service%20civil.md) | Ordonnance du 5 décembre 2003 sur la procédure d'admission au service civil |  | 2004-01-01 | 2007-08-01 ([RO 2007 3467](https://fedlex.data.admin.ch/eli/oc/2007/426)) |
 | [824.091](824.091%20Ordonnance%20concernant%20la%20d%C3%A9l%C3%A9gation%20de%20t%C3%A2ches%20d%27ex%C3%A9cution%20du%20service%20civil%20%C3%A0%20des%20tiers%20%28ODSC%29.md) | Ordonnance du 22 mai 1996 concernant la délégation de tâches d'exécution du service civil à des tiers (ODSC) | ODSC | 1996-06-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
