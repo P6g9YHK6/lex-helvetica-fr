@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2009-01-01"
+version_date: "2009-04-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -307,15 +307,15 @@ Les droits de mutation sont dus sur tous les biens et sommes donnés de son viva
 
 - a) entre parents en ligne directe au premier degré, entre époux lorsqu’il existe à l’ouverture de la succession des enfants ou descendants provenant de leur mariage :
 
-| à | 1,50% de | 501 | à | 2 000 F |
-|---|---|---|---|---|
+| à | 1,50% de | 501 à | 2 000 F |
+|---|---|---|---|
 | à | 2,50% de | 2 001 à | 5 000 F |
 | à | 3,00% de | 5 001 à | 50 000 F |
 | à | 3,50% de | 50 001 à | 100 000 F |
 | à | 4,00% de | 100 001 à | 200 000 F |
 | à | 4,50% de | 200 001 à | 500 000 F |
 | à | 5,00% de | 500 001 à | 1 000 000 F |
-| à | 6,00% de 1 000 001à | et au-dessus |
+| à | 6,00% de 1 000 001 | et au-dessus |
 
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%. Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%; Epoux sans enfants
 
@@ -1377,7 +1377,7 @@ Les communes peuvent percevoir des centimes additionnels : A) sur l’impôt can
 - b) sur le capital et le revenu des commerces, industries et entreprises qu’elles exploitent dans la commune et sur la partie du capital et du revenu pour laquelle elles y sont intéressées, comme associées, participantes ou commanditaires;
 - c) sur le revenu des professions, fonctions ou emplois qu’elles exercent dans la commune; Personnes morales
 
-B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital : (101) 1° des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A, 2° des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune, 3° des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune; Chiens C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune. (159)
+B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital, sans qu’il soit tenu compte de la réduction de l’impôt sur le capital selon l’article 36A de la loi sur l’imposition des personnes morales, du 23 septembre 1994 :(229) 1° des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A, 2° des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune, 3° des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune; Chiens C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune. (159)
 
 #### Art. 294 Uniformité d’application des centimes additionnels <a id="art-294"></a>
 
@@ -1385,7 +1385,7 @@ B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital : (101) 1�
 
 #### Art. 295(101) Fonds de péréquation intercommunale <a id="art-295"></a>
 
-1 Il est constitué un fonds de péréquation financière intercommunale géré par le département. 2 Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice et le capital des personnes morales. 3 Le Conseil d’Etat fixe chaque année le nombre de centimes à percevoir. Ce dernier correspond à la moyenne pondérée, arrondie au demi-centime inférieur, de l’ensemble des centimes additionnels personnes morales perçus par les communes l’année précédente. 4 Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges qu’elles doivent assumer et de leur capacité financière.
+1 Il est constitué un fonds de péréquation financière intercommunale géré par le département. 2 Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice et le capital des personnes morales, sans qu’il soit tenu compte de la réduction de l’impôt sur le capital selon l’article 36A de la loi sur l’imposition des personnes morales, du 23 septembre 1994.(229) 3 Le Conseil d’Etat fixe chaque année le nombre de centimes à percevoir. Ce dernier correspond à la moyenne pondérée, arrondie au demi-centime inférieur, de l’ensemble des centimes additionnels personnes morales perçus par les communes l’année précédente. 4 Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges qu’elles doivent assumer et de leur capacité financière.
 
 #### Art. 295A(101) Répartition intercommunale <a id="art-295a"></a>
 
@@ -1499,7 +1499,7 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
@@ -1823,9 +1823,9 @@ Les dispositions pertinentes de la loi relative à la perception et aux garantie
 
 #### Chapitre I Principe
 
-##### Art. 411 Assiette <a id="art-411"></a>
+##### Art. 411(228) Assiette <a id="art-411"></a>
 
-Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui utilisent la voie publique.
+Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
 
 ##### Art. 412(166) <a id="art-412"></a>
 
@@ -1916,7 +1916,7 @@ Dès que les plaques de contrôle sont déposées en mains de l’office cantona
 
 ##### Art. 425 Divisibilité <a id="art-425"></a>
 
-1 L’impôt dont le montant annuel est égal ou supérieur à 18 F est divisible à raison de 1/360 par jour. Toutefois, en cas de dégrèvement par suite de dépôt des plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur au montant afférent à 30 jours. De même, il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours. 2 L’impôt dont le montant annuel est inférieur à 18 F est divisible à raison de ½ par semestre. 3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
+1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur au montant afférent à 30 jours. De même, il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours. 2 (228) 3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
 
 ##### Art. 426(209) Exonération <a id="art-426"></a>
 
@@ -1936,7 +1936,7 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 
 ##### Art. 429(209) Non-paiement de l’impôt <a id="art-429"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ##### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
@@ -1954,9 +1954,9 @@ La perception et le remboursement d’impôt se prescrivent dans un délai de 5 
 
 ##### Chapitre I(115) Principe
 
-###### Art. 432(115) Assiette <a id="art-432"></a>
+###### Art. 432(228) Assiette <a id="art-432"></a>
 
-Il est perçu un impôt annuel sur les bateaux immatriculés dans le canton de Genève.
+Il est perçu un impôt annuel sur les bateaux qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
 
 ###### Art. 433(115) Débiteur <a id="art-433"></a>
 
@@ -1964,7 +1964,7 @@ L’impôt est dû par le détenteur du bateau.
 
 ###### Art. 433A(115) Paiement de l’impôt <a id="art-433a"></a>
 
-1 L’impôt doit être versé avant le 31 mars et n’est pas fractionnable. 2 Lorsque le permis de navigation n’est pas restitué à l’autorité avant cette date, l’impôt est dû pour l’année entière. 3 Le permis de navigation n’est délivré que si l’impôt est payé. 4 Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
+1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228) 2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année suivante.(228) 3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur. Le montant remboursé est calculé dès le premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur au montant dû pour 30 jours. Les montants inférieurs à 10 F ne sont pas remboursés.(228) 4 Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
 
 ###### Art. 433B(209) Perception <a id="art-433b"></a>
 
@@ -1979,12 +1979,12 @@ Le barème est le suivant :
 - a) bateau à rames et embarcations assimilées 20 F
 - b) bateau à moteur (hors-bord ou fixe) :
 
-1° jusqu’à 6 kW de puissance effective 35 F
-
-2° en sus par kW ou fraction de kW 6 F
+1° jusqu’à 6 kW de puissance effective 35 F 2° en sus par kW ou fraction de kW 6 F
 
 - c) bateau à voile jusqu’à 15 m 2 de surface vélique 35 F
-- d) bateau à voile de plus de 15 m 2 de surface vélique : 1° jusqu’à 5 mètres de longueur 50 F
+- d) bateau à voile de plus de 15 m 2 de surface vélique :
+
+1° jusqu’à 5 mètres de longueur 50 F
 
 2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F
 
@@ -2006,11 +2006,9 @@ Le barème est le suivant :
 
 ###### Art. 436(209) Non-paiement de l’impôt <a id="art-436"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
-###### Art. 437(115) Remboursement de l’impôt <a id="art-437"></a>
-
-Dans le cas de force majeure, l’impôt peut être remboursé pour la période non utilisée.
+###### Art. 437(228) <a id="art-437"></a>
 
 ###### Art. 437A(209) Réclamation – Recours <a id="art-437a"></a>
 
@@ -2037,7 +2035,7 @@ Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du 
 - a) 70% à l’Hospice général; (130)
 - b) 30% à l’Etat, pour être affecté à des activités et à des entreprises en faveur de la santé publique et du bien-être social;
 
-2 Toute allocation prise sur la part attribuée à l’Etat doit faire l’objet d’une loi si elle atteint ou dépasse la somme de 10 000 F pour la même oeuvre et dans la même année. (56)
+2 Toute allocation prise sur la part attribuée à l’Etat doit faire l’objet d’une loi si elle atteint ou dépasse la somme de 10 000 F pour la même œuvre et dans la même année. (56)
 
 #### Art. 444 Objet et perception <a id="art-444"></a>
 
@@ -2410,11 +2408,10 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 | 147. n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2 | 09.11.1984 01.01.1985 |
 | 148. n. : 21/u | 14.03.1985 01.01.1986 |
 | 149. n.t. : 21A/a, 347/2 premier paragraphe | 21.06.1985 01.09.1985 |
-| 150. n. : 303A, 307A-307B, 308B-308C, 310A-310D, 318A-318C, 347/2f; | 21.06.1985 01.01.1986 |
+| 150. n. : 308A; | 21.06.1985 01.01.1985 |
+| n. : 303A, 307A-307B, 308B-308C, 310A-310D, 318A-318C, 347/2f; | 01.01.1986 |
 
-n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3; n. : 308A
-
-01.01.1985
+n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 
 151\. n.t. : 33A/1-2 20.09.1985 01.01.1986
 
@@ -2458,13 +2455,13 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3;
 
 171\. n. : titre XI de la quatrième partie, 458 19.12.1991 01.01.1992
 
-172\. n.t. : 347/2 phr. 3 18.09.1992 01.01.1993 173. n.t. : 21/e 02.10.1992 01.01.1993
+172\. n.t. : 347/2 phr. 3 18.09.1992 01.01.1993
+
+173\. n.t. : 21/e 02.10.1992 01.01.1993
 
 174\. n.t. : 16/2e, 21/f, 31A/1 15.10.1992 01.01.1993
 
-175\. n.t. : 353/1 15.10.1992 01.01.1994
-
-176\. n. : 33A 18.12.1992 01.01.1993
+175\. n.t. : 353/1 15.10.1992 01.01.1994 176. n. : 33A 18.12.1992 01.01.1993
 
 177\. n. : 10B 14.01.1993 13.03.1993
 
@@ -2472,9 +2469,9 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3;
 
 179\. n.t. : 20, 48/c, 48/e phr. 1, 55/1 29.04.1993 01.01.1994
 
-180\. n.t. : 75/1f; a. : 73/5, 75/1e 24.06.1993 01.01.1994
+180\. n.t. : 75/1f; a. : 73/5, 75/1e
 
-181\. n. : (d. : 313/2-3 >> 313/3-4) 313/2 24.06.1993 01.01.1994
+181\. n. : (d. : 313/2-3 >> 313/3-4) 313/2
 
 182\. n.t. : 32/1, 32A/1, 32B/1, 33/2-3; 16.09.1993 01.01.1994 a. : 33A
 
@@ -2567,3 +2564,7 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3;
 226\. n.t. : 303/2, 310C, 315, 316, 430/2, 437A/2; 18.09.2008 01.01.2009 a. : 219/2
 
 227\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 11.11.2008 11.11.2008
+
+228\. n.t. : 411, 425/1 phr. 1, 432, 433A/1, 433A/2, 433A/3; 08.02.2009 01.04.2009 a. : 425/2, 437
+
+229\. n.t. : 293/B phr. 1, 295/2 27.09.2009 01.01.2009
