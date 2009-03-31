@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2008-10-01 ([RO 2008 4079](https://fedlex.data.admin.ch/eli/oc/2008/568)) |
+| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2009-04-01 ([RO 2008 4081](https://fedlex.data.admin.ch/eli/oc/2008/569)) |
 | [747.224.111.1](747.224.111.1%20Ordonnance%20mettant%20en%20vigueur%20le%20r%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Ordonnance du 10 juin 1994 mettant en vigueur le règlement de police pour la navigation du Rhin |  | 1995-01-01 | 2008-01-01 ([RO 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.111.2](747.224.111.2%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin |  | 1995-10-01 | 2007-01-01 ([RO 2006 3043](https://fedlex.data.admin.ch/eli/oc/2006/472)) |
 | [747.224.112](747.224.112%20Prescriptions%20concernant%20la%20couleur%20et%20l%27intensit%C3%A9%20des%20feux%2C%20ainsi%20que%20l%27agr%C3%A9ment%20des%20fanaux%E2%80%A6.md) | Prescriptions du 31 mai 1990 concernant la couleur et l'intensité des feux, ainsi que l'agrément des fanaux de signalisation pour la navigation du Rhin |  | 1991-01-01 | 2004-10-01 ([RO 2004 3427](https://fedlex.data.admin.ch/eli/oc/2004/449)) |
