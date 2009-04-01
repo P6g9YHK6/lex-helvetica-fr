@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
+![Actes: 90](https://img.shields.io/badge/Actes-90-A3261F)
 
 ## Actes
 
@@ -88,6 +88,7 @@
 | [0.975.273.2](0.975.273.2%20Accord%20avec%20la%20R%C3%A9publique-Unie%20de%20Tanzanie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%282004%29.md) | Accord du 8 avril 2004 entre la Confédération suisse et la République-Unie de Tanzanie concernant la promotion et la protection réciproque des investissements |  | 2006-04-06 | 2006-04-06 ([RO 2006 3235](https://fedlex.data.admin.ch/eli/oc/2006/488)) |
 | [0.975.274.1](0.975.274.1%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rative%20tch%C3%A8que%20et%20slovaque%20concernant%20la%20promotion%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 5 octobre 1990 entre la Confédération suisse et la République fédérative tchèque et slovaque concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1991-08-07 | 1991-08-07 ([RO 1991 2079](https://fedlex.data.admin.ch/eli/oc/1991/2079_2079_2079)) |
 | [0.975.274.5](0.975.274.5%20Accord%20avec%20le%20Royaume%20de%20Tha%C3%AFlande%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 17 novembre 1997 entre la Confédération suisse et le Royaume de Thaïlande concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1999-07-21 | 1999-07-21 ([RO 2002 2529](https://fedlex.data.admin.ch/eli/oc/2002/341)) |
+| [0.975.276.0](0.975.276.0%20Accord%20avec%20le%20Gouvernement%20du%20Turkm%C3%A9nistan%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%282008%29.md) | Accord du 15 mai 2008 entre le Conseil fédéral suisse et le Gouvernement du Turkménistan concernant la promotion et la protection réciproque des investissements |  | 2009-04-02 | 2009-04-02 ([RO 2009 1737](https://fedlex.data.admin.ch/eli/oc/2009/256)) |
 | [0.975.276.3](0.975.276.3%20Accord%20avec%20la%20R%C3%A9publique%20de%20Turquie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%281988%29.md) | Accord du 3 mars 1988 entre la Confédération suisse et la République de Turquie concernant la promotion et la protection réciproques des investissements |  | 1990-02-21 | 1990-02-21 ([RO 1990 551](https://fedlex.data.admin.ch/eli/oc/1990/551_551_551)) |
 | [0.975.276.7](0.975.276.7%20Accord%20avec%20l%27Ukraine%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 20 avril 1995 entre la Confédération suisse et l'Ukraine concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1997-01-21 | 1997-01-21 ([RO 1998 2706](https://fedlex.data.admin.ch/eli/oc/1998/2706_2706_2706)) |
 | [0.975.277.2](0.975.277.2%20Accord%20avec%20le%20Gouvernement%20de%20l%27Union%20des%20R%C3%A9publiques%20socialistes%20sovi%C3%A9tiques%20concernant%E2%80%A6%20%281990%29.md) | Accord du 1<sup>er</sup> décembre 1990 entre le Conseil fédéral suisse et le Gouvernement de l'Union des Républiques socialistes soviétiques concernant la promotion et la protection réciproque des investissements |  | 1991-08-26 | 1991-08-26 ([RO 1991 2196](https://fedlex.data.admin.ch/eli/oc/1991/2196_2196_2196)) |
