@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [400.91](400.91%20Concordat%20sur%20la%20coordination%20scolaire%20%28C-CS%29.md) | Concordat sur la coordination scolaire | C-CS | 1971-06-09 | 1971-06-09 |
-| [400.92](400.92%20D%C3%A9cret%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20d%C3%A9noncer%2C%20au%20nom%20du%20Canton%20de%20Vaud%2C%20la%20convention%E2%80%A6%20%282008%29.md) | Décret autorisant le Conseil d'Etat à dénoncer, au nom du Canton de Vaud, la convention du 24 mars 1982 entre la République et canton de Genève et le Canton de Vaud relative à l'admission dans leurs écoles publiques respectives d'élèves domiciliés sur le territoire de l'autre canton |  | 2008-08-01 | 2008-08-01 |
 | [400.93](400.93%20Convention%20entre%20la%20R%C3%A9publique%20et%20Canton%20de%20Gen%C3%A8ve%20et%20le%20Canton%20de%20Vaud%20relative%E2%80%A6%20%28C-GE-Chavannes%29.md) | Convention entre la République et Canton de Genève et le Canton de Vaud relative à la scolarisation des élèves domiciliés sur le territoire de la commune de Chavannes-des-Bois | C-GE-Chavannes | 1986-02-05 | 1986-02-05 |
 | [400.94](400.94%20ACCORD%20INTERCANTONAL%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%27%C3%A9tudes%20%28A-RDFE%29.md) | ACCORD INTERCANTONAL sur la reconnaissance des diplômes de fin d'études | A-RDFE | 1995-01-01 | 2008-01-01 |
 | [400.94.3](400.94.3%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%E2%80%A6%20%28CDS%2C%20ReCDS%29.md) | Règlement fixant les émoluments de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) | ReCDS | 2008-01-01 | 2008-01-01 |
