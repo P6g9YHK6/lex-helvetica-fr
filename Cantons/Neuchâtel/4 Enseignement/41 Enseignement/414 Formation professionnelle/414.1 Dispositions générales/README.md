@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -33,7 +33,6 @@
 | [414.111.0](414.111.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20un%20fonds%20pour%20l%E2%80%99apprentissage%E2%80%A6%20%28RFAPP%29.md) | Règlement d’application de la loi instituant un fonds pour l’apprentissage et le perfectionnement professionnel | RFAPP | 2005-01-01 | 2009-01-01 |
 | [414.111.1](414.111.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20au%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%E2%80%A6.md) | Arrêté fixant le montant de la contribution au fonds pour la formation et le perfectionnement professionnels |  | 2006-01-01 | 2009-01-01 |
 | [414.112](414.112%20Loi%20sur%20l%27insertion%20des%20jeunes%20en%20formation%20professionnelle%20%28LIFP%29.md) | Loi sur l'insertion des jeunes en formation professionnelle | LIFP | 2007-01-01 | 2007-01-01 |
-| [414.182](414.182%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20dans%20l%27industrie%20laiti%C3%A8re.md) | Arrêté concernant la formation professionnelle dans l'industrie laitière |  | 1958-07-01 | 1958-07-01 |
 | [414.183](414.183%20R%C3%A8glement%20concernant%20la%20formation%20pour%20adultes%20de%20m%C3%A9capraticien-m%C3%A9capraticienne%E2%80%A6.md) | Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2008-03-01 |
 | [414.184](414.184%20R%C3%A8glement%20concernant%20le%20programme%20d%27enseignement%20professionnel%20de%20la%20formation%20pour%20adultes%E2%80%A6.md) | Règlement concernant le programme d'enseignement professionnel de la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2007-08-20 |
 | [414.195](414.195%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC) |  | 1997-02-19 | 2008-11-12 |
