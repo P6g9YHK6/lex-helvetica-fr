@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2009-01-01"
+version_date: "2009-04-28"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -157,6 +157,32 @@ Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, e
 
 ### Art. 22(47) <a id="art-22"></a>
 
+## Chapitre IVA(50) Mesures d’éloignement
+
+### Art. 22A(50) Motifs <a id="art-22a"></a>
+
+La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
+
+- a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
+- b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers ou empêche sans motif l’usage normal du domaine public;
+- c) elle se livre à la mendicité;
+- d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
+
+### Art. 22B(50) Décision <a id="art-22b"></a>
+
+1 La police peut signifier verbalement une mesure d’éloignement valable 24 heures et conduire la personne hors du lieu ou du périmètre concerné. 2 Lorsque les circonstances le justifient, notamment parce que la personne a violé une mesure d’éloignement signifiée verbalement, la police peut la conduire dans un poste ou un bureau de police pour lui notifier une décision écrite. 3 La décision écrite, prononcée par un officier de police, doit mentionner :
+
+- a) la durée de la mesure d’éloignement, qui ne peut excéder 3 mois;
+- b) la désignation exacte du lieu ou du périmètre interdit;
+- c) une description sommaire du comportement justifiant la décision;
+- d) le fait que la décision est signifiée sous la menace des peines de l’article 292 du code pénal;
+- e) l’indication selon laquelle la décision peut, dans les 30 jours, faire l’objet d’un recours au Tribunal administratif;
+- f) l’indication selon laquelle la décision est toutefois exécutoire nonobstant recours.
+
+### Art. 22C(50) Effet suspensif <a id="art-22c"></a>
+
+La décision écrite est immédiatement exécutoire nonobstant recours. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
+
 ## Chapitre V(28) Rétention policière
 
 ### Art. 23(28) Registre des violons <a id="art-23"></a>
@@ -230,7 +256,7 @@ Les fonctionnaires de police prêtent serment avant d’entrer en fonctions.
 
 ### Art. 33(38) Secret de fonction <a id="art-33"></a>
 
-1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du département. 5 Tout fonctionnaire de police doit s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.(43)
+1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du département. 5 Tout fonctionnaire de police doit s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.(43)
 
 ### Art. 34(28) Congés annuels et jours de repos <a id="art-34"></a>
 
@@ -469,3 +495,4 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 | 47. a. : 22 | 26.06.2008 | 01.11.2008 |
 | 48. n.t. : 25A/6, 27/4, 40, 40A | 18.09.2008 | 01.01.2009 |
 | 49. n.t. : 43C/3, 47 | 13.11.2008 | 01.01.2009 |
+| 50. n. : chap. IVA, 22A, 22B, 22C | 19.02.2009 | 28.04.2009 |
