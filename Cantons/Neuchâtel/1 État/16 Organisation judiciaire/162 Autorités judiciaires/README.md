@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -17,3 +17,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [162.7](162.7%20Loi%20instituant%20un%20Conseil%20de%20la%20magistrature%20%28LCM%29.md) | Loi instituant un Conseil de la magistrature | LCM | 2008-01-01 | 2008-08-01 |
+| [162.70](162.70%20R%C3%A8glement%20organique%20du%20Conseil%20de%20la%20magistrature.md) | Règlement organique du Conseil de la magistrature |  | 2009-04-30 | 2009-04-30 |
