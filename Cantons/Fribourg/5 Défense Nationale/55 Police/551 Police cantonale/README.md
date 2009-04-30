@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [551.13](551.13%20Ordonnance%20concernant%20l%27avancement%20et%20la%20promotion%20des%20agents%20et%20agentes%20de%20la%20Police%20cantonale.md) | Ordonnance concernant l'avancement et la promotion des agents et agentes de la Police cantonale |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [551.15](551.15%20Officiers%20de%20la%20Police%20cantonale%20charg%C3%A9s%20d%27exercer%20les%20fonctions%20d%27officiers%20de%20police%20judiciaire%20%282006%29.md) | Officiers de la Police cantonale chargés d'exercer les fonctions d'officiers de police judiciaire |  | 2006-05-11 | 2006-05-11 |
 | [551.17](551.17%20Ordonnance%20concernant%20les%20profils%20d%27ADN.md) | Ordonnance concernant les profils d'ADN |  | 2005-01-01 | 2005-01-01 ([FR 2005_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2311/pdf_file)) |
+| [551.181](551.181%20Directives%20DSJ%20sur%20la%20dur%C3%A9e%20de%20conservation%20et%20l%27%C3%A9limination%20des%20donn%C3%A9es%20de%20police.md) | Directives DSJ sur la durée de conservation et l'élimination des données de police |  | 2009-05-01 | 2009-05-01 ([FR 2009_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/239/pdf_file)) |
 | [551.21](551.21%20D%C3%A9cret%20fixant%20l%27effectif%20des%20agents%20et%20agentes%20de%20la%20Police%20cantonale.md) | Décret fixant l'effectif des agents et agentes de la Police cantonale |  | 1996-07-01 | 2009-01-01 ([FR 2008_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/891/pdf_file)) |
 | [551.23](551.23%20Ordonnance%20sur%20les%20agents%20et%20agentes%20auxiliaires%20de%20la%20Police%20cantonale.md) | Ordonnance sur les agents et agentes auxiliaires de la Police cantonale |  | 1996-07-01 | 2007-01-01 ([FR 2007_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/773/pdf_file)) |
 | [551.24](551.24%20R%C3%A8glement%20concernant%20l%27habillement%2C%20l%27%C3%A9quipement%20et%20l%27armement%20des%20agents%20de%20la%20Police%20cantonale.md) | Règlement concernant l'habillement, l'équipement et l'armement des agents de la Police cantonale |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
