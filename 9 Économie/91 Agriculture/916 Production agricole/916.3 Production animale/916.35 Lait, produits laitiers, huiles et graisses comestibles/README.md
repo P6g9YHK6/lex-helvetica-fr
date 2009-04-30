@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.350.1](916.350.1%20Ordonnance%20concernant%20le%20contingentement%20de%20la%20production%20laiti%C3%A8re%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant le contingentement de la production laitière (Ordonnance sur le contingentement laitier, OCL) | OCL | 1999-05-01 | 2008-05-01 ([RO 2008 371](https://fedlex.data.admin.ch/eli/oc/2008/97)) |
 | [916.350.2](916.350.2%20Ordonnance%20concernant%20les%20suppl%C3%A9ments%20et%20l%27enregistrement%20des%20donn%C3%A9es%20dans%20le%20domaine%20du%20lait%E2%80%A6.md) | Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL) | OSL | 2009-01-01 | 2009-01-01 ([RO 2008 3839](https://fedlex.data.admin.ch/eli/oc/2008/521)) |
 | [916.350.3](916.350.3%20Ordonnance%20concernant%20la%20r%C3%A9organisation%20du%20march%C3%A9%20laitier%20%28Ordonnance%20de%20transition%20dans%20le%20domaine%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant la réorganisation du marché laitier (Ordonnance de transition dans le domaine du lait) |  | 1999-05-01 | 2004-01-01 ([RO 2003 4941](https://fedlex.data.admin.ch/eli/oc/2003/732)) |
 | [916.350.4](916.350.4%20Ordonnance%20sur%20l%27exemption%20du%20contingentement%20laitier%20%28OECL%29.md) | Ordonnance du 10 novembre 2004 sur l'exemption du contingentement laitier (OECL) | OECL | 2005-01-01 | 2008-05-01 ([RO 2008 373](https://fedlex.data.admin.ch/eli/oc/2008/98)) |
