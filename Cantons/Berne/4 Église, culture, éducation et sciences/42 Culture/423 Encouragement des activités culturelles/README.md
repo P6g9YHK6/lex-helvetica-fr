@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [423.11](423.11%20Loi%20sur%20l%E2%80%99encouragement%20des%20activit%C3%A9s%20culturelles%20%28LEAC%29.md) | Loi sur l’encouragement des activités culturelles | LEAC | 2002-01-01 | 2008-01-01 |
+| [423.11](423.11%20Loi%20sur%20l%E2%80%99encouragement%20des%20activit%C3%A9s%20culturelles%20%28LEAC%29.md) | Loi sur l’encouragement des activités culturelles | LEAC | 2002-01-01 | 2009-05-01 |
 | [423.411](423.411%20D%C3%A9cret%20sur%20les%20commissions%20culturelles%20%28DCC%29.md) | Décret sur les commissions culturelles | DCC | 1999-03-01 | 1999-03-01 |
 | [423.411.1](423.411.1%20Ordonnance%20sur%20l%E2%80%99encouragement%20des%20activit%C3%A9s%20culturelles%20%28OEAC%29.md) | Ordonnance sur l’encouragement des activités culturelles | OEAC | 2006-01-01 | 2009-01-01 |
 | [423.412](423.412%20Ordonnance%20sur%20la%20Sous-conf%C3%A9rence%20de%20Berne-Mittelland%20pour%20l%27encouragement%E2%80%A6%20%28OSCC%20Berne-Mittelland%29.md) | Ordonnance sur la Sous-conférence de Berne-Mittelland pour l'encouragement des activités culturelles | OSCC Berne-Mittelland | 2004-01-01 | 2008-01-01 |
