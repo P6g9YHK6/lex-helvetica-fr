@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2008-07-01"
+version_date: "2009-05-01"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -39,7 +39,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c) par des subventions à des actions de formation dispensée dans le cadre d’institutions de formation à but non lucratif;
 - d) par des actions de promotion et l’encouragement à tout établissement d’enseignement public à ouvrir ces formations aux adultes actifs professionnellement ou à la recherche d’un emploi;
 - e) par un encouragement aux partenaires sociaux à convenir de congés payés, permettant aux salariés de participer à la formation continue pendant les jours ouvrables;
-- f) par le développement de formation pour formateurs d’adultes. 2 Les montants ainsi que les conditions et modalités d’octroi des aides financières individuelles mentionnées à la lettre a de l’alinéa 1 sont fixés par la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), ainsi que par la loi sur l’encouragement aux études, du 4 octobre 1989 (ciaprès : loi sur l’encouragement). 3 Les conditions et modalités d’octroi de la subvention prévue à la lettre c de l’alinéa 1 sont précisées dans la loi sur la formation professionnelle ainsi que dans les autres lois et règlements applicables en la matière.
+- f) par le développement de formation pour formateurs d’adultes. 2 Les montants ainsi que les conditions et modalités d’octroi des aides financières individuelles mentionnées à la lettre a de l’alinéa 1 sont fixés par la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), ainsi que par la loi sur l’encouragement aux études, du 4 octobre 1989 (ciaprès : la loi sur l’encouragement). 3 Les conditions et modalités d’octroi de la subvention prévue à la lettre c de l’alinéa 1 sont précisées dans la loi sur la formation professionnelle ainsi que dans les autres lois et règlements applicables en la matière.
 
 ### Art. 4 Etablissements et institutions de formation <a id="art-4"></a>
 
@@ -52,7 +52,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - e) les associations professionnelles représentatives de professions et/ou formations réglementées au plan fédéral, intercantonal ou cantonal;
 - f) d’autres institutions pour les formations agréées par la commission de réinsertion professionnelle instituée par la loi sur le service de l’emploi et la location de services, du 18 septembre 1992, article 16, alinéa 2, lettre d. 2 Une formation continue dispensée par un établissement ou une institution ne figurant pas à l'alinéa 1 du présent article peut être prise en considération pour autant que :
 - a) l'enseignement proposé s'inscrive dans les buts définis par la loi;
-- b) l'établissement ou l'institution soit au bénéfice : 1° d'une autorisation préalable selon les dispositions légales et réglementaires sur l'enseignement privé; 2° d'une autorisation délivrée par l'Etat en application de la présente loi et de sa réglementation d'application. (1) 3 L’ensemble des établissements mentionnés aux alinéas 1 et 2 ont l’obligation de respecter les conditions de travail en usage dans la branche.
+- b) l'établissement ou l'institution soit au bénéfice : 1° d'une autorisation préalable selon les dispositions légales et réglementaires sur l'enseignement privé, 2° d'une autorisation délivrée par l'Etat en application de la présente loi et de sa réglementation d'application. (1) 3 L’ensemble des établissements mentionnés aux alinéas 1 et 2 ont l’obligation de respecter les conditions de travail en usage dans la branche.
 
 ### Art. 5 Qualité de l’enseignement et accès aux cours <a id="art-5"></a>
 
@@ -68,7 +68,7 @@ L’Etat assure une information systématique à la population sur les mesures d
 
 ### Art. 8(3) Budget extraordinaire en cas de chômage élevé <a id="art-8"></a>
 
-Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de soutien à la formation continue en allouant au budget annuel du fonds en faveur de la formation professionnelle et continue un montant extraordinaire équivalent à la somme que le fonds a allouée l'année précédente à la formation des adultes.
+(5) en faveur de la formation Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de soutien à la formation continue en allouant au budget annuel de la fondation professionnelle et continue un montant extraordinaire équivalent à la somme que la fondation(5) a allouée l'année précédente à la formation des adultes.
 
 ## Chapitre II Chèques annuels de formation
 
@@ -78,7 +78,7 @@ Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de 
 
 ### Art. 10 Bénéficiaires <a id="art-10"></a>
 
-1 Le service des allocations d'études et d'apprentissage (ci-après : le service) délivre un chèque annuel de formation :
+1 Le service des allocations d'études et d'apprentissage (ci-après : service) délivre un chèque annuel de formation :
 
 - a) aux personnes majeures domiciliées et contribuables dans le canton depuis 1 an au moins au moment de la demande;
 - b) aux personnes majeures qui sont au bénéfice d'un permis de travailleur frontalier depuis 1 an au moins au moment de la demande;
@@ -134,3 +134,4 @@ Modifications :
 | 2. n.t. : 16 | 17.11.2006 | 27.01.2007 |
 | 3. n.t. : 8 | 15.06.2007 | 01.01.2008 |
 | 4. n.t. : 11/1b, 11/3a | 24.01.2008 | 01.07.2008 |
+| 5. n.t. : 8 | 18.12.2008 | 01.05.2009 |
