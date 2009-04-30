@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [171.01](171.01%20LOI%20sur%20le%20Grand%20Conseil%20%28LGC%29.md) | LOI sur le Grand Conseil | LGC | 2006-01-01 | 2009-01-01 |
+| [171.01](171.01%20LOI%20sur%20le%20Grand%20Conseil%20%28LGC%29.md) | LOI sur le Grand Conseil | LGC | 2006-01-01 | 2009-05-01 |
 | [171.01.1](171.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20le%20Grand%20Conseil%20%28RLGC%29.md) | RÈGLEMENT d'application de la loi du 8 mai 2007 sur le Grand Conseil | RLGC | 1999-03-10 | 2007-07-01 |
 | [171.015](171.015%20D%C3%89CRET%20fixant%20la%20r%C3%A9mun%C3%A9ration%20du%20secr%C3%A9taire%20g%C3%A9n%C3%A9ral%20du%20Grand%20Conseil%20pour%20la%20l%C3%A9gislature%E2%80%A6%20%28DRSGGC%29.md) | DÉCRET fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2023-2027 | DRSGGC | 2009-01-01 | 2009-01-01 |
 | [171.017](171.017%20D%C3%89CRET%20fixant%20le%20montant%20des%20indemnit%C3%A9s%20des%20membres%20du%20Grand%20Conseil%20pour%20la%20l%C3%A9gislature%E2%80%A6%20%28DI-GC%29.md) | DÉCRET fixant le montant des indemnités des membres du Grand Conseil pour la législature 2022-2027 | DI-GC | 2007-06-26 | 2007-06-26 |
