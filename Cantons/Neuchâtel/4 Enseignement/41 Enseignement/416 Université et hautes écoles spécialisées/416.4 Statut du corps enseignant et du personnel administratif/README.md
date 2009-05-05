@@ -2,14 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [416.42](416.42%20R%C3%A8glement%20provisoire%20concernant%20le%20statut%20des%20professeurs%20assistants.md) | Règlement provisoire concernant le statut des professeurs assistants |  | 1982-08-04 | 2006-05-24 |
-| [416.43](416.43%20R%C3%A8glement%20provisoire%20concernant%20le%20statut%20de%20directeur%20de%20recherche%20%C3%A0%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement provisoire concernant le statut de directeur de recherche à l'Université de Neuchâtel |  | 2003-07-02 | 2006-05-24 |
 | [416.450](416.450%20R%C3%A8glement%20concernant%20les%20charg%C3%A9s%20de%20cours%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel%20%282001%29.md) | Règlement concernant les chargés de cours de l'Université de Neuchâtel |  | 2001-03-01 | 2001-03-01 |
 | [416.451](416.451%20R%C3%A8glement%20concernant%20les%20privat-docents%20de%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement concernant les privat-docents de l’Université de Neuchâtel |  | 2001-03-01 | 2001-03-01 |
 | [416.452](416.452%20R%C3%A8glement%20concernant%20les%20ma%C3%AEtres-assistants%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement concernant les maîtres-assistants de l'Université de Neuchâtel |  | 2001-03-01 | 2001-03-01 |
