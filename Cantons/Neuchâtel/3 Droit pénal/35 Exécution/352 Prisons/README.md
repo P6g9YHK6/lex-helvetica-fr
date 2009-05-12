@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [352.2](352.2%20Arr%C3%AAt%C3%A9%20concernant%20l%27assistance%20m%C3%A9dicale%20aux%20personnes%20priv%C3%A9es%20de%20leur%20libert%C3%A9.md) | Arrêté concernant l'assistance médicale aux personnes privées de leur liberté |  | 1984-11-07 | 2006-05-24 |
+| [352.2](352.2%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20sant%C3%A9%20et%20aux%20soins%20en%20milieu%20carc%C3%A9ral.md) | Arrêté relatif à la santé et aux soins en milieu carcéral |  | 1984-11-07 | 2009-05-13 |
