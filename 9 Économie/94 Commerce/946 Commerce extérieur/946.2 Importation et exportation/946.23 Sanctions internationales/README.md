@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -19,5 +19,6 @@
 | [946.231.148.9](946.231.148.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27%C3%A9gard%20du%20Liban.md) | Ordonnance du 1<sup>er</sup> novembre 2006 instituant des mesures à l'égard du Liban |  | 2006-11-02 | 2006-11-02 ([RO 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
 | [946.231.157.5](946.231.157.5%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar%20%282006%29.md) | Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar |  | 2006-06-29 | 2008-09-27 ([RO 2008 4549](https://fedlex.data.admin.ch/eli/oc/2008/637)) |
 | [946.231.16](946.231.16%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Lib%C3%A9ria.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria |  | 2005-01-20 | 2009-04-28 ([RO 2009 1627](https://fedlex.data.admin.ch/eli/oc/2009/238)) |
+| [946.231.169.4](946.231.169.4%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Somalie.md) | Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie |  | 2009-05-25 | 2009-05-25 ([RO 2009 2405](https://fedlex.data.admin.ch/eli/oc/2009/295)) |
 | [946.231.17](946.231.17%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20l%27Ouzb%C3%A9kistan.md) | Ordonnance du 18 janvier 2006 instituant des mesures à l'encontre de l'Ouzbékistan |  | 2006-01-31 | 2007-11-13 ([RO 2007 5191](https://fedlex.data.admin.ch/eli/oc/2007/728)) |
 | [946.231.18](946.231.18%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Soudan.md) | Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan |  | 2005-05-26 | 2007-10-23 ([RO 2007 4769](https://fedlex.data.admin.ch/eli/oc/2007/679)) |
