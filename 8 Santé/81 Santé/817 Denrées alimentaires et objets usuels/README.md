@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -31,6 +31,7 @@
 | [817.023.41](817.023.41%20Ordonnance%20du%20DFI%20sur%20les%20objets%20destin%C3%A9s%20%C3%A0%20entrer%20en%20contact%20avec%20les%20muqueuses%2C%20la%20peau%E2%80%A6.md) | Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH) |  | 2006-01-01 | 2009-05-25 ([RO 2009 2391](https://fedlex.data.admin.ch/eli/oc/2009/289)) |
 | [817.023.61](817.023.61%20Ordonnance%20du%20DFI%20sur%20les%20g%C3%A9n%C3%A9rateurs%20d%27a%C3%A9rosols.md) | Ordonnance du DFI du 23 novembre 2005 sur les générateurs d'aérosols |  | 2006-01-01 | 2007-01-01 ([RO 2006 5127](https://fedlex.data.admin.ch/eli/oc/2006/780)) |
 | [817.024.1](817.024.1%20Ordonnance%20du%20DFI%20sur%20l%27hygi%C3%A8ne%20%28OHyg%29.md) | Ordonnance du DFI du 23 novembre 2005 sur l'hygiène (OHyg) | OHyg | 2006-01-01 | 2009-05-25 ([RO 2009 2393](https://fedlex.data.admin.ch/eli/oc/2009/290)) |
+| [817.024.2](817.024.2%20Ordonnance%20du%20DFI%20sur%20la%20transformation%20hygi%C3%A9nique%20du%20lait%20dans%20les%20exploitations%20d%27estivage.md) | Ordonnance du DFI du 11 mai 2009 sur la transformation hygiénique du lait dans les exploitations d'estivage |  | 2009-05-25 | 2009-05-25 ([RO 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
 | [817.025.21](817.025.21%20Ordonnance%20du%20DFI%20sur%20l%27ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20sur%20les%20denr%C3%A9es%20alimentaires.md) | Ordonnance du DFI du 23 novembre 2005 sur l'exécution de la législation sur les denrées alimentaires |  | 2006-01-01 | 2008-04-01 ([RO 2008 1181](https://fedlex.data.admin.ch/eli/oc/2008/211)) |
 | [817.026.1](817.026.1%20Ordonnance%20de%20l%27OFSP%20sur%20la%20gomme%20de%20guar%20originaire%20ou%20en%20provenance%20d%27Inde.md) | Ordonnance de l'OFSP du 17 septembre 2008 sur la gomme de guar originaire ou en provenance d'Inde |  | 2008-10-01 | 2008-10-01 ([RO 2008 4477](https://fedlex.data.admin.ch/eli/oc/2008/624)) |
 | [817.044.1](817.044.1%20Ordonnance%20du%20DFI%20sur%20la%20s%C3%A9curit%C3%A9%20des%20jouets%20%28Ordonnance%20sur%20les%20jouets%2C%20OSJo%29.md) | Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo) | OSJo | 2002-05-01 | 2008-11-01 ([RO 2008 4647](https://fedlex.data.admin.ch/eli/oc/2008/649)) |
