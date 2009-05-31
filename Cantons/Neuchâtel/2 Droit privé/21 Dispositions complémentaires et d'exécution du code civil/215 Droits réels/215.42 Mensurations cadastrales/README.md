@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [215.420](215.420%20Loi%20cantonale%20sur%20la%20mensuration%20officielle%20%28LCMO%29.md) | Loi cantonale sur la mensuration officielle | LCMO | 1996-01-01 | 2008-01-01 |
 | [215.421](215.421%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20la%20mensuration%20officielle%20%28RLCMO%29.md) | Règlement d'exécution de la loi cantonale sur la mensuration officielle | RLCMO | 1996-01-01 | 2006-05-24 |
-| [215.421.1](215.421.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20du%20service%20de%20la%20g%C3%A9omatique%20et%20du%20registre%20foncier.md) | Arrêté fixant le tarif des émoluments du service de la géomatique et du registre foncier |  | 2002-01-01 | 2006-05-24 |
+| [215.421.1](215.421.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20du%20service%20de%20la%20g%C3%A9omatique%20et%20du%20registre%20foncier.md) | Arrêté fixant le tarif des émoluments du service de la géomatique et du registre foncier |  | 2002-01-01 | 2009-06-01 |
