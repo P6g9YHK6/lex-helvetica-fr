@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2009-01-01"
+version_date: "2009-06-09"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -251,7 +251,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - y) la validité des initiatives municipales;(5)
 - z) le préavis à donner sur les plans localisés de chemin pédestre. (13)
 
-2 Le Conseil municipal peutégalement adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des communes.(18) 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
+2 Le conseil municipal peutégalement adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des communes.(18) 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
 
 #### Art. 30A(7) Fonctions consultatives <a id="art-30a"></a>
 
@@ -402,7 +402,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 - c) de présenter au conseil municipal le budget annuel 2 semaines au moins avant la délibération;
 - d) de présenter au conseil municipal 2 semaines au moins avant la délibération, le compte de fonctionnement, le compte d’investissement, le compte de variation de la fortune et le compte rendu financier qui doit contenir le bilan et les tableaux demandés par le département chargé de la surveillance des communes (ci-après : le département);(9)
 - e) de présenter au conseil municipal un rapport administratif annuel;
-- f) d’assermenter les agents de sécurité municipaux, les agents municipaux ainsi que les autres personnes qui sont tenues au secret par une disposition légale expresse; (12)
+- f) d’assermenter les agents de la police municipale, les contrôleurs municipaux du stationnement ainsi que les autres personnes qui sont tenues au secret par une disposition légale expresse;(12)
 - g) d’exécuter les délibérations du conseil municipal;
 - h) de préaviser sur tous les objets qui ne sont pas expressément de la compétence du conseil municipal;
 - i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
@@ -653,7 +653,7 @@ Les recours contre les décisions administratives des autorités communales sont
 
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours au Tribunal administratif, ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause. 2 Le Tribunal administratif peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
 
-### Art. 86A(15) Personnel communal <a id="art-86a"></a>
+### Art. 86A(15)(a) Personnel communal <a id="art-86a"></a>
 
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(29) 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
@@ -719,3 +719,7 @@ n.t. : 8/2, 18, 29/2; a. : 27
 | 29. n. : (d. : 86A/2 >> 86A/1) 86A/2; | 18.09.2008 | 01.01.2009 |
 
 a. : 86A/1, 86A/3, 86A/4
+
+| 30. n.t. : 30A/2 | 03.04.2009 | 09.06.2009 |
+|---|---|---|
+| a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008) | — | — |
