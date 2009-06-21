@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.440.1](0.440.1%20Convention%20culturelle%20europ%C3%A9enne%20%281954%29.md) | Convention culturelle européenne du 19 décembre 1954 |  | 1962-07-13 | 2003-08-27 ([RO 2003 3429](https://fedlex.data.admin.ch/eli/oc/2003/485)) |
+| [0.440.1](0.440.1%20Convention%20culturelle%20europ%C3%A9enne%20%281954%29.md) | Convention culturelle européenne du 19 décembre 1954 |  | 1962-07-13 | 2009-06-22 ([RO 2009 3953](https://fedlex.data.admin.ch/eli/oc/2009/503)) |
 | [0.440.3](0.440.3%20Statuts%20de%20d%C3%A9cembre%201956%20du%20Centre%20international%20d%27%C3%A9tudes%20pour%20la%20conservation%E2%80%A6%20%281956%29.md) | Statuts de décembre 1956 du Centre international d'études pour la conservation et la restauration des biens culturels |  | 1959-03-27 | 2008-07-08 ([RO 2008 4063](https://fedlex.data.admin.ch/eli/oc/2008/562)) |
 | [0.440.4](0.440.4%20Convention%20pour%20la%20sauvegarde%20du%20patrimoine%20architectural%20de%20l%27Europe%20%281985%29.md) | Convention du 3 octobre 1985 pour la sauvegarde du patrimoine architectural de l'Europe |  | 1996-07-01 | 2007-03-20 ([RO 2007 1395](https://fedlex.data.admin.ch/eli/oc/2007/241)) |
 | [0.440.5](0.440.5%20Convention%20europ%C3%A9enne%20pour%20la%20protection%20du%20patrimoine%20arch%C3%A9ologique%20%28r%C3%A9vis%C3%A9e%29.md) | Convention européenne du 16 janvier 1992 pour la protection du patrimoine archéologique (révisée) |  | 1996-09-28 | 2006-01-05 ([RO 2006 789](https://fedlex.data.admin.ch/eli/oc/2006/116)) |
