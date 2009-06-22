@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2009-03-07"
+version_date: "2009-06-23"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -141,11 +141,7 @@ Lorsqu’une autorisation est accordée, le département impose, en règle gén�
 
 ### Art. 15 Buts <a id="art-15"></a>
 
-1 L’Etat encourage l’entretien régulier des immeubles d’habitation et les rénovations, notamment par : – des conseils et renseignements aux propriétaires et locataires concernés; – des subventions à fonds perdus (al. 2 à 4); – des dérogations exceptionnelles à d’autres dispositions légales et réglementaires (al. 5); – un bonus à la rénovation (art. 16 à 24).
-
-## Moyens
-
-2 Lors de travaux de rénovation, le propriétaire peut demander à bénéficier des subventions prévues pour les immeubles des catégories 1 à 4 (HLM, HBM, HCM et HM), de l’article 16 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, si les loyers après travaux correspondent aux besoins prépondérants de la population. 3 Dans ce cas et en dérogation à l’article 31 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, le propriétaire ne peut être requis de résilier le bail des locataires en place en cas de dépassement des normes de revenus. 4 Les locataires d’immeubles soumis à la loi ne bénéficiant pas de l’aide cantonale au logement peuvent demander à recevoir l’allocation de logement prévue à l’article 30A, aux conditions fixées par l’article 39B de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977. 5 Le département peut déroger à d’autres dispositions légales ou réglementaires si ces dispositions sont de nature à renchérir notablement le coût des travaux de rénovation. 6 En cas de pénurie dans une catégorie d’appartements, le département peut ordonner l’affectation en logements des locaux à usage commercial, administratif, artisanal ou industriel, vides depuis plus de 24 mois, qui ont été précédemment affectés au moins une fois au logement, pour autant qu’il n’en résulte pas des frais disproportionnés pour le bailleur.(2)
+1 L’Etat encourage l’entretien régulier des immeubles d’habitation et les rénovations, notamment par : – des conseils et renseignements aux propriétaires et locataires concernés; – des subventions à fonds perdus (al. 2 à 4); – des dérogations exceptionnelles à d’autres dispositions légales et réglementaires (al. 5); – un bonus à la rénovation (art. 16 à 24). Moyens 2 Lors de travaux de rénovation, le propriétaire peut demander à bénéficier des subventions prévues pour les immeubles des catégories 1 à 4 (HLM, HBM, HCM et HM), de l’article 16 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, si les loyers après travaux correspondent aux besoins prépondérants de la population. 3 Dans ce cas et en dérogation à l’article 31 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, le propriétaire ne peut être requis de résilier le bail des locataires en place en cas de dépassement des normes de revenus. 4 Les locataires d’immeubles soumis à la loi ne bénéficiant pas de l’aide cantonale au logement peuvent demander à recevoir l’allocation de logement prévue à l’article 30A, aux conditions fixées par l’article 39B de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977. 5 Le département peut déroger à d’autres dispositions légales ou réglementaires si ces dispositions sont de nature à renchérir notablement le coût des travaux de rénovation. 6 En cas de pénurie dans une catégorie d’appartements, le département peut ordonner l’affectation en logements des locaux à usage commercial, administratif, artisanal ou industriel, vides depuis plus de 24 mois, qui ont été précédemment affectés au moins une fois au logement, pour autant qu’il n’en résulte pas des frais disproportionnés pour le bailleur.(2)
 
 ## Section 2 Bonus conjoncturel à la rénovation
 
@@ -161,11 +157,7 @@ Les dispositions de la présente section ont pour buts :
 
 ### Art. 17 Crédit d’investissement <a id="art-17"></a>
 
-1 Un crédit de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et de permettre la mise en oeuvre de ce bonus conjoncturel. Budgets d’investissement 2 Ce crédit est réparti en deux tranches annuelles de 10 000 000 F inscrites au budget d’investissement des années 1996 et 1997 sous la rubrique 52.01.00.568.01. Financement 3 Le financement de ce crédit est assuré par le recours à l’emprunt dans les limites du cadre directeur du plan financier quadriennal adopté le 2 septembre 1992 par le Conseil d’Etat fixant à environ 250 millions de francs le maximum des investissements annuels, dont les charges en intérêts et en amortissements sont à couvrir par l’impôt. Amortissement 4 L’investissement est amorti chaque année d’un montant calculé sur sa valeur résiduelle et est porté au compte de fonctionnement. Crédit complémentaire d’investissement 5 Un crédit complémentaire de 10 000 000 F au sens de l’alinéa 1 est ouvert au Conseil d’Etat. Ce crédit ne figure pas au budget d’investissement 1997. Il sera comptabilisé au compte d’investissement en 1997 sous la rubrique 52.01.00.568.01.(1) 6 Tous les deux ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution. (8)
-
-## Crédit d’investissement
-
-7 Un second crédit supplémentaire de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et permettre la mise en œuvre de ce bonus conjoncturel. Ce crédit est réparti en tranches annuelles inscrites au budget d’investissement dès 2004 sous la rubrique 52.01.00.568.01.(8) Loi sur la gestion administrative et financière de l’Etat 8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 7 octobre 1993. (1)
+1 Un crédit de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et de permettre la mise en oeuvre de ce bonus conjoncturel. Budgets d’investissement 2 Ce crédit est réparti en deux tranches annuelles de 10 000 000 F inscrites au budget d’investissement des années 1996 et 1997 sous la rubrique 52.01.00.568.01. Financement 3 Le financement de ce crédit est assuré par le recours à l’emprunt dans les limites du cadre directeur du plan financier quadriennal adopté le 2 septembre 1992 par le Conseil d’Etat fixant à environ 250 millions de francs le maximum des investissements annuels, dont les charges en intérêts et en amortissements sont à couvrir par l’impôt. Amortissement 4 L’investissement est amorti chaque année d’un montant calculé sur sa valeur résiduelle et est porté au compte de fonctionnement. Crédit complémentaire d’investissement 5 Un crédit complémentaire de 10 000 000 F au sens de l’alinéa 1 est ouvert au Conseil d’Etat. Ce crédit ne figure pas au budget d’investissement 1997. Il sera comptabilisé au compte d’investissement en 1997 sous la rubrique 52.01.00.568.01.(1) Evaluation 6 Tous les deux ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution. (8) Crédit d’investissement 7 Un second crédit supplémentaire de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et permettre la mise en œuvre de ce bonus conjoncturel. Ce crédit est réparti en tranches annuelles inscrites au budget d’investissement dès 2004 sous la rubrique 52.01.00.568.01.(8) Loi sur la gestion administrative et financière de l’Etat 8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 7 octobre 1993. (1)
 
 ### Art. 18 Utilisation <a id="art-18"></a>
 
@@ -196,7 +188,7 @@ Le département peut exonérer le requérant à une rénovation de toutes taxes,
 
 ### Art. 24 Décision <a id="art-24"></a>
 
-1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention. Voie de recours 2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. La décision du Conseil d’Etat est définitive. (3)
+1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention. Voie de recours 2 Cette décision est susceptible d'un recours au Conseil d'Etat dans les 10 jours dès sa notification. (11)
 
 ## Chapitre VII Mesures visant à lutter contre la pénurie d’appartements locatifs
 
@@ -313,15 +305,15 @@ Si les logements reconstruits ou rénovés bénéficient de prestations au sens 
 
 ## Chapitre X Voies de recours
 
-### Art. 45 Recours à la commission cantonale de recours en matière de constructions (3) <a id="art-45"></a>
+### Art. 45(11) Recours à la commission cantonale de recours en matière administrative <a id="art-45"></a>
 
-1 Les décisions prises et autorisations délivrées par le département en application de la présente loi doivent être publiées dans la Feuille d’avis officielle et sont susceptibles d’un recours, dans les 30 jours, auprès de la commission cantonale de recours en matière de constructions. La publication mentionne l’application de la présente loi.(3) 2 Toutefois, les sanctions relatives à des travaux entrepris sans autorisation ainsi que les décisions prises par le département ou le Conseil d’Etat en vertu des articles 26 à 38 de la présente loi sont susceptibles d’un recours dans le délai de 30 jours auprès du Tribunal administratif. Dans le cas d’application des articles 26 à 38 de la présente loi, le recours n’a pas d’effet suspensif, sauf s’il est restitué à la requête du recourant.(3) Composition de la commission de recours 3 Pour les causes relevant de l’application de la présente loi, la commission de recours siège dans la composition suivante :
+1 Les décisions prises et autorisations délivrées par le département en application de la présente loi doivent être publiées dans la Feuille d’avis officielle et sont susceptibles d’un recours, dans les 30 jours, auprès de la commission cantonale de recours en matière administrative. La publication mentionne l’application de la présente loi. 2 Les décisions prises par le département ou le Conseil d'Etat en vertu des articles 26 à 38 de la présente loi sont susceptibles d'un recours dans le délai de 30 jours auprès du Tribunal administratif. Dans le cas d'application des articles 26 à 38 de la présente loi, le recours n'a pas d'effet suspensif, sauf s'il est restitué à la requête du recourant. Composition de la commission de recours 3 Pour les causes relevant de l’application de la présente loi, la commission cantonale de recours en matière administrative siège dans la composition suivante :
 
-- a) le président;
-- b) un architecte représentant les milieux professionnels de sa branche;
-- c) un représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
-- d) un représentant des milieux immobiliers;
-- e) un représentant des organisations de défense des locataires. 4 A cet effet, le Conseil d’Etat désigne 4 membres titulaires supplémentaires et 4 suppléants choisis sur proposition des organisations représentatives intéressées. 5 Les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, concernant la durée du mandat et les causes de récusation des membres de la commission de recours sont applicables aux membres désignés en conformité des alinéas 3 et 4. Qualité pour recourir 6 Ont la qualité pour recourir auprès de la commission de recours et du Tribunal administratif contre les décisions prises en vertu de la présente loi, les personnes visées à l’article 60 de la loi de procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de locataires et de propriétaires d’importance cantonale, qui existent depuis trois ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
+- a) 1 juge au Tribunal de première instance, qui la préside;
+- b) 1 architecte représentant les milieux professionnels de sa branche;
+- c) 1 représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
+- d) 1 représentant des milieux immobiliers;
+- e) 1 représentant des organisations de défense des locataires. 4 A cet effet, le Conseil d'Etat désigne 4 membres titulaires supplémentaires et 4 suppléants choisis sur proposition des organisations représentatives intéressées. Qualité pour recourir 5 Ont la qualité pour recourir auprès de la commission cantonale de recours en matière administrative et du Tribunal administratif contre les décisions prises en vertu de la présente loi les personnes visées à l’article 60 de la loi sur la procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de locataires et de propriétaires d’importance cantonale, qui existent depuis 3 ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
 
 ### Art. 46(3) Recours au Tribunal administratif <a id="art-46"></a>
 
@@ -370,3 +362,4 @@ a. : 24/3, 47
 | 8. n.t. : 17/6-7 | 01.10.2003 | 29.11.2003 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (4) | 28.02.2006 | 28.02.2006 |
 | 10. n. : (d. : 8/3 >> 8/4) 8/3, 11/4 | 22.02.2008 | 07.03.2009 |
+| 11. n.t. : 24/2, 45 | 18.09.2008 | 23.06.2009 |
