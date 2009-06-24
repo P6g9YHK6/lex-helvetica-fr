@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [B 5 05.18](B%205%2005.18%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20personnel%20exer%C3%A7ant%20des%20fonctions%20manuelles%E2%80%A6%20%28RStFM%29.md) | Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des constructions et des technologies de l'information et du territoire | RStFM | 1998-11-12 | 2006-02-28 |
 | [B 5 10.04](B%205%2010.04%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20corps%20enseignant%20primaire%2C%20secondaire%20et%20tertiaire%20ne%E2%80%A6%20%28RStCE%29.md) | Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles | RStCE | 2005-05-26 | 2009-05-07 |
 | [B 5 10.16](B%205%2010.16%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20HES%20%28RStCE-HES%29.md) | Règlement fixant le statut du corps enseignant HES | RStCE-HES | 2005-07-01 | 2009-05-07 |
+| [B 5 10.17](B%205%2010.17%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20HES%20de%20l%27unit%C3%A9%20d%C3%A9centralis%C3%A9e%E2%80%A6%20%28RStCE-HES-MNE%29.md) | Règlement fixant le statut du corps enseignant HES de l'unité décentralisée de Neuchâtel de la Haute école de musique - Conservatoire supérieur de musique de Genève | RStCE-HES-MNE | 2009-06-25 | 2009-06-25 |
 | [B 5 15](B%205%2015%20Loi%20concernant%20le%20traitement%20et%20les%20diverses%20prestations%20allou%C3%A9s%20aux%20membres%20du%20personnel%E2%80%A6%20%28LTrait%29.md) | Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers | LTrait | 2005-01-01 | 2009-01-01 |
 | [B 5 15.01](B%205%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20le%20traitement%20et%20les%20diverses%20prestations%20allou%C3%A9s%E2%80%A6%20%28RTrait%29.md) | Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers | RTrait | 2004-10-07 | 2009-01-01 |
 | [B 5 15.04](B%205%2015.04%20R%C3%A8glement%20instituant%20une%20commission%20de%20r%C3%A9examen%20en%20mati%C3%A8re%20d%27%C3%A9valuation%20des%20fonctions%20%28RComEF%29.md) | Règlement instituant une commission de réexamen en matière d'évaluation des fonctions | RComEF | 2005-05-12 | 2005-05-12 |
