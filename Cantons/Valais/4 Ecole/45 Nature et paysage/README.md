@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -53,6 +53,7 @@
 | [451.346](451.346%20D%C3%A9cision%20concernant%20la%20protection%20des%20bas-marais%20d%27importance%20nationale%20Champoussin%20et%20Bochasse%E2%80%A6.md) | Décision concernant la protection des bas-marais d'importance nationale "Champoussin" et "Bochasse" et du bas-marais d'importance cantonale "Les Champeys", communes de Val-d'Illiez et Troistorrents |  | 2005-12-02 | 2005-12-02 |
 | [451.347](451.347%20D%C3%A9cision%20concernant%20la%20protection%20du%20bas-marais%20Les%20Esserts%20%C3%A0%20Verbier%2C%20commune%20de%20Bagnes.md) | Décision concernant la protection du bas-marais "Les Esserts" à Verbier, commune de Bagnes |  | 2006-03-24 | 2006-03-24 |
 | [451.348](451.348%20D%C3%A9cision%20concernant%20la%20protection%20des%20zones%20alluviales%20d%27importance%20nationale%20Lotrey%2C%20Pramousse%20%E2%80%A6.md) | Décision concernant la protection des zones alluviales d'importance nationale "Lotrey", "Pramousse - Satarma", "La Borgne en amont d'Arolla", "Salay" et "Ferpècle", commune d'Evolène |  | 2007-08-03 | 2007-08-03 |
+| [451.349](451.349%20D%C3%A9cision%20concernant%20la%20protection%20des%20bas-marais%20d%27importance%20cantonale%20Culet%2C%20Madz%C3%A9%2C%20commune%E2%80%A6.md) | Décision concernant la protection des bas-marais d'importance cantonale Culet, Madzé, commune de Troistorrents; Délifrête, Sur Crête, Lac Vert, commune de Val-d'Illiez; Planachaux, Le Pisa-Ripaille, commune de Champéry |  | 2009-06-26 | 2009-06-26 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
 | [455.1](455.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LALPA%29.md) | Loi d'application de la loi fédérale sur la protection des animaux | LALPA | 2004-01-01 | 2004-01-01 |
