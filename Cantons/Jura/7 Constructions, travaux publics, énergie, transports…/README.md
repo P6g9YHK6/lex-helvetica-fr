@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
+![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [70](70%20Am%C3%A9nagement%20du%20territoire%20et%20constructions/) | Aménagement du territoire et constructions | <details><summary>12 actes, voir le contenu</summary>📂 <a href="70%20Am%C3%A9nagement%20du%20territoire%20et%20constructions/701%20Constructions/">701</a> Constructions (8)<br>📂 <a href="70%20Am%C3%A9nagement%20du%20territoire%20et%20constructions/702%20Am%C3%A9nagement%20du%20territoire/">702</a> Aménagement du territoire (4)</details> |
+| [70](70%20Am%C3%A9nagement%20du%20territoire%20et%20constructions/) | Aménagement du territoire et constructions | <details><summary>13 actes, voir le contenu</summary>📂 <a href="70%20Am%C3%A9nagement%20du%20territoire%20et%20constructions/701%20Constructions/">701</a> Constructions (8)<br>📂 <a href="70%20Am%C3%A9nagement%20du%20territoire%20et%20constructions/702%20Am%C3%A9nagement%20du%20territoire/">702</a> Aménagement du territoire (5)</details> |
 | [71](71%20Expropriation/) | Expropriation | <details><summary>2 actes, voir le contenu</summary>📄 <a href="71%20Expropriation/711%20Loi%20sur%20l%E2%80%99expropriation.md">711</a> Loi sur l’expropriation<br>📄 <a href="71%20Expropriation/712.1%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99expropriation.md">712.1</a> Ordonnance portant exécution de la loi fédérale du 20 juin 1930 sur l’expropriation</details> |
 | [72](72%20Travaux%20publics/) | Travaux publics | <details><summary>10 actes, voir le contenu</summary>📂 <a href="72%20Travaux%20publics/721%20Dispositions%20g%C3%A9n%C3%A9rales/">721</a> Dispositions générales (2)<br>📂 <a href="72%20Travaux%20publics/722%20Routes%20et%20autres%20voies%20de%20transport%20et%20communications/">722</a> Routes et autres voies de transport et communications (8)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>4 actes, voir le contenu</summary>📂 <a href="73%20Energie/730%20Dispositions%20g%C3%A9n%C3%A9rales/">730</a> Dispositions générales (2)<br>📂 <a href="73%20Energie/731%20Energie%20%C3%A9lectrique/">731</a> Energie électrique (1)<br>📂 <a href="73%20Energie/732%20Energie%20nucl%C3%A9aire/">732</a> Energie nucléaire (1)</details> |
