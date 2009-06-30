@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [916.420.2](916.420.2%20R%C3%A8glement%20concernant%20les%20%C3%A9quipes%20d%27intervention%20en%20cas%20d%27%C3%A9pizooties%20hautement%20contagieuses.md) | Règlement concernant les équipes d'intervention en cas d'épizooties hautement contagieuses |  | 1996-12-18 | 2006-05-24 |
-| [916.421](916.421%20R%C3%A8glement%20concernant%20la%20police%20sanitaire%20des%20animaux.md) | Règlement concernant la police sanitaire des animaux |  | 1999-07-01 | 2006-05-24 |
+| [916.421](916.421%20R%C3%A8glement%20concernant%20la%20police%20sanitaire%20des%20animaux.md) | Règlement concernant la police sanitaire des animaux |  | 1999-07-01 | 2009-07-01 |
 | [916.421.31](916.421.31%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20inspecteurs%20du%20b%C3%A9tail%20de%20districts.md) | Arrêté fixant le tarif des indemnités versées aux inspecteurs du bétail de districts |  | 1999-07-01 | 2006-05-24 |
 | [916.421.32](916.421.32%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20v%C3%A9t%C3%A9rinaires%20requis%20pour%20la%20lutte%20contre%E2%80%A6.md) | Arrêté fixant le tarif des indemnités versées aux vétérinaires requis pour la lutte contre les épizooties |  | 1999-01-01 | 2009-01-01 |
 | [916.421.320](916.421.320%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20v%C3%A9t%C3%A9rinaires%20officiels.md) | Arrêté fixant le tarif des indemnités versées aux vétérinaires officiels |  | 1999-07-01 | 2009-01-01 |
