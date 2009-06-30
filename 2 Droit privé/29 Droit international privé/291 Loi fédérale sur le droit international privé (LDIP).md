@@ -3,23 +3,19 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080701/fr"
-version_date: "2008-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20090701/fr"
+version_date: "2009-07-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
-<br>
-
 # Loi fédérale <br>sur le droit international privé
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 1er juillet 2008)
+du 18 décembre 1987 (Etat le 1er juillet 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -29,7 +25,6 @@ vu le message du Conseil fédéral du 10 novembre 1982[^preamble-3],[^preamble-4
 
 arrête:
 
-[^preface-1]: ¶ RO 1988 1776
 [^preamble-1]: Cette compétence se fonde sur l’art. 54, al. 1, de la constitution du 18 avril 1999 (RS 101).
 [^preamble-2]: [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122 de la Constitution du 18 avril 1999 (RS 101).
 [^preamble-3]: FF 1983 I 255
@@ -860,15 +855,19 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 ## Chapitre 5 Tutelle et autres mesures protectrices
 
-### Art. 85 <a id="art-85"></a>
+### Art. 85[^art_85-1] <a id="art-85"></a>
 
-<sup>1</sup> En matière de protection des mineurs, la compétence des autorités judiciaires ou administratives suisses, la loi applicable et la reconnaissance des décisions ou mesures étrangères sont régies par la convention de La Haye du 5 octobre 1961 concernant la compétence des autorités et la loi applicable en matière de protection des mineurs[^art_85-1].
+<sup>1</sup> En matière de protection des enfants, la compétence des autorités judiciaires ou administratives suisses, la loi applicable ainsi que la reconnaissance et l’exécution des décisions ou mesures étrangères sont régies par la Convention de La Haye du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants[^art_85-2].
 
-<sup>2</sup> La convention s’applique par analogie aux personnes qui sont majeures ou qui sont mineures au sens du seul droit suisse ou aux personnes qui n’ont pas leur résidence habituelle dans un Etat contractant.
+<sup>2</sup> En matière de protection des adultes, la compétence des autorités judiciaires ou administratives suisses, la loi applicable ainsi que la reconnaissance et l’exécution des décisions ou mesures étrangères sont régies par la Convention de La Haye du 13 janvier 2000 sur la protection internationale des adultes[^art_85-3].
 
 <sup>3</sup> Les autorités judiciaires ou administratives suisses sont en outre compétentes lorsque la protection d’une personne ou de ses biens l’exige.
 
-[^art_85-1]: RS 0.211.231.01
+<sup>4</sup> Les mesures ordonnées dans un Etat qui n’est pas partie aux conventions mentionnées aux al. 1 et 2 sont reconnues si elles ont été ordonnées ou reconnues dans l’Etat où l’enfant ou l’adulte concerné a sa résidence habituelle.
+
+[^art_85-1]: Nouvelle teneur selon l'art. 15 de la LF du 21 déc. 2007 sur l'enlèvement international d'enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1er juillet 2009 (RS 211.222.32).
+[^art_85-2]: RS 0.211.231.011
+[^art_85-3]: RS 0.211.232.1
 
 ## Chapitre 6 Successions
 
