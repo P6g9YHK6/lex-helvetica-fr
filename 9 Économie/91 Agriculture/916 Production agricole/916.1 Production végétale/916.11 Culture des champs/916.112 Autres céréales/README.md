@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.112.231](916.112.231%20Ordonnance%20du%20DFE%20sur%20le%20r%C3%A9gime%20douanier%20pr%C3%A9f%C3%A9rentiel%20accord%C3%A9%20aux%20aliments%20pour%20animaux%E2%80%A6.md) | Ordonnance du DFE sur le régime douanier préférentiel accordé aux aliments pour animaux et aux oléagineux |  | 1999-01-01 | 2008-01-01 ([RO 2007 6261](https://fedlex.data.admin.ch/eli/oc/2007/830)) |
+| [916.112.231](916.112.231%20Ordonnance%20du%20DFE%20sur%20les%20r%C3%A9gimes%20douaniers%20pr%C3%A9f%C3%A9rentiels%2C%20les%20valeurs%20de%20rendement%20et%20les%20recettes%E2%80%A6.md) | Ordonnance du DFE sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard |  | 1999-01-01 | 2009-07-01 ([RO 2008 3827](https://fedlex.data.admin.ch/eli/oc/2008/516)) |
