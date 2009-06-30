@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.350.2](916.350.2%20Ordonnance%20concernant%20les%20suppl%C3%A9ments%20et%20l%27enregistrement%20des%20donn%C3%A9es%20dans%20le%20domaine%20du%20lait%E2%80%A6.md) | Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL) | OSL | 2009-01-01 | 2009-05-01 ([RO 2008 3839](https://fedlex.data.admin.ch/eli/oc/2008/521)) |
+| [916.350.2](916.350.2%20Ordonnance%20concernant%20les%20suppl%C3%A9ments%20et%20l%27enregistrement%20des%20donn%C3%A9es%20dans%20le%20domaine%20du%20lait%E2%80%A6.md) | Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL) | OSL | 2009-01-01 | 2009-07-01 ([RO 2009 2603](https://fedlex.data.admin.ch/eli/oc/2009/346)) |
 | [916.351.0](916.351.0%20Ordonnance%20sur%20la%20qualit%C3%A9%20du%20lait%20%28OQL%29.md) | Ordonnance du 23 novembre 2005 sur la qualité du lait (OQL) | OQL | 2007-01-01 | 2009-01-01 ([RO 2008 5587](https://fedlex.data.admin.ch/eli/oc/2008/774)) |
 | [916.351.021.1](916.351.021.1%20Ordonnance%20du%20DFE%20r%C3%A9glant%20l%E2%80%99hygi%C3%A8ne%20dans%20la%20production%20laiti%C3%A8re%20%28OHyPL%29.md) | Ordonnance du DFE réglant l’hygiène dans la production laitière (OHyPL) | OHyPL | 2006-01-01 | 2008-03-01 ([RO 2008 567](https://fedlex.data.admin.ch/eli/oc/2008/126)) |
