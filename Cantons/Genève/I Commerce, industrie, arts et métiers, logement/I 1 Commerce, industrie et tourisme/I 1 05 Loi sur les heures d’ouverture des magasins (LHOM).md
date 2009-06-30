@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "I 1 05"
-title: "Loi sur les heures de fermeture des magasins"
-short: "LHFM"
+title: "Loi sur les heures d’ouverture des magasins"
+short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2007-01-27"
+version_date: "2009-07-01"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
 ---
 
-# Loi sur les heures de fermeture des magasins (LHFM)
+# Loi sur les heures d’ouverture des magasins(15) (LHOM)
 
 Tableau historique
 
@@ -51,7 +51,7 @@ La prise de commandes au détail par toute personne, assujettie ou non à la loi
 Ne sont pas assujettis :
 
 - a) les kiosques et entreprises de services aux voyageurs qui sont au bénéfice des dispositions dérogatoires découlant de l’article 26 de l’ordonnance 2 relative à la loi sur le travail, du 10 mai 2000;(12)
-- b) les magasins de tabacs et journaux, à la condition qu’ils n’occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu’au-delà des heures de fermeture normales des magasins;(7)
+- b) les magasins, à condition qu'ils n'occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu'au-delà des heures de fermeture normales des magasins; ne sont pas considérés comme du personnel au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer au département;(15)
 - c) les établissements régis par la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. En dehors des heures d’ouverture prescrites aux magasins d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration rapide »;(7)
 - d) les bureaux de change, agences de voyages, galeries d’art, ateliers de garages et stations-service;
 - e) les éventaires et échoppes de forains, marchands de marrons, camelots;(7)
@@ -189,7 +189,7 @@ L’exploitant du magasin est tenu de fournir au département tous les renseigne
 
 ### Art. 30 Contrôle <a id="art-30"></a>
 
-Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de son règlement, au département ou aux agents désignés par lui à cet effet.
+1 Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de son règlement, au département ou aux agents désignés par lui à cet effet. 2 Les travailleurs exerçant une fonction dirigeante élevée au sens de l'article 3, lettre d, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, visés par l'article 4, lettre b, de la présente loi, sont tenus de s'annoncer au département.(15)
 
 ### Art. 31 Collaboration <a id="art-31"></a>
 
@@ -207,7 +207,7 @@ Demeurent réservées les dispositions de la loi fédérale sur le travail dans 
 
 ### Art. 34(14) Dispositions pénales <a id="art-34"></a>
 
-1 Les détenteurs de magasins, exploitants, gérants, employés responsables, clients et toutes autres personnes qui contreviennent aux dispositions de la présente loi ou de son règlement sont passibles d’une amende de 20 000 F au plus. 2 La tentative et la complicité sont punissables. 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 4 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+1 Les détenteurs de magasins, exploitants, gérants, employés responsables, clients, ou toutes autres personnes qui contreviennent aux dispositions de la présente loi ou de son règlement sont passibles d'une amende de 100 000 F au plus.(15) 2 La tentative et la complicité sont punissables. 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 4 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
 
 ### Art. 34A(14) Infractions commises dans la gestion d'une entreprise <a id="art-34a"></a>
 
@@ -233,7 +233,7 @@ Dès l’entrée en vigueur de la présente loi, les magasins au bénéfice d’
 
 15.11.1968 01.02.1969
 
-### Lsur les heures de fermeture des magasins
+### Lsur les heures d’ouverture des magasins
 
 Modifications :
 
@@ -268,3 +268,4 @@ n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18; a. : 13
 | 13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 14.11.2006 | 14.11.2006 |
 |---|---|---|
 | 14. n. : 34A; n.t. : 34 | 17.11.2006 | 27.01.2007 |
+| 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1 | 13.03.2009 | 01.07.2009 |
