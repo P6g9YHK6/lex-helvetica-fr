@@ -4,13 +4,13 @@ nr: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 short: "LVEBA"
 link: "https://www.lexfind.ch/fe/de/tol/31564"
-version_date: "2007-01-27"
+version_date: "2009-07-01"
 type: "Loi"
 in_force_since: "2005-02-01"
 source_format: "pdf"
 ---
 
-# Loi sur la vente à l'emporter des boissons alcooliques (LVEBA)
+# Loi sur la vente à l’emporter des boissons alcooliques (LVEBA)
 
 Tableau historique
 
@@ -80,11 +80,11 @@ L'autorisation d'exploiter est délivrée à condition que les locaux :
 
 ## Art. 10 Obligations <a id="art-10"></a>
 
-1 Les titulaires d'une autorisation prévue par la présente loi sont tenus d'informer sans délai le département de tous les faits qui peuvent affecter les conditions de l'autorisation. 2 Ils sont tenus de respecter scrupuleusement les dispositions de la présente loi et celles de la législation fédérale relative à la vente de boissons alcooliques à l'emporter. 3 Ils doivent exploiter leur commerce de manière à ne pas engendrer d'inconvénients graves ni de troubles de l'ordre public tant à l'intérieur du commerce que dans ses environs immédiats. 4 Si l'ordre est sérieusement troublé ou menacé de l'être, que ce soit à l'intérieur du commerce ou dans ses environs immédiats, l'exploitant doit faire appel à la police.
+1 Les titulaires d'une autorisation prévue par la présente loi sont tenus d'informer sans délai le département de tous les faits qui peuvent affecter les conditions de l'autorisation. 2 Ils sont tenus de respecter scrupuleusement les dispositions de la présente loi et celles de la législation fédérale relative à la vente de boissons alcooliques à l'emporter. 3 Ils doivent exploiter leur commerce de manière à ne pas engendrer d'inconvénients graves ni de troubles de l’ordre public tant à l’intérieur du commerce que dans ses environs immédiats. 4 Si l'ordre est sérieusement troublé ou menacé de l'être, que ce soit à l'intérieur du commerce ou dans ses environs immédiats, l’exploitant doit faire appel à la police.
 
 ## Art. 11 Horaire d'exploitation maximale <a id="art-11"></a>
 
-1 La vente de boissons alcooliques à l'emporter est interdite de 21 h à 7 h, indépendamment des dispositions de la loi sur les heures de fermeture des magasins, du 15 novembre 1968. 2 Font exception les établissements autorisés au sens de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
+1 La vente de boissons alcooliques à l'emporter est interdite de 21 h à 7 h, indépendamment des dispositions de la loi sur les heures d’ouverture des magasins, du 15 novembre 1968.(3) 2 Font exception les établissements autorisés au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987.
 
 ## Art. 12 Conditions de vente <a id="art-12"></a>
 
@@ -100,7 +100,7 @@ L'autorisation d'exploiter est délivrée à condition que les locaux :
 
 ## Art. 15(2) Disposition pénale <a id="art-15"></a>
 
-Les contrevenants à la présente loi sont passibles de l'amende.
+Les contrevenants à la présente loi sont passibles de l’amende.
 
 ## Art. 16 Emoluments <a id="art-16"></a>
 
@@ -129,3 +129,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (5) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
 | 2. n.t. : 15 | 17.11.2006 | 27.01.2007 |
+| 3. n.t. : 11/1 | 13.03.2009 | 01.07.2009 |

@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’aide sociale et la lutte contre la précarité"
 short: "LASLP"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2009-03-01"
+version_date: "2009-07-01"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 22 mars 2007
 
 (Entrée en vigueur : 19 juin 2007)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 12 et 115 de la constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la compétence en matière d'assistance des personnes dans le besoin (loi fédérale en matière d’assistance), du 24 juin 1977; vu la loi fédérale sur l'assistance des Suisses de l'étranger, du 21 mars 1973; vu les articles 168 à 170B de la constitution de la République et canton de Genève, du 24 mai 1847; vu l'article 3, alinéa 2, lettre b, de la loi sur les centres d'action sociale et de santé, du 21 septembre 2001, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 12 et 115 de la constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la compétence en matière d'assistance des personnes dans le besoin (loi fédérale en matière d’assistance), du 24 juin 1977; vu la loi fédérale sur l'assistance des Suisses de l'étranger, du 21 mars 1973; vu les articles 168 à 170B de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -35,11 +35,11 @@ Les prestations de l'aide sociale individuelle sont les suivantes :
 
 ### Art. 3 Organes d'exécution <a id="art-3"></a>
 
-1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de la solidarité et de l'emploi (ci-après : département). 2 Le service des prestations complémentaires (1) gère et verse, pour le compte de l'Hospice général, les prestations d'aide sociale pour les personnes en âge AVS ou au bénéfice d’une rente AI qui séjournent durablement dans un établissement médico-social ou dans un établissement accueillant des personnes handicapées. Les modalités de la gestion et les conditions spécifiques de l’aide financière font l’objet d’un règlement du Conseil d’Etat. 3 Le département peut désigner d’autres organes d’exécution.
+1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de la solidarité et de l'emploi (ci-après : département). 2 Le service des prestations complémentaires (2) gère et verse, pour le compte de l'Hospice général, les prestations d'aide sociale pour les personnes en âge AVS ou au bénéfice d’une rente AI qui séjournent durablement dans un établissement médico-social ou dans un établissement accueillant des personnes handicapées. Les modalités de la gestion et les conditions spécifiques de l’aide financière font l’objet d’un règlement du Conseil d’Etat. 3 Le département peut désigner d’autres organes d’exécution.
 
 ### Art. 4 Collaboration interinstitutionnelle <a id="art-4"></a>
 
-1 L'Hospice général collabore avec d’autres organismes publics et privés pour atteindre les buts de la présente loi. 2 A cet effet, il établit des conventions de collaboration avec les différents services publics concernés, lesquelles règlent notamment la clarification des compétences et la coordination entre services, dans le cadre des dispositions légales et réglementaires. 3 L'Hospice général peut établir un contrat de prestations avec des organismes privés, dans le cadre des dispositions légales et réglementaires.
+1 L'Hospice général collabore avec d’autres organismes publics et privés pour atteindre les buts de la présente loi. 2 A cet effet, il établit des conventions de collaboration avec les différents services publics concernés, lesquelles règlent notamment la clarification des compétences et la coordination entre services, dans le cadre des dispositions légales et réglementaires. 3 L'Hospice général peut établir un contrat de prestations avec des organismes privés, dans le cadre des dispositions légales et réglementaires. 4 Les communes mettent à disposition les locaux nécessaires à l'Hospice général pour les activités d'aide sociale, moyennant l'octroi de subventions tenant compte de leur capacité financière.(1)
 
 ## Titre II Prestations
 
@@ -80,7 +80,7 @@ L'accompagnement social implique la collaboration active du bénéficiaire. Ce d
 - a) de la dette alimentaire instituée par l’article 328 du code civil suisse, conformément à son article 329;
 - b) de l'obligation d'entretien des père et mère prévue par les articles 276 et 277 du code civil suisse, conformément à son article 289.
 
-2 Lorsque les ressources du débiteur sont supérieures aux normes arrêtées par le Conseil d’Etat, l'Hospice général fixe, en accord avec lui, le montant de sa contribution selon l'article 328 du code civil suisse, respectivement selon les articles 276 et 277 du code civil suisse.(2) 3 En cas de désaccord ou lorsque le débiteur refuse de s'acquitter de sa contribution, l'Hospice général est habilité à saisir les tribunaux. (2) 4 Le département des finances est autorisé à communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions sociales, selon la législation genevoise sur l’imposition des personnes physiques.(2)
+2 Lorsque les ressources du débiteur sont supérieures aux normes arrêtées par le Conseil d’Etat, l'Hospice général fixe, en accord avec lui, le montant de sa contribution selon l'article 328 du code civil suisse, respectivement selon les articles 276 et 277 du code civil suisse.(3) 3 En cas de désaccord ou lorsque le débiteur refuse de s'acquitter de sa contribution, l'Hospice général est habilité à saisir les tribunaux. (3) 4 Le département des finances est autorisé à communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions sociales, selon la législation genevoise sur l’imposition des personnes physiques.(3)
 
 #### Section 2 Bénéficiaires
 
@@ -166,19 +166,20 @@ Le bénéficiaire de prestations d'aide financière est tenu de participer activ
 - c) la prime d'assurance-maladie obligatoire des soins, mais au maximum le montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, sous réserve des exceptions temporaires prévues par règlement du Conseil d'Etat pour les nouvelles personnes présentant une demande d'aide sociale et dont la prime d'assurance-maladie obligatoire dépasse la prime moyenne cantonale;
 - d) les prestations circonstancielles destinées à prendre en charge d'autres frais, définies par règlement du Conseil d'Etat.
 
-3 Le Conseil d’Etat peut indexer les prestations d’aide financière selon l'évolution des barèmes intercantonaux.
+3 Le Conseil d'Etat définit par règlement les suppléments d'intégration pris en compte, en dérogation à l'article 25, alinéa 1, lettre a, dans le calcul du droit aux prestations d'aide financière. Il en fixe les montants et les conditions d'octroi.(4) 4 Le Conseil d’Etat peut indexer les prestations d’aide financière selon l'évolution des barèmes intercantonaux. (4)
 
-##### Art. 22 Revenus pris en compte <a id="art-22"></a>
+##### Art. 22(4) Revenus pris en compte <a id="art-22"></a>
 
-1 Sont pris en compte les revenus et les déductions sur le revenu prévus aux articles 4 et 5 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, sous réserve des éléments suivants, qui ne font pas partie du revenu pris en compte :
+1 Sont pris en compte les revenus et les déductions sur le revenu prévu aux articles 4 et 5 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, sousréserve des exceptions figurant aux alinéas 2 et 3 ci-dessous. 2 Ne font pas partie du revenu pris en compte :
 
 - a) les allocations de naissance;
 - b) les prestations pour impotence versées par l'assurance-vieillesse et survivants, l'assurance-invalidité, l'assurance-accidents, l'assurance militaire;
 - c) les prestations ponctuelles provenant de personnes, d'institutions publiques ou d'institutions privées ayant manifestement le caractère d'aide occasionnelle;
 - d) les versements pour tort moral dans les limites fixées par règlement du Conseil d'Etat;
-- e) le 50% du produit de l'exercice d'une activité lucrative du mineur, membre du groupe familial.
+- e) le 50% du produit de l'exercice d'une activité lucrative du mineur, membre du groupe familial;
+- f) une franchise sur le revenu provenant d'une activité lucrative, variant en fonction du taux d'activité lucrative, définie par règlement du Conseil d'Etat, à titre de prestation à caractère incitatif.
 
-2 Sont assimilées aux ressources de l'intéressé celles des membres du groupe familial.
+3 Ne sont pas prises en compte à titre de déductions sur le revenu, la pension alimentaire versée au conjoint divorcé, séparé judiciairement ou de fait, ou au partenaire enregistré dont le partenariat est dissous ou qui vit séparé, ainsi que les contributions d'entretien versées à l'un des parents pour les enfants sur lesquels il a l'autorité parentale. 4 Sont assimilées aux ressources de l'intéressé celles des membres du groupe familial.
 
 ##### Art. 23 Fortune prise en compte <a id="art-23"></a>
 
@@ -188,12 +189,12 @@ Le bénéficiaire de prestations d'aide financière est tenu de participer activ
 
 Le revenu déterminant le droit aux prestations d'aide financière est égal au revenu calculé en application de l'article 22 de la présente loi, augmenté d'un quinzième de la fortune calculée en application de l'article 23 de la présente loi.
 
-##### Art. 25 Prestations à caractère incitatif et autres prestations circonstancielles <a id="art-25"></a>
+##### Art. 25 Suppléments d'intégration et autres prestations circonstancielles (4) <a id="art-25"></a>
 
 1 Peuvent être accordées aux personnes qui, en application des articles 21 à 24 de la présente loi, ont droit à des prestations d'aide financière, les prestations suivantes :
 
-- a) des prestations à caractère incitatif, soit : 1° les suppléments d'intégration; 2° une franchise sur le revenu provenant d'une activité lucrative, qui varie en fonction du taux d'activité;
-- b) les autres prestations circonstancielles.
+- a) les suppléments d'intégration à titre de prestations à caractère incitatif;
+- b) les autres prestations circonstancielles.(4)
 
 2 Le Conseil d'Etat définit par règlement ces prestations et fixe leurs conditions d'octroi.
 
@@ -391,6 +392,10 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Modifications :
 
-| 1. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 11.11.2008 | 11.11.2008 |
+| 1. n. : 4/4; a. : 5°cons. | 26.06.2008 | 01.02.2010 |
 |---|---|---|
-| 2. n. : 10/4; n.t. : 10/2, 10/3 | 14.11.2008 | 01.03.2009 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 11.11.2008 | 11.11.2008 |
+| 3. n. : 10/4; n.t. : 10/2, 10/3 | 14.11.2008 | 01.03.2009 |
+| 4. n. : (d. : 21/3 >> 21/4) 21/3; | 14.11.2008 | 01.07.2009 |
+
+n.t. : 22, 25 (note), 25/1
