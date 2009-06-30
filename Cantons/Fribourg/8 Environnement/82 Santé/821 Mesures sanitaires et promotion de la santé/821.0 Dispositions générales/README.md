@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.0.1](821.0.1%20Loi%20sur%20la%20sant%C3%A9%20%28LSan%29.md) | Loi sur la santé | LSan | 2001-01-01 | 2008-01-01 ([FR 2006_116](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1751/pdf_file)) |
+| [821.0.1](821.0.1%20Loi%20sur%20la%20sant%C3%A9%20%28LSan%29.md) | Loi sur la santé | LSan | 2001-01-01 | 2009-07-01 ([FR 2008_071](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/897/pdf_file)) |
 | [821.0.11](821.0.11%20R%C3%A8glement%20concernant%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%20%28RPSP%29.md) | Règlement concernant la promotion de la santé et la prévention | RPSP | 2004-06-01 | 2008-01-01 ([FR 2007_117](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1101/pdf_file)) |
 | [821.0.12](821.0.12%20Ordonnance%20concernant%20les%20fournisseurs%20de%20soins%20%28OFS%29.md) | Ordonnance concernant les fournisseurs de soins | OFS | 2004-01-01 | 2009-01-01 |
 | [821.0.121](821.0.121%20R%C3%A8glement%20de%20la%20Soci%C3%A9t%C3%A9%20de%20m%C3%A9decine%20du%20canton%20de%20Fribourg%20concernant%20le%20service%20de%20garde%E2%80%A6.md) | Règlement de la Société de médecine du canton de Fribourg concernant le service de garde des médecins dans le canton de Fribourg |  | 2003-03-01 | 2008-02-01 |
