@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.632.311.181](0.632.311.181%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20les%20%C3%89tats%20de%20la%20SACU%20%282006%29.md) | Accord de libre-échange du 7 août 2006 entre les États de l'AELE et les États de la SACU (avec annexes) |  | 2008-05-01 | 2008-05-01 ([RO 2008 2309](https://fedlex.data.admin.ch/eli/oc/2008/336)) |
 | [0.632.311.181.1](0.632.311.181.1%20Accord%20agricole%20avec%20les%20%C3%89tats%20de%20la%20SACU%20%282006%29.md) | Accord agricole du 7 août 2006 entre la Suisse et les États de la SACU (avec annexes) |  | 2008-05-01 | 2008-05-01 ([RO 2008 2333](https://fedlex.data.admin.ch/eli/oc/2008/338)) |
 | [0.632.312.32](0.632.312.32%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20le%20Canada%20%28avec%20points%20d%27entente%20et%20annexes%29.md) | Accord de libre-échange du 26 janvier 2008 entre les États de l'AELE et le Canada (avec points d'entente et annexes) |  | 2009-07-01 | 2009-07-01 ([RO 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
+| [0.632.312.321](0.632.312.321%20Accord%20sur%20l%27agriculture%20avec%20le%20Canada%20%282008%29.md) | Accord sur l'agriculture du 26 janvier 2008 entre la Confédération suisse et le Canada (avec annexes) |  | 2009-07-01 | 2009-07-01 ([RO 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.451](0.632.312.451%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20R%C3%A9publique%20du%20Chili%20%282003%29.md) | Accord de libre-échange du 26 juin 2003 entre les États de l'AELE et la République du Chili (avec annexes) |  | 2004-12-01 | 2004-12-01 ([RO 2005 789](https://fedlex.data.admin.ch/eli/oc/2005/99)) |
 | [0.632.312.451.1](0.632.312.451.1%20Accord%20compl%C3%A9mentaire%20sur%20le%20commerce%20des%20produits%20agricoles%20avec%20la%20R%C3%A9publique%20du%20Chili%20%282003%29.md) | Accord complémentaire du 26 juin 2003 sur le commerce des produits agricoles entre la Confédération suisse et la République du Chili (avec annexes) |  | 2004-12-01 | 2004-12-01 ([RO 2005 787](https://fedlex.data.admin.ch/eli/oc/2005/98)) |
 | [0.632.312.811](0.632.312.811%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20R%C3%A9publique%20de%20Cor%C3%A9e%20entente%29%20%282005%29.md) | Accord de libre-échange du 15 décembre 2005 entre les États de l'AELE et la République de Corée (avec annexes et prot. d'entente) |  | 2006-09-01 | 2006-09-01 ([RO 2006 3731](https://fedlex.data.admin.ch/eli/oc/2006/571)) |
