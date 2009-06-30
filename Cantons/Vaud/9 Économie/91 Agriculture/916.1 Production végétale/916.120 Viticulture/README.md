@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -15,4 +15,3 @@
 | [916.125.6](916.125.6%20R%C3%A8glement%20sur%20les%20analyses%20oenologiques%20%28RAOe%29.md) | Règlement sur les analyses oenologiques | RAOe | 2003-12-01 | 2003-12-01 |
 | [916.125.7](916.125.7%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20d%C3%A9g%C3%A9n%C3%A9rescence%20infectieuse%20de%20la%20vigne%20%28ADIV%29.md) | Arrêté relatif à la dégénérescence infectieuse de la vigne | ADIV | 1950-06-12 | 1950-06-12 |
 | [916.125.8](916.125.8%20Arr%C3%AAt%C3%A9%20sur%20les%20p%C3%A9pini%C3%A9ristes-viticulteurs%20autoris%C3%A9s%20%28APV%29.md) | Arrêté sur les pépiniéristes-viticulteurs autorisés | APV | 2005-04-01 | 2005-04-01 |
-| [916.125.9.1](916.125.9.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20Commission%20d%27experts%20en%20mati%C3%A8re%20de%20cadastre%20viticole%20%28ACECV%29.md) | Arrêté concernant la Commission d'experts en matière de cadastre viticole | ACECV | 1999-01-27 | 1999-01-27 |
