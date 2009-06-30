@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 4 04](J%204%2004%20Loi%20sur%20l%27aide%20sociale%20individuelle%20%28LASI%29.md) | Loi sur l'aide sociale individuelle | LASI | 2007-06-19 | 2009-03-01 |
-| [J 4 04.01](J%204%2004.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20sociale%20individuelle%20%28RASI%29.md) | Règlement d'exécution de la loi sur l'aide sociale individuelle | RASI | 2007-08-01 | 2008-01-01 |
+| [J 4 04](J%204%2004%20Loi%20sur%20l%27aide%20sociale%20individuelle%20%28LASI%29.md) | Loi sur l'aide sociale individuelle | LASI | 2007-06-19 | 2009-07-01 |
+| [J 4 04.01](J%204%2004.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20sociale%20individuelle%20%28RASI%29.md) | Règlement d'exécution de la loi sur l'aide sociale individuelle | RASI | 2007-08-01 | 2009-07-01 |
 | [J 4 06](J%204%2006%20Loi%20sur%20le%20revenu%20d%C3%A9terminant%20le%20droit%20aux%20prestations%20sociales%20cantonales%20%28LRD%29.md) | Loi sur le revenu déterminant le droit aux prestations sociales cantonales | LRD | 2007-01-01 | 2007-01-01 |
 | [J 4 06.01](J%204%2006.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20revenu%20d%C3%A9terminant%20le%20droit%20aux%20prestations%20sociales%E2%80%A6%20%28RRD%29.md) | Règlement d'exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales | RRD | 2007-01-01 | 2009-01-01 |
 | [J 4 07](J%204%2007%20Loi%20sur%20l%27Hospice%20g%C3%A9n%C3%A9ral%20%28LHG%29.md) | Loi sur l'Hospice général | LHG | 2006-05-16 | 2006-05-16 |
