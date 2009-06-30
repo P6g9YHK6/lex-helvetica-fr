@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [923.15](923.15%20Ordonnance%20fixant%20les%20conditions%20de%20mise%20aux%20ench%C3%A8res%20et%20d%E2%80%99affermage%20des%20lots%20de%20p%C3%AAche%20pour%E2%80%A6%20%28OAff%29.md) | Ordonnance fixant les conditions de mise aux enchères et d’affermage des lots de pêche pour la période 2004–2009 | OAff | 2004-01-01 | 2007-01-01 |
 | [923.17](923.17%20Ordonnance%20d%C3%A9terminant%20les%20cours%20d%E2%80%99eau%20affect%C3%A9s%20%C3%A0%20l%E2%80%99%C3%A9levage%20pour%20la%20p%C3%A9riode%202004%E2%80%932009%20%28OElevage%29.md) | Ordonnance déterminant les cours d’eau affectés à l’élevage pour la période 2004–2009 | OElevage | 2004-01-01 | 2004-01-01 |
 | [923.171](923.171%20Ordonnance%20concernant%20les%20cours%20d%E2%80%99eau%20mis%20%C3%A0%20la%20disposition%20de%20la%20F%C3%A9d%C3%A9ration%20fribourgeoise%E2%80%A6.md) | Ordonnance concernant les cours d’eau mis à la disposition de la Fédération fribourgeoise des sociétés de pêche pour l’élevage durant les années 2004 à 2009 |  | 2004-01-01 | 2004-01-01 |
+| [923.21](923.21%20Surveillance%20de%20la%20p%C3%AAche.md) | Surveillance de la pêche |  | 2009-07-01 | 2009-07-01 |
 | [923.4](923.4%20Concordat%20sur%20l%E2%80%99exercice%20de%20la%20p%C3%AAche.md) | Concordat sur l’exercice de la pêche |  | 1969-01-01 | 1998-01-01 |
 | [923.5](923.5%20Concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Neuch%C3%A2tel.md) | Concordat sur la pêche dans le lac de Neuchâtel |  | 2004-01-01 | 2004-01-01 ([FR 2003_128](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2941/pdf_file)) |
 | [923.51](923.51%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20du%20concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20de%20Neuch%C3%A2tel.md) | Règlement d’exécution du concordat sur la pêche dans le lac de Neuchâtel |  | 2004-07-01 | 2009-01-01 |
