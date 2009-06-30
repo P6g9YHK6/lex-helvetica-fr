@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -35,5 +35,6 @@
 | [0.211.230.02](0.211.230.02%20Convention%20sur%20les%20aspects%20civils%20de%20l%27enl%C3%A8vement%20international%20d%27enfants%20%28CLaH%2080%29.md) | Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste) |  | 1984-01-01 | 2008-02-28 ([RO 2008 1643](https://fedlex.data.admin.ch/eli/oc/2008/236)) |
 | [0.211.230.489](0.211.230.489%20Accord%20avec%20la%20R%C3%A9publique%20libanaise%20concernant%20la%20coop%C3%A9ration%20en%20certaines%20mati%C3%A8res%20familiales%20%282005%29.md) | Accord du 31 octobre 2005 entre la Confédération suisse et la République libanaise concernant la coopération en certaines matières familiales |  | 2006-03-01 | 2006-03-01 ([RO 2006 623](https://fedlex.data.admin.ch/eli/oc/2006/89)) |
 | [0.211.231.01](0.211.231.01%20Convention%20concernant%20la%20comp%C3%A9tence%20des%20autorit%C3%A9s%20et%20la%20loi%20applicable%20en%20mati%C3%A8re%20de%20protection%E2%80%A6%20%281961%29.md) | Convention du 5 octobre 1961 concernant la compétence des autorités et la loi applicable en matière de protection des mineurs |  | 1969-02-04 | 2005-09-20 ([RO 2005 4759](https://fedlex.data.admin.ch/eli/oc/2005/629)) |
+| [0.211.231.011](0.211.231.011%20Convention%20concernant%20la%20comp%C3%A9tence%2C%20la%20loi%20applicable%2C%20la%20reconnaissance%2C%20l%27ex%C3%A9cution%E2%80%A6%20%281996%29.md) | Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l'exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants (Convention HCCH Protection des enfants de 1996, CLaH 96) | CLaH 96 | 2009-07-01 | 2009-07-01 ([RO 2009 3077](https://fedlex.data.admin.ch/eli/oc/2009/379)) |
 | [0.211.231.022](0.211.231.022%20D%C3%A9claration%20avec%20l%27Allemagne%20concernant%20la%20correspondance%20en%20mati%C3%A8re%20de%20tutelle%20%281914%29.md) | Déclaration du 26 juin 1914 entre la Suisse et l'Allemagne concernant la correspondance en matière de tutelle |  | 1914-10-01 | 1914-10-01 ([RO 30 275](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
 | [0.211.312.1](0.211.312.1%20Convention%20sur%20les%20conflits%20de%20loi%20en%20mati%C3%A8re%20de%20forme%20des%20dispositions%20testamentaires%20%281961%29.md) | Convention du 5 octobre 1961 sur les conflits de loi en matière de forme des dispositions testamentaires |  | 1971-10-17 | 2009-05-12 ([RO 2009 3149](https://fedlex.data.admin.ch/eli/oc/2009/391)) |
