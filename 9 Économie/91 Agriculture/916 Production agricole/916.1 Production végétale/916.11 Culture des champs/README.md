@@ -8,7 +8,7 @@
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [916.112](916.112%20Autres%20c%C3%A9r%C3%A9ales/) | Autres céréales. Fourrages et pailles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="916.112%20Autres%20c%C3%A9r%C3%A9ales/916.112.231%20Ordonnance%20du%20DFE%20sur%20le%20r%C3%A9gime%20douanier%20pr%C3%A9f%C3%A9rentiel%20accord%C3%A9%20aux%20aliments%20pour%20animaux%E2%80%A6.md">916.112.231</a> Ordonnance du DFE sur le régime douanier préférentiel accordé aux aliments pour animaux et aux oléagineux</details> |
+| [916.112](916.112%20Autres%20c%C3%A9r%C3%A9ales/) | Autres céréales. Fourrages et pailles | <details><summary>1 actes, voir le contenu</summary>📄 <a href="916.112%20Autres%20c%C3%A9r%C3%A9ales/916.112.231%20Ordonnance%20du%20DFE%20sur%20les%20r%C3%A9gimes%20douaniers%20pr%C3%A9f%C3%A9rentiels%2C%20les%20valeurs%20de%20rendement%20et%20les%20recettes%E2%80%A6.md">916.112.231</a> Ordonnance du DFE sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard</details> |
 | [916.116](916.116%20Tabac/) | Tabac | <details><summary>1 actes, voir le contenu</summary>📄 <a href="916.116%20Tabac/916.116.4%20Ordonnance%20fixant%20les%20prix%20de%20production%20et%20les%20prix%20aux%20fabricants%20pour%20le%20tabac%20indig%C3%A8ne.md">916.116.4</a> Ordonnance du 18 décembre 1996 fixant les prix de production et les prix aux fabricants pour le tabac indigène</details> |
 
 ## Actes
