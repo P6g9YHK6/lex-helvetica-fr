@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [922.14](922.14%20Ordonnance%20concernant%20la%20chasse%20du%20sanglier%20%28RExCha%29.md) | Ordonnance concernant la chasse du sanglier | RExCha | 2000-08-01 | 2009-07-01 ([FR 2009_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/419/pdf_file)) |
 | [922.14](922.14%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20de%20la%20chasse%20%28RExCha%29%20%282004%29.md) | Règlement sur l’exercice de la chasse | RExCha | 2004-07-01 | 2007-08-01 |
 | [922.142](922.142%20Ordonnance%20sur%20les%20droits%20sp%C3%A9ciaux%20des%20conducteurs%20de%20chiens%20de%20rouge.md) | Ordonnance sur les droits spéciaux des conducteurs de chiens de rouge |  | 2004-07-01 | 2004-07-01 |
+| [922.15](922.15%20Ordonnance%20concernant%20les%20tirs%20de%20r%C3%A9gulation%20dans%20les%20zones%20prot%C3%A9g%C3%A9es%20%28OTir%29.md) | Ordonnance concernant les tirs de régulation dans les zones protégées | OTir | 2009-07-01 | 2009-07-01 ([FR 2009_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/421/pdf_file)) |
 | [922.15](922.15%20Ordonnance%20sur%20l%27exercice%20de%20la%20chasse%20de%202012%20%C3%A0%202015%20%282006%29.md) | Ordonnance sur l'exercice de la chasse de 2012 à 2015 |  | 2006-01-01 | 2009-01-01 |
 | [922.17](922.17%20Ordonnance%20concernant%20les%20zones%20prot%C3%A9g%C3%A9es%20pour%20les%20animaux%20sauvages.md) | Ordonnance concernant les zones protégées pour les animaux sauvages |  | 2004-07-01 | 2006-07-01 |
 | [922.171](922.171%20Ordonnance%20concernant%20la%20r%C3%A9gulation%20du%20cheptel%20des%20bouquetins%20en%202011.md) | Ordonnance concernant la régulation du cheptel des bouquetins en 2011 |  | 2005-07-01 | 2008-07-01 |
