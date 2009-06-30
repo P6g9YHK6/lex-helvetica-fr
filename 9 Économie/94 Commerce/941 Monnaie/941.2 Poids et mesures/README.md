@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [941.212](941.212%20Ordonnance%20du%20DFJP%20sur%20les%20ensembles%20de%20mesurage%20de%20liquides%20autres%20que%20l%E2%80%99eau.md) | Ordonnance du DFJP sur les ensembles de mesurage de liquides autres que l’eau |  | 2006-10-30 | 2006-10-30 ([RO 2006 1533](https://fedlex.data.admin.ch/eli/oc/2006/247)) |
 | [941.213](941.213%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20pesage%20%C3%A0%20fonctionnement%20non%20automatique%20%28OIPNA%29.md) | Ordonnance du DFJP du 16 avril 2004 sur les instruments de pesage à fonctionnement non automatique (OIPNA) |  | 2004-05-01 | 2006-10-30 ([RO 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
 | [941.214](941.214%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20pesage%20%C3%A0%20fonctionnement%20automatique%20%28OIPA%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de pesage à fonctionnement automatique (OIPA) |  | 2006-10-30 | 2006-10-30 ([RO 2006 1545](https://fedlex.data.admin.ch/eli/oc/2006/248)) |
+| [941.215](941.215%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20radon.md) | Ordonnance du DFJP du 29 novembre 2008 sur les instruments de mesure de radon |  | 2009-07-01 | 2009-07-01 ([RO 2009 179](https://fedlex.data.admin.ch/eli/oc/2009/28)) |
 | [941.221.2](941.221.2%20Ordonnance%20du%20DFJP%20sur%20les%20poids.md) | Ordonnance du DFJP du 15 août 1986 sur les poids |  | 1987-01-01 | 2006-10-30 ([RO 2006 4193](https://fedlex.data.admin.ch/eli/oc/2006/626)) |
 | [941.231](941.231%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20l%27%C3%A9nergie%20thermique.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de l'énergie thermique |  | 2006-10-30 | 2006-10-30 ([RO 2006 1569](https://fedlex.data.admin.ch/eli/oc/2006/249)) |
 | [941.241](941.241%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20quantit%C3%A9s%20de%20gaz.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de quantités de gaz |  | 2006-10-30 | 2006-10-30 ([RO 2006 1591](https://fedlex.data.admin.ch/eli/oc/2006/250)) |
