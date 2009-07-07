@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -22,9 +22,6 @@
 | [413.254.1](413.254.1%20Ordonnance%20concernant%20le%20statut%20des%20ma%C3%AEtres%20de%20l%27Ecole%20des%20m%C3%A9tiers%20de%20la%20sant%C3%A9%20et%20du%20social%E2%80%A6.md) | Ordonnance concernant le statut des maîtres de l'Ecole des métiers de la santé et du social de la République et Canton du Jura |  | 2009-01-01 | 2009-01-01 |
 | [413.254.2](413.254.2%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20le%20statut%20du%20ma%C3%AEtre%20de%20pratique%20en%20%C3%A9cole%20de%20m%C3%A9tiers%20et%20d%E2%80%99arts%20appliqu%C3%A9s.md) | Arrêté définissant le statut du maître de pratique en école de métiers et d’arts appliqués |  | 1992-08-01 | 1992-08-01 |
 | [413.255](413.255%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance sur la maturité professionnelle |  | 2000-03-01 | 2006-08-01 |
-| [413.255.101](413.255.101%20R%C3%A8glement%20provisoire%20de%20la%20maturit%C3%A9%20professionnelle%20technique.md) | Règlement provisoire de la maturité professionnelle technique |  | 1994-12-19 | 1994-12-19 |
-| [413.255.102](413.255.102%20R%C3%A8glement%20provisoire%20de%20la%20maturit%C3%A9%20professionnelle%20commerciale%20%28variante%20int%C3%A9gr%C3%A9e%29.md) | Règlement provisoire de la maturité professionnelle commerciale (variante intégrée) |  | 1996-02-12 | 1996-02-12 |
-| [413.255.103](413.255.103%20R%C3%A8glement%20provisoire%20de%20la%20maturit%C3%A9%20professionnelle%20commerciale%20%28variante%20CFC%2B1%29.md) | Règlement provisoire de la maturité professionnelle commerciale (variante CFC+1) |  | 1996-02-12 | 1996-02-12 |
 | [413.261](413.261%20Ordonnance%20sur%20l%E2%80%99organisation%20des%20examens%2C%20les%20commissions%20d%E2%80%99examen%20et%20les%20experts%20aux%20examens.md) | Ordonnance sur l’organisation des examens, les commissions d’examen et les experts aux examens |  | 2005-01-01 | 2005-01-01 |
 | [413.271](413.271%20Ordonnance%20sur%20la%20formation%20%C3%A9l%C3%A9mentaire.md) | Ordonnance sur la formation élémentaire |  | 1994-01-01 | 1994-01-01 |
 | [413.322](413.322%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20de%20I%E2%80%99Ecole%20technique%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Arrêté portant création de I’Ecole technique de la République et Canton du Jura |  | 1994-08-01 | 1994-08-01 |
