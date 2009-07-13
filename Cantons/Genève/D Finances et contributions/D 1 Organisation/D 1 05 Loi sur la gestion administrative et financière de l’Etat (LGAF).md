@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2008-07-29"
+version_date: "2009-07-14"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -192,7 +192,11 @@ Les allocations à des tiers décalées dans le temps ne bénéficient pas d’i
 
 Lorsque l’objectif visé par l’octroi d’une allocation à des tiers est modifié, l’Etat peut demander la rétrocession de tout ou partie de l'allocation versée.
 
-#### Section 4 L’établissement du budget
+#### Section 4 L’établissement et la présentation du budget (19)
+
+##### Art. 42A(19) Forme du budget <a id="art-42a"></a>
+
+1 Le budget est établi par prestation et par programme. 2 Il est présenté et voté au Grand Conseil par programme. Un programme contient au minimum la liste des prestations et des indicateurs de performance permettant de mesurer l’efficacité et l’efficience de l’action publique.
 
 ##### Art. 43 Justification <a id="art-43"></a>
 
@@ -226,10 +230,10 @@ Un crédit extraordinaire est une autorisation exceptionnelle pour une dépense 
 
 ##### Art. 49 Crédit supplémentaire <a id="art-49"></a>
 
-1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget administratif. 2 La commission des finances du Grand Conseil se prononce sur tout dépassement prévu, avant que des dépenses supplémentaires ne puissent être engagées. 3 Ces dépassements font l’objet d’un projet de loi qui est soumis au Grand Conseil en fin d’exercice. 4 Le solde des crédits non dépensés ne peut pas être reporté par le Conseil d’Etat sur d’autres postes du budget. 5 Aucun dépassement de recette n’autorise un dépassement de dépense, sauf dans les cas où les recettes font l’objet d’une affectation légale. 6 Les dispositions des alinéas 1 à 5 ne sont pas applicables :
+1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget par programme. (19) 2 La commission des finances du Grand Conseil se prononce sur tout dépassement prévu, avant que des dépenses supplémentaires ne puissent être engagées. 3 Ces dépassements font l’objet d’un projet de loi qui est soumis au Grand Conseil en fin d’exercice. 4 Le solde des crédits non dépensés ne peut pas être reporté par le Conseil d’Etat sur d’autres postes du budget. 5 Aucun dépassement de recette n’autorise un dépassement de dépense, sauf dans les cas où les recettes font l’objet d’une affectation légale. 6 Les dispositions des alinéas 1 à 5 ne sont pas applicables :
 
 - a) aux lois votées pour les investissements;
-- b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d'un centre de responsabilité;
+- b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d’un programme; (19)
 - c) aux amortissements;
 - d) aux dépréciations d'actifs;
 - e) aux dotations à provisions;
@@ -411,11 +415,11 @@ Le département des finances(1) est compétent pour :
 - d) l’organisation de la comptabilité de l’Etat, les opérations de comptabilité et de trésorerie générale.
 - e) l’instauration d’un contrôle interne transversal des flux financiers et de la gestion des ressources humaines. Il lui incombe d’édicter des normes et des procédures de contrôle interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l’Etat, conformément à l’article 2, alinéa 2, de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995.(12)
 
-### Titre VI(4) Dispositions transitoires et finales
+### Titre VI(4) Dispositions finales et transitoires
 
 #### Art. 72(13) Dispositions transitoires <a id="art-72"></a>
 
-1 L’Etat de Genève et les entités mentionnées à l’article 1, alinéa 2, doivent respecter, au plus tard pour l’exercice comptable 2008, les normes IPSAS ou IFRS. 2 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, appliquent les normes IAS/IFRS ou d’autres normes, restent soumises aux dites normes, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 3 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, n’appliquent pas encore les normes IAS/IFRS, sont soumises aux dispositions constitutionnelles légales et réglementaires en vigueur, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 4 A des fins de comparaison, le budget ainsi que les comptes de l'année précédente doivent également être établis selon les normes IPSAS ou IFRS.
+1 L’Etat de Genève et les entités mentionnées à l’article 1, alinéa 2, doivent respecter, au plus tard pour l’exercice comptable 2008, les normes IPSAS ou IFRS. 2 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, appliquent les normes IAS/IFRS ou d’autres normes, restent soumises aux dites normes, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 3 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, n’appliquent pas encore les normes IAS/IFRS, sont soumises aux dispositions constitutionnelles légales et réglementaires en vigueur, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 4 A des fins de comparaison, le budget ainsi que les comptes de l'année précédente doivent également être établis selon les normes IPSAS ou IFRS. 5 Le budget est présenté et voté au Grand Conseil par programme au plus tard pour l’exercice comptable 2011. (19)
 
 #### Art. 73 Abrogation <a id="art-73"></a>
 
@@ -469,3 +473,6 @@ n.t. : 27/1, 49/6, 51, 60, 62/1, 63/1, 67A (note); a. : 25/3, 57, 62/4, 64/2, 64
 | 17. n.t. : 7 | 29.04.2008 | 01.07.2008 |
 |---|---|---|
 | 18. n.t. : titre III, chap. I du titre III, 24/1, 24/2, 60 | 23.05.2008 | 29.07.2008 |
+| 19. n. : 42A, 72/5; | 15.05.2009 | 14.07.2009 |
+
+n.t. : section 4 du chap. II du titre III, 49/1, 49/6b

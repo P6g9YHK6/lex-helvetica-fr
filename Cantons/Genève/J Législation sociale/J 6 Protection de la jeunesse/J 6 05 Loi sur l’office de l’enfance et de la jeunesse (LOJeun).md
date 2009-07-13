@@ -4,7 +4,7 @@ nr: "J 6 05"
 title: "Loi sur l’office de l’enfance et de la jeunesse"
 short: "LOJeun"
 link: "https://www.lexfind.ch/fe/de/tol/31222"
-version_date: "2008-11-11"
+version_date: "2009-07-14"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -36,21 +36,18 @@ La direction générale de l’office de la jeunesse (14) est confiée à un dir
 
 ### Art. 2 Composition <a id="art-2"></a>
 
-1 L’office de la jeunesse comprend les services suivants :
+1 L'office de la jeunesse comprend les services suivants :
 
 - a) service de santé de la jeunesse;
 - b) service médico-pédagogique;
-- c) service social de la jeunesse;
-- d) service de protection de la jeunesse;
-- e) service du tuteur général et d’entraide de la jeunesse;
-- f) service des loisirs(14);
-- g) service d’études, de documentation et d’information.(2)
+- c) service des loisirs de la jeunesse;
+- d) service de protection des mineurs.(15)
 
 2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la jeunesse.(12)
 
 ### Art. 3 Appartenance <a id="art-3"></a>
 
-1 L’office dépend du département chargé de l’instruction publique (ci-après : département). 2 Dans son activité découlant de l’application du code civil, le service du tuteur général et d’entraide de la jeunesse dépend, en outre, des autorités de tutelle.
+1 L’office dépend du département chargé de l’instruction publique (ci-après : département). 2 Dans son activité découlant de l'application du code civil, le service de protection des mineurs dépend en outre de l’autorité tutélaire. (15)
 
 ### Art. 4 Conférence des chefs de service <a id="art-4"></a>
 
@@ -58,7 +55,7 @@ La direction générale de l’office de la jeunesse (14) est confiée à un dir
 
 ### Art. 5 Nominations <a id="art-5"></a>
 
-1 Les fonctionnaires de l’office sont nommés par le Conseil d’Etat; pour le tuteur général, un préavis est donné par l’autorité tutélaire. 2 Le médecin directeur et les médecins inspecteurs du service de santé de la jeunesse, le médecin-dentiste directeur et les médecins-dentistes de la clinique dentaire de la jeunesse, les médecins du service médico-pédagogique sont nommés pour une période de quatre ans; l’indemnité qui leur est allouée est fixée par le budget.
+1 Les fonctionnaires de l'office sont nommés par le Conseil d'Etat.(15) 2 Le médecin directeur et les médecins inspecteurs du service de santé de la jeunesse, le médecin-dentiste directeur et les médecins-dentistes de la clinique dentaire de la jeunesse, les médecins du service médico-pédagogique sont nommés pour une période de quatre ans; l’indemnité qui leur est allouée est fixée par le budget.
 
 ### Art. 6 Qualification professionnelle <a id="art-6"></a>
 
@@ -84,17 +81,15 @@ La direction générale de l’office de la jeunesse (14) est confiée à un dir
 
 1 Le service social de la jeunesse assure, d’office ou sur demande des autres services, les appuis matériels qui peuvent être nécessaires aux mineurs. 2 Il intervient auprès des parents, des autorités et des institutions d’assistance publiques et privées. Il fournit les compléments indispensables; il administre un fonds social et un vestiaire. 3 Il accueille et centralise, s’il y a lieu, les inscriptions pour les actions sociales publiques ou privées telles que colonies de vacances ou séjours à la montagne. 4 Il tient un fichier général des interventions de l’office. 5 Il peut être chargé d’autres tâches particulières.
 
-### Art. 12 Service de protection de la jeunesse <a id="art-12"></a>
+### Art. 12(15) Service de protection des mineurs <a id="art-12"></a>
 
-1 Le service de protection de la jeunesse assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s’il y a lieu, intervient pour assurer leur sauvegarde. Il assume la surveillance des mineurs placés hors du domicile de leurs parents. 2 (13) 3 Le directeur du service ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s’oppose à son enlèvement. Il peut ordonner le retrait de la garde et la suspension d’un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection de la jeunesse reste compétent pour toute autre mesure à prendre en ce domaine jusqu’à la décision du Tribunal tutélaire.(10) 4 Le directeur du service ou l’un de ses adjoints exerce les compétences qui lui sont confiées par la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973. (5) 5 Le Tribunal de la jeunesse peut lui confier des patronages. (5)
+1 Le service de protection des mineurs assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s'il y a lieu, intervient pour assurer leur sauvegarde. Il assume la surveillance des mineurs placés hors du domicile de leurs parents. 2 L'autorité tutélaire peut charger le service de protection des mineurs des mesures qu'elle ordonne en application des articles 307 et suivants du code civil. 3 Les personnes désignées par l'autorité tutélaire au sein du service de protection des mineurs pour exécuter les mandats n'ont pas le droit d'invoquer les motifs de dispense prévus par l'article 383, chiffres 1, 3 et 4, du code civil. 4 Leur responsabilité, sous réserve des règles administratives, est régie par le code civil. 5 Le directeur du service de protection des mineurs ou l'un de ses adjoints exerce les compétences qui lui sont confiées par la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973. 6 Le tribunal de la jeunesse peut nommer une personne du service de protection des mineurs pour l’assister dans l’application de ses décisions. 7 Le directeur du service de protection des mineurs ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s'oppose à son enlèvement. Il peut ordonner le retrait de la garde et la suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection des mineurs reste compétent pour toute autre mesure à prendre en ce domaine jusqu'à la décision du Tribunal tutélaire.
 
-### Art. 13 Service du tuteur général et d’entraide de la jeunesse <a id="art-13"></a>
-
-1 Le tuteur général et ses collaborateurs spécialisés exercent, dans les limites de leur mandat, un rôle d’ordre essentiellement éducatif et social. Ils s’inspirent dans leur action des méthodes individualisées du travail social et cherchent en particulier à réintégrer les mineurs qui leur sont confiés dans le cadre familial et social qui leur est le plus favorable. 2 Par leur collaboration avec des organisations officielles et privées, ils stimulent le développement de l’équipement éducatif et social pour mineurs inadaptés. 3 Le tuteur général et ses adjoints facilitent à l’autorité tutélaire l’application des décisions légales concernant la nomination des tuteurs et curateurs. Ils peuvent être désignés dans tous les cas de tutelle, de garde ou de curatelle prévus par le code civil lorsque les dispositions des articles 380 et 381 de ce code ne peuvent être appliquées. Ils peuvent être également nommés par le Tribunal de la jeunesse pour assister ce dernier dans l’application de ses décisions.(5) 4 Le tuteur général et ses adjoints n’ont pas le droit d’invoquer les motifs de dispense prévus par l’article 383, chiffres 1, 3 et 4, du code civil. 5 Leur responsabilité, sous réserve des règles administratives, est régie par le code civil. 6 Le Tribunal tutélaire(7) peut, avec l’accord du tuteur général, confier nominativement des mandats tutélaires aux tuteurs généraux adjoints. 7 En cas de péril pour un enfant sur lequel le Tuteur général exerce un mandat, ce dernier ou son suppléant ordonne le déplacement immédiat du mineur ou s’oppose à son enlèvement. Il peut ordonner le retrait de la garde et la suspension d’un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des mesures prises. Le Tuteur général reste compétent pour toute mesure à prendre en ce domaine jusqu’à la décision du Tribunal tutélaire.(10)
+### Art. 13(15) <a id="art-13"></a>
 
 ### Art. 13A(8) Service des loisirs(14) <a id="art-13a"></a>
 
-1 Le service des loisirs(14) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs. 2 En outre, il est chargé :
+1 Le service des loisirs (14) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs. 2 En outre, il est chargé :
 
 - a) de l’organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d’enseignement concernés;
 - b) de l’aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des mineurs;
@@ -151,3 +146,4 @@ Modifications :
 | 12. n.t. : 2/2, 8/2 | 15.06.2007 | 01.01.2008 |
 | 13. a. : 12/2 | 24.01.2008 | 01.07.2008 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (1A, 2/1f, 13A (note), 13A/1) | 11.11.2008 | 11.11.2008 |
+| 15. n.t. : 2/1, 3/2, 5/1, 12; a. : 13 | 15.05.2009 | 14.07.2009 |
