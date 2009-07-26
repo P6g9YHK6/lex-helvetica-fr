@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
 
 ## Domaines
 
@@ -28,6 +28,7 @@
 | [0.353.916.5](0.353.916.5%20%C3%89change%20de%20notes%20avec%20les%20Bahamas%20concernant%20l%27application%20aux%20Bahamas%20du%20trait%C3%A9%20d%27extradition%E2%80%A6%20%281992%29.md) | Échange de notes des 9/14 septembre 1992 entre la Suisse et les Bahamas concernant l'application aux Bahamas du traité d'extradition du 26 novembre 1880 entre la Suisse et la Grande-Bretagne |  | 1992-09-14 | 1992-09-14 ([RO 1992 1846](https://fedlex.data.admin.ch/eli/oc/1992/1846_1846_1846)) |
 | [0.353.917.2](0.353.917.2%20Convention%20avec%20la%20Belgique%20sur%20l%27extradition%20r%C3%A9ciproque%20des%20malfaiteurs%20%281874%29.md) | Convention du 13 mai 1874 entre la Suisse et la Belgique sur l'extradition réciproque des malfaiteurs |  | 1874-07-20 | 1984-11-01 ([RO 1984 1231](https://fedlex.data.admin.ch/eli/oc/1984/1231_1231_1231)) |
 | [0.353.917.21](0.353.917.21%20%C3%89change%20de%20notes%20concernant%20l%27application%20du%20trait%C3%A9%20belgo-suisse%20d%27extradition%20au%20Congo%20belge%E2%80%A6%20%281938%29.md) | Échange de notes des 13/14 mai 1938 concernant l'application du traité belgo-suisse d'extradition au Congo belge et aux territoires du Ruanda-Urundi |  | 1938-08-13 | 1938-08-13 ([RO 54 378](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
+| [0.353.919.8](0.353.919.8%20Trait%C3%A9%20d%27extradition%20avec%20le%20Br%C3%A9sil%20%281932%29.md) | Traité d'extradition du 23 juillet 1932 entre la Suisse et le Brésil |  | 1934-02-24 | 2009-07-27 ([RO 2009 3645](https://fedlex.data.admin.ch/eli/oc/2009/458)) |
 | [0.353.923.2](0.353.923.2%20Trait%C3%A9%20d%27extradition%20avec%20le%20Canada%20%281993%29.md) | Traité d'extradition du 7 octobre 1993 entre la Suisse et le Canada |  | 1996-03-19 | 1996-03-19 ([RO 1996 317](https://fedlex.data.admin.ch/eli/oc/1996/317_317_317)) |
 | [0.353.928.9](0.353.928.9%20%C3%89change%20de%20notes%20concernant%20l%27application%20avec%20la%20C%C3%B4te%20d%27Ivoire%20du%20Trait%C3%A9%20conclu%20avec%20la%20France%E2%80%A6%20%281988%29.md) | Échange de notes des 24 mai/6 juin 1988 concernant l'application entre la Suisse et la Côte d'Ivoire du Traité du 9 juillet 1869 conclu entre la Suisse et la France sur l'extradition réciproque des malfaiteurs |  | 1960-08-07 | 1960-08-07 ([RO 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
 | [0.353.932.3](0.353.932.3%20Convention%20avec%20le%20Salvador%20sur%20l%27extradition%20r%C3%A9ciproque%20des%20malfaiteurs%20%281883%29.md) | Convention du 30 octobre 1883 entre la Suisse et le Salvador sur l'extradition réciproque des malfaiteurs |  | 1885-07-01 | 1885-07-01 ([RO 7 637](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
