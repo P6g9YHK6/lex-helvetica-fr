@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
+![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [439.4](439.4%20Hautes%20%C3%A9coles%20d%27agronomie/) | Hautes écoles d'agronomie | <details><summary>1 actes, voir le contenu</summary>📄 <a href="439.4%20Hautes%20%C3%A9coles%20d%27agronomie/439.41%20Loi%20concernant%20les%20hautes%20%C3%A9coles%20d%E2%80%99agronomie%20%28LCHEA%29.md">439.41</a> Loi concernant les hautes écoles d’agronomie</details> |
+| [439.6](439.6%20%C3%89cole%20obligatoire/) | École obligatoire | <details><summary>1 actes, voir le contenu</summary>📄 <a href="439.6%20%C3%89cole%20obligatoire/439.60%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20sur%20l%27harmonisation%E2%80%A6.md">439.60</a> Arrêté du Grand Conseil concernant l&#x27;adhésion à l&#x27;Accord intercantonal sur l&#x27;harmonisation de la scolarité obligatoire</details> |
 | [439.7](439.7%20Commissions%20culturelles/) | Commissions culturelles | <details><summary>4 actes, voir le contenu</summary>📄 <a href="439.7%20Commissions%20culturelles/439.71%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27accord%20entre%20les%20cantons%20de%20Berne%2C%20du%20Jura%E2%80%A6%20%28Accord%20CiLi%20BEJUNE%29.md">439.71</a> Arrêté du Conseil-exécutif concernant l&#x27;accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature<br>📄 <a href="439.7%20Commissions%20culturelles/439.72%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20entre%20le%20canton%E2%80%A6%20%28Cicas%29.md">439.72</a> Arrêté du Conseil-exécutif concernant l&#x27;adhésion à l&#x27;accord intercantonal entre le canton de Berne et la République et Canton du Jura instituant la Commission intercantonale des arts de la scène (Cicas)<br>📄 <a href="439.7%20Commissions%20culturelles/439.71-1%20Accord%20entre%20les%20cantons%20de%20Berne%2C%20du%20Jura%20et%20de%20Neuch%C3%A2tel%20instituant%E2%80%A6%20%28Accord%20CiLi%20BEJUNE%29.md">439.71-1</a> Accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature<br>📄 <a href="439.7%20Commissions%20culturelles/439.72-1%20Accord%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20instituant%20la%20Commission%E2%80%A6%20%28Cicas%29.md">439.72-1</a> Accord entre le canton de Berne et la République et Canton du Jura instituant la Commission intercantonale des arts de la scène</details> |
 
 ## Actes
