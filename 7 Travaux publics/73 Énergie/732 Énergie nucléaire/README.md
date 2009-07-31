@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [732.1](732.1%20Loi%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28LENu%29.md) | Loi du 21 mars 2003 sur l'énergie nucléaire (LENu) | LENu | 2005-01-01 | 2009-01-01 ([RO 2007 5635](https://fedlex.data.admin.ch/eli/oc/2007/775)) |
 | [732.11](732.11%20Ordonnance%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28OENu%29.md) | Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu) | OENu | 2005-02-01 | 2009-01-01 ([RO 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [732.112.1](732.112.1%20Ordonnance%20du%20DETEC%20sur%20les%20hypoth%C3%A8ses%20de%20risque%20et%20sur%20les%20mesures%20de%20s%C3%BBret%C3%A9%20pour%20les%20installations%E2%80%A6.md) | Ordonnance du DETEC du 16 avril 2008 sur les hypothèses de risque et sur les mesures de sûreté pour les installations et les matières nucléaires |  | 2008-05-01 | 2008-05-01 ([RO 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
+| [732.112.2](732.112.2%20Ordonnance%20du%20DETEC%20sur%20les%20hypoth%C3%A8ses%20de%20risque%20et%20sur%20l%27%C3%A9valuation%20de%20la%20protection%20contre%E2%80%A6.md) | Ordonnance du DETEC du 17 juin 2009 sur les hypothèses de risque et sur l'évaluation de la protection contre les défaillances dans les installations nucléaires |  | 2009-08-01 | 2009-08-01 ([RO 2009 3551](https://fedlex.data.admin.ch/eli/oc/2009/444)) |
 | [732.114.5](732.114.5%20Ordonnance%20du%20DETEC%20sur%20la%20m%C3%A9thode%20et%20sur%20les%20standards%20de%20v%C3%A9rification%20des%20crit%C3%A8res%20de%20la%20mise%20hors%E2%80%A6.md) | Ordonnance du DETEC du 16 avril 2008 sur la méthode et sur les standards de vérification des critères de la mise hors service provisoire d'une centrale nucléaire |  | 2008-05-01 | 2008-05-01 ([RO 2008 1817](https://fedlex.data.admin.ch/eli/oc/2008/269)) |
 | [732.12](732.12%20Ordonnance%20sur%20l%27application%20de%20garanties%20%282004%29.md) | Ordonnance du 18 août 2004 sur l'application de garanties |  | 2005-02-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [732.13](732.13%20Ordonnance%20sur%20les%20r%C3%A9cipients%20et%20conduites%20class%C3%A9s%20pour%20la%20s%C3%A9curit%C3%A9%20des%20installations%E2%80%A6%20%28ORCSN%29.md) | Ordonnance du 9 juin 2006 sur les récipients et conduites classés pour la sécurité des installations nucléaires (ORCSN) | ORCSN | 2006-07-01 | 2009-01-01 ([RO 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
