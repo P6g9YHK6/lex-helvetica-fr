@@ -19,4 +19,4 @@
 | [411.301](411.301%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20des%20pouvoirs%20publics%20aux%20frais%20journaliers%20d%27%C3%A9cole%E2%80%A6.md) | Arrêté fixant le montant de la contribution des pouvoirs publics aux frais journaliers d'école en institution spécialisée |  | 1993-01-01 | 1993-01-01 |
 | [411.35](411.35%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2009-04-01 | 2009-04-01 |
 | [411.4](411.4%20Accord%20intercantonal%20sur%20l%27harmonisation%20de%20la%20scolarit%C3%A9%20obligatoire%20%28Concordat%20HarmoS%29.md) | Accord intercantonal sur l'harmonisation de la scolarité obligatoire | Concordat HarmoS | 2008-10-01 | 2008-10-01 |
-| [411.5](411.5%20Convention%20scolaire%20romande.md) | Convention scolaire romande |  | 2008-10-01 | 2008-10-01 |
+| [411.5](411.5%20Convention%20scolaire%20romande.md) | Convention scolaire romande |  | 2008-10-01 | 2009-08-01 |
