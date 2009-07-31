@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [419.11](419.11%20Loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28LHEP%29.md) | Loi sur la Haute école pédagogique | LHEP | 2008-09-01 | 2009-01-01 |
-| [419.11.1.2](419.11.1.2%20R%C3%A8glement%20sur%20l%27organisation%20de%20la%20Haute%20Ecole%20P%C3%A9dagogique%20%28ROHEP%29.md) | Règlement sur l'organisation de la Haute Ecole Pédagogique | ROHEP | 2005-10-01 | 2005-10-01 |
+| [419.11.1](419.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28RLHEP%29.md) | Règlement d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique | RLHEP | 2009-08-01 | 2009-08-01 |
+| [419.11.2](419.11.2%20R%C3%A8glement%20d%27application%20des%20dispositions%20financi%C3%A8res%20de%20la%20loi%20sur%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28RFin-LHEP%29.md) | Règlement d'application des dispositions financières de la loi du 12 décembre 2007 sur la Haute école pédagogique | RFin-LHEP | 2009-08-01 | 2009-08-01 |
 | [419.15.5](419.15.5%20R%C3%A8glement%20sur%20le%20Fonds%20pour%20le%20financement%20des%20prix%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28RF-fpHEP%29.md) | Règlement sur le Fonds pour le financement des prix de la Haute école pédagogique | RF-fpHEP | 2007-01-01 | 2007-01-01 |

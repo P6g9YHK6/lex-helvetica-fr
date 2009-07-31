@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,3 +15,5 @@
 | [400.95](400.95%20Convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves%20%28C-CDE%29.md) | Convention concernant le changement de domicile des élèves | C-CDE | 1907-12-07 | 1907-12-07 |
 | [400.955](400.955%20CONVENTION%20INTERCANTONALE%20r%C3%A9glant%20la%20fr%C3%A9quentation%20d%27une%20%C3%A9cole%20situ%C3%A9e%20dans%20le%20canton%20autre%20que%E2%80%A6%20%28C-FE%29.md) | CONVENTION INTERCANTONALE réglant la fréquentation d'une école située dans le canton autre que celui de domicile | C-FE | 2006-08-01 | 2006-08-01 |
 | [400.97](400.97%20Convention%20sur%20la%20cr%C3%A9ation%20et%20l%27exploitation%20du%20Gymnase%20intercantonal%20de%20la%20Broye%20%28C-GIB%29.md) | Convention sur la création et l'exploitation du Gymnase intercantonal de la Broye | C-GIB | 2003-06-01 | 2003-06-01 |
+| [400.98](400.98%20ACCORD%20INTERCANTONAL%20sur%20l%27harmonisation%20de%20la%20scolarit%C3%A9%20obligatoire%20%28A-Harmos%29.md) | ACCORD INTERCANTONAL sur l'harmonisation de la scolarité obligatoire | A-Harmos | 2009-08-01 | 2009-08-01 |
+| [400.985](400.985%20Convention%20scolaire%20romande%20%28C-SR%29.md) | Convention scolaire romande | C-SR | 2009-08-01 | 2009-08-01 |
