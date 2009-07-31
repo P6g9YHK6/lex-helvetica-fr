@@ -4,7 +4,7 @@ nr: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 short: "AEPr"
 link: "https://www.lexfind.ch/fe/de/tol/31791"
-version_date: "2007-08-01"
+version_date: "2009-08-01"
 type: "Concordat"
 in_force_since: "2007-08-01"
 source_format: "pdf"
@@ -110,31 +110,29 @@ Lorsqu'un canton dénonce le présent accord, les obligations qu'il avait contra
 
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-## Annexe
+## Annexe pour les années scolaires 2009/2010 et 2010/2011(1)
 
 ### 1. Offres et tarifs
 
 ## Offres Volume Remarques Tarif annuel
 
-## (proposition)
-
-| Passerelles | 1 à 2,5 jours d'école par semaine | 6 000 F |
+| Passerelles | 1 à 2,5 jours d'école par semaine | 7 100 F |
 |---|---|---|
-| 3 à 5 jours d'école par semaine | 12 000 F |
-| Ecole professionnelle | Leçons hebdomadaires par an, à | 1 à 7 leçon(s) | 400 F la |
+| 3 à 5 jours d'école par semaine | 13 500 F |
+| Ecole professionnelle | Leçons hebdomadaires par an, à | 1 à 7 leçon(s) | 900 F la |
 | l'unité | leçon |
-| Temps partiel | Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle | 6 000 F |
+| Temps partiel | Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle | 7 100 F |
 
 intégrée
 
-| Plein temps | Ecoles de métiers, ESC, année d'apprentissage de base (cours | 12 000 F |
+| Plein temps | Ecoles de métiers, ESC, année d'apprentissage de base (cours | 13 500 F |
 |---|---|---|
 
 interentreprises inclus)
 
-| Maturité professionnelle post CFC | Plein temps sur 1 an | 12 000 F |
+| Maturité professionnelle post CFC | Plein temps sur 1 an | 13 500 F |
 |---|---|---|
-| En emploi, sur 2 ans | 6 000 F |
+| En emploi, sur 2 ans | 7 100 F |
 | Cours interentreprises | Forfait par leçon | Clarification par la CSFP (art. 6) |
 | Cours professionnels intercantonaux | Clarification par la CSFP (art. 6) |
 | Procédures de qualification | Clarification par la CSFP (art. 6) |
@@ -149,38 +147,75 @@ Ces contributions incluent pour les frais d'infrastructure un forfait correspond
 
 La date de référence pour l'établissement du nombre d'élèves est fixée au 15 novembre.
 
+## Annexe pour l’année scolaire 2011/2012(1)
+
+### 1. Offres et tarifs
+
+## Offres Volume Remarques Tarif annuel
+
+| Passerelles | 1 à 2,5 jours d'école par semaine | 7 300 F |
+|---|---|---|
+| 3 à 5 jours d'école par semaine | 14 400 F |
+| Ecole professionnelle | Leçons hebdomadaires par an, à | 1 à 7 leçon(s) | 920 F la |
+| l'unité | leçon |
+| Temps partiel | Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle | 7 300 F |
+
+intégrée
+
+| Plein temps | Ecoles de métiers, ESC, année d'apprentissage de base (cours | 14 400 F |
+|---|---|---|
+
+interentreprises inclus)
+
+| Maturité professionnelle post CFC | Plein temps sur 1 an | 14 400 F |
+|---|---|---|
+| En emploi, sur 2 ans | 7 300 F |
+| Cours interentreprises | Forfait par leçon | Clarification par la CSFP (art. 6) |
+| Cours professionnels intercantonaux | Clarification par la CSFP (art. 6) |
+
+Procédures de qualification
+
+Formations de rattrapage
+
+Encadrement individuel pour les formations initiales de 2 ans
+
+Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
+
+### 2. Date de référence
+
+La date de référence pour l'établissement du nombre d'élèves est fixée au 15 novembre.
+
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
 22.06.2006 voir art. 10
 
 ## Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale
 
-Modification : néant
+Modifications :
 
-## Cantons parties à l’accord intercantonal Date d'adhésion Entrée en vigueur
-
-| 1. Zoug | 26.09.2006 | voir art. 10 |
+| 1. n.t. : annexes | 13.03.2008 | 01.08.2009 |
 |---|---|---|
-| 2. Neuchâtel | 08.11.2006 | voir art. 10 |
-| 3. Appenzell Rhodes-Intérieures | 20.11.2006 | voir art. 10 |
-| 4. Bâle-Campagne | 23.01.2007 | voir art. 10 |
-| 5. Tessin | 30.01.2007 | voir art. 10 |
-| 9. Schwyz | 13.03.2007 | voir art. 10 |
-| 7. Lucerne | 20.03.2007 | voir art. 10 |
-| 8. Bâle-Ville | 21.03.2007 | voir art. 10 |
-| 9. Obwald | 27.04.2007 | voir art. 10 |
-| 10. Nidwald | 09.05.2007 | voir art. 10 |
-| 11. Valais | 10.05.2007 | voir art. 10 |
-| 12. Uri | 29.05.2007 | voir art. 10 |
-| 13. Genève | 30.05.2007 | voir art. 10 |
-| 14. Fribourg | 14.06.2007 | voir art. 10 |
-| 15. Grisons | 26.06.2007 | voir art. 10 |
-| 16. Berne | 04.07.2007 | voir art. 10 |
-| 17. Thurgovie | 06.08.2007 | voir art. 10 |
-| 18. Glaris | 28.08.2007 | voir art. 10 |
-| 19. Schaffhouse | 28.08.2007 | voir art. 10 |
-| 20. Appenzell Rhodes-Extérieures | 04.09.2007 | voir art. 10 |
-| 21. Soleure | 18.09.2007 | voir art. 10 |
-| 22. Jura | 23.10.2007 | voir art. 10 |
-| 23. Vaud | 23.01.2008 | voir art. 10 |
-| 24. Argovie | 27.02.2008 | voir art. 10 |
+| 1.  Zoug | 26.09.2006 | voir art. 10 |
+| 2.  Neuchâtel | 08.11.2006 | voir art. 10 |
+| 3.  Appenzell Rhodes-Intérieures | 20.11.2006 | voir art. 10 |
+| 4.  Bâle-Campagne | 23.01.2007 | voir art. 10 |
+| 5.  Tessin | 30.01.2007 | voir art. 10 |
+| 6.  Schwyz | 13.03.2007 | voir art. 10 |
+| 7.  Lucerne | 20.03.2007 | voir art. 10 |
+| 8.  Bâle-Ville | 21.03.2007 | voir art. 10 |
+| 9.  Obwald | 27.04.2007 | voir art. 10 |
+| 10.  Nidwald | 09.05.2007 | voir art. 10 |
+| 11.  Valais | 10.05.2007 | voir art. 10 |
+| 12.  Uri | 29.05.2007 | voir art. 10 |
+| 13.  Genève | 30.05.2007 | voir art. 10 |
+| 14.  Fribourg | 14.06.2007 | voir art. 10 |
+| 15.  Grisons | 26.06.2007 | voir art. 10 |
+| 16.  Berne | 04.07.2007 | voir art. 10 |
+| 17.  Thurgovie | 06.08.2007 | voir art. 10 |
+| 18.  Glaris | 28.08.2007 | voir art. 10 |
+| 19.  Schaffhouse | 28.08.2007 | voir art. 10 |
+| 20.  Appenzell Rhodes-Extérieures | 04.09.2007 | voir art. 10 |
+| 21.  Soleure | 18.09.2007 | voir art. 10 |
+| 22.  Jura | 23.10.2007 | voir art. 10 |
+| 23.  Vaud | 23.01.2008 | voir art. 10 |
+| 24.  Argovie | 27.02.2008 | voir art. 10 |
