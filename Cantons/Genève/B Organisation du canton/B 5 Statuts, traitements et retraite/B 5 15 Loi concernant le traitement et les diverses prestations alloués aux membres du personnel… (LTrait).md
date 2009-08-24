@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2009-01-01"
+version_date: "2009-08-25"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -36,73 +36,49 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Classe 4 5 6 7
 
-Pos. Augmentations
+Pos.
 
-| 1 à 3 et | 564 | 562 | 566 | 591 |
-|---|---|---|---|---|
-
-annuelles 12 à 22
-
-Pos. 1'493 1'490 1'498 1'565 4 à 11
-
-Position
-
-0 50'734 53'016 55'402 57'896
-
-1 51'298 53'578 55'968 58'487
-
-2 51'862 54'140 56'534 59'078
-
-3 52'426 54'702 57'100 59'669
-
-4 53'919 56'192 58'598 61'234
-
-5 55'412 57'682 60'096 62'799
-
-6 56'905 59'172 61'594 64'364
-
-7 58'398 60'662 63'092 65'929
-
-8 59'891 62'152 64'590 67'494
-
-9 61'384 63'642 66'088 69'059
-
-10 62'877 65'132 67'586 70'624
-
-11 64'370 66'622 69'084 72'189
-
-12 64'934 67'184 69'650 72'780
-
-13 65'498 67'746 70'216 73'371
-
-14 66'062 68'308 70'782 73'962
-
-15 66'626 68'870 71'348 74'553
-
-16 67'190 69'432 71'914 75'144
-
-17 67'754 69'994 72'480 75'735
-
-18 68'318 70'556 73'046 76'326
-
-19 68'882 71'118 73'612 76'917
-
-20 69'446 71'680 74'178 77'508
-
-21 70'010 72'242 74'744 78'099
-
-22 70'574 72'804 75'310 78'690
+| 1 à 3 et | 564 562 566 591 |
+|---|---|
+| Augmentations 12 à 22 annuelles Pos. 4 à 11 | 1'493 1'490 1'498 1'565 |
+| Position |  |
+| 0 | 50'734 53'016 55'402 57'896 |
+| 1 | 51'298 53'578 55'968 58'487 |
+| 2 | 51'862 54'140 56'534 59'078 |
+| 3 | 52'426 54'702 57'100 59'669 |
+| 4 | 53'919 56'192 58'598 61'234 |
+| 5 | 55'412 57'682 60'096 62'799 |
+| 6 | 56'905 59'172 61'594 64'364 |
+| 7 | 58'398 60'662 63'092 65'929 |
+| 8 | 59'891 62'152 64'590 67'494 |
+| 9 | 61'384 63'642 66'088 69'059 |
+| 10 | 62'877 65'132 67'586 70'624 |
+| 11 | 64'370 66'622 69'084 72'189 |
+| 12 | 64'934 67'184 69'650 72'780 |
+| 13 | 65'498 67'746 70'216 73'371 |
+| 14 | 66'062 68'308 70'782 73'962 |
+| 15 | 66'626 68'870 71'348 74'553 |
+| 16 | 67'190 69'432 71'914 75'144 |
+| 17 | 67'754 69'994 72'480 75'735 |
+| 18 | 68'318 70'556 73'046 76'326 |
+| 19 | 68'882 71'118 73'612 76'917 |
+| 20 | 69'446 71'680 74'178 77'508 |
+| 21 | 70'010 72'242 74'744 78'099 |
+| 22 | 70'574 72'804 75'310 78'690 |
 
 ### Classe 8 9 10 11 12 13 14
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 618 | 633 | 661 | 691 | 722 | 754 | 788 |
 |---|---|---|---|---|---|---|---|
 
-annuelles 12 à 22
+Augmentations 12 à 22 annuelles Pos.
 
-Pos. 1'636 1'676 1'751 1'830 1'912 1'998 2'088 4 à 11
+| 1'636 1'676 1'751 1'830 1'912 | 1'998 | 2'088 |
+|---|---|---|
+
+4 à 11
 
 Position
 
@@ -152,14 +128,12 @@ Position
 
 ### Classe 15 16 17 18 19 20 21
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 824 | 861 | 900 | 940 | 982 | 1'027 | 1'073 |
 |---|---|---|---|---|---|---|---|
 
-annuelles 12 à 22
-
-Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
+Augmentations 12 à 22 annuelles Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
 
 Position
 
@@ -211,14 +185,12 @@ Position
 
 ### Classe 22 23 24 25 26 27
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 1'121 | 1'171 | 1'224 | 1'279 | 1'337 | 1'397 |
 |---|---|---|---|---|---|---|
 
-annuelles 12 à 22
-
-Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
+Augmentations 12 à 22 annuelles Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
 
 Position
 
@@ -270,14 +242,12 @@ Position
 
 ### Classe 28 29 30 31 32 33
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 1'460 | 1'525 | 1'594 | 1'666 | 1'740 | 1'819 |
 |---|---|---|---|---|---|---|
 
-annuelles 12 à 22
-
-Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
+Augmentations 12 à 22 annuelles Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
 
 Position
 
@@ -428,9 +398,9 @@ Par diverses prestations, il faut entendre les prestations allouées aux membres
 
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13) 2 Les années de service sont comptées conformément aux dispositions de l’article 17. 3 Au 1er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
 
-### Art. 21(2) Allocation à la naissance <a id="art-21"></a>
+### Art. 21(30) Allocation à la naissance <a id="art-21"></a>
 
-Les membres du personnel reçoivent une allocation de 300 F lors de la naissance de chacun de leurs enfants, sans préjudice des prestations prévues par la loi cantonale sur les allocations familiales.
+Les membres du personnel reçoivent une allocation de 500 F lors de la naissance ou de l’adoption de chacun de leurs enfants, sans préjudice des prestations prévues par la loi sur les allocations familiales, du 1er mars 1996.
 
 ### Art. 22(26) Prestations aux survivants <a id="art-22"></a>
 
@@ -587,3 +557,6 @@ a. : chap. I du titre V, 38, chap. II du titre V, 40, chap. III du titre V, 41, 
 |---|---|---|
 
 n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. : 17/4, 19
+
+| 30. n.t. : 21 | 25.06.2009 | 25.08.2009 |
+|---|---|---|
