@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2009-03-17"
+version_date: "2009-08-25"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -55,7 +55,7 @@ Les principes suivants s'appliquent dans l'administration cantonale, les établi
 
 ### Art. 3 Fonctions permanentes et non permanentes – Rapports de service <a id="art-3"></a>
 
-1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général des fonctions permanentes et des fonctions non permanentes. (6) 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l’accomplissement des tâches dévolues de façon durable à l’administration ou aux établissements. 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre l’accomplissement de tâches dévolues occasionnellement à l’administration ou aux établissements, ou le remplacement temporaire du titulaire d’une fonction permanente. 4 Les rapports de service sont régis par des dispositions statutaires.
+1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général des fonctions permanentes et des fonctions non permanentes. (6) 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l’accomplissement des tâches dévolues de façon durable à l’administration ou aux établissements. 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre l’accomplissement de tâches dévolues occasionnellement à l’administration ou aux établissements, ou le remplacement temporaire du titulaire d’une fonction permanente. 4 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration. (11) 5 Cette inscription fait notamment l’objet d’une publication dans les quotidiens genevois selon les procédures arrêtées par le Conseil d’Etat. (11) 6 Les rapports de service sont régis par des dispositions statutaires. (11)
 
 ### Art. 4 Catégories <a id="art-4"></a>
 
@@ -261,3 +261,4 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 
 | 10. n.t. : 1/4b | 13.06.2008 | 17.03.2009 |
 |---|---|---|
+| 11. n. : (d. : 3/4 >> 3/6) 3/4-5 | 25.06.2009 | 25.08.2009 |

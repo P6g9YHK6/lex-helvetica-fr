@@ -4,7 +4,7 @@ nr: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 short: "LaLSC"
 link: "https://www.lexfind.ch/fe/de/tol/31134"
-version_date: "2009-01-01"
+version_date: "2009-08-25"
 type: "Loi"
 in_force_since: "2003-03-27"
 source_format: "pdf"
@@ -54,7 +54,12 @@ L'application dans le canton de la législation fédérale en matière de sites 
 - b) les buts et l’urgence de l’assainissement;
 - c) les mesures qu’il a prises ou prescrites en vue de protéger l’environnement.
 
-2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site. 3 Il supprime l’inscription d’un site pollué au cadastre : si les investigations démontrent qu’il n’est pas pollué par des substances dangereuses pour l’environnement; ousi les substances dangereuses pour l’environnement ont été éliminées.4 Les coûts liés aux investigations demandées par le département sont pris en charge par l’Etat si celles-ci démontrent que le site n’est pas pollué par des substances dangereuses pour l’environnement.
+2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site. 3 Il supprime l’inscription d’un site pollué au cadastre :
+
+- a) si les investigations démontrent qu’il n’est pas pollué par des substances dangereuses pour l’environnement; ou
+- b) si les substances dangereuses pour l’environnement ont été éliminées.
+
+4 Les coûts liés aux investigations demandées par le département sont pris en charge par l’Etat si celles-ci démontrent que le site n’est pas pollué par des substances dangereuses pour l’environnement.
 
 ### Art. 6 Mention « site contaminé » <a id="art-6"></a>
 
@@ -107,9 +112,8 @@ L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de 
 
 ### Art. 14 Amendes <a id="art-14"></a>
 
-1 Est passible d’une amende administrative de 100 à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (3) a) à la présente loi;
 
-- a) à la présente loi;
 - b) au règlement d'application édicté en vertu de la présente loi;
 - c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
 
@@ -182,3 +186,4 @@ Modifications :
 | 1. n.t. : 14/2; a. : 14/3, 14/4 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
 | 2. n.t. : 22 | 18.09.2008 | 01.01.2009 |
+| 3. n.t. : 14/1 phr. 1 | 25.06.2009 | 25.08.2009 |
