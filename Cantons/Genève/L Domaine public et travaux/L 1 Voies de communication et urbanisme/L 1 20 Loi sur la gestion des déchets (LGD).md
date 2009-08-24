@@ -4,7 +4,7 @@ nr: "L 1 20"
 title: "Loi sur la gestion des déchets"
 short: "LGD"
 link: "https://www.lexfind.ch/fe/de/tol/31108"
-version_date: "2009-01-01"
+version_date: "2009-08-25"
 type: "Loi"
 in_force_since: "2002-06-22"
 source_format: "pdf"
@@ -359,9 +359,8 @@ L’exécution des ordres ou des travaux ne dégage en rien la responsabilité d
 
 #### Art. 43 Amendes <a id="art-43"></a>
 
-1 Est passible d’une amende administrative de 100 F à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (7) a) à la présente loi;
 
-- a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
 - c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
 
@@ -454,3 +453,4 @@ n.t. : 32A, 32B/2a, 32D/2, 32D/3; a. : 32F, 32H
 
 | 6. n.t. : 50 | 18.09.2008 | 01.01.2009 |
 |---|---|---|
+| 7. n.t. : 43/1 phr. 1 | 25.06.2009 | 25.08.2009 |
