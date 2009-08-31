@@ -8,4 +8,4 @@
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [810.4](810.4%20Conflits%20collectifs%20de%20travail/) | Conflits collectifs de travail | <details><summary>1 actes, voir le contenu</summary>📄 <a href="810.4%20Conflits%20collectifs%20de%20travail/810.40%20Arr%C3%AAt%C3%A9%20concernant%20l%27institution%20d%27un%20office%20cantonal%20de%20conciliation%20en%20mati%C3%A8re%20de%20conflits%E2%80%A6.md">810.40</a> Arrêté concernant l&#x27;institution d&#x27;un office cantonal de conciliation en matière de conflits de travail</details> |
+| [810.4](810.4%20Conflits%20collectifs%20de%20travail/) | Conflits collectifs de travail | <details><summary>1 actes, voir le contenu</summary>📄 <a href="810.4%20Conflits%20collectifs%20de%20travail/810.40%20R%C3%A8glement%20concernant%20l%27office%20cantonal%20de%20conciliation%20en%20mati%C3%A8re%20de%20conflits%20collectifs%20du%20travail.md">810.40</a> Règlement concernant l&#x27;office cantonal de conciliation en matière de conflits collectifs du travail</details> |
