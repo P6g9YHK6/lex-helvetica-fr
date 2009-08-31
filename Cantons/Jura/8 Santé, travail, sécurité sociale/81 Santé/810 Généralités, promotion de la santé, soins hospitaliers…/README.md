@@ -18,7 +18,7 @@
 | [810.05](810.05%20Ordonnance%20concernant%20les%20recherches%20sur%20l%27%C3%AAtre%20humain.md) | Ordonnance concernant les recherches sur l'être humain |  | 1996-02-01 | 1996-02-01 |
 | [810.06](810.06%20Loi%20sur%20l%27acquisition%2C%20la%20mise%20en%20service%2C%20l%27utilisation%20et%20le%20renouvellement%20de%20certains%E2%80%A6.md) | Loi sur l'acquisition, la mise en service, l'utilisation et le renouvellement de certains équipements médicaux |  | 2005-04-01 | 2005-04-01 |
 | [810.11](810.11%20Loi%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Loi sur les établissements hospitaliers |  | 2005-01-01 | 2007-04-01 |
-| [810.111](810.111%20Arr%C3%AAt%C3%A9%20d%27approbation%20du%20plan%20hospitalier.md) | Arrêté d'approbation du plan hospitalier |  | 2005-11-23 | 2005-11-23 |
+| [810.111](810.111%20Arr%C3%AAt%C3%A9%20d%27approbation%20du%20plan%20hospitalier.md) | Arrêté d'approbation du plan hospitalier |  | 2005-11-23 | 2009-09-01 |
 | [810.111.6](810.111.6%20Ordonnance%20concernant%20la%20gestion%20financi%C3%A8re%20des%20h%C3%B4pitaux%20subventionn%C3%A9s%20par%20I%27Etat.md) | Ordonnance concernant la gestion financière des hôpitaux subventionnés par I'Etat |  | 1981-07-01 | 1981-07-01 |
 | [810.112](810.112%20Ordonnance%20concernant%20l%27autorisation%20des%20hospitalisations%20ext%C3%A9rieures.md) | Ordonnance concernant l'autorisation des hospitalisations extérieures |  | 1996-05-01 | 1996-05-01 |
 | [810.113](810.113%20Ordonnance%20concernant%20l%E2%80%99acquisition%20et%20l%E2%80%99entretien%20des%20investissements%20des%20%C3%A9tablissements%E2%80%A6.md) | Ordonnance concernant l’acquisition et l’entretien des investissements des établissements hospitaliers publics |  | 2005-01-01 | 2005-01-01 |
