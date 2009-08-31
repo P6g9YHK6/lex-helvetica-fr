@@ -16,7 +16,7 @@
 | [215.129.1](215.129.1%20Ordonnance%20relative%20%C3%A0%20la%20commission%20cantonale%20d%27estimation%20fonci%C3%A8re.md) | Ordonnance relative à la commission cantonale d'estimation foncière |  | 2005-10-01 | 2005-10-01 |
 | [215.231](215.231%20Ordonnance%20concernant%20l%E2%80%99engagement%20du%20b%C3%A9tail.md) | Ordonnance concernant l’engagement du bétail |  | 1979-01-01 | 1979-01-01 |
 | [215.322.1](215.322.1%20Ordonnance%20concernant%20l%27organisation%20du%20registre%20foncier.md) | Ordonnance concernant l'organisation du registre foncier |  | 2000-01-01 | 2000-01-01 |
-| [215.326.2](215.326.2%20Loi%20r%C3%A9glant%20les%20droits%20de%20mutation%20et%20les%20droits%20per%C3%A7us%20pour%20la%20constitution%20de%20gages.md) | Loi réglant les droits de mutation et les droits perçus pour la constitution de gages |  | 2006-01-01 | 2007-01-01 |
+| [215.326.2](215.326.2%20Loi%20r%C3%A9glant%20les%20droits%20de%20mutation%20et%20les%20droits%20per%C3%A7us%20pour%20la%20constitution%20de%20gages.md) | Loi réglant les droits de mutation et les droits perçus pour la constitution de gages |  | 2006-01-01 | 2009-09-01 |
 | [215.341](215.341%20Loi%20sur%20la%20g%C3%A9oinformation%20%28LG%C3%A9o%29.md) | Loi sur la géoinformation | LGéo | 1979-01-01 | 1979-01-01 |
 | [215.342.1](215.342.1%20D%C3%A9cret%20relatif%20%C3%A0%20la%20mise%20%C3%A0%20jour%20des%20documents%20cadastraux.md) | Décret relatif à la mise à jour des documents cadastraux |  | 1979-01-01 | 1979-01-01 |
 | [215.342.6](215.342.6%20Ordonnance%20sur%20le%20tarif%20des%20honoraires%20pour%20la%20conservation%20des%20documents%20cadastraux.md) | Ordonnance sur le tarif des honoraires pour la conservation des documents cadastraux |  | 1989-06-01 | 1989-06-01 |
