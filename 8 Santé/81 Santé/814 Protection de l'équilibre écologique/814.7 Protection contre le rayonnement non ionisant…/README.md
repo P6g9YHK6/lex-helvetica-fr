@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.710](814.710%20Ordonnance%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20%28ORNI%29.md) | Ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI) | ORNI | 2000-02-01 | 2008-07-01 |
+| [814.710](814.710%20Ordonnance%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20%28ORNI%29.md) | Ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI) | ORNI | 2000-02-01 | 2009-09-01 ([RO 2009 3565](https://fedlex.data.admin.ch/eli/oc/2009/448)) |
