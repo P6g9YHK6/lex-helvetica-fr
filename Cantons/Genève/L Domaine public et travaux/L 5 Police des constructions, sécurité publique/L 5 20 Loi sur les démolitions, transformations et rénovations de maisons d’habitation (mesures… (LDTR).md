@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2009-06-23"
+version_date: "2009-09-17"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -338,7 +338,7 @@ Si les logements reconstruits ou rénovés bénéficient de prestations au sens 
 - d) 1 représentant des milieux immobiliers;
 - e) 1 représentant des organisations de défense des locataires.
 
-4 A cet effet, le Conseil d'Etat désigne 4 membres titulaires supplémentaires et 4 suppléants choisis sur proposition des organisations représentatives intéressées. Qualité pour recourir 5 Ont la qualité pour recourir auprès de la commission cantonale de recours en matière administrative et du Tribunal administratif contre les décisions prises en vertu de la présente loi les personnes visées à l’article 60 de la loi sur la procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de locataires et de propriétaires d’importance cantonale, qui existent depuis 3 ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
+4 (12) Qualité pour recourir 5 Ont la qualité pour recourir auprès de la commission cantonale de recours en matière administrative et du Tribunal administratif contre les décisions prises en vertu de la présente loi les personnes visées à l’article 60 de la loi sur la procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de locataires et de propriétaires d’importance cantonale, qui existent depuis 3 ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
 
 ### Art. 46(3) Recours au Tribunal administratif <a id="art-46"></a>
 
@@ -388,3 +388,4 @@ a. : 24/3, 47
 | 9. n.t. : rectification selon 7C/1, B 2 05 (4) | 28.02.2006 | 28.02.2006 |
 | 10. n. : (d. : 8/3 >> 8/4) 8/3, 11/4 | 22.02.2008 | 07.03.2009 |
 | 11. n.t. : 24/2, 45 | 18.09.2008 | 23.06.2009 |
+| 12. a. : rectification selon 216A/3a, B 1 01 (45/4) | 17.09.2009 | 17.09.2009 |
