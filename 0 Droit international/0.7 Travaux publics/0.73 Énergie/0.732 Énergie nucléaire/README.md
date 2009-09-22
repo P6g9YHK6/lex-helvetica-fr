@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.732.011](0.732.011%20Statut%20de%20l%27Agence%20internationale%20de%20l%27%C3%A9nergie%20atomique%20%281956%29.md) | Statut de l'Agence internationale de l'énergie atomique du 26 octobre 1956 (avec annexe) |  | 1957-07-29 | 2005-02-10 ([RO 2005 1579](https://fedlex.data.admin.ch/eli/oc/2005/239)) |
 | [0.732.011.933.6](0.732.011.933.6%20Accord%20entre%20l%27Agence%20internationale%20de%20l%27%C3%A9nergie%20atomique%2C%20le%20Gouvernement%20suisse%E2%80%A6%20%281972%29.md) | Accord du 28 février 1972 entre l'Agence internationale de l'énergie atomique, le Gouvernement suisse et le Gouvernement des États-Unis d'Amérique pour l'application de garanties |  | 1972-02-28 | 1972-02-28 ([RO 1973 303](https://fedlex.data.admin.ch/eli/oc/1973/306_303_307)) |
+| [0.732.012](0.732.012%20Statuts%20de%20l%27Agence%20de%20l%27Organisation%20de%20Coop%C3%A9ration%20et%20de%20D%C3%A9veloppement%20%C3%A9conomiques%20pour%E2%80%A6%20%28D%C3%A9cision%29.md) | Statuts du 20 décembre 1957 de l'Agence de l'Organisation de Coopération et de Développement économiques pour l'énergie nucléaire (Décision) |  | 1958-02-01 | 2009-09-23 ([RO 2009 5383](https://fedlex.data.admin.ch/eli/oc/2009/646)) |
 | [0.732.020](0.732.020%20Convention%20sur%20la%20s%C3%BBret%C3%A9%20nucl%C3%A9aire%20%281994%29.md) | Convention du 17 juin 1994 sur la sûreté nucléaire |  | 1996-12-11 | 2007-03-15 ([RO 2007 2053](https://fedlex.data.admin.ch/eli/oc/2007/287)) |
 | [0.732.021](0.732.021%20Convention%20sur%20l%27%C3%A9tablissement%20d%27un%20contr%C3%B4le%20de%20s%C3%A9curit%C3%A9%20dans%20le%20domaine%20de%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%281957%29.md) | Convention du 20 décembre 1957 sur l'établissement d'un contrôle de sécurité dans le domaine de l'énergie nucléaire (avec annexe) |  | 1959-07-22 | 1973-01-01 ([RO 1959 909](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.1](0.732.021.1%20Protocole%20relatif%20au%20tribunal%20cr%C3%A9%C3%A9%20par%20la%20convention%20sur%20l%27%C3%A9tablissement%20d%27un%20contr%C3%B4le%E2%80%A6%20%281957%29.md) | Protocole du 20 décembre 1957 relatif au tribunal créé par la convention sur l'établissement d'un contrôle de sécurité dans le domaine de l'énergie nucléaire |  | 1959-07-22 | 1973-01-01 ([RO 1959 909](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
