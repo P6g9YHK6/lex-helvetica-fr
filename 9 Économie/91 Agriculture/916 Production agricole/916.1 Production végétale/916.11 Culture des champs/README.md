@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
@@ -16,4 +16,3 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [916.113.11](916.113.11%20Ordonnance%20concernant%20la%20mise%20en%20valeur%20ainsi%20que%20l%27importation%E2%80%A6%20%28Ordonnance%20sur%20les%20pommes%20de%20terre%29.md) | Ordonnance du 7 décembre 1998 concernant la mise en valeur ainsi que l'importation et l'exportation de pommes de terre (Ordonnance sur les pommes de terre) |  | 1999-01-01 | 2009-07-01 ([RO 2008 3831](https://fedlex.data.admin.ch/eli/oc/2008/517)) |
-| [916.114.11](916.114.11%20Ordonnance%20sur%20la%20culture%20et%20la%20transformation%20des%20betteraves%20sucri%C3%A8res%20%28Ordonnance%20sur%20le%20sucre%29.md) | Ordonnance du 7 décembre 1998 sur la culture et la transformation des betteraves sucrières (Ordonnance sur le sucre) |  | 1999-01-01 | 2007-10-01 ([RO 2007 6263](https://fedlex.data.admin.ch/eli/oc/2007/831)) |
