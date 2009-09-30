@@ -2,12 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [912.0](912.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="912.0%20Dispositions%20g%C3%A9n%C3%A9rales/912.0.5%20Autres%20%C3%A9coles%20agricoles.md">912.0.5</a> Autres écoles agricoles</details> |
-| [912.4](912.4%20Viticulture/) | Viticulture | <details><summary>1 actes, voir le contenu</summary>📄 <a href="912.4%20Viticulture/912.4.21%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20vignerons%20encaveurs.md">912.4.21</a> Ordonnance sur le contrôle des vignerons encaveurs</details> |
+| [912.4](912.4%20Viticulture/) | Viticulture | <details><summary>2 actes, voir le contenu</summary>📄 <a href="912.4%20Viticulture/912.4.112%20Ordonnance%20DIAF%20sur%20l%27organisation%20et%20le%20fonctionnement%20de%20la%20Commission%20de%20d%C3%A9gustation%20des%20vins%E2%80%A6.md">912.4.112</a> Ordonnance DIAF sur l&#x27;organisation et le fonctionnement de la Commission de dégustation des vins d&#x27;appellation d&#x27;origine contrôlée<br>📄 <a href="912.4%20Viticulture/912.4.21%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20vignerons%20encaveurs.md">912.4.21</a> Ordonnance sur le contrôle des vignerons encaveurs</details> |
 | [912.5](912.5%20Protection%20des%20v%C3%A9g%C3%A9taux/) | Protection des végétaux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="912.5%20Protection%20des%20v%C3%A9g%C3%A9taux/912.5.112%20Ordonnance%20DIAF%20instituant%20des%20mesures%20de%20lutte%20contre%20le%20feu%20bact%C3%A9rien.md">912.5.112</a> Ordonnance DIAF instituant des mesures de lutte contre le feu bactérien<br>📄 <a href="912.5%20Protection%20des%20v%C3%A9g%C3%A9taux/912.5.113%20Ordonnance%20DIAF%20instituant%20des%20mesures%20de%20lutte%20contre%20le%20chardon%20des%20champs.md">912.5.113</a> Ordonnance DIAF instituant des mesures de lutte contre le chardon des champs</details> |
