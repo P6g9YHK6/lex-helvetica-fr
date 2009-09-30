@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.432.1](211.432.1%20Ordonnance%20sur%20le%20registre%20foncier%20%28ORF%29%20%281910%29.md) | Ordonnance du 22 février 1910 sur le registre foncier (ORF) | ORF | 1912-01-01 | 2008-07-01 ([RO 2008 2745](https://fedlex.data.admin.ch/eli/oc/2008/385)) |
+| [211.432.1](211.432.1%20Ordonnance%20sur%20le%20registre%20foncier%20%28ORF%29%20%281910%29.md) | Ordonnance du 22 février 1910 sur le registre foncier (ORF) | ORF | 1912-01-01 | 2009-10-01 ([RO 1964 452](https://fedlex.data.admin.ch/eli/oc/1964/456_452_452)) |
 | [211.432.11](211.432.11%20Ordonnance%20technique%20du%20DFJP%20et%20du%20DDPS%20concernant%20le%20registre%20foncier%20%28OTRF%29%20%282007%29.md) | Ordonnance technique du DFJP et du DDPS du 6 juin 2007 concernant le registre foncier (OTRF) | OTRF | 2007-08-01 | 2007-08-01 ([RO 2007 3353](https://fedlex.data.admin.ch/eli/oc/2007/408)) |
 | [211.432.2](211.432.2%20Ordonnance%20sur%20la%20mensuration%20officielle%20%28OMO%29.md) | Ordonnance du 18 novembre 1992 sur la mensuration officielle (OMO) | OMO | 1993-01-01 | 2008-07-01 ([RO 2008 2745](https://fedlex.data.admin.ch/eli/oc/2008/385)) |
 | [211.432.21](211.432.21%20Ordonnance%20technique%20du%20DDPS%20sur%20la%20mensuration%20officielle%20%28OTEMO%29%20%281994%29.md) | Ordonnance technique du DDPS du 10 juin 1994 sur la mensuration officielle (OTEMO) | OTEMO | 1994-07-01 | 2008-07-01 ([RO 2008 2759](https://fedlex.data.admin.ch/eli/oc/2008/386)) |
