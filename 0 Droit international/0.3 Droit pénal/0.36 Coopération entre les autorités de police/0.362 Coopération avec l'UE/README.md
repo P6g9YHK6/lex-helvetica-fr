@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -34,3 +34,4 @@
 | [0.362.380.018](0.362.380.018%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 2007/2004 du 26 octobre 2004 portant création de FRONTEX (Développement de l'acquis Schengen) |  | 2009-01-30 | 2009-01-30 ([RO 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
 | [0.362.380.019](0.362.380.019%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 863/2007 instituant RABIT (Développement de l'acquis Schengen) |  | 2009-01-30 | 2009-01-30 ([RO 2009 4583](https://fedlex.data.admin.ch/eli/oc/2009/543)) |
 | [0.362.380.020](0.362.380.020%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 23 septembre 2009 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas) (Développement de l'acquis Schengen) |  | 2009-09-23 | 2009-09-23 ([RO 2009 5281](https://fedlex.data.admin.ch/eli/oc/2009/624)) |
+| [0.362.380.024](0.362.380.024%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 28 mars 2008 entre la Suisse et l'Union européenne concernant la reprise de la décision-cadre 2006/960/JAI du Conseil du 18 décembre 2006 relative à la simplification de l'échange d'informations et de renseignements entre les services répressifs des Etats membres de l'Union européenne (Développement de l'acquis Schengen) |  | 2009-10-21 | 2009-10-21 ([RO 2009 6915](https://fedlex.data.admin.ch/eli/oc/2009/843)) |
