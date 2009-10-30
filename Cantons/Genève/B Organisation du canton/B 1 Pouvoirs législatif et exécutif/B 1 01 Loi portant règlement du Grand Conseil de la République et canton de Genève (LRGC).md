@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2009-01-13"
+version_date: "2009-10-31"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -644,7 +644,7 @@ Un député peut en tout temps interrompre le débat pour inviter le bureau à f
 
 ##### Art. 89 Communications entre la salle et les tribunes <a id="art-89"></a>
 
-1 Tout échange de parole ou autre communication directe des députés, conseillers d’Etat ou fonctionnaires avec les personnes placées aux tribunes (public et journalistes) est interdit. Interdiction 2 Pendant les séances, il est interdit de fumer dans la salle du Grand Conseil et aux tribunes. (19)
+Tout échange de parole ou autre communication directe des députés, conseillers d’Etat ou fonctionnaires avec les personnes placées aux tribunes (public et journalistes) est interdit.
 
 ##### Art. 90 Rappel à l’ordre <a id="art-90"></a>
 
@@ -814,7 +814,7 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 
 #### Art. 115 Elus <a id="art-115"></a>
 
-1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative. 2 Les bulletins blancs et les bulletins nuls ne comptent pas dans le calcul de cette majorité. 3 Si le nombre de candidats ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux qui ont obtenu le plus de voix. 4 Si le scrutin doit pourvoir à des offices différents, la majorité absolue est calculée séparément. Election tacite 5 Les candidats sont élus tacitement si leur nombre est égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil. (19)
+1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative. 2 Les bulletins blancs et les bulletins nuls ne comptent pas dans le calcul de cette majorité. 3 Si le nombre de candidats ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux qui ont obtenu le plus de voix. 4 Si le scrutin doit pourvoir à des offices différents, la majorité absolue est calculée séparément. 5 Les candidats sont élus tacitement si leur nombre est égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil. (19)
 
 #### Art. 116 Egalité entre candidats <a id="art-116"></a>
 
@@ -992,7 +992,7 @@ La proposition de motion est inscrite à l’ordre du jour de la première sessi
 
 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de motion, à moins qu’il ne décide de la renvoyer encommission.
 
-#### Art. 148 Conseil d’Etat <a id="art-148"></a>
+#### Art. 148 Conseil d'Etat <a id="art-148"></a>
 
 1 Si, après avoir été adoptée, la motion est renvoyée au Conseil d’Etat, ce dernier doit présenter au Grand Conseil un rapport écrit, dans un délai de 6 mois à compter de la date de la décision de celui-ci, en motivant son refus s’il n’adhère pas à la proposition. 2 Le Grand Conseil prend acte de ce rapport. 3 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat de lui fournir un rapport complémentaire.
 
@@ -1426,9 +1426,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 - a) des rapports de l’inspection cantonale des finances;
 - b) des rapports d’audit;
 - c) des rapports de la commission externe d’évaluation des politiques publiques;(53)
-- d) des rapports de la Cour des comptes. (58)
-
-6 Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique. 7 La commission peut, en vertu de l’article 24 de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995, procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu’elle juge utiles aux services et entités qu’elle est chargée de surveiller, sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.(58) 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d’Etat. Elle ne peut casser ou modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45) 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la commission et son procès-verbaliste, qui sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations constituées par elles sont confidentiels. Les déclarations faites par les personnes entendues par la commission et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour approbation.(45) 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45) 11 Les sous-commissions de la commission de contrôle de gestion ont, à l’égard des autorités, des services et des entités à contrôler, les mêmes droits que la commission plénière qui les a mises en œuvre.(45)
+- d) des rapports de la Cour des comptes. (58) 6 Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique. 7 La commission peut, en vertu de l’article 24 de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995, procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu’elle juge utiles aux services et entités qu’elle est chargée de surveiller, sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.(58) 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d’Etat. Elle ne peut casser ou modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45) 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la commission et son procès-verbaliste, qui sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations constituées par elles sont confidentiels. Les déclarations faites par les personnes entendues par la commission et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour approbation.(45) 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45) 11 Les sous-commissions de la commission de contrôle de gestion ont, à l’égard des autorités, des services et des entités à contrôler, les mêmes droits que la commission plénière qui les a mises en œuvre.(45)
 
 ###### Art. 201B(31) Mandats externes <a id="art-201b"></a>
 
@@ -1884,3 +1882,5 @@ Modifications :
 81\. n.t. : 2/r, 29A/5, 120/6, 186/2a, 209 (note), 209/1; 18.09.2008 01.01.2009 a. : 2/n, 49/b, 87, 95/1b 8°, chap. XIV du titre III, 175, 180/1b, 182/1a, section 11 du chap. II du titre IV, 218, 219
 
 82\. n. : 230A/6 14.11.2008 13.01.2009
+
+83\. a. : 89/2 22.01.2009 31.10.2009

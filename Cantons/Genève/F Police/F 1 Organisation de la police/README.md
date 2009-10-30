@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2009-04-28 |
+| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2009-10-31 |
 | [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2008-11-27 |
 | [F 1 05.03](F%201%2005.03%20R%C3%A8glement%20concernant%20le%20traitement%20des%20fonctionnaires%20de%20police%20%28RTFP%29.md) | Règlement concernant le traitement des fonctionnaires de police | RTFP | 2005-02-01 | 2009-01-01 |
 | [F 1 05.04](F%201%2005.04%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20des%20membres%20du%20corps%20de%20police%20%28RComPol%29.md) | Règlement instituant une commission paritaire des membres du corps de police | RComPol | 2005-06-07 | 2006-02-28 |
@@ -36,7 +36,7 @@
 | [F 1 30.03](F%201%2030.03%20R%C3%A8glement%20concernant%20la%20commission%20consultative%20sur%20les%20violences%20domestiques%20%28RComVD%29.md) | Règlement concernant la commission consultative sur les violences domestiques | RComVD | 2007-06-07 | 2007-06-07 |
 | [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28LOPP%29.md) | Loi sur l’organisation des établissements et le statut du personnel pénitentiaires | LOPP | 2001-12-22 | 2009-01-01 |
 | [F 1 50.01](F%201%2050.01%20R%C3%A8glement%20sur%20l%27organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28ROPP%29.md) | Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires | ROPP | 2002-05-09 | 2009-01-01 |
-| [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2005-08-06 |
+| [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2009-10-31 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l’identification des détenus | RID | 1994-01-01 | 2006-02-28 |
 | [F 1 50.08](F%201%2050.08%20R%C3%A8glement%20relatif%20aux%20%C3%A9tablissements%20ouverts%20ou%20ferm%C3%A9s%20d%E2%80%99ex%C3%A9cution%20des%20peines%20et%20des%20sanctions%E2%80%A6%20%28REPSD%29.md) | Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires | REPSD | 1996-06-06 | 2007-07-31 |
 | [F 1 50.16](F%201%2050.16%20R%C3%A8glement%20du%20quartier%20carc%C3%A9ral%20psychiatrique%20%28RQCP%29.md) | Règlement du quartier carcéral psychiatrique | RQCP | 1994-01-01 | 2006-02-28 |

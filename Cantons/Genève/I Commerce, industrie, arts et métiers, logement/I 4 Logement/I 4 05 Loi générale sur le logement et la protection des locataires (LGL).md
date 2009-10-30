@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2009-01-13"
+version_date: "2009-10-31"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -34,13 +34,17 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 3 L’Etat instaure un contrôle des loyers sur tous les logements ou locaux construits par ou avec l’aide de l’Etat de Genève. (25) Les logements et les locaux situés dans des immeubles construits avec l’aide de l’Etat au sens de l’alinéa 2, lettre b, sont soumis à ce contrôle aussi longtemps qu’ils bénéficient de cette aide; ceux construits en vertu de l’alinéa 2, lettre c, et ceux visés à l’article 2 de la loi du 21 juin 1991 au bénéfice d’un capital de dotation fourni par l’Etat sont soumis à un contrôle permanent des loyers tant qu’ils sont propriété de l’Etat, de corporations de droit public ou d’un organisme visé à l’article 2 de la loi du 21 juin 1991.(16)
 
-## Chapitre II Acquisition de terrains
+## Chapitre II Acquisition de terrains et de biens-fonds immobiliers(37)
 
 ### Section 1 En général
 
-#### Art. 2 Politique d’acquisition <a id="art-2"></a>
+#### Art. 2(37) Politique d’acquisition <a id="art-2"></a>
 
-L’Etat et les communes, dans le cadre de leur politique générale d’acquisition de terrains, disposent, outre la possibilité d’achat de gré à gré, du droit de préemption légal et d’expropriation qui leur est conféré par la présente loi aux fins de construction de logements d’utilité publique.
+L'Etat et les communes, dans le cadre de leur politique générale d'acquisition de terrains et de biens-fonds immobiliers qui peuvent être affectés à la construction de logements, disposent, outre la possibilité d'achat de gré à gré, du droit de préemption légal et d'expropriation qui leur est conféré par la présente loi aux fins de construction de logements d'utilité publique.
+
+#### Art. 2A(37) Fonds propre affecté pour la construction de logements d'utilité publique <a id="art-2a"></a>
+
+1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. Le droit de préemption ne peut s’exercer qu’aux fins de construction de logements au sens de la présente loi. 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement. 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton. 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains, construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique. 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office du logement, qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département. 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs. 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants. 8 En cas de situation particulière : –    le Conseil d'Etat peut temporairement s'écarter de cette proportion; –    le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
 
 ### Section 2 Droit de préemption
 
@@ -510,7 +514,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 #### Art. 44(13) Réclamation du locataire <a id="art-44"></a>
 
-1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42 et plus particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25) 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s’il s’y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu’il soit ou non intervenu. 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7. 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours. 5 Si le bail porte sur des locaux commerciaux, les voies de recours sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 56A à 56D de la loi genevoise sur l’organisation judiciaire.(25)
+1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42 et plus particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25) 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s’il s’y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu’il soit ou non intervenu. 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7. 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours. 5 Si le bail porte sur des locaux commerciaux, les voies de recours sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 56M à 56P de la loi sur l’organisation judiciaire, du 22 novembre 1941.(25)
 
 ### Section 2 Autres domaines de protection
 
@@ -558,9 +562,7 @@ Immeubles 1 Les immeubles édifiés antérieurement au 1er janvier 1978, au bén
 3 (36) 4 Les immeubles construits en vertu de la loi concernant l’attribution de subventions pour la construction et la transformation de maisons d’accueil pour personnes âgées, du 30 juin 1967, ne bénéficiant pas d’une autre aide de l’Etat en faveur du logement, ne sont pas soumis aux dispositions de la présente loi. Aide de l’Etat 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 
 - a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
-- b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
-
-6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
+- b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9) 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -570,81 +572,82 @@ Immeubles 1 Les immeubles édifiés antérieurement au 1er janvier 1978, au bén
 
 Modifications et commentaires:
 
-| 1. n.t. : 48 | 19.05.1978 | 01.07.1978 |
-|---|---|---|
-| 2. n.t. : 25-26 | 18.01.1979 | 03.03.1979 |
-| a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389) | 14.03.1980 | 14.03.1980 |
-| 3. n. : 41/2b 4° | 08.05.1980 | 28.06.1980 |
-| 4. n.t. : 51 | 19.06.1980 | 01.09.1980 |
-| 5. n.t. : 35/2 | 07.05.1981 | 01.01.1982 |
-| 6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2; | 25.06.1981 | 01.08.1981 |
+1\. n.t. : 48 19.05.1978 01.07.1978
 
-n.t. : 16/2, 30, 31
+2\. n.t. : 25-26 18.01.1979 03.03.1979
 
-| 7. n.t. : 37 | 19.03.1982 | 15.05.1982 |
-|---|---|---|
-| 8. n.t. : 29/1, 31/1, 39 | 24.06.1982 | 01.01.1983 |
-| 9. n. : 42/1 phr. 2; | 24.03.1983 | 28.05.1983 |
+a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389) 14.03.1980 14.03.1980
 
-n.t. : 23/2, 24/1c, 24/2, 51/5b; a. : 24/3, 51/5c
+3\. n. : 41/2b 4° 08.05.1980 28.06.1980
 
-| b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a) | 10.03.1985 | 30.03.1985 |
-|---|---|---|
-| 10. n. : 26/d, 32A, 37A; n.t. : 27 | 19.04.1985 | 01.06.1985 |
-| 11. n.t. : 23/1a | 20.03.1986 | 24.05.1986 |
-| 12. n. : 23A | 27.11.1986 | 24.01.1987 |
+4\. n.t. : 51 19.06.1980 01.09.1980
+
+5\. n.t. : 35/2 07.05.1981 01.01.1982
+
+6\. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2; 25.06.1981 01.08.1981 n.t. : 16/2, 30, 31
+
+7\. n.t. : 37 19.03.1982 15.05.1982
+
+8\. n.t. : 29/1, 31/1, 39 24.06.1982 01.01.1983
+
+9\. n. : 42/1 phr. 2; 24.03.1983 28.05.1983 n.t. : 23/2, 24/1c, 24/2, 51/5b; a. : 24/3, 51/5c
+
+b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a) 10.03.1985 30.03.1985
+
+10\. n. : 26/d, 32A, 37A; n.t. : 27 19.04.1985 01.06.1985
+
+11\. n.t. : 23/1a 20.03.1986 24.05.1986
+
+12\. n. : 23A 27.11.1986 24.01.1987
 
 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
 
-| 13. n.t. : 42/3-7, 43-44 | 05.06.1987 | 01.08.1987 |
-|---|---|---|
-| 14. n.t. : 23 | 23.02.1989 | 22.04.1989 |
-| 15. n.t. : 42/7 | 17.01.1991 | 01.07.1991 |
-| 16. n.t. : 1/3 | 21.06.1991 | 17.08.1991 |
-| 17. n.t. : 23A | 13.09.1991 | 09.11.1991 |
-| 18. n. : 31C/1d-e, 39/3, chap. IIIA, | 18.06.1992 | 01.10.1992 |
+13\. n.t. : 42/3-7, 43-44 05.06.1987 01.08.1987
 
-section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B-39C; n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50; a. : 30/4, 31/5, 32
+14\. n.t. : 23 23.02.1989 22.04.1989
 
-| 19. n.t. : 13 | 15.10.1992 | 01.01.1994 |
-|---|---|---|
-| 20. n.t. : 3/1-2, 4/1-2, 5 | 11.02.1993 | 17.04.1993 |
-| 21. n. : 23B, 24/1d, 30A; | 13.10.1995 | 09.12.1995 |
+15\. n.t. : 42/7 17.01.1991 01.07.1991
 
-n.t. : 16, 25/a, 26/d, 30/1, 31A
+16\. n.t. : 1/3 21.06.1991 17.08.1991
 
-| 22. n.t. : 13 | 20.02.1998 | 25.04.1998 |
-|---|---|---|
-| 23. n. : 15/2, 39A/3; | 11.06.1999 | 01.01.2000 |
+17\. n.t. : 23A 13.09.1991 09.11.1991
 
-n.t. : 5/1d phr. 1, 5/2d; a. : 5/6, 43/4, 44/5
+18\. n. : 31C/1d-e, 39/3, chap. IIIA, 18.06.1992 01.10.1992 section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B-39C; n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50; a. : 30/4, 31/5, 32
 
-| 24. n.t. : 31C/1a | 22.09.2000 | 01.01.2001 |
-|---|---|---|
-| 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3; | 17.11.2000 | 11.01.2001 |
+19\. n.t. : 13 15.10.1992 01.01.1994
 
-n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/2- 3, 31C/1a, 31C/1e, 34/1, 35/2, 37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45; a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40,
+20\. n.t. : 3/1-2, 4/1-2, 5 11.02.1993 17.04.1993
 
-| 26. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A-13B; | 30.08.2001 | 27.10.2001 |
-|---|---|---|
+21\. n. : 23B, 24/1d, 30A; 13.10.1995 09.12.1995 n.t. : 16, 25/a, 26/d, 30/1, 31A
 
-n.t. : 10-11, 12-13, 14; a. : section 5 du chap. II
+22\. n.t. : 13 20.02.1998 25.04.1998
 
-| 27. n. : chap. IIIB, 39D-39E; n.t. : 37/3 | 30.08.2001 | 27.10.2001 |
-|---|---|---|
-| 28. n. : section 2 du chap. IIA, 14A-14G | 05.10.2001 | 01.12.2001 |
-| 29. n. : 10/2h, 11/4; n.t. : 13/1 | 23.01.200444 20.03.2004 |
-| 30. n. : 34/4 | 07.10.200551 10.12.2005 |
-| 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; | 17.02.200652 29.04.2006 |
+23\. n. : 15/2, 39A/3; 11.06.1999 01.01.2000 n.t. : 5/1d phr. 1, 5/2d; a. : 5/6, 43/4, 44/5
 
-n.t. : 14F/1
+24\. n.t. : 31C/1a 22.09.2000 01.01.2001
 
-32\. n.t. : 4/3 20.05.200757 19.06.2007
+25\. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3; 17.11.2000 11.01.2001 n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/2-3, 31C/1a, 31C/1e, 34/1, 35/2, 37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45; a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40,
 
-33\. n.t. : 15/2 16.12.200759 29.01.2008
+26\. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A-13B; 30.08.2001 27.10.2001 n.t. : 10-11, 12-13, 14; a. : section 5 du chap. II
 
-34\. n.t. : 14B/1, 27 14.03.200864 13.01.2009
+27\. n. : chap. IIIB, 39D-39E; n.t. : 37/3 30.08.2001 27.10.2001
 
-35\. n.t. : 36 26.06.200864 01.01.2009
+28\. n. : section 2 du chap. IIA, 14A-14G 05.10.2001 01.12.2001
 
-36\. a. : 51/2h, 51/3 10.10.200864 13.12.2008
+29\. n. : 10/2h, 11/4; n.t. : 13/1 23.01.2004 20.03.2004
+
+30\. n. : 34/4 07.10.2005 10.12.2005
+
+31\. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; 17.02.2006 29.04.2006 n.t. : 14F/1
+
+32\. n.t. : 4/3 20.05.2007 19.06.2007
+
+33\. n.t. : 15/2 16.12.2007 29.01.2008
+
+34\. n.t. : 14B/1, 27 14.03.2008 13.01.2009
+
+35\. n.t. : 36 26.06.2008 01.01.2009
+
+36\. a. : 51/2h, 51/3 10.10.2008 13.12.2008
+
+37\. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009

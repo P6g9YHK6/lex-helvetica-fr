@@ -4,7 +4,7 @@ nr: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 short: "LSD"
 link: "https://www.lexfind.ch/fe/de/tol/31460"
-version_date: "2006-05-30"
+version_date: "2009-10-31"
 type: "Loi"
 in_force_since: "2003-08-23"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Les salles qui présentent occasionnellement des spectacles ou des divertissemen
 
 #### Art. 6 Interdiction de fumer <a id="art-6"></a>
 
-1 Il est interdit de fumer dans les salles de spectacles et de divertissements. 2 Cette interdiction est portée à la connaissance du public par voie d'affichage et tout autre moyen adéquat. 3 Le Conseil d'Etat est habilité à déroger à l'alinéa 1, pour autant que la construction et les matériaux utilisés présentent toute garantie, et notamment pour les spectacles ou divertissements en plein air.
+1 Il est interdit de fumer dans les salles de spectacles et de divertissements. 2 Le Conseil d'Etat est habilité à déroger à l'alinéa 1 pour les spectacles ou divertissements en plein air, pour autant que la construction et les matériaux utilisés présentent toute garantie.(5)
 
 #### Art. 7 Publicité en faveur de l'alcool et du tabac <a id="art-7"></a>
 
@@ -254,3 +254,4 @@ n.t. : 9/a, 17, 22/1, 33/1, 38, 41; a. : chap. III du titre II, 16, 32
 
 | 4. n.t. : rectification selon 7C/1, B 2 05 (8, 19) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
+| 5. n.t. : 6/2; a. : 6/2 (d. : 6/3 >> 6/2) | 22.01.2009 | 31.10.2009 |
