@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2009-01-13"
+version_date: "2009-10-31"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -611,7 +611,7 @@ Un député peut en tout temps interrompre le débat pour inviter le bureau à f
 
 ### Art. 89 Communications entre la salle et les tribunes <a id="art-89"></a>
 
-1 Tout échange de parole ou autre communication directe des députés, conseillers d’Etat ou fonctionnaires avec les personnes placées aux tribunes (public et journalistes) est interdit. Interdiction 2 Pendant les séances, il est interdit de fumer dans la salle du Grand Conseil et aux tribunes. (19)
+Tout échange de parole ou autre communication directe des députés, conseillers d’Etat ou fonctionnaires avec les personnes placées aux tribunes (public et journalistes) est interdit.
 
 ### Art. 90 Rappel à l’ordre <a id="art-90"></a>
 
@@ -777,7 +777,7 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 
 ### Art. 115 Elus <a id="art-115"></a>
 
-1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative. 2 Les bulletins blancs et les bulletins nuls ne comptent pas dans le calcul de cette majorité. 3 Si le nombre de candidats ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux qui ont obtenu le plus de voix. 4 Si le scrutin doit pourvoir à des offices différents, la majorité absolue est calculée séparément. Election tacite 5 Les candidats sont élus tacitement si leur nombre est égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil. (19)
+1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative. 2 Les bulletins blancs et les bulletins nuls ne comptent pas dans le calcul de cette majorité. 3 Si le nombre de candidats ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux qui ont obtenu le plus de voix. 4 Si le scrutin doit pourvoir à des offices différents, la majorité absolue est calculée séparément. 5 Les candidats sont élus tacitement si leur nombre est égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil. (19)
 
 ### Art. 116 Egalité entre candidats <a id="art-116"></a>
 
@@ -953,7 +953,7 @@ La proposition de motion est inscrite à l’ordre du jour de la première sessi
 
 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de motion, à moins qu’il ne décide de la renvoyer encommission.
 
-### Art. 148 Conseil d’Etat <a id="art-148"></a>
+### Art. 148 Conseil d'Etat <a id="art-148"></a>
 
 1 Si, après avoir été adoptée, la motion est renvoyée au Conseil d’Etat, ce dernier doit présenter au Grand Conseil un rapport écrit, dans un délai de 6 mois à compter de la date de la décision de celui-ci, en motivant son refus s’il n’adhère pas à la proposition. 2 Le Grand Conseil prend acte de ce rapport. 3 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat de lui fournir un rapport complémentaire.
 
@@ -1796,3 +1796,5 @@ Modifications :
 81\. n.t. : 2/r, 29A/5, 120/6, 186/2a, 209 (note), 209/1; 18.09.2008 01.01.2009 a. : 2/n, 49/b, 87, 95/1b 8°, chap. XIV du titre III, 175, 180/1b, 182/1a, section 11 du chap. II du titre IV, 218, 219
 
 82\. n. : 230A/6 14.11.2008 13.01.2009
+
+83\. a. : 89/2 22.01.2009 31.10.2009
