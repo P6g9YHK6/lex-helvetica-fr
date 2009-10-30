@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2009-04-28"
+version_date: "2009-10-31"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -64,7 +64,7 @@ Le secrétaire général du département, placé sous les ordres directs du cons
 
 5bis Si le contrevenant ne paie pas l'amende d'ordre, l'engagement de la procédure ordinaire est de la compétence du Service des contraventions, qui procède alors au recouvrement, à moins que le Conseil d'Etat ne délègue en tout ou partie ces tâches aux communes, avec l'accord de ces dernières, pour les amendes d'ordre infligées sur leur territoire par leurs agents de sécurité municipaux et leurs agents municipaux. Cette délégation de compétence peut être temporaire. Les articles 212 à 216 du code de procédure pénale s'appliquent(43). Compétence matérielle 6 Le Conseil d’Etat fixe, en accord avec chaque commune concernée :
 
-- a) les prescriptions cantonales de police que les agents de sécurité municipaux sont habilités à faire appliquer, par délégation de pouvoir de l’Etat, relevant de : 1° la tranquillité publique et l’exercice des libertés publiques; 2° l’affichage public; 3° la circulation routière; 4° l’exercice des professions permanentes, ambulantes et temporaires; 5° la propreté, la salubrité et la sécurité publiques; 6° les enseignes et les réclames; 7° la police rurale; 8° les mesures à prendre pour combattre les épizooties; 9° la surveillance des chiens;
+- a) les prescriptions cantonales de police que les agents de sécurité municipaux sont habilités à faire appliquer, par délégation de pouvoir de l’Etat, relevant de : 1° la tranquillité publique et l’exercice des libertés publiques, 2° l’affichage public, 3° la circulation routière, 4° l’exercice des professions permanentes, ambulantes et temporaires, 5° la propreté, la salubrité et la sécurité publiques, 6° l'interdiction de fumer dans les lieux publics, (50) 7° les enseignes et les réclames,(50) 8° la police rurale,(50) 9° les mesures à prendre pour combattre les épizooties, (50) 10° la surveillance des chiens; (50)
 - b) les prescriptions fédérales sur la circulation routière que les agents de sécurité municipaux sont habilités à faire appliquer;
 - c) les prescriptions fédérales sur la circulation routière régissant les véhicules en stationnement que les agents municipaux sont habilités à faire appliquer. Contestation
 
@@ -171,9 +171,9 @@ Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, e
 
 #### Art. 22(47) <a id="art-22"></a>
 
-### Chapitre IVA(50) Mesures d’éloignement
+### Chapitre IVA(51) Mesures d’éloignement
 
-#### Art. 22A(50) Motifs <a id="art-22a"></a>
+#### Art. 22A(51) Motifs <a id="art-22a"></a>
 
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 
@@ -182,7 +182,7 @@ La police peut éloigner une personne d’un lieu ou d’un périmètre détermi
 - c) elle se livre à la mendicité;
 - d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 
-#### Art. 22B(50) Décision <a id="art-22b"></a>
+#### Art. 22B(51) Décision <a id="art-22b"></a>
 
 1 La police peut signifier verbalement une mesure d’éloignement valable 24 heures et conduire la personne hors du lieu ou du périmètre concerné. 2 Lorsque les circonstances le justifient, notamment parce que la personne a violé une mesure d’éloignement signifiée verbalement, la police peut la conduire dans un poste ou un bureau de police pour lui notifier une décision écrite. 3 La décision écrite, prononcée par un officier de police, doit mentionner :
 
@@ -193,7 +193,7 @@ La police peut éloigner une personne d’un lieu ou d’un périmètre détermi
 - e) l’indication selon laquelle la décision peut, dans les 30 jours, faire l’objet d’un recours au Tribunal administratif;
 - f) l’indication selon laquelle la décision est toutefois exécutoire nonobstant recours.
 
-#### Art. 22C(50) Effet suspensif <a id="art-22c"></a>
+#### Art. 22C(51) Effet suspensif <a id="art-22c"></a>
 
 La décision écrite est immédiatement exécutoire nonobstant recours. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
 
@@ -513,4 +513,5 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 | 47. a. : 22 | 26.06.2008 | 01.11.2008 |
 | 48. n.t. : 25A/6, 27/4, 40, 40A | 18.09.2008 | 01.01.2009 |
 | 49. n.t. : 43C/3, 47 | 13.11.2008 | 01.01.2009 |
-| 50. n. : chap. IVA, 22A, 22B, 22C | 19.02.2009 | 28.04.2009 |
+| 50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6° | 22.01.2009 | 31.10.2009 |
+| 51. n. : chap. IVA, 22A, 22B, 22C | 19.02.2009 | 28.04.2009 |
