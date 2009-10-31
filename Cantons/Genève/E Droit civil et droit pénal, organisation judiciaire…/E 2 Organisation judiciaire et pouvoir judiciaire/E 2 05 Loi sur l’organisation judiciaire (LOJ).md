@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2009-03-31"
+version_date: "2009-11-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -448,7 +448,7 @@ Le Tribunal administratif se compose de 5 juges, dont un président et un vice-p
 
 ##### Art. 56B(108) Exclusion du recours <a id="art-56b"></a>
 
-1 Le recours au Tribunal administratif n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours. 2 Il n'est pas recevable contre les décisions du Tribunal cantonal des assurances sociales, ainsi que contre les décisions de la Cour d'appel de la magistrature. (145) 3 Il n'est pas non plus recevable contre les décisions du Conseil d'Etat portant sur la levée ou le refus de levée du secret de fonction d'un de ses membres ou anciens membres, en raison de leur caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral.(145)
+1 Le recours au Tribunal administratif n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours. 2 Il n'est pas recevable contre les décisions du Tribunal cantonal des assurances sociales, ainsi que contre les décisions de la Cour d'appel de la magistrature. (145) 3 Il n'est pas non plus recevable contre les décisions du Conseil d'Etat et du Grand Conseil portant sur la levée du secret de fonction d'un de leurs membres ou anciens membres, en raison de leur caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral.(148)
 
 ##### Art. 56C(119) <a id="art-56c"></a>
 
@@ -722,31 +722,52 @@ Si les tribunaux et le parquet ne peuvent se compléter de la manière indiquée
 
 Sans préjudice des règles relatives à l’organisation intérieure et au fonctionnement des tribunaux et sous réserve des compétences disciplinaires du Conseil supérieur de la magistrature, le Conseil d’Etat veille à ce que les tribunaux remplissent leurs fonctions avec exactitude. Les magistrats du pouvoir(45) judiciaire sont soumis pendant la durée de leur charge à la surveillance d’un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont déterminées par la loi.
 
-### Titre III Organisation intérieure et fonctionnement du pouvoir judiciaire(111)
+### Titre III Organisation administrative et fonctionnement du pouvoir judiciaire(148)
 
-#### Art. 75A(111) <a id="art-75a"></a>
+#### Art. 75A(148) <a id="art-75a"></a>
 
-1 L’organisation et la gestion des moyens administratifs dévolus au fonctionnement du pouvoir judiciaire sont assurées par une commission de gestion. 2 La commission de gestion choisit le personnel des services centraux et des greffes. Ce personnel lui est rattaché hiérarchiquement, soit par délégation au secrétaire général du Pouvoir judiciaire. Il est géré administrativement par l’office du personnel de l’Etat sur délégation de la commission de gestion. Il lui est appliqué le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. La commission de gestion exerce les compétences conférées au chef du département en matière disciplinaire par la loi générale précitée. L’acte formel d’engagement et de nomination du personnel, le retour d’un fonctionnaire au statut d’employé en période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d’Etat, sur préavis de la commission de gestion. 3 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l’objet d’une inscription annuelle au budget de l’Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l’approbation du budget de l’Etat et conformément à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. La proposition de la commission de gestion est soumise à l’approbation du Conseil d’Etat. Elle est intégrée au projet de budget général de l’Etat sous un chapitre séparé du projet de budget du département des institutions.(131) Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget. 4 La commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
+1 L'organisation et la gestion administratives du pouvoir judiciaire sont assurées par une commission de gestion composée :
 
-- a) coordonner l’usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
-- b) surveiller le fonctionnement des services centraux et des greffes;
-- c) établir le compte rendu annuel de l’administration et des finances du pouvoir judiciaire;
-- d) veiller à ce que les magistrats du pouvoir judiciaire puissent compléter leur formation professionnelle, en obtenant si nécessaire des décharges nécessaires à cet effet; (143)
-- e) donner au Conseil supérieur de la magistrature un préavis sur les demandes de modification de leur taux d’activité présentées par les magistrats;
-- f) valider les élections des présidents et vice-président des juridictions;
-- g) lever le secret de fonction du personnel des services centraux et des greffes.
+- a)   du procureur général, qui la préside;
+- b)   d'un magistrat d'une juridiction civile;
+- c)   d'un magistrat d'une juridiction pénale;
+- d)   d'un magistrat d'une juridiction administrative;
+- e)   d'un membre du personnel du pouvoir judiciaire. 2 Les magistrats mentionnés à l'alinéa 1, lettres b, c et d, sont élus par la conférence des présidents de juridiction, pour 3 ans, selon le système majoritaire prévu pour la désignation des présidents de juridiction. Ils peuvent être reconduits une fois. Ils sont choisis parmi les magistrats exerçant une charge à plein temps. 3 Le membre du personnel du pouvoir judiciaire est élu pour 3 ans à bulletins secrets selon le système majoritaire prévu par la législation genevoise sur les droits politiques et est rééligible une fois. Il est choisi parmi les membres du personnel du pouvoir judiciaire exerçant une activité à plein temps. Peuvent participer au vote les membres du personnel qui, au 31 décembre de l'année précédant l'élection, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins. 4 La commission de gestion édicte son règlement de fonctionnement.
 
-#### Art. 75B(97) <a id="art-75b"></a>
+#### Art. 75B(148) <a id="art-75b"></a>
 
-1 La commission de gestion est composée du procureur général, qui la préside, des présidents de la Cour de justice, du Tribunal administratif, de la Cour de cassation, du Tribunal de première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse, du Tribunal cantonal des assurances sociales, de la commission de surveillance des offices des poursuites et des faillites et de l'un des présidents de la Chambre d'appel des prud'hommes, désigné par la Cour de justice, ainsi que de deux fonctionnaires ayant le droit de vote au sens de l'alinéa 5.(119) 2 En cas d’empêchement, le procureur général est remplacé par un procureur, les présidents par leur vice-président ou par un autre membre de la même juridiction, désigné par eux, le fonctionnaire élu par le candidat suivant de sa liste ou à défaut, par un fonctionnaire éligible désigné par la majorité absolue des signataires de sa liste. En cas d’empêchement du procureur général, la commission est présidée par le président de la Cour de justice.(111) 3 Le secrétaire général assiste aux séances de la commission, avec voix consultative. (111) 4 Les deux fonctionnaires du pouvoir judiciaire sont élus pour 2 ans au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l’exception de la disposition concernant le cumul. Ils perdent leur qualité s’ils cessent leur activité au service du pouvoir judiciaire. 5 Ont le droit de vote pour élire ces 2 fonctionnaires les membres du personnel du pouvoir judiciaire nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur période probatoire et qui doivent au moins la moitié de leur temps à leur fonction.
+1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département des institutions. Si le Conseil d'Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget. 2 La commission de gestion coordonne de manière rationnelle et efficace l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire. 3 Elle organise le contrôle de gestion et l'audit internes .
 
 #### Art. 75C(111) <a id="art-75c"></a>
 
 La commission de gestion peut déléguer partie de ses tâches à un bureau de trois membres, choisis en son sein, assistés du secrétaire général.
 
-#### Art. 75D(111) <a id="art-75d"></a>
+#### Art. 75D(148) <a id="art-75d"></a>
 
-Le secrétaire général assure l’exécution des décisions de la commission de gestion.
+La commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi ou qui ne relèvent pas de la compétence du conseil supérieur de la magistrature ou de la conférence des présidents de juridiction.
+
+#### Art. 75E(148) <a id="art-75e"></a>
+
+1 La commission de gestion est assistée par le secrétaire général du pouvoir judiciaire . 2 Le secrétaire général du pouvoir judiciaire est choisi par la commission de gestion sur préavis de la conférence des présidents de juridiction. 3 Il est chargé :
+
+- a)   de diriger le personnel du pouvoir judiciaire;
+- b)   de la préparation des projets de budget de fonctionnement, de comptes et de rapport de gestion du pouvoir judicaire;
+- c)   d'assurer l'exécution des décisions de la commission de gestion;
+- d)   d'assurer le secrétariat et l'exécution des décisions de la conférence des présidents de juridiction;
+- e)   de toute autre tâche déléguée par la commission de gestion et la conférence des présidents de juridiction. 4 Il assiste, avec voix consultative, aux séances de la commission de gestion et de la conférence des présidents de juridiction.
+
+#### Art. 75F(148) <a id="art-75f"></a>
+
+1 La conférence des présidents de juridiction est composée du procureur général, et des présidents de la Cour de cassation, de la Cour de justice, du Tribunal administratif, du Tribunal cantonal des assurances sociales, du Tribunal de première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse et de la commission de surveillance des offices des poursuites et des faillites. 2 En cas d'empêchement, le procureur général est remplacé par un procureur et les présidents de juridiction par leur vice-président. 3 La conférence des présidents de juridiction est chargée :
+
+- a)   d'élire les magistrats siégeant à la commission de gestion;
+- b)   de préaviser le choix du secrétaire général du pouvoir judiciaire;
+- c)   de veiller à la formation continue des magistrats du pouvoir judiciaire, en leur accordant si nécessaire des décharges à cet effet;
+- d)   de mettre en place un système d'évaluation de l'activité des juridictions. 4 La conférence des présidents de juridiction édicte son règlement de fonctionnement. Elle élit son président parmi ses membres.
+
+#### Art. 75G(148) <a id="art-75g"></a>
+
+Le secret de fonction couvre les délibérations et les votes intervenant à l'occasion des séances de la commission de gestion et de la conférence des présidents de juridiction.
 
 #### Art. 76(106) <a id="art-76"></a>
 
@@ -877,7 +898,7 @@ Dans tous les cas la récusation est non recevable :
 
 #### Art. 99(49) <a id="art-99"></a>
 
-1 Le président ou vice-président convoque les membres de la juridiction, qui décide après avoir pris connaissance des observations du Ministère public et du juge dont la récusation est demandée. Il ne peut être fait aucun autre acte de procédure. 2 Si la récusation est dirigée contre le procureur général, la décision est prise par la Cour de cassation. (99) 3 Si la récusation est dirigée contre un juge du Tribunal des baux et loyers, la décision est prise par une chambre de ce tribunal désignée par le président du Tribunal de première instance et composée de juges n’ayant pas connu de la cause.(99) 4 Les décisions sont rendues à huis clos. Elles ne sont pas susceptibles de recours. (99)
+1 Le président ou vice-président convoque les membres de la juridiction, qui décide après avoir pris connaissance des observations du Ministère public et du juge dont la récusation est demandée. Il ne peut être fait aucun autre acte de procédure. 2 Si la récusation est dirigée contre le procureur général, la décision est prise par la Cour de cassation. (99) 3 Si la récusation est dirigée contre un juge du Tribunal des baux et loyers, la décision est prise par une chambre de ce tribunal désignée par le président du Tribunal de première instance et composée de juges n’ayant pas connu de la cause.(99) 4 Les décisions sont rendues à huis clos. Elles ne sont pas susceptibles de recours, sauf en matière de droit public. (148)
 
 #### Art. 100 <a id="art-100"></a>
 
@@ -918,7 +939,7 @@ Les expéditions des jugements sont revêtues du sceau du tribunal qui les a ren
 
 #### Art. 108(97) <a id="art-108"></a>
 
-1 Chaque année, au plus tard à mi-février, les tribunaux établissent un rapport de leurs activités pour l’année écoulée, comportant l’indication du nombre de leurs opérations et les informations utiles à en expliquer la marche. 2 Les rapports sont soumis à la commission de gestion, qui les complète par ses propres observations et ses remarques et par un rapport sur la marche des services centraux du pouvoir judiciaire. Le rapport général est ensuite transmis au Conseil d’Etat.
+1 Chaque année, au plus tard à mi-février, les tribunaux établissent un rapport de leurs activités pour l’année écoulée, comportant l’indication du nombre de leurs opérations et les informations utiles à en expliquer la marche. 2 Les rapports sont remis à la commission de gestion, qui les complète par ses propres observations et ses remarques et par un rapport sur le fonctionnement des services centraux et des greffes du pouvoir judiciaire. Le rapport général, constituant le compte rendu de l'activité des tribunaux, est transmis au Conseil d’Etat et au Grand Conseil.(148)
 
 #### Art. 109 <a id="art-109"></a>
 
@@ -937,9 +958,7 @@ Le rapport des juges de paix contient notamment l’indication :
 - a) du nombre et de la nature des actes de juridiction volontaire;
 - b) du nombre des conciliations opérées par eux.
 
-#### Art. 111(19) <a id="art-111"></a>
-
-Le Conseil d’Etat donne connaissance au Grand Conseil des tableaux et des rapports qui lui ont été adressés par les tribunaux et les juges de paix, en même temps qu’il lui présente le compte rendu visé à l’alinéa 2 de l’article 117 de la constitution de la République et canton de Genève, du 24 mai 1847.
+#### Art. 111(148) <a id="art-111"></a>
 
 ### Titre IV Greffiers
 
@@ -1523,3 +1542,6 @@ n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a; a. :
 | 146. n.t. : 56D | 09.10.2008 | 13.12.2008 |
 |---|---|---|
 | 147. n. : 65A | 23.01.2009 | 31.03.2009 |
+| 148. n. : 75E, 75F, 75G; | 26.06.2009 | 01.11.2009 |
+
+n.t. : 56B/3, titre III de la 2e partie, 75A, 75B, 75D, 99/4, 108/2; a. : 111
