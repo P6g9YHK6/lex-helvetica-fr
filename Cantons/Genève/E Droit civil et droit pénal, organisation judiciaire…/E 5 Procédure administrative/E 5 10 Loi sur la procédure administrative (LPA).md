@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2009-01-01"
+version_date: "2009-11-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -422,13 +422,15 @@ Le recours n’est en outre pas recevable contre :
 
 #### Art. 60 Qualité pour recourir <a id="art-60"></a>
 
-Ont qualité pour recourir :
+1 Ont qualité pour recourir :
 
 - a) les parties à la procédure qui a abouti à la décision attaquée;
 - b) toute personne qui est touchée directement par une décision et a un intérêt personnel digne de protection à ce qu’elle soit annulée ou modifiée;
 - c) le Conseil d’Etat, s’agissant de décisions émanant des organes des communes, établissements et corporations de droit public, en tant qu’il allègue un conflit de compétence;
 - d) les organes compétents des communes, établissements et corporations de droit public lorsqu’ils allèguent une violation de l’autonomie que leur garantit la loi et la constitution;
 - e) les autorités, personnes et organisations auxquelles la loi reconnaît le droit de recourir.
+
+2 Lorsque la loi prévoit plus d'une instance cantonale de recours, l'autorité administrative a qualité pour recourir devant la juridiction administrative supérieure. (16)
 
 #### Art. 61 Motifs du recours <a id="art-61"></a>
 
@@ -672,3 +674,6 @@ n.t. : 9/1, 15/2b
 |---|---|---|
 
 n.t. : 7, 15/2b, 57/c, 63/3, 63/4, 63/5, 86, 89C/c; a. : 58
+
+| 16. n. : 60/2 | 26.06.2009 | 01.11.2009 |
+|---|---|---|
