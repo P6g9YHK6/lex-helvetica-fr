@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [173.320.3](173.320.3%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20administratifs%20du%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral%20%28REmol-TAF%29.md) | Règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral (REmol-TAF) | REmol-TAF | 2008-06-01 | 2008-06-01 ([RO 2008 2217](https://fedlex.data.admin.ch/eli/oc/2008/322)) |
 | [173.320.4](173.320.4%20R%C3%A8glement%20du%20Tribunal%20administratif%20f%C3%A9d%C3%A9ral%20relatif%20%C3%A0%20l%27information.md) | Règlement du 21 février 2008 du Tribunal administratif fédéral relatif à l'information |  | 2008-06-01 | 2008-06-01 ([RO 2008 2221](https://fedlex.data.admin.ch/eli/oc/2008/323)) |
 | [173.321](173.321%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20relative%20aux%20postes%20de%20juge%20pr%C3%A8s%20le%20Tribunal%20administratif%E2%80%A6%20%282005%29.md) | Ordonnance de l'Assemblée fédérale du 17 juin 2005 relative aux postes de juge près le Tribunal administratif fédéral |  | 2007-01-01 | 2009-07-01 ([RO 2009 2797](https://fedlex.data.admin.ch/eli/oc/2009/364)) |
+| [173.322](173.322%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20l%27augmentation%20temporaire%20du%20nombre%20de%20postes%20de%20juge%E2%80%A6.md) | Ordonnance de l'Assemblée fédérale du 25 septembre 2009 concernant l'augmentation temporaire du nombre de postes de juge au Tribunal administratif fédéral |  | 2009-11-01 | 2009-11-01 ([RO 2009 5023](https://fedlex.data.admin.ch/eli/oc/2009/579)) |
