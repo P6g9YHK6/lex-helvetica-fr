@@ -4,7 +4,7 @@ nr: "B 4 40"
 title: "Loi sur la statistique publique cantonale"
 short: "LStat"
 link: "https://www.lexfind.ch/fe/de/tol/31467"
-version_date: "2009-01-01"
+version_date: "2009-11-03"
 type: "Loi"
 in_force_since: "2001-08-16"
 source_format: "pdf"
@@ -65,7 +65,7 @@ La loi s’applique aux activités statistiques du canton qui sont :
 - b) ordonner des relevés indirects auprès des services de l’administration cantonale et des institutions ou corporations de droit public;
 - c) se déterminer sur la participation du canton à des enquêtes fédérales.
 
-2  (4) 3 Sur préavis de l’autorité cantonale compétente au sens de l’article 7 de la présente loi, le Conseil d’Etat peut déléguer la compétence d’ordonner des relevés à un département, à une institution ou à une corporation de droit public, ainsi qu’aux membres du corps professoral de l’université (art. 8 de la loi sur l’université, du 26 mai 1973), lorsqu’il s’agit de :
+2 (4) 3 Sur préavis de l’autorité cantonale compétente au sens de l’article 7 de la présente loi, le Conseil d’Etat peut déléguer la compétence d’ordonner des relevés à un département, à une institution ou à une corporation de droit public, ainsi qu’aux membres du corps professoral de l’université (art. 8 de la loi sur l’université, du 26 mai 1973), lorsqu’il s’agit de :
 
 - a) relevés qui ne portent pas sur des données personnelles;
 - b) relevés qui ne concernent qu’un petit nombre d’unités;
@@ -81,7 +81,7 @@ La loi s’applique aux activités statistiques du canton qui sont :
 
 ### Art. 7 Autorité cantonale compétente <a id="art-7"></a>
 
-1 Le Conseil d’Etat désigne comme autorité cantonale compétente (ci-après : autorité compétente) un office cantonal qui est l’organe central spécialisé en matière statistique. Elle est notamment chargée d’assurer la coordination de la statistique cantonale et d’entretenir les relations nécessaires aux niveaux fédéral et régional, de réaliser les principales enquêtes statistiques dans le canton, de gérer, stocker et documenter les informations statistiques cantonales et d’en assurer la diffusion. 2 Le règlement d’exécution précise les fonctions attribuées à l’autorité compétente. 3 L’autorité compétente peut effectuer pour des tiers des travaux de durée limitée, tels que conseils, analyses, recherches, liés à la statistique cantonale, si ces derniers prennent en charge les frais occasionnés ou fournissent le personnel nécessaire. 4 Pour tous les travaux liés à la statistique cantonale, effectués par l’autorité compétente ou réalisés par des tiers, les exigences posées aux articles 3, alinéa 1, 4, alinéa 7, et 12 sont applicables aux mandants. Elles valent également pour les activités statistiques confiées à des tiers.
+1 1 Le Conseil d​Etat désigne comme autorité cantonale compétente (ci-après : autorité compétente) un office cantonal qui est l​organe central spécialisé en matière statistique. Elle est notamment chargée d​assurer la coordination de la statistique cantonale et d​entretenir les relations nécessaires aux niveaux fédéral et régional, de réaliser les principales enquêtes statistiques dans le canton, de gérer, stocker et documenter les informations statistiques cantonales et d​en assurer la diffusion. L'autorité compétente est habilitée à utiliser le numéro d'assuré au sens de l'article 50c de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, dans l'accomplissement de ses tâches légales.(5) 2 Le règlement d’exécution précise les fonctions attribuées à l’autorité compétente. 3 L’autorité compétente peut effectuer pour des tiers des travaux de durée limitée, tels que conseils, analyses, recherches, liés à la statistique cantonale, si ces derniers prennent en charge les frais occasionnés ou fournissent le personnel nécessaire. 4 Pour tous les travaux liés à la statistique cantonale, effectués par l’autorité compétente ou réalisés par des tiers, les exigences posées aux articles 3, alinéa 1, 4, alinéa 7, et 12 sont applicables aux mandants. Elles valent également pour les activités statistiques confiées à des tiers.
 
 ### Art. 8 Coordination <a id="art-8"></a>
 
@@ -162,3 +162,4 @@ n.t. : 15/4, chap. VI; a. : 17
 | 3. n.t. : 18/3 phr. 1 | 29.06.2001 | 16.08.2001 |
 |---|---|---|
 | 4. n.t. : 15/4; a. : 5/2 | 18.09.2008 | 01.01.2009 |
+| 5. n. : 7/1 phr. 3 | 03.04.2009 | 03.11.2009 |
