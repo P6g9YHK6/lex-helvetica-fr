@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 165](https://img.shields.io/badge/Actes-165-A3261F)
+![Actes: 166](https://img.shields.io/badge/Actes-166-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [0.748.127.191.27](0.748.127.191.27%20Accord%20avec%20l%27Alg%C3%A9rie%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281963%29.md) | Accord du 18 juin 1963 entre la Suisse et l'Algérie relatif aux transports aériens réguliers |  | 1967-06-13 | 1967-06-13 ([RO 1967 1101](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.36](0.748.127.191.36%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20relatif%20aux%20services%20a%C3%A9riens%20%28avec%20%C3%A9change%20de%20notes%29.md) | Accord du 2 mai 1956 entre la Confédération suisse et la République fédérale d'Allemagne relatif aux services aériens (avec échange de notes) |  | 1957-06-02 | 1991-07-18 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.54](0.748.127.191.54%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20avec%20la%20R%C3%A9publique%20Argentine%20%281956%29.md) | Accord du 25 janvier 1956 relatif aux transports aériens réguliers entre la Suisse et la République Argentine |  | 1963-02-07 | 1987-12-03 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
+| [0.748.127.191.56](0.748.127.191.56%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282009%29.md) | Accord du 10 novembre 2009 entre le Conseil fédéral suisse et le Gouvernement de la République d'Arménie relatif aux services aériens réguliers (avec annexe) |  | 2009-11-10 | 2009-11-10 ([RO 2010 3795](https://fedlex.data.admin.ch/eli/oc/2010/535)) |
 | [0.748.127.191.63](0.748.127.191.63%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Autriche%20%281949%29.md) | Accord du 19 décembre 1949 relatif aux services aériens entre la Suisse et l'Autriche |  | 1949-12-19 | 1949-12-19 ([RO 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.66](0.748.127.191.66%20Accord%20avec%20l%27%C3%89tat%20de%20Bahre%C3%AFn%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281986%29.md) | Accord du 4 février 1986 entre la Confédération suisse et l'État de Bahreïn relatif au trafic aérien de lignes (avec annexe) |  | 1993-12-25 | 2001-12-08 ([RO 2003 3317](https://fedlex.data.admin.ch/eli/oc/2003/462)) |
 | [0.748.127.191.69](0.748.127.191.69%20Accord%20avec%20la%20R%C3%A9publique%20du%20B%C3%A9larus%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281994%29.md) | Accord du 15 mars 1994 entre la Confédération suisse et la République du Bélarus relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-01 | 1997-04-01 ([RO 2001 1761](https://fedlex.data.admin.ch/eli/oc/2001/276)) |
