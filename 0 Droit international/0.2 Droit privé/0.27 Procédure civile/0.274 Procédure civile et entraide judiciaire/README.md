@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.274.11](0.274.11%20Convention%20relative%20%C3%A0%20la%20proc%C3%A9dure%20civile%20%281905%29.md) | Convention du 17 juillet 1905 relative à la procédure civile |  | 1909-04-27 | 2001-09-14 ([RO 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
 | [0.274.12](0.274.12%20Convention%20relative%20%C3%A0%20la%20proc%C3%A9dure%20civile%20%281954%29.md) | Convention du 1<sup>er</sup> mars 1954 relative à la procédure civile |  | 1957-07-05 | 2009-06-15 ([RO 2009 3637](https://fedlex.data.admin.ch/eli/oc/2009/454)) |
 | [0.274.131](0.274.131%20Convention%20relative%20%C3%A0%20la%20signification%20et%20la%20notification%20%C3%A0%20l%27%C3%A9tranger%20des%20actes%20judiciaires%E2%80%A6%20%281965%29.md) | Convention du 15 novembre 1965 relative à la signification et la notification à l'étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale (avec annexe) |  | 1995-01-01 | 2009-06-15 ([RO 2009 3639](https://fedlex.data.admin.ch/eli/oc/2009/455)) |
 | [0.274.132](0.274.132%20Convention%20sur%20l%27obtention%20des%20preuves%20%C3%A0%20l%27%C3%A9tranger%20en%20mati%C3%A8re%20civile%20ou%20commerciale%20%281970%29.md) | Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale |  | 1995-01-01 | 2005-09-30 ([RO 2005 4989](https://fedlex.data.admin.ch/eli/oc/2005/680)) |
