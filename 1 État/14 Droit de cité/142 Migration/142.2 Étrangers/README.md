@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [142.205](142.205%20Ordonnance%20sur%20l%27int%C3%A9gration%20des%20%C3%A9trangers%20%28OIE%29%20%282007%29.md) | Ordonnance du 24 octobre 2007 sur l'intégration des étrangers (OIE) | OIE | 2008-01-01 | 2008-01-01 ([RO 2007 5551](https://fedlex.data.admin.ch/eli/oc/2007/762)) |
 | [142.209](142.209%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20en%20application%20de%20la%20loi%E2%80%A6%20%28Tarif%20des%20%C3%A9moluments%20LEI%2C%20Oem-LEI%29.md) | Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI) | Oem-LEI | 2008-01-01 | 2008-12-12 ([RO 2008 5421](https://fedlex.data.admin.ch/eli/oc/2008/757)) |
 | [142.281](142.281%20Ordonnance%20sur%20l%27ex%C3%A9cution%20du%20renvoi%20et%20de%20l%27expulsion%20d%27%C3%A9trangers%20%28OERE%29.md) | Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE) | OERE | 1999-10-01 | 2008-12-05 ([RO 2008 4943](https://fedlex.data.admin.ch/eli/oc/2008/694)) |
+| [142.298](142.298%20Ordonnance%20instituant%20une%20interdiction%20d%27entr%C3%A9e%20et%20de%20transit%20sur%20territoire%20suisse%20pour%20certaines%E2%80%A6.md) | Ordonnance du 18 novembre 2009 instituant une interdiction d'entrée et de transit sur territoire suisse pour certaines catégories de ressortissants libyens |  | 2009-11-18 | 2009-11-18 ([RO 2009 5929](https://fedlex.data.admin.ch/eli/oc/2009/721)) |
