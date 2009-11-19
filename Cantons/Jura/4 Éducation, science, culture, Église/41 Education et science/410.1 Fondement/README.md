@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,5 +23,4 @@
 | [410.112](410.112%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20des%20coordinateurs%20et%20des%20charg%C3%A9s%20de%20mission%20engag%C3%A9s%20par%20le%20D%C3%A9partement%E2%80%A6.md) | Arrêté fixant le statut des coordinateurs et des chargés de mission engagés par le Département de l'Education |  | 2001-08-01 | 2006-08-01 |
 | [410.113](410.113%20Ordonnance%20fixant%20les%20conditions%20cadres%20pour%20les%20transports%20scolaires.md) | Ordonnance fixant les conditions cadres pour les transports scolaires |  | 2007-01-01 | 2008-01-01 |
 | [410.16](410.16%20D%C3%A9cret%20fixant%20la%20r%C3%A9partition%20des%20d%C3%A9penses%20scolaires%20entre%20les%20communes.md) | Décret fixant la répartition des dépenses scolaires entre les communes |  | 2005-01-01 | 2007-02-01 |
-| [410.163](410.163%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20limites%20pour%20les%20transports%20scolaires.md) | Arrêté fixant les normes limites pour les transports scolaires |  | 1994-08-01 | 1994-08-01 |
 | [410.164](410.164%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20de%20repas%20vers%C3%A9es%20aux%20parents%20d%27%C3%A9l%C3%A8ves%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté fixant les indemnités de repas versées aux parents d'élèves de la scolarité obligatoire |  | 1994-10-24 | 1994-10-24 |
