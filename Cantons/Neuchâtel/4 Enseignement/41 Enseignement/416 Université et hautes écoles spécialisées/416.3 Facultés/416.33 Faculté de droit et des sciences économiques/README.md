@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [416.330](416.330%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20facult%C3%A9%20de%20droit.md) | Règlement d'études et d'examens de la faculté de droit |  | 2004-06-01 | 2008-09-15 |
 | [416.330.1](416.330.1%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%27examens%20du%20Master%20en%20droit%20fiscal%20international%20%E2%80%93%20Executive%20Master%E2%80%A6.md) | Règlement d’études et d'examens du Master en droit fiscal international – Executive Master of Advanced Studies in International Taxation |  | 2009-04-06 | 2009-04-06 |
+| [416.330.4](416.330.4%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20du%20programme%20de%20formation%20continue%20en%20droit%20de%20la%20sant%C3%A9.md) | Règlement d’études et d’examens du programme de formation continue en droit de la santé |  | 2009-11-23 | 2009-11-23 |
 | [416.331](416.331%20R%C3%A8glement%20du%20doctorat%20en%20Facult%C3%A9%20des%20sciences%20%C3%A9conomiques.md) | Règlement du doctorat en Faculté des sciences économiques |  | 2006-07-01 | 2009-04-20 |
 | [416.331.1](416.331.1%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20des%20Bachelors%20of%20Science%20de%20la%20Facult%C3%A9%20des%20sciences%20%C3%A9conomiques.md) | Règlement d’études et d’examens des Bachelors of Science de la Faculté des sciences économiques |  | 2007-09-01 | 2009-06-15 |
 | [416.331.3](416.331.3%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20du%20Master%20of%20Arts%20en%20journalisme%20et%20communication%20%28Master%20of%20Arts%E2%80%A6.md) | Règlement d’études et d’examens du Master of Arts en journalisme et communication (Master of Arts in Journalism and Communication) |  | 2008-01-16 | 2009-09-01 |
