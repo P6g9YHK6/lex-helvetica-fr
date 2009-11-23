@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2007-01-27"
+version_date: "2009-11-24"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -61,7 +61,13 @@ Le règlement directeur des zones de développement industriel fixe notamment :
 - a) des plans et règlements directeurs au sens des articles 2 et 3 ou, le cas échéant, d’un plan localisé de quartier fixant tout ou partie des éléments énoncés dans l’article 3 de la loi générale sur les zones de développement, du 29 juin 1957;
 - b) des conditions particulières applicables au projet présenté, dont le prix du terrain agréé sur la base des prix admis dans la zone concernée. Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après : le département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après : le département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6) 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
+
+- a) dans les secteurs de développement déjà fortement bâtis;
+- b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
+- c) pour des projets de constructions ou installations conformes au 1 <sup>er</sup> prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges accepté par le département en charge de l’aménagement.(9)
+
+4 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer les emprises qui doivent être cédées gratuitement au domaine public.(9)
 
 ### Art. 5(1) Elaboration et approbation des plans et règlements <a id="art-5"></a>
 
@@ -176,3 +182,4 @@ Modifications :
 | 6. n. : 4/2 | 06.04.2001 | 02.06.2001 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 17) | 30.05.2006 | 30.05.2006 |
 | 8. n.t. : 15 | 17.11.2006 | 27.01.2007 |
+| 9. n. : 4/3, 4/4 | 18.09.2009 | 24.11.2009 |

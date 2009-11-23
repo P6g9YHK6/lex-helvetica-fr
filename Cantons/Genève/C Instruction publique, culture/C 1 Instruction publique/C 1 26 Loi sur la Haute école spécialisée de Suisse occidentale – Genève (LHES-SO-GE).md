@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 short: "LHES-SO-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2009-01-01"
+version_date: "2009-11-24"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -232,8 +232,7 @@ La conseillère ou le conseiller d’Etat chargé du département de l’instruc
 1 La fondation a pour but d’exploiter la Haute école de gestion et d’information documentaire. 2 Ses statuts définissent les filières de formation au sens de la LHES qu’elle offre dans le domaine de l’économie et des services. 3 La fondation reprend l’ensemble des activités :
 
 - a) de l’Association pour une Haute école de gestion – Genève qui poursuivait le même but jusqu’à la constitution par le Grand Conseil d’une fondation de droit public entraînant sa dissolution;
-- b) de l’école supérieure d’information documentaire précédemment rattachée à la Fondation de l’institut d’études sociales;
-- c) de l’école supérieure d’informatique de gestion précédemment rattachée à l’école supérieure de commerce.
+- b) de l’école supérieure d’information documentaire précédemment rattachée à la Fondation de l’institut d’études sociales.
 
 ### Art. 18 Reprise d’actifs et de passifs <a id="art-18"></a>
 
@@ -241,7 +240,7 @@ La fondation s’engage à reprendre à sa charge l’ensemble des biens actifs 
 
 ### Art. 19 Financement <a id="art-19"></a>
 
-1 La Haute école de gestion et d’information documentaire est financée conformément à l’article 41 du concordat. 2 L’Etat porte chaque année à son budget une subvention destinée à l’école supérieure d’informatique de gestion.
+La Haute école de gestion et d’information documentaire est financée conformément à l’article 41 du concordat.
 
 ### Art. 20 Approbation des statuts <a id="art-20"></a>
 
@@ -469,3 +468,6 @@ n.t. : 10/2, 11/2 phr. 1, 11/2e, 11/2h
 |---|---|---|
 
 a. : 28A/2 (d. : 28A/3 >> 28A/2)
+
+| 9. a. : 17/3c, 19/2 | 18.09.2009 | 24.11.2009 |
+|---|---|---|
