@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2009-06-09"
+version_date: "2009-11-24"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -140,7 +140,7 @@ Les dispositions résultant des plans et règlements visés aux articles 12 et 1
 
 #### Art. 15(12) Compétence du Grand Conseil <a id="art-15"></a>
 
-1 Toute modification des limites des zones définies à l’article 12 est soumise à l’approbation du Grand Conseil conformément aux dispositions des articles 15A et 16. Compétence du Conseil d’Etat 2 Toutefois, le Conseil d’Etat est compétent pour délimiter des zones de gravières au sens de l’article 20, alinéa 4, ou des plans localisés agricoles au sens de l'article 20, alinéa 5. (37)
+1 Toute modification des limites des zones définies à l’article 12 est soumise à l’approbation du Grand Conseil conformément aux dispositions des articles 15A et 16. Compétence du Conseil d’Etat 2 Toutefois, le Conseil d'Etat est compétent pour délimiter des zones de gravières au sens de l'article 20, alinéa 4, ou des plans localisés agricoles au sens de l'article 20, alinéa 5, ou des zones portant sur des surfaces de peu d’importance, mais au maximum de 1 000 m2. Dans cette dernière hypothèse, la procédure prévue pour l’adoption des plans localisés de quartier par l’article 6 de la loi générale sur les zones de développement, du 29 juin 1957, est applicable par analogie.(49)
 
 #### Art. 15A(12) Proposition du Conseil d’Etat <a id="art-15a"></a>
 
@@ -413,3 +413,4 @@ Modifications et commentaire :
 | 48. n.t. : 3, 4/1, 5, 6, 7, 8, 10/8 phr. 2, | 03.04.2009 | 09.06.2009 |
 | 11/1 phr. 2; |  |  |
 | a. : 9, 10, 11 (d. : 11bis-11A >> 10-11) |  |  |
+| 49. n.t. : 15/2 | 18.09.2009 | 24.11.2009 |
