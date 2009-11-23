@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2007-07-31"
+version_date: "2009-11-24"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -31,7 +31,15 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 - a) d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
 - b) des conditions particulières applicables au projet, conformément aux articles 4 et 5.
 
-2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut après consultation du conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de quartier dans les périmètres de développement de la 5e zone résidentielle, en zone de développement affectée à de l'équipement public ou dans les quartiers de développement déjà fortement urbanisés.(22)
+2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de quartier :
+
+- a) dans les périmètres de développement de la 5 <sup>e</sup> zone résidentielle;
+- b) en zone de développement affectée à de l'équipement public;
+- c) dans les quartiers de développement déjà fortement urbanisés;
+- d) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
+- e) pour des projets de constructions ou installations conformes au 1 <sup>er</sup> prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges accepté par le département en charge de l’aménagement.(27)
+
+3 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer tout ou partie des éléments visés à l’article 3, alinéas 1 et 2, de la présente loi.(27)
 
 ## Art. 3(20) Plans localisés de quartier <a id="art-3"></a>
 
@@ -105,7 +113,7 @@ Enquête publique 1 Le projet de plan localisé de quartier est soumis à une en
 - b) ouverture d’une nouvelle procédure d’opposition, ou
 - c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
 
-L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (21) 10 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9.(21) Recours11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (21) Concours avec une modification du régime des zones 12 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(21) Adoption 13 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est toutefois réservé.(22) Effets généraux 14 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux prévus. (21) 15 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (21)
+L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (21) 10 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9.(21) Recours 11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (21) Concours avec une modification du régime des zones 12 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(21) Adoption 13 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est toutefois réservé.(22) Effets généraux 14 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux prévus. (21) 15 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (21)
 
 ## Art. 6A(14) Déclaration d’utilité publique <a id="art-6a"></a>
 
@@ -133,7 +141,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 
 ## Art. 12(20) Disposition transitoire <a id="art-12"></a>
 
-1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (24) 2 L’article 3, alinéa 5, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(24)
+1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (24) 2 L’article 3, alinéa 5, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(24) 3 Dans les zones de développement 2 et 3, la surélévation d’immeubles en vue de permettre la construction de logements supplémentaires, en application des normes introduites le 22 février 2008 dans la loi sur les constructions et les installations diverses, du 14 avril 1988, est également constitutive d’un motif d’intérêt général justifiant que le projet de construction s'écarte d’un plan localisé de quartier adopté avant le 24 novembre 2009.(27)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -182,3 +190,4 @@ n.t. : (d. : 6/11 >> 6/13), 6/4-12
 | 25. n.t. : rectification selon 7C/1, B 2 05 (3, 5A, 7) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
 | 26. n. : 4A | 24.05.2007 | 31.07.2007 |
+| 27. n. : 2/3, 12/3; n.t. : 2/2 | 18.09.2009 | 24.11.2009 |
