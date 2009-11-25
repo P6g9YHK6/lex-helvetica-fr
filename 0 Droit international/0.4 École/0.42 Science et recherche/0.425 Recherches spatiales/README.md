@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [0.425.12](0.425.12%20Arrangement%20entre%20certains%20Gouvernements%20europ%C3%A9ens%20et%20l%27Organisation%20Europ%C3%A9enne%20de%20Recherches%E2%80%A6%20%281973%29.md) | Arrangement du 21 septembre 1973 entre certains Gouvernements européens et l'Organisation Européenne de Recherches Spatiales concernant l'exécution du programme de lanceur ARIANE (avec annexes A et B) |  | 1975-04-29 | 1980-06-01 ([RO 1975 2125](https://fedlex.data.admin.ch/eli/oc/1975/2125_2125_2125)) |
 | [0.425.122](0.425.122%20D%C3%A9claration%20de%20certains%20gouvernements%20europ%C3%A9ens%20relative%20%C3%A0%20la%20phase%20de%20production%20des%20lanceurs%E2%80%A6%20%281990%29.md) | Déclaration de certains gouvernements européens du 4 octobre 1990 relative à la phase de production des lanceurs Ariane, |  | 1992-05-21 | 2007-08-27 ([RO 1993 1686](https://fedlex.data.admin.ch/eli/oc/1993/1686_1686_1686)) |
 | [0.425.123](0.425.123%20D%C3%A9claration%20de%20certains%20gouvernements%20europ%C3%A9ens%20sur%20la%20phase%20de%20production%20des%20lanceurs%20Ariane%20%282001%29.md) | Déclaration de certains gouvernements européens du 7 juin 2001 sur la phase de production des lanceurs Ariane |  | 2001-12-20 | 2001-12-20 ([RO 2007 7135](https://fedlex.data.admin.ch/eli/oc/2007/937)) |
+| [0.425.124](0.425.124%20D%C3%A9claration%20de%20certains%20Gouvernements%20europ%C3%A9ens%20relative%20%C3%A0%20la%20phase%20d%27exploitation%20des%20lanceurs%E2%80%A6%20%282007%29.md) | Déclaration de certains Gouvernements européens du 30 mars 2007 relative à la phase d'exploitation des lanceurs Ariane, Vega et Soyouz au Centre spatial guyanais |  | 2009-11-26 | 2009-11-26 ([RO 2010 409](https://fedlex.data.admin.ch/eli/oc/2010/50)) |
 | [0.425.41](0.425.41%20Arrangement%20entre%20certains%20%C3%89tats%20membres%20de%20l%27Organisation%20europ%C3%A9enne%20de%20recherches%20spatiales%E2%80%A6%20%281972%29.md) | Arrangement du 12 juillet 1972 entre certains États membres de l'Organisation européenne de recherches spatiales et l'Organisation européenne de recherches spatiales concernant l'exécution d'un programme de satellite météorologique (avec annexes A et B) |  | 1975-04-29 | 1983-04-01 ([RO 1975 2061](https://fedlex.data.admin.ch/eli/oc/1975/2062_2061_2061)) |
 | [0.425.42](0.425.42%20Protocole%2C%20amend%C3%A9%20%C3%A0%20Paris%20le%2024%20octobre%201980%2C%20portant%20sur%20l%27exploitation%20d%27un%20satellite%E2%80%A6%20%281975%29.md) | Protocole du 17 décembre 1975, amendé à Paris le 24 octobre 1980, portant sur l'exploitation d'un satellite préopérationnel météorologique (avec annexes A et B) |  | 1982-03-16 | 1985-11-01 ([RO 1982 643](https://fedlex.data.admin.ch/eli/oc/1982/643_643_643)) |
 | [0.425.43](0.425.43%20Convention%20portant%20cr%C3%A9ation%20d%27une%20Organisation%20europ%C3%A9enne%20pour%20l%27exploitation%20de%20satellites%E2%80%A6%20%28Eumetsat%29.md) | Convention du 24 mai 1983 portant création d'une Organisation européenne pour l'exploitation de satellites météorologiques (Eumetsat) (avec annexes) |  | 1986-06-19 | 2008-11-21 ([RO 2009 61](https://fedlex.data.admin.ch/eli/oc/2009/9)) |
