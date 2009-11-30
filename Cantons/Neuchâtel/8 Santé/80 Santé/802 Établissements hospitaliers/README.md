@@ -16,7 +16,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [802.4](802.4%20Loi%20sur%20le%20R%C3%A9seau%20hospitalier%20neuch%C3%A2telois%20%28LRHNe%29.md) | Loi sur le Réseau hospitalier neuchâtelois | LRHNe | 2005-08-24 | 2006-04-24 |
+| [802.4](802.4%20Loi%20sur%20le%20R%C3%A9seau%20hospitalier%20neuch%C3%A2telois%20%28LRHNe%29.md) | Loi sur le Réseau hospitalier neuchâtelois | LRHNe | 2005-08-24 | 2009-12-01 |
 | [802.43](802.43%20Arr%C3%AAt%C3%A9%20approuvant%20les%20conventions%20d%E2%80%99int%C3%A9gration%20des%20sites%20hospitaliers%20conclues%20entre%20l%E2%80%99EHM%20et%20leurs%E2%80%A6.md) | Arrêté approuvant les conventions d’intégration des sites hospitaliers conclues entre l’EHM et leurs propriétaires |  | 2006-07-12 | 2006-07-12 |
 | [802.45](802.45%20Arr%C3%AAt%C3%A9%20approuvant%20la%20r%C3%A9mun%C3%A9ration%20des%20membres%20du%20Conseil%20d%27administration%20de%20l%27Etablissement%E2%80%A6.md) | Arrêté approuvant la rémunération des membres du Conseil d'administration de l'Etablissement hospitalier multisite cantonal |  | 2005-10-01 | 2005-10-01 |
 | [802.46](802.46%20Arr%C3%AAt%C3%A9%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20membres%20du%20Conseil%20des%20h%C3%B4pitaux.md) | Arrêté fixant la rémunération des membres du Conseil des hôpitaux |  | 2006-12-13 | 2006-12-13 |
