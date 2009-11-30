@@ -14,7 +14,7 @@
 | [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2009-01-01 |
 | [A 2 10](A%202%2010%20Loi%20sur%20les%20effets%20et%20l%27application%20des%20lois%20%28LEAL%29.md) | Loi sur les effets et l'application des lois | LEAL | 1959-04-01 | 1959-04-01 |
 | [A 2 15](A%202%2015%20Loi%20sur%20la%20prestation%20des%20serments%20%28LSer%29.md) | Loi sur la prestation des serments | LSer | 2002-03-01 | 2002-03-01 |
-| [A 2 20](A%202%2020%20Loi%20sur%20les%20commissions%20officielles%20%28LCOf%29.md) | Loi sur les commissions officielles | LCOf | 2002-03-01 | 2007-12-11 |
+| [A 2 20](A%202%2020%20Loi%20sur%20les%20commissions%20officielles%20%28LCOf%29.md) | Loi sur les commissions officielles | LCOf | 2002-03-01 | 2009-12-01 |
 | [A 2 20.03](A%202%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20dur%C3%A9e%20du%20mandat%20des%20commissions%20d%C3%A9pendant%20de%20l%27Etat%20%28RDMC%29.md) | Règlement relatif à la durée du mandat des commissions dépendant de l'Etat | RDMC | 1998-05-01 | 1998-05-01 |
 | [A 2 25](A%202%2025%20Loi%20sur%20les%20fondations%20de%20droit%20public%20%28LFond%29.md) | Loi sur les fondations de droit public | LFond | 1959-04-01 | 1959-04-01 |
 | [A 2 30](A%202%2030%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20%C3%A9ch%C3%A9ant%20un%20samedi%20%28LD%C3%A9lais%29.md) | Loi sur la computation des délais échéant un samedi | LDélais | 1963-08-02 | 1963-08-02 |
