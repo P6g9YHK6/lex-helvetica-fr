@@ -22,7 +22,7 @@
 | [131.225](131.225%20Constitution%20du%20Canton%20de%20Saint-Gall.md) | Constitution du Canton de Saint-Gall, du 10 juin 2001 |  | 2003-01-01 | 2008-03-06 |
 | [131.226](131.226%20Constitution%20du%20Canton%20des%20Grisons.md) | Constitution du Canton des Grisons, du 14 septembre 2003 |  | 2004-01-01 | 2008-03-06 |
 | [131.227](131.227%20Constitution%20du%20canton%20d%27Argovie.md) | Constitution du canton d'Argovie, du 25 juin 1980 |  | 1982-01-01 | 2009-05-28 |
-| [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2002-09-23 ([fga/1989/3_873_833_773](https://fedlex.data.admin.ch/eli/fga/1989/3_873_833_773)) |
+| [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2009-12-10 |
 | [131.229](131.229%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20du%20Tessin.md) | Constitution de la République et canton du Tessin, du 14 décembre 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.231](131.231%20Constitution%20du%20Canton%20de%20Vaud.md) | Constitution du Canton de Vaud, du 14 avril 2003 |  | 2003-04-14 | 2007-06-18 |
 | [131.232](131.232%20Constitution%20du%20canton%20du%20Valais.md) | Constitution du canton du Valais, du 8 mars 1907 |  | 1907-06-02 | 2008-06-12 |
