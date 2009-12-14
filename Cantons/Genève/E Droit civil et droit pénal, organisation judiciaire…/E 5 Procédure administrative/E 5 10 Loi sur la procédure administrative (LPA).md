@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2009-11-01"
+version_date: "2009-12-15"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -158,6 +158,22 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 ##### Art. 18 Procédure écrite <a id="art-18"></a>
 
 La procédure administrative est en principe écrite, toutefois si le règlement et la nature de l’affaire le requièrent, l’autorité peut procéder oralement.
+
+##### Art. 18A(17) Communication électronique <a id="art-18a"></a>
+
+1 La communication électronique entre les parties, les tiers et les autorités est admise. 2 Elle respecte les principes suivants :
+
+- a) la sécurité des communications;
+- b) la coordination avec les normes édictées par la Confédération;
+- c) la protection de la bonne foi.
+
+3 L'autorité ne peut imposer la communication électronique aux parties ou aux tiers. Une partie peut renoncer en tout temps à la communication électronique. 4 Le Conseil d’Etat fixe, par voie réglementaire :
+
+- a) les domaines dans lesquels la communication électronique est admise;
+- b) le format de la communication électronique, qui peut être soumise à des exigences différentes selon les domaines;
+- c) les modalités d'obtention de l'accord des parties ou des tiers pour adopter la communication électronique.
+
+5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de la signature manuscrite posées par le droit cantonal ne s’appliquent pas. 6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure devant le Tribunal cantonal des assurances sociales (articles 89A à 89I).
 
 ##### Art. 19 Maxime d’office <a id="art-19"></a>
 
@@ -327,7 +343,7 @@ L’autorité n’est pas tenue d’entendre les parties avant de prendre :
 
 #### Art. 46 Contenu et notification des décisions <a id="art-46"></a>
 
-1 Les décisions doivent être désignées comme telles, motivées et signées, et indiquer les voies ordinaires et délais de recours. 2 Les décisions sont notifiées aux parties, le cas échéant à leur domicile élu auprès de leur mandataire, par écrit. 3 Si la nature de l’affaire l’exige, la décision est communiquée verbalement et confirmée par écrit si une partie le requiert dans les 5 jours. Le délai de recours ne court qu’à partir de cette confirmation. 4 Lorsque l’adresse du destinataire est inconnue, la notification a lieu par publication; il en va de même lorsque l’affaire concerne un grand nombre de parties. 5 Si l’autorité le juge nécessaire, elle peut ordonner la publication totale ou partielle de la décision dans d’autres cas.
+1 Les décisions doivent être désignées comme telles, motivées et signées, et indiquer les voies et délais de recours. En cas de communication électronique au sens de l’article 18A, une signature manuscrite n’est pas exigée.(17) 2 Les décisions sont notifiées aux parties, le cas échéant à leur domicile élu auprès de leur mandataire, par écrit. Elles peuvent être notifiées par voie électronique aux parties qui ont expressément accepté cette forme de communication. Le Conseil d’Etat règle les modalités de la notification électronique par voie réglementaire.(17) 3 Si la nature de l’affaire l’exige, la décision est communiquée verbalement et confirmée par écrit si une partie le requiert dans les 5 jours. Le délai de recours ne court qu’à partir de cette confirmation. 4 Lorsque l’adresse du destinataire est inconnue, la notification a lieu par publication; il en va de même lorsque l’affaire concerne un grand nombre de parties. 5 Si l’autorité le juge nécessaire, elle peut ordonner la publication totale ou partielle de la décision dans d’autres cas.
 
 #### Art. 47 Notification irrégulière <a id="art-47"></a>
 
@@ -564,7 +580,7 @@ La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédac
 
 #### Art. 86(15) Avances et sûretés <a id="art-86"></a>
 
-1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables, et en fait dépendre l'examen du recours. Elle fixe à cet effet un délai suffisant. 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
+1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables. Elle fixe à cet effet un délai suffisant.(17) 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
 
 #### Art. 87 Frais et émoluments <a id="art-87"></a>
 
@@ -677,3 +693,4 @@ n.t. : 7, 15/2b, 57/c, 63/3, 63/4, 63/5, 86, 89C/c; a. : 58
 
 | 16. n. : 60/2 | 26.06.2009 | 01.11.2009 |
 |---|---|---|
+| 17. n. : 18A; n.t. : 46/1, 46/2, 86/1 | 09.10.2009 | 15.12.2009 |
