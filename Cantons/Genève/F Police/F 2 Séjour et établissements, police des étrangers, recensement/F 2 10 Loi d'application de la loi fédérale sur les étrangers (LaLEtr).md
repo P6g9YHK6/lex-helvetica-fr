@@ -4,7 +4,7 @@ nr: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 short: "LaLEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31431"
-version_date: "2009-01-01"
+version_date: "2009-12-15"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -36,7 +36,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 3(14) Recours <a id="art-3"></a>
 
-1 Les décisions que le département ou l'office cantonal de la population prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative. 2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à reconsidérer la décision entreprise. 3 Le recours au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative n'a pas d'effet suspensif. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
+1 Les décisions que le département ou l'office cantonal de la population prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative. 2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à reconsidérer la décision entreprise.
 
 ### Art. 4(14) Autorité de recours <a id="art-4"></a>
 
@@ -198,3 +198,4 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 
 | 14. n.t. : 3, 4; a. : 7/5 | 18.09.2008 | 01.01.2009 |
 |---|---|---|
+| 15. a. : 3/3 | 09.10.2009 | 15.12.2009 |
