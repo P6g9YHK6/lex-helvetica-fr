@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2009-10-31"
+version_date: "2009-12-16"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -178,7 +178,7 @@ Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, e
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 
 - a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
-- b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers ou empêche sans motif l’usage normal du domaine public;
+- b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (52)
 - c) elle se livre à la mendicité;
 - d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 
@@ -515,3 +515,4 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 | 49. n.t. : 43C/3, 47 | 13.11.2008 | 01.01.2009 |
 | 50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6° | 22.01.2009 | 31.10.2009 |
 | 51. n. : chap. IVA, 22A, 22B, 22C | 19.02.2009 | 28.04.2009 |
+| 52. n.t. : 22A/b (ATF 1C_226/2009) | 16.12.2009 | 16.12.2009 |
