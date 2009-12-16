@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [946.231.12](946.231.12%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20du%20Congo.md) | Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo |  | 2005-06-23 | 2009-03-26 ([RO 2009 1177](https://fedlex.data.admin.ch/eli/oc/2009/193)) |
 | [946.231.127.6](946.231.127.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20populaire%20d%C3%A9mocratique%20de%20Cor%C3%A9e%20%282006%29.md) | Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée |  | 2006-10-26 | 2009-07-30 ([RO 2009 3857](https://fedlex.data.admin.ch/eli/oc/2009/479)) |
 | [946.231.13](946.231.13%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20C%C3%B4te%20d%27Ivoire.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire |  | 2005-01-20 | 2007-01-30 ([RO 2007 233](https://fedlex.data.admin.ch/eli/oc/2007/47)) |
+| [946.231.138.1](946.231.138.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Guin%C3%A9e%20%282009%29.md) | Ordonnance du 16 décembre 2009 instituant des mesures à l'encontre de la Guinée |  | 2009-12-17 | 2009-12-17 ([RO 2009 6863](https://fedlex.data.admin.ch/eli/oc/2009/841)) |
 | [946.231.143.6](946.231.143.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20islamique%20d%27Iran%20%282007%29.md) | Ordonnance du 14 février 2007 instituant des mesures à l'encontre de la République islamique d'Iran |  | 2007-02-15 | 2008-08-28 ([RO 2008 4101](https://fedlex.data.admin.ch/eli/oc/2008/574)) |
 | [946.231.148.9](946.231.148.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27%C3%A9gard%20du%20Liban.md) | Ordonnance du 1<sup>er</sup> novembre 2006 instituant des mesures à l'égard du Liban |  | 2006-11-02 | 2006-11-02 ([RO 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
 | [946.231.157.5](946.231.157.5%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar%20%282006%29.md) | Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar |  | 2006-06-29 | 2008-09-27 ([RO 2008 4549](https://fedlex.data.admin.ch/eli/oc/2008/637)) |
