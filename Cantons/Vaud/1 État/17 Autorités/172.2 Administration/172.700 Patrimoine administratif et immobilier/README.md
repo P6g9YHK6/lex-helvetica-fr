@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [172.752](172.752%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20V%C3%A9hicules%20lourds%20et%20sp%C3%A9ciaux%20de%20l%27Administration%E2%80%A6%20%28DVLA%29.md) | Décret créant le compte spécial intitulé "Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics" | DVLA | 1988-01-26 | 2009-01-01 |
 | [172.753](172.753%20D%C3%A9cret%20cr%C3%A9ant%20le%20compte%20sp%C3%A9cial%20intitul%C3%A9%20Mat%C3%A9riel%20d%27entretien%20des%20routes%20nationales%20%28DCSRN%29.md) | Décret créant le compte spécial intitulé "Matériel d'entretien des routes nationales" | DCSRN | 1989-02-03 | 2009-01-01 |
 | [172.754](172.754%20D%C3%A9cret%20pour%20la%20cr%C3%A9ation%20d%27un%20compte%20sp%C3%A9cial%20intitul%C3%A9%20Cr%C3%A9dit%20d%27inventaire%20pour%E2%80%A6%20%28DCSHC%29.md) | Décret pour la création d'un compte spécial intitulé "Crédit d'inventaire" pour les investissements des Hospices cantonaux | DCSHC | 1994-11-22 | 1994-11-22 |
+| [172.755](172.755%20D%C3%A9cret%20cr%C3%A9ant%20un%20cr%C3%A9dit%20d%27inventaire%20du%20mat%C3%A9riel%20informatique%20et%20de%20t%C3%A9l%C3%A9communication.md) | Décret créant un crédit d'inventaire du matériel informatique et de télécommunication |  | 2009-12-29 | 2009-12-29 |
 | [172.76.1](172.76.1%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20la%20pr%C3%A9sentation%20des%20devis%20et%20des%20d%C3%A9comptes%20de%20construction%20de%20b%C3%A2timents%E2%80%A6%20%28APDD%29.md) | Arrêté réglementant la présentation des devis et des décomptes de construction de bâtiments présentés à l'Etat de Vaud | APDD | 1970-01-23 | 1970-01-23 |
 | [172.771](172.771%20D%C3%A9cret%20concernant%20l%27octroi%20d%27un%20droit%20de%20superficie%20%C3%A0%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Vaud%E2%80%A6%20%28DCPC%29.md) | Décret concernant l'octroi d'un droit de superficie à la Caisse de pensions de l'Etat de Vaud pour le bâtiment place de la Cathédrale 5, à Lausanne | DCPC | 1978-11-17 | 1978-11-17 |
 | [172.773](172.773%20D%C3%A9cret%20cr%C3%A9ant%20un%20fonds%20pour%20l%27acquisition%20de%20droits%20r%C3%A9els%20et%20d%27immeubles%20de%20r%C3%A9serve%20%28DF-ADI%29.md) | Décret créant un fonds pour l'acquisition de droits réels et d'immeubles de réserve | DF-ADI | 1999-03-09 | 2007-11-01 |
