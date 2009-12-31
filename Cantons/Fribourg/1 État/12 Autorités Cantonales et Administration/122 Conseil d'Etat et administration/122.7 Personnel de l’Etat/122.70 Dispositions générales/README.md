@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.70.1](122.70.1%20Loi%20sur%20le%20personnel%20de%20l%E2%80%99Etat%20%28LPers%29.md) | Loi sur le personnel de l’Etat | LPers | 2003-01-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
+| [122.70.1](122.70.1%20Loi%20sur%20le%20personnel%20de%20l%E2%80%99Etat%20%28LPers%29.md) | Loi sur le personnel de l’Etat | LPers | 2003-01-01 | 2010-01-01 ([FR 2009_097](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/597/pdf_file)) |
 | [122.70.11](122.70.11%20R%C3%A8glement%20du%20personnel%20de%20l%E2%80%99Etat%20%28RPers%29.md) | Règlement du personnel de l’Etat | RPers | 2003-01-01 | 2009-01-01 ([FR 2008_155](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1341/pdf_file)) |
 | [122.70.12](122.70.12%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20du%20personnel%20de%20l%27Etat.md) | Règlement sur le temps de travail du personnel de l'Etat |  | 2003-01-01 | 2010-01-01 ([FR 2009_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/425/pdf_file)) |
 | [122.70.17](122.70.17%20Ordonnance%20relative%20%C3%A0%20la%20surveillance%20de%20l%E2%80%99utilisation%20d%E2%80%99Internet%20par%20le%20personnel%20de%20l%E2%80%99Etat.md) | Ordonnance relative à la surveillance de l’utilisation d’Internet par le personnel de l’Etat |  | 2002-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
