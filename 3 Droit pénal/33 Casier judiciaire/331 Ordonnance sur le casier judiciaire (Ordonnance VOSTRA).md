@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20090101/fr"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20100101/fr"
+version_date: "2010-01-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordonnance VOSTRA)
 
-du 29 septembre 2006 (Etat le 1<sup>er</sup> janvier 2009)
+du 29 septembre 2006 (Etat le 1<sup>er</sup> janvier 2010)
 
 Le Conseil fédéral suisse,
 
@@ -72,7 +72,7 @@ La présente ordonnance règle, pour le casier judiciaire informatisé (VOSTRA),
 
 <sup>2</sup> L’enregistrement de jugements prononcés à l’encontre de mineurs est régi par l’art. 366, al. 3, CP.
 
-<sup>3</sup> Les enregistrements des condamnations prononcées avec sursis ou avec un sursis partiel à l’exécution comportent la mention de cet élément (art. 42 et 43 CP, 36 et 37 CPM et 35 du droit pénal des mineurs du 20 juin 2003 [DPMin][^art_3-3].
+<sup>3</sup> Les enregistrements des condamnations prononcées avec sursis ou avec un sursis partiel à l’exécution comportent la mention de cet élément (art. 42 et 43 CP, 36 et 37 CPM et 35 du droit pénal des mineurs du 20 juin 2003, DPMin[^art_3-3].
 
 [^art_3-1]: RS 321.0 
 [^art_3-2]: RS 0.351.1 
@@ -302,12 +302,12 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 
 <sup>3</sup> Au surplus, les autorités cantonales chargées des naturalisations au niveau du canton peuvent consulter en ligne les données relatives à des jugements et à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement d’une procédure de naturalisation (art. 367, al. 3, CP).[^art_21-6]
 
-<sup>4</sup> Au surplus, le Service d’analyse et de prévention (SAP) peut consulter en ligne les données relatives à des jugements et des procédures pénales en cours, pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):
+<sup>4</sup> Au surplus, le Service de renseignement de la Confédération peut consulter en ligne les données relatives à des jugements et à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):[^art_21-7]
 
 - a. prévention d’infractions selon l’art. 2, al. 1 et 2, LMSI, pour autant qu’elle relève de son domaine de compétence;
 - b. transmission d’informations à l’Office européen de police (Europol) au sens de l’art. 355a CP, pour autant que ces données soient nécessaires à Europol pour les buts définis à la let. a;
 - c. examen de mesures d’éloignement à l’encontre d’étrangers conformément à la loi fédérale du 16 décembre 2005 sur les étrangers ainsi que préparation de décisions d’expulsion selon l’art. 121, al. 2, de la Constitution;
-- d. transmission d’informations à des autorités étrangères responsables de la sécurité dans le cadre de demandes de conformité (demandes de clearing); les données dont la transmission ne répond pas à l’intérêt de la personne concernée ne peuvent être communiquées à d’autres destinataires qu’avec le consentement de cette personne.[^art_21-7]
+- d. transmission d’informations à des autorités étrangères responsables de la sécurité dans le cadre de demandes de conformité (demandes de clearing); les données dont la transmission ne répond pas à l’intérêt de la personne concernée ne peuvent être communiquées à d’autres destinataires qu’avec le consentement de cette personne.[^art_21-8]
 
 [^art_21-1]: Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
 [^art_21-2]: RS 120 
@@ -315,7 +315,8 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 [^art_21-4]: RS 101 
 [^art_21-5]: Abrogée par le ch. 13 de l’annexe à l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305). 
 [^art_21-6]: Introduit par le ch. I de l’O du 14 déc. 2007, en vigueur depuis le 15 fév. 2008 (RO 2008 51). 
-[^art_21-7]: Introduit par le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
+[^art_21-7]: Nouvelle teneur selon le ch. II 13 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1). 
+[^art_21-8]: Introduit par le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
 
 ### Art. 22 Extraits établis à la demande écrite destinés aux autorités suisses <a id="art-22"></a>
 
@@ -326,8 +327,7 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 | b.  les autorités administratives de la Confédération et des cantons qui rendent des décisions pénales en vertu du droit fédéral: | en vue de la conduite de procédures pénales; |
 | c.  le service de l’OFJ, compétent en matière d’entraide judiciaire internationale: | aux fins des procédures internationales d’entraide judiciaire et d’extradition; |
 | d.  les autorités tutélaires cantonales et communales: | en vue de l’adoption et de la levée de mesures tutélaires; |
-| e.  les autorités cantonales compétentes en matière de privation de | en vue de l’adoption et de la levée de mesures de privation de liberté à des |
-| liberté à des fins d’assistance: | fins d’assistance; |
+| e.  les autorités cantonales compétentes en matière de privation de liberté à des fins d’assistance: | en vue de l’adoption et de la levée de mesures de privation de liberté à des fins d’assistance; |
 | f.  les autorités cantonales compétentes pour effectuer les contrôles de sécurité relatifs à des personnes: | aux fins des contrôles de sécurité civils et militaires au sens de l’art. 2, al. 4, let. c, LMSI[^art_22-1]; |
 | g.  les autorités fédérales ou cantonales compétentes pour exercer le droit de grâce: | en vue de la conduite de procédures de grâce; |
 | h.  ...[^art_22-2] |  |
@@ -357,8 +357,7 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 <sup>1</sup> L’extrait destiné à des particuliers contient en tout cas celles des données concernant les personnes (annexe 1, ch. 1), qui sont énumérées ci-après:
 
 - 1. nom, nom de naissance, prénom (ch. 1.2);
-- 2. date de naissance (ch. 1.4);
-- 3. lieu d’origine, nationalité (ch. 1.6);
+- 2. date de naissance (ch. 1.4); 3. lieu d’origine, nationalité (ch. 1.6);
 - 4. adresse (ch. 1.10).
 
 <sup>2</sup> Si le casier judiciaire contient un jugement qui, conformément à l’art. 371 CP, est mentionné dans l’extrait destiné à un particulier, doivent figurer dans cet extrait celles des données concernant les jugements (annexe 1, ch. 4) ou celles des données concernant les décisions ultérieures et les décisions d’exécution (annexe 1, ch. 5) qui sont mentionnées ci-après:
@@ -413,8 +412,7 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 
 <sup>1</sup> En matière de sécurité des données, sont applicables:
 
-- a. l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^art_27-1];
-- b. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^art_27-2].
+- a. l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^art_27-1]; b. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^art_27-2].
 
 <sup>2</sup> Les autorités raccordées adoptent, chacune dans leur ressort, les mesures organisationnelles et techniques nécessaires qui découlent de ces textes.
 
@@ -567,7 +565,7 @@ l’étranger
 
 6.5 Autorité étrangère sollicitée Annexe 2[^types_de_données_et_champs_de_données-1] (art. 8, al. 3 et 10, al. 2)
 
-[^types_de_données_et_champs_de_données-1]: Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
+[^types_de_données_et_champs_de_données-1]: Nouvelle teneur selon le ch. II 13 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1). 
 
 ### Autorisations de traitement des données dans le casier judiciaire accordées aux autorités fédérales
 
@@ -578,13 +576,14 @@ Ordonnance VOSTRA
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
-|  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile |  | Naturalisation |  | rendent des décisions pénales | judiciaire |  |  |  |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| judiciaire | de sécurité relatifs aux personnes | Asile | Naturalisation | rendent des décisions pénales | judiciaire |
+| Anciens noms E | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
 | Date, lieu, pays de naissance | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Sexe | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Lieu d’origine,  E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
@@ -596,25 +595,21 @@ nationalité
 | Etat civil, conjoint ou conjointe | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Adresse, domicile inconnu, sans domicile fixe | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Note à usage interne (informations supplémentaires destinées à l’identification de personnes) | E | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
-| Titre de séjour | E | E | C | E |  | – C | C | C | C | C |  | – C | C | C | C | – |
-| (ressortissants étrangers) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Nom du champ | avec accès direct (en ligne) | par la voie écrite |
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 |  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile |  | Naturalisation |  | rendent des décisions pénales | judiciaire |  |  |  |
-| Mention d’un | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
-
-éventuel jugement
-
+| Titre de séjour | E | E | C | E |  | – C | C | C | C | C |  | – C | C | C | C | – |
+| (ressortissants étrangers) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mention d’un éventuel jugement | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
 | Mention d’une  C | C | C | C | C | C | C | C | – C | – C | C | – – | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 éventuelle procédure pénale en cours
 
@@ -626,28 +621,26 @@ de données
 | Dates de la | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-première inscription et de la dernière mutation
-
-2\. Données concernant les fausses identités
-
-| Nom, prénom | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Date de naissance | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-
-Ordonnance VOSTRA
+première inscription et de la dernière mutation Ordonnance VOSTRA
 
 | Nom du champ | avec accès direct (en ligne) | par la voie écrite |
 |---|---|---|
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 | judiciaire | de sécurité relatifs aux personnes | Asile | Naturalisation | rendent des décisions pénales | judiciaire |
+
+2\. Données concernant les fausses identités
+
+| Nom, prénom | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Date de naissance | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 
 3\. Données concernant les procédures pénales en cours
 
@@ -656,18 +649,18 @@ de données
 | Date de l’ouverture de la procédure | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
 | Direction de la procédure compétente | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
 | Numéro de référence utilisé par la direction de la procédure compétente | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
-| Infractions reprochées au prévenu | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
 | Nom du champ | avec accès direct (en ligne) | par la voie écrite |
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
-| judiciaire | de sécurité relatifs aux personnes | Asile | Naturalisation | rendent des décisions pénales | judiciaire |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+|  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile | Naturalisation | rendent des décisions pénales | judiciaire |  |  |
+| Infractions reprochées au prévenu | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
 
 4\. Données concernant les jugements
 
@@ -685,12 +678,12 @@ Ordonnance VOSTRA
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 |  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile |  | Naturalisation |  | rendent des décisions pénales | judiciaire |  |  |  |
 | Canton d’exécution (jugements militaires) | E | C | C | E | C | C | C | C | C | C | C | C | C | C | C | – |
 | Contradictoire,  E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
@@ -706,12 +699,12 @@ par défaut, mandat pénal
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 |  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile |  | Naturalisation |  | rendent des décisions pénales | judiciaire |  |  |  |
 | Genre, durée ou montant et forme de l’exécution (sans ou avec sursis ou sursis partiel) de la peine principale | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Pour les peines pécuniaires, nombre de jours-amendes ainsi que montant et monnaie du jour-amende | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
@@ -724,12 +717,12 @@ Ordonnance VOSTRA
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 |  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile |  | Naturalisation |  | rendent des décisions pénales | judiciaire |  |  |  |
 | Montant de l’amende, monnaie, peine privative de liberté de substitution | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Durée du délai d’épreuve | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
@@ -743,12 +736,12 @@ diction d’exercer une profession, la durée de l’interdiction et l’espèce
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 |  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile |  | Naturalisation |  | rendent des décisions pénales | judiciaire |  |  |  |
 | Durée | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | (en jours) de la détention préventive imputée sur la peine |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -772,12 +765,12 @@ décision (n<sup>o</sup> de système successif) Ordonnance VOSTRA
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 |  | judiciaire |  |  |  |  | de sécurité relatifs aux personnes |  | Asile |  | Naturalisation |  | rendent des décisions pénales | judiciaire |  |  |  |
 | Date de la décision, date de la notification et de l’entrée en force | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
 | Autorité qui a statué | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
@@ -802,12 +795,12 @@ d’épreuve prolongé
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 | judiciaire | de sécurité relatifs aux personnes | Asile | Naturalisation | rendent des décisions pénales | judiciaire |
 | Mention d’une  E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
 
@@ -828,12 +821,12 @@ Ordonnance VOSTRA
 
 de données
 
-| Office | Autorités  Office | Justice | Personnel  Service | Service | Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | d’analyse  fédéral | fédéral des  fédéral | d’exécu- | administra- fédéral de | fédéral de  compé- | compéten- |
-| la justice  pénale | la police | (J1) | du DDPS  et de | des | Migrations des | tion du | tives de la | la justice  sécurité | tentes en  tes en |
-| pour les | préven- | Migra- | Migra- | service | Confédé- | matière | matière |
-| Casier | contrôles | tion | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
+| Office | Autorités  Office | Justice | Personnel  Service | Service de  Office | Office | Office | Organe | Autorités | Office | Service | Autorités Autorités |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| fédéral de  de justice | fédéral de  militaire | de l’armée  compétent | renseigne- fédéral | fédéral des  fédéral | d’exécutio administra- | fédéral de  fédéral de | compé- | compéten- |
+| la justice  pénale | la police | (J1) | du DDPS  ment de la | des | Migrations des | n du | tives de la | la justice  sécurité | tentes en  tes en |
+| pour les | Confédé- Migra- | Migra- | service | Confédé- | matière | matière |
+| Casier | contrôles | ration | tions | Etrangers  tions | civil | ration, qui  Entraide | de grâce | d’amnistie |
 | judiciaire | de sécurité relatifs aux personnes | Asile | Naturalisation | rendent des décisions pénales | judiciaire |
 
 6\. Données concernant les demandes adressées à des casiers judiciaires à l’étranger
@@ -863,7 +856,7 @@ Ordonnance VOSTRA
 | de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
 | tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
 
-LMSI<sup>31</sup> pour
+LMSI<sup>32</sup> pour
 
 | pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -885,7 +878,7 @@ LMSI<sup>31</sup> pour
 | de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
 | tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
 
-LMSI<sup>31</sup> pour
+LMSI<sup>32</sup> pour
 
 | pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -916,7 +909,7 @@ Ordonnance VOSTRA
 | de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
 | tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
 
-LMSI<sup>31</sup> pour
+LMSI<sup>32</sup> pour
 
 | pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie |
 |---|---|---|---|---|---|---|---|
@@ -941,7 +934,7 @@ LMSI<sup>31</sup> pour
 | de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
 | tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
 
-LMSI<sup>31</sup> pour
+LMSI<sup>32</sup> pour
 
 | pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -966,7 +959,7 @@ Ordonnance VOSTRA
 | de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
 | tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
 
-LMSI<sup>31</sup> pour
+LMSI<sup>32</sup> pour
 
 | pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -982,7 +975,7 @@ LMSI<sup>31</sup> pour
 | de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
 | tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
 
-LMSI<sup>31</sup> pour
+LMSI<sup>32</sup> pour
 
 | pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie |
 |---|---|---|---|---|---|---|---|
@@ -1013,7 +1006,7 @@ Ordonnance VOSTRA
 | de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
 | tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
 
-LMSI<sup>31</sup> pour
+LMSI<sup>32</sup> pour
 
 | pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
