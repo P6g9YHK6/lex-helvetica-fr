@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [510.62](510.62%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20g%C3%A9oinformation%20%28Loi%20sur%20la%20g%C3%A9oinformation%2C%20LG%C3%A9o%29.md) | Loi fédérale du 5 octobre 2007 sur la géoinformation (Loi sur la géoinformation, LGéo) | LGéo | 2008-07-01 | 2009-10-01 ([RO 2009 4721](https://fedlex.data.admin.ch/eli/oc/2009/552)) |
 | [510.620](510.620%20Ordonnance%20sur%20la%20g%C3%A9oinformation%20%28OG%C3%A9o%29.md) | Ordonnance du 21 mai 2008 sur la géoinformation (OGéo) | OGéo | 2008-07-01 | 2010-01-01 ([RO 2009 6189](https://fedlex.data.admin.ch/eli/oc/2009/759)) |
 | [510.620.1](510.620.1%20Ordonnance%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20topographie%20sur%20la%20g%C3%A9oinformation%20%28OG%C3%A9o-swisstopo%29.md) | Ordonnance de l'Office fédéral de topographie du 26 mai 2008 sur la géoinformation (OGéo-swisstopo) | OGéo-swisstopo | 2008-07-01 | 2008-07-01 ([RO 2008 2845](https://fedlex.data.admin.ch/eli/oc/2008/390)) |
+| [510.620.2](510.620.2%20Ordonnance%20du%20DDPS%20sur%20les%20%C3%A9moluments%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20topographie%20%28OEmol-swisstopo%29.md) | Ordonnance du DDPS du 20 novembre 2009 sur les émoluments de l'Office fédéral de topographie (OEmol-swisstopo) | OEmol-swisstopo | 2010-01-01 | 2010-01-01 ([RO 2009 6195](https://fedlex.data.admin.ch/eli/oc/2009/760)) |
 | [510.622.4](510.622.4%20Ordonnance%20sur%20le%20cadastre%20des%20restrictions%20de%20droit%20public%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20fonci%C3%A8re%20%28OCRDP%29.md) | Ordonnance du 2 septembre 2009 sur le cadastre des restrictions de droit public à la propriété foncière (OCRDP) | OCRDP | 2009-10-01 | 2009-10-01 ([RO 2009 4723](https://fedlex.data.admin.ch/eli/oc/2009/553)) |
 | [510.624](510.624%20Ordonnance%20sur%20la%20g%C3%A9ologie%20nationale%20%28OGN%29.md) | Ordonnance du 21 mai 2008 sur la géologie nationale (OGN) | OGN | 2008-07-01 | 2008-07-01 ([RO 2008 2849](https://fedlex.data.admin.ch/eli/oc/2008/391)) |
 | [510.624.1](510.624.1%20Ordonnance%20du%20DDPS%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20g%C3%A9ologie%20%28OCFG%29.md) | Ordonnance du DDPS du 5 juin 2008 sur la Commission fédérale de géologie (OCFG) | OCFG | 2008-07-01 | 2008-07-01 ([RO 2008 2857](https://fedlex.data.admin.ch/eli/oc/2008/392)) |
