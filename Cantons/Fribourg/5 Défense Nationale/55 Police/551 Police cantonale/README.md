@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 2009-01-01 ([FR 2008_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/891/pdf_file)) |
+| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 2010-01-01 ([FR 2009_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/599/pdf_file)) |
 | [551.12](551.12%20Ordonnance%20instituant%20un%20Conseil%20cantonal%20de%20pr%C3%A9vention%20et%20de%20s%C3%A9curit%C3%A9.md) | Ordonnance instituant un Conseil cantonal de prévention et de sécurité |  | 2009-07-01 | 2009-07-01 ([FR 2009_047](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/243/pdf_file)) |
 | [551.13](551.13%20Ordonnance%20concernant%20l%E2%80%99avancement%20et%20la%20promotion%20des%20agents%20et%20agentes%20de%20la%20Police%20cantonale.md) | Ordonnance concernant l’avancement et la promotion des agents et agentes de la Police cantonale |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [551.15](551.15%20Officiers%20de%20la%20Police%20cantonale%20charg%C3%A9s%20d%27exercer%20les%20fonctions%20d%27officiers%20de%20police%20judiciaire.md) | Officiers de la Police cantonale chargés d'exercer les fonctions d'officiers de police judiciaire |  | 2006-05-11 | 2006-05-11 |
