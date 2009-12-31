@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -14,9 +14,10 @@
 | [152.510.02](152.510.02%20D%C3%A9cret%20relatif%20%C3%A0%20la%20prolongation%20du%20plafonnement%20de%20l%27indexation%20des%20salaires%20de%20la%20fonction%E2%80%A6.md) | Décret relatif à la prolongation du plafonnement de l'indexation des salaires de la fonction publique pour les années 2000 et 2001 |  | 2000-01-01 | 2000-01-01 |
 | [152.510.03](152.510.03%20Loi%20fixant%20l%27%C3%A9volution%20du%20traitement%20du%20personnel%20soumis%20%C3%A0%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%E2%80%A6.md) | Loi fixant l'évolution du traitement du personnel soumis à la loi sur le statut de la fonction publique pour les années 2011 à 2013 |  | 2007-01-01 | 2007-01-01 |
 | [152.511](152.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28RSt%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique | RSt | 2006-01-01 | 2009-11-01 |
-| [152.511.10](152.511.10%20R%C3%A8glement%20concernant%20les%20traitements%20de%20la%20fonction%20publique%20%28RTFP%29.md) | Règlement concernant les traitements de la fonction publique | RTFP | 2005-01-01 | 2008-08-27 |
+| [152.511.10](152.511.10%20R%C3%A8glement%20concernant%20les%20traitements%20de%20la%20fonction%20publique%20%28RTFP%29.md) | Règlement concernant les traitements de la fonction publique | RTFP | 2005-01-01 | 2010-01-01 |
 | [152.511.100](152.511.100%20Arr%C3%AAt%C3%A9%20adoptant%20le%20tableau%20des%20fonctions%20des%20diff%C3%A9rents%20services%20de%20l%27administration%20cantonale.md) | Arrêté adoptant le tableau des fonctions des différents services de l'administration cantonale |  | 2005-04-20 | 2006-05-24 |
 | [152.511.101](152.511.101%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20et%20les%20modalit%C3%A9s%20de%20remplacement%20de%20personnel%20et%20de%20cr%C3%A9ation%E2%80%A6.md) | Arrêté fixant les conditions et les modalités de remplacement de personnel et de création de nouveaux postes au sein de l'Etat |  | 2006-03-08 | 2007-07-01 |
+| [152.511.102](152.511.102%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20les%20modalit%C3%A9s%20de%20validation%20et%20de%20r%C3%A9mun%C3%A9ration%20du%20service%20de%20piquet%20dans%E2%80%A6.md) | Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale |  | 2010-01-01 | 2010-01-01 |
 | [152.511.15](152.511.15%20Arr%C3%AAt%C3%A9%20fixant%20les%20salaires%20des%20apprentis%20et%20des%20stagiaires%20pr%C3%A9parant%20une%20maturit%C3%A9%20professionnelle%E2%80%A6.md) | Arrêté fixant les salaires des apprentis et des stagiaires préparant une maturité professionnelle dans un des services de l’administration cantonale |  | 2002-08-01 | 2006-08-21 |
 | [152.511.16](152.511.16%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20r%C3%A9mun%C3%A9ration%20des%20%C3%A9tudiants%20ayant%20l%27obligation%20l%C3%A9gale%20ou%20r%C3%A9glementaire%E2%80%A6.md) | Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation de niveau tertiaire |  | 1998-05-13 | 2006-07-01 |
 | [152.511.2](152.511.2%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20titulaires%20de%20fonctions%20publiques.md) | Règlement concernant les indemnités versées aux titulaires de fonctions publiques |  | 2006-01-01 | 2008-11-12 |
