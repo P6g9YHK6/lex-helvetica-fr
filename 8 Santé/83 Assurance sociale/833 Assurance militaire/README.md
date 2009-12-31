@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [833.1](833.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20militaire%20%28LAM%29.md) | Loi fédérale du 19 juin 1992 sur l'assurance militaire (LAM) | LAM | 1994-01-01 | 2008-08-01 ([RO 2008 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)) |
+| [833.1](833.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20militaire%20%28LAM%29.md) | Loi fédérale du 19 juin 1992 sur l'assurance militaire (LAM) | LAM | 1994-01-01 | 2010-01-01 ([RO 2009 6617](https://fedlex.data.admin.ch/eli/oc/2009/823)) |
 | [833.11](833.11%20Ordonnance%20sur%20l%27assurance%20militaire%20%28OAM%29.md) | Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM) | OAM | 1994-01-01 | 2010-01-01 ([RO 2009 5189](https://fedlex.data.admin.ch/eli/oc/2009/610)) |
 | [833.12](833.12%20Ordonnance%2009%20sur%20l%27adaptation%20des%20prestations%20de%20l%27assurance%E2%80%A6%20%28Ordonnance%20AM%20sur%20l%27adaptation%29.md) | Ordonnance 09 du 29 octobre 2008 sur l'adaptation des prestations de l'assurance militaire à l'évolution des salaires et des prix (Ordonnance AM sur l'adaptation) |  | 2009-01-01 | 2009-01-01 ([RO 2008 5193](https://fedlex.data.admin.ch/eli/oc/2008/730)) |
