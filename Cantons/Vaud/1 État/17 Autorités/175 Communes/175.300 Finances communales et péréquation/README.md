@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,5 +14,4 @@
 | [175.35.1](175.35.1%20ARR%C3%8AT%C3%89%20permettant%20%C3%A0%20tous%20les%20citoyens%20de%20miser%20les%20produits%20des%20biens%20communaux%20%28AMPBC%29.md) | ARRÊTÉ permettant à tous les citoyens de miser les produits des biens communaux | AMPBC | 1803-11-17 | 1803-11-17 |
 | [175.51](175.51%20LOI%20sur%20la%20p%C3%A9r%C3%A9quation%20intercommunale%20%28LPIV%29.md) | LOI sur la péréquation intercommunale | LPIV | 2006-01-01 | 2007-01-01 |
 | [175.515](175.515%20D%C3%89CRET%20fixant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20loi%20sur%20les%20p%C3%A9r%C3%A9quations%20intercommunales%20%28DLPIC%29.md) | DÉCRET fixant les modalités d'application de la loi sur les péréquations intercommunales | DLPIC | 2006-01-01 | 2006-01-01 |
-| [175.515.0](175.515.0%20D%C3%89CRET%20fixant%20pour%20les%20ann%C3%A9es%202006%2C%202007%2C%202008%20et%202009%20les%20modalit%C3%A9s%20d%27application%20de%20la%20loi%E2%80%A6%20%28DLPIC%29.md) | DÉCRET fixant pour les années 2006, 2007, 2008 et 2009 les modalités d'application de la loi sur les péréquations intercommunales | DLPIC | 2006-01-01 | 2006-01-01 |
-| [175.516](175.516%20D%C3%89CRET%20r%C3%A9glant%20les%20modalit%C3%A9s%20d%27application%20de%20l%27impact%20financier%20de%20la%20RPT%20sur%20les%20communes%E2%80%A6%20%28DRPTC%29%20%282008%29.md) | DÉCRET réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises pour la facture sociale --> 175.517 | DRPTC | 2008-01-01 | 2008-01-01 |
+| [175.516](175.516%20D%C3%89CRET%20r%C3%A9glant%20les%20modalit%C3%A9s%20d%27application%20de%20l%27impact%20financier%20de%20la%20RPT%20sur%20les%20communes%E2%80%A6%20%28DRPTC%29%20%282008%29.md) | DÉCRET réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises pour la facture sociale --> 175.517 | DRPTC | 2008-01-01 | 2010-01-01 |
