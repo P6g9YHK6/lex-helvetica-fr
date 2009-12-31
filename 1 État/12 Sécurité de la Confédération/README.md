@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [120.6](120.6%20Ordonnance%20concernant%20les%20prestations%20financi%C3%A8res%20allou%C3%A9es%20aux%20cantons%20pour%20le%20maintien%20de%20la%20s%C3%BBret%C3%A9%E2%80%A6.md) | Ordonnance du 1<sup>er</sup> décembre 1999 concernant les prestations financières allouées aux cantons pour le maintien de la sûreté intérieure (Ordonnance LMSI sur les prestations financières) |  | 2000-01-01 | 2009-01-01 ([RO 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.71](120.71%20Ordonnance%20sur%20l%27organisation%20de%20la%20conduite%20de%20la%20politique%20de%20s%C3%A9curit%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral.md) | Ordonnance du 24 octobre 2007 sur l'organisation de la conduite de la politique de sécurité du Conseil fédéral |  | 2007-12-01 | 2009-01-01 ([RO 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [120.72](120.72%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20relevant%20de%20la%20comp%C3%A9tence%20f%C3%A9d%C3%A9rale%20%28OSF%29%20%282001%29.md) | Ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale (OSF) | OSF | 2001-08-01 | 2008-10-01 ([RO 2008 4295](https://fedlex.data.admin.ch/eli/oc/2008/606)) |
+| [121](121%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20renseignement%20civil%20%28LFRC%29%20%282008%29.md) | Loi fédérale du 3 octobre 2008 sur le renseignement civil (LFRC) | LFRC | 2010-01-01 | 2010-01-01 ([RO 2009 6565](https://fedlex.data.admin.ch/eli/oc/2009/809)) |
 | [122](122%20Ordonnance%20interdisant%20le%20groupe%20%C2%ABAl-Qa%C3%AFda%C2%BB%20et%20les%20organisations%20apparent%C3%A9es%20%282001%29.md) | Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées |  | 2001-11-08 | 2009-01-01 ([RO 2008 6271](https://fedlex.data.admin.ch/eli/oc/2008/855)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20la%20Conf%C3%A9d%C3%A9ration%20%28Ordonnance%E2%80%A6%20%282007%29.md) | Ordonnance du 31 octobre 2007 sur l'engagement d'entreprises de sécurité privées par la Confédération (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2007-12-01 | 2007-12-01 ([RO 2007 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)) |
 | [125](125%20Ordonnance%20concernant%20le%20port%20d%27uniformes%20%C3%A9trangers%20en%20Suisse%20et%20de%20l%27uniforme%20militaire%20suisse%E2%80%A6.md) | Ordonnance du 4 novembre 1970 concernant le port d'uniformes étrangers en Suisse et de l'uniforme militaire suisse à l'étranger |  | 1971-01-01 | 2001-10-01 ([RO 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
