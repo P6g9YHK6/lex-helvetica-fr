@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [436.91](436.91%20Loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20germanophone%20%28LHEP%29.md) | Loi sur la Haute école pédagogique germanophone | LHEP | 2005-09-01 | 2009-01-01 |
 | [436.911](436.911%20Ordonnance%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20germanophone%20%28OHEP%29.md) | Ordonnance sur la Haute école pédagogique germanophone | OHEP | 2006-09-01 | 2009-01-01 |
-| [436.911.0](436.911.0%20Reglemente%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHBern%29.md) | Reglemente der deutschsprachigen Pädagogischen Hochschule | PHBern | 2005-09-01 | 2008-01-01 |
+| [436.911.0](436.911.0%20Reglemente%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHBern%29.md) | Reglemente der deutschsprachigen Pädagogischen Hochschule | PHBern | 2005-09-01 | 2010-01-01 |
 | [436.911.1](436.911.1%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%20%28Erg%C3%A4nzungspr%C3%BCfungsreglement%29.md) | Reglement über die Ergänzungsprüfung | Ergänzungsprüfungsreglement | 2005-04-26 | 2005-04-26 |
 | [436.911.10](436.911.10%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Praxislehrkr%C3%A4ften%20mit%20Grundauftrag%20f%C3%BCr%20die%20gleichzeitige%E2%80%A6.md) | Reglement vom 13. Dezember 2005 über die Entschädigung von Praxislehrkräften mit Grundauftrag für die gleichzeitige Betreuung von mehreren Studierenden sowie für die teilzeitliche Betreuung von Studierenden |  | 2005-12-13 | 2005-12-13 |
 | [436.911.11](436.911.11%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20das%20Fachdiplomstudium%20Sekundarstufe%20I.md) | Studien- und Prüfungsreglement vom 22. November 2005 für das Fachdiplomstudium Sekundarstufe I |  | 2005-11-22 | 2005-11-22 |
