@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -19,5 +19,6 @@
 | [832.112.31](832.112.31%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20dans%20l%27assurance%20obligatoire%20des%20soins%20en%20cas%20de%20maladie%E2%80%A6.md) | Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS) | OPAS | 1996-01-01 | 2009-10-01 ([RO 2009 4251](https://fedlex.data.admin.ch/eli/oc/2009/521)) |
 | [832.112.4](832.112.4%20Ordonnance%20sur%20les%20subsides%20f%C3%A9d%C3%A9raux%20destin%C3%A9s%20%C3%A0%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance%20maladie%20%28ORPM%29.md) | Ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction des primes dans l'assurance maladie (ORPM) | ORPM | 2008-01-01 | 2008-01-01 ([RO 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
 | [832.112.5](832.112.5%20Ordonnance%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%E2%80%99assurance-maladie%20en%20faveur%20des%20rentiers%E2%80%A6%20%28ORPMUE%29.md) | Ordonnance du 3 juillet 2001 concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni (ORPMUE) | ORPMUE | 2002-06-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
-| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202009%20permettant%E2%80%A6.md) | Ordonnance du DFI du 27 mai 2009 sur les indices du niveau des prix et sur les primes minimales 2009 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2009-06-01 | 2009-06-01 ([RO 2009 2837](https://fedlex.data.admin.ch/eli/oc/2009/371)) |
+| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202009%20permettant%E2%80%A6%20%282009-371%29.md) | Ordonnance du DFI du 27 mai 2009 sur les indices du niveau des prix et sur les primes minimales 2009 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2009-06-01 | - |
+| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20minimales%202010%20permettant%E2%80%A6.md) | Ordonnance du DFI du 20 novembre 2009 sur les indices du niveau des prix et sur les primes minimales 2010 permettant de calculer la réduction de primes dans la Communauté européenne, en Islande et en Norvège |  | 2010-01-01 | 2010-01-01 ([RO 2009 6557](https://fedlex.data.admin.ch/eli/oc/2009/806)) |
 | [832.14](832.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27adaptation%20des%20participations%20cantonales%20aux%20co%C3%BBts%20des%20traitements%20hospitaliers%E2%80%A6.md) | Loi fédérale du 21 juin 2002 sur l'adaptation des participations cantonales aux coûts des traitements hospitaliers dispensés dans le canton selon la loi fédérale sur l'assurance-maladie |  | 2002-01-01 | 2008-01-01 ([RO 2008 9](https://fedlex.data.admin.ch/eli/oc/2008/5)) |
