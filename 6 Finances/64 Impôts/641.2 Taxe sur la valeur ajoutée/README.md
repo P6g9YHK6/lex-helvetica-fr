@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [641.201.31](641.201.31%20Ordonnance%20du%20DFF%20r%C3%A9gissant%20la%20franchise%20d%27imp%C3%B4t%20%C3%A0%20l%27importation%20de%20biens%20en%20petites%20quantit%C3%A9s%E2%80%A6.md) | Ordonnance du DFF du 4 avril 2007 régissant la franchise d'impôt à l'importation de biens en petites quantités, d'une valeur minime ou dont le montant de l'impôt est insignifiant |  | 2007-05-01 | 2007-05-01 ([RO 2007 1797](https://fedlex.data.admin.ch/eli/oc/2007/260)) |
-| [641.201.41](641.201.41%20Ordonnance%20du%20DFF%20r%C3%A9gissant%20l%27exon%C3%A9ration%20fiscale%20de%20livraisons%20de%20biens%20priv%C3%A9s%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance du DFF du 4 avril 2007 régissant l'exonération fiscale de livraisons de biens privés sur le territoire suisse en vue de l'exportation dans le trafic touristique |  | 2007-05-01 | 2007-05-01 ([RO 2007 1799](https://fedlex.data.admin.ch/eli/oc/2007/261)) |
 | [641.201.49](641.201.49%20Ordonnance%20du%20DFF%20sur%20les%20taux%20de%20l%27int%C3%A9r%C3%AAt%20moratoire%20et%20de%20l%27int%C3%A9r%C3%AAt%20r%C3%A9mun%C3%A9ratoire.md) | Ordonnance du DFF du 4 avril 2007 sur les taux de l'intérêt moratoire et de l'intérêt rémunératoire |  | 2007-05-01 | 2007-05-01 ([RO 2007 1801](https://fedlex.data.admin.ch/eli/oc/2007/262)) |
 | [641.201.511](641.201.511%20Ordonnance%20du%20DFF%20concernant%20les%20donn%C3%A9es%20et%20informations%20%C3%A9lectroniques%20%28OelDI%29.md) | Ordonnance du DFF du 11 décembre 2009 concernant les données et informations électroniques (OelDI) | OelDI | 2010-01-01 | 2010-01-01 ([RO 2009 6803](https://fedlex.data.admin.ch/eli/oc/2009/829)) |
 | [641.201.511.1](641.201.511.1%20Ordonnance%20de%20l%27AFC%20sur%20les%20services%20de%20certification%20dans%20le%20domaine%20de%20l%27OelDI.md) | Ordonnance de l'AFC du 14 décembre 2009 sur les services de certification dans le domaine de l'OelDI |  | 2010-01-01 | 2010-01-01 ([RO 2009 6811](https://fedlex.data.admin.ch/eli/oc/2009/830)) |
