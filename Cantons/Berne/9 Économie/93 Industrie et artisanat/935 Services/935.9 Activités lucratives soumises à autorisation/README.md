@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [935.911.1](935.911.1%20Ordonnance%20portant%20introduction%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20itin%C3%A9rant%20et%20le%20cr%C3%A9dit%E2%80%A6.md) | Ordonnance portant introduction de la législation fédérale sur le commerce itinérant et le crédit à la consommation |  | 2004-01-01 | 2004-01-01 |
+| [935.911.1](935.911.1%20Ordonnance%20portant%20introduction%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20itin%C3%A9rant%20et%20le%20cr%C3%A9dit%E2%80%A6.md) | Ordonnance portant introduction de la législation fédérale sur le commerce itinérant et le crédit à la consommation |  | 2004-01-01 | 2010-01-01 |
 | [935.976.1](935.976.1%20Ordonnance%20sur%20les%20taxis%20%28OT%29.md) | Ordonnance sur les taxis | OT | 2004-01-01 | 2009-01-01 |
