@@ -3,29 +3,26 @@ sr: "661"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20071201/fr"
-version_date: "2007-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20100101/fr"
+version_date: "2010-01-01"
 type: "Loi fédérale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
 # Loi fédérale <br>sur la taxe d’exemption de l’obligation de servir
 
 (LTEO)
 
-du 12 juin 1959 (Etat le 1er décembre 2007)
+du 12 juin 1959 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art 18, al. 4, et 45bis, al. 2, de la constitution[^preamble-1];[^preamble-2] <br>vu le message du Conseil fédéral du 11 juillet 1958[^preamble-3],
+vu les art. 18, al. 4, et 45bis, al. 2, de la constitution[^preamble-1];[^preamble-2] <br>vu le message du Conseil fédéral du 11 juillet 1958[^preamble-3],
 
 arrête:
 
-[^preface-1]: ¶ RO 1959 2097
 [^preamble-1]: [RS 1 3; RO 1958 371, 1966 1730]. Aux dispositions mentionnées correspondent actuellement les art. 40, al. 2, et 59, al. 3, de la Constitution du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 327; FF 1999 7145).
 [^preamble-3]: FF 1958 II 349
@@ -44,7 +41,7 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 <sup>1</sup> Sont assujettis à la taxe les hommes astreints au service qui sont domiciliés en Suisse ou à l’étranger et qui, au cours d’une année civile (année d’assujettissement):[^art_2assujettis-2]
 
 - a. [^art_2assujettis-3] ne sont pas, pendant plus de six mois, incorporés dans une formation de l’armée et ne sont pas astreints au service civil;
-- b. ...[^art_2assujettis-4]
+- b. …[^art_2assujettis-4]
 - c. [^art_2assujettis-5] n’effectuent pas le service militaire ou le service civil qui leur incombent en tant qu’hommes astreints au service.
 
 <sup>2</sup> N’est pas assujetti à la taxe celui qui, au cours de l’année d’assujettissement, a accompli effectivement son service militaire[^art_2assujettis-6], bien qu’il n’ait pas été incorporé pendant l’année entière en tant qu’homme astreint au service.
@@ -150,12 +147,9 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 
 ### Art. 8[^art_8service-1] Service militaire ou service civil non effectué[^art_8service-2] <a id="art-8"></a>
 
-<sup>1</sup> Le service militaire est réputé non effectué au sens de la présente loi lorsque l’homme astreint au service n’accomplit pas plus de la moitié du service militaire que doivent accomplir les hommes astreints au service de la même incorporation, du même grade, de la même fonction et du même âge.
+<sup>1</sup> Le service militaire est réputé non effectué au sens de la présente loi lorsque l’homme astreint n’a pas accompli le service que sont tenus d’accomplir les hommes de la même incorporation, du même grade, de la même fonction et du même âge.[^art_8service-3]
 
-<sup>1bis</sup> Le service civil est réputé non effectué lorsque la personne astreinte:
-
-- a. n’a pas accompli au moins 30 jours de service valables pendant l’année civile qui suit l’acceptation de sa demande d’admission;
-- b. en cas de fractionnement du service civil, n’a pas accompli, au minimum tous les deux ans, au moins 30 jours de service valables, et n’a pas encore atteint le nombre total de jours de service qu’elle doit accomplir.[^art_8service-3]
+<sup>1bis</sup> Le service civil est réputé non effectué lorsque l’homme astreint n’a pas accompli au moins 26 jours de service valables pendant chacune des années qui suivent l’année civile durant laquelle la décision d’admission est entrée en force.[^art_8service-4]
 
 <sup>2</sup> L’homme astreint au service ne doit pas s’acquitter de la taxe pour un service qu’il n’a pu accomplir pour des raisons militaires, à la suite de mesures de police contre les épidémies ou pour d’autres raisons ne tenant pas à sa personne.
 
@@ -163,7 +157,8 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 
 [^art_8service-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
 [^art_8service-2]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
-[^art_8service-3]: Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
+[^art_8service-3]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
+[^art_8service-4]: Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil (RS 824.0). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ### Art. 9 Unité de l’année d’assujettissement <a id="art-9"></a>
 
@@ -189,40 +184,42 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 ### Art. 12[^art_12d-1] Déductions <a id="art-12"></a>
 
-<sup>1</sup> Sont déduits du revenu net:
+<sup>1</sup> Sont déduites du revenu net:[^art_12d-2]
 
-- a. [^art_12d-2] 5500 francs pour l’assujetti marié vivant en ménage commun et pour l’assujetti veuf, séparé, divorcé ou célibataire qui vit en ménage commun avec des enfants ou des personnes nécessiteuses dont il assume pour l’essentiel l’entretien;
+- a. …[^art_12d-3]
 - b. les déductions sociales pour chaque année d’assujettissement, selon les dispositions en vigueur pour l’impôt fédéral direct;
 - c. les prestations imposables que l’assujetti reçoit de l’assurance militaire, de l’assurance-invalidité, de la Caisse nationale suisse d’assurance en cas d’accidents ou d’une autre assurance-accidents, maladie ou invalidité de droit public ou de droit privé;
-- d. les frais d’entretien dont il est prouvé qu’ils sont occasionnés par l’invalidité de l’assujetti, dans la mesure où, pour ces frais, il ne reçoit de prestations d’aucune assurance de droit public ou de droit privé.
+- d. …[^art_12d-4].
 
 <sup>2</sup> Sont déterminantes les conditions de l’assujetti au cours de la période de taxation au titre de l’impôt qui a servi de base au calcul de la taxe. Si la taxe est fixée au vu d’une déclaration particulière, le droit aux déductions est fondé sur les conditions dans lesquelles se trouvait l’assujetti à la fin de l’année d’assujettissement.
 
 [^art_12d-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
-[^art_12d-2]: Nouvelle teneur selon l’art. 1 de l’O du DFF du 14 juillet 2005 sur l’adaptation de la déduction pour les assujettis mariés et ceux qui leur sont assimilés dans le cadre de la taxe d’exemption de l’obligation de servir, en vigueur depuis le 1er janv. 2006 (RO 2005 3585). Elle s’applique pour la première fois à l’année d’assujettissement 2006 (art. 2 de ladite ordonnance).
+[^art_12d-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
+[^art_12d-3]: Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
+[^art_12d-4]: Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ## Chapitre 3 Calcul de la taxe
 
 ### Art. 13[^art_13taux-1] Taux <a id="art-13"></a>
 
-<sup>1</sup> La taxe s’élève à 3 francs par 100 francs du revenu soumis à la taxe, mais à 200 francs au moins.[^art_13taux-2]
+<sup>1</sup> La taxe s’élève à 3 francs par 100 francs du revenu soumis à la taxe, mais à 400 francs au moins.[^art_13taux-2]
 
 <sup>2</sup> Pour les handicapés soumis à la taxe qui ne sont pas exonérés de la taxe au sens de l’art. 4, al. 1, let. a, la taxe est réduite de moitié.
 
 [^art_13taux-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
-[^art_13taux-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
+[^art_13taux-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
 [^art_14-1]: Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
 
-### Art. 15[^art_15echelonnement-1] Echelonnement en cas d’accomplissement partiel du service <a id="art-15"></a>
+### Art. 15[^art_15r-1] Réduction d’après les jours de service accomplis au cours de l’année <a id="art-15"></a>
 
-<sup>1</sup> Celui qui, en tant qu’astreint au service militaire, n’a pas accompli plus de la moitié, mais au moins trois jours de son service militaire au cours de l’année d’assujettissement, doit la moitié de la taxe.
+<sup>1</sup> L’homme astreint au service militaire qui a accompli plus de la moitié de ses jours de service au cours de l’année d’assujettissement doit la moitié de la taxe.
 
-<sup>2</sup> Celui qui, en tant qu’astreint au service civil, a accompli moins de trente jours, mais au moins cinq jours de service valables au cours de l’année d’assujettissement, doit la moitié de la taxe.
+<sup>2</sup> L’homme astreint au service civil qui a accompli entre 14 et 25 jours de service valables au cours de l’année d’assujettissement doit la moitié de la taxe.
 
-[^art_15echelonnement-1]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
+[^art_15r-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ### Art. 16[^art_16-1] <a id="art-16"></a>
 
@@ -236,14 +233,15 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 [^art_18-1]: Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 
-### Art. 19[^art_19echelonnement-1] Echelonnement d’après les jours de service <a id="art-19"></a>
+### Art. 19[^art_19r-1] Réduction d’après le nombre total des jours de service accomplis[^art_19r-2] <a id="art-19"></a>
 
 <sup>1</sup> La taxe est réduite d’après le nombre total des jours de service que l’assujetti a accomplis jusqu’à la fin de l’année d’assujettissement.
 
-<sup>2</sup> La réduction est d’un dixième pour 50 à 99 jours de service militaire (75 à 149 jours de service civil) et d’un dixième par tranche de 50 jours de service militaire (75 jours de service civil) en plus ou par fraction de celle-ci.[^art_19echelonnement-2]
+<sup>2</sup> La réduction est d’un dixième pour 50 à 99 jours de service militaire (75 à 149 jours de service civil) et d’un dixième par tranche de 50 jours de service militaire (75 jours de service civil) en plus ou par fraction de celle-ci.[^art_19r-3]
 
-[^art_19echelonnement-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
-[^art_19echelonnement-2]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
+[^art_19r-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+[^art_19r-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
+[^art_19r-3]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
 
 ### Art. 20[^art_20-1] <a id="art-20"></a>
 
@@ -277,7 +275,7 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 [^art_22organisation-1]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 [^art_22organisation-2]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 [^art_22organisation-3]: RS 831.10
-[^art_22organisation-4]: Introduit par le ch. 7 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+[^art_22organisation-4]: Introduit par le ch. 7 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 
 ### Art. 23[^art_23comp-1] Compétence <a id="art-23"></a>
 
@@ -301,24 +299,25 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 - f. l’assurance militaire[^art_24assistance-1];
 - g. les institutions d’assurances sociales au sens de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^art_24assistance-2];
 - h. les services de la protection civile des communes;
-- i. les services cantonaux, régionaux et communaux de sapeurs-pompiers;
-- j. les offices cantonaux de poursuites et faillites.[^art_24assistance-3]
+- i. …[^art_24assistance-3]
+- j. les offices cantonaux de poursuites et faillites.[^art_24assistance-4]
 
-<sup>3</sup> Le Conseil fédéral peut imposer à d’autres services l’assistance administrative prévue à l’al. 2.[^art_24assistance-4]
+<sup>3</sup> Le Conseil fédéral peut imposer à d’autres services l’assistance administrative prévue à l’al. 2.[^art_24assistance-5]
 
-<sup>4</sup> Les données dont la communication est obligatoire sont les indications nécessaires à la constatation de l’assujettissement et à l’exonération ainsi qu’à la perception, au recouvrement et au remboursement de la taxe, notamment l’identité des personnes concernées, les indications des contrôles militaires et du service civil, les données fiscales, les indications justifiant une réduction de la taxe et les indications sur la santé.[^art_24assistance-5]
+<sup>4</sup> Les données dont la communication est obligatoire sont les indications nécessaires à la constatation de l’assujettissement et à l’exonération ainsi qu’à la perception, au recouvrement et au remboursement de la taxe, notamment l’identité des personnes concernées, les indications des contrôles militaires et du service civil, les données fiscales, les indications justifiant une réduction de la taxe et les indications sur la santé.[^art_24assistance-6]
 
-<sup>5</sup> Les données peuvent être communiquées dans des cas d’espèce ou sous forme de listes ou encore sur des supports de données électroniques.[^art_24assistance-6]
+<sup>5</sup> Les données peuvent être communiquées dans des cas d’espèce ou sous forme de listes ou encore sur des supports de données électroniques.[^art_24assistance-7]
 
-<sup>6</sup> Les données personnelles et les équipements utilisés, tels que les supports de données, les programmes informatiques et la documentation concernant ces programmes, sont à protéger de toute manipulation, modification ou destruction non autorisées ainsi que du vol.[^art_24assistance-7]
+<sup>6</sup> Les données personnelles et les équipements utilisés, tels que les supports de données, les programmes informatiques et la documentation concernant ces programmes, sont à protéger de toute manipulation, modification ou destruction non autorisées ainsi que du vol.[^art_24assistance-8]
 
 [^art_24assistance-1]: Nouvelle expression selon le ch. II al. 1 let. d de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881 2883; FF 2004 2659).
 [^art_24assistance-2]: RS 832.20
-[^art_24assistance-3]: Nouvelle teneur selon le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-[^art_24assistance-4]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+[^art_24assistance-3]: Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
+[^art_24assistance-4]: Nouvelle teneur selon le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 [^art_24assistance-5]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 [^art_24assistance-6]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 [^art_24assistance-7]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+[^art_24assistance-8]: Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 
 ## Chapitre 5 Taxation et voies de droit
 
@@ -459,24 +458,23 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 ### Art. 33[^art_33sommation-1] Sommation <a id="art-33"></a>
 
-<sup>1</sup> Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, une sommation assortie d’un délai supplémentaire de 15 jours est notifiée à l’assujetti. S’il n’observe pas le délai supplémentaire, une deuxième sommation lui est notifiée.
+Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, une sommation assortie d’un délai supplémentaire de 15 jours est notifiée à l’assujetti.
 
-<sup>2</sup> L’autorité compétente peut percevoir un émolument pour la deuxième sommation.
-
-[^art_33sommation-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
+[^art_33sommation-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ### Art. 34[^art_34ex-1] Exécution forcée <a id="art-34"></a>
 
-<sup>1</sup> Lorsqu’une taxe faisant l’objet d’une décision exécutoire n’est pas acquittée ensuite de la deuxième sommation, une procédure de poursuite est introduite contre le débiteur.
+<sup>1</sup> Lorsqu’une taxe devenue exécutoire n’a pas été payée ensuite de la sommation, une procédure de poursuite est introduite contre le débiteur.[^art_34ex-2]
 
 <sup>2</sup> Si le débiteur de la taxe n’a pas de domicile en Suisse ou qu’un séquestre a été ordonné sur des biens lui appartenant, la procédure de poursuite peut être introduite sans sommation préalable.
 
-<sup>3</sup> Dans la procédure de poursuite, les décisions de taxation et les décisions sur réclamation et sur recours, une fois entrées en force, produisent les mêmes effets qu’un jugement exécutoire au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_34ex-2].
+<sup>3</sup> Dans la procédure de poursuite, les décisions de taxation et les décisions sur réclamation et sur recours, une fois entrées en force, produisent les mêmes effets qu’un jugement exécutoire au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_34ex-3].
 
 <sup>4</sup> Il n’est pas nécessaire de produire les créances de taxation dans les inventaires officiels et les appels aux créanciers.
 
 [^art_34ex-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
-[^art_34ex-2]: RS 281.1
+[^art_34ex-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
+[^art_34ex-3]: RS 281.1
 
 ### Art. 34*a*[^art_34ademande-1] Demande de restitution de taxes payées par erreur <a id="art-34a"></a>
 
@@ -548,9 +546,9 @@ A chaque interruption, un nouveau délai de prescription commence à courir.
 
 ### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Celui qui rattrape le service militaire qu’il aurait dû accomplir au cours de l’année d’assujettissement dans sa classe d’âge a droit au remboursement de la taxe payée pour l’année d’assujettissement. Celui qui rattrape le service civil qu’il aurait dû accomplir au cours de l’année d’assujettissement a également droit au remboursement de la taxe payée une fois qu’il a effectué toutes ses périodes d’affectation ordinaires.[^art_39-1]
+<sup>1</sup> Celui qui rattrape le service militaire ou le service civil a droit au remboursement de la taxe une fois qu’il a accompli la durée totale des services obligatoires.[^art_39-1]
 
-<sup>2</sup> La taxe payée par suite de l’accomplissement tardif de l’école de recrues est remboursée dès que l’obligation réglementaire de servir a été rattrapée.[^art_39-2]
+<sup>2</sup> *…*[^art_39-2]
 
 <sup>3</sup> La demande de remboursement doit être présentée à l’autorité cantonale compétente du canton pour lequel la taxe a été perçue. Cette autorité décide sous réserve de réclamation et de recours (art. 30 et 31).[^art_39-3]
 
@@ -558,21 +556,19 @@ A chaque interruption, un nouveau délai de prescription commence à courir.
 
 <sup>5</sup> Les montants remboursés ne portent pas d’intérêt.[^art_39-5]
 
-[^art_39-1]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
-[^art_39-2]: Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933). Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
+[^art_39-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
+[^art_39-2]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 [^art_39-3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 [^art_39-4]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
 [^art_39-5]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3707 3712; FF 2002 816).
 
-## Chapitre 8 Dispositions pénales[^chapitre_8dispositions_pénales-1]
+## Chapitre 8 Dispositions pénales
 
-[^chapitre_8dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+### Art. 40[^art_40fraude-1] Fraude en matière de taxe <a id="art-40"></a>
 
-### Art. 40 Fraude en matière de taxe[^art_40fraude-1] <a id="art-40"></a>
+Celui qui, en vue de se soustraire au paiement d’une taxe ou de se procurer ou de procurer à un tiers quelque autre avantage pécuniaire illicite, aura créé un titre faux, falsifié un titre, fabriqué un titre supposé ou, pour tromper autrui, fait usage d’un tel titre créé, falsifié ou fabriqué par un tiers sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Celui qui, en vue de se soustraire au paiement d’une taxe ou de se procurer ou de procurer à un tiers quelque autre avantage pécuniaire illicite, aura créé un titre faux, falsifié un titre, fabriqué un titre supposé ou, pour tromper autrui, fait usage d’un tel titre créé, falsifié ou fabriqué par un tiers sera puni de l’emprisonnement ou d’une amende.
-
-[^art_40fraude-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+[^art_40fraude-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ### Art. 41 Soustraction <a id="art-41"></a>
 
@@ -582,9 +578,11 @@ Celui qui, en vue de se soustraire au paiement d’une taxe ou de se procurer ou
 
 <sup>3</sup> La tentative de soustraction et la complicité sont punissables.
 
-<sup>4</sup> La soustraction et la peine en cas de soustraction se prescrivent par cinq ans.
+<sup>4</sup> La soustraction et la peine en cas de soustraction se prescrivent par cinq ans.[^art_41soustraction-1]
 
 <sup>5</sup> L’assujetti est tenu d’acquitter la taxe dont la perception a été omise ou qui a été remboursée ou remise à tort, alors même qu’aucune personne déterminée ne peut être poursuivie ou condamnée. La créance de rappel est notifiée dans une décision de taxation, sous réserve de réclamation et de recours.
+
+[^art_41soustraction-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ### Art. 42[^art_42-1] <a id="art-42"></a>
 
@@ -634,12 +632,12 @@ L’emploi de documents dans une procédure concernant l’application de la pr�
 
 <sup>2</sup> Le Conseil fédéral peut déclarer la présente loi applicable aux ressortissants d’Etats étrangers domiciliés en Suisse, si ces Etats astreignent les ressortissants suisses à effectuer en personne un service militaire ou un service civil, ou à verser une taxe d’exemption.[^art_47attribution-3]
 
-<sup>3</sup> Le Conseil fédéral adapte la déduction prévue à l’art. 12, al. 1, let. a, pour les assujettis mariés, aux principes en vigueur en matière de renchérissement pour l’impôt fédéral direct.[^art_47attribution-4]
+<sup>3</sup> …[^art_47attribution-4]
 
 [^art_47attribution-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
 [^art_47attribution-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
 [^art_47attribution-3]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er janv. 1997 (RS 824.0).
-[^art_47attribution-4]: Introduit par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933). Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+[^art_47attribution-4]: Introduit par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933). Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 1085 1087; FF 2008 2379).
 
 ### Art. 48 Abrogation du droit ancien <a id="art-48"></a>
 
@@ -677,7 +675,7 @@ II
 
 1 L’arrêté fédéral du 9 octobre 1964[^dispositions_finales_de_la_modification_-2] concernant la taxe d’exemption des hommes astreints aux obligations militaires qui ont l’âge de servir dans le landsturm est abrogé.
 
-2 ...[^dispositions_finales_de_la_modification_-3]
+2 …[^dispositions_finales_de_la_modification_-3]
 
 III
 
