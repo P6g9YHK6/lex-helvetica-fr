@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -36,7 +36,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 Les organismes en charge du tourisme sont :
 
-- a) la Fondation pour le tourisme (ci-après : fondation);
+- a) la Fondation pour le tourisme (ci-après : la fondation);
 - b) Genève Tourisme.(5)
 
 ### Chapitre II Fondation pour le tourisme
@@ -99,9 +99,9 @@ Sont assujettis à la taxe de séjour tous les hôtes de passage ou en séjour, 
 
 ### Art. 10 Exonération <a id="art-10"></a>
 
-Sont exonérés de cette taxe :
+Sont exonérés de cette taxe : (8)
 
-- a) les personnes qui ont leur domicile fiscal dans le canton au sens de l’article 2 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt);(4)
+- a) les personnes qui ont leur domicile fiscal dans le canton au sens de l'article 2 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;
 - b) les personnes incorporées dans l’armée et la protection civile, lorsqu’elles sont en service commandé;
 - c) les patients et pensionnaires d’hôpitaux, de cliniques, de homes et d’établissements pour personnes âgées ou handicapées;
 - d) les personnes qui séjournent de manière durable dans le canton pour y fréquenter un établissement public d’instruction, un institut ou un pensionnat, ou encore pour y faire un apprentissage.
@@ -173,12 +173,11 @@ Sont assujettis au paiement des taxes de tourisme les bénéficiaires économiqu
 
 1 La taxe de promotion du tourisme due par les établissements d'hébergement appartenant aux catégories K, L et M définies à l'article 51 de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, est déterminée en fonction de la catégorie de l'établissement concerné. 2 Le Conseil d'Etat fixe le montant de la taxe de base dans les limites suivantes :
 
-| a) | 1 étoile | entre 20 et 40 F |
-|---|---|---|
-| b) | 2 étoiles | entre 40 et 60 F |
-| c) | 3 étoiles | entre 60 et 80 F |
-| d) | 4 étoiles | entre 80 et 130 F |
-| e) | 5 étoiles | entre 130 et 180 F |
+- a) 1 étoile entre 20 et 40 F
+- b) 2 étoiles entre 40 et 60 F
+- c) 3 étoiles entre 60 et 80 F
+- d) 4 étoiles entre 80 et 130 F
+- e) 5 étoiles entre 130 et 180 F
 
 3 Le Conseil d'Etat détermine les modalités de classification des établissements d'hébergement. 4 La taxe annuelle est calculée en multipliant la taxe de base par le nombre de lits de l'établissement concerné.
 
@@ -270,3 +269,4 @@ n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6, 7, 12, 14, 17/1d, 18, 19, 
 | 6. n.t. : 35 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
 | 7. n.t. : 32/1, 32/2, 32/3 | 26.06.2008 | 01.01.2009 |
+| 8. n.t. : 10/a | 27.09.2009 | 01.01.2010 |
