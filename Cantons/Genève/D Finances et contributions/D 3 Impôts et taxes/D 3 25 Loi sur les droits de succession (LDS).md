@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -58,11 +58,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 5(10) Réduction de droits concernant certaines successions d’étrangers <a id="art-5"></a>
 
-1 Dans les cas visés à l'article 6A, alinéa 2, les successions des étrangers à la Suisse, ouvertes dans le canton de Genève, bénéficient d'une réduction de 50% des droits de succession sur les parts dévolues aux héritiers légaux de la première catégorie visée à l'article 17 (héritiers en ligne directe et conjoint survivant) si toutes les conditions de l'alinéa 2 sont réunies.(27) 2 La réduction est accordée lorsque tant la personne décédée que la personne qui était son conjoint au moment du décès sont nées hors de Suisse, qu’elles n’en ont jamais possédé la nationalité et n’y ont jamais exercé d’activité lucrative, qu’elles se sont établies dans le canton avant le 1er juillet 1979 et y ont été domiciliées sans interruption jusqu’au moment de ce décès.(16) 3 Pour la personne qui, au moment de son décès était au bénéfice d’une imposition spéciale selon l’article 14 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), l’activité qu’elle a pu avoir au sein d’une organisation internationale ayant conclu un accord de siège avec la Confédération suisse n’est pas considérée comme activité lucrative exercée en Suisse au sens de l’alinéa 2.(25) 4 La réduction n’est accordée que sur demande des héritiers intéressés, qui doivent justifier que toutes les conditions requises sont remplies. 5 Cette réduction n’est pas applicable aux donations entre vifs. 6 Les successions bénéficiant de la réduction restent soumises aux autres dispositions de la présente loi.
+1 Dans les cas visés à l'article 6A, alinéa 2, les successions des étrangers à la Suisse, ouvertes dans le canton de Genève, bénéficient d'une réduction de 50% des droits de succession sur les parts dévolues aux héritiers légaux de la première catégorie visée à l'article 17 (héritiers en ligne directe et conjoint survivant) si toutes les conditions de l'alinéa 2 sont réunies.(27) 2 La réduction est accordée lorsque tant la personne décédée que la personne qui était son conjoint au moment du décès sont nées hors de Suisse, qu’elles n’en ont jamais possédé la nationalité et n’y ont jamais exercé d’activité lucrative, qu’elles se sont établies dans le canton avant le 1er juillet 1979 et y ont été domiciliées sans interruption jusqu’au moment de ce décès.(16) 3 Pour la personne qui, au moment de son décès était au bénéfice d’une imposition spéciale selon l’article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(33), l’activité qu’elle a pu avoir au sein d’une organisation internationale ayant conclu un accord de siège avec la Confédération suisse n’est pas considérée comme activité lucrative exercée en Suisse au sens de l’alinéa 2.(25) 4 La réduction n’est accordée que sur demande des héritiers intéressés, qui doivent justifier que toutes les conditions requises sont remplies. 5 Cette réduction n’est pas applicable aux donations entre vifs. 6 Les successions bénéficiant de la réduction restent soumises aux autres dispositions de la présente loi.
 
 ### Art. 6(30) Exonérations de certaines institutions <a id="art-6"></a>
 
-1 Sont exempts de tous droits, pour toute succession, les institutions d’héritiers, legs et autres libéralités à cause de mort à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements. 2 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits de succession, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.
+1 Sont exempts de tous droits, pour toute succession, les institutions d’héritiers, legs et autres libéralités à cause de mort à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements. 2 Le Conseil d'Etat peut exempter partiellement ou totalement des droits des personnes morales qui ont leur siège à l'étranger, lorsqu'elles poursuivent un but de service public ou d'utilité publique. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions du Conseil d'Etat ne sont pas sujettes à recours cantonal. Le Conseil d’Etat présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur les réductions des droits de succession octroyées à des institutions à l’étranger.(33) 3 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits de succession, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.(33)
 
 ### Art. 6A(27) Exonération de certains bénéficiaires <a id="art-6a"></a>
 
@@ -71,7 +71,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a) du conjoint survivant;
 - b) des parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant, même si l'adoption n'est prononcée qu'après le décès de celui-ci; l'enfant mineur placé en vue d'une future adoption peut bénéficier, sur demande, du même statut que l'enfant adopté s'il est établi par une attestation de l'autorité tutélaire que le placement était effectivement fait en vue d'adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d'application.
 
-2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au jour du décès, le défunt était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt – LIPP-I), du 22 septembre 2000.
+2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au jour du décès, le défunt était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(33).
 
 ### Art. 7 Exonérations de base <a id="art-7"></a>
 
@@ -118,20 +118,19 @@ Principe Les immeubles et droits immobiliers sont estimés à leur valeur vénal
 - c) les rentes sur la tête du survivant des époux mariés sous le régime de la séparation de biens ou sous tout autre régime analogue, lorsque le capital constitutif de la rente a été payé des deniers du défunt;
 - d) les rentes réversibles en tout ou partie sur la tête de tout bénéficiaire.
 
-7 Les dispositions ci-dessus s’appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes. 8 Les primes payées par le bénéficiaire, de ses propres deniers, sont déduites à concurrence de la valeur capitalisée de la rente qui lui échoit. Conversion en capital 9 Pour le calcul des droits, la rente est convertie en capital, calculé d’après l’âge du ou des rentiers au moment de l’ouverture de leur droit, conformément au tableau de l’alinéa 12 du présent article. Réversibilité de l’exercice de l’usufruit – Cas analogues 10 Ces dispositions sont applicables au cas où l’exercice de l’usufruit est réversible et à toute autre transmission analogue, notamment aux institutions de fidéicommis et aux trusts. Assurances et rentes différées 11 Les assurances et rentes différées sont estimées à leur valeur de rachat. Capitalisation des rentes viagères et des pensions 12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
+7 Les dispositions ci-dessus s’appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes. 8 Les primes payées par le bénéficiaire, de ses propres deniers, sont déduites à concurrence de la valeur capitalisée de la rente qui lui échoit. Conversion en capital 9 Pour le calcul des droits, la rente est convertie en capital, calculé d’après l’âge du ou des rentiers au moment de l’ouverture de leur droit, conformément au tableau de l’alinéa 12 du présent article. Réversibilité de l’exercice de l’usufruit – Cas analogues 10 Ces dispositions sont applicables au cas où l’exercice de l’usufruit est réversible et à toute autre transmission analogue, notamment aux institutions de fidéicommis et aux trusts. Assurances et rentes différées 11 Les assurances et rentes différées sont estimées à leur valeur de rachat. 12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
 
-fois la rente annuelle jusqu’à l’âge de 39 ans,
+17 jusqu’à l’âge de 39 ans,
 
-fois la rente annuelle de 40 à 44 ans, 13 de 45 à 49 ans,
+15 de 40 à 44 ans,
 
-11½ de 50 à 54 ans,
+13 de 45 à 49 ans,
 
-10 de 55 à 59 ans,
-
-8½ de 60 à 64 ans,
-
-| 7 | fois la rente annuelle | de 65 à 69 ans, |
+| 11½ | fois la rente annuelle | de 50 à 54 ans, |
 |---|---|---|
+| 10 | fois la rente annuelle | de 55 à 59 ans, |
+| 8½ | fois la rente annuelle | de 60 à 64 ans, |
+| 7 | fois la rente annuelle | de 65 à 69 ans, |
 | 5½ | fois la rente annuelle | de 70 à 74 ans, |
 | 4 | fois la rente annuelle | de 75 à 79 ans, |
 | 3 | fois la rente annuelle | de 80 à 84 ans, |
@@ -547,7 +546,7 @@ La présente loi entre en vigueur le 1 er janvier 1961.
 
 Les successions ouvertes avant l’entrée en vigueur de la présente loi restent soumises aux dispositions des lois qui étaient alors en vigueur, sauf en ce qui concerne les attributions et compétences administratives, le contrôle, les modalités de paiement, de recouvrement et de recours, qui sont régis par la présente loi.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
 26.11.1960 01.01.1961
 
@@ -555,79 +554,72 @@ Les successions ouvertes avant l’entrée en vigueur de la présente loi resten
 
 Modifications et commentaire :
 
-| 1. n.t. : 33/1 | 24.09.1965 | 06.11.1965 |
-|---|---|---|
-| 2. n.t. : 5 | 16.03.1967 | 01.01.1967 |
-| 3. n.t. : 6/1l | 25.10.1968 | 01.01.1969 |
-| 4. n.t. : 3/3-4, 5/3, 12/13c, 17/3-4, 17/6, 26, 36/1, 46/14, 47/3, 71/4, 73/2-4, 74; | 15.11.1968 | 28.12.1968 |
+1\. n.t. : 33/1 24.09.1965 06.11.1965
 
-(d. : 75 >> 76), (d. : 76 >> 75)
+2\. n.t. : 5 16.03.1967 01.01.1967
 
-| 5. n.t. : 68/1; | 06.12.1968 | 01.03.1969 |
-|---|---|---|
+3\. n.t. : 6/1l 25.10.1968 01.01.1969
 
-a. : 67/2-3 (d. : 67/4-5 >> 67/2-3), 67/6-7 (d. : 67/8-9 >> 67/4-5), 68/2-4 (d. : 68/5-8 >> 68/2-5)
+4\. n.t. : 3/3-4, 5/3, 12/13c, 17/3-4, 17/6, 26, 36/1, 46/14, 47/3, 71/4, 73/2-4, 74; 15.11.1968 28.12.1968 (d. : 75 >> 76), (d. : 76 >> 75)
 
-| 6. n.t. : 68/1; | 29.05.1970 | 21.06.1970 |
-|---|---|---|
+5\. n.t. : 68/1; 06.12.1968 01.03.1969 a. : 67/2-3 (d. : 67/4-5 >> 67/2-3), 67/6-7 (d. : 67/8-9 >> 67/4-5), 68/2-4 (d. : 68/5-8 >> 68/2-5)
 
-a. : 67/4-5
+6\. n.t. : 68/1; 29.05.1970 21.06.1970 a. : 67/4-5
 
-| a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat | 20.11.1970 | 20.11.1970 |
-|---|---|---|
-| 7. n.t. : 6/1p | 19.02.1971 | 03.04.1971 |
-| 8. a. : 6/1o | 01.12.1972 | 01.01.1973 |
-| 9. n.t. : 10/1 | 01.10.1975 | 15.11.1975 |
-| 10. n.t. : 5 | 26.04.1979 | 01.07.1979 |
-| 11. n. : 17/8; | 17.05.1979 | 01.07.1979 |
+a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat 20.11.1970 20.11.1970
 
-n.t. : 17/6-7; a. : 17/2 (d. : 17/3-6 >> 17/2-5);
+7\. n.t. : 6/1p 19.02.1971 03.04.1971
 
-| 12. n.t. : 48 | 07.05.1981 | 01.01.1982 |
-|---|---|---|
-| 13. n. : 10A, (d. : 73/1b-c >> 73/1c-d) 73/1b; | 15.09.1983 | 12.11.1983 |
+8\. a. : 6/1o 01.12.1972 01.01.1973
 
-n.t. : 10
+9\. n.t. : 10/1 01.10.1975 15.11.1975
 
-| 14. n.t. : 73/1a | 01.12.1983 | 01.01.1984 |
-|---|---|---|
-| 15. n.t. : 45/2, 46/11, 68/4, 71/5 | 10.04.1987 | 01.08.1987 |
-| 16. n.t. : 5/2, 12/6b, 46/1 | 04.11.1988 | 01.01.1989 |
-| 17. a. : 74/b | 25.11.1988 | 21.01.1989 |
-| 18. n.t. : 6/1f-i | 09.11.1990 | 12.01.1991 |
-| 19. n. : 61A; | 12.02.1993 | 01.01.1995 |
+10\. n.t. : 5 26.04.1979 01.07.1979
 
-n.t. : 49, 62, 70/1 phr. 1; a. : 61/2, 65/5, 67/3, 68/5
+11\. n. : 17/8; 17.05.1979 01.07.1979 n.t. : 17/6-7; a. : 17/2 (d. : 17/3-6 >> 17/2-5);
 
-| 20. n.t. : 6/1j | 17.09.1993 | 13.11.1993 |
-|---|---|---|
-| 21. n.t. : dénomination du département (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3-4, 70/2-3, 72/3) | 28.04.1994 | 25.06.1994 |
-| 22. n.t. : 33/5b | 26.01.1996 | 23.03.1996 |
-| 23. n.t. : 46/6-7, 46/11, 46/13-15 | 26.04.1996 | 01.01.1997 |
-| 24. n.t. : 6/3, 68/1; | 11.06.1999 | 01.01.2000 |
+12\. n.t. : 48 07.05.1981 01.01.1982
 
-a. : 68/2 (d. : 68/3-4 >> 68/2-3)
+13\. n. : 10A, (d. : 73/1b-c >> 73/1c-d) 73/1b; 15.09.1983 12.11.1983 n.t. : 10
 
-| 25. n.t. : 5/3 | 22.09.2000 | 01.01.2001 |
-|---|---|---|
-| 26. n.t. : 30/3, 30/4b, 44/1b, 71/5, 74/a; | 04.10.2001 | 01.01.2002 |
+14\. n.t. : 73/1a 01.12.1983 01.01.1984
 
-a. : 46, 50/6 (sous-note), 50/6
+15\. n.t. : 45/2, 46/11, 68/4, 71/5 10.04.1987 01.08.1987
 
-| 27. n. : 6A, 12/13e, (d. : 17/1-8 >> 17/2-9) 17/1; | 08.02.2004 | 01.06.2004 |
-|---|---|---|
+16\. n.t. : 5/2, 12/6b, 46/1 04.11.1988 01.01.1989
 
-n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2; a. : 18
+17\. a. : 74/b 25.11.1988 21.01.1989
 
-| 28. n.t. : 52/1, 52/5; | 17.11.2006 | 27.01.2007 |
-|---|---|---|
+18\. n.t. : 6/1f-i 09.11.1990 12.01.1991
 
-a. : 52/2, 52/3, 52/4, 52/7, 73/4
+19\. n. : 61A; 12.02.1993 01.01.1995 n.t. : 49, 62, 70/1 phr. 1; a. : 61/2, 65/5, 67/3, 68/5
 
-| 29. n. : 1/2c, 1A; n.t. : 16/e, 29/3e | 20.05.2007 | 01.01.2007 |
-|---|---|---|
-| 30. n.t. : 6 | 01.06.2008 | 01.01.2009 |
-| 31. n.t. : 61A/1, 69/1, 69/3, 69/4, 70/1 phr. 1, 74/a | 26.06.2008 | 01.01.2009 |
-| 32. n.t. : 52/9, 67 (note), 67/1, 68/1, 72/4; | 18.09.2008 | 01.01.2009 |
+20\. n.t. : 6/1j 17.09.1993 13.11.1993
 
-a. : 42/2, 72/2
+21\. n.t. : dénomination du département (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3-4, 70/2-3, 72/3) 28.04.1994 25.06.1994
+
+22\. n.t. : 33/5b 26.01.1996 23.03.1996
+
+23\. n.t. : 46/6-7, 46/11, 46/13-15 26.04.1996 01.01.1997
+
+24\. n.t. : 6/3, 68/1; 11.06.1999 01.01.2000 a. : 68/2 (d. : 68/3-4 >> 68/2-3)
+
+25\. n.t. : 5/3 22.09.2000 01.01.2001
+
+26\. n.t. : 30/3, 30/4b, 44/1b, 71/5, 74/a; 04.10.2001 01.01.2002 a. : 46, 50/6 (sous-note), 50/6
+
+27\. n. : 6A, 12/13e, (d. : 17/1-8 >> 17/2-9) 17/1; 08.02.2004 01.06.2004 n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2; a. : 18
+
+28\. n.t. : 52/1, 52/5; 17.11.2006 27.01.2007 a. : 52/2, 52/3, 52/4, 52/7, 73/4
+
+29\. n. : 1/2c, 1A; n.t. : 16/e, 29/3e 20.05.2007 01.01.2007
+
+30\. n.t. : 6 01.06.2008 01.01.2009
+
+31\. n.t. : 61A/1, 69/1, 69/3, 69/4, 70/1 phr. 1, 74/a 26.06.2008 01.01.2009
+
+32\. n.t. : 52/9, 67 (note), 67/1, 68/1, 72/4; 18.09.2008 01.01.2009 a. : 42/2, 72/2
+
+33\. n. : (d. : 6/2 >> 6/3) 6/2; 27.09.2009 01.01.2010 n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
+
+Capitalisation des rentes viagères et des pensions

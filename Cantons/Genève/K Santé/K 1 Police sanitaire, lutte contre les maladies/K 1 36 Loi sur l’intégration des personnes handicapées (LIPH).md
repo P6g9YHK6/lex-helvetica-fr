@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2009-01-13"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -64,7 +64,7 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 
 ### Art. 8 Intégration des enfants et adolescents handicapés <a id="art-8"></a>
 
-1 L'Etat, par le biais du département compétent, favorise les mesures visant à l'intégration des personnes handicapées dès la naissance, en fonction de leurs besoins et dans tous les cas où ces mesures sont bénéfiques pour elles. 2 Les dispositions de la loi sur l'instruction publique, du 6 novembre 1940 sont réservées.
+1 L'Etat, par le biais du département compétent, favorise les mesures visant à l'intégration des personnes handicapées dès la naissance, en fonction de leurs besoins et dans tous les cas où ces mesures sont bénéfiques pour elles. 2 Les dispositions de la loi sur l'instruction publique, du 6 novembre 1940, ainsi que celles de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008, sont réservées.(9)
 
 ## Chapitre IV Etablissements accueillant des personnes handicapées adultes(4)
 
@@ -255,9 +255,9 @@ Sous l’appellation Etablissements publics pour l’intégration, il est instit
 - f) le travail en ateliers adaptés, soit protégés, soit d’occupation;
 - g) le travail en emploi assisté;
 - h) l’achat, la fabrication et la commercialisation de produits;
-- i) la vente de prestations et de services liés au but des EPI. 2 Les EPI mettent en œuvre des mesures de réadaptation au sens de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, et contribuent à la réinsertion et au placement des personnes handicapées. 3 Ils accueillent prioritairement des personnes relevant de l’assurance-invalidité, mais ils peuvent aussi s’occuper d’autres personnes ayant des difficultés d’insertion. 4 Ils peuvent également procéder aux observations, évaluations ou expertises permettant d’évaluer la capacité d’intégration professionnelle. 5 Les EPI s’efforcent de placer les personnes handicapées dont ils assument la réadaptation professionnelle, tant dans le secteur public que dans l’économie privée.
+- i) la vente de prestations et de services liés au but des EPI.
 
-6 Les services de l’Etat, les communes et les institutions de droit public, ainsi que les concessionnaires de services publics, sont tenus d’apporter leur appui aux EPI pour le placement des personnes handicapées dans leurs services.
+2 Les EPI mettent en œuvre des mesures de réadaptation au sens de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, et contribuent à la réinsertion et au placement des personnes handicapées. 3 Ils accueillent prioritairement des personnes relevant de l’assurance-invalidité, mais ils peuvent aussi s’occuper d’autres personnes ayant des difficultés d’insertion. 4 Ils peuvent également procéder aux observations, évaluations ou expertises permettant d’évaluer la capacité d’intégration professionnelle. 5 Les EPI s’efforcent de placer les personnes handicapées dont ils assument la réadaptation professionnelle, tant dans le secteur public que dans l’économie privée. 6 Les services de l’Etat, les communes et les institutions de droit public, ainsi que les concessionnaires de services publics, sont tenus d’apporter leur appui aux EPI pour le placement des personnes handicapées dans leurs services.
 
 ##### Art. 31(4) Attributions dans le domaine de l’accueil des personnes handicapées <a id="art-31"></a>
 
@@ -514,3 +514,4 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 | 7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b) | 11.11.2008 | 11.11.2008 |
 |---|---|---|
 | 8. n. : 24/5, 59C; n.t. : 24/2 | 14.11.2008 | 13.01.2009 |
+| 9. n.t. : 8/2 | 14.11.2008 | 01.01.2010 |
