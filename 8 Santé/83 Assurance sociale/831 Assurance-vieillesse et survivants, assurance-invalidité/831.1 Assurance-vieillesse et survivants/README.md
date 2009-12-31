@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [831.143.15](831.143.15%20R%C3%A8glement%20du%20Tribunal%20arbitral%20de%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20l%27AVS-AI.md) | Règlement du Tribunal arbitral de la Commission fédérale de l'AVS/AI, du 11 octobre 1972 |  | 1973-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.143.32](831.143.32%20Ordonnance%20du%20DFF%20sur%20la%20Centrale%20de%20compensation%20%28Ordonnance%20sur%20la%20CdC%29.md) | Ordonnance du DFF du 3 décembre 2008 sur la Centrale de compensation (Ordonnance sur la CdC) |  | 2009-01-01 | 2009-01-01 ([RO 2008 6485](https://fedlex.data.admin.ch/eli/oc/2008/883)) |
 | [831.143.41](831.143.41%20Ordonnance%20du%20DFI%20sur%20le%20taux%20maximum%20des%20contributions%20aux%20frais%20d%27administration%20dans%20l%27AVS%20%282009%29.md) | Ordonnance du DFI du 21 octobre 2009 sur le taux maximum des contributions aux frais d'administration dans l'AVS |  | 2010-01-01 | 2010-01-01 ([RO 2009 5333](https://fedlex.data.admin.ch/eli/oc/2009/636)) |
+| [831.143.42](831.143.42%20Ordonnance%20du%20DFI%20sur%20les%20subsides%20accord%C3%A9s%20aux%20caisses%20cantonales%20de%20compensation%20de%20l%27AVS%20pour%E2%80%A6.md) | Ordonnance du DFI du 21 octobre 2009 sur les subsides accordés aux caisses cantonales de compensation de l'AVS pour couvrir leurs frais d'administration |  | 2010-01-01 | 2010-01-01 ([RO 2009 5335](https://fedlex.data.admin.ch/eli/oc/2009/637)) |
 | [831.192.1](831.192.1%20Ordonnance%20concernant%20l%27administration%20des%20fonds%20de%20compensation%20de%20l%27assurance-vieillesse%E2%80%A6.md) | Ordonnance du 2 décembre 1996 concernant l'administration des fonds de compensation de l'assurance-vieillesse et survivants, de l'assurance-invalidité et du régime des allocations pour perte de gain (Ordonnance concernant l'administration des fonds de compensation de l'AVS, de l'AI et des APG) |  | 1997-01-01 | 2008-01-01 ([RO 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
