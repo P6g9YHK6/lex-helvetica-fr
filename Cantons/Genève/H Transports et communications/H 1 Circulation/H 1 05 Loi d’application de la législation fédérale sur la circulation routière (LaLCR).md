@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -77,9 +77,9 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 ## Chapitre III Conducteurs et véhicules
 
-### Art. 9 Compétence <a id="art-9"></a>
+### Art. 9(17) Compétence <a id="art-9"></a>
 
-Le département des institutions(13) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou la présente loi n’attribuent pas à une autre autorité.
+Le département des institutions prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
 
 ### Art. 9A(8) Obligation de renseigner <a id="art-9a"></a>
 
@@ -103,7 +103,7 @@ Lorsqu’il apparaît vraisemblable qu’un conducteur est sous l’effet de l�
 
 ### Art. 12 Gendarmerie <a id="art-12"></a>
 
-1 La gendarmerie est compétente pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de sécurité municipaux et agents municipaux 3 Les agents de sécurité municipaux et les agents municipaux, dans les limites fixées par la loi, en application de l’article 4 de la loi sur la police, du 26 octobre 1957, sont également compétents pour infliger des amendes d’ordre.(7) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département des institutions(13) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+1 La gendarmerie est compétente pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de la police municipale et contrôleurs municipaux du stationnement 3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département des institutions(13) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 ## Chapitre V Organismes consultatifs
 
@@ -185,3 +185,4 @@ Modifications et commentaire :
 | 14. n.t. : 20/1 | 17.11.2006 | 27.01.2007 |
 | 15. n.t. : 4 | 30.11.2007 | 01.01.2008 |
 | 16. n. : chap. VI, 17; n.t. : 6A | 18.09.2008 | 01.01.2009 |
+| 17. n.t. : 9, 12/3 | 20.02.2009 | 01.01.2010 |
