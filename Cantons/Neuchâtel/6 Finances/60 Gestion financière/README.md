@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -14,7 +14,8 @@
 | [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20l%27engagement%20des%20d%C3%A9penses%20et%20les%20demandes%20de%20cr%C3%A9dits%20suppl%C3%A9mentaires%20et%20de%20cr%C3%A9dits%E2%80%A6.md) | Arrêté concernant l'engagement des dépenses et les demandes de crédits supplémentaires et de crédits complémentaires |  | 1992-01-01 | 2007-07-01 |
 | [601.08](601.08%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20disponibilit%C3%A9s%20des%20fonds%20qui%20appartiennent%20%C3%A0%20l%27Etat%20ou%20qui%20sont%E2%80%A6.md) | Arrêté concernant le placement des disponibilités des fonds qui appartiennent à l'Etat ou qui sont gérés par l'Etat |  | 2004-01-01 | 2006-12-13 |
 | [601.10](601.10%20D%C3%A9cret%20concernant%20l%27amortissement%20des%20diff%C3%A9rents%20postes%20de%20l%27actif%20des%20bilans%20de%20l%27Etat%E2%80%A6.md) | Décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes |  | 1980-10-21 | 1980-10-21 |
-| [601.23](601.23%20D%C3%A9cret%20relatif%20%C3%A0%20l%E2%80%99utilisation%20du%20fonds%20destin%C3%A9%20aux%20r%C3%A9formes%20de%20structures%20de%20l%E2%80%99Etat.md) | Décret relatif à l’utilisation du fonds destiné aux réformes de structures de l’Etat |  | 2006-10-03 | 2006-10-03 |
+| [601.21](601.21%20D%C3%A9cret%20sur%20le%20redressement%20durable%20des%20finances%20cantonales%20ainsi%20que%20l%E2%80%99adaptation%20en%20profondeur%E2%80%A6.md) | Décret sur le redressement durable des finances cantonales ainsi que l’adaptation en profondeur des structures et du fonctionnement de l’Etat |  | 2010-01-01 | 2010-01-01 |
+| [601.23](601.23%20D%C3%A9cret%20relatif%20%C3%A0%20l%E2%80%99utilisation%20du%20fonds%20destin%C3%A9%20aux%20r%C3%A9formes%20de%20structures%20de%20l%E2%80%99Etat.md) | Décret relatif à l’utilisation du fonds destiné aux réformes de structures de l’Etat |  | 2006-10-03 | 2010-01-01 |
 | [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi sur le contrôle des finances | LCCF | 2007-01-01 | 2007-01-01 |
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2006-05-24 |
 | [601.50](601.50%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20des%20finances.md) | Règlement sur le contrôle des finances |  | 2005-01-01 | 2007-01-01 |
