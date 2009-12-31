@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [432.12.53](432.12.53%20R%C3%A8glement%20de%20la%20Haute%20Ecole%20de%20gestion%20de%20Fribourg.md) | Règlement de la Haute Ecole de gestion de Fribourg |  | 2009-01-01 | 2009-01-01 |
 | [432.12.54](432.12.54%20R%C3%A8glement%20d%27admission%2C%20de%20promotion%20et%20d%27examens%20%C3%A0%20la%20Haute%20Ecole%20de%20gestion%20de%20Fribourg.md) | Règlement d'admission, de promotion et d'examens à la Haute Ecole de gestion de Fribourg |  | 2003-01-01 | 2003-01-01 |
 | [432.12.55](432.12.55%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20recherche%20appliqu%C3%A9e%20et%20de%20d%C3%A9veloppement%E2%80%A6.md) | Règlement fixant les conditions d'utilisation du Fonds de recherche appliquée et de développement de la Haute Ecole fribourgeoise de technique et de gestion |  | 2009-01-01 | 2009-01-01 |
+| [432.12.57](432.12.57%20Ordonnance%20sur%20la%20formation%20bachelor%20en%20soins%20infirmiers%20%C3%A0%20la%20Haute%20Ecole%20de%20sant%C3%A9%20Fribourg.md) | Ordonnance sur la formation bachelor en soins infirmiers à la Haute Ecole de santé Fribourg |  | 2010-01-01 | 2010-01-01 |
 | [432.12.59](432.12.59%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20recherche%20appliqu%C3%A9e%20et%20de%20d%C3%A9veloppement%E2%80%A6.md) | Règlement fixant les conditions d'utilisation du Fonds de recherche appliquée et de développement de la Haute Ecole fribourgeoise de travail social |  | 2009-01-01 | 2009-01-01 |
