@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 122](https://img.shields.io/badge/Actes-122-A3261F)
+![Actes: 123](https://img.shields.io/badge/Actes-123-A3261F)
 
 ## Actes
 
@@ -122,6 +122,7 @@
 | [412.101.221.17](412.101.221.17%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27op%C3%A9ratrice%20de%20sciage%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 octobre 2009 sur la formation professionnelle initiale d'opératrice de sciage d'édifice/opérateur de sciage d'édifice avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6181](https://fedlex.data.admin.ch/eli/oc/2009/755)) |
 | [412.101.221.18](412.101.221.18%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice%20d%27%C3%A9l%C3%A9ments%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 octobre 2009 sur la formation professionnelle initiale de constructrice d'éléments en béton préfabriqués/constructeur d'éléments en béton préfabriqués avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6183](https://fedlex.data.admin.ch/eli/oc/2009/756)) |
 | [412.101.221.19](412.101.221.19%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99%C3%A9lectroplaste%20avec%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale d’électroplaste avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6185](https://fedlex.data.admin.ch/eli/oc/2009/757)) |
+| [412.101.221.20](412.101.221.20%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20traitement%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 16 octobre 2009 sur la formation professionnelle initiale d'assistante en traitement de surface/assistant en traitement de surface avec attestation fédérale de formation professionnelle (AFP) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6187](https://fedlex.data.admin.ch/eli/oc/2009/758)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RO 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
