@@ -3,19 +3,17 @@ sr: "273"
 title: "Loi fédérale du 4 décembre 1947 de procédure civile fédérale"
 short: "PCF"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20100101/fr"
+version_date: "2010-01-01"
 type: "Loi fédérale"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶ <br>
-
 # Loi fédérale <br>de procédure civile fédérale
 
-du 4 décembre 1947 (Etat le 18 avril 2006)
+du 4 décembre 1947 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,7 +21,6 @@ vu les art. 106 à 114 de la constitution[^preamble-1],[^preamble-2] <br>vu le m
 
 arrête:
 
-[^preface-1]: ¶ RO 1948 473
 [^preamble-1]: [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 143 à 145, 168, al. 1, et 188 à 191 (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice [FF 1999 7831]: les art. 188 à 191*c* de la Constitution du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. II 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2719 2723; FF 1999 8857 8940).
 [^preamble-3]: FF 1947 I 1001
@@ -66,9 +63,11 @@ arrête:
 
 #### Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Le juge et les parties doivent se servir de l’une des langues nationales de la Confédération.
+<sup>1</sup> Le juge et les parties doivent employer une des langues officielles de la Confédération.[^art_4-1]
 
 <sup>2</sup> Au besoin, le juge ordonne la traduction.
+
+[^art_4-1]: Nouvelle teneur selon le ch. II 2 de l'annexe à la loi du 5 oct. 2007 sur les langues, en vigueur depuis le 1er janv. 2010 (RS 441.1).
 
 ### Juge délégué <br>à l’instruction
 
@@ -451,7 +450,7 @@ Le juge délégué prend les mesures nécessaires pour s’assurer les preuves q
 
 [^art_42-1]: Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
 [^art_42-2]: Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001 (RO 2001 118 120; FF 1999 7145).
-[^art_42-3]: RS 311.0. Actuellement "l'art. 28*a*".
+[^art_42-3]: RS 311.0. Actuellement "l’art. 28*a*".
 
 ##### Citation <br>du témoin
 
@@ -467,9 +466,11 @@ La citation énonce sommairement les faits sur lesquels le témoin sera entendu.
 
 <sup>2</sup> Le témoin qui, sans excuse suffisante, ne comparaît pas est condamné aux frais occasionnés par son absence. Il peut être amené de force à l’audience.
 
-<sup>3</sup> Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu’à dix jours ou d’une amende de 300 francs au plus.
+<sup>3</sup> Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu’à dix jours ou d’une amende de 300 francs au plus.[^art_44-1]
 
 <sup>4</sup> Le juge délégué statue sur le droit de refuser de témoigner et prononce la peine pour insoumission; aux débats, ces pouvoirs appartiennent au tribunal.
+
+[^art_44-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 
 ##### Audition
 
@@ -695,7 +696,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>1</sup> Le tribunal statue d’office sur les frais du procès conformément aux art. 65, 66 et 68 LTF[^art_69-1].[^art_69-2]
 
-<sup>2</sup> Lorsqu’il y a plusieurs demandeurs ou plusieurs défendeurs, le tribunal décide selon sa libre appréciation si c’est solidairement qu’ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c’est par tête ou proportionnelle ment à leur participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de la partie qu’il soutient, ou peut se faire rembourser par lui ses propres frais.
+<sup>2</sup> Lorsqu’il y a plusieurs demandeurs ou plusieurs défendeurs, le tribunal décide selon sa libre appréciation si c’est solidairement qu’ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c’est par tête ou proportionnelle ment à leur <br> <br> <br>participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de la partie qu’il soutient, ou peut se faire rembourser par lui ses propres frais.
 
 <sup>3</sup> Les parties produisent avant le jugement l’état détaillé de leurs frais.
 
