@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [902.1](902.1%20Loi%20cantonale%20sur%20l%27aide%20aux%20investissements%20dans%20les%20r%C3%A9gions%20de%20montagne%20%28LCIM%29.md) | Loi cantonale sur l'aide aux investissements dans les régions de montagne | LCIM | 2006-01-01 | 2008-07-01 |
+| [902.1](902.1%20Loi%20cantonale%20sur%20l%27aide%20aux%20investissements%20dans%20les%20r%C3%A9gions%20de%20montagne%20%28LCIM%29.md) | Loi cantonale sur l'aide aux investissements dans les régions de montagne | LCIM | 2006-01-01 | 2010-01-01 |
 | [902.111](902.111%20Ordonnance%20cantonale%20sur%20l%27aide%20aux%20investissements%20dans%20les%20r%C3%A9gions%20de%20montagne%20%28OCIM%29.md) | Ordonnance cantonale sur l'aide aux investissements dans les régions de montagne | OCIM | 2008-07-01 | 2008-07-01 |
