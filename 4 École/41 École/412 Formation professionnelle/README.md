@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 117](https://img.shields.io/badge/Actes-117-A3261F)
+![Actes: 118](https://img.shields.io/badge/Actes-118-A3261F)
 
 ## Actes
 
@@ -117,6 +117,7 @@
 | [412.101.221.12](412.101.221.12%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20dentaire-assistant%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 20 août 2009 sur la formation professionnelle initiale d'assistante dentaire/assistant dentaire avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 5197](https://fedlex.data.admin.ch/eli/oc/2009/613)) |
 | [412.101.221.13](412.101.221.13%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20serruri%C3%A8re%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 25 août 2009 sur la formation professionnelle initiale de serrurière sur véhicules/serrurier sur véhicules avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 5331](https://fedlex.data.admin.ch/eli/oc/2009/635)) |
 | [412.101.221.14](412.101.221.14%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20peintre%20verrier%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 28 août 2009 sur la formation professionnelle initiale de peintre verrier avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 5395](https://fedlex.data.admin.ch/eli/oc/2009/652)) |
+| [412.101.221.15](412.101.221.15%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20dessinatrice-dessinateur%20avec%E2%80%A6.md) | Ordonnance du SEFRI du 28 septembre 2009 sur la formation professionnelle initiale de dessinatrice/dessinateur avec certificat fédéral de capacité (CFC) dans le champ professionnel «planification du territoire et de la construction» |  | 2010-01-01 | 2010-01-01 ([RO 2009 5689](https://fedlex.data.admin.ch/eli/oc/2009/691)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RO 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
