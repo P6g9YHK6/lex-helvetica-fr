@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [426.11](426.11%20Loi%20sur%20la%20protection%20de%20la%20nature%20%28LCPN%29.md) | Loi sur la protection de la nature | LCPN | 2003-05-01 | 2009-09-01 |
 | [426.111](426.111%20Ordonnance%20sur%20la%20protection%20de%20la%20nature%20%28OPN%29.md) | Ordonnance sur la protection de la nature | OPN | 2004-01-01 | 2009-01-01 |
-| [426.112](426.112%20Ordonnance%20sur%20les%20contributions%20%C3%A0%20l%27exploitation%20de%20terrains%20secs%20et%20de%20zones%20humides%20%28OTSH%29.md) | Ordonnance sur les contributions à l'exploitation de terrains secs et de zones humides | OTSH | 2003-10-01 | 2009-01-01 |
+| [426.112](426.112%20Ordonnance%20sur%20les%20contributions%20%C3%A0%20l%27exploitation%20de%20terrains%20secs%20et%20de%20zones%20humides%20%28OTSH%29.md) | Ordonnance sur les contributions à l'exploitation de terrains secs et de zones humides | OTSH | 2003-10-01 | 2010-01-01 |

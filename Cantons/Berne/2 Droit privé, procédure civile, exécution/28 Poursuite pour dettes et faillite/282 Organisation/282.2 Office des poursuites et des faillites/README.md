@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [282.222](282.222%20Ordonnance%20sur%20la%20formation%20des%20pr%C3%A9pos%C3%A9s%20et%20pr%C3%A9pos%C3%A9es%20aux%20poursuites%20et%20faillites%20%28OFPr%29.md) | Ordonnance sur la formation des préposés et préposées aux poursuites et faillites | OFPr | 2001-06-01 | 2008-04-01 |
+| [282.222](282.222%20Ordonnance%20sur%20la%20formation%20des%20pr%C3%A9pos%C3%A9s%20et%20pr%C3%A9pos%C3%A9es%20aux%20poursuites%20et%20faillites%20%28OFPr%29.md) | Ordonnance sur la formation des préposés et préposées aux poursuites et faillites | OFPr | 2001-06-01 | 2010-01-01 |
