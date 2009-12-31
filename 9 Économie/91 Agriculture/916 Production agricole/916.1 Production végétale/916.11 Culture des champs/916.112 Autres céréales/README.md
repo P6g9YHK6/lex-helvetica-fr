@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.112.231](916.112.231%20Ordonnance%20du%20DFE%20sur%20les%20r%C3%A9gimes%20douaniers%20pr%C3%A9f%C3%A9rentiels%2C%20les%20valeurs%20de%20rendement%20et%20les%20recettes%E2%80%A6.md) | Ordonnance du DFE sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard |  | 1999-01-01 | 2009-12-01 ([RO 2009 5881](https://fedlex.data.admin.ch/eli/oc/2009/717)) |
+| [916.112.231](916.112.231%20Ordonnance%20du%20DFE%20sur%20les%20r%C3%A9gimes%20douaniers%20pr%C3%A9f%C3%A9rentiels%2C%20les%20valeurs%20de%20rendement%20et%20les%20recettes%E2%80%A6.md) | Ordonnance du DFE sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard |  | 1999-01-01 | 2010-01-01 ([RO 2009 6359](https://fedlex.data.admin.ch/eli/oc/2009/774)) |
