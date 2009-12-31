@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [642.11](642.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%20%28LIFD%29.md) | Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD) | LIFD | 1995-01-01 | 2009-01-01 ([RO 2008 2893](https://fedlex.data.admin.ch/eli/oc/2008/397)) |
 | [642.110.8](642.110.8%20Ordonnance%20sur%20l%27imposition%20des%20personnes%20physiques%20domicili%C3%A9es%20%C3%A0%20l%27%C3%A9tranger%20et%20exer%C3%A7ant%20une%E2%80%A6.md) | Ordonnance du 20 octobre 1993 sur l'imposition des personnes physiques domiciliées à l'étranger et exerçant une activité pour le compte de la Confédération ou d'autres corporations ou établissements de droit public suisses |  | 1995-01-01 | 2002-01-01 ([RO 2002 207](https://fedlex.data.admin.ch/eli/oc/2002/40)) |
 | [642.113](642.113%20Ordonnance%20sur%20l%27%C3%A9tablissement%20de%20l%27inventaire%20de%20la%20succession%20en%20vue%20de%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%20%28Oinv%29.md) | Ordonnance du 16 novembre 1994 sur l'établissement de l'inventaire de la succession en vue de l'impôt fédéral direct (Oinv) | Oinv | 1995-01-01 | 1995-01-01 ([RO 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
+| [642.116](642.116%20Ordonnance%20sur%20la%20d%C3%A9duction%20des%20frais%20relatifs%20aux%20immeubles%20priv%C3%A9s%20dans%20le%20cadre%20de%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%E2%80%A6%20%281992%29.md) | Ordonnance du 24 août 1992 sur la déduction des frais relatifs aux immeubles privés dans le cadre de l'impôt fédéral direct (Ordonnance sur les frais relatifs aux immeubles) |  | 1995-01-01 | 2010-01-01 ([RO 2009 1517](https://fedlex.data.admin.ch/eli/oc/2009/219)) |
 | [642.116.1](642.116.1%20Ordonnance%20sur%20les%20mesures%20en%20faveur%20de%20l%27utilisation%20rationnelle%20de%20l%27%C3%A9nergie%20et%20du%20recours%E2%80%A6.md) | Ordonnance du 24 août 1992 sur les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux énergies renouvelables |  | 1995-01-01 | 1995-01-01 ([RO 1992 1795](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
 | [642.117.1](642.117.1%20Ordonnance%20sur%20le%20calcul%20dans%20le%20temps%20de%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%20d%C3%BB%20par%20les%20personnes%20physiques%20%281992%29.md) | Ordonnance du 16 septembre 1992 sur le calcul dans le temps de l'impôt fédéral direct dû par les personnes physiques |  | 1995-01-01 | 2001-01-01 ([RO 2001 1022](https://fedlex.data.admin.ch/eli/oc/2001/147)) |
 | [642.118](642.118%20Ordonnance%20sur%20la%20d%C3%A9l%C3%A9gation%20d%27attributions%20au%20D%C3%A9partement%20des%20finances%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 18 décembre 1991 sur la délégation d'attributions au Département des finances en matière d'impôt fédéral direct |  | 1995-01-01 | 1995-01-01 ([RO 1992 468](https://fedlex.data.admin.ch/eli/oc/1992/468_468_468)) |
