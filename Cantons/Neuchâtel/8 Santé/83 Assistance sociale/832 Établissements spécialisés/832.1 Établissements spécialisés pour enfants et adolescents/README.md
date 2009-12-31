@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.10](832.10%20Loi%20sur%20l%27aide%20financi%C3%A8re%20aux%20%C3%A9tablissements%20sp%C3%A9cialis%C3%A9s%20pour%20enfants%20et%20adolescents%20du%20canton%20%28LESEA%29.md) | Loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton | LESEA | 2005-01-01 | 2005-01-01 |
+| [832.10](832.10%20Loi%20sur%20l%27aide%20financi%C3%A8re%20aux%20%C3%A9tablissements%20sp%C3%A9cialis%C3%A9s%20pour%20enfants%20et%20adolescents%20du%20canton%20%28LESEA%29.md) | Loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton | LESEA | 2005-01-01 | 2010-01-01 |
 | [832.101](832.101%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20financi%C3%A8re%20aux%20%C3%A9tablissements%20sp%C3%A9cialis%C3%A9s%20pour%E2%80%A6%20%28RELESEA%29.md) | Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton | RELESEA | 2006-02-20 | 2008-02-06 |
 | [832.101.0](832.101.0%20Directive%20concernant%20la%20d%C3%A9termination%20du%20prix%20de%20pension%20%C3%A0%20charge%20des%20parents%20dans%E2%80%A6%20%28DIPPESMin%29.md) | Directive concernant la détermination du prix de pension à charge des parents dans les établissements spécialisés pour mineurs | DIPPESMin | 2009-01-01 | 2009-01-01 |
 | [832.102](832.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20champ%20d%27application%20de%20la%20loi%20sur%20l%27aide%20financi%C3%A8re%20aux%20%C3%A9tablissements%E2%80%A6.md) | Arrêté concernant le champ d'application de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton |  | 1970-10-16 | 2006-05-24 |
