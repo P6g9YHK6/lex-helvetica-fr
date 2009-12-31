@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [153.41](153.41%20Loi%20sur%20les%20caisses%20de%20pension%20cantonales%20%28LCPC%29.md) | Loi sur les caisses de pension cantonales | LCPC | 2005-07-01 | 2008-01-01 |
-| [153.411.101](153.411.101%20R%C3%A8glements%20de%20la%20Caisse%20de%20pension%20bernoise%20%28CPB%29.md) | Règlements de la Caisse de pension bernoise (CPB) |  | 2006-01-01 | 2009-01-01 |
+| [153.411.101](153.411.101%20R%C3%A8glements%20de%20la%20Caisse%20de%20pension%20bernoise%20%28CPB%29.md) | Règlements de la Caisse de pension bernoise (CPB) |  | 2006-01-01 | 2010-01-01 |
 | [153.411.104](153.411.104%20R%C3%A8glement%20de%20liquidation%20partielle.md) | Règlement de liquidation partielle |  | 2000-01-01 | 2000-01-01 |
 | [153.411.107](153.411.107%20R%C3%A8glement%20n%20o%207%20-%20Pr%C3%AAts%20hypoth%C3%A9caires.md) | Règlement n o 7: Prêts hypothécaires |  | 1999-03-01 | 1999-03-01 |
 | [153.411.108](153.411.108%20R%C3%A8glement%20n%20o%208%20-%20Rachat.md) | Règlement n o 8: Rachat |  | 1995-01-01 | 1995-01-01 |

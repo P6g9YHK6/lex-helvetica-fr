@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.321](152.321%20Loi%20sur%20les%20pr%C3%A9fets%20et%20les%20pr%C3%A9f%C3%A8tes%20%28LPr%29.md) | Loi sur les préfets et les préfètes | LPr | 2006-07-01 | 2009-01-01 |
+| [152.321](152.321%20Loi%20sur%20les%20pr%C3%A9fets%20et%20les%20pr%C3%A9f%C3%A8tes%20%28LPr%29.md) | Loi sur les préfets et les préfètes | LPr | 2006-07-01 | 2010-01-01 |
 | [152.321.1](152.321.1%20Ordonnance%20concernant%20les%20attributions%20des%20pr%C3%A9fets.md) | Ordonnance concernant les attributions des préfets |  | 2002-10-01 | 2009-01-01 |
-| [152.321.3](152.321.3%20Ordonnance%20sur%20le%20Comit%C3%A9%20directeur%20des%20pr%C3%A9fets%20et%20des%20pr%C3%A9f%C3%A8tes.md) | Ordonnance sur le Comité directeur des préfets et des préfètes |  | 2002-10-01 | 2002-10-01 |
+| [152.322.1](152.322.1%20Ordonnance%20sur%20l%27organisation%20et%20le%20pilotage%20de%20l%27administration%20d%C3%A9centralis%C3%A9e%20de%20la%20Direction%E2%80%A6%20%28OOPAD%29.md) | Ordonnance sur l'organisation et le pilotage de l'administration décentralisée de la Direction de l'intérieur et de la justice | OOPAD | 2010-01-01 | 2010-01-01 |
