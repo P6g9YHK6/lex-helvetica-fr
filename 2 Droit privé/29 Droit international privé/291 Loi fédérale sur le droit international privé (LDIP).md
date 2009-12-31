@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20090701/fr"
-version_date: "2009-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20100101/fr"
+version_date: "2010-01-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 1er juillet 2009)
+du 18 décembre 1987 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1084,8 +1084,47 @@ Sont réservées celles des dispositions d’autres lois qui sont relatives aux 
 <sup>2</sup> Les décisions étrangères en matière de droits réels mobiliers sont reconnues en Suisse:
 
 - a. lorsqu’elles ont été rendues dans l’Etat du domicile du défendeur;
-- b. lorsqu’elles ont été rendues dans l’Etat dans lequel les biens sont situés, pour autant que le défendeur y ait eu sa résidence habituelle, ou
-- c. lorsqu’elles ont été rendues dans l’Etat du for élu.
+- b. lorsqu’elles ont été rendues dans l’Etat dans lequel les biens sont situés, pour autant que le défendeur y ait eu sa résidence habituelle.
+- c. ...[^art_108-1]
+
+[^art_108-1]: Abrogée par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Convention de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, avec effet au 1er janv. 2010 (RO 2009 6579 6581; FF 2006 8817).
+
+## Chapitre 7*a*[^chapitre_7a_titres_intermédiés-1] Titres intermédiés
+
+[^chapitre_7a_titres_intermédiés-1]: Introduit par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Convention de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, en vigueur depuis le 1er janv. 2009 (RO 2010 6579 6581; FF 2006 8817).
+
+### I. Définition
+
+#### Art. 108*a* <a id="art-108a"></a>
+
+On entend par titres intermédiés les titres détenus auprès d’un intermédiaire au sens de la Convention de La Haye du 5 juillet 2006 sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire[^art_108a-1].
+
+[^art_108a-1]: RS 0.957.1; FF 2006 8939
+
+### II. Compétence
+
+#### Art. 108*b* <a id="art-108b"></a>
+
+<sup>1</sup> Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la résidence habituelle du défendeur sont compétents pour connaître des actions relatives à des titres intermédiés.
+
+<sup>2</sup> Les tribunaux suisses du lieu où le défendeur a son établissement sont aussi compétents pour connaître des actions relatives à des titres intermédiés découlant de l’exploitation de cet établissement.
+
+### III. Droit applicable
+
+#### Art. 108*c* <a id="art-108c"></a>
+
+Le droit applicable aux titres intermédiés est régi par la Convention de La Haye du 5 juillet 2006 sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire[^art_108c-1].
+
+[^art_108c-1]: RS 0.957.1; FF 2006 8939
+
+### IV. Décisions étrangères
+
+#### Art. 108*d* <a id="art-108d"></a>
+
+Les décisions étrangères rendues en relation avec une action relative à des titres intermédiés sont reconnues en Suisse:
+
+- a. lorsqu’elles ont été rendues dans l’Etat du domicile ou de la résidence habituelle du défendeur;
+- b. lorsqu’elles ont été rendues dans l’Etat de l’établissement du défendeur et que la prétention résulte de l’exploitation de cet établissement.
 
 ## Chapitre 8 Propriété intellectuelle
 
@@ -1523,21 +1562,21 @@ Lorsque le créancier peut faire valoir sa créance contre plusieurs débiteurs,
 - e. lorsque la décision porte sur un enrichissement illégitime, qu’elle a été rendue au lieu de l’acte ou au lieu du résultat et que le défendeur n’était pas domicilié en Suisse, ou
 - f. lorsque la décision porte sur une obligation délictuelle, qu’elle a été rendue au lieu de l’acte ou au lieu du résultat et que le défendeur n’était pas domicilié en Suisse.
 
-Chapitre 9*a*[^art_149-1] Trusts
+## Chapitre 9*a*[^chapitre_9atrusts-1] Trusts
 
-[^art_149-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juillet 2007 (RO 2007 2849 2853; FF 2006 561).
+[^chapitre_9atrusts-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juillet 2007 (RO 2007 2849 2853; FF 2006 561).
 
-#### I. Définition
+### I. Définition
 
-##### Art. 149*a* <a id="art-149a"></a>
+#### Art. 149*a* <a id="art-149a"></a>
 
 On entend par trusts les trusts constitués par acte juridique au sens de la Convention de La Haye du 1er juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^art_149a-1], indépendamment du fait que la preuve de ces trusts est apportée ou non par écrit au sens de l’art. 3 de ladite convention.
 
 [^art_149a-1]: RS 0.221.371
 
-#### II. Compétence
+### II. Compétence
 
-##### Art. 149b <a id="art-149b"></a>
+#### Art. 149b <a id="art-149b"></a>
 
 <sup>1</sup> Dans les affaires relevant du droit des trusts, l’élection de for selon les termes du trust est déterminante. L’élection de for ou l’autorisation d’élire le for prévue dans les termes du trust ne doit être observée que si elle a eu lieu par écrit ou sous une autre forme qui permet d’en établir la preuve par un texte. Sauf stipulation contraire, l’élection de for est exclusive. L’art. 5, al. 2, s’applique par analogie.
 
@@ -1554,9 +1593,9 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>4</sup> En cas de litige portant sur la responsabilité suite à l’émission publique de titres de participation et d’emprunts, une action peut en outre être intentée devant les tribunaux suisses du lieu d’émission. Cette compétence ne peut être exclue par une élection de for.
 
-#### III. Droit applicable
+### III. Droit applicable
 
-##### Art. 149*c* <a id="art-149c"></a>
+#### Art. 149*c* <a id="art-149c"></a>
 
 <sup>1</sup> Le droit applicable aux trusts est régi par la Convention de La Haye du 1er juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^art_149c-1].
 
@@ -1564,9 +1603,9 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 [^art_149c-1]: RS 0.221.371
 
-#### IV. Dispositions spéciales concernant la publicité
+### IV. Dispositions spéciales concernant la publicité
 
-##### Art. 149*d* <a id="art-149d"></a>
+#### Art. 149*d* <a id="art-149d"></a>
 
 <sup>1</sup> Lorsque les biens d’un trust sont inscrits au nom d’un trustee dans le registre foncier, le registre des bateaux ou le registre des aéronefs, le lien avec un trust peut faire l’objet d’une mention.
 
@@ -1574,9 +1613,9 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>3</sup> Le lien avec un trust qui n’a pas fait l’objet d’une mention ou qui n’a pas été inscrit n’est pas opposable aux tiers de bonne foi.
 
-#### V. Décisions étrangères
+### V. Décisions étrangères
 
-##### Art. 149*e* <a id="art-149e"></a>
+#### Art. 149*e* <a id="art-149e"></a>
 
 <sup>1</sup> Les décisions étrangères dans des affaires relevant du droit des trusts sont reconnues en Suisse lorsque:
 
@@ -2182,84 +2221,4 @@ Date de l’entrée en vigueur: 1er janvier 1989[^art_200-1]
 
 Annexe
 
-Abrogation et modification du droit en vigueur
-
-I. Abrogation du droit en vigueur
-
-Sont abrogées dès l’entrée en vigueur de la présente loi:
-
-- a. la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour[^art_200-2];
-- b. l’art. 418*b*, al. 2, du code des obligations[^art_200-3];
-- c. l’art. 14 des dispositions finales et transitoires du code des obligations[^art_200-4];
-- d. l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^art_200-5];
-- e. l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles[^art_200-6];
-- f. l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^art_200-7];
-- g. l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^art_200-8].
-
-II. Modifications du droit en vigueur
-
-1\. Loi fédérale d’organisation judiciaire du 16 décembre 1943[^art_200-9]
-
-Art. 43, titre marginal et al. 1
-
-…
-
-Art. 43a
-
-…
-
-Art. 48, al 1bis
-
-…
-
-Art. 49
-
-…
-
-Art. 50, al. 1bis
-
-…
-
-Art. 55, al. 1, let. c
-
-…
-
-Art. 60, al. 1, let c
-
-…
-
-Art. 61, al. 1
-
-…
-
-Art. 68 al. 1 et 1bis
-
-…
-
-Art. 85, let. c
-
-…
-
-2\. Loi fédérale du 25 juin 1954 sur les brevets d’invention[^art_200-10]
-
-Art. 75, al. 1, let. b
-
-…
-
-3\. Loi fédérale de procédure civile fédérale du 4 décembre 1947[^art_200-11]
-
-Art. 2, al. 2
-
-…
-
 [^art_200-1]: ACF du 27 oct. 1988 (RO 1988 1827)
-[^art_200-2]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1]
-[^art_200-3]: RS 220
-[^art_200-4]: RS 220
-[^art_200-5]: RS 741.01
-[^art_200-6]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1992 288 annexe ch. 8. RO 1993 274 art. 74]
-[^art_200-7]: [RS 2 866; RO 1956 861 art. 1, 1962 479, 1988 1776 annexe ch. 1 let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. I]
-[^art_200-8]: RS 232.16
-[^art_200-9]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1].
-[^art_200-10]: RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[^art_200-11]: RS 273. La modification mentionnée ci-dessous est insérée dans ladite loi.
