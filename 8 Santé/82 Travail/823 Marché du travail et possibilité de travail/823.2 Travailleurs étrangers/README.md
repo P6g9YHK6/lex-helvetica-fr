@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [823.20](823.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20conditions%20minimales%20de%20travail%20et%20de%20salaire%E2%80%A6%20%28Loi%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s%29.md) | Loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d’accompagnement (Loi sur les travailleurs détachés) |  | 2003-06-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [823.201](823.201%20Ordonnance%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s%20en%20Suisse%20%28Od%C3%A9t%29.md) | Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét) | Odét | 2003-06-01 | 2008-01-01 ([RO 2007 5755](https://fedlex.data.admin.ch/eli/oc/2007/781)) |
+| [823.201](823.201%20Ordonnance%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s%20en%20Suisse%20%28Od%C3%A9t%29.md) | Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét) | Odét | 2003-06-01 | 2010-01-01 ([RO 2009 5655](https://fedlex.data.admin.ch/eli/oc/2009/682)) |
