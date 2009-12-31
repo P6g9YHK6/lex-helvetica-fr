@@ -3,8 +3,8 @@ sr: "120"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20090101/fr"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20100101/fr"
+version_date: "2010-01-01"
 type: "Loi fédérale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-du 21 mars 1997 (Etat le 1er janvier 2009)
+du 21 mars 1997 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,7 +23,7 @@ vu les art. 54, al. 1, et 57, al. 2, de la Constitution[^preamble-1], <br>vu la 
 
 arrête:
 
-[^preamble-1]: RO 1998 1546 ? RS 101
+[^preamble-1]: RS 101
 [^preamble-2]: FF 1994 II 1123
 [^preamble-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
 
@@ -48,11 +48,11 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 - c. les contrôles de sécurité relatifs à des personnes;
 - d. les mesures qui visent à protéger les autorités fédérales, les personnes jouissant d’une protection spéciale en vertu du droit international, ainsi que les missions diplomatiques permanentes, les postes consulaires et les organisations internationales;
 - e. [^art_2t-2] la saisie, le séquestre et la confiscation de matériel de propagande dont le contenu incite à la violence;
-- f. [^art_2t-3] les mesures prévues aux art. 24*a* à 24*e*, qui visent à empêcher la violence lors de manifestations sportives.
+- f. [^art_2t-3] les mesures prévues aux art. 24*a* et 24*c*, qui visent à empêcher la violence lors de manifestations sportives.
 
 [^art_2t-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
 [^art_2t-2]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
-[^art_2t-3]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
+[^art_2t-3]: Introduite par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
 
 ### Art. 3 Limites <a id="art-3"></a>
 
@@ -82,18 +82,19 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 - b. [^art_5t-1] établit un plan directeur des mesures visant à protéger les autorités fédérales, les personnes jouissant d’une protection en vertu du droit international public, ainsi que les bénéficiaires de privilèges, d’immunités et de facilités visés à l’art. 2 de la loi du 22 juin 2007 sur l’Etat hôte[^art_5t-2].
 - c. ordonne des mesures spécifiques en cas de menaces particulières.
 
-<sup>2</sup> Il règle la répartition des tâches entre le Service d’analyse et de prévention (SAP) et l’Office fédéral de la police (fedpol) ainsi qu’entre ces deux unités et les organes de la sécurité militaire en période de service d’appui ou de service actif.[^art_5t-3]
+<sup>2</sup> Il règle la répartition des tâches entre le Service de renseignement de la Confédération (SRC)[^art_5t-3] et l’Office fédéral de la police (fedpol) ainsi qu’entre ces deux unités et les organes de la sécurité militaire en période de service d’appui ou de service actif.[^art_5t-4]
 
-<sup>3</sup> Le SAP et fedpol accomplissent les tâches fédérales définies par la présente loi, dans la mesure où elles ne sont pas attribuées à un autre organe.[^art_5t-4]
+<sup>3</sup> Le SRC et fedpol accomplissent les tâches fédérales définies par la présente loi, dans la mesure où elles ne sont pas attribuées à un autre organe.[^art_5t-5]
 
 [^art_5t-1]: Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis le 1er janv. 2008 (RS 192.12).
 [^art_5t-2]: RS 192.12
-[^art_5t-3]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_5t-3]: Nouvelle expression selon le ch. I 1 de l’O du 4 déc. 2009 concernant l’adaptation de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921). Il a été tenu compte de cette modification dans tout le présent texte.
 [^art_5t-4]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_5t-5]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 6 Tâches exécutées par les cantons <a id="art-6"></a>
 
-<sup>1</sup> Chaque canton détermine l’autorité qui est chargée de collaborer avec le SAP et fedpol pour l’application de la présente loi. Il définit la voie de service de manière que les missions urgentes confiées par la Confédération soient exécutées sans retard.[^art_6t-1]
+<sup>1</sup> Chaque canton détermine l’autorité qui est chargée de collaborer avec le SRC et fedpol pour l’application de la présente loi. Il définit la voie de service de manière que les missions urgentes confiées par la Confédération soient exécutées sans retard.[^art_6t-1]
 
 <sup>2</sup> Lorsqu’un canton délègue des tâches de sécurité à certaines communes, celles-ci collaborent directement avec les autorités fédérales, au même titre que les cantons.
 
@@ -105,14 +106,13 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 <sup>1</sup> Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) communique avec les gouvernements cantonaux et collabore avec les conférences gouvernementales intercantonales.[^art_7collaboration-1]
 
-<sup>2</sup> En règle générale, les cantons accomplissent de manière indépendante les tâches définies par la présente loi. Si plusieurs cantons doivent coopérer ou s’il y a péril en la demeure, le SAP[^art_7collaboration-2] peut se charger de la direction.
+<sup>2</sup> En règle générale, les cantons accomplissent de manière indépendante les tâches définies par la présente loi. Si plusieurs cantons doivent coopérer ou s’il y a péril en la demeure, le SRC peut se charger de la direction.
 
-<sup>3</sup> Si les cantons estiment que certaines personnes ou organisations doivent faire l’objet d’une recherche d’informations, ou ne plus en faire l’objet, ils adressent une demande en ce sens au SAP.
+<sup>3</sup> Si les cantons estiment que certaines personnes ou organisations doivent faire l’objet d’une recherche d’informations, ou ne plus en faire l’objet, ils adressent une demande en ce sens au SRC.
 
-<sup>4</sup> Le SAP confie chaque mandat en la forme écrite; dans les cas urgents, il peut confier le mandat oralement et le confirmer plus tard par écrit.
+<sup>4</sup> Le SRC confie chaque mandat en la forme écrite; dans les cas urgents, il peut confier le mandat oralement et le confirmer plus tard par écrit.
 
 [^art_7collaboration-1]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-[^art_7collaboration-2]: Nouvelle expression selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette modification dans tout le présent texte.
 
 ### Art. 8 Relations avec l’étranger <a id="art-8"></a>
 
@@ -126,9 +126,9 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 [^art_9-1]: Abrogé par le ch. II 1 de l'annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
 
-### Art. 10[^art_10devoir-1] Devoir d’information du SAP et de fedpol <a id="art-10"></a>
+### Art. 10[^art_10devoir-1] Devoir d’information du SRC et de fedpol <a id="art-10"></a>
 
-Le SAP et fedpol informent les autres organes de sûreté de la Confédération et les cantons, ainsi que les organes fédéraux qui collaborent à des tâches de sécurité, de tous les faits susceptibles de compromettre la sûreté intérieure dans leur domaine.
+Le SRC et fedpol informent les autres organes de sûreté de la Confédération et les cantons, ainsi que les organes fédéraux qui collaborent à des tâches de sécurité, de tous les faits susceptibles de compromettre la sûreté intérieure dans leur domaine.
 
 [^art_10devoir-1]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
@@ -136,9 +136,9 @@ Le SAP et fedpol informent les autres organes de sûreté de la Confédération 
 
 <sup>1</sup> Le Conseil fédéral règle par voie d’ordonnance les faits et les constatations que les cantons ainsi que les autorités et offices mentionnés à l’art. 13 sont tenus d’annoncer spontanément. Il fixe l’étendue du devoir d’information et la procédure pour la communication des renseignements.
 
-<sup>2</sup> Le DDPS[^art_11mission-1] détermine au moyen d’une liste confidentielle:
+<sup>2</sup> Le Département fédéral de la défense, de la protection de la population et des sports (DDPS)[^art_11mission-1] détermine au moyen d’une liste confidentielle:
 
-- a. les faits qui doivent être communiqués au SAP, mais qui, en raison de l’obligation de maintenir le secret, ne peuvent pas être publiés;
+- a. les faits qui doivent être communiqués au SRC, mais qui, en raison de l’obligation de maintenir le secret, ne peuvent pas être publiés;
 - b. les organisations et groupements dont l’activité ou les membres sont concrètement soupçonnés de menacer la sûreté intérieure ou extérieure et au sujet desquels il y a lieu de communiquer toutes les informations possibles.
 
 <sup>3</sup> Le DDPS soumet la liste une fois par an à l’approbation du Conseil fédéral, puis à la Délégation des commissions de gestion pour qu’elle en prenne connaissance.
@@ -147,11 +147,11 @@ Le SAP et fedpol informent les autres organes de sûreté de la Confédération 
 
 ### Art. 12 Devoir d’information des cantons <a id="art-12"></a>
 
-Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils décèlent des menaces concrètes pour la sûreté intérieure ou extérieure. Ils fournissent en outre les informations qu’ils sont tenus de communiquer en raison de leur mission générale d’information (art. 11) ou de mandats du SAP.
+Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils décèlent des menaces concrètes pour la sûreté intérieure ou extérieure. Ils fournissent en outre les informations qu’ils sont tenus de communiquer en raison de leur mission générale d’information (art. 11) ou de mandats du SRC.
 
 ### Art. 13 Renseignements d’autres offices <a id="art-13"></a>
 
-<sup>1</sup> Les autorités et offices mentionnés ci-après sont tenus de fournir des renseignements au SAP ou aux cantons à l’intention du SAP:
+<sup>1</sup> Les autorités et offices mentionnés ci-après sont tenus de fournir des renseignements au SRC ou aux cantons à l’intention du SRC:
 
 - a. organes de poursuite pénale, services de police, organes des gardes-frontière et des douanes;
 - b. organes de la sécurité militaire, du renseignement militaire et des contrôles militaires;
@@ -161,7 +161,7 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 - f. autorités compétentes en matière de relations diplomatiques et consulaires;
 - g. autorités compétentes pour délivrer l’autorisation de transport de certains biens.
 
-<sup>2</sup> Ils communiquent spontanément des renseignements au SAP lorsqu’ils décèlent des menaces concrètes pour la sûreté intérieure ou extérieure. Ils fournissent également des renseignements conformément à leur mission générale d’information (art. 11) ou à des mandats du SAP dans des cas particuliers.
+<sup>2</sup> Ils communiquent spontanément des renseignements au SRC lorsqu’ils décèlent des menaces concrètes pour la sûreté intérieure ou extérieure. Ils fournissent également des renseignements conformément à leur mission générale d’information (art. 11) ou à des mandats du SRC dans des cas particuliers.
 
 <sup>3</sup> Le Conseil fédéral peut obliger, pour une période limitée, d’autres autorités, offices ou organisations accomplissant des tâches de service public à transmettre les renseignements nécessaires pour déceler une menace concrète pour la sûreté intérieure ou extérieure, ou pour y parer.
 
@@ -173,13 +173,13 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 
 <sup>1</sup> Les autorités de police et les autorités douanières saisissent, indépendamment de sa quantité, de sa nature et de son type, le matériel qui peut servir à des fins de propagande et dont le contenu incite, d’une manière concrète et sérieuse, à faire usage de la violence contre des personnes ou des objets.
 
-<sup>2</sup> Elles transmettent le matériel au SAP. Fedpol décide du séquestre et de la confiscation après avoir consulté le SAP. La loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_13asaisie-2] est applicable.[^art_13asaisie-3]
+<sup>2</sup> Elles transmettent le matériel au SRC. Fedpol décide du séquestre et de la confiscation après avoir consulté le SRC. La loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_13asaisie-2] est applicable.[^art_13asaisie-3]
 
-<sup>3</sup> Les collaborateurs compétents du SAP ou de fedpol qui trouvent du matériel de ce genre peuvent aussi le saisir directement.[^art_13asaisie-4]
+<sup>3</sup> Les collaborateurs compétents du SRC ou de fedpol qui trouvent du matériel de ce genre peuvent aussi le saisir directement.[^art_13asaisie-4]
 
 <sup>4</sup> En cas de soupçon d’un acte punissable, l’autorité chargée de la saisie transmet le matériel à l’autorité pénale compétente.
 
-<sup>5</sup> Si du matériel de propagande visé à l’al. 1 est diffusé par le biais d’Internet, fedpol peut, après avoir consulté le SAP:
+<sup>5</sup> Si du matériel de propagande visé à l’al. 1 est diffusé par le biais d’Internet, fedpol peut, après avoir consulté le SRC:
 
 - a. ordonner la suppression du site concerné si le matériel de propagande se trouve sur un serveur suisse;
 - b. recommander aux fournisseurs d’accès suisses de bloquer le site concerné si le matériel de propagande ne se trouve pas sur un serveur suisse.[^art_13asaisie-5]
@@ -212,13 +212,13 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 
 <sup>2</sup> Ils ne peuvent traiter des données sensibles et établir des profils de personnalité que conformément à l’ordonnance; le Conseil fédéral tient compte notamment du type de soupçon et des risques du traitement pour la personne concernée.
 
-<sup>3</sup> Le SAP traite au moyen d’un système d’information électronique les données dont l’accès rapide doit être garanti en permanence. Ce système ne peut être rendu accessible en ligne qu’aux personnes exerçant des tâches définies par la présente loi au sein du SAP, aux autorités de police et de poursuite pénale de la Confédération ainsi qu’aux organes de sûreté des cantons. Le Conseil fédéral fixe les conditions du raccordement des organes de sûreté des cantons. Le DDPS règle les droits d’accès au système.[^art_15traitement-1]
+<sup>3</sup> Le SRC traite au moyen d’un système d’information électronique les données dont l’accès rapide doit être garanti en permanence. Ce système ne peut être rendu accessible en ligne qu’aux personnes exerçant des tâches définies par la présente loi au <br> <br> <br>sein du SRC, aux autorités de police et de poursuite pénale de la Confédération ainsi qu’aux organes de sûreté des cantons. Le Conseil fédéral fixe les conditions du raccordement des organes de sûreté des cantons. Le DDPS règle les droits d’accès au système.[^art_15traitement-1]
 
 <sup>4</sup> Le système d’information doit être géré séparément des autres systèmes d’information de la police ou de l’administration.[^art_15traitement-2]
 
 <sup>5</sup> Le Conseil fédéral détermine les différentes catégories de données, fixe les durées maximales de conservation des données et veille notamment à ce que les données peu fiables soient périodiquement examinées afin de déterminer si elles sont encore nécessaires à l’accomplissement des tâches définies dans la loi. Dans le cas contraire, elles doivent être effacées dans le système d’information. Un contrôle interne de la protection des données garantit la qualité et la pertinence des données.
 
-<sup>6</sup> Pour autant que l’autorité pénale compétente en soit informée simultanément, la Police judiciaire fédérale communique au cas par cas au SAP les données suivantes, qui sont issues des recherches de police judiciaire et peuvent être traitées dans le système d’information:
+<sup>6</sup> Pour autant que l’autorité pénale compétente en soit informée simultanément, la Police judiciaire fédérale communique au cas par cas au SRC les données suivantes, qui sont issues des recherches de police judiciaire et peuvent être traitées dans le système d’information:
 
 - a. données relatives à des prévenus, si des indices permettent d’en espérer des renseignements concernant une mise en danger de la sûreté intérieure ou extérieure;
 - b. données relatives à des personnes qui ne sont pas des prévenus, s’il est établi sur la base d’indices fiables qu’elles ont des contacts avec des membres d’une organisation terroriste, d’une organisation extrémiste recourant à la violence, d’un réseau d’espionnage ou d’une organisation criminelle au sens de l’art. 260ter du code pénal[^art_15traitement-3], que leur appartenance à de telles organisations leur soit connue ou non;
@@ -239,7 +239,7 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 
 ### Art. 17 Communication de données personnelles <a id="art-17"></a>
 
-<sup>1</sup> Le Conseil fédéral désigne par voie d’ordonnance les destinataires accomplissant une tâche de service public en Suisse auxquels le SAP peut, dans des cas particuliers, communiquer des données personnelles lorsque cela est nécessaire au maintien de la sûreté intérieure ou extérieure ou au contrôle de l’exécution des tâches du SAP. Lorsque les renseignements obtenus sont utiles à la poursuite pénale ou susceptibles de servir la lutte contre le crime organisé, ils sont mis sans retard à la disposition des autorités compétentes.
+<sup>1</sup> Le Conseil fédéral désigne par voie d’ordonnance les destinataires accomplissant une tâche de service public en Suisse auxquels le SRC peut, dans des cas particuliers, communiquer des données personnelles lorsque cela est nécessaire au maintien de la sûreté intérieure ou extérieure ou au contrôle de l’exécution des tâches du SRC. Lorsque les renseignements obtenus sont utiles à la poursuite pénale ou susceptibles de servir la lutte contre le crime organisé, ils sont mis sans retard à la disposition des autorités compétentes.
 
 <sup>2</sup> La communication de données personnelles à des particuliers n’est autorisée que:
 
@@ -247,7 +247,7 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 - b. si elle est nécessaire afin d’éviter un danger grave immédiat;
 - c. si elle est nécessaire pour motiver une demande de renseignements.
 
-<sup>3</sup> Le SAP peut, dans des cas particuliers, communiquer des données personnelles à des organes de sûreté de pays avec lesquels la Suisse entretient des relations diplomatiques, lorsqu’une loi ou une convention internationale dûment approuvée le prévoit, ou si:
+<sup>3</sup> Le SRC peut, dans des cas particuliers, communiquer des données personnelles à des organes de sûreté de pays avec lesquels la Suisse entretient des relations diplomatiques, lorsqu’une loi ou une convention internationale dûment approuvée le prévoit, ou si:
 
 - a. l’information est nécessaire pour prévenir ou élucider un crime ou un délit lorsque cette infraction est également punissable en Suisse;
 - b. une demande suisse de renseignements doit être motivée;
@@ -260,13 +260,14 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 
 <sup>6</sup> Les organes de sûreté des cantons ne peuvent communiquer les données qu’ils ont reçues de la Confédération qu’à d’autres services cantonaux et seulement dans le respect des principes édictés par le Conseil fédéral.
 
-<sup>7</sup> Dans les relations avec l’étranger, la protection des sources doit dans tous les cas être assurée.
+<sup>7</sup> …[^art_17communication-2]
 
 [^art_17communication-1]: RS 0.101
+[^art_17communication-2]: Abrogé par le ch. 1 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, avec effet au 1er janv. 2010 (RS 121).
 
 ### Art. 18 Droit d’être renseigné <a id="art-18"></a>
 
-<sup>1</sup> Toute personne peut demander au Préposé fédéral à la protection des données et à la transparence[^art_18droit-1] qu’il vérifie si des données la concernant sont traitées conformément au droit dans le système d’information du SAP. Le Préposé fédéral à la protection des données et à la transparence communique au requérant une réponse au libellé toujours identique selon laquelle aucune donnée le concernant n’a été traitée illégalement ou que, dans le cas d’une éventuelle erreur dans le traitement des données, il a adressé au SAP la recommandation d’y remédier.
+<sup>1</sup> Toute personne peut demander au Préposé fédéral à la protection des données et à la transparence[^art_18droit-1] qu’il vérifie si des données la concernant sont traitées conformément au droit dans le système d’information du SRC. Le Préposé fédéral à la protection des données et à la transparence communique au requérant une réponse au libellé toujours identique selon laquelle aucune donnée le concernant n’a été traitée illégalement ou que, dans le cas d’une éventuelle erreur dans le traitement des données, il a adressé au SRC la recommandation d’y remédier.
 
 <sup>2</sup> Cette communication n’est pas sujette à recours. La personne concernée peut demander que le président de la cour du Tribunal administratif fédéral qui est compétente en matière de protection des données examine la communication du Préposé fédéral à la protection des données et à la transparence ou l’exécution de la recommandation qu’il a émise. Le président communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de la requête.[^art_18droit-2]
 
@@ -274,7 +275,7 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 
 <sup>4</sup> Les cantons transmettent au Préposé fédéral à la protection des données et à la transparence les demandes relatives à des documents de la Confédération.
 
-<sup>5</sup> Après la demande de communication, le SAP examine, indépendamment des échéances fixées à cet effet, si les informations existantes restent nécessaires. Toutes les données qui ne sont plus nécessaires sont effacées du système d’information.
+<sup>5</sup> Après la demande de communication, le SRC examine, indépendamment des échéances fixées à cet effet, si les informations existantes restent nécessaires. Toutes les données qui ne sont plus nécessaires sont effacées du système d’information.
 
 <sup>6</sup> Les personnes recensées ayant déposé une demande de renseignements seront renseignées dès lors que les intérêts liés au maintien de la sûreté intérieure n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la LPD, pour autant que cela n’entraîne pas un volume de travail excessif.
 
@@ -294,7 +295,7 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 - d. collaborent, en tant que partenaires contractuels ou employés de ces derniers, à des projets classifiés de la Confédération ou doivent faire l’objet d’un contrôle en vertu de conventions sur la protection de secrets;
 - e. ont régulièrement accès à des données personnelles sensibles, dont la révélation pourrait porter gravement atteinte aux droits individuels des personnes concernées.
 
-<sup>2</sup> Les cantons peuvent également assujettir leurs agents à un contrôle de sécurité lorsque ceux-ci coopèrent directement à des tâches de la Confédération définies par la présente loi. Ils peuvent solliciter le concours du SAP.
+<sup>2</sup> Les cantons peuvent également assujettir leurs agents à un contrôle de sécurité lorsque ceux-ci coopèrent directement à des tâches de la Confédération définies par la présente loi. Ils peuvent solliciter le concours du SRC.
 
 <sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat. La personne assujettie au contrôle doit consentir à l’exécution de celui-ci. Le Conseil fédéral peut, dans certains cas, prévoir la répétition périodique du contrôle.
 
@@ -306,7 +307,7 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 
 <sup>2</sup> Les données peuvent être recueillies:
 
-- a. par l’entremise du SAP, à partir des registres des organes de sûreté et de poursuite pénale de la Confédération et des cantons, ainsi que du casier judiciaire;
+- a. par l’entremise du SRC, à partir des registres des organes de sûreté et de poursuite pénale de la Confédération et des cantons, ainsi que du casier judiciaire;
 - b. à partir des registres des offices cantonaux des poursuites et des faillites, ainsi que des contrôles de l’habitant;
 - c. par des enquêtes sur les personnes soumises au contrôle effectuées par les polices cantonales compétentes sur mandat du service spécialisé (art. 21, al. 1);
 - d en demandant des renseignements relatifs à des procédures pénales en cours aux organes de poursuite pénale compétents;
@@ -315,7 +316,7 @@ Les cantons communiquent spontanément des renseignements au SAP lorsqu’ils d�
 
 ### Art. 21 Exécution du contrôle de sécurité <a id="art-21"></a>
 
-<sup>1</sup> Le Conseil fédéral désigne un service spécialisé chargé de procéder aux contrôles de sécurité en collaboration avec le SAP.
+<sup>1</sup> Le Conseil fédéral désigne un service spécialisé chargé de procéder aux contrôles de sécurité en collaboration avec le SRC.
 
 <sup>2</sup> Le service spécialisé informe la personne contrôlée du résultat des investigations et de l’appréciation du risque pour la sécurité. La personne contrôlée peut, dans les dix jours, prendre connaissance du dossier de contrôle et demander la rectification des données erronées; s’agissant de documents de la Confédération, elle peut en outre exiger la suppression de données obsolètes ou l’apposition d’une remarque de contestation. L’art. 9 LPD[^art_21ex-1] est applicable à la restriction de la communication de renseignements.
 
@@ -376,7 +377,7 @@ Les cantons prennent sur leur territoire, après concertation avec fedpol, les m
 
 <sup>1</sup> Fedpol gère un système d’information électronique dans lequel sont saisies les données relatives aux personnes qui ont affiché un comportement violent lors de manifestations sportives organisées en Suisse ou à l’étranger.
 
-<sup>2</sup> Les informations relatives aux personnes contre lesquelles des mesures telles que des interdictions de pénétrer dans des stades ou des mesures visées aux art. 24*b* à 24*e* ont été prononcées peuvent être saisies dans le système d’information dans les cas suivants:
+<sup>2</sup> Les informations relatives aux personnes contre lesquelles une interdiction de se rendre dans un pays donné, une mesure découlant du droit cantonal et liée à des actes de violence commis lors de manifestations sportives ou d’autres mesures telles que des interdictions de pénétrer dans des stades ont été prononcées peuvent être saisies dans le système d’information dans les cas suivants:[^art_24ainformations-1]
 
 - a. la mesure a été prononcée ou confirmée par une autorité judiciaire;
 - b. la mesure a été prononcée suite à un acte punissable qui a été dénoncé aux autorités compétentes;
@@ -396,25 +397,20 @@ Les cantons prennent sur leur territoire, après concertation avec fedpol, les m
 
 <sup>9</sup> Fedpol et l’observatoire peuvent communiquer des données personnelles à des autorités de police et à des organes de sûreté étrangers. La communication est soumise aux conditions mentionnées à l’art. 17, al. 3 à 5. Les données ne peuvent être communiquées que si le destinataire garantit qu’elles serviront exclusivement à ordonner des mesures visant à empêcher les violences lors de manifestations sportives. La protection des sources doit être garantie.
 
-<sup>10</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_24ainformations-1]. Fedpol informe la personne visée de l’enregistrement et de l’effacement des données la concernant dans le système d’information.
+<sup>10</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_24ainformations-2]. Fedpol informe la personne visée de l’enregistrement et de l’effacement des données la concernant dans le système d’information.
 
-[^art_24ainformations-1]: RS 235.1
+[^art_24ainformations-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24ainformations-2]: RS 235.1
 
-### Art. 24*b*[^art_24binterdiction-1] Interdiction de périmètre <a id="art-24b"></a>
+### Art. 24*b*[^art_24b-1] <a id="art-24b"></a>
 
-<sup>1</sup> Toute personne qui, à l’occasion de manifestations sportives, a pris part de façon avérée à des actes de violence dirigés contre des personnes ou des objets peut être soumise pendant des périodes déterminées à une interdiction de pénétrer dans une zone clairement délimitée entourant l’endroit où se déroulent les manifestations sportives (périmètre). L’autorité cantonale compétente définit l’étendue de chaque périmètre.
-
-<sup>2</sup> L’interdiction de périmètre peut être prononcée pour une durée d’un an au plus.
-
-<sup>3</sup> Elle peut être prononcée par l’autorité du canton de domicile de la personne visée ou par celle du canton où elle a participé à l’acte de violence. La décision de l’autorité du canton dans lequel l’acte de violence a été commis prime. L’observatoire peut demander que des interdictions de périmètre soient prononcées.
-
-[^art_24binterdiction-1]: Cet article est applicable jusqu’au 31 déc. 2009.
+[^art_24b-1]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
 
 ### Art. 24*c* Interdiction de se rendre dans un pays donné <a id="art-24c"></a>
 
 <sup>1</sup> Une personne peut être soumise pendant une période déterminée à une interdiction de quitter la Suisse pour se rendre dans un pays donné aux conditions suivantes:
 
-- a. une interdiction de périmètre au sens de l’art. 24*b* a été prononcée à son encontre;
+- a. [^art_24cinterdiction-1] une interdiction de périmètre a été prononcée à son encontre parce qu’elle a, lors de manifestations sportives, pris part de façon avérée à des actes de violence dirigés contre des personnes ou des objets;
 - b. son comportement donne à penser qu’elle prendra part à des actes de violence lors d’une manifestation sportive dans le pays de destination.
 
 <sup>2</sup> Une interdiction de se rendre dans un pays donné peut aussi être prononcée contre une personne qui n’est pas soumise à une interdiction de périmètre dans la mesure où des faits concrets et récents laissent supposer qu’elle prendra part à des actes de violence dans le pays de destination.
@@ -425,67 +421,33 @@ Les cantons prennent sur leur territoire, après concertation avec fedpol, les m
 
 <sup>5</sup> Fedpol prononce l’interdiction de se rendre dans un pays donné. Les cantons et l’observatoire peuvent demander que de telles interdictions soient prononcées.
 
-<sup>6</sup> L’interdiction de se rendre dans un pays donné est inscrite dans le système de recherche informatisé de police (RIPOL; art. 15 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_24cinterdiction-1]).[^art_24cinterdiction-2]
+<sup>6</sup> L’interdiction de se rendre dans un pays donné est inscrite dans le système de recherche informatisé de police (RIPOL; art. 15 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_24cinterdiction-2]).[^art_24cinterdiction-3]
 
-[^art_24cinterdiction-1]: RS 361
-[^art_24cinterdiction-2]: Nouvelle teneur selon le ch. 1 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+[^art_24cinterdiction-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24cinterdiction-2]: RS 361
+[^art_24cinterdiction-3]: Nouvelle teneur selon le ch. 1 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
 
-### Art. 24*d*[^art_24dobligation-1] Obligation de se présenter à la police <a id="art-24d"></a>
+### Art. 24*d* et 24*e*[^art_24d-1] <a id="art-24d"></a>
 
-<sup>1</sup> Une personne peut être obligée de se présenter à un poste de police à des heures précises dans les cas suivants:
+[^art_24d-1]: Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
 
-- a. elle a violé une interdiction de périmètre au sens de l’art. 24*b* ou une interdiction de se rendre dans un pays donné au sens de l’art. 24*c* au cours des deux années précédentes;
-- b. des faits concrets et récents laissent supposer que d’autres mesures ne suffiront pas à la faire renoncer à commettre des actes de violence lors de manifestations sportives;
-- c. l’obligation de se présenter à la police semble être dans le cas d’espèce une mesure moins contraignante que d’autres.
+### Art. 24*f*[^art_24fage-1] Age <a id="art-24f"></a>
 
-<sup>2</sup> La personne visée doit se présenter au poste de police mentionné dans la décision aux heures indiquées. Il s’agit en général d’un poste de police de son lieu de domicile. L’autorité qui a ordonné la mesure tient compte de la situation personnelle de la personne visée pour déterminer le lieu et les heures où elle devra se présenter.
+Les mesures prévues à l’art. 24*c* ne peuvent être ordonnées qu’à l’encontre de personnes âgées d’au moins douze ans.
 
-<sup>3</sup> L’autorité du canton de domicile de la personne visée prononce l’obligation de se présenter à la police. L’observatoire peut demander que de telles obligations soient prononcées.
+[^art_24fage-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
 
-[^art_24dobligation-1]: Cet article est applicable jusqu’au 31 déc. 2009.
+### Art. 24*g*[^art_24geffet-1] Effet suspensif <a id="art-24g"></a>
 
-### Art. 24*e*[^art_24egarde-1] Garde à vue <a id="art-24e"></a>
+Le recours contre une décision portant sur les mesures visées à l’art. 24*c* a un effet suspensif lorsqu’il ne compromet pas le but de la mesure et lorsque l’autorité de recours ou le juge accepte expressément l’effet suspensif dans une décision incidente.
 
-<sup>1</sup> Une garde à vue peut être prononcée contre une personne aux conditions suivantes:
-
-- a. des éléments concrets et récents indiquent qu’elle prendra part à des actes de violence graves contre des personnes ou des objets lors d’une manifestation sportive nationale ou internationale;
-- b. cette mesure est le seul moyen de l’empêcher de commettre de tels actes de violence.
-
-<sup>2</sup> La garde à vue doit prendre fin lorsque les conditions l’ayant justifiée ne sont plus réunies, mais au plus tard après 24 heures.
-
-<sup>3</sup> La personne visée doit se présenter au poste de police de son lieu de domicile ou à un autre poste de police mentionné dans la décision à la date et à l’heure indiquées et doit y demeurer le temps de la garde à vue.
-
-<sup>4</sup> Si la personne visée ne se présente pas au poste de police indiqué, elle peut y être amenée par la police.
-
-<sup>5</sup> Si la personne visée en fait la demande, un juge vérifie que la privation de liberté est conforme à la loi.
-
-<sup>6</sup> La garde à vue peut être prononcée par les autorités du canton dans lequel la personne visée est domiciliée ou par les autorités du canton dans lequel les actes de violence risquent d’être commis. La décision des autorités du canton dans lequel les actes de violence risquent d’être commis prime.
-
-[^art_24egarde-1]: Cet article est applicable jusqu’au 31 déc. 2009.
-
-### Art. 24*f* Age minimum <a id="art-24f"></a>
-
-Les mesures prévues aux art. 24*b* à 24*d* ne peuvent être ordonnées qu’à l’encontre de personnes âgées d’au moins 12 ans. La garde à vue prévue à l’art. 24*e* ne peut être ordonnée qu’à l’encontre de personnes âgées d’au moins 15 ans.
-
-### Art. 24*g* Effet suspensif <a id="art-24g"></a>
-
-Le recours contre une décision portant sur les mesures visées aux art. 24*b* à 24*e* a un effet suspensif lorsqu’il ne compromet pas le but de la mesure et lorsque l’autorité de recours ou le juge accepte expressément l’effet suspensif dans une décision incidente.
-
-### Art. 24*h* Compétence et procédure <a id="art-24h"></a>
-
-<sup>1</sup> Les cantons désignent l’autorité compétente pour ordonner les mesures visées aux art. 24*b*, 24*d* et 24*e*.
-
-<sup>2</sup> Toute décision portant sur des mesures prises en vertu de la présente section doit mentionner la teneur de l’art. 292 du code pénal[^art_24hcomp-1].
-
-<sup>3</sup> Les cantons informent fedpol:
-
-- a. des mesures visées aux art. 24*b*, 24*d,* 24*e* et 24*g* qu’ils ont prononcées ou levées;
-- b. des infractions aux mesures prévues aux art. 24*b*, 24*d* et 24*e* et des décisions pénales en résultant;
-- c. des périmètres qu’ils ont délimités.
-
-[^art_24hcomp-1]: RS 311.0
+[^art_24geffet-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
 
 ## Section 6 Dispositions relatives à l’organisation
+
+### Art. 24*h*[^art_24h-1] <a id="art-24h"></a>
+
+[^art_24h-1]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
 
 ### Art. 25 Contrôle parlementaire <a id="art-25"></a>
 
@@ -495,7 +457,7 @@ Le contrôle parlementaire est assuré par la Délégation des commissions de ge
 
 ### Art. 26 Contrôle administratif <a id="art-26"></a>
 
-<sup>1</sup> Le Conseil fédéral veille à ce que la légalité, l’opportunité et l’efficacité de l’activité du SAP soient contrôlées. Le DDPS établit un plan de contrôle annuel qu’il coordonne avec les contrôles parlementaires.
+<sup>1</sup> Le Conseil fédéral veille à ce que la légalité, l’opportunité et l’efficacité de l’activité du SRC soient contrôlées. Le DDPS établit un plan de contrôle annuel qu’il coordonne avec les contrôles parlementaires.
 
 <sup>2</sup> Le Conseil fédéral approuve les accords administratifs internationaux conclus par les services de sûreté. Ces accords ne sont exécutoires qu’après l’obtention de l’approbation.
 
@@ -507,7 +469,7 @@ Le contrôle parlementaire est assuré par la Délégation des commissions de ge
 
 <sup>2</sup> Le DDPS renseigne les gouvernements cantonaux sur l’évolution de la menace.
 
-<sup>3</sup> Le SAP renseigne en permanence les chefs des départements cantonaux de police et les organes de sûreté sur les mesures prises ou planifiées en vertu de la présente loi.
+<sup>3</sup> Le SRC renseigne en permanence les chefs des départements cantonaux de police et les organes de sûreté sur les mesures prises ou planifiées en vertu de la présente loi.
 
 ### Art. 28 Prestations financières allouées aux cantons <a id="art-28"></a>
 
