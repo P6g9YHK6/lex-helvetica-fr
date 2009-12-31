@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [215.129.1](215.129.1%20Ordonnance%20concernant%20l%27estimation%20officielle%E2%80%A6%20%28Ordonnance%20sur%20les%20estimations%2C%20OEst%29.md) | Ordonnance concernant l'estimation officielle et extra-officielle des immeubles | Ordonnance sur les estimations, OEst | 1996-01-01 | 1996-01-01 |
+| [215.129.1](215.129.1%20Ordonnance%20concernant%20l%27estimation%20officielle%E2%80%A6%20%28Ordonnance%20sur%20les%20estimations%2C%20OEst%29.md) | Ordonnance concernant l'estimation officielle et extra-officielle des immeubles | Ordonnance sur les estimations, OEst | 1996-01-01 | 2010-01-01 |
