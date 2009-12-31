@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -17,5 +17,6 @@
 | [550.2](550.2%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande%20%5B1%5D.md) | Concordat réglant la coopération en matière de police en Suisse romande [1] |  | 1990-06-20 | 1990-06-20 |
 | [550.3](550.3%20Concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%5B1%5D.md) | Concordat sur les entreprises de sécurité [1] |  | 2004-07-01 | 2004-07-01 |
 | [550.300](550.300%20R%C3%A8glement%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9.md) | Règlement sur les entreprises de sécurité |  | 1999-10-01 | 1999-10-01 |
-| [550.5](550.5%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20visant%20au%20maintien%20de%20la%20s%C3%BBret%C3%A9%E2%80%A6%20%282007%29.md) | Loi d'application de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure |  | 2007-07-06 | 2007-07-06 |
+| [550.5](550.5%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives%20%5B1%5D.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives [1] |  | 2010-01-01 | 2010-01-01 |
+| [550.500](550.500%20R%C3%A8glement%20d%27application%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6.md) | Règlement d'application du concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2010-01-01 | 2010-01-01 |
 | [550.7](550.7%20Convention%20sur%20les%20engagements%20de%20police%20intercantonaux%20%28IKAPOL%29.md) | Convention sur les engagements de police intercantonaux | IKAPOL | 2006-11-09 | 2006-11-09 ([VS RO/AGS 2025-079](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2844/pdf_file)) |
