@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,3 +13,5 @@
 | [559.5](559.5%20Convention%20relative%20aux%20transports%20de%20police.md) | Convention relative aux transports de police |  | 1910-01-01 | 1910-01-01 |
 | [559.6](559.6%20Concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%28CES%29.md) | Concordat sur les entreprises de sécurité | CES | 1999-01-01 | 2004-07-01 ([FR 2003_152](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2989/pdf_file)) |
 | [559.61](559.61%20Arr%C3%AAt%C3%A9%20d%E2%80%99ex%C3%A9cution%20du%20concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9.md) | Arrêté d’exécution du concordat sur les entreprises de sécurité |  | 1999-01-01 | 2009-01-01 ([FR 2008_158](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1347/pdf_file)) |
+| [559.7](559.7%20Loi%20portant%20adh%C3%A9sion%20du%20canton%20de%20Fribourg%20au%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%E2%80%A6.md) | Loi portant adhésion du canton de Fribourg au concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2010-01-01 | 2010-01-01 ([FR 2009_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/599/pdf_file)) |
+| [559.71](559.71%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2010-01-01 | 2010-01-01 ([FR 2009_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/599/pdf_file)) |
