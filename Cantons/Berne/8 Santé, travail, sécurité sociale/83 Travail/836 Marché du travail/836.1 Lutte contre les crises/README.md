@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [836.11](836.11%20Loi%20sur%20le%20march%C3%A9%20du%20travail%20%28LMT%29.md) | Loi sur le marché du travail | LMT | 2004-01-01 | 2004-01-01 |
+| [836.11](836.11%20Loi%20sur%20le%20march%C3%A9%20du%20travail%20%28LMT%29.md) | Loi sur le marché du travail | LMT | 2004-01-01 | 2010-01-01 |
 | [836.111](836.111%20Ordonnance%20sur%20le%20march%C3%A9%20du%20travail%20%28OMT%29.md) | Ordonnance sur le marché du travail | OMT | 2004-01-01 | 2010-01-01 |
 | [836.13](836.13%20Loi%20sur%20les%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%20d%27all%C3%A9gements%20fiscaux%20%28LRC%29.md) | Loi sur les réserves de crise bénéficiant d'allégements fiscaux | LRC | 1990-01-01 | 1990-01-01 |
 | [836.131.1](836.131.1%20Ordonnance%20sur%20les%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%20d%27all%C3%A9gements%20fiscaux%20%28ORC%29.md) | Ordonnance sur les réserves de crise bénéficiant d'allégements fiscaux | ORC | 2003-05-01 | 2003-05-01 |
