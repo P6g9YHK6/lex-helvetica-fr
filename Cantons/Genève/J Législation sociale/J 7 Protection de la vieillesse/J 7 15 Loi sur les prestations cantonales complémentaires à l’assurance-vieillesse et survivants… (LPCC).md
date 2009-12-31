@@ -4,7 +4,7 @@ nr: "J 7 15"
 title: "Loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 short: "LPCC"
 link: "https://www.lexfind.ch/fe/de/tol/30952"
-version_date: "2008-11-11"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2004-11-30"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Les personnes âgées, les conjoints ou partenaires enregistrés survivants, les
 
 En cas de silence de la présente loi, les prestations complémentaires cantonales sont régies par :
 
-- a) la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (loi sur les prestations complémentaires), du 6 octobre 2006 (ci-après : loi fédérale), et ses dispositions d'exécution fédérales et cantonales;
+- a) la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (loi sur les prestations complémentaires), du 6 octobre 2006 (ci-après : la loi fédérale), et ses dispositions d'exécution fédérales et cantonales;
 - b) la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000 (ci-après : LPGA), et ses dispositions d'exécution.
 
 ### Art. 2 Bénéficiaires <a id="art-2"></a>
@@ -88,7 +88,7 @@ Les dépenses reconnues sont celles énumérées par la loi fédérale et ses di
 
 #### Art. 7(43) Fortune <a id="art-7"></a>
 
-1 La fortune comprend la fortune mobilière et immobilière définie par la loi fédérale et ses dispositions d'exécution. 2 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP III), du 22 septembre 2000, à l'exception des règles concernant les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 7, lettre e, et 15 de ladite loi, qui ne sont pas applicables. Les règles d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
+1 La fortune comprend la fortune mobilière et immobilière définie par la loi fédérale et ses dispositions d'exécution. 2 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, à l'exception des règles concernant les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 50, lettre e, et 58 de ladite loi, qui ne sont pas applicables.(46) Les règles d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
 
 #### Art. 8(43) <a id="art-8"></a>
 
@@ -398,3 +398,6 @@ n.t. : 1A, 2/2, 3 (note), 5, 6, 7, 15/1, 28, 43B/c, 45, titre VI, 48 (note); a. 
 | 45. n.t. : rectification selon 7C/1, B 2 05 (10/2, 10/4a, 10/4b, 11/1, 11/2, 11/3, 17/1, 17/3, 22/3, 23, 25/1, 25/2, 30, 32, 33, 34, | 11.11.2008 | 11.11.2008 |
 
 37 (note), 37/1, 38 (note), 38/1, 38/2, 42/1, 43A/1, 43A/2, 43A/3, 43B, 43C/1)
+
+| 46. n.t. : 7/2 phr. 1 | 27.09.2009 | 01.01.2010 |
+|---|---|---|

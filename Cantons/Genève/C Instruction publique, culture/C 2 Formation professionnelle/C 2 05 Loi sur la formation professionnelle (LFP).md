@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2009-05-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -769,7 +769,7 @@ L’apprenti visé à l’article 97 a droit à l’allocation pour autant :
 
 - a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant défini à l’article 99;
 - b) qu’il poursuive normalement son apprentissage selon la législation fédérale et cantonale en la matière;
-- c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l’article 16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt);
+- c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l'article 16de la loi sur l'imposition sur les personnes physiques, du 27 septembre 2009;(6)
 - d) que lui-même ou son répondant n’ait pas été taxé d’office.
 
 ###### Art. 101 Montant de l’allocation d’apprentissage <a id="art-101"></a>
@@ -868,7 +868,7 @@ Le personnel qui administre les allocations d’apprentissage est tenu au secret
 
 - a) qui peuvent bénéficier de prestations pour le perfectionnement professionnel en vertu d’autres dispositions légales;
 - b) qui suivent un perfectionnement professionnel en Suisse ou à l’étranger alors qu’il existe une formation équivalente à Genève;
-- c) qui sont exemptés des impôts sur le revenu et la fortune en vertu de l’article 16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt).
+- c) qui sont exemptées des impôts sur le revenu et la fortune en vertu de l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. (6)
 
 2 Les exonérations de taxes, les prêts ainsi que les allocations ne sont accordés que si la formation préalable du candidat permet de penser qu’il doit pouvoir tirer profit du perfectionnement envisagé. 3 Seules peuvent bénéficier d’une allocation les personnes qui entreprennent un perfectionnement après l’âge de 25 ans révolus. 4 En outre, les remboursements de taxes ne sont accordés que si le candidat peut présenter un document attestant qu’il a suivi régulièrement le cours ou le stage. 5 Les autres conditions et modalités d’octroi sont fixées par le règlement.
 
@@ -936,3 +936,6 @@ Modifications :
 | 5. n. : 71A; | 18.12.2008 | 01.05.2009 |
 
 n.t. : titre VII, chap. II du titre VII, 60/1; Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 61/2, 61/3a, 61/3b, 61/6, 64/2, 67/2, 69 (note), 69/1, 70/1, 70/2, 70/3, 71
+
+| 6. n.t. : annexe : 100/c, 117/1c | 27.09.2009 | 01.01.2010 |
+|---|---|---|
