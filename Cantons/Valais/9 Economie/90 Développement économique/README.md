@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [900.1](900.1%20Loi%20sur%20la%20politique%20%C3%A9conomique%20cantonale%20%28LPolEco%29.md) | Loi sur la politique économique cantonale | LPolEco | 2001-01-01 | 2001-01-01 |
 | [900.101](900.101%20Ordonnance%20sur%20la%20politique%20%C3%A9conomique%20cantonale%20%28OPolEco%29.md) | Ordonnance sur la politique économique cantonale | OPolEco | 2001-01-01 | 2001-01-01 |
+| [901.1](901.1%20Loi%20sur%20la%20politique%20r%C3%A9gionale.md) | Loi sur la politique régionale |  | 2010-01-01 | 2010-01-01 |
 | [901.100](901.100%20Ordonnance%20sur%20la%20loi%20sur%20la%20politique%20r%C3%A9gionale.md) | Ordonnance sur la loi sur la politique régionale |  | 2010-01-01 | 2010-01-01 |
