@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 105](https://img.shields.io/badge/Actes-105-A3261F)
+![Actes: 106](https://img.shields.io/badge/Actes-106-A3261F)
 
 ## Actes
 
@@ -56,6 +56,7 @@
 | [412.101.220.51](412.101.220.51%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20m%C3%A9catronicienne%20d%E2%80%99automobiles-m%C3%A9catronicien%E2%80%A6.md) | Ordonnance sur la formation professionnelle initiale mécatronicienne d’automobiles/ mécatronicien d’automobiles |  | 2007-01-01 | 2007-01-01 ([RO 2007 725](https://fedlex.data.admin.ch/eli/oc/2007/146)) |
 | [412.101.220.52](412.101.220.52%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 15 juin 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage d'agente du mouvement ferroviaire/agent du mouvement ferroviaire et du programme d'enseignement professionnel correspondant |  | 2010-01-01 | 2010-01-01 ([RO 2008 61](https://fedlex.data.admin.ch/eli/oc/2008/24)) |
 | [412.101.220.53](412.101.220.53%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 15 juin 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de secrétaire d'exploitation ferroviaire et du programme d'enseignement professionnel correspondant |  | 2010-01-01 | 2010-01-01 ([RO 2008 63](https://fedlex.data.admin.ch/eli/oc/2008/25)) |
+| [412.101.220.54](412.101.220.54%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 15 juin 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage d'employée de bureau ferroviaire/employé de bureau ferroviaire et du programme d'enseignement professionnel correspondant |  | 2010-01-01 | 2010-01-01 ([RO 2008 65](https://fedlex.data.admin.ch/eli/oc/2008/26)) |
 | [412.101.220.56](412.101.220.56%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20technologue%20en%20emballage%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale technologue en emballage avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2009-12-01 ([RO 2009 5393](https://fedlex.data.admin.ch/eli/oc/2009/651)) |
 | [412.101.220.57](412.101.220.57%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20en%20denr%C3%A9es%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 25 juillet 2007 sur la formation professionnelle initiale de praticienne en denrées alimentaires/praticien en denrées alimentaires avec attestation fédérale de formation professionnelle (AFP) |  | 2008-01-01 | 2008-01-01 ([RO 2007 5099](https://fedlex.data.admin.ch/eli/oc/2007/719)) |
 | [412.101.220.58](412.101.220.58%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20laborantine-laborantin%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale laborantine/laborantin avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2008-01-01 ([RO 2007 4681](https://fedlex.data.admin.ch/eli/oc/2007/665)) |
