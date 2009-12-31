@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.1.11](412.1.11%20R%C3%A8glement%20sur%20les%20%C3%A9tudes%20gymnasiales%20%28REG%29.md) | Règlement sur les études gymnasiales | REG | 1998-08-15 | 2004-01-01 ([FR 2004_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2163/pdf_file)) |
+| [412.1.11](412.1.11%20R%C3%A8glement%20sur%20les%20%C3%A9tudes%20gymnasiales%20%28REG%29.md) | Règlement sur les études gymnasiales | REG | 1998-08-15 | 2010-01-01 ([FR 2009_134](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/683/pdf_file)) |
 | [412.1.13](412.1.13%20R%C3%A8glement%20des%20%C3%A9l%C3%A8ves%20des%20coll%C3%A8ges%20cantonaux.md) | Règlement des élèves des collèges cantonaux |  | 2002-01-01 | 2002-01-01 |
 | [412.1.31](412.1.31%20R%C3%A8glement%20concernant%20les%20examens%20de%20maturit%C3%A9%20gymnasiale%20%28REMG%29.md) | Règlement concernant les examens de maturité gymnasiale | REMG | 2001-09-01 | 2009-01-01 ([FR 2008_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1275/pdf_file)) |
 | [412.1.74](412.1.74%20Cours%20de%20secr%C3%A9tariat%20au%20Coll%C3%A8ge%20de%20Gambach.md) | Cours de secrétariat au Collège de Gambach |  | 2006-05-11 | 2006-05-11 |
