@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -22,7 +22,8 @@
 | [152.100.04](152.100.04%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20la%20sant%C3%A9%2C%20de%20la%20jeunesse%20et%20des%20sports%20%28RO-DSJS%29.md) | Règlement d’organisation du Département de la santé, de la jeunesse et des sports | RO-DSJS | 2002-01-01 | 2009-01-01 |
 | [152.100.040](152.100.040%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20l%27%C3%A9conomie%20comme%20autorit%C3%A9%20cantonale%20inf%C3%A9rieure%20de%20surveillance%E2%80%A6.md) | Arrêté instituant le Département de l'économie comme autorité cantonale inférieure de surveillance des offices des poursuites et des faillites |  | 2005-05-31 | 2005-05-31 |
 | [152.100.041](152.100.041%20Arr%C3%AAt%C3%A9%20instituant%20le%20D%C3%A9partement%20de%20l%27%C3%A9conomie%20comme%20autorit%C3%A9%20cantonale%20de%20surveillance%20du%20registre%E2%80%A6.md) | Arrêté instituant le Département de l'économie comme autorité cantonale de surveillance du registre du commerce |  | 2005-05-31 | 2005-05-31 |
-| [152.100.05](152.100.05%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20la%20formation%20et%20des%20finances%20%28RO-DFFI%29.md) | Règlement d’organisation du Département de la formation et des finances | RO-DFFI | 2003-12-17 | 2008-01-01 |
+| [152.100.05](152.100.05%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20la%20formation%20et%20des%20finances%20%28RO-DFFI%29.md) | Règlement d’organisation du Département de la formation et des finances | RO-DFFI | 2003-12-17 | 2010-01-01 |
 | [152.100.06](152.100.06%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20chancellerie%20d%E2%80%99%C3%89tat%20%28RO-CHAN%29.md) | Règlement d’organisation de la chancellerie d’État | RO-CHAN | 2003-07-01 | 2008-01-01 |
 | [152.100.08](152.100.08%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20%C3%A0%20la%20chancellerie%20la%20comp%C3%A9tence%20de%20faire%20opposition%20aux%20commandements%20de%20payer%E2%80%A6.md) | Arrêté déléguant à la chancellerie la compétence de faire opposition aux commandements de payer notifiés à l'Etat |  | 1996-04-03 | 1996-04-03 |
 | [152.100.09](152.100.09%20Arr%C3%AAt%C3%A9%20instituant%20une%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md) | Arrêté instituant une Conférence des secrétaires généraux |  | 1999-02-17 | 1999-02-17 |
+| [152.100.2](152.100.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20impressions%20par%20les%20unit%C3%A9s%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant les impressions par les unités de l’administration cantonale |  | 2010-01-01 | 2010-01-01 |

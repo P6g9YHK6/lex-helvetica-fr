@@ -2,16 +2,17 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [841.0](841.0%20Loi%20sur%20l%27aide%20au%20logement%20%28LAL%29.md) | Loi sur l'aide au logement | LAL | 1996-01-01 | 2007-01-01 |
-| [841.00](841.00%20Loi%20sur%20l%27aide%20au%20logement%20%28LAL2%29.md) | Loi sur l'aide au logement | LAL2 | 2009-01-01 | 2009-01-01 |
+| [841.00](841.00%20Loi%20sur%20l%27aide%20au%20logement%20%28LAL2%29.md) | Loi sur l'aide au logement | LAL2 | 2009-01-01 | 2010-01-01 |
 | [841.01](841.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20au%20logement%20%28RAL%29.md) | Règlement d'exécution de la loi sur l'aide au logement | RAL | 2004-04-01 | 2006-05-24 |
 | [841.010](841.010%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20au%20logement%20%28RAL2%29.md) | Règlement d'exécution de la loi sur l'aide au logement | RAL2 | 2009-01-01 | 2009-01-01 |
+| [841.02](841.02%20Arr%C3%AAt%C3%A9%20concernant%20la%20prorogation%20et%20l%27adaptation%20des%20aides%20%C3%A0%20la%20personne%20dans%20les%20immeubles%E2%80%A6.md) | Arrêté concernant la prorogation et l'adaptation des aides à la personne dans les immeubles subventionnés |  | 2010-01-01 | 2010-01-01 |
 | [841.10](841.10%20D%C3%A9cret%20concernant%20la%20participation%20de%20l%27Etat%20et%20des%20communes%20%C3%A0%20la%20construction%20de%20maisons%E2%80%A6.md) | Décret concernant la participation de l'Etat et des communes à la construction de maisons d'habitation |  | 1946-01-01 | 1946-01-01 |
 | [841.101](841.101%20R%C3%A8glement%20relatif%20%C3%A0%20l%27ex%C3%A9cution%20du%20d%C3%A9cret%20concernant%20la%20participation%20de%20l%27Etat%20et%20des%20communes%E2%80%A6.md) | Règlement relatif à l'exécution du décret concernant la participation de l'Etat et des communes à la construction de maisons d'habitation |  | 1946-01-01 | 2006-05-24 |
 | [841.11](841.11%20D%C3%A9cret%20concernant%20l%27octroi%20d%27un%20quatri%C3%A8me%20cr%C3%A9dit%20pour%20la%20participation%20de%20l%27Etat%20%C3%A0%20la%20construction%E2%80%A6.md) | Décret concernant l'octroi d'un quatrième crédit pour la participation de l'Etat à la construction de logements |  | 1948-01-13 | 1948-01-13 |
