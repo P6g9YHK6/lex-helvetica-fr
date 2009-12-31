@@ -4,7 +4,7 @@ nr: "J 7 10"
 title: "Loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 short: "LPFC"
 link: "https://www.lexfind.ch/fe/de/tol/31567"
-version_date: "2008-11-11"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - b) les montants laissés à la disposition des personnes séjournant dans un home ou dans un établissement médico-social pour les dépenses personnelles;
 - c) les frais de maladie et d'invalidité qui peuvent être remboursés, en application de l'article 14, alinéas 1 et 2, de la loi fédérale. Ils répondent aux règles suivantes : 1° les montants maximaux remboursés correspondent aux montants figurant à l'article 14, alinéa 3, de la loi fédérale, 2° les remboursements sont limités aux dépenses nécessaires dans le cadre d'une fourniture économique et adéquate des prestations.
 
-2 Pour les personnes vivant dans un home ou dans un établissement médico-social, en dérogation à l'article 11, alinéa 1, lettre c, de la loi fédérale, la part de la fortune nette prise en compte dans le calcul du revenu déterminant est de un huitième, respectivement de un cinquième pour les bénéficiaires de rentes de vieillesse, après déduction des franchises prévues par cette disposition. 3 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP III), du 22 septembre 2000, à l'exception des règles concernant les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 7, lettre e, et 15, de ladite loi, qui ne sont pas applicables. Les règles d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
+2 Pour les personnes vivant dans un home ou dans un établissement médico-social, en dérogation à l'article 11, alinéa 1, lettre c, de la loi fédérale, la part de la fortune nette prise en compte dans le calcul du revenu déterminant est de un huitième, respectivement de un cinquième pour les bénéficiaires de rentes de vieillesse, après déduction des franchises prévues par cette disposition. 3 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, à l'exception des règles concernant les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 50, lettre e, et 58 de ladite loi, qui ne sont pas applicables.(21) Les règles d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
 
 ## Chapitre II Organisation
 
@@ -157,3 +157,4 @@ n.t. : 4, 6/1b, 6/2, 8/d-f, 22A/1-2, 27; a. : 14-15, 22A/3
 |---|---|---|
 | 19. n. : cons., 1/2; n.t. : 2, 5, 6, 11/c, 13 | 13.12.2007 | 01.01.2008 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3, 4/1, 4/2, 5B/1, 5B/3, 5B/4, 6, 7, 8/1, 10/1, 10/2, 10/3, 11, 12/1) | 11.11.2008 | 11.11.2008 |
+| 21. n.t. : 2/3 phr. 1 | 27.09.2009 | 01.01.2010 |
