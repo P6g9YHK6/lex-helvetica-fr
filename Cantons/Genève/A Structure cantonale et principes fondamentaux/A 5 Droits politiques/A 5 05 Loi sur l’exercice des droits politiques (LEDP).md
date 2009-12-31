@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2008-07-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -249,9 +249,9 @@ La présidence du ou des locaux affectés aux votes anticipés est exercée par 
 
 Tout électeur de l’arrondissement électoral, sous réserve de l’article 39 de la loi, peut demander à la présidence son inscription comme juré avant l’ouverture du scrutin. Les inscriptions sont toutefois limitées à la moitié du nombre des jurés convoqués régulièrement chaque jour.
 
-#### Art. 39 Incompatibilité <a id="art-39"></a>
+#### Art. 39(38) Incompatibilité <a id="art-39"></a>
 
-Les citoyens candidats à une élection ne peuvent exercer la fonction de président, vice-président, secrétaire ou juré électoral.
+Les citoyens candidats à une élection et les membres de la commission électorale centrale ne peuvent exercer la fonction de président, vice-président, secrétaire ou juré électoral.
 
 #### Art. 40(9) Présidence <a id="art-40"></a>
 
@@ -298,10 +298,12 @@ L’urne contenant le matériel électoral doit être scellée par la présidenc
 
 ##### Art. 50 Définition <a id="art-50"></a>
 
-Par bulletins, il faut comprendre :
+1 Par bulletins, il faut comprendre :
 
 - a) les bulletins de vote destinés aux votations comportant les questions posées aux électeurs;
 - b) les bulletins électoraux, destinés aux élections comprenant : 1° les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de sièges à pourvoir; 2° les bulletins de partis reproduisant la liste des candidats déposée par les partis politiques, autres associations ou groupements en vertu de l’article 24. (9)
+
+2 Par bulletin électronique, il faut comprendre le formulaire électronique au moyen duquel l'électeur, lors d'un vote électronique, répond aux questions faisant l'objet du scrutin. (38)
 
 ##### Art. 51 Impression <a id="art-51"></a>
 
@@ -348,12 +350,12 @@ Les électeurs reçoivent, au plus tôt quatre semaines avant le jour de la vota
 
 Le vote ne peut être exercé que par l’utilisation :
 
-- a) pour les votations : du bulletin de vote sur lequel la réponse à la question ou aux questions posées doit être inscrite à la main;
-- b) pour les élections : 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites; 2° d’un bulletin officiel rempli à la main.
+- a) pour les votations : 1° du bulletin de vote sur lequel la réponse à la question ou aux questions posées doit être cochée à la main, pour le vote à l'urne ou par correspondance, 2° du bulletin électronique, pour le vote électronique; (38)
+- b) pour les élections : 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites, 2° d’un bulletin officiel rempli à la main.
 
-#### Art. 57(22) Manière d’exprimer sa volonté <a id="art-57"></a>
+#### Art. 57(38) Manière d’exprimer sa volonté <a id="art-57"></a>
 
-1 Lors d’une votation, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin de vote, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lors d’un vote sur une initiative et un contre-projet, l’électeur doit au surplus exprimer sa volonté en cochant, sur le bulletin de vote, la case « initiative » ou la case « contre-projet » pour répondre à la question subsidiaire posée.
+1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.
 
 #### Art. 58 Choix des candidats <a id="art-58"></a>
 
@@ -363,32 +365,34 @@ Le vote ne peut être exercé que par l’utilisation :
 
 1 L’électeur se rend soit au local de vote de son arrondissement, soit à un des locaux affectés aux votes anticipés. 2 Il reçoit son matériel électoral après avoir décliné son identité et, le cas échéant, en avoir justifié. (9)
 
-#### Art. 60(9) <a id="art-60"></a>
+#### Art. 60(38) Vote électronique <a id="art-60"></a>
 
-#### Art. 61 Conditions du vote par correspondance <a id="art-61"></a>
+1 Lors de votations, l'électeur peut voter à distance par la voie électronique. 2 Le matériel de vote envoyé à l'électeur contient les éléments nécessaires pour exercer le vote électronique. 3 Pour exercer le vote électronique, l'électeur s'authentifie en ligne au moyen des éléments fournis, remplit le bulletin électronique et le valide en acquiesçant à l'acheminement des données vers l'urne électronique. 4 L'électeur ne peut voter par la voie électronique que si le matériel informatique qu'il utilise présente un niveau de sécurité suffisant. 5 Pour être enregistré, le vote électronique doit être validé au plus tard le samedi précédant la clôture du scrutin à 12 heures. 6 Le Conseil d'Etat édicte les prescriptions relatives à la mise en œuvre du vote électronique, notamment pour les aspects techniques, de contrôle et de sécurité. Il est autorisé à renoncer ou à suspendre l'exercice du vote électronique s'il considère que les conditions de sécurité ne sont pas garanties. Il fait fréquemment tester la sécurité du système de vote électronique. Il le fait en outre auditer au moins une fois tous les 3 ans. Les résultats de l'audit sont rendus publics. 7 Les applications informatiques liées au vote électronique doivent être clairement séparées des autres applications. 8 Le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, à l'exception des résultats de l'audit prévu à l'alinéa 6, ne peuvent être communiqués à des tiers en application de la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001. 9 Les membres de la commission électorale centrale y ont toutefois accès en tout temps. 10 Le code source peut en outre être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.
 
-1 L’électeur peut voter par correspondance dès la troisième semaine qui précède le jour d’ouverture officielle du scrutin.
+#### Art. 61(38) Vote par correspondance : principe <a id="art-61"></a>
 
-#### Art. 62(9) Exercice du vote par correspondance <a id="art-62"></a>
+1 L'électeur peut voter par correspondance. 2 Le vote par correspondance est ouvert dès réception par l'électeur de son matériel électoral.
 
-1 Le service des votations et élections envoie à l’électeur le matériel nécessaire pour exercer son droit de vote et prend en charge les frais d’acheminement postal, sur territoire suisse, des votes par correspondance.(24) 2 Le bulletin doit parvenir au service des votations et élections à 12 heures au plus tard le samedi précédant la clôture du scrutin ou être déposé par l’électeur, dans le local de vote de son arrondissement, jusqu’à la clôture du scrutin.
+#### Art. 62(9) Vote par correspondance : exercice(38) <a id="art-62"></a>
+
+1 Le service des votations et élections envoie à l’électeur le matériel nécessaire pour exercer son droit de vote et prend en charge les frais d’acheminement postal, sur territoire suisse, des votes par correspondance.(24) 2 Pour exercer le vote par correspondance, l'électeur doit renvoyer au service des votations et élections le bulletin de vote inséré dans l'enveloppe de vote fermée, d'une part, et la carte de vote dûment remplie et signée, d'autre part.(38) 3 Pour être enregistré, le vote, dûment authentifié, doit parvenir au service des votations et élections au plus tard le samedi précédant la clôture du scrutin à 12 heures. (38)
 
 #### Art. 63 Vote par procuration <a id="art-63"></a>
 
 Le vote par procuration est interdit.
 
-#### Art. 64 Nullité des bulletins <a id="art-64"></a>
+#### Art. 64(38) Nullité des bulletins <a id="art-64"></a>
 
-Les bulletins sont nuls :
+1 Les bulletins sont nuls :
 
-- a) s’ils ne sont pas conformes à ceux visés aux articles 50 et 51;
-- b) s’ils sont remplis ou modifiés autrement qu’à la main;
-- c) si, lors d’une votation, ils ne contiennent aucune réponse à aucune des questions posées;
-- d) s’ils n’expriment pas clairement la volonté de l’électeur;
-- e) s’ils contiennent des remarques ou des signes qui ne constituent pas une modification; (5)
-- f) si, lors d’une élection majoritaire, ils n’indiquent pas au moins le nom d’un candidat;(9)
-- g) si, lors d’une élection proportionnelle, ils n’indiquent pas au moins le nom d’un candidat ou d’une liste; (9)
-- h) si, lors d’une élection, ils indiquent un nom de fantaisie.(5)
+- a) s'ils ne sont pas conformes à ceux visés aux articles 50 et 51;
+- b) s'ils sont remplis ou modifiés autrement qu'à la main;
+- c) s'ils n'expriment pas clairement la volonté de l'électeur;
+- d) s'ils contiennent des remarques ou des signes qui ne constituent pas une modification;
+- e) si, lors d'une élection, ils indiquent un nom de fantaisie;
+- f) si, lors de l'élection au Conseil national, ils ne portent aucun nom des candidats présentés dans l’arrondissement électoral.
+
+2 Les bulletins électroniques sont nuls s'ils ne peuvent être correctement lus.
 
 #### Art. 65 Nullité des suffrages <a id="art-65"></a>
 
@@ -399,15 +403,19 @@ Les bulletins sont nuls :
 
 2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour un seul. (9)
 
+#### Art. 65A(38) Bulletins et votes blancs <a id="art-65a"></a>
+
+1 Lors d'une élection majoritaire, est comptabilisé comme bulletin blanc celui qui n'indique pas au moins le nom d'un candidat. 2 Lors d'une élection proportionnelle autre que l'élection au Conseil national, est comptabilisé comme bulletin blanc celui qui n'indique pas au moins le nom d'un candidat ou d'une liste. 3 Lors d'une votation, le vote d'un électeur est comptabilisé, pour chaque question posée, comme vote blanc lorsqu’aucune case n'est cochée sur le bulletin ou le bulletin électronique relativement à la question posée. 4 Les bulletins et votes blancs ne sont pas valables et ne participent pas au décompte des suffrages.
+
 ### Chapitre X Dépouillement
 
-#### Art. 66 Opérations de dépouillement <a id="art-66"></a>
+#### Art. 66(38) Opérations de dépouillement dans les locaux de vote <a id="art-66"></a>
 
-1 Après la clôture du scrutin, les jurés électoraux procèdent à l’ouverture des urnes et au dépouillement des bulletins. (9) 2 Ces opérations sont publiques. 3 Le service des votations et élections peut nommer un délégué pour assister la présidence (34).(9) 4 La procédure du dépouillement est fixée dans le règlement. (9) 5 L’article 67 demeure réservé.(22)
+1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes et au dépouillement des bulletins. 2 Ces opérations sont publiques. 3 Le service des votations et élections peut nommer un délégué pour assister la présidence. 4 La procédure du dépouillement est fixée dans le règlement.
 
 #### Art. 67 Dépouillement centralisé <a id="art-67"></a>
 
-1 Le dépouillement peut se faire de manière centralisée. 2 La chancellerie d’Etat convoque les jurés chargés de ce dépouillement. Dépouillement anticipé des votes par correspondance 3 Pour les votations, le dépouillement des votes par correspondance peut se faire de manière anticipée le dimanche du scrutin, en présence d’électeurs désignés par le Conseil d’Etat.(22) 4 Toutes mesures utiles doivent être prises pour garantir le secret du dépouillement anticipé des votes par correspondance jusqu’à la clôture du scrutin. (22)
+1 Le dépouillement peut se faire de manière centralisée. 2 La chancellerie d’Etat convoque les jurés chargés de ce dépouillement. Dépouillement des votes par correspondance et électroniques 3 Pour les votations, le dépouillement des votes par correspondance et électroniques peut se faire de manière anticipée le dimanche du scrutin, sous le contrôle de la commission électorale centrale.(38) 4 Toutes mesures utiles doivent être prises pour garantir le secret du dépouillement anticipé des votes jusqu'à la clôture du scrutin. (38)
 
 #### [Art. 68, 69, 70](9)
 
@@ -423,15 +431,29 @@ La consultation du procès-verbal est régie par la loi sur l’information du p
 
 #### Art. 73 Récapitulation générale <a id="art-73"></a>
 
-1 La récapitulation générale des votes se fait publiquement, dans les meilleurs délais, par les soins de la chancellerie sous le contrôle d’électeurs désignés par le Conseil d’Etat. 2 Cette récapitulation fait l’objet d’un procès-verbal qui mentionne les résultats définitifs de l’opération et, le cas échéant, les irrégularités constatées. 3 Les présidents, vice-présidents et secrétaires qui ont fonctionné pour l’opération électorale ne peuvent être désignés comme contrôleurs. (9)
+1 La récapitulation générale des votes se fait publiquement, dans les meilleurs délais, par les soins de la chancellerie d'Etat et sous le contrôle de la commission électorale centrale.(38) 2 Cette récapitulation fait l’objet d’un procès-verbal qui mentionne les résultats définitifs de l’opération et, le cas échéant, les irrégularités constatées.
 
-#### Art. 74(9) Nouveau décompte des bulletins <a id="art-74"></a>
+#### Art. 74(38) Nouveau décompte des bulletins <a id="art-74"></a>
 
-1 La chancellerie d'Etat procède à un nouveau décompte des bulletins avant la validation de l’opération électorale lorsque les besoins de la récapitulation l’exigent. 2 Ce décompte est effectué sous la surveillance des contrôleurs mentionnés à l’article 73, alinéa 1.
+1 La chancellerie d'Etat procède à un nouveau décompte des bulletins et, le cas échéant, des bulletins électroniques avant la validation de l'opération électorale lorsque les besoins de la récapitulation l'exigent. 2 Ce décompte est effectué sous la surveillance de la commission électorale centrale.
 
 #### Art. 75 Irrégularité <a id="art-75"></a>
 
 Si une irrégularité viciant le résultat général d’une opération électorale est constatée et reconnue fondée par le Conseil d’Etat, celui-ci ordonne qu’il soit procédé à un nouveau scrutin dans le ou les arrondissements électoraux intéressés.
+
+#### Chapitre XIA(38) Contrôle
+
+##### Art. 75A(38) Commission électorale centrale <a id="art-75a"></a>
+
+1 Les opérations électorales sont contrôlées par une commission électorale centrale. La loi concernant les membres des commissions officielles, du 24 septembre 1965, est applicable à la commission électorale centrale. 2 La commission électorale centrale est composée d'un membre par parti représenté au Grand Conseil et de 4 membres indépendants, ainsi que de 5 membres suppléants désignés par le Conseil d'Etat, pour une période correspondant à une législature du Grand Conseil. 3 Les membres doivent jouir, durant l'intégralité de leur mandat, de leurs droits politiques dans le canton. 4 La ou le membre qui participe à une opération électorale en tant que candidate ou candidat doit se récuser pour le contrôle de l'opération en cause. 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
+
+##### Art. 75B(38) Pouvoirs de contrôle <a id="art-75b"></a>
+
+1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations électorales. 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations électorales. 3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale. 4 Toute irrégularité constatée par un membre de la commission électorale centrale doit être aussitôt rapportée à son président, qui transmet l'information à la chancellerie d'Etat ou, avant les opérations de dépouillement, au service des votations et élections. 5 Tout membre de la commission électorale centrale peut faire constater ses observations dans les procès-verbaux prévus aux articles 71 et 73, alinéa 2.
+
+##### Art. 75C(38) Délégation législative <a id="art-75c"></a>
+
+Le règlement d'application de la présente loi fixe pour le surplus l'organisation et le fonctionnement de la commission électorale centrale.
 
 ### Chapitre XII Publication des résultats
 
@@ -451,10 +473,10 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 
 #### Art. 79 Destruction des documents <a id="art-79"></a>
 
-1 Les registres et les bulletins sont détruits en présence d’un délégué du service des votations et élections (34) :
+1 Les registres et les bulletins, ainsi que les données relatives au vote électronique, sont détruits en présence d'un délégué du service des votations et élections :
 
-- a) à l’expiration d’un délai de 50 jours à compter de la validation d’une opération électorale;
-- b) le cas échéant : 1° après le prononcé de l’autorité de recours; 2° après l’achèvement des travaux de statistique qui peuvent être ordonnés.
+- a) à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
+- b) le cas échéant : 1° après le prononcé des autorités de recours, 2° après l'achèvement des travaux de statistique qui peuvent être ordonnés. (38)
 
 2 Cette destruction fait l’objet d’un procès-verbal.
 
@@ -554,7 +576,7 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 ##### Art. 94 Acceptation <a id="art-94"></a>
 
-Référendum 1 La loi ou la délibération soumise à référendum est acceptée lorsqu’elle réunit la majorité absolue des suffrages, soit le nombre des voix immédiatement supérieur à la moitié du total des bulletins valables. Initiative 2 L’initiative est acceptée lorsqu’elle réunit la majorité absolue des suffrages, soit le nombre de voix immédiatement supérieur à la moitié du total des bulletins valables. 3 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(7)
+Référendum 1 La loi ou la délibération soumise à référendum est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre des voix immédiatement supérieur à la moitié du total des votes valables.(38) Initiative 2 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables. (38) 3 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(7)
 
 ### Chapitre II Elections majoritaires
 
@@ -935,9 +957,9 @@ Les recours contre les votations fédérales et l’élection au Conseil nationa
 
 1 Les recours en matière de votations et d’élections cantonales et communales sont régis par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985. 2 Le recours au Tribunal administratif est ouvert contre les violations de la procédure des opérations électorales indépendamment de l’existence d’une décision au sens de l’article 56A, alinéa 2, de la loi sur l’organisation judiciaire.
 
-#### Art. 181 Ouverture des urnes <a id="art-181"></a>
+#### Art. 181(38) Ouverture des urnes <a id="art-181"></a>
 
-Si l’examen du recours nécessite l’ouverture des urnes, il y est procédé, conformément à l’article 74, en présence des présidents et des vice-présidents intéressés.
+Si l'examen du recours nécessite l'ouverture des urnes, ou de l'urne électronique, il y est procédé, conformément à l'article 74, en présence des présidents et des vice-présidents intéressés.
 
 #### Art. 182 Second scrutin <a id="art-182"></a>
 
@@ -947,12 +969,11 @@ Si, à la suite d’un recours, un second scrutin est nécessaire, le Conseil d�
 
 #### Art. 183 Dispositions générales <a id="art-183"></a>
 
-(33) Sera puni de l'amende, s’il n’y a pas lieu à application des articles 279 à 283 du code pénal suisse, celui qui :
+Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque : (38) a) concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux, (9) 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4° valide sans droit un bulletin électronique,(38) 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6° vote plus d’une fois dans une même opération électorale;
 
-- a) concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur; 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux; (9) 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté; 4° (9) 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité; 6° vote plus d’une fois dans une même opération électorale;
 - b) (9)
-- c) concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin; 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait; 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne; (9) 4° distribue des bulletins de vote dans les locaux de vote; 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
-- d) concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne; 2° détruit ou tente de détruire, altère ou tente d’altérer tout ou partie des bulletins, registres ou pièces destinés à établir le résultat du vote; 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative; 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords; 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.(9)
+- c) concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin, 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne, (9) 4° distribue des bulletins de vote dans les locaux de vote, 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
+- d) concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique, (38) 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote, (38) 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.(9)
 
 #### Art. 184 Jurés électoraux <a id="art-184"></a>
 
@@ -978,6 +999,10 @@ En matière cantonale ou communale, le Conseil d’Etat peut, en accord avec les
 
 Le Conseil d’Etat est chargé d’édicter les dispositions d’exécution de la présente loi.
 
+### Art. 189A(38) Evaluation <a id="art-189a"></a>
+
+1 Les effets de l'introduction du vote électronique sont évalués, dès l'écoulement de 3 ans à partir de l'entrée en vigueur de la loi, par une instance extérieure désignée par le Conseil d'Etat. 2 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
+
 ### Art. 190 Clause abrogatoire <a id="art-190"></a>
 
 La loi sur les votations et élections, du 23 juin 1961, est abrogée.
@@ -986,11 +1011,11 @@ La loi sur les votations et élections, du 23 juin 1961, est abrogée.
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-### Titre V(24) Dispositions transitoires
+### Titre V(38) Dispositions transitoires
 
-#### Art. 192(24) <a id="art-192"></a>
+#### Art. 192(38) Vote électronique lors de votations fédérales <a id="art-192"></a>
 
-La dépense occasionnée par la prise en charge prévue à l’article 62, alinéa 1, est financée par l’excédent du budget de fonctionnement 2001.
+Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode ordinaire de vote, l'utilisation et la mise en œuvre du vote électronique lors de votations fédérales doivent respecter les conditions posées par la législation fédérale sur les droits politiques.
 
 ## Historique
 
@@ -1072,3 +1097,6 @@ n.t. : 53/1
 | 36. n.t. : 119/1 | 30.11.2007 | 29.01.2008 |
 |---|---|---|
 | 37. n.t. : 106/1 | 24.01.2008 | 01.07.2008 |
+| 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du titre I, 75A, 75B, 75C, 183/a 4°, 189A; | 27.08.2009 | 01.01.2010 |
+
+n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192; a. : 73/3
