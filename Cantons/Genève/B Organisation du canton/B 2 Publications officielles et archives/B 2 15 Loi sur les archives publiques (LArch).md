@@ -4,7 +4,7 @@ nr: "B 2 15"
 title: "Loi sur les archives publiques"
 short: "LArch"
 link: "https://www.lexfind.ch/fe/de/tol/31656"
-version_date: "2002-03-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -27,21 +27,21 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 La présente loi s’applique à l’ensemble des archives publiques genevoises, qui sont formées :
 
 - a) des fonds d’archives et collections réunis aux Archives d’Etat, de provenance publique ou privée;
-- b) des archives des institutions publiques suivantes (ci-après : les institutions publiques) : 1° des institutions dépendant de l’ancienne République de Genève ou aux droits desquelles elle a succédé; 2° des autorités législatives, exécutives et judiciaires de la République et canton de Genève, ainsi que des administrations et commissions qui en ont dépendu ou en dépendent; 3° des autorités communales, ainsi que des administrations et commissions qui en ont dépendu ou en dépendent; 4° des établissements et corporations de droit public cantonaux et communaux.
+- b) des archives des institutions publiques suivantes (ci-après : institutions publiques) : 1° des institutions dépendant de l'ancienne République de Genève ou aux droits desquelles cette dernière a succédé, 2° des pouvoirs exécutif, législatif et judiciaire cantonaux, ainsi que de leurs administrations et des commissions qui en ont dépendu ou en dépendent, 3° des communes, ainsi que de leurs administrations et des commissions qui en ont dépendu ou en dépendent, 4° des établissements et corporations de droit public cantonaux et communaux, ainsi que de leurs administrations et des commissions qui en ont dépendu ou en dépendent, 5° des groupements formés d’institutions publiques visées aux chiffres 1 à 4, 6° des personnes physiques ou morales et organismes chargés de remplir des tâches de droit public cantonal ou communal, dans les limites de l’accomplissement desdites tâches.(2)
 
-2 Les archives privées historiques qui méritent d’être protégées peuvent faire l’objet d’un classement conformément à la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976. 3 La présente loi s’applique aux archives privées déposées aux Archives d’Etat dans la mesure où une convention de dépôt n’y déroge pas.
+2 Les archives privées historiques qui méritent d’être protégées peuvent faire l’objet d’un classement conformément à la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976. 3 La présente loi s’applique aux archives privées déposées aux Archives d’Etat dans la mesure où une convention de dépôt n’y déroge pas. 4 La présente loi est appliquée de façon coordonnée avec la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. (2)
 
 ### Art. 2 Principes <a id="art-2"></a>
 
-1 Tous les documents des institutions publiques qui ont une valeur juridique, politique, économique, historique, sociale ou culturelle sont archivés. 2 L’archivage contribue à documenter l’activité des institutions publiques, à assurer la continuité et le contrôle de leur gestion, ainsi que la sécurité du droit. Il sauvegarde les intérêts légitimes de personnes touchées ou de tiers, ainsi que ceux de la science et de la recherche. Il crée ainsi les conditions nécessaires à la compréhension de l’histoire. 3 Les archives publiques sont des biens du domaine public. Elles ne peuvent être acquises par prescription. 4 Le Conseil d’Etat, soit pour lui le département qu’il désigne à cette fin (ci-après : le département), veille à la conservation des archives publiques et exerce les droits de revendication de l’Etat à l’égard des documents distraits indûment de leurs fonds d’origine. Le versement d’une indemnité au tiers possesseur de bonne foi est réservé.
+1 Tous les documents des institutions publiques qui ont une valeur juridique, politique, économique, historique, sociale ou culturelle sont archivés. 2 L’archivage contribue à documenter l’activité des institutions publiques, à assurer la continuité et le contrôle de leur gestion, ainsi que la sécurité du droit. Il sauvegarde les intérêts légitimes de personnes touchées ou de tiers, ainsi que ceux de la science et de la recherche. Il crée ainsi les conditions nécessaires à la compréhension de l’histoire. 3 Les archives publiques sont des biens du domaine public. Elles ne peuvent être acquises par prescription. 4 Le Conseil d’Etat, soit pour lui le département qu’il désigne à cette fin (ci‑après : département), veille à la conservation des archives publiques et exerce les droits de revendication de l’Etat à l’égard des documents distraits indûment de leurs fonds d’origine. Le versement d’une indemnité au tiers possesseur de bonne foi est réservé.
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
 Fonds d’archives 1 On entend par fonds d’archives l’ensemble des documents d’archives reçus et produits par une personne physique ou une personne morale de droit public ou de droit privé, ordonnés et conservés conformément aux principes et dispositions de la présente loi. Collections 2 On entend par collection la réunion de documents de toute provenance, groupés en fonction de leurs sujets ou de toute autre caractéristique commune. Documents 3 On entend par document tous les supports de l’information, quelle que soit leur date, qu’ils se présentent sous forme écrite ou numérisée, visuelle ou sonore. Dossiers 4 On entend par dossier un ensemble de documents assemblés pour le traitement d’une affaire. Archives administratives 5 Les archives administratives sont l’ensemble des documents utiles à l’expédition courante des affaires. Archives historiques 6 Les archives historiques sont l’ensemble des documents qui ne sont plus utiles pour l’expédition courante des affaires et qui sont conservés en raison de leur valeur archivistique définie par les principes et dispositions de la présente loi.
 
-### Art. 4 Commission consultative des archives publiques <a id="art-4"></a>
+### Art. 4(2) Conseil en matière d’archives <a id="art-4"></a>
 
-1 Il est institué une commission consultative des archives publiques chargée de conseiller le département en matière de constitution, de gestion, de conservation et de consultation des archives, ainsi que de donner son préavis avant toute destruction d’archives historiques. 2 La composition et le mode de fonctionnement de la commission sont fixés par voie réglementaire. 3 Les restrictions d’accès aux archives prévues par la présente loi ne sont pas opposables à la commission. 4 Les membres de la commission sont soumis à la loi concernant les membres des commissions officielles, du 24 septembre 1965.
+1 La commission consultative en matière de protection des données, de transparence et d’archives publiques (ci-après : la commission consultative) instituée par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, conseille le département sur la constitution, la gestion, la conservation et la consultation des archives. 2 Les restrictions d’accès aux archives prévues par la présente loi ne sont pas opposables à cette commission.
 
 ## Chapitre II Organisation de l’archivage
 
@@ -68,7 +68,7 @@ Les institutions publiques doivent proposer le versement aux Archives d’Etat d
 
 ### Art. 9 Destruction des archives historiques <a id="art-9"></a>
 
-1 Le Conseil d’Etat autorise la destruction des archives historiques dont la conservation est jugée inutile. 2 L’institution publique considérée, les Archives d’Etat et la commission consultative des archives sont préalablement consultées. 3 L’autorisation de détruire un fonds d’archives historiques est publiée dans la Feuille d’avis officielle avec la mention des délais et voies de recours.
+1 Le Conseil d’Etat autorise la destruction des archives historiques dont la conservation est jugée inutile. 2 L’institution publique considérée, les Archives d’Etat et la commission consultative sont consultées au préalable. (2) 3 L’autorisation de détruire un fonds d’archives historiques est publiée dans la Feuille d’avis officielle avec la mention des délais et voies de recours.
 
 ### Art. 10 Intégrité des archives historiques <a id="art-10"></a>
 
@@ -76,23 +76,18 @@ Les institutions publiques doivent proposer le versement aux Archives d’Etat d
 
 ## Chapitre III Accès aux archives
 
-### Art. 11 Principe de la libre consultation <a id="art-11"></a>
+### Art. 11(2) Principe de la libre consultation <a id="art-11"></a>
 
-1 La libre consultation des archives publiques est garantie dans les limites fixées par la présente loi. 2 La consultation des archives est limitée ou exclue si :
+1 La libre consultation des archives publiques est garantie par la loi. 2 La consultation est gratuite. Un émolument peut être perçu pour des prestations particulières selon le tarif fixé par le Conseil d'Etat pour les Archives d'Etat, respectivement par l'autorité communale pour les archives communales. 3 Un exemplaire justificatif est remis gratuitement aux Archives d'Etat pour tous travaux publiés ou diffusés qui se fondent entièrement ou partiellement sur les fonds et collections d'institutions publiques.
 
-- a) un intérêt public ou privé prépondérant digne de protection s’en trouve menacé;
-- b) des conventions de dépôts conclues avec les actuels ou les précédents propriétaires d’archives d’origine privée le prévoient.
+### Art. 12(2) Consultation des archives historiques <a id="art-12"></a>
 
-3 La consultation des archives peut être limitée si l’état de conservation des documents l’exige. 4 La consultation des archives administratives est soumise à la législation sur la protection des données personnelles , sans préjudice de l’application des dispositions spéciales d’autres lois. 5 La consultation est gratuite. Un émolument peut être perçu pour des prestations particulières selon le tarif fixé par le Conseil d’Etat pour les Archives d’Etat, respectivement par l’autorité communale pour les archives communales. 6 Un exemplaire justificatif est remis gratuitement aux Archives d’Etat pour tous travaux publiés ou diffusés qui se fondent entièrement ou partiellement sur les fonds et collections d’institutions publiques.
+1 Les documents versés aux Archives d'Etat ou que des institutions sont chargées d'archiver elles-mêmes ne peuvent en principe être consultés qu'à l'expiration des délais de protection figurant aux alinéas 3 et 4. 2 Ils demeurent toutefois accessibles pendant 5 ans dès leur archivage lorsque le requérant aurait pu y avoir accès auparavant en vertu de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. 3 Le délai général de protection est de 25 années à compter de la clôture du dossier. Le dernier apport organique est déterminant pour définir l'année au cours de laquelle les dossiers ont été clos. 4 Les documents classés selon des noms de personnes et qui contiennent des données personnelles sensibles ou des profils de la personnalité ne peuvent être consultés que 10 ans après le décès de la personne concernée, à moins que celle-ci n'en ait autorisé la consultation. Si la date de la mort est inconnue ou n'est déterminable que moyennant un travail disproportionné, le délai de protection expire 100 ans après la naissance. Si ni la date du décès, ni celle de la naissance ne peuvent être déterminées, le délai de protection expire 100 ans à compter de l'ouverture du dossier. 5 Le Conseil d’Etat, soit pour lui le département, peut autoriser la consultation des archives avant l’expiration des délais prévus aux alinéas 3 et 4, si aucun intérêt public ou privé prépondérant digne de protection ne s’y oppose, en particulier :
 
-### Art. 12 Délais de protection <a id="art-12"></a>
+- a) si la consultation est faite dans l’intérêt prépondérant de la personne touchée ou de tiers, ou
+- b) si les documents sont nécessaires à l’exécution d’un projet de recherche déterminé; dans ce cas, il peut être exigé que les données personnelles soient rendues anonymes.
 
-1 Les archives historiques ne peuvent en principe être consultées qu’après un délai de protection de 25 ans à compter de la clôture du dossier. La consultation des documents qui, lors de leur production ou au cours de leur utilisation étaient destinés à être publiés ou étaient accessibles au public n’estpas soumise à un délai de protection. L’article 29 de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001 est également réservé.(1) 2 Les documents classés selon des noms de personnes et qui contiennent des données personnelles sensibles ou des profils de la personnalité ne peuvent être consultés que 10 ans après le décès de la personne concernée, à moins que celle-ci n’en ait autorisé la consultation. Si la date de la mort est inconnue ou n’est déterminable que moyennant un travail disproportionné, le délai de protection expire 100 ans après la naissance. Si ni la date du décès, ni celle de la naissance ne peuvent être déterminées, le délai de protection expire 100 ans à compter de l’ouverture du dossier. 3 Le dernier apport organique est déterminant pour définir l’année au cours de laquelle les dossiers ont été clos. 4 Le Conseil d’Etat, soit pour lui le département, peut autoriser la consultation des archives avant l’expiration des délais prévus aux alinéas 1 et 2, si aucun intérêt public ou privé prépondérant digne de protection ne s’y oppose. Il peut rendre accessibles, en vue de leur consultation, des archives soumises aux délais de protection des alinéas 1 et 2 avant leur expiration :
-
-- a) si la consultation est faite dans l’intérêt prépondérant de la personne touchée ou de tiers,
-- b) ou siles documents sont nécessaires à l’exécution d’un projet de recherche déterminé; dans ce cas, il peut être exigé que les données personnelles soient rendues anonymes.
-
-5 La compétence prévue à l’alinéa 4 appartient au procureur général pour les archives judiciaires et au magistrat communal responsable pour les archives communales.
+6 La compétence prévue à l’alinéa 5 appartient au président de la commission de gestion du pouvoir judiciaire pour les archives judiciaires et à l’autorité communale pour les archives communales. 7 A l'expiration des délais de protection figurant aux alinéas 3 et 4, l'accès aux archives en question peut encore être limité, par les autorités visées aux alinéas 5 et 6, en considération d'un intérêt public ou privé majeur et manifestement prépondérant qui s'y opposerait. 8 Restent réservées les restrictions d'accès résultant de conventions de dépôt conclues avec les actuels ou précédents propriétaires d'archives d'origine privée, ou dictées par l'état de conservation des documents.
 
 ### Art. 13 Consultation par les institutions publiques <a id="art-13"></a>
 
@@ -100,13 +95,17 @@ Les institutions publiques doivent proposer le versement aux Archives d’Etat d
 
 ### Art. 14 Accès des personnes à leurs données personnelles <a id="art-14"></a>
 
-1 Toute personne a le droit d’accéder aux données personnelles archivées qui la concernent dans la mesure où les archives sont classées par noms de personnes ou que des indications sont fournies permettant de rechercher ces données. 2 L’accès aux données personnelles s’effectue par l’obtention de renseignements ou par la consultation des documents. 3 Les renseignements et la consultation peuvent être limités ou refusés si un intérêt public ou privé prépondérant digne de protection l’exige. 4 Si une personne concernée conteste l’exactitude de données personnelles, elle peut exiger que soit versée aux dossiers une rectification ou sa version des faits.
+Toute personne a le droit d’accéder aux données personnelles archivées qui la concernent dans la mesure où les archives sont classées par noms de personnes ou que des indications sont fournies permettant de rechercher ces données.
 
 ## Chapitre IV Archives d’Etat
 
 ### Art. 15 Tâches des Archives d’Etat <a id="art-15"></a>
 
 En plus des compétences qui leur sont attribuées par les autres dispositions de la présente loi, les Archives d’Etat ont pour tâche de faciliter l’accès aux fonds d’archives, aussi bien pour les besoins administratifs que pour la recherche historique, de participer à la mise en valeur des fonds d’archives et d’encourager la constitution et la conservation de fonds d’archives privées.
+
+### Art. 15A(2) Direction <a id="art-15a"></a>
+
+1 Les Archives d’Etat sont placées sous la direction de l’archiviste d’Etat. 2 L’archiviste d’Etat se concerte avec le préposé cantonal à la protection des données et à la transparence lorsque l’application de la présente loi implique celle de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. 3 Il entretient des contacts réguliers avec la commission consultative.
 
 ## Chapitre V Interdiction d’accès
 
@@ -126,7 +125,7 @@ peut interdire au contrevenant l’accès aux Archives d’Etat pour une durée 
 
 ### Art. 18 Recours <a id="art-18"></a>
 
-1 Les décisions prises en application de la présente loi et de ses dispositions d’exécution sont sujettes à recours. 2 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+1 Les décisions prises en application de la présente loi et de ses dispositions d’exécution sont sujettes à recours. 2 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985. 3 Le préposé cantonal à la protection des données et à la transparence a qualité pour recourir lorsque la décision prise suppose l’application coordonnée de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(2)
 
 ### Art. 19 Qualité pour recourir <a id="art-19"></a>
 
@@ -156,7 +155,10 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Lsur les archives publiques
 
-Modification :
+Modifications :
 
 | 1. n. : 12/1 phr. 3 | 05.10.2001 | 01.03.2002 |
 |---|---|---|
+| 2. n. : 1/4, 15A, 18/3; | 09.10.2008 | 01.01.2010 |
+
+n.t. : 1/1b, 4, 9/2, 11, 12; a. : 14/2, 14/3, 14/4

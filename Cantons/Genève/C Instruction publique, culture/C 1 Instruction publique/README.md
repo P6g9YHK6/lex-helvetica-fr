@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
+![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
 
 ## Actes
 
@@ -15,7 +15,7 @@
 | [C 1 07](C%201%2007%20Convention%20scolaire%20romande%20%28CSR%29.md) | Convention scolaire romande | CSR | 2009-08-01 | 2009-08-01 |
 | [C 1 07.0](C%201%2007.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20scolaire%20romande%20%28L-CSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention scolaire romande | L-CSR | 2009-02-24 | 2009-02-24 |
 | [C 1 08.0](C%201%2008.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20collaboration%20dans%E2%80%A6%20%28L-AICPS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée | L-AICPS | 2009-02-24 | 2009-02-24 |
-| [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2009-03-17 |
+| [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2010-01-01 |
 | [C 1 10.03](C%201%2010.03%20R%C3%A8glement%20d%E2%80%99application%20de%20certaines%20dispositions%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP%29.md) | Règlement d’application de certaines dispositions de la loi sur l’instruction publique | RIP | 2001-04-05 | 2009-06-11 |
 | [C 1 10.04](C%201%2010.04%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99article%2016%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP-16%29.md) | Règlement d’application de l’article 16 de la loi sur l’instruction publique | RIP-16 | 2004-10-01 | 2009-01-01 |
 | [C 1 10.06](C%201%2010.06%20R%C3%A8glement%20fixant%20l%27%C3%A9molument%20pour%20l%27%C3%A9tablissement%20d%27attestations%20particuli%C3%A8res%20et%20de%20duplicatas.md) | Règlement fixant l'émolument pour l'établissement d'attestations particulières et de duplicatas |  | 1992-06-25 | 1992-06-25 |
@@ -42,6 +42,7 @@
 | [C 1 10.76](C%201%2010.76%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20technique%20%28RMatuTech%29.md) | Règlement de la maturité technique | RMatuTech | 2003-06-26 | 2008-04-01 |
 | [C 1 10.78](C%201%2010.78%20R%C3%A8glement%20des%20formations%20professionnelles%20commerciales%20%C3%A0%20l%27%C3%A9cole%20de%20commerce%20de%20Gen%C3%A8ve%20%28RFPC%29.md) | Règlement des formations professionnelles commerciales à l'école de commerce de Genève | RFPC | 2005-04-02 | 2008-04-01 |
 | [C 1 10.83](C%201%2010.83%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99enseignement%20priv%C3%A9%20%28REPriv%29.md) | Règlement relatif à l’enseignement privé | REPriv | 2005-04-02 | 2008-09-01 |
+| [C 1 12](C%201%2012%20Loi%20sur%20l%27int%C3%A9gration%20des%20enfants%20et%20des%20jeunes%20%C3%A0%20besoins%20%C3%A9ducatifs%20particuliers%20ou%20handicap%C3%A9s%20%28LIJBEP%29.md) | Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés | LIJBEP | 2010-01-01 | 2010-01-01 |
 | [C 1 12.03](C%201%2012.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20reprise%20des%20mesures%20de%20formation%20scolaire%20sp%C3%A9ciale%E2%80%A6%20%28RFSAI%29.md) | Règlement relatif à la reprise des mesures de formation scolaire spéciale de l'assurance-invalidité | RFSAI | 2008-01-01 | 2008-01-01 |
 | [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%E2%80%99%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d’études | AIRD | 1997-04-01 | 2008-01-01 |
 | [C 1 15.0](C%201%2015.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20la%20reconnaissance%E2%80%A6%20%28L-AIRD%29.md) | Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études | L-AIRD | 1995-01-01 | 2007-07-31 |
@@ -49,7 +50,7 @@
 | [C 1 15.09](C%201%2015.09%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20travail%20social%20%28RRTS%29.md) | Règlement concernant la reconnaissance des diplômes des écoles supérieures de travail social | RRTS | 1997-07-01 | 1997-07-01 |
 | [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
 | [C 1 15.15](C%201%2015.15%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28RREM%29.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité | RREM | 1998-08-30 | 1998-08-30 |
-| [C 1 20](C%201%2020%20Loi%20sur%20l%E2%80%99encouragement%20aux%20%C3%A9tudes%20%28LEE%29.md) | Loi sur l’encouragement aux études | LEE | 2004-08-24 | 2009-03-17 |
+| [C 1 20](C%201%2020%20Loi%20sur%20l%E2%80%99encouragement%20aux%20%C3%A9tudes%20%28LEE%29.md) | Loi sur l’encouragement aux études | LEE | 2004-08-24 | 2010-01-01 |
 | [C 1 20.01](C%201%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99encouragement%20aux%20%C3%A9tudes%20%28REE%29.md) | Règlement d’application de la loi sur l’encouragement aux études | REE | 2005-05-26 | 2009-01-01 |
 | [C 1 20.08](C%201%2020.08%20R%C3%A8glement%20concernant%20le%20remboursement%20partiel%20des%20%C3%A9colages%20aux%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20de%20musique%20%28RRPEM%29.md) | Règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique | RRPEM | 2002-09-01 | 2008-11-11 |
 | [C 1 21](C%201%2021%20Accord%20intercantonal%20sur%20les%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les Hautes écoles spécialisées à partir de 2005 | AHES | 2005-08-01 | 2005-08-01 |
