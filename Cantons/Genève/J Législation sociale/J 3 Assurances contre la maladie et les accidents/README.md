@@ -2,15 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 3 05](J%203%2005%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28LaLAMal%29.md) | Loi d’application de la loi fédérale sur l’assurance-maladie | LaLAMal | 2005-01-01 | 2009-01-01 |
-| [J 3 05.01](J%203%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28RaLAMal%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie | RaLAMal | 2005-01-01 | 2009-01-01 |
-| [J 3 05.04](J%203%2005.04%20R%C3%A8glement%20fixant%20les%20tarifs%20provisoires%20des%20prestations%20fournies%20par%20les%20%C3%A9tablissements%E2%80%A6%20%28RTPEH%29.md) | Règlement fixant les tarifs provisoires des prestations fournies par les établissements hospitaliers | RTPEH | 2005-01-01 | 2009-01-01 |
+| [J 3 05](J%203%2005%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28LaLAMal%29.md) | Loi d’application de la loi fédérale sur l’assurance-maladie | LaLAMal | 2005-01-01 | 2010-01-01 |
+| [J 3 05.01](J%203%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28RaLAMal%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie | RaLAMal | 2005-01-01 | 2010-01-01 |
+| [J 3 05.04](J%203%2005.04%20R%C3%A8glement%20fixant%20les%20tarifs%20provisoires%20des%20prestations%20fournies%20par%20les%20%C3%A9tablissements%E2%80%A6%20%28RTPEH%29.md) | Règlement fixant les tarifs provisoires des prestations fournies par les établissements hospitaliers | RTPEH | 2005-01-01 | 2010-01-01 |
 | [J 3 05.08](J%203%2005.08%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20TARMED%20pour%20les%20prestations%20m%C3%A9dicales%20ambulatoires%E2%80%A6%20%28RTarmed%29.md) | Règlement fixant la valeur du point TARMED pour les prestations médicales ambulatoires à charge de l'assurance obligatoire des soins | RTarmed | 2005-07-02 | 2005-07-02 |
 | [J 3 05.16](J%203%2005.16%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20actes%20professionnels%20chiropratiques%20usuels%20%C3%A0%20la%20charge%E2%80%A6%20%28RTCAC%29.md) | Règlement fixant le tarif-cadre des actes professionnels chiropratiques usuels à la charge de l’assurance obligatoire des soins | RTCAC | 1998-01-01 | 1998-01-01 |
 | [J 3 05.18](J%203%2005.18%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20des%20prestations%20fournies%20par%20les%20physioth%C3%A9rapeutes%20%28RPPhysio%29.md) | Règlement fixant la valeur du point des prestations fournies par les physiothérapeutes | RPPhysio | 1999-01-01 | 1999-01-01 |
@@ -20,6 +20,7 @@
 | [J 3 05.28](J%203%2005.28%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20pharmacies%20d%E2%80%99hospitalisation%E2%80%A6%20%28RTCPHD%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les pharmacies d’hospitalisation à domicile | RTCPHD | 1997-04-17 | 1997-04-17 |
 | [J 3 05.32](J%203%2005.32%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20sages-femmes%20%28RTCSF%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les sages-femmes | RTCSF | 1997-01-01 | 1997-01-01 |
 | [J 3 05.36](J%203%2005.36%20R%C3%A8glement%20fixant%20le%20tarif%20des%20conditions%20relatives%20%C3%A0%20la%20prise%20en%20charge%20des%20traitements%20en%20cas%E2%80%A6%20%28RTDO%29.md) | Règlement fixant le tarif des conditions relatives à la prise en charge des traitements en cas de dépendance aux opiacés nécessitant la prescription d’héroïne | RTDO | 2003-05-01 | 2003-05-01 |
+| [J 3 05.51](J%203%2005.51%20R%C3%A8glement%20instituant%20une%20commission%20quadripartite%20consultative%20en%20mati%C3%A8re%20de%20limitation%E2%80%A6%20%28RComOLAF%29.md) | Règlement instituant une commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire | RComOLAF | 2010-01-01 | 2010-01-01 |
 | [J 3 20](J%203%2020%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-accidents%20%28LaLAA%29.md) | Loi d’application de la loi fédérale sur l’assurance-accidents | LaLAA | 2004-05-15 | 2004-05-15 |
 | [J 3 20.03](J%203%2020.03%20R%C3%A8glement%20concernant%20la%20caisse%20nationale%20suisse%20d%E2%80%99assurance%20en%20cas%20d%E2%80%99accidents%20%28RCNA%29.md) | Règlement concernant la caisse nationale suisse d’assurance en cas d’accidents | RCNA | 1959-04-01 | 1959-04-01 |
 | [J 3 20.06](J%203%2020.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20m%C3%A9dicales%20pour%20la%20caisse%20nationale%20suisse%E2%80%A6%20%28RTMCNA%29.md) | Règlement fixant le tarif des prestations médicales pour la caisse nationale suisse d’assurance en cas d’accidents | RTMCNA | 1994-01-01 | 2006-02-28 |

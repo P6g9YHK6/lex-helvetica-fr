@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -18,11 +18,10 @@
 | [B 4 22.03](B%204%2022.03%20R%C3%A8glement%20du%20centre%20des%20technologies%20de%20l%27information%20%28RCTI%29.md) | Règlement du centre des technologies de l'information | RCTI | 2004-12-28 | 2004-12-28 |
 | [B 4 25.04](B%204%2025.04%20R%C3%A8glement%20concernant%20les%20inventaires%20et%20l%E2%80%99assurance-incendie%20des%20biens%20de%20l%E2%80%99Etat%20%28RInv%29.md) | Règlement concernant les inventaires et l’assurance-incendie des biens de l’Etat | RInv | 2004-01-29 | 2008-11-11 |
 | [B 4 30.08](B%204%2030.08%20R%C3%A8glement%20concernant%20la%20protection%20de%20la%20sant%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20du%20travail%20au%20sein%E2%80%A6%20%28RPST%29.md) | Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale | RPST | 1999-08-05 | 2008-11-11 |
-| [B 4 35](B%204%2035%20Loi%20sur%20les%20informations%20trait%C3%A9es%20automatiquement%20par%20ordinateur%20%28LITAO%29.md) | Loi sur les informations traitées automatiquement par ordinateur | LITAO | 2000-01-01 | 2006-09-01 |
 | [B 4 35.01](B%204%2035.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20informations%20trait%C3%A9es%20automatiquement%20par%20ordinateur%20%28RITAO%29.md) | Règlement d'exécution de la loi sur les informations traitées automatiquement par ordinateur | RITAO | 1994-01-01 | 2006-02-28 |
 | [B 4 36](B%204%2036%20Loi%20relative%20au%20syst%C3%A8me%20d%E2%80%99information%20du%20territoire%20%C3%A0%20Gen%C3%A8ve%20%28LSITG%29.md) | Loi relative au système d’information du territoire à Genève | LSITG | 2001-09-01 | 2008-11-25 |
 | [B 4 36.01](B%204%2036.01%20R%C3%A8glement%20relatif%20%C3%A0%20la%20d%C3%A9signation%20du%20centre%20de%20comp%C3%A9tence%20du%20syst%C3%A8me%20d%27information%E2%80%A6%20%28RSITG%29.md) | Règlement relatif à la désignation du centre de compétence du système d'information du territoire à Genève | RSITG | 2001-09-01 | 2006-02-28 |
 | [B 4 38](B%204%2038%20Loi%20sur%20la%20publicit%C3%A9%20relative%20aux%20biens%20immobiliers%20des%20personnes%20morales%20de%20droit%20public%20%28LPBI%29.md) | Loi sur la publicité relative aux biens immobiliers des personnes morales de droit public | LPBI | 2002-03-01 | 2002-03-01 |
-| [B 4 40](B%204%2040%20Loi%20sur%20la%20statistique%20publique%20cantonale%20%28LStat%29.md) | Loi sur la statistique publique cantonale | LStat | 2001-08-16 | 2009-11-03 |
+| [B 4 40](B%204%2040%20Loi%20sur%20la%20statistique%20publique%20cantonale%20%28LStat%29.md) | Loi sur la statistique publique cantonale | LStat | 2001-08-16 | 2010-01-01 |
 | [B 4 40.01](B%204%2040.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20statistique%20publique%20cantonale%20%28RStat%29.md) | Règlement d’exécution de la loi sur la statistique publique cantonale | RStat | 2002-03-01 | 2008-11-11 |
 | [B 4 40.05](B%204%2040.05%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20requis%20pour%20les%20prestations%20de%20l%E2%80%99office%20cantonal%E2%80%A6%20%28REmStat%29.md) | Règlement sur les émoluments requis pour les prestations de l’office cantonal de la statistique | REmStat | 1993-07-01 | 2008-04-17 |
