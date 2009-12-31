@@ -1,0 +1,11 @@
+# 📂 RS 510.9: Systèmes d'information de l'armée
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [510.91](510.91%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99arm%C3%A9e%20et%20du%20DDPS%20%28LSIA%29.md) | Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA) | LSIA | 2010-01-01 | 2010-01-01 ([RO 2009 6615](https://fedlex.data.admin.ch/eli/oc/2009/822)) |
