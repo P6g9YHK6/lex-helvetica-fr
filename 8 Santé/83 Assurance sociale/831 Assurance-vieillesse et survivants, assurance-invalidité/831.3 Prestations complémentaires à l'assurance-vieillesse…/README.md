@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [831.301](831.301%20Ordonnance%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%E2%80%A6%20%28OPC-AVS-AI%29.md) | Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI) | OPC-AVS/AI | 1971-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [831.304](831.304%20Ordonnance%2009%20sur%20les%20adaptations%20dans%20le%20r%C3%A9gime%20des%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27AVS-AI%20%282008%29.md) | Ordonnance 09 du 26 septembre 2008 sur les adaptations dans le régime des prestations complémentaires à l'AVS/AI |  | 2009-01-01 | 2009-01-01 ([RO 2008 4723](https://fedlex.data.admin.ch/eli/oc/2008/662)) |
 | [831.309.1](831.309.1%20Ordonnance%20du%20DFI%20relative%20aux%20primes%20moyennes%202009%20de%20l%27assurance%20obligatoire%20des%20soins%20pour%E2%80%A6%20%282008%29.md) | Ordonnance du DFI du 31 octobre 2008 relative aux primes moyennes 2009 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2009-01-01 | 2009-01-01 ([RO 2008 5185](https://fedlex.data.admin.ch/eli/oc/2008/727)) |
+| [831.309.1](831.309.1%20Ordonnance%20du%20DFI%20relative%20aux%20primes%20moyennes%202010%20de%20l%27assurance%20obligatoire%20des%20soins%20pour%E2%80%A6%20%282009%29.md) | Ordonnance du DFI du 28 octobre 2009 relative aux primes moyennes 2010 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2010-01-01 | 2010-01-01 ([RO 2009 6079](https://fedlex.data.admin.ch/eli/oc/2009/743)) |
 | [831.309.1](831.309.1%20Ordonnance%20du%20DFI%20relative%20aux%20primes%20moyennes%20cantonales%202003%20de%20l%27assurance%20obligatoire%20des%20soins%E2%80%A6%20%282002%29.md) | Ordonnance du DFI du 25 octobre 2002 relative aux primes moyennes cantonales 2003 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2003-01-01 | 2003-01-01 ([RO 2002 3668](https://fedlex.data.admin.ch/eli/oc/2002/561)) |
 | [831.309.1](831.309.1%20Ordonnance%20du%20DFI%20relative%20aux%20primes%20moyennes%20cantonales%20en%202004%20de%20l%27assurance%20obligatoire%E2%80%A6%20%282003%29.md) | Ordonnance du DFI du 17 novembre 2003 relative aux primes moyennes cantonales en 2004 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2004-01-01 | 2004-01-01 ([RO 2003 4303](https://fedlex.data.admin.ch/eli/oc/2003/640)) |
 | [831.309.1](831.309.1%20Ordonnance%20du%20DFI%20relative%20aux%20primes%20moyennes%20cantonales%20en%202005%20de%20l%27assurance%20obligatoire%E2%80%A6%20%282004%29.md) | Ordonnance du DFI du 20 octobre 2004 relative aux primes moyennes cantonales en 2005 de l'assurance obligatoire des soins pour le calcul des prestations complémentaires |  | 2005-01-01 | 2005-01-01 ([RO 2004 4569](https://fedlex.data.admin.ch/eli/oc/2004/698)) |
