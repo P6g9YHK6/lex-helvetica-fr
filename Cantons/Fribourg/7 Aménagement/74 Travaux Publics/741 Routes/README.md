@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [741.1](741.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2004-02-01 | 2008-01-01 |
+| [741.1](741.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2004-02-01 | 2010-01-01 |
 | [741.11](741.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20routes%20%28RELR%29.md) | Règlement d'exécution de la loi sur les routes | RELR | 2003-01-01 | 2003-01-01 |
 | [741.16](741.16%20Tarif%20concernant%20l%27utilisation%20des%20canalisations%20des%20routes%20cantonales%20pour%20l%27%C3%A9vacuation%20des%20eaux.md) | Tarif concernant l'utilisation des canalisations des routes cantonales pour l'évacuation des eaux |  | 1993-01-01 | 1993-01-01 |
 | [741.22](741.22%20Ordonnance%20concernant%20le%20personnel%20d%27entretien%20des%20routes.md) | Ordonnance concernant le personnel d'entretien des routes |  | 2004-06-01 | 2010-01-01 ([FR 2009_148](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/711/pdf_file)) |
