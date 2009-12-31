@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2009-04-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Il est perçu, chaque année, dans le canton de Genève :
 - a) des immeubles propriété du canton, des communes et de leurs établissements; toutefois, les communes et les fondations de droit public doivent l'impôt sur les immeubles locatifs ou loués qu'elles possèdent;
 - b) des immeubles des personnes morales exonérées selon l'article 9, alinéa 1, lettres f et g, de la loi sur l'imposition des personnes morales, du 23 septembre 1994, qui sont directement affectés à leur but de service public, d'utilité publique ou cultuel.(224)
 
-2 Cet impôt est perçu sur la valeur des immeubles, telle qu’elle résulte des estimations faites conformément à l’article 48, sans la diminution fixée à la lettre e de cet article et sans défalcation d’aucune dette.(156) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 F. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. Débiteur de l’impôt 5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier au registre foncier à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.(225) 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
+2 Cet impôt est perçu sur la valeur des immeubles, telle qu'elle résulte des estimations faites conformément à l'article 50 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, sans la diminution fixée à la lettre e de cet article et sans défalcation d'aucune dette.(231) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 F. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. Débiteur de l’impôt 5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier au registre foncier à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.(225) 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
 
 ##### Art. 77 Immeubles appartenant à des personnes morales <a id="art-77"></a>
 
@@ -115,6 +115,10 @@ Il ne peut être perçu au profit de l’Etat ou des communes aucun centime addi
 
 1 L’impôt sur les bénéfices et gains immobiliers a pour objet le bénéfice net provenant de l’aliénation d’immeubles ou de parts d’immeubles sis dans le canton, ainsi que certains gains que ces immeubles procurent sans aliénation. 2 Sont assimilées à des immeubles les actions ou parts de sociétés immobilières au sens de l’article 30, alinéa 3, de la loi sur l’imposition des personnes morales, du 23 septembre 1994. 3 L’impôt est dû par l’aliénateur ou le bénéficiaire du gain même s’il est domicilié hors du canton. Les époux vivant en ménage commun sont considérés comme contribuables distincts. Le conjoint aliénateur ou bénéficiaire du gain est seul responsable du paiement de l’impôt dû. 4 Est considéré comme aliénation tout acte qui confère à un acquéreur la propriété ou la réelle disposition économique d’un immeuble, soit notamment la vente, l’échange, le partage, l’expropriation et l’apport dans une société. 5 Le transfert d’un immeuble ou part d’immeuble de la fortune privée dans la fortune commerciale ou de la fortune commerciale dans la fortune privée est assimilé à une aliénation.
 
+###### Art. 80A(231) Partenaires enregistrés <a id="art-80a"></a>
+
+Dans le présent titre, les partenaires enregistrés ont le même statut que des époux. Ce principe vaut également pour la liquidation des biens découlant de la suspension de la vie commune ou de la dissolution du partenariat.
+
 ###### Art. 81(187) Exemption <a id="art-81"></a>
 
 Imposition prorogée 1 L’imposition est prorogée en cas d’aliénation en raison :
@@ -134,7 +138,7 @@ Imposition prorogée 1 L’imposition est prorogée en cas d’aliénation en ra
 
 ###### Art. 82(187) Calcul du bénéfice <a id="art-82"></a>
 
-1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur d’acquisition. Valeur d’acquisition 2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale. 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession. 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits. 5 Lorsque l’acquisition est intervenue plus de dix ans avant l’aliénation, le contribuable peut demander que soit considérée comme valeur d’acquisition la valeur fiscale 5 ans avant l’aliénation s’il s’agit d’un immeuble locatif au sens de l’article 48, lettre a, et la valeur fiscale 10 ans avant l’aliénation majorée de 30% s’il s’agit d’un autre immeuble. Valeur d’aliénation 6 La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette occasion. 7 Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard de l’aliénateur. Impenses 8 Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses qui en ont augmenté la valeur. Immeuble figurant dans les comptes 9 Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres dans les comptes de laquelle il figure, le bénéfice ou gain imposable correspond à la différence entre la valeur d’aliénation et le montant pour lequel l’immeuble figure dans les comptes. Les alinéas 2 à 5 et 8 de la présente disposition ne s’appliquent pas.(199)
+1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur d’acquisition. Valeur d’acquisition 2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale. 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession. 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits. 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231) Valeur d’aliénation 6 La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette occasion. 7 Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard de l’aliénateur. Impenses 8 Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses qui en ont augmenté la valeur. Immeuble figurant dans les comptes 9 Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres dans les comptes de laquelle il figure, le bénéfice ou gain imposable correspond à la différence entre la valeur d’aliénation et le montant pour lequel l’immeuble figure dans les comptes. Les alinéas 2 à 5 et 8 de la présente disposition ne s’appliquent pas.(199)
 
 ###### Art. 83(187) Autres gains <a id="art-83"></a>
 
@@ -249,19 +253,17 @@ Dans les constitutions de rentes viagères et pensions créées à titre gratuit
 
 11½ » de 50 à 54 ans
 
-10 » de 55 à 59 ans
+» de 55 à 59 ans
 
 8½ » de 60 à 64 ans
 
-7 » de 65 à 69 ans
+» de 65 à 69 ans
 
 5½ » de 70 à 74 ans
 
-4 » de 75 à 79 ans
+» de 75 à 79 ans 3 » de 80 à 84 ans
 
-» de 80 à 84 ans
-
-» dès 85 ans et au-dessus.
+2 » dès 85 ans et au-dessus.
 
 ###### Art. 98 Déclaration estimative <a id="art-98"></a>
 
@@ -315,7 +317,7 @@ Les droits de mutation sont dus sur tous les biens et sommes donnés de son viva
 | à | 4,00% de | 100 001 à | 200 000 F |
 | à | 4,50% de | 200 001 à | 500 000 F |
 | à | 5,00% de | 500 001 à | 1 000 000 F |
-| à | 6,00% de 1 000 001 | et au-dessus |
+| à | 6,00% de 1 000 001à | et au-dessus |
 
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%. Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%; Epoux sans enfants
 
@@ -341,19 +343,19 @@ Oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, pe
 
 - d) entre oncle et tante, grands-oncles ou grands-tantes et neveux ou nièces ou petits-neveux ou petites-nièces :
 
-| à | 8,00% de | 501 | à | 2 000 F |
-|---|---|---|---|---|
-| à | 9,50% de | 2 001 | à | 5 000 F |
-| à | 10,50% de | 5 001 | à 100 000 F |
+| 8,00% de | 501 | 2 000 F |
+|---|---|---|
+| 9,50% de | 2 001 | 5 000 F |
+| 10,50% de | 5 001 | à 100 000 F |
 | 12,00% de 100 001 | et au-dessus |
 
 Autres cas
 
 - e) dans tous les autres cas :
 
-| 18,00% de | 501 | 2 000 F | |
-|---|---|---|---|
-| 20,00% de | 2 001 | 5 000 F |
+| à | 18,00% de | 501 | à | 2 000 F |
+|---|---|---|---|---|
+| à | 20,00% de | 2 001 | à | 5 000 F |
 | à | 22,00% de | 5 001 | à 100 000 F |
 | à | 24,00% de 100 001 | et au-dessus |
 
@@ -1499,7 +1501,7 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
@@ -1511,7 +1513,7 @@ Après fixation du montant annuel arrondi, il est procédé sur chaque taxe à u
 
 ##### Art. 308B(150) Taxe minimum <a id="art-308b"></a>
 
-1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 F, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue. 2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
+1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30F, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue. 2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
 
 ##### Art. 308C(150) Dégrèvement linéaire <a id="art-308c"></a>
 
@@ -1546,7 +1548,7 @@ L’autorité de taxation peut établir des taxations d’office selon les modal
 
 ##### Art. 310C(226) Entreprises nouvelles ou en cours de restructuration <a id="art-310c"></a>
 
-Sur demande du contribuable, le conseil administratif ou le maire peuvent étendre à la taxe professionnelle communale les allègements fiscaux accordés par le Conseil d'Etat en application des articles 15 de la loi sur l'imposition des personnes physiques – Objet de l’impôt – Assujettissement à l’impôt, du 22 septembre 2000, ou 10 de la loi sur l'imposition des personnes morales, du 23 septembre 1994, et selon les mêmes modalités. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, ces décisions ne sont pas sujettes à recours.
+Sur demande du contribuable, le conseil administratif ou le maire peuvent étendre à la taxe professionnelle communale les allégements fiscaux accordés par le Conseil d'Etat en application des articles 15 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ou 10 de la loi sur l'imposition des personnes morales, du 23 septembre 1994, et selon les mêmes modalités.(231) Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, ces décisions ne sont pas sujettes à recours.
 
 ##### Art. 310D(150) Renseignements <a id="art-310d"></a>
 
@@ -1684,7 +1686,7 @@ et généralement toutes dispositions contraires à la présente loi.
 
 #### Art. 374(134) Principe <a id="art-374"></a>
 
-1 Les Genevois domiciliés dans le canton, les Confédérés et les étrangers au bénéfice d’une attestation ou d’un permis de séjour ou d’établissement sont soumis au paiement d’une taxe dite personnelle. 2 Une seule taxe est perçue par couple marié vivant en ménage commun. (161)
+1 Les Genevois domiciliés dans le canton, les Confédérés et les étrangers au bénéfice d’une attestation ou d’un permis de séjour ou d’établissement sont soumis au paiement d’une taxe dite personnelle. 2 Une seule taxe est perçue par couple marié ou lié par un partenariat enregistré vivant en ménage commun. (231)
 
 #### Art. 375(162) Quotité <a id="art-375"></a>
 
@@ -1700,7 +1702,7 @@ Sont exemptés du paiement de la taxe personnelle :
 
 - a) les enfants mineurs;
 - b) (161)
-- c) le contribuable sans fortune auquel s’applique le barème de l’article 32A et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s’applique le barème de l’article 32B et dont le revenu ne dépasse pas 5 000 F;(161) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
+- c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
 - e) (103)
 - f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1841,7 +1843,7 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 ##### Art. 415(209) Voitures de tourisme <a id="art-415"></a>
 
-1 Les véhicules automobiles destinés au transport des personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d’après la puissance effective de leur moteur calculée en kilowatts (kW). 2 Le barème est le suivant :
+1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230) 2 Le barème est le suivant :
 
 | a) | jusqu’à 31 kW | 165 F |
 |---|---|---|
@@ -1850,7 +1852,16 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 | d) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW | 30 F |
 | e) | en sus, par tranche ou fraction de tranche de 5 kW | 40 F |
 
-3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
+3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant. 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant :
+
+émissions de CO2 coefficient-multiplicateur bonus/malus
+
+| a) | ≤ 120 g/km | 0,5 | bonus de 50% |
+|---|---|---|---|
+| b) > 120 g/km et ≤ 200 g/km | 1 | bonus de 0% |
+| c) | > 200 g/km | 1,5 | malus de 50% |
+
+(230) Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non équipées d'un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes. 5 Pour les voitures de tourisme dont les émissions de CO2 ne sont pas répertoriées, le système de coefficient multiplicateur de l'alinéa 4 ne s'applique pas. (230)
 
 ##### Art. 416 Camions, voitures de livraison, chariots à moteur <a id="art-416"></a>
 
@@ -1979,7 +1990,9 @@ Le barème est le suivant :
 - a) bateau à rames et embarcations assimilées 20 F
 - b) bateau à moteur (hors-bord ou fixe) :
 
-1° jusqu’à 6 kW de puissance effective 35 F 2° en sus par kW ou fraction de kW 6 F
+1° jusqu’à 6 kW de puissance effective 35 F
+
+2° en sus par kW ou fraction de kW 6 F
 
 - c) bateau à voile jusqu’à 15 m 2 de surface vélique 35 F
 - d) bateau à voile de plus de 15 m 2 de surface vélique :
@@ -2568,3 +2581,7 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 228\. n.t. : 411, 425/1 phr. 1, 432, 433A/1, 433A/2, 433A/3; 08.02.2009 01.04.2009 a. : 425/2, 437
 
 229\. n.t. : 293/B phr. 1, 295/2 27.09.2009 01.01.2009
+
+230\. n. : 415/4, 415/5; n.t. : 415/1 27.09.2009 01.01.2010
+
+231\. n. : 80A; 27.09.2009 01.01.2010 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c
