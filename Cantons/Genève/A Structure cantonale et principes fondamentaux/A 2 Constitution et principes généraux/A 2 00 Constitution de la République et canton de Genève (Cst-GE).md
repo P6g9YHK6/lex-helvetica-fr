@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2009-03-07"
+version_date: "2010-01-01"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -311,7 +311,7 @@ Le corps électoral, agissant collectivement, forme le Conseil général; il ne 
 
 ### Art. 48 Votations et élections <a id="art-48"></a>
 
-1 Dans toutes les votations et élections, l’électeur exerce son droit de vote dans la commune sur les registres électoraux de laquelle il est inscrit. 2 Les élections cantonales ont lieu au scrutin secret et de liste. 3 La récapitulation des votes se fait, en séance publique, dès le lendemain de l’opération électorale, par les soins de la chancellerie d’Etat et sous le contrôle d’au moins cinq électeurs choisis par le Conseil d’Etat dans des partis ou groupements différents. 4 Le résultat des opérations électorales est constaté par le Conseil d’Etat qui, dans la mesure de sa compétence, en prononce la validité.
+1 Dans toutes les votations et élections, l’électeur exerce son droit de vote dans la commune sur les registres électoraux de laquelle il est inscrit. 2 L’électeur peut voter dans un local de vote, par correspondance ou, dans la mesure prévue par la loi, par la voie électronique. (124) 3 Les élections cantonales ont lieu au scrutin secret et de liste. (124) 4 Les opérations électorales sont contrôlées par une commission électorale centrale nommée par le Conseil d’Etat. (124) 5 La chancellerie d'Etat est chargée de consolider les résultats des votations et, en outre, pour les élections, de procéder à un dépouillement centralisé. (124) 6 Le résultat des opérations électorales est constaté par le Conseil d’Etat qui, dans la mesure de sa compétence, en prononce la validité. (124)
 
 ### Art. 49(56) Entrée en fonctions <a id="art-49"></a>
 
@@ -469,7 +469,9 @@ Le Grand Conseil se prononce sur l’initiative. S’il la refuse, il peut lui o
 
 ##### Art. 68C(95) Invalidation <a id="art-68c"></a>
 
-1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre. 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare l’initiative nulle. 3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare l’initiative nulle.
+1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre. 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
+
+3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
 
 ##### Art. 68D(95) Prise en considération <a id="art-68d"></a>
 
@@ -929,7 +931,7 @@ Les compétences du Conseil municipal et du Conseil administratif de la Ville so
 
 ##### Art. 158(119) Principes – But – Siège – Surveillance nouvelle <a id="art-158"></a>
 
-1 L’approvisionnement et la distribution d’eau sont un monopole public exercé par les Services industriels de Genève. 2 L’approvisionnement et la distribution d’électricité sont un monopole public exercé par les Services industriels de Genève. 3 Les Services industriels de Genève (ci-après : les Services industriels), établissement de droit public doté de la personnalité juridique, autonome dans les limites des présentes dispositions constitutionnelles et de la loi qui en détermine le statut, ont pour but de fournir dans le canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique, dans le respect de l’article 160E fixant la politique énergétique du canton, ainsi que de traiter les déchets. Les Services industriels ont également pour tâches d’évacuer et de traiter les eaux polluées dans le cadre fixé par la loi : cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l’extérieur du canton et fournir des prestations et des services en matière de télécommunications. 4 Leur siège est à Genève. 5 Ils sont placés sous la surveillance du Conseil d’Etat.
+1 L’approvisionnement et la distribution d’eau sont un monopole public exercé par les Services industriels de Genève. 2 L’approvisionnement et la distribution d’électricité sont un monopole public exercé par les Services industriels de Genève. 3 Les Services industriels de Genève (ci-après : Services industriels), établissement de droit public doté de la personnalité juridique, autonome dans les limites des présentes dispositions constitutionnelles et de la loi qui en détermine le statut, ont pour but de fournir dans le canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique, dans le respect de l’article 160E fixant la politique énergétique du canton, ainsi que de traiter les déchets. Les Services industriels ont également pour tâches d’évacuer et de traiter les eaux polluées dans le cadre fixé par la loi : cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l’extérieur du canton et fournir des prestations et des services en matière de télécommunications. 4 Leur siège est à Genève. 5 Ils sont placés sous la surveillance du Conseil d’Etat.
 
 ##### Art. 158A(68) Capital de dotation <a id="art-158a"></a>
 
@@ -937,7 +939,7 @@ Les compétences du Conseil municipal et du Conseil administratif de la Ville so
 
 ##### Art. 158B(68) Propriété – Responsabilité <a id="art-158b"></a>
 
-1 Les Services industriels sont propriétaire des biens et sont titulaires des droits affectés à leur but, sous réserve des terrains de l'usine des Cheneviers, de ceux des installations du réseau primaire et de ceux de la station de réalimentation de la nappe du Genevois, qui restent propriété de l'Etat. Ils répondent personnellement et exclusivement de leurs dettes et engagements.(118) 2 En cas de cessation de cette affectation pour cause de dissolution des Services industriels, le produit net de la liquidation revient à l’Etat, à la Ville de Genève et aux autres communes genevoises en proportion de leur participation au capital de dotation.
+1 Les Services industriels sont propriétaires des biens et sont titulaires des droits affectés à leur but, sous réserve des terrains de l'usine des Cheneviers, de ceux des installations du réseau primaire et de ceux de la station de réalimentation de la nappe du Genevois, qui restent propriété de l'Etat. Ils répondent personnellement et exclusivement de leurs dettes et engagements.(118) 2 En cas de cessation de cette affectation pour cause de dissolution des Services industriels, le produit net de la liquidation revient à l’Etat, à la Ville de Genève et aux autres communes genevoises en proportion de leur participation au capital de dotation.
 
 ##### Art. 158C(68) Utilisation du domaine public et redevances <a id="art-158c"></a>
 
@@ -988,7 +990,7 @@ La liberté individuelle du choix du mode de transport est garantie.
 
 #### Art. 160C(112) Organisation et développement <a id="art-160c"></a>
 
-1 L’Etat, dans les limites du droit fédéral, prend les mesures nécessaires à l’organisation et au développement du réseau des lignes des transports publics. Objectif 2 Dans le but de créer des conditions-cadres favorables au développement de la vie économique et sociale à Genève et dans la région, l’Etat favorise l’utilisation de transports publics respectueux de l’environnement dans une perspective de complémentarité entre les différents modes de déplacement. Etablissement de droit public 3 Un établissement de droit public est chargé de la gestion des transports publics. Cet établissement est soumis à la surveillance du Conseil d’Etat. Contrat de prestations 4 Les rapports entre l’Etat et l’établissement font l’objet d’un contrat de droit public qui, dans les limites de la loi, détermine en particulier les prestations de l’établissement, les conditions d’exploitation du réseau et les contributions financières de l’Etat pour une période pluriannuelle. Financement 5 Le contrat de prestations est soumis à l’approbation du Grand Conseil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend les contributions à la charge du budget de l’Etat pour la durée du contrat. Dispositions législatives d’exécution 6 La loi règle tout ce qui concerne l’exécution du présent titre.
+1 L’Etat, dans les limites du droit fédéral, prend les mesures nécessaires à l’organisation et au développement du réseau des lignes des transports publics. Objectif 2 Dans le but de créer des conditions-cadres favorables au développement de la vie économique et sociale à Genève et dans la région, l’Etat favorise l’utilisation de transports publics respectueux de l’environnement dans une perspective de complémentarité entre les différents modes de déplacement. Etablissement de droit public 3 Un établissement de droit public est chargé de la gestion des transports publics. Cet établissement est soumis à la surveillance du Conseil d’Etat. Contrat de prestations 4 Les rapports entre l’Etat et l’établissement font l’objet d’un contrat de droit public qui, dans les limites de la loi, détermine en particulier les prestations de l’établissement, les conditions d’exploitation du réseau et les contributions financières de l’Etat pour une période pluriannuelle. Financement 5 Le contrat de prestations est soumis à l’approbation du Grand Conseil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend les contributions à la charge du budget de l’Etat pour la durée du contrat. 6 La loi règle tout ce qui concerne l’exécution du présent titre.
 
 #### Titre XC(84) Protection de l’environnement
 
@@ -1462,3 +1464,6 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 | 121. n. : 178B | 24.02.2008 | 01.07.2008 |
 | 122. n. : (d. : 174A >> 174B) 174A | 30.11.2008 | 13.01.2009 |
 | 123. n. : 106/1c, 182/5; a. : 106/4, 106/5 | 08.02.2009 | 07.03.2009 |
+| 124. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5; | 08.02.2009 | 01.01.2010 |
+
+a. : 48/3
