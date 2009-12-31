@@ -4,7 +4,7 @@ nr: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 short: "LISP"
 link: "https://www.lexfind.ch/fe/de/tol/31309"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 1 Personnes soumises à l’impôt à la source <a id="art-1"></a>
 
-1 Les travailleurs étrangers qui, sans être au bénéfice d’un permis d’établissement, sont domiciliés ou en séjour dans le canton, et les enfants mineurs quelle que soit leur nationalité, sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. 2 Les époux qui vivent en ménage commun sont imposés selon la procédure ordinaire si l’un d’eux a la nationalité suisse ou est au bénéfice d’un permis d’établissement. 3 Ne sont pas assujettis à la perception de l’impôt à la source :
+1 Les travailleurs étrangers qui, sans être au bénéfice d’un permis d’établissement, sont domiciliés ou en séjour dans le canton, et les enfants mineurs quelle que soit leur nationalité, sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. En sont exclus les revenus soumis à l’imposition selon l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(6) 2 Les époux qui vivent en ménage commun sont imposés selon la procédure ordinaire si l’un d’eux a la nationalité suisse ou est au bénéfice d’un permis d’établissement. 3 Ne sont pas assujettis à la perception de l’impôt à la source :
 
 - a) les propriétaires d’immeubles sis dans le canton de Genève;
 - b) les contribuables qui acquittent l’impôt sur la fortune dans le canton;
@@ -40,7 +40,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 4 Structure du barème <a id="art-4"></a>
 
-1 Le barème tient compte des frais professionnels, des primes et des cotisations d’assurance sous forme de forfait, ainsi que des charges de famille. 2 L’impôt concernant les époux vivant en ménage commun et qui exercent tous deux une activité lucrative est calculé selon des barèmes qui tiennent compte du cumul des revenus des conjoints, des déductions prévues à l’alinéa 1 et de la déduction accordée en cas d’activité des 2 conjoints.
+1 Le barème tient compte des frais professionnels, des primes et des cotisations d’assurance sous forme de forfait, ainsi que des charges de famille. 2 L’impôt concernant les époux vivant en ménage commun et qui exercent tous deux une activité lucrative est calculé selon des barèmes qui tiennent compte du cumul des revenus des conjoints, des déductions prévues à l’alinéa 1 et de la déduction accordée en cas d’activité des 2 conjoints. 3 L’alinéa 2 s’applique par analogie aux partenaires enregistrés au sens de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004. Dans la présente loi, les partenaires enregistrés ont le même statut que des époux.(6)
 
 ### Art. 5 Taxation complémentaire <a id="art-5"></a>
 
@@ -54,7 +54,7 @@ Si le revenu brut soumis à l’impôt à la source du contribuable ou de son co
 
 ### Art. 7 Travailleurs <a id="art-7"></a>
 
-Les travailleurs, y compris les enfants mineurs, qui, sans être domiciliés ni en séjour en Suisse, exercent une activité lucrative dépendante, sont soumis à l’impôt à la source sur le revenu de leur activité conformément aux articles 2 à 4.
+Les travailleurs, y compris les enfants mineurs, qui, sans être domiciliés ni en séjour en Suisse, exercent une activité lucrative dépendante, sont soumis à l’impôt à la source sur le revenu de leur activité conformément aux articles 2 à 4. En sont exclus les revenus soumis à l’imposition selon l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(6)
 
 ### Art. 8 Artistes, sportifs et conférenciers <a id="art-8"></a>
 
@@ -76,11 +76,11 @@ Les travailleurs, y compris les enfants mineurs, qui, sans être domiciliés ni 
 
 ### Art. 10 Bénéficiaires de prestations ayant exercé une activité pour le compte d’autrui régie par le droit public <a id="art-10"></a>
 
-1 Si elles sont domiciliées à l’étranger, les personnes qui, en suite d’une activité pour le compte d’autrui régie par le droit public, reçoivent des rentes de vieillesse, d’invalidité ou de survivants ou d’autres prestations périodiques ou en capital d’un employeur ou d’une caisse de prévoyance ayant son siège dans le canton doivent l’impôt sur le montant brut de ces prestations. 2 Le taux de l’impôt cantonal et communal sur les rentes est fixé à 9%. 3 Le taux de l’impôt sur les prestations en capital correspond au 1/5 du taux du barème de l’article 5 (barème A) de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), y compris les centimes additionnels cantonaux et communaux calculés forfaitairement, sous réserve des dispositions transitoires prévues à l’article 12, alinéa 1, de la loi sur l’imposition des personnes physiques (Impôt sur le revenu).(2)
+1 Si elles sont domiciliées à l’étranger, les personnes qui, en suite d’une activité pour le compte d’autrui régie par le droit public, reçoivent des rentes de vieillesse, d’invalidité ou de survivants ou d’autres prestations périodiques ou en capital d’un employeur ou d’une caisse de prévoyance ayant son siège dans le canton doivent l’impôt sur le montant brut de ces prestations. 2 Le taux de l’impôt cantonal et communal sur les rentes est fixé à 9%. 3 Le taux de l'impôt sur les prestations en capital correspond au 1/5 des taux prévus à l'article 41 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, y compris les centimes additionnels cantonaux et communaux calculés forfaitairement.(6)
 
 ### Art. 11 Bénéficiaires de prestations provenant d’institutions de prévoyance de droit privé <a id="art-11"></a>
 
-1 S’ils sont domiciliés à l’étranger, les bénéficiaires de prestations provenant d’institutions de droit privé de prévoyance professionnelle ayant leur siège ou un établissement stable dans le canton ou fournies selon des formes reconnues de prévoyance individuelle liée doivent l’impôt sur le montant brut de ces prestations. 2 Le taux de l’impôt cantonal et communal sur les rentes est fixé à 9%. 3 Le taux de l’impôt sur les prestations en capital correspond au 1/5 du taux du barème de l’article 5 (barème A) de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), y compris les centimes additionnels cantonaux et communaux calculés forfaitairement, sous réserve des dispositions transitoires prévues à l’article 12, alinéa 1, de la loi sur l’imposition des personnes physiques (Impôt sur le revenu).(2)
+1 S’ils sont domiciliés à l’étranger, les bénéficiaires de prestations provenant d’institutions de droit privé de prévoyance professionnelle ayant leur siège ou un établissement stable dans le canton ou fournies selon des formes reconnues de prévoyance individuelle liée doivent l’impôt sur le montant brut de ces prestations. 2 Le taux de l’impôt cantonal et communal sur les rentes est fixé à 9%. 3 Le taux de l'impôt sur les prestations en capital correspond au 1/5 des taux prévus à l'article 41 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, y compris les centimes additionnels cantonaux et communaux calculés forfaitairement.(6)
 
 ### Art. 12 Travailleurs dans une entreprise de transports internationaux <a id="art-12"></a>
 
@@ -205,3 +205,6 @@ Modifications :
 | 3. n. : 27A; n.t. : 22, 24, 26 | 04.10.2001 | 01.01.2002 |
 | 4. n.t. : 27 | 17.11.2006 | 27.01.2007 |
 | 5. n. : 18A, 21A, 21B, 21C, 21D; n.t. : 27A | 26.06.2008 | 01.01.2009 |
+| 6. n. : 1/1 phr. 2, 4/3, 7 phr. 2; | 27.09.2009 | 01.01.2010 |
+
+n.t. : 10/3, 11/3

@@ -4,7 +4,7 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2008-11-25"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -77,7 +77,7 @@ En cas d'empêchement durable ou de récusation, les membres titulaires de la co
 - d) elle statue d'office ou sur recours sur les décisions d'admissions non volontaires de personnes présentant des troubles psychiques ou une déficience mentale;
 - e) elle statue d'office lors de sorties refusées par le médecin responsable du service;
 - f) elle statue sur les demandes d’interdiction ou de levée des mesures de contraintes;
-- g) elle peut émettre les directives et les instructions nécessaires au respect des dispositions de la loi sur la santé et de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006. 2 La commission de surveillance n'a pas compétence pour modifier ou annuler les notes d'honoraires ou factures des praticiens et des institutions de santé. Elle n’est pas compétente pour statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts. 3 La commission de surveillance adresse chaque année un rapport d'activité au Conseil d'Etat.
+- g) elle peut émettre les directives et les instructions nécessaires au respect des dispositions de la loi sur la santé et de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006. 2 En cas de concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de la santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, la commission de surveillance statue sur l’ensemble des griefs et prétentions fondés sur l’une ou l’autre de ces lois selon les dispositions de procédure de la présente loi. Les compétences de la commission du secret professionnel, instituée par la loi sur la santé, du 7 avril 2006, sont réservées. Le Tribunal administratif doit cependant inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2) 3 La commission de surveillance n'a pas compétence pour modifier ou annuler les notes d'honoraires ou factures des praticiens et des institutions de santé. Elle n’est pas compétente pour statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts.(2) 4 La commission de surveillance adresse chaque année un rapport d'activité au Conseil d'Etat. (2)
 
 ## Titre III Procédure
 
@@ -157,7 +157,7 @@ La commission de surveillance émet un préavis à l’intention du département
 
 ### Art. 22 Recours <a id="art-22"></a>
 
-1 Les décisions prises en vertu de l’article 7, alinéa 1, lettres a et b, peuvent faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours, lequel a accès au dossier médical du patient concerné. 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance.
+1 Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours au Tribunal administratif, lequel a accès au dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles il a ainsi accès.(2) 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance. 3 Lorsque la commission de surveillance a statué dans le cadre d’un concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, le Tribunal administratif doit inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
 
 ## Chapitre V Délégations
 
@@ -225,3 +225,6 @@ Modifications :
 
 | 1. n.t. : 7/1b, 19 | 19.09.2008 | 25.11.2008 |
 |---|---|---|
+| 2. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 22/3; | 09.10.2008 | 01.01.2010 |
+
+n.t. : 22/1

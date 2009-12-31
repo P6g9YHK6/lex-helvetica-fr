@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2009-12-16"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -44,21 +44,9 @@ Le secrétaire général du département, placé sous les ordres directs du cons
 - d) de la police rurale;
 - e) de la police des étrangers, pour autant que celle-ci n’incombe pas au directeur de l’office cantonal de la population. (24) 2 Le corps de police assure en outre l’exécution des décisions prises par les autorités judiciaires et administratives. 3 Le corps de police est également chargé de la coordination des préparatifs et de la conduite en cas de catastrophe et en matière de défense générale. (24)
 
-### Art. 4(35) Agents de sécurité municipaux, agents municipaux et gardes auxiliaires des communes <a id="art-4"></a>
+### Art. 4(52) Agents de la police municipale, contrôleurs municipaux du stationnement et gardes auxiliaires des communes <a id="art-4"></a>
 
-1 Les communes peuvent avoir :
-
-- a) des agents de sécurité municipaux qualifiés et dotés de pouvoirs d’autorité, en matière d’application de prescriptions cantonales de police et de certaines prescriptions fédérales sur la circulation routière;
-- b) des agents municipaux affectés exclusivement au contrôle des véhicules en stationnement, en application des prescriptions fédérales sur la circulation routière;
-- c) des gardes auxiliaires en matière de police rurale. Statut 2 Les agents de sécurité municipaux, les agents municipaux et les gardes auxiliaires sont aux frais des communes. Leur nomination doit être approuvée par le département. Ils ne sont pas armés. Rattachement organique 3 Les agents de sécurité municipaux, les agents municipaux et les gardes auxiliaires sont engagés par les communes et soumis à l’autorité du maire ou du Conseil administratif. Compétence territoriale 4 Les agents de sécurité municipaux, les agents municipaux et les gardes auxiliaires exercent leurs attributions sur l’ensemble du territoire de leur commune. En vertu d’accords intercommunaux, l’exercice des attributions des agents de sécurité municipaux peut être étendu au territoire d’une ou de plusieurs autres communes. Exercice des compétences 5 Le Conseil d’Etat fixe, en accord avec chaque commune concernée, les conditions dans lesquelles les agents de sécurité municipaux et les agents municipaux peuvent exercer leurs compétences, notamment en ce qui concerne :
-- a) les relations entre les services de police et les organes communaux;
-- b) les conditions de sélection et de formation de ces agents;
-- c) les dispositions relatives à l’habillement et à l’équipement de ces agents;
-- d) les conditions et modalités de recouvrement, d’attribution et de répartition du produit des amendes relatives aux contraventions sanctionnées par ces agents; (40)
-- e) les dispositions transitoires du règlement d’exécution justifiées par l’abandon du régime conventionnel d’attributions de police conférées aux agents municipaux des communes. Procédure ordinaire en matière d'amendes d'ordre (43) 5bis Si le contrevenant ne paie pas l'amende d'ordre, l'engagement de la procédure ordinaire est de la compétence du Service des contraventions, qui procède alors au recouvrement, à moins que le Conseil d'Etat ne délègue en tout ou partie ces tâches aux communes, avec l'accord de ces dernières, pour les amendes d'ordre infligées sur leur territoire par leurs agents de sécurité municipaux et leurs agents municipaux. Cette délégation de compétence peut être temporaire. Les articles 212 à 216 du code de procédure pénale s'appliquent(43). Compétence matérielle 6 Le Conseil d’Etat fixe, en accord avec chaque commune concernée :
-- a) les prescriptions cantonales de police que les agents de sécurité municipaux sont habilités à faire appliquer, par délégation de pouvoir de l’Etat, relevant de : 1° la tranquillité publique et l’exercice des libertés publiques, 2° l’affichage public, 3° la circulation routière, 4° l’exercice des professions permanentes, ambulantes et temporaires, 5° la propreté, la salubrité et la sécurité publiques, 6° l'interdiction de fumer dans les lieux publics, (50) 7° les enseignes et les réclames,(50) 8° la police rurale,(50) 9° les mesures à prendre pour combattre les épizooties, (50) 10° la surveillance des chiens; (50)
-- b) les prescriptions fédérales sur la circulation routière que les agents de sécurité municipaux sont habilités à faire appliquer;
-- c) les prescriptions fédérales sur la circulation routière régissant les véhicules en stationnement que les agents municipaux sont habilités à faire appliquer. Contestation 7 Les formules relatives aux amendes d’ordre et aux contraventions doivent mentionner les modalités de contestation. Engagements mixtes 8 Le Conseil d’Etat fixe, en accord avec chaque commune concernée, les modalités d’accomplissement de missions des agents de sécurité municipaux en commun avec la police. Dans ce cas, la compétence territoriale de ces agents s’étend à l’ensemble du territoire cantonal. Contrôle d’identité 9 Les agents de sécurité municipaux sont habilités à exiger de toute personne qu’ils interpellent qu’elle justifie de son identité si ce contrôle se révèle nécessaire à l’exercice des compétences qui leur sont attribuées. Si la personne n’est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. Les articles 114A et 114B du code de procédure pénale s'appliquent(43).
+Les attributions de police conférées aux agents de la police municipale, aux contrôleurs municipaux du stationnement et aux gardes auxiliaires des communes sont régies par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009.
 
 ### Art. 5 Compétence des maires <a id="art-5"></a>
 
@@ -164,7 +152,7 @@ Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, e
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 
 - a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
-- b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (52)
+- b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (53)
 - c) elle se livre à la mendicité;
 - d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 
@@ -268,7 +256,7 @@ Tout fonctionnaire de police a le droit de résigner sa fonction moyennant un av
 
 ### Art. 35A(44) Résiliation des rapports de service <a id="art-35a"></a>
 
-1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de police pour motif fondé, notamment en raison de l'inaptitude à remplir les exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement du corps de police. 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat. 3 Le délai de résiliation des rapports de service est de trois mois pour la fin d'un mois. 4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, s'appliquent par analogie. 5 L'article 42 de la présente loi demeure réservé.
+1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de police pour motif fondé, notamment en raison de l'inaptitude à remplir les exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement du corps de police. 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat. 3 Le délai de résiliation des rapports de service est de 3 mois pour la fin d'un mois. 4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, s'appliquent par analogie. 5 L'article 42 de la présente loi demeure réservé.
 
 ### Art. 36(39) Peines disciplinaires <a id="art-36"></a>
 
@@ -497,4 +485,5 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 | 49. n.t. : 43C/3, 47 | 13.11.2008 | 01.01.2009 |
 | 50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6° | 22.01.2009 | 31.10.2009 |
 | 51. n. : chap. IVA, 22A, 22B, 22C | 19.02.2009 | 28.04.2009 |
-| 52. n.t. : 22A/b (ATF 1C_226/2009) | 16.12.2009 | 16.12.2009 |
+| 52. n.t. : 4 | 20.02.2009 | 01.01.2010 |
+| 53. n.t. : 22A/b (ATF 1C_226/2009) | 16.12.2009 | 16.12.2009 |

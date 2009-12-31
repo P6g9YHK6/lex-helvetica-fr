@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -26,14 +26,10 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi est applicable à la perception des impôts, rappels d'impôt, amendes et frais régis par les lois suivantes :
 
-- a) la loi générale sur les contributions publiques (LCP), du 9 novembre 1887, 1 re partie, titres I, II et IV, 2 e partie, titre II, à l'exception de l'article 293, lettre C, et 4 e partie, titre I;
-- b) la loi sur l'imposition des personnes physiques – Objet de l'impôt – Assujettissement à l'impôt (LIPP-I), du 22 septembre 2000;
-- c) la loi sur l'imposition dans le temps des personnes physiques (LIPP-II), du 31 août 2000;
-- d) la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP-III), du 22 septembre 2000;
-- e) la loi sur l'imposition des personnes physiques – Impôt sur le revenu (revenu imposable) (LIPP-IV), du 22 septembre 2000;
-- f) la loi sur l'imposition des personnes morales (LIPM), du 23 septembre 1994;
-- g) la loi sur l'imposition des personnes physiques – Détermination du revenu net – Calcul de l'impôt et rabais d'impôt – Compensation des effets de la progression à froid (LIPP- V), du 22 septembre 2000;
-- h) la loi de procédure fiscale, du 4 octobre 2001 (ci-après : loi de procédure fiscale).
+- a) la loi générale sur les contributions publiques, du 9 novembre 1887, 1 re partie, titres I, II et IV, 2 e partie, titre II, à l'exception de l'article 293, lettre C, et 4 e partie, titre I;
+- b) la loi sur l’imposition des personnes physiques, du 27 septembre 2009; (1)
+- c) la loi sur l'imposition des personnes morales, du 23 septembre 1994; (1)
+- d) la loi de procédure fiscale, du 4 octobre 2001 (ci-après : la loi de procédure fiscale). (1)
 
 ### Art. 2 Hiérarchie des normes <a id="art-2"></a>
 
@@ -41,7 +37,7 @@ La présente loi est applicable à la perception des impôts, rappels d'impôt, 
 
 ### Art. 3 Autorité compétente <a id="art-3"></a>
 
-Le département des finances (ci-après : le département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
+Le département des finances (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
 
 ## Titre II Perception des impôts périodiques
 
@@ -51,7 +47,7 @@ Le département des finances (ci-après : le département) est l'autorité comp�
 
 ### Art. 4 Impôts périodiques des personnes physiques et des personnes morales <a id="art-4"></a>
 
-1 Durant la période fiscale, les impôts cantonaux et communaux annuels sur le revenu et la fortune des personnes physiques, y compris les centimes additionnels, la taxe personnelle et l’impôt immobilier complémentaire (ci-après : les impôts périodiques des personnes physiques) ainsi que les impôts cantonaux et communaux annuels sur le bénéfice et le capital des personnes morales, y compris les centimes additionnels, et l’impôt immobilier complémentaire (ci-après : les impôts périodiques des personnes morales), sont perçus à titre provisoire, sous forme d'acomptes. 2 Les acomptes sont perçus sur la base d'un calcul provisoire de l'impôt communiqué au contribuable sous la forme d'une facture d'acomptes. Les procédures de réclamation et de recours ne sont pas ouvertes contre la facture d'acomptes.
+1 Durant la période fiscale, les impôts cantonaux et communaux annuels sur le revenu et la fortune des personnes physiques, y compris les centimes additionnels, la taxe personnelle et l’impôt immobilier complémentaire (ci‑après : les impôts périodiques des personnes physiques) ainsi que les impôts cantonaux et communaux annuels sur le bénéfice et le capital des personnes morales, y compris les centimes additionnels, et l’impôt immobilier complémentaire (ci-après : les impôts périodiques des personnes morales), sont perçus à titre provisoire, sous forme d'acomptes. 2 Les acomptes sont perçus sur la base d'un calcul provisoire de l'impôt communiqué au contribuable sous la forme d'une facture d'acomptes. Les procédures de réclamation et de recours ne sont pas ouvertes contre la facture d'acomptes.
 
 ## Section 2 Perception par acomptes
 
@@ -290,4 +286,9 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 ## L relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 1/b; | 27.09.2009 | 01.01.2010 |
+|---|---|---|
+
+a. : 1/c-e, 1/g (d. : 1/f-h >> 1/c-d)

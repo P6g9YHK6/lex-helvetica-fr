@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2009-07-14"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -33,6 +33,10 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 54, 56,
 ### Art. 2 Principes de la gestion administrative <a id="art-2"></a>
 
 1 L’administration doit agir conformément aux exigences du droit, de la proportionnalité, de l’efficacité et de la rationalité. 2 Le principe de la proportionnalité veut que tout acte administratif soit nécessaire et approprié à la réalisation du but fixé. 3 Le principe de l’efficacité et de la rationalité exige un choix et une organisation des moyens administratifs garantissant la meilleure gestion administrative possible.
+
+### Art. 2A(19) Communication interne des documents <a id="art-2a"></a>
+
+1 Pour l’examen des requêtes dont ils sont saisis, les départements, offices et services se procurent eux-mêmes les documents nécessaires à cette fin directement auprès des départements, offices ou services de l’Etat qui ont la responsabilité de leur établissement, dans la mesure où lesdits documents ne contiennent pas de données personnelles. 2 La communication de données personnelles est régie par l’article 39 de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. 3 La fourniture de ces documents ou données intervient sans frais pour l’administration. Elle peut avoir lieu par l’octroi d’un accès à un système d’information.
 
 ### Art. 3 Principes de la gestion financière <a id="art-3"></a>
 
@@ -182,7 +186,7 @@ Des modifications importantes ou génératrices de frais supplémentaires ne peu
 
 ### Art. 40(15) Prescription <a id="art-40"></a>
 
-1 Les créances afférentes à des allocations à des tiers se prescrivent par cinq ans. 2 La prescription est interrompue par toute sommation de paiement formulée par écrit.
+1 Les créances afférentes à des allocations à des tiers se prescrivent par 5 ans. 2 La prescription est interrompue par toute sommation de paiement formulée par écrit.
 
 ### Art. 41(15) Intérêts <a id="art-41"></a>
 
@@ -192,9 +196,9 @@ Les allocations à des tiers décalées dans le temps ne bénéficient pas d’i
 
 Lorsque l’objectif visé par l’octroi d’une allocation à des tiers est modifié, l’Etat peut demander la rétrocession de tout ou partie de l'allocation versée.
 
-## Section 4 L’établissement et la présentation du budget (19)
+## Section 4 L’établissement et la présentation du budget (20)
 
-### Art. 42A(19) Forme du budget <a id="art-42a"></a>
+### Art. 42A(20) Forme du budget <a id="art-42a"></a>
 
 1 Le budget est établi par prestation et par programme. 2 Il est présenté et voté au Grand Conseil par programme. Un programme contient au minimum la liste des prestations et des indicateurs de performance permettant de mesurer l’efficacité et l’efficience de l’action publique.
 
@@ -230,10 +234,10 @@ Un crédit extraordinaire est une autorisation exceptionnelle pour une dépense 
 
 ### Art. 49 Crédit supplémentaire <a id="art-49"></a>
 
-1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget par programme. (19) 2 La commission des finances du Grand Conseil se prononce sur tout dépassement prévu, avant que des dépenses supplémentaires ne puissent être engagées. 3 Ces dépassements font l’objet d’un projet de loi qui est soumis au Grand Conseil en fin d’exercice. 4 Le solde des crédits non dépensés ne peut pas être reporté par le Conseil d’Etat sur d’autres postes du budget. 5 Aucun dépassement de recette n’autorise un dépassement de dépense, sauf dans les cas où les recettes font l’objet d’une affectation légale. 6 Les dispositions des alinéas 1 à 5 ne sont pas applicables :
+1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget par programme. (20) 2 La commission des finances du Grand Conseil se prononce sur tout dépassement prévu, avant que des dépenses supplémentaires ne puissent être engagées. 3 Ces dépassements font l’objet d’un projet de loi qui est soumis au Grand Conseil en fin d’exercice. 4 Le solde des crédits non dépensés ne peut pas être reporté par le Conseil d’Etat sur d’autres postes du budget. 5 Aucun dépassement de recette n’autorise un dépassement de dépense, sauf dans les cas où les recettes font l’objet d’une affectation légale. 6 Les dispositions des alinéas 1 à 5 ne sont pas applicables :
 
 - a) aux lois votées pour les investissements;
-- b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d’un programme; (19)
+- b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d’un programme; (20)
 - c) aux amortissements;
 - d) aux dépréciations d'actifs;
 - e) aux dotations à provisions;
@@ -399,14 +403,14 @@ Le département des finances(1) est compétent pour :
 - a) la préparation des directives relatives à la gestion économique financière comptable, ainsi qu’à l’utilisation des crédits;
 - b) la réunion des informations relatives à l’élaboration du plan financier global et pluriannuel, du budget, des crédits supplémentaires, complémentaires et extraordinaires ainsi que des comptes;
 - c) la rédaction d’avis au Conseil d’Etat sur les affaires ayant une incidence financière;
-- d) l’organisation de la comptabilité de l’Etat, les opérations de comptabilité et de trésorerie générale.
+- d) l’organisation de la comptabilité de l’Etat, les opérations de comptabilité et de trésorerie générale;
 - e) l’instauration d’un contrôle interne transversal des flux financiers et de la gestion des ressources humaines. Il lui incombe d’édicter des normes et des procédures de contrôle interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l’Etat, conformément à l’article 2, alinéa 2, de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995.(12)
 
 ## Titre VI(4) Dispositions finales et transitoires
 
 ### Art. 72(13) Dispositions transitoires <a id="art-72"></a>
 
-1 L’Etat de Genève et les entités mentionnées à l’article 1, alinéa 2, doivent respecter, au plus tard pour l’exercice comptable 2008, les normes IPSAS ou IFRS. 2 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, appliquent les normes IAS/IFRS ou d’autres normes, restent soumises aux dites normes, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 3 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, n’appliquent pas encore les normes IAS/IFRS, sont soumises aux dispositions constitutionnelles légales et réglementaires en vigueur, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 4 A des fins de comparaison, le budget ainsi que les comptes de l'année précédente doivent également être établis selon les normes IPSAS ou IFRS. 5 Le budget est présenté et voté au Grand Conseil par programme au plus tard pour l’exercice comptable 2011. (19)
+Loi n° 8932 du 20 mai 2005 (19) 1 L’Etat de Genève et les entités mentionnées à l’article 1, alinéa 2, doivent respecter, au plus tard pour l’exercice comptable 2008, les normes IPSAS ou IFRS. 2 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, appliquent les normes IAS/IFRS ou d’autres normes, restent soumises aux dites normes, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 3 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, n’appliquent pas encore les normes IAS/IFRS, sont soumises aux dispositions constitutionnelles légales et réglementaires en vigueur, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS. 4 A des fins de comparaison, le budget ainsi que les comptes de l'année précédente doivent également être établis selon les normes IPSAS ou IFRS. 5 Le budget est présenté et voté au Grand Conseil par programme au plus tard pour l’exercice comptable 2011. (20) Loi n° 9870 du 9 octobre 2008 6 L’Etat de Genève dispose d’un délai de 2 ans à dater de l’entrée en vigueur de l’article 2A de la présente loi pour sa mise en œuvre. (19)
 
 ### Art. 73 Abrogation <a id="art-73"></a>
 
@@ -460,6 +464,7 @@ n.t. : 27/1, 49/6, 51, 60, 62/1, 63/1, 67A (note); a. : 25/3, 57, 62/4, 64/2, 64
 | 17. n.t. : 7 | 29.04.2008 | 01.07.2008 |
 |---|---|---|
 | 18. n.t. : titre III, chap. I du titre III, 24/1, 24/2, 60 | 23.05.2008 | 29.07.2008 |
-| 19. n. : 42A, 72/5; | 15.05.2009 | 14.07.2009 |
+| 19. n. : 2A; 72/1 (sous-note), 72/6 | 09.10.2008 | 01.01.2010 |
+| 20. n. : 42A, 72/5; | 15.05.2009 | 14.07.2009 |
 
 n.t. : section 4 du chap. II du titre III, 49/1, 49/6b

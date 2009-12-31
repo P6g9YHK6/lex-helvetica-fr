@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2009-03-17"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Département compétent(59) <a id="art-1"></a>
 
-La direction et l’administration de l’instruction publique appartiennent au Conseil d’Etat et, sous la surveillance de ce corps, au département chargé de l’instruction publique (ci-après : le département).(21)
+La direction et l’administration de l’instruction publique appartiennent au Conseil d’Etat et, sous la surveillance de ce corps, au département chargé de l’instruction publique (ci-après : département).(21)
 
 ### Art. 2 Dispositions d’exécution(59) <a id="art-2"></a>
 
@@ -78,31 +78,11 @@ L’enseignement public a pour but, dans le respect de la personnalité de chacu
 - e) de rendre chaque élève progressivement conscient de son appartenance au monde qui l’entoure, en éveillant en lui le respect d’autrui, l’esprit de solidarité et de coopération et l’attachement aux objectifs du développement durable;(93)
 - f) de tendre à corriger les inégalités de chance de réussite scolaire des élèves dès les premiers degrés de l’école. (93)
 
-### Art. 4A(70) Intégration scolaire des handicapés <a id="art-4a"></a>
+### Art. 4A(70) Intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés (116) <a id="art-4a"></a>
 
-1 Au sens des dispositions de l’article 4, l’enseignement public pourvoit à l’intégration totale ou partielle des enfants ou adolescents handicapés dans une classe ordinaire, spécialisée ou dans une autre structure. 2 L’intégration doit être faite en fonction de la nature du handicap et dans tous les cas où elle est bénéfique pour l’enfant. Elle doit répondre à ses besoins par des mesures diversifiées et graduées, les moins restrictives pour lui, et sans porter préjudice à la qualité de l’enseignement en général. 3 Le département peut solliciter à cet effet toute collaboration utile, au sens de l’article 5.
+1 Au sens des dispositions de l’article 4 et de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008, l’enseignement public pourvoit à leur intégration totale ou partielle.(116) 2 Chaque enfant et jeune à besoins éducatifs particuliers ou handicapé sera intégré dans la structure d’enseignement ou de formation la plus adaptée à ses besoins et visant à la plus grande autonomie à sa majorité, tout en répondant aux besoins de tous les élèves ou apprentis de la classe.(116) 3 Le département peut solliciter à cet effet toute collaboration utile, au sens de l’article 5.
 
-### Art. 4B(70) Commission consultative de l’intégration <a id="art-4b"></a>
-
-1 Le Conseil d’Etat nomme une commission consultative de l’intégration scolaire des handicapés. 2 En font partie :
-
-- a) le chef du département ou son représentant;
-- b) le directeur de l’enseignement primaire ou son représentant;
-- c) le directeur général du cycle d’orientation ou son représentant;
-- d) le directeur général de l’enseignement secondaire ou son représentant;
-- e) 1 représentant des inspecteurs de l’enseignement primaire;
-- f) 1 représentant des directeurs d’école de l’enseignement secondaire;
-- g) 4 membres du corps enseignant;
-- h) 1 représentant de l’assurance-invalidité fédérale;
-- i) 5 représentants des services de l’Etat concernés par l’intégration scolaire et la santé des enfants handicapés;
-- j) 4 représentants d’associations de parents d’enfants handicapés;
-- k) 3 représentants d’associations de parents d’élèves;
-- l) 1 représentant de l’Association genevoise des organisations d’éducation et de rééducation;
-- m) 1 représentant de la Société genevoise pour l’intégration professionnelle des adolescents.
-
-### Art. 4C(70) Compétences <a id="art-4c"></a>
-
-1 La commission est compétente pour fournir des préavis au département en matière de politique générale d’intégration scolaire des handicapés. 2 Elle étudie et propose au département toute mesure générale qui favorise l’intégration. 3 Elle coordonne les efforts de tous ceux qui travaillent dans ce sens.
+## [Art. 4B, 4C](116)
 
 ### Art. 5(59) Relations avec la famille <a id="art-5"></a>
 
@@ -1047,3 +1027,5 @@ Modifications :
 114\. n.t. : 7/c 13.06.2008 17.03.2009
 
 115\. n.t. : 20B/1, 131, 131A; a. : 20C, 20D 18.09.2008 01.01.2009
+
+116\. n.t. : 4A (note), 4A/1, 4A/2; 14.11.2008 01.01.2010 a. : rectification selon 216A/3a, B 1 01 (4B, 4C) 04.12.2009 01.01.2010

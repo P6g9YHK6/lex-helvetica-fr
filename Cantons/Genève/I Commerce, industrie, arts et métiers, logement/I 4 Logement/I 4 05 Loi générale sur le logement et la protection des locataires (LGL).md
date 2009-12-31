@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2009-10-31"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -42,7 +42,7 @@ L'Etat et les communes, dans le cadre de leur politique générale d'acquisition
 
 ### Art. 2A(37) Fonds propre affecté pour la construction de logements d'utilité publique <a id="art-2a"></a>
 
-1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. Le droit de préemption ne peut s’exercer qu’aux fins de construction de logements au sens de la présente loi. 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement. 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton. 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains, construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique. 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office du logement, qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département. 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs. 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants. 8 En cas de situation particulière : –    le Conseil d'Etat peut temporairement s'écarter de cette proportion; –    le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
+1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement. 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton. 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains, construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique. 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office du logement, qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département. 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs. 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants. 8 En cas de situation particulière : – le Conseil d'Etat peut temporairement s'écarter de cette proportion; – le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
 
 ## Section 2 Droit de préemption
 
@@ -376,7 +376,7 @@ Congé 1 Le propriétaire de l’immeuble peut être requis par le service comp�
 
 1 Au sens de la présente loi, les termes ci-après ont la signification suivante :
 
-- a) revenu : par revenu, il faut entendre le revenu déterminant, c’est-à-dire l’ensemble des ressources au sens des articles 1 et suivants de la loi sur l’imposition des personnes physiques (Impôt sur le revenu), du titulaire du bail, additionnées à celles des autres personnes occupant le logement, dont à déduire une somme de 10 000 F pour la 1ère personne, de 7 500 F pour la deuxième personne et de 5 000 F par personne dès la troisième personne occupant le logement;(25)
+- a) revenu : par revenu, il faut entendre le revenu déterminant, c'est-à-dire l'ensemble des ressources au sens des articles 17 et suivants de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, du titulaire du bail, additionnées à celles des autres personnes occupant le logement, dont à déduire une somme de 10 000 F pour la première personne, de 7 500 F pour la deuxième personne et de 5 000 F par personne dès la troisième personne occupant le logement;(38)
 - b) loyer effectif : le loyer effectif du logement équivaut au loyer autorisé, au sens des articles 27 et 42, à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage. Lorsque le loyer perçu est inférieur au loyer autorisé, il est tenu compte de celui-là;
 - c) loyer théorique : le loyer théorique du logement s’obtient en multipliant le revenu par le taux d’effort visé à l’article 30;
 - d) taux d’effort : le taux d’effort est le pourcentage minimum du revenu déterminant à consacrer au loyer; (18)
@@ -580,7 +580,7 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 
 20\. n.t. : 3/1-2, 4/1-2, 5 11.02.1993 17.04.1993
 
-21\. n. : 23B, 24/1d, 30A; 13.10.1995 09.12.1995 n.t. : 16, 25/a, 26/d, 30/1, 31A
+21\. n. : 23B, 24/1d, 30A; 13.10.19956 09.12.1995 n.t. : 16, 25/a, 26/d, 30/1, 31A
 
 22\. n.t. : 13 20.02.1998 25.04.1998
 
@@ -613,3 +613,5 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 36\. a. : 51/2h, 51/3 10.10.2008 13.12.2008
 
 37\. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009
+
+38\. n.t. : 31C/1a 27.09.2009 01.01.2010

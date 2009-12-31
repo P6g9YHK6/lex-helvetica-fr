@@ -4,7 +4,7 @@ nr: "J 2 25"
 title: "Loi sur les prestations cantonales accordées aux chômeurs en fin de droit"
 short: "LRMCAS"
 link: "https://www.lexfind.ch/fe/de/tol/31388"
-version_date: "2008-07-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -84,14 +84,14 @@ Ont droit aux prestations d’aide sociale versées par l’Hospice général le
 
 ### Art. 7 Fortune <a id="art-7"></a>
 
-1 Sous déduction des dettes dûment justifiées, sont notamment considérés comme fortune de l’intéressé les éléments suivants, évalués conformément à la loi sur l’imposition des personnes physiques (Impôt sur la fortune) :(3) a) les immeubles, quel que soit le lieu de leur situation;
+1 Sous déduction des dettes dûment justifiées, sont notamment considérés comme fortune de l'intéressé les éléments suivants, évalués conformément à la loi surl'imposition des personnes physiques, du 27 septembre 2009 :(9) a) les immeubles, quel que soit le lieu de leur situation;
 
 - b) les valeurs mobilières de toute nature, les mises de fonds, apports et commandites, représentant une part d’intérêt dans une entreprise, une société ou une association;
 - c) les créances hypothécaires et chirographaires;
 - d) le capital engagé dans une entreprise y compris les marchandises, les approvisionnements et les créances, mais à l’exception du matériel et de l’outillage;
 - e) les assurances-vie et vieillesse pour leur valeur de rachat;
 - f) l’argent comptant, les dépôts dans les banques et caisses d’épargne, les soldes de comptes courants et tous titres représentant la possession d’une somme d’argent;
-- g) le cheptel, tant mort que vif. 2 Les diminutions et les déductions prévues aux articles 7, lettre e, et 15 de la loi sur l’imposition des personnes physiques (Impôt sur la fortune) ne sont pas applicables. (3) 3 Les biens dont l’intéressé s’est dessaisi comptent comme s’ils lui appartenaient. 4 Est assimilée à la fortune de l’intéressé celle de son conjoint non séparé de corps ni de fait ou de son partenaire enregistré non séparé de fait et celle des enfants à charge. (8) 5 (8) 6 Les biens grevés d’un usufruit ne sont pas considérés comme fortune ni pour le nu-propriétaire ni pour l’usufruitier. 7 Pour les immeubles ne servant pas d’habitation principale aux intéressés ou les immeubles situés hors du canton ou à l’étranger, la valeur à prendre en compte est la valeur vénale.
+- g) le cheptel, tant mort que vif. 2 Les diminutions et les déductions prévues aux articles 50, lettre e, et 58 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ne sont pas applicables. (9) 3 Les biens dont l’intéressé s’est dessaisi comptent comme s’ils lui appartenaient. 4 Est assimilée à la fortune de l’intéressé celle de son conjoint non séparé de corps ni de fait ou de son partenaire enregistré non séparé de fait et celle des enfants à charge. (8) 5 (8) 6 Les biens grevés d’un usufruit ne sont pas considérés comme fortune ni pour le nu-propriétaire ni pour l’usufruitier. 7 Pour les immeubles ne servant pas d’habitation principale aux intéressés ou les immeubles situés hors du canton ou à l’étranger, la valeur à prendre en compte est la valeur vénale.
 
 ### Art. 8 Demeure personnelle <a id="art-8"></a>
 
@@ -290,3 +290,6 @@ Modifications :
 | 8. n.t. : 3/1, 5/2a, 7/4, 8/1, 18/4, 22/3, 25/3; | 24.01.2008 | 01.07.2008 |
 
 a. : 7/5
+
+| 9. n.t. : 7/1 phr. 1, 7/2 | 27.09.2009 | 01.01.2010 |
+|---|---|---|

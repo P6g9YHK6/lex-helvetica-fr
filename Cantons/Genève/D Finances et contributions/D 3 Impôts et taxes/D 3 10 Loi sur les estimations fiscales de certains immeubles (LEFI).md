@@ -4,7 +4,7 @@ nr: "D 3 10"
 title: "Loi sur les estimations fiscales de certains immeubles"
 short: "LEFI"
 link: "https://www.lexfind.ch/fe/de/tol/31678"
-version_date: "2008-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -22,9 +22,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Chapitre I Prorogation des estimations
 
-### Art. 1 Principe <a id="art-1"></a>
+### Art. 1(1) Principe <a id="art-1"></a>
 
-La durée de validité des estimations de la valeur fiscale des immeubles visés aux articles 7 et suivants de la loi sur l'imposition des personnes physiques - Impôt sur la fortune (LIPP-III), du 22 septembre 2000, est prorogée jusqu'au 31 décembre 2012; est reconduite jusqu'à cette date la valeur fiscale de ces immeubles au 31 décembre 2007, sans nouvelle estimation de la commission d'experts.
+La durée de validité des estimations de la valeur fiscale des immeubles visés aux articles 50et suivants de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, est prorogée jusqu'au 31 décembre 2012; la valeur fiscale actuelle de ces immeubles est reconduite jusqu'à cette date, sans nouvelle estimation de la commission d'experts.
 
 ### Art. 2 Valeur fiscale reconduite <a id="art-2"></a>
 
@@ -46,4 +46,7 @@ La présente loi entre en vigueur le 1 er janvier 2008.
 
 ## L sur les estimations fiscales de certains immeubles
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 1 | 27.09.2009 | 01.01.2010 |
+|---|---|---|

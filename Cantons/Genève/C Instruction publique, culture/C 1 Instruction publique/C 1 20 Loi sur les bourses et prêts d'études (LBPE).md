@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2009-03-17"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -213,7 +213,7 @@ Etudiant de moins de 20 ans suivant un 1er cycle de formation(7) 1 Lors de la d�
 - a) à 14 910 F(3) pour l’étudiant célibataire visé à l’article 19, alinéa 3, lettres a, b et c;
 - b) à 14 910 F(3) pour l’étudiant célibataire qui entreprend une formation de base, supérieure ou approfondie, une deuxième formation de base ou un perfectionnement linguistique, avant l’âge de 25 ans révolus, pour autant qu’il apporte la preuve de son indépendance économique au sens de l’article 19, alinéas 1 et 2;
 - c) à 20 760 F(3) pour l’étudiant célibataire qui entreprend une formation ou un perfectionnement après l’âge de 25 ans révolus, pour autant qu’il apporte la preuve de son indépendance économique au sens de l’article 19, alinéas 1 et 2;
-- d) à 20 760 F(3) pour l’étudiant célibataire qui détient l’autorité parentale sur un ou plusieurs enfants, pour l’étudiant veuf, divorcé ou séparé de corps, ou pour l’étudiant qui peut faire état d’une décision judiciaire exécutoire au sens de l’article 26. Charge d’enfant 2 Lorsque l’étudiant a un ou plusieurs enfants à charge, au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), la limite du revenu propre déterminant est augmentée de 7 460 F par enfant. Cette somme est répartie entre les deux parents lorsque la situation de l’un et de l’autre est régie par le présent article.(11)
+- d) à 20 760 F(3) pour l’étudiant célibataire qui détient l’autorité parentale sur un ou plusieurs enfants, pour l’étudiant veuf, divorcé ou séparé de corps, ou pour l’étudiant qui peut faire état d’une décision judiciaire exécutoire au sens de l’article 26. Charge d’enfant 2 Lorsque l’étudiant a un ou plusieurs enfants à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (22), la limite du revenu propre déterminant est augmentée de 7 460 F par enfant. Cette somme est répartie entre les deux parents lorsque la situation de l’un et de l’autre est régie par le présent article.(11)
 
 #### Art. 22 Référence au revenu déterminant du groupe familial <a id="art-22"></a>
 
@@ -223,11 +223,11 @@ Etudiant de moins de 20 ans suivant un 1er cycle de formation(7) 1 Lors de la d�
 
 #### Art. 23(17) Revenu déterminant du couple <a id="art-23"></a>
 
-1 Le calcul de l’allocation de l’étudiant est fondé sur le revenu déterminant du couple marié ou lié par un partenariat enregistré. 2 Par revenu déterminant du couple marié ou lié par un partenariat enregistré, il faut entendre le revenu annuel brut, auquel s’ajoute la fortune nette après déduction d’une franchise de 30 000 F par année prévisible de formation. Le nombre des années prises en compte correspond au temps minimal requis pour l’accomplissement du programme de la formation considérée. Chaque enfant à charge, au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), du 22 septembre 2000, donne droit à une franchise supplémentaire de 30 000 F à déduire de la fortune.
+1 Le calcul de l’allocation de l’étudiant est fondé sur le revenu déterminant du couple marié ou lié par un partenariat enregistré. 2 Par revenu déterminant du couple marié ou lié par un partenariat enregistré, il faut entendre le revenu annuel brut, auquel s’ajoute la fortune nette après déduction d’une franchise de 30 000 F par année prévisible de formation. Le nombre des années prises en compte correspond au temps minimal requis pour l’accomplissement du programme de la formation considérée. Chaque enfant à charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22), donne droit à une franchise supplémentaire de 30 000 F à déduire de la fortune.
 
 #### Art. 24(17) Limite du revenu déterminant <a id="art-24"></a>
 
-1 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple d’étudiants mariés ou liés par un partenariat enregistré est fixée à 20 760 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), du 22 septembre 2000. 2 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple marié ou lié par un partenariat enregistré, dont un seul conjoint ou partenaire enregistré est étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), du 22 septembre 2000.
+1 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple d’étudiants mariés ou liés par un partenariat enregistré est fixée à 20 760 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22). 2 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple marié ou lié par un partenariat enregistré, dont un seul conjoint ou partenaire enregistré est étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22).
 
 #### Art. 25 Référence au revenu déterminant du groupe familial <a id="art-25"></a>
 
@@ -262,7 +262,7 @@ L’octroi d’une allocation spéciale ou d’un prêt peut être subordonné �
 
 #### Art. 29 Allocation majorée ou prêt complémentaire pour charges de famille <a id="art-29"></a>
 
-1 Lorsqu’ils ont une ou plusieurs charges de famille, l’allocataire marié ou lié par un partenariat enregistré et l’allocataire indépendant qui remplit les conditions posées à l’article 21, alinéa 1, lettre d, peuvent présenter une demande motivée en vue d’une majoration ou en vue d’un prêt complémentaire à leur allocation. Ces prestations supplémentaires peuvent être accordées si les ressources indispensables à l’entretien de leurs enfants ou de tierces personnes à leur charge, au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à froid), du 22 septembre 2000, sont insuffisantes en raison de circonstances indépendantes de leur volonté.(17) 2 La majoration de l’allocation et le prêt complémentaire s’élèvent chacun à 50% du montant de l’allocation entière. Ces deux prestations peuvent être cumulées.
+1 Lorsqu’ils ont une ou plusieurs charges de famille, l’allocataire marié ou lié par un partenariat enregistré et l’allocataire indépendant qui remplit les conditions posées à l’article 21, alinéa 1, lettre d, peuvent présenter une demande motivée en vue d’une majoration ou en vue d’un prêt complémentaire à leur allocation. Ces prestations supplémentaires peuvent être accordées si les ressources indispensables à l’entretien de leurs enfants ou de tierces personnes à leur charge, au sens de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(22), sont insuffisantes en raison de circonstances indépendantes de leur volonté. (17) 2 La majoration de l’allocation et le prêt complémentaire s’élèvent chacun à 50% du montant de l’allocation entière. Ces deux prestations peuvent être cumulées.
 
 #### Art. 30 Prêt convertible en allocation <a id="art-30"></a>
 
@@ -427,7 +427,7 @@ La présente loi entre en vigueur le 1 er septembre 1991.
 
 Les montants en francs énoncés dans la présente loi sont indexés au 1 er mai 1990, selon les conditions et modalités prévues à l’article 46 de la présente loi. Les montants ainsi indexés le seront une nouvelle fois au 1er mai 1991 pour prendre effet au 1er septembre 1991.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
 04.10.1989 01.09.1991
 
@@ -435,37 +435,40 @@ Les montants en francs énoncés dans la présente loi sont indexés au 1 er mai
 
 Modifications :
 
-| 1. n.t. : 54-55 | 07.06.1990 | 11.08.1990 |
-|---|---|---|
-| 2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE) | 10.06.1991 | 01.09.1991 |
-| 3. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE) | 02.09.1992 | 01.09.1992 |
-| 4. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997 | 17.12.1993 | 01.09.1993 |
-| 5. n.t. : 11 | 15.12.1994 | 01.09.1995 |
-| 6. n. : 36A; | 01.03.1996 | 01.01.1997 |
+1\. n.t. : 54-55 07.06.1990 11.08.1990
 
-n.t. : chap. IV du titre II de la troisième partie, 36
+2\. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE) 10.06.1991 01.09.1991
 
-| 7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note) | 26.04.1996 | 01.01.1996 |
-|---|---|---|
+3\. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE) 02.09.1992 01.09.1992
+
+4\. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997 17.12.1993 01.09.1993
+
+5\. n.t. : 11 15.12.1994 01.09.1995
+
+6\. n. : 36A; 01.03.1996 01.01.1997 n.t. : chap. IV du titre II de la troisième partie, 36
+
+7\. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note) 26.04.1996 01.01.1996
+
 | 8. a. : 46/2 | — | 31.08.1997 |
-| 9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b | 19.03.1998 | 16.05.1998 |
-| 10. a. : titre III de la 4 e partie, 44 | 11.06.1999 | 01.01.2000 |
-| 11. n.t. : 21/2, 23/2, 24/1-2, 29/1 | 22.09.2000 | 01.01.2001 |
-| 12. n.t. : 36A/3b; a. : 36A/3c | 21.09.2001 | 01.01.2002 |
-| 13. n. : 46/2 | 28.06.2002 | 01.09.2002 |
-| 14. n.t. : 4/1b, 6/1b | 11.06.2004 | 24.08.2004 |
-| 15. n.: 50/3; n.t. : 50/1-2 | 17.11.2006 | 27.01.2007 |
-| 16. n.t. : rectification selon 7C/1, B 2 05 (19/3b) | 20.02.2007 | 20.02.2007 |
-| 17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b; | 24.01.2008 | 01.07.2008 |
+|---|---|---|
+| 9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b | 19.03.1998 16.05.1998 |
+| 10. a. : titre III de la 4 e partie, 44 | 11.06.1999 01.01.2000 |
+| 11. n.t. : 21/2, 23/2, 24/1-2, 29/1 | 22.09.2000 01.01.2001 |
+| 12. n.t. : 36A/3b; a. : 36A/3c | 21.09.2001 01.01.2002 |
+| 13. n. : 46/2 | 28.06.2002 01.09.2002 |
+| 14. n.t. : 4/1b, 6/1b | 11.06.2004 24.08.2004 |
+| 15. n.: 50/3; n.t. : 50/1-2 | 17.11.2006 27.01.2007 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (19/3b) | 20.02.2007 20.02.2007 |
+| 17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b; | 24.01.2008 01.07.2008 |
 
 n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d; a. : 24 (sous-note)
 
-| 18. n.t. : 6/1b | 22.05.2008 | 01.01.2009 |
-|---|---|---|
-| 19. n.t. : 12/1 | 13.06.2008 | 17.03.2009 |
-| 20. n.t. : chap. IV du titre II de la 3 e partie; | 19.09.2008 | 01.01.2009 |
+18\. n.t. : 6/1b 22.05.2008 01.01.2009
 
-a. : 36A
+19\. n.t. : 12/1 13.06.2008 17.03.2009
 
-| 21. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51) | 11.11.2008 | 11.11.2008 |
-|---|---|---|
+20\. n.t. : chap. IV du titre II de la 3 e partie; 19.09.2008 01.01.2009 a. : 36A
+
+21\. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51) 11.11.2008 11.11.2008
+
+22\. n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à 27.09.2009 01.01.2010 froid), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 21/2, 23/2, 24, 29/1

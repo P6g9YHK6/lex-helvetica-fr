@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -266,12 +266,11 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 1 Sont exemptes de tous droits les donations ultérieures à l'entrée en vigueur de la présente disposition faites par le donateur :
 
 - a) à son conjoint;
-- b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant. 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt – LIPP-I), du 22 septembre
-- 2000.
+- b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant. 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(53)
 
 ### Art. 28(50) Exemptions <a id="art-28"></a>
 
-1 Sont exemptes de tous droits, les donations à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements. 2 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.
+1 Sont exemptes de tous droits, les donations à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements. 2 Le Conseil d'Etat peut exempter partiellement ou totalement des droits les donations faites à des personnes morales qui ont leur siège à l'étranger, lorsqu'elles poursuivent un but de service public ou d'utilité publique. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions du Conseil d'Etat ne sont pas sujettes à recours cantonal. Le Conseil d’Etat présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur les réductions des droits d’enregistrement octroyées à des institutions à l’étranger.(53) 3 Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.(53)
 
 ### Art. 29 Capital de dotation d’une fondation <a id="art-29"></a>
 
@@ -416,6 +415,10 @@ La dation en paiement est soumise aux droits d’enregistrement applicables au t
 ### Art. 61 Cession à la masse <a id="art-61"></a>
 
 Il n’est dû qu’un droit fixe de 5 F sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse de ses créanciers, en cas de faillite ou de concordat.
+
+### Art. 61A(53) Restructurations <a id="art-61a"></a>
+
+1 Il n'est perçu aucun droit prévu au présent titre en cas de restructuration en franchise d’impôts au sens des articles 20, alinéa 1, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, et 24, alinéas 3 et 3quater de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990. 2 En cas de non-respect du délai de blocage prévu par les lois mentionnées à l'alinéa précédent, les droits d’enregistrement sont perçus après coup. Le droit de procéder à la reprise des droits se prescrit par 5 ans à compter de la date du non-respect du délai de blocage.
 
 ## Titre VI Partages
 
@@ -1177,7 +1180,7 @@ La présente loi entre en vigueur le 1 er janvier 1970.
 
 1 En cas de liquidation d’une société immobilière fondée avant le 1 er janvier 1995 et de transfert de la propriété de l’immeuble à son actionnaire, le droit de vente prévu à l’article 33 est réduit de moitié. 2 La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard le 31 décembre 2003. (37) 3 Le droit de vente prévu à l’article 33 est également réduit de moitié dans les cas prévus à l’article 42, alinéa 5, de la loi sur l’imposition des personnes morales, du 23 septembre 1994, si le transfert de l’immeuble à l’actionnaire est inscrit au Registre foncier au plus tard le 31 décembre 2003.(37)
 
-## RSG Intitulé Date d'adoption Entrée en vigueur
+## Date Entrée en RSG Intitulé d'adoption vigueur
 
 09.10.1969 01.01.1970
 
@@ -1185,95 +1188,112 @@ La présente loi entre en vigueur le 1 er janvier 1970.
 
 Modifications et commentaires :
 
-| 1. n.t. : 180/1; a. : 179/6-7 | 29.05.1970 | 21.06.1971 |
-|---|---|---|
-| 2. n.t. : 28/1d selon statuts approuvés par le Conseil d’Etat | 20.11.1970 | — |
-| 3. n.t. : 28/1o | 19.02.1971 | 03.04.1971 |
-| 4. a. : 28/1n | 01.12.1972 | 01.01.1973 |
-| 5. n. : (d. : 3/k-l >> 3/l-m) 3/k; | 21.09.1973 | 03.11.1973 |
+1\. n.t. : 180/1; a. : 179/6-7 29.05.1970 21.06.1971
 
-n.t. : 4/2, titre IX, 83
+2\. n.t. : 28/1d selon statuts approuvés par le Conseil d’Etat 20.11.1970 —
 
-| 6. n.t. : 17/1 | 01.10.1975 | 15.11.1975 |
-|---|---|---|
-| 7. n.t. : 48 dérogation temporaire (du 01.07.1978 au 31.12.1981) au taux applicable | 10.11.1978 | 01.07.1978 |
-| 8. a. : 19/2 (d. : 19/3-6 >> 19/2-5); | 17.05.1979 | 01.07.1979 |
+3\. n.t. : 28/1o 19.02.1971 03.04.1971
 
-n. : 19/6; n.t. : 19/7
+4\. a. : 28/1n 01.12.1972 01.01.1973
 
-| 9. n.t. : 125/d, 173 | 07.05.1981 | 01.01.1982 |
-|---|---|---|
-| 10. n.t. : 125/c | 25.06.1981 | 01.01.1982 |
-| 11. n.t. : 48 dérogation temporaire (du 01.01.1982 au 31.12.1985) au taux applicable | 18.03.1982 | 01.01.1982 |
-| 12. n.t. : 155/b | 24.06.1983 | 01.01.1984 |
-| 13. n. : 17A, 185/1a 3°; n.t. : 17 | 15.09.1983 | 12.11.1983 |
-| 14. n.t. : 8/7, 59/3, 84, titre XI, 91, 102/1, | 01.12.1983 | 01.01.1984 |
+5\. n. : (d. : 3/k-l >> 3/l-m) 3/k; 21.09.1973 03.11.1973 n.t. : 4/2, titre IX, 83
 
-104-105; a. : 94
+6\. n.t. : 17/1 01.10.1975 15.11.1975
 
-| 15. n. : 48/2 dérogation temporaire (du 01.01.1986 au 31.12.1989) au taux de 48/1 | 12.03.1987 | 01.01.1986 |
-|---|---|---|
-| 16. n.t. : 125/h, 128/c | 10.04.1987 | 13.06.1987 |
-| 17. n.t. : 6/h, 163/6, 180/4 | 10.04.1987 | 01.08.1987 |
-| 18. n.t. : 6/l | 05.06.1987 | 01.08.1987 |
-| 19. n.t. : 62/2-3, 90/a, 113/b; a. : 116/a, 121/j | 04.11.1988 | 01.01.1989 |
-| 20. n.t. : 48/2 dérogation temporaire (du 01.01.1990 au 31.12.1991) au taux de 48/1 | 02.03.1990 | 01.01.1990 |
-| 21. n.t. : 28/1e-h | 09.11.1990 | 12.01.1991 |
-| 22. n.t. : 48/2 dérogation temporaire (du 01.01.1992 au 31.12.1992) au taux de 48/1 | 19.09.1991 | 01.01.1992 |
+7\. n.t. : 48 dérogation temporaire (du 01.07.1978 au 31.12.1981) au taux applicable 10.11.1978 01.07.1978
+
+8\. a. : 19/2 (d. : 19/3-6 >> 19/2-5); 17.05.1979 01.07.1979 n. : 19/6; n.t. : 19/7
+
+9\. n.t. : 125/d, 173 07.05.1981 01.01.1982
+
+10\. n.t. : 125/c 25.06.1981 01.01.1982
+
+11\. n.t. : 48 dérogation temporaire (du 01.01.1982 au 31.12.1985) au taux applicable 18.03.1982 01.01.1982
+
+12\. n.t. : 155/b 24.06.1983 01.01.1984
+
+13\. n. : 17A, 185/1a 3°; n.t. : 17 15.09.1983 12.11.1983
+
+14\. n.t. : 8/7, 59/3, 84, titre XI, 91, 102/1, 01.12.1983 01.01.1984 104-105; a. : 94
+
+15\. n. : 48/2 dérogation temporaire (du 01.01.1986 au 31.12.1989) au taux de 48/1 12.03.1987 01.01.1986
+
+16\. n.t. : 125/h, 128/c 10.04.1987 13.06.1987
+
+17\. n.t. : 6/h, 163/6, 180/4 10.04.1987 01.08.1987
+
+18\. n.t. : 6/l 05.06.1987 01.08.1987
+
+19\. n.t. : 62/2-3, 90/a, 113/b; a. : 116/a, 121/j 04.11.1988 01.01.1989
+
+20\. n.t. : 48/2 dérogation temporaire (du 01.01.1990 au 31.12.1991) au taux de 48/1 02.03.1990 01.01.1990
+
+21\. n.t. : 28/1e-h 09.11.1990 12.01.1991
+
+22\. n.t. : 48/2 dérogation temporaire (du 01.01.1992 au 31.12.1992) au taux de 48/1 19.09.1991 01.01.1992
+
 | a. Taux de 48/1 à nouveau applicable du fait de la caducité de 48/2 | — | 01.01.1993 |
-| 23. n. : 167A; | 12.02.1993 | 01.01.1995 |
+|---|---|---|
+| 23. n. : 167A; | 12.02.1993 01.01.1995 |
 
 n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1; a. : 167/2, 174/3-4, 174/6-7, 178/5, 179/4, 180/5
 
-| 24. n. : 35A, 63A, 73A; | 29.04.1993 | 01.01.1994 |
-|---|---|---|
+24\. n. : 35A, 63A, 73A; 29.04.1993 01.01.1994 n.t. : 35/1, 63 (note), 72 (note), 73; a. : 43, 63/2
 
-n.t. : 35/1, 63 (note), 72 (note), 73; a. : 43, 63/2
+25\. n.t. : 28/1i 17.09.1993 13.11.1993
 
-| 25. n.t. : 28/1i | 17.09.1993 | 13.11.1993 |
-|---|---|---|
-| 26. n.t. : 52/3, 57 | 25.03.1994 | 01.07.1994 |
-| 27. n.t. : dénomination du département (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3-4, 182/2-3, 184/3) | 28.04.1994 | 25.06.1994 |
-| 28. n. : 189 | 23.06.1994 | 01.01.1995 |
-| 29. n.t. : 54/5, 48/2 dérogation temporaire (du 01.01.1995 au 31.12.1997) au taux de 48/1 | 16.12.1994 | 01.01.1995 |
-| 30. n.t. : 48/2 dérogation temporaire (du 01.01.1996 au 31.12.1997) au taux de 48/1 | 15.12.1995 | 01.01.1996 |
-| 31. n.t. : chap. II du titre XIX, 118/b, 134/1, 149/5b, 156/2c, 163/5 | 26.01.1996 | 23.03.1996 |
-| 32. n. : 124/2c; n.t. : 124/2b, 124/4b | 08.11.1996 | 11.01.1997 |
-| 33. n.t. : 125/h, 128/c | 29.05.1997 | 01.01.1998 |
-| 34. n.t. : 48/2 dérogation temporaire (du 01.01.1998 au 31.12.1998) au taux de 48/1 | 18.12.1997 | 01.01.1998 |
-| 35. n.t. : 28/1e, 28/3, 180/1; | 11.06.1999 | 01.01.2000 |
+26\. n.t. : 52/3, 57 25.03.1994 01.07.1994
 
-a. : 28/1f-g, 180/2 (d. : 180/3-4 >> 180/2-3)
+27\. n.t. : dénomination du département (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3-4, 182/2-3, 184/3) 28.04.1994 25.06.1994
 
-| 36. n.t. : 48/2 dérogation temporaire (du 01.01.1999 au 31.12.1999) au taux de 48/1 | 25.06.1999 | 21.08.1999 |
-|---|---|---|
-| 37. n. : 189/3; n.t. : 189/2 | 03.12.1999 | 01.01.2000 |
-| 38. n.t. : 48/2 dérogation temporaire (du 01.01.2000 au 31.12.2000) au taux de 48/1 | 17.12.1999 | 01.01.2000 |
-| 39. n.t. : 48/2 dérogation temporaire (du 01.01.2001 au 31.12.2001) au taux de 48/1 | 15.12.2000 | 01.01.2001 |
-| 40. n.t. : 186/1 | 04.10.2001 | 01.01.2002 |
-| 41. n. : 48/3; n.t. : 48/2 | 13.12.2002 | 01.01.2003 |
-| 42. n. : 8A | 08.02.2004 | 04.03.2004 |
-| 43. n. : (d. : 19/1-7 >> 19/2-8) 19/1, 27A; | 08.02.2004 | 01.06.2004 |
+28\. n. : 189 23.06.1994 01.01.1995
 
-n.t. : 6/t, 19/2, 19/4, 19/5, 24-25, 27/1a, 29/3, 30/1, 36, 62/4, 69; a. : 20
+29\. n.t. : 54/5, 48/2 dérogation temporaire (du 01.01.1995 au 31.12.1997) au taux de 48/1 16.12.1994 01.01.1995
 
-| 44. n.t. : 48/2 | 26.06.2004 | 01.01.2004 |
-|---|---|---|
-| 45. n.t. : 48/2 | 17.12.2004 | 01.01.2005 |
-| 46. n.t. : 48/2; a. : 48/3 | 08.06.2006 | 01.01.2006 |
-| 47. n.t. : 177/1, 177/5; | 17.11.2006 | 27.01.2007 |
+30\. n.t. : 48/2 dérogation temporaire (du 01.01.1996 au 31.12.1997) au taux de 48/1 15.12.1995 01.01.1996
 
-a. : 177/2, 177/3, 177/4, 177/7, 185/5
+31\. n.t. : chap. II du titre XIX, 118/b, 134/1, 149/5b, 156/2c, 163/5 26.01.1996 23.03.1996
 
-| 48. n. : 1A | 20.05.2007 | 01.01.2007 |
-|---|---|---|
-| 49. a. : 48, 72/4 | 30.11.2007 | 01.01.2008 |
-| 50. n. : 185/1a 4°; | 01.06.2008 | 01.01.2009 |
+32\. n. : 124/2c; n.t. : 124/2b, 124/4b 08.11.1996 11.01.1997
 
-n.t. : 6/u, 11/1, 28, 42, 51, 74/1, 74/2, 89
+33\. n.t. : 125/h, 128/c 29.05.1997 01.01.1998
 
-| 51. n.t. : 167A/1, 181/1, 181/3, 181/4, 182/1 phr. 1, 186/1 | 26.06.2008 | 01.01.2009 |
-|---|---|---|
-| 52. n.t. : 177/9, 178/7, 179 (note), 179/1, 179/2, 179/3, 179/5, 180/1, 184/4; | 18.09.2008 | 01.01.2009 |
+34\. n.t. : 48/2 dérogation temporaire (du 01.01.1998 au 31.12.1998) au taux de 48/1 18.12.1997 01.01.1998
 
-a. : 170/2, 184/2
+35\. n.t. : 28/1e, 28/3, 180/1; 11.06.1999 01.01.2000 a. : 28/1f-g, 180/2 (d. : 180/3-4 >> 180/2-3)
+
+36\. n.t. : 48/2 dérogation temporaire (du 01.01.1999 au 31.12.1999) au taux de 48/1 25.06.1999 21.08.1999
+
+37\. n. : 189/3; n.t. : 189/2 03.12.1999 01.01.2000
+
+38\. n.t. : 48/2 dérogation temporaire (du 01.01.2000 au 31.12.2000) au taux de 48/1 17.12.1999 01.01.2000
+
+39\. n.t. : 48/2 dérogation temporaire (du 01.01.2001 au 31.12.2001) au taux de 48/1 15.12.2000 01.01.2001
+
+40\. n.t. : 186/1 04.10.2001 01.01.2002
+
+41\. n. : 48/3; n.t. : 48/2 13.12.2002 01.01.2003
+
+42\. n. : 8A 08.02.2004 04.03.2004
+
+43\. n. : (d. : 19/1-7 >> 19/2-8) 19/1, 27A; 08.02.2004 01.06.2004 n.t. : 6/t, 19/2, 19/4, 19/5, 24-25, 27/1a, 29/3, 30/1, 36, 62/4, 69; a. : 20
+
+44\. n.t. : 48/2 26.06.2004 01.01.2004
+
+45\. n.t. : 48/2 17.12.2004 01.01.2005
+
+46\. n.t. : 48/2; a. : 48/3 08.06.2006 01.01.2006
+
+47\. n.t. : 177/1, 177/5; 17.11.2006 27.01.2007 a. : 177/2, 177/3, 177/4, 177/7, 185/5
+
+48\. n. : 1A 20.05.2007 01.01.2007
+
+49\. a. : 48, 72/4 30.11.2007 01.01.2008
+
+50\. n. : 185/1a 4°; 01.06.2008 01.01.2009 n.t. : 6/u, 11/1, 28, 42, 51, 74/1, 74/2, 89
+
+51\. n.t. : 167A/1, 181/1, 181/3, 181/4, 182/1 phr. 1, 186/1 26.06.2008 01.01.2009
+
+52\. n.t. : 177/9, 178/7, 179 (note), 179/1, 179/2, 179/3, 179/5, 180/1, 184/4; 18.09.2008 01.01.2009 a. : 170/2, 184/2
+
+53\. n. : (d. : 28/2 >> 28/3) 28/2, 61A; 27.09.2009 01.01.2010 n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 27A/2

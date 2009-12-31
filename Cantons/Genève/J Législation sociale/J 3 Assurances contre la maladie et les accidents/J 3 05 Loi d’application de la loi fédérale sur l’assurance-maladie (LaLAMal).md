@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2009-01-01"
+version_date: "2010-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -175,7 +175,7 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 N’ont pas droit aux subsides :
 
-- a) les assurés et leur conjoint ou leur partenaire enregistré, ainsi que ceux qui sont à leur charge, lorsqu’ils sont totalement ou partiellement exemptés d’impôt, en vertu des exemptions fiscales en matière internationale visée à l’article 16 de la loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000;(16)
+- a) les assurés et leur conjoint ou leur partenaire enregistré, ainsi que ceux qui sont à leur charge, lorsqu'ils sont totalement ou partiellement exemptés d'impôt, en vertu des exemptions fiscales en matière internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;(20)
 - b) les assurés qui font l'objet d'une taxation d'office;(17)
 - c) les assurés volontaires;(17)
 - d) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la convention instituant l'Association européenne de libre-échange.(17)
@@ -370,3 +370,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 | 18. n. : 21/4; n.t. : 22/4 | 10.10.2008 | 01.01.2009 |
 |---|---|---|
 | 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2) | 11.11.2008 | 11.11.2008 |
+| 20. n.t. : 27/a | 27.09.2009 | 01.01.2010 |
