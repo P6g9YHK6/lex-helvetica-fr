@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.600](814.600%20Ordonnance%20sur%20le%20traitement%20des%20d%C3%A9chets%20%28OTD%29%20%281990%29.md) | Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD) | OTD | 1991-02-01 | 2009-01-01 ([RO 2008 4771](https://fedlex.data.admin.ch/eli/oc/2008/670)) |
-| [814.610](814.610%20Ordonnance%20sur%20les%20mouvements%20de%20d%C3%A9chets%20%28OMoD%29.md) | Ordonnance du 22 juin 2005 sur les mouvements de déchets (OMoD) | OMoD | 2006-01-01 | 2006-01-01 ([RO 2005 4199](https://fedlex.data.admin.ch/eli/oc/2005/551)) |
+| [814.600](814.600%20Ordonnance%20sur%20le%20traitement%20des%20d%C3%A9chets%20%28OTD%29%20%281990%29.md) | Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD) | OTD | 1991-02-01 | 2010-01-01 ([RO 2009 6259](https://fedlex.data.admin.ch/eli/oc/2009/764)) |
+| [814.610](814.610%20Ordonnance%20sur%20les%20mouvements%20de%20d%C3%A9chets%20%28OMoD%29.md) | Ordonnance du 22 juin 2005 sur les mouvements de déchets (OMoD) | OMoD | 2006-01-01 | 2010-01-01 ([RO 2009 6259](https://fedlex.data.admin.ch/eli/oc/2009/764)) |
 | [814.610.1](814.610.1%20Ordonnance%20du%20DETEC%20concernant%20les%20listes%20pour%20les%20mouvements%20de%20d%C3%A9chets.md) | Ordonnance du DETEC du 18 octobre 2005 concernant les listes pour les mouvements de déchets |  | 2006-01-01 | 2006-01-01 ([RO 2005 5149](https://fedlex.data.admin.ch/eli/oc/2005/714)) |
 | [814.620](814.620%20Ordonnance%20sur%20la%20restitution%2C%20la%20reprise%20et%20l%27%C3%A9limination%20des%20appareils%20%C3%A9lectriques%E2%80%A6%20%28OREA%29%20%281998%29.md) | Ordonnance du 14 janvier 1998 sur la restitution, la reprise et l'élimination des appareils électriques et électroniques (OREA) | OREA | 1998-07-01 | 2006-01-01 ([RO 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
 | [814.621](814.621%20Ordonnance%20sur%20les%20emballages%20pour%20boissons%20%28OEB%29.md) | Ordonnance du 5 juillet 2000 sur les emballages pour boissons (OEB) | OEB | 2001-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
