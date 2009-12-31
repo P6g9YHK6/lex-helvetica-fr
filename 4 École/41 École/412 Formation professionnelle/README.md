@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 126](https://img.shields.io/badge/Actes-126-A3261F)
+![Actes: 127](https://img.shields.io/badge/Actes-127-A3261F)
 
 ## Actes
 
@@ -126,6 +126,7 @@
 | [412.101.221.21](412.101.221.21%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20champ%20professionnel%20%C2%ABPlanification%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale champ professionnel «Planification en technique du bâtiment» avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6597](https://fedlex.data.admin.ch/eli/oc/2009/817)) |
 | [412.101.221.22](412.101.221.22%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20champ%20professionnel%20%C2%ABtravail%20de%20la%20pierre%C2%BB%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale champ professionnel «travail de la pierre» avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6599](https://fedlex.data.admin.ch/eli/oc/2009/818)) |
 | [412.101.221.23](412.101.221.23%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20mouleuse-mouleur%20avec%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28CFC%29.md) | Ordonnance sur la formation professionnelle initiale mouleuse/mouleur avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6601](https://fedlex.data.admin.ch/eli/oc/2009/819)) |
+| [412.101.221.24](412.101.221.24%20Ordonnance%20sur%20la%20formation%20professionnelle%20initiale%20aide-mouleuse-aide-mouleur%20avec%20attestation%E2%80%A6%20%28AFP%29.md) | Ordonnance sur la formation professionnelle initiale aide-mouleuse/aide-mouleur avec attestation fédérale de formation professionnelle (AFP) |  | 2010-01-01 | 2010-01-01 ([RO 2009 6603](https://fedlex.data.admin.ch/eli/oc/2009/820)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures |  | 2005-04-01 | 2005-04-01 ([RO 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RO 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
