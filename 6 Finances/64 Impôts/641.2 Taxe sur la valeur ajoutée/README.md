@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.20](641.20%20Loi%20f%C3%A9d%C3%A9rale%20r%C3%A9gissant%20la%20taxe%20sur%20la%20valeur%20ajout%C3%A9e%20%28Loi%20sur%20la%20TVA%2C%20LTVA%29.md) | Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA) | LTVA | 2001-01-01 | 2008-01-01 ([RO 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [641.201](641.201%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20r%C3%A9gissant%20la%20taxe%20sur%20la%20valeur%20ajout%C3%A9e%20%28OLTVA%29.md) | Ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée (OLTVA) | OLTVA | 2001-01-01 | 2008-01-01 ([RO 2007 6657](https://fedlex.data.admin.ch/eli/oc/2007/861)) |
 | [641.201.1](641.201.1%20Ordonnance%20du%20DFF%20concernant%20les%20donn%C3%A9es%20et%20les%20informations%20%C3%A9lectroniques%20%28OelDI%29.md) | Ordonnance du DFF du 30 janvier 2002 concernant les données et les informations électroniques (OelDI) | OelDI | 2002-03-01 | 2007-11-01 ([RO 2007 4689](https://fedlex.data.admin.ch/eli/oc/2007/668)) |
 | [641.201.11](641.201.11%20Ordonnance%20de%20l%27AFC%20sur%20les%20services%20de%20certification%20dans%20le%20cadre%20de%20l%27OelDI.md) | Ordonnance de l'AFC du 12 octobre 2007 sur les services de certification dans le cadre de l'OelDI |  | 2007-11-01 | 2007-11-01 ([RO 2007 4693](https://fedlex.data.admin.ch/eli/oc/2007/669)) |
