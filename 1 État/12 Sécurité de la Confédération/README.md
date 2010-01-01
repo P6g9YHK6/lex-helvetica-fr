@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [120](120%20Loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20visant%20au%20maintien%20de%20la%20s%C3%BBret%C3%A9%20int%C3%A9rieure%20%28LMSI%29.md) | Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI) | LMSI | 1998-07-01 | 2010-01-01 ([RO 2009 5091](https://fedlex.data.admin.ch/eli/oc/2009/592)) |
 | [120.1](120.1%20Ordonnance%20concernant%20l%27extension%20du%20devoir%20de%20renseigner%20et%20du%20droit%20de%20communiquer%20d%27autorit%C3%A9s%E2%80%A6.md) | Ordonnance du 7 novembre 2001 concernant l'extension du devoir de renseigner et du droit de communiquer d'autorités, d'offices et d'organisations visant à garantir la sécurité intérieure et extérieure |  | 2001-11-08 | 2010-01-01 ([RO 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
-| [120.2](120.2%20Ordonnance%20sur%20les%20mesures%20visant%20au%20maintien%20de%20la%20s%C3%BBret%C3%A9%20int%C3%A9rieure%20%28OMSI%29.md) | Ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté intérieure (OMSI) | OMSI | 2001-08-01 | 2010-01-01 ([RO 2009 5093](https://fedlex.data.admin.ch/eli/oc/2009/593)) |
 | [120.253](120.253%20Ordonnance%20du%20DFJP%20sur%20les%20droits%20d%27acc%C3%A8s%20au%20syst%C3%A8me%20d%27information%20HOOGAN.md) | Ordonnance du DFJP du 14 mars 2009 sur les droits d'accès au système d'information HOOGAN |  | 2009-04-01 | 2009-04-01 ([RO 2009 1067](https://fedlex.data.admin.ch/eli/oc/2009/164)) |
 | [120.31](120.31%20Ordonnance%20du%20DFJP%20sur%20les%20champs%20de%20donn%C3%A9es%20et%20les%20droits%20d%27acc%C3%A8s%20au%20syst%C3%A8me%20ISIS.md) | Ordonnance du DFJP du 16 janvier 2007 sur les champs de données et les droits d'accès au système ISIS |  | 2007-02-15 | 2009-06-02 ([RO 2009 2433](https://fedlex.data.admin.ch/eli/oc/2009/298)) |
 | [120.32](120.32%20Ordonnance%20du%20DDPS%20sur%20les%20champs%20de%20donn%C3%A9es%20et%20les%20droits%20d%27acc%C3%A8s%20au%20syst%C3%A8me%20ISIS.md) | Ordonnance du DDPS du 20 mai 2009 sur les champs de données et les droits d'accès au système ISIS |  | 2009-06-02 | 2009-06-02 ([RO 2009 2435](https://fedlex.data.admin.ch/eli/oc/2009/299)) |
