@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2010-01-01"
+version_date: "2010-01-19"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -60,7 +60,7 @@ Toute dépense ou toute contribution publique doit avoir sa justification dans u
 
 ### Art. 7(17) Equilibre budgétaire <a id="art-7"></a>
 
-1 Le budget de fonctionnement de l'Etat de Genève doit être équilibré. 2 Toutefois, le budget de fonctionnement de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine administratif et de la variation nette des provisions. 3 Lorsque le budget de fonctionnement de l'Etat de Genève prévoit un excédent de charges, dans la limite prévue à l'alinéa 2, le Conseil d'Etat doit soumettre au Grand Conseil les mesures assurant le retour à l'équilibre pour l'exercice suivant. 4 Si le compte de fonctionnement de l'Etat de Genève n'est pas équilibré deux années consécutives, des modifications de rang législatif sont soumises au vote du Conseil général. Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée. 5 Le Grand Conseil, sur proposition du Conseil d'Etat, peut, à la majorité absolue des membres le composant, déroger à la mise en œuvre du mécanisme, prévu à l'alinéa 4, s'il apparaît très probable que l'exercice qui suit les deux exercices déficitaires présentera un compte de fonctionnement équilibré.
+1 Le budget de fonctionnement de l'Etat de Genève peut présenter un excédent de charges, à concurrence maximale de la réserve conjoncturelle disponible. Il doit être équilibré à terme.(21) 2 Si le compte de fonctionnement de l'Etat de Genève n'est pas équilibré deux années consécutives, des modifications de rang législatif sont soumises au vote du Conseil général. Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.(21) 3 Le Grand Conseil, sur proposition du Conseil d'Etat, peut, à la majorité absolue des membres le composant, déroger à la mise en œuvre du mécanisme, prévu à l'alinéa 2, s'il apparaît très probable que l'exercice qui suit les deux exercices déficitaires présentera un compte de fonctionnement équilibré.(21)
 
 ### Art. 8 Non-affectation des impôts <a id="art-8"></a>
 
@@ -468,3 +468,6 @@ n.t. : 27/1, 49/6, 51, 60, 62/1, 63/1, 67A (note); a. : 25/3, 57, 62/4, 64/2, 64
 | 20. n. : 42A, 72/5; | 15.05.2009 | 14.07.2009 |
 
 n.t. : section 4 du chap. II du titre III, 49/1, 49/6b
+
+| 21. n.t. : 7/1; a. : 7/2-3 (d. : 7/4-5 >> 7/2-3) | 06.11.2009 | 19.01.2010 |
+|---|---|---|
