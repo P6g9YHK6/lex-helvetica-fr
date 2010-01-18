@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20de%20Gen%C3%A8ve%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat de Genève | LGAF | 2005-08-04 | 2010-01-01 |
+| [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20de%20Gen%C3%A8ve%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat de Genève | LGAF | 2005-08-04 | 2010-01-19 |
 | [D 1 05.03](D%201%2005.03%20R%C3%A8glement%20sur%20les%20taux%20et%20cat%C3%A9gories%20d%27amortissement%20%28RTxCA%29.md) | Règlement sur les taux et catégories d'amortissement | RTxCA | 2000-05-25 | 2000-05-25 |
 | [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20les%20investissements%20%28RInvest%29.md) | Règlement sur les investissements | RInvest | 2006-11-30 | 2006-11-30 |
 | [D 1 05.09](D%201%2005.09%20R%C3%A8glement%20sur%20les%20cr%C3%A9dits%20suppl%C3%A9mentaires%20%28RCSup%29.md) | Règlement sur les crédits supplémentaires | RCSup | 2009-07-07 | 2009-07-07 |
