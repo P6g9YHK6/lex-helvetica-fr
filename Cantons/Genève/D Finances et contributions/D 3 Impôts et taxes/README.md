@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -18,15 +18,11 @@
 | [D 3 05.30](D%203%2005.30%20Arr%C3%AAt%C3%A9%20approuvant%20le%20nombre%20des%20centimes%20additionnels%20%C3%A0%20percevoir%20pour%20l%E2%80%99ann%C3%A9e%202026%20par%E2%80%A6%20%28ArCA-2026%29.md) | Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2026 par les communes du canton de Genève, à l’exception de la commune de Vernier | ArCA-2026 | 2005-01-01 | 2010-01-01 |
 | [D 3 06](D%203%2006%20Loi%20relative%20%C3%A0%20la%20diminution%20de%20l%27imp%C3%B4t%20sur%20le%20revenu%20des%20personnes%20physiques%20%28LDIRPP%29.md) | Loi relative à la diminution de l'impôt sur le revenu des personnes physiques | LDIRPP | 1999-10-16 | 1999-10-16 |
 | [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2010-01-01 |
+| [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2010-01-21 |
 | [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2010-01-01 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2010-01-01 |
 | [D 3 11](D%203%2011%20Loi%20relative%20%C3%A0%20la%20pr%C3%A9paration%20de%20l%27estimation%20des%20immeubles%20%28LPEI%29.md) | Loi relative à la préparation de l'estimation des immeubles | LPEI | 2006-01-01 | 2009-01-01 |
-| [D 3 11.01](D%203%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20-%20Objet%20de%20l%27imp%C3%B4t%E2%80%A6%20%28RIPP-I%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques - Objet de l'impôt - Assujettissement à l'impôt | RIPP-I | 2001-11-15 | 2001-11-15 |
-| [D 3 12.01](D%203%2012.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20dans%20le%20temps%20des%20personnes%20physiques%20%28RIPP-II%29.md) | Règlement d'application de la loi sur l'imposition dans le temps des personnes physiques | RIPP-II | 2001-11-08 | 2001-11-08 |
-| [D 3 13.01](D%203%2013.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99imposition%20des%20personnes%20physiques%20%E2%80%93%20Imp%C3%B4t%E2%80%A6%20%28RIPP-III%29.md) | Règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune | RIPP-III | 2004-12-07 | 2009-11-05 |
-| [D 3 14.01](D%203%2014.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%E2%80%A6%20%28revenu%20imposable%2C%20RIPP-IV%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques - Impôt sur le revenu (revenu imposable) | RIPP-IV | 2001-11-22 | 2007-03-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2009-01-01 |
-| [D 3 16.01](D%203%2016.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques-%20D%C3%A9termination%E2%80%A6%20%28RIPP-V%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques- Détermination du revenu net - Calcul de l'impôt et rabais d'impôt - Compensation des effets de la progression à froid | RIPP-V | 2001-12-29 | 2001-12-29 |
 | [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2010-01-01 |
 | [D 3 17.03](D%203%2017.03%20R%C3%A8glement%20relatif%20aux%20d%C3%A9clarations%20d%27imp%C3%B4t%20%C3%A9tablies%20%C3%A0%20l%27aide%20d%27outils%20informatiques%20%28RDIOI%29.md) | Règlement relatif aux déclarations d'impôt établies à l'aide d'outils informatiques | RDIOI | 2006-10-05 | 2010-01-01 |
 | [D 3 18](D%203%2018%20Loi%20relative%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28LPGIP%29.md) | Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales | LPGIP | 2009-01-01 | 2010-01-01 |
