@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2010-01-01"
+version_date: "2010-01-26"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -37,11 +37,16 @@ Sont électeurs et électrices en matière fédérale et cantonale :
 
 Sont électeurs et électrices en matière communale les citoyens et citoyennes suisses ainsi que les ressortissants étrangers, domiciliés dans la commune et jouissant de leurs droits politiques.
 
-### Art. 4(9) <a id="art-4"></a>
+### Art. 4(39) Rôles électoraux <a id="art-4"></a>
 
-### Art. 5 Rôles électoraux <a id="art-5"></a>
+1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population (ci-après : l’office). 2 Les Suisses de l'étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections. 3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l'article 13.
 
-1 Les électeurs et électrices, à l’exception des Suisses et Suissesses de l’étranger, sont inscrits d’office sur les rôles électoraux, tenus à jour par l’office. (9) 2 Les Suisses et Suissesses de l’étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections. 3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l’article 13.
+### Art. 5(39) Publication du nombre d’électeurs et d’électrices par commune <a id="art-5"></a>
+
+1 Le service des votations et élections constate au début de chaque année, sur la base des rôles électoraux au 31 décembre de l’année précédente, le nombre d’électeurs et d’électrices de chaque commune. 2 Sur cette base, il détermine, pour chaque commune, le nombre de signatures requis :
+
+- a) pour un référendum municipal, conformément à l'article 59 de la constitution de la République et canton de Genève, du 24 mai 1847;
+- b) pour une initiative municipale, conformément à l'article 68B de la constitution de la République et canton de Genève, du 24 mai 1847. 3 Le Conseil d’Etat adopte, par voie d’arrêté, les données précitées. Cet arrêté est publié dans la Feuille d’avis officielle et dans le Recueil officiel systématique de la législation genevoise.
 
 ### Art. 6(9) Carte de vote <a id="art-6"></a>
 
@@ -51,7 +56,7 @@ Sont électeurs et électrices en matière communale les citoyens et citoyennes 
 
 ### Art. 8(9) Changement de domicile <a id="art-8"></a>
 
-1 En cas de changement de domicile politique, l’électeur et l’électrice sont inscrits d’office sur les rôles électoraux de l’arrondissement électoral de leur nouveau domicile. Ils sont avisés de cette inscription. 2 En cas de changement de commune, l’électeur et l’électrice restent inscrits pendant 3 mois sur les rôles électoraux de leur ancienne commune.
+En cas de changement de domicile politique, l’électeur et l’électrice sont inscrits d’office sur les rôles électoraux de l’arrondissement électoral de leur nouveau domicile. Ils sont avisés de cette inscription.
 
 ### Art. 9(9) Citoyens et citoyennes ne pouvant être inscrits <a id="art-9"></a>
 
@@ -220,7 +225,7 @@ La présidence du ou des locaux affectés aux votes anticipés est exercée par 
 
 ### Art. 37 Jurés électoraux <a id="art-37"></a>
 
-1 Les jurés électoraux sont désignés par les présidents et vice-présidents parmi les électeurs inscrits sur les listes des rôles électoraux de l’arrondissement électoral. Le service des votations et élections(34) fixe le nombre des jurés pour chaque scrutin. 2 En cas de nécessité, le service des votations et élections (34) est autorisée à désigner et à convoquer directement les jurés. 3 Les jurés électoraux doivent collaborer au bon déroulement du scrutin.
+1 Les jurés électoraux sont désignés par les présidents et vice-présidents parmi les électeurs inscrits sur les listes des rôles électoraux de l’arrondissement électoral. Le service des votations et élections(34) fixe le nombre des jurés pour chaque scrutin. 2 En cas de nécessité, le service des votations et élections (34) est autorisé à désigner et à convoquer directement les jurés. 3 Les jurés électoraux doivent collaborer au bon déroulement du scrutin.
 
 ### Art. 38 Inscription volontaire <a id="art-38"></a>
 
@@ -450,7 +455,7 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 
 ### Art. 81 Frais d’impression des bulletins <a id="art-81"></a>
 
-1 Pour les votations fédérales et cantonales, les frais d’impression des bulletins sont à la charge de l’Etat. Votations 2 Pour les votations communales, ces frais sont à la charge des communes. Elections 3 Pour l’élection du Conseil national, les frais d’impression et d’expédition des bulletins sont à la charge de l’Etat. (9) 4 Pour toutes les autres élections, les frais d’impression et d’expédition des bulletins sont à la charge des partis politiques, autres associations ou groupements. (9)
+1 Pour les votations fédérales et cantonales, les frais d’impression des bulletins sont à la charge de l’Etat. 2 Pour les votations communales, ces frais sont à la charge des communes. Elections 3 Pour l’élection du Conseil national, les frais d’impression et d’expédition des bulletins sont à la charge de l’Etat. (9) 4 Pour toutes les autres élections, les frais d’impression et d’expédition des bulletins sont à la charge des partis politiques, autres associations ou groupements. (9)
 
 ### Art. 82(9) Participation aux frais électoraux <a id="art-82"></a>
 
@@ -488,6 +493,10 @@ Canton 1 La publication des lois et des dispositions budgétaires qui sont soumi
 - c) soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures; (16)
 - d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale; 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7) 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 
+### Art. 86A(39) Nombre de signatures <a id="art-86a"></a>
+
+1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’un référendum municipal (art. 59 de la constitution de la République et canton de Genève, du 24 mai 1847) ou d’une initiative municipale (art. 68B de la constitution de la République et canton de Genève, du 24 mai 1847), il est tenu compte du nombre d’électeurs et d’électrices tel qu’arrêté en application de l’article 5. 2 Fait foi à cet égard la plus récente publication, dans la Feuille d’avis officielle, avant l’approbation préalable des formulaires de signatures au sens de l’article 86, alinéa 1, lettre c.
+
 ### Art. 87 Formules <a id="art-87"></a>
 
 1 Les formules destinées à recevoir les signatures doivent :
@@ -518,7 +527,7 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 - a) non inscrits dans le canton ou la commune;
 - b) dont l’identité ne peut être déterminée;
-- c) dont la signature a été obtenue en contravention de l’article 183, lettre d, 3°, ou par d’autres procédés réprimés par la loi. (9) 4 Quand un électeur a signé plusieurs fois, il n’est tenu compte que d’une seule signature.
+- c) dont la signature a été obtenue en contravention de l’article 183, lettre d, 3°, ou par d’autres procédés réprimés par la loi. (9) 4 Quand un électeur a signé plusieurs fois, il n’est tenu compte que d’une seule signature. 5 L’électeur ou l’électrice est considéré comme inscrit dans le canton ou la commune lorsqu’il a été inscrit dans le rôle électoral concerné à un moment quelconque pendant le délai de récolte des signatures du référendum ou de l’initiative.(39)
 
 ### Art. 92 Fin du contrôle <a id="art-92"></a>
 
@@ -1050,3 +1059,6 @@ n.t. : 53/1
 | 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du titre I, 75A, 75B, 75C, 183/a 4°, 189A; | 27.08.2009 | 01.01.2010 |
 
 n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192; a. : 73/3
+
+| 39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2 | 18.09.2009 | 26.01.2010 |
+|---|---|---|
