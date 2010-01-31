@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 129](https://img.shields.io/badge/Actes-129-A3261F)
+![Actes: 130](https://img.shields.io/badge/Actes-130-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [412.101.220.17](412.101.220.17%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossière-peintre/carrossier-peintre |  | 2006-01-01 | 2006-01-01 ([RO 2005 3353](https://fedlex.data.admin.ch/eli/oc/2005/488)) |
 | [412.101.220.18](412.101.220.18%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20vernisseuse%20industrielle-vernisseur%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale de vernisseuse industrielle/vernisseur industriel |  | 2006-01-01 | 2006-01-01 ([RO 2006 367](https://fedlex.data.admin.ch/eli/oc/2006/58)) |
 | [412.101.220.19](412.101.220.19%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-menuisi%C3%A8re-aide-menuisier%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale d'aide-menuisière/aide-menuisier avec attestation fédérale de formation professionnelle (AFP) |  | 2006-01-01 | 2006-01-01 ([RO 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
+| [412.101.220.23](412.101.220.23%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27employ%C3%A9e-employ%C3%A9%20de%20remont%C3%A9es%E2%80%A6%20%28AFP%29%20%282009%29.md) | Ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale d'employée/employé de remontées mécaniques avec attestation fédérale de formation professionnelle (AFP) |  | 2010-02-01 | 2010-02-01 ([RO 2010 3383](https://fedlex.data.admin.ch/eli/oc/2010/462)) |
 | [412.101.220.26](412.101.220.26%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20r%C3%A9alisatrice-r%C3%A9alisateur%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 20 décembre 2005 sur la formation professionnelle initiale de réalisatrice/réalisateur publicitaire avec certificat fédéral de capacité |  | 2006-01-01 | 2006-01-01 ([RO 2006 581](https://fedlex.data.admin.ch/eli/oc/2006/79)) |
 | [412.101.220.27](412.101.220.27%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27employ%C3%A9e-employ%C3%A9%20en%20intendance%20avec%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 20 décembre 2005 sur la formation professionnelle initiale d'employée/employé en intendance avec attestation fédérale de formation professionnelle |  | 2006-01-01 | 2006-01-01 ([RO 2006 583](https://fedlex.data.admin.ch/eli/oc/2006/80)) |
 | [412.101.220.29](412.101.220.29%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20flexographe%20avec%20certificat%E2%80%A6%20%28CFC%29%20%282006%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> novembre 2006 sur la formation professionnelle initiale de flexographe avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2007-01-01 ([RO 2006 4879](https://fedlex.data.admin.ch/eli/oc/2006/758)) |
