@@ -2,16 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [142.11](142.11%20Loi%20concernant%20le%20contr%C3%B4le%20des%20habitants.md) | Loi concernant le contrôle des habitants |  | 1978-11-09 | 2009-09-01 |
-| [142.21](142.21%20Ordonnance%20concernant%20le%20s%C3%A9jour%20et%20l%E2%80%99%C3%A9tablissement%20des%20%C3%A9trangers.md) | Ordonnance concernant le séjour et l’établissement des étrangers |  | 1995-12-01 | 2007-01-01 |
-| [142.22](142.22%20Ordonnance%20concernant%20la%20d%C3%A9claration%20du%20d%C3%A9part%20des%20%C3%A9trangers.md) | Ordonnance concernant la déclaration du départ des étrangers |  | 1979-01-01 | 1979-01-01 |
-| [142.25](142.25%20Ordonnance%20concernant%20la%20garantie%20exig%C3%A9e%20des%20%C3%A9trangers.md) | Ordonnance concernant la garantie exigée des étrangers |  | 1979-01-01 | 1979-01-01 |
-| [142.31](142.31%20Ordonnance%20fixant%20les%20comp%C3%A9tences%20et%20la%20proc%C3%A9dure%20en%20mati%C3%A8re%20d%27asile.md) | Ordonnance fixant les compétences et la procédure en matière d'asile |  | 1998-04-01 | 1998-04-01 |
+| [142.111](142.111%20Ordonnance%20concernant%20le%20contr%C3%B4le%20des%20habitants.md) | Ordonnance concernant le contrôle des habitants |  | 2010-02-01 | 2010-02-01 |
 | [142.41](142.41%20Loi%20d%27application%20des%20mesures%20de%20contrainte%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Loi d'application des mesures de contrainte en matière de droit des étrangers |  | 1998-08-01 | 2008-08-01 |
 | [142.411](142.411%20Ordonnance%20concernant%20la%20d%C3%A9tention%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Ordonnance concernant la détention en matière de droit des étrangers |  | 1999-09-01 | 2008-10-22 |
