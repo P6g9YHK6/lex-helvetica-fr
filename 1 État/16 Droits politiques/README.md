@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [161.1](161.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20droits%20politiques%20%28LDP%29.md) | Loi fédérale du 17 décembre 1976 sur les droits politiques (LDP) | LDP | 1978-07-01 | 2009-01-15 ([RO 2009 1](https://fedlex.data.admin.ch/eli/oc/2009/1)) |
+| [161.1](161.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20droits%20politiques%20%28LDP%29.md) | Loi fédérale du 17 décembre 1976 sur les droits politiques (LDP) | LDP | 1978-07-01 | 2010-02-01 ([RO 2010 271](https://fedlex.data.admin.ch/eli/oc/2010/35)) |
 | [161.11](161.11%20Ordonnance%20sur%20les%20droits%20politiques%20%28ODP%29.md) | Ordonnance du 24 mai 1978 sur les droits politiques (ODP) | ODP | 1978-07-01 | 2009-09-01 ([RO 2009 3169](https://fedlex.data.admin.ch/eli/oc/2009/399)) |
 | [161.12](161.12%20Ordonnance%20sur%20la%20r%C3%A9partition%20des%20si%C3%A8ges%20lors%20du%20renouvellement%20int%C3%A9gral%20du%20Conseil%20national%20%282002%29.md) | Ordonnance du 3 juillet 2002 sur la répartition des sièges lors du renouvellement intégral du Conseil national |  | 2003-01-01 | 2003-01-01 ([RO 2002 2465](https://fedlex.data.admin.ch/eli/oc/2002/324)) |
 | [161.15](161.15%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20des%20partis%20politiques.md) | Ordonnance de l'Assemblée fédérale du 13 décembre 2002 sur le registre des partis politiques |  | 2003-01-01 | 2003-01-01 ([RO 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
