@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [F 1 05.06](F%201%2005.06%20R%C3%A8glement%20concernant%20les%20uniformes%20de%20la%20gendarmerie%20%28RUG%29.md) | Règlement concernant les uniformes de la gendarmerie | RUG | 1999-01-01 | 2006-02-28 |
 | [F 1 05.09](F%201%2005.09%20R%C3%A8glement%20fixant%20les%20cong%C3%A9s%20annuels%20des%20fonctionnaires%20de%20police%20%28RCAFP%29.md) | Règlement fixant les congés annuels des fonctionnaires de police | RCAFP | 1988-06-09 | 2010-01-01 |
 | [F 1 05.10](F%201%2005.10%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20des%20fonctionnaires%20de%20police%20%28RIPol%29.md) | Règlement concernant les indemnités des fonctionnaires de police | RIPol | 2010-01-01 | 2010-01-01 |
+| [F 1 05.11](F%201%2005.11%20R%C3%A8glement%20relatif%20aux%20indemnit%C3%A9s%20pour%20risques%20inh%C3%A9rents%20%C3%A0%20la%20fonction%20d%27assistant%20de%20s%C3%A9curit%C3%A9%20%28RIAS%29.md) | Règlement relatif aux indemnités pour risques inhérents à la fonction d'assistant de sécurité | RIAS | 2010-02-01 | 2010-02-01 |
 | [F 1 05.12](F%201%2005.12%20R%C3%A8glement%20concernant%20l%27interdiction%20d%27%C3%A9tablir%20des%20copies%20autres%20que%20celles%20qui%20sont%20destin%C3%A9es%E2%80%A6%20%28RIC%29.md) | Règlement concernant l'interdiction d'établir des copies autres que celles qui sont destinées au service | RIC | 1997-11-13 | 2006-02-28 |
 | [F 1 05.15](F%201%2005.15%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20frais%20des%20services%20de%20police%20%28REmPol%29.md) | Règlement sur les émoluments et frais des services de police | REmPol | 2002-06-27 | 2007-06-21 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 1976-01-01 |
