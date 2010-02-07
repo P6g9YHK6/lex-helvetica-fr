@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Actes
 
@@ -44,5 +44,6 @@
 | [0.132.454.27](0.132.454.27%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20une%20modification%20de%20la%20fronti%C3%A8re%20au%20d%C3%A9troit%E2%80%A6%20%281961%29.md) | Convention du 16 mai 1961 entre la Confédération suisse et la République italienne concernant une modification de la frontière au détroit de Lavena ainsi que sur la Tresa |  | 1963-06-17 | 1963-06-17 ([RO 1963 518](https://fedlex.data.admin.ch/eli/oc/1963/521_518_534)) |
 | [0.132.454.29](0.132.454.29%20Convention%20avec%20la%20R%C3%A9publique%20italienne%20concernant%20la%20rectification%20de%20fronti%C3%A8re%20au%20Kriegalppass%E2%80%A6%20%281952%29.md) | Convention du 4 juillet 1952 entre la Confédération suisse et la République italienne concernant la rectification de frontière au Kriegalppass ou Passo di Cornera |  | 1954-12-17 | 1954-12-17 ([RO 1955 555](https://fedlex.data.admin.ch/eli/oc/1955/537_555_567)) |
 | [0.132.454.3](0.132.454.3%20Convention%20avec%20le%20Royaume%20d%27Italie%20sur%20l%27entretien%20de%20l%27abornement%20de%20toute%20la%20fronti%C3%A8re%E2%80%A6%20%281941%29.md) | Convention du 24 juillet 1941 entre la Confédération suisse et le Royaume d'Italie sur l'entretien de l'abornement de toute la frontière italo-suisse entre le Piz Lad ou Piz Lat et le mont Dolent (avec annexe) |  | 1942-09-23 | 1942-09-23 ([RO 58 1008](https://fedlex.data.admin.ch/eli/oc/58/1016_1008_1062)) |
+| [0.132.454.31](0.132.454.31%20%C3%89change%20de%20notes%20avec%20l%27Italie%20concernant%20la%20fronti%C3%A8re%20nationale%20en%20cas%20de%20variation%20naturelle%E2%80%A6%20%282008%29.md) | Échange de notes des 23 et 26 mai 2008 entre la Suisse et l'Italie concernant la frontière nationale en cas de variation naturelle de la ligne de partage des eaux ou de la ligne de crête en correspondance des glaciers |  | 2010-02-08 | 2010-02-08 ([RO 2010 713](https://fedlex.data.admin.ch/eli/oc/2010/109)) |
 | [0.132.514.1](0.132.514.1%20Trait%C3%A9%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20au%20sujet%20d%27une%20revision%20g%C3%A9n%C3%A9rale%20de%20la%20fronti%C3%A8re%E2%80%A6%20%281948%29.md) | Traité du 23 décembre 1948 entre la Confédération suisse et la Principauté de Liechtenstein au sujet d'une revision générale de la frontière dans le secteur Rhin-Würznerhorn (avec description du tracé de la frontière) |  | 1949-08-15 | 1949-08-15 ([RO 1949 1153](https://fedlex.data.admin.ch/eli/oc/1949/1061_1153_1083)) |
 | [0.132.514.2](0.132.514.2%20Convention%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20concernant%20la%20fixation%20de%20la%20fronti%C3%A8re%20dans%E2%80%A6%20%281955%29.md) | Convention du 7 mai 1955 entre la Confédération suisse et la Principauté de Liechtenstein concernant la fixation de la frontière dans le Rhin |  | 1956-02-10 | 1956-02-10 ([RO 1956 141](https://fedlex.data.admin.ch/eli/oc/1956/137_141_145)) |
