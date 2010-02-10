@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [J 3 05.36](J%203%2005.36%20R%C3%A8glement%20fixant%20le%20tarif%20des%20conditions%20relatives%20%C3%A0%20la%20prise%20en%20charge%20des%20traitements%20en%20cas%E2%80%A6%20%28RTDO%29.md) | Règlement fixant le tarif des conditions relatives à la prise en charge des traitements en cas de dépendance aux opiacés nécessitant la prescription d’héroïne | RTDO | 2003-05-01 | 2003-05-01 |
 | [J 3 05.50](J%203%2005.50%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%E2%80%A6%20%28RaOLAF%29.md) | Règlement d'application de l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire | RaOLAF | 2010-02-04 | 2010-02-04 |
 | [J 3 05.51](J%203%2005.51%20R%C3%A8glement%20instituant%20une%20commission%20quadripartite%20consultative%20en%20mati%C3%A8re%20de%20limitation%E2%80%A6%20%28RComOLAF%29.md) | Règlement instituant une commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire | RComOLAF | 2010-01-01 | 2010-01-01 |
+| [J 3 05.52](J%203%2005.52%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20en%20mati%C3%A8re%20de%20planification%20hospitali%C3%A8re%20%28RComPlanH%29.md) | Règlement instituant une commission consultative en matière de planification hospitalière | RComPlanH | 2010-02-11 | 2010-02-11 |
 | [J 3 20](J%203%2020%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-accidents%20%28LaLAA%29.md) | Loi d’application de la loi fédérale sur l’assurance-accidents | LaLAA | 2004-05-15 | 2004-05-15 |
 | [J 3 20.03](J%203%2020.03%20R%C3%A8glement%20concernant%20la%20caisse%20nationale%20suisse%20d%27assurance%20en%20cas%20d%27accidents%20%28RCNA%29.md) | Règlement concernant la caisse nationale suisse d'assurance en cas d'accidents | RCNA | 1959-04-01 | 1959-04-01 |
 | [J 3 20.06](J%203%2020.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20m%C3%A9dicales%20pour%20la%20caisse%20nationale%20suisse%E2%80%A6%20%28RTMCNA%29.md) | Règlement fixant le tarif des prestations médicales pour la caisse nationale suisse d'assurance en cas d'accidents | RTMCNA | 1994-01-01 | 2006-02-28 |
