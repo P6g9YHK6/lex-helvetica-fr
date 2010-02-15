@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2009-08-25"
+version_date: "2010-02-16"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1(24) Champ d’application <a id="art-1"></a>
 
-1 La présente loi concerne la rémunération des membres du personnel de l’Etat de Genève, y compris le personnel des établissements publics médicaux et les fonctions qui relèvent de la loi sur l’instruction publique et de la loi sur l’université, ainsi que, en ce qui concerne les articles 2, 10 et 14 à 23, les fonctions qui relèvent de la loi concernant le personnel de la prison.(29) 2 Les fonctionnaires de police sont soumis à la présente loi, dans les limites de l'article 44 de la loi sur la police, du 26 octobre 1957. 3 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
+1 La présente loi concerne la rémunération des membres du personnel de l'Etat de Genève, y compris le personnel des établissements publics médicaux et les fonctions qui relèvent de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008.(31) 2 Les fonctionnaires de police sont soumis à la présente loi, dans les limites de l'article 44 de la loi sur la police, du 26 octobre 1957. 3 Les fonctionnaires de la prison sont soumis à la présente loi, sous réserve des dispositions particulières de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984. (31) 4 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis. (31)
 
 ## Titre II(2) Traitement
 
@@ -36,49 +36,73 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Classe 4 5 6 7
 
-Pos.
+Pos. Augmentations
 
-| 1 à 3 et | 564 562 566 591 |
-|---|---|
-| Augmentations 12 à 22 annuelles Pos. 4 à 11 | 1'493 1'490 1'498 1'565 |
-| Position |  |
-| 0 | 50'734 53'016 55'402 57'896 |
-| 1 | 51'298 53'578 55'968 58'487 |
-| 2 | 51'862 54'140 56'534 59'078 |
-| 3 | 52'426 54'702 57'100 59'669 |
-| 4 | 53'919 56'192 58'598 61'234 |
-| 5 | 55'412 57'682 60'096 62'799 |
-| 6 | 56'905 59'172 61'594 64'364 |
-| 7 | 58'398 60'662 63'092 65'929 |
-| 8 | 59'891 62'152 64'590 67'494 |
-| 9 | 61'384 63'642 66'088 69'059 |
-| 10 | 62'877 65'132 67'586 70'624 |
-| 11 | 64'370 66'622 69'084 72'189 |
-| 12 | 64'934 67'184 69'650 72'780 |
-| 13 | 65'498 67'746 70'216 73'371 |
-| 14 | 66'062 68'308 70'782 73'962 |
-| 15 | 66'626 68'870 71'348 74'553 |
-| 16 | 67'190 69'432 71'914 75'144 |
-| 17 | 67'754 69'994 72'480 75'735 |
-| 18 | 68'318 70'556 73'046 76'326 |
-| 19 | 68'882 71'118 73'612 76'917 |
-| 20 | 69'446 71'680 74'178 77'508 |
-| 21 | 70'010 72'242 74'744 78'099 |
-| 22 | 70'574 72'804 75'310 78'690 |
+| 1 à 3 et | 564 | 562 | 566 | 591 |
+|---|---|---|---|---|
+
+annuelles 12 à 22
+
+Pos. 1'493 1'490 1'498 1'565 4 à 11
+
+Position
+
+0 50'734 53'016 55'402 57'896
+
+1 51'298 53'578 55'968 58'487
+
+2 51'862 54'140 56'534 59'078
+
+3 52'426 54'702 57'100 59'669
+
+4 53'919 56'192 58'598 61'234
+
+5 55'412 57'682 60'096 62'799
+
+6 56'905 59'172 61'594 64'364
+
+7 58'398 60'662 63'092 65'929
+
+8 59'891 62'152 64'590 67'494
+
+9 61'384 63'642 66'088 69'059
+
+10 62'877 65'132 67'586 70'624
+
+11 64'370 66'622 69'084 72'189
+
+12 64'934 67'184 69'650 72'780
+
+13 65'498 67'746 70'216 73'371
+
+14 66'062 68'308 70'782 73'962
+
+15 66'626 68'870 71'348 74'553
+
+16 67'190 69'432 71'914 75'144
+
+17 67'754 69'994 72'480 75'735
+
+18 68'318 70'556 73'046 76'326
+
+19 68'882 71'118 73'612 76'917
+
+20 69'446 71'680 74'178 77'508
+
+21 70'010 72'242 74'744 78'099
+
+22 70'574 72'804 75'310 78'690
 
 ### Classe 8 9 10 11 12 13 14
 
-Pos.
+Pos. Augmentations
 
 | 1 à 3 et | 618 | 633 | 661 | 691 | 722 | 754 | 788 |
 |---|---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos.
+annuelles 12 à 22
 
-| 1'636 1'676 1'751 1'830 1'912 | 1'998 | 2'088 |
-|---|---|---|
-
-4 à 11
+Pos. 1'636 1'676 1'751 1'830 1'912 1'998 2'088 4 à 11
 
 Position
 
@@ -128,12 +152,14 @@ Position
 
 ### Classe 15 16 17 18 19 20 21
 
-Pos.
+Pos. Augmentations
 
 | 1 à 3 et | 824 | 861 | 900 | 940 | 982 | 1'027 | 1'073 |
 |---|---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
+annuelles 12 à 22
+
+Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
 
 Position
 
@@ -185,12 +211,14 @@ Position
 
 ### Classe 22 23 24 25 26 27
 
-Pos.
+Pos. Augmentations
 
 | 1 à 3 et | 1'121 | 1'171 | 1'224 | 1'279 | 1'337 | 1'397 |
 |---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
+annuelles 12 à 22
+
+Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
 
 Position
 
@@ -242,12 +270,14 @@ Position
 
 ### Classe 28 29 30 31 32 33
 
-Pos.
+Pos. Augmentations
 
 | 1 à 3 et | 1'460 | 1'525 | 1'594 | 1'666 | 1'740 | 1'819 |
 |---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
+annuelles 12 à 22
+
+Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
 
 Position
 
@@ -560,3 +590,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 
 | 30. n.t. : 21 | 25.06.2009 | 25.08.2009 |
 |---|---|---|
+| 31. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1 | 17.12.2009 | 16.02.2010 |
