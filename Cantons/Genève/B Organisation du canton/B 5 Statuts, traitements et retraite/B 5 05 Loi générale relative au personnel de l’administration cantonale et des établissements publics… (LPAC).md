@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2009-08-25"
+version_date: "2010-02-16"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -24,14 +24,14 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Champ d’application <a id="art-1"></a>
 
-1 La présente loi s’applique aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution de la République et canton de Genève, du 24 mai 1847. 2 La présente loi s’applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux. 3 De même, la présente loi s'applique au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général. (6) 4 Les fonctions qui relèvent des lois :
+1 La présente loi s’applique aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution de la République et canton de Genève, du 24 mai 1847. 2 La présente loi s'applique aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984. (12) 3 La présente loi s’applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux.(12) 4 De même, la présente loi s'applique au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général. (12) 5 Les fonctions qui relèvent des lois :
 
 - a) sur l’instruction publique, du 6 novembre 1940;
 - b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique; (10)
 - c) sur la police, du 26 octobre 1957;
-- d) sur l’organisation et le personnel de la prison, du 21 juin 1984;
+- d) (12)
 
-font l’objet d’une réglementation particulière.(5)
+font l’objet d’une réglementation particulière.
 
 ### Art. 2(3) But – Autorité compétente <a id="art-2"></a>
 
@@ -85,7 +85,7 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est :
 
-- a) le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif, technique et manuel de l’administration cantonale;
+- a) le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif, technique et manuel de l’administration cantonale;
 - b) le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements publics médicaux ou de l'Hospice général.(6)
 
 ## Titre II Rapports de service
@@ -96,7 +96,7 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 
 ### Art. 11(9) Délégation <a id="art-11"></a>
 
-1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi sur les traitements). 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 4 Le conseil d’administration peut autoriser la sous-délégation, en faveur des services de l’établissement, de la compétence de procéder à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.
+1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur les traitements). 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 4 Le conseil d’administration peut autoriser la sous-délégation, en faveur des services de l’établissement, de la compétence de procéder à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.
 
 ### Art. 12 Affectation <a id="art-12"></a>
 
@@ -206,7 +206,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 30(9) Recours contre une sanction disciplinaire <a id="art-30"></a>
 
-1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d’Etat en charge du département ou la direction générale de l’établissement. 2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir au Tribunal administratif. 3 En cas de révocation, l'article 31 s'applique, sauf si le Tribunal administratif constate l'absence de violation des devoirs de service.
+1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d’Etat chargé du département ou la direction générale de l’établissement. 2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir au Tribunal administratif. 3 En cas de révocation, l'article 31 s'applique, sauf si le Tribunal administratif constate l'absence de violation des devoirs de service.
 
 ##### Art. 31 Recours contre une décision de résiliation des rapports de service <a id="art-31"></a>
 
@@ -262,3 +262,4 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 10. n.t. : 1/4b | 13.06.2008 | 17.03.2009 |
 |---|---|---|
 | 11. n. : (d. : 3/4 >> 3/6) 3/4-5 | 25.06.2009 | 25.08.2009 |
+| 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d | 17.12.2009 | 16.02.2010 |
