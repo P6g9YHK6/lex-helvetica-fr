@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2010-01-01"
+version_date: "2010-02-16"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -524,7 +524,7 @@ Avant que le Grand Conseil en ait été formellement saisi, le Conseil d’Etat 
 
 ### Art. 72A(65) Mode de traitement des objets <a id="art-72a"></a>
 
-1 Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I:  débat libre; II:  débat organisé; III:  débat accéléré; IV:  procédure sans débat. 2 Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération. 3 Pour les objets issus de commissions, le bureau prend en compte le préavis de la commission pour déterminer le mode de traitement de ces objets. 4 Par défaut, les objets sont traités en débat libre. Le classement d'un objet en débat organisé, en débat accéléré ou en procédure sans débat nécessite l'accord d'une majorité des deux tiers des membres du bureau. 5 Sur proposition d'un député, du bureau ou du Conseil d'Etat, le Grand Conseil peut changer de catégorie par un vote sans débat à la majorité des deux tiers. Ce changement ne peut intervenir qu'au début de la première séance de la journée.
+1 Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I : débat libre; II : débat organisé; III : débat accéléré; IV : procédure sans débat. 2 Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération. 3 Pour les objets issus de commissions, le bureau prend en compte le préavis de la commission pour déterminer le mode de traitement de ces objets. 4 Par défaut, les objets sont traités en débat libre. Le classement d'un objet en débat organisé, en débat accéléré ou en procédure sans débat nécessite l'accord d'une majorité des deux tiers des membres du bureau. 5 Sur proposition d'un député, du bureau ou du Conseil d'Etat, le Grand Conseil peut changer de catégorie par un vote sans débat à la majorité des deux tiers. Ce changement ne peut intervenir qu'au début de la première séance de la journée.
 
 ### Art. 72B(65) Débat libre <a id="art-72b"></a>
 
@@ -685,7 +685,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 ### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(65)4 Le bureau peut fixer l’heure du débat.(57)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés. (65) 4 Le bureau peut fixer l’heure du débat.(57)
 
 ### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -893,22 +893,17 @@ Approbation Lorsqu’un projet de loi porte :
 - a) approbation d’un texte annexé, l’assemblée vote séparément sur chacun des articles de ce texte avant de statuer sur l’article approuvant l’annexe; Ratification
 - b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
 
-## Section 2 Budgets et comptes
+## Section 2(87) Budget et comptes
 
-### Art. 137 Ordre de la discussion <a id="art-137"></a>
+### Art. 137(87) Débat sur le budget <a id="art-137"></a>
 
-Le débat sur les comptes est précédé du débat sur la loi concernant les crédits supplémentaires et extraordinaires.
+Premier débat 1 Le premier débat porte sur la prise en considération de la loi établissant le budget administratif de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, chaque chapitre et chaque sous-chapitre du projet de budget sont appelés, puis l’ensemble du chapitre est mis aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque chapitre du projet de budget est appelé, ainsi que les annexes. 6 Seuls les chapitres faisant l’objet d’un amendement sont mis aux voix. Les autres sont considérés comme adoptés sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget administratif de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
 
-### Art. 138 Vote en 2e et 3e débats <a id="art-138"></a>
+### Art. 138(87) Débat sur les comptes <a id="art-138"></a>
 
-1 Lors des deuxième et troisième débats sur les différentes parties du projet de budget et des comptes, chaque section est appelée. 2 Si des amendements sont présentés, ils sont discutés dans l’ordre des postes qu’ils concernent. 3 Puis l’ensemble du chapitre est mis aux voix. 4 L’assemblée délibère et vote ensuite :
+Premier débat 1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Deuxième débat 2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers. 3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Troisième débat 4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
 
-- a) en ce qui concerne le budget, le budget de fonctionnement et le budget des investissements;
-- b) en ce qui concerne les comptes, le compte de fonctionnement et le compte d’investissement ainsi que le bilan avec ses annexes.
-
-### Art. 139Vote d’ensemble <a id="art-139vote"></a>
-
-1 Le vote sur l'ensemble du budget et des comptes a lieu ensuite. 2 Après le vote du budget, la loi sur les dépenses et les recettes est mise en discussion comme une loi ordinaire. 3 Après le vote des comptes, la loi relative au compte d’Etat et à la gestion du Conseil d’Etat est mise en discussion comme une loi ordinaire.
+### Art. 139(87) <a id="art-139"></a>
 
 ## Section 3 Projet préparé sans l’intermédiaire du Conseil d’Etat
 
@@ -1799,3 +1794,5 @@ Modifications :
 85\. n. : 230A/6 14.11.2008 13.01.2009
 
 86\. a. : 89/2 22.01.2009 31.10.2009
+
+87\. n.t. : section 2 du chap. VII du titre III, 137, 138; 17.12.2009 16.02.2010 a. : 139

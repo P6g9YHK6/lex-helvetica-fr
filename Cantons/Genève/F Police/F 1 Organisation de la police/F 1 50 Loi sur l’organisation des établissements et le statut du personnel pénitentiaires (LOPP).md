@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2009-01-01"
+version_date: "2010-02-16"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -41,7 +41,7 @@ La direction et le personnel de la prison sont placés sous l’autorité du dir
 
 ### Art. 4 Attributions du directeur <a id="art-4"></a>
 
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après : le département).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
+1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après : département).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
 
 ### Art. 5 Conseil de direction <a id="art-5"></a>
 
@@ -158,50 +158,15 @@ Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les d�
 
 ## Chapitre IV Traitements et autres prestations
 
-### Art. 21 Principe <a id="art-21"></a>
+### Art. 21(17) Traitements <a id="art-21"></a>
 
-Sous réserve des dispositions spéciales de la présente loi, les traitements des fonctionnaires sont déterminés conformément aux articles 2, 10, 14 à 23 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur le traitement du personnel de l’Etat).
+Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
 
-### Art. 22 <a id="art-22"></a>
+## [Art. 22, 23](17)
 
-Les traitements sont fixés comme suit :
+### Art. 24(17) Indemnité pour risques inhérents à la fonction <a id="art-24"></a>
 
-- a) directeur, directeur adjoint et autres membres du conseil de direction: selon décision du Conseil d’Etat, en application des articles 4, alinéa 2, 11 et 12 de la loi sur le traitement du personnel de l’Etat;
-- b) autres fonctionnaires :
-
-1° gardien sous-chef et surveillante-chef classe 17
-
-(pos. 8 à 17)
-
-2° gardien principal et surveillante principale classe 16
-
-(pos. 8 à 17)
-
-3° gardien principal adjoint et
-
-surveillante principale adjointe classe 15
-
-(pos. 6 à 12)
-
-classe 16
-
-(pos. 10 à 11)
-
-4° gardien et surveillante classe 12
-
-(pos. 0 à 2 )
-
-classe 14
-
-(pos. 1 à 20)(16)
-
-### Art. 23 Augmentations périodiques de traitement <a id="art-23"></a>
-
-1 Le Conseil d’Etat fixe la périodicité des augmentations dans les limites du traitement attribué à chaque fonction. 2 En cas de promotion, le nouveau traitement est calculé compte tenu des années de service accomplies à la prison.
-
-### Art. 24(16) Indemnité pour inconvénients de service <a id="art-24"></a>
-
-Les fonctionnaires reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un gardien, à l’exclusion du 13 e salaire.
+Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhérents à la fonction.
 
 ### Art. 25 Indemnité pour service de nuit et travaux spéciaux <a id="art-25"></a>
 
@@ -210,6 +175,10 @@ Les fonctionnaires reçoivent une indemnité pour inconvénients de service dont
 ### Art. 26 Habillement <a id="art-26"></a>
 
 L’Etat fournit aux fonctionnaires l’habillement nécessaire à l’accomplissement du service.
+
+### Art. 26A(17) Indemnités <a id="art-26a"></a>
+
+Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de la prison conformément à la présente loi.
 
 ### Art. 27 Interdiction des casuels <a id="art-27"></a>
 
@@ -275,3 +244,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 | 15. n.t. : 20, 20A | 18.09.2008 | 01.01.2009 |
 |---|---|---|
 | 16. n.t. : 22/b, 24 | 13.11.2008 | 01.01.2009 |
+| 17. n. : 26A; n.t. : 21, 24; a. : 22, 23 | 17.12.2009 | 16.02.2010 |
