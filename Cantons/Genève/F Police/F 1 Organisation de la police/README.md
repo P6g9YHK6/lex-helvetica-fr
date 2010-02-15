@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -22,7 +22,6 @@
 | [F 1 05.21](F%201%2005.21%20R%C3%A8glement%20relatif%20%C3%A0%20la%20police%20de%20la%20s%C3%A9curit%C3%A9%20internationale%20%28RPSI%29.md) | Règlement relatif à la police de la sécurité internationale | RPSI | 2005-02-01 | 2007-11-01 |
 | [F 1 05.24](F%201%2005.24%20R%C3%A8glement%20relatif%20aux%20soins%20m%C3%A9dicaux%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RSMPP%29.md) | Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison | RSMPP | 1994-01-01 | 2006-02-28 |
 | [F 1 05.27](F%201%2005.27%20R%C3%A8glement%20relatif%20aux%20accidents%20de%20service%20des%20fonctionnaires%20du%20corps%20de%20police%E2%80%A6%20%28RASPP%29.md) | Règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison | RASPP | 1983-01-01 | 1983-01-01 |
-| [F 1 05.30](F%201%2005.30%20R%C3%A8glement%20de%20la%20commission%20de%20recours%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RCRPP%29.md) | Règlement de la commission de recours des fonctionnaires de police et de la prison | RCRPP | 2001-07-15 | 2006-02-28 |
 | [F 1 07](F%201%2007%20Loi%20sur%20les%20agents%20de%20la%20police%20municipale%2C%20les%20contr%C3%B4leurs%20municipaux%20du%20stationnement%E2%80%A6%20%28LAPM%29.md) | Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes | LAPM | 2010-01-01 | 2010-01-01 |
 | [F 1 07.01](F%201%2007.01%20R%C3%A8glement%20sur%20les%20agents%20de%20la%20police%20municipale%20%28RAPM%29.md) | Règlement sur les agents de la police municipale | RAPM | 2010-01-01 | 2010-01-01 |
 | [F 1 10](F%201%2010%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande%20%28CCPSR%29.md) | Concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande | CCPSR | 1993-08-11 | 1993-08-11 |
@@ -34,7 +33,7 @@
 | [F 1 25.01](F%201%2025.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%E2%80%A6%20%28RCBVM%29.md) | Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | RCBVM | 2000-07-13 | 2008-11-11 |
 | [F 1 30](F%201%2030%20Loi%20sur%20les%20violences%20domestiques%20%28LVD%29.md) | Loi sur les violences domestiques | LVD | 2005-11-22 | 2009-01-01 |
 | [F 1 30.03](F%201%2030.03%20R%C3%A8glement%20concernant%20la%20commission%20consultative%20sur%20les%20violences%20domestiques%20%28RComVD%29.md) | Règlement concernant la commission consultative sur les violences domestiques | RComVD | 2007-06-07 | 2007-06-07 |
-| [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28LOPP%29.md) | Loi sur l’organisation des établissements et le statut du personnel pénitentiaires | LOPP | 2001-12-22 | 2009-01-01 |
+| [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28LOPP%29.md) | Loi sur l’organisation des établissements et le statut du personnel pénitentiaires | LOPP | 2001-12-22 | 2010-02-16 |
 | [F 1 50.01](F%201%2050.01%20R%C3%A8glement%20sur%20l%27organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28ROPP%29.md) | Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires | ROPP | 2002-05-09 | 2009-01-01 |
 | [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2009-10-31 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l’identification des détenus | RID | 1994-01-01 | 2006-02-28 |
