@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2009-01-01"
+version_date: "2010-02-16"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -43,7 +43,7 @@ La direction et le personnel de la prison sont placés sous l’autorité du dir
 
 ### Art. 4 Attributions du directeur <a id="art-4"></a>
 
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après : le département).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
+1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après : département).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
 
 ### Art. 5 Conseil de direction <a id="art-5"></a>
 
@@ -168,68 +168,37 @@ Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les d�
 
 ## Chapitre IV Traitements et autres prestations
 
-### Art. 21 Principe <a id="art-21"></a>
+### Art. 21(17) Traitements <a id="art-21"></a>
 
-Sous réserve des dispositions spéciales de la présente loi, les traitements des fonctionnaires sont déterminés conformément aux articles 2, 10, 14 à 23 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur le traitement du personnel de l’Etat).
+Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
 
-### Art. 22 <a id="art-22"></a>
+### [Art. 22, 23](17)
 
-Les traitements sont fixés comme suit :
+#### Art. 24(17) Indemnité pour risques inhérents à la fonction <a id="art-24"></a>
 
-- a) directeur, directeur adjoint et autres membres du conseil de direction: selon décision du Conseil d’Etat, en application des articles 4, alinéa 2, 11 et 12 de la loi sur le traitement du personnel de l’Etat;
-- b) autres fonctionnaires :
+Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhérents à la fonction.
 
-1° gardien sous-chef et surveillante-chef classe 17
-
-(pos. 8 à 17)
-
-2° gardien principal et surveillante principale classe 16
-
-(pos. 8 à 17)
-
-3° gardien principal adjoint et
-
-surveillante principale adjointe classe 15
-
-(pos. 6 à 12)
-
-classe 16
-
-(pos. 10 à 11)
-
-4° gardien et surveillante classe 12
-
-(pos. 0 à 2 )
-
-classe 14
-
-(pos. 1 à 20)(16)
-
-### Art. 23 Augmentations périodiques de traitement <a id="art-23"></a>
-
-1 Le Conseil d’Etat fixe la périodicité des augmentations dans les limites du traitement attribué à chaque fonction. 2 En cas de promotion, le nouveau traitement est calculé compte tenu des années de service accomplies à la prison.
-
-### Art. 24(16) Indemnité pour inconvénients de service <a id="art-24"></a>
-
-Les fonctionnaires reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un gardien, à l’exclusion du 13 e salaire.
-
-### Art. 25 Indemnité pour service de nuit et travaux spéciaux <a id="art-25"></a>
+#### Art. 25 Indemnité pour service de nuit et travaux spéciaux <a id="art-25"></a>
 
 1 Les fonctionnaires qui effectuent un service de nuit, dirigent des travaux manuels ou d’instruction dans les ateliers reçoivent une indemnité mensuelle dont le montant est fixé par le Conseil d’Etat, compte tenu des connaissances des intéressés et de leur responsabilité. 2 Pour chaque journée d’absence, cette indemnité est diminuée de un trentième.
 
-### Art. 26 Habillement <a id="art-26"></a>
+#### Art. 26 Habillement <a id="art-26"></a>
 
 L’Etat fournit aux fonctionnaires l’habillement nécessaire à l’accomplissement du service.
 
-### Art. 27 Interdiction des casuels <a id="art-27"></a>
+#### Art. 26A(17) Indemnités <a id="art-26a"></a>
+
+Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de la prison conformément à la présente loi.
+
+#### Art. 27 Interdiction des casuels <a id="art-27"></a>
 
 Les fonctionnaires n’ont droit, en dehors du traitement et des indemnités prévus par la présente loi, à aucun casuel de quelque nature que ce soit.
 
-### Art. 28(4) Visite médicale <a id="art-28"></a>
+#### Art. 28(4) Visite médicale <a id="art-28"></a>
 
 1 Les candidats à une fonction à la prison sont astreints à une visite médicale auprès du médecin-conseil de l’Etat. 2 Les règles à suivre pour la visite médicale sont fixées par un règlement du Conseil d’Etat.
 
-### Art. 29(4) Assurance-maladie <a id="art-29"></a>
+#### Art. 29(4) Assurance-maladie <a id="art-29"></a>
 
 1 Les fonctionnaires de la prison sont obligatoirement assurés pour les soins médicaux et pharmaceutiques auprès d’une caisse-maladie agréée. 2 L’Etat paie les cotisations des fonctionnaires visés à l’alinéa 1. Il peut conclure à cet effet un contrat auprès d’une caisse-maladie agréée dans les limites prévues à l’article 62 de la loi sur l’assurance-maladie obligatoire, le subventionnement des caisses-maladie et l’octroi de subsides en faveur de certains assurés des caisses-maladie, du 18 septembre 1992, et prend dans ce cadre à sa charge la franchise ainsi que la participation de 10% sur les frais ambulatoires et pharmaceutiques. 3 Les personnes mentionnées à l’alinéa 1 qui cessent d’exercer leur activité pour des raisons d’âge, de maladie ou d’invalidité ou qui sont transférées dans une autre administration en application de l’article 30, alinéa 2, de la présente loi, peuvent demeurer assurées dans le contrat mentionné à l’alinéa 2. Elles sont alors personnellement redevables des cotisations, la prise en charge de l’Etat se limitant au remboursement de la franchise et de la participation légale aux frais médicaux et pharmaceutiques pour les cas de maladie et d’accident survenus dans l’accomplissement de leur activité professionnelle à la prison. Pour ce dernier cas, l’Etat n’intervient qu’en complément à des prestations accordées par les dispositions légales en matière d’accident couvrant le personnel de l’Etat. 4 Les fonctionnaires qui ont quitté leur emploi à la prison avant l’entrée en vigueur de la présente loi et qui sont au bénéfice de prestations de l’Etat en raison d’une maladie ou d’un accident survenu dans l’accomplissement de leur activité professionnelle à la prison bénéficient des mêmes conditions que les personnes mentionnées à l’alinéa 3, les cotisations relatives à l’assurance des soins médicaux et pharmaceutiques étant à leur charge.
 
@@ -285,3 +254,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 | 15. n.t. : 20, 20A | 18.09.2008 | 01.01.2009 |
 |---|---|---|
 | 16. n.t. : 22/b, 24 | 13.11.2008 | 01.01.2009 |
+| 17. n. : 26A; n.t. : 21, 24; a. : 22, 23 | 17.12.2009 | 16.02.2010 |
