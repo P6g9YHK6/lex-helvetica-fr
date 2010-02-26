@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -22,4 +22,3 @@
 | [0.142.392.68](0.142.392.68%20Accord%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20relatif%20aux%20crit%C3%A8res%20et%20aux%20m%C3%A9canismes%E2%80%A6%20%28avec%20acte%20final%2C%20AAD%29.md) | Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l'État responsable de l'examen d'une demande d'asile introduite dans un État membre ou en Suisse (avec acte final) | AAD | 2008-03-01 | 2008-03-01 ([RO 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
 | [0.142.393](0.142.393%20Accord%20tripartite%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%2C%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20islamique%E2%80%A6%20%28HCR%29.md) | Accord tripartite du 5 octobre 2006 entre le Conseil fédéral suisse, le Gouvernement de la République islamique d'Afghanistan et le Haut Commissariat des Nations Unies pour les réfugiés (HCR) (avec annexe) |  | 2006-10-05 | 2006-10-05 ([RO 2008 379](https://fedlex.data.admin.ch/eli/oc/2008/101)) |
 | [0.142.393.141](0.142.393.141%20Protocole%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20la%20Communaut%C3%A9%20europ%C3%A9enne%20et%20la%20Principaut%C3%A9%E2%80%A6%20%282008%29.md) | Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l'accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l'État responsable de l'examen d'une demande d'asile présentée dans un État membre ou en Suisse (avec annexe) |  | 2008-12-01 | 2008-12-01 ([RO 2008 5621](https://fedlex.data.admin.ch/eli/oc/2008/777)) |
-| [0.142.397.12](0.142.397.12%20Echange%20de%20notes%20avec%20la%20R%C3%A9publique%20socialiste%20d%C3%A9mocratique%20du%20Sri%20Lanka%20relatif%20au%20retour%E2%80%A6%20%281994%29.md) | Echange de notes des 10/11 janvier 1994 entre la Confédération suisse et la République socialiste démocratique du Sri Lanka relatif au retour des ressortissants du Sri Lanka dont la demande d'asile a été rejetée |  | 1994-01-11 | 2008-02-27 ([RO 2008 653](https://fedlex.data.admin.ch/eli/oc/2008/157)) |
