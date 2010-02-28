@@ -16,5 +16,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [805.60](805.60%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20contre%20les%20substances%E2%80%A6%20%28RChim%29.md) | Règlement d'exécution de la législation fédérale sur la protection contre les substances et les préparations dangereuses | RChim | 2008-03-01 | 2008-03-01 |
+| [805.60](805.60%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20contre%20les%20substances%E2%80%A6%20%28RChim%29.md) | Règlement d'exécution de la législation fédérale sur la protection contre les substances et les préparations dangereuses | RChim | 2008-03-01 | 2010-03-01 |
 | [805.7](805.7%20Loi%20sur%20l%E2%80%99action%20publique%20en%20vue%20d%E2%80%99un%20d%C3%A9veloppement%20durable%20%28LDD%29.md) | Loi sur l’action publique en vue d’un développement durable | LDD | 2007-02-01 | 2007-02-01 |
