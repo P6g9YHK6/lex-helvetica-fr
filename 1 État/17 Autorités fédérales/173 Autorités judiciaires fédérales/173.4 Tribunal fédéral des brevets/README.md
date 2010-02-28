@@ -1,0 +1,11 @@
+# 📂 RS 173.4: Tribunal fédéral des brevets
+
+[⬆️ Dossier parent](../README.md)
+
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+
+## Actes
+
+| RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
+|---|---|---|---|---|
+| [173.411](173.411%20Ordonnance%20de%20l%E2%80%99Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20les%20juges%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20brevets%20%28Ordonnance%E2%80%A6.md) | Ordonnance de l’Assemblée fédérale sur les juges du Tribunal fédéral des brevets (Ordonnance sur les juges du Tribunal fédéral des brevets) |  | 2010-03-01 | 2010-03-01 ([RO 2010 529](https://fedlex.data.admin.ch/eli/oc/2010/73)) |
