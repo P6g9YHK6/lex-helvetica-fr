@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [812.213.6](812.213.6%20Ordonnance%20sur%20la%20liste%20des%20dispositifs%20m%C3%A9dicaux%20soumis%20%C3%A0%20ordonnance%20m%C3%A9dicale%20%28OLDimom%29.md) | Ordonnance du 22 juin 2006 sur la liste des dispositifs médicaux soumis à ordonnance médicale (OLDimom) | OLDimom | 2006-10-01 | 2006-10-01 ([RO 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20concernant%20l%27%C3%A9diction%20de%20la%20pharmacop%C3%A9e%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées |  | 2002-01-01 | 2010-01-01 ([RO 2009 4563](https://fedlex.data.admin.ch/eli/oc/2009/539)) |
 | [812.214.2](812.214.2%20Ordonnance%20sur%20les%20essais%20cliniques%20de%20produits%20th%C3%A9rapeutiques%20%28OClin%29.md) | Ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques (OClin) | OClin | 2002-01-01 | 2008-01-01 ([RO 2007 5651](https://fedlex.data.admin.ch/eli/oc/2007/778)) |
-| [812.214.5](812.214.5%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20%28Ordonnance%E2%80%A6%20%282006%29.md) | Ordonnance du 22 juin 2006 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT) | OEPT | 2006-10-01 | 2007-07-01 ([RO 2007 2041](https://fedlex.data.admin.ch/eli/oc/2007/285)) |
+| [812.214.5](812.214.5%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20%28Ordonnance%E2%80%A6%20%282006%29.md) | Ordonnance du 22 juin 2006 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT) | OEPT | 2006-10-01 | 2010-03-01 ([RO 2010 459](https://fedlex.data.admin.ch/eli/oc/2010/61)) |
 | [812.215.4](812.215.4%20Ordonnance%20sur%20le%20personnel%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20%282001%29.md) | Ordonnance du 28 septembre 2001 sur le personnel de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2008-07-01 ([RO 2008 1919](https://fedlex.data.admin.ch/eli/oc/2008/283)) |
 | [812.216](812.216%20Ordonnance%20sur%20l%27organisation%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques.md) | Ordonnance du 28 septembre 2001 sur l'organisation de l'Institut suisse des produits thérapeutiques |  | 2002-01-01 | 2002-01-01 ([RO 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
+| [812.216.2](812.216.2%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%E2%80%A6%20%28Ordonnance%20sur%20les%20allerg%C3%A8nes%2C%20OAllerg%29.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 11 décembre 2009 sur l'autorisation simplifiée des préparations à base d'allergènes (Ordonnance sur les allergènes, OAllerg) | OAllerg | 2010-03-01 | 2010-03-01 ([RO 2010 459](https://fedlex.data.admin.ch/eli/oc/2010/61)) |
