@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [970.61](970.61%20Loi%20concernant%20le%20fonds%20de%20la%20coop%C3%A9ration.md) | Loi concernant le fonds de la coopération |  | 1999-01-01 | 1999-01-01 |
+| [970.61](970.61%20Loi%20concernant%20le%20fonds%20de%20la%20coop%C3%A9ration.md) | Loi concernant le fonds de la coopération |  | 1999-01-01 | 2010-03-01 |
 | [971.111](971.111%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99approbation%20de%20l%E2%80%99entente%20intergouvernementale%20entre%20le%20Qu%C3%A9bec%20et%20la%20R%C3%A9publique%E2%80%A6.md) | Arrêté concernant l’approbation de l’entente intergouvernementale entre le Québec et la République et Canton du Jura |  | 1983-11-10 | 1983-11-10 |
 | [971.112](971.112%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99approbation%20du%20programme%20de%20coop%C3%A9ration%20culturelle%20et%20technique%E2%80%A6.md) | Arrêté concernant l’approbation du programme de coopération culturelle et technique entre le Gouvernement de la République des Seychelles et le Gouvernement de la République et Canton du Jura |  | 1983-11-10 | 1983-11-10 |
 | [971.113](971.113%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99approbation%20de%20l%E2%80%99Arrangement%20cr%C3%A9ant%20le%20Groupe%20de%20concertation%20des%20cantons%E2%80%A6.md) | Arrêté concernant l’approbation de l’Arrangement créant le Groupe de concertation des cantons frontaliers limitrophes de la France |  | 1990-01-18 | 1990-01-18 |
