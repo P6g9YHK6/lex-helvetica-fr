@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [420.1](420.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20recherche%20%28Loi%20sur%20la%20recherche%2C%20LR%29.md) | Loi fédérale sur la recherche (Loi sur la recherche, LR) | LR | 1984-01-01 | 2008-02-25 ([RO 2008 433](https://fedlex.data.admin.ch/eli/oc/2008/109)) |
+| [420.1](420.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20recherche%20%28Loi%20sur%20la%20recherche%2C%20LR%29.md) | Loi fédérale sur la recherche (Loi sur la recherche, LR) | LR | 1984-01-01 | 2010-03-01 ([RO 2010 651](https://fedlex.data.admin.ch/eli/oc/2010/99)) |
 | [420.11](420.11%20Ordonnance%20relative%20%C3%A0%20la%20loi%20sur%20la%20recherche%20%28Ordonnance%20sur%20la%20recherche%29.md) | Ordonnance relative à la loi sur la recherche (Ordonnance sur la recherche) |  | 1985-07-01 | 2009-01-01 ([RO 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [420.123](420.123%20Ordonnance%20r%C3%A9gissant%20l%27allocation%20de%20subsides%20%C3%A0%20la%20coop%C3%A9ration%20internationale%20en%20mati%C3%A8re%20d%27%C3%A9ducation%E2%80%A6.md) | Ordonnance du 4 juillet 2001 régissant l'allocation de subsides à la coopération internationale en matière d'éducation et de science |  | 2001-08-01 | 2005-01-01 ([RO 2004 4873](https://fedlex.data.admin.ch/eli/oc/2004/731)) |
 | [420.132](420.132%20Ordonnance%20relative%20aux%20mesures%20d%27accompagnement%20pour%20la%20participation%20de%20la%20Suisse%E2%80%A6.md) | Ordonnance du 22 novembre 2006 relative aux mesures d'accompagnement pour la participation de la Suisse aux programmes-cadres de recherche des Communautés européennes |  | 2007-01-01 | 2008-10-01 ([RO 2008 4143](https://fedlex.data.admin.ch/eli/oc/2008/588)) |
