@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [721.3.17](721.3.17%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Grand-Paine%E2%80%93Auta-Chia%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Grand-Paine–Auta-Chia, sur le territoire de la commune de Cerniat |  | 2003-12-01 | 2003-12-01 ([FR 2003_165](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3015/pdf_file)) |
 | [721.3.18](721.3.18%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Galm%20Sud%2C%20sur%20le%20territoire%20des%20communes%20de%20Gurmels%E2%80%A6.md) | Ordonnance concernant la réserve forestière Galm Sud, sur le territoire des communes de Gurmels et de Jeuss et sur celui du Staatswald Galm |  | 2003-12-16 | 2003-12-16 ([FR 2003_189](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3063/pdf_file)) |
 | [721.3.19](721.3.19%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Tannholz%E2%80%93Remlitswilholz%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Tannholz–Remlitswilholz, sur le territoire de la commune de St. Ursen |  | 2008-02-11 | 2008-02-11 ([FR 2008_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/561/pdf_file)) |
+| [721.3.20](721.3.20%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20des%20%C3%AEles%20de%20Villeneuve%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière des îles de Villeneuve, sur le territoire de la commune de Villeneuve |  | 2010-03-02 | 2010-03-02 ([FR 2010_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/137/pdf_file)) |
