@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [431.1.111](431.1.111%20R%C3%A8glement%20concernant%20l%27admission%20%C3%A0%20l%27Universit%C3%A9%20de%20Fribourg.md) | Règlement concernant l'admission à l'Université de Fribourg |  | 2006-05-23 | 2006-05-23 |
 | [431.1.13](431.1.13%20Ordonnance%20concernant%20la%20capacit%C3%A9%20d%E2%80%99accueil%20et%20le%20test%20d%E2%80%99aptitudes%20pour%20les%20voies%20d%E2%80%99%C3%A9tudes%E2%80%A6.md) | Ordonnance concernant la capacité d’accueil et le test d’aptitudes pour les voies d’études de médecine humaine et dentaire à l’Université de Fribourg pour l’année académique 2010/11 |  | 2010-03-09 | 2010-03-09 ([FR 2010_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/145/pdf_file)) |
+| [431.1.16](431.1.16%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%E2%80%99%C3%A9tudes%20pour%20l%E2%80%99ann%C3%A9e%20pilote%202010-11%20du%20Master%20of%20Science%E2%80%A6.md) | Ordonnance limitant le nombre de places d’études pour l’année pilote 2010/11 du Master of Science en sciences du sport, option « Enseignement », à l’Université de Fribourg |  | 2010-03-15 | 2010-03-15 ([FR 2010_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/383/pdf_file)) |
 | [431.131](431.131%20R%C3%A8glement%20concernant%20l%27admission%20%C3%A0%20l%27Universit%C3%A9%20de%20Fribourg.md) | Règlement concernant l'admission à l'Université de Fribourg |  | 2004-02-01 | 2006-05-23 |
