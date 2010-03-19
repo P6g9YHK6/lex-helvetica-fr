@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -45,3 +45,4 @@
 | [0.362.380.033](0.362.380.033%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision 2007/599/CE relative à l'adoption d'orientations stratégiques concernant le Fonds pour les frontières extérieures (Développement de l'acquis Schengen) |  | 2011-02-09 | 2010-03-20 ([RO 2010 3019](https://fedlex.data.admin.ch/eli/oc/2010/402)) |
 | [0.362.380.034](0.362.380.034%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 8 juillet 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision 2008/456/CE fixant les modalités de mise en uvre du Fonds pour les frontières extérieures (Développement de l'acquis Schengen) |  | 2011-02-09 | 2010-03-20 ([RO 2010 3021](https://fedlex.data.admin.ch/eli/oc/2010/403)) |
 | [0.362.380.035](0.362.380.035%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 19 août 2009 entre la Suisse et la Communauté européenne concernant la reprise de la décision de la Commission 2009/538/CE du 10 juillet 2009 modifiant la décision 2008/456/CE fixant les modalités de mise en uvre du Fonds pour les frontières extérieures (Développement de l'acquis Schengen) |  | 2011-02-09 | 2010-03-20 ([RO 2010 3023](https://fedlex.data.admin.ch/eli/oc/2010/404)) |
+| [0.362.380.037](0.362.380.037%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision n<sup>o</sup> 574/2007/CE portant création du Fonds pour les frontières extérieures pour la période 2007 à 2013 (Développement de l'acquis Schengen) |  | 2011-02-09 | 2010-03-20 ([RO 2010 3027](https://fedlex.data.admin.ch/eli/oc/2010/406)) |
