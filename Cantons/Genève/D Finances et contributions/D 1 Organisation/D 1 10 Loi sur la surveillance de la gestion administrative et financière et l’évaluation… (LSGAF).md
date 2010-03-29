@@ -4,7 +4,7 @@ nr: "D 1 10"
 title: "Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques"
 short: "LSGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31607"
-version_date: "2008-09-02"
+version_date: "2010-03-30"
 type: "Loi"
 in_force_since: "2004-01-01"
 source_format: "pdf"
@@ -194,7 +194,7 @@ Il est créé une commission externe d’évaluation des politiques publiques (c
 
 - a) l’évaluation des politiques publiques du point de vue des principes de la proportionnalité et de la subsidiarité;
 - b) l’évaluation de l’organisation des administrations et entités publiques en regard des buts que le législateur leur assigne;
-- c) l’évaluation du rapport coût/utilité des prestations et des dépenses consenties par rapport aux effets escomptés. 3 La commission d’évaluation peut engager de son propre chef un projet d’évaluation, après en avoir informé le Conseil d’Etat et avoir discuté avec lui le but, la portée et les modalités d’exécution du mandat. Elle en informe également la commission de contrôle de gestion et la commission des finances.
+- c) l’évaluation du rapport coût/utilité des prestations et des dépenses consenties par rapport aux effets escomptés. 3 La commission d’évaluation peut engager de son propre chef un projet d​évaluation après en avoir informé le Conseil d​Etat et avoir discuté avec lui le but, la portée et les modalités d​exécution du mandat. Elle en informe également la commission de contrôle de gestion et la commission des finances. Les mandats qui lui seraient confiés par le Conseil d​Etat ou les commissions des finances ou de contrôle de gestion sont prioritaires au niveau de leur traitement.(11)
 
 ### Art. 29(8) Relations avec les autorités <a id="art-29"></a>
 
@@ -291,3 +291,4 @@ n.t. : chap. I à IV, art. 1 à 33
 | 9. n.t. : 2/3 | 17.03.2006 | 16.05.2006 |
 |---|---|---|
 | 10. n.t. : 11/b | 26.06.2008 | 02.09.2008 |
+| 11. n.t. : 28/3 | 29.01.2010 | 30.03.2010 |
