@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [400.91](400.91%20CONCORDAT%20sur%20la%20coordination%20scolaire%20%28C-CS%29.md) | CONCORDAT sur la coordination scolaire | C-CS | 1971-06-09 | 1971-06-09 |
-| [400.93](400.93%20CONVENTION%20entre%20la%20R%C3%A9publique%20et%20Canton%20de%20Gen%C3%A8ve%20et%20le%20Canton%20de%20Vaud%20relative%E2%80%A6%20%28C-GE-Chavannes%29.md) | CONVENTION entre la République et Canton de Genève et le Canton de Vaud relative à la scolarisation des élèves domiciliés sur le territoire de la commune de Chavannes-des-Bois | C-GE-Chavannes | 1986-02-05 | 1986-02-05 |
 | [400.94](400.94%20ACCORD%20INTERCANTONAL%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%27%C3%A9tudes%20%28A-RDFE%29.md) | ACCORD INTERCANTONAL sur la reconnaissance des diplômes de fin d'études | A-RDFE | 1995-01-01 | 2008-01-01 |
 | [400.94.3](400.94.3%20R%C3%88GLEMENT%20fixant%20les%20%C3%A9moluments%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%E2%80%A6%20%28CDS%2C%20ReCDS%29.md) | RÈGLEMENT fixant les émoluments de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) | ReCDS | 2008-01-01 | 2008-01-01 |
 | [400.95](400.95%20CONVENTION%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves%20%28C-CDE%29.md) | CONVENTION concernant le changement de domicile des élèves | C-CDE | 1907-12-07 | 1907-12-07 |
