@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2009-03-17"
+version_date: "2010-04-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -63,11 +63,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 6 Département <a id="art-6"></a>
 
-1 Le département en charge de la santé (ci-après : département) met en œuvre la politique cantonale de la santé. A ce titre, il pourvoit à l’exécution des conventions internationales, du droit fédéral, des conventions intercantonales et de la législation cantonale dans le domaine de la santé. 2 Il exerce la surveillance dans le domaine de la santé. Il peut procéder et faire procéder aux inspections et contrôles nécessaires. 3 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi ainsi que toutes celles qui ne relèvent pas d’un autre organe de l’Etat conformément aux législations fédérale et cantonale en la matière. 4 Le département dispose à cet effet de la direction générale de la santé, comprenant le médecin, le pharmacien et le chimiste cantonal. 5 Il collabore avec les départements dont les tâches et les activités peuvent avoir une influence sur la santé.
+1 Le département chargé de la santé (ci-après : département) met en œuvre la politique cantonale de la santé. A ce titre, il pourvoit à l’exécution des conventions internationales, du droit fédéral, des conventions intercantonales et de la législation cantonale dans le domaine de la santé. 2 Il exerce la surveillance dans le domaine de la santé. Il peut procéder et faire procéder aux inspections et contrôles nécessaires. 3 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi ainsi que toutes celles qui ne relèvent pas d’un autre organe de l’Etat conformément aux législations fédérale et cantonale en la matière. 4 Le département dispose à cet effet de la direction générale de la santé, comprenant le médecin, le pharmacien et le chimiste cantonal. 5 Il collabore avec les départements dont les tâches et les activités peuvent avoir une influence sur la santé.
 
 ### Art. 7 Délégation de tâches d’exécution <a id="art-7"></a>
 
-1 Le département peut déléguer, notamment sous forme de mandat de prestations, des tâches d’exécution de la présente loi à des organismes publics ou privés, son pouvoir de décision étant réservé. 2 Le mandat de prestations précise les tâches d’exécution déléguées, leur mode de financement, compte tenu de la planification sanitaire cantonale, et les instruments de mesure permettant leur évaluation. Sa durée de validité, renouvelable, ne doit en principe pas dépasser quatre ans. 3 L’organisme mandaté doit fournir au département un rapport périodique sur son activité ainsi que toutes les informations utiles permettant de contrôler le bon déroulement du mandat, notamment la qualité des prestations fournies et leur caractère efficace, adéquat et économique. 4 Le département peut révoquer le mandat lorsque l’organisme mandaté ne remplit pas ses obligations. En cas de dol ou de négligence grave, il peut exiger le remboursement de tout ou partie des montants versés.
+1 Le département peut déléguer, notamment sous forme de mandat de prestations, des tâches d’exécution de la présente loi à des organismes publics ou privés, son pouvoir de décision étant réservé. 2 Le mandat de prestations précise les tâches d’exécution déléguées, leur mode de financement, compte tenu de la planification sanitaire cantonale, et les instruments de mesure permettant leur évaluation. Sa durée de validité, renouvelable, ne doit en principe pas dépasser 4 ans. 3 L’organisme mandaté doit fournir au département un rapport périodique sur son activité ainsi que toutes les informations utiles permettant de contrôler le bon déroulement du mandat, notamment la qualité des prestations fournies et leur caractère efficace, adéquat et économique. 4 Le département peut révoquer le mandat lorsque l’organisme mandaté ne remplit pas ses obligations. En cas de dol ou de négligence grave, il peut exiger le remboursement de tout ou partie des montants versés.
 
 ### Art. 8 Direction générale de la santé <a id="art-8"></a>
 
@@ -565,7 +565,7 @@ Le département encourage le développement de systèmes d’assurance qualité,
 - e) participe à l’établissement des statistiques et des autres moyens de mesures nécessaires à la réalisation et à l’évaluation de la planification sanitaire cantonale;
 - f) garantit, s’il y a lieu, la fourniture adéquate en médicaments.
 
-3 L’autorisation d’exploitation indique la mission de l’institution de santé. Elle peut fixer un nombre maximal de personnes que l’institution peut prendre en charge. 4 Le Conseil d'Etat définit, selon la nature des prestations offertes, pour chaque catégorie d'institution, les conditions spécifiques d'octroi de l'autorisation d'exploitation qui visent notamment l'aménagement des locaux, l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger le département de régler le détail de cette matière.
+3 L’autorisation d’exploitation indique la mission de l’institution de santé. Elle peut fixer un nombre maximal de personnes que l’institution peut prendre en charge. 4 Le Conseil d'Etat définit, selon la nature des prestations offertes, pour chaque catégorie d'institution, les conditions spécifiques d'octroi de l'autorisation d'exploitation qui visent notamment l'aménagement des locaux, l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger le département de régler le détail de cette matière. 5 L'autorisation d'exploitation relative aux établissements médico-sociaux mentionnés par l'article 100, alinéa 2, lettre b, est accordée par l'autorité compétente en vertu de la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, sur la base du préavis du département attestant du respect des exigences découlant de la présente loi.(5)
 
 ### Art. 102 Autorisation d’assistance pharmaceutique <a id="art-102"></a>
 
@@ -820,3 +820,6 @@ Modifications et commentaires :
 | 4. n. : 71A, 72A, ( d. : 80 >> 80A) 80, 123/3, 124/4, 133A; | 19.09.2008 | 25.11.2008 |
 
 n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3; a. : 75/1d, 76, 77
+
+| 5. n. : 101/5 | 04.12.2009 | 01.04.2010 |
+|---|---|---|
