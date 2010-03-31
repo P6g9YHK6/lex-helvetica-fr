@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [413.01](413.01%20Loi%20sur%20la%20formation%20professionnelle%20%28LVLFPr%29.md) | Loi sur la formation professionnelle | LVLFPr | 2001-08-01 | 2009-08-01 |
+| [413.01](413.01%20Loi%20sur%20la%20formation%20professionnelle%20%28LVLFPr%29.md) | Loi sur la formation professionnelle | LVLFPr | 2001-08-01 | 2010-04-01 |
 | [413.01.1](413.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle%20%28RLVLFPr%29.md) | Règlement d'application de la loi du 19 septembre 1990 sur la formation professionnelle | RLVLFPr | 2005-01-01 | 2006-08-01 |
 | [413.01.2](413.01.2%20R%C3%A8glement%20concernant%20l%27assurance-maladie%20et%20accidents%20des%20apprentis%20%28RAMAA%29.md) | Règlement concernant l'assurance-maladie et accidents des apprentis | RAMAA | 1994-08-01 | 1994-08-01 |
 | [413.01.3](413.01.3%20R%C3%A8glement%20sur%20la%20formation%20d%27employ%C3%A9%28e%29%20en%20%C3%A9conomie%20familiale%20%28RFEEF%29.md) | Règlement sur la formation d'employé(e) en économie familiale | RFEEF | 2000-07-01 | 2000-07-01 |
