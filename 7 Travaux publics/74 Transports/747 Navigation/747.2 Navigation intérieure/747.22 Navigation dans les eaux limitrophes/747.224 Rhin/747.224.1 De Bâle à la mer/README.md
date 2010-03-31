@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2009-12-01 ([RO 2009 1269](https://fedlex.data.admin.ch/eli/oc/2009/200)) |
+| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2010-04-01 ([RO 2010 587](https://fedlex.data.admin.ch/eli/oc/2010/87)) |
 | [747.224.111.1](747.224.111.1%20Ordonnance%20mettant%20en%20vigueur%20le%20r%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Ordonnance du 10 juin 1994 mettant en vigueur le règlement de police pour la navigation du Rhin |  | 1995-01-01 | 2008-01-01 ([RO 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.111.2](747.224.111.2%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin |  | 1995-10-01 | 2007-01-01 ([RO 2006 3043](https://fedlex.data.admin.ch/eli/oc/2006/472)) |
 | [747.224.121](747.224.121%20R%C3%A8glement%20des%20patentes%20pour%20la%20navigation%20sur%20le%20Rhin%20%28R%C3%A8glement%20des%20patentes%20du%20Rhin%29%20%282007%29.md) | Règlement des patentes pour la navigation sur le Rhin du 31 mai 2007 (Règlement des patentes du Rhin) |  | 2008-04-01 | 2009-10-01 ([RO 2009 3561](https://fedlex.data.admin.ch/eli/oc/2009/446)) |
