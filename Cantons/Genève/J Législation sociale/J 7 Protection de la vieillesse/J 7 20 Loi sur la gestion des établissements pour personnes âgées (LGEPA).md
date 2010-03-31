@@ -4,332 +4,281 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2009-01-13"
+version_date: "2010-04-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi relative aux établissements médico-sociaux accueillant des personnes âgées (LEMS)
+# Loi sur la gestion des établissements pour personnes âgées (LGEPA)
 
 Tableau historique
 
-du 3 octobre 1997
+du 4 décembre 2009
 
-(Entrée en vigueur : 1er janvier 1998)
+(Entrée en vigueur : 1er avril 2010)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-## Chapitre I Principes généraux et organisation
+## Chapitre I Dispositions générales
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-L’Etat encourage, dans le cadre de la politique de la santé et de la planification sanitaire cantonale, la construction et l’exploitation d’établissements médico-sociaux destinés à l’accueil et à l’hébergement de personnes âgées (ci-après : établissements médico-sociaux).
+La présente loi vise à assurer, à toutes les personnes âgées, des conditions d'accueil, d'hébergement et de soins de qualité dans les établissements médico-sociaux, subventionnés et reconnus d'utilité publique, ainsi que dans les résidences pour personnes âgées.
 
-### Art. 2 Définition <a id="art-2"></a>
+### Art. 2 But <a id="art-2"></a>
 
-Soumis à autorisation cantonale et placés sous la responsabilité d’un directeur et d’un médecin-répondant, les établissements médico-sociaux accueillent, pour des séjours temporaires ou durables, des personnes âgées dont l’état de santé, physique ou mentale, sans justifier un traitement hospitalier, exige des aides, des contrôles ou des soins.
+La présente loi a pour but de définir :
 
-### Art. 3 Buts <a id="art-3"></a>
+- a) les conditions de délivrance des autorisations d'exploitation et les modalités de surveillance des établissements médico-sociaux et des résidences pour personnes âgées;
+- b) les conditions d'octroi de la subvention et les modalités d'organisation générale des établissements médico-sociaux.
 
-La présente loi a pour buts de définir :
+### Art. 3 Champ d'application <a id="art-3"></a>
 
-- a) l’organisation générale et la surveillance des établissements médico-sociaux;
-- b) les conditions de délivrance des autorisations d’exploitation;
-- c) les conditions d’octroi des subventions d’investissement et de fonctionnement;
-- d) la composition et les compétences de la commission cantonale des établissements médico-sociaux.
+1 Les établissements médico-sociaux sont régis par le chapitre II de la présente loi qui définit les conditions d'octroi de l'autorisation d'exploitation et de subventionnement ainsi que leur surveillance. 2 Les résidences pour personnes âgées sont régies par le chapitre III de la présente loi qui définit les conditions d'octroi de l'autorisation d'exploitation ainsi que leur surveillance.
 
-### Art. 4 Champ d’application <a id="art-4"></a>
+## Chapitre II Etablissements médico-sociaux
 
-Sont soumis à la présente loi les établissements médico-sociaux situés sur le territoire du canton accueillant à titre onéreux des personnes âgées.
+## Section 1 Définitions et compétences cantonales
+
+### Art. 4 Définition <a id="art-4"></a>
+
+1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l'assurance vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier. 2 Les établissements peuvent, moyennant une dérogation du département de la solidarité et de l'emploi (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
 
 ### Art. 5 Compétences cantonales <a id="art-5"></a>
 
-Afin d’assurer à toutes les personnes âgées des conditions d’accueil de qualité à des conditions financièrement supportables, le Conseil d’Etat :
+1 Le Conseil d'Etat :
 
-- a) veille à la planification quantitative et qualitative des places offertes par les établissements médico-sociaux;
-- b) s’assure de la complémentarité et de la coordination des activités des établissements médico-sociaux avec les autres modes, hospitalier et domiciliaire, publics et privés, de prise en charge des personnes âgées;
-- c) contribue, par des subventions cantonales, au bon fonctionnement des établissements;
-- d) organise la surveillance et le contrôle des établissements médico-sociaux;
-- e) prend toute mesure utile à l’amélioration de la qualité des prestations fournies par les établissements médico-sociaux.
+- a) s'assure de la complémentarité et de la coordination des activités des établissements avec les autres modes, hospitalier et domiciliaire, de prise en charge des personnes âgées;
+- b) définit les standards de construction et d'équipement;
+- c) fixe la procédure d'octroi des autorisations d'exploitation;
+- d) définit les règles de fixation des prix de pension;
+- e) propose un processus d'information et d'attribution des lits disponibles ainsi que la coordination des démarches administratives;
+- f) organise la surveillance;
+- g) prend toute mesure utile à l'amélioration de la qualité et de l'efficience des prestations fournies. 2 Le département peut confier à des tiers des prestations d'expertise, de support, de coordination ou de formation à l'intention des établissements en consultant préalablement ceux-ci.
 
-### Art. 6 Commission cantonale <a id="art-6"></a>
+## Section 2 Autorisations d'exploitation
 
-1 Dans l’accomplissement de ses tâches, le Conseil d’Etat est assisté par une commission cantonale des établissements médico-sociaux (ci-après : la commission). 2 La commission se compose de 16 membres, soit :
+### Art. 6 Principe <a id="art-6"></a>
 
-- a) 2 représentants de l’administration cantonale (département de la solidarité et de l’emploi et département des constructions et des technologies de l’information); (8)
-- b) 3 représentants de la Fédération genevoise des établissements médico-sociaux;
-- c) 3 représentants du personnel employé par les établissements médico-sociaux, élus en appliquant par analogie les dispositions relatives à l’élection des représentants du personnel au conseil d’administration des Hôpitaux universitaires de Genève;
-- d) 2 représentants des associations réunissant des personnes âgées ou leurs familles;
-- e) 1 représentant de l’Association des médecins de Genève;
-- f) 1 représentant de la Fédération des services privés d’aide et de soins à domicile de Genève;
-- g) 1 représentant du comité de direction des Hôpitaux universitaires de Genève;
-- h) 1 représentant de la Fédération genevoise des assureurs-maladie;
-- i) 2 représentants des services sociaux, privés et publics, s’occupant de personnes âgées. 3 La commission est présidée par le conseiller d’Etat chargé du département de la solidarité et de l’emploi (ci-après : département) ou son représentant. 4 Les membres de la commission sont nommés par le Conseil d’Etat pour la durée de la législature. 5 La commission élit un bureau, chargé des affaires courantes, formé, outre le président, d’un vice-président, d’un secrétaire et d’un membre. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s’adjoindre des experts avec voix consultative. 6 Le secrétariat de la commission est assuré par le département.
+Tout établissement soumis à la présente loi doit être au bénéfice d'une autorisation d'exploitation, et ce conformément à l'article 101 de la loi sur la santé, du 7 avril 2006.
 
-### Art. 7 Compétences <a id="art-7"></a>
+### Art. 7 Conditions d'octroi <a id="art-7"></a>
 
-La commission :
+1 Une autorisation préalable est requise avant le lancement de tout projet :
 
-- a) assiste le Conseil d’Etat dans l’élaboration et la mise en œuvre de la politique relative aux établissements médico-sociaux;
-- b) veille au bon fonctionnement des établissements médico-sociaux;
-- c) s’assure du respect des conditions mises à l’octroi des subventions;
-- d) donne son préavis sur les documents soumis à l’approbation du Conseil d’Etat;
-- e) propose toute mesure utile à l’amélioration des prestations offertes par les établissements médico-sociaux.
+- a) de nouvel établissement ou de création de nouveaux lits;
+- b) de transformation conséquente d'un établissement existant. 2 L'autorisation d'exploitation est délivrée à la personne morale qui :
+- a) est reconnue en tant qu'établissement médico-social au sens de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, en conformité avec les besoins de la planification cantonale;
+- b) présente un projet institutionnel conforme aux directives des départements compétents;
+- c) dispose de locaux appropriés, répondant aux conditions légales d'hygiène, de salubrité et de sécurité;
+- d) fournit des prestations d'hébergement, de restauration, de soins, d'animation et d'administration conformes aux normes définies par les départements compétents. 3 L'autorisation d'exploitation est délivrée, contre émolument, par le département, sur la base du préavis de l'autorité compétente en vertu de la loi sur la santé, du 7 avril 2006.
 
-## Chapitre II Autorisation d’exploitation
+### Art. 8 Obligations <a id="art-8"></a>
 
-### Art. 8(9) Principe <a id="art-8"></a>
+Chaque établissement au bénéfice d'une autorisation d'exploitation est tenu notamment :
 
-Tout établissement médico-social soumis à la présente loi doit être au bénéfice d’une autorisation d’exploitation et ce, conformément à l’article 101 de la loi sur la santé, du 7 avril 2006.
+- a) de respecter les dispositions de la présente loi et de son règlement d'application, ainsi que toute autre disposition légale applicable;
+- b) de conclure un contrat de prestations, tenant compte des spécificités de chaque structure juridique, avec le département;
+- c) d’appliquer le contrat-type d'accueil des résidants;
+- d) de tenir une comptabilité financière et analytique selon les normes comptables fixées par le département et la législation cantonale et fédérale.
 
-### Art. 9 Conditions <a id="art-9"></a>
+### Art. 9 Retrait <a id="art-9"></a>
 
-L’autorisation d’exploitation est délivrée au requérant qui réunit les conditions énoncées à l’article 101 de la loi sur la santé, du 7 avril 2006, et qui, en conformité avec la planification sanitaire cantonale :(9) a) met à disposition des locaux appropriés, répondant aux conditions légales d’hygiène, de salubrité et de sécurité, permettant aussi bien de vivre dans la tranquillité que de participer à une vie communautaire;
+1 L'autorisation d'exploitation peut être suspendue, retirée ou modifiée par le département pour des motifs d'intérêt public, en particulier lorsque les conditions d'octroi ou les obligations de l'établissement ne sont plus respectées. 2 Le département veille à ce que l'accueil des résidants soit garanti dans d'autres établissements.
 
-- b) applique le contrat-type d’accueil des pensionnaires fixé selon les principes définis par la commission et approuvé par le département;
-- c) fournit une alimentation, saine et variée, et des prestations hôtelières correspondant à l’état de santé des pensionnaires;
-- d) offre aux pensionnaires, selon les nécessités, une surveillance, des soins et une aide aux actes de la vie quotidienne, comprenant un appui administratif, notamment pour l’obtention de toutes les prestations sociales auxquelles ils peuvent prétendre;
-- e) offre une animation et propose des activités de loisirs;
-- f) engage un directeur;
-- g) nomme un médecin-répondant;
-- h) affecte à la prise en charge des pensionnaires le personnel nécessaire en nombre et en qualification, rémunéré conformément aux conventions collectives ou, à défaut, aux normes équivalentes en vigueur dans les EMS, pour assurer la totalité des prestations nécessaires aux pensionnaires et qui sont prodiguées par : 1° les services de l’hôtellerie, de la technique et de l’administration, 2° le service de l’animation socio-culturelle, 3° le service des soins infirmiers, 4° les autres professionnels de la santé, notamment les ergothérapeutes, les physiothérapeutes, les psychomotriciens, les logopédistes, les diététiciens, les laborantins; ces derniers peuvent avoir le statut d’indépendants, si les besoins de l’établissement ne justifient pas un engagement, même à temps partiel;(11)
-- i) offre au personnel une formation et un perfectionnement adéquats;
-- j) fournit au département un rapport annuel sur le fonctionnement de l’établissement.
+### Art. 10 Fermeture <a id="art-10"></a>
 
-### Art. 10 Contenu <a id="art-10"></a>
+1 La fermeture, provisoire ou définitive, d'un établissement décidée par l'exploitant doit être annoncée préalablement au département. 2 Elle entraîne la caducité de l'autorisation d'exploitation et fait l'objet d'une décision. 3 Le département veille à ce que le détenteur de l'autorisation d'exploitation et les autres parties concernées prennent toutes les mesures utiles à l'accueil des résidants dans d'autres établissements.
 
-1 L’autorisation d’exploitation est délivrée, contre émolument, par le département à la personne, physique ou morale, qui en fait la demande et qui s’engage à remplir les conditions de la présente loi. 2 L’autorisation d’exploitation comporte :
+## Section 3 Structure des établissements
 
-- a) la raison sociale de l’établissement;
-- b) le nom du titulaire de l’autorisation;
-- c) le nom du directeur;
-- d) le nom du médecin-répondant;
-- e) le nombre de places d’accueil;
-- f) la classification des places d’accueil, établie en fonction de l’intensité de l’encadrement médico-social;
-- g) les différents types d’accueil, durables ou temporaires, possibles. 3 Faisant l’objet d’une publication officielle, l’autorisation d’exploitation est inscrite dans un registre public tenu par le département. 4 Le titulaire de l’autorisation est tenu d’informer préalablement le département de tout fait pouvant entraîner une modification des critères de l’autorisation définie à l’alinéa 2 et de l’inscription dans le registre.
+### Art. 11 Organe dirigeant <a id="art-11"></a>
 
-### Art. 11 Retrait <a id="art-11"></a>
+1 Les conseils ou comités d'établissements titulaires d'une autorisation d'exploitation ont les compétences et les responsabilités prévues par les dispositions légales correspondant à leur forme juridique respective. 2 Une même personne morale peut être responsable de plusieurs établissements.
 
-L’autorisation d’exploitation peut être suspendue ou retirée ou modifiée par le département pour des motifs d’intérêt public, en particulier lorsque les conditions de sa délivrance ne sont plus réalisées.
+### Art. 12 Direction <a id="art-12"></a>
 
-### Art. 12 Décisions <a id="art-12"></a>
+1 Les établissements sont dirigés par un directeur. 2 Ils sont placés sous la responsabilité médicale d'un médecin répondant. 3 Une direction unique pour plusieurs établissements est admise.
 
-Les décisions du département relatives à l’autorisation d’exploitation sont écrites et motivées. Elles sont rendues dans les 45 jours qui suivent le dépôt de la requête.
+### Art. 13 Directeur <a id="art-13"></a>
 
-### Art. 13 Fermeture <a id="art-13"></a>
+1 Le directeur de l'établissement doit posséder les compétences professionnelles et l'expérience requises et attestées pour la fonction. 2 Il est responsable de la gestion organisationnelle, administrative et financière de l'établissement et répond de celle-ci devant la personne morale qui détient l'autorisation d'exploitation.
 
-1 La fermeture, provisoire ou définitive, d’un établissement décidée par l’exploitant doit être annoncée préalablement au département, qui veille à ce que les pensionnaires soient accueillis dans d’autres établissements. 2 Elle entraîne la caducité de l’autorisation d’exploitation, constatée par le département.
+### Art. 14 Médecin répondant <a id="art-14"></a>
 
-### Art. 13A(5) Titulaires d’une autorisation d’exploitation <a id="art-13a"></a>
+1 Le médecin répondant de l'établissement doit être au bénéfice d'un droit de pratique dans le canton et posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente 2 Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
 
-Les personnes physiques et les conseils ou comités d’institutions titulaires d’une autorisation d’exploitation ont les compétences prévues par les dispositions légales correspondant à leur forme juridique respective, notamment les compétences de prendre toutes dispositions utiles pour répondre aux conditions de délivrance de ladite autorisation d’exploiter prévues à l’article 9.
+- a) organiser, en collaboration directe avec le directeur de l'établissement et l'infirmier-chef, le service médical, les mesures préventives et les soins, y compris les soins palliatifs;
+- b) s'assurer que les résidants bénéficient en tout temps de la prise en charge que leur état de santé requiert et exercent librement le droit de faire appel au médecin de leur choix. 3 Le médecin répondant se rend dans l'établissement aussi souvent que nécessaire. Il est tenu au courant de tout fait relevant de sa responsabilité. 4 Le médecin répondant s'entretient librement avec les résidants, leur entourage et le personnel. 5 Sa fonction fait l'objet d'un cahier des charges dont les points essentiels sont fixés par le département compétent.
 
-### Art. 14 Direction <a id="art-14"></a>
+### Art. 15 Personnel <a id="art-15"></a>
 
-1 Le directeur de l’établissement doit :
+L'établissement affecte à la prise en charge des résidants le personnel nécessaire, en nombre et en qualification, pour assurer la totalité des prestations nécessaires :
 
-- a) présenter toutes les garanties relatives à sa moralité et à sa santé;
-- b) posséder le titre professionnel ou l’expérience pratique requis pour la fonction. 2 Il est responsable, sous la haute surveillance de la personne physique ou morale qui détient l'autorisation d'exploitation, de la gestion administrative et financière de l'établissement. Il veille, en particulier, à ce que :
-- a) le personnel possède les compétences et les autorisations nécessaires, reçoive les instructions nécessaires, exécute les tâches qui lui sont confiées et bénéficie d'un encadrement approprié;
-- b) l'établissement dispose en tout temps de l'équipement nécessaire;
-- c) les pensionnaires reçoivent en tout temps les prestations requises par leur état de santé, dans le respect de leur dignité et de leur indépendance. (5)
+- a) d’hôtellerie, de la technique et de l’administration;
+- b) d’animation socioculturelle;
+- c) de soins infirmiers;
+- d) des autres professions de la santé, notamment les ergothérapeutes, les physiothérapeutes, les psychomotriciens, les logopédistes, les diététiciens, les laborantins. Ces professionnels peuvent avoir le statut d’indépendants, si les besoins de l’établissement ne justifient pas un engagement, même à temps partiel.
 
-### Art. 15 Médecin-répondant <a id="art-15"></a>
+### Art. 16 Assistance pharmaceutique <a id="art-16"></a>
 
-1 Le médecin-répondant de l’établissement doit être au bénéfice d’un droit de pratique dans le canton. 2 Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
+1 Tout établissement désirant acquérir des produits thérapeutiques directement auprès des maisons de gros doit être en possession d'une autorisation d'assistance pharmaceutique délivrée par le département compétent. 2 Celle-ci peut être accordée, sur requête, à la condition notamment que l'établissement dispose des services d'un pharmacien responsable et garantisse une gestion adéquate des médicaments. Les médicaments ainsi commandés sont destinés exclusivement aux résidants.
 
-- a) organiser, en collaboration directe avec le directeur de l’établissement et l’infirmier-chef, le service médical, les mesures préventives, et les soins, y compris les soins palliatifs;(4)
-- b) s’assurer que les pensionnaires bénéficient en tout temps de la prise en charge que leur état de santé requiert et exercent librement le droit de faire appel à tout moment au médecin de leur choix. 3 Le médecin-répondant se rend dans l’établissement aussi souvent que nécessaire. Il est tenu au courant de tout fait pouvant avoir une incidence sur son activité. 4 Le médecin-répondant s’entretient librement avec les pensionnaires, leur entourage et le personnel. 5 Sa fonction fait l’objet d’un cahier des charges écrit, dont les points essentiels sont fixés par le département.
+### Art. 17 Rapports de travail et rémunération du personnel <a id="art-17"></a>
 
-### Art. 15A(3) Assistance pharmaceutique <a id="art-15a"></a>
+1 Les rapports de travail entre les établissements et leur personnel sont régis par le droit privé. 2 L'échelle des traitements de l'ensemble du personnel suit les mêmes principes que ceux appliqués aux membres du personnel de l'Etat et des établissements hospitaliers. 3 Une convention collective de travail règle les autres questions relatives aux rapports de travail.
 
-1 Tout établissement médico-social désirant acquérir des produits thérapeutiques directement auprès des maisons de gros doit être en possession d’une autorisation d’assistance pharmaceutique délivrée par le département. 2 Celle-ci peut être accordée, sur requête, à la condition notamment que l’établissement dispose des services d’un pharmacien responsable et garantisse une gestion adéquate des médicaments. Les médicaments ainsi commandés sont destinés exclusivement aux résidants.
+### Art. 18 Formation du personnel <a id="art-18"></a>
 
-### Art. 16 Surveillance <a id="art-16"></a>
+Afin de maintenir et développer des prestations de qualité adaptées à l'évolution des besoins des résidants, chaque établissement veille à assurer une formation professionnelle et continue adéquate de son personnel. Le département veille à son financement.
 
-1 Le département veille à ce que les établissements soient visités aussi souvent que nécessaire, mais au moins 3 fois par an. 2 Il se renseigne sur la marche des établissements, l’état des pensionnaires et la manière de s’occuper d’eux. 3 Il s’assure que les conditions dont dépend l’autorisation d’exploitation soient remplies en tout temps. 4 Il procède à l’instruction des plaintes écrites qui lui sont adressées.
+## Section 4 Financement et conditions de subventionnement
 
-## Chapitre III Financement et principes de subventionnement
+### Art. 19 Financement <a id="art-19"></a>
 
-### Art. 17(1) Financement <a id="art-17"></a>
+Les revenus de l'établissement, dans le cadre de l'autorisation d'exploitation, sont notamment :
 
-Les charges financières des établissements reconnus d’utilité publique sont couvertes :
+- a) le prix de pension facturé aux résidants;
+- b) le forfait versé par les assureurs maladie;
+- c) la subvention cantonale.
 
-- a) par les prix de pension facturés aux pensionnaires et reconnus par l’Etat, qui comprennent le prix hôtelier et une contribution aux soins;
-- b) par les assureurs-maladie;
-- c) par les subventions cantonales.
+### Art. 20 Prix de pension <a id="art-20"></a>
 
-### Art. 18 Assureurs-maladie <a id="art-18"></a>
+1 Le prix de pension maximum est fixé par le département. 2 Il comprend :
 
-1 Les assureurs-maladie participent à la prise en charge des soins et des frais médico-pharmaceutiques remboursables selon la législation fédérale sur l’assurance-maladie. 2 Le Conseil d’Etat encourage la conclusion d’accords entre les assureurs-maladie et les établissements, fixant une participation financière forfaitaire aux soins et aux frais médicopharmaceutiques.
+- a) un forfait socio-hôtelier;
+- b) le loyer et/ou les charges immobilières;
+- c) les autres charges résultant d'une mission spécifique confiée par le département à l'établissement. 3 Le prix de pension peut être fixé sur une base pluriannuelle.
 
-### Art. 19(6) Subventions cantonales <a id="art-19"></a>
+### Art. 21 Assureurs maladie <a id="art-21"></a>
 
-Les subventions cantonales sont :
+Les assureurs maladie participent à la prise en charge des soins et des frais médico-pharmaceutiques remboursables selon la loi fédérale sur l'assurance-maladie, du 18 mars 1994.
 
-- a) des subventions d'investissement versées au propriétaire des murs, destinées à encourager la construction et la rénovation d'immeubles hébergeant un établissement;
-- b) des subventions de fonctionnement, versées à l'exploitant d'un établissement, destinées à participer au financement des frais d'encadrement médico-social.
+### Art. 22 Subvention cantonale <a id="art-22"></a>
 
-### Art. 20 Conditions de subventionnement <a id="art-20"></a>
+1 La subvention, versée à l'exploitant d'un établissement, est destinée à couvrir la part cantonale du financement des soins, au sens de la législation fédérale. Elle tient compte du financement des mécanismes salariaux au prorata de ce que représente la subvention de l'Etat sur le total des revenus de l'établissement. 2 Elle peut être forfaitaire et pluriannuelle. 3 La subvention estune indemnité financière régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
-1 Pour bénéficier de l’aide financière de l’Etat, les établissements doivent :
+### Art. 23 Conditions de subventionnement <a id="art-23"></a>
 
-- a) jouir de la personnalité juridique, ou dépendre d'une institution de droit public existante ou d'une personne morale sans but lucratif; (5)
-- b) faire approuver leurs statuts par l’autorité cantonale;
-- c) être au bénéfice d’un mandat de prestations, donnée par l’autorité cantonale, conformément à la législation sur l’assurance-maladie;
-- d) assurer des prestations de qualité, accessibles à chacun, sans distinction de sexe, d’âge, de nationalité ou de confession;
-- e) être membre de la Fédération genevoise des établissements médico-sociaux;
-- f) avoir une autorisation d’exploitation;
-- g) être sans but lucratif;
-- h) soumettre leur budget et leurs comptes à l’autorité cantonale;
-- i) tenir leur comptabilité et leurs statistiques conformément aux exigences de la législation fédérale sur l’assurance-maladie et aux directives de l’autorité cantonale;
-- j) appliquer les prix de pension agréés par l’autorité cantonale;
-- k) appliquer les conventions conclues entre les assureurs-maladie et les établissements, fixant une participation financière forfaitaire aux frais remboursables par l’assurancemaladie;
-- l) fournir au département tous les renseignements nécessaires à l’application de la loi;
-- m) respecter les charges et les conditions fixées à l’octroi et à l’emploi des subventions cantonales;
-- n) ne pas servir des salaires supérieurs à ceux accordés dans la fonction publique cantonale pour des fonctions similaires. (5) 2 Les établissements qui répondent aux conditions posées par l’alinéa 1 sont reconnus d’utilité publique.
+1 Pour bénéficier de la subvention cantonale, les établissements doivent cumulativement :
 
-### Art. 20A(5) Fédération genevoise des établissements médico-sociaux (FEGEMS) <a id="art-20a"></a>
+- a) être au bénéfice d'une autorisation d'exploitation et répondre aux conditions et obligations prévues dans le cadre de celle-ci;
+- b) ne pas avoir de but lucratif. 2 Le département fixe la procédure en matière de demande de subvention. 3 Les charges relatives aux activités qui se situent en dehors du cadre défini par l'autorisation d'exploitation ne peuvent pas être couvertes par les financements définis à l'article 19. Elles doivent faire l'objet d'un financement et d'un suivi comptable distinct.
 
-1 La Fédération genevoise des établissements médico-sociaux (ci-après : la FEGEMS) est une association qui regroupe les établissements subventionnés par l'Etat. 2 Elle représente les établissements auprès des autorités, des syndicats et de diverses instances. 3 Elle est partenaire de l'Etat pour une gestion efficace et de qualité des établissements. A cet effet, l'Etat est autorisé à lui déléguer des tâches spécifiques sous la forme de contrats de prestations. 4 La FEGEMS travaille en coordination avec le réseau socio-sanitaire du canton afin d'améliorer la prise en charge de la personne âgée et de favoriser des solutions harmonisées qui respectent la volonté de la personne dans toute la mesure du possible. 5 Ses autres compétences sont définies par ses statuts.
+### Art. 24 Reconnaissance d'utilité publique <a id="art-24"></a>
 
-### Art. 21 Exceptions <a id="art-21"></a>
+Les établissements subventionnés sont reconnus d'utilité publique.
 
-A titre exceptionnel, les établissements ayant un but lucratif peuvent bénéficier de l’aide financière de l’Etat pour autant :
+### Art. 25 Admission <a id="art-25"></a>
 
-- a) que le rendement des fonds investis n’excède pas la limite fixée par l’autorité cantonale en appliquant, par analogie, les dispositions de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (art. 27);
-- b) que toutes les autres conditions posées par la présente loi soient remplies.
+1 Le libre choix est garanti pour le résidant et pour l'établissement. 2 Le Conseil d'Etat veille à ce que les démarches administratives liées à l'accueil des résidants soient coordonnées entre les établissements. Il peut confier cette tâche de coordination à une structure désignée à cet effet.
 
-## Chapitre IV Subventions d’investissement
+### Art. 26 Mesures d'optimisation <a id="art-26"></a>
 
-### Art. 22(6) Conditions <a id="art-22"></a>
+Le département encourage et peut fixer des mesures visant à rationaliser la gestion des établissements, notamment par une mutualisation des ressources. Il peut, si nécessaire, édicter des dispositions et en tient compte dans la fixation de la subvention et du prix de pension.
 
-Afin d'encourager la construction et la rénovation d'établissements, l'Etat peut accorder une subvention d'investissement au propriétaire des murs destinés à héberger un établissement respectant les conditions relatives à l'autorisation d'exploitation de l'article 9, ainsi que les conditions de subventionnement de l'article 20, pour autant :
+### Art. 27 Sous-traitance <a id="art-27"></a>
 
-- a) que son projet réponde aux autres conditions posées par la législation genevoise, notamment en matière d'aménagement du territoire et de police des constructions;
-- b) qu'il dispose de fonds propres suffisants;
-- c) qu'il bénéficie, en règle générale, d'une aide communale appropriée.
+La sous-traitance est interdite lorsqu'elle contourne les dispositions de la présente loi.
 
-### Art. 23 Coûts pris en considération <a id="art-23"></a>
+### Art. 28 Organe de contrôle <a id="art-28"></a>
 
-1 Sur la base du programme de construction et du plan financier présentés, le Conseil d’Etat propose au Grand Conseil d’accorder, par une loi, une subvention d’investissement dont le montant ne peut dépasser 50% des coûts pris en considération. 2 Les coûts pris en considération sont les dépenses effectuées :
+1 Un cahier des charges spécifique pour les organes de contrôle des établissements, adapté à leur structure juridique, est établi par le département. 2 Un organe de contrôle ne peut pas exercer son contrôle sur le même établissement durant plus de 5 exercices consécutifs.
 
-- a) pour l’acquisition du terrain;
-- b) pour la construction ou la rénovation de l’établissement;
-- c) pour certains équipements spéciaux.
+## Section 5 Immobilier et investissements
 
-### Art. 24 Déductions et restitutions <a id="art-24"></a>
+### Art. 29 Entités propriétaires et exploitantes <a id="art-29"></a>
 
-1 Au cas où certains frais font l’objet de subventions en vertu d’autres législations, ces montants sont portés en déduction de la subvention. 2 Le département peut ordonner, dans les 50 ans, le remboursement de tout ou partie de la subvention lorsque l’établissement cesse son activité ou change de destination ou encore lorsque le nombre de places se réduit de manière significative, ainsi qu’en cas de vente du bien ayant fait l’objet de la subvention. Il est tenu compte de la nature du bien concerné et de sa durée d’utilisation pour déterminer le montant à restituer.(12) 3 Si la subvention a été obtenue sur la base d’allégations inexactes ou si elle n’a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être remboursée immédiatement. 4 En garantie des restitutions prévues ci-dessus, l’Etat est au bénéfice d’une hypothèque légale assimilée à celle prévue à l’article 80, alinéa 1, lettre d, chiffre 3°, de la loi d’application du code civil et du code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l’immeuble à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif. 5 Toute constitution, pendant la durée mentionnée à l’alinéa 2, d’un droit de gage sur un bien ayant fait l’objet d’une subvention doit être approuvée préalablement par le département.(12)
+1 Le propriétaire de l'infrastructure mobilière et immobilière ainsi que l'exploitant peuvent former une entité juridique unique ou des entités distinctes. 2 Toutefois, si le choix d'une entité juridique distincte n'obéit à aucun intérêt sérieusement fondé, le département peut ordonner la constitution d'une entité juridique unique ou exiger la présentation d'informations comptables consolidées. 3 Le contrat de bail ainsi que la description des charges immobilières imputables et conformes aux directives du département doivent être tenus à disposition.
 
-### Art. 25 Procédure <a id="art-25"></a>
+### Art. 30 Loyers et charges immobilières <a id="art-30"></a>
 
-Le Conseil d’Etat fixe la procédure en matière de demande de subvention d’investissement.
+1 Les loyers et charges immobilières admis se basent sur :
 
-## Chapitre V Subventions d’exploitation
+- a) les dispositions prévues par la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, appliquées par analogie, notamment en ce qui concerne le rendement des fonds propres;
+- b) les standards de construction et de transformation définis par le département. 2 Le département peut fixer, le cas échéant, des règles spécifiques.
 
-### Art. 26 Conditions <a id="art-26"></a>
+### Art. 31 Investissement <a id="art-31"></a>
 
-Afin de participer au financement des frais d’encadrement médico-sociaux, l’Etat peut accorder une subvention d’exploitation pour autant que l’établissement :
+1 L'entité propriétaire des immeubles destinés à héberger un établissement finance son investissement par le biais de loyers facturés à l'exploitant ou par les charges immobilières. 2 L'Etat peut encourager l'investissement immobilier en vue de la construction et de la transformation d'établissement selon les modalités prévues par la loi générale sur le logement et la protection des locataires du 4 décembre 1977, appliquées par analogie.
 
-- a) réponde aux conditions légales relatives à l’autorisation d’exploitation;
-- b) réponde aux conditions légales de subventionnement;
-- c) réponde aux autres conditions posées par la législation genevoise.
+## Section 6 Surveillance
 
-### Art. 27 Calcul de la subvention <a id="art-27"></a>
+### Art. 32 Surveillance <a id="art-32"></a>
 
-Sur la base du budget et des comptes présentés, le Conseil d’Etat inscrit au budget de l’Etat de Genève une subvention d’exploitation dont le montant est fixé en tenant compte du nombre de places d’accueil, de leur taux d’occupation et de l’intensité de l’encadrement médico-social.
+1 La surveillance des établissements et l'instruction des réclamations sont assurées par les départements compétents :
 
-## Chapitre VI Sanctions
+- a) en vertu de la loi sur la santé, du 7 avril 2006, pour les domaines médical et de soins;
+- b) en vertu de la présente loi pour les domaines de gestion et de gouvernance. 2 Les départements s'assurent que les conditions d'octroi de l'autorisation d'exploitation et les obligations qui en résultent sont respectées, en effectuant les contrôles nécessaires. 3 Le département assure la coordination générale de l'ensemble des mesures de surveillance et des décisions qui en résultent.
 
-### Art. 28 Généralités <a id="art-28"></a>
+## Chapitre III Résidences pour personnes âgées
 
-Le département peut prendre toutes les mesures propres à prévenir ou à faire cesser un état de fait contraire à la présente loi. En cas de besoin, il peut requérir l’intervention de la force publique.
+### Art. 33 Définition <a id="art-33"></a>
 
-### Art. 29 Sanctions <a id="art-29"></a>
+1 Les résidences pour personnes âgées (ci-après : résidences) sont des structures de séjour. 2 Les résidences peuvent avoir un but lucratif. 3 Elles ne bénéficient pas de subvention cantonale et ne figurent pas dans la planification cantonale.
+
+### Art. 34 Autorisation d'exploitation <a id="art-34"></a>
+
+1 Toute résidence soumise à la présente loi doit être au bénéfice d'une autorisation d'exploitation. 2 L'autorisation est délivrée à la personne morale :
+
+- a) qui dispose de locaux appropriés, répondant aux conditions légales d'hygiène, de salubrité et de sécurité;
+- b) qui fournit des prestations d'hébergement, de restauration et d'animation de qualité;
+- c) lorsque les professionnels de santé qui interviennent dans la résidence et qui dispensent des prestations ambulatoires sont agréés. 3 Les articles 9 et 10 de la présente loi sont applicables.
+
+### Art. 35 Surveillance <a id="art-35"></a>
+
+La surveillance des résidences et l'instruction des réclamations sont assurées par le département compétent en vertu de la loi sur la santé, du 7 avril 2006, pour les domaines médical et de soins.
+
+## Chapitre IV Contentieux
+
+### Art. 36 Sanctions et mesures <a id="art-36"></a>
+
+1 Les départements prennent toutes les sanctions et mesures propres à prévenir ou à faire cesser un état de fait contraire à la présente loi ou à ses dispositions d'exécution dans leurs domaines de compétence. 2 Le département assure la coordination générale de l'ensemble des sanctions et mesures. 3 Il peut, le cas échéant, suspendre le versement de la subvention.
+
+### Art. 37 Nature des sanctions <a id="art-37"></a>
 
 1 Les sanctions administratives suivantes peuvent être prononcées par le département :
 
-- a) l’avertissement;
-- b) l’amende jusqu’à 60 000 F;
-- c) la limitation de l’autorisation d’exploiter;
-- d) le retrait, temporaire ou définitif, de l’autorisation d’exploiter. 2 L’amende est cumulable avec les autres sanctions. 3 Sont passibles des sanctions prévues à l’alinéa 1 :
-- a) les titulaires de l’autorisation d’exploiter;
-- b) les directeurs d’établissements;
-- c) les médecins-répondants.
+- a) l'avertissement;
+- b) l'amende jusqu'à 60 000 F;
+- c) la limitation de l'autorisation d'exploitation;
+- d) le retrait, temporaire ou définitif, de l'autorisation d'exploitation. 2 L'amende est cumulable avec les autres sanctions. 3 Sont passibles des sanctions prévues à l'alinéa 1 :
+- a) les titulaires de l'autorisation d'exploiter;
+- b) les directeurs d'établissements;
+- c) les médecins répondants.
 
-### Art. 30 Réclamation <a id="art-30"></a>
+### Art. 38 Voies de droit <a id="art-38"></a>
 
-1 Les décisions du département prises en application de la présente loi peuvent faire l’objet d’une réclamation, adressée par écrit, dans les 30 jours qui suivent la notification, au département. 2 La décision sur réclamation du département est écrite et motivée. Elle est rendue dans le délai d’un mois au maximum à partir de la réception de la réclamation. Elle mentionne expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé recours.
+1 Les décisions du département sont écrites, motivées et indiquent la voie de recours. 2 Elles peuvent faire l'objet d'un recours auprès du Tribunal administratif. 3 Les délais et la procédure de recours sont régis par la loi sur la procédure administrative, du 12 septembre 1985.
 
-### Art. 31(2) <a id="art-31"></a>
+## Chapitre V Dispositions finales et transitoires
 
-## [Art. 32, 33](10)
+### Art. 39 Règlement d'application <a id="art-39"></a>
 
-## Chapitre VII Dispositions finales et transitoires
+Le Conseil d'Etat fixe par règlement les dispositions nécessaires à l'application de la présente loi.
 
-### Art. 34 Règlement d’application <a id="art-34"></a>
+### Art. 40 Clause abrogatoire <a id="art-40"></a>
 
-Le Conseil d’Etat fixe par règlement les dispositions nécessaires à l’application de la présente loi.
+La loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997, est abrogée.
 
-### Art. 35 Conventions internationales et droit national <a id="art-35"></a>
+### Art. 41 Entrée en vigueur <a id="art-41"></a>
 
-Dans le cadre de l’application de la présente loi, demeurent réservées :
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-- a) les dispositions des conventions internationales relatives à l’assistance aux indigents;
-- b) les dispositions de la loi fédérale du 24 juin 1977 sur la compétence en matière d’assistance aux personnes dans le besoin;
-- c) les dispositions des concordats et directives intercantonaux relatifs à l’assistance aux personnes dans le besoin.
+### Art. 42 Dispositions transitoires <a id="art-42"></a>
 
-### Art. 36 Dispositions transitoires <a id="art-36"></a>
+Remboursement des subventions d'investissement accordées 1 Le département peut ordonner, dans les 50 ans, le remboursement de tout ou partie de la subvention octroyée conformément à la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997, lorsque :
 
-1 Jusqu’au 31 décembre 2013, le Conseil d’Etat peut ordonner le remboursement des subventions accordées en application de la loi concernant l’attribution de subventions pour la construction et la transformation de maisons d’accueil et d’immeubles avec encadrement médico-social pour personnes âgées, du 30 juin 1967, déduction faite de 4% du montant des subventions par année d’activité, lorsque :
-
-- a) la subvention n’a pas été utilisée conformément à la destination pour laquelle elle a été accordée;
-- b) la maison d’accueil ou l’immeuble locatif avec encadrement médico-social change de destination ou cesse son activité;
-- c) la subvention a été obtenue sur la base d’allégations inexactes. Modification du 27 juin 2003 2 Les salaires dont le niveau excède de plus de 10% ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont réduits pour ne pas dépasser ce 10% et bloqués jusqu'à ce que les salaires de la fonction publique aient atteint ce niveau. Ensuite, ils suivent l'évolution des salaires accordés dans la fonction publique pour des fonctions similaires. 3 Les salaires dont le niveau excède de 10% ou moins ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont bloqués jusqu'à ce que les salaires de la fonction publique aient atteint ce niveau. Ensuite, ils suivent l'évolution des salaires accordés dans la fonction publique pour des fonctions similaires. Modification du 14 novembre 2008 4 Les subventions d’investissement, octroyées avant l’entrée en vigueur de la modification de l’article 24, alinéa 2, du 14 novembre 2008, sont régies par la nouvelle teneur de cette disposition pour la partie de la subvention non encore acquise au bénéficiaire selon les anciennes règles.(12)
-
-### Art. 37 Autorisation d’exploitation <a id="art-37"></a>
-
-1 Les autorisations d’exploiter une institution pour personnes âgées accordées conformément à l’article 2 de la loi cantonale du 3 février 1967 restent valables pendant une période de six mois commençant à la date de mise en vigueur de la présente loi. 2 Les demandes d’autorisation prévues à l’article 8 doivent être présentées dans le délai fixé par le département.
-
-### Art. 38 Clause abrogatoire(5) <a id="art-38"></a>
-
-Les lois suivantes sont abrogées :
-
-- a) loi sur les garanties que doivent présenter les personnes exploitant des institutions, pensions, homes, foyers d’accueil, destinés spécialement aux personnes âgées, du 3 février 1967;
-- b) loi concernant l’attribution de subventions pour la construction et la transformation de maisons d’accueil et d’immeubles avec encadrement médico-social pour personnes âgées, du 30 juin 1967.
-
-### Art. 39(7) Evaluation <a id="art-39"></a>
-
-Les effets de la présente loi sont évalués par une instance extérieure désignée par le Conseil d’Etat. Tous les cinq ans, en septembre, le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation qui doit porter sur les aspects qualitatifs et le contrôle de l'Etat, ainsi que sur les aspects financiers et de gestion des établissements médico-sociaux.
-
-### Art. 40(5) Entrée en vigueur <a id="art-40"></a>
-
-La présente loi entre en vigueur le 1 er janvier 1998.
+- a) l'établissement cesse son activité;
+- b) l'établissement change de destination;
+- c) le nombre de places se réduit de manière significative;
+- d) le bien ayant fait l'objet de la subvention est vendu. 2 Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer. 3 Toute constitution, pendant la durée mentionnée à l'alinéa 1, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département. 4 Les subventions d'investissement octroyées avant l'entrée en vigueur de la modification du 14 novembre 2008 de l'article 24, alinéa 2, de la loi relative aux établissements médicosociaux accueillant des personnes âgées, du 3 octobre 1997, sont régies par la présente disposition pour la partie de la subvention non encore acquise au bénéficiaire selon les anciennes règles. Loyers actuels 5 Le département règle le cadre de calcul applicable aux loyers et charges dédiés aux immeubles, sur la base de l'article 30 de la présente loi. Autorisation d'exploitation 6 Les autorisations d'exploitation accordées sur la base de la loi relative aux établissements médicaux-sociaux accueillant des personnes âgées, du 3 octobre 1997, valent autorisation d'exploitation au sens des articles 6 et suivants de la présente loi. Projets d'investissements en cours 7 Les projets de construction en cours, selon les anciennes dispositions, sont réexaminés à la lumière des dispositions prévues par la présente loi, s'agissant notamment des standards, des équipements, des prix de pension et des loyers.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
-03.10.1997 01.01.1998
+04.12.2009 01.04.2010
 
-## L relative aux établissements médico-sociaux accueillant des personnes âgées
+## L sur la gestion des établissements pour personnes âgées
 
-Modifications :
-
-| 1. n.t. : 17 | 17.12.1998 | 01.01.1999 |
-|---|---|---|
-| 2. a. : 31 | 11.06.1999 | 01.01.2000 |
-| 3. n. : 15A | 11.05.2001 | 01.09.2001 |
-| 4. n.t. : 15/2a | 22.03.2002 | 01.01.2002 |
-| 5. n. : 13A, 20/1n, 20A, 36/2-3, 39; | 27.06.2003 | 23.08.2003 |
-
-n.t. : 14/2, 20/1a, chap. VII, 38 (note), 40; a. : 41
-
-| 6. n.t. : 19, 22 | 27.06.2003 | 23.08.2003 |
-|---|---|---|
-| 7. n.t. : 39 | 17.12.2004 | 01.01.2005 |
-| 8. n.t. : rectification selon 7C/1, B 2 05 (6) | 28.02.2006 | 28.02.2006 |
-| 9. n.t. : 8, 9 phr. 1 | 07.04.2006 | 01.09.2006 |
-| 10. a. : 32, 33 | 17.11.2006 | 27.01.2007 |
-| 11. n.t. : 9/h | 11.03.2007 | 01.09.2009 |
-| 12. n. : 24/5, 36/4; n.t. : 24/2 | 14.11.2008 | 13.01.2009 |
+Modification : néant
