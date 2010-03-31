@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [900.62](900.62%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20plan%20cantonal%20de%20soutien%20en%20vue%20de%20contrer%20les%20effets%20de%20la%20crise%20dans%E2%80%A6.md) | Règlement d'exécution du plan cantonal de soutien en vue de contrer les effets de la crise dans le canton de Fribourg (assurance perte de gain pour demandeurs et demandeuses d'emploi) |  | 2009-08-01 | 2009-08-01 |
 | [900.63](900.63%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20plan%20cantonal%20de%20soutien%20en%20vue%20de%20contrer%20les%20effets%20de%20la%20crise%20dans%E2%80%A6.md) | Règlement d'exécution du plan cantonal de soutien en vue de contrer les effets de la crise dans le canton de Fribourg (formation continue dans les entreprises en réduction de l'horaire de travail) |  | 2009-08-01 | 2009-08-01 |
 | [900.64](900.64%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20plan%20cantonal%20de%20soutien%20en%20vue%20de%20contrer%20les%20effets%20de%20la%20crise%20dans%E2%80%A6.md) | Règlement d'exécution du plan cantonal de soutien en vue de contrer les effets de la crise dans le canton de Fribourg (insertion professionnelle des jeunes ayant terminé leur formation) |  | 2009-08-01 | 2009-08-01 |
+| [900.65](900.65%20R%C3%A8glement%20relatif%20%C3%A0%20la%20structure%20Seed%20capital.md) | Règlement relatif à la structure Seed capital |  | 2010-04-01 | 2010-04-01 |
