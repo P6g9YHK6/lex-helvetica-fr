@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 98](https://img.shields.io/badge/Actes-98-A3261F)
+![Actes: 99](https://img.shields.io/badge/Actes-99-A3261F)
 
 ## Actes
 
@@ -105,4 +105,5 @@
 | [0.831.109.743.12](0.831.109.743.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281997%29.md) | Arrangement administratif du 20 octobre 1997 concernant les modalités d'application de la Convention de sécurité sociale du 10 juin 1996 entre la Confédération suisse et la République tchèque |  | 1997-11-01 | 1997-11-01 ([RO 1998 2214](https://fedlex.data.admin.ch/eli/oc/1998/2215_2214_2214)) |
 | [0.831.109.763.1](0.831.109.763.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Turquie%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 1<sup>er</sup> mai 1969 entre la Suisse et la République de Turquie (avec protocole final) |  | 1972-01-01 | 1981-06-01 ([RO 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.763.11](0.831.109.763.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281970%29.md) | Arrangement administratif du 14 janvier 1970 concernant les modalités d'application de la Convention de sécurité sociale conclue entre la Suisse et la République de Turquie le 1<sup>er</sup> mai 1969 (avec annexes) |  | 1972-01-01 | 1972-01-01 ([RO 1976 591](https://fedlex.data.admin.ch/eli/oc/1976/590_591_591)) |
-| [0.831.109.818.1](0.831.109.818.1%20Convention%20avec%20la%20R%C3%A9publique%20Populaire%20F%C3%A9d%C3%A9rative%20de%20Yougoslavie%20relative%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention du 8 juin 1962 entre la Confédération suisse et la République Populaire Fédérative de Yougoslavie relative aux assurances sociales (avec protocole final) |  | 1964-03-01 | 2002-01-01 ([RO 2002 3686](https://fedlex.data.admin.ch/eli/oc/2002/568)) |
+| [0.831.109.818.1](0.831.109.818.1%20Convention%20avec%20la%20R%C3%A9publique%20Populaire%20F%C3%A9d%C3%A9rative%20de%20Yougoslavie%20relative%E2%80%A6%20%28avec%20protocole%20final%29.md) | Convention du 8 juin 1962 entre la Confédération suisse et la République Populaire Fédérative de Yougoslavie relative aux assurances sociales (avec protocole final) |  | 1964-03-01 | 2010-04-01 ([RO 2010 1203](https://fedlex.data.admin.ch/eli/oc/2010/167)) |
+| [0.831.109.818.12](0.831.109.818.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20convention%20relative%E2%80%A6%20%281963%29.md) | Arrangement administratif du 5 juillet 1963 concernant les modalités d'application de la convention relative aux assurances sociales entre la Confédération suisse et la République Populaire Fédérative de Yougoslavie (avec annexe) |  | 1964-03-01 | 2010-04-01 ([RO 2010 1203](https://fedlex.data.admin.ch/eli/oc/2010/167)) |
