@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -52,3 +52,4 @@
 | [0.362.380.035](0.362.380.035%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 19 août 2009 entre la Suisse et la Communauté européenne concernant la reprise de la décision de la Commission 2009/538/CE du 10 juillet 2009 modifiant la décision 2008/456/CE fixant les modalités de mise en uvre du Fonds pour les frontières extérieures (Développement de l'acquis Schengen) |  | 2011-02-09 | 2010-03-20 ([RO 2010 3023](https://fedlex.data.admin.ch/eli/oc/2010/404)) |
 | [0.362.380.036](0.362.380.036%20Echange%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 18 février 2009 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 81/2009 du Parlement européen et du Conseil du 14 janvier 2009 modifiant le règlement (CE) n<sup>o</sup> 562/2006 en ce qui concerne l'utilisation du système d'information sur les visas (VIS) dans le cadre du code frontières Schengen (Développement de l'acquis Schengen) |  | 2010-04-08 | 2010-04-08 ([RO 2010 3025](https://fedlex.data.admin.ch/eli/oc/2010/405)) |
 | [0.362.380.037](0.362.380.037%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision n<sup>o</sup> 574/2007/CE portant création du Fonds pour les frontières extérieures pour la période 2007 à 2013 (Développement de l'acquis Schengen) |  | 2011-02-09 | 2010-03-20 ([RO 2010 3027](https://fedlex.data.admin.ch/eli/oc/2010/406)) |
+| [0.362.380.038](0.362.380.038%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 17 décembre 2009 entre la Suisse et l'Union européenne concernant la reprise de la décision C(2009)8542 final de la Commission du 30 novembre 2009 déterminant les premières régions pour le début des activités du système d'information sur les visas (VIS) (Développement de l'acquis Schengen) |  | 2010-04-08 | 2010-04-08 ([RO 2010 3029](https://fedlex.data.admin.ch/eli/oc/2010/407)) |
