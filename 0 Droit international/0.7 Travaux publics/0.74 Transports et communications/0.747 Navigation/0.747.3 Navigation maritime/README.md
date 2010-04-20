@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.747.305.11](0.747.305.11%20Convention%20internationale%20sur%20la%20mer%20territoriale%20et%20la%20zone%20contigu%C3%AB%20%281958%29.md) | Convention internationale du 29 avril 1958 sur la mer territoriale et la zone contiguë |  | 1966-06-17 | 2004-04-26 ([RO 2004 3619](https://fedlex.data.admin.ch/eli/oc/2004/492)) |
+| [0.747.305.11](0.747.305.11%20Convention%20internationale%20sur%20la%20mer%20territoriale%20et%20la%20zone%20contigu%C3%AB%20%281958%29.md) | Convention internationale du 29 avril 1958 sur la mer territoriale et la zone contiguë |  | 1966-06-17 | 2010-04-21 ([RO 2010 2147](https://fedlex.data.admin.ch/eli/oc/2010/286)) |
 | [0.747.305.12](0.747.305.12%20Convention%20internationale%20sur%20la%20haute%20mer%20%281958%29.md) | Convention internationale du 29 avril 1958 sur la haute mer (avec annexes) |  | 1966-06-17 | 2010-04-14 ([RO 1974 682](https://fedlex.data.admin.ch/eli/oc/1974/_682_)) |
 | [0.747.305.13](0.747.305.13%20Convention%20internationale%20sur%20le%20plateau%20continental%20%281958%29.md) | Convention internationale du 29 avril 1958 sur le plateau continental |  | 1966-06-17 | 2007-08-29 ([RO 2007 4453](https://fedlex.data.admin.ch/eli/oc/2007/621)) |
 | [0.747.305.14](0.747.305.14%20Protocole%20de%20signature%20facultative%20concernant%20le%20r%C3%A8glement%20obligatoire%20des%20diff%C3%A9rends%20%281958%29.md) | Protocole de signature facultative du 29 avril 1958 concernant le règlement obligatoire des différends |  | 1966-06-17 | 2010-04-15 ([RO 2010 1711](https://fedlex.data.admin.ch/eli/oc/2010/255)) |
