@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -28,3 +28,4 @@
 | [455.1](455.1%20Ordonnance%20sur%20la%20protection%20des%20animaux%20%28OPAn%29.md) | Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn) | OPAn | 2008-09-01 | 2009-03-01 ([RO 2009 565](https://fedlex.data.admin.ch/eli/oc/2009/99)) |
 | [455.109.1](455.109.1%20Ordonnance%20du%20DFI%20sur%20les%20formations%20%C3%A0%20la%20d%C3%A9tention%20d%27animaux%20et%20%C3%A0%20la%20mani%C3%A8re%20de%20les%20traiter%E2%80%A6.md) | Ordonnance du DFI du 5 septembre 2008 sur les formations à la détention d'animaux et à la manière de les traiter (Ordonnance sur les formations en matière de protection des animaux, OFPAn) | OFPAn | 2008-10-01 | 2008-10-01 ([RO 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
 | [455.110.1](455.110.1%20Ordonnance%20de%20l%27OSAV%20sur%20la%20d%C3%A9tention%20des%20animaux%20de%20rente%20et%20des%20animaux%20domestiques%20%28Ordonnance%E2%80%A6.md) | Ordonnance de l'OSAV du 27 août 2008 sur la détention des animaux de rente et des animaux domestiques (Ordonnance sur les animaux de rente et les animaux domestiques) |  | 2008-10-01 | 2008-10-01 ([RO 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
+| [455.163](455.163%20Ordonnance%20de%20l%27OSAV%20concernant%20la%20d%C3%A9tention%20des%20animaux%E2%80%A6%20%28Ordonnance%20sur%20l%27exp%C3%A9rimentation%20animale%29.md) | Ordonnance de l'OSAV du 12 avril 2010 concernant la détention des animaux d'expérience, la production d'animaux génétiquement modifiés et les méthodes utilisées dans l'expérimentation animale (Ordonnance sur l'expérimentation animale) |  | 2010-05-01 | 2010-05-01 ([RO 2010 1479](https://fedlex.data.admin.ch/eli/oc/2010/207)) |
