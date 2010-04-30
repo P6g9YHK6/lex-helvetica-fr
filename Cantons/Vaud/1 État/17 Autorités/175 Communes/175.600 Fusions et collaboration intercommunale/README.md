@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [175.61](175.61%20Loi%20sur%20les%20fusions%20de%20communes%20%28LFusCom%29.md) | Loi sur les fusions de communes | LFusCom | 2005-02-01 | 2009-01-01 |
 | [175.611](175.611%20D%C3%A9cret%20sur%20l%27incitation%20financi%C3%A8re%20aux%20fusions%20de%20communes%20%28DIFFusCom%29.md) | Décret sur l'incitation financière aux fusions de communes | DIFFusCom | 2007-01-01 | 2010-01-01 |
+| [175.611.1](175.611.1%20R%C3%A8glement%20sur%20le%20fonds%20d%27incitation%20financi%C3%A8re%20aux%20fusions%20de%20communes%20%28RF-IFFusCom%29.md) | Règlement sur le fonds d'incitation financière aux fusions de communes | RF-IFFusCom | 2010-05-01 | 2010-05-01 |

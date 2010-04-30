@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [133.11](133.11%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-06-15 | 2009-07-01 |
+| [133.11](133.11%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-06-15 | 2010-05-01 |
 | [133.11.1](133.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20police%20cantonale%20%28RLPol%29.md) | Règlement d'application de la loi du 17 novembre 1975 sur la police cantonale | RLPol | 2003-01-01 | 2007-01-01 |
 | [133.12.1](133.12.1%20R%C3%A8glement%20fixant%20les%20frais%20dus%20pour%20certaines%20interventions%20de%20la%20police%20cantonale%20%28RE-Pol%29.md) | Règlement fixant les frais dus pour certaines interventions de la police cantonale | RE-Pol | 2004-07-01 | 2007-12-01 |
 | [133.13.1](133.13.1%20R%C3%A8glement%20%C3%A9dictant%20des%20dispositions%20relevant%20du%20droit%20du%20travail%20pour%20les%20personnes%20participant%E2%80%A6%20%28RISe%29.md) | Règlement édictant des dispositions relevant du droit du travail pour les personnes participant à une investigation secrète | RISe | 2005-11-01 | 2005-11-01 |
