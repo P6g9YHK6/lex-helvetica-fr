@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [559.61](559.61%20Arr%C3%AAt%C3%A9%20d%E2%80%99ex%C3%A9cution%20du%20concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9.md) | Arrêté d’exécution du concordat sur les entreprises de sécurité |  | 1999-01-01 | 2009-01-01 ([FR 2008_158](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1347/pdf_file)) |
 | [559.7](559.7%20Loi%20portant%20adh%C3%A9sion%20du%20canton%20de%20Fribourg%20au%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%E2%80%A6.md) | Loi portant adhésion du canton de Fribourg au concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2010-01-01 | 2010-01-01 ([FR 2009_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/599/pdf_file)) |
 | [559.71](559.71%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2010-01-01 | 2010-01-01 ([FR 2009_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/599/pdf_file)) |
+| [559.72](559.72%20Ordonnance%20organisant%20les%20mesures%20pour%20lutter%20contre%20la%20violence%20lors%20de%20manifestations%20sportives.md) | Ordonnance organisant les mesures pour lutter contre la violence lors de manifestations sportives |  | 2010-05-01 | 2010-05-01 ([FR 2010_046](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/283/pdf_file)) |
