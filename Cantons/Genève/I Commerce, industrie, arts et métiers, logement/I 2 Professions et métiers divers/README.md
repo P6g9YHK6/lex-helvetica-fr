@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -30,4 +30,5 @@
 | [I 2 43](I%202%2043%20Loi%20sur%20les%20pr%C3%AAteurs%20professionnels%2C%20les%20pr%C3%AAts%20d%27argent%20et%20l%27octroi%20de%20cr%C3%A9dits%20%28LPr%C3%AAt%29.md) | Loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits | LPrêt | 2004-01-01 | 2007-01-27 |
 | [I 2 43.01](I%202%2043.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20pr%C3%AAteurs%20professionnels%2C%20les%20pr%C3%AAts%20d%27argent%20et%20l%27octroi%E2%80%A6%20%28RPr%C3%AAt%29.md) | Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits | RPrêt | 2004-06-03 | 2007-12-01 |
 | [I 2 46.03](I%202%2046.03%20R%C3%A8glement%20relatif%20aux%20traducteurs-jur%C3%A9s%20%28RTJ%29.md) | Règlement relatif aux traducteurs-jurés | RTJ | 2004-12-14 | 2008-09-04 |
-| [I 2 49.04](I%202%2049.04%20R%C3%A8glement%20relatif%20%C3%A0%20l%27exercice%20de%20la%20prostitution%20%28RProst%29.md) | Règlement relatif à l'exercice de la prostitution | RProst | 1994-07-14 | 1994-07-14 |
+| [I 2 49](I%202%2049%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2010-05-01 | 2010-05-01 |
+| [I 2 49.01](I%202%2049.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20prostitution%20%28RProst%29.md) | Règlement d'exécution de la loi sur la prostitution | RProst | 2010-05-01 | 2010-05-01 |
