@@ -18,4 +18,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [180.05](180.05%20LOI%20sur%20les%20relations%20entre%20l%27Etat%20et%20les%20Eglises%20reconnues%20de%20droit%20public%20%28LREEDP%29.md) | LOI sur les relations entre l'Etat et les Eglises reconnues de droit public | LREEDP | 2007-01-01 | 2007-01-01 |
+| [180.05](180.05%20LOI%20sur%20les%20relations%20entre%20l%27Etat%20et%20les%20Eglises%20reconnues%20de%20droit%20public%20%28LREEDP%29.md) | LOI sur les relations entre l'Etat et les Eglises reconnues de droit public | LREEDP | 2007-01-01 | 2010-05-01 |
