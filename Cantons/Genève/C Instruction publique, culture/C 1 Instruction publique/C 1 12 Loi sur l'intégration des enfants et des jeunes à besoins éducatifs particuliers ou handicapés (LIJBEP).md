@@ -4,7 +4,7 @@ nr: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 short: "LIJBEP"
 link: "https://www.lexfind.ch/fe/de/tol/31837"
-version_date: "2010-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -71,7 +71,7 @@ Afin de garantir les meilleures chances d’autonomie à la majorité :
 
 1 Une commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés est chargée de :
 
-- a) fournir des préavis au département de l’instruction publique (ci-après : département) en matière de politique d’intégration des bénéficiaires;
+- a) fournir des préavis au département de l’instruction publique, de la culture et du sport (1) (ci-après : département) en matière de politique d’intégration des bénéficiaires;
 - b) étudier et proposer au département toute mesure de nature à favoriser l’intégration;
 - c) veiller à la coordination des efforts fournis en la matière.
 
@@ -111,4 +111,7 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 ## Lsur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (9/1a) | 18.05.2010 | 18.05.2010 |
+|---|---|---|

@@ -8,9 +8,9 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 2 05](E%202%2005%20Loi%20sur%20l%E2%80%99organisation%20judiciaire%20%28LOJ%29.md) | Loi sur l’organisation judiciaire | LOJ | 2005-07-01 | 2009-11-01 |
+| [E 2 05](E%202%2005%20Loi%20sur%20l%E2%80%99organisation%20judiciaire%20%28LOJ%29.md) | Loi sur l’organisation judiciaire | LOJ | 2005-07-01 | 2010-05-18 |
 | [E 2 05.04](E%202%2005.04%20R%C3%A8glement%20sur%20l%27assistance%20juridique%20%28RAJ%29.md) | Règlement sur l'assistance juridique | RAJ | 2003-03-01 | 2007-01-23 |
-| [E 2 05.05](E%202%2005.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20sp%C3%A9cifique%20des%20juges%20assesseurs%20du%20Tribunal%20cantonal%E2%80%A6%20%28RFTCAS%29.md) | Règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales | RFTCAS | 2005-02-03 | 2006-02-28 |
+| [E 2 05.05](E%202%2005.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20sp%C3%A9cifique%20des%20juges%20assesseurs%20du%20Tribunal%20cantonal%E2%80%A6%20%28RFTCAS%29.md) | Règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales | RFTCAS | 2005-02-03 | 2010-05-18 |
 | [E 2 05.06](E%202%2005.06%20R%C3%A8glement%20relatif%20aux%20m%C3%A9diateurs%20p%C3%A9naux%20et%20civils%20%28RM%C3%A9d%29.md) | Règlement relatif aux médiateurs pénaux et civils | RMéd | 2005-01-01 | 2005-01-01 |
 | [E 2 05.07](E%202%2005.07%20R%C3%A8glement%20fixant%20le%20nombre%20des%20juges%20assesseurs%20%C3%A0%20%C3%A9lire%20%C3%A0%20la%20commission%20cantonale%20de%20recours%E2%80%A6%20%28RCCRA%29.md) | Règlement fixant le nombre des juges assesseurs à élire à la commission cantonale de recours en matière administrative | RCCRA | 2006-01-01 | 2009-01-01 |
 | [E 2 20](E%202%2020%20Loi%20instituant%20un%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20et%20une%20Cour%20d%E2%80%99appel%20de%20la%20magistrature%20%28LCSM%29.md) | Loi instituant un conseil supérieur de la magistrature et une Cour d’appel de la magistrature | LCSM | 2004-06-01 | 2009-01-01 |

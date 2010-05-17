@@ -4,7 +4,7 @@ nr: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 short: "LSEC"
 link: "https://www.lexfind.ch/fe/de/tol/30906"
-version_date: "2009-11-03"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Sont dispensés de l'obligation de s'annoncer :
 
 ## Art. 4 Office cantonal de la population <a id="art-4"></a>
 
-1 Le département des institutions, par l'office cantonal de la population, est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
+1 Le département de la sécurité, de la police et de l’environnement (2), par l'office cantonal de la population, est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
 
 - a) de veiller à ce que toutes les personnes concernées remplissent les obligations que leur impose la présente loi;
 - b) de procéder aux contrôles nécessaires;
@@ -56,7 +56,7 @@ Les personnes qui ont l'obligation de s'annoncer doivent fournir aux communes ou
 
 ## Art. 6 Définitions <a id="art-6"></a>
 
-Domicile 1 Une personne ne peut avoir qu’un domicile. 2 Une personne est réputée avoir son domicile dans le canton lorsqu’elle y réside avec l’intention de s’y établir durablement et d’y avoir le centre de ses intérêts. Séjour 3 Sont considérées comme séjournant dans le canton les personnes qui y résident dans un but particulier et pour une durée d'au moins 3 mois consécutifs ou répartis sur une même année civile.(1) But particulier 4 Par but particulier assigné au séjour, il faut notamment entendre les études, les stages de formation, l'apprentissage ou le placement au pair dans une famille. Salariés domiciliés dans un autre canton ou à l'étranger Sont réputés salariés domiciliés dans un autre canton ou à l'étranger les salariés journaliers et ceux ne logeant que de façon temporaire dans le canton.
+Domicile 1 Une personne ne peut avoir qu’un domicile. 2 Une personne est réputée avoir son domicile dans le canton lorsqu’elle y réside avec l’intention de s’y établir durablement et d’y avoir le centre de ses intérêts. Séjour 3 Sont considérées comme séjournant dans le canton les personnes qui y résident dans un but particulier et pour une durée d'au moins 3 mois consécutifs ou répartis sur une même année civile.(1) But particulier 4 Par but particulier assigné au séjour, il faut notamment entendre les études, les stages de formation, l'apprentissage ou le placement au pair dans une famille. Salariés domiciliés dans un autre canton ou à l'étranger 5 Sont réputés salariés domiciliés dans un autre canton ou à l'étranger les salariés journaliers et ceux ne logeant que de façon temporaire dans le canton.
 
 ## Art. 7 Pièces justificatives <a id="art-7"></a>
 
@@ -80,7 +80,7 @@ Les certificats de domicile, de séjour et professionnels sont personnels; un ce
 
 ## Art. 11 Avis obligatoire <a id="art-11"></a>
 
-1 Les titulaires d'un certificat doivent communiquer aux communes ou à l'office tout changement survenant dans leur état personnel, tel que mariage, divorce, veuvage, naissance, changement de nom. 2 En outre, les communes ou l'office doivent être avisés de tout changement d'adresse. 3 Les communications doivent parvenir aux communes ou à l'office dans les 14 jours qui suivent la modification intervenue. (1)
+1 Les titulaires d'un certificat doivent communiquer aux communes ou à l'office tout changement survenant dans leur état personnel, tel que mariage, divorce, veuvage, naissance, changement de nom. 2 En outre, les communes ou l'office doivent être avisés de tout changement d'adresse. 3 Les communications doivent parvenir aux communes ou à l’office dans les 14 jours qui suivent la modification intervenue. (1)
 
 ## Art. 12 Dispositions pénales <a id="art-12"></a>
 
@@ -92,7 +92,7 @@ Les certificats de domicile, de séjour et professionnels sont personnels; un ce
 - d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 - e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
 
-2 Le département des institutions prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+2 Le département de la sécurité, de la police et de l’environnement (2) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
 
 ## Art. 13 Dispositions d'exécution et émoluments <a id="art-13"></a>
 
@@ -118,5 +118,6 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Modifications :
 
-| 1. n.t. : 1/2, 2 6/3, 11/3 | 03.04.2009 | 03.11.2009 |
+| 1. n.t. : 1/2, 2, 6/3, 11/3 | 03.04.2009 | 03.11.2009 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 18.05.2010 | 18.05.2010 |

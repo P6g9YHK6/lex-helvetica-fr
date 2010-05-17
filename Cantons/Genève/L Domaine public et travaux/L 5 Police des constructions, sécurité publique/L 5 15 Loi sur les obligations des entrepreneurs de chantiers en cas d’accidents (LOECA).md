@@ -4,7 +4,7 @@ nr: "L 5 15"
 title: "Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents"
 short: "LOECA"
 link: "https://www.lexfind.ch/fe/de/tol/31528"
-version_date: "2006-02-28"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents(1) (LOECA)
 
-Tableau historique
+## Tableau historique
 
 du 26 juin 1878
 
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Article unique
 
-Tout entrepreneur est tenu d’avertir immédiatement l’autorité locale compétente de chaque accident survenu dans son chantier; cette autorité doit procéder sans délai à une enquête d’office sur les causes et les circonstances de l’accident et en informer tout de suite le département des institutions.(3)
+Tout entrepreneur est tenu d’avertir immédiatement l’autorité locale compétente de chaque accident survenu dans son chantier; cette autorité doit procéder sans délai à une enquête d’office sur les causes et les circonstances de l’accident et en informer tout de suite le département de la sécurité, de la police et de l’environnement(4).
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -40,3 +40,4 @@ Création du RSG
 | 2. n.t. : dénomination du département (article unique) | 28.04.1994 | 25.06.1994 |
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (article unique) | 28.02.2006 | 28.02.2006 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (article unique) | 18.05.2010 | 18.05.2010 |
