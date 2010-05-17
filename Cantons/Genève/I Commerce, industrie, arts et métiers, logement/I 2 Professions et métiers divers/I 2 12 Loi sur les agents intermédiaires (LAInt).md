@@ -4,7 +4,7 @@ nr: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2007-01-27"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -29,7 +29,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a) agents en fonds de commerce;
 - b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
 
-2 Le Conseil d’Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu’il soit constamment tenu à jour et publié chaque année par les soins du département des institutions(7) (ci-après : département).
+2 Le Conseil d’Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu’il soit constamment tenu à jour et publié chaque année par les soins du département de la sécurité, de la police et de l’environnement(9) (ci‑après : département).
 
 ### Art. 2 Principe de l’autorisation <a id="art-2"></a>
 
@@ -122,7 +122,7 @@ Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un 
 
 - a) l’avertissement, oral ou écrit;
 - b) le blâme écrit;
-- c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation, pour une durée de trois mois à trois ans;
+- c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation, pour une durée de 3 mois à 3 ans;
 - d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
 
 3 Aucune sanction ne peut être prononcée sans que le fautif ait été préalablement entendu par le conseiller d’Etat chargé du département ou dûment convoqué par ce dernier. 4 La suspension et la destitution sont subordonnées à ratification par le Conseil d’Etat. Elles sont publiées dans la Feuille d’avis officielle.
@@ -154,3 +154,4 @@ Modifications :
 | 6. n.t. : 17/2; a. : 12A, 16A, 17/3 | 11.06.1999 | 01.01.2000 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |
 | 8. n.t. : 5/1 | 17.11.2006 | 27.01.2007 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 18.05.2010 | 18.05.2010 |
