@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil et du code des obligations"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2009-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -191,9 +191,9 @@ Dans tous les cas prévus par le code civil ou le code des obligations qui ne so
 
 ### Chapitre II Autres autorités
 
-#### Art. 11(11) Département des institutions(37) <a id="art-11"></a>
+#### Art. 11(11) Département de la sécurité, de la police et de l’environnement (48) <a id="art-11"></a>
 
-1 Le département des institutions(37) est compétent pour les avis concernant les enfants trouvés (art. 46 du code civil); 2 Il est également compétent pour :
+1 Le département de la sécurité, de la police et de l’environnement (48) est compétent pour les avis concernant les enfants trouvés (art. 46 du code civil); 2 Il est également compétent pour :
 
 - a) la défense de pénétrer, de circuler ou de stationner sur le fonds d’autrui (art. 641 et 699 du code civil);
 - b) les mesures concernant les choses trouvées (art. 720 à 722 du code civil).
@@ -202,7 +202,7 @@ Dans tous les cas prévus par le code civil ou le code des obligations qui ne so
 
 #### Art. 11A(3) Surveillance des fondations et des institutions de prévoyance <a id="art-11a"></a>
 
-1 L’autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances. (19) 2 Le Conseil d’Etat fixe par règlement les modalités de cette surveillance. 3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86 a du code civil), ainsi que pour prononcer leur dissolution (art. 88 du code civil). Il peut déléguer sa compétence au conseiller d'Etat en charge du département des finances.(38)
+1 L’autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances. (19) 2 Le Conseil d’Etat fixe par règlement les modalités de cette surveillance. 3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86 a du code civil), ainsi que pour prononcer leur dissolution (art. 88 du code civil). Il peut déléguer sa compétence au conseiller d'Etat chargé du département des finances.(38)
 
 #### Art. 11B(3) Emoluments <a id="art-11b"></a>
 
@@ -216,9 +216,9 @@ Les services compétents pour prendre les mesures de protection des mineurs sont
 
 Le service cantonal d’avance et de recouvrement des pensions alimentaires est l’office prévu aux articles 131 et 290 du code civil.
 
-#### Art. 13(36) Département de l’instruction publique <a id="art-13"></a>
+#### Art. 13(36) Département de l’instruction publique, de la culture et du sport (48) <a id="art-13"></a>
 
-1 Le département de l'instruction publique est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, code civil). 2 Le département de l'instruction publique est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, code civil). 3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268 c, al. 3, code civil).
+1 Le département de l’instruction publique, de la culture et du sport (48) est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, code civil). 2 Le département de l’instruction publique, de la culture et du sport (48) est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, code civil). 3 Le département de l’instruction publique, de la culture et du sport (48) est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268 c, al. 3, code civil).
 
 #### Art. 14(39) Privation de liberté à des fins d’assistance <a id="art-14"></a>
 
@@ -247,7 +247,7 @@ Un conseiller d’Etat délégué est l’autorité compétente dans les cas sui
 
 #### Art. 17 Caisses de consignation <a id="art-17"></a>
 
-1 La caisse de consignation est compétente pour recevoir les consignations (art. 861 du code civil). 2 (18) 3 Le Conseil d’Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259 g à 259 i du code des obligations, ainsi que les modalités de leur versement et de leur affectation.(14)
+1 La caisse de consignation est compétente pour recevoir les consignations (art. 861 du code civil). 2 (18) 3 Le Conseil d’Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259 g à 259i du code des obligations, ainsi que les modalités de leur versement et de leur affectation.(14)
 
 ### Chapitre III Registre du commerce et registre des régimes matrimoniaux
 
@@ -596,7 +596,7 @@ Demeurent réservées les dispositions de droit public résultant notamment de l
 - e) les émoluments et débours du registre foncier et du service de la mensuration officielle (46);(26)
 - f) les frais résultant des travaux d’office ordonnés par le géomètre cantonal. (26)
 
-2 Les hypothèques prévues à l’alinéa 1, lettres a à d du présent article, prennent naissance en même temps que la créance qu’elles garantissent. Elles sont privilégiées, en concours avec les autres hypothèques légales de droit public et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au même rang que le capital.(26) 3 Les hypothèques prévues à l’alinéa 1, lettres e et f du présent article, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, un an après la date d’émission de la facture définitive par le registre foncier ou le service de la mensuration officielle(46). Le chef du département chargé de la surveillance administrative du registre foncier et du service de la mensuration officielle(46) en requiert l’inscription au registre foncier. L’officier public, respectivement l’ingénieur géomètre officiel ayant fait l’avance des montants susvisés, est subrogé aux droits et obligations de l’Etat.(26) 4 Les hypothèques légales grèvent l’immeuble à raison duquel la créance existe. En cas de pluralité d’immeubles à raison desquels la créance existe, le gage peut être collectif, pour autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.(26)
+2 Les hypothèques prévues à l’alinéa 1, lettres a à d, du présent article, prennent naissance en même temps que la créance qu’elles garantissent. Elles sont privilégiées, en concours avec les autres hypothèques légales de droit public et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au même rang que le capital.(26) 3 Les hypothèques prévues à l’alinéa 1, lettres e et f, du présent article, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, un an après la date d’émission de la facture définitive par le registre foncier ou le service de la mensuration officielle(46). Le chef du département chargé de la surveillance administrative du registre foncier et du service de la mensuration officielle(46) en requiert l’inscription au registre foncier. L’officier public, respectivement l’ingénieur géomètre officiel ayant fait l’avance des montants susvisés, est subrogé aux droits et obligations de l’Etat.(26) 4 Les hypothèques légales grèvent l’immeuble à raison duquel la créance existe. En cas de pluralité d’immeubles à raison desquels la créance existe, le gage peut être collectif, pour autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.(26)
 
 ##### § 3 Lettre de rente et cédule hypothécaire <a id="art-3-2"></a>
 
@@ -1070,7 +1070,7 @@ La loi d’application du code civil, du 3 mai 1911, est abrogée.
 
 Modifications :
 
-1\. n. : 2/3 (autre date d'entrée en vigueur) 07.05.1981 01.09.1981
+1\. n. : 2/3 (autre date d’entrée en vigueur) 07.05.1981 01.09.1981
 
 2\. n.t. : 3/1k, 6/1d-e; a. : 16/f 17.12.1981 30.01.1982
 
@@ -1163,3 +1163,5 @@ Modifications :
 46\. n.t. : rectification selon 7C/1, B 2 05 (77/2, 80/1e, 80/3, chap. V du titre II, section 2 du chap. V du titre II, 105 (note), 105/1, 106 (note), 106/1, 106/2, 107/1, 119/1, 120/1, 11.11.2008 11.11.2008 126/1, 127/2, 127/3, 127/4, 128/3, 131, 133, 134/1, 134/3, 135/1, 135/2, 135/3, 136/1b, 137/1, 137/3, 138/1, 138/2, 139/3, 141 phr. 1, 141/a, 143)
 
 47\. n.t. : 19/3 05.12.2008 01.01.2008
+
+48\. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (11 (note), 11/1, 13 (note), 13/1, 13/2, 13/3)
