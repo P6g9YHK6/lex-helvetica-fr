@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2010-01-01"
+version_date: "2010-05-18"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -117,7 +117,7 @@ Définition et conditions 1 Le mandat d’amener est l’acte par lequel un magi
 
 - a) le procureur général;
 - b) le juge d’instruction;
-- c) le conseiller d’Etat chargé du département des institutions;
+- c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l'environnement (125);
 - d) le chef de la police et les officiers de police désignés par la loi.
 
 2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d’amener.
@@ -1467,3 +1467,6 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 | 124. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5; | 08.02.2009 | 01.01.2010 |
 
 a. : 48/3
+
+| 125. n.t. : rectification selon 7C/1, B 2 05 (16/1c) | 18.05.2010 | 18.05.2010 |
+|---|---|---|

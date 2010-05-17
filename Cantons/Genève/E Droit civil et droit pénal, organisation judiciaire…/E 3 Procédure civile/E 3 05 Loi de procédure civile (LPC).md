@@ -4,7 +4,7 @@ nr: "E 3 05"
 title: "Loi de procédure civile"
 short: "LPC"
 link: "https://www.lexfind.ch/fe/de/tol/30859"
-version_date: "2008-07-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1078,7 +1078,7 @@ Révocation L’aveu judiciaire est la déclaration que fait en justice la parti
 
 ### Art. 192 Mesures probatoires <a id="art-192"></a>
 
-1 Le juge, en statuant sur les conclusions des parties relatives aux mesures probatoires, retient les faits qu’il considère comme constants, soit à raison des déclarations des parties, soit en vertu d’une présomption légale. 2 Les procédures probatoires portent seulement sur les faits contestés, à moins que la loi ne prescrive au juge de constater lui-même la réalité des faits dont son jugement dépend.
+Faits contestés 1 Le juge, en statuant sur les conclusions des parties relatives aux mesures probatoires, retient les faits qu’il considère comme constants, soit à raison des déclarations des parties, soit en vertu d’une présomption légale. 2 Les procédures probatoires portent seulement sur les faits contestés, à moins que la loi ne prescrive au juge de constater lui-même la réalité des faits dont son jugement dépend.
 
 ### Art. 193 Refus <a id="art-193"></a>
 
@@ -2256,7 +2256,7 @@ La procédure de recours est décrite à l'article 19 de la loi sur la privation
 
 #### Art. 421 Exécution des décisions <a id="art-421"></a>
 
-1 L’exécution des décisions est assurée par le département des institutions. (28) 2 En cas de nécessité, le Tribunal tutélaire (12) peut requérir l’assistance de la force publique.
+1 L’exécution des décisions est assurée par le département de la sécurité, de la police et de l’environnement (32). 2 En cas de nécessité, le Tribunal tutélaire (12) peut requérir l’assistance de la force publique.
 
 #### Art. 422 Examen périodique <a id="art-422"></a>
 
@@ -2836,3 +2836,5 @@ Modifications :
 30\. n.t. : rectification selon 7C/1, B 2 05 (361/2, 368B/4, 380/2, 387C/1, 387C/2 (sous-note), 387C/2 phr. 1, 387C/2a-b, 387D) 20.02.2007 20.02.2007
 
 31\. n. : 225/1f; 24.01.2008 01.07.2008 n.t. : 23, 30/2, 61/1, 68/c, 82/2, 131, 176/3, 225/2, chap. IV du titre XVI, 361/2, 361/4, 363/4, chap. VA du titre XVI, 368B/3, chap. VII du titre XVI, 379/1, 379/2, 380/2, 380A/1, 381, 382/1, 383/2, 387, 387B/3, 387C/2b 5°, 388, 389, 389A, 390/1, 392/1, 393/1, 393/2, 393/4, 394/1, 396, 397, section 5 du chap. VII du titre XVI, 397A, 405/2, 430/1, 430/2, 482/a, 483/1b, 491, 496/a
+
+32\. n.t. : rectification selon 7C/1, B 2 05 (421/1) 18.05.2010 18.05.2010

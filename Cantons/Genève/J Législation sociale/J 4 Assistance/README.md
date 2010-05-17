@@ -15,4 +15,4 @@
 | [J 4 07](J%204%2007%20Loi%20sur%20l%27Hospice%20g%C3%A9n%C3%A9ral%20%28LHG%29.md) | Loi sur l'Hospice général | LHG | 2006-05-16 | 2006-05-16 |
 | [J 4 09.04](J%204%2009.04%20R%C3%A8glement%20sur%20le%20service%20des%20tutelles%20d%27adultes%20%28RSTA%29.md) | Règlement sur le service des tutelles d'adultes | RSTA | 2008-04-17 | 2008-04-17 |
 | [J 4 10.02](J%204%2010.02%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99instance%20d%E2%80%99indemnisation%20pr%C3%A9vue%20par%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99aide%E2%80%A6%20%28RILAVI%29.md) | Règlement relatif à l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux victimes d’infractions | RILAVI | 1998-11-12 | 1998-11-12 |
-| [J 4 15.04](J%204%2015.04%20R%C3%A8glement%20sur%20les%20collectes%20%28RCollectes%29.md) | Règlement sur les collectes | RCollectes | 1994-01-01 | 2007-12-01 |
+| [J 4 15.04](J%204%2015.04%20R%C3%A8glement%20sur%20les%20collectes%20%28RCollectes%29.md) | Règlement sur les collectes | RCollectes | 1994-01-01 | 2010-05-18 |

@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2010-01-26"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -287,7 +287,7 @@ Les citoyens candidats à une élection et les membres de la commission élector
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de justice, police et sécurité. (9)
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de la police et de l’environnement (40).(9)
 
 #### [Art. 46, 47](9)
 
@@ -545,13 +545,13 @@ Canton 1 La publication des lois et des dispositions budgétaires qui sont soumi
 
 - a) être établies sous forme de listes ou de cartes pouvant contenir un minimum de 5 signatures;
 - b) porter en tête, de manière précise et apparente, l’objet du référendum ou de l’initiative, ainsi que l’avis stipulant que celui qui appose une autre signature que la sienne ou plus d’une signature est passible d’une amende administrative pouvant s’élever à 100 F et que les signatures obtenues par un procédé réprimé par la loi doivent être annulées;
-- c) permettre d’inscrire pour chaque signataire : 1° le nom; 2° le prénom usuel; 3° l’année de naissance; 4° le canton d’origine; 5° la commune où il est électeur; 6° le domicile; 7° la signature qui doit être apposée personnellement par l’intéressé.
+- c) permettre d’inscrire pour chaque signataire : 1° le nom, 2° le prénom usuel, 3° l’année de naissance, 4° le canton d’origine, 5° la commune où il est électeur, 6° le domicile, 7° la signature qui doit être apposée personnellement par l’intéressé.
 
 2 Les mentions stipulées à l’alinéa 1, lettre c, n os 1° à 6°, peuvent être inscrites par un tiers avant que la signature ne soit apposée.
 
 ##### Art. 88 Mise à disposition des listes <a id="art-88"></a>
 
-Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au département et aux mairies pour être tenues à la disposition des électeurs.
+Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au service des votations et élections (40) et aux mairies pour être tenues à la disposition des électeurs.
 
 ##### Art. 89 Dépôt des listes <a id="art-89"></a>
 
@@ -784,7 +784,7 @@ L’Etat fait parvenir à chaque électeur, 10 jours avant le jour officiel du s
 
 ##### Art. 136(17) Clôture du scrutin <a id="art-136"></a>
 
-Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h. le jour officiel du scrutin.
+Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h le jour officiel du scrutin.
 
 ##### Art. 137(17) Dépouillement <a id="art-137"></a>
 
@@ -804,10 +804,10 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 
 1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire :
 
-- a) lorsque le titulaire employeur ou salarié : 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur; 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
+- a) lorsque le titulaire employeur ou salarié : 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 - b) lorsque le titulaire employeur devient salarié ou inversement.
 
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département des institutions. 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département des institutions les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
+2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité, de la police et de l’environnement (40). 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité, de la police et de l’environnement (40) les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 ##### § 7(31) Cour des comptes <a id="art-7-2"></a>
 
@@ -1114,3 +1114,4 @@ n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94
 
 | 39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2 | 18.09.2009 | 26.01.2010 |
 |---|---|---|
+| 40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3) | 18.05.2010 | 18.05.2010 |
