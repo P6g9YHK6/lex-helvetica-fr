@@ -4,7 +4,7 @@ nr: "E 4 30"
 title: "Loi sur les juridictions pour enfants et adolescents"
 short: "LJEA"
 link: "https://www.lexfind.ch/fe/de/tol/31268"
-version_date: "2008-05-15"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2001-02-10"
 source_format: "pdf"
@@ -251,7 +251,7 @@ Les articles 31 à 38 s’appliquent par analogie au juge en sa qualité d'autor
 
 #### Art. 45(6) Amendes <a id="art-45"></a>
 
-Le département des institutions est chargé du recouvrement des amendes.
+Le département de la sécurité, de la police et de l’environnement (10) est chargé du recouvrement des amendes.
 
 ## Titre III Dispositions générales
 
@@ -333,3 +333,6 @@ n.t. : 1/2 phr. 1, 6/2, 11, chap. II du titre II, section 1 du chap. II du titre
 | 9. n. : 38A; | 25.01.2008 | 15.05.2008 |
 
 n.t. : 11, 12, 39/1, 40/1, 41/1, 41/2, 44/1, 44A/1
+
+| 10. n.t. : rectification selon 7C/1, B 2 05 (45) | 18.05.2010 | 18.05.2010 |
+|---|---|---|

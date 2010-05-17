@@ -1,0 +1,88 @@
+---
+canton: "GE"
+nr: "B 6 15"
+title: "Loi sur l’encouragement aux sports"
+short: "LESports"
+link: "https://www.lexfind.ch/fe/de/tol/31688"
+version_date: "2010-05-18"
+type: "Loi"
+in_force_since: "1985-01-26"
+source_format: "pdf"
+---
+
+# Loi sur l’encouragement aux sports (LESports)
+
+Tableau historique
+
+du 13 septembre 1984
+
+(Entrée en vigueur : 26 janvier 1985)
+
+Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
+
+## Art. 1 Principe <a id="art-1"></a>
+
+1 Le Conseil d’Etat, en étroite collaboration avec les communes, encourage la pratique du sport dans toutes les classes d’âge de la population du canton. 2 Il exécute les tâches dévolues au canton par la législation fédérale encourageant la gymnastique et les sports.
+
+## Art. 2 Département compétent <a id="art-2"></a>
+
+Le Conseil d’Etat désigne le département compétent dont les attributions sont notamment les suivantes :
+
+- a) application des principes dégagés par le Conseil d’Etat dans le domaine de l’encouragement de la pratique du sport;
+- b) collaboration avec les communes et les organisations sportives pour toute construction et tout équipement sportifs;
+- c) décision sur les demandes de subventions prévues aux articles 5 et 6;
+- d) responsabilité du secrétariat de la commission cantonale des sports.
+
+## Art. 3 Commission cantonale des sports <a id="art-3"></a>
+
+Composition 1 Le Conseil d’Etat nomme, au début de chaque législature, une commission cantonale des sports. 2 Cette commission est composée comme suit :
+
+- a) le conseiller d’Etat chargé du département compétent ou son remplaçant;
+- b) le directeur du service des loisirs du département de l’instruction publique, de la culture et du sport (2);
+- c) le maître des sports pour l’enseignement universitaire;
+- d) l’inspecteur de gymnastique pour l’enseignement secondaire;
+- e) l’inspecteur d’éducation physique pour l’enseignement primaire;
+- f) 1 représentant du département de l’intérieur et de la mobilité(2);
+- g) 1 représentant du service des sports de la Ville de Genève;
+- h) 3 représentants des communes;
+- i) 5 représentants des milieux sportifs.
+
+3 La commission est présidée par le chef du département compétent ou par son remplaçant.
+
+## Art. 4 Compétences <a id="art-4"></a>
+
+1 La commission est chargée de donner son avis et de faire des recommandations au Conseil d’Etat sur les problèmes relevant de l’organisation du sport dans le canton. 2 En outre, elle donne son préavis sur :
+
+- a) les projets de constructions et d’équipements sportifs présentés par l’Etat ou par les communes;
+- b) les problèmes techniques que pose à l’Etat et aux communes l’aménagement d’équipements sportifs, notamment l’application des directives concernant les normes établies par l’école fédérale de gymnastique et de sport;
+- c) les demandes de subventions prévues à l’article 5.
+
+3 Dans le cadre de ses compétences, la commission cantonale des sports doit consulter régulièrement l’école fédérale de gymnastique et de sport de Macolin, le mouvement Jeunesse et sport, les autorités communales et les associations sportives. 4 Elle peut requérir l’avis de spécialistes.
+
+## Art. 5 Subventions <a id="art-5"></a>
+
+Pour les installations sportives 1 Le Conseil d’Etat peut subventionner la construction d’installations sportives à caractère intercommunal ou d’importance équivalente. Dans ce cas, la subvention est subordonnée au versement d’une participation financière appropriée des communes. Il est tenu compte d’éventuelles subventions cantonales ou fédérales accordées. 2 Le montant des subventions demandées est inscrit chaque année au budget des grands travaux.
+
+## Art. 6 Pour l’encadrement et l’entraînement des jeunes <a id="art-6"></a>
+
+1 Le Conseil d’Etat peut accorder une subvention aux sociétés sportives du canton dans le but de parfaire l’encadrement et l’entraînement des jeunes sportifs de moins de 20 ans. Il peut également octroyer des prestations similaires aux associations sportives qui organisent des stages et des cours de perfectionnement. 2 Les conditions pour bénéficier d’une telle subvention sont celles prévues dans les prescriptions d’exécution de la loi fédérale mentionnée à l’alinéa 1. 3 Les entraîneurs qui ne sont pas moniteurs du mouvement Jeunesse et sport doivent justifier d’une formation équivalente reconnue par la fédération intéressée.
+
+## Art. 7 Dispositions d’exécution <a id="art-7"></a>
+
+Le Conseil d’Etat édicte les règlements nécessaires à l’exécution de la présente loi.
+
+## Art. 8 Entrée en vigueur <a id="art-8"></a>
+
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
+
+## RSG Intitulé Date d'adoption Entrée en vigueur
+
+13.09.1984 26.01.1985
+
+## Lsur l’encouragement aux sports
+
+Modifications :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (3) | 28.02.2006 | 28.02.2006 |
+|---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (3/2b, 3/2f) | 18.05.2010 | 18.05.2010 |

@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2010-01-01 |
+| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2010-05-18 |
 | [A 2 01](A%202%2001%20Loi%20constitutionnelle%20compl%C3%A9tant%20la%20constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28LCCst-GE%29.md) | Loi constitutionnelle complétant la constitution de la République et canton de Genève | LCCst-GE | 2008-04-08 | 2008-04-08 |
 | [A 2 01.01](A%202%2001.01%20R%C3%A8glement%20de%20l%27Assembl%C3%A9e%20constituante%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28RACst%29.md) | Règlement de l'Assemblée constituante de la République et canton de Genève | RACst | 2009-02-02 | 2009-02-02 |
 | [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2010-01-01 |
@@ -22,6 +22,6 @@
 | [A 2 40](A%202%2040%20Loi%20sur%20la%20responsabilit%C3%A9%20de%20l%E2%80%99Etat%20et%20des%20communes%20%28LREC%29.md) | Loi sur la responsabilité de l’Etat et des communes | LREC | 1997-01-01 | 2006-01-26 |
 | [A 2 50](A%202%2050%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28LaLEg%29.md) | Loi d'application de la loi fédérale sur l'égalité entre femmes et hommes | LaLEg | 1998-06-14 | 1998-06-14 |
 | [A 2 55](A%202%2055%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28LIEtr%29.md) | Loi sur l’intégration des étrangers | LIEtr | 2001-09-15 | 2008-11-11 |
-| [A 2 55.01](A%202%2055.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28RIEtr%29.md) | Règlement d’application de la loi sur l’intégration des étrangers | RIEtr | 2001-09-15 | 2008-11-11 |
+| [A 2 55.01](A%202%2055.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28RIEtr%29.md) | Règlement d’application de la loi sur l’intégration des étrangers | RIEtr | 2001-09-15 | 2010-05-18 |
 | [A 2 60](A%202%2060%20Loi%20sur%20l%E2%80%99action%20publique%20en%20vue%20d%E2%80%99un%20d%C3%A9veloppement%20durable%20%28Agenda%2021%2C%20LDD%29.md) | Loi sur l’action publique en vue d’un développement durable (Agenda 21) | LDD | 2003-01-11 | 2007-01-16 |
 | [A 2 65](A%202%2065%20Loi%20sur%20les%20relations%20et%20le%20d%C3%A9veloppement%20de%20la%20Gen%C3%A8ve%20internationale%20%28LGI%29.md) | Loi sur les relations et le développement de la Genève internationale | LGI | 2005-03-01 | 2008-11-11 |

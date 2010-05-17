@@ -4,7 +4,7 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2010-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -33,7 +33,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Rattachement <a id="art-2"></a>
 
-1 La commission de surveillance est rattachée administrativement au département de l’économie et de la santé (ci-après : département). 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
+1 La commission de surveillance est rattachée administrativement au département des affaires régionales, de l’économie et de la santé (3) (ci-après : département). 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
 
 ## Titre II Organisation et compétences
 
@@ -41,17 +41,17 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 La commission de surveillance est constituée d'un président ayant une formation juridique adéquate et de 25 membres titulaires. Elle élit en son sein un vice-président. 2 Les membres titulaires de la commission de surveillance ayant le droit de vote sont :
 
-- a) deux médecins spécialistes en médecine générale ou interne;
-- b) un médecin pratiquant des interventions de type chirurgical ou diagnostique;
-- c) quatre médecins spécialistes en psychiatrie;
-- d) deux infirmiers;
-- e) un médecin-dentiste;
-- f) un médecin spécialiste en pharmaco-toxicologie;
-- g) deux membres d'organisations se vouant statutairement à la défense des droits des patients;
-- h) un magistrat ou un ancien magistrat du pouvoir judiciaire et deux avocats;
-- i) deux représentants de partis politiques n'appartenant pas à l'une des professions de la santé visées par la loi sur la santé, du 7 avril 2006;
-- j) un pharmacien;
-- k) un travailleur social.
+- a) 2 médecins spécialistes en médecine générale ou interne;
+- b) 1 médecin pratiquant des interventions de type chirurgical ou diagnostique;
+- c) 4 médecins spécialistes en psychiatrie;
+- d) 2 infirmiers;
+- e) 1 médecin-dentiste;
+- f) 1 médecin spécialiste en pharmaco-toxicologie;
+- g) 2 membres d'organisations se vouant statutairement à la défense des droits des patients;
+- h) 1 magistrat ou un ancien magistrat du pouvoir judiciaire et deux avocats;
+- i) 2 représentants de partis politiques n'appartenant pas à l'une des professions de la santé visées par la loi sur la santé, du 7 avril 2006;
+- j) 1 pharmacien;
+- k) 1 travailleur social.
 
 3 Les membres titulaires sans droit de vote sont :
 
@@ -210,7 +210,7 @@ De même, la commission de surveillance procède à l'audition du médecin qui a
 
 #### Art. 30 Recours <a id="art-30"></a>
 
-1 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettres c à e, de la présente loi peuvent faire l'objet d'un recours à la Cour de justice dans un délai de 10 jours, laquelle a accès au dossier médical du patient concerné. 2 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettre f, de la présente loi peuvent faire l’objet d’un recours au Tribunal administratif dans un délai de 10 jours, lequel a accès au dossier médical du patient concerné. 3 Les proches de la personne concernée ont également qualité pour recourir. 4 Lorsqu'ils sont saisis d'un recours fondé sur l'article 7, alinéa 1, lettres d à f de la présente loi, la Cour de justice et le Tribunal administratif doivent convoquer les parties dans les 3 jours ouvrables et statuer à bref délai. Dans les autres cas, le délai de convocation est porté à 30 jours au plus. 5 Le recours n'a pas d'effet suspensif, sauf décision contraire de la Cour de justice ou du Tribunal administratif. En cas de demande d'effet suspensif, la Cour de justice et le Tribunal administratif doivent statuer dans les 3 jours ouvrables sur cette requête lorsqu'ils sont saisis d'un recours fondé sur l'article 7, alinéa 1, lettres d à f de la présente loi. Dans les autres cas, la Cour de justice et le Tribunal administratif doivent statuer dans les 30 jours.
+1 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettres c à e, de la présente loi peuvent faire l'objet d'un recours à la Cour de justice dans un délai de 10 jours, laquelle a accès au dossier médical du patient concerné. 2 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettre f, de la présente loi peuvent faire l’objet d’un recours au Tribunal administratif dans un délai de 10 jours, lequel a accès au dossier médical du patient concerné. 3 Les proches de la personne concernée ont également qualité pour recourir. 4 Lorsqu'ils sont saisis d'un recours fondé sur l'article 7, alinéa 1, lettres d à f, de la présente loi, la Cour de justice et le Tribunal administratif doivent convoquer les parties dans les 3 jours ouvrables et statuer à bref délai. Dans les autres cas, le délai de convocation est porté à 30 jours au plus. 5 Le recours n'a pas d'effet suspensif, sauf décision contraire de la Cour de justice ou du Tribunal administratif. En cas de demande d'effet suspensif, la Cour de justice et le Tribunal administratif doivent statuer dans les 3 jours ouvrables sur cette requête lorsqu'ils sont saisis d'un recours fondé sur l'article 7, alinéa 1, lettres d à f de la présente loi. Dans les autres cas, la Cour de justice et le Tribunal administratif doivent statuer dans les 30 jours.
 
 ## Titre IV Dispositions finales et transitoires
 
@@ -243,3 +243,6 @@ Modifications :
 | 2. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 22/3; | 09.10.2008 | 01.01.2010 |
 
 n.t. : 22/1
+
+| 3. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 18.05.2010 | 18.05.2010 |
+|---|---|---|
