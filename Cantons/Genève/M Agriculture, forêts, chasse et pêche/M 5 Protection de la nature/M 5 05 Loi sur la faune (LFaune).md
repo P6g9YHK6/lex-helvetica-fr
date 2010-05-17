@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2008-11-11"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -51,7 +51,7 @@ Demeurent réservées les dispositions en matière de police des épizooties.
 
 ### Art. 5 Autorité compétente <a id="art-5"></a>
 
-1 La haute surveillance appartient au Conseil d’Etat. 2 Le département du territoire(4) (ci-après : le département) est l’autorité compétente pour l’application de la présente loi. (2)
+1 La haute surveillance appartient au Conseil d’Etat. 2 Le département de l’intérieur et de la mobilité(9) (ci-après : département) est l’autorité compétente pour l’application de la présente loi. (2)
 
 ## Chapitre II Protection des espèces animales
 
@@ -261,3 +261,4 @@ Modifications :
 | 6. n.t. : 42 | 17.11.2006 | 27.01.2007 |
 | 7. n. : 40/d, 40/e, 40/f; n.t. : 39 | 04.05.2007 | 01.01.2008 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (21, 28/1, 37/3) | 11.11.2008 | 11.11.2008 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 18.05.2010 | 18.05.2010 |

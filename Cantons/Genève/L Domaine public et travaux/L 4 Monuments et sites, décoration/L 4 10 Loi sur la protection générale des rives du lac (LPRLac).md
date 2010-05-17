@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2008-11-11"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 2 Périmètres <a id="art-2"></a>
 
-1 Le périmètre du territoire à protéger, délimité par les plans n os 28122-600, complété par les plans n° 29287-516, n° 28123-600 et n° 28124-600, certifiés conformes par la présidence du Grand Conseil, et déposés en annexe aux archives d'Etat, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de l'article 17 de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, et de l'article 29 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987. Il indique, notamment, les secteurs accessibles, ou destinés à être accessibles au public, ainsi que les secteurs déclarés inconstructibles, sous réserve de constructions ou d'aménagements d'intérêt général dont l'emplacement est imposé par leur destination.(3) 2 Les secteurs inconstructibles, propriété des collectivités publiques, sont en principe accessibles au public selon les modalités fixées par elles. 3 Le Conseil d’Etat complète les plans annexés à la présente loi lorsque des secteurs ont été déclarés inconstructibles ou sont devenus accessibles au public.
+1 Le périmètre du territoire à protéger, délimité par les plans N° 28122A-600, N° 28123-600 et N° 28124-600, complétés par les plans N° 29287-516 et N° 29691-228, certifiés conformes par la présidence du Grand Conseil, et déposés en annexe aux Archives d'Etat, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de l'article 17 de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, et de l'article 29 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987. Il indique, notamment, les secteurs accessibles, ou destinés à être accessibles au public, les secteurs inaccessibles au public ainsi que les secteurs déclarés inconstructibles, sous réserve de constructions ou d'aménagements d'intérêt général dont l'emplacement est imposé par leur destination.(6) 2 Les secteurs inconstructibles, propriété des collectivités publiques, sont en principe accessibles au public selon les modalités fixées par elles. 3 Le Conseil d’Etat complète les plans annexés à la présente loi lorsque des secteurs ont été déclarés inconstructibles ou sont devenus accessibles au public.
 
 ## Art. 3 Rapport de surface <a id="art-3"></a>
 
@@ -42,7 +42,7 @@ Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, so
 
 ## Art. 6 Constructions lacustres <a id="art-6"></a>
 
-1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac. 2 S’il n’en résulte pas d’atteinte au site, le département peut cependant autoriser des installations en rapport avec l’utilisation du lac ou des ouvrages de protection contre l’érosion. 3 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département du territoire, (4) assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à celle des lieux propices au frai.(2)
+1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac. 2 S’il n’en résulte pas d’atteinte au site, le département peut cependant autoriser des installations en rapport avec l’utilisation du lac ou des ouvrages de protection contre l’érosion. 3 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département de l’intérieur et de la mobilité(7), assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à celle des lieux propices au frai.(2)
 
 ## Art. 7 Normes de construction <a id="art-7"></a>
 
@@ -104,3 +104,5 @@ Modifications :
 | 3. n.t. : 2/1 | 12.03.2004 | 15.05.2004 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 11, 13) | 30.05.2006 | 30.05.2006 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (11, 13) | 11.11.2008 | 11.11.2008 |
+| 6. n.t. : 2/1 | 19.03.2010 | 18.05.2010 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (6/3) | 18.05.2010 | 18.05.2010 |

@@ -4,7 +4,7 @@ nr: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 short: "LaLHR"
 link: "https://www.lexfind.ch/fe/de/tol/31827"
-version_date: "2009-11-03"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2009-11-03"
 source_format: "pdf"
@@ -87,7 +87,7 @@ Les départements et serviceschargés des registres au sens de l'article 2 sont 
 - b) celui qui, selon l’article 6, n’annonce pas au service les personnes présentes depuis au moins 3 mois dans son établissement;
 - c) celui qui, selon l’article 7, refuse de fournir au service les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des renseignements inexacts ou erronés.
 
-2 Le département des institutions prononce l'amende. Il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+2 Le département de la sécurité, de la police et de l’environnement (1) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ### Art. 12 Dispositions d'application <a id="art-12"></a>
 
@@ -107,4 +107,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Loi d’application de la loi fédérale sur l’harmonisation des registres des habitants et d’autres registres officiels de personnes
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 18.05.2010 | 18.05.2010 |
+|---|---|---|
