@@ -4,7 +4,7 @@ nr: "L 1 55"
 title: "Loi sur les commissions d’urbanisme et d’architecture"
 short: "LCUA"
 link: "https://www.lexfind.ch/fe/de/tol/30949"
-version_date: "2006-05-30"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2004-05-29"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Attributions de la commission <a id="art-1"></a>
 
-1 La commission d’urbanisme est consultative. Elle donne son avis au département du territoire (8) et lui présente des suggestions sur tous les problèmes généraux que pose l’aménagement du canton et plus particulièrement sur les projets de modification de zones, de plans directeurs, de plans localisés de quartier et sur les projets routiers d’une certaine importance.(6) 2 A cet effet, elle peut entreprendre les études qu’elle juge nécessaires ou proposer au département d’y faire procéder. 3 Restent réservées les compétences attribuées à la commission d’urbanisme par d’autres dispositions légales.
+1 La commission d’urbanisme est consultative. Elle donne son avis au département des constructions et des technologies de l’information (9) et lui présente des suggestions sur tous les problèmes généraux que pose l’aménagement du canton et plus particulièrement sur les projets de modification de zones, de plans directeurs, de plans localisés de quartier et sur les projets routiers d’une certaine importance.(6) 2 A cet effet, elle peut entreprendre les études qu’elle juge nécessaires ou proposer au département des constructions et des technologies de l’information (9) d’y faire procéder. 3 Restent réservées les compétences attribuées à la commission d’urbanisme par d’autres dispositions légales.
 
 ### Art. 2(3) Composition de la commission <a id="art-2"></a>
 
@@ -38,7 +38,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 4 Attributions de la commission <a id="art-4"></a>
 
-1 La commission d’architecture est consultative. Sous réserve des projets d’importance mineure et de ceux qui font l’objet d’un préavis de la commission des monuments, de la nature et des sites, elle donne son avis en matière architecturale au département des constructions et des technologies de l'information,(8) lorsqu’elle en est requise par ce dernier, sur les projets faisant l’objet d’une requête en autorisation de construire.(6) 2 L’avis de la commission est, en principe, motivé. (4) 3 Restent réservées les compétences attribuées à la commission d’architecture par d’autres dispositions légales, ainsi que celles appartenant à la commission des monuments et des sites.(4)
+1 La commission d’architecture est consultative. Sous réserve des projets d’importance mineure et de ceux qui font l’objet d’un préavis de la commission des monuments, de la nature et des sites, elle donne son avis en matière architecturale au département des constructions et des technologies de l'information(8), lorsqu’elle en est requise par ce dernier, sur les projets faisant l’objet d’une requête en autorisation de construire.(6) 2 L’avis de la commission est, en principe, motivé. (4) 3 Restent réservées les compétences attribuées à la commission d’architecture par d’autres dispositions légales, ainsi que celles appartenant à la commission des monuments et des sites.(4)
 
 ### Art. 5(3) Composition de la commission <a id="art-5"></a>
 
@@ -75,3 +75,4 @@ Modifications :
 | 6. n.t. : 1/1, 4/1 | 11.03.2004 | 15.05.2004 |
 | 7. n. : (d. : 2/2 >> 2/3) 2/2; n.t. : 2/1 | 01.04.2004 | 29.05.2004 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (1, 4) | 30.05.2006 | 30.05.2006 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2) | 18.05.2010 | 18.05.2010 |

@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur la juridiction des prud’hommes (juridiction du travail)"
 short: "LJP"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2008-07-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -71,7 +71,7 @@ Avant d’entrer en fonction, les juges prud’hommes prêtent, devant le Consei
 
 #### Art. 6 Réunion constitutive <a id="art-6"></a>
 
-1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département des institutions, (8) une réunion constitutive. Election du président et du vice-président du groupe 2 Un président et un vice-président sont élus au scrutin secret pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers du total des bulletins valables. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité absolue et le tour suivant à la majorité relative. Election des présidents suppléants du tribunal 3 En cas de surcharge, et si d’autres personnes que le président et le vice-président du groupe sont appelées à présider régulièrement le tribunal, elles sont élues selon le même mode de scrutin. Exigences de formation 4 Le président et le vice-président du groupe, de même que les présidents suppléants, doivent être titulaires d’une licence en droit ou au bénéfice d’une formation spécifique attestée par un brevet dont les modalités sont fixées par règlement. Répartition des fonctions 5 Chaque groupe désigne des juges pour siéger au tribunal de prud’hommes et à la Cour d’appel. Remplacement 6 Les prud’hommes qui n’ont pas une des fonctions déterminées aux articles 5 et 6 siègent en lieu et place de ceux qui en sont empêchés. 7 Un président d’un groupe professionnel peut assurer, à titre exceptionnel, la présidence du tribunal d’un autre groupe professionnel lorsque celui-ci vient à manquer de présidents répondant aux exigences de l’alinéa 4.(7)
+1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département de la sécurité, de la police et de l’environnement(10), une réunion constitutive. 2 Un président et un vice-président sont élus au scrutin secret pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers du total des bulletins valables. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité absolue et le tour suivant à la majorité relative. Election des présidents suppléants du tribunal 3 En cas de surcharge, et si d’autres personnes que le président et le vice-président du groupe sont appelées à présider régulièrement le tribunal, elles sont élues selon le même mode de scrutin. Exigences de formation 4 Le président et le vice-président du groupe, de même que les présidents suppléants, doivent être titulaires d’une licence en droit ou au bénéfice d’une formation spécifique attestée par un brevet dont les modalités sont fixées par règlement. Répartition des fonctions 5 Chaque groupe désigne des juges pour siéger au tribunal de prud’hommes et à la Cour d’appel. Remplacement 6 Les prud’hommes qui n’ont pas une des fonctions déterminées aux articles 5 et 6 siègent en lieu et place de ceux qui en sont empêchés. 7 Un président d’un groupe professionnel peut assurer, à titre exceptionnel, la présidence du tribunal d’un autre groupe professionnel lorsque celui-ci vient à manquer de présidents répondant aux exigences de l’alinéa 4.(7)
 
 #### Art. 7 Nouvelle élection du président et du vice-président de groupe et des présidents suppléants <a id="art-7"></a>
 
@@ -474,3 +474,8 @@ Modifications :
 | 9. n. : (d. : 43/1g >> 43/1h) 43/1g; | 24.01.2008 | 01.07.2008 |
 
 n.t. : 8/1a, 70/1b, 70/1d, 70/1e
+
+| 10. n.t. : rectification selon 7C/1, B 2 05 (6/1) | 18.05.2010 | 18.05.2010 |
+|---|---|---|
+
+Election du président et du vice-président du groupe
