@@ -4,7 +4,7 @@ nr: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 short: "LaLBFA"
 link: "https://www.lexfind.ch/fe/de/tol/31430"
-version_date: "2009-01-13"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -75,7 +75,7 @@ Le droit de préaffermage est tenu pour reconnu si le bailleur ne l’a pas cont
 
 ### Art. 11 Autorités compétentes <a id="art-11"></a>
 
-Département du territoire(5) Le département du territoire(5) (ci-après : département) est l’autorité compétente pour : (3) a) autoriser la conclusion ou la reconduction de baux à ferme d’une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
+Département de l’intérieur et de la mobilité (9) Le département de l’intérieur et de la mobilité(9) (ci-après : département) est l’autorité compétente pour : (3) a) autoriser la conclusion ou la reconduction de baux à ferme d’une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
 
 - b) autoriser l’affermage par parcelles, après avoir requis le préavis de la commission d’affermage agricole (art. 30 de la loi fédérale);
 - c) former opposition contre le fermage d’un immeuble agricole (art. 43 de la loi fédérale); (8)
@@ -84,7 +84,7 @@ Département du territoire(5) Le département du territoire(5) (ci-après : dép
 
 ### Art. 12 Commission d’affermage agricole <a id="art-12"></a>
 
-La commission d’affermage agricole (ci-après : commission) est compétente pour :
+La commission d’affermage agricole (ci-après : la commission) est compétente pour :
 
 - a) donner son préavis sur les demandes d’affermage par parcelles (art. 30 de la loi fédérale);
 - b) approuver le fermage d’une entreprise agricole (art. 42 et 44 de la loi fédérale); (8)
@@ -156,3 +156,6 @@ Modifications :
 | 8. n.t. : 1/2, 12/d; | 14.11.2008 | 13.01.2009 |
 
 a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b (d. : 12/c-e >> 12/b-d)
+
+| 9. n.t. : rectification selon 7C/1, B 2 05 (11) | 18.05.2010 | 18.05.2010 |
+|---|---|---|

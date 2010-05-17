@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2009-05-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -107,7 +107,7 @@ La personne au bénéfice du chèque de formation doit déclarer au service tout
 
 ### Art. 15 Prestation indûment reçue <a id="art-15"></a>
 
-1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
+1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique, de la culture et du sport (6) (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 
 ### Art. 16(2) Sanctions pénales <a id="art-16"></a>
 
@@ -135,3 +135,4 @@ Modifications :
 | 3. n.t. : 8 | 15.06.2007 | 01.01.2008 |
 | 4. n.t. : 11/1b, 11/3a | 24.01.2008 | 01.07.2008 |
 | 5. n.t. : 8 | 18.12.2008 | 01.05.2009 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 18.05.2010 | 18.05.2010 |

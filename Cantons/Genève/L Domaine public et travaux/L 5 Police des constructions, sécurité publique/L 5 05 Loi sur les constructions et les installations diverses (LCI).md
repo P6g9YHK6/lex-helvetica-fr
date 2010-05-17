@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2009-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -50,7 +50,7 @@ Publication 1 Toutes les demandes d'autorisation sont rendues publiques par une 
 
 ### Art. 4 Délais de réponse <a id="art-4"></a>
 
-1 Le délai de réponse à toute demande d'autorisation est de 60 jours à compter de la date d'enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d'application des dispositions régissant les zones de développement, si l'importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l'échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu'à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n'a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu'il va procéder à l'exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L'autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d'avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l'autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu'à l'échéance de validité reportée de l'autorisation de construire. Le présent alinéa s'applique par analogie aux autorisations énergétiques et aux autorisations d'abattage d'arbres délivrées par le département du territoire(37) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa précédent, le département peut prolonger d'une année la validité de l'autorisation de construire; dans ce cas, la présentation des pièces prévues à l'article 2, alinéa 2, n'est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
+1 Le délai de réponse à toute demande d'autorisation est de 60 jours à compter de la date d'enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d'application des dispositions régissant les zones de développement, si l'importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l'échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu'à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n'a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu'il va procéder à l'exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L'autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d'avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l'autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu'à l'échéance de validité reportée de l'autorisation de construire. Le présent alinéa s'applique par analogie aux autorisations énergétiques et aux autorisations d'abattage d'arbres délivrées par le département de l'intérieur et de la mobilité(44) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa précédent, le département peut prolonger d'une année la validité de l'autorisation de construire; dans ce cas, la présentation des pièces prévues à l'article 2, alinéa 2, n'est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 
 ### Art. 5 Demande préalable <a id="art-5"></a>
 
@@ -126,7 +126,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ### Art. 14(7) Sécurité et salubrité <a id="art-14"></a>
 
-Le département peut refuser les autorisations prévues à l'article 1 lorsqu'une construction ou une installation :
+1 Le département peut refuser les autorisations prévues à l'article 1 lorsqu'une construction ou une installation :
 
 - a) peut être la cause d'inconvénients graves pour les usagers, le voisinage ou le public;
 - b) ne remplit pas les conditions de sécurité et de salubrité qu'exige son exploitation ou son utilisation;
@@ -544,7 +544,7 @@ Sous réserve des murs de soutènement et des murets de 80 cm de hauteur au maxi
 
 ### Art. 82 Dispositions applicables <a id="art-82"></a>
 
-1 Les constructions édifiées dans la zone agricole au sens des articles 20 à 22 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, sont soumises à ces dispositions et à celles applicables à la 5e zone de la présente loi. 2 En cas d'application des articles 34 à 38 et 40 de l'ordonnance fédérale sur l'aménagement du territoire, du 28 juin 2000, le département ne peut délivrer une autorisation qu'avec l'accord, exprimé sous forme d'un préavis, du département en charge de l'agriculture; de même, sur préavis dudit département, la caducité d'une autorisation, au sens de l'article 40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
+1 Les constructions édifiées dans la zone agricole au sens des articles 20 à 22 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, sont soumises à ces dispositions et à celles applicables à la 5e zone de la présente loi. 2 En cas d'application des articles 34 à 38 et 40 de l'ordonnance fédérale sur l'aménagement du territoire, du 28 juin 2000, le département ne peut délivrer une autorisation qu'avec l'accord, exprimé sous forme d'un préavis, du département chargé de l'agriculture; de même, sur préavis dudit département, la caducité d'une autorisation, au sens de l'article 40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
 
 ## Chapitre IX Zones protégées
 
@@ -621,15 +621,9 @@ Sous réserve de l'article 93A, les dispositions des articles 18 à 21 et 35 à 
 
 1 Le Conseil d'Etat établit, au fur et à mesure des besoins, des plans de site au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976. Dispositions applicables 2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les dispositions relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
 
-### Art. 96 Préavis <a id="art-96"></a>
+### Art. 96(43) Préavis <a id="art-96"></a>
 
-1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures sont soumis aux préavis de la commune de Carouge et de la commission du vieux Carouge. 2 La commission du vieux Carouge est composée de 5 membres titulaires et de 3 membres suppléants nommés par le Conseil d'Etat, soit :
-
-- a) 2 titulaires et 1 suppléant sur proposition de la commune de Carouge;
-- b) 2 titulaires et 1 suppléant sur proposition de la commission des monuments, de la nature et des sites;
-- c) 1 titulaire et 1 suppléant sur proposition de la commission d'architecture.
-
-3 La durée de la fonction des membres titulaires et suppléants est en principe de 4 ans, coïncidant avec celle de chaque législature.
+Les demandes d'autorisation ainsi que les travaux de réfection de façades et de toitures sont soumis aux préavis de la commune de Carouge et de la commission des monuments, de la nature et des sites
 
 ### § 2 Dispositions spéciales <a id="art-2"></a>
 
@@ -639,11 +633,11 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 ### Art. 98 Gabarit des constructions <a id="art-98"></a>
 
-1 Le gabarit et le nombre de niveaux des constructions sont déterminés par les plans de site. 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente (art. 31). Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder les dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas d'atteinte au caractère architectural.
+1 Le gabarit et le nombre de niveaux des constructions sont déterminés par les plans de site. 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente (art. 31). Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder les dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas d'atteinte au caractère architectural.(43)
 
 ### Art. 99 Toitures <a id="art-99"></a>
 
-1 Les constructions doivent être couvertes par un toit dont la pente ne peut excéder 40° ni être inférieure à 30°. Le faîtage ne doit pas, par sa hauteur, nuire au caractère d'ensemble. 2 Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder des dérogations aux dispositions de l'alinéa précédent pour harmoniser la toiture d'une construction avec celles des constructions voisines, ou pour d'autres motifs d'ordre esthétique.
+1 Les constructions doivent être couvertes par un toit dont la pente ne peut excéder 40° ni être inférieure à 30°. Le faîtage ne doit pas, par sa hauteur, nuire au caractère d'ensemble. 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations aux dispositions de l'alinéa 1 pour harmoniser la toiture d'une construction avec celles des constructions voisines, ou pour d'autres motifs d'ordre esthétique.(43)
 
 ### Art. 100 Lucarnes <a id="art-100"></a>
 
@@ -653,7 +647,7 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
 
-2 Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.
+2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(43)
 
 ### Art. 102 Vides d'étages <a id="art-102"></a>
 
@@ -665,7 +659,7 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 - a) de permettre un aménagement rationnel;
 - b) d'assainir un îlot;
-- c) d'améliorer l'aménagement de cours et de jardins, le département peut, sur préavis de la commission du vieux Carouge, subordonner la délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments, l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures. 2 L'aménagement de parcs à voitures en plein air ne peut être autorisé qu'à bien plaire et à la condition qu'ils ne nuisent pas à l'esthétique et à la salubrité. 3 Des constructions basses peuvent être autorisées, dans les cours, lors d'une réalisation d'ensemble, prévoyant la reconstruction au niveau supérieur de nouvelles cours ou de jardins.
+- c) d'améliorer l'aménagement de cours et de jardins, le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments, l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(43) 2 L'aménagement de parcs à voitures en plein air ne peut être autorisé qu'à bien plaire et à la condition qu'ils ne nuisent pas à l'esthétique et à la salubrité. 3 Des constructions basses peuvent être autorisées, dans les cours, lors d'une réalisation d'ensemble, prévoyant la reconstruction au niveau supérieur de nouvelles cours ou de jardins.
 
 ### Art. 104 Subventions <a id="art-104"></a>
 
@@ -675,7 +669,7 @@ L'Etat de Genève et la commune de Carouge peuvent, dans des cas et à des condi
 
 ### Art. 105 Limites de zone <a id="art-105"></a>
 
-Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d'Etat sur préavis du département du territoire,(37) de la commune intéressée, de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
+Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d'Etat sur préavis du département(44), de la commune intéressée, de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
 
 ### Art. 106 Dispositions spéciales <a id="art-106"></a>
 
@@ -757,7 +751,7 @@ Les propriétaires sont responsables, dans l'application de la présente loi et 
 
 ### Art. 123 Eau de puits <a id="art-123"></a>
 
-L'eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de l'économie et de la santé.(37)
+L'eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département des affaires régionales, de l'économie et de la santé(44).
 
 ### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -853,7 +847,7 @@ Lorsqu'il a ordonné une des mesures prévues au présent titre V, le départeme
 
 ### Art. 141 Poursuites <a id="art-141"></a>
 
-1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende ou imposant le paiement d'une redevance, ainsi que les bordereaux définitifs relatifs aux émoluments administratifs et aux frais des travaux d'office sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. Légitimation 2 Le recouvrement est poursuivi à la requête du conseiller d'Etat chargé du département, représentant l'Etat de Genève, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite. 3 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur. Garantie 4 Afin de garantir les créances de l'Etat, le demandeur peut être tenu de fournir des sûretés suffisantes lors de la délivrance des autorisations accordées en vertu de la présente loi et des règlements qu'elle prévoit.
+1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende ou imposant le paiement d'une redevance, ainsi que les bordereaux définitifs relatifs aux émoluments administratifs et aux frais des travaux d'office sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. Légitimation 2 Le recouvrement est poursuivi à la requête du conseiller d'Etat chargé du département, représentant l'Etat de Genève, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite. For de la poursuite 3 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur. Garantie 4 Afin de garantir les créances de l'Etat, le demandeur peut être tenu de fournir des sûretés suffisantes lors de la délivrance des autorisations accordées en vertu de la présente loi et des règlements qu'elle prévoit.
 
 ### Art. 142 Hypothèque légale <a id="art-142"></a>
 
@@ -1006,3 +1000,7 @@ n.t. : 113 (note)
 |---|---|---|
 
 a. : 150
+
+| 43. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 | 18.05.2010 |
+|---|---|---|
+| 44. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) | 18.05.2010 | 18.05.2010 |

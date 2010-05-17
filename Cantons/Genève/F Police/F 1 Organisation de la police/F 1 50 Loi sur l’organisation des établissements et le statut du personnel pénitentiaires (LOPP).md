@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2010-02-16"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -37,11 +37,11 @@ La direction et le personnel de la prison sont placés sous l’autorité du dir
 1 Le personnel comprend :
 
 - a) les fonctionnaires de la prison, soit au maximum : 1° 1 directeur, 2° 1 directeur adjoint, 1 gardien-chef et 2 gardiens-chefs adjoints, 3° 7 gardiens sous-chefs, 4° 1 surveillante-chef, 5° 190 gardiens principaux, gardiens principaux adjoints et gardiens, 6° 25 surveillantes principales, surveillantes principales adjointes et surveillantes;
-- b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives. 2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus. 3 Le nombre des personnes gradées est fixé par le département, compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
+- b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives. 2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus. 3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (18) (ci-après : département), compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
 
 ### Art. 4 Attributions du directeur <a id="art-4"></a>
 
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après : département).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
+1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (18).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
 
 ### Art. 5 Conseil de direction <a id="art-5"></a>
 
@@ -84,7 +84,7 @@ Les fonctionnaires prêtent serment par-devant le chef du département, conform�
 
 ### Art. 9(10) Secret de fonction <a id="art-9"></a>
 
-1 Le personnel de la prison est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du département.
+1 Le personnel de la prison est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département.
 
 ### Art. 10 Interdiction d’accepter des avantages personnels <a id="art-10"></a>
 
@@ -245,3 +245,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 |---|---|---|
 | 16. n.t. : 22/b, 24 | 13.11.2008 | 01.01.2009 |
 | 17. n. : 26A; n.t. : 21, 24; a. : 22, 23 | 17.12.2009 | 16.02.2010 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1) | 18.05.2010 | 18.05.2010 |

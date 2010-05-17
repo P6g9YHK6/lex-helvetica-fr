@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2009-11-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -226,7 +226,7 @@ Le Tribunal de police se compose d’une ou plusieurs chambres formées chacune 
 
 #### Art. 32(64) <a id="art-32"></a>
 
-S’il existe une connexité entre l’une des actions dont la cour connaît en vertu de l’article 31, alinéa 1, lettre b, chiffres 2° et 3°, et une autre action, la cour connaît également de celle-ci, à condition qu’elle soit susceptible de recours en réforme au Tribunal fédéral.
+S’il existe une connexité entre l’une des actions dont la cour connaît en vertu de l’article 31, alinéa 1, lettre b, chiffres 2 et 3, et une autre action, la cour connaît également de celle-ci, à condition qu’elle soit susceptible de recours en réforme au Tribunal fédéral.
 
 #### Art. 33(64) <a id="art-33"></a>
 
@@ -245,8 +245,8 @@ Une chambre fonctionne comme autorité de surveillance de l’autorité tutélai
 - a) du juge des enfants et du Tribunal de la jeunesse; (134)
 - b) de la commission de surveillance des professions de la santé et des droits des patients pour les décisions rendues en application de la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006;(133)
 - c) du Tribunal tutélaire en matière d’interdiction, de conseil légal et de privation de liberté à des fins d’assistance; (103)
-- d) du département de l’instruction publique en vertu de la loi sur le placement des mineurs hors du foyer familial. (85)
-- e) de la Justice de paix, pour les décisions rendues en application de l’article 1, lettres e à j, de la loi d’application du code civil et du code des obligations. (103) 2 Elle siège en Chambre du conseil.
+- d) du département de l’instruction publique, de la culture et du sport (150) en vertu de la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989; (85) (103)
+- e) de la Justice de paix, pour les décisions rendues en application de l’article 1, lettres e à j, de la loi d’application du code civil et du code des obligations, du 7 mai 1981. 2 Elle siège en Chambre du conseil.
 
 #### Art. 35B(70) <a id="art-35b"></a>
 
@@ -306,7 +306,7 @@ Les fonctions de juré sont incompatibles avec celles :
 
 #### Art. 37G(50) Procédure de nomination <a id="art-37g"></a>
 
-1 Chaque année, il est dressé une liste de présentation de 1 700 jurés au moins pour tous les conseils municipaux du canton. (88) 2 Chaque commune en fournit un nombre correspondant à 1% de ses habitants de nationalité suisse, toute fraction supérieure à 50 habitants comptant pour une centaine; toutefois, chaque commune désigne au moins 3 jurés. 3 Le tableau de répartition est arrêté par le Conseil d’Etat sur la base de la population au 31 décembre de l’année précédente. 4 Les jurés sont désignés, en séance publique, par chaque conseil municipal et choisis parmi les électeurs domiciliés dans la commune, compte tenu des articles 37C à 37F. Le Conseil peut faire préparer sa liste par une commission. 5 Cette désignation a lieu, pour l’année suivante, avant le 15 avril de chaque année. 6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l’autorité communale au Conseil d’Etat qui charge le chef du département des institutions (131) de s’assurer qu’ils figurent sur le fichier de la population et qu’aucun n’est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil. 7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l’établissement de la liste définitive des 1 500 jurés.(88)
+1 Chaque année, il est dressé une liste de présentation de 1 700 jurés au moins pour tous les conseils municipaux du canton. (88) 2 Chaque commune en fournit un nombre correspondant à 1% de ses habitants de nationalité suisse, toute fraction supérieure à 50 habitants comptant pour une centaine; toutefois, chaque commune désigne au moins 3 jurés. 3 Le tableau de répartition est arrêté par le Conseil d’Etat sur la base de la population au 31 décembre de l’année précédente. 4 Les jurés sont désignés, en séance publique, par chaque conseil municipal et choisis parmi les électeurs domiciliés dans la commune, compte tenu des articles 37C à 37F. Le Conseil peut faire préparer sa liste par une commission. 5 Cette désignation a lieu, pour l’année suivante, avant le 15 avril de chaque année. 6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l’autorité communale au Conseil d’Etat qui charge le chef du département de la sécurité, de la police et de l’environnement(150) de s’assurer qu’ils figurent sur le fichier de la population et qu’aucun n’est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil. 7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l’établissement de la liste définitive des 1 500 jurés.(88)
 
 #### Art. 37H(50) Obligation <a id="art-37h"></a>
 
@@ -682,7 +682,7 @@ Si, pour cause d’empêchement ou de récusation, les juges d’un tribunal son
 
 #### Art. 71 <a id="art-71"></a>
 
-Si les tribunaux et le parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
+Si les tribunaux et le Parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
 
 #### Art. 72 <a id="art-72"></a>
 
@@ -706,19 +706,19 @@ Sans préjudice des règles relatives à l’organisation intérieure et au fonc
 
 1 L'organisation et la gestion administratives du pouvoir judiciaire sont assurées par une commission de gestion composée :
 
-- a)   du procureur général, qui la préside;
-- b)   d'un magistrat d'une juridiction civile;
-- c)   d'un magistrat d'une juridiction pénale;
-- d)   d'un magistrat d'une juridiction administrative;
-- e)   d'un membre du personnel du pouvoir judiciaire. 2 Les magistrats mentionnés à l'alinéa 1, lettres b, c et d, sont élus par la conférence des présidents de juridiction, pour 3 ans, selon le système majoritaire prévu pour la désignation des présidents de juridiction. Ils peuvent être reconduits une fois. Ils sont choisis parmi les magistrats exerçant une charge à plein temps. 3 Le membre du personnel du pouvoir judiciaire est élu pour 3 ans à bulletins secrets selon le système majoritaire prévu par la législation genevoise sur les droits politiques et est rééligible une fois. Il est choisi parmi les membres du personnel du pouvoir judiciaire exerçant une activité à plein temps. Peuvent participer au vote les membres du personnel qui, au 31 décembre de l'année précédant l'élection, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins. 4 La commission de gestion édicte son règlement de fonctionnement.
+- a) du procureur général, qui la préside;
+- b) d'un magistrat d'une juridiction civile;
+- c) d'un magistrat d'une juridiction pénale;
+- d) d'un magistrat d'une juridiction administrative;
+- e) d'un membre du personnel du pouvoir judiciaire. 2 Les magistrats mentionnés à l'alinéa 1, lettres b, c et d, sont élus par la conférence des présidents de juridiction, pour 3 ans, selon le système majoritaire prévu pour la désignation des présidents de juridiction. Ils peuvent être reconduits une fois. Ils sont choisis parmi les magistrats exerçant une charge à plein temps. 3 Le membre du personnel du pouvoir judiciaire est élu pour 3 ans à bulletins secrets selon le système majoritaire prévu par la législation genevoise sur les droits politiques et est rééligible une fois. Il est choisi parmi les membres du personnel du pouvoir judiciaire exerçant une activité à plein temps. Peuvent participer au vote les membres du personnel qui, au 31 décembre de l'année précédant l'élection, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins. 4 La commission de gestion édicte son règlement de fonctionnement.
 
 #### Art. 75B(148) <a id="art-75b"></a>
 
-1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département des institutions. Si le Conseil d'Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget. 2 La commission de gestion coordonne de manière rationnelle et efficace l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire. 3 Elle organise le contrôle de gestion et l'audit internes .
+1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département de la sécurité, de la police et de l’environnement(150). Si le Conseil d'Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget. 2 La commission de gestion coordonne de manière rationnelle et efficace l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire. 3 Elle organise le contrôle de gestion et l'audit internes.
 
 #### Art. 75C(111) <a id="art-75c"></a>
 
-La commission de gestion peut déléguer partie de ses tâches à un bureau de trois membres, choisis en son sein, assistés du secrétaire général.
+La commission de gestion peut déléguer partie de ses tâches à un bureau de 3 membres, choisis en son sein, assistés du secrétaire général.
 
 #### Art. 75D(148) <a id="art-75d"></a>
 
@@ -726,22 +726,22 @@ La commission de gestion assume en outre toutes les tâches qui lui sont dévolu
 
 #### Art. 75E(148) <a id="art-75e"></a>
 
-1 La commission de gestion est assistée par le secrétaire général du pouvoir judiciaire . 2 Le secrétaire général du pouvoir judiciaire est choisi par la commission de gestion sur préavis de la conférence des présidents de juridiction. 3 Il est chargé :
+1 La commission de gestion est assistée par le secrétaire général du pouvoir judiciaire. 2 Le secrétaire général du pouvoir judiciaire est choisi par la commission de gestion sur préavis de la conférence des présidents de juridiction. 3 Il est chargé :
 
-- a)   de diriger le personnel du pouvoir judiciaire;
-- b)   de la préparation des projets de budget de fonctionnement, de comptes et de rapport de gestion du pouvoir judicaire;
-- c)   d'assurer l'exécution des décisions de la commission de gestion;
-- d)   d'assurer le secrétariat et l'exécution des décisions de la conférence des présidents de juridiction;
-- e)   de toute autre tâche déléguée par la commission de gestion et la conférence des présidents de juridiction. 4 Il assiste, avec voix consultative, aux séances de la commission de gestion et de la conférence des présidents de juridiction.
+- a) de diriger le personnel du pouvoir judiciaire;
+- b) de la préparation des projets de budget de fonctionnement, de comptes et de rapport de gestion du pouvoir judicaire;
+- c) d'assurer l'exécution des décisions de la commission de gestion;
+- d) d'assurer le secrétariat et l'exécution des décisions de la conférence des présidents de juridiction;
+- e) de toute autre tâche déléguée par la commission de gestion et la conférence des présidents de juridiction. 4 Il assiste, avec voix consultative, aux séances de la commission de gestion et de la conférence des présidents de juridiction.
 
 #### Art. 75F(148) <a id="art-75f"></a>
 
 1 La conférence des présidents de juridiction est composée du procureur général, et des présidents de la Cour de cassation, de la Cour de justice, du Tribunal administratif, du Tribunal cantonal des assurances sociales, du Tribunal de première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse et de la commission de surveillance des offices des poursuites et des faillites. 2 En cas d'empêchement, le procureur général est remplacé par un procureur et les présidents de juridiction par leur vice-président. 3 La conférence des présidents de juridiction est chargée :
 
-- a)   d'élire les magistrats siégeant à la commission de gestion;
-- b)   de préaviser le choix du secrétaire général du pouvoir judiciaire;
-- c)   de veiller à la formation continue des magistrats du pouvoir judiciaire, en leur accordant si nécessaire des décharges à cet effet;
-- d)   de mettre en place un système d'évaluation de l'activité des juridictions. 4 La conférence des présidents de juridiction édicte son règlement de fonctionnement. Elle élit son président parmi ses membres.
+- a) d'élire les magistrats siégeant à la commission de gestion;
+- b) de préaviser le choix du secrétaire général du pouvoir judiciaire;
+- c) de veiller à la formation continue des magistrats du pouvoir judiciaire, en leur accordant si nécessaire des décharges à cet effet;
+- d) de mettre en place un système d'évaluation de l'activité des juridictions. 4 La conférence des présidents de juridiction édicte son règlement de fonctionnement. Elle élit son président parmi ses membres.
 
 #### Art. 75G(148) <a id="art-75g"></a>
 
@@ -1024,7 +1024,7 @@ Avant d’entrer en fonction, les huissiers prêtent devant le Conseil d’Etat 
 
 #### Art. 148(25) Obligation de procéder personnellement <a id="art-148"></a>
 
-1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère. Exceptions 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président. 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé par le département des institutions(131) sur le vu d’un certificat délivré par le procureur général.
+1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère. Exceptions 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président. 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé par le département de la sécurité, de la police et de l’environnement(150) sur le vu d’un certificat délivré par le procureur général.
 
 #### Art. 149(25) Commission de surveillance <a id="art-149"></a>
 
@@ -1201,7 +1201,15 @@ Le Conseil d'Etat édicte les dispositions réglementaires nécessaires à l'ex�
 
 #### Art. 162(124) Dispositions transitoires(142) <a id="art-162"></a>
 
-Modification du 13 février 2004 1 En dérogation à l’article 56U, alinéa 1, le Tribunal cantonal des assurances sociales siège au nombre de 3 juges, sans assesseur, jusqu’à l’entrée en fonction des juges assesseurs élus conformément à l’article 56T, lettre c (loi 9078 du 14 novembre 2003, entrée en vigueur le 10 janvier 2004); l’instruction des causes peut être conduite par un juge. Modification du 25 janvier 2008 2 La modification du 25 janvier 2008 s'applique exclusivement aux causes dans lesquelles la saisine de la juridiction de jugement intervient postérieurement à son entrée en vigueur. Avec l'accord de toutes les parties, la Cour correctionnelle peut toutefois se dessaisir en faveur du Tribunal de police des causes dans lesquelles le Ministère public entend requérir une peine privative de liberté ne dépassant pas 3 ans et qui n'ont pas encore été convoquées pour l'instruction définitive.(142) Modifications du 18 septembre 2008 3 Les juridictions administratives visées par la modification du 18 septembre 2008 connaissent de tous les recours entrant dans leurs attributions déposés postérieurement à l'entrée en vigueur de la modification du 18 septembre 2008.(145) 4 Les recours interjetés avant l’entrée en vigueur de la modification du 18 septembre 2008 et pendants devant une autre juridiction sont transmis d’office au Tribunal administratif, respectivement à la commission cantonale de recours en matière administrative, s’ils entrent dans leur compétence en vertu des dispositions du nouveau droit.(145) 5 Toutefois, dans l'hypothèse visée à l'alinéa précédent, la juridiction compétente au moment du dépôt du recours reste saisie si toutes les parties en font la demande et que la cause est en état d'être jugée.(145) 6 L'article 12, lettre h, de la loi de procédure fiscale, du 4 octobre 2001, s'applique alors par analogie à la commission cantonale de recours en matière d'impôts et à la commission cantonale de recours instituée par le règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre 1958.(145) 7 La commission cantonale de recours en matière administrative siège dans la composition prévue à l'article 56X, alinéa 1, de la présente loi jusqu'à l'entrée en fonction de ses juges assesseurs.(145)
+Modification du 13 février 2004 1 En dérogation à l’article 56U, alinéa 1, le Tribunal cantonal des assurances sociales siège au nombre de 3 juges, sans assesseur, jusqu’à l’entrée en fonction des juges assesseurs élus conformément à l’article 56T, lettre c (loi 9078 du 14 novembre 2003, entrée en vigueur le 10 janvier 2004); l’instruction des causes peut être conduite par un juge. Modification du 25 janvier 2008 2 La modification du 25 janvier 2008 s'applique exclusivement aux causes dans lesquelles la saisine de la juridiction de jugement intervient postérieurement à son entrée en vigueur. Avec l'accord de toutes les parties, la Cour correctionnelle peut toutefois se dessaisir en faveur du Tribunal de police des causes dans lesquelles le Ministère public entend requérir une peine privative de liberté ne dépassant pas 3 ans et qui n'ont pas encore été convoquées pour l'instruction définitive.(142) Modifications du 18 septembre 2008 3 Les juridictions administratives visées par la modification du 18 septembre 2008 connaissent de tous les recours entrant dans leurs attributions déposés postérieurement à l'entrée en vigueur de la modification du 18 septembre 2008.(145) 4 Les recours interjetés avant l’entrée en vigueur de la modification du 18 septembre 2008 et pendants devant une autre juridiction sont transmis d’office au Tribunal administratif, respectivement à la commission cantonale de recours en matière administrative, s’ils entrent dans leur compétence en vertu des dispositions du nouveau droit.(145) 5 Toutefois, dans l'hypothèse visée à l'alinéa précédent, la juridiction compétente au moment du dépôt du recours reste saisie si toutes les parties en font la demande et que la cause est en état d'être jugée.(145) 6 L'article 12, lettre h, de la loi de procédure fiscale, du 4 octobre 2001, s'applique alors par analogie à la commission cantonale de recours en matière d'impôts et à la commission cantonale de recours instituée par le règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre 1958.(145) 7 La commission cantonale de recours en matière administrative siège dans la composition prévue à l'article 56X, alinéa 1, de la présente loi jusqu'à l'entrée en fonction de ses juges assesseurs.(145) Modification du 11 février 2010 8 En dérogation à l'article 12, alinéa 1, lettre a, le Tribunal de la jeunesse est composé :
+
+- a) de 4 juges juristes et de 4 suppléants à compter du 1 er août 2010; ces magistrats doivent remplir les conditions prévues aux articles 60 et 60B. (149) 9 En dérogation à l'article 38, alinéa 1, les fonctions du Ministère public sont exercées par 1 procureur général, 2 procureurs et 10 substituts à compter du 1 er septembre 2010.(149) 10 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 30 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du 1er septembre 2010. Sur les 30 postes de juges, 2 sont dédoublés en postes à mi-temps. (149) 11 En dérogation à l'article 38, alinéa 1, les fonctions du Ministère public sont exercées par 1 procureur général, 2 procureurs et 11 substituts à compter du 1 er octobre 2010.(149) 12 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 32 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du 1er octobre 2010. Sur les 32 postes de juges, 2 sont dédoublés en postes à mi-temps. (149) 13 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 34 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du 1er novembre 2010. Sur les 34 postes de juges, 2 sont dédoublés en postes à mi-temps. (149) 14 En dérogation à l'article 38, alinéa 1, les fonctions du Ministère public sont exercées par 1 procureur général, 2 procureurs et 12 substituts à compter du 1 er décembre 2010.(149) 15 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 35 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du 1er décembre 2010. Sur les 35 postes de juges, 2 sont dédoublés en postes à mi-temps. (149) 16 Dans les 3 mois à compter de l’entrée en vigueur de la présente modification, le procureur général arrête entre 3 et 5 le nombre des premiers procureurs provisoires qu’il entend faire désigner, puis les fait désigner par un collège composé, outre de lui-même :
+- a) du président de la Cour de justice, ou d’un magistrat de sa juridiction désigné par lui;
+- b) du président du Tribunal de première instance ou d’un magistrat de sa juridiction désigné par lui;
+- c) d’un juge d’instruction élu par le collège des juges d’instruction;
+- d) d’un magistrat du Ministère public élu par les membres de cette juridiction. (149) 17 L’élection des représentants du collège des juges d’instruction et du Ministère public, ainsi que celle des premiers procureurs provisoires, a lieu au bulletin secret, à la majorité absolue des votants au premier tour, à la majorité relative au second tour. En cas d’égalité, le rang est déterminant.(149) 18 Les premiers procureurs provisoires :
+- a) sont chargés, sous la direction du procureur général, de préparer la mise en œuvre, au sein du Ministère public, de la loi sur l’organisation judiciaire, du 9 octobre 2009 [loi 10462]. Ils n’exercent pas à ce titre de fonctions juridictionnelles ni hiérarchiques spécifiques;
+- b) entrent en fonction le 1 er janvier 2011 en qualité de premiers procureurs, conformément à l’article 145, alinéa 4, de la loi précitée. (149)
 
 #### Art. 163(139) Clause abrogatoire <a id="art-163"></a>
 
@@ -1509,4 +1517,8 @@ n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a; a. :
 | 147. n. : 65A | 23.01.2009 | 31.03.2009 |
 | 148. n. : 75E, 75F, 75G; | 26.06.2009 | 01.11.2009 |
 
-n.t. : 56B/3, titre III de la 2e partie, 75A, 75B, 75D, 99/4, 108/2; a. : 111
+n.t. : 56B/3, titre III de la 2 e partie, 75A, 75B, 75D, 99/4, 108/2; a. : 111
+
+| 149. n. :162/8, 162/9, 162/10, 162/11, 162/12, 162/13, 162/14, 162/15, 162/16, 162/17, 162/18 | 11.02.2010 | 17.04.2010 |
+|---|---|---|
+| 150. n.t. : rectification selon 7C/1, B 2 05 (35A/1d, 37G/6, 75B/1, 148/3) | 18.05.2010 | 18.05.2010 |

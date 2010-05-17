@@ -4,7 +4,7 @@ nr: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 short: "LMDPu"
 link: "https://www.lexfind.ch/fe/de/tol/31796"
-version_date: "2008-11-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2008-11-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ On entend par manifestation au sens de la présente loi tout rassemblement, cort
 
 ## Art. 3 Principe de l'autorisation <a id="art-3"></a>
 
-L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département des institutions (ci-après : le département).
+L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département de la sécurité, de la police et de l’environnement (1) (ci-après : département).
 
 ## Art. 4 Procédure d'autorisation <a id="art-4"></a>
 
@@ -78,4 +78,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ## L sur les manifestations sur le domaine public
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (3) | 18.05.2010 | 18.05.2010 |
+|---|---|---|

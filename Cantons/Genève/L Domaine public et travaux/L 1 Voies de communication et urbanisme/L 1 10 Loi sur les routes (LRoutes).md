@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2009-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -176,7 +176,7 @@ Le département contrôle l’emploi des sommes allouées aux communes à titre 
 
 1 L'éclairage des voies publiques communales est à la charge des communes. 2 Les frais de signalisation des voies publiques communales sont à la charge de l'Etat, à l'exclusion des dépenses relatives :
 
-- a) à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être confiées à des mandataires agréés par le département du territoire; l'entretien et le remplacement de ces installations sont à la charge de la collectivité publique qui en a assumé les frais de fourniture et de pose;
+- a) à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être confiées à des mandataires agréés par le département de l’intérieur et de la mobilité(32); l'entretien et le remplacement de ces installations sont à la charge de la collectivité publique qui en a assumé les frais de fourniture et de pose;
 - b) à l'entretien et à la consommation d'énergie des signaux éclairés et des bornes lumineuses;
 - c) au marquage des chaussées;
 - d) à l'établissement et à l'entretien des refuges.
@@ -419,11 +419,11 @@ Les clôtures, murs de soutènement et talus bordant la voie publique doivent ê
 
 ### Art. 75(16) Enlèvement d’arbres <a id="art-75"></a>
 
-L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département du territoire (28).
+L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département de l’intérieur et de la mobilité(32).
 
 ### Art. 76 Taille des arbres et haies <a id="art-76"></a>
 
-Les propriétaires sont tenus de couper jusqu’à une hauteur de 4,50 m au-dessus du niveau de la chaussée toutes les branches qui s’étendent sur la voie publique. Les haies doivent être taillées aux hauteurs fixées à l’article 70 et ne pas empiéter sur la voie publique.
+Les propriétaires sont tenus de couper jusqu’à une hauteur de 4,50 m au‑dessus du niveau de la chaussée toutes les branches qui s’étendent sur la voie publique. Les haies doivent être taillées aux hauteurs fixées à l’article 70 et ne pas empiéter sur la voie publique.
 
 ## Chapitre V Mesures administratives, recouvrement des frais, sanctions et recours
 
@@ -603,3 +603,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 
 | 31. n.t. : 93 (note), 93/1; a. : 94 | 18.09.2008 | 01.01.2009 |
 |---|---|---|
+| 32. n.t. : rectification selon 7C/1, B 2 05 (28/2a, 75) | 18.05.2010 | 18.05.2010 |

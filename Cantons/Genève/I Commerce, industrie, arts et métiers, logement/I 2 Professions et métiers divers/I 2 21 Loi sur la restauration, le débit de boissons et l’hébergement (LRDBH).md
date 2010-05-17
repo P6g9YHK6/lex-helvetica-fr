@@ -4,7 +4,7 @@ nr: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 short: "LRDBH"
 link: "https://www.lexfind.ch/fe/de/tol/31228"
-version_date: "2008-07-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -49,7 +49,7 @@ La présente loi régit :
 
 ### Art. 4 Principe <a id="art-4"></a>
 
-1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département de l'économie et de la santé(11) (ci-après : le département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification des conditions de l’autorisation antérieure. 3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement. L’accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
+1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de l'économie et de la santé(15) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification des conditions de l’autorisation antérieure. 3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement. L’accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
 
 ### Art. 5 Conditions relatives à l’exploitant <a id="art-5"></a>
 
@@ -577,3 +577,4 @@ n.t. : 43, 48; n. : 4/3, 8A, 20A; 01.01.1997 n.t. : 2, 6/1, 15/3, 27, 54, 67/1, 
 | 12. a. : 74/2 | 17.11.2006 | 27.01.2007 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (3/1b) | 01.01.2008 | 01.01.2008 |
 | 14. n.t. : 5/2, 7/2a | 24.01.2008 | 01.07.2008 |
+| 15. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |

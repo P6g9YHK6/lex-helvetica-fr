@@ -4,7 +4,7 @@ nr: "M 5 30"
 title: "Loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture"
 short: "LMBA"
 link: "https://www.lexfind.ch/fe/de/tol/31109"
-version_date: "2008-11-11"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -42,7 +42,7 @@ Indépendamment des éventuelles subventions fédérales, l’Etat concourt à l
 
 ### Art. 5 Procédure <a id="art-5"></a>
 
-1 La demande de contributions fait l’objet d’une requête de l’exploitant à la direction générale de l’agriculture (2) (ci-après : direction générale (2)). 2 L’octroi de contributions est subordonné à la conclusion d’une convention entre la direction générale (2) et l’exploitant, où sont fixés les droits et obligations respectifs des parties. 3 Les mesures de compensations écologiques faisant l’objet de la convention doivent être approuvées par le propriétaire du bien-fonds, lorsque celui-ci n’en est pas l’exploitant.
+1 La demande de contributions fait l’objet d’une requête de l’exploitant à la direction générale de l’agriculture (2) (ci-après : la direction générale (2)). 2 L’octroi de contributions est subordonné à la conclusion d’une convention entre la direction générale (2) et l’exploitant, où sont fixés les droits et obligations respectifs des parties. 3 Les mesures de compensations écologiques faisant l’objet de la convention doivent être approuvées par le propriétaire du bien-fonds, lorsque celui-ci n’en est pas l’exploitant.
 
 ### Art. 6 Convention <a id="art-6"></a>
 
@@ -74,7 +74,7 @@ Le Conseil d’Etat est chargé de prendre les dispositions réglementaires d’
 1 Une commission consultative assiste la direction générale (2) dans l’application des tâches relevant de la loi. 2 Elle lui donne les préavis que la direction générale (2) sollicite à propos des requêtes dont celle-ci est saisie. 3 Elle procède régulièrement à une évaluation d’ensemble de l’application de la loi et lui fait rapport à ce propos. 4 Elle est nommée au début de chaque législature par le Conseil d’Etat et comprend 6 membres :
 
 - a) 1 représentant du département chargé de l’agriculture (ci-après : département);
-- b) 1 représentant du département chargé de l’environnement;
+- b) 1 représentant du département chargé de la nature et du paysage (3);
 - c) 2 représentants des milieux agricoles, sur proposition d'AgriGenève; (1)
 - d) 2 représentants des milieux de protection de la nature, sur proposition des organisations concernées.
 
@@ -113,3 +113,4 @@ Modifications :
 | 1. n.t. : 10/4c | 21.10.2004 | 01.01.2005 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 10/1, 10/2, 11/1, 12/2, 12/3, 13) | 11.11.2008 | 11.11.2008 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (10/4b) | 18.05.2010 | 18.05.2010 |

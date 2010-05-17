@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2010-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -246,9 +246,9 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 ### Art. 40 Membres <a id="art-40"></a>
 
-1 Le tribunal comprend :
+1 Le tribunal comprend : (21)
 
-- a) un président et son suppléant qui sont choisis parmi les juges du Tribunal cantonal des assurances sociales; (5)
+- a) un président choisi parmi les juges, et 1 à 6 suppléants choisis parmi les juges et les juges suppléants du Tribunal cantonal des assurances sociales;
 - b) 3 représentants de la Caisse nationale suisse d’assurance en cas d’accidents (SUVA);
 - c) 3 représentants des assureurs-maladie;
 - d) 3 représentants des médecins;
@@ -289,7 +289,7 @@ Le président fixe la date et le lieu des audiences du tribunal et désigne un g
 
 ### Art. 46 Frais <a id="art-46"></a>
 
-1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments d’écriture), ainsi qu’une indemnité globale s’élevant de 30 à 300 F. 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter. 3 Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
+1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 F.(21) 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter. 3 Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
 
 ## Chapitre VIII Sanctions
 
@@ -371,3 +371,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 |---|---|---|
 | 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2) | 11.11.2008 | 11.11.2008 |
 | 20. n.t. : 27/a | 27.09.2009 | 01.01.2010 |
+| 21. n.t. : 40/1a, 46/1 | 19.03.2010 | 18.05.2010 |

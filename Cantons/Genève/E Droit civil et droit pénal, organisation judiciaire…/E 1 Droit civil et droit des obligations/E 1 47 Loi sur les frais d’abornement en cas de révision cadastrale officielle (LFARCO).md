@@ -4,7 +4,7 @@ nr: "E 1 47"
 title: "Loi sur les frais d’abornement en cas de révision cadastrale officielle"
 short: "LFARCO"
 link: "https://www.lexfind.ch/fe/de/tol/31694"
-version_date: "2008-11-11"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -56,7 +56,7 @@ La radiation de l’inscription de l’annotation appropriée prévue à l’art
 
 ### Art. 8 Bordereaux <a id="art-8"></a>
 
-1 Les bordereaux des frais d’abornement sont établis et notifiés aux personnes intéressées par le département du territoire (7) (ci-après : département). 2 La créance de l’Etat est productive d’intérêts aux taux de 5% dès le 31 e jour après la notification du bordereau. (6)
+1 Les bordereaux des frais d’abornement sont établis et notifiés aux personnes intéressées par le département de l’intérieur et de la mobilité (9) (ci‑après : département). 2 La créance de l’Etat est productive d’intérêts aux taux de 5% dès le 31 e jour après la notification du bordereau. (6)
 
 ## Chapitre II Recouvrement des frais
 
@@ -99,3 +99,4 @@ Modifications :
 | 6. a. : 8/2 (d. : 8/3 >> 8/2), chap. III, 11 | 11.06.1999 | 01.01.2000 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (8) | 28.02.2006 | 28.02.2006 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (4/1, 5/1) | 11.11.2008 | 11.11.2008 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (8/1) | 18.05.2010 | 18.05.2010 |

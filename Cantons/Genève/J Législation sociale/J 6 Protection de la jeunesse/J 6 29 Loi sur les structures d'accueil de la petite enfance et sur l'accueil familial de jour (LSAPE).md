@@ -4,7 +4,7 @@ nr: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 short: "LSAPE"
 link: "https://www.lexfind.ch/fe/de/tol/31676"
-version_date: "2008-02-12"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2004-01-10"
 source_format: "pdf"
@@ -34,15 +34,15 @@ La présente loi a pour but de :
 
 ## Art. 3 Rôle du canton <a id="art-3"></a>
 
-1 Le canton autorise et surveille les structures d'accueil, les structures de coordination de l'accueil familial à la journée ainsi que les familles d'accueil. 2 (2) 3 Il établit en étroite collaboration avec les communes les éléments de la planification afin d'identifier les besoins pour l'ensemble du canton. Un observatoire cantonal de la petite enfance est institué à cet effet. 4 Il coordonne une politique d'information sur les différents modes de garde possibles ainsi que sur les places disponibles en travaillant en réseau avec les communes et tous les organismes publics ou privés concernés.
+1 Le canton autorise et surveille les structures d'accueil, les structures de coordination de l'accueil familial à la journée ainsi que les familles d'accueil. 2 (2) 3 Il établit en étroite collaboration avec les communes les éléments de la planification afin d’identifier les besoins pour l’ensemble du canton. Un observatoire cantonal de la petite enfance est institué à cet effet. 4 Il coordonne une politique d'information sur les différents modes de garde possibles ainsi que sur les places disponibles en travaillant en réseau avec les communes et tous les organismes publics ou privés concernés.
 
 ## Art. 4 Rôle des communes <a id="art-4"></a>
 
-1 Les communes ou groupements de communes s'efforcent de maintenir et de créer des places d'accueil répondant à la demande dans les différents modes de garde pour les enfants de 0 à 4 ans, limite portée à 12 ans pour les familles d'accueil. 2 Elles en assurent le financement après déduction de la participation des parents et d'éventuelles autres recettes. (2)
+1 Les communes ou groupements de communes s’efforcent de maintenir et de créer des places d'accueil répondant à la demande dans les différents modes de garde pour les enfants de 0 à 4 ans, limite portée à 12 ans pour les familles d'accueil. 2 Elles en assurent le financement après déduction de la participation des parents et d'éventuelles autres recettes. (2)
 
 ## Art. 5 Accès aux modes de garde <a id="art-5"></a>
 
-1 Le choix du mode de garde est libre dans la mesure des places disponibles. 2 Les structures d'accueil sont ouvertes sans discrimination. 3 Toutefois, les communes peuvent donner un accès prioritaire à leurs habitants et/ou à ceux qui y travaillent.
+1 Le choix du mode de garde est libre dans la mesure des places disponibles. 2 Les structures d’accueil sont ouvertes sans discrimination. 3 Toutefois, les communes peuvent donner un accès prioritaire à leurs habitants et/ou à ceux qui y travaillent.
 
 ## Art. 6 Participation des parents <a id="art-6"></a>
 
@@ -50,7 +50,7 @@ La présente loi a pour but de :
 
 ## Art. 7 Autorisation d'ouverture et surveillance des structures d'accueil <a id="art-7"></a>
 
-1 Le département de l'instruction publique (ci-après le département) autorise et surveille les structures d'accueil et les structures de coordination de l'accueil familial à la journée sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial. 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département. 3 Le règlement détermine la procédure. 4 La délivrance et le maintien de l'autorisation d'ouvrir une structure d'accueil sont subordonnés au respect des normes réglementaires relatives :
+1 Le département de l'instruction publique, de la culture et du sport (3) (ci‑après : département) autorise et surveille les structures d'accueil et les structures de coordination de l'accueil familial à la journée sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial. 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département. 3 Le règlement détermine la procédure. 4 La délivrance et le maintien de l'autorisation d'ouvrir une structure d'accueil sont subordonnés au respect des normes réglementaires relatives :
 
 - a) à la sécurité des bâtiments et des installations destinées à recevoir des jeunes enfants;
 - b) aux normes d'encadrement des enfants;
@@ -65,7 +65,7 @@ La présente loi a pour but de :
 
 ## Art. 9 Familles d'accueil à la journée <a id="art-9"></a>
 
-1 Le droit d'accueillir à son domicile des enfants de 0 à 12 ans à la journée et contre rémunération est soumis à autorisation du département. 2 Le département subordonne l'octroi de l'autorisation au respect des normes de l'ordonnance fédérale réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du 19 octobre 1977, ainsi qu'à celles de la présente loi et de son règlement d'application. Ces dernières visent en particulier à assurer la sécurité et le bien-être des enfants. 3 La surveillance des familles d'accueil est exercée par le département conformément aux normes fédérales et cantonales. 4 La famille d'accueil doit être engagée par une structure de coordination de l'accueil familial à la journée.
+1 Le droit d'accueillir à son domicile des enfants de 0 à 12 ans à la journée et contre rémunération est soumis à autorisation du département. 2 Le département subordonne l'octroi de l'autorisation au respect des normes de l'ordonnance fédérale réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du 19 octobre 1977, ainsi qu’à celles de la présente loi et de son règlement d'application. Ces dernières visent en particulier à assurer la sécurité et le bien-être des enfants. 3 La surveillance des familles d'accueil est exercée par le département conformément aux normes fédérales et cantonales. 4 La famille d'accueil doit être engagée par une structure de coordination de l'accueil familial à la journée.
 
 ## Art. 10 Structures de coordination de l'accueil familial à la journée <a id="art-10"></a>
 
@@ -97,9 +97,9 @@ Le canton veille à permettre la prise en charge en urgence des enfants lorsque 
 
 Les décisions prises en application de la présente loi ou de son règlement d'application peuvent faire l'objet d'un recours auprès de la Cour de justice.
 
-## Art. 18 Rapport d'évaluation <a id="art-18"></a>
+## Art. 18 Rapport d’évaluation <a id="art-18"></a>
 
-Le Conseil d'Etat présente un rapport d'évaluation en termes qualitatif et quantitatif tous les 4 ans. Le premier rapport intervient fin 2005.
+Le Conseil d'Etat présente un rapport d’évaluation en termes qualitatif et quantitatif tous les 4 ans. Le premier rapport intervient fin 2005.
 
 ## Art. 19 Dispositions d'application <a id="art-19"></a>
 
@@ -115,8 +115,9 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ## L sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée
 
-Modification :
+Modifications :
 
 | 1. n.t. : 15 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
 | 2. n.t. : 4/2; a. : 3/2, 12 | 13.12.2007 | 12.02.2008 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 18.05.2010 | 18.05.2010 |

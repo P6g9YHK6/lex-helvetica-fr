@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2010-02-16"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -471,7 +471,7 @@ Dès le 1er janvier 2009 et jusqu'à l'entrée en vigueur d'une nouvelle évalua
 
 ### Art. 25(2) Généralités <a id="art-25"></a>
 
-1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique. 2 Les traitements des postes à temps partiel sont proportionnels à ceux des postes à temps complet. (21) 3 Le traitement initial fixé par le règlement tient compte de l'expérience professionnelle antérieure à l'engagement lorsque celle-ci est jugée utile à l'enseignement, ainsi que des années consacrées à l'éducation des enfants, par l'octroi de la contre-valeur d'une ou de plusieurs augmentations annuelles. Il tient également compte de l'absence des titres requis par la diminution du traitement initial d'une ou de plusieurs classes de traitement en dessous de la classe de fonction.(21) 4 Les maîtresses et les maîtres sont mis au bénéfice des augmentations annuelles dès leur engagement. (21) 5 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du maître est coulissé dans sa classe de fonction dès l'obtention du titre requis.(21)
+1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique, de la culture et du sport(32). 2 Les traitements des postes à temps partiel sont proportionnels à ceux des postes à temps complet. (21) 3 Le traitement initial fixé par le règlement tient compte de l'expérience professionnelle antérieure à l'engagement lorsque celle-ci est jugée utile à l'enseignement, ainsi que des années consacrées à l'éducation des enfants, par l'octroi de la contre-valeur d'une ou de plusieurs augmentations annuelles. Il tient également compte de l'absence des titres requis par la diminution du traitement initial d'une ou de plusieurs classes de traitement en dessous de la classe de fonction.(21) 4 Les maîtresses et les maîtres sont mis au bénéfice des augmentations annuelles dès leur engagement. (21) 5 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du maître est coulissé dans sa classe de fonction dès l'obtention du titre requis.(21)
 
 ## Chapitre II Fonctionnaires de l’enseignement primaire
 
@@ -602,3 +602,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 30. n.t. : 21 | 25.06.2009 | 25.08.2009 |
 |---|---|---|
 | 31. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1 | 17.12.2009 | 16.02.2010 |
+| 32. n.t. : rectification selon 7C/1, B 2 05 (25/1) | 18.05.2010 | 18.05.2010 |

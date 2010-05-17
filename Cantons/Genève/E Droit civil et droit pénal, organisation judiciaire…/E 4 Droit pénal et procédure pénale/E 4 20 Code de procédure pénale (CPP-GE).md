@@ -4,7 +4,7 @@ nr: "E 4 20"
 title: "Code de procédure pénale"
 short: "CPP-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31462"
-version_date: "2009-04-28"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -531,7 +531,7 @@ En matière d’infractions qui ne sont poursuivies que sur plainte, tout ou par
 
 ### Art. 101A(31) Recours <a id="art-101a"></a>
 
-1 A l'exclusion du procureur général, le plaideur dont le recours contre une décision du juge d'instruction est déclaré irrecevable ou mal fondé peut être condamné aux frais de l'Etat et aux dépens de l'autre partie. 2 A l'exclusion du chef de la police, le plaideur dont le recours contre une décision du procureur général est déclaré irrecevable ou mal fondé peut être condamné aux frais de l'Etat et aux dépens de l'autre partie. 3 Le condamné dont le recours contre une décision du département des institutions ou de l'un de ses services est déclaré irrecevable ou mal fondé peut être condamné aux frais de l'Etat.
+1 A l'exclusion du procureur général, le plaideur dont le recours contre une décision du juge d'instruction est déclaré irrecevable ou mal fondé peut être condamné aux frais de l'Etat et aux dépens de l'autre partie. 2 A l'exclusion du chef de la police, le plaideur dont le recours contre une décision du procureur général est déclaré irrecevable ou mal fondé peut être condamné aux frais de l'Etat et aux dépens de l'autre partie. 3 Le condamné dont le recours contre une décision du département de la sécurité, de la police et de l’environnement (35) ou de l'un de ses services est déclaré irrecevable ou mal fondé peut être condamné aux frais de l'Etat.
 
 ### Art. 102(31) Cassation <a id="art-102"></a>
 
@@ -622,7 +622,7 @@ par expert en général La police judiciaire peut, lorsque les circonstances et 
 
 - a) le procureur général;
 - b) le juge d’instruction;
-- c) le conseiller d’Etat chargé du département des institutions; (30)
+- c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (35);(30)
 - d) le chef de la police et les officiers de police désignés par la loi. 2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d’amener.
 
 ### Art. 111A(21) Informations à des tiers <a id="art-111a"></a>
@@ -643,7 +643,7 @@ Le procureur général ou un officier de police peut charger l’institut univer
 
 - a) le procureur général;
 - b) le juge d’instruction;
-- c) le conseiller d’Etat chargé du département des institutions. (30) 2 Elle peut l’être également par toute autorité à qui la loi en donne le pouvoir pour l’exécution de tâches déterminées. Communication directe 3 Lorsque les investigations de la police judiciaire ont été faites à la demande d’une autorité autre que le procureur général, le rapport est adressé directement à cette autorité.
+- c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (35).(30) 2 Elle peut l’être également par toute autorité à qui la loi en donne le pouvoir pour l’exécution de tâches déterminées. Communication directe 3 Lorsque les investigations de la police judiciaire ont été faites à la demande d’une autorité autre que le procureur général, le rapport est adressé directement à cette autorité.
 
 ### Art. 114 Procès-verbaux établis par les maires <a id="art-114"></a>
 
@@ -2068,11 +2068,11 @@ L'article 228 s'applique par analogie.
 - a) si le jugement a pu être influencé, en faveur ou en défaveur d'une partie, par un faux témoignage ou une pièce fausse;
 - b) si des faits ou des moyens de preuve sérieux, de nature à faire douter de la légitimité du jugement rendu en faveur ou en défaveur d'une partie, et dont le juge n'avait pas eu connaissance, sont apportés. 2 Les articles 359 à 368 s'appliquent.
 
-## Chapitre II(31) Recours contre les décisions du département des institutions
+## Chapitre II(31) Recours contre les décisions du département de la sécurité, de la police et de l’environnement(35)
 
 ### Art. 376(31) Qualité pour recourir et décisions susceptibles de recours <a id="art-376"></a>
 
-Le procureur général et le condamné peuvent recourir auprès de la Cour de justice contre les décisions prises par le Département des institutions ou l'un de ses services en matière d'exécution des peines et des mesures.
+(35) Le procureur général et le condamné peuvent recourir auprès de la Cour de justice contre les décisions prises par le département de la sécurité, de la police et de l’environnement ou l'un de ses services en matière d'exécution des peines et des mesures.
 
 ### Art. 377(31) Forme, délai et effet suspensif <a id="art-377"></a>
 
@@ -2186,3 +2186,5 @@ Modifications :
 33\. n.t. : 105A (note), 105A/1 25.01.2008 08.04.2008
 
 34\. n.t. : 114A/1b 19.02.2009 28.04.2009
+
+35\. n.t. : rectification selon 7C/1, B 2 05 (101A/3, 111/1c, 113/1c, chap. II du titre VI, 376) 18.05.2010 18.05.2010

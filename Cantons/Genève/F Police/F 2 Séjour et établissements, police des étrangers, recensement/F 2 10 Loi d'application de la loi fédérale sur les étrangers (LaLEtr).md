@@ -4,7 +4,7 @@ nr: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 short: "LaLEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31431"
-version_date: "2009-12-15"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -18,13 +18,13 @@ du 16 juin 1988
 
 (Entrée en vigueur : 15 août 1988)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : loi fédérale), et ses ordonnances d'exécution, (13) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi fédérale), et ses ordonnances d'exécution, (13) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
 ### Art. 1(3) Compétences(6) <a id="art-1"></a>
 
-1 Le département des institutions(10) (ci-après : le département) est l’autorité cantonale de police des étrangers. 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre autorité (art. 97 et 98 de la loi fédérale).(13) 3 Sont réservées les compétences du département de la solidarité et de l'emploi :
+1 Le département de la sécurité, de la police et de l’environnement (16) (ci‑après : département) est l’autorité cantonale de police des étrangers. 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre autorité (art. 97 et 98 de la loi fédérale).(13) 3 Sont réservées les compétences du département de la solidarité et de l'emploi :
 
 - a) en matière de marché du travail;
 - b) relatives au contrôle du respect de la loi fédérale et de ses ordonnances d'exécution en matière d'exercice d'une activité économique;
@@ -123,7 +123,7 @@ Lorsqu'un étranger est remis en liberté, l'office cantonal de la population lu
 
 ### Art. 12D(11) Compétences <a id="art-12d"></a>
 
-1 Le département des institutions et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par l'article 120 de la loi fédérale et ses ordonnances d'exécution.(13) 2 (13) 3 Ils peuvent déléguer ces compétences à l'un de leurs services. 4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Le département(16) et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par l'article 120 de la loi fédérale et ses ordonnances d'exécution.(13) 2 (13) 3 Ils peuvent déléguer ces compétences à l'un de leurs services. 4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 ## Chapitre III(4) Dispositions finales et transitoires
 
@@ -137,7 +137,7 @@ Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canto
 
 ### Art. 13B(4) Relation avec les cantons concordataires <a id="art-13b"></a>
 
-Le département des institutions(10) est chargé des relations avec les cantons concordataires.
+Le département(16) est chargé des relations avec les cantons concordataires.
 
 ### Art. 14 Clause abrogatoire <a id="art-14"></a>
 
@@ -191,3 +191,4 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 | 14. n.t. : 3, 4; a. : 7/5 | 18.09.2008 | 01.01.2009 |
 |---|---|---|
 | 15. a. : 3/3 | 09.10.2009 | 15.12.2009 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (1/1, 12D/1, 13B) | 18.05.2010 | 18.05.2010 |

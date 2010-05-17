@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2008-07-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -236,7 +236,7 @@ Le Conseil d’Etat peut priver un notaire de ses fonctions lorsqu’il constate
 
 ### Art. 49 Contrôle <a id="art-49"></a>
 
-1 Le notaire a l’obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le département des institutions(6) (ci-après : département).(3) 2 Les conclusions du rapport de la fiduciaire ou de l’expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l’alinéa 1. Tout changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3) 3 Le règlement d’application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité des fonds confiés au notaire. 4 Le notaire est tenu de fournir à l’organe de contrôle et, le cas échéant, à la commission de surveillance, les renseignements et documents requis par eux. De plus, il doit confirmer à l’organe de contrôle, qui en fait mention dans les conclusions de son rapport, que toutes les dettes exigibles dues par lui, à titre professionnel et privé, en capital et intérêts, ont été acquittées à la date de la rédaction desdites conclusions.(3) 5 La commission de surveillance peut ordonner le contrôle d’une étude lorsqu’elle estime que les circonstances le justifient. Ce contrôle peut porter sur les actes, procédures, registres, répertoires et archives de l’étude.(3)
+1 Le notaire a l’obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le département de la sécurité, de la police et de l’environnement(9) (ci-après : département).(3) 2 Les conclusions du rapport de la fiduciaire ou de l’expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l’alinéa 1. Tout changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3) 3 Le règlement d’application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité des fonds confiés au notaire. 4 Le notaire est tenu de fournir à l’organe de contrôle et, le cas échéant, à la commission de surveillance, les renseignements et documents requis par eux. De plus, il doit confirmer à l’organe de contrôle, qui en fait mention dans les conclusions de son rapport, que toutes les dettes exigibles dues par lui, à titre professionnel et privé, en capital et intérêts, ont été acquittées à la date de la rédaction desdites conclusions.(3) 5 La commission de surveillance peut ordonner le contrôle d’une étude lorsqu’elle estime que les circonstances le justifient. Ce contrôle peut porter sur les actes, procédures, registres, répertoires et archives de l’étude.(3)
 
 ### Art. 50 Sanctions disciplinaires <a id="art-50"></a>
 
@@ -315,3 +315,4 @@ Modifications :
 | 6. n.t. : rectification selon 7C/1, B 2 05 (49) | 28.02.2006 | 28.02.2006 |
 | 7. n. : 47/2; n.t. : 50/2, 55 | 17.11.2006 | 27.01.2007 |
 | 8. n.t. : 9/1 | 24.01.2008 | 01.07.2008 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 18.05.2010 | 18.05.2010 |

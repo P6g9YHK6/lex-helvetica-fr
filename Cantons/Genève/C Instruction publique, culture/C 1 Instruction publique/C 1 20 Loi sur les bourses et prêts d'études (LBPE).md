@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2010-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -350,7 +350,7 @@ La commission des allocations spéciales examine les demandes en vue de l’octr
 
 1 Participent à chacune des 3 sous-commissions :
 
-- a) 1 représentant juriste du département de l’instruction publique;
+- a) 1 représentant juriste du département de l’instruction publique, de la culture et du sport (23);
 - b) 1 représentant de l’administration fiscale cantonale;
 - c) 1 représentant des associations professionnelles d’employeurs;
 - d) 1 représentant des associations professionnelles de travailleurs;
@@ -370,7 +370,7 @@ La commission des allocations spéciales examine les demandes en vue de l’octr
 
 #### Art. 43 Présidence <a id="art-43"></a>
 
-1 Le chef du département de l’instruction publique nomme pour chaque sous-commission un président et son remplaçant. Il les choisit parmi les membres de la commission. 2 Les 3 présidents veillent à la cohérence de la pratique suivie par la commission.
+1 Le chef du département de l’instruction publique, de la culture et du sport (23) nomme pour chaque sous-commission un président et son remplaçant. Il les choisit parmi les membres de la commission. 2 Les 3 présidents veillent à la cohérence de la pratique suivie par la commission.
 
 #### Art. 44(10) <a id="art-44"></a>
 
@@ -403,7 +403,7 @@ L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un rembo
 
 #### Art. 50 Sanctions pénales <a id="art-50"></a>
 
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse.(15) 2 Le département de l'instruction publique prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15) 3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse.(15) 2 Le département de l'instruction publique, de la culture et du sport (23) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15) 3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
 
 #### Art. 51 Secret fiscal <a id="art-51"></a>
 
@@ -472,3 +472,5 @@ n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23,
 21\. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51) 11.11.2008 11.11.2008
 
 22\. n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à 27.09.2009 01.01.2010 froid), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 21/2, 23/2, 24, 29/1
+
+23\. n.t. : rectification selon 7C/1, B 2 05 (42/1a, 43/1, 50/2) 18.05.2010 18.05.2010
