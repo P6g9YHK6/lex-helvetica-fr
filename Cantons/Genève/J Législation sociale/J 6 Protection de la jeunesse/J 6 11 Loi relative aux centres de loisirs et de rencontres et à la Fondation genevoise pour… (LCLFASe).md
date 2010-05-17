@@ -4,7 +4,7 @@ nr: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 short: "LCLFASe"
 link: "https://www.lexfind.ch/fe/de/tol/31640"
-version_date: "2009-02-10"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2002-08-24"
 source_format: "pdf"
@@ -84,7 +84,7 @@ Les organes de la Fondation sont :
 
 ### Art. 11 Composition et rôle du conseil de fondation <a id="art-11"></a>
 
-1 Le conseil de fondation est constitué de 17 membres au plus. 2 Il compte un nombre égal de représentants du canton et des communes, dont au moins un représentant du département de l'instruction publique et un représentant de la Ville de Genève, qui, ensemble, forment la majorité du conseil.(2) 3 Sont également représentés au conseil de fondation :
+1 Le conseil de fondation est constitué de 17 membres au plus. 2 Il compte un nombre égal de représentants du canton et des communes, dont au moins un représentant du département de l'instruction publique, de la culture et du sport (3) et un représentant de la Ville de Genève, qui, ensemble, forment la majorité du conseil.(2) 3 Sont également représentés au conseil de fondation :
 
 - a) les centres, par des membres des associations de centres, agréés par leur comité et désignés par leur fédération;
 - b) le personnel des centres, de la fédération et le personnel propre de la Fondation régi par la convention collective de travail, par des représentants élus.
@@ -130,3 +130,4 @@ n.t. : 1, 4, 6/4, 14/2
 
 | 2. n. : 15; n.t. : 1/1, 11/2, 11/5, 12/2 | 05.12.2008 | 10.02.2009 |
 |---|---|---|
+| 3. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 18.05.2010 | 18.05.2010 |
