@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2009-06-09"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -425,7 +425,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-1 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département des institutions.(27) 2 Le maire exerce les fonctions qui lui sont dévolues par le code de procédure pénale, du 29 septembre 1977.
+1 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la police et de l’environnement(31). 2 Le maire exerce les fonctions qui lui sont dévolues par le code de procédure pénale, du 29 septembre 1977.
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -529,7 +529,7 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
 
-- a) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède :(9) 1° 50 000 F dans les communes jusqu’à 3 000 habitants; 2° 300 000 F dans les communes de plus de 3 000 habitants; 3° 1 000 000 F en Ville de Genève;
+- a) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède :(9) 1° 50 000 F dans les communes jusqu’à 3 000 habitants, 2° 300 000 F dans les communes de plus de 3 000 habitants, 3° 1 000 000 F en Ville de Genève;
 - b) la création de fonds;
 - c) les baux d’une durée qui excède 12 ans;
 - d) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition;
@@ -723,3 +723,4 @@ a. : 86A/1, 86A/3, 86A/4
 | 30. n.t. : 30A/2 | 03.04.2009 | 09.06.2009 |
 |---|---|---|
 | a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008) | — | — |
+| 31. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 18.05.2010 | 18.05.2010 |

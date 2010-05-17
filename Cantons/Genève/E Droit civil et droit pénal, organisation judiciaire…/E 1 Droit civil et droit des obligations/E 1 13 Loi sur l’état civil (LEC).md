@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2006-02-28"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 19 décembre 1953
 
 (Entrée en vigueur : 1er janvier 1954)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 40 et 119 du code civil; vu l’ordonnance fédérale sur l’état civil, du 1 er juin 1953 (ci-après : ordonnance), (3) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 40 et 119 du code civil; vu l’ordonnance fédérale sur l’état civil, du 1 er juin 1953 (ci-après : l’ordonnance), (3) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -40,13 +40,13 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 
 ### Art. 5(3) Autorité de surveillance <a id="art-5"></a>
 
-Le département des institutions(10) (ci-après : le département) constitue l’autorité de surveillance de l’état civil.
+Le département de la sécurité, de la police et de l’environnement (11) (ci‑après : département) constitue l’autorité de surveillance de l’état civil.
 
 ### Art. 6(6) Délégation de compétence <a id="art-6"></a>
 
 La compétence attribuée au Conseil d’Etat par l’article 16, lettre g, de la loi d’application du code civil et du code des obligations, du 7 mai 1981 (autorisations pour la célébration du mariage d’un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l’un des départements.
 
-### Art. 7(3) Attributions du département des institutions(10) <a id="art-7"></a>
+### Art. 7(3) Attributions du département de la sécurité, de la police et de l’environnement (11) <a id="art-7"></a>
 
 Le département est l’autorité compétente dans les cas suivants :
 
@@ -124,3 +124,4 @@ n.t. : 2°cons., 5, 7-9, 12, 14-15; a. : 3/2
 | 9. n.t. : 1/1, 3/3, 7/a, 8/a | 16.12.1999 | 01.01.2000 |
 |---|---|---|
 | 10. n.t. : rectification selon 7C/1, B 2 05 (5, 7) | 28.02.2006 | 28.02.2006 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 18.05.2010 | 18.05.2010 |

@@ -4,7 +4,7 @@ nr: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 short: "LDévEco"
 link: "https://www.lexfind.ch/fe/de/tol/31223"
-version_date: "2008-12-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-03-01"
 source_format: "pdf"
@@ -55,7 +55,7 @@ La présente loi ne confère aucun droit automatique à une aide financière, à
 
 ### Art. 5(5) Missions <a id="art-5"></a>
 
-Missions générales 1 Le Conseil d’Etat confie au département en charge de l’économie la mise en œuvre de l'ensemble des actions destinées à faire connaître et promouvoir l'économie genevoise à l'intérieur et à l'extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l'image de Genève sur le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation pour le tourisme. Il tient compte des impératifs liés au développement durable. 2 Ces missions générales sont notamment : de favoriser la création de nouvelles entreprises dans le canton; de faciliter le développement des entreprises qui y sont installées; d’inciter les entreprises extérieures à s'y implanter. Missions particulières 3 Le département en charge de l’économie a notamment pour missions particulières :
+Missions générales 1 Le Conseil d’Etat confie au département chargé de l’économie la mise en œuvre de l'ensemble des actions destinées à faire connaître et promouvoir l'économie genevoise à l'intérieur et à l'extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l'image de Genève sur le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation pour le tourisme. Il tient compte des impératifs liés au développement durable. 2 Ces missions générales sont notamment : de favoriser la création de nouvelles entreprises dans le canton; de faciliter le développement des entreprises qui y sont installées; d’inciter les entreprises extérieures à s'y implanter. Missions particulières 3 Le département chargé de l’économie a notamment pour missions particulières :
 
 - a) d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
 - b) de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
@@ -79,7 +79,7 @@ Missions 1 Un conseil stratégique de la promotion économique (ci-après : cons
 - b) 4 représentants issus de l’université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 - c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
 
-3 Le Conseil d’Etat veille à une représentation équitable des deux sexes. 4 Le directeur du service de la promotion économique (6) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde. Périodicité 5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de l’économie et de la santé (4) ou du suppléant qu’il désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.
+3 Le Conseil d’Etat veille à une représentation équitable des deux sexes. 4 Le directeur du service de la promotion économique (6) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde. Périodicité 5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la santé(7) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.
 
 ### Art. 7 Information <a id="art-7"></a>
 
@@ -152,3 +152,4 @@ n.t. : 4/2, 5, 7/1c; a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 
 | 6. n.t. : rectification selon 7C/1, B 2 05 (6/4) | 11.11.2008 | 11.11.2008 |
 |---|---|---|
+| 7. n.t. : rectification selon 7C/1, B 2 05 (6/5) | 18.05.2010 | 18.05.2010 |
