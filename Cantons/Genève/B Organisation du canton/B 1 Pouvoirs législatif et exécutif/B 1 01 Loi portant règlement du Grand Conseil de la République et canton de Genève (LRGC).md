@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2010-02-16"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -712,7 +712,7 @@ L’exclusion peut en outre être prononcée par le bureau pour une ou plusieurs
 - 6. Rapports divers : – rapports divers, – rapports du Conseil d’Etat sur les divers objets;
 - 7. Interpellations : – réponses du Conseil d’Etat aux interpellations en suspens, – développement des interpellations, – répliques de députés à la suite de réponses écrites du Conseil d’Etat aux interpellations.
 
-2 Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à des objets traités en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(65)
+2 Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à certains objets traités en débat organisé, en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(88)
 
 #### Art. 96 Publication dans la Feuille d’avis officielle <a id="art-96"></a>
 
@@ -720,7 +720,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 #### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés. (65) 4 Le bureau peut fixer l’heure du débat.(57)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(88) 4 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une année.(88) 5 Le bureau peut fixer l’heure du débat.(88)
 
 #### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -1882,3 +1882,5 @@ Modifications :
 86\. a. : 89/2 22.01.2009 31.10.2009
 
 87\. n.t. : section 2 du chap. VII du titre III, 137, 138; 17.12.2009 16.02.2010 a. : 139
+
+88\. n. : (d. : 97/4 >> 97/5) 97/4; 19.03.2010 18.05.2010 n.t. : 95/3, 97/3
