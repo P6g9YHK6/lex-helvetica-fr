@@ -4,13 +4,13 @@ nr: "E 4 70"
 title: "Loi sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie"
 short: "LFLD"
 link: "https://www.lexfind.ch/fe/de/tol/31703"
-version_date: "2006-05-30"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "1999-11-20"
 source_format: "pdf"
 ---
 
-# Loi sur la création d'un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie (LFLD)
+# Loi sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie (LFLD)
 
 Tableau historique
 
@@ -22,23 +22,23 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 But <a id="art-1"></a>
 
-Il est constitué à la caisse de l'Etat un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie.
+Il est constitué à la caisse de l’Etat un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie.
 
 ## Art. 2 Ressources <a id="art-2"></a>
 
 Ce fonds est alimenté annuellement par la moitié des sommes :
 
 - a) provenant de confiscations ou de dévolutions en rapport avec le trafic de stupéfiants;
-- b) dues et versées à la caisse de l'Etat après exécution d'accords de partage conclus avec des autorités étrangères;
+- b) dues et versées à la caisse de l’Etat après exécution d’accords de partage conclus avec des autorités étrangères;
 - c) à concurrence de 3 000 000 F au maximum.
 
 ## Art. 3 Affectation et utilisation <a id="art-3"></a>
 
-1 Le département de la solidarité et de l'emploi (3) est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l'utilité concerne la population genevoise. 2 Le département des institutions(2) est chargé de la gestion de l'autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
+1 Le département de la solidarité et de l'emploi (3) est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l’utilité concerne la population genevoise. 2 Le département de la sécurité, de la police et de l’environnement (4) est chargé de la gestion de l’autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
 
 ## Art. 4 Surveillance <a id="art-4"></a>
 
-Le Conseil d'Etat prend les dispositions nécessaires pour contrôler la gestion du fonds.
+Le Conseil d’Etat prend les dispositions nécessaires pour contrôler la gestion du fonds.
 
 ## Art. 5 Entrée en vigueur <a id="art-5"></a>
 
@@ -56,3 +56,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (3) | 28.02.2006 | 28.02.2006 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3) | 30.05.2006 | 30.05.2006 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 18.05.2010 | 18.05.2010 |
