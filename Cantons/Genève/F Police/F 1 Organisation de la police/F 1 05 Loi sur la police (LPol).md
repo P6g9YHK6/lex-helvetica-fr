@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2010-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Autorité supérieure <a id="art-1"></a>
 
-Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département des institutions (42) (ci-après : département).
+Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité, de la police et de l’environnement (54) (ci‑après : département).
 
 ### Art. 2 Attributions du secrétaire général du département <a id="art-2"></a>
 
@@ -252,7 +252,7 @@ Les fonctionnaires de police prêtent serment avant d’entrer en fonctions.
 
 #### Art. 33(38) Secret de fonction <a id="art-33"></a>
 
-1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du département. 5 Tout fonctionnaire de police doit s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.(43)
+1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département. 5 Tout fonctionnaire de police doit s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.(43)
 
 #### Art. 34(28) Congés annuels et jours de repos <a id="art-34"></a>
 
@@ -497,3 +497,4 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 | 51. n. : chap. IVA, 22A, 22B, 22C | 19.02.2009 | 28.04.2009 |
 | 52. n.t. : 4 | 20.02.2009 | 01.01.2010 |
 | 53. n.t. : 22A/b (ATF 1C_226/2009) | 16.12.2009 | 16.12.2009 |
+| 54. n.t. : rectification selon 7C/1, B 2 05 (1) | 18.05.2010 | 18.05.2010 |

@@ -4,7 +4,7 @@ nr: "K 3 07"
 title: "Loi sur le réseau communautaire d'informatique médicale (e-Toile)"
 short: "LRCIM"
 link: "https://www.lexfind.ch/fe/de/tol/31813"
-version_date: "2009-04-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2009-04-01"
 source_format: "pdf"
@@ -134,7 +134,7 @@ Les prestataires de soins qui contreviennent intentionnellement ou par négligen
 
 ### Art. 26 Phase pilote et évaluation <a id="art-26"></a>
 
-1 Le réseau communautaire d’informatique médicale fait l’objet d’une phase pilote, conforme à l’article 42a de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, et à l’article 16 de l’ordonnance sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007. 2 La phase pilote fait l’objet d’un contrat conclu entre le département de l’économie et de la santé et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires, ainsi que les Hôpitaux universitaires de Genève. 3 Le but de la phase pilote est de tester d’une part la technique mise en œuvre, parallèlement à la distribution obligatoire de la carte d’assuré, d’autre part de documenter l’intérêt et les besoins des partenaires, en vue de l’exploitation durable du réseau par de la société d’économie mixte e-Toile. 4 La phase pilote s’étend sur une durée maximum de 3 ans. 5 L’organe cantonal compétent au sens de l’article 16 de l’ordonnance sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007, est la direction générale de la santé. 6 La phase pilote est soumise à une évaluation externe indépendante dans l’année qui suit la phase pilote.
+1 Le réseau communautaire d’informatique médicale fait l’objet d’une phase pilote, conforme à l’article 42a de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, et à l’article 16 de l’ordonnance sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007. 2 La phase pilote fait l’objet d’un contrat conclu entre le département des affaires régionales, de l’économie et de la santé (1) et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires, ainsi que les Hôpitaux universitaires de Genève. 3 Le but de la phase pilote est de tester d’une part la technique mise en œuvre, parallèlement à la distribution obligatoire de la carte d’assuré, d’autre part de documenter l’intérêt et les besoins des partenaires, en vue de l’exploitation durable du réseau par de la société d’économie mixte e-Toile. 4 La phase pilote s’étend sur une durée maximum de 3 ans. 5 L’organe cantonal compétent au sens de l’article 16 de l’ordonnance sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007, est la direction générale de la santé. 6 La phase pilote est soumise à une évaluation externe indépendante dans l’année qui suit la phase pilote.
 
 ### Art. 27 Dispositions d'application <a id="art-27"></a>
 
@@ -150,4 +150,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Lsur le réseau communautaire d’informatique médicale
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (26/2) | 18.05.2010 | 18.05.2010 |
+|---|---|---|

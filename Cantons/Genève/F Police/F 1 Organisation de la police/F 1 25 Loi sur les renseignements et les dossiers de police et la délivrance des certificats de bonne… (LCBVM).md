@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2010-01-01"
+version_date: "2010-05-18"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 ### Art. 2 Consultation des dossiers <a id="art-2"></a>
 
-1 Les dossiers de police ne peuvent être remis en communication qu’aux fonctionnaires de police, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département des institutions, au secrétaire général et aux secrétaires adjoints de ce département.(14) 2 Ils peuvent aussi être communiqués au procureur général, aux procureurs, aux substituts, aux juges d’instruction, aux juges juristes présidant le Tribunal de la jeunesse, au juge des enfants, ainsi que, dans le cas visé à l’article 3C, au président de la Chambre d’accusation.(14) 3 Le département des institutions,(9) sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+1 Les dossiers de police ne peuvent être remis en communication qu’aux fonctionnaires de police, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement(16), au secrétaire général et aux secrétaires adjoints de ce département. (14) 2 Ils peuvent aussi être communiqués au procureur général, aux procureurs, aux substituts, aux juges d’instruction, aux juges juristes présidant le Tribunal de la jeunesse, au juge des enfants, ainsi que, dans le cas visé à l’article 3C, au président de la Chambre d’accusation.(14) 3 Le département de la sécurité, de la police et de l’environnement (16), sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 
 ### Art. 3 Formalités <a id="art-3"></a>
 
@@ -77,7 +77,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 ### Art. 6 Communication à d’autres autorités <a id="art-6"></a>
 
-1 Est réservé au chef de la police et au chef de la sûreté le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger. 2 Le conseiller d’Etat chargé du département des institutions (9) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire. 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable.(2) 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions d’Interpol en matière de protection des données, notamment quant à l’inexactitude et à l’actualité des données obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
+1 Est réservé au chef de la police et au chef de la sûreté le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger. 2 Le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (16) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire. 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable.(2) 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions d’Interpol en matière de protection des données, notamment quant à l’inexactitude et à l’actualité des données obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
 
 ## Chapitre III Fiches de contravention
 
@@ -175,3 +175,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 
 | 15. n.t. : rectification selon 7C/1, B 2 05 (4/1d) | 11.11.2008 | 11.11.2008 |
 |---|---|---|
+| 16. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 18.05.2010 | 18.05.2010 |
