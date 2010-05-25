@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -54,3 +54,4 @@
 | [0.362.380.037](0.362.380.037%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 28 mars 2008 entre la Suisse et la Communauté européenne concernant la reprise de la décision n<sup>o</sup> 574/2007/CE portant création du Fonds pour les frontières extérieures pour la période 2007 à 2013 (Développement de l'acquis Schengen) |  | 2011-02-09 | 2010-03-20 ([RO 2010 3027](https://fedlex.data.admin.ch/eli/oc/2010/406)) |
 | [0.362.380.038](0.362.380.038%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 17 décembre 2009 entre la Suisse et l'Union européenne concernant la reprise de la décision C(2009)8542 final de la Commission du 30 novembre 2009 déterminant les premières régions pour le début des activités du système d'information sur les visas (VIS) (Développement de l'acquis Schengen) |  | 2010-04-08 | 2010-04-08 ([RO 2010 3029](https://fedlex.data.admin.ch/eli/oc/2010/407)) |
 | [0.362.380.039](0.362.380.039%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 17 décembre 2009 entre la Suisse et l'Union européenne concernant la reprise de la décision 2009/876/CE de la Commission du 30 novembre 2009 portant sur l'adoption de mesures techniques pour le système d'information sur les visas (Développement de l'acquis Schengen) |  | 2010-04-08 | 2010-04-08 ([RO 2010 3121](https://fedlex.data.admin.ch/eli/oc/2010/418)) |
+| [0.362.380.040](0.362.380.040%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 26 mai 2010 entre la Suisse et l'Union européenne concernant la reprise de la décision 2010/252/UE visant à compléter le code frontières Schengen en ce qui concerne la surveillance des frontières extérieures maritimes dans le cadre de la coopération opérationnelle coordonnée par FRONTEX (Développement de l'acquis Schengen) |  | 2010-05-26 | 2010-05-26 ([RO 2010 3123](https://fedlex.data.admin.ch/eli/oc/2010/419)) |
