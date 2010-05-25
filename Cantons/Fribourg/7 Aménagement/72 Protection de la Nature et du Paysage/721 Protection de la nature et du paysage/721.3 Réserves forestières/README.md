@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [721.3.18](721.3.18%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Galm%20Sud%2C%20sur%20le%20territoire%20des%20communes%20de%20Gurmels%E2%80%A6.md) | Ordonnance concernant la réserve forestière Galm Sud, sur le territoire des communes de Gurmels et de Jeuss et sur celui du Staatswald Galm |  | 2003-12-16 | 2003-12-16 ([FR 2003_189](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3063/pdf_file)) |
 | [721.3.19](721.3.19%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Tannholz%E2%80%93Remlitswilholz%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Tannholz–Remlitswilholz, sur le territoire de la commune de St. Ursen |  | 2008-02-11 | 2008-02-11 ([FR 2008_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/561/pdf_file)) |
 | [721.3.20](721.3.20%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20des%20%C3%AEles%20de%20Villeneuve%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière des îles de Villeneuve, sur le territoire de la commune de Villeneuve |  | 2010-03-02 | 2010-03-02 ([FR 2010_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/137/pdf_file)) |
+| [721.3.21](721.3.21%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20du%20Lap%C3%A9%2C%20sur%20le%20territoire%20de%20la%20commune%20de%20Charmey.md) | Ordonnance concernant la réserve forestière du Lapé, sur le territoire de la commune de Charmey |  | 2010-05-26 | 2010-05-26 ([FR 2010_063](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/317/pdf_file)) |
