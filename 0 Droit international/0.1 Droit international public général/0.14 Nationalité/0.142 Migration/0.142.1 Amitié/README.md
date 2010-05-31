@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 178](https://img.shields.io/badge/Actes-178-A3261F)
+![Actes: 179](https://img.shields.io/badge/Actes-179-A3261F)
 
 ## Domaines
 
@@ -115,6 +115,7 @@
 | [0.142.114.631](0.142.114.631%20Trait%C3%A9%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20le%20Japon%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Traité d'établissement et de commerce du 21 juin 1911 entre la Suisse et le Japon (avec procès-verbal de signature) |  | 1911-12-21 | 1911-12-21 ([RO 28 65](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.637](0.142.114.637%20Convention%20avec%20le%20Gouvernement%20du%20Japon%20concernant%20l%E2%80%99%C3%A9change%20de%20jeunes%20travailleurs%20%282009%29.md) | Convention du 1<sup>er</sup> septembre 2009 entre le Conseil fédéral suisse et le Gouvernement du Japon concernant l’échange de jeunes travailleurs |  | 2009-09-01 | 2009-09-01 ([RO 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
 | [0.142.114.749](0.142.114.749%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20kirghize%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%E2%80%A6%20%282002%29.md) | Accord du 23 octobre 2002 entre le Conseil fédéral suisse et le Gouvernement de la République kirghize relatif à la réadmission des personnes en situation irrégulière (avec annexe) |  | 2003-08-15 | 2003-08-15 ([RO 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
+| [0.142.114.759](0.142.114.759%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kosovo%20concernant%E2%80%A6%20%28avec%20prot.%20d%27application%20et%20annexes%29.md) | Accord du 3 février 2010 entre le Conseil fédéral suisse et le Gouvernement de la République du Kosovo concernant la réadmission de personnes en situation irrégulière (avec prot. d'application et annexes) |  | 2010-06-01 | 2010-06-01 ([RO 2010 2107](https://fedlex.data.admin.ch/eli/oc/2010/280)) |
 | [0.142.114.872](0.142.114.872%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lettonie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281997%29.md) | Accord du 23 décembre 1997 entre le Conseil fédéral suisse et le Gouvernement de la République de Lettonie sur la suppression réciproque de l'obligation du visa |  | 1998-01-22 | 2002-07-01 ([RO 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
 | [0.142.114.879](0.142.114.879%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 23 décembre 1997 entre le Conseil fédéral suisse et le Gouvernement de la République de Lettonie relatif à la réadmission de personnes en situation irrégulière (Accord sur la réadmission) (avec prot.) |  | 1998-01-22 | 1998-01-22 ([RO 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
 | [0.142.114.891](0.142.114.891%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20du%20Liban%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance du Liban |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
