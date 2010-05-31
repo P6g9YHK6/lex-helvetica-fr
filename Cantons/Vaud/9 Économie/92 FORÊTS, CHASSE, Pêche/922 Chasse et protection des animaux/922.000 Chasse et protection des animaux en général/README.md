@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [922.03](922.03%20Loi%20sur%20la%20faune%20%28LFaune%29.md) | Loi sur la faune | LFaune | 2003-01-01 | 2009-01-01 |
+| [922.03](922.03%20Loi%20sur%20la%20faune%20%28LFaune%29.md) | Loi sur la faune | LFaune | 2003-01-01 | 2010-06-01 |
 | [922.03.1](922.03.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20faune%20%28RLFaune%29.md) | Règlement d'exécution de la loi du 28 février 1989 sur la faune | RLFaune | 2004-07-07 | 2006-08-15 |
 | [922.03.2](922.03.2%20Arr%C3%AAt%C3%A9%20concernant%20la%20protection%20des%20escargots%20%28APEsc%29.md) | Arrêté concernant la protection des escargots | APEsc | 1985-08-07 | 1985-08-07 |
 | [922.03.3](922.03.3%20R%C3%A8glement%20sur%20les%20r%C3%A9serves%20de%20chasse%20et%20de%20protection%20de%20la%20faune%20du%20Canton%20de%20Vaud.md) | Règlement sur les réserves de chasse et de protection de la faune du Canton de Vaud | Règlement sur les réserves de faune, RRCh | 2005-08-01 | 2005-08-01 |
