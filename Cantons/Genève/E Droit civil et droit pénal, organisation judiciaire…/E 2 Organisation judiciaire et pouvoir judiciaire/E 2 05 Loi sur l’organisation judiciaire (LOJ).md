@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2010-05-18"
+version_date: "2010-06-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -716,9 +716,9 @@ Sans préjudice des règles relatives à l’organisation intérieure et au fonc
 
 1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département de la sécurité, de la police et de l’environnement(150). Si le Conseil d'Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget. 2 La commission de gestion coordonne de manière rationnelle et efficace l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire. 3 Elle organise le contrôle de gestion et l'audit internes.
 
-#### Art. 75C(111) <a id="art-75c"></a>
+#### Art. 75C(148) <a id="art-75c"></a>
 
-La commission de gestion peut déléguer partie de ses tâches à un bureau de 3 membres, choisis en son sein, assistés du secrétaire général.
+1 La commission de gestion détermine les qualifications du personnel du pouvoir judiciaire et le choisit dans le cadre de son budget de fonctionnement approuvé par le Grand Conseil. 2 Le personnel du pouvoir judiciaire est rattaché hiérarchiquement à la commission de gestion. 3 Elle peut, d’entente avec le Conseil d’Etat, déléguer tout ou partie de la gestion administrative du personnel à l’office du personnel de l’Etat. 4 Il lui est appliqué le statut de la fonction publique selon la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.
 
 #### Art. 75D(148) <a id="art-75d"></a>
 
@@ -1191,7 +1191,7 @@ Outre les radiations disciplinaires prévues par l'article 161H, alinéa 2, lett
 
 #### Art. 161J(128) Prescription <a id="art-161j"></a>
 
-La prescription de la poursuite disciplinaire et celle de la sanction est de cinq ans.
+La prescription de la poursuite disciplinaire et celle de la sanction est de 5 ans.
 
 #### Art. 161K(128) Règlement d'exécution <a id="art-161k"></a>
 
@@ -1517,7 +1517,7 @@ n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a; a. :
 | 147. n. : 65A | 23.01.2009 | 31.03.2009 |
 | 148. n. : 75E, 75F, 75G; | 26.06.2009 | 01.11.2009 |
 
-n.t. : 56B/3, titre III de la 2 e partie, 75A, 75B, 75D, 99/4, 108/2; a. : 111
+n.t. : 56B/3, titre III de la 2 e partie, 75A, 75B, 75D, 99/4, 108/2; a. : 111; n.t. : 75C 01.06.2010
 
 | 149. n. :162/8, 162/9, 162/10, 162/11, 162/12, 162/13, 162/14, 162/15, 162/16, 162/17, 162/18 | 11.02.2010 | 17.04.2010 |
 |---|---|---|
