@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [436.911.11](436.911.11%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20das%20Fachdiplomstudium%20Sekundarstufe%20I.md) | Studien- und Prüfungsreglement vom 22. November 2005 für das Fachdiplomstudium Sekundarstufe I |  | 2005-11-22 | 2005-11-22 |
 | [436.911.12](436.911.12%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Weiterbildungsangebote%20f%C3%BCr%20Lehrkr%C3%A4fte%20und%20Dritte.md) | Reglement vom 19. September 2006 über die Gebühren für die Weiterbildungsangebote für Lehrkräfte und Dritte |  | 2006-09-19 | 2006-09-19 |
 | [436.911.13](436.911.13%20Reglement%20%C3%BCber%20die%20Delegation%20von%20Personalbefugnissen%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement vom 26. September 2006 über die Delegation von Personalbefugnissen der deutschsprachigen Pädagogischen Hochschule |  | 2006-09-26 | 2007-01-01 |
+| [436.911.15](436.911.15%20Studienreglement%20f%C3%BCr%20die%20Weiterbildungslehrg%C3%A4nge%20Certificates%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28DAS%29.md) | Studienreglement vom 1. Juni 2010 für die Weiterbildungslehrgänge Certificates of Advanced Studies (CAS) und Diplomas of Advanced Studies (DAS) |  | 2010-06-01 | 2010-06-01 |
 | [436.911.18](436.911.18%20Studienreglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20Master%20of%20Advanced%20Studies%20%28MAS%29%E2%80%A6.md) | Studienreglement vom 29. Juni 2009 für den Weiterbildungslehrgang Master of Advanced Studies (MAS) in Bildungsmanagement sowie für die Certificates of Advanced Studies (CAS) in Schulen leiten und führen und in Schul- und Qualitätsentwicklung und das Diploma of Advanced Studies (DAS) in Schulleitung |  | 2009-06-29 | 2009-06-29 |
 | [436.911.2](436.911.2%20Reglement%20%C3%BCber%20den%20Lehrauftrag%20der%20Dozierenden%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über den Lehrauftrag der Dozierenden der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.3](436.911.3%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Dozierende%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Funktionszulagen für Dozierende der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
