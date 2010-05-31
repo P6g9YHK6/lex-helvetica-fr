@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [340.01](340.01%20Loi%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20%28LEP%29.md) | Loi sur l'exécution des condamnations pénales | LEP | 2003-01-01 | 2009-01-01 |
+| [340.01](340.01%20Loi%20sur%20l%27ex%C3%A9cution%20des%20condamnations%20p%C3%A9nales%20%28LEP%29.md) | Loi sur l'exécution des condamnations pénales | LEP | 2003-01-01 | 2010-06-01 |
 | [340.01.1](340.01.1%20R%C3%A8glement%20sur%20le%20statut%20des%20condamn%C3%A9s%20ex%C3%A9cutant%20une%20peine%20privative%20de%20libert%C3%A9%20et%20les%20r%C3%A9gimes%E2%80%A6%20%28RSC%29.md) | Règlement sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables | RSC | 1999-09-29 | 2007-01-01 |
 | [340.01.2](340.01.2%20R%C3%A8glement%20sur%20la%20Commission%20interdisciplinaire%20consultative%20concernant%20les%20d%C3%A9linquants%E2%80%A6%20%28RCIC%29.md) | Règlement sur la Commission interdisciplinaire consultative concernant les délinquants nécessitant une prise en charge psychiatrique | RCIC | 1996-01-24 | 2008-04-15 |
 | [340.01.4](340.01.4%20R%C3%A8glement%20pour%20le%20Comit%C3%A9%20des%20visiteurs%20de%20prisons%20et%20des%20lieux%20de%20privation%20de%20libert%C3%A9%20%28RCL%29.md) | Règlement pour le Comité des visiteurs de prisons et des lieux de privation de liberté | RCL | 2009-05-26 | 2009-05-26 |
