@@ -4,7 +4,7 @@ nr: "D 1 10"
 title: "Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques"
 short: "LSGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31607"
-version_date: "2010-03-30"
+version_date: "2010-06-01"
 type: "Loi"
 in_force_since: "2004-01-01"
 source_format: "pdf"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques (LSGAF)
 
-Tableau historique
+## Tableau historique
 
 du 19 janvier 1995
 
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1(8) But <a id="art-1"></a>
 
-1 Les entités visées à l'article 11 de la présente loi (ci-après : entités) mettent en place un système de contrôle interne adapté à leurs missions et à leur structure, dans le but d’appliquer les principes de gestion mentionnés aux articles 2 et 3 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. Le système de contrôle interne est complété par un contrôle transversal des flux financiers et de la gestion des ressources humaines. 2 Les communes s’inspirent des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui leur sont applicables.
+1 Les entités visées à l'article 11 de la présente loi (ci-après : entités) mettent en place un système de contrôle interne adapté à leurs missions et à leur structure, dans le but d’appliquer les principes de gestion mentionnés aux articles 2 et 3 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. Le système de contrôle interne est complété par un contrôle transversal des flux financiers et de la gestion des ressources humaines. 2 Le pouvoir judiciaire s'inspire des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui lui sont applicables. (11) 3 Les communes s’inspirent des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui leur sont applicables. (11)
 
 ### Art. 2(8) Définition <a id="art-2"></a>
 
@@ -190,7 +190,7 @@ La commission des finances et la commission de contrôle de gestion, le Conseil 
 
 ### Art. 27(8) Principes <a id="art-27"></a>
 
-Il est créé une commission externe d’évaluation des politiques publiques (ci-après : commission d’évaluation), chargée de seconder le Conseil d’Etat, la commission de contrôle de gestion et la commission des finances du Grand Conseil dans leurs tâches d’évaluation des politiques des entités énumérées à l'article 11 de la présente loi.
+Il est créé une commission externe d’évaluation des politiques publiques (ci‑après : commission d’évaluation), chargée de seconder le Conseil d’Etat, la commission de contrôle de gestion et la commission des finances du Grand Conseil dans leurs tâches d’évaluation des politiques des entités énumérées à l'article 11 de la présente loi.
 
 ### Art. 28(8) Mise en œuvre <a id="art-28"></a>
 
@@ -200,7 +200,7 @@ Il est créé une commission externe d’évaluation des politiques publiques (c
 - b) l’évaluation de l’organisation des administrations et entités publiques en regard des buts que le législateur leur assigne;
 - c) l’évaluation du rapport coût/utilité des prestations et des dépenses consenties par rapport aux effets escomptés.
 
-3 La commission d’évaluation peut engager de son propre chef un projet dévaluation après en avoir informé le Conseil dEtat et avoir discuté avec lui le but, la portée et les modalités dexécution du mandat. Elle en informe également la commission de contrôle de gestion et la commission des finances. Les mandats qui lui seraient confiés par le Conseil dEtat ou les commissions des finances ou de contrôle de gestion sont prioritaires au niveau de leur traitement.(11)
+3 La commission d’évaluation peut engager de son propre chef un projet d’évaluation après en avoir informé le Conseil d’Etat et avoir discuté avec lui le but, la portée et les modalités d’exécution du mandat. Elle en informe également la commission de contrôle de gestion et la commission des finances. Les mandats qui lui seraient confiés par le Conseil d’Etat ou les commissions des finances ou de contrôle de gestion sont prioritaires au niveau de leur traitement.(12)
 
 ### Art. 29(8) Relations avec les autorités <a id="art-29"></a>
 
@@ -297,4 +297,5 @@ n.t. : chap. I à IV, art. 1 à 33
 | 9. n.t. : 2/3 | 17.03.2006 | 16.05.2006 |
 |---|---|---|
 | 10. n.t. : 11/b | 26.06.2008 | 02.09.2008 |
-| 11. n.t. : 28/3 | 29.01.2010 | 30.03.2010 |
+| 11. n. : (d. : 1/2 >> 1/3) 1/2 | 26.06.2009 | 01.06.2010 |
+| 12. n.t. : 28/3 | 29.01.2010 | 30.03.2010 |
