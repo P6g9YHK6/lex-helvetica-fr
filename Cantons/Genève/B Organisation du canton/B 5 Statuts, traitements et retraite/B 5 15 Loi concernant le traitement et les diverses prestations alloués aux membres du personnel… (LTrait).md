@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "B 5 15"
-title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
+title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2010-05-18"
+version_date: "2010-06-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers(2) (LTrait)
+# Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(31) (LTrait)
 
 Tableau historique
 
@@ -22,9 +22,17 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Titre I(2) Champ d’application
 
-### Art. 1(24) Champ d’application <a id="art-1"></a>
+### Art. 1(35) Champ d’application <a id="art-1"></a>
 
-1 La présente loi concerne la rémunération des membres du personnel de l'Etat de Genève, y compris le personnel des établissements publics médicaux et les fonctions qui relèvent de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008.(31) 2 Les fonctionnaires de police sont soumis à la présente loi, dans les limites de l'article 44 de la loi sur la police, du 26 octobre 1957. 3 Les fonctionnaires de la prison sont soumis à la présente loi, sous réserve des dispositions particulières de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984. (31) 4 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis. (31)
+1 La présente loi concerne la rémunération des membres du personnel de l’Etat de Genève, y compris :
+
+- a) le personnel du pouvoir judiciaire;
+- b) le personnel des établissements publics médicaux;
+- c) les fonctions qui relèvent de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008;
+- d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
+- e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
+
+2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
 
 ## Titre II(2) Traitement
 
@@ -122,19 +130,19 @@ Position
 
 7 68'899 71'827 75'055 78'433 81'962 85'648 89'503
 
-8 70'535 73'503 76'806 80'263 83'874 87'646 91'591
+70'535 73'503 76'806 80'263 83'874 87'646 91'591
 
-9 72'171 75'179 78'557 82'093 85'786 89'644 93'679
+72'171 75'179 78'557 82'093 85'786 89'644 93'679
 
 73'807 76'855 80'308 83'923 87'698 91'642 95'767
 
 75'443 78'531 82'059 85'753 89'610 93'640 97'855
 
-76'061 79'164 82'720 86'444 90'332 94'394 98'643
+76'061 79'164 82'720 86'444 90'332 94'394 98'643 13 76'679 79'797 83'381 87'135 91'054 95'148 99'431
 
-76'679 79'797 83'381 87'135 91'054 95'148 99'431
+14 77'297 80'430 84'042 87'826 91'776 95'902 100'219
 
-77'297 80'430 84'042 87'826 91'776 95'902 100'219 15 77'915 81'063 84'703 88'517 92'498 96'656 101'007
+15 77'915 81'063 84'703 88'517 92'498 96'656 101'007
 
 16 78'533 81'696 85'364 89'208 93'220 97'410 101'795
 
@@ -296,11 +304,11 @@ Pos.
 
 Position
 
-145'908 152'474 159'336 166'506 173'999 181'828
+145'908 152'474 159'336 166'506 173'999 181'828 1 147'368 153'999 160'930 168'172 175'739 183'647
 
-147'368 153'999 160'930 168'172 175'739 183'647
+2 148'828 155'524 162'524 169'838 177'479 185'466
 
-148'828 155'524 162'524 169'838 177'479 185'466 3 150'288 157'049 164'118 171'504 179'219 187'285
+3 150'288 157'049 164'118 171'504 179'219 187'285
 
 4 154'155 161'090 168'341 175'917 183'830 192'104
 
@@ -361,9 +369,9 @@ L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour le
 
 L’autorité ou l’organe de nomination fixe la rémunération des membres du personnel dans un acte d’engagement ou de nomination, en application de l’échelle des traitements, du tableau de classement des fonctions et des principes posés à l’article 11.
 
-#### Art. 6(2) Autorité ou organe d’engagement ou de nomination <a id="art-6"></a>
+#### Art. 6(31) Autorité ou organe d’engagement ou de nomination <a id="art-6"></a>
 
-L’autorité d’engagement et de nomination est le Conseil d’Etat et, pour les établissements hospitaliers, la commission administrative de l’établissement.
+L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement, pour le pouvoir judiciaire, la commission de gestion du pouvoir judiciaire et, pour les établissements hospitaliers, la commission administrative de l'établissement.
 
 #### Art. 7(2) Temps partiel <a id="art-7"></a>
 
@@ -471,7 +479,7 @@ Dès le 1er janvier 2009 et jusqu'à l'entrée en vigueur d'une nouvelle évalua
 
 ### Art. 25(2) Généralités <a id="art-25"></a>
 
-1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique, de la culture et du sport(32). 2 Les traitements des postes à temps partiel sont proportionnels à ceux des postes à temps complet. (21) 3 Le traitement initial fixé par le règlement tient compte de l'expérience professionnelle antérieure à l'engagement lorsque celle-ci est jugée utile à l'enseignement, ainsi que des années consacrées à l'éducation des enfants, par l'octroi de la contre-valeur d'une ou de plusieurs augmentations annuelles. Il tient également compte de l'absence des titres requis par la diminution du traitement initial d'une ou de plusieurs classes de traitement en dessous de la classe de fonction.(21) 4 Les maîtresses et les maîtres sont mis au bénéfice des augmentations annuelles dès leur engagement. (21) 5 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du maître est coulissé dans sa classe de fonction dès l'obtention du titre requis.(21)
+1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique, de la culture et du sport(34). 2 Les traitements des postes à temps partiel sont proportionnels à ceux des postes à temps complet. (21) 3 Le traitement initial fixé par le règlement tient compte de l'expérience professionnelle antérieure à l'engagement lorsque celle-ci est jugée utile à l'enseignement, ainsi que des années consacrées à l'éducation des enfants, par l'octroi de la contre-valeur d'une ou de plusieurs augmentations annuelles. Il tient également compte de l'absence des titres requis par la diminution du traitement initial d'une ou de plusieurs classes de traitement en dessous de la classe de fonction.(21) 4 Les maîtresses et les maîtres sont mis au bénéfice des augmentations annuelles dès leur engagement. (21) 5 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du maître est coulissé dans sa classe de fonction dès l'obtention du titre requis.(21)
 
 ## Chapitre II Fonctionnaires de l’enseignement primaire
 
@@ -537,11 +545,11 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 1 Le traitement des collaborateurs qui sont déjà membres de la fonction publique cantonale au 31 décembre 2008 est fixé selon l'échelle prévue par la présente loi. 2 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel. 3 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. 4 Lorsqu'une institution de prévoyance de droit public cantonale fixe le traitement déterminant de ses assurés en référence à l'échelle des traitements des membres du personnel de l'Etat, celui-ci s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+## Historique
 
 21.12.1973 01.01.1974
 
-### Lconcernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers
+### Lconcernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers
 
 Modifications :
 
@@ -605,5 +613,8 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 
 | 30. n.t. : 21 | 25.06.2009 | 25.08.2009 |
 |---|---|---|
-| 31. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1 | 17.12.2009 | 16.02.2010 |
-| 32. n.t. : rectification selon 7C/1, B 2 05 (25/1) | 18.05.2010 | 18.05.2010 |
+| 31. n.t. : intitulé de la loi, 1/1, 6 | 26.06.2009 | 01.06.2010 |
+| 32. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1 | 17.12.2009 | 16.02.2010 |
+| 33. n.t. : 1 | 18.03.2010 | 01.06.2010 |
+| 34. n.t. : rectification selon 7C/1, B 2 05 (25/1) | 18.05.2010 | 18.05.2010 |
+| 35. n.t. : rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
