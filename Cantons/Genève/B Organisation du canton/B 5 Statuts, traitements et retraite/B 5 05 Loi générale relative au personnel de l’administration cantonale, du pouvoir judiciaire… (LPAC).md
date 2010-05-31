@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "B 5 05"
-title: "Loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
+title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2010-02-16"
+version_date: "2010-06-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
 ---
 
-# Loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux (LPAC)
+# Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(12) (LPAC)
 
 Tableau historique
 
@@ -22,24 +22,31 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
-### Art. 1 Champ d’application <a id="art-1"></a>
+### Art. 1(15) Champ d’application <a id="art-1"></a>
 
-1 La présente loi s’applique aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution de la République et canton de Genève, du 24 mai 1847. 2 La présente loi s'applique aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984. (12) 3 La présente loi s’applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux.(12) 4 De même, la présente loi s'applique au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général. (12) 5 Les fonctions qui relèvent des lois :
+1 La présente loi s’applique :
+
+- a) aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution de la République et canton de Genève, du 24 mai 1847;
+- b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
+- c) aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
+- d) aux membres du personnel du pouvoir judiciaire;
+- e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux;
+- f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général.
+
+2 Les fonctions qui relèvent des lois :
 
 - a) sur l’instruction publique, du 6 novembre 1940;
-- b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique; (10)
-- c) sur la police, du 26 octobre 1957;
-- d) (12)
+- b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique,
 
 font l’objet d’une réglementation particulière.
 
 ### Art. 2(3) But – Autorité compétente <a id="art-2"></a>
 
-1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis. 2 Les membres du personnel de l’administration cantonale relèvent de l’autorité du Conseil d’Etat. 3 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de l'Hospice général relèvent de l'autorité du conseil d'administration. (6) 4 Sont réservées les exceptions résultant de la présente loi.
+1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis. 2 Les membres du personnel de l’administration cantonale relèvent de l’autorité du Conseil d’Etat. 3 Les membres du personnel du pouvoir judiciaire relèvent de l'autorité de la commission de gestion du pouvoir judiciaire. (12) 4 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de l'Hospice général relèvent de l'autorité du conseil d'administration. (12) 5 Sont réservées les exceptions résultant de la présente loi. (12)
 
 ### Art. 2A(3) Principes généraux <a id="art-2a"></a>
 
-Les principes suivants s'appliquent dans l'administration cantonale, les établissements publics médicaux ainsi qu'à l'Hospice général : (6) a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
+Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à l'Hospice général :(12) a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
 
 - b) veiller à réaliser l’égalité entre femmes et hommes dans les faits;
 - c) utiliser et développer le potentiel des collaboratrices et des collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
@@ -67,7 +74,7 @@ Est un fonctionnaire le membre du personnel régulier ainsi nommé pour une dur�
 
 ### Art. 6 Employé <a id="art-6"></a>
 
-1 Est un employé le membre du personnel régulier qui accomplit une période probatoire. 2 Le Conseil d’Etat, le conseil d’administration ou la commission administrative arrête la durée et les modalités de la période probatoire.
+1 Est un employé le membre du personnel régulier qui accomplit une période probatoire. 2 Le Conseil d'Etat, la commission de gestion du pouvoir judicaire, le conseil d’administration ou la commission administrative arrête la durée et les modalités de la période probatoire.(12)
 
 ### Art. 7 Auxiliaire <a id="art-7"></a>
 
@@ -86,17 +93,18 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est :
 
 - a) le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif, technique et manuel de l’administration cantonale;
-- b) le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements publics médicaux ou de l'Hospice général.(6)
+- b) la commission de gestion du pouvoir judiciaire, soit pour elle son président, pour les membres du personnel du pouvoir judiciaire; (12)
+- c) le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements publics médicaux ou de l'Hospice général.(12)
 
 ## Titre II Rapports de service
 
-### Art. 10 Autorité de nomination et d’engagement <a id="art-10"></a>
+### Art. 10(12) Autorité de nomination et d’engagement <a id="art-10"></a>
 
-1 Le Conseil d’Etat ou le conseil d’administration est l’autorité d’engagement et de nomination. 2 Le Conseil d’Etat ou le conseil d’administration nomme les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui.
+1 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration est l'autorité d'engagement et de nomination. 2 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration nomme les fonctionnaires par un acte administratif soumis à l'accord de l'intéressé ou sollicité par lui.
 
 ### Art. 11(9) Délégation <a id="art-11"></a>
 
-1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur les traitements). 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 4 Le conseil d’administration peut autoriser la sous-délégation, en faveur des services de l’établissement, de la compétence de procéder à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.
+1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur les traitements). 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 La commission de gestion du pouvoir judiciaire peut déléguer au secrétaire général du pouvoir judiciaire la compétence de procéder à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12) 4 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12) 5 Le conseil d’administration peut autoriser la sous-délégation, en faveur des services de l’établissement, de la compétence de procéder à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12)
 
 ### Art. 12 Affectation <a id="art-12"></a>
 
@@ -116,21 +124,21 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 
 ### Art. 15(9) Domicile <a id="art-15"></a>
 
-1 Le Conseil d’Etat ou le conseil d’administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d’un engagement de durée indéterminée l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service. 2 Le Conseil d’Etat peut déléguer cette compétence aux départements et à la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat. 3 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement.
+1 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d’un engagement de durée indéterminée l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.(12) 2 Le Conseil d’Etat peut déléguer cette compétence aux départements et à la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat. 3 La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du pouvoir judiciaire. (12) 4 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement. (12)
 
 ## Titre III Sanctions disciplinaires et fin des rapports de service
 
 ### Chapitre I Sanctions disciplinaires
 
-#### Art. 16(9) Autorités compétentes et sanctions disciplinaires <a id="art-16"></a>
+#### Art. 16(12) Autorités compétentes et sanctions disciplinaires <a id="art-16"></a>
 
-1 Les fonctionnaires et les employés qui enfreignent leurs devoirs de service, soit intentionnellement, soit par négligence, peuvent faire l'objet, selon la gravité de la violation, des sanctions suivantes :
+1 Les fonctionnaires et les employés qui enfreignent leurs devoirs de service, soit intentionnellement soit par négligence, peuvent faire l'objet, selon la gravité de la violation, des sanctions suivantes :
 
 - a) prononcé par le supérieur hiérarchique, en accord avec sa hiérarchie : 1° le blâme;
-- b) prononcées, au sein de l'administration cantonale, par le chef du département ou le chancelier d'Etat, d'entente avec l'office du personnel de l'Etat; au sein de l'établissement, par le directeur général : 2° la suspension d'augmentation du traitement pendant une durée déterminée; 3° la réduction de traitement à l'intérieur de la classe;
-- c) prononcés, à l'encontre d'un fonctionnaire, au sein de l'administration cantonale, par le Conseil d'Etat; au sein de l'établissement par le conseil d'administration : 4° le retour au statut d'employé en période probatoire pour une durée maximale de 3 ans; 5° la révocation.
+- b) prononcées, au sein de l'administration cantonale, par le chef du département ou le chancelier d'Etat, d'entente avec l'office du personnel de l'Etat; au sein des services centraux et des greffes du pouvoir judiciaire, par le secrétaire général du pouvoir judiciaire; au sein de l'établissement, par le directeur général : 2° la suspension d'augmentation du traitement pendant une durée déterminée, 3° la réduction de traitement à l'intérieur de la classe;
+- c) prononcées, à l'encontre d'un fonctionnaire, au sein de l'administration cantonale, par le Conseil d'Etat; au sein des services centraux et des greffes du pouvoir judiciaire, par la commission de gestion du pouvoir judiciaire; au sein de l'établissement par le conseil d'administration : 4° le retour au statut d'employé en période probatoire pour une durée maximale de 3 ans, 5° la révocation.
 
-2 Lorsqu'il prononce la révocation, le Conseil d'Etat, respectivement le conseil d'administration de l'établissement, peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande.
+2 En cas de révocation, le Conseil d'Etat, respectivement la commission de gestion du pouvoir judiciaire ou le conseil d'administration de l'établissement, peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande.
 
 ### Chapitre II Fin des rapports de service
 
@@ -138,7 +146,7 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 
 ##### Art. 17 Autorité compétente <a id="art-17"></a>
 
-1 Le Conseil d’Etat ou le conseil d’administration est l’autorité compétente pour prononcer la fin des rapports de service. 2 Le Conseil d’Etat peut déléguer cette compétence aux chefs de département et au chancelier d’Etat agissant d’entente avec l’office du personnel de l’Etat. (9) 3 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement. (9) 4 Le Conseil d’Etat peut autoriser la sous-délégation de cette compétence en faveur des services des départements et de la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(9) 5 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(9)
+1 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration est l'autorité compétente pour prononcer la fin des rapports de service. (12) 2 Le Conseil d’Etat peut déléguer cette compétence aux chefs de département et au chancelier d’Etat agissant d’entente avec l’office du personnel de l’Etat. (9) 3 La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du pouvoir judiciaire. (12) 4 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement. (12) 5 Le Conseil d’Etat peut autoriser la sous-délégation de cette compétence en faveur des services des départements et de la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(12) 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(12)
 
 ##### Art. 18 Non-licenciement d’une femme enceinte <a id="art-18"></a>
 
@@ -168,7 +176,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 23(9) Suppression d’un poste <a id="art-23"></a>
 
-1 Lorsque, pour des motifs de réorganisation ou de restructuration du service, un poste occupé par un membre du personnel régulier est supprimé, le Conseil d'Etat ou le conseil d'administration peut résilier les rapports de service. 2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel régulier un autre poste correspondant à ses capacités. 3 Le membre du personnel régulier est entendu. 4 En cas de résiliation, seul le fonctionnaire reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire. 5 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise ou toute autre entité qui se réfère, pour son personnel, à la présente loi.
+1 Lorsque, pour des motifs de réorganisation ou de restructuration du service, un poste occupé par un membre du personnel régulier est supprimé, le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut résilier les rapports de travail.(12) 2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel régulier un autre poste correspondant à ses capacités. 3 Le membre du personnel régulier est entendu. 4 En cas de résiliation, seul le fonctionnaire reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire. 5 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans l'administration cantonale, les services centraux et greffes du pouvoir judiciaire, une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevois ou toute autre entité qui se réfère, pour son personnel, à la présente loi.(12)
 
 #### Section 3 Autres membres du personnel
 
@@ -182,9 +190,9 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année. 2 Le contrat conclu pour une durée indéterminée prend fin automatiquement .
 
-##### Art. 26 Invalidité <a id="art-26"></a>
+##### Art. 26(12) Invalidité <a id="art-26"></a>
 
-1 Le Conseil d’Etat ou le conseil d’administration peut mettre fin aux rapports de service lorsqu’un fonctionnaire n’est plus en mesure, pour des raisons de santé ou d’invalidité, de remplir les devoirs de sa fonction. 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser l’intéressé dans l’administration ou dans l’établissement. 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le Conseil d’Etat ou le conseil d’administration, la caisse de prévoyance et l’intéressé, doit être constatée à la suite d’un examen médical approfondi pratiqué par le médecin-conseil de l’Etat ou de l’établissement en collaboration avec le médecin de la caisse de prévoyance et le ou les médecins traitants.
+1 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut mettre fin aux rapports de service lorsqu'un fonctionnaire n'est plus en mesure, pour des raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction. 2 Il ne peut être mis fin aux rapports de service que s'il s'est avéré impossible de reclasser l'intéressé dans l'administration, au sein des services centraux et des greffes du pouvoir judiciaire ou dans l'établissement. 3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration, la caisse de prévoyance et l'intéressé, doit être constatée à la suite d'un examen médical approfondi pratiqué par le médecin-conseil de l'Etat, du pouvoir judiciaire ou de l'établissement en collaboration avec le médecin de la caisse de prévoyance et le ou les médecins traitants.
 
 ### Chapitre III Disposition de procédure et contentieux
 
@@ -192,11 +200,11 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 27 Etablissement des faits <a id="art-27"></a>
 
-1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (art. 18 et suivants). 2 Le Conseil d'Etat ou le conseil d'administration peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l'article 16, alinéa 1, lettre c.(9) 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix. 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9) 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (9) 6 Le Conseil d’Etat ou le conseil d’administration statue à bref délai. 7 La responsabilité disciplinaire des membres du personnel se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.(9)
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (art. 18 et suivants). 2 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut en tout temps ordonner l'ouverture d'une enquête administrative confiée à un ou plusieurs magistrats ou fonctionnaires, en fonction ou retraités. L'autorité doit le faire dans les hypothèses visées aux articles 16, alinéa 1, lettre c (retour au statut d'employé en période probatoire), 21, alinéa 2, lettre b, et 22 (résiliation pour un motif objectivement fondé).(12) 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix. 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9) 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (9) 6 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration statue à bref délai. (12) 7 La responsabilité disciplinaire des membres du personnel se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.(9)
 
 ##### Art. 28 Suspension provisoire pour enquête <a id="art-28"></a>
 
-1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat ou le conseil d’administration peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le membre du personnel auquel il est reproché une faute de nature à compromettre la confiance ou l’autorité qu’implique l’exercice de sa fonction. Au sein de l’établissement, le président du conseil d’administration peut procéder, à titre provisionnel et sans délai, à la suspension de l’intéressé. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de l’établissement. 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
+1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut, de son propre chef ou à la demande de l'intéressé, suspendre provisoirement un membre du personnel auquel il est reproché une faute de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction. Au sein de l'établissement, le président du conseil d'administration peut procéder, à titre provisionnel et sans délai, à la suspension de l'intéressé.(12) 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de l’établissement. 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
 
 ##### Art. 29 Coordination avec d’autres procédures administrative, civile et pénale <a id="art-29"></a>
 
@@ -238,11 +246,11 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 1 Les membres du personnel qui ont été engagés avant le 1 er juillet 1976 et qui exercent des fonctions manuelles au département de l’aménagement, de l’équipement et du logement ou au département de l’intérieur, de l’agriculture et de l’environnement, par suite du transfert des services rattachés à la direction de l’assainissement et des exploitations à ce département, prennent leur retraite à 62 ans. 2 Le Conseil d’Etat peut déléguer au département désigné à l’alinéa 1 la compétence d’autoriser ces membres du personnel à poursuivre, à leur demande, leur activité au-delà de l’âge de 62 ans mais pas au-delà de celui de 65 ans. 3 Jusqu’au 30 juin 2008, la limitation de la durée de la relation de service prévue à l’article 7, alinéa 2, ne s’applique pas à l’auxiliaire occupant une fonction de conseiller en personnel au sein de l’office cantonal de l’emploi, sanctionnée par une formation spécifique, et dont le poste est financé par la Confédération.(7)
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+## Historique
 
 04.12.1997 01.03.1998
 
-### L générale relative au personnel de l’administration cantonale et des établissements publics médicaux
+### L générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux
 
 Modifications :
 
@@ -262,4 +270,11 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 10. n.t. : 1/4b | 13.06.2008 | 17.03.2009 |
 |---|---|---|
 | 11. n. : (d. : 3/4 >> 3/6) 3/4-5 | 25.06.2009 | 25.08.2009 |
-| 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d | 17.12.2009 | 16.02.2010 |
+| 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, ( d. : 2/3-4 >> 2/4-5) 2/3, ( d. : 9A/5b >> 9A/5c) 9A/5b, ( d. : 11/3-4 >> 11/4-5) 11/3, ( d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 26.06.2009 | 01.06.2010 |
+
+17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1
+
+| 13. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d | 17.12.2009 | 16.02.2010 |
+|---|---|---|
+| 14. n.t. : 1 | 18.03.2010 | 01.06.2010 |
+| 15. n.t. :rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
