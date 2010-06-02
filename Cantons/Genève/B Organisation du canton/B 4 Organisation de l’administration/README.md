@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [B 4 05.20](B%204%2005.20%20R%C3%A8glement%20sur%20l%27ouverture%20des%20bureaux%20de%20l%27administration%20cantonale%20%28ROBAC%29.md) | Règlement sur l'ouverture des bureaux de l'administration cantonale | ROBAC | 1988-01-01 | 1988-01-01 |
 | [B 4 05.22](B%204%2005.22%20R%C3%A8glement%20de%20l%E2%80%99office%20du%20personnel%20%28ROPE%29.md) | Règlement de l’office du personnel | ROPE | 1998-04-30 | 2010-05-18 |
 | [B 4 10.03](B%204%2010.03%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20de%20l%27administration%20cantonale%20%28REmAC%29.md) | Règlement sur les émoluments de l'administration cantonale | REmAC | 2005-06-07 | 2009-01-01 |
-| [B 4 15.03](B%204%2015.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27utilisation%20des%20appareils%20t%C3%A9l%C3%A9phoniques%20de%20l%27administration%20cantonale%20%28RATAC%29.md) | Règlement relatif à l'utilisation des appareils téléphoniques de l'administration cantonale | RATAC | 1994-01-01 | 2006-02-28 |
 | [B 4 20.03](B%204%2020.03%20R%C3%A8glement%20de%20la%20centrale%20commune%20d%27achats%20%28RCCA%29.md) | Règlement de la centrale commune d'achats | RCCA | 2004-01-29 | 2004-01-29 |
 | [B 4 22.03](B%204%2022.03%20R%C3%A8glement%20du%20centre%20des%20technologies%20de%20l%27information%20%28RCTI%29.md) | Règlement du centre des technologies de l'information | RCTI | 2004-12-28 | 2004-12-28 |
 | [B 4 25.04](B%204%2025.04%20R%C3%A8glement%20concernant%20les%20inventaires%20et%20l%E2%80%99assurance-incendie%20des%20biens%20de%20l%E2%80%99Etat%20%28RInv%29.md) | Règlement concernant les inventaires et l’assurance-incendie des biens de l’Etat | RInv | 2004-01-29 | 2008-11-11 |
