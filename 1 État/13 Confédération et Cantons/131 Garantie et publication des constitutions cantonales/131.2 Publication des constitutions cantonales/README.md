@@ -20,7 +20,7 @@
 | [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2008-03-06 |
 | [131.223](131.223%20Constitution%20du%20canton%20de%20Schaffhouse.md) | Constitution du canton de Schaffhouse, du 17 juin 2002 |  | 2003-01-01 | 2008-12-18 |
 | [131.224.2](131.224.2%20Constitution%20du%20canton%20d%27Appenzell%20Rhodes-Int%C3%A9rieures.md) | Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872 |  | 1873-04-27 | 2009-05-28 |
-| [131.225](131.225%20Constitution%20du%20Canton%20de%20Saint-Gall.md) | Constitution du Canton de Saint-Gall, du 10 juin 2001 |  | 2003-01-01 | 2008-03-06 |
+| [131.225](131.225%20Constitution%20du%20Canton%20de%20Saint-Gall.md) | Constitution du Canton de Saint-Gall, du 10 juin 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Constitution%20du%20Canton%20des%20Grisons.md) | Constitution du Canton des Grisons, du 14 septembre 2003 |  | 2004-01-01 | 2008-03-06 |
 | [131.227](131.227%20Constitution%20du%20canton%20d%27Argovie.md) | Constitution du canton d'Argovie, du 25 juin 1980 |  | 1982-01-01 | 2009-05-28 |
 | [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2009-12-10 |
