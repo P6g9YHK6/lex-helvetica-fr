@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2010-05-18"
+version_date: "2010-06-09"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -82,7 +82,7 @@ L’enseignement public a pour but, dans le respect de la personnalité de chacu
 
 1 Au sens des dispositions de l’article 4 et de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008, l’enseignement public pourvoit à leur intégration totale ou partielle.(116) 2 Chaque enfant et jeune à besoins éducatifs particuliers ou handicapé sera intégré dans la structure d’enseignement ou de formation la plus adaptée à ses besoins et visant à la plus grande autonomie à sa majorité, tout en répondant aux besoins de tous les élèves ou apprentis de la classe.(116) 3 Le département peut solliciter à cet effet toute collaboration utile, au sens de l’article 5.
 
-#### [Art. 4B, 4C](116)
+#### [Art. 4B, 4C](118)
 
 ##### Art. 5(59) Relations avec la famille <a id="art-5"></a>
 
@@ -178,14 +178,12 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus,
 
 ### Chapitre V Enseignements divers
 
-#### Art. 16(78) Enseignement dans les domaines de la musique, de la danse et de l’art dramatique <a id="art-16"></a>
+#### Art. 16(117) Enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre <a id="art-16"></a>
 
-1 Le département peut déléguer à des écoles ou instituts non rattachés à lui et à but non lucratif, relevant en principe de fondations de droit privé, la réalisation de certaines tâches d’enseignement ou de formation culturelle qui lui incombent dans les domaines de la musique, de la danse et de l’art dramatique. 2 Il permet l’accomplissement de ce mandat au moyen de subventions figurant au budget. 3 Le département confie au Conservatoire de musique de Genève, à l’Institut Jaques-Dalcroze et au Conservatoire populaire de musique des formations musicales non professionnelles, des formations non professionnelles de danse et d’art dramatique ainsi que la mission de dispenser une culture artistique dans ces trois domaines, au sens de l’article 4 de la présente loi. 4 (113) 5 L'Institut Jaques-Dalcroze a pour tâche particulière d'assurer une formation non professionnelle en rythmique Jaques-Dalcroze. (113) 6 La formation professionnelle des comédiens et metteurs en scène est assurée exclusivement par la Haute Ecole de Théâtre de Suisse Romande, conformément à la Convention intercantonale relative à la Haute Ecole de Théâtre de Suisse Romande (HETSR) des 31 mai et 27 septembre 2001.(100) 7 Le Conservatoire populaire de musique a en outre pour mission d'assurer la formation continue non professionnelle des adultes dans les domaines de la musique, de la danse et de l'art dramatique.(100) 8 Ces institutions sont régies par leurs statuts et établissent leur propre règlement d’organisation. Le département doit être officiellement représenté au sein de leur organe directeur.(100) 9 Un conseil des écoles genevoises de musique est l'organisme fédératif qui réunit le Conservatoire de musique, le Conservatoire populaire de musique et l'Institut Jaques-Dalcroze. Il a pour but de coordonner, rationaliser et orienter l'activité des institutions dans les domaines non professionnels qui leur sont communs, dans le sens du mandat qui leur est confié. Le règlement en fixe la composition et les modalités de fonctionnement. Le département y est officiellement représenté.(100) 10 Le département peut également attribuer des subventions à d’autres organismes de formation dans les domaines de la musique, de la danse et de l’art dramatique :
+1 L'Etat est garant de l'accès, le plus large possible, à un enseignement de base (non professionnel) de qualité dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre. 2 A cet effet, le département délègue à des écoles ou instituts non rattachés à lui et à but non lucratif, sous la réserve de leur accréditation par le département, la réalisation d'une mission d'enseignement de base, soit au Conservatoire de musique de Genève, à l'Institut Jaques-Dalcroze, au Conservatoire populaire de musique ainsi qu'à d'autres entités. 3 Un contrat de prestations pluriannuel est conclu par le département avec chaque école de musique accréditée. Confédération des écoles genevoises de musique (CEGM) 4 Les écoles de musique accréditées s'associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la réalisation d'une palette d'enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d'équité et de continuité. Dans ce cadre, elle veille à corriger les inégalités de chance de réussite dans les quatre domaines considérés. En outre, elle garantit l'articulation des enseignements de base avec la formation professionnelle subséquente en hautes écoles. De plus, elle veille à l'organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement avec l'école publique dans la recherche d'une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d'une part, et dans les établissements scolaires publics, d'autre part. A cet effet, elle est mise au bénéfice d'une convention d'objectifs pluriannuels. Commission cantonale pour l’éducation et l’enseignement artistiques 5 Il est institué une commission cantonale pour l'éducation et l'enseignement artistiques dans les quatre domaines considérés. Organe de proposition et de conseil à l'intention du Conseil d'Etat, elle a pour mandat d'assurer des échanges réguliers entre les partenaires représentés en son sein, de veiller à l'adaptation continue de l'offre d'enseignement de base à l'évolution des besoins ainsi qu'à l'adéquation des prestations offertes par la Confédération des écoles genevoises de musique. Elle réunit des représentants de l'ensemble des institutions assumant des responsabilités dans l'éducation et l'enseignement artistiques concernés. Enseignement professionnel en hautes écoles 6 Demeurent réservées :
 
-- a) aux écoles de musique « Les Cadets » et « L’Ondine » qui, relevant d’associations de parents, ont exclusivement pour tâche la formation de jeunes musiciens de fanfare et d’harmonie;
-- b) sous réserve de l’approbation du Grand Conseil, lorsqu’il s’agit, dans les trois domaines considérés, de types de formation répondant à des besoins avérés, dont la qualité est reconnue et qui ne figurent pas au programme des trois écoles mentionnées à l’alinéa 3.(100)
-
-11 Le règlement fixe les conditions d’exécution du présent article.(100)
+- a) les dispositions de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, relatives à la formation professionnelle en Haute école de musique;
+- b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande, des 31 mai et 27 septembre 2001, qui assure en exclusivité la formation professionnelle des comédiens et metteurs en scène.
 
 #### Art. 16A(101) Utilisation des nouvelles technologies de l’information et de la communication dans les écoles <a id="art-16a"></a>
 
@@ -201,7 +199,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 
 #### Art. 19(21) Cours agricoles(47) <a id="art-19"></a>
 
-Le département de l’intérieur et de la mobilité(118) peut organiser des cours agricoles.
+Le département de l’intérieur et de la mobilité(120) peut organiser des cours agricoles.
 
 #### Art. 20(47) Education routière <a id="art-20"></a>
 
@@ -215,7 +213,7 @@ Le département de l’intérieur et de la mobilité(118) peut organiser des cou
 - b) le directeur de l’enseignement primaire ou son représentant;
 - c) le directeur de l’enseignement secondaire ou son représentant;
 - d) 4 membres du corps enseignant, soit un appartenant à l’enseignement enfantin, un à l’enseignement primaire, un au cycle d’orientation, et un à l’enseignement secondaire supérieur, chaque corps enseignant désignant son délégué;
-- e) 4 représentants du département de la sécurité, de la police et de l’environnement (118);
+- e) 4 représentants du département de la sécurité, de la police et de l’environnement (120);
 - f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 - g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 - h) 3 représentants des associations de parents à raison de : 1° 1 parent d’élève de l’enseignement primaire, 2° 1 parent d’élève du cycle d’orientation, 3° 1 parent d’élève de l’enseignement secondaire postobligatoire. (73)
@@ -439,7 +437,7 @@ Les établissements peuvent décerner un certificat aux élèves qui le mériten
 
 #### Art. 51(69) Fournitures <a id="art-51"></a>
 
-1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire. 2 Le montant des émoluments est fixé par le département(118) en fonction du prix des fournitures du matériel considéré. 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les établissements du cycle d’orientation.(80) 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
+1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire. 2 Le montant des émoluments est fixé par le département(120) en fonction du prix des fournitures du matériel considéré. 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les établissements du cycle d’orientation.(80) 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
 
 ### Chapitre II Secondaire I – cycle d'orientation(112)
 
@@ -610,7 +608,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 #### Art. 122 Nomination <a id="art-122"></a>
 
-1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98) 2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence à la conseillère ou au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.(109) 3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de surcroît une année après l'obtention du titre professionnel requis.(117) 4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire.(117) 5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(117) 6 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience. (117)
+1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98) 2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence à la conseillère ou au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.(109) 3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de surcroît une année après l'obtention du titre professionnel requis.(119) 4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire.(119) 5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(119) 6 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience. (119)
 
 #### Art. 123(98) Engagement(109) <a id="art-123"></a>
 
@@ -696,21 +694,21 @@ Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les d�
 
 ##### Art. 133(85) <a id="art-133"></a>
 
-##### Art. 134(117) Engagement <a id="art-134"></a>
+##### Art. 134(119) Engagement <a id="art-134"></a>
 
 1 Les candidats et candidates à un poste d'enseignant ou d'enseignante dans l'enseignement primaire doivent répondre aux exigences fixées dans le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire, adopté le 10 juin 1999 par la Conférence suisse des directeurs de l'instruction publique. 2 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée adopté le 12 juin 2008 par la Conférence suisse des directeurs de l'instruction publique est exigé des enseignants et enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou handicapés.
 
-##### Art. 134A(117) Stages dans l'enseignement primaire <a id="art-134a"></a>
+##### Art. 134A(119) Stages dans l'enseignement primaire <a id="art-134a"></a>
 
 1 Les stages doivent répondre aux exigences de formation fixées par l'université et le département. 2 L'enseignement primaire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l'université et le département, les places de stages prévues dans le cursus de formation de l'enseignement primaire afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le nombre de places de stages est fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement primaire. 3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants primaires dépasse le nombre de places de stages disponibles, l'université choisit les candidats qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se représenter dans le cadre d'une procédure d'admission ultérieure.
 
-##### Art. 134B(117) Procédure de reconnaissance et de validation d'acquis <a id="art-134b"></a>
+##### Art. 134B(119) Procédure de reconnaissance et de validation d'acquis <a id="art-134b"></a>
 
 L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences professionnelles. Dans cette perspective, les stages linguistiques sont valorisés.
 
 #### Section 2 Corps enseignant
 
-##### Art. 135(117) Composition du corps enseignant <a id="art-135"></a>
+##### Art. 135(119) Composition du corps enseignant <a id="art-135"></a>
 
 Le Conseil d’Etat fixe la composition du corps enseignant primaire par voie réglementaire.
 
@@ -764,7 +762,7 @@ Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir 
 
 #### Section 1(91) Titres et formations professionnelles
 
-##### Art. 153(117) Exigences de titres et d’expérience professionnelle <a id="art-153"></a>
+##### Art. 153(119) Exigences de titres et d’expérience professionnelle <a id="art-153"></a>
 
 Enseignement général et enseignement d'une discipline spéciale 1 Les candidats et candidates à un poste d'enseignant ou d'enseignante d'enseignement général et d'éducation physique doivent être titulaires d'un master et du diplôme d'enseignement requis par :
 
@@ -773,11 +771,11 @@ Enseignement général et enseignement d'une discipline spéciale 1 Les candidat
 
 2 Les candidats et candidates à un poste d'enseignant ou d'enseignante qui enseignent une discipline spéciale (en particulier l'économie familiale, les travaux manuels) doivent être titulaires d'un diplôme professionnel, du diplôme de culture générale et du diplôme d'enseignement requis par le règlement mentionné à l’alinéa 1, lettre b. 3 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée, adopté le 12 juin 2008 par la Conférence suisse des directeurs de l'instruction publique, est exigé des enseignants et des enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou handicapés. Enseignements professionnels 4 Les candidats et les candidates à un poste d’enseignant ou d’enseignante d'enseignement professionnel doivent être titulaires d'un titre professionnel requis reconnu (ingénieur EPF, ingénieur HES, maîtrise fédérale ou autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un autre titre jugé équivalent), d'une expérience professionnelle et d'un diplôme ou d'un certificat de formation pédagogique, méthodologique et didactique délivré par l'Institut fédéral des hautes études en formation professionnelle, conformément à la législation fédérale sur la formation professionnelle.
 
-##### Art. 154(117) Stages en responsabilité dans l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-154"></a>
+##### Art. 154(119) Stages en responsabilité dans l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-154"></a>
 
 1 Les stages en responsabilité rémunérés doivent répondre aux exigences de formation fixées par l'université et le département. 2 L'enseignement secondaire obligatoire et postobligatoire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l’université et le département, des places de stages afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le nombre de places de stages est fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement secondaire obligatoire et postobligatoire. 3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants secondaires dépasse le nombre de places de stages disponibles, l'université choisit les candidats qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se représenter dans le cadre d'une procédure d'admission ultérieure.
 
-##### Art. 154A(117) Procédure de reconnaissance et de validation d'acquis <a id="art-154a"></a>
+##### Art. 154A(119) Procédure de reconnaissance et de validation d'acquis <a id="art-154a"></a>
 
 L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences professionnelles.
 
@@ -787,7 +785,7 @@ L'université applique, pour les formations qu'elle certifie et le cas échéant
 
 #### Section 2 Corps enseignant
 
-##### Art. 156(117) Composition du corps enseignant secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-156"></a>
+##### Art. 156(119) Composition du corps enseignant secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-156"></a>
 
 Le Conseil d’Etat fixe la composition du corps enseignant secondaire par voie réglementaire.
 
@@ -1061,8 +1059,12 @@ Modifications :
 
 115\. n.t. : 20B/1, 131, 131A; a. : 20C, 20D 18.09.2008 01.01.2009
 
-116\. n.t. : 4A (note), 4A/1, 4A/2; 14.11.2008 01.01.2010 a. : rectification selon 216A/3a, B 1 01 (4B, 4C) 04.12.2009 01.01.2010
+116\. n.t. : 4A (note), 4A/1, 4A/2 14.11.2008 01.01.2010
 
-117\. n. : 122/5, 122/6, 134B, 154A; 17.12.2009 16.02.2010 n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
+117\. n.t. : 16 13.03.2009 09.06.2010
 
-118\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2) 18.05.2010 18.05.2010
+118\. a. : rectification selon 216A/3a, B 1 01 (4B, 4C) 04.12.2009 01.01.2010
+
+119\. n. : 122/5, 122/6, 134B, 154A; 17.12.2009 16.02.2010 n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
+
+120\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2) 18.05.2010 18.05.2010
