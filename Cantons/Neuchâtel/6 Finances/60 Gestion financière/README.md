@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [601.72](601.72%20Loi%20cantonale%20sur%20les%20march%C3%A9s%20publics%20%28LCMP%29.md) | Loi cantonale sur les marchés publics | LCMP | 2004-01-01 | 2008-12-01 |
 | [601.720](601.720%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20les%20march%C3%A9s%20publics%20%28RELCMP%29.md) | Règlement d'exécution de la loi cantonale sur les marchés publics | RELCMP | 2005-05-25 | 2006-05-24 |
 | [601.73](601.73%20Arr%C3%AAt%C3%A9%20concernant%20les%20publications%20sur%20le%20site%20Internet%20des%20collectivit%C3%A9s%20publiques%20suisses%E2%80%A6%20%28Asimap%29.md) | Arrêté concernant les publications sur le site Internet des collectivités publiques suisses consacré aux marchés publics | Asimap | 2008-01-28 | 2008-01-28 |
+| [601.74](601.74%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20d%27une%20commission%20de%20coordination%20pour%20la%20planification%20des%20march%C3%A9s%20publics%E2%80%A6.md) | Arrêté portant création d'une commission de coordination pour la planification des marchés publics dans le secteur de la construction |  | 2010-06-28 | 2010-06-28 |
 | [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 1999-04-01 |
 | [601.80](601.80%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20subventions%20%28RELSub%29.md) | Règlement d'exécution de la loi sur les subventions | RELSub | 2003-02-05 | 2008-09-01 |
 | [601.9](601.9%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%E2%80%99accord-cadre%20pour%20la%20collaboration%E2%80%A6%20%28ACI%29.md) | Décret portant adhésion du canton de Neuchâtel à l’accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges (ACI) |  | 2006-08-23 | 2006-08-23 |
