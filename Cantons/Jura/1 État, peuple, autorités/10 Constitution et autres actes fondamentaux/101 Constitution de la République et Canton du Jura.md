@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2005-01-01"
+version_date: "2010-07-01"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -11,7 +11,7 @@ source_format: "pdf"
 
 # Constitution de la République et Canton du Jura 
 
-du 20 mars 1977[^constitution-1]
+du 20 mars 1977<sup>1)</sup>
 
 Le peuple jurassien
 
@@ -20,8 +20,6 @@ conscient de ses responsabilités devant Dieu et devant les hommes, voulant rét
 la Constitution
 
 dont la teneur suit :
-
-[^constitution-1]: Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février 1977. Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749. Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1er, 4, 5 et 10 des dispositions finales et transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266). 
 
 ## Préambule
 
@@ -266,15 +264,13 @@ prestations sociales de la Confédération et en créer d'autres.
 
 #### Organisation du système hospitalier
 
-##### Art. 26[^art_26-1] <a id="art-26"></a>
+##### Art. 26[^n4] <a id="art-26"></a>
 
 des services médicaux annexes.
 
-<sup>2</sup> Il pourvoit à leur entretien.<sup>6)</sup>
+<sup>2</sup> Il pourvoit à leur entretien.[^n6]
 
 <sup>3</sup> Il en confie la gestion à un établissement de droit public.
-
-[^art_26-1]: Modification de l'article 26 (organisation du système hospitalier). Acceptée en votation populaire le 28 novembre 1993. Garantie fédérale accordée le 3 juin/16 septembre 1996. 
 
 #### Soins à domicile
 
@@ -538,14 +534,11 @@ député au Parlement, membre du Gouvernement, juge permanent, procureur.
 
 <sup>3</sup> Les juges permanents ne peuvent faire partie d'une autorité communale ou d'une autre autorité de district.
 
-<sup>4</sup> Le mandat de parlementaire fédéral est incompatible avec les fonctions suivantes : député au parlement cantonal, juge permanent, procureur et membre du Gouvernement.[^art_62-1]
+<sup>4</sup> Le mandat de parlementaire fédéral est incompatible avec les fonctions suivantes : député au parlement cantonal, juge permanent, procureur et membre du Gouvernement.[^n3]
 
-<sup>5</sup> …[^art_62-2]
+<sup>5</sup> ...[^n3]
 
 <sup>6</sup> La loi règle les cas d'incompatibilité s'agissant des juges non permanents et des fonctionnaires.
-
-[^art_62-1]: Modification de l'article 62 (incompatibilité entre la fonction de parlementaire fédéral et de membre du Gouvernement). Acceptée en votation populaire le 5 avril 1987. Garantie fédérale accordée le 9 mars 1988. 
-[^art_62-2]: Modification de l'article 62 (incompatibilité entre la fonction de parlementaire fédéral et de membre du Gouvernement). Acceptée en votation populaire le 5 avril 1987. Garantie fédérale accordée le 9 mars 1988. 
 
 #### Incompatibilité entre parents
 
@@ -557,13 +550,13 @@ député au Parlement, membre du Gouvernement, juge permanent, procureur.
 
 incompatible avec toute autre activité rétribuée.
 
-<sup>1</sup> Les députés, les membres du Gouvernement, les juges, le
+<sup>1</sup> Les députés, les membres du Gouvernement, les juges, les
 
 #### Durée des fonctions
 
 ##### Art. 65 <a id="art-65"></a>
 
-procureur et les membres des autorités de district et de commune sont élus pour quatre ans.
+procureurs et les membres des autorités de district et de commune sont élus pour cinq ans.[^n8]
 
 <sup>2</sup> Les présidents et vice-présidents du Parlement, du Gouvernement et du Tribunal cantonal sont élus pour un an.
 
@@ -575,7 +568,7 @@ procureur et les membres des autorités de district et de commune sont élus pou
 
 sont rééligibles que deux fois consécutivement.
 
-<sup>2</sup> Les membres du Gouvernement ne sont rééligibles que trois fois.
+<sup>2</sup> Les membres du Gouvernement ne sont rééligibles que deux fois.[^n8]
 
 <sup>3</sup> Les présidents et vice-présidents du Parlement, du Gouvernement et du Tribunal cantonal ne sont pas immédiatement rééligibles en la même qualité.
 
@@ -597,7 +590,7 @@ activité.
 
 ##### Art. 69 <sup>1</sup> Le Parlement et le Gouvernement ont leur siège à Delémont. <a id="art-69"></a>
 
-<sup>2</sup> Le Tribunal cantonal et le Tribunal de première instance ont leur siège à Porrentruy.<sup>5)</sup>
+<sup>2</sup> Le Tribunal cantonal et le Tribunal de première instance ont leur siège à Porrentruy.[^n5]
 
 <sup>3</sup> L'administration cantonale est décentralisée.
 
@@ -645,7 +638,7 @@ a) les députés au Parlement et les suppléants;
 - b) les membres du Gouvernement;
 - c) les députés au Conseil des Etats.
 
-<sup>2</sup> …<sup>5)</sup>
+<sup>2</sup> …[^n5]
 
 <sup>3</sup> Les électeurs de la commune élisent :
 
@@ -657,17 +650,17 @@ a) les députés au Parlement et les suppléants;
 
 <sup>5</sup> Les députés au Conseil des Etats, les députés au Parlement et les membres des conseils généraux sont élus au scrutin proportionnel.
 
-<sup>6</sup> Les membres du Gouvernement et les maires sont élus au scrutin majoritaire.<sup>5)</sup>
+<sup>6</sup> Les membres du Gouvernement et les maires sont élus au scrutin majoritaire.[^n5]
 
 #### Initiative populaire cantonale : conditions
 
 ##### Art. 75 <sup>1</sup> Deux mille électeurs ou huit communes peuvent demander, par une <a id="art-75"></a>
 
-initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l'adoption, la modification ou l'abrogation de dispositions constitutionnelles ou de lois.<sup>7)</sup>
+initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l'adoption, la modification ou l'abrogation de dispositions constitutionnelles ou de lois.[^n7]
 
 <sup>2</sup> Cinq mille électeurs peuvent demander en termes généraux que le Parlement exerce le droit d'initiative de l'Etat en matière fédérale.
 
-<sup>3</sup> L'initiative doit être conforme au droit supérieur, ne concerner qu'un seul domaine et n'être pas impossible, faute de quoi le Parlement l'écarte pour cause de nullité.<sup>7)</sup>
+<sup>3</sup> L'initiative doit être conforme au droit supérieur, ne concerner qu'un seul domaine et n'être pas impossible, faute de quoi le Parlement l'écarte pour cause de nullité.[^n7]
 
 <sup>4</sup> L'initiative peut être retirée aux conditions fixées par la loi.
 
@@ -675,13 +668,13 @@ initiative populaire conçue en termes généraux ou rédigée de toutes pièces
 
 ##### Art. 76 <sup>1</sup> Le Parlement décide si les dispositions qu'il adopte ou modifie à la <a id="art-76"></a>
 
-suite d'une initiative conçue en termes généraux figurent dans la Constitution ou dans la loi.<sup>7)</sup>
+suite d'une initiative conçue en termes généraux figurent dans la Constitution ou dans la loi.[^n7]
 
 <sup>2</sup> Si le Parlement décide de ne pas donner suite à une initiative valable ou n'y satisfait pas dans un délai de deux ans, elle est présentée au vote populaire.
 
 <sup>3</sup> Le Parlement peut opposer un contre-projet à toute initiative.
 
-<sup>4</sup> Si le peuple accepte une initiative conçue en termes généraux, le Parlement doit y satisfaire dans un délai de deux ans.<sup>7)</sup>
+<sup>4</sup> Si le peuple accepte une initiative conçue en termes généraux, le Parlement doit y satisfaire dans un délai de deux ans.[^n7]
 
 <sup>5</sup> Si le peuple accepte à la fois l'initiative et le contre-projet, est adopté le projet qui a obtenu le plus grand nombre de voix.
 
@@ -920,7 +913,7 @@ institutions autonomes.
 
 #### Tribunal de première instance
 
-##### Art. 102<sup>5)</sup> <a id="art-102"></a>
+##### Art. 102[^n5] <a id="art-102"></a>
 
 territoire cantonal par :
 
@@ -985,13 +978,13 @@ La loi règle l'organisation et les compétences des autorités judiciaires ains
 
 #### Statut
 
-##### Art. 108 <sup>1</sup> Les districts sont des circonscriptions administratives du Canton.<sup>5)</sup> <a id="art-108"></a>
+##### Art. 108 <sup>1</sup> Les districts sont des circonscriptions administratives du Canton.[^n5] <a id="art-108"></a>
 
 <sup>2</sup> La loi en règle l'organisation.
 
 <sup>3</sup> Elle fixe le mode d'élection des autorités et leurs attributions.
 
-<sup>4</sup> …<sup>5)</sup>
+<sup>4</sup> …[^n5]
 
 #### Nombre et étendue
 
@@ -1276,11 +1269,9 @@ voie d'initiative populaire ou par le Parlement.
 
 ### Modifications territoriales
 
-#### Art. 138[^art_138-1] <a id="art-138"></a>
+#### Art. 138[^n2] <a id="art-138"></a>
 
 La République et Canton du Jura peut accueillir toute partie du territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette partie s'est régulièrement séparée au regard du droit fédéral et du droit du canton intéressé.
-
-[^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
 
 ## DISPOSITIONS FINALES ET TRANSITOIRES
 
@@ -1314,11 +1305,7 @@ jusqu'au jour où le gouvernement jurassien est constitué.
 
 <sup>3</sup> L'Assemblée constituante définit les tâches du Bureau.
 
-<sup>1</sup> L'élection du Parlement et celle du Gouvernement ont lieu au plus
-
-### Art. 6 <a id="art-6-2"></a>
-
-tard le douzième dimanche qui suit l'entrée en vigueur des dispositions constitutionnelles y relatives.
+### Art. 6 <sup>1</sup> …[^n8] <a id="art-6-2"></a>
 
 <sup>2</sup> Le Parlement se constitue le troisième lundi après son élection et le Gouvernement, le lendemain.
 
@@ -1348,7 +1335,7 @@ judiciaires du canton de Berne passent aux autorités compétentes de la Républ
 
 <sup>1</sup> Le Gouvernement fixe l'entrée en vigueur de la présente
 
-### Art. 11<sup>5)</sup> <a id="art-11-2"></a>
+### Art. 11[^n5] <a id="art-11-2"></a>
 
 modification.
 
@@ -1358,35 +1345,45 @@ modification.
 
 <sup>4</sup> Jusqu'à l'entrée en vigueur de la modification de la loi d'organisation judiciaire, le Gouvernement peut arrêter les dispositions nécessaires par voie d'ordonnance.
 
-### Art. 12<sup>6)</sup> <a id="art-12-2"></a>
+### Art. 12[^n6] <a id="art-12-2"></a>
 
 Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
-### Art. 13<sup>7)</sup> <a id="art-13-2"></a>
+### Art. 13[^n7] <a id="art-13-2"></a>
 
 Le Gouvernement fixe l'entrée en vigueur de la présente modification.
+
+<sup>1</sup> Le Gouvernement fixe l'entrée en vigueur de la présente
+
+### Art. 14[^n8] <a id="art-14-2"></a>
+
+modification.
+
+<sup>2</sup> Les députés, les membres du Gouvernement, les juges, les procureurs et les membres des autorités de district et de commune qui sont élus avant l'entrée en vigueur de la présente modification le restent jusqu'à la fin de la période de quatre ans pour laquelle ils ont été élus.
+
+<sup>3</sup> S'ils sont élus en cours d'une législature de quatre ans au sens de l'alinéa 2, mais après l'entrée en vigueur de la présente modification, ils le sont seulement jusqu'à la fin de cette législature.
+
+<sup>4</sup> Dès l'entrée en vigueur de la présente modification, les membres du Gouvernement ne sont rééligibles que deux fois, les élections et réélections antérieures à l'entrée en vigueur de la présente modification étant comptabilisées.
 
 Delémont, le 3 février 1977
 
 AU NOM DE L'ASSEMBLEE CONSTITUANTE DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : François Lachat Le secrétaire général : Joseph Boinay 5) Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions finales et transitoires (réforme de l'organisation judiciaire).
+Le président : François Lachat Le secrétaire général : Joseph Boinay 1)<sup>Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février</sup> 1977.
 
-Acceptées en votation populaire le 29 novembre 1998.
+Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749.
 
-Garantie fédérale accordée le 5 juin/14 juin 2000.
+Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1<sup>er</sup><sup>,</sup> <sup>4, 5 et 10 des dispositions finales et</sup> transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266).
 
-6)<sup>Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et</sup> transitoires (transfert des charges de la santé à l'Etat).
+[^n2]: L'article 138 n'a pas obtenu la garantie fédérale.
+[^n3]: Modification de l'article 62 (incompatibilité entre la fonction de parlementaire fédéral et de membre du Gouvernement). Acceptée en votation populaire le 5 avril 1987. Garantie fédérale accordée le 9 mars 1988.
+[^n4]: Modification de l'article 26 (organisation du système hospitalier). Acceptée en votation populaire le 28 novembre 1993. Garantie fédérale accordée le 3 juin/16 septembre 1996.
 
-Acceptées en votation populaire le 26 septembre 2004.
+[^n5]: Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions finales et transitoires (réforme de l'organisation judiciaire). Acceptée en votation populaire le 29 novembre 1998. Entrée en vigueur le 1 er janvier 2001 Garantie fédérale accordée le 5 juin/14 juin 2000.
+[^n6]: Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et transitoires (transfert des charges de la santé à l'Etat). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er janvier 2005. Garantie fédérale accordée le 5 octobre/6 octobre 2005.
+[^n7]: Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13 des dispositions finales et transitoires (introduction de l'initiative populaire rédigée de toutes pièces). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er septembre 2006. Garantie fédérale accordée le 5 octobre/6 octobre 2005.
 
-Garantie fédérale accordée le 5 octobre/6 octobre 2005.
-
-7\) <sup>Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13</sup> des dispositions finales et transitoires (introduction de l'initiative populaire rédigée de toutes pièces).
-
-Acceptées en votation populaire le 26 septembre 2004.
-
-Garantie fédérale accordée le 5 octobre/6 octobre 2005.
+[^n8]: Modification des articles 65, alinéa 1, et 66, alinéa 2; abrogation de l'article 6, alinéa 1 et introduction de l'article 14 des dispositions finales et transitoires (Augmentation de la durée de la législature). Acceptée en votation populaire le 7 mars 2010. Entrée en vigueur le 1 er juillet 2010. Garantie fédérale accordée le
 
 ## TABLE DES MATIERES
 
@@ -1406,7 +1403,7 @@ Article
 
 ### 3. L'aide sociale
 
-L'aide sociale ................................................................................................ 24 Article
+L'aide sociale................................................................................................. 24 Article
 
 ### 4. La santé publique
 
@@ -1420,7 +1417,7 @@ L'aide sociale .................................................................
 
 ### 9. L'économie
 
-Développement de l'économie ...................................................................... 47 Constructions et routes ................................................................................. 48 Transports publics......................................................................................... 49 Article
+Développement de l'économie...................................................................... 47 Constructions et routes ................................................................................. 48 Transports publics......................................................................................... 49 Article
 
 ### 10. La protection des consommateurs
 
@@ -1434,7 +1431,7 @@ Développement de l'économie ..................................................
 
 ### 2. Les droits politiques
 
-Electeurs....................................................................................................... 70 Contenu des droits politiques........................................................................ 71 Jurassiens de l'extérieur ............................................................................... 72 Etrangers ...................................................................................................... 73 Elections populaires...................................................................................... 74 Initiative populaire cantonale : conditions ..................................................... 75 Article
+Electeurs ....................................................................................................... 70 Contenu des droits politiques ........................................................................ 71 Jurassiens de l'extérieur................................................................................ 72 Etrangers....................................................................................................... 73 Elections populaires ...................................................................................... 74 Initiative populaire cantonale : conditions...................................................... 75 Article
 
 ### 3. Le Parlement
 
@@ -1442,7 +1439,7 @@ Electeurs.......................................................................
 
 ### 5. Les autorités judiciaires
 
-Indépendance.............................................................................................. 101 Tribunal de première instance..................................................................... 102 Tribunal cantonal......................................................................................... 103 Cour constitutionnelle.................................................................................. 104 Mineurs ....................................................................................................... 105 Instruction pénale et ministère public .......................................................... 106 Organisation, compétences et procédure.................................................... 107 Article
+Indépendance ............................................................................................. 101 Tribunal de première instance..................................................................... 102 Tribunal cantonal ........................................................................................ 103 Cour constitutionnelle ................................................................................. 104 Mineurs ....................................................................................................... 105 Instruction pénale et ministère public.......................................................... 106 Organisation, compétences et procédure ................................................... 107 Article
 
 ## V. LES DISTRICTS ET LES COMMUNES
 
@@ -1462,7 +1459,7 @@ Indépendance...................................................................
 
 ### 2. La gestion des finances publiques
 
-Dispositions générales................................................................................ 123 Publicité des comptes et du budget ............................................................ 124 Financement ............................................................................................... 125 Article
+Dispositions générales ................................................................................ 123 Publicité des comptes et du budget............................................................. 124 Financement................................................................................................ 125 Article
 
 ### 3. La péréquation financière
 
