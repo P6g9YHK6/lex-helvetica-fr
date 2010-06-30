@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2010-06-01"
+version_date: "2010-07-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Autorité supérieure <a id="art-1"></a>
 
-Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité, de la police et de l’environnement (56) (ci‑après : département).
+Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité, de la police et de l’environnement (57) (ci‑après : département).
 
 ### Art. 2 Attributions du secrétaire général du département <a id="art-2"></a>
 
@@ -67,7 +67,7 @@ Les attributions de police conférées aux maires sont fixées par les dispositi
 - a) le chef de la police;
 - b) le chef de la police adjoint, officier de police, remplaçant du chef de la police, nommé avec l'accord de ce dernier;
 - c) le chef d'état-major, officier de police;
-- d) 12 officiers de police au maximum, dont 9 choisis dans les rangs de la gendarmerie et de la police judiciaire. (53) A titre exceptionnel, notamment en cas d'absence prolongée du titulaire, le Conseil d'Etat peut désigner pour une durée déterminée des officiers de police intérimaires, sans pouvoir dépasser toutefois le nombre de 2;
+- d) 12 officiers de police au maximum, dont 9 choisis dans les rangs de la gendarmerie et de la police judiciaire. (54) A titre exceptionnel, notamment en cas d'absence prolongée du titulaire, le Conseil d'Etat peut désigner pour une durée déterminée des officiers de police intérimaires, sans pouvoir dépasser toutefois le nombre de 2;
 - e) au maximum 10 officiers spécialisés;
 - f) la police judiciaire, dont l'effectif est au maximum de 350 personnes, toutes en civil, à savoir : 1° 1 chef de la police judiciaire, 2° 1 chef de la police judiciaire remplaçant, 3° 12 à maximum 16 chefs de section, 4° 18 à maximum 24 chefs de brigade, 5° les chefs de groupe, inspecteurs principaux, inspecteurs principaux adjoints et inspecteurs;
 - g) la gendarmerie, dont l'effectif est au maximum de 960 personnes, toutes en uniforme, à savoir : 1° 1 commandant, 2° 1 commandant remplaçant, 3° 27 à maximum 32 officiers (6 à 8 capitaines, des premiers-lieutenants, des lieutenants ou des adjudants, dont 1 chancelier et 1 quartier-maître), 4° 25 à maximum 30 maréchaux chefs de poste ou de brigade, 5° les brigadiers, sous-brigadiers, appointés et gendarmes;
@@ -86,7 +86,7 @@ Les attributions de police conférées aux maires sont fixées par les dispositi
 
 1 Le Conseil d'Etat fixe le nombre des postes de gendarmerie et le secteur de chacun d'eux. 2 Il désigne les localités où ils sont établis et les communes s'y rattachant, en veillant à ce qu'ils soient en nombre suffisant en regard des besoins de la population et dotés d'effectifs tenant compte du nombre d'habitants dans le secteur qui leur est attribué.
 
-### Art. 8A(53) Postes de police intégrés <a id="art-8a"></a>
+### Art. 8A(54) Postes de police intégrés <a id="art-8a"></a>
 
 1 La police exploite au moins un poste de police intégré sur chaque rive, réunissant du personnel de gendarmerie et de police judiciaire. 2 Les postes de police intégrés sont placés sous l’autorité d’un officier de police ayant rang de commissaire. 3 Ils sont ouverts au public 24 heures sur 24.
 
@@ -114,7 +114,7 @@ En règle générale, chaque officier de police a une tâche déterminée. Chacu
 
 ### Art. 14(28) Mandat d’amener <a id="art-14"></a>
 
-1 Le chef de la police, le chef de la police adjoint, le chef de la police judiciaire et 6 à 8 officiers de police au maximum, désignés par le Conseil d'Etat en tant que commissaires, ont qualité pour décerner les mandats d’amener.(53) 2 Les autres officiers de police désignés par le Conseil d’Etat n’ont qualité pour décerner des mandats d’amener qu’en cas de flagrant délit.
+1 Le chef de la police, le chef de la police adjoint, le chef de la police judiciaire et 6 à 8 officiers de police au maximum, désignés par le Conseil d'Etat en tant que commissaires, ont qualité pour décerner les mandats d’amener.(54) 2 Les autres officiers de police désignés par le Conseil d’Etat n’ont qualité pour décerner des mandats d’amener qu’en cas de flagrant délit.
 
 ### Art. 15(28) Uniforme et tenue civile <a id="art-15"></a>
 
@@ -122,9 +122,9 @@ A l’exception de l’officier de police préposé au service de la gendarmerie
 
 ### Chapitre IV(28) Mode d’intervention
 
-#### Art. 16(28) Légitimation <a id="art-16"></a>
+#### Art. 16(53) Légitimation et identification <a id="art-16"></a>
 
-L’uniforme sert de légitimation, les fonctionnaires en civil se légitiment au moyen de leur carte de police, lors de leurs interventions officielles, sauf si des circonstances exceptionnelles les en empêchent.
+1 L’uniforme sert de légitimation; sur demande, les fonctionnaires indiquent leur numéro de matricule, sauf si des circonstances exceptionnelles les en empêchent. 2 Les fonctionnaires en civil se légitiment et s’identifient au moyen de leur carte de police lors de leurs interventions officielles, sauf si des circonstances exceptionnelles les en empêchent.
 
 #### Art. 17(28) Contrôle d’identité <a id="art-17"></a>
 
@@ -162,7 +162,7 @@ Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, e
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 
 - a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
-- b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (54)
+- b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (55)
 - c) elle se livre à la mendicité;
 - d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 
@@ -201,23 +201,23 @@ Toute personne placée aux violons est inscrite dans un registre sur lequel figu
 
 ### Chapitre VI(28) Statut des fonctionnaires de police
 
-#### Art. 26(55) Principe <a id="art-26"></a>
+#### Art. 26(56) Principe <a id="art-26"></a>
 
 Les fonctionnaires de police sont soumis à la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et à ses dispositions d'application, sous réserve des dispositions particulières de la présente loi.
 
-#### Art. 26A(55) Nomination <a id="art-26a"></a>
+#### Art. 26A(56) Nomination <a id="art-26a"></a>
 
 1 Les fonctionnaires de police sont nommés par le Conseil d’Etat pour un an et à titre d’épreuve, après avoir subi un examen médical jugé satisfaisant. La période d’épreuve peut être prolongée pour une année au maximum. 2 Le Conseil d'Etat peut déléguer au chef du département la compétence de procéder d'entente avec l'office du personnel de l'Etat à la nomination des fonctionnaires de police et de fixer leur rétribution en application de l'article 44 de la présente loi.(44) 3 Lorsque la période d’épreuve est terminée et si le fonctionnaire est confirmé dans ses fonctions, sa nomination est faite pour une durée indéterminée. (44) 4 Les conditions auxquelles les candidats doivent satisfaire pour pouvoir faire partie du corps de police sont fixées par le département. Il en est de même des conditions nécessaires pour entrer dans un apprentissage de policier.(44)
 
-#### Art. 26B(55) Formation <a id="art-26b"></a>
+#### Art. 26B(56) Formation <a id="art-26b"></a>
 
 1 Des écoles de formation sont organisées pour les candidats à la fonction de gendarme, d'inspecteur de la police judiciaire et d'agent de la police de la sécurité internationale. A ses débuts, le candidat prend l'engagement écrit de servir dans la police durant 3 ans au moins dès sa nomination. S'il démissionne ou si, par sa faute, les rapports de service prennent fin d'une autre manière avant l'expiration de ce délai, il est tenu de rembourser, sauf circonstances particulières, une partie des frais que sa formation a occasionnés à l'Etat, proportionnée à la durée du temps de service. 2 La formation continue constitue une obligation pour chaque fonctionnaire de police. 3 Des formations spécialisées sont dispensées en fonction des besoins du service. 4 Les formations sont adaptées à l’accomplissement des diverses missions de la police et tiennent compte de leur évolution et du contexte social genevois. Le département veille tout particulièrement à ce que les formations intègrent une sensibilisation aux droits humains lors de l’exercice de la fonction et à la diversité culturelle de la population.
 
-#### Art. 26C(55) Protection de la personnalité <a id="art-26c"></a>
+#### Art. 26C(56) Protection de la personnalité <a id="art-26c"></a>
 
 1 Il est veillé à la protection de la personnalité des fonctionnaires de police et des stagiaires, notamment en matière de harcèlement psychologique et de harcèlement sexuel. 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité. 3 Les modalités sont fixées par règlement.
 
-#### Art. 26D(55) Domicile <a id="art-26d"></a>
+#### Art. 26D(56) Domicile <a id="art-26d"></a>
 
 1 Le Conseil d’Etat peut exiger des membres du personnel de la police l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service. 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 
@@ -248,7 +248,7 @@ Les fonctionnaires de police prêtent serment avant d’entrer en fonctions.
 
 #### Art. 30A(36) Heures supplémentaires <a id="art-30a"></a>
 
-1 Les fonctionnaires de police interviennent, au besoin, en conformité des instructions reçues, même s’ils ne sont pas de service. 2 Le Conseil d'Etat détermine par règlement le barème de majoration et le mode de rémunération des heures supplémentaires effectuées par les fonctionnaires de police. (55) 3 Les heures supplémentaires sont compensées prioritairement par des congés. (55)
+1 Les fonctionnaires de police interviennent, au besoin, en conformité des instructions reçues, même s’ils ne sont pas de service. 2 Le Conseil d'Etat détermine par règlement le barème de majoration et le mode de rémunération des heures supplémentaires effectuées par les fonctionnaires de police. (56) 3 Les heures supplémentaires sont compensées prioritairement par des congés. (56)
 
 #### Art. 31(28) Horaire à temps partiel <a id="art-31"></a>
 
@@ -264,7 +264,7 @@ Les fonctionnaires de police prêtent serment avant d’entrer en fonctions.
 
 #### Art. 34(28) Congés annuels et jours de repos <a id="art-34"></a>
 
-1 Les fonctionnaires de police qui n'ont pas atteint l'âge de 60 ans et n'ont pas le statut de cadre supérieur de l'administration cantonale ont droit à 29 jours de vacances par année. (55) 2 En cas de nécessité, le département peut momentanément suspendre tous les congés et jours de repos.
+1 Les fonctionnaires de police qui n'ont pas atteint l'âge de 60 ans et n'ont pas le statut de cadre supérieur de l'administration cantonale ont droit à 29 jours de vacances par année. (56) 2 En cas de nécessité, le département peut momentanément suspendre tous les congés et jours de repos.
 
 #### Art. 35(28) Démission <a id="art-35"></a>
 
@@ -326,9 +326,9 @@ Le Conseil d'Etat fixe par règlement les missions et l'organisation de la polic
 
 #### Art. 43B(39) Statut <a id="art-43b"></a>
 
-1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale sur le personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997. 2 Les articles 27, alinéas 7 et 8, 29, 30, 30A, 33, 34, 36 à 41 et 43 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale. (55)
+1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale sur le personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997. 2 Les articles 27, alinéas 7 et 8, 29, 30, 30A, 33, 34, 36 à 41 et 43 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale. (56)
 
-#### Art. 43C(55) Traitements et autres prestations <a id="art-43c"></a>
+#### Art. 43C(56) Traitements et autres prestations <a id="art-43c"></a>
 
 1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973. 2 Les articles 47 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 
@@ -338,25 +338,25 @@ Le Conseil d'Etat fixe par règlement les missions et l'organisation de la polic
 
 ### Chapitre VII(28) Traitements et autres prestations
 
-#### Art. 44(55) Traitements <a id="art-44"></a>
+#### Art. 44(56) Traitements <a id="art-44"></a>
 
 Les fonctionnaires de police sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et à ses dispositions d'application, sous réserve des dispositions particulières de la présente loi.
 
-#### Art. 45(55) Indemnités <a id="art-45"></a>
+#### Art. 45(56) Indemnités <a id="art-45"></a>
 
 Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de police conformément à la présente loi.
 
 #### Art. 46(39) <a id="art-46"></a>
 
-#### Art. 47(55) Indemnité pour risques inhérents à la fonction <a id="art-47"></a>
+#### Art. 47(56) Indemnité pour risques inhérents à la fonction <a id="art-47"></a>
 
 Les fonctionnaires de police reçoivent une indemnité pour les risques inhérents à leur fonction.
 
-#### Art. 48(55) Equipement <a id="art-48"></a>
+#### Art. 48(56) Equipement <a id="art-48"></a>
 
 L'Etat fournit aux membres du corps de police l'équipement nécessaire à l'accomplissement de leurs missions.
 
-#### Art. 49(55) Autres prestations <a id="art-49"></a>
+#### Art. 49(56) Autres prestations <a id="art-49"></a>
 
 1 Les fonctionnaires de police reçoivent une indemnité pour service de nuit. 2 Les fonctionnaires de police assurant des responsabilités spéciales, selon une liste arrêtée par le Conseil d'Etat, sur proposition du département avec l'approbation de l'office du personnel de l'Etat, reçoivent une indemnité. 3 Les fonctionnaires de police reçoivent, en tant que la nature de leur travail le justifie, une indemnité forfaitaire pour leurs débours.
 
@@ -390,7 +390,7 @@ La présente loi abroge toutes dispositions contraires, notamment la loi sur l�
 
 1 La présente loi entre en vigueur le 1 er janvier 1958.
 
-#### Art. 57(55) Disposition transitoire <a id="art-57"></a>
+#### Art. 57(56) Disposition transitoire <a id="art-57"></a>
 
 Modification du 18 mars 2010 Le Conseil d'Etat proposera, d'ici au 30 septembre 2010, un projet de loi instaurant un pont-retraite pour les collaborateurs particulièrement touchés par l'élévation de l'âge de la retraite.
 
@@ -504,11 +504,12 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 | 50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6° | 22.01.2009 | 31.10.2009 |
 | 51. n. : chap. IVA, 22A, 22B, 22C | 19.02.2009 | 28.04.2009 |
 | 52. n.t. : 4 | 20.02.2009 | 01.01.2010 |
-| 53. n. : 8A; n.t. : 6/1d phr. 1, 14/1; a. : 8/3 | 18.09.2009 | 01.06.2010 |
-| 54. n.t. : 22A/b (ATF 1C_226/2009) | 16.12.2009 | 16.12.2009 |
-| 55. n. : (d. : 26-26C >> 26A-26D) 26, 57; | 18.03.2010 | 01.06.2010 |
+| 53. n.t. : 16 | 27.08.2009 | 01.07.2010 |
+| 54. n. : 8A; n.t. : 6/1d phr. 1, 14/1; a. : 8/3 | 18.09.2009 | 01.06.2010 |
+| 55. n.t. : 22A/b (ATF 1C_226/2009) | 16.12.2009 | 16.12.2009 |
+| 56. n. : (d. : 26-26C >> 26A-26D) 26, 57; | 18.03.2010 | 01.06.2010 |
 
 n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49
 
-| 56. n.t. : rectification selon 7C/1, B 2 05 (1) | 18.05.2010 | 18.05.2010 |
+| 57. n.t. : rectification selon 7C/1, B 2 05 (1) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
