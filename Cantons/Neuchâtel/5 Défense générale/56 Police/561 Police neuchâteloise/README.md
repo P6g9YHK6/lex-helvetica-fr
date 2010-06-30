@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [561.14](561.14%20Arr%C3%AAt%C3%A9%20concernant%20les%20r%C3%A9unions%20mena%C3%A7ant%20l%27ordre%20public.md) | Arrêté concernant les réunions menaçant l'ordre public |  | 1998-03-23 | 2006-05-24 |
 | [561.160](561.160%20R%C3%A8glement%20d%27application%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6%20%28RE-CVMS%29.md) | Règlement d'application du concordat instituant des mesures contre la violence lors de manifestations sportives | RE-CVMS | 2008-03-01 | 2010-01-01 |
 | [561.160.0](561.160.0%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives%20%28CVMS%29.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives | CVMS | 2009-04-01 | 2009-04-01 |
+| [561.160.1](561.160.1%20Loi%20d%27introduction%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6%20%28LI-CVMS%29.md) | Loi d'introduction du concordat instituant des mesures contre la violence lors de manifestations sportives | LI-CVMS | 2010-07-01 | 2010-07-01 |
 | [561.161](561.161%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20pr%C3%A9vention%20de%20la%20violence%20%C3%A0%20l%27occasion%E2%80%A6%20%28RELViSpo%29.md) | Règlement d'exécution de la loi sur la prévention de la violence à l'occasion de manifestations sportives | RELViSpo | 2008-07-01 | 2008-07-01 |
 | [561.162](561.162%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20les%20p%C3%A9rim%C3%A8tres%20des%20zones%20sujettes%20%C3%A0%20interdiction.md) | Arrêté définissant les périmètres des zones sujettes à interdiction |  | 2007-07-04 | 2007-07-04 |
 | [561.3](561.3%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Concordat réglant la coopération en matière de police en Suisse romande |  | 1989-03-20 | 1989-03-20 |

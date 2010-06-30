@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 short: "LBCN"
 link: "https://www.lexfind.ch/fe/de/tol/10500"
-version_date: "2007-01-01"
+version_date: "2010-07-01"
 type: "Loi"
 in_force_since: "1999-01-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ décrète:
 
 ## CHAPITRE PREMIER Dispositions générales 
 
-### 1er janvier 2007
+### 1er juillet 2010
 
 ### But
 
@@ -74,7 +74,7 @@ Les titres et fonctions cités dans la présente loi s'entendent aussi bien au f
 
 #### Art. 7 <a id="art-7"></a>
 
-<sup>1</sup> La banque est dotée d'un capital de 125 millions de francs mis à sa disposition par l'Etat.
+<sup>3) 1</sup>La banque est dotée d'un capital de 100 millions de francs mis à sa disposition par l'Etat.
 
 <sup>2</sup> L'augmentation du capital de dotation est du ressort du Grand Conseil.
 
@@ -138,8 +138,6 @@ La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complé
 <sup>3</sup> Elle voue la même attention à toutes les demandes de crédit qui lui sont soumises, quel qu'en soit le montant. Elle prend aussi en compte les dimensions culturelles, sociales et écologiques des projets.
 
 <sup>4</sup> Elle facilite l'accès à ses prestations, notamment en maintenant des guichets dans ses principaux points bancaires.
-
-### Domaines d'activité
 
 #### Art. 14 <a id="art-14"></a>
 
