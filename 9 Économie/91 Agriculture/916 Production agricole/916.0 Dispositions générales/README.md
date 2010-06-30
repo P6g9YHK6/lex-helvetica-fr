@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -14,4 +14,3 @@
 | [916.013](916.013%20Ordonnance%20concernant%20les%20aides%20financi%C3%A8res%20pour%20les%20indemnit%C3%A9s%20vers%C3%A9es%20en%20vertu%20de%20la%20loi%E2%80%A6.md) | Ordonnance du 6 décembre 1994 concernant les aides financières pour les indemnités versées en vertu de la loi sur l'agriculture (Ordonnance sur les indemnités dans l'agriculture) |  | 1995-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [916.020](916.020%20Ordonnance%20sur%20la%20production%20primaire%20%28OPPr%29.md) | Ordonnance du 23 novembre 2005 sur la production primaire (OPPr) | OPPr | 2006-01-01 | 2009-01-01 ([RO 2008 5169](https://fedlex.data.admin.ch/eli/oc/2008/723)) |
 | [916.020.1](916.020.1%20Ordonnance%20du%20DFE%20concernant%20l%E2%80%99hygi%C3%A8ne%20dans%20la%20production%20primaire%20%28OHyPPr%29.md) | Ordonnance du DFE concernant l’hygiène dans la production primaire (OHyPPr) | OHyPPr | 2006-01-01 | 2006-01-01 ([RO 2005 6651](https://fedlex.data.admin.ch/eli/oc/2005/821)) |
-| [916.052](916.052%20Manuel%20des%20mati%C3%A8res%20auxiliaires%20de%20l%27agriculture.md) | Manuel des matières auxiliaires de l'agriculture du 5 février 1955 |  | 1955-02-15 | 2005-05-10 ([RO 1974 1145](https://fedlex.data.admin.ch/eli/oc/1974/1146_1145_1145)) |
