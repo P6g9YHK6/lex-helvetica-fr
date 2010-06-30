@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [513.11](513.11%20Ordonnance%20concernant%20la%20taxe%20d%27exemption%20de%20l%27obligation%20de%20servir.md) | Ordonnance concernant la taxe d'exemption de l'obligation de servir |  | 2009-01-01 | 2009-01-01 ([FR 2008_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1239/pdf_file)) |
+| [513.11](513.11%20Ordonnance%20concernant%20la%20taxe%20d%27exemption%20de%20l%27obligation%20de%20servir.md) | Ordonnance concernant la taxe d'exemption de l'obligation de servir |  | 2009-01-01 | 2010-07-01 ([FR 2010_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/341/pdf_file)) |
