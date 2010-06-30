@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [930.11](930.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20s%C3%A9curit%C3%A9%20des%20produits%20%28LSPro%29.md) | Loi fédérale du 12 juin 2009 sur la sécurité des produits (LSPro) | LSPro | 2010-07-01 | 2010-07-01 ([RO 2010 2573](https://fedlex.data.admin.ch/eli/oc/2010/347)) |
 | [930.111](930.111%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20produits%20%28OSPro%29.md) | Ordonnance du 19 mai 2010 sur la sécurité des produits (OSPro) | OSPro | 2010-07-01 | 2010-07-01 ([RO 2010 2583](https://fedlex.data.admin.ch/eli/oc/2010/348)) |
+| [930.111.5](930.111.5%20Ordonnance%20du%20DEFR%20sur%20l%27ex%C3%A9cution%20de%20la%20surveillance%20du%20march%C3%A9%20conform%C3%A9ment%20%C3%A0%20la%20section%E2%80%A6%20%28OComp-OSPro%29.md) | Ordonnance du DEFR du 18 juin 2010 sur l'exécution de la surveillance du marché conformément à la section 5 de l'ordonnance sur la sécurité des produits (OComp-OSPro) | OComp-OSPro | 2010-07-01 | 2010-07-01 ([RO 2010 2867](https://fedlex.data.admin.ch/eli/oc/2010/378)) |
