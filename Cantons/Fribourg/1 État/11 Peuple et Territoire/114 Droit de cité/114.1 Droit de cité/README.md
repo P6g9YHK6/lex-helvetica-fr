@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [114.1.1](114.1.1%20Loi%20sur%20le%20droit%20de%20cit%C3%A9%20fribourgeois%20%28LDCF%29.md) | Loi sur le droit de cité fribourgeois | LDCF | 1997-07-01 | 2009-07-01 ([FR 2009_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/185/pdf_file)) |
-| [114.1.11](114.1.11%20R%C3%A8glement%20sur%20le%20droit%20de%20cit%C3%A9%20fribourgeois%20%28RDCF%29.md) | Règlement sur le droit de cité fribourgeois | RDCF | 2003-01-01 | 2009-06-01 ([FR 2009_055](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/397/pdf_file)) |
+| [114.1.11](114.1.11%20R%C3%A8glement%20sur%20le%20droit%20de%20cit%C3%A9%20fribourgeois%20%28RDCF%29.md) | Règlement sur le droit de cité fribourgeois | RDCF | 2003-01-01 | 2010-07-01 ([FR 2010_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/341/pdf_file)) |
 | [114.1.16](114.1.16%20Ordonnance%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20naturalisation.md) | Ordonnance fixant les émoluments en matière de naturalisation |  | 2003-01-01 | 2009-06-01 |
 | [114.1.41](114.1.41%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9livrance%20des%20actes%20d%27origine.md) | Arrêté concernant la délivrance des actes d'origine |  | 2003-01-01 | 2003-01-01 |
