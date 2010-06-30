@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.45.21](821.45.21%20Ordonnance%20concernant%20la%20vaccination%20contre%20le%20cancer%20du%20col%20de%20l%27ut%C3%A9rus%20%28papillomavirus%20humain%29.md) | Ordonnance concernant la vaccination contre le cancer du col de l'utérus (papillomavirus humain) |  | 2008-07-01 | 2009-07-01 ([FR 2009_078](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/443/pdf_file)) |
+| [821.45.21](821.45.21%20Ordonnance%20concernant%20la%20vaccination%20contre%20le%20cancer%20du%20col%20de%20l%27ut%C3%A9rus%20%28papillomavirus%20humain%29.md) | Ordonnance concernant la vaccination contre le cancer du col de l'utérus (papillomavirus humain) |  | 2008-07-01 | 2010-07-01 ([FR 2010_081](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/353/pdf_file)) |
