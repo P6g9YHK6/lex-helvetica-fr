@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,4 +16,5 @@
 | [410.515.1](410.515.1%20R%C3%A8glement%20concernant%20les%20conditions%20d%27admission%2C%20d%27orientation%2C%20de%20promotion%20et%20de%20passage%20dans%E2%80%A6.md) | Règlement concernant les conditions d'admission, d'orientation, de promotion et de passage dans l'enseignement secondaire (année d'orientation, sections de maturités, moderne et préprofessionnelle) |  | 2005-08-15 | 2009-08-01 |
 | [410.515.2](410.515.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20classes%20de%20transition.md) | Arrêté concernant les classes de transition |  | 1990-12-19 | 2006-05-24 |
 | [410.515.3](410.515.3%20Arr%C3%AAt%C3%A9%20concernant%20un%20projet%20pilote%20permettant%20de%20rem%C3%A9dier%20%C3%A0%20une%20non-promotion%20au%20niveau%E2%80%A6%20%28ASPEDI%29.md) | Arrêté concernant un projet pilote permettant de remédier à une non-promotion au niveau secondaire 1 | ASPEDI | 2009-08-01 | 2009-08-01 |
+| [410.515.4](410.515.4%20Arr%C3%AAt%C3%A9%20concernant%20une%20g%C3%A9n%C3%A9ralisation%20au%20niveau%20cantonal%20du%20projet%20pilote%20de%20rem%C3%A9dier%20%C3%A0%20une%E2%80%A6.md) | Arrêté concernant une généralisation au niveau cantonal du projet pilote de remédier à une non-promotion au niveau secondaire 1 |  | 2010-07-01 | 2010-07-01 |
 | [410.517.1](410.517.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20lib%C3%A9ration%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant la libération de la scolarité obligatoire |  | 1990-08-01 | 2006-05-24 |
