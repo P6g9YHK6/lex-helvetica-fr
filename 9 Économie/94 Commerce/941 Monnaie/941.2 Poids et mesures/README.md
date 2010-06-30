@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [941.242](941.242%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20mesureurs%20des%20gaz%20d%27%C3%A9chappement%20des%20moteurs%20%C3%A0%20combustion%20%28OIGE%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments mesureurs des gaz d'échappement des moteurs à combustion (OIGE) | OIGE | 2006-10-30 | 2006-10-30 ([RO 2006 1599](https://fedlex.data.admin.ch/eli/oc/2006/251)) |
 | [941.251](941.251%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20l%27%C3%A9nergie%20et%20de%20la%20puissance%20%C3%A9lectriques.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de l'énergie et de la puissance électriques |  | 2006-10-30 | 2006-10-30 ([RO 2006 1613](https://fedlex.data.admin.ch/eli/oc/2006/252)) |
 | [941.261](941.261%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20utilis%C3%A9s%20pour%20le%20contr%C3%B4le%20de%20la%20vitesse%E2%80%A6.md) | Ordonnance du DFJP du 28 novembre 2008 sur les instruments de mesure utilisés pour le contrôle de la vitesse et la surveillance de la circulation routière aux feux rouges (Ordonnance sur les instruments de mesure de vitesse) |  | 2009-03-31 | 2009-03-31 ([RO 2009 183](https://fedlex.data.admin.ch/eli/oc/2009/29)) |
+| [941.281](941.281%20Ordonnance%20sur%20le%20mesurage%20et%20la%20d%C3%A9claration%20de%20quantit%C3%A9%E2%80%A6%20%28Ordonnance%20sur%20les%20d%C3%A9clarations%29.md) | Ordonnance du 8 juin 1998 sur le mesurage et la déclaration de quantité des marchandises mesurables dans les transactions commerciales (Ordonnance sur les déclarations) |  | 1998-07-01 | 2010-07-01 ([RO 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
 | [941.281.1](941.281.1%20Ordonnance%20sur%20les%20prescriptions%20techniques%20concernant%20les%20d%C3%A9clarations%20de%20quantit%C3%A9%20figurant%E2%80%A6.md) | Ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels |  | 1998-07-01 | 2003-08-03 ([RO 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.291.4](941.291.4%20Ordonnance%20du%20DFE%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20d%27accr%C3%A9ditation.md) | Ordonnance du DFE du 27 février 1992 sur la Commission fédérale d'accréditation |  | 1992-03-01 | 2006-04-01 ([RO 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
 | [941.292](941.292%20Ordonnance%20sur%20les%20t%C3%A2ches%20et%20les%20comp%C3%A9tences%20des%20cantons%20en%20mati%C3%A8re%20de%20m%C3%A9trologie.md) | Ordonnance du 15 février 2006 sur les tâches et les compétences des cantons en matière de métrologie |  | 2006-10-30 | 2006-10-30 ([RO 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
