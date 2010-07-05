@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -17,4 +17,3 @@
 | [L 4 13](L%204%2013%20Loi%20sur%20la%20protection%20g%C3%A9n%C3%A9rale%20des%20rives%20du%20Rh%C3%B4ne%20%28LPRRh%C3%B4ne%29.md) | Loi sur la protection générale des rives du Rhône | LPRRhône | 2000-01-01 | 2006-05-30 |
 | [L 4 16](L%204%2016%20Loi%20sur%20la%20protection%20g%C3%A9n%C3%A9rale%20et%20l%E2%80%99am%C3%A9nagement%20des%20rives%20de%20l%E2%80%99Arve%20%28LPRArve%29.md) | Loi sur la protection générale et l’aménagement des rives de l’Arve | LPRArve | 2000-01-01 | 2008-11-11 |
 | [L 4 19](L%204%2019%20Loi%20sur%20la%20protection%20g%C3%A9n%C3%A9rale%20et%20l%E2%80%99am%C3%A9nagement%20des%20rives%20de%20la%20Versoix%20%28LPRVers%29.md) | Loi sur la protection générale et l’aménagement des rives de la Versoix | LPRVers | 2004-01-31 | 2010-05-18 |
-| [L 4 30.04](L%204%2030.04%20R%C3%A8glement%20relatif%20au%20fonds%20cantonal%20d%27art%20contemporain%20%28RFCAC%29.md) | Règlement relatif au fonds cantonal d'art contemporain | RFCAC | 2004-10-07 | 2010-05-18 |
