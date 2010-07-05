@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2010-06-09"
+version_date: "2010-07-06"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -199,7 +199,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 
 #### Art. 19(21) Cours agricoles(47) <a id="art-19"></a>
 
-Le département de l’intérieur et de la mobilité(120) peut organiser des cours agricoles.
+Le département de l’intérieur et de la mobilité(121) peut organiser des cours agricoles.
 
 #### Art. 20(47) Education routière <a id="art-20"></a>
 
@@ -213,7 +213,7 @@ Le département de l’intérieur et de la mobilité(120) peut organiser des cou
 - b) le directeur de l’enseignement primaire ou son représentant;
 - c) le directeur de l’enseignement secondaire ou son représentant;
 - d) 4 membres du corps enseignant, soit un appartenant à l’enseignement enfantin, un à l’enseignement primaire, un au cycle d’orientation, et un à l’enseignement secondaire supérieur, chaque corps enseignant désignant son délégué;
-- e) 4 représentants du département de la sécurité, de la police et de l’environnement (120);
+- e) 4 représentants du département de la sécurité, de la police et de l’environnement (121);
 - f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 - g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 - h) 3 représentants des associations de parents à raison de : 1° 1 parent d’élève de l’enseignement primaire, 2° 1 parent d’élève du cycle d’orientation, 3° 1 parent d’élève de l’enseignement secondaire postobligatoire. (73)
@@ -437,7 +437,7 @@ Les établissements peuvent décerner un certificat aux élèves qui le mériten
 
 #### Art. 51(69) Fournitures <a id="art-51"></a>
 
-1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire. 2 Le montant des émoluments est fixé par le département(120) en fonction du prix des fournitures du matériel considéré. 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les établissements du cycle d’orientation.(80) 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
+1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire. 2 Le montant des émoluments est fixé par le département(121) en fonction du prix des fournitures du matériel considéré. 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les établissements du cycle d’orientation.(80) 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
 
 ### Chapitre II Secondaire I – cycle d'orientation(112)
 
@@ -639,6 +639,10 @@ Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des 
 - c) à 65 ans pour l’enseignement secondaire;
 
 2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire. 3 Pour le corps enseignant primaire, l'Etat de Genève verse une pension complémentaire, non remboursable, dès le mois où le membre du corps enseignant prend sa retraite et jusqu'au moment où il atteint l'âge ordinaire donnant droit à une rente de l'AVS. Cette pension complémentaire est égale à la rente simple maximale de l'AVS; elle ne peut être cumulée avec les rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994. Le présent alinéa s'applique aux enseignantes en activité le 31 août 2002 et aux enseignantes et enseignants engagés depuis le 1 er septembre 2002; les enseignants en activité le 31 août 2002 ne bénéficient pas de cette disposition et conservent le droit à une pension de retraite complémentaire financée dans le cadre de la CIA.(99) 4 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit abandonner la ou les fonctions où la limite est atteinte. (99) 5 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total. (99)
+
+#### Art. 127A(120) <a id="art-127a"></a>
+
+Afin de conserver la collaboration d'un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d'Etat peut autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.
 
 #### Art. 128(109) Retraite d’office(40) <a id="art-128"></a>
 
@@ -1067,4 +1071,4 @@ Modifications :
 
 119\. n. : 122/5, 122/6, 134B, 154A; 17.12.2009 16.02.2010 n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
 
-120\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2) 18.05.2010 18.05.2010
+120\. n. : 127A 07.05.2010 06.07.2010 121. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2) 18.05.2010 18.05.2010
