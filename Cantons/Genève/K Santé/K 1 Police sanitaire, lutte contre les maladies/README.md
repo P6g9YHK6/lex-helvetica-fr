@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2010-04-01 |
 | [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20charg%C3%A9%20de%20la%20sant%C3%A9%20%28REmSant%C3%A9%29.md) | Règlement fixant les émoluments perçus par le département chargé de la santé | REmSanté | 2006-09-01 | 2010-05-18 |
-| [K 1 06](K%201%2006%20Loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28LSDom%29.md) | Loi sur le réseau de soins et le maintien à domicile | LSDom | 2010-02-01 | 2010-02-01 |
+| [K 1 06](K%201%2006%20Loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28LSDom%29.md) | Loi sur le réseau de soins et le maintien à domicile | LSDom | 2010-02-01 | 2010-07-06 |
 | [K 1 06.01](K%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28RSDom%29.md) | Règlement d'application de la loi sur le réseau de soins et le maintien à domicile | RSDom | 2010-02-01 | 2010-02-01 |
 | [K 1 07](K%201%2007%20Loi%20sur%20l%E2%80%99Institution%20genevoise%20de%20maintien%20%C3%A0%20domicile%20%28LIMAD%29.md) | Loi sur l’Institution genevoise de maintien à domicile | LIMAD | 2005-01-01 | 2008-11-11 |
 | [K 1 15](K%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20les%20maladies%E2%80%A6%20%28loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20LaLEpid%29.md) | Loi d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies) | LaLEpid | 1979-02-01 | 2007-01-27 |

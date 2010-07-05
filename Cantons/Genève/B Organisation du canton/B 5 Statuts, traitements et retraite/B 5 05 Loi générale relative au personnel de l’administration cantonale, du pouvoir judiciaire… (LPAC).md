@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2010-06-01"
+version_date: "2010-07-06"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
-### Art. 1(15) Champ d’application <a id="art-1"></a>
+### Art. 1(16) Champ d’application <a id="art-1"></a>
 
 1 La présente loi s’applique :
 
@@ -181,7 +181,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ### Art. 25 Retraite <a id="art-25"></a>
 
-1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année. 2 Le contrat conclu pour une durée indéterminée prend fin automatiquement .
+1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année. 2 Afin de conserver la collaboration d’un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d’Etat ou le conseil d’administration peut autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.(15) 3 Le contrat conclu pour une durée indéterminée prend fin automatiquement. (15)
 
 ### Art. 26(12) Invalidité <a id="art-26"></a>
 
@@ -270,4 +270,5 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 13. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d | 17.12.2009 | 16.02.2010 |
 |---|---|---|
 | 14. n.t. : 1 | 18.03.2010 | 01.06.2010 |
-| 15. n.t. :rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
+| 15. n. : (d. : 25/2 >> 25/3) 25/2 | 07.05.2010 | 06.07.2010 |
+| 16. n.t. : rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
