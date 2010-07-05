@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2010-05-18"
+version_date: "2010-07-06"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Sous réserve des compétences attribuées par la présente loi au Grand Conseil
 1 Dans le cadre de la législation fédérale, l’approbation de la planification sanitaire est attribuée au Grand Conseil. 2 Relèvent de la compétence du Conseil d’Etat :
 
 - a) l’établissement de la liste fixant les catégories d’hôpitaux et d’établissements médico-sociaux;
-- b) l’admission des fournisseurs de prestations et la définition de leurs mandats de prestations;
+- b) (22)
 - c) l’approbation ou le refus d’approbation d’une convention tarifaire;
 - d) la fixation du tarif après consultation des intéressés, en cas d’absence de convention tarifaire;
 - e) la fixation d’un tarif-cadre;
@@ -381,3 +381,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 | 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2) | 11.11.2008 | 11.11.2008 |
 | 20. n.t. : 27/a | 27.09.2009 | 01.01.2010 |
 | 21. n.t. : 40/1a, 46/1 | 19.03.2010 | 18.05.2010 |
+| 22. a. : 3/2b | 07.05.2010 | 06.07.2010 |
