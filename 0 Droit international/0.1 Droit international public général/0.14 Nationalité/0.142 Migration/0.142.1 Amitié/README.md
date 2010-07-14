@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 181](https://img.shields.io/badge/Actes-181-A3261F)
+![Actes: 182](https://img.shields.io/badge/Actes-182-A3261F)
 
 ## Domaines
 
@@ -75,6 +75,7 @@
 | [0.142.113.141.1](0.142.113.141.1%20%C3%89change%20de%20lettres%20avec%20le%20Danemark%20relatif%20au%20traitement%20en%20mati%C3%A8re%20de%20police%20des%20%C3%A9trangers%E2%80%A6%20%281962%29.md) | Échange de lettres du 6 septembre 1962 entre la Suisse et le Danemark relatif au traitement en matière de police des étrangers des ressortissants d'un pays dans l'autre |  | 1962-09-06 | 1962-09-06 ([RO 1983 1083](https://fedlex.data.admin.ch/eli/oc/1983/1083_1083_1083)) |
 | [0.142.113.147](0.142.113.147%20Arrangement%20avec%20le%20Danemark%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20%281948%29.md) | Arrangement du 21 février 1948 entre la Suisse et le Danemark relatif à l'admission de stagiaires |  | 1948-02-21 | 1948-02-21 ([RO 1985 1233](https://fedlex.data.admin.ch/eli/oc/1985/1233_1233_1233)) |
 | [0.142.113.211](0.142.113.211%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27%C3%89gypte%20%281934%29.md) | Traité d'amitié du 7 juin 1934 entre la Suisse et l'Égypte |  | 1935-03-10 | 1935-03-10 ([RO 51 250](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
+| [0.142.113.252](0.142.113.252%20M%C3%A9morandum%20d%27entente%20avec%20le%20Gouvernement%20des%20%C3%89mirats%20arabes%20unis%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282010%29.md) | Mémorandum d'entente du 6 juin 2010 entre le Conseil fédéral suisse et le Gouvernement des Émirats arabes unis sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique ou spécial/de service |  | 2010-07-15 | 2010-07-15 ([RO 2010 3115](https://fedlex.data.admin.ch/eli/oc/2010/416)) |
 | [0.142.113.271](0.142.113.271%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281888%29.md) | Traité d'amitié, d'établissement et de commerce du 22 juin 1888 entre la Suisse et la République de l'Équateur |  | 1889-10-21 | 1889-10-21 ([RO 11 195](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Espagne%20%281879%29.md) | Convention d'établissement du 14 novembre 1879 entre la Suisse et l'Espagne |  | 1880-05-25 | 1880-05-25 ([RO 5 86](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.327](0.142.113.327%20Arrangement%20avec%20l%27Espagne%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281948%29.md) | Arrangement du 17 juin 1948 entre la Suisse et l'Espagne réglant l'échange de stagiaires |  | 1948-06-17 | 1948-06-17 ([RO 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
