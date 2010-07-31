@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.211](152.211%20Ordonnance%20sur%20l%27organisation%20et%20les%20t%C3%A2ches%20de%20la%20Chancellerie%E2%80%A6%20%28Ordonnance%20d%27organisation%20CHA%2C%20OO%20CHA%29.md) | Ordonnance sur l'organisation et les tâches de la Chancellerie d'Etat | Ordonnance d'organisation CHA, OO CHA | 2006-01-01 | 2010-01-01 |
+| [152.211](152.211%20Ordonnance%20sur%20l%27organisation%20et%20les%20t%C3%A2ches%20de%20la%20Chancellerie%E2%80%A6%20%28Ordonnance%20d%27organisation%20CHA%2C%20OO%20CHA%29.md) | Ordonnance sur l'organisation et les tâches de la Chancellerie d'Etat | Ordonnance d'organisation CHA, OO CHA | 2006-01-01 | 2010-08-01 |
