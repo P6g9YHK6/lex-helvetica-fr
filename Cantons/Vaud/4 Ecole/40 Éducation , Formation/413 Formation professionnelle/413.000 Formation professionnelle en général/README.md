@@ -2,15 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [413.01](413.01%20LOI%20sur%20la%20formation%20professionnelle%20%28LVLFPr%29.md) | LOI sur la formation professionnelle | LVLFPr | 2001-08-01 | 2010-04-01 |
-| [413.01.1](413.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle%20%28RLVLFPr%29.md) | RÈGLEMENT d'application de la loi du 9 juin 2009 sur la formation professionnelle | RLVLFPr | 2005-01-01 | 2006-08-01 |
-| [413.01.2](413.01.2%20R%C3%88GLEMENT%20concernant%20l%27assurance-maladie%20et%20accidents%20des%20apprentis%20%28RAMAA%29.md) | RÈGLEMENT concernant l'assurance-maladie et accidents des apprentis | RAMAA | 1994-08-01 | 1994-08-01 |
+| [413.01.1](413.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle%20%28RLVLFPr%29.md) | RÈGLEMENT d'application de la loi du 9 juin 2009 sur la formation professionnelle | RLVLFPr | 2005-01-01 | 2010-08-01 |
 | [413.01.3](413.01.3%20R%C3%88GLEMENT%20sur%20la%20formation%20d%27employ%C3%A9%28e%29%20en%20%C3%A9conomie%20familiale%20%28RFEEF%29.md) | RÈGLEMENT sur la formation d'employé(e) en économie familiale | RFEEF | 2000-07-01 | 2000-07-01 |
 | [413.03](413.03%20LOI%20sur%20la%20Fondation%20pour%20la%20formation%20et%20le%20perfectionnement%20professionnels%20des%20m%C3%A9tiers%E2%80%A6%20%28LMEM%29.md) | LOI sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie | LMEM | 2004-01-01 | 2009-01-01 |
 | [413.03.1](413.03.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20Fondation%20pour%20la%20formation%E2%80%A6%20%28MEM%2C%20RLMEM%29.md) | RÈGLEMENT d'application de la loi du 24 novembre 2003 sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie (MEM) | RLMEM | 2006-01-01 | 2006-01-01 |
