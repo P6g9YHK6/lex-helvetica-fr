@@ -2,15 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.310](416.310%20R%C3%A8glement%20des%20examens%20pour%20les%20titres%20ant%C3%A9rieurs%20%C3%A0%20la%20D%C3%A9claration%20de%20Bologne%20de%20la%20facult%C3%A9%E2%80%A6.md) | Règlement des examens pour les titres antérieurs à la Déclaration de Bologne de la faculté des lettres et sciences humaines de l'Université de Neuchâtel |  | 2003-10-01 | 2007-12-03 |
-| [416.310.1](416.310.1%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20Facult%C3%A9%20des%20lettres%20et%20sciences%20humaines.md) | Règlement d'études et d'examens de la Faculté des lettres et sciences humaines |  | 2005-10-01 | 2008-08-01 |
-| [416.310.2](416.310.2%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20Ma%C3%AEtrise%20universitaire%20en%20lettres%20et%20sciences%E2%80%A6%20%28Master%20of%20Arts%29.md) | Règlement d'études et d'examens de la Maîtrise universitaire en lettres et sciences humaines (Master of Arts) |  | 2006-10-01 | 2008-08-01 |
+| [416.310.1](416.310.1%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20facult%C3%A9%20des%20lettres%20et%20sciences%20humaines.md) | Règlement d'études et d'examens de la faculté des lettres et sciences humaines |  | 2005-10-01 | 2010-08-01 |
 | [416.310.3](416.310.3%20R%C3%A8glement%20du%20doctorat%20%C3%A8s%20lettres%20ou%20en%20sciences%20humaines.md) | Règlement du doctorat ès lettres ou en sciences humaines |  | 2008-03-03 | 2010-01-11 |
 | [416.312.11](416.312.11%20R%C3%A8glement%20sp%C3%A9cial%20des%20cours%20pour%20la%20formation%20d%27orthophonistes.md) | Règlement spécial des cours pour la formation d'orthophonistes |  | 1992-05-08 | 2006-05-24 |
 | [416.312.2](416.312.2%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20Ma%C3%AEtrise%20universitaire%20en%20logop%C3%A9die.md) | Règlement d'études et d'examens de la Maîtrise universitaire en logopédie |  | 2008-01-16 | 2009-11-02 |
