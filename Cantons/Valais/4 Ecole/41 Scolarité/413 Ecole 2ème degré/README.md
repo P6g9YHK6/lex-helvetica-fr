@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [413.108](413.108%20R%C3%A8glement%20de%20l%27%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Règlement de l'école de culture générale |  | 2002-01-30 | 2008-09-01 |
 | [413.109](413.109%20R%C3%A8glement%20des%20%C3%A9coles%20pr%C3%A9professionnelles%20du%20canton%20du%20Valais.md) | Règlement des écoles préprofessionnelles du canton du Valais |  | 2006-08-21 | 2007-09-01 |
 | [413.110](413.110%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20gymnasiales%20et%20les%20examens%20de%20maturit%C3%A9.md) | Règlement concernant les études gymnasiales et les examens de maturité |  | 2001-08-01 | 2008-08-01 |
+| [413.111](413.111%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%20domaine%20travail%20social%20du%20canton%20du%20Valais%20%28RMSSo%29.md) | Règlement de la maturité spécialisée domaine "travail social" du canton du Valais | RMSSo | 2010-08-01 | 2010-08-01 |
 | [413.114](413.114%20Arr%C3%AAt%C3%A9%20fixant%20les%20finances%20d%27inscription%20aux%20examens%20de%20maturit%C3%A9%20et%20de%20dipl%C3%B4me%20commercial.md) | Arrêté fixant les finances d'inscription aux examens de maturité et de diplôme commercial |  | 1991-07-12 | 1991-07-12 |
 | [413.21](413.21%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%E2%80%99%C3%A9tudes%20%5B1%5D.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d’études [1] |  | 1996-06-01 | 1996-06-01 |
 | [413.210](413.210%20Ordonnance%20concernant%20les%20titres%20et%20dipl%C3%B4mes%20pour%20l%27enseignement%20dans%20les%20%C3%A9coles%E2%80%A6%20%28OTES%29.md) | Ordonnance concernant les titres et diplômes pour l'enseignement dans les écoles de l'enseignement secondaire du degré I et du degré II général | OTES | 2008-03-01 | 2008-03-01 |
