@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [0.916.21](0.916.21%20Convention%20de%20Rotterdam%20sur%20la%20proc%C3%A9dure%20de%20consentement%20pr%C3%A9alable%20en%20connaissance%20de%20cause%E2%80%A6%20%281998%29.md) | Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes) |  | 2004-02-24 | 2009-04-22 ([RO 2009 3167](https://fedlex.data.admin.ch/eli/oc/2009/398)) |
 | [0.916.225.14](0.916.225.14%20Echange%20de%20notes%20avec%20le%20Liechtenstein%20relatif%20%C3%A0%20l%27autorisation%20de%20mise%20sur%20le%20march%C3%A9%E2%80%A6%20%282009%29.md) | Echange de notes du 25 mai 2009 entre la Suisse et le Liechtenstein relatif à l'autorisation de mise sur le marché des produits phytosanitaires contenant de nouvelles substances actives |  | 2009-06-01 | 2009-06-01 ([RO 2009 3935](https://fedlex.data.admin.ch/eli/oc/2009/496)) |
 | [0.916.40](0.916.40%20Arrangement%20international%20pour%20la%20cr%C3%A9ation%2C%20%C3%A0%20Paris%2C%20d%27un%20office%20international%E2%80%A6%20%28avec%20statuts%29.md) | Arrangement international du 25 janvier 1924 pour la création, à Paris, d'un office international des épizooties (avec statuts) |  | 1926-07-06 | 2005-01-05 ([RO 2005 1865](https://fedlex.data.admin.ch/eli/oc/2005/316)) |
+| [0.916.421.30](0.916.421.30%20Acte%20constitutif%20de%20la%20commission%20europ%C3%A9enne%20de%20lutte%20contre%20la%20fi%C3%A8vre%20aphteuse-12%20juin%201957%20%281953%29.md) | Acte constitutif de la commission européenne de lutte contre la fièvre aphteuse des 11 décembre 1953/12 juin 1957 |  | 1961-02-23 | 2010-08-04 ([RO 2010 3617](https://fedlex.data.admin.ch/eli/oc/2010/523)) |
 | [0.916.443.916.31](0.916.443.916.31%20Convention%20avec%20l%27Autriche%20sur%20les%20%C3%A9pizooties%20%281947%29.md) | Convention du 30 avril 1947 entre la Suisse et l'Autriche sur les épizooties |  | 1948-02-25 | 1948-02-25 ([RO 1948 181](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.916.443.934.92](0.916.443.934.92%20Convention%20avec%20la%20France%20r%C3%A9glant%20le%20service%20de%20police%20v%C3%A9t%C3%A9rinaire%20%28%C3%A9pizooties%29%20%C3%A0%20la%20gare%E2%80%A6%20%281914%29.md) | Convention du 11 juillet 1914 entre la Suisse et la France réglant le service de police vétérinaire (épizooties) à la gare internationale de Vallorbe |  | 1915-04-26 | 1915-04-26 ([RO 31 134](https://fedlex.data.admin.ch/eli/oc/31/135_134_134)) |
 | [0.916.443.945.41](0.916.443.945.41%20Convention%20v%C3%A9t%C3%A9rinaire%20entre%20la%20R%C3%A9publique%20italienne%20et%20la%20Conf%C3%A9d%C3%A9ration%20Suisse%20%281956%29.md) | Convention vétérinaire du 2 février 1956 entre la République italienne et la Confédération Suisse |  | 1958-02-15 | 1958-02-15 ([RO 1958 161](https://fedlex.data.admin.ch/eli/oc/1958/155_161_167)) |
