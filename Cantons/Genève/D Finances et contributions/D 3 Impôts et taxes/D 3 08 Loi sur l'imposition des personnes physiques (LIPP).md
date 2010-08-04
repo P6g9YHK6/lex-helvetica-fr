@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2010-01-01"
+version_date: "2010-08-05"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -273,7 +273,7 @@ Sont déduits du revenu :
 - a) les intérêts des dettes échus pendant la période déterminante à concurrence du rendement de la fortune augmenté de 50 000 F, à l'exclusion des intérêts des prêts qu'une société de capitaux accorde à une personne physique la touchant de près ou ayant une participation déterminante à son capital et dont les conditions diffèrent de façon importante des clauses habituellement convenues dans les relations d'affaires entre tiers; dans ce cas, seule la part excédentaire n’est pas déductible. L'article 30, lettre j, demeure réservé;
 - b) les charges durables et 40% des rentes viagères versées par le débirentier;
 - c) les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
-- d) les frais nécessaires à l'entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d'assurances relatives à ces immeubles et les frais d'administration par des tiers. Le Département fédéral des finances détermine dans quelle mesure les investissements destinés à économiser l'énergie et à ménager l'environnement peuvent être assimilés aux frais d'entretien. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d'Etat arrête ces déductions forfaitaires;
+- d) les frais nécessaires à l'entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d'assurances relatives à ces immeubles, les frais d'administration par des tiers, ainsi que les investissements destinés à économiser l'énergie et à ménager l'environnement concernant les bâtiments existants. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d'Etat arrête ces déductions forfaitaires;(1)
 - e) les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.
 
 ### Art. 35 Déduction pour frais de garde des enfants <a id="art-35"></a>
@@ -594,7 +594,8 @@ Impôts pour les périodes fiscales antérieures à 2010 1 La présente loi s’
 
 ## L sur l’imposition des personnes physiques
 
-Modification et commentaire :
+Modifications et commentaires :
 
 | a. ad 19A, 60 : (autre date d’entrée en vigueur) | 27.09.2009 | 01.01.2011 |
 |---|---|---|
+| 1. n.t. : 34/d | 07.03.2010 | 05.08.2010 |
