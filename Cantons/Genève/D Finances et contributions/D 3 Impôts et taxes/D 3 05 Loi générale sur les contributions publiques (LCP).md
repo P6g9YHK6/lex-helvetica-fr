@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2010-05-18"
+version_date: "2010-08-05"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -101,9 +101,9 @@ Il est perçu, chaque année, dans le canton de Genève :
 
 2 Si une partie seulement d’un immeuble est utilisée par la personne morale pour son exploitation, le taux de 1‰ est appliqué sur une somme égale à la capitalisation au taux de 5% du loyer des locaux utilisés par le propriétaire, évalué par comparaison avec des locaux analogues; le taux de 1½‰ ou de 2‰ est appliqué au surplus de la valeur de l’immeuble. 3 Pour les immeubles situés dans le canton appartenant à des contribuables domiciliés ou établis dans un autre canton, cet impôt n’est perçu que dans la mesure où il n’en résulte pas une double imposition contraire au droit fédéral.
 
-##### Art. 78 Exonération <a id="art-78"></a>
+##### Art. 78(232) Exonération <a id="art-78"></a>
 
-Sont exonérées de cet impôt les sociétés coopératives d’habitation, régies par le titre XXIX du code des obligations, dont les statuts prévoient qu’aucune répartition de bénéfices ne peut être faite en faveur de leurs membres.
+Sont exonérées de cet impôt les sociétés coopératives d'habitation, régies par le titre XXIX du code des obligations, dont les statuts prévoient qu'aucune répartition de bénéfices ne peut être faite en faveur de leurs membres. Les immeubles qui respectent un standard de haute performance énergétique ou de très haute performance énergétique sont exonérés pour une durée de 20 ans.
 
 ##### Art. 79 Exclusion des centimes additionnels <a id="art-79"></a>
 
@@ -1197,7 +1197,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir à la 
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité, de la police et de l’environnement (232) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité, de la police et de l’environnement (233) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1747,7 +1747,7 @@ Tout chien doit être porteur, pour être identifié, d'une puce électronique c
 
 ##### Art. 395 Fourrière <a id="art-395"></a>
 
-1 Tout chien qui n'est pas porteur, à l'expiration du délai de paiement, de la puce électronique et de la marque est saisi, mis en fourrière et séquestré si, dans un délai de 6 jours, son propriétaire ne le réclame pas.(212) 2 Le Conseil d’Etat est autorisé à réduire ce délai de réclamation si les circonstances l’exigent. 3 La restitution du chien n’a lieu que sur le vu du récépissé de l’impôt et du paiement d’une amende qui peut s’élever à trois fois le montant de l’impôt. 4 Cette amende est perçue par le département de la sécurité, de la police et de l’environnement (232).
+1 Tout chien qui n'est pas porteur, à l'expiration du délai de paiement, de la puce électronique et de la marque est saisi, mis en fourrière et séquestré si, dans un délai de 6 jours, son propriétaire ne le réclame pas.(212) 2 Le Conseil d’Etat est autorisé à réduire ce délai de réclamation si les circonstances l’exigent. 3 La restitution du chien n’a lieu que sur le vu du récépissé de l’impôt et du paiement d’une amende qui peut s’élever à trois fois le montant de l’impôt. 4 Cette amende est perçue par le département de la sécurité, de la police et de l’environnement (233).
 
 ##### Art. 396 Sanctions <a id="art-396"></a>
 
@@ -1793,7 +1793,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ###### Art. 404(166) Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département de la sécurité, de la police et de l’environnement (232) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la sécurité, de la police et de l’environnement (233) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ###### Art. 405(166) Montant <a id="art-405"></a>
 
@@ -2052,7 +2052,7 @@ Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du 
 
 #### Art. 444 Objet et perception <a id="art-444"></a>
 
-1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215) 2 Elle est perçue par l’entreprise ou les organisateurs responsables pour le compte de l’Etat; elle est immédiatement exigible. 3 Le département des affaires régionales, de l'économie et de la santé (232) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes.(159) 4 Cette taxe n’est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives constituées, en principe, depuis 2 ans. Le règlement d’application fixe le détail.(208) 5 Elle n’est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
+1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215) 2 Elle est perçue par l’entreprise ou les organisateurs responsables pour le compte de l’Etat; elle est immédiatement exigible. 3 Le département des affaires régionales, de l'économie et de la santé (233) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes.(159) 4 Cette taxe n’est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives constituées, en principe, depuis 2 ans. Le règlement d’application fixe le détail.(208) 5 Elle n’est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
 
 #### Art. 445(215) Taux <a id="art-445"></a>
 
@@ -2062,19 +2062,19 @@ La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs 
 
 ##### Art. 448(159) Autorisation <a id="art-448"></a>
 
-1 Quiconque organise pour son compte ou pour le compte d’autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d’une autorisation du département des affaires régionales, de l'économie et de la santé(232), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d’en opérer le versement au département des affaires régionales, de l'économie et de la santé(232) dans le délai fixé.(208) 2 Si les organisateurs n’ont pas accompli ces formalités dans le délai fixé, s’ils ne les ont accomplies qu’en partie ou s’ils ont refusé de fournir les renseignements et justifications demandés, ils peuvent être taxés d’office par le département des affaires régionales, de l'économie et de la santé(232), d’après les indications dont il dispose, cela sans préjudice des mesures administratives ou pénales dont ils peuvent être l’objet. 3 S’il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
+1 Quiconque organise pour son compte ou pour le compte d’autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d’une autorisation du département des affaires régionales, de l'économie et de la santé(233), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d’en opérer le versement au département des affaires régionales, de l'économie et de la santé(233) dans le délai fixé.(208) 2 Si les organisateurs n’ont pas accompli ces formalités dans le délai fixé, s’ils ne les ont accomplies qu’en partie ou s’ils ont refusé de fournir les renseignements et justifications demandés, ils peuvent être taxés d’office par le département des affaires régionales, de l'économie et de la santé(233), d’après les indications dont il dispose, cela sans préjudice des mesures administratives ou pénales dont ils peuvent être l’objet. 3 S’il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
 
 ##### Art. 449(201) <a id="art-449"></a>
 
 ##### Art. 450(218) Sanctions <a id="art-450"></a>
 
-1 Les contrevenants aux dispositions du présent titre ou de ses règlements d’exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d’entraver le contrôle du droit des pauvres, notamment en refusant de fournir au département des affaires régionales, de l'économie et de la santé(232) ou à ses représentants les renseignements nécessaires, ou fournissent des renseignements incomplets ou inexacts, seront punis de l'amende. 2 Celui qui frustre en totalité ou en partie le droit des pauvres sera puni d'une peine privative de liberté d'un an au plus ou d'une peine pécuniaire, sans préjudice du paiement des droits éludés.
+1 Les contrevenants aux dispositions du présent titre ou de ses règlements d’exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d’entraver le contrôle du droit des pauvres, notamment en refusant de fournir au département des affaires régionales, de l'économie et de la santé(233) ou à ses représentants les renseignements nécessaires, ou fournissent des renseignements incomplets ou inexacts, seront punis de l'amende. 2 Celui qui frustre en totalité ou en partie le droit des pauvres sera puni d'une peine privative de liberté d'un an au plus ou d'une peine pécuniaire, sans préjudice du paiement des droits éludés.
 
 ##### Art. 451(218) <a id="art-451"></a>
 
 ##### Art. 452(159) Mesures administratives <a id="art-452"></a>
 
-Indépendamment des sanctions pénales ci-dessus, le département des affaires régionales, de l'économie et de la santé (232) peut ordonner la fermeture temporaire ou définitive de tout établissement qui refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département des affaires régionales, de l'économie et de la santé(232) dans le délai fixé, ou qui a contrevenu à réitérées reprises aux dispositions du présent titre ou de ses règlements d’exécution.
+Indépendamment des sanctions pénales ci-dessus, le département des affaires régionales, de l'économie et de la santé (233) peut ordonner la fermeture temporaire ou définitive de tout établissement qui refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département des affaires régionales, de l'économie et de la santé(233) dans le délai fixé, ou qui a contrevenu à réitérées reprises aux dispositions du présent titre ou de ses règlements d’exécution.
 
 ##### Art. 453(159) <a id="art-453"></a>
 
@@ -2586,4 +2586,6 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 
 231\. n. : 80A; 27.09.2009 01.01.2010 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c
 
-232\. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 18.05.2010 18.05.2010
+232\. n.t. : 78 07.03.2010 05.08.2010
+
+233\. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 18.05.2010 18.05.2010
