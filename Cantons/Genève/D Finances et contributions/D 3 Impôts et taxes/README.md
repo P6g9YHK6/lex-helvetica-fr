@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2010-05-18 |
+| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2010-08-05 |
 | [D 3 05.04](D%203%2005.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%E2%80%A6%20%28RDLCP%29.md) | Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques | RDLCP | 2005-01-01 | 2010-06-01 |
 | [D 3 05.05](D%203%2005.05%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20de%20l%27administration%20fiscale%20cantonale%20--%20D%203%2019.03%20%28REmAFC%29.md) | Règlement fixant les émoluments de l'administration fiscale cantonale --> D 3 19.03 | REmAFC | 2001-12-06 | 2010-01-01 |
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
@@ -17,7 +17,7 @@
 | [D 3 05.21](D%203%2005.21%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20l%27indice%20g%C3%A9n%C3%A9ral%20de%20capacit%C3%A9%20financi%C3%A8re%20des%20communes%20et%20leur%20classement%E2%80%A6%20%28ArICF-2011%29.md) | Arrêté déterminant l'indice général de capacité financière des communes et leur classement pour l'année 2011 | ArICF-2011 | 2005-01-01 | 2010-05-18 |
 | [D 3 05.30](D%203%2005.30%20Arr%C3%AAt%C3%A9%20approuvant%20le%20nombre%20des%20centimes%20additionnels%20%C3%A0%20percevoir%20pour%20l%E2%80%99ann%C3%A9e%202026%20par%E2%80%A6%20%28ArCA-2026%29.md) | Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2026 par les communes du canton de Genève, à l’exception de la commune de Vernier | ArCA-2026 | 2005-01-01 | 2010-01-01 |
 | [D 3 06](D%203%2006%20Loi%20relative%20%C3%A0%20la%20diminution%20de%20l%27imp%C3%B4t%20sur%20le%20revenu%20des%20personnes%20physiques%20%28LDIRPP%29.md) | Loi relative à la diminution de l'impôt sur le revenu des personnes physiques | LDIRPP | 1999-10-16 | 1999-10-16 |
-| [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2010-01-01 |
+| [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2010-08-05 |
 | [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2010-01-21 |
 | [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2010-01-01 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2010-01-01 |
