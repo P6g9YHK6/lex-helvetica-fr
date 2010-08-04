@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2009-09-17"
+version_date: "2010-08-05"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -81,7 +81,12 @@ Nul ne peut, sous réserve de l’octroi d’une dérogation au sens de l’arti
 - c) du genre de l’immeuble;
 - d) du nombre de pièces et des appartements, ainsi que de la surface des logements nouvellement créés.
 
-3 Par besoins prépondérants de la population, il faut entendre les loyers accessibles à la majorité de la population. Au 1er janvier 1999, les loyers correspondant aux besoins prépondérants de la population sont compris entre 2 400 F et 3 225 F la pièce par année. Les loyers répondant aux besoins prépondérants de la population peuvent être révisés tous les deux ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des contribuables personnes physiques. La fourchette des loyers peut exceptionnellement être dépassée si des circonstances particulières le justifient, soit si : – la surface brute locative des pièces est importante; – la protection du patrimoine génère des coûts supplémentaires; – des mesures d’économie d’énergie dépassant les exigences légales ou réglementaires génèrent des coûts supplémentaires et entraînent une baisse des charges du locataire; – en cas d’installation d’une unité de production d’énergie renouvelable, il en découle un avantage financier pour le locataire. (2)
+3 Par besoins prépondérants de la population, il faut entendre les loyers accessibles à la majorité de la population. Au 1er janvier 1999, les loyers correspondant aux besoins prépondérants de la population sont compris entre 2 400 F et 3 225 F la pièce par année. Les loyers répondant aux besoins prépondérants de la population peuvent être révisés tous les deux ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des contribuables personnes physiques. La fourchette des loyers peut exceptionnellement être dépassée si des circonstances particulières le justifient, soit si : – la surface brute locative des pièces est importante; – la protection du patrimoine génère des coûts supplémentaires. (13) Les mesures suivantes peuvent également être répercutées sur les loyers aux conditions prévues par l’article 14 de l’ordonnance sur le bail à loyer et le bail à ferme d’habitations et de locaux commerciaux, du 9 mai 1990 : – les mesures destinées à réduire les pertes énergétiques de l’enveloppe du bâtiment; – les mesures visant à une utilisation rationnelle de l’énergie; – les mesures destinées à réduire les émissions des installations techniques; – les mesures visant à utiliser les énergies renouvelables; – le remplacement d’appareils ménagers à forte consommation d’énergie par des appareils à faible consommation. (13) Pour les loyers correspondant, avant travaux, aux besoins prépondérants de la population, le loyer après travaux n'excédera pas le montant maximum de la fourchette des loyers correspondant aux besoins prépondérants de la population, majoré :
+
+- a) d'un montant correspondant à la baisse prévisible des charges énergétiques du locataire, auquel peut être rajouté, si nécessaire :
+- b) un montant correspondant à la contribution énergétique du locataire, qui ne pourra pas dépasser 10 F par pièce, par mois. (13)
+
+Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de la population, la hausse mentionnée ci-dessus n'excédera pas la baisse prévisible des charges énergétiques du locataire à laquelle peut être rajouté, si nécessaire un montant correspondant à la contribution énergétique du locataire qui ne pourra pas dépasser 10 F par pièce, par mois.(13)
 
 ## Chapitre III Changements d’affectation
 
@@ -113,11 +118,12 @@ Nul ne peut, sous réserve de l’octroi d’une dérogation au sens de l’arti
 - d) du nombre de pièces et de la surface des appartements ainsi que de la surface des logements nouvellement créés;
 - e) des exigences liées à l’objectif de préservation du patrimoine.
 
-3 Par besoins prépondérants de la population, il faut entendre les loyers accessibles à la majorité de la population. Au 1 er janvier 1999, les loyers correspondant aux besoins prépondérants de la population sont compris entre 2 400 F et 3 225 F la pièce par année. Les loyers répondant aux besoins prépondérants de la population peuvent être révisés tous les deux ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des contribuables personnes physiques.(7) 4 La fourchette des loyers peut exceptionnellement être dépassée si la surface brute locative des pièces est importante. (7) 5 La fourchette des loyers peut être dépassée si des circonstances particulières le justifient, soit si :
+3 Par besoins prépondérants de la population, il faut entendre les loyers accessibles à la majorité de la population. Au 1 er janvier 1999, les loyers correspondant aux besoins prépondérants de la population sont compris entre 2 400 F et 3 225 F la pièce par année. Les loyers répondant aux besoins prépondérants de la population peuvent être révisés tous les deux ans par le Conseil d’Etat en fonction de l’évolution du revenu brut fiscal médian des contribuables personnes physiques.(7) 4 La fourchette des loyers peut exceptionnellement être dépassée si la surface brute locative des pièces est importante. (7) 5 La fourchette des loyers peut être dépassée si des circonstances particulières le justifient, soit si : – la protection du patrimoine génère des coûts supplémentaires. 6 Les mesures suivantes peuvent également être répercutées sur les loyers, aux conditions prévues par l’article 14 de l’ordonnance sur le bail à loyer et le bail à ferme d’habitations et de locaux commerciaux, du 9 mai 1990 : – les mesures destinées à réduire les pertes énergétiques de l’enveloppe du bâtiment; – les mesures visant à une utilisation rationnelle de l’énergie; – les mesures destinées à réduire les émissions des installations techniques; – les mesures visant à utiliser les énergies renouvelables; – le remplacement d’appareils ménagers à forte consommation d’énergie par des appareils à faible consommation. Pour les loyers correspondant, avant travaux, aux besoins prépondérants de la population, le loyer après travaux n'excédera pas le montant maximum de la fourchette des loyers correspondant aux besoins prépondérants de la population, majoré :
 
-- a) la protection du patrimoine génère des coûts supplémentaires;
-- b) des mesures d’économie d’énergie dépassant les exigences légales ou réglementaires génèrent des coûts supplémentaires et entraînent une baisse des charges du locataire;
-- c) l’installation d’une unité de production d’énergie renouvelable procure un avantage financier au locataire. (7)
+- a) d'un montant correspondant à la baisse prévisible des charges énergétiques du locataire, auquel peut être rajouté, si nécessaire :
+- b) un montant correspondant à la contribution énergétique du locataire, qui ne pourra pas dépasser 10 F par pièce, par mois.
+
+Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de la population, la hausse mentionnée ci-dessus n'excédera pas la baisse prévisible des charges énergétiques du locataire à laquelle peut être rajouté, si nécessaire, un montant correspondant à la contribution énergétique du locataire qui ne pourra pas dépasser 10 F par pièce, par mois.(13)
 
 ## Chapitre V Fixation des loyers et des prix en cas de démolitions ou de transformations
 
@@ -389,3 +395,6 @@ a. : 24/3, 47
 | 10. n. : (d. : 8/3 >> 8/4) 8/3, 11/4 | 22.02.2008 | 07.03.2009 |
 | 11. n.t. : 24/2, 45 | 18.09.2008 | 23.06.2009 |
 | 12. a. : rectification selon 216A/3a, B 1 01 (45/4) | 17.09.2009 | 17.09.2009 |
+| 13. n. : 6/3 paragraphes 5, 6 et 7, 9/6; | 07.03.2010 | 05.08.2010 |
+
+n.t. : 6/3 paragraphe 4; a. : 9/5b, 9/5c
