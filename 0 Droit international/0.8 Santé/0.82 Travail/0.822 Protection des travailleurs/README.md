@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.822.15](0.822.15%20Convention%20internationale%20sur%20l%27interdiction%20de%20l%27emploi%20du%20phosphore%20blanc%20%28jaune%29%20dans%E2%80%A6%20%281906%29.md) | Convention internationale du 26 septembre 1906 sur l'interdiction de l'emploi du phosphore blanc (jaune) dans l'industrie des allumettes |  | 1912-01-01 | 2010-08-11 ([RO 2010 3809](https://fedlex.data.admin.ch/eli/oc/2010/536)) |
 | [0.822.711.6](0.822.711.6%20Convention%20no%206%20concernant%20le%20travail%20de%20nuit%20des%20enfants%20dans%20l%27industrie%20%281919%29.md) | Convention n<sup>o</sup> 6 du 28 novembre 1919 concernant le travail de nuit des enfants dans l'industrie |  | 1923-10-01 | 2005-04-29 ([RO 2005 2241](https://fedlex.data.admin.ch/eli/oc/2005/377)) |
 | [0.822.712.1](0.822.712.1%20Convention%20no%2011%20concernant%20les%20droits%20d%27association%20et%20de%20coalition%20des%20travailleurs%20agricoles%20%281921%29.md) | Convention n<sup>o</sup> 11 du 12 novembre 1921 concernant les droits d'association et de coalition des travailleurs agricoles |  | 1940-05-23 | 2010-05-21 ([RO 2010 3257](https://fedlex.data.admin.ch/eli/oc/2010/439)) |
 | [0.822.712.4](0.822.712.4%20Convention%20no%2014%20concernant%20l%27application%20du%20repos%20hebdomadaire%20dans%20les%20%C3%A9tablissements%E2%80%A6%20%281921%29.md) | Convention n<sup>o</sup> 14 du 17 novembre 1921 concernant l'application du repos hebdomadaire dans les établissements industriels |  | 1935-01-16 | 2010-05-21 ([RO 2010 3259](https://fedlex.data.admin.ch/eli/oc/2010/440)) |
