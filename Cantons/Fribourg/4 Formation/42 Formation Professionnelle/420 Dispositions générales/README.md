@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,4 +18,5 @@
 | [420.6](420.6%20Reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%27%C3%A9tudes.md) | Reconnaissance des diplômes de fin d'études |  | 2006-05-11 | 2006-05-11 |
 | [420.71](420.71%20Education%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Education routière à l'école |  | 2006-05-12 | 2006-05-12 |
 | [420.8](420.8%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20de%20la%20formation%20professionnelle%20initiale.md) | Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | accord sur les écoles professionnelles, AEPr | 2002-08-01 | 2007-08-01 |
+| [420.81](420.81%20Statuts%20de%20l%27Association%20du%20Centre%20professionnel%20cantonal.md) | Statuts de l'Association du Centre professionnel cantonal |  | 2010-08-17 | 2010-08-17 ([FR 2010_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/359/pdf_file)) |
 | [420.9](420.9%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20des%20%C3%A9coles%20sup%C3%A9rieures%20%28AES%29.md) | Accord intercantonal sur les contributions dans le domaine des écoles supérieures | AES | 2004-06-01 | 2004-06-01 |
