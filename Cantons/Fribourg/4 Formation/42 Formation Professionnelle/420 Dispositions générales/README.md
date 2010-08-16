@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -11,8 +11,7 @@
 | [420.1](420.1%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-01-01 | 2008-01-01 ([FR 2007_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1891/pdf_file)) |
 | [420.11](420.11%20R%C3%A8glement%20sur%20la%20formation%20professionnelle%20%28RFP%29.md) | Règlement sur la formation professionnelle | RFP | 2004-01-01 | 2010-01-01 ([FR 2010_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/277/pdf_file)) |
 | [420.14](420.14%20Statuts%20de%20l%27Association%20%C2%AB%20Orientation%20-%20Formation%20-%20Emploi%20%C2%BB.md) | Statuts de l'Association « Orientation - Formation - Emploi » |  | 2006-05-11 | 2006-05-11 |
-| [420.15](420.15%20Ordonnance%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20scolaires%20per%C3%A7us%20dans%20le%20cadre%20de%20l%27apprentissage.md) | Ordonnance fixant les écolages et les taxes scolaires perçus dans le cadre de l'apprentissage |  | 2004-09-01 | 2004-09-01 |
-| [420.18](420.18%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20d%E2%80%99examen%20vers%C3%A9s%20par%20les%20%C3%A9l%C3%A8ves%20suivant%20une%20formation%E2%80%A6%20%28post-CFC%29.md) | Arrêté fixant les écolages et les taxes d’examen versés par les élèves suivant une formation de maturité professionnelle à plein-temps (post-CFC) |  | 2004-09-01 | 2004-09-01 |
+| [420.15](420.15%20Ordonnance%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20scolaires%20per%C3%A7us%20dans%20le%20cadre%20de%20l%27apprentissage.md) | Ordonnance fixant les écolages et les taxes scolaires perçus dans le cadre de l'apprentissage |  | 2004-09-01 | 2010-08-17 |
 | [420.24](420.24%20Arr%C3%AAt%C3%A9%20concernant%20le%20statut%20et%20la%20r%C3%A9mun%C3%A9ration%20du%20personnel%20enseignant%20des%20%C3%A9coles%E2%80%A6%20%28ISP-FP%2C%20RPEns%20DEEF%29.md) | Arrêté concernant le statut et la rémunération du personnel enseignant des écoles professionnelles accomplissant une formation auprès de l’Institut suisse de pédagogie pour la formation professionnelle (ISP-FP) | RPEns DEEF | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [420.4](420.4%20Orientation%20professionnelle.md) | Orientation professionnelle |  | 2006-05-11 | 2006-05-11 |
 | [420.5](420.5%20Convention%20scolaire%20r%C3%A9gionale%20concernant%20l%27accueil%20r%C3%A9ciproque%20d%27%C3%A9l%C3%A8ves.md) | Convention scolaire régionale concernant l'accueil réciproque d'élèves |  | 2006-05-12 | 2006-05-12 |
