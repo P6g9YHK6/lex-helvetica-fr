@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
+![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
 
 ## Actes
 
@@ -25,22 +25,23 @@
 | [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%27%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d'âge | RDAge | 2005-08-22 | 2009-11-19 |
 | [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2010-05-18 |
 | [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2010-05-18 |
-| [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2010-05-18 |
+| [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2010-08-30 |
+| [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2010-08-30 |
 | [C 1 10.27](C%201%2010.27%20R%C3%A8glement%20du%20cycle%20d%E2%80%99orientation%20%28RCO-2001%29.md) | Règlement du cycle d’orientation | RCO-2001 | 2005-08-22 | 2008-07-03 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2010-05-18 |
-| [C 1 10.44](C%201%2010.44%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20d%E2%80%99ing%C3%A9nieurs%20de%20Gen%C3%A8ve%20%28REIG%29.md) | Règlement de l’école d’ingénieurs de Genève | REIG | 2005-10-15 | 2008-04-01 |
-| [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9-social%20%28RCEFOPS%29.md) | Règlement du centre de formation professionnelle santé-social | RCEFOPS | 2005-05-26 | 2008-11-11 |
-| [C 1 10.53](C%201%2010.53%20R%C3%A8glement%20du%20centre%20d%E2%80%99enseignement%20professionnel%20technique%20et%20artisanal%20%28REPTA%29.md) | Règlement du centre d’enseignement professionnel technique et artisanal | REPTA | 2005-05-26 | 2010-05-18 |
+| [C 1 10.44](C%201%2010.44%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20d%E2%80%99ing%C3%A9nieurs%20de%20Gen%C3%A8ve%20%28REIG%29.md) | Règlement de l’école d’ingénieurs de Genève | REIG | 2005-10-15 | 2010-08-30 |
+| [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9-social%20%28RCEFOPS%29.md) | Règlement du centre de formation professionnelle santé-social | RCEFOPS | 2005-05-26 | 2010-08-30 |
+| [C 1 10.53](C%201%2010.53%20R%C3%A8glement%20du%20centre%20d%E2%80%99enseignement%20professionnel%20technique%20et%20artisanal%20%28REPTA%29.md) | Règlement du centre d’enseignement professionnel technique et artisanal | REPTA | 2005-05-26 | 2010-08-30 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%E2%80%99art%20%28REA%29.md) | Règlement des écoles d’art | REA | 1986-07-31 | 2010-05-18 |
-| [C 1 10.62](C%201%2010.62%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20des%20arts%20d%C3%A9coratifs%20%28READ%29.md) | Règlement de l’école des arts décoratifs | READ | 2005-10-15 | 2010-05-18 |
+| [C 1 10.62](C%201%2010.62%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20des%20arts%20d%C3%A9coratifs%20%28READ%29.md) | Règlement de l’école des arts décoratifs | READ | 2005-10-15 | 2010-08-30 |
 | [C 1 10.65](C%201%2010.65%20R%C3%A8glement%20du%20centre%20de%20Lullier%20%28RLullier%29.md) | Règlement du centre de Lullier | RLullier | 2005-10-15 | 2010-05-18 |
 | [C 1 10.70](C%201%2010.70%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20%C2%AB%20%C3%A9cole%20du%20degr%C3%A9%20dipl%C3%B4me%20%C2%BB%20%C3%A0%20l%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20%28REDD%29.md) | Règlement relatif à la formation « école du degré diplôme » à l’école de culture générale | REDD | 2005-04-02 | 2010-05-18 |
-| [C 1 10.71](C%201%2010.71%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20de%20Gen%C3%A8ve%20%28RGymCG%29.md) | Règlement relatif à la formation gymnasiale au collège de Genève | RGymCG | 2005-04-02 | 2010-05-18 |
-| [C 1 10.72](C%201%2010.72%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20pour%20adultes%20Alice-Rivaz%20%28RGymCA%29.md) | Règlement relatif à la formation gymnasiale au collège pour adultes Alice-Rivaz | RGymCA | 2003-06-26 | 2009-05-14 |
-| [C 1 10.74](C%201%2010.74%20R%C3%A8glement%20relatif%20%C3%A0%20la%20maturit%C3%A9%20professionnelle%20%28RMatuPro%29.md) | Règlement relatif à la maturité professionnelle | RMatuPro | 2005-04-02 | 2010-05-18 |
+| [C 1 10.71](C%201%2010.71%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20de%20Gen%C3%A8ve%20%28RGymCG%29.md) | Règlement relatif à la formation gymnasiale au collège de Genève | RGymCG | 2005-04-02 | 2010-08-30 |
+| [C 1 10.72](C%201%2010.72%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20pour%20adultes%20Alice-Rivaz%20%28RGymCA%29.md) | Règlement relatif à la formation gymnasiale au collège pour adultes Alice-Rivaz | RGymCA | 2003-06-26 | 2010-08-30 |
+| [C 1 10.74](C%201%2010.74%20R%C3%A8glement%20relatif%20%C3%A0%20la%20maturit%C3%A9%20professionnelle%20%28RMatuPro%29.md) | Règlement relatif à la maturité professionnelle | RMatuPro | 2005-04-02 | 2010-08-30 |
 | [C 1 10.76](C%201%2010.76%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20technique%20%28RMatuTech%29.md) | Règlement de la maturité technique | RMatuTech | 2003-06-26 | 2010-05-18 |
 | [C 1 10.78](C%201%2010.78%20R%C3%A8glement%20des%20formations%20professionnelles%20commerciales%20%C3%A0%20l%27%C3%A9cole%20de%20commerce%20de%20Gen%C3%A8ve%20%28RFPC%29.md) | Règlement des formations professionnelles commerciales à l'école de commerce de Genève | RFPC | 2005-04-02 | 2010-05-18 |
-| [C 1 10.83](C%201%2010.83%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99enseignement%20priv%C3%A9%20%28REPriv%29.md) | Règlement relatif à l’enseignement privé | REPriv | 2005-04-02 | 2010-06-01 |
+| [C 1 10.83](C%201%2010.83%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99enseignement%20priv%C3%A9%20%28REPriv%29.md) | Règlement relatif à l’enseignement privé | REPriv | 2005-04-02 | 2010-08-30 |
 | [C 1 12](C%201%2012%20Loi%20sur%20l%27int%C3%A9gration%20des%20enfants%20et%20des%20jeunes%20%C3%A0%20besoins%20%C3%A9ducatifs%20particuliers%20ou%20handicap%C3%A9s%20%28LIJBEP%29.md) | Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés | LIJBEP | 2010-01-01 | 2010-05-18 |
 | [C 1 12.03](C%201%2012.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20reprise%20des%20mesures%20de%20formation%20scolaire%20sp%C3%A9ciale%E2%80%A6%20%28RFSAI%29.md) | Règlement relatif à la reprise des mesures de formation scolaire spéciale de l'assurance-invalidité | RFSAI | 2008-01-01 | 2010-05-18 |
 | [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%E2%80%99%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d’études | AIRD | 1997-04-01 | 2008-01-01 |
