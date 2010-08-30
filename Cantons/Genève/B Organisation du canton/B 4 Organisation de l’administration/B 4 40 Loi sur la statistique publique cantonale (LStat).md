@@ -4,7 +4,7 @@ nr: "B 4 40"
 title: "Loi sur la statistique publique cantonale"
 short: "LStat"
 link: "https://www.lexfind.ch/fe/de/tol/31467"
-version_date: "2010-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2001-08-16"
 source_format: "pdf"
@@ -129,7 +129,7 @@ Le Conseil d’Etat fixe dans un règlement les émoluments des publications et 
 
 #### Art. 18 Sanctions administratives <a id="art-18"></a>
 
-1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende administrative de 5 000 F au maximum. 2 En cas de violation de l’obligation de renseigner, l’amende ne pourra être infligée par l’autorité compétente au contrevenant que s’il n’a pas obtempéré après avoir été dûment averti par écrit des conséquences de son refus. 3 Indépendamment de l’amende prévue à l’alinéa 1, tout membre du personnel qui a violé le secret statistique est passible des sanctions disciplinaires prévues dans la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement d’application, du 24 février 1999.(3) Demeurent réservées les peines prévues à l’article 320 du code pénal.(1)
+1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende administrative de 5 000 F au maximum. 2 En cas de violation de l’obligation de renseigner, l’amende ne pourra être infligée par l’autorité compétente au contrevenant que s’il n’a pas obtempéré après avoir été dûment averti par écrit des conséquences de son refus. 3 Indépendamment de l’amende prévue à l’alinéa 1, tout membre du personnel qui a violé le secret statistique est passible des sanctions disciplinaires prévues dans la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(7), du 4 décembre 1997, et de son règlement d’application, du 24 février 1999.(3) Demeurent réservées les peines prévues à l’article 320 du code pénal. (1)
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -164,3 +164,4 @@ n.t. : 15/4, chap. VI; a. : 17
 | 4. n.t. : 15/4; a. : 5/2 | 18.09.2008 | 01.01.2009 |
 | 5. n.t. : 13/2; a. : 14/4 (d. :14/5 >> 14/4) | 09.10.2008 | 01.01.2010 |
 | 6. n. : 7/1 phr. 3 | 03.04.2009 | 03.11.2009 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (18/3) | 31.08.2010 | 31.08.2010 |

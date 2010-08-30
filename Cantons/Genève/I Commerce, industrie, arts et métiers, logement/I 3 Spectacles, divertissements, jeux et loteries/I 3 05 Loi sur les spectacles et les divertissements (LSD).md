@@ -4,7 +4,7 @@ nr: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 short: "LSD"
 link: "https://www.lexfind.ch/fe/de/tol/31460"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2003-08-23"
 source_format: "pdf"
@@ -154,7 +154,7 @@ L’exploitant qui entend projeter un film en première vision est tenu de l’a
 
 #### Art. 27 Commission du cinéma <a id="art-27"></a>
 
-1 Il est créé une commission du cinéma, chargée de délivrer au département de l’instruction publique, de la culture et du sport (6) le préavis prévu par l’article 28. 2 La commission peut également avoir à préaviser sur l’adoption d’une limite d’âge pour l’admission à des spectacles particuliers, conformément à l’article 18, alinéa 2. 3 Elle comporte 10 à 12 membres, nommés pour 4 ans par le Conseil d’Etat. Le mandat est renouvelable deux fois. 4 Elle est composée de personnes ayant une expérience pédagogique ou des connaissances cinématographiques et en principe d’un représentant au moins de l’enseignement secondaire supérieur, du cycle d’orientation, des centres de loisirs et des associations de parents d’élèves. 5 Son président est désigné par le département de l’instruction publique, de la culture et du sport (6). 6 Le département de l’instruction publique, de la culture et du sport (6) est chargé du secrétariat de la commission. 7 Les membres de la commission reçoivent une carte de légitimation les autorisant à assister gratuitement à tous les spectacles de cinéma présentés sur territoire genevois ainsi qu’aux autres spectacles et divertissements au sujet desquels ils sont appelés à donner leur préavis.
+1 Il est créé une commission du cinéma, chargée de délivrer au département de l’instruction publique, de la culture et du sport (6) le préavis prévu par l’article 28. 2 La commission peut également avoir à préaviser sur l’adoption d’une limite d’âge pour l’admission à des spectacles particuliers, conformément à l’article 18, alinéa 2. 3 Elle comporte 10 à 12 membres, nommés par le Conseil d'Etat. Le mandat est renouvelable 2 fois. (7) 4 Elle est composée de personnes ayant une expérience pédagogique ou des connaissances cinématographiques et en principe d’un représentant au moins de l’enseignement secondaire supérieur, du cycle d’orientation, des centres de loisirs et des associations de parents d’élèves. 5 Son président est désigné par le département de l’instruction publique, de la culture et du sport (6). 6 Le département de l’instruction publique, de la culture et du sport (6) est chargé du secrétariat de la commission. 7 Les membres de la commission reçoivent une carte de légitimation les autorisant à assister gratuitement à tous les spectacles de cinéma présentés sur territoire genevois ainsi qu’aux autres spectacles et divertissements au sujet desquels ils sont appelés à donner leur préavis.
 
 #### Art. 28 Préavis de la commission du cinéma <a id="art-28"></a>
 
@@ -256,3 +256,4 @@ n.t. : 9/a, 17, 22/1, 33/1, 38, 41; a. : chap. III du titre II, 16, 32
 |---|---|---|
 | 5. n.t. : 6/2; a. : 6/2 (d. : 6/3 >> 6/2) | 22.01.2009 | 31.10.2009 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (8/1, 18/2, 21/2, 25/2, 25/3, 26, 27/1, 27/5, 27/6, 28/1, 28/3, 37/1) | 18.05.2010 | 18.05.2010 |
+| 7. n.t. : 27/3 | 02.07.2010 | 31.08.2010 |

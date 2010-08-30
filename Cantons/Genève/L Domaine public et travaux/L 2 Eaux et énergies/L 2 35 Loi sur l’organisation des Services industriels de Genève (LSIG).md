@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2009-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -91,7 +91,7 @@ Les membres du conseil d’administration doivent être de nationalité suisse e
 
 #### Art. 10 Durée des fonctions <a id="art-10"></a>
 
-1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 4 ans et sont rééligibles deux fois de suite. (3) 2 Le mandat du conseiller d’Etat et celui du conseiller administratif de la Ville de Genève prennent fin de plein droit à l’expiration de leur charge publique. 3 La limite d’âge est celle fixée par la loi du 24 septembre 1965 concernant les membres des commissions officielles. Cette limite ne s’applique pas au conseiller d’Etat et au conseiller administratif délégués.
+1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 4 ans et sont rééligibles deux fois de suite. (3) 2 Le mandat du conseiller d’Etat et celui du conseiller administratif de la Ville de Genève prennent fin de plein droit à l’expiration de leur charge publique.
 
 #### Art. 11 Responsabilité <a id="art-11"></a>
 
@@ -229,7 +229,7 @@ Les Services industriels ne peuvent, sans l’accord du Conseil d’Etat, engage
 
 #### Art. 31(4) Fournitures à l’Etat, à la Ville de Genève et aux autres communes genevoises <a id="art-31"></a>
 
-1 Les Services industriels procurent à l’Etat, à la Ville de Genève et aux autres communes genevoises, l’eau, le gaz et l’électricité à des tarifs réduits comportant les rabais suivants sur les tarifs réglementaires : – 20% pour l’exercice 1998; – 16% pour l’exercice 1999; – 12% pour l’exercice 2000; –  8% pour l’exercice 2001; –  4% pour l’exercice 2002; –  0% pour l’exercice 2003. 2 Ces conditions ne s’appliquent que pour ce qui concerne directement les besoins administratifs ou d’intérêt public. 3 Les montants correspondant à la suppression progressive des rabais pour les exercices 1999 à 2002 sont versés pour moitié au fonds énergie des collectivités publiques prévu par la loi instituant deux fonds pour le développement des énergies renouvelables et les économies d’énergie, du 20 novembre 1998. 4 Dès le 1 er janvier 2003, les Services industriels facturent à l’Etat, à la Ville de Genève et aux autres communes genevoises les tarifs réglementaires pour la fourniture de l’eau, du gaz et de l’électricité. Ils versent le 10% du produit au financement spécial mentionné à l’alinéa précédent.
+1 Les Services industriels procurent à l’Etat, à la Ville de Genève et aux autres communes genevoises, l’eau, le gaz et l’électricité à des tarifs réduits comportant les rabais suivants sur les tarifs réglementaires : – 20% pour l’exercice 1998; – 16% pour l’exercice 1999; – 12% pour l’exercice 2000; –  8% pour l’exercice 2001; –  4% pour l’exercice 2002; –  0% pour l’exercice 2003. 2 Ces conditions ne s’appliquent que pour ce qui concerne directement les besoins administratifs ou d’intérêt public. 3 Les montants correspondant à la suppression progressive des rabais pour les exercices 1999 à 2002 sont versés pour moitié au fonds énergie des collectivités publiques prévu par la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie, du 20 novembre 1998. 4 Dès le 1 er janvier 2003, les Services industriels facturent à l’Etat, à la Ville de Genève et aux autres communes genevoises les tarifs réglementaires pour la fourniture de l’eau, du gaz et de l’électricité. Ils versent le 10% du produit au financement spécial mentionné à l’alinéa précédent.
 
 #### Art. 32 Utilisation du domaine public – Redevances annuelles <a id="art-32"></a>
 
@@ -336,3 +336,4 @@ Modifications :
 | 14. n.t. : 38/a | 25.01.2007 | 01.01.2008 |
 | 15. n.t. : 24/1, 39/1 | 14.03.2008 | 15.05.2008 |
 | 16. n. : 1A; n.t. : 1/7, 32/2, 32/3 | 10.10.2008 | 01.01.2009 |
+| 17. a. : 10/3 | 02.07.2010 | 31.08.2010 |
