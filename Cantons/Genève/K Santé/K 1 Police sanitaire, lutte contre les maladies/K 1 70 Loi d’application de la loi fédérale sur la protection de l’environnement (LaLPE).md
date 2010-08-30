@@ -4,7 +4,7 @@ nr: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 short: "LaLPE"
 link: "https://www.lexfind.ch/fe/de/tol/31197"
-version_date: "2009-08-25"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -73,7 +73,7 @@ Dans les limites du droit fédéral, l’action du canton dans le domaine de la 
 
 ### Art. 7 Moyens <a id="art-7"></a>
 
-1 Le canton, par des publications et des campagnes d’information et de sensibilisation ou tout autre moyen approprié, informe le public et les milieux concernés sur l’état de l’environnement et les mesures visant à réduire les nuisances. 2 Il conseille les autorités communales et les particuliers. 3 La loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à fournir. (3)
+1 Le canton, par des publications et des campagnes d’information et de sensibilisation ou tout autre moyen approprié, informe le public et les milieux concernés sur l’état de l’environnement et les mesures visant à réduire les nuisances. 2 Il conseille les autorités communales et les particuliers. 3 La loi sur l’information du public, l’accès aux documents et la protection des données personnelles (7), du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à fournir.(3)
 
 ## Chapitre V Mesures d’encouragement
 
@@ -215,3 +215,6 @@ Modifications :
 | 6. n. : (d. : 4/3 >> 4/4) 4/3, ( d. : 6/5 >> 6/6) 6/5, 15A, 15B, section 1 du chap. VII, | 25.06.2009 | 25.08.2009 |
 
 (d. : 17 >> 26) 17, section 2 du chap. VII, ( d. : 18 >> 19; 19 >> 27) 18, section 3 du chap. VII, ( d. : 20 >> 28) 20, 21, 22, 23, 24, section 4 du chap. VII, 25, chap. VIII; n.t. : 6/3, 6/4, chap. VI, chap. VII, 16
+
+| 7. n.t. : rectification selon 7C/1, B 2 05 (7/3) | 31.08.2010 | 31.08.2010 |
+|---|---|---|
