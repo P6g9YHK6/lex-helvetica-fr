@@ -4,7 +4,7 @@ nr: "E 2 20"
 title: "Loi instituant un conseil supérieur de la magistrature et une Cour d’appel de la magistrature"
 short: "LCSM"
 link: "https://www.lexfind.ch/fe/de/tol/31110"
-version_date: "2009-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -71,7 +71,7 @@ Les cas de récusation des membres du conseil sont les mêmes que ceux prévus d
 
 ### Art. 9(2) Publicité <a id="art-9"></a>
 
-1 Le conseil présente au Grand Conseil un rapport annuel portant sur ses activités. 2 La publicité des décisions du conseil supérieur de la magistrature est régie par la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
+1 Le conseil présente au Grand Conseil un rapport annuel portant sur ses activités. 2 La publicité des décisions du conseil supérieur de la magistrature est régie par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles (6), du 5 octobre 2001.
 
 ### Art. 10 Elections judiciaires <a id="art-10"></a>
 
@@ -137,3 +137,6 @@ Modifications :
 | 5. n. : titre I, titre II, 11A, 11B, 11C; | 18.09.2008 | 01.01.2009 |
 
 n.t. : intitulé de la loi, 8
+
+| 6. n.t. : rectification selon 7C/1, B 2 05 (9/2) | 31.08.2010 | 31.08.2010 |
+|---|---|---|

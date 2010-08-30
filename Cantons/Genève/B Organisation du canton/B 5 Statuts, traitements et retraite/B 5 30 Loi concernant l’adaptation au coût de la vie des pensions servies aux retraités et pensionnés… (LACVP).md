@@ -4,7 +4,7 @@ nr: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 short: "LACVP"
 link: "https://www.lexfind.ch/fe/de/tol/30987"
-version_date: "2008-07-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -26,15 +26,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi s’applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
 
-- a) de l’Etat (y compris les anciens ouvriers du département des constructions et des technologies de l’information); (3)
+- a) de l’Etat (y compris les anciens ouvriers du département des constructions et des technologies de l’information (3));
 - b) de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA);
 - c) de la caisse de prévoyance des fonctionnaires de police et de la prison (CP);
 - d) de la caisse de prévoyance du personnel des établissements hospitaliers du canton de Genève (CEH);
-- e) des établissements dépendant de l’assistance médicale (hôpital cantonal universitaire, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de Jolimont et de Montana, institutions universitaires de psychiatrie).(1)
+- e) des établissements dépendant de l’assistance médicale (Hôpitaux universitaires de Genève, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de Joli-Mont et de Montana, institutions universitaires de psychiatrie).(1)
 
 ### Art. 2 Adaptation au coût de la vie <a id="art-2"></a>
 
-Les prestations versées aux pensionnés sont indexées au coût de la vie selon des règles identiques à celles qui sont prévues par l’article 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers et en tenant compte des prestations de l’assurance fédérale vieillesse et survivants (AVS).
+Les prestations versées aux pensionnés sont indexées au coût de la vie selon des règles identiques à celles qui sont prévues par l’article 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(5), du 21 décembre 1973, et en tenant compte des prestations de l’assurance fédérale vieillesse et survivants (AVS).
 
 ## Chapitre II Pension complémentaire
 
@@ -63,9 +63,13 @@ La pension complémentaire versée dès le 1 er janvier 1978 est calculée pour 
 
 - a) Pensionnés et pensionnées
 
-| Catégories Pourcentage de la pension de base | Montant fixe | Maximum (sur pension de base) |
+| Catégories Pourcentage de la pension de base | Montant fixe | Maximum (sur |
 |---|---|---|
+
+pension de base)
+
 | 1 | 180% | 960 F | 375% |
+|---|---|---|---|
 | 2 | 95% | 1 080 F | 375% |
 | 3 | 78% | 1 620 F | 375% |
 | 4 | 66% | 1 620 F | 375% |
@@ -93,9 +97,13 @@ moins 18% de la pension de base
 
 Les normes ci-après ne sont valables que si la pension n’excède pas 50% de la pension maximale à laquelle aurait eu droit l’époux ou le partenaire enregistré décédé.
 
-| Catégories Pourcentage de la pension de base | Montant fixe | Maximum (sur pension de base) |
+| Catégories Pourcentage de la pension de base | Montant fixe | Maximum (sur |
 |---|---|---|
+
+pension de base)
+
 | 1 | 145% | 1 800 F | 375% |
+|---|---|---|---|
 | 2 | 55% | 2 820 F | 375% |
 | 3 | 55% | 2 820 F | 375% |
 | 4 | 50% | 2 520 F | 375% |
@@ -123,7 +131,10 @@ moins 36% de la pension de base, jusqu’à 13 333,35 F
 
 - c) Bénéficiaires de pensions d’orphelin
 
-Catégories Pourcentage de la pension de base Montant fixe Maximum (sur pension de base)
+| Catégories | Pourcentage de la pension de base Montant fixe | Maximum (sur |
+|---|---|---|
+
+pension de base)
 
 | Jusqu’à la 6e | 36% | 2 100 F | 375% |
 |---|---|---|---|
@@ -194,3 +205,4 @@ Modifications :
 | 2. n.t. : dénomination du département (1/a) | 28.04.1994 | 25.06.1994 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (1) | 28.02.2006 | 28.02.2006 |
 | 4. n.t. : 5/2b phr. 1 | 24.01.2008 | 01.07.2008 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (2) | 31.08.2010 | 31.08.2010 |
