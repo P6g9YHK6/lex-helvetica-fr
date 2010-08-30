@@ -4,7 +4,7 @@ nr: "B 5 16"
 title: "Loi sur les augmentations annuelles dues aux membres du personnel de l'Etat"
 short: "LAMPE"
 link: "https://www.lexfind.ch/fe/de/tol/31824"
-version_date: "2009-08-25"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2009-08-25"
 source_format: "pdf"
@@ -26,7 +26,7 @@ La présente loi s'applique aux magistrats et aux membres du personnel de l'Etat
 
 ## Art. 2 Annuités <a id="art-2"></a>
 
-Pour l'année 2009, les augmentations annuelles dues selon l'article 12 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973, sont versées au 1er janvier 2009, à l'exception du corps enseignant primaire, secondaire, tertiaire et universitaire pour lequel cellesci seront versées dès le 1er janvier 2010, et ce sans aucune compensation rétroactive.
+Pour l'année 2009, les augmentations annuelles dues selon l'article 12 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(1), du 21 décembre 1973, sont versées au 1 er janvier 2009, à l'exception du corps enseignant primaire, secondaire, tertiaire et universitaire pour lequel celles-ci seront versées dès le 1er janvier 2010, et ce sans aucune compensation rétroactive.
 
 ## Art. 3 Entrée en vigueur <a id="art-3"></a>
 
@@ -38,4 +38,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ## Lsur les augmentations annuelles dues aux membres du personnel de l’Etat
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (2) | 31.08.2010 | 31.08.2010 |
+|---|---|---|

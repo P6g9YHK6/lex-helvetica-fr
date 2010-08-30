@@ -4,7 +4,7 @@ nr: "B 1 15"
 title: "Loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration"
 short: "LECO"
 link: "https://www.lexfind.ch/fe/de/tol/31365"
-version_date: "2002-03-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -26,13 +26,17 @@ Le Conseil d’Etat exerce le pouvoir exécutif. Il prend les décisions de sa c
 
 ## Art. 2(1) Compétences déléguées <a id="art-2"></a>
 
-1 Il règle les attributions des départements, en constituant des offices ou des services et en leur déléguant les compétences nécessaires. 2 Lorsque des attributions leur ont été conférées directement par la loi, les départements, les offices ou les services les exercent sous l’autorité du Conseil d’Etat.
+1 Il règle les attributions des départements, en constituant des offices ou des services et en leur déléguant les compétences nécessaires. 2 Lorsque des attributions leur ont été conférées directement par la loi, les départements, les offices ou les services les exercent sous l’autorité du Conseil d’Etat. Compétence décisionnelle déléguée au Conseil d'Etat 3 Lorsque la loi attribue une compétence au Conseil d'Etat, celui-ci peut la déléguer, par voie réglementaire, à un département, un service ou une autre entité subordonnée, sauf si la loi interdit expressément la sous-délégation de cette compétence. Dans tous les cas, les pouvoirs conférés au Conseil d'Etat par la constitution de la République et canton de Genève, du 24 mai 1847, sont réservés.(2) Compétence décisionnelle déléguée à une entité subordonnée au Conseil d'Etat 4 Lorsque la loi attribue directement une compétence à un département, un service ou une autre entité subordonnée au Conseil d'Etat, celui-ci peut, en vertu des pouvoirs généraux qui lui sont conférés par la constitution de la République et canton de Genève, du 24 mai 1847, attribuer, par voie réglementaire, cette compétence à un autre département ou service.(2) Compétence réglementaire, de surveillance et de juridiction administrative 5 Le Conseil d'Etat ne peut pas déléguer à un département :
 
-## Art. 3(1) Droit d’évocation <a id="art-3"></a>
+- a) la compétence d’édicter une norme réglementaire;
+- b) son pouvoir de surveillance et d’autorité disciplinaire;
+- c) son pouvoir de juridiction administrative.(2)
 
-Le Conseil d’Etat peut en tout temps se saisir, le cas échéant pour décision, d’un dossier dont la compétence a été déléguée :
+## Art. 3(2) Droit d’évocation <a id="art-3"></a>
 
-- a) lorsque l’importance de l’affaire le justifie;
+Le Conseil d’Etat peut en tout temps évoquer, le cas échéant pour décision, un dossier dont la compétence est départementale en vertu de la loi ou d’un règlement, ou a été déléguée :
+
+- a) lorsqu’il estime que l’importance de l’affaire le justifie;
 - b) et pour autant qu’il ne s’agisse pas d’une matière où il est autorité de recours.
 
 ## Art. 4(1) Levée du secret de fonction <a id="art-4"></a>
@@ -55,3 +59,6 @@ Modifications :
 |---|---|---|
 
 n. : 4, 5
+
+| 2. n. : 2/3, 2/4, 2/5; n.t. : 3 | 02.07.2010 | 31.08.2010 |
+|---|---|---|
