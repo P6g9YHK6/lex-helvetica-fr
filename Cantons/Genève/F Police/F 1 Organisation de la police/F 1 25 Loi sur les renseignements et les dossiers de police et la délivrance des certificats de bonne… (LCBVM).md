@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -67,7 +67,8 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 - g) le service des affaires militaires cantonal en exécution des prescriptions légales fédérales;
 - h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 - i) les communes genevoises pour les naturalisations;
-- j) le service de protection des mineurs et le service des tutelles d’adultes en vue de l’application du code civil. (14)
+- j) le service de protection des mineurs et l’autorité tutélaire en vue de l’application du code civil et de la loi sur les violences domestiques, du 16 septembre 2005; (17)
+- k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005. (17)
 
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2) 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
 
@@ -176,3 +177,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 15. n.t. : rectification selon 7C/1, B 2 05 (4/1d) | 11.11.2008 | 11.11.2008 |
 |---|---|---|
 | 16. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 18.05.2010 | 18.05.2010 |
+| 17. n. : 4/1k; n.t. : 4/1j | 18.06.2010 | 31.08.2010 |

@@ -4,7 +4,7 @@ nr: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 short: "LIAF"
 link: "https://www.lexfind.ch/fe/de/tol/31715"
-version_date: "2009-02-10"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -69,7 +69,7 @@ La présente loi s’applique à toutes les indemnités et les aides financière
 
 ### Art. 6 Légalité <a id="art-6"></a>
 
-1 La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales. 2 Toutefois, les aides financières uniques, égales ou inférieures à 200 000 F ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 4 ans, peuvent être accordées par le Conseil d'Etat par voie d'arrêté.
+1 La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales. 2 En dérogation à l'alinéa 1, les aides financières uniques, égales ou inférieures à 200 000 F ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 4 ans peuvent être accordées par le Conseil d'Etat par voie d'arrêté.(5) 3 En dérogation à l'alinéa 2, les aides financières uniques, égales ou inférieures à 20 000 F peuvent être accordées par le département concerné par voie de décision. (5)
 
 ### Art. 7 Opportunité <a id="art-7"></a>
 
@@ -120,7 +120,7 @@ L'octroi d'une indemnité ou d'une aide financière est conditionné à l'existe
 - c) son organigramme, son système salarial et ses conditions de travail;
 - d) tous autres renseignements requis par l’autorité compétente.
 
-### Art. 13 Évaluation préalable <a id="art-13"></a>
+### Art. 13 Evaluation préalable <a id="art-13"></a>
 
 Quelle que soit la forme qu’elles revêtent au sens de l’article 3, les indemnités et les aides financières font l’objet d’une évaluation, en termes de coûts totaux, avant leur octroi.
 
@@ -260,3 +260,4 @@ Modifications :
 | 2. n. : 23/1d | 25.01.2008 | 08.04.2008 |
 | 3. n.t. : chap. IX; a. : 33 | 18.09.2008 | 01.01.2009 |
 | 4. n.t. : 34/2 | 05.12.2008 | 10.02.2009 |
+| 5. n. : 6/3; n.t. : 6/2 | 02.07.2010 | 31.08.2010 |

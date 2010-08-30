@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -50,7 +50,7 @@ La présente loi règle la procédure d’élaboration :
 - c) de veiller à la diffusion la plus large possible des informations sur les enjeux et étapes de réalisation du projet auprès des institutions et associations qu'elle représente;
 - d) de faire des propositions au conseiller d'Etat chargé de la coprésidence du comité de pilotage du projet. (47)
 
-3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat au début de chaque législature pour la durée de celle-ci. Elle est composée des membres suivants :
+3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat. (51) Elle est composée des membres suivants :
 
 - a) le conseiller d’Etat chargé du département;
 - b) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
@@ -415,3 +415,4 @@ Modifications et commentaire :
 | a. : 9, 10, 11 (d. : 11bis-11A >> 10-11) |  |  |
 | 49. n.t. : 15/2 | 18.09.2009 | 24.11.2009 |
 | 50. n.t. : rectification selon 7C/1, B 2 05 (2/4) | 18.05.2010 | 18.05.2010 |
+| 51. n.t. : 4/3 phr. 1 | 02.07.2010 | 31.08.2010 |
