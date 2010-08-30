@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -36,7 +36,7 @@ Les notaires doivent être domiciliés dans le canton de Genève; ils exercent l
 
 ### Art. 4 Incompatibilités <a id="art-4"></a>
 
-1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu’un notaire revêt une de ces fonctions, il est privé de l’exercice du notariat jusqu’au moment où il cesse d’exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le Conseil d’Etat. 2 Il est interdit aux notaires :
+1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité, de la police et de l’environnement (ci-après : département).(10) 2 Il est interdit aux notaires :
 
 - a) d’exercer soit par eux-mêmes, soit par personnes interposées, aucun commerce ou industrie et aucun emploi salarié (sauf le cas de collaborateurs d’autres notaires), à l’exception de l’enseignement juridique;
 - b) de se livrer à aucune spéculation de bourse, de commerce ou sur immeubles, créances ou droits successifs, de se constituer garants et cautions, à quelque titre que ce soit, des prêts faits par leur intermédiaire ou qu’ils sont chargés de constater par acte public ou privé. 3 Un notaire ne peut être administrateur, associé, gérant ou représentant d’une personne morale à but lucratif, sauf lorsqu’il s’agit d’une entité de droit public ou poursuivant un intérêt public, ou lorsqu’il assume la gestion de son patrimoine privé.
@@ -141,9 +141,9 @@ Les signatures figurant sur les pièces justificatives annexées aux actes et n�
 
 Les notaires tiennent un répertoire de tous les actes qu’ils reçoivent; celui-ci doit contenir le numéro d’ordre, la date, la nature et l’espèce de l’acte, les noms des parties et la mention de l’enregistrement; il est établi sur une formule fournie par l’enregistrement, visée, cotée et paraphée par le président du Tribunal de première instance et qui doit, dans les 15 jours suivant l’expiration de chaque trimestre, être présentée au receveur de l’enregistrement et visée par lui.
 
-### Art. 29 Remplacement d’un notaire <a id="art-29"></a>
+### Art. 29(10) Remplacement d’un notaire <a id="art-29"></a>
 
-Quand, par suite de décès, de démission ou pour tout autre motif, un notaire cesse de remplir ses fonctions, le Conseil d’Etat, après avoir pris l’avis dudit notaire ou de ses ayants droit, désigne un autre notaire pour la garde de ses minutes et répertoires.
+Quand, par suite de décès, de démission ou pour tout autre motif, un notaire cesse de remplir ses fonctions, le département, après avoir pris l'avis dudit notaire ou de ses ayants droit, désigne un autre notaire pour la garde de ses minutes et répertoires.
 
 ### Art. 30 Dépôt aux archives <a id="art-30"></a>
 
@@ -185,11 +185,11 @@ Les notaires peuvent exiger des parties le dépôt préalable d’une somme suff
 
 ### Art. 38 Nomination <a id="art-38"></a>
 
-Les notaires sont nommés par le Conseil d’Etat.
+1 Les notaires sont nommés par le Conseil d’Etat. 2 La nomination des notaires fait l’objet d’une publication dans la Feuille d’avis officielle. (10)
 
-### Art. 39 Inscription <a id="art-39"></a>
+### Art. 39(10) Inscription <a id="art-39"></a>
 
-Lorsque le Conseil d’Etat décide de procéder à la nomination d’un ou de plusieurs notaires, il est ouvert, pendant 15 jours au moins, une inscription à la chancellerie d’Etat; cette inscription est annoncée par la voie de la Feuille d’avis officielle.
+Lorsque le département décide de procéder à la nomination d'un ou de plusieurs notaires, il est ouvert, pendant 15 jours au moins, une inscription auprès du département; cette inscription est annoncée par la voie de la Feuille d'avis officielle.
 
 ### Art. 40 Conditions <a id="art-40"></a>
 
@@ -199,17 +199,21 @@ Pour pouvoir être nommé aux fonctions de notaire, il faut être citoyen suisse
 
 Les candidats aux fonctions de notaire sont soumis à un examen comportant une partie orale et une partie écrite et dont le programme ainsi que les modalités sont fixés par le règlement d’application.
 
-### Art. 42 Dispense <a id="art-42"></a>
+### Art. 41A(11) Commission d’examens <a id="art-41a"></a>
 
-Le Conseil d’Etat peut dispenser les magistrats du pouvoir judiciaire et les avocats ayant pratiqué pendant au moins 10 ans de tout ou partie des obligations de stage ou des épreuves imposées par les articles 40 à 41, à l’exception toutefois de la partie écrite de l’examen.
+Le Conseil d'Etat nomme les membres de la commission d'examens dont le tiers au moins sont des notaires. Elle comprend également un magistrat ou un ancien magistrat du pouvoir judiciaire.
+
+### Art. 42(10) Dispense <a id="art-42"></a>
+
+Le département peut dispenser les magistrats du pouvoir judiciaire et les avocats ayant pratiqué pendant au moins 10 ans de tout ou partie des obligations de stage ou des épreuves imposées par les articles 40 à 41, à l'exception toutefois de la partie écrite de l'examen.
 
 ### Art. 43 Emolument d’examen <a id="art-43"></a>
 
 Un émolument, dont le montant est fixé par le règlement d’application, doit être versé par le candidat préalablement à l’examen.
 
-### Art. 44 Choix des notaires <a id="art-44"></a>
+### Art. 44(10) Choix des notaires <a id="art-44"></a>
 
-Le Conseil d’Etat choisit, parmi les candidats remplissant les conditions requises, ceux qui lui paraissent les plus aptes à revêtir les fonctions de notaire.
+Le département choisit, parmi les candidats remplissant les conditions requises, ceux qui lui paraissent les plus aptes à revêtir les fonctions de notaire.
 
 ### Art. 45 Sûretés <a id="art-45"></a>
 
@@ -221,34 +225,34 @@ Le notaire doit, avant d’entrer en fonction, faire devant le Conseil d’Etat 
 
 ### Art. 47 Port du titre <a id="art-47"></a>
 
-1 Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le Conseil d’Etat. 2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende. (7)
+1 Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le département. (10) 2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende. (7)
 
-### Art. 48 Privation de fonctions <a id="art-48"></a>
+### Art. 48(10) Privation de fonctions <a id="art-48"></a>
 
-Le Conseil d’Etat peut priver un notaire de ses fonctions lorsqu’il constate, sur préavis de la commission de surveillance, que l’intéressé :
+1 Le département peut priver un notaire de ses fonctions lorsqu'il constate, sur préavis de la commission de surveillance, que l'intéressé :
 
 - a) ne remplit plus les conditions requises par l’article 40;
 - b) a fait l’objet d’une condamnation à une peine privative de liberté en raison de faits contraires à la probité et à l’honneur;
 - c) a fait l’objet d’un jugement de faillite ou d’un acte de défaut de biens;
-- d) n’est plus en mesure de remplir ses fonctions en raison de son état de santé.
+- d) n’est plus en mesure de remplir ses fonctions en raison de son état de santé. 2 Le dispositif de toute décision entrée en force privant un notaire de ses fonctions fait l’objet d’une publication dans la Feuille d’avis officielle.
 
 ## Chapitre VII Surveillance et discipline
 
 ### Art. 49 Contrôle <a id="art-49"></a>
 
-1 Le notaire a l’obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le département de la sécurité, de la police et de l’environnement(9) (ci-après : département).(3) 2 Les conclusions du rapport de la fiduciaire ou de l’expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l’alinéa 1. Tout changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3) 3 Le règlement d’application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité des fonds confiés au notaire. 4 Le notaire est tenu de fournir à l’organe de contrôle et, le cas échéant, à la commission de surveillance, les renseignements et documents requis par eux. De plus, il doit confirmer à l’organe de contrôle, qui en fait mention dans les conclusions de son rapport, que toutes les dettes exigibles dues par lui, à titre professionnel et privé, en capital et intérêts, ont été acquittées à la date de la rédaction desdites conclusions.(3) 5 La commission de surveillance peut ordonner le contrôle d’une étude lorsqu’elle estime que les circonstances le justifient. Ce contrôle peut porter sur les actes, procédures, registres, répertoires et archives de l’étude.(3)
+1 Le notaire a l'obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le département.(10) 2 Les conclusions du rapport de la fiduciaire ou de l’expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l’alinéa 1. Tout changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3) 3 Le règlement d’application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité des fonds confiés au notaire. 4 Le notaire est tenu de fournir à l’organe de contrôle et, le cas échéant, à la commission de surveillance, les renseignements et documents requis par eux. De plus, il doit confirmer à l’organe de contrôle, qui en fait mention dans les conclusions de son rapport, que toutes les dettes exigibles dues par lui, à titre professionnel et privé, en capital et intérêts, ont été acquittées à la date de la rédaction desdites conclusions.(3) 5 La commission de surveillance peut ordonner le contrôle d’une étude lorsqu’elle estime que les circonstances le justifient. Ce contrôle peut porter sur les actes, procédures, registres, répertoires et archives de l’étude.(3)
 
 ### Art. 50 Sanctions disciplinaires <a id="art-50"></a>
 
-1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d’une sanction disciplinaire pouvant consister, selon la gravité de l’infraction, dans l’avertissement, le blâme, la suspension pour un an au plus ou la destitution. L’amende jusqu’à 20 000 F peut aussi être prononcée; elle peut être cumulée avec une autre sanction. 2 C’est sans préjudice des sanctions encourues en cas d’infractions pénales ou fiscales. (7) 3 Les sanctions disciplinaires peuvent être encourues en raison d’un comportement extérieur à l’exercice de la profession, dans la mesure où il affecte l’honorabilité ou la dignité de l’intéressé.
+1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d’une sanction disciplinaire pouvant consister, selon la gravité de l’infraction, dans l’avertissement, le blâme, la suspension pour un an au plus ou la destitution. L’amende jusqu’à 20 000 F peut aussi être prononcée; elle peut être cumulée avec une autre sanction. 2 C’est sans préjudice des sanctions encourues en cas d’infractions pénales ou fiscales. (7) 3 Les sanctions disciplinaires peuvent être encourues en raison d’un comportement extérieur à l’exercice de la profession, dans la mesure où il affecte l’honorabilité ou la dignité de l’intéressé. 4 Le dispositif de toute sanction disciplinaire entrée en force peut faire l’objet d’une publication dans la Feuille d’avis officielle; dans tous les cas, la destitution est publiée. (10)
 
-### Art. 51 Autorités de surveillance <a id="art-51"></a>
+### Art. 51(10) Autorités de surveillance <a id="art-51"></a>
 
-1 Les peines disciplinaires sont prononcées par le Conseil d’Etat sur le préavis qui lui en est donné par une commission de surveillance de 7 membres. 2 Cette commission comprend le chef du département qui la préside, 2 magistrats du pouvoir judiciaire et 2 autres membres, dont un notaire, tous choisis par le Conseil d’Etat, ainsi que 2 notaires élus par l’ensemble des notaires du canton. Sont désignés en même temps 6 suppléants, nommés de la même manière que les membres titulaires. 3 La commission est nommée pour une période de 4 ans.
+1 Les peines disciplinaires sont prononcées par le département sur le préavis qui lui en est donné par une commission de surveillance de 7 membres. 2 Cette commission comprend 3 magistrats du pouvoir judiciaire et 2 autres membres, dont 1 notaire, tous choisis par le Conseil d'Etat, ainsi que 2 notaires élus par l'ensemble des notaires du canton. Sont désignés en même temps 7 suppléants, nommés de la même manière que les membres titulaires. La commission de surveillance désigne elle-même son président. 3 La commission siège à huis clos. (11) 4 Lorsqu’elle formule un préavis, la commission de surveillance se prononce au sujet de l’opportunité ou non de la publication des décisions du département dans la Feuille d’avis officielle.
 
 ### Art. 52(3) Saisine de la commission <a id="art-52"></a>
 
-1 La commission est convoquée par le Conseil d’Etat lorsque celui-ci a des raisons de craindre qu’un notaire a manqué à ses obligations, notamment suite à une dénonciation émanant d’un lésé, d’une autorité judiciaire ou administrative, d’un membre de la commission ou de la Chambre des notaires. Son instruction peut s’étendre à d’autres faits que ceux dont elle a été saisie. 2 La commission ne peut valablement délibérer que si 4 membres ou suppléants au moins sont présents. Le notaire mis en cause doit être entendu ou avoir été dûment appelé.
+1 La commission de surveillance est convoquée par le département lorsque celui-ci a des raisons de craindre qu'un notaire a manqué à ses obligations, notamment suite à une dénonciation émanant d'un lésé, d'une autorité judiciaire ou administrative, d'un membre de la commission de surveillance ou de la Chambre des notaires. Son instruction peut s'étendre à d'autres faits que ceux dont elle a été saisie.(10) 2 La commission ne peut valablement délibérer que si 4 membres ou suppléants au moins sont présents. Le notaire mis en cause doit être entendu ou avoir été dûment appelé.
 
 ### Art. 53 Récusation <a id="art-53"></a>
 
@@ -264,15 +268,15 @@ La poursuite disciplinaire se prescrit par 7 ans.
 
 ### Art. 56 Procédure <a id="art-56"></a>
 
-La commission peut ordonner des mesures probatoires et charger de l’instruction un ou plusieurs de ses membres.
+1 La commission peut ordonner des mesures probatoires et charger de l’instruction un ou plusieurs de ses membres. 2 La loi sur la procédure administrative, du 12 septembre 1985, s’applique au présent chapitre, dans la mesure où ce dernier n’y déroge pas. (10)
 
-### Art. 57 Mesures provisionnelles <a id="art-57"></a>
+### Art. 57(10) Suspension provisoire <a id="art-57"></a>
 
-1 En cas d’urgence, le Conseil d’Etat peut suspendre provisoirement un notaire de ses fonctions. (3) 2 La commission est informée de la mesure prise et convoquée à bref délai. Après avoir donné à l’intéressé l’occasion d’être entendu, elle peut, le cas échéant, proposer au Conseil d’Etat de rapporter la suspension provisoire.
+1 En cas d'urgence, le département peut suspendre provisoirement un notaire de ses fonctions. 2 La commission de surveillance est informée de la mesure prise et convoquée à bref délai. Après avoir donné à l'intéressé l'occasion d'être entendu, elle peut, le cas échéant, proposer au département de lever la suspension provisoire.
 
-### Art. 58 Préavis <a id="art-58"></a>
+### Art. 58(10) Préavis <a id="art-58"></a>
 
-Une fois l’enquête terminée, le préavis motivé de la commission est transmis au Conseil d’Etat, qui le communique au notaire intéressé. Ce dernier a la faculté de s’exprimer à ce sujet avant que la décision ne soit prise.
+Une fois l'enquête terminée, le préavis motivé de la commission de surveillance est transmis au département, qui le communique au notaire intéressé. Ce dernier a la faculté de s'exprimer à ce sujet avant que la décision ne soit prise.
 
 ### Art. 59 Effets de la suspension <a id="art-59"></a>
 
@@ -316,3 +320,9 @@ Modifications :
 | 7. n. : 47/2; n.t. : 50/2, 55 | 17.11.2006 | 27.01.2007 |
 | 8. n.t. : 9/1 | 24.01.2008 | 01.07.2008 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 18.05.2010 | 18.05.2010 |
+| 10. n. : 38/2, 50/4, 56/2; | 02.07.2010 | 31.08.2010 |
+
+n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
+
+| 11. n. : 41A; n.t. : 51/3 | 02.07.2010 | 31.08.2010 |
+|---|---|---|

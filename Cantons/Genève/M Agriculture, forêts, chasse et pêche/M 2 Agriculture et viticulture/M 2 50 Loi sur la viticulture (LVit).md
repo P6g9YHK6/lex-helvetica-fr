@@ -4,7 +4,7 @@ nr: "M 2 50"
 title: "Loi sur la viticulture"
 short: "LVit"
 link: "https://www.lexfind.ch/fe/de/tol/31692"
-version_date: "2008-11-11"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -55,7 +55,7 @@ Le département chargé de la santé a pour compétences :
 
 ### Art. 6 Compétences de l’Interprofession <a id="art-6"></a>
 
-1 L’Interprofession est un organe consultatif de droit privé, habilité à formuler des propositions. 2 Le Conseil d’Etat peut lui confier des tâches spécifiques en matière de viticulture. Lorsque tel est le cas, les représentants de l’Interprofession sont soumis à la loi concernant les membres des commissions officielles, du 24 septembre 1965.
+1 L’Interprofession est un organe consultatif de droit privé, habilité à formuler des propositions. 2 Le Conseil d’Etat peut lui confier des tâches spécifiques en matière de viticulture. Lorsque tel est le cas, les représentants de l'Interprofession sont soumis à la loi sur les commissions officielles, du 18 septembre 2009.(4)
 
 ### Art. 7 Définitions <a id="art-7"></a>
 
@@ -229,3 +229,4 @@ n.t. : 2/1, 23/1, 24/1, 25, 27; a. : 5
 | 2. n.t. : 32/3; a. : 33/2 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3/d) | 11.11.2008 | 11.11.2008 |
+| 4. n.t. : 6/2 | 02.07.2010 | 31.08.2010 |

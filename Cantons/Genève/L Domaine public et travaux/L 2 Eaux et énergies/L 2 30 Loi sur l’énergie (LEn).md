@@ -4,7 +4,7 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2010-08-05"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -69,7 +69,7 @@ Les fournisseurs et consommateurs publics ou privés ainsi que les distributeurs
 
 ### Art. 9(8) Protection des informations <a id="art-9"></a>
 
-Les personnes dont l’autorité compétente s’assure la collaboration doivent observer le secret sur les renseignements dont elles acquièrent la connaissance en fournissant cette collaboration dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, s’oppose à leur communication.
+Les personnes dont l’autorité compétente s’assure la collaboration doivent observer le secret sur les renseignements dont elles acquièrent la connaissance en fournissant cette collaboration dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre 2001, s’oppose à leur communication.
 
 ### Art. 10(4) Conception générale <a id="art-10"></a>
 
@@ -134,7 +134,7 @@ Chaleur 1 Le calcul annuel de l'indice de dépense de chaleur est obligatoire po
 
 - a) une évaluation de la consommation et de l'utilisation de l'énergie électrique pour les bâtiments existants;
 - b) d'éviter pour les bâtiments existants que le non-assujettissement au décompte conduise à une augmentation à cette fin de la consommation d'électricité;
-- c) de fixer des objectifs pour les bâtiments à construire. 8 Chaque fois que cela est possible, les autorités compétentes fixent, par voie législative ou réglementaire, pour les divers types de bâtiments, neufs ou déjà construits, les indices de dépense d'électricité, ainsi que leur modalité d'application, notamment en ce qui concerne les communs d'immeuble. Certificats énergétiques 9 Lors d'un projet de rénovation, de construction ou d'extension de bâtiments conformes à un standard de haute performance énergétique, le requérant en autorisation de construire remet à l'autorité compétente avant l'ouverture des travaux un certificat énergétique calculé. Ce dernier est actualisé et remis à l'autorité compétente lors de la réception de l'ouvrage et des installations. 10 Pour les bâtiments et installations ayant fait l'objet d'un contrôle conformément à l'article 14, alinéa 3, de la présente loi, un certificat énergétique mesuré est établi aux frais du propriétaire et est fourni à l'autorité compétente en même temps que les documents permettant à cette dernière de contrôler le respect des prescriptions énergétiques applicables.
+- c) de fixer des objectifs pour les bâtiments à construire. 8 Chaque fois que cela est possible, les autorités compétentes fixent, par voie législative ou réglementaire, pour les divers types de bâtiments, neufs ou déjà construits, les indices de dépense d'électricité, ainsi que leur modalité d'application, notamment en ce qui concerne les communs d'immeuble. 9 Lors d'un projet de rénovation, de construction ou d'extension de bâtiments conformes à un standard de haute performance énergétique, le requérant en autorisation de construire remet à l'autorité compétente avant l'ouverture des travaux un certificat énergétique calculé. Ce dernier est actualisé et remis à l'autorité compétente lors de la réception de l'ouvrage et des installations. 10 Pour les bâtiments et installations ayant fait l'objet d'un contrôle conformément à l'article 14, alinéa 3, de la présente loi, un certificat énergétique mesuré est établi aux frais du propriétaire et est fourni à l'autorité compétente en même temps que les documents permettant à cette dernière de contrôler le respect des prescriptions énergétiques applicables.
 
 ### Art. 15D(10) Installation productrice d’électricité <a id="art-15d"></a>
 
@@ -318,3 +318,6 @@ n.t. : 4/2, 6/3, 15B/2-3, 21A, 24
 | 10. n. : 3/2, 15D, 22/3, 22/4, 26; | 07.03.2010 | 05.08.2010 |
 
 n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. V; a. : 6A/3, 6A/4, 22I/2
+
+| 11. n.t. : rectification selon 7C/1, B 2 05 (9) | 31.08.2010 | 31.08.2010 |
+|---|---|---|

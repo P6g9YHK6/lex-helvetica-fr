@@ -4,7 +4,7 @@ nr: "I 2 12"
 title: "Loi sur les agentes et agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -27,11 +27,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 La présente loi est applicable aux agents intermédiaires exerçant l’une ou l’autre des professions suivantes et répondant aux définitions de la présente loi :
 
 - a) agents en fonds de commerce;
-- b) agents de renseignements (agents de renseignements commerciaux et détectives privés). 2 Le Conseil d’Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu’il soit constamment tenu à jour et publié chaque année par les soins du département de la sécurité, de la police et de l’environnement(9) (ci‑après : département).
+- b) agents de renseignements (agents de renseignements commerciaux et détectives privés). 2 Le département de la sécurité, de la police et de l’environnement (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.(10)
 
 ### Art. 2 Principe de l’autorisation <a id="art-2"></a>
 
-1 Nul ne peut exercer, dans le canton de Genève, l’une des professions d’agents intermédiaires, mentionnées à l’article 1, sans être au bénéfice d’une autorisation préalable délivrée par le Conseil d’Etat. 2 L’autorisation est personnelle et incessible. 3 Elle ne peut être délivrée qu’à une personne physique. 4 Lorsqu’une personne morale ou une entité juridique veut exploiter une des agences soumises aux dispositions de la présente loi, l’autorisation est délivrée à un directeur ayant les pouvoirs nécessaires pour, d’une part, représenter l’agence et l’engager envers les tiers et, d’autre part, la diriger. Ce directeur doit remplir toutes les conditions prévues par la loi et le règlement d’application.
+1 Nul ne peut exercer, dans le canton de Genève, l'une des professions d'agents intermédiaires, mentionnées à l'article 1, sans être au bénéfice d'une autorisation préalable délivrée par le département.(10) 2 L’autorisation est personnelle et incessible. 3 Elle ne peut être délivrée qu’à une personne physique. 4 Lorsqu’une personne morale ou une entité juridique veut exploiter une des agences soumises aux dispositions de la présente loi, l’autorisation est délivrée à un directeur ayant les pouvoirs nécessaires pour, d’une part, représenter l’agence et l’engager envers les tiers et, d’autre part, la diriger. Ce directeur doit remplir toutes les conditions prévues par la loi et le règlement d’application.
 
 ### Art. 3 Refus de l’autorisation <a id="art-3"></a>
 
@@ -45,7 +45,7 @@ L’autorisation est refusée :
 
 ### Art. 4 Retrait de l’autorisation <a id="art-4"></a>
 
-1 Le Conseil d’Etat prononce le retrait de l’autorisation lorsque les conditions auxquelles la loi et le règlement subordonnent l’octroi de cette autorisation ne sont plus remplies. 2 De même, le retrait peut être prononcé temporairement ou définitivement, en cas d’infraction à l’une quelconque des dispositions de la présente loi ou de son règlement d’application.
+1 Le département prononce le retrait de l'autorisation lorsque les conditions auxquelles la présente loi et son règlement d’exécution subordonnent l'octroi de cette autorisation ne sont plus remplies.(10) 2 De même, le retrait peut être prononcé temporairement ou définitivement, en cas d’infraction à l’une quelconque des dispositions de la présente loi ou de son règlement d’application.
 
 ### Art. 5 Protection des agents intermédiaires autorisés <a id="art-5"></a>
 
@@ -59,6 +59,10 @@ L’autorisation est refusée :
 
 Celui qui, étant inscrit au tableau officiel d’une profession d’agents intermédiaires, se rend coupable d’un manquement à ses devoirs professionnels, est passible des sanctions disciplinaires prévues par la présente loi, sans préjudice des peines qu’il peut encourir en raison d’infractions à la présente loi et à son règlement d’application.
 
+### Art. 6A(11) Commission de taxation <a id="art-6a"></a>
+
+Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal de première instance qui la préside, d'un représentant du département et d'un représentant de la profession entrant en considération (agents de fonds de commerce ou agents de renseignements).
+
 ## Chapitre II Profession d’agent en fonds de commerce
 
 ### Art. 7 Définition <a id="art-7"></a>
@@ -67,23 +71,23 @@ L’agent intermédiaire en fonds de commerce est celui qui fait profession de s
 
 ### Art. 8 Garanties <a id="art-8"></a>
 
-1 L’agent intermédiaire en fonds de commerce ne peut exercer sa profession sans fournir une garantie de 10 000 F, constituée soit en espèces, soit sous forme d’un cautionnement solidaire souscrit par une banque agréée par le Conseil d’Etat, soit sous forme d’une assurance-cautionnement contractée auprès d’une compagnie d’assurance ou d’une société professionnelle ou mutuelle agréée par le Conseil d’Etat; dans ces deux derniers cas, l’assuré doit justifier en tout temps du paiement de la prime pour l’année en cours et pour l’année suivante. 2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
+1 L'agent intermédiaire en fonds de commerce ne peut exercer sa profession sans fournir une garantie de 10 000 F, constituée soit en espèces, soit sous forme d'un cautionnement solidaire souscrit par une banque agréée par le département, soit sous forme d'une assurance-cautionnement contractée auprès d'une compagnie d'assurance ou d'une société professionnelle ou mutuelle agréée par le département; dans ces deux derniers cas, l'assuré doit justifier en tout temps du paiement de la prime pour l'année en cours et pour l'année suivante.(10) 2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
 
-### Art. 9 Agent d’affaires <a id="art-9"></a>
+### Art. 9(10) Agent d’affaires <a id="art-9"></a>
 
-Les agents d’affaires dûment autorisés par le Conseil d’Etat, qui désirent exercer également la profession d’agent intermédiaire en fonds de commerce, sont dispensés de l’obligation de solliciter une autorisation.
+Les agents d'affaires dûment autorisés par le département qui désirent exercer également la profession d'agent intermédiaire en fonds de commerce sont dispensés de l'obligation de solliciter une autorisation.
 
 ### Art. 10 Commission de surveillance <a id="art-10"></a>
 
 1 Les agents en fonds de commerce sont soumis, sans préjudice des règles de droit commun, à la surveillance d’une commission de 5 membres, comprenant : Composition
 
 - a) le conseiller d’Etat chargé du département ou son délégué, qui la préside;
-- b) un juge au Tribunal de première instance, désigné par le tribunal;
-- c) trois autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont un nommé par le Conseil d’Etat et deux par l’ensemble des agents d’affaires et des agents en fonds de commerce. 2 Il est désigné en outre deux suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce, dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agents en fonds de commerce et des agents d’affaires. 3 Les membres indiqués sous lettre c sont élus pour quatre ans dès le 1 er mars de l’année qui suit celle du renouvellement du Grand Conseil et du Conseil d’Etat (2) et sont immédiatement rééligibles. Le règlement d’application fixe la procédure relative à leur élection.
+- b) 1 juge au Tribunal de première instance, désigné par le tribunal;
+- c) 3 autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont 1 nommé par le Conseil d’Etat et 2 par l’ensemble des agents d’affaires et des agents en fonds de commerce. 2 Il est désigné en outre 2 suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce, dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agents en fonds de commerce et des agents d’affaires. 3 Le règlement d'exécution fixe la procédure relative à l'élection des 2 membres titulaires et d'un membre suppléant par l'ensemble des agents en fonds de commerce et des agents d'affaires.(11)
 
 ### Art. 11 Séances <a id="art-11"></a>
 
-1 La commission de surveillance ne peut siéger valablement que lorsque trois de ses membres au moins sont présents. 2 Les cas de récusation sont les mêmes que ceux prévus dans la loi sur l’organisation judiciaire pour la récusation des juges. 3 La commission est convoquée dans le plus bref délai par le conseiller d’Etat chargé du département toutes les fois qu’il le juge nécessaire, ou lorsqu’il est saisi d’une plainte écrite et motivée, ou encore à la demande d’un membre de la commission.
+1 La commission de surveillance ne peut siéger valablement que lorsque trois de ses membres au moins sont présents. 2 La commission est convoquée dans le plus bref délai par le conseiller d’Etat chargé du département toutes les fois qu’il le juge nécessaire, ou lorsqu’il est saisi d’une plainte écrite et motivée, ou encore à la demande d’un membre de la commission.(11)
 
 ### Art. 12 Compétences <a id="art-12"></a>
 
@@ -92,7 +96,7 @@ Les agents d’affaires dûment autorisés par le Conseil d’Etat, qui désiren
 - a) l’avertissement, oral ou écrit;
 - b) le blâme écrit;
 - c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation pour une durée de 3 mois à 3 ans;
-- d) la destitution, c’est-à-dire le retrait définitif de l’autorisation. 3 Aucune sanction ne peut être prononcée contre le fautif sans que celui-ci ait été entendu ou dûment convoqué. 4 La suspension et la destitution sont subordonnées à ratification par le Conseil d’Etat. 5 Elles sont publiées dans la Feuille d’avis officielle.
+- d) la destitution, c’est-à-dire le retrait définitif de l’autorisation. 3 Aucune sanction ne peut être prononcée contre le fautif sans que celui-ci ait été entendu ou dûment convoqué. 4 La suspension et la destitution sont subordonnées à ratification par le département. (10) 5 Elles sont publiées dans la Feuille d’avis officielle.
 
 ## Chapitre III Agents de renseignements
 
@@ -115,7 +119,7 @@ Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un 
 - a) l’avertissement, oral ou écrit;
 - b) le blâme écrit;
 - c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation, pour une durée de 3 mois à 3 ans;
-- d) la destitution, c’est-à-dire le retrait définitif de l’autorisation. 3 Aucune sanction ne peut être prononcée sans que le fautif ait été préalablement entendu par le conseiller d’Etat chargé du département ou dûment convoqué par ce dernier. 4 La suspension et la destitution sont subordonnées à ratification par le Conseil d’Etat. Elles sont publiées dans la Feuille d’avis officielle.
+- d) la destitution, c’est-à-dire le retrait définitif de l’autorisation. 3 Aucune sanction ne peut être prononcée sans que le fautif ait été préalablement entendu par le conseiller d’Etat chargé du département ou dûment convoqué par ce dernier. 4 La suspension et la destitution sont publiées dans la Feuille d'avis officielle, une fois entrées en force. (10)
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -145,3 +149,7 @@ Modifications :
 | 7. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |
 | 8. n.t. : 5/1 | 17.11.2006 | 27.01.2007 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 18.05.2010 | 18.05.2010 |
+| 10. n.t. : 1/2, 2/1, 4/1, 8/1, 9, 12/4, 16/4 | 02.07.2010 | 31.08.2010 |
+| 11. n. : 6A; | 02.07.2010 | 31.08.2010 |
+
+n.t. : 10/3; a. : 11/2 (d. : 11/3 >> 11/2)

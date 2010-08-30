@@ -4,7 +4,7 @@ nr: "M 4 06"
 title: "Loi sur la pêche"
 short: "LPêche"
 link: "https://www.lexfind.ch/fe/de/tol/31307"
-version_date: "2009-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -306,14 +306,13 @@ Le Conseil d’Etat peut restreindre ou interdire la vente de poissons :
 
 ### Art. 51(2) Composition <a id="art-51"></a>
 
-1 Il est créé une commission de la pêche, dont les membres sont nommés pour une période de 4 ans, au début de chaque législature, à raison d’un représentant par parti siégeant au Grand Conseil et élu par lui et de 14 représentants nommés par le Conseil d’Etat. 2 Les membres nommés par le Conseil d’Etat doivent comprendre :
+1 Il est créé une commission de la pêche, dont les membres sont nommés à raison d’un représentant par parti siégeant au Grand Conseil et élu par lui et de 13 représentants nommés par le Conseil d’Etat, l’effectif total de la commission ne devant en aucun cas dépasser 20 membres.(5) 2 Les membres nommés par le Conseil d’Etat doivent comprendre :
 
-- a) 8 représentants des pêcheurs sportifs;
-- b) 1 représentant des pêcheurs professionnels;
-- c) 1 représentant des Service industriels de Genève;
-- d) 2 représentants des milieux de protection de la nature;
-- e) 1 représentant des milieux universitaires concernés;
-- f) 1 représentant des agriculteurs. 3 Le Conseil d’Etat s’assure que les pêcheurs sportifs représentent équitablement les diverses conceptions en matière de pêche. 4 Les membres de la commission doivent être domiciliés dans le canton de Genève. Par ailleurs, les représentants de pêcheurs sportifs doivent être titulaires d’un permis de pêche depuis 5 ans et être membres d’une société de pêche.
+- a) au maximum 8 représentants des pêcheurs; (5)
+- b) 1 représentant des Service industriels de Genève;(5)
+- c) 2 représentants des milieux de protection de la nature; (5)
+- d) 1 représentant des milieux universitaires concernés;(5)
+- e) 1 représentant des agriculteurs.(5) 3 Le Conseil d’Etat s’assure que les pêcheurs sportifs représentent équitablement les diverses conceptions en matière de pêche. 4 Les membres de la commission doivent être domiciliés dans le canton de Genève. Par ailleurs, les représentants de pêcheurs sportifs doivent être titulaires d’un permis de pêche depuis 5 ans et être membres d’une société de pêche.
 
 ### Art. 52(2) Compétences <a id="art-52"></a>
 
@@ -417,3 +416,6 @@ n.t. : 4/a, 7/3, 10/3, 18/1, 24/1, 25, 36/2, 36/4, chap. VII, 51-52
 | 3. n.t. : 59, 59A | 11.06.1999 | 01.01.2000 |
 |---|---|---|
 | 4. n.t. : 59 | 18.09.2008 | 01.01.2009 |
+| 5. n.t. : 51/1, 51/2a; | 02.07.2010 | 31.08.2010 |
+
+a. : 51/2b (d. : 51/2c-f >> 51/2b-e)

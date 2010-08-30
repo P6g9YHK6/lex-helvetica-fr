@@ -4,7 +4,7 @@ nr: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 short: "LCCDB"
 link: "https://www.lexfind.ch/fe/de/tol/31691"
-version_date: "2008-11-11"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -42,11 +42,11 @@ La présente loi a pour but d’instituer une commission consultative de la dive
 
 ## Art. 4 Composition et présidence <a id="art-4"></a>
 
-1 Le Conseil d’Etat désigne le président de la commission. 2 Les membres de la commission sont nommés pour une période de 4 ans, au début de chaque législature, à raison d’un représentant par parti siégeant au Grand Conseil et désigné par lui et de 15 représentants nommés par le Conseil d’Etat. 3 Les membres nommés par le Conseil d’Etat doivent comprendre :
+1 Le Conseil d’Etat désigne le président de la commission. 2 Les membres de la commission sont nommés à raison d’un représentant par parti siégeant au Grand Conseil et désigné par lui et de 13 représentants nommés par le Conseil d’Etat, l’effectif total de la commission ne devant en aucun cas dépasser 20 membres.(3) 3 Les membres nommés par le Conseil d’Etat doivent comprendre :
 
 - a) 3 représentants des milieux de protection de la nature, dont un membre de la commission constitutionnelle de la faune;
-- b) 3 spécialistes de la flore, de la faune, ainsi que des sites et biotopes;
-- c) 3 représentants des milieux agricoles;
+- b) au maximum 3 spécialistes de la flore, de la faune, ainsi que des sites etbiotopes; (3)
+- c) au maximum 3 représentants des milieux agricoles;(3)
 - d) 1 représentant de l’Association des communes genevoises;
 - e) 1 représentant des milieux cynégétiques;
 - f) 1 représentant des milieux de protection des animaux, membre de la commission constitutionnelle de la faune;
@@ -88,3 +88,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (5) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5/3) | 11.11.2008 | 11.11.2008 |
+| 3. n.t. : 4/2, 4/3b, 4/3c | 02.07.2010 | 31.08.2010 |

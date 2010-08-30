@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2010-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -332,7 +332,7 @@ Les membres du conseil d’administration, quel que soit le mode de leur nominat
 
 ### Art. 44(4) Secret de fonction <a id="art-44"></a>
 
-1 Les membres du conseil d’administration, la direction et les membres du personnel des EPI sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 6 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+1 Les membres du conseil d’administration, la direction et les membres du personnel des EPI sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 6 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
 
 ### Art. 45(4) Biens et revenus <a id="art-45"></a>
 
@@ -371,7 +371,7 @@ Les membres du conseil d’administration, quel que soit le mode de leur nominat
 - c) 1 représentant des personnes handicapées;
 - d) 3 représentants responsables de l'accueil ou de l'hébergement au sein des établissements représentatifs des différents types de handicaps;
 - e) 2 représentants des services d'aide, de soins et d'accompagnement à domicile;
-- f) 2 personnes dont les compétences sont utiles au travail de la commission. 2 Les membres de la commission d'indication sont nommés par le Conseil d'Etat par période de quatre ans. 3 Le secrétariat de la commission est assuré par le département.
+- f) 2 personnes dont les compétences sont utiles au travail de la commission. 2 Les membres de la commission sont nommés par le Conseil d’Etat. (10) 3 Le secrétariat de la commission est assuré par le département.
 
 ### Art. 49(6) Compétences de la commission d'indication <a id="art-49"></a>
 
@@ -384,7 +384,7 @@ Les membres du conseil d’administration, quel que soit le mode de leur nominat
 
 ### Art. 49A(6) Fonctionnement de la commission d'indication <a id="art-49a"></a>
 
-1 La commission d'indication exerce en toute indépendance les compétences que la présente loi lui confère. 2 Le Conseil d'Etat définit la procédure de fonctionnement de la commission d'indication en fonction du type de prestations fourni par les établissements. 3 Un avis médical extérieur peut être demandé par la commission d'indication. 4 Dans les limites de son budget de fonctionnement, la commission d'indication peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts. 5 Les dispositions de la loi concernant les membres des commissions officielles, du 24 septembre 1965, sont applicables pour le surplus.
+1 La commission d'indication exerce en toute indépendance les compétences que la présente loi lui confère. 2 Le Conseil d'Etat définit la procédure de fonctionnement de la commission d'indication en fonction du type de prestations fourni par les établissements. 3 Un avis médical extérieur peut être demandé par la commission d'indication. 4 Dans les limites de son budget de fonctionnement, la commission d'indication peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts.
 
 ## Chapitre VIII(4) Contentieux
 
@@ -483,3 +483,5 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 |---|---|---|
 | 8. n. : 24/5, 59C; n.t. : 24/2 | 14.11.2008 | 13.01.2009 |
 | 9. n.t. : 8/2 | 14.11.2008 | 01.01.2010 |
+| 10. n.t. : 48A/2; a. : 49A/5 | 02.07.2010 | 31.08.2010 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (44/1) | 31.08.2010 | 31.08.2010 |

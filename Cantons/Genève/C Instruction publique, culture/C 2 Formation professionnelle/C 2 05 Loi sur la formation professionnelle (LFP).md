@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -505,7 +505,7 @@ L’organisation du conseil interprofessionnel pour la formation est précisée 
 
 ### Art. 78 Commissions de formation professionnelle <a id="art-78"></a>
 
-1 Après consultation du conseil interprofessionnel pour la formation, il est institué une commission de formation professionnelle par profession ou champ professionnel. 2 Les commissions de formation professionnelle ont pour tâche de veiller au bon fonctionnement de la formation professionnelle, dans l’ensemble des filières aux niveaux secondaire et tertiaire non universitaire, et de faire toutes les propositions nécessaires à son développement et à son amélioration. 3 L’organisation des commissions de formation professionnelle est définie par voie réglementaire.
+1 Après consultation du conseil interprofessionnel pour la formation, il est institué une commission de formation professionnelle par profession ou champ professionnel, dont les membres sont nommés par le Conseil d'Etat.(8) 2 Les commissions de formation professionnelle ont pour tâche de veiller au bon fonctionnement de la formation professionnelle, dans l’ensemble des filières aux niveaux secondaire et tertiaire non universitaire, et de faire toutes les propositions nécessaires à son développement et à son amélioration. 3 L’organisation des commissions de formation professionnelle est définie par voie réglementaire.
 
 ### Art. 79 Attributions des commissions de formation professionnelle <a id="art-79"></a>
 
@@ -524,14 +524,11 @@ Afin de promouvoir une formation professionnelle de qualité et de renforcer la 
 
 ### Art. 80 Composition des commissions de formation professionnelle <a id="art-80"></a>
 
-1 Les commissions de formation professionnelle comprennent en nombre égal des personnes représentant les associations professionnelles d'employeurs et d'employeuses, de travailleurs et de travailleuses de la profession ou des diverses professions concernées, ainsi que des personnes représentant le département. 2 Les commissions de formation professionnelle désignent pour 2 ans leur président ou présidente et leur vice-président ou vice-présidente, choisis alternativement parmi les personnes représentant les associations professionnelles des employeurs et des employeuses ainsi que des travailleurs et des travailleuses de la profession ou des diverses professions concernées. 3 Les membres des commissions de formation professionnelle sont nommés pour 4 ans par le département. Les représentants des employeurs et des employeuses ainsi que des travailleurs et des travailleuses sont proposés par les associations professionnelles intéressées. 4 En cas de désaccord, l’office demande au conseil interprofessionnel pour la formation de donner son préavis sur la répartition des sièges en tenant compte de la représentativité des associations professionnelles.
+1 Les commissions de formation professionnelle comprennent en nombre égal des personnes représentant les associations professionnelles d'employeurs et d'employeuses, de travailleurs et de travailleuses de la profession ou des diverses professions concernées, ainsi que des personnes représentant le département. 2 Les commissions de formation professionnelle désignent pour 2 ans leur président ou présidente et leur vice-président ou vice-présidente, choisis alternativement parmi les personnes représentant les associations professionnelles des employeurs et des employeuses ainsi que des travailleurs et des travailleuses de la profession ou des diverses professions concernées. 3 Les représentants des employeurs et des employeuses ainsi que des travailleurs et des travailleuses sont proposés par les associations professionnelles intéressées. 4 En cas de désaccord, l’office demande au conseil interprofessionnel pour la formation de donner son préavis sur la répartition des sièges en tenant compte de la représentativité des associations professionnelles.
 
 ### Art. 81 Membres des commissions de formation professionnelle <a id="art-81"></a>
 
-1 Les membres des commissions de formation professionnelle (ci-après : commissions) doivent remplir les conditions suivantes :
-
-- a) présenter toutes les garanties de moralité;
-- b) être qualifiés pour cette fonction. 2 Le département peut révoquer les membres qui ne remplissent pas les devoirs découlant de la présente loi. 3 En cas de besoin, l’office peut remplacer un membre pour la période administrative en cours sur proposition de l’association professionnelle concernée. 4 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. 5 Les membres des commissions reçoivent des jetons de présence dont le montant est fixé par le Conseil d’Etat.
+1 Les membres des commissions de formation professionnelle (ci-après : commissions) doivent remplir les conditions posées par la loi sur les commissions officielles, du 18 septembre 2009, et en outre présenter toute garantie de moralité.(8) 2 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. (8)
 
 ### Art. 82 Commission de validation des acquis <a id="art-82"></a>
 
@@ -852,3 +849,6 @@ n.t. : titre VII, chap. II du titre VII, 60/1; Remplacement de « fonds » par �
 | 6. n.t. : annexe : 100/c, 117/1c | 27.09.2009 | 01.01.2010 |
 |---|---|---|
 | 7. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
+| 8. n.t. : 78/1, 81/1; | 02.07.2010 | 31.08.2010 |
+
+a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)

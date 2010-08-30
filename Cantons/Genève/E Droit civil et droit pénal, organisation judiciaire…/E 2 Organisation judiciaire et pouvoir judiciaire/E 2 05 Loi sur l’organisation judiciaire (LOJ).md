@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2010-06-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -445,7 +445,7 @@ Le Tribunal administratif connaît en instance unique des contestations prévues
 
 #### Art. 56E(116) Droit de rectification des institutions <a id="art-56e"></a>
 
-Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 38 de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
+Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 38 de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(153), du 5 octobre 2001.
 
 #### Art. 56F(145) Plénum et section <a id="art-56f"></a>
 
@@ -1060,6 +1060,10 @@ En cas d’empêchement ou de récusation, le procureur général est remplacé 
 
 Si la procédure a été ouverte sur une dénonciation, l’auteur de cette dernière est avisé de la suite qui lui a été donnée. Il n’a pas accès au dossier et il ne lui est pas donné connaissance des considérants de la décision.
 
+#### Art. 149G(152) Commission de taxation <a id="art-149g"></a>
+
+Le Conseil d'Etat nomme une commission de taxation composée du président du Tribunal de première instance, qui la préside, de 2 membres titulaires et de 2 suppléants, lesquels sont nommés par le Conseil d'Etat.Un membre titulaire et un suppléant doivent être pris parmi les huissiers judiciaires. En cas d'empêchement ou de récusation, le président du tribunal est remplacé par un autre juge de ce tribunal, les membres nommés par le Conseil d'Etat par leurs suppléants.
+
 #### Art. 150(25) Règlements <a id="art-150"></a>
 
 Le Conseil d’Etat fixe par règlement :
@@ -1169,11 +1173,11 @@ Avant d'entrer en fonction, le médiateur civil prête devant le Conseil d'Etat 
 
 #### Art. 161G(128) Commission de préavis <a id="art-161g"></a>
 
-1 Le Conseil d'Etat instaure une commission composée de sept membres : un représentant du département chargé de la justice, deux magistrats ou anciens magistrats du pouvoir judiciaire désignés par la commission de gestion du pouvoir judiciaire et quatre autres membres médiateurs désignés par le Conseil d'Etat. 2 La commission est nommée pour une période de quatre ans. 3 La commission est compétente pour donner un préavis au Conseil d'Etat sur :
+1 Le Conseil d'Etat instaure une commission composée de sept membres : un représentant du département chargé de la justice, deux magistrats ou anciens magistrats du pouvoir judiciaire désignés par la commission de gestion du pouvoir judiciaire et quatre autres membres médiateurs désignés par le Conseil d'Etat. 2 (152) 3 La commission est compétente pour donner un préavis au Conseil d'Etat sur :
 
 - a) l'inscription, la mise à jour et la radiation des médiateurs et des institutions de médiation aux tableaux des médiateurs;
 - b) la conformité des règles de déontologie des institutions à celles énoncées aux articles 158 à 160 et 161C à 161E;
-- c) une éventuelle sanction disciplinaire. 4 Lors d'une demande d'inscription, la commission examine si le médiateur ou l'institution remplit les conditions énumérées aux articles 156 et 161A. 5 Si nécessaire, elle entend le médiateur ou un membre du comité de l'institution de médiation. 6 La récusation des membres de la commission est régie par les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, relatives à la récusation des membres des autorités administratives. 7 La commission s'organise elle-même, sous réserve des dispositions du règlement visé à l'article 161K.
+- c) une éventuelle sanction disciplinaire. 4 Lors d'une demande d'inscription, la commission examine si le médiateur ou l'institution remplit les conditions énumérées aux articles 156 et 161A. 5 Si nécessaire, elle entend le médiateur ou un membre du comité de l'institution de médiation. 6 (152) 7 La commission s'organise elle-même, sous réserve des dispositions du règlement visé à l'article 161K.
 
 #### Art. 161H(128) Sanctions disciplinaires <a id="art-161h"></a>
 
@@ -1209,7 +1213,7 @@ Modification du 13 février 2004 1 En dérogation à l’article 56U, alinéa 1,
 - c) d’un juge d’instruction élu par le collège des juges d’instruction;
 - d) d’un magistrat du Ministère public élu par les membres de cette juridiction. (149) 17 L’élection des représentants du collège des juges d’instruction et du Ministère public, ainsi que celle des premiers procureurs provisoires, a lieu au bulletin secret, à la majorité absolue des votants au premier tour, à la majorité relative au second tour. En cas d’égalité, le rang est déterminant.(149) 18 Les premiers procureurs provisoires :
 - a) sont chargés, sous la direction du procureur général, de préparer la mise en œuvre, au sein du Ministère public, de la loi sur l’organisation judiciaire, du 9 octobre 2009 [loi 10462]. Ils n’exercent pas à ce titre de fonctions juridictionnelles ni hiérarchiques spécifiques;
-- b) entrent en fonction le 1 er janvier 2011 en qualité de premiers procureurs, conformément à l’article 145, alinéa 4, de la loi précitée. (149)
+- b) entrent en fonction le 1 er janvier 2011 en qualité de premiers procureurs, conformément à l’article 145, alinéa 4, de la loi précitée. (149) Modification du 2 juillet 2010 19 Dans les 3 mois à compter de l'entrée en vigueur de la présente loi, les juges titulaires de la Cour de justice, du Tribunal administratif, du Tribunal cantonal des assurances sociales et de la commission de surveillance des offices des poursuites et des faillites, réunis en séance, élisent parmi eux le président et les vice-présidents de la Cour de justice instituée par les articles 117 et suivants de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009.(151) 20 Cette séance est convoquée et présidée par le premier en rang des juges précités, au sens de l'article 31 de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009. (151) 21 L'élection a lieu conformément à la procédure prévue à l'article 30 de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009. (151) 22 Les magistrats ainsi désignés entrent en fonction le 1 er janvier 2011.(151) 23 Ils sont chargés dans l'intervalle de préparer la mise en œuvre de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009. (151) 24 Ils ne bénéficient d'aucune indemnité pour cette dernière tâche mais sont déchargés dans la mesure nécessaire de leurs fonctions juridictionnelles ou hiérarchiques jusqu'au 31 décembre 2010.(151) 25 Dès l'entrée en vigueur de la présente modification, le Tribunal pénal prévu par les articles 91 et suivants de la loi 10462 sur l'organisation judiciaire, du 9 octobre 2009, peut être saisi par anticipation conformément au droit en vigueur au 1er janvier 2011. Le juge du Tribunal de police exerce alors les compétences dévolues à la direction de la procédure par le code de procédure pénale suisse, du 5 octobre 2007.(151)
 
 #### Art. 163(139) Clause abrogatoire <a id="art-163"></a>
 
@@ -1522,3 +1526,6 @@ n.t. : 56B/3, titre III de la 2 e partie, 75A, 75B, 75D, 99/4, 108/2; a. : 111; 
 | 149. n. :162/8, 162/9, 162/10, 162/11, 162/12, 162/13, 162/14, 162/15, 162/16, 162/17, 162/18 | 11.02.2010 | 17.04.2010 |
 |---|---|---|
 | 150. n.t. : rectification selon 7C/1, B 2 05 (35A/1d, 37G/6, 75B/1, 148/3) | 18.05.2010 | 18.05.2010 |
+| 151. n. : 162/19, 162/20, 162/21, 162/22, 162/23, 162/24, 162/25 | 02.07.2010 | 31.08.2010 |
+| 152. n. : 149G; a. : 161G/2, 161G/6 | 02.07.2010 | 31.08.2010 |
+| 153. n.t. : rectification selon 7C/1, B 2 05 (56E) | 31.08.2010 | 31.08.2010 |

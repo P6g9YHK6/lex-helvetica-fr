@@ -4,7 +4,7 @@ nr: "B 1 20"
 title: "Loi concernant le traitement et la retraite des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat"
 short: "LTRCE"
 link: "https://www.lexfind.ch/fe/de/tol/30910"
-version_date: "2009-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "1989-11-11"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 Le traitement des conseillers d’Etat et celui du chancelier d’Etat sont déterminés selon l’échelle prévue à l’article 2, alinéa 1, de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973.(1) 2 Ils sont adaptés chaque année, conformément aux dispositions prévues à l’article 14 (1) de la loi citée à l’alinéa 1.
+1 Le traitement des conseillers d’Etat et celui du chancelier d’Etat sont déterminés selon l’échelle prévue à l’article 2, alinéa 1, de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(6), du 21 décembre 1973.(1) 2 Ils sont adaptés chaque année, conformément aux dispositions prévues à l’article 14 (1) de la loi citée à l’alinéa 1.
 
 ### Art. 2 Conseillers d’Etat <a id="art-2"></a>
 
@@ -97,7 +97,7 @@ La présente loi entre en vigueur le 1 er janvier 1977.
 
 ### Art. 17 Dispositions transitoires <a id="art-17"></a>
 
-1 Lorsque le droit à la pension est né avant le 1 er janvier 1977, les prestations sont fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu des dispositions de la loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963. Modification du 13 novembre 2008 2 Le traitement des conseillers d'Etat et du chancelier d'Etat, en fonction au 31 décembre 2008, est fixé selon l'échelle prévue par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.(5) 3 Toutefois, s'agissant du chancelier d'Etat, dans l'hypothèse où le montant de son traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime de fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel.(5) 4 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. (5) 5 Pour le chancelier d'Etat en fonction au 31 décembre 2008, le traitement déterminant pour le calcul des prestations et la contribution prévus au chapitre II de la présente loi restent fixés selon la législation en vigueur à cette date.(5)
+1 Lorsque le droit à la pension est né avant le 1 er janvier 1977, les prestations sont fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu des dispositions de la loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963. Modification du 13 novembre 2008 2 Le traitement des conseillers d'Etat et du chancelier d'Etat, en fonction au 31 décembre 2008, est fixé selon l'échelle prévue par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(6), du 21 décembre 1973.(5) 3 Toutefois, s'agissant du chancelier d'Etat, dans l'hypothèse où le montant de son traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime de fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel.(5) 4 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. (5) 5 Pour le chancelier d'Etat en fonction au 31 décembre 2008, le traitement déterminant pour le calcul des prestations et la contribution prévus au chapitre II de la présente loi restent fixés selon la législation en vigueur à cette date.(5)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -113,3 +113,4 @@ Modifications :
 | 3. n.t. : 5 | 14.09.1989 | 11.11.1989 |
 | 4. n.t. : 9 | 24.01.2008 | 01.07.2008 |
 | 5. n. : 10A, 17/2, 17/3, 17/4, 17/5; n.t. : 11 | 13.11.2008 | 01.01.2009 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 17/2) | 31.08.2010 | 31.08.2010 |

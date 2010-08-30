@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -340,7 +340,7 @@ Le vote ne peut être exercé que par l’utilisation :
 
 ### Art. 60(38) Vote électronique <a id="art-60"></a>
 
-1 Lors de votations, l'électeur peut voter à distance par la voie électronique. 2 Le matériel de vote envoyé à l'électeur contient les éléments nécessaires pour exercer le vote électronique. 3 Pour exercer le vote électronique, l'électeur s'authentifie en ligne au moyen des éléments fournis, remplit le bulletin électronique et le valide en acquiesçant à l'acheminement des données vers l'urne électronique. 4 L'électeur ne peut voter par la voie électronique que si le matériel informatique qu'il utilise présente un niveau de sécurité suffisant. 5 Pour être enregistré, le vote électronique doit être validé au plus tard le samedi précédant la clôture du scrutin à 12 heures. 6 Le Conseil d'Etat édicte les prescriptions relatives à la mise en œuvre du vote électronique, notamment pour les aspects techniques, de contrôle et de sécurité. Il est autorisé à renoncer ou à suspendre l'exercice du vote électronique s'il considère que les conditions de sécurité ne sont pas garanties. Il fait fréquemment tester la sécurité du système de vote électronique. Il le fait en outre auditer au moins une fois tous les 3 ans. Les résultats de l'audit sont rendus publics. 7 Les applications informatiques liées au vote électronique doivent être clairement séparées des autres applications. 8 Le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, à l'exception des résultats de l'audit prévu à l'alinéa 6, ne peuvent être communiqués à des tiers en application de la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001. 9 Les membres de la commission électorale centrale y ont toutefois accès en tout temps. 10 Le code source peut en outre être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.
+1 Lors de votations, l'électeur peut voter à distance par la voie électronique. 2 Le matériel de vote envoyé à l'électeur contient les éléments nécessaires pour exercer le vote électronique. 3 Pour exercer le vote électronique, l'électeur s'authentifie en ligne au moyen des éléments fournis, remplit le bulletin électronique et le valide en acquiesçant à l'acheminement des données vers l'urne électronique. 4 L'électeur ne peut voter par la voie électronique que si le matériel informatique qu'il utilise présente un niveau de sécurité suffisant. 5 Pour être enregistré, le vote électronique doit être validé au plus tard le samedi précédant la clôture du scrutin à 12 heures. 6 Le Conseil d'Etat édicte les prescriptions relatives à la mise en œuvre du vote électronique, notamment pour les aspects techniques, de contrôle et de sécurité. Il est autorisé à renoncer ou à suspendre l'exercice du vote électronique s'il considère que les conditions de sécurité ne sont pas garanties. Il fait fréquemment tester la sécurité du système de vote électronique. Il le fait en outre auditer au moins une fois tous les 3 ans. Les résultats de l'audit sont rendus publics. 7 Les applications informatiques liées au vote électronique doivent être clairement séparées des autres applications. 8 Le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, à l'exception des résultats de l'audit prévu à l'alinéa 6, ne peuvent être communiqués à des tiers en application de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(42), du 5 octobre 2001. 9 Les membres de la commission électorale centrale y ont toutefois accès en tout temps. 10 Le code source peut en outre être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.
 
 ### Art. 61(38) Vote par correspondance : principe <a id="art-61"></a>
 
@@ -394,7 +394,7 @@ Le vote par procuration est interdit.
 
 ### Art. 72(25) Consultation du procès-verbal <a id="art-72"></a>
 
-La consultation du procès-verbal est régie par la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
+La consultation du procès-verbal est régie par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles (42), du 5 octobre 2001.
 
 ## Chapitre XI Récapitulation
 
@@ -414,7 +414,7 @@ Si une irrégularité viciant le résultat général d’une opération élector
 
 ### Art. 75A(38) Commission électorale centrale <a id="art-75a"></a>
 
-1 Les opérations électorales sont contrôlées par une commission électorale centrale. La loi concernant les membres des commissions officielles, du 24 septembre 1965, est applicable à la commission électorale centrale. 2 La commission électorale centrale est composée d'un membre par parti représenté au Grand Conseil et de 4 membres indépendants, ainsi que de 5 membres suppléants désignés par le Conseil d'Etat, pour une période correspondant à une législature du Grand Conseil. 3 Les membres doivent jouir, durant l'intégralité de leur mandat, de leurs droits politiques dans le canton. 4 La ou le membre qui participe à une opération électorale en tant que candidate ou candidat doit se récuser pour le contrôle de l'opération en cause. 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
+1 Les opérations électorales sont contrôlées par une commission électorale centrale. La loi sur les commissions officielles, du 18 septembre 2009, est applicable à la commission électorale centrale.(41) 2 La commission électorale centrale est composée d'un membre par parti représenté au Grand Conseil et de 4 membres indépendants, ainsi que de 5 membres suppléants désignés par le Conseil d'Etat, pour une période correspondant à une législature du Grand Conseil. 3 Les membres doivent jouir, durant l'intégralité de leur mandat, de leurs droits politiques dans le canton. 4 La ou le membre qui participe à une opération électorale en tant que candidate ou candidat doit se récuser pour le contrôle de l'opération en cause. 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
 
 ### Art. 75B(38) Pouvoirs de contrôle <a id="art-75b"></a>
 
@@ -455,7 +455,7 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 
 ### Art. 81 Frais d’impression des bulletins <a id="art-81"></a>
 
-1 Pour les votations fédérales et cantonales, les frais d’impression des bulletins sont à la charge de l’Etat. 2 Pour les votations communales, ces frais sont à la charge des communes. Elections 3 Pour l’élection du Conseil national, les frais d’impression et d’expédition des bulletins sont à la charge de l’Etat. (9) 4 Pour toutes les autres élections, les frais d’impression et d’expédition des bulletins sont à la charge des partis politiques, autres associations ou groupements. (9)
+1 Pour les votations fédérales et cantonales, les frais d’impression des bulletins sont à la charge de l’Etat. Votations 2 Pour les votations communales, ces frais sont à la charge des communes. Elections 3 Pour l’élection du Conseil national, les frais d’impression et d’expédition des bulletins sont à la charge de l’Etat. (9) 4 Pour toutes les autres élections, les frais d’impression et d’expédition des bulletins sont à la charge des partis politiques, autres associations ou groupements. (9)
 
 ### Art. 82(9) Participation aux frais électoraux <a id="art-82"></a>
 
@@ -1063,3 +1063,5 @@ n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94
 | 39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2 | 18.09.2009 | 26.01.2010 |
 |---|---|---|
 | 40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3) | 18.05.2010 | 18.05.2010 |
+| 41. n.t. : 75A/1 | 02.07.2010 | 31.08.2010 |
+| 42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72) | 31.08.2010 | 31.08.2010 |

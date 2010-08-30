@@ -4,7 +4,7 @@ nr: "L 5 40"
 title: "Loi sur l’exercice des professions d’architecte et d’ingénieur"
 short: "LPAI"
 link: "https://www.lexfind.ch/fe/de/tol/30974"
-version_date: "2006-02-28"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -93,9 +93,7 @@ Le Conseil d’Etat fixe, par voie réglementaire, les modalités d’organisati
 - b) sanctionner les violations de la présente loi, les manquements aux usages professionnels et les actes de concurrence déloyale; (4)
 - c) proposer au Conseil d’Etat la radiation du tableau pour une durée supérieure à 2 ans ou à titre définitif. (4)
 
-### Art. 12 Récusation <a id="art-12"></a>
-
-1 Les membres de la chambre et leurs suppléants doivent se récuser spontanément ou être récusés si leurs relations avec l’une des parties sont de nature à compromettre leur impartialité. 2 La demande de récusation est adressée au président de la chambre, qui statue et désigne, le cas échéant, un suppléant. En cas de nécessité, ce dernier peut être choisi en dehors des membres titulaires et suppléants. La demande de récusation du président est adressée au Conseil d’Etat, qui statue.
+### Art. 12(8) <a id="art-12"></a>
 
 ### Art. 13 Pouvoir disciplinaire <a id="art-13"></a>
 
@@ -149,3 +147,4 @@ a. : 4/1d (d. : 4/1e >> 4/1d), 11/2b (d. : 11/2c-d >> 11/2b-c)
 |---|---|---|
 | 6. a. : 15 | 11.06.1999 | 01.01.2000 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (3) | 28.02.2006 | 28.02.2006 |
+| 8. a. : 12 | 02.07.2010 | 31.08.2010 |

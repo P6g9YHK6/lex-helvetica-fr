@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -322,7 +322,7 @@ Mode de procéder 1 Sur les listes de présentation transmises par le Conseil d�
 
 ### Art. 40(26) Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-1 Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit. (76) Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.(39) Budget 2 Les moyens nécessaires au fonctionnement du Grand Conseil et de son secrétariat général font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat. Le budget annuel du Grand Conseil et de son secrétariat général est préparé par le bureau.(76) La proposition du bureau est intégrée au projet de budget général de l’Etat et soumise à l’examen de la commission des finances selon la procédure habituelle. Assistant politique 3 Le budget comporte une somme destinée au versement d’une allocation forfaitaire annuelle, fixée par le bureau du Grand Conseil, à chaque groupe représenté au Grand Conseil qui justifie de l’engagement sous sa propre responsabilité d’un assistant politique non député chargé d’aider ses députés dans leur travail parlementaire.
+1 Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit. (76) Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(89), du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(89), du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat. (39) Budget 2 Les moyens nécessaires au fonctionnement du Grand Conseil et de son secrétariat général font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat. Le budget annuel du Grand Conseil et de son secrétariat général est préparé par le bureau.(76) La proposition du bureau est intégrée au projet de budget général de l’Etat et soumise à l’examen de la commission des finances selon la procédure habituelle. Assistant politique 3 Le budget comporte une somme destinée au versement d’une allocation forfaitaire annuelle, fixée par le bureau du Grand Conseil, à chaque groupe représenté au Grand Conseil qui justifie de l’engagement sous sa propre responsabilité d’un assistant politique non député chargé d’aider ses députés dans leur travail parlementaire.
 
 ## Chapitre X Secrétariat général du Grand Conseil(76)
 
@@ -1798,3 +1798,5 @@ Modifications :
 87\. n.t. : section 2 du chap. VII du titre III, 137, 138; 17.12.2009 16.02.2010 a. : 139
 
 88\. n. : (d. : 97/4 >> 97/5) 97/4; 19.03.2010 18.05.2010 n.t. : 95/3, 97/3
+
+89\. n.t. : rectification selon 7C/1, B 2 05 (40/1) 31.08.2010 31.08.2010

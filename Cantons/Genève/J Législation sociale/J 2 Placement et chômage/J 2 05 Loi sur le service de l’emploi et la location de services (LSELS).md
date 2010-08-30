@@ -4,7 +4,7 @@ nr: "J 2 05"
 title: "Loi sur le service de l’emploi et la location de services"
 short: "LSELS"
 link: "https://www.lexfind.ch/fe/de/tol/31129"
-version_date: "2008-04-08"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -80,7 +80,7 @@ Compétence 1 Il est institué un conseil de surveillance du marché de l’empl
 - a) commission tripartite au sens de l’article 85c de la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982 (ci-après : la loi fédérale sur l’assurance-chômage);
 - b) commission tripartite au sens des articles 360a et suivants du code des obligations. 3 Font partie du conseil :
 - a) 5 représentants de l'Etat, dont le conseiller d’Etat chargé du département compétent, qui le préside, ou leurs suppléants;
-- b) 5 représentants des employeurs et 5 représentants des travailleurs, ou leurs suppléants, nommés par le Conseil d’Etat, sur proposition de l’Union des associations patronales genevoises et de la Communauté genevoise d’action syndicale. 4 La durée du mandat des membres du conseil est de 4 ans.
+- b) 5 représentants des employeurs et 5 représentants des travailleurs, ou leurs suppléants, nommés par le Conseil d’Etat, sur proposition de l’Union des associations patronales genevoises et de la Communauté genevoise d’action syndicale.
 
 ### Art. 13(2) Réunions <a id="art-13"></a>
 
@@ -93,7 +93,8 @@ Le conseil se réunit chaque fois que le besoin s’en fait ressentir.
 1 Le conseil peut proposer au Conseil d’Etat la création d’autant de commissions et de sous-commissions que cela est nécessaire. (2) 2 Les commissions suivantes, notamment, dépendent du conseil :
 
 - a) la commission tripartite pour l'économie chargée de donner des préavis, notamment pour toutes les demandes d'octroi d'autorisation de travail pour étrangers;
-- b) la commission de réinsertion professionnelle chargée de promouvoir les mesures propres à faciliter la réinsertion des chômeurs dans la vie professionnelle. (8) 3 Le règlement d’exécution précise la composition et les compétences des commissions et des sous-commissions.
+- b) la commission de réinsertion professionnelle chargée de promouvoir les mesures propres à faciliter la réinsertion des chômeurs dans la vie professionnelle; (8)
+- c) la commission des mesures d’accompagnement chargée d’instruire les plaintes ou questions qui lui sont transmises par le conseil de surveillance. (9) 3 Le règlement d’exécution précise la composition et les compétences des commissions et des sous-commissions.
 
 ### Art. 17(2) Experts <a id="art-17"></a>
 
@@ -213,3 +214,4 @@ chap. III en 3 sections du nouveau chap. IIIA; n. : 12/1 phr. 3, 12/2f, chap. II
 | 6. n.t. : 12 | 12.03.2004 | 15.05.2004 |
 | 7. n. : 28/3-4; n.t. : 27, 28/2 | 17.11.2006 | 27.01.2007 |
 | 8. n.t. : 16/2 | 25.01.2008 | 08.04.2008 |
+| 9. n. : 16/2c; a. : 12/4 | 02.07.2010 | 31.08.2010 |

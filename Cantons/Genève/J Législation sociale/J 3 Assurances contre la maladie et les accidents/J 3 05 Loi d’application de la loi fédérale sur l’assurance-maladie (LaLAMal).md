@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2010-07-06"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -265,7 +265,7 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 - o) 3 représentants des autres assureurs au sens de l’article 13 LAMal et de l’article 68 de la loi fédérale sur l’assurance-accidents;
 - p) 3 représentants des organisations d’aide et de soins à domicile;
 - q) 3 représentants des organisations d’ergothérapie;
-- r) 3 représentants des logopédistes-orthophonistes. 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. La loi du 24 septembre 1965 concernant les membres des commissions officielles leur est applicable.
+- r) 3 représentants des logopédistes-orthophonistes. 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. (23)
 
 ### Art. 41 Conciliation <a id="art-41"></a>
 
@@ -373,3 +373,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 | 20. n.t. : 27/a | 27.09.2009 | 01.01.2010 |
 | 21. n.t. : 40/1a, 46/1 | 19.03.2010 | 18.05.2010 |
 | 22. a. : 3/2b | 07.05.2010 | 06.07.2010 |
+| 23. a. : 40/2 phr. 2 | 02.07.2010 | 31.08.2010 |

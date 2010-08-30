@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2010-07-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -252,7 +252,7 @@ Les fonctionnaires de police prêtent serment avant d’entrer en fonctions.
 
 ### Art. 33(38) Secret de fonction <a id="art-33"></a>
 
-1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département. 5 Tout fonctionnaire de police doit s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.(43)
+1 Tout fonctionnaire de police est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(58), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département. 5 Tout fonctionnaire de police doit s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour son compte ou pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.(43)
 
 ### Art. 34(28) Congés annuels et jours de repos <a id="art-34"></a>
 
@@ -316,7 +316,7 @@ Le Conseil d'Etat fixe par règlement les missions et l'organisation de la polic
 
 ### Art. 43B(39) Statut <a id="art-43b"></a>
 
-1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale sur le personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997. 2 Les articles 27, alinéas 7 et 8, 29, 30, 30A, 33, 34, 36 à 41 et 43 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale. (56)
+1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997. 2 Les articles 27, alinéas 7 et 8, 29, 30, 30A, 33, 34, 36 à 41 et 43 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale. (56)
 
 ### Art. 43C(56) Traitements et autres prestations <a id="art-43c"></a>
 
@@ -390,7 +390,7 @@ Modification du 18 mars 2010 Le Conseil d'Etat proposera, d'ici au 30 septembre 
 
 ## L sur la police
 
-Modifications et commentaires :
+Modifications et commentaire :
 
 | a. ad 31/b-e : (autre date d’entrée en vigueur) | 26.10.1957 | 01.01.1957 |
 |---|---|---|
@@ -503,3 +503,4 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49
 
 | 57. n.t. : rectification selon 7C/1, B 2 05 (1) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
+| 58. n.t. : rectification selon 7C/1, B 2 05 (33/1) | 31.08.2010 | 31.08.2010 |

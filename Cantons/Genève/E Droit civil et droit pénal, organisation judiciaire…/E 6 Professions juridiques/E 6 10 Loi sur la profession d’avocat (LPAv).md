@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2009-08-25"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -128,7 +128,7 @@ En cas d’empêchement, de demande de récusation ou de récusation admise, les
 
 ### Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE <a id="art-23"></a>
 
-1 Le Conseil d’Etat peut autoriser un avocat d’un Etat non membre de l’Union européenne ou de l’Association européenne de libre échange à assister une partie devant les tribunaux du canton. L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
+1 Le département de la sécurité, de la police et de l’environnement (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.(3) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
 ## Chapitre IV Avocats stagiaires et brevet
 
@@ -162,7 +162,7 @@ Pour être inscrit au registre, il faut remplir les conditions suivantes :
 
 ### Art. 27 Serment professionnel <a id="art-27"></a>
 
-Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l’article 26, lettres a à f, prête devant le Conseil d’Etat le serment suivant : « Je jure ou je promets solennellement : d’exercer ma profession dans le respect des lois et des usages professionnels avec honneur, dignité, conscience, indépendance et humanité; de ne jamais m’écarter du respect dû aux tribunaux et aux autorités; de n’employer sciemment, pour soutenir les causes qui me seront confiées, aucun moyen contraire à la vérité, de ne pas chercher à tromper les juges par aucun artifice, ni par aucune exposition fausse des faits ou de la loi; de m’abstenir de toute personnalité offensante et de n’avancer aucun fait contre l’honneur et la réputation des parties, s’il n’est indispensable à la cause dont je serai chargé; de n’inciter personne, par passion ou par intérêt, à entreprendre ou à poursuivre un procès; de défendre fidèlement et sans compromission les intérêts qui me seront confiés; de ne point rebuter, par des considérations qui me soient personnelles, la cause du faible, de l’étranger et de l’opprimé. »
+Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l'article 26, lettres a à f, prête devant le conseiller d'Etat chargé du département le serment suivant :(3) « Je jure ou je promets solennellement : d’exercer ma profession dans le respect des lois et des usages professionnels avec honneur, dignité, conscience, indépendance et humanité; de ne jamais m’écarter du respect dû aux tribunaux et aux autorités; de n’employer sciemment, pour soutenir les causes qui me seront confiées, aucun moyen contraire à la vérité, de ne pas chercher à tromper les juges par aucun artifice, ni par aucune exposition fausse des faits ou de la loi; de m’abstenir de toute personnalité offensante et de n’avancer aucun fait contre l’honneur et la réputation des parties, s’il n’est indispensable à la cause dont je serai chargé; de n’inciter personne, par passion ou par intérêt, à entreprendre ou à poursuivre un procès; de défendre fidèlement et sans compromission les intérêts qui me seront confiés; de ne point rebuter, par des considérations qui me soient personnelles, la cause du faible, de l’étranger et de l’opprimé. »
 
 ### Art. 28 Durée de l’inscription et radiation <a id="art-28"></a>
 
@@ -182,11 +182,11 @@ L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, s
 
 ### Art. 32 Examen de fin de stage <a id="art-32"></a>
 
-1 L’examen de fin de stage est subi devant une commission d’examens nommée par le Conseil d’Etat et comprenant des membres ou d’anciens membres du pouvoir judiciaire, des professeurs à la faculté de droit, des avocats ou d’anciens avocats. Il porte sur les connaissances théoriques et pratiques des candidats. 2 La commission d’examens est également compétente pour faire passer l’épreuve d’aptitude ou l’entretien de vérification des compétences professionnelles des avocats des Etats membres de l’Union européenne ou de l’Association européenne de libre échange désirant être inscrits au registre cantonal. 3 L’organisation de la commission et les modalités d’examens sont fixées par le règlement d’application de la présente loi.
+1 L’examen de fin de stage est subi devant une commission d’examens nommée par le Conseil d’Etat et comprenant des membres ou d’anciens membres du pouvoir judiciaire, des professeurs à la faculté de droit, des avocats ou d’anciens avocats. Il porte sur les connaissances théoriques et pratiques des candidats. En dérogation à l’article 8, alinéa 1, lettre a, de la loi sur les commissions officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits.(4) 2 La commission d’examens est également compétente pour faire passer l’épreuve d’aptitude ou l’entretien de vérification des compétences professionnelles des avocats des Etats membres de l’Union européenne ou de l’Association européenne de libre échange désirant être inscrits au registre cantonal. 3 L’organisation de la commission et les modalités d’examens sont fixées par le règlement d’application de la présente loi.
 
-### Art. 33 Brevet <a id="art-33"></a>
+### Art. 33(3) Brevet <a id="art-33"></a>
 
-Le brevet d’avocat est délivré par le Conseil d’Etat au requérant qui a subi avec succès l’examen de fin de stage.
+Le brevet d'avocat est délivré par le département, au nom du Conseil d’Etat, au requérant qui a subi avec succès l'examen de fin de stage.
 
 ## Chapitre V Honoraires
 
@@ -300,3 +300,5 @@ Modifications :
 | 1. n.t. : 42/3, 51 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
 | 2. n. : 43/3; n.t. : 9/1, 10/2 | 25.06.2009 | 25.08.2009 |
+| 3. n.t. : 23/1 phr. 1, 27 phr. 1, 33 | 02.07.2010 | 31.08.2010 |
+| 4. n. : 32/1 phr. 3 | 02.07.2010 | 31.08.2010 |

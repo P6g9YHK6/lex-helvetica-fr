@@ -4,7 +4,7 @@ nr: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 short: "LTRPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31475"
-version_date: "2009-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1(33) Principe <a id="art-1"></a>
 
-1 Les traitements des magistrats du pouvoir judiciaire (ci-après : magistrats) sont déterminés selon l’échelle prévue à l’article 2 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi sur les traitements). 2 Ils sont adaptés conformément aux dispositions prévues par l’article 14 de la loi sur les traitements. 3 Les articles 10 et 12 de la loi sur les traitements sont également applicables aux magistrats.
+1 Les traitements des magistrats du pouvoir judiciaire (ci-après : magistrats) sont déterminés selon l’échelle prévue à l’article 2 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(36), du 21 décembre 1973 (ci-après : la loi sur les traitements). 2 Ils sont adaptés conformément aux dispositions prévues par l’article 14 de la loi sur les traitements. 3 Les articles 10 et 12 de la loi sur les traitements sont également applicables aux magistrats.
 
 ### Art. 2(25) Traitements <a id="art-2"></a>
 
@@ -98,7 +98,7 @@ Lorsqu’un événement assuré engage la responsabilité d’un tiers, le membr
 
 ### Art. 15(26) Indemnité en cas de non-réélection ou de suppression de charge <a id="art-15"></a>
 
-1 Le magistrat dont le mandat n’est pas renouvelé, bien qu’il ait fait acte de candidature, ou dont la charge est supprimée, a droit, s’il ne bénéficie pas d’une pension, à une indemnité calculée selon l’article 23 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(31) 2 En cas de réélection, le magistrat qui a touché l’indemnité mentionnée à l’alinéa 1 doit la rembourser, avec intérêts composés à 4,5% l’an, s’il entend bénéficier d’une pension calculée sur la totalité de ses années de magistrature.(28)
+1 Le magistrat dont le mandat n’est pas renouvelé, bien qu’il ait fait acte de candidature, ou dont la charge est supprimée, a droit, s’il ne bénéficie pas d’une pension, à une indemnité calculée selon l’article 23 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(36), du 4 décembre 1997.(31) 2 En cas de réélection, le magistrat qui a touché l’indemnité mentionnée à l’alinéa 1 doit la rembourser, avec intérêts composés à 4,5% l’an, s’il entend bénéficier d’une pension calculée sur la totalité de ses années de magistrature.(28)
 
 ### Art. 16(26) Prestation de libre-passage <a id="art-16"></a>
 
@@ -113,7 +113,7 @@ Lorsqu’un événement assuré engage la responsabilité d’un tiers, le membr
 
 ### Art. 17(26) Dispositions communes <a id="art-17"></a>
 
-1 Dans le calcul des pensions de retraite ou d’invalidité prévues par la présente loi, les années de magistrature sont comptées à partir de la date d’entrée en fonction, une année entamée étant comptée pour une année entière. 2 Les pensions et indemnités doivent être au moins équivalentes aux prestations prévues par la loi fédérale. L’administration de la caisse de prévoyance tient compte des avoirs de vieillesse au sens de cette loi et communique leur montant aux bénéficiaires lors de l’attribution d’une prestation. 3 Lorsque le bénéficiaire d’une pension de retraite ou d’invalidité reçoit également une pension d’une corporation de droit public autre que l’Etat de Genève ou d’une institution de prévoyance dépendant directement ou indirectement d’une corporation de droit public autre que l’Etat de Genève et que le montant cumulé des pensions dépasse 100% du traitement le plus élevé, pondéré par le taux moyen d’activité, la pension allouée par la caisse de prévoyance est diminuée de l’excédent. S’il s’agit d’un conjoint ou d’un partenaire enregistré survivant, le taux-limite ci-dessus est ramené à 50%. Les dispositions de la loi fédérale sur la surindemnisation et la coordination avec d’autres assurances sociales, sont en outre applicables.(37) 4 Les pensions sont payables par mensualités, la première fois à la fin du mois qui suit l’ouverture du droit à la pension. 5 L’indexation des pensions au coût de la vie suit les règles de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973.(28)
+1 Dans le calcul des pensions de retraite ou d’invalidité prévues par la présente loi, les années de magistrature sont comptées à partir de la date d’entrée en fonction, une année entamée étant comptée pour une année entière. 2 Les pensions et indemnités doivent être au moins équivalentes aux prestations prévues par la loi fédérale. L’administration de la caisse de prévoyance tient compte des avoirs de vieillesse au sens de cette loi et communique leur montant aux bénéficiaires lors de l’attribution d’une prestation. 3 Lorsque le bénéficiaire d’une pension de retraite ou d’invalidité reçoit également une pension d’une corporation de droit public autre que l’Etat de Genève ou d’une institution de prévoyance dépendant directement ou indirectement d’une corporation de droit public autre que l’Etat de Genève et que le montant cumulé des pensions dépasse 100% du traitement le plus élevé, pondéré par le taux moyen d’activité, la pension allouée par la caisse de prévoyance est diminuée de l’excédent. S’il s’agit d’un conjoint ou d’un partenaire enregistré survivant, le taux-limite ci-dessus est ramené à 50%. Les dispositions de la loi fédérale sur la surindemnisation et la coordination avec d’autres assurances sociales, sont en outre applicables.(37) 4 Les pensions sont payables par mensualités, la première fois à la fin du mois qui suit l’ouverture du droit à la pension. 5 L’indexation des pensions au coût de la vie suit les règles de la loi sur les traitements. (28)
 
 ### Art. 18(26) Dispositions transitoires <a id="art-18"></a>
 
@@ -179,3 +179,6 @@ n.t. : 3/2, 7/1, 9/2, 10/1, 10/5, 11/2, 12/3, 13/2, 13/5, 17/3
 | 35. n. : 18/5, 18/6, 18/7; | 13.11.2008 | 01.01.2009 |
 
 n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2
+
+| 36. n.t. : rectification selon 7C/1, B 2 05 (1/1, 15/1) | 31.08.2010 | 31.08.2010 |
+|---|---|---|

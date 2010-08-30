@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2009-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -314,7 +314,7 @@ Le Conseil d’Etat désigne, par voie réglementaire, l’autorité chargée de
 1 Le Conseil d’Etat nomme, au début de chaque législature, une commission cantonale des monuments, de la nature et des sites. Composition et présidence 2 Cette commission est composée comme suit : (5) a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier; (5)
 
 - b) 3 membres sur proposition de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève; (5)
-- c) 11 membres titulaires et 3 membres suppléants, dont une majorité des membres titulaires et suppléants doivent être des délégués d'associations d'importance cantonale poursuivant par pur idéal les buts énoncés à l'article 1, les autres membres comprenant un délégué d'AgriGenève et des spécialistes des domaines soumis à l'appréciation de la commission.(25) 3 La commission est présidée par l’un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (b)
+- c) au maximum 11 membres titulaires et 3 membres suppléants, dont une majorité des membres titulaires et suppléants doivent être des délégués d'associations d'importance cantonale poursuivant les buts énoncés à l'article 1, les autres membres comprenant un délégué d'AgriGenève et des spécialistes des domaines soumis à l'appréciation de la commission.(32) 3 La commission est présidée par l’un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (b)
 
 ### Art. 47 Compétence <a id="art-47"></a>
 
@@ -324,9 +324,9 @@ Le Conseil d’Etat désigne, par voie réglementaire, l’autorité chargée de
 
 Le Conseil d’Etat fixe, par voie réglementaire, les attributions spécifiques et le mode de fonctionnement de la commission des monuments, de la nature et des sites.
 
-### Art. 49 Rapport annuel <a id="art-49"></a>
+### Art. 49(32) Rapport annuel <a id="art-49"></a>
 
-Le Conseil d’Etat présente au Grand Conseil un rapport sur l’activité de la commission des monuments, de la nature et des sites.
+Le rapport rédigé par la commission conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est transmis par le Conseil d’Etat au Grand Conseil.
 
 ## Chapitre VIII Mesures administratives, sanctions, recouvrement des amendes et des frais
 
@@ -529,3 +529,4 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 | 29. n.t. : 42/2b | 21.09.2007 | 01.01.2008 |
 | 30. n.t. : 22/1 | 13.12.2007 | 12.02.2008 |
 | 31. n.t. : 42H/2, 62/2 | 18.09.2008 | 01.01.2009 |
+| 32. n.t. : 46/2c, 49 | 02.07.2010 | 31.08.2010 |

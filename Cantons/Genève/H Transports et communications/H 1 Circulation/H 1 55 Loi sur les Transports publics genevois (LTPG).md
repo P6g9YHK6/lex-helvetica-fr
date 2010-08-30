@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2008-05-15"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -91,7 +91,7 @@ Le conseiller d’Etat délégué et le conseiller administratif de la Ville de 
 
 ### Art. 13 Durée des fonctions <a id="art-13"></a>
 
-1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 5 ans et sont rééligibles. 2 Le mandat des magistrats prend fin, de plein droit, à l’expiration de leur charge publique. 3 Il en est de même pour les membres nommés par le personnel des TPG, lorsqu’ils cessent d’en faire partie. 4 La limite d’âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965. Cette limite ne s’applique pas aux magistrats.
+1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 5 ans et sont rééligibles. 2 Le mandat des magistrats prend fin, de plein droit, à l’expiration de leur charge publique. 3 Il en est de même pour les membres nommés par le personnel des TPG, lorsqu’ils cessent d’en faire partie.
 
 ### Art. 14 Responsabilité <a id="art-14"></a>
 
@@ -283,9 +283,9 @@ Modifications :
 | 1. n. : 7A | 10.06.1993 | 14.08.1993 |
 |---|---|---|
 | 2. n.t. : 1/1, 1/5 | 08.06.1995 | 29.07.1995 |
-| 3. a. : 30, 37/f-g; | 28.06.1996 | 24.08.1996 |
+| 3. n. : (d. : 1/6-7 >> 1/7-8) 1/6, | 28.06.1996 | 24.08.1996 |
 
-n. : (d. : 1/6-7 >> 1/7-8) 1/6, (d. : 19/h-s >> 19/i-t) 19/h, (d. : 37/b, d, e, h >> 37/g-j) 37/b-f; n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38
+(d. : 19/h-s >> 19/i-t) 19/h, (d. : 37/b, d, e, h >> 37/g-j) 37/b-f; n.t. : 9/2, 19/d, 19/g, 19/o, 28/3, 29, 36, 37/a, 37/c, 38; a. : 30, 37/f-g
 
 | 4. n.t. : 9/1a | 19.12.1997 | 07.02.1998 |
 |---|---|---|
@@ -298,3 +298,4 @@ n. : (d. : 1/6-7 >> 1/7-8) 1/6, (d. : 19/h-s >> 19/i-t) 19/h, (d. : 37/b, d, e, 
 |---|---|---|
 | 8. n.t. : 3 | 17.11.2006 | 05.07.2007 |
 | 9. n.t. : 38/1 | 14.03.2008 | 15.05.2008 |
+| 10. a. : 13/4 | 02.07.2010 | 31.08.2010 |

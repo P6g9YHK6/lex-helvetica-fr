@@ -4,7 +4,7 @@ nr: "J 2 25"
 title: "Loi sur les prestations cantonales accordées aux chômeurs en fin de droit"
 short: "LRMCAS"
 link: "https://www.lexfind.ch/fe/de/tol/31388"
-version_date: "2010-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -233,7 +233,7 @@ L’allocation d’insertion est destinée à financer, totalement ou partiellem
 
 ### Art. 35(4) Secret de fonction <a id="art-35"></a>
 
-1 Les membres du personnel chargés d’appliquer la présente loi sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel chargés d’appliquer la présente loi qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration de l’Hospice général, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 5 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 6 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
+1 Les membres du personnel chargés d’appliquer la présente loi sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(10), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel chargés d’appliquer la présente loi qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration de l’Hospice général, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 5 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 6 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 
 ### Art. 36 Ressources <a id="art-36"></a>
 
@@ -293,3 +293,4 @@ a. : 7/5
 
 | 9. n.t. : 7/1 phr. 1, 7/2 | 27.09.2009 | 01.01.2010 |
 |---|---|---|
+| 10. n.t. : rectification selon 7C/1, B 2 05 (35/1) | 31.08.2010 | 31.08.2010 |

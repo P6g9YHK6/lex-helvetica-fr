@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2010-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -74,9 +74,9 @@ Le Conseil d'Etat fixe en accord avec les communes :
 
 1 Les agents de la police municipale sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des compétences qui leur sont attribuées. 2 Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. 3 Les agents de la police municipale peuvent procéder à une fouille sommaire de la personne interpellée, si cela s'avère indispensable à la sécurité. 4 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957. 5 Les articles 114A et 114B du code de procédure pénale s'appliquent par analogie.
 
-### Art. 12 Commission consultative de sécurité municipale <a id="art-12"></a>
+### Art. 12(1) Commission consultative de sécurité municipale <a id="art-12"></a>
 
-Le Conseil d'Etat nomme tous les 4 ans une commission composée de représentants du département, de l'Association des communes genevoises et de la Ville de Genève, compétente pour formuler des propositions sur l'application de la présente loi et ses dispositions d'exécution, en particulier la coordination entre les services cantonaux et les agents de la police municipale.
+1 Le Conseil d'Etat nomme une commission, composée de représentants du département, de l'Association des communes genevoises et de la Ville de Genève, compétente pour formuler des propositions sur l'application de la présente loi et ses dispositions d'exécution, en particulier la coordination entre les services cantonaux et les agents de la police municipale. 2 Les membres de la commission ne sont pas rémunérés par l’Etat de Genève. 3 Le secrétariat de la commission est assuré par l'Association des communes genevoises.
 
 ## Chapitre II Contrôleurs municipaux du stationnement et gardes auxiliaires
 
@@ -127,4 +127,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ## Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 12 | 02.07.2010 | 31.08.2010 |
+|---|---|---|

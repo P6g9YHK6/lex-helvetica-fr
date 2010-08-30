@@ -4,7 +4,7 @@ nr: "D 1 13"
 title: "Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes"
 short: "LTRCC"
 link: "https://www.lexfind.ch/fe/de/tol/31789"
-version_date: "2009-01-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 Le traitement des membres titulaires de la Cour des comptes est déterminé selon l'échelle prévue à l'article 2, alinéa 1, de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973. 2 Il est adapté chaque année, conformément aux dispositions prévues à l'article 14 de la loi citée à l'alinéa 1.
+1 Le traitement des membres titulaires de la Cour des comptes est déterminé selon l'échelle prévue à l'article 2, alinéa 1, de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(2), du 21 décembre 1973. 2 Il est adapté chaque année, conformément aux dispositions prévues à l'article 14 de la loi citée à l'alinéa 1.
 
 ### Art. 2(1) Membres titulaires de la Cour des comptes <a id="art-2"></a>
 
@@ -92,3 +92,4 @@ Modifications :
 
 | 1. n.t. : 2, 4, 5/2, 6/1, 7/1, 8/1, 9/1, 10 | 13.03.2009 | 01.01.2009 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (1/1) | 31.08.2010 | 31.08.2010 |
