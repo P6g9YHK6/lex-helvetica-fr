@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2010-08-05"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1570,7 +1570,7 @@ Sur demande du contribuable, le conseil administratif ou le maire peuvent étend
 - a) dans les communes de plus de 10 000 habitants, 2 membres sont nommés par le Conseil d’Etat, 2 par le conseil administratif et 5 par le conseil municipal;
 - b) dans les autres communes, 1 membre est nommé par le Conseil d’Etat, 1 par le conseil administratif ou le maire et ses adjoints et 3 par le conseil municipal.
 
-5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d’être éligible dans la commune prend fin après un délai de 3 mois. 6 Les membres sont nommés aussitôt après l’élection du conseil municipal. Ils désignent leur président et leur secrétaire lors de leur première séance. 7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d’un autre n’est élu que pour la période pendant laquelle le membre qu’il remplace devait exercer ses fonctions.
+5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d’être éligible dans la commune prend fin après un délai de 3 mois. 6 Les membres désignent leur président et leur secrétaire lors de leur première séance. (234) 7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d’un autre n’est élu que pour la période pendant laquelle le membre qu’il remplace devait exercer ses fonctions.
 
 ##### Art. 313(150) Secret fiscal et devoirs de fonction <a id="art-313"></a>
 
@@ -2105,6 +2105,12 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 1 Le Conseil d’Etat peut, par règlement, adapter périodiquement au coût de la vie les montants des contributions nominales prévues dans la quatrième partie de la présente loi, ou de certaines d’entre elles. 2 Le règlement doit être arrêté au plus tard le 31 octobre de l’année précédant celle pour laquelle la contribution est due. 3 L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation et celui du mois de janvier 1991, ou du mois de l’entrée en vigueur de la dernière augmentation légale ultérieure du montant de la contribution en cause.
 
+#### Titre XII(234) Dispositions finales et transitoires
+
+##### Art. 459(234) Dispositions transitoires <a id="art-459"></a>
+
+Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1er juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009.
+
 #### Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
 ##### Art. 4 Dispositions transitoires <a id="art-4-3"></a>
@@ -2589,3 +2595,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 232\. n.t. : 78 07.03.2010 05.08.2010
 
 233\. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 18.05.2010 18.05.2010
+
+234\. n. : titre XII de la 4 e partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6
