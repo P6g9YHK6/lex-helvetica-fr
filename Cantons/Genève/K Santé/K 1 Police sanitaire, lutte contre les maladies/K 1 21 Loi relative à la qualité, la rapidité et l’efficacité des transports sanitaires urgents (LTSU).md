@@ -4,7 +4,7 @@ nr: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
 short: "LTSU"
 link: "https://www.lexfind.ch/fe/de/tol/31627"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Les ambulanciers et le personnel de la centrale sont soumis au secret profession
 
 ## Art. 10 Commission consultative <a id="art-10"></a>
 
-1 Il est institué une commission consultative qui veille au bon fonctionnement de la centrale et des transports sanitaires urgents. 2 Cette commission consultative se compose d’un président et de 9 membres nommés par le Conseil d’Etat. Elle comprend notamment des représentants des services publics, des entreprises privées, des assureurs-maladie, des médecins privés et des utilisateurs. 3 Le Conseil d’Etat fixe par arrêté les modalités de fonctionnement de la commission consultative.
+1 Il est institué une commission consultative qui veille au bon fonctionnement de la centrale et des transports sanitaires urgents. 2 Cette commission consultative se compose d’un président et de 9 membres nommés par le Conseil d’Etat. Elle comprend notamment des représentants des services publics, des entreprises privées, des assureurs-maladie, des médecins privés et des utilisateurs.
 
 ## Art. 11 Tarif <a id="art-11"></a>
 
@@ -154,3 +154,4 @@ Modifications :
 | 3. n.t. : 4/a | 07.04.2006 | 01.09.2006 |
 | 4. a. : 16 | 17.11.2006 | 27.01.2007 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (14/1) | 18.05.2010 | 18.05.2010 |
+| 6. a. : 10/3 | 02.07.2010 | 31.08.2010 |
