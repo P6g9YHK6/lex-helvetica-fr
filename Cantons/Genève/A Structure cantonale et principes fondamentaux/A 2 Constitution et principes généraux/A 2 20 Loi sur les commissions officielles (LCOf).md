@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2009-12-01"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -104,7 +104,7 @@ Lors de l’entrée en fonction des commissaires, le président de la commission
 
 ### Art. 14 Publicité <a id="art-14"></a>
 
-1 Les séances des commissions entrant dans le champ d’application de la présente loi, ainsi que celles des sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles ne se déroulent à huis clos que si la loi le prévoit. 2 La commission établit chaque année avant le 31 juillet un rapport annuel d’activité, qu’elle remet au Conseil d’Etat, qui le rend public. 3 Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées à l’article 11, alinéa 6, ne doivent communiquer spontanément au public des informations sur leurs travaux, sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat. 4 Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, doivent être adressées au président de la commission, qui statue.
+1 Les séances des commissions entrant dans le champ d’application de la présente loi, ainsi que celles des sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles ne se déroulent à huis clos que si la loi le prévoit. 2 La commission établit chaque année avant le 31 juillet un rapport annuel d’activité, qu’elle remet au Conseil d’Etat, qui le rend public. 3 Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées à l’article 11, alinéa 6, ne doivent communiquer spontanément au public des informations sur leurs travaux, sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat. 4 Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(1), du 5 octobre 2001, doivent être adressées au président de la commission, qui statue.
 
 ### Art. 15 Procès-verbaux <a id="art-15"></a>
 
@@ -162,4 +162,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Lsur les commissions officielles
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (14/4) | 31.08.2010 | 31.08.2010 |
+|---|---|---|

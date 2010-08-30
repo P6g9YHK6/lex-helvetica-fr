@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -196,7 +196,7 @@ Compétence et composition 1 La commission prévue par l’article 178A de la co
 
 #### Art. 38 Rapport de gestion <a id="art-38"></a>
 
-1 Pour chaque législature, la commission consultative de la diversité biologique soumet au Grand Conseil un rapport sur son activité durant l’exercice écoulé. (2) 2 Le Grand Conseil en prend acte après l’avoir étudié.
+1 Le rapport rédigé par la commission consultative de la diversité biologique conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est transmis par le Conseil d’Etat au Grand Conseil.(10) 2 Le Grand Conseil en prend acte après l’avoir étudié.
 
 ## Chapitre VIII Dispositions financières
 
@@ -262,3 +262,4 @@ Modifications :
 | 7. n. : 40/d, 40/e, 40/f; n.t. : 39 | 04.05.2007 | 01.01.2008 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (21, 28/1, 37/3) | 11.11.2008 | 11.11.2008 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 18.05.2010 | 18.05.2010 |
+| 10. n.t. : 38/1 | 02.07.2010 | 31.08.2010 |

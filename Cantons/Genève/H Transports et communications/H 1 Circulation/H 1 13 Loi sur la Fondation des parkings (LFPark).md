@@ -4,7 +4,7 @@ nr: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 short: "LFPark"
 link: "https://www.lexfind.ch/fe/de/tol/31059"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2004-03-13"
 source_format: "pdf"
@@ -111,7 +111,7 @@ Le conseiller d’Etat délégué, membre du conseil de fondation, est chargé d
 
 ## Art. 14 Durée du mandat <a id="art-14"></a>
 
-1 Quel que soit leur mode de nomination les membres du conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu’à la première séance du nouveau conseil de fondation, convoqué par le Conseil d’Etat. 2 Le mandat de conseiller d’Etat et celui de conseiller administratif délégués prennent fin à l’expiration de leur charge publique. 3 La limite d’âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965. Cette disposition ne s’applique pas au mandat de conseiller d’Etat et de conseiller administratif délégués. 4 En cas de décès, de démission ou d’exclusion d’un membre du conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du conseil.
+1 Quel que soit leur mode de nomination les membres du conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu’à la première séance du nouveau conseil de fondation, convoqué par le Conseil d’Etat. 2 Le mandat de conseiller d’Etat et celui de conseiller administratif délégués prennent fin à l’expiration de leur charge publique. 3 En cas de décès, de démission ou d’exclusion d’un membre du conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du conseil.(6)
 
 ## Art. 15 Indemnités <a id="art-15"></a>
 
@@ -184,3 +184,4 @@ n.t. : intitulé de la loi; a. : 13/2
 | 3. n.t. : 20 | 16.03.2006 | 16.05.2006 |
 | 4. n.t. : 19;a. : 18/2 (d. : 18/3-4 >> 18/2-3) | 14.03.2008 | 15.05.2008 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (13/a) | 18.05.2010 | 18.05.2010 |
+| 6. a. : 14/3 (d. : 14/4 >> 14/3) | 02.07.2010 | 31.08.2010 |

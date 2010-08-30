@@ -4,7 +4,7 @@ nr: "L 1 55"
 title: "Loi sur les commissions d’urbanisme et d’architecture"
 short: "LCUA"
 link: "https://www.lexfind.ch/fe/de/tol/30949"
-version_date: "2010-05-18"
+version_date: "2010-08-31"
 type: "Loi"
 in_force_since: "2004-05-29"
 source_format: "pdf"
@@ -32,7 +32,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 3 Nomination de la commission <a id="art-3"></a>
 
-1 La commission d’urbanisme est nommée par le Conseil d’Etat, au début de chaque législature, pour la durée de celle-ci. 2 La commission d’urbanisme présente un rapport d’activité en fin de législature. (3)
+1 La commission d’urbanisme est nommée par le Conseil d’Etat.(10) 2 La commission d’urbanisme présente un rapport d’activité en fin de législature. (3)
 
 ## Chapitre II Commission d’architecture
 
@@ -46,7 +46,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 6(2) Nomination et présidence <a id="art-6"></a>
 
-1 La commission d’architecture est nommée par le Conseil d’Etat, au début de chaque législature, pour la durée de celle-ci. 2 Elle élit son président pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable.
+1 La commission d’architecture est nommée par le Conseil d’Etat.(10) 2 Elle élit son président pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable.
 
 ## Chapitre III Dispositions finales et transitoires
 
@@ -76,3 +76,4 @@ Modifications :
 | 7. n. : (d. : 2/2 >> 2/3) 2/2; n.t. : 2/1 | 01.04.2004 | 29.05.2004 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (1, 4) | 30.05.2006 | 30.05.2006 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2) | 18.05.2010 | 18.05.2010 |
+| 10. n.t. : 3/1, 6/1 | 02.07.2010 | 31.08.2010 |
