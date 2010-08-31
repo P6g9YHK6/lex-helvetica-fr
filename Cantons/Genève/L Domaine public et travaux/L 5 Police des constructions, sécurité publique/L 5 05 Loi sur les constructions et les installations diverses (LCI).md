@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2010-08-05"
+version_date: "2010-09-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -57,7 +57,7 @@ Publication 1 Toutes les demandes d’autorisation sont rendues publiques par un
 
 #### Art. 4 Délais de réponse <a id="art-4"></a>
 
-1 Le délai de réponse à toute demande d’autorisation est de 60 jours à compter de la date d’enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L’autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées par le département de l’intérieur et de la mobilité(45) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
+1 Le délai de réponse à toute demande d’autorisation est de 60 jours à compter de la date d’enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L’autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées par le département de l’intérieur et de la mobilité(46) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 
 #### Art. 5 Demande préalable <a id="art-5"></a>
 
@@ -67,16 +67,15 @@ Objet 1 La demande préalable tend à obtenir du département une réponse sur l
 
 1 La direction des travaux dont l’exécution est soumise à autorisation de construire doit être assurée par un mandataire inscrit au tableau des mandataires professionnellement qualifiés, dont les capacités professionnelles correspondent à la nature de l’ouvrage. Demeurent réservées les constructions ou installations d’importance secondaire, qui font l’objet de dispositions spéciales édictées par voie réglementaire. 2 Le mandataire commis à la direction des travaux en répond à l’égard de l’autorité jusqu’à réception de l’avis d’extinction de son mandat. 3 A défaut de mandataire annoncé ou en cas de cessation de mandat, le département peut interdire l’ouverture du chantier ou ordonner la suspension des travaux.
 
-#### Art. 7 Autorisation d’occuper <a id="art-7"></a>
+#### Art. 7(43) Entrée en occupation <a id="art-7"></a>
 
-1 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre quelconque des constructions ou installations neuves ou modifiées, destinées à :
+1 Les constructions ou installations neuves ou modifiées, destinées à :
 
-- a) l’habitation ou au travail;
-- b) la réception du public;
-- c) la confection, le dépôt ou la vente de denrées alimentaires;
-- d) la confection, le dépôt ou la vente de matières inflammables, explosives ou dangereuses pour toute autre cause. Conditions de l’autorisation
+- a) l'habitation ou au travail;
+- b) la confection, le dépôt ou la vente de denrées alimentaires;
+- c) la confection, le dépôt ou la vente de matières inflammables, explosives ou dangereuses pour toute autre cause,
 
-2 Cette autorisation n’est donnée, si la construction remplit les conditions requises, que sur présentation d’un extrait du cadastre attestant l’immatriculation de la nouvelle construction et, le cas échéant, qu’après paiement des amendes infligées lors de la construction.
+ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6. Conditions de l’autorisation 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation de construire. 3 Suivant la nature du dossier et si le mandataire ou le requérant l’estime nécessaire, l’un ou l’autre peut joindre à sa propre attestation celles des autres mandataires spécialisés intervenus dans le cadre de la réalisation des travaux et/ou l’attestation du propriétaire selon laquelle il n’a sollicité aucune réalisation contraire à la loi. Constructions ou installations ouvertes à un large public 4 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre quelconque des constructions ou installations neuves ou modifiées ouvertes à un large public. Dossier de cadastration 5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier de cadastration doit être communiqué au service de la mensuration officielle du département de l'intérieur et de la mobilité.
 
 #### Art. 8 Visite des constructions, installations et dépôts <a id="art-8"></a>
 
@@ -184,9 +183,7 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 
 ##### Art. 19 Dimensions du gabarit <a id="art-19"></a>
 
-1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements
-
-2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
+1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -433,7 +430,7 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 
 ##### Art. 59 Rapport des surfaces <a id="art-59"></a>
 
-1 La surface de la construction, exprimée en m2 de plancher, ne doit pas excéder 20% de la surface de la parcelle. Cette surface peut être portée à 22% lorsque la construction est conforme à un standard de haute performance énergétique, respectivement à 24% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent. Ces pourcentages sont également applicables aux constructions rénovées qui respectent l'un de ces standards.(43) 2 Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la surface brute de plancher de la totalité de la construction hors sol.(3) 3 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l’harmonie et l’aménagement du quartier, le département peut renoncer à prendre en considération dans le calcul du rapport des surfaces, la surface de plancher :
+1 La surface de la construction, exprimée en m2 de plancher, ne doit pas excéder 20% de la surface de la parcelle. Cette surface peut être portée à 22% lorsque la construction est conforme à un standard de haute performance énergétique, respectivement à 24% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent. Ces pourcentages sont également applicables aux constructions rénovées qui respectent l'un de ces standards.(44) 2 Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la surface brute de plancher de la totalité de la construction hors sol.(3) 3 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l’harmonie et l’aménagement du quartier, le département peut renoncer à prendre en considération dans le calcul du rapport des surfaces, la surface de plancher :
 
 - a) des combles, lorsque le vide d’étages est inférieur à 2,40 m par rapport au niveau supérieur de la faîtière;
 - b) des combles de peu d’importance, indépendamment du vide d’étages;
@@ -443,7 +440,7 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 4 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l'harmonie et l'aménagement du quartier, le département :
 
 - a) peut autoriser, après consultation de la commune et de la commission d'architecture, un projet de construction en ordre contigu dont la surface de plancher habitable n'excède pas 25% de la surface du terrain, 27,5% lorsque la construction est conforme à un standard de haute performance énergétique, 30% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent;
-- b) peut autoriser exceptionnellement, avec l'accord de la commune, exprimé sous la forme d'une délibération municipale, et après consultation de la commission d'architecture, un projet de construction en ordre contigu ou sous forme d'habitat groupé dont la surface de plancher habitable n'excède pas 40% de la surface du terrain, 44% lorsque la construction est conforme à un standard de haute performance énergétique, 48% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent. Si le projet de construction est instruit sous forme de demande préalable, les préavis et la délibération municipale font expressément mention de la possibilité d'augmenter le taux d'utilisation du sol lorsque la construction est de haut standard énergétique. Ces pourcentages sont également applicables aux constructions rénovées qui respectent l'un de ces standards.(43)
+- b) peut autoriser exceptionnellement, avec l'accord de la commune, exprimé sous la forme d'une délibération municipale, et après consultation de la commission d'architecture, un projet de construction en ordre contigu ou sous forme d'habitat groupé dont la surface de plancher habitable n'excède pas 40% de la surface du terrain, 44% lorsque la construction est conforme à un standard de haute performance énergétique, 48% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent. Si le projet de construction est instruit sous forme de demande préalable, les préavis et la délibération municipale font expressément mention de la possibilité d'augmenter le taux d'utilisation du sol lorsque la construction est de haut standard énergétique. Ces pourcentages sont également applicables aux constructions rénovées qui respectent l'un de ces standards.(44)
 
 5 L’application de l’alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l’article 5 de la loi générale sur les zones de développement, du 29 juin 1957. 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu’une construction comprend plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la somme des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments. 7 Les constructions de peu d’importance ne sont pas prises en considération pour le calcul du rapport des surfaces.(7) 8 La surface des constructions en sous-sol, exprimée en m2 de plancher brut, ne doit pas excéder la surface de plancher hors sol qui peut être autorisée en application de l’alinéa 1.(3) 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu d’importance, ne peut excéder le 20% de la surface de la parcelle.(3) 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet de renoncer à l’édification de constructions de peu d’importance à destination de garages en surface.(3) 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu’aux bâtiments ou installations d’intérêt général dont l’emplacement est imposé par leur destination.(3)
 
@@ -651,7 +648,7 @@ Sous réserve de l’article 93A, les dispositions des articles 18 à 21 et 35 �
 
 1 Le Conseil d’Etat établit, au fur et à mesure des besoins, des plans de site au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976. Dispositions applicables 2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les dispositions relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
 
-##### Art. 96(44) Préavis <a id="art-96"></a>
+##### Art. 96(45) Préavis <a id="art-96"></a>
 
 Les demandes d'autorisation ainsi que les travaux de réfection de façades et de toitures sont soumis aux préavis de la commune de Carouge et de la commission des monuments, de la nature et des sites.
 
@@ -663,11 +660,11 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 ##### Art. 98 Gabarit des constructions <a id="art-98"></a>
 
-1 Le gabarit et le nombre de niveaux des constructions sont déterminés par les plans de site. 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente (art. 31). Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder les dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas d'atteinte au caractère architectural.(44)
+1 Le gabarit et le nombre de niveaux des constructions sont déterminés par les plans de site. 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente (art. 31). Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder les dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas d'atteinte au caractère architectural.(45)
 
 ##### Art. 99 Toitures <a id="art-99"></a>
 
-1 Les constructions doivent être couvertes par un toit dont la pente ne peut excéder 40° ni être inférieure à 30°. Le faîtage ne doit pas, par sa hauteur, nuire au caractère d’ensemble. 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations aux dispositions de l'alinéa 1 pour harmoniser la toiture d'une construction avec celles des constructions voisines, ou pour d'autres motifs d'ordre esthétique.(44)
+1 Les constructions doivent être couvertes par un toit dont la pente ne peut excéder 40° ni être inférieure à 30°. Le faîtage ne doit pas, par sa hauteur, nuire au caractère d’ensemble. 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations aux dispositions de l'alinéa 1 pour harmoniser la toiture d'une construction avec celles des constructions voisines, ou pour d'autres motifs d'ordre esthétique.(45)
 
 ##### Art. 100 Lucarnes <a id="art-100"></a>
 
@@ -679,7 +676,7 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
 
-2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(44)
+2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
 
 ##### Art. 102 Vides d’étages <a id="art-102"></a>
 
@@ -693,7 +690,7 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 - b) d'assainir un îlot;
 - c) d'améliorer l'aménagement de cours et de jardins,
 
-le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments, l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(44) 2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils ne nuisent pas à l’esthétique et à la salubrité. 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble, prévoyant la reconstruction au niveau supérieur de nouvelles cours ou de jardins.
+le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments, l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(45) 2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils ne nuisent pas à l’esthétique et à la salubrité. 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble, prévoyant la reconstruction au niveau supérieur de nouvelles cours ou de jardins.
 
 ##### Art. 104 Subventions <a id="art-104"></a>
 
@@ -703,7 +700,7 @@ L’Etat de Genève et la commune de Carouge peuvent, dans des cas et à des con
 
 ##### Art. 105 Limites de zone <a id="art-105"></a>
 
-Sous réserve des dispositions de l’article 15 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d’Etat sur préavis du département(45), de la commune intéressée, de la commission d’urbanisme et de la commission des monuments, de la nature et des sites.
+Sous réserve des dispositions de l’article 15 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d’Etat sur préavis du département(46), de la commune intéressée, de la commission d’urbanisme et de la commission des monuments, de la nature et des sites.
 
 ##### Art. 106 Dispositions spéciales <a id="art-106"></a>
 
@@ -757,7 +754,7 @@ Les murs en bordure d’une voie publique ou privée, ou entre deux propriétés
 
 1 Les constructions doivent être conçues et maintenues de manière que l’énergie nécessaire à leur fonction soit utilisée économiquement et rationnellement. 2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un standard de haute performance énergétique arrêté par le Conseil d’Etat.(40) Réduction des déperditions d’énergie 3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d’énergie.(40) Isolation thermique 4 A cet effet, l’enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une isolation et une inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences peuvent également être imposées pour les bâtiments existants, telles notamment l’isolation des embrasures et fenêtres.(40)
 
-### Art. 114A(43)Isolation périphérique de constructions existantes <a id="art-114a"></a>
+### Art. 114A(44)Isolation périphérique de constructions existantes <a id="art-114a"></a>
 
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul des rapports de surface. 2 L'alinéa 1 n'est pas applicable si les constructions bénéficient de rapports de surface augmentés en raison de la reconnaissance de la haute performance énergétique selon l'article 59, alinéas 1 et 4. 3 En cas d'isolation périphérique des constructions existantes, l'épaisseur de cette isolation n'est pas prise en compte, ni dans le calcul du gabarit, ni dans celui des distances aux limites de propriété ou entre constructions.
 
@@ -790,7 +787,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 ### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département des affaires régionales, de l’économie et de la santé(45).
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département des affaires régionales, de l’économie et de la santé(46).
 
 ### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -862,25 +859,19 @@ Lorsqu’il a ordonné une des mesures prévues au présent titre V, le départe
 
 #### Art. 137 Amendes <a id="art-137"></a>
 
-1 Est passible d’une amende administrative de 100 F à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 100 F à 150 000 F tout contrevenant :
 
 - a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
-- c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
+- c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.(43)
 
-2 Le montant maximum de l’amende est de 20 000 F lorsqu’une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales.
+2 Le montant maximum de l’amende est de 20 000 F lorsqu’une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales. 3 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction. Constituent notamment des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas de récidive et l'établissement, par le mandataire professionnellement qualifié ou le requérant, d'une attestation, au sens de l'article 7, non conforme à la réalité.(43) 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.(43) 5 La poursuite et la sanction administrative se prescrivent par 7 ans.(43)
 
-#### 3 (38)
-
-#### 4 (38)
-
-5 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables. 6 L'action pénale se prescrit par 5 ans.(38)
-
-##### Art. 138 Procès-verbaux <a id="art-138"></a>
+#### Art. 138 Procès-verbaux <a id="art-138"></a>
 
 1 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes ou délits. 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 
-##### Art. 139 Redevance <a id="art-139"></a>
+#### Art. 139 Redevance <a id="art-139"></a>
 
 1 Lorsqu’une construction ou une installation n’est pas conforme à l’autorisation donnée ou si, entreprise sans autorisation, elle n’est pas conforme aux prescriptions légales, le Conseil d’Etat peut la laisser subsister, à titre précaire, si elle ne nuit pas à la sécurité, à la salubrité ou à l’esthétique, moyennant le paiement, en plus de l’amende, d’une redevance annuelle dont il fixe le montant et la durée selon la gravité de l’infraction. 2 Cette redevance doit être au moins égale au bénéfice annuel résultant de l’infraction et sa durée ne peut être supérieure à 30 ans. En cas de vente, le nouveau propriétaire est tenu du paiement de cette redevance. 3 En cas de retard dans le paiement, la redevance est productive d’intérêts au taux de 5% l’an dès son exigibilité.
 
@@ -1046,8 +1037,12 @@ n.t. : 113 (note)
 
 a. : 150
 
-| 43. n. :114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
+| 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; | 17.09.2009 | 01.09.2010 |
 |---|---|---|
-| 44. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 | 18.05.2010 |
 
-45\. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123)
+n.t. : 7, 137/1, 137/5
+
+| 44. n. :114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
+|---|---|---|
+| 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 | 18.05.2010 |
+| 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) | 18.05.2010 | 18.05.2010 |
