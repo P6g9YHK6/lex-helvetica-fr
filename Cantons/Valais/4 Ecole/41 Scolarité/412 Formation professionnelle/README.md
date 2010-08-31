@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [412.1](412.1%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28LALFPr%29.md) | Loi d’application de la loi fédérale sur la formation professionnelle | LALFPr | 1996-05-01 | 2008-09-01 |
-| [412.100](412.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%E2%80%A6%20%28OLALFPr%29.md) | Règlement d'exécution de la loi concernant l'exécution de la loi fédérale sur la formation professionnelle | OLALFPr | 1996-07-01 | 1996-07-01 |
+| [412.100](412.100%20Ordonnance%20concernant%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%E2%80%A6%20%28OLALFPr%29.md) | Ordonnance concernant la loi d’application de la loi fédérale sur la formation professionnelle | OLALFPr | 1996-07-01 | 2010-09-01 |
 | [412.101](412.101%20R%C3%A8glement%20des%20%C3%A9coles%20professionnelles%20du%20canton%20du%20Valais.md) | Règlement des écoles professionnelles du canton du Valais |  | 2005-08-01 | 2005-08-01 |
 | [412.106](412.106%20R%C3%A8glement%20sur%20l%27organisation%20de%20la%20maturit%C3%A9%20professionnelle%20%28OOMP%29.md) | Règlement sur l'organisation de la maturité professionnelle | OOMP | 2001-05-01 | 2001-05-01 |
 | [412.107](412.107%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20professionnelle%20commerciale%20d%C3%A9livr%C3%A9e%20par%20les%20Ecoles%20sup%C3%A9rieures%20de%20commerce%E2%80%A6.md) | Règlement de la maturité professionnelle commerciale délivrée par les Ecoles supérieures de commerce du canton du Valais |  | 1999-09-01 | 1999-09-01 |
