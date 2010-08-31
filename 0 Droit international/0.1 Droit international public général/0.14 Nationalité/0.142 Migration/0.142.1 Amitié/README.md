@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 183](https://img.shields.io/badge/Actes-183-A3261F)
+![Actes: 184](https://img.shields.io/badge/Actes-184-A3261F)
 
 ## Domaines
 
@@ -18,6 +18,7 @@
 | [0.142.103](0.142.103%20Accord%20europ%C3%A9en%20sur%20le%20r%C3%A9gime%20de%20la%20circulation%20des%20personnes%20entre%20les%20pays%20membres%20du%20Conseil%E2%80%A6%20%281957%29.md) | Accord européen du 13 décembre 1957 sur le régime de la circulation des personnes entre les pays membres du Conseil de l'Europe (avec annexe) |  | 1967-01-01 | 2007-12-20 ([RO 2008 651](https://fedlex.data.admin.ch/eli/oc/2008/156)) |
 | [0.142.104](0.142.104%20Accord%20europ%C3%A9en%20sur%20la%20circulation%20des%20jeunes%20sous%20couvert%20du%20passeport%20collectif%E2%80%A6%20%28avec%20mod%C3%A8le%29.md) | Accord européen du 16 décembre 1961 sur la circulation des jeunes sous couvert du passeport collectif entre les pays membres du Conseil de l'Europe (avec modèle) |  | 1967-01-21 | 2004-07-19 ([RO 1967 845](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.142.111.141](0.142.111.141%20Convention%20avec%20l%27Afghanistan%20%28avec%20prot.%20fin.%29.md) | Convention du 17 février 1928 entre la Suisse et l'Afghanistan (avec prot. fin.) |  | 1928-04-20 | 1928-04-20 ([RO 44 236](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
+| [0.142.111.182](0.142.111.182%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Afrique%20du%20Sud%20relatif%20%C3%A0%20la%20suppression%E2%80%A6%20%282010%29.md) | Accord du 3 juin 2010 entre le Conseil fédéral suisse et le Gouvernement de la République d'Afrique du Sud relatif à la suppression de l'obligation de visa pour les titulaires d'un passeport diplomatique, officiel ou de service valable |  | 2010-09-01 | 2010-09-01 ([RO 2010 3519](https://fedlex.data.admin.ch/eli/oc/2010/498)) |
 | [0.142.111.187](0.142.111.187%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Afrique%20du%20Sud%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281998%29.md) | Accord du 15 juin 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Afrique du Sud relatif à l'échange de stagiaires |  | 1998-06-15 | 1998-06-15 ([RO 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Convention%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20l%27Albanie%20%28avec%20prot.%20fin.%29.md) | Convention d'établissement et de commerce du 10 juin 1929 entre la Suisse et l'Albanie (avec prot. fin.) |  | 1930-03-03 | 1930-03-03 ([RO 46 82](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
 | [0.142.111.232](0.142.111.232%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Albanie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282004%29.md) | Accord du 19 mars 2004 entre le Conseil fédéral suisse et le Gouvernement de la République d'Albanie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique |  | 2004-07-01 | 2004-07-01 ([RO 2004 3945](https://fedlex.data.admin.ch/eli/oc/2004/562)) |
