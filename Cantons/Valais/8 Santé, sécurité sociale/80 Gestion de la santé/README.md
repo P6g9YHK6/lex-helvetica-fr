@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [801.100](801.100%20Ordonnance%20sur%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%20des%20maladies%20non-transmissibles%E2%80%A6%20%28OPPS%29.md) | Ordonnance sur la promotion de la santé et la prévention des maladies non-transmissibles et des accidents | OPPS | 2009-07-01 | 2009-07-01 |
 | [801.110](801.110%20Arr%C3%AAt%C3%A9%20fixant%20le%20bar%C3%A8me%20du%20droit%20sp%C3%A9cial%20per%C3%A7u%20pour%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%E2%80%A6.md) | Arrêté fixant le barème du droit spécial perçu pour la promotion de la santé et la prévention des maladies |  | 2010-01-01 | 2010-01-01 |
 | [801.20](801.20%20Ordonnance%20concernant%20les%20structures%20de%20la%20sant%C3%A9%20mentale%20du%20canton%20du%20Valais.md) | Ordonnance concernant les structures de la santé mentale du canton du Valais |  | 1996-12-01 | 1996-12-01 |
+| [805.1](805.1%20Loi%20sur%20les%20soins%20de%20longue%20dur%C3%A9e%20%28LSLD%29.md) | Loi sur les soins de longue durée | LSLD | 2010-09-01 | 2010-09-01 |
