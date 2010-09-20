@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2010-06-01"
+version_date: "2010-09-21"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -403,7 +403,7 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 ### Art. 14(2) Principe <a id="art-14"></a>
 
-1 Le Conseil d’Etat est autorisé à adapter au coût de la vie les traitements prévus aux articles 2 et 3 selon les modalités ci-après. (15) Indexation annuelle 2 A cette fin, il est autorisé à modifier à la fin de chaque année, pour l'année suivante, les traitements en les adaptant proportionnellement à l’évolution de l’indice genevois des prix à la consommation, calculée sur la base de la différence entre l’indice du mois de novembre de l’année précédente et celui du mois de novembre de l'année en cours.(23) 3 L'échelle prévue par la présente loi correspond à celle en vigueur dès le 31 décembre 2007; l'indexation porte sur le traitement minimum de la classe 4, position 0; les écarts, puis les augmentations annuelles, sont fixés conformément à l'article 2, alinéa 2. Ces majorations ne peuvent toutefois excéder 15% du total des montants déterminés par la présente loi.(29) 4 Le Conseil d'Etat verse en outre, afin d'assurer la compensation intégrale du renchérissement, une allocation unique dite de vie chère, au début de chaque année, aux membres du personnel situés dans les classes 4 à 13 de l'échelle des traitements pour autant que leur traitement annuel maximum, pour un taux d'activité à plein temps, ne dépasse pas celui alloué :
+1 Le Conseil d’Etat est autorisé à adapter au coût de la vie les traitements prévus aux articles 2 et 3 selon les modalités ci-après. (15) Indexation annuelle 2 A cette fin, il est autorisé à modifier à la fin de chaque année, pour l'année suivante, les traitements en les adaptant proportionnellement à l'évolution de l'indice genevois des prix à la consommation, calculée sur la base de la différence entre l'indice du mois d'octobre de l'année précédente et celui du mois d'octobre de l'année en cours.(36) 3 L'échelle prévue par la présente loi correspond à celle en vigueur dès le 31 décembre 2007; l'indexation porte sur le traitement minimum de la classe 4, position 0; les écarts, puis les augmentations annuelles, sont fixés conformément à l'article 2, alinéa 2. Ces majorations ne peuvent toutefois excéder 15% du total des montants déterminés par la présente loi.(29) 4 Le Conseil d'Etat verse en outre, afin d'assurer la compensation intégrale du renchérissement, une allocation unique dite de vie chère, au début de chaque année, aux membres du personnel situés dans les classes 4 à 13 de l'échelle des traitements pour autant que leur traitement annuel maximum, pour un taux d'activité à plein temps, ne dépasse pas celui alloué :
 
 - a) aux classes 4 à 7, position 22
 - b) à la classe 8, position 17
@@ -537,7 +537,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 ### Art. 46(29) Dispositions transitoires <a id="art-46"></a>
 
-1 Le traitement des collaborateurs qui sont déjà membres de la fonction publique cantonale au 31 décembre 2008 est fixé selon l'échelle prévue par la présente loi. 2 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel. 3 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. 4 Lorsqu'une institution de prévoyance de droit public cantonale fixe le traitement déterminant de ses assurés en référence à l'échelle des traitements des membres du personnel de l'Etat, celui-ci s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi.
+1 Le traitement des collaborateurs qui sont déjà membres de la fonction publique cantonale au 31 décembre 2008 est fixé selon l'échelle prévue par la présente loi. 2 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel. 3 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. 4 Lorsqu'une institution de prévoyance de droit public cantonale fixe le traitement déterminant de ses assurés en référence à l'échelle des traitements des membres du personnel de l'Etat, celui-ci s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi. 5 L'année de l'entrée en vigueur de la modification du 28 mai 2010, l'indexation annuelle est calculée sur la base de la différence entre l'indice du mois de novembre de l'année précédente et celui du mois d’octobre de l'année en cours.(36)
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -612,3 +612,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 33. n.t. : 1 | 18.03.2010 | 01.06.2010 |
 | 34. n.t. : rectification selon 7C/1, B 2 05 (25/1) | 18.05.2010 | 18.05.2010 |
 | 35. n.t. : rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
+| 36. n. : 46/5; n.t. : 14/2 | 28.05.2010 | 21.09.2010 |
