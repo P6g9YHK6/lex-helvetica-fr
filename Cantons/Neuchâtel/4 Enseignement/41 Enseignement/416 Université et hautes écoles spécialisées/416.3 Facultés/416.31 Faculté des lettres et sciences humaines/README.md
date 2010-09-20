@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -15,4 +15,3 @@
 | [416.312.2](416.312.2%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20Ma%C3%AEtrise%20universitaire%20en%20logop%C3%A9die.md) | Règlement d'études et d'examens de la Maîtrise universitaire en logopédie |  | 2008-01-16 | 2009-11-02 |
 | [416.315](416.315%20R%C3%A8glement%20de%20l%27Institut%20de%20langue%20et%20civilisation%20fran%C3%A7aises%20%28ILCF%29%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement de l'Institut de langue et civilisation françaises (ILCF) de l'Université de Neuchâtel |  | 2005-10-01 | 2007-08-01 |
 | [416.315.1](416.315.1%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20certificat%20d%27%C3%A9tudes%20fran%C3%A7aises%20et%20du%20dipl%C3%B4me%20pour%20l%27enseignement%E2%80%A6.md) | Règlement d'études et d'examens du certificat d'études françaises et du diplôme pour l'enseignement du français langue étrangère de l'Université de Neuchâtel |  | 2005-10-01 | 2007-10-01 |
-| [416.318](416.318%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20de%20la%20formation%20en%20sciences%20et%20pratique%20du%20sport%20%28SePS%29.md) | Règlement d'études et d'examens de la formation en sciences et pratique du sport (SePS) |  | 2005-10-01 | 2005-10-01 |
