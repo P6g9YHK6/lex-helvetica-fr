@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
@@ -57,3 +57,4 @@
 | [0.362.380.039](0.362.380.039%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 17 décembre 2009 entre la Suisse et l'Union européenne concernant la reprise de la décision 2009/876/CE de la Commission du 30 novembre 2009 portant sur l'adoption de mesures techniques pour le système d'information sur les visas (Développement de l'acquis Schengen) |  | 2010-04-08 | 2010-04-08 ([RO 2010 3121](https://fedlex.data.admin.ch/eli/oc/2010/418)) |
 | [0.362.380.040](0.362.380.040%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 26 mai 2010 entre la Suisse et l'Union européenne concernant la reprise de la décision 2010/252/UE visant à compléter le code frontières Schengen en ce qui concerne la surveillance des frontières extérieures maritimes dans le cadre de la coopération opérationnelle coordonnée par FRONTEX (Développement de l'acquis Schengen) |  | 2010-05-26 | 2010-05-26 ([RO 2010 3123](https://fedlex.data.admin.ch/eli/oc/2010/419)) |
 | [0.362.380.041](0.362.380.041%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 14 janvier 2009 entre la Suisse et l'Union européenne concernant la reprise de la décision-cadre 2008/977/JAI du 27 novembre 2008 relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale (Développement de l'acquis Schengen) |  | 2010-07-22 | 2010-07-22 ([RO 2010 3417](https://fedlex.data.admin.ch/eli/oc/2010/473)) |
+| [0.362.380.042](0.362.380.042%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 30 janvier 2009 entre la Suisse et la Communauté européenne concernant la reprise de la directive 2008/115/CE du Parlement européen et du Conseil du 16 décembre 2008 relative aux normes et procédures communes applicables dans les États membres au retour des ressortissants de pays tiers en séjour irrégulier (Développement de l'acquis Schengen) |  | 2010-10-13 | 2010-10-13 ([RO 2010 5925](https://fedlex.data.admin.ch/eli/oc/2010/848)) |
