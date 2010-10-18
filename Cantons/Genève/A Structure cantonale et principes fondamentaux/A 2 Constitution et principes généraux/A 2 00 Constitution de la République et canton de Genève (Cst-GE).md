@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2010-05-18"
+version_date: "2010-10-19"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -117,7 +117,7 @@ Définition et conditions 1 Le mandat d’amener est l’acte par lequel un magi
 
 - a) le procureur général;
 - b) le juge d’instruction;
-- c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l'environnement (125);
+- c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (125);
 - d) le chef de la police et les officiers de police désignés par la loi.
 
 2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d’amener.
@@ -849,7 +849,7 @@ La juridiction des prud’hommes (juridiction du travail) est compétente dans l
 
 ##### Art. 141(114) Cour des comptes <a id="art-141"></a>
 
-1 Un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public et des organismes subventionnés est confié à une Cour des comptes. Les contrôles qu’elle opère relèvent du libre choix de la Cour et font l’objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée. 2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire. 3 Sont éligibles à la Cour des comptes les électeurs (aa) jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi. 4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté serment devant le Grand Conseil. 5 La Cour des comptes établit chaque année son budget de fonctionnement, inscrit au budget de l’Etat dans une rubrique spécifique à cet effet, ainsi que ses comptes et un rapport de gestion qui sont soumis à l’approbation du Grand Conseil. 6 Le Grand Conseil exerce la haute surveillance de la Cour des comptes. 7 La loi fixe les compétences et le nombre des membres de la Cour des comptes, qui est composée d’au moins trois magistrats à plein temps et d’au moins un suppléant. Elle règle l’exécution du présent article.
+1 Un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public, des organismes subventionnés, ainsi que du secrétariat général de l’Assemblée constituante, est confié à une Cour des comptes.(126) Les contrôles qu’elle opère relèvent du libre choix de la Cour et font l’objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée. 2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire. 3 Sont éligibles à la Cour des comptes les électeurs (aa) jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi. 4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté serment devant le Grand Conseil. 5 La Cour des comptes établit chaque année son budget de fonctionnement, inscrit au budget de l’Etat dans une rubrique spécifique à cet effet, ainsi que ses comptes et un rapport de gestion qui sont soumis à l’approbation du Grand Conseil. 6 Le Grand Conseil exerce la haute surveillance de la Cour des comptes. 7 La loi fixe les compétences et le nombre des membres de la Cour des comptes, qui est composée d’au moins trois magistrats à plein temps et d’au moins un suppléant. Elle règle l’exécution du présent article.
 
 #### [Art. 142, 143](107)
 
@@ -1195,7 +1195,7 @@ Sont abrogées les lois constitutionnelles :
 
 ### Art. 182(106) Dispositions transitoires <a id="art-182"></a>
 
-1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités. 2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A défaut, elles sont annulées de plein droit.(117) 3 Si la votation populaire prévue à l’alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s’applique aux procédures pendantes devant l’autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d’annulation de plein droit d’une modification légale.(117) 4 L'interdiction des chiens dangereux, au sens de l'article 178C, alinéas 1 et 2, n'est pas applicable aux animaux qui se trouvent légalement sur le territoire du canton avant son adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120) 5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123)
+1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités. 2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A défaut, elles sont annulées de plein droit.(117) 3 Si la votation populaire prévue à l’alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s’applique aux procédures pendantes devant l’autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d’annulation de plein droit d’une modification légale.(117) 4 L'interdiction des chiens dangereux, au sens de l'article 178C, alinéas 1 et 2, n'est pas applicable aux animaux qui se trouvent légalement sur le territoire du canton avant son adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120) 5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123) 6 Les dispositions transitoires relatives aux juridictions de la loi sur l’organisation judiciaire, du 26 septembre 2010, dans leur teneur à cette date, peuvent prévoir l’élection des magistrats du pouvoir judiciaire par le Grand Conseil, respectivement leur maintien ou leur transfert de plein droit dans une juridiction, en dérogation au principe constitutionnel de l’élection par le Conseil général.(127)
 
 ## Historique
 
@@ -1470,3 +1470,5 @@ a. : 48/3
 
 | 125. n.t. : rectification selon 7C/1, B 2 05 (16/1c) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
+| 126. n.t. : 141/1 phr. 1 | 26.09.2010 | 19.10.2010 |
+| 127. n. : 182/6 | 26.09.2010 | 19.10.2010 |
