@@ -4,7 +4,7 @@ nr: "D 1 12"
 title: "Loi instituant une Cour des comptes"
 short: "LICC"
 link: "https://www.lexfind.ch/fe/de/tol/31726"
-version_date: "2010-08-31"
+version_date: "2010-10-19"
 type: "Loi"
 in_force_since: "2006-01-26"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Buts <a id="art-1"></a>
 
-1 La Cour des comptes a pour but d’assurer un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public et des organismes subventionnés. La Cour des comptes effectue les contrôles de sa propre initiative, indépendamment des contrôles effectués, en vertu de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995, par l’inspection cantonale des finances, par le Conseil d’Etat, par le Grand Conseil et par la commission externe d’évaluation des politiques publiques. 2 La Cour des comptes vérifie d’office et selon son libre choix la légalité des activités et la régularité des recettes et des dépenses décrites dans les comptes et s’assure du bon emploi des crédits, fonds et valeurs gérés par les entités contrôlées. 3 Elle signale aux autorités compétentes les abus et autres irrégularités constatés. 4 La Cour des comptes établit des rapports portant sur les contrôles qu’elle a opérés.
+1 La Cour des comptes a pour but d’assurer un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public, des organismes subventionnés, ainsi que du secrétariat général de l’Assemblée constituante.(3) La Cour des comptes effectue les contrôles de sa propre initiative, indépendamment des contrôles effectués, en vertu de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995, par l’inspection cantonale des finances, par le Conseil d’Etat, par le Grand Conseil et par la commission externe d’évaluation des politiques publiques. 2 La Cour des comptes vérifie d’office et selon son libre choix la légalité des activités et la régularité des recettes et des dépenses décrites dans les comptes et s’assure du bon emploi des crédits, fonds et valeurs gérés par les entités contrôlées. 3 Elle signale aux autorités compétentes les abus et autres irrégularités constatés. 4 La Cour des comptes établit des rapports portant sur les contrôles qu’elle a opérés.
 
 ### Art. 2 Démarches de tiers <a id="art-2"></a>
 
@@ -40,8 +40,8 @@ Sont soumises aux contrôles effectués par la Cour des comptes les entités sui
 - d) les institutions cantonales de droit public;
 - e) les autorités communales, les services et les institutions qui en dépendent;
 - f) les institutions privées dans lesquelles l’Etat possède une participation financière majoritaire ou une représentation majoritaire au sein des organes supérieurs de l’institution;
-- g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens de l’article 35 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre
-- 1993.(1)
+- g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens de l’article 35 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;(1)
+- h) le secrétariat général de l’Assemblée constituante.(3)
 
 ## Chapitre II Organisation
 
@@ -65,8 +65,8 @@ Sont soumises aux contrôles effectués par la Cour des comptes les entités sui
 
 1 La Cour des comptes est assistée d’un personnel qui lui est rattaché hiérarchiquement et dont elle détermine les qualifications et les attributions. 2 La Cour des comptes choisit librement son personnel dans le cadre de son budget de fonctionnement approuvé par le Grand Conseil. 3 Le personnel de la Cour est géré administrativement par l’office du personnel de l’Etat, sur délégation de la Cour des comptes. 4 Lors de l’engagement de son personnel, la Cour des comptes détermine son statut, lequel peut être :
 
-- a) un statut de droit public, régi par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (3), du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(3), du 21 décembre 1973. L’acte formel de nomination du personnel de la Cour est effectué par le Conseil d’Etat, sur préavis de la Cour des comptes;
-- b) un statut de droit privé régi par le code des obligations, du 30 mars 1911, sous réserve des dérogations prévues par la présente loi. 5 Le personnel de la Cour des comptes est soumis au secret de fonction, au sens de l’article 9A de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(3), du 4 décembre 1997, et assermenté par la Cour des comptes, conformément à l’article 4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965.
+- a) un statut de droit public, régi par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (4), du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(4), du 21 décembre 1973. L’acte formel de nomination du personnel de la Cour est effectué par le Conseil d’Etat, sur préavis de la Cour des comptes;
+- b) un statut de droit privé régi par le code des obligations, du 30 mars 1911, sous réserve des dérogations prévues par la présente loi. 5 Le personnel de la Cour des comptes est soumis au secret de fonction, au sens de l’article 9A de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(4), du 4 décembre 1997, et assermenté par la Cour des comptes, conformément à l’article 4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965.
 
 ## Chapitre III Moyens
 
@@ -117,4 +117,5 @@ Modifications et commentaire :
 |---|---|---|
 | a. ad 4/2a : refus de la garantie par l’Assemblée fédérale, selon arrêté du 15.03.2007 | — | — |
 | 2. n.t. : 3/c | 26.06.2008 | 02.09.2008 |
-| 3. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5) | 31.08.2010 | 31.08.2010 |
+| 3. n. : 3/h; n.t. : 1/1 phr. 1 | 29.01.2010 | 19.10.2010 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5) | 31.08.2010 | 31.08.2010 |
