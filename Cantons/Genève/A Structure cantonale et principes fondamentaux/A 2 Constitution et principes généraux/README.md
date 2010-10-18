@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2010-05-18 |
+| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2010-10-19 |
 | [A 2 01](A%202%2001%20Loi%20constitutionnelle%20compl%C3%A9tant%20la%20constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28LCCst-GE%29.md) | Loi constitutionnelle complétant la constitution de la République et canton de Genève | LCCst-GE | 2008-04-08 | 2008-04-08 |
 | [A 2 01.01](A%202%2001.01%20R%C3%A8glement%20de%20l%27Assembl%C3%A9e%20constituante%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28RACst%29.md) | Règlement de l'Assemblée constituante de la République et canton de Genève | RACst | 2009-02-02 | 2010-08-31 |
 | [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2010-01-01 |
