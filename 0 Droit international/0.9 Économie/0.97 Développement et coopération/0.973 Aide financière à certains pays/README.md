@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.973.216.71](0.973.216.71%20Accord%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20populaire%20du%20Bangladesh%20sur%20la%20reconnaissance%E2%80%A6%20%281974%29.md) | Accord du 4 décembre 1974 entre le Gouvernement de la Confédération suisse et le gouvernement de la République populaire du Bangladesh sur la reconnaissance de dettes |  | 1975-10-10 | 1975-10-10 ([RO 1976 202](https://fedlex.data.admin.ch/eli/oc/1976/202_202_202)) |
 | [0.973.216.72](0.973.216.72%20Accord%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20populaire%20du%20Bangladesh%20sur%20la%20consolidation%E2%80%A6%20%281974%29.md) | Accord du 4 décembre 1974 entre le Gouvernement de la Confédération suisse et le gouvernement de la République populaire du Bangladesh sur la consolidation de dettes |  | 1975-10-10 | 1975-10-10 ([RO 1976 206](https://fedlex.data.admin.ch/eli/oc/1976/206_206_206)) |
+| [0.973.221.41](0.973.221.41%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Bulgarie%20concernant%20la%20mise%20en%20%C2%9Cuvre%E2%80%A6%20%282010%29.md) | Accord-cadre du 7 septembre 2010 entre le Conseil fédéral suisse et le Gouvernement de la République de Bulgarie concernant la mise en uvre du programme de coopération helvético-bulgare visant à réduire les disparités économiques et sociales au sein de l'Union européenne élargie (avec annexes) |  | 2010-10-25 | 2010-10-25 ([RO 2010 5133](https://fedlex.data.admin.ch/eli/oc/2010/740)) |
 | [0.973.224.51](0.973.224.51%20%C3%89change%20de%20lettres%20avec%20le%20Chili%20concernant%20des%20cr%C3%A9dits%20accord%C3%A9s%20par%20un%20consortium%20de%20banques%E2%80%A6%20%281961%29.md) | Échange de lettres du 24 novembre 1961 entre la Suisse et le Chili concernant des crédits accordés par un consortium de banques suisses au Chili en vue du redressement de son économie |  | 1961-11-24 | 1961-11-24 ([RO 1962 77](https://fedlex.data.admin.ch/eli/oc/1962/75_77_79)) |
 | [0.973.224.52](0.973.224.52%20Accord%20de%20consolidation%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20%281972%29.md) | Accord de consolidation du 28 juillet 1972 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République du Chili |  | 1972-09-11 | 1972-09-11 ([RO 1972 2693](https://fedlex.data.admin.ch/eli/oc/1972/2639_2693_2473)) |
 | [0.973.224.53](0.973.224.53%20Accord%20de%20consolidation%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20%281975%29.md) | Accord de consolidation du 7 janvier 1975 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République du Chili |  | 1975-01-30 | 1975-01-30 ([RO 1975 315](https://fedlex.data.admin.ch/eli/oc/1975/315_315_315)) |
