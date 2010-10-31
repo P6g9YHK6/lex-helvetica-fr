@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.632.311.181](0.632.311.181%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20les%20%C3%89tats%20de%20la%20SACU%20%282006%29.md) | Accord de libre-échange du 7 août 2006 entre les États de l'AELE et les États de la SACU (avec annexes) |  | 2008-05-01 | 2008-05-01 ([RO 2008 2309](https://fedlex.data.admin.ch/eli/oc/2008/336)) |
 | [0.632.311.181.1](0.632.311.181.1%20Accord%20agricole%20avec%20les%20%C3%89tats%20de%20la%20SACU%20%282006%29.md) | Accord agricole du 7 août 2006 entre la Suisse et les États de la SACU (avec annexes) |  | 2008-05-01 | 2008-05-01 ([RO 2008 2333](https://fedlex.data.admin.ch/eli/oc/2008/338)) |
 | [0.632.311.231](0.632.311.231%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20R%C3%A9publique%20d%27Albanie%20%282009%29.md) | Accord de libre-échange du 17 décembre 2009 entre les États de l'AELE et la République d'Albanie (avec annexes et prot.) |  | 2010-11-01 | 2010-11-01 ([RO 2010 4805](https://fedlex.data.admin.ch/eli/oc/2010/685)) |
+| [0.632.311.231.1](0.632.311.231.1%20Accord%20agricole%20avec%20la%20R%C3%A9publique%20d%27Albanie%20%282009%29.md) | Accord agricole du 17 décembre 2009 entre la Confédération suisse et la République d'Albanie (avec annexes) |  | 2010-11-01 | 2010-11-01 ([RO 2010 4827](https://fedlex.data.admin.ch/eli/oc/2010/686)) |
 | [0.632.312.32](0.632.312.32%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20le%20Canada%20%28avec%20points%20d%27entente%20et%20annexes%29.md) | Accord de libre-échange du 26 janvier 2008 entre les États de l'AELE et le Canada (avec points d'entente et annexes) |  | 2009-07-01 | 2009-07-01 ([RO 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.321](0.632.312.321%20Accord%20sur%20l%27agriculture%20avec%20le%20Canada%20%282008%29.md) | Accord sur l'agriculture du 26 janvier 2008 entre la Confédération suisse et le Canada (avec annexes) |  | 2009-07-01 | 2009-07-01 ([RO 2009 3883](https://fedlex.data.admin.ch/eli/oc/2009/489)) |
 | [0.632.312.451](0.632.312.451%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20R%C3%A9publique%20du%20Chili%20%282003%29.md) | Accord de libre-échange du 26 juin 2003 entre les États de l'AELE et la République du Chili (avec annexes) |  | 2004-12-01 | 2010-10-01 ([RO 2011 2231](https://fedlex.data.admin.ch/eli/oc/2011/301)) |
