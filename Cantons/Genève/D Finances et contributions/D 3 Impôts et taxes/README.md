@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -17,7 +17,8 @@
 | [D 3 05.30](D%203%2005.30%20Arr%C3%AAt%C3%A9%20approuvant%20le%20nombre%20des%20centimes%20additionnels%20%C3%A0%20percevoir%20pour%20l%E2%80%99ann%C3%A9e%202026%20par%E2%80%A6%20%28ArCA-2026%29.md) | Arrêté approuvant le nombre des centimes additionnels à percevoir pour l’année 2026 par les communes du canton de Genève, à l’exception de la commune de Vernier | ArCA-2026 | 2005-01-01 | 2010-01-01 |
 | [D 3 06](D%203%2006%20Loi%20relative%20%C3%A0%20la%20diminution%20de%20l%27imp%C3%B4t%20sur%20le%20revenu%20des%20personnes%20physiques%20%28LDIRPP%29.md) | Loi relative à la diminution de l'impôt sur le revenu des personnes physiques | LDIRPP | 1999-10-16 | 1999-10-16 |
 | [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2010-08-05 |
-| [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2010-01-21 |
+| [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2010-11-11 |
+| [D 3 08.03](D%203%2008.03%20R%C3%A8glement%20transitoire%20relatif%20%C3%A0%20la%20d%C3%A9duction%20des%20imp%C3%B4ts%20fonciers%20pour%20l%27imp%C3%B4t%20sur%20le%20revenu%E2%80%A6%20%28RTDIF%29.md) | Règlement transitoire relatif à la déduction des impôts fonciers pour l'impôt sur le revenu des personnes physiques | RTDIF | 2010-11-11 | 2010-11-11 |
 | [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2010-01-01 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2010-01-01 |
 | [D 3 11](D%203%2011%20Loi%20relative%20%C3%A0%20la%20pr%C3%A9paration%20de%20l%27estimation%20des%20immeubles%20%28LPEI%29.md) | Loi relative à la préparation de l'estimation des immeubles | LPEI | 2006-01-01 | 2009-01-01 |
