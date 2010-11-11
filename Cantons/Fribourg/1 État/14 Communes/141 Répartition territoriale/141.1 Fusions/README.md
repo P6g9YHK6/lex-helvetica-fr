@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [141.1.17](141.1.17%20D%C3%A9cret%20concernant%20la%20fusion%20des%20communes%20de%20Pont-en-Ogoz%20et%20Villars%20d%27Avry.md) | Décret concernant la fusion des communes de Pont-en-Ogoz et Villars d'Avry |  | 1996-07-01 | 1996-07-01 |
 | [141.1.18](141.1.18%20D%C3%A9cret%20concernant%20la%20fusion%20des%20communes%20de%20Plasselb%20et%20de%20Neuhaus.md) | Décret concernant la fusion des communes de Plasselb et de Neuhaus |  | 1996-07-01 | 1996-07-01 |
 | [141.1.19](141.1.19%20D%C3%A9cret%20concernant%20la%20fusion%20des%20communes%20de%20Rossens%20et%20d%27Illens.md) | Décret concernant la fusion des communes de Rossens et d'Illens |  | 1996-07-01 | 1996-07-01 |
+| [141.1.2](141.1.2%20Liste%20chronologique%20des%20fusions%2C%20divisions%20et%20changements%20de%20nom%20des%20communes.md) | Liste chronologique des fusions, divisions et changements de nom des communes |  | 2010-11-12 | 2010-11-12 |
 | [141.1.20](141.1.20%20D%C3%A9cret%20concernant%20la%20fusion%20des%20communes%20de%20Villarimboud%20et%20de%20Macconnens.md) | Décret concernant la fusion des communes de Villarimboud et de Macconnens |  | 1996-07-01 | 1996-07-01 |
 | [141.1.21](141.1.21%20D%C3%A9cret%20concernant%20la%20fusion%20des%20communes%20de%20Courlevon%20et%20de%20Coussiberl%C3%A9.md) | Décret concernant la fusion des communes de Courlevon et de Coussiberlé |  | 1996-07-01 | 1996-07-01 |
 | [141.1.22](141.1.22%20D%C3%A9cret%20concernant%20la%20fusion%20des%20communes%20de%20Burg%20et%20de%20Morat.md) | Décret concernant la fusion des communes de Burg et de Morat |  | 1996-07-01 | 1996-07-01 |
