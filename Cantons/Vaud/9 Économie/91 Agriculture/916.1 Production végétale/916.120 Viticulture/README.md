@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [916.125](916.125%20LOI%20sur%20la%20viticulture%20%28LV%29.md) | LOI sur la viticulture | LV | 2004-06-01 | 2009-01-01 |
 | [916.125.1](916.125.1%20R%C3%88GLEMENT%20sur%20la%20limitation%20de%20la%20production%20et%20le%20contr%C3%B4le%20officiel%20de%20la%20vendange%20%28RLPV%29.md) | RÈGLEMENT sur la limitation de la production et le contrôle officiel de la vendange | RLPV | 2001-06-18 | 2007-05-01 |
-| [916.125.2](916.125.2%20R%C3%88GLEMENT%20sur%20les%20vins%20vaudois%20%28RVV%29.md) | RÈGLEMENT sur les vins vaudois | RVV | 2000-06-16 | 2009-06-01 |
+| [916.125.2](916.125.2%20R%C3%88GLEMENT%20sur%20les%20vins%20vaudois%20%28RVV%29.md) | RÈGLEMENT sur les vins vaudois | RVV | 2000-06-16 | 2010-11-15 |
 | [916.125.2.1](916.125.2.1%20R%C3%88GLEMENT%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20Service%20de%20la%20viticulture%20et%20la%20Commission%E2%80%A6%20%28RE-OCV%29.md) | RÈGLEMENT fixant les émoluments perçus par le Service de la viticulture et la Commission de dégustation des vins d'appellation d'origine contrôlée | RE-OCV | 1996-03-06 | 1996-03-06 |
 | [916.125.6](916.125.6%20R%C3%88GLEMENT%20sur%20les%20analyses%20oenologiques%20%28RAOe%29.md) | RÈGLEMENT sur les analyses oenologiques | RAOe | 2003-12-01 | 2003-12-01 |
 | [916.125.7](916.125.7%20ARR%C3%8AT%C3%89%20relatif%20%C3%A0%20la%20d%C3%A9g%C3%A9n%C3%A9rescence%20infectieuse%20de%20la%20vigne%20%28ADIV%29.md) | ARRÊTÉ relatif à la dégénérescence infectieuse de la vigne | ADIV | 1950-06-12 | 1950-06-12 |
