@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.232.121.1](0.232.121.1%20Arrangement%20de%20La%20Haye%20concernant%20le%20d%C3%A9p%C3%B4t%20international%20des%20dessins%20ou%20mod%C3%A8les%20industriels%E2%80%A6%20%281934%29.md) | Arrangement de La Haye concernant le dépôt international des dessins ou modèles industriels, révisé à Londres le 2 juin 1934 |  | 1939-11-24 | 2010-01-01 ([RO 2010 403](https://fedlex.data.admin.ch/eli/oc/2010/47)) |
 | [0.232.121.12](0.232.121.12%20Acte%20compl%C3%A9mentaire%20de%20Stockholm%20%C3%A0%20l%27Arrangement%20de%20la%20Haye%20concernant%20le%20d%C3%A9p%C3%B4t%20international%E2%80%A6%20%281967%29.md) | Acte complémentaire de Stockholm du 14 juillet 1967 à l'Arrangement de la Haye concernant le dépôt international des dessins ou modèles industriels |  | 1975-09-27 | 2007-03-06 ([RO 1970 601](https://fedlex.data.admin.ch/eli/oc/1970/600_601_601)) |
 | [0.232.121.13](0.232.121.13%20Protocole%20de%20Gen%C3%A8ve%20relatif%20%C3%A0%20l%27Arrangement%20de%20la%20Haye%20concernant%20le%20d%C3%A9p%C3%B4t%20international%E2%80%A6%20%281975%29.md) | Protocole de Genève du 29 août 1975 relatif à l'Arrangement de la Haye concernant le dépôt international des dessins et modèles industriels |  | 1979-04-01 | 1984-08-01 ([RO 1979 607](https://fedlex.data.admin.ch/eli/oc/1979/607_607_607)) |
 | [0.232.121.2](0.232.121.2%20Arrangement%20de%20La%20Haye%20concernant%20le%20d%C3%A9p%C3%B4t%20international%20des%20dessins%20ou%20mod%C3%A8les%20industriels%E2%80%A6%20%281960%29.md) | Arrangement de La Haye concernant le dépôt international des dessins ou modèles industriels, révisé à La Haye le 28 novembre 1960 |  | 1984-08-01 | 2009-05-04 ([RO 2009 3151](https://fedlex.data.admin.ch/eli/oc/2009/392)) |
