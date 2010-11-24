@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Domaines
 
@@ -51,7 +51,6 @@
 | [439.26](439.26%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la convention entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 |
 | [439.27](439.27%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20Convention%20scolaire%20r%C3%A9gionale%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à la Convention scolaire régionale sur la formation aux professions de la santé du Nord-Ouest de la Suisse |  | 2003-07-01 | 2003-07-01 |
 | [439.28](439.28%20Loi%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20au%20concordat%E2%80%A6%20%28HEP-BEJUNE%2C%20L%20Concordat%20HEP-BEJUNE%29.md) | Loi concernant l'adhésion du canton de Berne au concordat intercantonal créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (HEP-BEJUNE) | L Concordat HEP-BEJUNE | 2005-09-01 | 2005-09-01 |
-| [439.29](439.29%20Ordonnance%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20cantonaux%20d%C3%A9livr%C3%A9s%20par%20les%20hautes%20%C3%A9coles%E2%80%A6.md) | Ordonnance concernant la reconnaissance des diplômes cantonaux délivrés par les hautes écoles spécialisées dans le domaine de la santé |  | 2001-10-25 | 2001-10-25 |
 | [439.31](439.31%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20de%20collaboration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
 | [439.32](439.32%20Loi%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20Haute%20Ecole%E2%80%A6.md) | Loi concernant l'adhésion du canton de Berne à la convention intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale et à la convention intercantonale concernant la Haute Ecole Arc Berne-Jura-Neuchâtel |  | 2004-10-01 | 2004-10-01 |
 | [439.321](439.321%20Ordonnance%20concernant%20la%20d%C3%A9signation%20de%20l%27instance%20cantonale%20de%20recours%20pour%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28HES-S2%29.md) | Ordonnance concernant la désignation de l'instance cantonale de recours pour la Haute école spécialisée de Suisse romande santé-social (HES-S2) |  | 2003-10-01 | 2003-10-01 |
