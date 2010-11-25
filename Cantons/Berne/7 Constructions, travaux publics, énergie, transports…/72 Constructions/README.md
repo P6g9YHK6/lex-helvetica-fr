@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [725.1](725.1%20D%C3%A9cret%20concernant%20la%20proc%C3%A9dure%20d%27octroi%20du%20permis%20de%20construire%20%28DPC%29.md) | Décret concernant la procédure d'octroi du permis de construire | DPC | 2005-08-01 | 2010-01-01 |
 | [725.211](725.211%20Ordonnance%20concernant%20la%20Commission%20cantonale%20pour%20la%20sauvegarde%20des%20int%C3%A9r%C3%AAts%20des%20handicap%C3%A9s%E2%80%A6%20%28OCHC%29.md) | Ordonnance concernant la Commission cantonale pour la sauvegarde des intérêts des handicapés dans la domaine de la construction | OCHC | 1995-11-01 | 1995-11-01 |
 | [728.1](728.1%20D%C3%A9cret%20concernant%20le%20remaniement%E2%80%A6%20%28D%C3%A9cret%20sur%20le%20remaniement%20parcellaire%20de%20terrains%20%C3%A0%20b%C3%A2tir-DRTB%29.md) | Décret concernant le remaniement parcellaire de terrains à bâtir, les rectifications de limites et les libérations ou transferts de servitudes | Décret sur le remaniement parcellaire de terrains à bâtir/DRTB | 1998-01-01 | 2010-01-01 |
+| [721.2-1](721.2-1%20Accord%20intercantonal%20harmonisant%20la%20terminologie%20dans%20le%20domaine%20des%20constructions%20%28AIHC%29.md) | Accord intercantonal harmonisant la terminologie dans le domaine des constructions | AIHC | 2010-11-26 | 2010-11-26 |
