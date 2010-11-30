@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [215.122.14](215.122.14%20Loi%20concernant%20le%20rachat%20des%20droits%20de%20propri%C3%A9t%C3%A9%20et%20d%E2%80%99usufruit%20grevant%20les%20arbres%20situ%C3%A9s%E2%80%A6.md) | Loi concernant le rachat des droits de propriété et d’usufruit grevant les arbres situés sur le fonds d’un tiers |  | 1979-01-01 | 1979-01-01 |
-| [215.124.1](215.124.1%20Loi%20introductive%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20foncier%20rural.md) | Loi introductive à la loi fédérale sur le droit foncier rural |  | 2006-01-01 | 2009-05-01 |
+| [215.124.1](215.124.1%20Loi%20introductive%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20foncier%20rural.md) | Loi introductive à la loi fédérale sur le droit foncier rural |  | 2006-01-01 | 2010-12-01 |
 | [215.126.1](215.126.1%20Loi%20portant%20ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20par%20des%20personnes%E2%80%A6.md) | Loi portant exécution de la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des personnes à l’étranger |  | 1988-07-01 | 1988-07-01 |
 | [215.126.10](215.126.10%20Arr%C3%AAt%C3%A9%20dressant%20la%20liste%20des%20lieux%20dans%20lesquels%20l%27acquisition%20de%20logements%20de%20vacances%E2%80%A6.md) | Arrêté dressant la liste des lieux dans lesquels l'acquisition de logements de vacances ou d'appartements dans un apparthôtel peut être autorisée |  | 1996-07-01 | 2007-01-01 |
 | [215.126.2](215.126.2%20Loi%20touchant%20les%20acquisitions%20d%E2%80%99immeubles%20et%20de%20droits%20hypoth%C3%A9caires.md) | Loi touchant les acquisitions d’immeubles et de droits hypothécaires |  | 1979-01-01 | 1979-01-01 |
