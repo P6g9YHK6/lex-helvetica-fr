@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -30,4 +30,5 @@
 | [455.1](455.1%20Ordonnance%20sur%20la%20protection%20des%20animaux%20%28OPAn%29.md) | Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn) | OPAn | 2008-09-01 | 2009-03-01 ([RO 2009 565](https://fedlex.data.admin.ch/eli/oc/2009/99)) |
 | [455.109.1](455.109.1%20Ordonnance%20du%20DFE%20sur%20les%20formations%20%C3%A0%20la%20d%C3%A9tention%20d%E2%80%99animaux%20et%20%C3%A0%20la%20mani%C3%A8re%20de%20les%20traiter.md) | Ordonnance du DFE sur les formations à la détention d’animaux et à la manière de les traiter |  | 2008-10-01 | 2008-10-01 ([RO 2008 4303](https://fedlex.data.admin.ch/eli/oc/2008/609)) |
 | [455.110.1](455.110.1%20Ordonnance%20de%20l%E2%80%99OVF%20sur%20la%20d%C3%A9tention%20des%20animaux%20de%20rente%20et%20des%20animaux%20domestiques.md) | Ordonnance de l’OVF sur la détention des animaux de rente et des animaux domestiques |  | 2008-10-01 | 2008-10-01 ([RO 2008 4325](https://fedlex.data.admin.ch/eli/oc/2008/610)) |
+| [455.110.2](455.110.2%20Ordonnance%20de%20l%E2%80%99OVF%20sur%20la%20protection%20des%20animaux%20lors%20de%20leur%20abattage%20%28OPAnAb%29.md) | Ordonnance de l’OVF sur la protection des animaux lors de leur abattage (OPAnAb) | OPAnAb | 2010-12-01 | 2010-12-01 ([RO 2010 4245](https://fedlex.data.admin.ch/eli/oc/2010/615)) |
 | [455.163](455.163%20Ordonnance%20de%20l%27OSAV%20concernant%20la%20d%C3%A9tention%20des%20animaux%E2%80%A6%20%28Ordonnance%20sur%20l%27exp%C3%A9rimentation%20animale%29.md) | Ordonnance de l'OSAV du 12 avril 2010 concernant la détention des animaux d'expérience, la production d'animaux génétiquement modifiés et les méthodes utilisées dans l'expérimentation animale (Ordonnance sur l'expérimentation animale) |  | 2010-05-01 | 2010-05-01 ([RO 2010 1479](https://fedlex.data.admin.ch/eli/oc/2010/207)) |
