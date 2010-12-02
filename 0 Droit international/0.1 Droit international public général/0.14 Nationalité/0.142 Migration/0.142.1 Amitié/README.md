@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 186](https://img.shields.io/badge/Actes-186-A3261F)
+![Actes: 187](https://img.shields.io/badge/Actes-187-A3261F)
 
 ## Domaines
 
@@ -116,6 +116,7 @@
 | [0.142.114.547](0.142.114.547%20Accord%20avec%20l%27Italie%20concernant%20l%27exercice%20des%20professions%20d%27ing%C3%A9nieur%20et%20d%27architecte%20%281934%29.md) | Accord du 5 mai 1934 entre la Suisse et l'Italie concernant l'exercice des professions d'ingénieur et d'architecte |  | 1938-01-11 | 1938-01-11 ([RO 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.548](0.142.114.548%20Accord%20avec%20l%27Italie%20relatif%20%C3%A0%20l%27%C3%A9migration%20de%20travailleurs%20italiens%20en%20Suisse%20%28avec%20prot.%20fin.%29.md) | Accord du 10 août 1964 entre la Suisse et l'Italie relatif à l'émigration de travailleurs italiens en Suisse (avec prot. fin.) |  | 1965-04-22 | 1965-04-22 ([RO 1965 405](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.549](0.142.114.549%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%20en%20situation%E2%80%A6%20%281998%29.md) | Accord du 10 septembre 1998 entre la Confédération suisse et la République italienne relatif à la réadmission des personnes en situation irrégulière (avec annexe) |  | 2000-05-01 | 2000-05-01 ([RO 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
+| [0.142.114.582](0.142.114.582%20Accord%20avec%20le%20Gouvernement%20de%20la%20Jama%C3%AFque%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20de%20visa%E2%80%A6%20%282010%29.md) | Accord du 3 novembre 2010 entre le Conseil fédéral suisse et le Gouvernement de la Jamaïque sur la suppression réciproque de l'obligation de visa pour les titulaires d'un passeport diplomatique, officiel ou de service |  | 2010-12-03 | 2010-12-03 ([RO 2010 5911](https://fedlex.data.admin.ch/eli/oc/2010/845)) |
 | [0.142.114.631](0.142.114.631%20Trait%C3%A9%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20le%20Japon%20%28avec%20proc%C3%A8s-verbal%20de%20signature%29.md) | Traité d'établissement et de commerce du 21 juin 1911 entre la Suisse et le Japon (avec procès-verbal de signature) |  | 1911-12-21 | 1911-12-21 ([RO 28 65](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.637](0.142.114.637%20Convention%20avec%20le%20Gouvernement%20du%20Japon%20concernant%20l%E2%80%99%C3%A9change%20de%20jeunes%20travailleurs%20%282009%29.md) | Convention du 1<sup>er</sup> septembre 2009 entre le Conseil fédéral suisse et le Gouvernement du Japon concernant l’échange de jeunes travailleurs |  | 2009-09-01 | 2009-09-01 ([RO 2021 123](https://fedlex.data.admin.ch/eli/oc/2021/123)) |
 | [0.142.114.749](0.142.114.749%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20kirghize%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%E2%80%A6%20%282002%29.md) | Accord du 23 octobre 2002 entre le Conseil fédéral suisse et le Gouvernement de la République kirghize relatif à la réadmission des personnes en situation irrégulière (avec annexe) |  | 2003-08-15 | 2003-08-15 ([RO 2004 1117](https://fedlex.data.admin.ch/eli/oc/2004/127)) |
