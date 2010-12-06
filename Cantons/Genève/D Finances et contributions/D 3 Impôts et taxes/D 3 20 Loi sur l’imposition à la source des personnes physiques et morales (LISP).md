@@ -4,7 +4,7 @@ nr: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 short: "LISP"
 link: "https://www.lexfind.ch/fe/de/tol/31309"
-version_date: "2010-01-01"
+version_date: "2010-12-07"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -179,11 +179,11 @@ Celui qui, malgré sommation, manque intentionnellement ou par négligence à un
 
 ### Art. 27(4) Détournement de l’impôt à la source <a id="art-27"></a>
 
-Celui qui, tenu de percevoir l’impôt à la source, détourne à son profit ou à celui d’un tiers les montants perçus sera puni d'une peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.
+Celui qui, tenu de percevoir l’impôt à la source, détourne à son profit ou à celui d’un tiers les montants perçus sera puni d'une peine privative de liberté de 3 ans au plus ou d'une peine pécuniaire.
 
 ### Art. 27A(5) Droit subsidiaire <a id="art-27a"></a>
 
-Dans la mesure où la présente loi ne contient pas de dispositions spéciales, les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie.
+1 Dans la mesure où la présente loi ne contient pas de dispositions spéciales, les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie. 2 Tel est notamment le cas des articles 69, alinéa 3, 71, alinéa 3, et 74A (dénonciation spontanée non punissable) de la loi de procédure fiscale, du 4 octobre 2001. En cas de dénonciation spontanée non punissable d’un détournement de l’impôt à la source, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de détourner des impôts à la source.(7)
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -212,3 +212,6 @@ Modifications :
 | 6. n. : 1/1 phr. 2, 4/3, 7 phr. 2; | 27.09.2009 | 01.01.2010 |
 
 n.t. : 10/3, 11/3
+
+| 7. n. :27A/2 | 23.09.2010 | 07.12.2010 |
+|---|---|---|
