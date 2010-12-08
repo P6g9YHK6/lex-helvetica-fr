@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2010-11-11 |
 | [D 3 08.03](D%203%2008.03%20R%C3%A8glement%20transitoire%20relatif%20%C3%A0%20la%20d%C3%A9duction%20des%20imp%C3%B4ts%20fonciers%20pour%20l%27imp%C3%B4t%20sur%20le%20revenu%E2%80%A6%20%28RTDIF%29.md) | Règlement transitoire relatif à la déduction des impôts fonciers pour l'impôt sur le revenu des personnes physiques | RTDIF | 2010-11-11 | 2010-11-11 |
 | [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2010-01-01 |
+| [D 3 08.07](D%203%2008.07%20R%C3%A8glement%20concernant%20la%20d%C3%A9duction%20en%20cas%20d%27activit%C3%A9%20%C3%A0%202009%20%28RDAC%20%E2%80%93%202001-2009%29.md) | Règlement concernant la déduction en cas d'activité des 2 conjoints pour les périodes fiscales 2001 à 2009 | RDAC – 2001-2009 | 2010-12-09 | 2010-12-09 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2010-01-01 |
 | [D 3 11](D%203%2011%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20physiquesObjet%20de%20l%E2%80%99imp%C3%B4t%20%E2%80%93%20Assujettissement%20%C3%A0%20l%E2%80%99imp%C3%B4t%20%28LIPP-I%29.md) | Loi sur l’imposition des personnes physiquesObjet de l’impôt – Assujettissement à l’impôt | LIPP-I | 2006-01-01 | 2009-01-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2009-01-01 |
