@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [D 1 05.03](D%201%2005.03%20R%C3%A8glement%20sur%20les%20taux%20et%20cat%C3%A9gories%20d%27amortissement%20%28RTxCA%29.md) | Règlement sur les taux et catégories d'amortissement | RTxCA | 2000-05-25 | 2000-05-25 |
 | [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20les%20investissements%20%28RInvest%29.md) | Règlement sur les investissements | RInvest | 2006-11-30 | 2006-11-30 |
 | [D 1 05.09](D%201%2005.09%20R%C3%A8glement%20sur%20les%20cr%C3%A9dits%20suppl%C3%A9mentaires%20%28RCSup%29.md) | Règlement sur les crédits supplémentaires | RCSup | 2009-07-07 | 2009-07-07 |
+| [D 1 05.12](D%201%2005.12%20R%C3%A8glement%20sur%20le%20contentieux%20p%C3%A9cuniaire%20de%20l%27administration%20cantonale%20%28RCP%C3%A9c%29.md) | Règlement sur le contentieux pécuniaire de l'administration cantonale | RCPéc | 2010-12-09 | 2010-12-09 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2010-06-01 |
 | [D 1 08](D%201%2008%20Loi%20sur%20le%20retour%20%C3%A0%20l%27%C3%A9quilibre%20des%20finances%20de%20l%27Etat%20de%20Gen%C3%A8ve.md) | Loi sur le retour à l'équilibre des finances de l'Etat de Genève |  | 1994-03-17 | 1994-03-17 |
