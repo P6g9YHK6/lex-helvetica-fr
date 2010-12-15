@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2010-06-01 |
 | [D 1 08](D%201%2008%20Loi%20sur%20le%20retour%20%C3%A0%20l%27%C3%A9quilibre%20des%20finances%20de%20l%27Etat%20de%20Gen%C3%A8ve.md) | Loi sur le retour à l'équilibre des finances de l'Etat de Genève |  | 1994-03-17 | 1994-03-17 |
 | [D 1 10](D%201%2010%20Loi%20sur%20la%20surveillance%20de%20la%20gestion%20administrative%20et%20financi%C3%A8re%20et%20l%E2%80%99%C3%A9valuation%E2%80%A6%20%28LSGAF%29.md) | Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques | LSGAF | 2004-01-01 | 2010-08-31 |
+| [D 1 10.05](D%201%2010.05%20R%C3%A8glement%20sur%20le%20pilotage%20de%20la%20surveillance%20de%20l%27Etat%20%28RPSE%29.md) | Règlement sur le pilotage de la surveillance de l'Etat | RPSE | 2010-12-16 | 2010-12-16 |
 | [D 1 11](D%201%2011%20Loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28LIAF%29.md) | Loi sur les indemnités et les aides financières | LIAF | 2006-01-01 | 2010-08-31 |
 | [D 1 11.01](D%201%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28RIAF%29.md) | Règlement d'application de la loi sur les indemnités et les aides financières | RIAF | 2006-06-08 | 2010-11-11 |
 | [D 1 12](D%201%2012%20Loi%20instituant%20une%20Cour%20des%20comptes%20%28LICC%29.md) | Loi instituant une Cour des comptes | LICC | 2006-01-26 | 2010-10-19 |
