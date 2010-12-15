@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -40,8 +40,8 @@
 | [K 1 70](K%201%2070%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%E2%80%99environnement%20%28LaLPE%29.md) | Loi d’application de la loi fédérale sur la protection de l’environnement | LaLPE | 2002-03-01 | 2010-08-31 |
 | [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 2010-05-18 |
 | [K 1 70.04](K%201%2070.04%20R%C3%A8glement%20du%20conseil%20du%20d%C3%A9veloppement%20durable%20%28RCDD%29.md) | Règlement du conseil du développement durable | RCDD | 2002-07-04 | 2010-06-01 |
-| [K 1 70.05](K%201%2070.05%20R%C3%A8glement%20sur%20les%20%C3%A9valuations%20environnementales%20%28REE%29.md) | Règlement sur les évaluations environnementales | REE | 2004-12-21 | 2010-05-18 |
-| [K 1 70.06](K%201%2070.06%20R%C3%A8glement%20d%E2%80%99application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20la%20protection%20contre%E2%80%A6%20%28RaPAM%29.md) | Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et divers dangers pour la population et l’environnement | RaPAM | 2005-03-03 | 2010-08-31 |
+| [K 1 70.05](K%201%2070.05%20R%C3%A8glement%20sur%20les%20%C3%A9valuations%20environnementales%20%28REE%29.md) | Règlement sur les évaluations environnementales | REE | 2004-12-21 | 2010-12-16 |
+| [K 1 70.06](K%201%2070.06%20R%C3%A8glement%20d%E2%80%99application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20la%20protection%20contre%E2%80%A6%20%28RaPAM%29.md) | Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et divers dangers pour la population et l’environnement | RaPAM | 2005-03-03 | 2010-12-16 |
 | [K 1 70.07](K%201%2070.07%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20des%20installations%20stationnaires%20%28RPRNI%29.md) | Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires | RPRNI | 2000-04-13 | 2010-05-18 |
 | [K 1 70.08](K%201%2070.08%20R%C3%A8glement%20sur%20la%20protection%20de%20l%27air%20%28RPAir%29.md) | Règlement sur la protection de l'air | RPAir | 2002-08-01 | 2010-08-31 |
 | [K 1 70.09](K%201%2070.09%20Arr%C3%AAt%C3%A9%20relatif%20au%20plan%20de%20mesures%20pr%C3%A9vu%20par%20les%20articles%2031%2C%2032%20et%2033%20de%20l%27ordonnance%E2%80%A6%20%28ArPMAir%29%20%282003%29.md) | Arrêté relatif au plan de mesures prévu par les articles 31, 32 et 33 de l'ordonnance fédérale sur la protection de l'air | ArPMAir | 2003-04-02 | 2003-04-02 |
@@ -50,6 +50,7 @@
 | [K 1 70.12](K%201%2070.12%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20la%20r%C3%A9duction%20des%20risques%20li%C3%A9s%E2%80%A6%20%28RaORRChim%29.md) | Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques | RaORRChim | 2003-03-06 | 2008-11-11 |
 | [K 1 70.13](K%201%2070.13%20R%C3%A8glement%20sur%20la%20protection%20des%20sols%20%28RSol%29.md) | Règlement sur la protection des sols | RSol | 2008-01-24 | 2008-01-24 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20sur%20les%20substances%20dangereuses%20dans%20l%27environnement%20b%C3%A2ti%20%28RSDEB%29.md) | Règlement sur les substances dangereuses dans l'environnement bâti | RSDEB | 1994-04-09 | 2008-09-18 |
+| [K 1 70.15](K%201%2070.15%20R%C3%A8glement%20sur%20la%20protection%20de%20l%27environnement%20des%20entreprises%20%28RPEE%29.md) | Règlement sur la protection de l'environnement des entreprises | RPEE | 2010-12-16 | 2010-12-16 |
 | [K 1 70.20](K%201%2070.20%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20l%27air%2C%20du%20bruit%20et%20des%20rayonnements%20non%20ionisants%E2%80%A6%20%28REmAir%29.md) | Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection de l'air | REmAir | 2007-05-31 | 2008-11-11 |
 | [K 1 70.21](K%201%2070.21%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20l%27air%2C%20du%20bruit%20et%20des%20rayonnements%20non%20ionisants%E2%80%A6%20%28REmBruit%29.md) | Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection contre le bruit, les vibrations et les rayonnements non ionisants | REmBruit | 2007-05-31 | 2008-11-11 |
 | [K 1 70.22](K%201%2070.22%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20l%27air%2C%20du%20bruit%20et%20des%20rayonnements%20non%20ionisants%E2%80%A6%20%28REmTox%29.md) | Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de toxicologie de l'environnement bâti | REmTox | 2007-05-31 | 2008-09-18 |
