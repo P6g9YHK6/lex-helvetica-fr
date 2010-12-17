@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 187](https://img.shields.io/badge/Actes-187-A3261F)
+![Actes: 188](https://img.shields.io/badge/Actes-188-A3261F)
 
 ## Domaines
 
@@ -62,6 +62,7 @@
 | [0.142.112.149](0.142.112.149%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Bulgarie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 21 novembre 2008 entre le Conseil fédéral suisse et le Gouvernement de la République de Bulgarie relatif à la réadmission de personnes en situation irrégulière (avec prot.) |  | 2009-03-29 | 2009-03-29 ([RO 2009 2469](https://fedlex.data.admin.ch/eli/oc/2009/306)) |
 | [0.142.112.327](0.142.112.327%20Protocole%20d%27entente%20entre%2C%20d%27une%20part%2C%20le%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%2C%20d%27autre%20part%2C%20le%20minist%C3%A8re%E2%80%A6%20%282007%29.md) | Protocole d'entente du 6 février 2007 entre, d'une part, le Conseil fédéral suisse et, d'autre part, le ministère des Affaires étrangères et du Commerce international du Canada relatif à un programme de mobilité des jeunes |  | 2007-02-06 | 2007-02-06 ([RO 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20%C3%89change%20de%20lettres%20avec%20le%20Chili%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281948%29.md) | Échange de lettres du 17 novembre 1948 entre la Suisse et le Chili concernant la suppression réciproque du visa |  | 1949-01-01 | 1990-07-01 ([RO 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
+| [0.142.112.457](0.142.112.457%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%282008%29.md) | Accord du 22 décembre 2008 entre le Conseil fédéral suisse et le Gouvernement de la République du Chili relatif à l'échange de stagiaires |  | 2010-12-18 | 2010-12-18 ([RO 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20%C3%89change%20de%20notes%20concernant%20la%20renonciation%20aux%20droits%20d%27exterritorialit%C3%A9%20en%20Chine%20%281946%29.md) | Échange de notes du 13 mars 1946 concernant la renonciation aux droits d'exterritorialité en Chine |  | 1946-03-13 | 1946-03-13 ([RO 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20Colombie%20%281908%29.md) | Traité d'amitié, d'établissement et de commerce du 14 mars 1908 entre la Suisse et la Colombie |  | 1909-10-02 | 1909-10-02 ([RO 25 617](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
