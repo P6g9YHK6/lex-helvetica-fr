@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [417.104](417.104%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20et%20%C3%A9coles%E2%80%A6.md) | Arrêté concernant les taxes et contributions à charge des étudiants des filières et écoles supérieures spécialisées |  | 2003-09-01 | 2010-10-01 |
 | [417.22](417.22%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20centre%20de%20formation%20p%C3%A9dagogique%20et%20sociale.md) | Loi concernant la création d'un centre de formation pédagogique et sociale |  | 1989-02-01 | 1989-02-01 |
 | [417.4](417.4%20Loi%20sur%20la%20formation%20continue%20des%20adultes%20%28LFCA%29.md) | Loi sur la formation continue des adultes | LFCA | 2001-07-01 | 2001-07-01 |
+| [417.400](417.400%20Arr%C3%AAt%C3%A9%20concernant%20les%20modalit%C3%A9s%20financi%C3%A8res%20pour%20l%27obtention%20d%27un%20titre%20de%20la%20formation%E2%80%A6.md) | Arrêté concernant les modalités financières pour l'obtention d'un titre de la formation professionnelle initiale pour adultes |  | 2011-01-01 | 2011-01-01 |
 | [417.401](417.401%20R%C3%A8glement%20sur%20les%20reconnaissances%20et%20soutiens%20en%20mati%C3%A8re%20de%20formation%20continue%20des%20adultes.md) | Règlement sur les reconnaissances et soutiens en matière de formation continue des adultes |  | 2002-10-25 | 2002-10-25 |
 | [417.403](417.403%20R%C3%A8glement%20concernant%20la%20reconnaissance%20institutionnelle%20des%20acquis%20informels%20%28RRI%29.md) | Règlement concernant la reconnaissance institutionnelle des acquis informels | RRI | 2007-01-01 | 2007-01-01 |
 | [417.405](417.405%20R%C3%A8glement%20concernant%20l%27octroi%20d%27aides%20financi%C3%A8res%20dans%20le%20cadre%20du%20processus%20de%20validation%E2%80%A6.md) | Règlement concernant l'octroi d'aides financières dans le cadre du processus de validation des acquis |  | 2007-01-01 | 2007-01-01 |
