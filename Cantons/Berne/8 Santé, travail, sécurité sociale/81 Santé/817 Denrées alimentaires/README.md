@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [817.0](817.0%20Ordonnance%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20denr%C3%A9es%20alimentaires%20%28OiLDA%29.md) | Ordonnance portant introduction de la loi fédérale sur les denrées alimentaires | OiLDA | 2006-01-01 | 2010-01-01 |
+| [817.0](817.0%20Ordonnance%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20denr%C3%A9es%20alimentaires%20%28OiLDA%29.md) | Ordonnance portant introduction de la loi fédérale sur les denrées alimentaires | OiLDA | 2006-01-01 | 2011-01-01 |
 | [817.191](817.191%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20viandes%20%28OCoV%29.md) | Ordonnance sur le contrôle des viandes | OCoV | 2004-01-01 | 2010-01-01 |
