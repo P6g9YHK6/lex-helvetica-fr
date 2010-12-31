@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [162.13](162.13%20R%C3%A8glement%20sur%20l%E2%80%99information%20par%20les%20juridictions%20civile%20et%20p%C3%A9nale%20%28RI%20JCP%29.md) | Règlement sur l’information par les juridictions civile et pénale | RI JCP | 1997-02-24 | 2011-01-01 |
 | [162.14](162.14%20R%C3%A8glement%20sur%20les%20t%C3%A2ches%20et%20les%20comp%C3%A9tences%E2%80%A6%20%28R%C3%A8glement%20sur%20les%20greffiers%20et%20greffi%C3%A8res%2C%20RGre%29.md) | Règlement sur les tâches et les compétences des personnes exerçant la fonction de greffiers ou de greffières des juridictions civile et pénale | Règlement sur les greffiers et greffières, RGre | 2011-01-01 | 2011-01-01 |
 | [162.15](162.15%20R%C3%A8glement%20sur%20l%E2%80%99affectation%20des%20juges%20non%20professionnels%E2%80%A6%20%28R%C3%A8glement%20sur%20l%27affectation%2C%20RAff%20CS%29.md) | Règlement sur l’affectation des juges non professionnels et des juges spécialisés aux tribunaux régionaux et aux autorités régionales de conciliation | Règlement sur l'affectation, RAff CS | 2011-01-01 | 2011-01-01 |
+| [162.16](162.16%20R%C3%A8glement%20sur%20la%20conservation%20des%20documents%20des%20tribunaux%E2%80%A6%20%28R%C3%A8glement%20sur%20la%20conservation%2C%20RC%20JCP%29.md) | Règlement sur la conservation des documents des tribunaux civils et pénaux de première instance et d'instance supérieure | Règlement sur la conservation, RC JCP | 2011-01-01 | 2011-01-01 |
