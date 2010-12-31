@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [837.02](837.02%20Ordonnance%20sur%20l%27assurance-ch%C3%B4mage%20obligatoire%E2%80%A6%20%28Ordonnance%20sur%20l%27assurance-ch%C3%B4mage%2C%20OACI%29.md) | Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI) | OACI | 1984-01-01 | 2010-12-01 ([RO 2010 5245](https://fedlex.data.admin.ch/eli/oc/2010/751)) |
 | [837.022](837.022%20Ordonnance%20sur%20l%27abaissement%20des%20taux%20de%20cotisation%20de%20l%27assurance-ch%C3%B4mage%20durant%20l%27ann%C3%A9e%202003.md) | Ordonnance du 29 novembre 2002 sur l'abaissement des taux de cotisation de l'assurance-chômage durant l'année 2003 |  | 2003-01-01 | 2003-01-01 ([RO 2002 4289](https://fedlex.data.admin.ch/eli/oc/2002/694)) |
 | [837.022.531](837.022.531%20Ordonnance%20du%20DEFR%20sur%20le%20financement%20des%20mesures%20relatives%20au%20march%C3%A9%20du%20travail%20%282008%29.md) | Ordonnance du DEFR du 26 août 2008 sur le financement des mesures relatives au marché du travail |  | 2009-01-01 | 2009-01-01 ([RO 2008 4887](https://fedlex.data.admin.ch/eli/oc/2008/684)) |
+| [837.023.211](837.023.211%20Ordonnance%20du%20DEFR%20sur%20la%20bonification%20pour%20risque%20de%20responsabilit%C3%A9%20octroy%C3%A9e%20aux%20fondateurs%E2%80%A6.md) | Ordonnance du DEFR du 26 novembre 2010 sur la bonification pour risque de responsabilité octroyée aux fondateurs des caisses de chômage |  | 2011-01-01 | 2011-01-01 ([RO 2010 5531](https://fedlex.data.admin.ch/eli/oc/2010/792)) |
 | [837.023.3](837.023.3%20Ordonnance%20sur%20l%27indemnisation%20des%20cantons%20pour%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27assurance-ch%C3%B4mage%E2%80%A6.md) | Ordonnance du 29 juin 2001 sur l'indemnisation des cantons pour l'exécution de la loi sur l'assurance-chômage (Ordonnance sur l'indemnisation des frais d'exécution de la LACI) |  | 2002-01-01 | 2002-01-01 ([RO 2001 2269](https://fedlex.data.admin.ch/eli/oc/2001/326)) |
 | [837.051](837.051%20Ordonnance%20relative%20aux%20taux%20de%20cotisation%20%C3%A0%20l%27assurance-ch%C3%B4mage.md) | Ordonnance du 20 octobre 2010 relative aux taux de cotisation à l'assurance-chômage |  | 2011-01-01 | 2011-01-01 ([RO 2010 5247](https://fedlex.data.admin.ch/eli/oc/2010/752)) |
 | [837.056.2](837.056.2%20Ordonnance%20du%20DEFR%20concernant%20les%20tarifs%20de%20remboursement%20des%20frais%20occasionn%C3%A9s%20par%20la%20fr%C3%A9quentation%E2%80%A6.md) | Ordonnance du DEFR du 18 juin 2003 concernant les tarifs de remboursement des frais occasionnés par la fréquentation des cours organisés dans le cadre de l'assurance-chômage |  | 2003-07-01 | 2003-07-01 ([RO 2003 1852](https://fedlex.data.admin.ch/eli/oc/2003/275)) |
