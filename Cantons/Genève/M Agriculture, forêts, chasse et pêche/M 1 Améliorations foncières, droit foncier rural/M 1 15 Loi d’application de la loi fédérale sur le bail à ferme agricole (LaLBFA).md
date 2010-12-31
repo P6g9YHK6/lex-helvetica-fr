@@ -4,7 +4,7 @@ nr: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 short: "LaLBFA"
 link: "https://www.lexfind.ch/fe/de/tol/31430"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -106,15 +106,15 @@ La commission d’affermage agricole (ci-après : la commission) est compétente
 
 ### Art. 14(2) Autorité de recours <a id="art-14"></a>
 
-Les décisions du département et de la commission d’affermage agricole, prises en vertu des articles 11 et 12 de la présente loi, peuvent faire l’objet d’un recours, dans les 30 jours, auprès du Tribunal administratif.
+Les décisions du département et de la commission d’affermage agricole, prises en vertu des articles 11 et 12 de la présente loi, peuvent faire l’objet d’un recours, dans les 30 jours, auprès de la chambre administrative de la Cour de justice(12).
 
 ### Art. 15 Emoluments et frais <a id="art-15"></a>
 
 1 Le département ainsi que la commission perçoivent un émolument de 20 F à 500 F, pouvant se monter exceptionnellement jusqu’à 1 000 F. 2 L’autorité de recours visée à l’article 14, perçoit un émolument de 100 F à 1 000 F. 3 L’émolument est fixé en tenant compte de l’importance de l’affaire traitée et du temps consacré à son examen. 4 Les frais de chancellerie et d’expertise peuvent être ajoutés aux émoluments.
 
-### Art. 16 Procédure accélérée <a id="art-16"></a>
+### Art. 16(11) Autres litiges <a id="art-16"></a>
 
-1 Le Tribunal de première instance et, en cas d’appel, la Cour de justice statuent par voie de procédure accélérée sur tous les litiges relatifs au bail à ferme autres que ceux expressément mentionnés dans les articles précédents. 2 Les faits sont établis d’office. 3 Pour le surplus, les articles 337 à 346 de la loi de procédure civile, du 10 avril 1987, relatifs à la procédure accélérée sont applicables.
+Le code de procédure civile suisse est applicable aux litiges relatifs au bail à ferme agricole qui ne sont pas expressément mentionnés dans les articles précédents.
 
 ### Art. 17(6) <a id="art-17"></a>
 
@@ -165,3 +165,5 @@ a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b (d. : 12/c-e >> 12/b-d)
 | 9. n.t. : rectification selon 7C/1, B 2 05 (11) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
 | 10. n.t. : 13/4 | 02.07.2010 | 31.08.2010 |
+| 11. n.t. : 16 | 28.11.2010 | 01.01.2011 |
+| 12. n.t. : rectification selon 7C/1, B 2 05 (14) | 01.01.2011 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -160,9 +160,9 @@ Les réserves et les provisions qui ont été constituées à charge du compte d
 
 2 L’imposition des réévaluations comptables et des prestations complémentaires est réservée.
 
-#### Art. 17 Remploi <a id="art-17"></a>
+#### Art. 17(9) Remploi <a id="art-17"></a>
 
-Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes inhérentes à ces biens peuvent être reportées, dans un délai raisonnable, sur des éléments acquis en remploi qui remplissent la même fonction; le report de réserves latentes sur des éléments de fortune sis hors de Suisse est exclu.
+1 Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes de ces biens peuvent être reportées, dans un délai raisonnable, sur les biens immobilisés acquis en remploi, si ces biens sont également nécessaires à l’exploitation et se trouvent en Suisse. L’imposition en cas de remplacement d’immeubles par des biens mobiliers est réservée. 2 En cas de remplacement de participations, les réserves latentes peuvent être reportées sur une nouvelle participation si la participation aliénée était égale à 10% au moins du capitalactions ou du capital social ou à 10% au moins du bénéfice et des réserves de l’autre société et si la société de capitaux ou la société coopérative a détenu cette participation pendant un an au moins.
 
 #### Art. 18 Règles particulières pour les associations, fondations et fonds de placement <a id="art-18"></a>
 
@@ -180,7 +180,7 @@ Le taux d’impôt sur le bénéfice net est fixé à 10%. (2)
 
 #### Art. 21 Réduction pour participations ayant une influence déterminante <a id="art-21"></a>
 
-1 Lorsqu’une société de capitaux ou une société coopérative possède 20% au moins du capital-actions ou du capital social d’une autre société ou une participation représentant une valeur vénale d’au moins 2 millions de francs, l’impôt sur le bénéfice est réduit proportionnellement au rapport entre le rendement net de ces participations et le bénéfice net total. 2 Le rendement net des participations correspond au revenu de ces participations, diminué des frais de financement y relatifs et d'une contribution de 5% destinée à la couverture des frais d'administration, sous réserve de la preuve de frais d'administration effectifs inférieurs ou supérieurs à ce taux. Sont réputés frais de financement les intérêts passifs ainsi que les autres frais qui sont économiquement assimilables à des intérêts passifs. Font également partie du revenu des participations les bénéfices en capital provenant de participations ainsi que le produit de la vente de droits de souscription y relatifs. L’article 45A est réservé.(5) 3 Ne font pas partie du rendement des participations :
+1 Lorsqu’une société de capitaux ou une société coopérative possède 10% au moins du capital-actions ou du capital social d’une autre société ou participe pour 10% au moins au bénéfice et aux réserves d’une autre société ou possède une participation représentant une valeur vénale d’au moins un million de francs, l’impôt sur le bénéfice est réduit proportionnellement au rapport entre le rendement net des participations et le bénéfice net total.(9) 2 Le rendement net des participations correspond au revenu de ces participations, diminué des frais de financement y relatifs et d'une contribution de 5% destinée à la couverture des frais d'administration, sous réserve de la preuve de frais d'administration effectifs inférieurs ou supérieurs à ce taux. Sont réputés frais de financement les intérêts passifs ainsi que les autres frais qui sont économiquement assimilables à des intérêts passifs. Font également partie du revenu des participations les bénéfices en capital provenant de participations ainsi que le produit de la vente de droits de souscription y relatifs. L’article 45A est réservé.(5) 3 Ne font pas partie du rendement des participations :
 
 - a) (5)
 - b) les recettes qui représentent des charges justifiées par l’usage commercial pour la société de capitaux ou la société coopérative qui les verse;
@@ -189,9 +189,9 @@ Le taux d’impôt sur le bénéfice net est fixé à 10%. (2)
 4 Le rendement d’une participation n’entre dans le calcul de la réduction que dans la mesure où cette participation ne fait pas l’objet d’un amortissement qui est lié à la distribution du bénéfice et porté en diminution du bénéfice net imposable. 5 Les bénéfices en capital n’entrent dans le calcul de la réduction que :
 
 - a) dans la mesure où le produit de l’aliénation est supérieur au coût d’investissement;
-- b) si la participation aliénée était égale à 20% au moins du capital-actions ou du capital social de l’autre société et si la société de capitaux ou la société coopérative l’a détenue pendant un an au moins.(5)
+- b) si la participation aliénée était égale à 10% au moins du capital-actions ou du capital social d’une autre société ou si elle avait un droit fondé sur 10% au moins du bénéfice et des réserves d’une autre société et que la société de capitaux ou la société coopérative l’a détenue pendant un an au moins; si la participation tombe au-dessous de 10% à la suite d’une aliénation partielle, la réduction ne peut être accordée sur chaque bénéfice d’aliénation ultérieur que si la valeur vénale des droits de participation à la fin de l’année fiscale précédant l’aliénation s’élevait à un million de francs au moins.(9)
 
-6 Les corrections de valeur ainsi que les amortissements effectués sur le coût d’investissement des participations d’au moins 20% sont ajoutés au bénéfice imposable dans la mesure où ils ne sont plus justifiés.(5)
+6 Les corrections de valeur et les amortissements effectués sur le coût d’investissement des participations qui remplissent les conditions prévues à l'alinéa 5, lettre b, sont ajoutés au bénéfice imposable dans la mesure où ils ne sont plus justifiés.(9)
 
 #### Art. 22 Holding <a id="art-22"></a>
 
@@ -290,7 +290,7 @@ Taux de la tranche Impôt maximum de la tranche Impôt total Tranches
 | 1 450 001 à 2 000 000 | 3,25 | 1 787,50 | 4 625,00 |
 | au-dessus de 2 000 000 | 4,25 |
 
-#### Art. 36A(9) Réduction de l’impôt sur le capital <a id="art-36a"></a>
+#### Art. 36A(10) Réduction de l’impôt sur le capital <a id="art-36a"></a>
 
 L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36, est réduit du montant de l’impôt sur le bénéfice calculé selon les articles 20 à 25. La réduction ne peut toutefois excéder 8 500 F.
 
@@ -363,4 +363,5 @@ n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c; a. : 21/3a
 |---|---|---|
 | 7. n.t. : 13/c | 01.06.2008 | 01.01.2009 |
 | 8. n.t. : 9/3, 10/2 | 18.09.2008 | 01.01.2009 |
-| 9. n. : 36A | 27.09.2009 | 01.01.2009 |
+| 9. n.t. : 17, 21/1, 21/5b, 21/6 | 17.05.2009 | 01.01.2011 |
+| 10. n. : 36A | 27.09.2009 | 01.01.2009 |

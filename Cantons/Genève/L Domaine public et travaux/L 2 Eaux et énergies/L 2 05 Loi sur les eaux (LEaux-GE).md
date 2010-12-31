@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -673,11 +673,11 @@ Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont soli
 
 ## Chapitre IV Voies de recours
 
-### Section 1 Recours à la commission cantonale de recours en matière administrative (27)
+### Section 1 Recours au Tribunal administratif de première instance (30)
 
 #### Art. 130(27) Recours <a id="art-130"></a>
 
-A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le département de l’intérieur et de la mobilité ou le département de la sécurité, de la police et de l’environnement(28) ou une commune en application de la présente loi ou de ses règlements d'exécution peut faire l'objet d'un recours à la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le département de l’intérieur et de la mobilité ou le département de la sécurité, de la police et de l’environnement(28) ou une commune en application de la présente loi ou de ses règlements d'exécution peut faire l'objet d'un recours au Tribunal administratif de première instance(30), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
 #### [Art. 131, 132](2)
 
@@ -687,11 +687,9 @@ A l'exception des cas où la loi prévoit une procédure d'opposition, toute dé
 
 ##### Art. 136(18) <a id="art-136"></a>
 
-#### Section 2(4) Recours au Tribunal administratif
+#### Section 2(30)
 
-##### Art. 137(18) Principe <a id="art-137"></a>
-
-Le recours au Tribunal administratif contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+##### Art. 137(29) <a id="art-137"></a>
 
 #### [Art. 138, 139, 140, 141, 142](2)
 
@@ -830,3 +828,7 @@ Modifications :
 27\. n.t. : section 1 du chap. IV du titre VI, 130 18.09.2008 01.01.2009
 
 28\. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/4, 15/6, 19/1, 33/5, 38, 39/1 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1, 18.05.2010 18.05.2010 66/2, 67/1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 152, 154A)
+
+29\. a. : 137 26.09.2010 01.01.2011
+
+30\. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. IV du titre VI, 130); 01.01.2011 01.01.2011 a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)

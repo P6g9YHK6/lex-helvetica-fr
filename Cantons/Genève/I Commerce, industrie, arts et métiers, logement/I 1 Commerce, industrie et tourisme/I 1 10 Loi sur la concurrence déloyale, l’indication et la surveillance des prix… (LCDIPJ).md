@@ -4,7 +4,7 @@ nr: "I 1 10"
 title: "Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires"
 short: "LCDIPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31390"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -20,30 +20,20 @@ du 3 mai 1991
 
 Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale contre la concurrence déloyale, du 19 décembre 1986; (2) vu la loi fédérale concernant la surveillance des prix, du 20 décembre 1985; (2) vu l’ordonnance fédérale sur l’indication des prix, du 11 décembre 1978, (2) décrète ce qui suit :
 
-## Chapitre I Concurrence déloyale
+## Chapitre I(5)
 
-### Art. 1(2) Autorité compétente <a id="art-1"></a>
+## [Art. 1, 2, 3](5)
 
-La Cour de justice est l'autorité compétente pour connaître des litiges civils résultant de l'application de la loi fédérale contre la concurrence déloyale.
+## Chapitre II(2) Indication et surveillance des prix
 
-### Art. 2 Mesures provisionnelles <a id="art-2"></a>
+### Art. 4 Autorité compétente <a id="art-4"></a>
 
-La Cour de justice est compétente pour ordonner les mesures provisionnelles prévues par la loi fédérale.
-
-### Art. 3 Procédure accélérée <a id="art-3"></a>
-
-Les litiges dont le montant n’excède pas 8 000 F, de même que les contestations sans valeur litigieuse, sont instruits et jugés selon les règles de la procédure accélérée.
-
-### Chapitre II(2) Indication et surveillance des prix
-
-#### Art. 4 Autorité compétente <a id="art-4"></a>
-
-Le département des affaires régionales, de l'économie et de la santé (3) est l'autorité cantonale compétente pour :
+Le département des affaires régionales, de l'économie et de la santé (4) est l'autorité cantonale compétente pour :
 
 - a) appliquer le droit fédéral régissant l'indication et la surveillance des prix;
 - b) collaborer avec les autorités fédérales prévues par ce droit. (2)
 
-### [Art. 5, 6, 7, 8, 9, 10, 11, 12](2)
+## [Art. 5, 6, 7, 8, 9, 10, 11, 12](2)
 
 ## Chapitre III Jeux-concours publicitaires
 
@@ -55,12 +45,12 @@ Le département des affaires régionales, de l'économie et de la santé (3) est
 
 ### Art. 14(2) Autorité compétente <a id="art-14"></a>
 
-1 Le département des affaires régionales, de l'économie et de la santé (3) prononce l'amende prévue par :
+1 Le département des affaires régionales, de l'économie et de la santé (4) prononce l'amende prévue par :
 
 - a) l'article 24 de la loi fédérale contre la concurrence déloyale;
 - b) l'article 13 de la présente loi.
 
-2 Il peut déléguer ces compétences à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+2 Il peut déléguer ces compétences à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (3)
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -86,5 +76,7 @@ Modifications :
 
 a. : 5, 6, 7, 8, 9, 10, 11, 12
 
-| 3. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1) | 18.05.2010 | 18.05.2010 |
+| 3. n.t. : 14/3 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
+| 4. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1) | 18.05.2010 | 18.05.2010 |
+| 5. a. : chap. I, 1, 2, 3 | 28.11.2010 | 01.01.2011 |
