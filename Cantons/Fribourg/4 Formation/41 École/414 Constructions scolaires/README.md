@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [414.4](414.4%20Loi%20relative%20aux%20subventions%20pour%20les%20constructions%20d%27%C3%A9coles%20enfantines%2C%20primaires%20et%20du%20cycle%E2%80%A6.md) | Loi relative aux subventions pour les constructions d'écoles enfantines, primaires et du cycle d'orientation |  | 2005-01-01 | 2006-07-01 ([FR 2005_101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2251/pdf_file)) |
+| [414.4](414.4%20Loi%20relative%20aux%20subventions%20pour%20les%20constructions%20d%27%C3%A9coles%20enfantines%2C%20primaires%20et%20du%20cycle%E2%80%A6.md) | Loi relative aux subventions pour les constructions d'écoles enfantines, primaires et du cycle d'orientation |  | 2005-01-01 | 2011-01-01 ([FR 2009_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/649/pdf_file)) |
 | [414.41](414.41%20R%C3%A8glement%20sur%20les%20subventions%20pour%20les%20constructions%20d%27%C3%A9coles%20enfantines%2C%20primaires%20et%20du%20cycle%E2%80%A6.md) | Règlement sur les subventions pour les constructions d'écoles enfantines, primaires et du cycle d'orientation |  | 2006-07-01 | 2008-03-01 ([FR 2008_047](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/849/pdf_file)) |
