@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.23](410.23%20Loi%20concernant%20les%20autorit%C3%A9s%20scolaires%20%28LAS%29.md) | Loi concernant les autorités scolaires | LAS | 2005-08-15 | 2008-08-13 |
+| [410.23](410.23%20Loi%20concernant%20les%20autorit%C3%A9s%20scolaires%20%28LAS%29.md) | Loi concernant les autorités scolaires | LAS | 2005-08-15 | 2011-01-01 |
 | [410.235](410.235%20Arr%C3%AAt%C3%A9%20fixant%20le%20d%C3%A9lai%20dont%20disposent%20les%20commune%20pour%20organiser%20les%20%C3%A9coles%20secondaires%20conform%C3%A9ment%E2%80%A6.md) | Arrêté fixant le délai dont disposent les commune pour organiser les écoles secondaires conformément à la loi sur les autorités scolaires |  | 1983-12-23 | 2006-05-24 |
 | [410.240](410.240%20Arr%C3%AAt%C3%A9%20concernant%20la%20fr%C3%A9quentation%20de%20l%27%C3%A9cole%20obligatoire.md) | Arrêté concernant la fréquentation de l'école obligatoire |  | 1986-02-19 | 2006-05-24 |
 | [410.241](410.241%20Arr%C3%AAt%C3%A9%20concernant%20le%20contr%C3%B4le%20de%20l%27enseignement%20priv%C3%A9.md) | Arrêté concernant le contrôle de l'enseignement privé |  | 1986-02-19 | 2006-05-24 |
