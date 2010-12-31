@@ -3,8 +3,8 @@ sr: "455"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20080901/fr"
-version_date: "2008-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> septembre 2008)
+du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -287,7 +287,7 @@ Droit de recours des autorités
 
 ## Chapitre 5 Dispositions pénales[^chapitre_5_dispositions_pénales9-1]
 
-[^chapitre_5_dispositions_pénales9-1]: A partir du 1er janv. 2007, les peines doivent être interprétées selon la clé de conversion de l’art. 333, al. 2 à 5 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459). 
+[^chapitre_5_dispositions_pénales9-1]: A partir du 1er janv. 2007, les peines doivent être interprétées selon la clé de conversion de l’art. 333, al. 2 à 5 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787). 
 
 ### Art. 26 <a id="art-26"></a>
 
@@ -349,13 +349,13 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 Action pénale
 
-<sup>1</sup> La poursuite et le jugement des actes punissables incombent aux cantons. L’autorité fédérale compétente peut déposer une plainte d’office au sens de l’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_31-1].
+<sup>1</sup> La poursuite et le jugement des actes punissables incombent aux cantons. ...[^art_31-1]
 
 <sup>2</sup> L’autorité fédérale compétente poursuit et juge les infractions visées à l’art. 27. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_31-2], l’enquête est menée par l’Administration fédérale des douanes, qui décerne aussi le mandat de répression.
 
 <sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi du 18 mars 2005 sur les douanes, à la loi du 9 octobre 1992 sur les denrées alimentaires[^art_31-3], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_31-4], à la loi du 20 juin 1986 sur la chasse[^art_31-5] ou à la loi du 21 juin 1991 sur la pêche[^art_31-6], poursuivie par la même autorité fédérale, la peine encourue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.
 
-[^art_31-1]: RS 312.0 
+[^art_31-1]: Abrogé par le ch. II 12 de l'annexe à la loi du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267; FF 2008 7371). 
 [^art_31-2]: RS 631.0 
 [^art_31-3]: RS 817.0 
 [^art_31-4]: RS 916.40 
