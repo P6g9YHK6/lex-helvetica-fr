@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.30.1](821.30.1%20Loi%20sur%20la%20s%C3%A9curit%C3%A9%20alimentaire%20%28LSAl%29.md) | Loi sur la sécurité alimentaire | LSAl | 2003-01-01 | 2008-01-01 ([FR 2007_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/983/pdf_file)) |
+| [821.30.1](821.30.1%20Loi%20sur%20la%20s%C3%A9curit%C3%A9%20alimentaire%20%28LSAl%29.md) | Loi sur la sécurité alimentaire | LSAl | 2003-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [821.30.16](821.30.16%20Arr%C3%AAt%C3%A9%20sur%20les%20%C3%A9moluments%20du%20Laboratoire%20cantonal%20%28OFSAAV%29.md) | Arrêté sur les émoluments du Laboratoire cantonal | OFSAAV | 1996-01-01 | 1996-01-01 |
