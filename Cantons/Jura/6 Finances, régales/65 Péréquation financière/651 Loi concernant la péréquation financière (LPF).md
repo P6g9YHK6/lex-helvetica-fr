@@ -4,7 +4,7 @@ nr: "651"
 title: "Loi concernant la péréquation financière"
 short: "LPF"
 link: "https://www.lexfind.ch/fe/de/tol/9241"
-version_date: "2008-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -289,27 +289,31 @@ objectifs :
 
 ### Communes %
 
-#### Art. 30 La péréquation financière indirecte régit la répartition des charges <a id="art-30"></a>
+### 32,5
+
+### 63,5
+
+#### Art. 30<sup>27)</sup> La péréquation financière indirecte régit la répartition des charges <a id="art-30"></a>
 
 entre l’Etat et les communes dans les domaines et selon les clés suivants :
 
 Domaine Etat %
 
-| 1. | Action sociale | 60 | 40 |
+| 1. | Action sociale | 72 | 28 |
 |---|---|---|---|
-| 1.1 | Service dentaire scolaire<sup>25)</sup> | 50 | 50 |
-| 2. | Assurances sociales | 66,66 (deux tiers) | 33,33 (un tiers) |
+| 1.1. | Service dentaire scolaire<sup>25)</sup> | 50 | 50 |
+| 2. | Assurances sociales | 67,5 |
 | 3. | Allocations familiales dans |
 |  | l'agriculture après couverture par les contributions de l'agriculture | 100 | 0 |
 | 4. | Santé | 100 | 0 |
 | 5. | Enseignement (dépenses dites |
 
-générales selon les articles 152 et 153 de la loi scolaire<sup>2)</sup> et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40
+générales selon les articles 152 et 153 de la loi scolaire<sup>2)</sup> et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)<sup>24)</sup> 36,5
 
-| de la loi scolaire)<sup>24)</sup> | 31 | 69 |
-|---|---|---|
-| 6. | Mesures en faveur des |
+6\. Mesures en faveur des
+
 | demandeurs d'emploi | 50 | 50 |
+|---|---|---|
 
 ### Critère de répartition entre communes
 
@@ -613,4 +617,6 @@ Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon 1)
 
 <sup>1</sup> <sup>er</sup>février 2007 25) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1<sup>er</sup>mars
 
-<sup>2007</sup> 26) Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1<sup>er</sup> janvier 2008
+<sup>2007</sup> 26) Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1<sup>er</sup> janvier 2008 27) Nouvelle teneur selon le ch. l de la loi du 20 octobre 2010, en vigueur depuis le 1<sup>er</sup> janvier
+
+<sup>2011</sup>
