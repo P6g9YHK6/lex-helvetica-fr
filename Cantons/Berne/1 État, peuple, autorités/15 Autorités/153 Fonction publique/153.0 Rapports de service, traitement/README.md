@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [153.011.1](153.011.1%20Ordonnance%20sur%20le%20personnel%20%28OPers%29.md) | Ordonnance sur le personnel | OPers | 2006-08-01 | 2011-01-01 |
 | [153.011.2](153.011.2%20Ordonnance%20sur%20le%20placement%20du%20personnel%20%28OPlac%29.md) | Ordonnance sur le placement du personnel | OPlac | 2006-09-01 | 2011-01-01 |
 | [153.011.3](153.011.3%20Ordonnance%20concernant%20le%20traitement%20de%20d%C3%A9part%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9chelons%20de%20d%C3%A9part%2C%20OED%29.md) | Ordonnance concernant le traitement de départ et la progression du traitement après une formation professionnelle de base | Ordonnance sur les échelons de départ, OED | 2007-01-01 | 2011-01-01 |
+| [153.011.4](153.011.4%20Ordonnance%20sur%20le%20statut%20des%20agents%20et%20agentes%20infiltr%C3%A9s.md) | Ordonnance sur le statut des agents et agentes infiltrés |  | 2011-01-01 | 2011-01-01 |
 | [153.012.1](153.012.1%20Ordonnance%20sur%20les%20rapports%20de%20travail%20des%20stagiaires%20%28Ordonnance%20sur%20le%20travail%20des%20stagiaires%2C%20OTS%29.md) | Ordonnance sur les rapports de travail des stagiaires | Ordonnance sur le travail des stagiaires, OTS | 2006-01-01 | 2009-01-01 |
