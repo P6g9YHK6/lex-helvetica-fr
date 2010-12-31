@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [414.131.1](414.131.1%20Ordonnance%20concernant%20l%27Acad%C3%A9mie%20militaire%20%C3%A0%20l%27EPF%20de%20Zurich%20%28OACAMIL%29%20%282004%29.md) | Ordonnance du 24 septembre 2004 concernant l'Académie militaire à l'EPF de Zurich (OACAMIL) | OACAMIL | 2004-10-01 | 2007-01-01 ([RO 2006 5337](https://fedlex.data.admin.ch/eli/oc/2006/809)) |
 | [414.131.51](414.131.51%20Ordonnance%20concernant%20l%27admission%20dans%20les%20fili%C3%A8res%20d%27%C3%A9tudes%20non%20%C3%A9chelonn%C3%A9es%20de%20l%27Ecole%E2%80%A6.md) | Ordonnance du 24 mars 1998 concernant l'admission dans les filières d'études non échelonnées de l'Ecole polytechnique fédérale de Zurich (Ordonnance d'admission dans les filières non échelonnées de l'EPFZ) |  | 1998-04-01 | 2003-01-01 ([RO 2000 2193](https://fedlex.data.admin.ch/eli/oc/2000/340)) |
+| [414.131.52](414.131.52%20Ordonnance%20de%20l%27EPFZ%20concernant%20l%27admission%20%C3%A0%20l%27%C3%89cole%20polytechnique%E2%80%A6%20%28Ordonnance%20d%27admission%20%C3%A0%20l%27EPFZ%29.md) | Ordonnance du 30 novembre 2010 de l'EPFZ concernant l'admission à l'École polytechnique fédérale de Zurich (Ordonnance d'admission à l'EPFZ) |  | 2011-01-01 | 2011-01-01 ([RO 2011 1641](https://fedlex.data.admin.ch/eli/oc/2011/249)) |
 | [414.131.7](414.131.7%20Ordonnance%20du%20Conseil%20des%20EPF%20sur%20les%20taxes%20per%C3%A7ues%20dans%20le%20domaine%20des%20%C3%89coles%20polytechniques%E2%80%A6.md) | Ordonnance du Conseil des EPF du 31 mai 1995 sur les taxes perçues dans le domaine des Écoles polytechniques fédérales (Ordonnance sur les taxes du domaine des EPF) |  | 1995-10-01 | 2008-08-01 ([RO 2008 2263](https://fedlex.data.admin.ch/eli/oc/2008/326)) |
 | [414.132.1](414.132.1%20Ordonnance%20g%C3%A9n%C3%A9rale%20concernant%20les%20examens%20de%20l%27Ecole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Zurich%20%28OGEx%20EPFZ%29.md) | Ordonnance générale du 8 octobre 1996 concernant les examens de l'Ecole polytechnique fédérale de Zurich (OGEx EPFZ) | OGEx EPFZ | 1996-10-21 | 2009-02-01 ([RO 2009 3135](https://fedlex.data.admin.ch/eli/oc/2009/384)) |
 | [414.132.2](414.132.2%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20%C3%A9tudes%20menant%20au%20bachelor%20et%20au%20master%20%C3%A0%20l%27Ecole%20polytechnique%E2%80%A6%20%282004%29.md) | Ordonnance du 14 juin 2004 sur le contrôle des études menant au bachelor et au master à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL) |  | 2004-10-18 | 2008-09-01 ([RO 2008 3721](https://fedlex.data.admin.ch/eli/oc/2008/495)) |
