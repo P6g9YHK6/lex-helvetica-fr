@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
+![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
 
 ## Actes
 
@@ -86,3 +86,4 @@
 | [141.1.84](141.1.84%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Autavaux%2C%20Forel%20et%20Montbrelloz.md) | Décret relatif à la fusion des communes d'Autavaux, Forel et Montbrelloz |  | 2006-01-01 | 2006-01-01 |
 | [141.1.85](141.1.85%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20d%27Agriswil%20et%20Ried%20bei%20Kerzers.md) | Décret relatif à la fusion des communes d'Agriswil et Ried bei Kerzers |  | 2006-01-01 | 2006-01-01 |
 | [141.1.86](141.1.86%20D%C3%A9cret%20relatif%20%C3%A0%20la%20fusion%20des%20communes%20de%20Bollion%2C%20Lully%20et%20Seiry.md) | Décret relatif à la fusion des communes de Bollion, Lully et Seiry |  | 2006-01-01 | 2006-01-01 |
+| [141.1.87](141.1.87%20Loi%20relative%20%C3%A0%20la%20fusion%20des%20communes%20de%20Corbi%C3%A8res%20et%20Villarvolard.md) | Loi relative à la fusion des communes de Corbières et Villarvolard |  | 2011-01-01 | 2011-01-01 |
