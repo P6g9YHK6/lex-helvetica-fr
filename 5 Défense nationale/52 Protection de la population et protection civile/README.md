@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [520.1](520.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LPPCi%29%20%282002%29.md) | Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi) | LPPCi | 2004-01-01 | 2010-01-01 ([RO 2009 6617](https://fedlex.data.admin.ch/eli/oc/2009/823)) |
 | [520.11](520.11%20Ordonnance%20sur%20la%20protection%20civile%20%28OPCi%29%20%282003%29.md) | Ordonnance du 5 décembre 2003 sur la protection civile (OPCi) | OPCi | 2004-01-01 | 2010-01-01 ([RO 2009 6667](https://fedlex.data.admin.ch/eli/oc/2009/824)) |
 | [520.112](520.112%20Ordonnance%20du%20DDPS%20sur%20les%20fonctions%2C%20les%20grades%20et%20la%20solde%20dans%20la%20protection%20civile%20%28OFGS%29.md) | Ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile (OFGS) | OFGS | 2004-01-01 | 2004-01-01 ([RO 2003 5161](https://fedlex.data.admin.ch/eli/oc/2003/759)) |
-| [520.12](520.12%20Ordonnance%20sur%20l%27alerte%2C%20la%20transmission%20de%20l%27alarme%20%C3%A0%20la%20population%E2%80%A6%20%28Ordonnance%20sur%20l%27alarme%2C%20OAL%29%20%282003%29.md) | Ordonnance du 5 décembre 2003 sur l'alerte, la transmission de l'alarme à la population et la diffusion de consignes de comportement (Ordonnance sur l'alarme, OAL) | OAL | 2004-01-01 | 2009-01-01 ([RO 2008 5747](https://fedlex.data.admin.ch/eli/oc/2008/794)) |
 | [520.14](520.14%20Ordonnance%20sur%20les%20interventions%20de%20la%20protection%20civile%20en%20faveur%20de%20la%20collectivit%C3%A9%20%28OIPCC%29.md) | Ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité (OIPCC) | OIPCC | 2008-07-01 | 2008-07-01 ([RO 2008 2887](https://fedlex.data.admin.ch/eli/oc/2008/396)) |
 | [520.15](520.15%20Ordonnance%20concernant%20l%27appr%C3%A9ciation%20m%C3%A9dicale%20de%20l%27aptitude%20au%20service%20de%20protection%20civile%E2%80%A6%20%28OAMP%29.md) | Ordonnance du 5 décembre 2003 concernant l'appréciation médicale de l'aptitude au service de protection civile et de l'aptitude à faire du service de protection civile (OAMP) | AMP | 2004-01-01 | 2005-07-01 ([RO 2005 2885](https://fedlex.data.admin.ch/eli/oc/2005/473)) |
 | [520.16](520.16%20Ordonnance%20sur%20la%20coordination%20des%20transports%20en%20cas%20d%27%C3%A9v%C3%A9nement%20%28OCTE%29%20%282004%29.md) | Ordonnance du 1<sup>er</sup> septembre 2004 sur la coordination des transports en cas d'événement (OCTE) | OCTE | 2004-10-01 | 2010-10-01 ([RO 2010 3827](https://fedlex.data.admin.ch/eli/oc/2010/545)) |
