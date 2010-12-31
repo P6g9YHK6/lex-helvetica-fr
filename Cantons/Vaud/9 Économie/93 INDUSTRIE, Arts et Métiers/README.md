@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
 
 ## Domaines
 
@@ -13,5 +13,4 @@
 | [935](935%20Services/) | Services | <details><summary>22 actes, voir le contenu</summary>📂 <a href="935%20Services/935.100%20Tourisme/">935.100</a> Tourisme (2)<br>📂 <a href="935%20Services/935.200%20Professions%20soumises%20%C3%A0%20autorisation/">935.200</a> Professions soumises à autorisation (4)<br>📂 <a href="935%20Services/935.300%20Auberges%20et%20d%C3%A9bits%20de%20boisson/">935.300</a> Auberges et débits de boisson (6)<br>📂 <a href="935%20Services/935.500%20Jeux%20de%20hasard%20et%20maisons%20de%20jeux%2C%20loteries/">935.500</a> Jeux de hasard et maisons de jeux, loteries (5)<br>📂 <a href="935%20Services/935.600%20Camping/">935.600</a> Camping (2)<br>📂 <a href="935%20Services/935.900%20Conventions%20%28services%29/">935.900</a> Conventions (services) (3)</details> |
 | [941](941%20Monnaie%2C%20poids%20et%20mesures%2C%20m%C3%A9taux%20pr%C3%A9cieux%2C%20explosifs/) | Monnaie, poids et mesures, métaux précieux, explosifs | <details><summary>3 actes, voir le contenu</summary>📂 <a href="941%20Monnaie%2C%20poids%20et%20mesures%2C%20m%C3%A9taux%20pr%C3%A9cieux%2C%20explosifs/941.200%20Poids%20et%20mesures/">941.200</a> Poids et mesures (3)</details> |
 | [943](943%20Exercice%20du%20commerce%20en%20particulier/) | Exercice du commerce en particulier | <details><summary>4 actes, voir le contenu</summary>📂 <a href="943%20Exercice%20du%20commerce%20en%20particulier/943.000%20Exercice%20du%20commerce%20en%20particulier/">943.000</a> Exercice du commerce en particulier (2)<br>📂 <a href="943%20Exercice%20du%20commerce%20en%20particulier/943.100%20Affiches%2C%20publicit%C3%A9%2C%20r%C3%A9clame/">943.100</a> Affiches, publicité, réclame (2)</details> |
-| [944](944%20Protection%20des%20consommateurs/) | Protection des consommateurs | <details><summary>1 actes, voir le contenu</summary>📄 <a href="944%20Protection%20des%20consommateurs/944.11%20Loi%20sur%20la%20proc%C3%A9dure%20judiciaire%20en%20mati%C3%A8re%20de%20protection%20des%20consommateurs%20et%20de%20concurrence%E2%80%A6%20%28LPJCD%29.md">944.11</a> Loi sur la procédure judiciaire en matière de protection des consommateurs et de concurrence déloyale</details> |
 | [946](946%20Commerce%20ext%C3%A9rieur/) | Commerce extérieur | <details><summary>1 actes, voir le contenu</summary>📂 <a href="946%20Commerce%20ext%C3%A9rieur/946.900%20Conventions%20%28commerce%20ext%C3%A9rieur%29/">946.900</a> Conventions (commerce extérieur) (1)</details> |
