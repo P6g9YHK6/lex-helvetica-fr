@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [312.057](312.057%20Ordonnance%20sur%20le%20placement%20des%20valeurs%20patrimoniales%20s%C3%A9questr%C3%A9es.md) | Ordonnance du 3 décembre 2010 sur le placement des valeurs patrimoniales séquestrées |  | 2011-01-01 | 2011-01-01 ([RO 2010 6003](https://fedlex.data.admin.ch/eli/oc/2010/863)) |
 | [312.1](312.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20p%C3%A9nale%20applicable%20aux%20mineurs%20%28Proc%C3%A9dure%20p%C3%A9nale%20applicable%E2%80%A6.md) | Loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (Procédure pénale applicable aux mineurs, PPMin) | PPMin | 2011-01-01 | 2011-01-01 ([RO 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
 | [312.3](312.3%20Ordonnance%20r%C3%A9glant%20la%20communication%20des%20d%C3%A9cisions%20p%C3%A9nales%20prises%20par%20les%20autorit%C3%A9s%20cantonales.md) | Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales |  | 2005-01-01 | 2011-01-01 ([RO 2010 5999](https://fedlex.data.admin.ch/eli/oc/2010/862)) |
 | [312.3](312.3%20Ordonnance%20r%C3%A9glant%20la%20communication%20des%20d%C3%A9cisions%20p%C3%A9nales%20prises%20par%E2%80%A6%20%28Ordonnance%20sur%20la%20communication%29%20%281999%29.md) | Ordonnance du 1<sup>er</sup> décembre 1999 réglant la communication des décisions pénales prises par les autorités cantonales (Ordonnance sur la communication) |  | 2000-01-01 | 2002-01-01 ([RO 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
