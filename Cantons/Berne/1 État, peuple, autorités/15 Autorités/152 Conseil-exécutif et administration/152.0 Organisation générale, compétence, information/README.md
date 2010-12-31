@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.01](152.01%20Loi%20sur%20l%27organisation%20du%20Conseil-ex%C3%A9cutif%20et%20de%20l%27administration%20%28Loi%20d%27organisation%2C%20LOCA%29.md) | Loi sur l'organisation du Conseil-exécutif et de l'administration | Loi d'organisation, LOCA | 2006-01-01 | 2010-07-01 |
+| [152.01](152.01%20Loi%20sur%20l%27organisation%20du%20Conseil-ex%C3%A9cutif%20et%20de%20l%27administration%20%28Loi%20d%27organisation%2C%20LOCA%29.md) | Loi sur l'organisation du Conseil-exécutif et de l'administration | Loi d'organisation, LOCA | 2006-01-01 | 2011-01-01 |
 | [152.021](152.021%20Ordonnance%20sur%20la%20l%C3%A9galisation%20de%20signatures%20%28OLeg%29.md) | Ordonnance sur la légalisation de signatures | OLeg | 2000-01-01 | 2010-01-01 |
 | [152.025](152.025%20Ordonnance%20sur%20les%20proc%C3%A9dures%20de%20consultation%20et%20de%20corapport%20%28OPC%29.md) | Ordonnance sur les procédures de consultation et de corapport | OPC | 2006-08-01 | 2010-02-01 |
 | [152.031.2](152.031.2%20Loi%20sur%20la%20soci%C3%A9t%C3%A9%20anonyme%20Bedag%20Informatique%20%28Loi%20sur%20la%20Bedag%2C%20LBI%29.md) | Loi sur la société anonyme Bedag Informatique | Loi sur la Bedag, LBI | 2003-01-01 | 2003-01-01 |
@@ -18,4 +18,4 @@
 | [152.05](152.05%20Loi%20sur%20les%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%20personnelles%20%28LFDP%29.md) | Loi sur les fichiers centralisés de données personnelles | LFDP | 2007-07-01 | 2007-07-01 |
 | [152.051](152.051%20Ordonnance%20sur%20la%20plate-forme%20des%20syst%C3%A8mes%20des%20registres%20communaux%20%28O%20GERES%29.md) | Ordonnance sur la plate-forme des systèmes des registres communaux | O GERES | 2008-06-01 | 2010-09-01 |
 | [152.061](152.061%20Ordonnance%20sur%20le%20cr%C3%A9dit%20de%20repr%C3%A9sentation%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le crédit de représentation du Conseil-exécutif |  | 1998-01-01 | 2010-01-01 |
-| [152.072](152.072%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28LiLEg%29.md) | Loi portant introduction de la loi fédérale sur l'égalité entre femmes et hommes | LiLEg | 2005-07-01 | 2005-07-01 |
+| [152.072](152.072%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28LiLEg%29.md) | Loi portant introduction de la loi fédérale sur l'égalité entre femmes et hommes | LiLEg | 2005-07-01 | 2011-01-01 |
