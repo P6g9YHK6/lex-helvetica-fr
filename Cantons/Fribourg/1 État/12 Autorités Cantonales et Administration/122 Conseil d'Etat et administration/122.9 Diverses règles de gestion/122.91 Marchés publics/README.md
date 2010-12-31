@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [122.91.1](122.91.1%20Loi%20sur%20les%20march%C3%A9s%20publics%20%28LCMP%29.md) | Loi sur les marchés publics | LCMP | 1998-07-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
-| [122.91.11](122.91.11%20R%C3%A8glement%20sur%20les%20march%C3%A9s%20publics%20%28RCMP%29.md) | Règlement sur les marchés publics | RCMP | 1999-05-15 | 2008-07-01 ([FR 2008_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/867/pdf_file)) |
+| [122.91.11](122.91.11%20R%C3%A8glement%20sur%20les%20march%C3%A9s%20publics%20%28RCMP%29.md) | Règlement sur les marchés publics | RCMP | 1999-05-15 | 2011-01-01 ([FR 2010_163](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1175/pdf_file)) |
 | [122.91.2](122.91.2%20Accord%20intercantonal%20de%201994%20sur%20les%20march%C3%A9s%20publics%20%28AIMP%201994%29.md) | Accord intercantonal de 1994 sur les marchés publics | AIMP 1994 | 2003-01-28 | 2010-07-01 ([FR 2015_077](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4287/pdf_file)) |
