@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [441.21](441.21%20Loi%20sur%20l%27archivage.md) | Loi sur l'archivage |  | 1985-01-01 | 1985-01-01 |
+| [441.21](441.21%20Loi%20sur%20l%27archivage.md) | Loi sur l'archivage |  | 1985-01-01 | 2011-01-01 |
 | [441.211](441.211%20Ordonnance%20sur%20les%20archives%20publiques%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Ordonnance sur les archives publiques de la République et Canton du Jura |  | 1988-05-01 | 1988-05-01 |
 | [441.212](441.212%20Ordonnance%20concernant%20l%E2%80%99administration%20des%20archives%20communales.md) | Ordonnance concernant l’administration des archives communales |  | 1979-01-01 | 1979-01-01 |
 | [441.221](441.221%20Ordonnance%20concernant%20les%20biblioth%C3%A8ques%20et%20la%20promotion%20de%20la%20lecture%20publique.md) | Ordonnance concernant les bibliothèques et la promotion de la lecture publique |  | 2006-01-24 | 2008-02-19 |
