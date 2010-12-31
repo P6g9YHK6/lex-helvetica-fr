@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [162.624](162.624%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Commission%20des%20recours%20en%20mati%C3%A8re%20fiscale%20%28ROr%20CRF%29.md) | Règlement d’organisation de la Commission des recours en matière fiscale | ROr CRF | 2011-01-01 | 2011-01-01 |
 | [162.625](162.625%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Commission%20de%20recours%20contre%20les%20mesures%20administratives%E2%80%A6%20%28ROr%20CRMLCR%29.md) | Règlement d’organisation de la Commission de recours contre les mesures administratives prononcées en vertu de la loi sur la circulation routière | ROr CRMLCR | 2011-01-01 | 2011-01-01 |
 | [162.626](162.626%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Commission%20d%E2%80%99estimation%20en%20mati%C3%A8re%20d%E2%80%99expropriation%20%28ROr%20CEE%29.md) | Règlement d’organisation de la Commission d’estimation en matière d’expropriation | ROr CEE | 2011-01-01 | 2011-01-01 |
+| [162.627](162.627%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Commission%20des%20am%C3%A9liorations%20fonci%C3%A8res%20%28ROr%20CAF%29.md) | Règlement d’organisation de la Commission des améliorations foncières | ROr CAF | 2011-01-01 | 2011-01-01 |
