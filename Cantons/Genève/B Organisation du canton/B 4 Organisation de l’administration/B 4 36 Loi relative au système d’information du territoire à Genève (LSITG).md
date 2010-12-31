@@ -4,7 +4,7 @@ nr: "B 4 36"
 title: "Loi relative au système d’information du territoire à Genève"
 short: "LSITG"
 link: "https://www.lexfind.ch/fe/de/tol/30957"
-version_date: "2008-11-25"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -72,7 +72,7 @@ Le SITG se constitue lui-même par adhésion à une charte formulant les droits 
 
 ## Art. 9 Procédure <a id="art-9"></a>
 
-1 Les déterminations prises en application de la présente loi ou de la charte ne sont des décisions administratives que si elles ont été prises par le Comité directeur sur demande de leur destinataire. 2 Le Comité directeur applique la loi sur la procédure administrative, du 12 septembre 1985. 3 La qualité pour recourir au Tribunal administratif appartient aussi à toute entité.
+1 Les déterminations prises en application de la présente loi ou de la charte ne sont des décisions administratives que si elles ont été prises par le Comité directeur sur demande de leur destinataire. 2 Le Comité directeur applique la loi sur la procédure administrative, du 12 septembre 1985. 3 La qualité pour recourir à la chambre administrative de la Cour de justice (2) appartient aussi à toute entité.
 
 ## Art. 10 Dispositions finales <a id="art-10"></a>
 
@@ -88,3 +88,4 @@ Modifications :
 
 | 1. n.t. : 5; a. : 8, 10/2, 10/3 | 19.09.2008 | 25.11.2008 |
 |---|---|---|
+| 2 n.t. : rectification selon 7C/1, B 2 05 (9/3) | 01.01.2011 | 01.01.2011 |

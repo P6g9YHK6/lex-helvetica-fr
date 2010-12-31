@@ -4,7 +4,7 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -80,7 +80,7 @@ Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de
 
 ## Art. 11 Zones dangereuses <a id="art-11"></a>
 
-1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l’aménagement des cours d’eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet 1961. 2 La zone de glissement est régie par l'article 71A de la loi d'application du code civil et du code des obligations, du 7 mai 1981.
+1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l’aménagement des cours d’eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet 1961. 2 La zone de glissement est régie par l’article 152 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. (4)
 
 ## Art. 12 Restriction du droit de propriété <a id="art-12"></a>
 
@@ -110,3 +110,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (9) | 11.11.2008 | 11.11.2008 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (8) | 18.05.2010 | 18.05.2010 |
+| 4. n.t. : 11/2 | 28.11.2010 | 01.01.2011 |
