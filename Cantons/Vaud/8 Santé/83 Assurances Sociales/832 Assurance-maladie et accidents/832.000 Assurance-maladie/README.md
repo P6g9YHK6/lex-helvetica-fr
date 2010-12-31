@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.01](832.01%20Loi%20d%27application%20vaudoise%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LVLAMal%29.md) | Loi d'application vaudoise de la loi fédérale sur l'assurance-maladie | LVLAMal | 2006-01-01 | 2009-01-01 |
+| [832.01](832.01%20Loi%20d%27application%20vaudoise%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LVLAMal%29.md) | Loi d'application vaudoise de la loi fédérale sur l'assurance-maladie | LVLAMal | 2006-01-01 | 2011-01-01 |
 | [832.01.1](832.01.1%20R%C3%A8glement%20concernant%20la%20loi%20d%27application%20vaudoise%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28RLVLAMal%29.md) | Règlement concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie | RLVLAMal | 2002-01-01 | 2007-01-01 |
 | [832.01.3](832.01.3%20Arr%C3%AAt%C3%A9%20d%27application%20dans%20le%20Canton%20de%20Vaud%20de%20certaines%20dispositions%20pr%C3%A9vues%20par%20la%20loi%E2%80%A6%20%28AVLAMal%29.md) | Arrêté d'application dans le Canton de Vaud de certaines dispositions prévues par la loi fédérale sur l'assurance-maladie du 18 mars 1994 | AVLAMal | 1996-01-01 | 1996-01-01 |
 | [832.03.1](832.03.1%20Arr%C3%AAt%C3%A9%20d%27application%20dans%20le%20Canton%20de%20Vaud%20de%20certaines%20dispositions%20pr%C3%A9vues%20par%20la%20loi%E2%80%A6%20%28AVLAMal%29.md) | Arrêté d'application dans le Canton de Vaud de certaines dispositions prévues par la loi fédérale sur l'assurance-maladie du 18 mars 1994 --> 832.01.3 | AVLAMal | 1996-01-01 | 1996-01-01 |

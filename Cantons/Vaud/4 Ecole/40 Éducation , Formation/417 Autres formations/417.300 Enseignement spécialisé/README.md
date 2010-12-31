@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [417.31](417.31%20Loi%20sur%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%28LPS%29.md) | Loi sur la pédagogie spécialisée | LPS | 2005-05-01 | 2007-01-01 |
+| [417.31](417.31%20Loi%20sur%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%28LPS%29.md) | Loi sur la pédagogie spécialisée | LPS | 2005-05-01 | 2011-01-01 |
 | [417.31.1](417.31.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20du%201er%20septembre%202015%20sur%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%28RLPS%29.md) | Règlement d'application de la loi du 1er septembre 2015 sur la pédagogie spécialisée | RLPS | 1994-03-16 | 1994-03-16 |
 | [417.31.1.1](417.31.1.1%20R%C3%A8glement%20de%20l%27Ecole%20cantonale%20pour%20enfants%20sourds%20%28RECES%29.md) | Règlement de l'Ecole cantonale pour enfants sourds | RECES | 1997-04-23 | 1997-04-23 |
 | [417.33.2](417.33.2%20Arr%C3%AAt%C3%A9%20instituant%20un%20%C2%ABFonds%20en%20faveur%20des%20enfants%20et%20adolescents%20sourds%C2%BB%20%28AF-EAS%29.md) | Arrêté instituant un «Fonds en faveur des enfants et adolescents sourds» | AF-EAS | 1988-01-13 | 2007-01-01 |

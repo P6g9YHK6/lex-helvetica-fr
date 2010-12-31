@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [963.41](963.41%20Loi%20concernant%20l%27assurance%20des%20b%C3%A2timents%20et%20du%20mobilier%20contre%20l%27incendie%20et%20les%20%C3%A9l%C3%A9ments%E2%80%A6%20%28LAIEN%29.md) | Loi concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels | LAIEN | 2000-01-01 | 2000-01-01 |
+| [963.41](963.41%20Loi%20concernant%20l%27assurance%20des%20b%C3%A2timents%20et%20du%20mobilier%20contre%20l%27incendie%20et%20les%20%C3%A9l%C3%A9ments%E2%80%A6%20%28LAIEN%29.md) | Loi concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels | LAIEN | 2000-01-01 | 2011-01-01 |
 | [963.41.1](963.41.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20concernant%20l%27assurance%20des%20b%C3%A2timents%20et%20du%20mobilier%20contre%E2%80%A6%20%28RLAIEN%29.md) | Règlement d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels | RLAIEN | 2000-01-01 | 2000-01-01 |
 | [963.41.2](963.41.2%20R%C3%A8glement%20sur%20la%20participation%20aux%20frais%20du%20service%20de%20d%C3%A9fense%20contre%20l%27incendie%E2%80%A6%20%28RPFSDIS%29.md) | Règlement sur la participation aux frais du service de défense contre l'incendie et de secours | RPFSDIS | 1995-01-01 | 1995-01-01 |
 | [963.41.3](963.41.3%20R%C3%A8glement%20sur%20la%20participation%20aux%20frais%20de%20pr%C3%A9vention%20et%20de%20d%C3%A9fense%20contre%20l%27incendie%E2%80%A6%20%28RPFIEN%29.md) | Règlement sur la participation aux frais de prévention et de défense contre l'incendie et les éléments naturels | RPFIEN | 1999-01-01 | 1999-01-01 |

@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [120.15](120.15%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20visant%20au%20maintien%E2%80%A6%20%28RVLMSI%29.md) | Règlement d'application de la loi fédérale instituant des mesures visant au maintien de la sûreté intérieure | RVLMSI | 2007-08-01 | 2007-08-01 |
-| [125.15](125.15%20Loi%20d%27application%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6%20%28LC-MVMS%29.md) | Loi d'application du concordat du 15 novembre 2007 instituant des mesures contre la violence lors de manifestations sportives | LC-MVMS | 2010-01-01 | 2010-01-01 |
+| [125.15](125.15%20Loi%20d%27application%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6%20%28LC-MVMS%29.md) | Loi d'application du concordat du 15 novembre 2007 instituant des mesures contre la violence lors de manifestations sportives | LC-MVMS | 2010-01-01 | 2011-01-01 |
 | [125.93](125.93%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives%20%28C-MVMS%29.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives | C-MVMS | 2010-01-01 | 2010-01-01 |
