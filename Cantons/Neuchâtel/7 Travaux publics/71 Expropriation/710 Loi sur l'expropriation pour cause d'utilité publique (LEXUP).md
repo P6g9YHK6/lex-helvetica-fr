@@ -4,7 +4,7 @@ nr: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 short: "LEXUP"
 link: "https://www.lexfind.ch/fe/de/tol/10209"
-version_date: "1997-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -23,6 +23,8 @@ décrète:
 [^preamble-1]: RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
 
 ## Chapitre premier Généralités 
+
+### 1er janvier 2011
 
 ### Définitions
 
@@ -486,11 +488,13 @@ La commission décide d'office ou sur demande d'ordonner une expertise si aucun 
 
 ##### Décision
 
-###### Art. 53 <a id="art-53"></a>
+###### Art. 53[^art_53-1] <a id="art-53"></a>
 
-<sup>1</sup> L'instruction terminée, la commission se prononce à huis clos à la majorité des voix.
+<sup>1</sup> L'instruction terminée, la commission se prononce sans délibérations ni prononcé publics, à la majorité des voix.
 
-<sup>2</sup> Sa décision doit intervenir dans le délai de trois mois dès la clôture de la procédure d'instruction.
+<sup>2</sup> Sa décision motivée doit intervenir dans le délai de trois mois dès la clôture de la procédure d'instruction.
+
+[^art_53-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 
 ##### Notification
 
@@ -949,6 +953,8 @@ Dans sa décision, la commission fixe:
 
 L'indemnité produit intérêt dès le jour où la prétention a été formulée par l'exproprié à la collectivité publique.
 
+### Versement de l'indemnité
+
 #### Art. 105 <a id="art-105"></a>
 
 <sup>1</sup> L'indemnité est versée directement aux intéressés.
@@ -988,98 +994,34 @@ L'indemnité versée à la suite d'une expropriation matérielle peut faire l'ob
 
 ## Chapitre 8 Dispositions finales 
 
-### Règles générales de procédure
+### Procédure
 
-#### Art. 109 <a id="art-109"></a>
+#### Art. 109[^art_109-1] <a id="art-109"></a>
 
-Sous réserve de dispositions contraires, les règles générales de la loi sur la procédure et la juridiction administratives sont applicables aux procédures prévues dans la présente loi.
+Sous réserve de dispositions contraires, la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979[^art_109-2], est applicable.
+
+[^art_109-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
+[^art_109-2]: RSN 152.130
 
 ### Recours
 
 #### Art. 110[^art_110-1] <a id="art-110"></a>
 
-Conformément à la loi sur la procédure et la juridiction administratives, sont susceptibles de recours au Tribunal administratif:
+Peuvent faire l'objet d'un recours au Tribunal cantonal:
 
-- a) les décisions du Conseil d'Etat (art. 17, al. 1);
-- b) les décisions du département (art. 11, al. 4, 20, al. 1, et 33);
+- a) les décisions du Conseil d'Etat (art. 10, al. 2, 17, al. 1);
+- b) les décisions du département;
 - c) toutes les décisions de la commission d'estimation ou de son président.
 
-[^art_110-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+[^art_110-1]: Teneur selon L du 24 juin 1992 (RLN XVI 496) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 
 
-### Modifications de lois
+#### Art. 111 [^art_111-1] <a id="art-111"></a>
 
-#### Art. 111 <a id="art-111"></a>
+[^art_111-1]: Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
 
-Les dispositions des lois suivantes sont abrogées et remplacées:
+#### Art. 112[^art_112-1] <a id="art-112"></a>
 
-- a) Loi sur les routes et voies publiques, du 21 août 1849[^art_111-1]
-
-Art. 24, al. 2 b) Loi forestière, du 31 mai 1917[^art_111-2]
-
-[^art_111-1]: RSN 735.10; modification introduite dans ladite loi
-[^art_111-2]: RLN I 333; actuellement L du 6 février 1996 (RSN 921.1) avec effet au 1er janvier 1997
-
-#### Art. 96 <a id="art-96-2"></a>
-
-c) Loi sur les eaux, du 24 mars 1953[^art_96-1]
-
-[^art_96-1]: RSN 731.101; modification introduite dans ladite loi
-
-#### Art. 83 <a id="art-83-2"></a>
-
-d) Loi sur les constructions, du 12 février 1957[^art_83-1]
-
-[^art_83-1]: RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
-
-#### Art. 9 <a id="art-9-2"></a>
-
-e) Décret concernant la démolition et la transformation de maison d'habitation, du 18 juin 1963[^art_9-1]
-
-Art. 9, al. 2
-
-f) Loi sur la protection des monuments et des sites, du 26 octobre 1964[^art_9-2]
-
-Art. 17, al. 4
-
-[^art_9-1]: RSN 844.10; modification introduite dans ledit décret
-[^art_9-2]: Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
-
-#### Art. 30 Art. 31, al. 4 <a id="art-30-2"></a>
-
-#### Art. 42 <a id="art-42-2"></a>
-
-g) Loi sur la viticulture, du 30 juin 1976[^art_42-1]
-
-Art. 13, al. 4
-
-h) Loi sur les améliorations foncières, du 17 décembre 1980[^art_42-2]
-
-Art. 18, al. 2
-
-i) Loi sur la protection des eaux, du 15 octobre 1984[^art_42-3]
-
-[^art_42-1]: RSN 916.120; modification introduite dans ladite loi
-[^art_42-2]: RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
-[^art_42-3]: RSN 805.10; modification introduite dans ladite loi
-
-#### Art. 16 <a id="art-16-2"></a>
-
-### Lois complétées
-
-#### Art. 112 <a id="art-112"></a>
-
-Les lois suivantes sont complétées par une disposition ainsi libellée:
-
-- a) Loi concernant l'introduction du code civil suisse, du 22 mars 1910[^art_112-1]
-
-Art. 99, al. 1, let. 8
-
-b) Loi forestière, du 31 mai 1917[^art_112-2]
-
-Art. 30, al. 2
-
-[^art_112-1]: RSN 211.1; modification introduite dans ladite loi
-[^art_112-2]: RSN 921.1; modification introduite dans ladite loi
+[^art_112-1]: Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
 
 ### Clause abrogatoire
 
@@ -1155,6 +1097,4 @@ CHAPITRE PREMIER Article
 
 ## Chapitre 7 Expropriation matérielle 
 
-## Chapitre 8
-
-### Dispositions finales
+## Chapitre 8 Dispositions finales 
