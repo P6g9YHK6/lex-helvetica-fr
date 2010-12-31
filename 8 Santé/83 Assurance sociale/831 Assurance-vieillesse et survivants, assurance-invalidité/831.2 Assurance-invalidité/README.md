@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.20](831.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9%20%28LAI%29.md) | Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI) | LAI | 1959-10-15 | 2009-06-01 ([RO 2009 2411](https://fedlex.data.admin.ch/eli/oc/2009/296)) |
+| [831.20](831.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9%20%28LAI%29.md) | Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI) | LAI | 1959-10-15 | 2011-01-01 ([RO 2010 3835](https://fedlex.data.admin.ch/eli/oc/2010/548)) |
 | [831.201](831.201%20R%C3%A8glement%20sur%20l%27assurance-invalidit%C3%A9%20%28RAI%29.md) | Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI) | RAI | 1961-01-01 | 2009-01-01 ([RO 2008 4721](https://fedlex.data.admin.ch/eli/oc/2008/661)) |
 | [831.201.7](831.201.7%20Ordonnance%20de%20l%27OFAS%20sur%20les%20projets%20pilotes%20au%20sens%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9.md) | Ordonnance de l'OFAS du 9 juin 2008 sur les projets pilotes au sens de la loi fédérale sur l'assurance-invalidité |  | 2008-07-01 | 2008-07-01 ([RO 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.201.71](831.201.71%20Ordonnance%20de%20l%27OFAS%20sur%20le%20projet%20pilote%20%C2%ABCapital%20de%20d%C3%A9part%C2%BB.md) | Ordonnance de l'OFAS du 16 août 2010 sur le projet pilote «Capital de départ» |  | 2010-09-01 | 2010-09-01 ([RO 2010 3555](https://fedlex.data.admin.ch/eli/oc/2010/512)) |
