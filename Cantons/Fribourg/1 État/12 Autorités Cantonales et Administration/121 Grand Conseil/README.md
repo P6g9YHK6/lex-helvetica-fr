@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [121.1](121.1%20Loi%20sur%20le%20Grand%20Conseil%20%28LGC%29.md) | Loi sur le Grand Conseil | LGC | 2005-06-01 | 2010-01-01 ([FR 2009_095](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/593/pdf_file)) |
+| [121.1](121.1%20Loi%20sur%20le%20Grand%20Conseil%20%28LGC%29.md) | Loi sur le Grand Conseil | LGC | 2005-06-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
 | [121.3](121.3%20Loi%20concernant%20les%20conventions%20intercantonales%20%28LConv%29.md) | Loi concernant les conventions intercantonales | LConv | 2010-01-01 | 2010-01-01 ([FR 2009_099](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/601/pdf_file)) |
 | [121.4](121.4%20Convention%20relative%20%C3%A0%20la%20participation%E2%80%A6%20%28Convention%20sur%20la%20participation%20des%20Parlements%2C%20CoParl%29.md) | Convention relative à la participation des Parlements cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécution et de la modification des conventions intercantonales et des traités des cantons avec l’étranger | Convention sur la participation des Parlements, CoParl | 2002-04-23 | 2011-01-01 ([FR 2010_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/477/pdf_file)) |
 | [121.5](121.5%20Accord-cadre%20pour%20la%20collaboration%20intercantonale%20assortie%20d%E2%80%99une%20compensation%E2%80%A6%20%28Accord-cadre%2C%20ACI%29.md) | Accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges | Accord-cadre, ACI | 2007-05-11 | 2007-05-11 ([FR 2006_117](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1755/pdf_file)) |
