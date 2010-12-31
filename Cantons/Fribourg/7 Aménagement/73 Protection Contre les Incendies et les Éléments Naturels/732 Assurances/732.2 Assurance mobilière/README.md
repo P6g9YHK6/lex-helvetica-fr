@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [732.2.1](732.2.1%20Loi%20sur%20l%27assurance%20obligatoire%20du%20mobilier%20contre%20l%27incendie.md) | Loi sur l'assurance obligatoire du mobilier contre l'incendie |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [732.2.1](732.2.1%20Loi%20sur%20l%27assurance%20obligatoire%20du%20mobilier%20contre%20l%27incendie.md) | Loi sur l'assurance obligatoire du mobilier contre l'incendie |  | 1996-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [732.2.11](732.2.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27assurance%20obligatoire%20du%20mobilier%20contre%20l%27incendie.md) | Règlement d'exécution de la loi du 3 février 1966 sur l'assurance obligatoire du mobilier contre l'incendie |  | 1996-07-01 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |

@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [261.1](261.1%20Loi%20sur%20le%20notariat%20%28LN%29.md) | Loi sur le notariat | LN | 1968-02-01 | 2007-01-01 ([FR 2006_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1533/pdf_file)) |
+| [261.1](261.1%20Loi%20sur%20le%20notariat%20%28LN%29.md) | Loi sur le notariat | LN | 1968-02-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [261.11](261.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat%20%28RN%29.md) | Règlement d'exécution de la loi du 20 septembre 1967 sur le notariat | RN | 1986-11-01 | 2003-01-01 ([FR 2002_132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1827/pdf_file)) |
 | [261.12](261.12%20Stages%20et%20examens%20de%20notaire%20%282006%29.md) | Stages et examens de notaire |  | 2006-05-11 | 2006-05-11 |
 | [261.16](261.16%20Tarif%20des%20%C3%A9moluments%20des%20notaires.md) | Tarif des émoluments des notaires |  | 1986-11-01 | 2007-01-01 ([FR 2006_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2079/pdf_file)) |

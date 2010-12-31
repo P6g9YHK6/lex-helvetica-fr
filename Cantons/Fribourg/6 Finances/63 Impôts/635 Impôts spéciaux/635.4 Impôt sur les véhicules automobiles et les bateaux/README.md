@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [635.4.1](635.4.1%20Loi%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles%20et%20des%20remorques%20%28LIVAR%29.md) | Loi sur l'imposition des véhicules automobiles et des remorques | LIVAR | 1968-01-01 | 2010-07-01 ([FR 2009_121](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/645/pdf_file)) |
 | [635.4.11](635.4.11%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles%20et%20des%20remorques%20%28AIVA%29.md) | Arrêté d'exécution de la loi sur l'imposition des véhicules automobiles et des remorques | AIVA | 2005-01-01 | 2008-01-01 |
-| [635.4.2](635.4.2%20Loi%20sur%20l%27imposition%20des%20bateaux%20%28LIBat%29.md) | Loi sur l'imposition des bateaux | LIBat | 1975-01-01 | 2008-01-01 ([FR 2008_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/533/pdf_file)) |
+| [635.4.2](635.4.2%20Loi%20sur%20l%27imposition%20des%20bateaux%20%28LIBat%29.md) | Loi sur l'imposition des bateaux | LIBat | 1975-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
