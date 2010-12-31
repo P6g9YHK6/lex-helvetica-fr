@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.68](814.68%20Loi%20sur%20l%27assainissement%20des%20sites%20pollu%C3%A9s%20%28LASP%29.md) | Loi sur l'assainissement des sites pollués | LASP | 2006-04-01 | 2009-01-01 |
+| [814.68](814.68%20Loi%20sur%20l%27assainissement%20des%20sites%20pollu%C3%A9s%20%28LASP%29.md) | Loi sur l'assainissement des sites pollués | LASP | 2006-04-01 | 2011-01-01 |

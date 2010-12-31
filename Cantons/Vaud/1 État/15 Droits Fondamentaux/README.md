@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [150.11](150.11%20Loi%20sur%20les%20associations%20illicites%20%28LASSI%29.md) | Loi sur les associations illicites | LASSI | 1948-01-01 | 2010-01-01 |
+| [150.11](150.11%20Loi%20sur%20les%20associations%20illicites%20%28LASSI%29.md) | Loi sur les associations illicites | LASSI | 1948-01-01 | 2011-01-01 |
