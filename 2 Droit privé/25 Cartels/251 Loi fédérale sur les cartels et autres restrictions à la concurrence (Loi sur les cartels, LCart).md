@@ -3,8 +3,8 @@ sr: "251"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20090101/fr"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur les cartels, LCart)
 
-du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2009)
+du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -26,7 +26,7 @@ arrête:
 [^loi_sur_les_cartels_lcart-1]: Cette disposition correspond à l’art. 31bis de la Constitution du 29 mai 1874 (RS 1 3). 
 [^loi_sur_les_cartels_lcart-2]: Cette disposition correspond à l’art. 64 de la Constitution du 29 mai 1874 (RS 1 3). 
 [^loi_sur_les_cartels_lcart-3]: RS 101 
-[^loi_sur_les_cartels_lcart-4]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^loi_sur_les_cartels_lcart-4]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 [^loi_sur_les_cartels_lcart-5]: FF 1995 I 472 
 
 ## Chapitre 1 Dispositions générales
@@ -47,7 +47,7 @@ Champ d’application
 
 <sup>2</sup> La présente loi est applicable aux états de fait qui déploient leurs effets en Suisse, même s’ils se sont produits à l’étranger.
 
-[^art_2-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_2-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -62,7 +62,7 @@ Rapport avec d’autres prescriptions légales
 
 <sup>3</sup> Les procédures prévues par la présente loi en vue de l’appréciation des restrictions à la concurrence priment les procédures prévues par la loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^art_3-2], sauf décision contraire prise d’un commun accord par la Commission de la concurrence et le Surveillant des prix.
 
-[^art_3-1]: Phrase introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_3-1]: Phrase introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 [^art_3-2]: RS 942.20 
 
 ### Art. 4 <a id="art-4"></a>
@@ -78,7 +78,7 @@ Définitions
 - a. la fusion de deux ou de plusieurs entreprises jusque-là indépendantes les unes des autres;
 - b. toute opération par laquelle une ou plusieurs entreprises acquièrent, notamment par prise de participation au capital ou conclusion d’un contrat, le contrôle direct ou indirect d’une ou de plusieurs entreprises jusque-là indépendantes ou d’une partie de celles-ci.
 
-[^art_4-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_4-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ## Chapitre 2 Dispositions de droit matériel Section 1 Restrictions illicites à la concurrence 
 
@@ -101,7 +101,7 @@ Accords illicites
 
 <sup>4</sup> Sont également présumés entraîner la suppression d’une concurrence efficace les accords passés entre des entreprises occupant différents échelons du marché, qui imposent un prix de vente minimum ou un prix de vente fixe, ainsi que les contrats de distribution attribuant des territoires, lorsque les ventes par d’autres fournisseurs agréés sont exclues.[^art_5-1]
 
-[^art_5-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_5-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -119,7 +119,7 @@ Catégories d’accords réputés justifiés
 
 <sup>3</sup> Les communications sont publiées dans la Feuille fédérale par la Commission de la concurrence. Le Conseil fédéral édicte les ordonnances prévues aux al. 1 et 2.
 
-[^art_6-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_6-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 7 <a id="art-7"></a>
 
@@ -164,9 +164,9 @@ Notification des opérations de concentration
 - a. adapter aux circonstances les montants fixés aux al. 1 à 3;
 - b. assortir de conditions spéciales l’obligation de notifier des concentrations d’entreprises dans certaines branches de l’économie.
 
-[^art_9-1]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_9-1]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 [^art_9-2]: RS 952.0 
-[^art_9-3]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_9-3]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 10 <a id="art-10"></a>
 
@@ -184,7 +184,7 @@ Appréciation des concentrations d’entreprises
 <sup>4</sup> En évaluant les effets d’une concentration d’entreprises sur l’efficacité de la concurrence, la Commission de la concurrence tient aussi compte de l’évolution du marché ainsi que de la position des entreprises dans la concurrence internationale.
 
 [^art_10-1]: RS 952.0 
-[^art_10-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1). 
+[^art_10-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741). 
 
 ### Art. 11 <a id="art-11"></a>
 
@@ -218,15 +218,9 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 - b. celui qui est à l’origine de l’entrave à la concurrence doit conclure avec celui qui la subit des contrats conformes au marché et aux conditions usuelles de la branche.
 
-### Art. 14 <a id="art-14"></a>
+### Art. 14[^art_14-1] <a id="art-14"></a>
 
-For
-
-<sup>1</sup> Les cantons désignent pour leur territoire un tribunal chargé de connaître en instance cantonale unique des actions intentées pour restriction à la concurrence. Ce tribunal connaît également d’autres actions civiles lorsqu’elles sont intentées en même temps que l’action pour restriction à la concurrence et qu’elles lui sont connexes.
-
-<sup>2</sup> …[^art_14-1]
-
-[^art_14-1]: Abrogé par le ch. 15 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272). 
+[^art_14-1]: Abrogé par le ch. II 16 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
 
 ### Art. 15 <a id="art-15"></a>
 
@@ -236,23 +230,9 @@ Appréciation du caractère licite d’une restriction à la concurrence
 
 <sup>2</sup> Lorsqu’une restriction à la concurrence en soi illicite est présentée comme étant nécessaire à la sauvegarde d’intérêts publics prépondérants, la question est transmise au Conseil fédéral, qui statue.
 
-### Art. 16 <a id="art-16"></a>
+### Art. 16 et 17[^art_16-1] <a id="art-16"></a>
 
-Sauvegarde des secrets d’affaires
-
-<sup>1</sup> Dans les litiges en matière de restrictions à la concurrence, les secrets de fabrication ou d’affaires des parties seront sauvegardés.
-
-<sup>2</sup> La partie adverse ne pourra avoir accès aux moyens de preuve propres à révéler de tels secrets que dans la mesure compatible avec la sauvegarde de ces derniers.
-
-### Art. 17 <a id="art-17"></a>
-
-Mesures provisionnelles
-
-<sup>1</sup> Afin d’assurer l’exercice des prétentions découlant d’une restriction à la concurrence, le juge peut ordonner des mesures provisionnelles à la requête d’une partie.
-
-<sup>2</sup> Les art. 28c à 28f du code civil suisse[^art_17-1] s’appliquent par analogie aux mesures provisionnelles.
-
-[^art_17-1]: RS 210 
+[^art_16-1]: Abrogés par le ch. II 16 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
 
 ## Chapitre 4 Dispositions de procédure administrative Section 1 Autorités en matière de concurrence 
 
@@ -268,8 +248,8 @@ Commission de la concurrence
 
 <sup>3</sup> Elle prend toutes les décisions qui ne sont pas expressément réservées à une autre autorité. Elle adresse des recommandations (art. 45, al. 2) et des préavis (art. 46, al. 2) aux autorités politiques, et élabore des avis (art. 47, al. 1).
 
-[^art_18-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
-[^art_18-2]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_18-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
+[^art_18-2]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 19 <a id="art-19"></a>
 
@@ -397,8 +377,8 @@ Autorisation exceptionnelle
 
 <sup>4</sup> Le Conseil fédéral peut, à la demande des intéressés, prolonger l’autorisation exceptionnelle lorsque les conditions de son octroi demeurent remplies.
 
-[^art_31-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
-[^art_31-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
+[^art_31-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_31-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ## Section 3 Examen des concentrations d’entreprises
 
@@ -442,8 +422,8 @@ Procédure d’autorisation exceptionnelle
 
 <sup>3</sup> Le Conseil fédéral prend sa décision si possible dans les quatre mois suivant la réception de la demande.
 
-[^art_36-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
-[^art_36-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
+[^art_36-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_36-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ### Art. 37 <a id="art-37"></a>
 
@@ -505,7 +485,7 @@ Mesures d’enquête
 
 <sup>2</sup> Les autorités en matière de concurrence peuvent ordonner des perquisitions et saisir des pièces à conviction. Les art. 45 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_42-3] sont applicables par analogie à ces mesures de contrainte. Les perquisitions et saisies sont ordonnées, sur demande du secrétariat, par un membre de la présidence.
 
-[^art_42-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_42-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 [^art_42-2]: RS 273 
 [^art_42-3]: RS 313.0 
 
@@ -517,7 +497,7 @@ Enquêtes lors de procédures engagées au titre de l’accord sur le transport 
 
 <sup>2</sup> Si, lors d’une procédure engagée selon l’art. 11 de cet accord, une entreprise s’oppose à la vérification, des mesures d’enquête au sens de l’art. 42 peuvent être engagées à la demande de la Commission de la Communauté européenne; l’art. 44 est applicable.
 
-[^art_42a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_42a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 [^art_42a-2]: RS 0.748.127.192.68 
 
 ### Art. 43 <a id="art-43"></a>
@@ -540,7 +520,7 @@ Participation de tiers à l’enquête
 
 ### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
+[^art_44-1]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ## Section 5 Autres tâches et compétences des autorités en matière de concurrence 
 
@@ -568,7 +548,7 @@ Avis
 
 <sup>2</sup> …[^art_47-1]
 
-[^art_47-1]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_47-1]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 48 <a id="art-48"></a>
 
@@ -604,7 +584,7 @@ Sanction en cas de restrictions illicites à la concurrence
 - b. la restriction à la concurrence a cessé de déployer ses effets plus de cinq ans avant l’ouverture de l’enquête;
 - c. le Conseil fédéral a autorisé une restriction à la concurrence en vertu de l’art. 8.
 
-[^art_49a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128).Voir aussi les disp. fin. de cette modification, à la fin du présent texte. 
+[^art_49a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128).Voir aussi les disp. fin. de cette modification, à la fin du présent texte. 
 [^art_49a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10). 
 
 ### Art. 50[^art_50-1] <a id="art-50"></a>
@@ -613,7 +593,7 @@ Inobservation d’accords amiables et de décisions administratives
 
 L’entreprise qui contrevient à son profit à un accord amiable, à une décision exécutoire prononcée par les autorités en matière de concurrence ou à une décision rendue par une instance de recours est tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires réalisé en Suisse au cours des trois derniers exercices. L’art. 9, al. 3, est applicable par analogie. Le profit présumé résultant des pratiques illicites de l’entreprise est dûment pris en compte pour le calcul de ce montant.
 
-[^art_50-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^art_50-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 51 <a id="art-51"></a>
 
@@ -637,12 +617,12 @@ Procédure[^art_53-1]
 
 <sup>2</sup> …[^art_53-2]
 
-[^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
-[^art_53-2]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
+[^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_53-2]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ## Section 7[^section_744_emoluments-1] Emoluments
 
-[^section_744_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^section_744_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 53a <a id="art-53a"></a>
 
@@ -708,7 +688,7 @@ Suppression des incompatibilités
 
 ## Chapitre 6a[^chapitre_6a46_evaluation-1] Evaluation
 
-[^chapitre_6a46_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128). 
+[^chapitre_6a46_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -757,7 +737,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1996[^art_63-1]
 Art. 18 à 25: 1<sup>er</sup> février 1996[^art_63-2]
 
 [^art_63-1]: O du 17 juin 1996 (RO 1996 1805) 
-[^art_63-2]: ACF du 26 janv. 1996 (RO 1996 562) 
+[^art_63-2]: ACF du 26 janv. 1996  
 
 ## Dispositions finales de la modification du 20 juin 2003[^dispositions_finales_de_la_modification_-1]
 
@@ -767,52 +747,6 @@ Aucune sanction prévue à l’art. 49a n’est prise lorsqu’une restriction �
 
 ## Modification du droit en vigueur
 
-## 1. Loi fédérale du 19 septembre 1978 sur l’organisation de l’administration[^1_loi_fédérale_du_19_septembre_1978_sur_-1] 
+…<sup>52</sup>
 
-Art. 58, al. 1, let. D
-
-…
-
-[^1_loi_fédérale_du_19_septembre_1978_sur_-1]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].  
-
-## 2. Loi fédérale du 20 décembre 1968 sur la procédure administrative[^2_loi_fédérale_du_20_décembre_1968_sur_l-1]
-
-Art. 14, al. 1, let. d et al. 2
-
-…
-
-[^2_loi_fédérale_du_20_décembre_1968_sur_l-1]: RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi. 
-
-## 3. Loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^3_loi_fédérale_du_20_décembre_1985_conce-1] 
-
-Art. 5, al. 2, 3 et 4 ainsi que section 7 (titre)
-
-…
-
-Art. 2
-
-…
-
-Art. 6, 1<sup>re</sup> phrase
-
-…
-
-Art. 14, al. 1, 1<sup>re</sup> phrase
-
-…
-
-Art. 15, al. 1
-
-… Art. 16
-
-…
-
-Art. 17, 1<sup>re</sup> phrase
-
-…
-
-Art. 20, 1<sup>re</sup> phrase
-
-…
-
-[^3_loi_fédérale_du_20_décembre_1985_conce-1]: RS 942.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
+<sup>52</sup> Les modifications peuvent être consultées au RO 1996 546.
