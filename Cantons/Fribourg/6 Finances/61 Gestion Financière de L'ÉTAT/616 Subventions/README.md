@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [616.1](616.1%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 2001-01-01 | 2008-01-01 ([FR 2007_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/979/pdf_file)) |
+| [616.1](616.1%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 2001-01-01 | 2011-01-01 ([FR 2009_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/649/pdf_file)) |
 | [616.11](616.11%20R%C3%A8glement%20sur%20les%20subventions%20%28RSub%29.md) | Règlement sur les subventions | RSub | 2001-01-01 | 2008-01-01 ([FR 2008_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/567/pdf_file)) |
 | [616.12](616.12%20Ordonnance%20relative%20%C3%A0%20diverses%20subventions%20de%20moindre%20importance.md) | Ordonnance relative à diverses subventions de moindre importance |  | 2006-11-01 | 2006-11-01 ([FR 2006_107](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1717/pdf_file)) |
