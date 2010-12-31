@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [170.1](170.1%20Loi%20sur%20la%20responsabilit%C3%A9%20des%20collectivit%C3%A9s%20publiques%20et%20de%20leurs%20agents.md) | Loi sur la responsabilité des collectivités publiques et de leurs agents |  | 1979-01-01 | 1979-01-01 |
+| [170.1](170.1%20Loi%20sur%20la%20responsabilit%C3%A9%20des%20collectivit%C3%A9s%20publiques%20et%20de%20leurs%20agents.md) | Loi sur la responsabilité des collectivités publiques et de leurs agents |  | 1979-01-01 | 2011-01-01 |
 | [170.2](170.2%20Loi%20sur%20l%27information%20du%20public%2C%20la%20protection%20des%20donn%C3%A9es%20et%20l%27archivage%20%28LIPDA%29.md) | Loi sur l'information du public, la protection des données et l'archivage | LIPDA | 2011-01-01 | 2011-01-01 |
 | [170.200](170.200%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27information%20du%20public%2C%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28RELIPDA%29.md) | Règlement d'exécution de la loi sur l'information du public, la protection des données et l'archivage --> 170.202 | RELIPDA | 2011-01-01 | 2011-01-01 |
 | [170.5](170.5%20R%C3%A8glement%20sur%20le%20Bulletin%20officiel%20%28RBO%29.md) | Règlement sur le Bulletin officiel | RBO | 2000-01-01 | 2000-01-01 |
