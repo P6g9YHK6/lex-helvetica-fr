@@ -2,8 +2,8 @@
 sr: "363"
 title: "Loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Loi sur les profils d'ADN)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20050101/fr"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Loi sur les profils d’ADN)
 
-du 20 juin 2003 (Etat le 28    décembre 2004)
+du 20 juin 2003 (Etat le 1<sup>er</sup> janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -31,10 +31,11 @@ arrête:
 
 Objet et but
 
-<sup>1</sup> La présente loi fixe les conditions auxquelles les profils d’ADN:
+<sup>1</sup> La présente loi règle:
 
-- a. peuvent être utilisés dans des procédures pénales;
-- b. peuvent être saisis dans un système d’information fédéral.
+- a. l’utilisation des profils d’ADN dans des procédures pénales;
+- b. le traitement des profils d’ADN dans un système d’information fédéral;
+- c. l’identification, par la comparaison de profils d’ADN, de personnes inconnues, disparues ou décédées, hors d’une procédure pénale. [^art_1-1]
 
 <sup>2</sup> Elle vise notamment à accroître l’efficacité des poursuites pénales en permettant:
 
@@ -43,7 +44,19 @@ Objet et but
 - 3. de contribuer à l’administration des preuves;
 - b. la comparaison de profils d’ADN dans le cadre de l’entraide judiciaire et de l’entraide administrative en matière de police.
 
-<sup>3</sup> La loi règle en outre l’identification par la comparaison de profils d’ADN des personnes inconnues, disparues ou décédées, hors d’une procédure pénale.
+<sup>3</sup> …[^art_1-2]
+
+[^art_1-1]: Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_1-2]: Abrogé par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+
+### Art. 1a[^art_1a-1] <a id="art-1a"></a>
+
+Champ d’application
+
+Lorsque la poursuite ou le jugement d’une infraction est régi par le code de procédure pénale du 5 octobre 2007[^art_1a-2], les dispositions de la section 2 de la présente loi concernant les procédures pénales ne sont pas applicables.
+
+[^art_1a-1]: Introduit par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_1a-2]: RS 312.0 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -82,9 +95,14 @@ Prélèvement des échantillons et analyse de l’ADN des personnes condamnées
 
 Immédiatement après l’entrée en force du jugement, un échantillon peut être prélevé et un profil d’ADN établi sur les personnes:
 
-- a. qui ont été condamnées pour la commission intentionnelle d’un crime à une peine privative de liberté de plus d’une année;
+- a.[^art_5-1] qui ont été condamnées à une peine privative de liberté ou à une privation de liberté de plus d’une année pour un crime commis intentionnellement;
 - b. qui ont été condamnées pour un crime ou un délit commis intentionnellement contre la vie et l’intégrité corporelle ou contre l’intégrité sexuelle;
-- c. contre lesquelles une mesure ou l’internement a été prononcé.
+- c.[^art_5-2] contre lesquelles une mesure thérapeutique (art. 59 à 63 CP[^art_5-3]), l’internement (art. 64 CP) ou le placement (art. 15 du droit pénal des mineurs du 20 juin 2003, DPMin[^art_5-4]) a été prononcé.
+
+[^art_5-1]: Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_5-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_5-3]: RS 311.0 
+[^art_5-4]: RS 311.1 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -233,14 +251,19 @@ Droit d’être renseigné
 
 Effacement des profils d’ADN de personnes
 
-<sup>1</sup> L’office efface les profils d’ADN de personnes établis en vertu des art. 3 et 5:
+<sup>1</sup> L’office efface les profils d’ADN établis en vertu des art. 3 et 5:[^art_16-1]
 
 - a. sitôt qu’il s’avère, au cours de la procédure, que la personne en cause ne peut être l’auteur du crime ou du délit;
 - b. lorsque la personne en cause est décédée;
 - c. lorsque la procédure en cause est close par un acquittement entré en force;
 - d. un an après le non-lieu;
-- e. cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution de la peine;
-- f. cinq ans après le paiement d’une peine pécuniaire ou après la cessation d’un travail d’intérêt général.
+- e.[^art_16-2] cinq ans après l’expiration du délai d’épreuve en cas de sursis ou de sursis partiel à l’exécution de la peine;
+- f.[^art_16-3] cinq ans après le paiement d’une peine pécuniaire ou la cessation d’un travail d’intérêt général ou cinq ans après l’exécution d’une peine de substitution;
+- g.[^art_16-4] cinq ans après une réprimande, le paiement d’une amende ou la fin d’une prestation personnelle au sens des art. 22 à 24 DPMin[^art_16-5];
+- h.[^art_16-6] cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution d’une amende, d’une prestation personnelle ou d’une privation de liberté au sens de l’art. 35 DPMin;
+- i.[^art_16-7] cinq ans après l’exécution d’une mesure de protection au sens des art. 12 à 14 DPMin;
+- j.[^art_16-8] dix ans après l’exécution d’une privation de liberté au sens de l’art. 25 DPMin;
+- k.[^art_16-9] dix ans après la cessation d’un placement au sens de l’art. 15 DPMin.
 
 <sup>2</sup> Dans les cas visés à l’al. 1, let. c et d, le profil d’ADN n’est pas effacé lorsque l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.
 
@@ -248,21 +271,32 @@ Effacement des profils d’ADN de personnes
 
 <sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée ou se voit appliquer une mesure thérapeutique, l’office efface son profil d’ADN 20 ans après la libération de la peine privative de liberté ou de l’internement, ou encore après la fin de la mesure thérapeutique en question.
 
+[^art_16-1]: Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_16-2]: Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_16-3]: Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_16-4]: Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_16-5]: RS 311.1 
+[^art_16-6]: Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_16-7]: Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_16-8]: Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_16-9]: Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+
 ### Art. 17 <a id="art-17"></a>
 
 Effacement soumis à autorisation
 
-<sup>1</sup> Dans les cas visés à l’art. 16, al. 1, let. e et f, et 4, l’office soumet l’effacement à l’approbation de l’autorité judiciaire compétente. Celle-ci peut refuser s’il subsiste un soupçon concret relatif à un crime ou à un délit non prescrit ou s’il y a lieu de craindre une récidive.
+<sup>1</sup> Dans les cas visés à l’art. 16, al. 1, let. e à k, et 4, l’office soumet l’effacement à l’approbation de l’autorité judiciaire compétente.[^art_17-1] Celle-ci peut refuser s’il subsiste un soupçon concret relatif à un crime ou à un délit non prescrit ou s’il y a lieu de craindre une récidive.
 
 <sup>2</sup> L’office peut renoncer à demander l’approbation d’une autorité étrangère.
+
+[^art_17-1]: Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
 
 ### Art. 18 <a id="art-18"></a>
 
 Effacement des profils d’ADN établis à partir de traces et d’échantillons prélevés sur des personnes décédées
 
-L’office efface les profils d’ADN établis en vertu de l’art. 4 à partir de traces et d’échantillons prélevés sur des personnes décédées:
+L’office efface les profils d’ADN établis en vertu de l’art. 4 à partir de traces et d’échantillons prélevés sur des personnes décédées: a. à la demande de l’autorité qui a ordonné la mesure; celle-ci exige l’effacement sitôt que les traces peuvent être attribuées à une personne dont il est exclu qu’elle soit l’auteur du crime ou du délit;
 
-- a. à la demande de l’autorité qui a ordonné la mesure; celle-ci exige l’effacement sitôt que les traces peuvent être attribuées à une personne dont il est exclu qu’elle soit l’auteur du crime ou du délit;
 - b. d’office après 30 ans, sauf en cas de crimes imprescriptibles.
 
 ### Art. 19 <a id="art-19"></a>
@@ -308,10 +342,10 @@ Dispositions transitoires
 
 <sup>2</sup> La reconnaissance provisoire des laboratoires accordée en vertu de l’art. 20 de l’ordonnance ADNS a effet pendant deux ans à compter de l’entrée en vigueur de la présente loi.
 
-<sup>3</sup> Un échantillon peut être prélevé ainsi qu’une analyse de l’ADN établie et saisie dans le système d’information de personnes qui, avant l’entrée en vigueur de la présente loi, ont été condamnées à une peine privative de liberté sans sursis de plus d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 42, 43 ou 100<sup>bis</sup> CP[^art_23-2] a été prononcée, tant que dure la peine privative de liberté ou la mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur de la présente loi.
+<sup>3</sup> Un échantillon peut être prélevé ainsi qu’une analyse de l’ADN établie et saisie dans le système d’information de personnes qui, avant l’entrée en vigueur de la présente loi, ont été condamnées à une peine privative de liberté sans sursis de plus d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 59, 61 ou 64 CP[^art_23-2] a été prononcée, tant que dure la peine privative de liberté ou la mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur de la présente loi.
 
 [^art_23-1]: RS 361.1 
-[^art_23-2]: RS 311.0; à l’entrée en vigueur de la mod. du 13 déc. 2002 du CP (FF 2002 7658), «art. 42, 43 ou 100bis» est remplacé par «art. 59, 61 ou 64». 
+[^art_23-2]: RS 311.0 
 
 ### Art. 24 <a id="art-24"></a>
 
