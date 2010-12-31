@@ -3,21 +3,19 @@ sr: "531"
 title: "Loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "1982-10-08"
 in_force_since: "1983-09-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
 # Loi fédérale <br>sur l’approvisionnement économique du pays
 
-(Loi sur l’approvisionnement du pays [LAP])
+(Loi sur l’approvisionnement du pays, LAP)
 
-du 8 octobre 1982 (Etat le 13 juin 2006)
+du 8 octobre 1982 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,9 +23,8 @@ vu les art. 31bis, al. 3, let. e, et 32, de la constitution[^preamble-1],[^pream
 
 arrête:
 
-[^preface-1]: ¶ RO 1983 931
 [^preamble-1]: [RS 1 3; RO 1980 380, 1996 2502]. Aux dispositions mentionnées correspondent actuellement les art. 45, 46, al. 1, 102 et 147 de la Constitution du 18 avril 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 [^preamble-3]: FF 1981 III 377
 
 ## Titre 1 Introduction
@@ -56,7 +53,7 @@ La présente loi régit les mesures de précaution à prendre au titre de la dé
 
 <sup>2</sup> L’état de préparation de la Confédération doit être adapté à la nature, à la gravité et à l’importance de la menace, de telle manière que, s’il le faut, les mesures de défense nationale économique puissent être mises en vigueur immédiatement.
 
-[^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Chapitre 2 Etat de préparation permanent
 
@@ -121,13 +118,13 @@ Les entreprises qui concourent à l’approvisionnement en biens d’importance 
 
 <sup>7</sup> Le contrat de stockage peut prévoir que l’obligation de constituer des stocks puisse être partiellement exécutée par des tiers. Dans ce cas, la Confédération conclut avec un tiers un contrat de stockage séparé pour les quantités de biens concernées.[^art_8mesures-7]
 
-[^art_8mesures-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_8mesures-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_8mesures-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_8mesures-4]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_8mesures-5]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_8mesures-6]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_8mesures-7]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_8mesures-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_8mesures-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_8mesures-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_8mesures-4]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_8mesures-5]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_8mesures-6]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_8mesures-7]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ##### Art. 9 Part disponible de la réserve obligatoire <a id="art-9"></a>
 
@@ -141,7 +138,7 @@ Dans les limites des prescriptions en matière de réglementation et d’utilisa
 
 <sup>3</sup> Si l’intérêt public l’exige, les statuts peuvent déroger aux dispositions du droit privé pour l’acquisition et la perte de la qualité de membre ainsi que pour l’obtention et l’utilisation des ressources.
 
-[^art_10fonds-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_10fonds-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ##### Art. 10*a*[^art_10arespect-1] Respect d’obligations internationales <a id="art-10a"></a>
 
@@ -149,7 +146,7 @@ Dans les limites des prescriptions en matière de réglementation et d’utilisa
 
 <sup>2</sup> Si le niveau maximum des contributions aux fonds de garantie est abaissé en raison d’accords internationaux, il le sera dans la même proportion que les droits de douane. S’il y a lieu, des dérogations à cette règle sont autorisées.
 
-[^art_10arespect-1]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995 (RO 1995 1794 1795; FF 1994 IV 995).
+[^art_10arespect-1]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995 (RO 1995 1794; FF 1994 IV 995).
 [^art_10arespect-2]: Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
 
 ##### Art. 11 Financement. Couverture des risques non assurables <a id="art-11"></a>
@@ -162,7 +159,7 @@ Dans les limites des prescriptions en matière de réglementation et d’utilisa
 
 Si les frais de stockage et les pertes résultant de la baisse du prix de denrées alimentaires de base composant les réserves obligatoires qui sont à la fois importées et produites ou transformées à l’intérieur du pays ne peuvent plus être couverts à l’aide du fonds de garantie ou d’institutions analogues, la Confédération peut prendre à sa charge tout ou partie des frais non couverts. Le Conseil fédéral détermine les réserves pour lesquelles des contributions sont versées.
 
-[^art_11aprise-1]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_11aprise-1]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ##### Art. 12 Sûretés pour la Confédération <a id="art-12"></a>
 
@@ -287,7 +284,7 @@ Le Conseil fédéral peut encourager par une aide financière ou par d’autres 
 
 Les réserves obligatoires constituées dans le cadre des mesures de défense nationale économique (art. 6 à 17) peuvent aussi être utilisées lorsque des mesures sont instaurées pour surmonter de graves pénuries dues à une perturbation des marchés (art. 28, al. 1, let. a).
 
-[^art_27utilisation-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_27utilisation-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Art. 28 Autres mesures <a id="art-28"></a>
 
@@ -307,9 +304,9 @@ Les réserves obligatoires constituées dans le cadre des mesures de défense na
 
 <sup>4</sup> Pour surmonter des pénuries, le Conseil fédéral peut, à titre de précaution, déléguer au DFE la compétence de libérer des réserves obligatoires dans le cadre de l’état de préparation permanent.[^art_28autres-3]
 
-[^art_28autres-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_28autres-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_28autres-3]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_28autres-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_28autres-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_28autres-3]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Art. 29 Mesures prises par la Confédération <a id="art-29"></a>
 
@@ -351,7 +348,7 @@ Les organes compétents de la Confédération peuvent ordonner des confiscations
 - k. l’acquisition de biens;
 - l. les services.
 
-[^art_33mesures-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_33mesures-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Art. 34 Peines conventionnelles <a id="art-34"></a>
 
@@ -361,7 +358,7 @@ Les organes compétents de la Confédération peuvent ordonner des confiscations
 
 <sup>3</sup> Le propriétaire de la réserve qui se voit infliger une peine conventionnelle n’est pas délié pour autant de ses obligations contractuelles.
 
-[^art_34peines-1]: Nouvelle teneur de la phrase selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_34peines-1]: Nouvelle teneur de la phrase selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 ### Art. 35 Décisions en matière de mesures administratives <a id="art-35"></a>
 
@@ -387,7 +384,7 @@ Les organes compétents de la Confédération peuvent ordonner des confiscations
 
 Le Conseil fédéral peut prévoir une procédure d’opposition pour les décisions rendues par l’Office fédéral pour l’approvisionnement économique du pays (office fédéral) en cas de menace aggravée ou de pénurie grave (art. 23 à 28).
 
-[^art_37aopposition-1]: Introduit par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_37aopposition-1]: Introduit par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 ## Titre 5 Protection juridique
 
@@ -399,7 +396,7 @@ Le Conseil fédéral peut prévoir une procédure d’opposition pour les décis
 
 <sup>3</sup> Au surplus, la procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
-[^art_38recours-1]: Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_38recours-1]: Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 ### Art. 39[^art_39litiges-1] Litiges en matière de réserves obligatoires <a id="art-39"></a>
 
@@ -410,11 +407,11 @@ Le Tribunal administratif fédéral statue sur action en cas de litige entre:[^a
 - c. la Confédération et des organisations de propriétaires de réserves obligatoires.
 
 [^art_39litiges-1]: Nouvelle teneur selon le ch. 24 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
-[^art_39litiges-2]: Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_39litiges-2]: Nouvelle teneur selon le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 ### Art. 40[^art_40-1] <a id="art-40"></a>
 
-[^art_40-1]: Abrogé par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+[^art_40-1]: Abrogé par le ch. 48 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 ### Art. 41 Tribunaux civils <a id="art-41"></a>
 
@@ -422,7 +419,7 @@ Les tribunaux civils connaissent des litiges relatifs au droit de disjonction ou
 
 ## Titre 6 Dispositions pénales[^titre_6dispositions_pénales-1]
 
-[^titre_6dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+[^titre_6dispositions_pénales-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 
 ### Art. 42 Violation de l’obligation de constituer des stocks <a id="art-42"></a>
 
@@ -436,7 +433,7 @@ Les tribunaux civils connaissent des litiges relatifs au droit de disjonction ou
 
 <sup>5</sup> Pour les contraventions tombant sous le coup des al. 3 et 4, l’action pénale et les peines se prescrivent par cinq ans, mais, en cas de suspension ou d’interruption, lorsque ce délai est dépassé de moitié.
 
-[^art_42violation-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_42violation-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Art. 43 Violation de l’obligation de fournir des renseignements <a id="art-43"></a>
 
@@ -469,7 +466,7 @@ Les tribunaux civils connaissent des litiges relatifs au droit de disjonction ou
 
 <sup>2</sup> Le receleur encourra la peine applicable à l’auteur de l’infraction préalable, si celle-ci est punie moins sévèrement.
 
-[^art_45arecel-1]: Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018 1019; FF 1991 II 933).
+[^art_45arecel-1]: Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018; FF 1991 II 933).
 
 ### Art. 45*b*[^art_45bentrave-1] Entrave à l’action pénale <a id="art-45b"></a>
 
@@ -483,7 +480,7 @@ encourra la peine applicable à l’auteur.
 
 3\. Le juge pourra atténuer librement la peine ou exempter l’auteur de toute peine si les relations de celui-ci avec la personne par lui favorisée sont étroites.
 
-[^art_45bentrave-1]: Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018 1019; FF 1991 II 933).
+[^art_45bentrave-1]: Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018; FF 1991 II 933).
 
 ### Art. 46 Propagation de faux bruits <a id="art-46"></a>
 
@@ -523,8 +520,8 @@ lorsque la décision ou le contrat se fondent sur les art. 23 à 25 ou sur une d
 
 <sup>4</sup> La poursuite des contraventions au sens de l’al. 3 et les peines se prescrivent par cinq ans, mais en cas de suspension ou d’interruption lorsque ce délai est dépassé de moitié.
 
-[^art_48d-1]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018 1019; FF 1991 II 933).
-[^art_48d-2]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018 1019; FF 1991 II 933).
+[^art_48d-1]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018; FF 1991 II 933).
+[^art_48d-2]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995 (RO 1995 1018; FF 1991 II 933).
 
 ### Art. 49 Applicabilité du code pénal et du droit pénal administratif <a id="art-49"></a>
 
@@ -561,13 +558,13 @@ Les infractions aux dispositions de la présente loi concernant le régime du pe
 
 <sup>4</sup> Le Conseil fédéral présentera à l’Assemblée fédérale un rapport sur les mesures prises en vertu des art. 23 à 25 ou 28 et 29. L’Assemblée fédérale peut exiger que ces mesures soient abrogées, modifiées ou complétées.
 
-[^art_52principe-1]: Nouvelle teneur de phrase selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_52principe-1]: Nouvelle teneur de phrase selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Art. 52*a*[^art_52aparticipation-1] Participation à des mesures internationales visant à assurer l’approvisionnement <a id="art-52a"></a>
 
 Le Conseil fédéral peut aussi prendre les mesures prévues aux art. 23, 24 et 26 à 28 pour se conformer à des engagements internationaux visant à assurer l’approvisionnement en biens et en services d’importance vitale.
 
-[^art_52aparticipation-1]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_52aparticipation-1]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Art. 53 Organes de la Confédération <a id="art-53"></a>
 
@@ -588,11 +585,11 @@ Le Conseil fédéral peut aussi prendre les mesures prévues aux art. 23, 24 et 
 
 <sup>6</sup> Le Conseil fédéral règle les détails.
 
-[^art_53organes-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_53organes-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_53organes-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_53organes-4]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
-[^art_53organes-5]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_53organes-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_53organes-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_53organes-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_53organes-4]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
+[^art_53organes-5]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ### Art. 54 Cantons <a id="art-54"></a>
 
@@ -614,37 +611,27 @@ Le Conseil fédéral peut ordonner les enquêtes statistiques nécessaires pour 
 
 <sup>1</sup> Chacun doit fournir aux autorités compétentes et, dans le cadre des tâches publiques qui leur ont été déléguées, aux organisations de l’économie privée, tous les renseignements nécessaires à l’exécution de la présente loi, mettre à la disposition de ces autorités et organisations tous les documents requis, en particulier les livres, la correspondance et les factures, et leur donner libre accès aux locaux.
 
-<sup>2</sup> L’art. 79 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_57obligation-1] s’applique par analogie.
+<sup>2</sup> L’art. 169 du code de procédure pénale du 5 octobre 2007[^art_57obligation-1] est applicable par analogie.[^art_57obligation-2]
 
-<sup>3</sup> Nonobstant le secret de fonction, l’administration des douanes met les pièces et les données à la disposition de l’office fédéral et des organisations de l’économie privée appelées à coopérer lorsque cela s’avère indispensable à l’exécution de la présente loi.[^art_57obligation-2]
+<sup>3</sup> Nonobstant le secret de fonction, l’administration des douanes met les pièces et les données à la disposition de l’office fédéral et des organisations de l’économie privée appelées à coopérer lorsque cela s’avère indispensable à l’exécution de la présente loi.[^art_57obligation-3]
 
 [^art_57obligation-1]: RS 312.0
-[^art_57obligation-2]: Nouvelle teneur selon le ch. 1 de l’annexe 2 de la loi du 21 juin 1996 sur l’imposition des huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.61).
+[^art_57obligation-2]: Nouvelle teneur selon le ch. II 18 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_57obligation-3]: Nouvelle teneur selon le ch. 1 de l’annexe 2 de la loi du 21 juin 1996 sur l’imposition des huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 
 ### Art. 58[^art_58obligation-1] Obligation de garder le secret <a id="art-58"></a>
 
 Quiconque collabore avec une unité de domaine ou avec une organisation de l’économie privée qui concourt à l’exécution de la présente loi est tenu de garder le secret.
 
-[^art_58obligation-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439 1442; FF 1999 8599).
+[^art_58obligation-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er juillet 2001 (RO 2001 1439; FF 1999 8599).
 
 ## Titre 8 Dispositions finales
 
 ### Art. 59 Modification du droit en vigueur <a id="art-59"></a>
 
-1\. La loi fédérale du 1er octobre 1925 sur les douanes[^art_59modification-1] est modifiée comme il suit:
+…[^art_59modification-1]
 
-Art. 42, al. 3
-
-…
-
-2\. La loi du 19 septembre 1978 sur l’organisation de l’administration[^art_59modification-2] est modifiée comme il suit:
-
-Art. 58, al. 1, let. C
-
-…
-
-[^art_59modification-1]: RS 631.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[^art_59modification-2]: [RO 1979 114, 1983 170, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
+[^art_59modification-1]: Les modifications peuvent être consultées au RO 1983 931.
 
 ### Art. 60 Abrogation du droit en vigueur <a id="art-60"></a>
 
@@ -671,5 +658,5 @@ L’arrêté du Conseil fédéral du 12 avril 1957[^art_61protection-1] protége
 
 Date de l’entrée en vigueur: 1er septembre 1983[^art_62r-1] <br>Art. 22, al. 2: 1er juin 1986[^art_62r-2]
 
-[^art_62r-1]: Art. 2 de l’O du 6 juillet 1983 (RS 531.02).
-[^art_62r-2]: O du 7 mai 1986 (RS 531.03 art. 1 al. 1).
+[^art_62r-1]: Art. 2 de l’O du 6 juillet 1983 (RO 1983 949).
+[^art_62r-2]: O du 7 mai 1986 (RO 1986 811 art. 1 al. 1).
