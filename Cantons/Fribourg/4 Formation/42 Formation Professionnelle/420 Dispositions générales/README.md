@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [420.1](420.1%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-01-01 | 2008-01-01 ([FR 2007_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1891/pdf_file)) |
+| [420.1](420.1%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [420.11](420.11%20R%C3%A8glement%20sur%20la%20formation%20professionnelle%20%28RFP%29.md) | Règlement sur la formation professionnelle | RFP | 2004-01-01 | 2010-01-01 ([FR 2010_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/277/pdf_file)) |
 | [420.14](420.14%20Statuts%20de%20l%27Association%20%C2%AB%20Orientation%20-%20Formation%20-%20Emploi%20%C2%BB.md) | Statuts de l'Association « Orientation - Formation - Emploi » |  | 2006-05-11 | 2006-05-11 |
 | [420.15](420.15%20Ordonnance%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20scolaires%20per%C3%A7us%20dans%20le%20cadre%20de%20l%27apprentissage.md) | Ordonnance fixant les écolages et les taxes scolaires perçus dans le cadre de l'apprentissage |  | 2004-09-01 | 2010-08-17 |

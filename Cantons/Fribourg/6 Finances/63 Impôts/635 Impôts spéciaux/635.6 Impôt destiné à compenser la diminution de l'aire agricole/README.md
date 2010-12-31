@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [635.6.1](635.6.1%20Loi%20sur%20l%27imp%C3%B4t%20destin%C3%A9%20%C3%A0%20compenser%20la%20diminution%20de%20l%27aire%20agricole%20%28LIAA%29.md) | Loi sur l'impôt destiné à compenser la diminution de l'aire agricole | LIAA | 1994-01-01 | 2008-01-01 ([FR 2007_090](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1047/pdf_file)) |
+| [635.6.1](635.6.1%20Loi%20sur%20l%27imp%C3%B4t%20destin%C3%A9%20%C3%A0%20compenser%20la%20diminution%20de%20l%27aire%20agricole%20%28LIAA%29.md) | Loi sur l'impôt destiné à compenser la diminution de l'aire agricole | LIAA | 1994-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [635.6.12](635.6.12%20R%C3%A8glement%20concernant%20l%27organe%20d%27estimation%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20destin%C3%A9%20%C3%A0%20compenser%20la%20diminution%E2%80%A6.md) | Règlement concernant l'organe d'estimation en matière d'impôt destiné à compenser la diminution de l'aire agricole et en matière de droits de mutation |  | 1997-01-01 | 1997-01-01 ([FR BL/AGS 1996 f 812 / d 823](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10047/pdf_file)) |
