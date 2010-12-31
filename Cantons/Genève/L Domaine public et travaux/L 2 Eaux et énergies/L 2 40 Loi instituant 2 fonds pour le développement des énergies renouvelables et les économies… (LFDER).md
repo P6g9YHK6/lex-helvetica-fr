@@ -4,7 +4,7 @@ nr: "L 2 40"
 title: "Loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie"
 short: "LFDER"
 link: "https://www.lexfind.ch/fe/de/tol/30934"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ Crédit d’investissement 1 Un crédit de 20 000 000 F est ouvert au Conseil d�
 
 ## Art. 3 Fonds énergie des collectivités publiques <a id="art-3"></a>
 
-1 Il est institué un financement spécial dénommé fonds énergie des collectivités publiques. Financement 2 Ce fonds est alimenté par la suppression progressive, sur cinq ans, des rabais sur les tarifs perçus par les Services industriels de Genève auprès de l’Etat, de la Ville de Genève et des autres communes genevoises pour la fourniture de l’eau, du gaz et de l’électricité, en application de l’article 31 de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973. Budget 3 Le budget du fonds énergie des collectivités publiques est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat. 4 Les mouvements du fonds énergie des collectivités publiques doivent figurer chaque année au rapport de gestion du Conseil d’Etat.
+1 Il est institué un financement spécial dénommé fonds énergie des collectivités publiques. Financement 2 Ce fonds est alimenté par la suppression progressive, sur 5 ans, des rabais sur les tarifs perçus par les Services industriels de Genève auprès de l’Etat, de la Ville de Genève et des autres communes genevoises pour la fourniture de l’eau, du gaz et de l’électricité, en application de l’article 31 de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973. Budget 3 Le budget du fonds énergie des collectivités publiques est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat. 4 Les mouvements du fonds énergie des collectivités publiques doivent figurer chaque année au rapport de gestion du Conseil d’Etat.
 
 ## Art. 4 Utilisation <a id="art-4"></a>
 
@@ -78,7 +78,7 @@ Le département, sur préavis de la commission d’attribution, statue sur chaqu
 
 ## Art. 9A(2) Commission de recours <a id="art-9a"></a>
 
-Les décisions prises en application de la présente loi peuvent faire l'objet d'un recours préalable auprès de la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Les décisions prises en application de la présente loi peuvent faire l'objet d'un recours préalable auprès du Tribunal administratif de première instance (3), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
 ## Art. 10 Autorité d’exécution <a id="art-10"></a>
 
@@ -99,3 +99,4 @@ Modifications :
 | 1. n.t. : 9/3 | 11.06.1999 | 01.01.2000 |
 |---|---|---|
 | 2. n. : 9A; a. : 9/2, 9/3 | 18.09.2008 | 01.01.2009 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (9A) | 01.01.2011 | 01.01.2011 |
