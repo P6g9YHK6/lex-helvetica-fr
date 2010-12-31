@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -12,12 +12,14 @@
 | [832.011.4](832.011.4%20Arr%C3%AAt%C3%A9%20concernant%20la%20convention%20conclue%20entre%20la%20Soci%C3%A9t%C3%A9%20suisse%20de%20pharmacie%20%28SSPh%29%E2%80%A6%20%28FCMJ%29.md) | Arrêté concernant la convention conclue entre la Société suisse de pharmacie (SSPh), le Concordat des caisses-maladie suisses (CCMS) et la Fédération jurassienne des caisses-maladie (FCMJ) |  | 1994-11-10 | 1994-11-10 |
 | [832.041.5](832.041.5%20Ordonnance%20concernant%20l%E2%80%99assurance-maladie%20et%20accidents%20des%20apprentis.md) | Ordonnance concernant l’assurance-maladie et accidents des apprentis |  | 1984-01-01 | 1984-01-01 |
 | [832.041.51](832.041.51%20Arr%C3%AAt%C3%A9%20modifiant%20le%20montant%20de%20l%E2%80%99indemnit%C3%A9%20journali%C3%A8re%20de%20l%E2%80%99assurance-maladie%20des%20apprentis.md) | Arrêté modifiant le montant de l’indemnité journalière de l’assurance-maladie des apprentis |  | 1984-07-01 | 1984-07-01 |
-| [832.10](832.10%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LiLAMal%29.md) | Loi portant introduction de la loi fédérale sur l'assurance-maladie | LiLAMal | 1997-01-01 | 2008-01-01 |
+| [832.10](832.10%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LiLAMal%29.md) | Loi portant introduction de la loi fédérale sur l'assurance-maladie | LiLAMal | 1997-01-01 | 2011-01-01 |
+| [832.11](832.11%20Loi%20sur%20le%20financement%20des%20soins.md) | Loi sur le financement des soins |  | 2011-01-01 | 2011-01-01 |
+| [832.111](832.111%20Ordonnance%20sur%20le%20financement%20des%20soins.md) | Ordonnance sur le financement des soins |  | 2011-01-01 | 2011-01-01 |
 | [832.114](832.114%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20concernant%20l%27assurance%20en%20cas%20de%20maladie.md) | Ordonnance portant exécution de la loi du 9 novembre 1978 concernant l'assurance en cas de maladie |  | 1979-01-01 | 1979-01-01 |
-| [832.115](832.115%20Ordonnance%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance-maladie.md) | Ordonnance concernant la réduction des primes dans l'assurance-maladie |  | 2006-01-01 | 2010-01-01 |
-| [832.115.1](832.115.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance-maladie%20pour%20l%27ann%C3%A9e%202026.md) | Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2026 |  | 2006-01-01 | 2010-01-01 |
+| [832.115](832.115%20Ordonnance%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance-maladie.md) | Ordonnance concernant la réduction des primes dans l'assurance-maladie |  | 2006-01-01 | 2011-01-01 |
+| [832.115.1](832.115.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance-maladie%20pour%20l%27ann%C3%A9e%202026.md) | Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2026 |  | 2006-01-01 | 2011-01-01 |
 | [832.116](832.116%20Ordonnance%20concernant%20la%20limitation%20de%20l%E2%80%99admission%20des%20m%C3%A9decins%20%C3%A0%20pratiquer%20%C3%A0%20la%20charge%E2%80%A6.md) | Ordonnance concernant la limitation de l’admission des médecins à pratiquer à la charge de l’assurance obligatoire des soins dans le domaine ambulatoire |  | 2003-01-01 | 2003-01-01 |
-| [832.20](832.20%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-accidents.md) | Loi portant introduction de la loi fédérale du 20 mars 1981 sur l’assurance-accidents |  | 1984-01-01 | 1984-01-01 |
+| [832.20](832.20%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-accidents.md) | Loi portant introduction de la loi fédérale du 20 mars 1981 sur l’assurance-accidents |  | 1984-01-01 | 2011-01-01 |
 | [832.200](832.200%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9signation%20de%20l%E2%80%99autorit%C3%A9%20comp%C3%A9tente%20au%20sens%20de%20l%E2%80%99article%2086%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6.md) | Arrêté concernant la désignation de l’autorité compétente au sens de l’article 86 de la loi fédérale sur l’assurance-accidents |  | 1984-01-01 | 1984-01-01 |
 | [832.25](832.25%20Ordonnance%20concernant%20les%20d%C3%A9clarations%20et%20enqu%C3%AAtes%20en%20mati%C3%A8re%20d%E2%80%99accidents%20qui%20frappent%20des%20personnes%E2%80%A6.md) | Ordonnance concernant les déclarations et enquêtes en matière d’accidents qui frappent des personnes assurées auprès de la Caisse nationale suisse |  | 1979-01-01 | 1979-01-01 |
 | [832.311](832.311%20Ordonnance%20concernant%20les%20d%C3%A9p%C3%B4ts%20d%E2%80%99explosifs.md) | Ordonnance concernant les dépôts d’explosifs |  | 1979-01-01 | 1979-01-01 |

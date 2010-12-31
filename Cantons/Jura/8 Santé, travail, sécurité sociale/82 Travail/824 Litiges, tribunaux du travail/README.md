@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [824.21](824.21%20Loi%20concernant%20la%20Chambre%20cantonale%20de%20conciliation.md) | Loi concernant la Chambre cantonale de conciliation |  | 1985-09-01 | 2006-08-01 |
+| [824.21](824.21%20Loi%20concernant%20la%20Chambre%20cantonale%20de%20conciliation.md) | Loi concernant la Chambre cantonale de conciliation |  | 1985-09-01 | 2011-01-01 |
