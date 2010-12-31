@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [831.232.51](831.232.51%20Ordonnance%20du%20DFI%20concernant%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%27assurance-invalidit%C3%A9%20%28OMAI%29.md) | Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI) | OMAI | 1977-01-01 | 2010-04-01 ([RO 2010 1053](https://fedlex.data.admin.ch/eli/oc/2010/160)) |
 | [831.26](831.26%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20institutions%20destin%C3%A9es%20%C3%A0%20promouvoir%20l%27int%C3%A9gration%20des%20personnes%20invalides%20%28LIPPI%29.md) | Loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir l'intégration des personnes invalides (LIPPI) | LIPPI | 2008-01-01 | 2008-01-01 ([RO 2007 6049](https://fedlex.data.admin.ch/eli/oc/2007/802)) |
 | [831.261](831.261%20Ordonnance%20sur%20les%20organisations%20habilit%C3%A9es%20%C3%A0%20recourir%20dans%20le%20domaine%20des%20institutions%20destin%C3%A9es%E2%80%A6.md) | Ordonnance du 7 novembre 2007 sur les organisations habilitées à recourir dans le domaine des institutions destinées à promouvoir l'intégration des personnes invalides |  | 2008-01-01 | 2008-01-01 ([RO 2007 6053](https://fedlex.data.admin.ch/eli/oc/2007/803)) |
+| [831.27](831.27%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assainissement%20de%20l%27assurance-invalidit%C3%A9.md) | Loi fédérale du 13 juin 2008 sur l'assainissement de l'assurance-invalidité |  | 2011-01-01 | 2011-01-01 ([RO 2010 3835](https://fedlex.data.admin.ch/eli/oc/2010/548)) |
