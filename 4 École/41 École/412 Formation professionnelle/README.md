@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 144](https://img.shields.io/badge/Actes-144-A3261F)
+![Actes: 145](https://img.shields.io/badge/Actes-145-A3261F)
 
 ## Actes
 
@@ -143,6 +143,7 @@
 | [412.101.221.38](412.101.221.38%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20po%C3%AAli%C3%A8re-fumiste-po%C3%AAlier-fumiste%E2%80%A6%20%28CFC%29%20%282010%29.md) | Ordonnance du SEFRI du 28 septembre 2010 sur la formation professionnelle initiale de poêlière-fumiste/poêlier-fumiste avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2011-01-01 ([RO 2010 5381](https://fedlex.data.admin.ch/eli/oc/2010/760)) |
 | [412.101.221.39](412.101.221.39%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-carreleuse-aide-carreleur%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 28 septembre 2010 sur la formation professionnelle initiale d'aide-carreleuse/aide-carreleur avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2011-01-01 ([RO 2010 5383](https://fedlex.data.admin.ch/eli/oc/2010/761)) |
 | [412.101.221.40](412.101.221.40%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20informatique%20avec%E2%80%A6%20%28AFP%29%20%282010%29.md) | Ordonnance du SEFRI du 14 septembre 2010 sur la formation professionnelle initiale d'aide en informatique avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2011-01-01 ([RO 2010 5385](https://fedlex.data.admin.ch/eli/oc/2010/762)) |
+| [412.101.221.43](412.101.221.43%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20carreleuse-carreleur%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 28 septembre 2010 sur la formation professionnelle initiale de carreleuse/carreleur avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2011-01-01 ([RO 2010 5387](https://fedlex.data.admin.ch/eli/oc/2010/763)) |
 | [412.101.221.57](412.101.221.57%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20soins%20et%20accompagnement%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 20 décembre 2010 sur la formation professionnelle initiale d'aide en soins et accompagnement avec attestation fédérale de formation professionnelle (AFP) |  | 2010-08-01 | 2010-08-01 ([RO 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
