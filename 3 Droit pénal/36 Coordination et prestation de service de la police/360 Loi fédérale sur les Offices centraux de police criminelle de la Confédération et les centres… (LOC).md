@@ -3,8 +3,8 @@ sr: "360"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20081205/fr"
-version_date: "2008-12-05"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LOC[^loc1-1])
 
-du 7 octobre 1994 (Etat le 5    décembre 2008)
+du 7 octobre 1994 (Etat le 1<sup>er</sup> janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,9 +23,9 @@ vu les art. 64<sup>bis</sup> et 85, ch. 7, de la constitution[^loc1-2],[^loc1-3]
 
 arrête:
 
-[^loc1-1]: Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367 1368; FF 1997 IV 1149). 
+[^loc1-1]: Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367; FF 1997 IV 1149). 
 [^loc1-2]: [RS 1 3].  Aux dispositions mentionnées correspondent actuellement les art. 123 et 173 al. 1 let. b de la constitution du 18 avril 1999 (RS 101). 
-[^loc1-3]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
+[^loc1-3]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071; FF 1998 1253). 
 [^loc1-4]: FF 1994 I 1125 
 
 ## Section 1 Dispositions générales
@@ -78,7 +78,7 @@ Collaboration avec les autorités et les offices
 
 <sup>2</sup> L’autorité supérieure hiérarchiquement arbitre les différends au sein de l’administration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les différends entre autorités de la Confédération et autorités des cantons.[^art_4-1]
 
-[^art_4-1]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). 
+[^art_4-1]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000). 
 
 ### Art. 5 <a id="art-5"></a>
 
@@ -108,25 +108,27 @@ Tâches
 
 <sup>1</sup> L’Office central de lutte contre le crime organisé est notamment chargé de démasquer les organisations criminelles telles qu’elles sont définies à l’art. 260<sup>ter</sup> du code pénal[^art_7-1]et de lutter contre les infractions commises par ces organisations.
 
-<sup>2</sup> Il a également pour tâche de découvrir et de combattre les infractions économiques sur lesquelles le procureur général peut enquêter en vertu de l’art. 340<sup>bis 7</sup> du code pénal.[^art_7-2]
+<sup>2</sup> Il a également pour tâche de découvrir et de combattre les infractions relevant de la criminalité économique sur lesquelles le Ministère public de la Confédération peut ouvrir une procédure préliminaire (art. 24 du code de procédure pénale du 5 oct. 2007, CPP[^art_7-2]).[^art_7-3]
 
-<sup>3</sup> Dans le cadre de l’exécution de demandes d’entraide judiciaire impliquant la recherche de preuves, il peut être chargé de l’administration des preuves, conformément à la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_7-3].[^art_7-4]
+<sup>3</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP.[^art_7-4]
 
 [^art_7-1]: RS 311.0 
-[^art_7-2]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
-[^art_7-3]: RS 312.0 
-[^art_7-4]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
+[^art_7-2]: RS 312.0 
+[^art_7-3]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
+[^art_7-4]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 
 ### Art. 8 <a id="art-8"></a>
 
 Obligation d’informer
 
-<sup>1</sup> Les autorités de poursuite pénale de la Confédération et des cantons communiquent à l’office central les informations permettant d’induire l’existence d’une organisation au sens de l’art. 260<sup>ter</sup>, ch. 1, al. 1, du code pénal[^art_8-1] ou la commission d’une des infractions visées à l’art. 340<sup>bis</sup> du code pénal, pour lesquelles le procureur général de la Confédération peut ouvrir une enquête. Elles annoncent en particulier les soupçons précis, ainsi que l’ouverture et le classement d’enquêtes relatives à des affaires qui impliquent des organisations criminelles ou à l’une des infractions visées à l’art. 340<sup>bis</sup> du code pénal, pour lesquelles le procureur général de la Confédération peut ouvrir une enquête.[^art_8-2]
+<sup>1</sup> Les autorités de poursuite pénale de la Confédération et des cantons communiquent à l’office central les informations permettant d’inférer l’existence d’une organisation au sens de l’art. 260<sup>ter</sup>, ch. 1, al. 1, du code pénal[^art_8-1] ou la commission d’une des infractions visées à l’art. 24 CPP[^art_8-2], pour lesquelles le Ministère public de la Confédération peut ouvrir une procédure préliminaire.[^art_8-3] Elles annoncent en particulier les soupçons précis, ainsi que l’ouverture et le classement d’enquêtes relatives à des affaires qui impliquent des organisations criminelles ou à l’une des infractions visées à l’art. 340<sup>bis</sup> du code pénal, pour lesquelles le procureur général de la Confédération peut ouvrir une enquête.[^art_8-4]
 
 <sup>2</sup> L’office central informe les autorités de poursuite pénale de la Confédération et des cantons de tous les faits relatifs aux enquêtes annoncées.
 
 [^art_8-1]: RS 311.0 
-[^art_8-2]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
+[^art_8-2]: RS 312.0 
+[^art_8-3]: Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
+[^art_8-4]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
 
 ## Section 3: Office central de lutte contre le trafic illicite des stupéfiants 
 
@@ -136,12 +138,10 @@ Tâches
 
 <sup>1</sup> L’Office central de lutte contre le trafic illicite des stupéfiants soutient les autorités de la Confédération, des cantons et des autres Etats dans la prévention et la lutte contre le trafic illicite des stupéfiants.
 
-<sup>2</sup> Il peut être chargé dans le cadre de l’exécution de demandes d’entraide judiciaire avec recherche de preuves conformément aux dispositions de la loi fédérale du 15 juin 1934 sur la procédure pénale[^art_9-1].
-
-<sup>3</sup> …[^art_9-2]
+<sup>2</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP[^art_9-1].[^art_9-2]
 
 [^art_9-1]: RS 312.0 
-[^art_9-2]: Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique) (RO 2001 3071; FF 1998 1253). 
+[^art_9-2]: Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 
 ### Art. 10 <a id="art-10"></a>
 
@@ -155,7 +155,7 @@ Les cantons doivent signaler à temps à l’office central toute poursuite pén
 
 ### Art. 11 et 12[^art_11-1] <a id="art-11"></a>
 
-[^art_11-1]: Abrogés par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361). 
+[^art_11-1]: Abrogés par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819). 
 
 ### Art. 13 <a id="art-13"></a>
 
@@ -171,7 +171,7 @@ Communication de données personnelles
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: Abrogé par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RS 361). 
+[^art_14-1]: Abrogé par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819). 
 
 ## Section 5 Dispositions finales
 
