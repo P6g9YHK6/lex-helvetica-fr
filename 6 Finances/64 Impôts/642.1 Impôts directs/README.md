@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -20,7 +20,6 @@
 | [642.118.1](642.118.1%20Ordonnance%20du%20DFF%20sur%20la%20d%C3%A9duction%20des%20frais%20professionnels%E2%80%A6%20%28Ordonnance%20sur%20les%20frais%20professionnels%29.md) | Ordonnance du DFF du 10 février 1993 sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct (Ordonnance sur les frais professionnels) |  | 1995-01-01 | 2009-01-01 ([RO 2008 4077](https://fedlex.data.admin.ch/eli/oc/2008/567)) |
 | [642.118.2](642.118.2%20Ordonnance%20du%20DFF%20sur%20l%27imposition%20%C3%A0%20la%20source%20dans%20le%20cadre%20de%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%20%28Ordonnance%E2%80%A6%20%281993%29.md) | Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS) | OIS | 1995-01-01 | 2008-08-01 ([RO 2008 3163](https://fedlex.data.admin.ch/eli/oc/2008/420)) |
 | [642.118.3](642.118.3%20Ordonnance%20du%20DFF%20relative%20aux%20d%C3%A9ductions%2C%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%2C%20de%20frais%E2%80%A6.md) | Ordonnance du DFF du 3 octobre 2000 relative aux déductions, en matière d'impôt fédéral direct, de frais professionnels particuliers des expatriés (Ordonnance concernant les expatriés, Oexpa) | Oexpa | 2001-01-01 | 2001-01-01 ([RO 2000 2792](https://fedlex.data.admin.ch/eli/oc/2000/471)) |
-| [642.119.2](642.119.2%20Ordonnance%20sur%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20pour%20les%20personnes%20physiques%E2%80%A6%20%281996%29.md) | Ordonnance du 4 mars 1996 sur la compensation des effets de la progression à froid pour les personnes physiques en matière d'impôt fédéral direct (Ordonnance sur la progression à froid, OPFr) | OPFr | 1996-01-01 | 2007-01-01 ([RO 2006 1791](https://fedlex.data.admin.ch/eli/oc/2006/280)) |
 | [642.121](642.121%20Ordonnance%20du%20DFF%20concernant%20le%20traitement%20des%20demandes%20en%20remise%20de%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%E2%80%A6%20%281994%29.md) | Ordonnance du DFF du 19 décembre 1994 concernant le traitement des demandes en remise de l'impôt fédéral direct (Ordonnance sur les demandes en remise d'impôt) |  | 1995-01-01 | 2009-07-01 ([RO 2009 2621](https://fedlex.data.admin.ch/eli/oc/2009/351)) |
 | [642.124](642.124%20Ordonnance%20du%20DFF%20sur%20l%27%C3%A9ch%C3%A9ance%20et%20les%20int%C3%A9r%C3%AAts%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct.md) | Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct |  | 1995-01-01 | 2010-01-01 ([RO 2009 5397](https://fedlex.data.admin.ch/eli/oc/2009/653)) |
 | [642.132](642.132%20Ordonnance%20sur%20les%20mesures%20sp%C3%A9ciales%20d%27enqu%C3%AAte%20de%20l%27Administration%20f%C3%A9d%C3%A9rale%20des%20contributions.md) | Ordonnance du 31 août 1992 sur les mesures spéciales d'enquête de l'Administration fédérale des contributions |  | 1995-01-01 | 1995-01-01 ([RO 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
