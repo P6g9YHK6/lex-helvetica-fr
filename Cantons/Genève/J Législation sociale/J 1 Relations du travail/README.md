@@ -2,23 +2,23 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 1 05](J%201%2005%20Loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28LIRT%29.md) | Loi sur l'inspection et les relations du travail | LIRT | 2004-05-15 | 2008-04-08 |
-| [J 1 05.01](J%201%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28RIRT%29.md) | Règlement d’application de la loi sur l'inspection et les relations du travail | RIRT | 2005-03-03 | 2010-09-01 |
-| [J 1 15](J%201%2015%20Loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28LCRCT%29.md) | Loi concernant la Chambre des relations collectives de travail | LCRCT | 2004-05-15 | 2008-07-01 |
-| [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d’application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2010-08-31 |
+| [J 1 05](J%201%2005%20Loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28LIRT%29.md) | Loi sur l'inspection et les relations du travail | LIRT | 2004-05-15 | 2011-01-01 |
+| [J 1 05.01](J%201%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28RIRT%29.md) | Règlement d’application de la loi sur l'inspection et les relations du travail | RIRT | 2005-03-03 | 2011-01-01 |
+| [J 1 15](J%201%2015%20Loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28LCRCT%29.md) | Loi concernant la Chambre des relations collectives de travail | LCRCT | 2004-05-15 | 2011-01-01 |
+| [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d’application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2011-01-01 |
 | [J 1 20](J%201%2020%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20employ%C3%A9s%20%28LPGFE%29.md) | Loi protégeant les garanties fournies par les employés | LPGFE | 1959-04-01 | 2007-01-27 |
 | [J 1 45](J%201%2045%20Loi%20sur%20les%20jours%20f%C3%A9ri%C3%A9s%20%28LJF%29.md) | Loi sur les jours fériés | LJF | 1991-01-01 | 1991-01-01 |
-| [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20de%20l%E2%80%99%C3%A9conomie%20domestique%20%28CTT-EDom%29.md) | Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique | CTT-EDom | 2005-05-03 | 2010-01-01 |
-| [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2010-01-01 |
-| [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2010-01-01 |
-| [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2010-01-01 |
-| [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2010-01-01 |
+| [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20de%20l%E2%80%99%C3%A9conomie%20domestique%20%28CTT-EDom%29.md) | Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique | CTT-EDom | 2005-05-03 | 2011-01-01 |
+| [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2011-01-01 |
+| [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2011-01-01 |
+| [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2011-01-01 |
+| [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2011-01-01 |
 | [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20des%20esth%C3%A9ticiennes%20%28CTT-Esth%C3%A9%29.md) | Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes | CTT-Esthé | 2007-10-01 | 2010-01-01 |
 | [J 1 50.23](J%201%2050.23%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20pour%20la%20retraite%E2%80%A6%20%28ArCCRAMB%29.md) | Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004 | ArCCRAMB | 2005-07-01 | 2009-09-01 |
 | [J 1 50.24](J%201%2050.24%20Convention%20collective%20pour%20la%20retraite%20anticip%C3%A9e%20dans%20la%20m%C3%A9tallurgie%20du%20b%C3%A2timent%20%28CCRAMB%29.md) | Convention collective pour la retraite anticipée dans la métallurgie du bâtiment | CCRAMB | 2005-07-01 | 2005-07-01 |
@@ -27,8 +27,6 @@
 | [J 1 50.27](J%201%2050.27%20Convention%20collective%20de%20travail%20pour%20le%20m%C3%A9tier%20d%E2%80%99installateur%20en%20chauffage%2C%20ventilation%E2%80%A6%20%28CCT-IC%29.md) | Convention collective de travail pour le métier d’installateur en chauffage, ventilation et climatisation ainsi que pour le métier d’isoleur dans le canton de Genève | CCT-IC | 2005-01-01 | 2009-03-01 |
 | [J 1 50.28](J%201%2050.28%20Convention%20collective%20de%20travail%20pour%20le%20m%C3%A9tier%20de%20ferblantier%20et%20installateur%20sanitaire%20dans%E2%80%A6%20%28CCT-FI%29.md) | Convention collective de travail pour le métier de ferblantier et installateur sanitaire dans le canton de Genève | CCT-FI | 2005-01-01 | 2009-03-01 |
 | [J 1 50.29](J%201%2050.29%20Convention%20collective%20de%20travail%20pour%20les%20m%C3%A9tiers%20de%20la%20serrurerie%20et%20constructions%E2%80%A6%20%28CCT-SC%29.md) | Convention collective de travail pour les métiers de la serrurerie et constructions métalliques dans le canton de Genève | CCT-SC | 2005-01-01 | 2009-03-01 |
-| [J 1 50.30](J%201%2050.30%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20du%20deux-roues%E2%80%A6%20%28ArCCT-DR%29.md) | Arrêté étendant le champ d'application de la convention collective de travail du deux-roues conclue à Genève le 14 novembre 2000 | ArCCT-DR | 2002-05-01 | 2007-06-01 |
-| [J 1 50.31](J%201%2050.31%20Convention%20collective%20de%20travail%20du%20deux-roues%20%28CCT-DR%29.md) | Convention collective de travail du deux-roues | CCT-DR | 2002-05-01 | 2007-01-01 |
 | [J 1 50.34](J%201%2050.34%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20du%20nettoyage%E2%80%A6%20%28ArCCT-SN%29.md) | Arrêté étendant le champ d’application de la convention collective de travail du nettoyage conclue à Genève le 19 janvier 2010 | ArCCT-SN | 2007-02-01 | 2010-04-01 |
 | [J 1 50.35](J%201%2050.35%20Convention%20collective%20de%20travail%20pour%20le%20secteur%20du%20nettoyage%20dans%20le%20canton%20de%20Gen%C3%A8ve%202011%20%E2%80%93%E2%80%A6%20%28CCT-SN%29.md) | Convention collective de travail pour le secteur du nettoyage dans le canton de Genève 2011 – 2013 | CCT-SN | 2006-01-01 | 2009-01-01 |
 | [J 1 50.40](J%201%2050.40%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%2C%20selon%20l%27article%201a%20LECCT%2C%20le%20champ%20d%27application%20de%20la%20convention%E2%80%A6%20%28ArCCT-CD%29.md) | Arrêté étendant, selon l'article 1a LECCT, le champ d'application de la convention collective de travail cadre du commerce de détail conclue à Genève le 1er juin 2014 | ArCCT-CD | 2005-08-01 | 2009-03-01 |

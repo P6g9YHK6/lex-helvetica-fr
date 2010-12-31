@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2010-08-05"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -122,7 +122,7 @@ Tout projet de plan d’utilisation du sol et son règlement d’application doi
 
 ### Art. 15F(15) <a id="art-15f"></a>
 
-1 Les plans d’utilisation du sol et leurs règlements d’application sont susceptibles d’un recours dans les 30 jours, dès la publication de l’arrêté d’approbation du Conseil d’Etat dans la Feuille d’avis officielle, auprès du Tribunal administratif.(19) 2 A qualité pour recourir quiconque est atteint par le plan ou le règlement d’application et a un intérêt digne de protection à ce qu’il soit annulé ou modifié. Les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites ont qualité pour recourir. Ont également qualité pour recourir les associations qui, aux termes de leurs statuts, se vouent par pur idéal au moins depuis 3 ans à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites.(24)
+1 Les plans d’utilisation du sol et leurs règlements d’application sont susceptibles d’un recours dans les 30 jours, dès la publication de l’arrêté d’approbation du Conseil d’Etat dans la Feuille d’avis officielle, auprès de la chambre administrative de la Cour de justice(37).(19) 2 A qualité pour recourir quiconque est atteint par le plan ou le règlement d’application et a un intérêt digne de protection à ce qu’il soit annulé ou modifié. Les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites ont qualité pour recourir. Ont également qualité pour recourir les associations qui, aux termes de leurs statuts, se vouent par pur idéal au moins depuis 3 ans à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites.(24)
 
 ### Art. 15G(15) <a id="art-15g"></a>
 
@@ -134,9 +134,7 @@ Tout projet de plan d’utilisation du sol et son règlement d’application doi
 
 Les rues et les routes prévues par les plans localisés de quartier et d’extension sont classées en conformité des dispositions légales sur les routes, au fur et à mesure que leur exécution est décrétée.
 
-### Art. 17(28) <a id="art-17"></a>
-
-### Art. 18(28) <a id="art-18"></a>
+## [Art. 17, 18](28)
 
 ### Art. 19 <a id="art-19"></a>
 
@@ -148,7 +146,7 @@ Les rues et les routes prévues par les plans localisés de quartier et d’exte
 
 ### Art. 21 <a id="art-21"></a>
 
-1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20. 2 L’inscription de cette hypothèque légale au registre foncier est requise par le département (33). Cette hypothèque est en premier rang, conformément à l’article 80 de la loi d’application du code civil et du code des obligations, du 7 mai 1981.(12)
+1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20. 2 L’inscription de cette hypothèque légale au registre foncier est requise par le département. Cette hypothèque est en premier rang conformément à l’article 160 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(36)
 
 ### Art. 22 <a id="art-22"></a>
 
@@ -291,3 +289,5 @@ n.t. : 3/3, 3/11-12
 |---|---|---|
 | 34. n. : 3/1f; n.t. : 3/5 | 07.03.2010 | 05.08.2010 |
 | 35. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 18.05.2010 | 18.05.2010 |
+| 36. n.t. : 21/2 | 28.11.2010 | 01.01.2011 |
+| 37. n.t. : rectification selon 7C/1, B 2 05 (15F/1) | 01.01.2011 | 01.01.2011 |

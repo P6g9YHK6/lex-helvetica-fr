@@ -4,7 +4,7 @@ nr: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 short: "LSAPE"
 link: "https://www.lexfind.ch/fe/de/tol/31676"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-01-10"
 source_format: "pdf"
@@ -50,7 +50,7 @@ La présente loi a pour but de :
 
 ## Art. 7 Autorisation d'ouverture et surveillance des structures d'accueil <a id="art-7"></a>
 
-1 Le département de l'instruction publique, de la culture et du sport (3) (ci‑après : département) autorise et surveille les structures d'accueil et les structures de coordination de l'accueil familial à la journée sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial. 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département. 3 Le règlement détermine la procédure. 4 La délivrance et le maintien de l'autorisation d'ouvrir une structure d'accueil sont subordonnés au respect des normes réglementaires relatives :
+1 Le département de l'instruction publique, de la culture et du sport (4) (ci‑après : département) autorise et surveille les structures d'accueil et les structures de coordination de l'accueil familial à la journée sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial. 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département. 3 Le règlement détermine la procédure. 4 La délivrance et le maintien de l'autorisation d'ouvrir une structure d'accueil sont subordonnés au respect des normes réglementaires relatives :
 
 - a) à la sécurité des bâtiments et des installations destinées à recevoir des jeunes enfants;
 - b) aux normes d'encadrement des enfants;
@@ -87,15 +87,13 @@ Le canton veille à permettre la prise en charge en urgence des enfants lorsque 
 
 ## Art. 15(1) Amende <a id="art-15"></a>
 
-1 Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi ou ses dispositions d'application sera puni de l'amende. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi ou ses dispositions d'application sera puni de l'amende. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (3)
 
 ## Art. 16 Commission cantonale <a id="art-16"></a>
 
 1 Une Commission cantonale de la petite enfance est instituée. 2 Organe consultatif, elle a pour but d'assister le département et les communes dans la mise en œuvre de la présente loi et dans leurs réflexions sur tous les aspects de la politique de la petite enfance. 3 Elle est composée entres autre autres de représentants de l'Etat, des communes, des professionnels concernés, des milieux de la petite enfance, des syndicats et des parents.
 
-## Art. 17 Voies de recours <a id="art-17"></a>
-
-Les décisions prises en application de la présente loi ou de son règlement d'application peuvent faire l'objet d'un recours auprès de la Cour de justice.
+## Art. 17(5) <a id="art-17"></a>
 
 ## Art. 18 Rapport d’évaluation <a id="art-18"></a>
 
@@ -120,4 +118,6 @@ Modifications :
 | 1. n.t. : 15 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
 | 2. n.t. : 4/2; a. : 3/2, 12 | 13.12.2007 | 12.02.2008 |
-| 3. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 18.05.2010 | 18.05.2010 |
+| 3. n.t. : 15/3 | 27.08.2009 | 01.01.2011 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 18.05.2010 | 18.05.2010 |
+| 5. a. : 17 | 26.09.2010 | 01.01.2011 |
