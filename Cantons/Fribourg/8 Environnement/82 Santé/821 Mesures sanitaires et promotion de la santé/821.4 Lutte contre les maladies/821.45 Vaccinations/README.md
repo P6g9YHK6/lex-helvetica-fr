@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.45.21](821.45.21%20Ordonnance%20concernant%20la%20vaccination%20contre%20le%20papillomavirus%20humain.md) | Ordonnance concernant la vaccination contre le papillomavirus humain |  | 2008-07-01 | 2010-07-01 ([FR 2010_081](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/353/pdf_file)) |
+| [821.45.21](821.45.21%20Ordonnance%20concernant%20la%20vaccination%20contre%20le%20papillomavirus%20humain.md) | Ordonnance concernant la vaccination contre le papillomavirus humain |  | 2008-07-01 | 2011-01-01 ([FR 2011_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/29/pdf_file)) |
