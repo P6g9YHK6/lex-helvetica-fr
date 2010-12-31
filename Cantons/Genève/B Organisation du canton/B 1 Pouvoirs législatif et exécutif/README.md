@@ -2,15 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [B 1 01](B%201%2001%20Loi%20portant%20r%C3%A8glement%20du%20Grand%20Conseil%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28LRGC%29.md) | Loi portant règlement du Grand Conseil de la République et canton de Genève | LRGC | 2005-08-30 | 2010-08-31 |
-| [B 1 03](B%201%2003%20Convention%20relative%20%C3%A0%20la%20n%C3%A9gociation%2C%20%C3%A0%20la%20ratification%2C%20%C3%A0%20l%27ex%C3%A9cution%20et%20%C3%A0%20la%20modification%E2%80%A6%20%28CConv%29.md) | Convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités des cantons avec l'étranger | CConv | 2002-04-23 | 2002-04-23 |
-| [B 1 03.0](B%201%2003.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20relative%20%C3%A0%20la%20n%C3%A9gociation%E2%80%A6%20%28L-CConv%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités des cantons avec l'étranger | L-CConv | 2001-08-11 | 2001-08-11 |
+| [B 1 01](B%201%2001%20Loi%20portant%20r%C3%A8glement%20du%20Grand%20Conseil%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28LRGC%29.md) | Loi portant règlement du Grand Conseil de la République et canton de Genève | LRGC | 2005-08-30 | 2011-01-01 |
+| [B 1 04](B%201%2004%20Convention%20relative%20%C3%A0%20la%20participation%20des%20parlements%20cantonaux%20dans%20le%20cadre%E2%80%A6%20%28CoParl%29.md) | Convention relative à la participation des parlements cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécution et de la modification des conventions intercantonales et des traités des cantons avec l’étranger (Convention sur la participation des parlements) | CoParl | 2011-01-01 | 2011-01-01 |
 | [B 1 04.0](B%201%2004.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20relative%20%C3%A0%20la%20participation%E2%80%A6%20%28L-CoParl%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention relative à la participation des parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger (Convention sur la participation des parlements) | L-CoParl | 2010-12-14 | 2010-12-14 |
 | [B 1 12](B%201%2012%20Loi%20sur%20l%27incompatibilit%C3%A9%20de%20fonctions%20des%20conseillers%20d%27Etat%20%28LICE%29.md) | Loi sur l'incompatibilité de fonctions des conseillers d'Etat | LICE | 1997-12-06 | 1997-12-06 |
 | [B 1 15](B%201%2015%20Loi%20sur%20l%E2%80%99exercice%20des%20comp%C3%A9tences%20du%20Conseil%20d%E2%80%99Etat%20et%20l%E2%80%99organisation%20de%20l%E2%80%99administration%20%28LECO%29.md) | Loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration | LECO | 2002-03-01 | 2010-08-31 |

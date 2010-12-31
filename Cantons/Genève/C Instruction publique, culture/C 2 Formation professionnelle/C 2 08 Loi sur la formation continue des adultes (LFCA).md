@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -121,15 +121,15 @@ La personne au bénéfice du chèque de formation doit déclarer au service tout
 
 ### Art. 15 Prestation indûment reçue <a id="art-15"></a>
 
-1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique, de la culture et du sport (6) (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
+1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique, de la culture et du sport (7) (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 
 ### Art. 16(2) Sanctions pénales <a id="art-16"></a>
 
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d’obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d’obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (6)
 
 ### Art. 17 Recours contre les décisions du service <a id="art-17"></a>
 
-1 Les décisions prises par le service, en application du présent chapitre, peuvent faire l’objet d’une réclamation qui doit être formée dans les 30 jours dès la notification de la décision. 2 Le Tribunal administratif connaît des recours contre les décisions prises sur réclamation par le service. 3 Le délai de recours est de 30 jours à compter de la notification de la décision.
+1 Les décisions prises par le service, en application du présent chapitre, peuvent faire l’objet d’une réclamation qui doit être formée dans les 30 jours dès la notification de la décision. 2 La chambre administrative de la Cour de justice (8) connaît des recours contre les décisions prises sur réclamation par le service. 3 Le délai de recours est de 30 jours à compter de la notification de la décision.
 
 ### Art. 18 Entrée en vigueur <a id="art-18"></a>
 
@@ -149,4 +149,6 @@ Modifications :
 | 3. n.t. : 8 | 15.06.2007 | 01.01.2008 |
 | 4. n.t. : 11/1b, 11/3a | 24.01.2008 | 01.07.2008 |
 | 5. n.t. : 8 | 18.12.2008 | 01.05.2009 |
-| 6. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 18.05.2010 | 18.05.2010 |
+| 6. n.t. : 16/3 | 27.08.2009 | 01.01.2011 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 18.05.2010 | 18.05.2010 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 01.01.2011 | 01.01.2011 |

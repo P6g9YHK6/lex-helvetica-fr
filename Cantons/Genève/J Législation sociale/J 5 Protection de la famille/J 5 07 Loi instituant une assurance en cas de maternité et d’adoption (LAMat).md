@@ -4,7 +4,7 @@ nr: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 short: "LAMat"
 link: "https://www.lexfind.ch/fe/de/tol/31290"
-version_date: "2008-07-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 21 avril 2005
 
 (Entrée en vigueur : 1er juillet 2005)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain), du 25 septembre 1952 (ci-après : loi fédérale), décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain), du 25 septembre 1952 (ci-après : la loi fédérale), décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -48,7 +48,8 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 1 Bénéficient des prestations de l'assurance cantonale en cas de maternité et d'adoption les personnes qui :
 
-- a) ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les neuf mois précédant l'accouchement ou le placement de l'enfant en vue de son adoption; ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
+- a) ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les neuf mois précédant l'accouchement ou le placement de l'enfant en vue de son adoption;
+- b) ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
 - c) à la date de l'accouchement ou du placement de l'enfant en vue de son adoption : 1° sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève, 2° exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève, 3° travaillent dans l’entreprise de leur conjoint ou de leur partenaire enregistré dans le canton de Genève et ont un salaire en espèces. (3)
 
 2 La durée d'assurance prévue à l'alinéa 1, lettre a, est réduite en conséquence si l'accouchement intervient avant la fin du 9 e mois de grossesse. 3 Pour les ressortissants suisses, d'un Etat membre de l'Union européenne auquel l'Accord sur la libre circulation des personnes s'applique, ou d'un Etat membre de l'Association européenne de libre-échange, il est tenu compte des périodes d'assurance et d'activité lucrative correspondantes, accomplies sur le territoire d'un autre canton suisse, d'un Etat membre de l'Union européenne auquel l'Accord sur la libre circulation des personnes s'applique ou d'un Etat membre de l'Association européenne de libre-échange.
@@ -149,7 +150,7 @@ Peuvent être compensées avec les allocations échues :
 
 ### Art. 17(2) Sanctions <a id="art-17"></a>
 
-1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à 60 000 F. 2 Le département de la solidarité et de l’emploi (ci-après : le département) prononce l'amende ; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à 60 000 F. 2 Le département de la solidarité et de l’emploi (ci-après : département) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 ## Chapitre VII Voies de droit
 
@@ -161,13 +162,13 @@ Sur demande de l'intéressé, une décision écrite et motivée est notifiée, a
 
 1 Les décisions prises par les caisses de compensation ou le fonds cantonal de compensation de l'assurance-maternité peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de la caisse qui les a rendues, respectivement auprès du fonds cantonal de compensation de l'assurance-maternité, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. 3 La procédure d'opposition est gratuite. 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut être formé recours.
 
-### Art. 20 Recours <a id="art-20"></a>
+### Art. 20(5) Recours <a id="art-20"></a>
 
-Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30 jours dès leur notification.
+Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice, dans un délai de 30 jours dès leur notification.
 
 ### Art. 21 Révision et reconsidération <a id="art-21"></a>
 
-1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si l'assuré ou les caisses de compensation, respectivement le fonds cantonal de compensation de l'assurance maternité, découvrent subséquemment des faits nouveaux importants ou trouvent des nouveaux moyens de preuve qui ne pouvaient être produits avant. 2 Les caisses de compensation ou le fonds cantonal de compensation de l'assurance-maternité peuvent revenir sur les décisions ou les décisions sur opposition formellement passées en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une importance notable. 3 Jusqu'à l'envoi de leur préavis à l'autorité de recours, les caisses de compensation ou le fonds cantonal de compensation de l'assurance-maternité peuvent reconsidérer une décision ou une décision sur opposition contre laquelle un recours a été formé.
+1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si l'assuré ou les caisses de compensation, respectivement le fonds cantonal de compensation de l'assurance-maternité, découvrent subséquemment des faits nouveaux importants ou trouvent des nouveaux moyens de preuve qui ne pouvaient être produits avant. 2 Les caisses de compensation ou le fonds cantonal de compensation de l'assurance-maternité peuvent revenir sur les décisions ou les décisions sur opposition formellement passées en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une importance notable. 3 Jusqu'à l'envoi de leur préavis à l'autorité de recours, les caisses de compensation ou le fonds cantonal de compensation de l'assurance-maternité peuvent reconsidérer une décision ou une décision sur opposition contre laquelle un recours a été formé.
 
 ### Art. 22 Suspension des délais <a id="art-22"></a>
 
@@ -179,7 +180,7 @@ Les délais en jours ou en mois fixés par la loi, par les caisses de compensati
 
 ### Art. 23 Assistance juridique gratuite <a id="art-23"></a>
 
-1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant les caisses de compensation. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l'article 20 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant les caisses de compensation. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l’article 20 de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985.(5)
 
 ## Chapitre VIII Dispositions finales et transitoires
 
@@ -217,3 +218,5 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 17 | 17.11.2006 | 27.01.2007 |
 | 3. n.t. : 4/1c 3° | 24.01.2008 | 01.07.2008 |
+| 4. n.t. : 17/3 | 27.08.2009 | 01.01.2011 |
+| 5. n.t. : 20, 23/3 | 26.09.2010 | 01.01.2011 |

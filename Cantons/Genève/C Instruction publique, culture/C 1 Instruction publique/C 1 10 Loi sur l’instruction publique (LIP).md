@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -51,7 +51,7 @@ Au sens de la présente loi et conformément au principe constitutionnel de l’
 1 La conférence de l’instruction publique se compose de 46 membres. 2 En font partie :
 
 - a) d’office : 1° le chef du département, 2° le secrétaire général du département, 3° le recteur de l’université ou un membre du rectorat, 4° le directeur général de l’office pour l’orientation, la formation professionnelle et continue ou son représentant;
-- b) 2 directeurs de l’enseignement primaire, désignés par le département; (125)
+- b) 2 directeurs de l’enseignement primaire, désignés par le département; (126)
 - c) 2 directeurs d’écoles secondaires, désignés par le département;
 - d) 6 membres du corps enseignant dont 2 appartenant à l’enseignement primaire et 4 à l’enseignement secondaire; parmi ces derniers, un au moins enseignant au cycle d’orientation et un au moins dans l’enseignement secondaire professionnel. Les représentants du corps enseignant sont désignés par leurs associations respectives;
 - e) 2 représentants des autorités communales dont l’un est le conseiller administratif de la Ville de Genève délégué aux écoles, et l’autre un représentant de l’Association des communes genevoises, désigné par elle;
@@ -61,9 +61,9 @@ Au sens de la présente loi et conformément au principe constitutionnel de l’
 - i) 1 représentant des associations des travailleurs;
 - j) 1 représentant des associations des employeurs.(75)
 
-##### Art. 3C(4) Fonctionnement(125) <a id="art-3c"></a>
+##### Art. 3C(4) Fonctionnement(126) <a id="art-3c"></a>
 
-1 Le chef du département préside de droit la conférence. En cas d’absence, il délègue son droit à un membre de celle-ci. (125) 2 La conférence se réunit au moins 5 fois par an. Elle est convoquée par son président ou lorsque 10 de ses membres le demandent. (125) 3 Les fonctions de membre de la conférence sont gratuites. (125) 4 Un règlement du Conseil d’Etat détermine le fonctionnement interne de la conférence. (125)
+1 Le chef du département préside de droit la conférence. En cas d’absence, il délègue son droit à un membre de celle-ci. (126) 2 La conférence se réunit au moins 5 fois par an. Elle est convoquée par son président ou lorsque 10 de ses membres le demandent. (126) 3 Les fonctions de membre de la conférence sont gratuites. (126) 4 Un règlement du Conseil d’Etat détermine le fonctionnement interne de la conférence. (126)
 
 ### Chapitre II Enseignement public
 
@@ -82,7 +82,7 @@ L’enseignement public a pour but, dans le respect de la personnalité de chacu
 
 1 Au sens des dispositions de l’article 4 et de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008, l’enseignement public pourvoit à leur intégration totale ou partielle.(116) 2 Chaque enfant et jeune à besoins éducatifs particuliers ou handicapé sera intégré dans la structure d’enseignement ou de formation la plus adaptée à ses besoins et visant à la plus grande autonomie à sa majorité, tout en répondant aux besoins de tous les élèves ou apprentis de la classe.(116) 3 Le département peut solliciter à cet effet toute collaboration utile, au sens de l’article 5.
 
-#### [Art. 4B, 4C](120)
+#### [Art. 4B, 4C](121)
 
 ##### Art. 5(59) Relations avec la famille <a id="art-5"></a>
 
@@ -160,13 +160,13 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus,
 
 #### Art. 13 Contraventions <a id="art-13"></a>
 
-1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, seront punies de l'amende. (107) 2 Les contrevenants aux prescriptions sur l'enseignement professionnel, y compris l'abus d'un titre, sont passibles des peines prévues par la loi fédérale sur la formation professionnelle.(107) 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (107) 4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (107)
+1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, seront punies de l'amende. (107) 2 Les contrevenants aux prescriptions sur l'enseignement professionnel, y compris l'abus d'un titre, sont passibles des peines prévues par la loi fédérale sur la formation professionnelle.(107) 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (107) 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (120)
 
 ### Chapitre IV Enseignement privé
 
 #### Art. 14(49) Liberté d’enseignement <a id="art-14"></a>
 
-1 La liberté d’enseignement est garantie à tous les Suisses, sous réserve des dispositions prescrites par les lois et règlements dans l’intérêt de l’ordre public, des bonnes moeurs et de l’hygiène. 2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une autorisation d’enseigner délivrée par le département. Cette autorisation, délivrée après un examen ou sur la production d’un diplôme reconnu suffisant, est révocable en tout temps. Le règlement fixe les conditions de l’autorisation.(124) 3 Les dispositions relatives aux autorisations de séjour et de travail sont réservées.
+1 La liberté d’enseignement est garantie à tous les Suisses, sous réserve des dispositions prescrites par les lois et règlements dans l’intérêt de l’ordre public, des bonnes moeurs et de l’hygiène. 2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une autorisation d’enseigner délivrée par le département. Cette autorisation, délivrée après un examen ou sur la production d’un diplôme reconnu suffisant, est révocable en tout temps. Le règlement fixe les conditions de l’autorisation.(125) 3 Les dispositions relatives aux autorisations de séjour et de travail sont réservées.
 
 #### Art. 14A(49) Ecole privée : autorisation préalable <a id="art-14a"></a>
 
@@ -178,7 +178,7 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus,
 
 #### Art. 15A(107) Sanctions pénales <a id="art-15a"></a>
 
-1 Les contrevenants aux dispositions du présent chapitre ou de son règlement d’application seront punis de l’amende. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Les contrevenants aux dispositions du présent chapitre ou de son règlement d’application seront punis de l’amende. 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (120)
 
 ### Chapitre V Enseignements divers
 
@@ -189,7 +189,7 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus,
 - a) les dispositions de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, relatives à la formation professionnelle en Haute école de musique;
 - b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande, des 31 mai et 27 septembre 2001, qui assure en exclusivité la formation professionnelle des comédiens et metteurs en scène.
 
-#### Art. 16A(101) Utilisation des nouvelles technologies de l’information et de la communication dans les écoles <a id="art-16a"></a>
+#### Art. 16A(101)Utilisation des nouvelles technologies de l’information et de la communication dans les écoles <a id="art-16a"></a>
 
 1 L'utilisation des nouvelles technologies de l'information et de la communication et leurs accès dans les écoles font l'objet d'objectifs généraux et de directives du département. 2 Le département prend toutes les mesures adéquates pour assurer la gestion du parc informatique et le contrôle de l'utilisation des nouvelles technologies de l'information et de la communication par les élèves. 3 Dans ce but, il actualise régulièrement les directives destinées aux enseignants et aux élèves et met en place des outils pour éviter des dérives d'utilisation des nouvelles technologies de l'information et de la communication et notamment l'accès à des sites Internet sans rapport avec l'activité scolaire. 4 Il organise des actions de formation pour les enseignants, de prévention pour les élèves, et d'information pour les parents.
 
@@ -203,7 +203,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 
 #### Art. 19(21) Cours agricoles(47) <a id="art-19"></a>
 
-Le département de l’intérieur et de la mobilité(123) peut organiser des cours agricoles.
+Le département de l’intérieur et de la mobilité(124) peut organiser des cours agricoles.
 
 #### Art. 20(47) Education routière <a id="art-20"></a>
 
@@ -217,12 +217,12 @@ Le département de l’intérieur et de la mobilité(123) peut organiser des cou
 - b) le directeur de l’enseignement primaire ou son représentant;
 - c) le directeur de l’enseignement secondaire ou son représentant;
 - d) 4 membres du corps enseignant, soit un appartenant à l’enseignement enfantin, un à l’enseignement primaire, un au cycle d’orientation, et un à l’enseignement secondaire supérieur, chaque corps enseignant désignant son délégué;
-- e) 4 représentants du département de la sécurité, de la police et de l’environnement (123);
+- e) 4 représentants du département de la sécurité, de la police et de l’environnement (124);
 - f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 - g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 - h) 3 représentants des associations de parents à raison de : 1° 1 parent d’élève de l’enseignement primaire, 2° 1 parent d’élève du cycle d’orientation, 3° 1 parent d’élève de l’enseignement secondaire postobligatoire. (73)
 
-3 La commission peut prendre l’avis de personnes capables de la renseigner sur un objet spécial. 4 Les membres de la commission ne sont pas rémunérés. (125)
+3 La commission peut prendre l’avis de personnes capables de la renseigner sur un objet spécial. 4 Les membres de la commission ne sont pas rémunérés. (126)
 
 #### Chapitre VI(117) Sanctions, conseil de discipline et éloignement momentané
 
@@ -252,7 +252,7 @@ En cas d'urgence et lorsque, indépendamment de toute violation d'une dispositio
 
 ##### Art. 20E(117) Mesures d'accompagnement – Responsabilité de l'autorité scolaire <a id="art-20e"></a>
 
-L'autorité scolaire décide les mesures éducatives adéquates qui accompagnent le cas échéant la suspension, le renvoi temporaire ou l'éloignement momentané de l'élève, avec la contribution des services de l'office de la jeunesse et au besoin avec l'appui d'institutions tierces. Elle en assure la coordination avec les parents ou les représentants légaux
+L'autorité scolaire décide les mesures éducatives adéquates qui accompagnent le cas échéant la suspension, le renvoi temporaire ou l'éloignement momentané de l'élève, avec la contribution des services de l'office de la jeunesse et au besoin avec l'appui d'institutions tierces. Elle en assure la coordination avec les parents ou les représentants légaux.
 
 #### Chapitre VII(117) Voies de recours des élèves et étudiants
 
@@ -411,7 +411,7 @@ Une allocation peut exceptionnellement être accordée aux communes rurales pour
 
 #### Art. 44(93) Objectifs <a id="art-44"></a>
 
-1 Le cycle d’orientation regroupe les degrés 7, 8 et 9 de la scolarité obligatoire. Il représente le secondaire I. Le cycle d’orientation vise à développer l’ouverture d’esprit, la faculté de discernement, l’autonomie, la solidarité, toutes compétences qui contribuent à l’éducation citoyenne. A l’articulation entre l’enseignement primaire et le secondaire II, il assure un équilibre dans le développement des différentes aptitudes (intellectuelles, manuelles, physiques et artistiques) des adolescents, qui leur permet de trouver du sens dans leurs apprentissages et leur donne progressivement les éléments de choix pour leur parcours de formation. Les savoirs et compétences scolaires font l’objet d’une validation utile à l’orientation permettant à chaque élève l’accès à un enseignement du secondaire II. 2 L'enseignement secondaire II assure un enseignement général et professionnel. Dans la continuité des objectifs du cycle d'orientation, il permet aux élèves d'approfondir et d'élargir les savoirs et les compétences acquis pendant la scolarité obligatoire. Il dispense une formation de culture générale solide et complète, doublée, dans les écoles professionnelles, d'une formation théorique et pratique spécialisée. Les certificats délivrés au niveau secondaire II garantissent l'accès aux filières de formation de niveau tertiaire ou à la vie professionnelle. L'enseignement secondaire II prend des mesures facilitant, cas échéant, le changement de filières en cours de formation et l'accès aux formations tertiaires ne relevant pas des hautes écoles.(112) 3 L’enseignement tertiaire ne relevant pas des hautes écoles assure un enseignement permettant d'acquérir les qualifications indispensables à l'exercice d'une activité professionnelle complexe ou impliquant des responsabilités élevées.(112)
+1 Le cycle d’orientation regroupe les degrés 7, 8 et 9 de la scolarité obligatoire. Il représente le secondaire I. Le cycle d’orientation vise à développer l’ouverture d’esprit, la faculté de discernement, l’autonomie, la solidarité, toutes compétences qui contribuent à l’éducation citoyenne. A l’articulation entre l’enseignement primaire et le secondaire II, il assure un équilibre dans le développement des différentes aptitudes (intellectuelles, manuelles, physiques et artistiques) des adolescents, qui leur permet de trouver du sens dans leurs apprentissages et leur donne progressivement les éléments de choix pour leur parcours de formation. Les savoirs et compétences scolaires font l’objet d’une validation utile à l’orientation permettant à chaque élève l’accès à un enseignement du secondaire II. 2 L'enseignement secondaire II assure un enseignement général et professionnel. Dans la continuité des objectifs du cycle d'orientation, il permet aux élèves d'approfondir et d'élargir les savoirs et les compétences acquis pendant la scolarité obligatoire. Il dispense une formation de culture générale solide et complète, doublée,dans les écoles professionnelles, d'une formation théorique et pratique spécialisée. Les certificats délivrés au niveau secondaire II garantissent l'accès aux filières de formation de niveautertiaire ou à la vie professionnelle. L'enseignement secondaire II prend des mesures facilitant, cas échéant, le changement de filières en cours de formation et l'accès aux formations tertiaires ne relevant pas des hautes écoles.(112) 3 L’enseignement tertiaire ne relevant pasdes hautes écoles assure un enseignement permettant d'acquérir les qualifications indispensables à l'exercice d'une activité professionnelle complexe ou impliquant des responsabilités élevées.(112)
 
 #### Art. 44A(112) Enseignement secondaire <a id="art-44a"></a>
 
@@ -444,7 +444,7 @@ Les établissements peuvent décerner un certificat aux élèves qui le mériten
 
 #### Art. 49(112) Préparation aux titres des niveaux secondaire II et tertiaire ne relevant pas des hautes écoles <a id="art-49"></a>
 
-1 Les établissements de formation générale du niveau secondaire II offrent l'enseignement leur permettant de délivrer les certificats suivants :
+1 Les établissementsde formation générale du niveau secondaire II offrent l'enseignement leur permettant de délivrer les certificats suivants :
 
 - a) certificat de maturité gymnasiale pour le collège de Genève et le collège pour adultes;
 - b) certificat de culture générale et certificat de maturité spécialisée pour l'école de culture générale et l'école de culture générale pour adultes.
@@ -471,7 +471,7 @@ Les établissements peuvent décerner un certificat aux élèves qui le mériten
 
 #### Art. 51(69) Fournitures <a id="art-51"></a>
 
-1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire. 2 Le montant des émoluments est fixé par le département(123) en fonction du prix des fournitures du matériel considéré. 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les établissements du cycle d’orientation.(80) 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
+1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire. 2 Le montant des émoluments est fixé par le département(124) en fonction du prix des fournitures du matériel considéré. 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les établissements du cycle d’orientation.(80) 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
 
 ### Chapitre II Secondaire I – cycle d'orientation(112)
 
@@ -487,7 +487,7 @@ Le cycle d'orientation dispense un enseignement de culture générale durant les
 
 ##### Art. 53(119) Structure <a id="art-53"></a>
 
-1 Tous les établissements du cycle d'orientation ont la même structure. 2 La première année les élèves sont répartis en 3 regroupements, aux niveaux déterminés, sur la base des acquis certifiés à l'issue de l'enseignement primaire. Dans chaque regroupement, l’élève approfondit et développe ses connaissances et ses compétences pour s'orienter dans l'une des 3 sections des 2 années suivantes en fonction de ses choix et de ses résultats. 3 Les deuxième et troisième années comprennent les sections suivantes :
+1 Tous les établissements du cycle d'orientation ont la même structure. 2 La première année les élèves sont répartis en 3 regroupements, aux niveaux déterminés , sur la base des acquis certifiés à l'issue de l'enseignement primaire. Dans chaque regroupement, l’élève approfonditet développe ses connaissances et ses compétences pour s'orienter dans l'une des 3 sections des 2 années suivantes en fonction de ses choix et de ses résultats. 3 Les deuxième et troisième années comprennent les sections suivantes :
 
 - a) communication et technologie (CT) : orientation certificats fédéraux de capacité, hormis celui de commerce, maturité professionnelle après obtention du certificat fédéral de capacité, attestation fédérale;
 - b) langues vivantes et communication (LC) : orientation certificat de culture générale et maturité spécialisée; certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité professionnelle après obtention du certificat fédéral de capacité;
@@ -495,7 +495,7 @@ Le cycle d'orientation dispense un enseignement de culture générale durant les
 
 ##### Art. 53A(119) Enseignements <a id="art-53a"></a>
 
-1 L'enseignement dispensé dans les établissements du cycle d'orientation est exigeant pour tous les élèves afin de les préparer à leur formation scolaire et professionnelle subséquente. 2 Au cours de la première année, les mêmes disciplines sont enseignées dans les 3 regroupements. 3 L'enseignement dispensé dans les 3 sections des deuxième et troisième années du cycle d'orientation se répartit entre disciplines communes aux 3 sections et disciplines spécifiques à chacune d'entre elles. 4 Les disciplines principales de chacun des regroupements et de chacune des sections sont celles dont le total des moyennes annuelles entre dans les conditions de promotion.
+1 L'enseignement dispensé dans les établissements du cycle d'orientation est exigeant pour tous les élèves afin de les préparer à leur formation scolaire et professionnelle subséquente. 2 Au cours de la première année, les mêmes disciplines sont enseignées dans les 3 regroupements. 3 L'enseignement dispensé dans les 3 sections des deuxième et troisième années du cycle d'orientation se répartit entre disciplines communes aux 3 sections et disciplines spécifiques à chacune d'entre elles. 4 Les disciplines principales de chacun des regroupementsetde chacune des sections sont celles dont le total des moyennes annuelles entre dans les conditions de promotion.
 
 ##### Art. 53B(119) Classes répondant à des besoins pédagogiques spécifiques <a id="art-53b"></a>
 
@@ -531,7 +531,7 @@ Les connaissances et compétences scolaires de chaque élève font l'objet d'une
 
 ##### Art. 54A(119) Soutien pédagogique et passerelles <a id="art-54a"></a>
 
-1 Les mesures de soutien pédagogique régulier organisées dans chaque établissement constituent des prestationscomplémentaires visant la réussite et le maintien de l'élève dans un regroupement ou une section. 2 Les passerelles organisées dans chaque établissement constituent des prestations complémentaires visant à soutenir l'effort fourni par l'élève pour son passage ou son maintien dans un regroupement ou une section à la suite d'une réorientation ou d'un redoublement promotionnel. 3 En troisième année, les mesures de soutien et les passerelles peuvent permettre à des élèves, ayant fait le choix des sections « LC » ou « CT » et ayant un intérêt et des capacités certifiées pour les mathématiques ou pour les langues vivantes, de suivre des cours d'un niveau supérieur en fonction d'un projet de formation établi à partir d'un bilan de compétences. 4 Des dispositifs ciblés de suivi pédagogique différencié (notamment relais ou tutorat individuel) sont organisés de manière temporaire, en collaboration avec l'équipe médico-psychosociale de l'établissement, pour les élèves en grandes difficultés qui ne parviennent pas à se maintenir dans les classes ordinaires, cela afin de les remobiliser et d'éviter une rupture scolaire. 5 Les ressources financières spécifiques attribuées aux établissements du cycle d'orientation pour l'organisation des dispositifs de soutien pédagogique et de passerelles sont clairement identifiées. Dans le respect des objectifs figurant à l'article 4 de la présente loi, l'allocation de ces ressources par la direction générale tient compte de la situation sociale particulière des établissements. Les dispositifs mis en place font l'objet d'une régulation et d'une évaluation par la direction générale.
+1 Les mesures de soutien pédagogique régulier organisées dans chaque établissement constituent des prestationscomplémentaires visant la réussite et le maintien de l'élève dans un regroupement ou une section. 2 Les passerelles organisées dans chaque établissement constituent des prestations complémentaires visant à soutenir l'effort fourni par l'élève pour son passage ou son maintien dans un regroupement ou une section à la suite d'une réorientation ou d'un redoublement promotionnel. 3 En troisième année, les mesures de soutien et les passerelles peuvent permettre à des élèves, ayant fait le choix des sections « LC » ou « CT » et ayant un intérêt et des capacités certifiées pour les mathématiques ou pour les langues vivantes, de suivre des cours d'un niveau supérieur en fonction d'un projet de formation établi à partir d'un bilan de compétences. 4 Des dispositifs ciblés de suivi pédagogique différencié (notamment relais ou tutorat individuel) sont organisés de manière temporaire, en collaboration avec l'équipe médico-psychosociale del'établissement, pour les élèves en grandes difficultés qui ne parviennent pas à se maintenir dans les classes ordinaires, cela afin de les remobiliser et d'éviter une rupture scolaire. 5 Les ressources financières spécifiques attribuées aux établissements du cycle d'orientation pour l'organisation des dispositifs de soutien pédagogique et de passerelles sont clairement identifiées. Dans le respect des objectifs figurant à l'article 4 de la présente loi, l'allocation de ces ressources par la direction générale tient compte de la situation sociale particulière des établissements. Les dispositifs mis en place font l'objet d'une régulation et d'une évaluation par la direction générale.
 
 ##### Art. 54B(119) Aide psychologique et socio-éducative <a id="art-54b"></a>
 
@@ -545,7 +545,7 @@ L'office pour l'orientation, la formation professionnelle et continue assure, pa
 
 ##### Art. 54D(119) Conditions <a id="art-54d"></a>
 
-1 Dans le cadre fixé par l'article 53F, les conditions de promotionàla fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le règlement. 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
+1 Dans le cadre fixé par l'article 53F, les conditions de promotion à la fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le règlement. 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
 
 - a) un élève promu peut demander à redoubler son année dans un autre regroupement ou dans une autre section, à condition qu'il n'ait pas déjà redoublé une année au cycle d'orientation;
 - b) un élève qui ne remplit pas les conditions de promotion peut être admis, au degré suivant, dans une section dont il remplit les normes d'admission;
@@ -601,11 +601,9 @@ L'office pour l'orientation, la formation professionnelle et continue assure, pa
 
 ##### Art. 56(93) Définition, formation et organisation <a id="art-56"></a>
 
-##### 1 Le collège de Genève est une école de formation générale au sens de l'article 44A. (112)
+1 Le collège de Genève est une école de formation générale au sens de l'article 44A. (112) 2 Il dispense la formation gymnasiale permettant aux élèves d’acquérir durant 4 années, correspondant aux dixième, onzième, douzième et treizième degrés de scolarité, la culture générale nécessaire à l’entrée dans une haute école universitaire, conformément à l’ordonnance fédérale/règlement de la conférence suisse des directeurs cantonaux de l’instruction publique sur la reconnaissance des certificats de maturité gymnasiale, du 15 janvier/25 février 1995. 3 Les établissements du collège de Genève peuvent être regroupés en régions. Un règlement en précise le cadre d’organisation et la délégation de compétences. (112)
 
-2 Il dispense la formation gymnasiale permettant aux élèves d’acquérir durant 4 années, correspondant aux dixième, onzième, douzième et treizième degrés de scolarité, la culture générale nécessaire à l’entrée dans une haute école universitaire, conformément à l’ordonnance fédérale/règlement de la conférence suisse des directeurs cantonaux de l’instruction publique sur la reconnaissance des certificats de maturité gymnasiale, du 15 janvier/25 février 1995. 3 Les établissements du collège de Genève peuvent être regroupés en régions. Un règlement en précise le cadre d’organisation et la délégation de compétences. (112)
-
-###### Art. 57(93) Direction <a id="art-57"></a>
+##### Art. 57(93) Direction <a id="art-57"></a>
 
 1 La direction de chaque établissement scolaire est en principe confiée à un directeur. 2 La direction générale du collège de Genève est confiée au collège des directeurs d’établissement. Ceux-ci désignent, pour une année, un président qui est rééligible. Ils veillent en particulier à garantir l’égalité de traitement des élèves entre établissements et régions.
 
@@ -732,7 +730,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 #### Art. 120A(97) Secret de fonction <a id="art-120a"></a>
 
-1 Les membres du personnel de l’instruction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(126), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département.
+1 Les membres du personnel de l’instruction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(127), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département.
 
 #### Art 120B(109) Protection de la personnalité <a id="art-120b"></a>
 
@@ -744,7 +742,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 #### Art. 122 Nomination <a id="art-122"></a>
 
-1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98) 2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence à la conseillère ou au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.(109) 3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de surcroît une année après l'obtention du titre professionnel requis.(121) 4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire.(121) 5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(121) 6 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience. (121)
+1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98) 2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence à la conseillère ou au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.(109) 3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de surcroît une année après l'obtention du titre professionnel requis.(122) 4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire.(122) 5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(122) 6 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience. (122)
 
 #### Art. 123(98) Engagement(109) <a id="art-123"></a>
 
@@ -776,7 +774,7 @@ Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des 
 
 2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire. 3 Pour le corps enseignant primaire, l'Etat de Genève verse une pension complémentaire, non remboursable, dès le mois où le membre du corps enseignant prend sa retraite et jusqu'au moment où il atteint l'âge ordinaire donnant droit à une rente de l'AVS. Cette pension complémentaire est égale à la rente simple maximale de l'AVS; elle ne peut être cumulée avec les rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994. Le présent alinéa s'applique aux enseignantes en activité le 31 août 2002 et aux enseignantes et enseignants engagés depuis le 1 er septembre 2002; les enseignants en activité le 31 août 2002 ne bénéficient pas de cette disposition et conservent le droit à une pension de retraite complémentaire financée dans le cadre de la CIA.(99) 4 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit abandonner la ou les fonctions où la limite est atteinte. (99) 5 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total. (99)
 
-#### Art. 127A(122) <a id="art-127a"></a>
+#### Art. 127A(123) <a id="art-127a"></a>
 
 Afin de conserver la collaboration d'un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d'Etat peut autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.
 
@@ -786,11 +784,11 @@ Afin de conserver la collaboration d'un membre de son personnel difficilement re
 
 #### Art. 129(109) Suppression d'un poste <a id="art-129"></a>
 
-1 Lorsque pour des motifs de réorganisation ou de restructuration d'un ou de plusieurs établissements scolaires ou de services, un poste occupé par un membre du personnel enseignant nommé ou stabilisé est supprimé, le Conseil d'Etat peut résilier les rapports de service. 2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel enseignant un autre poste correspondant à ses capacités. 3 Le membre du personnel enseignant est entendu. 4 En cas de résiliation, le membre du personnel enseignant reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire. 5 Le délai de résiliation est de 4 mois pour la fin d'un mois. 6 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(126), du 4 décembre 1997.
+1 Lorsque pour des motifs de réorganisation ou de restructuration d'un ou de plusieurs établissements scolaires ou de services, un poste occupé par un membre du personnel enseignant nommé ou stabilisé est supprimé, le Conseil d'Etat peut résilier les rapports de service. 2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel enseignant un autre poste correspondant à ses capacités. 3 Le membre du personnel enseignant est entendu. 4 En cas de résiliation, le membre du personnel enseignant reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire. 5 Le délai de résiliation est de 4 mois pour la fin d'un mois. 6 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(127), du 4 décembre 1997.
 
 #### Art. 129A(109) Résiliation des rapports de service pour motif fondé <a id="art-129a"></a>
 
-1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée. 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein de l'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement. 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
+1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée. 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein del'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement. 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
 
 - a) l'insuffisance des prestations;
 - b) l'inaptitude à remplir les exigences du poste;
@@ -820,9 +818,9 @@ Afin de conserver la collaboration d'un membre de son personnel difficilement re
 
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
 
-#### Art. 131A(115) Proposition de réintégration par le Tribunal administratif <a id="art-131a"></a>
+#### Art. 131A(115) Proposition de réintégration par la chambre administrative de la Cour de justice (128) <a id="art-131a"></a>
 
-1 Le Tribunal administratif qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, le Tribunal administratif fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service ou de fonction.
+1 La chambre administrative de la Cour de justice (128) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (128) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (128) a constaté l'absence de violation des devoirs de service ou de fonction.
 
 #### Art. 132 Droit à la retraite(40) <a id="art-132"></a>
 
@@ -834,21 +832,21 @@ Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les d�
 
 ##### Art. 133(85) <a id="art-133"></a>
 
-##### Art. 134(121) Engagement <a id="art-134"></a>
+##### Art. 134(122) Engagement <a id="art-134"></a>
 
 1 Les candidats et candidates à un poste d'enseignant ou d'enseignante dans l'enseignement primaire doivent répondre aux exigences fixées dans le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire, adopté le 10 juin 1999 par la Conférence suisse des directeurs de l'instruction publique. 2 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée adopté le 12 juin 2008 par la Conférence suisse des directeurs de l'instruction publique est exigé des enseignants et enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou handicapés.
 
-##### Art. 134A(121) Stages dans l'enseignement primaire <a id="art-134a"></a>
+##### Art. 134A(122) Stages dans l'enseignement primaire <a id="art-134a"></a>
 
 1 Les stages doivent répondre aux exigences de formation fixées par l'université et le département. 2 L'enseignement primaire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l'université et le département, les places de stages prévues dans le cursus de formation de l'enseignement primaire afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le nombre de places de stages est fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement primaire. 3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants primaires dépasse le nombre de places de stages disponibles, l'université choisit les candidats qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se représenter dans le cadre d'une procédure d'admission ultérieure.
 
-##### Art. 134B(121) Procédure de reconnaissance et de validation d'acquis <a id="art-134b"></a>
+##### Art. 134B(122) Procédure de reconnaissance et de validation d'acquis <a id="art-134b"></a>
 
 L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences professionnelles. Dans cette perspective, les stages linguistiques sont valorisés.
 
 #### Section 2 Corps enseignant
 
-##### Art. 135(121) Composition du corps enseignant <a id="art-135"></a>
+##### Art. 135(122) Composition du corps enseignant <a id="art-135"></a>
 
 Le Conseil d’Etat fixe la composition du corps enseignant primaire par voie réglementaire.
 
@@ -866,7 +864,7 @@ Le département peut utiliser comme remplaçants les fonctionnaires qui ne sont 
 
 Lorsqu’un poste est vacant, le département ouvre pendant deux semaines au moins une inscription entre les membres du corps enseignant. Si aucune candidature n’est enregistrée, le département peut désigner d’office le titulaire.
 
-##### Art. 139(125) <a id="art-139"></a>
+##### Art. 139(126) <a id="art-139"></a>
 
 ##### Art. 140 <a id="art-140"></a>
 
@@ -894,7 +892,7 @@ Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir 
 
 #### Section 1(91) Titres et formations professionnelles
 
-##### Art. 153(121) Exigences de titres et d’expérience professionnelle <a id="art-153"></a>
+##### Art. 153(122) Exigences de titres et d’expérience professionnelle <a id="art-153"></a>
 
 Enseignement général et enseignement d'une discipline spéciale 1 Les candidats et candidates à un poste d'enseignant ou d'enseignante d'enseignement général et d'éducation physique doivent être titulaires d'un master et du diplôme d'enseignement requis par :
 
@@ -903,11 +901,11 @@ Enseignement général et enseignement d'une discipline spéciale 1 Les candidat
 
 2 Les candidats et candidates à un poste d'enseignant ou d'enseignante qui enseignent une discipline spéciale (en particulier l'économie familiale, les travaux manuels) doivent être titulaires d'un diplôme professionnel, du diplôme de culture générale et du diplôme d'enseignement requis par le règlement mentionné à l’alinéa 1, lettre b. 3 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée, adopté le 12 juin 2008 par la Conférence suisse des directeurs de l'instruction publique, est exigé des enseignants et des enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou handicapés. Enseignements professionnels 4 Les candidats et les candidates à un poste d’enseignant ou d’enseignante d'enseignement professionnel doivent être titulaires d'un titre professionnel requis reconnu (ingénieur EPF, ingénieur HES, maîtrise fédérale ou autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un autre titre jugé équivalent), d'une expérience professionnelle et d'un diplôme ou d'un certificat de formation pédagogique, méthodologique et didactique délivré par l'Institut fédéral des hautes études en formation professionnelle, conformément à la législation fédérale sur la formation professionnelle.
 
-##### Art. 154(121) Stages en responsabilité dans l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-154"></a>
+##### Art. 154(122) Stages en responsabilité dans l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-154"></a>
 
 1 Les stages en responsabilité rémunérés doivent répondre aux exigences de formation fixées par l'université et le département. 2 L'enseignement secondaire obligatoire et postobligatoire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l’université et le département, des places de stages afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le nombre de places de stages est fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement secondaire obligatoire et postobligatoire. 3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants secondaires dépasse le nombre de places de stages disponibles, l'université choisit les candidats qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se représenter dans le cadre d'une procédure d'admission ultérieure.
 
-##### Art. 154A(121) Procédure de reconnaissance et de validation d'acquis <a id="art-154a"></a>
+##### Art. 154A(122) Procédure de reconnaissance et de validation d'acquis <a id="art-154a"></a>
 
 L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences professionnelles.
 
@@ -917,7 +915,7 @@ L'université applique, pour les formations qu'elle certifie et le cas échéant
 
 #### Section 2 Corps enseignant
 
-##### Art. 156(121) Composition du corps enseignant secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-156"></a>
+##### Art. 156(122) Composition du corps enseignant secondaire et tertiaire ne relevant pas des hautes écoles <a id="art-156"></a>
 
 Le Conseil d’Etat fixe la composition du corps enseignant secondaire par voie réglementaire.
 
@@ -927,7 +925,7 @@ Le Conseil d’Etat fixe la composition du corps enseignant secondaire par voie 
 
 ##### Art. 161 <a id="art-161"></a>
 
-1 Chaque école secondaire et professionnelle a un directeur ou une directrice dont le traitement est fixé par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(126), du 21 décembre 1973. Les sections d’une école peuvent être placées sous l’autorité de doyens.(58) 2 Le Conseil d’Etat peut, suivant les nécessités administratives et pédagogiques, modifier le nombre des directeurs et des doyens, notamment en groupant ou en divisant des directions, ou en créant des sous-directions.
+1 Chaque école secondaire et professionnelle a un directeur ou une directrice dont le traitement est fixé par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(127), du 21 décembre 1973. Les sections d’une école peuvent être placées sous l’autorité de doyens.(58) 2 Le Conseil d’Etat peut, suivant les nécessités administratives et pédagogiques, modifier le nombre des directeurs et des doyens, notamment en groupant ou en divisant des directions, ou en créant des sous-directions.
 
 ##### Art. 162 <a id="art-162"></a>
 
@@ -1197,16 +1195,20 @@ Modifications :
 
 118\. n.t. : 16 13.03.2009 09.06.2010
 
-119\. n. : (d. : 7B-7C >> 7C-7D) 7B, section 1 du chap. II du titre III, 52A, 53A, 53B, 53C, 53D, section 2 du chap. II du titre III, 53E, 53F, 53G, section 3 du chap. II du titre III, 17.05.2009 01.09.2010 54A, 54B, 54C, section 4 du chap. II du titre III, 54D, section 5 du chap. II du titre III, 55A, 165/2; n.t. : 52, 53, 54, 55 120. a. : rectification selon 216A/3a, B 1 01 (4B, 4C) 04.12.2009 01.01.2010
+119\. n. : (d. : 7B-7C >> 7C-7D) 7B, section 1 du chap. II du titre III, 52A, 53A, 53B, 53C, 53D, section 2 du chap. II du titre III, 53E, 53F, 53G, section 3 du chap. II du titre III, 17.05.2009 01.09.2010 54A, 54B, 54C, section 4 du chap. II du titre III, 54D, section 5 du chap. II du titre III, 55A, 165/2; n.t. : 52, 53, 54, 55 120. n.t. : 13/4, 15A/3 27.08.2009 01.01.2011
 
-121\. n. : 122/5, 122/6, 134B, 154A; 17.12.2009 16.02.2010 n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
+121\. a. : rectification selon 216A/3a, B 1 01 (4B, 4C) 04.12.2009 01.01.2010
 
-122\. n. : 127A 07.05.2010 06.07.2010
+122\. n. : 122/5, 122/6, 134B, 154A; 17.12.2009 16.02.2010 n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
 
-123\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2) 18.05.2010 18.05.2010
+123\. n. : 127A 07.05.2010 06.07.2010
 
-124\. n.t. : 14/2
+124\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2) 18.05.2010 18.05.2010
 
-125\. n. : 20A/4; n.t. : 3B/2b, 3C (note); a. : 3C/1 (d. : 3C/2-5 >> 3C/1-4), 139
+125\. n.t. : 14/2 02.07.2010 31.08.2010
 
-126\. n.t. : rectification selon 7C/1, B 2 05 (120A/1, 129/6, 161/1) 31.08.2010 31.08.2010
+126\. n. : 20A/4; 02.07.2010 31.08.2010 n.t. : 3B/2b, 3C (note); a. : 3C/1 (d. : 3C/2-5 >> 3C/1-4), 139
+
+127\. n.t. : rectification selon 7C/1, B 2 05 (120A/1, 129/6, 161/1) 31.08.2010 31.08.2010
+
+128\. n.t. : rectification selon 7C/1, B 2 05 (131A (note), 131A/1, 131A/2, 131A/3) 01.01.2011 01.01.2011
