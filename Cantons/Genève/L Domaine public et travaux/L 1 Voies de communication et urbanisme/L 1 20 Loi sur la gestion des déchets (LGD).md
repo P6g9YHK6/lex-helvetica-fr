@@ -4,7 +4,7 @@ nr: "L 1 20"
 title: "Loi sur la gestion des déchets"
 short: "LGD"
 link: "https://www.lexfind.ch/fe/de/tol/31108"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2002-06-22"
 source_format: "pdf"
@@ -394,13 +394,11 @@ L’exécution des ordres ou des travaux ne dégage en rien la responsabilité d
 
 La commune du lieu de situation et les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir contre les décisions prises en application de la présente loi ou des règlements qu’elle prévoit.
 
-#### Art. 50(6) Recours à la commission cantonale de recours en matière administrative <a id="art-50"></a>
+#### Art. 50(6) Recours au Tribunal administratif de première instance (10) <a id="art-50"></a>
 
-Toute décision ou sanction prise par le département ou les communes en application de la présente loi ou des règlements qu'elle prévoit peut être portée devant la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Toute décision ou sanction prise par le département ou les communes en application de la présente loi ou des règlements qu'elle prévoit peut être portée devant le Tribunal administratif de première instance(10), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
-#### Art. 51(1) Recours au Tribunal administratif <a id="art-51"></a>
-
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+#### Art. 51(9) <a id="art-51"></a>
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -455,3 +453,5 @@ n.t. : 32A, 32B/2a, 32D/2, 32D/3; a. : 32F, 32H
 |---|---|---|
 | 7. n.t. : 43/1 phr. 1 | 25.06.2009 | 25.08.2009 |
 | 8. n.t. : 5/1 | 02.07.2010 | 31.08.2010 |
+| 9. a. : 51 | 26.09.2010 | 01.01.2011 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (50 (note), 50) | 01.01.2011 | 01.01.2011 |

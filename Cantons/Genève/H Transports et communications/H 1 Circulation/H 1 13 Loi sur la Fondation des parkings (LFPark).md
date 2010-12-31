@@ -4,7 +4,7 @@ nr: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 short: "LFPark"
 link: "https://www.lexfind.ch/fe/de/tol/31059"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-03-13"
 source_format: "pdf"
@@ -144,7 +144,7 @@ Le Conseil d’Etat soumet à l’approbation du Grand Conseil, chaque année, a
 
 ## Art. 21 Personnel <a id="art-21"></a>
 
-1 Les employés sont liés à la fondation par un rapport de droit public. 2 Le conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel. 3 En cas de litige concernant les relations de travail, l’organe de recours est le Tribunal administratif. 4 Le personnel de la fondation est affilié à la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA).
+1 Les employés sont liés à la fondation par un rapport de droit public. 2 Le conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel. 3 En cas de litige concernant les relations de travail, l’organe de recours est la chambre administrative de la Cour de justice (7). 4 Le personnel de la fondation est affilié à la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA).
 
 ## Art. 22 Approbation des statuts <a id="art-22"></a>
 
@@ -185,3 +185,4 @@ n.t. : intitulé de la loi; a. : 13/2
 | 4. n.t. : 19;a. : 18/2 (d. : 18/3-4 >> 18/2-3) | 14.03.2008 | 15.05.2008 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (13/a) | 18.05.2010 | 18.05.2010 |
 | 6. a. : 14/3 (d. : 14/4 >> 14/3) | 02.07.2010 | 31.08.2010 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (21/3) | 01.01.2011 | 01.01.2011 |

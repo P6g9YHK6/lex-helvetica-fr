@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Autorités compétentes et délégation <a id="art-2"></a>
 
-Sous réserve des compétences attribuées par la présente loi au Grand Conseil, l’application de la LAMal est confiée, dans le canton de Genève, au Conseil d’Etat, qui peut déléguer ses compétences au département responsable (ci-après : le département).
+Sous réserve des compétences attribuées par la présente loi au Grand Conseil, l’application de la LAMal est confiée, dans le canton de Genève, au Conseil d’Etat, qui peut déléguer ses compétences au département responsable (ci‑après : département).
 
 ### Art. 3 Compétences <a id="art-3"></a>
 
@@ -223,9 +223,9 @@ Les assurés, en particulier ceux recevant des subsides, sont incités à choisi
 
 1 Les décisions prises par les organes d'exécution de la LAMal et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (9) 3 La procédure d'opposition est gratuite.(9) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours.(9)
 
-#### Art. 36(5) Recours <a id="art-36"></a>
+#### Art. 36(24) Recours <a id="art-36"></a>
 
-1 Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30 jours à partir de leur notification. Procédure 2 La procédure devant le Tribunal cantonal des assurances sociales est réglée par les articles 89A à 89I de la loi sur la procédure administrative, du 12 septembre 1985. (9)
+1 Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice, dans un délai de 30 jours à partir de leur notification. 2 La procédure devant la chambre des assurances sociales de la Cour de justice est réglée par les articles 89A à 89I de la loi sur la procédure administrative, du 12 septembre 1985.
 
 #### Art. 36A(9) Révision et reconsidération <a id="art-36a"></a>
 
@@ -243,7 +243,7 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 #### Art. 38(9) Assistance juridique gratuite <a id="art-38"></a>
 
-1 Lorsque les circonstances l'exigent dans le cadre de l'application des article 4 à 11 de la présente loi, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant le service de l'assurance-maladie. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l'article 36 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+1 Lorsque les circonstances l'exigent dans le cadre de l'application des article 4 à 11 de la présente loi, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant le service de l'assurance-maladie. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l’article 36 de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985.(24)
 
 ### Section 3 Tribunal arbitral
 
@@ -253,9 +253,9 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 #### Art. 40 Membres <a id="art-40"></a>
 
-1 Le tribunal comprend : (21)
+1 Le tribunal comprend :
 
-- a) un président choisi parmi les juges, et 1 à 6 suppléants choisis parmi les juges et les juges suppléants du Tribunal cantonal des assurances sociales;
+- a) un président et 1 à 3 suppléants qui sont choisis parmi les juges et les juges suppléants de la chambre des assurances sociales de la Cour de justice; (24)
 - b) 3 représentants de la Caisse nationale suisse d’assurance en cas d’accidents (SUVA);
 - c) 3 représentants des assureurs-maladie;
 - d) 3 représentants des médecins;
@@ -294,7 +294,7 @@ Le président fixe la date et le lieu des audiences du tribunal et désigne un g
 
 #### Art. 45 Procédure <a id="art-45"></a>
 
-1 Le tribunal est saisi par une requête adressée au greffe du Tribunal cantonal des assurances sociales. (5) 2 Si le cas n’a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente de concilier les parties. 3 En cas d’échec, le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un échange de mémoires si la nécessité s’en fait sentir, et après avoir procédé à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves. 4 Les règles générales de procédure de la loi de procédure administrative, du 12 septembre 1989, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des membres du tribunal et l’établissement des faits. 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
+1 Le tribunal est saisi par une requête adressée au greffe. (24) 2 Si le cas n’a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente de concilier les parties. 3 En cas d’échec, le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un échange de mémoires si la nécessité s’en fait sentir, et après avoir procédé à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves. 4 Les règles générales de procédure de la loi de procédure administrative, du 12 septembre 1989, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des membres du tribunal et l’établissement des faits. 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
 
 #### Art. 46 Frais <a id="art-46"></a>
 
@@ -383,3 +383,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 | 21. n.t. : 40/1a, 46/1 | 19.03.2010 | 18.05.2010 |
 | 22. a. : 3/2b | 07.05.2010 | 06.07.2010 |
 | 23. a. : 40/2 phr. 2 | 02.07.2010 | 31.08.2010 |
+| 24. n.t. : 36, 38/3, 40/1a, 45/1 | 26.09.2010 | 01.01.2011 |

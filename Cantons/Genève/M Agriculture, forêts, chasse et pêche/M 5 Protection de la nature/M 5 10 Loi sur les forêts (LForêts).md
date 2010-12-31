@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -393,13 +393,11 @@ Les gardes assermentés de chaque secteur forestier, les agents de la force publ
 
 1 Celui qui contrevient aux dispositions de la présente loi et de son règlement d'application sera puni de l'amende jusqu'à 60 000 F. 2 La tentative et la complicité sont punissables. 3 Un avertissement peut être donné dans les cas mineurs. 4 L'action pénale se prescrit par 7 ans. (5)
 
-### Art. 63 Recours à la commission cantonale de recours en matière administrative (7) <a id="art-63"></a>
+### Art. 63 Recours au Tribunal administratif de première instance (9) <a id="art-63"></a>
 
-1 Les décisions prises par le département en application de la présente loi et de son règlement d’application peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(7) 2 Les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du territoire, à la protection de l'environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(2) 3 Les requêtes, les décisions et les autorisations délivrées en vertu des articles 4, alinéa 2, lettre a, alinéa 3 et alinéa 4, articles 7, 11, 13, 14, alinéa 2, et 15, alinéas 2 et 3, de la présente loi sont publiées dans la Feuille d'avis officielle, avec indication des voies de recours.
+1 Les décisions prises par le département en application de la présente loi et de son règlement d’application peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance(9), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (7) 2 Les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du territoire, à la protection de l'environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(2) 3 Les requêtes, les décisions et les autorisations délivrées en vertu des articles 4, alinéa 2, lettre a, alinéa 3 et alinéa 4, articles 7, 11, 13, 14, alinéa 2, et 15, alinéas 2 et 3, de la présente loi sont publiées dans la Feuille d'avis officielle, avec indication des voies de recours.
 
-### Art. 64(2) Recours au Tribunal administratif <a id="art-64"></a>
-
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+### Art. 64(8) <a id="art-64"></a>
 
 ### Art. 65(5) <a id="art-65"></a>
 
@@ -437,3 +435,5 @@ Modifications :
 | 5. n.t. : 62/4; a. : 65 | 17.11.2006 | 27.01.2007 |
 | 6. n.t. : 58/2e | 23.03.2007 | 01.01.2008 |
 | 7. n.t. : 63 (note), 63/1 | 18.09.2008 | 01.01.2009 |
+| 8. a. : 64 | 26.09.2010 | 01.01.2011 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (63 (note), 63/1) | 01.01.2011 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2010-09-02"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
-### Art. 1(16) Champ d’application <a id="art-1"></a>
+### Art. 1(17) Champ d’application <a id="art-1"></a>
 
 1 La présente loi s’applique :
 
@@ -56,9 +56,7 @@ Les principes généraux suivants s'appliquent dans l'administration cantonale, 
 
 1 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de harcèlement psychologique et de harcèlement sexuel. 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité. 3 Les modalités sont fixées par règlement.
 
-### Art. 2C(3) Egalité entre femmes et hommes <a id="art-2c"></a>
-
-1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998. 2 Les dispositions de la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus. 3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l’échec de la tentative de conciliation.
+### Art. 2C(20) <a id="art-2c"></a>
 
 ### Art. 3 Fonctions permanentes et non permanentes – Rapports de service <a id="art-3"></a>
 
@@ -90,7 +88,7 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 
 ### Art. 9A(4) Secret de fonction <a id="art-9a"></a>
 
-1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(17), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est :
+1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(18), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (13) 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est :
 
 - a) le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif, technique et manuel de l’administration cantonale;
 - b) la commission de gestion du pouvoir judiciaire, soit pour elle son président, pour les membres du personnel du pouvoir judiciaire; (12)
@@ -104,7 +102,7 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 
 ### Art. 11(9) Délégation <a id="art-11"></a>
 
-1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(17), du 21 décembre 1973 (ci-après : la loi sur les traitements). 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 La commission de gestion du pouvoir judiciaire peut déléguer au secrétaire général du pouvoir judiciaire la compétence de procéder à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12) 4 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12) 5 Le conseil d’administration peut autoriser la sous-délégation, en faveur des services de l’établissement, de la compétence de procéder à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12)
+1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(18), du 21 décembre 1973 (ci-après : la loi sur les traitements). 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements. 3 La commission de gestion du pouvoir judiciaire peut déléguer au secrétaire général du pouvoir judiciaire la compétence de procéder à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12) 4 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12) 5 Le conseil d’administration peut autoriser la sous-délégation, en faveur des services de l’établissement, de la compétence de procéder à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.(12)
 
 ### Art. 12 Affectation <a id="art-12"></a>
 
@@ -188,7 +186,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 25 Retraite <a id="art-25"></a>
 
-1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année. 2 Afin de conserver la collaboration d’un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d’Etat ou le conseil d’administration peut autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.(15) 3 Le contrat conclu pour une durée indéterminée prend fin automatiquement. (15)
+1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année. 2 Afin de conserver la collaboration d’un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d’Etat ou le conseil d’administration peut autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.(16) 3 Le contrat conclu pour une durée indéterminée prend fin automatiquement. (16)
 
 ##### Art. 26(12) Invalidité <a id="art-26"></a>
 
@@ -200,7 +198,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 27 Etablissement des faits <a id="art-27"></a>
 
-1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (art. 18 et suivants). 2 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l’article 16, alinéa 1, lettre c.(18) 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix. 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9) 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (9) 6 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration statue à bref délai. (12) 7 La responsabilité disciplinaire des membres du personnel se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.(9)
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (art. 18 et suivants). 2 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l’article 16, alinéa 1, lettre c.(19) 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix. 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9) 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (9) 6 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration statue à bref délai. (12) 7 La responsabilité disciplinaire des membres du personnel se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.(9)
 
 ##### Art. 28 Suspension provisoire pour enquête <a id="art-28"></a>
 
@@ -208,25 +206,25 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 29 Coordination avec d’autres procédures administrative, civile et pénale <a id="art-29"></a>
 
-1 Lorsque les faits reprochés à un membre du personnelrelèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement. 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
+1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement. 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
 #### Section 2 Contentieux
 
 ##### Art. 30(9) Recours contre une sanction disciplinaire <a id="art-30"></a>
 
-1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d’Etat chargé du département ou la direction générale de l’établissement. 2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir au Tribunal administratif. 3 En cas de révocation, l'article 31 s'applique, sauf si le Tribunal administratif constate l'absence de violation des devoirs de service.
+1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d’Etat chargé du département ou la direction générale de l’établissement. 2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir à la chambre administrative de la Cour de justice (21). 3 En cas de révocation, l'article 31 s'applique, sauf si la chambre administrative de la Cour de justice (21) constate l'absence de violation des devoirs de service.
 
 ##### Art. 31 Recours contre une décision de résiliation des rapports de service <a id="art-31"></a>
 
-1 Peut recourir au Tribunal administratif pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés. 2 Si le tribunal retient que la résiliation des rapports de service est contraire au droit, il peut proposer à l’autorité compétente la réintégration. 3 En cas de décision négative de l'autorité compétente, le tribunal fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois.(9)
+1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés. 2 Si la chambre administrative de la Cour de justice (21) retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. 3 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (21) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois.(9)
 
 ##### Art. 31A(1) Recours en matière de certificat de travail <a id="art-31a"></a>
 
-Tout membre du personnel peut recourir au Tribunal administratif contre les décisions relatives à un certificat de travail le concernant.
+Tout membre du personnel peut recourir à la chambre administrative de la Cour de justice (21) contre les décisions relatives à un certificat de travail le concernant.
 
 ##### Art. 32 Procédure <a id="art-32"></a>
 
-1 Le recours au Tribunal administratif contre une sanction disciplinaire doit être exercé par une requête écrite, motivée sommairement et accompagnée des pièces justificatives pertinentes. 2 Un échange d’écriture n’est autorisé qu’exceptionnellement. 3 Le tribunal ordonne d’entrée de cause et à bref délai la comparution personnelle des parties. Il peut ordonner préalablement la production de pièces. 4 Les parties font citer leurs témoins par le tribunal. Les enquêtes suivent immédiatement la comparution personnelle. 5 Le tribunal statue à bref délai. 6 Le recours au Tribunal administratif contre une décision de licenciement s’instruit dans les formes prévues par la loi sur la procédure administrative, du 12 septembre 1985. 7 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables pour le surplus.
+1 Le recours à la chambre administrative de la Cour de justice (21) contre une sanction disciplinaire doit être exercé par une requête écrite, motivée sommairement et accompagnée des pièces justificatives pertinentes. 2 Un échange d’écriture n’est autorisé qu’exceptionnellement. 3 La chambre administrative de la Cour de justice (21) ordonne d’entrée de cause et à bref délai la comparution personnelle des parties. Elle peut ordonner préalablement la production de pièces. 4 Les parties font citer leurs témoins par la chambre administrative de la Cour de justice (21). Les enquêtes suivent immédiatement la comparution personnelle. 5 La chambre administrative de la Cour de justice (21) statue à bref délai. 6 Le recours à la chambre administrative de la Cour de justice (21) contre une décision de licenciement s’instruit dans les formes prévues par la loi sur la procédure administrative, du 12 septembre 1985. 7 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables pour le surplus.
 
 ## Titre IV Dispositions finales et transitoires
 
@@ -274,10 +272,13 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 
 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1
 
-| 13. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d | 17.12.2009 | 16.02.2010 |
+| 13. n.t. : 9A/4 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
-| 14. n.t. : 1 | 18.03.2010 | 01.06.2010 |
-| 15. n. : (d. : 25/2 >> 25/3) 25/2 | 07.05.2010 | 06.07.2010 |
-| 16. n.t. : rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
-| 17. n.t. : rectification selon 7C/1, B 2 05 (9A/1, 11/1) | 31.08.2010 | 31.08.2010 |
-| 18. n.t. : rectification selon 216A/3a, B 1 01 (27/2) | 02.09.2010 | 02.09.2010 |
+| 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d | 17.12.2009 | 16.02.2010 |
+| 15. n.t. : 1 | 18.03.2010 | 01.06.2010 |
+| 16. n. : (d. : 25/2 >> 25/3) 25/2 | 07.05.2010 | 06.07.2010 |
+| 17. n.t. : rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (9A/1, 11/1) | 31.08.2010 | 31.08.2010 |
+| 19. n.t. : rectification selon 216A/3a, B 1 01 (27/2) | 02.09.2010 | 02.09.2010 |
+| 20. a. : 2C | 28.11.2010 | 01.01.2011 |
+| 21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) | 01.01.2011 | 01.01.2011 |

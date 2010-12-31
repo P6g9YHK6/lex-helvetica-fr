@@ -4,7 +4,7 @@ nr: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 short: "LTRPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31475"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -31,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 Les traitements sont fixés comme suit :
 
 - a) procureur général : classe 33, position 17;(35)
-- b) juges à la Cour de justice, juges au Tribunal administratif, juges au Tribunal cantonal des assurances sociales, juges à la commission de surveillance des offices des poursuites et des faillites, procureurs, juges d’instruction, juges au Tribunal de première instance et de police, juges juristes au Tribunal de la jeunesse, juges de paix, substituts du procureur général : classe 31.(32)
+- b) premiers procureurs, procureurs, juges titulaires au Tribunal civil, juges titulaires au Tribunal pénal, juges titulaires au Tribunal tutélaire et Justice de paix, juges titulaires au Tribunal des mineurs, juges titulaires au Tribunal administratif de première instance, juges titulaires à la Cour de justice : classe 31.(37)
 
 2 L'article 11, alinéa 2, phrase 2, de la loi sur les traitements s'applique. (33) 3 L'article 13 de la loi sur les traitements s'applique pour les magistrats issus de la fonction publique. (33)
 
@@ -41,19 +41,19 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Les magistrats qui exercent une des charges désignées ci-après ont droit, en plus de leur traitement, à une indemnité annuelle fixée à :
 
-- a) 5% du minimum de la classe 31, à l'exclusion du 13 e salaire, pour le président de la Cour de justice, le président du Tribunal administratif, le président du Tribunal cantonal des assurances sociales, le président du Tribunal de première instance et de police, le président du collège des juges d'instruction et le président du Tribunal tutélaire et de la Justice de paix;
-- b) 3% du minimum de la classe 31, à l'exclusion du 13 e salaire, pour le président du Tribunal de la jeunesse, le président de la commission de surveillance des offices des poursuites et des faillites, le vice-président de la Cour de justice, le vice-président du Tribunal administratif, le vice-président du Tribunal cantonal des assurances sociales, le vice-président du Tribunal de première instance, le vice-président du collège des juges d'instruction et le vice-président du Tribunal tutélaire et de la Justice de paix.(35)
+- a) 5% du minimum de la classe 31, à l’exclusion du 13 e salaire, pour le président du Tribunal civil, du Tribunal pénal, du Tribunal tutélaire et Justice de paix, du Tribunal des mineurs, du Tribunal administratif de première instance, de la Cour de justice;(37)
+- b) 3% du minimum de la classe 31, à l’exclusion du 13 e salaire, pour les premiers procureurs, pour les vice-présidents du Tribunal civil, du Tribunal pénal, du Tribunal tutélaire et Justice de paix, du Tribunal des mineurs, de la Cour de justice.(37)
 
 2 Il n’est pas tenu compte de ces indemnités dans le calcul de la pension de retraite.
 
-### Art. 5(22) Indemnités aux membres de la Cour de cassation, au président du Tribunal des conflits, aux suppléants des divers tribunaux, aux juges assesseurs et à leurs suppléants <a id="art-5"></a>
+### Art. 5(37) Autres indemnités <a id="art-5"></a>
 
 Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
 
-- a) les membres de la Cour de cassation;
-- b) les membres du Tribunal des conflits;
-- c) les suppléants des divers tribunaux et des juges de paix;
-- d) les juges assesseurs et leurs suppléants.
+- a) (38)
+- b) les juges de la Cour d’appel du pouvoir judiciaire;
+- c) les juges assesseurs;
+- d) les juges suppléants.
 
 ## Chapitre II(26) Caisse de prévoyance
 
@@ -190,3 +190,5 @@ n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2
 
 | 36. n.t. : rectification selon 7C/1, B 2 05 (1/1, 15/1) | 31.08.2010 | 31.08.2010 |
 |---|---|---|
+| 37. n.t. : 2/1b, 4/1a, 4/1b, 5 | 26.09.2010 | 01.01.2011 |
+| 38. a. : 5/a | 28.11.2010 | 01.01.2011 |
