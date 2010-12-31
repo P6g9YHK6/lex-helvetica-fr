@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [161.111.2](161.111.2%20R%C3%A8glement%20sur%20le%20pilotage%20des%20finances%20et%20des%20prestations%20de%20la%20justice%20%28RFinJ%29.md) | Règlement sur le pilotage des finances et des prestations de la justice | RFinJ | 2011-01-01 | 2011-01-01 |
 | [161.12](161.12%20D%C3%A9cret%20concernant%20les%20frais%20de%20proc%C3%A9dure%20et%20les%20%C3%A9moluments%E2%80%A6%20%28D%C3%A9cret%20sur%20les%20frais%20de%20proc%C3%A9dure%2C%20DFP%29.md) | Décret concernant les frais de procédure et les émoluments administratifs des autorités judiciaires et du Ministère public | Décret sur les frais de procédure, DFP | 2011-01-01 | 2011-01-01 |
 | [161.13](161.13%20D%C3%A9cret%20sur%20les%20langues%20judiciaires%20%28DLJ%29.md) | Décret sur les langues judiciaires | DLJ | 2011-01-01 | 2011-01-01 |
+| [161.16](161.16%20R%C3%A8glement%20sur%20le%20personnel%20des%20autorit%C3%A9s%20judiciaires%20et%20du%20Minist%C3%A8re%20public%20%28RPersJ%29.md) | Règlement sur le personnel des autorités judiciaires et du Ministère public | RPersJ | 2011-01-01 | 2011-01-01 |
