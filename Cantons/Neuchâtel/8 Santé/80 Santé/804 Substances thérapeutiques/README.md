@@ -16,5 +16,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [804.8](804.8%20Loi%20v%C3%A9t%C3%A9rinaire%20%28LV%C3%A9t%29.md) | Loi vétérinaire | LVét | 2005-06-01 | 2005-06-01 |
+| [804.8](804.8%20Loi%20v%C3%A9t%C3%A9rinaire%20%28LV%C3%A9t%29.md) | Loi vétérinaire | LVét | 2005-06-01 | 2011-01-01 |
 | [804.80](804.80%20R%C3%A8glement%20sur%20les%20m%C3%A9dicaments%20v%C3%A9t%C3%A9rinaires.md) | Règlement sur les médicaments vétérinaires |  | 2005-07-01 | 2005-07-01 |
