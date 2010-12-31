@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.20](941.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20m%C3%A9trologie%20%281977%29.md) | Loi fédérale du 9 juin 1977 sur la métrologie |  | 1978-01-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [941.20](941.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20m%C3%A9trologie%20%281977%29.md) | Loi fédérale du 9 juin 1977 sur la métrologie |  | 1978-01-01 | 2011-01-01 ([RO 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [941.201](941.201%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20longueur%20%28OIMLo%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de longueur (OIMLo) | OIMLo | 2006-10-30 | 2006-10-30 ([RO 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Ordonnance%20sur%20les%20instruments%20de%20mesure%20%28OIMes%29.md) | Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes) | OIMes | 2006-10-30 | 2011-01-01 ([RO 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
 | [941.210.1](941.210.1%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20des%20%C3%A9missions%20sonores.md) | Ordonnance du DFJP du 24 septembre 2010 sur les instruments de mesure des émissions sonores |  | 2011-01-01 | 2011-01-01 ([RO 2010 4501](https://fedlex.data.admin.ch/eli/oc/2010/639)) |
