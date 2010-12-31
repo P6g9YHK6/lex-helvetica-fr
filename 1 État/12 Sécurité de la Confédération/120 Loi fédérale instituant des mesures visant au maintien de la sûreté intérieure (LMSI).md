@@ -3,8 +3,8 @@ sr: "120"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20100101/fr"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-du 21 mars 1997 (Etat le 1er janvier 2010)
+du 21 mars 1997 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,7 +25,7 @@ arrête:
 
 [^preamble-1]: RS 101
 [^preamble-2]: FF 1994 II 1123
-[^preamble-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
+[^preamble-3]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703; FF 2005 5285).
 
 ## Section 1 But, tâches et limites
 
@@ -50,9 +50,9 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 - e. [^art_2t-2] la saisie, le séquestre et la confiscation de matériel de propagande dont le contenu incite à la violence;
 - f. [^art_2t-3] les mesures prévues aux art. 24*a* et 24*c*, qui visent à empêcher la violence lors de manifestations sportives.
 
-[^art_2t-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
-[^art_2t-2]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
-[^art_2t-3]: Introduite par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_2t-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703; FF 2005 5285).
+[^art_2t-2]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703; FF 2005 5285).
+[^art_2t-3]: Introduite par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 
 ### Art. 3 Limites <a id="art-3"></a>
 
@@ -86,11 +86,11 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 <sup>3</sup> Le SRC et fedpol accomplissent les tâches fédérales définies par la présente loi, dans la mesure où elles ne sont pas attribuées à un autre organe.[^art_5t-5]
 
-[^art_5t-1]: Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis le 1er janv. 2008 (RS 192.12).
+[^art_5t-1]: Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 [^art_5t-2]: RS 192.12
 [^art_5t-3]: Nouvelle expression selon le ch. I 1 de l’O du 4 déc. 2009 concernant l’adaptation de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921). Il a été tenu compte de cette modification dans tout le présent texte.
-[^art_5t-4]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-[^art_5t-5]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_5t-4]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_5t-5]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 6 Tâches exécutées par les cantons <a id="art-6"></a>
 
@@ -100,7 +100,7 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 <sup>3</sup> Les personnes chargées par les cantons d’accomplir des tâches définies par la présente loi sont soumises au droit cantonal régissant la fonction publique et à l’autorité cantonale de surveillance.
 
-[^art_6t-1]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_6t-1]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 7 Collaboration entre Confédération et cantons <a id="art-7"></a>
 
@@ -112,7 +112,7 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 <sup>4</sup> Le SRC confie chaque mandat en la forme écrite; dans les cas urgents, il peut confier le mandat oralement et le confirmer plus tard par écrit.
 
-[^art_7collaboration-1]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_7collaboration-1]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 8 Relations avec l’étranger <a id="art-8"></a>
 
@@ -124,13 +124,13 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 ### Art. 9[^art_9-1] <a id="art-9"></a>
 
-[^art_9-1]: Abrogé par le ch. II 1 de l'annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^art_9-1]: Abrogé par le ch. II 1 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
 
 ### Art. 10[^art_10devoir-1] Devoir d’information du SRC et de fedpol <a id="art-10"></a>
 
 Le SRC et fedpol informent les autres organes de sûreté de la Confédération et les cantons, ainsi que les organes fédéraux qui collaborent à des tâches de sécurité, de tous les faits susceptibles de compromettre la sûreté intérieure dans leur domaine.
 
-[^art_10devoir-1]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_10devoir-1]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 11 Mission générale d’information <a id="art-11"></a>
 
@@ -143,7 +143,7 @@ Le SRC et fedpol informent les autres organes de sûreté de la Confédération 
 
 <sup>3</sup> Le DDPS soumet la liste une fois par an à l’approbation du Conseil fédéral, puis à la Délégation des commissions de gestion pour qu’elle en prenne connaissance.
 
-[^art_11mission-1]: Nouvelle expression selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_11mission-1]: Nouvelle expression selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette modification dans tout le présent texte.
 
 ### Art. 12 Devoir d’information des cantons <a id="art-12"></a>
 
@@ -167,7 +167,7 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 <sup>4</sup> Le département compétent ou le Conseil fédéral arbitre les différends au sein de l’administration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les différends entre les organes de la Confédération et ceux des cantons.[^art_13renseignements-1]
 
-[^art_13renseignements-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+[^art_13renseignements-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000).
 
 ### Art. 13*a*[^art_13asaisie-1] Saisie, séquestre et confiscation de matériel de propagande <a id="art-13a"></a>
 
@@ -184,11 +184,11 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 - a. ordonner la suppression du site concerné si le matériel de propagande se trouve sur un serveur suisse;
 - b. recommander aux fournisseurs d’accès suisses de bloquer le site concerné si le matériel de propagande ne se trouve pas sur un serveur suisse.[^art_13asaisie-5]
 
-[^art_13asaisie-1]: Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
+[^art_13asaisie-1]: Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703; FF 2005 5285).
 [^art_13asaisie-2]: RS 172.021
-[^art_13asaisie-3]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-[^art_13asaisie-4]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-[^art_13asaisie-5]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_13asaisie-3]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_13asaisie-4]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_13asaisie-5]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 14 Recherche d’informations <a id="art-14"></a>
 
@@ -212,7 +212,7 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 <sup>2</sup> Ils ne peuvent traiter des données sensibles et établir des profils de personnalité que conformément à l’ordonnance; le Conseil fédéral tient compte notamment du type de soupçon et des risques du traitement pour la personne concernée.
 
-<sup>3</sup> Le SRC traite au moyen d’un système d’information électronique les données dont l’accès rapide doit être garanti en permanence. Ce système ne peut être rendu accessible en ligne qu’aux personnes exerçant des tâches définies par la présente loi au <br> <br> <br>sein du SRC, aux autorités de police et de poursuite pénale de la Confédération ainsi qu’aux organes de sûreté des cantons. Le Conseil fédéral fixe les conditions du raccordement des organes de sûreté des cantons. Le DDPS règle les droits d’accès au système.[^art_15traitement-1]
+<sup>3</sup> Le SRC traite au moyen d’un système d’information électronique les données dont l’accès rapide doit être garanti en permanence. Ce système ne peut être rendu accessible en ligne qu’aux personnes exerçant des tâches définies par la présente loi au sein du SRC, aux autorités de police et de poursuite pénale de la Confédération ainsi qu’aux organes de sûreté des cantons. Le Conseil fédéral fixe les conditions du raccordement des organes de sûreté des cantons. Le DDPS règle les droits d’accès au système.[^art_15traitement-1]
 
 <sup>4</sup> Le système d’information doit être géré séparément des autres systèmes d’information de la police ou de l’administration.[^art_15traitement-2]
 
@@ -224,10 +224,10 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 - b. données relatives à des personnes qui ne sont pas des prévenus, s’il est établi sur la base d’indices fiables qu’elles ont des contacts avec des membres d’une organisation terroriste, d’une organisation extrémiste recourant à la violence, d’un réseau d’espionnage ou d’une organisation criminelle au sens de l’art. 260ter du code pénal[^art_15traitement-3], que leur appartenance à de telles organisations leur soit connue ou non;
 - c. données qui ont été collectées de façon reconnaissable pour les personnes concernées.[^art_15traitement-4]
 
-[^art_15traitement-1]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-[^art_15traitement-2]: Nouvelle teneur selon le ch. 1 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+[^art_15traitement-1]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_15traitement-2]: Nouvelle teneur selon le ch. II 1 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^art_15traitement-3]: RS 311.0
-[^art_15traitement-4]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_15traitement-4]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 16 Traitement par les cantons <a id="art-16"></a>
 
@@ -263,7 +263,7 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 <sup>7</sup> …[^art_17communication-2]
 
 [^art_17communication-1]: RS 0.101
-[^art_17communication-2]: Abrogé par le ch. 1 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, avec effet au 1er janv. 2010 (RS 121).
+[^art_17communication-2]: Abrogé par le ch. 1 de l’annexe à la LF du 3 oct. 2008 sur le renseignement civil, avec effet au 1er janv. 2010 (RO 2009 6565; FF 2008 3629 3629).
 
 ### Art. 18 Droit d’être renseigné <a id="art-18"></a>
 
@@ -279,8 +279,8 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 <sup>6</sup> Les personnes recensées ayant déposé une demande de renseignements seront renseignées dès lors que les intérêts liés au maintien de la sûreté intérieure n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la LPD, pour autant que cela n’entraîne pas un volume de travail excessif.
 
-[^art_18droit-1]: Nouvelle dénomination selon le ch. 1 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de cette modification dans tout le présent texte.
-[^art_18droit-2]: Nouvelle teneur des 2e et 3e phrases selon le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_18droit-1]: Nouvelle dénomination selon le ch. 1 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RO 2006 2319; FF 2003 1807). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_18droit-2]: Nouvelle teneur des 2e et 3e phrases selon le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 [^art_18droit-3]: RS 235.1
 
 ## Section 4 Contrôles de sécurité relatifs à des personnes
@@ -297,9 +297,12 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 <sup>2</sup> Les cantons peuvent également assujettir leurs agents à un contrôle de sécurité lorsque ceux-ci coopèrent directement à des tâches de la Confédération définies par la présente loi. Ils peuvent solliciter le concours du SRC.
 
-<sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat. La personne assujettie au contrôle doit consentir à l’exécution de celui-ci. Le Conseil fédéral peut, dans certains cas, prévoir la répétition périodique du contrôle.
+<sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat. La personne assujettie au contrôle doit consentir à l’exécution de celui-ci; l’art. 113, al. 1, let. d, de la loi du 3 février 1995 sur l’armée et l’administration militaire[^art_19personnes-1] reste réservé. Le Conseil fédéral peut, dans certains cas, prévoir une répétition périodique du contrôle.[^art_19personnes-2]
 
 <sup>4</sup> Le Conseil fédéral arrête la liste des fonctions qui, au sein de l’administration fédérale et de l’armée, impliquent l’assujettissement de leur titulaire à un contrôle de sécurité. Les chefs des départements et le chancelier de la Confédération peuvent exceptionnellement faire contrôler des personnes dont la fonction correspond à la définition de l’al. 1, même si elle ne figure pas encore sur la liste.
+
+[^art_19personnes-1]: RS 510.10
+[^art_19personnes-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 
 ### Art. 20 Teneur du contrôle de sécurité <a id="art-20"></a>
 
@@ -327,8 +330,8 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 <sup>5</sup> Le Conseil fédéral fixe les modalités du contrôle de sécurité, notamment les droits de consultation des personnes concernées et de l’autorité de nomination ainsi que la conservation, l’utilisation ultérieure et l’élimination des données. …[^art_21ex-3]
 
 [^art_21ex-1]: RS 235.1
-[^art_21ex-2]: Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-[^art_21ex-3]: Phrase abrogée par le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+[^art_21ex-2]: Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^art_21ex-3]: Phrase abrogée par le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 ## Section 5 <br>Tâches relatives à la protection des personnes et des bâtiments
 
@@ -342,9 +345,9 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 <sup>4</sup> Les personnes chargées de la protection des personnes, des autorités et des bâtiments en vertu de la présente loi peuvent, si leur mandat l’exige et dans la mesure où les intérêts à protéger le justifient, faire usage de la contrainte et de mesures policières. La loi du 20 mars 2008 sur l’usage de la contrainte[^art_22principes-2] est applicable.[^art_22principes-3]
 
-[^art_22principes-1]: Nouvelle expression selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_22principes-1]: Nouvelle expression selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette modification dans tout le présent texte.
 [^art_22principes-2]: RS 364
-[^art_22principes-3]: Introduit par le ch. 1 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte, en vigueur depuis le 1er janv. 2009 (RS 364).
+[^art_22principes-3]: Introduit par le ch. 1 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
 
 ### Art. 23 Protection des autorités fédérales <a id="art-23"></a>
 
@@ -363,7 +366,7 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 <sup>5</sup> Le Département fédéral de justice et police institue un comité de coordination qui élabore le plan directeur prévu à l’art. 5, al. 1, let. b, coordonne les mesures importantes et soutient fedpol dans l’exécution de ses tâches.[^art_23protection-2]
 
 [^art_23protection-1]: [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. 1 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-[^art_23protection-2]: Nouvelle teneur selon le ch. I 1 de l'O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+[^art_23protection-2]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 ### Art. 24 Exécution des obligations de protection découlant du droit <br>international public <a id="art-24"></a>
 
@@ -371,7 +374,7 @@ Les cantons prennent sur leur territoire, après concertation avec fedpol, les m
 
 ## Section 5*a*[^section_5amesures_contre_la_violence_lor-1] <br>Mesures contre la violence lors de manifestations sportives
 
-[^section_5amesures_contre_la_violence_lor-1]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
+[^section_5amesures_contre_la_violence_lor-1]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703; FF 2005 5285).
 
 ### Art. 24*a* Informations relatives aux actes de violence commis <br>lors de manifestations sportives <a id="art-24a"></a>
 
@@ -399,12 +402,12 @@ Les cantons prennent sur leur territoire, après concertation avec fedpol, les m
 
 <sup>10</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_24ainformations-2]. Fedpol informe la personne visée de l’enregistrement et de l’effacement des données la concernant dans le système d’information.
 
-[^art_24ainformations-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24ainformations-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 [^art_24ainformations-2]: RS 235.1
 
 ### Art. 24*b*[^art_24b-1] <a id="art-24b"></a>
 
-[^art_24b-1]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24b-1]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 
 ### Art. 24*c* Interdiction de se rendre dans un pays donné <a id="art-24c"></a>
 
@@ -423,31 +426,31 @@ Les cantons prennent sur leur territoire, après concertation avec fedpol, les m
 
 <sup>6</sup> L’interdiction de se rendre dans un pays donné est inscrite dans le système de recherche informatisé de police (RIPOL; art. 15 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_24cinterdiction-2]).[^art_24cinterdiction-3]
 
-[^art_24cinterdiction-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24cinterdiction-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 [^art_24cinterdiction-2]: RS 361
-[^art_24cinterdiction-3]: Nouvelle teneur selon le ch. 1 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+[^art_24cinterdiction-3]: Nouvelle teneur selon le ch. 1 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 
 ### Art. 24*d* et 24*e*[^art_24d-1] <a id="art-24d"></a>
 
-[^art_24d-1]: Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24d-1]: Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 
 ### Art. 24*f*[^art_24fage-1] Age <a id="art-24f"></a>
 
 Les mesures prévues à l’art. 24*c* ne peuvent être ordonnées qu’à l’encontre de personnes âgées d’au moins douze ans.
 
-[^art_24fage-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24fage-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 
 ### Art. 24*g*[^art_24geffet-1] Effet suspensif <a id="art-24g"></a>
 
 Le recours contre une décision portant sur les mesures visées à l’art. 24*c* a un effet suspensif lorsqu’il ne compromet pas le but de la mesure et lorsque l’autorité de recours ou le juge accepte expressément l’effet suspensif dans une décision incidente.
 
-[^art_24geffet-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24geffet-1]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 
 ## Section 6 Dispositions relatives à l’organisation
 
 ### Art. 24*h*[^art_24h-1] <a id="art-24h"></a>
 
-[^art_24h-1]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091 5092; FF 2007 6111).
+[^art_24h-1]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
 
 ### Art. 25 Contrôle parlementaire <a id="art-25"></a>
 
@@ -491,13 +494,9 @@ Le Conseil fédéral est chargé de l’application de la présente loi. Il édi
 
 ### Art. 31 Modification du droit en vigueur <a id="art-31"></a>
 
-La loi fédérale du 19 juin 1992 sur la protection des données[^art_31modification-1] est modifiée comme suit:
+…[^art_31modification-1]
 
-Art. 24
-
-Abrogé
-
-[^art_31modification-1]: RS 235.1
+[^art_31modification-1]: La modification peut être consultée au RO 1998 1546.
 
 ### Art. 32 Référendum et entrée en vigueur <a id="art-32"></a>
 
@@ -507,4 +506,4 @@ Abrogé
 
 Date de l’entrée en vigueur:[^art_32r-1] <br>Section 4: 1er janvier 1999 <br>Toutes les autres dispositions: 1er juillet 1998
 
-[^art_32r-1]: ACF du 15 juin 1998 (RO 1998 1558)
+[^art_32r-1]: ACF du 15 juin 1998
