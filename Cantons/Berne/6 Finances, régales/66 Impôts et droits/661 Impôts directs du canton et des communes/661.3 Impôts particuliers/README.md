@@ -13,5 +13,5 @@
 | [661.312.56](661.312.56%20Ordonnance%20sur%20les%20frais%20professionnels%20%28OFrP%29.md) | Ordonnance sur les frais professionnels | OFrP | 2001-01-01 | 2008-01-01 |
 | [661.312.57](661.312.57%20Ordonnance%20sur%20le%20report%20de%20pertes%20commerciales%20%28ORP%29.md) | Ordonnance sur le report de pertes commerciales | ORP | 2001-01-01 | 2001-01-01 |
 | [661.312.58](661.312.58%20Ordonnance%20sur%20les%20charges%20justifi%C3%A9es%20par%20l%27usage%20commercial%20%28OCJUC%29.md) | Ordonnance sur les charges justifiées par l'usage commercial | OCJUC | 2001-01-01 | 2001-01-01 |
-| [661.312.59](661.312.59%20Ordonnance%20sur%20les%20amortissements%20%28OAm%29.md) | Ordonnance sur les amortissements | OAm | 2001-01-01 | 2001-01-01 |
+| [661.312.59](661.312.59%20Ordonnance%20sur%20les%20amortissements%20%28OAm%29.md) | Ordonnance sur les amortissements | OAm | 2001-01-01 | 2011-01-01 |
 | [661.312.60](661.312.60%20Ordonnance%20sur%20l%27imposition%20compl%C3%A9mentaire%20des%20terrains%20%C3%A0%20b%C3%A2tir%20impos%C3%A9s%20%C3%A0%20la%20valeur%20de%20rendement%20%28OIC%29.md) | Ordonnance sur l'imposition complémentaire des terrains à bâtir imposés à la valeur de rendement | OIC | 2001-01-01 | 2001-01-01 |
