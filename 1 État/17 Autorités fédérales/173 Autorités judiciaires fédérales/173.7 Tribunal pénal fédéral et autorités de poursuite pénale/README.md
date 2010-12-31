@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.71](173.71%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27organisation%20des%20autorit%C3%A9s%20p%C3%A9nales%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28Loi%20sur%20l%27organisation%E2%80%A6.md) | Loi fédérale du 19 mars 2010 sur l'organisation des autorités pénales de la Confédération (Loi sur l'organisation des autorités pénales, LOAP) | LOAP | 2011-01-01 | 2011-01-01 ([RO 2010 3267](https://fedlex.data.admin.ch/eli/oc/2010/444)) |
-| [173.710](173.710%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral.md) | Règlement du 20 juin 2006 du Tribunal pénal fédéral |  | 2007-01-01 | 2008-01-01 ([RO 2008 2115](https://fedlex.data.admin.ch/eli/oc/2008/304)) |
 | [173.711.2](173.711.2%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20les%20rapports%20de%20travail%E2%80%A6%20%28Ordonnance%20sur%20les%20juges%29.md) | Ordonnance de l'Assemblée fédérale du 13 décembre 2002 concernant les rapports de travail et le traitement des juges du Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal fédéral et des juges ordinaires du Tribunal fédéral des brevets (Ordonnance sur les juges) |  | 2003-08-01 | 2010-04-01 ([RO 2010 1213](https://fedlex.data.admin.ch/eli/oc/2010/169)) |
 | [173.711.31](173.711.31%20R%C3%A8glement%20sur%20les%20d%C3%A9pens%20et%20indemnit%C3%A9s%20allou%C3%A9s%20devant%20le%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral.md) | Règlement du 26 septembre 2006 sur les dépens et indemnités alloués devant le Tribunal pénal fédéral |  | 2007-01-01 | 2009-01-01 ([RO 2008 5959](https://fedlex.data.admin.ch/eli/oc/2008/822)) |
 | [173.711.32](173.711.32%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20judiciaires%20per%C3%A7us%20par%20le%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral.md) | Règlement du 11 février 2004 fixant les émoluments judiciaires perçus par le Tribunal pénal fédéral |  | 2004-04-01 | 2004-04-01 ([RO 2004 1585](https://fedlex.data.admin.ch/eli/oc/2004/189)) |
