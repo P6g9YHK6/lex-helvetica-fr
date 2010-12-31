@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,4 +11,5 @@
 | [130.1](130.1%20Loi%20sur%20la%20justice%20%28LJ%29.md) | Loi sur la justice | LJ | 2007-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [130.11](130.11%20R%C3%A8glement%20sur%20la%20justice%20%28RJ%29.md) | Règlement sur la justice | RJ | 2008-01-01 | 2008-01-01 |
 | [130.21](130.21%20R%C3%A8glement%20du%20Conseil%20de%20la%20magistrature%20%28RCM%29.md) | Règlement du Conseil de la magistrature | RCM | 2008-01-01 | 2008-01-01 ([FR 2011_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/71/pdf_file)) |
+| [130.421](130.421%20Directive%20du%20Tribunal%20cantonal%20sur%20la%20gestion%20des%20archives%20du%20Pouvoir%20judiciaire.md) | Directive du Tribunal cantonal sur la gestion des archives du Pouvoir judiciaire |  | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
 | [130.5](130.5%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28LALAVI%29.md) | Loi d'application de la législation fédérale sur l'aide aux victimes d'infractions | LALAVI | 1996-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
