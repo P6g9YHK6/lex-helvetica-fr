@@ -4,7 +4,7 @@ nr: "A 2 40"
 title: "Loi sur la responsabilité de l’Etat et des communes"
 short: "LREC"
 link: "https://www.lexfind.ch/fe/de/tol/31604"
-version_date: "2006-01-26"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -36,9 +36,7 @@ Lorsque le dommage a été causé intentionnellement ou par négligence grave, l
 
 L’Etat de Genève et les communes du canton ne sont tenus de réparer le dommage résultant pour des tiers d’actes licites commis par leurs magistrats, fonctionnaires ou agents dans l’exercice de leurs fonctions ou dans l’accomplissement de leur travail que si l’équité l’exige.
 
-## Art. 5(2) Poursuites pénales <a id="art-5"></a>
-
-Des poursuites pénales contre les membres du Conseil d’Etat, les membres de la Cour des comptes et contre les magistrats du pouvoir judiciaire pour les infractions commises par eux dans l’exercice de leurs fonctions ne peuvent être ouvertes qu’avec l’autorisation préalable du Grand Conseil, lequel délibère à huis clos.
+## Art. 5(3) <a id="art-5"></a>
 
 ## Art. 6 Renvoi au code civil suisse <a id="art-6"></a>
 
@@ -46,7 +44,7 @@ Les dispositions précédentes sont soumises aux règles générales du code civ
 
 ## Art. 7(1) Compétence et procédure <a id="art-7"></a>
 
-1 Le Tribunal de première instance est compétent pour statuer sur les demandes fondées sur la présente loi. 2 La loi de procédure civile est applicable.
+1 Le Tribunal de première instance est compétent pour statuer sur les demandes fondées sur la présente loi. 2 Le code de procédure civile suisse est applicable. (4)
 
 ## Art. 8(1) Actions fondées sur la loi fédérale sur la poursuite pour dettes et la faillite <a id="art-8"></a>
 
@@ -75,3 +73,5 @@ Modifications :
 | 1. n. : (d. : 7-9 >> 9-11) 7-8 | 12.09.1996 | 01.01.1997 |
 |---|---|---|
 | 2. n.t. : 5 | 10.06.2005 | 26.01.2006 |
+| 3. a. : 5 | 27.08.2009 | 01.01.2011 |
+| 4. n.t. : 7/2 | 28.11.2010 | 01.01.2011 |

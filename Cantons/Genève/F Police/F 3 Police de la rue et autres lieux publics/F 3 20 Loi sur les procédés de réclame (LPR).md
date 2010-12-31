@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -219,11 +219,9 @@ Conformément aux dispositions générales de la loi sur la procédure administr
 
 #### Art. 38(4) Autorité de recours <a id="art-38"></a>
 
-Toute décision ou sanction prise par l’autorité compétente, en application de la présente loi ou de ses règlements d’application, peut faire l’objet d’un recours auprès de la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988, dans les 30 jours dès sa notification.
+Toute décision ou sanction prise par l’autorité compétente, en application de la présente loi ou de ses règlements d’application, peut faire l’objet d’un recours auprès du Tribunal administratif de première instance(8), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988, dans les 30 jours dès sa notification.
 
-#### Art. 39 Tribunal administratif <a id="art-39"></a>
-
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+#### Art. 39(7) <a id="art-39"></a>
 
 ## Titre IV Dispositions finales et transitoires
 
@@ -258,3 +256,5 @@ n.t. : 23/2, 32, 34/1, 35, 36
 | 4. n.t. : 38 | 18.09.2008 | 01.01.2009 |
 | 5. n.t. : 7/1 phr. 1 | 19.03.2010 | 18.05.2010 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4) | 18.05.2010 | 18.05.2010 |
+| 7. a. : 39 | 26.09.2010 | 01.01.2011 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (38) | 01.01.2011 | 01.01.2011 |

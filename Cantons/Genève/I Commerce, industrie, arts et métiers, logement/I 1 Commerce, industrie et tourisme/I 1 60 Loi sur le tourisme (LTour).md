@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -237,7 +237,7 @@ L'action pénale et la peine se prescrivent par 5 ans.
 
 ### Art. 36(5) Recours <a id="art-36"></a>
 
-Les décisions de l'autorité de perception prises en application de la présente loi peuvent faire l'objet d'un recours au Tribunal administratif.
+(10). Les décisions de l'autorité de perception prises en application de la présente loi peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice
 
 ### Titre V(5) Dispositions finales et transitoires
 
@@ -271,3 +271,4 @@ n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6, 7, 12, 14, 17/1d, 18, 19, 
 | 7. n.t. : 32/1, 32/2, 32/3 | 26.06.2008 | 01.01.2009 |
 | 8. n.t. : 10/a | 27.09.2009 | 01.01.2010 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) | 31.08.2010 | 31.08.2010 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (36) | 01.01.2011 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "M 4 06"
 title: "Loi sur la pêche"
 short: "LPêche"
 link: "https://www.lexfind.ch/fe/de/tol/31307"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -375,11 +375,9 @@ Sont chargés de surveiller l’exercice de la pêche :
 
 ### Art. 59(4) Autorité de recours <a id="art-59"></a>
 
-Les décisions prises en vertu de la présente loi ou de ses dispositions d'application peuvent faire l'objet d'un recours préalable auprès de la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Les décisions prises en vertu de la présente loi ou de ses dispositions d'application peuvent faire l'objet d'un recours préalable auprès du Tribunal administratif de première instance (7), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
-### Art. 59A(3) Tribunal administratif <a id="art-59a"></a>
-
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+### Art. 59A(6) <a id="art-59a"></a>
 
 ### Art. 60 Qualité pour agir des associations <a id="art-60"></a>
 
@@ -433,3 +431,7 @@ n.t. : 4/a, 7/3, 10/3, 18/1, 24/1, 25, 36/2, 36/4, chap. VII, 51-52
 | 5. n.t. : 51/1, 51/2a; | 02.07.2010 | 31.08.2010 |
 
 a. : 51/2b (d. : 51/2c-f >> 51/2b-e)
+
+| 6. a. : 59A | 26.09.2010 | 01.01.2011 |
+|---|---|---|
+| 7. n.t. : rectification selon 7C/1, B 2 05 (59) | 01.01.2011 | 01.01.2011 |

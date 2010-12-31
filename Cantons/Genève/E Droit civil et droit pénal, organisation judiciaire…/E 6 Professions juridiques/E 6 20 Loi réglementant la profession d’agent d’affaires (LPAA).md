@@ -4,7 +4,7 @@ nr: "E 6 20"
 title: "Loi réglementant la profession d’agent d’affaires"
 short: "LPAA"
 link: "https://www.lexfind.ch/fe/de/tol/31193"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -52,7 +52,7 @@ Pour obtenir du département l’autorisation d’exercer la profession d’agen
 
 - b) justifier de connaissances juridiques et pratiques suffisantes;
 - c) fournir une caution que fixe le règlement du Conseil d’Etat;
-- d) présenter un certificat de bonne vie et moeurs;
+- d) présenter un certificat de bonne vie et mœurs;
 - e) jouir de ses droits civils et politiques;
 - f) avoir des antécédents et une moralité offrant des garanties suffisantes;
 - g) n’être sous le coup d’aucun acte de défaut de biens délivré ensuite de faillite ou de poursuites demeurées infructueuses.
@@ -71,7 +71,7 @@ Les agents d'affaires sont soumis à la surveillance du département. Ce dernier
 
 ## Art. 8(8) <a id="art-8"></a>
 
-1 Une commission d'examens est nommée par le Conseil d'Etat. Elle se compose de 7 à 9 membres dont au moins 1 magistrat du pouvoir judiciaire. 2 Une commission de surveillance est nommée par le Conseil d'Etat. Elle se compose de 7 membres, dont notamment le procureur général, le président de la Cour de justice et le président du Tribunal de première instance. 3 Une commission de taxation des agents d'affaires est nommée par le Conseil d'Etat et comporte notamment le président du Tribunal de première instance, qui la préside.
+1 Une commission d'examens est nommée par le Conseil d'Etat. Elle se compose de 7 à 9 membres dont au moins 1 magistrat du pouvoir judiciaire. 2 Une commission de surveillance est nommée par le Conseil d'Etat. Elle se compose de 7 membres, dont notamment le procureur général, le président de la Cour de justice et le président du Tribunal civil(9). 3 Une commission de taxation des agents d'affaires est nommée par le Conseil d'Etat et comporte notamment le président du Tribunal civil (9), qui la préside.
 
 ## Art. 9(8) <a id="art-9"></a>
 
@@ -94,3 +94,4 @@ Modifications :
 | 6. n.t. : 6 | 17.11.2006 | 27.01.2007 |
 | 7. n.t. : 1, 4 phr. 1, 5, 7 | 02.07.2010 | 31.08.2010 |
 | 8. n. : 9; n.t. : 8 | 02.07.2010 | 31.08.2010 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3) | 01.01.2011 | 01.01.2011 |

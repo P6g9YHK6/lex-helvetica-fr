@@ -4,7 +4,7 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -217,7 +217,7 @@ Les prestations sont servies au bénéficiaire dès la fin du droit aux indemnit
 
 ###### Art. 30(3) Principe <a id="art-30"></a>
 
-1 Les chômeurs ayant épuisé leur droit aux indemnités fédérales peuvent bénéficier d’une allocation de retour en emploi s’ils retrouvent un travail salarié auprès d’une entreprise active dans le canton de Genève. L’autorité compétente peut également proposer une telle mesure de sa propre initiative.(5) 2 Ont épuisé leur droit aux indemnités fédérales, au sens de l'alinéa 1, les chômeurs qui ont épuisé leur droit ordinaire aux indemnités fédérales selon l'article 27, alinéas 2 à 4, de la loi fédérale même s'ils bénéficient d'une augmentation temporaire du nombre maximal de leurs indemnités journalières en vertu de l'article 27, alinéa 5, de la loi fédérale.(14) 3 Les personnes à la recherche d’un emploi après avoir exercé une activité indépendante au sens de l’article 44 peuvent également bénéficier de cette mesure pendant une durée de 6 mois au maximum. Les articles 31, 34 à 38 leur sont applicables.(14) 4 L’autorité compétente entreprend régulièrement, avec l’appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à disposition des chômeurs.(14) 5 Elle établit notamment une liste des entreprises susceptibles d’offrir de telles places et la porte à la connaissance des personnes concernées. (14)
+1 Les chômeurs ayant épuisé leur droit aux indemnités fédérales peuvent bénéficier d’une allocation de retour en emploi s’ils retrouvent un travail salarié auprès d’une entreprise active dans le canton de Genève. L’autorité compétente peut également proposer une telle mesure de sa propre initiative.(5) 2 Ont épuisé leur droit aux indemnités fédérales, au sens de l'alinéa 1, les chômeurs qui ont épuisé leur droit ordinaire aux indemnités fédérales selon l'article 27, alinéas 2 à 4, de la loi fédérale même s'ils bénéficient d'une augmentation temporaire du nombre maximal de leurs indemnités journalières en vertu de l'article 27, alinéa 5, de la loi fédérale.(15) 3 Les personnes à la recherche d’un emploi après avoir exercé une activité indépendante au sens de l’article 44 peuvent également bénéficier de cette mesure pendant une durée de 6 mois au maximum. Les articles 31, 34 à 38 leur sont applicables.(15) 4 L’autorité compétente entreprend régulièrement, avec l’appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à disposition des chômeurs.(15) 5 Elle établit notamment une liste des entreprises susceptibles d’offrir de telles places et la porte à la connaissance des personnes concernées. (15)
 
 ###### Art. 31(9) Domiciliation <a id="art-31"></a>
 
@@ -227,7 +227,7 @@ Les prestations sont servies au bénéficiaire dès la fin du droit aux indemnit
 
 1 L’octroi de la mesure est subordonné à la production, avant la prise d'emploi, d’un contrat de travail à durée indéterminée. 2 Si l'employeur met un terme au contrat de travail avant la fin de la durée totale de la mesure au sens de l'article 35, il est tenu de restituer à l'Etat la participation au salaire reçue. Sont réservés les cas de résiliation immédiate du contrat de travail pour justes motifs au sens de l'article 337 du code des obligations. 3 Le chômeur doit en outre :
 
-- a) avoir épuisé son droit aux indemnités fédérales, au sens de l’article 30, alinéa 2; (14)
+- a) avoir épuisé son droit aux indemnités fédérales, au sens de l’article 30, alinéa 2; (15)
 - b) ne pas avoir bénéficié de prestations cantonales au sens de l’article 7, lettres b et c, de la présente loi au cours des 5 années précédant le dépôt de la demande;
 - c) être apte au placement;
 - d) ne pas avoir subi, pendant le délai-cadre d'indemnisation fédérale, de suspension du droit à l'indemnité de 31 jours et plus pour les motifs énumérés à l'article 30, alinéa 1, lettres c, d, e, f et g, de la loi fédérale;
@@ -320,7 +320,7 @@ La charge financière des programmes cantonaux d'emploi et de formation est assu
 
 ##### Art. 45D(12) Principe <a id="art-45d"></a>
 
-1 Un programme de création d'emplois sur le marché complémentaire de l'emploi est institué. 2 Il est destiné aux personnes qui ont épuisé leurs droits à l'assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses. 3 Ont épuisé leur droit aux indemnités fédérales, au sens de l'alinéa 2, les chômeurs qui ont épuisé leur droit ordinaire aux indemnités fédérales selon l'article 27, alinéas 2 à 4, de la loi fédérale même s'ils bénéficient d'une augmentation temporaire du nombre maximal de leurs indemnités journalières en vertu de l'article 27, alinéa 5, de la loi fédérale.(14) 4 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée. (14)
+1 Un programme de création d'emplois sur le marché complémentaire de l'emploi est institué. 2 Il est destiné aux personnes qui ont épuisé leurs droits à l'assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses. 3 Ont épuisé leur droit aux indemnités fédérales, au sens de l'alinéa 2, les chômeurs qui ont épuisé leur droit ordinaire aux indemnités fédérales selon l'article 27, alinéas 2 à 4, de la loi fédérale même s'ils bénéficient d'une augmentation temporaire du nombre maximal de leurs indemnités journalières en vertu de l'article 27, alinéa 5, de la loi fédérale.(15) 4 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée. (15)
 
 ##### Art. 45E(12) Organisation <a id="art-45e"></a>
 
@@ -338,7 +338,7 @@ La charge financière des programmes cantonaux d'emploi et de formation est assu
 
 ### Art. 46(11) Infractions au droit fédéral <a id="art-46"></a>
 
-1 L'autorité compétente prononce l'amende prévue à l'article 106 de la loi fédérale. 2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 L'autorité compétente prononce l'amende prévue à l'article 106 de la loi fédérale. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (14)
 
 ### Art. 47(11) Obtention indue de prestations <a id="art-47"></a>
 
@@ -346,7 +346,7 @@ La charge financière des programmes cantonaux d'emploi et de formation est assu
 
 ### Art. 48(11) Autres infractions au droit cantonal <a id="art-48"></a>
 
-1 Tout contrevenant à la présente loi ou à son règlement d’exécution sera puni d'une amende de 5 000 F au plus. 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue. 3 L'autorité cantonale compétente prononce l'amende. 4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Tout contrevenant à la présente loi ou à son règlement d’exécution sera puni d'une amende de 5 000 F au plus. 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue. 3 L'autorité cantonale compétente prononce l'amende. 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (14)
 
 ### Art. 48A(12) Suspension de prestations <a id="art-48a"></a>
 
@@ -369,7 +369,7 @@ La charge financière des programmes cantonaux d'emploi et de formation est assu
 
 #### Art. 49(8) Opposition et recours <a id="art-49"></a>
 
-1 Les décisions prises par les organes d'exécution de la loi fédérale et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours. 3 Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30 jours à partir de leur notification.
+1 Les décisions prises par les organes d'exécution de la loi fédérale et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours. 3 Les décisions sur opposition, ainsi que celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice, dans un délai de 30 jours à partir de leur notification.(16)
 
 ## Titre VI Dispositions diverses
 
@@ -455,6 +455,10 @@ n.t. : 30/1, 32/2b-c, 42/1c
 
 | 13. n. : 51/3 | 25.01.2008 | 08.04.2008 |
 |---|---|---|
-| 14. n. : (d. : 30/2-4 >> 30/3-5) 30/2, | 19.03.2010 | 18.05.2010 |
+| 14. n.t. : 46/2, 48/4 | 27.08.2009 | 01.01.2011 |
+| 15. n. : (d. : 30/2-4 >> 30/3-5) 30/2, | 19.03.2010 | 18.05.2010 |
 
 (d. : 45D/3 >> 45D/4) 45D/3; n.t. : 32/3a
+
+| 16. n.t. : 49/3 | 26.09.2010 | 01.01.2011 |
+|---|---|---|

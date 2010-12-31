@@ -4,7 +4,7 @@ nr: "M 1 10"
 title: "Loi d’application de la loi fédérale sur le droit foncier rural"
 short: "LaLDFR"
 link: "https://www.lexfind.ch/fe/de/tol/31215"
-version_date: "2009-02-10"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-05-14"
 source_format: "pdf"
@@ -68,11 +68,11 @@ Le morcellement d’immeubles situés partiellement en zone à bâtir doit tenir
 
 ### Art. 9 Commission foncière agricole <a id="art-9"></a>
 
-1 Le Conseil d’Etat nomme une commission foncière agricole, composée de 7 membres siégeant valablement à 5 (ci-après : commission). 2 Elle organise elle-même son bureau et élit son domicile. 3 Elle applique les règles générales fixées dans la loi sur la procédure administrative, du 12 septembre 1985. 4 Elle peut mandater des experts, notamment pour procéder aux expertises des immeubles à la valeur de rendement.
+1 Le Conseil d’Etat nomme une commission foncière agricole, composée de 7 membres siégeant valablement à 5 (ci-après : la commission). 2 Elle organise elle-même son bureau et élit son domicile. 3 Elle applique les règles générales fixées dans la loi sur la procédure administrative, du 12 septembre 1985. 4 Elle peut mandater des experts, notamment pour procéder aux expertises des immeubles à la valeur de rendement.
 
-### Art. 10 Compétences de la commission foncière agricole <a id="art-10"></a>
+### Art. 10 Compétences de la commission <a id="art-10"></a>
 
-La commission foncière agricole est compétente pour :
+La commission est compétente pour :
 
 - a) accorder les exceptions aux interdictions de partage matériel et de morcellement (art. 60 de la loi fédérale);
 - b) autoriser l’acquisition d’une entreprise ou d’un immeuble agricole (art. 61 à 65 de la loi fédérale);
@@ -93,7 +93,7 @@ Les experts visés à l’article 9, alinéa 4, remettent leur rapport à la com
 
 ### Art. 13 Voie de recours <a id="art-13"></a>
 
-Le Tribunal administratif est compétent pour connaître des recours formés contre les décisions de la commission foncière agricole.
+La chambre administrative de la Cour de justice (3) est compétente pour connaître des recours formés contre les décisions de la commission.
 
 ### Art. 14 Frais et émoluments <a id="art-14"></a>
 
@@ -120,3 +120,4 @@ Modifications :
 | 1. n. : 3A; n.t. : 7/1 | 18.03.2005 | 14.05.2005 |
 |---|---|---|
 | 2. n.t. : 3A | 05.12.2008 | 10.02.2009 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (13) | 01.01.2011 | 01.01.2011 |
