@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [162.621](162.621%20R%C3%A8glement%20d%E2%80%99organisation%20du%20Tribunal%20administratif%20%28ROr%20TA%29.md) | Règlement d’organisation du Tribunal administratif | ROr TA | 2004-11-01 | 2011-01-01 |
+| [162.621.3](162.621.3%20R%C3%A8glement%20concernant%20l%27organisation%20des%20comp%C3%A9tences%20juridictionnelles%20de%20la%20Cour%E2%80%A6%20%28ROr%20CALF%29.md) | Règlement concernant l'organisation des compétences juridictionnelles de la Cour des affaires de langue française du Tribunal administratif du canton de Berne | ROr CALF | 2011-01-01 | 2011-01-01 ([BE 19-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3371/pdf_file)) |
 | [162.622](162.622%20R%C3%A8glement%20de%20surveillance%20du%20Tribunal%20administratif%20%28RSurv%20TA%29.md) | Règlement de surveillance du Tribunal administratif | RSurv TA | 2011-01-01 | 2011-01-01 |
 | [162.624](162.624%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Commission%20des%20recours%20en%20mati%C3%A8re%20fiscale%20%28ROr%20CRF%29.md) | Règlement d’organisation de la Commission des recours en matière fiscale | ROr CRF | 2011-01-01 | 2011-01-01 |
 | [162.625](162.625%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Commission%20de%20recours%20contre%20les%20mesures%20administratives%E2%80%A6%20%28ROr%20CRMLCR%29.md) | Règlement d’organisation de la Commission de recours contre les mesures administratives prononcées en vertu de la loi sur la circulation routière | ROr CRMLCR | 2011-01-01 | 2011-01-01 |
