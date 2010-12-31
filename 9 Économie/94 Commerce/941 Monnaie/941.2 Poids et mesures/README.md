@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -12,8 +12,9 @@
 | [941.201](941.201%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20longueur%20%28OIMLo%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de longueur (OIMLo) | OIMLo | 2006-10-30 | 2006-10-30 ([RO 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Ordonnance%20sur%20les%20instruments%20de%20mesure%20%28OIMes%29.md) | Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes) | OIMes | 2006-10-30 | 2011-01-01 ([RO 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
 | [941.210.1](941.210.1%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20des%20%C3%A9missions%20sonores.md) | Ordonnance du DFJP du 24 septembre 2010 sur les instruments de mesure des émissions sonores |  | 2011-01-01 | 2011-01-01 ([RO 2010 4501](https://fedlex.data.admin.ch/eli/oc/2010/639)) |
+| [941.210.2](941.210.2%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20utilis%C3%A9s%20pour%20d%C3%A9terminer%20la%20teneur%20en%20alcool%E2%80%A6.md) | Ordonnance du DFJP du 5 octobre 2010 sur les instruments de mesure utilisés pour déterminer la teneur en alcool et la quantité d'alcool (Ordonnance sur la détermination d'alcool, OdA) | OdA | 2011-01-01 | 2011-01-01 ([RO 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.211](941.211%20Ordonnance%20du%20DFJP%20sur%20les%20mesures%20de%20volume.md) | Ordonnance du DFJP du 19 mars 2006 sur les mesures de volume |  | 2006-10-30 | 2006-10-30 ([RO 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
-| [941.212](941.212%20Ordonnance%20du%20DFJP%20sur%20les%20ensembles%20de%20mesurage%20et%20sur%20les%20instruments%20de%20mesure%20de%20liquides%E2%80%A6%20%28OILAE%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les ensembles de mesurage et sur les instruments de mesure de liquides autres que l'eau (OILAE) | OILAE | 2006-10-30 | 2006-10-30 ([RO 2006 1533](https://fedlex.data.admin.ch/eli/oc/2006/247)) |
+| [941.212](941.212%20Ordonnance%20du%20DFJP%20sur%20les%20ensembles%20de%20mesurage%20et%20sur%20les%20instruments%20de%20mesure%20de%20liquides%E2%80%A6%20%28OILAE%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les ensembles de mesurage et sur les instruments de mesure de liquides autres que l'eau (OILAE) | OILAE | 2006-10-30 | 2011-01-01 ([RO 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.213](941.213%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20pesage%20%C3%A0%20fonctionnement%20non%20automatique%20%28OIPNA%29.md) | Ordonnance du DFJP du 16 avril 2004 sur les instruments de pesage à fonctionnement non automatique (OIPNA) |  | 2004-05-01 | 2006-10-30 ([RO 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
 | [941.214](941.214%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20pesage%20%C3%A0%20fonctionnement%20automatique%20%28OIPA%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de pesage à fonctionnement automatique (OIPA) |  | 2006-10-30 | 2006-10-30 ([RO 2006 1545](https://fedlex.data.admin.ch/eli/oc/2006/248)) |
 | [941.215](941.215%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20radon.md) | Ordonnance du DFJP du 29 novembre 2008 sur les instruments de mesure de radon |  | 2009-07-01 | 2009-07-01 ([RO 2009 179](https://fedlex.data.admin.ch/eli/oc/2009/28)) |
