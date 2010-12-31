@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -348,7 +348,7 @@ Mode de procéder 1 Sur les listes de présentation transmises par le Conseil d�
 
 ##### Art. 40(26) Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-1 Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit. (76) Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(89), du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(89), du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat. (39) Budget 2 Les moyens nécessaires au fonctionnement du Grand Conseil et de son secrétariat général font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat. Le budget annuel du Grand Conseil et de son secrétariat général est préparé par le bureau.(76) La proposition du bureau est intégrée au projet de budget général de l’Etat et soumise à l’examen de la commission des finances selon la procédure habituelle. Assistant politique 3 Le budget comporte une somme destinée au versement d’une allocation forfaitaire annuelle, fixée par le bureau du Grand Conseil, à chaque groupe représenté au Grand Conseil qui justifie de l’engagement sous sa propre responsabilité d’un assistant politique non député chargé d’aider ses députés dans leur travail parlementaire.
+1 Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit. (76) Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(90), du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(90), du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat. (39) Budget 2 Les moyens nécessaires au fonctionnement du Grand Conseil et de son secrétariat général font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et selon la procédure de l'approbation du budget de l'Etat. Le budget annuel du Grand Conseil et de son secrétariat général est préparé par le bureau.(76) La proposition du bureau est intégrée au projet de budget général de l’Etat et soumise à l’examen de la commission des finances selon la procédure habituelle. Assistant politique 3 Le budget comporte une somme destinée au versement d’une allocation forfaitaire annuelle, fixée par le bureau du Grand Conseil, à chaque groupe représenté au Grand Conseil qui justifie de l’engagement sous sa propre responsabilité d’un assistant politique non député chargé d’aider ses députés dans leur travail parlementaire.
 
 ### Chapitre X Secrétariat général du Grand Conseil(76)
 
@@ -537,9 +537,9 @@ Avant que le Grand Conseil en ait été formellement saisi, le Conseil d’Etat 
 
 ### Chapitre I Règles générales de délibération
 
-#### Art. 69 Liberté d’expression <a id="art-69"></a>
+#### Art. 69(87) Poursuites à raison de propos tenus devant le Grand Conseil <a id="art-69"></a>
 
-1 Les députés et les conseillers d’Etat ne peuvent être traduits devant les tribunaux à raison des paroles qu’ils prononcent ou des écrits qu’ils produisent devant le Grand Conseil ou l’une de ses commissions. 2 A la demande du procureur général, cette immunité peut toutefois être levée par une décision du Grand Conseil, si une atteinte grave a été portée à l’honneur d’autrui. 3 La décision du Grand Conseil doit être prise à la majorité absolue et sur présentation d’un rapport de la commission législative qui aura notamment entendu celui qui fait l’objet de la demande de levée d’immunité.
+La loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009, fixe les conditions auxquelles les députés, les conseillers d'Etat et les magistrats du pouvoir judiciaire peuvent être poursuivis pénalement à raison de propos tenus ou d'écrits produits devant le Grand Conseil ou l'une de ses commissions.
 
 #### Art. 70 Mode d’expression <a id="art-70"></a>
 
@@ -712,7 +712,7 @@ L’exclusion peut en outre être prononcée par le bureau pour une ou plusieurs
 - 6. Rapports divers : – rapports divers, – rapports du Conseil d’Etat sur les divers objets;
 - 7. Interpellations : – réponses du Conseil d’Etat aux interpellations en suspens, – développement des interpellations, – répliques de députés à la suite de réponses écrites du Conseil d’Etat aux interpellations.
 
-2 Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à certains objets traités en débat organisé, en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(88)
+2 Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à certains objets traités en débat organisé, en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(89)
 
 #### Art. 96 Publication dans la Feuille d’avis officielle <a id="art-96"></a>
 
@@ -720,7 +720,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 #### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(88) 4 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une année.(88) 5 Le bureau peut fixer l’heure du débat.(88)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(89) 4 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une année.(89) 5 Le bureau peut fixer l’heure du débat.(89)
 
 #### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -772,9 +772,8 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 107(19) Documents requis <a id="art-107"></a>
 
-1 Les candidatures aux diverses élections doivent être accompagnées d’un curriculum vitae. 2 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 60 de la loi sur l’organisation judiciaire, du 22 novembre 1941, soit :
+1 Les candidatures aux diverses élections doivent être accompagnées d’un curriculum vitae. 2 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :(91) a) un certificat de bonne vie et mœurs;
 
-- a) un certificat de bonne vie et mœurs;
 - b) une attestation de l’office des poursuites et faillites;
 - c) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite.
 
@@ -794,7 +793,7 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 110 Distribution et dépouillement <a id="art-110"></a>
 
-Dès que les députés ont rejoint leurs places respectives, les huissiers distribuent les bulletins. Les scrutateurs procèdent ensuite au dépouillement, sous la présidence d'un des membres du bureau, qui dispose à cet effet du secrétariat général du Grand Conseil.(76)
+Dès que les députés ont rejoint leurs places respectives, les huissiers distribuent les bulletins. Les scrutateurs procèdent ensuite au dépouillement, sous la présidence d'un des membres du bureau, qui dispose àcet effet du secrétariat général du Grand Conseil.(76)
 
 #### Art. 111 Contrôle <a id="art-111"></a>
 
@@ -932,17 +931,17 @@ Approbation Lorsqu’un projet de loi porte :
 - a) approbation d’un texte annexé, l’assemblée vote séparément sur chacun des articles de ce texte avant de statuer sur l’article approuvant l’annexe; Ratification
 - b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
 
-##### Section 2(87) Budget et comptes
+##### Section 2(88) Budget et comptes
 
-###### Art. 137(87) Débat sur le budget <a id="art-137"></a>
+###### Art. 137(88) Débat sur le budget <a id="art-137"></a>
 
 Premier débat 1 Le premier débat porte sur la prise en considération de la loi établissant le budget administratif de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, chaque chapitre et chaque sous-chapitre du projet de budget sont appelés, puis l’ensemble du chapitre est mis aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque chapitre du projet de budget est appelé, ainsi que les annexes. 6 Seuls les chapitres faisant l’objet d’un amendement sont mis aux voix. Les autres sont considérés comme adoptés sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget administratif de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
 
-###### Art. 138(87) Débat sur les comptes <a id="art-138"></a>
+###### Art. 138(88) Débat sur les comptes <a id="art-138"></a>
 
 Premier débat 1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Deuxième débat 2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers. 3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Troisième débat 4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
 
-###### Art. 139(87) <a id="art-139"></a>
+###### Art. 139(88) <a id="art-139"></a>
 
 #### Section 3 Projet préparé sans l’intermédiaire du Conseil d’Etat
 
@@ -1498,7 +1497,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 ##### Art. 210 Significations des décisions <a id="art-210"></a>
 
-1 Dans un délai de 48 heures à compter de la date des décisions, celles-ci, revêtues du sceau du Grand Conseil, sont signifiées au condamné et, le cas échéant, à l’auteur du recours. 2 Une expédition en est simultanément transmise au procureur général, qui en assure l’exécution dans le plus bref délai.
+1 Dans un délai de 48 heures à compter de la date des décisions, celles-ci, revêtues du sceau du Grand Conseil, sont signifiées au condamné et, le cas échéant, à l’auteur du recours. 2 Une expédition en est simultanément transmise au Ministère public, qui en assure l’exécution dans le plus bref délai. (91)
 
 ##### Art. 211 Tableau <a id="art-211"></a>
 
@@ -1597,7 +1596,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 - a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
-- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du tribunal de la jeunesse.
+- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
 
 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
@@ -1623,7 +1622,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 - b) les objets relatifs à la Genève internationale, à l’aide humanitaire et au développement ainsi qu’aux prises de position sur un sujet international;
 - c) les objets relatifs à la collaboration intercantonale et transfrontalière. (69)
 
-3 Cette commission exerce les tâches confiées dans chaque canton à la commission des affaires extérieures au sens de la convention relative à la négociation, à la ratification, à l’exécution et à la modification des conventions intercantonales et des traités des cantons avec l’étranger, du 9 mars 2001.(69) 4 La délégation genevoise à la commission interparlementaire prévue à l'article 5 de la convention citée à l'alinéa 3 du présent article comprend au moins 2 membres de la commission.(69) 5 Pour les conventions qui ne sont pas soumises à l'application de la convention précitée :
+3 Cette commission exerce les tâches confiées dans chaque canton à la commission des affaires extérieures au sens de la convention relative à la participation des parlements cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécution et de la modification des conventions intercantonales et des traités des cantons avec l’étranger, du 5 mars 2010.(92) 4 La délégation genevoise à la commission interparlementaire prévue à l’article 9 de la convention citée à l’alinéa 3 comprend au moins 2 membres de la commission. (92) 5 Pour les conventions qui ne sont pas soumises à l'application de la convention précitée :
 
 - a) la commission est consultée par le Conseil d'Etat sur les lignes directrices du mandat de négociation avant qu'il ne les arrête ou les modifie;
 - b) la commission peut prendre position ou y renoncer dans un délai suffisant fixé par le Conseil d'Etat sur le résultat des négociations, avant la signature de la convention intercantonale ou du traité;
@@ -1881,8 +1880,14 @@ Modifications :
 
 86\. a. : 89/2 22.01.2009 31.10.2009
 
-87\. n.t. : section 2 du chap. VII du titre III, 137, 138; 17.12.2009 16.02.2010 a. : 139
+87\. n.t. : 69 27.08.2009 01.01.2011
 
-88\. n. : (d. : 97/4 >> 97/5) 97/4; 19.03.2010 18.05.2010 n.t. : 95/3, 97/3
+88\. n.t. : section 2 du chap. VII du titre III, 137, 138; 17.12.2009 16.02.2010 a. : 139
 
-89\. n.t. : rectification selon 7C/1, B 2 05 (40/1) 31.08.2010 31.08.2010
+89\. n. : (d. : 97/4 >> 97/5) 97/4; 19.03.2010 18.05.2010 n.t. : 95/3, 97/3
+
+90\. n.t. : rectification selon 7C/1, B 2 05 (40/1) 31.08.2010 31.08.2010
+
+91\. n.t. : 107/2 phr. 1, 210/2, 228A/3c 26.09.2010 01.01.2011
+
+92\. n.t. : 230A/3, 230A/4 15.10.2010 14.12.2010

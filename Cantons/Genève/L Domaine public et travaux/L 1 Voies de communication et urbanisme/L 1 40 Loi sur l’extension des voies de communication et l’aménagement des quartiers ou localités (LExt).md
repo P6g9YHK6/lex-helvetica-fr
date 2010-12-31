@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2010-08-05"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -135,7 +135,7 @@ Tout projet de plan d’utilisation du sol et son règlement d’application doi
 
 #### Art. 15F(15) <a id="art-15f"></a>
 
-1 Les plans d’utilisation du sol et leurs règlements d’application sont susceptibles d’un recours dans les 30 jours, dès la publication de l’arrêté d’approbation du Conseil d’Etat dans la Feuille d’avis officielle, auprès du Tribunal administratif.(19) 2 A qualité pour recourir quiconque est atteint par le plan ou le règlement d’application et a un intérêt digne de protection à ce qu’il soit annulé ou modifié. Les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites ont qualité pour recourir. Ont également qualité pour recourir les associations qui, aux termes de leurs statuts, se vouent par pur idéal au moins depuis 3 ans à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites.(24)
+1 Les plans d’utilisation du sol et leurs règlements d’application sont susceptibles d’un recours dans les 30 jours, dès la publication de l’arrêté d’approbation du Conseil d’Etat dans la Feuille d’avis officielle, auprès de la chambre administrative de la Cour de justice(37).(19) 2 A qualité pour recourir quiconque est atteint par le plan ou le règlement d’application et a un intérêt digne de protection à ce qu’il soit annulé ou modifié. Les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites ont qualité pour recourir. Ont également qualité pour recourir les associations qui, aux termes de leurs statuts, se vouent par pur idéal au moins depuis 3 ans à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement, des monuments, de la nature et des sites.(24)
 
 #### Art. 15G(15) <a id="art-15g"></a>
 
@@ -147,31 +147,29 @@ Tout projet de plan d’utilisation du sol et son règlement d’application doi
 
 Les rues et les routes prévues par les plans localisés de quartier et d’extension sont classées en conformité des dispositions légales sur les routes, au fur et à mesure que leur exécution est décrétée.
 
-### Art. 17(28) <a id="art-17"></a>
+### [Art. 17, 18](28)
 
-### Art. 18(28) <a id="art-18"></a>
-
-### Art. 19 <a id="art-19"></a>
+#### Art. 19 <a id="art-19"></a>
 
 1 Lorsque l’Etat ou les communes décident l’exécution de partie des travaux prévus par les plans localisés de quartier ou d’extension, les propriétaires qui bénéficient de ces travaux sont appelés à contribuer à leur exécution.(15) 2 La contribution du propriétaire de chaque immeuble intéressé est égale à la moitié de la plus-value directe que lui donne l’exécution du travail en prenant comme base la valeur de l’immeuble à l’époque où cette exécution est entreprise. Elle est fixée, à dire d’expert, dès l’achèvement de la voie ou, si le sectionnement est décidé, de la section de voie exécutée. 3 Si l’ensemble des contributions dépasse le coût total du travail, il est fait une réduction proportionnelle sur chacune d’elles. Le coût du travail comprend les sommes à verser pour l’acquisition de gré à gré ou pour l’expropriation des immeubles et toutes les autres dépenses incombant à l’Etat ou aux communes du fait de la création ou de l’élargissement des voies projetées.
 
-### Art. 20 <a id="art-20"></a>
+#### Art. 20 <a id="art-20"></a>
 
 1 Avant de commencer les travaux, l’administration compétente détermine les limites de la zone qui bénéficie de l’opération projetée. Elle dépose le plan de cette zone, ainsi que le tableau de contribution de plus-value dans les mairies des communes respectives pendant 30 jours au moins. 2 Elle avise en même temps les propriétaires intéressés du dépôt du plan et du tableau des contributions. 3 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (16) 4 Ils peuvent les exercer pendant les 30 jours qui s’écoulent après le terme du dépôt des plans. 5 Pour tous les propriétaires qui n’ont pas formulé d’opposition dans les délais prévus par la loi, le plan de zone et le tableau de contribution deviennent définitifs à l’expiration du délai de recours.
 
-### Art. 21 <a id="art-21"></a>
+#### Art. 21 <a id="art-21"></a>
 
-1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20. 2 L’inscription de cette hypothèque légale au registre foncier est requise par le département (33). Cette hypothèque est en premier rang, conformément à l’article 80 de la loi d’application du code civil et du code des obligations, du 7 mai 1981.(12)
+1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20. 2 L’inscription de cette hypothèque légale au registre foncier est requise par le département. Cette hypothèque est en premier rang conformément à l’article 160 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(36)
 
-### Art. 22 <a id="art-22"></a>
+#### Art. 22 <a id="art-22"></a>
 
 Il y a compensation à due concurrence entre l’indemnité d’expropriation et la contribution de plus-value due par le propriétaire exproprié.
 
-### Art. 23(16) <a id="art-23"></a>
+#### Art. 23(16) <a id="art-23"></a>
 
 Les contributions prévues à l’article 19 sont recouvrées auprès des intéressés par un bordereau qu’envoie le département compétent. Il peut être recouru contre ce bordereau conformément aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Lorsque le bordereau est définitif, son recouvrement est poursuivi comme en matière d’impôts.
 
-### Art. 24 <a id="art-24"></a>
+#### Art. 24 <a id="art-24"></a>
 
 1 Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de voie exécutée. Elle sont exigibles, en capital et intérêts, comme suit :
 
@@ -306,3 +304,5 @@ n.t. : 3/3, 3/11-12
 |---|---|---|
 | 34. n. : 3/1f; n.t. : 3/5 | 07.03.2010 | 05.08.2010 |
 | 35. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 18.05.2010 | 18.05.2010 |
+| 36. n.t. : 21/2 | 28.11.2010 | 01.01.2011 |
+| 37. n.t. : rectification selon 7C/1, B 2 05 (15F/1) | 01.01.2011 | 01.01.2011 |

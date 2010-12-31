@@ -4,7 +4,7 @@ nr: "J 2 05"
 title: "Loi sur le service de l’emploi et la location de services"
 short: "LSELS"
 link: "https://www.lexfind.ch/fe/de/tol/31129"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -27,7 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Le service de l’emploi, la location de services, les licenciements collectifs et fermetures d’entreprises sont réglés par :
 
 - a) la loi fédérale sur le service de l’emploi et la location de services, du 6 octobre 1989 (ci-après : la loi fédérale);
-- b) les articles 335 d et suivants du code des obligations.
+- b) les articles 335d et suivants du code des obligations.
 
 ### Art. 2 Compétence <a id="art-2"></a>
 
@@ -37,7 +37,7 @@ Le Conseil d’Etat désigne l’autorité cantonale compétente (ci-après : l�
 
 ### Art. 3 Autorisation <a id="art-3"></a>
 
-1 Une autorisation est nécessaire pour effectuer du placement privé ou de la location de services selon les prescriptions de la loi fédérale sur le service de l’emploi et la location de services, du 6 octobre 1989 (ci-après : loi fédérale). 2 L’autorisation est délivrée par l’autorité compétente pour une durée illimitée.
+1 Une autorisation est nécessaire pour effectuer du placement privé ou de la location de services selon les prescriptions de la loi fédérale. 2 L’autorisation est délivrée par l’autorité compétente pour une durée illimitée.
 
 ### Art. 4 Surveillance et contrôle <a id="art-4"></a>
 
@@ -57,13 +57,7 @@ Le Conseil d’Etat désigne l’autorité cantonale compétente pour régler le
 
 ### Art. 8(1) <a id="art-8"></a>
 
-### Art. 9 Litiges <a id="art-9"></a>
-
-La procédure applicable aux litiges opposant le placeur au demandeur d’emploi ainsi qu’au sujet du contrat de placement est régie par les articles 337 à 346 de la loi de procédure civile genevoise, du 10 avril 1987.
-
-### Art. 10(5) <a id="art-10"></a>
-
-La procédure applicable aux litiges opposant le bailleur de services au travailleur ainsi qu'au sujet du contrat de travail est régie par la loi genevoise sur la juridiction des prud'hommes, du 25 février 1999.
+### [Art. 9, 10](11)
 
 ## Chapitre III Service public de l’emploi
 
@@ -97,7 +91,8 @@ Le conseil se réunit chaque fois que le besoin s’en fait ressentir.
 
 - a) la commission tripartite pour l'économie chargée de donner des préavis, notamment pour toutes les demandes d'octroi d'autorisation de travail pour étrangers;
 - b) la commission de réinsertion professionnelle chargée de promouvoir les mesures propres à faciliter la réinsertion des chômeurs dans la vie professionnelle; (8)
-- c) la commission des mesures d’accompagnement chargée d’instruire les plaintes ou questions qui lui sont transmises par le conseil de surveillance. (9)
+- c) la commission des mesures d’accompagnement chargée d’instruire les plaintes ou questions qui lui sont transmises par le conseil de surveillance; (10)
+- d) la commission pour la surveillance des marchés publics chargée de coordonner les actions à entreprendre en cas de violation importante des conditions de travail ou de salaire par des entreprises actives sur des marchés publics.(12)
 
 3 Le règlement d’exécution précise la composition et les compétences des commissions et des sous-commissions.
 
@@ -144,7 +139,7 @@ L’autorité compétente tient à jour un fichier des postes de travail à pour
 
 ##### Art. 24(3) Obligation de notifier <a id="art-24"></a>
 
-1 Dans les cas prévus aux articles 335 d et suivants du code des obligations, l’employeur doit en outre notifier par écrit à l’autorité compétente tout projet de licenciement collectif. Contenu 2 Cette notification, dont une copie est transmise à la représentation des travailleurs ou, à défaut, aux travailleurs, comprend les résultats de la consultation des travailleurs et tous les renseignements utiles concernant le projet de licenciement collectif.
+1 Dans les cas prévus aux articles 335d et suivants du code des obligations, l’employeur doit en outre notifier par écrit à l’autorité compétente tout projet de licenciement collectif. Contenu 2 Cette notification, dont une copie est transmise à la représentation des travailleurs ou, à défaut, aux travailleurs, comprend les résultats de la consultation des travailleurs et tous les renseignements utiles concernant le projet de licenciement collectif.
 
 ##### Art. 24A(3) Renseignements utiles <a id="art-24a"></a>
 
@@ -172,11 +167,11 @@ En cas de non-respect de la procédure, notamment en l’absence de consultation
 
 ##### Art. 27(7) Infractions au droit fédéral <a id="art-27"></a>
 
-1 L'autorité compétente prononce l'amende prévue à l'article 39 de la loi fédérale. 2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 L'autorité compétente prononce l'amende prévue à l'article 39 de la loi fédérale. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
 
 ##### Art. 28 Infractions au droit cantonal <a id="art-28"></a>
 
-1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende de 5 000 F au maximum. 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.(7) 3 L'autorité compétente prononce l'amende.(7) 4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (7)
+1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende de 5 000 F au maximum. 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.(7) 3 L'autorité compétente prononce l'amende.(7) 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -221,4 +216,6 @@ chap. III en 3 sections du nouveau chap. IIIA; n. : 12/1 phr. 3, 12/2f, chap. II
 | 6. n.t. : 12 | 12.03.2004 | 15.05.2004 |
 | 7. n. : 28/3-4; n.t. : 27, 28/2 | 17.11.2006 | 27.01.2007 |
 | 8. n.t. : 16/2 | 25.01.2008 | 08.04.2008 |
-| 9. n. : 16/2c; a. : 12/4 | 02.07.2010 | 31.08.2010 |
+| 9. n.t. : 27/2, 28/4 | 27.08.2009 | 01.01.2011 |
+| 10. n. : 16/2c; a. : 12/4 | 02.07.2010 | 31.08.2010 |
+| 11. a. : 9, 10 | 28.11.2010 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -371,7 +371,7 @@ Lorsque la déclaration de succession a été remise ou que les délais impartis
 
 ### Art. 45 Mise sous scellés <a id="art-45"></a>
 
-1 Le directeur de l’administration de l’enregistrement et du timbre peut, s’il y a lieu de craindre la disparition d’éléments de la succession, faire procéder à la mise sous scellés immédiate des biens à inventorier. 2 Les scellés sont apposés conformément aux dispositions des articles 481 et suivants de la loi de procédure civile. (15)
+1 Le directeur de l’administration de l’enregistrement et du timbre peut, s’il y a lieu de craindre la disparition d’éléments de la succession, faire procéder à la mise sous scellés immédiate des biens à inventorier. 2 Les scellés sont apposés conformément aux dispositions des articles 58 à 68 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(35)
 
 ### Art. 46(26) <a id="art-46"></a>
 
@@ -385,9 +385,9 @@ Lorsque la déclaration de succession a été remise ou que les délais impartis
 
 2 Les dispositions du présent article sont également applicables aux assurances et rentes passibles de droits en vertu de la présente loi. 3 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement et du timbre et rend ceux qui l’ont fait solidairement responsables des droits, intérêts, amendes, frais et émoluments dont le recouvrement s’opère comme à l’égard de tout débiteur de droits de succession.(4)
 
-### Art. 48(12) Hypothèque légale <a id="art-48"></a>
+### Art. 48(35) Hypothèque légale <a id="art-48"></a>
 
-Les droits de succession sont au bénéfice d’une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l’article 80 de la loi d’application du code civil et du code des obligations.
+Les droits de succession sont au bénéfice d'une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l'article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 
 ## Titre VIII Pénalités
 
@@ -414,7 +414,7 @@ Celui qui, tenu par la présente loi de déposer une déclaration de succession,
 
 ### Art. 52 Poursuite pénale <a id="art-52"></a>
 
-1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut en outre être puni de l'amende. (28) 2 (28) 3 (28) 4 (28) 5 La complicité est punissable.(28) 6 Ces dispositions s’appliquent également aux représentants mentionnés à l’article 53, alinéa 2. 7 (28) 8 Le département des finances(21) adresse la plainte au procureur général qui décide de la poursuite pénale. 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés.(32) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
+1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut en outre être puni de l'amende. (28) 2 (28) 3 (28) 4 (28) 5 La complicité est punissable.(28) 6 Ces dispositions s’appliquent également aux représentants mentionnés à l’article 53, alinéa 2. 7 (28) 8 Le département des finances dénonce les faits au Ministère public, qui décide de la poursuite pénale. (34) 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés.(32) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
 
 ## Titre IX Paiement et recouvrement
 
@@ -486,17 +486,17 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 1 En cas de contestation en matière d’assujettissement, l’administration de l’enregistrement et du timbre peut, même avant l’expiration du délai prévu pour le dépôt de la déclaration de succession, notifier sa décision aux ayants droit; celle-ci a force exécutoire. 2 Cette notification mentionne qu’elle peut être l’objet d’une réclamation ou d’un recours en application du droit cantonal, fédéral ou international.
 
-### Art. 67(5) Recours ordinaire à la commission cantonale de recours en matière administrative (32) <a id="art-67"></a>
+### Art. 67(5) Recours ordinaire au Tribunal administratif de première instance (36) <a id="art-67"></a>
 
-1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financesauprès de la commission cantonale de recours en matière administrative, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(32) Paiement partiel 2 Le montant non contesté des droits de succession doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau.
+1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financesauprès du Tribunal administratif de première instance(36), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (32) Paiement partiel 2 Le montant non contesté des droits de succession doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau.
 
-### Art. 68 Recours au Tribunal administratif <a id="art-68"></a>
+### Art. 68 Recours à la chambre administrative de la Cour de justice (36) <a id="art-68"></a>
 
-1 En cas de recours au Tribunal administratif contre la décision de la commission de recours en matière administrative, si le débiteur ou l'ayant droit n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(32) 2 Ce jugement est immédiatement exécutoire.(24) 3 Si, lors du jugement sur le recours, la somme qui n’a pas été contestée par le débiteur ou l’ayant droit est reconnue manifestement trop faible, celui-ci est passible de l’amende prévue par les articles 41 à 46 et 49 de la loi de procédure civile.(24)
+1 En cas de recours à la chambre administrative de la Cour de justice (36) contre la décision du Tribunal administratif de première instance (36), si le débiteur ou l'ayant droit n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(32) 2 Ce jugement est immédiatement exécutoire.(24)
 
 ### Art. 69 Remise exceptionnelle <a id="art-69"></a>
 
-1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(31) Procédure 2 La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les trente jours de la date où le bordereau est devenu définitif. 3 Elle est adressée au département des finances, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives. (31) 4 Les décisions du département des finances ouvrent les mêmes voies de droit que les décisions de taxation. (31)
+1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(31) Procédure 2 La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où le bordereau est devenu définitif. 3 Elle est adressée au département des finances, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives. (31) 4 Les décisions du département des finances ouvrent les mêmes voies de droit que les décisions de taxation. (31)
 
 ### Art. 70 Restitution des droits <a id="art-70"></a>
 
@@ -512,7 +512,7 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 ### Art. 71 Computation des délais <a id="art-71"></a>
 
-1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour. 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court. 3 S’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois. 4 Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant. (4) 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi et 33 de la loi de procédure civile, du 10 avril 1987.(26)
+1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour. 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court. 3 S’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois. 4 Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant. (4) 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent.(35)
 
 ### Art. 72 Prolongation de délais <a id="art-72"></a>
 
@@ -621,3 +621,9 @@ a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat 20
 32\. n.t. : 52/9, 67 (note), 67/1, 68/1, 72/4; 18.09.2008 01.01.2009 a. : 42/2, 72/2
 
 33\. n. : (d. : 6/2 >> 6/3) 6/2; 27.09.2009 01.01.2010 n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
+
+34\. n.t. : 52/8 26.09.2010 01.01.2011
+
+35\. n.t. : 45/2, 48, 71/5; a. : 68/3 28.11.2010 01.01.2011
+
+36\. n.t. : rectification selon 7C/1, B 2 05 (67 (note), 67/1, 68 (note), 68/1) 01.01.2011 01.01.2011
