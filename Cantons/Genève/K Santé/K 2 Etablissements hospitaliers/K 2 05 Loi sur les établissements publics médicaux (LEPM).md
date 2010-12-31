@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -59,7 +59,7 @@ Les établissements publics médicaux (ci-après : établissements) sont les sui
 
 #### Art. 5 Statut juridique <a id="art-5"></a>
 
-1 Les établissements mentionnés à l’article 1 sont des établissements de droit public dotés de la personnalité juridique. 2 Ils sont responsables des actes commis par leurs employés dans l’exercice de leur activité, même s’il s’agit d’un membre du personnel nommé ou employé par l’Etat de Genève. (8) La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, s’applique.(11) 3 Ils sont placés sous la surveillance et le contrôle du Conseil d’Etat, et plus spécialement du département auquel ressortit la santé publique (ci-après : département). Les compétences du département de l’instruction publique, de la culture et du sport(33) en matière d’enseignement et de recherche sont réservées. 4 Les budgets, les comptes rendus, les tarifs d’hospitalisation et ceux des soins et des prestations médico-ambulatoires, la nomination et la révocation des employés principaux, les règlements internes et statut du personnel doivent être approuvés par le Conseil d’Etat.(8) 5 Le Conseil d’Etat dresse la liste des employés principaux.
+1 Les établissements mentionnés à l’article 1 sont des établissements de droit public dotés de la personnalité juridique. 2 Ils sont responsables des actes commis par leurs employés dans l’exercice de leur activité, même s’il s’agit d’un membre du personnel nommé ou employé par l’Etat de Genève. (8) La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, s’applique.(11) 3 Ils sont placés sous la surveillance et le contrôle du Conseil d’Etat, et plus spécialement du département auquel ressortit la santé publique (ci-après : département). Les compétences du département de l’instruction publique, de la culture et du sport(34) en matière d’enseignement et de recherche sont réservées. 4 Les budgets, les comptes rendus, les tarifs d’hospitalisation et ceux des soins et des prestations médico-ambulatoires, la nomination et la révocation des employés principaux, les règlements internes et statut du personnel doivent être approuvés par le Conseil d’Etat.(8) 5 Le Conseil d’Etat dresse la liste des employés principaux.
 
 #### Art. 6(19) Conseils d’administration <a id="art-6"></a>
 
@@ -94,7 +94,7 @@ Les établissements publics médicaux (ci-après : établissements) sont les sui
 
 #### Art. 9(25) Secret de fonction <a id="art-9"></a>
 
-1 Les conseils d’administration, les directeurs et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal.(30) 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(34), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les limites nécessaires à l’administration des soins et à leur facturation. 4 L’obligation de garder le secret subsiste après la cessation des rapports de service. 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 9 L’accès des personnes soignées dans un établissement public médical aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006.(30)
+1 Les conseils d’administration, les directeurs et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal.(30) 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(35), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les limites nécessaires à l’administration des soins et à leur facturation. 4 L’obligation de garder le secret subsiste après la cessation des rapports de service. 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 7 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (32) 8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 9 L’accès des personnes soignées dans un établissement public médical aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006.(30)
 
 #### Art. 9A(30) Secret professionnel <a id="art-9a"></a>
 
@@ -112,7 +112,7 @@ Les établissements publics médicaux appliquent les dispositions de la loi sur 
 
 #### Art. 11 Limite d’âge <a id="art-11"></a>
 
-1 La limite d’âge des membres du personnel des établissements est fixée à 65 ans. 2 Afin de conserver la collaboration d'un membre de leur personnel difficilement remplaçable à brève échéance, et avec son accord, les conseils d'administration peuvent autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.(32) 3 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, de l’Université de Genève et sont soumis aux dispositions de la loi sur l’université, du 13 juin 2008.(32)
+1 La limite d’âge des membres du personnel des établissements est fixée à 65 ans. 2 Afin de conserver la collaboration d'un membre de leur personnel difficilement remplaçable à brève échéance, et avec son accord, les conseils d'administration peuvent autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.(33) 3 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, de l’Université de Genève et sont soumis aux dispositions de la loi sur l’université, du 13 juin 2008.(33)
 
 #### Art. 11A(3) Pratique privée <a id="art-11a"></a>
 
@@ -134,7 +134,7 @@ Bénéficiaires(22) 1 En dérogation au principe énoncé à l’article 10, ali
 2 Les ressources des établissements se composent :
 
 - a) du produit de la facturation des frais relatifs aux services dispensés;
-- b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (33);
+- b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
 - c) des revenus du patrimoine;
 - d) d’une subvention d’exploitation et d’une subvention d’investissement fixées chaque année par le Grand Conseil dans le cadre de la loi sur les dépenses et les recettes du canton de Genève.
 
@@ -220,7 +220,7 @@ La responsabilité des questions médicales incombe, sous l’autorité du direc
 
 #### Art. 21A bis(26) Médecins chefs de service <a id="art-21abis"></a>
 
-1 Les médecins chefs de service sont engagés par le conseil d'administration avec l'approbation du Conseil d'Etat, sous réserve des alinéas 3, 4, 5 et 6 ci-dessous. 2 Le règlement des services médicaux règle les modalités d'engagement en cas de promotion interne. 3 Les médecins chefs de service exerçant simultanément une fonction universitaire sont également soumis aux dispositions de la loi sur l’université, du 13 juin 2008; le règlement du Conseil d’Etat prévu par l’article 38 de cette loi institue une commission de coordination et d’arbitrage en cas de divergence entre le rectorat et le conseil d’administration.(31) 4 A titre exceptionnel et sur proposition du conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université n'envisage pas la création d'un poste professoral. 5 Les médecins chefs de service sont engagés pour un premier mandat de trois ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997, est applicable pour le surplus. 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie conjointement par les Hôpitaux universitaires de Genève et par l'université. 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. 8 L'université est consultée par les Hôpitaux universitaires de Genève avant toute résiliation de rapports de service d'un médecin chef de service exerçant simultanément une fonction universitaire. 9 La cessation de l'activité professorale entraîne d'office celle de l'exercice des fonctions hospitalières correspondantes. 10 La cessation des fonctions hospitalières entraîne d'office celle de l'exercice des fonctions professorales correspondantes.
+1 Les médecins chefs de service sont engagés par le conseil d'administration avec l'approbation du Conseil d'Etat, sous réserve des alinéas 3, 4, 5 et 6 ci-dessous. 2 Le règlement des services médicaux règle les modalités d'engagement en cas de promotion interne. 3 Les médecins chefs de service exerçant simultanément une fonction universitaire sont également soumis aux dispositions de la loi sur l’université, du 13 juin 2008; le règlement du Conseil d’Etat prévu par l’article 38 de cette loi institue une commission de coordination et d’arbitrage en cas de divergence entre le rectorat et le conseil d’administration.(31) 4 A titre exceptionnel et sur proposition du conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université n'envisage pas la création d'un poste professoral. 5 Les médecins chefs de service sont engagés pour un premier mandat de 3 ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(35), du 4 décembre 1997, est applicable pour le surplus. 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie conjointement par les Hôpitaux universitaires de Genève et par l'université. 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. 8 L'université est consultée par les Hôpitaux universitaires de Genève avant toute résiliation de rapports de service d'un médecin chef de service exerçant simultanément une fonction universitaire. 9 La cessation de l'activité professorale entraîne d'office celle de l'exercice des fonctions hospitalières correspondantes. 10 La cessation des fonctions hospitalières entraîne d'office celle de l'exercice des fonctions professorales correspondantes.
 
 #### Art. 21B(19) Services d’appui <a id="art-21b"></a>
 
@@ -329,25 +329,21 @@ n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1-2, 17A/1a, 17A/4-5, 17C/1-3, 17C/5, 17E, chap
 | 20. n.t. : 17A/5 | 23.03.1995 | 13.05.1995 |
 |---|---|---|
 | 21. n.t. : 17C/6 | 14.09.1995 | 11.11.1995 |
-| 22. n. : 11B; n.t. : 11/A (note) | 21.02.19976 | 12.04.1997 |
-
-11
-
-| 23. n. : 2/2e | 21.01.200026 | 18.03.2000 |
-|---|---|---|
+| 22. n. : 11B; n.t. : 11/A (note) | 21.02.1997 | 12.04.1997 |
+| 23. n. : 2/2e | 21.01.2000 | 18.03.2000 |
 | 24. n. : 17E/2; | 11.05.2001 | 01.09.2001 |
 
 n.t. : 10A, 17A/1c, 17C/1, 17C/6; a. : 11A/4
 
 | 25. n.t. : 9 | 05.10.2001 | 01.03.2002 |
 |---|---|---|
-| 26. n. : 21A bis; a. : 21A/2 | 25.10.200239 | 01.01.2003 |
+| 26. n. : 21A bis; a. : 21A/2 | 25.10.2002 | 01.01.2003 |
 | 27. n.t. : 6/4 | 18.03.2005 | 14.05.2005 |
 | 28. n. : (d. : 20/2-6 >> 20/3-7) 20/2; | 15.12.2005 | 14.02.2006 |
 
 n.t. : 20/1a
 
-| 29. n.t. : rectification selon 7C/1, B 2 05 (17B) | 28.02.200652 | 28.02.2006 |
+| 29. n.t. : rectification selon 7C/1, B 2 05 (17B) | 28.02.2006 | 28.02.2006 |
 |---|---|---|
 | 30. n. : 9A; | 07.04.2006 | 01.09.2006 |
 
@@ -355,6 +351,7 @@ n.t. : 9/1, 9/9, 10A, 17; a. : chap. VIII, 17A-17E
 
 | 31. n.t. : 11/2, 21A bis/3 | 13.06.2008 | 17.03.2009 |
 |---|---|---|
-| 32. n. : (d. : 11/2 >> 11/3) 11/2 | 07.05.2010 | 06.07.2010 |
-| 33. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b) | 18.05.2010 | 18.05.2010 |
-| 34. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5) | 31.08.2010 | 31.08.2010 |
+| 32. n.t. : 9/7 | 27.08.2009 | 01.01.2011 |
+| 33. n. : (d. : 11/2 >> 11/3) 11/2 | 07.05.2010 | 06.07.2010 |
+| 34. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b) | 18.05.2010 | 18.05.2010 |
+| 35. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5) | 31.08.2010 | 31.08.2010 |

@@ -4,7 +4,7 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
@@ -195,17 +195,17 @@ La loi sur les allocations familiales est appliquée par les différentes caisse
 
 2 Sont également autorisées à appliquer la présente loi les caisses privées qui sont gérées par une caisse de compensation AVS et qui se sont préalablement annoncées au fonds cantonal de compensation des allocations familiales prévu par l'article 31.(13)
 
-#### Art. 15(14) Procédure d’autorisation <a id="art-15"></a>
+#### Art. 15(15) Procédure d’autorisation <a id="art-15"></a>
 
-1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de la solidarité et de l’emploi (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont réalisées. 2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant le Tribunal cantonal des assurances sociales.
+1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de la solidarité et de l’emploi (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont réalisées. 2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice (17).
 
 #### Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation <a id="art-16"></a>
 
-1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du département qui fixe la date de la fusion ou de la dissolution.(14) 2 Lorsque l'une des conditions énumérées à l'article 14 n'est plus remplie de façon permanente ou que les organes d'une caisse se sont rendus coupables de manquements graves et réitérés à leurs devoirs, le département retire l'autorisation de pratiquer ou dissout la caisse. La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant le Tribunal cantonal des assurances sociales.(14) 3 L'excédent de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d'une reprise de cet excédent par une autre caisse ou par les associations fondatrices, pour les allocations familiales de leurs membres, lorsqu'il y a fusion ou dissolution.
+1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du département qui fixe la date de la fusion ou de la dissolution.(15) 2 Lorsque l'une des conditions énumérées à l'article 14 n'est plus remplie de façon permanente ou que les organes d'une caisse se sont rendus coupables de manquements graves et réitérés à leurs devoirs, le département retire l'autorisation de pratiquer ou dissout la caisse. La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice(17).(15) 3 L'excédent de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d'une reprise de cet excédent par une autre caisse ou par les associations fondatrices, pour les allocations familiales de leurs membres, lorsqu'il y a fusion ou dissolution.
 
 #### Art. 17 Contrôle et révision <a id="art-17"></a>
 
-1 Les caisses doivent être contrôlées chaque année par un organe de révision neutre. 2 La révision doit s’étendre à la comptabilité, à la gestion ainsi qu’à l’application conforme des dispositions légales. 3 Au plus tard à la fin du 2 e trimestre de chaque année, les caisses fournissent au département le rapport des vérificateurs et les comptes spécifiques au régime légal des allocations familiales pour le canton de Genève, établis sur le modèle du plan comptable de la sécurité sociale fédérale.(14) 4 Les caisses doivent en outre indiquer le pourcentage affecté à la couverture des frais de gestion ainsi que le nombre et le genre des allocations versées. (6)
+1 Les caisses doivent être contrôlées chaque année par un organe de révision neutre. 2 La révision doit s’étendre à la comptabilité, à la gestion ainsi qu’à l’application conforme des dispositions légales. 3 Au plus tard à la fin du 2 e trimestre de chaque année, les caisses fournissent au département le rapport des vérificateurs et les comptes spécifiques au régime légal des allocations familiales pour le canton de Genève, établis sur le modèle du plan comptable de la sécurité sociale fédérale.(15) 4 Les caisses doivent en outre indiquer le pourcentage affecté à la couverture des frais de gestion ainsi que le nombre et le genre des allocations versées. (6)
 
 ### Chapitre III Caisses d’allocations familiales publiques
 
@@ -319,9 +319,9 @@ Tous les actes d’administration par lesquels une caisse d’allocations famili
 
 1 Les décisions des caisses ou du fonds cantonal de compensation des allocations familiales peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de la caisse qui les a rendues respectivement auprès du fonds cantonal de compensation des allocations familiales, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. 3 La procédure d'opposition est gratuite. 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut être formé recours.
 
-#### Art. 38A(9) Recours et action <a id="art-38a"></a>
+#### Art. 38A(16) Recours et action <a id="art-38a"></a>
 
-1 Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30 jours à partir de leur notification. 2 Le Tribunal cantonal des assurances sociales, saisi par la voie d'action directe, statue sur les différends entre caisses d'allocations familiales relatifs à l'application de la présente loi.
+1 Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice, dans un délai de 30 jours à partir de leur notification. 2 La chambre des assurances sociales de la Cour de justice, saisie par la voie d’action directe, statue sur les différends entre caisses d’allocations familiales relatifs à l’application de la présente loi.
 
 #### Art. 38B(9) Révision et reconsidération <a id="art-38b"></a>
 
@@ -337,7 +337,7 @@ Les délais en jours ou en mois fixés par la loi, les caisses ou le fonds canto
 
 #### Art. 38D(9) Assistance juridique gratuite <a id="art-38d"></a>
 
-1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant les caisses. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l'article 38A, alinéa 1, de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant les caisses. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l’article 38A de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985.(16)
 
 #### Art. 39 Qualité pour agir <a id="art-39"></a>
 
@@ -423,5 +423,8 @@ n.t. : 8/3, 16/3, 17/3, 21, 26-27, 30/1, 31; a. : 19, 23/4, 24/4, 28-29, 30/2, 3
 
 n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26, 27/3, 27/4, 30/3, 31/1, 31/2, 32, 35/1, 35/2, 38C/c, titre VII, 43, 44/5, 45; a. : 9, 31/7, 42
 
-| 14. n.t. : 15, 16/1, 16/2, 17/3 | 02.07.2010 | 31.08.2010 |
+| 14. n.t. : 43/3 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
+| 15. n.t. : 15, 16/1, 16/2, 17/3 | 02.07.2010 | 31.08.2010 |
+| 16. n.t. : 38A, 38D/3 | 26.09.2010 | 01.01.2011 |
+| 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2) | 01.01.2011 | 01.01.2011 |

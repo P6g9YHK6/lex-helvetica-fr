@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -517,13 +517,11 @@ Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont soli
 
 ### Section 4 Voies de recours
 
-#### Art. 92(22) Principe <a id="art-92"></a>
-
-Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+#### Art. 92(33) <a id="art-92"></a>
 
 #### Art. 93(22) Autorité de recours(31) <a id="art-93"></a>
 
-1 La commission cantonale de recours en matière administrative connaît en première instance des recours contre les décisions prises en application de la présente loi ou de ses dispositions d’application, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(31) 2 Les communes et les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
+1 Le Tribunal administratif de première instance(34) connaît en première instance des recours contre les décisions prises en application de la présente loi ou de ses dispositions d’application, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(31) 2 Les communes et les associations d’importance cantonale ou actives depuis plus de 3 ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
 
 #### Art. 94(31) <a id="art-94"></a>
 
@@ -617,3 +615,5 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 31. n.t. : 93 (note), 93/1; a. : 94 | 18.09.2008 | 01.01.2009 |
 |---|---|---|
 | 32. n.t. : rectification selon 7C/1, B 2 05 (28/2a, 75) | 18.05.2010 | 18.05.2010 |
+| 33. a. : 92 | 26.09.2010 | 01.01.2011 |
+| 34. n.t. : rectification selon 7C/1, B 2 05 (93/1) | 01.01.2011 | 01.01.2011 |

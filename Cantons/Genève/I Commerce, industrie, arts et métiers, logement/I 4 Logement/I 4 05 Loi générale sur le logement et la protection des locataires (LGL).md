@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -433,7 +433,7 @@ Congé 1 Le propriétaire de l’immeuble peut être requis par le service comp�
 
 #### Art. 35 Sûretés <a id="art-35"></a>
 
-1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d’application; mention en est faite au registre foncier. 2 Les créances de l’Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d’une hypothèque légale assimilée à celles prévues à l’article 80, alinéa 1, lettre d, chiffre 3°, de la loi d’application du code civil et du code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de l’article 17, alinéa 3, de la valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif.(25) 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
+1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d’application; mention en est faite au registre foncier. 2 Les créances de l’Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d’une hypothèque légale assimilée à celle prévue à l’article 160, alinéa 1, lettre d, chiffre 3, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de l’article 17, alinéa 3, de la valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif.(39) 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
 
 #### Art. 36(35) Recouvrement <a id="art-36"></a>
 
@@ -514,7 +514,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 #### Art. 44(13) Réclamation du locataire <a id="art-44"></a>
 
-1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42 et plus particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25) 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s’il s’y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu’il soit ou non intervenu. 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7. 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours. 5 Si le bail porte sur des locaux commerciaux, les voies de recours sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 56M à 56P de la loi sur l’organisation judiciaire, du 22 novembre 1941.(25)
+1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42 et plus particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25) 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s’il s’y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu’il soit ou non intervenu. 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7. 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours. 5 Si le bail porte sur des locaux commerciaux, les voies de droit sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 88 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(39)
 
 ### Section 2 Autres domaines de protection
 
@@ -524,7 +524,7 @@ Les locataires de logements ou de locaux soumis à la présente loi bénéficien
 
 #### Art. 46 Procédure <a id="art-46"></a>
 
-1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi instituant la commission de conciliation en matière de baux et le Tribunal des baux et loyers, du 4 décembre 1977. 2 Les réclamations adressées à l’administration et leur suite éventuelle ne privent pas leurs auteurs de leur droit à agir devant les autorités judiciaires compétentes.
+1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010, et par les articles 88 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(39) 2 Les réclamations adressées à l’administration et leur suite éventuelle ne privent pas leurs auteurs de leur droit à agir devant les autorités judiciaires compétentes.
 
 #### Art. 47 Bail type <a id="art-47"></a>
 
@@ -620,7 +620,7 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 
 20\. n.t. : 3/1-2, 4/1-2, 5 11.02.1993 17.04.1993
 
-21\. n. : 23B, 24/1d, 30A; 13.10.19956 09.12.1995 n.t. : 16, 25/a, 26/d, 30/1, 31A
+21\. n. : 23B, 24/1d, 30A; 13.10.1995 09.12.1995 n.t. : 16, 25/a, 26/d, 30/1, 31A
 
 22\. n.t. : 13 20.02.1998 25.04.1998
 
@@ -655,3 +655,5 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 37\. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009
 
 38\. n.t. : 31C/1a 27.09.2009 01.01.2010
+
+39\. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011

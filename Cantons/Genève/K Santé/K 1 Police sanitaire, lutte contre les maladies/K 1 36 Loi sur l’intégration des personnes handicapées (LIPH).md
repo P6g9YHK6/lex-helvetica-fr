@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -209,7 +209,7 @@ Afin d'encourager toute forme d'investissement en faveur des personnes handicap�
 
 #### Art. 24 Déductions et restitutions <a id="art-24"></a>
 
-1 Au cas où certains frais font, après le vote de la loi d'investissement, l'objet de subventions en vertu d'autres législations, ces montants sont portés en déduction de la subvention cantonale. 2 Le département peut ordonner, dans les 50 ans, le remboursement de tout ou partie de la subvention lorsque l'établissement cesse son activité ou change de destination ou encore lorsque le nombre de places se réduit de manière significative, ainsi qu'en cas de vente du bien ayant fait l'objet de la subvention. Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer.(8) 3 Si la subvention a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être remboursée immédiatement. 4 En garantie des restitutions prévues ci-dessus, l'Etat est au bénéfice d'une hypothèque légale prévue à l'article 80, alinéa 1, lettre d, chiffre 16, de la loi d'application du code civil et du code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l'exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l'immeuble à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif. 5 Toute constitution, pendant la durée mentionnée à l'alinéa 2, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département.(8)
+1 Au cas où certains frais font, après le vote de la loi d'investissement, l'objet de subventions en vertu d'autres législations, ces montants sont portés en déduction de la subvention cantonale. 2 Le département peut ordonner, dans les 50 ans, le remboursement de tout ou partie de la subvention lorsque l'établissement cesse son activité ou change de destination ou encore lorsque le nombre de places se réduit de manière significative, ainsi qu'en cas de vente du bien ayant fait l'objet de la subvention. Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer.(8) 3 Si la subvention a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être remboursée immédiatement. 4 En garantie des restitutions prévues ci-dessus, l’Etat est au bénéfice d’une hypothèque légale prévue à l’article 160, alinéa 1, lettre d, chiffre 16, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l’immeuble à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif.(13) 5 Toute constitution, pendant la durée mentionnée à l'alinéa 2, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département.(8)
 
 #### Art. 25 Procédure <a id="art-25"></a>
 
@@ -350,7 +350,7 @@ Les membres du conseil d’administration, quel que soit le mode de leur nominat
 
 ##### Art. 44(4) Secret de fonction <a id="art-44"></a>
 
-1 Les membres du conseil d’administration, la direction et les membres du personnel des EPI sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 6 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+1 Les membres du conseil d’administration, la direction et les membres du personnel des EPI sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(12), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 6 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (10)
 
 ##### Art. 45(4) Biens et revenus <a id="art-45"></a>
 
@@ -395,7 +395,7 @@ Les membres du conseil d’administration, quel que soit le mode de leur nominat
 - e) 2 représentants des services d'aide, de soins et d'accompagnement à domicile;
 - f) 2 personnes dont les compétences sont utiles au travail de la commission.
 
-2 Les membres de la commission sont nommés par le Conseil d’Etat. (10) 3 Le secrétariat de la commission est assuré par le département.
+2 Les membres de la commission sont nommés par le Conseil d’Etat. (11) 3 Le secrétariat de la commission est assuré par le département.
 
 ##### Art. 49(6) Compétences de la commission d'indication <a id="art-49"></a>
 
@@ -458,7 +458,7 @@ Dans le cadre de l'application de la présente loi demeurent réservées :
 1 Les effets de la présente loi sont évalués par une instance extérieure désignée par le Conseil d'Etat :
 
 - a) pour la première fois en 2006;
-- b) par la suite tous les cinq ans. (1)
+- b) par la suite tous les 5 ans. (1)
 
 2 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 
@@ -515,5 +515,7 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 |---|---|---|
 | 8. n. : 24/5, 59C; n.t. : 24/2 | 14.11.2008 | 13.01.2009 |
 | 9. n.t. : 8/2 | 14.11.2008 | 01.01.2010 |
-| 10. n.t. : 48A/2; a. : 49A/5 | 02.07.2010 | 31.08.2010 |
-| 11. n.t. : rectification selon 7C/1, B 2 05 (44/1) | 31.08.2010 | 31.08.2010 |
+| 10. n.t. : 44/6 | 27.08.2009 | 01.01.2011 |
+| 11. n.t. : 48A/2; a. : 49A/5 | 02.07.2010 | 31.08.2010 |
+| 12. n.t. : rectification selon 7C/1, B 2 05 (44/1) | 31.08.2010 | 31.08.2010 |
+| 13. n.t. : 24/4 | 28.11.2010 | 01.01.2011 |

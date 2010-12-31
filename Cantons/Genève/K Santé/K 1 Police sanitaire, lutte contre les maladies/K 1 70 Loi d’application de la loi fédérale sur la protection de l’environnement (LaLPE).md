@@ -4,7 +4,7 @@ nr: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 short: "LaLPE"
 link: "https://www.lexfind.ch/fe/de/tol/31197"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -54,7 +54,7 @@ Dans les limites du droit fédéral, l’action du canton dans le domaine de la 
 
 ### Art. 5 Comité interdépartemental de coordination <a id="art-5"></a>
 
-1 Le Conseil d’Etat crée un comité interdépartemental de coordination qui comprend un représentant de chaque département, désigné par celui-ci, ainsi que le service spécialisé, au sens de l’article 4, alinéa 3. 2 Ce comité a, en particulier, pour mission :
+1 Le Conseil d’Etat crée un comité interdépartemental de coordination qui comprend un représentant de chaque département, désigné par celui-ci, ainsi que le service spécialisé, au sens de l’article 4, alinéa 4. 2 Ce comité a, en particulier, pour mission :
 
 - a) d’assister, dans le cadre des procédures nécessitant une coordination, l’autorité directrice ou l’autorité compétente au sens de l’ordonnance relative à l’étude de l’impact sur l’environnement (ci-après : OEIE);
 - b) d’assister les requérants, notamment dans leur relation avec l’autorité directrice ou l’autorité compétente;
@@ -73,7 +73,7 @@ Dans les limites du droit fédéral, l’action du canton dans le domaine de la 
 
 ### Art. 7 Moyens <a id="art-7"></a>
 
-1 Le canton, par des publications et des campagnes d’information et de sensibilisation ou tout autre moyen approprié, informe le public et les milieux concernés sur l’état de l’environnement et les mesures visant à réduire les nuisances. 2 Il conseille les autorités communales et les particuliers. 3 La loi sur l’information du public, l’accès aux documents et la protection des données personnelles (7), du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à fournir.(3)
+1 Le canton, par des publications et des campagnes d’information et de sensibilisation ou tout autre moyen approprié, informe le public et les milieux concernés sur l’état de l’environnement et les mesures visant à réduire les nuisances. 2 Il conseille les autorités communales et les particuliers. 3 La loi sur l’information du public, l’accès aux documents et la protection des données personnelles (8), du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à fournir.(3)
 
 ## Chapitre V Mesures d’encouragement
 
@@ -97,7 +97,7 @@ Dans les limites de ses compétences, le canton met en œuvre des instruments é
 
 #### Art. 12 Plans de mesures <a id="art-12"></a>
 
-1 Le Conseil d’Etat arrête, sur proposition du département, les plans de mesures cantonaux nécessaires pour prévenir ou éliminer les émissions et immissions excessives au sens du droit fédéral. 2 Le Conseil d’Etat édicte par voie réglementaire les dispositions complémentaires ou plus sévères nécessaires à la concrétisation des mesures prévues dans ces plans. 3 II surveille la mise en œuvre et l’exécution des plans de mesures par les autorités cantonales et communales compétentes; il coordonne les mesures du canton avec celles de la Confédération, des cantons voisins et des régions frontalières. 4 Le Conseil d’Etat est compétent pour prendre, en cas de nécessité, des mesures urgentes.
+1 Le Conseil d’Etat arrête, sur proposition du département, les plans de mesures cantonaux nécessaires pour prévenir ou éliminer les émissions et immissions excessives au sens du droit fédéral. 2 Le Conseil d’Etat édicte par voie réglementaire les dispositions complémentaires ou plus sévères nécessaires à la concrétisation des mesures prévues dans ces plans. 3 Il surveille la mise en œuvre et l’exécution des plans de mesures par les autorités cantonales et communales compétentes; il coordonne les mesures du canton avec celles de la Confédération, des cantons voisins et des régions frontalières. 4 Le Conseil d’Etat est compétent pour prendre, en cas de nécessité, des mesures urgentes.
 
 #### Art. 13 Plan d’assainissement <a id="art-13"></a>
 
@@ -154,7 +154,7 @@ A moins que des lois spéciales n'en disposent autrement, est passible d'une ame
 
 #### Art. 19(6) Poursuite pénale <a id="art-19"></a>
 
-1 Sous réserve des compétences dévolues par la loi à une autre autorité, le département prononce l'amende prévue par l'article 61 de la loi fédérale; il peut déléguer cette compétence à l'un de ses services. 2 Les articles 212 à 216 du code de procédure pénale s'appliquent. 3 Demeurent réservées les mesures et sanctions prévues par d'autres lois.
+1 Sous réserve des compétences dévolues par la loi à une autre autorité, le département prononce l'amende prévue par l'article 61 de la loi fédérale; il peut déléguer cette compétence à l'un de ses services. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (7) 3 Demeurent réservées les mesures et sanctions prévues par d'autres lois.
 
 ### Section 3(6) Emoluments et frais
 
@@ -182,7 +182,7 @@ Les décisions définitives de l'autorité compétente infligeant une amende, me
 
 #### Art. 25(6) Recours <a id="art-25"></a>
 
-A moins que des lois spéciales n’en disposent autrement, les décisions prises en application de la présente loi ou de ses règlements d'exécution peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière administrative telle qu'instaurée par la loi sur les constructions et les installations diverses, du 14 avril 1988.
+A moins que des lois spéciales n’en disposent autrement, les décisions prises en application de la présente loi ou de ses règlements d'exécution peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance(9) tel qu'instauré par la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
 #### Art. 26(6) Qualité pour recourir <a id="art-26"></a>
 
@@ -216,5 +216,7 @@ Modifications :
 
 (d. : 17 >> 26) 17, section 2 du chap. VII, ( d. : 18 >> 19; 19 >> 27) 18, section 3 du chap. VII, ( d. : 20 >> 28) 20, 21, 22, 23, 24, section 4 du chap. VII, 25, chap. VIII; n.t. : 6/3, 6/4, chap. VI, chap. VII, 16
 
-| 7. n.t. : rectification selon 7C/1, B 2 05 (7/3) | 31.08.2010 | 31.08.2010 |
+| 7. n.t. : 19/2 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
+| 8. n.t. : rectification selon 7C/1, B 2 05 (7/3) | 31.08.2010 | 31.08.2010 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (25) | 01.01.2011 | 01.01.2011 |
