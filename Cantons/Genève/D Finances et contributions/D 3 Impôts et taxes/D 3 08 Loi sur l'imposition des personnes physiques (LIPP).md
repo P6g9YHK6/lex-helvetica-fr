@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2010-08-05"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -150,7 +150,9 @@ L'impôt sur le revenu a pour objet tous les revenus, prestations et avantages d
 
 1 Sont imposables tous les revenus provenant de l'exploitation d'une entreprise commerciale, industrielle, artisanale, agricole ou sylvicole, et de l'exercice d'une profession libérale ou de toute autre activité lucrative indépendante. Sont également considérées comme une activité lucrative indépendante les opérations portant sur des éléments de la fortune, notamment sur des titres et des immeubles, dans la mesure où elles dépassent la simple administration de la fortune. 2 Les bénéfices en capital provenant de l'aliénation, de la réalisation, de la réévaluation comptable ou du transfert dans la fortune privée ou dans une entreprise ou un établissement stable sis à l'étranger d'éléments de la fortune commerciale font partie du produit de l'activité lucrative indépendante. 3 La fortune commerciale comprend tous les éléments de fortune qui servent entièrement ou de manière prépondérante à l'activité indépendante; il en va de même pour les participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition. 4 La détermination du bénéfice net imposable pour les contribuables tenant une comptabilité en bonne et due forme s'effectue selon les règles applicables aux personnes morales. Les dispositions de la présente loi relatives aux frais et dépenses non déductibles demeurent réservées. 5 Les bénéfices provenant de l’aliénation d’immeubles agricoles ou sylvicoles ne sont ajoutés au revenu imposable que jusqu’à concurrence des dépenses d’investissement; la part de bénéfice qui excède les dépenses d’investissement est quant à elle soumise à l’impôt sur les bénéfices et gains immobiliers à titre définitif.
 
-#### Art. 19A(a) <a id="art-19a"></a>
+#### Art. 19A(a) IA. Faits justifiant un différé <a id="art-19a"></a>
+
+1 Lorsqu’un immeuble de l’actif immobilisé est transféré de la fortune commerciale à la fortune privée, le contribuable peut demander que seule la différence entre les dépenses d’investissement et la valeur déterminante pour l’impôt sur le revenu soit imposée au moment du transfert. Dans ce cas, les dépenses d’investissement tiennent lieu de nouvelle valeur déterminante pour l’impôt sur le revenu et l’imposition du reste des réserves latentes à titre de revenu de l’activité lucrative indépendante est différée jusqu’à l’aliénation de l’immeuble. 2 L’affermage d’une exploitation commerciale n’est considéré comme un transfert dans la fortune privée qu’à la demande du contribuable. 3 Lorsque, en cas de partage successoral, seule une partie des héritiers poursuit l’exploitation commerciale, ceux-ci peuvent demander que l’imposition des réserves latentes soit différée jusqu’à la réalisation ultérieure, pour autant que les valeurs déterminantes pour l’impôt sur le revenu soient reprises.
 
 #### Art. 19B IB. Imposition partielle des revenus produits par les participations de la fortune commerciale <a id="art-19b"></a>
 
@@ -166,9 +168,9 @@ L'impôt sur le revenu a pour objet tous les revenus, prestations et avantages d
 
 2 Lors d'une restructuration au sens de l'alinéa 1, lettre b, les réserves latentes transférées font l'objet d'un rappel d'impôt selon la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale, du 4 octobre 2001, dans la mesure où, dans les 5 ans suivant la restructuration, des droits de participation ou des droits de sociétariat sont aliénés à un prix supérieur à la valeur fiscalement déterminante du capital propre transféré; la personne morale peut en ce cas faire valoir les réserves latentes correspondantes imposées comme bénéfice. 3 Les alinéas 1 et 2 s’appliquent par analogie aux entreprises exploitées en main commune.
 
-#### Art. 21 III. Remploi <a id="art-21"></a>
+#### Art. 21(a) III. Remploi <a id="art-21"></a>
 
-Lorsque des biens immobilisés, nécessaires à l'exploitation, sont remplacés, les réserves latentes inhérentes à ces biens peuvent être reportées, dans un délai raisonnable, sur des éléments acquis en remploi qui remplissent les mêmes fonctions; le report des réserves latentes sur des éléments de la fortune sis hors de Suisse est exclu.
+Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes de ces biens peuvent être reportées, dans un délai raisonnable, sur les biens immobilisés acquis en remploi, si ces biens sont également nécessaires à l’exploitation et se trouvent en Suisse. L’imposition en cas de remplacement d’immeubles par des biens mobiliers est réservée.
 
 #### Art. 22 Rendement de la fortune mobilière I. Principe <a id="art-22"></a>
 
@@ -181,7 +183,7 @@ Lorsque des biens immobilisés, nécessaires à l'exploitation, sont remplacés,
 - e) le revenu des parts de placements collectifs qui possèdent des immeubles en propriété directe, dans la mesure où l’ensemble des revenus du placement excède le rendement de ces immeubles;
 - f) les revenus des biens immatériels.
 
-2 Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation (y compris les actions gratuites, les augmentations gratuites de la valeur nominale, etc.) sont imposables à hauteur de 60%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative.
+2 Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation (y compris les actions gratuites, les augmentations gratuites de la valeur nominale, etc.) sont imposables à hauteur de 60%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative. 3 Le remboursement d’apports, d’agios et de versements supplémentaires effectués par les détenteurs des droits de participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social.(a)
 
 #### Art. 23 II. Cas particuliers <a id="art-23"></a>
 
@@ -406,6 +408,10 @@ Lorsque le revenu comprend des versements de capitaux remplaçant des prestation
 
 1 Pour les petites rémunérations provenant d’une activité lucrative salariée, l’impôt est prélevé au taux de 4,5% sans tenir compte des autres revenus, ni d’éventuels frais professionnels ou déductions sociales, à la condition que l’employeur paie l’impôt dans le cadre de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005. Les impôts cantonaux et communaux sur ces rémunérations sont ainsi acquittés. 2 L’article 18, alinéa 1, lettre a, de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994, est applicable par analogie. 3 Le débiteur de la prestation imposable a l’obligation de verser périodiquement les impôts à la caisse de compensation AVS compétente. 4 La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu. Elle verse à l’autorité fiscale compétente les impôts encaissés. 5 Le droit à une commission de perception selon l’article 18, alinéa 4, de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994, est transféré à la caisse de compensation AVS compétente. 6 Le Conseil d’Etat règle les modalités en tenant compte des articles 18 et 19 de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994.
 
+#### Art. 44A(a) Bénéfices de liquidation <a id="art-44a"></a>
+
+1 Le total des réserves latentes réalisées au cours des deux derniers exercices commerciaux est imposable séparément des autres revenus si le contribuable âgé de 55 ans révolus cesse définitivement d’exercer son activité lucrative indépendante ou s’il est incapable de poursuivre cette activité pour cause d’invalidité. Les rachats au sens de l’article 31, lettre b, sont déductibles. Si un tel rachat n’est pas effectué, l’impôt est calculé, sur la base du taux représentant le cinquième du barème inscrit à l’article 41, sur la part des réserves latentes réalisées correspondant au montant dont le contribuable prouve l’admissibilité comme rachat au sens de l’article 31, lettre b. Sur le solde des réserves latentes réalisées, seul un cinquième de ce montant est déterminant pour la fixation du taux applicable. L’application de l’article 41, alinéas 2 et 3, demeure réservée. 2 L’alinéa 1 s’applique également au conjoint survivant, aux autres héritiers et aux légataires, pour autant qu’ils ne poursuivent pas l’exploitation de l’entreprise qu’ils ont reprise; le décompte fiscal a lieu au plus tard cinq années civiles après la fin de l’année civile dans laquelle le contribuable est décédé.
+
 #### Art. 45 Prestations en capital provenant de la prévoyance <a id="art-45"></a>
 
 1 Les prestations en capital selon l’article 25, ainsi que les sommes versées ensuite de décès, de dommages corporels permanents ou d'atteinte durable à la santé sont imposées séparément. Elles sont dans tous les cas soumises à un impôt annuel entier. 2 L'impôt est calculé sur la base du taux représentant le cinquième du barème inscrit à l’article 41. 3 Pour déterminer ce taux, les diverses prestations telles que celles mentionnées à l'alinéa 1 du présent article sont additionnées. Il en va de même des prestations touchées par les époux vivant en ménage commun. L’application de l’article 41, alinéas 2 et 3, demeure réservée. 4 Les déductions sociales prévues aux articles 39 et 40 ne sont pas autorisées.
@@ -438,7 +444,7 @@ La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
 
 #### Art. 49 Règles d’évaluation <a id="art-49"></a>
 
-1 L'état de la fortune mobilière et immobilière est établi au 31 décembre de l'année pour laquelle l'impôt est dû. 2 La fortune est estimée, en général, à la valeur vénale. 3 Les biens immatériels et la fortune mobilière (à l'exception des papiers-valeurs) qui font partie de la fortune commerciale du contribuable sont estimés à la valeur déterminante pour l'impôt sur le revenu.
+1 L'état de la fortune mobilière et immobilière est établi au 31 décembre de l'année pour laquelle l'impôt est dû. 2 La fortune est estimée, en général, à la valeur vénale. 3 Les biens immatériels et la fortune mobilière qui font partie de la fortune commerciale du contribuable sont estimés à la valeur déterminante pour l’impôt sur le revenu. (a)
 
 #### Art. 50 Immeubles I. Principes d'estimation; II. Expertise <a id="art-50"></a>
 
@@ -525,12 +531,14 @@ Tranches Taux de la tranche Impôt maximum de la tranche Impôt total
 | 1 332 704 à 1 665 879 | 4,25 | 1 416,00 | 5 719,50 |
 | plus de 1 665 879 | 4,50 |
 
-2 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun. Tranches Impôt maximum de la tranche Impôt total Taux de chaque tranche Taux réel du maximum de la tranche
+2 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 
-1 à 111 059
+Tranches Impôt maximum de la tranche Impôt total Taux de chaque tranche Taux réel du maximum de la tranche
 
-| 111 060 à | 222 117 | 0,1125 | 0,0563 |
-|---|---|---|---|
+| F | F | F | F | ‰ | ‰ |
+|---|---|---|---|---|---|
+| 1 à | 111 059 | 0,00 | 0,00 | 0,0000 | 0,0000 |
+| 111 060 à | 222 117 | 12,50 | 12,50 | 0,1125 | 0,0563 |
 | 222 118 à | 333 176 | 15,25 | 27,75 | 0,1375 | 0,0833 |
 | 333 177 à | 444 234 | 33,30 | 61,05 | 0,3000 | 0,1374 |
 | 444 235 à | 666 352 | 72,20 | 133,25 | 0,3250 | 0,2000 |
@@ -629,6 +637,6 @@ Impôts pour les périodes fiscales antérieures à 2010 1 La présente loi s’
 
 Modifications et commentaires :
 
-| a. ad 19A, 60 : (autre date d’entrée en vigueur) | 27.09.2009 | 01.01.2011 |
+| a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur) | 27.09.2009 | 01.01.2011 |
 |---|---|---|
 | 1. n.t. : 34/d | 07.03.2010 | 05.08.2010 |

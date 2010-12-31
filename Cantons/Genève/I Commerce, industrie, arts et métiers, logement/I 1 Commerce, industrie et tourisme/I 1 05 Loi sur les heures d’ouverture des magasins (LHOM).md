@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ La présente loi s’applique à tous les magasins sis sur le territoire du cant
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-Le département des affaires régionales, de l’économie et de la santé (16) (ci‑après : département) est chargé de l’application de la présente loi.
+Le département des affaires régionales, de l’économie et de la santé (17) (ci‑après : département) est chargé de l’application de la présente loi.
 
 ### Art. 3(7) Définitions <a id="art-3"></a>
 
@@ -101,7 +101,7 @@ Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi j
 
 #### Art. 12(5) Pharmacies <a id="art-12"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de l’économie et de la santé(16).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de l’économie et de la santé(17).
 
 #### Art. 13(12) <a id="art-13"></a>
 
@@ -139,7 +139,7 @@ Le département peut autoriser, dans les limites de la loi fédérale sur le tra
 
 #### Art. 19(5) Pharmacies <a id="art-19"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de l’économie et de la santé(16).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de l’économie et de la santé(17).
 
 #### Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier <a id="art-20"></a>
 
@@ -207,7 +207,7 @@ Demeurent réservées les dispositions de la loi fédérale sur le travail dans 
 
 ### Art. 34(14) Dispositions pénales <a id="art-34"></a>
 
-1 Les détenteurs de magasins, exploitants, gérants, employés responsables, clients, ou toutes autres personnes qui contreviennent aux dispositions de la présente loi ou de son règlement sont passibles d'une amende de 100 000 F au plus.(15) 2 La tentative et la complicité sont punissables. 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 4 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+1 Les détenteurs de magasins, exploitants, gérants, employés responsables, clients, ou toutes autres personnes qui contreviennent aux dispositions de la présente loi ou de son règlement sont passibles d'une amende de 100 000 F au plus.(15) 2 La tentative et la complicité sont punissables. 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (16)
 
 ### Art. 34A(14) Infractions commises dans la gestion d'une entreprise <a id="art-34a"></a>
 
@@ -269,4 +269,5 @@ n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18; a. : 13
 |---|---|---|
 | 14. n. : 34A; n.t. : 34 | 17.11.2006 | 27.01.2007 |
 | 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1 | 13.03.2009 | 01.07.2009 |
-| 16. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 18.05.2010 | 18.05.2010 |
+| 16. n.t. : 34/4 | 27.08.2009 | 01.01.2011 |
+| 17. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 18.05.2010 | 18.05.2010 |

@@ -4,7 +4,7 @@ nr: "J 7 10"
 title: "Loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité --> J 4 20"
 short: "LPFC"
 link: "https://www.lexfind.ch/fe/de/tol/31567"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -81,9 +81,9 @@ Après déduction des subventions fédérales, la somme nécessaire au paiement 
 
 1 Les décisions prises par le service (20) peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure. 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (17) 3 La procédure d'opposition est gratuite.(17) 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours.(17)
 
-#### Art. 9(16) Recours <a id="art-9"></a>
+#### Art. 9(22) Recours <a id="art-9"></a>
 
-Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30 jours à partir de leur notification.
+Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice, dans un délai de 30 jours à partir de leur notification.
 
 #### Art. 10(17) Révision et reconsidération <a id="art-10"></a>
 
@@ -99,7 +99,7 @@ Les délais en jours ou en mois fixés par la loi ou par le service (20) ne cour
 
 #### Art. 12(17) Assistance juridique gratuite <a id="art-12"></a>
 
-1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant le service (20). 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l'article 9 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant le service (20). 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours, au sens de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985.(22)
 
 ## Chapitre IV Dispositions pénales
 
@@ -158,3 +158,4 @@ n.t. : 4, 6/1b, 6/2, 8/d-f, 22A/1-2, 27; a. : 14-15, 22A/3
 | 19. n. : cons., 1/2; n.t. : 2, 5, 6, 11/c, 13 | 13.12.2007 | 01.01.2008 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3, 4/1, 4/2, 5B/1, 5B/3, 5B/4, 6, 7, 8/1, 10/1, 10/2, 10/3, 11, 12/1) | 11.11.2008 | 11.11.2008 |
 | 21. n.t. : 2/3 phr. 1 | 27.09.2009 | 01.01.2010 |
+| 22. n.t. : 9, 12/3 | 26.09.2010 | 01.01.2011 |

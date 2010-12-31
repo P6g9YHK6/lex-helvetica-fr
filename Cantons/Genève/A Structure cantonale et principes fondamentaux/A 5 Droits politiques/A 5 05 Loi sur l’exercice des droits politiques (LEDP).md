@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -689,11 +689,11 @@ L’élection des magistrats du pouvoir judiciaire, à l’exception de celle de
 
 ##### Art. 116(23) Conditions <a id="art-116"></a>
 
-1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire. L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes. 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
+1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010(44). L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes. 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
 ##### Art. 117 Bulletin <a id="art-117"></a>
 
-1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire. Les candidats sont regroupés par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27) 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas. 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls. 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
+1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27) 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas. 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls. 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
 
 ##### Art. 118 Acceptation <a id="art-118"></a>
 
@@ -702,6 +702,10 @@ Les magistrats élus doivent faire connaître au Conseil d’Etat, dans les 8 jo
 ##### Art. 119 Remplacement <a id="art-119"></a>
 
 1 En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de titulaires les sièges vacants.(36) 2 Toutefois, si le nombre de vacances se trouve être de plus de 4 à la fois ou si une fonction est nouvellement créée, il est procédé à une élection pour pourvoir les postes vacants par l’ensemble des électeurs cantonaux réunis en conseil général, comme pour l’élection générale. 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30) 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale. (30)
+
+##### Art. 119A(43) Candidatures pour une demi-charge <a id="art-119a"></a>
+
+1 Les candidats qui se présentent en vue d’exercer une fonction à demi-charge sont traités de la même manière que ceux qui se présentent en vue d’exercer cette fonction à pleine charge, dans les limites de l’article 28, alinéa 2, de la loi sur l’organisation judiciaire, du 26 septembre 2010. 2 Lorsque les postes vacants ne sont pas entièrement pourvus, une nouvelle élection est organisée.
 
 ##### § 6 Tribunaux de prud’hommes <a id="art-6"></a>
 
@@ -802,7 +806,7 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 
 ##### Art. 140(17) Fin de la fonction de prud’hommes <a id="art-140"></a>
 
-1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire :
+1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
 
 - a) lorsque le titulaire employeur ou salarié : 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 - b) lorsque le titulaire employeur devient salarié ou inversement.
@@ -894,7 +898,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ##### Art. 164(9) Sièges non pourvus lors d’élections générales <a id="art-164"></a>
 
-1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
+1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
 
 ##### Art. 165 Ordre de remplacement <a id="art-165"></a>
 
@@ -964,9 +968,9 @@ Le Conseil d’Etat déclare d’office démissionnaire le conseiller municipal 
 
 Les recours contre les votations fédérales et l’élection au Conseil national sont régis par les dispositions de la loi fédérale sur les droits politiques.
 
-#### Art. 180(18) Recours en matière cantonale et communale <a id="art-180"></a>
+#### Art. 180(43) Recours en matière cantonale et communale <a id="art-180"></a>
 
-1 Les recours en matière de votations et d’élections cantonales et communales sont régis par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985. 2 Le recours au Tribunal administratif est ouvert contre les violations de la procédure des opérations électorales indépendamment de l’existence d’une décision au sens de l’article 56A, alinéa 2, de la loi sur l’organisation judiciaire.
+Le recours à la chambre administrative de la Cour de justice est ouvert contre les violations de la procédure des opérations électorales indépendamment de l'existence d'une décision.
 
 #### Art. 181(38) Ouverture des urnes <a id="art-181"></a>
 
@@ -1117,3 +1121,5 @@ n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94
 | 40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3) | 18.05.2010 | 18.05.2010 |
 | 41. n.t. : 75A/1 | 02.07.2010 | 31.08.2010 |
 | 42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72) | 31.08.2010 | 31.08.2010 |
+| 43. n. : 119A; n.t. : 180 | 26.09.2010 | 01.01.2011 |
+| 44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1) | 01.01.2011 | 01.01.2011 |

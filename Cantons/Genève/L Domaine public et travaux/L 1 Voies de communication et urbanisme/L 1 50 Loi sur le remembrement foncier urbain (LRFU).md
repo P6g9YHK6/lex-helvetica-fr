@@ -4,7 +4,7 @@ nr: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 short: "LRFU"
 link: "https://www.lexfind.ch/fe/de/tol/31562"
-version_date: "2006-05-30"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -223,23 +223,23 @@ Toute personne dont les immeubles ou les autres droits réels sont atteints par 
 
 1 La commission d’estimation applique aux recours dont elle est saisie la procédure prévue par le titre V de la loi sur l’expropriation. Décision 2 Elle tranche simultanément toutes les questions relatives à un remembrement foncier déterminé. 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
-##### § 2 Recours au Tribunal administratif(3) <a id="art-2"></a>
+##### § 2 Recours à la chambre administrative de la Cour de justice (11) <a id="art-2"></a>
 
 ##### Art. 39(3) Recours <a id="art-39"></a>
 
-Les décisions de la commission d’estimation peuvent faire l’objet d’un recours au Tribunal administratif.
+Les décisions de la commission d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).
 
-##### Art. 40 Compétences du Tribunal administratif <a id="art-40"></a>
+##### Art. 40 Compétences de la chambre administrative de la Cour de justice (11) <a id="art-40"></a>
 
-La compétence du Tribunal administratif(3) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 36.
+La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 36.
 
 ##### Art. 41 Appel en cause <a id="art-41"></a>
 
-Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier et dont la situation peut être modifiée selon les conclusions du recourant doit être appelée en cause, soit par le recourant, soit d’office par le Tribunal administratif.(3)
+Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier et dont la situation peut être modifiée selon les conclusions du recourant doit être appelée en cause, soit par le recourant, soit d’office par la chambre administrative de la Cour de justice(11).(3)
 
 ##### Art. 42 Procédure <a id="art-42"></a>
 
-1 Les dispositions des articles 50, 71 et 74 de la loi sur l’expropriation sont applicables par analogie. (3) 2 Le Tribunal administratif tranche simultanément toutes les questions relatives à un remembrement foncier déterminé. (3) 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
+1 Les dispositions des articles 50, 71 et 74 de la loi sur l’expropriation sont applicables par analogie. (3) 2 La chambre administrative de la Cour de justice (11) tranche simultanément toutes les questions relatives à un remembrement foncier déterminé. (3) 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
 #### Section 3 Approbation des tableaux définitifs des échanges
 
@@ -261,7 +261,7 @@ Après l’homologation prévue à l’article 44, le département notifie à ch
 
 ##### Art. 46 Opposition <a id="art-46"></a>
 
-1 Si le bordereau n’est pas conforme au tableau d’échange dressé en application de la présente loi, il peut être frappé d’opposition dans les 10 jours à compter de sa réception. 2 Cette opposition est formée par voie de procédure sommaire devant la Cour de justice qui statue selon les règles de la loi de procédure civile.
+1 Si le bordereau n’est pas conforme au tableau d’échange dressé en application de la présente loi, il peut être frappé d’opposition dans les 10 jours à compter de sa réception. 2 Cette opposition est formée devant la chambre civile de la Cour de justice qui statue selon les règles de la procédure sommaire. (10)
 
 ##### Art. 47 Force exécutoire <a id="art-47"></a>
 
@@ -367,11 +367,11 @@ Le département notifie aux intéressés la décision du Conseil d’Etat relati
 
 A moins que la présente loi n’en dispose autrement, la loi sur l’expropriation est applicable à l’exclusion toutefois :
 
-- a) des articles 1 à 5, 12 et 13 du titre I : Droits d’expropriation,
-- b) du titre III : Mesures préalables à l’expropriation, en entier,
-- c) de l’article 43 du titre IV : Commission d’estimation,
-- d) des articles 62, lettre a, et 71 du titre VI : Recours au Tribunal administratif, (4)
-- e) des articles 80 et 81a du titre VII : Exécution,
+- a) des articles 1 à 5, 12 et 13 du titre I : Droits d’expropriation;
+- b) du titre III : Mesures préalables à l’expropriation, en entier;
+- c) de l’article 43 du titre IV : Commission d’estimation;
+- d) des articles 62, lettre a, et 71 du titre VI : Recours à la chambre administrative de la Cour de justice (11);(4)
+- e) des articles 80 et 81a du titre VII : Exécution;
 - f) du titre VIII : Dispositions diverses et finales, en entier.
 
 ### Chapitre II Indemnité d’expropriation et estimation des terrains
@@ -446,7 +446,7 @@ Le projet d’expropriation doit comporter :
 
 ##### Art. 79(1) Dispositions applicables et recours <a id="art-79"></a>
 
-1 Sous réserve des dispositions de la présente section, la procédure prévue par le titre V de la loi sur l’expropriation est applicable. (5) 2 Les décisions de la commission cantonale de conciliation et d’estimation peuvent faire l’objet d’un recours au Tribunal administratif. (3) 3 L’article 50 de la loi sur l’expropriation est applicable devant le Tribunal administratif. (5)
+1 Sous réserve des dispositions de la présente section, la procédure prévue par le titre V de la loi sur l’expropriation est applicable. (5) 2 Les décisions de la commission cantonale de conciliation et d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3) 3 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(5)
 
 ##### Art. 80 Dépôt des dossiers <a id="art-80"></a>
 
@@ -454,13 +454,13 @@ Le département transmet à la commission d’estimation le dossier de tous les 
 
 ##### Art. 81 Transaction <a id="art-81"></a>
 
-1 Toute transaction amiable ou conciliatoire doit être homologuée soit par la commission d’estimation, soit par le Tribunal administratif. (5) 2 Le procès-verbal d’homologation doit indiquer séparément les divers éléments de l’indemnité; il a même valeur que les décisions définitives de l’instance qui l’a homologué.
+1 Toute transaction amiable ou conciliatoire doit être homologuée soit par la commission d’estimation, soit par la chambre administrative de la Cour de justice (11).(5) 2 Le procès-verbal d’homologation doit indiquer séparément les divers éléments de l’indemnité; il a même valeur que les décisions définitives de l’instance qui l’a homologué.
 
 ##### Art. 82(1) <a id="art-82"></a>
 
 ##### Art. 83 Décision <a id="art-83"></a>
 
-La commission d’estimation ou le Tribunal administratif (5) tranche simultanément toutes les questions relatives à une opération d’expropriation déterminée.
+La commission d’estimation ou la chambre administrative de la Cour de justice (11) tranche simultanément toutes les questions relatives à une opération d’expropriation déterminée.
 
 #### Section 3 Estimation des nouveaux immeubles
 
@@ -474,15 +474,15 @@ La commission d’estimation ou le Tribunal administratif (5) tranche simultané
 
 1 La commission est compétente pour contrôler et modifier l’estimation des nouveaux immeubles et la répartition des excédents; elle ne peut revoir les dispositions du plan d’aménagement et du projet de réunion et de division parcellaires. Procédure 2 Elle tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises en application de l’article 80. Décision 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
-##### § 2 Recours au Tribunal administratif(3) <a id="art-2"></a>
+##### § 2 Recours à la chambre administrative de la Cour de justice (11) <a id="art-2"></a>
 
 ##### Art. 86 Recours <a id="art-86"></a>
 
-Les décisions de la commission d’estimation peuvent faire l’objet d’un recours au Tribunal administratif. (3)
+Les décisions de la commission d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
 
 ##### Art. 87 Compétence <a id="art-87"></a>
 
-1 La compétence du Tribunal administratif(3) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 85. Procédure 2 L’article 50 de la loi sur l’expropriation est applicable devant le Tribunal administratif. (3) Décision 3 Le Tribunal administratif(3) tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises dans la procédure d’expropriation. 4 Les décisions sont communiquées au département et à l’entreprise de remembrement.
+1 La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 85. Procédure 2 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(3) Décision 3 La chambre administrative de la Cour de justice (11) tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises dans la procédure d’expropriation. 4 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
 ##### § 3 Approbation du tableau définitif des estimations <a id="art-3"></a>
 
@@ -492,7 +492,7 @@ Les décisions de la commission d’estimation peuvent faire l’objet d’un re
 
 ##### Art. 89 Homologation <a id="art-89"></a>
 
-A l’échéance du délai prévu à l’article 88, alinéa 2, le tableau définitif est soumis pour homologation au Tribunal administratif. (3)
+(11).(3) A l’échéance du délai prévu à l’article 88, alinéa 2, le tableau définitif est soumis pour homologation à la chambre administrative de la Cour de justice
 
 ### Chapitre IV Distribution des nouveaux immeubles
 
@@ -721,15 +721,15 @@ Sont exonérés des droits de timbre tous les écrits nécessaires à l’applic
 
 1 Les notifications et communications officielles prescrites par la présente loi sont faites par lettre recommandée. 2 Les propriétaires d’immeubles ou titulaires de droits domiciliés hors du canton ne peuvent invoquer le défaut de réception de l’avis s’ils n’ont pas de mandataire à Genève.
 
-### Art. 131 Computation des délais <a id="art-131"></a>
+### Art. 131(10) Computation des délais <a id="art-131"></a>
 
-Les dispositions de la loi de procédure civile relatives à la computation des délais sont applicables.
+Les dispositions du code de procédure civile suisse relatives à la computation des délais sont applicables.
 
 ### Art. 132 Règlement <a id="art-132"></a>
 
 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
 11.06.1965 24.07.1965
 
@@ -737,25 +737,24 @@ Le Conseil d’Etat est chargé d’édicter le règlement d’application de la
 
 Modifications :
 
-| 1. n.t. : 42/1, 79; | 06.12.1968 | 01.03.1969 |
-|---|---|---|
+1\. n.t. : 42/1, 79; 06.12.1968 01.03.1969 a. : 35/2 (d. : 35/3 >> 35/2), 39/2, 82, 84/2, 86/2
 
-a. : 35/2 (d. : 35/3 >> 35/2), 39/2, 82, 84/2, 86/2
+2\. n.t. : 124/d, 126/g 09.10.1969 01.01.1970
 
-| 2. n.t. : 124/d, 126/g | 09.10.1969 | 01.01.1970 |
-|---|---|---|
-| 3. n.t. : §2 de la section 2 du chap. II du | 29.05.1970 | 21.06.1971 |
+3\. n.t. : §2 de la section 2 du chap. II du 29.05.1970 21.06.1971 titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86, 87/1-3, 89
 
-titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86, 87/1-3, 89
+4\. n.t. : 66/d, 79/1 30.04.1971 22.06.1971
 
-| 4. n.t. : 66/d, 79/1 | 30.04.1971 | 22.06.1971 |
-|---|---|---|
-| 5. n. : 79/3; n.t. : 79/1, 81/1, 83 | 18.03.1972 | 29.04.1972 |
-| 6. Restructuration des chap. I-II du titre I; | 18.04.1975 | 31.05.1975 |
+5\. n. : 79/3; n.t. : 79/1, 81/1, 83 18.03.1972 29.04.1972
 
-n.t. : intitulé de la loi, 2-4, 5-8, 13, 29
+6\. Restructuration des chap. I-II du titre I; 18.04.1975 31.05.1975 n.t. : intitulé de la loi, 2-4, 5-8, 13, 29
 
-| 7. n.t. : 2 | 14.04.1988 | 11.06.1988 |
-|---|---|---|
-| 8. n.t. : dénomination du département (10/1) | 28.04.1994 | 25.06.1994 |
-| 9. n.t. : rectification selon 7C/1, B 2 05 (10) | 30.05.2006 | 30.05.2006 |
+7\. n.t. : 2 14.04.1988 11.06.1988
+
+8\. n.t. : dénomination du département (10/1) 28.04.1994 25.06.1994
+
+9\. n.t. : rectification selon 7C/1, B 2 05 (10) 30.05.2006 30.05.2006
+
+10\. n.t. : 46/2, 131 28.11.2010 01.01.2011
+
+11\. n.t. : rectification selon 7C/1, B 2 05 (paragraphe 2 de la section 2 du chap. II du titre II, 39, 40 (note), 40, 41, 42/2, 66/d, 79/2, 79/3, 81/1, 83, paragraphe 2 de la 01.01.2011 01.01.2011 section 3 du chap. III du titre III, 86, 87/1, 87/2, 87/3, 89)

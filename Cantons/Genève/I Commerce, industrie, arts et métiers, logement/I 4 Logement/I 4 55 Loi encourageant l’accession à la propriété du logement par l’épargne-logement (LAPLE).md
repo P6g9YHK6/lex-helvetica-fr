@@ -4,7 +4,7 @@ nr: "I 4 55"
 title: "Loi encourageant l’accession à la propriété du logement par l’épargne-logement"
 short: "LAPLE"
 link: "https://www.lexfind.ch/fe/de/tol/31489"
-version_date: "2008-07-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1983-01-01"
 source_format: "pdf"
@@ -115,9 +115,9 @@ Pour bénéficier de l’aide de l’Etat, les titulaires des livrets d’éparg
 
 ## Chapitre VII Dispositions financières et finales
 
-### Art. 17(2) Hypothèque légale <a id="art-17"></a>
+### Art. 17(5) Hypothèque légale <a id="art-17"></a>
 
-Les créances de l’Etat découlant de l’article 10, alinéa 2, sont au bénéfice d’une hypothèque légale assimilée à celles prévues à l’article 80, alinéa 1, lettre d, 3°, de la loi d’application du code civil et du code des obligations, du 7 mai 1981.
+Les créances de l’Etat découlant de l’article 10, alinéa 2, sont au bénéfice d’une hypothèque légale assimilée à celles prévues à l’article 160, alinéa 1, lettre d, chiffre 3, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 
 ### Art. 18 Maximum des engagements de l’Etat <a id="art-18"></a>
 
@@ -144,3 +144,4 @@ Modifications :
 | 2. n.t. : 17 | 07.05.1981 | 01.01.1982 |
 | 3. n.t. : 19 | 24.06.1982 | 01.01.1983 |
 | 4. n.t. : 10/3a | 24.01.2008 | 01.07.2008 |
+| 5. n.t. : 17 | 28.11.2010 | 01.01.2011 |

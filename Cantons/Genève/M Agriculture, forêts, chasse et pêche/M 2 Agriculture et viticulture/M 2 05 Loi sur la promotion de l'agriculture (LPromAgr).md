@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2008-04-08"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Le canton prend des mesures pour maintenir une population paysanne et une surfac
 
 ### Art. 3 Mise en œuvre <a id="art-3"></a>
 
-Sont, en particulier favorisés, dans le cadre de la réalisation des buts de la présente loi, le développement durable de l’agriculture genevoise, ainsi que l’esprit d’entreprise des agriculteurs et de leurs organisations professionnelles.
+Sont en particulier favorisés, dans le cadre de la réalisation des buts de la présente loi, le développement durable de l’agriculture genevoise, ainsi que l’esprit d’entreprise des agriculteurs et de leurs organisations professionnelles.
 
 ### Art. 4 Champ d’application <a id="art-4"></a>
 
@@ -194,7 +194,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 ### Art. 33 Fonds de compensation agricole <a id="art-33"></a>
 
-1 Les compensations financières, visées à l'article 22 de la présente loi, servent à alimenter, en complément à des contributions de l'Etat inscrites aux budgets, un fonds destiné à financer les mesures prévues au chapitre IV de la présente loi. 2 Le département institue une commission d'attribution du fonds de compensation agricole, chargée d'en définir l'affectation. 3 La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire.
+1 Les compensations financières, visées à l'article 22 de la présente loi, servent à alimenter, en complément à des contributions de l'Etat inscrites au budget, un fonds destiné à financer les mesures prévues au chapitre IV de la présente loi. Ce fonds peut également contribuer au financement d’autres mesures en rapport avec l’agriculture.(2) 2 Le département institue une commission d'attribution du fonds de compensation agricole, chargée d'en définir l'affectation. 3 La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire.
 
 ## Chapitre VIII Procédures
 
@@ -247,7 +247,7 @@ La présente loi entre en vigueur le 1 er janvier 2005.
 
 ### Art. 43 Dispositions transitoires <a id="art-43"></a>
 
-Organismes génétiquement modifiés 1 Seuls ont droit aux prestations cantonales prévues dans la présente loi, les agriculteurs qui n'utilisent pas d'organismes génétiquement modifiés, ni de produits qui en sont issus. 2 Le non-usage de tels organismes est attesté par tout document prouvant que les intéressés ont requis les informations nécessaires sur les produits qu'ils utilisent et leur composition. 3 Le non-respect, par les agriculteurs, de leurs engagements, entraîne la prise des mesures et sanctions prévues dans le chapitre IX de la présente loi. 4 A intervalles réguliers, le Conseil d'Etat procède à un réexamen de cette problématique, ce en fonction de l'évolution de la recherche et des prescriptions du droit fédéral.
+Organismes génétiquement modifiés 1 Seuls ont droit aux prestations cantonales prévues dans la présente loi les agriculteurs qui n'utilisent pas d'organismes génétiquement modifiés, ni de produits qui en sont issus. 2 Le non-usage de tels organismes est attesté par tout document prouvant que les intéressés ont requis les informations nécessaires sur les produits qu'ils utilisent et leur composition. 3 Le non-respect, par les agriculteurs, de leurs engagements, entraîne la prise des mesures et sanctions prévues dans le chapitre IX de la présente loi. 4 A intervalles réguliers, le Conseil d'Etat procède à un réexamen de cette problématique, ce en fonction de l'évolution de la recherche et des prescriptions du droit fédéral.
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -255,7 +255,8 @@ Organismes génétiquement modifiés 1 Seuls ont droit aux prestations cantonale
 
 ### L sur la promotion de l’agriculture
 
-Modification :
+Modifications :
 
 | 1. n. : 34/3 | 25.01.2008 | 08.04.2008 |
 |---|---|---|
+| 2. n.t. : 33/1 | 01.07.2010 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "J 4 07"
 title: "Loi sur l'Hospice général"
 short: "LHG"
 link: "https://www.lexfind.ch/fe/de/tol/31723"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2006-05-16"
 source_format: "pdf"
@@ -177,7 +177,7 @@ Les relations entre l'Hospice général et son personnel sont régies par la lé
 
 #### Art. 24 Secret de fonction <a id="art-24"></a>
 
-1 Le conseil d'administration, la direction et les membres du personnel sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(1), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel chargés d'effectuer des enquêtes en lien avec l'octroi de prestations d'aide sociale sont assermentés par le Conseil d'Etat conformément à la loi sur la prestation des serments, du 24 septembre 1965. 4 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d'administration de l'Hospice général, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+1 Le conseil d'administration, la direction et les membres du personnel sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(2), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel chargés d'effectuer des enquêtes en lien avec l'octroi de prestations d'aide sociale sont assermentés par le Conseil d'Etat conformément à la loi sur la prestation des serments, du 24 septembre 1965. 4 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d'administration de l'Hospice général, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat. 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 7 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (1)
 
 #### Art. 25 Communication de données <a id="art-25"></a>
 
@@ -250,7 +250,8 @@ L'Hospice général dispose d'un délai d'une année dès l'entrée en vigueur d
 
 ### L sur l'Hospice général
 
-Modification :
+Modifications :
 
-| 1. n.t. : rectification selon 7C/1, B 2 05 (24/1) | 31.08.2010 | 31.08.2010 |
+| 1. n.t. : 24/7 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (24/1) | 31.08.2010 | 31.08.2010 |

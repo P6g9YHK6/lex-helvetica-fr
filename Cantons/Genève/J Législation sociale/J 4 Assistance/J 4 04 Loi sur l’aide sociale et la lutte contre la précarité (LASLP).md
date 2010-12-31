@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’aide sociale et la lutte contre la précarité"
 short: "LASLP"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2009-07-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -348,7 +348,7 @@ Toute décision prise par l'Hospice général en application de la présente loi
 
 ### Art. 52 Recours <a id="art-52"></a>
 
-Les décisions sur opposition de la direction de l'Hospice général peuvent faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours à partir de leur notification.
+Les décisions sur opposition de la direction de l'Hospice général peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (5) dans un délai de 30 jours à partir de leur notification.
 
 ### Art. 53 Force exécutoire <a id="art-53"></a>
 
@@ -399,3 +399,6 @@ Modifications :
 | 4. n. : (d. : 21/3 >> 21/4) 21/3; | 14.11.2008 | 01.07.2009 |
 
 n.t. : 22, 25 (note), 25/1
+
+| 5. n.t. : rectification selon 7C/1, B 2 05 (52) | 01.01.2011 | 01.01.2011 |
+|---|---|---|

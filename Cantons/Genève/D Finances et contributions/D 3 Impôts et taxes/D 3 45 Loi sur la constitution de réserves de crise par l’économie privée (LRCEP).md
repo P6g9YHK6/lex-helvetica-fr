@@ -4,7 +4,7 @@ nr: "D 3 45"
 title: "Loi sur la constitution de réserves de crise par l’économie privée"
 short: "LRCEP"
 link: "https://www.lexfind.ch/fe/de/tol/31398"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -50,7 +50,7 @@ La présente loi est applicable aux entreprises inscrites au registre du commerc
 
 ## Art. 8(6) <a id="art-8"></a>
 
-1 Les décisions des autorités fédérales et, le cas échéant, du Tribunal administratif fédéral lient l'autorité chargée de l'application de la présente loi. 2 Toutefois, ceux des litiges relatifs à la ristourne de l'impôt cantonal et communal dont le sort ne découle pas automatiquement de la décision du Tribunal administratif fédéral peuvent être soumis à la commission cantonale de recours en matière administrative, puis au Tribunal administratif, conformément aux articles 44 et suivants de la loi de procédure fiscale, du 4 octobre 2001.
+1 Les décisions des autorités fédérales et, le cas échéant, du Tribunal administratif fédéral lient l'autorité chargée de l'application de la présente loi. 2 Toutefois, ceux des litiges relatifs à la ristourne de l'impôt cantonal et communal dont le sort ne découle pas automatiquement de la décision du Tribunal administratif fédéral peuvent être soumis au Tribunal administratif de première instance(7), puis à la chambre administrative de la Cour de justice (7), conformément aux articles 44 et suivants de la loi de procédure fiscale, du 4 octobre 2001.
 
 ## Art. 9 <a id="art-9"></a>
 
@@ -75,7 +75,7 @@ Modifications :
 | 1. n.t. : préambule | 15.11.1958 | 01.04.1959 |
 |---|---|---|
 
-Création du RSG
+Création du rs/GE
 
 | 2. n. : 11/2 | 16.12.1988 | 01.01.1989 |
 |---|---|---|
@@ -83,3 +83,4 @@ Création du RSG
 | 4. n.t. : 8/2 | 11.06.1999 | 01.01.2000 |
 | 5. n.t. : 8/2 | 04.10.2001 | 01.01.2002 |
 | 6. n.t. : 8 | 18.09.2008 | 01.01.2009 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (8/2) | 01.01.2011 | 01.01.2011 |

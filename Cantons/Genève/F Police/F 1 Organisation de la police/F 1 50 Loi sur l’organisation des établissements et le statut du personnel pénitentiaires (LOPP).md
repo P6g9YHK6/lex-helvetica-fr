@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Champ d’application <a id="art-1"></a>
 
-1 La présente loi détermine l’organisation de la prison, ainsi que les droits et obligations du personnel. 2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(19), du 4 décembre 1997, et à son règlement d’application. (8) 3 Le Conseil d’Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. (13) 4 Sont réservées en particulier les dispositions du droit fédéral, des concordats conclus entre l’Etat de Genève et d’autres cantons, ainsi que du code de procédure pénale, du 29 septembre 1977.
+1 La présente loi détermine l’organisation de la prison, ainsi que les droits et obligations du personnel. 2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(20), du 4 décembre 1997, et à son règlement d’application. (8) 3 Le Conseil d’Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. (13) 4 Sont réservées en particulier les dispositions du droit fédéral ainsi que celles des concordats conclus entre l’Etat de Genève et d’autres cantons. (17)
 
 ## Chapitre II Organisation
 
@@ -39,11 +39,11 @@ La direction et le personnel de la prison sont placés sous l’autorité du dir
 - a) les fonctionnaires de la prison, soit au maximum : 1° 1 directeur, 2° 1 directeur adjoint, 1 gardien-chef et 2 gardiens-chefs adjoints, 3° 7 gardiens sous-chefs, 4° 1 surveillante-chef, 5° 190 gardiens principaux, gardiens principaux adjoints et gardiens, 6° 25 surveillantes principales, surveillantes principales adjointes et surveillantes;
 - b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives.
 
-2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus. 3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (18) (ci-après : département), compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
+2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus. 3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (19) (ci-après : département), compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
 
 ### Art. 4 Attributions du directeur <a id="art-4"></a>
 
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (18).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
+1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (19).(11) 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
 
 ### Art. 5 Conseil de direction <a id="art-5"></a>
 
@@ -88,7 +88,7 @@ Les fonctionnaires prêtent serment par-devant le chef du département, conform�
 
 ### Art. 9(10) Secret de fonction <a id="art-9"></a>
 
-1 Le personnel de la prison est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(19), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département.
+1 Le personnel de la prison est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(20), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département.
 
 ### Art. 10 Interdiction d’accepter des avantages personnels <a id="art-10"></a>
 
@@ -118,7 +118,7 @@ Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis don
 
 ### Art. 14A(14) Résiliation des rapports de service <a id="art-14a"></a>
 
-1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de la prison pour motif fondé, notamment en raison de l'inaptitude à remplir les exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement de la prison. 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat. 3 Le délai de résiliation des rapports de service est de trois mois pour la fin d'un mois. 4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (19), du 4 décembre 1997, s'appliquent par analogie. 5 L'article 15 de la présente loi demeure réservé.
+1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de la prison pour motif fondé, notamment en raison de l'inaptitude à remplir les exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement de la prison. 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat. 3 Le délai de résiliation des rapports de service est de 3 mois pour la fin d'un mois. 4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (20), du 4 décembre 1997, s'appliquent par analogie. 5 L'article 15 de la présente loi demeure réservé.
 
 ### Art. 15(14) Mise à la retraite pour cause d’invalidité <a id="art-15"></a>
 
@@ -128,15 +128,9 @@ Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis don
 
 1 Indépendamment des dispositions de l'article 15, le Conseil d'Etat peut accorder des prestations spéciales au fonctionnaire atteint d'une invalidité permanente, totale ou partielle, lorsque celle-ci est la conséquence de lésions subies dans l'accomplissement du service. 2 Le Conseil d’Etat peut déléguer cette compétence au chef du département agissant d’entente avec l’office du personnel de l’Etat.
 
-### Art. 16 Limite d’âge <a id="art-16"></a>
+### Art. 16(21) Age de la retraite et limite d'âge <a id="art-16"></a>
 
-1 La limite d’âge est fixée à :
-
-- a) 63 ans révolus pour le directeur, le directeur adjoint et le gardien-chef;
-- b) 60 ans révolus pour les gardiens-chefs adjoints;
-- c) 57 ans révolus pour tous les autres fonctionnaires.
-
-2 Lorsqu’ils n’ont pas encore droit au maximum de pension correspondant à leur grade (art. 19 des statuts de la caisse de prévoyance des fonctionnaires de police et de la prison, ciaprès : la caisse de prévoyance) et qu’ils sont capables de remplir leurs fonctions, les membres de la caisse de prévoyance qui atteignent la limite d’âge peuvent être autorisés, sur demande, à rester en activité. Toutefois, cette autorisation ne peut se prolonger au-delà du jour où l’intéressé a droit au maximum de pension, ni dépasser de 2 ans la limite d’âge.
+1 L'âge de la retraite des fonctionnaires de la prison est fixé à 58 ans. 2 La limite d'âge pour les fonctionnaires de la prison est fixée à 65 ans.
 
 ### Art. 17 Peines disciplinaires <a id="art-17"></a>
 
@@ -162,19 +156,19 @@ Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis don
 
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
 
-### Art. 20A(15) Proposition de réintégration par le Tribunal administratif <a id="art-20a"></a>
+### Art. 20A(15) Proposition de réintégration par la chambre administrative de la Cour de justice (22) <a id="art-20a"></a>
 
-1 Le Tribunal administratif qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, le Tribunal administratif fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service ou de fonction.
+1 La chambre administrative de la Cour de justice (22) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (22) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (22) a constaté l'absence de violation des devoirs de service ou de fonction.
 
 ## Chapitre IV Traitements et autres prestations
 
-### Art. 21(17) Traitements <a id="art-21"></a>
+### Art. 21(18) Traitements <a id="art-21"></a>
 
-Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(19), du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
+Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(20), du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
 
-### [Art. 22, 23](17)
+### [Art. 22, 23](18)
 
-#### Art. 24(17) Indemnité pour risques inhérents à la fonction <a id="art-24"></a>
+#### Art. 24(18) Indemnité pour risques inhérents à la fonction <a id="art-24"></a>
 
 Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhérents à la fonction.
 
@@ -186,7 +180,7 @@ Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhé
 
 L’Etat fournit aux fonctionnaires l’habillement nécessaire à l’accomplissement du service.
 
-#### Art. 26A(17) Indemnités <a id="art-26a"></a>
+#### Art. 26A(18) Indemnités <a id="art-26a"></a>
 
 Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de la prison conformément à la présente loi.
 
@@ -254,6 +248,9 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 | 15. n.t. : 20, 20A | 18.09.2008 | 01.01.2009 |
 |---|---|---|
 | 16. n.t. : 22/b, 24 | 13.11.2008 | 01.01.2009 |
-| 17. n. : 26A; n.t. : 21, 24; a. : 22, 23 | 17.12.2009 | 16.02.2010 |
-| 18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1) | 18.05.2010 | 18.05.2010 |
-| 19. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21) | 31.08.2010 | 31.08.2010 |
+| 17. n.t. : 1/4 | 27.08.2009 | 01.01.2011 |
+| 18. n. : 26A; n.t. : 21, 24; a. : 22, 23 | 17.12.2009 | 16.02.2010 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1) | 18.05.2010 | 18.05.2010 |
+| 20. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21) | 31.08.2010 | 31.08.2010 |
+| 21. n.t. : 16 | 03.12.2010 | 01.01.2011 |
+| 22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3) | 01.01.2011 | 01.01.2011 |

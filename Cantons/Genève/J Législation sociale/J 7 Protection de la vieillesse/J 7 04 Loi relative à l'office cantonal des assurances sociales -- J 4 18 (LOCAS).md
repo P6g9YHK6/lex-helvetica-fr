@@ -4,7 +4,7 @@ nr: "J 7 04"
 title: "Loi relative à l'office cantonal des assurances sociales --> J 4 18"
 short: "LOCAS"
 link: "https://www.lexfind.ch/fe/de/tol/30875"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -72,7 +72,7 @@ Le conseil d’administration est investi des pouvoirs les plus étendus pour la
 - e) il désigne l’organe de révision et se prononce sur son rapport annuel;
 - f) il arrête les principes de la perception et le taux des contributions aux frais administratifs de la caisse, sur proposition de cette dernière;
 - g) il nomme et révoque la direction de l’OCAS ainsi que des institutions qu'il regroupe;
-- h) il établit le statut du personnel et fixe les traitements après consultation des organisations représentatives du personnel; la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(8), du 4 décembre 1997, s'applique;
+- h) il établit le statut du personnel et fixe les traitements après consultation des organisations représentatives du personnel; la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(9), du 4 décembre 1997, s'applique;
 - i) il exerce la surveillance sur les caisses cantonales publiques d’allocations familiales (art. 20, loi cantonale sur les allocations familiales, du 1 er mars 1996). Il peut en confier l'exécution à la caisse.
 - j) d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée par l’article 2, ordonne toutes études et tous actes que requièrent la bonne administration de l’établissement et le développement de son activité.
 
@@ -99,7 +99,7 @@ Le conseil d’administration est investi des pouvoirs les plus étendus pour la
 
 ### Art. 11 Secret <a id="art-11"></a>
 
-1 Le conseil d'administration, le directeur, le personnel de l'OCAS et des institutions regroupées sont soumis au secret conformément aux articles 320 et 321 du code pénal suisse et à l'article 33 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000 (ci-après : LPGA). Les articles 50a LAVS et 66a LAI sont réservés.(2) 2 En matière de lutte contre le travail au noir, les articles 11 et 12 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 (ci-après : loi fédérale contre le travail au noir), ainsi que le chapitre IVA de la loi sur l'inspection et les relations du travail, du 12 mars 2004, sont applicables.(6) 3 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(8), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. (6) 4 Le personnel médical et ses auxiliaires communiquent des indications sur les affections des assurés au personnel non médical dans les limites nécessaires à l’administration de l’assurance, et dans le respect de la protection des données.(6) 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif, pour être entendus comme témoins sur les constatations qu’ils ont pu faire en raison de leurs fonctions ou au cours de leur service, doivent donner sans retard connaissance de la citation au conseil d’administration, en demandant l’autorisation de témoigner. Le conseil d'administration peut déléguer cette compétence à son président.(6) 6 Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. (6) 7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. (6)
+1 Le conseil d'administration, le directeur, le personnel de l'OCAS et des institutions regroupées sont soumis au secret conformément aux articles 320 et 321 du code pénal suisse et à l'article 33 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000 (ci-après : LPGA). Les articles 50a LAVS et 66a LAI sont réservés.(2) 2 En matière de lutte contre le travail au noir, les articles 11 et 12 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 (ci-après : loi fédérale contre le travail au noir), ainsi que le chapitre IVA de la loi sur l'inspection et les relations du travail, du 12 mars 2004, sont applicables.(6) 3 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(9), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. (6) 4 Le personnel médical et ses auxiliaires communiquent des indications sur les affections des assurés au personnel non médical dans les limites nécessaires à l’administration de l’assurance, et dans le respect de la protection des données.(6) 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif, pour être entendus comme témoins sur les constatations qu’ils ont pu faire en raison de leurs fonctions ou au cours de leur service, doivent donner sans retard connaissance de la citation au conseil d’administration, en demandant l’autorisation de témoigner. Le conseil d'administration peut déléguer cette compétence à son président.(6) 6 Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. (6) 7 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (8)
 
 ## Chapitre II Caisse cantonale de compensation
 
@@ -186,9 +186,9 @@ Le contrôle périodique de la caisse s’effectue conformément au droit fédé
 
 1 Les décisions prises par la caisse peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure.(5) 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. 3 La procédure d'opposition est gratuite. 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut être formé recours.
 
-### Art. 27A(2) Recours <a id="art-27a"></a>
+### Art. 27A(10) Recours <a id="art-27a"></a>
 
-Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30 jours à partir de leur notification.
+Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice, dans un délai de 30 jours à partir de leur notification.
 
 ### Art. 27B(2) Révision et reconsidération <a id="art-27b"></a>
 
@@ -204,7 +204,7 @@ Les délais en jours ou en mois fixés par la loi, par la caisse ou l'office ne 
 
 ### Art. 27D(2) Assistance juridique gratuite <a id="art-27d"></a>
 
-1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant la caisse ou l'office. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l'article 27A de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant la caisse ou l'office. 2 Les modalités d'octroi de cette assistance sont définies par le règlement. 3 En cas de recours au sens de l’article 27A de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985.(10)
 
 ### Art. 28 Tribunal arbitral <a id="art-28"></a>
 
@@ -239,7 +239,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 1 Les effets de la présente loi sont évalués par une instance extérieure désignée par le Conseil d'Etat :
 
 - a) pour la première fois en 2005;
-- b) par la suite tous les cinq ans. (3)
+- b) par la suite tous les 5 ans. (3)
 
 2 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 
@@ -274,5 +274,7 @@ n.t. : 11/1, 21, 25, 27, 29/2-3, 30/2, 31; a. : 20
 
 (d. : 16/2 >> 16/3) 16/2
 
-| 8. n.t. : rectification selon 7C/1, B 2 05 (6/h, 11/3) | 31.08.2010 | 31.08.2010 |
+| 8. n.t. : 11/7 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
+| 9. n.t. : rectification selon 7C/1, B 2 05 (6/h, 11/3) | 31.08.2010 | 31.08.2010 |
+| 10. n.t. : 27A, 27D/3 | 26.09.2010 | 01.01.2011 |

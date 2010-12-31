@@ -4,7 +4,7 @@ nr: "L 2 10"
 title: "Loi sur l'occupation des eaux publiques"
 short: "LOEP"
 link: "https://www.lexfind.ch/fe/de/tol/31801"
-version_date: "2008-11-25"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2008-11-25"
 source_format: "pdf"
@@ -193,9 +193,9 @@ L'exécution des mesures prescrites ne dégage en rien le bénéficiaire ou l'ex
 
 Les décisions prises en vertu de la présente loi ou de ses règlements d'application peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en matière de constructions.
 
-#### Art. 34 Recours au Tribunal administratif <a id="art-34"></a>
+#### Art. 34 Recours à la chambre administrative de la Cour de justice (1) <a id="art-34"></a>
 
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+Au surplus, le recours à la chambre administrative de la Cour de justice (1) est régi par l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (1), et par la loi sur la procédure administrative, du 12 septembre 1985.
 
 #### Art. 35 Effet suspensif <a id="art-35"></a>
 
@@ -217,4 +217,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### L sur l’occupation des eaux publiques
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (34 (note), 34) | 01.01.2011 | 01.01.2011 |
+|---|---|---|

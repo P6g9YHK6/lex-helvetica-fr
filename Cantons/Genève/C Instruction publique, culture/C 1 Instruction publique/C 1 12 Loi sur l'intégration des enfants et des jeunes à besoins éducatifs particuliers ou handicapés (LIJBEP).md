@@ -4,7 +4,7 @@ nr: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 short: "LIJBEP"
 link: "https://www.lexfind.ch/fe/de/tol/31837"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -87,7 +87,7 @@ Afin de garantir les meilleures chances d’autonomie à la majorité :
 
 ## Art. 10 Voies de recours <a id="art-10"></a>
 
-1 Les décisions rendues par le secrétariat à la pédagogie spécialisée peuvent faire l'objet d'un recours auprès du Tribunal administratif, dans un délai de 30 jours à compter de leur notification. 2 Toutes décisions du département relatives au projet d'intégration des enfants et des jeunes peuvent faire l'objet d'un recours conformément aux dispositions de la loi sur l'instruction publique, du 6 novembre 1940.
+1 Les décisions rendues par le secrétariat à la pédagogie spécialisée peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (2), dans un délai de 30 jours à compter de leur notification. 2 Toutes décisions du département relatives au projet d'intégration des enfants et des jeunes peuvent faire l'objet d'un recours conformément aux dispositions de la loi sur l'instruction publique, du 6 novembre 1940.
 
 ## Art. 11 Concept cantonal <a id="art-11"></a>
 
@@ -111,7 +111,8 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 ## L sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (9/1a) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (10/1) | 01.01.2011 | 01.01.2011 |

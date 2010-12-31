@@ -4,7 +4,7 @@ nr: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 short: "LRDBH"
 link: "https://www.lexfind.ch/fe/de/tol/31228"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -51,7 +51,7 @@ La présente loi régit :
 
 #### Art. 4 Principe <a id="art-4"></a>
 
-1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de l'économie et de la santé(15) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification des conditions de l’autorisation antérieure. 3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement. L’accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
+1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de l'économie et de la santé(16) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification des conditions de l’autorisation antérieure. 3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement. L’accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
 
 #### Art. 5 Conditions relatives à l’exploitant <a id="art-5"></a>
 
@@ -313,7 +313,7 @@ Les cabarets-dancings et, en règle générale, les dancings offrant des product
 
 - a) aux adolescents de moins de 16 ans, à moins qu’ils ne soient accompagnés d’une personne ayant autorité sur eux;
 - b) aux personnes en état d’ébriété;
-- c) aux personnes auxquelles l’accès à des débits de boissons alcooliques a été interdit en application de l’article 56 du code pénal suisse, du 21 décembre 1937;
+- c) (15)
 - d) aux personnes mises sous tutelle pour cause d’ivrognerie en application de l’article 370 du code civil suisse, du 10 décembre 1907.
 
 2 L’exploitant ainsi que toute personne participant à l’exploitation ou à l’animation de l’établissement ne doivent pas inciter le personnel à faire usage de boissons alcooliques. 3 Le département prend les mesures adéquates pour assurer, à l’attention des exploitants, la publicité à donner aux interdictions prévues à l’alinéa 1, lettres c et d, ainsi qu’à leur levée.
@@ -492,10 +492,15 @@ Le département peut prononcer la suspension, pour une durée de 6 à 24 mois, d
 1 Le montant des émoluments est fixé par le règlement d’exécution dans les limites suivantes :
 
 - a) autorisation d’exploiter (art. 4) 10 à 500 F
-- b) (4)
-- c) accord de principe de création (art. 8A) 10 à 500 F(4)
-- d) autorisation de prolongation de l’horaire d’exploitation (art. 18) 10 à 30 F
-- e) autorisation de danse (art. 59) 50 à 150 F
+
+b)(4)
+
+c) accord de principe de création (art. 8A) 10 à 500 F(4)
+
+d) autorisation de prolongation de l’horaire d’exploitation (art. 18) 10 à 30 F
+
+e) autorisation de danse (art. 59) 50 à 150 F
+
 - f) autorisation d’animation et de présentation de spectacles (art. 62) 50 à 150 F
 - g) certificat de capacité (art. 9) 200 à 600 F
 
@@ -591,4 +596,5 @@ n.t. : 43, 48; n. : 4/3, 8A, 20A; 01.01.1997 n.t. : 2, 6/1, 15/3, 27, 54, 67/1, 
 | 12. a. : 74/2 | 17.11.2006 | 27.01.2007 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (3/1b) | 01.01.2008 | 01.01.2008 |
 | 14. n.t. : 5/2, 7/2a | 24.01.2008 | 01.07.2008 |
-| 15. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
+| 15. a. : 49/1c | 27.08.2009 | 01.01.2011 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |

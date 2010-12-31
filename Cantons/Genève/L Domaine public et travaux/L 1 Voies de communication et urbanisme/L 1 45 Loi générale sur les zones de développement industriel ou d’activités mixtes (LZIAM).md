@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -125,7 +125,7 @@ Avis 1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un dr
 - c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par lui ou, à défaut d’acceptation de cette offre;
 - d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique. Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat postérieurement à la date du dépôt de l’acte au registre foncier, le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte. Remboursement des frais
 
-5 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par la suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige. Intérêts courus 6 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par l’Etat, au taux usuel d’une hypothèque en premier rang. Voie de recours 7 La décision du Conseil d’Etat d’exercer son droit de préemption peut faire l’objet d’un recours auprès du Tribunal administratif.
+5 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par la suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige. Intérêts courus 6 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par l’Etat, au taux usuel d’une hypothèque en premier rang. Voie de recours 7 La décision du Conseil d’Etat d’exercer son droit de préemption peut faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (11).
 
 ### Section 3 Droit de réméré
 
@@ -184,3 +184,4 @@ Modifications :
 | 8. n.t. : 15 | 17.11.2006 | 27.01.2007 |
 | 9. n. : 4/3, 4/4 | 18.09.2009 | 24.11.2009 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 18.05.2010 | 18.05.2010 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (12/7) | 01.01.2011 | 01.01.2011 |

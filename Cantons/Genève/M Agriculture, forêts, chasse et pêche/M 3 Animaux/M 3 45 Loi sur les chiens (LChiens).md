@@ -4,7 +4,7 @@ nr: "M 3 45"
 title: "Loi sur les chiens"
 short: "LChiens"
 link: "https://www.lexfind.ch/fe/de/tol/31214"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -170,7 +170,7 @@ En cas d'inobservation des dispositions de la présente loi et de son règlement
 
 ### Art. 25(3) Dispositions pénales <a id="art-25"></a>
 
-1 Les infractions à la présente loi et à ses dispositions d'application sont passibles des peines de police, sous réserve des dispositions pénales contenues dans la loi fédérale sur la protection des animaux, du 9 mars 1978. 2 Les amendes sont doublées en cas de récidive. 3 La poursuite de ces contraventions se prescrit par 5 ans. L'article 71 du code pénal suisse est applicable par analogie. 4 La tentative et la complicité sont punissables.
+1 Sous réserve des dispositions pénales contenues dans la loi fédérale sur la protection des animaux, du 16 décembre 2005, les infractions à la présente loi et à ses dispositions d’application sont passibles de l’amende.(5) 2 Les amendes sont doublées en cas de récidive. 3 La poursuite de ces contraventions se prescrit par 5 ans. (5) 4 La tentative et la complicité sont punissables.
 
 ### Art. 26(3) Constatation des infractions <a id="art-26"></a>
 
@@ -215,3 +215,4 @@ n.t.: 1, 2, 8/2, 10, 12, 14, 24, 25, 26; a. : section 2 du chap. IV (d. : sectio
 
 | 4. n.t. : 27 | 18.09.2008 | 01.01.2009 |
 |---|---|---|
+| 5. n.t. : 25/1; a. : 25/3 phr. 2 | 27.08.2009 | 01.01.2011 |

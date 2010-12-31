@@ -4,7 +4,7 @@ nr: "M 1 05"
 title: "Loi sur les améliorations foncières"
 short: "LAmF"
 link: "https://www.lexfind.ch/fe/de/tol/31495"
-version_date: "2008-11-11"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -48,7 +48,7 @@ Les initiatives d’entreprises collectives d’améliorations foncières peuven
 
 ### Art. 7 Autorité de surveillance <a id="art-7"></a>
 
-1 Les entreprises d’améliorations foncières sont soumises au contrôle du département désigné par le Conseil d’Etat (ci-après : département) en qualité d’autorité de surveillance. 2 Les contestations entre l’entreprise et le département peuvent faire l’objet d’un recours au Tribunal administratif.
+1 Les entreprises d’améliorations foncières sont soumises au contrôle du département désigné par le Conseil d’Etat (ci-après : département) en qualité d’autorité de surveillance. 2 Les contestations entre l’entreprise et le département peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (8).
 
 ### Art. 8 Responsabilité de l’Etat <a id="art-8"></a>
 
@@ -394,11 +394,11 @@ Lorsque les travaux sont terminés, le comité fait procéder à leur réception
 
 #### Art. 73 Inscription du nouvel état <a id="art-73"></a>
 
-1 Le conservateur du registre foncier procède à l’inscription du nouvel état de propriété sur la base du cadastre transitoire. Cette inscription peut être effectuée par sous-périmètre. 2 Les gages immobiliers sont transférés conformément à l’article 802 du code civil suisse, le débiteur ne pouvant être contraint de rembourser les créances garanties du chef de cette mutation. 3 Les droits personnels sont transférés sur les nouvelles parcelles en appliquant par analogie les dispositions relatives aux gages immobiliers. 4 En règle générale, les servitudes maintenues passent en conservant leur rang sur les nouveaux immeubles. Les servitudes modifiées et nouvelles sont inscrites à un rang préférable aux gages immobiliers et aux droits personnels annotés. 5 Les formalités de l’inscription sont régies conformément aux dispositions de la loi d’application du code civil et du code des obligations, du 7 mai 1981, lorsque cette inscription coïncide avec l’introduction du registre foncier fédéral et, par analogie, lorsque celui-ci existe déjà.
+1 Le conservateur du registre foncier procède à l’inscription du nouvel état de propriété sur la base du cadastre transitoire. Cette inscription peut être effectuée par sous-périmètre. 2 Les gages immobiliers sont transférés conformément à l’article 802 du code civil suisse, le débiteur ne pouvant être contraint de rembourser les créances garanties du chef de cette mutation. 3 Les droits personnels sont transférés sur les nouvelles parcelles en appliquant par analogie les dispositions relatives aux gages immobiliers. 4 En règle générale, les servitudes maintenues passent en conservant leur rang sur les nouveaux immeubles. Les servitudes modifiées et nouvelles sont inscrites à un rang préférable aux gages immobiliers et aux droits personnels annotés. 5 Les formalités de l’inscription sont régies conformément aux dispositions de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, lorsque cette inscription coïncide avec l’introduction du registre foncier fédéral et, par analogie, lorsque celui-ci existe déjà.(7)
 
 #### Art. 74 Mise à l’enquête <a id="art-74"></a>
 
-1 L’immatriculation du nouvel état est mise à l’enquête publique au registre foncier, conformément aux dispositions de la loi d’application du code civil et du code des obligations. 2 Le registre foncier adresse un avis recommandé à tous les propriétaires et titulaires de droits intéressés, en indiquant les voies de droit et le délai de réclamation.
+1 L’immatriculation du nouvel état est mise à l’enquête publique au registre foncier, conformément aux dispositions de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(8). 2 Le registre foncier adresse un avis recommandé à tous les propriétaires et titulaires de droits intéressés, en indiquant les voies de droit et le délai de réclamation.
 
 #### Art. 75 Modification de l’ordre des enquêtes publiques <a id="art-75"></a>
 
@@ -432,9 +432,9 @@ Le règlement précise quelles sont les valeurs passagères qui doivent être es
 
 1 Le comité notifie par lettre recommandée à chaque propriétaire un extrait du document qui répartit définitivement les frais en lui indiquant le montant de sa contribution. 2 Cette contribution est payable dans un délai de 3 mois. 3 Une réclamation, portant sur son décompte individuel, peut être adressée dans les 30 jours par le propriétaire à la commission de classification.
 
-#### Art. 82 Hypothèque légale <a id="art-82"></a>
+#### Art. 82(7) Hypothèque légale <a id="art-82"></a>
 
-Le paiement des frais d’exécution et de toutes les sommes dues par les propriétaires ressortant du tableau comparatif est garanti par une hypothèque légale privilégiée, conformément à la loi d’application du code civil et du code des obligations.
+Le paiement des frais d’exécution et de toutes les sommes dues par les propriétaires ressortant du tableau comparatif est garanti par une hypothèque légale privilégiée, conformément à la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 
 #### § 8 Procédure de dissolution <a id="art-8"></a>
 
@@ -525,3 +525,5 @@ Modifications :
 | 4. a. : 92, 97, 98, 99, 100 | 18.09.2008 | 01.01.2009 |
 | 5. n. : 12/3 | 19.09.2008 | 25.11.2008 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (10) | 11.11.2008 | 11.11.2008 |
+| 7. n.t. : 73/5, 82 | 28.11.2010 | 01.01.2011 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (7/2, 74/1) | 01.01.2011 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "K 1 21"
 title: "Loi sur les transports sanitaires urgents et l’aide sanitaire associée"
 short: "LTSU"
 link: "https://www.lexfind.ch/fe/de/tol/31627"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -77,7 +77,7 @@ Les services publics et les entreprises privées effectuant les transports sanit
 - a) en veillant à ce que le moyen de transport mobilisé réponde par son équipement à la nature et à la gravité du cas;
 - b) en donnant la priorité au véhicule disponible permettant d’assurer la prise en charge la plus rapide possible.
 
-2 Dans les cas très graves, la centrale met en oeuvre un cardiomobile, une ambulance médicalisée ou un hélicoptère. 3 En cas de désincarcération, d’intoxication par matières dangereuses, d’irradiation, de feu, de noyade ou d’explosion, la centrale fait systématiquement appel aux ambulances du service d’incendie et de secours de la Ville de Genève. Lors de désincarcération, la présence d’un médecin est obligatoire. 4 Les ambulances stationnées à l’aéroport de Genève interviennent dans le périmètre de l’aéroport, conformément à l’article 12. En outre, ces ambulances peuvent, le cas échéant, être mobilisées par la centrale en dehors du périmètre de l’aéroport en application de l’alinéa 1 du présent article.
+2 Dans les cas très graves, la centrale met en œuvre un cardiomobile, une ambulance médicalisée ou un hélicoptère. 3 En cas de désincarcération, d’intoxication par matières dangereuses, d’irradiation, de feu, de noyade ou d’explosion, la centrale fait systématiquement appel aux ambulances du service d’incendie et de secours de la Ville de Genève. Lors de désincarcération, la présence d’un médecin est obligatoire. 4 Les ambulances stationnées à l’Aéroport international de Genève interviennent dans le périmètre de l’aéroport, conformément à l’article 12. En outre, ces ambulances peuvent, le cas échéant, être mobilisées par la centrale en dehors du périmètre de l’aéroport en application de l’alinéa 1 du présent article.
 
 ## Art. 8 Responsabilité médicale <a id="art-8"></a>
 
@@ -103,7 +103,7 @@ Les ambulanciers et le personnel de la centrale sont soumis au secret profession
 
 ## Art. 12 Aéroport international de Genève <a id="art-12"></a>
 
-1 La présente loi ne définit pas l’organisation des transports ambulanciers sur le territoire de l’aéroport international de Genève. 2 Ceux-ci restent placés, dans le cadre des dispositions internationales et fédérales en la matière, sous la responsabilité de l’aéroport.
+1 La présente loi ne définit pas l’organisation des transports ambulanciers sur le territoire de l’Aéroport international de Genève. 2 Ceux-ci restent placés, dans le cadre des dispositions internationales et fédérales en la matière, sous la responsabilité de l’aéroport.
 
 ## Art. 13 Sanctions pour les agents publics <a id="art-13"></a>
 
@@ -121,7 +121,7 @@ En cas d’infraction aux dispositions de la présente loi et de ses disposition
 
 ## Art. 15 Procédure et recours <a id="art-15"></a>
 
-1 La loi sur la procédure administrative, du 12 septembre 1985, est applicable. 2 Le Tribunal administratif est compétent pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions d’exécution.
+1 La loi sur la procédure administrative, du 12 septembre 1985, est applicable. 2 La chambre administrative de la Cour de justice (7) est compétente pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions d’exécution.
 
 ## Art. 16(4) <a id="art-16"></a>
 
@@ -155,3 +155,4 @@ Modifications :
 | 4. a. : 16 | 17.11.2006 | 27.01.2007 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (14/1) | 18.05.2010 | 18.05.2010 |
 | 6. a. : 10/3 | 02.07.2010 | 31.08.2010 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 01.01.2011 | 01.01.2011 |

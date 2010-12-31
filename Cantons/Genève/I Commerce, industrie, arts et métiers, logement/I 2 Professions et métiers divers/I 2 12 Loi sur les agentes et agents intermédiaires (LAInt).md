@@ -4,7 +4,7 @@ nr: "I 2 12"
 title: "Loi sur les agentes et agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -65,7 +65,7 @@ Celui qui, étant inscrit au tableau officiel d’une profession d’agents inte
 
 ### Art. 6A(11) Commission de taxation <a id="art-6a"></a>
 
-Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal de première instance qui la préside, d'un représentant du département et d'un représentant de la profession entrant en considération (agents de fonds de commerce ou agents de renseignements).
+Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal civil (13) qui la préside, d'un représentant du département et d'un représentant de la profession entrant en considération (agents de fonds de commerce ou agents de renseignements).
 
 ## Chapitre II Profession d’agent en fonds de commerce
 
@@ -86,14 +86,14 @@ Les agents d'affaires dûment autorisés par le département qui désirent exerc
 1 Les agents en fonds de commerce sont soumis, sans préjudice des règles de droit commun, à la surveillance d’une commission de 5 membres, comprenant : Composition
 
 - a) le conseiller d’Etat chargé du département ou son délégué, qui la préside;
-- b) 1 juge au Tribunal de première instance, désigné par le tribunal;
+- b) 1 juge au Tribunal civil(13), désigné par le tribunal;
 - c) 3 autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont 1 nommé par le Conseil d’Etat et 2 par l’ensemble des agents d’affaires et des agents en fonds de commerce.
 
 2 Il est désigné en outre 2 suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce, dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agents en fonds de commerce et des agents d’affaires. 3 Le règlement d'exécution fixe la procédure relative à l'élection des 2 membres titulaires et d'un membre suppléant par l'ensemble des agents en fonds de commerce et des agents d'affaires.(11)
 
 ### Art. 11 Séances <a id="art-11"></a>
 
-1 La commission de surveillance ne peut siéger valablement que lorsque trois de ses membres au moins sont présents. 2 La commission est convoquée dans le plus bref délai par le conseiller d’Etat chargé du département toutes les fois qu’il le juge nécessaire, ou lorsqu’il est saisi d’une plainte écrite et motivée, ou encore à la demande d’un membre de la commission.(11)
+La commission de surveillance ne peut siéger valablement que lorsque 3 de ses membres au moins sont présents.
 
 ### Art. 12 Compétences <a id="art-12"></a>
 
@@ -116,9 +116,9 @@ Les agents d'affaires dûment autorisés par le département qui désirent exerc
 
 Il est interdit à un agent de renseignements de se donner un titre qui puisse faire naître l’idée qu’il représenterait l’autorité publique, en particulier les organes de la police officielle.
 
-### Art. 15 Obligation d’aviser le procureur général <a id="art-15"></a>
+### Art. 15(12) Obligation d’aviser le Ministère public <a id="art-15"></a>
 
-Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ le procureur général.
+Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ le Ministère public.
 
 ### Art. 16 Surveillance <a id="art-16"></a>
 
@@ -135,7 +135,7 @@ Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un 
 
 ### Art. 17 Délégation de pouvoirs <a id="art-17"></a>
 
-1 Le Conseil d’Etat peut déléguer tout ou partie des attributions qui lui sont conférées par la présente loi à un ou plusieurs de ses départements. 2 Dans ce cas, la voie du recours hiérarchique au Conseil d’Etat contre les décisions de l’autorité inférieure est ouverte, préalablement au recours au Tribunal administratif, si le règlement le prévoit.(6)
+1 Le Conseil d’Etat peut déléguer tout ou partie des attributions qui lui sont conférées par la présente loi à un ou plusieurs de ses départements. 2 Dans ce cas, la voie du recours hiérarchique au Conseil d’Etat contre les décisions de l’autorité inférieure est ouverte, préalablement au recours à la chambre administrative de la Cour de justice(13), si le règlement le prévoit. (6)
 
 ### Art. 18 Règlement d’application <a id="art-18"></a>
 
@@ -163,3 +163,7 @@ Modifications :
 | 11. n. : 6A; | 02.07.2010 | 31.08.2010 |
 
 n.t. : 10/3; a. : 11/2 (d. : 11/3 >> 11/2)
+
+| 12. n.t. : 15; a. : 11/2 | 26.09.2010 | 01.01.2011 |
+|---|---|---|
+| 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 10/1b, 17/2) | 01.01.2011 | 01.01.2011 |

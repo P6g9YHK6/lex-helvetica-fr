@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2010-04-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -87,7 +87,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 12 Autorité supérieure de levée du secret professionnel <a id="art-12"></a>
 
-1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin de l’Institut universitaire de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients. 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès du Tribunal administratif. 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
+1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin de l’Institut universitaire de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients. 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la Cour de justice(7). 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
 
 ### Art. 13 Communes <a id="art-13"></a>
 
@@ -204,7 +204,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 #### Art. 35 Admission des patients dans les institutions de santé <a id="art-35"></a>
 
-1 Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d’une décision de privation de liberté à des fins d’assistance ou d’une mesure thérapeutique ou d’internement selon le code pénal suisse. 2 La privation de liberté à des fins d’assistance est réglée par le code civil et par la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006. L’admission des personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal et d’autres lois fédérales en matière pénale, du 14 mars 1975.
+1 Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d’une décision de privation de liberté à des fins d’assistance ou d’une mesure thérapeutique ou d’internement selon le code pénal suisse. 2 La privation de liberté à des fins d’assistance est réglée par le code civil et par la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006. L’admission des personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009(7).
 
 #### Art. 36 Sortie d’une institution de santé <a id="art-36"></a>
 
@@ -695,7 +695,7 @@ Professionnels de la santé 1 En cas de violation des dispositions de la présen
 - c) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
 - d) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 5 000 F.
 
-2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes :
+2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. Institutions de santé 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes :
 
 - a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 - b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
@@ -780,9 +780,9 @@ Les dispositions prévues à l’article 46 de la loi fédérale sur les profess
 
 2 La tentative et la complicité sont punissables.(4) 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4) 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale.
 
-### Art. 135 Voies de droit <a id="art-135"></a>
+### Art. 135(6) Voies de droit <a id="art-135"></a>
 
-1 Les sanctions administratives prononcées en vertu de la présente loi peuvent faire l’objet d’un recours au Tribunal administratif conformément aux articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et de la loi sur la procédure administrative, du 12 septembre 1985. 2 Sont réservées les décisions prises par le médecin cantonal et le pharmacien cantonal, en vertu de l'article 127, alinéa 1, lettre c, de la présente loi, qui peuvent faire l'objet d'un recours préalable dans les 10 jours auprès de la commission de surveillance.(2) 3 Le plaignant, au sens de l’article 8, alinéa 1, de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, ne peut pas recourir contre les sanctions administratives prononcées par le département ou le médecin cantonal et le pharmacien cantonal.
+1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans les 30 jours auprès de la commission de surveillance. 2 Le plaignant, au sens de l’article 8, alinéa 1, de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, ne peut pas recourir contre les sanctions administratives prononcées par le département ou le médecin cantonal et le pharmacien cantonal.
 
 ## Chapitre XII Dispositions finales et transitoires
 
@@ -810,7 +810,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L sur la santé
 
-Modifications et commentaires :
+Modifications et commentaire :
 
 | a. ad 59, 136/c : (autre date d’entrée en vigueur) | 07.04.2006 | 01.07.2007 |
 |---|---|---|
@@ -823,3 +823,5 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 1
 
 | 5. n. : 101/5 | 04.12.2009 | 01.04.2010 |
 |---|---|---|
+| 6. n.t. : 135 | 26.09.2010 | 01.01.2011 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2) | 01.01.2011 | 01.01.2011 |

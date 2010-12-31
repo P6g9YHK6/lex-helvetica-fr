@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -78,15 +78,15 @@ Sont exempts de la formalité de l’enregistrement obligatoire :
 - e) les reconnaissances et les quittances délivrées par la caisse des consignations;
 - f) les cautionnements pour mise en liberté provisoire de prévenus;
 - g) les pièces officielles concernant la poursuite pour dettes et la faillite, autres que les procès-verbaux d’adjudication de biens immobiliers;
-- h) les déclarations d’apposition des affiches mentionnées à l’article 508 de la loi de procédure civile; (17)
+- h) les déclarations d’apposition des affiches mentionnées à l’article 84 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;(55)
 - i) les extraits ou attestations délivrés par le registre foncier;
 - j) les actes et pièces administratifs faits à l’occasion de l’établissement du registre foncier fédéral et de la révision du cadastre;
 - k) les actes dressés par le registre foncier en vue de la suppression des anciens droits d’étage, ainsi que ceux destinés à adapter ces anciens droits d’étage aux dispositions du chapitre 3 du titre XIX du code civil;
 - l) les actes et opérations prévus par la loi sur les améliorations foncières, du 5 juin 1987, à l’exception des ventes, échanges, donations, partages et emprunts hypothécaires; (18)
 - m) les actes de reconnaissance d’enfant naturel autres que ceux établis par acte notarié;
-- n) les actes de signification, d’ajournement et d’appel, les citations et les assignations faits par le ministère d’un huissier ou par voie postale;
-- o) les actes d’huissier faits à la requête du ministère public, dans les cas où ce dernier poursuit d’office en matière civile;
-- p) les citations de prévenus, ainsi que les significations de jugements rendus en matière criminelle, correctionnelle et de police, faites à la requête du ministère public;
+- n) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un huissier ou par voie postale; (55)
+- o) les actes d’huissier faits à la requête du Ministère public, dans les cas où ce dernier poursuit d’office en matière civile;
+- p) les citations de prévenus, ainsi que les significations de jugements rendus en matière criminelle, correctionnelle et de police, faites à la requête du Ministère public;
 - q) les certificats de vie;
 - r) les actes, titres, pièces et documents mentionnés ou décrits dans un inventaire, un vidimus, une procuration, un acte de cautionnement, un acte portant décharge de mandat, un jugement, une ordonnance ou une expédition de jugement, à condition qu’ils ne soient pas de par leur nature soumis obligatoirement à cette formalité;
 - s) les actes et opérations mentionnés aux articles 121, 125 et 128;
@@ -99,7 +99,7 @@ Sont exempts de la formalité de l’enregistrement obligatoire :
 
 ### Art. 7 Principe <a id="art-7"></a>
 
-1 Les droits d’enregistrement sont fixes, proportionnels ou progressifs. 2 Le droit fixe est celui dont la quotité est invariable et dont le montant se détermine uniquement d’après la nature de l’acte. Droit proportionnel 3 Le droit proportionnel est celui dont la quotité est variable et dont le montant se détermine en proportion des sommes et valeurs qui font l’objet des actes et opérations. Droit progressif 4 Le droit progressif est celui dont la quotité se détermine en fonction des sommes et valeurs et dont le taux croît selon les tranches imposables.
+1 Les droits d’enregistrement sont fixes, proportionnels ou progressifs. Droit fixe 2 Le droit fixe est celui dont la quotité est invariable et dont le montant se détermine uniquement d’après la nature de l’acte. Droit proportionnel 3 Le droit proportionnel est celui dont la quotité est variable et dont le montant se détermine en proportion des sommes et valeurs qui font l’objet des actes et opérations. Droit progressif 4 Le droit progressif est celui dont la quotité se détermine en fonction des sommes et valeurs et dont le taux croît selon les tranches imposables.
 
 ### Art. 8 Nature de l’acte <a id="art-8"></a>
 
@@ -117,7 +117,7 @@ Sont exempts de la formalité de l’enregistrement obligatoire :
 
 ### Art. 10 Expertise <a id="art-10"></a>
 
-Principe 1 Si le capital, la valeur ou le prix énoncé dans tout acte ou opération, soumis aux droits proportionnels ou progressifs, paraît inférieur au prix réel ou à la valeur vénale, le directeur de l’administration de l’enregistrement et du timbre peut, dans le délai d’un an à compter du jour de l’enregistrement de l’acte ou de la déclaration d’opération, ordonner une estimation par expert. Procédure amiable 2 Le directeur de l’administration de l’enregistrement et du timbre peut convenir avec le débiteur des droits ou son mandataire que l’estimation doit être faite par un ou des experts désignés d’un commun accord. Procédure judiciaire 3 Si dans les 10 jours qui suivent la proposition du directeur de l’administration de l’enregistrement et du timbre de procéder à une expertise amiable, le débiteur ou son mandataire n’accepte pas cette procédure, le directeur de l’administration de l’enregistrement et du timbre peut faire procéder à une expertise judiciaire; dans ce cas, le président du Tribunal de première instance nomme 1 ou 3 experts, sur requête en double exemplaire du directeur de l’administration de l’enregistrement et du timbre; toutefois, si les parties y consentent, il n’est désigné qu’un seul expert. 4 Le président du tribunal, après avoir convoqué les parties dans les 10 jours, sans frais, par lettre recommandée, et les avoir entendues si elles se présentent, décide souverainement du choix des experts. 5 Le président du tribunal établit la mission d’expertise et la communique aux experts avec l’indication du délai fixé pour le dépôt du rapport; les experts ne procèdent que parties entendues ou dûment appelées. Rapport d’expertise 6 Le rapport est remis par les experts en 2 exemplaires à l’administration de l’enregistrement et du timbre; il énonce l’avis motivé des experts et, en cas de diversité d’opinions, celle de chacun d’eux; il est daté et muni de la signature des experts. Communication 7 L’administration de l’enregistrement et du timbre communique sans retard au débiteur des droits ou à son mandataire un exemplaire du rapport d’expertise. 8 Le directeur de l’administration de l’enregistrement et du timbre et le débiteur des droits ou son mandataire sont liés par un avis unanime des experts ou par l’avis de la majorité d’entre eux; en l’absence d’avis unanime ou majoritaire, le directeur de l’administration de l’enregistrement et du timbre décide. Dans ce dernier cas, le débiteur des droits ou son mandataire peut utiliser les voies de recours prévues au titre XXIV. Frais et honoraires d’expertise 9 Les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire, sont à la charge du débiteur des droits, si l’expertise donne un résultat supérieur au prix indiqué dans l’acte ou la déclaration d’opération; dans les autres cas, l’Etat de Genève prend à sa charge les frais et honoraires d’expertise.
+Principe 1 Si le capital, la valeur ou le prix énoncé dans tout acte ou opération, soumis aux droits proportionnels ou progressifs, paraît inférieur au prix réel ou à la valeur vénale, le directeur de l’administration de l’enregistrement et du timbre peut, dans le délai d’un an à compter du jour de l’enregistrement de l’acte ou de la déclaration d’opération, ordonner une estimation par expert. Procédure amiable 2 Le directeur de l’administration de l’enregistrement et du timbre peut convenir avec le débiteur des droits ou son mandataire que l’estimation doit être faite par un ou des experts désignés d’un commun accord. Procédure judiciaire 3 Si, dans les 10 jours qui suivent la proposition du directeur de l'administration de l'enregistrement et du timbre de procéder à une expertise amiable, le débiteur ou son mandataire n'accepte pas cette procédure, le directeur de l'administration de l'enregistrement et du timbre peut faire procéder à une expertise judiciaire; dans ce cas, le président du Tribunal civil nomme 1 ou 3 experts, sur requête du directeur de l'administration de l'enregistrement et du timbre; toutefois, si les parties y consentent, il n'est désigné qu'un seul expert.(55) 4 Le président du tribunal, après avoir convoqué les parties dans les 10 jours, sans frais, par lettre recommandée, et les avoir entendues si elles se présentent, décide souverainement du choix des experts. 5 Le président du tribunal établit la mission d’expertise et la communique aux experts avec l’indication du délai fixé pour le dépôt du rapport; les experts ne procèdent que parties entendues ou dûment appelées. Rapport d’expertise 6 Le rapport est remis par les experts en 2 exemplaires à l’administration de l’enregistrement et du timbre; il énonce l’avis motivé des experts et, en cas de diversité d’opinions, celle de chacun d’eux; il est daté et muni de la signature des experts. Communication 7 L’administration de l’enregistrement et du timbre communique sans retard au débiteur des droits ou à son mandataire un exemplaire du rapport d’expertise. 8 Le directeur de l’administration de l’enregistrement et du timbre et le débiteur des droits ou son mandataire sont liés par un avis unanime des experts ou par l’avis de la majorité d’entre eux; en l’absence d’avis unanime ou majoritaire, le directeur de l’administration de l’enregistrement et du timbre décide. Dans ce dernier cas, le débiteur des droits ou son mandataire peut utiliser les voies de recours prévues au titre XXIV. Frais et honoraires d’expertise 9 Les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire, sont à la charge du débiteur des droits, si l’expertise donne un résultat supérieur au prix indiqué dans l’acte ou la déclaration d’opération; dans les autres cas, l’Etat de Genève prend à sa charge les frais et honoraires d’expertise.
 
 ## Titre IV Donations entre vifs
 
@@ -272,7 +272,9 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 1 Sont exemptes de tous droits les donations ultérieures à l'entrée en vigueur de la présente disposition faites par le donateur :
 
 - a) à son conjoint;
-- b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant. 2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(53)
+- b) à ses parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant.
+
+2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(53)
 
 ### Art. 28(50) Exemptions <a id="art-28"></a>
 
@@ -785,10 +787,10 @@ Sont exempts de la formalité de l’enregistrement :
 - l) les comptes, les reconnaissances et tous autres documents servant à établir la comptabilité des tuteurs et curateurs, à moins que lesdites pièces ne soient par elles-mêmes soumises obligatoirement à l’enregistrement;
 - m) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
 - n) les certificats relatifs à la capacité civile et à l’exercice de la puissance paternelle;
-- o) les actes de signification, les citations et les assignations faits par le ministère d’un huissier ou par voie postale;
+- o) les actes de signification et les citations faits par le ministère d’un huissier ou par voie postale; (55)
 - p) tous les autres actes et opérations spécialement exemptés par des dispositions légales.
 
-### Chapitre III Actes judiciaires et civils du Tribunal de première instance et de police
+### Chapitre III Actes judiciaires et civils du Tribunal civil(56)
 
 #### Art. 122 Objet <a id="art-122"></a>
 
@@ -830,12 +832,12 @@ Il est perçu un droit fixe de :
 Sont exempts de la formalité de l’enregistrement, les extraits, copies certifiées conformes et expéditions afférents aux actes suivants :
 
 - a) les jugements, décisions et ordonnances préparatoires, provisoires ou provisionnels;
-- b) les jugements, décisions et ordonnances rendus dans les cas où le ministère public intente une action;
-- c) les jugements rendus tant par voie de procédure accélérée que par voie de procédure sommaire, en application des articles 19, lettres a à f, 20 à 22 et 24, de la loi du 16 mars 1912 d’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite, et ceux prévus à l’article 8 de la loi d’application du code civil et du code des obligations, du 7 mai 1981;(10)
-- d) les jugements rendus en application de l’article 3, lettres d, f et i, et 5, alinéa 2, de la loi d’application du code civil et du code des obligations, du 7 mai 1981; (9)
+- b) les jugements, décisions et ordonnances rendus dans les cas où le Ministère public intente une action;
+- c) les jugements rendus par voie de procédure sommaire au sens du code de procédure civile suisse et ceux relevant de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, au sens de l'article 198, lettre e, de ce code;(55)
+- d) (55)
 - e) les jugements relatifs aux faillites et aux concordats;
 - f) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
-- g) les actes de signification, les actes d’ajournement, les citations et les assignations faits par le ministère d’un huissier ou par voie postale;
+- g) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un huissier ou par voie postale; (55)
 - h) les jugements rendus en application de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;(33)
 - i) les compromis et jugements arbitraux lorsqu’une des parties au moins est domiciliée dans le canton de Genève;
 - j) les procès-verbaux de non-conciliation;
@@ -870,10 +872,10 @@ Sont exempts de la formalité de l’enregistrement, les expéditions, copies ce
 - a) les arrêts, jugements, décisions et ordonnances préparatoires, provisoires ou provisionnels;
 - b) les décisions rendues en application de la législation sur le relèvement et l’internement des alcooliques;
 - c) les jugements et arrêts en matière d’assurance militaire et ceux rendus en application de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;(33)
-- d) les arrêts, jugements et décisions rendus dans les cas où le ministère public intente une action;
+- d) les arrêts, jugements et décisions rendus dans les cas où le Ministère public intente une action;
 - e) les arrêts rendus dans les cas visés aux lettres d et e de l’article 125 de la présente loi et aux articles 25 et 28 de la loi pour l’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite;
 - f) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, objets et valeurs;
-- g) les actes de signification, d’ajournement et d’appel, les citations et assignations faits par le ministère d’un huissier ou par voie postale;
+- g) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un huissier ou par voie postale; (55)
 - h) les procès-verbaux de non-conciliation;
 - i) tous les autres actes et opérations spécialement exemptés par des dispositions légales.
 
@@ -900,13 +902,13 @@ En dérogation à l’article 6, lettre r, les jugements et décisions judiciair
 
 Les notaires sont tenus de faire enregistrer, sous réserve des exceptions prévues par la présente loi, tous les actes authentiques ainsi que les vidimus dressés par eux.
 
-### Art. 133 Dispositions relatives aux huissiers judiciaires <a id="art-133"></a>
+### Art. 133(55) Dispositions relatives aux huissiers judiciaires <a id="art-133"></a>
 
-Les huissiers judiciaires sont tenus de faire enregistrer tous les actes de leur ministère, y compris les constats, mais à l’exception des exploits.
+Les huissiers judiciaires sont tenus de faire enregistrer tous les actes de leur ministère, y compris les constats.
 
 ### Art. 134 Dispositions relatives aux greffiers <a id="art-134"></a>
 
-1 Le greffier de la Justice de paix et du Tribunal tutélaire(31) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 118, 120, 129 et 130. 2 Le greffier du Tribunal de première instance est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 122, 124, 129 et 130. 3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 126, 129 et 130.
+1 Le greffier de la Justice de paix et du Tribunal tutélaire(31) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 118, 120, 129 et 130. 2 Le greffier du Tribunal civil(56) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 122, 124, 129 et 130. 3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 126, 129 et 130.
 
 ### Art. 135 Dispositions relatives aux préposés aux offices des poursuites et des faillites <a id="art-135"></a>
 
@@ -980,7 +982,7 @@ L’huissier judiciaire chargé de la vente aux enchères de biens meubles doit 
 tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement et du timbre à cette communication. 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs. 5 Le directeur de l’administration de l’enregistrement et du timbre communique tout renseignement ou extrait concernant les actes et opérations enregistrés par cette administration :
 
 - a) sur leur demande et à condition qu’ils justifient de leurs qualités, aux parties à l’acte ou à l’opération, ou à leurs ayants cause;
-- b) en vertu d’une ordonnance motivée, aux juges de paix, aux présidents du Tribunal tutélaire, (31) du Tribunal de première instance et de la Cour de justice du canton de Genève, pour les causes portées devant eux.
+- b) en vertu d’une ordonnance motivée, aux juges de paix, aux présidents du Tribunal tutélaire, (31) du Tribunal civil(56) et de la Cour de justice du canton de Genève, pour les causes portées devant eux.
 
 ### Art. 150 Renseignements à fournir par les administrations et par les autorités judiciaires <a id="art-150"></a>
 
@@ -1064,7 +1066,7 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 ### Art. 163 Personnes devant supporter les droits <a id="art-163"></a>
 
-En général 1 Les droits afférents à tous actes et opérations comportant translation de la propriété, de la nue-propriété ou de l’exercice de l’usufruit de biens meubles ou immeubles sont supportés par les nouveaux propriétaires ou titulaires. Les droits afférents à une soulte dans les actes d’échange sont à la charge du débiteur de celle-ci. 2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes et opérations profitent. 3 Aucune stipulation contraire n’est opposable à l’administration de l’enregistrement et du timbre. Cas particuliers – Actes judiciaires 4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont supportés par les parties qui ont demandé les expéditions, les copies certifiées conformes, les attestations, les certificats et les extraits de jugement, de décisions, d’arrêts ou d’ordonnances. 5 Dans les cas autres que ceux visés à l’alinéa 4, notamment pour les actes établis par la Justice de paix et le Tribunal tutélaire, (31) ainsi que pour les actes et opérations mentionnés à l’article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l’article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1 et 2 cidessus. 6 Est réservée l’application de l’article 181, lettre a, de la loi de procédure civile. (17) Compromis et jugements arbitraux 7 Les droits afférents à toute convention valant compromis d’arbitrage défini à l’article 124, alinéa 1, sont supportés par les parties signataires de la convention. 8 Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l’article 124, alinéa 3, sont supportés en ce qui concerne les droits fixes et proportionnels visés audit article par les personnes condamnées au paiement de sommes ou de prestations. 9 Toutefois, les droits prévus à l’article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées aux alinéas 1 et 2 du présent article.
+En général 1 Les droits afférents à tous actes et opérations comportant translation de la propriété, de la nue-propriété ou de l’exercice de l’usufruit de biens meubles ou immeubles sont supportés par les nouveaux propriétaires ou titulaires. Les droits afférents à une soulte dans les actes d’échange sont à la charge du débiteur de celle-ci. 2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes et opérations profitent. 3 Aucune stipulation contraire n’est opposable à l’administration de l’enregistrement et du timbre. Cas particuliers – Actes judiciaires 4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont supportés par les parties qui ont demandé les expéditions, les copies certifiées conformes, les attestations, les certificats et les extraits de jugement, de décisions, d’arrêts ou d’ordonnances. 5 Dans les cas autres que ceux visés à l’alinéa 4, notamment pour les actes établis par la Justice de paix et le Tribunal tutélaire, (31) ainsi que pour les actes et opérations mentionnés à l’article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l’article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1 et 2 cidessus. 6 Les droits peuvent être inclus dans les dépens au sens de l’article 95, alinéa 3, du code de procédure civile suisse. (55) Compromis et jugements arbitraux 7 Les droits afférents à toute convention valant compromis d’arbitrage défini à l’article 124, alinéa 1, sont supportés par les parties signataires de la convention. 8 Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l’article 124, alinéa 3, sont supportés en ce qui concerne les droits fixes et proportionnels visés audit article par les personnes condamnées au paiement de sommes ou de prestations. 9 Toutefois, les droits prévus à l’article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées aux alinéas 1 et 2 du présent article.
 
 ### Art. 164 Assistance judiciaire <a id="art-164"></a>
 
@@ -1117,9 +1119,9 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 2 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement et du timbre et rend ceux qui l’ont fait solidairement responsables des droits. Le recouvrement des droits s’opère comme à l’égard de tout débiteur de droits d’enregistrement.
 
-### Art. 173(9) Hypothèque légale <a id="art-173"></a>
+### Art. 173(55) Hypothèque légale <a id="art-173"></a>
 
-Les droits d’enregistrement sont au bénéfice d’une hypothèque légale sans inscription dans les termes prévus par l’article 80 de la loi d’application du code civil et du code des obligations.
+Les droits d'enregistrement sont au bénéfice d'une hypothèque légale sans inscription dans les termes prévus par l'article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 
 ## Titre XXIII Pénalités
 
@@ -1155,7 +1157,7 @@ Les droits d’enregistrement sont au bénéfice d’une hypothèque légale san
 
 ### Art. 177 Poursuite pénale <a id="art-177"></a>
 
-1 Celui qui, au sens des dispositions de l'article 175, frustre l'Etat des droits d'enregistrement peut en outre être puni de l'amende. (47) 2 (47) 3 (47) 4 (47) 5 La complicité est punissable.(47) 6 Ces dispositions s’appliquent également aux représentants des parties à l’acte ou à l’opération. 7 (47) 8 Le département des finances(27) adresse la plainte au procureur général qui décide de la poursuite pénale. 9 Lorsque la décision relative aux faits reprochés peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais de recours sont expirés.(52) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
+1 Celui qui, au sens des dispositions de l'article 175, frustre l'Etat des droits d'enregistrement peut en outre être puni de l'amende. (47) 2 (47) 3 (47) 4 (47) 5 La complicité est punissable.(47) 6 Ces dispositions s’appliquent également aux représentants des parties à l’acte ou à l’opération. 7 (47) 8 Le département des finances dénonce les faits au Ministère public, qui décide de la poursuite pénale. (54) 9 Lorsque la décision relative aux faits reprochés peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais de recours sont expirés.(52) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
 
 ## Titre XXIV Réclamation et recours
 
@@ -1163,13 +1165,13 @@ Les droits d’enregistrement sont au bénéfice d’une hypothèque légale san
 
 1 Tout débiteur de droits d’enregistrement peut réclamer contre la taxation de l’administration de l’enregistrement et du timbre. Délai 2 Le délai de réclamation est de 30 jours à compter de l’enregistrement de l’acte ou de l’opération, ou de la notification du bordereau dans les cas prévus à l’article 165. Procédure 3 La réclamation motivée est adressée au département des finances, (27) par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. Paiement partiel 4 Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai légal de paiement des droits. 5 (23) Notification de la décision 6 La décision motivée du département des finances (27) est notifiée au débiteur par lettre recommandée. 7 Cette décision mentionne qu'elle peut être l'objet d'un recours dans les 30 jours et en application des dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral.(52)
 
-### Art. 179 Recours ordinaire à la commission cantonale de recours en matière administrative (52) <a id="art-179"></a>
+### Art. 179 Recours ordinaire au Tribunal administratif de première instance (56) <a id="art-179"></a>
 
-1 Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances à la commission cantonale de recours en matière administrative, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(52) Procédure 2 Le recours est adressé à la commission cantonale de recours en matière administrative. (52) Paiement partiel 3 Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le délai légal de paiement des droits; à l'expiration de ce délai, la commission cantonale de recours en matière administrative peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169.(52) 4 (23) Notification de la décision 5 La décision de la commission cantonale de recours en matière administrative est notifiée aux deux parties, en copie certifiée conforme, par lettre recommandée, avec accusé de réception.(52)
+1 Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances au Tribunal administratif de première instance (56), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(52) Procédure 2 Le recours est adressé au Tribunal administratif de première instance (56).(52) Paiement partiel 3 Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance(56) peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169. (52) 4 (23) Notification de la décision 5 La décision du Tribunal administratif de première instance (56) est notifiée aux deux parties, en copie certifiée conforme, par lettre recommandée, avec accusé de réception. (52)
 
-### Art. 180 Recours au Tribunal administratif <a id="art-180"></a>
+### Art. 180 Recours à la chambre administrative de la Cour de justice (56) <a id="art-180"></a>
 
-1 En cas de recours au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative, si le débiteur n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(52) 2 Ce jugement est immédiatement exécutoire.(35) Sanctions 3 Si, lors du jugement sur le recours, la somme qui n’a pas été contestée par le débiteur est reconnue manifestement trop faible, celui-ci est passible de l’amende prévue par les articles 41 à 46 et 49 de la loi de procédure civile.(35)
+1 En cas de recours à la chambre administrative de la Cour de justice (56) contre la décision du Tribunal administratif de première instance (56), si le débiteur n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(52) 2 Ce jugement est immédiatement exécutoire.(35)
 
 ### Art. 181 Remise exceptionnelle <a id="art-181"></a>
 
@@ -1188,11 +1190,11 @@ Les droits d’enregistrement sont au bénéfice d’une hypothèque légale san
 
 ### Art. 183 Computation des délais <a id="art-183"></a>
 
-1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour. 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court. 3 S’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois. 4 Lorsque le dernier jour du délai tombe sur un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant. 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 161, alinéa 5, et 184 de la présente loi et 478 de la loi de procédure civile.
+1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour. 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court. 3 S’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois. 4 Lorsque le dernier jour du délai tombe sur un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant. 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 162 et 184 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent.(55)
 
 ### Art. 184 Prolongation de délais <a id="art-184"></a>
 
-1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement. 2 (52) 3 Le conseiller d’Etat chargé du département des finances (27) statue sur la prolongation du délai en matière de réclamation tardive. 4 La commission cantonale de recours en matière administrative statue sur la prolongation de délai en matière de recours tardif. (52) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
+1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement. 2 (52) 3 Le conseiller d’Etat chargé du département des finances (27) statue sur la prolongation du délai en matière de réclamation tardive. 4 Le Tribunal administratif de première instance(56) statue sur la prolongation de délai en matière de recours tardif. (52) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
 
 ### Art. 185 Prescription en matière fiscale <a id="art-185"></a>
 
@@ -1227,7 +1229,7 @@ La présente loi entre en vigueur le 1 er janvier 1970.
 
 ### L sur les droits d’enregistrement
 
-Modifications et commentaires :
+Modifications et commentaire :
 
 1\. n.t. : 180/1; a. : 179/6-7 29.05.1970 21.06.1971
 
@@ -1338,3 +1340,9 @@ n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1; a. : 167/2, 174/3-4, 174/6-7, 178/5, 
 52\. n.t. : 177/9, 178/7, 179 (note), 179/1, 179/2, 179/3, 179/5, 180/1, 184/4; 18.09.2008 01.01.2009 a. : 170/2, 184/2
 
 53\. n. : (d. : 28/2 >> 28/3) 28/2, 61A; 27.09.2009 01.01.2010 n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 27A/2
+
+54\. n.t. : 177/8 26.09.2010 01.01.2011
+
+55\. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g, 128/g, 133, 163/6, 173, 183/5; 28.11.2010 01.01.2011 a. : 125/d, 180/3
+
+56\. n.t. : rectification selon 7C/1, B 2 05 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4) 01.01.2011 01.01.2011

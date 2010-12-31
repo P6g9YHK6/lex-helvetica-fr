@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -136,7 +136,7 @@ Le Conseil d’Etat peut en particulier, après avoir respecté son droit d’ê
 
 ### Art. 19 Voies de recours <a id="art-19"></a>
 
-La décision du Conseil d’Etat prise en application de l’article 18 est susceptible de recours dans les 30 jours auprès du Tribunal administratif.
+(2). La décision du Conseil d’Etat prise en application de l’article 18 est susceptible de recours dans les 30 jours auprès de la chambre administrative de la Cour de justice
 
 ## Chapitre VI Dispositions finales et transitoires
 
@@ -162,7 +162,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L sur les commissions officielles
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (14/4) | 31.08.2010 | 31.08.2010 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (19) | 01.01.2011 | 01.01.2011 |

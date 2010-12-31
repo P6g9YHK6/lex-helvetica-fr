@@ -4,7 +4,7 @@ nr: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 short: "LRPFI"
 link: "https://www.lexfind.ch/fe/de/tol/31830"
-version_date: "2009-11-26"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2009-11-26"
 source_format: "pdf"
@@ -233,9 +233,9 @@ Le calcul et le prélèvement des contributions des communes sont exécutés par
 
 ## Titre IV Dispositions finales et transitoires
 
-### Art. 32 Recours au Tribunal administratif <a id="art-32"></a>
+### Art. 32 Recours à la chambre administrative de la Cour de justice (1) <a id="art-32"></a>
 
-Dans la mesure où un recours est recevable auprès du Tribunal administratif contre une décision adoptée en application de la présente loi, il n’a en aucun cas effet suspensif.
+Dans la mesure où un recours est recevable auprès de la chambre administrative de la Cour de justice (1) contre une décision adoptée en application de la présente loi, il n’a en aucun cas effet suspensif.
 
 ### Art. 33 Clause d’évaluation <a id="art-33"></a>
 
@@ -257,33 +257,20 @@ Les membres du conseil et du bureau du Fonds intercommunal sont désignés, dès
 
 La contribution d'une commune dont l’indice de ressource par habitant est supérieur à 100 est égale à :
 
-(IRHc.contr - 100)1+ Pcontr x Habc.contr x 1% x SPRC divisé par : N∑ [ (IRHc.contr - 100)1+ Pcontr x Habc.contr ]Ncontr = 1
+(IRHc.contr - 100)1+ Pcontr x Habc.contr x 1% x SPRCdivisé par : N∑ [ (IRHc.contr - 100)1+ Pcontr x Habc.contr ]Ncontr = 1 étant entendu que :
 
-étant entendu que :
-
-- a) définitions des paramètres :
-
-SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communes IRHc.contr =  Indice de ressources par habitant d'une commune dont ledit indice est supérieur à 100 Habc.contr =  Nombre d'habitants d'une commune dont l'indice de ressources est supérieur à 100 Ncontr =  Nombre de communes dont l'indice de ressources par habitant est supérieur à 100 Pcontr =  Paramètre déterminant la progressivité exponentielle du barème
-
-b) valeur Pcontr :
-
-- c) Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRHc.contr sera égale à la division de : N ∑ [ (IRHc.contr - 100)1+ Pcontr x Habc.contr ] Ncontr = 1 par :Hab x ( 1+ Pcontr ) x 1 % x 100 le tout élevé à la puissance : 1 / Pcontr le tout diminué de 100. Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pcontr pour laquelle IRHc.contr max = IRHc.contr de la commune ayant l'indice de ressources par habitant le plus élevé
+- a) définitions des paramètres :SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communesIRHc.contr =  Indice de ressources par habitant d'une commune dont ledit indice est supérieur à 100Habc.contr =  Nombre d'habitants d'une commune dont l'indice de ressources est supérieur à 100 Ncontr = Nombre de communes dont l'indice de ressources par habitant est supérieur à 100Pcontr =  Paramètre déterminant la progressivité exponentielle du barème
+- b) valeur Pcontr :
+- c) Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRHc.contr sera égale à la division de : N∑ [ (IRHc.contr - 100)1+ Pcontr x Habc.contr ]Ncontr = 1par :Hab x ( 1+ Pcontr ) x 1 % x 100le tout élevé à la puissance :1 / Pcontrle tout diminué de 100.Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pcontr pour laquelleIRHc.contr max = IRHc.contr de la commune ayant l'indice de ressources par habitant le plus élevé
 
 ### Annexe n° 2 (voir article 11) : formule de calcul de l’allocation aux communes à faible potentiel de ressources
 
 L’allocation à une commune dont l’indice de ressource par habitant est inférieur à 100 est égale à :
 
-(100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf x 1% x SPRC divisé par : M∑ [ (100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf ]Mbénéf = 1
+(100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf x 1% x SPRCdivisé par : M∑ [ (100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf ]Mbénéf = 1 étant entendu que :
 
-étant entendu que :
-
-- a) définitions des paramètres :
-
-SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communes IRHc.bénéf =  Indice de ressources par habitant d'une commune dont ledit indice est inférieur à 100 Habc.bénéf =  Nombre d'habitants d'une commune dont l'indice de ressources est inférieur à 100 Mbénéf =   Nombre de communes dont l'indice de ressources est inférieur à 100 Pbénéf =   Paramètre déterminant la progressivité exponentielle du barème
-
-b) valeur Pbénéf :
-
-Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRHc.bénéf sera égale à la division de : M ∑ [ (100 - IRHc.bénéf)1+ Pbénéf x Habc.bénéf ] Mbénéf = 1 par : Hab x ( 1+ Pbénéf ) x 1 % x 100 le tout élevé à la puissance : 1 / Pbénéf le tout venant diminuer le montant de 100. Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pbénéf pour laquelle IRHc.bénéf min = IRHc.bénéf de la commune ayant l'indice de ressources par habitant le plus faible
+- a) définitions des paramètres :SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communesIRHc.bénéf =  Indice de ressources par habitant d'une commune dont ledit indice est inférieur à 100Habc.bénéf =  Nombre d'habitants d'une commune dont l'indice de ressources est inférieur à 100 Mbénéf = Nombre de communes dont l'indice de ressources est inférieur à 100Pbénéf =   Paramètre déterminant la progressivité exponentielle du barème
+- b) valeur Pbénéf : Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRHc.bénéf sera égale à la division de : M∑ [ (100 - IRHc.bénéf)1+ Pbénéf x Habc.bénéf ]Mbénéf = 1par :Hab x ( 1+ Pbénéf ) x 1 % x 100le tout élevé à la puissance :1 / Pbénéf le tout venant diminuer le montant de 100.Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pbénéf pour laquelle IRHc.bénéf min = IRHc.bénéf de la commune ayant l'indice de ressources par habitant le plus faible
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -291,4 +278,7 @@ Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de
 
 ### L sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (32 (note), 32) | 01.01.2011 | 01.01.2011 |
+|---|---|---|

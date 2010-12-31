@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2010-10-19"
+version_date: "2011-01-01"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -56,9 +56,9 @@ Nul ne peut être distrait de ses juges naturels.
 
 1 La propriété est inviolable. 2 Toutefois la loi peut exiger, dans l’intérêt de l’Etat ou d’une commune, l’aliénation d’une propriété immobilière, moyennant une juste et préalable indemnité. Dans ce cas, l’utilité publique ou communale est déclarée par le pouvoir législatif et l’indemnité fixée par les tribunaux.
 
-### Art. 7 Confiscation <a id="art-7"></a>
+### Art. 7(125) Confiscation <a id="art-7"></a>
 
-La confiscation générale des biens ne peut être établie; le séquestre des biens des accusés et des condamnés contumaces ne peut avoir lieu.
+La confiscation générale des biens ne peut être établie.
 
 ### Art. 8 Liberté de la presse <a id="art-8"></a>
 
@@ -72,7 +72,11 @@ La confiscation générale des biens ne peut être établie; le séquestre des b
 
 1 La liberté d’enseignement est garantie à tous les Genevois, sous la réserve des dispositions prescrites par les lois dans l’intérêt de l’ordre public ou des bonnes moeurs. 2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une autorisation du Conseil d’Etat.
 
-### Art. 10A(92) Droit au logement <a id="art-10a"></a>
+### Art. 10A(129) Accueil à journée continue <a id="art-10a"></a>
+
+1 Les familles peuvent bénéficier, pour leurs enfants qui suivent leur scolarité obligatoire dans l’enseignement public, d’un accueil à journée continue, chaque jour scolaire. Les activités et prestations proposées aux enfants et aux adolescents sont différenciées. La fréquentation de l’accueil à journée continue est facultative. 2 L’accueil à journée continue est complémentaire au temps scolaire. 3 L’organisation et le financement de l’accueil à journée continue incombent selon le degré d’enseignement aux communes et à l’Etat. L’accueil à journée continue s’effectue en partenariat avec les organismes, institutions ou associations publiques ou privées soumises à l’agrément de l’Etat et des communes. L’Etat veille à la diversité et à la qualité de l’offre sur l’ensemble du territoire. 4 Une participation financière est demandée aux parents.
+
+### Art. 10B(129) Droit au logement <a id="art-10b"></a>
 
 1 Le droit au logement est garanti. 2 L’Etat et les communes encouragent par des mesures appropriées la réalisation de logements – en location ou en propriété – répondant aux besoins reconnus de la population. 3 A cette fin, dans les limites du droit fédéral, ils mènent une politique sociale du logement, notamment par :
 
@@ -91,171 +95,21 @@ La confiscation générale des biens ne peut être établie; le séquestre des b
 
 ## Titre III Liberté individuelle et inviolabilité du domicile
 
-### Chapitre I(75) Principes généraux
+### Art. 12(125) Liberté individuelle <a id="art-12"></a>
 
-#### Art. 12(75) Liberté individuelle <a id="art-12"></a>
+Nul ne peut être privé de sa liberté, si ce n'est aux conditions prévues par la loi.
 
-1 Nul ne peut être privé de sa liberté si ce n’est en vertu d’un jugement rendu par un tribunal compétent ou d’un mandat décerné pour assurer l’instruction d’une procédure pénale par une autorité à qui le présent titre en donne le pouvoir. 2 Le cas du flagrant délit est réservé.
-
-#### Art. 13(75) Inviolabilité du domicile <a id="art-13"></a>
+### Art. 13(75) Inviolabilité du domicile <a id="art-13"></a>
 
 Le domicile est inviolable.
 
-### Chapitre II(75) Mandats
+(125)
 
-#### Art. 14(75) Mandat de comparution <a id="art-14"></a>
-
-1 Le mandat de comparution est l’ordre écrit décerné par le magistrat compétent pour convoquer et, au besoin, faire conduire devant lui une personne qu’il doit entendre. 2 Le mandat prend fin dès que la personne convoquée a été entendue. 3 L’ordre mentionne en quelle qualité la personne est convoquée ainsi que les conséquences du défaut de comparution.
-
-#### Art. 15(75) Mandat d’amener <a id="art-15"></a>
-
-Définition et conditions 1 Le mandat d’amener est l’acte par lequel un magistrat ou un fonctionnaire compétent ordonne d’appréhender la personne prévenue d’un crime ou d’un délit et de la faire détenir provisoirement en vue d’un interrogatoire. 2 Toute personne arrêtée en vertu d’un mandat d’amener doit être interrogée au plus vite par l’autorité qui a décerné le mandat. 3 Au plus tard 24 heures après l’exécution du mandat elle doit, si elle n’est pas déjà relaxée, être mise à la disposition du juge d’instruction. Celui-ci dispose de 24 heures au plus pour l’interroger et la relaxer ou décerner un mandat d’arrêt.
-
-#### Art. 16(75) Autorités compétentes pour le décerner <a id="art-16"></a>
-
-1 Sont compétents pour décerner des mandats d’amener contre celui qui est soupçonné d’un crime ou d’un délit :
-
-- a) le procureur général;
-- b) le juge d’instruction;
-- c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (125);
-- d) le chef de la police et les officiers de police désignés par la loi.
-
-2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d’amener.
-
-#### Art. 17(75) Mandat d’arrêt <a id="art-17"></a>
-
-Définition et conditions 1 Le mandat d’arrêt est l’acte par lequel le juge d’instruction ordonne d’arrêter et de garder en détention une personne inculpée d’un crime ou d’un délit. 2 Il ne peut être décerné que s’il existe contre l’inculpé des charges suffisantes et si, en outre, l’une des conditions suivantes est remplie :
-
-- a) la gravité de l’infraction l’exige;
-- b) les circonstances font penser qu’il y a danger de fuite, de collusion, de nouvelle infraction;
-- c) l’intérêt de l’instruction l’exige.
-
-#### Art. 18(75) Durée <a id="art-18"></a>
-
-La durée du mandat d’arrêt est de 8 jours, sauf prolongation autorisée par la Chambre d’accusation.
-
-#### Art. 19(75) Forme des mandats <a id="art-19"></a>
-
-1 Les mandats désignent aussi clairement que possible la personne qu’ils visent et énoncent le fait pour lequel ils sont décernés. Ils sont datés et signés par l’autorité qui les décerne. 2 Le mandat d’arrêt doit, en outre, citer la disposition légale réprimant le fait qui le motive. 3 Le mandat doit être présenté à la personne arrêtée et une copie doit lui en être remise immédiatement après son arrestation.
-
-#### Art. 20(75) Ordre d’arrestation pour atteinte à l’autorité <a id="art-20"></a>
-
-1 Lorsque :
-
-- a) dans une séance publique de l’assemblée constituante, du Grand Conseil, d’un conseil municipal ou de l’une de leurs commissions;
-- b) dans une séance du Conseil d’Etat ou d’un conseil administratif;
-- c) dans une audience tenue par une autorité judiciaire;
-- d) dans un lieu public où l’une de ces autorités, un maire ou un adjoint procède à un acte de son ministère;
-- e) dans un lieu public où se déroulent des opérations électorales,
-
-une ou plusieurs personnes étrangères à ces autorités se rendent coupables d’un grave manque de respect à l’autorité publique ou causent quelque désordre ou tumulte, elles peuvent être arrêtées sur-le-champ et conduites en prison pour 24 heures au plus. 2 Sont compétents, dans ces cas, pour ordonner l’arrestation :
-
-- a) le magistrat qui préside l’assemblée constituante, le Grand Conseil, le conseil municipal, le Conseil d’Etat ou le conseil administratif;
-- b) le juge qui préside l’audience ou dirige l’opération judiciaire;
-- c) le maire ou son adjoint;
-- d) le président de la commission du Grand Conseil ou du conseil municipal, ou celui de l’opération électorale.
-
-3 L’ordre d’arrestation désigne aussi clairement que possible la ou les personnes contre lesquelles il est décerné et le motif qui le justifie. Il est daté et signé par celui qui le décerne. Il tient lieu de mandat.
-
-### Chapitre III(75) Flagrant délit
-
-#### Art. 21(75) Définition <a id="art-21"></a>
-
-1 Est réputée flagrant délit l’infraction qui est en train de se commettre ou vient de se commettre. 2 Sont assimilés au flagrant délit les cas où l’auteur ou le complice présumés de l’infraction sont poursuivis par la clameur publique ou sont trouvés, dans un temps voisin de l’infraction, en possession d’armes, d’instruments, d’effets ou de tous objets faisant présumer qu’ils ont participé à celle-ci.
-
-#### Art. 22(75) Droit d’appréhender <a id="art-22"></a>
-
-1 Dans les cas de flagrant délit, les organes de la police judiciaire ont le droit d’appréhender les participants présumés. Toute personne présente a le même droit. 2 Dans ces cas, la personne appréhendée doit être immédiatement remise à l’un des magistrats ou fonctionnaires ayant le pouvoir de décerner un mandat d’amener.
-
-### Chapitre IV(75) Détention et mise en liberté
-
-#### Art. 23(75) Droits de l’inculpé <a id="art-23"></a>
-
-Au début de la première comparution devant le juge d’instruction, tout inculpé doit être expressément informé de son droit :
-
-- a) de choisir son ou ses défenseurs ou de s’en faire désigner d’office, de conférer et de correspondre librement avec eux, sous réserve des dispositions relatives à la mise au secret, et de ne pas être interrogé, lors de sa première comparution, hors la présence de l’un d’eux, sauf sur son identité;
-- b) de demander le bénéfice de l’assistance judiciaire;
-- c) de demander en tout état de cause sa mise en liberté provisoire sous condition de se représenter à tous les actes de la procédure et pour l’exécution du jugement, aussitôt qu’il en sera requis;
-- d) de recourir à la Chambre d’accusation contre toute décision du juge d’instruction.
-
-#### Art. 24(75) Mise en liberté <a id="art-24"></a>
-
-Dès que les conditions posées à la délivrance d’un mandat d’arrêt ne sont plus réalisées, l’inculpé doit être mis en liberté sans sûretés ni caution.
-
-#### Art. 25(75) Prolongation de la détention <a id="art-25"></a>
-
-1 La Chambre d’accusation peut, à la demande du juge d’instruction, ou du procureur général lorsque le dossier a déjà été communiqué au Ministère public, autoriser que la détention soit prolongée, lorsque les circonstances font apparaître cette mesure comme indispensable. L’inculpé doit être préalablement entendu. 2 L’autorisation n’est valable que pour 3 mois au maximum; elle peut être renouvelée dans les mêmes conditions.
-
-#### Art. 26(75) Mise en liberté par la Chambre d’accusation <a id="art-26"></a>
-
-1 Dans tous les cas, la Chambre d’accusation est compétente pour prononcer la mise en liberté. 2 La chambre examine la demande dans sa plus prochaine audience utile et fixe, le cas échéant, les sûretés exigées de l’inculpé.
-
-#### Art. 27(75) Conditions de refus <a id="art-27"></a>
-
-La mise en liberté ne peut être refusée que si :
-
-- a) la gravité de l’infraction l’exige;
-- b) les circonstances font penser qu’il y a danger de fuite, de collusion, de nouvelle infraction;
-- c) l’intérêt de l’instruction l’exige.
-
-### Chapitre V(75) Mise au secret
-
-#### Art. 28(75) Conditions <a id="art-28"></a>
-
-1 Si la gravité de l’affaire et l’intérêt de l’instruction l’exigent, le juge d’instruction peut, par ordonnance motivée, communiquée aux parties immédiatement et par écrit, ordonner que l’inculpé soit mis au secret pendant 8 jours au plus. 2 La Chambre d’accusation peut, à la demande du juge d’instruction, autoriser que la mise au secret soit prolongée. 3 L’autorisation est valable pour 8 jours au maximum; elle peut être renouvelée dans les mêmes conditions.
-
-#### Art. 29(75) Conséquences <a id="art-29"></a>
-
-1 L’inculpé mis au secret ne peut communiquer avec personne, sauf conférer avec son conseil. 2 La mise au secret suspend, d’office, l’information contradictoire et la consultation du dossier. La loi en définit les effets et les conditions à l’égard du procureur général et des conseils. 3 L’inculpé n’assiste pas aux débats de la Chambre d’accusation, mais est amené devant elle avant qu’elle prenne sa décision et appelé à s’expliquer sur les mesures sollicitées par le Ministère public ou la défense, telles qu’elles lui sont exposées par le président de la Chambre d’accusation.
-
-### Chapitre VI(75) Visites domiciliaires, perquisitions et saisies
-
-#### Art. 30(75) Principe et autorité compétente <a id="art-30"></a>
-
-1 Toutes les fois que, pour assurer l’instruction d’une procédure pénale, une visite domiciliaire ou une perquisition est indispensable, le juge d’instruction peut y procéder en tous lieux où la recherche de la vérité l’exige. 2 Le juge d’instruction peut exceptionnellement déléguer par écrit le pouvoir de pratiquer ces mesures au chef de la police ou à un officier de police. 3 Le magistrat ou le fonctionnaire qualifié pour procéder à une visite domiciliaire ou à une perquisition peut se faire accompagner d’agents de la police.
-
-#### Art. 31(75) Conditions de temps <a id="art-31"></a>
-
-1 La visite domiciliaire et la perquisition doivent être faites de jour, et peuvent être poursuivies de nuit. 2 Toutefois, elles peuvent être faites de nuit :
-
-- a) en cas de flagrant délit, de sinistre, d’appel parti de l’intérieur ou de réquisition de celui qui occupe le domicile;
-- b) lorsqu’il s’agit d’un lieu servant à une activité délictueuse ou d’un lieu public.
-
-3 Dans les cas énumérés à l’alinéa 2, la visite domiciliaire ou la perquisition peut être opérée par tout magistrat ou fonctionnaire à qui le présent titre confère le pouvoir de décerner le mandat d’amener.
-
-#### Art. 32(75) Conditions de forme <a id="art-32"></a>
-
-La visite domiciliaire et la perquisition doivent être faites en présence de celui qui occupe le domicile ou de son représentant; en cas d’absence ou en cas de refus d’accompagner le magistrat ou de désigner un représentant, il est passé outre.
-
-#### Art. 33(75) Saisies <a id="art-33"></a>
-
-Celui qui est autorisé à effectuer une visite domiciliaire ou une perquisition a le droit, à l’occasion de celles-ci, de procéder aux saisies nécessaires dans les cas et selon les formes prévus par la loi.
-
-### Chapitre VII(75) Recours
-
-#### Art. 34(75) Recours à la Chambre d’accusation <a id="art-34"></a>
-
-1 Les parties peuvent recourir à la Chambre d’accusation contre les décisions du juge d’instruction. 2 Elles peuvent également recourir contre les décisions du procureur général dans les cas prévus par la loi.
-
-### Chapitre VIII(75) Peines et dommages-intérêts
-
-#### Art. 35(75) Informalités <a id="art-35"></a>
-
-1 Le fonctionnaire qui s’est rendu coupable d’inobservation des formalités prescrites pour les mandats d’amener et d’arrêt est passible de l’amende. 2 Cette inobservation peut donner lieu à des injonctions au juge d’instruction.
-
-#### Art. 36(75) Arrestation ou détention illégale <a id="art-36"></a>
-
-Celui qui s’est rendu coupable d’une arrestation illégale ou d’une prolongation illégale de détention supporte les dommages-intérêts dus à la personne arrêtée. Ceux-ci sont fixés d’après les circonstances et le préjudice souffert, mais ne peuvent être inférieurs à 150 F par jour de détention illégale.
-
-#### Art. 37(75) Violation de domicile <a id="art-37"></a>
-
-Celui qui s’est rendu coupable d’une violation de domicile supporte les dommages-intérêts dus à la personne dont le domicile a été violé. Ceux-ci sont fixés d’après les circonstances et le préjudice souffert, mais ne peuvent être inférieurs à 50 F pour chaque heure qu’a duré la violation de domicile et pour chaque domicile violé.
+### [Art. 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
 
 #### Art. 38(75) Contrainte par corps <a id="art-38"></a>
 
 La contrainte par corps est interdite.
-
-### Chapitre IX(75) Domaine réglé par la loi
 
 #### Art. 39(85) Domaine réglé par la loi <a id="art-39"></a>
 
@@ -469,9 +323,7 @@ Le Grand Conseil se prononce sur l’initiative. S’il la refuse, il peut lui o
 
 ##### Art. 68C(95) Invalidation <a id="art-68c"></a>
 
-1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre. 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
-
-3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
+1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre. 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare l’initiative nulle. 3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare l’initiative nulle.
 
 ##### Art. 68D(95) Prise en considération <a id="art-68d"></a>
 
@@ -797,42 +649,27 @@ Le pouvoir(76) judiciaire est séparé du pouvoir législatif et du pouvoir exé
 
 #### Art. 131 Tribunaux permanents <a id="art-131"></a>
 
-1 La loi établit des tribunaux permanents pour juger toutes les causes civiles et pénales; elle en règle le nombre, l’organisation, la juridiction et la compétence. 2 Un tribunal administratif est institué pour statuer sur les recours de droit administratif dans les cas où la loi le prévoit. (65) 3 Un tribunal des conflits est institué pour trancher les questions de compétence entre une juridiction administrative d’une part et une juridiction civile ou pénale d’autre part. (65) 4 Il ne peut être établi, en aucun cas, des tribunaux temporaires exceptionnels. (65)
+1 La loi établit des tribunaux permanents pour juger toutes les causes civiles, pénales et administratives. (125) 2 Elle en régit le nombre, l'organisation et la compétence, dans la mesure où le droit fédéral n'impose pas de règles à ces égards. (125) 3 (128) 4 Il ne peut être établi, en aucun cas, des tribunaux temporaires exceptionnels. (65)
 
 #### Art. 132(56) Pouvoir judiciaire <a id="art-132"></a>
 
 1 Les magistrats du pouvoir(76) judiciaire, à l’exception des juges prud’hommes, sont élus par le Conseil général, en un seul collège, selon le système majoritaire. 2 L’élection générale a lieu tous les 6 ans. 3 Les magistrats sortant de charge sont immédiatement rééligibles. 4 La loi règle tout ce qui concerne l’exécution du présent article, ainsi que, même en dérogation au principe constitutionnel, le mode de pourvoir aux fonctions qui deviennent vacantes dans l’intervalle des élections générales.
 
-#### Art. 133(93) Incompatibilités <a id="art-133"></a>
+#### Art. 133(125) Incompatibilités <a id="art-133"></a>
 
-Les fonctions de juge, de procureur général, de procureur et de substitut sont incompatibles avec toute fonction administrative salariée.
+1 Les fonctions de juge, de procureur général ou d'autre magistrat du Ministère public, exercées à charge pleine, sont incompatibles avec toute autre activité lucrative. 2 La loi peut prévoir des exceptions.
 
-#### Art. 134(75) Publicité des audiences <a id="art-134"></a>
-
-1 Les audiences des tribunaux sont publiques. 2 Toutefois, la loi peut restreindre cette publicité :
-
-- a) en matière civile;
-- b) en matière pénale : 1° à l’égard des mineurs âgés de moins de 18 ans, 2° pour les audiences devant la Chambre d’accusation, 3° en cas de huis clos.
-
-3 La loi peut restreindre et même supprimer cette publicité aux audiences des tribunaux chargés de connaître des infractions commises par des mineurs.
+#### Art. 134(125) <a id="art-134"></a>
 
 #### Art. 135 Conseil supérieur de la magistrature <a id="art-135"></a>
 
 1 Sans préjudice des règles du droit commun, de l’article 124 de la constitution et des règles relatives à l’organisation intérieure et au fonctionnement des tribunaux, les magistrats du pouvoir(76) judiciaire sont soumis pendant la durée de leur charge à la surveillance d’un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont déterminées par la loi. 2 Le Conseil supérieur de la magistrature veille au bon fonctionnement des tribunaux, et notamment à ce que les magistrats du pouvoir (76) judiciaire exercent leur charge avec dignité.
 
-### Chapitre II Dispositions spéciales
+#### [Art. 136, 137](125)
 
-#### Art. 136(93) Ministère public <a id="art-136"></a>
+##### Art. 138(53) <a id="art-138"></a>
 
-1 Les fonctions du Ministère public sont exercées par un procureur général, deux procureurs et des substituts. 2 La loi règle l’organisation du Ministère public.
-
-#### Art. 137 Jury <a id="art-137"></a>
-
-1 L’institution du jury en matière criminelle est garantie par la présente constitution, sauf en ce qui concerne les tribunaux chargés de connaître des infractions commises par des mineurs. 2 Les jurés sont pris parmi les citoyens suisses, sans distinction de sexe, âgés de plus de vingt-cinq ans et de moins de soixante ans. 3 Les attributions du jury peuvent être étendues par la loi.
-
-#### Art. 138(53) <a id="art-138"></a>
-
-#### Chapitre III(107) Juridiction des prud’hommes (juridiction du travail)
+#### Chapitre II(125) Juridiction des prud’hommes (juridiction du travail)
 
 ##### Art. 139(107) Compétence <a id="art-139"></a>
 
@@ -849,7 +686,7 @@ La juridiction des prud’hommes (juridiction du travail) est compétente dans l
 
 ##### Art. 141(114) Cour des comptes <a id="art-141"></a>
 
-1 Un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public, des organismes subventionnés, ainsi que du secrétariat général de l’Assemblée constituante, est confié à une Cour des comptes.(126) Les contrôles qu’elle opère relèvent du libre choix de la Cour et font l’objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée. 2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire. 3 Sont éligibles à la Cour des comptes les électeurs (aa) jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi. 4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté serment devant le Grand Conseil. 5 La Cour des comptes établit chaque année son budget de fonctionnement, inscrit au budget de l’Etat dans une rubrique spécifique à cet effet, ainsi que ses comptes et un rapport de gestion qui sont soumis à l’approbation du Grand Conseil. 6 Le Grand Conseil exerce la haute surveillance de la Cour des comptes. 7 La loi fixe les compétences et le nombre des membres de la Cour des comptes, qui est composée d’au moins trois magistrats à plein temps et d’au moins un suppléant. Elle règle l’exécution du présent article.
+1 Un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public, des organismes subventionnés, ainsi que du secrétariat général de l’Assemblée constituante, est confié à une Cour des comptes.(127) Les contrôles qu’elle opère relèvent du libre choix de la Cour et font l’objet de rapports rendus publics, pouvant comporter des recommandations, qui sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée. 2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire. 3 Sont éligibles à la Cour des comptes les électeurs (aa) jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi. 4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté serment devant le Grand Conseil. 5 La Cour des comptes établit chaque année son budget de fonctionnement, inscrit au budget de l’Etat dans une rubrique spécifique à cet effet, ainsi que ses comptes et un rapport de gestion qui sont soumis à l’approbation du Grand Conseil. 6 Le Grand Conseil exerce la haute surveillance de la Cour des comptes. 7 La loi fixe les compétences et le nombre des membres de la Cour des comptes, qui est composée d’au moins trois magistrats à plein temps et d’au moins un suppléant. Elle règle l’exécution du présent article.
 
 #### [Art. 142, 143](107)
 
@@ -990,7 +827,7 @@ La liberté individuelle du choix du mode de transport est garantie.
 
 #### Art. 160C(112) Organisation et développement <a id="art-160c"></a>
 
-1 L’Etat, dans les limites du droit fédéral, prend les mesures nécessaires à l’organisation et au développement du réseau des lignes des transports publics. Objectif 2 Dans le but de créer des conditions-cadres favorables au développement de la vie économique et sociale à Genève et dans la région, l’Etat favorise l’utilisation de transports publics respectueux de l’environnement dans une perspective de complémentarité entre les différents modes de déplacement. Etablissement de droit public 3 Un établissement de droit public est chargé de la gestion des transports publics. Cet établissement est soumis à la surveillance du Conseil d’Etat. Contrat de prestations 4 Les rapports entre l’Etat et l’établissement font l’objet d’un contrat de droit public qui, dans les limites de la loi, détermine en particulier les prestations de l’établissement, les conditions d’exploitation du réseau et les contributions financières de l’Etat pour une période pluriannuelle. Financement 5 Le contrat de prestations est soumis à l’approbation du Grand Conseil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend les contributions à la charge du budget de l’Etat pour la durée du contrat. 6 La loi règle tout ce qui concerne l’exécution du présent titre.
+1 L’Etat, dans les limites du droit fédéral, prend les mesures nécessaires à l’organisation et au développement du réseau des lignes des transports publics. Objectif 2 Dans le but de créer des conditions-cadres favorables au développement de la vie économique et sociale à Genève et dans la région, l’Etat favorise l’utilisation de transports publics respectueux de l’environnement dans une perspective de complémentarité entre les différents modes de déplacement. Etablissement de droit public 3 Un établissement de droit public est chargé de la gestion des transports publics. Cet établissement est soumis à la surveillance du Conseil d’Etat. Contrat de prestations 4 Les rapports entre l’Etat et l’établissement font l’objet d’un contrat de droit public qui, dans les limites de la loi, détermine en particulier les prestations de l’établissement, les conditions d’exploitation du réseau et les contributions financières de l’Etat pour une période pluriannuelle. Financement 5 Le contrat de prestations est soumis à l’approbation du Grand Conseil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend les contributions à la charge du budget de l’Etat pour la durée du contrat. Dispositions législatives d’exécution 6 La loi règle tout ce qui concerne l’exécution du présent titre.
 
 #### Titre XC(84) Protection de l’environnement
 
@@ -1195,7 +1032,7 @@ Sont abrogées les lois constitutionnelles :
 
 ### Art. 182(106) Dispositions transitoires <a id="art-182"></a>
 
-1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités. 2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A défaut, elles sont annulées de plein droit.(117) 3 Si la votation populaire prévue à l’alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s’applique aux procédures pendantes devant l’autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d’annulation de plein droit d’une modification légale.(117) 4 L'interdiction des chiens dangereux, au sens de l'article 178C, alinéas 1 et 2, n'est pas applicable aux animaux qui se trouvent légalement sur le territoire du canton avant son adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120) 5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123) 6 Les dispositions transitoires relatives aux juridictions de la loi sur l’organisation judiciaire, du 26 septembre 2010, dans leur teneur à cette date, peuvent prévoir l’élection des magistrats du pouvoir judiciaire par le Grand Conseil, respectivement leur maintien ou leur transfert de plein droit dans une juridiction, en dérogation au principe constitutionnel de l’élection par le Conseil général.(127)
+1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités. 2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A défaut, elles sont annulées de plein droit.(117) 3 Si la votation populaire prévue à l’alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s’applique aux procédures pendantes devant l’autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d’annulation de plein droit d’une modification légale.(117) 4 L'interdiction des chiens dangereux, au sens de l'article 178C, alinéas 1 et 2, n'est pas applicable aux animaux qui se trouvent légalement sur le territoire du canton avant son adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120) 5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123) 6 Les dispositions transitoires relatives aux juridictions de la loi sur l’organisation judiciaire, du 26 septembre 2010, dans leur teneur à cette date, peuvent prévoir l’élection des magistrats du pouvoir judiciaire par le Grand Conseil, respectivement leur maintien ou leur transfert de plein droit dans une juridiction, en dérogation au principe constitutionnel de l’élection par le Conseil général.(128)
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -1207,268 +1044,313 @@ Modifications et commentaires :
 
 ### Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes. L’adoption, la modification et l’abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
 
-| a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile | 21.03.1849 | 27.04.1849 |
+a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile 21.03.1849 27.04.1849
+
+1\. n. : LC pour la création d’un hospice général; 26.08.1868 28.09.1868 a. : 10, 128-129, 131-132, 134, 145-148, 150-151
+
+2\. n. : LC sur le culte catholique; 19.02.1873 24.03.1873 a. : 130, 133
+
+3\. n.t. : 105 26.02.1873 24.03.1873
+
+4\. n.t. : 109 18.03.1874 27.04.1874
+
+5\. n.t. : 21 21.03.1874 27.04.1874
+
+6\. n.t. : 114-123, 126; a. : 124-125, 127 25.03.1874 27.04.1874
+
+7\. n. : 30bis; a. : 28 26.04.1879 26.05.1879
+
+b. n. : LC sur le référendum facultatif en matière cantonale 26.04.1879 26.05.1879
+
+c. n. : LC instituant des conseils de prud’hommes 04.10.1882 30.10.1882
+
+8\. n.t. : 32-33 07.10.1882 30.10.1882
+
+9\. n.t. : 27, 30, 30bis 28.08.1886 27.09.1886
+
+d. n.t. : 4-5 LC pour la création d’un hospice général 06.11.1886 30.11.1886
+
+e. n.t. : 1 LC instituant des conseils de prud’hommes 24.10.1888 26.11.1888
+
+10\. n. : LC sur le droit d’initiative en matière cantonale; 06.06.1891 07.07.1891 a. : 49, 81
+
+11\. n.t. : 39, 45, 66, 68 06.06.1891 07.07.1891
+
+12\. n. : LC concernant l’élection des députés au Grand Conseil 06.07.1892 08.08.1892 a. : 37-38
+
+13\. n.t. : 117 06.07.1892 08.08.1892
+
+f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats 17.06.1893 17.07.1893
+
+g. n. : LC introduisant le référendum facultatif dans le domaine municipal 12.01.1895 05.02.1895
+
+14\. n.t. : 46 12.01.1895 05.02.1895
+
+h. n. : LC modifiant l’organisation de l’assistance publique 29.10.1898 28.11.1898
+
+i. n. : LC concernant l’initiative populaire sur les incompatibilités 12.03.1901 01.04.1901
+
+15\. n.t. : 19 21.09.1901 13.10.1901
+
+16\. n.t. : 117, 123 21.09.1901 13.10.1901
+
+17\. n.t. : 99 29.10.1904 28.11.1904
+
+j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale 18.02.1905 21.03.1905
+
+18\. n.t. : LC sur le droit d’initiative en matière cantonale 17.05.1905 07.10.1905
+
+19\. n.t. : 27, 66 17.05.1905 07.10.1905
+
+20\. n.t. : 18-20 17.05.1905 01.01.1906
+
+21\. n. : LC supprimant le budget des cultes; 15.06.1907 01.01.1909 a. : titre X (114-134), 138; a. : 2-3 LC pour la création d’un hospice général; a. : LC sur le culte catholique
+
+22\. n.t. : 152 27.10.1909 04.01.1910
+
+23\. n.t. : 80 27.10.1909 04.01.1910
+
+24\. n.t. : 96/1, 101 26.01.1910 26.07.1910
+
+k. n.t. : 4 LC instituant des conseils de prud’hommes 26.01.1910 26.07.1910
+
+25\. n.t. : 104 16.03.1912 09.07.1912
+
+l. n.t. : LC concernant l’élection des députés au Grand Conseil 16.10.1912 11.11.1912
+
+m. n.t. : 4 LC instituant des conseils de prud’hommes 26.07.1914 28.07.1914
+
+n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire 05.02.1916 15.03.1916
+
+26\. n.t. : 109-110, 112 24.02.1917 28.03.1917
+
+o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats 13.09.1919 15.10.1919
+
+27\. n.t. : 39, 45 13.09.1919 15.10.1919
+
+28\. n.t. : 104 25.02.1922 27.03.1922
+
+29\. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil; 13.03.1926 12.04.1926 a. : 69
+
+30\. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat; 20.03.1926 12.04.1926 a. : 45, 68
+
+31\. n.t. : 108, 110 20.03.1926 12.04.1926
+
+p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile 09.03.1927 25.04.1927
+
+q. n. : LC sur le référendum obligatoire en matière financière 09.03.1927 25.04.1927
+
+32\. n.t. : 108, 110 26.03.1927 25.04.1927
+
+33\. n. : 27bis; 22.09.1928 29.10.1928 a. : 75/2, 109/4, 152; a. : 4 LC sur le référendum facultatif en matière cantonale; a. : 5 LC sur le droit d’initiative en matière cantonale; a. : 4 LC sur le référendum facultatif dans le domaine municipal
+
+34\. n.t. : titre IX (102-120); 22.03.1930 20.05.1930 n.t. : 7 LC modifiant l’organisation de l’assistance publique; n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
+
+r. n.t. : 4 LC instituant des conseils de prud’hommes 22.03.1930 20.05.1930
+
+s. n.t. : LC sur le référendum obligatoire en matière financière 21.02.1931 16.03.1931
+
+35\. n.t. : 106 28.02.1931 16.03.1931
+
+t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats 09.05.1931 15.06.1931
+
+36\. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; 01.07.1933 11.10.1933 a. : 31-38
+
+37\. n. : 97bis 19.01.1935 18.04.1935
+
+38\. n. : 98/3 19.10.1935 05.07.1936
+
+u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile 01.02.1936 05.07.1936
+
+v. n.t. : 1, 4 LC sur le référendum facultatif cantonal; 14.03.1936 30.06.1937 n.t. : 2 LC sur le droit d’initiative
+
+39\. n. : 61bis-61quinto 01.07.1936 30.06.1937
+
+40\. n. : 14bis, 23/4 07.04.1937 30.06.1937
+
+w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat 16.12.1938 24.05.1939
+
+41\. n. : 99bis; n.t. : 85 27.06.1942 30.11.1942
+
+42\. a. : 14bis, 23/4 29.12.1945 22.02.1946
+
+43\. n.t. : 120/2 22.03.1947 20.07.1947
+
+44\. n.t. : 46 09.04.1949 03.06.1949 45. n.t. : 27 09.04.1949 23.12.1949
+
+x. n.t. : 4 LC sur le référendum facultatif cantonal; 10.09.1949 23.12.1949 n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal
+
+46\. n.t. : 29 15.10.1949 23.12.1949
+
+47\. n. : (d. : 96/2 >> 96/3) 96/2 03.05.1952 20.07.1952
+
+y. n. : 1/2 LC instituant des conseils de prud’hommes 17.03.1956 25.05.1956
+
+48\. n.t. : 58 07.07.1956 06.03.1957
+
+49\. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; 25.01.1957 01.11.1957 n. : 31, 68; n.t. : 39, 66
+
+50\. n.t. : 106, 115; a. : 114 27.06.1958 07.11.1958
+
+51\. Mise à jour de la Constitution : 17.10.1958 19.12.1958 - Toutes les lois constitutionnelles (LC) sont intégrées à la nouvelle version de 1958 (cf. annexe ROLG 1958 lettre A) - Table de concordance ancienne/nouvelle version de la Constitution : cf. Mémorial du Grand Conseil 1958 21/III 2006-2011 - Les articles 10, 21, 43, 107, 127, 176 et 178 doivent être appliqués en conformité avec le droit fédéral, notamment avec les articles 12, 19, 43, 51, 52, 60 et 69ter de la constitution fédérale de 1874
+
+52\. n.t. : 53, 55-58, 65, 67, 78, 85, 89, 92-93, 95-96, 98 17.04.1959 19.02.1960
+
+53\. n.t. : 41, 51/1, 53, 58/1, 59, 65/1, 105, 142/1; 04.07.1959 06.09.1960 a. : 138
+
+54\. n.t. : 169/c 17.10.1959 19.02.1960
+
+55\. n.t. : 106 18.12.1959 19.02.1960
+
+56\. n.t. : 49-50, 59, 71, 102, 110-111, 132, 152; 25.03.1961 01.07.1961 a. : 103, 108
+
+57\. n.t. : 106 05.10.1962 30.12.1962
+
+58\. n.t. : 139-143 15.02.1963 29.03.1963
+
+59\. n. : 50/5 19.04.1963 09.06.1963
+
+60\. n.t. : chap. III du titre VI, 64-66, 67/1 12.09.1964 31.12.1966
+
+61\. n.t. : 72 20.10.1967 31.12.1968
+
+62\. n. : 85A; n.t. : 85 15.11.1968 21.05.1970
+
+63\. n.t. : 50/5 20.06.1969 21.05.1970
+
+64\. n.t. : 85A, 86 09.10.1969 21.05.1970
+
+65\. n. : (d. : 131/2 >> 131/4) 131/2-3 27.02.1970 21.05.1970
+
+66\. n.t. : 159/1 phr. 1, 159/3 19.12.1970 20.02.1971
+
+67\. n. : (d. : 40/e-f >> 40/f-g) 40/e; n.t. : 40/d 23.02.1973 06.10.1973
+
+68\. n. : titre XA (158, 158A-158C, 159-160) 22.06.1973 27.09.1973
+
+69\. n. : 178A 19.05.1974 01.06.1974
+
+70\. n. : 155/4-9; n.t. : 155/3 25.04.1974 17.06.1975 28.06.1974
+
+71\. n.t. : 106 28.06.1974 19.12.1977
+
+72\. n. : titre XB, 160A 14.11.1974 15.03.1975
+
+73\. n.t. : 85A, 86/1 14.03.1975 18.10.1975
+
+74\. n.t. : 177 21.05.1976 09.10.1976
+
+75\. n. : structuration en chap. I-IX du titre III; 17.06.1977 01.01.1978 n.t. : 4, 12-39, 134; a. : 3/2
+
+76\. n.t. : 74/1-2, 124/2, 130, 132/1, 135/1-2, 136/3 23.06.1977 01.01.1977
+
+77\. n.t. : 74/1 08.03.1979 30.06.1979
+
+78\. n.t. : 41, 43 (note), 43/a; a. : 42, 44 15.06.1979 05.07.1980
+
+79\. n.t. : 53, 59/2 14.09.1979 27.03.1982
+
+80\. n. : 170A-170B, titre XIIIA; 13.03.1980 05.07.1980 n.t. : 168-170, 171-173
+
+81\. n. : 67A 18.12.1980 30.05.1981
+
+82\. n. : chap. IV du titre VI (68A-68E); 18.12.1980 30.05.1981 n.t. : chap. III du titre VI
+
+83\. n.t. : 54/3 10.04.1981 27.03.1982
+
+84\. n. : titre XC, 160B 04.06.1981 27.03.1982
+
+85\. n.t. : 39 03.06.1982 16.10.1982
+
+86\. n. : 2A 02.12.1984 30.12.1984
+
+87\. n. : 80A 10.03.1985 28.03.1985
+
+88\. n.t. : 40/b, 40/d-e 12.09.1985 22.02.1986
+
+89\. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1 13.09.1985 08.03.1986
+
+90\. n. : titre XD, 160C 07.12.1986 25.12.1986
+
+91\. n. : (d. : 2A >> 2B) 2A 18.09.1987 24.12.1987
+
+92\. n. : 10A 11.05.1989 07.03.1992
+
+93\. n.t. : 133, 136 03.05.1991 25.01.1992
+
+94\. n.t. : 40 13.03.1992 17.10.1992
+
+95\. n. : 65A-65B, 68F; 25.09.1992 27.03.1993 n.t. : 49/3, 64-65, 66-67, 67A, 68, 68C-68E; a. : 180
+
+96\. n.t. : 80A/3, 177 12.03.1993 01.01.1994
+
+97\. n. : 10A/3 28.11.1993 18.12.1993
+
+98\. n.t. : dénomination du département (16/1c) 28.04.1994 25.06.1994
+
+99\. n. : 174A 25.06.1995 25.07.1995
+
+100\. n.t. : 160A 10.03.1996 01.01.1996
+
+101\. a. : 124/2-3 07.06.1998 27.06.1998
+
+102\. n.t. : 87 27.09.1998 22.10.1998
+
+103\. n.t. : 159 27.09.1998 22.10.1998
+
+104\. n.t. : 74; a. : 73 29.11.1998 24.12.1998
+
+105\. n.t. : 158/1 18.04.1999 08.05.1999
+
+106\. n. : 125A, 182; a. : 156/2 13.06.1999 03.07.1999
+
+107\. n.t. : chap. III du titre IX, 139-140; 26.09.1999 16.10.1999 a. : 141-143
+
+108\. n.t. : 144 26.11.2000 16.12.2000
+
+109\. n.t. : 158/1, 158B/1, 160B/5a 26.11.2000 16.12.2000
+
+110\. n. : 53A; n.t. : 54/2a 02.12.2001 01.01.2002
+
+111\. n.t. :158/1, 158B/1 03.03.2002 27.04.2002
+
+112\. n. : chap. I-III du titre XB, 02.06.2002 29.06.2002 (d. : 160A-C >> 160C-E) 160A-160B; n.t. : titre XB
+
+| z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal fédéral | — | — |
 |---|---|---|
-| 1. n. : LC pour la création d’un hospice général; | 26.08.1868 | 28.09.1868 |
 
-a. : 10, 128-129, 131-132, 134, 145-148, 150-151
+du 26.01.01
 
-| 2. n. : LC sur le culte catholique; | 19.02.1873 | 24.03.1873 |
-|---|---|---|
+113\. n. : 42 24.04.2005 02.06.2005
 
-a. : 130, 133
+114\. n. : 50/6, titre IXA, 141; 27.11.2005 26.01.2006 n.t. : 47/1, 49/1, 74/1 115. n. : 53B 21.05.2006 07.09.2006
 
-| 3. n.t. : 105 | 26.02.1873 | 24.03.1873 |
-|---|---|---|
-| 4. n.t. : 109 | 18.03.1874 | 27.04.1874 |
-| 5. n.t. : 21 | 21.03.1874 | 27.04.1874 |
-| 6. n.t. : 114-123, 126; a. : 124-125, 127 | 25.03.1874 | 27.04.1874 |
-| 7. n. : 30bis; a. : 28 | 26.04.1879 | 26.05.1879 |
-| b. n. : LC sur le référendum facultatif en matière cantonale | 26.04.1879 | 26.05.1879 |
-| c. n. : LC instituant des conseils de prud’hommes | 04.10.1882 | 30.10.1882 |
-| 8. n.t. : 32-33 | 07.10.1882 | 30.10.1882 |
-| 9. n.t. : 27, 30, 30bis | 28.08.1886 | 27.09.1886 |
-| d. n.t. : 4-5 LC pour la création d’un hospice général | 06.11.1886 | 30.11.1886 |
-| e. n.t. : 1 LC instituant des conseils de prud’hommes | 24.10.1888 | 26.11.1888 |
-| 10. n. : LC sur le droit d’initiative en matière cantonale; | 06.06.1891 | 07.07.1891 |
+116\. n.t. : 74/1e 24.09.2006 23.11.2006
 
-a. : 49, 81
-
-| 11. n.t. : 39, 45, 66, 68 | 06.06.1891 | 07.07.1891 |
-|---|---|---|
-| 12. n. : LC concernant l’élection des députés au Grand Conseil | 06.07.1892 | 08.08.1892 |
-
-a. : 37-38
-
-| 13. n.t. : 117 | 06.07.1892 | 08.08.1892 |
-|---|---|---|
-| f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 17.06.1893 | 17.07.1893 |
-| g. n. : LC introduisant le référendum facultatif dans le domaine municipal | 12.01.1895 | 05.02.1895 |
-| 14. n.t. : 46 | 12.01.1895 | 05.02.1895 |
-| h. n. : LC modifiant l’organisation de l’assistance publique | 29.10.1898 | 28.11.1898 |
-| i. n. : LC concernant l’initiative populaire sur les incompatibilités | 12.03.1901 | 01.04.1901 |
-| 15. n.t. : 19 | 21.09.1901 | 13.10.1901 |
-| 16. n.t. : 117, 123 | 21.09.1901 | 13.10.1901 |
-| 17. n.t. : 99 | 29.10.1904 | 28.11.1904 |
-| j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale | 18.02.1905 | 21.03.1905 |
-| 18. n.t. : LC sur le droit d’initiative en matière cantonale | 17.05.1905 | 07.10.1905 |
-| 19. n.t. : 27, 66 | 17.05.1905 | 07.10.1905 |
-| 20. n.t. : 18-20 | 17.05.1905 | 01.01.1906 |
-| 21. n. : LC supprimant le budget des cultes; | 15.06.1907 | 01.01.1909 |
-
-a. : titre X (114-134), 138; a. : 2-3 LC pour la création d’un hospice général; a. : LC sur le culte catholique
-
-| 22. n.t. : 152 | 27.10.1909 | 04.01.1910 |
-|---|---|---|
-| 23. n.t. : 80 | 27.10.1909 | 04.01.1910 |
-| 24. n.t. : 96/1, 101 | 26.01.1910 | 26.07.1910 |
-| k. n.t. : 4 LC instituant des conseils de prud’hommes | 26.01.1910 | 26.07.1910 |
-| 25. n.t. : 104 | 16.03.1912 | 09.07.1912 |
-| l. n.t. : LC concernant l’élection des députés au Grand Conseil | 16.10.1912 | 11.11.1912 |
-| m. n.t. : 4 LC instituant des conseils de prud’hommes | 26.07.1914 | 28.07.1914 |
-| n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire | 05.02.1916 | 15.03.1916 |
-| 26. n.t. : 109-110, 112 | 24.02.1917 | 28.03.1917 |
-| o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 13.09.1919 | 15.10.1919 |
-| 27. n.t. : 39, 45 | 13.09.1919 | 15.10.1919 |
-| 28. n.t. : 104 | 25.02.1922 | 27.03.1922 |
-| 29. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil; | 13.03.1926 | 12.04.1926 |
-
-a. : 69
-
-| 30. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat; | 20.03.1926 | 12.04.1926 |
-|---|---|---|
-
-a. : 45, 68
-
-| 31. n.t. : 108, 110 | 20.03.1926 | 12.04.1926 |
-|---|---|---|
-| p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile | 09.03.1927 | 25.04.1927 |
-| q. n. : LC sur le référendum obligatoire en matière financière | 09.03.1927 | 25.04.1927 |
-| 32. n.t. : 108, 110 | 26.03.1927 | 25.04.1927 |
-| 33. n. : 27bis; | 22.09.1928 | 29.10.1928 |
-
-a. : 75/2, 109/4, 152; a. : 4 LC sur le référendum facultatif en matière cantonale; a. : 5 LC sur le droit d’initiative en matière cantonale; a. : 4 LC sur le référendum facultatif dans le domaine municipal
-
-| 34. n.t. : titre IX (102-120); | 22.03.1930 | 20.05.1930 |
-|---|---|---|
-
-n.t. : 7 LC modifiant l’organisation de l’assistance publique; n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
-
-| r. n.t. : 4 LC instituant des conseils de prud’hommes | 22.03.1930 | 20.05.1930 |
-|---|---|---|
-| s. n.t. : LC sur le référendum obligatoire en matière financière | 21.02.1931 | 16.03.1931 |
-| 35. n.t. : 106 | 28.02.1931 | 16.03.1931 |
-| t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats | 09.05.1931 | 15.06.1931 |
-| 36. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; | 01.07.1933 | 11.10.1933 |
-
-a. : 31-38
-
-| 37. n. : 97bis | 19.01.1935 | 18.04.1935 |
-|---|---|---|
-| 38. n. : 98/3 | 19.10.1935 | 05.07.1936 |
-| u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile | 01.02.1936 | 05.07.1936 |
-| v. n.t. : 1, 4 LC sur le référendum facultatif cantonal; | 14.03.1936 | 30.06.1937 |
-
-n.t. : 2 LC sur le droit d’initiative
-
-| 39. n. : 61bis-61quinto | 01.07.1936 | 30.06.1937 |
-|---|---|---|
-| 40. n. : 14bis, 23/4 | 07.04.1937 | 30.06.1937 |
-| w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat | 16.12.1938 | 24.05.1939 |
-| 41. n. : 99bis; n.t. : 85 | 27.06.1942 | 30.11.1942 |
-| 42. a. : 14bis, 23/4 | 29.12.1945 | 22.02.1946 |
-| 43. n.t. : 120/2 | 22.03.1947 | 20.07.1947 |
-| 44. n.t. : 46 | 09.04.1949 | 03.06.1949 |
-| 45. n.t. : 27 | 09.04.1949 |
-| x. n.t. : 4 LC sur le référendum facultatif cantonal; | 10.09.1949 |
-
-n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal
-
-46\. n.t. : 29 15.10.1949
-
-| 47. n. : (d. : 96/2 >> 96/3) 96/2 | 03.05.1952 | 20.07.1952 |
-|---|---|---|
-| y. n. : 1/2 LC instituant des conseils de prud’hommes | 17.03.1956 | 25.05.1956 |
-| 48. n.t. : 58 | 07.07.1956 | 06.03.1957 |
-| 49. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat; | 25.01.1957 | 01.11.1957 |
-
-n. : 31, 68; n.t. : 39, 66
-
-| 50. n.t. : 106, 115; a. : 114 | 27.06.1958 | 07.11.1958 |
-|---|---|---|
-| 51. Mise à jour de la Constitution : | 17.10.1958 | 19.12.1958 |
-
-- Toutes les lois constitutionnelles (LC) sont intégrées à la nouvelle version de 1958 (cf. annexe ROLG 1958 lettre A) - Table de concordance ancienne/nouvelle version de la Constitution : cf. Mémorial du Grand Conseil 1958 21/III 2006-2011 - Les articles 10, 21, 43, 107, 127, 176 et 178 doivent être appliqués en conformité avec le droit fédéral, notamment avec les articles 12, 19, 43, 51, 52, 60 et 69ter de la constitution fédérale de 1874
-
-| 52. n.t. : 53, 55-58, 65, 67, 78, 85, 89, 92-93, 95-96, 98 | 17.04.1959 | 19.02.1960 |
-|---|---|---|
-| 53. n.t. : 41, 51/1, 53, 58/1, 59, 65/1, 105, 142/1; | 04.07.1959 | 06.09.1960 |
-
-a. : 138
-
-| 54. n.t. : 169/c | 17.10.1959 | 19.02.1960 |
-|---|---|---|
-| 55. n.t. : 106 | 18.12.1959 | 19.02.1960 |
-| 56. n.t. : 49-50, 59, 71, 102, 110-111, 132, 152; | 25.03.1961 | 01.07.1961 |
-
-a. : 103, 108
-
-| 57. n.t. : 106 | 05.10.1962 | 30.12.1962 |
-|---|---|---|
-| 58. n.t. : 139-143 | 15.02.1963 | 29.03.1963 |
-| 59. n. : 50/5 | 19.04.1963 | 09.06.1963 |
-| 60. n.t. : chap. III du titre VI, 64-66, 67/1 | 12.09.1964 | 31.12.1966 |
-| 61. n.t. : 72 | 20.10.1967 | 31.12.1968 |
-| 62. n. : 85A; n.t. : 85 | 15.11.1968 | 21.05.1970 |
-| 63. n.t. : 50/5 | 20.06.1969 | 21.05.1970 |
-| 64. n.t. : 85A, 86 | 09.10.1969 | 21.05.1970 |
-| 65. n. : (d. : 131/2 >> 131/4) 131/2-3 | 27.02.1970 | 21.05.1970 |
-| 66. n.t. : 159/1 phr. 1, 159/3 | 19.12.1970 | 20.02.1971 |
-| 67. n. : (d. : 40/e-f >> 40/f-g) 40/e; n.t. : 40/d | 23.02.1973 | 06.10.1973 |
-| 68. n. : titre XA (158, 158A-158C, 159-160) | 22.06.1973 | 27.09.1973 |
-| 69. n. : 178A | 19.05.1974 | 01.06.1974 |
-| 70. n. : 155/4-9; n.t. : 155/3 | 25.04.1974 | 17.06.1975 |
-
-28.06.1974
-
-| 71. n.t. : 106 | 28.06.1974 | 19.12.1977 |
-|---|---|---|
-| 72. n. : titre XB, 160A | 14.11.1974 | 15.03.1975 |
-| 73. n.t. : 85A, 86/1 | 14.03.1975 | 18.10.1975 |
-| 74. n.t. : 177 | 21.05.1976 | 09.10.1976 |
-| 75. n. : structuration en chap. I-IX du titre III; | 17.06.1977 | 01.01.1978 |
-
-n.t. : 4, 12-39, 134; a. : 3/2
-
-| 76. n.t. : 74/1-2, 124/2, 130, 132/1, 135/1-2, 136/3 | 23.06.1977 | 01.01.1977 |
-|---|---|---|
-| 77. n.t. : 74/1 | 08.03.1979 | 30.06.1979 |
-| 78. n.t. : 41, 43 (note), 43/a; a. : 42, 44 | 15.06.1979 | 05.07.1980 |
-| 79. n.t. : 53, 59/2 | 14.09.1979 | 27.03.1982 |
-| 80. n. : 170A-170B, titre XIIIA; | 13.03.1980 | 05.07.1980 |
-
-n.t. : 168-170, 171-173
-
-| 81. n. : 67A | 18.12.1980 | 30.05.1981 |
-|---|---|---|
-| 82. n. : chap. IV du titre VI (68A-68E); | 18.12.1980 | 30.05.1981 |
-
-n.t. : chap. III du titre VI
-
-| 83. n.t. : 54/3 | 10.04.1981 | 27.03.1982 |
-|---|---|---|
-| 84. n. : titre XC, 160B | 04.06.1981 | 27.03.1982 |
-| 85. n.t. : 39 | 03.06.1982 | 16.10.1982 |
-| 86. n. : 2A | 02.12.1984 | 30.12.1984 |
-| 87. n. : 80A | 10.03.1985 | 28.03.1985 |
-| 88. n.t. : 40/b, 40/d-e | 12.09.1985 | 22.02.1986 |
-| 89. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1 | 13.09.1985 | 08.03.1986 |
-| 90. n. : titre XD, 160C | 07.12.1986 | 25.12.1986 |
-| 91. n. : (d. : 2A >> 2B) 2A | 18.09.1987 | 24.12.1987 |
-| 92. n. : 10A | 11.05.1989 | 07.03.1992 |
-| 93. n.t. : 133, 136 | 03.05.1991 | 25.01.1992 |
-| 94. n.t. : 40 | 13.03.1992 | 17.10.1992 |
-| 95. n. : 65A-65B, 68F; | 25.09.1992 | 27.03.1993 |
-
-n.t. : 49/3, 64-65, 66-67, 67A, 68, 68C-68E; a. : 180
-
-| 96. n.t. : 80A/3, 177 | 12.03.1993 | 01.01.1994 |
-|---|---|---|
-| 97. n. : 10A/3 | 28.11.1993 | 18.12.1993 |
-| 98. n.t. : dénomination du département (16/1c) | 28.04.1994 | 25.06.1994 |
-| 99. n. : 174A | 25.06.1995 | 25.07.1995 |
-| 100. n.t. : 160A | 10.03.1996 | 01.01.1996 |
-| 101. a. : 124/2-3 | 07.06.1998 | 27.06.1998 |
-| 102. n.t. : 87 | 27.09.1998 | 22.10.1998 |
-| 103. n.t. : 159 | 27.09.1998 | 22.10.1998 |
-| 104. n.t. : 74; a. : 73 | 29.11.1998 | 24.12.1998 |
-| 105. n.t. : 158/1 | 18.04.1999 | 08.05.1999 |
-| 106. n. : 125A, 182; a. : 156/2 | 13.06.1999 | 03.07.1999 |
-| 107. n.t. : chap. III du titre IX, 139-140; | 26.09.1999 | 16.10.1999 |
-
-a. : 141-143
-
-| 108. n.t. : 144 | 26.11.2000 | 16.12.2000 |
-|---|---|---|
-| 109. n.t. : 158/1, 158B/1, 160B/5a | 26.11.2000 | 16.12.2000 |
-| 110. n. : 53A; n.t. : 54/2a | 02.12.2001 | 01.01.2002 |
-| 111. n.t. :158/1, 158B/1 | 03.03.2002 | 27.04.2002 |
-| 112. n. : chap. I-III du titre XB, | 02.06.2002 | 29.06.2002 |
-
-(d. : 160A-C >> 160C-E) 160A-160B; n.t. : titre XB
-
-| z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal | — | — |
-|---|---|---|
-
-fédéral du 26.01.01
-
-| 113. n. : 42 | 24.04.2005 | 02.06.2005 |
-|---|---|---|
-| 114. n. : 50/6, titre IXA, 141; | 27.11.2005 | 26.01.2006 |
-
-n.t. : 47/1, 49/1, 74/1
-
-| 115. n. : 53B | 21.05.2006 | 07.09.2006 |
-|---|---|---|
-| 116. n.t. : 74/1e | 23.11.2006 |
-| 117. n. : 53A/2, titre XE, 160F, 182/2, 182/3; | 20.01.2007 |
-
-n.t. : 53A (note)
+117\. n. : 53A/2, titre XE, 160F, 182/2, 182/3; 24.09.2006 20.01.2007 n.t. : 53A (note)
 
 aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garantie par l’Assemblée fédérale, selon arrêté du 15.03.2007
 
-| 118. n.t. : 158B/1 | 17.06.2007 | 05.07.2007 |
-|---|---|---|
-| 119. n.t. : 158 | 16.12.2007 | 29.01.2008 |
-| 120. n. : 178C, 182/4 | 24.02.2008 | 08.04.2008 |
-| 121. n. : 178B | 24.02.2008 | 01.07.2008 |
-| 122. n. : (d. : 174A >> 174B) 174A | 30.11.2008 | 13.01.2009 |
-| 123. n. : 106/1c, 182/5; a. : 106/4, 106/5 | 08.02.2009 | 07.03.2009 |
-| 124. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5; | 08.02.2009 | 01.01.2010 |
+118\. n.t. : 158B/1 17.06.2007 05.07.2007
 
-a. : 48/3
+119\. n.t. : 158 16.12.2007 29.01.2008
 
-| 125. n.t. : rectification selon 7C/1, B 2 05 (16/1c) | 18.05.2010 | 18.05.2010 |
-|---|---|---|
-| 126. n.t. : 141/1 phr. 1 | 26.09.2010 | 19.10.2010 |
-| 127. n. : 182/6 | 26.09.2010 | 19.10.2010 |
+120\. n. : 178C, 182/4 24.02.2008 08.04.2008
+
+121\. n. : 178B 24.02.2008 01.07.2008
+
+122\. n. : (d. : 174A >> 174B) 174A 30.11.2008 13.01.2009
+
+123\. n. : 106/1c, 182/5; a. : 106/4, 106/5 08.02.2009 07.03.2009
+
+124\. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5; 08.02.2009 01.01.2010 a. : 48/3
+
+125\. n.t. : 7, 12, 131/1, 131/2, 133; 17.05.2009 01.01.2011 a. : chap. I du titre III, chap. II du titre III, chap. III du titre III, chap. IV du titre III, chap. V du titre III, chap. VI du titre III, chap. VII du titre III, chap. VIII du titre III, chap. IX du titre III, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 134, chap. II du titre IX (d. : chap. III du titre IX >> chap. II du titre IX), 136, 137
+
+126\. n.t. : rectification selon 7C/1, B 2 05 (16/1c) 18.05.2010 18.05.2010
+
+127\. n.t. : 141/1 phr. 1 26.09.2010 19.10.2010
+
+128\. n. : 182/6 26.09.2010 19.10.2010 a. : 131/3 01.01.2011
+
+129\. n. : (d. : 10A >> 10B) 10A 28.11.2010 21.12.2010

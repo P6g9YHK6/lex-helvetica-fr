@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -711,7 +711,7 @@ Pour les décharges pures et simples et les récépissés de pièces, il n’est
 Sont soumis au droit fixe de 1 F :
 
 - a) les contrats de mariage soumis à l’inscription dans un registre des régimes matrimoniaux suisses;
-- b) les inventaires faits par les notaires, les greffiers de la justice de paix, les autorités tutélaires et les maires (art. 197, lettre h). Le droit est perçu sur chaque vacation;
+- b) les inventaires faits par les notaires, les greffiers de la Justice de paix et les autorités tutélaires (art. 197, lettre h). Le droit est perçu sur chaque vacation; (235)
 - c) les polices d’assurances visées dans l’article 174;
 - d) tous titres, pièces et autres actes civils, qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou exemptés de tous droits.
 
@@ -781,9 +781,7 @@ Lorsque l’expédition d’un jugement sur défaut rendu en première instance 
 
 ###### § 18 Actes judiciaires <a id="art-18"></a>
 
-###### Art. 189 Ordonnances préparatoires <a id="art-189"></a>
-
-Sont soumises à un droit fixe de 1 F, les ordonnances préparatoires rendues par la Cour de justice, le Tribunal de première instance ou par des arbitres.
+###### Art. 189(235) <a id="art-189"></a>
 
 ###### Art. 190 Ordonnances rendues par un seul juge <a id="art-190"></a>
 
@@ -819,8 +817,8 @@ Tous autres actes judiciaires ou extrajudiciaires qui, par une disposition spéc
 
 Sont soumis à l’enregistrement gratuit :
 
-- a) tous actes d’huissiers faits à la requête du ministère public, dans les cas où il poursuit d’office en matière civile;
-- b) les citations de prévenus, ainsi que les significations de jugements rendus par défaut en matière criminelle et de police, faites à la requête du ministère public;
+- a) tous actes d’huissiers faits à la requête du Ministère public, dans les cas où il poursuit d’office en matière civile;
+- b) les citations de prévenus, ainsi que les significations de jugements rendus par défaut en matière criminelle et de police, faites à la requête du Ministère public;
 - c) les exploits et les actes faits pour le recouvrement des sommes dues au trésor public, à quelque titre que ce soit;
 - d) les actes dont les frais d’enregistrement sont à la charge de l’Etat;
 - e) les contrats d’apprentissage donnés par les établissements de bienfaisance;
@@ -836,8 +834,8 @@ Sont soumis à l’enregistrement gratuit :
 Sont exemptés de la formalité de l’enregistrement, les actes, titres et pièces dont l’énoncé suit :
 
 - a) les sommations faites par les juges de paix, tant en matière civile qu’en matière pénale;
-- b) les actes, les procès-verbaux et les citations autres que celles mentionnées à la lettre b de l’article 197, ainsi que les jugements et copies de pièces délivrées au ministère public, en matière criminelle et de police, et toutes pièces concernant la poursuite des crimes et délits;
-- c) les actes, procès-verbaux, autres que ceux des huissiers, les jugements, ainsi que les copies de pièces délivrées au ministère public dans tous les cas où il poursuit d’office en matière civile;
+- b) les actes, les procès-verbaux et les citations autres que celles mentionnées à la lettre b de l’article 197, ainsi que les jugements et copies de pièces délivrées au Ministère public, en matière criminelle et de police, et toutes pièces concernant la poursuite des crimes et délits;
+- c) les actes, procès-verbaux, autres que ceux des huissiers, les jugements, ainsi que les copies de pièces délivrées au Ministère public dans tous les cas où il poursuit d’office en matière civile;
 - d) les expéditions des jugements déclaratifs de faillite, le concordat et la soumission de cautions, soit pour représenter le failli, soit pour garantir les engagements stipulés dans le concordat;
 - e) les registres des tribunaux, des justices de paix, des mairies, les minutes des jugements et des rapports d’experts;
 - f) les procès-verbaux des employés et fonctionnaires régulièrement autorisés à les dresser;
@@ -852,7 +850,7 @@ Sont exemptés de la formalité de l’enregistrement, les actes, titres et piè
 - o) les procès-verbaux de non-conciliation délivrés par les juges;
 - p) les reconnaissances et les quittances délivrées par la caisse des consignations;
 - q) les cautionnements pour mise en liberté provisoire de prévenus;
-- r) les procès-verbaux d’apposition d’affiches mentionnés à l’article 508, alinéa 2, de la loi de procédure civile; (157)
+- r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 84, alinéa 2, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;(235)
 - s) les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres pièces dans les cas prévus par la loi;
 - t) les pièces officielles concernant la poursuite pour dettes et la faillite;
 - u) les actes de signification, actes d’ajournement et d’appel, citations et assignations, faits par le ministère d’un huissier ou par voie postale;
@@ -924,7 +922,7 @@ Il n’est perçu qu’un demi-droit pour chaque cocréancier intervenant dans u
 
 ###### Art. 212 Inventaire <a id="art-212"></a>
 
-1 A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix. 2 Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours du décès, à l’inventaire de la succession. Si un inventaire est requis par les héritiers ou s’il est exigé par la loi civile, l’inventaire est valable pour le département, à la condition que ce département soit appelé à son ouverture et à toutes vacations ultérieures. 3 Le juge de paix ou le notaire procèdent conformément au titre XXXIII de la loi de procédure civile et consignent toutes observations faites par le représentant du département. L’Etat peut toujours faire compléter l’inventaire. 4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession. 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix. 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui décèdent à l’étranger. 7 Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il en avise le juge de paix. 8 Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
+1 A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix. 2 Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours du décès, à l’inventaire de la succession. Si un inventaire est requis par les héritiers ou s’il est exigé par la loi civile, l’inventaire est valable pour le département, à la condition que ce département soit appelé à son ouverture et à toutes vacations ultérieures. 3 Le juge de paix ou le notaire procèdent conformément aux articles 70 à 73 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, et consignent toutes observations faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(235) 4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession. 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix. 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui décèdent à l’étranger. 7 Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il en avise le juge de paix. 8 Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
 
 ###### Art. 213 Formules de déclarations <a id="art-213"></a>
 
@@ -956,7 +954,7 @@ Le délai pour effectuer le paiement des droits est d’un mois en sus des déla
 
 ###### Art. 220 Mesures conservatoires <a id="art-220"></a>
 
-1 Dans toute succession dont les héritiers sont domiciliés à l’étranger, le directeur de l’enregistrement peut, en tout temps, recourir aux mesures prévues par la loi de procédure civile (art. 481 à 497) et par la loi fédérale sur la poursuite pour dettes et la faillite.(157) 2 Il peut agir de même, malgré le domicile des héritiers dans le canton, lorsqu’il y a lieu de craindre le non-paiement des droits, ainsi que dans les cas prévus par l’article précédent. 3 Il peut arrêter en mains de toutes personnes et de tous établissements les fonds et valeurs appartenant ou ayant appartenu au défunt. Tout paiement fait au mépris de ces retenues n’est pas opposable à l’administration de l’enregistrement et engage la responsabilité de ceux qui l’ont fait.
+1 Dans toute succession dont les héritiers sont domiciliés à l'étranger, le directeur de l'enregistrement peut, en tout temps, recourir aux mesures prévues par les articles 58 à 73 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, ainsi que par la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.(235) 2 Il peut agir de même, malgré le domicile des héritiers dans le canton, lorsqu’il y a lieu de craindre le non-paiement des droits, ainsi que dans les cas prévus par l’article précédent. 3 Il peut arrêter en mains de toutes personnes et de tous établissements les fonds et valeurs appartenant ou ayant appartenu au défunt. Tout paiement fait au mépris de ces retenues n’est pas opposable à l’administration de l’enregistrement et engage la responsabilité de ceux qui l’ont fait.
 
 ###### Art. 221 Personnes devant acquitter les droits <a id="art-221"></a>
 
@@ -1261,13 +1259,13 @@ Sont soumis au droit fixe de 3 F :
 Sont exemptés du droit et de la formalité du timbre prescrits par le présent chapitre :
 
 - a) les pétitions adressées au Grand Conseil;
-- b) les actes et registres des tribunaux, des juges et du ministère public, en matière criminelle et de police;
+- b) les actes et registres des tribunaux, des juges et du Ministère public, en matière criminelle et de police;
 - c) les registres des arrêts et jugements rendus par les tribunaux du canton;
 - d) les pièces officielles concernant la poursuite pour dettes et la faillite;
 - e) les divers registres employés dans le bureau du registre foncier et les extraits relatifs à la propriété des immeubles;
 - f) les conclusions, écritures et mémoires produits par les avocats;
 - g) les registres destinés à l’inscription des actes de l’état civil;
-- h) les registres originaux des transactions conciliatoires tenus par les tribunaux et par les maires;
+- h) les registres originaux des transactions conciliatoires tenus par les tribunaux; (235)
 - i) les divers livres et les factures des commerçants, les carnets des agents de change, des courtiers de commerce et du vérificateur des poids et mesures;
 - j) les quittances pour paiement de contributions;
 - k) les requêtes pour secours et charité, et celles pour dégrèvement en matière de contribution ou pour objets militaires;
@@ -1449,7 +1447,7 @@ La taxe professionnelle communale de chaque contribuable est établie sur la bas
 
 ##### Art. 303(150) Répartition des éléments de taxation <a id="art-303"></a>
 
-1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles. 2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. La décision du département peut faire l’objet d’un recours à la commission cantonale de recours en matière administrative, conformément à l’article 315.(226)
+1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles. 2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. La décision du département peut faire l’objet d’un recours au Tribunal administratif de première instance(236), conformément à l’article 315.(226)
 
 ##### Art. 303A(150) Double imposition <a id="art-303a"></a>
 
@@ -1580,13 +1578,13 @@ Sur demande du contribuable, le conseil administratif ou le maire peuvent étend
 
 1 Tout contribuable peut présenter une réclamation au sujet de sa taxation. 2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation à l’intention de la commission de réclamation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion. 3 L’autorité de taxation soumet les réclamations à la commission qui se prononce à la majorité absolue des membres présents. Ses décisions sont immédiatement transmises au département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale. 4 Il doit être tenu un procès-verbal des délibérations et des décisions prises lors de chaque séance.
 
-##### Art. 315(226) Recours à la commission cantonale de recours en matière administrative <a id="art-315"></a>
+##### Art. 315(226) Recours au Tribunal administratif de première instance (236) <a id="art-315"></a>
 
-1 Le contribuable ou l’autorité de taxation peuvent recourir à la commission cantonale de recours en matière administrative contre la décision de la commission de réclamation, dans les 30 jours dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. 2 Sur leur demande, la commission cantonale de recours en matière administrative doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée. 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis à la commission cantonale de recours en matière administrative, ils ne peuvent être communiqués au contribuable recourant.
+1 Le contribuable ou l’autorité de taxation peuvent recourir au Tribunal administratif de première instance (236) contre la décision de la commission de réclamation, dans les 30 jours dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. 2 Sur leur demande, le Tribunal administratif de première instance(236) doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée. 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance (236), ils ne peuvent être communiqués au contribuable recourant.
 
-##### Art. 316(226) Recours au Tribunal administratif <a id="art-316"></a>
+##### Art. 316(226) Recours à la chambre administrative de la Cour de justice(236) <a id="art-316"></a>
 
-En cas de recours du contribuable ou de l’autorité de taxation au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative, les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
+En cas de recours du contribuable ou de l’autorité de taxation à la chambre administrative de la Cour de justice (236) contre la décision du Tribunal administratif de première instance(236), les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
 
 ##### Art. 317(150) Remises <a id="art-317"></a>
 
@@ -1702,7 +1700,8 @@ Sont exemptés du paiement de la taxe personnelle :
 
 - a) les enfants mineurs;
 - b) (161)
-- c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
+- c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
+- d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
 - e) (103)
 - f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1951,7 +1950,7 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 
 ##### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours en matière administrative.(226)
+1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).(226)
 
 ##### Art. 430A(209) Prescription <a id="art-430a"></a>
 
@@ -2025,7 +2024,7 @@ Le barème est le suivant :
 
 ###### Art. 437A(209) Réclamation – Recours <a id="art-437a"></a>
 
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission cantonale de recours en matière administrative.(226)
+1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).(226)
 
 ###### Art. 437B(209) Prescription <a id="art-437b"></a>
 
@@ -2105,26 +2104,26 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 1 Le Conseil d’Etat peut, par règlement, adapter périodiquement au coût de la vie les montants des contributions nominales prévues dans la quatrième partie de la présente loi, ou de certaines d’entre elles. 2 Le règlement doit être arrêté au plus tard le 31 octobre de l’année précédant celle pour laquelle la contribution est due. 3 L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation et celui du mois de janvier 1991, ou du mois de l’entrée en vigueur de la dernière augmentation légale ultérieure du montant de la contribution en cause.
 
-#### Titre XII(234) Dispositions finales et transitoires
+## 5e partie(234) Dispositions finales et transitoires
 
-##### Art. 459(234) Dispositions transitoires <a id="art-459"></a>
+### Art. 459(234) Dispositions transitoires <a id="art-459"></a>
 
 Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1er juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009.
 
-#### Extrait des dispositions transitoires de la modification du 16 octobre 1986
+### Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
-##### Art. 4 Dispositions transitoires <a id="art-4"></a>
+#### Art. 4 Dispositions transitoires <a id="art-4"></a>
 
 1 (sans objet à ce jour) 2 Les prestations périodiques provenant de la prévoyance professionnelle, reçues jusqu’au 31 décembre 2001, ne sont imposables qu’à concurrence de :
 
 - a) 75% si le contribuable a versé entièrement les cotisations sur lesquelles se fonde sa prétention;
 - b) 90% si le contribuable n’a versé qu’en partie, mais au moins 20% des cotisations sur lesquelles se fonde sa prétention.
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
 09.11.1887 14.12.1887
 
-#### L générale sur les contributions publiques
+### L générale sur les contributions publiques
 
 a. les modifications n° 1 à 51, qui sont antérieures à la parution de la première édition du recueil systématique, se réfèrent à une ancienne numérotation; leur énumé-ration n’est pas nécessairement exhaustive
 
@@ -2596,4 +2595,8 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 
 233\. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 18.05.2010 18.05.2010
 
-234\. n. : titre XII de la 4 e partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6
+234\. n. : 5e partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6
+
+235\. n.t. : 175/b, 198/r, 212/3. 220/1, 276/h; 28.11.2010 01.01.2011 a. : 189
+
+236\. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) 01.01.2011 01.01.2011

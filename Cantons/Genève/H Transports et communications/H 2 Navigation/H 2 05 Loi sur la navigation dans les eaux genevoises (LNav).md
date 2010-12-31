@@ -4,7 +4,7 @@ nr: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 short: "LNav"
 link: "https://www.lexfind.ch/fe/de/tol/31606"
-version_date: "2007-01-27"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -161,22 +161,20 @@ Les bateaux doivent être munis de permis de navigation et de signes distinctifs
 
 Les détenteurs de bateaux habituellement stationnés à l'étranger doivent être au bénéfice d'une autorisation pour la mise à l’eau du bateau.
 
-### Section 2 Constatation de l’ébriété
+#### Section 2(2) Contrôle de la capacité de conduire
 
-#### Art. 21 Prise de sang et autres constatations <a id="art-21"></a>
+##### Art. 21(2) Mesures de contrôle <a id="art-21"></a>
 
-1 Pour établir l’ébriété, la prise de sang constitue l’examen approprié auquel les conducteurs de bateaux ou les personnes impliquées dans un accident sont soumis. 2 Est réservée la constatation de l’ébriété d’après l’état et le comportement de l’intéressé ou les indications obtenues sur la quantité d’alcool consommée, notamment lorsque la prise de sang ne peut être effectuée. 3 La prise de sang et l’examen médical y relatif sont ordonnés par :
+1 Les mesures permettant de contrôler la capacité de conduire des conducteurs de bateaux ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
 
-- a) le procureur général;
-- b) le juge d’instruction;
-- c) le conseiller d’Etat chargé de la police;
-- d) le chef de la police et les officiers de police désignés.
+- a) le Ministère public;
+- b) tout fonctionnaire de police.
 
-4 En cas de flagrant délit, les autres officiers de police peuvent également ordonner la prise de sang et l’examen médical y relatif.
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des fonctionnaires de police titulaires d’un grade ou d’une fonction déterminés.
 
-#### Art. 22 Dispositions applicables <a id="art-22"></a>
+##### Art. 22(2) Dispositions applicables <a id="art-22"></a>
 
-Les articles 138 à 142c de l’ordonnance réglant l’admission des personnes et des véhicules à la circulation routière, du 27 octobre 1976, sont applicables par analogie.
+Les articles 10 à 19 de l’ordonnance sur le contrôle de la circulation routière, du 28 mars 2007, s’appliquent par analogie.
 
 ## Chapitre V Usages particuliers
 
@@ -335,7 +333,8 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### L sur la navigation dans les eaux genevoises
 
-Modification :
+Modifications :
 
 | 1. n.t. : 41/1 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
+| 2. n.t. : section 2 du chap. IV, 21, 22 | 27.08.2009 | 01.01.2011 |

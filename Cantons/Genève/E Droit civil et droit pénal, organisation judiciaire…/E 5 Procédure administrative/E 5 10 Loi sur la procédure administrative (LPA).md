@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -77,10 +77,11 @@ Sont réputées autorités administratives au sens de l’article 1 :
 
 1 Sont réputées juridictions administratives au sens de la présente loi :
 
-- a) le Tribunal administratif;
-- b) le Tribunal cantonal des assurances sociales;(9)
-- c) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (9)
-- d) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (9)
+- a) le Tribunal administratif de première instance;(19)
+- b) la chambre administrative de la Cour de justice; (19)
+- c) la chambre des assurances sociales de la Cour de justice; (19)
+- d) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (19)
+- e) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (19)
 
 2 Les tribunaux civils et pénaux chargés de trancher des contestations de droit administratif ne sont pas réputés juridictions administratives.
 
@@ -98,7 +99,7 @@ Ont qualité de partie les personnes dont les droits ou les obligations pourraie
 
 ### Art. 10 Assistance juridique <a id="art-10"></a>
 
-1 Les avocats et les avocats-stagiaires sont tenus lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont les revenus ou la fortune ne sont pas suffisants pour couvrir les frais d’une procédure. 2 Les dispositions prévues par l’article 143A de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont applicables.
+1 Les avocats et les avocats-stagiaires sont tenus lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont les revenus ou la fortune ne sont pas suffisants pour couvrir les frais d’une procédure. 2 Le président du Tribunal civil accorde l’assistance juridique sur sa demande à toute personne physique dont la fortune ou les revenus ne sont pas suffisants pour couvrir les frais d’une procédure administrative ou pour lui assurer l’aide et les conseils d’un avocat ou d’un avocat stagiaire lorsque ceux-ci sont nécessaires. L’assistance juridique peut être refusée si les prétentions ou les moyens sont manifestement mal fondés.(19) 3 En cas de refus ou de retrait de l’assistance juridique, la personne qui l’a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la Cour de justice. En règle générale, le recourant est entendu.(19)
 
 ## Titre II Règles générales de procédure
 
@@ -130,16 +131,33 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 
 1 Lorsque le sort d’une procédure administrative dépend de la solution d’une question de nature civile, pénale ou administrative relevant de la compétence d’une autre autorité et faisant l’objet d’une procédure pendante devant ladite autorité, la suspension de la procédure administrative peut, le cas échéant, être prononcée jusqu’à droit connu sur ces questions. 2 Les autorités administratives et les juridictions administratives saisies d’une question préjudicielle sont toutefois liées par les décisions de l’organe compétent qui l’ont résolue avec force de chose jugée.
 
-#### Art. 15 Récusation <a id="art-15"></a>
+#### Art. 15(19) Récusation des membres des autorités administratives <a id="art-15"></a>
 
-1 Les dispositions de la loi sur l’organisation judiciaire, du 22 novembre 1941, concernant les causes de récusation des juges sont applicables par analogie aux membres des juridictions administratives. 2 Les membres des autorités administratives appelés à rendre ou à préparer une décision doivent se récuser :
+1 Les membres des autorités administratives appelés à rendre ou à préparer une décision doivent se récuser :
 
 - a) s’ils ont un intérêt personnel dans l’affaire;
-- b) s'ils sont parents ou alliés d'une partie en ligne directe ou jusqu'au quatrième degré inclusivement, en ligne collatérale ou s'ils sont unis par mariage, fiançailles, partenariat enregistré, ou mènent de fait une vie de couple avec elle;(15)
+- b) s’ils sont parents ou alliés d’une partie en ligne directe ou jusqu’au troisième degré inclusivement en ligne collatérale ou s’ils sont unis par mariage, fiançailles, par partenariat enregistré, ou mènent de fait une vie de couple;
 - c) s’ils représentent une partie ou ont agi pour une partie dans la même affaire;
 - d) s’il existe des circonstances de nature à faire suspecter leur partialité.
 
-3 La demande de récusation doit être présentée sans délai à l’autorité. La récusation des membres des juridictions administratives a lieu selon les règles des articles 96 à 101 de la loi sur l’organisation judiciaire, du 22 novembre 1941. 4 La décision sur récusation d’un membre d’une autorité collégiale est prise par cette autorité en l’absence de ce membre. 5 Les membres du Conseil d’Etat ou d’un exécutif communal n’ont pas à se récuser dans les affaires non contentieuses concernant des personnes morales, organes ou autorités à l’administration desquelles ils appartiennent en qualité officielle. Dans le cadre des recours au Conseil d’Etat dirigés contre une décision d’un département, le conseiller d’Etat concerné conserve voix consultative au sein du gouvernement.
+2 Les membres du Conseil d’Etat ou d’un exécutif communal n’ont pas à se récuser dans les affaires non contentieuses concernant des personnes morales, organes ou autorités à l’administration desquels ils appartiennent en qualité officielle. 3 La demande de récusation doit être présentée sans délai à l’autorité. 4 La décision sur la récusation d’un membre d’une autorité collégiale est prise par cette autorité, en l’absence de ce membre.
+
+#### Art. 15A(19) Récusation des juges, des membres des juridictions et des membres du personnel des juridictions <a id="art-15a"></a>
+
+1 Les juges, les membres des juridictions et les membres du personnel des juridictions se récusent :
+
+- a) s’ils ont un intérêt personnel dans la cause;
+- b) s’ils ont agi dans la même cause à un autre titre, notamment comme membre d’une autorité, comme conseil juridique d’une partie, comme expert, comme témoin ou comme médiateur;
+- c) s’ils sont conjoints, ex-conjoints, partenaires enregistrés ou ex-partenaires enregistrés d’une partie, de son représentant ou d’une personne qui a agi dans la même cause comme membre de l’autorité précédente ou mènent de fait une vie de couple avec l’une de ces personnes;
+- d) s’ils sont parents ou alliés en ligne directe ou jusqu’au troisième degré en ligne collatérale d’une partie;
+- e) s’ils sont parents ou alliés en ligne directe ou au deuxième degré en ligne collatérale d’un représentant d’une partie ou d’une personne qui a agi dans la même cause comme membre de l’autorité précédente;
+- f) s’ils pourraient être prévenus de toute autre manière, notamment en raison d’un rapport d’amitié ou d’inimitié avec une partie ou son représentant.
+
+2 Ne constitue pas à elle seule un motif de récusation notamment la participation à une conciliation ou au prononcé de mesures provisionnelles. 3 Les juges, les membres des juridictions et les membres du personnel des juridictions qui se trouvent dans un cas de récusation sont tenus d’en informer sans délai le président de leur juridiction. 4 La demande de récusation doit être présentée sans délai et par écrit à la juridiction compétente. 5 La décision sur la récusation d’un juge, d’un membre d’une juridiction ou d’un membre du personnel d’une juridiction est prise par la juridiction siégeant en séance plénière; l’article 30 de la loi sur l’organisation judiciaire, du 26 septembre 2010, s’applique. Si la demande de récusation vise un juge titulaire, un membre d’une juridiction et un membre du personnel d’une juridiction, ce dernier ne peut participer à la décision.
+
+#### Art. 15B(19) Violation des dispositions sur la récusation <a id="art-15b"></a>
+
+1 Les opérations auxquelles a participé une personne tenue de se récuser sont annulées si une partie le demande au plus tard 5 jours après avoir eu connaissance du motif de récusation. 2 Les mesures probatoires non renouvelables peuvent être prises en considération par l’autorité de décision. 3 Si un motif de récusation n’est découvert qu’après la clôture de la procédure, les dispositions sur la révision sont applicables.
 
 ### Chapitre II Délais
 
@@ -173,7 +191,7 @@ La procédure administrative est en principe écrite, toutefois si le règlement
 - b) le format de la communication électronique, qui peut être soumise à des exigences différentes selon les domaines;
 - c) les modalités d'obtention de l'accord des parties ou des tiers pour adopter la communication électronique.
 
-5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de la signature manuscrite posées par le droit cantonal ne s’appliquent pas. 6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure devant le Tribunal cantonal des assurances sociales (articles 89A à 89I).
+5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de la signature manuscrite posées par le droit cantonal ne s’appliquent pas. 6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure devant la chambre des assurances sociales de la Cour de justice (21) (articles 89A à 89I).
 
 ##### Art. 19 Maxime d’office <a id="art-19"></a>
 
@@ -194,6 +212,10 @@ L’autorité établit les faits d’office. Elle n’est pas limitée par les a
 ##### Art. 21 Mesures provisionnelles <a id="art-21"></a>
 
 1 L’autorité peut d’office ou sur requête ordonner des mesures provisionnelles en exigeant au besoin des sûretés. 2 Ces mesures sont ordonnées par le président s’il s’agit d’une autorité collégiale ou d’une juridiction administrative.
+
+##### Art. 21A(19) Conciliation <a id="art-21a"></a>
+
+1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation. 2 Elles peuvent déléguer un de leurs magistrats à cet effet.
 
 #### Section 2 Coopération des parties
 
@@ -457,9 +479,7 @@ Le recours n’est en outre pas recevable contre :
 
 2 Les juridictions administratives n’ont pas compétence pour apprécier l’opportunité de la décision attaquée, sauf exception prévue par la loi. 3 Sur recours adressé au Conseil d’Etat, à l’un de ses départements ou à la chancellerie, ainsi qu’aux instances hiérarchiques supérieures des communes, établissements et corporations de droit public, le recourant peut en outre invoquer des motifs ayant trait à l’opportunité de la décision.
 
-#### Art. 62(1) <a id="art-62"></a>
-
-#### Art. 63 Délai de recours <a id="art-63"></a>
+#### Art. 62(19) Délai de recours <a id="art-62"></a>
 
 1 Le délai de recours est de :
 
@@ -468,6 +488,19 @@ Le recours n’est en outre pas recevable contre :
 - c) 6 jours en matière de votations et d’élections.
 
 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué. 3 Le délai court dès le lendemain de la notification de la décision. (15) 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de distribution.(15) 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15) 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa 4.(10)
+
+#### Art. 63(19) Suspension des délais <a id="art-63"></a>
+
+1 Les délais en jours ou en mois fixés par la loi ou par l’autorité ne courent pas :
+
+- a) du 7e jour avant Pâques au 7 e jour après Pâques inclusivement;
+- b) du 15 juillet au 15 août inclusivement;
+- c) du 18 décembre au 2 janvier inclusivement.
+
+2 Cette règle ne s’applique pas dans :
+
+- a) les procédures en matière de votations et d’élections;
+- b) les procédures en matière de marchés publics.
 
 #### Art. 64 Acte de recours <a id="art-64"></a>
 
@@ -523,9 +556,17 @@ Dans les cas prévus aux articles 73 et 74, la juridiction administrative fixe l
 
 Les règles générales de procédure de la présente loi, notamment celles relatives à l’établissement des faits, sont applicables à l’instruction du recours.
 
+#### Art. 76A(19) Police de l’audience <a id="art-76a"></a>
+
+Le président de la juridiction administrative a la police des audiences. Tout individu qui se rend coupable d’un manque de respect à la juridiction ou cause quelque désordre ou tumulte peut être expulsé de la salle.
+
 #### Art. 77 Délai pour statuer <a id="art-77"></a>
 
 1 Les juridictions administratives doivent statuer sur les recours dans l’année qui suit le dépôt du mémoire de recours. 2 Si les circonstances l’exigent, les juridictions administratives peuvent statuer dans un délai plus long, les parties doivent toutefois être informées par écrit de cet ajournement et de ses raisons avant l’expiration du premier délai. 3 Lorsque le recourant se plaint d’un déni de justice ou d’un retard injustifié, la juridiction doit statuer dans le délai de deux mois dès le dépôt du recours. (10)
+
+#### Art. 77A(19) Secret des délibérations <a id="art-77a"></a>
+
+Les juridictions administratives délibèrent en secret. Les juges opinent à leur tour en commençant par le dernier en rang et en finissant par le président. Dans les affaires où il a été nommé un rapporteur, celui-ci opine le premier.
 
 ### Chapitre III Suspension et reprise de la procédure
 
@@ -558,7 +599,7 @@ Il y a lieu à révision lorsque, dans une affaire réglée par une décision d�
 
 #### Art. 81 Demande <a id="art-81"></a>
 
-1 La demande de révision doit être adressée par écrit à la juridiction qui a rendu la décision dans les 3 mois dès la découverte du motif de révision. 2 La demande de révision doit être toutefois présentée au plus tard dans les 10 ans à compter de la notification de la décision. Le cas de révision de l’article 80, lettre a, est réservé. Dans ce cas, la révision peut avoir lieu d’office, notamment sur communication du procureur général. 3 Les articles 64 et 65 sont applicables par analogie. La demande doit, en particulier, indiquer le motif de révision et contenir les conclusions du requérant pour le cas où la révision serait admise et une nouvelle décision prise.
+1 La demande de révision doit être adressée par écrit à la juridiction qui a rendu la décision dans les 3 mois dès la découverte du motif de révision. 2 La demande de révision doit être toutefois présentée au plus tard dans les 10 ans à compter de la notification de la décision. Le cas de révision de l’article 80, lettre a, est réservé. Dans ce cas, la révision peut avoir lieu d’office, notamment sur communication du Ministère public.(19) 3 Les articles 64 et 65 sont applicables par analogie. La demande doit, en particulier, indiquer le motif de révision et contenir les conclusions du requérant pour le cas où la révision serait admise et une nouvelle décision prise.
 
 #### Art. 82 Mesures provisionnelles <a id="art-82"></a>
 
@@ -580,7 +621,7 @@ La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédac
 
 #### Art. 86(15) Avances et sûretés <a id="art-86"></a>
 
-1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables. Elle fixe à cet effet un délai suffisant.(18) 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
+1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables. Elle fixe à cet effet un délai suffisant.(19) 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
 
 #### Art. 87 Frais et émoluments <a id="art-87"></a>
 
@@ -594,7 +635,7 @@ La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédac
 
 1 Le retrait du recours met fin à la procédure. 2 Toutefois, en cas de jonction de recours, le retrait d’un des recours ne met pas fin à la procédure. Il en va de même en cas d’appel en cause au sens de l’article 71 lorsque les parties ont pris des conclusions comme si elles avaient interjeté un recours indépendant. 3 La juridiction administrative fixe les frais de procédure, émoluments et indemnités.
 
-#### Titre IVA(9) Procédure applicable devant le Tribunal cantonal des assurances sociales
+#### Titre IVA(19) Procédure applicable devant la chambre des assurances sociales de la Cour de justice
 
 ##### Art. 89A(9) Renvoi aux autres règles <a id="art-89a"></a>
 
@@ -602,13 +643,13 @@ Les dispositions de la présente loi demeurent applicables en tant qu'il n'y est
 
 ##### Art. 89B(9) Forme de l’introduction <a id="art-89b"></a>
 
-1 La demande ou le recours est adressé en 2 exemplaires au Tribunal cantonal des assurances sociales soit par une lettre, soit par un mémoire signé, comportant :
+1 La demande ou le recours est adressé en 2 exemplaires à la chambre des assurances sociales de la Cour de justice (19) soit par une lettre, soit par un mémoire signé, comportant :
 
 - a) les nom, prénoms, domicile ou résidence des parties ou, s'il s'agit d'une personne morale, toute autre désignation précise;
 - b) un exposé succinct des faits ou des motifs invoqués;
 - c) des conclusions.
 
-2 Le cas échéant, la décision attaquée et les pièces invoquées sont jointes. 3 Si la lettre ou le mémoire n'est pas conforme à ces règles, le Tribunal cantonal des assurances sociales impartit un délai convenable à son auteur pour le compléter en indiquant qu'en cas d'inobservation la demande ou le recours est écarté. 4 Le Tribunal cantonal des assurances sociales remet un double de la demande ou du recours à la partie défenderesse ou intimée et lui fixe un délai pour sa réponse.
+2 Le cas échéant, la décision attaquée et les pièces invoquées sont jointes. 3 Si la lettre ou le mémoire n'est pas conforme à ces règles, la chambre des assurances sociales de la Cour de justice (19) impartit un délai convenable à son auteur pour le compléter en indiquant qu'en cas d'inobservation la demande ou le recours est écarté. 4 La chambre des assurances sociales de la Cour de justice (19) remet un double de la demande ou du recours à la partie défenderesse ou intimée et lui fixe un délai pour sa réponse.
 
 ##### Art. 89C(9) Suspension des délais <a id="art-89c"></a>
 
@@ -620,23 +661,23 @@ Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent 
 
 ##### Art. 89D(9) Huis clos <a id="art-89d"></a>
 
-Le Tribunal cantonal des assurances sociales peut ordonner le huis clos dans tous les cas où il l'estime opportun.
+La chambre des assurances sociales de la Cour de justice (19) peut ordonner le huis clos dans tous les cas où elle l'estime opportun.
 
 ##### Art. 89E(9) Pouvoir de décision <a id="art-89e"></a>
 
-Le Tribunal cantonal des assurances sociales peut réformer au détriment du recourant la décision attaquée ou accorder plus que le recourant n'avait demandé. Il doit préalablement donner aux parties l'occasion de se prononcer ou de retirer le recours.
+La chambre des assurances sociales de la Cour de justice (19) peut réformer au détriment du recourant la décision attaquée ou accorder plus que le recourant n'avait demandé. Elle doit préalablement donner aux parties l'occasion de se prononcer ou de retirer le recours.
 
 ##### Art. 89F(9) Délai pour statuer <a id="art-89f"></a>
 
-La décision du Tribunal cantonal des assurances sociales doit intervenir dans un délai de 4 mois dès la clôture de l'instruction.
+La décision de la chambre des assurances sociales de la Cour de justice (19) doit intervenir dans un délai de 4 mois dès la clôture de l'instruction.
 
 ##### Art. 89G(9) Communication des arrêts <a id="art-89g"></a>
 
-1 Les arrêts rendus par le Tribunal cantonal des assurances sociales sont communiqués à l'Office fédéral des assurances sociales dans les causes relevant de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, du 6 octobre 2006, de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982, ainsi que de la loi fédérale sur l'assurance-maladie, du 18 mars 1994.(13) 2 Dans les causes relevant de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, les jugements sont communiqués au Secrétariat d'Etat à l'économie.
+1 Les arrêts rendus par la chambre des assurances sociales de la Cour de justice (19) sont communiqués à l'Office fédéral des assurances sociales dans les causes relevant de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, du 6 octobre 2006, de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982, ainsi que de la loi fédérale sur l'assurance-maladie, du 18 mars 1994.(13) 2 Dans les causes relevant de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, les jugements sont communiqués au Secrétariat d'Etat à l'économie.
 
 ##### Art. 89H(9) Frais et indemnité de procédure <a id="art-89h"></a>
 
-1 Sous réserve de l'alinéa 4, la procédure est gratuite. (12) Toutefois, les débours et un émolument peuvent être mis à la charge de la partie qui agit de manière téméraire ou témoigne de légèreté. Le Tribunal cantonal des assurances sociales statue dans les limites établies par règlement du Conseil d'Etat. 2 Les débours sont avancés par le greffe. Toutefois, l'avance des frais d'expertise peut être requise de la part de l'assureur lorsque l'état de son dossier rend une telle mesure indispensable. 3 Une indemnité est allouée au recourant qui obtient gain de cause. 4 En dérogation à l'alinéa 1, les procédures portant sur l'octroi ou le refus de prestations fondées sur la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, sont soumises à des frais de justice. Ces frais sont fixés par règlement du Conseil d'Etat.(12)
+1 Sous réserve de l'alinéa 4, la procédure est gratuite. (12) Toutefois, les débours et un émolument peuvent être mis à la charge de la partie qui agit de manière téméraire ou témoigne de légèreté. La chambre des assurances sociales de la Cour de justice(19) statue dans les limites établies par règlement du Conseil d'Etat. 2 Les débours sont avancés par le greffe. Toutefois, l'avance des frais d'expertise peut être requise de la part de l'assureur lorsque l'état de son dossier rend une telle mesure indispensable. 3 Une indemnité est allouée au recourant qui obtient gain de cause. 4 En dérogation à l'alinéa 1, les procédures portant sur l'octroi ou le refus de prestations fondées sur la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, sont soumises à des frais de justice. Ces frais sont fixés par règlement du Conseil d'Etat.(12) 5 Les mêmes règles s’appliquent aux procédures devant le Tribunal administratif de première instance, lorsqu’elles sont susceptibles d’être portées en deuxième instance devant la chambre des assurances sociales de la Cour de justice.(20)
 
 ##### Art. 89I(9) Révision <a id="art-89i"></a>
 
@@ -656,7 +697,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 1 La présente loi n’est applicable ni aux procédures pendantes devant les autorités administratives au moment de son entrée en vigueur, ni aux recours, réclamations ou actions pendants devant les juridictions administratives au moment de son entrée en vigueur. Dans ces procédures, les anciennes règles sont applicables. Modification du 23 février 2007 2 L'ancien droit s'applique aux recours pendants devant le Tribunal cantonal des assurances sociales au moment de l'entrée en vigueur de l'article 89H, alinéa 4. (12)
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
 12.09.1985 01.01.1986
 
@@ -699,3 +740,10 @@ n.t. : 25/2, 25/4, 44/1; a. : 44/3
 | 17. n. : 60/2 | 26.06.2009 | 01.11.2009 |
 |---|---|---|
 | 18. n. : 18A; n.t. : 46/1, 46/2, 86/1 | 09.10.2009 | 15.12.2009 |
+| 19. n. : (d. : 6/1a-d >> 6/1b-e) 6/1a, 10/3, 15A, 15B, 21A, ( d. : 63 >> 62) 63, 76A, 77A, | 26.09.2010 | 01.01.2011 |
+
+n.t. : 6/1b, 6/1c, 10/2, 15, 81/2 phr. 3, 86/1, titre IVA; Remplacement de « Tribunal des assurances sociales » par « chambre des assurances sociales de la Cour de justice » : 89B/1 phr. 1, 89B/3, 89B/4, 89D, 89E, 89F, 89G/1, 89H/1
+
+| 20. n. : 89H/5 | 28.11.2010 | 01.01.2011 |
+|---|---|---|
+| 21. n.t. : rectification selon 7C/1, B 2 05 (18A/6) | 01.01.2011 | 01.01.2011 |

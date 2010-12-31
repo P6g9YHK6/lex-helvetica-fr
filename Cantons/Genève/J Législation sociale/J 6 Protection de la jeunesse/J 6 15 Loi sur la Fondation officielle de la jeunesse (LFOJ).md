@@ -4,7 +4,7 @@ nr: "J 6 15"
 title: "Loi sur la Fondation officielle de la jeunesse"
 short: "LFOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31357"
-version_date: "1994-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -22,56 +22,56 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Dénomination et statuts <a id="art-1"></a>
 
-1 La fondation officielle de la jeunesse est constituée en une fondation de droit public. 2 Elle a son siège à Genève, sa durée est indéterminée. 3 Elle est administrée par une commission et placée sous la surveillance du Conseil d'Etat.
+1 La fondation officielle de la jeunesse est constituée en une fondation de droit public. 2 Elle a son siège à Genève, sa durée est indéterminée. 3 Elle est administrée par une commission et placée sous la surveillance du Conseil d’Etat.
 
 ## Art. 2 But <a id="art-2"></a>
 
-Elle a pour but d'assurer l'accueil d'enfants et d'adolescents, tout spécialement de ceux qui, pour des raisons d'ordre éducatif, ne peuvent être élevés dans leur famille.
+Elle a pour but d’assurer l’accueil d’enfants et d’adolescents, tout spécialement de ceux qui, pour des raisons d’ordre éducatif, ne peuvent être élevés dans leur famille.
 
 ## Art. 3 Etablissements <a id="art-3"></a>
 
-1 A cet effet, elle met à la disposition des autorités et, dans la mesure du possible, des particuliers, les établissements qu'elle possède et ceux qu'elle estime devoir créer en cas de besoin. 2 Ces établissements tendent, par leur organisation et leurs méthodes, à l'observation du mineur et à sa réadaptation au milieu familial.
+1 A cet effet, elle met à la disposition des autorités et, dans la mesure du possible, des particuliers, les établissements qu’elle possède et ceux qu’elle estime devoir créer en cas de besoin. 2 Ces établissements tendent, par leur organisation et leurs méthodes, à l’observation du mineur et à sa réadaptation au milieu familial.
 
 ## Art. 4(1) Hospitalisation <a id="art-4"></a>
 
-La fondation officielle de la jeunesse peut également être consultée par l'Etat sur toutes les questions intéressant le placement ou l'hospitalisation des enfants et des adolescents.
+La fondation officielle de la jeunesse peut également être consultée par l’Etat sur toutes les questions intéressant le placement ou l’hospitalisation des enfants et des adolescents.
 
 ## Art. 5(3) Commission administrative <a id="art-5"></a>
 
 Composition 1 La commission administrative de la fondation est composée comme suit :
 
 - a) 1 membre par parti représenté au Grand Conseil et élu par lui;
-- b) 6 membres nommés par le Conseil d'Etat.
+- b) 6 membres nommés par le Conseil d’Etat.
 
-2 Les chefs de service de l'office de la jeunesse et le président du Tribunal de la jeunesse assistent de droit aux séances avec voix consultative. 3 3 membres au moins doivent être de sexe féminin. 4 Les membres sont nommés pour 5 ans et sont immédiatement rééligibles.
+2 Les chefs de service de l’office de la jeunesse et le président du Tribunal des mineurs assistent de droit aux séances avec voix consultative. (4) 3 3 membres au moins doivent être de sexe féminin. 4 Les membres sont nommés pour 5 ans et sont immédiatement rééligibles.
 
 ## Art. 6 Organisation <a id="art-6"></a>
 
-1 La commission constitue chaque année son bureau composé d'un président, d'un vice-président et d'un secrétaire. 2 Des sous-commissions peuvent être désignées pour l'exécution de tâches déterminées.
+1 La commission constitue chaque année son bureau composé d’un président, d’un vice-président et d’un secrétaire. 2 Des sous-commissions peuvent être désignées pour l’exécution de tâches déterminées.
 
 ## Art. 7 Séances <a id="art-7"></a>
 
-1 La commission se réunit sur convocation du président. 2 Six membres au moins doivent être présents pour que ses délibérations soient valables. Si ce quorum n'est pas atteint, une nouvelle séance est convoquée et les décisions sont valables quel que soit le nombre des membres présents. 3 La commission statue à la majorité; en cas d'égalité, la voix du président est prépondérante. 4 Il est tenu un procès-verbal des délibérations de la commission, signé du président et du secrétaire.
+1 La commission se réunit sur convocation du président. 2 Six membres au moins doivent être présents pour que ses délibérations soient valables. Si ce quorum n’est pas atteint, une nouvelle séance est convoquée et les décisions sont valables quel que soit le nombre des membres présents. 3 La commission statue à la majorité; en cas d’égalité, la voix du président est prépondérante. 4 Il est tenu un procès-verbal des délibérations de la commission, signé du président et du secrétaire.
 
 ## Art. 8 Pouvoirs <a id="art-8"></a>
 
-1 La commission gère et administre la fondation. 2 Elle accomplit et autorise tous actes conformes au but de la fondation. Elle traite et transige librement; toutefois elle ne peut pas acquérir d'immeubles sans l'autorisation du Conseil d'Etat. 3 Elle fixe les prix de pension dans ses établissements et accorde, s'il y a lieu, des prix spéciaux.
+1 La commission gère et administre la fondation. 2 Elle accomplit et autorise tous actes conformes au but de la fondation. Elle traite et transige librement; toutefois elle ne peut pas acquérir d’immeubles sans l’autorisation du Conseil d’Etat. 3 Elle fixe les prix de pension dans ses établissements et accorde, s’il y a lieu, des prix spéciaux.
 
 ## Art. 9 Personnel <a id="art-9"></a>
 
-1 La commission nomme, rétribue et révoque le personnel administratif et domestique qui lui est nécessaire. 2 Ce personnel fait partie de la caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration (CIA).
+1 La commission nomme, rétribue et révoque le personnel administratif et domestique qui lui est nécessaire. 2 Ce personnel fait partie de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration (CIA).
 
 ## Art. 10 Représentation <a id="art-10"></a>
 
-La fondation est valablement représentée et engagée vis-à-vis des tiers par la signature collective de son président et d'un membre de la commission et, en cas d'absence du président, par la signature collective de deux membres spécialement désignés.
+La fondation est valablement représentée et engagée vis-à-vis des tiers par la signature collective de son président et d’un membre de la commission et, en cas d’absence du président, par la signature collective de deux membres spécialement désignés.
 
 ## Art. 11 Biens <a id="art-11"></a>
 
-1 Les biens de la fondation sont indépendants de ceux de l'Etat. 2 Le fonds social comprend : les immeubles, les titres, les créances et le numéraire. Il s'augmente des dons et legs qui peuvent être faits à la fondation, ainsi que des acquisitions qu'elle peut faire en vue de développer son action.
+1 Les biens de la fondation sont indépendants de ceux de l’Etat. 2 Le fonds social comprend : les immeubles, les titres, les créances et le numéraire. Il s’augmente des dons et legs qui peuvent être faits à la fondation, ainsi que des acquisitions qu’elle peut faire en vue de développer son action.
 
 ## Art. 12 Donations et legs <a id="art-12"></a>
 
-1 La fondation doit respecter les conditions posées par les donateurs et testateurs pour les biens donnés et légués. 2 Elle en assume les charges légales ou conventionnelles. 3 Sauf destination spéciale des dons et legs, il ne peut être disposé que des intérêts du capital, à moins d'une autorisation expresse du Conseil d'Etat.
+1 La fondation doit respecter les conditions posées par les donateurs et testateurs pour les biens donnés et légués. 2 Elle en assume les charges légales ou conventionnelles. 3 Sauf destination spéciale des dons et legs, il ne peut être disposé que des intérêts du capital, à moins d’une autorisation expresse du Conseil d’Etat.
 
 ## Art. 13 Dépenses <a id="art-13"></a>
 
@@ -79,25 +79,25 @@ Les dépenses de la fondation sont couvertes :
 
 - a) par le remboursement des frais de pension par les parents, les adolescents, les enfants et les autorités;
 - b) par les revenus de ses biens;
-- c) par un prélèvement à déterminer chaque année sur le dixième de la somme attribuée au canton par la Confédération, destiné à combattre l'alcoolisme dans ses causes et ses effets;
+- c) par un prélèvement à déterminer chaque année sur le dixième de la somme attribuée au canton par la Confédération, destiné à combattre l’alcoolisme dans ses causes et ses effets;
 - d) par des dons et des legs faits à la fondation;
-- e) par une allocation annuelle portée au budget de l'Etat.
+- e) par une allocation annuelle portée au budget de l’Etat.
 
 ## Art. 14 Comptabilité <a id="art-14"></a>
 
-La comptabilité et la caisse sont soumises à la vérification annuelle des contrôleurs de l'Etat ou d'une fiduciaire.
+La comptabilité et la caisse sont soumises à la vérification annuelle des contrôleurs de l’Etat ou d’une fiduciaire.
 
 ## Art. 15 Rapport annuel <a id="art-15"></a>
 
-Chaque année un rapport administratif est remis par la commission au Conseil d'Etat; il en fait mention dans les comptes rendus de l'Etat.
+Chaque année un rapport administratif est remis par la commission au Conseil d’Etat; il en fait mention dans les comptes rendus de l’Etat.
 
 ## Art. 16 Règlements internes <a id="art-16"></a>
 
-La commission administrative établit ses règlements internes et celui de ses établissements sous réserve de l'approbation du Conseil d'Etat.
+La commission administrative établit ses règlements internes et celui de ses établissements sous réserve de l’approbation du Conseil d’Etat.
 
 ## Art. 17 Clause abrogatoire <a id="art-17"></a>
 
-La loi du 2 juillet 1937 instituant une fondation officielle de l'enfance est abrogée.
+La loi du 2 juillet 1937 instituant une fondation officielle de l’enfance est abrogée.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -111,3 +111,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 5/1 | 21.09.1973 | 01.01.1974 |
 | 3. n.t. : 5 | 15.10.1992 | 01.01.1994 |
+| 4. n.t. : 5/2 | 26.09.2010 | 01.01.2011 |

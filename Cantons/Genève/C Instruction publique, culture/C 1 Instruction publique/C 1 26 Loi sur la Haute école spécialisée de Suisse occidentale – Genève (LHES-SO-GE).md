@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 short: "LHES-SO-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -92,15 +92,15 @@ Les écoles de formation HES proposent des possibilités de perfectionnement pro
 
 1 La HES-SO comprend à Genève :
 
-- a) la Haute école du paysage, d’ingénierie et d’architecture de Genève (HEPIA); (10)
-- b) la Haute école de gestion et d’information documentaire de Genève;(10)
-- c) la Haute école d'art et de design : filières architecture d'intérieur, communication visuelle et design industriel et de produit. (10)
+- a) la Haute école du paysage, d’ingénierie et d’architecture de Genève (HEPIA); (11)
+- b) la Haute école de gestion et d’information documentaire de Genève;(11)
+- c) la Haute école d'art et de design : filières architecture d'intérieur, communication visuelle et design industriel et de produit. (11)
 
 2 Pour tout ce qui a trait à l’enseignement et à la recherche dans leurs filières HES, ainsi qu’aux relations avec les organes de la HES-SO, ces écoles sont subordonnées à la direction générale HES.
 
 ### Art. 9(2) Comité stratégique de la HES-SO <a id="art-9"></a>
 
-La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (12) représente le canton de Genève au comité stratégique de la HES-SO.
+La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (13) représente le canton de Genève au comité stratégique de la HES-SO.
 
 ### Chapitre IIA(2) Participation à la HES-S2
 
@@ -119,7 +119,7 @@ L’instance cantonale regroupant les sites de formation sis dans le canton de G
 
 #### Art. 9C(2) Comité stratégique de la HES-S2 <a id="art-9c"></a>
 
-La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (12) représente le canton de Genève au comité stratégique de la HES-S2.
+La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (13) représente le canton de Genève au comité stratégique de la HES-S2.
 
 ### Chapitre IIB(2) Autres formations HES
 
@@ -139,20 +139,20 @@ La Haute école d'art et de design dispense également une formation en arts vis
 
 #### Art. 11(2) Conseil de la Haute école de Genève <a id="art-11"></a>
 
-1 En application de l’article 24 du concordat et de l'article 27 de la convention, il est institué un conseil de la Haute école de Genève. 2 Ce conseil est composé de 26 membres. Il comprend : (10) a) 1 président, nommé par le Conseil d'Etat;
+1 En application de l’article 24 du concordat et de l'article 27 de la convention, il est institué un conseil de la Haute école de Genève. 2 Ce conseil est composé de 26 membres. Il comprend : (11) a) 1 président, nommé par le Conseil d'Etat;
 
 - b) 5 personnalités issues des milieux professionnels et des Hautes écoles, nommées par le Conseil d'Etat;
 - c) 2 membres désignés par les milieux professionnels employeurs;
 - d) 2 membres désignés par les syndicats d'employés;
-- e) 6 représentants du corps professoral, élus par leurs pairs et provenant d’écoles différentes;(10)
+- e) 6 représentants du corps professoral, élus par leurs pairs et provenant d’écoles différentes;(11)
 - f) 2 représentants du corps intermédiaires, élus par leurs pairs et provenant d’écoles différentes;
 - g) 2 représentants du corps administratif, élus par leurs pairs et provenant d’écoles différentes;
-- h) 6 représentants des étudiantes et étudiants, élus par leurs pairs et provenant d’écoles différentes, ainsi que deux suppléantes ou suppléants. (10)
+- h) 6 représentants des étudiantes et étudiants, élus par leurs pairs et provenant d’écoles différentes, ainsi que deux suppléantes ou suppléants. (11)
 
 3 La directrice générale ou le directeur général assiste aux séances avec voix consultative. Il est accompagné des membres du conseil de direction. 4 Sous réserve des compétences attribuées aux organes de la HES-SO, à ceux de la HES-S2 et aux autorités cantonales, le conseil a notamment la compétence de :
 
 - a) approuver ou rejeter le budget annuel de la Haute école de Genève, dans le cadre du budget général décidé par les comités stratégiques;
-- b) préaviser les comptes annuels de la Haute école de Genève à l'attention du département de l'instruction publique, de la culture et du sport (12) et des comités directeurs HES;
+- b) préaviser les comptes annuels de la Haute école de Genève à l'attention du département de l'instruction publique, de la culture et du sport (13) et des comités directeurs HES;
 - c) préaviser les projets de plans financiers et de développement de la Haute école de Genève, pour la formation en études principales, la recherche appliquée et les formations post-graduées, particulièrement dans la perspective d’approches interdisciplinaires et du soutien au développement économique, social, sanitaire et culturel;
 - d) se prononcer sur l'organisation du contrôle de gestion interne et sur l'évaluation des écoles, sites, domaines et filières de formation HES;
 - e) entretenir et favoriser les liens entre les HES et les milieux universitaires, professionnels, économiques, artistiques de la cité, ainsi qu'avec les milieux spécialisés des institutions sociales et de la santé;
@@ -160,7 +160,7 @@ La Haute école d'art et de design dispense également une formation en arts vis
 - g) préaviser l'engagement de la directrice générale ou du directeur général, de la directrice générale adjointe ou du directeur général adjoint et des directrices ou directeurs de la Haute école de Genève, à l'intention du Conseil d'Etat;
 - h) préaviser les dispositions réglementaires genevoises d'application du concordat et de la convention;
 - i) préaviser les dispositions genevoises relatives aux modalités d'application du fonctionnement du fonds de formation pratique de la HES-S2;
-- j) débattre de toutes les questions et propositions qui lui sont soumises par l'un de ses membres, par la direction générale, l'un des membres du conseil de direction ou le département de l’instruction publique, de la culture et du sport(12);
+- j) débattre de toutes les questions et propositions qui lui sont soumises par l'un de ses membres, par la direction générale, l'un des membres du conseil de direction ou le département de l’instruction publique, de la culture et du sport(13);
 - k) organiser ses travaux et constituer les commissions nécessaires à son fonctionnement.
 
 #### Art. 12(2) Conseil de direction de la Haute école de Genève <a id="art-12"></a>
@@ -169,8 +169,8 @@ La Haute école d'art et de design dispense également une formation en arts vis
 
 - a) la directrice générale ou le directeur général qui le préside;
 - b) la directrice générale adjointe ou le directeur général adjoint;
-- c) la directrice ou le directeur de la Haute école du paysage, d’ingénierie et d’architecture de Genève (HEPIA); (10)
-- d) (10)
+- c) la directrice ou le directeur de la Haute école du paysage, d’ingénierie et d’architecture de Genève (HEPIA); (11)
+- d) (11)
 - e) la directrice ou le directeur de la Haute école de gestion et d'information documentaire de Genève;
 - f) la directrice ou le directeur de la Haute école d'art et de design; (6)
 - g) (6)
@@ -189,11 +189,11 @@ La Haute école d'art et de design dispense également une formation en arts vis
 
 #### Art. 12A(2) Direction générale de la Haute école de Genève <a id="art-12a"></a>
 
-1 Afin d’assurer la mise en œuvre des dispositions du concordat HES-SO, de la convention HES-S2 et de garantir la réalisation des objectifs de la formation HES, il est institué au sein du département de l’instruction publique, de la culture et du sport(12) une direction générale de la Haute école de Genève (ci-après : la direction générale), composée d'une directrice générale ou d'un directeur général et d'une directrice générale adjointe ou d'un directeur général adjoint. 2 En liaison avec le conseil de direction, la direction générale favorise, en particulier, la collaboration entre les écoles et leurs filières de formation dans une perspective interdisciplinaire; elle exerce une activité de coordination et prend à cet effet toutes les mesures nécessaires, en liaison avec les directions des écoles et des sites. 3 Sous réserve des compétences des organes de la HES-SO, de ceux de la HES-S2, du conseil de la Haute école de Genève et des autorités cantonales, la direction générale dispose notamment des compétences suivantes :
+1 Afin d’assurer la mise en œuvre des dispositions du concordat HES-SO, de la convention HES-S2 et de garantir la réalisation des objectifs de la formation HES, il est institué au sein du département de l’instruction publique, de la culture et du sport(13) une direction générale de la Haute école de Genève (ci-après : la direction générale), composée d'une directrice générale ou d'un directeur général et d'une directrice générale adjointe ou d'un directeur général adjoint. 2 En liaison avec le conseil de direction, la direction générale favorise, en particulier, la collaboration entre les écoles et leurs filières de formation dans une perspective interdisciplinaire; elle exerce une activité de coordination et prend à cet effet toutes les mesures nécessaires, en liaison avec les directions des écoles et des sites. 3 Sous réserve des compétences des organes de la HES-SO, de ceux de la HES-S2, du conseil de la Haute école de Genève et des autorités cantonales, la direction générale dispose notamment des compétences suivantes :
 
 - a) représenter le canton de Genève au sein du comité directeur de la HES-SO et de celui de la HES-S2;
 - b) soumettre au conseil de la Haute école de Genève les budgets annuels des écoles, sur la base des budgets généraux acceptés par les comités stratégiques de la HES-SO et de la HES-S2;
-- c) élaborer et soumettre au conseil de la Haute école de Genève les comptes des écoles, et les transmettre ensuite aux comités directeurs et au département de l'instruction publique, de la culture et du sport(12);
+- c) élaborer et soumettre au conseil de la Haute école de Genève les comptes des écoles, et les transmettre ensuite aux comités directeurs et au département de l'instruction publique, de la culture et du sport(13);
 - d) élaborer et soumettre au conseil de la Haute école de Genève les projets de plans financiers et de développement, notamment dans la perspective d'une adéquation aux besoins de la société, de l'économie et des professionnels concernés, et les transmettre ensuite aux comités directeurs;
 - e) organiser et coordonner les relations avec les milieux universitaires, professionnels, économiques et artistiques, avec l'administration et avec d'autres milieux intéressés;
 - f) élaborer les rapports visés à l'article 39 de la présente loi, à l'attention du Conseil d'Etat;
@@ -264,7 +264,7 @@ Les statuts de la fondation, tels qu’ils sont annexés à la présente loi, so
 
 La fondation s'engage à reprendre à sa charge l'ensemble des biens actifs et passifs, l'ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés, découlant de la séparation entre la partie de l'enseignement non professionnel (école de musique) et la partie professionnelle (HEM) du Conservatoire de musique de Genève, selon accord convenu d'entente entre ces parties.
 
-#### Art. 20D(10) <a id="art-20d"></a>
+#### Art. 20D(11) <a id="art-20d"></a>
 
 #### Art. 20E(7) Approbation des statuts <a id="art-20e"></a>
 
@@ -274,11 +274,11 @@ Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont
 
 ### Art. 21 Statut <a id="art-21"></a>
 
-1 Le corps enseignant des écoles HES est soumis au statut de droit public des fonctionnaires de l’instruction publique genevoise. (2) 2 Leur personnel administratif et technique est soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(13), du 4 décembre 1997.(2) 3 Les conditions de rémunération sont celles définies par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(13), du 21 décembre 1973. 4 Pour le personnel administratif et technique, les mesures disciplinaires et les voies de recours sont celles instituées par la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(13), du 4 décembre 1997.(2)
+1 Le corps enseignant des écoles HES est soumis au statut de droit public des fonctionnaires de l’instruction publique genevoise. (2) 2 Leur personnel administratif et technique est soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(14), du 4 décembre 1997.(2) 3 Les conditions de rémunération sont celles définies par la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(14), du 21 décembre 1973. 4 Pour le personnel administratif et technique, les mesures disciplinaires et les voies de recours sont celles instituées par la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(14), du 4 décembre 1997.(2)
 
 ### Art. 21A(5) Domicile <a id="art-21a"></a>
 
-1 Le Conseil d’Etat peut exiger des membres du corps professoral occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction. 2 Le Conseil d’Etat peut déléguer cette compétence au département de l'instruction publique, de la culture et du sport (12) agissant d’entente avec l’office du personnel de l’Etat.
+1 Le Conseil d’Etat peut exiger des membres du corps professoral occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction. 2 Le Conseil d’Etat peut déléguer cette compétence au département de l'instruction publique, de la culture et du sport (13) agissant d’entente avec l’office du personnel de l’Etat.
 
 ### Art. 21B(5) Protection de la personnalité <a id="art-21b"></a>
 
@@ -295,7 +295,7 @@ Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont
 
 ### Art. 22A(2) Engagement du corps enseignant <a id="art-22a"></a>
 
-1 La direction d'école est compétente pour engager les membres du corps enseignant, d'entente avec le service du personnel compétent du département de l’instruction publique, de la culture et du sport(12), conformément aux conditions-cadres intercantonales de la HES-SO ou au statut-cadre de la HES-S2 et au règlement du Conseil d'Etat. (5) 2 Lors de l’ouverture de l’inscription et de l’appréciation des candidatures, la direction se préoccupe en particulier de l’équilibre de la représentation des deux sexes au sein du corps enseignant. 3 Sous réserve des dispositions de l’article 23, l’engagement des membres du corps enseignant correspond en règle générale à une année académique, renouvelable; il peut être d’une durée inférieure dûment précisée. 4 Le règlement du Conseil d’Etat fixe les conditions de renouvellement de l’engagement du corps enseignant.
+1 La direction d'école est compétente pour engager les membres du corps enseignant, d'entente avec le service du personnel compétent du département de l’instruction publique, de la culture et du sport(13), conformément aux conditions-cadres intercantonales de la HES-SO ou au statut-cadre de la HES-S2 et au règlement du Conseil d'Etat. (5) 2 Lors de l’ouverture de l’inscription et de l’appréciation des candidatures, la direction se préoccupe en particulier de l’équilibre de la représentation des deux sexes au sein du corps enseignant. 3 Sous réserve des dispositions de l’article 23, l’engagement des membres du corps enseignant correspond en règle générale à une année académique, renouvelable; il peut être d’une durée inférieure dûment précisée. 4 Le règlement du Conseil d’Etat fixe les conditions de renouvellement de l’engagement du corps enseignant.
 
 ### Art. 22B(2) Fin des rapports de service du corps professoral en période probatoire et du corps intermédiaire <a id="art-22b"></a>
 
@@ -303,9 +303,9 @@ Les statuts de la fondation, tels qu'ils sont annexés à la présente loi, sont
 
 ### Art. 23(2) Nomination des membres du corps professoral <a id="art-23"></a>
 
-1 Le Conseil d'Etat est l'autorité de nomination. Il peut déléguer cette compétence à la conseillère ou au conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport(12) agissant d'entente avec l'office du personnel de l'Etat. (5) 2 En principe, la nomination intervient après deux années passées au service de l'école HES et dans la mesure où les résultats de l'analyse des prestations portant notamment sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat sont jugés satisfaisants.(5) 3 En cas de prestations insuffisantes, la période probatoire peut être prolongée d’une année au plus. 4 Une commission de 5 membres au plus, nommée par le département de l’instruction publique, de la culture et du sport (12) sur proposition de la direction générale, émet un préavis sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat à la nomination. Cette commission doit comprendre au moins la directrice ou le directeur de l’école concernée, une experte ou un expert du domaine d’enseignement extérieur aux écoles HES ainsi qu’une représentante ou un représentant de l’association professionnelle de l’école ou des écoles concernées. La commission comprend en principe au moins une personne appartenant au sexe sous-représenté.
+1 Le Conseil d'Etat est l'autorité de nomination. Il peut déléguer cette compétence à la conseillère ou au conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport(13) agissant d'entente avec l'office du personnel de l'Etat. (5) 2 En principe, la nomination intervient après deux années passées au service de l'école HES et dans la mesure où les résultats de l'analyse des prestations portant notamment sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat sont jugés satisfaisants.(5) 3 En cas de prestations insuffisantes, la période probatoire peut être prolongée d’une année au plus. 4 Une commission de 5 membres au plus, nommée par le département de l’instruction publique, de la culture et du sport (13) sur proposition de la direction générale, émet un préavis sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat à la nomination. Cette commission doit comprendre au moins la directrice ou le directeur de l’école concernée, une experte ou un expert du domaine d’enseignement extérieur aux écoles HES ainsi qu’une représentante ou un représentant de l’association professionnelle de l’école ou des écoles concernées. La commission comprend en principe au moins une personne appartenant au sexe sous-représenté.
 
-### Art. 23A(11) Sanctions disciplinaires, fin des rapports de service du corps professoral nommé et retraite <a id="art-23a"></a>
+### Art. 23A(12) Sanctions disciplinaires, fin des rapports de service du corps professoral nommé et retraite <a id="art-23a"></a>
 
 1 Pour le corps professoral nommé, les articles 128 à 132 de la loi sur l’instruction publique, du 6 novembre 1940, relatifs à la fin des rapports de service et aux sanctions disciplinaires, s’appliquent par analogie. 2 La limite d’âge est fixée à 65 ans. 3 Dans des cas particuliers, le Conseil d’Etat peut, en accord avec le membre du corps professoral, retarder la cessation des rapports de service au-delà de l’âge limite, mais pas audelà de l’âge de 70 ans. 4 Les membres du corps professoral qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire.
 
@@ -333,7 +333,7 @@ Pour le corps professoral en période probatoire et le corps intermédiaire, le 
 
 #### Art. 28(2) Travaux d’étudiantes et étudiants <a id="art-28"></a>
 
-1 Les travaux, les œuvres littéraires ou artistiques, les inventions et les dessins et modèles industriels réalisés par les étudiantes et étudiants dans le cadre de l’enseignement ou d’un mandat de recherche confié à leur école, restent propriété du canton; sont réservés les droits des tiers en cas de participation de l’école à des programmes communs de recherche et de développement avec d’autres écoles, institutions, associations ou entreprises. 2 Les recettes perçues par le canton en relation avec les travaux d’étudiantes et étudiants entrent dans les ressources de l’école concernée. 3 A titre exceptionnel, le département de l’instruction publique, de la culture et du sport (12) peut concéder à une étudiante ou un étudiant la propriété de ses travaux. 4 L’utilisation et la publication des travaux des étudiantes et étudiants, et notamment de leur travail de diplôme, sont subordonnées à l’accord de l’école concernée. 5 Lorsqu’une invention effectuée par une étudiante ou un étudiant dans le cadre de l’enseignement ou d’un mandat de recherche confié à son école présente une réelle importance économique, le département de l’instruction publique, de la culture et du sport(12) détermine dans quelle mesure une rétribution spéciale équitable peut lui être allouée.
+1 Les travaux, les œuvres littéraires ou artistiques, les inventions et les dessins et modèles industriels réalisés par les étudiantes et étudiants dans le cadre de l’enseignement ou d’un mandat de recherche confié à leur école, restent propriété du canton; sont réservés les droits des tiers en cas de participation de l’école à des programmes communs de recherche et de développement avec d’autres écoles, institutions, associations ou entreprises. 2 Les recettes perçues par le canton en relation avec les travaux d’étudiantes et étudiants entrent dans les ressources de l’école concernée. 3 A titre exceptionnel, le département de l’instruction publique, de la culture et du sport (13) peut concéder à une étudiante ou un étudiant la propriété de ses travaux. 4 L’utilisation et la publication des travaux des étudiantes et étudiants, et notamment de leur travail de diplôme, sont subordonnées à l’accord de l’école concernée. 5 Lorsqu’une invention effectuée par une étudiante ou un étudiant dans le cadre de l’enseignement ou d’un mandat de recherche confié à son école présente une réelle importance économique, le département de l’instruction publique, de la culture et du sport(13) détermine dans quelle mesure une rétribution spéciale équitable peut lui être allouée.
 
 #### Art. 28A(2) Voies de recours <a id="art-28a"></a>
 
@@ -351,9 +351,9 @@ Pour le corps professoral en période probatoire et le corps intermédiaire, le 
 
 ### Chapitre VIII(2) Autres filières de formation HES
 
-#### Art. 31 Compétence du département de l’instruction publique, de la culture et du sport (12) <a id="art-31"></a>
+#### Art. 31 Compétence du département de l’instruction publique, de la culture et du sport (13) <a id="art-31"></a>
 
-1 Le département de l’instruction publique, de la culture et du sport (12) représente le canton de Genève dans les groupes de travail chargés de préparer, avec d’autres cantons ou avec d’autres instances régionales compétentes des collaborations en vue de la création de nouvelles filières de formation HES dans les domaines artistiques.(2) 2 Il veille à ce que les structures qui seront mises en place à cette fin permettent d’assurer et de développer une offre de formation de qualité, diversifiée et coordonnée avec les autres cantons.
+1 Le département de l’instruction publique, de la culture et du sport (13) représente le canton de Genève dans les groupes de travail chargés de préparer, avec d’autres cantons ou avec d’autres instances régionales compétentes des collaborations en vue de la création de nouvelles filières de formation HES dans les domaines artistiques.(2) 2 Il veille à ce que les structures qui seront mises en place à cette fin permettent d’assurer et de développer une offre de formation de qualité, diversifiée et coordonnée avec les autres cantons.
 
 ### Chapitre IX(2)
 
@@ -388,7 +388,7 @@ Le Conseil d’Etat est notamment compétent pour :
 
 ### Art. 38(2) Approbation du Grand Conseil <a id="art-38"></a>
 
-1 Les contributions du canton de Genève au budget des écoles HES sont soumises à l’approbation du Grand Conseil, conformément aux procédures budgétaires. 2 En outre, la conseillère d'Etat ou le conseiller d'Etat chargé du département de l'instruction publique, de la culture et du sport (12) représentant le canton de Genève au comité stratégique de la HES-SO doit faire soumettre à l'approbation du Grand Conseil, avant d'y donner son accord, tout projet de décision soumis au comité stratégique portant sur :
+1 Les contributions du canton de Genève au budget des écoles HES sont soumises à l’approbation du Grand Conseil, conformément aux procédures budgétaires. 2 En outre, la conseillère d'Etat ou le conseiller d'Etat chargé du département de l'instruction publique, de la culture et du sport (13) représentant le canton de Genève au comité stratégique de la HES-SO doit faire soumettre à l'approbation du Grand Conseil, avant d'y donner son accord, tout projet de décision soumis au comité stratégique portant sur :
 
 - a) la suppression de l'une des écoles genevoises participant au sens de l'article 8 à la HES-SO ainsi que la suppression de toute filière d'enseignement de l'une de ces écoles;
 - b) la conclusion d'accords avec d'autres cantons, institutions ou organismes de droit public ou de droit privé, en particulier avec les autres HES de Suisse.
@@ -416,7 +416,7 @@ Le Conseil d’Etat est notamment compétent pour :
 
 ### Art. 39A(4) Dispositions pénales <a id="art-39a"></a>
 
-1 Le département de l'instruction publique, de la culture et du sport (12) prononce l'amende prévue par l'article 22 de la loi fédérale; il peut déléguer cette compétence à l'un de ses services. 2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Le département de l'instruction publique, de la culture et du sport (13) prononce l'amende prévue par l'article 22 de la loi fédérale; il peut déléguer cette compétence à l'un de ses services. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
 
 ### Art. 40(2) Règlements d’application <a id="art-40"></a>
 
@@ -466,13 +466,14 @@ n.t. : 10/2, 11/2 phr. 1, 11/2e, 11/2h
 
 a. : 28A/2 (d. : 28A/3 >> 28A/2)
 
-| 9. a. : 17/3c, 19/2 | 18.09.2009 | 24.11.2009 |
+| 9. n.t. : 39A/2 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
-| 10. n.t. : 8/1a, 11/2 phr. 1, 11/2e, 11/2h, 12/1c; | 04.12.2009 | 02.02.2010 |
+| 10. a. : 17/3c, 19/2 | 18.09.2009 | 24.11.2009 |
+| 11. n.t. : 8/1a, 11/2 phr. 1, 11/2e, 11/2h, 12/1c; | 04.12.2009 | 02.02.2010 |
 
 a. : 8/1b (d. : 8/1c-d >> 8/1b-c), 9D/2, 9E/3, 12/1d, 20D
 
-| 11. n.t. : 23A | 07.05.2010 | 06.07.2010 |
+| 12. n.t. : 23A | 07.05.2010 | 06.07.2010 |
 |---|---|---|
-| 12. n.t. : rectification selon 7C/1, B 2 05 (9, 9C, 11/4b, 11/4j, 12A/1, 12A/3c, 21A/2, 22A/1, 23/1, 23/4, 28/3, 28/5, 31 (note), 31/1, 38/2, 39A/1) | 18.05.2010 | 18.05.2010 |
-| 13. n.t. : rectification selon 7C/1, B 2 05 (21/2, 21/3, 21/4) | 31.08.2010 | 31.08.2010 |
+| 13. n.t. : rectification selon 7C/1, B 2 05 (9, 9C, 11/4b, 11/4j, 12A/1, 12A/3c, 21A/2, 22A/1, 23/1, 23/4, 28/3, 28/5, 31 (note), 31/1, 38/2, 39A/1) | 18.05.2010 | 18.05.2010 |
+| 14. n.t. : rectification selon 7C/1, B 2 05 (21/2, 21/3, 21/4) | 31.08.2010 | 31.08.2010 |
