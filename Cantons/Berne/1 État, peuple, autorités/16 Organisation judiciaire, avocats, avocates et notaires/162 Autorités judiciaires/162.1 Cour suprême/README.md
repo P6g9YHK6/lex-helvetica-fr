@@ -2,13 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [162.11](162.11%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Cour%20supr%C3%AAme%20%28ROr%20CS%29.md) | Règlement d’organisation de la Cour suprême | ROr CS | 2000-03-27 | 2000-03-27 |
+| [162.11](162.11%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20Cour%20supr%C3%AAme%20%28ROr%20CS%29.md) | Règlement d’organisation de la Cour suprême | ROr CS | 2000-03-27 | 2011-01-01 |
 | [162.111](162.111%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20la%20prolongation%20de%20la%20p%C3%A9riode%20de%20fonction%20des%20membres%E2%80%A6.md) | Arrêté du Grand Conseil concernant la prolongation de la période de fonction des membres et suppléants de la Cour suprême et le commencement de la période de fonction au 1 er janvier |  | 1986-08-25 | 1986-08-25 |
 | [162.112](162.112%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20la%20prolongation%20de%20la%20p%C3%A9riode%20de%20fonction%20des%20membres%E2%80%A6.md) | Arrêté du Grand Conseil concernant la prolongation de la période de fonction des membres et des membres-suppléants de la Cour suprême |  | 1999-01-01 | 1999-01-01 |
-| [162.13](162.13%20R%C3%A8glement%20sur%20l%E2%80%99information%20par%20les%20juridictions%20civile%20et%20p%C3%A9nale%20%28RI%20JCP%29.md) | Règlement sur l’information par les juridictions civile et pénale | RI JCP | 1997-02-24 | 1997-02-24 |
+| [162.12](162.12%20R%C3%A8glement%20de%20surveillance%20de%20la%20Cour%20supr%C3%AAme%20%28RSurv%20CS%29.md) | Règlement de surveillance de la Cour suprême | RSurv CS | 2011-01-01 | 2011-01-01 |
+| [162.13](162.13%20R%C3%A8glement%20sur%20l%E2%80%99information%20par%20les%20juridictions%20civile%20et%20p%C3%A9nale%20%28RI%20JCP%29.md) | Règlement sur l’information par les juridictions civile et pénale | RI JCP | 1997-02-24 | 2011-01-01 |
+| [162.15](162.15%20R%C3%A8glement%20sur%20l%E2%80%99affectation%20des%20juges%20non%20professionnels%E2%80%A6%20%28R%C3%A8glement%20sur%20l%27affectation%2C%20RAff%20CS%29.md) | Règlement sur l’affectation des juges non professionnels et des juges spécialisés aux tribunaux régionaux et aux autorités régionales de conciliation | Règlement sur l'affectation, RAff CS | 2011-01-01 | 2011-01-01 |
