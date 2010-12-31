@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 short: "LBCN"
 link: "https://www.lexfind.ch/fe/de/tol/10500"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1999-01-01"
 source_format: "pdf"
@@ -21,8 +21,6 @@ décrète:
 [^preamble-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) FO 1998 No 80 
 
 ## Chapitre premier Dispositions générales 
-
-### 1er juillet 2010
 
 ### But
 
@@ -48,9 +46,17 @@ La Banque cantonale neuchâteloise (ci-après: la banque) a pour but de contribu
 
 ### Garantie de l'Etat
 
-#### Art. 4 <a id="art-4"></a>
+#### Art. 4[^art_4-1] <a id="art-4"></a>
 
 L'Etat garantit les engagements de la banque.
+
+<sup>2</sup> La banque rémunère cette garantie en versant annuellement à l'Etat un montant de 0,5 pour-cent de ses fonds propres exigibles au sens de la législation fédérale sur les banques, sans tenir compte du privilège des banques cantonales.
+
+<sup>3</sup> Lorsque l'excédent de fonds propres disponibles dépasse de plus de 20 pour cent les fonds propres nécessaires, la rémunération est réduite en proportion, mais au maximum de 40 pour-cent.
+
+<sup>4</sup> Les modalités de calcul de cette réduction sont fixées par le Conseil d'Etat, après consultation du conseil d'administration.
+
+[^art_4-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2010 (FO 2010 N° 50)
 
 ### Surveillance
 
@@ -62,7 +68,7 @@ L'Etat garantit les engagements de la banque.
 
 [^art_5-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
-### Féminisation des titres et des fonctions
+### Féminisation des titres et des
 
 #### Art. 6 <a id="art-6"></a>
 
@@ -74,9 +80,11 @@ Les titres et fonctions cités dans la présente loi s'entendent aussi bien au f
 
 #### Art. 7 <a id="art-7"></a>
 
-<sup>3) 1</sup>La banque est dotée d'un capital de 100 millions de francs mis à sa disposition par l'Etat.
+<sup>4) 1</sup>La banque est dotée d'un capital de 100 millions de francs mis à sa disposition par l'Etat.
 
 <sup>2</sup> L'augmentation du capital de dotation est du ressort du Grand Conseil.
+
+<sup>3</sup> Les modalités de calcul de la rémunération du capital de dotation en faveur de l'Etat sont fixées par le Conseil d'Etat, après consultation du Conseil d'administration.
 
 ### Bons de participation
 
@@ -98,7 +106,7 @@ La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complé
 
 #### Art. 10[^art_10-1] <a id="art-10"></a>
 
-<sup>1</sup> Les comptes de la banque sont tenus conformément aux prescriptions de la loi fédérale sur les banques et les caisses d'épargne, du 8 mars 1934[^art_10-2] (RS 952.0; ci-après: la loi sur les banques).
+<sup>1</sup> Les comptes de la banque sont tenus conformément aux prescriptions de la loi fédérale sur les banques et les caisses d'épargne, du 8 novembre 1934[^art_10-2] (RS 952.0; ci-après: la loi sur les banques).
 
 <sup>2</sup> Ils sont clos annuellement et soumis pour approbation au Conseil d'Etat accompagnés du rapport de gestion du conseil d'administration.
 
@@ -138,6 +146,8 @@ La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complé
 <sup>3</sup> Elle voue la même attention à toutes les demandes de crédit qui lui sont soumises, quel qu'en soit le montant. Elle prend aussi en compte les dimensions culturelles, sociales et écologiques des projets.
 
 <sup>4</sup> Elle facilite l'accès à ses prestations, notamment en maintenant des guichets dans ses principaux points bancaires.
+
+### Domaines d'activité
 
 #### Art. 14 <a id="art-14"></a>
 

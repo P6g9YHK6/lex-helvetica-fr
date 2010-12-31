@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2007-10-05"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,6 +19,8 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## Titre premier Dispositions générales 
+
+### 1er janvier 2011
 
 ### Champ d'application
 
@@ -512,7 +514,7 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feuille officielle. Elle rappelle la teneur de l'article 136, alinéa 1.
 
-##### Validation du résultat des
+##### Validation du résultat des scrutins
 
 ###### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -903,7 +905,9 @@ Si une liste obtient plus de sièges qu'elle n'a de candidats, il est procédé 
 
 Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont élus sans vote.
 
-#### Election des député-e-s
+#### Election des député-e-s suppléant-e-s:
+
+#### 1. Principe
 
 ##### Art. 63a[^art_63a-1] <a id="art-63a"></a>
 
@@ -1232,7 +1236,7 @@ Les dispositions qui régissent l'élection du Conseil d'Etat sont applicables p
 
 <sup>4</sup> Le système électoral peut être changé jusqu'à la fin du mois de décembre précédant les élections communales, la votation sur cet objet devant intervenir au plus tard jusqu'au 31 décembre.
 
-[^art_91-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87) 
+[^art_91-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 
 
 #### Système de la représentation proportionnelle
 
@@ -1606,7 +1610,9 @@ Sont nulles:
 
 <sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil?
 
-Question subsidiaire: Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
+Question subsidiaire:
+
+Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
 
 <sup>2</sup> La majorité absolue est déterminée séparément pour chacune des questions.
 
@@ -1803,7 +1809,7 @@ Les listes de signatures demandant le référendum doivent être établies par c
 
 Les dispositions relatives à l'initiative populaire et concernant la signature, l'attestation officielle et les causes de nullité, prévues aux articles 101 à 104 et 106 de la présente loi, sont applicables à la demande de référendum.
 
-##### Exclusion du retrait
+##### Exclusion du
 
 ###### Art. 123 <a id="art-123"></a>
 
@@ -1919,7 +1925,7 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 ### Objet et autorités
 
-#### Art. 134 <a id="art-134"></a>
+#### Art. 134[^art_134-1] <a id="art-134"></a>
 
 <sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
 
@@ -1927,29 +1933,35 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 – par la voie du recours dans les autres cas.
 
-<sup>2</sup> Les décisions sur recours ou réclamation de la chancellerie d'Etat sont sujettes à recours au Tribunal administratif.
+<sup>2</sup> Les décisions sur recours ou réclamation de la chancellerie d'Etat sont sujettes à recours au Tribunal cantonal.
 
-<sup>3</sup> Le recours au Tribunal administratif contre les décisions du Grand Conseil ou du Conseil d'Etat n'est pas recevable.
+<sup>3</sup> Le recours au Tribunal cantonal contre les décisions du Grand Conseil ou du Conseil d'Etat n'est pas recevable.
+
+[^art_134-1]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 
 ### Qualité pour recourir ou déposer une réclamation
 
-#### Art. 135 <a id="art-135"></a>
+#### Art. 135[^art_135-1] <a id="art-135"></a>
 
 <sup>1</sup> Le droit de recourir appartient à tout électeur de la circonscription électorale.
 
 <sup>2</sup> Lorsqu'un Conseil communal refuse d'inscrire une personne dans le registre des électeurs, le droit de recourir est réservé à cette personne.
 
-<sup>3</sup> Le droit de recourir au Tribunal administratif est reconnu aux autorités qui ont participé à la procédure de première instance.
+<sup>3</sup> Le droit de recourir au Tribunal cantonal est reconnu aux autorités qui ont participé à la procédure de première instance.
 
 <sup>4</sup> Le droit de déposer une réclamation obéit à la règle de l'alinéa 1.
 
+[^art_135-1]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+
 ### Délai de recours ou de réclamation
 
-#### Art. 136 <a id="art-136"></a>
+#### Art. 136[^art_136-1] <a id="art-136"></a>
 
 <sup>1</sup> Le recours ou la réclamation à la chancellerie d'Etat doivent être interjetés dans les six jours qui suivent la découverte des motifs du recours ou de la réclamation mais au plus tard six jours après la publication des résultats de la votation ou de l'élection.
 
-<sup>2</sup> Devant le Tribunal administratif, le délai de recours est de dix jours.
+<sup>2</sup> Devant le Tribunal cantonal, le délai de recours est de dix jours.
+
+[^art_136-1]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 
 ### Décision sur recours ou réclamation
 
@@ -1982,39 +1994,13 @@ Art. 53[^art_139-2]
 [^art_139-1]: RSN 312.0
 [^art_139-2]: Texte inséré dans ledit code
 
-#### Code de procédure pénale neuchâtelois
+##### Art. 140[^art_140-1] <a id="art-140"></a>
 
-##### Art. 140 <a id="art-140"></a>
+[^art_140-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
 
-Le code de procédure pénale neuchâtelois, du 19 avril 1945[^art_140-1], est modifié comme il suit:
+##### Art. 141[^art_141-1] <a id="art-141"></a>
 
-Art. 34[^art_140-2]
-
-[^art_140-1]: RSN 322.0
-[^art_140-2]: Texte inséré dans ledit code
-
-#### Loi sur la juridiction des prud'hommes
-
-##### Art. 141 <a id="art-141"></a>
-
-La loi sur la juridiction des prud'hommes, du 23 mai 1951[^art_141-1], est modifiée comme il suit:
-
-TITRE de la loi[^art_141-2]
-
-Art. 2a[^art_141-3]
-
-Art. 2b[^art_141-4]
-
-Art. 2c[^art_141-5]
-
-Art. 2d[^art_141-6]
-
-[^art_141-1]: RSN 162.221
-[^art_141-2]: Titre inséré dans ladite loi
-[^art_141-3]: Texte inséré dans ladite loi
-[^art_141-4]: Texte inséré dans ladite loi
-[^art_141-5]: Texte inséré dans ladite loi
-[^art_141-6]: Texte inséré dans ladite loi
+[^art_141-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
 
 #### Loi sur les communes
 
@@ -2031,61 +2017,13 @@ Art. 21 – Abrogé.
 [^art_142-1]: RSN 171.1
 [^art_142-2]: Texte inséré dans ladite loi
 
-#### Règlement du Grand Conseil
+##### Art. 143[^art_143-1] <a id="art-143"></a>
 
-##### Art. 143 <a id="art-143"></a>
+[^art_143-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
 
-Le règlement du Grand Conseil, du 6 novembre 1967[^art_143-1], est modifié comme il suit:
+##### Art. 144[^art_144-1] <a id="art-144"></a>
 
-TITRE Ia[^art_143-2]
-
-Art. 10a[^art_143-3]
-
-Art. 10b[^art_143-4]
-
-Art. 10c[^art_143-5]
-
-Art. 10d[^art_143-6]
-
-[^art_143-1]: RLN III 642, actuellement L du 22 mars 1993 (RSN 151.10)
-[^art_143-2]: Titre inséré dans ledit règlement
-[^art_143-3]: Texte inséré dans ledit règlement
-[^art_143-4]: Texte inséré dans ledit règlement
-[^art_143-5]: Texte inséré dans ledit règlement
-[^art_143-6]: Texte inséré dans ledit règlement
-
-#### Loi d'organisation judiciaire neuchâteloise (OJN)
-
-##### Art. 144 <a id="art-144"></a>
-
-La loi d'organisation judiciaire neuchâteloise, du 27 juin 1979[^art_144-1], est modifiée comme il suit:
-
-TITRE II[^art_144-2]
-
-Art. 25, al. 1[^art_144-3]
-
-Art. 25a[^art_144-4]
-
-Art. 44a[^art_144-5]
-
-Art. 44b[^art_144-6] Art. 44c[^art_144-7]
-
-Art. 44d[^art_144-8]
-
-Art. 44e[^art_144-9]
-
-Art. 44f[^art_144-10]
-
-[^art_144-1]: RSN 161.1
-[^art_144-2]: Titre inséré dans ladite loi
-[^art_144-3]: Texte inséré dans ladite loi
-[^art_144-4]: Texte inséré dans ladite loi
-[^art_144-5]: Texte inséré dans ladite loi
-[^art_144-6]: Texte inséré dans ladite loi
-[^art_144-7]: Texte inséré dans ladite loi
-[^art_144-8]: Texte inséré dans ladite loi
-[^art_144-9]: Texte inséré dans ladite loi
-[^art_144-10]: Texte inséré dans ladite loi
+[^art_144-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
 
 ### Chapitre 2 Abrogation du droit antérieur 
 
@@ -2255,11 +2193,11 @@ Objet et autorités 134 Qualité pour recourir ou déposer une réclamation 135 
 
 ### Chapitre 1 Modification du droit antérieur
 
-Code pénal neuchâtelois 139 Code de procédure pénale neuchâtelois 140 Loi sur la juridiction des prud'hommes 141 Loi sur les communes 142 Règlement du Grand Conseil 143 Loi d'organisation judiciaire neuchâteloise (OJN) 144
+Code pénal neuchâtelois 139 Loi sur les communes 142
 
 ### Chapitre 2 145 Abrogation du droit antérieur 
 
-### Chapitre 3 146 Entrée en vigueur 
+### Chapitre 3 Entrée en vigueur 146
 
 ### Chapitre 4 Référendum, promulgation et exécution 147
 
