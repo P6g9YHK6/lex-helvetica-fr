@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,4 +17,5 @@
 | [173.712.243](173.712.243%20R%C3%A8glement%20de%20l%27autorit%C3%A9%20de%20surveillance%20du%20Minist%C3%A8re%20public%20de%20la%20Conf%C3%A9d%C3%A9ration%20%282010%29.md) | Règlement de l'autorité de surveillance du Ministère public de la Confédération du 4 novembre 2010 |  | 2011-01-01 | 2011-01-01 ([RO 2010 5801](https://fedlex.data.admin.ch/eli/oc/2010/823)) |
 | [173.713.1](173.713.1%20R%C3%A8glement%20sur%20les%20juges%20d%27instruction%20f%C3%A9d%C3%A9raux.md) | Règlement du 25 mai 2004 sur les juges d'instruction fédéraux |  | 2004-08-01 | 2004-08-01 ([RO 2004 3305](https://fedlex.data.admin.ch/eli/oc/2004/428)) |
 | [173.713.151](173.713.151%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral%20sur%20les%20activit%C3%A9s%20accessoires%20et%20les%20fonctions%20publiques%20de%20ses%E2%80%A6.md) | Règlement du Tribunal pénal fédéral du 28 septembre 2010 sur les activités accessoires et les fonctions publiques de ses membres (Règlement du Tribunal pénal fédéral sur les activités accessoires, RAATPF) | RAATPF | 2011-01-01 | 2011-01-01 ([RO 2010 5805](https://fedlex.data.admin.ch/eli/oc/2010/824)) |
+| [173.713.161](173.713.161%20R%C3%A8glement%20sur%20l%27organisation%20du%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral%20%28R%C3%A8glement%20sur%20l%27organisation%20du%20TPF%2C%20ROTPF%29.md) | Règlement du 31 août 2010 sur l'organisation du Tribunal pénal fédéral (Règlement sur l'organisation du TPF, ROTPF) | ROTPF | 2011-01-01 | 2011-01-01 ([RO 2010 5809](https://fedlex.data.admin.ch/eli/oc/2010/825)) |
 | [173.713.162](173.713.162%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral%20sur%20les%20frais%2C%20%C3%A9moluments%2C%20d%C3%A9pens%20et%20indemnit%C3%A9s%E2%80%A6%20%28RFPPF%29.md) | Règlement du Tribunal pénal fédéral du 31 août 2010 sur les frais, émoluments, dépens et indemnités de la procédure pénale fédérale (RFPPF) | RFPPF | 2011-01-01 | 2011-01-01 ([RO 2010 5817](https://fedlex.data.admin.ch/eli/oc/2010/826)) |
