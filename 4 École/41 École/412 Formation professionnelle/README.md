@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 133](https://img.shields.io/badge/Actes-133-A3261F)
+![Actes: 134](https://img.shields.io/badge/Actes-134-A3261F)
 
 ## Actes
 
@@ -131,6 +131,7 @@
 | [412.101.221.25](412.101.221.25%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27op%C3%A9ratrice%E2%80%A6%20%28AFP%29%20%282009%29.md) | Ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale d'opératrice en horlogerie/opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP) |  | 2010-02-01 | 2010-02-01 ([RO 2010 441](https://fedlex.data.admin.ch/eli/oc/2010/54)) |
 | [412.101.221.26](412.101.221.26%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9catronicienne-m%C3%A9catronicien%E2%80%A6%20%28CFC%29%20%282009%29.md) | Ordonnance du SEFRI du 18 décembre 2009 sur la formation professionnelle initiale de mécatronicienne/mécatronicien de remontées mécaniques avec certificat fédéral de capacité (CFC) |  | 2010-02-01 | 2010-02-01 ([RO 2010 443](https://fedlex.data.admin.ch/eli/oc/2010/55)) |
 | [412.101.221.27](412.101.221.27%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27opticienne-opticien%20avec%E2%80%A6%20%28CFC%29%20%282010%29.md) | Ordonnance du SEFRI du 10 mai 2010 sur la formation professionnelle initiale d'opticienne/opticien avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2011-01-01 ([RO 2010 2651](https://fedlex.data.admin.ch/eli/oc/2010/354)) |
+| [412.101.221.28](412.101.221.28%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20cr%C3%A9atrice%20de%20tissu-cr%C3%A9ateur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 26 mai 2010 sur la formation professionnelle initiale de créatrice de tissu/créateur de tissu avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2011-01-01 ([RO 2010 3441](https://fedlex.data.admin.ch/eli/oc/2010/481)) |
 | [412.101.221.29](412.101.221.29%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20c%C3%A9ramiste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> juin 2010 sur la formation professionnelle initiale de céramiste avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2011-01-01 ([RO 2010 2953](https://fedlex.data.admin.ch/eli/oc/2010/391)) |
 | [412.101.221.57](412.101.221.57%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20soins%20et%20accompagnement%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 20 décembre 2010 sur la formation professionnelle initiale d'aide en soins et accompagnement avec attestation fédérale de formation professionnelle (AFP) |  | 2010-08-01 | 2010-08-01 ([RO 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
