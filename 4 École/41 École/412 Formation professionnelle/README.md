@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 138](https://img.shields.io/badge/Actes-138-A3261F)
+![Actes: 139](https://img.shields.io/badge/Actes-139-A3261F)
 
 ## Actes
 
@@ -137,6 +137,7 @@
 | [412.101.221.31](412.101.221.31%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20couturi%C3%A8re%20d%27int%C3%A9rieur-couturier%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 31 mai 2010 sur la formation professionnelle initiale de couturière d'intérieur/couturier d'intérieur avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2011-01-01 ([RO 2010 3625](https://fedlex.data.admin.ch/eli/oc/2010/527)) |
 | [412.101.221.32](412.101.221.32%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20courtepointi%C3%A8re-courtepointier%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 31 mai 2010 sur la formation professionnelle initiale de courtepointière/courtepointier avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2011-01-01 ([RO 2010 3825](https://fedlex.data.admin.ch/eli/oc/2010/544)) |
 | [412.101.221.33](412.101.221.33%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20sur%20bois-praticien%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 23 août 2010 sur la formation professionnelle initiale de praticienne sur bois/praticien sur bois avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2011-01-01 ([RO 2010 5173](https://fedlex.data.admin.ch/eli/oc/2010/743)) |
+| [412.101.221.34](412.101.221.34%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20ma%C3%A7onne-ma%C3%A7on%20avec%20certificat%E2%80%A6%20%28CFC%29%20%282010%29.md) | Ordonnance du SEFRI du 14 septembre 2010 sur la formation professionnelle initiale de maçonne/maçon avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2011-01-01 ([RO 2010 5175](https://fedlex.data.admin.ch/eli/oc/2010/744)) |
 | [412.101.221.57](412.101.221.57%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20soins%20et%20accompagnement%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 20 décembre 2010 sur la formation professionnelle initiale d'aide en soins et accompagnement avec attestation fédérale de formation professionnelle (AFP) |  | 2010-08-01 | 2010-08-01 ([RO 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
