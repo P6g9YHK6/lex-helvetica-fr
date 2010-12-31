@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [634.1.11](634.1.11%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct.md) | Arrêté d'exécution de la loi fédérale sur l'impôt fédéral direct |  | 1996-07-01 | 2008-01-01 ([FR 2007_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1089/pdf_file)) |
+| [634.1.11](634.1.11%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct.md) | Arrêté d'exécution de la loi fédérale sur l'impôt fédéral direct |  | 1996-07-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |

@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [914.10.11](914.10.11%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OEpiz%29.md) | Ordonnance sur les épizooties | OEpiz | 1971-01-01 | 2010-08-31 ([FR 2010_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/361/pdf_file)) |
+| [914.10.11](914.10.11%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OEpiz%29.md) | Ordonnance sur les épizooties | OEpiz | 1971-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [914.10.17](914.10.17%20Ordonnance%20fixant%20le%20tarif%20des%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20v%C3%A9t%C3%A9rinaires%20pour%20la%20lutte%20contre%E2%80%A6.md) | Ordonnance fixant le tarif des indemnités versées aux vétérinaires pour la lutte contre les épizooties et les vacations officielles pour Sanima |  | 2003-01-01 | 2011-01-01 ([FR 2010_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/147/pdf_file)) |
 | [914.10.31](914.10.31%20Arr%C3%AAt%C3%A9%20du%20concernant%20les%20v%C3%A9t%C3%A9rinaires%20de%20cantonnement.md) | Arrêté du concernant les vétérinaires de cantonnement |  | 1999-01-01 | 1999-01-01 |
 | [914.10.41](914.10.41%20Ordonnance%20sur%20les%20conditions%20d%27estivage.md) | Ordonnance sur les conditions d'estivage |  | 2006-04-01 | 2010-04-01 |

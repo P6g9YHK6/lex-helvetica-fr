@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [212.3.85](212.3.85%20Ordonnance%20concernant%20la%20surveillance%20des%20enfants%20plac%C3%A9s%20chez%20des%20parents%20nourriciers.md) | Ordonnance concernant la surveillance des enfants placés chez des parents nourriciers |  | 1989-09-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [212.3.85](212.3.85%20Ordonnance%20concernant%20la%20surveillance%20des%20enfants%20plac%C3%A9s%20chez%20des%20parents%20nourriciers.md) | Ordonnance concernant la surveillance des enfants placés chez des parents nourriciers |  | 1989-09-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
