@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [520.1](520.1%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20civile%20%28LALPCi%29.md) | Loi d'application de la législation fédérale sur la protection civile | LALPCi | 2006-01-01 | 2006-01-01 |
+| [520.1](520.1%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20civile%20%28LALPCi%29.md) | Loi d'application de la législation fédérale sur la protection civile | LALPCi | 2006-01-01 | 2011-01-01 |
 | [520.100](520.100%20Ordonnance%20de%20la%20loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20civile%20%28OLALPCi%29.md) | Ordonnance de la loi d'application de la législation fédérale sur la protection civile | OLALPCi | 2006-01-01 | 2006-01-01 |
 | [520.101](520.101%20R%C3%A8glement%20concernant%20l%27administration%20durant%20le%20service%20de%20protection%20civile%20%28RASPCi%29.md) | Règlement concernant l'administration durant le service de protection civile | RASPCi | 2006-06-09 | 2006-06-09 |
 | [520.110](520.110%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20des%20contributions%20de%20remplacement%20pour%20les%20abris%20de%20la%20protection%20civile.md) | Arrêté fixant le montant des contributions de remplacement pour les abris de la protection civile |  | 2007-01-01 | 2007-01-01 |

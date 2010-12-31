@@ -12,7 +12,7 @@
 | [172.011](172.011%20R%C3%A8glement%20sur%20le%20Conseil%20d%27Etat.md) | Règlement sur le Conseil d'Etat |  | 1997-05-01 | 1997-05-01 |
 | [172.050](172.050%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27Administration%20cantonale.md) | Règlement sur l'organisation de l'Administration cantonale |  | 2004-01-01 | 2010-01-01 |
 | [172.12](172.12%20Loi%20concernant%20les%20traitements%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif.md) | Loi concernant les traitements des magistrats de l'ordre exécutif |  | 1996-01-01 | 2009-01-01 |
-| [172.13](172.13%20Loi%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Loi sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2010-01-01 |
+| [172.13](172.13%20Loi%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Loi sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2011-01-01 |
 | [172.130](172.130%20Ordonnance%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Ordonnance sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2008-01-01 |
 | [172.132](172.132%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20de%20pensions%20des%20magistrats.md) | Règlement concernant le régime de pensions des magistrats |  | 2000-01-01 | 2008-01-01 |
 | [172.15](172.15%20Loi%20sur%20l%27organisation%20et%20les%20attributions%20des%20conseils%20de%20districts.md) | Loi sur l'organisation et les attributions des conseils de districts |  | 1855-11-20 | 1855-12-23 |
@@ -25,13 +25,13 @@
 | [172.216](172.216%20R%C3%A8glement%20sur%20les%20personnes%20en%20formation%20professionnelle%20initiale%20de%20l%27Administration%20cantonale.md) | Règlement sur les personnes en formation professionnelle initiale de l'Administration cantonale |  | 1982-05-19 | 2007-08-01 |
 | [172.218](172.218%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20et%20honoraires%20servis%20dans%20le%20domaine%20agricole%20%28RIHDA%29.md) | Règlement fixant les indemnités et honoraires servis dans le domaine agricole | RIHDA | 2007-05-01 | 2007-05-01 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des employés de l'Etat du Valais |  | 1999-01-01 | 2009-01-01 |
-| [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des employés de l'Etat du Valais | OTrait | 2005-08-01 | 2008-07-01 |
+| [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des employés de l'Etat du Valais | OTrait | 2005-08-01 | 2011-01-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
 | [172.431](172.431%20R%C3%A8glement%20sur%20les%20indemnit%C3%A9s%20de%20d%C3%A9placements.md) | Règlement sur les indemnités de déplacements |  | 2005-08-01 | 2005-08-01 |
 | [172.432](172.432%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20diverses%20et%20de%20d%C3%A9placement%20%C3%A0%20verser%20au%20personnel%20ouvrier%E2%80%A6.md) | Règlement fixant les indemnités diverses et de déplacement à verser au personnel ouvrier et aux cantonniers du Service de la mobilité |  | 2005-01-01 | 2008-07-01 |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 2008-01-01 |
-| [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2010-01-01 |
+| [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2011-01-01 |
 | [172.500](172.500%20R%C3%A8glement%20de%20base%20de%20CPVAL.md) | Règlement de base de CPVAL |  | 2010-01-01 | 2010-01-01 |
 | [172.510](172.510%20R%C3%A8glement%20concernant%20l%27assembl%C3%A9e%20des%20d%C3%A9l%C3%A9gu%C3%A9s%20de%20CPVAL.md) | Règlement concernant l'assemblée des délégués de CPVAL |  | 2010-01-01 | 2010-01-01 |
-| [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2008-10-01 |
+| [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2011-01-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |

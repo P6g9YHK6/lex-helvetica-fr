@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2009-07-01 |
+| [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2011-01-01 |
 | [800.10](800.10%20Loi%20sur%20les%20%C3%A9tablissements%20et%20institutions%20sanitaires%20%28LEIS%29.md) | Loi sur les établissements et institutions sanitaires | LEIS | 2004-07-16 | 2007-02-01 |
 | [800.102](800.102%20R%C3%A8glement%20sur%20le%20Conseil%20de%20sant%C3%A9%20et%20d%27%C3%A9thique%20--%20800.103%20%281996%29.md) | Règlement sur le Conseil de santé et d'éthique --> 800.103 |  | 1996-12-01 | 1996-12-01 |
 | [800.104](800.104%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20relatifs%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20sant%C3%A9.md) | Arrêté sur les frais relatifs à l'application de la loi sur la santé |  | 2001-06-15 | 2001-06-15 |
@@ -24,3 +24,6 @@
 | [801.110](801.110%20Arr%C3%AAt%C3%A9%20fixant%20le%20bar%C3%A8me%20du%20droit%20sp%C3%A9cial%20per%C3%A7u%20pour%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%E2%80%A6.md) | Arrêté fixant le barème du droit spécial perçu pour la promotion de la santé et la prévention des maladies |  | 2010-01-01 | 2010-01-01 |
 | [801.20](801.20%20Ordonnance%20concernant%20les%20structures%20de%20la%20sant%C3%A9%20mentale%20du%20canton%20du%20Valais.md) | Ordonnance concernant les structures de la santé mentale du canton du Valais |  | 1996-12-01 | 1996-12-01 |
 | [805.1](805.1%20Loi%20sur%20les%20soins%20de%20longue%20dur%C3%A9e%20%28LSLD%29.md) | Loi sur les soins de longue durée | LSLD | 2010-09-01 | 2010-09-01 |
+| [805.10](805.10%20Ordonnance%20sur%20la%20planification%20et%20le%20financement%20des%20soins%20de%20longue%20dur%C3%A9e%20%28OSLD%29.md) | Ordonnance sur la planification et le financement des soins de longue durée | OSLD | 2011-01-01 | 2011-01-01 |
+| [805.101](805.101%20Arr%C3%AAt%C3%A9%20fixant%20les%20contributions%20de%20l%27assurance%20obligatoire%20des%20soins%20pour%20la%20mise%20en%20oeuvre%E2%80%A6.md) | Arrêté fixant les contributions de l'assurance obligatoire des soins pour la mise en oeuvre du nouveau régime de financement des soins |  | 2011-01-01 | 2011-01-01 |
+| [805.102](805.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20co%C3%BBts%20facturables%20et%20les%20contributions%20r%C3%A9siduelles%20des%20pouvoirs%20publics%20pour%E2%80%A6.md) | Arrêté fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les établissements médico-sociaux, les lits d'attente hospitaliers, les structures des soins de jour ou de nuit, les centres médico-sociaux et les infirmières et infirmiers indépendants |  | 2011-01-01 | 2011-01-01 |
