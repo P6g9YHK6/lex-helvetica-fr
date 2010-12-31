@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [761.11](761.11%20Loi%20cantonale%20sur%20la%20circulation%20routi%C3%A8re%20%28LCCR%29.md) | Loi cantonale sur la circulation routière | LCCR | 2005-01-01 | 2009-01-01 |
+| [761.11](761.11%20Loi%20cantonale%20sur%20la%20circulation%20routi%C3%A8re%20%28LCCR%29.md) | Loi cantonale sur la circulation routière | LCCR | 2005-01-01 | 2011-01-01 |
 | [761.111](761.111%20Ordonnance%20cantonale%20sur%20la%20circulation%20routi%C3%A8re%20%28OCCR%29.md) | Ordonnance cantonale sur la circulation routière | OCCR | 2006-08-01 | 2008-09-01 |
