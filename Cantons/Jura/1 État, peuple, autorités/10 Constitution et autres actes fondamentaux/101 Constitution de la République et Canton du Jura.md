@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2010-07-01"
+version_date: "2011-01-01"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -11,21 +11,23 @@ source_format: "pdf"
 
 # Constitution de la République et Canton du Jura 
 
-du 20 mars 1977<sup>1)</sup>
+du 20 mars 1977[^constitution-1]
 
 Le peuple jurassien
 
-conscient de ses responsabilités devant Dieu et devant les hommes, voulant rétablir ses droits souverains et créer une communauté unie, se donne
+conscient de ses responsabilités devant Dieu, devant les hommes et envers les générations futures, voulant rétablir ses droits souverains et créer une communauté unie, se donne[^n11]
 
 la Constitution
 
 dont la teneur suit :
 
+[^constitution-1]: Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février 1977. Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749. Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1er, 4, 5 et 10 des dispositions finales et transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266). 
+
 ## Préambule
 
 Le peuple jurassien s'inspire de la Déclaration des droits de l'homme de 1789, de la Déclaration universelle des Nations unies proclamée en 1948 et de la Convention européenne des droits de l'homme de 1950.
 
-En vertu de ces principes, la République et Canton du Jura, issue de l'acte de libre disposition du 23 juin 1974, favorise la justice sociale, encourage la coopération entre les peuples, joue un rôle actif au sein des communautés dont elle se réclame.
+En vertu de ces principes, la République et Canton du Jura, issue de l'acte de libre disposition du 23 juin 1974, déterminée à bâtir une société prospère, garante des droits fondamentaux et respectueuse de l'environnement, favorise la justice sociale, encourage la coopération entre les peuples, joue un rôle actif au sein des communautés dont elle se réclame.[^n11]
 
 ## I. LA SOUVERAINETE
 
@@ -111,19 +113,7 @@ Le sont notamment :
 
 <sup>4</sup> Les parties dépourvues des ressources nécessaires ont droit à l'assistance judiciaire gratuite selon la loi.
 
-<sup>1</sup> Toute personne arrêtée doit être déférée au juge dans les vingt-
-
-### Protection juridique en matière pénale
-
-#### Art. 10 <a id="art-10"></a>
-
-quatre heures.
-
-<sup>2</sup> Elle peut, dès lors, être assistée d'un avocat, hormis les cas exceptionnels prévus par la loi.
-
-<sup>3</sup> Toute personne arrêtée à tort obtient réparation du préjudice subi.
-
-<sup>4</sup> Les arrestations, perquisitions et saisies ne peuvent être opérées que dans les cas et les formes prévus par la loi.
+#### Art. 10[^n9] <a id="art-10"></a>
 
 ### Censure
 
@@ -300,7 +290,9 @@ maternité.
 
 ### 5. L'école
 
-#### Art. 32 <sup>1</sup> L'école a mission d'assurer aux enfants leur plein épanouissement. <a id="art-32"></a>
+#### Mission
+
+##### Art. 32 <sup>1</sup> L'école a mission d'assurer aux enfants leur plein épanouissement. <a id="art-32"></a>
 
 <sup>2</sup> Elle assume, solidairement avec la famille, leur éducation et leur instruction.
 
@@ -398,6 +390,16 @@ notamment :
 - b) favoriser l'accès de la femme à tous les degrés de responsabilité;
 - c) éliminer les discriminations dont elle peut faire l'objet.
 
+## 7bis. Le développement durable[^n11]
+
+### Développement durable
+
+#### Art. 44a[^n11] <sup>1</sup> L'Etat et les communes veillent à l'équilibre entre la préservation <a id="art-44a"></a>
+
+de l'environnement naturel et les exigences de la vie économique et sociale.
+
+<sup>2</sup> Dans l'accomplissement de leurs tâches, ils respectent les principes du développement durable et prennent en compte les intérêts des générations futures.
+
 ### 8. L'environnement et le territoire
 
 <sup>1</sup> L'Etat et les communes protègent l'homme et son milieu naturel
@@ -438,7 +440,7 @@ compte des besoins des régions et veille à la diversification des activités.
 
 <sup>2</sup> Il peut, à cet effet, créer des services et soutenir des institutions, notamment un Conseil économique et social consultatif et un Office de développement économique.
 
-#### Constructions et routes
+#### Constructions et
 
 ##### Art. 48 L'Etat légifère en matière de constructions et de routes. <a id="art-48"></a>
 
@@ -534,13 +536,13 @@ député au Parlement, membre du Gouvernement, juge permanent, procureur.
 
 <sup>3</sup> Les juges permanents ne peuvent faire partie d'une autorité communale ou d'une autre autorité de district.
 
-<sup>4</sup> Le mandat de parlementaire fédéral est incompatible avec les fonctions suivantes : député au parlement cantonal, juge permanent, procureur et membre du Gouvernement.[^n3]
+<sup>4</sup> Le mandat de parlementaire fédéral est incompatible avec les fonctions suivantes : député au parlement cantonal, juge permanent, procureur et membre du Gouvernement.<sup>3)</sup>
 
-<sup>5</sup> ...[^n3]
+<sup>5</sup> ...<sup>3)</sup>
 
 <sup>6</sup> La loi règle les cas d'incompatibilité s'agissant des juges non permanents et des fonctionnaires.
 
-#### Incompatibilité entre parents
+#### Incompatibilité
 
 ##### Art. 63 La loi règle les incompatibilités de fonctions entre parents et alliés. <a id="art-63"></a>
 
@@ -603,6 +605,8 @@ activité.
 ##### Art. 70 <a id="art-70"></a>
 
 possédant la citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans le Canton.
+
+<sup>2</sup> …[^n5]
 
 <sup>3</sup> Sont électeurs en matière communale tout homme et toute femme possédant la citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans la commune.
 
@@ -688,7 +692,8 @@ a) le principe d'une revision totale de la Constitution et, simultanément, l'ad
 - c) les initiatives auxquelles le Parlement ne donne pas suite;
 - d) toute dépense non déterminée par une loi, s'il s'agit d'une dépense unique supérieure à cinq centièmes du montant des recettes portées au dernier budget ou d'une dépense périodique supérieure à cinq millièmes du même montant;
 - e) les lois et arrêtés qui entraînent des dépenses soumises au référendum obligatoire;
-- f) les traités, concordats et autres conventions de droit public qui dérogent à la Constitution, la complètent ou entraînent des dépenses soumises au référendum obligatoire.
+- f) les traités, concordats et autres conventions de droit public qui dérogent à la Constitution, la complètent ou entraînent des dépenses soumises au référendum obligatoire;
+- g)[^n10] le budget de l'Etat conformément à l'article 123a, alinéas 4 et 6.
 
 #### Référendum facultatif
 
@@ -802,9 +807,7 @@ a) dans les cas prévus par le règlement;
 
 ### 4. Le Gouvernement
 
-#### Rôle
-
-##### Art. 89 <sup>1</sup> Le Gouvernement conduit la politique du Canton. <a id="art-89"></a>
+#### Art. 89 <sup>1</sup> Le Gouvernement conduit la politique du Canton. <a id="art-89"></a>
 
 <sup>2</sup> Il exerce le pouvoir exécutif et dirige l'administration.
 
@@ -855,6 +858,8 @@ Parlement :
 - o) consulte et informe régulièrement les parlementaires fédéraux;
 - p) exerce toute autre compétence que lui attribue la loi ou qui n'est pas dévolue à une autorité déterminée.
 
+#### Composition et élection
+
 ##### Art. 93 <sup>1</sup> Le Gouvernement se compose de cinq membres. <a id="art-93"></a>
 
 <sup>2</sup> Pour l'élection du Gouvernement, le Canton forme une seule circonscription.
@@ -897,7 +902,7 @@ L'Etat institue le Conseil consultatif des Jurassiens domiciliés à l'extérieu
 
 <sup>2</sup> L'administration doit être efficace et économe.
 
-#### Etablissements ou institutions autonomes
+#### Etablissements ou institutions
 
 ##### Art. 100 La loi peut confier certaines tâches de l'Etat à des établissements ou <a id="art-100"></a>
 
@@ -913,34 +918,21 @@ institutions autonomes.
 
 #### Tribunal de première instance
 
+#### Tribunal cantonal Art. 1039)
+
 ##### Art. 102[^n5] <a id="art-102"></a>
 
-territoire cantonal par :
-
-- a) le juge civil, le Conseil de prud'hommes et le Tribunal des baux à loyer et à ferme;
-- b) le juge pénal et le Tribunal correctionnel;
-- c) le juge administratif.
+territoire cantonal par le Tribunal de première instance.[^n9]
 
 <sup>2</sup> Le Tribunal cantonal statue en première instance dans les cas prévus par la loi.
 
-Tribunal cantonal Art. 103 <sup>1</sup> Le Tribunal comprend :
-
-- a) la Cour constitutionnelle;
-- b) la Cour civile;
-- c) la Chambre d'accusation, la Cour pénale, la Cour criminelle et la Cour de cassation, qui statuent en matière pénale;
-- d) la Cour administrative.
-
-<sup>2</sup> Les Cours peuvent se diviser en Chambres.
-
-<sup>3</sup> La Cour criminelle se compose de cinq juges.
-
-<sup>1</sup> La Cour constitutionnelle contrôle, sur requête et avant mise en
+La justice de deuxième instance est rendue par le Tribunal cantonal.
 
 #### Cour constitutionnelle
 
-##### Art. 104 <a id="art-104"></a>
+##### Art. 104 <sup>1</sup> La Cour constitutionnelle du Tribunal cantonal contrôle, sur requête <a id="art-104"></a>
 
-vigueur, la constitutionnalité des lois.
+et avant mise en vigueur, la constitutionnalité des lois.[^n9]
 
 <sup>2</sup> Elle juge dans les limites de la loi :
 
@@ -956,21 +948,15 @@ vigueur, la constitutionnalité des lois.
 
 particulière.
 
-<sup>1</sup> Les instructions pénales importantes sont conduites par un juge
+#### Ministère public
 
-#### Instruction pénale et ministère public
+##### Art. 106[^n9] L'action publique est exercée par le Ministère public. <a id="art-106"></a>
 
-##### Art. 106 <a id="art-106"></a>
+#### Renvoi
 
-d'instruction.
+##### Art. 107[^n9] La loi règle les modalités d'élection des autorités judiciaires, leur <a id="art-107"></a>
 
-<sup>2</sup> Le ministère public est exercé par le procureur ou ses substituts.
-
-#### Organisation, compétences et
-
-##### Art. 107 <a id="art-107"></a>
-
-La loi règle l'organisation et les compétences des autorités judiciaires ainsi que la procédure.
+organisation et leurs compétences, ainsi que la procédure dans les limites du droit fédéral.
 
 ## V. LES DISTRICTS ET LES COMMUNES
 
@@ -1147,6 +1133,26 @@ d'économie.
 
 <sup>5</sup> L'Etat organise le contrôle des finances cantonales et communales.
 
+<sup>1</sup> Le budget de l'Etat doit présenter un degré d'autofinancement
+
+#### Frein à l'endettement
+
+##### Art. 123a[^n10] <a id="art-123a"></a>
+
+supérieur ou égal à 80%.
+
+<sup>2</sup> En cas de découvert au bilan ou si la dette brute est supérieure à une fois et demie le montant budgétisé au titre des impôts cantonaux, le degré d'autofinancement doit être de 100% au moins.
+
+<sup>3</sup> Le Parlement peut, à une majorité d'au moins deux tiers des députés, déroger aux alinéas 1 et 2 si des circonstances extraordinaires le justifient. Il ne peut cependant pas y déroger deux années consécutives.
+
+<sup>4</sup> Lorsque la majorité des deux tiers des députés ne peut être atteinte ou lorsque le Parlement a dérogé aux alinéas 1 et 2 l'année précédente, le budget qui ne répond pas aux conditions de ceux-ci est soumis au référendum obligatoire.
+
+<sup>5</sup> Si le peuple accepte le budget, la dérogation au sens de l'alinéa 3 peut s'appliquer au prochain budget.
+
+<sup>6</sup> Si le peuple refuse le budget, le Parlement en adopte un nouveau. Si celui-ci ne répond pas aux conditions des alinéas 1 et 2, il est soumis au référendum obligatoire.
+
+<sup>7</sup> Au surplus, la loi règle les modalités du frein à l'endettement.
+
 #### Publicité des comptes et du budget
 
 ##### Art. 124 <a id="art-124"></a>
@@ -1211,7 +1217,7 @@ Canton sont reconnues collectivités de droit public.
 
 <sup>3</sup> Le Gouvernement doit approuver la Constitution ecclésiastique si elle est adoptée selon les principes démocratiques et conforme à la Constitution et à la loi.
 
-### Appartenance à une Eglise
+### Appartenance à une Eglise reconnue
 
 #### Art. 132 <sup>1</sup> Chaque habitant du Canton appartient à l'Eglise de sa confession <a id="art-132"></a>
 
@@ -1237,7 +1243,7 @@ impôts sous forme de suppléments aux impôts spécifiés par la loi.
 
 <sup>2</sup> L'Etat et les communes collaborent à la perception de l'impôt ecclésiastique par l'entremise de leurs services administratifs.
 
-<sup>3</sup> Les décisions des Eglises reconnues ou de leurs paroisses en matière d'impôts sont susceptibles de recours auprès de la Cour administrative du Tribunal cantonal.
+<sup>3</sup> Les décisions des Eglises reconnues ou de leurs paroisses en matière d'impôts sont susceptibles de recours conformément à la loi.[^n9]
 
 <sup>4</sup> La loi règle les cas dans lesquels l'Etat verse des subsides aux Eglises.
 
@@ -1269,9 +1275,11 @@ voie d'initiative populaire ou par le Parlement.
 
 ### Modifications territoriales
 
-#### Art. 138[^n2] <a id="art-138"></a>
+#### Art. 138[^art_138-1] <a id="art-138"></a>
 
 La République et Canton du Jura peut accueillir toute partie du territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette partie s'est régulièrement séparée au regard du droit fédéral et du droit du canton intéressé.
+
+[^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
 
 ## DISPOSITIONS FINALES ET TRANSITOIRES
 
@@ -1349,7 +1357,7 @@ modification.
 
 Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
-### Art. 13[^n7] <a id="art-13-2"></a>
+### Art. 13<sup>7)9)10)</sup> <a id="art-13-2"></a>
 
 Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
@@ -1369,21 +1377,25 @@ Delémont, le 3 février 1977
 
 AU NOM DE L'ASSEMBLEE CONSTITUANTE DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : François Lachat Le secrétaire général : Joseph Boinay 1)<sup>Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février</sup> 1977.
+Le président : François Lachat Le secrétaire général : Joseph Boinay 3)<sup>Modification de l'article 62 (Incompatibilité entre la fonction de parlementaire fédéral et de</sup> membre du Gouvernement).
 
-Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749.
+Acceptée en votation populaire le 5 avril 1987.
 
-Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1<sup>er</sup><sup>,</sup> <sup>4, 5 et 10 des dispositions finales et</sup> transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266).
+Garantie fédérale accordée le 9 mars 1988.
 
-[^n2]: L'article 138 n'a pas obtenu la garantie fédérale.
-[^n3]: Modification de l'article 62 (incompatibilité entre la fonction de parlementaire fédéral et de membre du Gouvernement). Acceptée en votation populaire le 5 avril 1987. Garantie fédérale accordée le 9 mars 1988.
-[^n4]: Modification de l'article 26 (organisation du système hospitalier). Acceptée en votation populaire le 28 novembre 1993. Garantie fédérale accordée le 3 juin/16 septembre 1996.
+[^n4]: Modification de l'article 26 (Organisation du système hospitalier). Acceptée en votation populaire le 28 novembre 1993. Garantie fédérale accordée le 3 juin/16 septembre 1996.
 
-[^n5]: Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions finales et transitoires (réforme de l'organisation judiciaire). Acceptée en votation populaire le 29 novembre 1998. Entrée en vigueur le 1 er janvier 2001 Garantie fédérale accordée le 5 juin/14 juin 2000.
-[^n6]: Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et transitoires (transfert des charges de la santé à l'Etat). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er janvier 2005. Garantie fédérale accordée le 5 octobre/6 octobre 2005.
-[^n7]: Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13 des dispositions finales et transitoires (introduction de l'initiative populaire rédigée de toutes pièces). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er septembre 2006. Garantie fédérale accordée le 5 octobre/6 octobre 2005.
+[^n5]: Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions finales et transitoires (Réforme de l'organisation judiciaire). Acceptée en votation populaire le 29 novembre 1998. Entrée en vigueur le 1 er janvier 2001 Garantie fédérale accordée le 5 juin/14 juin 2000.
+[^n6]: Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et transitoires (Transfert des charges de la santé à l'Etat). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er janvier 2005. Garantie fédérale accordée le 5 octobre/6 octobre 2005.
 
-[^n8]: Modification des articles 65, alinéa 1, et 66, alinéa 2; abrogation de l'article 6, alinéa 1 et introduction de l'article 14 des dispositions finales et transitoires (Augmentation de la durée de la législature). Acceptée en votation populaire le 7 mars 2010. Entrée en vigueur le 1 er juillet 2010. Garantie fédérale accordée le
+[^n7]: Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13 des dispositions finales et transitoires (Introduction de l'initiative populaire rédigée de toutes pièces). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er septembre 2006. Garantie fédérale accordée le 5 octobre/6 octobre 2005.
+[^n8]: Modification des articles 65, alinéa 1, et 66, alinéa 2; abrogation de l'article 6, alinéa 1 et introduction de l'article 14 des dispositions finales et transitoires (Augmentation de la durée de la législature). Acceptée en votation populaire le 7 mars 2010. Entrée en vigueur le 1 er juillet 2010. Garantie fédérale accordée le 28 février/2 mars 2011.
+
+[^n9]: Modification des articles 102, alinéa 1, 103, 104, alinéa 1, 106, 107, 134, alinéa 3, abrogation de l'article 10, nouvelle teneur de l'article 13 des dispositions finales et transitoires (Mise en œuvre des procédures fédérales civile et pénale). Acceptée en votation populaire le 30 novembre 2008. Entrée en vigueur le 1 er janvier 2011. Garantie fédérale accordée le 23 novembre/10 décembre 2009.
+
+[^n10]: Introduction des articles 77, lettre g, et 123a, nouvelle teneur de l'article 13 des dispositions finales et transitoires (Frein à l'endettement). Acceptée en votation populaire le 17 mai 2009. Entrée en vigueur le 1 er janvier 2011. Garantie fédérale accordée le 29 novembre/8 décembre 2010.
+
+[^n11]: Modification du texte introductif, du deuxième paragraphe du préambule, introduction de la section 7bis et de l'article 44a (Introduction des principes du développement durable). Acceptée en votation populaire le 28 novembre 2010. Garantie fédérale accordée le 29 février/6 mars 2012.
 
 ## TABLE DES MATIERES
 
@@ -1403,7 +1415,7 @@ Article
 
 ### 3. L'aide sociale
 
-L'aide sociale................................................................................................. 24 Article
+L'aide sociale ................................................................................................ 24 Article
 
 ### 4. La santé publique
 
@@ -1413,11 +1425,15 @@ L'aide sociale..................................................................
 
 ### 7. Le Bureau de la condition féminine
 
+## 7bis. Le développement durable
+
+Développement durable .............................................................................. 44a
+
 ### 8. L'environnement et le territoire
 
 ### 9. L'économie
 
-Développement de l'économie...................................................................... 47 Constructions et routes ................................................................................. 48 Transports publics......................................................................................... 49 Article
+Développement de l'économie ...................................................................... 47 Constructions et routes ................................................................................. 48 Article
 
 ### 10. La protection des consommateurs
 
@@ -1431,7 +1447,7 @@ Développement de l'économie...................................................
 
 ### 2. Les droits politiques
 
-Electeurs ....................................................................................................... 70 Contenu des droits politiques ........................................................................ 71 Jurassiens de l'extérieur................................................................................ 72 Etrangers....................................................................................................... 73 Elections populaires ...................................................................................... 74 Initiative populaire cantonale : conditions...................................................... 75 Article
+Electeurs....................................................................................................... 70 Contenu des droits politiques........................................................................ 71 Jurassiens de l'extérieur ............................................................................... 72 Etrangers ...................................................................................................... 73 Elections populaires...................................................................................... 74 Initiative populaire cantonale : conditions ..................................................... 75 Article
 
 ### 3. Le Parlement
 
@@ -1439,7 +1455,7 @@ Electeurs ......................................................................
 
 ### 5. Les autorités judiciaires
 
-Indépendance ............................................................................................. 101 Tribunal de première instance..................................................................... 102 Tribunal cantonal ........................................................................................ 103 Cour constitutionnelle ................................................................................. 104 Mineurs ....................................................................................................... 105 Instruction pénale et ministère public.......................................................... 106 Organisation, compétences et procédure ................................................... 107 Article
+Indépendance.............................................................................................. 101 Tribunal de première instance..................................................................... 102 Tribunal cantonal......................................................................................... 103 Cour constitutionnelle.................................................................................. 104 Mineurs ....................................................................................................... 105 Ministère public ........................................................................................... 106 Renvoi ......................................................................................................... 107 Article
 
 ## V. LES DISTRICTS ET LES COMMUNES
 
@@ -1459,7 +1475,7 @@ Indépendance ..................................................................
 
 ### 2. La gestion des finances publiques
 
-Dispositions générales ................................................................................ 123 Publicité des comptes et du budget............................................................. 124 Financement................................................................................................ 125 Article
+Dispositions générales................................................................................ 123 Frein à l'endettement ................................................................................ 123a Publicité des comptes et du budget ............................................................ 124 Financement ............................................................................................... 125 Article
 
 ### 3. La péréquation financière
 
