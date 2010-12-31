@@ -4,7 +4,7 @@ nr: "780"
 title: "Loi d'introduction de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication"
 short: "LI-LSCPT"
 link: "https://www.lexfind.ch/fe/de/tol/12170"
-version_date: "2008-11-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2008-11-01"
 source_format: "pdf"
@@ -22,38 +22,46 @@ décrète:
 
 [^preamble-1]: RS 780.1
 
+## 1er janvier 2011
+
 ## But
 
-### Art. 1 <a id="art-1"></a>
+### Art. 1[^art_1-1] <a id="art-1"></a>
 
 | 1La | présente | loi | désigne | les | autorités | cantonales |
 |---|---|---|---|---|---|---|
 
 compétentes pour l'application des dispositions de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication (LSCPT), du 6 octobre 2000.
 
-<sup>2</sup> Elle détermine la procédure applicable.
+<sup>2</sup> Abrogé
+
+[^art_1-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 
 ## Officiers de la police cantonale
 
-### Art. 2 <a id="art-2"></a>
+### Art. 2[^art_2-1] <a id="art-2"></a>
 
-Les officiers de la police cantonale sont compétents pour ordonner une surveillance en dehors d'une procédure pénale, au sens de l'article 3a LSCPT.
+Les officiers de la police cantonale sont compétents pour ordonner une surveillance en dehors d'une procédure pénale.
 
-## Chambre d'accusation
+[^art_2-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 
-### Art. 3 <a id="art-3"></a>
+## Tribunal des mesures de contrainte
 
-Le président de la Chambre d'accusation est l'autorité judiciaire compétente pour autoriser la surveillance, au sens de l'article 7 LSCPT.
+### Art. 3[^art_3-1] <a id="art-3"></a>
 
-## Voies de droit
+Le Tribunal des mesures de contrainte est l'autorité judiciaire compétente pour autoriser la surveillance.
 
-### Art. 4 <a id="art-4"></a>
+[^art_3-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 
-<sup>1</sup> La personne ayant fait l'objet de la surveillance peut, aux conditions de l'article 10, alinéa 5, LSCPT, faire recours au département désigné par le Conseil d'Etat, puis au Tribunal administratif.
+## Autorité de recours en matière pénale
 
-<sup>2</sup> Pour le surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979[^art_4-1], est applicable.
+### Art. 4[^art_4-1] <a id="art-4"></a>
 
-[^art_4-1]: RSN 152.130
+L'autorité de recours en matière pénale est désignée comme autorité de recours.
+
+<sup>2</sup> Abrogé
+
+[^art_4-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 
 ## Référendum facultatif
 

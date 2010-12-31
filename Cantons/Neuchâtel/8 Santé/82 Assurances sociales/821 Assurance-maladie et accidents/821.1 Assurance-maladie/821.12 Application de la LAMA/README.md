@@ -2,16 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [821.121.2](821.121.2%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20admis%20%C3%A0%20pratiquer%20%C3%A0%20charge%20de%20l%27assurance%20obligatoire%20des%20soins%E2%80%A6.md) | Arrêté fixant la liste des hôpitaux admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal)) |  | 2003-01-01 | 2006-05-24 |
-| [821.121.20](821.121.20%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99admission%20des%20fournisseurs%20de%20prestations%20et%20la%20fixation%20de%20nombres%20maximaux%E2%80%A6.md) | Arrêté sur l’admission des fournisseurs de prestations et la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires |  | 2005-07-04 | 2010-04-01 |
+| [821.121.20](821.121.20%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99admission%20des%20fournisseurs%20de%20prestations%20et%20la%20fixation%20de%20nombres%20maximaux%E2%80%A6.md) | Arrêté sur l’admission des fournisseurs de prestations et la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires |  | 2005-07-04 | 2011-01-01 |
 | [821.121.21](821.121.21%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20prestations%20param%C3%A9dicales%20au%20cabinet%20m%C3%A9dical.md) | Arrêté approuvant la convention tarifaire relative aux prestations paramédicales au cabinet médical |  | 2008-10-06 | 2008-10-06 |
-| [821.121.3](821.121.3%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20d%27admission%20des%20homes%20pour%20personnes%20%C3%A2g%C3%A9es%20sur%20la%20liste%20cantonale%E2%80%A6.md) | Arrêté fixant les conditions d'admission des homes pour personnes âgées sur la liste cantonale au sens de l'article 39 LAMal |  | 1998-01-01 | 2006-05-24 |
 | [821.121.4](821.121.4%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20hospitaliers%20applicables%20aux%20assur%C3%A9s%20des%20caisses%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les tarifs hospitaliers applicables aux assurés des caisses d'assurance-maladie reconnues, non bénéficiaires d'une convention d'hospitalisation |  | 1986-02-19 | 2006-05-24 |
 | [821.121.61](821.121.61%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20frais%20hospitaliers%20cons%C3%A9cutifs%20%C3%A0%20l%27ex%C3%A9cution%20d%27une%20mesure%E2%80%A6.md) | Arrêté concernant la prise en charge des frais hospitaliers consécutifs à l'exécution d'une mesure pénale |  | 1998-11-11 | 2006-05-24 |
 | [821.123.001](821.123.001%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20d%27adh%C3%A9sion%20%C3%A0%20la%20convention-cadre%20TARMED%20et%20ses%20annexes%E2%80%A6.md) | Arrêté approuvant la convention neuchâteloise d'adhésion à la convention-cadre TARMED et ses annexes A, C et D |  | 2004-02-18 | 2006-03-15 |
@@ -71,8 +70,7 @@
 | [821.127.102](821.127.102%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%208%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 8 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 1997-01-01 |
 | [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 1991-01-01 |
 | [821.127.26](821.127.26%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20sur%20les%20transports%20ambulanciers.md) | Arrêté approuvant la convention neuchâteloise sur les transports ambulanciers |  | 2003-01-22 | 2003-01-22 |
-| [821.127.27](821.127.27%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%201%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20sur%20les%20transports%20ambulanciers.md) | Arrêté approuvant l'annexe 1 à la convention neuchâteloise sur les transports ambulanciers |  | 2006-12-20 | 2006-12-20 |
-| [821.128](821.128%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20d%27autorisation%20des%20hospitalisations%20hors%20canton%20%28art.%2041%2C%20al.%203%2C%20LAMal%29.md) | Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal) |  | 1994-11-16 | 2008-06-15 |
+| [821.128](821.128%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20d%27autorisation%20des%20hospitalisations%20hors%20canton%20%28art.%2041%2C%20al.%203%2C%20LAMal%29.md) | Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal) |  | 1994-11-16 | 2011-01-01 |
 | [821.128.01](821.128.01%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20sis%20en%20dehors%20du%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel |  | 1998-08-12 | 1998-08-12 |
 | [821.128.13](821.128.13%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20intercantonale%20d%27hospitalisation%20hors%20canton%20conclue%E2%80%A6.md) | Arrêté approuvant la convention intercantonale d'hospitalisation hors canton conclue entre les cantons de Fribourg, Genève, Jura, Neuchâtel, Tessin, Valais et Vaud |  | 2001-11-07 | 2001-11-07 |
 | [821.129](821.129%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20des%20soins%20%C3%A0%20domicile.md) | Arrêté approuvant la convention neuchâteloise des soins à domicile |  | 2005-01-01 | 2005-01-01 |
