@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2010-09-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -754,7 +754,11 @@ Les murs en bordure d’une voie publique ou privée, ou entre deux propriétés
 
 1 Les constructions doivent être conçues et maintenues de manière que l’énergie nécessaire à leur fonction soit utilisée économiquement et rationnellement. 2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un standard de haute performance énergétique arrêté par le Conseil d’Etat.(40) Réduction des déperditions d’énergie 3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d’énergie.(40) Isolation thermique 4 A cet effet, l’enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une isolation et une inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences peuvent également être imposées pour les bâtiments existants, telles notamment l’isolation des embrasures et fenêtres.(40)
 
-### Art. 114A(44)Isolation périphérique de constructions existantes <a id="art-114a"></a>
+### Art. 114 Transformation et rénovation d'immeubles existants <a id="art-114"></a>
+
+En cas de transformation ou de rénovation importante d'un immeuble existant, des mesures visant à économiser l'énergie doivent être prises, lorsque leur coût n'est pas disproportionné par rapport au résultat obtenu.
+
+### Art. 114A(44) Isolation périphérique de constructions existantes <a id="art-114a"></a>
 
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul des rapports de surface. 2 L'alinéa 1 n'est pas applicable si les constructions bénéficient de rapports de surface augmentés en raison de la reconnaissance de la haute performance énergétique selon l'article 59, alinéas 1 et 4. 3 En cas d'isolation périphérique des constructions existantes, l'épaisseur de cette isolation n'est pas prise en compte, ni dans le calcul du gabarit, ni dans celui des distances aux limites de propriété ou entre constructions.
 
@@ -891,21 +895,21 @@ Lorsqu’il a ordonné une des mesures prévues au présent titre V, le départe
 
 ### Chapitre III Voies de recours
 
-#### Section 1(26) Composition de la commission cantonale de recours en matière administrative(42)
+#### Section 1(26) Composition du Tribunal administratif de première instance(48)
 
-##### Art. 143(42) Composition <a id="art-143"></a>
+##### Art. 143(47) Composition <a id="art-143"></a>
 
-Lorsqu’elle est compétente pour statuer en matière de constructions, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de première instance, qui la préside, et de deux juges assesseurs spécialisés en matière de construction, d'urbanisme et d'hygiène publique.
+Lorsqu’il est compétent pour statuer en matière de constructions, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de deux juges assesseurs spécialisés en matière de construction, d’urbanisme et d’hygiène publique.
 
 ##### Art. 144 Fonctionnement <a id="art-144"></a>
 
-1 Les 2 sections exercent les mêmes compétences. Elles se répartissent entre elles l’instruction des recours. 2 Chaque section rend sa décision au nom de la commission de recours.
+1 Les 2 sections exercent les mêmes compétences. Elles se répartissent entre elles l’instruction des recours. 2 Chaque section rend sa décision au nom du Tribunal administratif de première instance(48).
 
-#### Section 2 Recours à la commission(30)
+#### Section 2 Recours au Tribunal administratif de première instance(48)
 
 ##### Art. 145 Recours <a id="art-145"></a>
 
-en général 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article 151 peut être déférée à la commission de recours; l’article 150 est réservé. de la commune 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation. des associations 3 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26) Composition de la commission 4 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, la commission siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(19)
+en général 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article 151 peut être déférée au Tribunal administratif de première instance(48); l’article 150 est réservé. de la commune 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation. des associations 3 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26) Composition du Tribunal administratif de première instance(48) 4 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(19)
 
 ##### Art. 146 Moyens <a id="art-146"></a>
 
@@ -913,17 +917,17 @@ en général 1 Toute décision prise par le département en application de la pr
 
 ##### Art. 147(39) Publication des recours <a id="art-147"></a>
 
-1 La commission de recours publie dans la Feuille d'avis officielle tous les recours dont elle est saisie contre les autorisations délivrées par le département ou les refus. 2 L'avis publié par la commission de recours mentionne que les tiers disposent d'un délai de 30 jours pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
+1 Le Tribunal administratif de première instance(48) publie dans la Feuille d'avis officielle tous les recours dont elle est saisie contre les autorisations délivrées par le département ou les refus. 2 L'avis publié par le Tribunal administratif de première instance(48) mentionne que les tiers disposent d'un délai de 30 jours pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
 
 ##### Art. 148 Ouvrage d’utilité publique <a id="art-148"></a>
 
 Le recours dirigé contre une autorisation définitive concernant un ouvrage déclaré d’utilité publique par le Grand Conseil n’a pas d’effet suspensif, à moins qu’il ne soit restitué sur requête du recourant.
 
-#### Section 3 Recours au Tribunal administratif
+#### Section 3 Recours à la chambre administrative de la Cour de justice(48)
 
 ##### Art. 149 Recours et qualité pour agir <a id="art-149"></a>
 
-1 En cas de recours au Tribunal administratif contre les décisions de la commission de recours, l’article 146 est applicable par analogie.(26) 2 Lorsque le recours porte sur une autorisation de construire confirmée par la commission de recours, le recourant n’est pas autorisé à répliquer aux réponses au recours.
+1 En cas de recours à la chambre administrative de la Cour de justice(48) contre les décisions du Tribunal administratif de première instance(48), l’article 146 est applicable par analogie.(26) 2 Lorsque le recours porte sur une autorisation de construire confirmée par le Tribunal administratif de première instance(48), le recourant n’est pas autorisé à répliquer aux réponses au recours.
 
 ##### Art. 150(42) <a id="art-150"></a>
 
@@ -1044,5 +1048,12 @@ n.t. : 7, 137/1, 137/5
 
 | 44. n. :114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
 |---|---|---|
-| 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 | 18.05.2010 |
-| 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) | 18.05.2010 | 18.05.2010 |
+| 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 |
+
+46\. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123)
+
+| 47. n.t. : 143 | 26.09.2010 | 01.01.2011 |
+|---|---|---|
+| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 | 01.01.2011 | 01.01.2011 |
+
+du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
