@@ -25,6 +25,6 @@
 | [642.200](642.200%20Ordonnance%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20anticip%C3%A9%20et%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28OALIA%29.md) | Ordonnance d'application de la loi fédérale sur l'impôt anticipé et de l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source | OALIA | 2003-01-01 | 2008-01-01 |
 | [643.1](643.1%20Loi%20sur%20les%20droits%20de%20mutations%20%28LDM%29.md) | Loi sur les droits de mutations | LDM | 1999-01-01 | 1999-01-01 |
 | [643.100](643.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20timbre.md) | Règlement d'exécution de la loi sur le timbre |  | 1987-01-01 | 1987-01-01 |
-| [645.100](645.100%20R%C3%A8glement%20concernant%20les%20taxes%20cadastrales.md) | Règlement concernant les taxes cadastrales |  | 2006-01-01 | 2006-01-01 |
+| [645.100](645.100%20R%C3%A8glement%20concernant%20les%20taxes%20cadastrales.md) | Règlement concernant les taxes cadastrales |  | 2006-01-01 | 2011-01-01 |
 | [645.102](645.102%20R%C3%A8glement%20concernant%20les%20teneurs%20des%20registres%20d%27imp%C3%B4ts%20dans%20les%20communes.md) | Règlement concernant les teneurs des registres d'impôts dans les communes |  | 1996-05-01 | 1996-05-01 |
 | [645.104](645.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20registres%20d%27imp%C3%B4ts.md) | Arrêté fixant le tarif des émoluments en matière de registres d'impôts |  | 2002-01-01 | 2009-01-01 |
