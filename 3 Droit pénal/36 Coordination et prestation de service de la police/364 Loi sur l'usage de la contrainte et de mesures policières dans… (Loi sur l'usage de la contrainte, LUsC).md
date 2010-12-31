@@ -3,8 +3,8 @@ sr: "364"
 title: "Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC)"
 short: "LUsC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20090101/fr"
-version_date: "2009-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20110101/fr"
+version_date: "2011-01-01"
 type: "Loi fédérale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur l’usage de la contrainte, LUsC)
 
-du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2009)
+du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -42,11 +42,13 @@ Autorités et personnes concernées
 
 - a. à toute autorité fédérale amenée à faire usage de la contrainte ou de mesures policières dans le cadre de l’exécution de ses tâches;
 - b. à toute autorité cantonale amenée à faire usage de la contrainte ou de mesures policières dans le domaine du droit d’asile et du droit des étrangers;
-- c. à toute autorité cantonale assumant, en collaboration avec des organes de police de la Confédération, des tâches relevant de la police judiciaire de la Confédération;
+- c.[^art_2-1] à toute autorité cantonale accomplissant, en collaboration avec les autorités pénales de la Confédération, des tâches de police relevant de la juridiction fédérale;
 - d. à toute autorité cantonale effectuant, sur mandat d’une autorité fédérale, le transport de personnes soumises à une mesure restreignant leur liberté;
 - e. aux particuliers qui exécutent des tâches pour le compte de ces autorités.
 
 <sup>2</sup> La présente loi ne s’applique à l’armée que lorsqu’elle intervient en Suisse au profit d’autorités civiles de la Confédération en qualité de service d’appui.
+
+[^art_2-1]: Nouvelle teneur selon le ch. II 11 de l'annexe à la loi du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371). 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -350,56 +352,12 @@ Référendum et entrée en vigueur
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe (Art. 32)
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe (art. 32)
 
 ## Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-## 1. Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^1_loi_fédérale_du_21_mars_1997_instituan-1] 
+…[^modification_du_droit_en_vigueur-1]
 
-Art. 22, al. 4
-
-…
-
-[^1_loi_fédérale_du_21_mars_1997_instituan-1]: RS 120. La modification mentionnée ci-dessous est insérée dans ladite loi. 
-
-## 2. Loi fédérale du 16 décembre 2005 sur les étrangers[^2_loi_fédérale_du_16_décembre_2005_sur_l-1]
-
-Art. 98a
-
-…
-
-[^2_loi_fédérale_du_16_décembre_2005_sur_l-1]: RS 142.20. La modification mentionnée ci-dessous est insérée dans ladite loi. 
-
-## 3. Loi fédérale du 15 juin 1934 sur la procédure pénale[^3_loi_fédérale_du_15_juin_1934_sur_la_pr-1]
-
-Art. 103, al. 3
-
-…
-
-[^3_loi_fédérale_du_15_juin_1934_sur_la_pr-1]: RS 312.0. La modification mentionnée ci-dessous est insérée dans ladite loi. 
-
-## 4. Loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^4_loi_fédérale_du_3_février_1995_sur_l_a-1] 
-
-Art. 92, al. 3<sup>bis</sup>
-
-…
-
-[^4_loi_fédérale_du_3_février_1995_sur_l_a-1]: RS 510.10. La modification mentionnée ci-dessous est insérée dans ladite loi. 
-
-## 5. Loi fédérale du 18 mars 2005 sur les douanes[^5_loi_fédérale_du_18_mars_2005_sur_les_d-1]
-
-Art. 100, al. 1<sup>bis</sup> et 2
-
-…
-
-[^5_loi_fédérale_du_18_mars_2005_sur_les_d-1]: RS 631.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
-
-## 6. Loi fédérale du 21 décembre 1948 sur l’aviation[^6_loi_fédérale_du_21_décembre_1948_sur_l-1]
-
-Art. 21, al. 1<sup>bis</sup>
-
-…
-
-[^6_loi_fédérale_du_21_décembre_1948_sur_l-1]: RS 748.0. La modification mentionnée ci-dessous est insérée dans ladite loi. 
+[^modification_du_droit_en_vigueur-1]: Les modifications peuvent être consultées au RO 2008 5463. 
