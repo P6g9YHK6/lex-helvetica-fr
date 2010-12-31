@@ -4,7 +4,7 @@ nr: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 short: "LFPP"
 link: "https://www.lexfind.ch/fe/de/tol/31612"
-version_date: "2008-09-02"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -120,7 +120,8 @@ Publications de procédure 1 Le lancement d’une initiative, la constatation qu
 
 Les textes nouveaux doivent comporter :
 
-- a) des notes marginales; la numérotation des articles et des alinéas.
+- a) des notes marginales;
+- b) la numérotation des articles et des alinéas.
 
 ## Art. 7A(8) Vérification <a id="art-7a"></a>
 
@@ -192,9 +193,8 @@ Il est publié un Recueil officiel systématique de la législation genevoise.
 
 ## Art. 19 Contenu <a id="art-19"></a>
 
-1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le Conseil général, par le Grand Conseil ou par le Conseil d’Etat, à l’exclusion des actes qui concernent :
+1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le Conseil général, par le Grand Conseil, par le Conseil d’Etat, ou par une autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :(10) a) une personne privée considérée isolément;
 
-- a) une personne privée considérée isolément;
 - b) un événement considéré isolément;
 - c) une chose ou un lieu considérés isolément;
 - d) l’applicabilité d’un acte, d’un texte ou d’un plan déterminés;
@@ -244,3 +244,4 @@ Création du RSG
 | 7. n. : 6A-6B; n.t. : 1, 3/2, 4/2, 5-6 | 01.04.1993 | 22.05.1993 |
 | 8. n. : 7A-7D, ( d. : 8/4 >> 8/5) 8/4 | 23.06.2005 | 30.08.2005 |
 | 9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1 | 26.06.2008 | 02.09.2008 |
+| 10. n.t. : 19/1 phr. 1 | 26.09.2010 | 01.01.2011 |

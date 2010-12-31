@@ -4,7 +4,7 @@ nr: "J 7 35"
 title: "Loi concernant les Rentes genevoises – Assurance pour la vieillesse"
 short: "LRG"
 link: "https://www.lexfind.ch/fe/de/tol/30936"
-version_date: "2009-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1993-01-30"
 source_format: "pdf"
@@ -54,7 +54,7 @@ La gestion, l’administration et la fortune des Rentes genevoises sont indépen
 - b) 4 membres nommés par le Conseil d’Etat;
 - c) 2 membres désignés par les assurés, selon la procédure fixée par le règlement interne.
 
-2 Les membres du conseil d’administration sont élus tous les 4 ans avant le 1 er mars de l’année qui suit celle du renouvellement du Grand Conseil. 3 Les membres du conseil nommés par le Conseil d’Etat sont désignés en fonction de leurs compétences respectives, en matière actuarielle, en matière immobilière et en matière financière. 4 Les membres du conseil d’administration sont immédiatement rééligibles. 5 Le conseil d’administration élit sont bureau.
+2 Les membres du conseil d’administration sont élus tous les 4 ans avant le 1 er mars de l’année qui suit celle du renouvellement du Grand Conseil. 3 Les membres du conseil nommés par le Conseil d’Etat sont désignés en fonction de leurs compétences respectives, en matière actuarielle, en matière immobilière et en matière financière. 4 Les membres du conseil d’administration sont immédiatement rééligibles. 5 Le conseil d’administration élit son bureau.
 
 ### Art. 7 Incompatibilité <a id="art-7"></a>
 
@@ -111,7 +111,7 @@ Le conseil d’administration désigne les personnes représentant les Rentes ge
 
 ### Art. 17 Recours <a id="art-17"></a>
 
-1 L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal cantonal des assurances sociales contre les décisions du Conseil d'administration portant sur leurs droits ou leurs obligations.(1) 2 Le recours s'exerce par acte écrit adressé au Tribunal cantonal des assurances sociales dans les 30 jours à compter de la notification de la décision attaquée. (1) 3 Le for est à Genève.
+1 L'assuré ou ses ayants droit peuvent interjeter recours à la chambre des assurances sociales de la Cour de justice (2) contre les décisions du conseil d'administration portant sur leurs droits ou leurs obligations.(1) 2 Le recours s'exerce par acte écrit adressé à la chambre des assurances sociales de la Cour de justice (2) dans les 30 jours à compter de la notification de la décision attaquée. (1) 3 Le for est à Genève.
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -137,3 +137,4 @@ Modifications:
 
 | 1. n.t. : 17/1, 17/2 | 18.09.2008 | 01.01.2009 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (17/1, 17/2) | 01.01.2011 | 01.01.2011 |

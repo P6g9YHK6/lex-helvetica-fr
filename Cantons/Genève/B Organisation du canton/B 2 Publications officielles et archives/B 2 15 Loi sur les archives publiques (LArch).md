@@ -4,7 +4,7 @@ nr: "B 2 15"
 title: "Loi sur les archives publiques"
 short: "LArch"
 link: "https://www.lexfind.ch/fe/de/tol/31656"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -85,9 +85,9 @@ Les institutions publiques doivent proposer le versement aux Archives d’Etat d
 1 Les documents versés aux Archives d'Etat ou que des institutions sont chargées d'archiver elles-mêmes ne peuvent en principe être consultés qu'à l'expiration des délais de protection figurant aux alinéas 3 et 4. 2 Ils demeurent toutefois accessibles pendant 5 ans dès leur archivage lorsque le requérant aurait pu y avoir accès auparavant en vertu de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. 3 Le délai général de protection est de 25 années à compter de la clôture du dossier. Le dernier apport organique est déterminant pour définir l'année au cours de laquelle les dossiers ont été clos. 4 Les documents classés selon des noms de personnes et qui contiennent des données personnelles sensibles ou des profils de la personnalité ne peuvent être consultés que 10 ans après le décès de la personne concernée, à moins que celle-ci n'en ait autorisé la consultation. Si la date de la mort est inconnue ou n'est déterminable que moyennant un travail disproportionné, le délai de protection expire 100 ans après la naissance. Si ni la date du décès, ni celle de la naissance ne peuvent être déterminées, le délai de protection expire 100 ans à compter de l'ouverture du dossier. 5 Le Conseil d’Etat, soit pour lui le département, peut autoriser la consultation des archives avant l’expiration des délais prévus aux alinéas 3 et 4, si aucun intérêt public ou privé prépondérant digne de protection ne s’y oppose, en particulier :
 
 - a) si la consultation est faite dans l’intérêt prépondérant de la personne touchée ou de tiers, ou
-- b) si les documents sont nécessaires à l’exécution d’un projet de recherche déterminé; dans ce cas, il peut être exigé que les données personnelles soient rendues anonymes.
+- b) siles documents sont nécessaires à l’exécution d’un projet de recherche déterminé; dans ce cas, il peut être exigé que les données personnelles soient rendues anonymes.
 
-6 La compétence prévue à l’alinéa 5 appartient au président de la commission de gestion du pouvoir judiciaire pour les archives judiciaires et à l’autorité communale pour les archives communales. 7 A l'expiration des délais de protection figurant aux alinéas 3 et 4, l'accès aux archives en question peut encore être limité, par les autorités visées aux alinéas 5 et 6, en considération d'un intérêt public ou privé majeur et manifestement prépondérant qui s'y opposerait. 8 Restent réservées les restrictions d'accès résultant de conventions de dépôt conclues avec les actuels ou précédents propriétaires d'archives d'origine privée, ou dictées par l'état de conservation des documents.
+6 La compétence prévue à l’alinéa 5 appartient au Ministère public pour les archives judiciaires et au magistrat communal responsable pour les archives communales. (3) 7 A l'expiration des délais de protection figurant aux alinéas 3 et 4, l'accès aux archives en question peut encore être limité, par les autorités visées aux alinéas 5 et 6, en considération d'un intérêt public ou privé majeur et manifestement prépondérant qui s'y opposerait. 8 Restent réservées les restrictions d'accès résultant de conventions de dépôt conclues avec les actuels ou précédents propriétaires d'archives d'origine privée, ou dictées par l'état de conservation des documents.
 
 ### Art. 13 Consultation par les institutions publiques <a id="art-13"></a>
 
@@ -111,11 +111,7 @@ En plus des compétences qui leur sont attribuées par les autres dispositions d
 
 ### Art. 16 Interdiction d’accès <a id="art-16"></a>
 
-1 En cas de violation de la présente loi, de ses règlements d’application et des décisions prises en application de cette législation, le Conseil d’Etat, soit pour lui le chef du département
-
-### ,
-
-peut interdire au contrevenant l’accès aux Archives d’Etat pour une durée maximale d’un an. 2 La compétence prévue à l’alinéa 1 appartient au magistrat communal responsable ou à l’organe directeur des institutions publiques visées à l’article 1, alinéa 1, lettre b, chiffre 4, en ce qui concerne l’accès à leurs locaux d’archives. 3 Cette mesure peut être assortie de la menace de la peine prévue à l’article 292 du code pénal suisse. 4 L’interdiction d’accès ne dégage en rien la responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libère des conséquences civiles, pénales et administratives des infractions commises.
+1 En cas de violation de la présente loi, de ses règlements d’application et des décisions prises en application de cette législation, le Conseil d’Etat, soit pour lui le chef du département, peut interdire au contrevenant l’accès aux Archives d’Etat pour une durée maximale d’un an. 2 La compétence prévue à l’alinéa 1 appartient au magistrat communal responsable ou à l’organe directeur des institutions publiques visées à l’article 1, alinéa 1, lettre b, chiffre 4, en ce qui concerne l’accès à leurs locaux d’archives. 3 Cette mesure peut être assortie de la menace de la peine prévue à l’article 292 du code pénal suisse. 4 L’interdiction d’accès ne dégage en rien la responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libère des conséquences civiles, pénales et administratives des infractions commises.
 
 ## Chapitre VI Décisions
 
@@ -125,7 +121,7 @@ peut interdire au contrevenant l’accès aux Archives d’Etat pour une durée 
 
 ### Art. 18 Recours <a id="art-18"></a>
 
-1 Les décisions prises en application de la présente loi et de ses dispositions d’exécution sont sujettes à recours. 2 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985. 3 Le préposé cantonal à la protection des données et à la transparence a qualité pour recourir lorsque la décision prise suppose l’application coordonnée de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(2)
+1 Les décisions prises en application de la présente loi et de ses dispositions d’exécution sont sujettes à recours. 2 Le recours contre les décisions prises par le Ministère public en vertu de la présente loi ou de ses dispositions d’application, est du ressort de la chambre administrative de la Cour de justice ou, si la décision porte sur les archives de la Cour de justice, de la Cour d’appel du pouvoir judiciaire.(3) 3 Le préposé cantonal à la protection des données et à la transparence a qualité pour recourir lorsque la décision prise suppose l’application coordonnée de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(2)
 
 ### Art. 19 Qualité pour recourir <a id="art-19"></a>
 
@@ -133,7 +129,7 @@ Les associations d’importance cantonale ou actives depuis plus de trois ans qu
 
 ### Art. 20 Mesures d’instruction <a id="art-20"></a>
 
-Dans le cadre de l’instruction du recours, le Tribunal administratif peut consulter les archives dont la décision attaquée limite ou exclut la consultation. Il prend toute mesure utile pour éviter que le recourant ait accès à ces archives avant droit jugé.
+Dans le cadre de l’instruction du recours, la chambre administrative de la Cour de justice (4) peut consulter les archives dont la décision attaquée limite ou exclut la consultation. Elle prend toute mesure utile pour éviter que le recourant ait accès à ces archives avant droit jugé.
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -162,3 +158,7 @@ Modifications :
 | 2. n. : 1/4, 15A, 18/3; | 09.10.2008 | 01.01.2010 |
 
 n.t. : 1/1b, 4, 9/2, 11, 12; a. : 14/2, 14/3, 14/4
+
+| 3. n.t. : 12/6, 18/2 | 26.09.2010 | 01.01.2011 |
+|---|---|---|
+| 4. n.t. : rectification selon 7C/1, B 2 05 (20) | 01.01.2011 | 01.01.2011 |
