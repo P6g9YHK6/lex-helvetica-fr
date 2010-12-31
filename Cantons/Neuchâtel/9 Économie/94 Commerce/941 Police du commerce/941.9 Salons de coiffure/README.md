@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.91](941.91%20Loi%20concernant%20la%20profession%20de%20ma%C3%AEtre%20coiffeur.md) | Loi concernant la profession de maître coiffeur |  | 1972-03-20 | 1972-03-20 |
+| [941.91](941.91%20Loi%20concernant%20la%20profession%20de%20ma%C3%AEtre%20coiffeur.md) | Loi concernant la profession de maître coiffeur |  | 1972-03-20 | 2011-01-01 |

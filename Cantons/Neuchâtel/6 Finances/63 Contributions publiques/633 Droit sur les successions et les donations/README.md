@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [633.0](633.0%20Loi%20instituant%20un%20imp%C3%B4t%20sur%20les%20successions%20et%20sur%20les%20donations%20entre%20vifs%20%28LSucc%29.md) | Loi instituant un impôt sur les successions et sur les donations entre vifs | LSucc | 2004-07-01 | 2007-01-01 |
+| [633.0](633.0%20Loi%20instituant%20un%20imp%C3%B4t%20sur%20les%20successions%20et%20sur%20les%20donations%20entre%20vifs%20%28LSucc%29.md) | Loi instituant un impôt sur les successions et sur les donations entre vifs | LSucc | 2004-07-01 | 2011-01-01 |
 | [633.401](633.401%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Zurich%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Zurich concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1960-02-01 | 1960-02-01 |
 | [633.402](633.402%20Convention%20entre%20les%20cantons%20d%27Appenzell%2C%20Rhodes%20Ext%C3%A9rieures%2C%20et%20de%20Neuch%C3%A2tel%20concernant%E2%80%A6.md) | Convention entre les cantons d'Appenzell, Rhodes Extérieures, et de Neuchâtel concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1969-05-09 | 1969-05-09 |
 | [633.403](633.403%20Convention%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%20et%20de%20Fribourg%20concernant%20l%27exon%C3%A9ration%20de%20certaines%E2%80%A6.md) | Convention entre les cantons de Neuchâtel et de Fribourg concernant l'exonération de certaines libéralités de tout impôt sur les successions et sur les donations |  | 1970-01-01 | 1970-01-01 |
