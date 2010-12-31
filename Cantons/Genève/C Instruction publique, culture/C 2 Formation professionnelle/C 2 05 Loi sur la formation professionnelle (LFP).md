@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -465,7 +465,7 @@ Les caisses d’allocations familiales, fonctionnant en tant qu’organes charg�
 
 #### Art. 66 Recours et force exécutoire des décisions <a id="art-66"></a>
 
-1 Les décisions prises en application de l'article 65, lettres a, b et d, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales. 2 Le délai de recours est de 30 jours à compter de la notification de la décision. 3 Sont assimilées à un jugement exécutoire, au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par les caisses d’allocations familiales qui n’ont pas fait l’objet d’un recours dans les 30 jours suivant leur notification.
+1 Les décisions prises en application de l’article 65, lettres a, b et d, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice. (9) 2 Le délai de recours est de 30 jours à compter de la notification de la décision. 3 Sont assimilées à un jugement exécutoire, au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par les caisses d’allocations familiales qui n’ont pas fait l’objet d’un recours dans les 30 jours suivant leur notification.
 
 #### Art. 67 Couverture des frais de perception <a id="art-67"></a>
 
@@ -485,7 +485,7 @@ L’employeur ou l'employeuse doit fournir tous les renseignements nécessaires 
 
 #### Art. 71 Recours <a id="art-71"></a>
 
-Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès du Tribunal administratif.
+Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (10).
 
 #### Art. 71A(5) Approbation des statuts <a id="art-71a"></a>
 
@@ -608,7 +608,7 @@ Sous réserve des cas dans lesquels des dispositions de droit public de la Conf�
 - a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
 - b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 - c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
-- d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente .
+- d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
 
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées. 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
 
@@ -938,3 +938,7 @@ n.t. : titre VII, chap. II du titre VII, 60/1; Remplacement de « fonds » par �
 | 8. n.t. : 78/1, 81/1; | 02.07.2010 | 31.08.2010 |
 
 a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
+
+| 9. n.t. : 66/1 | 26.09.2010 | 01.01.2011 |
+|---|---|---|
+| 10. n.t. : rectification selon 7C/1, B 2 05 (71) | 01.01.2011 | 01.01.2011 |

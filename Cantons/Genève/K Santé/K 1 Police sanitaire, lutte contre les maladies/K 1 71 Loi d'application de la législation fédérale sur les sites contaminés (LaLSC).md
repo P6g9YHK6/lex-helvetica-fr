@@ -4,7 +4,7 @@ nr: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 short: "LaLSC"
 link: "https://www.lexfind.ch/fe/de/tol/31134"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-03-27"
 source_format: "pdf"
@@ -28,7 +28,7 @@ L'application dans le canton de la législation fédérale en matière de sites 
 
 ### Art. 2 Autorité <a id="art-2"></a>
 
-1 Le département responsable de la protection de l'environnement (ci-après : le département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de sites pollués, de la présente loi et de son règlement d'application. 2 Il rend, notamment, les décisions en matière de répartition des coûts d'assainissement au sens de la loi fédérale sur la protection de l'environnement.
+1 Le département responsable de la protection de l'environnement (ci-après : département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de sites pollués, de la présente loi et de son règlement d'application. 2 Il rend, notamment, les décisions en matière de répartition des coûts d'assainissement au sens de la loi fédérale sur la protection de l'environnement.
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
@@ -131,7 +131,7 @@ L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de 
 
 ### Art. 16 Etude et assainissements de peu d’importance <a id="art-16"></a>
 
-1 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année. Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance, les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32bbis de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et 7A, al. 2, de la présente loi).(4) 2 Il en informe régulièrement le Grand Conseil.
+1 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année.Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance, les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32bbis de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et 7A, al. 2, de la présente loi).(4) 2 Il en informe régulièrement le Grand Conseil.
 
 ### Art. 17 Crédit d'investissement <a id="art-17"></a>
 
@@ -157,13 +157,11 @@ Le Conseil d'Etat soumet à l'approbation du Grand Conseil, sous forme de projet
 
 ## Chapitre VIII Voie de recours
 
-### Art. 22(2) Recours à la commission cantonale de recours en matière administrative <a id="art-22"></a>
+### Art. 22(2) Recours au Tribunal administratif de première instance (6) <a id="art-22"></a>
 
-Toute décision ou sanction prise par le département en application de la présente loi peut être déférée devant la commission cantonale de recours en matière administrative dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988; les articles 145 et suivants de cette loi sont réservés.
+Toute décision ou sanction prise par le département en application de la présente loi peut être déférée devant le Tribunal administratif de première instance (6) dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988; les articles 145 et suivants de cette loi sont réservés.
 
-### Art. 23 Recours au Tribunal administratif <a id="art-23"></a>
-
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+### Art. 23(5) <a id="art-23"></a>
 
 ## Chapitre IX Dispositions finales et transitoires
 
@@ -181,7 +179,7 @@ Une année après l’entrée en vigueur de la présente loi, le Conseil d’Eta
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
-31.01.200340 27.03.2003
+31.01.2003 27.03.2003
 
 ### L d'application de la législation fédérale sur les sites contaminés
 
@@ -192,3 +190,5 @@ Modifications :
 | 2. n.t. : 22 | 18.09.2008 | 01.01.2009 |
 | 3. n.t. : 14/1 phr. 1 | 25.06.2009 | 25.08.2009 |
 | 4. n. : 7A; n.t. : 1°cons., 5/3, 5/4, 16/1 phr. 2 | 18.06.2010 | 31.08.2010 |
+| 5. a. : 23 | 26.09.2010 | 01.01.2011 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (22 (note), 22) | 01.01.2011 | 01.01.2011 |

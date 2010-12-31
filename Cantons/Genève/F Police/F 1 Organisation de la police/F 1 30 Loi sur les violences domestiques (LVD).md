@@ -4,7 +4,7 @@ nr: "F 1 30"
 title: "Loi sur les violences domestiques"
 short: "LVD"
 link: "https://www.lexfind.ch/fe/de/tol/31721"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-11-22"
 source_format: "pdf"
@@ -75,7 +75,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 11(3) Opposition et prolongation <a id="art-11"></a>
 
-1 La personne éloignée peut s’opposer à la mesure d’éloignement dans un délai de 6 jours dès sa notification, par simple déclaration écrite adressée à la commission cantonale de recours en matière administrative. L’opposition n’a pas d’effet suspensif. 2 Toute personne directement touchée par la mesure d’éloignement a le droit d’en solliciter la prolongation auprès de la commission cantonale de recours en matière administrative, au plus tard 4 jours avant l’expiration de la mesure. La prolongation est prononcée pour 30 jours au plus. Depuis le prononcé initial de la mesure, sa durée totale ne peut excéder 90 jours. 3 La commission cantonale de recours en matière administrative dispose pour statuer d’un délai de 4 jours dès réception de l’opposition. En cas de demande de prolongation, elle statue avant l’expiration de la mesure. Son pouvoir d’examen s’étend à l’opportunité. Si elle n’a pas statué à l’échéance du délai, la mesure cesse de déployer ses effets.
+1 La personne éloignée peut s’opposer à la mesure d’éloignement dans un délai de 6 jours dès sa notification, par simple déclaration écrite adressée au Tribunal administratif de première instance(5). L’opposition n’a pas d’effet suspensif. 2 Toute personne directement touchée par la mesure d’éloignement a le droit d’en solliciter la prolongation auprès du Tribunal administratif de première instance (5), au plus tard 4 jours avant l’expiration de la mesure. La prolongation est prononcée pour 30 jours au plus. Depuis le prononcé initial de la mesure, sa durée totale ne peut excéder 90 jours. 3 Le Tribunal administratif de première instance(5) dispose pour statuer d’un délai de 4 jours dès réception de l’opposition. En cas de demande de prolongation, il statue avant l’expiration de la mesure. Son pouvoir d’examen s’étend à l’opportunité. S’il n’a pas statué à l’échéance du délai, la mesure cesse de déployer ses effets.
 
 #### Art. 12(3) Sanctions pénales <a id="art-12"></a>
 
@@ -104,3 +104,4 @@ n.t. : 8, 9, 10
 
 | 4. n.t. : 6/3 | 02.07.2010 | 31.08.2010 |
 |---|---|---|
+| 5. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2, 11/3) | 01.01.2011 | 01.01.2011 |
