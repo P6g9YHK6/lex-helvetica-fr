@@ -4,7 +4,7 @@ nr: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 short: "LVVE"
 link: "https://www.lexfind.ch/fe/de/tol/30909"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -119,7 +119,7 @@ L’huissier répond à titre personnel de toute faute commise dans l’exercice
 
 ### Art. 20 Sanctions pénales et disciplinaires(3) <a id="art-20"></a>
 
-1 Les contrevenants à la présente loi sont passibles de l'amende. (3) 2 Ceux qui ont entravé ou faussé le libre jeu des enchères sont également passibles de l'amende. (3) 3 Les sanctions disciplinaires prévues par la loi sur l’organisation judiciaire, du 22 novembre 1941, sont réservées.
+1 Les contrevenants à la présente loi sont passibles de l'amende. (3) 2 Ceux qui ont entravé ou faussé le libre jeu des enchères sont également passibles de l'amende. (3) 3 Les sanctions disciplinaires prévues par la loi sur la profession d’huissier judiciaire, du 19 mars 2010, sont réservées. (5)
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -148,3 +148,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 | 30.05.2006 |
 | 3. n.t. : 20 (note), 20/1-2 | 17.11.2006 | 27.01.2007 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 18.05.2010 | 18.05.2010 |
+| 5. n.t. : 20/3 | 26.09.2010 | 01.01.2011 |

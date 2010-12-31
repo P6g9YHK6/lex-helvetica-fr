@@ -4,7 +4,7 @@ nr: "J 2 25"
 title: "Loi sur les prestations cantonales accordées aux chômeurs en fin de droit"
 short: "LRMCAS"
 link: "https://www.lexfind.ch/fe/de/tol/31388"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -96,7 +96,7 @@ Ont droit aux prestations d’aide sociale versées par l’Hospice général le
 
 #### Art. 7 Fortune <a id="art-7"></a>
 
-1 Sous déduction des dettes dûment justifiées, sont notamment considérés comme fortune de l'intéressé les éléments suivants, évalués conformément à la loi surl'imposition des personnes physiques, du 27 septembre 2009 :(9) a) les immeubles, quel que soit le lieu de leur situation;
+1 Sous déduction des dettes dûment justifiées, sont notamment considérés comme fortune de l'intéressé les éléments suivants, évalués conformément à la loi surl'imposition des personnes physiques, du 27 septembre 2009 :(10) a) les immeubles, quel que soit le lieu de leur situation;
 
 - b) les valeurs mobilières de toute nature, les mises de fonds, apports et commandites, représentant une part d’intérêt dans une entreprise, une société ou une association;
 - c) les créances hypothécaires et chirographaires;
@@ -105,7 +105,7 @@ Ont droit aux prestations d’aide sociale versées par l’Hospice général le
 - f) l’argent comptant, les dépôts dans les banques et caisses d’épargne, les soldes de comptes courants et tous titres représentant la possession d’une somme d’argent;
 - g) le cheptel, tant mort que vif.
 
-2 Les diminutions et les déductions prévues aux articles 50, lettre e, et 58 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ne sont pas applicables. (9) 3 Les biens dont l’intéressé s’est dessaisi comptent comme s’ils lui appartenaient. 4 Est assimilée à la fortune de l’intéressé celle de son conjoint non séparé de corps ni de fait ou de son partenaire enregistré non séparé de fait et celle des enfants à charge. (8) 5 (8) 6 Les biens grevés d’un usufruit ne sont pas considérés comme fortune ni pour le nu-propriétaire ni pour l’usufruitier. 7 Pour les immeubles ne servant pas d’habitation principale aux intéressés ou les immeubles situés hors du canton ou à l’étranger, la valeur à prendre en compte est la valeur vénale.
+2 Les diminutions et les déductions prévues aux articles 50, lettre e, et 58 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ne sont pas applicables. (10) 3 Les biens dont l’intéressé s’est dessaisi comptent comme s’ils lui appartenaient. 4 Est assimilée à la fortune de l’intéressé celle de son conjoint non séparé de corps ni de fait ou de son partenaire enregistré non séparé de fait et celle des enfants à charge. (8) 5 (8) 6 Les biens grevés d’un usufruit ne sont pas considérés comme fortune ni pour le nu-propriétaire ni pour l’usufruitier. 7 Pour les immeubles ne servant pas d’habitation principale aux intéressés ou les immeubles situés hors du canton ou à l’étranger, la valeur à prendre en compte est la valeur vénale.
 
 #### Art. 8 Demeure personnelle <a id="art-8"></a>
 
@@ -251,7 +251,7 @@ L’allocation d’insertion est destinée à financer, totalement ou partiellem
 
 ### Art. 35(4) Secret de fonction <a id="art-35"></a>
 
-1 Les membres du personnel chargés d’appliquer la présente loi sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(10), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel chargés d’appliquer la présente loi qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration de l’Hospice général, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 5 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 6 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
+1 Les membres du personnel chargés d’appliquer la présente loi sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 Les membres du personnel chargés d’appliquer la présente loi qui sont cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration de l’Hospice général, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue. 4 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (9) 6 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration de l’Hospice général, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 
 ### Art. 36 Ressources <a id="art-36"></a>
 
@@ -263,9 +263,9 @@ Les ressources nécessaires au versement des prestations d’aide sociale et des
 
 1 Si l'intéressé ou son représentant légal s'estime lésé par une décision de l'Hospice général, il peut former opposition, par écrit et dans les 30 jours qui suivent la notification de la décision, auprès du président du conseil d'administration de l'Hospice général. 2 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut être formé recours.
 
-### Art. 38(5) Recours <a id="art-38"></a>
+### Art. 38(12) Recours <a id="art-38"></a>
 
-Si l'intéressé ou son représentant légal s'estime lésé par une décision sur opposition du président du conseil d'administration de l'Hospice général, il peut former recours, par écrit et dans les trente jours qui suivent la notification de la décision sur opposition, auprès du Tribunal cantonal des assurances sociales.
+Si l’intéressé ou son représentant légal s’estime lésé par une décision sur opposition du président du conseil d’administration de l’Hospice général, il peut former recours, par écrit et dans les 30 jours qui suivent la notification de la décision sur opposition, auprès de la chambre des assurances sociales de la Cour de justice.
 
 ### Art. 39 Remise <a id="art-39"></a>
 
@@ -275,7 +275,7 @@ Si l'intéressé ou son représentant légal s'estime lésé par une décision s
 
 ### Art. 40 Evaluation <a id="art-40"></a>
 
-1 Les effets de la présente loi sont évalués tous les cinq ans par une instance extérieure désignée par le Conseil d’Etat. (7) 2 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
+1 Les effets de la présente loi sont évalués tous les 5 ans par une instance extérieure désignée par le Conseil d’Etat. (7) 2 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 
 ### Art. 41 Règlement d’application <a id="art-41"></a>
 
@@ -309,6 +309,8 @@ Modifications :
 
 a. : 7/5
 
-| 9. n.t. : 7/1 phr. 1, 7/2 | 27.09.2009 | 01.01.2010 |
+| 9. n.t. : 35/5 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
-| 10. n.t. : rectification selon 7C/1, B 2 05 (35/1) | 31.08.2010 | 31.08.2010 |
+| 10. n.t. : 7/1 phr. 1, 7/2 | 27.09.2009 | 01.01.2010 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (35/1) | 31.08.2010 | 31.08.2010 |
+| 12. n.t. : 38 | 26.09.2010 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "M 2 50"
 title: "Loi sur la viticulture"
 short: "LVit"
 link: "https://www.lexfind.ch/fe/de/tol/31692"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -199,7 +199,7 @@ L’exécution des décisions est régie par les articles 53 à 56 de la loi sur
 
 ### Art. 33 Dispositions pénales <a id="art-33"></a>
 
-1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au procureur général les infractions aux dispositions pénales fédérales. 2 (2) 3 La confiscation des gains et avantages procurés par l’infraction est réservée.
+1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au Ministère public les infractions aux dispositions pénales fédérales. (5) 2 (2) 3 La confiscation des gains et avantages procurés par l’infraction est réservée.
 
 ## Chapitre VI Dispositions finales et transitoires
 
@@ -232,3 +232,4 @@ n.t. : 2/1, 23/1, 24/1, 25, 27; a. : 5
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3/d) | 11.11.2008 | 11.11.2008 |
 | 4. n.t. : 6/2 | 02.07.2010 | 31.08.2010 |
+| 5. n.t. : 33/1 | 26.09.2010 | 01.01.2011 |

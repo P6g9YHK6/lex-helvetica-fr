@@ -4,7 +4,7 @@ nr: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 short: "LSEC"
 link: "https://www.lexfind.ch/fe/de/tol/30906"
-version_date: "2010-05-18"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Sont dispensés de l'obligation de s'annoncer :
 
 ## Art. 4 Office cantonal de la population <a id="art-4"></a>
 
-1 Le département de la sécurité, de la police et de l’environnement (2), par l'office cantonal de la population, est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
+1 Le département de la sécurité, de la police et de l’environnement (3), par l'office cantonal de la population, est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
 
 - a) de veiller à ce que toutes les personnes concernées remplissent les obligations que leur impose la présente loi;
 - b) de procéder aux contrôles nécessaires;
@@ -92,7 +92,7 @@ Les certificats de domicile, de séjour et professionnels sont personnels; un ce
 - d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 - e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
 
-2 Le département de la sécurité, de la police et de l’environnement (2) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+2 Le département de la sécurité, de la police et de l’environnement (3) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
 
 ## Art. 13 Dispositions d'exécution et émoluments <a id="art-13"></a>
 
@@ -120,4 +120,5 @@ Modifications :
 
 | 1. n.t. : 1/2, 2, 6/3, 11/3 | 03.04.2009 | 03.11.2009 |
 |---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 18.05.2010 | 18.05.2010 |
+| 2. n.t. : 12/3 | 27.08.2009 | 01.01.2011 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 18.05.2010 | 18.05.2010 |

@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -361,7 +361,7 @@ L’université met en place une procédure faisant appel à des personnes exté
 
 ### Art. 43 Voies de droit <a id="art-43"></a>
 
-1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique à l’université. 2 L’université met en place une procédure d’opposition interne à l’égard de toute décision au sens de l’article 4 de la loi sur la procédure administrative, du 12 septembre 1985, avant le recours au Tribunal administratif.
+1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique à l’université. 2 L’université met en place une procédure d’opposition interne à l’égard de toute décision au sens de l’article 4 de la loi sur la procédure administrative, du 12 septembre 1985, avant le recours à la chambre administrative de la Cour de justice(2).
 
 ### Art. 44 Conseil de discipline <a id="art-44"></a>
 
@@ -409,3 +409,4 @@ Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3) | 31.08.2010 | 31.08.2010 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (43/2) | 01.01.2011 | 01.01.2011 |

@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2010-01-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -433,7 +433,7 @@ Congé 1 Le propriétaire de l’immeuble peut être requis par le service comp�
 
 #### Art. 35 Sûretés <a id="art-35"></a>
 
-1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d’application; mention en est faite au registre foncier. 2 Les créances de l’Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d’une hypothèque légale assimilée à celles prévues à l’article 80, alinéa 1, lettre d, chiffre 3°, de la loi d’application du code civil et du code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de l’article 17, alinéa 3, de la valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif.(25) 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
+1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d’application; mention en est faite au registre foncier. 2 Les créances de l’Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d’une hypothèque légale assimilée à celle prévue à l’article 160, alinéa 1, lettre d, chiffre 3, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de l’article 17, alinéa 3, de la valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif.(39) 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
 
 #### Art. 36(35) Recouvrement <a id="art-36"></a>
 
@@ -514,7 +514,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 #### Art. 44(13) Réclamation du locataire <a id="art-44"></a>
 
-1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42 et plus particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25) 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s’il s’y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu’il soit ou non intervenu. 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7. 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours. 5 Si le bail porte sur des locaux commerciaux, les voies de recours sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 56M à 56P de la loi sur l’organisation judiciaire, du 22 novembre 1941.(25)
+1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42 et plus particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25) 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s’il s’y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu’il soit ou non intervenu. 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7. 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours. 5 Si le bail porte sur des locaux commerciaux, les voies de droit sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 88 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(39)
 
 ### Section 2 Autres domaines de protection
 
@@ -524,7 +524,7 @@ Les locataires de logements ou de locaux soumis à la présente loi bénéficien
 
 #### Art. 46 Procédure <a id="art-46"></a>
 
-1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi instituant la commission de conciliation en matière de baux et le Tribunal des baux et loyers, du 4 décembre 1977. 2 Les réclamations adressées à l’administration et leur suite éventuelle ne privent pas leurs auteurs de leur droit à agir devant les autorités judiciaires compétentes.
+1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010, et par les articles 88 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(39) 2 Les réclamations adressées à l’administration et leur suite éventuelle ne privent pas leurs auteurs de leur droit à agir devant les autorités judiciaires compétentes.
 
 #### Art. 47 Bail type <a id="art-47"></a>
 
@@ -566,82 +566,73 @@ Immeubles 1 Les immeubles édifiés antérieurement au 1er janvier 1978, au bén
 
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
-|  | Date | Entrée en |
-|---|---|---|
-| RSG Intitulé | d'adoption | vigueur |
-|  | 04.12.1977 | 01.01.1978 |
+### Date Entrée en RSG Intitulé d'adoption vigueur
+
+04.12.1977 01.01.1978
 
 ### L générale sur le logement et la protection des locataires
 
 Modifications et commentaires:
 
-| 1. n.t. : 48 | 19.05.1978 | 01.07.1978 |
-|---|---|---|
-| 2. n.t. : 25-26 | 18.01.1979 | 03.03.1979 |
-| a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389) | 14.03.1980 | 14.03.1980 |
-| 3. n. : 41/2b 4° | 08.05.1980 | 28.06.1980 |
-| 4. n.t. : 51 | 19.06.1980 | 01.09.1980 |
-| 5. n.t. : 35/2 | 07.05.1981 | 01.01.1982 |
-| 6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2; | 25.06.1981 | 01.08.1981 |
-| n.t. : 16/2, 30, 31 |  |  |
-| 7. n.t. : 37 | 19.03.1982 | 15.05.1982 |
-| 8. n.t. : 29/1, 31/1, 39 | 24.06.1982 | 01.01.1983 |
-| 9. n. : 42/1 phr. 2; | 24.03.1983 | 28.05.1983 |
-| n.t. : 23/2, 24/1c, 24/2, 51/5b; |  |  |
-| a. : 24/3, 51/5c |  |  |
-| b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a) | 10.03.1985 | 30.03.1985 |
-| 10. n. : 26/d, 32A, 37A; n.t. : 27 | 19.04.1985 | 01.06.1985 |
-| 11. n.t. : 23/1a | 20.03.1986 | 24.05.1986 |
-| 12. n. : 23A | 27.11.1986 | 24.01.1987 |
-| c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le |  |  |
-| Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi. |  |  |
-| 13. n.t. : 42/3-7, 43-44 | 05.06.1987 | 01.08.1987 |
-| 14. n.t. : 23 | 23.02.1989 | 22.04.1989 |
-| 15. n.t. : 42/7 | 17.01.1991 | 01.07.1991 |
-| 16. n.t. : 1/3 | 21.06.1991 | 17.08.1991 |
-| 17. n.t. : 23A | 13.09.1991 | 09.11.1991 |
-| 18. n. : 31C/1d-e, 39/3, chap. IIIA, section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B-39C; | 18.06.1992 | 01.10.1992 |
-| n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4, |  |  |
-| 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, |  |  |
-| 39/2, 45, 50; |  |  |
-| a. : 30/4, 31/5, 32 |  |  |
-| 19. n.t. : 13 | 15.10.1992 | 01.01.1994 |
-| 20. n.t. : 3/1-2, 4/1-2, 5 | 11.02.1993 | 17.04.1993 |
-| 21. n. : 23B, 24/1d, 30A; | 13.10.19956 09.12.1995 |
-
-n.t. : 16, 25/a, 26/d, 30/1, 31A
-
-| 22. n.t. : 13 | 20.02.1998 | 25.04.1998 |
-|---|---|---|
-| 23. n. : 15/2, 39A/3; | 11.06.1999 | 01.01.2000 |
-
-n.t. : 5/1d phr. 1, 5/2d; a. : 5/6, 43/4, 44/5
-
-| 24. n.t. : 31C/1a | 22.09.2000 | 01.01.2001 |
-|---|---|---|
-| 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3; | 17.11.2000 | 11.01.2001 |
-
-n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/2-3, 31C/1a, 31C/1e, 34/1, 35/2, 37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45; a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40,
-
-| 26. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A-13B; | 30.08.2001 | 27.10.2001 |
-|---|---|---|
-
-n.t. : 10-11, 12-13, 14; a. : section 5 du chap. II
-
-| 27. n. : chap. IIIB, 39D-39E; n.t. : 37/3 | 30.08.2001 | 27.10.2001 |
-|---|---|---|
-| 28. n. : section 2 du chap. IIA, 14A-14G | 05.10.2001 | 01.12.2001 |
-| 29. n. : 10/2h, 11/4; n.t. : 13/1 | 23.01.2004 | 20.03.2004 |
-| 30. n. : 34/4 | 07.10.2005 | 10.12.2005 |
-| 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; | 17.02.2006 | 29.04.2006 |
-
-n.t. : 14F/1
-
-| 32. n.t. : 4/3 | 20.05.2007 | 19.06.2007 |
-|---|---|---|
-| 33. n.t. : 15/2 | 16.12.2007 | 29.01.2008 |
-| 34. n.t. : 14B/1, 27 | 14.03.2008 | 13.01.2009 |
-| 35. n.t. : 36 | 26.06.2008 | 01.01.2009 |
-| 36. a. : 51/2h, 51/3 | 10.10.2008 | 13.12.2008 |
-| 37. n. : 2A; n.t. : chap. II, 2 | 14.05.2009 | 31.10.2009 |
-| 38. n.t. : 31C/1a | 27.09.2009 | 01.01.2010 |
+| 1. n.t. : 48 | 19.05.1978 01.07.1978 |
+|---|---|
+| 2. n.t. : 25-26 | 18.01.1979 03.03.1979 |
+| a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389) | 14.03.1980 14.03.1980 |
+| 3. n. : 41/2b 4° | 08.05.1980 28.06.1980 |
+| 4. n.t. : 51 | 19.06.1980 01.09.1980 |
+| 5. n.t. : 35/2 | 07.05.1981 01.01.1982 |
+| 6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2; | 25.06.1981 01.08.1981 |
+| n.t. : 16/2, 30, 31 |  |
+| 7. n.t. : 37 | 19.03.1982 15.05.1982 |
+| 8. n.t. : 29/1, 31/1, 39 | 24.06.1982 01.01.1983 |
+| 9. n. : 42/1 phr. 2; | 24.03.1983 28.05.1983 |
+| n.t. : 23/2, 24/1c, 24/2, 51/5b; |  |
+| a. : 24/3, 51/5c |  |
+| b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a) | 10.03.1985 30.03.1985 |
+| 10. n. : 26/d, 32A, 37A; n.t. : 27 | 19.04.1985 01.06.1985 |
+| 11. n.t. : 23/1a | 20.03.1986 24.05.1986 |
+| 12. n. : 23A | 27.11.1986 24.01.1987 |
+| c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le |  |
+| Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article |  |
+| 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi. |  |
+| 13. n.t. : 42/3-7, 43-44 | 05.06.1987 01.08.1987 |
+| 14. n.t. : 23 | 23.02.1989 22.04.1989 |
+| 15. n.t. : 42/7 | 17.01.1991 01.07.1991 |
+| 16. n.t. : 1/3 | 21.06.1991 17.08.1991 |
+| 17. n.t. : 23A | 13.09.1991 09.11.1991 |
+| 18. n. : 31C/1d-e, 39/3, chap. IIIA, section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B-39C; | 18.06.1992 01.10.1992 |
+| n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4, |  |
+| 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, |  |
+| 39/2, 45, 50; |  |
+| a. : 30/4, 31/5, 32 |  |
+| 19. n.t. : 13 | 15.10.1992 01.01.1994 |
+| 20. n.t. : 3/1-2, 4/1-2, 5 | 11.02.1993 17.04.1993 |
+| 21. n. : 23B, 24/1d, 30A; | 13.10.1995 09.12.1995 |
+| n.t. : 16, 25/a, 26/d, 30/1, 31A |  |
+| 22. n.t. : 13 | 20.02.1998 25.04.1998 |
+| 23. n. : 15/2, 39A/3; | 11.06.1999 01.01.2000 |
+| n.t. : 5/1d phr. 1, 5/2d; |  |
+| a. : 5/6, 43/4, 44/5 |  |
+| 24. n.t. : 31C/1a | 22.09.2000 01.01.2001 |
+| 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3; | 17.11.2000 11.01.2001 |
+| n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/2-3, |  |
+| 31C/1a, 31C/1e, 34/1, 35/2, |  |
+| 37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45; |  |
+| a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40, |  |
+| 26. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A-13B; | 30.08.2001 27.10.2001 |
+| n.t. : 10-11, 12-13, 14; |  |
+| a. : section 5 du chap. II |  |
+| 27. n. : chap. IIIB, 39D-39E; n.t. : 37/3 | 30.08.2001 27.10.2001 |
+| 28. n. : section 2 du chap. IIA, 14A-14G | 05.10.2001 01.12.2001 |
+| 29. n. : 10/2h, 11/4; n.t. : 13/1 | 23.01.2004 20.03.2004 |
+| 30. n. : 34/4 | 07.10.2005 10.12.2005 |
+| 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; | 17.02.2006 29.04.2006 |
+| n.t. : 14F/1 |  |
+| 32. n.t. : 4/3 | 20.05.2007 19.06.2007 |
+| 33. n.t. : 15/2 | 16.12.2007 29.01.2008 |
+| 34. n.t. : 14B/1, 27 | 14.03.2008 13.01.2009 |
+| 35. n.t. : 36 | 26.06.2008 01.01.2009 |
+| 36. a. : 51/2h, 51/3 | 10.10.2008 13.12.2008 |
+| 37. n. : 2A; n.t. : chap. II, 2 | 14.05.2009 31.10.2009 |
+| 38. n.t. : 31C/1a | 27.09.2009 01.01.2010 |
+| 39. n.t. : 35/2, 44/5, 46/1 | 28.11.2010 01.01.2011 |

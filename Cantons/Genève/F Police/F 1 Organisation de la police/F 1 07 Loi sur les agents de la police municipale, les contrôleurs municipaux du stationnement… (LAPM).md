@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2010-08-31"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -74,9 +74,9 @@ Le Conseil d'Etat fixe en accord avec les communes :
 
 ### Art. 11 Contrôle d'identité et fouille sommaire de sécurité <a id="art-11"></a>
 
-1 Les agents de la police municipale sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des compétences qui leur sont attribuées. 2 Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. 3 Les agents de la police municipale peuvent procéder à une fouille sommaire de la personne interpellée, si cela s'avère indispensable à la sécurité. 4 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957. 5 Les articles 114A et 114B du code de procédure pénale s'appliquent par analogie.
+1 Les agents de la police municipale sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des compétences qui leur sont attribuées. 2 Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. 3 Les agents de la police municipale peuvent procéder à une fouille sommaire de la personne interpellée, si cela s'avère indispensable à la sécurité. 4 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957. 5 L’article 22D de la loi sur la police, du 26 octobre 1957, s’applique par analogie. (1)
 
-### Art. 12(1) Commission consultative de sécurité municipale <a id="art-12"></a>
+### Art. 12(2) Commission consultative de sécurité municipale <a id="art-12"></a>
 
 1 Le Conseil d'Etat nomme une commission, composée de représentants du département, de l'Association des communes genevoises et de la Ville de Genève, compétente pour formuler des propositions sur l'application de la présente loi et ses dispositions d'exécution, en particulier la coordination entre les services cantonaux et les agents de la police municipale. 2 Les membres de la commission ne sont pas rémunérés par l’Etat de Genève. 3 Le secrétariat de la commission est assuré par l'Association des communes genevoises.
 
@@ -106,7 +106,7 @@ Le Conseil d'Etat fixe en accord avec les communes les conditions et modalités 
 
 ### Art. 18 Procédure ordinaire en matière d'amendes d'ordre <a id="art-18"></a>
 
-1 Les formules relatives aux amendes d'ordre et aux contraventions doivent mentionner les modalités de contestation. 2 Si le contrevenant ne paie pas l'amende d'ordre, l'engagement de la procédure ordinaire est de la compétence du service des contraventions, qui procède alors au recouvrement, à moins que le Conseil d'Etat ne délègue en tout ou partie ces tâches aux communes, avec l'accord de ces dernières, pour les amendes d'ordre infligées par leurs agents. Cette délégation peut être temporaire. Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Les formules relatives aux amendes d'ordre et aux contraventions doivent mentionner les modalités de contestation. 2 Si le contrevenant ne paie pas l'amende d'ordre, l'engagement de la procédure ordinaire est de la compétence du service des contraventions, qui procède alors au recouvrement, à moins que le Conseil d'Etat ne délègue en tout ou partie ces tâches aux communes, avec l'accord de ces dernières, pour les amendes d'ordre infligées par leurs agents. Cette délégation peut être temporaire. L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(1)
 
 ### Art. 19 Règlements <a id="art-19"></a>
 
@@ -129,7 +129,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes
 
-Modification :
+Modifications :
 
-| 1. n.t. : 12 | 02.07.2010 | 31.08.2010 |
+| 1. n.t. : 11/5, 18/2 phr. 3 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
+| 2. n.t. : 12 | 02.07.2010 | 31.08.2010 |

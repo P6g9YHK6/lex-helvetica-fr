@@ -4,7 +4,7 @@ nr: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 short: "LCRCT"
 link: "https://www.lexfind.ch/fe/de/tol/31218"
-version_date: "2008-07-01"
+version_date: "2011-01-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Les compétences de la chambre s’étendent à toutes les entreprises soumises 
 
 1 La chambre est composée :
 
-- a) d’un président et son suppléant, juges ou anciens juges à la Cour de justice, juges ou anciens juges au Tribunal administratif, professeurs de droit à l’Université, ou ayant des qualifications équivalentes, élus par le Grand Conseil après consultation des partenaires sociaux;
+- a) d’un président et son suppléant, juges ou anciens juges à la Cour de justice, (6) professeurs de droit à l’Université, ou ayant des qualifications équivalentes, élus par le Grand Conseil après consultation des partenaires sociaux;
 - b) de 4 juges assesseurs (2 employeurs et 2 salariés) et de leurs suppléants (8 employeurs et 8 salariés) nommés par les juges prud’hommes.
 
 2 Le président est assisté d’un fonctionnaire du greffe de la chambre pour tenir le procès-verbal.
@@ -53,7 +53,7 @@ Les compétences de la chambre s’étendent à toutes les entreprises soumises 
 1 Tous les 6 ans, au début de chaque législature prud’homale, le Grand Conseil élit le président de la chambre et son suppléant. Les juges de la Cour de justice peuvent suppléer ces derniers en cas de besoin. 2 Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
 
 - a) aussitôt après la prestation de serment qui suit leur élection, les juges prud’hommes employeurs et salariés sont réunis en assemblées générales distinctes par les soins du greffe de la juridiction des prud’hommes;
-- b) chacune des ces assemblées désigne en son sein, parmi les juges prud’hommes éligibles à la Cour d’appel, et à la majorité relative, 2 titulaires et 8 suppléants. L’ordre des suppléants est donné par le nombre de voix obtenues par chaque candidat et, en cas d’égalité de suffrages, par l’âge;
+- b) chacune des ces assemblées désigne en son sein, parmi les juges prud’hommes éligibles à la chambre des prud’hommes de la Cour de justice (6), et à la majorité relative, 2 titulaires et 8 suppléants. L’ordre des suppléants est donné par le nombre de voix obtenues par chaque candidat et, en cas d’égalité de suffrages, par l’âge;
 - c) les suppléants remplacent dans l’ordre de leur nomination les titulaires en cas d’absences (notamment maladie, vacances, récusation motivée) annoncées à la chambre en temps utile;
 - d) si, dans l’intervalle des élections de prud’hommes le nombre de postes vacants de juges assesseurs et de suppléants atteint la moitié du chiffre total pour les employeurs, ou pour les salariés, une assemblée générale doit être convoquée afin de pourvoir aux remplacements.
 
@@ -74,11 +74,11 @@ Les fonctions de juge assesseur de la chambre prennent fin simultanément à cel
 - e) s’il y a procès civil pendant entre lui et l’une des parties, son conjoint ou son partenaire enregistré; (3)
 - f) s’il a donné son avis dans l’affaire.
 
-2 Tout juge qui a connaissance d’une cause de récusation sur sa personne est tenu de la déclarer à la chambre qui décide s’il doit s’abstenir. 3 Au surplus, les articles 85, 88, 90 à 92, 96, 97 et 100 de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont également applicables. 4 Le président indique aux parties, au début de l’audience, les noms de juges appelés à siéger. 5 La demande de récusation est jugée immédiatement à huis clos en l’absence du juge dont la récusation est demandée. 6 Les demandes de récusation dirigées simultanément contre tous les juges de la chambre ou une majorité d’entre eux sont jugées par le Conseil supérieur de la magistrature.
+2 Tout juge qui a connaissance d’une cause de récusation sur sa personne est tenu de la déclarer à la chambre qui décide s’il doit s’abstenir. 3 Au surplus, les articles 47 à 51 du code de procédure civile suisse sont également applicables. (5) 4 Le président indique aux parties, au début de l’audience, les noms de juges appelés à siéger. 5 La demande de récusation est jugée immédiatement à huis clos en l’absence du juge dont la récusation est demandée. 6 Les demandes de récusation dirigées simultanément contre tous les juges de la chambre ou une majorité d’entre eux sont jugées par le Conseil supérieur de la magistrature.
 
-### Art. 7(1) Greffe de la chambre <a id="art-7"></a>
+### Art. 7(5) Greffe de la chambre <a id="art-7"></a>
 
-Le greffe de la chambre est organisé conformément à la loi sur l’inspection et les relations du travail, du 12 mars 2004.
+Le greffe de la chambre est assuré par celui de la juridiction des prud’hommes.
 
 ## Chapitre II Conciliation, jugement et arbitrage
 
@@ -88,11 +88,11 @@ Le greffe de la chambre est organisé conformément à la loi sur l’inspection
 
 ### Art. 9 Instance de jugement <a id="art-9"></a>
 
-1 La chambre est de plein droit compétente pour juger tout litige relatif à l’interprétation ou à l’application d’une convention collective de travail à la demande des parties contractantes ou de l’une d’entre elles. 2 Cette compétence s’étend également aux litiges entre les parties à une convention collective de travail, et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune). 3 La chambre est également compétente pour trancher tout litige qui lui est soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail. 4 La chambre applique, par analogie, la procédure prévue par la loi sur la juridiction des prud’hommes. Elle peut prendre des mesures provisionnelles. 5 L’arrêt de la chambre est exécutoire sous réserve de recours au Tribunal fédéral. 6 Est réservée la compétence des tribunaux arbitraux privés institués par les conventions collectives de travail.
+1 La chambre est de plein droit compétente pour juger tout litige relatif à l’interprétation ou à l’application d’une convention collective de travail à la demande des parties contractantes ou de l’une d’entre elles. 2 Cette compétence s’étend également aux litiges entre les parties à une convention collective de travail, et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune). 3 La chambre est également compétente pour trancher tout litige qui lui est soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail. 4 (5) 5 L’arrêt de la chambre est exécutoire sous réserve de recours au Tribunal fédéral. 6 Est réservée la compétence des tribunaux arbitraux privés institués par les conventions collectives de travail.
 
 ### Art. 10 Instance d’arbitrage <a id="art-10"></a>
 
-1 La chambre peut statuer comme Tribunal arbitral public sur tout litige qui lui est soumis d’entente entre les parties. 2 La procédure est déterminée par accord entre les parties ou, à défaut d’accord, par le président. La chambre peut prendre des mesures provisionnelles. 3 Le concordat intercantonal sur l’arbitrage du 27 mars 1969 n’est pas applicable. 4 La sentence de la chambre est exécutoire comme un jugement. Elle n’est pas susceptible de recours sur le plan cantonal.
+1 La chambre peut statuer comme Tribunal arbitral public sur tout litige qui lui est soumis d’entente entre les parties. 2 La procédure est déterminée par accord entre les parties ou, à défaut d’accord, par le président. La chambre peut prendre des mesures provisionnelles.
 
 ## Chapitre III Dispositions particulières
 
@@ -102,7 +102,7 @@ Les débats devant la chambre, en tant qu’instance de conciliation, ont lieu �
 
 ### Art. 12 Interdiction de médiatisation et de mesures de combat <a id="art-12"></a>
 
-1 Jusqu’à la fin de la procédure de conciliation, les parties doivent s’abstenir de toute médiatisation et de toutes mesures de combat telles que suspension générale ou partielle du travail, grève, lock-out, boycottage. 2 Celui qui enfreint l’interdiction statuée à l’alinéa premier sera puni d’une amende de 5 000 F au plus. (2) 3 La chambre prononce l'amende.(2) 4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (2)
+1 Jusqu’à la fin de la procédure de conciliation, les parties doivent s’abstenir de toute médiatisation et de toutes mesures de combat telles que suspension générale ou partielle du travail, grève, lock-out, boycottage. 2 Celui qui enfreint l’interdiction statuée à l’alinéa premier sera puni d’une amende de 5 000 F au plus. (2) 3 La chambre prononce l'amende.(2) 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 ### Art. 13 Information du public <a id="art-13"></a>
 
@@ -122,11 +122,11 @@ Les personnes désignées à l’article 3 de la présente loi, ainsi que le mé
 
 ### Art. 17 Indemnités <a id="art-17"></a>
 
-Les membres de la chambre reçoivent des jetons de présence suivant, par analogie, le tarif fixé par le Conseil d’Etat pour les juges prud’hommes, respectivement les présidents de la Cour d’appel.
+Les membres de la chambre reçoivent des jetons de présence suivant, par analogie, le tarif fixé par le Conseil d’Etat pour les juges prud’hommes, respectivement les présidents de la chambre des prud’hommes de la Cour de justice(6).
 
 ### Art. 18(2) Citation à comparaître <a id="art-18"></a>
 
-1 Les personnes citées par la chambre sont tenues de prendre part aux débats et de fournir tous renseignements. 2 En cas d’infraction à l'alinéa premier, elles sont passibles d’une amende de 5 000 F au plus. 3 La chambre prononce l'amende. 4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+1 Les personnes citées par la chambre sont tenues de prendre part aux débats et de fournir tous renseignements. 2 En cas d’infraction à l'alinéa premier, elles sont passibles d’une amende de 5 000 F au plus. 3 La chambre prononce l'amende. 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -158,3 +158,6 @@ Modifications :
 |---|---|---|
 | 2. n. : 12/3-4; n.t. : 12/2, 18 | 17.11.2006 | 27.01.2007 |
 | 3. n.t. : 6/1b, 6/1d, 6/1e | 24.01.2008 | 01.07.2008 |
+| 4. n.t. : 12/4, 18/4 | 27.08.2009 | 01.01.2011 |
+| 5. n.t. : 6/3, 7; a. : 9/4, 10/3, 10/4 | 28.11.2010 | 01.01.2011 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (3/1a, 4/2b, 17) | 01.01.2011 | 01.01.2011 |
