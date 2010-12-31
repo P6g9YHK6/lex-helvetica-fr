@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -33,4 +33,5 @@
 | [0.732.933.62](0.732.933.62%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20des%20%C3%89tats-Unis%20d%27Am%C3%A9rique%E2%80%A6%20%28avec%20m%C3%A9morandum%20et%20annexes%29.md) | Accord de coopération du 31 octobre 1997 entre le Conseil fédéral suisse et le Gouvernement des États-Unis d'Amérique sur l'utilisation pacifique de l'énergie nucléaire (avec mémorandum et annexes) |  | 1998-06-23 | 1998-06-23 ([RO 2003 3203](https://fedlex.data.admin.ch/eli/oc/2003/434)) |
 | [0.732.934.9](0.732.934.9%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20pour%20l%27utilisation%E2%80%A6%20%281988%29.md) | Accord de coopération du 5 décembre 1988 entre le Conseil fédéral suisse et le Gouvernement de la République française pour l'utilisation de l'énergie nucléaire à des fins pacifiques (avec annexes et échange de lettres) |  | 1990-12-01 | 1990-12-01 ([RO 1990 1814](https://fedlex.data.admin.ch/eli/oc/1990/1814_1814_1814)) |
 | [0.732.934.93](0.732.934.93%20%C3%89change%20de%20lettres%20avec%20la%20France%20relatif%20%C3%A0%20la%20cr%C3%A9ation%20d%27une%20%C2%ABCommission%20mixte%20franco-suisse%E2%80%A6%20%281989%29.md) | Échange de lettres du 30 novembre 1989 entre la Suisse et la France relatif à la création d'une «Commission mixte franco-suisse de sûreté nucléaire» |  | 1989-11-30 | 1989-11-30 ([RO 1990 246](https://fedlex.data.admin.ch/eli/oc/1990/246_246_246)) |
+| [0.732.971.4](0.732.971.4%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20de%20la%20Su%C3%A8de%20pour%20l%27utilisation%20de%20l%27%C3%A9nergie%20atomique%E2%80%A6%20%282010%29.md) | Accord du 6 décembre 2010 de coopération entre le Conseil fédéral suisse et le Gouvernement de la Suède pour l'utilisation de l'énergie atomique à des fins pacifiques |  | 2011-01-01 | 2011-01-01 ([RO 2011 85](https://fedlex.data.admin.ch/eli/oc/2011/15)) |
 | [0.732.977.2](0.732.977.2%20Accord%20avec%20le%20Gouvernement%20de%20l%27Union%20des%20R%C3%A9publiques%20socialistes%20sovi%C3%A9tiques%20pour%E2%80%A6%20%281990%29.md) | Accord du 6 avril 1990 entre le Conseil fédéral suisse et le Gouvernement de l'Union des Républiques socialistes soviétiques pour la coopération dans l'utilisation pacifique de l'énergie nucléaire |  | 1990-04-18 | 1990-04-18 ([RO 1990 1761](https://fedlex.data.admin.ch/eli/oc/1990/1761_1761_1761)) |
