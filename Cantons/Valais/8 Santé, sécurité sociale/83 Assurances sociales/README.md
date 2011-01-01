@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Domaines
 
@@ -30,8 +30,6 @@
 | [832.106](832.106%20Arr%C3%AAt%C3%A9%20concernant%20l%27affiliation%20obligatoire%20%C3%A0%20l%27assurance-maladie%20de%20certaines%20cat%C3%A9gories%E2%80%A6.md) | Arrêté concernant l'affiliation obligatoire à l'assurance-maladie de certaines catégories d'étrangers |  | 1994-03-02 | 1994-03-02 |
 | [832.107](832.107%20Arr%C3%AAt%C3%A9%20fixant%20les%20dispositions%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20modifiant%20le%20premier%20titre%20de%20la%20loi%E2%80%A6.md) | Arrêté fixant les dispositions d'exécution de la loi fédérale modifiant le premier titre de la loi sur l'assurance en cas de maladie et d'accidents |  | 1986-12-17 | 1986-12-17 |
 | [832.108](832.108%20Ordonnance%20d%27application%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%20de%20prestations%E2%80%A6.md) | Ordonnance d'application sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire |  | 2005-07-04 | 2010-01-01 |
-| [832.2](832.2%20D%C3%A9cret%20concernant%20le%20financement%20des%20soins%20de%20longue%20dur%C3%A9e.md) | Décret concernant le financement des soins de longue durée |  | 2011-01-01 | 2011-01-01 |
-| [832.20](832.20%20Ordonnance%20concernant%20le%20financement%20des%20soins%20de%20longue%20dur%C3%A9e.md) | Ordonnance concernant le financement des soins de longue durée |  | 2011-01-01 | 2011-01-01 |
 | [832.201](832.201%20Arr%C3%AAt%C3%A9%20fixant%20les%20contributions%20de%20l%E2%80%99assurance%20obligatoire%20des%20soins%20pour%20la%20mise%20en%20%C5%93uvre%E2%80%A6.md) | Arrêté fixant les contributions de l’assurance obligatoire des soins pour la mise en œuvre du nouveau régime de financement des soins --> 805.101 |  | 2011-01-01 | 2011-01-01 |
 | [832.202](832.202%20Arr%C3%AAt%C3%A9%20fixant%20les%20co%C3%BBts%20facturables%20et%20les%20contributions%20r%C3%A9siduelles%20des%20pouvoirs%20publics%20pour%E2%80%A6.md) | Arrêté fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les établissements médico-sociaux, les lits d’attente hospitaliers, les structures des soins de jour ou de nuit, les centres médico-sociaux et les infirmières et infirmiers indépendants --> 805.102 |  | 2011-01-01 | 2011-01-01 |
 | [832.310](832.310%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20l%27inscription%20du%20poids%E2%80%A6.md) | Arrêté concernant l'application des prescriptions fédérales relatives à l'inscription du poids sur les gros colis destinés à être transportés par bateau |  | 1936-08-25 | 1936-08-25 |
