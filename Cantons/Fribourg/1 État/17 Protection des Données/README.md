@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -14,4 +14,3 @@
 | [17.53](17.53%20R%C3%A8glement%20du%20Tribunal%20cantonal%20sur%20l%27information%20du%20public%20en%20mati%C3%A8re%20judiciaire%20%28RTCInf%29.md) | Règlement du Tribunal cantonal sur l'information du public en matière judiciaire | RTCInf | 2001-07-01 | 2008-02-01 ([FR 2011_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/17/pdf_file)) |
 | [17.54](17.54%20Ordonnance%20sur%20l%27acc%C3%A8s%20aux%20documents%20%28OAD%29.md) | Ordonnance sur l'accès aux documents | OAD | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
 | [17.55](17.55%20R%C3%A8glement%20provisoire%20sur%20la%20chronique%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20au%20sein%20du%20Tribunal%20cantonal.md) | Règlement provisoire sur la chronique judiciaire en matière pénale au sein du Tribunal cantonal |  | 2011-01-01 | 2011-01-01 |
-| [17.57](17.57%20Ordonnance%20sur%20l%27acc%C3%A8s%20aux%20documents%20%28OAD%29.md) | Ordonnance sur l'accès aux documents | OAD | 2011-01-01 | 2011-01-01 |
