@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
+![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
 
 ## Actes
 
@@ -60,3 +60,4 @@
 | [0.362.380.042](0.362.380.042%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 30 janvier 2009 entre la Suisse et la Communauté européenne concernant la reprise de la directive 2008/115/CE du Parlement européen et du Conseil du 16 décembre 2008 relative aux normes et procédures communes applicables dans les États membres au retour des ressortissants de pays tiers en séjour irrégulier (Développement de l'acquis Schengen) |  | 2010-10-13 | 2010-10-13 ([RO 2010 5925](https://fedlex.data.admin.ch/eli/oc/2010/848)) |
 | [0.362.380.043](0.362.380.043%20%C3%89change%20de%20notes%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20concernant%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 30 juin 2008 entre la Suisse et la Communauté européenne concernant la reprise du règlement (CE) n<sup>o</sup> 380/2008 modifiant le règlement (CE) n<sup>o</sup> 1030/2002 établissant un modèle uniforme de titre de séjour pour les ressortissants de pays tiers (Développement de l'acquis Schengen) |  | 2010-10-13 | 2010-10-13 ([RO 2011 175](https://fedlex.data.admin.ch/eli/oc/2011/25)) |
 | [0.362.380.046](0.362.380.046%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 15 décembre 2010 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) no 1091/2010 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa (Développement de l'acquis Schengen) |  | 2010-12-15 | 2010-12-15 ([RO 2011 337](https://fedlex.data.admin.ch/eli/oc/2011/51)) |
+| [0.362.380.047](0.362.380.047%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 4 janvier 2011 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1211/2010 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa (Développement de l'acquis Schengen) |  | 2011-01-04 | 2011-01-04 ([RO 2011 525](https://fedlex.data.admin.ch/eli/oc/2011/77)) |
