@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [642.11](642.11%20Loi%20sur%20les%20imp%C3%B4ts%20directs%20cantonaux%20%28LI%29.md) | Loi sur les impôts directs cantonaux | LI | 2006-01-01 | 2011-01-01 |
 | [642.11.1](642.11.1%20R%C3%A8glement%20relatif%20%C3%A0%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20pr%C3%A9vue%20par%20l%27article%2015%20de%20la%20loi%E2%80%A6%20%28RILI%29.md) | Règlement relatif à l'imposition d'après la dépense prévue par l'article 15 de la loi du 4 juillet 2000 sur les impôts directs cantonaux | RILI | 2001-01-01 | 2007-01-01 |
 | [642.11.2](642.11.2%20R%C3%A8glement%20sur%20la%20d%C3%A9duction%20des%20frais%20relatifs%20aux%20immeubles%20priv%C3%A9s%20%28RDFIP%29.md) | Règlement sur la déduction des frais relatifs aux immeubles privés | RDFIP | 2001-01-01 | 2001-01-01 |
-| [642.11.3](642.11.3%20R%C3%A8glement%20rempla%C3%A7ant%20provisoirement%20le%20r%C3%A8glement%20sur%20l%27imposition%20de%20la%20famille%20--%20642.11.3.0%20%28RIFam%29%20%282006%29.md) | Règlement remplaçant provisoirement le règlement du 11 décembre 2000 sur l'imposition de la famille --> 642.11.3.0 | RIFam | 2006-01-01 | 2009-01-01 |
 | [642.11.3](642.11.3%20R%C3%A8glement%20sur%20l%27imposition%20de%20la%20famille%20%28RIFam%29.md) | Règlement sur l'imposition de la famille | RIFam | 2011-01-01 | 2011-01-01 |
 | [642.11.3.0](642.11.3.0%20R%C3%A8glement%20rempla%C3%A7ant%20provisoirement%20le%20r%C3%A8glement%20sur%20l%27imposition%20de%20la%20famille%20%28RIFam%29.md) | Règlement remplaçant provisoirement le règlement du 11 décembre 2000 sur l'imposition de la famille | RIFam | 2009-01-01 | 2009-01-01 |
 | [642.11.4](642.11.4%20R%C3%A8glement%20sur%20la%20d%C3%A9duction%20en%20mati%C3%A8re%20d%27assurances%20et%20d%27int%C3%A9r%C3%AAts%20de%20capitaux%20d%27%C3%A9pargne%20%28RDACE%29.md) | Règlement sur la déduction en matière d'assurances et d'intérêts de capitaux d'épargne | RDACE | 2001-01-01 | 2001-01-01 |
