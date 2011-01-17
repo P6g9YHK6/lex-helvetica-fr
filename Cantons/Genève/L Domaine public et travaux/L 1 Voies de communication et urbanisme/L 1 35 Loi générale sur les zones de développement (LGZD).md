@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2010-08-05"
+version_date: "2011-01-18"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -29,7 +29,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 1 La délivrance d’autorisations de construire selon les normes d’une zone de développement est subordonnée, sous réserve des demandes portant sur des objets de peu d’importance ou provisoires, à l’approbation préalable par le Conseil d’Etat :
 
 - a) d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
-- b) des conditions particulières applicables au projet, conformément aux articles 4 et 5.
+- b) des conditions particulières applicables au projet, conformément aux articles 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de développement de la 5e zone résidentielle.(30)
 
 2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de quartier :
 
@@ -194,3 +194,4 @@ n.t. : (d. : 6/11 >> 6/13), 6/4-12
 | 27. n. : 2/3, 12/3; n.t. : 2/2 | 18.09.2009 | 24.11.2009 |
 | 28. n. : 3/1f; n.t. : 3/5 | 07.03.2010 | 05.08.2010 |
 | 29. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12) | 18.05.2010 | 18.05.2010 |
+| 30. n.t. : 2/1b | 19.11.2010 | 18.01.2011 |
