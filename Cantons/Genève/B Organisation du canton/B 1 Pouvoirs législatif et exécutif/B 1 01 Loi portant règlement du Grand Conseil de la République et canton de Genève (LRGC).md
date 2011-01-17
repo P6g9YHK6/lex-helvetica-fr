@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2011-01-01"
+version_date: "2011-01-18"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -252,13 +252,13 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 #### Art. 29A(22) Registre des liens d’intérêts <a id="art-29a"></a>
 
-1 Le bureau du Grand Conseil établit un registre des intérêts liant le député, registre que chacun peut consulter. 2 Au début de chaque législature, le bureau du Grand Conseil porte pour chaque député, dans un registre, la liste de ses intérêts établie selon les indications suivantes :
+1 Le bureau du Grand Conseil établit un registre des liens d’intérêts des députés, registre que chacun peut consulter sur les fiches signalétiques des députés publiées sur le site Internet du Grand Conseil.(93) 2 Au début de chaque législature, le bureau du Grand Conseil porte pour chaque député, dans un registre, la liste de ses intérêts établie selon les indications suivantes :
 
 - a) sa formation professionnelle et son activité actuelle;
 - b) les fonctions permanentes qu’il assume au sein d’organes de direction et de surveillance de fondations, de sociétés, d’établissements, de syndicats, d’associations, de groupes de pression ou de groupes d’intérêts importants, suisses ou étrangers, de droit privé ou de droit public;(29)
 - c) les fonctions qu’il occupe au sein de commissions extraparlementaires ou d’autres organes de la Confédération, du canton et des communes.
 
-3 Les indications contenues dans le registre sont publiées dans le Mémorial du Grand Conseil la première année de la législature. 4 Les modifications intervenues sont indiquées par chaque député au début de chaque année civile. Ces modifications sont portées par le bureau du Grand Conseil dans le registre et publiées annuellement. 5 Le bureau du Grand Conseil veille au respect de cette disposition. Il procède à la vérification de liste des intérêts et peut sommer les députés de se faire inscrire au registre. (83)
+3 Les indications contenues dans le registre sont publiées dans le Mémorial du Grand Conseil la première année de la législature. 4 Les modifications intervenues sont indiquées par chaque député en tout temps, mais au plus tard au début de chaque année civile. Ces modifications sont portées par le bureau du Grand Conseil dans le registre, sur Internet, et sont publiées annuellement dans le Mémorial.(93) 5 Le bureau du Grand Conseil veille au respect de ces dispositions. Il peut sommer les députés de faire inscrire ou de mettre à jour leurs liens d’intérêts. (93)
 
 #### Art. 30 Election <a id="art-30"></a>
 
@@ -369,7 +369,7 @@ Mode de procéder 1 Sur les listes de présentation transmises par le Conseil d�
 
 #### Art. 42 Mémorial <a id="art-42"></a>
 
-Publication 1 Le bureau du Grand Conseil est chargé de faire publier le « Mémorial des séances du Grand Conseil ». 2 La convention passée par le bureau avec l’imprimerie est établie pour la durée de la législature. 3 Le public peut s’abonner au Mémorial. 4 Le Mémorial est également reproduit sur le site internet de l’Etat. (47)
+Publication 1 Le bureau du Grand Conseil est chargé de faire publier le « Mémorial des séances du Grand Conseil ». 2 La convention passée par le bureau avec l’imprimerie est établie pour la durée de la législature. 3 Le public peut s’abonner au Mémorial. 4 Le Mémorial est reproduit sur le site Internet du Grand Conseil. (93)
 
 #### Art. 43 Contenu <a id="art-43"></a>
 
@@ -388,11 +388,11 @@ Le Mémorial contient notamment :
 
 #### Art. 44 Mémorialiste <a id="art-44"></a>
 
-1 Le mémorialiste est chargé de la rédaction du Mémorial des séances du Grand Conseil. 2 Il est seul autorisé à enregistrer, par un procédé de son choix et sous sa responsabilité, les débats du Grand Conseil. 3 Le mémorialiste soumet à chaque orateur le texte dactylographié de ses interventions et lui fixe un délai de 3 jours ouvrables pour en modifier éventuellement le style, à l’exclusion du fond. 4 Il est tenu de reproduire exactement au Mémorial les idées émises dans les discours; il ne doit ni les modifier ni les interpréter, même sur demande de l’intéressé.
+1 Le mémorialiste est chargé de la rédaction du Mémorial des séances du Grand Conseil. 2 Les séances du Grand Conseil sont enregistrées par le mémorialiste en vue de leur retranscription. (93) 3 Le mémorialiste soumet à chaque orateur le texte de ses interventions et lui fixe un délai de 3 jours ouvrables pour en modifier éventuellement le style, à l'exclusion du fond. Après ce délai, les interventions peuvent être publiées en ligne sur le site Internet du Grand Conseil.(93) 4 Il est tenu de reproduire exactement au Mémorial les idées émises dans les discours; il ne doit ni les modifier ni les interpréter, même sur demande de l’intéressé.
 
-#### Art. 45 Communication du texte des interventions <a id="art-45"></a>
+#### Art. 45(93) Diffusion et archives <a id="art-45"></a>
 
-1 Les députés et les conseillers d’Etat ont la faculté de prendre connaissance, auprès du mémorialiste, du manuscrit définitif du Mémorial avant sa sortie de presse. 2 Avant la publication du Mémorial, le mémorialiste n’est autorisé à communiquer le texte définitif des interventions à des tiers qu’avec l’autorisation de l’auteur.
+1 Les séances du Grand Conseil sont retransmises en direct sur le site Internet du Grand Conseil. 2 Les séances enregistrées peuvent être rendues accessibles au public sur le site Internet du Grand Conseil. 3 Dans tous les cas, le Grand Conseil reste propriétaire du son et des images et du droit qui leur est associé. Les demandes d’autorisation d’utilisation des images doivent être adressées au bureau du Grand Conseil qui peut déléguer la compétence de décision au président du Grand Conseil ou au sautier.
 
 #### Chapitre XIA(26) Information des députés et du public
 
@@ -1194,6 +1194,10 @@ L’autorité qui a désigné un mandataire en assume les frais.
 
 Les décisions prises ultérieurement par les autorités judiciaires au sujet de ce recours sont communiquées comme indiqué à l’article 177A.
 
+#### Art. 177G(93) Publication des décisions <a id="art-177g"></a>
+
+Le Grand Conseil publie sur son site Internet les décisions de l’autorité judiciaire pour les recours qui le concernent.
+
 #### Art. 178 Registres <a id="art-178"></a>
 
 1 Les registres du Grand Conseil sont constitués :
@@ -1364,11 +1368,11 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’économie composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, qui relèvent des activités économiques et touchant notamment les problèmes de l’industrie, du commerce, du travail et de l’emploi.
 
-#### Section 3 Commission de l’enseignement, de l’éducation et de la culture (73)
+#### Section 3 Commission de l’enseignement, de l’éducation, de la culture et du sport (94)
 
-##### Art. 200(73) Composition et attributions <a id="art-200"></a>
+##### Art. 200(94) Composition et attributions <a id="art-200"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission de l’enseignement, de l’éducation et de la culture composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la formation des jeunes, leur instruction et leur éducation ainsi que les questions relatives à la culture.
+1 Dès le début de la législature, le Grand Conseil nomme une commission de l’enseignement, de l’éducation, de la culture et du sport composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la formation des jeunes, leur instruction et leur éducation, ainsi que les questions relatives à la culture et au sport.
 
 ##### Section 3A(9) Commission de la santé
 
@@ -1596,9 +1600,9 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 - a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
-- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
+- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91) 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions
 
-4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ##### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1891,3 +1895,7 @@ Modifications :
 91\. n.t. : 107/2 phr. 1, 210/2, 228A/3c 26.09.2010 01.01.2011
 
 92\. n.t. : 230A/3, 230A/4 15.10.2010 14.12.2010
+
+93\. n. : 177G; 19.11.2010 18.01.2011 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
+
+94\. n.t. : section 3 du chap. II du titre IV, 200 19.11.2010 18.01.2011
