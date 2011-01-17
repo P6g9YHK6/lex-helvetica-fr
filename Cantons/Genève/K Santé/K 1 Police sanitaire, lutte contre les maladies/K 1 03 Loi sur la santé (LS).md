@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2011-01-01"
+version_date: "2011-01-18"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -87,7 +87,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 12 Autorité supérieure de levée du secret professionnel <a id="art-12"></a>
 
-1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin de l’Institut universitaire de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients. 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la Cour de justice(7). 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
+1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin de l’Institut universitaire de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients. 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la Cour de justice(8). 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
 
 ### Art. 13 Communes <a id="art-13"></a>
 
@@ -204,7 +204,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 #### Art. 35 Admission des patients dans les institutions de santé <a id="art-35"></a>
 
-1 Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d’une décision de privation de liberté à des fins d’assistance ou d’une mesure thérapeutique ou d’internement selon le code pénal suisse. 2 La privation de liberté à des fins d’assistance est réglée par le code civil et par la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006. L’admission des personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009(7).
+1 Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d’une décision de privation de liberté à des fins d’assistance ou d’une mesure thérapeutique ou d’internement selon le code pénal suisse. 2 La privation de liberté à des fins d’assistance est réglée par le code civil et par la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006. L’admission des personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009(8).
 
 #### Art. 36 Sortie d’une institution de santé <a id="art-36"></a>
 
@@ -426,7 +426,7 @@ Une personne n’a le droit de pratiquer une profession de la santé que si elle
 
 ##### Art. 78(4) Durée du droit de pratique <a id="art-78"></a>
 
-Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la direction générale de la santé en présentant un certificat médical. Le droit de pratiquer peut être prolongé pour 3 ans, puis d’année en année jusqu’à 80 ans.
+Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la direction générale de la santé en présentant un certificat médical. Le droit de pratiquer peut être prolongé pour 3 ans, puis d'année en année.(7)
 
 ##### Art. 79 Inscription dans les registres <a id="art-79"></a>
 
@@ -667,7 +667,7 @@ Les professionnels de la santé soumis par le droit fédéral à l’obligation 
 
 ### Art. 124 Activités pouvant mettre en danger la santé <a id="art-124"></a>
 
-1 Le Conseil d’Etat peut soumettre à conditions et contrôler d’autres activités ne relevant pas de l’exercice des professions de la santé mais qui peuvent mettre en danger la santé humaine, comme les soins corporels ou esthétiques, voire les interdire lorsqu’un intérêt prépondérant de santé publique l’exige. 2 Dans ce cas, il fixe des prescriptions en matière d’hygiène, de moyens utilisés et de protection des mineurs. 3 Il peut charger le département de régler le détail de cette matière. 4 Les mesures et sanctions administratives visées aux articles 126 et 127, alinéa 1, lettre c, sont applicables. (4)
+1 Le Conseil d’Etat peut soumettre à conditions et contrôler d’autres activités ne relevant pas de l’exercice des professions de la santé mais qui peuvent mettre en danger la santé humaine, comme les soins corporels ou esthétiques, voire les interdire lorsqu’un intérêt prépondérant de santé publique l’exige. 2 Dans ce cas, il fixe des prescriptions en matière d’hygiène, de moyens utilisés et de protection des mineurs. 3 Il peut charger le département de régler le détail de cette matière. 4 Les mesures et sanctions administratives visées aux articles 126 et 127, alinéa 1, lettre d, sont applicables. (7)
 
 ### Art. 125 Hygiène générale <a id="art-125"></a>
 
@@ -782,7 +782,7 @@ Les dispositions prévues à l’article 46 de la loi fédérale sur les profess
 
 ### Art. 135(6) Voies de droit <a id="art-135"></a>
 
-1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans les 30 jours auprès de la commission de surveillance. 2 Le plaignant, au sens de l’article 8, alinéa 1, de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, ne peut pas recourir contre les sanctions administratives prononcées par le département ou le médecin cantonal et le pharmacien cantonal.
+1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans les 30 jours auprès de la commission de surveillance. 2 Sont réservées les décisions prises par le médecin cantonal et le pharmacien cantonal, en vertu de l'article 127, concernant les professionnels de la santé et les institutions de santé, qui peuvent faire l'objet d'un recours préalable dans les 10 jours auprès de la commission de surveillance.(7)
 
 ## Chapitre XII Dispositions finales et transitoires
 
@@ -824,4 +824,5 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 1
 | 5. n. : 101/5 | 04.12.2009 | 01.04.2010 |
 |---|---|---|
 | 6. n.t. : 135 | 26.09.2010 | 01.01.2011 |
-| 7. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2) | 01.01.2011 | 01.01.2011 |
+| 7. n.t. : 78 phr. 2, 124/4, 135/2 | 19.11.2010 | 18.01.2011 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2) | 01.01.2011 | 01.01.2011 |
