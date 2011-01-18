@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -23,4 +23,5 @@
 | [946.231.157.5](946.231.157.5%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar%20%282006%29.md) | Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar |  | 2006-06-29 | 2010-12-03 ([RO 2010 5549](https://fedlex.data.admin.ch/eli/oc/2010/798)) |
 | [946.231.16](946.231.16%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Lib%C3%A9ria.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria |  | 2005-01-20 | 2010-03-01 ([RO 2010 683](https://fedlex.data.admin.ch/eli/oc/2010/106)) |
 | [946.231.169.4](946.231.169.4%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Somalie.md) | Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie |  | 2009-05-25 | 2010-05-13 ([RO 2010 2059](https://fedlex.data.admin.ch/eli/oc/2010/271)) |
+| [946.231.175.8](946.231.175.8%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20certaines%20personnes%20originaires%20de%20la%20Tunisie.md) | Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Tunisie |  | 2011-01-19 | 2011-01-19 ([RO 2011 461](https://fedlex.data.admin.ch/eli/oc/2011/62)) |
 | [946.231.18](946.231.18%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Soudan.md) | Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan |  | 2005-05-26 | 2007-10-23 ([RO 2007 4769](https://fedlex.data.admin.ch/eli/oc/2007/679)) |
