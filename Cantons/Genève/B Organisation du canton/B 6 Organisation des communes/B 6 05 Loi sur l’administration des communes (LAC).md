@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2011-01-01"
+version_date: "2011-01-25"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -47,7 +47,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Autonomie communale <a id="art-2"></a>
 
-L’autonomie communale s’exerce dans les limites de l’ordre juridique et plus particulièrement des compétences cantonales et fédérales, ainsi que du pouvoir de surveillance auquel la commune est soumise.
+1 L’autonomie communale s’exerce dans les limites de l’ordre juridique et plus particulièrement des compétences cantonales et fédérales, ainsi que du pouvoir de surveillance auquel la commune est soumise. 2 Lorsqu'un projet de portée législative ou réglementaire de rang cantonal concerne spécifiquement une ou plusieurs communes, l'Association des communes genevoises, la Ville de Genève et les communes particulièrement concernées sont en règle générale consultées.(35)
 
 ### Art. 3 Organes <a id="art-3"></a>
 
@@ -431,25 +431,27 @@ Le conseil administratif, le maire ou les adjoints sont chargés, sous la survei
 
 1 Le conseil administratif ou le maire représente la commune envers les tiers. 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les signatures du maire et d’un conseiller administratif délégué. 3 Le conseil administratif délègue ceux de ses membres qui sont chargés de représenter la commune dans la passation des actes prévus à l’article 30, lettre k. 4 Dans les communes jusqu’à 3 000 habitants, le conseil municipal peut déléguer un ou deux de ses membres pour assister le maire dans la passation des actes prévus à l’article 30, lettre k. 5 Le conseil administratif peut, pour des cas précis, déléguer ses compétences de représentation. Cette délégation est en tout temps révocable.
 
-## Titre IV Groupements intercommunaux
+#### Titre IV(35) Intercommunalité
 
-### Art. 51 Définition <a id="art-51"></a>
+#### Chapitre I(35) Groupements intercommunaux
+
+##### Art. 51 Définition <a id="art-51"></a>
 
 Sous la dénomination de groupement intercommunal (ci-après : groupement), deux ou plusieurs communes peuvent unir leurs efforts en vue d’assurer en commun des tâches déterminées relevant de leurs compétences.
 
-### Art. 52 Constitution <a id="art-52"></a>
+##### Art. 52 Constitution <a id="art-52"></a>
 
 1 Le groupement est régi par les statuts élaborés par les communes intéressées. 2 Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux. 3 Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
 
-### Art. 53 Personnalité juridique <a id="art-53"></a>
+##### Art. 53 Personnalité juridique <a id="art-53"></a>
 
 L’arrêté du Conseil d’Etat, qui approuve la délibération créant le groupement, confère à ce dernier le caractère de corporation de droit public.
 
-### Art. 54 Responsabilité civile <a id="art-54"></a>
+##### Art. 54 Responsabilité civile <a id="art-54"></a>
 
 1 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, (2) est applicable par analogie. 2 Les communes membres sont toutefois solidairement responsables des dettes découlant de la responsabilité civile du groupement.
 
-### Art. 55 Contenu des statuts <a id="art-55"></a>
+##### Art. 55 Contenu des statuts <a id="art-55"></a>
 
 Les statuts doivent contenir les règles suivantes :
 
@@ -461,28 +463,62 @@ Les statuts doivent contenir les règles suivantes :
 - f) les conditions d’admission et de retrait des membres;
 - g) la procédure de liquidation en cas de dissolution.
 
-### Art. 56 Organes <a id="art-56"></a>
+##### Art. 56 Organes <a id="art-56"></a>
 
 Les organes du groupement sont :
 
 - a) le conseil intercommunal;
 - b) les autres organes prévus par les statuts.
 
-### Art. 57 Financement <a id="art-57"></a>
+##### Art. 57 Financement <a id="art-57"></a>
 
 1 Les dépenses du groupement, y compris celles qui se rapportent au service des emprunts, doivent être couvertes par des contributions financières correspondantes des communes membres. 2 Le recours à l’emprunt doit faire l’objet d’une délibération prise par chacune des communes membres. 3 Le groupement peut percevoir des taxes pour ses prestations. 4 Les communes membres sont solidairement responsables des dettes que le groupement ne serait pas en mesure de payer.
 
-### Art. 58 Adhésion <a id="art-58"></a>
+##### Art. 58 Adhésion <a id="art-58"></a>
 
 La commune qui entend devenir membre du groupement doit faire approuver sa décision par le conseil municipal.
 
-### Art. 59 Retrait <a id="art-59"></a>
+##### Art. 59 Retrait <a id="art-59"></a>
 
 La commune qui entend se retirer du groupement doit faire approuver sa décision par le conseil municipal.
 
-### Art. 60 Dissolution <a id="art-60"></a>
+##### Art. 60 Dissolution <a id="art-60"></a>
 
 1 La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat. 2 La liquidation est faite par les organes du groupement.
+
+#### Chapitre II(35) Association des communes genevoises
+
+##### Art. 60A(35) Nature juridique, composition et but <a id="art-60a"></a>
+
+1 L’Association des communes genevoises est un groupement intercommunal spécial doté de la personnalité juridique dont sont membres toutes les communes du canton. 2 Elle a pour but de défendre, promouvoir et représenter les intérêts des communes. Elle étudie et traite tout dossier susceptible de répondre aux besoins de l’ensemble ou d’une partie de ses membres ou des groupements intercommunaux. Elle exécute en outre les tâches que lui confère la législation. 3 La qualité de membre de l’Association des communes genevoises est sans préjudice des droits des communes d'entretenir des relations directes avec d'autres pouvoirs publics. 4 L’Association des communes genevoises est seule responsable de ses dettes, sous réserve des garanties que les communes peuvent devoir souscrire à son profit à l’égard de l’institution de prévoyance auprès de laquelle son personnel est affilié.
+
+##### Art. 60B(35) Statuts <a id="art-60b"></a>
+
+1 L’organisation et le fonctionnement de l’Association des communes genevoises sont définis par les statuts du 9 juin 2010, annexés à la présente loi. 2 Les statuts peuvent être modifiés sur décision de l’assemblée générale de l’Association des communes genevoises, moyennant approbation par le Grand Conseil.
+
+##### Art. 60C(35) Décisions de l’Association des communes genevoises sujettes à opposition des conseils municipaux <a id="art-60c"></a>
+
+1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes genevoises portant sur :
+
+- a) la modification de ses statuts;
+- b) le montant des contributions annuelles des communes en sa faveur;
+- c) les domaines de subventionnement du Fonds intercommunal, prises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009.
+
+2 Les décisions précitées sont invalidées si, dans les 45 jours suivant leur communication aux communes, elles sont rejetées par les conseils municipaux :
+
+- a) de deux tiers au moins des communes, ou
+- b) d’un tiers au moins des communes, si ces communes représentent au moins la moitié de la population du canton.
+
+3 Les conseils municipaux se prononcent par voie de résolution. 4 Le délai de 45 jours au sens de l’alinéa 2 ne court pas en dehors des deux périodes prévues à l’article 13, alinéa 1. 5 La procédure d’opposition des conseils municipaux contre les décisions de l’Association des communes genevoises est précisée par un règlement adopté par son assemblée générale.
+
+##### Art. 60D(35) Surveillance cantonale <a id="art-60d"></a>
+
+1 Sont soumis à l'approbation du Conseil d’Etat :
+
+- a) les règlements adoptés par l’Association des communes genevoises;
+- b) les décisions prises par l’Association des communes genevoises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009.
+
+2 Le Conseil d'Etat doit statuer dans le plus bref délai.
 
 ## Titre V Surveillance de l’Etat
 
@@ -558,7 +594,7 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 - f) le règlement du conseil municipal fixant la procédure des délibérations;
 - g) la création d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune.
 
-2 Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations. 3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département. 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun. 5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de la commune, qui peut recourir à la chambre administrative de la Cour de justice(35) dans un délai de 30 jours. 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
+2 Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations. 3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département. 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun. 5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de la commune, qui peut recourir à la chambre administrative de la Cour de justice(36) dans un délai de 30 jours. 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 
 #### Art. 71(4) Naturalisations <a id="art-71"></a>
 
@@ -651,7 +687,7 @@ Les recours contre les décisions administratives des autorités communales sont
 
 ### Art. 86(15) Délibérations <a id="art-86"></a>
 
-1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (35), ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause. 2 La chambre administrative de la Cour de justice (35) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
+1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause. 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
 
 ### Art. 86A(15)(a) Personnel communal <a id="art-86a"></a>
 
@@ -669,7 +705,7 @@ La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à 
 
 ### Art. 89 Dispositions transitoires <a id="art-89"></a>
 
-Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
+1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté. Modification du 19 novembre 2010 2 L’Association des communes genevoises, telle qu’instaurée par l’article 60A, reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011.(35)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -727,4 +763,9 @@ a. : 86A/1, 86A/3, 86A/4
 | 32. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 18.05.2010 | 18.05.2010 |
 | 33. n.t. : 68, 70, 74/2, 74/4; a. : 69 | 02.07.2010 | 31.08.2010 |
 | 34. n.t. : rectification selon 7C/1, B 2 05 (25/5, 86A/1) | 31.08.2010 | 31.08.2010 |
-| 35. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2) | 01.01.2011 | 01.01.2011 |
+| 35. n. : 2/2, chap. I du titre IV, chap. II du titre IV, 60A, 60B, 60C, 60D, 89/2; | 19.11.2010 | 25.01.2011 |
+
+n.t. : titre IV
+
+| 36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2) | 01.01.2011 | 01.01.2011 |
+|---|---|---|
