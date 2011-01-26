@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [K 1 21](K%201%2021%20Loi%20sur%20les%20transports%20sanitaires%20urgents%20et%20l%E2%80%99aide%20sanitaire%20associ%C3%A9e%20%28LTSU%29.md) | Loi sur les transports sanitaires urgents et l’aide sanitaire associée | LTSU | 2001-09-01 | 2011-01-01 |
 | [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20transports%20sanitaires%20urgents%20et%20l%27aide%20sanitaire%E2%80%A6%20%28RTSU%29.md) | Règlement d'application de la loi sur les transports sanitaires urgents et l'aide sanitaire associée | RTSU | 2001-07-01 | 2010-06-01 |
 | [K 1 21.03](K%201%2021.03%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20renforcement%20m%C3%A9dical%20des%20services%20d%E2%80%99ambulances%20effectu%C3%A9%E2%80%A6%20%28RTRSA%29.md) | Règlement fixant le tarif relatif au renforcement médical des services d’ambulances effectué par les services mobiles d’urgence et de réanimation de la brigade sanitaire cantonale | RTRSA | 2005-01-01 | 2005-01-01 |
+| [K 1 22](K%201%2022%20Convention%20de%20coop%C3%A9ration%20transfrontali%C3%A8re%20dans%20le%20domaine%20de%20la%20prise%20en%20charge%20des%20urgences%20%28CTPU%29.md) | Convention de coopération transfrontalière dans le domaine de la prise en charge des urgences | CTPU | 2011-01-27 | 2011-01-27 |
 | [K 1 24](K%201%2024%20Loi%20concernant%20la%20privation%20de%20libert%C3%A9%20%C3%A0%20des%20fins%20d%E2%80%99assistance%20%28LPLA%29.md) | Loi concernant la privation de liberté à des fins d’assistance | LPLA | 2006-09-01 | 2011-01-01 |
 | [K 1 36](K%201%2036%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LIPH%29.md) | Loi sur l’intégration des personnes handicapées | LIPH | 2005-01-01 | 2011-01-01 |
 | [K 1 36.01](K%201%2036.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28RIPH%29.md) | Règlement d’application de la loi sur l’intégration des personnes handicapées | RIPH | 2004-01-01 | 2010-06-01 |
