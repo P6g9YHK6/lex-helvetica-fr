@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [436.91](436.91%20Loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20germanophone%20%28LHEP%29.md) | Loi sur la Haute école pédagogique germanophone | LHEP | 2005-09-01 | 2009-01-01 |
+| [436.91](436.91%20Loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20germanophone%20%28LHEP%29.md) | Loi sur la Haute école pédagogique germanophone | LHEP | 2005-09-01 | 2011-02-01 |
 | [436.911](436.911%20Ordonnance%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20germanophone%20%28OHEP%29.md) | Ordonnance sur la Haute école pédagogique germanophone | OHEP | 2006-09-01 | 2009-01-01 |
 | [436.911.0](436.911.0%20Reglemente%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHBern%29.md) | Reglemente der deutschsprachigen Pädagogischen Hochschule | PHBern | 2005-09-01 | 2010-01-01 |
 | [436.911.1](436.911.1%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%20%28Erg%C3%A4nzungspr%C3%BCfungsreglement%29.md) | Reglement über die Ergänzungsprüfung | Ergänzungsprüfungsreglement | 2005-04-26 | 2005-04-26 |
