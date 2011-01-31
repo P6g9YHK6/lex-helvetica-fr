@@ -2,8 +2,8 @@
 sr: "861"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20110201/fr"
+version_date: "2011-02-01"
 type: "Loi fédérale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Loi fédérale sur les aides financières à l’accueil extra-familial pour enfants 
 
-du 4 octobre 2002 (Etat le 13    juin 2006)
+du 4 octobre 2002 (Etat le 1<sup>er</sup> février 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -42,9 +42,12 @@ Bénéficiaires
 
 - a. aux structures d’accueil collectif de jour;
 - b. aux structures d’accueil parascolaire pour enfants jusqu’à la fin de la scolarité obligatoire;
-- c. aux structures coordonnant l’accueil familial de jour.
+- c. aux structures coordonnant l’accueil familial de jour;
+- d.[^art_2-1] aux personnes physiques, aux cantons, aux communes et à d’autres personnes morales pour des projets à caractère novateur dans le domaine de l’accueil extra-familial pour enfants d’âge préscolaire.
 
 <sup>2</sup> Les aides financières sont destinées en priorité aux structures nouvelles. Elles peuvent être allouées également aux structures existantes qui augmentent leur offre de façon significative.
+
+[^art_2-1]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -52,7 +55,7 @@ Conditions
 
 <sup>1</sup> Les aides financières peuvent être octroyées aux structures d’accueil collectif de jour et d’accueil parascolaire aux conditions suivantes:
 
-- a. elles sont constituées sous la forme de personnes morales et ne poursuivent aucun but lucratif, ou sont gérées par des collectivités publiques;
+- a.[^art_3-1] elles sont gérées par des personnes physiques, des cantons, des communes ou d’autres personnes morales;
 - b. leur financement paraît assuré à long terme, pour une durée de six ans au moins;
 - c. elles répondent aux exigences cantonales de qualité.
 
@@ -60,6 +63,15 @@ Conditions
 
 - a. soit à la coordination et la professionnalisation de l’accueil familial de jour;
 - b. soit à la promotion de la formation des parents de jour.
+
+<sup>3</sup> Les aides financières aux projets à caractère novateur peuvent être octroyées aux conditions suivantes:
+
+- a. le projet a valeur de modèle pour le développement de l’accueil extrafamilial pour enfants d’âge préscolaire et contribue à la création de places d’accueil;
+- b. le projet bénéficie d’un soutien financier des cantons ou des communes où il sera réalisé;
+- c. les cantons ou les communes qui déposent une demande d’aides financières ou soutiennent financièrement le projet réalisé par un tiers, fournissent au total une participation financière à l’accueil extra-familial pour enfants d’âge préscolaire au moins aussi élevée que pendant l’année civile précédant le début du projet.[^art_3-2] Accueil extra-familial pour enfants. Aides financières - LF
+
+[^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
+[^art_3-2]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -69,33 +81,53 @@ Moyens à disposition
 
 <sup>2</sup> Le personnel et les dépenses nécessaires à la mise en œuvre de la présente loi sont financés par les moyens prévus à l’al. 1.
 
+<sup>2bis</sup> 15 % au plus des moyens mis à disposition par le crédit d’engagement sont alloués aux projets à caractère novateur.[^art_4-1]
+
 <sup>3</sup> Si les aides demandées excèdent les moyens à disposition, le Département fédéral de l’intérieur édicte un ordre de priorité en s’efforçant de répartir ces derniers de manière équilibrée entre les régions.
 
-### Art. 5 <a id="art-5"></a>
+[^art_4-1]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
+
+### Art. 5[^art_5-1] <a id="art-5"></a>
 
 Calcul et durée des aides financières
 
-<sup>1</sup> Les aides financières couvrent au maximum un tiers des frais d’investissement et d’exploitation, mais ne peuvent excéder 5000 francs par place et an.
+<sup>1</sup> Les aides financières allouées aux structures d’accueil collectif de jour et d’accueil parascolaire couvrent un tiers au plus des frais d’investissement et d’exploitation. Elles ne peuvent excéder 5000 francs par place et par an.
 
-<sup>2</sup> Elles sont accordées pendant trois ans au plus.
+<sup>2</sup> Les aides financières allouées aux structures coordonnant l’accueil familial de jour couvrent un tiers au plus des frais liés à la mesure visée à l’art. 3, al. 2, let. a ou b.
 
-## Section 3 Procédure[^section_3_procédure4-1]
+<sup>3</sup> Les aides financières aux projets à caractère novateur couvrent un tiers au plus des coûts du projet, y compris les coûts relatifs à son évaluation.
 
-[^section_3_procédure4-1]: Nouvelle teneur selon le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32). 
+<sup>4</sup> Les aides financières sont accordées pendant trois ans au plus.
 
-### Art. 6 <a id="art-6"></a>
+[^art_5-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
 
-Demandes d’aides financières et décision
+## Section 3 Procédure[^section_3_procédure9-1]
 
-<sup>1</sup> Les demandes doivent être adressées à l’Office fédéral des assurances sociales (office).
+[^section_3_procédure9-1]: Nouvelle teneur selon le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000). 
 
-<sup>2</sup> Les structures d’accueil collectif de jour et d’accueil parascolaire doivent déposer leur demande avant l’ouverture de la structure ou l’augmentation de l’offre. Accueil extra-familial pour enfants. Aides financières - LF
+### Art. 6[^art_6-1] <a id="art-6"></a>
 
-<sup>3</sup> L’office statue sur la demande après consultation de l’autorité compétente du canton.
+Demandes d’aides financières
+
+<sup>1</sup> Les demandes d’aides financières doivent être adressées à l’Office fédéral des assurances sociales (OFAS).
+
+<sup>2</sup> Les structures d’accueil collectif de jour et d’accueil parascolaire doivent déposer leur demande avant l’ouverture de la structure ou l’augmentation de l’offre.
+
+<sup>3</sup> Les structures coordonnant l’accueil familial de jour doivent déposer leur demande avant le début de l’exécution des mesures.
+
+<sup>4</sup> Les personnes physiques, les cantons, les communes et les autres personnes morales doivent déposer leur demande avant le début du projet à caractère novateur.
+
+[^art_6-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
 
 ### Art. 7[^art_7-1] <a id="art-7"></a>
 
-[^art_7-1]: Abrogé par le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
+Octroi des aides financières
+
+<sup>1</sup> L’OFAS statue par voie de décision sur les demandes déposées par les structures d’accueil collectif de jour, les structures d’accueil parascolaire et les structures coordonnant l’accueil familial de jour; il consulte au préalable l’autorité cantonale compétente.
+
+<sup>2</sup> L’OFAS alloue les aides financières aux projets à caractère novateur sur la base de contrats de prestations. Pour les projets gérés par une personne physique, une commune ou une autre personne morale, il consulte au préalable l’autorité cantonale compétente.
+
+[^art_7-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
 
 ## Section 4 Evaluation
 
@@ -120,3 +152,7 @@ Référendum, durée de validité et entrée en vigueur
 <sup>2</sup> Sa durée de validité est de huit ans.
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+<sup>4</sup> La durée de validité de la présente loi est prolongée pour la dernière fois jusqu’au 31 janvier 2015.[^art_10-1]
+
+[^art_10-1]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
