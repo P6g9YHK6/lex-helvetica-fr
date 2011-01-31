@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [170.511](170.511%20Ordonnance%20concernant%20la%20publication%20du%20Recueil%20syst%C3%A9matique%20et%20du%20Recueil%20officiel.md) | Ordonnance concernant la publication du Recueil systématique et du Recueil officiel |  | 1979-01-01 | 1979-01-01 |
 | [170.513](170.513%20Ordonnance%20concernant%20la%20publication%20du%20Journal%20officiel.md) | Ordonnance concernant la publication du Journal officiel |  | 1979-01-01 | 1979-01-01 |
 | [170.514](170.514%20Ordonnance%20concernant%20la%20publication%20de%20la%20Feuille%20d%E2%80%99Avis.md) | Ordonnance concernant la publication de la Feuille d’Avis |  | 1979-01-01 | 1979-01-01 |
+| [170.61](170.61%20Loi%20concernant%20l%27usage%20de%20la%20langue%20fran%C3%A7aise.md) | Loi concernant l'usage de la langue française |  | 2011-02-01 | 2011-02-01 |
 | [170.71](170.71%20Loi%20visant%20%C3%A0%20prot%C3%A9ger%20et%20%C3%A0%20soutenir%20la%20famille.md) | Loi visant à protéger et à soutenir la famille |  | 2001-01-01 | 2001-01-01 |
 | [170.801](170.801%20Loi%20sur%20l%27information%20et%20l%27acc%C3%A8s%20aux%20documents%20officiels.md) | Loi sur l'information et l'accès aux documents officiels |  | 2003-03-01 | 2011-01-01 |
 | [170.801.1](170.801.1%20R%C3%A8glement%20sur%20la%20diffusion%20de%20l%E2%80%99information%20par%20les%20autorit%C3%A9s%20judiciaires.md) | Règlement sur la diffusion de l’information par les autorités judiciaires |  | 2004-09-01 | 2004-09-01 |
