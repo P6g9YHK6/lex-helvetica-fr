@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 190](https://img.shields.io/badge/Actes-190-A3261F)
+![Actes: 191](https://img.shields.io/badge/Actes-191-A3261F)
 
 ## Domaines
 
@@ -176,6 +176,7 @@
 | [0.142.116.639](0.142.116.639%20Accord%20avec%20le%20Gouvernement%20de%20Roumanie%20relatif%20%C3%A0%20la%20r%C3%A9admission%20de%20personnes%20%28avec%20prot.%29.md) | Accord du 13 juin 2008 entre le Conseil fédéral suisse et le Gouvernement de Roumanie relatif à la réadmission de personnes (avec prot.) |  | 2009-01-18 | 2009-01-18 ([RO 2009 1771](https://fedlex.data.admin.ch/eli/oc/2009/264)) |
 | [0.142.116.652](0.142.116.652%20Accord%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20et%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%E2%80%A6%20%282009%29.md) | Accord du 21 septembre 2009 entre le Conseil fédéral de la Confédération suisse et le Gouvernement de la Fédération de Russie visant à faciliter la délivrance de visas aux citoyens de la Fédération de Russie et de la Confédération suisse |  | 2011-02-01 | 2011-02-01 ([RO 2011 513](https://fedlex.data.admin.ch/eli/oc/2011/75)) |
 | [0.142.116.657](0.142.116.657%20Accord%20avec%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%20de%20Russie%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281993%29.md) | Accord du 2 septembre 1993 entre le Gouvernement de la Confédération suisse et le Gouvernement de la Fédération de Russie relatif à l'échange de stagiaires |  | 1993-09-02 | 1993-09-02 ([RO 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
+| [0.142.116.659](0.142.116.659%20Accord%20de%20r%C3%A9admission%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20et%20le%20Gouvernement%E2%80%A6%20%282009%29.md) | Accord du 21 septembre 2009 de réadmission entre le Conseil fédéral de la Confédération suisse et le Gouvernement de la Fédération de Russie (avec annexes et prot.) |  | 2011-02-01 | 2011-02-01 ([RO 2011 575](https://fedlex.data.admin.ch/eli/oc/2011/88)) |
 | [0.142.116.822](0.142.116.822%20Accord%20avec%20la%20R%C3%A9publique%20de%20Serbie%20visant%20%C3%A0%20faciliter%20la%20d%C3%A9livrance%20de%20visas%20%282009%29.md) | Accord du 30 juin 2009 entre la Confédération suisse et la République de Serbie visant à faciliter la délivrance de visas |  | 2010-07-01 | 2010-07-01 ([RO 2010 3007](https://fedlex.data.admin.ch/eli/oc/2010/401)) |
 | [0.142.116.829](0.142.116.829%20Accord%20avec%20la%20R%C3%A9publique%20de%20Serbie%20concernant%20la%20r%C3%A9admission%20des%20personnes%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Accord du 30 juin 2009 entre la Confédération suisse et la République de Serbie concernant la réadmission des personnes en séjour irrégulier (avec prot. et annexes) |  | 2010-05-01 | 2010-05-01 ([RO 2010 1685](https://fedlex.data.admin.ch/eli/oc/2010/254)) |
 | [0.142.116.859](0.142.116.859%20Proc%C3%A8s-verbal%20des%20entretiens%20sur%20la%20migration%20entre%20les%20repr%C3%A9sentants%20de%20la%20Suisse%20et%20de%20Sierra%E2%80%A6%20%282004%29.md) | Procès-verbal du 28 octobre 2004 des entretiens sur la migration entre les représentants de la Suisse et de Sierra Leone, du 26 au 28 octobre 2004, à Freetown |  | 2004-10-28 | 2004-10-28 ([RO 2006 1153](https://fedlex.data.admin.ch/eli/oc/2006/207)) |
