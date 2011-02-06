@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -25,5 +25,6 @@
 | [0.360.514.2](0.360.514.2%20Accord-cadre%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20sur%20la%20collaboration%20concernant%20la%20proc%C3%A9dure%E2%80%A6%20%282008%29.md) | Accord-cadre du 3 décembre 2008 entre la Confédération suisse et la Principauté de Liechtenstein sur la collaboration concernant la procédure de visa, l'entrée et le séjour ainsi que sur la coopération policière dans la zone frontalière |  | 2008-12-12 | 2008-12-12 ([RO 2009 977](https://fedlex.data.admin.ch/eli/oc/2009/151)) |
 | [0.360.520.1](0.360.520.1%20Accord%20avec%20la%20R%C3%A9publique%20de%20Mac%C3%A9doine%20sur%20la%20coop%C3%A9ration%20polici%C3%A8re%20en%20mati%C3%A8re%20de%20lutte%20contre%E2%80%A6%20%282005%29.md) | Accord du 20 septembre 2005 entre la Confédération suisse et la République de Macédoine sur la coopération policière en matière de lutte contre la criminalité |  | 2009-01-19 | 2009-01-19 ([RO 2009 1697](https://fedlex.data.admin.ch/eli/oc/2009/251)) |
 | [0.360.663.1](0.360.663.1%20Accord%20avec%20la%20Roumanie%20concernant%20la%20coop%C3%A9ration%20pour%20la%20lutte%20contre%20le%20terrorisme%E2%80%A6%20%282005%29.md) | Accord du 19 septembre 2005 entre la Confédération suisse et la Roumanie concernant la coopération pour la lutte contre le terrorisme, la criminalité organisée, le trafic illicite de stupéfiants, substances psychotropes et précurseurs, et autres infractions transnationales |  | 2007-07-16 | 2007-07-16 ([RO 2008 2063](https://fedlex.data.admin.ch/eli/oc/2008/294)) |
+| [0.360.682.1](0.360.682.1%20Accord%20avec%20la%20R%C3%A9publique%20de%20Serbie%20sur%20la%20coop%C3%A9ration%20polici%C3%A8re%20en%20mati%C3%A8re%20de%20lutte%20contre%E2%80%A6%20%282009%29.md) | Accord du 30 juin 2009 entre la Confédération suisse et la République de Serbie sur la coopération policière en matière de lutte contre la criminalité |  | 2011-02-07 | 2011-02-07 ([RO 2011 809](https://fedlex.data.admin.ch/eli/oc/2011/119)) |
 | [0.360.691.1](0.360.691.1%20Accord%20avec%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20sur%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20lutte%20contre%E2%80%A6%20%282004%29.md) | Accord du 27 juillet 2004 entre la Confédération suisse et la République de Slovénie sur la coopération en matière de lutte contre la criminalité |  | 2006-05-11 | 2006-05-11 ([RO 2006 3055](https://fedlex.data.admin.ch/eli/oc/2006/477)) |
 | [0.360.743.1](0.360.743.1%20Accord%20avec%20la%20R%C3%A9publique%20tch%C3%A8que%20sur%20la%20coop%C3%A9ration%20polici%C3%A8re%20en%20mati%C3%A8re%20de%20lutte%20contre%E2%80%A6%20%282005%29.md) | Accord du 31 mai 2005 entre la Confédération suisse et la République tchèque sur la coopération policière en matière de lutte contre des infractions |  | 2006-11-01 | 2006-11-01 ([RO 2006 4441](https://fedlex.data.admin.ch/eli/oc/2006/679)) |
