@@ -4,7 +4,7 @@ nr: "K 1 06"
 title: "Loi sur le réseau de soins et le maintien à domicile"
 short: "LSDom"
 link: "https://www.lexfind.ch/fe/de/tol/31845"
-version_date: "2010-07-06"
+version_date: "2011-02-08"
 type: "Loi"
 in_force_since: "2010-02-01"
 source_format: "pdf"
@@ -115,8 +115,9 @@ La formation continue et permanente des professionnels de la santé au sens de l
 Le maintien à domicile des personnes est assuré :
 
 - a) par l'action du médecin traitant ou d'un médecin désigné par lui;
-- b) par les prestations des organisations publiques ou privées d'aide et de soins à domicile;
-- c) par les prestations des structures intermédiaires, publiques ou privées.
+- b) par les prestations fournies par les infirmières et les infirmiers pratiquant à titre indépendant; (2)
+- c) par les prestations des organisations publiques ou privées d'aide et de soins à domicile; (2)
+- d) par les prestations des structures intermédiaires, publiques ou privées. (2)
 
 #### Art. 15 Bénéficiaires <a id="art-15"></a>
 
@@ -175,19 +176,18 @@ Les prestations de maintien à domicile sont financées par :
 
 #### Art. 22 Utilité publique <a id="art-22"></a>
 
-Poursuivent un but d'utilité publique les organisations privées d'aide et de soins à domicile et les structures intermédiaires privées qui :
+Poursuivent un but d'utilité publique les organisations privées d'aide et de soins à domicile, les structures intermédiaires privées et les infirmières et infirmiers pratiquant à titre indépendant qui :(2) a) correspondent aux besoins de la planification sanitaire cantonale;
 
-- a) correspondent aux besoins de la planification sanitaire cantonale;
 - b) font partie du réseau de soins;
-- c) sont autorisées en qualité d'institution de santé au sens de la loi sur la santé, du 7 avril 2006;
-- d) appliquent les tarifs des prestations de maintien à domicile approuvés par le Conseil d'Etat;
+- c) sont autorisées en qualité de professionnels de la santé ou d'institution de santé au sens de la loi sur la santé, du 7 avril 2006; (2)
+- d) appliquent les tarifs des prestations de maintien à domicile approuvés ou fixés par le Conseil d'Etat; (2)
 - e) poursuivent une politique salariale conforme aux conventions collectives, ou, à défaut, répondent aux normes appliquées dans le canton aux professions concernées;
 - f) consacrent une part prépondérante de leur activité au maintien à domicile;
-- g) offrent à leur personnel une formation continue et permanente adéquate.
+- g) suivent ou offrent à leur personnel une formation continue et permanente adéquate. (2)
 
-#### Art. 23 Aides et indemnités financières <a id="art-23"></a>
+#### Art. 23(2) Aides et indemnités financières <a id="art-23"></a>
 
-Des indemnités ou des aides financières peuvent être accordées par l'Etat aux organisations d'aide et de soins à domicile ainsi qu'aux structures intermédiaires poursuivant un but d'utilité publique, aux conditions prévues par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+Des indemnités ou des aides financières peuvent être accordées par l'Etat aux organisations d'aide et de soins à domicile, aux infirmières et infirmiers pratiquant à titre indépendant, ainsi qu'aux structures intermédiaires poursuivant un but d'utilité publique, aux conditions prévues par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
 ## Titre V Dispositions finales et transitoires
 
@@ -220,7 +220,10 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L sur le réseau de soins et le maintien à domicile
 
-Modification :
+Modifications :
 
 | 1. n. : 28/2 | 06.05.2010 | 06.07.2010 |
 |---|---|---|
+| 2. n. : (d. : 14/b-c >> 14/c-d) 14/b; | 19.11.2010 | 08.02.2011 |
+
+n.t. : 22 phr. 1, 22/c, 22/d, 22/g, 23
