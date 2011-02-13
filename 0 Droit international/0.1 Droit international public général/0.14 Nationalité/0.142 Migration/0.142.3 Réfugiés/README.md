@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [0.142.392.681.163](0.142.392.681.163%20Accord%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%2C%20agissant%20par%20l%27entremise%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%E2%80%A6%20%282010%29.md) | Accord du 21 juin 2010 entre le Conseil fédéral suisse, agissant par l'entremise du Département fédéral de justice et police, et le Ministère de l'Intérieur de la République d'Autriche sur les modalités pratiques relatives à l'application facilitée du règlement (CE) n<sup>o</sup> 343/2003 du Conseil du 18 février 2003 établissant les critères et mécanismes de détermination de l'État membre responsable de l'examen d'une demande d'asile présentée dans l'un des États membres par un ressortissant d'un pays tiers |  | 2010-07-21 | 2010-07-21 ([RO 2010 3337](https://fedlex.data.admin.ch/eli/oc/2010/454)) |
 | [0.142.393](0.142.393%20Accord%20tripartite%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%2C%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20islamique%E2%80%A6%20%28HCR%29.md) | Accord tripartite du 5 octobre 2006 entre le Conseil fédéral suisse, le Gouvernement de la République islamique d'Afghanistan et le Haut Commissariat des Nations Unies pour les réfugiés (HCR) (avec annexe) |  | 2006-10-05 | 2006-10-05 ([RO 2008 379](https://fedlex.data.admin.ch/eli/oc/2008/101)) |
 | [0.142.393.141](0.142.393.141%20Protocole%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20la%20Communaut%C3%A9%20europ%C3%A9enne%20et%20la%20Principaut%C3%A9%E2%80%A6%20%282008%29.md) | Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l'accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l'État responsable de l'examen d'une demande d'asile présentée dans un État membre ou en Suisse (avec annexe) |  | 2008-12-01 | 2008-12-01 ([RO 2008 5621](https://fedlex.data.admin.ch/eli/oc/2008/777)) |
+| [0.142.395.941](0.142.395.941%20Protocole%20d%E2%80%99entente%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20du%20Nig%C3%A9ria%20concernant%E2%80%A6%20%282011%29.md) | Protocole d’entente du 14 février 2011 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale du Nigéria concernant l’établissement d’un partenariat  migratoire |  | 2011-02-14 | 2011-02-14 ([RO 2021 124](https://fedlex.data.admin.ch/eli/oc/2021/124)) |
