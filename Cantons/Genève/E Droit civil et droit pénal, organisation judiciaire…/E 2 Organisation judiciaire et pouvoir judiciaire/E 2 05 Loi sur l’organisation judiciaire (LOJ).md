@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2011-01-01"
+version_date: "2011-02-15"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -852,7 +852,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 #### Art. 114 Dotation <a id="art-114"></a>
 
-1 Le Tribunal administratif de première instance est doté de 3 postes de juge titulaire. 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première instance. 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors de l’administration. Le Conseil d’Etat en fixe le nombre.
+1 Le Tribunal administratif de première instance est doté de 4 postes de juge titulaire. (8) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première instance. 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors de l’administration. Le Conseil d’Etat en fixe le nombre.
 
 #### Art. 115 Composition <a id="art-115"></a>
 
@@ -868,7 +868,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 ##### Art. 117 Dotation <a id="art-117"></a>
 
-1 La Cour de justice est dotée de 31 postes de juge titulaire. 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice. 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers. 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.(3) 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à l’autorité de surveillance.(1) 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision. 7 16 juges assesseurs, représentant paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.
+1 La Cour de justice est dotée de 32 postes de juge titulaire. (8) 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice. 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers. 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.(3) 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à l’autorité de surveillance.(1) 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision. 7 16 juges assesseurs, représentant paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.
 
 ##### Art. 118 Allocation des postes <a id="art-118"></a>
 
@@ -1152,3 +1152,6 @@ n.t. : 29/2, 83/1, 90/2; a. : 1/j, 10/2a
 |---|---|---|
 
 n.t. : 86/2 phr. 1, 86/2b, 86/2c, 110/2; a. : 88/2
+
+| 8. n.t. : 114/1, 117/1 | 16.12.2010 | 15.02.2011 |
+|---|---|---|
