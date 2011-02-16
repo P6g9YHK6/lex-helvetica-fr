@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.277.11](0.277.11%20Protocole%20relatif%20aux%20clauses%20d%27arbitrage%20%281923%29.md) | Protocole du 24 septembre 1923 relatif aux clauses d'arbitrage |  | 1928-06-22 | 2009-06-18 ([RO 2009 3949](https://fedlex.data.admin.ch/eli/oc/2009/501)) |
-| [0.277.12](0.277.12%20Convention%20pour%20la%20reconnaissance%20et%20l%27ex%C3%A9cution%20des%20sentences%20arbitrales%20%C3%A9trang%C3%A8res%20%281958%29.md) | Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères |  | 1965-08-30 | 2008-07-16 ([RO 2008 4053](https://fedlex.data.admin.ch/eli/oc/2008/557)) |
+| [0.277.12](0.277.12%20Convention%20pour%20la%20reconnaissance%20et%20l%27ex%C3%A9cution%20des%20sentences%20arbitrales%20%C3%A9trang%C3%A8res%20%281958%29.md) | Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères |  | 1965-08-30 | 2011-02-17 ([RO 2011 875](https://fedlex.data.admin.ch/eli/oc/2011/132)) |
