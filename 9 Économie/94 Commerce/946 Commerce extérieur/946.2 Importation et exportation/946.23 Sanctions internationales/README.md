@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [946.231.138.1](946.231.138.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Guin%C3%A9e.md) | Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée |  | 2010-02-25 | 2010-04-22 ([RO 2010 1611](https://fedlex.data.admin.ch/eli/oc/2010/232)) |
 | [946.231.143.6](946.231.143.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20islamique%20d%27Iran%20%282011%29.md) | Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran |  | 2011-01-20 | 2011-01-20 ([RO 2011 383](https://fedlex.data.admin.ch/eli/oc/2011/61)) |
 | [946.231.148.9](946.231.148.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27%C3%A9gard%20du%20Liban.md) | Ordonnance du 1<sup>er</sup> novembre 2006 instituant des mesures à l'égard du Liban |  | 2006-11-02 | 2006-11-02 ([RO 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
+| [946.231.149.82](946.231.149.82%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20certaines%20personnes%20originaires%20de%20la%20Libye%20%282011-131%29.md) | Ordonnance du 21 février 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Libye |  | 2011-02-24 | 2011-02-24 ([RO 2011 869](https://fedlex.data.admin.ch/eli/oc/2011/131)) |
 | [946.231.157.5](946.231.157.5%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar%20%282006%29.md) | Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar |  | 2006-06-29 | 2010-12-03 ([RO 2010 5549](https://fedlex.data.admin.ch/eli/oc/2010/798)) |
 | [946.231.16](946.231.16%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Lib%C3%A9ria.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria |  | 2005-01-20 | 2010-03-01 ([RO 2010 683](https://fedlex.data.admin.ch/eli/oc/2010/106)) |
 | [946.231.169.4](946.231.169.4%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Somalie.md) | Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie |  | 2009-05-25 | 2011-02-01 ([RO 2011 333](https://fedlex.data.admin.ch/eli/oc/2011/50)) |
