@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 162](https://img.shields.io/badge/Actes-162-A3261F)
+![Actes: 163](https://img.shields.io/badge/Actes-163-A3261F)
 
 ## Actes
 
@@ -161,6 +161,7 @@
 | [412.101.221.55](412.101.221.55%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20polisseuse-polisseur%20avec%E2%80%A6%20%28AFP%29%20%282010%29.md) | Ordonnance du SEFRI du 15 décembre 2010 sur la formation professionnelle initiale polisseuse/polisseur avec attestation fédérale de formation professionnelle (AFP) |  | 2011-02-01 | 2011-02-01 ([RO 2011 285](https://fedlex.data.admin.ch/eli/oc/2011/40)) |
 | [412.101.221.56](412.101.221.56%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20termineuse%20en%20habillage%E2%80%A6%20%28CFC%29%20%282010%29.md) | Ordonnance du SEFRI du 15 décembre 2010 sur la formation professionnelle initiale termineuse en habillage horloger/termineur en habillage horloger avec certificat fédéral de capacité (CFC) |  | 2011-02-01 | 2011-02-01 ([RO 2011 287](https://fedlex.data.admin.ch/eli/oc/2011/41)) |
 | [412.101.221.57](412.101.221.57%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20soins%20et%20accompagnement%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 20 décembre 2010 sur la formation professionnelle initiale d'aide en soins et accompagnement avec attestation fédérale de formation professionnelle (AFP) |  | 2010-08-01 | 2010-08-01 ([RO 2011 531](https://fedlex.data.admin.ch/eli/oc/2011/80)) |
+| [412.101.221.58](412.101.221.58%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technisc%C3%A9niste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> février 2011 sur la formation professionnelle initiale de techniscéniste avec certificat fédéral de capacité (CFC) |  | 2011-03-01 | 2011-03-01 ([RO 2011 647](https://fedlex.data.admin.ch/eli/oc/2011/102)) |
 | [412.101.221.59](412.101.221.59%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 19 janvier 2011 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de Conducteur d'appareils dans l'industrie chimique et du programme d'enseignement professionnel correspondant |  | 2011-02-01 | 2011-02-01 ([RO 2011 835](https://fedlex.data.admin.ch/eli/oc/2011/125)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
