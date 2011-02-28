@@ -3,8 +3,8 @@ sr: "453"
 title: "Ordonnance du 18 avril 2007 sur la conservation des espèces (OCE)"
 short: "OCE"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20081201/fr"
-version_date: "2008-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/351/20110301/fr"
+version_date: "2011-03-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2007-04-18"
 in_force_since: "2007-07-01"
@@ -15,20 +15,21 @@ source_format: "pdf-a"
 
 ## (OCE)
 
-du 18 avril 2007 (Etat le 1<sup>er</sup> décembre 2008)
+du 18 avril 2007 (Etat le 1<sup>er</sup> mars 2011)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 14, al. 1, de la loi fédérale du 16 décembre 2005 sur la protection des animaux[^oce-1],[^oce-2] vu l’art. 9, al. 2, de la loi du 20 juin 1986 sur la chasse[^oce-3], vu l’art. 6, al. 3, de la loi fédérale du 21 juin 1991 sur la pêche[^oce-4], vu l’art. 20, al. 3, de la loi du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^oce-5], en application de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (convention)[^oce-6],
+vu l’art. 14, al. 1, de la loi fédérale du 16 décembre 2005 sur la protection des animaux[^oce-1], vu l’art. 9, al. 2, de la loi du 20 juin 1986 sur la chasse[^oce-2], vu l’art. 6, al. 3, de la loi fédérale du 21 juin 1991 sur la pêche[^oce-3], vu l’art. 20, al. 3, de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^oce-4], vu la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (CITES)[^oce-5], vu la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine[^oce-6],[^oce-7]
 
 arrête:
 
 [^oce-1]: RS 455 
-[^oce-2]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4619). 
-[^oce-3]: RS 922.0 
-[^oce-4]: RS 923.0 
-[^oce-5]: RS 451 
-[^oce-6]: RS 0.453 
+[^oce-2]: RS 922.0 
+[^oce-3]: RS 923.0 
+[^oce-4]: RS 451 
+[^oce-5]: RS 0.453 
+[^oce-6]: RS 0.922.74 
+[^oce-7]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 553). 
 
 ## Section 1 Dispositions générales
 
@@ -36,19 +37,21 @@ arrête:
 
 <sup>1</sup> La présente ordonnance s’applique à l’importation, au transit et à l’exportation:
 
-- a. de tous les animaux vivants ou morts d’espèces non domestiquées et de plantes inscrites aux annexes I à III de la convention;
+- a. de tous les animaux vivants ou morts d’espèces non domestiquées et de plantes inscrites aux annexes I à III de la CITES[^art_1-1];
 - b. de parties facilement identifiables de ces animaux et de ces plantes, ainsi que de produits obtenus à partir de ceux-ci;
-- c. d’autres produits dont on peut conclure d’après une pièce justificative, l’emballage, la marque ou une inscription qu’il s’agit de parties d’animaux et de plantes ou de produits tirés d’animaux et de plantes figurant aux annexes I à III de la convention;
-- d. d’animaux, de plantes et de produits pour lesquels des mesures spéciales de conservation des espèces sont exigées par la loi du 20 juin 1986 sur la chasse, la loi du 21 juin 1991 sur la pêche et la loi du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage;
+- c. d’autres produits dont on peut conclure d’après une pièce justificative, l’emballage, la marque ou une inscription qu’il s’agit de parties d’animaux et de plantes ou de produits tirés d’animaux et de plantes figurant aux annexes I à III de la CITES;
+- d. d’animaux, de plantes et de produits pour lesquels des mesures spéciales de conservation des espèces sont exigées par la loi du 20 juin 1986 sur la chasse, la loi du 21 juin 1991 sur la pêche et la loi du 1<sup>er</sup> juillet 1966 sur la pro-tection de la nature et du paysage;
 - e. d’animaux, de plantes et de produits qui sont importés en des quantités telles qu’une exploitation durable des populations naturelles semble compromise;
 - f. d’animaux, de plantes et de produits qui peuvent être facilement confondus avec des animaux, des plantes et des produits visés aux let. a à d;
-- g. d’hybrides jusqu’à la quatrième génération de descendants (F4) d’animaux figurant aux annexes I à III de la convention.
+- g. d’hybrides jusqu’à la quatrième génération de descendants (F4) d’animaux figurant aux annexes I à III de la CITES.
 
 <sup>2</sup> Le Département fédéral de l’économie (DFE) établit la liste des animaux, plantes et produits visés à l’al. 1.
 
+[^art_1-1]: Nouvelle expression selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 553). Il a été tenu compte de cette modification dans tout le présent texte. 
+
 ### Art. 2 Restrictions du champ d’application <a id="art-2"></a>
 
-<sup>1</sup> La présente ordonnance ne s’applique pas au prêt non professionnel, à la remise comme cadeau ou à l’échange de matériel animal ou végétal conservé ou de plantes vivantes figurant aux annexes I à III de la convention entre savants et institutions scientifiques au sens de l’art. VII, par. 6, de la convention:
+<sup>1</sup> La présente ordonnance ne s’applique pas au prêt non professionnel, à la remise comme cadeau ou à l’échange de matériel animal ou végétal conservé ou de plantes vivantes figurant aux annexes I à III de la CITES entre savants et institutions scientifiques au sens de l’art. VII, par. 6, de la CITES:
 
 - a. si les savants ou les institutions scientifiques concernés ont été agréés à ce titre par l’Office vétérinaire fédéral (OVF);
 - b. si les spécimens sont pourvus d’une étiquette émise par l’autorité compétente.
@@ -60,17 +63,17 @@ arrête:
 <sup>1</sup> Au sens de la présente ordonnance, on entend par:
 
 - a. Service phytosanitaire: le Service phytosanitaire fédéral (art. 43 de l’O du 28 fév. 2001 sur la protection des végétaux[^art_3-1];
-- b. Service des contrôles CITES: l’organe de l’OVF compétent pour effectuer les contrôles prévus par la convention;
-- c. Commission technique: l’autorité scientifique au sens de l’art. IX, par. 1, let. b, de la convention;
-- d. Centre de protection: une institution désignée par l’OVF, où des animaux vivants ou des plantes séquestrés ou confisqués sont gardés provisoirement ou durablement;
-- e. Personne assujettie à l’obligation de déclarer: toute personne qui a l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^art_3-2];
-- f. Importation: le transport de spécimens dans le territoire suisse, y compris les enclaves douanières suisses (Samnaun et Sampuoir) et les enclaves douanières étrangères (Principauté de Liechtenstein, Büsingen et Campione); g. Transit: le transport de spécimens à travers le territoire douanier suisse;
+- b. Service des contrôles CITES: l’organe de l’OVF compétent pour effectuer les contrôles prévus par la CITES;
+- c. Commission technique: l’autorité scientifique au sens de l’art. IX, par. 1, let. b, de la CITES;
+- d. Centre de protection: une institution désignée par l’OVF, où des animaux vivants ou des plantes séquestrés ou confisqués sont gardés provisoirement ou durablement; e. Personne assujettie à l’obligation de déclarer: toute personne qui a l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^art_3-2];
+- f. Importation: le transport de spécimens dans le territoire suisse, y compris les enclaves douanières suisses (Samnaun et Sampuoir) et les enclaves douanières étrangères (Principauté de Liechtenstein, Büsingen et Campione);
+- g. Transit: le transport de spécimens à travers le territoire douanier suisse;
 - h. Exportation: le transport d’animaux et de produits animaux vers le territoire douanier étranger;
 - i. Bureau de douane: le bureau de douane fixé par l’OVF d’entente avec l’Administration fédérale des douanes.
 
-<sup>2</sup> Au surplus, la présente ordonnance utilise les termes mentionnés à l’art. I de la convention.
+<sup>2</sup> Au surplus, la présente ordonnance utilise les termes mentionnés à l’art. I de la CITES.
 
-[^art_3-1]: RS 916.20 
+[^art_3-1]: [RO 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603 art. 8 ch. 2, 2006 2531, 2007 1469 annexe 4 ch. 55 2369 4477 4723 5823 ch. I 20, 2008 4377 annexe 5 ch. 13 5865 ch. I à III, 2009 2593 5435, 2010 1057. RO 2010 6167 art. 60 ch. 1]. Voir actuellement l’O du 27 oct. 2010 sur la protection des végétaux (RS 916.20). 
 [^art_3-2]: RS 631.0 
 
 ### Art. 4 Personne responsable des documents <a id="art-4"></a>
@@ -94,9 +97,9 @@ Quiconque importe, fait transiter ou exporte des spécimens répond de l’inté
 
 ### Art. 6 Entreprises commerciales <a id="art-6"></a>
 
-<sup>1</sup> Quiconque pratique le commerce professionnel (art. I, let. c, de la conv.) de spécimens d’espèces inscrites aux annexes I à III de la convention doit tenir un contrôle de ses effectifs. Ce contrôle des effectifs doit contenir toutes les indications permettant d’établir que les spécimens mis dans le commerce ont été importés ou acquis conformément aux dispositions de la convention.
+<sup>1</sup> Quiconque pratique le commerce professionnel (art. I, let. c, CITES) de spécimens d’espèces inscrites aux annexes I à III de la CITES doit tenir un contrôle de ses effectifs. Ce contrôle des effectifs doit contenir toutes les indications permettant d’établir que les spécimens mis dans le commerce ont été importés ou acquis conformément aux dispositions de la CITES.
 
-<sup>2</sup> Le contrôle des effectifs n’est pas requis pour le matériel végétal vivant qui a été reproduit artificiellement conformément aux dispositions de la convention, y compris les semences et les bulbes et tubercules dormants.
+<sup>2</sup> Le contrôle des effectifs n’est pas requis pour le matériel végétal vivant qui a été reproduit artificiellement conformément aux dispositions de la CITES, y compris les semences et les bulbes et tubercules dormants.
 
 <sup>3</sup> L’OVF peut obliger les entreprises commerciales professionnelles visées à l’al. 1 qui exportent souvent des spécimens:
 
@@ -107,28 +110,28 @@ Quiconque importe, fait transiter ou exporte des spécimens répond de l’inté
 
 ## Section 2 Conditions d’importation, de transit et d’exportation
 
-### Art. 7 Documents exigés par la convention <a id="art-7"></a>
+### Art. 7 Documents exigés par la CITES <a id="art-7"></a>
 
-<sup>1</sup> Les spécimens des espèces inscrites aux annexes I à III de la convention ne peuvent être importés ou admis au transit que sur présentation des permis et certificats requis par la convention et la présente ordonnance.
+<sup>1</sup> Les spécimens des espèces inscrites aux annexes I à III de la CITES ne peuvent être importés ou admis au transit que sur présentation des permis et certificats requis par la CITES et la présente ordonnance.
 
-<sup>2</sup> Les permis et certificats doivent répondre aux exigences de la convention et leur contenu doit attester sans lacune l’origine du lot qu’ils accompagnent. L’original ou une traduction officiellement légalisée doit être libellé dans l’une des langues officielles suisses, en anglais ou en espagnol.
+<sup>2</sup> Les permis et certificats doivent répondre aux exigences de la CITES et leur contenu doit attester sans lacune l’origine du lot qu’ils accompagnent. L’original ou une traduction officiellement légalisée doit être libellé dans l’une des langues officielles suisses, en anglais ou en espagnol.
 
-<sup>3</sup> Les spécimens des espèces inscrites aux annexes I à III de la convention produits ou prélevés dans la nature en Suisse ne peuvent être exportés que sur présentation des permis ou certificats de l’OVF requis.
+<sup>3</sup> Les spécimens des espèces inscrites aux annexes I à III de la CITES produits ou prélevés dans la nature en Suisse ne peuvent être exportés que sur présentation des permis ou certificats de l’OVF requis.
 
 ### Art. 8 Régime des permis <a id="art-8"></a>
 
 <sup>1</sup> Un permis de l’OVF est requis pour:
 
-- a. importer, faire transiter et exporter des spécimens des espèces animales inscrites aux annexes I à III de la convention;
-- b. importer, faire transiter et exporter des spécimens des espèces végétales inscrites à l’annexe I de la convention;
-- c. exporter des spécimens des espèces végétales inscrites aux annexes II et III de la convention;
-- d. importer, faire transiter et exporter des spécimens des espèces d’oiseaux et de mammifères protégés en vertu de la loi du 20 juin 1986 sur la chasse;
-- e. importer des animaux vivants des espèces non domestiquées de mammifères, d’oiseaux, de reptiles et d’amphibiens visées à l’art. 1, al. 1, let. f; f. importer des poissons et des écrevisses, y compris leurs oeufs, considérés comme étrangers au pays ou étrangers à la région au sens de l’art. 6 de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)[^art_8-1], à moins que l’art. 8 OLFP ne prévoie une exemption d’autorisation.
+- a. importer, faire transiter et exporter des spécimens des espèces animales inscrites aux annexes I à III de la CITES;
+- b. importer, faire transiter et exporter des spécimens des espèces végétales inscrites à l’annexe I de la CITES;
+- c. exporter des spécimens des espèces végétales inscrites aux annexes II et III de la CITES; d. importer, faire transiter et exporter des spécimens des espèces d’oiseaux et de mammifères protégés en vertu de la loi du 20 juin 1986 sur la chasse;
+- e. importer des animaux vivants des espèces non domestiquées de mammifères, d’oiseaux, de reptiles et d’amphibiens visées à l’art. 1, al. 1, let. f;
+- f. importer des poissons et des écrevisses, y compris leurs oeufs, considérés comme étrangers au pays ou étrangers à la région au sens de l’art. 6 de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)[^art_8-1], à moins que l’art. 8 OLFP ne prévoie une exemption d’autorisation.
 
 <sup>2</sup> Le DFE peut:
 
-- a. prévoir un permis d’importation pour les spécimens des espèces végétales inscrites aux annexes II et III de la convention, si l’identification de ces spécimens pose des problèmes aux organes d’exécution;
-- b. renoncer à exiger le permis d’importation pour les spécimens des espèces animales inscrites aux annexes II et III de la convention si les contrôles requis peuvent être effectués dans le pays.
+- a. prévoir un permis d’importation pour les spécimens des espèces végétales inscrites aux annexes II et III de la CITES, si l’identification de ces spécimens pose des problèmes aux organes d’exécution;
+- b. renoncer à exiger le permis d’importation pour les spécimens des espèces animales inscrites aux annexes II et III de la CITES si les contrôles requis peuvent être effectués dans le pays.
 
 [^art_8-1]: RS 923.01 
 
@@ -140,9 +143,9 @@ Dérogations applicables aux effets de déménagements et en cas d’usage perso
 
 - a. objets destinés à un usage personnel ou effets de déménagement;
 - b. ayant été acquis dans le pays où leur propriétaire séjourne habituellement;
-- c. n’ayant pas été acquis dans un pays susceptible d’être un pays d’origine de l’espèce concernée s’il s’agit de spécimens des espèces inscrites à l’annexe II de la convention.
+- c. n’ayant pas été acquis dans un pays susceptible d’être un pays d’origine de l’espèce concernée s’il s’agit de spécimens des espèces inscrites à l’annexe II de la CITES.
 
-<sup>2</sup> Sur recommandation de la Conférence des Parties visée à l’art. XI de la convention, le DFE peut renoncer à exiger le document visé à l’art. 7, les permis visés à l’art. 8 ou la déclaration visée à l’art. 22 pour certains spécimens non vivants importés en trafic voyageurs à usage personnel. Le DFE fixe les quantités maximales.
+<sup>2</sup> Sur recommandation de la Conférence des Parties visée à l’art. XI de la CITES, le DFE peut renoncer à exiger le document visé à l’art. 7, les permis visés à l’art. 8 ou la déclaration visée à l’art. 22 pour certains spécimens non vivants importés en trafic voyageurs à usage personnel. Le DFE fixe les quantités maximales.
 
 ### Art. 10 Demandes <a id="art-10"></a>
 
@@ -150,13 +153,13 @@ Les demandes de permis doivent être adressées à l’OVF.
 
 ### Art. 11 Conditions générales d’obtention d’un permis <a id="art-11"></a>
 
-Les permis requis en vertu de l’art. 8, al. 1, let. a à d, et 2, let. a, sont délivrés si les conditions fixées aux art. III à VI de la convention sont remplies et si les dispositions des art. 18 et 19 sont respectées.
+Les permis requis en vertu de l’art. 8, al. 1, let. a à d, et 2, let. a, sont délivrés si les conditions fixées aux art. III à VI de la CITES sont remplies et si les dispositions des art. 18 et 19 sont respectées.
 
 ### Art. 12 Permis d’importation <a id="art-12"></a>
 
 <sup>1</sup> Le permis d’importation requis en vertu de l’art. 8, al. 1, let. f, est délivré si l’autorité fédérale compétente pour la pêche confirme que les exigences fixées à l’art. 6 de la loi du 21 juin 1991 sur la pêche sont remplies.
 
-<sup>2</sup> Le permis d’importation pour les animaux vivants des espèces inscrites à l’annexe I capturés dans la nature est délivré si les conditions fixées dans la convention sont remplies et si les installations pour héberger les animaux satisfont aux recommandations de la commission technique.
+<sup>2</sup> Le permis d’importation pour les animaux vivants des espèces inscrites à l’annexe I capturés dans la nature est délivré si les conditions fixées dans la CITES sont remplies et si les installations pour héberger les animaux satisfont aux recommandations de la commission technique.
 
 <sup>3</sup> L’OVF fixe le lieu du contrôle dans les permis d’importation.
 
@@ -166,19 +169,19 @@ Le permis d’importation pour les animaux vivants requis à l’art. 8, al. 1, 
 
 ### Art. 14 Permis d’exportation et certificat de réexportation <a id="art-14"></a>
 
-Quiconque veut exporter ou réexporter des spécimens auxquels la convention est applicable doit:
+Quiconque veut exporter ou réexporter des spécimens auxquels la CITES est applicable doit:
 
-- a. confirmer qu’il connaît les dispositions de la convention;
-- b. apporter la preuve que les spécimens n’ont pas été acquis en infraction à la convention;
-- c. en cas de réexportation: apporter la preuve que les spécimens ont été importés dans le respect des dispositions de la convention.
+- a. confirmer qu’il connaît les dispositions de la CITES;
+- b. apporter la preuve que les spécimens n’ont pas été acquis en infraction à la CITES;
+- c. en cas de réexportation: apporter la preuve que les spécimens ont été importés dans le respect des dispositions de la CITES.
 
-### Art. 15 Spécimens dits «pré-Convention» <a id="art-15"></a>
+### Art. 15 Spécimens dits «pré-CITES» <a id="art-15"></a>
 
-<sup>1</sup> Lorsque les spécimens ont été acquis avant que la convention ne leur soit applicable (spécimens dits «pré-Convention»), le permis d’importation est délivré sur présentation d’un certificat pré-Convention émis par l’autorité compétente du pays de provenance.
+<sup>1</sup> Lorsque les spécimens ont été acquis avant que la CITES ne leur soit applicable (spécimens dits «pré-CITES»), le permis d’importation est délivré sur présentation d’un certificat pré-CITES émis par l’autorité compétente du pays de provenance.
 
-<sup>2</sup> Le certificat permettant de réexporter de tels spécimens est délivré si la preuve est apportée que lors de leur importation, les spécimens étaient accompagnés d’un certificat pré-Convention émis par l’autorité compétente du pays de provenance.
+<sup>2</sup> Le certificat permettant de réexporter de tels spécimens est délivré si la preuve est apportée que lors de leur importation, les spécimens étaient accompagnés d’un certificat pré-CITES émis par l’autorité compétente du pays de provenance.
 
-<sup>3</sup> Pour l’exportation de tels spécimens, le certificat pré-Convention est délivré si le requérant apporte une preuve suffisante que les spécimens ont été acquis avant que les dispositions de la convention ne leur soient applicables.
+<sup>3</sup> Pour l’exportation de tels spécimens, le certificat pré-CITES est délivré si le requérant apporte une preuve suffisante que les spécimens ont été acquis avant que les dispositions de la CITES ne leur soient applicables.
 
 ### Art. 16 Permis de longue durée <a id="art-16"></a>
 
@@ -187,17 +190,17 @@ Quiconque veut exporter ou réexporter des spécimens auxquels la convention est
 <sup>2</sup> Les requérants doivent:
 
 - a. posséder un siège commercial sur le territoire douanier;
-- b. offrir toutes les garanties quant au respect des dispositions de la convention.
+- b. offrir toutes les garanties quant au respect des dispositions de la CITES.
 
 ### Art. 17 Certificats spéciaux <a id="art-17"></a>
 
-<sup>1</sup> Si les conditions de l’art. VII, par. 3, de la convention sont remplies, l’OVF peut délivrer, pour des passages transfrontaliers répétés, des certificats pour:
+<sup>1</sup> Si les conditions de l’art. VII, par. 3, de la CITES sont remplies, l’OVF peut délivrer, pour des passages transfrontaliers répétés, des certificats pour:
 
 - a. les animaux vivants détenus en propriété personnelle (certificate of ownership);
 - b. les animaux de cirque;
 - c. les plantes vivantes présentées à des expositions.
 
-<sup>2</sup> Les spécimens ne doivent pas avoir été acquis en infraction à la convention.
+<sup>2</sup> Les spécimens ne doivent pas avoir été acquis en infraction à la CITES.
 
 <sup>3</sup> Les animaux vivants doivent être enregistrés à l’OVF.
 
@@ -205,7 +208,7 @@ Quiconque veut exporter ou réexporter des spécimens auxquels la convention est
 
 ### Art. 18 Conditions spéciales <a id="art-18"></a>
 
-<sup>1</sup> Si la survie d’une espèce animale, protégée par inscription à l’annexe I dépend essentiellement de la détention de spécimens en captivité, les conditions à l’octroi d’un permis selon l’art. III de la convention s’appliquent également lorsque les animaux sont nés en captivité. L’OVF dresse la liste des espèces concernées dans une ordonnance de l’office en prenant l’avis de la commission technique.
+<sup>1</sup> Si la survie d’une espèce animale, protégée par inscription à l’annexe I dépend essentiellement de la détention de spécimens en captivité, les conditions à l’octroi d’un permis selon l’art. III de la CITES s’appliquent également lorsque les animaux sont nés en captivité. L’OVF dresse la liste des espèces concernées dans une ordonnance de l’office en prenant l’avis de la commission technique.
 
 <sup>2</sup> L’importation, le transit et l’exportation de spécimens visés à l’art. 8, al. 1, let. d, requièrent un certificat de l’autorité de la chasse ou de la protection de la nature du pays d’origine attestant leur acquisition légale.
 
@@ -239,7 +242,7 @@ L’OVF autorise l’importation, en vue de leur lâcher, d’animaux pouvant ê
 
 <sup>1</sup> Le DFE peut limiter l’importation d’animaux vivants à certaines classes d’âge et à certaines saisons si ces restrictions contribuent au maintien de l’espèce.
 
-<sup>2</sup> Sur recommandation du Comité permanent de la convention et au motif de violations avérées de la convention, le DFE peut interdire provisoirement l’importation:
+<sup>2</sup> Sur recommandation du Comité permanent de la CITES et au motif de violations avérées de la CITES, le DFE peut interdire provisoirement l’importation:
 
 - a. de spécimens de certaines espèces en provenance de certains pays;
 - b. de tous les spécimens en provenance de certains pays;
@@ -253,7 +256,7 @@ L’OVF autorise l’importation, en vue de leur lâcher, d’animaux pouvant ê
 
 <sup>3</sup> La déclaration est aussi obligatoire en trafic voyageurs sous réserve de l’art. 9, al. 2.
 
-<sup>4</sup> La déclaration n’est pas obligatoire pour les poissons, les écrevisses et leurs oeufs, s’il ne sont pas protégés par une inscription aux annexes I à III de la convention.
+<sup>4</sup> La déclaration n’est pas obligatoire pour les poissons, les écrevisses et leurs oeufs, s’il ne sont pas protégés par une inscription aux annexes I à III de la CITES.
 
 ## Section 3 Organisation de l’exécution
 
@@ -261,17 +264,19 @@ L’OVF autorise l’importation, en vue de leur lâcher, d’animaux pouvant ê
 
 DFE
 
-Le DFE décide des modifications des annexes I et II de la Convention ainsi que du dépôt, du retrait ou de la modification de réserves au sujet d’espèces inscrites aux annexes I et II de la Convention.
+<sup>1</sup> Le DFE statue sur les amendements des annexes I et II de la CITES et sur le dépôt, le retrait ou la modification des réserves relatives aux annexes I et II de la CITES.
 
-[^art_22a-1]: Introduit par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4619). 
+<sup>2</sup> Il statue sur les modifications et sur le dépôt ou le retrait d’objections relatives aux modifications apportées à l’annexe de la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine.
+
+[^art_22a-1]: Introduit par le ch. I de l’O du 26 sept. 2008 (RO 2008 4619). Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 553). 
 
 ### Art. 23 OVF <a id="art-23"></a>
 
-<sup>1</sup> L’organe de gestion au sens de l’art. IX, par. 1, let. a, de la convention est l’OVF.
+<sup>1</sup> L’organe de gestion au sens de l’art. IX, par. 1, let. a, de la CITES est l’OVF.
 
 <sup>2</sup> L’OVF:
 
-- a. traite avec les autres Etats contractants et avec le Secrétariat de la convention (art. IX, par. 2, de la conv.);
+- a.[^art_23-1] traite avec les autres Etats contractants et avec le Secrétariat de la CITES (art. IX, par. 2, CITES);
 - b. fixe d’entente avec l’Administration des douanes les bureaux de douane par lesquels peuvent être importés ou exportés les animaux, les plantes et les produits visés à l’art. 1, al. 2, et fixe les heures de présence des organes de contrôle;
 - c. peut désigner des experts auxquels les organes de contrôle peuvent faire appel au cas par cas;
 - d. organise des cours d’instruction pour les organes de contrôle et, au besoin, fait appel à d’autres services;
@@ -283,11 +288,13 @@ Le DFE décide des modifications des annexes I et II de la Convention ainsi que 
 
 <sup>3</sup> L’OVF donne les instructions au Service phytosanitaire d’entente avec l’Office fédéral de l’agriculture.
 
+[^art_23-1]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 553). 
+
 ### Art. 24 Organes de contrôle <a id="art-24"></a>
 
 <sup>1</sup> Les organes de contrôle sont:
 
-- a.[^art_24-1] l'OVF;
+- a.[^art_24-1] l’OVF;
 - b. …[^art_24-2]
 - c. le Service phytosanitaire;
 - d. l’Administration des douanes;
@@ -306,7 +313,7 @@ Les organes des polices cantonales et locales secondent l’OVF et les autorité
 
 <sup>1</sup> Le Conseil fédéral nomme une Commission technique qui comprend sept à neuf membres. La commission se compose d’experts en zoologie, en botanique, en détention d’animaux sauvages et d’experts en protection de la nature dans les matières zoologiques et botaniques. Le Conseil fédéral nomme le président.
 
-<sup>2</sup> La commission technique conseille l’OVF pour toutes les questions liées à la convention et peut en tout temps lui faire des suggestions quant à l’exécution de celle-ci.
+<sup>2</sup> La commission technique conseille l’OVF pour toutes les questions liées à la CITES et peut en tout temps lui faire des suggestions quant à l’exécution de celle-ci.
 
 ## Section 4 Contrôles et mesures prises aux bureaux de douane
 
@@ -361,7 +368,7 @@ En cas de suspicion, les organes de contrôle peuvent contrôler les lots en tra
 
 ### Art. 31 Dépôt franc sous douane <a id="art-31"></a>
 
-<sup>1</sup> Si des lots de spécimens inscrits aux annexes I à III de la convention sont entre-posés dans un dépôt franc sous douane, ils sont contrôlés conformément aux dispositions applicables en cas d’importation.
+<sup>1</sup> Si des lots de spécimens inscrits aux annexes I à III de la CITES sont entreposés dans un dépôt franc sous douane, ils sont contrôlés conformément aux dispositions applicables en cas d’importation.
 
 <sup>2</sup> La personne assujettie à l’obligation de déclarer doit déclarer au bureau de douane les envois au moment de leur entreposage en lui présentant les permis et certificats requis.
 
@@ -399,9 +406,9 @@ En cas de suspicion, les organes de contrôle peuvent contrôler les lots en tra
 - a. lorsque leur renvoi à l’expéditeur est impossible;
 - b. lorsque leur renvoi ne saurait être exigé en vertu des prescriptions régissant la protection des animaux;
 - c. lorsqu’il y a lieu de soupçonner qu’ils font l’objet d’un commerce illégal, ou
-- d. lorsque les permis ou certificats exigés par la convention ne sont pas présentés lors du transit ou de l’exportation.
+- d. lorsque les permis ou certificats exigés par la CITES ne sont pas présentés lors du transit ou de l’exportation.
 
-<sup>2</sup> En cas de transit aux aéroports nationaux, ils séquestrent les lots si des spécimens inscrits à l’annexe I de la convention ou des animaux vivants ont été contestés.
+<sup>2</sup> En cas de transit aux aéroports nationaux, ils séquestrent les lots si des spécimens inscrits à l’annexe I de la CITES ou des animaux vivants ont été contestés.
 
 <sup>3</sup> Tant que la décision concernant l’une des mesures prévues à l’art. 33, al. 2, let. b à d, n’est pas tombée ou tant que le lot n’a pas été libéré, les organes d’exécution hébergent ou entreposent les spécimens séquestrés, aux frais et aux risques de la personne assujettie à l’obligation de déclarer. Ils peuvent exiger le versement d’une caution à cet effet.
 
@@ -415,11 +422,11 @@ Si les lots ou les documents ne s’écartent que de manière marginale de leur 
 
 <sup>1</sup> L’OVF confisque les lots:
 
-- a. si l’émission de permis et de certificats n’est pas possible au regard des dispositions de la convention, ou
+- a. si l’émission de permis et de certificats n’est pas possible au regard des dispositions de la CITES, ou
 - b. si les documents manquants ne sont pas présentés dans le délai imparti par les organes de contrôle;
 - c.[^art_36-1] s’il s’agit d’un bien sans maître.
 
-<sup>2</sup> Les spécimens confisqués sont renvoyés au pays exportateur après l’avoir consulté et aux frais de celui-ci ou transportés dans un centre de protection ou dans un autre endroit que l’OVF juge approprié et conforme aux buts visés par la convention.
+<sup>2</sup> Les spécimens confisqués sont renvoyés au pays exportateur après l’avoir consulté et aux frais de celui-ci ou transportés dans un centre de protection ou dans un autre endroit que l’OVF juge approprié et conforme aux buts visés par la CITES.
 
 <sup>3</sup> Lorsque l’élimination de spécimens confisqués s’impose, les dispositions de l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux[^art_36-2] sont applicables.
 
@@ -428,7 +435,7 @@ Si les lots ou les documents ne s’écartent que de manière marginale de leur 
 
 ### Art. 37 Mise en vente <a id="art-37"></a>
 
-L’OVF peut mettre en vente les spécimens confisqués si la convention le permet et pour autant que le bénéfice serve à soutenir des projets de recherche et d’application visant à atteindre les objectifs de la convention, si possible dans les pays d’origine des spécimens confisqués.
+L’OVF peut mettre en vente les spécimens confisqués si la CITES le permet et pour autant que le bénéfice serve à soutenir des projets de recherche et d’application visant à atteindre les objectifs de la CITES, si possible dans les pays d’origine des spécimens confisqués.
 
 ## Section 5 Contrôles et mesures en Suisse
 
