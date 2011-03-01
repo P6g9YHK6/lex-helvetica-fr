@@ -18,7 +18,7 @@
 | [131.219](131.219%20Constitution%20du%20canton%20de%20Fribourg.md) | Constitution du canton de Fribourg, du 16 mai 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2006-06-12 |
 | [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
-| [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2008-03-06 |
+| [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2011-03-02 |
 | [131.223](131.223%20Constitution%20du%20canton%20de%20Schaffhouse.md) | Constitution du canton de Schaffhouse, du 17 juin 2002 |  | 2003-01-01 | 2008-12-18 |
 | [131.224.2](131.224.2%20Constitution%20du%20canton%20d%27Appenzell%20Rhodes-Int%C3%A9rieures.md) | Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872 |  | 1873-04-27 | 2009-05-28 |
 | [131.225](131.225%20Constitution%20du%20Canton%20de%20Saint-Gall.md) | Constitution du Canton de Saint-Gall, du 10 juin 2001 |  | 2003-01-01 | 2010-06-08 |
