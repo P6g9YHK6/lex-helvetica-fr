@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [I 2 30.01](I%202%2030.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20ventes%20volontaires%20aux%20ench%C3%A8res%20publiques%20%28RVVE%29.md) | Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques | RVVE | 1994-01-01 | 2010-05-18 |
 | [I 2 36](I%202%2036%20Loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28LIDL%29.md) | Loi instituant le dépôt légal | LIDL | 2000-01-15 | 2000-01-15 |
 | [I 2 36.01](I%202%2036.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28RIDL%29.md) | Règlement d’application de la loi instituant le dépôt légal | RIDL | 1994-01-01 | 2011-01-01 |
-| [I 2 37.03](I%202%2037.03%20R%C3%A8glement%20sur%20les%20%C3%A9diteurs%20et%20imprimeurs%20%28REI%29.md) | Règlement sur les éditeurs et imprimeurs | REI | 2003-03-20 | 2003-03-20 |
 | [I 2 43](I%202%2043%20Loi%20sur%20les%20pr%C3%AAteurs%20professionnels%2C%20les%20pr%C3%AAts%20d%E2%80%99argent%20et%20l%E2%80%99octroi%20de%20cr%C3%A9dits%20%28LPr%C3%AAt%29.md) | Loi sur les prêteurs professionnels, les prêts d’argent et l’octroi de crédits | LPrêt | 2004-01-01 | 2007-01-27 |
 | [I 2 43.01](I%202%2043.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20pr%C3%AAteurs%20professionnels%2C%20les%20pr%C3%AAts%20d%27argent%20et%20l%27octroi%E2%80%A6%20%28RPr%C3%AAt%29.md) | Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits | RPrêt | 2004-06-03 | 2010-11-11 |
 | [I 2 46.03](I%202%2046.03%20R%C3%A8glement%20relatif%20aux%20traducteurs-jur%C3%A9s%20%28RTJ%29.md) | Règlement relatif aux traducteurs-jurés | RTJ | 2004-12-14 | 2011-01-01 |
