@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2011-01-01 |
-| [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2010-08-31 |
+| [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2011-03-15 |
 | [F 1 05.04](F%201%2005.04%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20des%20membres%20du%20corps%20de%20police%20%28RComPol%29.md) | Règlement instituant une commission paritaire des membres du corps de police | RComPol | 2005-06-07 | 2010-05-18 |
 | [F 1 05.05](F%201%2005.05%20R%C3%A8glement%20concernant%20l%27%C3%A9charpe%20du%20chef%20de%20la%20police%2C%20des%20commissaires%20et%20officiers%20de%20police.md) | Règlement concernant l'écharpe du chef de la police, des commissaires et officiers de police |  | 1993-12-09 | 1993-12-09 |
 | [F 1 05.10](F%201%2005.10%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20des%20fonctionnaires%20de%20police%20%28RIPol%29.md) | Règlement concernant les indemnités des fonctionnaires de police | RIPol | 2010-01-01 | 2010-06-01 |
