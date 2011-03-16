@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -22,4 +22,3 @@
 | [M 2 60.03](M%202%2060.03%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20r%C3%A9pression%20des%20fraudes%20dans%20le%20commerce%20des%20engrais%E2%80%A6%20%28RRFCE%29.md) | Règlement d’application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture | RRFCE | 1994-01-01 | 2010-05-18 |
 | [M 2 60.06](M%202%2060.06%20R%C3%A8glement%20concernant%20l%E2%80%99emploi%20de%20produits%20toxiques%20pour%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%28RPTV%29.md) | Règlement concernant l’emploi de produits toxiques pour la protection des végétaux | RPTV | 1994-10-27 | 2010-05-18 |
 | [M 2 60.09](M%202%2060.09%20R%C3%A8glement%20concernant%20l%27utilisation%20de%20certains%20produits%20toxiques%20en%20agriculture%20et%20dans%E2%80%A6%20%28RPTAI%29.md) | Règlement concernant l'utilisation de certains produits toxiques en agriculture et dans l'industrie des denrées alimentaires | RPTAI | 1994-01-01 | 2010-05-18 |
-| [M 2 65.04](M%202%2065.04%20R%C3%A8glement%20fixant%20les%20tarifs%20du%20laboratoire%20cantonal%20d%E2%80%99agronomie%20%28RTLCA%29.md) | Règlement fixant les tarifs du laboratoire cantonal d’agronomie | RTLCA | 1993-01-07 | 1993-01-07 |
