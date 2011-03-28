@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2011-01-18"
+version_date: "2011-03-29"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -419,10 +419,7 @@ Lors de la dernière année de la législature, le bureau, après avoir consult�
 - c) chaque heure de séance de sous-commission à laquelle ils assistent;
 - d) une réunion des groupes par session du Grand Conseil.(19)
 
-2 En cas de suspension de séance plénière, le bureau décide si une indemnité est due pour chaque partie de la séance. (19) 3 Il n’est pas attribué d’indemnité pour les séances de commission qui ont lieu entièrement pendant les séances du Grand Conseil. 4 Chaque groupe, après en avoir fixé les modalités, peut demander au secrétariat général du Grand Conseil d'opérer une retenue sur les jetons de présence de ses députés. (76) 5 En outre, chaque groupe reçoit, une fois par année, une somme comprenant :
-
-- a) un montant égal pour tous les groupes;
-- b) un montant fixe au prorata du nombre de députés du groupe.
+2 En cas de suspension de séance plénière, le bureau décide si une indemnité est due pour chaque partie de la séance. (19) 3 Il n’est pas attribué d’indemnité pour les séances de commission qui ont lieu entièrement pendant les séances du Grand Conseil. 4 Chaque groupe, après en avoir fixé les modalités, peut demander au secrétariat général du Grand Conseil d'opérer une retenue sur les jetons de présence de ses députés. (76) 5 Une somme de 100 000 F est allouée chaque année aux partis politiques représentés au Grand Conseil; de même, ils reçoivent pour chaque député élu sur leur liste la somme annuelle de 7 000 F.(95) 6 Les montants prévus à l’alinéa 5 sont indexés à chaque début de législature selon l’indice genevois des prix à la consommation, l’indice de base étant celui de l’année de l’entrée en vigueur de la présente loi.(95)
 
 #### Art. 48 Majoration <a id="art-48"></a>
 
@@ -1045,9 +1042,7 @@ L’auteur d’une demande d’interpellation peut en tout temps la retirer.
 1 Le député développe son interpellation. 2 Le Conseil d’Etat doit répondre :
 
 - a) autant que possible sur-le-champ;
-- b) à une séance ultérieure, oralement ou exceptionnellement par écrit, mais au plus tard à la première session qui suit l’expiration d’un délai d’un mois. (47)
-
-3 L’interpellateur peut répliquer sur-le-champ ou annoncer qu’il le fera lors d’une session ultérieure. (47) 4 Le Conseil d’Etat a la faculté de dupliquer, mais immédiatement après la réplique de l’interpellateur. 5 Le président peut exceptionnellement accorder encore une fois la parole à l’interpellateur.
+- b) à une séance ultérieure, oralement ou exceptionnellement par écrit, mais au plus tard à la première session qui suit l’expiration d’un délai d’un mois. (47) 3 L’interpellateur peut répliquer sur-le-champ ou annoncer qu’il le fera lors d’une session ultérieure. (47) 4 Le Conseil d’Etat a la faculté de dupliquer, mais immédiatement après la réplique de l’interpellateur. 5 Le président peut exceptionnellement accorder encore une fois la parole à l’interpellateur.
 
 #### Art. 162(19) Prise à partie <a id="art-162"></a>
 
@@ -1600,9 +1595,9 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 - a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
-- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91) 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions
+- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
 
-5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ##### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1899,3 +1894,5 @@ Modifications :
 93\. n. : 177G; 19.11.2010 18.01.2011 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 
 94\. n.t. : section 3 du chap. II du titre IV, 200 19.11.2010 18.01.2011
+
+95\. n. : 47/6; n.t. : 47/5 27.01.2011 29.03.2011
