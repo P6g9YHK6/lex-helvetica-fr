@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2011-01-18"
+version_date: "2011-03-29"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -391,9 +391,7 @@ Lors de la dernière année de la législature, le bureau, après avoir consult�
 - a) chaque séance plénière;
 - b) chaque heure de séance de commission;
 - c) chaque heure de séance de sous-commission à laquelle ils assistent;
-- d) une réunion des groupes par session du Grand Conseil.(19) 2 En cas de suspension de séance plénière, le bureau décide si une indemnité est due pour chaque partie de la séance. (19) 3 Il n’est pas attribué d’indemnité pour les séances de commission qui ont lieu entièrement pendant les séances du Grand Conseil. 4 Chaque groupe, après en avoir fixé les modalités, peut demander au secrétariat général du Grand Conseil d'opérer une retenue sur les jetons de présence de ses députés. (76) 5 En outre, chaque groupe reçoit, une fois par année, une somme comprenant :
-- a) un montant égal pour tous les groupes;
-- b) un montant fixe au prorata du nombre de députés du groupe.
+- d) une réunion des groupes par session du Grand Conseil.(19) 2 En cas de suspension de séance plénière, le bureau décide si une indemnité est due pour chaque partie de la séance. (19) 3 Il n’est pas attribué d’indemnité pour les séances de commission qui ont lieu entièrement pendant les séances du Grand Conseil. 4 Chaque groupe, après en avoir fixé les modalités, peut demander au secrétariat général du Grand Conseil d'opérer une retenue sur les jetons de présence de ses députés. (76) 5 Une somme de 100 000 F est allouée chaque année aux partis politiques représentés au Grand Conseil; de même, ils reçoivent pour chaque député élu sur leur liste la somme annuelle de 7 000 F.(95) 6 Les montants prévus à l’alinéa 5 sont indexés à chaque début de législature selon l’indice genevois des prix à la consommation, l’indice de base étant celui de l’année de l’entrée en vigueur de la présente loi.(95)
 
 ### Art. 48 Majoration <a id="art-48"></a>
 
@@ -1813,3 +1811,5 @@ Modifications :
 93\. n. : 177G; 19.11.2010 18.01.2011 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 
 94\. n.t. : section 3 du chap. II du titre IV, 200 19.11.2010 18.01.2011
+
+95\. n. : 47/6; n.t. : 47/5 27.01.2011 29.03.2011
