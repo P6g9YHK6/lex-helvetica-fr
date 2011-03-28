@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2011-01-01"
+version_date: "2011-03-29"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -150,7 +150,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 - d) offre des dangers particuliers (notamment incendie, émanations nocives ou explosions), si la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
 - e) peut créer, par sa nature, sa situation ou le trafic que provoque sa destination ou son exploitation, un danger ou une gêne durable pour la circulation.
 
-2 Est réservée l’application de l’ordonnance sur la protection contre le bruit, du 15 décembre 1986.
+2 Est réservée l’application de l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986.
 
 #### Art. 15 Esthétique des constructions <a id="art-15"></a>
 
@@ -720,21 +720,21 @@ Dans la mesure où il n’y est pas dérogé par l’article 106, les dispositio
 
 1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est conforme aux exigences du plan directeur des transports, et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports publics. 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux exigences précitées. 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la construction d’un immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une amélioration sensible de l’environnement ou de la circulation.
 
-#### Art. 109(9) Dispositions en faveur des personnes handicapées <a id="art-109"></a>
+#### Art. 109(9) Accessibilité des constructions et installations(49) <a id="art-109"></a>
 
-1 Les constructions et installations doivent être conçues et aménagées de manière à favoriser l’autonomie des personnes handicapées, notamment de celles se déplaçant en fauteuil roulant, plus particulièrement :
+1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à en permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir ou à communiquer.(49) 2 L’alinéa 1 s’applique à la construction et aux transformations importantes des constructions et installations permanentes ou provisoires suivantes :
 
-- a) dans les nouveaux bâtiments publics ou ouverts au public;
-- b) dans les nouveaux bâtiments offrant un certain nombre de places de travail ou les nouveaux bâtiments industriels;
-- c) dans les nouveaux immeubles collectifs de logements.
+- a) constructions et installations accessibles au public;
+- b) bâtiments offrant des places de travail;
+- c) habitations collectives de logements subventionnées ou non.(49)
 
-2 L’alinéa 1 s’applique aux bâtiments faisant l’objet de transformations importantes, de même qu’aux constructions provisoires, ceci pour autant que les aménagements en faveur des personnes handicapées n’entraînent pas de frais disproportionnés. 3 Dans les nouveaux immeubles de logements bénéficiant de l’aide des pouvoirs publics, mis au bénéfice des normes de la zone de développement, il peut être exigé qu’un certain nombre de logements soient conçus pour des utilisateurs handicapés – notamment pour des personnes qui se déplacent en fauteuil roulant – ou soient facilement adaptables à leurs besoins. 4 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût et à leur utilité. 5 Le département peut déroger aux dispositions de la présente loi lorsque les mesures ordonnées :
+3 Le règlement d'application détermine à partir de quel nombre de places de travail et de logements l'alinéa 2 s'applique ainsi que les mesures à prendre. Lors de son élaboration, le département consulte les milieux intéressés, notamment les associations actives depuis plus de 3 ans dans le secteur du handicap ou de la personne âgée.(49) 4 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût et à leur utilité. 5 Dans les nouveaux immeubles d’habitation bénéficiant de l’aide des pouvoirs publics ou situés en zone de développement, le département peut exiger qu’un nombre suffisant de logements soient adaptés ou du moins facilement adaptables à des personnes en situation de handicap ou à mobilité réduite.(49) 6 Le département peut déroger aux dispositions du présent article si sa stricte application :
 
-- a) sont disproportionnées par rapport à leur coût ou à leur utilité;
-- b) se heurtent à des difficultés techniques majeures;
-- c) sont incompatibles avec des impératifs liés à la protection du patrimoine bâti.
+- a) entraîne des mesures disproportionnées par rapport à leur coût ou à leur utilité;
+- b) se heurte à des difficultés techniques majeures; ou
+- c) est incompatible avec des impératifs liés à la protection de l’environnement, de la nature ou du patrimoine bâti.
 
-Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la nature et des sites.
+Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la nature et des sites.(49)
 
 #### Art. 110 Exploitations rurales <a id="art-110"></a>
 
@@ -909,7 +909,7 @@ Lorsqu’il est compétent pour statuer en matière de constructions, le Tribuna
 
 ##### Art. 145 Recours <a id="art-145"></a>
 
-en général 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article 151 peut être déférée au Tribunal administratif de première instance(48); l’article 150 est réservé. de la commune 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation. des associations 3 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26) Composition du Tribunal administratif de première instance(48) 4 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(19)
+en général 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article 151 peut être déférée au Tribunal administratif de première instance(48); l’article 150 est réservé. 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation. des associations 3 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26) 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui affecte un nombre important de personnes handicapées appartient, en outre, aux associations d'importance nationale d'aide aux personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49) Composition du Tribunal administratif de première instance(48) 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
 
 ##### Art. 146 Moyens <a id="art-146"></a>
 
@@ -962,6 +962,10 @@ Les entreprises de remembrement foncier doivent se conformer, lors de la répart
 ### Art. 155 Clause abrogatoire <a id="art-155"></a>
 
 La loi sur les constructions et les installations diverses, du 25 mars 1961, est abrogée.
+
+### Art. 156(49) Dispositions transitoires <a id="art-156"></a>
+
+Modification du 28 janvier 2011 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -1057,3 +1061,8 @@ n.t. : 7, 137/1, 137/5
 | 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 | 01.01.2011 | 01.01.2011 |
 
 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
+
+| 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, | 28.01.2011 | 29.03.2011 |
+|---|---|---|
+
+(d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6

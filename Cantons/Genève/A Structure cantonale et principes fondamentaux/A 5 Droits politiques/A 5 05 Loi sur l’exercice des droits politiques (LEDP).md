@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2011-01-01"
+version_date: "2011-03-29"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 15 octobre 1982 (a)
 
 (Entrée en vigueur : 1er juillet 1983)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les droits politiques, du 17 décembre 1976; vu l’ordonnance sur les droits politiques, du 24 mai 1978; vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975; vu l'ordonnance sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29) vu la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les droits politiques, du 17 décembre 1976; vu l’ordonnance fédérale sur les droits politiques, du 24 mai 1978; vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975; vu l'ordonnance fédérale sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29) vu la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -187,9 +187,9 @@ Les listes des signatures peuvent être consultées au service des votations et 
 
 La chancellerie d'Etat vérifie si les prises de position et les listes de candidats remplissent les conditions légales.
 
-#### Art. 29A(19) Transparence <a id="art-29a"></a>
+#### Art. 29A(45) Transparence <a id="art-29a"></a>
 
-1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections fédérales, cantonales ou municipales soumet chaque année ses comptes annuels à l’inspection cantonale des finances, avec la liste de ses donateurs. 2 Les dons anonymes ou sous pseudonyme sont interdits. 3 De même, tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou municipale dépose dans les 60 jours les comptes relatifs à l’opération de vote concernée, y compris la liste des donateurs, à l’inspection cantonale des finances. 4 A défaut, la participation de l’Etat aux frais électoraux du parti politique, association ou groupement n’est pas versée. 5 Les comptes déposés et les listes de donateurs sont consultables par toute personne exerçant ses droits politiques dans le canton.
+Obligations en cas de dépôt de listes de candidats 1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou municipales, dans les communes dépassant 10 000 habitants, soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. 2 A défaut, la prise en charge par l'Etat, au sens des articles 30 et 82, n’est pas versée. 3 L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant leurs obligations et les délais à respecter. 4 Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou une fondation d’utilité publique poursuivant un but caritatif. Obligations en cas de prise de position pour les votations 5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l'autorité compétente les comptes relatifs à l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. 6 A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée. 7 L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter. Vérification et consultation publique 8 Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton. 9 Ils sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente. L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement. 10 Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
 
 ### Chapitre VI Affichage et propagande
 
@@ -483,9 +483,7 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 1 Les registres et les bulletins, ainsi que les données relatives au vote électronique, sont détruits en présence d'un délégué du service des votations et élections :
 
 - a) à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
-- b) le cas échéant : 1° après le prononcé des autorités de recours, 2° après l'achèvement des travaux de statistique qui peuvent être ordonnés. (38)
-
-2 Cette destruction fait l’objet d’un procès-verbal.
+- b) le cas échéant : 1° après le prononcé des autorités de recours, 2° après l'achèvement des travaux de statistique qui peuvent être ordonnés. (38) 2 Cette destruction fait l’objet d’un procès-verbal.
 
 ### Chapitre XIV Frais électoraux
 
@@ -507,6 +505,16 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 #### Art. 83(9) Propagande communale <a id="art-83"></a>
 
 1 Les communes ne sont pas autorisées à faire de la propagande électorale, ni à supporter les frais de celle des partis politiques, autres associations ou groupements. 2 Elles peuvent en revanche organiser des débats contradictoires ou y participer.
+
+#### Chapitre XV(45) Partis politiques
+
+##### Art. 83A(45) Principes <a id="art-83a"></a>
+
+Les partis politiques sont reconnus d’utilité publique.
+
+##### Art. 83B(45) Obligations <a id="art-83b"></a>
+
+1 Les partis politiques représentés au Grand Conseil sont tenus de se conformer aux exigences de transparence de l’article 29A. 2 A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil ne sont pas versés ou doivent être remboursés.
 
 ## Titre II Votations et élections
 
@@ -898,7 +906,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ##### Art. 164(9) Sièges non pourvus lors d’élections générales <a id="art-164"></a>
 
-1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
+1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
 
 ##### Art. 165 Ordre de remplacement <a id="art-165"></a>
 
@@ -1123,3 +1131,6 @@ n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94
 | 42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72) | 31.08.2010 | 31.08.2010 |
 | 43. n. : 119A; n.t. : 180 | 26.09.2010 | 01.01.2011 |
 | 44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1) | 01.01.2011 | 01.01.2011 |
+| 45. n. : chap. XV du titre I, 83A, 83B; | 27.01.2011 | 29.03.2011 |
+
+n.t. : 29A
