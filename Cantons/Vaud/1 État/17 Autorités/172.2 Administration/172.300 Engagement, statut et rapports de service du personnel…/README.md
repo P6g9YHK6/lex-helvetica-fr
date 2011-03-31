@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -24,4 +24,3 @@
 | [172.320.1](172.320.1%20ARR%C3%8AT%C3%89%20relatif%20%C3%A0%20la%20mise%20en%20oeuvre%20de%20la%20nouvelle%20politique%20salariale%20de%20l%27Etat%20de%20Vaud%20%28ANPS%29.md) | ARRÊTÉ relatif à la mise en oeuvre de la nouvelle politique salariale de l'Etat de Vaud | ANPS | 2008-12-01 | 2008-12-01 |
 | [172.320.2](172.320.2%20D%C3%89CRET%20relatif%20%C3%A0%20la%20compensation%20de%20l%27impact%20sur%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Vaud%E2%80%A6%20%28DNPS%29.md) | DÉCRET relatif à la compensation de l'impact sur la Caisse de pensions de l'Etat de Vaud de l'introduction de la nouvelle politique salariale | DNPS | 2010-06-01 | 2010-06-01 |
 | [172.33](172.33%20LOI%20sur%20la%20dur%C3%A9e%20des%20fonctions%20publiques%20cantonales%20%28LDur%29.md) | LOI sur la durée des fonctions publiques cantonales | LDur | 2005-05-01 | 2005-05-01 |
-| [172.35](172.35%20R%C3%88GLEMENT%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20locaux%20de%20l%27administration%20cantonale%20%28RIFAC%29.md) | RÈGLEMENT sur l'interdiction de fumer dans les locaux de l'administration cantonale | RIFAC | 2007-01-01 | 2007-01-01 |
