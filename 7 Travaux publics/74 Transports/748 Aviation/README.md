@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2011-01-01 ([RO 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
+| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2011-04-01 ([RO 2011 1119](https://fedlex.data.admin.ch/eli/oc/2011/165)) |
 | [748.01](748.01%20Ordonnance%20sur%20l%27aviation%20%28OSAv%29.md) | Ordonnance du 14 novembre 1973 sur l'aviation (OSAv) | OSAv | 1974-01-01 | 2009-10-15 ([RO 2009 5027](https://fedlex.data.admin.ch/eli/oc/2009/581)) |
 | [748.111.1](748.111.1%20Ordonnance%20sur%20la%20sauvegarde%20de%20la%20souverainet%C3%A9%20sur%20l%27espace%20a%C3%A9rien%20%28OSS%29.md) | Ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l'espace aérien (OSS) | OSS | 2005-05-01 | 2005-05-01 ([RO 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.111.2](748.111.2%20Ordonnance%20concernant%20les%20vols%20d%27essai%20dans%20le%20cadre%20du%20projet%20%C2%ABSolar%20Impulse%C2%BB.md) | Ordonnance du 17 février 2010 concernant les vols d'essai dans le cadre du projet «Solar Impulse» |  | 2010-04-01 | 2010-04-01 ([RO 2010 723](https://fedlex.data.admin.ch/eli/oc/2010/112)) |
