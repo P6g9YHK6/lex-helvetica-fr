@@ -4,6 +4,8 @@ title: "Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOS
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20100101/fr"
 version_date: "2010-01-01"
+stale: true
+current_version_date: "2011-04-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
