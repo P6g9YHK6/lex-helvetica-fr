@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2011-01-01 ([RO 2010 1603](https://fedlex.data.admin.ch/eli/oc/2010/229)) |
+| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2011-04-01 ([RO 2011 1111](https://fedlex.data.admin.ch/eli/oc/2011/161)) |
 | [747.224.111.1](747.224.111.1%20Ordonnance%20mettant%20en%20vigueur%20le%20r%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Ordonnance du 10 juin 1994 mettant en vigueur le règlement de police pour la navigation du Rhin |  | 1995-01-01 | 2008-01-01 ([RO 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.121](747.224.121%20R%C3%A8glement%20des%20patentes%20pour%20la%20navigation%20sur%20le%20Rhin%20%28R%C3%A8glement%20des%20patentes%20du%20Rhin%29.md) | Règlement des patentes pour la navigation sur le Rhin du 31 mai 2007 (Règlement des patentes du Rhin) |  | 2008-04-01 | 2010-04-01 ([RO 2010 589](https://fedlex.data.admin.ch/eli/oc/2010/88)) |
 | [747.224.121.1](747.224.121.1%20Ordonnance%20du%20DETEC%20concernant%20la%20mise%20en%20vigueur%20du%20r%C3%A8glement%20des%20patentes%20pour%20la%20navigation%E2%80%A6.md) | Ordonnance du DETEC du 19 septembre 2007 concernant la mise en vigueur du règlement des patentes pour la navigation sur le Rhin |  | 2008-04-01 | 2008-04-01 ([RO 2007 5045](https://fedlex.data.admin.ch/eli/oc/2007/706)) |
