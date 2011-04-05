@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.510.1](410.510.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20des%20mesures%20d%27assouplissement%20lors%20de%20l%27admission%20ou%20durant%E2%80%A6.md) | Arrêté concernant l'application des mesures d'assouplissement lors de l'admission ou durant la progression des élèves en scolarité obligatoire |  | 2002-09-30 | 2011-01-01 |
+| [410.510.1](410.510.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20des%20mesures%20d%27assouplissement%20lors%20de%20l%27admission%20ou%20durant%E2%80%A6.md) | Arrêté concernant l'application des mesures d'assouplissement lors de l'admission ou durant la progression des élèves en scolarité obligatoire |  | 2002-09-30 | 2011-04-06 |
 | [410.510.2](410.510.2%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27int%C3%A9gration%20d%27un-e%20%C3%A9l%C3%A8ve%20externe%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté relatif à l'intégration d'un-e élève externe dans la scolarité obligatoire |  | 2003-08-01 | 2011-01-01 |
 | [410.512.1](410.512.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20doublement%20volontaire%20de%20la%208e%20ann%C3%A9e%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant le doublement volontaire de la 8e année de la scolarité obligatoire |  | 1987-08-01 | 2011-01-01 |
 | [410.512.3](410.512.3%20Arr%C3%AAt%C3%A9%20relatif%20aux%20mesures%20particuli%C3%A8res%20pour%20les%20%C3%A9l%C3%A8ves%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté relatif aux mesures particulières pour les élèves de la scolarité obligatoire |  | 1997-08-01 | 2006-05-24 |
