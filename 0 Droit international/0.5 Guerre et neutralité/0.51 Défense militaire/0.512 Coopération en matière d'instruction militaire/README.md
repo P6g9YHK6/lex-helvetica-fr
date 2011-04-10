@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -21,4 +21,5 @@
 | [0.512.159.81](0.512.159.81%20Convention%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%20de%20la%20population%E2%80%A6%20%282005%29.md) | Convention du 31 janvier 2005 entre le Département fédéral de la défense, de la protection de la population et des sports, pour le Conseil fédéral suisse et le Ministère de la défense du Royaume de Norvège concernant les exercices, l'instruction et l'entraînement militaires |  | 2005-01-31 | 2005-01-31 ([RO 2005 5219](https://fedlex.data.admin.ch/eli/oc/2005/721)) |
 | [0.512.163.61](0.512.163.61%20Arrangement%20entre%20le%20Chef%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%E2%80%A6%20%282004%29.md) | Arrangement du 26 mai 2004 entre le Chef du Département fédéral de la défense, de la protection de la population et des sports, agissant pour le compte du Conseil fédéral suisse et le Ministre de la Défense du Royaume des Pays-Bas portant sur les activités communes des Forces aériennes suisses et de la Royal Netherlands Air Force |  | 2004-05-26 | 2004-05-26 ([RO 2006 637](https://fedlex.data.admin.ch/eli/oc/2006/91)) |
 | [0.512.163.62](0.512.163.62%20Convention%20avec%20le%20Gouvernement%20du%20Royaume%20des%20Pays-Bas%20concernant%20les%20exercices%2C%20l%27entra%C3%AEnement%E2%80%A6%20%282007%29.md) | Convention du 12 avril 2007 entre le Conseil fédéral suisse et le Gouvernement du Royaume des Pays-Bas concernant les exercices, l'entraînement et l'instruction militaires |  | 2008-06-03 | 2008-06-03 ([RO 2008 3199](https://fedlex.data.admin.ch/eli/oc/2008/427)) |
+| [0.512.166.51](0.512.166.51%20Accord%20avec%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%20de%20Russie%20sur%20la%20collaboration%20bilat%C3%A9rale%E2%80%A6%20%282011%29.md) | Accord du 11 avril 2011 entre le Conseil fédéral suisse et le Gouvernement de la Fédération de Russie sur la collaboration bilatérale en matière d'instruction militaire |  | 2011-04-11 | 2011-04-11 ([RO 2011 3753](https://fedlex.data.admin.ch/eli/oc/2011/528)) |
 | [0.512.176.71](0.512.176.71%20Convention%20de%20coop%C3%A9ration%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%E2%80%A6%20%282002%29.md) | Convention de coopération du 2 septembre 2002 entre le Département fédéral de la défense, de la protection de la population et des sports de la Confédération suisse et le Ministère de la défense d'Ukraine |  | 2002-09-02 | 2002-09-02 ([RO 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
