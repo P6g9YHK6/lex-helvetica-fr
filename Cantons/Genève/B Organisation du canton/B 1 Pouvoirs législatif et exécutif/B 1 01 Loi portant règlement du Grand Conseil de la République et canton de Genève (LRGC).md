@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2011-03-29"
+version_date: "2011-04-12"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -213,6 +213,10 @@ Dans les séances du Grand Conseil et des commissions, les députés qui, pour e
 - a) le Mémorial des séances;
 - b) la Feuille d’avis officielle.
 
+### Art. 26A(96) Communications des députés <a id="art-26a"></a>
+
+1 Les députés ne sont pas autorisés à s’exprimer au nom du Grand Conseil ou d’une commission, ni à donner à leurs communications une forme de nature à induire en erreur quant à l’identité de leur auteur. 2 Est notamment interdite l’utilisation des armoiries de l’Etat, sauf autorisation du bureau. 3 Les compétences du président, des membres du bureau, des présidents de commission et des rapporteurs sont réservées.
+
 ### Art. 27(19) Groupes et représentation dans les commissions <a id="art-27"></a>
 
 1 Les députés élus sur une même liste forment un seul groupe qui doit être composé de 7 personnes au moins. 2 Le député n’appartenant plus à un groupe, siège comme indépendant; dans ce cas, il ne peut plus faire partie de commissions. (47) 3 Si un ou plusieurs députés siègent comme indépendants, la composition des commissions reste inchangée. Toutefois, si, en cours de législature, l’effectif d’un groupe se réduit à moins de 5 députés, ce groupe ne peut plus être représenté en commission. 4 Dans ce cas, il est procédé à une nouvelle répartition à la proportionnelle des sièges en commission, conformément à l’article 179.
@@ -260,11 +264,16 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 - f) convoquer les chefs de groupe avant chaque session; (19)
 - g) se prononcer sur les demandes de levée du secret de fonction des membres du secrétariat général du Grand Conseil, à moins que le secret ne porte sur des informations à propos desquelles le secret est imposé aux députés.(76) 2 Le bureau peut nommer, après consultation des chefs de groupes, des commissions formées de députés pour étudier des projets dont il entend prendre l’initiative.
 
-### Art. 32A(19) Jurés cantonaux <a id="art-32a"></a>
+### Art. 32A(96) Respect du règlement <a id="art-32a"></a>
 
-Mode de procéder 1 Sur les listes de présentation transmises par le Conseil d’Etat au Grand Conseil, le bureau, après consultation des chefs de groupe, choisit 1 500 jurés proportionnellement aux nombres des noms présentés par les conseils municipaux. 2 Le président du Grand Conseil transmet les noms des 1 500 jurés au Conseil d’Etat.
+1 Sous réserve des compétences du président, le bureau veille à l’application du règlement. 2 Il peut enjoindre à un député de respecter le règlement. 3 En cas de contestation, il statue après avoir entendu le député concerné et consulté au besoin la commission législative.
 
-### Art. 32B(49) <a id="art-32b"></a>
+### Art. 32B(96) Sanctions disciplinaires <a id="art-32b"></a>
+
+1 Si un député enfreint le règlement, ne se conforme pas à une injonction du bureau ou viole son secret de fonction, le bureau peut, sans préjudice des sanctions plus sévères prévues par le droit fédéral ou cantonal :
+
+- a) lui infliger un blâme;
+- b) l’exclure pour 6 mois au plus des commissions dont il est membre. 2 Si le député s’oppose à la sanction, le Grand Conseil tranche à huis clos et sans débat, après avoir entendu un membre du bureau et le député concerné.
 
 ## Chapitre VI Présidence
 
@@ -623,11 +632,9 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 
 ### Art. 91 Exclusion de la séance <a id="art-91"></a>
 
-1 Si la personne rappelée à l’ordre continue de troubler la séance, dans le sens indiqué par l’article précédent, le président peut prononcer son exclusion pour tout ou partie de la séance. 2 La personne visée est invitée à quitter la salle. 3 Si elle ne le fait pas, la séance est suspendue pour permettre l’exécution de cette décision. 4 A cet effet, le président peut requérir la force publique.
+1 Si la personne rappelée à l’ordre continue de troubler la séance, dans le sens indiqué par l’article précédent, le président peut prononcer son exclusion pour tout ou partie de la séance. 2 La personne visée est invitée à quitter la salle. 3 Si elle ne le fait pas, la séance est suspendue pour permettre l’exécution de cette décision. 4 A cet effet, le président peut requérir la force publique. 5 Le bureau peut en outre prononcer une sanction disciplinaire. (96)
 
-### Art. 92 Exclusion durable <a id="art-92"></a>
-
-L’exclusion peut en outre être prononcée par le bureau pour une ou plusieurs séances ultérieures.
+### Art. 92(96) <a id="art-92"></a>
 
 ### Art. 93 Levée ou suspension de la séance <a id="art-93"></a>
 
@@ -898,7 +905,7 @@ Premier débat 1 Le premier débat porte sur la prise en considération de la lo
 
 ### Art. 138(88) Débat sur les comptes <a id="art-138"></a>
 
-Premier débat 1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Deuxième débat 2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers. 3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Troisième débat 4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
+Premier débat 1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Deuxième débat 2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers. 3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. 4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
 
 ### Art. 139(88) <a id="art-139"></a>
 
@@ -1813,3 +1820,5 @@ Modifications :
 94\. n.t. : section 3 du chap. II du titre IV, 200 19.11.2010 18.01.2011
 
 95\. n. : 47/6; n.t. : 47/5 27.01.2011 29.03.2011
+
+96\. n. : 26A, 32B, 91/5; n.t. 32A; a. : 92 10.02.2011 12.04.2011
