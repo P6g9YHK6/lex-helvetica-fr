@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [E 3 05.17](E%203%2005.17%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20d%E2%80%99objets%20provenant%20d%E2%80%99%C3%A9vacuation%20%28RSOE%29.md) | Règlement relatif à la surveillance d’objets provenant d’évacuation | RSOE | 1994-01-01 | 2010-05-18 |
 | [E 3 10](E%203%2010%20Loi%20sur%20le%20Tribunal%20des%20prud%E2%80%99hommes%20%28LTPH%29.md) | Loi sur le Tribunal des prud’hommes | LTPH | 2005-01-01 | 2011-01-01 |
-| [E 3 10.03](E%203%2010.03%20R%C3%A8glement%20sur%20la%20formation%20des%20juges%20et%20pr%C3%A9sidents%20du%20Tribunal%20des%20prud%27hommes%20%28RFTPH%29.md) | Règlement sur la formation des juges et présidents du Tribunal des prud'hommes | RFTPH | 2001-11-15 | 2001-11-15 |
+| [E 3 10.03](E%203%2010.03%20R%C3%A8glement%20sur%20la%20formation%20des%20juges%20et%20pr%C3%A9sidents%20du%20Tribunal%20des%20prud%27hommes%20%28RFTPH%29.md) | Règlement sur la formation des juges et présidents du Tribunal des prud'hommes | RFTPH | 2001-11-15 | 2011-04-14 |
 | [E 3 10.04](E%203%2010.04%20R%C3%A8glement%20relatif%20au%20serment%20des%20conciliateurs%20du%20Tribunal%20des%20prud%E2%80%99hommes%20%28RSTPH%29.md) | Règlement relatif au serment des conciliateurs du Tribunal des prud’hommes | RSTPH | 2000-03-01 | 2011-01-01 |
 | [E 3 15](E%203%2015%20Loi%20organisant%20la%20commission%20de%20conciliation%20en%20mati%C3%A8re%20de%20baux%20et%20loyers%20%28LCCBL%29.md) | Loi organisant la commission de conciliation en matière de baux et loyers | LCCBL | 2005-01-01 | 2011-01-01 |
 | [E 3 20](E%203%2020%20Concordat%20sur%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20civile%20%28CEJMC%29.md) | Concordat sur l'entraide judiciaire en matière civile | CEJMC | 1976-02-23 | 1976-02-23 |
