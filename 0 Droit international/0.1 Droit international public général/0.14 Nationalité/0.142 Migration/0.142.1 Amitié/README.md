@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 192](https://img.shields.io/badge/Actes-192-A3261F)
+![Actes: 193](https://img.shields.io/badge/Actes-193-A3261F)
 
 ## Domaines
 
@@ -109,6 +109,7 @@
 | [0.142.114.182](0.142.114.182%20%C3%89change%20de%20notes%20avec%20la%20Hongrie%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281990%29.md) | Échange de notes du 7 août 1990 entre la Suisse et la Hongrie concernant la suppression réciproque du visa |  | 1990-08-22 | 2000-04-08 ([RO 2003 626](https://fedlex.data.admin.ch/eli/oc/2003/126)) |
 | [0.142.114.189](0.142.114.189%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Hongrie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20Arrangement%29.md) | Accord du 4 février 1994 entre le Conseil fédéral suisse et le Gouvernement de la République de Hongrie relatif à la réadmission et à la remise de personnes à la frontière (avec  Arrangement) |  | 1995-06-08 | 1995-06-08 ([RO 1995 3958](https://fedlex.data.admin.ch/eli/oc/1995/3958_3958_3958)) |
 | [0.142.114.231](0.142.114.231%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20d%27%C3%A9tablissement%20avec%20Sa%20Majest%C3%A9%20le%20Roi%20du%20Royaume-Uni%E2%80%A6%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié et d'établissement du 14 août 1948 entre la Confédération suisse et Sa Majesté le Roi du Royaume-Uni de la Grande-Bretagne et de l'Irlande et des Dominions britanniques au-delà des mers, au nom du Dominion de l'Inde (avec prot. fin.) |  | 1949-05-05 | 1949-05-05 ([RO 1949 429](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
+| [0.142.114.272](0.142.114.272%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Indon%C3%A9sie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282010%29.md) | Accord du 7 juillet 2010 entre le Conseil fédéral suisse et le Gouvernement de la République d'Indonésie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique ou de service |  | 2011-04-22 | 2011-04-22 ([RO 2011 1329](https://fedlex.data.admin.ch/eli/oc/2011/204)) |
 | [0.142.114.361](0.142.114.361%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27Empire%20de%20Perse%20%28Iran%29%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec prot. fin.) |  | 1935-06-01 | 1935-06-01 ([RO 51 422](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Empire%20de%20Perse%20%28Iran%29.md) | Convention d'établissement du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec annexe) |  | 1935-07-02 | 1935-07-02 ([RO 51 427](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Arrangement%20avec%20l%27Irlande%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281949%29.md) | Arrangement du 14 mars 1949 entre la Suisse et l'Irlande réglant l'échange de stagiaires |  | 1949-03-14 | 1949-03-14 ([RO 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
