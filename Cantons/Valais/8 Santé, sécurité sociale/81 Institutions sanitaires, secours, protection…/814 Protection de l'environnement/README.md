@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.1](814.1%20Loi%20sur%20la%20protection%20de%20l%27environnement%20%28LcPE%29.md) | Loi sur la protection de l'environnement | LcPE | 2006-03-31 | 2006-03-31 |
+| [814.1](814.1%20Loi%20sur%20la%20protection%20de%20l%27environnement%20%28LcPE%29.md) | Loi sur la protection de l'environnement | LcPE | 2006-03-31 | 2011-04-26 |
 | [814.100](814.100%20R%C3%A8glement%20sur%20l%E2%80%99examen%20des%20impacts%20sur%20l%E2%80%99environnement%20%28REIE%29.md) | Règlement sur l’examen des impacts sur l’environnement | REIE | 1997-01-01 | 1997-01-01 |
 | [814.101](814.101%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20contre%20les%20accidents%E2%80%A6.md) | Arrêté concernant l'application de l'ordonnance fédérale sur la protection contre les accidents majeurs |  | 2005-09-09 | 2005-09-09 |
 | [814.102](814.102%20Arr%C3%AAt%C3%A9%20sur%20les%20feux%20de%20d%C3%A9chets%20en%20plein%20air.md) | Arrêté sur les feux de déchets en plein air |  | 2007-07-06 | 2007-07-06 |
@@ -16,7 +16,7 @@
 | [814.104](814.104%20Arr%C3%AAt%C3%A9%20fixant%20les%20frais%20pour%20les%20prestations%20en%20mati%C3%A8re%20d%27environnement%20et%20des%20eaux.md) | Arrêté fixant les frais pour les prestations en matière d'environnement et des eaux |  | 1991-04-01 | 1991-04-01 |
 | [814.105](814.105%20R%C3%A8glement%20sur%20la%20gestion%20du%20fonds%20cantonal%20pour%20les%20investigations%20pr%C3%A9alables%20des%20sites%20pr%C3%A9sum%C3%A9s%E2%80%A6.md) | Règlement sur la gestion du fonds cantonal pour les investigations préalables des sites présumés pollués |  | 2007-01-05 | 2007-01-05 |
 | [814.106](814.106%20Arr%C3%AAt%C3%A9%20sur%20le%20plan%20cantonal%20de%20mesures%20pour%20la%20protection%20de%20l%27air.md) | Arrêté sur le plan cantonal de mesures pour la protection de l'air |  | 2009-04-24 | 2009-04-24 |
-| [814.2](814.2%20Loi%20concernant%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution.md) | Loi concernant l'application de la loi fédérale sur la protection des eaux contre la pollution |  | 2001-08-17 | 2009-01-01 |
+| [814.2](814.2%20Loi%20concernant%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution.md) | Loi concernant l'application de la loi fédérale sur la protection des eaux contre la pollution |  | 2001-08-17 | 2011-04-26 |
 | [814.200](814.200%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20relative%20%C3%A0%20la%20d%C3%A9limitation%20des%20zones%20et%20p%C3%A9rim%C3%A8tres%20de%20protection%E2%80%A6.md) | Règlement concernant la procédure relative à la délimitation des zones et périmètres de protection des eaux souterraines, ainsi que des secteurs de protection des eaux superficielles |  | 1996-01-31 | 1996-01-31 |
 | [814.201](814.201%20Arr%C3%AAt%C3%A9%20concernant%20les%20p%C3%A9rim%C3%A8tres%20de%20protection%20des%20eaux%20souterraines.md) | Arrêté concernant les périmètres de protection des eaux souterraines |  | 1981-01-30 | 1981-01-30 |
 | [814.202](814.202%20Arr%C3%AAt%C3%A9%20concernant%20l%27utilisation%20des%20herbicides%20lors%20du%20nettoyage%20des%20canaux%20et%20rivi%C3%A8res.md) | Arrêté concernant l'utilisation des herbicides lors du nettoyage des canaux et rivières |  | 1972-02-03 | 1972-02-03 |
