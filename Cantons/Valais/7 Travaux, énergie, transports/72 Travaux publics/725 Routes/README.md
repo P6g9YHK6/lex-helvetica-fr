@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [725.1](725.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2006-05-01 | 2011-01-01 |
+| [725.1](725.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2006-05-01 | 2011-04-26 |
 | [725.100](725.100%20D%C3%A9cision%20concernant%20le%20d%C3%A9classement%20et%20le%20classement%20de%20routes.md) | Décision concernant le déclassement et le classement de routes |  | 1999-07-02 | 1999-07-02 |
 | [725.101](725.101%20D%C3%A9cision%20concernant%20les%20crit%C3%A8res%20d%27%C3%A9tablissement%20des%20priorit%C3%A9s%20pour%20la%20construction%2C%20la%20correction%E2%80%A6.md) | Décision concernant les critères d'établissement des priorités pour la construction, la correction et la réfection des routes et des voies publiques |  | 1994-04-01 | 1994-04-01 |
 | [725.102](725.102%20R%C3%A8glement%20relatif%20%C3%A0%20la%20fermeture%20hivernale%20des%20routes%20et%20chemins%20cantonaux%20--%20725.105.md) | Règlement relatif à la fermeture hivernale des routes et chemins cantonaux --> 725.105 |  | 2010-10-15 | 2010-10-15 |
