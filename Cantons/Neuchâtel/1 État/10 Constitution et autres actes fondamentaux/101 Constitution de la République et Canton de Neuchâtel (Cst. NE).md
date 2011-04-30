@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2008-01-01"
+version_date: "2011-05-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ se donne la Constitution qui suit:
 
 ### Dispositions générales
 
-#### 1er janvier 2008
+#### 1er mai 2011
 
 #### La République et Canton de Neuchâtel
 
@@ -369,13 +369,17 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 #### Election de la députation au Conseil des Etats suisse
 
-##### Art. 39 <a id="art-39"></a>
+##### Art. 39[^art_39-1] <a id="art-39"></a>
 
 <sup>1</sup> Les électrices et les électeurs élisent la députation du canton au Conseil des Etats suisse.
 
-<sup>2</sup> La circonscription électorale est le canton. L’élection se fait selon le système du scrutin majoritaire à deux tours. Le panachage est admis. Sont éligibles les électrices et les électeurs de nationalité suisse.
+<sup>2</sup> La circonscription électorale est le canton. L'élection se fait selon le système de la représentation proportionnelle. Sont éligibles les électrices et les électeurs de nationalité suisse.
 
-<sup>3</sup> L’élection a lieu tous les quatre ans, en même temps que celle de la députation au Conseil national suisse. Sont réservées les élections complémentaires pour le cas de vacance pendant la période de quatre ans.
+<sup>3</sup> L'élection a lieu en même temps que celle de la députation au Conseil national suisse.
+
+<sup>4</sup> La loi règle la procédure électorale.
+
+[^art_39-1]: Modifié par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011 (FO 2010 N° 5) avec effet au 1er mai 2011 
 
 #### Initiative populaire
 
@@ -389,7 +393,7 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 <sup>4</sup> Sont réservées les dispositions sur la révision de la Constitution.
 
-[^art_40-1]: Modifié par  D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
+[^art_40-1]: Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
 
 #### Motion populaire
 
@@ -520,8 +524,6 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 ###### Art. 53 <a id="art-53"></a>
 
 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement. Ses membres sont rééligibles. La législature prend fin quand le Grand Conseil nouvellement élu est constitué.
-
-##### Indépendance des membres
 
 ###### Art. 54 <a id="art-54"></a>
 
@@ -774,7 +776,7 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 
 <sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par vingt membres du Grand Conseil.
 
-##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions
+##### Participation du Conseil d’Etat aux séances du Grand
 
 ###### Art. 82 <a id="art-82"></a>
 
@@ -1045,6 +1047,12 @@ Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
 
+### Disposition transitoire à la modification du 26 janvier 2010[^disposition_transitoire_à_la_modificatio-1]
+
+L'élection de la députation du canton au Conseil des Etats suisse selon le système de la représentation proportionnelle a lieu en même temps que la prochaine élection au Conseil national suisse.
+
+[^disposition_transitoire_à_la_modificatio-1]: Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011 (FO 2010 N° 5) avec effet au 1er mai 2011 
+
 ### TABLE DES MATIERES
 
 ### CONSTITUTION DE LA REPUBLIQUE ET CANTON DE NEUCHATEL
@@ -1057,34 +1065,34 @@ TITRE Articles
 
 ### Chapitre 1 Droits fondamentaux
 
-| Dignité humaine ................................................................. | 7 |
+| Dignité humaine  ................................................................ | 7 |
 |---|---|
-| Egalité et interdiction des discriminations .......................... | 8 |
-| Protection de la bonne foi, interdiction de l'arbitraire, non-rétroactivité des lois ............................................................ | 9 |
-| Liberté personnelle ............................................................. | 10 |
+| Egalité et interdiction des discriminations  .......................... | 8 |
+| Protection de la bonne foi, interdiction de l'arbitraire, non-rétroactivité des lois  ........................................................... | 9 |
+| Liberté personnelle  ............................................................ | 10 |
 | Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications .............. | 11 |
-| Droit au mariage, autres formes de vie en commun .......... | 12 |
-| Droit à des conditions minimales d'existence ..................... | 13 |
-| Droits de l'enfant ................................................................ | 14 |
-| Liberté d'établissement ...................................................... | 15 |
-| Liberté religieuse ................................................................ | 16 |
-| Libertés de communication et d'information ....................... | 17 |
+| Droit au mariage, autres formes de vie en commun  .......... | 12 |
+| Droit à des conditions minimales d'existence  .................... | 13 |
+| Droits de l'enfant  ............................................................... | 14 |
+| Liberté d'établissement  ...................................................... | 15 |
+| Liberté religieuse  ............................................................... | 16 |
+| Libertés de communication et d'information  ....................... | 17 |
 | Droit à l'information ............................................................ | 18 |
-| Liberté d'association ........................................................... | 19 |
+| Liberté d'association  .......................................................... | 19 |
 | Libertés de réunion et de manifestation .............................. | 20 |
-| Droit de pétition .................................................................. | 21 |
-| Libertés de l'enseignement et de la recherche scientifique ......................................................................... | 22 |
-| Liberté de l'art ..................................................................... | 23 |
-| Liberté de la langue ............................................................ | 24 |
-| Propriété ............................................................................. | 25 |
-| Liberté économique ............................................................ | 26 |
-| Liberté syndicale ................................................................ | 27 |
-| Garanties générales de procédure ..................................... | 28 |
-| Garanties de procédure judiciaire ...................................... | 29 |
-| Garanties en cas de privation de liberté ............................. | 30 |
-| Garanties pénales .............................................................. | 31 |
-| Champ d'application des droits fondamentaux .................. | 32 |
-| Restrictions aux droits fondamentaux ................................ | 33 |
+| Droit de pétition  ................................................................. | 21 |
+| Libertés de l'enseignement et de la recherche scientifique  ........................................................................ | 22 |
+| Liberté de l'art .................................................................... | 23 |
+| Liberté de la langue  ........................................................... | 24 |
+| Propriété  ........................................................................... | 25 |
+| Liberté économique  ........................................................... | 26 |
+| Liberté syndicale  ............................................................... | 27 |
+| Garanties générales de procédure  .................................... | 28 |
+| Garanties de procédure judiciaire  ...................................... | 29 |
+| Garanties en cas de privation de liberté  ............................ | 30 |
+| Garanties pénales  ............................................................. | 31 |
+| Champ d'application des droits fondamentaux  .................. | 32 |
+| Restrictions aux droits fondamentaux  ................................ | 33 |
 
 ### Chapitre 2 Buts et mandats sociaux
 
@@ -1104,15 +1112,15 @@ TITRE Articles
 
 #### B. Compétences
 
-| Gouvernement .................................................................... | 68 |
+| Gouvernement  .................................................................. | 68 |
 |---|---|
-| Législation .......................................................................... | 69 |
-| Traités ................................................................................ | 70 |
-| Finances ............................................................................. | 71 |
-| Exécution ............................................................................ | 72 |
-| Surveillance sur les communes .......................................... | 73 |
-| Autres compétences ........................................................... | 74 |
-| Pouvoirs exceptionnels en cas de situations extraordinaires..................................................................... | 75 |
+| Législation  ......................................................................... | 69 |
+| Traités  ............................................................................... | 70 |
+| Finances  ........................................................................... | 71 |
+| Exécution  .......................................................................... | 72 |
+| Surveillance sur les communes  ......................................... | 73 |
+| Autres compétences  .......................................................... | 74 |
+| Pouvoirs exceptionnels en cas de situations extraordinaires ................................................................... | 75 |
 
 #### C. Organisation
 
@@ -1126,15 +1134,15 @@ CHAPITRE 1 Districts
 
 CHAPITRE 2 Communes
 
-| Tâches ................................................................................ | 89 |
+| Tâches  .............................................................................. | 89 |
 |---|---|
-| Nombre et territoire ............................................................ | 90 |
-| Garantie de l’existence des communes ............................. | 91 |
-| Collaboration intercommunale ............................................ | 92 |
-| Pouvoir fiscal et péréquation financière intercommunale.... | 93 |
-| Garantie de l’autonomie des communes ............................ | 94 |
-| Organisation ....................................................................... | 95 |
-| Surveillance de l’Etat .......................................................... | 96 |
+| Nombre et territoire  ........................................................... | 90 |
+| Garantie de l’existence des communes  ............................. | 91 |
+| Collaboration intercommunale  ........................................... | 92 |
+| Pouvoir fiscal et péréquation financière intercommunale .... | 93 |
+| Garantie de l’autonomie des communes  ........................... | 94 |
+| Organisation  ...................................................................... | 95 |
+| Surveillance de l’Etat  ......................................................... | 96 |
 
 ## Titre VI Etat, Eglises reconnues et autres communautés
 
