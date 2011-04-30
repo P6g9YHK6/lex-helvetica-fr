@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2008-01-01"
+version_date: "2011-05-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ se donne la Constitution qui suit:
 
 ### Dispositions générales
 
-#### 1er janvier 2008
+#### 1er mai 2011
 
 #### La République et Canton de Neuchâtel
 
@@ -377,13 +377,17 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 #### Election de la députation au Conseil des Etats suisse
 
-##### Art. 39 <a id="art-39"></a>
+##### Art. 39[^art_39-1] <a id="art-39"></a>
 
 <sup>1</sup> Les électrices et les électeurs élisent la députation du canton au Conseil des Etats suisse.
 
-<sup>2</sup> La circonscription électorale est le canton. L’élection se fait selon le système du scrutin majoritaire à deux tours. Le panachage est admis. Sont éligibles les électrices et les électeurs de nationalité suisse.
+<sup>2</sup> La circonscription électorale est le canton. L'élection se fait selon le système de la représentation proportionnelle. Sont éligibles les électrices et les électeurs de nationalité suisse.
 
-<sup>3</sup> L’élection a lieu tous les quatre ans, en même temps que celle de la députation au Conseil national suisse. Sont réservées les élections complémentaires pour le cas de vacance pendant la période de quatre ans.
+<sup>3</sup> L'élection a lieu en même temps que celle de la députation au Conseil national suisse.
+
+<sup>4</sup> La loi règle la procédure électorale.
+
+[^art_39-1]: Modifié par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011 (FO 2010 N° 5) avec effet au 1er mai 2011 
 
 #### Initiative populaire
 
@@ -397,7 +401,7 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 <sup>4</sup> Sont réservées les dispositions sur la révision de la Constitution.
 
-[^art_40-1]: Modifié par  D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
+[^art_40-1]: Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
 
 #### Motion populaire
 
@@ -528,8 +532,6 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 ###### Art. 53 <a id="art-53"></a>
 
 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement. Ses membres sont rééligibles. La législature prend fin quand le Grand Conseil nouvellement élu est constitué.
-
-##### Indépendance des membres
 
 ###### Art. 54 <a id="art-54"></a>
 
@@ -782,7 +784,7 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 
 <sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par vingt membres du Grand Conseil.
 
-##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions
+##### Participation du Conseil d’Etat aux séances du Grand
 
 ###### Art. 82 <a id="art-82"></a>
 
@@ -1049,6 +1051,12 @@ Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
 
+### Disposition transitoire à la modification du 26 janvier 2010[^disposition_transitoire_à_la_modificatio-1]
+
+L'élection de la députation du canton au Conseil des Etats suisse selon le système de la représentation proportionnelle a lieu en même temps que la prochaine élection au Conseil national suisse.
+
+[^disposition_transitoire_à_la_modificatio-1]: Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011 (FO 2010 N° 5) avec effet au 1er mai 2011 
+
 ### TABLE DES MATIERES
 
 ### CONSTITUTION DE LA REPUBLIQUE ET CANTON DE NEUCHATEL
@@ -1057,80 +1065,80 @@ TITRE Articles
 
 ### PREMIER Dispositions générales
 
-La République et Canton de Neuchâtel ............................. 1 Capitale du canton ............................................................. 2 Armoiries du canton ........................................................... 3 Langue officielle ................................................................. 4 Tâches de l'Etat et des communes .................................... 5 Responsabilité des collectivités publiques ......................... 6
+La République et Canton de Neuchâtel  ............................. 1 Capitale du canton  ............................................................ 2 Armoiries du canton  .......................................................... 3 Langue officielle  ................................................................ 4 Tâches de l'Etat et des communes  .................................... 5 Responsabilité des collectivités publiques  ......................... 6
 
 ## Titre II Droits fondamentaux, buts et mandats sociaux
 
 ### Chapitre 1 Droits fondamentaux
 
-Dignité humaine ................................................................. 7 Egalité et interdiction des discriminations .......................... 8 Protection de la bonne foi, interdiction de l'arbitraire, nonrétroactivité des lois ............................................................ 9 Liberté personnelle ............................................................. 10 Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications .............. 11 Droit au mariage, autres formes de vie en commun .......... 12 Droit à des conditions minimales d'existence ..................... 13 Droits de l'enfant ................................................................ 14 Liberté d'établissement ...................................................... 15 Liberté religieuse ................................................................ 16 Libertés de communication et d'information ....................... 17 Droit à l'information ............................................................ 18 Liberté d'association ........................................................... 19 Libertés de réunion et de manifestation .............................. 20 Droit de pétition .................................................................. 21 Libertés de l'enseignement et de la recherche 22 scientifique ......................................................................... Liberté de l'art ..................................................................... 23 Liberté de la langue ............................................................ 24 Propriété ............................................................................. 25 Liberté économique ............................................................ 26 Liberté syndicale ................................................................ 27 Garanties générales de procédure ..................................... 28 Garanties de procédure judiciaire ...................................... 29 Garanties en cas de privation de liberté ............................. 30 Garanties pénales .............................................................. 31 Champ d'application des droits fondamentaux .................. 32 Restrictions aux droits fondamentaux ................................ 33
+Dignité humaine  ................................................................ 7 Egalité et interdiction des discriminations  .......................... 8 Protection de la bonne foi, interdiction de l'arbitraire, nonrétroactivité des lois  ........................................................... 9 Liberté personnelle  ............................................................ 10 Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications .............. 11 Droit au mariage, autres formes de vie en commun  .......... 12 Droit à des conditions minimales d'existence  .................... 13 Droits de l'enfant  ............................................................... 14 Liberté d'établissement  ...................................................... 15 Liberté religieuse  ............................................................... 16 Libertés de communication et d'information  ....................... 17 Droit à l'information ............................................................ 18 Liberté d'association  .......................................................... 19 Libertés de réunion et de manifestation .............................. 20 Droit de pétition  ................................................................. 21 Libertés de l'enseignement et de la recherche 22 scientifique  ........................................................................ Liberté de l'art .................................................................... 23 Liberté de la langue  ........................................................... 24 Propriété  ........................................................................... 25 Liberté économique  ........................................................... 26 Liberté syndicale  ............................................................... 27 Garanties générales de procédure  .................................... 28 Garanties de procédure judiciaire  ...................................... 29 Garanties en cas de privation de liberté  ............................ 30 Garanties pénales  ............................................................. 31 Champ d'application des droits fondamentaux  .................. 32 Restrictions aux droits fondamentaux  ................................ 33
 
 ### Chapitre 2 Buts et mandats sociaux
 
-Formation, travail, logement, protection sociale, famille ................................................................................. 34 Réalisation de l'égalité entre les femmes et les hommes ... 35 Intégration des personnes handicapées ............................ 36
+Formation, travail, logement, protection sociale, famille  ................................................................................ 34 Réalisation de l'égalité entre les femmes et les hommes  ... 35 Intégration des personnes handicapées  ............................ 36
 
 ## Titre III Le peuple
 
-Le corps électoral ............................................................... 37 Election du Grand Conseil et du Conseil d’Etat ................. 38 Election de la députation au Conseil des Etats suisse........ 39 Initiative populaire .............................................................. 40 Motion populaire ................................................................. 41 Référendum populaire facultatif ......................................... 42 Clause d’urgence ............................................................... 43 Référendum populaire obligatoire ...................................... 44 Information préalable .......................................................... 45
+Le corps électoral  .............................................................. 37 Election du Grand Conseil et du Conseil d’Etat  ................. 38 Election de la députation au Conseil des Etats suisse ........ 39 Initiative populaire  ............................................................. 40 Motion populaire  ................................................................ 41 Référendum populaire facultatif  ......................................... 42 Clause d’urgence  .............................................................. 43 Référendum populaire obligatoire  ...................................... 44 Information préalable  ......................................................... 45
 
 ## Titre IV Les autorités
 
 ### Chapitre 1 Généralités
 
-Séparation des pouvoirs ..................................................... 46 Conditions d’éligibilité ......................................................... 47 Cas d’incompatibilité .......................................................... 48 Récusation ......................................................................... 49 Immunité ............................................................................. 50 Devoir d’information ........................................................... 51
+Séparation des pouvoirs  .................................................... 46 Conditions d’éligibilité  ........................................................ 47 Cas d’incompatibilité  ......................................................... 48 Récusation  ........................................................................ 49 Immunité  ........................................................................... 50 Devoir d’information  .......................................................... 51
 
 ### Chapitre 2 Le Grand Conseil A. Composition 
 
-Nombre de membres et mode d’élection ........................... 52 Durée de la législature ....................................................... 53 Indépendance des membres .............................................. 54
+Nombre de membres et mode d’élection  ........................... 52 Durée de la législature  ...................................................... 53 Indépendance des membres  ............................................. 54
 
 #### B. Compétences
 
-Législation .......................................................................... 55 Traités ................................................................................ 56 Finances ............................................................................. 57 Planification ........................................................................ 58 Haute surveillance .............................................................. 59 Elections ............................................................................. 60 Autres compétences ........................................................... 61
+Législation  ......................................................................... 55 Traités  ............................................................................... 56 Finances  ........................................................................... 57 Planification  ....................................................................... 58 Haute surveillance  ............................................................. 59 Elections  ........................................................................... 60 Autres compétences  .......................................................... 61
 
 #### C. Organisation
 
-Sessions ............................................................................. 62 Organes .............................................................................. 63 Initiative .............................................................................. 64 Publicité des délibérations .................................................. 65
+Sessions  ........................................................................... 62 Organes  ............................................................................ 63 Initiative  ............................................................................. 64 Publicité des délibérations  ................................................. 65
 
 ### Chapitre 3 Le Conseil d’Etat A. Composition 
 
-Nombre de membres et mode d’élection ........................... 66 Durée de la charge ............................................................. 67
+Nombre de membres et mode d’élection  ........................... 66 Durée de la charge  ............................................................ 67
 
 #### B. Compétences
 
-Gouvernement .................................................................... 68 Législation .......................................................................... 69 Traités ................................................................................ 70 Finances ............................................................................. 71 Exécution ............................................................................ 72 Surveillance sur les communes .......................................... 73 Autres compétences ........................................................... 74 Pouvoirs exceptionnels en cas de situations extraordinaires..................................................................... 75
+Gouvernement  .................................................................. 68 Législation  ......................................................................... 69 Traités  ............................................................................... 70 Finances  ........................................................................... 71 Exécution  .......................................................................... 72 Surveillance sur les communes  ......................................... 73 Autres compétences  .......................................................... 74 Pouvoirs exceptionnels en cas de situations extraordinaires ................................................................... 75
 
 #### C. Organisation
 
-Autonomie du Conseil d’Etat .............................................. 76 Administration cantonale et système départemental .......... 77 Chancellerie d’Etat ............................................................. 78
+Autonomie du Conseil d’Etat  ............................................. 76 Administration cantonale et système départemental  .......... 77 Chancellerie d’Etat  ............................................................ 78
 
 ### Chapitre 4 Rapports entre le Grand Conseil et le Conseil d’Etat 
 
-Informations ........................................................................ 79 Programme de législature et plan financier ........................ 80 Motion et recommandation ................................................. 81 Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions .......................................... 82
+Informations  ...................................................................... 79 Programme de législature et plan financier ........................ 80 Motion et recommandation  ................................................ 81 Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions  ......................................... 82
 
 ### Chapitre 5 Les autorités judiciaires
 
-Organisation judiciaire et tribunaux .................................... 83 Magistrats de l’ordre judiciaire ............................................ 84 Publicité des audiences, motivation des jugements ........... 85 Droit applicable ................................................................... 86
+Organisation judiciaire et tribunaux  ................................... 83 Magistrats de l’ordre judiciaire  ........................................... 84 Publicité des audiences, motivation des jugements  ........... 85 Droit applicable  ................................................................. 86
 
 ## Titre V Districts et communes
 
 CHAPITRE 1 Districts
 
-Fonctions ............................................................................ 87 Nombre et territoire ............................................................ 88
+Fonctions  .......................................................................... 87 Nombre et territoire  ........................................................... 88
 
 CHAPITRE 2 Communes
 
-Tâches ................................................................................ 89 Nombre et territoire ............................................................ 90 Garantie de l’existence des communes ............................. 91 Collaboration intercommunale ............................................ 92 Pouvoir fiscal et péréquation financière intercommunale.... 93 Garantie de l’autonomie des communes ............................ 94 Organisation ....................................................................... 95 Surveillance de l’Etat .......................................................... 96
+Tâches  .............................................................................. 89 Nombre et territoire  ........................................................... 90 Garantie de l’existence des communes  ............................. 91 Collaboration intercommunale  ........................................... 92 Pouvoir fiscal et péréquation financière intercommunale .... 93 Garantie de l’autonomie des communes  ........................... 94 Organisation  ...................................................................... 95 Surveillance de l’Etat  ......................................................... 96
 
 ## Titre VI Etat, Eglises reconnues et autres communautés
 
 ### religieuses
 
-Principes ............................................................................. 97 Eglises reconnues .............................................................. 98 Autres communautés religieuses ....................................... 99
+Principes  ........................................................................... 97 Eglises reconnues  ............................................................. 98 Autres communautés religieuses  ....................................... 99
 
 ## Titre VII Révision de la Constitution
 
-Principes ............................................................................. 100 Révision totale .................................................................... 101 Révision partielle ................................................................ 102 Double délibération ............................................................ 103 Référendum final ................................................................ 104
+Principes  ........................................................................... 100 Révision totale  ................................................................... 101 Révision partielle  ............................................................... 102 Double délibération  ........................................................... 103 Référendum final  ............................................................... 104
 
 ## Titre VIII Dispositions finales
 
-Abrogations ........................................................................ 105 Adaptations formelles ......................................................... 106 Entrée en vigueur ............................................................... 107
+Abrogations  ....................................................................... 105 Adaptations formelles  ........................................................ 106 Entrée en vigueur  .............................................................. 107

@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2011-01-01"
+version_date: "2011-05-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er janvier 2011
+### 1er mai 2011
 
 ### Champ d'application
 
@@ -28,11 +28,11 @@ décrète:
 
 <sup>1</sup> La présente loi s'applique aux élections et votations populaires, ainsi qu'aux initiatives populaires, aux motions populaires et aux demandes de référendum dans le canton et dans les communes.
 
-<sup>2</sup> Elle s'applique à l'organisation des votations fédérales et des élections au Conseil national, ainsi qu'aux initiatives populaires et aux demandes de référendum en matière fédérale, le droit fédéral étant réservé.
+<sup>2</sup> Elle s'applique à l'organisation des votations fédérales, des élections au Conseil national et au Conseil des Etats ainsi qu'aux initiatives populaires et aux demandes de référendum en matière fédérale, le droit fédéral étant réservé.
 
 <sup>3</sup> Le Conseil d'Etat arrête les dispositions d'exécution de la présente loi et de la loi fédérale sur les droits politiques.
 
-[^art_1-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
+[^art_1-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 
 
 ### Chapitre premier Qualité d'électeur 
 
@@ -1183,17 +1183,105 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 ### Chapitre 4 Election des députés au Conseil des Etats 
 
-#### Système majoritaire à deux tours
+#### Système électoral
 
-##### Art. 87 <a id="art-87"></a>
+##### Art. 87[^art_87-1] <a id="art-87"></a>
 
-Les députés au Conseil des Etats sont élus par le peuple au premier tour à la majorité absolue, au second à la majorité relative.
+<sup>1</sup> Les deux députées ou députés au Conseil des Etats sont élus par le peuple selon le système de la représentation proportionnelle.
+
+<sup>2</sup> La circonscription électorale est le canton.
+
+[^art_87-1]: Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+#### Dépôt des listes des candidates et des candidats
+
+##### Art. 88[^art_88-1] <a id="art-88"></a>
+
+<sup>1</sup> Les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la septième semaine qui précède l'élection.
+
+<sup>2</sup> La chancellerie d'Etat publie sans délai dans la Feuille officielle et sur le site Internet de l'Etat les listes déposées.
+
+[^art_88-1]: Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+#### Contenu de la liste
+
+##### Art. 88a[^art_88a-1] <a id="art-88a"></a>
+
+<sup>1</sup> Une liste ne peut porter plus de deux noms ni plus d'une fois le nom d'une candidate ou d'un candidat.
+
+<sup>2</sup> Chaque liste doit contenir la signature manuscrite d'au moins trois électrices ou électeurs domiciliés dans le canton.
+
+<sup>3</sup> La personne dont le nom figure en tête des signataires de la liste est considérée comme mandataire et la deuxième comme suppléante.
+
+[^art_88a-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+#### Mise au point des listes
+
+##### Art. 88b[^art_88b-1] <a id="art-88b"></a>
+
+<sup>1</sup> La chancellerie d'Etat biffe d'office les candidatures déclinées ou contraires à la loi et celles en surnombre à la fin de la liste.
+
+<sup>2</sup> La personne considérée comme mandataire de la liste peut la corriger jusqu'au vendredi à midi de la sixième semaine qui précède l'élection.
+
+<sup>3</sup> Cette personne ne peut compléter la liste que si une candidate ou un candidat devient inéligible ou a décliné sa candidature.
+
+<sup>4</sup> Le remplacement doit être accompagné d'une déclaration écrite de la nouvelle candidate ou du nouveau candidat acceptant sa candidature.
+
+[^art_88b-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+#### Report de l'élection
+
+##### Art. 88c[^art_88c-1] <a id="art-88c"></a>
+
+<sup>1</sup> Si une candidate ou un candidat devient inéligible entre le vendredi à midi de la sixième semaine qui précède l'élection et la clôture du scrutin, l'élection est annulée et reportée.
+
+<sup>2</sup> Le Conseil d'Etat prend les mesures nécessaires et fixe les délais.
+
+[^art_88c-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+#### Manière de voter
+
+##### Art. 88d[^art_88d-1] <a id="art-88d"></a>
+
+<sup>1</sup> Chaque électeur ou chaque électrice dispose de deux suffrages.
+
+<sup>2</sup> Le cumul des suffrages n'est pas admis.
+
+[^art_88d-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+#### Vacance de siège pendant la législature:
+
+##### Art. 88e[^art_88e-1] <a id="art-88e"></a>
+
+<sup>1</sup> En cas de vacance de siège pendant la législature, la députée ou le député qui quitte le Conseil des Etats est remplacé par la candidate ou le candidat de la même liste qui n'a pas été élu lors de la dernière élection.
+
+<sup>2</sup> Si cette personne refuse le siège devenu vacant, il est procédé à une élection complémentaire.
+
+<sup>3</sup> L'élection se fait à la majorité relative si un seul siège est vacant.
+
+<sup>4</sup> A défaut simultanément de candidate ou de candidat sur les deux listes concernées, l'élection se fait selon le système de la représentation proportionnelle.
+
+<sup>5</sup> Le Conseil d'Etat peut abréger les délais qui concernent le dépôt et la publication des listes.
+
+[^art_88e-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+#### Publication
+
+##### Art. 88f[^art_88f-1] <a id="art-88f"></a>
+
+La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle députée dans la Feuille officielle.
+
+[^art_88f-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
 #### Renvoi
 
-##### Art. 88 <a id="art-88"></a>
+##### Art. 88g[^art_88g-1] <a id="art-88g"></a>
 
-Les dispositions qui régissent l'élection du Conseil d'Etat sont applicables par analogie.
+<sup>1</sup> Les articles 47 à 52, 54, 55, 56 alinéa 2 et 57 à 63 sont applicables par analogie en cas d’élection selon le système de la représentation proportionnelle.
+
+<sup>2</sup> Il en est de même, en cas d'élection à la majorité relative, des articles 77, 78, 79, 84 et 85.
+
+[^art_88g-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
 #### Indemnités
 
@@ -1374,9 +1462,7 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 [^art_95h-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70)
 
-#### 2. Système majoritaire à un tour
-
-##### Art. 95i[^art_95i-1] <a id="art-95i"></a>
+###### Art. 95i[^art_95i-1] <a id="art-95i"></a>
 
 <sup>1</sup> Si une ancienne commune n'est représentée par aucune des personnes élues, c'est la personne qui a obtenu le plus grand nombre de suffrages dans cette commune qui est élue.
 
@@ -1809,7 +1895,7 @@ Les listes de signatures demandant le référendum doivent être établies par c
 
 Les dispositions relatives à l'initiative populaire et concernant la signature, l'attestation officielle et les causes de nullité, prévues aux articles 101 à 104 et 106 de la présente loi, sont applicables à la demande de référendum.
 
-##### Exclusion du
+##### Exclusion du retrait
 
 ###### Art. 123 <a id="art-123"></a>
 
@@ -2129,7 +2215,7 @@ Système majoritaire à deux tours 67 Dépôt des listes de candidats 68 Contenu
 
 ### Chapitre 4 Election des députés au Conseil des Etats
 
-Système majoritaire à deux tours 87 Renvoi 88 Abrogé 89
+Système électoral 87 Dépôt des listes des candidates et des candidats 88 Contenu de la liste 88a Mise au point des listes 88b Report de l'élection 88c Manière de voter 88d Vacance de siège pendant la législature 88e Publication 88f Renvoi 88g Abrogé 89
 
 ### Chapitre 5 Elections communales
 
@@ -2195,10 +2281,10 @@ Objet et autorités 134 Qualité pour recourir ou déposer une réclamation 135 
 
 Code pénal neuchâtelois 139 Loi sur les communes 142
 
-### Chapitre 2 145 Abrogation du droit antérieur 
+### Chapitre 2 Abrogation du droit antérieur 145
 
-### Chapitre 3 Entrée en vigueur 146
+### Chapitre 3 146 Entrée en vigueur 
 
-### Chapitre 4 Référendum, promulgation et exécution 147
+### Chapitre 4 147 Référendum, promulgation et exécution 
 
 #### ANNEXE Liste des fonctions de l'administration cantonale incompatibles avec la qualité de député-e ou de député-e suppléant-e du Grand Conseil (art. 33, al. 3) 
