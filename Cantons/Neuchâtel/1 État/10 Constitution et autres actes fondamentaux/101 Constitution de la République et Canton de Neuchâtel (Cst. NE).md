@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2008-01-01"
+version_date: "2011-05-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ se donne la Constitution qui suit:
 
 ### Dispositions générales
 
-#### 1er janvier 2008
+#### 1er mai 2011
 
 #### La République et Canton de Neuchâtel
 
@@ -369,13 +369,17 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 #### Election de la députation au Conseil des Etats suisse
 
-##### Art. 39 <a id="art-39"></a>
+##### Art. 39[^art_39-1] <a id="art-39"></a>
 
 <sup>1</sup> Les électrices et les électeurs élisent la députation du canton au Conseil des Etats suisse.
 
-<sup>2</sup> La circonscription électorale est le canton. L’élection se fait selon le système du scrutin majoritaire à deux tours. Le panachage est admis. Sont éligibles les électrices et les électeurs de nationalité suisse.
+<sup>2</sup> La circonscription électorale est le canton. L'élection se fait selon le système de la représentation proportionnelle. Sont éligibles les électrices et les électeurs de nationalité suisse.
 
-<sup>3</sup> L’élection a lieu tous les quatre ans, en même temps que celle de la députation au Conseil national suisse. Sont réservées les élections complémentaires pour le cas de vacance pendant la période de quatre ans.
+<sup>3</sup> L'élection a lieu en même temps que celle de la députation au Conseil national suisse.
+
+<sup>4</sup> La loi règle la procédure électorale.
+
+[^art_39-1]: Modifié par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011 (FO 2010 N° 5) avec effet au 1er mai 2011 
 
 #### Initiative populaire
 
@@ -389,7 +393,7 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 <sup>4</sup> Sont réservées les dispositions sur la révision de la Constitution.
 
-[^art_40-1]: Modifié par  D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
+[^art_40-1]: Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
 
 #### Motion populaire
 
@@ -520,8 +524,6 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 ###### Art. 53 <a id="art-53"></a>
 
 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement. Ses membres sont rééligibles. La législature prend fin quand le Grand Conseil nouvellement élu est constitué.
-
-##### Indépendance des membres
 
 ###### Art. 54 <a id="art-54"></a>
 
@@ -774,7 +776,7 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 
 <sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par vingt membres du Grand Conseil.
 
-##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions
+##### Participation du Conseil d’Etat aux séances du Grand
 
 ###### Art. 82 <a id="art-82"></a>
 
@@ -1040,6 +1042,12 @@ Sont abrogés:
 Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001.
 
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
+
+### Disposition transitoire à la modification du 26 janvier 2010[^disposition_transitoire_à_la_modificatio-1]
+
+L'élection de la députation du canton au Conseil des Etats suisse selon le système de la représentation proportionnelle a lieu en même temps que la prochaine élection au Conseil national suisse.
+
+[^disposition_transitoire_à_la_modificatio-1]: Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011 (FO 2010 N° 5) avec effet au 1er mai 2011 
 
 ### TABLE DES MATIERES
 
