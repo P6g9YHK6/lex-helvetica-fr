@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -14,4 +14,5 @@
 | [416.312.11](416.312.11%20R%C3%A8glement%20sp%C3%A9cial%20des%20cours%20pour%20la%20formation%20d%27orthophonistes.md) | Règlement spécial des cours pour la formation d'orthophonistes |  | 1992-05-08 | 2006-05-24 |
 | [416.312.2](416.312.2%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20du%20Master%20of%20Arts%20en%20logop%C3%A9die%20%28Master%20of%20Arts%20in%20Speech%E2%80%A6.md) | Règlement d’études et d’examens du Master of Arts en logopédie (Master of Arts in Speech and Language Therapy) |  | 2008-01-16 | 2010-10-18 |
 | [416.315](416.315%20R%C3%A8glement%20de%20l%27Institut%20de%20langue%20et%20civilisation%20fran%C3%A7aises%20%28ILCF%29%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement de l'Institut de langue et civilisation françaises (ILCF) de l'Université de Neuchâtel |  | 2005-10-01 | 2007-08-01 |
+| [416.315.0](416.315.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20confirmation%20de%20l%27engagement%20des%20professeurs%20et%20professeures%E2%80%A6.md) | Règlement concernant la procédure de confirmation de l'engagement des professeurs et professeures ILCF |  | 2011-05-02 | 2011-05-02 |
 | [416.315.1](416.315.1%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20du%20Certificat%20de%20langue%20et%20civilisation%20fran%C3%A7aises%20et%20du%20Dipl%C3%B4me%E2%80%A6.md) | Règlement d’études et d’examens du Certificat de langue et civilisation françaises et du Diplôme de langue et civilisation françaises de l’Université de Neuchâtel |  | 2005-10-01 | 2007-10-01 |
