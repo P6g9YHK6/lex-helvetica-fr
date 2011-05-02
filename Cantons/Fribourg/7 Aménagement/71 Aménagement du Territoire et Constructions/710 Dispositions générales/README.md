@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,4 +16,5 @@
 | [710.32](710.32%20Ordonnances%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnances portant adoption de modifications du plan directeur cantonal |  | 2006-07-01 | 2006-07-01 |
 | [710.33](710.33%20Ordonnance%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption de modifications du plan directeur cantonal |  | 2008-04-01 | 2008-04-01 |
 | [710.34](710.34%20Ordonnance%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption de modifications du plan directeur cantonal |  | 2010-01-01 | 2010-01-01 |
+| [710.35](710.35%20Ordonnance%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption de modifications du plan directeur cantonal |  | 2011-05-03 | 2011-05-03 |
 | [710.7](710.7%20Accord%20intercantonal%20harmonisant%20la%20terminologie%20dans%20le%20domaine%20des%20constructions%20%28AIHC%29.md) | Accord intercantonal harmonisant la terminologie dans le domaine des constructions | AIHC | 2010-01-01 | 2010-01-01 ([FR 2008_095](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/995/pdf_file)) |
