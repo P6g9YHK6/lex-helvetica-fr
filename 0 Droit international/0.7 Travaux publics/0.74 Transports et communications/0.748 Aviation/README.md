@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 174](https://img.shields.io/badge/Actes-174-A3261F)
+![Actes: 175](https://img.shields.io/badge/Actes-175-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.748.127.191.36](0.748.127.191.36%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20relatif%20aux%20services%20a%C3%A9riens%20%28avec%20%C3%A9change%20de%20notes%29.md) | Accord du 2 mai 1956 entre la Confédération suisse et la République fédérale d'Allemagne relatif aux services aériens (avec échange de notes) |  | 1957-06-02 | 1991-07-18 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.54](0.748.127.191.54%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20avec%20la%20R%C3%A9publique%20Argentine%20%281956%29.md) | Accord du 25 janvier 1956 relatif aux transports aériens réguliers entre la Suisse et la République Argentine |  | 1963-02-07 | 1987-12-03 ([RO 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.56](0.748.127.191.56%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282009%29.md) | Accord du 10 novembre 2009 entre le Conseil fédéral suisse et le Gouvernement de la République d'Arménie relatif aux services aériens réguliers (avec annexe) |  | 2009-11-10 | 2009-11-10 ([RO 2010 3795](https://fedlex.data.admin.ch/eli/oc/2010/535)) |
+| [0.748.127.191.58](0.748.127.191.58%20Accord%20avec%20le%20Gouvernement%20australien%20relatif%20aux%20services%20a%C3%A9riens%20%282008%29.md) | Accord du 28 novembre 2008 entre le Conseil fédéral suisse et le Gouvernement australien relatif aux services aériens (avec annexe) |  | 2011-05-10 | 2011-05-10 ([RO 2012 531](https://fedlex.data.admin.ch/eli/oc/2012/83)) |
 | [0.748.127.191.63](0.748.127.191.63%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Autriche%20%281949%29.md) | Accord du 19 décembre 1949 relatif aux services aériens entre la Suisse et l'Autriche |  | 1949-12-19 | 1949-12-19 ([RO 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.64](0.748.127.191.64%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Azerba%C3%AFdjan%20relatif%20aux%20services%20a%C3%A9riens%E2%80%A6%20%282007%29.md) | Accord du 9 octobre 2007 entre le Conseil fédéral suisse et le Gouvernement de la République d'Azerbaïdjan relatif aux services aériens réguliers (avec annexe) |  | 2010-11-30 | 2010-11-30 ([RO 2011 1223](https://fedlex.data.admin.ch/eli/oc/2011/182)) |
 | [0.748.127.191.66](0.748.127.191.66%20Accord%20avec%20l%27%C3%89tat%20de%20Bahre%C3%AFn%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281986%29.md) | Accord du 4 février 1986 entre la Confédération suisse et l'État de Bahreïn relatif au trafic aérien de lignes (avec annexe) |  | 1993-12-25 | 2010-06-30 ([RO 2012 4887](https://fedlex.data.admin.ch/eli/oc/2012/580)) |
