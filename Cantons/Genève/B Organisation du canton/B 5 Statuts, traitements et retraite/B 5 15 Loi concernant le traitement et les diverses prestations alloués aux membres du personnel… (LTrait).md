@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2010-09-21"
+version_date: "2011-05-17"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -433,7 +433,7 @@ Par diverses prestations, il faut entendre les prestations allouées aux membres
 
 ### Art. 16(29) Versement du 13e salaire <a id="art-16"></a>
 
-1 Le 13e salaire est versé avec le traitement du mois de décembre. 2 Le 13e salaire représente le 1/13 du traitement annuel fixé à l'article 2 de la présente loi.
+1 Le 13e salaire est versé en 2 mensualités, la moitié avec le traitement de juin et l'autre moitié avec le traitement de décembre. (37) 2 Le 13e salaire représente le 1/13 du traitement annuel fixé à l'article 2 de la présente loi.
 
 ### Art. 17(2) Calcul des années de service <a id="art-17"></a>
 
@@ -535,7 +535,7 @@ Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécut
 
 #### Art. 44(2) Clause abrogatoire <a id="art-44"></a>
 
-1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée. 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée. 3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée. 4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1975, sont abrogés. 5 La loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité, du 26 juin 2004, est abrogée. (29)
+1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée. 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée. 3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée. 4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1973, sont abrogés. 5 La loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité, du 26 juin 2004, est abrogée. (29)
 
 #### Art. 45(18) Entrée en vigueur <a id="art-45"></a>
 
@@ -619,3 +619,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 34. n.t. : rectification selon 7C/1, B 2 05 (25/1) | 18.05.2010 | 18.05.2010 |
 | 35. n.t. : rectification selon 216A/3a, B 1 01 (1) | 27.05.2010 | 01.06.2010 |
 | 36. n. : 46/5; n.t. : 14/2 | 28.05.2010 | 21.09.2010 |
+| 37. n.t. : 16/1 | 18.03.2011 | 17.05.2011 |
