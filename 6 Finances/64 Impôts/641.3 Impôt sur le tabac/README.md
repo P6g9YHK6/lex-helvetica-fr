@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.31](641.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20du%20tabac%20%28LTab%29.md) | Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab) | LTab | 1970-01-01 | 2010-10-01 ([RO 2010 4279](https://fedlex.data.admin.ch/eli/oc/2010/617)) |
+| [641.31](641.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20du%20tabac%20%28LTab%29.md) | Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab) | LTab | 1970-01-01 | 2011-06-01 ([RO 2011 1743](https://fedlex.data.admin.ch/eli/oc/2011/263)) |
 | [641.310](641.310%20Ordonnance%20modifiant%20le%20tarif%20d%27imp%C3%B4t%20pour%20les%20cigarettes.md) | Ordonnance du 24 septembre 2010 modifiant le tarif d'impôt pour les cigarettes |  | 2010-10-01 | 2010-10-01 ([RO 2010 4279](https://fedlex.data.admin.ch/eli/oc/2010/617)) |
 | [641.311](641.311%20Ordonnance%20sur%20l%27imposition%20du%20tabac%20%28OITab%29.md) | Ordonnance du 14 octobre 2009 sur l'imposition du tabac (OITab) | OITab | 2010-01-01 | 2010-01-01 ([RO 2009 5577](https://fedlex.data.admin.ch/eli/oc/2009/677)) |
 | [641.315](641.315%20Ordonnance%20du%20DFF%20sur%20les%20taux%20de%20l%27int%C3%A9r%C3%AAt%20moratoire%20et%20de%20l%27int%C3%A9r%C3%AAt%20r%C3%A9mun%C3%A9ratoire%20en%20mati%C3%A8re%E2%80%A6.md) | Ordonnance du DFF du 4 décembre 2007 sur les taux de l'intérêt moratoire et de l'intérêt rémunératoire en matière d'impôt sur le tabac et d'impôt sur la bière |  | 2008-01-01 | 2010-01-01 ([RO 2009 5595](https://fedlex.data.admin.ch/eli/oc/2009/678)) |
