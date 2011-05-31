@@ -3,8 +3,8 @@ sr: "680"
 title: "Loi fédérale du 21 juin 1932 sur l'alcool (LAlc)"
 short: "LAlc"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20100701/fr"
-version_date: "2010-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20110601/fr"
+version_date: "2011-06-01"
 type: "Loi fédérale"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Loi fédérale sur l’alcool
 
-du 21 juin 1932 (Etat le 1er juillet 2010)
+du 21 juin 1932 (Etat le 1er juin 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -386,7 +386,7 @@ Le bouilleur de cru n’est autorisé à garder en franchise d’impôt que l’
 [^art_23bis-3]: Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le 1er juillet 2010 (RO 2010 2617; FF 2008 6643).
 [^art_23bis-4]: Introduit par le le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 455; FF 2003 1980).
 
-### VI. ...
+### VI. …
 
 #### Art. 24[^art_24-1] <a id="art-24"></a>
 
@@ -436,7 +436,7 @@ Les produits alimentaires solides contenant de l’alcool sont imposés au taux 
 
 [^art_29-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
-##### c. ...
+##### c. …
 
 ###### Art. 30[^art_30-1] <a id="art-30"></a>
 
@@ -481,7 +481,7 @@ Les alcools et les produits contenant de l’alcool qui sont impropres à la con
 
 #### Art. 36 <a id="art-36"></a>
 
-<sup>1</sup> Celui qui exporte des produits fabriqués avec des boissons distillées ayant acquitté les taxes fiscales a droit à un remboursement proportionné à la quantité utilisée.
+<sup>1</sup> Celui qui exporte des produits fabriqués avec des boissons distillées ayant acquitté les taxes fiscales a droit à un remboursement proportionné à la quantité utilisée. Est également réputé exportation l’acheminement de marchandises dans une boutique hors taxes suisse au sens de l’art. 17, al. 1bis, de la loi du 18 mars 2005 sur les douanes[^art_36-1].[^art_36-2]
 
 <sup>2</sup> Le taux de remboursement est calculé sur la base des taxes fiscales prévues dans la présente loi et grevant les produits exportés. S’il n’est pas possible de déterminer le montant exact de ces taxes, le remboursement se fera au taux le plus bas.
 
@@ -489,9 +489,11 @@ Les alcools et les produits contenant de l’alcool qui sont impropres à la con
 
 <sup>4</sup> Aucun remboursement ne sera opéré sur les exportations de quantités inférieures à 5 kg poids brut.
 
-<sup>5</sup> Le transit de l’alcool et des produits contenant de l’alcool est exonéré de toute taxe fiscale prévue par la présente loi. Les prescriptions de la législation douanière sont applicables à la garantie des droits prévus par la présente loi.[^art_36-1]
+<sup>5</sup> Le transit de l’alcool et des produits contenant de l’alcool est exonéré de toute taxe fiscale prévue par la présente loi. Les prescriptions de la législation douanière sont applicables à la garantie des droits prévus par la présente loi.[^art_36-3]
 
-[^art_36-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
+[^art_36-1]: RS 631.0
+[^art_36-2]: Phrase introduite par le ch. I 4 de la LF du 17 déc. 2010 sur l’achat de marchandises dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011 (RO 2011 1743; FF 2010 1971).
+[^art_36-3]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
 
 ## Chapitre IV Vente par la Régie fédérale des alcools
 
@@ -728,7 +730,7 @@ La Régie fédérale des alcools encourage la coordination entre les cantons en 
 
 [^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 1965; FF 1981 III 705).
 
-### II. ...
+### II. …
 
 ## Chapitre VII Recours
 
@@ -736,7 +738,7 @@ La Régie fédérale des alcools encourage la coordination entre les cantons en 
 
 [^art_46-1]: Abrogé par le ch. I 1 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265; FF 2007 311).
 
-### I. ...
+### I. …
 
 #### Art. 47[^art_47-1] <a id="art-47"></a>
 
@@ -819,7 +821,7 @@ est passible d’une amende jusqu’à concurrence de 10 000 francs.
 [^art_54-4]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
 [^art_54-5]: RS 313.0
 
-### III. ...
+### III. …
 
 #### Art. 55[^art_55-1] <a id="art-55"></a>
 
@@ -971,7 +973,7 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 [^art_67-2]: Dernière phrase abrogée par le ch. II al. 1 ch. 8 de la LF du 20 déc. 1968 modifiant l’OJ (RO 1969 787; FF 1965 II 1301).
 [^art_67-3]: RS 281.1
 
-### IV. ...
+### IV. …
 
 #### Art. 68[^art_68-1] <a id="art-68"></a>
 
@@ -1037,7 +1039,7 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 [^art_71-5]: Abrogé par le ch. III al. 2 let. a de la LF du 21 déc. 1966 modifiant la loi sur le Service des postes (RO 1967 1533; FF 1966 I 1071).
 [^art_71-6]: Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
-### 3. ...
+### 3. …
 
 #### Art. 72[^art_72-1] <a id="art-72"></a>
 
@@ -1054,7 +1056,7 @@ Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans causer 
 [^art_73-1]: Phrase abrogée par le ch. II 13 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
 [^art_73-2]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1969, en vigueur depuis le 1er avril 1970 (RO 1970 529; FF 1969 I 1006).
 
-### II. ...
+### II. …
 
 #### Art. 74[^art_74-1] <a id="art-74"></a>
 
