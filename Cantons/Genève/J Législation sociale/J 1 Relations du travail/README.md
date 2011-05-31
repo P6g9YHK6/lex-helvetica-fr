@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20pour%20les%20travailleurs%20au%20pair%20%28CTT-TP%29.md) | Contrat-type de travail pour les travailleurs au pair | CTT-TP | 2004-07-01 | 2011-01-01 |
 | [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20pour%20les%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPM%29.md) | Contrat-type de travail pour les jeunes gens au pair mineurs | CTT-TPM | 2004-07-01 | 2011-01-01 |
 | [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20pour%20les%20travailleuses%20et%20travailleurs%20du%20secteur%20de%20l%27esth%C3%A9tique%20%28CTT-TSE%29.md) | Contrat-type de travail pour les travailleuses et travailleurs du secteur de l'esthétique | CTT-TSE | 2007-10-01 | 2010-01-01 |
+| [J 1 50.22](J%201%2050.22%20Convention%20collective%20de%20travail%20des%20bureaux%20d%E2%80%99ing%C3%A9nieurs%20de%20la%20construction%E2%80%A6%20%28CCT-BIC%29.md) | Convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006 | CCT-BIC | 2011-06-01 | 2011-06-01 |
 | [J 1 50.23](J%201%2050.23%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20pour%20la%20retraite%E2%80%A6%20%28ArCCRAMB%29.md) | Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004 | ArCCRAMB | 2005-07-01 | 2009-09-01 |
 | [J 1 50.24](J%201%2050.24%20Convention%20collective%20pour%20la%20retraite%20anticip%C3%A9e%20dans%20la%20m%C3%A9tallurgie%20du%20b%C3%A2timent%20%28CCRAMB%29.md) | Convention collective pour la retraite anticipée dans la métallurgie du bâtiment | CCRAMB | 2005-07-01 | 2005-07-01 |
 | [J 1 50.25](J%201%2050.25%20Arr%C3%AAt%C3%A9%20aux%20fins%20d%E2%80%99extension%20du%20champ%20d%E2%80%99application%20des%20conventions%20collectives%20de%20travail%E2%80%A6%20%28ArCCT-MMB%29.md) | Arrêté aux fins d’extension du champ d’application des conventions collectives de travail pour les métiers de la métallurgie du bâtiment conclues à Genève le 10 novembre 2009 | ArCCT-MMB | 2005-02-01 | 2011-02-01 |
