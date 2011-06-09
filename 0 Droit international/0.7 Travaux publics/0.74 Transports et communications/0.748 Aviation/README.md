@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 175](https://img.shields.io/badge/Actes-175-A3261F)
+![Actes: 176](https://img.shields.io/badge/Actes-176-A3261F)
 
 ## Actes
 
@@ -45,6 +45,7 @@
 | [0.748.127.192.34](0.748.127.192.34%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Cap-Vert%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281998%29.md) | Accord du 14 décembre 1998 entre le Conseil fédéral suisse et le Gouvernement de la République du Cap-Vert relatif au trafic aérien de lignes (avec annexe) |  | 1998-12-14 | 1998-12-14 ([RO 2006 485](https://fedlex.data.admin.ch/eli/oc/2006/72)) |
 | [0.748.127.192.36](0.748.127.192.36%20Accord%20avec%20la%20R%C3%A9publique%20Centrafricaine%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281973%29.md) | Accord du 9 mars 1973 entre la Confédération Suisse et la République Centrafricaine relatif aux transports aériens réguliers |  | 1976-07-20 | 1976-07-20 ([RO 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.192.45](0.748.127.192.45%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20relatif%20aux%20services%20a%C3%A9riens%20%282004%29.md) | Accord du 22 juillet 2004 entre le Conseil fédéral suisse et le Gouvernement de la République du Chili relatif aux services aériens (avec annexe) |  | 2005-09-29 | 2005-09-29 ([RO 2006 2127](https://fedlex.data.admin.ch/eli/oc/2006/345)) |
+| [0.748.127.192.49](0.748.127.192.49%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Chine%20relatif%20aux%20services%20a%C3%A9riens%20%282011%29.md) | Accord du 1<sup>er</sup> mars 2011 entre le Conseil fédéral suisse et le Gouvernement de la République populaire de Chine relatif aux services aériens (avec annexe) |  | 2011-06-10 | 2011-06-10 ([RO 2015 833](https://fedlex.data.admin.ch/eli/oc/2015/158)) |
 | [0.748.127.192.491](0.748.127.192.491%20%C3%89change%20de%20notes%20avec%20la%20Chine%20concernant%20les%20formalit%C3%A9s%20de%20visa%20pour%20le%20personnel%E2%80%A6%20%281988%29.md) | Échange de notes du 29 avril 1988 entre la Suisse et la Chine concernant les formalités de visa pour le personnel des compagnies aériennes |  | 1988-05-29 | 2002-06-10 ([RO 2004 3293](https://fedlex.data.admin.ch/eli/oc/2004/423)) |
 | [0.748.127.192.58](0.748.127.192.58%20Accord%20avec%20la%20R%C3%A9publique%20de%20Chypre%20relatif%20aux%20services%20a%C3%A9riens%20%281966%29.md) | Accord du 12 mars 1966 entre la Confédération suisse et la République de Chypre relatif aux services aériens |  | 1967-07-03 | 1986-03-25 ([RO 1967 1021](https://fedlex.data.admin.ch/eli/oc/1967/981_1021_1015)) |
 | [0.748.127.192.63](0.748.127.192.63%20Accord%20avec%20la%20R%C3%A9publique%20de%20Colombie%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281971%29.md) | Accord du 29 novembre 1971 entre la Confédération Suisse et la République de Colombie relatif aux transports aériens réguliers |  | 1974-11-21 | 1974-11-21 ([RO 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
