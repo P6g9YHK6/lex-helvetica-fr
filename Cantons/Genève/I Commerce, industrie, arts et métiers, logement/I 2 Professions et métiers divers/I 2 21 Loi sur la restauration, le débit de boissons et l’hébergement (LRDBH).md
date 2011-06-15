@@ -4,7 +4,7 @@ nr: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 short: "LRDBH"
 link: "https://www.lexfind.ch/fe/de/tol/31228"
-version_date: "2011-01-01"
+version_date: "2011-06-16"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -51,7 +51,7 @@ La présente loi régit :
 
 #### Art. 4 Principe <a id="art-4"></a>
 
-1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de l'économie et de la santé(16) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification des conditions de l’autorisation antérieure. 3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement. L’accord de la commune, pour les terrasses situées sur domaine public, et celui du propriétaire du terrain, pour les terrasses situées sur domaine privé, sont réservés.(4)
+1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de l'économie et de la santé(16) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification des conditions de l’autorisation antérieure. 3 L'exploitation, sur domaine public ou privé, d'une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement, nécessite l'accord de la commune concernée pour les terrasses situées sur domaine public, respectivement l'accord du propriétaire du terrain pour les terrasses situées sur domaine privé. Les communes fixent les horaires des terrasses dans le respect des horaires prévus par la présente loi.(17)
 
 #### Art. 5 Conditions relatives à l’exploitant <a id="art-5"></a>
 
@@ -190,9 +190,9 @@ A Les cafés-restaurants peuvent être ouverts de 4 h à 24 h. Sur demande de l�
 
 Sur demande de l’exploitant, le département peut prolonger l’horaire d’exploitation jusqu’à 2 h, quel que soit le jour de la semaine, pour autant que l’établissement assure un service de restauration chaude.
 
-Les autorisations de prolongation d’horaire sont annuelles, trimestrielles, mensuelles ou ponctuelles.
+Les autorisations de prolongation d’horaire sont annuelles, trimestrielles, mensuelles ou ponctuelles. B Les cantines sont soumises à un horaire d’exploitation fixé de cas en cas par le département en fonction des périodes d’activité de l’entreprise ou de la collectivité dont elles dépendent.
 
-B Les cantines sont soumises à un horaire d’exploitation fixé de cas en cas par le département en fonction des périodes d’activité de l’entreprise ou de la collectivité dont elles dépendent. C Les cercles sont soumis à un horaire fixé de cas en cas par le département en fonction du but de l’association et des intérêts de ses membres.
+C Les cercles sont soumis à un horaire fixé de cas en cas par le département en fonction du but de l’association et des intérêts de ses membres.
 
 D Les clubs sportifs sont soumis à un horaire fixé de cas en cas par le département en fonction des intérêts des utilisateurs des installations sportives, dans les limites de 6 h à 1 h. Des dérogations à ces limites peuvent être accordées si les intérêts des utilisateurs des installations sportives le commandent.
 
@@ -524,17 +524,17 @@ A Cafés-restaurants 400 à 4 000 F
 
 B Cantines 100 à 2 000 F
 
-C Cercles 200 à 2 000 F
+C Cercles 200 à 2 000 F D Clubs sportifs 400 à 4 000 F
 
-D Clubs sportifs 400 à 4 000 F
+F Dancings
 
-F Dancings 600 à 6 000 F G Cabarets-dancings 600 à 6 000 F
+G Cabarets-dancings
 
 H Buvettes permanentes 200 à 2 000 F
 
-K Hôtels
+K Hôtels 400 à 4 000 F
 
-L Résidences
+L Résidences 400 à 4 000 F
 
 P Campings 200 à 2 000 F
 
@@ -598,3 +598,4 @@ n.t. : 43, 48; n. : 4/3, 8A, 20A; 01.01.1997 n.t. : 2, 6/1, 15/3, 27, 54, 67/1, 
 | 14. n.t. : 5/2, 7/2a | 24.01.2008 | 01.07.2008 |
 | 15. a. : 49/1c | 27.08.2009 | 01.01.2011 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
+| 17. n.t. : 4/3 | 18.03.2011 | 16.06.2011 |
