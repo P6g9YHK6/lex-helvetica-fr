@@ -4,7 +4,7 @@ nr: "D 1 12"
 title: "Loi instituant une Cour des comptes"
 short: "LICC"
 link: "https://www.lexfind.ch/fe/de/tol/31726"
-version_date: "2011-01-01"
+version_date: "2011-06-16"
 type: "Loi"
 in_force_since: "2006-01-26"
 source_format: "pdf"
@@ -47,7 +47,7 @@ Sont soumises aux contrôles effectués par la Cour des comptes les entités sui
 
 ### Art. 4 Composition <a id="art-4"></a>
 
-1 La Cour des comptes est une institution autonome et indépendante composée de 3 magistrats à plein tempset de 3 suppléants élus par le Conseil général pour des périodes de 6 ans. Avant d’entrer en fonction, ils prêtent le serment suivant devant le Grand Conseil : « Je jure ou je promets solennellement d’être fidèle à la République et canton de Genève, de prendre pour seuls guides dans l’exercice de mes fonctions les intérêts de la République selon les lumières de ma conscience, de rester strictement attaché aux prescriptions de la constitution et des lois et de ne jamais perdre de vue que mes attributions ne sont qu’une délégation de la suprême autorité du peuple; de remplir avec dévouement les devoirs de la charge à laquelle je suis appelé; d’être assidu aux séances de la Cour des comptes et d’y donner mon avis impartialement et sans aucune acception de personne; d’observer une sage et prudente discrétion relativement aux délibérations de la Cour des comptes; de garder le secret sur toutes les informations que la loi ne me permet pas de divulguer. » 2 Les conditions d’éligibilité aux fonctions de magistrat de la Cour des comptes sont les suivantes :
+1 La Cour des comptes est une institution autonome et indépendante composée de 3 magistrats à plein temps et de 3 suppléants élus par le Conseil général pour des périodes de 6 ans. Avant d’entrer en fonction, ils prêtent le serment suivant devant le Grand Conseil : « Je jure ou je promets solennellement d’être fidèle à la République et canton de Genève, de prendre pour seuls guides dans l’exercice de mes fonctions les intérêts de la République selon les lumières de ma conscience, de rester strictement attaché aux prescriptions de la constitution et des lois et de ne jamais perdre de vue que mes attributions ne sont qu’une délégation de la suprême autorité du peuple; de remplir avec dévouement les devoirs de la charge à laquelle je suis appelé; d’être assidu aux séances de la Cour des comptes et d’y donner mon avis impartialement et sans aucune acception de personne; d’observer une sage et prudente discrétion relativement aux délibérations de la Cour des comptes; de garder le secret sur toutes les informations que la loi ne me permet pas de divulguer. » 2 Les conditions d’éligibilité aux fonctions de magistrat de la Cour des comptes sont les suivantes :
 
 - a) être citoyen suisse laïque(a) et avoir l’exercice de ses droits politiques dans le canton;
 - b) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur;
@@ -92,6 +92,10 @@ Sont soumises aux contrôles effectués par la Cour des comptes les entités sui
 - e) se rendre dans les locaux de l’entité contrôlée pour procéder à des investigations, en avisant celle-ci au préalable, sauf circonstance particulière.
 
 2 La Cour des comptes informe le conseiller d’Etat, en tant qu’autorité hiérarchique ou de surveillance de l’une des entités mentionnées à l’article 3, de l’ouverture d’une procédure de contrôle au sein de celle-ci. 3 Les personnes astreintes au secret de fonction sont déliées de celui-ci à l'égard de la Cour des comptes.
+
+### Art. 7A(7) Obligation de collaborer et de renseigner <a id="art-7a"></a>
+
+1 Tout magistrat, fonctionnaire ou collaborateur des entités contrôlées, quel que soit son niveau hiérarchique et son statut, doit prêter appui à la Cour des comptes lors des contrôles effectués, en particulier en lui fournissant tous les renseignements ou documents, ainsi qu’en accordant un droit d’accès aux données, sous réserve des dispositions relatives à la protection des données (LIPAD). 2 Tout collaborateur des entités contrôlées qui ne respecte pas l’obligation de collaborer avec la Cour des comptes est réputé avoir failli à ses devoirs de fonction et s’expose à des sanctions en fonction des dispositions légales qui lui sont applicables.
 
 ### Art. 8 Contrôle <a id="art-8"></a>
 
@@ -138,3 +142,4 @@ Modifications et commentaire :
 | 4. n. : 3/h; n.t. : 1/1 phr. 1 | 29.01.2010 | 19.10.2010 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5) | 31.08.2010 | 31.08.2010 |
 | 6. n.t. : 10/1 | 26.09.2010 | 01.01.2011 |
+| 7. n. : 7A | 14.04.2011 | 16.06.2011 |
