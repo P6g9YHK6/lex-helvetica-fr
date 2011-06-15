@@ -4,7 +4,7 @@ nr: "A 1 12"
 title: "Loi relative aux organismes de coopération transfrontalière"
 short: "LOCT"
 link: "https://www.lexfind.ch/fe/de/tol/31812"
-version_date: "2009-01-13"
+version_date: "2011-06-16"
 type: "Loi"
 in_force_since: "2009-01-13"
 source_format: "pdf"
@@ -49,11 +49,11 @@ La présente loi a pour objectif de permettre la création d'organismes de coop�
 - k) sa durée et les conditions de sa dissolution;
 - l) les conditions de sa liquidation après dissolution.
 
-3 Lorsque les statuts ont été approuvés par tous les membres signataires, ils sont transmis au Conseil d'Etat. Les statuts entrent en vigueur le jour de l'approbation de la création de l’organisme de coopération transfrontalière, par voie d'arrêté du Conseil d'Etat. 4  Les statuts déterminent les modalités de leur modification, y inclus les conditions relatives à l'adhésion de nouveaux membres et au retrait des membres. 5 Toute modification des statuts doit être transmise au Conseil d'Etat, pour approbation par voie d'arrêté. 6 Si les conséquences d'une modification des statuts adoptée par les membres sont telles que l’organisme de coopération transfrontalière ne satisfait plus aux conditions de la présente loi, le Conseil d'Etat en refuse l'approbation.
+3 Lorsque les statuts ont été adoptés par tous les membres signataires, ils sont transmis au Conseil d'Etat. Les statuts sont approuvés par le Grand Conseil et entrent en vigueur simultanément à la loi portant approbation de la création de l'organisme de coopération transfrontalière.(1) 4  Les statuts déterminent les modalités de leur modification, y inclus les conditions relatives à l'adhésion de nouveaux membres et au retrait des membres. 5 Toute modification des statuts doit être transmise au Conseil d'Etat et approuvée sans délai par le Grand Conseil.(1) 6 Si les conséquences d'une modification des statuts adoptée par les membres sont telles que l'organisme de coopération transfrontalière ne satisfait plus aux conditions de la présente loi, le Grand Conseil en refuse l’approbation.(1)
 
 ### Art. 4 Personnalité et capacité juridiques <a id="art-4"></a>
 
-1 L'arrêté du Conseil d'Etat qui approuve la création de l’organisme de coopération transfrontalière confère à ce dernier le caractère de corporation de droit public. 2 L’organisme de coopération transfrontalière jouit de la capacité juridique nécessaire à l'accomplissement de ses missions.
+1 La loi du Grand Conseil qui approuve la création de l'organisme de coopération transfrontalière confère à ce dernier le caractère de corporation de droit public. (1) 2 L’organisme de coopération transfrontalière jouit de la capacité juridique nécessaire à l'accomplissement de ses missions.
 
 ## Chapitre III Fonctionnement de l’organisme de coopération transfrontalière
 
@@ -95,7 +95,7 @@ La présente loi a pour objectif de permettre la création d'organismes de coop�
 
 ### Art. 11 Dissolution et liquidation <a id="art-11"></a>
 
-1 La dissolution de l’organisme de coopération transfrontalière s'opère conformément aux dispositions de ses statuts. La décision ou l'acte de dissolution est transmis au Conseil d'Etat qui l'entérine par un arrêté. 2 La liquidation est faite par les organes de l’organisme de coopération transfrontalière. 3 En cas d'insuffisance des avoirs de l’organisme de coopération transfrontalière au moment de la liquidation, ses membres sont responsables des dettes contractées avant que ne soit prononcée la dissolution jusqu'à l'extinction de celles-ci, aux conditions de l'article 9, alinéa 3, ci-dessus.
+1 La dissolution de l’organisme de coopération transfrontalière s'opère conformément aux dispositions de ses statuts. La décision ou l'acte de dissolution est transmis au Conseil d'Etat, qui le soumet pour approbation au Grand Conseil.(1) 2 La liquidation est faite par les organes de l’organisme de coopération transfrontalière. 3 En cas d'insuffisance des avoirs de l’organisme de coopération transfrontalière au moment de la liquidation, ses membres sont responsables des dettes contractées avant que ne soit prononcée la dissolution jusqu'à l'extinction de celles-ci, aux conditions de l'article 9, alinéa 3, ci-dessus.
 
 ## Chapitre V Dispositions diverses
 
@@ -113,4 +113,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### L relative aux organismes de coopération transfrontalière
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 3/3, 3/5, 3/6, 4/1, 11/1 | 14.04.2011 | 16.06.2011 |
+|---|---|---|
