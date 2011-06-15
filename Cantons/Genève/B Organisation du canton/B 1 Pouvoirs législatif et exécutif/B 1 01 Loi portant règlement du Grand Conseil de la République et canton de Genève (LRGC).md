@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2011-04-12"
+version_date: "2011-06-16"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -49,7 +49,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - k) créer ou dissoudre des fondations de droit public;
 - l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que son suppléant;(84)
 - m) recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes; (58)
-- n) (83)
+- n) approuver la création et la dissolution des organismes de coopération transfrontalière, ainsi que leurs statuts et la modification de ceux-ci; (97)
 - o) se prononcer sur les pétitions;
 - p) se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;(46)
 - q) exercer le droit d’initiative cantonal;(47)
@@ -1555,7 +1555,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 - b) la commission peut prendre position ou y renoncer dans un délai suffisant fixé par le Conseil d'Etat sur le résultat des négociations, avant la signature de la convention intercantonale ou du traité;
 - c) la commission est informée par le Conseil d'Etat de la suite donnée à ses observations au plus tard lors de la signature de la convention. La commission peut toutefois demander au Conseil d'Etat que cette information lui soit communiquée avant la clôture de ses travaux, et formuler le cas échéant de nouvelles propositions;
 - d) en cas d'urgence, le Conseil d'Etat consulte la présidence de la commission qui en informe la commission;
-- e) en cas d'impossibilité pour la commission d'assumer les tâches prévues au présent article, le bureau y supplée. (69) 6 La commission est consultée par le Conseil d'Etat préalablement à la création d'organismes de coopération transfrontalière. (85)
+- e) en cas d'impossibilité pour la commission d'assumer les tâches prévues au présent article, le bureau y supplée. (69) 6 La commission est régulièrement informée par le Conseil d’Etat des développements dans le domaine de la coopération transfrontalière, en particulier en ce qui concerne les organismes de coopération transfrontalière.(97)
 
 ## Section 19(13) Commission de l’environnement et de l’agriculture
 
@@ -1821,4 +1821,6 @@ Modifications :
 
 95\. n. : 47/6; n.t. : 47/5 27.01.2011 29.03.2011
 
-96\. n. : 26A, 32B, 91/5; n.t. 32A; a. : 92 10.02.2011 12.04.2011
+96\. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92 10.02.2011 12.04.2011
+
+97\. n. : 2/n; n.t. : 230A/6 14.04.2011 16.06.2011
