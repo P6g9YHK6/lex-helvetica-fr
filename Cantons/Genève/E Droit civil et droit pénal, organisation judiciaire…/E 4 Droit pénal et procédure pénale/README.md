@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 4 05](E%204%2005%20Loi%20p%C3%A9nale%20genevoise%20%28LPG%29.md) | Loi pénale genevoise | LPG | 2005-01-01 | 2011-01-01 |
+| [E 4 05](E%204%2005%20Loi%20p%C3%A9nale%20genevoise%20%28LPG%29.md) | Loi pénale genevoise | LPG | 2005-01-01 | 2011-06-16 |
 | [E 4 10](E%204%2010%20Loi%20d%E2%80%99application%20du%20code%20p%C3%A9nal%20suisse%20et%20d%E2%80%99autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20p%C3%A9nale%20%28LaCP%29.md) | Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale | LaCP | 2003-07-12 | 2011-01-01 |
 | [E 4 10.03](E%204%2010.03%20R%C3%A8glement%20fixant%20le%20tarif%20des%20frais%20en%20mati%C3%A8re%20p%C3%A9nale%20%28RTFMP%29.md) | Règlement fixant le tarif des frais en matière pénale | RTFMP | 2011-01-01 | 2011-01-01 |
 | [E 4 10.04](E%204%2010.04%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20du%20code%20p%C3%A9nal%20suisse%20en%20mati%C3%A8re%20d%27interruption%20de%20grossesse%20non%E2%80%A6%20%28RCPIG%29.md) | Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse non punissable | RCPIG | 2003-04-03 | 2010-05-18 |
