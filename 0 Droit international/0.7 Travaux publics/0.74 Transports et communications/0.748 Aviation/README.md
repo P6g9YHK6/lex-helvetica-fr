@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 176](https://img.shields.io/badge/Actes-176-A3261F)
+![Actes: 177](https://img.shields.io/badge/Actes-177-A3261F)
 
 ## Actes
 
@@ -107,6 +107,7 @@
 | [0.748.127.195.36](0.748.127.195.36%20Accord%20avec%20la%20R%C3%A9publique%20des%20Maldives%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 25 octobre 1993 entre la Confédération suisse et la République des Maldives relatif au trafic aérien de lignes (avec annexe) |  | 1997-05-18 | 1997-05-18 ([RO 2001 1631](https://fedlex.data.admin.ch/eli/oc/2001/242)) |
 | [0.748.127.195.41](0.748.127.195.41%20Accord%20avec%20la%20R%C3%A9publique%20du%20Mali%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281981%29.md) | Accord du 27 juin 1981 entre la Confédération suisse et la République du Mali relatif au trafic aérien de lignes (avec annexe) |  | 1989-10-04 | 1989-10-04 ([RO 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.195.45](0.748.127.195.45%20Accord%20avec%20la%20R%C3%A9publique%20de%20Malte%20relatif%20au%20transport%20a%C3%A9rien%20r%C3%A9gulier%20%281977%29.md) | Accord du 4 octobre 1977 entre la Confédération suisse et la République de Malte relatif au transport aérien régulier (avec annexe) |  | 1978-12-28 | 1997-05-08 ([RO 1978 2034](https://fedlex.data.admin.ch/eli/oc/1978/2034_2034_2034)) |
+| [0.748.127.195.491](0.748.127.195.491%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20du%20Maroc%20relatif%20au%20transport%20a%C3%A9rien%20r%C3%A9gulier%20%282011%29.md) | Accord du 23 juin 2011 entre le Conseil fédéral suisse et le Gouvernement du Royaume du Maroc relatif au transport aérien régulier (avec annexe) |  | 2011-06-23 | 2011-06-23 ([RO 2012 763](https://fedlex.data.admin.ch/eli/oc/2012/113)) |
 | [0.748.127.195.492](0.748.127.195.492%20Accord%20avec%20le%20Maroc%20relatif%20aux%20transports%20a%C3%A9riens%20non%20r%C3%A9guliers%20%281962%29.md) | Accord du 5 juillet 1962 entre la Suisse et le Maroc relatif aux transports aériens non réguliers |  | 1964-03-19 | 1964-03-19 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.54](0.748.127.195.54%20Accord%20avec%20Maurice%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281979%29.md) | Accord du 14 novembre 1979 entre la Confédération suisse et Maurice relatif au trafic aérien de lignes (avec annexe) |  | 1981-12-23 | 1997-09-11 ([RO 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.195.58](0.748.127.195.58%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20de%20Mauritanie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281979%29.md) | Accord du 13 mars 1979 entre la Confédération suisse et la République islamique de Mauritanie relatif au trafic aérien de lignes (avec annexe) |  | 1980-04-10 | 1980-04-10 ([RO 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
