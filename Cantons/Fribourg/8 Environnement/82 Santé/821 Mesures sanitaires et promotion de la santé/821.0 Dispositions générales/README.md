@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -23,5 +23,6 @@
 | [821.0.22](821.0.22%20Ordonnance%20concernant%20le%20registre%20servant%20au%20programme%20cantonal%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%E2%80%A6.md) | Ordonnance concernant le registre servant au programme cantonal de dépistage du cancer du sein réalisé par mammographie |  | 2003-11-01 | 2003-11-01 |
 | [821.0.222](821.0.222%20Ordonnance%20DSAS%20concernant%20l%27exploitation%20des%20donn%C3%A9es%20personnelles%20relatives%20aux%20femmes%20qui%20ne%E2%80%A6.md) | Ordonnance DSAS concernant l'exploitation des données personnelles relatives aux femmes qui ne suivent pas le programme cantonal de dépistage du cancer du sein par mammographie |  | 2008-07-01 | 2008-07-01 |
 | [821.0.4](821.0.4%20Loi%20relative%20%C3%A0%20la%20centrale%20144%20d%27appels%20d%27urgence%20sanitaire.md) | Loi relative à la centrale 144 d'appels d'urgence sanitaire |  | 2004-01-01 | 2009-01-01 |
+| [821.0.61](821.0.61%20Ordonnance%20fixant%20le%20tarif%20des%20%C3%A9moluments%20relatifs%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20sant%C3%A9.md) | Ordonnance fixant le tarif des émoluments relatifs à l'application de la loi sur la santé |  | 2011-07-01 | 2011-07-01 ([FR 2011_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3119/pdf_file)) |
 | [821.0.81](821.0.81%20Ordonnance%20sur%20la%20m%C3%A9decine%20scolaire.md) | Ordonnance sur la médecine scolaire |  | 2004-09-01 | 2008-01-01 ([FR 2007_117](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1101/pdf_file)) |
 | [821.0.82](821.0.82%20Ordonnance%20fixant%20l%27organisation%20de%20la%20m%C3%A9decine%20scolaire%20%C3%A0%20l%27%C3%A9cole%20primaire.md) | Ordonnance fixant l'organisation de la médecine scolaire à l'école primaire |  | 2005-02-01 | 2006-09-01 |
