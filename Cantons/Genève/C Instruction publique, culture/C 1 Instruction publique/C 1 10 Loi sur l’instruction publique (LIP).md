@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2011-01-01"
+version_date: "2011-07-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -51,7 +51,7 @@ Au sens de la présente loi et conformément au principe constitutionnel de l’
 1 La conférence de l’instruction publique se compose de 46 membres. 2 En font partie :
 
 - a) d’office : 1° le chef du département, 2° le secrétaire général du département, 3° le recteur de l’université ou un membre du rectorat, 4° le directeur général de l’office pour l’orientation, la formation professionnelle et continue ou son représentant;
-- b) 2 directeurs de l’enseignement primaire, désignés par le département; (126)
+- b) 2 directeurs d'établissement scolaire de l'enseignement primaire, désignés par le département; (129)
 - c) 2 directeurs d’écoles secondaires, désignés par le département;
 - d) 6 membres du corps enseignant dont 2 appartenant à l’enseignement primaire et 4 à l’enseignement secondaire; parmi ces derniers, un au moins enseignant au cycle d’orientation et un au moins dans l’enseignement secondaire professionnel. Les représentants du corps enseignant sont désignés par leurs associations respectives;
 - e) 2 représentants des autorités communales dont l’un est le conseiller administratif de la Ville de Genève délégué aux écoles, et l’autre un représentant de l’Association des communes genevoises, désigné par elle;
@@ -129,6 +129,10 @@ Les élèves qui éprouvent des difficultés scolaires particulières dans l'ens
 - b) de favoriser les échanges, en particulier entre filières de formation générale et professionnelle;
 - c) de faciliter le passage des élèves entre filières de formation, compte tenu de leur orientation scolaire et professionnelle;
 - d) de regrouper certaines activités dans un cadre géographique régional.
+
+##### Art. 7E(129) Personne morale <a id="art-7e"></a>
+
+Chaque établissement scolaire constitue une personne morale capable de recevoir des dons ou des legs, avec l’autorisation du Conseil d’Etat.
 
 ##### Art. 8 Période scolaire(59) <a id="art-8"></a>
 
@@ -430,9 +434,7 @@ L'enseignement tertiaire ne relevant pas des hautes écoles est dispensé dans l
 
 La direction de l'enseignement secondaire II (art. 44A) et tertiaire ne relevant pas des hautes écoles (art. 44B) organisé par le département est placée sous la responsabilité d'un directeur général ou d’une directrice générale dont le mandat est fixé dans un cahier des charges.
 
-#### Art. 46(53) Personne morale <a id="art-46"></a>
-
-1 Chaque établissement scolaire ou centre de formation professionnelle constitue une personne morale capable de recevoir des dons ou des legs, avec l'autorisation du Conseil d'Etat.(112) 2 L’administration et l’emploi de ces fonds sont confiés, sous la surveillance du Conseil d’Etat, à des commissions spéciales.
+#### Art. 46(129) <a id="art-46"></a>
 
 #### Art. 47(112) Conditions d'admission, de promotion et d'obtention des titres <a id="art-47"></a>
 
@@ -545,7 +547,7 @@ L'office pour l'orientation, la formation professionnelle et continue assure, pa
 
 ##### Art. 54D(119) Conditions <a id="art-54d"></a>
 
-1 Dans le cadre fixé par l'article 53F, les conditions de promotion à la fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le règlement. 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
+1 Dans le cadre fixé par l'article 53F, les conditions de promotionàla fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le règlement. 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
 
 - a) un élève promu peut demander à redoubler son année dans un autre regroupement ou dans une autre section, à condition qu'il n'ait pas déjà redoublé une année au cycle d'orientation;
 - b) un élève qui ne remplit pas les conditions de promotion peut être admis, au degré suivant, dans une section dont il remplit les normes d'admission;
@@ -878,13 +880,13 @@ Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir 
 
 #### Section 3 Direction des écoles
 
-##### Art. 143(1) <a id="art-143"></a>
+##### Art. 143(129) Direction générale <a id="art-143"></a>
 
-1 Le directeur de l’enseignement primaire a la direction générale des écoles enfantines, des écoles primaires ainsi que des classes et institutions spécialisées. (53) 2 Il est assisté dans sa tâche par un secrétaire administratif, par un directeur des études chargé de la préparation des candidats, par l’inspectrice des écoles enfantines, par les inspecteurs et inspectrices des écoles primaires et par les inspecteurs et inspectrices des branches spéciales (gymnastique, dessin, chant, couture).
+La direction générale de l'ensemble des établissements scolaires est confiée à un directeur général ou à une directrice générale.
 
-##### Art. 144 <a id="art-144"></a>
+##### Art. 144(129) Direction d’établissement scolaire <a id="art-144"></a>
 
-1 Dans chaque école, le département désigne un instituteur chargé d’assurer la bonne marche de l’école. (1) 2 Dans les écoles enfantines ayant plusieurs classes, la maîtresse chargée de ces fonctions porte le titre de maîtresse principale.
+La direction de chaque établissement scolaire est confiée à un directeur ou à une directrice.
 
 ##### [Art. 145, 145A, 146, 147, 148, 149, 150, 151, 152](56)
 
@@ -1212,3 +1214,5 @@ Modifications :
 127\. n.t. : rectification selon 7C/1, B 2 05 (120A/1, 129/6, 161/1) 31.08.2010 31.08.2010
 
 128\. n.t. : rectification selon 7C/1, B 2 05 (131A (note), 131A/1, 131A/2, 131A/3) 01.01.2011 01.01.2011
+
+129\. n. : 7E; n.t. : 3B/2b, 143, 144; a. : 46 15.04.2011 01.07.2011
