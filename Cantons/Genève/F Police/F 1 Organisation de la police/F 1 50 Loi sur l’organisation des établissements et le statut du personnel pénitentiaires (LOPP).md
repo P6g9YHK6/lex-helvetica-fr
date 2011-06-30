@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2011-01-01"
+version_date: "2011-07-01"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -130,7 +130,7 @@ Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis don
 
 ### Art. 16(21) Age de la retraite et limite d'âge <a id="art-16"></a>
 
-1 L'âge de la retraite des fonctionnaires de la prison est fixé à 58 ans. 2 La limite d'âge pour les fonctionnaires de la prison est fixée à 65 ans.
+1 Les fonctionnaires de la prison peuvent prendre leur retraite dès l'âge de 58 ans. (23) 2 La limite d'âge pour les fonctionnaires de la prison est fixée à 65 ans.
 
 ### Art. 17 Peines disciplinaires <a id="art-17"></a>
 
@@ -156,7 +156,7 @@ Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis don
 
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
 
-### Art. 20A(15) Proposition de réintégration par la chambre administrative de la Cour de justice (22) <a id="art-20a"></a>
+### Art. 20A(15) Proposition de réintégration par la chambre administrative de la Cour de justice(22) <a id="art-20a"></a>
 
 1 La chambre administrative de la Cour de justice (22) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (22) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (22) a constaté l'absence de violation des devoirs de service ou de fonction.
 
@@ -254,3 +254,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 | 20. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21) | 31.08.2010 | 31.08.2010 |
 | 21. n.t. : 16 | 03.12.2010 | 01.01.2011 |
 | 22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3) | 01.01.2011 | 01.01.2011 |
+| 23. n.t. : 16/1 | 15.04.2011 | 01.07.2011 |
