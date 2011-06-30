@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [916.405.4](916.405.4%20Ordonnance%20sur%20l%27aide%20au%20Service%20consultatif%20et%20sanitaire%20en%20mati%C3%A8re%20d%27%C3%A9levage%20de%20petits%E2%80%A6%20%28OSSPR%29.md) | Ordonnance du 13 janvier 1999 sur l'aide au Service consultatif et sanitaire en matière d'élevage de petits ruminants (OSSPR) | OSSPR | 1999-02-01 | 2008-01-01 ([RO 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
 | [916.407](916.407%20Ordonnance%20concernant%20l%27allocation%20de%20contributions%20pour%20payer%20les%20frais%20d%27%C3%A9limination%E2%80%A6.md) | Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux |  | 2005-01-01 | 2011-07-01 ([RO 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.408](916.408%20Ordonnance%20concernant%20le%20Syst%C3%A8me%20d%27information%20du%20Service%20v%C3%A9t%C3%A9rinaire%20public%20%28OSISVET%29%20%282008%29.md) | Ordonnance du 29 octobre 2008 concernant le Système d'information du Service vétérinaire public (OSISVET) | OSISVET | 2009-01-01 | 2009-01-01 ([RO 2008 5589](https://fedlex.data.admin.ch/eli/oc/2008/775)) |
+| [916.441.22](916.441.22%20Ordonnance%20concernant%20les%20sous-produits%20animaux%20%28OSPA%29.md) | Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA) | OSPA | 2011-07-01 | 2011-07-01 ([RO 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.443.10](916.443.10%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20et%20de%20produits%E2%80%A6%20%28OITE%29%20%282007%29.md) | Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE) | OITE | 2007-05-01 | 2011-07-01 ([RO 2011 2699](https://fedlex.data.admin.ch/eli/oc/2011/372)) |
 | [916.443.103](916.443.103%20Ordonnance%20de%20l%27OVF%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20fi%C3%A8vre%20aphteuse%E2%80%A6.md) | Ordonnance de l'OVF du 27 janvier 2011 instituant des mesures destinées à prévenir l'introduction de la fièvre aphteuse apparue en Bulgarie |  | 2011-01-28 | 2011-01-28 ([RO 2011 499](https://fedlex.data.admin.ch/eli/oc/2011/71)) |
 | [916.443.105](916.443.105%20Ordonnance%20de%20l%27OSAV%20relative%20%C3%A0%20des%20mesures%20de%20lutte%20contre%20l%27an%C3%A9mie%20infectieuse%20%C3%A9quine%20chez%E2%80%A6%20%282010%29.md) | Ordonnance de l'OSAV du 13 septembre 2010 relative à des mesures de lutte contre l'anémie infectieuse équine chez les équidés provenant de Roumanie |  | 2010-10-01 | 2010-10-01 ([RO 2010 4045](https://fedlex.data.admin.ch/eli/oc/2010/587)) |
