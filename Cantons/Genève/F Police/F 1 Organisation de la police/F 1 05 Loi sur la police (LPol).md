@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2011-01-01"
+version_date: "2011-07-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -230,7 +230,7 @@ Les fonctionnaires de police sont soumis à la loi générale relative au person
 
 #### Art. 28(57) Age de la retraite et limite d'âge <a id="art-28"></a>
 
-1 L'âge de la retraite des fonctionnaires de police est fixé à 58 ans. 2 La limite d'âge pour les fonctionnaires de police est fixée à 65 ans.
+1 Les fonctionnaires de police peuvent prendre leur retraite dès l'âge de 58 ans. (61) 2 La limite d'âge pour les fonctionnaires de police est fixée à 65 ans.
 
 #### Art. 29(28) Serment <a id="art-29"></a>
 
@@ -518,4 +518,7 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 
 59\. n.t. : rectification selon 7C/1, B 2 05 (33/1)
 
-60\. n.t. : rectification selon 7C/1, B 2 05 (22B/3e, 27/4, 40 (note), 40/1, 40/2, 40/3)
+60\. n.t. : rectification selon 7C/1, B 2 05 (22B/3e, 27/4, 40A (note), 40A/1, 40A/2, 40A/3)
+
+| 61. n.t. : 28/1 | 15.04.2011 | 01.07.2011 |
+|---|---|---|
