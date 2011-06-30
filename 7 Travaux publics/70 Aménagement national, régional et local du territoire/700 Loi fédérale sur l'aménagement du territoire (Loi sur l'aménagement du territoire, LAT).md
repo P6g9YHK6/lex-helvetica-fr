@@ -3,21 +3,19 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080801/fr"
-version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20110701/fr"
+version_date: "2011-07-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
 # Loi fédérale <br>sur l’aménagement du territoire
 
-(Loi sur l’aménagement du territoire, LAT)[^preface-2]
+(Loi sur l’aménagement du territoire, LAT)[^preface-1]
 
-du 22 juin 1979 (Etat le 1er août 2008)
+du 22 juin 1979 (Etat le 1er juillet 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,10 +23,9 @@ vu les art. 22quater et 34sexies de la constitution[^preamble-1],[^preamble-2] <
 
 arrête:
 
-[^preface-1]: ¶ RO 1979 1573
-[^preface-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059).
+[^preface-1]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059).
 [^preamble-1]: [RS 1 3; RO 1969 1265, 1972 1509]. Aux dispositions mentionnées correspondent actuellement les art. 41, 75, 108 et 147 de la Constitution du 18 avril 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059).
 [^preamble-3]: FF 1978 I 1007
 
 ## Titre 1 Introduction
@@ -124,12 +121,24 @@ arrête:
 
 <sup>3</sup> Les cantons contigus à la frontière nationale s’emploient à collaborer avec les autorités des régions limitrophes des pays voisins lorsque les mesures qu’ils prennent peuvent avoir des effets au-delà de la frontière.
 
-#### Art. 8 Contenu minimum des plans directeurs <a id="art-8"></a>
+#### Art. 8 Contenu minimal des plans directeurs[^art_8contenu-1] <a id="art-8"></a>
 
-Les plans directeurs définissent au moins:
+<sup>1</sup> Les plans directeurs définissent au moins:
 
 - a. la façon de coordonner les activités qui ont des effets sur l’organisation du territoire, compte tenu du développement souhaité;
 - b. l’ordre dans lequel il est envisagé d’exercer ces activités et les moyens à mettre en œuvre.
+
+<sup>2</sup> Ils désignent les territoires où des mesures particulières doivent être prises en vue de maintenir une proportion équilibrée de résidences principales et de résidences secondaires.[^art_8contenu-2]
+
+<sup>3</sup> Les mesures à prendre visent notamment les buts suivants:
+
+- a. limiter le nombre de nouvelles résidences secondaires;
+- b. promouvoir l’hôtellerie et les résidences principales à des prix abordables;
+- c. améliorer le taux d’occupation des résidences secondaires.[^art_8contenu-3]
+
+[^art_8contenu-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juillet 2011 (RO 2011 2913; FF 2007 5477).
+[^art_8contenu-2]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juillet 2011 (RO 2011 2913; FF 2007 5477).
+[^art_8contenu-3]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juillet 2011 (RO 2011 2913; FF 2007 5477).
 
 #### Art. 9 Force obligatoire et adaptation <a id="art-9"></a>
 
@@ -147,7 +156,7 @@ Les plans directeurs définissent au moins:
 
 [^art_10comp-1]: RS 814.01
 [^art_10comp-2]: RS 451
-[^art_10comp-3]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701 2708; FF 2005 5041 5081).
+[^art_10comp-3]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701; FF 2005 5041 5081).
 
 #### Art. 11 Approbation par le Conseil fédéral <a id="art-11"></a>
 
@@ -199,7 +208,7 @@ Les zones à bâtir comprennent les terrains propres à la construction qui:
 
 <sup>3</sup> Dans leurs plans d’aménagement, les cantons tiennent compte de façon adéquate des différentes fonctions des zones agricoles.
 
-[^art_16zones-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_16zones-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 
 ##### Art. 16*a*[^art_16aconstructions-1] Constructions et installations conformes à l’affectation <br>de la zone agricole <a id="art-16a"></a>
 
@@ -211,9 +220,9 @@ Les zones à bâtir comprennent les terrains propres à la construction qui:
 
 <sup>3</sup> Les constructions et installations dépassant le cadre de ce qui peut être admis au titre du développement interne peuvent être déclarées conformes à l’affectation de la zone et autorisées lorsqu’elles seront implantées dans une partie de la zone agricole que le canton a désignée à cet effet moyennant une procédure de planification.
 
-[^art_16aconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-[^art_16aconstructions-2]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_16aconstructions-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_16aconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^art_16aconstructions-2]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_16aconstructions-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
 ##### Art. 16*b*[^art_16binterdiction-1] Interdiction d’utilisation et démolition[^art_16binterdiction-2] <a id="art-16b"></a>
 
@@ -221,9 +230,9 @@ Les zones à bâtir comprennent les terrains propres à la construction qui:
 
 <sup>2</sup> Si l’autorisation est limitée dans le temps ou assortie d’une condition résolutoire, les constructions ou installations doivent être démolies et l’état antérieur rétabli dès que l’autorisation devient caduque.[^art_16binterdiction-3]
 
-[^art_16binterdiction-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-[^art_16binterdiction-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_16binterdiction-3]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_16binterdiction-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^art_16binterdiction-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_16binterdiction-3]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
 ##### Art. 17 Zones à protéger <a id="art-17"></a>
 
@@ -248,7 +257,7 @@ Les zones à bâtir comprennent les terrains propres à la construction qui:
 
 Dans les zones à bâtir et les zones agricoles, les installations solaires soigneusement intégrées aux toits et aux façades sont autorisées dès lors qu’elles ne portent atteinte à aucun bien culturel ni à aucun site naturel d’importance cantonale ou nationale.
 
-[^art_18ainstallations-1]: Introduit par le ch. II de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095 6107; FF 2006 6027).
+[^art_18ainstallations-1]: Introduit par le ch. II de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
 
 ##### Art. 19 Equipement <a id="art-19"></a>
 
@@ -258,8 +267,8 @@ Dans les zones à bâtir et les zones agricoles, les installations solaires soig
 
 <sup>3</sup> Si la collectivité intéressée n’équipe pas les zones à bâtir dans les délais prévus, elle doit permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon les plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon les dispositions du droit cantonal.[^art_19equipement-2]
 
-[^art_19equipement-1]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965 966; FF 1994 III 1059).
-[^art_19equipement-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965 966; FF 1994 III 1059).
+[^art_19equipement-1]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965; FF 1994 III 1059).
+[^art_19equipement-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996 (RO 1996 965; FF 1994 III 1059).
 
 ##### Art. 20 Remembrement <a id="art-20"></a>
 
@@ -295,7 +304,7 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 - a. l’implantation de ces constructions ou installations hors de la zone à bâtir est imposée par leur destination;
 - b. aucun intérêt prépondérant ne s’y oppose.
 
-[^art_24exceptions-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_24exceptions-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 
 ##### Art. 24*a*[^art_24achangement-1] Changement d’affectation hors de la zone à bâtir ne nécessitant <br>pas de travaux de transformation <a id="art-24a"></a>
 
@@ -306,7 +315,7 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>2</sup> L’autorisation est accordée sous réserve d’une nouvelle décision prise d’office en cas de modification des circonstances.
 
-[^art_24achangement-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_24achangement-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 
 ##### Art. 24*b*[^art_24bactivit-1] Activités accessoires non agricoles hors de la zone à bâtir <a id="art-24b"></a>
 
@@ -326,13 +335,13 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>5</sup> Les dispositions de la loi fédérale sur le droit foncier rural concernant les entreprises accessoires non agricoles ne s’appliquent pas aux activités accessoires.
 
-[^art_24bactivit-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_24bactivit-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 [^art_24bactivit-2]: RS 211.412.11
-[^art_24bactivit-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24bactivit-4]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24bactivit-5]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24bactivit-6]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24bactivit-7]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24bactivit-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24bactivit-4]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24bactivit-5]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24bactivit-6]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24bactivit-7]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 [^art_24bactivit-8]: RS 211.412.11
 
 ##### Art. 24*c*[^art_24cconstructions-1] Constructions et installations existantes sises hors de la zone à bâtir et non conformes à l’affectation de la zone <a id="art-24c"></a>
@@ -341,7 +350,7 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>2</sup> L’autorité compétente peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement. Dans tous les cas, les exigences majeures de l’aménagement du territoire doivent être satisfaites.
 
-[^art_24cconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_24cconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 
 ##### Art. 24*d*[^art_24dhabitations-1] Habitations sans rapport avec l’agriculture, détention d’animaux à titre de loisir, constructions et installations dignes de protection[^art_24dhabitations-2] <a id="art-24d"></a>
 
@@ -362,12 +371,12 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 - d. l’exploitation agricole des terrains environnants n’est pas menacée;
 - e. aucun intérêt prépondérant ne s’y oppose.
 
-[^art_24dhabitations-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-[^art_24dhabitations-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24dhabitations-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24dhabitations-4]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24dhabitations-5]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
-[^art_24dhabitations-6]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_24dhabitations-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^art_24dhabitations-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24dhabitations-3]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24dhabitations-4]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24dhabitations-5]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_24dhabitations-6]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
 #### Section 3 Compétence et procédure
 
@@ -379,8 +388,8 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>2</sup> Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité cantonale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une dérogation peut être accordée.[^art_25comp-2]
 
-[^art_25comp-1]: Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
-[^art_25comp-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_25comp-1]: Introduit par le ch. I de la LF du 6 oct. 1995 (RO 1996 965; FF 1994 III 1059). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^art_25comp-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 
 ##### Art. 25*a*[^art_25aprincipes-1] Principes de la coordination <a id="art-25a"></a>
 
@@ -397,7 +406,7 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>4</sup> Ces principes sont applicables par analogie à la procédure des plans d’affectation.
 
-[^art_25aprincipes-1]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
+[^art_25aprincipes-1]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
 
 ##### Art. 26 Approbation des plans d’affectation par une autorité cantonale <a id="art-26"></a>
 
@@ -417,7 +426,7 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 La législation cantonale peut prévoir des restrictions aux art.16*a*, al. 2, 24*b*, 24*c*, al. 2, et 24*d*.
 
-[^art_27arestrictions-1]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_27arestrictions-1]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
 ### Titre 3 Contributions fédérales
 
@@ -460,8 +469,8 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^art_33droit-2]
 
-[^art_33droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^art_33droit-2]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965 966; FF 1994 III 1059)
+[^art_33droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_33droit-2]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
 
 #### Art. 34[^art_34droit-1] Droit fédéral <a id="art-34"></a>
 
@@ -473,8 +482,8 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 - b. la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir;
 - c. des autorisations visées aux art. 24 à 24*d* et 37*a*.[^art_34droit-2]
 
-[^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^art_34droit-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_34droit-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
 ### Titre 6 Dispositions finales
 
@@ -489,10 +498,10 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>3</sup> Les plans d’affectation en force au moment de l’entrée en vigueur de la présente loi conservent leur validité selon le droit cantonal jusqu’à l’approbation, par l’autorité compétente, des plans établis selon cette loi.[^art_35d-4]
 
-[^art_35d-1]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-[^art_35d-2]: Abrogée par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-[^art_35d-3]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-[^art_35d-4]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+[^art_35d-1]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^art_35d-2]: Abrogée par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^art_35d-3]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^art_35d-4]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 #### Art. 36 Mesures introductives cantonales <a id="art-36"></a>
 
@@ -502,7 +511,7 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>3</sup> Tant que le plan d’affectation n’a pas délimité des zones à bâtir, est réputée zone à bâtir provisoire la partie de l’agglomération qui est déjà largement bâtie, sauf disposition contraire du droit cantonal.
 
-[^art_36mesures-1]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637 3639; FF 2005 6629).
+[^art_36mesures-1]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
 #### Art. 37 Zones d’affectation de caractère temporaire <a id="art-37"></a>
 
@@ -514,11 +523,11 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 Le Conseil fédéral définit les conditions auxquelles sont autorisés les changements d’affectation de constructions et d’installations à usage commercial qui ont été érigées avant le 1er janvier 1980 ou qui sont devenues contraires à l’affectation de la zone en raison d’une modification du plan d’affectation.
 
-[^art_37aconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
+[^art_37aconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 
 #### Art. 38[^art_38-1] <a id="art-38"></a>
 
-[^art_38-1]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+[^art_38-1]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 #### Art. 39 Référendum et entrée en vigueur <a id="art-39"></a>
 
@@ -528,4 +537,12 @@ Le Conseil fédéral définit les conditions auxquelles sont autorisés les chan
 
 Date de l’entrée en vigueur: 1er janvier 1980[^art_39r-1]
 
-[^art_39r-1]: ACF du 14 nov. 1979 (RO 1979 1582)
+[^art_39r-1]: ACF du 14 nov. 1979
+
+#### Dispositions transitoires de la modification du 17 décembre 2010[^dispositions_transitoires_de_la_modifica-1]
+
+[^dispositions_transitoires_de_la_modifica-1]: RO 2011 2913; FF 2007 5477
+
+1 Les cantons concernés adaptent leur plan directeur aux exigences de la présente loi dans un délai de trois ans à compter de l’entrée en vigueur de la présente modification et veillent, le cas échéant, à ce que les communes concernées prennent les mesures nécessaires dans le même délai, notamment par la fixation de contingents annuels ou d’un taux de résidences principales, par la délimitation de zones d’affectation spéciale ou par le prélèvement de taxes d’incitation.
+
+2 A l’expiration de ce délai, aucune nouvelle résidence secondaire ne sera autorisée tant que les cantons et les communes n’auront pas pris les dispositions nécessaires.
