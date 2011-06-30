@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [770.11](770.11%20R%C3%A8glement%20sur%20l%27%C3%A9nergie%20%28REn%29.md) | Règlement sur l'énergie | REn | 2001-03-01 | 2010-03-01 ([FR 2010_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/139/pdf_file)) |
 | [770.21](770.21%20Ordonnance%20relative%20au%20plan%20sectoriel%20de%20l%27%C3%A9nergie.md) | Ordonnance relative au plan sectoriel de l'énergie |  | 2002-03-01 | 2002-03-01 ([FR 2002_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1399/pdf_file)) |
 | [770.32](770.32%20Ordonnance%20sur%20le%20contr%C3%B4le%20obligatoire%20des%20installations%20de%20combustion%20%28OCIC%29.md) | Ordonnance sur le contrôle obligatoire des installations de combustion | OCIC | 1986-04-01 | 2006-07-01 ([FR 2006_062](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1545/pdf_file)) |
+| [770.4](770.4%20Loi%20instituant%20un%20Fonds%20cantonal%20de%20l%27%C3%A9nergie.md) | Loi instituant un Fonds cantonal de l'énergie |  | 2011-07-01 | 2011-07-01 ([FR 2011_040](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2681/pdf_file)) |
