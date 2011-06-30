@@ -17,7 +17,7 @@
 | [172.132](172.132%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20de%20pensions%20des%20magistrats.md) | Règlement concernant le régime de pensions des magistrats |  | 2000-01-01 | 2008-01-01 |
 | [172.15](172.15%20Loi%20sur%20l%27organisation%20et%20les%20attributions%20des%20conseils%20de%20districts.md) | Loi sur l'organisation et les attributions des conseils de districts |  | 1855-11-20 | 1855-12-23 |
 | [172.16](172.16%20Loi%20sur%20les%20attributions%20des%20pr%C3%A9fets.md) | Loi sur les attributions des préfets |  | 1850-05-24 | 1850-05-24 |
-| [172.2](172.2%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20du%20Valais%20%28LcPers%29.md) | Loi sur le personnel de l'Etat du Valais | LcPers | 2005-05-01 | 2010-01-01 |
+| [172.2](172.2%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20du%20Valais%20%28LcPers%29.md) | Loi sur le personnel de l'Etat du Valais | LcPers | 2005-05-01 | 2011-07-01 |
 | [172.210](172.210%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20statut%20des%20fonctionnaires.md) | Règlement d'exécution de la loi sur le statut des fonctionnaires |  | 2005-08-01 | 2007-01-01 |
 | [172.211](172.211%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20dans%20l%27administration%20cantonale%20%28RTTr%29.md) | Règlement sur le temps de travail dans l'administration cantonale | RTTr | 2002-01-01 | 2007-01-01 |
 | [172.212](172.212%20R%C3%A8glement%20r%C3%A9gissant%20l%27organisation%20et%20la%20gestion%20de%20la%20s%C3%A9curit%C3%A9%20et%20de%20la%20protection%E2%80%A6%20%28RSS-Pers%29.md) | Règlement régissant l'organisation et la gestion de la sécurité et de la protection de la santé au travail pour le personnel de l'Etat du Valais | RSS-Pers | 2008-03-01 | 2008-03-01 |
