@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [416.315](416.315%20R%C3%A8glement%20de%20l%27Institut%20de%20langue%20et%20civilisation%20fran%C3%A7aises%20%28ILCF%29%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement de l'Institut de langue et civilisation françaises (ILCF) de l'Université de Neuchâtel |  | 2005-10-01 | 2007-08-01 |
 | [416.315.0](416.315.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20confirmation%20de%20l%27engagement%20des%20professeurs%20et%20professeures%E2%80%A6.md) | Règlement concernant la procédure de confirmation de l'engagement des professeurs et professeures ILCF |  | 2011-05-02 | 2011-05-02 |
 | [416.315.1](416.315.1%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20du%20Certificat%20de%20langue%20et%20civilisation%20fran%C3%A7aises%20et%20du%20Dipl%C3%B4me%E2%80%A6.md) | Règlement d’études et d’examens du Certificat de langue et civilisation françaises et du Diplôme de langue et civilisation françaises de l’Université de Neuchâtel |  | 2005-10-01 | 2007-10-01 |
+| [416.316](416.316%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20Master%20of%20Arts%20en%20%C3%A9tudes%20mus%C3%A9ales%20%28Master%20of%20Arts%20in%20Museum%20Studies%29.md) | Règlement d'études et d'examens du Master of Arts en études muséales (Master of Arts in Museum Studies) |  | 2011-07-04 | 2011-07-04 |
