@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 76](https://img.shields.io/badge/Actes-76-A3261F)
+![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2011-01-01 |
+| [173.111.1](173.111.1%20Ordonnance%20relative%20%C3%A0%20l%27autorit%C3%A9%20de%20conciliation%20en%20mati%C3%A8re%20de%20personnel%20de%20l%27Etat%20%282011%29.md) | Ordonnance relative à l'autorité de conciliation en matière de personnel de l'Etat |  | 2011-08-01 | 2011-08-01 |
 | [173.111.2](173.111.2%20Ordonnance%20concernant%20les%20traitements%2C%20les%20vacances%20et%20les%20fonctions%20accessoires%20autoris%C3%A9es%E2%80%A6%20%282000%29.md) | Ordonnance concernant les traitements, les vacances et les fonctions accessoires autorisées du personnel de l'Etat |  | 2000-01-01 | 2000-01-01 |
 | [173.111.21](173.111.21%20Directive%20relative%20aux%20cong%C3%A9s%20pay%C3%A9s%20octroy%C3%A9s%20aux%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20assumant%20une%E2%80%A6.md) | Directive relative aux congés payés octroyés aux magistrats, fonctionnaires et employés assumant une charge publique autre que celle de parlementaire fédéral ou cantonal |  | 1999-02-09 | 1999-02-09 |
 | [173.111.3](173.111.3%20Ordonnance%20concernant%20le%20travail%20suppl%C3%A9mentaire%2C%20le%20travail%20de%20nuit%20et%20le%20travail%20accompli%20hors%E2%80%A6.md) | Ordonnance concernant le travail supplémentaire, le travail de nuit et le travail accompli hors des jours ouvrables par le personnel de l’Etat |  | 1988-01-01 | 1988-01-01 |
