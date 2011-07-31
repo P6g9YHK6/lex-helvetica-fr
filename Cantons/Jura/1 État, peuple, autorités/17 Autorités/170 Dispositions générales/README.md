@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [170.31](170.31%20Loi%20d%E2%80%99incompatibilit%C3%A9.md) | Loi d’incompatibilité |  | 2001-01-01 | 2011-01-01 |
+| [170.31](170.31%20Loi%20d%E2%80%99incompatibilit%C3%A9.md) | Loi d’incompatibilité |  | 2001-01-01 | 2011-08-01 |
 | [170.41](170.41%20Loi%20sur%20la%20protection%20des%20donn%C3%A9es%20%C3%A0%20caract%C3%A8re%20personnel%20%28CPDT-JUNE%29.md) | Loi sur la protection des données à caractère personnel | CPDT-JUNE | 1987-01-01 | 2010-12-01 |
 | [170.411](170.411%20Ordonnance%20sur%20la%20protection%20des%20donn%C3%A9es%20%C3%A0%20caract%C3%A8re%20personnel.md) | Ordonnance sur la protection des données à caractère personnel |  | 1988-05-01 | 1988-05-01 |
 | [170.51](170.51%20Loi%20sur%20les%20publications%20officielles.md) | Loi sur les publications officielles |  | 1986-07-01 | 1986-07-01 |
