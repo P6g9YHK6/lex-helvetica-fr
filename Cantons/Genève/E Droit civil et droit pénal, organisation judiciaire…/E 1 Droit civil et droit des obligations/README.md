@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20suisse%20et%20d%27autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20civile%20%28LaCC%29.md) | Loi d'application du code civil suisse et d'autres lois fédérales en matière civile | LaCC | 2005-01-18 | 2011-01-01 |
+| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20suisse%20et%20d%27autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20civile%20%28LaCC%29.md) | Loi d'application du code civil suisse et d'autres lois fédérales en matière civile | LaCC | 2005-01-18 | 2011-08-04 |
 | [E 1 05.10](E%201%2005.10%20R%C3%A8glement%20fixant%20le%20tarif%20des%20frais%20en%20mati%C3%A8re%20civile%20%28RTFMC%29.md) | Règlement fixant le tarif des frais en matière civile | RTFMC | 2011-01-01 | 2011-01-01 |
 | [E 1 13](E%201%2013%20Loi%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l’état civil | LEC | 2000-01-01 | 2011-01-01 |
 | [E 1 13.03](E%201%2013.03%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28REC%29.md) | Règlement sur l’état civil | REC | 2004-12-07 | 2010-02-25 |
